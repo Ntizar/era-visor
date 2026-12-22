@@ -1,0 +1,412 @@
+{
+ "cc": "CZ",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 396,
+  "objetivo": 183,
+  "sin_geo:pk_fuera_de_rango": 54,
+  "sin_geo:linea_tranvria_metro": 8,
+  "resuelto_via_pk_osm_media": 32,
+  "sin_geo:sin_extremos": 28,
+  "sin_geo:extremos_fuera_de_gacetilla": 20,
+  "sin_geo:sin_pk": 20,
+  "sin_geo:ancla_inconsistente": 4,
+  "resuelto_via_pk_osm_baja": 8,
+  "resuelto_via_pk_osm_alta": 5,
+  "resuelto_via_pk_aprox_baja": 4
+ },
+ "resueltos": [
+  {
+   "id": "cz-10050",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.32025,
+   "lng": 14.12109,
+   "nota": "pk 17.132 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-10092",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.38724,
+   "lng": 14.69756,
+   "nota": "pk 27.051 km en la línea Jindřichův Hradec–Obrataň (75.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-10149",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.77475,
+   "lng": 18.60376,
+   "nota": "pk 6.758 km en la línea Český Těšín–Albrechtice u Českého Těšína (10.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-10194",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.80761,
+   "lng": 15.99973,
+   "nota": "pk 44.33 km en la línea Havlíčkův Brod–Pardubice-Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-10326",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.33708,
+   "lng": 14.57344,
+   "nota": "pk 11.019 km en la línea Tábor–Bechyně (24.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-10455",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.35414,
+   "lng": 13.95365,
+   "nota": "pk 15.054 km en la línea Březnice–Strakonice (49.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-10747",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.30197,
+   "lng": 13.91668,
+   "nota": "pk 7.009 km en la línea Březnice–Strakonice (49.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-109",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 48.97346,
+   "lng": 17.40243,
+   "nota": "pk 11.923 km en la línea Brno hl. n–Uherské Hradiště (102.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-2187",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.22999,
+   "lng": 17.14004,
+   "nota": "pk 31.78 km en la línea Mikulovice st. hr–Hanušovice (48.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-2228",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.18638,
+   "lng": 13.8927,
+   "nota": "pk 61.796 km en la línea Strakonice–Volary (71.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-279",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.57418,
+   "lng": 15.3774,
+   "nota": "pk 57.13 km en la línea Jaroměř–Liberec (114.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-3572",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.93491,
+   "lng": 15.80434,
+   "nota": "pk 16.388 km en la línea Havlíčkův Brod–Pardubice-Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-386",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.75394,
+   "lng": 17.42092,
+   "nota": "pk 32.212 km en la línea Krnov–Olomouc hl. n (87.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-462",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 50.26085,
+   "lng": 14.429,
+   "nota": "pk 11.006 km en la línea Neratovice–Kralupy nad Vltavou (17.7 km de vía); dirección B (segundo extremo); ancla Neratovice a 6.3 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5164",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 48.91492,
+   "lng": 17.33302,
+   "nota": "pk 4.982 km en la línea Strážnice–Veselí nad Moravou (7.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.46 km"
+  },
+  {
+   "id": "cz-5265",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 50.21017,
+   "lng": 15.80866,
+   "nota": "pk 23.066 km en la línea Pardubice hl. n–Jaroměř (40.8 km de vía); dirección A (primer extremo); ancla Hradec Králové hlavní nádraží a 0.5 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5413",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 48.94534,
+   "lng": 13.81625,
+   "nota": "pk 12.623 km en la línea Strakonice–Volary (71.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5431",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 49.5966,
+   "lng": 17.27684,
+   "nota": "pk 0.58 km en la línea Opava východ–Olomouc hl. n (116.2 km de vía); dirección B (segundo extremo); ancla Olomouc hlavní nádraží a 0.4 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5509",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 49.31448,
+   "lng": 15.31279,
+   "nota": "pk 47.208 km en la línea Horní Cerekev–Tábor (48.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.22 km"
+  },
+  {
+   "id": "cz-5565",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.84372,
+   "lng": 13.97388,
+   "nota": "pk 94.654 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5569",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 50.08178,
+   "lng": 16.75603,
+   "nota": "pk 2.957 km en la línea Štíty–Dolní Lipka (16.4 km de vía); dirección B (segundo extremo); ancla Králíky a 0.1 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5655",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.78755,
+   "lng": 13.9797,
+   "nota": "pk 87.595 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5690",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.78401,
+   "lng": 13.98237,
+   "nota": "pk 87.149 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5725",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.27387,
+   "lng": 14.14046,
+   "nota": "pk 10.934 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5768",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 50.24004,
+   "lng": 14.33763,
+   "nota": "pk 3.30359 km en la línea Chvatěruby–Úžice (3.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5838",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 50.34178,
+   "lng": 15.91009,
+   "nota": "pk 114.188 km en la línea Jaroměř–Liberec (114.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-5867",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 49.88011,
+   "lng": 16.47042,
+   "nota": "pk 2.737 km en la línea Přerov–Česká Třebová (87.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.62 km"
+  },
+  {
+   "id": "cz-5895",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 50.10048,
+   "lng": 12.67789,
+   "nota": "pk 21.42 km en la línea Krásný Jez–Cheb (33.7 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "cz-6030",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.41281,
+   "lng": 16.09474,
+   "nota": "pk 64.457 km en la línea Trutnov hlavní nádraží–Chlumec nad Cidlinou (96.8 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6046",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 49.91526,
+   "lng": 15.39474,
+   "nota": "pk 13.8634 km en la línea Čáslav–Třemošnice (13.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6082",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.49092,
+   "lng": 15.31692,
+   "nota": "pk 16.178 km en la línea Hradec Králové hlavní nádraží–Turnov (63.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.42 km"
+  },
+  {
+   "id": "cz-620",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.1946,
+   "lng": 17.06317,
+   "nota": "pk 20.285 km en la línea Mikulovice st. hr–Hanušovice (48.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6203",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 49.78618,
+   "lng": 14.22047,
+   "nota": "pk 3.119 km en la línea Dobříš–Apartadero Skochovice (30.1 km de vía); dirección A (primer extremo); ancla Dobříš a 2.7 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6279",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.76171,
+   "lng": 14.75141,
+   "nota": "pk 6.448 km en la línea Trhový Štěpánov–Benešov u Prahy (33.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6280",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 49.0819,
+   "lng": 15.06162,
+   "nota": "pk 7.847 km en la línea Jindřichův Hradec–Nová Bystřice (17.0 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "cz-6303",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 49.58432,
+   "lng": 16.68147,
+   "nota": "pk 12.688 km en la línea Chornice–Skalice nad Svitavou (24.0 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "cz-6306",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.01005,
+   "lng": 15.27207,
+   "nota": "pk 14.025 km en la línea Choceň–Velký Osek (85.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6316",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.31482,
+   "lng": 15.38697,
+   "nota": "pk 49.634 km en la línea Veselí nad Lužnicí–Havlíčkův Brod (118.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-6333",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.09839,
+   "lng": 16.36779,
+   "nota": "pk 3.127 km en la línea Moravské Bránice–Oslavany (9.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-635",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.92015,
+   "lng": 17.8946,
+   "nota": "pk 4.981 km en la línea Opava východ–Hradec nad Moravicí (7.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-20200403-jaromer-06-09-17",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 50.36898,
+   "lng": 16.00959,
+   "nota": "pk 9.171 km en la línea Jaroměř–Trutnov hlavní nádraží (52.7 km de vía); dirección A (primer extremo); ancla Jaroměř a 7.7 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-cz-06-04-2018-zz-lu-n-u-rakovn-ka-1",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 50.09492,
+   "lng": 13.74957,
+   "nota": "pk 1.103 km en la línea Praha-Bubny–Rakovník (70.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-cz-10376-interim-statement-cervenka-stepanov-cz-10376",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.69722,
+   "lng": 17.15678,
+   "nota": "pk 69.426 km en la línea Prosenice–Česká Třebová (112.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-cz-28-10-2018-zz-ji-ice",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 50.20816,
+   "lng": 14.64122,
+   "nota": "pk 10.693 km en la línea Čelákovice–Neratovice (20.5 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "cz-md-cz-31-03-2017-20180515-di-smichov-radotin",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 50.03965,
+   "lng": 14.39514,
+   "nota": "pk 3.278 km en la línea Praha-Smíchov–Beroun (33.0 km de vía); dirección A (primer extremo); ancla Praha-Smíchov a 2.5 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-cz-6020-p-ina-zavidov",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.03832,
+   "lng": 13.37401,
+   "nota": "pk 8.544 km en la línea Rakovník–Mladotice (46.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-final-report-050611",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.32481,
+   "lng": 17.12256,
+   "nota": "pk 50.765 km en la línea Nezamyslice–Brno hlavní nádraží (54.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-final-report-velke-pavlovice-050312",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 48.91625,
+   "lng": 16.8497,
+   "nota": "pk 4.74 km en la línea Kobylí na Moravě–Velké Pavlovice (7.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "cz-md-zz-vojtechov-final-060111",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.79647,
+   "lng": 15.99241,
+   "nota": "pk 45.823 km en la línea Havlíčkův Brod–Pardubice/Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  }
+ ]
+}

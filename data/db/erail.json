@@ -1,21 +1,23 @@
 {
-"generado": "2026-12-22T18:05:41",
+"generado": "2026-12-22T20:11:30",
 "fuente": "ERA — eRAIL database (Excel oficial), accident investigations",
 "origen_xlsx": "erail.xlsx",
 "n": 6318,
-"con_coordenadas": 4097,
+"con_coordenadas": 4119,
 "con_md_es": 3994,
 "metodos_geo": {
-"linea_entre": 683,
+"linea_entre": 655,
 "estacion_osm": 3009,
-"sin_geo": 2221,
+"sin_geo": 2199,
 "poblacion_osm": 8,
 "poblacion_osm_texto": 2,
 "estacion_osm_texto": 51,
 "via_pkteorico": 81,
 "via_pk": 209,
+"via_pk_osm": 45,
 "estacion_ign": 37,
 "poblacion": 16,
+"via_pk_aprox": 5,
 "estacion_adif": 1
 },
 "registros": [
@@ -911,7 +913,8 @@
 "md_es": "md-es/UK/2005/060324_R042006_Phipps_21102005.md",
 "titulo_original": "Train derailment, 21/10/2005, Phipps Bridge, Croydon (United Kingdom)",
 "ubicacion_original": "Phipps Bridge, Croydon",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-67",
@@ -949,7 +952,8 @@
 "md_es": "md-es/UK/2005/060811_R142006_Liverpool_26102005.md",
 "titulo_original": "Train derailment, 26/10/2005, The train derailed when traversing the Liverpool loop, an underground single track line giving access from the Mersey Tunnel under the city. (United Kingdom)",
 "ubicacion_original": "The train derailed when traversing the Liverpool loop, an underground single track line giving access from the Mersey Tunnel under the city.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-332",
@@ -1362,7 +1366,8 @@
 "md_es": "md-es/UK/2005/060720_R112006_NewAddington_23112005.md",
 "titulo_original": "Trains collision, 23/11/2005, the single-line section between the New Addington terminus and King Henryâ€™s Drive tram stop (United Kingdom)",
 "ubicacion_original": "the single-line section between the New Addington terminus and King Henryâ€™s Drive tram stop",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-191",
@@ -3173,7 +3178,8 @@
 "md_es": "md-es/UK/2006/070718_R252007_Trooperslane_23042006.md",
 "titulo_original": "Train derailment, 23/04/2006, Trooperslane Crossing, County Antrim, Northern Ireland (United Kingdom)",
 "ubicacion_original": "Trooperslane Crossing, County Antrim, Northern Ireland",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-177",
@@ -3595,7 +3601,8 @@
 "md_es": "md-es/UK/2006/070808_R282007_PhippsBridge_25052006.md",
 "titulo_original": "Train derailment, 25/05/2006, Phipps Bridge (United Kingdom)",
 "ubicacion_original": "Phipps Bridge",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-14",
@@ -3747,7 +3754,8 @@
 "md_es": "md-es/UK/2006/070529_R152007_Starr_30052006.md",
 "titulo_original": "Train derailment, 30/05/2006, Starr Gate Loop (United Kingdom)",
 "ubicacion_original": "Starr Gate Loop",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FI-142",
@@ -5240,17 +5248,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.160135499999996,
-"lng": 16.764202949999998,
-"metodo_geo": "linea_entre",
+"lat": 48.97346,
+"lng": 17.40243,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Blažovice y Šlapanice",
+"geo_nota": "pk 11.923 km en la línea Brno hl. n–Uherské Hradiště (102.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2006/Investigation_report-11082006.md",
 "titulo_original": "Level crossing accident, 11/08/2006, Between stations: Blazovice and Slapanice (Czech Republic)",
 "ubicacion_original": "Between stations: Blazovice and Slapanice",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "NO-106",
@@ -5740,7 +5749,8 @@
 "md_es": "md-es/UK/2006/071218_R442007_Waterloo_r_11092006 and 24102006.md",
 "titulo_original": "Train derailment, 11/09/2006, Waterloo, South Sidings, London (United Kingdom)",
 "ubicacion_original": "Waterloo, South Sidings, London",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-348",
@@ -6733,7 +6743,8 @@
 "md_es": "md-es/PT/2006/RF_F2021_02_PT_225_PN_Oeste_2006out28.md",
 "titulo_original": "Level crossing accident, 28/10/2006, Level crossing type C (without barriers)located in open line , in a farmer (Portugal)",
 "ubicacion_original": "Level crossing type C (without barriers)located in open line , in a farmer",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-28",
@@ -7916,7 +7927,8 @@
 "md_es": "md-es/PT/2006/RF_F2020_02_PT_228_15122006.md",
 "titulo_original": "Level crossing accident, 15/12/2006, Level crossing located in a urban area (Portugal)",
 "ubicacion_original": "Level crossing located in a urban area",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-375",
@@ -7954,7 +7966,8 @@
 "md_es": "md-es/UK/2006/070607_R172007_BensonRoad_19122006.md",
 "titulo_original": "Trains collision, 19/12/2006, Birmingham Metro (United Kingdom)",
 "ubicacion_original": "Birmingham Metro",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PT-247",
@@ -8333,7 +8346,8 @@
 "md_es": "md-es/UK/2007/080327_R072008_Kemble_15012007.md",
 "titulo_original": "Trains collision with an obstacle, 15/01/2007, South of Kemble tunnel (United Kingdom)",
 "ubicacion_original": "South of Kemble tunnel",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-189",
@@ -8514,17 +8528,18 @@
 ],
 "n_recomendaciones": 6,
 "url_pdf": null,
-"lat": 50.43276325,
-"lng": 15.76597185,
-"metodo_geo": "linea_entre",
+"lat": 50.57418,
+"lng": 15.3774,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Dvůr Králové nad Labem y Bílá Třemešná",
+"geo_nota": "pk 57.13 km en la línea Jaroměř–Liberec (114.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2007/Investigation_report-18012007.md",
 "titulo_original": "Trains collision with an obstacle, 18/01/2007, Between stations Dvur Kralove and Bila Tremesna (Czech Republic)",
 "ubicacion_original": "Between stations Dvur Kralove and Bila Tremesna",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "ES-204",
@@ -10310,7 +10325,8 @@
 "md_es": "md-es/AT/2007/Vorfallanzeige_2007-04-04_Entgleisung_Z_45902_Schaerding.md",
 "titulo_original": "Train derailment, 04/04/2007, ÖBB-Strecke 20501 von Wels Hbf nach Staatsgrenze nächst Wernstein (Passau), zwischen Bf Taufkirchen a. d. Pram und Bf Schärding. // ÖBB-Line 20501 from station Wels Mainstation to boarder next Wernstein (Station Passau - DE), beetween station Taufkirchen (Austria)",
 "ubicacion_original": "ÖBB-Strecke 20501 von Wels Hbf nach Staatsgrenze nächst Wernstein (Passau), zwischen Bf Taufkirchen a. d. Pram und Bf Schärding. // ÖBB-Line 20501 from station Wels Mainstation to boarder next Wernstein (Station Passau - DE), beetween station Taufkirchen",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-217",
@@ -11038,7 +11054,8 @@
 "md_es": "md-es/UK/2007/080131_R022008_KEB_10052007.md",
 "titulo_original": "Train derailment, 10/05/2007, Southern approach to King Edward's bridge, Newcastle upon Tyne (United Kingdom)",
 "ubicacion_original": "Southern approach to King Edward's bridge, Newcastle upon Tyne",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-235",
@@ -11115,7 +11132,8 @@
 "md_es": "md-es/PT/2007/RF_F2020_05_PT_313_12052007.md",
 "titulo_original": "Level crossing accident, 12/05/2007, Level crossing located in a isolated area with few vehicles crossing (Portugal)",
 "ubicacion_original": "Level crossing located in a isolated area with few vehicles crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-305",
@@ -11345,7 +11363,8 @@
 "md_es": "md-es/PT/2007/RF_F2020_06_PT_314_02062007.md",
 "titulo_original": "Level crossing accident, 02/06/2007, Level crossing located in a area with a high number of vehicles crossing (Portugal)",
 "ubicacion_original": "Level crossing located in a area with a high number of vehicles crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-365",
@@ -12407,7 +12426,8 @@
 "md_es": "md-es/DE/2007/Wuppertal_Untersuchungsbericht-26072007.md",
 "titulo_original": "Trains collision with an obstacle, 2007-07-26, Strecke: Wuppertal Hbf - Wuppertal Oberbarmen (Germany)",
 "ubicacion_original": "Strecke: Wuppertal Hbf - Wuppertal Oberbarmen",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SE-338",
@@ -12669,7 +12689,8 @@
 "md_es": "md-es/PT/2007/RF_F2020_07_PT_315_25082007.md",
 "titulo_original": "Level crossing accident, 05/08/2007, Level crossing located close to a residential area (Portugal)",
 "ubicacion_original": "Level crossing located close to a residential area",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SE-340",
@@ -12707,7 +12728,8 @@
 "md_es": "md-es/SE/2007/Report-extract_05082007-EN.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 2007-08-05, Stockholm ostra, which is the end station for the narrow gauge commuter train lines in the northern part of Stockholm. (Sweden)",
 "ubicacion_original": "Stockholm ostra, which is the end station for the narrow gauge commuter train lines in the northern part of Stockholm.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SE-339",
@@ -13010,7 +13032,8 @@
 "md_es": "md-es/PT/2007/RF_F2020_08_PT_316_18082007.md",
 "titulo_original": "Level crossing accident, 18/08/2007, Level crossing with good visibility located close to residential area (Portugal)",
 "ubicacion_original": "Level crossing with good visibility located close to residential area",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-326",
@@ -13687,7 +13710,8 @@
 "md_es": "md-es/CZ/2007/Investigation_report-20092007.md",
 "titulo_original": "Trains collision with an obstacle, 20/09/2007, track No. 2, km 16.705 (Czech Republic)",
 "ubicacion_original": "track No. 2, km 16.705",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-354",
@@ -13839,7 +13863,8 @@
 "md_es": "md-es/AT/2007/Kollision_Goetzendorf_12.10.2007.md",
 "titulo_original": "Accident to persons caused by RS in motion, 12/10/2007, Strecke 11801, Wien Südbahnhof - Staasgrenze n. Nickelsdorf (Hegyeshalom) (Austria)",
 "ubicacion_original": "Strecke 11801, Wien Südbahnhof - Staasgrenze n. Nickelsdorf (Hegyeshalom)",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SE-366",
@@ -13915,7 +13940,8 @@
 "md_es": "md-es/UK/2007/081127_R242008_StJohnsWood_25102007.md",
 "titulo_original": "Other, 25/10/2007, Near St Johns Wood, City of Westminster (London) (United Kingdom)",
 "ubicacion_original": "Near St Johns Wood, City of Westminster (London)",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-615",
@@ -13981,17 +14007,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.76241185,
-"lng": 17.4385614,
-"metodo_geo": "linea_entre",
+"lat": 49.75394,
+"lng": 17.42092,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Domašov nad Bystřicí y Moravský Beroun",
+"geo_nota": "pk 32.212 km en la línea Krnov–Olomouc hl. n (87.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2007/Investigation_report-30102007.md",
 "titulo_original": "Level crossing accident, 30/10/2007, Between stations Domasov nad Bystrici and Moravsky Beroun (Czech Republic)",
 "ubicacion_original": "Between stations Domasov nad Bystrici and Moravsky Beroun",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "AT-684",
@@ -14780,7 +14807,8 @@
 "md_es": "md-es/CZ/2007/Investigation_report-01122007.md",
 "titulo_original": "Train derailment, 01/12/2007, Open line between odbocka Kyje and Praha-Bechovice (Czech Republic)",
 "ubicacion_original": "Open line between odbocka Kyje and Praha-Bechovice",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-411",
@@ -14968,7 +14996,8 @@
 "md_es": "md-es/SE/2007/Report-extract_13122007-EN.md",
 "titulo_original": "Level crossing near miss, 2007-12-13, Double-track main line between Stockholm and Västerås (Sweden)",
 "ubicacion_original": "Double-track main line between Stockholm and Västerås",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BE-420",
@@ -15728,7 +15757,8 @@
 "md_es": "md-es/CZ/2008/Investigation_report-23012008.md",
 "titulo_original": "Trains collision with an obstacle, 23/01/2008, Switch No. 5 (Czech Republic)",
 "ubicacion_original": "Switch No. 5",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-422",
@@ -17158,7 +17188,8 @@
 "md_es": "md-es/PT/2008/L Douro-13042008.md",
 "titulo_original": "Level crossing accident, 13/04/2008, Linha do Douro - LC Type D - PK 52,560 (Portugal)",
 "ubicacion_original": "Linha do Douro - LC Type D - PK 52,560",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-451",
@@ -17872,17 +17903,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 50.25956755,
-"lng": 14.4469387,
-"metodo_geo": "linea_entre",
+"lat": 50.26085,
+"lng": 14.429,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Neratovice y Úžice",
+"geo_nota": "pk 11.006 km en la línea Neratovice–Kralupy nad Vltavou (17.7 km de vía); dirección B (segundo extremo); ancla Neratovice a 6.3 km; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2008/Investigation_report-14052008.md",
 "titulo_original": "Level crossing accident, 14/05/2008, Active level crossing (equipped with warning lights), km 11.006, between Neratovice and Uzice stations (Czech Republic)",
 "ubicacion_original": "Active level crossing (equipped with warning lights), km 11.006, between Neratovice and Uzice stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "ES-458",
@@ -18828,7 +18860,8 @@
 "md_es": "md-es/PT/2008/L Oeste-12062008.md",
 "titulo_original": "Level crossing accident, 12/06/2008, Linha do Oeste - LC Type D - Pk 69,446 (Portugal)",
 "ubicacion_original": "Linha do Oeste - LC Type D - Pk 69,446",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-533",
@@ -20526,7 +20559,8 @@
 "md_es": "md-es/AT/2008/2008-09-06_Entgleisung_Z_40667_Rosenbach.md",
 "titulo_original": "Train derailment, 06/09/2008, ÖBB-Strecke 22202 von Villach Süd Gvbf nach Staatsgrenze nächst Rosenbach (Jesenice). // ÖBB-Line 22202 from station Villach Süd Gvbf to Boarder near Rosenbach (Jesenice - SI). (Austria)",
 "ubicacion_original": "ÖBB-Strecke 22202 von Villach Süd Gvbf nach Staatsgrenze nächst Rosenbach (Jesenice). // ÖBB-Line 22202 from station Villach Süd Gvbf to Boarder near Rosenbach (Jesenice - SI).",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-714",
@@ -20715,7 +20749,8 @@
 "md_es": "md-es/AT/2008/2008-09-12_Entgleisung_Z66969_Linz_Vbf.md",
 "titulo_original": "Train derailment, 12/09/2008, Linz Verschiebebahnhof (Austria)",
 "ubicacion_original": "Linz Verschiebebahnhof",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm_texto), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm_texto), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-596",
@@ -21485,7 +21520,8 @@
 "md_es": "md-es/AT/2008/2008-10-22_Entgleisung_Z47321_Wien_Zvbf.md",
 "titulo_original": "Train derailment, 22/10/2008, Wien Zentralverschiebebahnhof (Austria)",
 "ubicacion_original": "Wien Zentralverschiebebahnhof",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-670",
@@ -22276,17 +22312,18 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": 50.20901885,
-"lng": 17.0734856,
-"metodo_geo": "linea_entre",
+"lat": 50.1946,
+"lng": 17.06317,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Horní Lipová y Ramzová",
+"geo_nota": "pk 20.285 km en la línea Mikulovice st. hr–Hanušovice (48.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2008/Investigation_report-23112008.md",
 "titulo_original": "Level crossing accident, 23/11/2008, Passive level crossing (traffic sign only) between Horni Lipova and Ramzova stations, km 20,285 (Czech Republic)",
 "ubicacion_original": "Passive level crossing (traffic sign only) between Horni Lipova and Ramzova stations, km 20,285",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "DE-591",
@@ -22694,17 +22731,18 @@
 ],
 "n_recomendaciones": 3,
 "url_pdf": null,
-"lat": 49.90590125,
-"lng": 17.892519,
-"metodo_geo": "linea_entre",
+"lat": 49.92015,
+"lng": 17.8946,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Opava východ y Hradec nad Moravicí",
+"geo_nota": "pk 4.981 km en la línea Opava východ–Hradec nad Moravicí (7.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2008/Investigation_report-17122008.md",
 "titulo_original": "Level crossing accident, 17/12/2008, Passive level crossing (traffic signs only), km 4.981 between Opava Vychod and Hradec nad Moravici Stations (Czech Republic)",
 "ubicacion_original": "Passive level crossing (traffic signs only), km 4.981 between Opava Vychod and Hradec nad Moravici Stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "UK-640",
@@ -22894,7 +22932,8 @@
 "md_es": "md-es/LV/2008/Ventspils_p_20.12.2008.md",
 "titulo_original": "Trains collision, 20/12/2008, Station: Ventspils (Latvia)",
 "ubicacion_original": "Station: Ventspils",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SE-630",
@@ -23276,7 +23315,8 @@
 "md_es": "md-es/IT/2009/Report Anagni-24012009.md",
 "titulo_original": "Other, 24/01/2009, The accident occursed in the PM of Anangni in the ROMA-NAPOLI high speed line (Italy)",
 "ubicacion_original": "The accident occursed in the PM of Anangni in the ROMA-NAPOLI high speed line",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-716",
@@ -24563,7 +24603,8 @@
 "md_es": "md-es/PL/2009/Final-report_06042009.md",
 "titulo_original": "Level crossing accident, 06/04/2009, Level crossing on the line No. 404 Szczecinek - Kolobrzeg at the km. 65,781 on the section Bialogard - Karlino; LC with the provincial road No. 166 Koszalin - Bialogard; the line is electrified with single track. The LC is not guarded - without barriers n (Poland)",
 "ubicacion_original": "Level crossing on the line No. 404 Szczecinek - Kolobrzeg at the km. 65,781 on the section Bialogard - Karlino; LC with the provincial road No. 166 Koszalin - Bialogard; the line is electrified with single track. The LC is not guarded - without barriers n",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SI-662",
@@ -24677,7 +24718,8 @@
 "md_es": "md-es/AT/2009/2009-04-08_Entgleisung_Z_41186_Ebenfurth.md",
 "titulo_original": "Train derailment, 08/04/2009, ÖBB-Strecke 17101 von Bahnhof Ebenfurth nach Mitte Leithabrücke (Grenze ÖBB - Raab-Ödenburg-Ebenfurther Eisenbahn). // ÖBB-Line 17101 from station Ebenfurth to the middle of the bridge over river Leitha (railwayborder between ÖBB - Raab-Ödenburg-Ebenfurt (Austria)",
 "ubicacion_original": "ÖBB-Strecke 17101 von Bahnhof Ebenfurth nach Mitte Leithabrücke (Grenze ÖBB - Raab-Ödenburg-Ebenfurther Eisenbahn). // ÖBB-Line 17101 from station Ebenfurth to the middle of the bridge over river Leitha (railwayborder between ÖBB - Raab-Ödenburg-Ebenfurt",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-689",
@@ -25884,7 +25926,8 @@
 "md_es": "md-es/CZ/2009/CZ-761 -Investigation_report-01072009.md",
 "titulo_original": "Level crossing accident, 01/07/2009, Passive level crossing (protected with traffic sign only) in km 2.067 between Hodonin-statni hranice and Holic nad Moravou (Slovak Republic) stations (Czech Republic)",
 "ubicacion_original": "Passive level crossing (protected with traffic sign only) in km 2.067 between Hodonin-statni hranice and Holic nad Moravou (Slovak Republic) stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-892",
@@ -26033,7 +26076,8 @@
 "md_es": "md-es/UK/2009/091119_R312009_EdenValleyLoop_04072009.md",
 "titulo_original": "Other, 04/07/2009, Eden Valley, south of Carlisle on West Coast mainline (United Kingdom)",
 "ubicacion_original": "Eden Valley, south of Carlisle on West Coast mainline",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-771",
@@ -27693,7 +27737,8 @@
 "md_es": "md-es/NL/2009/rapport_Treinongeluk_Barendrecht_EN_ 24.09.2009.md",
 "titulo_original": "Trains collision, 24-9-2009, several lines parallel in this area: for freight transport; passangers transport; harbourrail-line; and seperated from the ohter lines: a high speed line (The Netherlands)",
 "ubicacion_original": "several lines parallel in this area: for freight transport; passangers transport; harbourrail-line; and seperated from the ohter lines: a high speed line",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-800",
@@ -28448,7 +28493,8 @@
 "md_es": "md-es/UK/2009/100923_R172010_Feltham_14112009.md",
 "titulo_original": "Track buckles, 14/11/2009, Between Feltham and Feltham Junction (United Kingdom)",
 "ubicacion_original": "Between Feltham and Feltham Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BE-803",
@@ -28900,7 +28946,8 @@
 "md_es": "md-es/UK/2009/100902_R152010_Whitehall_West_Jn_02122009.md",
 "titulo_original": "Accident to persons caused by RS in motion, 02/12/2009, Whitehall West Junction, Leeds. (United Kingdom)",
 "ubicacion_original": "Whitehall West Junction, Leeds.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FI-823",
@@ -30186,7 +30233,8 @@
 "md_es": "md-es/AT/2010/Vorfallanzeige_2010-01-28_Kollision_Z_663_mit_Gleisschotter.md",
 "titulo_original": "Trains collision with an obstacle, 28/01/2010, ÖBB-Strecke 13001 zwischen Pottenbrunn und Bf Linz Kleinmünchen, zwischen Bf Amstetten und Bf St. Peter-Seitenstetten. // ÖBB-Line 13001 between Pottenbrunn and station Linz Kleinmünchen, between station Amstetten and station St. Peter-Seitenstetten (Austria)",
 "ubicacion_original": "ÖBB-Strecke 13001 zwischen Pottenbrunn und Bf Linz Kleinmünchen, zwischen Bf Amstetten und Bf St. Peter-Seitenstetten. // ÖBB-Line 13001 between Pottenbrunn and station Linz Kleinmünchen, between station Amstetten and station St. Peter-Seitenstetten",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-1044",
@@ -30824,7 +30872,8 @@
 "md_es": "md-es/NL/2010/NL 20.02.2010 Rapport_metrobotsing.md",
 "titulo_original": "Trains collision, 2/20/2010, Amsterdam Wibautstraat (The Netherlands)",
 "ubicacion_original": "Amsterdam Wibautstraat",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-866",
@@ -33680,7 +33729,8 @@
 "md_es": "md-es/CZ/2010/Report-Olomouc-03072010.md",
 "titulo_original": "Trains collision, 03/07/2010, Station Olomouc main station, switch No. 9, km 205,248 (Czech Republic)",
 "ubicacion_original": "Station Olomouc main station, switch No. 9, km 205,248",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-935",
@@ -33794,7 +33844,8 @@
 "md_es": "md-es/DE/2010/Untersuchungsbericht Endfassung-10072010.md",
 "titulo_original": "Other, 2010-07-10, Bahnhof Bielefeld; Strecke Hannover - Hamm; (Germany)",
 "ubicacion_original": "Bahnhof Bielefeld; Strecke Hannover - Hamm;",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-990",
@@ -34399,7 +34450,8 @@
 "md_es": "md-es/DE/2010/Untersuchungsbericht 26072010.md",
 "titulo_original": "Train derailment, 26/07/2010, Bahnhof Falkenberg; Weiche W 214a (Germany)",
 "ubicacion_original": "Bahnhof Falkenberg; Weiche W 214a",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-983",
@@ -36576,7 +36628,8 @@
 "md_es": "md-es/PL/2010/Final_report_08112010-EN.md",
 "titulo_original": "Trains collision, 08/11/2010, Line No 006 km. point 175,170 station - Bialystok, switch No 7 (Poland)",
 "ubicacion_original": "Line No 006 km. point 175,170 station - Bialystok, switch No 7",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-1026",
@@ -36989,7 +37042,8 @@
 "md_es": "md-es/DE/2010/Untersuchuingsbericht Neustrelitz-28112010.md",
 "titulo_original": "Other, 28/11/2010, Strecke: Berlin - Rostock zwischen Neustrelitz und Krateburg (Germany)",
 "ubicacion_original": "Strecke: Berlin - Rostock zwischen Neustrelitz und Krateburg",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-1064",
@@ -39872,7 +39926,8 @@
 "md_es": "md-es/UK/2011/120322_R052012_Bromsgrove_06042011.md",
 "titulo_original": "Other, 06/04/2011, Between Bromsgrove and Stoke Works Junction. (United Kingdom)",
 "ubicacion_original": "Between Bromsgrove and Stoke Works Junction.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-1118",
@@ -41106,7 +41161,8 @@
 "md_es": "md-es/UK/2011/120523_R072012_Kentish_Town_26052011.md",
 "titulo_original": "Other, 26/05/2011, The RAIB is investigating an incident which took place between London St Pancras International (Low Level) and Kentish Town stations, on 26 May 2011. (United Kingdom)",
 "ubicacion_original": "The RAIB is investigating an incident which took place between London St Pancras International (Low Level) and Kentish Town stations, on 26 May 2011.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-1149",
@@ -41371,7 +41427,8 @@
 "md_es": "md-es/UK/2011/120530_R082012_Piccadilly_Gardens_05062011.md",
 "titulo_original": "Accident to persons caused by RS in motion, 05/06/2011, Piccadilly Gardens, in central Manchester (United Kingdom)",
 "ubicacion_original": "Piccadilly Gardens, in central Manchester",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-1182",
@@ -42717,7 +42774,8 @@
 "md_es": "md-es/UK/2011/120809_R172012_Althorpe_Park_18072011.md",
 "titulo_original": "Trains collision with an obstacle, 18/07/2011, Near Althorpe Park, Northamptonshire (United Kingdom)",
 "ubicacion_original": "Near Althorpe Park, Northamptonshire",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BG-1194",
@@ -44468,7 +44526,8 @@
 "md_es": "md-es/UK/2011/Balcombe_tunnel_23_09_2011_final_report.md",
 "titulo_original": "Other, 23/09/2011, Balcombe tunnel (United Kingdom)",
 "ubicacion_original": "Balcombe tunnel",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IT-1248",
@@ -46901,7 +46960,8 @@
 "md_es": "md-es/UK/2012/130520_R062013_Littleport_05012012.md",
 "titulo_original": "Other, 2012-01-05, Between Littleport & Ely North Junction (United Kingdom)",
 "ubicacion_original": "Between Littleport & Ely North Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "LV-1321",
@@ -49331,7 +49391,8 @@
 "md_es": "md-es/UK/2012/130912_R152013_Blatchbridge_Junction_19032012.md",
 "titulo_original": "Other, 19/03/2012, Blatchford Junction (United Kingdom)",
 "ubicacion_original": "Blatchford Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-2740",
@@ -51094,7 +51155,8 @@
 "md_es": "md-es/FI/2012/FI 22.05.2012 R2012_02_Report.md",
 "titulo_original": "Train derailment, 22-05-12, Riihimäki marshalling yard on 22 May 2012 and Kouvola marshalling yard on 28 June 2012 (Finland)",
 "ubicacion_original": "Riihimäki marshalling yard on 22 May 2012 and Kouvola marshalling yard on 28 June 2012",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-1419",
@@ -52369,7 +52431,8 @@
 "md_es": "md-es/FR/2012/Rapport_Lachapelle_Auzac_VF_04072012.md",
 "titulo_original": "Trains collision with an obstacle, 04/07/2012, Lachapelle-Auzac (France)",
 "ubicacion_original": "Lachapelle-Auzac",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-0104",
@@ -52407,7 +52470,8 @@
 "md_es": "md-es/HU/2012/HU 05.07.2012 2012_443_5.md",
 "titulo_original": "Trains collision, 7/5/2012, Budapest, Deli Railway Station (Hungary)",
 "ubicacion_original": "Budapest, Deli Railway Station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-0119",
@@ -53382,7 +53446,8 @@
 "md_es": "md-es/NO/2012/NO_21.08.2012_Evja.md",
 "titulo_original": "Level crossing near miss, 21/08/2012, Evja level crossing (Norway)",
 "ubicacion_original": "Evja level crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-2717",
@@ -53793,7 +53858,8 @@
 "md_es": "md-es/CZ/2012/ZZ_Blansko_Adamov_Brno_Malomerice_10092012.md",
 "titulo_original": "Train derailment, 10.9.2012, stations and open line among Blansko - Adamov - Brno Malomerice stations (Czech Republic)",
 "ubicacion_original": "stations and open line among Blansko - Adamov - Brno Malomerice stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-0289",
@@ -54764,7 +54830,8 @@
 "md_es": "md-es/CZ/2012/ZZ_kolin_Polabi 24.10.2012.md",
 "titulo_original": "Train derailment, 24/10/2012, Kolin - ZZN Polabí a. s., siding (Czech Republic)",
 "ubicacion_original": "Kolin - ZZN Polabí a. s., siding",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "SK-2034",
@@ -56677,7 +56744,8 @@
 "md_es": "md-es/UK/2013/140114_R012014_Motts_Lane_24012013.md",
 "titulo_original": "Level crossing accident, 24/01/2013, Motts Lane Footpath Crossing (United Kingdom)",
 "ubicacion_original": "Motts Lane Footpath Crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DK-5304",
@@ -57456,17 +57524,18 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": 50.2280139,
-"lng": 17.16214185,
-"metodo_geo": "linea_entre",
+"lat": 50.22999,
+"lng": 17.14004,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Jeseník y Lipová Lázně",
+"geo_nota": "pk 31.78 km en la línea Mikulovice st. hr–Hanušovice (48.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2013/ZZ_Jesenik_Lipova_Lazne-24022013.md",
 "titulo_original": "Broken wheels, 2/24/2013, open line between Jesenik and Lipova Lazne stations (Czech Republic)",
 "ubicacion_original": "open line between Jesenik and Lipova Lazne stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "CZ-2052",
@@ -58214,17 +58283,18 @@
 ],
 "n_recomendaciones": 4,
 "url_pdf": null,
-"lat": 48.9283914,
-"lng": 13.7969138,
-"metodo_geo": "linea_entre",
+"lat": 49.18638,
+"lng": 13.8927,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Lenora y Lenora",
+"geo_nota": "pk 61.796 km en la línea Strakonice–Volary (71.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2013/Final_report_Lenora_01042013.md",
 "titulo_original": "Level crossing accident, 1.4.2013, Open line between Lenora station and Lenora stop. (Czech Republic)",
 "ubicacion_original": "Open line between Lenora station and Lenora stop.",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "FI-2207",
@@ -59540,7 +59610,8 @@
 "md_es": "md-es/UK/2013/140512_R102014_Balnamore_31052013.md",
 "titulo_original": "Level crossing near miss, 5/31/2013, Balnamore, Northern Ireland (United Kingdom)",
 "ubicacion_original": "Balnamore, Northern Ireland",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DK-5121",
@@ -59995,7 +60066,8 @@
 "md_es": "md-es/CZ/2013/ZZ_DP_Brno_final_report_20062013.md",
 "titulo_original": "Train derailment, 20.6.2013, Brno - Stara Osada (Czech Republic)",
 "ubicacion_original": "Brno - Stara Osada",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-2419",
@@ -60182,7 +60254,8 @@
 "md_es": "md-es/FR/2013/FR 26.06.2013-Rapport_Lyon_VF.md",
 "titulo_original": "Train derailment, 26/06/2013, Lyon Guillotière (France)",
 "ubicacion_original": "Lyon Guillotière",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-2521",
@@ -60633,7 +60706,8 @@
 "md_es": "md-es/UK/2013/140327_R062014_Buttington_Hall_16072013.md",
 "titulo_original": "Level crossing accident, 7/16/2013, Buttington Hall (United Kingdom)",
 "ubicacion_original": "Buttington Hall",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-2507",
@@ -61237,7 +61311,8 @@
 "md_es": "md-es/IE/2013/IE 10.08.2013 2014R003_WSF_DART_doors.md",
 "titulo_original": "Wrong-side signalling failure, 10-08-13, Salthill Dart Station (Ireland)",
 "ubicacion_original": "Salthill Dart Station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-2602",
@@ -61691,7 +61766,8 @@
 "md_es": "md-es/UK/2013/UK 27.08.2013 Inv_Report___Pdf_27082013.md",
 "titulo_original": "Train derailment, 8/27/2013, Stoke Lane level crossing (United Kingdom)",
 "ubicacion_original": "Stoke Lane level crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-2869",
@@ -62889,7 +62965,8 @@
 "md_es": "md-es/HU/2013/HU 18.10.2013 2013-892-5-zj.md",
 "titulo_original": "Level crossing accident, 18-10-13, Between Meglod and Rakoshegy station (Hungary)",
 "ubicacion_original": "Between Meglod and Rakoshegy station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IT-2903",
@@ -63119,7 +63196,8 @@
 "md_es": "md-es/UK/2013/140821_R182014_Barratts_Lane_29102013.md",
 "titulo_original": "Level crossing accident, 29/10/2013, Barratts Lane FPC (United Kingdom)",
 "ubicacion_original": "Barratts Lane FPC",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-3343",
@@ -64246,7 +64324,8 @@
 "md_es": "md-es/IE/2013/IE 31.12.2013 2014R006_Waterford_Rockfall.md",
 "titulo_original": "Other event, 31-12-13, Waterford Central Rail Station Ireland (Ireland)",
 "ubicacion_original": "Waterford Central Rail Station Ireland",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-3174",
@@ -64545,7 +64624,8 @@
 "md_es": "md-es/IT/2014/IT 17.01.2014 FINAL_REPORT.md",
 "titulo_original": "Trains collision with an obstacle, 1/17/2014, Line Genova - Ventimiglia, Andora - Cervo (Italy)",
 "ubicacion_original": "Line Genova - Ventimiglia, Andora - Cervo",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-3202",
@@ -64998,7 +65078,8 @@
 "md_es": "md-es/CZ/2014/04.02.2014 ZZ_Jindrichov_ve_Slezsku.md",
 "titulo_original": "Trains collision with an obstacle, 04/02/2014, Open line between Jindrichov ve Slezsku state border and Jindrichov ve Slezsku stations (Czech Republic)",
 "ubicacion_original": "Open line between Jindrichov ve Slezsku state border and Jindrichov ve Slezsku stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-3430",
@@ -65375,7 +65456,8 @@
 "md_es": "md-es/DE/2014/DE 28.02.2014 Untersuchungsbericht.md",
 "titulo_original": "Level crossing accident, 28/02/2014, Forchheim Trubbachbrücke Abzw - Ebermannstadt (Germany)",
 "ubicacion_original": "Forchheim Trubbachbrücke Abzw - Ebermannstadt",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-3386",
@@ -65527,7 +65609,8 @@
 "md_es": "md-es/CZ/2014/ZZ_DP_Ostrava_10.03.2014.md",
 "titulo_original": "Trains collision, 10/03/2014, The City of Ostrava, Nova Hut (Czech Republic)",
 "ubicacion_original": "The City of Ostrava, Nova Hut",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-3428",
@@ -65780,17 +65863,18 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": 49.69082345,
-"lng": 15.658161549999999,
-"metodo_geo": "linea_entre",
+"lat": 49.93491,
+"lng": 15.80434,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Rozsochatec y Chotěboř",
+"geo_nota": "pk 16.388 km en la línea Havlíčkův Brod–Pardubice-Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2014/ZZ_Chotebor 24.03.2014.md",
 "titulo_original": "Level crossing accident, 24/03/2014, Open line between Rozsochatec and Chotebor stations (Czech Republic)",
 "ubicacion_original": "Open line between Rozsochatec and Chotebor stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "HU-4468",
@@ -65941,7 +66025,8 @@
 "md_es": "md-es/UK/2014/UK 02.04.2014 Angerstein.md",
 "titulo_original": "Train derailment, 02-04-14, Angerstein Junction (United Kingdom)",
 "ubicacion_original": "Angerstein Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-3535",
@@ -65979,7 +66064,8 @@
 "md_es": "md-es/HU/2014/HU 06.04.2014 2014-0343-5_ZJ_alairva.md",
 "titulo_original": "Train derailment, 06-04-14, Budapest Ferencváros (Hungary)",
 "ubicacion_original": "Budapest Ferencváros",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IT-3518",
@@ -66543,7 +66629,8 @@
 "md_es": "md-es/CZ/2014/30.04.2014 ZZ_Kyjov.md",
 "titulo_original": "Level crossing accident, 4/30/2014, open line between Kyjov and VlkoÅ¡ stations (Czech Republic)",
 "ubicacion_original": "open line between Kyjov and VlkoÅ¡ stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-3612",
@@ -67146,7 +67233,8 @@
 "md_es": "md-es/HR/2014/HR 02.06.2014 KI_Kuka&.md",
 "titulo_original": "Trains collision with an obstacle, 02-06-14, Kukaca - Gornja Dubrava (Croatia)",
 "ubicacion_original": "Kukaca - Gornja Dubrava",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-3798",
@@ -67259,7 +67347,8 @@
 "md_es": "md-es/HU/2014/HU 07.06.2014 2014-0558-5_Svabhegy.md",
 "titulo_original": "Train derailment, 07-06-14, Budapest, Svábhegy (Hungary)",
 "ubicacion_original": "Budapest, Svábhegy",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IE-5195",
@@ -68054,7 +68143,8 @@
 "md_es": "md-es/HR/2014/HR 11.07.2014 KI_Ma&.md",
 "titulo_original": "Train derailment, 11-07-14, Novi Marof - BudinÅ¡cina (Croatia)",
 "ubicacion_original": "Novi Marof - BudinÅ¡cina",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BG-3959",
@@ -70122,7 +70212,8 @@
 "md_es": "md-es/DE/2014/DE-4697.md",
 "titulo_original": "Fire in RS, 28-09-14, Laurenburg (Germany)",
 "ubicacion_original": "Laurenburg",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-4293",
@@ -70501,7 +70592,8 @@
 "md_es": "md-es/UK/2014/UK 26.10.2014 Watford.md",
 "titulo_original": "Trains collision with an obstacle, 26-10-14, Watford Tunnels (United Kingdom)",
 "ubicacion_original": "Watford Tunnels",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4385",
@@ -71255,7 +71347,8 @@
 "md_es": "md-es/CZ/2014/CZ 16.11.2014 ZZ.md",
 "titulo_original": "Trains collision with an obstacle, 16-11-14, HruÅ¡ovany u Brna station (Czech Republic)",
 "ubicacion_original": "HruÅ¡ovany u Brna station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-4628",
@@ -71634,7 +71727,8 @@
 "md_es": "md-es/CZ/2013/CZ 11.10.2013 Final_report___Karlov_pod_Jestedem.md",
 "titulo_original": "Train derailment, 01-12-14, Pacejov - HoraÅ¾dovice predmestí (Czech Republic)",
 "ubicacion_original": "Pacejov - HoraÅ¾dovice predmestí",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-0008",
@@ -71861,7 +71955,8 @@
 "md_es": "md-es/FR/2014/FR 09.12.2014 Rapport_BEATT_2014-014.md",
 "titulo_original": "Level crossing event, 09-12-14, Montauban (France)",
 "ubicacion_original": "Montauban",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-0053",
@@ -72048,7 +72143,8 @@
 "md_es": "md-es/HU/2014/HU 16.12.2014 2014_1357_FR.md",
 "titulo_original": "Spad, 16-12-14, Budapest, Rákosrendezo station (Hungary)",
 "ubicacion_original": "Budapest, Rákosrendezo station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-4615",
@@ -72461,7 +72557,8 @@
 "md_es": "md-es/HU/2014/HU 30.12.2014 2014-1413-5_alairva.md",
 "titulo_original": "Train derailment, 30-12-14, Budapest, Móricz Zsigmond körtér (Hungary)",
 "ubicacion_original": "Budapest, Móricz Zsigmond körtér",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DK-5308",
@@ -72839,7 +72936,8 @@
 "md_es": "md-es/HU/2015/HU 19.01.2015 2015-0065-5_alairva.md",
 "titulo_original": "Train derailment, 19-01-15, Budapest, Lehel tér (Hungary)",
 "ubicacion_original": "Budapest, Lehel tér",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-4710",
@@ -73063,7 +73161,8 @@
 "md_es": "md-es/UK/2015/UK 30.01.2015 Inv.md",
 "titulo_original": "Fire in RS, 30-01-15, Between Windsor & Eton Riverside and Dachet (United Kingdom)",
 "ubicacion_original": "Between Windsor & Eton Riverside and Dachet",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4743",
@@ -74353,7 +74452,8 @@
 "md_es": "md-es/CZ/2015/CZ 28.03.2015 ZZ.md",
 "titulo_original": "Trains collision, 28-03-15, between stations Velké Å½ernoseky and Litomerice dolní nádraÅ¾í (Czech Republic)",
 "ubicacion_original": "between stations Velké Å½ernoseky and Litomerice dolní nádraÅ¾í",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-4825",
@@ -75105,7 +75205,8 @@
 "md_es": "md-es/CZ/2015/CZ 04.05.2015 ZZ.md",
 "titulo_original": "Trains collision with an obstacle, 04-05-15, HanuÅ¡ovice station (Czech Republic)",
 "ubicacion_original": "HanuÅ¡ovice station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4782",
@@ -75217,7 +75318,8 @@
 "md_es": "md-es/DE/2015/DE-4783 - 179_Willroth_-_Siegburg_Bonn.md",
 "titulo_original": "Trains collision with an obstacle, 6/5/2015, Üst Willroth – Bf Siegburg/Bonn",
 "ubicacion_original": "Üst Willroth – Bf Siegburg/Bonn",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-4777",
@@ -75370,7 +75472,8 @@
 "md_es": "md-es/UK/2015/UK 12.05.2015 Market.md",
 "titulo_original": "Accident to persons caused by RS in motion, 12-05-15, Market Street (United Kingdom)",
 "ubicacion_original": "Market Street",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-4844",
@@ -75408,7 +75511,8 @@
 "md_es": "md-es/UK/2015/UK 14.05.2015 Inv.md",
 "titulo_original": "Level crossing accident, 14-05-15, Oakwood Farm UWC (United Kingdom)",
 "ubicacion_original": "Oakwood Farm UWC",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-4786",
@@ -75974,7 +76078,8 @@
 "md_es": "md-es/UK/2015/UK 03.06.2015 Angerstein.md",
 "titulo_original": "Train derailment, 03-06-15, Angerstein Junction (United Kingdom)",
 "ubicacion_original": "Angerstein Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-4800",
@@ -76199,7 +76304,8 @@
 "md_es": "md-es/CZ/2015/CZ 29.06.2015 ZZ.md",
 "titulo_original": "Train derailment, 29-06-15, Hranice na Morave - DrahotuÅ¡e (Czech Republic)",
 "ubicacion_original": "Hranice na Morave - DrahotuÅ¡e",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4807",
@@ -76761,7 +76867,8 @@
 "md_es": "md-es/HR/2015/HR 10.07.2015 KI.md",
 "titulo_original": "Level crossing event, 10-07-15, Å vogari (Croatia)",
 "ubicacion_original": "Å vogari",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PL-4826",
@@ -76836,7 +76943,8 @@
 "md_es": "md-es/CZ/2015/CZ 14.07.2015 ZZ.md",
 "titulo_original": "Trains collision with an obstacle, 14-07-15, Praha Masarykovo nádraÅ¾í station (Czech Republic)",
 "ubicacion_original": "Praha Masarykovo nádraÅ¾í station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-4835",
@@ -77287,7 +77395,8 @@
 "md_es": "md-es/UK/2015/UK 01.08.2015 Inv-2.md",
 "titulo_original": "Trains collision, 01-08-15, Logan, East Ayreshire, Scotland (United Kingdom)",
 "ubicacion_original": "Logan, East Ayreshire, Scotland",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4876",
@@ -77400,7 +77509,8 @@
 "md_es": "md-es/CZ/2015/CZ 04.08.2015 ZZ.md",
 "titulo_original": "Trains collision, 04-08-15, HoraÅ¾dovice predmestí station (Czech Republic)",
 "ubicacion_original": "HoraÅ¾dovice predmestí station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4877",
@@ -78005,7 +78115,8 @@
 "md_es": "md-es/CZ/2015/CZ 07.09.2015 ZZ.md",
 "titulo_original": "Level crossing accident, 07-09-15, Å luknov (Czech Republic)",
 "ubicacion_original": "Å luknov",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-4891",
@@ -78231,7 +78342,8 @@
 "md_es": "md-es/UK/2015/UK 11.09.2015 Fletton.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 11-09-15, Fletton junction, Peterborough (United Kingdom)",
 "ubicacion_original": "Fletton junction, Peterborough",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-4952",
@@ -78799,7 +78911,8 @@
 "md_es": "md-es/NO/2015/N0 05.10.2015 2016-05.md",
 "titulo_original": "Runaway, 05-10-15, Nyland workshop to Alnabru shunting yard (Norway)",
 "ubicacion_original": "Nyland workshop to Alnabru shunting yard",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-4898",
@@ -79669,7 +79782,8 @@
 "md_es": "md-es/UK/2015/UK 03.11.2015 Reading_Ruscombe.md",
 "titulo_original": "Spad, 03-11-15, Ruscombe Junction (United Kingdom)",
 "ubicacion_original": "Ruscombe Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-4935",
@@ -80158,7 +80272,8 @@
 "md_es": "md-es/HU/2015/HU 19.11.2015 2015-1234-5_zj.md",
 "titulo_original": "Train derailment, 19-11-15, Hatvan-Rendezo (Hungary)",
 "ubicacion_original": "Hatvan-Rendezo",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-4948",
@@ -81555,7 +81670,8 @@
 "md_es": "md-es/UK/2016/Knockmore_04022016.md",
 "titulo_original": "Trains collision with an obstacle, 04-02-16, Knockmore Junction (United Kingdom)",
 "ubicacion_original": "Knockmore Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-4986",
@@ -81742,7 +81858,8 @@
 "md_es": "md-es/UK/2016/UK 14.02.2016 R212016_Barrow_upon_Soar.md",
 "titulo_original": "Trains collision with an obstacle, 14-02-16, Barrow-on-Soar (United Kingdom)",
 "ubicacion_original": "Barrow-on-Soar",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BE-5182",
@@ -81892,7 +82009,8 @@
 "md_es": "md-es/DE/2016/Untersuchungsbericht-23022016,_Pinneberg - Hamburg-Eidelstedt.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 23-02-16, Pinneberg - Hamburg-Eidelstedt (Germany)",
 "ubicacion_original": "Pinneberg - Hamburg-Eidelstedt",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NL-5022",
@@ -81968,7 +82086,8 @@
 "md_es": "md-es/UK/2016/UK 23.02.2016 R232016_Grimston_Lane.md",
 "titulo_original": "Level crossing accident, 23-02-16, Grimston Lane level crossing (United Kingdom)",
 "ubicacion_original": "Grimston Lane level crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-5046",
@@ -82647,7 +82766,8 @@
 "md_es": "md-es/HU/2016/HU 31.03.2016 2016-0363-5_zj.md",
 "titulo_original": "Train derailment, 31-03-16, Budapest, Fovám tér (Hungary)",
 "ubicacion_original": "Budapest, Fovám tér",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5072",
@@ -82761,7 +82881,8 @@
 "md_es": "md-es/UK/2016/UK 10.04.2016 R042017_170314_Hockham_Road.md",
 "titulo_original": "Level crossing accident, 10-04-16, Hockham Road level crossing near Thetford, Norfolk (United Kingdom)",
 "ubicacion_original": "Hockham Road level crossing near Thetford, Norfolk",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BG-5073",
@@ -84151,7 +84272,8 @@
 "md_es": "md-es/UK/2016/UK 24.06.2016 R052017_170323_Shawford.md",
 "titulo_original": "Accident to persons caused by RS in motion, 24-06-16, Shawford Junction (United Kingdom)",
 "ubicacion_original": "Shawford Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5113",
@@ -84189,7 +84311,8 @@
 "md_es": "md-es/CZ/2016/CZ 25.06.2016 ZZ Brno hl. n.md",
 "titulo_original": "Trains collision, 25-06-16, Brno hl. n. station (Czech Republic)",
 "ubicacion_original": "Brno hl. n. station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-5104",
@@ -85643,17 +85766,18 @@
 ],
 "n_recomendaciones": 3,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 48.91492,
+"lng": 17.33302,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 4.982 km en la línea Strážnice–Veselí nad Moravou (7.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.46 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2016/CZ 13.09.2016 20160913_DI_Vnorovy.md",
 "titulo_original": "Level crossing accident, 13-09-16, active level crossing No. P8139 between StráÅ¾nice and Vnorovy (Czech Republic)",
 "ubicacion_original": "active level crossing No. P8139 between StráÅ¾nice and Vnorovy",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "BG-5167",
@@ -86107,7 +86231,8 @@
 "md_es": "md-es/UK/2016/UK 05.10.2016 R142017_171026_Alice_Holt.md",
 "titulo_original": "Level crossing accident, 05-10-16, Alice Holt footpath crossing (United Kingdom)",
 "ubicacion_original": "Alice Holt footpath crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-5350",
@@ -86972,7 +87097,8 @@
 "md_es": "md-es/UK/2016/UK 09.11.2016 R182017_171207_Sandilands.md",
 "titulo_original": "Train derailment, 09-11-16, Sandilands (United Kingdom)",
 "ubicacion_original": "Sandilands",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DK-5651",
@@ -87680,7 +87806,8 @@
 "md_es": "md-es/UK/2016/UK 22.12.2016 R132017_170927_Woodbourn_Road.md",
 "titulo_original": "Accident to persons caused by RS in motion, 22-12-16, Woodbourn Road Tram Stop (United Kingdom)",
 "ubicacion_original": "Woodbourn Road Tram Stop",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-5224",
@@ -88475,7 +88602,8 @@
 "md_es": "md-es/CZ/2017/CZ 24.01.2017 ZZ.md",
 "titulo_original": "Train derailment, 24-01-17, Velký Å enov operating control point (Czech Republic)",
 "ubicacion_original": "Velký Å enov operating control point",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5246",
@@ -88814,7 +88942,8 @@
 "md_es": "md-es/DE/2017/DE-5346 - Interim Statement -06_Zwischenbericht_Muenchen_Riem_Ubf.md",
 "titulo_original": "Train derailment, 06-02-17, München-Riem Ubf (Germany)",
 "ubicacion_original": "Bft München-Riem Ubf",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5272",
@@ -89404,17 +89533,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.21017,
+"lng": 15.80866,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 23.066 km en la línea Pardubice hl. n–Jaroměř (40.8 km de vía); dirección A (primer extremo); ancla Hradec Králové hlavní nádraží a 0.5 km; proyección a la vía a 0.00 km",
 "lugar_tipo": "estacion",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2017/CZ 01.03.2017 ZZ Hradec Kralove.md",
 "titulo_original": "Trains collision, 01-03-17, Hradec Králové station (Czech Republic)",
 "ubicacion_original": "Hradec Králové station",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "alta"
 },
 {
 "id": "IT-5276",
@@ -89639,7 +89769,8 @@
 "md_es": "md-es/NO/2017/NO 11.03.2017 2017-08 Dallerud.md",
 "titulo_original": "Trains collision with an obstacle, 11-03-17, Dallerud (Norway)",
 "ubicacion_original": "Dallerud",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "EE-5277",
@@ -90356,7 +90487,8 @@
 "md_es": "md-es/CZ/2017/CZ 04.04.2017 20170404_DI_Usti_sever.md",
 "titulo_original": "Trains collision, 04-04-17, Ústí nad Labem hlavní nádraÅ¾í station, district north (Czech Republic)",
 "ubicacion_original": "Ústí nad Labem hlavní nádraÅ¾í station, district north",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HR-5324",
@@ -91639,7 +91771,8 @@
 "md_es": "md-es/UK/2017/UK 01.06.2017 R072018_180521_Trenos.pd_.md",
 "titulo_original": "Level crossing accident, 01-06-17, Trenos Footpath Crossing (United Kingdom)",
 "ubicacion_original": "Trenos Footpath Crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5348",
@@ -92089,7 +92222,8 @@
 "md_es": "md-es/NO/2017/N0 18.06.2017 2018-05 Stavanger.md",
 "titulo_original": "Trains collision, 18-06-17, Stavanger shunting yard (Norway)",
 "ubicacion_original": "Stavanger shunting yard",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5392",
@@ -92127,7 +92261,8 @@
 "md_es": "md-es/UK/2017/UK 22.06.2017 180130_R022018_South_Devon_Railway.md",
 "titulo_original": "Other event, 22-06-17, South Devon Railway (United Kingdom)",
 "ubicacion_original": "South Devon Railway",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-5382",
@@ -92693,7 +92828,8 @@
 "md_es": "md-es/CZ/2017/CZ 19.07.2017 20180118_DI_Cejl.md",
 "titulo_original": "Trains collision, 19-07-17, Cejl street (Czech Republic)",
 "ubicacion_original": "Cejl street",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5394",
@@ -92768,7 +92904,8 @@
 "md_es": "md-es/CZ/2017/CZ 25.07.2017 20180312_DI_Vracov.md",
 "titulo_original": "Level crossing accident, 25-07-17, between VlkoÅ¡ and Bzenec stations (Czech Republic)",
 "ubicacion_original": "between VlkoÅ¡ and Bzenec stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-5443",
@@ -93295,7 +93432,8 @@
 "md_es": "md-es/CZ/2017/CZ 12.08.2017 20181121_DI_Mostek.md",
 "titulo_original": "Trains collision with an obstacle, 12-08-17, Open line between Mostek and Bílá TremeÅ¡ná stations (Czech Republic)",
 "ubicacion_original": "Open line between Mostek and Bílá TremeÅ¡ná stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-5435",
@@ -93410,7 +93548,8 @@
 "md_es": "md-es/UK/2017/UK 15.08.2017 R192018_181119_Waterloo.md",
 "titulo_original": "Trains collision, 15-08-17, Waterloo (United Kingdom)",
 "ubicacion_original": "Waterloo",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5407",
@@ -93853,17 +93992,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.140798399999994,
-"lng": 13.861033599999999,
-"metodo_geo": "linea_entre",
+"lat": 48.94534,
+"lng": 13.81625,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Volyně y Čkyně",
+"geo_nota": "pk 12.623 km en la línea Strakonice–Volary (71.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2017/CZ 27.08.2017 20180118_DI_Volyne.md",
 "titulo_original": "Trains collision with an obstacle, 27-08-17, open line between Volyne and Ckyne operational control points, in the area of level crossing No. 964, km 12,623. (Czech Republic)",
 "ubicacion_original": "open line between Volyne and Ckyne operational control points, in the area of level crossing No. 964, km 12,623.",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "PL-5422",
@@ -94340,17 +94480,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.5966,
+"lng": 17.27684,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 0.58 km en la línea Opava východ–Olomouc hl. n (116.2 km de vía); dirección B (segundo extremo); ancla Olomouc hlavní nádraží a 0.4 km; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2017/CZ 20.09.2017 ZZ Olomouc hl. n.md",
 "titulo_original": "Level crossing accident, 20-09-17, open line between Bystrovany - Olomouc hl. n. stations (Czech Republic)",
 "ubicacion_original": "open line between Bystrovany - Olomouc hl. n. stations",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "alta"
 },
 {
 "id": "BE-5444",
@@ -96069,17 +96210,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.422261000000006,
-"lng": 14.882048050000002,
-"metodo_geo": "linea_entre",
+"lat": 49.31448,
+"lng": 15.31279,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Obrataň y Chýnov",
+"geo_nota": "pk 47.208 km en la línea Horní Cerekev–Tábor (48.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.22 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2017/CZ 22.11.2017 20180516_DI_Obratan_Chynov.md",
 "titulo_original": "Level crossing accident, 22-11-17, active level crossing No. P6382 between Obratan and Chýnov stations (Czech Republic)",
 "ubicacion_original": "active level crossing No. P6382 between Obratan and Chýnov stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "NO-5550",
@@ -96342,7 +96484,8 @@
 "md_es": "md-es/CH/2017/CH 29.11.2017 2017112902_SB_Basel.md",
 "titulo_original": "Train derailment, 29-11-17, Basel (Switzerland)",
 "ubicacion_original": "Basel",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "ES-5840",
@@ -96456,7 +96599,8 @@
 "md_es": "md-es/HU/2017/HU 30.11.2017 2017-1544-5_zj.md",
 "titulo_original": "Train derailment, 30-11-17, Budapest, Közvágóhíd (Hungary)",
 "ubicacion_original": "Budapest, Közvágóhíd",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5517",
@@ -96719,7 +96863,8 @@
 "md_es": "md-es/CZ/2017/CZ 08.12.2017 20180514_DI_Plzen.md",
 "titulo_original": "Train derailment, 08-12-17, Plzen hl. n. station (Czech Republic)",
 "ubicacion_original": "Plzen hl. n. station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-5554",
@@ -96945,7 +97090,8 @@
 "md_es": "md-es/UK/2017/UK 15.12.2017 R152018_180910_Radford_Road.md",
 "titulo_original": "Accident to persons caused by RS in motion, 15-12-17, Radford Road tram stop (United Kingdom)",
 "ubicacion_original": "Radford Road tram stop",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-5553",
@@ -97312,17 +97458,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.8771936,
-"lng": 13.977040599999999,
-"metodo_geo": "linea_entre",
+"lat": 49.84372,
+"lng": 13.97388,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Lochovice y Zdice",
+"geo_nota": "pk 94.654 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 04.01.2018 ZZ Lochovice.md",
 "titulo_original": "Level crossing accident, 04-01-18, open line between Lochovice and Zdice stations (Czech Republic)",
 "ubicacion_original": "open line between Lochovice and Zdice stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "CZ-5566",
@@ -97536,17 +97683,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.08178,
+"lng": 16.75603,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 2.957 km en la línea Štíty–Dolní Lipka (16.4 km de vía); dirección B (segundo extremo); ancla Králíky a 0.1 km; proyección a la vía a 0.00 km",
 "lugar_tipo": "estacion",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 11.01.2018 20181022_Kraliky.md",
 "titulo_original": "Train derailment, 11-01-18, Králíky operating control point (Czech Republic)",
 "ubicacion_original": "Králíky operating control point",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "alta"
 },
 {
 "id": "UK-5593",
@@ -97622,7 +97770,8 @@
 "md_es": "md-es/CZ/2018/CZ 14.01.2018 ZZ-1.md",
 "titulo_original": "Level crossing accident, 14-01-18, open line between Zajecí and Å akvice stations (Czech Republic)",
 "ubicacion_original": "open line between Zajecí and Å akvice stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-5596",
@@ -97884,7 +98033,8 @@
 "md_es": "md-es/UK/2018/R102018_180807_Loch_Eilt_22012018.md",
 "titulo_original": "Train derailment, 22-01-18, Loch Eilt (United Kingdom)",
 "ubicacion_original": "Loch Eilt",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-5605",
@@ -97959,7 +98109,8 @@
 "md_es": "md-es/CZ/2018/CZ 24.01.2018 20180809_DI_Brvany.md",
 "titulo_original": "Level crossing accident, 24-01-18, level crossing No. P2158 between LeneÅ¡ice and Brvany stations (Czech Republic)",
 "ubicacion_original": "level crossing No. P2158 between LeneÅ¡ice and Brvany stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IT-5584",
@@ -98262,7 +98413,8 @@
 "md_es": "md-es/HU/2018/HU-5984 - 2018-0123-5_zj_alairt.md",
 "titulo_original": "Train derailment, 04-02-18, Budapest, Határ út vá. (Hungary)",
 "ubicacion_original": "Budapest, Határ út vá.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PT-5606",
@@ -98901,7 +99053,8 @@
 "md_es": "md-es/UK/2018/UK 21.02.2018 R132018_180828_Pelaw.md",
 "titulo_original": "Accident to persons caused by RS in motion, 21-02-18, Pelaw Chord (United Kingdom)",
 "ubicacion_original": "Pelaw Chord",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "FR-5704",
@@ -99166,7 +99319,8 @@
 "md_es": "md-es/NO/2018/NO 02.03.2018 2019-01 Alna.md",
 "titulo_original": "Accident to persons caused by RS in motion, 02-03-18, Alna holdeplass (Norway)",
 "ubicacion_original": "Alna holdeplass",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5635",
@@ -99391,7 +99545,8 @@
 "md_es": "md-es/UK/2018/UK 11.03.2018 R202018_181218_South_Hampstead.md",
 "titulo_original": "Accident to persons caused by RS in motion, 11-03-18, Primrose Hill (United Kingdom)",
 "ubicacion_original": "Primrose Hill",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-5634",
@@ -100204,17 +100359,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.81440325,
-"lng": 13.98089675,
-"metodo_geo": "linea_entre",
+"lat": 49.78755,
+"lng": 13.9797,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Lochovice y Jince",
+"geo_nota": "pk 87.595 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 23.04.2018 ZZ Rejkovice - Jince.md",
 "titulo_original": "Level crossing accident, 23-04-18, level crossing No. P552 between Lochovice and Jince stations (Czech Republic)",
 "ubicacion_original": "level crossing No. P552 between Lochovice and Jince stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "BE-5775",
@@ -100475,7 +100631,8 @@
 "md_es": "md-es/CZ/2018/CZ 03.05.2018 20190614_Kremze.md",
 "titulo_original": "Trains collision, 03-05-18, open line between KremÅ¾e and BorÅ¡ov nad Vltavou stations (Czech Republic)",
 "ubicacion_original": "open line between KremÅ¾e and BorÅ¡ov nad Vltavou stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BG-5666",
@@ -100813,7 +100970,8 @@
 "md_es": "md-es/CZ/2018/CZ 23.05.2018 20181116_Nova_Ves.md",
 "titulo_original": "Train derailment, 23-05-18, open line between Panský operating control point and MikuláÅ¡ovice dolní nádraÅ¾í station (Czech Republic)",
 "ubicacion_original": "open line between Panský operating control point and MikuláÅ¡ovice dolní nádraÅ¾í station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IT-5700",
@@ -101076,7 +101234,8 @@
 "md_es": "md-es/CZ/2018/CZ 28.05.2018 20190108_Usti_nad_Labem.md",
 "titulo_original": "Spad, 28-05-18, Ústí nad Labem hl. n. station (Czech Republic)",
 "ubicacion_original": "Ústí nad Labem hl. n. station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-5691",
@@ -101590,17 +101749,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.81440325,
-"lng": 13.98089675,
-"metodo_geo": "linea_entre",
+"lat": 49.78401,
+"lng": 13.98237,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Lochovice y Jince",
+"geo_nota": "pk 87.149 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 11.06.2018 20190226_Rejkovice_Jince.md",
 "titulo_original": "Level crossing accident, 11-06-18, open line between Lochovice and Jince stations (Czech Republic)",
 "ubicacion_original": "open line between Lochovice and Jince stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "HU-5687",
@@ -101638,7 +101798,8 @@
 "md_es": "md-es/HU/2018/HU 11.06.2018 2018-0679-5_zj.md",
 "titulo_original": "Runaway, 11-06-18, Miskolc (Hungary)",
 "ubicacion_original": "Miskolc",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PL-5692",
@@ -102578,7 +102739,8 @@
 "md_es": "md-es/CZ/2018/CZ 20.07.2018 ZZ Brno hl. n.md",
 "titulo_original": "Trains collision, 20-07-18, open line between Chrást u Plzne and Plzen hlavní nádraÅ¾í stations (Czech Republic)",
 "ubicacion_original": "open line between Chrást u Plzne and Plzen hlavní nádraÅ¾í stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5748",
@@ -102795,17 +102957,18 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": 49.28029655,
-"lng": 14.13730325,
-"metodo_geo": "linea_entre",
+"lat": 49.27387,
+"lng": 14.14046,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Písek y Putim",
+"geo_nota": "pk 10.934 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 31.07.2018 20190503_Pisek_Putim.md",
 "titulo_original": "Level crossing accident, 31-07-18, open line between Písek and Putim stations (Czech Republic)",
 "ubicacion_original": "open line between Písek and Putim stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "CZ-5726",
@@ -104218,17 +104381,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.24004,
+"lng": 14.33763,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 3.30359 km en la línea Chvatěruby–Úžice (3.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 24.09.2018 20190604_Chvateruby_Uzice.md",
 "titulo_original": "Train derailment, 24-09-18, open line between Chvateruby and ÚÅ¾ice stations (Czech Republic)",
 "ubicacion_original": "open line between Chvateruby and ÚÅ¾ice stations",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "RO-5776",
@@ -104601,7 +104765,8 @@
 "md_es": "md-es/UK/2018/UK 19.10.2018 R102019_190801_Sandy.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 19-10-18, Sandy Hill Junction (United Kingdom)",
 "ubicacion_original": "Sandy Hill Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HR-5799",
@@ -104676,7 +104841,8 @@
 "md_es": "md-es/NO/2018/NO 21.10.2018 2019-08 Auma.md",
 "titulo_original": "Runaway, 21-10-18, Auma siding, Rørosbanen (Norway)",
 "ubicacion_original": "Auma siding, Rørosbanen",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5787",
@@ -104853,17 +105019,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 50.59752,
-"lng": 15.120384399999999,
-"metodo_geo": "linea_entre",
+"lat": 50.34178,
+"lng": 15.91009,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Turnov y Doubí u Turnova",
+"geo_nota": "pk 114.188 km en la línea Jaroměř–Liberec (114.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 05.11.2018 20190611_Doubi_Turnov.md",
 "titulo_original": "Level crossing accident, 05-11-18, Open line between Turnov station and Doubí u Turnova railway stop (Czech Republic)",
 "ubicacion_original": "Open line between Turnov station and Doubí u Turnova railway stop",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "UK-5853",
@@ -105649,7 +105816,8 @@
 "md_es": "md-es/CZ/2018/CZ 11.12.2018 ZZ_Karlovy_Vary.md",
 "titulo_original": "Trains collision, 11-12-18, Karlovy Vary dolní nádraÅ¾í station (Czech Republic)",
 "ubicacion_original": "Karlovy Vary dolní nádraÅ¾í station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-5866",
@@ -105752,17 +105920,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.8776139,
-"lng": 16.472017700000002,
-"metodo_geo": "linea_entre",
+"lat": 49.88011,
+"lng": 16.47042,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Třebovice v Čechách y Česká Třebová",
+"geo_nota": "pk 2.737 km en la línea Přerov–Česká Třebová (87.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.62 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2018/CZ 13.12.2018 20190730_Trebovice_C_Trebova.md",
 "titulo_original": "Accident to persons caused by RS in motion, 13-12-18, open line between Trebovice v Cechách and Ceská Trebová stations (Czech Republic)",
 "ubicacion_original": "open line between Trebovice v Cechách and Ceská Trebová stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "CZ-5870",
@@ -106387,17 +106556,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.10048,
+"lng": 12.67789,
+"metodo_geo": "via_pk_aprox",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 21.42 km en la línea Krásný Jez–Cheb (33.7 km de vía); dirección B supuesta (segundo extremo); sin ancla",
 "lugar_tipo": "estacion",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2019/CZ 18.01.2019 20190821_Chodov.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 18-01-19, Chodov station (Czech Republic)",
 "ubicacion_original": "Chodov station",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "HR-5904",
@@ -107639,7 +107809,8 @@
 "md_es": "md-es/HU/2019/HU-6114_Final_Report_HU.md",
 "titulo_original": "Spad, 01-03-19, Miskolc (Hungary)",
 "ubicacion_original": "Miskolc",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5933",
@@ -107715,7 +107886,8 @@
 "md_es": "md-es/CZ/2019/CZ-5934_Ronov_Zleby.md",
 "titulo_original": "Trains collision, 04-03-19, open line between Ronov nad Doubravou and Å½leby operatin control points (Czech Republic)",
 "ubicacion_original": "open line between Ronov nad Doubravou and Å½leby operatin control points",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-5936",
@@ -107753,7 +107925,8 @@
 "md_es": "md-es/CZ/2019/CZ-5936_Brno_hl_n.md",
 "titulo_original": "Trains collision, 05-03-19, Brno hlavní nádraÅ¾í station (Czech Republic)",
 "ubicacion_original": "Brno hlavní nádraÅ¾í station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PL-6014",
@@ -107866,7 +108039,8 @@
 "md_es": "md-es/CZ/2019/CZ-5943 - 20200228_Most.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 11-03-19, Most nové nádraÅ¾í station (Czech Republic)",
 "ubicacion_original": "Most nové nádraÅ¾í station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-5966",
@@ -109107,7 +109281,8 @@
 "md_es": "md-es/NO/2019/NO-5974 - 2020-05 Oslo S.md",
 "titulo_original": "Train derailment, 08-05-19, Oslo Central station (Norway)",
 "ubicacion_original": "Oslo Central station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BE-5991",
@@ -109332,7 +109507,8 @@
 "md_es": "md-es/UK/2019/R062020_200803_Deansgate-Castlefield_17052019.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 17-05-19, Deansgate - Castlefield (United Kingdom)",
 "ubicacion_original": "Deansgate - Castlefield",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PL-5985",
@@ -109557,7 +109733,8 @@
 "md_es": "md-es/HU/2019/HU-6022 - 2019-0575-5_zj.md",
 "titulo_original": "Train derailment, 03-06-19, Adonis u. (Hungary)",
 "ubicacion_original": "Adonis u.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IT-6040",
@@ -110234,7 +110411,8 @@
 "md_es": "md-es/HU/2019/HU-6023 - 2019-0712-5_Vadaspark.md",
 "titulo_original": "Train derailment, 02-07-19, Vadaskert (Hungary)",
 "ubicacion_original": "Vadaskert",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "UK-6027",
@@ -110348,7 +110526,8 @@
 "md_es": "md-es/CZ/2019/CZ-6016_Plzen_hl._n.md",
 "titulo_original": "Trains collision, 08-07-19, Plzen hl. n. station (Czech Republic)",
 "ubicacion_original": "Plzen hl. n. station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-6024",
@@ -110939,17 +111118,18 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": 50.45648115,
-"lng": 15.55015425,
-"metodo_geo": "linea_entre",
+"lat": 50.41281,
+"lng": 16.09474,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Nová Paka y Lázně Bělohrad",
+"geo_nota": "pk 64.457 km en la línea Trutnov hlavní nádraží–Chlumec nad Cidlinou (96.8 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2019/CZ-6030-Investigation_Report_Nova_Paka_ID.md",
 "titulo_original": "Trains collision with an obstacle, 24-07-19, open line between Nová Paka and Lázne Belohrad stations (Czech Republic)",
 "ubicacion_original": "open line between Nová Paka and Lázne Belohrad stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "NO-6032",
@@ -111176,7 +111356,8 @@
 "md_es": "md-es/PL/2019/PL-6036 - Raport 5 2020.md",
 "titulo_original": "Unauthorised train movement other than SPAD, 30-07-19, section Zlocieniec - Jankowo Pomorskie (Poland)",
 "ubicacion_original": "section Zlocieniec - Jankowo Pomorskie",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-6035",
@@ -111842,17 +112023,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.91526,
+"lng": 15.39474,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 13.8634 km en la línea Čáslav–Třemošnice (13.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2019/CZ-6046 - 20200519_Tremosnice_Zavratec_190821.md",
 "titulo_original": "Level crossing accident, 21-08-19, open line between TremoÅ¡nice operating control point and Závratec railway stop (Czech Republic)",
 "ubicacion_original": "open line between TremoÅ¡nice operating control point and Závratec railway stop",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "CZ-6052",
@@ -112558,17 +112740,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.49092,
+"lng": 15.31692,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 16.178 km en la línea Hradec Králové hlavní nádraží–Turnov (63.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.42 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2019/CZ-6082 - 20200219_Sadova_Hnevceves.md",
 "titulo_original": "Level crossing accident, 12-09-19, level crossing No. P5391 between Hnevceves and VÅ¡estary stations (Czech Republic)",
 "ubicacion_original": "level crossing No. P5391 between Hnevceves and VÅ¡estary stations",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "HU-6089",
@@ -113055,7 +113238,8 @@
 "md_es": "md-es/CZ/2019/CZ-6095 - 20200604_Hrusovany_191001.md",
 "titulo_original": "Level crossing accident, 01-10-19, HruÅ¡ovany nad JeviÅ¡ovkou-Å anov station (Czech Republic)",
 "ubicacion_original": "HruÅ¡ovany nad JeviÅ¡ovkou-Å anov station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6097",
@@ -113581,7 +113765,8 @@
 "md_es": "md-es/CZ/2019/CZ-6112-Investigation_report_Praha-Malesice.md",
 "titulo_original": "Train derailment, 03-11-19, Praha-MaleÅ¡ice station (Czech Republic)",
 "ubicacion_original": "Praha-MaleÅ¡ice station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6113",
@@ -113807,7 +113992,8 @@
 "md_es": "md-es/UK/2019/R132020_201118_Neville_Hill_13112019.md",
 "titulo_original": "Trains collision, 13-11-19, Neville Hill West Junction (United Kingdom)",
 "ubicacion_original": "Neville Hill West Junction",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-6126",
@@ -114069,7 +114255,8 @@
 "md_es": "md-es/CZ/2019/CZ-6131 - 20201108_Praha_Bechovice_191127.md",
 "titulo_original": "Spad, 27-11-19, Praha-Behovice station (Czech Republic)",
 "ubicacion_original": "Praha-Behovice station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-6132",
@@ -115084,7 +115271,8 @@
 "md_es": "md-es/HU/2020/HU-6188-Final-Report.md",
 "titulo_original": "Spad, 28-01-20, Jánosháza elágazás (Hungary)",
 "ubicacion_original": "Jánosháza elágazás",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-6172",
@@ -115496,7 +115684,8 @@
 "md_es": "md-es/HU/2020/HU-6181_Final_Report_HU.md",
 "titulo_original": "Train derailment, 04-02-20, Budapest Rákos - rendezo station (Hungary)",
 "ubicacion_original": "Budapest Rákos - rendezo station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "BE-6195",
@@ -115760,7 +115949,8 @@
 "md_es": "md-es/HU/2020/HU-6190 - 2020-0191-5_zj_alairt.md",
 "titulo_original": "Level crossing accident, 16-02-20, Katonatelep SR1 (Hungary)",
 "ubicacion_original": "Katonatelep SR1",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6192",
@@ -115948,7 +116138,8 @@
 "md_es": "md-es/CZ/2020/CZ-6198-Investigation_report_Lichkov.md",
 "titulo_original": "Accident to persons caused by RS in motion, 18-02-20, open line between Lichkov station and Lichkov state border (Czech Republic)",
 "ubicacion_original": "open line between Lichkov station and Lichkov state border",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6199",
@@ -116014,17 +116205,18 @@
 ],
 "n_recomendaciones": 3,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.78618,
+"lng": 14.22047,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 3.119 km en la línea Dobříš–Apartadero Skochovice (30.1 km de vía); dirección A (primer extremo); ancla Dobříš a 2.7 km; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6203-Investigation_report_Stara_Hut.md",
 "titulo_original": "Level crossing accident, 21-02-20, level crossing No. P5737 between DobríÅ¡ and Malá HraÅ¡tice stations (Czech Republic)",
 "ubicacion_original": "level crossing No. P5737 between DobríÅ¡ and Malá HraÅ¡tice stations",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "alta"
 },
 {
 "id": "HU-6202",
@@ -117603,7 +117795,8 @@
 "md_es": "md-es/HU/2020/HU-6259_Final_Report_HU.md",
 "titulo_original": "Other event, 27-04-20, Budapest, Lehel tér vá. (Hungary)",
 "ubicacion_original": "Budapest, Lehel tér vá.",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-6261",
@@ -117641,7 +117834,8 @@
 "md_es": "md-es/HU/2020/HU-6261_Final_Report_HU.md",
 "titulo_original": "Spad, 29-04-20, Budapest-Déli pályaudvar (Hungary)",
 "ubicacion_original": "Budapest-Déli pályaudvar",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "IE-6262",
@@ -117717,7 +117911,8 @@
 "md_es": "md-es/NO/2020/NO-6264 - 2021-04 Borgestad.md",
 "titulo_original": "Level crossing accident, 29-04-20, Tegleverket Railroad crossing, Bratsberbanen (Norway)",
 "ubicacion_original": "Borgestad fabrikker level crossing",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PL-6263",
@@ -117906,7 +118101,8 @@
 "md_es": "md-es/CZ/2020/CZ-6265-Investigation_report_Decin_Pros_Zleb.md",
 "titulo_original": "Trains collision, 07-05-20, open line between Decín-Prostrední Å½leb and Decín východ stations (Czech Republic)",
 "ubicacion_original": "open line between Decín-Prostrední Å½leb and Decín východ stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-6328",
@@ -118461,17 +118657,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.0819,
+"lng": 15.06162,
+"metodo_geo": "via_pk_aprox",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 7.847 km en la línea Jindřichův Hradec–Nová Bystřice (17.0 km de vía); dirección B supuesta (segundo extremo); sin ancla",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6280-Investigation_report_Jindris_Blazejov_ID_CZ-6280.md",
 "titulo_original": "Train derailment, 12-06-20, open line between Jindřiš and Blažejov operating control points, (Czech Republic)",
 "ubicacion_original": "Open line between Jindřiš and Blažejov operating control points",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "CZ-6280",
@@ -118499,17 +118696,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.0819,
+"lng": 15.06162,
+"metodo_geo": "via_pk_aprox",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 7.847 km en la línea Jindřichův Hradec–Nová Bystřice (17.0 km de vía); dirección B supuesta (segundo extremo); sin ancla",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6280-Investigation_report_Jindris_Blazejov_ID_CZ-6280.md",
 "titulo_original": "Train derailment, 12-06-20, open line between StríÅ¾ovice and JindriÅ¡ operating control points. (Czech Republic)",
 "ubicacion_original": "open line between StríÅ¾ovice and JindriÅ¡ operating control points.",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "CZ-6279",
@@ -118537,17 +118735,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.75727875,
-"lng": 14.755272699999999,
-"metodo_geo": "linea_entre",
+"lat": 49.76171,
+"lng": 14.75141,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Dobříčkov y Struhařov",
+"geo_nota": "pk 6.448 km en la línea Trhový Štěpánov–Benešov u Prahy (33.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6279-Investigation_Report_Dobrickov_Struharov.md",
 "titulo_original": "Level crossing accident, 14-06-20, open line between Dobríckov a Struharov railway stops (Czech Republic)",
 "ubicacion_original": "open line between Dobríckov a Struharov railway stops",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "HU-10158",
@@ -118887,7 +119086,8 @@
 "md_es": "md-es/CZ/2020/CZ_6287-210113_Most_nove_nadrazi.md",
 "titulo_original": "Train derailment, 25-06-20, Most nové nádraÅ¾í station (Czech Republic)",
 "ubicacion_original": "Most nové nádraÅ¾í station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-6331",
@@ -119189,7 +119389,8 @@
 "md_es": "md-es/DE/2020/DE-6325 - 001_Hausach_-_Haslach_extract in EN.md",
 "titulo_original": "Fire in RS, 09-07-20, Hausach (Germany)",
 "ubicacion_original": "Bf Hausach – Bf Haslach",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6296",
@@ -119482,17 +119683,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.58432,
+"lng": 16.68147,
+"metodo_geo": "via_pk_aprox",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 12.688 km en la línea Chornice–Skalice nad Svitavou (24.0 km de vía); dirección B supuesta (segundo extremo); sin ancla",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6303-Investigation_Report_Sebetov_Velke_Opatovice.md",
 "titulo_original": "Level crossing accident, 15-07-20, level crossing No. P6953 between Velké Opatovice station and Cetkovice railway stop (Czech Republic)",
 "ubicacion_original": "level crossing No. P6953 between Velké Opatovice station and Cetkovice railway stop",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "baja"
 },
 {
 "id": "CZ-6304",
@@ -119530,7 +119732,8 @@
 "md_es": "md-es/CZ/2020/CZ-6304 - Investigation_Report_Medlesice.md",
 "titulo_original": "Train derailment, 15-07-20, MedleÅ¡ice station (Czech Republic)",
 "ubicacion_original": "MedleÅ¡ice station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6306",
@@ -119558,17 +119761,18 @@
 ],
 "n_recomendaciones": 3,
 "url_pdf": null,
-"lat": 50.08096965,
-"lng": 16.110738599999998,
-"metodo_geo": "linea_entre",
+"lat": 50.01005,
+"lng": 15.27207,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Čermná nad Orlicí y Borohrádek",
+"geo_nota": "pk 14.025 km en la línea Choceň–Velký Osek (85.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6306 - Investigation_Report_Cermna_Borohradek.md",
 "titulo_original": "Level crossing accident, 21-07-20, open line between Cermná nad Orlicí and Borohrádek stations (Czech Republic)",
 "ubicacion_original": "Open line between Čermná nad Orlicí a Borohrádek stations, the\nlevel crossing No. P4875, km 14,025.",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "CZ-6307",
@@ -119795,7 +119999,8 @@
 "md_es": "md-es/CZ/2020/CZ-6312 - Investigation_Report_Krizanov.md",
 "titulo_original": "Electric shock, 28-07-20, Křižanov station (Czech Republic)",
 "ubicacion_original": "Czech Republic",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PT-6313",
@@ -119861,17 +120066,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.31482,
+"lng": 15.38697,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 49.634 km en la línea Veselí nad Lužnicí–Havlíčkův Brod (118.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6316-Investigation_report_Pocatky_Jihlavka.md",
 "titulo_original": "Level crossing accident, 05-08-20, open line between Pocátky-Å½írovnice and Jihlávka stations (Czech Republic)",
 "ubicacion_original": "open line between Pocátky-Å½írovnice and Jihlávka stations",
-"geo_motivo": "Sin resolver el lugar con OpenStreetMap"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "RO-6314",
@@ -120059,7 +120265,8 @@
 "md_es": "md-es/CZ/2020/CZ_6319-210212_Tisnov.md",
 "titulo_original": "Train derailment, 13-08-20, TiÅ¡nov station (Czech Republic)",
 "ubicacion_original": "TiÅ¡nov station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6320",
@@ -120097,7 +120304,8 @@
 "md_es": "md-es/CZ/2020/CZ-6320 - Final_report_Mstetice.md",
 "titulo_original": "Train derailment, 14-08-20, Keraclay Nehvizdy siding (Czech Republic) ",
 "ubicacion_original": "KERACLAY Nehvizdy siding",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HU-6321",
@@ -120476,7 +120684,8 @@
 "md_es": "md-es/CZ/2020/CZ-6332-Investigation_report_Balkova_Lhota_Bozejovice.md",
 "titulo_original": "Accident to persons caused by RS in motion, 31-08-20, open line between Balkova Lhota and BoÅ¾ejovice stations (Czech Republic)",
 "ubicacion_original": "open line between Balkova Lhota and BoÅ¾ejovice stations",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-6333",
@@ -120504,17 +120713,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.091713,
-"lng": 16.4004809,
-"metodo_geo": "linea_entre",
+"lat": 49.09839,
+"lng": 16.36779,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Moravské Bránice y Ivančice",
+"geo_nota": "pk 3.127 km en la línea Moravské Bránice–Oslavany (9.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2020/CZ-6333-Investigation_report_Ivancice.md",
 "titulo_original": "Level crossing accident, 02-09-20, open line between Moravské Bránice and Ivancice stations (Czech Republic)",
 "ubicacion_original": "open line between Moravské Bránice and Ivancice stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "PL-6343",
@@ -121416,7 +121626,8 @@
 "md_es": "md-es/CH/2020/CH-10119 - 2020101901_EB_SB-EU_Basel_Gefahrgutereignis_V7_1_D_lus.md",
 "titulo_original": "Dangerous goods release, 19/10/2020 and  06/07/2021, Basel SBB RB (BL) and Lüsslingen (SO)",
 "ubicacion_original": "Basel RB (19.10.2020) and Lüssligen (06.07.2021)",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "PL-6362",
@@ -121492,7 +121703,8 @@
 "md_es": "md-es/HU/2020/HU-6360 - 2020-1058-5_zj.md",
 "titulo_original": "Wrong-side signaling failure, 23/10/2020, Budapest-Keleti",
 "ubicacion_original": "Budapest - Keleti pályaudvar",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-6361",
@@ -121719,7 +121931,8 @@
 "md_es": "md-es/HU/2020/HU-6373 - 2020-1144-5_zj.md",
 "titulo_original": "Train derailment, 14-11-20, Budakalász (Hungary)",
 "ubicacion_original": "Railway station Nasice",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "HR-10001",
@@ -121945,7 +122158,8 @@
 "md_es": "md-es/HU/2020/HU-10010_Final_Report_HU.md",
 "titulo_original": "Trains collission, Budapest, Közvágóhíd vá., 28/12/2020",
 "ubicacion_original": "Budapest, Közvágóhíd vá. ",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-10004",
@@ -124012,17 +124226,18 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": 49.32505915,
-"lng": 14.120371850000002,
-"metodo_geo": "linea_entre",
+"lat": 49.32025,
+"lng": 14.12109,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Čížová y Písek",
+"geo_nota": "pk 17.132 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2021/CZ-10050 - 211026_Pisek_Cizova_final_report.md",
 "titulo_original": "Level crossing accident 05-05-21, between Čížová and Písek stations (Czech Republic)",
 "ubicacion_original": "Open line between Čížová and Písek stations, level crossing No. P488, km 17,132 (Czech Republic)",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "CZ-10051",
@@ -125518,17 +125733,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.3232251,
-"lng": 15.013575249999999,
-"metodo_geo": "linea_entre",
+"lat": 49.38724,
+"lng": 14.69756,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Chválkov y Včelnička",
+"geo_nota": "pk 27.051 km en la línea Jindřichův Hradec–Obrataň (75.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2021/CZ-10092 - 220520_Final_report_Chvalkov_Vcelnicka.md",
 "titulo_original": "Train derailment, 15-07-21, Chválkov – Včelnička (Czech Republic)",
 "ubicacion_original": "Open line between Chválkov and Včelnička operating points ",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "RO-10094",
@@ -127435,17 +127651,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.768017400000005,
-"lng": 18.573432150000002,
-"metodo_geo": "linea_entre",
+"lat": 49.77475,
+"lng": 18.60376,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Albrechtice u Českého Těšína y Český Těšín",
+"geo_nota": "pk 6.758 km en la línea Český Těšín–Albrechtice u Českého Těšína (10.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2021/CZ-10149 - 220613_Final_report_Cesky_Tesin_Albrechtice.md",
 "titulo_original": "Trains collision, 31/10/2011, Open line between Albrechtice u Českého Těšína and Český Těšín stations",
 "ubicacion_original": "Open line between Albrechtice u Českého Těšína and Český Těšín stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "RO-10150",
@@ -127746,7 +127963,8 @@
 "md_es": "md-es/NO/2021/NO-10156 - 2022-08 Jar - Norw.md",
 "titulo_original": "Wrong-side signaling failure, 27/11/2021, Jar Metro station (nearby Oslo)",
 "ubicacion_original": "Jar Metro station (nearby Oslo)",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-10154",
@@ -129348,17 +129566,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.7965571,
-"lng": 15.93976605,
-"metodo_geo": "linea_entre",
+"lat": 49.80761,
+"lng": 15.99973,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Žďárec u Skutče y Hlinsko v Čechách",
+"geo_nota": "pk 44.33 km en la línea Havlíčkův Brod–Pardubice-Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2022/CZ-10194 - Final_report_Zdarec_Hlinsko.md",
 "titulo_original": "Trains collision with an obstacle, 17-02-22, open line between Žďárec u Skutče and Hlinsko v Čechách stations (Czech Republic) ",
 "ubicacion_original": "open line between Žďárec u Skutče and Hlinsko v Čechách stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "RO-10192",
@@ -131089,7 +131308,8 @@
 "md_es": "md-es/IT/2022/IT-10270 -Relazione finale_Prenestina_03-06-2022_pubblica.md",
 "titulo_original": "Train derailment, 3/6/2022, Rome (Prenestina)",
 "ubicacion_original": "Rome (Prenestina)",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DE-10279",
@@ -133449,17 +133669,18 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": 49.3275262,
-"lng": 14.5636061,
-"metodo_geo": "linea_entre",
+"lat": 49.33708,
+"lng": 14.57344,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Malšice y Sudoměřice u Bechyně",
+"geo_nota": "pk 11.019 km en la línea Tábor–Bechyně (24.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2022/CZ-10326 - Final_report_Malsice_Sudomerice_u_Bechyne.md",
 "titulo_original": "Level crossing accident, 26-10-22, open line between Malšice and Sudoměřice u Bechyně operating control points (Czech Republic) ",
 "ubicacion_original": "open line between Malšice and Sudoměřice u Bechyně operating\ncontrol points",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "CZ-10328",
@@ -133648,7 +133869,8 @@
 "md_es": "md-es/PL/2022/PL-10352 - Raport nr PKBWK 03 2023_PL.md",
 "titulo_original": "Other, 3/11/2022, passenger stop Krzęcice",
 "ubicacion_original": "passenger stop Krzęcice, km 244,636 line 8 ",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "NO-10331",
@@ -138263,7 +138485,8 @@
 "md_es": "md-es/HR/2023/hr-10458 - interim statement -privremena izjava velika gorica.md",
 "titulo_original": "Accident, 27-09-2023 (between stations Zagreb Zitnjak-Velika Gorica) (Croatia)",
 "ubicacion_original": "Between stations Zagreb Zitnjak-Velika Gorica",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "AT-10504",
@@ -138365,17 +138588,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.4676982,
-"lng": 13.8794659,
-"metodo_geo": "linea_entre",
+"lat": 49.35414,
+"lng": 13.95365,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Bělčice y Blatná",
+"geo_nota": "pk 15.054 km en la línea Březnice–Strakonice (49.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2023/CZ-10455 - Final_report_Belcice_Blatna.md",
 "titulo_original": "Accident to persons caused by RS in motion, 3/10/2023, open line between Bělčice and Blatná stations",
 "ubicacion_original": "open line between Bělčice and Blatná stations",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "PL-10456",
@@ -138600,7 +138824,8 @@
 "md_es": "md-es/CZ/2023/cz-10461 - final_report_olomouc_hl_n_cz-10461.md",
 "titulo_original": "Level crossing accident, 17-10-23, Olomouc hl. n. station (Czech Republic) ",
 "ubicacion_original": "Olomouc hl. n. Station",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-10463",
@@ -140675,7 +140900,8 @@
 "md_es": "md-es/NO/2024/no-10527 - final report, 2025-01 ekebergbanen.md",
 "titulo_original": "Runaway, 12/2/2024, Ekeberg line",
 "ubicacion_original": "Ekeberg line",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-10524",
@@ -141346,7 +141572,8 @@
 "md_es": "md-es/DE/2024/de-10545 final report excerpts v1.0 trains collision worms hbf 160424.md",
 "titulo_original": "Trains collision, 16/4/2024, Worms Hbf",
 "ubicacion_original": "Worms Hbf",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "CZ-10546",
@@ -146907,7 +147134,8 @@
 "md_es": "md-es/SE/2025/se-10694 - final report, shk 2026_06e tram accident in gothenburg.md",
 "titulo_original": "Tram derailment",
 "ubicacion_original": "Central Gothenburg, in the juncition of Avenyn and Vasagatan. ",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "DK-10695",
@@ -147842,7 +148070,8 @@
 "md_es": "md-es/NO/2025/no-10719 - final report, 2026-03 gamme plo.md",
 "titulo_original": "Fatal accident at Gamme level crossing, km. 102,453 Gjøvikbanen.",
 "ubicacion_original": "Gamme level crossing km. 102,453, Gjøvikbanen line",
-"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país"
+"geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+"geo_confianza": null
 },
 {
 "id": "RO-10720",
@@ -148880,17 +149109,18 @@
 ],
 "n_recomendaciones": 1,
 "url_pdf": null,
-"lat": 49.5314086,
-"lng": 13.9251736,
-"metodo_geo": "linea_entre",
+"lat": 49.30197,
+"lng": 13.91668,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "duda",
-"geo_nota": "entre Březnice y Bělčice",
+"geo_nota": "pk 7.009 km en la línea Březnice–Strakonice (49.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "lugar_tipo": "linea",
 "fuente": "eRAIL",
 "md_es": "md-es/CZ/2025/cz-10747 - final_report_breznice_belcice_cz-10747.md",
 "titulo_original": "Collision of the regional passenger train No. 7913 with a lorry with consequent\nderailment at the level crossing No. P1313 between Březnice and Bělčice stations",
 "ubicacion_original": "Open line between Březnice and Bělčice stations, level crossing No.P1313",
-"geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con el informe"
+"geo_motivo": null,
+"geo_confianza": "media"
 },
 {
 "id": "BG-10748",
@@ -163322,11 +163552,11 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.36898,
+"lng": 16.00959,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 9.171 km en la línea Jaroměř–Trutnov hlavní nádraží (52.7 km de vía); dirección A (primer extremo); ancla Jaroměř a 7.7 km; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "estacion",
 "fuente": "ERA informe (md-es)",
@@ -163879,11 +164109,11 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.09492,
+"lng": 13.74957,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 1.103 km en la línea Praha-Bubny–Rakovník (70.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",
@@ -164831,11 +165061,11 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.69722,
+"lng": 17.15678,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 69.426 km en la línea Prosenice–Česká Třebová (112.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",
@@ -166424,11 +166654,11 @@
 ],
 "n_recomendaciones": 0,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.20816,
+"lng": 14.64122,
+"metodo_geo": "via_pk_aprox",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 10.693 km en la línea Čelákovice–Neratovice (20.5 km de vía); dirección B supuesta (segundo extremo); sin ancla",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",
@@ -166684,11 +166914,11 @@
 ],
 "n_recomendaciones": 4,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.03965,
+"lng": 14.39514,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 3.278 km en la línea Praha-Smíchov–Beroun (33.0 km de vía); dirección A (primer extremo); ancla Praha-Smíchov a 2.5 km; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "estacion",
 "fuente": "ERA informe (md-es)",
@@ -166981,11 +167211,11 @@
 ],
 "n_recomendaciones": 3,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 50.03832,
+"lng": 13.37401,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 8.544 km en la línea Rakovník–Mladotice (46.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",
@@ -167385,11 +167615,11 @@
 ],
 "n_recomendaciones": 8,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.32481,
+"lng": 17.12256,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 50.765 km en la línea Nezamyslice–Brno hlavní nádraží (54.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",
@@ -167720,11 +167950,11 @@
 ],
 "n_recomendaciones": 2,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 48.91625,
+"lng": 16.8497,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 4.74 km en la línea Kobylí na Moravě–Velké Pavlovice (7.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",
@@ -169426,11 +169656,11 @@
 ],
 "n_recomendaciones": 5,
 "url_pdf": null,
-"lat": null,
-"lng": null,
-"metodo_geo": "sin_geo",
+"lat": 49.79647,
+"lng": 15.99241,
+"metodo_geo": "via_pk_osm",
 "geo_veredicto": "sin_coords",
-"geo_nota": null,
+"geo_nota": "pk 45.823 km en la línea Havlíčkův Brod–Pardubice/Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km",
 "geo_motivo": null,
 "lugar_tipo": "otro",
 "fuente": "ERA informe (md-es)",

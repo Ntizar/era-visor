@@ -920,6 +920,23 @@ def publicar():
                                             "tipo_movimiento", "organo_investigador", "estado_investigacion",
                                             "url_fuente", "tipo_erail")}
         rec["id"] = r["id"]
+        # Normalizacion: causas y recomendaciones de _causas.json y _recomendaciones.json
+        caus_p = DIR / "_causas.json"
+        if caus_p.exists():
+            caus = json.loads(caus_p.read_text(encoding="utf-8"))
+            if r["id"] in caus:
+                c = caus[r["id"]]
+                rec["causa_directa_codigo"] = c.get("causa_directa_codigo")
+                rec["causas_sistemicas_codigos"] = c.get("causas_sistemicas_codigos", [])
+                rec["leccion_aprendida"] = c.get("leccion_aprendida")
+        recom_p = DIR / "_recomendaciones.json"
+        if recom_p.exists():
+            recom = json.loads(recom_p.read_text(encoding="utf-8"))
+            if r["id"] in recom:
+                rec["recomendaciones_tema"] = {x["tema"]: 0 for x in recom[r["id"]]}
+                for x in recom[r["id"]]:
+                    rec["recomendaciones_tema"][x["tema"]] = rec["recomendaciones_tema"].get(x["tema"], 0) + 1
+                rec["recomendaciones_etiquetadas"] = recom[r["id"]][:10]
         # textos en español cuando la traducción existe; si no, el original
         t = es_tr.get(r["id"]) or {}
         for c in ("descripcion", "danos", "causa_directa", "causas_sistemicas"):
@@ -939,6 +956,16 @@ def publicar():
         fj = DB.parent.parent / "json" / r["pais"] / f"{r['id'].lower()}.json"
         if fj.exists():
             j = json.loads(fj.read_text(encoding="utf-8"))
+            if j.get("lat"):
+                # Mejorar ubicacion: los JSON del localizador (via_pk_osm, via_pk_aprox) sustituyen
+                # la gacetilla original cuando tienen geo_confianza o son metodo_pk; los informes
+                # que no fueron tocados por el localizador se quedan con el metodo original.
+                if j.get("geo_confianza") or "pk" in j.get("metodo_geo", ""):
+                    r["lat"], r["lng"] = j["lat"], j["lng"]
+                    r["metodo_geo"] = j["metodo_geo"]
+                    r["geo_confianza"] = j.get("geo_confianza")
+                    r["geo_motivo"] = j.get("geo_motivo")
+                    r["geo_nota"] = j.get("geo_nota")
             rec["informe_es"] = {k: j.get(k) for k in ("expediente", "titulo", "resumen", "causa_directa", "causas_sistemicas",
                                                         "recomendaciones", "entidades", "ubicacion", "tipo_suceso", "md_es")}
             rec["informe_es"]["md_es"] = r.get("md_es") or j.get("md_es")
@@ -952,6 +979,7 @@ def publicar():
                 r["metodo_geo"] = j["metodo_geo"]
                 r["geo_veredicto"] = "duda"
                 r["geo_motivo"] = j.get("geo_motivo")
+                r["geo_confianza"] = j.get("geo_confianza")
                 r["estacion"] = j.get("estacion")
                 r["geo_nota"] = j.get("geo_nota")
         ligeros.append(r)

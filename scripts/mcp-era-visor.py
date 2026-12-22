@@ -117,6 +117,39 @@ class Datos:
         return json.dumps({"agrupado_por": campo, "filtros": {k: v for k, v in a.items() if k != "agrupar_por"},
                            "total": self.totales(regs), "grupos": filas}, ensure_ascii=False, indent=1)
 
+    def buscar_normalizado(self, a):
+        """Busca con la normalizacion completa: causas normalizadas (codigo + leccion aprendida),
+        recomendaciones etiquetadas, y geolocalizacion (confianza)."""
+        q = norm(a.get("texto", ""))
+        regs = self.filtrar(self.regs, a)
+        if q:
+            regs = [r for r in regs if q in r["_busca"]]
+        if a.get("orden") == "fallecidos":
+            regs.sort(key=lambda r: -(r.get("fallecidos") or 0))
+        else:
+            regs.sort(key=lambda r: str(r.get("fecha") or ""), reverse=True)
+        lim = min(int(a.get("limite") or 20), 100)
+        det = self.detalle()
+        out = []
+        for r in regs[:lim]:
+            d = det.get(r["id"], {})
+            rec = {"id": r["id"], "pais": r["pais"], "fecha": r.get("fecha"), "titulo": r.get("titulo"),
+                   "tipo": r.get("tipo"), "fallecidos": r.get("fallecidos"),
+                   "estacion": r.get("estacion"), "lat": r.get("lat"), "lng": r.get("lng"),
+                   "metodo_geo": r.get("metodo_geo"), "geo_confianza": r.get("geo_confianza"),
+                   "causa_directa_codigo": d.get("causa_directa_codigo"),
+                   "causas_sistemicas_codigos": d.get("causas_sistemicas_codigos", []),
+                   "leccion_aprendida": d.get("leccion_aprendida"),
+                   "temas_recomendaciones": d.get("recomendaciones_tema", {})}
+            if a.get("solo_con_coordenadas"):
+                if not r.get("lat"):
+                    continue
+            if a.get("causa"):
+                if d.get("causa_directa_codigo") != a["causa"]:
+                    continue
+            out.append(rec)
+        return json.dumps({"total": len(regs), "mostrados": len(out), "resultados": out}, ensure_ascii=False, indent=1)
+
     def buscar_informes(self, a):
         regs = self.filtrar(self.regs, a)
         q = norm(a.get("texto"))
@@ -179,6 +212,14 @@ class Datos:
 HERRAMIENTAS = [
     {"name": "estado", "description": "Cifras vivas de la base ERA del visor: registros, países, víctimas, coordenadas y calidad del punto. Úsalo ANTES de citar cifras.",
      "inputSchema": {"type": "object", "properties": {}, "required": []}, "fn": "estado"},
+    {"name": "buscar_normalizado", "description": "Busca accidentes con normalizacion completa: causas (causa_directa_codigo, causas_sistemicas_codigos, leccion_aprendida), recomendaciones por tema, geolocalizacion con confianza. Admite filtros de pais, anio, tipo, causa y texto.",
+     "inputSchema": {"type": "object", "properties": {
+         "texto": {"type": "string", "description": "Texto libre: nombre de estacion, pueblo, linea, palabra del titulo"},
+         "pais": {"type": "string"}, "anio": {"type": "integer"}, "anio_desde": {"type": "integer"}, "anio_hasta": {"type": "integer"},
+         "tipo": {"type": "string"}, "fallecidos_min": {"type": "integer"}, "solo_con_coordenadas": {"type": "boolean"},
+         "causa": {"type": "string", "description": "Codigo de causa: factor_humano, via, agujas, material_rodante, senalizacion, terceros, paso_a_nivel, carga, meteo, mantenimiento, gestion, suicidio, catenaria, otro, sin_causa"},
+         "orden": {"type": "string", "enum": ["fecha", "fallecidos"]}, "limite": {"type": "integer", "description": "Max. 100 (por defecto 20)"}},
+         "required": []}, "fn": "buscar_normalizado"},
     {"name": "tipos", "description": "Valores admisibles de los filtros: tipos de suceso, tipos de informe y países con su número de registros.",
      "inputSchema": {"type": "object", "properties": {}, "required": []}, "fn": "tipos"},
     {"name": "estadisticas", "description": "Agrega los registros por pais, anio, tipo, tipo_informe o metodo_geo, con registros, fallecidos, heridos graves y % con coordenadas. Admite los mismos filtros que buscar_informes.",
