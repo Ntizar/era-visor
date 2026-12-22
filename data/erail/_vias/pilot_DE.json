@@ -1,0 +1,500 @@
+{
+ "cc": "DE",
+ "fuente_vias": "overpass_railway_rail_parcial",
+ "stats": {
+  "ya_resueltos_antes": 220,
+  "objetivo": 143,
+  "resuelto_via_pk_osm_baja": 2,
+  "sin_geo:sin_extremos": 27,
+  "resuelto_extremos_bloque_baja": 22,
+  "resuelto_estacion_osm_alta": 32,
+  "sin_geo:sin_pk": 20,
+  "sin_geo:extremos_fuera_de_gacetilla": 31,
+  "resuelto_via_pk_osm_media": 3,
+  "sin_geo:pk_fuera_de_rango": 3,
+  "sin_geo:ancla_inconsistente": 2,
+  "resuelto_via_pk_osm_alta": 1
+ },
+ "resueltos": [
+  {
+   "id": "de-0132",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 52.58948,
+   "lng": 13.351,
+   "nota": "pk 11.214 km en la línea Berlín-Schönholz–Hennigsdorf (14.4 km de vía); dirección B (segundo extremo); ancla Tegel a 3.8 km; proyección a la vía a 0.62 km"
+  },
+  {
+   "id": "de-10205",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 52.5226,
+   "lng": 13.38996,
+   "nota": "pk 1.82 km no encaja en el tramo Berlín Oranienburger Straße–Berlín Friedrichstraße (0.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-10233",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.91347,
+   "lng": 8.86603,
+   "nota": "pk 56.7 km no encaja en el tramo Altheim–Dieburg (4.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-10308",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.39171,
+   "lng": 9.59396,
+   "nota": "accidente dentro de la estación Seelze (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-10624",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.57145,
+   "lng": 13.5653,
+   "nota": "accidente dentro de la estación Ahrensfelde (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-10678",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 50.00151,
+   "lng": 8.25803,
+   "nota": "accidente dentro de la estación Mainz Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-10746",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.83916,
+   "lng": 13.0211,
+   "nota": "accidente dentro de la estación Bergheim Bahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-1329",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 54.73109,
+   "lng": 8.92366,
+   "nota": "pk 188.3 km en la línea Westerland–Hamburg Altona (236.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "de-3471",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 53.40336,
+   "lng": 10.06627,
+   "nota": "accidente dentro de la estación Maschen (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-4696",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.76709,
+   "lng": 10.32593,
+   "nota": "pk 28.153 km no encaja en el tramo las estaciones Bad Oldesloe–Bargteheide (11.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-4808",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.47924,
+   "lng": 8.46941,
+   "nota": "accidente dentro de la estación Mannheim Hauptbahnhof (el pk 107.128 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-4875",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 52.16015,
+   "lng": 9.91981,
+   "nota": "pk 43.2 km no encaja en el tramo Himmelsthür–Hildesheim Hbf (4.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-4918",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.31281,
+   "lng": 8.80848,
+   "nota": "pk 28.151 km no encaja en el tramo Hoffenheim–Reilsheim (10.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-4976",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 52.51259,
+   "lng": 13.57214,
+   "nota": "pk 9.6 km no encaja en el tramo el desvío Biesdorfer Kreuz Ost–la estación Berlin-Kaulsdorf (2.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-4977",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 54.66644,
+   "lng": 9.42066,
+   "nota": "pk 162 km no encaja en el tramo puntos de explotación Flensburg Weiche–Jübek (24.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-5359",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.05012,
+   "lng": 9.76059,
+   "nota": "pk 53.409 km no encaja en el tramo Gaildorf West–Schwäbisch Hall-Hessental (10.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-5360",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.87678,
+   "lng": 11.75612,
+   "nota": "pk 40.8 km no encaja en el tramo las instalaciones de servicio Papiermühle–Stadtroda (5.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-6173",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 53.55383,
+   "lng": 9.93515,
+   "nota": "accidente dentro de la estación Hamburg-Altona (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-6207",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.80215,
+   "lng": 9.93589,
+   "nota": "accidente dentro de la estación Würzburg Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-842",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 51.92529,
+   "lng": 10.54965,
+   "nota": "pk 4.3 km en la línea Braunschweig Hbf–Bad Harzburg (47.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "de-md-140-neuss-gbf-04-10-18",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 51.21114,
+   "lng": 6.68616,
+   "nota": "accidente dentro de la estación Neuss Gbf (el pk 2.65 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-144-oberasbach-anwanden-21-05-14",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 49.41644,
+   "lng": 10.96373,
+   "nota": "pk 9.406 km en la línea Nürnberg Hbf–Ansbach (43.6 km de vía); dirección A (primer extremo); ancla Oberasbach a 0.1 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "de-md-bericht-final-stand-09-02-16",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.85704,
+   "lng": 12.03409,
+   "nota": "pk 30.29 km no encaja en el tramo estaciones Bad Aibling–Kolbermoor (4.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-berlin-karow-160409-0",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.61521,
+   "lng": 13.46946,
+   "nota": "accidente dentro de la estación Karow (el pk 11.2 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-berlin-sudkreuz-abschlussbericht-201106",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.47657,
+   "lng": 13.36604,
+   "nota": "accidente dentro de la estación Berlin Südkreuz (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10142-interim-statement-78-zwischenbericht-demmin",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 53.90122,
+   "lng": 13.05377,
+   "nota": "accidente dentro de la estación Demmin (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10205-interim-statement-v-2-berlin-friedrichstra-e-bft-be",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 52.5226,
+   "lng": 13.38996,
+   "nota": "pk 1.82 km no encaja en el tramo Berlín Oranienburger Straße–Berlín Friedrichstraße (0.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10206-intermediate-report-v2-train-derailment-bf-r-sselsh",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.9917,
+   "lng": 8.41383,
+   "nota": "accidente dentro de la estación Rüsselsheim (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10308-intermediate-report-v2-train-collision-bft-seelze-o",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.39171,
+   "lng": 9.59396,
+   "nota": "accidente dentro de la estación Seelze (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10412-interim-report-accident-to-persons-h-rth-kalscheure",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.85268,
+   "lng": 6.91158,
+   "nota": "pk 10.4 km no encaja en el tramo la Est. de Hürth-Kalscheuren–la Est. de Brühl (6.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10525-final-report-v1-0-trains-collision-near-miss-bruchk",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.20863,
+   "lng": 8.89971,
+   "nota": "pk 21.62 km no encaja en el tramo estaciones Bf Bruchköbel–Bf Nidderau (5.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10545-final-report-v1-0-trains-collision-worms-hbf-160424",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.63518,
+   "lng": 8.35665,
+   "nota": "accidente dentro de la estación Worms Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10545-intermediate-report-trains-collision-worms-hbf-1604",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.63518,
+   "lng": 8.35665,
+   "nota": "accidente dentro de la estación Worms Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10609-interim-statement-intermediate-report-v2-0-trains-c",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.55246,
+   "lng": 9.70311,
+   "nota": "accidente dentro de la estación Lindau-Reutin (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10624-intermediate-report-v2-0-reporting-form-fire-in-rs-",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.57145,
+   "lng": 13.5653,
+   "nota": "accidente dentro de la estación Ahrensfelde (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-10658-final-report-excerpts-v1-0-level-crossing-accident-",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.42901,
+   "lng": 9.98311,
+   "nota": "pk 340.39 km no encaja en el tramo la estación Bf Hamburg‐Harburg–la Hp Hittfeld (5.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10658-final-report-v1-0-level-crossing-accident-bf-hambur",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.42901,
+   "lng": 9.98311,
+   "nota": "pk 340.39 km no encaja en el tramo explotación Bf Hamburg-Harburg–Hp Hittfeld (5.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10658-interim-statement-intermediate-report-level-crossin",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.42967,
+   "lng": 9.98306,
+   "nota": "pk 340.39 km no encaja en el tramo Bahnhof Hamburg-Harburg–Haltepunkt Hittfeld (5.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10731-final-report-v1-1-level-crossing-accident-bf-bremen",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.14761,
+   "lng": 8.72307,
+   "nota": "pk 131.702 km no encaja en el tramo explotación Est. Bremen-Burg–Parada Bremen-Oslebshausen (3.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-10746-intermediate-report-v2-0-train-derailment-at-berghe",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.83916,
+   "lng": 13.0211,
+   "nota": "accidente dentro de la estación Bergheim Bahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-3255-interim-statement-07-zwischenbericht-bitterfeld-wolf",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 51.64191,
+   "lng": 12.29832,
+   "nota": "pk 45.1 km no encaja en el tramo explotación Bitterfeld–Wolfen (5.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-4877-interim-statement-42-zwischenbericht-ravensburg-frie",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.69153,
+   "lng": 9.55309,
+   "nota": "pk 190.97 km no encaja en el tramo Meckenbeuren–Kehlen (2.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-5188-interim-statement-50-zwischenbericht-oberkochen-koen",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.76103,
+   "lng": 10.11186,
+   "nota": "pk 11.2 km no encaja en el tramo Oberkochen–Königsbronn (5.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-de-5962-interim-statement-18-zwischenbericht-birkenwerder",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.68866,
+   "lng": 13.28869,
+   "nota": "accidente dentro de la estación Birkenwerder (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-6099-k-ln-bonntor-k-ln-s-d",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 50.92333,
+   "lng": 6.94198,
+   "nota": "pk 0.62 km en la línea puntos de explotación Köln Bonntor–Köln Süd (1.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.08 km"
+  },
+  {
+   "id": "de-md-de-6159-20191122-bf-m-nchen-hbf-zugentgleisung",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 48.14073,
+   "lng": 11.55694,
+   "nota": "accidente dentro de la estación München Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-6173-interim-statement-63-zwischenbericht-hamburg-altona",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 53.55187,
+   "lng": 9.93466,
+   "nota": "accidente dentro de la estación Hamburg-Altona (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-6207-interim-report-train-collision-w-rzburg-hbf-v4",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.80215,
+   "lng": 9.93589,
+   "nota": "accidente dentro de la estación Würzburg Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-6207-interim-statetment-65-zwischenbericht-wuerzburg-hbf",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.80215,
+   "lng": 9.93589,
+   "nota": "accidente dentro de la estación Würzburg Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-de-6329-interi-statement-v2-train-derailment-wengern-ost-200",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 51.39953,
+   "lng": 7.35084,
+   "nota": "accidente dentro de la estación Wengern Ost (el pk 67.54 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-01-08-2014",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.47924,
+   "lng": 8.46941,
+   "nota": "accidente dentro de la estación Mannheim Hauptbahnhof (el pk 0.467 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-01-12-12",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.37709,
+   "lng": 9.74184,
+   "nota": "accidente dentro de la estación Hannover Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-01-12-2012",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.37709,
+   "lng": 9.74184,
+   "nota": "accidente dentro de la estación Hannover Hauptbahnhof (el pk 1.5 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-11-04-2014",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 48.96471,
+   "lng": 8.33877,
+   "nota": "accidente dentro de la estación Forchheim (el pk 37.855 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-13052013-berlin-hauptbahnhof",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.52495,
+   "lng": 13.36966,
+   "nota": "accidente dentro de la estación Berlin Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-13052013",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 52.52495,
+   "lng": 13.36966,
+   "nota": "accidente dentro de la estación Berlin Hauptbahnhof (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-18-06-2015",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 51.47697,
+   "lng": 11.98668,
+   "nota": "accidente dentro de la estación Halle (Saale) Hauptbahnhof (el pk 161.647 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-25-04-2015",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.38169,
+   "lng": 8.15318,
+   "nota": "pk 52.2 km no encaja en el tramo Rastede–Wilhelmshaven (40.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-25-06-12",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.77756,
+   "lng": 6.13469,
+   "nota": "pk 66 km no encaja en el tramo el punto de parada Eilendorf–la estación Aachen-Rothe Erde (3.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "de-md-untersuchungsbericht-zugentgleisung-kayhauserfeld-oldenburg-",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 53.24858,
+   "lng": 7.55958,
+   "nota": "pk 6.452 km en la línea Oldenburg–Leer (253.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 1.19 km"
+  }
+ ]
+}

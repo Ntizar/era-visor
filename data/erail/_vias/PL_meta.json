@@ -1,0 +1,18 @@
+{
+ "cc": "PL",
+ "fuente": "overpass_railway_rail_parcial",
+ "generado_utc": "2026-12-22T22:32:37Z",
+ "ways": 136180,
+ "vertices": 1632074,
+ "bytes": 32550069,
+ "consultas_overpass": 117,
+ "hosts_usados": {
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter": 57
+ },
+ "bbox_wsen": [
+  14.1,
+  49.0,
+  24.2,
+  54.9
+ ]
+}

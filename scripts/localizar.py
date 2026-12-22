@@ -12,6 +12,11 @@ Cascada (función interpolar):
     1. pk + línea con dos extremos en la gacetilla → el pk se sitúa proporcionalmente entre los
        extremos sobre la traza real (camino en el grafo de vías OSM; si el grafo no conecta,
        recta + proyección a la polilínea más cercana ≤1,5 km) → metodo_geo via_pk_osm / via_pk_aprox.
+       Si la línea no da extremos, se buscan en el texto («entre X y Y»). Si el pk no encaja en
+       el tramo y el texto dice «entre» → punto medio del tramo (extremos_bloque, confianza baja).
+    1b. Sin extremos y con texto de estación (vía N / andén / aguja / Bf) + estación que resuelve
+        (normalizada: prefijos pegados Bf/Bft/Hp/Hbf, paréntesis, sufijos de dirección) →
+        el punto es la estación (estacion_osm, confianza alta): el pk es el de la propia estación.
     2. Sin pk pero con estación → el punto ya es la estación (no se toca).
     3. Sin extremos → sin_geo.
 
@@ -430,8 +435,14 @@ ABREVES = [
     (re.compile(r"\bžst\.?\b", re.I), "železniční stanice"),
     (re.compile(r"\bst\.?\s*hr\.?\b", re.I), "stanice hraniční"),
     (re.compile(r"\bzast\.?\b", re.I), "zastávka"),
+    # alemanas: «Mainz Hbf» → «Mainz hauptbahnhof» (de-10678); Bf/Bft/Hp se deshicen vía RESIDUOS
+    (re.compile(r"\bhbf\b", re.I), "hauptbahnhof"),
+    (re.compile(r"\bbft\b", re.I), "bahnhof"),
+    (re.compile(r"\bbf\b", re.I), "bahnhof"),
+    (re.compile(r"\bhp\b", re.I), "haltepunkt"),
 ]
-DESCR = {"hlavni", "nadrazi", "stanice", "zastavka", "zast", "zeleznicni", "hranicni", "hl", "n", "st", "hr"}
+DESCR = {"hlavni", "nadrazi", "stanice", "zastavka", "zast", "zeleznicni", "hranicni", "hl", "n", "st", "hr",
+         "haltepunkt"}
 
 
 def expandir(nombre):
@@ -441,66 +452,133 @@ def expandir(nombre):
     return s
 
 
+# Normalización de nombres de estación (informes alemanes): prefijos pegados («BfAhrensfelde»,
+# «BftBerlinOranienburgerStraße»), camelCase, paréntesis desambiguatorios y sufijos de dirección.
+RE_PARENTESIS = re.compile(r"\([^)]*\)")
+RE_PREFIJO_PEGADO = re.compile(r"^(Bf|Bft|Hp|Hbf|Anst|Opp|Est|Abzw|Kpf)(?=[A-ZÄÖÜa-zäöüß])")
+RE_PREFIJO_SUELTO = re.compile(r"^(?:Bf|Bft|Hp|Hbf|Anst|Opp|Est|Abzw|Kpf)\s+", re.I)
+RE_CAMEL = re.compile(r"(?<=[a-zäöüß])(?=[A-ZÄÖÜ])")
+RE_SUFIJO_DIRECCION = re.compile(r"\s+(?:Ost|West|Nord|Süd|Südost|Südwest|Nordost|Nordwest)$", re.I)
+
+
+def variantes_nombre(nombre):
+    """Variantes de un nombre de estación, de más literal a más suelto."""
+    base = (nombre or "").strip()
+    outs, vistos = [], set()
+
+    def add(s):
+        s = re.sub(r"\s+", " ", s or "").strip(" .,;:-")
+        k = s.lower()
+        if len(s) >= 2 and k not in vistos:
+            vistos.add(k)
+            outs.append(s)
+
+    add(base)
+    add(expandir(base))
+    for v in (base, expandir(base)):
+        sep = RE_CAMEL.sub(" ", RE_PREFIJO_PEGADO.sub(r"\1 ", v))
+        add(sep)
+        add(RE_PREFIJO_SUELTO.sub("", sep))
+        add(RE_PARENTESIS.sub(" ", v))
+        add(RE_SUFIJO_DIRECCION.sub("", v))
+        add(RE_SUFIJO_DIRECCION.sub("", RE_PARENTESIS.sub(" ", v)))
+    return outs
+
+
 def indexar_gacetilla(gaz):
-    """Índice propio: nombre expandido + clave 'limpia' sin tokens descriptivos."""
+    """Índice propio: nombre expandido + clave 'limpia' sin descriptivos + clave sin paréntesis.
+
+    La clave sin paréntesis permite que «Hennigsdorf (bei Berlin)» responda a «Hennigsdorf» y
+    «Altheim (Hess)» a «Altheim», salvo colisión con un nombre ya indexado («Ahrensfelde (Bz
+    Bremen)» no secuestra la clave de «Ahrensfelde»).
+    """
     idx = {}
+    claves = set()
     for _toks, e in gaz.por_tokens:
         base = norm(expandir(e["nombre"]))
         if not base:
             continue
         idx.setdefault(" ".join(base), []).append(e)
+        claves.add(" ".join(base))
         limpio = tuple(sorted(t for t in base if t not in DESCR))
         if limpio and len(limpio) < len(base):
             idx.setdefault("L|" + "|".join(limpio), []).append(e)
+    for _toks, e in gaz.por_tokens:
+        base = norm(expandir(e["nombre"]))
+        if not base:
+            continue
+        sin_par = norm(RE_PARENTESIS.sub(" ", e["nombre"]))
+        if sin_par and sin_par != base:
+            clave = " ".join(sin_par)
+            if clave not in claves:
+                idx.setdefault(clave, []).append(e)
+                claves.add(clave)
     return idx
 
 
-def buscar_estacion(gaz, idx, nombre, texto=None):
-    """Estación de la gacetilla con tolerancia a abreviaturas (hl. n., žst, zast.) y descriptores."""
-    if not nombre or len(nombre.strip()) < 2:
+def elegir_por_cercania(c):
+    """Varias candidatas a un mismo nombre: si todas caen en ≤600 m es la misma estación
+    (plataformas duplicadas en OSM); gana la 'station' o la primera."""
+    if not c:
         return None
-    nombre = nombre.strip()
-    variantes = [nombre]
-    exp = expandir(nombre)
-    if exp != nombre:
-        variantes.append(exp)
-    for v in variantes:
-        toks = norm(v)
-        if not toks:
-            continue
-        for clave in (" ".join(toks),):
-            c = idx.get(clave)
-            if c:
-                if len(c) == 1:
-                    return c[0]
-                if len({(round(x["lat"], 2), round(x["lng"], 2)) for x in c}) == 1:
-                    return c[0]
-                e = gaz.elegir_entre(c, texto)
-                if e:
-                    return e
-        limpio = tuple(sorted(t for t in toks if t not in DESCR))
-        if limpio and len(limpio) < len(toks):
-            c = idx.get("L|" + "|".join(limpio))
-            if c:
-                if len(c) == 1:
-                    return c[0]
-                if len({(round(x["lat"], 2), round(x["lng"], 2)) for x in c}) == 1:
-                    return c[0]
-                e = gaz.elegir_entre(c, texto)
-                if e:
-                    return e
+    if len(c) > 1:
+        pts = [(e["lat"], e["lng"]) for e in c]
+        for i in range(len(pts)):
+            for j in range(i + 1, len(pts)):
+                if haversine_km(pts[i], pts[j]) > 0.6:
+                    return None
+    for e in c:
+        if e.get("tipo") == "station":
+            return e
+    return c[0]
+
+
+def _prefer_station(c):
+    """Mismas coordenadas redondeadas: mismo complejo; se prefiere el nodo 'station'."""
+    for x in c:
+        if x.get("tipo") == "station":
+            return x
+    return c[0]
+
+
+def _buscar_una(gaz, idx, nombre, texto=None):
+    """Un nombre literal contra el índice: clave exacta, clave limpia y subconjunto."""
+    toks = norm(nombre)
+    if not toks:
+        return None
+    c = idx.get(" ".join(toks))
+    if c:
+        if len(c) == 1:
+            return c[0]
+        if len({(round(x["lat"], 2), round(x["lng"], 2)) for x in c}) == 1:
+            return _prefer_station(c)
+        e = gaz.elegir_entre(c, texto) or elegir_por_cercania(c)
+        if e:
+            return e
+    limpio = tuple(sorted(t for t in toks if t not in DESCR))
+    if limpio and len(limpio) < len(toks):
+        c = idx.get("L|" + "|".join(limpio))
+        if c:
+            if len(c) == 1:
+                return c[0]
+            if len({(round(x["lat"], 2), round(x["lng"], 2)) for x in c}) == 1:
+                return _prefer_station(c)
+            e = gaz.elegir_entre(c, texto) or elegir_por_cercania(c)
+            if e:
+                return e
     # subconjunto inverso: un nombre de la gacetilla contenido en el del informe;
-    # gana el emparejamiento más largo (más tokens compartidos)
-    toks_r = set()
-    for v in variantes:
-        toks_r |= set(norm(v))
-    cands, vistos = [], set()
+    # gana el emparejamiento más largo (más tokens compartidos). Entre duplicados
+    # (mismo nombre y coordenadas redondeadas) se prefiere el nodo 'station'.
+    toks_r = set(toks)
+    PRIORIDAD = {"station": 0, "halt": 1, "stop": 2}
+    mejores = {}
     for t, e in gaz.por_tokens:
         if t and t <= toks_r:
             k = (round(e["lat"], 2), round(e["lng"], 2), e["nombre"])
-            if k not in vistos:
-                vistos.add(k)
-                cands.append((len(t), e))
+            prev = mejores.get(k)
+            if prev is None or PRIORIDAD.get(e.get("tipo"), 3) < PRIORIDAD.get(prev[1].get("tipo"), 3):
+                mejores[k] = (len(t), e)
+    cands = list(mejores.values())
     if not cands:
         return None
     maxl = max(l for l, _ in cands)
@@ -512,6 +590,18 @@ def buscar_estacion(gaz, idx, nombre, texto=None):
         return principales[0]
     if len({(round(e["lat"], 2), round(e["lng"], 2)) for e in cands}) == 1:
         return cands[0]
+    return elegir_por_cercania(cands)
+
+
+def buscar_estacion(gaz, idx, nombre, texto=None):
+    """Estación de la gacetilla con tolerancia a abreviaturas (hl. n., žst, zast., Hbf, Bf),
+    descriptores, prefijos pegados, paréntesis y sufijos de dirección."""
+    if not nombre or len(nombre.strip()) < 2:
+        return None
+    for v in variantes_nombre(nombre):
+        e = _buscar_una(gaz, idx, v, texto)
+        if e:
+            return e
     return None
 
 
@@ -522,19 +612,33 @@ RE_CODIGO_B = re.compile(r"^\d{2,3}[A-Z]\s+")
 
 
 def parsear_pk(s):
-    """'135,900' → 135.9; rangos '15,900–16,030' → punto medio."""
+    """'135,900' → 135.9; rangos '15,900–16,030' → punto medio; entero >10000 sin separador →
+    kilómetros-post alemanes en metros (de-10233 «56700» → 56,7 km)."""
     if not s:
         return None
     matches = re.findall(r"(\d{1,4})\s*[,+.]\s*(\d{1,3})(?!\d)", str(s))
-    if not matches:
-        return None
-    vals = [float(f"{a}.{b}") for a, b in matches]
-    return sum(vals) / len(vals)
+    if matches:
+        vals = [float(f"{a}.{b}") for a, b in matches]
+        return sum(vals) / len(vals)
+    m = re.fullmatch(r"\s*(\d{2,6})\s*", str(s))
+    if m:
+        v = int(m.group(1))
+        return v / 1000.0 if v > 10000 else None
+    return None
+
+
+RE_PREFIJO_DESCRIP = re.compile(
+    r"^(?:(?:la|el|los|las)\s+)?(?:estaci[oó]n(?:es)?\s+de|parada(?:s)?\s+de|apeadero(?:s)?\s+de"
+    r"|secci[oó]n(?:es)?\s+de|bloque(?:s)?\s+de)\s+", re.I)
 
 
 def limpiar_nombre(s):
-    s = re.sub(r"^(?:las\s+estaciones\s+de\s+|la\s+estaci[oó]n\s+de\s+|estaci[oó]n\s+de\s+)",
-               "", (s or "").strip(), flags=re.I)
+    """Quita prefijos descriptivos: «la parada de», «estación de», «sección de», …"""
+    s = (s or "").strip()
+    previo = None
+    while previo != s:
+        previo = s
+        s = RE_PREFIJO_DESCRIP.sub("", s)
     s = re.sub(r"\s+", " ", s.strip(" .,;:"))
     return s or None
 
@@ -568,6 +672,21 @@ def parsear_extremos(linea):
 
 
 # ---------------------------------------------------------------- cascada
+RE_DENTRO_ESTACION = re.compile(r"estaci[oó]n de|and[eé]n|\bBf\b|\bBahnhof\b|v[ií]a\s+\d|aguja", re.I)
+
+
+def caso_estacion_interior(estacion, texto, gaz, idx):
+    """«Accidente dentro de la estación»: el texto nombra un elemento de estación (vía, andén,
+    aguja, Bf…) y la estación normalizada resuelve en la gacetilla → la estación o None."""
+    if not texto or not estacion or not RE_DENTRO_ESTACION.search(texto):
+        return None
+    for v in variantes_nombre(estacion):
+        e = _buscar_una(gaz, idx, v, texto)
+        if e:
+            return e
+    return None
+
+
 def interpolar(linea, pk, estaciones_pais, idx=None, red=None, estacion=None, texto=None,
                fuente_vias="overpass"):
     """Sitúa el pk de un informe sobre la vía. → dict(resuelto, lat, lng, metodo, confianza,
@@ -577,10 +696,24 @@ def interpolar(linea, pk, estaciones_pais, idx=None, red=None, estacion=None, te
     if RE_TRANVIA.search(linea or ""):
         out["motivo"] = "linea_tranvria_metro"
         return out
+    ext = parsear_extremos(linea)
+    if not ext and texto:
+        ext = parsear_extremos(texto)  # extremos en el texto: «entre X y Y», «tramo X – Y»
+    if not ext:
+        # accidente dentro de la estación: ANTES que cualquier interpolación por pk, el texto
+        # nombra vía/andén/aguja/Bf y la estación resuelve → el punto es la estación
+        e_est = caso_estacion_interior(estacion, texto, estaciones_pais, idx)
+        if e_est:
+            pk_txt = (f"el pk {pk:g} km es el de la propia estación" if pk is not None
+                      else "sin pk utilizable")
+            out.update(resuelto=True, lat=round(e_est["lat"], 5), lng=round(e_est["lng"], 5),
+                       metodo="estacion_osm", confianza="alta",
+                       nota=f"accidente dentro de la estación {e_est['nombre']} ({pk_txt});"
+                            f" punto = coordenadas de la gacetilla")
+            return out
     if pk is None:
         out["motivo"] = "sin_pk"  # sin pk pero con estación: el punto ya es la estación, no se toca
         return out
-    ext = parsear_extremos(linea)
     if not ext:
         out["motivo"] = "sin_extremos"
         return out
@@ -615,6 +748,18 @@ def interpolar(linea, pk, estaciones_pais, idx=None, red=None, estacion=None, te
     if pk > D_via:
         if pk <= TOLERANCIA_RECORTE * D_via:
             pk, recortado = D_via, True
+        elif re.search(r"\bentre\b", texto or "", re.I):
+            # el pk no encaja en el tramo (p. ej. kilometraje absoluto del informe en metros:
+            # de-10233 «56700» → 56,7 km para un tramo de 4 km) y el texto sitúa el accidente
+            # ENTRE los extremos → punto medio del tramo, confianza baja
+            punto = [(pa[0] + pb[0]) / 2.0, (pa[1] + pb[1]) / 2.0]
+            out.update(resuelto=True, lat=round(punto[0], 5), lng=round(punto[1], 5),
+                       metodo="extremos_bloque", confianza="baja",
+                       nota=(f"pk {pk:g} km no encaja en el tramo {ext[0]}–{ext[1]}"
+                             f" ({D_via:.1f} km de vía; probable kilometraje absoluto en metros del"
+                             f" informe); el texto sitúa el accidente entre ambos extremos"
+                             f" → punto medio del tramo"))
+            return out
         else:
             out["motivo"] = "pk_fuera_de_rango"
             return out
@@ -684,7 +829,7 @@ def pilot(cc):
     gaz = Gacetilla(cc)
     idx = indexar_gacetilla(gaz)
     vias_path = DIR_VIAS / f"{cc}.json"
-    if not vias_path.exists():
+    if not vias_path.exists() and not (DIR_VIAS / f"{cc}.json.gz").exists():
         print(f"No hay geometría de vías en {vias_path}; descargando…", flush=True)
         meta = descargar(cc)
     else:

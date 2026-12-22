@@ -2,411 +2,451 @@
  "cc": "CZ",
  "fuente_vias": "overpass_railway_rail",
  "stats": {
-  "ya_resueltos_antes": 396,
-  "objetivo": 183,
-  "sin_geo:pk_fuera_de_rango": 54,
+  "ya_resueltos_antes": 445,
+  "objetivo": 134,
+  "sin_geo:pk_fuera_de_rango": 16,
   "sin_geo:linea_tranvria_metro": 8,
-  "resuelto_via_pk_osm_media": 32,
-  "sin_geo:sin_extremos": 28,
-  "sin_geo:extremos_fuera_de_gacetilla": 20,
-  "sin_geo:sin_pk": 20,
+  "resuelto_extremos_bloque_baja": 45,
+  "sin_geo:sin_extremos": 15,
+  "resuelto_estacion_osm_alta": 6,
+  "sin_geo:extremos_fuera_de_gacetilla": 18,
+  "sin_geo:sin_pk": 19,
   "sin_geo:ancla_inconsistente": 4,
-  "resuelto_via_pk_osm_baja": 8,
-  "resuelto_via_pk_osm_alta": 5,
-  "resuelto_via_pk_aprox_baja": 4
+  "resuelto_via_pk_osm_media": 2,
+  "resuelto_via_pk_osm_alta": 1
  },
  "resueltos": [
   {
-   "id": "cz-10050",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.32025,
-   "lng": 14.12109,
-   "nota": "pk 17.132 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-10092",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.38724,
-   "lng": 14.69756,
-   "nota": "pk 27.051 km en la línea Jindřichův Hradec–Obrataň (75.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-10149",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.77475,
-   "lng": 18.60376,
-   "nota": "pk 6.758 km en la línea Český Těšín–Albrechtice u Českého Těšína (10.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-10194",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.80761,
-   "lng": 15.99973,
-   "nota": "pk 44.33 km en la línea Havlíčkův Brod–Pardubice-Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-10326",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.33708,
-   "lng": 14.57344,
-   "nota": "pk 11.019 km en la línea Tábor–Bechyně (24.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-10455",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.35414,
-   "lng": 13.95365,
-   "nota": "pk 15.054 km en la línea Březnice–Strakonice (49.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-10747",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.30197,
-   "lng": 13.91668,
-   "nota": "pk 7.009 km en la línea Březnice–Strakonice (49.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-109",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 48.97346,
-   "lng": 17.40243,
-   "nota": "pk 11.923 km en la línea Brno hl. n–Uherské Hradiště (102.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-2187",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.22999,
-   "lng": 17.14004,
-   "nota": "pk 31.78 km en la línea Mikulovice st. hr–Hanušovice (48.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-2228",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.18638,
-   "lng": 13.8927,
-   "nota": "pk 61.796 km en la línea Strakonice–Volary (71.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-279",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.57418,
-   "lng": 15.3774,
-   "nota": "pk 57.13 km en la línea Jaroměř–Liberec (114.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-3572",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.93491,
-   "lng": 15.80434,
-   "nota": "pk 16.388 km en la línea Havlíčkův Brod–Pardubice-Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-386",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.75394,
-   "lng": 17.42092,
-   "nota": "pk 32.212 km en la línea Krnov–Olomouc hl. n (87.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-462",
-   "metodo": "via_pk_osm",
+   "id": "cz-10108",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 50.26085,
-   "lng": 14.429,
-   "nota": "pk 11.006 km en la línea Neratovice–Kralupy nad Vltavou (17.7 km de vía); dirección B (segundo extremo); ancla Neratovice a 6.3 km; proyección a la vía a 0.00 km"
+   "lat": 50.26066,
+   "lng": 14.31172,
+   "nota": "pk 439.311 km no encaja en el tramo estaciones Kralupy nad Vltavou–Nelahozeves (5.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-5164",
+   "id": "cz-10163",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.03434,
+   "lng": 16.51847,
+   "nota": "pk 97.346 km no encaja en el tramo Lichkov st. hr–Ústí nad Orlicí (24.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10246",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.99906,
+   "lng": 15.4733,
+   "nota": "pk 304.966 km no encaja en el tramo Česká Třebová–Praha-Libeň (158.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10255",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.26181,
+   "lng": 13.24248,
+   "nota": "pk 44.499 km no encaja en el tramo Klatovy–Železná Ruda-Alžbětín (31.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10376",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.6975,
+   "lng": 17.15626,
+   "nota": "pk 69.426 km no encaja en el tramo Štěpánov–Červenka (11.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10457",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.17864,
+   "lng": 16.60999,
+   "nota": "pk 158.353 km no encaja en el tramo Brno-Horní Heršpice modřické zhlaví–Brno-Maloměřice (2.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10462",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.00489,
+   "lng": 17.34491,
+   "nota": "pk 127.733 km no encaja en el tramo Moravský Písek–Nedakonice. Caída del pasajero en pk 127 (7.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10653",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.91315,
+   "lng": 15.91171,
+   "nota": "pk 116.61 km no encaja en el tramo Olbramkostel–Šumná (5.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-10670",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.85138,
+   "lng": 18.26612,
+   "nota": "accidente dentro de la estación Ostrava hlavní nádraží (el pk 266.795 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "cz-108",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.42749,
+   "lng": 17.43023,
+   "nota": "pk 87.15 km no encaja en el tramo Přerov–Věžky (4.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-277",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.85606,
+   "lng": 14.29474,
+   "nota": "pk 15.965 km no encaja en el tramo Mníšek pod Brdy–Čisovice (3.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-385",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.91928,
+   "lng": 14.62609,
+   "nota": "pk 11.454 km no encaja en el tramo Varnsdorf–Seifhennersdorf (5.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-3954",
    "metodo": "via_pk_osm",
    "confianza": "media",
-   "lat": 48.91492,
-   "lng": 17.33302,
-   "nota": "pk 4.982 km en la línea Strážnice–Veselí nad Moravou (7.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.46 km"
+   "lat": 49.15552,
+   "lng": 16.64798,
+   "nota": "pk 6.006 km en la línea estaciones Brno-Chrlice–Brno hl. n (8.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
   },
   {
-   "id": "cz-5265",
+   "id": "cz-440",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.84887,
+   "lng": 16.90193,
+   "nota": "pk 45.892 km no encaja en el tramo línea n.º 1 Zábřeh na Moravě–Lukavice na Moravě (5.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-4741",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 50.06317,
+   "lng": 14.43052,
+   "nota": "accidente dentro de la estación Vyšehrad (el pk 3.477 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "cz-4803",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.88466,
+   "lng": 17.28095,
+   "nota": "pk 8.985 km no encaja en el tramo Sudoměřice nad Moravou–Strážnice (6.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-4878",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.00025,
+   "lng": 17.42615,
+   "nota": "pk 94.356 km no encaja en el tramo Kunovice–Veselí nad Moravou (13.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-5451",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.04002,
+   "lng": 13.47158,
+   "nota": "pk 169.358 km no encaja en el tramo Plzeň hl. n–Žatec-Velichov (106.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-5587",
    "metodo": "via_pk_osm",
    "confianza": "alta",
-   "lat": 50.21017,
-   "lng": 15.80866,
-   "nota": "pk 23.066 km en la línea Pardubice hl. n–Jaroměř (40.8 km de vía); dirección A (primer extremo); ancla Hradec Králové hlavní nádraží a 0.5 km; proyección a la vía a 0.00 km"
+   "lat": 49.91506,
+   "lng": 15.42845,
+   "nota": "pk 2.14 km en la línea el puesto de tráfico D3 Skovice–la estación Čáslav místní nádraží (4.9 km de vía); dirección B (segundo extremo); ancla Čáslav a 2.1 km; proyección a la vía a 0.55 km"
   },
   {
-   "id": "cz-5413",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 48.94534,
-   "lng": 13.81625,
-   "nota": "pk 12.623 km en la línea Strakonice–Volary (71.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+   "id": "cz-568",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.76772,
+   "lng": 16.95548,
+   "nota": "pk 54.397 km no encaja en el tramo Mohelnice–Moravičany (2.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-5431",
-   "metodo": "via_pk_osm",
+   "id": "cz-6033",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.90843,
+   "lng": 12.88441,
+   "nota": "pk 422.162 km no encaja en el tramo Plzeň hl. n–Cheb (81.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-6052",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.71905,
+   "lng": 14.78904,
+   "nota": "pk 94.623 km no encaja en el tramo Česká Lípa hlavní nádraží–Liberec (61.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-6140",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.48186,
+   "lng": 16.55793,
+   "nota": "pk 182.324 km no encaja en el tramo Odb. Brno-Židenice–Svitavy (62.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-6267",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.71035,
+   "lng": 18.4882,
+   "nota": "pk 125.25 km no encaja en el tramo Český Těšín–Frýdek-Místek (20.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-6299",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.06322,
+   "lng": 14.85719,
+   "nota": "pk 378.501 km no encaja en el tramo Kolín–Praha-Libeň (51.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-6324",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.29067,
+   "lng": 16.1031,
+   "nota": "pk 147.745 km no encaja en el tramo Brno-Horní Heršpice–Jihlava (100.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-634",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.4269,
+   "lng": 14.43597,
+   "nota": "pk 343.109 km no encaja en el tramo Lysá nad Labem–Ústí nad Labem západ (77.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-733",
+   "metodo": "estacion_osm",
    "confianza": "alta",
-   "lat": 49.5966,
-   "lng": 17.27684,
-   "nota": "pk 0.58 km en la línea Opava východ–Olomouc hl. n (116.2 km de vía); dirección B (segundo extremo); ancla Olomouc hlavní nádraží a 0.4 km; proyección a la vía a 0.00 km"
+   "lat": 49.19045,
+   "lng": 16.61317,
+   "nota": "accidente dentro de la estación Brno hl.n. (el pk 142.352 km es el de la propia estación); punto = coordenadas de la gacetilla"
   },
   {
-   "id": "cz-5509",
-   "metodo": "via_pk_osm",
+   "id": "cz-736",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 49.31448,
-   "lng": 15.31279,
-   "nota": "pk 47.208 km en la línea Horní Cerekev–Tábor (48.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.22 km"
+   "lat": 49.67202,
+   "lng": 16.94571,
+   "nota": "pk 205.238 km no encaja en el tramo Přerov–Česká Třebová (87.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-5565",
+   "id": "cz-863",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.67391,
+   "lng": 17.90219,
+   "nota": "pk 186.78 km no encaja en el tramo Bohumín–Přerov (82.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-961",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.67202,
+   "lng": 16.94571,
+   "nota": "pk 191 km no encaja en el tramo Přerov–Česká Třebová (87.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-01-12-2014-zz-pa-amp",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.36123,
+   "lng": 13.67987,
+   "nota": "pk 292.845 km no encaja en el tramo Pačejov–Horažďovice předměstí (10.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-01-12-2014-zz-pa",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.36123,
+   "lng": 13.67987,
+   "nota": "pk 292.845 km no encaja en el tramo estaciones Pačejov–Horažďovice předměstí (10.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-10194-240228-interim-statement-zdarec-hlinsko-ii",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.79656,
+   "lng": 15.93977,
+   "nota": "pk 44.33 km no encaja en el tramo Žďárec u Skutče–Hlinsko v Čechách (8.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-10194-interim-statement-zdarec-hlinsko",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.79656,
+   "lng": 15.93977,
+   "nota": "pk 44.33 km no encaja en el tramo Žďárec u Skutče–Hlinsko v Čechách (8.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-10249-240815-interim-statement-2-karlstejn-zadni-treban",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.92537,
+   "lng": 14.18888,
+   "nota": "pk 28.285 km no encaja en el tramo Karlštejn–Zadní Třebaň (2.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-17-07-2017-zz-kazn-jov",
    "metodo": "via_pk_osm",
    "confianza": "media",
-   "lat": 49.84372,
-   "lng": 13.97388,
-   "nota": "pk 94.654 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+   "lat": 50.22753,
+   "lng": 13.40633,
+   "nota": "pk 22.694 km en la línea Plzeň hl. n–Žatec-Velichov (106.4 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
   },
   {
-   "id": "cz-5569",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-cz-21-09-2018-zz-sta-kov",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.55731,
+   "lng": 13.11645,
+   "nota": "pk 146.658 km no encaja en el tramo Plzeň-Jižní Předměstí–Česká Kubice frontera estatal (54.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-cz-26-05-2016-20160527-di-praha-hl-n",
+   "metodo": "estacion_osm",
    "confianza": "alta",
-   "lat": 50.08178,
-   "lng": 16.75603,
-   "nota": "pk 2.957 km en la línea Štíty–Dolní Lipka (16.4 km de vía); dirección B (segundo extremo); ancla Králíky a 0.1 km; proyección a la vía a 0.00 km"
+   "lat": 50.08296,
+   "lng": 14.43609,
+   "nota": "accidente dentro de la estación Praha hlavní nádraží (el pk 185.424 km es el de la propia estación); punto = coordenadas de la gacetilla"
   },
   {
-   "id": "cz-5655",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.78755,
-   "lng": 13.9797,
-   "nota": "pk 87.595 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-5690",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.78401,
-   "lng": 13.98237,
-   "nota": "pk 87.149 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-5725",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.27387,
-   "lng": 14.14046,
-   "nota": "pk 10.934 km en la línea Zdice–Protivín (103.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-5768",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-cz-5859-zz-st-ekov",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 50.24004,
-   "lng": 14.33763,
-   "nota": "pk 3.30359 km en la línea Chvatěruby–Úžice (3.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+   "lat": 50.71251,
+   "lng": 14.13592,
+   "nota": "pk 434.211 km no encaja en el tramo Ústí nad Labem-Střekov–Děčín východ (18.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-5838",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-cz-5978-interim-statement-domousice-hrivice",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 50.34178,
-   "lng": 15.91009,
-   "nota": "pk 114.188 km en la línea Jaroměř–Liberec (114.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+   "lat": 50.25926,
+   "lng": 13.72386,
+   "nota": "pk 27.917 km no encaja en el tramo Domoušice–Hřivice (5.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-5867",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-cz-5978-interim-statement-v2-ii-domousice-hrivice",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 49.88011,
-   "lng": 16.47042,
-   "nota": "pk 2.737 km en la línea Přerov–Česká Třebová (87.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.62 km"
+   "lat": 50.25926,
+   "lng": 13.72386,
+   "nota": "pk 27.917 km no encaja en el tramo estaciones Domoušice–Hřivice (5.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-5895",
-   "metodo": "via_pk_aprox",
+   "id": "cz-md-dehylov-final-171011",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 50.10048,
-   "lng": 12.67789,
-   "nota": "pk 21.42 km en la línea Krásný Jez–Cheb (33.7 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+   "lat": 49.87764,
+   "lng": 18.05965,
+   "nota": "pk 265.96 km no encaja en el tramo Ostrava-Svinov–Opava východ (25.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-6030",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.41281,
-   "lng": 16.09474,
-   "nota": "pk 64.457 km en la línea Trutnov hlavní nádraží–Chlumec nad Cidlinou (96.8 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-6046",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-final-report-30-07-2008-en-version",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 49.91526,
-   "lng": 15.39474,
-   "nota": "pk 13.8634 km en la línea Čáslav–Třemošnice (13.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+   "lat": 49.77541,
+   "lng": 13.06557,
+   "nota": "pk 374.1 km no encaja en el tramo Pňovany–Vranov u Stříbra (4.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-6082",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.49092,
-   "lng": 15.31692,
-   "nota": "pk 16.178 km en la línea Hradec Králové hlavní nádraží–Turnov (63.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.42 km"
+   "id": "cz-md-final-report-kostomlaty-nymburg-061011",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.07877,
+   "lng": 15.07124,
+   "nota": "pk 324.779 km no encaja en el tramo Kutná Hora hl. n–Lysá nad Labem (41.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-620",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.1946,
-   "lng": 17.06317,
-   "nota": "pk 20.285 km en la línea Mikulovice st. hr–Hanušovice (48.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+   "id": "cz-md-final-report-strancice-01072009",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.92255,
+   "lng": 14.56412,
+   "nota": "pk 155.675 km no encaja en el tramo Benešov u Prahy–Praha-Vršovice estación de pasajeros (36.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-6203",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-investigation-report-30072008",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.90843,
+   "lng": 12.88441,
+   "nota": "pk 374.1 km no encaja en el tramo Plzeň hl. n–Cheb (81.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "cz-md-zz-dp-ostrava-011112",
+   "metodo": "estacion_osm",
    "confianza": "alta",
-   "lat": 49.78618,
-   "lng": 14.22047,
-   "nota": "pk 3.119 km en la línea Dobříš–Apartadero Skochovice (30.1 km de vía); dirección A (primer extremo); ancla Dobříš a 2.7 km; proyección a la vía a 0.00 km"
+   "lat": 49.79517,
+   "lng": 18.27117,
+   "nota": "accidente dentro de la estación Moravská (sin pk utilizable); punto = coordenadas de la gacetilla"
   },
   {
-   "id": "cz-6279",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.76171,
-   "lng": 14.75141,
-   "nota": "pk 6.448 km en la línea Trhový Štěpánov–Benešov u Prahy (33.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-6280",
-   "metodo": "via_pk_aprox",
+   "id": "cz-md-zz-mohelka-po-prav-ch-aj-peme-210711",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 49.0819,
-   "lng": 15.06162,
-   "nota": "pk 7.847 km en la línea Jindřichův Hradec–Nová Bystřice (17.0 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+   "lat": 50.67582,
+   "lng": 15.12205,
+   "nota": "pk 140.722 km no encaja en el tramo Hodkovice nad Mohelkou–Rychnov u Jablonce nad Nisou (3.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-6303",
-   "metodo": "via_pk_aprox",
+   "id": "cz-md-zz-napajedla-080611",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 49.58432,
-   "lng": 16.68147,
-   "nota": "pk 12.688 km en la línea Chornice–Skalice nad Svitavou (24.0 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+   "lat": 49.23984,
+   "lng": 17.40996,
+   "nota": "pk 147.076 km no encaja en el tramo Přerov–Nedakonice (46.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-6306",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.01005,
-   "lng": 15.27207,
-   "nota": "pk 14.025 km en la línea Choceň–Velký Osek (85.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-6316",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.31482,
-   "lng": 15.38697,
-   "nota": "pk 49.634 km en la línea Veselí nad Lužnicí–Havlíčkův Brod (118.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-6333",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.09839,
-   "lng": 16.36779,
-   "nota": "pk 3.127 km en la línea Moravské Bránice–Oslavany (9.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-635",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.92015,
-   "lng": 17.8946,
-   "nota": "pk 4.981 km en la línea Opava východ–Hradec nad Moravicí (7.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-md-20200403-jaromer-06-09-17",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-zz-peruc-klobuky-v-cechach-310312",
+   "metodo": "extremos_bloque",
    "confianza": "baja",
-   "lat": 50.36898,
-   "lng": 16.00959,
-   "nota": "pk 9.171 km en la línea Jaroměř–Trutnov hlavní nádraží (52.7 km de vía); dirección A (primer extremo); ancla Jaroměř a 7.7 km; proyección a la vía a 0.00 km"
+   "lat": 50.31704,
+   "lng": 13.97772,
+   "nota": "pk 75.628 km no encaja en el tramo Peruc–Klobuky v Čechách (5.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-md-cz-06-04-2018-zz-lu-n-u-rakovn-ka-1",
-   "metodo": "via_pk_osm",
-   "confianza": "baja",
-   "lat": 50.09492,
-   "lng": 13.74957,
-   "nota": "pk 1.103 km en la línea Praha-Bubny–Rakovník (70.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-md-cz-10376-interim-statement-cervenka-stepanov-cz-10376",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.69722,
-   "lng": 17.15678,
-   "nota": "pk 69.426 km en la línea Prosenice–Česká Třebová (112.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-md-cz-28-10-2018-zz-ji-ice",
-   "metodo": "via_pk_aprox",
-   "confianza": "baja",
-   "lat": 50.20816,
-   "lng": 14.64122,
-   "nota": "pk 10.693 km en la línea Čelákovice–Neratovice (20.5 km de vía); dirección B supuesta (segundo extremo); sin ancla"
-  },
-  {
-   "id": "cz-md-cz-31-03-2017-20180515-di-smichov-radotin",
-   "metodo": "via_pk_osm",
+   "id": "cz-md-zz-praha-hl-n-290312",
+   "metodo": "estacion_osm",
    "confianza": "alta",
-   "lat": 50.03965,
-   "lng": 14.39514,
-   "nota": "pk 3.278 km en la línea Praha-Smíchov–Beroun (33.0 km de vía); dirección A (primer extremo); ancla Praha-Smíchov a 2.5 km; proyección a la vía a 0.00 km"
+   "lat": 50.08296,
+   "lng": 14.43609,
+   "nota": "accidente dentro de la estación Praha hlavní nádraží (el pk 186.118 km es el de la propia estación); punto = coordenadas de la gacetilla"
   },
   {
-   "id": "cz-md-cz-6020-p-ina-zavidov",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 50.03832,
-   "lng": 13.37401,
-   "nota": "pk 8.544 km en la línea Rakovník–Mladotice (46.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+   "id": "cz-md-zz-steti-libechov-200512",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 50.43555,
+   "lng": 14.41473,
+   "nota": "pk 383.535 km no encaja en el tramo Štětí–Liběchov (5.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   },
   {
-   "id": "cz-md-final-report-050611",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.32481,
-   "lng": 17.12256,
-   "nota": "pk 50.765 km en la línea Nezamyslice–Brno hlavní nádraží (54.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-md-final-report-velke-pavlovice-050312",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 48.91625,
-   "lng": 16.8497,
-   "nota": "pk 4.74 km en la línea Kobylí na Moravě–Velké Pavlovice (7.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
-  },
-  {
-   "id": "cz-md-zz-vojtechov-final-060111",
-   "metodo": "via_pk_osm",
-   "confianza": "media",
-   "lat": 49.79647,
-   "lng": 15.99241,
-   "nota": "pk 45.823 km en la línea Havlíčkův Brod–Pardubice/Rosice nad Labem (95.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+   "id": "cz-md-zz-vlastejovice-ledec-nad-sazavou-260812",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.71341,
+   "lng": 15.22104,
+   "nota": "pk 27.645 km no encaja en el tramo estaciones Vlastějovice–Ledeč nad Sázavou (7.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
   }
  ]
 }

@@ -1,0 +1,58 @@
+{
+ "cc": "PL",
+ "fuente_vias": "overpass_railway_rail_parcial",
+ "stats": {
+  "ya_resueltos_antes": 103,
+  "objetivo": 24,
+  "sin_geo:extremos_fuera_de_gacetilla": 8,
+  "sin_geo:ancla_inconsistente": 1,
+  "resuelto_via_pk_osm_media": 2,
+  "sin_geo:sin_pk": 4,
+  "sin_geo:sin_extremos": 3,
+  "sin_geo:pk_fuera_de_rango": 3,
+  "resuelto_extremos_bloque_baja": 1,
+  "resuelto_estacion_osm_alta": 2
+ },
+ "resueltos": [
+  {
+   "id": "pl-5852",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.8864,
+   "lng": 21.82498,
+   "nota": "pk 42.602 km en la línea 106 Rzeszów Główny–Jasło (70.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "pl-md-pl-10416-report-appendix-3-2024-en",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 52.13524,
+   "lng": 20.76826,
+   "nota": "pk 18.805 km no encaja en el tramo Podkowa Leśna Główna–Komorów (6.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "pl-md-pl-6343-raport-nr-pkbwk-03-2021-1-przyb-wka",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 49.94231,
+   "lng": 21.90984,
+   "nota": "pk 55.924 km en la línea 106 Rzeszów Główny–Jasło (70.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "pl-md-protok-strzelce-1-260711",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 53.12791,
+   "lng": 18.0827,
+   "nota": "accidente dentro de la estación Dworzec Wschód (el pk 2.728 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "pl-md-protok-strzelce-2-260711",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 53.12791,
+   "lng": 18.0827,
+   "nota": "accidente dentro de la estación Dworzec Wschód (sin pk utilizable); punto = coordenadas de la gacetilla"
+  }
+ ]
+}

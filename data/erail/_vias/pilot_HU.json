@@ -1,0 +1,314 @@
+{
+ "cc": "HU",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 342,
+  "objetivo": 151,
+  "sin_geo:linea_tranvria_metro": 8,
+  "sin_geo:sin_pk": 95,
+  "resuelto_extremos_bloque_baja": 29,
+  "sin_geo:sin_extremos": 3,
+  "resuelto_estacion_osm_alta": 8,
+  "sin_geo:ancla_inconsistente": 1,
+  "sin_geo:extremos_fuera_de_gacetilla": 4,
+  "sin_geo:pk_fuera_de_rango": 3
+ },
+ "resueltos": [
+  {
+   "id": "hu-1008",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.97645,
+   "lng": 20.85494,
+   "nota": "pk 13.75 km no encaja en el tramo Nyékládháza–Hejőkeresztúr (4.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-10198",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.2297,
+   "lng": 17.89987,
+   "nota": "pk 605.68 km no encaja en el tramo Eplény–Zirc (8.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-2317",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.81686,
+   "lng": 17.57528,
+   "nota": "pk 981.79 km no encaja en el tramo Badacsonytomaj–Révfülöp (9.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-256",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.49129,
+   "lng": 19.25592,
+   "nota": "pk 182.25 km no encaja en el tramo Pécel–Rákos (12.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-3612",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.49129,
+   "lng": 19.25592,
+   "nota": "pk 147.25 km no encaja en el tramo Rákos–Pécel (12.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-4704",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.17924,
+   "lng": 20.17533,
+   "nota": "accidente dentro de la estación Szolnok (el pk 903.941 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-4965",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 48.1065,
+   "lng": 20.80043,
+   "nota": "accidente dentro de la estación Miskolc-Gömöri (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-5673",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.48931,
+   "lng": 19.09128,
+   "nota": "accidente dentro de la estación Orczy tér (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-752",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.69988,
+   "lng": 18.88272,
+   "nota": "pk 565.88 km no encaja en el tramo Dunaföldvár–Paks (21.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-12-05-12-2012-315-5-zj",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.62048,
+   "lng": 19.42527,
+   "nota": "pk 398.8 km no encaja en el tramo Gödöllő–Aszód (11.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-16-05-16-2016-0534-5-zj",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.64672,
+   "lng": 19.09525,
+   "nota": "pk 220.42 km no encaja en el tramo Vác–Budapest-Nyugati pu (30.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2006-033-5-csajagbalatomkenese-090906",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.03,
+   "lng": 17.92689,
+   "nota": "pk 380.29 km no encaja en el tramo Székesfehérvár–Tapolca (82.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2007-0047-5-szony-en-06022007",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.73741,
+   "lng": 18.18784,
+   "nota": "pk 998.42 km no encaja en el tramo Almásfüzitő–Komárom (11.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2008-302-5-ferencvaros-14072008",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.46857,
+   "lng": 19.0886,
+   "nota": "accidente dentro de la estación Ferencváros (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-md-2008-335-5-zj-02082008",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.48712,
+   "lng": 18.35384,
+   "nota": "pk 1360 km no encaja en el tramo Kurd–Szakály-Hőgyész (9.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2008-351-5-zj-14082008",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.73461,
+   "lng": 19.9325,
+   "nota": "pk 102.66 km no encaja en el tramo Vámosgyörk–Gyöngyös (10.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2009-273-5-zj-19062009",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.88858,
+   "lng": 21.40129,
+   "nota": "pk 466.49 km no encaja en el tramo Tiszavasvári–Hajdúnánás (13.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2009-531-5-17102009",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.49121,
+   "lng": 21.55871,
+   "nota": "pk 2179.4 km no encaja en el tramo Ebes–Debrecen (12.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2010-074-5-11022010",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.8483,
+   "lng": 16.81385,
+   "nota": "pk 12.58 km no encaja en el tramo Andráshida–Zalaegerszeg (6.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2010-186-5-190410",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.6247,
+   "lng": 18.36039,
+   "nota": "pk 757.2 km no encaja en el tramo Tatabánya–Tata (10.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2010-382-5-21082010-rbotty-n-s-v-cr-t-t",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.70923,
+   "lng": 19.25088,
+   "nota": "pk 235.95 km no encaja en el tramo Őrbottyán–Vácrátót (7.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2010-597-5-19122010",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.43814,
+   "lng": 20.27385,
+   "nota": "pk 319.92 km no encaja en el tramo Hódmezővásárhelyi Népkert–Mártély (9.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2011-253-5-060611",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.34847,
+   "lng": 16.74352,
+   "nota": "pk 743.61 km no encaja en el tramo Bük–Acsád (9.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2012-354-5-26052012",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.94313,
+   "lng": 20.00478,
+   "nota": "pk 624.8 km no encaja en el tramo Szolnok–Kiskunfélegyháza (58.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2012-412-5-24062012",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.85959,
+   "lng": 18.70588,
+   "nota": "pk 156.98 km no encaja en el tramo Mezőfalva–Rétszilas (18.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2012-538-5-07082012",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.30954,
+   "lng": 16.59483,
+   "nota": "pk 64.8 km no encaja en el tramo Kőszeg–Szombathely (17.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2012-579-5-28082012",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.68208,
+   "lng": 17.63483,
+   "nota": "accidente dentro de la estación Győr (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-md-2012-638-5-19092012-szentes-s-szegv-r",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.62313,
+   "lng": 20.26119,
+   "nota": "pk 41.1 km no encaja en el tramo Szentes–Szegvár (7.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-2016-0041-5-zj-alairva-08-01-16",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.46857,
+   "lng": 19.0886,
+   "nota": "accidente dentro de la estación Ferencváros (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-md-2016-1105-5-zj-alairva-05-10-16-nagydorog-vajta",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.66484,
+   "lng": 18.64905,
+   "nota": "pk 172.34 km no encaja en el tramo Nagydorog–Vajta (11.0 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-21-06-14-2014-617-5-zj",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.75771,
+   "lng": 16.94225,
+   "nota": "pk 1609.96 km no encaja en el tramo Búcsúszentlászló–Zalaszentmihály-Pacsa (7.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-26-03-14-2014-0315-5-zj-alairva",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.5,
+   "lng": 19.0942,
+   "nota": "pk 67.9 km no encaja en el tramo estaciones Keleti pályaudvar–Puskás Ferenc Stadion (1.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-final-report-150706",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.03,
+   "lng": 17.92689,
+   "nota": "pk 380.29 km no encaja en el tramo n.º 29 Székesfehérvár–Tapolca (82.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-hu-10296-2022-0940-5-zj-en",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 47.31565,
+   "lng": 21.02905,
+   "nota": "pk 1674.36 km no encaja en el tramo Karcag–Püspökladány (15.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hu-md-hu-10336-2022-1289-5-zj-en",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.74958,
+   "lng": 18.11389,
+   "nota": "accidente dentro de la estación Komárom (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-md-hu-10656-2025-0073-5-zj-en",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 46.23959,
+   "lng": 20.14332,
+   "nota": "accidente dentro de la estación Szeged (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hu-md-hu-31-05-2012-2012-360-5-balatonszentgy-rgy-s-voly",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.651,
+   "lng": 17.26214,
+   "nota": "pk 1817.5 km no encaja en el tramo Balatonszentgyörgy–Sávoly (10.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "cc": "BG",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "objetivo": 56,
+  "sin_geo:sin_pk": 19,
+  "sin_geo:extremos_fuera_de_gacetilla": 34,
+  "sin_geo:extremos_degenerados": 1,
+  "sin_geo:sin_extremos": 2
+ },
+ "resueltos": []
+}
