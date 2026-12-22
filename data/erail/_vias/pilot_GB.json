@@ -1,0 +1,16 @@
+{
+ "cc": "GB",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 251,
+  "objetivo": 106,
+  "sin_geo:sin_extremos": 9,
+  "sin_geo:linea_tranvria_metro": 4,
+  "sin_geo:sin_pk": 89,
+  "sin_geo:extremos_fuera_de_gacetilla": 4,
+  "linea_entre_sin_pk_no_tocado": 1,
+  "otros_metodos:poblacion_osm": 3,
+  "otros_metodos:extremos_bloque": 2
+ },
+ "resueltos": []
+}

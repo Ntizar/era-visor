@@ -613,9 +613,18 @@ RE_CODIGO_B = re.compile(r"^\d{2,3}[A-Z]\s+")
 
 def parsear_pk(s):
     """'135,900' → 135.9; rangos '15,900–16,030' → punto medio; entero >10000 sin separador →
-    kilómetros-post alemanes en metros (de-10233 «56700» → 56,7 km)."""
+    kilómetros-post alemanes en metros (de-10233 «56700» → 56,7 km); Reino Unido
+    '18 millas 320 yardas' → km (milla = 1,609344 km, yarda = 0,9144 m)."""
     if not s:
         return None
+    t = str(s).lower()
+    mm = re.search(r"(\d+)\s*(?:millas?|miles?)\s*(?:(\d+)\s*(?:yardas?|yards?))?", t)
+    if mm:
+        km = int(mm.group(1)) * 1.609344 + (int(mm.group(2)) * 0.0009144 if mm.group(2) else 0)
+        if re.search(r"(\d+)\s*(?:yardas?|yards?)", t) and not re.search(r"\d+\s*(?:millas?|miles?)", t):
+            yd = re.search(r"(\d+)\s*(?:yardas?|yards?)", t)
+            return int(yd.group(1)) * 0.0009144
+        return round(km, 3)
     matches = re.findall(r"(\d{1,4})\s*[,+.]\s*(\d{1,3})(?!\d)", str(s))
     if matches:
         vals = [float(f"{a}.{b}") for a, b in matches]
@@ -688,7 +697,7 @@ def caso_estacion_interior(estacion, texto, gaz, idx):
 
 
 def interpolar(linea, pk, estaciones_pais, idx=None, red=None, estacion=None, texto=None,
-               fuente_vias="overpass"):
+               fuente_vias="overpass", pk_raw=None):
     """Sitúa el pk de un informe sobre la vía. → dict(resuelto, lat, lng, metodo, confianza,
     nota, motivo). Ver docstring del módulo para la cascada y la dirección del pk."""
     out = {"resuelto": False, "lat": None, "lng": None, "metodo": None,
@@ -806,6 +815,8 @@ def interpolar(linea, pk, estaciones_pais, idx=None, red=None, estacion=None, te
         confianza = "media"
     else:
         confianza = "baja"
+    if confianza == "media" and "mill" in str(pk_raw).lower():  # pk en millas británicas: origen de pk desconocido
+        confianza = "baja"
     if fuente_vias == "gacetilla_fallback" and confianza == "alta":
         confianza = "media"  # geometría de respaldo: no es vía OSM real
 
@@ -863,7 +874,8 @@ def pilot(cc):
             continue
         stats["objetivo"] += 1
         res = interpolar(u.get("linea"), pk, gaz, idx=idx, red=red,
-                         estacion=u.get("estacion"), texto=u.get("texto"), fuente_vias=fuente)
+                         estacion=u.get("estacion"), texto=u.get("texto"), fuente_vias=fuente,
+                         pk_raw=u.get("pk"))
         if res["resuelto"]:
             d["lat"], d["lng"] = res["lat"], res["lng"]
             d["metodo_geo"] = res["metodo"]
