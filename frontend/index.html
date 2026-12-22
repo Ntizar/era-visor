@@ -619,6 +619,14 @@
                         <canvas id="chPais"></canvas>
                     </div>
                 </div>
+                <div class="chart-row" id="rowEuropa">
+                    <div class="chart-card"><h3>Cobertura del mapa por país (con / sin coordenadas)</h3><canvas id="chCobertura"></canvas></div>
+                    <div class="chart-card"><h3>Víctimas por país (fallecidos y heridos graves)</h3><canvas id="chVictimasPais"></canvas></div>
+                </div>
+                <div class="chart-row" id="rowEuropa2">
+                    <div class="chart-card"><h3>Cómo se ha situado cada punto</h3><canvas id="chMetodoGeo"></canvas></div>
+                    <div class="chart-card"><h3>Por tipo de informe</h3><canvas id="chTipoInforme"></canvas></div>
+                </div>
                 <div class="chart-row">
                     <div class="chart-card">
                         <h3>Por subsistema (schema v2)</h3>
@@ -891,6 +899,10 @@ function initMapa() {
     capasBase.osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19, attribution: '© Colaboradores de OpenStreetMap'
     });
+    // Red ferroviaria de toda Europa: OpenRailwayMap (raster sobre datos OpenStreetMap, ODbL, sin clave)
+    capasBase.orm = L.tileLayer('https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png', {
+        subdomains: 'abcd', maxZoom: 19, opacity: 0.85, attribution: '© OpenRailwayMap · datos © OpenStreetMap (ODbL)'
+    });
     // Capas ADIF (WMS) — red ferroviaria española con trazado real
     // El WMS oficial de ADIF responde 403 desde hace poco; la red se dibuja
     // con la malla de PKs del propio repo (mismo trazado, sin depender de
@@ -903,7 +915,7 @@ function initMapa() {
         'IGN topográfico': capasBase.ignTopo,
         'IGN ortofoto': capasBase.ignOrto,
         'OpenStreetMap (toda Europa)': capasBase.osm
-    }, { 'Vías ADIF': capasBase.vias }, { collapsed: true }).addTo(mapa);
+    }, { 'Red ferroviaria de Europa (OpenRailwayMap)': capasBase.orm, 'Vías ADIF': capasBase.vias }, { collapsed: true }).addTo(mapa);
     cluster = L.markerClusterGroup();
     mapa.addLayer(cluster);
 }
@@ -1070,8 +1082,48 @@ function pintaDashboard() {
         options: { indexAxis: 'y', plugins: { legend: { display: false } } }
     });
 
+    pintaChartsEuropa();
     pintaChartsV2();
     pintaChartsRicos();
+}
+
+/* Gráficos del ámbito Europa: cobertura del mapa, víctimas y calidad del punto. */
+let chartCob, chartVic, chartMet, chartInf;
+const METODO_ES = { estacion_osm: 'Estación en OpenStreetMap (sobre la vía)', estacion_osm_texto: 'Estación por el texto del informe',
+    linea_entre: 'Punto medio de la línea entre dos estaciones', via_pk: 'Pk sobre la vía (España auditada)', via_pkteorico: 'Pk teórico (España auditada)',
+    estacion_ign: 'Estación (IGN, España auditada)', estacion_adif: 'Estación (ADIF, España auditada)', poblacion: 'Población (España auditada)',
+    poblacion_osm: 'Población en OpenStreetMap', poblacion_osm_texto: 'Población por el texto', sin_geo: 'Sin coordenadas' };
+const INFORME_ES = { final: 'Final', interino: 'Interino', notificacion: 'Notificación', relacion: 'Relación de sucesos', extracto: 'Extracto', otro: 'Otro' };
+function pintaChartsEuropa() {
+    const eu = AMBITO === 'eu';
+    for (const id of ['rowEuropa', 'rowEuropa2']) document.getElementById(id).style.display = eu ? '' : 'none';
+    if (!eu) return;
+    const porPais = {};
+    for (const r of VISTA) { const p = porPais[r.pais] = porPais[r.pais] || { n: 0, geo: 0, fal: 0, her: 0 }; p.n++; if (r.lat) p.geo++; p.fal += r.fallecidos || 0; p.her += r.heridos_graves || 0; }
+    const pp = Object.entries(porPais).sort((a, b) => b[1].n - a[1].n).slice(0, 14);
+    const nom = x => NOMBRE_PAIS[x[0]] || x[0];
+    const op = { indexAxis: 'y', plugins: { legend: { display: true } }, scales: { x: { beginAtZero: true, stacked: true, ticks: { precision: 0 } }, y: { stacked: true } } };
+    if (chartCob) chartCob.destroy();
+    chartCob = new Chart(document.getElementById('chCobertura'), { type: 'bar',
+        data: { labels: pp.map(nom), datasets: [{ label: 'Con coordenadas', data: pp.map(x => x[1].geo), backgroundColor: TONOS[0] },
+            { label: 'Sin coordenadas', data: pp.map(x => x[1].n - x[1].geo), backgroundColor: '#cbd5e1' }] }, options: op });
+    const vic = Object.entries(porPais).sort((a, b) => (b[1].fal + b[1].her) - (a[1].fal + a[1].her)).slice(0, 14);
+    if (chartVic) chartVic.destroy();
+    chartVic = new Chart(document.getElementById('chVictimasPais'), { type: 'bar',
+        data: { labels: vic.map(nom), datasets: [{ label: 'Fallecidos', data: vic.map(x => x[1].fal), backgroundColor: '#dc2626' },
+            { label: 'Heridos graves', data: vic.map(x => x[1].her), backgroundColor: '#d97706' }] }, options: { ...op, scales: { x: { beginAtZero: true, stacked: true }, y: { stacked: true } } } });
+    const met = {};
+    for (const r of VISTA) { const m = METODO_ES[r.metodo_geo] || r.metodo_geo || 'Sin coordenadas'; met[m] = (met[m] || 0) + 1; }
+    if (chartMet) chartMet.destroy();
+    chartMet = new Chart(document.getElementById('chMetodoGeo'), barras(Object.entries(met).sort((a, b) => b[1] - a[1]), TONOS[1]));
+    const inf = {};
+    for (const r of VISTA) { const t = INFORME_ES[r.tipo_informe] || r.tipo_informe || 'Sin dato'; inf[t] = (inf[t] || 0) + 1; }
+    if (chartInf) chartInf.destroy();
+    chartInf = new Chart(document.getElementById('chTipoInforme'), barras(Object.entries(inf).sort((a, b) => b[1] - a[1]), TONOS[2]));
+}
+function barras(entries, color) {
+    return { type: 'bar', data: { labels: entries.map(x => x[0]), datasets: [{ data: entries.map(x => x[1]), backgroundColor: color }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, ticks: { precision: 0 } } } } };
 }
 
 /* ===== CHARTS SCHEMA V2 (KAIZEN) ===== */
@@ -1644,6 +1696,8 @@ async function cambiaAmbito(v) {
     document.getElementById('filterAmbito').value = v;
     // capa base: IGN solo cubre España; para toda Europa, OpenStreetMap
     if (v === 'eu' && !mapa.hasLayer(capasBase.osm)) { mapa.removeLayer(capasBase.ignGris); capasBase.osm.addTo(mapa); }
+    if (v === 'eu') { if (!mapa.hasLayer(capasBase.orm)) capasBase.orm.addTo(mapa); if (mapa.hasLayer(capasBase.vias)) mapa.removeLayer(capasBase.vias); }
+    if (v === 'es') { if (mapa.hasLayer(capasBase.orm)) mapa.removeLayer(capasBase.orm); if (!mapa.hasLayer(capasBase.vias)) capasBase.vias.addTo(mapa); }
     if (v === 'es' && mapa.hasLayer(capasBase.osm)) { mapa.removeLayer(capasBase.osm); capasBase.ignGris.addTo(mapa); }
     const ov = document.getElementById('loadingOverlay');
     if (v === 'eu') {

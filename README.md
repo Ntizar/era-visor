@@ -426,6 +426,24 @@ interpolar los puntos kilométricos sobre la vía (los pk ya están en el JSON d
 auditoría de los puntos `duda` contra el informe. Un informe croata quedó sin estructurar (el
 proveedor del modelo lo bloquea por contenido).
 
+## MCP de consultas (`scripts/mcp-era-visor.py`)
+
+Cualquier agente (Claude Code, Cursor, Hermes) puede preguntar a la base sin bajar los JSON:
+
+```shell
+python scripts/mcp-era-visor.py --test        # autochequeo del protocolo y de las 6 herramientas
+claude mcp add era-visor -- python scripts/mcp-era-visor.py
+```
+
+| Herramienta | Para qué |
+|---|---|
+| `estado` | Cifras vivas: registros, países, víctimas, % con coordenadas, métodos de geolocalización |
+| `tipos` | Valores admisibles de los filtros (tipos de suceso, de informe, países) |
+| `estadisticas` | Agrega por `pais`, `anio`, `tipo`, `tipo_informe` o `metodo_geo`, con víctimas y cobertura |
+| `buscar_informes` | Texto libre (estación, pueblo, línea, título) + país, año, tipo, víctimas mínimas |
+| `informe` | Ficha completa por id: datos, coordenadas, resumen en castellano, causas y recomendaciones |
+| `cercanos` | Investigaciones a menos de X km de un punto (lat, lng) |
+
 ## Referencias
 
 - `docs/analisis-inicial.md` — análisis de exploración de la fuente (eRAIL, web ERA, conteos por
