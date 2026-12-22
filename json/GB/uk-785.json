@@ -1,0 +1,49 @@
+{
+ "id": "uk-785",
+ "pais": "GB",
+ "erail_id": "UK-785",
+ "md_es": "md-es/UK/2009/100805_R112010_Windsor_11102009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "11/2010",
+ "titulo": "Descarrilamiento de un tren especial en la estación Windsor and Eton Riverside, 11 de octubre de 2009",
+ "fecha_suceso": "2009-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Windsor and Eton Riverside",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea secundaria de Windsor (bifurcación desde London Waterloo–Reading en Staines)",
+  "texto": "Curva a la derecha de radio 1 en 400 en el andén 1, cerca de los topes, aproximadamente en la chainage +25m 48c"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Group",
+  "First GBRf",
+  "St Leonards Railway Engineering Ltd"
+ ],
+ "resumen": "El 11 de octubre de 2009, el tren especial 1Z75 procedente de London Waterloo descarriló al llegar a la estación Windsor and Eton Riverside a baja velocidad (6,9 km/h). Los ejes delanteros de ambos bogies del primer coche de la DEMU Class 201 descarrilaron al aproximarse a los topes del andén 1. El tren estaba formado por locomotoras Class 73 y una unidad múltiple dieléctrica preservada de cinco coches. No se reportaron heridos, pero el servicio normal quedó suspendido varias horas.",
+ "causa_directa": "Ampliación dinámica excesiva de la calzada en la curva del andén 1, causada por traviesas podridas y desplazamiento de las placas de sujeción que no fue corregido pese a haber sido identificado previamente.",
+ "causas_sistemicas": "Deficiencias en la formación del personal de inspección de vía para identificar problemas de calzada dinámica; fallos en la gestión de datos de mantenimiento en el sistema Ellipse (repriorizaciones excesivas sin seguimiento adecuado); limitación de los vehículos registradores de vía para cubrir tramos lentos como esta línea; deficiencias en los procedimientos de auditoría que permitieron la repetición de problemas ya identificados.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Revisar el programa de formación en competencias para todo el personal involucrado en la inspección de vía, incluyendo la identificación visual de la banda de rodadura anormal y su relación con el desplazamiento de las placas de sujeción y la calzada ancha como indicador de problemas de calzada dinámica y riesgo potencial de descarrilamiento.",
+  "Recomendación 2 (destinatario: Network Rail): Desarrollar una propuesta para la medición periódica de la calzada dinámica en ubicaciones potencialmente vulnerables no cubiertas por un vehículo registrador de vía, e implementar las medidas identificadas según corresponda.",
+  "Recomendación 3 (destinatario: Network Rail): Modificar los procedimientos de planificación de auditorías para incluir como insumo una revisión de los resultados de auditorías relevantes anteriores y de la acción adoptada, independientemente de que la acción asociada esté abierta o cerrada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-10-11",
+ "titulo_erail": "Train derailment, 11/10/2009, Windsor and Eton Riverside station (United Kingdom)",
+ "ubicacion_erail": "Windsor and Eton Riverside station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4857461,
+ "lng": -0.6062953,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Windsor and Eton Riverside",
+ "estacion": "Windsor and Eton Riverside"
+}

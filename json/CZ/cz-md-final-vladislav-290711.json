@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-final-vladislav-290711",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_Vladislav-290711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2232/2011/DI",
+ "titulo": "Lesión de una pasajera menor de edad que descendió del tren Os 4813 en un lugar no accesible al público en la estación de Vladislav",
+ "fecha_suceso": "2011-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vladislav",
+  "provincia": null,
+  "pk": "43,905",
+  "linea": "línea n.º 2",
+  "texto": "Estación de Vladislav, vía de estación n.º 1, dirección desde la estación de Studenec"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de julio de 2011, el tren de pasajeros Os 4813 se detuvo excepcionalmente en la estación de Vladislav en un lugar no destinado al embarque y desembarque de pasajeros. El sistema de información a bordo anunció automáticamente «parada Vladislav» y las puertas de cierre central se desbloquearon, induciendo a error a los pasajeros. Varios niños y adultos bajaron a la vía adyacente por la que circulaba el tren Os 4814. Una menor de edad resultó lesionada con un corte en la frente mientras saltaba a la vía.",
+ "causa_directa": "Descenso de una pasajera del tren en un lugar que no estaba determinado para el ascenso y descenso de pasajeros.",
+ "causas_sistemicas": "1) Inducción a error de los pasajeros por el sistema de información a bordo, que anunció «parada Vladislav» en un lugar no destinado al embarque/desembarque. 2) Desbloqueo de las puertas de cierre central del tren, que confirmó la duda de los pasajeros. 3) Las normas internas del gestor de infraestructura no prevén procedimientos para garantizar la seguridad de los pasajeros cuando el tren se detiene excepcionalmente fuera de un punto destinado al embarque y desembarque.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: equipar sin dilación todas las cabinas de DV con un elemento de control que permita al maquinista desactivar el anuncio automático del sistema informativo a bordo activado por el desbloqueo de las puertas de cierre central.",
+  "A České dráhy, a. s.: equipar también con dicho elemento de control todos los DV que se incorporen al servicio de forma nueva.",
+  "A Správa železniční dopravní cesty, s. o.: incorporar a la norma interna SŽDC (ČD) D2 una disposición que garantice la seguridad de los pasajeros cuando un tren se detenga excepcionalmente en un lugar no destinado al embarque y desembarque.",
+  "A la Autoridad Ferroviaria Checa (Drážní úřad): adoptar medidas propias para garantizar la aplicación de las recomendaciones anteriores también por parte de los demás transportistas y operadores de vías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2126057,
+ "lng": 15.9658068,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vladislav",
+ "estacion": "Vladislav"
+}

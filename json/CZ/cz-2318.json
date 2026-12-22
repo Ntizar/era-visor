@@ -1,0 +1,50 @@
+{
+ "id": "cz-2318",
+ "pais": "CZ",
+ "erail_id": "CZ-2318",
+ "md_es": "md-es/CZ/2013/ZZ_Nepomuk_20052013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1528/2013/DI",
+ "titulo": "Descarrilamiento de la locomotora 242.203-8 del tren R 923 en la estación ferroviaria de Nepomuk (República Checa)",
+ "fecha_suceso": "2013-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nepomuk",
+  "provincia": null,
+  "pk": "314,248",
+  "linea": null,
+  "texto": "Vía nacional, estación ferroviaria de Nepomuk, 1.ª vía de estación, aguja n.º 22, pk 314,248"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC, s.o.)",
+  "České dráhy, a.s."
+ ],
+ "resumen": "El 20 de mayo de 2013, a las 18:35 h, el bogie trasero de la locomotora 242.203-8 descarriló durante la circulación del tren de larga distancia R 923 al llegar a la estación de Nepomuk. La causa inmediata fue la soltura y caída de los tornillos de unión de la guía superior e inferior del bloque de transmisión de las fuerzas de tracción del bogie trasero. No hubo lesionados; el daño material ascendió a 2 476 849 Kč.",
+ "causa_directa": "Soltura y caída de los tornillos de unión de la guía superior e inferior del bloque de transmisión de las fuerzas de tracción del bogie trasero de la locomotora 242.203-8.",
+ "causas_sistemicas": "En la norma interna de mantenimiento ČD V 25 se establecía solo una comprobación visual del apriete de los tornillos sin cumplir el método de aseguramiento prescrito por el fabricante (taladrado de cabezas y alambre de seguridad). Además, para los grados de mantenimiento «reparación periódica de ajuste» y «reparación periódica principal» se fijaba un valor recomendado de recorrido en kilómetros en lugar de un límite superior vinculante.",
+ "recomendaciones": [
+  "A České dráhy, a.s.: fijar en el anexo n.º 1 del reglamento interno ČD V 25 el límite superior del intervalo de recorrido en kilómetros para los grados de mantenimiento «reparación periódica de acoplamiento» y «reparación periódica principal».",
+  "A České dráhy, a.s.: modificar la redacción del art. 20 del reglamento interno ČD V 25 para que el límite superior del intervalo de recorrido en kilómetros sea obligatorio también para la «reparación periódica de acoplamiento» y la «reparación periódica principal».",
+  "A České dráhy, a.s.: completar en el punto 1.11 del reglamento interno ČD V 25 (grado «atención operativa», HDV serie 242) la comprobación visual del apriete de los tornillos con la comprobación de la fijación y el estado de los alambres de aseguramiento.",
+  "A ČD Cargo, a.s. (locomotoras series 230 y 240): realizar una comprobación puntual centrada en el apriete de los tornillos de unión de la guía superior e inferior de la transmisión de las fuerzas de tracción.",
+  "A ČD Cargo, a.s.: asegurar los tornillos de unión de la guía superior e inferior del modo prescrito por el fabricante — taladrar las cabezas de los tornillos, pasar un alambre de aseguramiento por los orificios uniendo dos cabezas y apretarlo firmemente.",
+  "A la Autoridad Ferroviaria (NSA): adoptar medida propia encaminada a garantizar la realización de las recomendaciones anteriores también para los demás operadores ferroviarios que exploten locomotoras de las series 230, 240 y 242."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-05-20",
+ "titulo_erail": "Train derailment, 20.5.2013, Nepomuk station (Czech Republic)",
+ "ubicacion_erail": "Nepomuk station",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4974472,
+ "lng": 13.6088119,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nepomuk",
+ "estacion": "Nepomuk"
+}

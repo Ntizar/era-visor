@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-280809-230210-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-280809-230210-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0046/2009",
+ "titulo": "Descarrilamiento del tren de viajeros 18160 en la estación de El Rebollar (Valencia) por accionamiento indebido de aguja",
+ "fecha_suceso": "2009-08-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "El Rebollar",
+  "provincia": "Valencia",
+  "pk": "22+600",
+  "linea": "310 Aranjuez/Valencia - Estación del Nord, tramo Utiel-Buñol",
+  "texto": "PK 22+600, entrada a la estación de El Rebollar, lado Utiel, vía 2 (desviada), aguja nº 2"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 28 de agosto de 2009 a las 13:33 h, el tren de viajeros de media distancia 18160 de Renfe Operadora, procedente de Villaverde Bajo con destino Valencia estación del Nord, descarriló al entrar en la estación de El Rebollar (Valencia). La jefa de circulación, en su primer día de servicio en dicha estación, accionó la aguja nº 2 a normal cuando el último coche del tren aún se encontraba sobre ella, provocando el descarrilamiento del segundo eje del penúltimo bogie y del último bogie. No hubo víctimas mortales ni heridos, ni daños importantes en material rodante ni infraestructura.",
+ "causa_directa": "Accionamiento indebido de la aguja nº 2 por parte de la responsable de circulación, al encontrarse sobre ella el último coche del tren 18160, incumpliendo los artículos 268 y 311 del RGC.",
+ "causas_sistemicas": "La jefa de circulación era su primer día de servicio en la estación de El Rebollar y no recibió formación específica sobre la imposibilidad de maniobrar agujas con una circulación sobre ellas. El enclavamiento Bouré permite el accionamiento de las agujas antes de que las circulaciones las libren.",
+ "recomendaciones": [
+  "46/09-1 (destinatario: Adif): En la formación de los responsables de circulación se debe insistir en aquella específica que contemple la realización de itinerarios con accionamiento de desvíos a distancia sin efecto pedal."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-08-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

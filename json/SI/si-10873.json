@@ -1,0 +1,40 @@
+{
+ "id": "si-10873",
+ "pais": "SI",
+ "erail_id": "SI-10873",
+ "md_es": "md-es/SI/2018/si-10873 - final report, med postajama ljubljana in ljubljana zalog, 25. 5. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-16/2018/1",
+ "titulo": "Colisión del tren de pasajeros InterCity nº 518 contra una peatona en la línea nº 10, entre Liubliana y Liubliana Zalog",
+ "fecha_suceso": "2018-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Liubliana",
+  "provincia": null,
+  "pk": "561.057",
+  "linea": "línea nº 10",
+  "texto": "Vía D-10 de la línea nº 10, entre las estaciones de Liubliana y Liubliana Zalog, delante del paso superior sobre la ronda este de Liubliana, a 657 m antes del apeadero de Liubliana Polje, en un paso irregular no autorizado"
+ },
+ "entidades": [
+  "Slovenske železnice-Potniški promet, d.o.o.",
+  "SŽ-Infrastruktura, d.o.o."
+ ],
+ "resumen": "El 25 de mayo de 2018 a las 15:25, el tren de pasajeros InterCity nº 518, que circulaba desde Liubliana hacia Zidani Most por la vía D-10 de la línea nº 10, colisionó contra una peatona que cruzaba la vía por un sendero no reglamentado en el pk 561,057. La mujer, acompañada de su hijo, intentaban cruzar la doble vía cuando oyeron al tren; el hijo logró apartarse pero la madre no consiguió abandonar la zona peligrosa a tiempo. La peatona falleció en el lugar del accidente. La causa directa fue la imprudencia de la peatona al cruzar en un punto con visibilidad extremadamente deficiente por la vegetación exuberante propia de mayo.",
+ "causa_directa": "La imprudencia de la peatona, que cruzó la vía en un lugar peligroso donde la visibilidad era extremadamente deficiente debido a la vegetación exuberante, sin asegurarse de manera fiable de que podía hacerlo de forma segura, pisando la vía D-10 en el momento en que un tren llegaba por dicha vía.",
+ "causas_sistemicas": "La configuración de la vía en curva a la izquierda en la zona del paso no regulado, y la alta vegetación que actúa como amortiguador acústico del ruido de los trenes, impidiendo oír la llegada del tren con suficiente antelación. En mayo la vegetación crece exuberantemente reduciendo el campo visual y atenuando significativamente el ruido ferroviario en pocos días. Existían múltiples accesos no autorizados creados por ciudadanos en la zona, utilizados diariamente como atajos.",
+ "recomendaciones": [
+  "Se recomienda al gestor de la infraestructura ferroviaria pública, SŽ-Infrastruktura, d.o.o., que dentro del marco del sistema de gestión segura del tráfico ferroviario regule la zona de la vía en el área del accidente de modo que se impida el cruce de la vía, eliminando los accesos creados por los ciudadanos en zona peligrosa sin visibilidad."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-05-25",
+ "titulo_erail": "Accident to persons caused by RS in motion, 25/5/2018, between Ljubljana and Ljubljana Zalog stations, track D-10 of line No. 10, km 561.057",
+ "ubicacion_erail": "between Ljubljana and Ljubljana Zalog stations, track D-10 of line No. 10, km 561.057",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

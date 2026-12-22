@@ -1,0 +1,47 @@
+{
+ "id": "hu-4457",
+ "pais": "HU",
+ "erail_id": "HU-4457",
+ "md_es": "md-es/HU/2014/HU 19.07.2014 2014_0605_5_Papirgyar-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0605-5",
+ "titulo": "Descarrilamiento de tren de pasajeros en la línea del Ferrocarril Estatal Forestal de Lillafüred, Papírgyár–Puskaporos",
+ "fecha_suceso": "2014-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Papírgyár-Puskaporos",
+  "provincia": null,
+  "pk": "53",
+  "linea": "Ferrocarril Estatal Forestal de Lillafüred (LÁEV), tramo Papírgyár–Puskaporos",
+  "texto": "PK 53, tramo entre las estaciones Papírgyár y Puskaporos, vía estrecha regional"
+ },
+ "entidades": [
+  "Északedű Zrt.",
+  "LÁEV (Lillafüred Állami Erdészeti Vasút)"
+ ],
+ "resumen": "El 18 de junio de 2014, la locomotora D02-510 del tren regional de pasajeros n.º 2300 descarriló con un eje en el PK 53 del tramo Papírgyár-Puskaporos, en la línea del Ferrocarril Estatal Forestal de Lillafüred. Este fue el tercer descarrilamiento en una serie de cinco ocurridos en poco tiempo con dos locomotoras que remolcaban trenes de pasajeros. No se produjeron lesiones personales ni daños materiales, pero la repetición seriada motivó al KBSZ a investigar a partir del tercer evento. La investigación determinó que ambas locomotoras presentaban defectos técnicos que provocaban marcha inestable y podían causar descarrilamientos.",
+ "causa_directa": "En los tres primeros descarrilamientos, en el bogie renovado de la locomotora D02-510 se instalaron muelles más blandos de los necesarios; en el bulón de giro del bogie de la locomotora implicada en los sucesos 4-5 se detectó un defecto. Ambos defectos provocaban una marcha inestable que podía derivar en descarrilamiento.",
+ "causas_sistemicas": "El taller de reparación de vehículos fue demolido sin que se hubiera sustituido previamente, imposibilitando un mantenimiento adecuado. No existen procesos de mantenimiento de vehículos organizados (sin normas, medios ni documentación verificable). No se dispone de instrumentos básicos para la inspección de vehículos. Al encargar los muelles de helicoidal no se proporcionaron características exactas ni se comprobó su conformidad en la recepción. Las normas de mantenimiento de la vía aplicadas están obsoletas y son injustificadamente estrictas sin justificación técnica.",
+ "recomendaciones": [
+  "A la empresa ferroviaria: eliminar las deficiencias en materia de mantenimiento de vehículos, implantar un sistema de mantenimiento verificable con determinación objetiva, registro y verificación periódica de dimensiones y datos de seguridad de circulación, así como un sistema documental.",
+  "A los ferrocarriles de ancho métrico: elaborar su instrucción de supervisión de la vía con límites dimensionales proporcionales a los riesgos de seguridad y justificadamente permisivos.",
+  "A la empresa ferroviaria: poner en consonancia la carga por eje soportable por la vía férrea, la carga por eje autorizada y la carga por eje de los vehículos circulantes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Vb no emitió recomendación formal de seguridad dado que la empresa ferroviaria ya adoptó medidas correctivas durante el período de investigación, pero formuló las observaciones anteriores. La compañía铁路 no está obligada a obtener licencia ni certificado de seguridad ferroviaria. Se investigaron cinco descarrilamientos seriados (24/05/2014, 07/06/2014, 18/06/2014, 15/07/2014, 19/07/2014) con dos locomotoras distintas (D02-510 y Mk48,2021).",
+ "fecha": "2014-07-19",
+ "titulo_erail": "Spad, 19-07-14, Dunakeszi (Hungary)",
+ "ubicacion_erail": "Dunakeszi",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6259102,
+ "lng": 19.1359673,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dunakeszi",
+ "estacion": "Dunakeszi"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "be-md-r-sum-melsele",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/résumé melsele.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un tren de viajeros de la SNCB con una grúa ferroviaria-carretera en Melsele",
+ "fecha_suceso": "2016-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Melsele",
+  "provincia": null,
+  "pk": null,
+  "linea": "L.59",
+  "texto": "Zona entre Melsele-Rooster y Zwijndrecht-Wijksporen, a la altura de la señal FX-C.12, cerca del paso a nivel 9"
+ },
+ "entidades": [
+  "SNCB"
+ ],
+ "resumen": "Durante unas obras de renovación de raíles en la línea L.59 entre Y-Melsele y Y-Fort Zwijndrecht, el brazo de una grúa ferroviaria-carretera invadió el espacio libre de la vía adyacente al girar hacia ella para transferir obreros a una furgoneta. El tren IC E727 colisionó con el brazo de la grúa, que fue empujado y descarriló, provocando heridas graves permanentes a un obrero cuyo pie quedó atrapado. El accidente ocurrió porque no se activó ningún método de seguridad eficaz: el agente de tráfico aplicó un método no previsto (método 3) en lugar del método 2 acordado (procedimiento S_460).",
+ "causa_directa": "Invasión del espacio libre de la vía adyacente por parte del brazo de la grúa y el hecho de haber permitido que el tren circulase en esta zona sin activar un método de seguridad eficaz.",
+ "causas_sistemicas": "Comunicación deficiente entre las distintas partes implicadas (bloque, jefe de trabajo, vigilantes); cambio no comunicado del método de seguridad previsto (2) a uno no previsto (3); incumplimiento de las normas de liberación de vía y de uso de formularios; ausencia de análisis de riesgos del contratista para los métodos de seguridad impuestos; falta de procedimientos completos para inicio, interrupción y cambio de métodos de seguridad; atención limitada en formaciones a peligros de condiciones dinámicas de explotación.",
+ "recomendaciones": [
+  "Recomendación 1 – Al gestor de la infraestructura: velar por que un método de seguridad esté siempre activo durante la ejecución de trabajos.",
+  "Recomendación 2 – Al gestor de la infraestructura y al contratista: velar por que la comunicación entre las distintas partes interesadas sea exhaustiva y unívoca, ya sea al inicio o al final de un método de seguridad o durante el cambio de uno a otro.",
+  "Recomendación 3 – Al gestor de la infraestructura y al contratista: velar por que las normas de «liberación de la vía» y las instrucciones relativas a la utilización de los formularios se respeten estrictamente.",
+  "Recomendación 4 – Al gestor de la infraestructura: asegurarse de que existen procedimientos completos para el inicio y la interrupción de los métodos de seguridad y para el cambio de un método de seguridad a otro.",
+  "Recomendación 5 – Al contratista: velar por que se realice un análisis de riesgos (incluidas las medidas correspondientes) para la aplicación de los métodos de seguridad que impone el gestor de la infraestructura.",
+  "Recomendación 6 – Al gestor de la infraestructura y al contratista: asegurarse de que el contratista incluya en su plan de seguridad y salud un análisis de los riesgos para los métodos de seguridad previstos.",
+  "Recomendación 7 – Al contratista y al gestor de la infraestructura: velar por que las formaciones traten los peligros y riesgos relacionados con la modificación de las condiciones de explotación (condiciones de trabajo dinámicas)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2108218,
+ "lng": 4.2880062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Melsele",
+ "estacion": "Melsele"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "uk-784",
+ "pais": "GB",
+ "erail_id": "UK-784",
+ "md_es": "md-es/UK/2009/100408_R72010_Hampton Loade_28092009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2010",
+ "titulo": "Descarrilamiento del tender de una locomotora de vapor en Hampton Loade, Severn Valley Railway",
+ "fecha_suceso": "2009-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hampton Loade",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kidderminster–Bridgnorth (Severn Valley Railway)",
+  "texto": "Vía sencilla al sur de la estación de Hampton Loade, cerca de los desvíos del apartadero, sobre terraplén de ceniza en la orilla occidental del río Severn"
+ },
+ "entidades": [
+  "Severn Valley Railway (Holdings) Plc",
+  "Severn Valley Railway (Guarantee) Company"
+ ],
+ "resumen": "El 28 de septiembre de 2009 se produjo un descarrilamiento en la línea patrimonial de Severn Valley Railway entre Kidderminster y Bridgnorth. El tender de una locomotora de vapor Ivatt clase 4MT 2-6-0 número 43106 que remolcaba seis coches de pasajeros ex-BR Mark 1 se descarriló hacia la derecha al acercarse a la estación de Hampton Loade a menos de 16 km/h. No hubo heridos, pero se causaron daños significativos en la vía y en el tender, y la línea permaneció cerrada durante cinco días mientras se restablecía una vía sencilla a través de la estación.",
+ "causa_directa": "La rueda delantera derecha del furgón trepó sobre el raíl en el lugar de un alabeo de vía. Se había montado un muelle incorrecto en este eje del furgón.",
+ "causas_sistemicas": "El sistema de mantenimiento de vía de SVR era deficiente, sin proceso para la medición rutinaria de la geometría de la vía. SVR no siguió su SGSS ni sus estándares de empresa del departamento de ingeniería; el grado de incumplimiento no fue conocido por la dirección debido a la ausencia de auditorías. La comunicación deficiente de información de seguridad entre las dos empresas separadas de SVR dificultó que el personal conociera los requisitos aplicables.",
+ "recomendaciones": [
+  "SVR debe revisar y modificar sus procedimientos para gestionar el riesgo derivado de las condiciones de la vía, incluyendo periodicidad de comprobaciones, técnicas de medición, límites de geometría de vía y acciones asociadas, y registrar los arreglos de gestión en el SGSS.",
+  "SVR debe modificar su SGSS para que haga referencia a los estándares de empresa del departamento de ingeniería.",
+  "SVR debe instruir de nuevo a todo el personal y voluntarios sobre el SGSS y sus responsabilidades.",
+  "SVR debe revisar su estructura de gestión para mejorar la comunicación de la información relacionada con la seguridad dentro de la empresa ferroviaria.",
+  "SVR debe implantar procedimientos que garanticen que las auditorías de cumplimiento del SGSS se realicen de manera oportuna y eficaz."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-28",
+ "titulo_erail": "Train derailment, 28/09/2009, Hampton Loade station, on Severn Valley Railway (United Kingdom)",
+ "ubicacion_erail": "Hampton Loade station, on Severn Valley Railway",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4738852,
+ "lng": -2.3771557,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hampton Loade",
+ "estacion": "Hampton Loade"
+}

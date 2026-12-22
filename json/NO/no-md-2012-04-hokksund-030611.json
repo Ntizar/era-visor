@@ -1,0 +1,46 @@
+{
+ "id": "no-md-2012-04-hokksund-030611",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/2012-04_Hokksund-030611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/04",
+ "titulo": "Atropellamiento mortal en paso para peatones en la estación de Hokksund, línea Randsfjord, tren de mercancías 8314",
+ "fecha_suceso": "2011-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hokksund",
+  "provincia": null,
+  "pk": "71,470",
+  "linea": "Randsfjordbanen",
+  "texto": "Paso para peatones sin protección en el pk 71,470, señal principal de entrada B de la estación de Hokksund, en una curva y cerca de una excavación"
+ },
+ "entidades": [
+  "Railcare Tåg AB",
+  "Grenland Rail AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 3 de junio de 2011, a las 21:30, un peatón de 16 años fue atropellado y fallecido por el tren de mercancías 8314 (Railcare Tåg AB) en un paso para peatones no protegido en el pk 71,470 de la línea Randsfjordbanen, cerca de la estación de Hokksund. El paso a nivel tenía visibilidad insuficiente debido a una curva y una excavación, además de vegetación sin podar. Una de las dos barreras estaba dañada y la otra abierta. La persona cruzó mirando hacia la izquierda (hacia la estación) sin percibir el tren que se aproximaba por la derecha.",
+ "causa_directa": "Un peatón cruzó el paso a nivel sin percibir el tren que se aproximaba, posiblemente por distracción o falta de atención, en un paso con visibilidad insuficiente y barreras defectuosas o abiertas.",
+ "causas_sistemicas": "Visibilidad insuficiente en el paso a nivel detectada desde 2009 pero no corregida; vegetación sin inspección anual adecuada; falta de señal 67 B de orientación para paso a nivel; barrera dañada sin acuerdo formal para su eliminación; proceso de supresión del paso a nivel bloqueado por falta de acuerdo con titulares de derechos y ausencia de mecanismos de expropiación eficaces; familiaridad y compensación de riesgo por parte de usuarios habituales; infranotificación de sucesos en pasos sin protección en el sistema Synergi.",
+ "recomendaciones": [
+  "Al Ministerio de Transportes: valorar si existe ganancia en materia de seguridad al otorgar a Jernbaneverket medios adecuados (incluida la expropiación) para gestionar la supresión de pasos a nivel, de modo que se mantenga o aumente el ritmo de cierre allí donde se recomiende por valoración de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.7670803,
+ "lng": 9.9107704,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hokksund",
+ "estacion": "Hokksund"
+}

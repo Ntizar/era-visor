@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-15-12-2016-zz-havl-k-v-brod",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2016/CZ 15.12.2016 ZZ HavlÃ­ÄkÅ¯v Brod.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4109/2016/DI",
+ "titulo": "Descarrilamiento de locomotora y 3 vagones del tren de mercancías Nex 48302 en la estación de Havlíčkův Brod",
+ "fecha_suceso": "2016-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Havlíčkův Brod",
+  "provincia": null,
+  "pk": "223,173",
+  "linea": null,
+  "texto": "Vía nacional, est. Havlíčkův Brod, aguja n.º 13a/b, pk 223,173"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 15 de diciembre de 2016 a las 23:22 h, el tren de mercancías Nex 48302 descarriló al entrar en la estación de Havlíčkův Brod. La locomotora y tres vagones descarrilaron en la aguja n.º 13a/b, donde faltaba la lengüeta retirada tras un suceso extraordinario anterior. El tren circuló por una aguja no transitable, conmutada a una posición en la que formaba parte directa del itinerario un punto donde faltaba la aguja. No hubo heridos; el daño material ascendió a 4 081 959 CZK.",
+ "causa_directa": "Circulación del tren por una aguja no transitable, dispuesta en una posición en la que formaba parte directa de la vía de circulación un punto donde faltaba la lengüeta retirada tras la incidencia anterior.",
+ "causas_sistemicas": "No adopción de las medidas prescritas para garantizar la seguridad en la parte móvil dañada de la aguja n.º 13b tras un suceso extraordinario anterior. Deficiencias en la formación periódica del personal sobre la problemática de agujas de cruzamiento y la resolución de incidencias en las mismas.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario (Drážní úřad): adoptar medidas dirigidas a los explotadores de la infraestructura ferroviaria para ampliar como máximo durante 2018 los programas de formación periódica del personal dedicado a actividades de control, reparaciones y eliminación de averías en infraestructura, sobre la definición de interfaces inequívocas en los puntos de conexión de los elementos de mando y control del sistema de señalización a las partes móviles de las agujas, en relación con la seguridad tras daños a la infraestructura.",
+  "Al Organismo Ferroviario (Drážní úřad): ampliar los programas de formación periódica dedicados a reparaciones, inspecciones y mediciones sobre la problemática de las agujas, en relación con la adopción de medidas para garantizar la seguridad de la explotación tras daños a sus partes fijas y móviles e incidentes operativos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5987416,
+ "lng": 15.5878642,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Havlíčkův Brod",
+ "estacion": "Havlíčkův Brod"
+}

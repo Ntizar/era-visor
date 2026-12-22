@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2012-126-5-19022012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_126_5_19022012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-126-5",
+ "titulo": "Colisión entre los trenes IC937 e IC917 durante maniobra de acoplamiento en la estación de Csorna (Hungría)",
+ "fecha_suceso": "2012-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Csorna",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria n.º 8 Győr-Sopron",
+  "texto": "Vía n.º 5 de la estación de Csorna, durante maniobra de acoplamiento"
+ },
+ "entidades": [
+  "GYSEV Zrt.",
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIO Zrt."
+ ],
+ "resumen": "El 19 de febrero de 2012, el tren IC937 chocó contra el tren IC917 que se encontraba detenido en la vía n.º 5 de la estación de Csorna durante una maniobra de acoplamiento. El choque se produjo porque el personal encargado de las maniobras no respetó las normas relativas a la ejecución del movimiento, las limitaciones de velocidad y los mensajes de distancia cada 10 metros en los últimos 100 metros. También contribuyó el funcionamiento inadecuado de la radio de la locomotora tipo MESA 23, cuyas emisiones no eran siempre audibles bajo ciertas condiciones. Once pasajeros resultaron heridos leves.",
+ "causa_directa": "El personal encargado de las maniobras (conductor y encargado de maniobras) no cumplió las normas sobre transmisión y repetición de comunicaciones, la obligación de suspender las maniobras si no se recibía confirmación, ni los mensajes de distancia en los últimos 100 metros. Contribuyó también el funcionamiento inadecuado de las radios de locomotora tipo MESA 23, cuyas emisiones no eran audibles cuando dos estaciones hablaban simultáneamente en el mismo canal.",
+ "causas_sistemicas": "Las radiocomunicaciones tipo MESA 23 instaladas en locomotoras TRAXX presentaban un defecto técnico que impedía la audibilidad de los mensajes bajo ciertas condiciones operativas. Además, el encargado de maniobras no dirigía las maniobras caminando junto al andén al acercarse, lo que permitía una velocidad superior a la de marcha a pie.",
+ "recomendaciones": [
+  "BA2012-126-5-01: La KBSZ recomienda a la Autoridad Nacional de Transporte que examine/encargue la examination del funcionamiento de las radiocomunicaciones de locomotora tipo MESA 23 en toda la red, así como de los riesgos de seguridad derivados de su uso durante las maniobras, y adopte las medidas necesarias para reducir dicho riesgo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6018233,
+ "lng": 17.2488676,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Csorna",
+ "estacion": "Csorna"
+}

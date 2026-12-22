@@ -1,0 +1,47 @@
+{
+ "id": "de-5284",
+ "pais": "DE",
+ "erail_id": "DE-5284",
+ "md_es": "md-es/DE/2017/Untersuchungsbericht_ 13.03.2017_Meppen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-03/002-3323",
+ "titulo": "Atropellamiento mortal de trabajador de infraestructura por tren DPN 90275 en la estación de Meppen (Alemania)",
+ "fecha_suceso": "2017-03-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Meppen",
+  "provincia": null,
+  "pk": "259,1",
+  "linea": "2931 (Hamm Pbf - Münster Hbf - Rheine - Emden Rbf)",
+  "texto": "Vía 1, aguja 1, a la salida de la estación de Meppen, sentido Emden Hbf – Münster (Westf.) Hbf"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "WestfalenBahn GmbH"
+ ],
+ "resumen": "El 13 de marzo de 2017, durante la circulación del tren DPN 90275 (Emden Hbf – Münster Westf. Hbf) al salir de la estación de Meppen por la vía 1, se atropelló a un empleado de DB Netz AG que realizaba trabajos de inspección en la aguja 1 junto con otros dos compañeros. El tren había sido autorizado a circular por la aguja bloqueada, pero el jefe de maniobras (Fdl) no colocó los bloqueos auxiliares ni las notas de aviso prescritas, lo que permitió la autorización de paso. El trabajador fue arrollado y falleció; otros dos empleados pudieron ponerse a salvo. Se produjeron daños materiales de unos 35.000 euros.",
+ "causa_directa": "La circulación autorizada del tren DPN 90275 por la aguja 1 formalmente bloqueada, sin que el Fdl hubiera colocado físicamente los bloqueos auxiliares ni las notas de aviso que habrían impedido el paso del tren.",
+ "causas_sistemicas": "Se detectó una cultura de superficialidad y negligencia en la ejecución de procedimientos operativos: disciplina deficiente en el uso de radio GSM-R, comunicaciones coloquiales e incompletas, falta de verificación mutua de la correcta ejecución de bloqueos, y omisión sistemática de pasos obligatorios (colocación de bloqueos auxiliares antes de confirmar). El Fdl, pese a su amplia experiencia, no siguió el procedimiento prescrito por la Ril 408.",
+ "recomendaciones": [
+  "DB Netz AG: Sesiones formativas sobre el orden correcto de acciones operativas en bloqueos de vías y agujas conforme a Ril 408.0471 y 408.4851, haciendo especial atención a la colocación de bloqueos auxiliares ANTES de la documentación y confirmación.",
+  "DB Netz AG: Nuevas comunicaciones complementarias en la notificación de bloqueos de vías para favorecer la reflexión propia del Fdl sobre la colocación de avisos de recordatorio y bloqueos.",
+  "BEU: La concienciación en materia de seguridad debe seguir observándose, desarrollándose y consolidándose de forma continua como tarea de dirección, con arraigo permanente en el acompañamiento y supervisión de los empleados en su puesto de trabajo."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Debido a las medidas correctoras ya adoptadas por DB Netz AG (exclusión del Fdl del servicio, directrices operativas BM 2017-010/B-BW y BM 2017-014/B-BW), la BEU prescindió de emitir recomendaciones de seguridad formales.",
+ "fecha": "2017-03-13",
+ "titulo_erail": "Accident to persons caused by RS in motion, 13-03-17, Meppen (Germany)",
+ "ubicacion_erail": "Meppen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.695968,
+ "lng": 7.2980284,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Meppen",
+ "estacion": "Meppen"
+}

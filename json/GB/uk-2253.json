@@ -1,0 +1,49 @@
+{
+ "id": "uk-2253",
+ "pais": "GB",
+ "erail_id": "UK-2253",
+ "md_es": "md-es/UK/2013/140114_R012014_Motts_Lane_24012013.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2014",
+ "titulo": "Arrollamiento mortal de un ciclista en el paso a nivel de Motts Lane, cerca de Witham (Essex)",
+ "fecha_suceso": "2013-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Witham",
+  "provincia": "Essex",
+  "pk": null,
+  "linea": "London Liverpool Street–Norwich (tramo Witham–Kelvedon)",
+  "texto": "Paso a nivel para peatones y caballerías de Motts Lane, a poco más de 39 millas (63 km) de London Liverpool Street y a 770 yardas (700 metros) al noreste de la estación de Witham, en vía doble orientada suroeste-noreste"
+ },
+ "entidades": [
+  "Network Rail",
+  "Abellio Greater Anglia Ltd",
+  "Essex County Council"
+ ],
+ "resumen": "A las 17:37 horas del 24 de enero de 2013, el tren 1P46, servicio de las 17:00 de London Liverpool Street a Norwich operado por Abellio Greater Anglia, atropelló y causó la muerte a un ciclista que cruzaba el paso a nivel para peatones y caballerías de Motts Lane, cerca de Witham (Essex), circulando a casi 100 mph (160 km/h). Era de noche y los semáforos en miniatura del paso mostraban rojo con la alarma acústica sonando, pero el ciclista entró igualmente en la vía. Probablemente no era consciente de la proximidad del tren, al ser difícil distinguir su foco entre las luces de la estación de Witham, situada a unos 700 metros. Las luces permanecían en rojo durante periodos prolongados debido a deficiencias en el diseño del sistema de señalización de la zona y a que este no se utilizaba según lo diseñado, lo que pudo habituar al usuario a decidir por sí mismo cuándo era seguro cruzar. La RAIB formuló cuatro recomendaciones dirigidas a Network Rail.",
+ "causa_directa": "El ciclista entró en el paso a nivel en la trayectoria del tren aunque los semáforos en miniatura mostraban rojo y la alarma acústica estaba sonando; probablemente no percibió la cercanía del tren porque su foco era difícil de distinguir entre las luces de la estación de Witham.",
+ "causas_sistemicas": "Deficiencias en el diseño del sistema de señalización de la zona y su uso distinto al previsto (interacción del enrutamiento automático ARS con los controles del paso a nivel, que anulaba el temporizador de 75 segundos para trenes que paraban en Witham) provocaban tiempos de luz roja muy prolongados y variables, favoreciendo la intolerancia y el uso indebido por parte de los usuarios habituales. El paso presentaba alto uso en entorno urbano y un alto nivel de uso indebido, y Network Rail ya había identificado la necesidad de su cierre en 2003 y 2009 sin llevarlo a cabo; los procesos de gestión de riesgos de los pasos MSL no consideraban la duración de la luz roja.",
+ "recomendaciones": [
+  "Network Rail: revisar y reducir los largos tiempos de espera (duración de la luz roja) en los pasos a nivel automáticos.",
+  "Network Rail: revisar y mejorar los procesos de diseño, verificación e implementación del software de enrutamiento automático (ARS) en los centros de control de señalización donde interactúa con los controles de pasos a nivel, garantizando que el paso funcione conforme a las normas y directrices pertinentes.",
+  "Network Rail: minimizar el efecto de las variaciones locales en la forma de señalar los trenes que pueden afectar a la duración de los periodos de luz roja en los pasos a nivel.",
+  "Network Rail: establecer mediante investigación el tiempo o tiempos máximos apropiados de luz roja y los niveles aceptables de variabilidad en los pasos MSL, y modificar sus procesos de gestión de riesgos para incluir la consideración de la duración de la luz roja."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El informe señala que el estado del tren no fue factor causal y que las condiciones meteorológicas (noche, 0 °C, seco, brisa ligera) probablemente no influyeron. El paso era muy utilizado (entre 200 y 300 usuarios diarios) y carecía de teléfonos.",
+ "fecha": "2013-01-24",
+ "titulo_erail": "Level crossing accident, 24/01/2013, Motts Lane Footpath Crossing (United Kingdom)",
+ "ubicacion_erail": "Motts Lane Footpath Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8058304,
+ "lng": 0.6393017,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Witham",
+ "estacion": "Witham"
+}

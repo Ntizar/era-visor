@@ -1,0 +1,45 @@
+{
+ "id": "no-md-2013-04-godlia-310512",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2012/2013_04_Godlia-310512.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/04",
+ "titulo": "Paso por encima de aguja de desvío en la vía de enlace de Godlia, metro de Oslo",
+ "fecha_suceso": "2012-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Godlia",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Metro de Oslo",
+  "texto": "Vía de enlace de Godlia, grupo de desvíos 706"
+ },
+ "entidades": [
+  "Oslo T-banedrift AS",
+  "Kollektivtransportproduksjon AS"
+ ],
+ "resumen": "El 31 de mayo de 2012 a las 02:37, un tren de trabajo pasó por encima de la aguja del desvío 706B en la vía de enlace de Godlia (metro de Oslo). La máquina motriz JEA 95 que controlaba el desvío tenía un cable suelto y el circuito de control estaba incorrectamente puenteadado, impidiendo la detección de la posición errónea de la aguja. El desvío llevaba bloqueado con pasador desde 2005 y no se habían realizado pruebas completas de puesta en servicio antes de declararlo operativo el 4 de mayo de 2012. No hubo lesiones ni daños materiales significativos más allá del desvío y la máquina motriz.",
+ "causa_directa": "Un cable suelto en el circuito de maniobra de la máquina motriz 706B impidió que la aguja del desvío se colocara en la posición correcta. Además, el circuito de control estaba incorrectamente puenteadado, lo que envió una señal falsa al resto del grupo de desvíos indicando que todo funcionaba correctamente.",
+ "causas_sistemicas": "Los desvíos no fueron sometidos a pruebas completas de puesta en servicio antes de ser declarados operativos; solo se realizó una prueba funcional sencilla. Los planos de la máquina motriz no coincidían con las conexiones reales. El mandato del proyecto de Godlia no incluía trabajos ni pruebas en las máquinas motrices, generando ambigüedad en la responsabilidad de las pruebas. Los resultados de pruebas anteriores (2008) no se registraron en ningún sistema, dificultando la trazabilidad. Las listas de verificación periódicas de mantenimiento solo comprobaban que los desvíos seguían bloqueados con pasador, sin verificar su correcto funcionamiento. El proceso para retirar pasadores de bloqueo no exigía verificar que la causa del bloqueo hubiera sido subsanada.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2013/03T a la Autoridad Ferroviaria Estatal: dar seguimiento a que Oslo T-banedrift AS adapte y simplifique las instrucciones y procedimientos existentes en torno a la comprobación y prueba de las actividades marcadas con S, a fin de garantizar que se realicen todas las comprobaciones y pruebas necesarias tanto en los proyectos como en el mantenimiento normal."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9072012,
+ "lng": 10.8358679,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Godlia",
+ "estacion": "Godlia"
+}

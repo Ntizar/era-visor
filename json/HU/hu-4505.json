@@ -1,0 +1,45 @@
+{
+ "id": "hu-4505",
+ "pais": "HU",
+ "erail_id": "HU-4505",
+ "md_es": "md-es/HU/2014/HU 07.06.2014 2014-0558-5_Svabhegy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0558-5",
+ "titulo": "Descarrilamiento del tren 2-08 en la estación de Svábhegy (Budapest) por partida con señal en alto y aguja mal dispuesta",
+ "fecha_suceso": "2014-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Svábhegy",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Széchenyi-hegy–Városmajor",
+  "texto": "Estación de Svábhegy, sentido descendente, desvío n.º 2, a unos 5 m antes de la señal «C»"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 7 de junio de 2014, el tren 2-08 que circulaba entre Széchenyi-hegy y Városmajor partió de la estación de Svábhegy pese a que la señal «C» mostraba señalización de prohibición de continuar la marcha. El conductor, influido por el mensaje «Por favor, salga» del dispositivo FUTÁR, no verificó la señal luminosa ni la posición de la aguja. El tren cortó la vía de cambio n.º 2 en dirección incorrecta y descarriló a unos 17-18 km/h. No hubo heridos. La circulación quedó suspendida durante 351 minutos y fue necesaria la clausura de vía durante tres días para reparar el desvío dañado.",
+ "causa_directa": "El conductor partió con el convoy sin observar la señal luminosa en posición de «¡Alto!» ni comprobar la posición de la aguja, que no estaba dispuesta para su tren.",
+ "causas_sistemicas": "El dispositivo FUTÁR no fue diseñado como sistema de seguridad pero muestra mensajes con carácter instruccional («Por favor, salga») que pueden inducir al conductor a error cuando las condiciones de tráfico no lo permiten. La formación del conductor fue breve (1 hora + 1 hora de puesta en servicio). La autoridad autorizó la instalación del FUTÁR basándose solo en una declaración del explotador sin verificar el efecto sobre la seguridad. La redacción del mensaje es ambigua y podría reformularse con carácter informativo.",
+ "recomendaciones": [
+  "La Vb llama la atención a que la formulación de carácter informativo de los mensajes con sentido de instrucción del dispositivo FUTÁR puede reducir el riesgo de error."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-06-07",
+ "titulo_erail": "Train derailment, 07-06-14, Budapest, Svábhegy (Hungary)",
+ "ubicacion_erail": "Budapest, Svábhegy",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4974305,
+ "lng": 18.9893789,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Svábhegy",
+ "estacion": "Svábhegy"
+}

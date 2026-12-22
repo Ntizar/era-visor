@@ -1,0 +1,48 @@
+{
+ "id": "ee-md-paldiski-08-09-07",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2007/Paldiski.08.09.07.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros y camión en el paso a nivel de Paldiski (Estonia), con descarrilamiento de dos vagones",
+ "fecha_suceso": "2007-09-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Paldiski",
+  "provincia": "condado de Harju",
+  "pk": "18,091",
+  "linea": "Klooga – Paldiski",
+  "texto": "Paso a nivel no automatizado de categoría III de Paldiski, km 18,091, cruce con la carretera Paldiski – Padise (Soomepoiste)"
+ },
+ "entidades": [
+  "AS Eesti Raudtee",
+  "Elektriraudtee AS",
+  "OÜ K-Maanteetransport"
+ ],
+ "resumen": "El 8 de septiembre de 2007 a las 08:52, el tren de pasajeros n.º 0505 de Elektriraudtee AS colisionó con un camión MAN con remolque en el paso a nivel no automatizado de Paldiski. Los dos primeros vagones del tren descarrilaron y sufrieron daños graves; el camión quedó destruido. El maquinista y el conductor del camión sufrieron heridas graves y muy graves, además de tres personas con heridas leves. La interrupción del tráfico duró 15 horas y 43 minutos.",
+ "causa_directa": "Error humano del conductor del camión, que no evaluó adecuadamente los requisitos de las señales de advertencia del paso a nivel y se lanzó contra el tren a 52 km/h sin asegurarse previamente de la aproximación de un tren.",
+ "causas_sistemicas": "La ausencia de semáforos automáticos en el paso a nivel de Paldiski, pese a que la intensidad del tráfico ferroviario (32 trenes/día) y viario (1730 vehículos/día) justificaría la asignación de categoría II y la instalación de señalización automática. Los datos del pasaporte del paso a nivel de AS Eesti Raudtee no se habían actualizado con los indicadores reales de intensidad del tráfico.",
+ "recomendaciones": [
+  "AS Eesti Raudtee: Revisar el pasaporte del paso a nivel de Paldiski conforme al procedimiento establecido, corregir y actualizar los datos del pasaporte, incluidos los indicadores que caracterizan la intensidad del tráfico.",
+  "AS Eesti Raudtee: Basándose en los datos actuales sobre la intensidad del tráfico, asignar al paso a nivel de Paldiski la segunda categoría y equipar el paso a nivel con los semáforos de paso previstos.",
+  "K-Maanteetransport OÜ: Analizar con los conductores de la empresa las circunstancias del accidente y profundizar en la actitud de prestar una atención consciente y deliberada antes de cruzar el paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-09-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3443492,
+ "lng": 24.0604429,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Paldiski",
+ "estacion": "Paldiski"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "it-3172",
+ "pais": "IT",
+ "erail_id": "IT-3172",
+ "md_es": "md-es/IT/2014/IT 12.01.2014 Final_report-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de coche semipiloto durante maniobra de estacionamiento en la estación de Firenze Santa Maria Novella con fallecido",
+ "fecha_suceso": "2014-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Firenze Santa Maria Novella",
+  "provincia": "Florencia",
+  "pk": null,
+  "linea": null,
+  "texto": "Parque de Coches, vía sin salida «Centrale Termica», punto de cruce n.º 33"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI"
+ ],
+ "resumen": "Durante una maniobra de estacionamiento del material para el tren R11747 en la estación de Firenze Santa Maria Novella, el tren se puso espontáneamente en movimiento sin que hubiera personal de conducción en la cabina. El desviador, al percatarse del movimiento, corrió tras el tren e intentó detenerlo subiendo al peldaño del coche piloto para accionar las válvulas de freno. Al alcanzar la vía sin salida «Centrale Termica», que presentaba un tramo sin rieles ni traviesas por obras, el coche sufrió una brusca desaceleración y descarrilamiento parcial, lo que provocó que el agente cayera y fuera atropellado por el coche piloto, falleciendo.",
+ "causa_directa": "La falta de inmovilización del tren causada por el conmutador, quien dejó la llave del freno automático en una posición intermedia entre «circulación» y frenado, insuficiente para detener el tren. El movimiento imprevisto llevó al desviador a intentar detener el tren en marcha, cayendo y siendo atropellado.",
+ "causas_sistemicas": "Realización de la maniobra sin el Subsistema de A bordo (SSB) SCMT/SSC-BL3 insertado, lo que desactivaba la función «Vigilante» y el control de «Tren Parado». Realización de la maniobra en solitario en lugar de con dos agentes autorizados como exigían las disposiciones internas. Deficiencias en la instrucción y formación del personal de maniobras sobre los contenidos normativos aplicables. La vía sin salida «Centrale Termica» presentaba un tramo de unos 25 metros sin rieles ni traviesas por trabajos de renovación de traviesas desde abril de 2013.",
+ "recomendaciones": [
+  "A la Empresa Ferroviaria: mejorar la instrucción y formación del Personal de Maniobras respecto a los contenidos normativos, estableciendo verificaciones de comprensión tras actualizaciones normativas y verificaciones periódicas de mantenimiento de competencias.",
+  "A la Empresa Ferroviaria: considerar modificaciones en la DEIF n.º 24.2 de 28/03/2013, punto 5, para aclarar inequívocamente cuándo las maniobras deben realizarse con sistema SCMT activo o con doble agente.",
+  "A la Empresa Ferroviaria: integrar la DEIF n.º 24.2 de 28/03/2013 para evidenciar que las maniobras de transferencia de material desde estaciones a instalaciones de resguardo y viceversa deben realizarse con SSB activo o con doble agente.",
+  "Al Gestor de la Infraestructura: limitar al mínimo la duración del uso de instalaciones provisionales para delimitación de tramos en servicio durante interrupciones parciales de vías muertas, estableciendo tiempos y formas de colocación del parachoques ya en la fase de redacción del programa de obras."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-01-12",
+ "titulo_erail": "Trains collision with an obstacle, 1/12/2014, Firenze Santa Maria Novella (Italy)",
+ "ubicacion_erail": "Firenze Santa Maria Novella",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.7775719,
+ "lng": 11.2474177,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Firenze Santa Maria Novella",
+ "estacion": "Firenze Santa Maria Novella"
+}

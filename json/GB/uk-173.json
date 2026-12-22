@@ -1,0 +1,52 @@
+{
+ "id": "uk-173",
+ "pais": "GB",
+ "erail_id": "UK-173",
+ "md_es": "md-es/UK/2006/070621_R202007_Ropley_25072006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "20/2007",
+ "titulo": "Descarrilamiento en Ropley (Ferrocarril de Mid Hants) por conmutación de puntos bajo un tren, 25 de julio de 2006",
+ "fecha_suceso": "2006-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ropley",
+  "provincia": "Hampshire",
+  "pk": null,
+  "linea": "Alton–Alresford (Mid Hants Railway)",
+  "texto": "Puntos n.º 4 al aproximarse a la estación de Ropley, sentido Alton–Alresford"
+ },
+ "entidades": [
+  "Mid Hants Railway plc (MHRPLC)",
+  "RAIB",
+  "ORR (HMRI)",
+  "HRA"
+ ],
+ "resumen": "El 25 de julio de 2006, el bogie delantero del servicio de las 10:50 h del Ferrocarril de Mid Hants, procedente de Alton con destino a Alresford, descarriló en los puntos n.º 4 al aproximarse a la estación de Ropley. El descarrilamiento fue provocado por la conmutación de los puntos mientras la rueda delantera del tren pasaba sobre ellos,操作 realizada por el telegrafista. No hubo heridos y los daños fueron limitados. La causa inmediata fue la confusión del telegrafista sobre la ubicación del tren combinada con la ausencia de detección de trenes en los puntos n.º 4.",
+ "causa_directa": "La conmutación de los desvíos n.º 4 en Ropley por parte del telegrafista en el momento en que la rueda delantera del servicio de las 10:50 h desde Alton a Alresford pasaba por encima de ellos.",
+ "causas_sistemicas": "Confusión momentánea del telegrafista con respecto a la ubicación exacta del tren; falta de detección de trenes y del enclavamiento asociado en los puntos n.º 4; uso no habitual de personal de andén para recibir testigos; ausencia de plazo temporal en la aprobación original de las disposiciones de señalización temporales por parte del Inspectorado de Ferrocarriles en 1983; demora en la instalación y puesta en servicio de la nueva caseta de señales y señalización en Ropley.",
+ "recomendaciones": [
+  "A MHRPLC: garantizar que los planes existentes para la instalación de detección de trenes en los puntos n.º 4 de Ropley se ejecuten sin más demora.",
+  "A MHRPLC: garantizar que si se va a involucrar a personal distinto de los telegrafistas en la recepción o entrega de testigos, su uso se planifique, se identifique a la persona concreta, trabaje siempre bajo supervisión del telegrafista y sea competente.",
+  "A MHRPLC: especificar explícitamente en sus procedimientos que el personal sujeto a cribado de drogas y alcohol no abandone las instalaciones hasta que se haya realizado el cribado.",
+  "A MHRPLC: realizar una revisión de su sistema de gestión de la seguridad para identificar no conformidades y desarrollar/ejecutar planes de acción para resolverlas.",
+  "A MHRPLC: instalar detección de trenes en los puntos situados en el extremo norte de la estación de Medstead.",
+  "A HRA: emitir nuevas directrices sobre competencia y estándares médicos para el personal crítico para la seguridad, basadas en los consejos de la carta ORR (HMRI) a la HRA de agosto de 2006, y aconsejar a los operadores de ferrocarriles patrimoniales que revisen sus sistemas de gestión de la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-07-25",
+ "titulo_erail": "Train derailment, 25/07/2006, Ropley (United Kingdom)",
+ "ubicacion_erail": "Ropley",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0874857,
+ "lng": -1.1025376,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ropley",
+ "estacion": "Ropley"
+}

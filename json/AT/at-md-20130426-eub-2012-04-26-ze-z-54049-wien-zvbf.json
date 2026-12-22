@@ -1,0 +1,47 @@
+{
+ "id": "at-md-20130426-eub-2012-04-26-ze-z-54049-wien-zvbf",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20130426_EUB_2012_04_26_ZE_Z_54049_Wien_Zvbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.297-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento del tren 54049 en la estación de clasificación de Viena (Bf Wien Zvbf)",
+ "fecha_suceso": "2012-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wien Zvbf",
+  "provincia": "Viena",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación Wien Zvbf (Nodo Central de Viena), zona de la aguja 283 entre el corazón de aguja y la punta de aguja"
+ },
+ "entidades": [
+  "Infrastrukturbahn IM (gestor de infraestructura)",
+  "VK (operador de tracción)"
+ ],
+ "resumen": "El 26 de abril de 2012, el tren de mercancías Z 54049 descarriló al entrar en la estación de clasificación Wien Zvbf (Nodo Central de Viena). Los vagones descarrilaron en la zona de la aguja 283, entre el corazón de aguja y la punta de aguja, dañando la vía de servicio y un mástil de catenaria. La causa primaria determinada fue el ensanchamiento de vía superior a 40 mm en dicha zona. Se constató además una adherencia deficiente entre rieles y traviesas con pernos sueltos y faltantes.",
+ "causa_directa": "Ensañamiento de vía (>40 mm) en la zona de la aguja 283, entre el corazón de aguja y la punta de aguja, como causa primaria del descarrilamiento.",
+ "causas_sistemicas": "Adherencia deficiente entre rieles y traviesas con pernos de traviesa faltantes y sueltos; superación de los límites de carga (clase D4) en 1320 kg en el vehículo n.º 19; posible relación entre la sobrecarga del vehículo y la adherencia deficiente entre rieles y traviesas.",
+ "recomendaciones": [
+  "Comprobar si, debido al estado de las agujas (al alcanzar un umbral de intervención), debe acortarse el plazo de inspección incluyendo la documentación. También al establecer zonas de marcha lenta debería comprobarse y documentarse el estado de las agujas en un intervalo de inspección reducido. (Dirigida a: IM)",
+  "Garantizar que mediante controles reforzados se eviten las sobrecargas de los vagones de mercancías. Se deben utilizar todas las posibilidades para evitar las sobrecargas. Los puntos de control del recorrido del tren caen bajo la responsabilidad del IM. (Dirigida a: RU e IM)",
+  "Revisar si la identificación del eje de un juego de ruedas, en el que se haya superado el límite máximo de carga, con una cruz de color blanco según Anexo 9, Apéndice 8, punto 2 del AVV debe ser precisada (dimensiones, calidad del color). (Dirigida a: VK)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.145621,
+ "lng": 16.4290385,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Zvbf",
+ "estacion": "Wien Zvbf"
+}

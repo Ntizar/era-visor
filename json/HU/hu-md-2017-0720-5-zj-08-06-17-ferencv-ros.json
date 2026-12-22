@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2017-0720-5-zj-08-06-17-ferencv-ros",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0720-5_zj 08-06-17, Ferencváros.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0720-5",
+ "titulo": "Descarrilamiento de tren de locomotoras en la estación de Ferencváros (Hungría) por rotura del tornillo del desvío",
+ "fecha_suceso": "2017-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ferencváros",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Ferencváros, desvío 58"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Train Hungary Kft."
+ ],
+ "resumen": "En la estación de Ferencváros, un tren de locomotoras que circulaba por una vía cerrada con señalización en servicio fue desviado por el desvío en dirección incorrecta. El mecanismo de accionamiento del carril de aguja se desmontó debido a la rotura de un tornillo de unión entre el carril de aguja y la pestaña del riel de cabeza, provocando que la locomotora descarrilara y posteriormente volviera a la vía. El aparato de enclavamiento no detectó la avería porque la conexión fallida no formaba parte del sistema en serie de detección. No hubo fallecidos ni heridos graves; los daños se limitaron a la locomotora y los desvíos.",
+ "causa_directa": "La conexión riel de cabeza-pestaña de riel de cabeza se destruyó debido a la rotura del tornillo, y el aparato de enclavamiento no detectó la avería.",
+ "causas_sistemicas": "La construcción del aparato de enclavamiento no es adecuada para detectar la posición anormal del riel de cabeza en este tipo de averías. La conexión se ensambló de manera que posteriormente pudo aflojarse. Las inspecciones de vigilancia de la vía no pueden detectar la flojedad de los tornillos ni la rotura incipiente con los procedimientos existentes. Además, el servicio de mantenimiento no dispone de documentación de los desvíos más recientes y algunas medidas cambian más rápido que el ciclo de mantenimiento.",
+ "recomendaciones": [
+  "BA2017-0720-5-01: Se recomienda al Departamento Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que inste a MÁV Zrt. a realizar un análisis de riesgos para determinar si la fiabilidad de la conexión carril de punta-varilla de accionamiento-varilla de comprobación de los desvíos es aceptable, o si es necesario incorporar su comprobación periódica a los reglamentos del sistema de gestión de la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-06-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4686682,
+ "lng": 19.0893332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ferencváros",
+ "estacion": "Ferencváros"
+}

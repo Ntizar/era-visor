@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-fi-26-10-2017-r2017-03-final-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 26.10.2017 R2017-03 Final Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2017-03",
+ "titulo": "Accidente en paso a nivel de Skogby en Raasepori que causó la muerte de cuatro personas",
+ "fecha_suceso": "2017-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Skogby",
+  "provincia": null,
+  "pk": null,
+  "linea": "Karjaa–Hanko",
+  "texto": "Paso a nivel de Skogby en Raasepori"
+ },
+ "entidades": [
+  "Fuerzas de Defensa de Finlandia",
+  "VR-Yhtymä Oy",
+  "Finrail",
+  "Liikennevirasto"
+ ],
+ "resumen": "El 26 de octubre de 2017 un camión de carga todoterreno militar de las Fuerzas de Defensa de Finlandia colisionó con un tren en el paso a nivel de Skogby, en Raasepori, causando la muerte de cuatro personas. El camión transportaba soldados durante un ejercicio del Regimiento Costero de Tammisaari. El accidente ocurrió en un cruce ferroviario sin dispositivos de aviso en la vía y con visibilidad deficiente.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la evaluación de riesgos durante los ejercicios militares; el paso a nivel presentaba condiciones peligrosas (ángulo de cruce pronunciado de 38 grados, visibilidad insuficiente, ausencia de dispositivo de aviso en la vía); falta de cultura de seguridad en el uso de camiones todoterreno para transporte de personal.",
+ "recomendaciones": [
+  "Desarrollar la evaluación de riesgos en los ejercicios de las Fuerzas de Defensa",
+  "Asegurarse de que se nombre a la ciudad un grupo propio de crisis/desastres para situaciones similares en el futuro",
+  "Revisar la cadena de información y el orden de contacto"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9266685,
+ "lng": 23.3124031,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skogby",
+ "estacion": "Skogby"
+}

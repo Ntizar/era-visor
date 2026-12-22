@@ -1,0 +1,40 @@
+{
+ "id": "no-md-2010-02preliminary-vedlegg-eng-240310",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2010-02preliminary-Vedlegg-ENG - 240310.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Vagones desbocados en Alnabru que rodaron hasta Sjursøya (Puerto de Oslo), 24 de marzo de 2010",
+ "fecha_suceso": "2010-03-24",
+ "tipo_informe": "interino",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hovedbanen / vía de mercancías Alnabru–Loenga–Sjursøya",
+  "texto": "Vía A5 de la estación de clasificación de Alnabru; vagones rodaron por vías G4/G5 hacia Loenga y Sjursøya"
+ },
+ "entidades": [
+  "Administración Nacional de Ferrocarriles (Jernbaneverket)",
+  "Inspección Ferroviaria Noruega"
+ ],
+ "resumen": "Un conjunto de 16 vagones vacíos (458 m, 435,5 t) estacionado en la vía A5 de la estación de clasificación de Alnabru se soltó de forma incontrolada el 24 de marzo de 2010 a las 13:04. Los vagones abandonaron la estación al no existir barreras capaces de detenerlos en las vías G4-G5, pasaron por Bryn y Loenga, y algunos descarrilaron en Sørenga mientras el resto chocó contra un edificio en la terminal de contenedores del Puerto de Oslo en Sjursøya. El suceso se debió a una comunicación poco clara entre el regulador de tráfico local y el maniobrador, que provocó la liberación del freno mecánico sin que la locomotora estuviera acoplada.",
+ "causa_directa": "Comunicación poco clara entre el regulador de tráfico local en la estación de clasificación de Alnabru y el maniobrador, lo que llevó a liberar el freno mecánico de la vía A5 sin que la locomotora de maniobras estuviera conectada al conjunto de vagones.",
+ "causas_sistemicas": "Deficiencias en el sistema de comunicación entre regulador y maniobrador sin estándar definido ni lectura de vuelta; gestión de seguridad inadecuada con no conformidades no corregidas; diseño de las vías G2-G5 sin barreras contra vagones desbocados por falta de identificación previa de riesgos; análisis de riesgos insuficientes que no contemplaron vagones desbocados; reestructuración y aumento del tráfico de mercancías que redujo márgenes de seguridad; pérdida de competencia crítica durante reorganizaciones frecuentes de personal.",
+ "recomendaciones": [
+  "La Inspección Ferroviaria Noruega debe ordenar a la Administración Nacional de Ferrocarriles que analice la situación operativa en Alnabru y establezca las barreras necesarias para que los vagones ferroviarios desbocados no puedan rodar fuera de la estación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

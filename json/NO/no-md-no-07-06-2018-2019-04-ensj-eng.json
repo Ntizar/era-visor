@@ -1,0 +1,50 @@
+{
+ "id": "no-md-no-07-06-2018-2019-04-ensj-eng",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2018/NO 07.06.2018 2019-04 EnsjÃ¸ eng.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2019/04",
+ "titulo": "Máquina de trabajo descontrolada y descarrilamiento en la estación de metro de Ensjø, Oslo, 7 de junio de 2018",
+ "fecha_suceso": "2018-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ensjø",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Túnel 1 entre Ensjø y Carl Berners plass",
+  "texto": "Vía de túnel 1 entre las estaciones de metro de Ensjø y Carl Berners plass, pendiente del 40‰"
+ },
+ "entidades": [
+  "Oslo Metro AS",
+  "BMO Entreprenør AS",
+  "NorocsAS",
+  "Hesselberg Maskin AS",
+  "RailProductsUK",
+  "Bane NOR SF",
+  "Sporveien"
+ ],
+ "resumen": "Una plataforma elevadora móvil de trabajo (PEMT) colisionó y se descarriló en la vía de túnel 1 entre Ensjø y Carl Berners plass. Durante la puesta sobre raíles con una pendiente del 40‰, la PEMT comenzó a descontrolarse tras arrancar el motor, ya que los frenos de estacionamiento se desactivaron. El operador saltó desde la cesta tras recorrer unos 20–30 metros. La máquina continuó rodando aproximadamente 150 metros antes de colisionar con otra PEMT estacionada y descarrilar. Nadie resultó herido, pero hubo importantes daños materiales.",
+ "causa_directa": "El operador no había recibido instrucción adecuada sobre el funcionamiento del sistema de frenado y operó la máquina de tal manera que los frenos de estacionamiento se desactivaron durante la puesta sobre raíles. La PEMT carecía de barreras técnicas frente a la operación incorrecta, lo que permitía desactivar los frenos de estacionamiento.",
+ "causas_sistemicas": "Débil gestión de proveedores por parte de Oslo Metro AS, con control insuficiente del nivel de competencia de los operadores y del estado de los vehículos alquilados. Falta de registros de mantenimiento adecuados. Debilidades en la descripción de procedimientos de puesta en riel en el manual de usuario. Ausencia de barreras técnicas no fue detectada ni por el proveedor ni por las empresas de certificación ni por la Autoridad Ferroviaria Noruega.",
+ "recomendaciones": [
+  "Recomendación JB 2019/02T: La Autoridad Ferroviaria Noruega debe solicitar a los Gestores de Infraestructura que refuercen su gestión de proveedores con miras a detectar cualquier carencia de competencia crítica para la seguridad en los operadores contratados de este tipo de vehículos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-06-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9137566,
+ "lng": 10.78769,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ensjø",
+ "estacion": "Ensjø"
+}

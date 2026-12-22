@@ -1,0 +1,50 @@
+{
+ "id": "it-md-relazione-incidente-ferroviario-bari-210912",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Relazione_incidente_ferroviario_Bari-210912.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren y autobús atrapado en el paso a nivel PK 640+122 de la línea Termoli – Bari C. le",
+ "fecha_suceso": "2012-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bari S. Spirito",
+  "provincia": "Puglia",
+  "pk": "640+122",
+  "linea": "Termoli – Bari C. le",
+  "texto": "PK 640+122 del tramo de doble vía Bari S. Spirito – Bari Parco Nord, paso a nivel automático (PLA)"
+ },
+ "entidades": [
+  "Trenitalia – División Cargo",
+  "AMTAB S.p.A.",
+  "RFI"
+ ],
+ "resumen": "El 21 de septiembre de 2012, un autobús urbano de Bari quedó atrapado entre las barreras cerradas del paso a nivel automático PK 640+122 de la línea Termoli – Bari C. le. La locomotora del tren 38793, que circulaba a unos 105 km/h, impactó contra el autobús sin lograr detenerse a tiempo. El tren continuó su marcha sin descarrilar, arrastrando el autobús unos 450 m hasta detenerse contra las garitas del PLA. Resultaron heridos los dos maquinistas y varios ocupantes del autobús. La circulación se interrumpió en ambas vías, reactivándose parcialmente a las 8:10 y definitivamente a las 15:10.",
+ "causa_directa": "Incorrecta orientación de la señal luminosa por parte del Gestor de la Infraestructura, no visible en la maniobra de aproximación y cruce del paso a nivel, lo que impidió completar la maniobra en los tiempos de preaviso previstos por la instalación.",
+ "causas_sistemicas": "Inadecuación de la señalización horizontal y vertical de preseñalización del paso a nivel a lo largo del recorrido seguido por el autobús; la señalización existente autorizaba una maniobra de alto riesgo para vehículos pesados con dificultad de atrapamiento; problemas de visibilidad del conductor del tren debido al posicionamiento longitudinal del autobús respecto a la vía.",
+ "recomendaciones": [
+  "Recomendación n.º 2: El Ministerio de Infraestructuras y Transportes evaluará modificaciones normativas para mejorar la reconocibilidad de los pasos a nivel desde el lado de la carretera e incrementar la eficacia de la señalización visual desde todas las direcciones de aproximación.",
+  "Recomendación n.º 3: ANSF gestionará que el GI instale señalización y cartelería adecuadas dentro del paso a nivel, visibles también desde el puesto de conducción, para indicar comportamientos correctos a los usuarios atrapados entre barreras.",
+  "Recomendación n.º 4: La Dirección General de Motorización evaluará proponer modificaciones del Código de la Carretera para evidenciar que el abatimiento manual de barreras por un usuario atrapado constituye comportamiento correcto y activa sistemas de parada de trenes; incluir estos conocimientos en la formación de conductores.",
+  "Recomendación n.º 5: ANSF gestionará que el GI aumente la difusión de dispositivos para verificar la libertad del cruce, priorizando pasos a nivel identificados como críticos.",
+  "Recomendación n.º 6: ANF gestionará que el GI instale paneles informativos en los pasos a nivel con datos identificativos y número telefónico para señalar obstáculos a los supervisores de circulación.",
+  "Recomendación n.º 7: La Dirección General de Seguridad Vial evaluará modificaciones normativas para permitir sistemas de detección automática de infracciones viales en pasos a nivel.",
+  "Recomendación n.º 8: ANSF gestionará que el GI monitorice los tiempos de cierre efectivos de los pasos a nivel y los contenga dentro de valores máximos que no induzcan comportamientos temerarios.",
+  "Recomendación n.º 9: ANF gestionará que el GI adopte una morfología adecuada de barreras que disuada el paso de peatones y ciclistas por debajo cuando estén bajadas.",
+  "Recomendación a: ANSF garantizará tiempos de preaviso adecuados en los pasos a nivel, considerando longitud de vehículos pesados y distancia efectiva del cruce, con mínimos de 5 s para vehículos ligeros y 7 s para pesados, incrementándolos según condiciones particulares.",
+  "Recomendación b: Hacer más eficaces los procedimientos de aprendizaje a partir de eventos anómalos, incidencias de explotación e incidentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

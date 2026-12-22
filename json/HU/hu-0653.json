@@ -1,0 +1,43 @@
+{
+ "id": "hu-0653",
+ "pais": "HU",
+ "erail_id": "HU-0653",
+ "md_es": "md-es/HU/2012/04.04.2012 _ 2012_240_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-240-5",
+ "titulo": "Colisión entre trenes n.º 34429 y 4859 en la estación de Tatabánya por somnolencia del maquinista",
+ "fecha_suceso": "2012-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Tatabánya",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea n.º 1 Budapest – Hegyeshalom – Rajka",
+  "texto": "Estación de Tatabánya, vía V, aproximación desde Környe"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de viajeros n.º 34429 colisionó a baja velocidad (14 km/h) con el tren n.º 4859 detenido en la vía V de la estación de Tatabánya. El maquinista se quedó dormido durante los últimos 4 minutos y 35 segundos antes de la colisión, tras activar el regulador automático de velocidad de base a 14-15 km/h. Dos viajeros sufrieron lesiones leves y los dispositivos de acoplamiento central de ambos vehículos resultaron dañados. Los daños materiales ascendieron a unos 800 000 HUF.",
+ "causa_directa": "El maquinista del tren n.º 34429 se quedó dormido durante la aproximación a la estación, por lo que no detuvo su tren delante del tren que tenía delante.",
+ "causas_sistemicas": "La fatiga del maquinista al inicio del servicio (solo durmió 3 horas por motivos familiares). El diseño del dispositivo de vigilancia no emite llamadas de atención por debajo de 15 km/h, y el control de velocidad automático mantuvo la velocidad constante sin necesidad de intervención del conductor, facilitando la somnolencia. La técnica de conducción aplicada (acoplarse sin detenerse completamente) es contraria a las normas húngaras vigentes pero común en otros países europeos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-04-04",
+ "titulo_erail": "Trains collision, 4/4/2012, Tatabanya station (Hungary)",
+ "ubicacion_erail": "Tatabanya station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5854431,
+ "lng": 18.3928956,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tatabánya",
+ "estacion": "Tatabánya"
+}

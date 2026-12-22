@@ -1,0 +1,43 @@
+{
+ "id": "cz-5570",
+ "pais": "CZ",
+ "erail_id": "CZ-5570",
+ "md_es": "md-es/CZ/2018/CZ 14.01.2018 ZZ-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-135/2018/DI",
+ "titulo": "Colisión del tren R 810 con un automóvil en el paso a nivel P6795 entre las estaciones de Zaječí y Šakvice",
+ "fecha_suceso": "2018-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Zaječí",
+  "provincia": null,
+  "pk": "105,959",
+  "linea": "320A (Kúty) Lanžhot st. hranice – Brno hl. n.",
+  "texto": "Paso a nivel P6795, 2.ª vía entre las estaciones de Zaječí y Šakvice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de enero de 2018, el tren de larga distancia R 810 (Olomouc hl. n. – Brno hl. n.) colisionó con un automóvil que había entrado de forma no autorizada en el paso a nivel P6795 entre las estaciones de Zaječí y Šakvice, con las barreras bajadas y las alertas luminosas y acústicas activas. A pesar de la aplicación inmediata del frenado de acción rápida por parte del maquinista, la colisión fue inevitable. La conductora del automóvil falleció y una pasajera resultó levemente herida. El daño total ascendió a 5 666 000 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P6795 en el momento en que se aproximaba el tren R 810 y se estaba emitiendo la advertencia luminosa y acústica del dispositivo de enclavamiento del paso a nivel con las barreras en posición bajada.",
+ "causas_sistemicas": "No fue detectada por la Oficina de Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-14",
+ "titulo_erail": "Level crossing accident, 14-01-18, open line between Zajecí and Å akvice stations (Czech Republic)",
+ "ubicacion_erail": "open line between Zajecí and Å akvice stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8893395,
+ "lng": 16.782407,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zaječí",
+ "estacion": "Zaječí"
+}

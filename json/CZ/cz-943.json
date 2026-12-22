@@ -1,0 +1,48 @@
+{
+ "id": "cz-943",
+ "pais": "CZ",
+ "erail_id": "CZ-943",
+ "md_es": "md-es/CZ/2010/Final-Report-Karliky-29052010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1828/2010/DI",
+ "titulo": "Colisión del tren Os 20556 con dos ciclistas en el paso a nivel del pk 3,835 entre Červená Voda y Králíky (línea 512D)",
+ "fecha_suceso": "2010-05-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "3,835",
+  "linea": "Štíty – Dolní Lipka (línea 512D)",
+  "texto": "Paso a nivel pasivo en el pk 3,835 entre las estaciones de Červená Voda y Králíky"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de mayo de 2010, un automotor que circulaba como tren de pasajeros n.º 20556 colisionó con una bicicleta conducida por dos ciclistas adolescentes en un paso a nivel pasivo situado en el pk 3,835 entre las estaciones de Červená Voda y Králíky (línea regional Štíty – Dolní Lipka). El conductor de la bicicleta se encontraba bajo los efectos de una sustancia adictiva y ambos ciclistas no llevaban casco protector obligatorio. Como consecuencia, falleció el ciclista que conducía la bicicleta y resultó herido grave el ciclista pasajero.",
+ "causa_directa": "Campo de visibilidad Lr insuficiente para los ciclistas hacia el tren Os 20556 en aproximación, debido a una protección del paso a nivel no conforme con la normativa técnica ČSN 73 6380 parte 7.4. Además, el conductor de la bicicleta no actuó con especial precaución al aproximarse al paso a nivel pasivo.",
+ "causas_sistemicas": "Aplicación incorrecta de los artículos A.5, B.6 y C.8 de la norma técnica ČSN 73 6380 en las inspecciones y mantenimiento del paso a nivel, junto con el uso indebido de la norma interna SŽDC S 4/3 que permitía reducir los parámetros Dz, Lr y Lp hasta la mitad sin señalización de tráfico correspondiente. Ausencia de procedimientos uniformes que garanticen la conformidad del estado de los pasos a nivel con las normas técnicas durante su vida útil y explotación. El sistema de garantía de seguridad del gestor ferroviario no detectó este fenómeno generalizado.",
+ "recomendaciones": [
+  "Dirigida a Správa železniční dopravní cesty, státní organizace (gestor de infraestructura): verificar las condiciones de visibilidad reales en todos los pasos a nivel protegidos únicamente con cruces de advertencia en los que se apliquen los artículos A.5, B.6, C.8 de la ČSN 73 6380 o se haya aplicado una reducción de visibilidad según la norma interna SŽDC S 4/3, y ponerlos en consonancia con la ČSN 73 6380 parte 7.4.",
+  "Dirigida a todas las empresas ferroviarias de la República Checa: equipar todos los vehículos ferroviarios de tracción con un dispositivo que registre la emisión de la señal acústica de advertencia (cornetín), ya que la imposibilidad de acreditar esta actividad puede perjudicar la investigación de accidentes.",
+  "Dirigida a Drážní úřad (Autoridad Ferroviaria): adoptar medidas propias para garantizar que las recomendaciones anteriores sean implementadas también por el resto de gestores de infraestructura y explotadores del transporte ferroviario de la República Checa.",
+  "Dirigida a Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (Oficina Checa de Normalización, Metrología y Ensayos Oficiales): condicionar el uso de los artículos de los anexos A, B, C de la ČSN 73 6380 que permitan la reducción de los parámetros Dz, Lr y Lp con medidas que no supongan riesgo para la seguridad del tráfico por carretera y ferroviario."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2010-05-29",
+ "titulo_erail": "Level crossing accident, 29/05/2010, Passive level crossing (traffic sign only), level crossing in km 3,835 between Cervena Voda and Kraliky stations (Czech Republic)",
+ "ubicacion_erail": "Passive level crossing (traffic sign only), level crossing in km 3,835 between Cervena Voda and Kraliky stations",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0470959,
+ "lng": 16.7464801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Červená Voda",
+ "estacion": "Červená Voda"
+}

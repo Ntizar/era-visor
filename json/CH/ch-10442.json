@@ -1,0 +1,46 @@
+{
+ "id": "ch-10442",
+ "pais": "CH",
+ "erail_id": "CH-10442",
+ "md_es": "md-es/CH/2023/CH-10442 - 2023081002_EB_ZB_Entgleisung GBT_V7_0_D_thp.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023081002",
+ "titulo": "Descarrilamiento de un tren de mercancías en el Túnel Base del San Gotardo en Faido (TI)",
+ "fecha_suceso": "2023-08-10",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Faido",
+  "provincia": "Ticino",
+  "pk": "40.4",
+  "linea": "Chiasso–Basilea (Túnel Base del San Gotardo)",
+  "texto": "Aproximadamente 17 km después del portal sur del túnel, justo antes de la estación multifuncional de Faido, pk 40.4"
+ },
+ "entidades": [
+  "SBB Cargo",
+  "Transwaggon AB"
+ ],
+ "resumen": "El tren de mercancías 45016, operado por SBB Cargo y en tránsito desde Chiasso hasta Basilea, circulaba por el Túnel Base del San Gotardo con dos locomotoras serie 185 y 30 vagones. A unos 10 km del portal sur (pk 47) se desprendió un fragmento de la rueda del primer eje del vagón n.º 11, seguido de más fragmentos. El eje quedó colgado bajo el vagón y continuó golpeando las traviesas de hormigón, destruyendo los accionamientos de agujas antes del cambio de vía de Faido. Como consecuencia, dieciséis vagones descarrilaron y volcaron parcialmente dentro del túnel.",
+ "causa_directa": "La rueda monobloque tipo BA 390 del eje 1 del vagón n.º 11 falló por fatiga, con grietas que crecieron desde la banda de rodadura hasta el alma de la rueda durante un periodo prolongado, provocando la fractura súbita del disco de rueda.",
+ "causas_sistemicas": "Las ruedas monobloque son componentes críticos para la seguridad cuyo fallo puede provocar directamente un accidente grave. Una fisura en una rueda monobloque no puede detectarse con el estado actual de la técnica de los dispositivos de control existentes. Se evidencia un problema sistémico en diversas roturas de ruedas monobloque, con similitudes respecto al primer JNS Procedure Broken wheels. Falta una visión supranacional sobre el número de ejes tipo BA 390 en servicio en Europa.",
+ "recomendaciones": [
+  "Recomendación n.º 183: La SUST recomienda a la Oficina Federal de Transportes (BAV) iniciar una ampliación de las medidas definidas en el marco del primer JNS Urgent Procedure para la limitación del riesgo durante la operación y el mantenimiento de los ejes montados, aplicables al eje montado de la serie BA 390.",
+  "Recomendación n.º 184: La SUST recomienda a la Oficina Federal de Transportes (BAV) solicitar la convocatoria de un «JNS Procedure» ante la ERA."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe interino; los resultados no son definitivos y requieren investigaciones adicionales. Los detalles precisos sobre el examen metalúrgico se expondrán en el informe final.",
+ "fecha": "2023-08-10",
+ "titulo_erail": "Train derailment, 10/8/2023, Gottard base tunnel, Faido (TI)",
+ "ubicacion_erail": "Gottard base tunnel, Faido (TI)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ch-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.4830909,
+ "lng": 8.7908019,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Faido",
+ "estacion": "Faido"
+}

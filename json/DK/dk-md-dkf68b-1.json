@@ -1,0 +1,48 @@
+{
+ "id": "dk-md-dkf68b-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DKF68B~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-432",
+ "titulo": "Trenes regionales a punto de colisión con una excavadora en la vía libre entre Maribo y Sakskøbing el 08-12-2021",
+ "fecha_suceso": "2021-12-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Maribo",
+  "provincia": null,
+  "pk": "23,8",
+  "linea": "Lollandsbanen (Maribo–Sakskøbing)",
+  "texto": "Vía libre entre Maribo y Sakskøbing, pk 23,8, sentido Sakskøbing"
+ },
+ "entidades": [
+  "Lokaltog A/S",
+  "Banedanmark"
+ ],
+ "resumen": "El 08-12-2021 a las 07:38, el tren regional 220132 con destino a Nykøbing Falster estuvo a punto de colisionar con una excavadora que se encontraba en la vía en el tramo entre Maribo y Sakskøbing. El incidente se debió a que el jefe de estación bloqueó la vía equivocada al instaurar un bloqueo de vía temporal, permitiendo así la salida del tren hacia el tramo donde un equipo de trabajo había recibido permiso para sacar una excavadora a la vía. La reacción del maquinista y la frenada de emergencia evitaron un accidente grave. El incidente ocurrió pocos días después de que Banedanmark pusiera en servicio el nuevo sistema ERTMS, lo que generó cambios operativos y estrés adicional para el personal.",
+ "causa_directa": "El jefe de estación se equivocó al bloquear la vía incorrecta al instaurar un bloqueo de vía temporal, no impidiendo la emisión de señales hacia el tramo donde un equipo de trabajo había recibido permiso para sacar una excavadora a la vía. Además, la barrera de seguridad (cobertura local) quedó fuera de vigor o fue vulnerada.",
+ "causas_sistemicas": "Los cambios normativos del Reglamento de Seguridad SR de Banedanmark sobre bloqueos cortos de vía no habían sido implementados en Lokaltog A/S. El sistema de gestión de la seguridad de Lokaltog A/S no detectó ni intervino frente a las prácticas inadecuadas en torno a los bloqueos de vía. La implantación del nuevo sistema ERTMS generó mayor carga de trabajo, retrasos por falta de actualización de horarios y estrés tanto del jefe de estación como del maquinista, sin que se realizara una evaluación de riesgos adecuada.",
+ "recomendaciones": [
+  "DK-2022 R 7: Que Trafikstyrelsen garantice que Lokaltog A/S supervise los bloqueos de vía —en especial los cortos— para comprobar que las disposiciones de seguridad son cumplidas por los responsables de trabajo SR, jefes de estación y planificadores de tráfico.",
+  "DK-2022 R 7: Que Trafikstyrelsen garantice que Lokaltog A/S identifique todas las causas subyacentes a la implementación y cumplimiento insuficientes de las normas modificadas en SR sobre bloqueos cortos de vía, y prevenga eficazmente futuras implementaciones deficientes.",
+  "DK-2022 R 8: Que Trafikstyrelsen garantice que Lokaltog A/S, a través de su sistema de gestión de seguridad, someta los cambios en las condiciones laborales del personal a evaluación de riesgos y gestión de peligros para reducir los riesgos derivados de la presión laboral.",
+  "DK-2022 R 9: Que Trafikstyrelsen garantice que Lokaltog A/S elabore planes de seguridad ferroviaria concretos para cada tipo de trabajo de infraestructura, y que la ejecución se realice conforme a las disposiciones de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-12-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.7768029,
+ "lng": 11.502257,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Maribo",
+ "estacion": "Maribo"
+}

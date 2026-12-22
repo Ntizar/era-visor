@@ -1,0 +1,49 @@
+{
+ "id": "uk-1308",
+ "pais": "GB",
+ "erail_id": "UK-1308",
+ "md_es": "md-es/UK/2011/121127_R222012_James_Street_22102011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "22/2012",
+ "titulo": "Accidente mortal en la estación de James Street, Liverpool: joven atropellada al caer por hueco del borde de plataforma",
+ "fecha_suceso": "2011-10-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "James Street",
+  "provincia": "Liverpool",
+  "pk": null,
+  "linea": "Línea circular subterránea del centro de la ciudad (red Merseyrail)",
+  "texto": "Estación subterránea, andén 1, red Merseyrail de Liverpool"
+ },
+ "entidades": [
+  "Merseyrail",
+  "Merseytravel",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "El 22 de octubre de 2011 a las 23:29, Georgia Varley, de dieciséis años, fue atropellada y muerta por el tren del que había salido treinta segundos antes. Se apoyaba en el tren cuando este comenzó a salir de la estación de James Street; al caer, el hueco entre el borde de la plataforma y el vehículo era lo suficientemente ancho para que cayera a través de él hasta la vía. El revisor despachó el tren mientras la joven se apoyaba en él, posiblemente esperando que se apartara o sin haberla visto correctamente. El informe señala que los accidentes en la interfaz plataforma/tren han aumentado pese a la mejora general de seguridad ferroviaria.",
+ "causa_directa": "La joven cayó por el hueco del borde de la plataforma y sobre la vía cuando el tren comenzó a salir de la estación.",
+ "causas_sistemicas": "El revisor envió el código 'listo para salir' sin dar un código posterior de 'parar' mientras la joven estaba apoyada en el tren, posiblemente porque esperaba que se apartara o porque no la vio ('mirar pero no ver'). No disponía de una forma directa e inmediata de detener el tren. El hueco del borde de la plataforma era lo suficientemente ancho para permitir la caída. La creciente tasa de accidentes en la interfaz plataforma/tren indica que el enfoque operativo de la industria no ha logrado una mejora de seguridad suficiente, siendo necesario considerar soluciones técnicas.",
+ "recomendaciones": [
+  "Recomendación 1 – Merseyrail: evaluar equipos y disposiciones operativas que permitan a la persona responsable de la expedición observar la plataforma y el tren sin interrupción (idealmente hasta que el tren abandone la plataforma) y parar el tren directamente y rápidamente en una emergencia.",
+  "Recomendación 2 – Merseyrail, en consulta con Merseytravel, Network Rail y otros organismos: evaluar equipos y métodos que reduzcan la probabilidad de caídas a través del hueco del borde de la plataforma, incluyendo rellenos del hueco y paneles laterales de carrocería.",
+  "Recomendación 3 – Oficina de Regulación Ferroviaria: garantizar que las conclusiones del informe se tengan en cuenta en la orientación publicada sobre medidas para promover el movimiento seguro de trenes desde plataformas, incluyendo equipos para observación ininterrumpida, parada rápida de emergencia y reducción del hueco del borde de plataforma."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-10-22",
+ "titulo_erail": "Accident to persons caused by RS in motion, 2011-10-22, Liverpool James Street, Station (United Kingdom)",
+ "ubicacion_erail": "Liverpool James Street, Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4050028,
+ "lng": -2.9922097,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liverpool James Street",
+ "estacion": "Liverpool James Street"
+}

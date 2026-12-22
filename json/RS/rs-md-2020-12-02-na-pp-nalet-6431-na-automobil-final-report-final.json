@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2020-12-02-na-pp-nalet-6431-na-automobil-final-report-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-12-02_na PP nalet 6431 na automobil_final report_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-04/20",
+ "titulo": "Atropello de vehículo por carretera por el tren 6431 en paso a nivel averiado en Bajmok, línea Subotica-Bogojevo",
+ "fecha_suceso": "2020-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "102+890",
+  "linea": "Subotica - Bogojevo - frontera estatal - (Erdut)",
+  "texto": "Paso a nivel protegido con semibarreras y señales luminosas en la zona de la aldea de Bajmok, municipio de Bajmok, ciudad de Subotica, entre las estaciones Bajmok-Aleksa Šantić"
+ },
+ "entidades": [
+  "Srbija Voz a.d.",
+  "IŽS a.d."
+ ],
+ "resumen": "El 02.12.2020 a las 08:15, el tren n.º 6431 operado por Srbija Voz atropelló un vehículo de pasajeros por carretera en el paso a nivel situado en el pk 102+890 en la zona de Bajmok, en la línea principal troncal 110 Subotica-Bogojevo. El paso a nivel se encontraba averiado desde el día anterior (01.12.2020), con las semibarreras bajadas y las señales luminosas mostrando señal de pare, pero sin protección efectiva. El conductor del vehículo no se detuvo ante el paso a nivel y continuó circulando invadiendo el perfil de la vía justo antes de la llegada del tren.",
+ "causa_directa": "El conductor del vehículo de pasajeros por carretera no se detuvo delante del paso a nivel averiado, sino que continuó circulando e invadió el perfil de la vía en la zona del paso a nivel justo antes de la llegada del tren n.º 6431.",
+ "causas_sistemicas": "Avería del dispositivo del paso a nivel PZZ-EA no diagnosticada ni subsanada correctamente por falta de personal en la sección OJ para SS Subotica (un solo mecánico de guardia en turno de noche). La documentación técnica y el software de diagnóstico presentaban descripciones de códigos de evento mal traducidas al serbio y con inconsistencias respecto a la documentación del fabricante. Registros inadecuados de averías (se registraba 'Resetear dispositivo' sin causa clara). El maquinista no aplicó la señal 67 'Atención' durante la aproximación al paso a nivel averiado. Discrepancia normativa en la definición del límite del gálibo libre/zona peligrosa entre diferentes reglamentos.",
+ "recomendaciones": [
+  "SR_26/21 – IŽS a.d.: Revisar la documentación técnica y el software de diagnóstico del dispositivo de paso a nivel PZZ-EA, corrigiendo la traducción al serbio con términos precisos y profesionales.",
+  "SR_27/21 – IŽS a.d.: Analizar continuamente en la formación regular el uso de herramientas de software de diagnóstico electrónico para los pasos a nivel, y utilizarlos durante el mantenimiento correctivo para determinar con precisión la causa de las averías.",
+  "SR_28/21 – IŽS a.d.: Evaluar la adecuación del número de ejecutores en asuntos electrotécnicos (mantenimiento SS) en la sección donde ocurrió el accidente y en toda la red, para reducir el tiempo de eliminación de averías conforme al Reglamento.",
+  "SR_29/21 – IŽS a.d.: Obtener el permiso de uso expedido por el Ministerio de Construcción, Transporte e Infraestructura para el paso a nivel situado en el pk 102+890.",
+  "SR_30/21 – Srbija Voz a.d.: Impartir formación extraordinaria al personal de vehículos de tracción sobre el procedimiento ante el cruce vial equipado con señales de control.",
+  "SR_31/21 – Srbija Voz a.d.: Impartir formación extraordinaria al personal de vehículos de tracción sobre la correcta aplicación del aspecto de la señal 67 'Atención'.",
+  "SR_32/21 – Ministerio de Construcción, Tráfico e Infraestructura: Armonizar la definición del límite de la zona peligrosa del cruce vial entre el Reglamento sobre cruce de vías y el Reglamento sobre condiciones técnicas para dispositivos de señalización-seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

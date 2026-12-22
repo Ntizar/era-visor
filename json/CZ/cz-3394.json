@@ -1,0 +1,47 @@
+{
+ "id": "cz-3394",
+ "pais": "CZ",
+ "erail_id": "CZ-3394",
+ "md_es": "md-es/CZ/2014/ZZ_Brno_hl._n 07.03.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-661/2014/DI",
+ "titulo": "Descarrilamiento del coche de mando en la cabeza del tren Os 4421 en la estación Brno hlavní nádraží",
+ "fecha_suceso": "2014-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brno hlavní nádraží",
+  "provincia": null,
+  "pk": "142,949",
+  "linea": null,
+  "texto": "Vía de ámbito nacional, estación ferroviaria Brno hlavní nádraží, aguja n.º 140, pk 142,949"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 7 de marzo de 2014 a las 4:55 h, el coche de mando que circulaba en la cabeza del tren regional de pasajeros Os 4421 descarriló al pasar por la aguja n.º 140 de la estación Brno hlavní nádraží. El descarrilamiento se debió a la circulación por una aguja en la que ninguno de los carriles de aguja se ajustaba al carril de soporte (circulación en horquilla). El aparato de enclavamiento permitió establecer la vía con operación normal pese a la avería previa en la aguja. No hubo heridos y el daño total ascendió a 88 460 CZK.",
+ "causa_directa": "Permiso de la circulación del tren por una aguja en la que ninguno de los carriles de aguja se ajustaba al carril de soporte (circulación en horquilla).",
+ "causas_sistemicas": "El desplazamiento del carril de aguja exterior izquierdo de la aguja n.º 140 por los sujetadores hidráulicos de la máquina de trabajo impidió que el carril de aguja se ajustara al carril de soporte. La tecnología de trabajo inadecuadamente elegida entre las agujas n.º 139 y n.º 140, con sujeción hidráulica en la zona del carril de aguja de la aguja n.º 140. La no puesta en servicio de la aguja n.º 140 en condiciones plenamente operativas tras la finalización de los trabajos. El aparato de enclavamiento permitió establecer la vía de tren con operación normal a pesar de la avería en la aguja.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s. o.: adoptar de inmediato medidas eficaces para los bloqueos de mandíbula nuevos y en servicio, de modo que no pueda producirse el salto del gancho fuera del corte de la barra de bloqueo y su salida de debajo de la pestaña del carril de soporte, o bien tales medidas que impidan el paso de la barra de bloqueo por debajo del carril de aguja atascado o el establecimiento de la vía de tren/maniobra.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s. o.: incorporar a los procedimientos tecnológicos la prohibición de sujetar las piezas sujetadoras de los mecanismos de trabajo a los raíles en los lugares donde exista riesgo de daño a las piezas de la vía.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a realizar las recomendaciones anteriores también en los demás gestores de vías en los que se exploten agujas con bloqueos de mandíbula."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-07",
+ "titulo_erail": "Train derailment, 07/03/2014, Brno hlavni nadrazi station (Czech Republic)",
+ "ubicacion_erail": "Brno hlavni nadrazi station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1898123,
+ "lng": 16.610296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brno hlavní nádraží",
+ "estacion": "Brno hlavní nádraží"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-dk-10337-2022-536-statement-kauslunde-personp-k-rsel-19-11-2",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10337 - 2022-536 Statement Kauslunde personpåkørsel (19-11-2022).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-536",
+ "titulo": "Atropello mortal de persona al cruzar las vías en la estación de Kauslunde, Dinamarca",
+ "fecha_suceso": "2022-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Kauslunde",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 2 (vía principal en dirección este), estación de Kauslunde, tren IC 90476 circulando sin detenerse"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren Intercity IC 90476 atropó mortalmente a una persona que cruzaba las vías en la estación de Kauslunde. Dos personas, residentes al sur de la línea férrea, intentaban tomar un atajo para llegar al andén y coger el tren regional RE 93881 con destino a Fredericia. La oscuridad, la nieve y la geometría de la curva impidieron tanto la visibilidad del tren para los peatones como la reacción del maquinista. Se habían registrado previamente 7 incidentes similares en la zona desde 2017.",
+ "causa_directa": "Dos personas cruzaron las vías por un atajo no autorizado a través del lecho del ferrocarril en lugar de utilizar el sendero bajo la vía férrea, siendo una de ellas atropellada fatalmente por el tren IC 90476 a 158 km/h.",
+ "causas_sistemicas": "La falta de una valla continua en el lado sur de la estación permitía el acceso no autorizado al recinto ferroviario. Las condiciones de oscuridad y nieve, junto con la geometría de la curva, redujeron drásticamente los tiempos de reacción. Los sistemas de aviso activos en ambas vías pudieron inducir a error a las víctimas sobre qué tren se aproximaba. Existía un patrón recurrente de cruce indebido de vías por parte de residentes locales.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Banedanmark decidió renovar la valla existente e instalar 100 metros de valla impedimento de paso entre Hasseriisvej y la vía 3 en Kauslunde. La Comisión no formuló recomendaciones adicionales dado que ya se habían adoptado medidas.",
+ "fecha": "2022-11-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

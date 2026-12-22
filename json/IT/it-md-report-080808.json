@@ -1,0 +1,39 @@
+{
+ "id": "it-md-report-080808",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2008/Report-080808.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre convoy de mercancías y pequeño convoy en instalaciones siderúrgicas Ferriere Nord – Gruppo Pittini (Potenza)",
+ "fecha_suceso": "2008-08-08",
+ "tipo_informe": "otro",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Potenza",
+  "pk": null,
+  "linea": null,
+  "texto": "Instalaciones siderúrgicas Ferriere Nord – Gruppo Pittini, Potenza"
+ },
+ "entidades": [
+  "Trenitalia",
+  "Ferriere Nord – Gruppo Pittini",
+  "RFI"
+ ],
+ "resumen": "El 8 de agosto de 2008, en las instalaciones siderúrgicas Ferriere Nord – Gruppo Pittini de Potenza, durante una maniobra un convoy de mercancías de 9 vagones de Trenitalia, completamente cargados de hierro, impactó contra un pequeño convoy de las instalaciones dentro de su área. Un operario falleció y dos resultaron gravemente heridos. Se detectaron varias infracciones graves, incluyendo el incumplimiento de la norma RFI n.º 36 sobre derivaciones ferroviarias con zonas industriales y la ausencia del segundo maquinista.",
+ "causa_directa": "Sobrecarga inaceptable del tren: cada vagón cargado de hierro pesaba unas 60 toneladas y 10 vagones sumaban 600 toneladas, más de cinco veces la carga máxima permitida (140 t) para la locomotora grupo 225 con pendiente del 24‰.",
+ "causas_sistemicas": "Incumplimiento de la norma n.º 36 de RFI relativa a las derivaciones ferroviarias con zonas industriales; ausencia del segundo maquinista; sobrecarga inaceptable del tirón según la pendiente de la vía (24‰) y el modelo de locomotora (grupo 225).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

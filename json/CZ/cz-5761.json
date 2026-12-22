@@ -1,0 +1,46 @@
+{
+ "id": "cz-5761",
+ "pais": "CZ",
+ "erail_id": "CZ-5761",
+ "md_es": "md-es/CZ/2018/CZ 18.09.2018 20191104_Kralupy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3283/2018/DI",
+ "titulo": "Colisión del tren regional Os 9705 con un vehículo en el paso a nivel P2114 en la estación de Kralupy nad Vltavou předměstí",
+ "fecha_suceso": "2018-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou předměstí",
+  "provincia": null,
+  "pk": "0,263",
+  "linea": "Kralupy nad Vltavou – Louny",
+  "texto": "Paso a nivel P2114 en el pk 0,263, vía ferroviaria categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de septiembre de 2018, el tren regional Os 9705 colisionó con un vehículo (tren de mercancías/semirremolque) que había quedado atascado en el gálibo de la vía en el paso a nivel P2114 de la estación de Kralupy nad Vltavou předměstí. El vehículo sufrió una avería repentina e inesperada en el sistema de frenado del semirremolque y quedó parado sobre el paso a nivel sin ser retirado ni advertirse al maquinista. El maquinista no observó la vía durante 9,51 segundos y no detuvo el tren pese a que el obstáculo era visible con suficiente antelación. El resultado fue de 3 heridos y daños por 3 431 500 Kč.",
+ "causa_directa": "Atascamiento del vehículo en el gálibo de la vía en el paso a nivel, su no retirada antes de la llegada del tren y la no advertencia al maquinista ni al gestor de la vía de este peligro.",
+ "causas_sistemicas": "Avería repentina e inesperada en el sistema de frenado del semirremolque del vehículo. No vigilancia de la vía por parte del maquinista y no detención del tren ante un obstáculo visible con suficiente antelación dada la velocidad del tren.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria en colaboración con el Ministerio del Interior: garantizar la verificación y reevaluación del sistema de colaboración entre gestores de vía y cuerpos del IZS, minimizando intermediarios en la transmisión de información, eliminando confusión de contactos, actualizando datos correctamente y verificando periódicamente la fiabilidad del sistema.",
+  "Al Ministerio de Transportes: establecer normas y plazos para la solicitud de nueva licencia de maquinista en caso de modificación de datos, o para la actualización y emisión de un nuevo certificado complementario en caso de modificación de limitaciones de idoneidad médica del conductor de material rodante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-09-18",
+ "titulo_erail": "Level crossing accident, 18-09-18, Kralupy nad Vltavou predmestí station (Czech Republic)",
+ "ubicacion_erail": "Kralupy nad Vltavou predmestí station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2318679,
+ "lng": 14.2836152,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kralupy nad Vltavou předměstí",
+ "estacion": "Kralupy nad Vltavou předměstí"
+}

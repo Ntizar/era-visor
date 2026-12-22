@@ -1,0 +1,50 @@
+{
+ "id": "rs-md-2020-07-25-na-pp-nalet-45403-na-automobil-konacan-izvestaj-k",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-07-25_ na PP nalet 45403 na automobil_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-02/20",
+ "titulo": "Atropello de vehículo de turismo por tren 45403 en paso a nivel entre Štitar y Petlovača (Serbia)",
+ "fecha_suceso": "2020-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Petlovača",
+  "provincia": null,
+  "pk": "20+647",
+  "linea": "Ruma – Šabac – Enlace Donja Borina – frontera estatal – (Zvornik Novi) (línea regional 211)",
+  "texto": "Paso a nivel protegido mediante señales de tráfico, tramo entre estaciones Štitar y Petlovača, municipio de Šabac, localidad de Petlovača"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "JP «Putevi Srbije»"
+ ],
+ "resumen": "El 25.07.2020 a las 10:55, el tren número 45403 atropelló un vehículo de turismo en un paso a nivel protegido únicamente mediante señales de tráfico (sin señalización activa), situado entre las estaciones Štitar y Petlovača en la línea regional 211, pk 20+647. La visibilidad necesaria no estaba garantizada debido a la vegetación abundante en la franja de infraestructura y la presencia de edificios cercanos al paso a nivel, así como una curva en la vía. El conductor del vehículo no detuvo el vehículo antes del paso a nivel. Se constataron deficiencias normativas en la regulación serbia sobre mantenimiento de la zona de visibilidad y colocación de señales de parada obligatoria.",
+ "causa_directa": "El conductor del vehículo de turismo no respetó la señal de parada obligatoria ni se aseguró de que no se aproximaba ningún tren antes de cruzar el paso a nivel, en condiciones de visibilidad insuficiente causadas por la vegetación y elementos del entorno.",
+ "causas_sistemicas": "La zona de visibilidad necesaria no estaba garantizada por falta de mantenimiento de la vegetación por parte del gestor de infraestructura. La normativa serbia no define claramente las responsabilidades de mantenimiento de la zona de visibilidad entre el gestor ferroviario y el gestor viario. La señal de parada obligatoria estaba mal colocada según la normativa vigente. No existía metodología clara para calcular los elementos de la zona de visibilidad. La ausencia de evaluación de riesgos sistemática en pasos a nivel.",
+ "recomendaciones": [
+  "BP_01/21 – Ministerio de Construcción, Transporte e Infraestructura: armonizar en la Ley del Ferrocarril las disposiciones del artículo 69 con el artículo 56 sobre la obligación del gestor de infraestructura respecto al mantenimiento de la zona de visibilidad en pasos a nivel.",
+  "BP_02/21 – Ministerio de Construcción, Transporte e Infraestructura: definir claramente en la Ley del Ferrocarril las obligaciones del gestor de infraestructura ferroviaria y del gestor de carretera en el mantenimiento de la zona de visibilidad necesaria.",
+  "BP_03/21 – Ministerio de Construcción, Transporte e Infraestructura: completar en la Ley de Carreteras el mantenimiento y acondicionamiento de zonas verdes en la zona de visibilidad necesaria en pasos a nivel.",
+  "БП_04/21 – Ministerio de Construcción, Transporte e Infraestructura: definir en el Reglamento sobre cruce de vía férrea la metodología para calcular los elementos de la zona de visibilidad (dpz y Spžv).",
+  "БП_05/21 – Ministerio de Construcción, Transporte e Infraestructura: definir el procedimiento cuando exista visibilidad necesaria pero no sea posible garantizar la zona de visibilidad, contemplando la instalación de señal II-2 «Parada obligatoria».",
+  "БП_06/21 – Ministerio de Construcción, Transporte e Infraestructura: corregir la fórmula del tiempo de cruce en el artículo 14 del Reglamento, cambiando el signo «+» por «-» delante de s.",
+  "БП_07/21 – Ministerio de Construcción, Transporte e Infraestructura: armonizar la descripción de la posición del punto B en los artículos 14, 15 y Anexo 6 del Reglamento.",
+  "БП_08/21 – Ministerio de Construcción, Transporte e Infraestructura: reformular y armonizar el artículo 153.2 de la Ley de Seguridad Vial con el artículo 97.1 de la Ley de Seguridad Ferroviaria sobre instalación de semáforos.",
+  "БП_09/21 – IŽS a.d.: considerar para el paso a nivel objeto de estudio un cambio en el nivel de protección (introducción de señalización activa) o resolver el problema de otro modo, dado que la visibilidad no está garantizada.",
+  "БП_10/21 – IŽS a.d.: elaborar una evaluación de riesgos técnicamente fundamentada para todos los pasos a nivel conforme a parámetros relevantes, independientemente de si han ocurrido accidentes.",
+  "БП_11/21 – IŽS a.d.: elaborar el documento «Programa de resolución de pasos a nivel» basado en la evaluación de riesgos, para elevar el nivel de seguridad vial."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

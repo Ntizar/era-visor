@@ -1,0 +1,47 @@
+{
+ "id": "uk-306",
+ "pais": "GB",
+ "erail_id": "UK-306",
+ "md_es": "md-es/UK/2007/080311_R062008_Camden_Town_10062007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2008",
+ "titulo": "Tren de metro conducido en dirección equivocada, Camden Town, Northern Line, Londres",
+ "fecha_suceso": "2007-06-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Camden Town",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Northern Line",
+  "texto": "Justo al sur de la estación Camden Town, andén de High Barnet, Metro de Londres"
+ },
+ "entidades": [
+  "London Underground Ltd (LUL)"
+ ],
+ "resumen": "El 10 de junio de 2007, durante reparaciones en el equipo de regulación de trenes de la Northern Line, un operador de servicio que desconocía las obras situó el sistema en un modo inadecuado, lo que provocó que el tren 005 fuera desviado incorrectamente hacia High Barnet en Camden Town. Se realizó un intercambio de pasajeros y operadores entre los trenes 005 y 042 en andenes diferentes. El operador del tren 042 entró en la cabina del extremo equivocado y condujo el tren unos 108 metros en dirección sur, alejándose de la estación. No hubo colisión, descarrilamiento ni heridos.",
+ "causa_directa": "El operador del tren 042 entró en la cabina incorrecta al subir al tren y condujo el tren en la dirección equivocada desde la estación de Camden Town.",
+ "causas_sistemicas": "El operador de servicio no sabía que se estaba llevando a cabo una reparación del equipo PTI y situó el sistema en un modo inapropiado; el operador de tren no estaba familiarizado con el cambio de trenes en Camden Town; no existía ningún método para evitar que el tren se moviera en dirección equivocada; la imagen de CCTV de la señal repetidora verde confirmó la creencia del operador de que era seguro proceder; el operador no observó ni respondió a un cartel de parada.",
+ "recomendaciones": [
+  "Recomendación 1: LUL debe disponer la instalación de señales adecuadas en los andenes en dirección norte de Camden Town para advertir a los operadores de tren si se están aproximando a una cabina del extremo sur.",
+  "Recomendación 2: LUL debe investigar la posibilidad de instruir a los operadores de tren para que, cuando abandonen una cabina a la que otro operador regresará inminentemente, el Controlador de Tracción/Freno no se coloque en la posición 'stow', o bien proveer algún otro método para asegurarse de que han entrado en la cabina correcta.",
+  "Recomendación 3: LUL debe introducir un proceso para garantizar que los operadores de servicio reciban una notificación escrita, y que se realice una anotación en el libro de registro del controlador de servicio, si se requiere o prohíbe un modo de operación particular durante una intervención técnica.",
+  "Recomendación 4: LUL debe incorporar una inducción de familiarización con las estaciones donde a los operadores de tren se les pueda requerir cambiar de andén entre trenes en servicio en los procedimientos de formación y garantizar que este conocimiento sea mantenido."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-06-10",
+ "titulo_erail": "Other, 10/06/2007, Camden Town, London Underground's Northern line. (United Kingdom)",
+ "ubicacion_erail": "Camden Town, London Underground's Northern line.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.53946,
+ "lng": -0.1423225,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Camden Town",
+ "estacion": "Camden Town"
+}

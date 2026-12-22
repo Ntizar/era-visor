@@ -1,0 +1,47 @@
+{
+ "id": "uk-266",
+ "pais": "GB",
+ "erail_id": "UK-266",
+ "md_es": "md-es/UK/2007/071128_R422007_Cromore_14042007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "42/2007",
+ "titulo": "Descarrilamiento de un tren de ensayo ultrasónico cerca de Cromore, Irlanda del Norte, 14 de abril de 2007",
+ "fecha_suceso": "2007-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Cromore",
+  "provincia": "Antrim, Irlanda del Norte",
+  "pk": "64¾",
+  "linea": "Coleraine–Portrush (línea secundaria)",
+  "texto": "Pk 64¾ medido desde Belfast (York Road), a 113 m después del paso a nivel de Cromore, en sentido Portrush a Coleraine, vía única"
+ },
+ "entidades": [
+  "Northern Ireland Railways",
+  "Sperry Rail International Ltd",
+  "Northern Ireland Transport Holding Company"
+ ],
+ "resumen": "Un tren de ensayo ultrasónico de NIR, compuesto por la locomotora dieléctrica n.º 8113 y el vehículo de ensayo Sperry SRS241, descarriló cerca de Cromore, Antrim, mientras circulaba a unos 49 mph (79 km/h) cuando la velocidad máxima permitida era 30 mph. Las cuatro ruedas del vehículo de ensayo descarrilaron tras una violenta oscilación de cabeceo causada por un perfil ondulado cíclico en la vía. No hubo heridos, pero el bajo del vehículo quedó gravemente dañado y se produjeron daños menores en la vía.",
+ "causa_directa": "La descarga de la rueda debida a una oscilación violenta de cabeceo causada por un perfil ondulado cíclico en la vía, combinada con la circulación a velocidad excesiva (49 mph frente al límite de 30 mph).",
+ "causas_sistemicas": "Falta de procesos sistemáticos en NIR para la preparación y emisión del Aviso de Operación Semanal (WON) y de las Instrucciones Especiales de Operación (SOI). Errores en el WON provocaron que el tren circulara a velocidad excesiva. El Certificado de Aprobación del vehículo no se distribuyó adecuadamente y la SOI no se emitió al personal correspondiente antes de los ensayos. La suspensión rígida sin amortiguación del vehículo de ensayo lo hacía sensible a pequeñas perturbaciones de la vía. El estado de la vía en la línea secundaria de Portrush y los niveles de dotación de personal del Departamento de Cumplimiento de NIR fueron factores contribuyentes adicionales.",
+ "recomendaciones": [
+  "Recomendación 1: NIR debería revisar su proceso para la preparación y emisión del Weekly Operating Notice (WON) para garantizar que la información sea precisa y completa.",
+  "Recomendación 2: NIR debería revisar su proceso para la preparación, emisión y circulación de las Instrucciones Operativas Especiales (SOI) para garantizar que sean vistas y atendidas por todo el personal relevante en el momento apropiado.",
+  "Recomendación 3: Sperry Rail International debería modificar la suspensión de los vagones de pruebas ultrasónicas para minimizar su sensibilidad a las irregularidades de la vía, incluido el perfil cíclico.",
+  "Recomendación 4: NIR debería revisar sus instrucciones operativas para garantizar que el personal no cualificado que viaje en la cabina trasera reciba formación adecuada sobre acciones de emergencia.",
+  "Recomendación 5: NIR debería evaluar el riesgo derivado de la ausencia de comunicación entre cabinas delantera y trasera de locomotoras y proporcionar equipos fijos adecuados u otras disposiciones apropiadas.",
+  "Recomendación 6: Sperry Rail International debería revisar la información sobre el peso del vehículo marcada en el vehículo de prueba ultrasónica y en la documentación de mantenimiento para reflejar con precisión los pesos reales.",
+  "Recomendación 7: NIR debería establecer estándares adecuados para la instalación y el mantenimiento de la vía en toda su red, definir un calendario para su adopción e implementarlos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-04-14",
+ "titulo_erail": "Train derailment, 14/04/2007, Cromore, near Portrush, in Northern Ireland (United Kingdom)",
+ "ubicacion_erail": "Cromore, near Portrush, in Northern Ireland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "at-md-untersuchungsbericht-2009-04-09-entgleisung-z-45904-st-peter",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2009/Untersuchungsbericht_2009-04-09_Entgleisung_Z_45904_St._Peter-S.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.135-II/BAV/UUB/SCH/2009",
+ "titulo": "Descarrilamiento del tren 45904 en la estación St. Peter-Seitenstetten (Austria) el 9 de abril de 2009",
+ "fecha_suceso": "2009-04-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "St. Peter-Seitenstetten",
+  "provincia": null,
+  "pk": "143,200",
+  "linea": "Línea 13001",
+  "texto": "Aguja 10 en el punto kilométrico 143,200, estación St. Peter-Seitenstetten"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Traktion GmbH",
+  "DB Schenker Rail Deutschland AG"
+ ],
+ "resumen": "El 9 de abril de 2009, el tren de mercancías 45904 descarriló al pasar por la aguja 10 en la estación St. Peter-Seitenstetten (línea 13001). El descarrilamiento fue provocado por la rotura de un eje montado del vagón 31 80 0695 108-7, originada por fatiga del material. Varios vagones resultaron dañados, incluyendo uno volcado y otro inclinado.",
+ "causa_directa": "Rotura por fatiga de un eje montado del vagón 31 80 0695 108-7, con origen en picaduras de corrosión que iniciaron la grieta de fatiga.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de inspección no destructiva (ultrasonidos) para detectar grietas en ejes; falta de directrices europeas uniformes de mantenimiento; posible insuficiente justificación de resistencia a fatiga según EN 13103 para ejes tipo A (BA 088 y BA 188); limitaciones en las cuadrículas de límites de carga aplicadas.",
+ "recomendaciones": [
+  "17.1a: Reducir adicionalmente la carga por eje a menos de 20 t para vagones con ejes BA 088 y equivalentes BA 188 con parámetros técnicos similares (altura del centro de gravedad y fuerza de apriete de zapatas), en función de los diámetros de asientos de ruedas de rodadura. Dirigida a: Autoridades de seguridad ferroviaria.",
+  "17.2: Creación de directrices europeas uniformes de mantenimiento que correspondan al estado del arte (inspección automatizada obligatoria por ultrasonidos para detectar grietas, inspección de tensiones propias en ruedas monobloque, etc.). Dirigida a: ERA y autoridades nacionales de seguridad ferroviaria.",
+  "17.3: Certificación de los talleres de mantenimiento por parte de la ERA y revisiones periódicas realizadas por la ERA o por autoridades u organizaciones de seguridad extranjeras designadas alternativamente por ella. Dirigida a: ERA y autoridades nacionales de seguridad ferroviaria.",
+  "17.4: Revisión paneuropea de las cuadrículas de límites de carga y de todas las autorizaciones relativas a las cuadrículas de acuerdos. Dirigida a: IM y RU (propietarios de vehículos).",
+  "17.5: Comprobar si el acondicionamiento (limpieza) de la superficie de los ejes de los bogies mediante granallado con arena no contradice el requisito de rugosidad superficial máxima de 6,3 μm según RiLi 984.0400. Dirigida a: ERA y autoridades nacionales de seguridad ferroviaria.",
+  "17.6: Comprobar si una forma constructiva modificada de los ejes de los bogies (p. ej., con taladro hueco como en locomotoras) permitiría una inspección más sencilla. Dirigida a: ERA y autoridades nacionales de seguridad ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-04-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0548677,
+ "lng": 14.645431,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "St. Peter-Seitenstetten",
+ "estacion": "St. Peter-Seitenstetten"
+}

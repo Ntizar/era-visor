@@ -1,0 +1,43 @@
+{
+ "id": "be-md-be-6205-rapport-interm-diaire-li-ge-v2-0",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2019/BE-6205 - rapport intermédiaire liège v2.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros vacío remolcado en la estación de Liège-Guillemins",
+ "fecha_suceso": "2019-07-11",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Liège-Guillemins",
+  "provincia": "Liège",
+  "pk": null,
+  "linea": "línea 36 (Ans–Liège)",
+  "texto": "Desvíos a la entrada de la estación de Liège-Guillemins procedente de Ans, vía I"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 11 de julio de 2019, tras una avería del tren de viajeros E7400 en la estación de Waremme, se envió una locomotora de tipo 18 para remolcar el tren hacia Liège-Guillemins. Al llegar a la estación, los tres primeros coches M4 descarrilaron en unos desvíos a la entrada del recinto. La rotura del enganche provocó la ruptura de la conducción de freno automático y el tren se detuvo. No hubo víctimas, pero se produjeron daños importantes en la infraestructura y en el material rodante.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe intermedio; el trabajo de análisis estaba aún en curso en el momento de la publicación.",
+ "fecha": "2019-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6243785,
+ "lng": 5.5665643,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liège-Guillemins",
+ "estacion": "Liège-Guillemins"
+}

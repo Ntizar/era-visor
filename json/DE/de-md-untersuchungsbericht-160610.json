@@ -1,0 +1,42 @@
+{
+ "id": "de-md-untersuchungsbericht-160610",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2010/Untersuchungsbericht-160610.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2010-06/082-3323",
+ "titulo": "Descarrilamiento de tren de mercancías y colisión con Regional Express en Peine, Alemania",
+ "fecha_suceso": "2010-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Peine",
+  "provincia": null,
+  "pk": "34,2",
+  "linea": null,
+  "texto": "Vía 031, pk 34,2, zona del corazón del punto de cruce 202, sentido Braunschweig–Peine"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El tren de mercancías DGS 93274 descarriló en la estación de Peine a causa de la banda de rodadura suelta de la rueda derecha del primer eje del 10.º vagón. Los vagones descarrilados invadieron la vía contigua, donde el Regional Express RE-D 14019 chocó frontalmente contra el 11.º vagón. La unidad motriz del RE-D salió de la vía y volcó, al igual que dos vagones siguientes. El descarrilamiento habría podido evitarse si las marcas de giro no visibles hubieran sido detectadas durante la inspección de los vagones.",
+ "causa_directa": "La banda de rodadura de la rueda derecha del primer eje del 10.º vagón se soltó por una interferencia de ajuste inadecuada o una superficie rugosa del agujero, provocando giros hasta la separación completa de la banda de rodadura y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Las marcas de giro en varios vagones no eran claramente visibles, lo que impidió su detección en la inspección. Los encargados de tráfico en Vechelde y Peine y el maquinista del tren de mercancías no aplicaron de manera consecuente las medidas prescritas ante un peligro inminente (directiva 408.0581), lo que sugiere que las normas operativas no son suficientemente conocidas o existe una barrera para aplicarlas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3189366,
+ "lng": 10.2322449,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Peine",
+ "estacion": "Peine"
+}

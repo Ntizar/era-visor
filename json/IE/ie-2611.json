@@ -1,0 +1,48 @@
+{
+ "id": "ie-2611",
+ "pais": "IE",
+ "erail_id": "IE-2611",
+ "md_es": "md-es/IE/2013/IE 10.08.2013 2014R003_WSF_DART_doors.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2014-003",
+ "titulo": "Fallo en lado incorrecto (wrongside) de las puertas del servicio DART, Estación de Salthill & Monkstown",
+ "fecha_suceso": "2013-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Salthill & Monkstown",
+  "provincia": "Dublín",
+  "pk": null,
+  "linea": "DART Howth–Greystones",
+  "texto": "Estación de Salthill & Monkstown, tren detenido aproximadamente a las 08:50 hrs"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ RU)",
+  "DART Operations"
+ ],
+ "resumen": "El 10 de agosto de 2013, el conductor de un tren DART entre Howth y Greystones detectó que la Luz de Interbloqueo de Puertas azul estaba iluminada mientras las puertas traseras estaban abiertas. La inspección reveló que los acopladores automáticos de los coches 8102 y 8314 estaban acoplados incorrectamente debido a una puerta dañada en la cabeza eléctrica del acoplador, lo que impidió que el circuito de puertas cerradas se completara correctamente. Una debilidad de diseño conocida en el acoplador permitía que la luz indicara puertas cerradas cuando en realidad estaban abiertas. El CME había registrado esta debilidad desde 2010 pero no había implementado completamente las medidas correctivas.",
+ "causa_directa": "Los acopladores automáticos en los coches 8102 y 8314 estaban acoplados incorrectamente, lo que impidió que el Circuito de Puertas Cerradas pasara a través de los coches mal acoplados, haciendo que la pantalla del conductor indicara erróneamente que todas las puertas estaban cerradas.",
+ "causas_sistemicas": "Una debilidad de diseño en el acoplador automático conocida por el CME antes del incidente; falta de coordinación del CME con DART Operations para introducir pruebas de integridad del acoplador; Manual de Conductores con confianza irreal en la capacidad del conductor para detectar fallos de acoplamiento; proceso de modificación de diseño sin medidas provisionales de mitigación suficientes; incumplimiento del SMS del CME al no cerrar adecuadamente las recomendaciones de su propio informe interno de investigación.",
+ "recomendaciones": [
+  "El CME (IÉ RU) debe revisar y modificar el diseño de los autocopladores EMU para asegurar un circuito de acoplador más robusto que garantice la correcta conexión de ambas cabezas eléctricas y la continuidad de los circuitos a lo largo de toda la composición del tren.",
+  "El CME (IÉ RU) debe introducir un indicador visual en la consola de conducción para indicar al conductor que el acoplamiento se ha completado con éxito o una indicación audible de que ha fallado.",
+  "Las Operaciones DART (IÉ RU) deben actualizar el Manual de Conductores para incluir orientación específica sobre la inspección de acoplamientos, pruebas de integridad e indicaciones en cabina para detectar fallos de acoplamiento.",
+  "El CME (IÉ RU) debe revisar y modificar los procesos de su SMS para el cierre de recomendaciones, asegurando registro, monitorización y cierre, con auditorías externas a intervalos predefinidos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-10",
+ "titulo_erail": "Wrong-side signalling failure, 10-08-13, Salthill Dart Station (Ireland)",
+ "ubicacion_erail": "Salthill Dart Station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.2953905,
+ "lng": -6.1524235,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Salthill and Monkstown",
+ "estacion": "Salthill and Monkstown"
+}

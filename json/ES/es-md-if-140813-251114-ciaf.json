@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-140813-251114-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_140813_251114_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0056/2013",
+ "titulo": "Rebase indebido de señal en estación de Torralba (Soria) con conato de colisión entre trenes de mercancías y media distancia",
+ "fecha_suceso": "2013-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Torralba",
+  "provincia": "Soria",
+  "pk": "157+520",
+  "linea": "200 Madrid Chamartín – Barcelona Estació de França",
+  "texto": "Señal de salida S1/1, PK 157+520, tramo Torralba – Arcos de Jalón, municipio de Medinaceli"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 14 de agosto de 2013 a las 08:58, el tren de mercancías 81811 de Renfe Operadora rebasó indebidamente la señal de salida S1/1 en indicación de parada en la estación de Torralba (Soria). El tren se aproximaba a 40 km/h cuando el sistema ASFA activó el freno de emergencia al pasar por la baliza de pie de la señal. En ese momento, el tren de media distancia 17301 circulaba por la vía 1 en el mismo sentido a 1873 metros de distancia, produciéndose un conato de colisión al no existir señales intermedias que detuvieran al tren 81811. No hubo heridos ni víctimas mortales.",
+ "causa_directa": "Rebase indebido del tren 81811 de la señal de salida S1/1 en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción. El maquinista infringió los artículos 217 (no detenerse ante señal de parada) y 320 (no concentrar la atención en la indicación de las señales) del RGC.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-08-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

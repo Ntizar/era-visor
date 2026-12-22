@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-160511-280212-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-160511-280212-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0023/2011",
+ "titulo": "Conato de colisión por rebase indebido de señal en la entrada de la estación de Los Gavilanes (Madrid)",
+ "fecha_suceso": "2011-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Los Gavilanes",
+  "provincia": "Madrid",
+  "pk": "12+379",
+  "linea": "10 Madrid-Puerta de Atocha a Sevilla-Santa Justa",
+  "texto": "Señal de entrada E022, PK 12+379, tramo Km 2,8 - Gavilanes Aguja Km 13,400"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de mayo de 2011 a las 19:03 h, el tren de alta velocidad 5180 de Renfe Operadora, con destino Valencia, rebasó indebidamente la señal de entrada E022 de la estación de Los Gavilanes que ordenaba parada, a una velocidad de 132 km/h. El tren había salido de Madrid-Puerta de Atocha con el sistema ASFA Digital averiado y sin transmisión LZB, circulando al amparo de bloqueo automático supletorio (BAS). En ese momento, el tren 8182 se encontraba en el desvío 101/102 con itinerario hacia vía 2, produciéndose un conato de colisión. El tren 5180 quedó detenido a 1.366 metros de la aguja 102, sin víctimas ni daños materiales.",
+ "causa_directa": "Rebase indebido por el tren 5180 de la señal de entrada E022 que ordenaba parada, por incumplimiento de las órdenes dadas por la señal al personal de conducción.",
+ "causas_sistemicas": "No funcionamiento del sistema de bloqueo de control automático (LZB) ni del ASFA Digital como factores coadyuvantes. Además, existieron comunicaciones no reglamentarias entre el CRC y el maquinista a través del teléfono móvil de empresa en tres ocasiones, lo que pudo generar distracciones.",
+ "recomendaciones": [
+  "Implantar las medidas necesarias para que las comunicaciones con el personal de conducción en cabina se realicen de forma reglamentaria, con el fin de evitar posibles distracciones, especialmente cuando se circula en condiciones degradadas. (Destinatarios: Adif y Renfe Operadora)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-r2015-s1-1",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2015/R2015-S1-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-S1",
+ "titulo": "Investigación temática sobre enrutamientos incorrectos en el tráfico ferroviario en Finlandia (2015)",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Red ferroviaria de titularidad estatal de Finlandia; centros de control de tráfico en Helsinki, Tampere, Kouvola, Seinäjoki, Oulu, Pieksämäki y Joensuu"
+ },
+ "entidades": [
+  "Trafi (Agencia Finlandesa de Seguridad del Transporte)",
+  "Agencia de Transporte de Finlandia",
+  "Finrail Oy",
+  "VR"
+ ],
+ "resumen": "La Autoridad de Investigación de Seguridad investigó los factores que causan enrutamientos incorrectos en el tráfico ferroviario finlandés mediante el examen de 13 casos seleccionados de 2015 y el análisis de todos los enrutamientos incorrectos formados ese año. La mayoría de los errores se debieron a la formación manual de rutas por parte de los controladores de tráfico, quienes desconfiaban del sistema automatizado. Se detectaron deficiencias en los sistemas de visualización, en la formación de los controladores ante nuevos sistemas, y en la notificación uniforme de desviaciones. En un caso, un tren de pasajeros fue dirigido a una vía sin andén, creando una situación peligrosa para los pasajeros.",
+ "causa_directa": "La mayoría de los errores se produjeron cuando el controlador de tráfico formaba manualmente una ruta, cometiendo deslices basados en la acción, lapsos de memoria o errores de pensamiento, a pesar de que el sistema automatizado podría haberse utilizado.",
+ "causas_sistemicas": "Los controladores de tráfico desconfiaban del sistema automatizado y consideraban que ralentizaba su trabajo. Los sistemas de control de tráfico estaban en estado de cambio casi constante y se introducían sin orientación suficiente del personal. Símbolos de visualización pequeños, poco claros o erróneos dificultaban el trabajo. El sistema de gestión de seguridad no se actualizaba desde hacía cinco años. No existía un sistema uniforme de notificación de enrutamientos incorrectos. Los papeles de la Agencia de Transporte de Finlandia y Finrail como compradores y proveedores de servicios eran parcialmente poco claros. Las normativas vigentes no coincidían con las prácticas reales y el manual de control de tráfico estaba clasificado como confidencial.",
+ "recomendaciones": [
+  "A la Agencia de Transporte de Finlandia: garantizar que, como norma general, las rutas sean formadas por el sistema automatizado, en colaboración con Finrail Oy.",
+  "A Trafi (Agencia Finlandesa de Seguridad del Transporte): crear un sistema uniforme para la notificación y clasificación de desviaciones que abarque a todos los actores.",
+  "A la Agencia de Transporte de Finlandia: garantizar que las instrucciones que afectan directamente al trabajo de los controladores de tráfico se mantengan actualizadas y no se pongan en uso sin orientación suficiente del personal.",
+  "A la Agencia de Transporte de Finlandia: garantizar que los sistemas nuevos o modificaciones de sistemas existentes no se introduzcan incompletos o sin orientación suficiente del personal.",
+  "A la Agencia de Transporte de Finlandia: al adquirir sistemas de control de tráfico, tomar medidas para garantizar que cualquier necesidad de desarrollo pueda implementarse con fluidez durante la vida útil del sistema.",
+  "Incluir las instrucciones para la cancelación de señales de salida en vías controladas por señales de radio en la instrucción Viestintä valtion rataverkolla.",
+  "Al poner en servicio un cambio para el control de tráfico, redactar instrucciones escritas claras de posiciones para la comprobación de las distintas señales.",
+  "En tráfico internacional en puntos de paso fronterizo, permitir la retransmisión de mensajes por radio del maquinista para detener el tren inmediatamente y disponer de una señal compartida de funcionamiento manual."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

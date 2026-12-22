@@ -1,0 +1,47 @@
+{
+ "id": "it-10072",
+ "pais": "IT",
+ "erail_id": "IT-10072",
+ "md_es": "md-es/IT/2021/IT-10072 - RELAZIONE DEFINITIVA INDAGINE_BIVIO ADDA_16-06-2022_pubblicazione.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10072",
+ "titulo": "Erróneo encauzamiento de parte del tren regional 2231 de Trenord en el PM Bivio Adda, línea Milán-Bérgamo",
+ "fecha_suceso": "2021-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bivio Adda",
+  "provincia": null,
+  "pk": null,
+  "linea": "Milano-Bergamo",
+  "texto": "Puesto de Movimiento (PM) Bivio Adda, señal de salida hacia Treviglio Ovest"
+ },
+ "entidades": [
+  "TRENORD SpA",
+  "RFI (Rete Ferroviaria Italiana)",
+  "ANSFISA"
+ ],
+ "resumen": "El 21/03/2021, el tren regional 2231 de TRENORD, compuesto por 7 unidades, que circulaba desde Milán Centrale hacia Bérgamo vía Treviglio Ovest, al llegar al Puesto de Movimiento Bivio Adda se detuvo en la señal de salida con vía bloqueada. Durante las operaciones de movimiento degradado de 2.º nivel, el maquinista y el jefe de tren incumplieron varias prescripciones de servicio, lo que provocó un erróneo encauzamiento de parte del tren por el desvío n. 6 en posición incorrecta (hacia la vía par en lugar de la vía impar). El suceso se debió principalmente a factores humanos durante una situación operativa no rutinaria.",
+ "causa_directa": "La causa directa se atribuye esencialmente al factor humano: falta de observancia de las prescripciones y disposiciones de servicio por parte del personal de TRENORD a bordo del tren 2231 durante un movimiento degradado de 2.º nivel en el PM Bivio Adda, a raíz de la falta de control sobre el punto n. 6 dispuesto en el itinerario de salida desde Bivio Adda hacia Treviglio Ovest.",
+ "causas_sistemicas": "Transmisión telefónica fragmentaria y confusa de las prescripciones de movimiento; redundancia de prescripciones impartidas por distintos medios; falta de indicación de las posiciones de los puntos de desvío; escasa experiencia del AdC, CT y posiblemente DCO en gestión de movimientos degradados; habituación del AdC a ser enrutado frecuentemente por la vía par hacia Treviglio Oeste; insuficiente memorización de las prescripciones recibidas por parte del AdC.",
+ "recomendaciones": [
+  "IT-10072-01: A ANSFISA, solicitar a gestores de infraestructuras y empresas ferroviarias que profundicen en la preparación del personal en materia de comunicación de prescripciones de movimiento para la gestión del deterioro, en particular claridad, univocidad y exhaustividad de la orden del Regulador del Tráfico.",
+  "IT-10072-02: A ANSFISA, solicitar a empresas ferroviarias que reafirmen la obligación de los Agentes de Conducción y Jefes de Tren de la completa comprobación de la comunicación, destacando su utilidad para mejor comprensión y asimilación de la orden del Regulador del Tráfico.",
+  "IT-10072-03: A ANSFISA, solicitar a empresas ferroviarias que adopten un procedimiento que imponga, cuando se requiera la participación del Jefe de Tren, la lectura y contrasignatura del M40 Telec por parte de este.",
+  "IT-10072-04: A ANSFISA, solicitar a empresas ferroviarias que amplíen el uso de ejercicios en simulador de conducción para Agentes de Conducción, incluyendo aplicaciones dedicadas a condiciones de explotación degradadas e involucrando a otros agentes implicados.",
+  "IT-10072-05: A ANSFISA, esforzarse para que las empresas ferroviarias equipen trenes con cámaras de vídeo orientadas hacia adelante y aparato de grabación apto para documentar el estado de los lugares y condiciones ambientales. Extiende también a la ERA para posibles modificaciones de la ETI LOC&PAS.",
+  "IT-10072-06: A ANSFISA, solicitar a gestores de infraestructuras y empresas ferroviarias seguimiento del comportamiento del personal autorizado durante la circulación en régimen degradado, registrando resultados para evaluar claridad de disposiciones y dificultades encontradas.",
+  "IT-10072-07: A ANSFISA, solicitar a RFI y empresas ferroviarias la correcta aplicación de las Disposiciones para la Explotación a Distancia (Telecomando), artículos 24 y 24 bis, determinando la modalidad operativa concreta adoptada por los Reguladores del Tráfico y adoptando una única modalidad operativa detallada y compartida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-21",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 21/3/2021, PM Bivio Adda",
+ "ubicacion_erail": "PM Bivio Adda",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

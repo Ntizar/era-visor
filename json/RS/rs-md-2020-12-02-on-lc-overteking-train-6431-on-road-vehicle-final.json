@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2020-12-02-on-lc-overteking-train-6431-on-road-vehicle-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-12-02_on LC overteking train 6431 on road vehicle_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-04/20",
+ "titulo": "Atropello de un vehículo de carretera por el tren n.º 6431 en paso a nivel de Bajmok, línea Subotica-Bogojevo",
+ "fecha_suceso": "2020-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bajmok",
+  "provincia": null,
+  "pk": "102+890",
+  "linea": "Subotica - Bogojevo - frontera estatal - (Erdut)",
+  "texto": "Paso a nivel protegido con semibarreras y señales luminosas en la zona de la aldea de Bajmok, municipio de Subotica, entre las estaciones Bajmok y Aleksa Šantić"
+ },
+ "entidades": [
+  "Srbija Voz a.d.",
+  "IŽS a.d."
+ ],
+ "resumen": "El 02.12.2020 a las 08:15, el tren n.º 6431 operado por «Srbija Voz» a.d. atropelló a un vehículo de pasajeros por carretera en el paso a nivel situado en el pk 102+890, en la zona de Bajmok, línea principal troncal 110 Subotica-Bogojevo. El dispositivo del paso a nivel estaba averiado desde el día anterior (01.12.2020), sin que la avería fuera diagnosticada ni subsanada correctamente por el personal de mantenimiento. El conductor del vehículo de carretera no se detuvo ante el paso a nivel y continuó circulando invadiendo el perfil de la vía justo antes de la llegada del tren.",
+ "causa_directa": "El conductor del vehículo de turismo por carretera no se detuvo delante del paso a nivel averiado, sino que continuó circulando e invadió el perfil de la vía en la zona del paso a nivel justo antes de la llegada del tren n.º 6431.",
+ "causas_sistemicas": "El personal de mantenimiento de señalización y seguridad (SS) trabajaba con defecto de plantilla (un solo mecánico en turno nocturno cuando están previstos dos). La documentación técnica y el software de diagnóstico del dispositivo PZZ-EA presentaban traducciones incorrectas al serbio y discrepancias significativas. Las averías se registraban incorrectamente en los libros de registro (se indicaba «Resetear dispositivo» sin causa clara). El maquinista no aplicó la señal acústica 67 «Atención» durante la aproximación al paso a nivel averiado, lo que pudo contribuir al accidente.",
+ "recomendaciones": [
+  "SR_26/21 – A «IŽS» a.d.: revisar la documentación técnica y el software de diagnóstico del dispositivo de paso a nivel PZZ-EA, corrigiendo la traducción al serbio con términos precisos y profesionales.",
+  "SR_27/21 – A «IŽS» a.d.: analizar continuamente en la formación regular el uso de herramientas de software de diagnóstico electrónico para dispositivos de pasos a nivel, y utilizarlos durante el mantenimiento correctivo para determinar con precisión la causa de las averías.",
+  "SR_28/21 – A «IŽS» a.d.: evaluar la adecuación del número de ejecutores en asuntos electrotécnicos (mantenimiento SS) en la sección donde ocurrió el accidente y en toda la red, para reducir el tiempo de eliminación de averías conforme al Reglamento.",
+  "SR_29/21 – A «IŽS» a.d.: llevar a cabo las actividades de obtención del permiso de uso expedido por el Ministerio de Construcción, Transporte e Infraestructura para el paso a nivel en el pk 102+890.",
+  "SR_30/21 – A «Srbija Voz» a.d.: impartir formación extraordinaria al personal de vehículos de tracción sobre el procedimiento ante el cruce vial equipado con señales de control.",
+  "SR_31/21 – A «Srbija Voz» a.d.: impartir formación extraordinaria al personal de vehículos de tracción sobre la correcta aplicación del aspecto de la señal 67 «Atención».",
+  "SR_32/21 – Al Ministerio de Construcción, Tráfico e Infraestructura: armonizar la definición del límite de la zona de peligro del cruce vial entre distintos reglamentos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

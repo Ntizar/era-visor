@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-040309-140709-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-040309-140709-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0015/2009",
+ "titulo": "Arrollamiento de una persona al cruzar las vías en el apeadero de Platja de Castelldefels (Barcelona)",
+ "fecha_suceso": "2009-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Platja de Castelldefels",
+  "provincia": "Barcelona",
+  "pk": "656,600",
+  "linea": "200 Madrid Chamartín - Barcelona Sants",
+  "texto": "Vía II del apeadero de Platja de Castelldefels, tramo Sitges - Castelldefels, sentido norte (ascendente de la kilometración)"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 4 de marzo de 2009 a las 21:49 h, el tren de viajeros 18098 de Renfe Operadora, procedente de Barcelona con destino Vilanova i la Geltrú, arrolló a una joven de 19 años en el apeadero de Platja de Castelldefels. La víctima había bajado del tren 28387 estacionado en la vía I y decidió cruzar las vías por detrás de la composición hacia el andén de la vía II, sin percatarse de la llegada del tren 18098, que no tenía parada prescrita en el apeadero. La víctima falleció mientras era atendida por los servicios sanitarios.",
+ "causa_directa": "La invasión del gálibo de la vía por parte de la víctima, que intentaba cruzar por detrás del tren estacionado en la vía I sin percatarse de la llegada del tren 18098 por la vía II.",
+ "causas_sistemicas": "La longitud de las rampas del paso elevado y su ubicación alejada del lugar de estacionamiento de los trenes hacen que algunos viajeros prefieran cruzar las vías antes que caminar para utilizar el paso, a pesar de la existencia de carteles advertidores. El apeadero no dispone de pasos enmaderados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

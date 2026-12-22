@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-161109-310510-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-161109-310510-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0059/2009",
+ "titulo": "Arrollamiento de dos personas en paso a nivel clase C de Sama de Langreo (Asturias)",
+ "fecha_suceso": "2009-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sama de Langreo",
+  "provincia": "Asturias",
+  "pk": "18+055",
+  "linea": "140 Bif. Tudela Veguín – El Entrego",
+  "texto": "Paso a nivel clase C en la calle Fray Luís de León, sentido El Entrego–Oviedo, tramo Bif. Peñarrubia – El Entrego"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de noviembre de 2009 a las 12:41 h, el tren de cercanías 22211 de Renfe Operadora, procedente de El Entrego con destino Oviedo, arrolló a dos personas que cruzaban por el paso peatonal del paso a nivel clase C situado en el PK 18+055 de la línea 140 Bif. Tudela Veguín – El Entrego, en Sama de Langreo (Asturias). Las semibarreras estaban bajadas y la señalización luminosa y acústica indicaba la proximidad del tren. Las víctimas fueron golpeadas por la parte frontal izquierda del tren y fallecieron. El maquinista accionó el silbato y el freno de emergencia sin poder evitar el arrollamiento.",
+ "causa_directa": "Las víctimas cruzaron la vía por el paso a nivel cuando circulaba el tren 22211, estando las barreras bajadas y la señalización alertando de la llegada del mencionado tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-11-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

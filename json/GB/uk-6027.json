@@ -1,0 +1,49 @@
+{
+ "id": "uk-6027",
+ "pais": "GB",
+ "erail_id": "UK-6027",
+ "md_es": "md-es/UK/2019/R112020_201112_Margam_03072019.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2020",
+ "titulo": "Atropello mortal de dos trabajadores de vía por un tren de pasajeros en Margam East Junction, Neath Port Talbot",
+ "fecha_suceso": "2019-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Neath Port Talbot",
+  "pk": null,
+  "linea": "línea principal del sur de Gales",
+  "texto": "Margam East Junction, en un juego de agujas de la línea principal del sur de Gales"
+ },
+ "entidades": [
+  "Network Rail",
+  "Rail Delivery Group",
+  "RSSB",
+  "Oficina de Ferrocarriles y Carreteras (ORR)",
+  "Departamento de Transporte"
+ ],
+ "resumen": "Alrededor de las 09:52 horas del miércoles 3 de julio de 2019, dos trabajadores de vía fueron atropellados y fallecieron por las heridas sufridas al ser arrollados por un tren de pasajeros en Margam East Junction, en la línea principal del sur de Gales; un tercer trabajador estuvo muy cerca de ser atropellado. Los tres formaban parte de un grupo de seis empleados que realizaban una tarea de mantenimiento en un juego de agujas, actividad que desconocían que era innecesaria. El maquinista aplicó el freno de emergencia unos nueve segundos antes del impacto y sonó el silbato repetidamente, pero el tren circulaba a unos 50 mph (80 km/h) cuando los alcanzó. Los trabajadores estaban en una línea abierta al tráfico sin vigías designados formalmente, llevaban casi con certeza orejeras por el uso de una herramienta eléctrica ruidosa y estaban concentrados en la tarea; mediciones acústicas posteriores demostraron que no habrían podido oír el silbato. El sistema de trabajo seguro propuesto por el responsable de seguridad del emplazamiento no se adoptó y las alternativas fueron progresivamente menos seguras a lo largo de la mañana.",
+ "causa_directa": "Los tres trabajadores de vía estaban trabajando en una línea abierta al tráfico sin la presencia de vigías designados formalmente que les advirtieran de la aproximación de los trenes, realizando además una tarea de mantenimiento innecesaria. Con orejeras y concentrados en la tarea, no percibieron el tren ni pudieron oír su silbato hasta que fue demasiado tarde para ponerse a salvo.",
+ "causas_sistemicas": "El sistema de trabajo seguro propuesto no se adoptó y las alternativas se deterioraron progresivamente, con fallos en la planificación y autorización del sistema de trabajo, en su implementación en el emplazamiento y en el cuestionamiento eficaz entre compañeros. Cuatro factores subyacentes: durante muchos años Network Rail no abordó adecuadamente la protección de los trabajadores de vía frente a trenes en circulación y no implementó eficazmente los cambios de la norma 019 en toda la organización de mantenimiento; se centró en soluciones tecnológicas y nuevos procesos de planificación sin considerar adecuadamente los factores humanos y organizativos; su sistema de garantía de gestión de la seguridad no detectó todo el incumplimiento ni activó las acciones correctoras necesarias; y las medidas adicionales identificadas no se tradujeron en cambios sustantivos antes del accidente. La evaluación CSM-RA de la revisión de la norma 019 se calificó como «cambio no significativo» sin reconocer los riesgos de una transición deficiente, y la información de seguridad a la alta dirección (informe SHEP) se basaba casi exclusivamente en indicadores rezagados.",
+ "recomendaciones": [
+  "A Network Rail: mejorar sus procesos de planificación del trabajo seguro y la supervisión y el control del personal de mantenimiento (tres recomendaciones).",
+  "A Network Rail: renovar el enfoque en el desarrollo de los comportamientos de seguridad de todo su personal de mantenimiento de vías de primera línea, sus supervisores y responsables.",
+  "A Network Rail: establecer un grupo de expertos independiente que proporcione continuidad de visión, orientación y cuestionamiento a sus iniciativas para mejorar la seguridad de los trabajadores de vía.",
+  "A Network Rail: mejorar la cultura de notificación de seguridad.",
+  "A Network Rail: mejorar los procesos de garantía, la calidad de la información disponible para la alta dirección y los procesos para evaluar el impacto de los cambios en las prácticas laborales del personal de primera línea (tres recomendaciones).",
+  "A Network Rail, en consulta con el Departamento de Transporte, las autoridades de transporte pertinentes, la ORR y otras partes interesadas del sector: investigar formas de optimizar el equilibrio entre la necesidad de operar servicios ferroviarios y el acceso seguro a la vía para tareas de mantenimiento rutinarias.",
+  "Al Rail Delivery Group, en consulta con Network Rail y RSSB: investigar la practicidad de hacer que los silbatos de los trenes suenen automáticamente cuando el maquinista inicia una aplicación del freno de emergencia."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Reino Unido), publicado en noviembre de 2020. Se formularon once recomendaciones en total. El texto facilitado omite gran parte del análisis intermedio.",
+ "fecha": "2019-07-03",
+ "titulo_erail": "Accident to persons caused by RS in motion, 03-07-19, Margam (United Kingdom)",
+ "ubicacion_erail": "Margam",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

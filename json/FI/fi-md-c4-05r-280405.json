@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-c4-05r-280405",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C4-05R-280405.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 4/2005 R",
+ "titulo": "Descarrilamiento de cinco vagones de un tren de mercancías en Heinävesi (Finlandia)",
+ "fecha_suceso": "2005-04-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Heinävesi",
+  "provincia": null,
+  "pk": null,
+  "linea": "Joensuu–Varkaus",
+  "texto": "Extremo oeste de la playa de vías de Heinävesi, vía 2, dirección Varkaus"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Osakeyhtiö",
+  "Centro de Gestión de la Red Ferroviaria",
+  "Oy VR-Rata Ab"
+ ],
+ "resumen": "El 28 de abril de 2005 a las 13:53, cinco vagones rusos del tren de mercancías T 4920 que viajaba desde Joensuu hacia Varkaus descarrilaron en el extremo oeste de la playa de vías de Heinävesi. Los sexto y séptimo vagones se volcaron, derramando la carga de madera sobre el terraplén, y los octavo, noveno y décimo salieron de las vías. El tren se detuvo tras recorrer unos 100 metros con los vagones descarrilados. No hubo víctimas. Dos vagones quedaron irreparables y tres fueron reparados en el taller de Pieksämäki. El accidente interrumpió el tráfico durante unas diez horas con un coste total de 133 700 euros.",
+ "causa_directa": "El ensanchamiento de la vía en una curva bajo el tren cargado pesadamente de madera. La rueda derecha del primer juego de ruedas del bogie delantero del sexto vagón cayó fuera del carril, ensanchando la vía en tal medida que también los cuatro vagones posteriores cayeron fuera de los carriles.",
+ "causas_sistemicas": "El mal estado de los durmientes de madera y el aflojamiento de la fijación de los carriles con grapas hicieron posible el ensanchamiento de la vía. Indirectamente, la rigidez de los ejes centrales (pivotes) de los bogies de los vagones rusos, junto con un engrase deficiente, aumentó las fuerzas laterales sobre el riel y contribuyó al descarrilamiento.",
+ "recomendaciones": [
+  "Reparar inmediatamente la sección de vía más antigua de la playa de vías equipada con durmientes de madera, sustituir los durmientes defectuosos por nuevos, considerar el cambio de fijación con grapas por tornillos, cambiar los carriles por otros más resistentes y sustituir la capa de balasto de grava por balasto de piedra triturada. [C5/02R/S181]",
+  "Asegurarse el estado y el engrase de los ejes centrales (pivotes) de los bogies de los vagones rusos; dar a conocer la recomendación anteriormente emitida y velar por su aplicación práctica. [C4/96R/S58]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-04-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.3825421,
+ "lng": 28.6434206,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Heinävesi",
+ "estacion": "Heinävesi"
+}

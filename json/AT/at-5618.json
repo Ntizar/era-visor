@@ -1,0 +1,42 @@
+{
+ "id": "at-5618",
+ "pais": "AT",
+ "erail_id": "AT-5618",
+ "md_es": "md-es/AT/2017/AT-5618 - 795.390_UB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-0.825.386",
+ "titulo": "Colisión de trenes Z 2845 con Z 21093 en la estación de Kritzendorf el 22 de diciembre de 2017",
+ "fecha_suceso": "2017-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kritzendorf",
+  "provincia": null,
+  "pk": "13,500",
+  "linea": "Franz-Josefs-Bahn (línea 10901)",
+  "texto": "Punto de colisión a la altura de la aguja 6 (km 13,500), junto a la vía 302"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 22 de diciembre de 2017 se produjo una colisión entre los trenes Z 2845 y Z 21093 en la estación de Kritzendorf. El tren Z 21093, tras esperar listo para la salida, se puso en movimiento y se detuvo en la aguja 6, ocupando el itinerario establecido para el tren Z 2845. El tren Z 2845 colisionó con el Z 21093 a la altura de la aguja 6 (km 13,500). Los vagones 3 y 4 del Z 2845 volcaron tras la colisión.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2017-12-22",
+ "titulo_erail": "Trains collision, 22-12-17, Kritzendorf (Austria)",
+ "ubicacion_erail": "Kritzendorf train station, switches 6",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.3358205,
+ "lng": 16.2990573,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kritzendorf",
+ "estacion": "Kritzendorf"
+}

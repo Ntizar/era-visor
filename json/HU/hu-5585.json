@@ -1,0 +1,43 @@
+{
+ "id": "hu-5585",
+ "pais": "HU",
+ "erail_id": "HU-5585",
+ "md_es": "md-es/HU/2018/HU-5585 - 2018-0088-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0088-5",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Ferencváros (vía IV), Hungría",
+ "fecha_suceso": "2018-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ferencváros",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío de enlace número 9, entrada a la estación de Ferencváros, vía IV"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "CER Hungary Közlep-Európai Vasúti Árufuvarozási, Kereskedelmi és Szolgáltató Zártkörűen Működő Részvénytársaság"
+ ],
+ "resumen": "El 27 de enero de 2018, el tren de mercancías número 92719, que circulaba vacío con vagones cisterna desde Mosonmagyaróvár hacia Szolnok, descarriló al entrar en la estación de Ferencváros. El neumático de la rueda delantera derecha del vagón se deslizó sobre el buje, dejando el juego de ruedas sin guía y provocando el descarrilamiento en el desvío de enlace número 9. El vagón descarrilado giró en cruz y el tren se separó, deteniéndose a unos 300 metros del punto de inicio del descarrilamiento. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El neumático de la rueda delantera derecha del vagón (perno n.º 8) se deslizó sobre el buje tras un proceso prolongado de aflojamiento, dejando el juego de ruedas sin guía y provocando el descarrilamiento. El aflojamiento fue resultado de un espesor del neumático próximo al límite inferior prescrito, lo que redujo o eliminó la presión entre buje y neumático, y la ausencia de marca de correspondencia impidió detectar el defecto durante las inspecciones.",
+ "causas_sistemicas": "La ausencia de la marca de correspondencia entre neumático y buje de rueda impidió detectar visualmente el aflojamiento durante las inspecciones del vagón. Los dispositivos de medición dinámica de carga de eje no fueron capaces de detectar el defecto de la rueda.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-27",
+ "titulo_erail": "Train derailment, 27-01-18, Ferencváros (Hungary)",
+ "ubicacion_erail": "Ferencváros",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4686682,
+ "lng": 19.0893332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ferencváros",
+ "estacion": "Ferencváros"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "cz-10245",
+ "pais": "CZ",
+ "erail_id": "CZ-10245",
+ "md_es": "md-es/CZ/2022/CZ-10245 - Final_report_Bohumin_CZ-10245.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2210/2022/DI",
+ "titulo": "Colisión del tren expreso Ex 516 con una maniobra en la estación de Bohumín (República Checa)",
+ "fecha_suceso": "2022-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bohumín",
+  "provincia": null,
+  "pk": "275,453",
+  "linea": "Bohumín – Prosenice",
+  "texto": "Estación de Bohumín, cabecera central, vía ferroviaria categoría nacional, km 275,453 (lugar de colisión). La circulación no autorizada tuvo lugar en la señal principal L2, km 275,613."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 27 de junio de 2022 a las 5:03 h, el tren expreso Ex (SC) 516 circuló sin autorización más allá de la señal principal (de salida) L2 de la estación de Bohumín, colisionando con una maniobra de ČD Cargo y descarrilando dos vehículos ferroviarios. El maquinista del tren expreso no respetó la señal «Alto» debido a un error que se manifestó en la puesta en marcha no autorizada del tren sin haber sido despachado de la estación. Se determinó que el maquinista estaba en estado de embriaguez media al incorporarse al turno, y no se le realizó la prueba de aliento orientativa por parte de su superior. El suceso dejó 1 fallecido y 7 heridos, con daños totales de 238 949 819 Kč.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de salida) L2 de la estación de Bohumín por el maquinista del tren Ex 516, causado por su error, manifestado en la puesta en marcha no autorizada del tren sin haber sido despachado. Además, no se aseguró la realización de una prueba de aliento orientativa de consumo de alcohol al maquinista, que llegó tarde al turno, por el empleado superior en el turno.",
+ "causas_sistemicas": "La Drážní inspekce no detectó ninguna causa sistémica. Como factor contribuyente se señala la incorporación del maquinista al turno bajo la influencia de bebidas alcohólicas, en estado de embriaguez media.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): ampliar la implantación de la parte en vía del ETCS en la máxima medida posible; al menos en la red TEN-T implementar ETCS L2 con modo Supervisión total lo antes posible y de forma continua.",
+  "A la Autoridad Ferroviaria: circular los vehículos ferroviarios en infraestructura equipada con ETCS con la parte móvil activa en el modo correspondiente en la máxima medida posible.",
+  "A la Autoridad Ferroviaria: minimizar las formas de operación de la parte móvil del ETCS (reinicio, conmutación al modo Aislamiento) que pudieran provocar pérdida de información de posición, mediante fiabilidad del equipamiento y procedimientos tecnológicos uniformes.",
+  "A la Autoridad Ferroviaria: hasta la entrada en servicio de trenes con ETCS, garantizar una medida de seguridad complementaria ampliando el Decreto n.º 173/1995 Sb. para que la persona responsable del servicio de acompañamiento dé al maquinista la señal «Consentimiento para la salida» tras verificar las condiciones de circulación.",
+  "Advertencia a la Oficina Ferroviaria sobre la conveniencia de establecer, para todos los transportistas, el número máximo de personas que pueden viajar en la cabina del maquinista, con fuentes unívocas y no genéricas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-27",
+ "titulo_erail": "Trains collision, 27-06-22, Bohumín station (Czech Republic) ",
+ "ubicacion_erail": "Bohumín station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9007686,
+ "lng": 18.3595735,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bohumín",
+ "estacion": "Bohumín"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "nl-md-rapport-treinbotsing-maasvlakte-eindversie-en-130412",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2012/Rapport_Treinbotsing_Maasvlakte___eindversie___EN-130412.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal de dos trenes de mercancías en la zona portuaria de Maasvlakte (Róterdam)",
+ "fecha_suceso": "2012-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Maasvlakte West",
+  "provincia": null,
+  "pk": null,
+  "linea": "Betuweroute",
+  "texto": "Tramo de ruta entre el patio ferroviario de Maasvlakte West y la terminal ECT Delta, vía 891, bajo el viaducto N15, Zona No Centralizada (NCBG)"
+ },
+ "entidades": [
+  "ProRail BV",
+  "Keyrail BV",
+  "Rotterdam Rail Feeding BV (RRF)",
+  "Häfen und Güterverkehr Köln GmbH (HGK)"
+ ],
+ "resumen": "El 13 de abril de 2012, dos trenes de mercancías cargados con contenedores colisionaron frontalmente en la vía 891 del tramo entre el patio ferroviario de Maasvlakte West y la terminal ECT Delta, en la zona portuaria de Róterdam. El regulador de tráfico ferroviario emitió permisos de sección de ruta para ambos trenes circulando en direcciones opuestas por la misma vía, olvidando haber emitido el primero quince minutos antes. Dos de los tres maquinistas sufrieron lesiones leves; una locomotora y doce vagones descarrilaron, y la infraestructura resultó dañada en un tramo de unos seiscientos metros. El daño directo al material rodante y a la infraestructura se estimó entre cinco y diez millones de euros.",
+ "causa_directa": "El regulador de tráfico ferroviario emitió un permiso doble de sección de ruta: concedió autorización a ambos maquinistas para circular por la misma vía (891) en direcciones opuestas, habiendo olvidado que ya había emitido el primer permiso unos quince minutos antes.",
+ "causas_sistemicas": "La vía no estaba equipada con sistema técnico activo de protección de trenes que impidiera automáticamente permisos dobles. Las autorizaciones se emitían por teléfono sin uso obligatorio de herramientas de seguimiento. La visibilidad estaba muy limitada por una curva pronunciada y un viaducto. Las vías se utilizaban habitualmente en ambos sentidos sin que se hubiera realizado ningún análisis explícito de riesgo (RI&E).",
+ "recomendaciones": [
+  "ProRail: limitar las autorizaciones de sección de itinerario para las vías de conexión 891 y 892 a trenes que circulan por el lado derecho (implementado poco después del accidente).",
+  "ProRail: exigir al regulador de tráfico el uso obligatorio del Sistema de Gestión Ferroviaria (RMS) para supervisar todas las autorizaciones de sección de itinerario previamente emitidas en la Zona No Centralizada (implementado poco después del accidente).",
+  "ProRail: realizar un inventario y evaluación de riesgos (RI&E) para determinar el riesgo de colisión en estas vías de conexión y considerar medidas técnicas adicionales, incluida la integración en el sistema de control de seguridad (Zona Controlada Centralmente).",
+  "ProRail: evaluar en qué medida existen situaciones comparables (vías de conexión en Zonas No Centralizadas) en otras partes de la red ferroviaria principal e implementar las mismas medidas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-04-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

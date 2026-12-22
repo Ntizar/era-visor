@@ -1,0 +1,38 @@
+{
+ "id": "cz-5569",
+ "pais": "CZ",
+ "erail_id": "CZ-5569",
+ "md_es": "md-es/CZ/2018/CZ 11.01.2018 20181022_Kraliky.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-101/2018/DI",
+ "titulo": "Descarrilamiento del tren Os 5034 en el desvío n.º 8 en la estación de maniobras D3 Králíky",
+ "fecha_suceso": "2018-01-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "D3 Králíky",
+  "provincia": null,
+  "pk": "2,957",
+  "linea": "línea 512D Štíty – Dolní Lipka",
+  "texto": "Estación de maniobras D3 Králíky, desvío n.º 8 en el pk 2,957"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 11 de enero de 2018, el tren regional de pasajeros Os 5034 descarriló en el desvío n.º 8 de la estación de maniobras D3 Králíky, en la línea 512D Štíty – Dolní Lipka. El maquinista avanzó hacia una aguja que no estaba dispuesta para el sentido de circulación requerido y, al intentar liberar las lengüetas, seleccionó erróneamente la dirección hacia adelante en lugar de retroceder, provocando el corte de la aguja y el descarrilamiento de la rueda derecha del primer bogie. No hubo daños personales; el daño total fue de 18 324 Kč.",
+ "causa_directa": "No detención a tiempo del tren Os 5034 antes de la lengüeta del desvío, que no estaba establecida para el sentido de circulación requerido.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía por parte del maquinista del tren Os 5034 al entrar en un desvío que no estaba establecido para el sentido de circulación requerido, es decir, detrás del punto de convergencia entre las vías n.º 1 y 3, por motivos que no fue posible determinar con mayor precisión durante la investigación. La Inspección Ferroviaria no detectó causas sistémicas adicionales.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-11",
+ "titulo_erail": "Train derailment, 11-01-18, Králíky operating control point (Czech Republic)",
+ "ubicacion_erail": "Králíky operating control point",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

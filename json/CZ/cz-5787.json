@@ -1,0 +1,45 @@
+{
+ "id": "cz-5787",
+ "pais": "CZ",
+ "erail_id": "CZ-5787",
+ "md_es": "md-es/CZ/2018/CZ 23.10.2018 20190627_Studenec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3830/2018/DI",
+ "titulo": "Circulación no autorizada del tren Os 4807 más allá de señal «S» y entrada en vía ocupada por el tren Os 4806 en Studenec",
+ "fecha_suceso": "2018-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Studenec",
+  "provincia": null,
+  "pk": "36,325",
+  "linea": "Brno hl. n. – Jihlava",
+  "texto": "Señal de entrada «S» en el p. k. 36,325, paso a nivel P3849 en el p. k. 36,096"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 4807 superó la señal de entrada «S» en posición «Alto» de la estación de Studenec, sin que el maquinista registrara las señales PřS ni S, probablemente por estar manipulando la tableta de servicio. El tren continuó por el paso a nivel P3849 con barrera abierta y entró en la 1.ª vía de estación ocupada por el tren regional Os 4806. El maquinista solo aplicó el frenado al ver detenido el otro tren. No hubo daños personales ni materiales.",
+ "causa_directa": "No respetar la indicación «Alto» de la señal principal (de entrada) «S» de la estación de ferrocarril de Studenec por parte del maquinista del tren Os 4807.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante intervención activa la circulación no autorizada más allá de la señal principal. Desatención del maquinista e insuficiente seguimiento de las señales PřS y S, debido a la probable manipulación de la tableta de servicio durante la circulación junto a dichas señales.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: en líneas donde a largo plazo no se vaya a implantar ETCS, adoptar medidas para instalar un dispositivo técnico de parada de emergencia que se active automáticamente ante la circulación no autorizada más allá de una señal principal en prohibición, y garantizar su aplicación también por otros gestores de infraestructura y empresas ferroviarias en la República Checa"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-10-23",
+ "titulo_erail": "Spad, 23-10-18, Studenec station (Czech Republic)",
+ "ubicacion_erail": "Studenec station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2225541,
+ "lng": 16.0696695,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Studenec",
+ "estacion": "Studenec"
+}

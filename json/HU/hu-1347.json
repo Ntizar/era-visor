@@ -1,0 +1,46 @@
+{
+ "id": "hu-1347",
+ "pais": "HU",
+ "erail_id": "HU-1347",
+ "md_es": "md-es/HU/2012/HU 09.02.2012_094.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-094-5",
+ "titulo": "Arranque no intencionado de locomotora M41-2174 en estación de Békéscsaba por fallo de frenos con clima extremo",
+ "fecha_suceso": "2012-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Békéscsaba",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria 120",
+  "texto": "Extremo del lado del punto final de la estación de Békéscsaba, vía n.º VIII"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 9 de febrero de 2012, la locomotora M41-2174 que había llegado con el tren n.º 7726 a la estación de Békéscsaba no pudo detenerse tras acoplar el freno auxiliar y el freno de emergencia, debido a la congelación del sistema de frenos por condiciones meteorológicas extremas (nieve en polvo, -19 °C, alta humedad). La locomotora cortó varios desvíos y quedó enfrentada al tren de pasajeros n.º 37025 a 3,5 metros. No hubo lesionados; los daños materiales fueron aproximadamente 50.000 forintos en los desvíos cortados.",
+ "causa_directa": "El maquinista no realizó la prueba de freno de control en línea después de descender del tren, por lo que no se cercioró de la operatividad del equipo de freno antes de iniciar la maniobra. El sistema de frenos estaba congelado por las condiciones meteorológicas extremas.",
+ "causas_sistemicas": "Las disposiciones de la Instrucción de Frenos E.2 no regulan de forma clara la prueba de freno del vehículo de tracción que abandona el convoy. La práctica de deshielo con agua caliente sin secado posterior ni aditivo anticongelante favorece la re-congelación. Los émbolos de los cilindros de freno estaban secos y sin lubricar. La organización responsable de la dirección operativa no disponía de previsiones meteorológicas oficiales para prepararse ante condiciones extremas.",
+ "recomendaciones": [
+  "BA2012-094-5-01: A la Autoridad Nacional de Transporte, que solicite a la compañía ferroviaria responsable de la Instrucción de Frenos E.2 un análisis de riesgos sobre la prueba de freno tras el inicio del primer movimiento de maniobra del vehículo de tracción que abandona el convoy y, si es necesario, promueva la modificación de la Instrucción."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-02-09",
+ "titulo_erail": "Spad, 2/9/2012, Line 120: Bekescsaba station (Hungary)",
+ "ubicacion_erail": "Line 120: Bekescsaba station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.6698764,
+ "lng": 21.0811819,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Békéscsaba",
+ "estacion": "Békéscsaba"
+}

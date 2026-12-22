@@ -1,0 +1,45 @@
+{
+ "id": "cz-5243",
+ "pais": "CZ",
+ "erail_id": "CZ-5243",
+ "md_es": "md-es/CZ/2017/CZ 24.01.2017 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-294/2017/DI",
+ "titulo": "Descarrilamiento del tren regional Os 5452 en la aguja n.º 1sv del punto de control de tráfico D3 Velký Šenov",
+ "fecha_suceso": "2017-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Velký Šenov",
+  "provincia": null,
+  "pk": "16,205",
+  "linea": "Děčín – Bad Schandau – Rumburk",
+  "texto": "vía regional, punto de control de tráfico D3 Velký Šenov, extremo de Šluknov, aguja de retorno automático n.º 1sv"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 24 de enero de 2017 a las 17:41 h, el tren regional de pasajeros Os 5452 descarriló al entrar en el punto de control de tráfico D3 Velký Šenov. La causa fue la circulación no asegurada sobre la aguja de retorno automático n.º 1sv, donde la acumulación de hielo impidió su correcta conmutación. El maquinista no reaccionó a la señal Sv1 apagada y no detuvo el tren ni comprobó el estado de la aguja. No hubo heridos; el daño total ascendió a 1 140 191 CZK.",
+ "causa_directa": "El incumplimiento por parte del maquinista de la instrucción del gestor de la infraestructura indicada por la señal Sv1 antes de entrar en la aguja n.º 1sv. El maquinista no detuvo el tren ni comprobó la correcta posición de la aguja.",
+ "causas_sistemicas": "La rutina y repetición a largo plazo de tareas monótonas pudo provocar que el maquinista realizara la tarea de forma automática e inconsciente. El dispositivo EOV de calentamiento eléctrico tenía una longitud insuficiente para calentar toda la zona de cambio de la aguja, lo que permitió la formación de hielo. Las condiciones meteorológicas del invierno 2016/2017 fueron más severas que el primer invierno de explotación del aparato autorretornante.",
+ "recomendaciones": [
+  "Dirigida a la Oficina Ferroviaria (Úřad pro železniční dohled): aprobar el calentamiento eléctrico de las agujas diseñado únicamente para toda la zona de cambio de la aguja, garantizando siempre el deshielo completo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-01-24",
+ "titulo_erail": "Train derailment, 24-01-17, Velký Å enov operating control point (Czech Republic)",
+ "ubicacion_erail": "Velký Å enov operating control point",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.993192,
+ "lng": 14.379671,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Velký Šenov",
+ "estacion": "Velký Šenov"
+}

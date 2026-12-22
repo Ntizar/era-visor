@@ -1,0 +1,51 @@
+{
+ "id": "uk-861",
+ "pais": "GB",
+ "erail_id": "UK-861",
+ "md_es": "md-es/UK/2010/101209_R202010_Romford_04022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "20/2010",
+ "titulo": "Caída de balasto desde vagón de mercancías en la estación de Romford, Essex, 4 de febrero de 2010",
+ "fecha_suceso": "2010-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Romford",
+  "provincia": "Essex",
+  "pk": null,
+  "linea": "Western y Anglia (tramo Acton–Ipswich)",
+  "texto": "Estación de Romford, vía principal de bajada, mientras el tren 6L57 atravesaba la estación a ~95 km/h"
+ },
+ "entidades": [
+  "DB Schenker Rail (UK) Ltd",
+  "Network Rail",
+  "National Express East Anglia",
+  "Aggregate Industries (Yeomans)"
+ ],
+ "resumen": "El 4 de febrero de 2010, aproximadamente a las 07:25, una cantidad de balasto cayó por las puertas inferiores abiertas del vagón PGA 14513 del tren de mercancías 6L57 (Acton–Ipswich) mientras atravesaba la estación de Romford a unos 95 km/h. Las piedras rebotaron en el andén y golpearon a tres personas, dos de las cuales requirieron tratamiento médico por lesiones menores. El examen posterior reveló que las puertas del vagón no se habían cerrado correctamente cuando el tren partió de Acton. El RAIB formuló cinco recomendaciones a DB Schenker.",
+ "causa_directa": "El balasto cayó a través de las puertas abiertas del vagón 14513 y rebotó en el andén de la estación de Romford mientras el tren pasaba por ella.",
+ "causas_sistemicas": "Las puertas de descarga inferior delantera del vagón estaban abiertas cuando el tren salió de Acton; el diseño del mecanismo de manijas de bloqueo podía inducir a error al personal sobre el estado real de las puertas; el personal de la maniobra no estaba adecuadamente formado en relación con los vagones PGA; el apoyo al personal de la maniobra de Acton fue inadecuado; y la organización del personal en la maniobra de Acton se cambió sin evaluación de riesgos adecuada ni validación de seguridad.",
+ "recomendaciones": [
+  "Recomendación 1 (DB Schenker): Investigar el diseño y acuerdos de mantenimiento de las puertas de tolva de vagones PGA y su mecanismo de control, evaluar si es factible indicar claramente el estado abierto/cerrado/bloqueado de la puerta al operador, e implementar el cambio si es razonablemente practicable.",
+  "Recomendación 2 (DB Schenker): Emitir a su personal y clientes pertinentes pautas e instrucciones sobre cómo operar correctamente las puertas de todos los tipos de vagones y cómo comprobar que están aseguradas y cerradas; revisar la visibilidad de las puertas y garantizar niveles de iluminación adecuados.",
+  "Recomendación 3 (DB Schenker): Llevar a cabo una revisión de la formación, seguimiento y competencia de todo el personal de tierra, con especial referencia al uso de vagones PGA y la supervisión y operación de patios, incluyendo la preparación y examen de trenes antes de la salida.",
+  "Recomendación 4 (DB Schenker): Investigar las razones por las que no se realizó la validación formal de seguridad de los cambios organizativos (incluida la evaluación de riesgos) implementados en Acton Yard en 2009-10, e implementar cualquier recomendación derivada.",
+  "Recomendación 5 (DB Schenker): Idear e implementar un procedimiento para gestionar informes de vagones defectuosos recibidos de fuentes externas a la empresa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-02-04",
+ "titulo_erail": "Other, 04/02/2010, Romford Station (United Kingdom)",
+ "ubicacion_erail": "Romford Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5747271,
+ "lng": 0.1826107,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Romford",
+ "estacion": "Romford"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "hr-md-hr-10034-kona-no-izvje-e-zapre-i-za-objavu-003",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2021/HR-10034 - konačno izvješće Zaprešić za objavu (003).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-22-43",
+ "titulo": "Accidente grave con atropello de trabajadores de vía entre las estaciones de Zaprešić y Podsused TV, 05.03.2021",
+ "fecha_suceso": "2021-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Zaprešić",
+  "provincia": null,
+  "pk": null,
+  "linea": "Zaprešić–Podsused TV",
+  "texto": "Entre las estaciones de Zaprešić y Podsused TV, durante trabajos de descarga de piedra triturada en la vía"
+ },
+ "entidades": [
+  "HŽ Infrastruktura (HŽI)",
+  "HŽ Cargo",
+  "Remont pruga Matić d.o.o."
+ ],
+ "resumen": "El 5 de marzo de 2021 se produjo un accidente grave en el que resultaron atropellados varios trabajadores de vía entre las estaciones de Zaprešić y Podsused TV. El tren de maquinaria n.º 69609 circulaba por la vía adyacente a la zona de obras mientras los trabajadores descargaban piedra triturada en la otra vía. El encargado de los trabajos no advirtió la aproximación del tren debido al ruido y polvo generados por la operación. Se determinó incumplimiento de los procesos de trabajo prescritos y desviaciones respecto al proyecto de ejecución.",
+ "causa_directa": "El encargado de los trabajos de vía estaba concentrado en la tarea y no era consciente de que el tren n.º 69609 se acercaba. El alto nivel de ruido y el polvo generados por la descarga de piedra triturada impidieron oír o ver el tren que se aproximaba. El maquinista tampoco dio repetidamente la señal de «Precaución» conforme a las normas.",
+ "causas_sistemicas": "Incumplimiento de todos los procesos de trabajo prescritos; desviaciones del plan de ejecución respecto a las disposiciones del proyecto de ejecución; velocidad autorizada al tren de 40 km/h cuando el proyecto indicaba 20 km/h; falta de medidas adicionales para proteger a los trabajadores frente al riesgo de colisión con trenes; evaluación de riesgos insuficiente por parte del subcontratista.",
+ "recomendaciones": [
+  "AIN/06-SR-02/2022: Al gestor de infraestructura — garantizar que el plan de ejecución de las obras se elabore de conformidad con el Reglamento sobre la protección en el trabajo en obras temporales y que las disposiciones esenciales se apliquen en los telegramas.",
+  "AIN/06-SR-03/2022: A HŽ Cargo — incluir en las formaciones periódicas de los maquinistas mayor atención en los procedimientos ante el peligro de atropello de trabajadores de vía durante la ejecución de obras.",
+  "AIN/06-SR-04/2022: A Remont pruga Matić d.o.o. — revisar y actualizar su Registro de Evaluación de Riesgos para cubrir suficientemente el riesgo de colisión con trenes y adoptar medidas adicionales para eliminarlo.",
+  "AIN/06-SR-05/2022: A Remont pruga Matić d.o.o. — desarrollar e implementar un procedimiento de seguimiento y evaluación del rendimiento continuo en materia de seguridad y competencia del personal, especialmente al inicio de nuevas obras contractuales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-03-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.844459,
+ "lng": 15.8130155,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zaprešić",
+ "estacion": "Zaprešić"
+}

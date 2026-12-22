@@ -1,0 +1,46 @@
+{
+ "id": "si-10893",
+ "pais": "SI",
+ "erail_id": "SI-10893",
+ "md_es": "md-es/SI/2021/si-10893 - final report, postaja maribor tezno, 12. 1. 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-8/2021/6",
+ "titulo": "Colisión del tren IC n.º 518 contra una menor en la parada de Maribor Tezno, Eslovenia, el 12.01.2021",
+ "fecha_suceso": "2021-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Maribor Tezno",
+  "provincia": null,
+  "pk": "591,234.9",
+  "linea": "n.º 30 (Zidani Most – Maribor)",
+  "texto": "Vía izquierda principal, sección de estación, área de la parada de Maribor Tezno, junto al andén isla n.º 1, a la salida del paso subterráneo"
+ },
+ "entidades": [
+  "SŽ-Potniški promet, d.o.o.",
+  "SŽ-Infrastruktura, d.o.o."
+ ],
+ "resumen": "El 12.01.2021 a las 15:08 h, el tren IC n.º 518 del operador SŽ-Potniški promet, d.o.o., que circulaba por la línea n.º 30 desde Liubliana hacia Maribor, colisionó contra una menor de 14 años en la vía izquierda de la parada de Maribor Tezno, a una velocidad de 128 km/h. La menor y otra compañera se encontraban entre vías habiendo aceptado un desafío de saltar a un lugar seguro en el último momento, grabándose con un teléfono móvil. La víctima corrió en dirección equivocada, hacia la vía por la que llegaba el tren, y falleció en el acto. El maquinista detectó a las chicas, activó la señal acústica de atención y el freno rápido, pero no pudo evitar la colisión dada la alta velocidad.",
+ "causa_directa": "El desafío temerario a la suerte por parte de las menores, que permanecían entre las vías izquierda y derecha en el momento de la circulación del tren. La causa indirecta se atribuye a la audacia imprudente propia de la adolescencia y al desconocimiento de las características de los vehículos ferroviarios en marcha, lo que condujo a una evaluación incorrecta de la velocidad del tren.",
+ "causas_sistemicas": "La parada de Maribor Tezno está ubicada en un área urbana densamente poblada con velocidades de hasta 130 km/h, sin supervisión técnica ni videovigilancia. La falta de vallas adicionales y señales de advertencia suficientes favorece el cruce indebido de vías por parte de ciudadanos y pasajeros.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura, d.o.o.: cercar adicionalmente los andenes de la parada de Maribor Tezno con una valla alta que dirija a los pasajeros y ciudadanos hacia el uso del paso subterráneo.",
+  "A SŽ-Infrastruktura, d.o.o.: instalar señales de advertencia adicionales en el área de la parada de Maribor Tezno con avisos sobre el peligro de cruce y la circulación en zonas peligrosas de la vía."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-01-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12/1/2021, Maribor Tezno halt (station Maribor Tezno), left track, km 591.234,9",
+ "ubicacion_erail": "Maribor Tezno halt (station Maribor Tezno), left track, km 591.234,9",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5390039,
+ "lng": 15.6511006,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Maribor Tezno",
+ "estacion": "Maribor Tezno"
+}

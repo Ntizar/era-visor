@@ -1,0 +1,42 @@
+{
+ "id": "es-2898",
+ "pais": "ES",
+ "erail_id": "ES-2898",
+ "md_es": "md-es/ES/2013/ES 05.09.2013 IF_050913_270115_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0060/2013",
+ "titulo": "Conato de colisión en plena vía entre Boo y Mortera (Cantabria) por fallo combinado de circuito de vía y relé de secuencia",
+ "fecha_suceso": "2013-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cantabria",
+  "pk": "519+295",
+  "linea": "770 RAM Santander – Oviedo",
+  "texto": "Plena vía en el tramo Mogro – Bezana, entre los apeaderos de Boo (PK 518+166) y Mortera (PK 520+655), ante la señal intermedia B5192 (PK 519+252)"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de septiembre de 2013 a las 15:44 se produjo un conato de colisión en plena vía del tramo Mogro–Bezana (Cantabria). El tren 6725, con problemas eléctricos tras fusionarse con el tren 6727, circulaba a baja velocidad provocando múltiples frenadas de emergencia y exceso de arenado. La acumulación de arena causó pérdida de shuntado en el circuito de vía, y un fallo en un relé de secuencia hizo que la señal B5192 pasara indebidamente a vía libre. El tren 6923, detenido ante dicha señal, reanudó la marcha y rebasó la señal 48 metros antes de detenerse por freno de emergencia ASFA, quedando a 198 metros del tren 6725. No hubo heridos ni daños materiales.",
+ "causa_directa": "Fallo combinado del funcionamiento tanto de las instalaciones de vía como del material motor: el exceso de arenado debido a las múltiples frenadas de emergencia del tren 6725 propició una pérdida de shuntado en el circuito de vía, y el funcionamiento anómalo del relé encargado de controlar la secuencia de paso de los trenes por los circuitos de vía provocó la apertura indebida de la señal B5192.",
+ "causas_sistemicas": "No existía un plan de mantenimiento preventivo para los relés de secuencia; el fabricante recomendaba verificación al menos cada 10 años sin que se hubiera realizado. Además, los sistemas de arenado de las unidades 3800 vertían volúmenes de arena superiores a los recomendados en la especificación técnica.",
+ "recomendaciones": [
+  "60/13-1 (Adif): Determinar dentro de la RAM los lugares en los que haya instalados equipos similares a los descritos en este informe, con el propósito de analizar su estado de funcionamiento estudiando la posibilidad de actuaciones de mejora.",
+  "60/13-2 (Adif): Incluir en los planes de mantenimiento de las instalaciones actuaciones encaminadas a revisar y verificar el funcionamiento de los sistemas de relés de características similares a los descritos en este informe, con la periodicidad y consistencia indicada en las especificaciones técnicas del fabricante.",
+  "60/13-3 (Renfe Integria): Analizar la posibilidad de reducir los caudales del arenado de las unidades 3800 adecuándolas a las recomendaciones existentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-09-05",
+ "titulo_erail": "Wrong-side signalling failure, 9/5/2013, Polanco, between Mogro and Bezana stations (Cantabria) (Spain)",
+ "ubicacion_erail": "Polanco, between Mogro and Bezana stations (Cantabria)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

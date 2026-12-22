@@ -1,0 +1,47 @@
+{
+ "id": "it-10253",
+ "pais": "IT",
+ "erail_id": "IT-10253",
+ "md_es": "md-es/IT/2022/IT-10253 - Relazione finale_Barletta_04-01-2022_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10253",
+ "titulo": "Rotura del tren de mercancías n.º 58006 de GTS Rail en Barletta, tramo Trani–Barletta, el 04/01/2022",
+ "fecha_suceso": "2022-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Barletta",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bari – Foggia (tramo Trani – Barletta)",
+  "texto": "Ante la señal de protección de la estación de Barletta, tramo Trani – Barletta"
+ },
+ "entidades": [
+  "GTS Rail",
+  "ANSFISA"
+ ],
+ "resumen": "El 4 de enero de 2022, a las 23:00 h aproximadamente, el tren de mercancías n.º 58006 de GTS Rail se detuvo ante la señal de protección de la estación de Barletta debido a una pérdida de aire en la conducción del freno causada por la ruptura del tren entre el séptimo y el octavo vagón. La separación fue provocada por el desenclavamiento del gancho de tracción del ojo del castillo de tracción, originado por la salida del pasador que lo mantenía en su sitio. El incidente causó una interrupción del servicio de unas cuatro horas y media y dos vagones transportaban mercancías peligrosas.",
+ "causa_directa": "La ruptura del tren fue causada por el desenclavamiento del gancho de tracción del ojo del castillo de tracción debido a la salida del pasador que lo mantenía en su sitio, producida tras el desenroscamiento de los pernos de retención por la incorrecta flexión de la placa de bloqueo de dichos pernos.",
+ "causas_sistemicas": "La incorrecta flexión de la placa de bloqueo de los pernos de retención probablemente se realizó en la fábrica durante el montaje del vagón. Se encontró otro vagón del mismo lote (40 unidades) con la misma anomalía, lo que refuerza la hipótesis de un defecto de fabricación sistemático.",
+ "recomendaciones": [
+  "Recomendación IT-10253-01: A ANSFISA, que se esmere para que GTS Rail y las demás empresas ferroviarias verifiquen, al adquirir vagones nuevos, la presencia y correcta instalación de los elementos de fijación de los enganches al bastidor de tracción, incluidos sus sistemas de retención (tornillos y placa), conservando la evidencia documental.",
+  "Recomendación IT-10253-02: A ANSFISA, que se esmere para que los fabricantes de vehículos, en la fase de ensamblaje de los elementos de tracción, procedan a una correcta instalación de los elementos de fijación de los enganches al bastidor de tracción y de los sistemas de retención (tornillos y placa).",
+  "Recomendación IT-10253-03: A ANSFISA, que replantee estas recomendaciones en las instancias internacionales correspondientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-01-04",
+ "titulo_erail": "Rolling stock event, 4/1/2022, Barletta (Puglia)",
+ "ubicacion_erail": "Barletta (Puglia)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.3152346,
+ "lng": 16.2786431,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Barletta",
+ "estacion": "Barletta"
+}

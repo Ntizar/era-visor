@@ -1,0 +1,50 @@
+{
+ "id": "be-1436",
+ "pais": "BE",
+ "erail_id": "BE-1436",
+ "md_es": "md-es/BE/2012/rapport_Duffel_14062012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de pasajeros y una excavadora en la estación de Duffel (Bélgica), 14 de junio de 2012",
+ "fecha_suceso": "2012-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Duffel",
+  "provincia": "Amberes",
+  "pk": null,
+  "linea": "Línea 25 / Línea 27",
+  "texto": "Estación de Duffel, andén central, durante obras de renovación de andenes"
+ },
+ "entidades": [
+  "Infrabel",
+  "NMBS"
+ ],
+ "resumen": "Durante las obras de renovación de andenes en la estación de Duffel, una excavadora operada por un subcontratista colisionó con un tren de pasajeros. El suceso ocurrió en el marco de trabajos de infraestructura junto a vías en servicio. La investigación revela fallos en la coordinación de seguridad entre el gestor de infraestructura, el contratista principal y el subcontratista, así como deficiencias en la comunicación, la formación y la aplicación de las medidas de protección contra intrusión en vía.",
+ "causa_directa": "Fallo activo del operario de la excavadora y/o del personal del subcontratista al no respetar las medidas de seguridad para trabajar junto a vías en servicio, lo que provocó la intrusión de la máquina en la vía ocupada por un tren de pasajeros.",
+ "causas_sistemicas": "Deficiencias en la interfaz entre gestor de infraestructura, contratista principal y subcontratistas; conocimiento insuficiente de los operadores sobre las medidas de seguridad aplicables en cada lugar y momento del chantier; análisis de riesgos incompletos; comunicación insuficiente; debilitamiento progresivo de las normas de seguridad más estrictas aplicadas en Duffel; configuración incorrecta de limitaciones temporales de velocidad y Minimel; abundancia y falta de racionalización de la normativa; posibilidad de que personas encargadas exclusivamente de la vigilancia participaran en tareas de trabajo.",
+ "recomendaciones": [
+  "El DVVIS debería velar ante el gestor de infraestructura para que el sistema de insignias se generalice a los contratos públicos de obras adjudicados antes de su entrada en vigor que aún están en ejecución.",
+  "El DVVIS debería velar ante el gestor de infraestructura para que se garantice y mantenga la motivación para trabajar con seguridad en las obras ferroviarias por parte de todos, tanto en chantiers iniciados antes como después de 2010.",
+  "El DVVIS debería velar ante el gestor de infraestructura y los contratistas para que las normas de seguridad y medidas asociadas se apliquen de manera uniforme, correcta y con máxima seguridad posible en todos los chantiers ferroviarios bajo circunstancias similares.",
+  "El DVVIS debería velar ante el gestor de infraestructura para que se logre una unificación y racionalización de las normas referidas al trabajo en las proximidades de vías en servicio, claras para todos y que minimicen interpretaciones y debilitamientos.",
+  "El DVVIS debería velar ante el gestor de infraestructura para que tanto en obras de infraestructura como de mantenimiento se apliquen las normas de seguridad más estrictas para obras de infraestructura en el pliego de condiciones.",
+  "El DVVIS debería velar ante el gestor de infraestructura para que las personas encargadas de la vigilancia de trenes reciban formación uniforme, no realicen ninguna otra actividad y no participen en trabajos junto a vías en servicio."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2012-06-14",
+ "titulo_erail": "Trains collision with an obstacle, 14-06-12, Duffel (Belgium)",
+ "ubicacion_erail": "Duffel",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0913785,
+ "lng": 4.492756,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Duffel",
+ "estacion": "Duffel"
+}

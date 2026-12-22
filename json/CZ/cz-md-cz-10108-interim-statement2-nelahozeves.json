@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-10108-interim-statement2-nelahozeves",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2021/CZ-10108 - Interim_Statement2_Nelahozeves.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10108",
+ "titulo": "Descarrilamiento del tren de mercancías Nex 60206 entre Kralupy nad Vltavou y Nelahozeves (República Checa)",
+ "fecha_suceso": "2021-08-19",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou / Nelahozeves",
+  "provincia": null,
+  "pk": "439,311",
+  "linea": "tramo en línea abierta entre las estaciones de Kralupy nad Vltavou y Nelahozeves",
+  "texto": "vía 2, km 439,311, vía ferroviaria categoría estatal"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Úřad pro železniční inspekce)",
+  "SŽ – správa železnic (gestor de infraestructura)"
+ ],
+ "resumen": "El 19 de agosto de 2021 a las 5:00 h se produjo el descarrilamiento del tren de mercancías Nex 60206 en la vía ferroviaria de categoría estatal entre las estaciones de Kralupy nad Vltavou y Nelahozeves, en el km 439,311, vía 2. La Inspección Ferroviaria de la República Checa abrió la investigación el mismo día conforme al § 53b de la Ley 266/1994 Sb. Se han realizado inspecciones del lugar, análisis del velocímetro registrador, datos del enclavamiento de Nelahozeves, datos del sistema ROSA-TDS, declaración del maquinista y un informe pericial de la Universidad de Pardubice.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso de investigación (información sobre el estado actual). ID del suceso: CZ-10108.",
+ "fecha": "2021-08-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

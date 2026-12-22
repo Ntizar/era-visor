@@ -1,0 +1,47 @@
+{
+ "id": "lv-10482",
+ "pais": "LV",
+ "erail_id": "LV-10482",
+ "md_es": "md-es/LV/2023/lv-10482 - final report 5_02_1_23_lv.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/1-23",
+ "titulo": "Accidente con víctimas durante la circulación del material rodante en la estación ferroviaria de Lielvārde (Letonia)",
+ "fecha_suceso": "2023-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lielvārde",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación ferroviaria de Lielvārde, Letonia"
+ },
+ "entidades": [
+  "Valsts a/s \"Latvijas dzelzceļš\"",
+  "A/S \"Pasažieru vilciens\""
+ ],
+ "resumen": "El 30 de noviembre de 2023 se produjo un accidente con víctimas durante la circulación de material rodante en la estación ferroviaria de Lielvārde (Letonia). Un montador de vías de la Dirección de Vías de LDZ falleció como consecuencia del impacto con un tren diésel que se aproximaba. El señalero encargado de la protección se encontraba a menos de cinco metros del trabajador que operaba un soplador de hojas para limpiar las agujas de cambio, y no se colocaron las señales de parada conforme al procedimiento establecido.",
+ "causa_directa": "El señalero no cumplió sus funciones de protección: no colocó las señales de parada, no utilizó las herramientas previstas para realizar la tarea de forma segura, y se ubicó a menos de cinco metros del trabajador que operaba el soplador de gasolina, lo que le impidió percibir las señales de advertencia del diésel que se aproximaba.",
+ "causas_sistemicas": "Deficiencias en los procedimientos e instrucciones de seguridad, que carecen de indicaciones precisas sobre cómo actuar en situaciones concretas específicas (por ejemplo, no se establece que esté prohibido al señalero realizar trabajos adicionales que distraigan su atención del cumplimiento de sus funciones directas). Control insuficiente del uso de los equipos de trabajo: el señalero no utilizó las herramientas manuales necesarias, lo que indica deficiencias en la organización y supervisión del trabajo de los empleados.",
+ "recomendaciones": [
+  "Recomendación 2024-1: Valsts a/s \"Latvijas dzelzceļš\" debe elaborar un procedimiento que excluya por completo la implicación del señalero en cualquier otra tarea adicional, con el fin de garantizar su concentración ininterrumpida en sus funciones directas.",
+  "Recomendación 2024-2: Valsts a/s \"Latvijas dzelzceļš\" debe evaluar la justificación de la distancia de seguridad indicada en las instrucciones de protección laboral (5 m) al trabajar con un soplador de hojas desde el punto de vista del cumplimiento de las funciones del señalero, y precisar los requisitos de las instrucciones para otras personas conforme a lo indicado en el manual del fabricante (15 m).",
+  "Recomendación 2024-3: A/S \"Pasažieru vilciens\" debe considerar la posibilidad de equipar todos los automotores eléctricos y diésel de su propiedad con videoregistradores orientados hacia la vía, basándose en la experiencia de otros países."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-11-30",
+ "titulo_erail": "Accident to persons caused by RS in motion, 30/11/2023,  railway station Lielvārde",
+ "ubicacion_erail": " railway station Lielvārde",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.7222225,
+ "lng": 24.8082993,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lielvārde",
+ "estacion": "Lielvārde"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "de-md-untersuchungsbericht-bad-endorf-landl-080411",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht-Bad Endorf – Landl_080411.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2011-04/044-3323#007",
+ "titulo": "Descarrilamiento del tren de mercancías TEC 41810 entre Bad Endorf y Landl (Oberbay) por fallo de cojinete de eje",
+ "fecha_suceso": "2011-04-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bad Endorf (Oberbay.)",
+  "provincia": null,
+  "pk": "11,633",
+  "linea": "5703",
+  "texto": "Entre Bad Endorf (Oberbay.) y Landl (Oberbay.), dirección Freilassing – Rosenheim, pk 11,633"
+ },
+ "entidades": [
+  "Deutsche Bahn AG"
+ ],
+ "resumen": "El 8 de abril de 2011 a las 00:25 h, el tren de mercancías TEC 41810, que circulaba desde Salzburgo Hbf hacia Hamburg-Maschen, descarriló entre Bad Endorf y Landl (Oberbay.) en el pk 11,633 de la línea 5703. El vagón descarrilado era un portaequipajes para contenedores (posición 21), con un fallo en el cojinete del eje n.º 138 602. No hubo heridos ni víctimas mortales; los daños materiales se estimaron en aproximadamente 2.000.000 EUR. Varios maquinistas de trenes en sentido contrario comunicaron irregularidades antes del descarrilamiento, pero no se ordenó una parada inmediata.",
+ "causa_directa": "Fallo del cojinete del eje n.º 138 602 del vagón portaequipajes (n.º 2180 4426 671-4, tipo Lgs 580). Se sospecha que la tuerca de la ranura se aflojó, provocando la pérdida de precarga, el deslizamiento del anillo interior y el consiguiente sobrecalentamiento y destrucción del cojinete.",
+ "causas_sistemicas": "Los requisitos de planificación sobre distancias entre sistemas HOA/FBOA son demasiado flexibles según la norma Ril 819.1601. Los sistemas de detección de cojinetes sobrecalentados no cubren vías utilizadas en dirección contraria durante obras prolongadas, lo que impidió la detección temprana del cojinete sobrecalentado. Ninguno del personal de explotación participante identificó la irregularidad como incidente de vehículo que exigiera parada de emergencia conforme a Ril 408.0553 y Ril 408.0581, lo que sugiere que las normas operativas no son suficientemente conocidas o existe una barrera para su aplicación adecuada.",
+ "recomendaciones": [
+  "Mejorar la aplicación de los sistemas de gestión de la seguridad bajo responsabilidad de las empresas ferroviarias (referencia ERA)",
+  "Mejorar la aplicación del sistema de mantenimiento de vagones de mercancías bajo responsabilidad de las Entidades Encargadas del Mantenimiento (ECM) (referencia ERA)",
+  "Equipar de forma completa y consecuente los sistemas HOA también en vías circulables con Zs 6 en dirección contraria a la circulación habitual, para permitir detección más temprana de cojinetes sobrecalentados",
+  "Aplicar de manera consecuente y estricta los requisitos de Ril 408.0553 (incidencias en vehículos o carga) y Ril 408.0581 (comportamiento ante situaciones de peligro)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9048551,
+ "lng": 12.3018108,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bad Endorf (Oberbay)",
+ "estacion": "Bad Endorf (Oberbay)"
+}

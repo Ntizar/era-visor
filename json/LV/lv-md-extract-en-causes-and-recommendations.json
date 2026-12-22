@@ -1,0 +1,44 @@
+{
+ "id": "lv-md-extract-en-causes-and-recommendations",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2009/Extract-EN-causes and recommendations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "1/2010",
+ "titulo": "Colisión de un tren de mercancías con una grúa ferroviaria en Latvia el 16/12/2009",
+ "fecha_suceso": "2009-12-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tramo de vía en construcción"
+ },
+ "entidades": [
+  "SIA RKF Transceltnieks",
+  "SIA LDZ infrastruktūra",
+  "Latvijas dzelzceļš State Joint Stock Company"
+ ],
+ "resumen": "El 16/12/2009 una grúa ferroviaria colisionó con un tren de mercancías en un tramo de vía en construcción en Latvia. La causa directa fue el incumplimiento por parte de SIA RKF Transceltnieks de las medidas de acordonamiento y asignación de guardagujas. Los maquinistas no habían sido advertidos sobre la presencia de la grúa en el tramo. Tras el accidente se detectaron más de 40 infracciones y deficiencias en el sistema de supervisión interna de seguridad de SIA RKF Transceltnieks.",
+ "causa_directa": "Incumplimiento por parte de SIA RKF Transceltnieks de acordonar la zona de trabajo y de asignar guardagujas, resultando en la colisión de una grúa ferroviaria con un tren de mercancías.",
+ "causas_sistemicas": "SIA RKF Transceltnieks no cumplía los requisitos del sistema interno de supervisión de la seguridad operativa existente. No se advirtió a los maquinistas sobre la presencia de la grúa en el tramo. El capataz no informó al técnico ferroviario sobre el inicio de las obras. La normativa vigente no exigía que el jefe de estación informara al técnico ferroviario sobre trabajos de terceros en un tramo de vía.",
+ "recomendaciones": [
+  "Recomendación 2010-1: SIA RKF Transceltnieks debe examinar y asegurar la eficacia de su sistema de supervisión interna de la seguridad operativa, realizar seguimiento regular de tareas, comprobaciones internas documentadas y organizar cursos regulares de formación técnica para su personal.",
+  "Recomendación 2010-2: Latvijas dzelzceļš State Joint Stock Company debe introducir criterios para las solicitudes de reparaciones y obras de construcción ferroviarias a fin de garantizar que los permisos para ventanas tecnológicas cumplan los requisitos de seguridad operativa.",
+  "Recomendación 2010-3: Latvijas dzelzceļš State Joint Stock Company debe introducir una nueva disposición según la cual el jefe de estación debe informar al técnico ferroviario sobre los trabajos que deban realizar terceros en la estación o en los tramos de vía entre estaciones.",
+  "Recomendación 2010-4: SIA LDZ infrastruktūra debe establecer en los contratos que la empresa gestora de infraestructura y el contratista principal deben velar por que los subcontratistas cumplan los requisitos de seguridad en la circulación de trenes durante la ejecución de sus trabajos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

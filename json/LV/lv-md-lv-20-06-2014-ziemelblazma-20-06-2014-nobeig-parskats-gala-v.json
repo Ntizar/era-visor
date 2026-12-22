@@ -1,0 +1,43 @@
+{
+ "id": "lv-md-lv-20-06-2014-ziemelblazma-20-06-2014-nobeig-parskats-gala-v",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2014/LV 20.06.2014 Ziemelblazma_20.06.2014_Nobeig._parskats_Gala_versija.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/1-14",
+ "titulo": "Descarrilamiento de vagones del tren de mercancías nº 2134 en la vía apartada de la estación de Mangaļu (Letonia)",
+ "fecha_suceso": "2014-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mangaļu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía apartada adosada al parque Ziemeļblāzmas de la estación de Mangaļu, aguja nº 6"
+ },
+ "entidades": [
+  "SIA \"Statoil Fuel & Retail Latvia\"",
+  "SIA \"Neste Latvija\"",
+  "SIA \"LDZ CARGO\"",
+  "S.A. \"Latvijas dzelzceļš\""
+ ],
+ "resumen": "El 20 de junio de 2014 a las 22:35, durante la recepción del tren de mercancías nº 2134 en la vía apartada de SIA \"Statoil Fuel & Retail Latvia\" y SIA \"Neste Latvija\" adosada al parque Ziemeļblāzmas de la estación de Mangaļu, descarrilaron 7 vagones cisterna cargados con gasóleo en la aguja nº 6. Cuatro cisternas volcaron provocando una fuga parcial de la carga desde dos de ellas, vertiendo aproximadamente 54,575 toneladas de mercancías peligrosas al medio ambiente. La circulación por las vías nº 1, 2 y 3 y las agujas nº 6 y 10 quedó interrumpida durante 63 días.",
+ "causa_directa": "Desplazamiento de la aguja derecha del cambio nº 6 fuera del carril de marco debido a la elevación del tope, mientras el tren de mercancías circulaba por dicho cambio.",
+ "causas_sistemicas": "En el cambio nº 6 estaba instalado un tope que no correspondía al plano y, durante las inspecciones periódicas, no se detectó que dicha construcción no garantizaba una sujeción segura de la aguja. En la documentación normativa interna del gestor de la infraestructura no estaba prevista la sujeción adicional de los topes de las agujas de los cambios.",
+ "recomendaciones": [
+  "Recomendación 2015-1: Que el gestor de la infraestructura ferroviaria realice la sujeción de los topes de los cambios en la ruta de recepción de trenes mediante cerraduras de control u otros dispositivos que garanticen la sujeción segura de los topes.",
+  "Recomendación 2015-2: Que la empresa pública S.A. \"Latvijas dzelzceļš\" actualice las normas de mantenimiento de la superestructura de vía, describiendo detalladamente la tecnología de comprobación y detección de defectos del mecanismo de maniobra de los cambios no centralizados y de su sujeción segura."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

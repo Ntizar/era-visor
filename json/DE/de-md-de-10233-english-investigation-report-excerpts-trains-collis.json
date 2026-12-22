@@ -1,0 +1,48 @@
+{
+ "id": "de-md-de-10233-english-investigation-report-excerpts-trains-collis",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2022/DE-10233_English_ investigation report excerpts trains collision Altheim (Hessen) - Dieburg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre trenes en el tramo Altheim (Hesse) – Dieburg el 19/05/2022",
+ "fecha_suceso": "2022-05-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dieburg",
+  "provincia": "Hesse",
+  "pk": null,
+  "linea": "Babenhausen–Dieburg",
+  "texto": "Entre la parada de Altheim (Hesse) y la estación de Dieburg, sector de bloqueo 34"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 19/05/2022, tras una cancelación de itinerario en Babenhausen, el sistema TN sobrescribió automáticamente el número de tren del DGS 46192 con el del DGS 42174. El DGS 42174 permaneció detenido sin ser detectado entre Altheim (Hesse) y Dieburg. El despachador de Dieburg interpretó erróneamente la ocupación del bloque como una avería del contador de ejes y restableció el bloqueo. El tren GAG 60101 circuló por ese bloque y colisionó con el DGS 42174 a las 04:04.",
+ "causa_directa": "El despachador de Dieburg restableció el sector de bloqueo 34 basado en la indicación no segura del sistema TN, lo que permitió que el GAG 60101 entrara en un bloque ocupado por el DGS 42174 detenido y no detectado, provocando la colisión.",
+ "causas_sistemicas": "Funciones operativamente implausibles del sistema TN 800 en Babenhausen surgidas durante su ajuste; planificación técnica inadecuada del sistema TN; especificaciones de trabajo incompletas en directrices operativas; falta de conciencia sobre la limitación de seguridad de los sistemas TN; dependencia exclusiva de indicaciones no seguras desde el punto de vista de señalización para intervenciones críticas; procedimientos de trabajo insuficientes para gestionar discrepancias entre información del maquinista y del sistema técnico.",
+ "recomendaciones": [
+  "01/2023 (IM): Examinar y modificar el sistema de trabajo para el procesamiento y transmisión de mensajes de tren para que cumpla siempre los requisitos del Reg. (UE) 2018/762 Anexo II punto 4.4.3, en particular al transitar entre procesos automatizados y manuales.",
+  "02/2023 (IM): Examinar y mejorar los procesos de planificación, ejecución y aprobación de funciones de sistemas TN conforme al Reg. (UE) 2018/762 Anexo II punto 5.2.1, incluida la gestión de cambios y riesgos asociados.",
+  "03/2023 (IM): Determinar los riesgos en caso de errores humanos y mejorar el procedimiento de trabajo «el mismo tren ha entrado en un tramo y ha salido de él» conforme al Reg. (UE) 2018/762 Anexo II punto 3.1.1.1.",
+  "04/2023 (IM): Determinar los riesgos ante discrepancias entre la posición de un tren asumida por el jefe de tráfico y comunicada por el maquinista, y desarrollar procedimientos adecuados para la continuación segura de la explotación.",
+  "05/2023 (IM): Desarrollar condiciones técnicas para la eficacia del mando de reinicio de contador de ejes a fin de minimizar o excluir acciones intempestivas; implementar soluciones compensatorias basadas en procedimientos mientras tanto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-05-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9035686,
+ "lng": 8.8410366,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dieburg",
+ "estacion": "Dieburg"
+}

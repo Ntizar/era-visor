@@ -1,0 +1,48 @@
+{
+ "id": "it-5584",
+ "pais": "IT",
+ "erail_id": "IT-5584",
+ "md_es": "md-es/IT/2018/Relazione-finale_Pioltello_25.01.2018 (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren 10452 en las inmediaciones de la estación de Pioltello, límite de la línea Milán–Brescia",
+ "fecha_suceso": "2018-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pioltello",
+  "provincia": null,
+  "pk": null,
+  "linea": "Milán – Brescia",
+  "texto": "Inmediaciones de la estación de Pioltello, límite de la línea Milán – Brescia"
+ },
+ "entidades": [
+  "Rete Ferroviaria Italiana SpA (RFI)"
+ ],
+ "resumen": "El 25 de enero de 2018 el tren regional 10452 descarriló en las inmediaciones de la estación de Pioltello, en el límite de la línea Milán–Brescia. El suceso se produjo tras el paso del tren por un tramo de vía con una junta aislante adhesiva (JAI) defectuosa que presentaba grietas internas en el riel no detectadas durante las inspecciones ordinarias. La investigación identificó deficiencias en los procesos de mantenimiento de la infraestructura, en particular en la actividad de inspección en línea y en la detección ultrasónica de defectos internos del riel.",
+ "causa_directa": "La rotura del riel en la zona de una junta aislante adhesiva con grietas internas preexistentes no detectadas durante las inspecciones en línea, lo que provocó el descarrilamiento de varias composiciones del tren 10452 al pasar por ese punto.",
+ "causas_sistemicas": "Deficiencias en la gestión del mantenimiento de la infraestructura: insuficiente cobertura de la inspección manual por ultrasonidos para detectar grietas internas en rieles; falta de integración efectiva de la diagnóstico ultrasónica en el programa de vigilancia de la infraestructura; insuficiente verificación específica de las juntas aislantes adhesivas durante las inspecciones en línea; debilidades en la formación, mantenimiento de competencias y supervisión del personal encargado de las inspecciones; deficientes mecanismos de coordinación entre los distintos niveles organizativos y estructuras territoriales del gestor de infraestructuras.",
+ "recomendaciones": [
+  "A la ANSF: verificar que los gestores de infraestructura realicen actividades adecuadas de formación, mantenimiento de competencias y verificación de la correcta ejecución de las tareas de inspección en línea, con especial atención al control manual por ultrasonidos, identificación de defectos en juntas y correcta verbalización de lo constatado.",
+  "A la ANSF: iniciar con los gestores de infraestructura un proceso para integrar plenamente la diagnóstico por ultrasonidos en el programa de vigilancia sobre la infraestructura, mejorando su percepción por parte de los operadores.",
+  "A la ANSF: evaluar con los gestores de infraestructura la conveniencia de que las juntas aislantes adhesivas sean objeto de verificación específica durante las inspecciones en línea.",
+  "A la ANSF: evaluar la conveniencia de que los gestores de infraestructura introduzcan la verificación del alineamiento de la superficie de rodadura entre los controles en las juntas aislantes adhesivas en obra.",
+  "A la ANSF: evaluar el proceso de monitorización adoptado por RFI SpA, con referencia a su ejecución, modalidades y plazos para superar no conformidades y aplicar acciones mitigadoras."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 46,
+ "notas": null,
+ "fecha": "2018-01-25",
+ "titulo_erail": "Train derailment, 25-01-18, Pioltello (Italy)",
+ "ubicacion_erail": "Pioltello",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4858769,
+ "lng": 9.3282178,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pioltello-Limito",
+ "estacion": "Pioltello-Limito"
+}

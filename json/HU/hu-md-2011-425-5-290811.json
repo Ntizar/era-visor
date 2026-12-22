@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2011-425-5-290811",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-425-5-290811.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-425-5",
+ "titulo": "Descarrilamiento de dos vagones del tren de mercancías n.º 45481 en la estación de Debrecen por cuña de freno no retirada",
+ "fecha_suceso": "2011-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Debrecen",
+  "provincia": null,
+  "pk": "2220+97",
+  "linea": null,
+  "texto": "Vía n.º 14 (XIV), desvío de cruce n.º 73/b, PK 2220+97"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 29 de agosto de 2011 a las 9:38, en la estación de Debrecen, los dos primeros vagones del tren de mercancías n.º 45481-2 descarrilaron al salir de la vía XIV, en el punto de cruce de la aguja del tramo central del desvío n.º 73/b. La causa fue que no se retiró una cuña de freno utilizada para garantizar la inmovilización de los vagones estacionados, que quedó bajo el primer vagón y se atascó en el desvío durante la salida. No hubo lesiones personales; los daños en vehículos e infraestructura fueron menores. La velocidad máxima del tren fue de 10 km/h.",
+ "causa_directa": "No se retiró la cuña de freno utilizada como garantía contra el rodaje involuntario de los vagones durante la preparación del tren. La cuña, colocada bajo el primer eje del primer vagón, quedó atrapada bajo la rueda y se enganchó en el punto de cruce del desvío n.º 73/b, provocando que el bogie saltara sobre ella y descarrilara.",
+ "causas_sistemicas": "La pintura de las cuñas de freno estaba desgastada, lo que dificultaba su detección visual. En el libro de registro de operaciones de la estación no figuraban los datos horarios de las tareas de preparación del tren ni la anotación de retirada de la cuña. Se han producido varios incidentes similares en la red ferroviaria húngara con la misma causa directa.",
+ "recomendaciones": [
+  "BA2011-425-5-01: A la Autoridad Nacional de Transporte (NKH) que, en colaboración con las empresas afectadas, examine el sistema de normas relativas a la inmovilización de los vehículos y proponga la introducción de un dispositivo o señalización que permita identificar de manera inequívoca y a distancia la aplicación del dispositivo de inmovilización en el vehículo correspondiente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.520539,
+ "lng": 21.6294996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Debrecen",
+ "estacion": "Debrecen"
+}

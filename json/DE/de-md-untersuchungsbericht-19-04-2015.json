@@ -1,0 +1,45 @@
+{
+ "id": "de-md-untersuchungsbericht-19-04-2015",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Untersuchungsbericht-19 04 2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-04/007-3323",
+ "titulo": "Descarrilamiento del tren DPN 83387 en la estación Oldenburg (Oldb) Hbf por conmutación intempestiva de aguja",
+ "fecha_suceso": "2015-04-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oldenburg (Oldb) Hbf",
+  "provincia": null,
+  "pk": "0,720",
+  "linea": null,
+  "texto": "Vía 531, aguja 164a/b, pk 0,720, sentido Bremen Hbf"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Nordwestbahn GmbH (NWB)"
+ ],
+ "resumen": "El 19.04.2015 a las 23:16 h, el tren DPN 83387 de Nordwestbahn descarriló en la estación Oldenburg (Oldb) Hbf durante la salida hacia Bremen Hbf. La jefa de servicio de maniobras (Fdl-in) conmutó la aguja 164a bajo el tren mientras este se encontraba transitándola, provocando el descarrilamiento del segundo bogie. No hubo heridos ni fallecidos; los daños materiales se estimaron en unos 200.000 euros.",
+ "causa_directa": "La Fdl-in conmutó la aguja 164a, transitada en punta por el DPN 83387, a pesar de que la aguja estaba ocupada por el tren, lo que provocó el descarrilamiento del segundo bogie.",
+ "causas_sistemicas": "Errores acumulados de la Fdl-in: establecimiento y aseguramiento incorrecto del itinerario, autorización de paso por señal en parada sin itinerario correcto, conmutación de aguja bajo vehículo, falta de comprobación de despeje, deficiencias en la gestión de documentación operativa y posible falta de solvencia ante averías sencillas. A pesar de que estos temas eran objeto de formación continua y supervisiones recientes, persistieron las deficiencias.",
+ "recomendaciones": [
+  "DB Netz AG – área de Control de operaciones: intensificación de temas prioritarios en conversaciones de instrucción conforme a Ril 412.9111 sobre «Aseguramiento de vía y liberación de itinerarios», dirigida a centros de control de operaciones, jefes de área de trabajo, jefes de equipo, responsables técnicos de operaciones y jefes de redes regionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-04-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.144191,
+ "lng": 8.2231132,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oldenburg (Oldb) Hbf",
+ "estacion": "Oldenburg (Oldb) Hbf"
+}

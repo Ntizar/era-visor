@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2010-0190-5-29042010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-0190-5-29042010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-0190-5",
+ "titulo": "Colisión entre tren regional y vehículo en paso a nivel no protegido entre las estaciones de Makó y Apátfalva (Hungría)",
+ "fecha_suceso": "2010-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Makó",
+  "provincia": null,
+  "pk": "795+76",
+  "linea": "Újszeged – Kétegyháza (línea n.º 121)",
+  "texto": "Paso a nivel no protegido entre las estaciones de Makó y Apátfalva, pk 795+76, cruce con la calle Kölcsey en el término municipal de Apátfalva"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Zrt."
+ ],
+ "resumen": "El 29 de abril de 2010 a las 12:40, el tren regional de pasajeros n.º 37015, que circulaba a 60 km/h entre las estaciones de Makó y Apátfalva, colisionó con un vehículo de motor en un paso a nivel no protegido situado en el pk 795+76 de la línea n.º 121 Újszeged – Kétegyháza. El conductor del automóvil no pudo ver el tren debido a la vegetación y a la señalización deficiente del paso a nivel, y solo percibió la aproximación del tren al escuchar la señal acústica. Dos ocupantes del vehículo sufrieron lesiones graves craneales y fueron trasladados en helicóptero médico a Szeged. Ningún pasajero del tren resultó herido. El retraso acumulado fue de 128 minutos.",
+ "causa_directa": "El conductor del vehículo de motor inició el cruce del paso a nivel sin la debida precaución; no pudo finalizar el cruce antes de que el tren entrara en el paso a nivel, provocando la colisión. La visibilidad hacia la vía férrea estaba reducida por la vegetación y la señalización del paso a nivel era insuficiente para los usuarios de la carretera.",
+ "causas_sistemicas": "La señalización del paso a nivel no cumplía las disposiciones del Decreto GKM n.º 83/2004: faltaban señales de advertencia de peligro y de aviso de paso a nivel antes del cruce, la señal «Inicio de paso a nivel» no se repetía en el lado izquierdo de la calzada, y la vegetación obstruaba la visibilidad tanto del tren como de las señales de tráfico. Un incidente similar ya había ocurrido el 5 de abril de 2010 en el mismo paso a nivel.",
+ "recomendaciones": [
+  "RA2010-190-5-01A: Se recomienda a la Autoridad Nacional de Transporte (NKH) que examine la configuración del paso a nivel en el pk 795+76 entre Makó y Apátfalva, la visibilidad de las señales de tráfico y su adecuación, y adopte las medidas necesarias (repetición de señales en lado izquierdo, colocación de señal de advertencia de peligro, eliminación de vegetación)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Durante la inspección posterior realizada el 6 de septiembre de 2010, la Comisión de Investigación constató que la resolución de la NKH no se había ejecutado en su totalidad: solo se había eliminado parte de la vegetación junto a la vía férrea, pero no se habían colocado las señales ni eliminado la vegetación que obstruía la visibilidad de las señales de tráfico dentro de los plazos establecidos.",
+ "fecha": "2010-04-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2044934,
+ "lng": 20.4747133,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Makó",
+ "estacion": "Makó"
+}

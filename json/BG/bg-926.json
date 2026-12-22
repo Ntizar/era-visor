@@ -1,0 +1,45 @@
+{
+ "id": "bg-926",
+ "pais": "BG",
+ "erail_id": "BG-926",
+ "md_es": "md-es/BG/2010/BG - Final_Report_Other_EZEROVO_09.06.2010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Tren rápido nº 2655 admitido en vía ocupada en la estación de Ezerovo (Bulgaria) por ruta preparada incorrectamente",
+ "fecha_suceso": "2010-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ezerovo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Pleven – Varna",
+  "texto": "Estación de Ezerovo, tramo entre estaciones Beloslav – Ezerovo, vía nº 5"
+ },
+ "entidades": [
+  "Empresa Pública «BDŽ» (Ferrocarriles Búlgaros)",
+  "Empresa Estatal «Compañía Nacional de Infraestructura Ferroviaria» (EE «CNIF»)",
+  "«BDZ-Tracción Material Móvil (Locomotoras)» EOOD",
+  "«BDZ-Transporte de Pasajeros» EOOD"
+ ],
+ "resumen": "El 09.06.2010, el tren rápido nº 2655 circulaba en dirección Pleven–Varna y fue admitido en la estación de Ezerovo por la vía nº 5, que estaba ocupada por el tren de mercancías nº 28702, en lugar de la vía nº 4 libre. El incidente se debió a que el jefe de circulación de primera categoría en la estación de Ezerovo preparó incorrectamente la aguja nº 18 y no verificó ni bloqueó la ruta antes de dar conformidad al tren. El maquinista del tren nº 2655 detectó a tiempo la composición parada y detuvo el tren a unos 35 metros, evitando una colisión grave. No hubo heridos ni daños materiales; el tren sufrió un retraso de 34 minutos.",
+ "causa_directa": "El jefe de circulación de guardia-primera persona en la estación Ezerovo manipuló incorrectamente la aguja nº 18, girándola a posición «menos» (vía nº 5) en lugar de «más» (vía nº 4), y no verificó ni bloqueó la ruta mediante el CTC antes de dar conformidad para el tren con telefonema «Formulario-2».",
+ "causas_sistemicas": "Infracción de la Ordenanza nº 58 sobre reglas de explotación técnica, las Reglas de explotación técnica de la infraestructura ferroviaria de la EE «CNIF», las Reglas de circulación de trenes y maniobras, y la Instrucción nº 1 sobre trabajo con EMC. Falta de verificación y bloqueo de la ruta antes de autorizar la entrada del tren.",
+ "recomendaciones": [
+  "Continuar con el trabajo de mejora de la cualificación del personal y creación de hábitos correctos para asegurar la circulación de los trenes.",
+  "Mejorar la calidad del control y las instrucciones metodológicas sobre el trabajo del personal de estación.",
+  "Reducir la participación del factor subjetivo dotando estaciones y tramos intermedios con equipos de seguridad que cumplan los requisitos actuales, con posibilidades de «circulación sin identificación» en líneas dobles mediante señales ordinarias.",
+  "La Agencia Ejecutiva «Administración Ferroviaria» deberá notificar por escrito a la Dirección «Célula de Investigación de Accidentes en el Transporte Aéreo, Marítimo y Ferroviario» del Ministerio de Transportes sobre las medidas adoptadas, en plazo hasta el 30.07.2010."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-06-09",
+ "titulo_erail": "Other, 6/9/2010, The accident occurred at Ezerovo station. (Bulgaria)",
+ "ubicacion_erail": "The accident occurred at Ezerovo station.",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

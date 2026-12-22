@@ -1,0 +1,46 @@
+{
+ "id": "cz-10026",
+ "pais": "CZ",
+ "erail_id": "CZ-10026",
+ "md_es": "md-es/CZ/2021/CZ-10026 - Final_report_Namest_nad_Oslavou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-617/2021/DI",
+ "titulo": "Rotura de la lengüeta de la aguja, descarrilamiento y marcha no asegurada del tren regional Os 4817 en Náměšť nad Oslavou",
+ "fecha_suceso": "2021-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Náměšť nad Oslavou",
+  "provincia": null,
+  "pk": "30,045",
+  "linea": "Brno-Horní Heršpice – Jihlava",
+  "texto": "aguja n.º 12 en el pk 30,045 (lugar de la rotura) y pk 30,044 (punto «0»), vía de estación n.º 3"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 3 de marzo de 2021 a las 7:18 h, el tren regional de pasajeros Os 4817 descarriló al pasar por la aguja n.º 12 de la estación de Náměšť nad Oslavou, provocada por la rotura de la lengüeta izquierda por fatiga. El tren se realineó automáticamente y continuó su marcha de forma no asegurada hacia otra vía. No hubo daños personales, con un daño material total de 120 976 Kč.",
+ "causa_directa": "Rotura de la lengüeta izquierda de la aguja n.º 12 por fatiga, originada por daños superficiales de la lengüeta, y el paso del tren Os 4817 por dicha aguja, que se encontraba en un estado técnico que no garantizaba la conducción segura del tren en la dirección prevista.",
+ "causas_sistemicas": "Indisciplina tecnológica: inserción y montaje de una lengüeta con daños superficiales en la cara inferior del talón en la aguja n.º 12. Imposibilidad de detectar la fatiga mediante las inspecciones realizadas según los procedimientos del gestor de infraestructura. Carga cíclica a largo plazo de la lengüeta por el intenso tráfico ferroviario.",
+ "recomendaciones": [
+  "Al Drážní úřad (autoridad nacional de seguridad): garantizar que antes de instalar lengüetas en agujas nuevas o en servicio se realice limpieza e inspección visual minuciosa de toda su superficie, incluida la cara inferior del talón, para evitar montar lengüetas con daños superficiales.",
+  "Al Drážní úřad (autoridad nacional de seguridad): introducir comprobaciones periódicas de holguras de servicio del asentamiento de las agujas sobre soportes deslizantes, contacto de montantes con topes y cabezas con carriles de apoyo, mediante medición de valores o métodos diagnósticos modernos, con registro de datos, eliminación oportuna de defectos y mantenimiento dentro de límites prescritos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-03",
+ "titulo_erail": "Train derailment, 03-03-21, Náměšť nad Oslavou station",
+ "ubicacion_erail": "Náměšť nad Oslavou station, switch No. 2",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2069128,
+ "lng": 16.1476402,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Náměšť nad Oslavou",
+ "estacion": "Náměšť nad Oslavou"
+}

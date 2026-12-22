@@ -1,0 +1,49 @@
+{
+ "id": "pl-md-raport-pkbwk-05-2025-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2024/raport pkbwk_05_2025_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 05/2025",
+ "titulo": "Grave accidente ferroviario en paso a nivel de la línea 3 Warszawa Zachodnia - Kunowice, tramo Ożarów Mazowiecki - Błonie",
+ "fecha_suceso": "2024-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Mazovia",
+  "pk": "17,211",
+  "linea": "línea ferroviaria n.º 3 Warszawa Zachodnia - Kunowice",
+  "texto": "Tramo Ożarów Mazowiecki - Błonie, vía n.º 2, paso a nivel de categoría B en el pk 17,211, cruce con la Carretera Nacional nº 92 y la Carretera de la Voivodia nº 718"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "„Koleje Mazowieckie – KM” sp. z o.o.",
+  "GDDKiA (Dirección General de Carreteras Nacionales y Autopistas)",
+  "MZDW (Dirección Regional de Carreteras de la Voivodia de Mazovia)"
+ ],
+ "resumen": "El 1 de julio de 2024 a las 09:19 se produjo un grave accidente ferroviario en el paso a nivel de categoría B situado en el pk 17,211 de la línea n.º 3 Warszawa Zachodnia - Kunowice, en el tramo Ożarów Mazowiecki - Błonie. El suceso involucró al operador ferroviario Koleje Mazowieckie y al gestor de infraestructura PKP PLK S.A. La investigación identificó múltiples irregularidades en el paso a nivel, incluyendo atascos de tráfico recurrentes que podían dejar vehículos atrapados entre las barreras, ausencia de itinerario designado para peatones, deficiencias en la señalización y elementos de protección acústica colocados en el triángulo de visibilidad.",
+ "causa_directa": null,
+ "causas_sistemicas": "Atascos de tráfico persistentes en el paso a nivel que impedían la correcta operación de las barreras; ausencia de itinerario designado para peatones; deficiencias en la señalización del paso (inclinación inadecuada de semáforos, altura insuficiente de placas, pintura dañada); elementos de protección acústica instalados en el triángulo de visibilidad; señalización inadecuada con señales F6-a en carreteras laterales paralelas a la línea ferroviaria.",
+ "recomendaciones": [
+  "Los sujetos responsables de la gestión de la infraestructura ferroviaria realizarán inspecciones extraordinarias conjuntas con gestores de carreteras en pasos a nivel con atascos y adoptarán medidas inmediatas para elevar la seguridad.",
+  "PKP PLK S.A. Sección de Líneas Ferroviarias de Varsovia incluirá en el Reglamento Técnico del Puesto de Circulación equipado con UZK la obligación de usar la señal «Alarma» mediante RADIOSTOP en caso de avería del SSP cat. I durante la aproximación del tren al paso en el pk 17,211 de la línea 3.",
+  "PKP PLK S.A. implantará sistemas de detección de presencia de vehículos entre barreras cerradas en los pasos a nivel, incluido el paso en el pk 17,211 de la línea 3.",
+  "La Dirección Regional de Carreteras de la Voivodia de Mazovia, en colaboración con PKP PLK S.A. y la Alcaldía de Ożarów Mazowiecki, continuará las medidas para ejecutar el Acuerdo nº 25/MZDW/2018, incluida la construcción de un viaducto sobre la línea 3 que sustituya definitivamente el paso en el pk 17,211.",
+  "Los operadores de vehículos ferroviarios con tracción que dispongan de monitorización garantizarán la continuidad de la grabación de imagen y sonido, considerando el traslado del registrador a un lugar seguro en el vehículo.",
+  "PKP PLK S.A. precisará en normas internas la forma de actuación del responsable de circulación en caso de señalización de avería del SSP cat. I por dispositivos UZK.",
+  "La Dirección Regional de Carreteras de la Voivodia de Mazovia, en colaboración con la Alcaldía de Ożarów Mazowiecki, considerará la reconfiguración de cruces o la aplicación de soluciones de proyecto que aseguren la salida de vehículos del paso.",
+  "Los gestores ferroviarios solicitarán al gestor de carretera información sobre tráfico rodado en pasos a nivel y analizarán riesgos derivados de atascos, implantando medidas de seguridad pertinentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La UTK impuso inicialmente a PKP PLK S.A. la obligación de aplicar la recomendación de limitación de velocidad a 20 km/h, pero PKP PLK recurrió y la UTK anuló su decisión el 01.10.2024. La dirección de la sociedad elevó la limitación de velocidad de 20 km/h a 100 km/h para la cabeza del tren en la anchura del paso.",
+ "fecha": "2024-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

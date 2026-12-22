@@ -1,0 +1,45 @@
+{
+ "id": "cz-10651",
+ "pais": "CZ",
+ "erail_id": "CZ-10651",
+ "md_es": "md-es/CZ/2025/cz-10651 - 260209_final_report_ostrava-bartovice_250204.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-170/2025/DI",
+ "titulo": "Descarrilamiento del tren regional Sp 1615 en la estación de Ostrava-Bartovice (República Checa)",
+ "fecha_suceso": "2025-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ostrava-Bartovice",
+  "provincia": null,
+  "pk": "25,243",
+  "linea": null,
+  "texto": "Aguja de enlace de cruzamiento n.º 20ab, vía ferroviaria de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a.s."
+ ],
+ "resumen": "El 4 de febrero de 2025 a las 12:22 h, el tren regional de pasajeros Sp 1615 descarriló al pasar por la aguja de enlace de cruzamiento n.º 20ab de la estación de Ostrava-Bartovice, colisionando posteriormente con el mástil de la señal de salida L3. El descarrilamiento se debió a que el riel de contraguía del cruzamiento obtuso no se encontraba en la posición prescrita, provocado por roturas de las placas de base y aflojamiento de la unión atornillada, defectos no detectados a tiempo por el sistema de control del gestor de infraestructura. Se registró 1 herido y daños materiales por 9 700 300 CZK.",
+ "causa_directa": "La circulación del tren Sp 1615 por la aguja de enlace de cruzamiento n.º 20ab de la estación de Ostrava-Bartovice, en la que el riel de contraguía del cruzamiento obtuso no se encontraba en la posición prescrita debido a roturas de las placas de base y al aflojamiento de la unión atornillada de las placas de base con el riel de contraguía, defectos no detectados a tiempo por el sistema de control establecido por el gestor de infraestructura.",
+ "causas_sistemicas": "Ausencia de procedimientos definidos que permitieran a los empleados con influencia en la seguridad determinar el estado real de las placas de base del riel de contraguía del cruzamiento obtuso durante el servicio, centrándose en la aparición de roturas y grietas, así como la imposición de dicha obligación de inspección.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Autoridad Nacional de Seguridad): adoptar medidas para garantizar que los procedimientos tecnológicos del sistema de gestión de seguridad del gestor de infraestructura incluyan inspección detallada del estado de las placas base de los raíles de guarda de las agujas de cruzamiento obtusas durante el servicio para detectar fracturas y grietas, incluyendo evaluación, categorización de defectos y adopción de medidas correspondientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-02-04",
+ "titulo_erail": "Train derailment, 04-02-25, Ostrava-Bartovice station (Czech Republic)",
+ "ubicacion_erail": "Ostrava-Bartovice station, diamond crossing with slips No. 20ab, km\n25,243",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7787968,
+ "lng": 18.3402091,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ostrava-Bartovice",
+ "estacion": "Ostrava-Bartovice"
+}

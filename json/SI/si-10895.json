@@ -1,0 +1,48 @@
+{
+ "id": "si-10895",
+ "pais": "SI",
+ "erail_id": "SI-10895",
+ "md_es": "md-es/SI/2021/si-10895 - final report, med postajama stranje in rogatec, 21. 12. 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-45/2021/6",
+ "titulo": "Descarrilamiento del DMG 813-130, tren regional de pasajeros n.º 3701, entre Stranje y Rogatec (Eslovenia)",
+ "fecha_suceso": "2021-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stranje",
+  "provincia": null,
+  "pk": "39,783",
+  "linea": "vía única no electrificada n.º 32",
+  "texto": "Entre las estaciones de Stranje y Rogatec, vía única no electrificada n.º 32, pk 39.783,2"
+ },
+ "entidades": [
+  "SŽ - Potniški promet, d.o.o.",
+  "SŽ - Infrastruktura d.o.o.",
+  "SŽ-VIT, d.o.o.",
+  "SŽ-Tovorni promet, d.o.o."
+ ],
+ "resumen": "El 21.12.2021 a las 15:43 h, el tren regional de pasajeros n.º 3701, compuesto por dos unidades DMG 813/814, descarriló la rueda derecha del primer eje motor del segundo bogie del DMG 813-130 entre las estaciones de Stranje y Rogatec, en el pk 39.783,2. La causa fue la fractura del eje motor justo antes del engranaje de transmisión, originada por un defecto oculto en el material que propagó una grieta por fatiga durante aproximadamente 80 mm. No hubo heridos ni fallecidos. El tren se detuvo con la cabecera en el pk 38.086.",
+ "causa_directa": "La fractura del eje motor del DMG 813-130 inmediatamente antes del engranaje de transmisión, causada por un defecto oculto en el material del eje que originó una grieta propagada por fatiga.",
+ "causas_sistemicas": "Defecto oculto en el material del eje no detectado por los procesos de inspección existentes. Falta de supervisión sistemática del riesgo de fracturas de ejes en la serie DMG 813. Inspecciones preventivas insuficientes para vehículos antiguos.",
+ "recomendaciones": [
+  "A SŽ-Tovorni promet, d.o.o.: elaborar una base de datos para el seguimiento de las fracturas de los ejes motores en los DMG 813, que permita el seguimiento del riesgo.",
+  "A SŽ-Tovorni promet, d.o.o.: ante la constatación de fracturas recurrentes de ejes, buscar un nuevo proveedor."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-21",
+ "titulo_erail": "Train derailment, 21/12/2021, between Stranje and Rogatec stations, line No. 32, km 39.783",
+ "ubicacion_erail": "between Stranje and Rogatec stations, line No. 32, km 39.783",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2174241,
+ "lng": 15.5602002,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stranje",
+ "estacion": "Stranje"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-284",
+ "pais": "CZ",
+ "erail_id": "CZ-284",
+ "md_es": "md-es/CZ/2006/Investigation_report-06112006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-153/206 – UI 1",
+ "titulo": "Colisión del tren de viajeros Os 12826 con un ciclista en paso a nivel entre Dobrá u Frýdku-Místku y Frýdek-Místek",
+ "fecha_suceso": "2006-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Dobrá u Frýdku-Místek / Frýdek-Místek",
+  "provincia": null,
+  "pk": "112,545",
+  "linea": "Český Těšín – Frýdek-Místek (línea 302B)",
+  "texto": "Paso a nivel activo en el pk 112,545, tramo Dobrá u Frýdku-Místku – Frýdek-Místek, sentido hacia Frýdek-Místek"
+ },
+ "entidades": [
+  "České dráhy, a.s.",
+  "Správa železnic"
+ ],
+ "resumen": "El 6 de noviembre de 2006 a las 17:16 h, el tren regional de viajeros Os 12826 colisionó con un ciclista en el paso a nivel del pk 112,545 de la línea 302B entre las estaciones de Dobrá u Frýdku-Místku y Frýdek-Místek. El maquinista advirtió al ciclista mediante señal acústica y frenado de emergencia, pero el ciclista entró igualmente en el paso a nivel delante del tren en aproximación. El ciclista falleció como consecuencia de las graves lesiones sufridas. El daño material total se valoró en 17 000 CZK.",
+ "causa_directa": "Entrada no autorizada de un ciclista en la vía ferroviaria en el momento de la circulación del tren Os 12826, incumpliendo las disposiciones sobre prioridad del transporte ferroviario en pasos a nivel y las normas de circulación vial.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-11-06",
+ "titulo_erail": "Level crossing accident, 06/11/2006, Active level crossing in km 112.545 between Dobra and Frydek-Mistek stations (Czech Republic)",
+ "ubicacion_erail": "Active level crossing in km 112.545 between Dobra and Frydek-Mistek stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

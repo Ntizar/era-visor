@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-240607-300108",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_240607_300108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "38/2007",
+ "titulo": "Arrollamiento de persona en la estación de Vinaroz (Valencia) por el tren de Larga Distancia 1501",
+ "fecha_suceso": "2007-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Vinaroz",
+  "provincia": "Valencia",
+  "pk": "146+805",
+  "linea": "600 Valencia Nord – San Viçenc de Calders",
+  "texto": "Vía 2 de la estación de Vinaroz, sentido Valencia"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 24 de junio de 2007 a las 23:04 h, una persona fue arrollada y falleció al cruzar la vía 2 de la estación de Vinaroz en lugar de utilizar el paso inferior existente a 95 m del punto del suceso. El tren de Larga Distancia 1501 circulaba a 165 km/h cuando se produjo el arrollamiento; el maquinista accionó el freno de emergencia pero no pudo evitarlo, deteniéndose a 1000 m. Both Adif and Renfe concluded that the victim's imprudence was the cause. The train suffered a delay of 39 minutes.",
+ "causa_directa": "Imprudencia de la víctima que cruzó la vía de forma indebida e inadecuada, invadiendo el gálibo en el momento de paso del tren, pese a existir un paso inferior indicado para ello a 95 m del lugar del arrollamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Sensibilizar a la población en el respeto de las normas y en el correcto uso de las zonas de paso.",
+  "Señalar con paneles informativos sobre el peligro de cruzar las vías.",
+  "Intensificar las labores de vigilancia, así como los avisos por megafonía ante la proximidad de un tren."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "bg-5908",
+ "pais": "BG",
+ "erail_id": "BG-5908",
+ "md_es": "md-es/BG/2019/BG 26.01.2019 FR Derailment_26.01.2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías n.º 30560 entre las estaciones de Gavrailovo y Shivachevo (Bulgaria)",
+ "fecha_suceso": "2019-01-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Shivachevo",
+  "provincia": null,
+  "pk": "268+950",
+  "linea": "Sofía - Karlovo - Zimnitsa - Karnobat - Burgas",
+  "texto": "Tramo Gavrailovo–Shivachevo, pk 268+950, aguja n.º 1 de la estación de Shivachevo; el tren se detuvo en el tramo Shivachevo–Tvarditsa en el pk 262+720"
+ },
+ "entidades": [
+  "Compañía Nacional \"Infraestructura Ferroviaria\" RINC",
+  "\"DB Cargo Bulgaria\" Ltd."
+ ],
+ "resumen": "El 26 de enero de 2019, el tren de mercancías n.º 30560 descarriló dos vagones al salir de la estación de Gavrailovo hacia Shivachevo. El vigésimo tercer vagón (n.º 33 52 080 6 189-5) descarriló con el primer eje del primer bogie en el pk 268+950 a 75 km/h, seguido por el vigésimo cuarto vagón en la aguja n.º 2 de la estación de Shivachevo. El tren continuó hasta detenerse en el pk 262+720 en el tramo Shivachevo–Tvarditsa. Se causaron daños a 6.230 m de vía, agujas 1 y 2, semáforos y equipos de protección.",
+ "causa_directa": "Rotura del perno articulado frontal del muelle de hoja izquierda del primer bogie del vagón n.º 33 52 080 6 189-5, provocando el desequilibrio del vagón, el salto de la rueda sobre el carril y su descarrilamiento. La rotura del perno se debió a fatiga con propagación gradual desde defectos superficiales.",
+ "causas_sistemicas": "Irregularidades en la vía (colapso unilateral oculto de la balastada, anchos de vía débiles, grandes huecos por dilatación térmica) que generaban galope adicional del vagón y aceleraban la fatiga del perno. Deficiencias en la cualificación de los maquinistas, que carecían de formación acreditada y certificación para la serie de locomotora correspondiente.",
+ "recomendaciones": [
+  "Los directivos de \"DB Cargo Bulgaria\" S.L. y de SE RINC deben familiarizarse con el contenido del informe final en reuniones de trabajo con el personal de seguridad del transporte.",
+  "SE RINC debe analizar los resultados de las mediciones realizadas en la vía ferroviaria por el Laboratorio M-120 de \"TINSA\" S.L. en el tramo Dubovo-Zimnitsa, con estado deteriorado en secciones concretas.",
+  "\"DB Cargo Bulgaria\" S.L. debe instruir al personal encargado del mantenimiento técnico del material remolcado no tractor que opere para aumentar la calidad de las inspecciones técnicas realizadas en las estaciones, de acuerdo con la Evaluación de Riesgos del SMS."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-01-26",
+ "titulo_erail": "Train derailment, 26-01-19, Shivachevo station (Bulgaria)",
+ "ubicacion_erail": "Shivachevo station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

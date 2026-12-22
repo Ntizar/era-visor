@@ -1,0 +1,48 @@
+{
+ "id": "lv-5919",
+ "pais": "LV",
+ "erail_id": "LV-5919",
+ "md_es": "md-es/LV/2020/LV-5919-Parskats_Nr. 5_02.2_2020_gala versija.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/2-20",
+ "titulo": "Incidente de seguridad del tráfico ferroviario en la estación de clasificación de Šķirotava por fisura en chasis de vagón plataforma",
+ "fecha_suceso": "2020-04-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Šķirotava",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de Šķirotava"
+ },
+ "entidades": [
+  "SIA \"LDZ CARGO\"",
+  "SIA \"LDZ Loģistika\"",
+  "Latvijas dzelzceļš"
+ ],
+ "resumen": "El 2 de abril de 2020, durante el mantenimiento técnico del tren n.º 1355 en la estación de clasificación de Šķirotava, se detectó una fisura en el larguero lateral izquierdo del chasis del vagón plataforma n.º 94963246 (tipo 13-7024). El propietario del vagón, SIA \"LDZ CARGO\", decidió retirar el vagón del parque de inventario. La investigación determinó que la grieta existedía desde hacía tiempo y no fue detectada durante la reparación planificada de octubre de 2019 en el depósito de Rēzekne ni en reparaciones anteriores.",
+ "causa_directa": "Defectos constructivos y tecnológicos permitidos durante la fabricación de la plataforma en la zona de unión entre el ala y el patín inferior de la viga lateral del bastidor, como resultado de lo cual aparecen grietas por fatiga en las vigas laterales del bastidor antes de que finalice su vida útil establecida.",
+ "causas_sistemicas": "Reparación de mala calidad del vagón en el depósito de Radviļišķu; incumplimiento de la documentación tecnológica para la inspección de vagones en el PTA de Rēzekne; ausencia de información sobre defectos constructivos del modelo 13-7024 comunicada a la empresa reparadora; falta de formación a los inspectores sobre daños en bastidores de este tipo de vagones; proceso tecnológico del PTA de Rēzekne sin requisitos para inspección exterior de la parte central de las vigas del bastidor.",
+ "recomendaciones": [
+  "Recomendación 2021-4: Que el administrador de la infraestructura ferroviaria introduzca modificaciones en los procesos tecnológicos de trabajo de todos los PTA, garantizando la inspección desde el exterior de la parte central de las vigas laterales del bastidor de los vagones-plataforma.",
+  "Recomendación 2021-5: Que el administrador de la infraestructura ferroviaria, al realizar formaciones técnicas e instrucciones al personal de los PTA, trate los daños en los bastidores de los vagones-plataforma del tipo 13-7024 y los métodos para detectarlos.",
+  "Recomendación 2021-6: Que el propietario del vagón, al organizar la reparación programada de las plataformas del tipo 13-7024, prevea el refuerzo de la zona de unión entre el ala y el patín inferior de la viga lateral del bastidor, independientemente de la existencia de grietas, tomando como base las recomendaciones de las instrucciones TU 25000.00042 de PAO \"Fábrica de Construcción de Vagones de Krjukova\"."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-04-02",
+ "titulo_erail": "Rolling stock events, 02-04-20, Riga, Republic of Latvia (Latvia)",
+ "ubicacion_erail": "Riga, Republic of Latvia",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.9046971,
+ "lng": 24.2110939,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Šķirotava",
+ "estacion": "Šķirotava"
+}

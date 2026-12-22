@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-240713-200514-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_240713_200514_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0054/2013",
+ "titulo": "Accidente grave en las proximidades de la estación de Santiago de Compostela (A Coruña), curva de Angrois, 24.07.2013",
+ "fecha_suceso": "2013-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Santiago de Compostela",
+  "provincia": "A Coruña",
+  "pk": "85,0",
+  "linea": "Madrid–Ferrol",
+  "texto": "Curva de Angrois, línea 082 Bifurcación Coto da Torre - Bifurcación A Grandeira, pk 85,0"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 24 de julio de 2013 se produjo un descarrilamiento del tren Alvia serie S-730 que realizaba el trayecto Madrid–Finisterre en las proximidades de la estación de Santiago de Compostela (A Coruña). El descarrilamiento tuvo lugar en la curva de Angrois, en el kilómetro 85,0 de la línea 082 (bifurcación Coto da Torre – Bifurcación A Grandeira). El informe fue elaborado por la Comisión de Investigación de Accidentes Ferroviarios (CIAF) dependiente del Ministerio de Fomento.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-07-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

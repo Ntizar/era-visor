@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-zz-esk-l-pa-hl-n-06-01-18",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/ZZ Česká Lípa hl. n 06-01-18.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-51/2018/DI",
+ "titulo": "Colisión del tren Sv 6095 con una maniobra y consiguiente descarrilamiento en la estación de Česká Lípa hlavní nádraží",
+ "fecha_suceso": "2018-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Česká Lípa hlavní nádraží",
+  "provincia": null,
+  "pk": "45,243",
+  "linea": "Česká Lípa hlavní nádraží – Jedlová",
+  "texto": "Señal de maniobras Se16, pk 45,255; lugar de la colisión en el ámbito de la aguja n.º 22b, pk 45,243"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "Una maniobra de maniobras circuló más allá de la señal Se16 que prohibía la circulación, deteniéndose en el itinerario establecido para el tren Sv 6095. El tren Sv 6095 colisionó con la maniobra, produciéndose el descarrilamiento del coche motor del tren. No hubo lesionados. El daño total ascendió a 3 365 233 Kč.",
+ "causa_directa": "El incumplimiento de la señal que prohibía la maniobra en la señal Se16 por parte del maquinista del equipo de maniobras.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del operador ferroviario y del gestor de la infraestructura para la realización de maniobras por parte del maquinista de la unidad de maniobra. Factores contribuyentes: encendido no autorizado de la señal «Maniobra permitida» en la señal Se20 por parte del jefe de estación sin autorización previa; puesta en movimiento no autorizada de la unidad de maniobra sin autorización ni información al jefe de estación. Factor contribuyente a la colisión: no uso de la función Parada general del dispositivo de radio TRS por parte del jefe de estación.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Organismo Nacional de Seguridad): centrarse en el cumplimiento de las normas establecidas para la organización y realización de maniobras, incluida la comunicación radio entre los distintos empleados implicados, así como en la actividad de control de los gestores de infraestructura y de los operadores ferroviarios en este ámbito.",
+  "A la Autoridad Ferroviaria (Organismo Nacional de Seguridad): garantizar el aumento de la actividad de control relativa al cumplimiento de las normas establecidas para la organización y realización de maniobras, incluida la comunicación radio, por parte de los gestores de infraestructura y de los transportistas implicados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6767569,
+ "lng": 14.5327468,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Česká Lípa hlavní nádraží",
+ "estacion": "Česká Lípa hlavní nádraží"
+}

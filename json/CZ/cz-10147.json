@@ -1,0 +1,45 @@
+{
+ "id": "cz-10147",
+ "pais": "CZ",
+ "erail_id": "CZ-10147",
+ "md_es": "md-es/CZ/2021/CZ-10147 - Investigation_report_Telc_-_Sedlejov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3249/2021/DI",
+ "titulo": "Colisión del tren Sp 1901 con un camión en el paso a nivel P6433 entre las estaciones Sedlejov y Telč",
+ "fecha_suceso": "2021-10-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sedlejov",
+  "provincia": null,
+  "pk": "18,495",
+  "linea": "Slavonice – Kostelec u Jihlavy",
+  "texto": "vía férrea de categoría regional entre las estaciones Sedlejov y Telč, paso a nivel P6433 en el pk 18,495"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 28 de octubre de 2021 a las 7:23 h, el tren regional de pasajeros Sp 1901 colisionó con un camión en el paso a nivel P6433 entre las estaciones Sedlejov y Telč, en la línea Slavonice – Kostelec u Jihlavy. El camión entró no autorizada en el paso a nivel cuando el tren se aproximaba, sin que su conductor se asegurara de que podía cruzarlo de forma segura. El resultado fue un fallecido y daños materiales por un total de 820 000 Kč.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P6433 en el momento en que se aproximaba el tren Sp 1901, causada por la actuación del conductor del camión, que no se comprobó si podía cruzar el paso a nivel de forma segura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Drážní úřad (autoridad nacional de seguridad): adoptar medidas para aumentar de inmediato la percepción de la señalización vertical de tráfico por parte de los usuarios de la vía pública en los pasos a nivel P6433 y P6434, mediante la adición de un fondo retroreflectante amarillo-verde a las señales A32a «Cruz de aviso» y P6 «Alto, ceda el paso», y complementar adecuadamente la señalización horizontal de tráfico."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-10-28",
+ "titulo_erail": "Level crossing accident, 28-10-21, open line between Telč and Sedlejov stations (Czech Republic) ",
+ "ubicacion_erail": "Open line between Sedlejov and Telč stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2246863,
+ "lng": 15.4958957,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sedlejov",
+ "estacion": "Sedlejov"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "ie-3314",
+ "pais": "IE",
+ "erail_id": "IE-3314",
+ "md_es": "md-es/IE/2014/IE 12.02.2014 R2015001.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-001",
+ "titulo": "Furgoneta de An Post golpeada por un tren en el paso a nivel de Corraun, Condado de Mayo, Irlanda",
+ "fecha_suceso": "2014-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Mayo",
+  "pk": null,
+  "linea": "Ballina–Manulla Junction",
+  "texto": "Paso a nivel XX024 de Corraun, sentido Ballina a Manulla Junction"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "An Post"
+ ],
+ "resumen": "Una furgoneta de An Post atravesó el paso a nivel de Corraun con las barreras aseguradas en posición abierta y fue golpeada por un tren de pasajeros de Iarnród Éireann que realizaba el servicio de las 09:35 desde Ballina hasta Manulla Junction. La furgoneta fue lanzada hacia la zanja de drenaje adyacente. El conductor, que viajaba solo, sufrió heridas graves y fue trasladado al Hospital General de Mayo, Castlebar. Las barreras estaban abiertas porque usuarios locales las ataban habitualmente en esa posición.",
+ "causa_directa": "La furgoneta de An Post no se detuvo como era obligatorio en el paso a nivel y entró en la trayectoria del tren que se aproximaba, con las barreras aseguradas en posición abierta.",
+ "causas_sistemicas": "Uso indebido habitual del paso a nivel por parte de usuarios locales que ataban las barreras en posición abierta. IÉ no adoptó suficientes medidas para prevenir este uso indebido a pesar de una recomendación de seguridad de la RAIU emitida en 2009 y reiterada en 2011.",
+ "recomendaciones": [
+  "IÉ debe considerar opciones para mejorar el paso a nivel y minimizar la acción directa por parte de los usuarios.",
+  "IÉ debe llevar a cabo una revisión completa de los pasos a nivel de manejo manual conocidos con uso indebido en vías públicas y privadas, y mejorar el paso a nivel o introducir medidas para minimizar su uso indebido.",
+  "IÉ debe asegurar que, cuando exista una Línea de Decisión en un paso a nivel, el propósito de dicha Línea de Decisión se comunique adecuadamente a los usuarios del paso a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-02-12",
+ "titulo_erail": "Level crossing accident, 12-02-14, Level Crossing Accident at XX024 151.4 MP Ballina Branch Corraun (Ireland)",
+ "ubicacion_erail": "Level Crossing Accident at XX024 151.4 MP Ballina Branch Corraun",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

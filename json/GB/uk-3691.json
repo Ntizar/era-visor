@@ -1,0 +1,52 @@
+{
+ "id": "uk-3691",
+ "pais": "GB",
+ "erail_id": "UK-3691",
+ "md_es": "md-es/UK/2014/UK 02.04.2014 Angerstein.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2015",
+ "titulo": "Descarrilamiento de un tren de mercancías en Angerstein Junction, cerca de Charlton (Londres)",
+ "fecha_suceso": "2014-04-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Charlton",
+  "provincia": "sureste de Londres",
+  "pk": null,
+  "linea": "North Kent (Blackheath–Charlton)",
+  "texto": "Angerstein Junction, 8 millas 46 eslabones desde Charing Cross; descarrilamiento dentro de las agujas de guarda curvas 851A, unos 50 m antes de la unión del ramal de los apartaderos de Angerstein Wharf con las líneas de North Kent"
+ },
+ "entidades": [
+  "Network Rail",
+  "Aggregate Industries",
+  "RSSB",
+  "ORR"
+ ],
+ "resumen": "Hacia las 12:15 del miércoles 2 de abril de 2014, dos vagones de un tren de mercancías nominalmente vacío descarrilaron al salir de los apartaderos de Angerstein Wharf hacia las líneas de circulación en Angerstein Junction, cerca de Charlton, en el sureste de Londres. Los vagones descarrilados fueron arrastrados a través de la bifurcación y el tren se detuvo tras unos 180 metros, con dos vagones obstruyendo parcialmente la línea de North Kent utilizada por los trenes en sentido contrario. No se vieron implicados otros trenes y nadie resultó herido, pero se produjeron daños significativos en la infraestructura ferroviaria. El descarrilamiento se produjo por trepamiento de pestaña de la rueda delantera derecha de uno de los vagones sobre el raíl exterior de un tramo curvo, debido a una carga insuficiente en esa rueda.",
+ "causa_directa": "La rueda delantera derecha de uno de los vagones soportaba una carga insuficiente para evitar que trepara sobre el raíl exterior en un tramo curvo de vía. Esa descarga de rueda resultó de la combinación de un defecto de vía (alabeo), una carga residual distribuida de forma desigual en el vagón y una distribución de carga desigual asociada a un bogie torcido.",
+ "causas_sistemicas": "Los procedimientos de descarga se habían desarrollado sin reconocer el riesgo de descarrilamiento asociado al transporte de cargas relativamente pequeñas pero significativamente desequilibradas: unas 13 toneladas de roca finamente triturada adheridas al lateral del vagón no fueron evacuadas. El caso ilustra el riesgo de descarrilamiento que surge al operar vagones imperfectos sobre vías imperfectas cuando tanto el vagón como la vía cumplen las normas ferroviarias pertinentes; el alabeo de vía estaba dentro de los límites que permiten la circulación, requiriendo solo actuación de mantenimiento en 7 días.",
+ "recomendaciones": [
+  "Aggregate Industries: mejorar los procedimientos de descarga de la carga de los vagones para evitar cargas residuales desequilibradas.",
+  "RSSB: mitigar los riesgos asociados a vagones imperfectos que transportan cargas distribuidas de forma desigual sobre vías imperfectas (dos recomendaciones).",
+  "Network Rail: controlar adecuadamente el riesgo de descarrilamiento en apartaderos donde los vehículos descarrilados pueden afectar a las líneas de circulación.",
+  "Network Rail: proporcionar a los operadores de vagones información sobre defectos de los vagones recopilada por equipos junto a la vía.",
+  "Network Rail: estudiar posibles modificaciones al método de recopilación de datos de torsión (alabeo) de la vía para reflejar el efecto de este defecto en el material rodante moderno.",
+  "Recomendación de Seguridad Urgente (28/07/2014) a operadores y propietarios de vagones tolva, junto con operadores de terminales: reevaluar el riesgo de descarrilamiento por carga residual desequilibrada e implantar medidas de mitigación, evitando la acumulación excesiva de material no descargado y comprobando los vagones antes de su puesta en servicio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye una Recomendación de Seguridad Urgente emitida el 28 de julio de 2014 (nº de informe de incidente 714). Se menciona un programa intersectorial ya iniciado por la ORR tras investigaciones anteriores de la RAIB sobre riesgos de descarrilamiento con vagones y vías imperfectos pero conformes a las normas.",
+ "fecha": "2014-04-02",
+ "titulo_erail": "Train derailment, 02-04-14, Angerstein Junction (United Kingdom)",
+ "ubicacion_erail": "Angerstein Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4868675,
+ "lng": 0.0314121,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Charlton",
+ "estacion": "Charlton"
+}

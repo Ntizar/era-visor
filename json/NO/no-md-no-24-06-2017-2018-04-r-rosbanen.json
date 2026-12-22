@@ -1,0 +1,45 @@
+{
+ "id": "no-md-no-24-06-2017-2018-04-r-rosbanen",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2017/NO 24.06.2017 2018-04 RÃ¸rosbanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/04",
+ "titulo": "Colisiones en pasos a nivel sin protección de la línea de Røros en Kroken (24/06/2017) y Auma (05/07/2017)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Opphus",
+  "provincia": null,
+  "pk": "217,246",
+  "linea": "Línea de Røros",
+  "texto": "Paso a nivel de Kroken VB, pk 217,246, ~4 km al norte de Opphus; paso a nivel de O.M. Strømsøyen, ~1 km al sur de Auma"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "NSB AS"
+ ],
+ "resumen": "El 24 de junio de 2017 el tren 2388 colisionó con un turismo en el paso a nivel sin protección de Kroken VB, falleciendo el conductor. El 5 de julio de 2017 el tren 2384 colisionó con otro turismo en el paso a nivel sin protección de O.M. Strømsøyen; el conductor falleció dos días después. Ambos pasos a nivel estaban en buen estado técnico y conformes a la normativa, pero carecían de barreras activas de seguridad. La comisión optó por una investigación conjunta al compartir ambos pasos a nivel la línea de Røros, condición de privados y ausencia de protección.",
+ "causa_directa": "Los conductores no detectaron a tiempo la aproximación del tren y cruzaron el paso a nivel. En Kroken el conductor retrocedió tras percatarse del tren, resultando herido de forma mortal fuera del vehículo.",
+ "causas_sistemicas": "La seguridad en pasos a nivel sin protección depende exclusivamente de que los usuarios detecten el tren a tiempo. La percepción, comprensión y comportamiento humano varían y pueden fallar. Los coches modernos están bien insonorizados, dificultando oír la señal acústica del tren. Las señales pasivas (cartel de «pare, mire y escuche») no siempre atraen la atención suficiente. Los fondos para supresión y renovación de pasos a nivel han sido insuficientes.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2018/07T: La Autoridad Ferroviaria Noruega debe solicitar a Bane NOR SF que evalúe barreras más adecuadas para atraer la atención de los usuarios de la vía en pasos a nivel sin instalaciones de protección."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.3317524,
+ "lng": 11.2606781,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Opphus",
+ "estacion": "Opphus"
+}

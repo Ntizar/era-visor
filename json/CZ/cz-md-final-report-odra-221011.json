@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-final-report-odra-221011",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_report_Odra-221011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3174/2011/DI",
+ "titulo": "Circulación no autorizada del tren Os 3428 más allá de la señal principal 2VL en la desviación Odra, colisión con tope y descarrilamiento",
+ "fecha_suceso": "2011-10-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Odra",
+  "provincia": null,
+  "pk": "37.268",
+  "linea": "Ostrava-Kunčice – Ostrava-Svinov",
+  "texto": "Desviación Odra, pk 37.268, señal principal (de entrada) 2VL"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 3428 superó la señal principal (de entrada) 2VL de la desviación Odra mostrando aspecto rojo, circulando de forma no autorizada. El tren colisionó con el tope de maniobra y todos los vehículos descarrilaron. Hubo 7 heridos (6 pasajeros y el maquinista). El coste total fue de 10 649 688 CZK.",
+ "causa_directa": "El maquinista del tren Os 3428 no respetó la señal «Alto» de la señal principal (de entrada) 2VL de la sección Odra, error humano.",
+ "causas_sistemicas": "Error del maquinista consistente en la priorización de la manipulación del sistema de información del DV y del envío de un mensaje de texto SMS de carácter privado desde el teléfono móvil de servicio, por encima de la observación de la vía y la actuación conforme a los hechos constatados. Ausencia de medios técnicos de seguridad que impidieran la circulación no autorizada más allá de la señal principal.",
+ "recomendaciones": [
+  "Dirigida al gestor de infraestructura Správa železniční dopravní cesty, s.o.: acelerar la implantación del ETCS en las líneas principales y regionales.",
+  "Dirigida al gestor de infraestructura: en los tramos donde a largo plazo no se vaya a implantar el ETCS, instalar un dispositivo técnico de parada de emergencia activado automáticamente ante la circulación no autorizada más allá de la señal principal.",
+  "Dirigida al operador ferroviario České dráhy, a.s.: acelerar la instalación de los componentes móviles del ETCS en los vehículos ferroviarios para aprovechar plenamente toda la funcionalidad del sistema cuando la infraestructura esté preparada.",
+  "Dirigida a la Autoridad Ferroviaria (NSA): adoptar medidas propias para garantizar la realización de las recomendaciones anteriores."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

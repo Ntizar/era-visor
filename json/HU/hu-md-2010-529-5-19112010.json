@@ -1,0 +1,44 @@
+{
+ "id": "hu-md-2010-529-5-19112010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-529-5-19112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-529-5",
+ "titulo": "Incendio en el cuadro eléctrico de la motora MX/A 1101 del tren 4788 en la estación de paso Rómaifürdő (HÉV de Budapest)",
+ "fecha_suceso": "2010-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Rómaifürdő",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea suburbana n.º 250",
+  "texto": "Estación de paso Rómaifürdő, aproximadamente 260 m antes de llegar a la parada, sentido desde Aquincum"
+ },
+ "entidades": [
+  "BKV Zrt."
+ ],
+ "resumen": "El 19 de noviembre de 2010 se produjo un incendio en el cuadro eléctrico n.º 2 de la cabina de conducción de la motora MX/A 1101, última unidad del tren regional de pasajeros n.º 4788, cuando este se aproximaba a la estación de paso Rómaifürdto en la línea suburbana n.º 250. El maquinista detuvo el tren junto al andén, evacuó a los 30 pasajeros e intentó extinguir el fuego con un extintor, sufriendo una leve intoxicación por humos. Los bomberos apagaron el incendio tras recibir la notificación inmediata del maquinista. El daño principal fue la quemadura del cuadro eléctrico n.º 2 y daños en la cabina del conductor.",
+ "causa_directa": "La rotura del tornillo de la base del resorte del conmutador de grupo n.º 6 del armario de equipos n.º 2 de la motora MX/A 1101. Un fragmento del tornillo roto cayó sobre los contactos de alta corriente del conmutador de dirección de marcha, provocando un cortocircuito y un arco eléctrico que incendió los aislamientos de los cables cercanos.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "BKV Zrt.: sustitución continua de los tornillos de resorte de los conmutadores de grupo tipo EMS 44 durante las grandes revisiones, pasando del tamaño M6 al M8 para aumentar la resistencia y reducir la probabilidad de rotura"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5761295,
+ "lng": 19.048643,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rómaifürdő",
+ "estacion": "Rómaifürdő"
+}

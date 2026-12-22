@@ -1,0 +1,42 @@
+{
+ "id": "de-md-nurnberg-stein-070809-0",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2009/Nurnberg-Stein-070809_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren de mercancías en el tramo Núremberg-Stein – Núremberg Rbf (Alemania)",
+ "fecha_suceso": "2009-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Núremberg-Stein",
+  "provincia": null,
+  "pk": "4,1",
+  "linea": "Núremberg Rbf – Núremberg-Stein (tramo 5951)",
+  "texto": "Km 4,1 del tramo 5951, vía principal Núremberg-Stein desvío – Hohen Marter, curva de radio 310 m"
+ },
+ "entidades": [
+  "DB Schenker Rail Deutschland AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 7 de agosto de 2009, el tren de mercancías FIR 51629 (Seelze – Núremberg Rbf), remolcado por la locomotora eléctrica 152 068 y compuesto por 24 vagones con un peso total de 1483 toneladas, descarriló en una curva de radio 310 m en el tramo Núremberg-Stein – Núremberg Rangierbahnhof. Se descarrilaron los vagones 6 a 18, produciéndose una separación entre los vagones 6 y 7. Los daños materiales se estimaron en aproximadamente 632.609 €. No hubo heridos. La causa fue un ensanchamiento de la vía provocado por la capacidad insuficiente de mantenimiento de la vía, debido a tornillos ausentes, rotos o insuficientemente apretados.",
+ "causa_directa": "Ensanchamiento de la vía bajo las ruedas rodantes, provocado por una capacidad insuficiente de mantenimiento de la vía causada por la ausencia de tornillos de las traviesas, así como por tornillos rotos o insuficientemente apretados.",
+ "causas_sistemicas": "Deterioro biológico avanzado de las intercapas de madera de álamo que impedía la correcta sujeción del pequeño ferreaje de vía. Los métodos de inspección vigentes (inspección visual durante recorridos y tren de medición de vía) no fueron adecuados para detectar tornillos de traviesa con fisuración avanzada o cortados, ni el estado de apriete insuficiente de los tornillos de gancho. Las normas de inspección (Ril 821.xxxx) resultaban limitadas para estos defectos bajo ciertas condiciones límite. Posible mantenimiento negligente, al no poder acreditarse la realización de dos recorridos de inspección de vía.",
+ "recomendaciones": [
+  "Adaptar y ampliar sin demora el conjunto de normas técnicas de infraestructura de DB Netz AG en lo relativo a la inspección de instalaciones de vía y agujas del tipo de estructura de vía K-54-B58. Destinatario: DB Netz AG.",
+  "Establecer un intervalo de inspección escalonado para la investigación de la tensión de los elementos de fijación en vías y agujas, teniendo en cuenta velocidad/carga de línea y posiciones expuestas (curvas estrechas, traviesas de madera antiguas, tipos de estructura con fijación indirecta). Destinatario: DB Netz AG.",
+  "Establecer un método de ensayo para controlar el estado de tensión de los elementos de fijación, así como las magnitudes de ensayo correspondientes (p. ej., medición mediante llave dinamométrica). Destinatario: DB Netz AG."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-08-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "pl-6208",
+ "pais": "PL",
+ "erail_id": "PL-6208",
+ "md_es": "md-es/PL/2020/PL-6208 - Czerwonak final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK.4631.2.2020",
+ "titulo": "Colisión entre camión con remolque y tren de pasajeros en paso a nivel cat. D en tramo Czerwonak–Bolechowo, línea 356",
+ "fecha_suceso": "2020-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "7,765",
+  "linea": "356 Poznań Wschód – Bydgoszcz Główna",
+  "texto": "Paso a nivel ferroviario-carretero de categoría «D» en la vía nº 1, tramo Czerwonak - Bolechowo"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Arriva RP",
+  "PKP S.A."
+ ],
+ "resumen": "El 17 de febrero de 2020 a las 19:34, un camión con remolque entró en el paso a nivel ferroviario-carretero de categoría «D» situado en el pk 7,765 de la línea 356 Poznań Wschód – Bydgoszcz Główna, directamente ante el tren de pasajeros nº 77486/7 que se aproximaba, embistiéndolo el vehículo ferroviario. El conductor del camión no guardó especial precaución ni comprobó si se aproximaba un tren, además de no cumplir las señales B-20 «STOP», G-3 y las señales horizontales P-12 y P-16. Se determinó que existían pendientes incorrectas en la vía de acceso y visibilidad insuficiente desde el lado derecho del paso a nivel, habiéndose producido previamente cuatro accidentes en dicho cruce entre 2012 y 2020 sin que se adoptaran medidas correctoras eficaces.",
+ "causa_directa": "La entrada de un camión con remolque en el paso a nivel ferroviario-carretero directamente ante el tren de pasajeros nº 77486/7 que se aproximaba, lo que dio lugar a que el vehículo ferroviario embistiera dicho camión.",
+ "causas_sistemicas": "El no haber implantado por parte del gestor de la infraestructura ferroviaria acciones correctoras y preventivas eficaces en el marco del sistema de gestión de la seguridad (SMS), en colaboración con el gestor de la carretera, tras la producción de cuatro accidentes en el paso a nivel analizado entre los años 2012 y 2020, en una situación de pendientes incorrectas de la vía de acceso a ambos lados del paso a nivel y de falta de la visibilidad requerida del paso a nivel desde la vía de acceso del lado derecho.",
+ "recomendaciones": [
+  "Recomendación 1: El gestor de la vía y el Ayuntamiento de Gmina Czerwonak, de acuerdo con PKP Polskie Linie Kolejowe S.A., elaborarán el concepto de construcción de una vía pública a lo largo de la línea ferroviaria que canalizaría el tráfico de los pasos a nivel cat. D en el pk 7,018, 7,483 y 7,765 a un único paso a nivel de categoría superior. Destinatario: Ayuntamiento de Gmina Czerwonak.",
+  "Recomendación 2: El gestor de la vía y el Ayuntamiento de Gmina Czerwonak establecerán actuaciones para garantizar la eliminación inmediata de las anomalías comunicadas por PKP Polskie Linie Kolejowe S.A. derivadas de inspecciones y ensayos diagnósticos de los pasos a nivel. Destinatario: Ayuntamiento de Gmina Czerwonak.",
+  "Recomendación 3: PKP Polskie Linie Kolejowe S.A. incluirá como obligatorio en la inspección y ensayos diagnósticos de pasos a nivel la verificación de la conformidad de pendientes de rasante de vías de acceso, la visibilidad del paso a nivel desde las vías de acceso y la vigencia de la ficha del paso a nivel. Destinatario: Presidente de la Oficina de Supervisión del Transporte Ferroviario.",
+  "Recomendación 4: PKP Polskie Linie Kolejowe S.A. mejorará la calidad de las recepciones finales de actuaciones de inversión, incluida la garantía de conformidad técnica de los pasos a nivel recibidos. Destinatario: Presidente de la Oficina de Supervisión del Transporte Ferroviario.",
+  "Recomendación 5: PKP Polskie Linie Kolejowe S.A. mejorará la eficacia del seguimiento y análisis de riesgos de seguridad en pasos a nivel, la eficiencia de los procedimientos SMS PW-01 y PD-05, y completará el registro de riesgos con el incumplimiento de condiciones de visibilidad. Destinatario: Presidente de la Oficina de Supervisión del Transporte Ferroviario.",
+  "Recomendación 6: Arriva RP ejecutará la recomendación nº 4 del Informe PKBWK/01/2019, verificando los sistemas de registro de imagen instalados delante de los vehículos de tracción y garantizando la continuidad del registro incluso en caso de pérdida de alimentación externa. Destinatario: Presidente de la Oficina de Supervisión del Transporte Ferroviario.",
+  "Recomendación 7: PKP S.A. Sección de Gestión de Inmuebles de Poznań eliminará el estacionamiento de vehículos situado a la derecha del paso a nivel que limita la visibilidad para conductores y maquinistas. Destinatario: PKP S.A.",
+  "Recomendación 8: Los gestores de la infraestructura ferroviaria remitirán a los gestores de las vías de acceso información sobre anomalías detectadas, incluidas las relativas a señalización y organización del tráfico rodoviario, y solicitarán información sobre su eliminación. Destinatario: Presidente de la Oficina de Supervisión del Transporte Ferroviario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-17",
+ "titulo_erail": "Level crossing accident, 17-02-20, section Czerwonak - Bolechowo (Poland)",
+ "ubicacion_erail": "section Czerwonak - Bolechowo",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

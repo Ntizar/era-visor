@@ -1,0 +1,46 @@
+{
+ "id": "no-5179",
+ "pais": "NO",
+ "erail_id": "NO-5179",
+ "md_es": "md-es/NO/2016/NO 03.10.2016 2017-05 Bjerka Nordlandsbanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/05",
+ "titulo": "Colisión entre el tren 474 y un deslizamiento de piedras junto a la estación de Bjerka, línea de Nordland",
+ "fecha_suceso": "2016-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bjerka",
+  "provincia": null,
+  "pk": "472,4",
+  "linea": "Línea de Nordland",
+  "texto": "Pk 472,4 junto a la estación de Bjerka, dirección sur"
+ },
+ "entidades": [
+  "NSB AS",
+  "Bane NOR SF",
+  "Mantena AS"
+ ],
+ "resumen": "El 3 de octubre de 2016 sobre las 21:55 h, el tren de pasajeros 474 en dirección sur chocó contra bloques de roca desprendidos de una ladera y descarriló al norte de la estación de Bjerka en la línea de Nordland. El área había sido inspeccionada y protegida contra deslizamientos por Bane NOR, con clase de riesgo R1 y próxima inspección prevista para 2023. El desprendimiento se originó por el colapso de una grieta rellena de tierra detrás de los bloques asegurados con pernos de roca, posiblemente desencadenado por fuertes precipitaciones locales que lavaron el material de relleno. Se produjeron daños materiales importantes tanto en el tren como en la infraestructura.",
+ "causa_directa": "Desprendimiento de rocas provocado por el colapso de una grieta rellena de tierra detrás de los bloques de roca, inclinada hacia el trazado ferroviario. Factor desencadenante probable: fuertes precipitaciones locales que lavaron el material de relleno detrás y bajo el bloque de roca.",
+ "causas_sistemicas": "Los procedimientos de control establecidos no lograron detectar el aumento del riesgo de desprendimiento derivado de cambios climáticos y meteorológicos. Los conocimientos locales e históricos ya no son suficientes ante los nuevos patrones climáticos. Las fuertes lluvias torrenciales locales son difíciles de registrar y detectar con los medios disponibles.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2017/05T: La Autoridad Ferroviaria Noruega debe asegurarse de que Bane NOR SF desarrolle procedimientos y métodos suficientes para monitorizar la estabilidad de las laderas como consecuencia de los cambios en la situación climática y meteorológica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-03",
+ "titulo_erail": "Train derailment, 03-10-16, Bjerka station, Nordlandsbanen (Norway)",
+ "ubicacion_erail": "Bjerka station, Nordlandsbanen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 66.1499686,
+ "lng": 13.8321751,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bjerka",
+ "estacion": "Bjerka"
+}

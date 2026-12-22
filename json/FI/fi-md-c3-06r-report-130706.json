@@ -1,0 +1,39 @@
+{
+ "id": "fi-md-c3-06r-report-130706",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2006/C3-06R-Report-130706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C3/2006R",
+ "titulo": "Descarrilamiento de cinco vagones de mercancías entre Tuupovaara y Heinävaara (Finlandia) el 13.7.2006",
+ "fecha_suceso": "2006-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "658+440",
+  "linea": "Joensuu–Ilomantsi",
+  "texto": "Tramo de vía entre Tuupovaara y Heinävaara, pk 658+440, dirección Joensuu"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Ratahallintokeskus",
+  "Rautatievirasto"
+ ],
+ "resumen": "El tren de mercancías 4586, en ruta desde Tuupovaara hasta Joensuu con 15 vagones cargados de madera en bruto, descarriló el 13 de julio de 2006 a las 16:41 a unos 10 km de Tuupovaara. Los cinco últimos vagones se descarrilaron debido a una curva térmica que cedió bajo el tren. La vía se dañó en un tramo de 100 metros y los vagones fueron desguazados. No hubo daños personales.",
+ "causa_directa": "Formación de una curva térmica en la vía que cedió bajo el tren. La estructura de la vía era débil, compuesta por raíles ligeros, traviesas de madera y balasto de grava.",
+ "causas_sistemicas": "Estructura de vía débil (raíles ligeros, traviesas de madera, capa de balasto insuficiente). Desplazamiento de raíl que aumenta la tensión de compresión. Trabajos de mantenimiento recientes en la sección que debilitaron la estabilidad de la superestructura de la vía.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

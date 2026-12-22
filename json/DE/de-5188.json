@@ -1,0 +1,38 @@
+{
+ "id": "de-5188",
+ "pais": "DE",
+ "erail_id": "DE-5188",
+ "md_es": "md-es/DE/2016/DE-5188 - 209_Oberkochen_-_Koenigsbronn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-10/006-3323",
+ "titulo": "Colisión entre el IRE 3225 y un camión en el paso a nivel pk 11,2 entre Aalen y Ulm",
+ "fecha_suceso": "2016-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Oberkochen–Königsbronn",
+  "provincia": null,
+  "pk": "11,2",
+  "linea": "Aalen–Ulm (línea nº 4760)",
+  "texto": "Cruce a nivel (BÜ) pk 11,2, vía única no electrificada, sentido Aalen a Ulm"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB ZugBus Regionalverkehr Alb-Bodensee GmbH"
+ ],
+ "resumen": "El 21 de octubre de 2016, hacia las 09:16 h, el tren regional IRE 3225 (Aalen–Ulm Hbf) colisionó con un camión estacionado en el cruce a nivel pk 11,2. El conductor del camión, que realizaba obras de tendido de líneas eléctricas, había circulado por la zona de peligro del cruce a nivel para descargar material, ignorando las señales luminosas activadas. El conductor del tren inició una frenada de emergencia al percibir el obstáculo, pero la colisión se produjo a unos 106 km/h. El fallecimiento del conductor del camión y los heridos graves en el tren fueron las consecuencias principales.",
+ "causa_directa": "Conducta incorrecta del conductor del camión, que circuló por el carril contrario y atravesó la zona de peligro del cruce a nivel para realizar una maniobra de descarga mientras la instalación de seguridad (BÜSA) se activaba, incumpliendo el § 19 Abs. 2 y 3 de la StVO.",
+ "causas_sistemicas": "La obra de instalación de cables estrechaba el espacio de maniobra disponible e incentivó al conductor del camión a utilizar la zona de peligro del cruce a nivel para la descarga. El empresario debió adoptar medidas de protección conforme a DGUV 78 § 3 Abs. 1 antes de iniciar las labores de descarga.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-21",
+ "titulo_erail": "Level crossing accident, 21/10/2016, Oberkochen – Königsbronn",
+ "ubicacion_erail": "Oberkochen - Königsbronn",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

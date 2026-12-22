@@ -1,0 +1,42 @@
+{
+ "id": "bg-3631",
+ "pais": "BG",
+ "erail_id": "BG-3631",
+ "md_es": "md-es/BG/2014/FR_Derailment_28.03.2014_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de cinco vagones del tren de mercancías n.º 10530 en la estación de Todor Kableshkov (Bulgaria)",
+ "fecha_suceso": "2014-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Todor Kableshkov",
+  "provincia": "Plovdiv",
+  "pk": "146+535,54",
+  "linea": "Stamboliyski–Plovdiv",
+  "texto": "Tercera vía de recepción-expedición de la estación de Todor Kableshkov, pk 146+535,54, sentido Patio de clasificación de Plovdiv – Sofía"
+ },
+ "entidades": [
+  "BDZ – Cargo",
+  "Compañía Nacional de Infraestructura Ferroviaria (NRIC)"
+ ],
+ "resumen": "El 28/03/2014, el tren de mercancías n.º 10530, arrastrado por la locomotora eléctrica n.º 46033.7 y compuesto por 24 vagones cargados de carbón (briquetas), circulaba en tránsito por la tercera vía de la estación de Todor Kableshkov a 21 km/h cuando descarrilaron cinco vagones (del quinto al noveno), partiéndose el tren entre el quinto y el sexto vagón. El descarrilamiento fue provocado por la rotura transversal del hilo derecho del carril en el pk 146+535,54, causada por una quemadura de soldadura en la parte inferior del talón que generó un concentrador de tensiones. La circulación entre Plovdiv y Stamboliyski quedó interrumpida desde las 08:20 h del 28/03 hasta las 12:58 h del 29/03/2014.",
+ "causa_directa": "La destrucción transversal del hilo derecho del carril en el pk 146+535,54, producida en la parte inferior del talón debido a un concentrador de tensiones creado por una quemadura de soldadura. La ubicación del defecto en posición longitudinal libre entre traviesas permitió el desplazamiento espacial que provocó el descarrilamiento.",
+ "causas_sistemicas": "Desarrollo progresivo de grietas bajo impacto corrosivo de humedad y carga dinámica cíclica, no detectadas por los métodos de control no destructivo disponibles (equipo RDM-3 con capacidades técnicas limitadas que no permitían rastrear todo el perfil del carril). Aumento del tráfico ferroviario en la tercera vía que intensificó la carga dinámica sobre el carril con defecto preexistente.",
+ "recomendaciones": [
+  "Realizar un estudio para la adquisición de equipos de control no destructivo con mayor capacidad y funciones para lograr una detección más precisa de defectos en el perfil de los carriles, aparatos de cambio de vía y otros elementos de la vía (destinatario: SE NRIC, mediante orden de la Agencia Ejecutiva de la Administración Ferroviaria).",
+  "Que el Director General de SE NRIC ordene un mayor control y puntualidad en el trabajo del personal implicado en las pruebas de control no destructivo (NDT) de componentes soldados y elementos rehabilitados mediante revestimiento, así como el control no destructivo preventivo (NDC) de carriles y aparatos de cambio de vía (destinatario: Director General de SE NRIC).",
+  "En la ejecución de obras de construcción-reparación para la rehabilitación y modernización de la infraestructura ferroviaria, llevar a cabo un control continuo de la infraestructura y de las instalaciones temporales respecto a la calidad de los materiales destinados a ser reutilizados conforme a los requisitos normativos de mantenimiento de la vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-28",
+ "titulo_erail": "Train derailment, 28/03/2014, Todor Kableshkov station (Bulgaria)",
+ "ubicacion_erail": "Todor Kableshkov station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

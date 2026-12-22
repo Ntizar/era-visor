@@ -1,0 +1,46 @@
+{
+ "id": "hu-717",
+ "pais": "HU",
+ "erail_id": "HU-717",
+ "md_es": "md-es/HU/2009/2009-052-5-Rajka-04022009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-0052-5",
+ "titulo": "Descarrilamiento del último vagón del tren de mercancías n.º 45213 en la estación de Rajka (Hungría)",
+ "fecha_suceso": "2009-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rajka",
+  "provincia": null,
+  "pk": "1074+80",
+  "linea": "Budapest – Hegyeshalom – Rajka OH",
+  "texto": "Vía X de la estación de Rajka, al entrar desde el punto de desvío n.º 19 por curva de radio 300 m, pk 1074+80"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "ZSSK Cargo",
+  "MÁV Cargo"
+ ],
+ "resumen": "El 4 de febrero de 2009 a las 8:45, el último vagón del tren de mercancías internacional n.º 45213 procedente de Eslovaquia descarriló con sus cuatro ruedas al entrar en la vía X de la estación de Rajka (Hungría), tras pasar el punto de desvío n.º 19 a unos 9 km/h. El vagón transportaba azufre fundido y sufrió daños menores, al igual que la vía en un tramo de 40 m. No hubo lesiones personales. La inspección posterior detectó importantes defectos de ancho de vía en la vía X, con mediciones que superaban significativamente los límites prescritos.",
+ "causa_directa": "El estado deteriorado de la vía X y el valor del ancho de vía, que superaba significativamente el valor prescrito (hasta 33 mm de desviación sobre el límite de +15/-5 mm). La probabilidad del accidente se vio aumentada porque la carga sobre las ruedas del vagón superaba ligeramente el valor prescrito.",
+ "causas_sistemicas": "El grupo de vías utilizado para la recepción de trenes de mercancías en la estación se encontraba en un estado significativamente deteriorado. Se había realizado la inspección del estado de la vía y se detectaron deficiencias, pero no se procedió a la eliminación permanente de las mismas; solo se impuso una limitación de velocidad de 10 km/h, insuficiente para evitar accidentes.",
+ "recomendaciones": [
+  "El Vb no considera necesaria una recomendación de seguridad específica; señala que la ocurrencia de accidentes similares solo puede evitarse mediante la renovación o la exclusión del servicio de vías anticuadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-02-04",
+ "titulo_erail": "Train derailment, 04/02/2009, Line 1: Rajka station (Hungary)",
+ "ubicacion_erail": "Line 1: Rajka station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9947641,
+ "lng": 17.1922509,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rajka",
+ "estacion": "Rajka"
+}

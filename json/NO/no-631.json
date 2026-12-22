@@ -1,0 +1,41 @@
+{
+ "id": "no-631",
+ "pais": "NO",
+ "erail_id": "NO-631",
+ "md_es": "md-es/NO/2005/NO-631 - Temarapport-T-bane.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/01",
+ "titulo": "Informe temático sobre incendio y desarrollo de humo en el metro de Oslo (2005-2007)",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Metro de Oslo",
+  "texto": "Sistema de túneles del metro de Oslo, múltiples estaciones"
+ },
+ "entidades": [
+  "Oslo T-banedrift AS",
+  "Oslo Sporveier AS",
+  "Statens havarikommisjon for transport",
+  "Statens Jernbanetilsyn",
+  "Direktoratet for samfunnssikkerhet og beredskap"
+ ],
+ "resumen": "Informe temático basado en 49 avisos de incendios y desarrollos de humo en trenes del metro de Oslo entre enero de 2005 y enero de 2007. La investigación identificó causas comunes como mantenimiento deficiente y limpieza inadecuada de instalaciones eléctricas, etiquetado deficiente del equipamiento, fallos en aisladores y protecciones de la infraestructura eléctrica, y deficiencias en los programas de formación y ejercicios de evacuación. Se detectó que los puntos de mantenimiento críticos para la seguridad no fueron identificados ni categorizados como tales. Oslo T-banedrift implementó diversas medidas correctivas que redujeron el número de incendios y desarrollos de humo.",
+ "causa_directa": "La falta de calidad y la limpieza deficiente de las instalaciones eléctricas en los vagones del metro, junto con errores y defectos en la infraestructura e instalación de suministro de energía eléctrica (aisladores, protecciones o su ausencia), provocaron incendios y desarrollo de humo.",
+ "causas_sistemicas": "Los errores humanos fueron consecuencia de debilidades sistémicas derivadas de un sistema de gestión de seguridad imperfecto. Los puntos de mantenimiento críticos para la seguridad no fueron identificados ni priorizados como tales. La coordinación e intercambio de información entre actores falló en algunos casos. El diseño del cuadro de fusibles invitaba a acciones erróneas, especialmente en situaciones estresantes. La formación y los ejercicios de evacuación eran insuficientes.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Comisión optó por no emitir nuevas recomendaciones de seguridad basándose en la evolución positiva tras las medidas adoptadas por Oslo T-banedrift AS. Se listan recomendaciones anteriores de informes JB 2/2004, JB 7/2004 y JB 7/2005.",
+ "fecha": "2005-01-01",
+ "titulo_erail": "Fire in RS, 01/01/2005, open line, station and tunnel (Norway)",
+ "ubicacion_erail": "open line, station and tunnel",
+ "n_recomendaciones_erail": 9,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

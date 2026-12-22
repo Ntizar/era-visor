@@ -1,0 +1,47 @@
+{
+ "id": "fr-md-rapport-sevran-consultation-010212",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2012/Rapport_Sevran_Consultation-010212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEA-TT-2012-004",
+ "titulo": "Choque de una automotora contra un aislador de la catenaria el 1 de febrero de 2012 en Sevran (93)",
+ "fecha_suceso": "2012-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Sevran-Livry",
+  "provincia": "Seine-Saint-Denis",
+  "pk": "18,176",
+  "linea": "Crépy-en-Valois – Paris-Nord",
+  "texto": "Vía 2, poco antes de la estación de Sevran-Livry, en el seccionamiento eléctrico del km 18,176"
+ },
+ "entidades": [
+  "SNCF",
+  "BEA-TT"
+ ],
+ "resumen": "El 1 de febrero de 2012 a las 6h10, el tren de cercanías SNCF n.º 121508, circulando entre Crépy-en-Valois y Paris-Nord, impactó con un aislador de cerámica procedente de la catenaria que pendía sobre la vía a la altura de las ventanillas de la cabina de conducción, poco antes de la estación de Sevran-Livry. El aislador atravesó la ventanilla frontal izquierda de la cabina y lesionó gravemente al maquinista, que perdió la consciencia. La rotura del aislador fue causada por un defecto de fabricación de la cerámica con porosidades que favorecieron el desarrollo de grietas y redujeron progresivamente su resistencia mecánica.",
+ "causa_directa": "Rotura del aislador de anclaje del cable portador de la catenaria situado en el seccionamiento eléctrico del km 18,176, consecuencia de un defecto de fabricación de la cerámica del aislador que se traducía en la presencia de porosidades que favorecieron el desarrollo de grietas y redujeron progresivamente su resistencia mecánica.",
+ "causas_sistemicas": "Defecto de fabricación no detectado en los aisladores de cerámica; debilitamiento del acristalamiento frontal por bajas temperaturas que impidió absorber adecuadamente la energía del impacto; falta de conocimiento preciso sobre la variabilidad de la resistencia al impacto de los vidrios ferroviarios laminados en función de la temperatura.",
+ "recomendaciones": [
+  "R1: Asegurar el seguimiento de la resistencia en el tiempo de los aisladores de cerámica de la catenaria (destinatario: gestor de infraestructura / SNCF).",
+  "R2: Inventariar las características de los parabrisas y desempañadores del material rodante; para materiales con parabrisas que no cumplan la norma EN 15152 o NF F 15-818, estudiar la mejora de la protección en tiempo frío contra la penetración de proyectiles (destinatario: empresas ferroviarias autorizadas a circular en la red ferroviaria nacional).",
+  "R3: Velar por que las evoluciones de la norma europea EN 15152 tengan en cuenta la variabilidad de la resistencia de los vidrios a los impactos en función de la temperatura y garanticen la protección de los conductores en todo el abanico de temperaturas, incluido en tiempo negativo (destinatario: Oficina de Normalización Ferroviaria; SNCF, Saint-Gobain y AGC Glass)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9362609,
+ "lng": 2.5347184,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sevran Livry",
+ "estacion": "Sevran Livry"
+}

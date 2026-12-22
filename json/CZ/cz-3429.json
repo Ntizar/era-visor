@@ -1,0 +1,46 @@
+{
+ "id": "cz-3429",
+ "pais": "CZ",
+ "erail_id": "CZ-3429",
+ "md_es": "md-es/CZ/2014/ZZ_DP_Ostrava_10.03.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-691/2014/DI",
+ "titulo": "Colisión de tranvía-tren línea 14 en maniobras con tranvía-tren detenido en parada «Nová huť jižní brána», Ostrava",
+ "fecha_suceso": "2014-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Nová huť jižní brána",
+  "provincia": "Ostrava",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía tranviaria Dopravní podnik Ostrava a. s., espacio de la parada «Nová huť jižní brána», Ostrava"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s."
+ ],
+ "resumen": "Durante una maniobra en la dársena de la parada «Nová huť jižní brána» en Ostrava, el tranvía-tren de la línea n.º 14, turno 11/112 (vehículo tipo T3SU – CS, n.º 902), colisionó con un tranvía-tren detenido de la línea n.º 4, turno 101. La causa inmediata fue el funcionamiento incorrecto de los contactos auxiliares del contactor de dirección «Z1», que impidió la activación del freno electrodinámico de servicio. La conductora no comprobó la función del freno tras cambiar de puesto de conducción y no pudo detener el vehículo antes de la colisión, que se produjo a 8,4 km/h. No hubo heridos; el daño material ascendió a 324 529 Kč.",
+ "causa_directa": "Funcionamiento incorrecto de los contactos auxiliares del contactor de dirección «Z1» del vehículo ferroviario tipo T3SU – CS, n.º de registro 902, del tranvía-tren de la línea n.º 14, turno 11/112, que tuvo como consecuencia la no puesta en funcionamiento del freno electrodinámico de servicio.",
+ "causas_sistemicas": "No imposición al conductor de la obligación de comprobar la función (efecto) del freno electrodinámico de servicio lo antes posible tras la puesta en movimiento del vehículo, tras el cambio de puesto de conducción. El gestor DPO no explotó el transporte ferroviario conforme a las normas de explotación ni utilizó el vehículo en un estado técnico correspondiente a la aptitud aprobada.",
+ "recomendaciones": [
+  "A Dopravní podnik Ostrava, a. s.: incorporar en los procedimientos tecnológicos uniformes la obligación para los conductores de comprobar la función (efecto) del freno electrodinámico de servicio tras asumir la conducción, cambiar la composición o cambiar el puesto de conductor.",
+  "A Dopravní podnik Ostrava, a. s.: incorporar en el sistema de formación periódica de conductores un contenido centrado en la resolución de situaciones de crisis por comportamiento no estándar del vehículo, incluida la avería del freno electrodinámico de servicio.",
+  "A la autoridad administrativa ferroviaria del Ayuntamiento de Ostrava, a demás operadores de transporte tranviario y sus autoridades administrativas: adoptar medidas propias para la realización de las recomendaciones anteriores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-10",
+ "titulo_erail": "Trains collision, 10/03/2014, The City of Ostrava, Nova Hut (Czech Republic)",
+ "ubicacion_erail": "The City of Ostrava, Nova Hut",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7918209,
+ "lng": 18.299244,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nová huť jižní brána",
+ "estacion": "Nová huť jižní brána"
+}

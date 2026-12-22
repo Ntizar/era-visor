@@ -1,0 +1,43 @@
+{
+ "id": "de-md-de-10309-final-report-train-derailment-k-ln-eifeltor-2020090",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-10309 final report train derailment Köln-Eifeltor 20200905.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-09/004-3323",
+ "titulo": "Descarrilamiento del tren de mercancías GS 60711 en la estación Köln Eifeltor por bogí bloqueado en la aguja 12",
+ "fecha_suceso": "2020-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Köln Eifeltor",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oberhausen West – Andernach",
+  "texto": "Vía 11, aguja 12, sentido hacia Andernach"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Cargo AG"
+ ],
+ "resumen": "El 05.09.2020 hacia las 01:25 h, el tren de mercancías GS 60711, en circulación de Oberhausen West a Andernach, descarriló al pasar por la estación Köln Eifeltor con el coche 23 en la aguja 12. La causa fue un cambio material en los componentes de las cajas de pivote del bogí del coche 23, presumiblemente provocado por una circulación de corriente eléctrica, que soldó los componentes e impidió el movimiento de giro del bogie. Como factores favorecedores se identificaron la trazada admisible de curva y contracurva, los valores de tolerancia ajustados en el área de corazón/patín de la aguja 12, y la frenada de emergencia PZB que actuó sobre el bogí bloqueado. No hubo heridos ni fallecidos; los daños materiales se estimaron en 1.140.000 euros.",
+ "causa_directa": "Un cambio material en los componentes de las cajas de pivote del bogí del coche 23, presumiblemente provocado por una circulación de corriente eléctrica con aportación masiva de calor, soldó los componentes e impidió el movimiento de giro del bogie. Al pasar por la aguja 12, la combinación de la trazada, los ajustes de tolerancia y la frenada de emergencia condujo al descarrilamiento.",
+ "causas_sistemicas": "La aportación de energía masiva (presumiblemente por efecto de corriente eléctrica) se produjo entre la última revisión del taller (09.05.2019) y la fecha del suceso, sin que el sistema de mantenimiento pudiera detectarla. Los valores de tolerancia ajustados en el área de corazón/patín de la aguja 12, aunque dentro del margen admisible, redujeron la holgura de la rueda en el deflector de ruedas y aumentaron el desgaste. La aguja 12 se encontraba en una vía principal distinta, por lo que no existían resultados de inspección UT ni mediciones de geometría de vía ordinarias para esta instalación.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9080423,
+ "lng": 6.9314899,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Köln Eifeltor",
+ "estacion": "Köln Eifeltor"
+}

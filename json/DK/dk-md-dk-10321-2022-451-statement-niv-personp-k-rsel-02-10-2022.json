@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10321-2022-451-statement-niv-personp-k-rsel-02-10-2022",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10321 - 2022-451 Statement Nivå personpåkørsel (02-10-2022).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-451",
+ "titulo": "Atropello de persona por tren regional en Nivå, Dinamarca, el 02-10-2022",
+ "fecha_suceso": "2022-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Nivå",
+  "provincia": null,
+  "pk": null,
+  "linea": "Copenhague–Helsingør",
+  "texto": "Vía 1, a unos 900 m al norte del andén de la estación de Nivå, en dirección hacia Snekkersten"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Una persona fue atropellada y falleció al ser alcanzada por un tren regional de DSB (tren 52374) que circulaba de Copenhague a Helsingør, fuera de la estación de Nivå. El maquinista vio de repente a la persona entrar en la vía desde el lado derecho; aplicó la frenada de emergencia pero no pudo evitar el atropello. La persona era un hombre mayor con demencia que se había ausentado de Nivå Centeret. Se había recibido previamente una denuncia policial sobre su desaparición.",
+ "causa_directa": "Una persona entró repentinamente en la vía 1 a unos 900 m de la estación de Nivå, sin que el maquinista pudiera evitar el atropello pese a aplicar la frenada de emergencia.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al considerar que no conducirían a recomendaciones de seguridad preventivas.",
+ "fecha": "2022-10-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.9334337,
+ "lng": 12.5062517,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nivå",
+ "estacion": "Nivå"
+}

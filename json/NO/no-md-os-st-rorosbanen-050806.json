@@ -1,0 +1,46 @@
+{
+ "id": "no-md-os-st-rorosbanen-050806",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Os st Rorosbanen-050806.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/04",
+ "titulo": "Colisión de puertas de vagones con andén en estación de Os, línea de Røros (Noruega)",
+ "fecha_suceso": "2006-08-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Os",
+  "provincia": null,
+  "pk": "384,890",
+  "linea": "Línea de Røros",
+  "texto": "Vía 1 (vía de desvío) de la estación de Os"
+ },
+ "entidades": [
+  "NSB",
+  "Jernbaneverket"
+ ],
+ "resumen": "El tren chárter 1252, operado por NSB con una locomotora Di4 y 15 vagones B5, transportaba unos 900 pasajeros desde Røros hasta Stavanger. Al pasar por la estación de Os en la línea de Røros por la vía 1, las puertas de algunos vagones golpearon el borde del andén, causando daños en 5 puertas y varias ventanas rotas. No hubo heridos. El andén presentaba daños por helada/asentamiento con alturas superiores al estándar (hasta 410 mm frente a los 350 mm previstos). Solo resultaron dañados los vagones B5 serie 1 con puertas Wegmann, que tienen un brazo guía modificado que los sitúa 70-80 mm más bajos que la serie 2.",
+ "causa_directa": "La combinación de una altura excesiva del andén debida a asentamiento/helada (hasta 410 mm frente al estándar de 350 mm), un posible hundimiento del lecho de la vía cerca del pk 384,890, y el hecho de que los vagones B5 serie 1 con puertas Wegmann están modificados y son 70-80 mm más bajos que los de la serie 2, provocó que las puertas engancharan el borde del andén.",
+ "causas_sistemicas": "Notificación tardía del suceso a la comisión de investigación (dos días después). Documentación de planos de los vagones difícil de obtener. Falta de inspección post-suceso por personal cualificado antes de reanudar la circulación. Posible falta de verificación de que los vagones B5 serie 1 cumplan el perfil tras la modificación de puertas. Mediciones de perfil realizadas solo en vía principal, no en vías de desvío. Mala correspondencia entre normativa y documentación sobre mediciones de control. Presencia de perfiles en ángulo en el borde del andén que pueden desprenderse y dañar pasajeros.",
+ "recomendaciones": [
+  "JB núm. 2007/09T: A la Autoridad Ferroviaria Estatal que valore solicitar a Jernbaneverket que mejore sus procedimientos para garantizar que la infraestructura se encuentre dentro de los perfiles establecidos para las distintas líneas ferroviarias.",
+  "JB núm. 2007/10T: A la Autoridad Ferroviaria Estatal que valore imponer a Jernbaneverket la realización de una evaluación de seguridad de las estaciones con la misma construcción de andén que la de la estación de Os."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-08-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.4974009,
+ "lng": 11.2271016,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Os",
+ "estacion": "Os"
+}

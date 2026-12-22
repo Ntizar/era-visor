@@ -1,0 +1,46 @@
+{
+ "id": "no-md-no-17-10-2013-2014-06-m-rdalen",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2013/NO 17.10.2013 2014_06_Mårdalen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2014/06",
+ "titulo": "Atropellamiento mortal de un peatón en la parada Mårdalen de Bybanen, Bergen, el 17 de octubre de 2013",
+ "fecha_suceso": "2013-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Mårdalen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bybanen Bergen",
+  "texto": "Parada Mårdalen, vía derecha dirección Lagunen-centro, cerca de la salida de un túnel en curva"
+ },
+ "entidades": [
+  "Bybanen AS",
+  "Fjord1Partner (Keolis Norge AS)",
+  "Stadler Pankow"
+ ],
+ "resumen": "El 17 de octubre de 2013, un peatón fue atropellado y falleció en la parada Mårdalen del tranvía ligero Bybanen en Bergen. La persona cruzaba las vías fuera del paso de peatones para alcanzar el andén opuesto, presumiblemente con la atención fija en el tranvía estacionado en ese andén que utilizaba a diario para ir al trabajo, y no detectó el tranvía que se aproximaba desde la izquierda. Las paradas de Bybanen carecen de barreras físicas significativas y de sistemas técnicos de aviso de llegada de tranvías, dependiendo únicamente de la señal sonora del vehículo.",
+ "causa_directa": "La víctima no detectó el tranvía que se aproximaba a la parada porque tenía la atención dirigida al tranvía estacionado en el andén opuesto, y comenzó a cruzar la vía fuera del paso de peatones habilitado.",
+ "causas_sistemicas": "Las paradas de Bybanen priorizan la apertura y accesibilidad visual con escaso uso de barreras físicas (vallas guía, barandillas). No existen sistemas técnicos de aviso de aproximación de tranvías más allá de la campana del propio vehículo. El diseño de la parada en curva con salida de túnel limita la visibilidad del tranvía antes de entrar. La superficie de césped invita a cruzar fuera de los pasos de peatones marcados.",
+ "recomendaciones": [
+  "Recomendación JB 2014/08T: La Inspección Ferroviaria Estatal debe aconsejar a Bybanen AS que busque medidas que garanticen que las paradas estén diseñadas para asegurar un cruce seguro para todos los usuarios, incluidos niños, personas mayores y personas con discapacidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.3089776,
+ "lng": 5.344803,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mårdalen",
+ "estacion": "Mårdalen"
+}

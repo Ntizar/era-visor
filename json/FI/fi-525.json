@@ -1,0 +1,47 @@
+{
+ "id": "fi-525",
+ "pais": "FI",
+ "erail_id": "FI-525",
+ "md_es": "md-es/FI/2008/FI 23.05.2008 S1_2008R_Nettiversio.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "S1/2008R",
+ "titulo": "Estudio de seguridad sobre anomalías en la regulación del tráfico de Kouvola, Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Lahti–Riihimäki; Kerava–Lahti (ramal directo de Lahti)",
+  "texto": "Centro de regulación del tráfico de Kouvola. Casos en estación de Järvelä, tramo entre Lahden y Hakosilla, y al sur de Hakosilla"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Siemens Osakeyhtiö",
+  "Administración Ferroviaria Finlandesa (RHK)"
+ ],
+ "resumen": "El Centro de Investigación de Accidentes finlandés inició un estudio de seguridad tras detectar varias anomalías en los sistemas de automatización de itinerarios y dispositivos de seguridad del centro de regulación del tráfico de Kouvola. Se investigaron tres desviaciones: una en Järvelä (abril 2008) que provocó el cambio inesperado de desvíos durante una maniobra, otra en el tramo Lahti–Hakosilla (mayo 2008) con asignación errónea de número e itinerario a un tren de cercanías, y una tercera al sur de Hakosilla (septiembre 2008) donde dos trenes circularon con un solo intervalo de bloqueo. Todas las anomalías estaban relacionadas con defectos del software, confirmados por los fabricantes. El proceso de gestión de anomalías se consideró deficiente.",
+ "causa_directa": "Defectos en las características de los programas informáticos de los sistemas de automatización de itinerarios y regulación del tráfico, confirmados por los fabricantes de los sistemas.",
+ "causas_sistemicas": "El proceso de tratamiento de anomalías era deficiente: la información no llegaba a todas las partes relevantes, algunas desviaciones quedaban sin documentar o sin tratar, y las correcciones se comunicaban deficientemente. Las desviaciones existían desde hacía tiempo y eran «aceptadas silenciosamente». La distribución de responsabilidades entre las distintas organizaciones implicadas en la propiedad, uso y mantenimiento de los sistemas no estaba clara.",
+ "recomendaciones": [
+  "[S269] Las organizaciones responsables de la propiedad, explotación y mantenimiento de los sistemas de control de tráfico y de seguridad deberían mejorar y clarificar los procedimientos mediante los cuales se detectan y gestionan las desviaciones.",
+  "[S270] Los expertos en gestión del tráfico que utilizan los sistemas de control de tráfico directamente a diario deberían participar en la definición, verificación y puesta en marcha de los sistemas, así como en las tareas de administrador principal durante todo su ciclo de vida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-05-23",
+ "titulo_erail": "Other, 23-05-08, Lahti railway station (Finland)",
+ "ubicacion_erail": "Lahti railway station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.9761238,
+ "lng": 25.660245,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lahti",
+ "estacion": "Lahti"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "sk-md-b2-handlova-310306",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2006/B2 Handlova-310306.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60/2006 – O440/41",
+ "titulo": "Descarrilamiento del VM 810 649-6 del tren Os 5616 en túnel Bralský, tramo Sklené pri Handlovej – Handlová (Eslovaquia)",
+ "fecha_suceso": "2006-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sklené pri Handlovej",
+  "provincia": null,
+  "pk": "9,236",
+  "linea": "Horná Štubňa – Prievidza",
+  "texto": "Túnel Bralský, pk 9,236, tramo Sklené pri Handlovej – Handlová, vía única"
+ },
+ "entidades": [
+  "ŽSR",
+  "ZSSK Slovensko, a.s.",
+  "Železničná spoločnosť Cargo Slovakia, a.s."
+ ],
+ "resumen": "El tren regular Os 5616, compuesto por el automotor 810 649-6, un coche remolque 011 903-2 y un VM en enganche 810 160-2, circulaba por el túnel Bralský cuando el maquinista detectó bloques de hielo y prismas de madera caídos desde el pozo de ventilación sobre la vía. A 46 km/h el tren impactó contra el obstáculo en el pk 9,236, descarrilando el VM y recorriendo 33 m hasta detenerse en el pk 9,269. No hubo fallecidos ni lesiones personales graves; una pasajera fue atendida preventivamente. La circulación entre Sklené pri Handlovej y Handlová quedó interrumpida durante varias horas.",
+ "causa_directa": "Desprendimiento de masa de hielo de la pared del pozo de ventilación del túnel, rotura de la barrera en la pared del túnel y caída del hielo y de la barrera al gálibo de paso del tren que circulaba.",
+ "causas_sistemicas": "La barrera de madera en la parte inferior del pozo de ventilación ya presentaba daños en momento no determinado antes del incidente, lo que sugiere falta de mantenimiento preventivo de las barreras de los pozos de ventilación en túneles.",
+ "recomendaciones": [
+  "OR Trnava, Sección ŽTS: incluir prioritariamente la reparación de la barrera del túnel en el plan para 2006 antes de la operación invernal como situación de emergencia.",
+  "Director de la OR Trnava: establecer método de aseguramiento del pozo del túnel para impedir la repetición de caídas de hielo hasta el corte transversal provisional (plazo: 30.6.2006).",
+  "Directores de OR Trnava, Košice y ÚŽI: tratar el incidente en reuniones de trabajo con directivos del departamento de infraestructura ferroviaria.",
+  "Vice-directores de OR para ZI: tratar las causas del suceso en reuniones con jefes de AO.",
+  "Jefes de la Sección ZTS de OR Trnava y Košice: tratar las causas del suceso con administradores sectoriales y coordinadores de ZTS.",
+  "Director de UZI: tratar el incidente en reunión de empleados de dirección y control de RRP y SMU.",
+  "Jefes de AO en OR Trnava: tratar las causas del suceso y análisis de obligaciones laborales de empleados responsables.",
+  "Director O 430 de la OR ZSR: garantizar el control de las barreras de los pozos de ventilación en todos los túneles de la red ZSR antes de la operación invernal (plazo: 31.10.2006)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Clasificado como «influencia externa». Daño total estimado: 1 230 252,44 Sk. La investigación no determinó culpa de empleados de ŽSR ni del transportista.",
+ "fecha": "2006-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7827596,
+ "lng": 18.8423286,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sklené pri Handlovej",
+ "estacion": "Sklené pri Handlovej"
+}

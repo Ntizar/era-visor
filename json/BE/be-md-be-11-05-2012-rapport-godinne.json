@@ -1,0 +1,53 @@
+{
+ "id": "be-md-be-11-05-2012-rapport-godinne",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 11 05 2012 rapport_Godinne.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de dos trenes de mercancías en la estación de Godinne (Bélgica), 11 de mayo de 2012",
+ "fecha_suceso": "2012-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Godinne",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 154",
+  "texto": "Tramo correspondiente a las andenes de la estación de Godinne, vía B de la línea 154, en la base del señal b779"
+ },
+ "entidades": [
+  "SNCB-Logistics",
+  "Infrabel",
+  "SNCB"
+ ],
+ "resumen": "El 11 de mayo de 2012 a las 11:32, el tren de mercancías E48785 impactó contra la parte trasera del tren de mercancías EE44883, detenido tras rebasar una señal en rojo, en la estación de Godinne sobre la línea 154. El tren impactante circulaba a unos 85 km/h y no pudo detenerse a tiempo porque la topografía del lugar impedía ver tanto la señal de parada como el tren detenido. El tren impactado transportaba cuatro vagones cisterna con mercancías peligrosas, lo que obligó a establecer un perímetro de seguridad y a vaciar dos vagones antes de su evacuación. La investigación determinó que la causa raíz fue una sobretensión provocada por un automotor AM339 de SNCB, cuyos cables de alimentación del motor estaban dañados y generaban cortocircuitos al contactar con los crocodilos de la vía, dañando los relés de seguridad de la señalización.",
+ "causa_directa": "El señal de aproximación b779 mostraba aspecto verde cuando debería haber mostrado doble amarillo según las normas de señalización, debido a que una sobretensión provocada por el automotor AM339 había dañado los relés de seguridad del sistema de mando de la señal, soldando los contactos en posición superior y permitiendo que el tren E48785 recibiera indicación errónea.",
+ "causas_sistemicas": "El riesgo de sobretensión provocada por material rodante no había sido identificado por el gestor de infraestructura en sus análisis de riesgos. La cultura de gestión de seguridad era reactiva más que proactiva. Los procedimientos de comunicación entre Infrabel y SNCB no permitieron detectar los cables dañados bajo el chasis del automotor pese a múltiples intervenciones previas. La información disponible para los técnicos de campo era incompleta e insuficiente. No existía equipamiento de cabinas EBP en ese tramo de línea, lo que habría permitido detectar inmediatamente los daños. La tutoría y transferencia de conocimientos entre mecánicos estaba complicada por la llegada de nuevo personal y la jubilación de personal experimentado.",
+ "recomendaciones": [
+  "La Autoridad de Seguridad debería velar por que el gestor de infraestructura permita una mejor gestión de los problemas recurrentes y garantice la puesta a disposición de la información útil y completa a los técnicos de campo.",
+  "La Autoridad de Seguridad debería velar por recibir del gestor de infraestructura una lista de las señales afectadas, un calendario de instalación del aislamiento galvánico y un informe de seguimiento.",
+  "La Autoridad de Seguridad debería velar por recibir del gestor de infraestructura una lista de las señales afectadas, un calendario de instalación del sistema DGN croco y un informe de seguimiento.",
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria SNCB realice una evaluación de los procedimientos de comunicación interna en el marco de su sistema de gestión de la seguridad.",
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria SNCB formalice el procedimiento de revisión de fichas y procedimientos de trabajo del personal de mantenimiento para la transferencia de conocimientos.",
+  "La Autoridad de Seguridad debería velar por que se lleve a cabo una reflexión sobre los riesgos de la composición de los trenes de mercancías peligrosas, incluyendo restricciones económicas, organizativas y operativas.",
+  "La Autoridad de Seguridad debería velar por que las empresas ferroviarias y el gestor de infraestructura optimicen los procesos relacionados con la cumplimentación y transmisión de formularios (E361, M510, etc.).",
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria SNCB-Logistics tome medidas para eliminar el riesgo de inversión de las composiciones de vagones de mercancías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3487405,
+ "lng": 4.8690539,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Godinne",
+ "estacion": "Godinne"
+}

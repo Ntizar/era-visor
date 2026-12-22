@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-11-07-18-kona-no-izvje-e-dugo-selo-iskliznu-e-vagona-za-obja",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2018/11-07-18 Konačno izvješće Dugo Selo iskliznuće vagona za objavu.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-19-46",
+ "titulo": "Descarrilamiento de vagones de mercancías en la estación de Dugo Selo, Croacia",
+ "fecha_suceso": "2018-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dugo Selo",
+  "provincia": null,
+  "pk": "445+562",
+  "linea": "M102 (línea internacional entre Gyekenyes y Dobova)",
+  "texto": "Vía número 6, desvío número 5, sentido de entrada a la estación de Dugo Selo"
+ },
+ "entidades": [
+  "RCC-Croatia d.o.o.",
+  "HŽ (gestor de infraestructura ferroviaria de Croacia)"
+ ],
+ "resumen": "El 11 de julio de 2018, el tren de mercancías 48911, procedente de Hungría con destino a Italia y operado por RCC-Croatia d.o.o., descarriló cuatro vagones cargados de maíz al pasar por el desvío número 5 en la vía 6 de la estación de Dugo Selo. El décimo vagón fue el primero en descarrilar, volcando sobre su costado izquierdo, seguido del undécimo que también volcó. Los vagones duodécimo y decimotercero sufrieron daños graves. Se produjeron daños considerables en la infraestructura (vías 5, 6 y 7, desvíos 5 y 7, señal de salida D-6) y pérdida de la carga transportada.",
+ "causa_directa": "El ascenso de la banda de rodadura de la rueda derecha del segundo eje del primer bogie del décimo vagón sobre y más allá del riel, inmediatamente después de superar el desvío número 5 en la estación de Dugo Selo.",
+ "causas_sistemicas": "Los valores medidos del eje descarrilado bordeaban los valores límite permitidos; el estado de la estructura de la vía del desvío número 5 no era satisfactorio;存在 daño en la punta de la aguja y desgaste del material de la propia aguja; la velocidad de circulación del tren por los desvíos era ligeramente superior al valor máximo prescrito (41 km/h frente a 40 km/h). La desaceleración mediante frenado pudo haber provocado apilamiento local de los vagones y tirones del vehículo, así como el desplazamiento vertical local de la vía junto con los valores límite del eje, favoreciendo el ascenso del aro sobre el riel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8013632,
+ "lng": 16.2348059,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dugo Selo",
+ "estacion": "Dugo Selo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "ie-md-ie-1-8-04-20182019r004-rrv-occurrences-trend-report",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2018/IE 1 8.04.20182019R004 RRV Occurrences Trend Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-R004",
+ "titulo": "Investigación de tendencias: sucesos con vehículos carretera-ferrocarril en la red de Iarnród Éireann (2015-2018)",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Irlanda",
+  "pk": null,
+  "linea": "Red de Iarnród Éireann",
+  "texto": null
+ },
+ "entidades": [
+  "Iarnród Éireann-Gestor de Infraestructura (IÉ-IM)",
+  "RAIU",
+  "Comisión de Regulación Ferroviaria (CRR)",
+  "DTTAS"
+ ],
+ "resumen": "La RAIU investigó dieciséis sucesos con vehículos carretera-ferrocarril (VCF/RRV) reportados entre 2015 y 2018 en la red de Iarnród Éireann. Los sucesos se clasificaron en tres categorías: pérdida de control del RRV resultando en colisiones con otros RRVs, colisiones con infraestructura/maquinaria/material rodante, y pasadas de aguja por parte del RRV causando daños o descarrilamiento. Se identificaron causas inmediatas, factores contribuyentes, causas subyacentes y causas raíz relacionadas con la formación inadecuada, la falta de supervisión y las deficiencias normativas.",
+ "causa_directa": "Los Operadores de RRV perdían el control sobre la operación de los RRVs o perdían la conciencia situacional de su entorno; o bien, los RRVO y los Controladores de RRV no verificaban la posición de las agujas antes de circular sobre ellas.",
+ "causas_sistemicas": "Requisitos de formación inadecuados para RRVO/RRVC según la norma I-PLM-5001; formación inadecuada en infraestructura ferroviaria y operación de RRVs; dudas sobre requisitos e inspección/mantenimiento de instalaciones de RRV (rendimiento de frenado); Sección Q del Libro de Reglas del IÉ-IM no robusta en cuanto a operación de RRVs en convoy; I-PLM-5001 no eficaz en criterios de inspección, mantenimiento, formación y operación en espacios confinados.",
+ "recomendaciones": [
+  "Recomendación 2019004-01 – El DTTAS debería revisar la Ley de Seguridad Ferroviaria de 2005 y sus enmiendas para aclarar la clasificación de los RRVs, consultando con la CRR y las partes interesadas pertinentes.",
+  "Recomendación 2019004-02 – La CRR y el IÉ-IM deberían revisar los requisitos prescritos en la Ley de Seguridad Ferroviaria para asegurarse de que se cumplen todos los requisitos en términos de clasificación de los RRVs como material rodante.",
+  "Recomendación 2019004-03 – IÉ-IM debe revisar y mejorar sus actuales Normas de Maquinaria e Instalaciones del Ingeniero Jefe de Obras Civiles (CCE), considerando mejores prácticas internacionales en RRV, incluyendo aplicación de normas EN 15746/I.S. EN 15746, sistemas de alarma de emergencia, dispositivos de prevención de deslizamiento de ruedas y otros aspectos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de investigación de tendencias que agrupa dieciséis sucesos con VCF/RRV ocurridos entre 2015 y 2018. La RAIU formuló veinte recomendaciones de seguridad en total.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

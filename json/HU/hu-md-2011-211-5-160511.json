@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2011-211-5-160511",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-211-5-160511.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-211-5",
+ "titulo": "Colisión de frente entre los trenes IC568 y 5503 entre las estaciones de Aszód y Tura (Hungría)",
+ "fecha_suceso": "2011-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aszód / Tura",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal ferroviaria n.º 80",
+  "texto": "Entre las estaciones de Aszód y Tura, vía derecha"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "GYSEV Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 16 de mayo de 2011, debido a averías en la señalización, se activó la circulación por bloques de estación entre las estaciones de Tura y Aszód. El tren n.º 5503 salió de la estación de Tura por la vía derecha en lugar de la izquierda, circulando en sentido contrario al tren IC568. El personal de tráfico detectó el error e informó al controlador de línea, que ordenó detener el IC568. El maquinista del IC568 emitió señales luminosas y el revisor jefe de billetes se dirigió hacia el tren 5503 para advertirle, logrando ambos trenes detenerse a 1630 metros de distancia sin colisión efectiva.",
+ "causa_directa": "El personal de tráfico de la estación de Tura no conmutó los puntos hacia la dirección correcta (izquierda) al establecer la ruta del tren n.º 5503 y no detectó este error durante la verificación de los puntos y la ruta.",
+ "causas_sistemicas": "La tripulación del tren n.º 5503 no interpretó correctamente la Orden por escrito recibida, superó la señal de salida que prohibía el avance, no se detuvo antes de los puntos conmutados incorrectamente y continuó circulando por la vía equivocada. Se identificaron factores humanos de falta de conocimiento adecuado de instrucciones ferroviarias y deficiencias en la formación ante situaciones de tráfico excepcionales.",
+ "recomendaciones": [
+  "BA2011-211-5-01A: Elaborar listas de verificación para el personal de tráfico ante situaciones de tráfico excepcionales.",
+  "BA2011-211-5-02A: Elaborar listas de verificación para el personal de las unidades de tracción ante situaciones de tráfico excepcionales.",
+  "BA2011-211-5-03A: Al Ministro de Desarrollo Nacional: modificar la entrada en vigor del Decreto NFM 19/2011 para aplicarlo lo antes posible a todos los puestos relacionados con la seguridad del transporte ferroviario.",
+  "BA2011-211-5-04A: A la Autoridad Nacional de Transporte: incluir en las formaciones periódicas énfasis especial en normas y procedimientos para situaciones de tráfico excepcionales.",
+  "BA2011-211-5-05A: A la Autoridad Nacional de Transporte: indicar a los centros de examen que evalúen regularmente el conocimiento de procedimientos en situaciones de tráfico no habituales.",
+  "BA2011-211-5-06A: A la Autoridad Nacional de Transporte: establecer procedimiento para verificar la preparación profesional de los trabajadores y aplicar exámenes extraordinarios a los deficientes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

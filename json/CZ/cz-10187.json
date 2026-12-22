@@ -1,0 +1,45 @@
+{
+ "id": "cz-10187",
+ "pais": "CZ",
+ "erail_id": "CZ-10187",
+ "md_es": "md-es/CZ/2022/CZ-10187 - Investigation_Report_Teplice_v_Cechach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-306/2022/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 16936 más allá de la señal de salida L3 con descarrilamiento en Teplice v Čechách",
+ "fecha_suceso": "2022-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Teplice v Čechách",
+  "provincia": null,
+  "pk": "18,384",
+  "linea": null,
+  "texto": "Vía de estación n.º 3, señal de salida L3 en el pk 18,374; lugar del descarrilamiento en el desvío n.º 12, pk 18,384"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de enero de 2022, el tren regional de pasajeros Os 16936 fue puesto en movimiento sin expedición desde la vía 3 de la estación de Teplice v Čechách, superando la señal principal de salida L3 que indicaba «Alto». El tren circuló sin autorización y descarriló en el desvío n.º 12 (pk 18,384). No hubo daños personales, con un daño material total de 38 462 Kč. La causa inmediata fue la falta de atención del maquinista a la señal y la no observación del repetidor del control automático de tren.",
+ "causa_directa": "Incumplimiento de la indicación «Alto» de la señal principal de salida L3 por parte del maquinista del tren Os 16936, tras la previa puesta en movimiento no autorizada del tren sin expedición, debido a la falta de atención suficiente a la observación de dicha señal y la no observación de la indicación del repetidor de señal del control automático de tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad), en su caso en colaboración con la autoridad administrativa de carreteras competente, y al Ayuntamiento de la ciudad de Teplice: adoptar una medida que garantice la eliminación de la fuente de luz que pudiera confundirse con los aspectos de señalización ferroviaria, concretamente las luces del semáforo de carretera en la intersección de las calles Na Hrázi y Dubská en Teplice."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-01-29",
+ "titulo_erail": "Train derailment, 29/1/2022, Teplice v Čechách",
+ "ubicacion_erail": "Teplice v Čechách",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6465497,
+ "lng": 13.82937,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Teplice v Čechách",
+ "estacion": "Teplice v Čechách"
+}

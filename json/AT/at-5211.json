@@ -1,0 +1,44 @@
+{
+ "id": "at-5211",
+ "pais": "AT",
+ "erail_id": "AT-5211",
+ "md_es": "md-es/AT/2016/795.374_EUB_1.0_final 19.10.2016.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.374-IV/SUB/SCH/2017",
+ "titulo": "Colisión de vagones desprendidos con el Z 7012 en la estación de Wieselburg an der Erlauf",
+ "fecha_suceso": "2016-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wieselburg an der Erlauf",
+  "provincia": null,
+  "pk": null,
+  "linea": "15801 / 15501",
+  "texto": "Entre la Zls Randegg y la estación de Wieselburg an der Erlauf; vagones desenrollados desde la Zls Randegg colisionaron con el tren Z 7012"
+ },
+ "entidades": [
+  "ÖBB",
+  "ÖBB-Infrastruktur AG",
+  "Rail Cargo Austria AG",
+  "European Rail Rent GmbH",
+  "RE (Rail Equipment GmbH)"
+ ],
+ "resumen": "El 19 de octubre de 2016, durante una maniobra en la Zls Randegg, un grupo de cinco vagones quedó desenrollado por la pendiente de las vías de la estación y se desplazó sin control hacia la estación de Wieselburg an der Erlauf, donde colisionó con el tren Z 7012 estacionado. El desenrollamiento se debió a deficiencias técnicas y organizativas: las vías de la estación de Randegg presentaban pendientes superiores al 2,5‰ sin medidas de seguridad adicionales suficientes. La notificación al jefe de maniobras de la estación llegó con retraso, impidiendo tomar medidas para detener los vagones o derivarlos a una vía muerta.",
+ "causa_directa": "Desenrollamiento de un grupo de cinco vagones en la Zls Randegg debido a la fuerte pendiente de las vías de la estación (superior al 2,5‰) sin medidas de seguridad suficientes (calzos/frenos de aparcamiento), lo que provocó que los vagones se desplazaran sin control hasta colisionar con el Z 7012 en la estación de Wieselburg an der Erlauf.",
+ "causas_sistemicas": "Deficiencias técnicas y organizativas del operador de infraestructura: las vías de la estación de Randegg no cumplieron los requisitos de pendiente máxima del 2,5‰ previstos normativamente ni se adoptaron medidas constructivas o de seguridad adicionales pese a sucesivas modificaciones del certificado de instalación operativa (2013-2016). Falta de análisis de riesgo adecuado en el sistema de gestión de la seguridad. Deficiencias en la disponibilidad y fiabilidad de frenos de mano y de aire en vehículos de carga. Notificación tardía del desenrollamiento al jefe de maniobras de la estación.",
+ "recomendaciones": [
+  "Recomendación conforme al § 16 Abs. 2 UUG 2005",
+  "Recomendación conforme al § 16 Abs. 1 UUG 2005"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 5,
+ "notas": null,
+ "fecha": "2016-10-19",
+ "titulo_erail": "Trains collision, 19-10-16, Wieselburg an der Erlauf (Austria)",
+ "ubicacion_erail": "Wieselburg an der Erlauf",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

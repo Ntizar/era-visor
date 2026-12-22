@@ -1,0 +1,47 @@
+{
+ "id": "si-md-si-10882-final-report-med-postajama-ljubljana-rakovnik-in-ko",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2019/si-10882 - final report, med postajama ljubljana rakovnik in škofljica, 25. 7. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-15/2019/5",
+ "titulo": "Colisión del tren regional de pasajeros n.º 3220 contra un semirremolque en el paso a nivel entre Ljubljana Rakovnik y Škofljica",
+ "fecha_suceso": "2019-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ljubljana Rakovnik",
+  "provincia": null,
+  "pk": "146,457",
+  "linea": "Metlika – Ljubljana (n.º 80)",
+  "texto": "Paso a nivel MPr-146.5 protegido con barreras parciales, vía única n.º 80, calle Jurčkova cesta, entre las estaciones de Ljubljana Rakovnik y Škofljica"
+ },
+ "entidades": [
+  "SŽ - Infrastruktura, d.o.o.",
+  "SŽ - Potniški promet, d.o.o.",
+  "SŽ - VIT, d.o.o."
+ ],
+ "resumen": "El 25 de julio de 2019 a las 10:32, el tren regional de pasajeros n.º 3220, que circulaba desde Novo mesto hacia Ljubljana por la línea única no electrificada n.º 80, colisionó contra el semirremolque (nevera industrial) de un camión de mercancías que se encontraba sobre la vía en el paso a nivel MPr-146.5, protegido con barreras parciales. El camión no logró retirarse a tiempo de la zona peligrosa debido a la detención del tráfico rodado cuando las barreras comenzaron a descender. El tren desplazó el semirremolque fuera del gálibo, que dañó el mecanismo de barrera y arrastró un turismo detenido correctamente. El tren se detuvo en el km 146.562 tras recorrer 108 m desde la colisión.",
+ "causa_directa": "La presencia del semirremolque del camión en la zona peligrosa de la vía en el momento en que las barreras parciales descendían; el vehículo no logró retirarse a tiempo debido a la detención del tráfico rodado.",
+ "causas_sistemicas": "Concentración de infraestructura viaria y ferroviaria en un área pequeña, generando atascos frecuentes que provocan evaluación errónea del espacio disponible por parte de conductores. Visibilidad reducida hacia la vía por árboles y arbustos junto a la línea. Entrada al aparcamiento Viator/Vektor construida en ubicación inadecuada, aumentando el riesgo.",
+ "recomendaciones": [
+  "Construcción de un nuevo paso entre la infraestructura vial y ferroviaria en otra ubicación, que garantice un acceso más seguro para los usuarios de la vía pública a la zona del centro comercial Rudnik desde la dirección Dolenjska cesta — destinatario: Ayuntamiento de Liubliana y SŽ – Infrastruktura, d.o.o.",
+  "Cierre/desmantelamiento del paso a nivel existente, ya que representa un gran riesgo para los usuarios de la vía pública al cruzar la línea ferroviaria — destinatario: Ayuntamiento de Liubliana y SŽ – Infrastruktura, d.o.o."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0369249,
+ "lng": 14.5188276,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ljubljana Rakovnik",
+ "estacion": "Ljubljana Rakovnik"
+}

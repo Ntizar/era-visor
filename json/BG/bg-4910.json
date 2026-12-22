@@ -1,0 +1,44 @@
+{
+ "id": "bg-4910",
+ "pais": "BG",
+ "erail_id": "BG-4910",
+ "md_es": "md-es/BG/2015/BG 13.10.2015-4910.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en locomotora eléctrica Me 44-169.1 del tren rápido Me 1621 entre Elin Pelin y Vakarel (Bulgaria)",
+ "fecha_suceso": "2015-10-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "33+100",
+  "linea": "Sofía - Plovdiv",
+  "texto": "Tramo entre estaciones Elin Pelin y Vakarel, vía T, sentido Sofía a Plovdiv"
+ },
+ "entidades": [
+  "BDŽ «Transporte de Viajeros» EOOD",
+  "BDŽ-PP EOOD",
+  "Holding BDŽ EAD",
+  "МТИТС"
+ ],
+ "resumen": "El 13 de octubre de 2015, la locomotora eléctrica Me 44-169.1 que atendía el tren rápido Me 1621 (Sofía–Plovdiv) se incendió en el tramo entre las estaciones de Elin Pelin y Vakarel, a las 08:48 h, en el pk 33+100. El incendio se originó por un cortocircuito en el conmutador autotransformador (ATP), que provocó un arco voltaico, la destrucción explosiva de la carcasa del ATP y la ignición del aceite transformador derramado. La sala de máquinas quedó calcinada. No hubo fallecidos ni heridos; los coches de viajeros B4 no sufrieron daños.",
+ "causa_directa": "Debido al perfil alterado de la leva del contacto 52 del bloque de contactores de potencia 015, el conmutador autotransformador permaneció conectado durante la conmutación bajo carga, generando un arco voltaico que provocó un aumento brusco de presión en el tanque del ATP, destruyendo su carcasa explosivamente e inflamando el aceite transformador, lo que originó el incendio en la locomotora.",
+ "causas_sistemicas": "Desgaste prolongado de las placas de contacto de los contactores del bloque de contactores del ATP, con material de dureza inadecuada, lo que generaba virutas diminutas que bloqueaban los rodamientos de las levas y alteraban el perfil de las mismas, rompiendo la sincronización entre contactos y brazos selectores.",
+ "recomendaciones": [
+  "«Holding BDŽ» EAD y empresas ferroviarias operadoras de locomotoras eléctricas con conmutador autotransformador (ATP): realizar inspección visual también del bloque de contactores del ATP durante las revisiones operativas (cada 48 horas).",
+  "Tras la inspección realizada y eventual reparación, es obligatorio elaborar y tomar un diagrama angular, respetando las normas para la revisión periódica mayor (ГПР).",
+  "Elaborar requisitos técnicos para el suministro de cuerpos de contacto fabricados con materiales cuyas características se aproximen al máximo a las de los montados por el fabricante original del ATP, conforme a las ТСОС."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-13",
+ "titulo_erail": "Fire in RS, 13-10-15, Inter section between the stations of Elin Pelin and Vakarel (Bulgaria)",
+ "ubicacion_erail": "Inter section between the stations of Elin Pelin and Vakarel",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-101106-180507-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-101106-180507-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0046/2006",
+ "titulo": "Arrollamiento de máquina retroexcavadora y fallecimiento de piloto de seguridad en la línea Barcelona-Portbou, Camallera",
+ "fecha_suceso": "2006-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Camallera",
+  "provincia": "Barcelona",
+  "pk": "231,500",
+  "linea": "Línea 270 Barcelona-Portbou",
+  "texto": "Trayecto Flaça-San Miquel de Fluviá, proximidades del apeadero de Camallera, vía impar dirección Portbou"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe",
+  "COVISA"
+ ],
+ "resumen": "El 10 de noviembre de 2006 a las 02:08 h, el tren de mercancías nº 91495 de Renfe colisionó con una máquina retroexcavadora (MANISCOPIC MT 1030s) que realizaba trabajos de mantenimiento en la vía par, invadiendo indebidamente el gálibo de la vía impar. El impacto provocó la avería inmediata de la locomotora 269231 y la muerte del encargado de trabajos y piloto de seguridad de Adif, que se encontraba realizando sus funciones en el lugar. Las condiciones meteorológicas eran de niebla intensa, lo que redujo considerablemente la visibilidad para el maquinista. La circulación quedó interrumpida entre Figueras y Gerona durante más de cuatro horas, afectando a 18 trenes.",
+ "causa_directa": "Ocupación indebida del gálibo de la vía impar por la máquina de obra, autorizada por el encargado de trabajos y piloto de seguridad al considerar que no circulaba ningún tren, basándose únicamente en información telefónica sobre las circulaciones.",
+ "causas_sistemicas": "La evaluación del riesgo de invasión del gálibo dependía exclusivamente de la estimación del piloto de seguridad mediante comunicación telefónica, sin sistemas de protección adicionales. La densa niebla redujo la visibilidad del maquinista. El régimen de trabajos no se correspondía adecuadamente con los medios y máquinas disponibles, ya que la maquinaria requería una posición transversal que obligaba a invadir el gálibo de la otra vía.",
+ "recomendaciones": [
+  "El Régimen de Trabajos debe corresponder en todos los casos a la previsión de necesidades de los trabajos y a los medios y máquinas disponibles, y viceversa.",
+  "Realizar campaña formativa tanto al personal de Circulación como de Mantenimiento con el fin de eliminar las prácticas viciosas en los trabajos en vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

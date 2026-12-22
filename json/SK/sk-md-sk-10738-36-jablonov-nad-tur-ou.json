@@ -1,0 +1,47 @@
+{
+ "id": "sk-md-sk-10738-36-jablonov-nad-tur-ou",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2025/sk-10738 - 36_jablonov_nad_turňou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03912/2025/SŽDD/100882",
+ "titulo": "Colisión entre los trenes R 913 y R 914 (ZSSK) en la línea Košice – Plešivec, pk 55,080, Eslovaquia",
+ "fecha_suceso": "2025-10-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "ŽST Jabloňov nad Turňou",
+  "provincia": null,
+  "pk": "55,080",
+  "linea": "Košice – Plešivec",
+  "texto": "Tramo entre la estación ŽST Jabloňov nad Turňou y el apartadero Výh. Tunel, aguja de desvío n.º T1, pk 55,080"
+ },
+ "entidades": [
+  "ŽSR",
+  "Železničná spoločnosť Slovensko, a. s."
+ ],
+ "resumen": "El 13 de octubre de 2025 a las 10:11 h, en la línea ferroviaria Košice – Plešivec entre las estaciones ŽST Jablonov nad Turňou y Výh. Tunel, el tren R 914 (ZSSK) no respetó la señal previa Pr2JL con indicación «Precaución» ni redujo la velocidad, rebasando la señal 2JL en posición «Alto» e invadiendo la ruta del tren contrario R 913 (ZSSK). Se produjo una colisión frontal entre ambos trenes, descarrilando la locomotora y dos coches del R 913, que volcaron ladera abajo. El accidente dejó 27 heridos graves y 71 heridos leves, con destrucción total de ambas locomotoras y dos coches de pasajeros, además de daños en infraestructura. La circulación quedó interrumpida durante casi 34 horas en el tramo afectado.",
+ "causa_directa": "El maquinista del tren R 914 no respetó la señal previa Pr2JL con indicación 2 «Precaución», no redujo la velocidad y rebasó la señal 2JL del apartadero Výh. Tunel en posición 1 «Alto», invadiendo la ruta establecida para el tren R 913.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Para ZSSK: Intensificar de forma demostrable la actividad de control.",
+  "Para ZSSK: Ampliar de forma demostrable la actividad preventiva, en particular en el ámbito del conocimiento reiterado de la línea por parte de los maquinistas.",
+  "Para el gestor de infraestructura (ŽSR): En los tramos donde convergen vía única y vía doble fuera del perímetro de una estación o apartadero, asegurar en la próxima reconstrucción o modernización la construcción de un desvío de escape y una vía lateral (muerta) terminada con un tope de frenado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-10-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.5994871,
+ "lng": 20.6903408,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jablonov nad Turňou",
+ "estacion": "Jablonov nad Turňou"
+}

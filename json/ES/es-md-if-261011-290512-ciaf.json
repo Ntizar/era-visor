@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-261011-290512-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-261011-290512-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0049/2011",
+ "titulo": "Descarrilamiento por retroceso no autorizado tras rebase de señal en la estación de Sant Pol de Mar (Barcelona)",
+ "fecha_suceso": "2011-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sant Pol de Mar",
+  "provincia": "Barcelona",
+  "pk": "44+979",
+  "linea": "276 Bifurcación Sagrera a Maçanet-Massanes",
+  "texto": "Estación de Sant Pol de Mar, vía 1, señal S2/1 en PK 44+703, aguja nº1 en PK 44+628, tramo Arenys de Mar – Calella"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de octubre de 2011 a las 16:24, en la estación de Sant Pol de Mar (Barcelona), el tren de cercanías 25736 rebasó indebidamente la señal de salida S2/1 en indicación de parada, activándose el freno de urgencia del sistema ASFA Digital. Tras detenerse, el maquinista inició un retroceso no autorizado y el tren descarriló sobre la aguja nº1 que previamente había talonado. Se produjo un conato de colisión con el tren 25639, que se encontraba parado ante la señal de entrada E1 con itinerario establecido a vía 2.",
+ "causa_directa": "El descarrilamiento tuvo su origen en el retroceso no autorizado del tren 25736 sobre la aguja nº1, antes talonada tras el rebase indebido de la señal de salida S2/1 en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción.",
+ "causas_sistemicas": "Incumplimiento por parte del maquinista de las señales (artículo 217.1 RGC) y del protocolo de retroceso (artículo 475.1 RGC). Además, el maquinista no informó adecuadamente al CTC de lo sucedido (artículo 279 RGC). Se observó también exceso de velocidad en una limitación temporal previa a la estación.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Considerando adecuadas las medidas adoptadas por Renfe Operadora y Adif, no se establecen recomendaciones formales.",
+ "fecha": "2011-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

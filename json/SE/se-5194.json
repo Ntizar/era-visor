@@ -1,0 +1,46 @@
+{
+ "id": "se-5194",
+ "pais": "SE",
+ "erail_id": "SE-5194",
+ "md_es": "md-es/SE/2016/SE 11.10.2016 RJ2017_05_Fangsjobacken.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2017:05",
+ "titulo": "Colisión entre el tren 34871 y el tren 26890 en Fångsjöbacken, condado de Jämtland, el 11 de octubre de 2016",
+ "fecha_suceso": "2016-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Fångsjöbacken",
+  "provincia": "Jämtland",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de maniobras de Fångsjöbacken, señal de entrada 2/1"
+ },
+ "entidades": [
+  "Railcare AB",
+  "VR Track Sweden AB",
+  "Trafikverket"
+ ],
+ "resumen": "El 11 de octubre de 2016 se produjo una colisión entre el tren de mercancías 34871 (operado por Railcare AB) y el tren de mercancías 26890 (operado por VR Track Sweden AB) en la zona de circulación de Fångsjöbacken, condado de Jämtland. El maquinista del tren 34871 no observó la señalización restrictiva de la señal de entrada ni las advertencias visuales y acústicas del sistema ATC, debido en parte al reflejo del sol, al volumen mínimo de las señales acústicas del ATC y al uso de protectores auditivos. Además, los valores introducidos en el ATC no coincidían con los reales, lo que provocó una activación tardía del frenado, y存在 deficiencias en el sistema de frenado que ralentizaron aún más la desaceleración.",
+ "causa_directa": "El maquinista del tren 34871 no observó la señalización restrictiva de la señal de entrada hacia Fångsjöbacken ni las advertencias visuales y acústicas del panel ATC. La activación tardía del sistema ATC se debió a que los valores de capacidad de frenado introducidos no coincidían con los reales, y la desaceleración fue más lenta de lo esperado debido a deficiencias en el sistema de frenado.",
+ "causas_sistemicas": "Railcare AB no había garantizado que la información proporcionada al personal se comprendiera y aplicara en la práctica. El programa de mantenimiento aplicado por Railcare AB no era suficiente para detectar las deficiencias en el sistema de frenado, particularmente en la válvula de conmutación. Los límites de desgaste de ruedas y pastillas de freno no estaban armonizados entre sí. No se incluyó el período de inactividad de la locomotora en el intervalo de mantenimiento.",
+ "recomendaciones": [
+  "Railcare AB: continuar trabajando en métodos para lograr que el personal no solo lea y acuse recibo, sino que asimile y aplique la información importante.",
+  "Railcare AB: mantener un diálogo con los maquinistas para determinar si existe incertidumbre general respecto a cómo deben realizarse la obtención e introducción de los valores del ATC.",
+  "Railcare AB: considerar medidas adicionales como mejoras físicas del entorno de conducción para abordar el nivel de ruido elevado en cabinas y las pequeñas diferencias decibélicas entre ruido de fondo y señales de advertencia del ATC.",
+  "Railcare AB: considerar medidas para mejorar las condiciones de visibilidad e iluminación, por ejemplo bajo luz solar fuerte.",
+  "Trafikverket: revisar cómo otras tareas en la gestión del tráfico pueden afectar a la concentración en la tarea principal de gestión del tráfico.",
+  "Trafikverket y Railcare: evaluar si se necesita formación adicional en la gestión de incidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-11",
+ "titulo_erail": "Trains collision near miss, 11-10-16, Fangsjobacken (Sweden)",
+ "ubicacion_erail": "Fangsjobacken",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-6308",
+ "pais": "CZ",
+ "erail_id": "CZ-6308",
+ "md_es": "md-es/CZ/2020/CZ-6308 - Investigation_report_Lazne_Kynzvart.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2157/2020/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 7004 más allá de la señal de salida y posterior descarrilamiento en Lázně Kynžvart",
+ "fecha_suceso": "2020-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lázně Kynžvart",
+  "provincia": null,
+  "pk": "431,808",
+  "linea": "Plzeň hl. n. – Cheb",
+  "texto": "Señal de salida S1, pk 431,808; lugar del descarrilamiento en el desvío n.º 2, pk 431,688"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de viajeros Os 7004 fue puesto en marcha sin autorización de circulación por un medio distinto de la señalización de la señal principal en la estación de Lázně Kynžvart. El tren no respetó la señal «Alto» de la señal de salida S1, invadió el itinerario establecido del tren Ex 515 y posteriormente descarriló. Se produjeron daños personales en 3 personas y daños materiales por un total de 4 580 906,50 Kč.",
+ "causa_directa": "Puesta en marcha no autorizada del tren sin despacho por otro medio que no fuera la señal de la señal principal y consiguiente no observancia de la señal «Alto» de la señal principal de salida S1 de la est. Lázně Kynžvart.",
+ "causas_sistemicas": "No se detectó causa sistémica. Factores contribuyentes: no realización del registro del número funcional válido del tren Os 7004 en la red digital de radio GSM-R y no realización de la prueba funcional de la conexión básica; ausencia de un sistema de seguridad ferroviaria móvil que permita la transmisión de las señales de las señales principales y preseñales a la cabina de conducción.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario (Drážní úřad): garantizar que el transportista y el gestor de la infraestructura realicen la comprobación de la funcionalidad de la conexión radiofónica básica de forma conjunta, incorporando un elemento de seguridad adicional para reducir el riesgo de fallo del factor humano.",
+  "Al Organismo Ferroviario (Drážní úřad): impulsar la mejora de la cooperación y coordinación mutua entre gestores de infraestructura y transportistas en la gestión de riesgos, con énfasis en la eliminación del fallo del factor humano.",
+  "Al Organismo Ferroviario (Drážní úřad): garantizar que el sistema de garantía de seguridad adoptado, en particular el método de evaluación de riesgos, sea aplicado por el gestor de la infraestructura y el transportista de manera más eficaz, también en casos de modernización, optimización o reconstrucción de la infraestructura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-22",
+ "titulo_erail": "Train derailment, 22-07-20, Lázně Kynžvart station (Czech Republic)",
+ "ubicacion_erail": "Lázně Kynžvart station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9932803,
+ "lng": 12.6144531,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lázně Kynžvart",
+ "estacion": "Lázně Kynžvart"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-10043",
+ "pais": "HU",
+ "erail_id": "HU-10043",
+ "md_es": "md-es/HU/2021/HU-10043 - 2021-0316-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0316-5",
+ "titulo": "Tren 8905 entró en vía ocupada por desvío forzado en la estación de Nagykanizsa (Hungría)",
+ "fecha_suceso": "2021-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nagykanizsa",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Nagykanizsa, vía II; el tren 8905 se detuvo a 68,2 m del tren 855"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Vasúti Személyszállító Zrt."
+ ],
+ "resumen": "El 5 de abril de 2021, el itinerario del tren 8905 se cerró hacia la vía I libre en la estación de Nagykanizsa, pero el tren entró en la vía II ocupada por el tren 855. El maquinista detectó a tiempo la vía ocupada y logró detenerse a 68,2 metros del tren que tenía delante, sin lesiones personales. La causa fue que previamente una unidad de maniobras había forzado el desvío 67, dejando el carril de la aguja curva en posición hacia la vía II, y los operadores de desvíos no comprobaron la utilizabilidad del desvío al configurar la ruta.",
+ "causa_directa": "El cambio de aguja número 67 estaba incorrectamente dispuesto para el tren 8905 y el enclavamiento no lo reconoció. Los operadores de cambio de aguja no comprobaron mediante prueba de colocación la utilizabilidad del cambio de aguja número 67 al configurar la ruta de vía del tren 8905.",
+ "causas_sistemicas": "La unidad de maniobras de estación cortó el cambio de aguja número 67 al salir de la vía II porque los operadores de desvíos no lo colocaron en la posición correcta, y el personal de maniobras no percibió el corte del cambio de aguja. El diseño del enclavamiento permitía una verificación indirecta de la posición de las agujas, lo que posibilitó la creación de una ruta que no correspondía a la posición real de las agujas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El KBSZ no consideró justificada la emisión de recomendaciones de seguridad, dado que estos casos pueden evitarse con el cumplimiento de las normas y la atención razonablemente exigible al personal. Se citan como antecedentes el descarrilamiento en Szajol (1994, 31 fallecidos) y el suceso en Miskolc-Gömöri (2015).",
+ "fecha": "2021-04-05",
+ "titulo_erail": "Other, 5/4/2021, Nagykanizsa station",
+ "ubicacion_erail": "Nagykanizsa station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.4406939,
+ "lng": 16.9869609,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nagykanizsa",
+ "estacion": "Nagykanizsa"
+}

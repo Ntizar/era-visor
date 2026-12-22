@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-011209-230310-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-011209-230310-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0060/2009",
+ "titulo": "Arrollamiento de una persona en el paso a nivel clase C del P.K. 151+433 de la estación de O Porriño (Pontevedra)",
+ "fecha_suceso": "2009-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "O Porriño",
+  "provincia": "Pontevedra",
+  "pk": "151+433",
+  "linea": "810 Monforte de Lemos-Vigo",
+  "texto": "Paso a nivel clase C, intersección con Avenida de Buenos Aires, tramo Guillarei-Ag K 141,6-Redondela, vía única con B.A.U. y C.T.C."
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 1 de diciembre de 2009 a las 19:34 h, el tren de viajeros de larga distancia 283 (Irún–Vigo) de Renfe Operadora arrolló a un varón de 44 años que cruzaba por la zona peatonal del paso a nivel clase C situado en el P.K. 151+433 de la estación de O Porriño (Pontevedra). Las semibarreras estaban bajadas y la señalización luminosa y acústica activada alertando de la llegada del tren. El maquinista hizo uso reiterado del silbato y del freno de emergencia cuando el tren circulaba a 139 km/h, deteniéndose a unos 480 m del paso. La víctima fue desplazada fuera de la caja de la vía. No se produjeron daños materiales.",
+ "causa_directa": "La actuación de la víctima que cruzó por el paso a nivel cuando el tren 283 circulaba por el mismo, estando las semibarreras bajadas y la señalización alertando de la llegada del convoy.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

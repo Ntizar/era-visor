@@ -1,0 +1,52 @@
+{
+ "id": "uk-116",
+ "pais": "GB",
+ "erail_id": "UK-116",
+ "md_es": "md-es/UK/2005/060721_R122006_BlackHorseDrove_19102005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "12/2006",
+ "titulo": "Colisión entre un tren y un tractor en el paso a nivel de Black Horse Drove, cerca de Littleport, Cambridgeshire",
+ "fecha_suceso": "2005-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cambridgeshire",
+  "pk": "79m 19c",
+  "linea": "Littleport–Downham Market",
+  "texto": "Paso a nivel de uso particular (user-worked) de Black Horse Drove, vía única, con luces de parada miniatura y teléfono"
+ },
+ "entidades": [
+  "West Anglia Great Northern Trains Ltd (WAGN)",
+  "Network Rail",
+  "Evergreen Tractors Ltd",
+  "Waldersey Farms Ltd",
+  "RAIB",
+  "ORR/HMRI",
+  "Departamento de Transporte"
+ ],
+ "resumen": "El 19 de octubre de 2005, el tren 1T05 (servicio London King's Cross–King's Lynn, operado por WAGN con un EMU clase 365) colisionó con un tractor que arrastraba un remolque en el paso a nivel de uso particular de Black Horse Drove, cerca de Littleport. El conductor del tractor cruzó la vía a pesar de que la luz de parada miniatura estaba en rojo y se aproximaba un tren a gran velocidad. El tractor quedó destruido y su conductor falleció; el conductor del tren y un pasajero sufrieron lesiones leves.",
+ "causa_directa": "El conductor del tractor comenzó a cruzar la vía férrea a pesar de que la luz de parada miniatura estaba en rojo y se aproximaba un tren a gran velocidad.",
+ "causas_sistemicas": "La visibilidad limitada de la vía desde el tractor debido a un arbusto de gran tamaño junto a la vía. La posibilidad de que las puertas hubieran quedado abiertas antes de la llegada del tractor al paso a nivel. El conductor del tractor no había recibido instrucciones específicas sobre el uso de este paso a nivel por parte de su empleador y la mayoría de los usuarios rara vez se encuentran con pasos a nivel equipados con luces de parada miniatura.",
+ "recomendaciones": [
+  "Los Propietarios de la Infraestructura deberían mantener despejadas las líneas de visión en los pasos a nivel de uso particular (destinatario: Network Rail).",
+  "Los Propietarios de la Infraestructura deberían evaluar la adecuación de la señalización luminosa en los pasos a nivel de uso particular con luces de parada miniatura y actualizar las unidades LED cuando corresponda (destinatario: Network Rail).",
+  "Network Rail debería instaurar un medio robusto para registrar las características requeridas en cada paso a nivel de uso manual y asegurar que dichas características se mantengan (destinatario: Network Rail).",
+  "Los Propietarios de la Infraestructura deberían implementar un sistema para escribir periódicamente a todos los usuarios autorizados de los pasos a nivel de uso manual llamando su atención sobre el método seguro de uso (destinatario: Propietarios de la Infraestructura / Network Rail)."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-10-19",
+ "titulo_erail": "Level crossing accident, 19/10/2005, Black Horse Drove crossing in Cambridgeshire (United Kingdom)",
+ "ubicacion_erail": "Black Horse Drove crossing in Cambridgeshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "lat": 52.4959151,
+ "lng": 0.3555633,
+ "metodo_geo": "poblacion_osm",
+ "geo_nota": "Black Horse Drove"
+}

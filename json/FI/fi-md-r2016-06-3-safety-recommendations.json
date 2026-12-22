@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-r2016-06-3-safety-recommendations",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/R2016-06-3 Safety Recommendations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Recomendaciones de seguridad tras suceso en estación de clasificación de Oulu, Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Oulu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de mercancías de Oulu"
+ },
+ "entidades": [
+  "VR (empresa ferroviaria finlandesa)",
+  "Trafi (Agencia Finlandesa de Seguridad del Transporte)"
+ ],
+ "resumen": "Informe con recomendaciones de seguridad derivadas de un suceso en la estación de clasificación de mercancías de Oulu, Finlandia. Se identificó que el agujas protegió el itinerario de un tren en una vía ocupada, sin verificación técnica alguna. Las instrucciones de control de tráfico no son coherentes entre actores y los maquinistas no tienen obligación de vigilar durante el tráfico ferroviario. Se recomienda restringir la circulación en vías sin control técnico centralizado y armonizar las instrucciones.",
+ "causa_directa": "Procedimiento defectuoso utilizado por el agujas que hizo posible proteger el itinerario de un tren en una vía ocupada, sin verificación técnica de la protección del itinerario.",
+ "causas_sistemicas": "Falta de sistemas técnicos modernos de protección en estaciones de clasificación; instrucciones de control de tráfico incoherentes y desactualizadas entre actores; ausencia de obligación de vigilancia por parte del maquinista en tráfico ferroviario.",
+ "recomendaciones": [
+  "[2017-S28] A Trafi: restringir la circulación de trenes en vías que no están bajo control técnico centralizado del tráfico.",
+  "A la empresa ferroviaria: al solicitar capacidad, tener en cuenta las condiciones específicas de la estación y solicitar capacidad para maniobras en consecuencia.",
+  "A Trafi: armonizar y proporcionar instrucciones sobre los métodos de control del tráfico para salvaguardar el tráfico de manera uniforme independientemente del regulador.",
+  "[2017-S29] A Trafi: armonizar y aclarar las instrucciones sobre el control centralizado del tráfico, garantizando cooperación entre todas las partes y evitando subinstrucciones separadas por actor.",
+  "[2017-S30] A Trafi: ordenar que los maquinistas vigilen cuando estén en tráfico ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se propone como alternativa construir un itinerario en Oulu que permita circular bajo control centralizado del tráfico a coste razonable, sustituyendo 17 agujas por accionamiento eléctrico e instalando indicadores de ocupación.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 65.0113317,
+ "lng": 25.4843355,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oulu",
+ "estacion": "Oulu"
+}

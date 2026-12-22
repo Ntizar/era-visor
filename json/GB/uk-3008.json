@@ -1,0 +1,51 @@
+{
+ "id": "uk-3008",
+ "pais": "GB",
+ "erail_id": "UK-3008",
+ "md_es": "md-es/UK/2013/Aspatria 26.10.2013 UK.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2014",
+ "titulo": "Intrusión de un vehículo comercial sin conductor en la vía en Aspatria, Cumbria",
+ "fecha_suceso": "2013-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Aspatria",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Workington–Carlisle (línea de Carlisle a Maryport y Workington)",
+  "texto": "Inmediatamente al este del puente 49 (túnel de Aspatria), en el punto 8 millas 40 cadenas de la vía doble Workington–Carlisle; el vehículo accedió desde la intersección B5299 Brayton Road / A596 Lawson Street, bloqueando la vía ascendente y quedando en contacto con la descendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Consejo del Condado de Cumbria",
+  "Connect CNDR Limited",
+  "Balfour Beatty Regional Civil Engineering Limited",
+  "Department for Transport",
+  "Office of Rail Regulation",
+  "RSSB"
+ ],
+ "resumen": "El sábado 26 de octubre de 2013 a las 10:01 horas, un vehículo comercial Nissan Cabstar sin conductor, estacionado cuesta arriba en la B5299 Brayton Road (Aspatria), se desprendió y rodó cuesta abajo por la carretera. Cruzó la A596 Lawson Street, rompió la valla perimetral de madera del ferrocarril y rodó por el lateral de una zanja hasta la vía, bloqueando la vía ascendente y quedando en contacto con la descendente. El tren de pasajeros de las 09:39 de Carlisle a Lancaster (2C42) se aproximaba, pero fue detenido a unos 2,4 km del lugar tras una llamada de emergencia del Control de Ruta de Network Rail, avisado por la Policía de Cumbria, por lo que no hubo colisión. El conductor del vehículo sufrió lesiones leves al caer mientras lo perseguía y el vehículo quedó gravemente dañado al volcar; no hubo daños en la infraestructura salvo la valla perimetral.",
+ "causa_directa": "El vehículo de carretera sin conductor se descontroló y descendió por la B5299 Brayton Road hacia el ferrocarril; ni el bordillo de la carretera ni la valla de madera del límite ferroviario frente a la encrucijada con la A596 Lawson Street impidieron que accediera a la infraestructura ferroviaria.",
+ "causas_sistemicas": "El proceso de clasificación de riesgos de las directrices del DfT («Managing the accidental obstruction of the railway by road vehicles», 2003) no describe cómo evaluar el riesgo de un vehículo que pierde el control en una carretera secundaria con pendiente descendente hacia el ferrocarril, ni cómo combinar ese riesgo con el de intrusión desde la carretera principal para obtener una puntuación global; además, la identificación de emplazamientos de riesgo de intrusión era incompleta y las medidas de mitigación en algunos emplazamientos ya identificados aún no se habían determinado.",
+ "recomendaciones": [
+  "Al Department for Transport, en coordinación con autoridades de carreteras y gestores de infraestructura ferroviaria: revisar y enmendar la directriz «Managing the accidental obstruction of the railway by road vehicles» (2003) para incluir el riesgo de vehículos en carreteras secundarias, incluidos los que ruedan sin conductor cuesta abajo hacia el ferrocarril, y describir cómo derivarlo e integrarlo en la puntuación global de clasificación de riesgos.",
+  "A los gestores de infraestructura ferroviaria junto con las autoridades de carreteras: tras la Recomendación 1, aplicar la nueva directriz mediante un plan con plazo para revisar las puntuaciones de riesgo de los emplazamientos con riesgo significativo procedente de carreteras secundarias, y considerar e implantar medidas de mitigación adicionales justificadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Otras acciones comunicadas: Network Rail estaba diseñando una barrera de seguridad frente a la encrucijada B5299/A596, con financiación compartida con la autoridad de carreteras. Antecedentes citados: informe RAIB 25/2012 (Stowmarket Road, 30/11/2011) e informe 33/2009 (North Rode, 18/12/2008).",
+ "fecha": "2013-10-26",
+ "titulo_erail": "Other event, 26/10/2013, Aspatria (United Kingdom)",
+ "ubicacion_erail": "Aspatria",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.7590867,
+ "lng": -3.3316516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aspatria",
+ "estacion": "Aspatria"
+}

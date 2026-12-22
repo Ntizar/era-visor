@@ -1,0 +1,43 @@
+{
+ "id": "de-md-de-3583-20140423-bf-gr-bers-zugentgleisung",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/DE-3583 - 20140423 Bf Gröbers Zugentgleisung.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-04/006-3323",
+ "titulo": "Descarrilamiento del tren EZ 51521 en la aguja 81W22 de la estación de Gröbers por error de técnicos de señalización",
+ "fecha_suceso": "2014-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Gröbers",
+  "provincia": null,
+  "pk": "96,5",
+  "linea": "Magdeburg Hbf – Halle (Saale) Hbf – Leipzig Messe Süd",
+  "texto": "Aguja 81W22, vía 4, dirección Halle (Saale), km 96,5"
+ },
+ "entidades": [
+  "DB Schenker Rail AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 23 de abril de 2014, el tren EZ 51521 de DB Schenker Rail AG descarriló en la aguja 81W22 de la estación de Gröbers. La aguja de alta velocidad con punta de corazón móvil elástica estaba averiada y no pudo colocarse en posición derecha. Los técnicos de señalización y seguridad encargados de asegurar manualmente la aguja solo aseguraron las lengüetas pero dejaron la punta de corazón móvil sin asegurar ni cerrar, informando erróneamente al jefe de maniobras de que la aguja estaba correctamente asegurada. El tren fue autorizado a pasar con señal adicional 7 y descarriló al entrar en el hueco entre el riel de aguja y la punta de corazón móvil.",
+ "causa_directa": "Error de los dos técnicos de señalización y seguridad: no reconocieron que la aguja 81W22 era una aguja de alta velocidad con punta de corazón móvil elástica y no la aseguraron correctamente conforme a la Directriz 482.9001, dejando la punta de corazón móvil sin asegurar ni cerrar.",
+ "causas_sistemicas": "Los técnicos de señalización y seguridad no eran empleados regularmente en la estación de Gröbers y no existían pruebas escritas de su instrucción sobre el emplazamiento. En sus lugares de trabajo habituales no había agujas con punta móvil elástica, y estas no se habían tratado en formaciones durante los tres años anteriores al suceso.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emitieron recomendaciones de seguridad. No hubo fallecidos ni heridos. Daños materiales estimados: 157.930 €.",
+ "fecha": "2014-04-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4324237,
+ "lng": 12.1165279,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gröbers",
+ "estacion": "Gröbers"
+}

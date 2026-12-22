@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-10062-interim-statement-trinec",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2021/CZ-10062 - Interim_statement_Trinec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10062",
+ "titulo": "Colisión del colector de corriente del tren Lv 53484 con dispositivo hákovnice en la estación de Třinec",
+ "fecha_suceso": "2021-06-05",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Třinec",
+  "provincia": null,
+  "pk": "312,820",
+  "linea": null,
+  "texto": "Vía férrea de categoría de ámbito nacional, durante la salida de la vía de estación n.º 3 hacia la vía principal n.º 2 en dirección Český Těšín"
+ },
+ "entidades": [
+  "Inspección de Ferrocarriles (ČR)"
+ ],
+ "resumen": "El 5 de junio de 2021 a las 21:18 h, en la estación ferroviaria de Třinec (pk 312,820), el colector de corriente de una locomotora motriz del tren Lv 53484 colisionó con un dispositivo técnico instalado en el hilo de contacto (hákovnice) durante la salida de la vía de estación n.º 3 hacia la vía principal n.º 2 en dirección Český Těšín. Se produjeron daños en la línea de contacto y en el colector de corriente de la locomotora. La Inspección de Ferrocarriles de República Checa inició la investigación el 11 de junio de 2021 y se encuentra en fase de preparación del borrador del informe.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso de la investigación (interino). El maquinista parece ser de nacionalidad eslovaca; se solicitó a la Inspección Nacional de Trabajo de Eslovaquia un informe sobre su jornada laboral. Se aplicaron los métodos SHELL y el modelo de Reason para el análisis del factor humano.",
+ "fecha": "2021-06-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6873991,
+ "lng": 18.6617328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Třinec",
+ "estacion": "Třinec"
+}

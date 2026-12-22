@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-230411-271211-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-230411-271211-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0017/2011",
+ "titulo": "Descarrilamiento del tren de media distancia 15400 entre Bellvitge-Aguja y Barcelona Sants por rotura de eje",
+ "fecha_suceso": "2011-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bellvitge-Aguja",
+  "provincia": "Barcelona",
+  "pk": "675+220",
+  "linea": "200 Barcelona Sants – Madrid Chamartín",
+  "texto": "PK 675+220, vía II, entre las estaciones de Bellvitge-Aguja 674+835 y Barcelona Sants, término municipal de L'Hospitalet de Llobregat, en curva a la derecha de radio 333 m"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 23 de abril de 2011 a las 09:28, el tren de viajeros de media distancia 15400 de Renfe Operadora, procedente de Lleida Pirineus con destino Barcelona Estació de França, descarrila su último bogie en el PK 675+220 de la línea 200 Barcelona Sants – Madrid Chamartín. El descarrilamiento se debió a la rotura del eje motor número 12, provocado por una fisura originada por un arco eléctrico consecuencia del mal funcionamiento de la toma de tierra. No hubo daños personales. La infraestructura funcionó correctamente y la velocidad del tren era inferior a la máxima permitida.",
+ "causa_directa": "Rotura del último eje de la composición en el sentido de la marcha, provocada por la existencia en la zona de tracción del eje motor de una fisura, muy posiblemente producida por un arco eléctrico generado por mal funcionamiento de la toma de tierra.",
+ "causas_sistemicas": "El plan de mantenimiento vigente no incluía la revisión de la zona de contacto de la escobilla de la toma de tierra con el eje (anillo de deslizamiento o aro de toma de tierra), lo que permitió que el deterioro de dicha pieza pasara inadvertido durante largos periodos.",
+ "recomendaciones": [
+  "Incorporar al plan de mantenimiento del material 440-470 el nuevo procedimiento de inspección de las tomas de tierra y de la zona de contacto del eje. (Destinatario: Renfe Operadora)",
+  "Analizar qué otro tipo de material móvil es susceptible de sufrir un deterioro en sus ejes por un mal funcionamiento de las tomas de tierra, incorporando a su plan de mantenimiento medidas similares. (Destinatario: Renfe Operadora)",
+  "Estudiar la inclusión en el plan de mantenimiento del material 440-470 la inspección por ultrasonidos en alguna intervención intermedia entre las R (reparación general). (Destinatario: Renfe Operadora)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "cz-md-cz-22-11-2018-zz-dpp-pal-n-m-jir-n-m",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 22.11.2018 ZZ DPP Pal. nÃ¡m - Jir. nÃ¡m.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4310/2018/DI",
+ "titulo": "Colisión de dos tranvías de la línea 17 entre las paradas Palackého náměstí y Jiráskovo náměstí en Praga",
+ "fecha_suceso": "2018-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Praga",
+  "pk": null,
+  "linea": "Línea n.º 17 (tranvía)",
+  "texto": "Tramo entre paradas Palackého náměstí y Jiráskovo náměstí, calle Rašínovo nábřeží antes de la intersección con la calle Resslova, distrito municipal de Praga 2"
+ },
+ "entidades": [
+  "Dopravní podnik hlavního města Prahy"
+ ],
+ "resumen": "El 22 de noviembre de 2018 a las 13:57 h, el tranvía de la línea 17 servicio 29 colisionó por alcance contra el tranvía de la línea 17 servicio 3 en el tramo entre las paradas Palackého náměstí y Jiráskovo náměstí en Praga. El conductor del tranvía 17/29 no adaptó la conducción a las condiciones de visibilidad ni mantuvo la distancia segura, cayendo en un microsueño sin reaccionar. Se produjeron 11 heridos y daños por 1 950 000 Kč.",
+ "causa_directa": "No adaptación de la conducción a las condiciones de visibilidad y no cumplimiento de la distancia segura entre dos trenes de tranvía.",
+ "causas_sistemicas": "Evaluación incorrecta o no evaluación del cansancio psíquico o físico y no adopción de medidas para garantizar la seguridad. Incumplimiento de los procedimientos tecnológicos del gestor del ferrocarril y transportista para la circulación entre dos trenes de tranvía que circulan uno detrás de otro. Las normas internas de la DPP no establecen un procedimiento claro para el conductor de tranvía ante una indisposición de salud que no cumpla los criterios de MU.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b7-07r-summary-211107",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B7-07R-Summary-211107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel sin protección en Heikinpellontie, Lahti, Finlandia",
+ "fecha_suceso": "2007-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Lahti–Heinola",
+  "texto": "Paso a nivel sin protección en la carretera Heikinpellontie, Lahti"
+ },
+ "entidades": [],
+ "resumen": "El 21 de noviembre de 2007 un automóvil atravesó un paso a nivel sin protección en la carretera Heikinpellontie, en Lahti (Finlandia), colisionando con una locomotora que circulaba entre Lahti y Heinola. El conductor, único ocupante del vehículo, falleció en el acto. El accidente se debió a que el conductor no vio el tren, posiblemente por falta de alerta al estar familiarizado con el paso a nivel. Las operaciones de rescate se retrasaron debido a errores en la llamada al centro de emergencias y dificultades para localizar el lugar.",
+ "causa_directa": "El conductor del automóvil no vio el tren al atravesar el paso a nivel sin detenerse. Es posible que no estuviera suficientemente alerta debido a su familiaridad con el paso a nivel y a la impresión de que el tráfico ferroviario era infrecuente en ese lugar.",
+ "causas_sistemicas": "El paso a nivel no cumple las normativas relativas a las plataformas de espera. Varios pasos a nivel a lo largo de la vía Lahti–Heinola no tienen suficiente visibilidad. Los retrasos en las operaciones de rescate se debieron a que el control de tráfico llamó al centro de respuesta a emergencias equivocado y a las dificultades para localizar el lugar del accidente.",
+ "recomendaciones": [
+  "Acelerar las inversiones de renovación previstas para la vía en lo que respecta a la seguridad de los pasos a nivel.",
+  "Reducir el límite de velocidad en la vía en los pasos a nivel a un nivel que garantice el nivel de seguridad adecuado.",
+  "Realizar una llamada telefónica directamente desde el lugar del accidente.",
+  "Mejorar la compatibilidad de la información utilizada por los centros de respuesta a emergencias y el control de tráfico para localizar el lugar del accidente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El título del informe indica fecha 21 de noviembre de 2007, mientras que el cuerpo del texto menciona erróneamente 21 de octubre de 2007.",
+ "fecha": "2007-11-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

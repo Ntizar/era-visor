@@ -1,0 +1,49 @@
+{
+ "id": "at-1105",
+ "pais": "AT",
+ "erail_id": "AT-1105",
+ "md_es": "md-es/AT/2010/Vorfallanzeige_2010-01-28_Kollision_Z_663_mit_Gleisschotter.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.180-II/BAV/UUB/SCH/2010",
+ "titulo": "Colisión del tren 663 con remolino de balasto en la línea ÖBB 13001 entre Amstetten y St. Peter-Seitenstetten",
+ "fecha_suceso": "2010-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Amstetten",
+  "provincia": null,
+  "pk": "145,700–148,000",
+  "linea": "ÖBB 13001 (Pottenbrunn – Linz Kleinmünchen)",
+  "texto": "Entre las estaciones Bf Amstetten y Bf St. Peter-Seitenstetten, vía 4, tras el túnel Siebergtunnel"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB Infrastruktur AG",
+  "ÖBB Personenverkehr AG"
+ ],
+ "resumen": "El 28 de enero de 2010, el tren RJ 663 circulaba a 200 km/h por la línea ÖBB 13001 cuando se desprendieron bloques de hielo acumulados en el bajo bastidor de los vehículos. Estos bloques levantaron el balasto de la vía generando un remolino que dañó ejes rodantes, mangueras neumáticas, cables, cristales de ventanillas y el revestimiento exterior de los coches. El maquinista realizó una frenada de emergencia tras detectar anomalías. Un revisor de tren resultó levemente herido.",
+ "causa_directa": "Bloques de hielo desprendidos del bajo bastidor del tren Z 663 a velocidad de 200 km/h levantaron el balasto de la vía, produciendo un remolino que dañó los bogies, ejes rodantes, mangueras neumáticas, cables y ventanillas laterales de los vehículos.",
+ "causas_sistemicas": "Acumulación de nieve húmeda en los espacios inferiores de los vehículos que se endureció por temperaturas nocturnas (< -15 °C) y se desprendió al circular a alta velocidad con temperaturas exteriores cercanas a 0 °C. El escaso perfilado del balasto entre las traviesas (no previsto actualmente en Austria) favoreció la formación de remolinos de balasto a altas velocidades.",
+ "recomendaciones": [
+  "A-072/2010: Adaptación de la normativa al perfilado de las traviesas entre los rieles y eliminación de montículos de tierra junto a los rieles (dirigida al IM).",
+  "A-073/2010: Garantizar que antes de la llegada del invierno se hayan realizado las medidas conforme a A-071/2010 (dirigida al IM).",
+  "A-074/2010: Garantizar la eliminación regular de acumulaciones de nieve y hielo en los vehículos, p. ej. estacionamiento en naves calefactadas o limpieza subterránea (dirigida a la RU).",
+  "A-075/2010: Comprobar si en presencia de acumulaciones de nieve y hielo en los vehículos deben adoptarse medidas operativas como la reducción de velocidad a vmax = 160 km/h (dirigida a la RU)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-01-28",
+ "titulo_erail": "Trains collision with an obstacle, 28/01/2010, ÖBB-Strecke 13001 zwischen Pottenbrunn und Bf Linz Kleinmünchen, zwischen Bf Amstetten und Bf St. Peter-Seitenstetten. // ÖBB-Line 13001 between Pottenbrunn and station Linz Kleinmünchen, between station Amstetten and station St. Peter-Seitenstetten (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 13001 zwischen Pottenbrunn und Bf Linz Kleinmünchen, zwischen Bf Amstetten und Bf St. Peter-Seitenstetten. // ÖBB-Line 13001 between Pottenbrunn and station Linz Kleinmünchen, between station Amstetten and station St. Peter-Seitenstetten",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1215485,
+ "lng": 14.8785961,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Amstetten",
+ "estacion": "Amstetten"
+}

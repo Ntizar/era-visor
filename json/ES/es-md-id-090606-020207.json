@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-090606-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-090606-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0026/2006",
+ "titulo": "Arrollamiento de dos personas en plena vía entre San Cristóbal de los Ángeles y San Cristóbal Industrial (Madrid)",
+ "fecha_suceso": "2006-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Cristóbal Industrial",
+  "provincia": "Madrid",
+  "pk": "9,550",
+  "linea": "Línea 300 Madrid Atocha-Valencia Nord",
+  "texto": "Plena vía, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, a escasos metros de la señal de entrada E2, en curva"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren de Larga Distancia Alaris nº 1184 de Renfe, compuesto por el automotor 490.004 con recorrido Madrid-Castellón de la Plana, arrolló a dos personas en plena vía, en el pk 9,550 de la línea Madrid-Valencia Nord, a las 18:08 del 9 de junio de 2006. Una de las víctimas falleció y la otra resultó herida grave. El maquinista circulaba a 105 km/h (inferior al máximo permitido de 110 km/h), advirtió a las personas con el silbato y activó el freno de emergencia, pero no pudo evitar el impacto. La zona presenta tránsito indebido frecuente de personas que se dirigen a un poblado chabolista cercano.",
+ "causa_directa": "Imprudencia de las víctimas, que estando en las proximidades de las vías, viendo la llegada del tren 1184 y oyendo el silbato del mismo, no abandonaron la zona y resultaron alcanzadas por el estribo del tren.",
+ "causas_sistemicas": "La zona sufre un repetido tránsito no permitido de personas que se dirigen hacia un poblado chabolista situado en la margen izquierda de la vía, pese a existir una pasarela peatonal para el cruce a distinto nivel.",
+ "recomendaciones": [
+  "Se fomenten campañas de concienciación y sensibilización destinadas a la ciudadanía para incidir en el peligro que supone cruzar las vías del ferrocarril por lugares no autorizados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

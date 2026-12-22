@@ -1,0 +1,46 @@
+{
+ "id": "pl-10760",
+ "pais": "PL",
+ "erail_id": "PL-10760",
+ "md_es": "md-es/PL/2025/pl-10760 - raport pkbwk 03 2026_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 03/2026",
+ "titulo": "Dos incidentes en la línea 7 Warszawa Wschodnia Osobowa – Dorohusk por robo de red de contacto y objeto ajeno en vía",
+ "fecha_suceso": "2025-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "112,887 y 115,507",
+  "linea": "línea ferroviaria n.º 7 Warszawa Wschodnia Osobowa – Dorohusk, tramo Zarzeka - Puławy Azoty",
+  "texto": "vía n.º 1, pk 112,887 (robo de hilo de contacto) y vía n.º 1, pk 115,507 (objeto ajeno en carril derecho)"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP PLK S.A. Zakład Linii Kolejowych w Lublinie",
+  "PGE Energetyka Kolejowa S.A. Zakład Mazowiecki",
+  "Straż Ochrony Kolei",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 16 de noviembre de 2025 se produjeron dos incidentes en la línea 7, tramo Zarzeka – Puławy Azoty, en el ámbito del gestor de infraestructura PKP PLK S.A., Sección de Líneas Ferroviarias de Lublin. El primero, a las 20:02 en la vía 1, pk 112,887, fue la entrada del tren MPE 83100/1 con locomotora EU160-016 en un tramo con la red de contacto dañada tras el corte del hilo de contacto por terceras personas que intentaban robarlo. El segundo, a las 23:53 en la vía 1, pk 115,507, consistió en la detección de una placa de acero colocada sobre el carril derecho por autores desconocidos. En ambos casos la causa fundamental fue la intervención de terceras personas mediante robo y vandalismo contra elementos de la infraestructura ferroviaria.",
+ "causa_directa": "Primer incidente: entrada del tren en el tramo con la red de contacto dañada y rebajada como consecuencia del robo del hilo de contacto por corte mecánico. Segundo incidente: colocación por terceros de una placa de acero sobre el carril derecho de la vía n.º 1 en el pk 115,507.",
+ "causas_sistemicas": "Intervención de terceras personas en elementos de la infraestructura ferroviaria consistente en robos, vandalismo y actuaciones vandálicas. Falta de aplicación de sistemas modernos de prevención del robo de la red de contacto ferroviaria.",
+ "recomendaciones": [
+  "PKP Polskie Linie Kolejowe S.A. elaborará un programa de implantación de sistemas modernos de prevención del robo de la red de contacto ferroviaria en las líneas ferroviarias de importancia estatal, con sistemas electrónicos antirrobo, protecciones constructivas y otras acciones organizativas.",
+  "PKP Polskie Linie Kolejowe S.A., en colaboración con la Straż Ochrony Kolei y demás entidades competentes, adoptará acciones para aumentar el nivel de supervisión de determinadas líneas ferroviarias de importancia estatal, en particular de los elementos de infraestructura crítica, mediante la intensificación de inspecciones, desvíos y otras formas de acciones preventivas.",
+  "PKP Polskie Linie Kolejowe S.A., en el marco de la construcción de nuevas redes de contacto y modernización de las existentes, implantará sistemas modernos antirrobo de la red de contacto.",
+  "PKP Polskie Linie Kolejowe S.A., en el marco de las formaciones e instrucciones periódicas impartidas a los trabajadores, abordará las cuestiones relacionadas con la protección de la infraestructura ferroviaria frente a robos y actividades terroristas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-11-16",
+ "titulo_erail": "Infrastructure event, 16/11/2025, section Zarzeka - Puławy Azoty, km 112,800 line 7, track 1 and km 115,500",
+ "ubicacion_erail": "section Zarzeka - Puławy Azoty, km 112,800 line 7, track 1 and km 115,500",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

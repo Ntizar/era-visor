@@ -1,0 +1,44 @@
+{
+ "id": "fr-10079",
+ "pais": "FR",
+ "erail_id": "FR-10079",
+ "md_es": "md-es/FR/2021/FR-10079 - BEATT_2021_06_Rumigny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2021-06",
+ "titulo": "Colisión entre tren de mercancías y convoy rodoviario excepcional en el paso a nivel n.º 17 de Rumigny (Ardenas)",
+ "fecha_suceso": "2021-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ardenas",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel n.º 17 del municipio de Rumigny, sin alumbrado público"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 16 de junio de 2021, poco después de las 3:00, el tren de mercancías peligrosas n.º 48 843, con locomotora y doce vagones cisterna de ácido fosfórico, chocó con un semirremolque que transportaba un barco y quedó inmovilizado en el paso a nivel n.º 17 de Rumigny. El tren circulaba a 92 km/h; la locomotora y ocho vagones descarrilaron, algunos cisternas se perforaron y se escapó producto. El semirremolque y el barco fueron destruidos por la colisión y el incendio posterior. Las infraestructuras ferroviarias sufrieron daños graves, paralizándose el tráfico durante varias semanas.",
+ "causa_directa": "La inmovilización del peso pesado con un semirremolque de poca altura libre sobre las vías férreas poco antes de la llegada del tren.",
+ "causas_sistemicas": "Los conductores del convoy no cumplieron prescripciones reglamentarias (notificación a SNCF Réseau para detener tráficos y cortar catenarios). La organización y preparación del transporte excepcional por la empresa fue deficiente: no se designó jefe de convoy y los conductores no tenían a la vista todas las prescripciones. La orden de autorización era compleja y difícil de comprender. No se realizó reconocimiento previo del PN ni estudio de capacidades de paso. El gestor viario incluyó este PN en rutas para convoys excepcionales sin conocer las obras previas que endurecieron el perfil longitudinal. El sistema ferroviario no proporcionó un bucle de recuperación ante estos incumplimientos.",
+ "recomendaciones": [
+  "Evolución de la normativa sobre circulación de convoyes excepcionales en relación con la designación del jefe de convoy",
+  "Aclaración de las prescripciones recogidas en la orden de autorización",
+  "Puesta a disposición de datos relativos al perfil en longitudinal de la carretera en las inmediaciones y vertical de los PN para facilitar la preparación de viajes por convoyes rodoviarios",
+  "Seguridad a bordo de la cabina de conducción del tren",
+  "Mejora de los intercambios entre gestores de infraestructuras rodoviarias y ferroviarias",
+  "Invitación a SNCF Réseau: enriquecer la formación inicial y continua de los CIL con feedback del accidente y elaborar planes de aproximación a zonas de accidente que incluyan riesgo de fuga de materiales peligrosos"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2021-06-16",
+ "titulo_erail": "Level crossing accident, 16-6-2021, Rumigny, France",
+ "ubicacion_erail": "Rumigny",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

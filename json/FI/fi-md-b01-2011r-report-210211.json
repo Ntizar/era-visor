@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-b01-2011r-report-210211",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2011/B01_2011R_Report-210211.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2011R",
+ "titulo": "Colisión de un tren de mercancías con la parte trasera de otro tren de mercancías en Nokia-Siuro, Finlandia",
+ "fecha_suceso": "2011-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Siuro",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lielahti–Rauma",
+  "texto": "Entre las estaciones de Siuro y Suoniemi, en Nokia"
+ },
+ "entidades": [
+  "VR Group"
+ ],
+ "resumen": "Un tren de mercancías (3811) que se dirigía a asistir a otro tren de mercancías (3801) colisionó con la parte trasera del tren asistido en Nokia, entre Siuro y Suoniemi, el 21.2.2011 a las 4:05. El maquinista del tren asistente falleció en el accidente. La locomotora que colisionó y un vagón sufrieron daños tan graves que hubo que desguazarlos, y otro vagón sufrió graves daños pero pudo ser reparado. El tráfico estuvo interrumpido durante 14 horas.",
+ "causa_directa": "Localización errónea del tren asistido en la situación de asistencia, lo que provocó que el maquinista del tren asistente creyera que el otro tren estaba más lejos y se acercara con velocidad excesiva (43 km/h al impacto). La oscuridad y la geometría de la vía impidieron detectar el tren asistido a tiempo para evitar la colisión.",
+ "causas_sistemicas": "La avería del regulador de voltaje de carga de la locomotora Dv12 principal del tren asistido provocó la caída del voltaje de la batería y la parada del tren. La escasa experiencia del maquinista del tren asistido con las locomotoras Dv12 y la resolución de sus problemas influyó en que no notara el voltaje demasiado bajo de las baterías. Falta de uso de llamadas grupales en la comunicación ante situaciones excepcionales.",
+ "recomendaciones": [
+  "Implantar un sistema de ubicación por satélite lo antes posible para ayudar en la localización de trenes. Destinatario: Agencia Finlandesa de Seguridad del Tráfico, Agencia Finlandesa de Tráfico y VR Group. [B1/11R/S321]",
+  "Equipar las locomotoras y unidades de tren con diagramas de resolución de problemas tipo lista de verificación para ayudar al maquinista ante averías en la línea. Destinatario: operadores de material rodante. [B1/11R/S322]",
+  "Instalar reflectores en los extremos de los vagones de mercancías. Destinatario: operadores de material rodante. [B1/11R/S323]",
+  "Limitar la velocidad de la unidad de asistencia a 35 km/h cuando se desplace para asistir a un tren en la línea. Destinatario: Agencia Finlandesa de Seguridad del Tráfico. [B1/11R/S324]",
+  "Convertir el uso de llamadas grupales en la comunicación en un procedimiento estándar en situaciones excepcionales. Destinatario: Agencia Finlandesa de Tráfico y operadores de material rodante. [B1/11R/S325]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

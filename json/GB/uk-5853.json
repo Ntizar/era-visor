@@ -1,0 +1,42 @@
+{
+ "id": "uk-5853",
+ "pais": "GB",
+ "erail_id": "UK-5853",
+ "md_es": "md-es/UK/2018/UK 06.11.2018 R072019_190711_Stoats_Nest_Junction.md",
+ "modelo": "qwen4-max",
+ "expediente": "07/2019",
+ "titulo": "Trabajador de vía atropellado por un tren en Stoats Nest Junction, cerca de Purley",
+ "fecha_suceso": "2018-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Stoats Nest Junction",
+  "provincia": "Gran Londres",
+  "pk": null,
+  "linea": "London Victoria–Brighton",
+  "texto": "En las inmediaciones de Stoats Nest Junction, cerca de Purley; el punto kilométrico se indica como 14¼."
+ },
+ "entidades": [
+  "Southern",
+  "Network Rail",
+  "Vital Human Resources Ltd"
+ ],
+ "resumen": "Alrededor de las 00:28 h del 6 de noviembre de 2018, el tren 1H721 de Southern, procedente de London Victoria con destino a Three Bridges y circulando a unos 111 km/h, atropelló y causó la muerte de un trabajador de vía cerca de Stoats Nest Junction. El accidente ocurrió después de que el trabajador hubiera colocado equipos en la vía para proteger una ocupación de ingeniería. Tras colocar la protección, caminó hasta el extremo de la zona protegida y continuó de espaldas al tráfico ferroviario por una vía abierta. Probablemente estaba fatigado y pudo distraerse por problemas personales relacionados con la ausencia del asistente de apoyo a la ocupación que debía acompañarlo.",
+ "causa_directa": "El trabajador de vía salió de la zona protegida y continuó caminando de espaldas al tráfico ferroviario por una vía abierta, donde fue alcanzado por el tren. Es posible que creyera que no se acercarían trenes por esa vía.",
+ "causas_sistemicas": "La naturaleza del trabajo expuso al trabajador al riesgo mientras colocaba la protección de la ocupación. Los procesos de gestión del proveedor de mano de obra no identificaron ni abordaron suficientemente el riesgo de fatiga entre personal contratado con cero horas, ni impidieron que el personal se ausentara del trabajo sin ser detectado.",
+ "recomendaciones": [
+  "Network Rail debe revisar cómo gestiona los riesgos asociados al uso de trabajadores con contratos de cero horas y sus requisitos sobre los sistemas de los proveedores de mano de obra, incluyendo fatiga, competencia y aptitud del personal crítico para la seguridad, y supervisión de quienes trabajan solos o fuera del horario habitual.",
+  "Vital Rail Human Resources Ltd debe encargar una revisión independiente de las acciones adoptadas tras el accidente para evaluar su completitud y eficacia en presencia del personal responsable de sistemas seguros de trabajo, notificación de ausencias e irregularidades, instrucciones sobre sueño del personal de protección y devolución de paquetes SSOW; debe implantar las mejoras adicionales necesarias."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-11-06",
+ "titulo_erail": "Accident to persons caused by RS in motion, 06-11-18, Stoats Nest Junction (United Kingdom)",
+ "ubicacion_erail": "Stoats Nest Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

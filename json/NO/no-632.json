@@ -1,0 +1,44 @@
+{
+ "id": "no-632",
+ "pais": "NO",
+ "erail_id": "NO-632",
+ "md_es": "md-es/NO/2008/Report-extract-EN-27072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en coche motor del tren 449 cerca de la estación de Stjørdal, línea de Nordland, Noruega",
+ "fecha_suceso": "2008-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Stjørdal",
+  "provincia": null,
+  "pk": "37,7",
+  "linea": "línea de Nordland (Trondheim–Steinkjer)",
+  "texto": "A unos 500 m al norte de la estación de Stjørdal, PK 37,7 km, sentido norte"
+ },
+ "entidades": [
+  "NSB AS"
+ ],
+ "resumen": "El domingo 27 de julio de 2008, el tren 449 con 66 pasajeros circulaba por la línea de Nordland cuando se inició un incendio en el coche motor a la altura del PK 37,7, cerca de la estación de Stjørdal. El maquinista detectó humo y avería eléctrica, detuvo el tren y llamó al servicio de emergencias, pero el centro de control de tráfico de Trondheim no informó al servicio de bomberos. La causa subyacente parece ser omisiones en la inspección final tras la sustitución y reparación del generador realizada el 7 de abril de 2008. Además, hubo incertidumbre sobre la ubicación exacta del tren durante la notificación al servicio de bomberos.",
+ "causa_directa": "Bornas de cable del generador flojas, posiblemente por tipo incorrecto, instalación inadecuada o apriete insuficiente de las tuercas de la caja de conexiones tras la sustitución del generador, lo que provocó un incendio en el coche motor.",
+ "causas_sistemicas": "Deficiencias en la inspección final tras el examen y reparación del generador; falta de claridad en los procedimientos de notificación entre tren, controlador de tráfico y servicios de emergencia; incertidumbre sobre la ubicación del tren al informar al servicio de bomberos; comunicación deficiente del sistema de gestión de seguridad a subcontratistas.",
+ "recomendaciones": [
+  "RW 2009/T12: El Inspectorado Ferroviario Noruego debe solicitar a la Administración Ferroviaria Nacional de Noruega y a los operadores de tráfico que mejoren los procedimientos de notificación para que se cumplan y se comunique información necesaria y correcta entre el tren y el centro de control de tráfico."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-07-27",
+ "titulo_erail": "Fire in RS, 27/07/2008, Stjørdal Nordlansdbanen (Norway)",
+ "ubicacion_erail": "Stjørdal Nordlansdbanen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.4703865,
+ "lng": 10.9137562,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stjørdal",
+ "estacion": "Stjørdal"
+}

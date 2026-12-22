@@ -1,0 +1,45 @@
+{
+ "id": "dk-md-20070708-aamarken",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2007/20070708_Aamarken.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-000151",
+ "titulo": "Paso indebido de señal VI en la estación de Åmarken el 8 de julio de 2007",
+ "fecha_suceso": "2007-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Åmarken",
+  "provincia": null,
+  "pk": null,
+  "linea": "S-banen (línea de trenes de cercanías)",
+  "texto": "Señal VI (M) de la estación de Åmarken, circulación por vía izquierda entre Vallensbæk y Åmarken"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El 8 de julio de 2007 a las 11:12, el tren de cercanías 15334 pasó la señal VI de la estación de Åmarken que mostraba «Alto» a unos 70 km/h. El tren circulaba por la vía izquierda debido a trabajos en la vía principal, lo que implicaba que el sistema HKT estaba desconectado y el maquinista debía reaccionar solo a señales exteriores. El desvío 03 b no estaba determinado cuando el tren pasó la señal, existiendo riesgo de colisión con el tren 15433 estacionado en la vía 2 o de descarrilamiento. No se produjeron daños personales ni materiales.",
+ "causa_directa": "El maquinista del tren 15334 no percibió haber pasado la señal VI en posición «Alto», posiblemente distraído por el personal trabajando en el área de vías delante de la estación de Åmarken.",
+ "causas_sistemicas": "La visibilidad de la señal VI no cumplía los requisitos vigentes (190 m frente a los 250 m exigidos). Faltaba la marca de distancia de 400 m delante de la señal I. Se constató que esta forma de circulación por vía izquierda no se había practicado y ensayado suficientemente, como indican varios incidentes similares registrados en corto período.",
+ "recomendaciones": [
+  "La Autoridad de Transporte (Trafikstyrelsen), en colaboración con DSB-S-tog, debe evaluar si la formación inicial y continua en circulación con señales exteriores y circulación en vía única es suficiente para realizar esta forma de circulación sin riesgo aumentado respecto a la circulación normal supervisada por HKT."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6398033,
+ "lng": 12.4997751,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Åmarken",
+ "estacion": "Åmarken"
+}

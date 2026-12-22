@@ -1,0 +1,46 @@
+{
+ "id": "de-5607",
+ "pais": "DE",
+ "erail_id": "DE-5607",
+ "md_es": "md-es/DE/2018/Untersuchungsbericht_Zugkollision_Cuxhaven_20022018.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-02/007-3323",
+ "titulo": "Colisión de trenes en la estación de Cuxhaven entre un tren de mercancías y una locomotora estacionada",
+ "fecha_suceso": "2018-02-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Cuxhaven",
+  "provincia": null,
+  "pk": "271,9",
+  "linea": null,
+  "texto": "Vía 28, desvío 16, estación de Cuxhaven"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Rail Cargo Carrier-PCT GmbH",
+  "DB Cargo AG"
+ ],
+ "resumen": "El 20.02.2018 hacia las 21:02 h, el tren de mercancías DGS 59750 (RCC-PCT GmbH) procedente de Bremerhaven colisionó al entrar en la vía 28 de la estación de Cuxhaven con una locomotora del tren EK 53681 (DB Cargo AG) estacionada en la vía contigua 27, más allá de la señal de límite del desvío. El jefe de maniobras (Fdl) autorizó la entrada del tren sin comprobar adecuadamente que la ruta estuviera libre. La colisión se produjo a unos 40 km/h, resultando dos personas heridas leves y daños materiales estimados en tres millones de euros.",
+ "causa_directa": "Error de trabajo del jefe de maniobras (Fdl) en la comprobación de la vía libre: autorizó la entrada del DGS 59750 a la vía 28 aunque una locomotora estacionada en la vía contigua 27 sobresalía más allá de la señal de límite del desvío y bloqueaba parcialmente el itinerario de entrada.",
+ "causas_sistemicas": "Las indicaciones del Bebu sobre los límites de los sistemas de liberación de vías eran incorrectas. No se instalaron bloqueos auxiliares en la palanca de ruta ni en la aguja 16, lo que habría impedido la autorización de entrada errónea. Se observa superficialidad y negligencia en la aplicación de normas elementales de explotación ferroviaria por parte de algunos empleados.",
+ "recomendaciones": [
+  "Reafirmar la recomendación de seguridad 1/2018 (emitida tras la colisión en Leese-Stolzenau): minimizar el riesgo de error humano mediante el empleo del sistema automático de liberación de vías."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-20",
+ "titulo_erail": "Trains collision, 20-02-18, Cuxhaven (Germany)",
+ "ubicacion_erail": "Cuxhaven",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.8602658,
+ "lng": 8.7048196,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cuxhaven",
+ "estacion": "Cuxhaven"
+}

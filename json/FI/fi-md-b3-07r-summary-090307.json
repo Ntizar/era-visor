@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-b3-07r-summary-090307",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B3-07R-Summary-090307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel de Parikkala entre turismo y autobús ferroviario, Särkisalmi, Finlandia",
+ "fecha_suceso": "2007-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Parikkala",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Sinkonen, zona residencial de Särkisalmi"
+ },
+ "entidades": [],
+ "resumen": "Un accidente en paso a nivel entre un turismo y un autobús ferroviario procedente de Savonlinna con destino a Parikkala tuvo lugar en Särkisalmi el 9 de marzo de 2007 a las 16:13 h. El conductor y el pasajero del turismo fallecieron, mientras que el personal del tren y los pasajeros resultaron ilesos. El turismo quedó completamente destrozado y el tren sufrió daños menores.",
+ "causa_directa": "El conductor del turismo no miró con la suficiente atención en ambos sentidos al acercarse al paso a nivel.",
+ "causas_sistemicas": "La proximidad del paso a nivel de Melkoniementie, paralelo a la vía, pudo haber convencido al conductor de que el paso estaba despejado, provocando que no observara la vía al llegar al paso a nivel.",
+ "recomendaciones": [
+  "Que se elimine el paso a nivel de Sinkonen, situado en la zona residencial de Särkisalmi (Junta de Investigación de Accidentes)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.5585758,
+ "lng": 29.5030789,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Parikkala",
+ "estacion": "Parikkala"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "cz-5951",
+ "pais": "CZ",
+ "erail_id": "CZ-5951",
+ "md_es": "md-es/CZ/2019/CZ-5951 - 20200611_Kostelec_190329.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1194/2019/DI",
+ "titulo": "Descarrilamiento de un vehículo ferroviario de tracción del tren Mn 83306 en la estación de Kostelec u Heřmanova Městce",
+ "fecha_suceso": "2019-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kostelec u Heřmanova Městce",
+  "provincia": null,
+  "pk": "17,721",
+  "linea": "Prachovice – Přelouč",
+  "texto": "Vía ferroviaria categoría regional, aguja n.º 2, pk 17,721"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s.",
+  "Chládek a Tintěra Pardubice. a. s."
+ ],
+ "resumen": "El 29 de marzo de 2019, a las 10:51 h, el tren de mercancías Mn 83306 (una locomotora circulando en solitario) descarriló en la aguja n.º 2 de la estación de Kostelec u Heřmanova Městce, en la línea Prachovice–Přelouč. El descarrilamiento se debió a que la lengüeta derecha de la aguja presentaba una forma inadecuada tras unas obras de soldadura y rectificado realizadas por el contratista Chládek a Tintěra Pardubice a. s. La recepción de las obras por parte del gestor de la infraestructura no detectó el defecto. No hubo daños personales; el daño material ascendió a 302 597 Kč.",
+ "causa_directa": "El paso del tren Mn 83306 por la aguja n.º 2, cuya lengüeta derecha se encontraba, tras la ejecución de las obras de reparación, en un estado técnico no satisfactorio (forma inadecuada por rectificado excesivo tras la soldadura).",
+ "causas_sistemicas": "Rectificado inadecuado de la lengüeta por el contratista; incumplimiento de los procedimientos tecnológicos de control y recepción por parte del empleado del gestor de la vía; ausencia de un procedimiento tecnológico unívoco y claro que resumiera los parámetros de recepción de la lengüeta tras la soldadura y el rectificado.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medidas para garantizar que el gestor de la vía Správa železnic y demás gestores de vías creen procedimientos tecnológicos uniformes y claros para la comprobación y medición de las lengüetas de agujas tras su soldadura y rectificado, y los unifiquen en un único documento vinculante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-29",
+ "titulo_erail": "Train derailment, 29-03-19, Kostelec u Hermanova Mestce station (Czech Republic)",
+ "ubicacion_erail": "Kostelec u Hermanova Mestce station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9207317,
+ "lng": 15.6511222,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kostelec u Heřmanova Městce",
+ "estacion": "Kostelec u Heřmanova Městce"
+}

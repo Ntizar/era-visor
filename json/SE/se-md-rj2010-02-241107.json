@@ -1,0 +1,45 @@
+{
+ "id": "se-md-rj2010-02-241107",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2010_02-241107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-20/07",
+ "titulo": "Incendio en máquina de trabajos de vía DSS 1866B durante transporte en tren de mercancías en Grötingen, condado Z",
+ "fecha_suceso": "2007-11-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Grötingen",
+  "provincia": "condado Z",
+  "pk": "528.420",
+  "linea": "Vännäs–Ånge",
+  "texto": "Fuera de la estación de Grötingen, km 528.420, durante transporte en tren de mercancías Gt 36577"
+ },
+ "entidades": [
+  "Banverket",
+  "Infranord",
+  "Transportstyrelsen"
+ ],
+ "resumen": "El 24 de noviembre de 2007 a las 14:35 se produjo un incendio en una máquina de trabajos de vía DSS 1866B que viajaba inactiva como carga dentro del tren de mercancías Gt 36577 entre Vännäs y Ånge. Tras recorrer unos 250 km, el maquinista observó humo procedente de la máquina y detuvo el tren en Grötingen. El incendio se desarrolló rápidamente con llamas en el compartimento del motor, quemando también la catenaria. La DSS quedó totalmente destruida.",
+ "causa_directa": "Fallo eléctrico y cortocircuito en un cable con tensión de batería entre el interruptor principal y partes energizadas de la máquina. Mangueras hidráulicas cercanas se quemaron al entrar en contacto con el cable, incendiando el aceite hidráulico derramado.",
+ "causas_sistemicas": "El personal de Banverket realizó instalaciones eléctricas propias sin consultar con los talleres ni con el responsable de maquinaria, provocando un sistema eléctrico deficiente e infradimensionado. No existía barrera que impidiera al personal realizar mantenimiento por su cuenta ni sistema de seguimiento donde las reparaciones fueran revisadas por el responsable de máquinas. Ausencia de sistema de rociadores en la máquina, lo que permitió la destrucción total.",
+ "recomendaciones": [
+  "A Transportstyrelsen: velar por que Infranord garantice que la función de las máquinas y las actualizaciones de planos durante remodelaciones o modificaciones estén documentadas (RJ 2010:02 R1)",
+  "A Transportstyrelsen: velar por que Infranord, en sus propias remodelaciones, ampliaciones o conexiones en unidades de máquina, garantice que se realice un análisis de riesgos y consecuencias (RJ 2010:02 R2)",
+  "A Transportstyrelsen: velar por que Infranord garantice el historial de reparaciones antes de la revisión anual, la aprobación de la máquina y la inspección técnica (RJ 2010:02 R3)",
+  "A Transportstyrelsen: considerar la introducción de un sistema de certificación para personal autorizado para mantenimiento y reparaciones (RJ 2010:02 R4)",
+  "A Transportstyrelsen: velar por que Banverket revise su sistema de gestión de seguridad, incluyendo la formación del personal, los procedimientos y la documentación que acompaña a las unidades de máquina durante el traspaso entre el personal (RJ 2010:02 R5)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-11-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

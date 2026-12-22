@@ -1,0 +1,41 @@
+{
+ "id": "hu-5379",
+ "pais": "HU",
+ "erail_id": "HU-5379",
+ "md_es": "md-es/HU/2017/HU 04.07.2017 2017-0850-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0850-5",
+ "titulo": "Descarrilamientos de tranvías en el cambio del vía muerta de la estación terminal Újköztemető (jul y oct 2017)",
+ "fecha_suceso": "2017-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Újköztemető",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cambio del vía muerta de la estación terminal Újköztemető, Hungría"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 4 de julio de 2017 un tranvía T5C5 de la línea 28A y el 29 de octubre de 2017 un tranvía TW6000 de la línea 37 descarrilaron, cada uno con un eje, al entrar en el vía muerta de la estación terminal Újköztemető. En ambos casos el desvío implicado se encontraba en posición media. El semáforo de desvío indicaba falsamente posición recta, lo que impidió que los maquinistas percibieran la anomalía. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El desvío permaneció en posición media durante la circulación del tranvía, y el maquinista no percibió esta condición porque el semáforo de desvío indicaba falsamente una imagen de señalización de posición terminal.",
+ "causas_sistemicas": "La instrucción de circulación no proporciona normas coherentes sobre los semáforos de desvío y la fiabilidad de sus imágenes de señalización. Los maquinistas solo notifican una pequeña parte de las averías experimentadas. El dispositivo accionador de desvíos es de estructura antigua y funciona de forma insegura cuando es accionado por tranvías que circulan dentro del límite de velocidad pero en su franja superior.",
+ "recomendaciones": [
+  "BA2017-0850-5-01: La KBSZ recomienda a Budapesti Közlekedési Zrt. que revise la consonancia entre las soluciones técnicas y las normas de señalización empleadas en los semáforos de desvío de su red de tranvías, y que adopte medidas para que las capacidades técnicas de los dispositivos disponibles estén en consonancia con las normas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Segundo suceso relacionado: expediente 2017-1388-5 (ERAIL HU-5476), descarrilamiento del 29 de octubre de 2017 en el mismo cambio. Ambos sucesos investigados conjuntamente en este informe final.",
+ "fecha": "2017-07-04",
+ "titulo_erail": "Train derailment, 04-07-17, Új köztemeto (Hungary)",
+ "ubicacion_erail": "Új köztemeto",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

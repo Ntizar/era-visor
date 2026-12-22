@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-10040-final-report-investigation-excerpts-en",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2021/DE-10040 final report investigation excerpts EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías EZK 53810 y maniobra en la estación de Fallersleben (Alemania)",
+ "fecha_suceso": "2021-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Fallersleben",
+  "provincia": null,
+  "pk": null,
+  "linea": "Braunschweig–Fallersleben",
+  "texto": "Estación de Fallersleben, vía 363, durante trayecto desde Braunschweig"
+ },
+ "entidades": [
+  "DB Cargo AG"
+ ],
+ "resumen": "El 31/03/2021 hacia las 18:00, el tren de mercancías EZK 53810 colisionó con una maniobra compuesta por dos unidades de tracción en la estación de Fallersleben, durante el trayecto desde Braunschweig. La unidad de tracción del tren de mercancías y la maniobra descarrilaron. Una persona resultó con heridas leves y los daños se estimaron en 3.655.000 EUR. El suceso fue causado por el maquinista de maniobras que pasó la señal luminosa 363 R indicando «alto» sin autorización.",
+ "causa_directa": "El maquinista de maniobras introdujo la maniobra en la vía del tren de mercancías EZK 53810 sin el permiso del señalero, pasando la señal luminosa 363 R que indicaba «alto». Las condiciones de iluminación pudieron contribuir a una interpretación errónea de la señal.",
+ "causas_sistemicas": "Las condiciones de iluminación en el momento del suceso pudieron influir en que el maquinista no reconociera la señal de alto. El maquinista no emitió la llamada de emergencia GSM-R requerida tras reconocer su error, lo que impidió reducir la magnitud de los daños mediante una frenada de emergencia del tren entrante.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "DB Cargo AG ha implementado medidas de formación y supervisión para mejorar la capacidad de reconocimiento de señales de alto. La EBA no formuló recomendaciones de seguridad.",
+ "fecha": "2021-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4234993,
+ "lng": 10.7174392,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fallersleben",
+ "estacion": "Fallersleben"
+}

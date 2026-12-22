@@ -1,0 +1,42 @@
+{
+ "id": "it-md-raccomandazioni-firenze-cascine-270313",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2013/Raccomandazioni_Firenze_Cascine-270313.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/373/2013",
+ "titulo": "Incendio de la locomotora 445-1039 del tren 3024 de Trenitalia en la estación de Firenze Cascine",
+ "fecha_suceso": "2013-03-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Firenze Cascine",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Firenze Cascine"
+ },
+ "entidades": [
+  "Trenitalia SpA"
+ ],
+ "resumen": "El 27 de marzo de 2013 se produjo el incendio de la locomotora D445-1039 durante las operaciones del tren 3024 de Trenitalia en la estación de Firenze Cascine. La Comisión ministerial de investigación constituida mediante Decreto Directivo n.º 20 de 05.04.2013 emitió un informe final con recomendaciones dirigidas a la Agencia Nacional para la Seguridad Ferroviaria y a Trenitalia. Las recomendaciones se centran en la revisión de los planes de mantenimiento de las juntas de dilatación del conducto de escape de gases calientes de la turbina, modificaciones técnicas de componentes sometidos a ciclos térmicos gravosos, campañas de inspección generalizadas sobre locomotoras D445 y la mejora de los sistemas de instalación contra incendios.",
+ "causa_directa": null,
+ "causas_sistemicas": "Posible degradación de las juntas de dilatación del conducto de escape de gases calientes de la turbina de las locomotoras D445 por ciclos térmicos y esfuerzos mecánicos, sin controles específicos suficientes en los planes de mantenimiento.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Agencia Nacional para la Seguridad Ferroviaria / Trenitalia S.p.A.): Analizar la posibilidad de introducir modificaciones en los Planes de Mantenimiento previendo controles para verificar el estado de integridad y desgaste de las juntas de dilatación del conducto de escape de gases calientes de la turbina de las locomotoras D445, y controles específicos sobre todos los componentes para los que solo se prevén operaciones de desmontaje y montaje en la revisión periódica.",
+  "Recomendación 2 (destinatario: Agencia Nacional para la Seguridad Ferroviaria / Trenitalia S.p.A.): Analizar la posibilidad de introducir modificaciones técnicas en los componentes sometidos a ciclos térmicos particulares y gravosos y a esfuerzos que comporten tensiones, si de los controles anteriores se desprende que no pueden garantizarse los márgenes de seguridad necesarios.",
+  "Recomendación 3 (destinatario: Agencia Nacional para la Seguridad Ferroviaria / Empresas ferroviarias con locomotoras D445): Realizar en el plazo más breve posible una campaña generalizada de controles exhaustivos sobre las juntas de dilatación de todas las locomotoras D445, con controles visuales e instrumentales no destructivos.",
+  "Recomendación 4 (destinatario: Agencia Nacional para la Seguridad Ferroviaria / Empresas ferroviarias con locomotoras D445): Valorar la conveniencia de modificar la instalación contra incendios transformándola en una instalación automática con doble umbral de intervención de las sondas (1er umbral alarma óptica acústica, 2.º umbral activación automática del agente extintor)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe completo está disponible en el sitio web www.mit.gov.it, sección de documentos de la Dirección General de Investigaciones Ferroviarias.",
+ "fecha": "2013-03-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

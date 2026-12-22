@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-291012-290113-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_291012_290113_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0071/2012",
+ "titulo": "Arrollamiento de vehículo en paso a nivel entre Miguelturra y Pozuelo de Calatrava (Ciudad Real)",
+ "fecha_suceso": "2012-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Miguelturra",
+  "provincia": "Ciudad Real",
+  "pk": "257+758",
+  "linea": "522 Manzanares - Ciudad Real",
+  "texto": "Paso a nivel clase A, tramo Almagro - Ciudad Real, término municipal de Miguelturra"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 29 de octubre de 2012 a las 09:52, el tren de viajeros de media distancia 18081 de Renfe Operadora, procedente de Ciudad Real con destino Alicante, arrolló a un vehículo todoterreno que invadió el gálibo de la vía en el paso a nivel clase A del PK 257+758 de la línea 522 Manzanares-Ciudad Real. El maquinista accionó el silbato y el freno de urgencia circulando a 47 km/h, sin conseguir evitar el arrollamiento. El conductor del vehículo resultó herido leve. Se detectó que el tráfico en dicho paso a nivel había aumentado sustancialmente en 2012 debido a una nueva rotonda, por lo que la IMD actual superaba la considerada para la protección existente.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que cruzó el paso a nivel cuando pasaba el tren 18081 sin cerciorarse de la posible circulación de trenes.",
+ "causas_sistemicas": "Aumento sustancial del tráfico vehicular en el paso a nivel en 2012 debido a la puesta en servicio de una rotonda de acceso a la CM-45 y A-43, haciendo que la IMD actual fuera superior al valor considerado (A=15,73) para la categoría de protección del paso.",
+ "recomendaciones": [
+  "71/12-1: A la mayor brevedad posible, solicitar al titular del camino (Ayuntamiento de Miguelturra), el valor actual de la intensidad media diaria (IMD) de vehículos. Destinatario: Dirección General de Ferrocarriles (DGF).",
+  "71/12-2: Conocido el valor actual de la IMD, proceder a adecuar por quien corresponda las características del paso a lo establecido en la OM de 2 de agosto de 2001 sobre supresión y protección de pasos a nivel. Destinatario: Dirección General de Ferrocarriles (DGF)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tras el suceso, la limitación temporal de velocidad en el paso a nivel se redujo de 60 km/h a 40 km/h. La CIAF tuvo conocimiento de otro arrollamiento de vehículo similar en este mismo paso a nivel ocurrido el 17/09/2011.",
+ "fecha": "2012-10-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

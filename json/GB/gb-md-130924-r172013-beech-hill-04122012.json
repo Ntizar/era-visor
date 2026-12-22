@@ -1,0 +1,43 @@
+{
+ "id": "gb-md-130924-r172013-beech-hill-04122012",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/130924_R172013_Beech_Hill_04122012.md",
+ "modelo": "qwen4-max",
+ "expediente": "17/2013",
+ "titulo": "Colisión entre un tren de pasajeros y un automóvil en el paso a nivel de Beech Hill, cerca de Finningley",
+ "fecha_suceso": "2012-12-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Finningley",
+  "provincia": null,
+  "pk": null,
+  "linea": "Gainsborough Trent Junction–Doncaster",
+  "texto": "Paso a nivel de barrera media automática (AHB) de Beech Hill, en Springs Road, entre Beckingham y Finningley, a unas 11 millas (17,6 km) de Gainsborough y 6½ millas (10,4 km) de Doncaster; vía doble y recta"
+ },
+ "entidades": [
+  "East Midlands Trains",
+  "Network Rail"
+ ],
+ "resumen": "A las 12:31 del martes 4 de diciembre de 2012, el tren de pasajeros 2K36 (servicio de las 11:54 de Lincoln a Doncaster), operado por East Midlands Trains y formado por una unidad de un solo vagón que circulaba a 60 mph (96 km/h), embistió un automóvil en el paso a nivel AHB de Beech Hill. Un niño pequeño que ocupaba el vehículo resultó gravemente herido y falleció posteriormente en el hospital; la conductora también fue hospitalizada, mientras que ninguno de los 20 pasajeros ni los dos tripulantes del tren sufrió lesiones. El registrador de datos mostró que el paso a nivel funcionaba correctamente, con las barreras bajadas cuando el automóvil se aproximó, y no se hallaron averías en las pruebas posteriores. La conductora declaró no haber visto parpadear las señales wig-wag; hacía sol bajo invernal tras chubascos, con la calzada mojada y deslumbramiento. Los ensayos de laboratorio de las unidades wig-wag revelaron lámparas de 36 W con lentes rojas de diseño obsoleto cuya intensidad luminosa estaba muy por debajo de la especificación. El tren no descarriló, pero se perforó el depósito de combustible sin incendio, y la vía permaneció cerrada hasta las 06:11 del 6 de diciembre.",
+ "causa_directa": "El automóvil atravesó la barrera bajada del paso a nivel de Beech Hill y se situó en el camino del tren; la conductora no percibió las señales luminosas wig-wag intermitentes al aproximarse, en condiciones de sol bajo, fondo brillante y deslumbramiento sobre la calzada mojada.",
+ "causas_sistemicas": "Las unidades wig-wag estaban equipadas con lámparas de 36 W y lentes rojas de diseño obsoleto (E.W.Bliss 'Eagle Signal Company') cuya intensidad luminosa medida (101–222 cd) estaba muy por debajo del mínimo especificado de 500 cd (BR908:1969), con un color fuera del rango permitido. Network Rail carecía de planes para sustituir estas unidades por otras más brillantes y de un proceso para detectar la necesidad de dicha sustitución, así como de métodos para evaluar el riesgo de deslumbramiento y fondo brillante y de un proceso de inspección y mantenimiento que verificara el cumplimiento del estándar de rendimiento.",
+ "recomendaciones": [
+  "A los gestores de infraestructura: identificar los pasos a nivel equipados con lámparas wig-wag de 36 W y elaborar planes para sustituirlas por unidades LED.",
+  "A los gestores de infraestructura: implantar un método para evaluar el riesgo de que el fondo brillante y el deslumbramiento solar impidan la visibilidad de los wig-wags y las barreras, proponer e implementar medidas de mitigación (p. ej. wig-wags LED de mayor potencia, faldones de barrera), incluyendo formación e información del personal evaluador.",
+  "A los gestores de infraestructura: desarrollar, en colaboración con la industria, un nuevo tipo de wig-wag LED 'más luminoso' e instalarlo en los emplazamientos donde el deslumbramiento solar y la alta luminancia de fondo sean un problema.",
+  "A los gestores de infraestructura: mejorar el proceso de inspección y mantenimiento de las lámparas wig-wag para garantizar que siguen cumpliendo su estándar de rendimiento especificado, mediante pruebas/inspecciones o sustitución al final de una vida útil definida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El RAIB emitió un Consejo de Seguridad Urgente el 16 de abril de 2013 sobre las señales wig-wag con lámparas y lentes de 36 W fabricadas por E.W.Bliss 'Eagle Signal Company'. Se cita un incidente similar en el paso a nivel AHB de Cridling Stubbs (línea Shaftholme Jn.–Knottingley) el 27 de febrero de 2013.",
+ "fecha": "2012-12-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

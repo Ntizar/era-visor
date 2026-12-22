@@ -1,0 +1,47 @@
+{
+ "id": "no-md-katterat-250209",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/Katterat-250209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/10",
+ "titulo": "Colisión entre el tren de obras 59007 y el tren de mineral 9909 en la estación de Katterat, línea Ofotbanen",
+ "fecha_suceso": "2009-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Katterat",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ofotbanen",
+  "texto": "Vía 2, túnel Hundal, estación de Katterat"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "Malmtrafikk AS"
+ ],
+ "resumen": "El 25 de febrero de 2009 a las 09:29, el tren de obras 59007 embistió el último vagón del tren de mineral vacío 9909, que esperaba el cruce con el tren de pasajeros 90 en la vía 2 dentro del túnel Hundal de la estación de Katterat. El tren de obras estaba compuesto por un tractor de vía Robel con una aspiradora de nieve Lameco acoplada delante y una pala de nieve detrás, con 7 personas a bordo. El personal resultó levemente herido, pero tanto el tractor como la aspiradora sufrieron daños considerables. El accidente se produjo porque el maquinista no recordó que el tren de mineral seguía detenido en la vía 2 y puso el tren en movimiento sin autorización tras retirarse la liberación local.",
+ "causa_directa": "El maquinista del tren de obras 59007 no era consciente de que el tren de mineral 9909 seguía detenido en la vía 2 y puso el tren en movimiento sin haber recibido la orden de circulación del jefe de tráfico tras pasar el tren de estado de maniobra a estado de tren.",
+ "causas_sistemicas": "La comunicación del jefe de tráfico no fue lo suficientemente clara e inequívoca; el uso de fraseología incompleta pudo inducir a error al maquinista (mensaje de que el tren 9908 estaba cancelado); los tres túneles de la estación impiden la visión visual de las vías; no existía almacenamiento seguro de las conversaciones entre jefe de tráfico y maquinista; y no se reforzaron adecuadamente las diferencias entre tren y maniobra.",
+ "recomendaciones": [
+  "Reforzar la importancia de una comunicación clara y correcta y de la emisión de órdenes en relación con la circulación de trenes. Destinatario: Administración Ferroviaria del Estado (vía Autoridad Ferroviaria del Estado). Ref. JB 2009/18T.",
+  "Reforzar frente al personal en servicio la diferencia entre tren y maniobra y las consecuencias de esto. Destinatario: Administración Ferroviaria del Estado (vía Autoridad Ferroviaria del Estado). Ref. JB 2009/19T.",
+  "Establecer un sistema que garantice el cumplimiento del § 10-9 del Reglamento de Seguridad sobre almacenamiento seguro de comunicaciones, e introducir rutinas y procedimientos que garanticen que siempre se utilicen teléfonos registrados. Destinatario: Administración Ferroviaria del Estado (vía Autoridad Ferroviaria del Estado). Ref. JB 2009/20T."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 68.3974755,
+ "lng": 17.9657828,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Katterat",
+ "estacion": "Katterat"
+}

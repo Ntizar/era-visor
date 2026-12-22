@@ -1,0 +1,47 @@
+{
+ "id": "uk-303",
+ "pais": "GB",
+ "erail_id": "UK-303",
+ "md_es": "md-es/UK/2007/191207_R452007_LeightonBuzzard_25032007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "45/2007",
+ "titulo": "Colisión tren/vehículo en paso a nivel abierto de Shenley Hill Road, Ferrocarril de Leighton Buzzard",
+ "fecha_suceso": "2007-03-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Bedfordshire",
+  "pk": null,
+  "linea": "Pages Park–Stonehenge Works (Leighton Buzzard Railway)",
+  "texto": "Paso a nivel abierto de Shenley Hill Road, al norte del cruce con Mile Tree Road, en las afueras de Leighton Buzzard"
+ },
+ "entidades": [
+  "Leighton Buzzard Railway Ltd",
+  "RAIB"
+ ],
+ "resumen": "Un tren del Ferrocarril de Leighton Buzzard colisionó a baja velocidad con un vehículo Mercedes 4x4 en el paso a nivel abierto de Shenley Hill Road. El conductor del vehículo no se detuvo en la señal de ceda el paso y entró en el paso a nivel justo cuando el tren se aproximaba. El maquinista aplicó el freno de emergencia pero no pudo evitar la colisión; el tren empujó el vehículo lateralmente. No se reportaron lesiones. El paso a nivel tenía antecedentes de múltiples casi-sucesos e incidentes previos.",
+ "causa_directa": "El conductor del vehículo a motor no se detuvo en la señal de ceda el paso inmediatamente al norte del paso a nivel.",
+ "causas_sistemicas": "La vegetación impedía ver el tren al acercarse al paso a nivel; las zonas de visión no cumplían los requisitos de RSPG parte 2E; la señalización vial no era conforme a los estándares; la ausencia de guardabarras podía inducir a una percepción errónea de prioridad; existían múltiples casi-sucesos previos sin reporte al RAIB.",
+ "recomendaciones": [
+  "Leighton Buzzard Railway Ltd debería cambiar el método de explotación del paso a nivel abierto de Shenley Hill Road para exigir que el tren se detenga y permita que el tráfico se detenga antes de entrar en el paso a nivel.",
+  "Bedfordshire County Council debería cortar la vegetación alrededor del paso a nivel abierto de Shenley Hill Road e implantar un proceso de gestión de la vegetación con el fin de cumplir los requisitos de zona de visión de RSPG 2E Apéndice B.",
+  "Bedfordshire County Council y Leighton Buzzard Railway Limited, según corresponda, deberían asegurar que las señales de tráfico y las marcas viales de los pasos a nivel de LBR cumplan con los diagramas 771, 775 y 785 tal como se definen en las Traffic Signs Regulations and General Directions 2002 y recomendados en RSPG Parte 2E."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-03-25",
+ "titulo_erail": "Level crossing accident, 25/03/2007, Leighton Buzzard, (Shenley Hill Road crossing), Bucks (United Kingdom)",
+ "ubicacion_erail": "Leighton Buzzard, (Shenley Hill Road crossing), Bucks",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9168039,
+ "lng": -0.6770382,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leighton Buzzard",
+ "estacion": "Leighton Buzzard"
+}

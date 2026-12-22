@@ -1,0 +1,46 @@
+{
+ "id": "be-md-final-report-ede-17122007",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/Final report Ede-17122007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Caída fatal de un joven desde el exterior de un tren en marcha tras la parada de Ede (línea 89)",
+ "fecha_suceso": "2007-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ede",
+  "provincia": null,
+  "pk": null,
+  "linea": "89 Denderleeuw – Burst",
+  "texto": "Aproximadamente 2.500 m aguas abajo de la parada de Ede, a la altura del punto de señalización A94"
+ },
+ "entidades": [
+  "NMBS Holding",
+  "Infrabel"
+ ],
+ "resumen": "El 17 de diciembre de 2007, el maquinista del tren E7969 observó un cuerpo humano junto a la vía, aproximadamente 2.500 m después de la parada de Ede en la línea 89. La víctima resultó ser un estudiante de dieciséis años que había viajado en el tren E2277 con destino a Zottegem. La investigación concluyó que el joven saltó espontáneamente al exterior del tren en marcha, aferrándose al asa junto a la puerta del vagón de equipajes, y cayó durante una frenada a causa de las fuerzas de inercia y el efecto frío en las manos.",
+ "causa_directa": "La víctima se situó en el exterior del tren en marcha, de pie en el peldaño de la puerta del vagón de equipajes, sujetándose al asa disponible. Durante una frenada de 113 a 100 km/h, las fuerzas de inercia y el efecto frío provocaron que perdiera el agarre y cayera, estrellándose contra el cimiento de un poste de la catenaria.",
+ "causas_sistemicas": "Existencia de un asa junto a la puerta del vagón de equipajes que facilita el acceso no autorizado al exterior del tren. Influencia potencial de imágenes de trainsurfing circulantes en internet que pueden motivar comportamientos de riesgo en jóvenes.",
+ "recomendaciones": [
+  "Eliminar todo el equipamiento de los vagones que no sea estrictamente indispensable o útil, en particular las asas junto a las puertas del vagón de equipajes, para prevenir su uso indebido.",
+  "Actuar activamente contra los fenómenos de trainsurfing, stopping y hopping mediante medidas preventivas y represivas, especialmente frente a su glorificación en sitios web."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9109246,
+ "lng": 3.9863339,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ede",
+ "estacion": "Ede"
+}

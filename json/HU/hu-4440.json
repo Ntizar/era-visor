@@ -1,0 +1,42 @@
+{
+ "id": "hu-4440",
+ "pais": "HU",
+ "erail_id": "HU-4440",
+ "md_es": "md-es/HU/2014/HU 18.06.2014 2014_0605_5_Papirgyar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0605-5",
+ "titulo": "Descarrilamiento de tren de pasajeros en la línea del Ferrocarril Estatal Forestal de Lillafüred, Papírgyár-Puskaporos",
+ "fecha_suceso": "2014-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Papírgyár-Puskaporos",
+  "provincia": null,
+  "pk": "53",
+  "linea": "Ferrocarril Estatal Forestal de Lillafüred (LÁEV)",
+  "texto": "PK 53, tramo entre las estaciones Papírgyár-Puskaporos"
+ },
+ "entidades": [
+  "É szakedıZrt.",
+  "LÁEV"
+ ],
+ "resumen": "El 18 de junio de 2014, la locomotora D02-510 del tren regional de pasajeros n.º 2300 descarriló con un eje en el PK 53, en el tramo entre las estaciones Papírgyár-Puskaporos, en la línea del Ferrocarril Estatal Forestal de Lillafüred. Este fue el tercer descarrilamiento en una serie de cinco ocurridos en un período corto de tiempo con dos locomotoras que remolcaban trenes de pasajeros. No se produjeron lesiones personales ni daños materiales, pero la repetición motivó al KBSZ a investigar a partir del tercer evento. La causa directa fue la instalación de muelles más blandos de lo necesario en el bogie renovado de la locomotora.",
+ "causa_directa": "En el bogie renovado de la locomotora D02-510 se instalaron muelles helicoidales más blandos de lo necesario en los meses anteriores a los sucesos, provocando una marcha inestable que derivó en el descarrilamiento.",
+ "causas_sistemicas": "La demolición del taller de reparación sin sustitución previa; ausencia de un sistema de mantenimiento verificable de vehículos (sin normas, medios ni documentación); falta de instrumentos de medición básicos para la seguridad de circulación; encargo de piezas de repuesto sin especificaciones exactas ni verificación de conformidad; normas de mantenimiento de la vía obsoletas e injustificadamente estrictas.",
+ "recomendaciones": [
+  "A la empresa ferroviaria: eliminar las deficiencias en el mantenimiento de vehículos, implantar un sistema de mantenimiento con determinación objetiva, registro y verificación periódica de dimensiones y datos de seguridad de circulación, así como el sistema documental correspondiente.",
+  "A los ferrocarriles de ancho métrico: elaborar su instrucción de supervisión de la vía con límites dimensionales permisivos justificados y proporcionales a los riesgos de seguridad.",
+  "Garantizar la consonancia entre la carga por eje soportable por la vía, la carga por eje autorizada y la carga por eje de los vehículos circulantes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-06-18",
+ "titulo_erail": "Train derailment, 6/18/2014, Papírgyár és Puskaporos (Hungary)",
+ "ubicacion_erail": "Papírgyár és Puskaporos",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "fr-4732",
+ "pais": "FR",
+ "erail_id": "FR-4732",
+ "md_es": "md-es/FR/2014/FR 09.12.2014 Rapport_BEATT_2014-014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2014-014",
+ "titulo": "Alcance de un Tren Expreso Regional aparcado en andén por un tren de vigilancia de la Infraestructura en Saint-Germain-des-Fossés (03)",
+ "fecha_suceso": "2014-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Saint-Germain-des-Fossés",
+  "provincia": "Allier",
+  "pk": null,
+  "linea": "Moulins–Clermont-Ferrand",
+  "texto": "Estación de Saint-Germain-des-Fossés, vía A en andén, segunda parte. Maniobra desde señal Cv13 en vía de servicio n.º 5bis hacia vía A."
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 15 de diciembre de 2014 a las 8h37, el tren de vigilancia de la Infraestructura n.º 819 070 alcanzó al TER n.º 873 355 que permanecía aparcado en la vía A en andén de la estación de Saint-Germain-des-Fossés, con 80 viajeros a bordo. El tren de vigilancia realizaba una maniobra de retroceso desde una vía de servicio hacia la vía A, con visibilidad nula debido a la composición del convoy (vehículo plataforma en cabeza ocultando la vista al maquinista) y sin jefe de maniobra. Siete personas resultaron heridas: cuatro viajeros del TER y tres agentes de SNCF Réseau.",
+ "causa_directa": "Decisión del maquinista del tren de vigilancia de la Infraestructura de realizar una maniobra de retroceso sin visibilidad, en dirección a vías principales ocupadas, sin estar guiado por un jefe de maniobra, en contradicción con los procedimientos reglamentarios y la lógica de seguridad.",
+ "causas_sistemicas": "Ausencia del jefe de maniobra designado por error de organización; intercambio telefónico impreciso entre el maquinista y el agente de circulación que llevó a suponer que la vía estaba libre; composición del tren de vigilancia impidiendo la visibilidad delantera al conductor; comunicaciones telefónicas no grabadas; falta de seguimiento operativo adecuado para detectar desviaciones de comportamiento.",
+ "recomendaciones": [
+  "R1 (SNCF Réseau): Garantizar el registro y la trazabilidad de los intercambios telefónicos entre los conductores de los trenes y los agentes del servicio gestor de los tráficos y de las circulaciones cuyos números de teléfono figuran en las informaciones técnicas de las líneas de la red ferroviaria nacional.",
+  "Invitación a SNCF Réseau a apoyarse en la retroexperiencia de este suceso para la formación continua y el seguimiento de sus maquinistas de trenes de vigilancia de la Infraestructura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-09",
+ "titulo_erail": "Level crossing event, 09-12-14, Montauban (France)",
+ "ubicacion_erail": "Montauban",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2090521,
+ "lng": 3.4304262,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saint-Germain-des-Fossés",
+ "estacion": "Saint-Germain-des-Fossés"
+}

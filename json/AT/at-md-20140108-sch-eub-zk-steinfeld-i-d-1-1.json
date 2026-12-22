@@ -1,0 +1,49 @@
+{
+ "id": "at-md-20140108-sch-eub-zk-steinfeld-i-d-1-1",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2014/20140108_SCH_EUB_ZK_Steinfeld_i.D_1.1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.355-IV/BAV/UUB/SCH/2014",
+ "titulo": "Colisión del tren secundario Z 99962 con un empleado de mantenimiento en la estación de Steinfeld im Drautal",
+ "fecha_suceso": "2014-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Steinfeld im Drautal",
+  "provincia": "Kärnten",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Steinfeld im Drautal, vía 1, dirección a Spittal-Millstättersee, zona del aguja 51"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG"
+ ],
+ "resumen": "Un trabajador de mantenimiento de infraestructuras entró sin autorización en la zona de peligro de la vía 1 de la estación de Steinfeld im Drautal y comenzó sus trabajos sin registrarse ante el jefe de maniobras competente (Fdl-BEKO) de la estación de Greifenburg-Weißensee. El tren secundario Z 99962 circulaba conforme a las normas con una vía libre establecida para SKl. Debido a la niebla intensa (visibilidad de unos 50 m) y a las particularidades del lugar (curva y puente carretero), el conductor solo percibió a la persona en el último momento e inició una frenada de emergencia, pero no pudo evitar la colisión. La persona fue arrojada unos 25 metros y resultó mortalmente herida.",
+ "causa_directa": "Entrada no autorizada en instalaciones ferroviarias y comienzo de los trabajos por parte del trabajador accidentado sin registrarse ante el Fdl competente.",
+ "causas_sistemicas": "Este accidente forma parte de una serie de accidentes relacionados con trabajos en la zona de vía. Se detectaron deficiencias en la jerarquía de medidas de seguridad, en la documentación de obras, en la cobertura efectiva de funciones de seguridad y coordinación, y en la instrucción previa de los trabajadores sobre los peligros de la explotación ferroviaria.",
+ "recomendaciones": [
+  "A-2014/044: La empresa ferroviaria debe garantizar, mediante prescripciones vinculantes y supervisión exhaustiva, que las medidas de seguridad para trabajos en la zona de vía se establezcan y apliquen conforme a la normativa legal, respetando la jerarquía inequívoca de medidas de seguridad. Destinatario: IM.",
+  "A-2014/045: La empresa ferroviaria debe adoptar medidas organizativas para simplificar y unificar la documentación necesaria para la preparación y ejecución de obras de construcción, evitando errores de planificación y ejecución. Destinatario: IM.",
+  "A-2014/046: La empresa ferroviaria debe adoptar medidas organizativas para simplificar y unificar las funciones y tareas necesarias en la ejecución de obras en la zona de peligro de las vías, garantizando que todas las funciones exigidas por ley estén efectivamente cubiertas y revisando las funciones adicionales no previstas legalmente. Destinatario: IM.",
+  "A-2014/047: La empresa ferroviaria debe adoptar medidas organizativas para que las medidas necesarias se establezcan de forma inequívoca y se cumplan de manera exhaustiva antes del inicio de las obras (p. ej., instrucción sobre peligros de la explotación ferroviaria). Destinatario: IM.",
+  "A-2014/048: La empresa ferroviaria debe adoptar medidas organizativas para que las obras no se inicien hasta que todas las medidas de preparación necesarias se hayan completado de forma fiable (instrucción de trabajadores, prueba auditiva, autorización coordinada). Destinatario: IM.",
+  "A-2014/049: En el marco de la supervisión ferroviaria, adoptar medidas estructurales más amplias: revisión de disposiciones no armonizadas, reconsideración de la dotación de funciones de coordinación, y reducción de interfaces en obras situadas en la zona de peligro de las vías. Destinatario: bmvit."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-01-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7528484,
+ "lng": 13.259942,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Steinfeld im Drautal",
+ "estacion": "Steinfeld im Drautal"
+}

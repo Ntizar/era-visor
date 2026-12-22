@@ -1,0 +1,47 @@
+{
+ "id": "no-md-hovedbanen-080308",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2008/Hovedbanen-080308.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2008/08",
+ "titulo": "Fallo de frenado del tren de mercancías 41941 en la aproximación a la estación de Strømmen, Hovedbanen",
+ "fecha_suceso": "2008-03-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Strømmen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hovedbanen",
+  "texto": "Aproximación a la estación de Strømmen, sentido hacia Lillestrøm"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "SweMaint AB",
+  "Ahaus-Alstätter Eisenbahn AG"
+ ],
+ "resumen": "El tren de mercancías 41941 salió de Alnabru el 8 de marzo de 2008 con un retraso de 4h20min tras una larga sesión de localización de averías en los frenos. En la aproximación a Strømmen, el maquinista detectó un efecto de frenado muy inferior al esperado y tuvo que aplicar el freno de emergencia. La revisión posterior en Roven reveló que los frenos solo estaban activados en los primeros cuatro vagones y el primer bogie del vagón cinco. La causa fue una manguera de freno retorcida sobre el bogie central del vagón 33684955117-9, que se había torcido durante el remontaje tras los trabajos de mantenimiento en SweMaint AB.",
+ "causa_directa": "La manguera de freno retorcida sobre el bogie central del vagón n.º 33684955117-9 provocó un estrechamiento parcial de la tubería de freno, impidiendo el correcto funcionamiento de los frenos en la mayor parte del tren. Se considera probable que la manguera se retorciera durante el remontaje tras los trabajos de mantenimiento en SweMaint AB en Gotemburgo.",
+ "causas_sistemicas": "Los procedimientos internos de CargoNet AS no proporcionaban instrucciones adecuadas para la localización de averías durante las pruebas de freno ni límites temporales para decidir la cancelación de trenes. La documentación de seguridad recibida del propietario del vagón (AAE) era inadecuada. No existía análisis de riesgo documentado para este tipo de vagón respecto a la posibilidad de bloqueo de tubería de freno por manguera retorcida. El tipo de avería no estaba identificada en catálogos internacionales ni en los planes de formación. La espiral de acero que rodea la manguera dificultaba la detección visual de la torsión. La gestión de seguridad entre propietario, proveedor de mantenimiento y usuario no funcionó satisfactoriamente.",
+ "recomendaciones": [
+  "Recomendación JB 2008/17T: La Inspección Nacional de Ferrocarriles debería ordenar a CargoNet AS que evalúe si las normas internas sobre pruebas de freno son adecuadas y se cumplen, y que complemente las normas y planes de formación con instrucciones sobre localización de averías y respuestas a situaciones de avería.",
+  "Recomendación JB 2008/18T: La Inspección Nacional de Ferrocarriles debería comprobar que las empresas ferroviarias que arriendan material rodante obtengan acceso a toda la documentación necesaria sobre su uso y mantenimiento seguros y envíen comentarios sobre las experiencias al propietario del material y a la autoridad de registro."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9493761,
+ "lng": 11.0019618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Strømmen",
+ "estacion": "Strømmen"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "ie-5740",
+ "pais": "IE",
+ "erail_id": "IE-5740",
+ "md_es": "md-es/IE/2018/IE 17.08.2018 RAIU 2019R003 LC XM220.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-R003",
+ "titulo": "Camión golpeado por un tren en el paso a nivel de Cartron XM220, Co. Mayo, 17 de agosto de 2018",
+ "fecha_suceso": "2018-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Co. Mayo",
+  "pk": null,
+  "linea": "Ballina–Manulla Junction",
+  "texto": "Paso a nivel XM220 (Cartron), tipo O/OP operado por el usuario"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ-IM)",
+  "Iarnród Éireann (IÉ-RU)",
+  "Consejo del Condado de Mayo"
+ ],
+ "resumen": "Un camión del Consejo del Condado de Mayo condujo hacia el paso a nivel XM220 de Cartron sin detenerse a buscar trenes, y fue golpeado por el tren de mercancías K801 que cubría la ruta Ballina–North Wall Dublin. El camión fue lanzado fuera del tren hacia la cuneta adyacente. El conductor del camión quedó aturdido y abandonó la escena antes de la llegada de los servicios de emergencia; fue tratado posteriormente en el Hospital General de Mayo. El conductor del tren también fue trasladado al hospital por shock.",
+ "causa_directa": "El conductor del camión no se detuvo en el paso a nivel XM220 para buscar trenes que se aproximaban, como era obligatorio, sino que condujo hacia el paso a nivel entrando en la trayectoria del tren que venía en sentido contrario.",
+ "causas_sistemicas": "Las barreras en el PN XM220 fueron dejadas abiertas por el usuario anterior (práctica habitual en este cruce). El conductor del camión pudo estar distraído por la maniobra de conducción y las condiciones meteorológicas. La señalización de advertencia anticipada puede no ser adecuada para comunicar a los usuarios que se acercan a una línea ferroviaria. IÉ-IM no había tomado acciones suficientes en el PN XM220 para prevenir su uso indebido regular.",
+ "recomendaciones": [
+  "Recomendación 2019003-01: IÉ-IM debe considerar opciones para mejorar el LC XM220 con el fin de minimizar la necesidad de acción directa por parte de los usuarios.",
+  "Recomendación 2019003-02: IÉ-IM debe llevar a cabo una revisión completa de los pasos a nivel conocidos por su uso indebido operados por el usuario en vías públicas y privadas, y desarrollar un programa para cerrar o mejorar dichos pasos a nivel; cuando sea posible, abordar primero los de mayores riesgos.",
+  "Recomendación 2019003-03: DTTAS debe revisar, en consulta con las partes interesadas pertinentes, su actual señalización de advertencia anticipada (W 121) con el objetivo de cambiarla para dejar claro a los usuarios que se acercan a un paso a nivel operado por el usuario. También deben considerar la introducción de otras medidas de calmado del tráfico."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-08-17",
+ "titulo_erail": "Level crossing accident, 17-08-18, Level Crossing XM 220 Claremorris, Co Mayo (Ireland)",
+ "ubicacion_erail": "Level Crossing XM 220 Claremorris, Co Mayo",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.7208805,
+ "lng": -9.0026994,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Claremorris",
+ "estacion": "Claremorris"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "dk-md-dk-10401-2023-163-redeg-relse-roskilde-viby-sj-sporbeliggenh",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10401 - 2023-163 Redegørelse Roskilde-Viby Sj Sporbeliggenhedsfejl efter styret underboring (28-02-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-163",
+ "titulo": "Elevación del vía entre Roskilde y Viby Sjælland por encima de valores límite tras perforación dirigida",
+ "fecha_suceso": "2023-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Roskilde-Viby Sj.",
+  "provincia": "Selandia",
+  "pk": "39,817",
+  "linea": "Roskilde–Viby Sjælland",
+  "texto": "vía derecha, pk 39,817, lugar de perforación dirigida bajo los raíles"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren regional 2233 pasó a unos 155 km/h por el pk 39,817 en el tramo entre Roskilde y Viby Sj., donde el vía se había elevado hasta 55 mm (λ=25-70 m) y 19 mm (λ=3-25 m) como consecuencia de un blow-up de una perforación dirigida bajo los raíles. El maquinista percibió un golpe seco y que los bogies se habían elevado de los raíles, existiendo riesgo de descarrilamiento. El blow-up se produjo probablemente porque la trayectoria de perforación pasaba cerca de una zona con drenajes recientemente instalados y terreno excavado previamente, no incluida en la evaluación del proyecto. El experto en vías asignado a la supervisión no advirtió la elevación del vía.",
+ "causa_directa": "Un blow-up de lodo de perforación desde la trayectoria de perforación dirigida elevó el vía hasta 55 mm en dirección de altura (λ=25-70 m), superando los valores límite de seguridad. El blow-up ocurrió probablemente a través de una zona donde los estratos de suelo habían sido excavados para la instalación de drenajes en 2022, no contemplada en la evaluación del proyecto de perforación.",
+ "causas_sistemicas": "La interfaz con el proyecto de vía Roskilde-Ringsted (drenajes) no se incluyó en la evaluación de riesgos de la perforación dirigida. El peligro de error de posición del vía por blow-up no fue cuantificado como magnitud medible comparable con los valores límite de BN1-38-6, por lo que no se impusieron restricciones de tráfico. La formación del experto en vías no incluía aspectos sobre supervisión de vías durante perforaciones dirigidas. Se confió en la supervisión visual como barrera de seguridad, pero esta no garantiza la detección de errores de posición del vía a tiempo.",
+ "recomendaciones": [
+  "DK-2024 R1: Que la Agencia de Transporte (Trafikstyrelsen) garantice que Banedanmark, mediante la gestión de riesgos de perforaciones dirigidas y teniendo en cuenta factores humanos, introduzca barreras proactivas y/o reactivas suficientes y eficaces para reducir el riesgo de error de posición del vía a un nivel aceptable."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

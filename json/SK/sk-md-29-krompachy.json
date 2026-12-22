@@ -1,0 +1,40 @@
+{
+ "id": "sk-md-29-krompachy",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2019/29_Krompachy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "16505/2020/SŽDD/36009",
+ "titulo": "Descarrilamiento del tren Pn 57103 de LOKORAIL en NŽST Krompachy, desvío n.º 30, pk 144,628",
+ "fecha_suceso": "2019-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "NŽST Krompachy",
+  "provincia": null,
+  "pk": "144,628",
+  "linea": "Margecany – Krompachy",
+  "texto": "Desvío n.º 30, vía n.º 1, aguja n.º 30, sentido de marcha hacia Krompachy"
+ },
+ "entidades": [
+  "LOKORAIL, a.s.",
+  "ŽSR (Železnice Slovenskej republiky)"
+ ],
+ "resumen": "El 16.02.2019 a las 18:34 h, durante el paso del tren de mercancías Pn 57103 del operador LOKORAIL por la NŽST Krompachy, se produjo un descarrilamiento grave de categoría A2. Descarrilaron 10 vagones originados en el vagón n.º 33 56 542 3121-6 (6.º detrás de la locomotora), cuyo par de ruedas presentaba una llanta desplazada axialmente. Se produjeron daños en la superestructura ferroviaria gestionada por ŽSR y la interrupción total del tráfico en el tramo Margecany – Krompachy desde el 16.02.2019 hasta el 19.02.2019, con retrasos acumulados de más de 10 000 minutos en trenes de pasajeros. El daño total preliminar causado fue de 3 880 474,27 euros.",
+ "causa_directa": "Avería técnica del vehículo ferroviario: deslizamiento de la llanta fuera del disco de la rueda izquierda del primer eje del bogie trasero del vagón n.º 33 56 542 3121-6, provocando el descarrilamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Comprobación más exhaustiva de los componentes funcionales de las ruedas de los vehículos ferroviarios (KV). Destinatarios: ŽSR, LOKORAIL a.s., Dopravný úrad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-02-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "no-md-2012-08-bj-rnefjell-281011",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/2012_08_Bjørnefjell-281011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/08",
+ "titulo": "Descarrilamiento del tren de mercancías 4045 en Bjørnfjell, línea Ofotbanen (Noruega)",
+ "fecha_suceso": "2011-10-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bjørnfjell stasjon",
+  "provincia": null,
+  "pk": "39,3706",
+  "linea": "Ofotbanen",
+  "texto": "Pk 39,3706 en la línea Ofotbanen, aprox. 1 km antes de Bjørnfjell stasjon, dentro de un cobertizo de nieve, pendiente 14,9‰, radio de curva 300 m"
+ },
+ "entidades": [
+  "GreenCargo AB",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 28 de octubre de 2011 a las 01:49, el tren de mercancías 4045 de Green Cargo AB descarriló en el pk 39,3706 de la línea Ofotbanen, aproximándose a Bjørnfjell stasjon. El tren, compuesto por 2 locomotoras Rc4 y 15 vagones, circulaba entre Narvik y Alnabru. Un eje descarriló y el tren recorrió unos 1000 metros hasta la aguja 1 de la estación, donde se detuvo tras perder la tensión del hilo de contacto. Descarrilaron la segunda locomotora y los dos primeros vagones, con daños en traviesas, raíles y agujas.",
+ "causa_directa": "La comisión no encontró una causa única clara. Consideró más probable que un eje del bogie trasero del segundo locomotor fuera el primero en descarrilar, aunque no descartó que fuera un eje del primer vagón. Varios factores desfavorables combinados —desgaste de vía y ruedas, y una composición del tren con vagones ligeros delante y pesados detrás— redujeron los márgenes de seguridad al mínimo.",
+ "causas_sistemicas": "La combinación de desgaste tanto de la vía como de las ruedas, junto con una distribución de carga del tren desfavorable pero legal (vagones ligeros en la parte delantera y pesados en la trasera), hizo al tren sensible a movimientos de péndulo longitudinales con grandes fuerzas de presión. Factores individuales dentro de valores aceptables contribuyeron conjuntamente al riesgo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe simplificado. La investigación concluye que es un buen ejemplo de la importancia de la interacción entre material rodante e infraestructura.",
+ "fecha": "2011-10-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

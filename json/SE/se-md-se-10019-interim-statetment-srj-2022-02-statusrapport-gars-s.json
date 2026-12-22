@@ -1,0 +1,39 @@
+{
+ "id": "se-md-se-10019-interim-statetment-srj-2022-02-statusrapport-gars-s",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2021/SE-10019 - Interim Statetment - SRJ-2022_02-Statusrapport-Garsås.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-2/21",
+ "titulo": "Incidente de colisión entre el tren 8121 y el tren 9672 en el tramo Garsås–Rättvik, condado de Dalarna",
+ "fecha_suceso": "2021-02-01",
+ "tipo_informe": "interino",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de Dalarna",
+  "pk": null,
+  "linea": "Garsås–Rättvik",
+  "texto": "Tramo Garsås–Rättvik, sentido Rättvik hacia Garsås"
+ },
+ "entidades": [
+  "Trafikverket",
+  "SJ AB",
+  "GreenCargo AB"
+ ],
+ "resumen": "El 1 de febrero de 2021 a las 05:22, el tren de pasajeros 8121 (Mora–Borlänge, SJ AB) dejó de indicar en el sistema de señales en dos ocasiones en el tramo Garsås–Rättvik. Al cesar la indicación, el cuadro de señales estableció la vía para el tren de mercancías 9672 (Borlänge–Mora, GreenCargo AB) desde Rättvik hacia Garsås, generando una situación de riesgo de colisión. El despachador bloqueó el tramo y las señales pasaron a detención para el tren 9672 antes de que este pasara por Rättvik. El tren 8121 se detuvo en una señal entre Garsås y Rättvik. No hubo lesiones ni daños materiales.",
+ "causa_directa": "Se observó una capa física en la parte superior de los carriles en una parte del tramo, lo que probablemente impidió el contacto eléctrico entre los carriles y las ruedas del tren 8121, provocando la pérdida de indicación en el sistema de señales.",
+ "causas_sistemicas": "La indicación segura de los vehículos ferroviarios durante el viaje es una de las bases de la lógica y construcción del sistema de señales; la funcionalidad deficiente de la vía desde una perspectiva sistémica es relevante.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe preliminar (informe de situación). La investigación continúa y se espera la publicación del informe final.",
+ "fecha": "2021-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

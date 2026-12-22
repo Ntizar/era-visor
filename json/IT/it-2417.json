@@ -1,0 +1,49 @@
+{
+ "id": "it-2417",
+ "pais": "IT",
+ "erail_id": "IT-2417",
+ "md_es": "md-es/IT/2013/IT 25.06.2013 RELAZIONE_INDAGINE_17.02.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías 60629 en la estación de Formia-Gaeta por rotura de cojinete",
+ "fecha_suceso": "2013-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Formia - Gaeta",
+  "provincia": null,
+  "pk": "118+648",
+  "linea": "Roma – Villa Literno",
+  "texto": "Cuarto vía (vía de circulación impar) de la estación de Formia - Gaeta; primer descarrilamiento detectado en el pk 118+648 entre las estaciones de Itri y Fondi-Sperlonga, dentro del túnel Vivola"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI",
+  "SITFA SpA"
+ ],
+ "resumen": "El 25 de junio de 2013 a las 02:41, el tren de mercancías 60629, remolcado por la locomotora E652.054 con 17 vagones, se descarriló en la estación de Formia-Gaeta con los cuatro últimos vagones. El descarrilamiento fue provocado por la pérdida del cojinete del primer eje del lado derecho del 15º vagón (tipo Laaers 152), debido al sobrecalentamiento que causó la fusión del fuselaje y los cojinetes, dañando la infraestructura durante unos 10 km. El punto de primer descarrilamiento se detectó en el pk 118+648, dentro del túnel Vivola, entre las estaciones de Itri y Fondi-Sperlonga.",
+ "causa_directa": "Rotura del fusillo y del casquillo del 1° eje del lado derecho del bogie del 15° vagón (n.º 23834363032-9) del tren 60629, por sobrecalentamiento excesivo de las partes rodantes del cuerpo del casquillo y cedencia termoplástica.",
+ "causas_sistemicas": "1) El tipo de casquillo empleado en los vagones Laaers 152 presenta problemas de diseño que determinan estanqueidad insuficiente al agua. 2) La periodicidad de los controles del casquillo no resultó adecuada para prevenir el evento. 3) Gestión errónea de la alarma RTB en Priverno-Fossanova el 28.05.2013 sin activación de los flujos de comunicación al mantenedor, lo que habría permitido detener el tren y apartar el vagón. 4) Disposición insuficiente del Puesto de Control de Priverno-Fossanova para presentar alarmas de anomalía de manera eficaz al operador.",
+ "recomendaciones": [
+  "A la ANSF: que esmere para que los titulares de los vagones tipo Laaers 152 aumenten la frecuencia temporal de las inspecciones del tren de rodadura, con especial atención al conjunto buje-eje, y verifiquen su eficacia.",
+  "A la ANSF: que inste a los titulares de los vagones a realizar inspecciones del conjunto buje-eje cada vez que el material rodante se vuelva a poner en circulación tras un largo periodo de inmovilización.",
+  "A la ANSF: que proceda a acciones eficaces encaminadas a evitar la subestimación de las alarmas procedentes de las interfaces RTB/RTF, transmitiendo información sobre anomalías térmicas de bujes a los sujetos interesados.",
+  "A la ANSF: que verifique que la información relativa a las instalaciones RTB y alertas de anomalía se hagan visibles de manera accesible a los operadores de los Puestos de Control."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-06-25",
+ "titulo_erail": "Train derailment, 6/25/2013, Formia-Gaeta (Italy)",
+ "ubicacion_erail": "Formia-Gaeta",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.258869,
+ "lng": 13.606168,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Formia-Gaeta",
+ "estacion": "Formia-Gaeta"
+}

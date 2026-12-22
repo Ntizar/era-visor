@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-cz-14-09-2014-zz-p-ev-ov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2014/CZ 14.09.2014 ZZ PÅ™evÃ½Å¡ov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2796/2014/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 66399 entre las estaciones de Choťovice y Převýšov, pk 15,884",
+ "fecha_suceso": "2014-09-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "15,884",
+  "linea": "tramo entre Choťovice y Převýšov",
+  "texto": "vía estatal, entre las estaciones de Choťovice y Převýšov, pk 15,884, vía n.º 1"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 14 de septiembre de 2014 a las 21:13 h, el tren de mercancías Pn 66399 descarriló 15 vagones en la vía estatal entre las estaciones de Choťovice y Převýšov, en el pk 15,884. El suceso se produjo por la superación de los valores límite de peralte y alabeo de la vía, incluida una variación brusca no permitida de la curvatura. No hubo heridos. El daño total ascendió a 7 962 405 Kč.",
+ "causa_directa": "Superación de los valores límite de peralte y alabeo de la vía, incluida la variación brusca no permitida de la curvatura de la vía.",
+ "causas_sistemicas": "Adopción de medidas ineficaces para eliminar la influencia de la desviación de la geometría de la vía (GPK) que se desarrolla de forma permanente sobre la seguridad de la explotación de la vía; estado deficiente del subsuelo ferroviario (plataforma ferroviaria), que a su vez afecta al estado de la GPK.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC, organización estatal: garantizar que los resultados de todas las inspecciones centradas en la superestructura ferroviaria realizadas conforme a la normativa legal e interna (en particular SŽDC S 2/3) queden debidamente documentados en un sistema de registro unificado del gestor de la vía.",
+  "Al gestor de la infraestructura SŽDC, organización estatal: garantizar (por ejemplo, mediante la formación) que todos los empleados que realicen actividades de inspección centradas en el estado de la superestructura ferroviaria tengan un conocimiento completo de la normativa aplicable en materia de actividades de inspección, incluida la obligación de registrar y evaluar los resultados de las inspecciones de conformidad con los requisitos de la normativa legal e interna (en particular SŽDC S 2/3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "no-md-s-ter-211107",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2007/Sæter-211107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2008/07",
+ "titulo": "Colisión entre dos tranvías en la parada de Sæter, Ekebergbanen, Oslo, 21 de noviembre de 2007",
+ "fecha_suceso": "2007-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sæter",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Línea 19, Ekebergbanen",
+  "texto": "Parada de Sæter, en el puente de Sæter entre la parada de Sæter y la parada terminal de Ljabru"
+ },
+ "entidades": [
+  "Kollektivtransportproduksjon AS",
+  "Oslo Sporvognsdrift AS"
+ ],
+ "resumen": "El 21 de noviembre de 2007 a las 10:28, dos tranvías tipo SL 95 colisionaron en la parada de Sæter de la línea 19 (Ekebergbanen) en Oslo. El tranvía 2 (coche 153) alcanzó e impactó contra el tranvía 1 (coche 166) que circulaba por delante. La línea 19 estaba desviada a una parada temporal en Byporten debido a obras en Jernbanetorget, y los retrasos provocados por un corte de suministro eléctrico habían reducido el intervalo entre tranvías a solo 3 minutos y 20 segundos. El conductor del tranvía 2 creía que el vehículo iba vacío, pero un pasajero oculto tras el asiento del conductor dio una señal de descenso tardía y ambigua; al volver a mirar hacia delante vio el otro tranvía saliendo de la parada y accionó el freno de emergencia, siendo la distancia insuficiente para evitar la colisión. No hubo heridos, pero ambos tranvías sufrieron graves daños materiales.",
+ "causa_directa": "El tranvía 2 no redujo la velocidad en la parada de Sæter y chocó contra el tranvía 1, que estaba a punto de abandonar la parada. El conductor del tranvía 2 no creía que hubiera pasajeros a bordo y, al recibir una señal de descenso tardía y ambigua, desvió su atención del frente, sin advertir que se aproximaba al tranvía precedente. La señal V 540 indicaba «prosiguir» porque el sector de vía no cubría la parada de Sæter, y no existían barreras técnicas para impedir este tipo de colisiones.",
+ "causas_sistemicas": "Los métodos de selección para conductores de tranvía no evalúan capacidades cognitivas esenciales. Existe una comunicación deficiente entre instructores, profesores de conducción y examinadores durante el proceso de formación. No se ha establecido ninguna rutina para el uso continuo y sistemático de estadísticas sobre accidentes e incidentes no deseados en la formación de conductores. La visibilidad en la zona de Sæter estaba reducida por arbustos y matorrales, y los tranvías tienen iluminación y coloración poco destacables.",
+ "recomendaciones": [
+  "JB 2008/14 T: A la Autoridad Ferroviaria de Noruega, que solicite a Oslo Sporvognsdrift AS que evalúe la necesidad de implantar barreras adecuadas que puedan prevenir colisiones entre tranvías.",
+  "JB 2008/15 T: A la Autoridad Ferroviaria de Noruega, que solicite a Oslo Sporvognsdrift AS que revise la idoneidad de la metodología de selección y del tipo de pruebas utilizadas en la selección y contratación de conductores de tranvía.",
+  "JB 2008/16 T: A la Autoridad Ferroviaria de Noruega, que solicite a Oslo Sporvognsdrift AS que evalúe el proceso y las rutinas de formación y aprobación de conductores, involucrando a otros profesionales y valorando un uso más sistemático de la base de datos Synergi para reforzar la formación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-11-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

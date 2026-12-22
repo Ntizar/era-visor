@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-050609-221209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-050609-221209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0025/2009",
+ "titulo": "Arrollamiento de un vehículo en el paso a nivel de la estación de Maçanet-Massanes (Gerona)",
+ "fecha_suceso": "2009-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Maçanet-Massanes",
+  "provincia": "Gerona",
+  "pk": "176+126",
+  "linea": "Barcelona San Andrés Condal a Cerbere, tramo Maçanet-Massanes Fornells",
+  "texto": "Paso a nivel clase C en el PK 176+126, dentro de la playa de vías de la estación de Maçanet-Massanes, sentido Cerbere"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de junio de 2009 a las 22:42 h, el tren de mercancías 93559 de Renfe Operadora arrolló a un automóvil que cruzaba indebidamente por el paso a nivel clase C del PK 176+126 en la estación de Maçanet-Massanes, con las barreras bajadas. El conductor y único ocupante del vehículo falleció. El maquinista hizo uso del silbato y del freno de emergencia sin poder evitar el arrollamiento. Se comprobó que minutos antes había pasado un tren regional por el mismo paso a nivel sin que se abrieran las barreras, lo que pudo confundir al conductor del vehículo.",
+ "causa_directa": "El vehículo cruzó indebidamente por el paso a nivel, sorteando las barreras que estaban bajadas, en el momento en que el tren 93559 circulaba por él.",
+ "causas_sistemicas": "Minutos antes había pasado un tren regional por el paso a nivel sin que entre ambos trenes se abrieran las barreras o dejaran de lucir los focos en rojo, lo que pudo confundir al conductor del vehículo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

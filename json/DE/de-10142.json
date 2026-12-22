@@ -1,0 +1,45 @@
+{
+ "id": "de-10142",
+ "pais": "DE",
+ "erail_id": "DE-10142",
+ "md_es": "md-es/DE/2021/DE-10142 - FR_Demmin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2021-06/003-3323",
+ "titulo": "Descarrilamiento del tren de mercancías DGS 95370 en la aguja W 39 de la estación de Demmin (Alemania)",
+ "fecha_suceso": "2021-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Demmin",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Demmin, vía 2, aguja W 39"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "ITL Eisenbahnverkehrsgesellschaft"
+ ],
+ "resumen": "El 09.06.2021 hacia las 12:17, el tren de mercancías DGS 95370, en su trayecto de Stendal a Pirna, descarriló en la estación de Demmin al circular por la aguja W 39 con los dos juegos de ruedas del bogie trasero del último vagón. El descarrilamiento fue provocado por la conmutación intempestiva de la aguja bajo el último vehículo del tren, causada por errores operativos encadenados del jefe de maniobras (Fdl) y del guardagujas (Ww). No hubo fallecidos ni heridos; los daños materiales ascendieron a 466.900 euros.",
+ "causa_directa": "Varios errores de trabajo operativos encadenados del personal de instalaciones de mando: el Fdl disolvió extemporáneamente la ruta k/2 antes de que el tren se hubiera detenido, y el Ww retiró demasiado pronto el bloqueo de la vía, permitiendo la conmutación de la aguja W 39 antes de que el tren la hubiera pasado por completo.",
+ "causas_sistemicas": "Las instalaciones LST de la estación de Demmin no impedían por vía técnica la liberación intempestiva de rutas ni la conmutación de agujas bajo trenes en movimiento (ausencia de sistema de liberación de vía). La larga distancia entre el contacto de rueda que activaba el bloqueo de teclas y la zona de cierre de ruta, combinada con la marcha lenta del tren, contribuyó al suceso. El SMS de DB Netz AG no reflejó de forma eficaz un enfoque sistemático para supervisar los flujos de trabajo críticos para la seguridad relacionados con la liberación de itinerarios.",
+ "recomendaciones": [
+  "No se emite ninguna recomendación de seguridad adicional, en referencia a la recomendación de seguridad 1/2018 ya emitida (suceso de Leese-Stolzenau, 2017) sobre la importancia de la liberación técnica de vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-09",
+ "titulo_erail": "Train derailment, 9/6/2021, Bf Demmin",
+ "ubicacion_erail": "Bf Demmin",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.9012225,
+ "lng": 13.0537663,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Demmin",
+ "estacion": "Demmin"
+}

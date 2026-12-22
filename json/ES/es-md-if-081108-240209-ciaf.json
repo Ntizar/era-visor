@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-081108-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-081108-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0059/2008",
+ "titulo": "Arrollamiento de una persona en la estación de Tudela de Navarra por el tren de media distancia 18076",
+ "fecha_suceso": "2008-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Tudela de Navarra",
+  "provincia": "Navarra",
+  "pk": "77,050",
+  "linea": "700 Casetas-Intermodal Abando Indalecio Prieto",
+  "texto": "A la altura de la señal de salida de la estación de Tudela de Navarra, trayecto Cortes-Tudela, vía doble electrificada con B.A.B. y C.T.C., tramo de curva a derecha en sentido de la marcha del tren"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 8 de noviembre de 2008 a las 14:51, el tren de viajeros de media distancia 18076 de Renfe Operadora arrolló mortalmente a un hombre de 21 años que se encontraba sentado en la vía a la altura de la señal de salida de la estación de Tudela de Navarra (PK 77,050). La víctima estaba de espaldas al tren y con auriculares puestos, lo que le impidió percibir la aproximación del tren. El maquinista hizo uso del silbato y del freno de emergencia, pero la víctima resbaló al intentar levantarse y no pudo evitar ser arrollada. No se produjeron daños materiales.",
+ "causa_directa": "La víctima transitó por el lugar por donde pasaba el tren sin estar autorizada para ello, encontrándose sentada en la vía, de espaldas al tren y con auriculares puestos.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

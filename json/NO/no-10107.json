@@ -1,0 +1,46 @@
+{
+ "id": "no-10107",
+ "pais": "NO",
+ "erail_id": "NO-10107",
+ "md_es": "md-es/NO/2021/NO-10107 - 2023-03 Sandefjord.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2023/03",
+ "titulo": "Incendio por cortocircuito en el aparato de enclavamiento de la estación de Sandefjord, línea Vestfoldbanen",
+ "fecha_suceso": "2021-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Sandefjord",
+  "provincia": null,
+  "pk": null,
+  "linea": "Vestfoldbanen",
+  "texto": "Estación de Sandefjord, tramo entre Sandefjord y Lauve"
+ },
+ "entidades": [
+  "Bane NOR SF"
+ ],
+ "resumen": "El 27 de julio de 2021 se produjo un cortocircuito con incendio en el sistema de hilo de contacto de la estación de Sandefjord, probablemente causado por el contacto de un ave entre el hilo de retorno y tierra. Las protecciones que debían detectar la avería y cortar la tensión no funcionaron como se preveía, lo que permitió que la corriente fluyera durante 9 minutos y 40 segundos hasta que fue desconectada manualmente. La corriente encontró camino hacia sistemas de baja tensión y partes del aparato de enclavamiento, provocando un incendio en una sala técnica y daños extensos. Los daños directos se calcularon en unos 90 millones de coronas noruegas y el tráfico ferroviario en la línea Vestfoldbanen quedó interrumpido prolongadamente.",
+ "causa_directa": "Un cortocircuito causado probablemente por un ave entre el conductor de derivación (hilo de retorno) y tierra en el sistema de hilo de contacto, combinado con el fallo de múltiples dispositivos de protección que no funcionaron como se preveía: la protección principal no operó, la de reserva estaba ajustada a un valor superior al real, y el control automático del interruptor de límite de zona en Råstad estaba desactivado.",
+ "causas_sistemicas": "Escasez de recursos y organización compleja en Bane NOR SF que impidió detectar las averías en el sistema; decisiones sobre medidas tomadas sin evaluaciones de riesgo suficientes; plan de relés insuficientemente actualizado; información limitada del sistema operativo de energía eléctrica para los operadores; medidas propuestas tras incidentes similares anteriores no implementadas; diferencias entre dos autoridades de inspección (Dirección de Protección Civil y Autoridad Ferroviaria) en cuanto a normativa, prácticas, recursos y evaluaciones de riesgo que contribuyeron a una supervisión insuficiente.",
+ "recomendaciones": [
+  "Recomendación 2023/02T – Al Ministerio de Transporte: aclarar cómo debe garantizarse la supervisión de las instalaciones de suministro de corriente en la infraestructura ferroviaria cuando la normativa está dividida entre dos autoridades.",
+  "Recomendación 2023/03T – Al Ministerio de Justicia y Protección Civil: aclarar cómo debe garantizarse la supervisión de las instalaciones de suministro de corriente en la infraestructura ferroviaria cuando la normativa está dividida entre dos autoridades.",
+  "Recomendación 2023/04T – A Bane NOR SF: evaluar si la organización del área funcional que planifica, desarrolla y opera el sistema de suministro eléctrico puede modificarse para reducir el riesgo de sucesos no deseados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-27",
+ "titulo_erail": "Infrastructure event, 27/7/2021,  Sandefjord",
+ "ubicacion_erail": " Sandefjord",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.1354204,
+ "lng": 10.2228969,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sandefjord",
+ "estacion": "Sandefjord"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "fr-md-rapport-artenay-vf-090311",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2011/Rapport_Artenay_VF-090311.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-004",
+ "titulo": "Descarrilamiento de dos vagones del tren n.º 62858 por rotura de eje en Artenay (Loiret), 9 de marzo de 2011",
+ "fecha_suceso": "2011-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Artenay",
+  "provincia": "Loiret (45)",
+  "pk": null,
+  "linea": "Riom–Forbach",
+  "texto": "Poco antes de la estación de Artenay (45), en vía"
+ },
+ "entidades": [
+  "Euro Cargo Rail",
+  "SNCF",
+  "NACCO",
+  "Midwaggon"
+ ],
+ "resumen": "El 9 de marzo de 2011 a las 0h47, los vagones 17.º y 19.º del tren de mercancías n.º 62858 de Euro Cargo Rail descarrilaron poco antes de la estación de Artenay (Loiret) debido a la rotura del eje delantero del vagón NACCO n.º 27 80 431 9105-7. Los vagones no se volcaron y no hubo víctimas, pero los daños materiales fueron importantes a lo largo de unos 500 metros de vía. La causa fue una fisuración por fatiga del eje originada en un defecto superficial provocado por un rozamiento accidental anterior a octubre de 2002 que no fue tratado durante las sucesivas revisiones en talleres suecos.",
+ "causa_directa": "Rotura del eje delantero del vagón NACCO n.º 27 80 431 9105-7 por fisuración por fatiga iniciada en la superficie del eje en el fondo de un surco circular causado por un rozamiento accidental anterior a octubre de 2002, cuyos daños superficiales no fueron tratados durante las operaciones de mantenimiento posteriores en distintos talleres suecos.",
+ "causas_sistemicas": "Los deterioros superficiales del eje no fueron detectados ni tratados durante las sucesivas intervenciones de mantenimiento en talleres suecos. La calidad de las intervenciones de los talleres de reparación de ejes y la gestión de subcontratación resultaron insuficientes. Además, la alerta a los servicios de socorro no fue activada y la gendarmería fue informada 12 horas después del accidente.",
+ "recomendaciones": [
+  "R1: NACCO debe introducir y aplicar en sus documentos de mantenimiento los criterios de examen de ejes definidos en el catálogo europeo de inspección visual de ejes (EVIC) e intervenir en la VPI para alinear los criterios del manual de mantenimiento con los del EVIC.",
+  "R2: La autoridad nacional de seguridad ferroviaria sueca Transportstyrelsen (a través de Statens Haverikommission) debe garantizar que los criterios del EVIC se apliquen sistemáticamente en los exámenes de ejes en los talleres de mantenimiento de vagones de su competencia.",
+  "R3: La autoridad nacional de seguridad ferroviaria sueca Transportstyrelsen (a través de Statens Haverikommission) debe verificar mediante auditorías e inspecciones que las normas de verificación y reparación de ejes se apliquen correctamente en los talleres de su competencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0808761,
+ "lng": 1.8833705,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Artenay",
+ "estacion": "Artenay"
+}

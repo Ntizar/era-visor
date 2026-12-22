@@ -1,0 +1,42 @@
+{
+ "id": "fr-1315",
+ "pais": "FR",
+ "erail_id": "FR-1315",
+ "md_es": "md-es/FR/2011/Rapport_LeBreuil_VF_04122011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-016",
+ "titulo": "Colisión entre un TER y un automóvil en el paso a nivel n.º 65 de Le Breuil (Ródano)",
+ "fecha_suceso": "2011-12-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ródano",
+  "pk": null,
+  "linea": "Lozanne–Paray-le-Monial",
+  "texto": "Paso a nivel n.º 65 sin barreras en cruz de San Andrés, vía comunal sin salida, Le Breuil"
+ },
+ "entidades": [
+  "SNCF",
+  "Réseau Ferré de France"
+ ],
+ "resumen": "El 4 de diciembre de 2011 sobre las 17:18, un tren regional exprés (TER) que circulaba en vacío de Lyon-Vaise a Paray-le-Monial embistió un automóvil en el paso a nivel sin barreras n.º 65 de cruz de San Andrés, situado en una vía comunal sin salida en Le Breuil (Ródano). El accidente provocó la muerte de cuatro ocupantes del automóvil y lesiones graves a un quinto. La causa directa fue la entrada del automóvil en el paso a nivel muy poco tiempo antes de la llegada del tren. No se pudieron determinar las razones por las que el vehículo abandonó su itinerario habitual para adentrarse en una antigua carretera departamental y después en la vía comunal sin salida.",
+ "causa_directa": "La entrada del automóvil en el paso a nivel muy poco tiempo antes de la llegada del tren. Lo más probable es que el accidente se produjera cuando el automóvil retrocedía por el camino estrecho, sin pavimentar y sin salida en el que se había encontrado.",
+ "causas_sistemicas": "Ausencia de señalización vial que informara a los usuarios del carácter sin salida de la antigua carretera departamental y del camino comunal. Apertura a la circulación pública de un paso a nivel sin barreras en cruz de San Andrés frecuentado solo por unos pocos residentes, situado en un camino de tierra y sin salida donde cualquier giro en U es difícil.",
+ "recomendaciones": [
+  "R1 (Dirección General de Infraestructura, Transportes y Mar): Definir y poner en marcha cuanto antes el programa nacional de seguridad de los pasos a nivel sin guardia en cruz de San Andrés.",
+  "R2 (Dirección General de Infraestructura, Transportes y Mar): En el marco de la política nacional de mejora de la seguridad de los pasos a nivel, solicitar a los Prefectos que intercedan ante las autoridades locales para que se adopten las medidas apropiadas a fin de que el acceso a los pasos a nivel sin guardia en cruz de San Andrés que solo prestan servicio a unos pocos residentes sea rápida y estrictamente limitado a dichos residentes.",
+  "R3 (Prefectura del Ródano, Réseau Ferré de France, comuna de Le Breuil): Adoptar las medidas necesarias para suprimir el paso a nivel n.º 65 de la línea ferroviaria de Lozanne a Paray-le-Monial y, mientras tanto, restringir estrictamente su acceso a los residentes por cualquier medio apropiado."
+ ],
+ "fallecidos": 4,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2011-12-04",
+ "titulo_erail": "Level crossing accident, 04/12/2011, Le Breuil, between Lyon and Paray-le-Monial (France)",
+ "ubicacion_erail": "Le Breuil, between Lyon and Paray-le-Monial",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

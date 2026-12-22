@@ -1,0 +1,48 @@
+{
+ "id": "de-md-untersuchungsbericht-02-12-2014-witten-hbf-bf-witten-annen-n",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 02 12 2014 _ Witten Hbf - Bf Witten-Annen Nord.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-12/004-0049",
+ "titulo": "Colisión entre tren de cercanías y turismo en paso a nivel «Pferdebachstraße» entre Witten Hbf y Witten Annen Nord",
+ "fecha_suceso": "2014-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Witten Hbf",
+  "provincia": null,
+  "pk": "18,324",
+  "linea": "2801 Witten Hbf - Dortmund Hbf",
+  "texto": "Paso a nivel «Pferdebachstraße», km 18,324, entre las estaciones Witten Hbf y Witten Annen Nord"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Regio NRW Verkehrsbetrieb S-Bahn Rhein-Ruhr",
+  "CS Bahndienste"
+ ],
+ "resumen": "El 2 de diciembre de 2014 se produjo una colisión entre un tren de cercanías de la línea 5 (S 30801) y un turismo en el paso a nivel «Pferdebachstraße», situado en la línea 2801 entre Witten Hbf y Witten Annen Nord. La protección técnica del paso a nivel estaba fuera de servicio desde el 21 de noviembre de 2014 por un incendio de cable, por lo que se emplearon un puesto de paso a nivel (BÜP) y dos puestos auxiliares (HP) para su vigilancia. En el momento de la colisión, uno de los lados del paso a nivel no estaba vigilado ni protegido con medios auxiliares. El conductor del turismo resultó gravemente herido y los daños totales ascendieron a unos 60.000 €.",
+ "causa_directa": "La causa radicó en la ejecución extremadamente deficiente del aseguramiento del paso a nivel por parte de los puestos auxiliares (HP), que no dieron las señales necesarias para detener los vehículos ni instalaron la cinta de aviso en el lado relevante del paso a nivel.",
+ "causas_sistemicas": "Los puestos auxiliares (HP) pueden ser empleados sin ninguna verificación de idoneidad ni conocimientos mínimos de explotación ferroviaria, y no existe cualificación mínima regulada para estos puestos pese a realizar tareas relevantes para la seguridad. La instrucción en el puesto no se documentó adecuadamente. Las recomendaciones de seguridad emitidas por la EUB en enero de 2013 sobre deficiencias en el aseguramiento de pasos a nivel no habían sido tenidas en cuenta suficientemente en la práctica.",
+ "recomendaciones": [
+  "Que la instrucción de los puestos auxiliares (HP) sea realizada y documentada por el Jefe de distrito de explotación, al igual que ocurre con los BÜP.",
+  "Que se establezcan requisitos mínimos y cualificación mínima para los HP, dado que realizan tareas relevantes para la seguridad.",
+  "A la séptimo día de uso de BÜP y HP tras una avería, debe emplearse una TH-BÜP (medio auxiliar transportable) conforme a la TM 2011-339 de DB Netz AG."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4356484,
+ "lng": 7.3295809,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Witten Hbf",
+ "estacion": "Witten Hbf"
+}

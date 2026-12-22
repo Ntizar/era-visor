@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-s1-2008r-nettiversio-230508",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/S1_2008R_Nettiversio-230508.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "S1/2008R",
+ "titulo": "Estudio de seguridad sobre anomalías en la regulación del tráfico de Kouvola (Finlandia)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Lahti–Riihimäki; Kerava–Lahti",
+  "texto": "Varias localizaciones: estación de Järvelä (tramo Lahti–Riihimäki), entre Lahden y Hakosilla (tramo Lahti–Riihimäki), sur de Hakosilla (tramo Kerava–Lahti)"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Siemens Osakeyhtiö",
+  "Administración Ferroviaria Finlandesa",
+  "Centro de Gestión Ferroviaria"
+ ],
+ "resumen": "El Centro de Investigación de Accidentes finlandés inició un estudio de seguridad sobre tres anomalías detectadas en el centro de regulación del tráfico de Kouvola. La primera ocurrió el 25.4.2008 en Järvelä durante maniobras, donde una función de memoria provocó una vía libre inesperada e invirtió los desvíos. La segunda el 23.5.2008 entre Lahden y Hakosilla, donde un tren recibió el número y vía libre de otro tren. La tercera el 6.9.2008 al sur de Hakosilla, donde el número del segundo tren sustituyó al del primero en el sistema. Todas las anomalías estaban relacionadas con fallos de software confirmados por los fabricantes.",
+ "causa_directa": "Fallos o características de los programas informáticos de los sistemas de automatización de vías libres y regulación del tráfico, confirmados por los fabricantes de los sistemas.",
+ "causas_sistemicas": "El proceso de tratamiento de las anomalías era deficiente: la información no llegaba a todos los actores afectados, las desviaciones podían quedar sin tratar o sin documentar. La división del trabajo, titularidad y responsabilidad entre las distintas partes implicadas en la adquisición y gestión de los sistemas no estaba clara. Las anomalías existían desde hacía tiempo y eran «aceptadas silenciosamente», lo que indicaba procedimientos inadecuados para su manejo.",
+ "recomendaciones": [
+  "[S269] Las organizaciones responsables de la propiedad, el uso y el mantenimiento de los sistemas de control de tráfico y de seguridad deben mejorar y aclarar los procedimientos mediante los cuales se detectan y gestionan las desviaciones.",
+  "[S270] Los expertos en gestión del tráfico que utilizan directamente los sistemas a diario deberían participar en la definición, la verificación y la implantación de los sistemas, así como en las tareas de administrador principal durante todo su ciclo de vida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

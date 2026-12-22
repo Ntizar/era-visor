@@ -1,0 +1,44 @@
+{
+ "id": "hu-10148",
+ "pais": "HU",
+ "erail_id": "HU-10148",
+ "md_es": "md-es/HU/2021/HU-10148 - 2021-1110-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-1110-5 (HU-10148)",
+ "titulo": "Incidente ferroviario / SPAD en la señal de salida V4 de la estación de Császárszállás, Hungría",
+ "fecha_suceso": "2021-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Császárszállás",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Señal de salida V4, vía IV"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 21 de octubre de 2021, al amanecer, un tren de mercancías que debía detenerse en la vía IV de la estación de Császárszállás para ser adelantado por un tren de pasajeros no se detuvo, sino que pasó la señal de salida V4 en situación de peligro sin autorización y forzó la apertura del desvío nº 7. El maquinista probablemente se quedó dormido brevemente al entrar en la estación, pero detuvo el tren tras pasar la señal. El sistema de control del tren no intervino debido a una deficiencia de diseño en la instalación de seguridad de la estación.",
+ "causa_directa": "El maquinista de locomotora muy probablemente no aplicó los frenos a tiempo debido a un microsueño, provocado por la falta de descanso adecuado y la conducción monótona persistente inmediatamente antes del incidente.",
+ "causas_sistemicas": "El gestor de infraestructuras no considera las deficiencias de la instalación de seguridad (derivadas de su diseño) como un riesgo que deba gestionarse. El sistema de control del tren no detuvo el tren al pasar la señal en situación de peligro porque el diseño del equipo de seguridad no es adecuado en todas las vías para detener trenes en caso de SPAD.",
+ "recomendaciones": [
+  "BA2021-1110-5-01: El TSB recomienda a MÁV Zrt. que considere revisar los criterios utilizados para determinar la clasificación de las vías de estación como «equipadas para control de tren», teniendo en cuenta si dichas vías desempeñan realmente las funciones de control de tren en las que se basan las normas e instrucciones pertinentes, y que adopte las medidas necesarias para garantizar que las Instrucciones de Estación incluyan información correcta sobre la idoneidad de las vías para la señalización continua. Destinatario: División de Autoridad Ferroviaria, Ministerio de Tecnología e Innovación; responsable de la implantación: MÁV Zrt."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-10-21",
+ "titulo_erail": "SPAD, 21/10/2021, Császárszállás",
+ "ubicacion_erail": "Császárszállás",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8883178,
+ "lng": 21.715477,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Császárszállás",
+ "estacion": "Császárszállás"
+}

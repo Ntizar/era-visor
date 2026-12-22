@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-fi-07-04-2018-r2018-01-m-ntyharju-final-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2018/FI 07.04.2018 R2018-01 MÃ¤ntyharju - Final Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2018-01",
+ "titulo": "Descarrilamiento de vagones cisterna en Mäntyharju (lugar de tráfico de Kinna) el 7.4.2018",
+ "fecha_suceso": "2018-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kinna",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Lugar de tráfico de Kinna, Mäntyharju"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Finrail Oy"
+ ],
+ "resumen": "El 7 de abril de 2018 se produjo la puesta en marcha automática de vagones cisterna en el lugar de tráfico de Kinna, Mäntyharju. Los vagones impactaron contra el tope de vía, provocando un descarrilamiento y una fuga de productos químicos. El accidente generó daños medioambientales significativos y alteraciones del tráfico. La investigación fue llevada a cabo por el Centro Finlandés de Investigación de Accidentes (OTKES).",
+ "causa_directa": "Puesta en marcha automática de los vagones cisterna, que impactaron contra el tope de vía causando el descarrilamiento y la consiguiente fuga de productos químicos.",
+ "causas_sistemicas": "La gravedad del accidente y sus consecuencias fue la suma de múltiples factores relacionados con procedimientos de seguridad, gestión de riesgos y organización del rescate ferroviario.",
+ "recomendaciones": [
+  "Recomendación 2019-S5: La Agencia de Transporte debe informar de su nuevo y modificado papel en situaciones de accidentes ferroviarios, enfatizando su papel como organización de limpieza posterior y no como parte de la actuación de rescate de la autoridad de rescate."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

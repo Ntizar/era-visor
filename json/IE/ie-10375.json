@@ -1,0 +1,45 @@
+{
+ "id": "ie-10375",
+ "pais": "IE",
+ "erail_id": "IE-10375",
+ "md_es": "md-es/IE/2021/IE-10375 - 210827 Collision with track equipment.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023 – R002",
+ "titulo": "Colisión con equipamiento de vía entre Newbridge y Kildare, 27 de agosto de 2021",
+ "fecha_suceso": "2021-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Kildare",
+  "pk": "28 millas 1540 yardas",
+  "linea": "Newbridge–Kildare",
+  "texto": "Entre Newbridge y Kildare, Vía Ascendente (dirección a Dublín), cerca de la antigua Estación de Curragh"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "IÉ-IM (Gestor de Infraestructura de Iarnród Éireann)",
+  "IÉ-RU (Empresa Ferroviaria de Iarnród Éireann)"
+ ],
+ "resumen": "Un equipo de trabajo del Departamento de Ingenieros Civiles Principales (CCE) de IÉ-IM, junto con ocho contratistas, accedió a la zona de obras para sustituir una sección de vía defectuosa sin que se hubiera concedido la Posesión T3. El Supervisor de Ingeniería creyó erróneamente que el último tren había pasado, ignorando un tren no programado (Tren J283). El tren vacío J283, que viajaba desde Limerick Junction hacia Heuston, golpeó la abrazadera colocada sobre el riel. Todo el personal se retiró a tiempo a una posición segura al ver las luces del tren.",
+ "causa_directa": "El ES instruyó al grupo de trabajo para acceder a la zona de obras sin la autorización del Encargado de la Posesión (PICOP), violando los requisitos de la Sección T, Parte Tres, del Libro de Normas de IÉ. El ES creyó erróneamente que el último tren había pasado por la zona de obras.",
+ "causas_sistemicas": "Las Inspecciones de Seguridad (CCE-SMS-008) fueron ineficaces para detectar incumplimientos normativos antes de que se concedieran las posesiones. El Formulario de Inspección de Seguridad difiere de las comprobaciones requeridas en las Directrices para la Gestión Segura de Posesiones. Se observó un gradiente de autoridad que impidió que el personal cuestionara las decisiones del superior.",
+ "recomendaciones": [
+  "2023002-01: IÉ-IM e IÉ-RU deberían considerar desarrollar un sistema mediante el cual los Agentes de Señalización proporcionen un Número Único de Autorización de Posesión al autorizar Posesiones T3 al PICOP, comunicable a todo el personal antes de entrar en la posesión.",
+  "2023002-02: IÉ-IM debería revisar el sistema actual de supervisión y monitorización de Posesiones T3, agilizar la supervisión por parte del personal del Departamento de Ingeniería, revisar el proceso de Inspecciones de Seguridad (CCE-SMS-008) y verificar su correcta ejecución mediante auditoría.",
+  "2023002-03: IÉ-IM debe promover una cultura positiva entre el personal para garantizar que el personal de nivel de suelo (incluidos contratistas) se sienta seguro para cuestionar a personal de mayor rango en materia de seguridad.",
+  "2023002-04: IÉ-IM debe introducir procesos para garantizar que la información presentada a la RAIU sea correcta y se presente dentro de los plazos solicitados.",
+  "2023002-05: El Departamento CCE de IÉ (División 3) debe asegurar que se cumplen íntegramente los requisitos de CCE-TMS-422 (2022)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-08-27",
+ "titulo_erail": "Other event, 27/8/2021, Between Newbridge and Kildare",
+ "ubicacion_erail": "Between Newbridge and Kildare",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

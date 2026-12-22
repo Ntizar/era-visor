@@ -1,0 +1,41 @@
+{
+ "id": "ie-md-2011r007-lc-xm250-241010",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2010/2011R007_LC-XM250-241010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-R007",
+ "titulo": "Colisión con vehículo en el paso a nivel de Knockaphunta (XM250), Condado de Mayo, 24 de octubre de 2010",
+ "fecha_suceso": "2010-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Mayo",
+  "pk": null,
+  "linea": "Athlone–Westport",
+  "texto": "Paso a nivel XM250 de Knockaphunta, dirección descendente"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "Un tren de pasajeros procedente de Athlone con destino a Westport colisionó con un coche que se había detenido en el paso a nivel de Knockaphunta (XM250) con las barreras abiertas hacia la vía. El maquinista hizo sonar la bocina y aplicó el freno de emergencia, pero el coche no logró despejar el paso a nivel a tiempo al intentar retroceder. No hubo fallecidos ni heridos; solo daños en la parte delantera del coche.",
+ "causa_directa": "El coche se detuvo en el paso a nivel, en una posición que invadía la trayectoria del tren que se aproximaba, y luego fue golpeado por el tren al intentar retroceder para alejarse del paso a nivel.",
+ "causas_sistemicas": "No existen marcas viales ni hitos indicadores en el paso a nivel para identificar el punto de decisión para los usuarios. Las barreras del paso a nivel estaban abiertas cuando el conductor llegó. Iarnród Éireann no ha introducido medidas adecuadas para reducir el frecuente uso indebido en el paso a nivel por parte de usuarios que dejan las barreras abiertas hacia la vía férrea.",
+ "recomendaciones": [
+  "IÉ debe mejorar el paso a nivel para garantizar que el funcionamiento del mismo no dependa de ninguna acción directa por parte del usuario del paso a nivel.",
+  "IÉ debe identificar los cruces que son objeto de uso indebido regular y tomar medidas proactivas para gestionar el riesgo incrementado creado por dicho uso indebido.",
+  "IÉ debe evaluar los riesgos relacionados con el comportamiento de los usuarios de la carretera al identificar una posición de parada segura en los pasos a nivel operados por el usuario e introducir medidas que permitan el uso seguro de este tipo de paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

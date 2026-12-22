@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-22-06-2014",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 22 06 2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-15-47",
+ "titulo": "Colisión de trenes evitada – Dugo Selo, Croacia",
+ "fecha_suceso": "2014-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dugo Selo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Osijek - Zagreb Glavni kolodvor (línea M102)",
+  "texto": "Tramo entre las estaciones de Sesvete y Dugo Selo, circulación por vía no reglamentaria durante cierre del andén derecho por obras. Tren detenido delante de la señal de entrada «C» en la entrada a la estación de Dugo Selo."
+ },
+ "entidades": [
+  "HŽ Infrastruktura",
+  "Hrvatske Željeznice"
+ ],
+ "resumen": "El 22 de junio de 2014, debido a trabajos de reparación en la línea M102 entre Sesvete y Dugo Selo, el tráfico se realizaba por un solo andén. El despachador de la estación de Dugo Selo expidió el tren rápido 782 por la vía no reglamentaria sin haber verificado que el tren 8087, procedente de Sesvete, hubiera llegado ya a Dugo Selo. El maquinista del tren 782 detectó visualmente el tren 8087 y aplicó el frenado de emergencia, evitando la colisión. El despachador también detectó el error poco después e intentó detener al tren 782.",
+ "causa_directa": "Expedición del tren número 782 para circular por la vía no reglamentaria sin haber asegurado previamente las condiciones para una expedición segura, incumpliendo las disposiciones del Reglamento sobre el modo y las condiciones para llevar a cabo el flujo seguro del tráfico ferroviario.",
+ "causas_sistemicas": "Aumento de la carga de trabajo del personal de tráfico; no comprobación de las indicaciones de ocupación del andén en el panel de control en ambas estaciones adyacentes; organización del tráfico en la vía entre Sesvete y Dugo Selo; aumento del volumen de tráfico ferroviario en el tramo. Causa raíz: incumplimiento de los procedimientos de recepción y expedición de trenes. Causa organizativa: el gestor de la infraestructura no había desarrollado dentro de su sistema de gestión de la seguridad un mecanismo que tuviera en cuenta la influencia del factor humano sobre el rendimiento de los empleados.",
+ "recomendaciones": [
+  "RS 3/15: Al gestor de la infraestructura — garantizar, a través del sistema de gestión de la seguridad, que las capacidades y limitaciones humanas, así como su influencia sobre el rendimiento de los empleados, se tengan en cuenta mediante la aplicación de métodos reconocidos en el ámbito de la influencia del factor humano en la ejecución de las tareas laborales y la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8013632,
+ "lng": 16.2348059,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dugo Selo",
+ "estacion": "Dugo Selo"
+}

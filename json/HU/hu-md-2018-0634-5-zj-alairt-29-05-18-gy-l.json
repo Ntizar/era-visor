@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2018-0634-5-zj-alairt-29-05-18-gy-l",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-0634-5_zj_alairt 29-05-18, Gyál.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0634-5",
+ "titulo": "Evento ferroviario inesperado por circulación en sentidos opuestos entre Pestszentimre y Gyál (línea 142, Hungría)",
+ "fecha_suceso": "2018-05-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pestszentimre - Gyál",
+  "provincia": null,
+  "pk": null,
+  "linea": "142",
+  "texto": "Entre las estaciones de Pestszentimre y Gyál, línea ferroviaria 142"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Vasúti Személyszállító Zrt."
+ ],
+ "resumen": "El 29 de mayo de 2018 a las 17:05, entre las estaciones de Pestszentimre y Gyál en la línea 142, los trenes 2923 y 2936 circularon en sentidos opuestos por la misma vía. El responsable de explotación de Gyál olvidó que ya había concedido autorización para el tren 2936 y envió el tren 2923 sin autorización en sentido contrario. La colisión pudo evitarse gracias a notificaciones telefónicas sucesivas que permitieron detener ambos trenes antes de que abandonaran los recintos de estación. No se produjeron daños ni heridos.",
+ "causa_directa": "El responsable de la explotación de la estación de Gyál envió el tren n.º 2923 en dirección a la estación de Pestszentimre, a pesar de la coordinación previa que autorizaba la circulación del tren 2936 en ese sentido.",
+ "causas_sistemicas": "Alteraciones en la puntualidad del tráfico por problemas en los aparatos de seguridad; el director de circulación no asumió la iniciativa en la designación del punto de cruce, delegando en los responsables de explotación; estrés provocado por pasajeros impacientes ante retrasos frecuentes; comunicaciones críticas para la seguridad realizadas por radio en lugar de teléfono interestaciones, con riesgo de interferencias y malinterpretaciones desde 2010 sin medidas correctivas de MÁV Zrt.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-05-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

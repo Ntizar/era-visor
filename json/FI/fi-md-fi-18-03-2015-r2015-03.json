@@ -1,0 +1,50 @@
+{
+ "id": "fi-md-fi-18-03-2015-r2015-03",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2015/FI 18.03.2015 R2015-03.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-03",
+ "titulo": "Situación de peligro en el tráfico ferroviario en Hyvinkää por exceso de velocidad al entrar en un desvío",
+ "fecha_suceso": "2015-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hyvinkää",
+  "provincia": null,
+  "pk": "61+293",
+  "linea": "Helsinki–Riihimäki (tramo n.º 112)",
+  "texto": "A unos dos kilómetros antes de la estación de Hyvinkää, pk 61+293, entrada en un desvío a gran velocidad"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Finrail Oy"
+ ],
+ "resumen": "El 18 de marzo de 2015 un tren de cercanías (tren R, composición Sm4) en trayecto desde Riihimäki a Helsinki entró en un desvío a una velocidad de 156 km/h cuando la velocidad máxima permitida era de 80 km/h. El dispositivo JKV (vigilancia de circulación) de la locomotora no estaba conectado, por lo que no se limitaba técnicamente la velocidad del tren. Un pasajero cayó del asiento debido al fuerte balanceo y lámparas fluorescentes se cayeron y rompieron. No hubo daños personales significativos ni daños materiales en el material rodante ni en la vía.",
+ "causa_directa": "La causa inmediata fue la velocidad excesiva del tren al entrar en el desvío. El maquinista olvidó conectar el dispositivo JKV de la cabina y condujo confiando en que estaba activo, sin darse cuenta en ningún momento de que no lo estaba.",
+ "causas_sistemicas": "La concentración del conductor probablemente se vio alterada por llamadas y mensajes telefónicos personales. El maquinista era el único responsable de conectar el dispositivo JKV y nada en la cabina le advertía claramente de que no estaba conectado. Además, la velocidad del tren no está limitada técnicamente cuando el dispositivo JKV no está conectado.",
+ "recomendaciones": [
+  "El dispositivo JKV de la locomotora debe estar siempre conectado.",
+  "Los equipos de la cabina deben advertir claramente al conductor si el dispositivo JKV de la locomotora del tren no está en funcionamiento.",
+  "Si el dispositivo JKV de la locomotora del tren no está conectado, la velocidad del tren debe limitarse técnicamente a un máximo de 80 km/h.",
+  "Deben darse instrucciones claras sobre el uso de dispositivos móviles por parte de los conductores de locomotora durante la conducción.",
+  "La Autoridad Ferroviaria debe incluir en las instrucciones de inspección de desvíos las situaciones en las que se haya entrado o se sospeche que se haya entrado en un desvío guiado a la vía divergente a una velocidad claramente superior a la permitida para el tipo de desvío en cuestión.",
+  "La Autoridad de Seguridad Ferroviaria debe exigir que la materia de los factores humanos se incluya con mayor énfasis tanto en los sistemas de gestión de seguridad de los operadores ferroviarios como en la formación del sector."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-03-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.631344,
+ "lng": 24.8579914,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hyvinkää",
+ "estacion": "Hyvinkää"
+}

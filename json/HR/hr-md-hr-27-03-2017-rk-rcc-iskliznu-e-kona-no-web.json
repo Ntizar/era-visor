@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-hr-27-03-2017-rk-rcc-iskliznu-e-kona-no-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2017/HR 27.03.2017 RK-RCC-iskliznuÄ‡e_konaÄ_no_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-18-48",
+ "titulo": "Descarrilamiento de un tren de maniobras en la estación de clasificación de Zagreb, Croacia",
+ "fecha_suceso": "2017-03-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zagreb Ranžirni",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía P2 del grupo de recepción de la estación de clasificación de Zagreb RK, al superar el punto de cruce número 128"
+ },
+ "entidades": [
+  "HŽ (gestor de infraestructura)",
+  "AIN"
+ ],
+ "resumen": "El 27 de marzo de 2017, a las 06:05 h, en la estación de clasificación de Zagreb, un conjunto de maniobras compuesto por una locomotora eléctrica y veinte vagones cargados descarriló al superar el punto de cruce número 128 a 15 km/h. El descarrilamiento afectó a la locomotora y los tres primeros vagones, con importantes daños materiales pero sin víctimas mortales. La causa directa fue el envejecimiento de las piezas de la estructura de la vía P2, que no resistió la presión lateral de los vagones cargados.",
+ "causa_directa": "Descarrilamiento del segundo vagón del conjunto de maniobras debido al envejecimiento de las piezas de la estructura de la vía P2, que no logró resistir la presión lateral de los vagones cargados en movimiento, produciéndose la expansión de una parte del punto de cruce.",
+ "causas_sistemicas": "Deficiencias en la organización del mantenimiento de las vías destinadas a maniobras (no se verificaba la capacidad portante real ni existía plan de mantenimiento específico). Falta de comunicación entre el servicio de gestión del tráfico y el servicio de mantenimiento de la infraestructura respecto al cambio de uso de la vía P2 para maniobras con vagones cargados.",
+ "recomendaciones": [
+  "AIN/06 SR 1/2018: Al gestor de la infraestructura debería establecer procesos de mantenimiento de las vías destinadas a las maniobras que permitan determinar el estado real de las vías, incluida la capacidad portante y otros indicadores relevantes.",
+  "AIN/06 SR 2/2018: Al gestor de la infraestructura debería coordinar, mediante reuniones periódicas, los procesos tecnológicos de las unidades de gestión del tráfico y de mantenimiento de la infraestructura que influyen en el trabajo de las demás."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-03-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

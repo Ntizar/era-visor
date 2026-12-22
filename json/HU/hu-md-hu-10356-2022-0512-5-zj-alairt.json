@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-10356-2022-0512-5-zj-alairt",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2022/HU-10356 - 2022-0512-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0512-5",
+ "titulo": "Descarrilamiento de dos coches de mercancías en el desvío n.º 7 de la estación de Zalaszentmihály-Pacsa, Hungría",
+ "fecha_suceso": "2022-05-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zalaszentmihály-Pacsa",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía IV, desvío n.º 7, entre las traviesas 10.-7., punta del desvío en el tramo 1651+90"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "GYSEV Zrt."
+ ],
+ "resumen": "El 13 de mayo de 2022, en la estación de Zalaszentmihály-Pacsa, el segundo y tercer coche de mercancías del tren n.º 44791-2 descarrilaron al salir de la vía IV por el desvío n.º 7. El descarrilamiento fue causado por una ampliación elástica de la vía debida al estado deteriorado y podrido de las traviesas de madera del desvío, que tenía 57 años en servicio. No se produjeron lesiones personales. Los daños materiales ascendieron a 26 221 698 Ft y los desvíos n.º 5 y n.º 7 quedaron intransitables.",
+ "causa_directa": "Ampliación elástica de la vía en la sección del desvío n.º 7 causada por el estado deteriorado y podrido de las traviesas de madera, lo que provocó un movimiento transversal de los soportes de raíl y tornillos de hasta 2-3 cm, descendiendo la rueda delantera derecha del primer coche descarrilado entre el carril de la base y el de la punta.",
+ "causas_sistemicas": "El sistema actual de vigilancia de vía no es capaz de detectar este tipo de defectos (pudrición de traviesas con expansión elástica de la vía). El operador de la red ferroviaria, por falta de recursos, no puede sustituir las estructuras de la superestructura al final de su ciclo de vida previsto (25 años según instrucción D.42; el desvío tenía 57 años) y tampoco ha gestionado este riesgo con medidas alternativas como restricciones de circulación o exclusión de tramos inadecuados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Vb no considera justificada la emisión de una recomendación de seguridad. Suceso similar anterior: Nagykáta (28/07/2021, expediente 2021-0752-5) y Szeged-Rókus (10/10/2021, expediente 2021-01067-5), ambos por deterioro de traviesas/tornillos en desvíos.",
+ "fecha": "2022-05-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7232791,
+ "lng": 16.9518313,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zalaszentmihály-Pacsa",
+ "estacion": "Zalaszentmihály-Pacsa"
+}

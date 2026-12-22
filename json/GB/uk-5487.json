@@ -1,0 +1,47 @@
+{
+ "id": "uk-5487",
+ "pais": "GB",
+ "erail_id": "UK-5487",
+ "md_es": "md-es/UK/2017/UK 17.10.2017 180111_R012018_Markinch.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2018",
+ "titulo": "Marcha descontrolada de un tren de mantenimiento tras chocar con un árbol cerca de Markinch, Fife",
+ "fecha_suceso": "2017-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Markinch",
+  "provincia": "Fife",
+  "pk": null,
+  "linea": null,
+  "texto": "Unas 0,8 millas (1,3 km) al norte de la estación de Markinch; el tren se detuvo finalmente en un punto bajo cerca de la bifurcación de Thornton North, entre las millas 28 y 35 con referencia cero en Edimburgo Waverley"
+ },
+ "entidades": [
+  "Network Rail",
+  "DB Cargo Ltd",
+  "Weedfree Ltd"
+ ],
+ "resumen": "Aproximadamente a las 04:25 hrs del 17 de octubre de 2017, un Vehículo Multipropósito (MPV) que operaba como tren de tratamiento de cabeza de raíl, retirando restos de hojas de la vía, chocó con un árbol caído atravesando la vía unas 0,8 millas al norte de la estación de Markinch, Fife, circulando a unas 43 mph (70 km/h). Los restos del árbol activaron los mecanismos de liberación de los distribuidores de freno situados bajo ambos vehículos y separaron los tres tubos de freno entre ellos, dejando los frenos totalmente liberados e impidiendo su reaplicación. El tren se detuvo en una pendiente ascendente pero comenzó a rodar hacia atrás; la tripulación realizó una llamada de emergencia al señalero por radio GSM-R y saltó del tren, sufriendo lesiones leves. El tren recorrió unas 4,7 millas (7,5 km), subiendo y bajando por pendientes adyacentes nueve veces, hasta detenerse en un punto bajo cerca de la bifurcación de Thornton North.",
+ "causa_directa": "La colisión con un árbol caído sobre la vía provocó que los restos activaran los mecanismos de liberación de los distribuidores de freno de ambos vehículos y separaran los tres tubos de freno entre ellos, lo que liberó los frenos de forma irreversible e impidió al maquinista volver a aplicarlos.",
+ "causas_sistemicas": "El diseño del mecanismo de liberación del distribuidor de freno era vulnerable a la activación por cuerpos extraños; ya se había considerado protegerlo, pero no se modificó el diseño al estimarse la probabilidad del incidente muy baja y el riesgo mitigado mediante instrucciones de explotación (aplicación del freno de mano con el tren detenido). La composición corta del tren (dos vehículos) hacía que un único impacto pudiera inutilizar todo el sistema de frenado. También influyeron la gestión del riesgo de caída de árboles de terrenos colindantes y los procesos de aceptación de producto y evaluación de riesgos de equipos nuevos o modificados.",
+ "recomendaciones": [
+  "Network Rail: identificar e implementar medidas adecuadas para mitigar el riesgo de marcha descontrolada iniciada por múltiples operaciones no intencionadas de los mecanismos de liberación del distribuidor de freno de sus vehículos multipropósito Windhoff por objetos y residuos presentes en la vía; aplicable también a otros gestores de infraestructura y empresas ferroviarias con trenes de composición corta similares.",
+  "Network Rail: evaluar el riesgo de marcha descontrolada en otros trenes de composición corta que operen en su infraestructura (como máquinas de vía, OTM) por pérdida total del freno neumático debido al impacto con objetos y residuos en la vía, e implementar las medidas necesarias para mitigarlo; aplicable también a otros gestores de infraestructura y empresas ferroviarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Reino Unido) publicado en enero de 2018. Antecedentes relevantes: incidente similar de marcha descontrolada de un MPV en Bury, Gran Mánchester, el 22 de marzo de 2016 (Boletín de seguridad 03/2016), y recomendaciones previas de los informes 08/2011 (Lavington) y 09/2016 (Bryn). Network Rail emitió los avisos NIR 3350/221 (20/10/2017) y NIR 3403 (10/11/2017) y está revisando el diseño del mecanismo de liberación del distribuidor.",
+ "fecha": "2017-10-17",
+ "titulo_erail": "Runaway, 17-10-17, Markinch, Fife (United Kingdom)",
+ "ubicacion_erail": "Markinch, Fife",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.199961,
+ "lng": -3.1309647,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Markinch",
+ "estacion": "Markinch"
+}

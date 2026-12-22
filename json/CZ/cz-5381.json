@@ -1,0 +1,49 @@
+{
+ "id": "cz-5381",
+ "pais": "CZ",
+ "erail_id": "CZ-5381",
+ "md_es": "md-es/CZ/2017/CZ 08.07.2017 20180814_DI_Hulin_Rikovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2362/2017/DI",
+ "titulo": "Colisión de los trenes Nex 69101 y Pn 52297 con piedras desprendidas del tren Nex 60202 entre Hulín–Říkovice y Říkovice–Přerov",
+ "fecha_suceso": "2017-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hulín – Říkovice / Říkovice – Přerov",
+  "provincia": null,
+  "pk": "170,440 y 177,0",
+  "linea": "Přerov – Nedakonice",
+  "texto": "Vía férrea de categoría de ámbito nacional, 2.ª vía de tráfico en el tramo Hulín – Říkovice (pk 170,440) y en el tramo Říkovice – Přerov (pk 177,0)"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s.",
+  "IDS Cargo, a. s."
+ ],
+ "resumen": "El 8 de julio de 2017, dos trenes de carga (Nex 69101 y Pn 52297) colisionaron con piedras desprendidas en marcha del tren de carga Nex 60202 que circulaba en sentido contrario. Las piedras provenían de las compuertas de descarga segmentarias semiabiertas de vehículos ferroviarios de la serie Faccs que transportaban grava. El suceso provocó un herido leve y daños por un total de 430 921 Kč. La investigación determinó que los seguros de las palancas de mando de las compuertas estaban en mal estado técnico y no cumplían su función conforme a la documentación de fabricación.",
+ "causa_directa": "Desprendimiento de piedras desde las compuertas de descarga segmentarias entreabiertas en marcha de los vehículos ferroviarios de la serie Faccs tras un transporte anterior de grava. Factor contribuyente: la no limpieza y la recepción de vehículos sin limpiar para un transporte posterior por parte del titular ČD Cargo procedente del transportista anterior.",
+ "causas_sistemicas": "Las compuertas de descarga segmentarias de los vehículos ferroviarios pueden abrirse espontáneamente durante la marcha del tren. El mal estado técnico de las seguretas de las palancas de las compuertas de descarga segmentarias ponía en peligro la seguridad y no se correspondía con la documentación de fabricación. Esta causa no fue detectada por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida dirigida a todos los titulares de vehículos ferroviarios de la serie Faccs que garantice inspecciones extraordinarias del estado de los seguros de las palancas de descarga de las compuertas segmentarias en todos los TDV de las series Faccs295.2 y Faccs407.0 (fabricantes Vagónka Studénka y Vagónka Poprad) a más tardar el 30.6.2019, comparando el estado real con la documentación de fabricación y poniéndolos en estado plenamente funcional.",
+  "A la Autoridad Ferroviaria: incorporar de inmediato en los programas de inspecciones técnicas periódicas y revisiones de los vehículos de la serie Faccs la comprobación y evaluación del funcionamiento y estado de los seguros de las palancas de descarga de las compuertas segmentarias.",
+  "A la Autoridad Ferroviaria: establecer medidas suficientemente eficaces para todos los TDV vacíos de la serie Faccs de modo que no pueda volver a producirse el salto de los seguros de las palancas de descarga de las compuertas segmentarias y su apertura automática.",
+  "A la Autoridad Ferroviaria: transmitir las recomendaciones anteriores a todos los titulares y operadores de TDV de las series Faccs295.2 y Faccs407.0 fuera de la República Checa a través de la Red de Órganos Nacionales de Seguridad de la Agencia Ferroviaria Europea."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-07-08",
+ "titulo_erail": "Trains collision with an obstacle, 08-07-17, open line between Hulín and Ríkovice stations, km 170,440 and open line between Ríkovice and Prerov stations, km 177,0 (Czech Republic)",
+ "ubicacion_erail": "open line between Hulín and Ríkovice stations, km 170,440 and open line between Ríkovice and Prerov stations, km 177,0",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3164444,
+ "lng": 17.4764062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hulín",
+ "estacion": "Hulín"
+}

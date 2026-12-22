@@ -1,0 +1,39 @@
+{
+ "id": "fr-726",
+ "pais": "FR",
+ "erail_id": "FR-726",
+ "md_es": "md-es/FR/2009/Final-report-20052009-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2009-005",
+ "titulo": "Colisión entre un tren y una carga desplazada en túnel de Livernant en Charmant (Charente) el 20 de mayo de 2009",
+ "fecha_suceso": "2009-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Charente (16)",
+  "pk": null,
+  "linea": null,
+  "texto": "Túnel de Livernant en Charmant (departamento 16)"
+ },
+ "entidades": [
+  "SNCF",
+  "ECR",
+  "Maierhofer"
+ ],
+ "resumen": "El 20 de mayo de 2009, durante el cruce de varios trenes de mercancías en el túnel de Livernant en Charmant (Charente), la máquina forestal Skogsjan 487XL transportada en un vagón plataforma baja tipo TWA se desplazó por falta de aseguramiento adecuado. La carga impactó contra las locomotoras de los trenes SNCF 74424 y SNCF 4194, causando daños materiales importantes. El proceso de envío de elementos sensibles presentó fallos en la carga, la inspección y las visitas técnicas intermedias realizadas en Mannheim y Einsiedlerhof RBf.",
+ "causa_directa": "Deficiente aseguramiento e inmovilización de la máquina forestal Skogsjan 487XL en el vagón plataforma: fallo en el bloqueo de la plataforma giratoria y colocación incorrecta de calzos en el lado derecho, lo que permitió el desplazamiento de la carga durante el trayecto.",
+ "causas_sistemicas": "Deficiencias en la aplicación del procedimiento de envío de elementos sensibles: el consejo para la carga, la ejecución de los trabajos de carga y la inspección/aceptación no fueron coherentes con las instrucciones. Las visitas técnicas durante el trayecto (Mannheim y Einsiedlerhof RBf) no detectaron las anomalías en el aseguramiento. Ausencia de medidas claras para los trenes que circulan en condiciones peligrosas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-05-20",
+ "titulo_erail": "Trains collision, 20/05/2009, Tunnel of LIVERNAN; Double track line between Angouleme and Bordeaux (France)",
+ "ubicacion_erail": "Tunnel of LIVERNAN; Double track line between Angouleme and Bordeaux",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

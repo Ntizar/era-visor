@@ -1,0 +1,49 @@
+{
+ "id": "gb-md-180106-r212006-york-station-180106",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/180106_R212006_York_Station_180106.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21/2006",
+ "titulo": "Descarrilamiento de un vagón en la estación de York, 18 de enero de 2006",
+ "fecha_suceso": "2006-01-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "York",
+  "provincia": null,
+  "pk": null,
+  "linea": "Tees Yard – Newport vía Northallerton",
+  "texto": "Estación de York, cerca del desvío 788 al sur de la estación; el vagón se descarriló junto al andén 3 y el conjunto de ruedas fue retenido en los desvíos 788"
+ },
+ "entidades": [
+  "English Welsh & Scottish Railway (EWS)",
+  "GE Rail Services (GE)",
+  "Network Rail"
+ ],
+ "resumen": "El tren de mercancías 6V49, servicio de las 22:03 desde Tees Yard hasta Newport, circulaba por la estación de York el 18 de enero de 2006 a las 23:22 cuando un conjunto de ruedas del vagón KIB 7008990380 se descarriló. El conjunto de ruedas se volvió a colocar sobre los raíles en el primer juego de desvíos al sur de la estación. La causa inmediata fue el ascenso del canto de una rueda vacía sobre la cabeza del riel, provocado por la pérdida de un pasador de enlace de un muelle de suspensión que descargó significativamente la rueda opuesta.",
+ "causa_directa": "La pérdida del pasador de unión (link pin) del muelle de suspensión de la rueda uno del bogie número 89 del vagón 7008990380 provocó la reducción significativa de la carga vertical en la rueda cuatro, que escaló la cara del riel izquierdo, superó la cabeza del riel y descarriló en dirección al andén tres.",
+ "causas_sistemicas": "(i) La pérdida del pasador de unión debido a la degradación, la fatiga por agrietamiento y la sobrecarga rápida; (ii) la incapacidad del régimen de mantenimiento e inspección para detectar la degradación y el agrietamiento por fatiga del pasador de unión con suficiente antelación para evitar la falla entre inspecciones programadas. Las inspecciones TI se realizaron con mucha menor frecuencia de la requerida.",
+ "recomendaciones": [
+  "GE Rail Services debe revisar sus disposiciones de mantenimiento para las suspensiones de tipo enlace y pasador para garantizar que los pasadores de unión degradados sean detectados y sustituidos con una periodicidad que minimice el riesgo de falla en servicio.",
+  "GE Rail Services debe determinar la deformación en servicio de los pasadores de unión y garantizar que se utilicen pasadores de unión de una especificación adecuada o que las cargas en servicio se reduzcan dentro de la capacidad de carga del pasador de unión.",
+  "English Welsh and Scottish Railway debe revisar su sistema de garantía para asegurar que los vagones sean evaluados y documentados como aptos para circular antes de iniciar la operación en servicio.",
+  "Las Compañías Operadoras de Mercancías que exploten vagones con suspensiones de tipo enlace y pasador deben revisar sus disposiciones de mantenimiento para garantizar que los pasadores de unión degradados sean detectados y sustituidos con una periodicidad que minimice el riesgo de falla en servicio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-01-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.9577962,
+ "lng": -1.0944375,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "York",
+ "estacion": "York"
+}

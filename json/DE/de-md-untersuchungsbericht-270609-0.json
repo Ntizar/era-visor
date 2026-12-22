@@ -1,0 +1,48 @@
+{
+ "id": "de-md-untersuchungsbericht-270609-0",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2009/Untersuchungsbericht-270609_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Freno de estacionamiento no liberado en RE 10132 entre Köln-Lövenich y Horrem, humo en zona de pasajeros",
+ "fecha_suceso": "2009-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Frechen-Königsdorf",
+  "provincia": null,
+  "pk": "13,8",
+  "linea": "Lövenich – Horrem",
+  "texto": "PK 13,8 entre Köln-Lövenich y Horrem, cerca de la parada de Frechen-Königsdorf, vía libre"
+ },
+ "entidades": [
+  "DB Regio NRW GmbH",
+  "DB AG",
+  "DB Regio AG"
+ ],
+ "resumen": "El Regional Express 10132, que circulaba de Hamm (Westfalia) a Aquisgrán con vagón de control DBpbzfa 765.5 delante, se detuvo el 27.06.2009 a las 20:25 h en el PK 13,8 entre Köln-Lövenich y Horrem debido a un freno de estacionamiento aplicado en el coche piloto. El freno no liberado provocó un fuerte calentamiento de los elementos de fricción, quemándose cables y generando humo que fue aspirado por el sistema de climatización hacia los vagones y zonas de pasajeros. Un policía que viajaba en el tren alertó al maquinista, quien detuvo el tren. 24 viajeros resultaron heridos leves.",
+ "causa_directa": "Un freno de estacionamiento aplicado o no liberado completamente del vehículo piloto provocó el incidente. Se supone que el freno de estacionamiento no se liberó o no se liberó completamente después de la última parada programada en Köln-Ehrenfeld.",
+ "causas_sistemicas": "El maquinista no recibe ninguna indicación o advertencia prematura sobre una posible no activación o activación no completa del freno adicional. La toma de aire del aire acondicionado está instalada de forma que los gases de combustión generados por el freno podían ser aspirados hacia los vagones y llegar a las zonas de pasajeros.",
+ "recomendaciones": [
+  "Evaluar si es necesaria la instalación posterior de indicadores luminosos en el campo visual del maquinista para indicar que el freno adicional del coche piloto está aplicado o no completamente liberado.",
+  "Evaluar si deben iniciarse medidas operativas hasta llegar a una prohibición de uso del freno adicional durante la operación de conducción con el coche piloto por delante.",
+  "Evaluar si la toma de aire del aire acondicionado debe reubicarse fuera del área del sistema de frenado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9364404,
+ "lng": 6.7778658,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frechen-Königsdorf",
+ "estacion": "Frechen-Königsdorf"
+}

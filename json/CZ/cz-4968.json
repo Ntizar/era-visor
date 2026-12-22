@@ -1,0 +1,49 @@
+{
+ "id": "cz-4968",
+ "pais": "CZ",
+ "erail_id": "CZ-4968",
+ "md_es": "md-es/CZ/2015/CZ 11.12.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4091/2015/DI",
+ "titulo": "Colisión del tren Os 3125 con un camión en el paso a nivel P7408 en la estación de Frýdek-Místek",
+ "fecha_suceso": "2015-12-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Frýdek-Místek",
+  "provincia": null,
+  "pk": "21,580",
+  "linea": "Valašské Meziříčí – Ostrava-Kunčice",
+  "texto": "Paso a nivel P7408 en el km 21,580, vía ferroviaria categoría regional, estación de Frýdek-Místek"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 11 de diciembre de 2015, el tren regional de pasajeros Os 3125 colisionó con un camión (conjunto formado por tractor SCANIA 4x2 y semirremolque KRONE PROFILINER SDP27) en el paso a nivel P7408 del km 21,580, en la estación de Frýdek-Místek. El camión accedió indebidamente al paso a nivel durante la emisión de la advertencia luminosa y sonora del dispositivo de seguridad, cuando el tren se aproximaba. No se produjeron daños personales; el daño total ascendió a 868 436 Kč.",
+ "causa_directa": "Entrada no autorizada de un camión con semirremolque en el paso a nivel P7408 en el momento en que estaba prohibido para los usuarios de la vía pública, es decir, durante la emisión de la advertencia luminosa y sonora del dispositivo de seguridad del paso a nivel, y cuando el tren Os 3125 se aproximaba al paso a nivel.",
+ "causas_sistemicas": "Insuficiente atención a la conducción del vehículo automotor de carretera por parte del usuario de la vía pública, con el resultado de no haber observado la señalización de tráfico antes del paso a nivel, de no haber registrado la advertencia luminosa emitida por dos luces rojas intermitentes alternas y la advertencia sonora emitida por una señal sonora intermitente característica de significado inequívoco, del dispositivo de seguridad del paso a nivel P7408. La Drážní inspekce no detectó causas sistémicas derivadas del marco normativo ni del sistema de garantía de la seguridad.",
+ "recomendaciones": [
+  "A Správa železniční dopravní cesty, s.o.: seguir aumentando el nivel de protección de los pasos a nivel, instalando en reconstrucciones y modernizaciones únicamente señalización luminosa complementada con barreras.",
+  "A Správa železniční dopravní cesty, s.o.: realizar siempre un análisis integral de riesgos en reconstrucciones de pasos a nivel, evitando crear nuevos obstáculos que empeoren las condiciones de visibilidad, y considerando tecnologías inteligentes sin necesidad de caseta tecnológica de relés.",
+  "A České dráhy, a. s.: en la formación profesional para maquinista y formación continua, abordar sistemáticamente la resolución de situaciones peligrosas mediante simuladores o formación práctica en DV concretos.",
+  "Al Drážní úřad: adoptar medidas para garantizar la aplicación de las recomendaciones anteriores también por demás gestores de vías ferroviarias y transportistas en la República Checa.",
+  "Al Ministerio de Transporte de la República Checa: incorporar la recomendación anterior para gestores de vías ferroviarias en la normativa legal correspondiente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-12-11",
+ "titulo_erail": "Level crossing accident, 11-12-15, Open line between Lískovec u Frýdku - Frýdek-Místek stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Lískovec u Frýdku - Frýdek-Místek stations",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6774144,
+ "lng": 18.354034,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frýdek-Místek",
+ "estacion": "Frýdek-Místek"
+}

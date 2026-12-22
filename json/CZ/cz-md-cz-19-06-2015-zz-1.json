@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-cz-19-06-2015-zz-1",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2015/CZ 19.06.2015 ZZ-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1873/2014/DI",
+ "titulo": "Salida no asegurada del tren de mercancías Mn 160780 desde Dolní Beřkovice a vía abierta, entrada en sentido contrario al tren R 603",
+ "fecha_suceso": "2014-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Dolní Beřkovice",
+  "provincia": null,
+  "pk": "459,587",
+  "linea": "línea 527A",
+  "texto": "Estación de Dolní Beřkovice, semáforo de entrada 1S, primera vía de la sección entre estaciones entre Dolní Beřkovice y Hněvice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 19 de junio de 2014 a las 7:53 h, el tren de mercancías Mn 160780 salió sin aseguramiento desde la estación de Dolní Beřkovice por la vía de maniobras hacia la primera vía de la sección entre estaciones entre Dolní Beřkovice y Hněvice, sin realizar las operaciones de expedición del tren ni obtener el consentimiento de vía. El tren entró en la vía abierta en sentido contrario al tren de pasajeros R 603 que provenía de la estación de Hněvice, generando una situación de amenaza. No hubo daños personales ni materiales.",
+ "causa_directa": "Circulación no asegurada del tren Mn 160780 desde la estación de Dolní Beřkovice a la primera vía en la sección entre estaciones Hněvice – Dolní Beřkovice sin consentimiento de vía y sin la realización de las operaciones de expedición del tren.",
+ "causas_sistemicas": "Uso de procedimientos tecnológicos incorrectos por parte de los jefes de estación de Dolní Beřkovice al prestar servicio a la vía y organizar el tráfico ferroviario con la colaboración de los empleados de ČD Cargo, posibilitado por una actividad de control insuficiente o ineficaz. Incumplimiento de los procedimientos tecnológicos del gestor de la vía para la salida del tren y la forma de garantizar su circulación.",
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC y al transportista ČD Cargo, a. s.: garantizar mediante exigencias elevadas a los empleados que realizan la actividad de control en todos los niveles de dirección la fiabilidad de la documentación de circulación básica y la eficacia de los controles sobre maquinistas y personal operativo.",
+  "A la Autoridad Ferroviaria: endurecimiento del control sobre el cumplimiento de las condiciones de los certificados de seguridad emitidos a los gestores de la vía de ámbito nacional y regional.",
+  "A la Autoridad Ferroviaria: endurecimiento del control sobre el cumplimiento de las condiciones de los certificados emitidos a los transportistas que explotan transporte ferroviario en la vía de ámbito nacional y en las vías regionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3896815,
+ "lng": 14.435803,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dolní Beřkovice",
+ "estacion": "Dolní Beřkovice"
+}

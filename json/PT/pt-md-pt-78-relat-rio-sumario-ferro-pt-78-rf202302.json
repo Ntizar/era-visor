@@ -1,0 +1,40 @@
+{
+ "id": "pt-md-pt-78-relat-rio-sumario-ferro-pt-78-rf202302",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2006/PT-78 - Relatório_Sumario_ferro_PT_78_RF202302.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060704",
+ "titulo": "Descarrilamiento de seis vagones del tren de mercancías 50331 en la estación de Pampilhosa (Linha do Norte)",
+ "fecha_suceso": "2006-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Estação de Pampilhosa",
+  "provincia": null,
+  "pk": "230,930",
+  "linea": "Linha do Norte",
+  "texto": "PK 230,930, al realizar el cruce desde la vía I-Norte hacia la vía IV-Beira, punto de cruce (AMV) 5-I"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP Carga, S.A."
+ ],
+ "resumen": "El tren de mercancías n.º 50331, procedente de Entroncamento con destino a Pampilhosa, descarriló seis de sus primeros vagones al pasar por el cambio de vía 5-I en la estación de Pampilhosa. El tren circulaba a deriva, sin frenado aplicado, reduciendo la velocidad de 33 km/h a 26 km/h. Los cuatro primeros vagones eran vagones dobles vacíos situados entre la locomotora y los 13 vagones cargados, lo que generaba fuerzas de compresión significativas al negociar la inflexión. Se produjeron dos lesiones leves y daños en la infraestructura valorados en 66 503 €.",
+ "causa_directa": "La causa más probable fue la combinación de fuerzas resultante de la distribución de masas en la composición (vagones vacíos ligeros en cabeza del tren sobre vagones cargados pesados) en relación con las geometrías longitudinal y en planta de la vía en el lugar del descarrilamiento.",
+ "causas_sistemicas": "La disposición de vagones vacíos ligeros en la cabeza del tren generaba fuerzas de compresión crecientes al negociar pendientes diferenciadas e inflexiones, con un efecto desestabilizador conocido en vagones más ligeros próximos a la locomotora. El BCF no estaba de acuerdo con el orden de formación real del tren, aunque esta no conformidad no tuvo relevancia para el accidente.",
+ "recomendaciones": [
+  "El INTF emitió la 16.ª enmienda al Reglamento General de Seguridad VI (Composición de los trenes), determinando que los vagones tolva doble para balasto y vagones con acoplamiento intermedio equivalente equipados con amortiguadores de carrera reducida sin placa deben incorporarse detrás del resto del material de la composición."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El GPIAAF cerró el proceso sin realizar análisis ni conclusiones propias, dado que la investigación original no fue realizada por un organismo independiente conforme a la Directiva 2004/49/CE, el suceso no constituía un accidente grave según el Decreto-Ley n.º 393/2007, y no se consideraban viables nuevas líneas de investigación. La circulación ascendente quedó procesada por la línea III-Norte hasta el día 6 de julio.",
+ "fecha": "2006-07-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

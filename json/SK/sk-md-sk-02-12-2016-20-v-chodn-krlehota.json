@@ -1,0 +1,40 @@
+{
+ "id": "sk-md-sk-02-12-2016-20-v-chodn-krlehota",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2016/SK 02.12.2016 20_VÃ½chodnÃ¡ - KrLehota.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07082/2017/SŽDD/10522",
+ "titulo": "Colisión del tren Ex 442 de ZSSK con árboles caídos al gálibo en el tramo Východná – Kráľova Lehota (Eslovaquia)",
+ "fecha_suceso": "2016-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Východná – Kráľova Lehota",
+  "provincia": null,
+  "pk": "234,322",
+  "linea": "105 Košice – Kraľovany",
+  "texto": "Tramo entre estaciones Východná – Kráľova Lehota, 2.ª vía principal, pk 234,322, dirección a Kráľova Lehota"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 02.12.2016 a las 00:01 h, durante la circulación del tren Ex 442 de ZSSK en el tramo entre las estaciones Východná y Kráľova Lehota (línea 105), una intensa nevada y ventisca provocaron la caída de dos abetos comunes al gálibo de la 2.ª vía principal en el pk 234,322. El tren colisionó contra los árboles, resultando dañados el vehículo motor, un vagón y cinco vehículos transportados sobre plataformas para automóviles. El maquinista sufrió lesiones leves. La interrupción del tráfico se prolongó hasta las 17:22 h, con retrasos en 32 trenes de pasajeros y 14 de mercancías. El daño total estimado fue de 61 951,11 €.",
+ "causa_directa": "La caída de dos árboles (abeto común) al gálibo de la vía como consecuencia de una intensa nevada y ventisca, lo que provocó la colisión del tren con un objeto en el gálibo de vía.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "ŽSR y ZSSK examinar las posibilidades de establecer o mejorar la comunicación entre el maquinista y el jefe de estación mediante radiofonía o teléfono móvil."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

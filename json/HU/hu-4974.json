@@ -1,0 +1,47 @@
+{
+ "id": "hu-4974",
+ "pais": "HU",
+ "erail_id": "HU-4974",
+ "md_es": "md-es/HU/2016/HU 06.01.2016 2016-0027-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0027-5",
+ "titulo": "Pasajero saltó de un tren en movimiento en la estación de Tatabánya (Hungría) tras no poder abrir la puerta",
+ "fecha_suceso": "2016-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Tatabánya",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest Keleti pu. – Szombathely",
+  "texto": "Estación de Tatabánya, primer coche del tren InterCity n.º 922 con destino a Szombathely"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro Zrt.",
+  "MÁV-Start Zrt.",
+  "GySEV Zrt.",
+  "ŽSSK"
+ ],
+ "resumen": "Un pasajero quiso bajar del primer coche del tren IC 922 en la estación de Tatabánya, pero no pudo abrir la puerta. Cuando logró abrirla con ayuda de otro pasajero, el tren ya había partido. El hombre saltó del tren en movimiento y resultó herido al caer en el andén. La investigación determinó que el cierre y bloqueo de la puerta dependiente de la velocidad no funcionaba, lo que permitió la apertura con el tren en marcha a unos 19 km/h.",
+ "causa_directa": "El pasajero saltó intencionadamente del tren en movimiento. El enclavamiento de puertas dependiente de la velocidad no funcionaba, lo que permitió la apertura de la puerta con el tren en marcha y contribuyó de manera fundamental al suceso.",
+ "causas_sistemicas": "El sistema de mando centralizado de puertas desde la locomotora y la verificación de su estado no estaba operativo ni se utilizaba en la práctica diaria en la red húngara. La avería del enclavamiento era esencialmente indetectable por el personal de explotación. Los botones de mando de las puertas habían sido sustituidos por otros de color inadecuado (blancos en lugar de verdes/rojos). La formación del personal sobre funcionamiento y manipulación de los coches no era uniforme ni suficientemente práctica.",
+ "recomendaciones": [
+  "Lograr que los dispositivos de seguridad incorporados en los vehículos, como el mando a distancia del accionamiento central de puertas, se encuentren en estado operativo y en uso continuo, protegiendo así la integridad física de los pasajeros."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-01-06",
+ "titulo_erail": "Accident to persons caused by RS in motion, 06-01-16, Tatabánya (Hungary)",
+ "ubicacion_erail": "Tatabánya",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5854431,
+ "lng": 18.3928956,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tatabánya",
+ "estacion": "Tatabánya"
+}

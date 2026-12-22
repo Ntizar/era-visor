@@ -1,0 +1,42 @@
+{
+ "id": "de-md-untersuchungsbericht-17-07-2009-0",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2009/Untersuchungsbericht 17 07 2009_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2009-07/012-3323",
+ "titulo": "Descarrilamiento de vagón cisterna por fallo de cojinete en la línea Rheine–Löhne entre Bruchmühlen y Bünde",
+ "fecha_suceso": "2009-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bruchmühlen / Bünde",
+  "provincia": null,
+  "pk": "101,700",
+  "linea": "VzG 2992 Rheine - Löhne (Westf.)",
+  "texto": "Entre las estaciones de Bf Bruchmühlen y Bf Bünde, pk 101,700"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG",
+  "GATX Rail Germany GmbH"
+ ],
+ "resumen": "El 17 de julio de 2009 a las 00:20 h, el tren CS 61084, compuesto por una locomotora eléctrica BR 155 040-9 y 22 vagones cisterna cargados del tipo Zas, descarriló en la línea VzG 2992 entre las estaciones de Bruchmühlen y Bünde. El vagón cisterna número 30 80 7957 300-6, que transportaba mercancías peligrosas (UN 1202), ocupaba la 16.ª posición y descarriló con el bogie delantero tras la rotura del eje de rueda causada por un cojinete sobrecalentado. No hubo víctimas personales ni salida de mercancías peligrosas, pero se produjeron daños considerables en la superestructura de la vía y en un cruce de ferrocarril, con un importe aproximado de 720.000 €.",
+ "causa_directa": "Fallo del cojinete del eje de rueda 1R del bogie delantero del vagón cisterna Zas 33 80 7957 300-6, provocando el sobrecalentamiento, la fusión y posterior cizallamiento de la pata del eje de rueda, lo que llevó al descarrilamiento del bogie.",
+ "causas_sistemicas": "Posible fallo de la grasa lubricante utilizada (blandura superior a la esperada para la clase NGLI indicada), remaches de latón asentados en agujeros holgados que favorecían la inestabilidad del cojinete, jaula de latón susceptible a averías por falta de lubricación, y falta de detección del defecto durante inspecciones previas en taller e inspección técnica.",
+ "recomendaciones": [
+  "Sustitución de las jaulas de latón remachadas por jaulas de los cojinetes de plástico (destinatario: autoridad de seguridad)",
+  "Verificación de si la instalación de detectores de descarrilamiento y/o sensores para la detección de cojinetes sobrecalentados puede contribuir a un aumento medible de la seguridad frente a descarrilamientos (destinatario: autoridad de seguridad)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

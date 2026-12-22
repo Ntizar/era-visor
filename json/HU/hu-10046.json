@@ -1,0 +1,37 @@
+{
+ "id": "hu-10046",
+ "pais": "HU",
+ "erail_id": "HU-10046",
+ "md_es": "md-es/HU/2021/HU-10046_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0365-5",
+ "titulo": "Colisión entre tren y tractor en paso a nivel AS2527 entre Hajdúhadház y Újfehértó, con posterior descarrilamiento",
+ "fecha_suceso": "2021-04-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hajdúhadház - Újfehértó",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel asegurado por semáforo luminoso AS 2527, situado entre las estaciones de Hajdúhadház y Újfehértó"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "En el paso a nivel AS2527, entre las estaciones de Hajdúhadház y Újfehértó, el tren n.º 6254 colisionó con un tractor agrícola que no se detuvo pese al semáforo parpadeando en rojo. Los restos del tractor fueron arrastrados a la vía izquierda, donde el tren n.º 6203 también colisionó con ellos, descarrilando la locomotora y 3 vagones. Un vagón volcó de lado y la locomotora se desvió aproximadamente 20 metros de la vía. El conductor del tractor falleció y el maquinista y cuatro pasajeros sufrieron heridas leves.",
+ "causa_directa": "El conductor del tractor agrícola no detuvo el vehículo en la señal «Inicio del paso a nivel» a pesar de la señal intermitente en rojo del semáforo de barrera y entró en el paso a nivel, siendo alcanzado por el tren n.º 6254.",
+ "causas_sistemicas": "La Comisión de investigación no identificó factores causales o contribuyentes de naturaleza organizativa, directiva, social o normativa.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-04-20",
+ "titulo_erail": "Level crossing accident 20-04-21, Between Hajdúhadház and Újfehértó Stations, Hungary",
+ "ubicacion_erail": "Between Hajdúhadház and Újfehértó Stations, Hungary",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

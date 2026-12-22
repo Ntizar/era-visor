@@ -1,0 +1,42 @@
+{
+ "id": "de-md-untersuchungsbericht-10-06-2015",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Untersuchungsbericht 10 06 2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-06/004-3323",
+ "titulo": "Colisión entre tren y furgoneta en paso a nivel pk 5,564 entre Cham/Oberpfalz y Bad Kötzting (Baviera)",
+ "fecha_suceso": "2015-06-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Cham/Oberpfalz",
+  "provincia": null,
+  "pk": "5,564",
+  "linea": "5811",
+  "texto": "Paso a nivel pk 5,564 de la línea 5811, entre las estaciones Cham/Oberpfalz y Bad Kötzting, sin protección técnica, municipio de Runding"
+ },
+ "entidades": [
+  "Regental Bahnbetriebsgesellschaft GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 10 de junio de 2015 sobre las 12:55 h, el tren DPN 74181 de Regental Bahnbetriebsgesellschaft GmbH, en trayecto desde Cham/Oberpfalz hasta Bad Kötzting, colisionó con una furgoneta en el paso a nivel pk 5,564. La furgoneta provenía de una calle lateral (entrada de fábrica) que aún no tenía regulación de sentido único, y su conductor giró a la derecha hacia el paso a nivel incumpliendo la prioridad del tráfico ferroviario. El maquinista activó la frenada de emergencia pero la velocidad de colisión fue de unos 25 km/h. Una persona resultó levemente herida y los daños materiales se cifraron en unos 20.000 €. Este era el tercer accidente en dicho paso a nivel desde enero de 2009.",
+ "causa_directa": "El conductor de la furgoneta incumplió la prioridad del tráfico ferroviario y entró en el paso a nivel procedente de una calle lateral (entrada de fábrica) que aún no estaba regulada como sentido único, girando directamente al área del BÜ.",
+ "causas_sistemicas": "La despreocupación de conductores que utilizan habitualmente el trayecto les hizo incumplir la señalización del paso a nivel. El paso a nivel contaba solo con la protección mínima admisible (visibilidad directa combinada con señales audibles). Existía una calle lateral que permitía el acceso directo al área del BÜ sin visibilidad adecuada desde el cuadrante II. Las medidas para cerrar o mejorar el paso a nivel llevaban años bloqueadas por restricciones medioambientales y falta de acuerdo con propietarios.",
+ "recomendaciones": [
+  "Se recomienda encarecidamente al EIU DB Netz AG que persiga medidas adicionales para aumentar la seguridad en este BÜ conforme a § 4 AEG.",
+  "La variante más favorable parece ser el cierre del BÜ mediante un desvío de la carretera en dirección norte.",
+  "Si el cierre del BÜ no pudiera hacerse realidad en un plazo previsible, deberá perseguirse de nuevo la alternativa de protección técnica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Este es el tercer accidente registrado en el mismo paso a nivel: el primero ocurrió el 21.01.2009 con un participante en tráfico por carretera con heridas mortales, y el segundo el 16.04.2015. Tras el accidente de abril de 2015 se acordaron diversas medidas correctivas en una inspección especial de tráfico del 19.05.2015, varias de las cuales ya estaban implementadas antes del accidente del 10.06.2015.",
+ "fecha": "2015-06-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "nl-md-rapport-randstadrail-261106",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2006/Rapport_RandstadRail-261106.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "M2006RV1129-04",
+ "titulo": "Descarrilamientos en RandstadRail (Países Bajos): análisis de seguridad del sistema de tranvía ligero entre La Haya y Róterdam",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Estación Central de La Haya",
+  "provincia": null,
+  "pk": null,
+  "linea": "RandstadRail",
+  "texto": "Diversas localizaciones: aguja en Forepark, curva en Ternoot, cerca de la Estación Central de La Haya y agujas móviles en la red de tranvías urbanos de La Haya"
+ },
+ "entidades": [
+  "HTM",
+  "RET",
+  "Mancomunidad Urbana de Haaglanden",
+  "Región Metropolitana de Rotterdam",
+  "Municipio de La Haya",
+  "Ministerio de Transporte, Obras Públicas y Gestión del Agua",
+  "Inspección de Transporte y Gestión del Agua"
+ ],
+ "resumen": "Informe del Consejo de Seguridad de los Países Bajos sobre una serie de descarrilamientos ocurridos en el sistema RandstadRail, un sistema de tranvía ligero que conecta La Haya con la región metropolitana de Róterdam. Se investigaron descarrilamientos en agujas (Forepark), en curvas (Ternoot) y cerca de la Estación Central de La Haya, así como descarrilamientos en agujas móviles de la red tranviaria urbana de La Haya. El informe analiza las causas técnicas y los fallos en la gestión de seguridad de las distintas entidades implicadas (HTM, RET, municipio de La Haya, Distrito Urbano de Haaglanden). También examina el marco legal, el proceso de transferencia de la infraestructura y la presión temporal durante la realización del proyecto.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la política y gestión de seguridad de HTM y del municipio de La Haya; falta de aplicación y cumplimiento de la política de seguridad; problemas en el proceso de transferencia de la gestión de la infraestructura; presión temporal durante la realización del proyecto; distorsiones en el viaducto que no cumplían las normas aplicables; experiencia insuficiente en Haaglanden y La Haya con tranvías ligeros; estructura organizativa compleja con múltiples actores implicados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

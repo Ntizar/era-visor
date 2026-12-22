@@ -1,0 +1,42 @@
+{
+ "id": "de-3583",
+ "pais": "DE",
+ "erail_id": "DE-3583",
+ "md_es": "md-es/DE/2014/DE-3583 - Interi Statement - 21_Zwischenbericht_Groebers.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-04/006-3323",
+ "titulo": "Descarrilamiento del tren EZ 51521 en la aguja 81W22 de la estación de Gröbers (Alemania)",
+ "fecha_suceso": "2014-04-23",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Gröbers",
+  "provincia": null,
+  "pk": "964",
+  "linea": "Seelze–Leipzig-Engelsdorf",
+  "texto": "Aguja 81W22, estación de Gröbers, sentido Leipzig-Engelsdorf"
+ },
+ "entidades": [
+  "Oficina Federal de Investigación de Accidentes Ferroviarios (BEU)"
+ ],
+ "resumen": "El 23 de abril de 2014 hacia las 18:10 h, el tren EZ 51521 en trayecto desde Seelze hasta Leipzig-Engelsdorf descarriló en la estación de Gröbers. Descarrilaron la locomotora y los dos primeros vagones en la aguja 81W22. No hubo heridos ni fallecidos, pero se produjeron daños materiales en la aguja y en los vehículos implicados.",
+ "causa_directa": "La aguja 81W22 estaba averiada y no fue debidamente bloqueada ni cerrada por el personal en el lugar antes de autorizar el paso del tren EZ 51521.",
+ "causas_sistemicas": "Falta de bloqueo y cierre adecuado de la aguja averiada durante los trabajos de mantenimiento antes de autorizar el paso del tren.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe intermedio versión 3.0 publicado el 20.04.2022. Investigación en fase 4 (análisis de los hechos).",
+ "fecha": "2014-04-23",
+ "titulo_erail": "Train derailment, 4/23/2014, Gröbers (Germany)",
+ "ubicacion_erail": "Bf Gröbers",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4324237,
+ "lng": 12.1165279,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gröbers",
+ "estacion": "Gröbers"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "uk-388",
+ "pais": "GB",
+ "erail_id": "UK-388",
+ "md_es": "md-es/UK/2007/080828_R172008_Tooting_Broadway_01112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2008",
+ "titulo": "Pasajero atrapado en una puerta cerrada de tren, Tooting Broadway, Línea Northern, Metro de Londres",
+ "fecha_suceso": "2007-11-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Tooting Broadway",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Northern Line",
+  "texto": "Andén con dirección sur en la estación de Tooting Broadway, Metro de Londres"
+ },
+ "entidades": [
+  "London Underground Limited (LUL)",
+  "Alstom Transport"
+ ],
+ "resumen": "El 1 de noviembre de 2007, a las 14:30 hrs, el bajo de la falda de una pasajera quedó atrapado en las puertas que se cerraban de un tren de la Línea Northern con dirección sur en Tooting Broadway mientras ella abandonaba el tren. La pasajera cayó al andén cuando el tren se puso en marcha y fue trasladada al hospital en ambulancia, siendo dada de alta pendiente de más tratamiento. El tren se detuvo tras la activación de la alarma de emergencia del pasajero por otro viajero a bordo.",
+ "causa_directa": "El operador de tren puso el tren en marcha mientras una prenda de ropa de un pasajero quedaba atrapada en una puerta lateral del vehículo.",
+ "causas_sistemicas": "El operador no observó que todos los pasajeros estuvieran despejados de las puertas antes de partir; observó exclusivamente la vía por delante en lugar de monitorizar también el andén mediante CCTV; el pasajero abandonó el tren muy poco antes de la salida. Como posible factor contribuyente, el operador se concentró en evitar pasar una señal en peligro en detrimento de monitorizar las condiciones en el andén. Además, la Northern Line presenta proporcionalmente más incidentes de atrapamiento por puertas cerradas que otras líneas de LUL.",
+ "recomendaciones": [
+  "London Underground debería investigar las razones de la aparentemente mayor proporción de casos de personas atrapadas y arrastradas por puertas cerradas en la Northern Line en comparación con la media de otras líneas de LUL, y adoptar cualquier medida razonablemente practicable para reducir el número de incidentes. Esta investigación debería incluir análisis de patrones/densidades del flujo de pasajeros, visibilidad de los trenes durante la expedición, interacción entre operadores de tren y CCTV, procedimientos de explotación y características de rendimiento de las puertas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-11-01",
+ "titulo_erail": "Other, 01/11/2007, Tooting Broadway (London) (United Kingdom)",
+ "ubicacion_erail": "Tooting Broadway (London)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4277387,
+ "lng": -0.1682905,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tooting Broadway",
+ "estacion": "Tooting Broadway"
+}

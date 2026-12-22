@@ -1,0 +1,43 @@
+{
+ "id": "cz-6074",
+ "pais": "CZ",
+ "erail_id": "CZ-6074",
+ "md_es": "md-es/CZ/2019/CZ-6074_Kolin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3141/2019/DI",
+ "titulo": "Circulación no autorizada de maniobra empujada más allá de la señal Se81 en estación de Kolín y entrada en vía del tren Os 5914",
+ "fecha_suceso": "2019-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "298,065",
+  "linea": "Kutná Hora hl. n. – Lysá nad Labem",
+  "texto": "Estación de ferrocarril de Kolín (2.º ámbito, estación de pasajeros), vía de estación n.º 116a, señal de enclavamiento Se81 en el pk 298,065"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizácia státu (SŽDC, s. o.)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de agosto de 2019, una maniobra de maniobras empujada en la estación de Kolín superó de forma no autorizada la señal de enclavamiento Se81, que indicaba «Prohibido maniobrar», y entró en la vía de circulación establecida para el tren regional de pasajeros Os 5914. El jefe de cuadrilla de maniobras, encargado de supervisar la vía delante de los vehículos empujados, no dio a tiempo la instrucción de detenerse al maquinista. El sistema de enclavamiento activó la señal «Alto» en la señal de trayecto Lc42, y el maquinista del tren Os 5914 detectó la locomotora en la aguja n.º 136 y frenó correctamente. No hubo daños personales ni materiales.",
+ "causa_directa": "No respetar la señal «Prohibido maniobrar» de la señal de enclavamiento Se81 de la estación de ferrocarril de Kolín por parte del jefe de cuadrilla de maniobras, quien era el empleado responsable de dirigir las maniobras y de dar las señales necesarias al conductor del vehículo ferroviario empujado.",
+ "causas_sistemicas": "Descuido del jefe de cuadrilla de maniobras durante la circulación de la maniobra empujada por la vía n.º 116a, que no dio a tiempo la instrucción de detenerse al maquinista. Además, se detectaron deficiencias en el gestor de infraestructura SŽDC: el despachista de línea no garantizó mediante un recordatorio que no se estableciera una vía de tren amenazada por la maniobra, y no se registró ni archivó la comunicación radio relativa a la maniobra.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-29",
+ "titulo_erail": "Spad, 29-08-19, Kolín station (Czech Republic)",
+ "ubicacion_erail": "Kolín station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

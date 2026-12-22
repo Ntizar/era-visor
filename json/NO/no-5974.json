@@ -1,0 +1,46 @@
+{
+ "id": "no-5974",
+ "pais": "NO",
+ "erail_id": "NO-5974",
+ "md_es": "md-es/NO/2019/NO-5974 - 2020-05 Oslo S.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2020/05",
+ "titulo": "Descarrilamiento de locomotora en un cambio de agujas en Oslo S el 8 de mayo de 2019",
+ "fecha_suceso": "2019-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oslo S",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Central de Oslo, vía 19, durante maniobra desde Lodalen. Defecto de vía en curva en S antes del desvío 232A."
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Norske Tog",
+  "Vy Gruppen AS"
+ ],
+ "resumen": "El 8 de mayo de 2019, un locomotor EL18 descarriló en un cambio de agujas de Oslo S mientras maniobraba una composición de siete vagones B7 hacia la vía 19. El descarrilamiento se produjo al pasar por encima de un tope desprendido previamente cuando dos vagones se acoplaron por topes en una curva en S unos cientos de metros antes. La causa fue un defecto de geometría de vía en la curva en S, originado por trabajos de reconstrucción realizados en verano de 2018 sin neutralización térmica adecuada. Bane NOR SF no detectó el defecto ni tras los trabajos ni tras el descarrilamiento.",
+ "causa_directa": "Defecto de vía en la curva en S que redujo la rectitud después de la curva, posibilitando el acoplamiento por topes entre dos vagones. El tope desprendido fue arrastrado hasta el cambio de agujas donde la locomotora pasó por encima y descarriló.",
+ "causas_sistemicas": "La vía 22 no se neutralizó tras los trabajos de reconstrucción del verano de 2018, lo que provocó temperatura neutra incorrecta y desplazamiento lateral de la vía. Se utilizó un tipo de junta inadecuado en uno de los raíles. Bane NOR carecía de mecanismos de control para detectar desviaciones laterales en curvas en S. No hubo seguimiento de un incidente similar de acoplamiento por topes ocurrido en septiembre de 2018. Falta de comunicación entre Bane NOR y las empresas ferroviarias tras sucesos no deseados.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2020/06T: La Autoridad Ferroviaria de Noruega debe solicitar a Bane NOR que garantice la existencia de procedimientos adaptados para las inspecciones tras los trabajos en la vía y los accidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-05-08",
+ "titulo_erail": "Train derailment, 08-05-19, Oslo Central station (Norway)",
+ "ubicacion_erail": "Oslo Central station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9110251,
+ "lng": 10.7531379,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oslo S",
+ "estacion": "Oslo S"
+}

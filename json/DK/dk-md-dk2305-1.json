@@ -1,0 +1,47 @@
+{
+ "id": "dk-md-dk2305-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2016/DK2305~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-2016-242",
+ "titulo": "Persona atropellada en un paso a nivel de andén en la estación de Kværndrup, Dinamarca",
+ "fecha_suceso": "2016-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kværndrup",
+  "provincia": null,
+  "pk": "30,2",
+  "linea": "Odense-Svendborg (línea 21)",
+  "texto": "Paso a nivel de andén sobre la vía 1 en el extremo sur de la estación de Kværndrup"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El 23 de mayo de 2016, el tren RV 2857 de DSB atropelló mortalmente a una mujer que cruzaba el paso a nivel de andén entre los andenes de la estación de Kværndrup. El paso carecía de sistema de señalización de aviso (luces y sonido), amparándose en la reducción de velocidad a 75 km/h en la vía 1. La joven no mostró la debida atención al cruzar, pero las medidas de protección y advertencia del paso eran insuficientes dado el uso real de la instalación con trenes de paso programados.",
+ "causa_directa": "La víctima no mostró la debida atención al utilizar el paso a nivel de andén, combinado con medidas de protección y advertencia insuficientes en el paso en relación con el uso de vías, velocidad y explotación con trenes de paso.",
+ "causas_sistemicas": "Las medidas de seguridad del paso no se adaptaron desde 1999 a las condiciones modificadas (aumento de velocidad, aumento de frecuencia de trenes, cambio del patrón de paradas). Banedanmark no realizó evaluaciones de riesgos necesarias ante los cambios en la línea de Svendborg. Las reducciones de velocidad parecen haberse establecido únicamente para evitar la instalación de sistemas de señalización de aviso. No hay medidas de protección uniformes entre estaciones de la línea. La organización de seguridad de Banedanmark no evaluó los riesgos derivados del cierre del borde del andén de la vía 1, que obligó a todos los pasajeros a usar el paso sin protección sobre la vía de circulación.",
+ "recomendaciones": [
+  "DK-2017 R 1: Que la Agencia de Transporte, Construcción y Vivienda (Trafik- og Bygge- og Boligstyrelsen) asegure un análisis de riesgos de la seguridad de los pasajeros en las estaciones de Kværndrup y Stenstrup, incluido si se han cumplido las disposiciones vigentes desde 1999, y asegure que se adopten las medidas de seguridad necesarias.",
+  "DK-2017 R 2: Que la Agencia de Transporte, Construcción y Vivienda asegure un análisis de riesgos de la seguridad de las personas en los pasos a nivel de andén donde no se haya instalado un sistema de señalización de aviso u otra protección similar, incluyendo si las disposiciones vigentes son suficientes.",
+  "DK-2017 R 3: Que la Agencia de Transporte, Construcción y Vivienda asegure que se elaboren normas claras y pertinentes para el uso de sistemas de señalización de aviso y señalización en los pasos a nivel de andén."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.1777961,
+ "lng": 10.5190639,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kværndrup",
+ "estacion": "Kværndrup"
+}

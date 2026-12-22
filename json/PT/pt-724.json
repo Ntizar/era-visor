@@ -1,0 +1,48 @@
+{
+ "id": "pt-724",
+ "pais": "PT",
+ "erail_id": "PT-724",
+ "md_es": "md-es/PT/2007/Linha do Tua-12022007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2007",
+ "titulo": "Descarrilamiento del tren de pasajeros n.º 6205 en la Línea del Tua, Portugal, por derrumbe de piedras",
+ "fecha_suceso": "2007-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "6,900",
+  "linea": "Línea del Tua",
+  "texto": "Entre los apeaderos de Talhariz y Castanheiro, sentido Tua–Mirandela, vía única"
+ },
+ "entidades": [
+  "CP (Comboios de Portugal)",
+  "REFER",
+  "Metro Ligeiro de Mirandela"
+ ],
+ "resumen": "El 12 de febrero de 2007 a las 18H25, el tren regional de pasajeros n.º 6205, formado por la automotriz n.º 9504, que cubría la línea del Tua entre Tua y Mirandela, descarriló en las proximidades del Pk 6,900 tras verse afectado por un desprendimiento de piedras desde la ladera derecha en el sentido de circulación. El tren cayó al lecho del río Tua, provocando la muerte de tres personas y dejando dos heridos graves que fueron rescatados en helicóptero. La circulación quedó interrumpida entre las estaciones de Tua y Santa Luzia.",
+ "causa_directa": "Derrumbe de tierras y piedras de gran tamaño desprendidas de la trinchera del lado derecho en el sentido de la marcha del tren, que alcanzó la plataforma de la vía dañándola o impactando directamente contra la automotriz, provocando su descarrilamiento.",
+ "causas_sistemicas": "Existencia previa de incidencias naturales recurrentes en la línea (caída de piedras en 2005 y 2006) sin que se adoptaran medidas preventivas específicas. La metodología de inspección visual semanal no detectó anomalías previas ni identificó la inestabilidad geotécnica de la zona. Ausencia de sistemas de detección automática de deslizamientos.",
+ "recomendaciones": [
+  "A REFER: antes de la reapertura del tramo, adoptar medidas especiales de observación y actuar en los desmontes y terraplenes de zonas más críticas, recurriendo a dictámenes técnicos especializados en análisis geotécnicos.",
+  "A REFER: llevar a cabo estudios orientados a la instalación de sistemas de detección de deslizamientos de tierras y piedras que puedan poner en peligro la circulación de trenes, así como vigilancia sistemática de los lugares con mayor inestabilidad del terreno.",
+  "A REFER: someter la metodología de vigilancia y mantenimiento de la margen izquierda del río Tua al análisis de una entidad independiente y experimentada, para evaluar su adecuación a la estructura de los terrenos de la línea del Tua."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2007-02-12",
+ "titulo_erail": "Train derailment, 12/02/2007, A train derailment from 6.900 km station of Tua (Portugal)",
+ "ubicacion_erail": "A train derailment from 6.900 km station of Tua",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.207371,
+ "lng": -7.4201174,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tua",
+ "estacion": "Tua"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "hu-4961",
+ "pais": "HU",
+ "erail_id": "HU-4961",
+ "md_es": "md-es/HU/2015/HU 28.11.2015 2015-1269-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1269-5 / 2015-1279-5",
+ "titulo": "Descarrilamientos por cambio irregular de traviesas en Hárshegy-Hűvösvölgy y Miskolc Gömöri pu. (Hungría)",
+ "fecha_suceso": "2015-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hárshegy - Hűvösvölgy / Miskolc Gömöri pu.",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ferrocarril Infantil de Széchenyi-hegy / estación de Miskolc Gömöri",
+  "texto": "Tramo 94 del Ferrocarril Infantil de Széchenyi-hegy (sin cierre de vía) y aguja n.º 12 de la vía IV en la estación de Miskolc Gömöri"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV FKG Kft.",
+  "ZELEBAU Kft."
+ ],
+ "resumen": "El 28 de noviembre de 2015, en la línea del Ferrocarril Infantil de Széchenyi-hegy, un tren regional de pasajeros (n.º 30243) descarriló con 1 eje del locomotor y 2 ejes del primer coche en un tramo sometido a trabajos de cambio masivo de traviesas sin cierre de vía. El 1 de diciembre de 2015, el tren de mercancías n.º 49899 de RCH descarriló con sus coches 8.º, 9.º y 10.º al pasar por la aguja n.º 12 de la estación de Miskolc Gömöri, donde se estaban sustituyendo las traviesas de la aguja sin cierre de vía. En ambos casos la causa fue la falta de sujeción de los raíles debida a un cambio de traviesas irregular, sin que se cumpliera el sistema de normas establecido para este tipo de trabajos. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "Falta de sujeción de los raíles causada por un cambio de traviesas irregular: en Hárshegy 11 traviesas (8,7 m) y en Miskolc Gömöri 9 traviesas no tenían los raíles atados cuando circuló el tren.",
+ "causas_sistemicas": "No se cumplió el sistema de normas adecuadamente establecido para la ejecución de cambios de traviesas. La formación y el examen prescritos para el jefe de trabajos no verifican competencias profesionales básicas (métodos de trabajo, organización del trabajo, procedimientos básicos), sino solo competencias de tráfico y seguridad. En Hárshegy el jefe de trabajos no disponía del examen prescrito por la normativa. La señalización de limitación de velocidad no estaba en consonancia con la zona de trabajo y la ubicación de algunas señales no cumplía lo prescrito.",
+ "recomendaciones": [
+  "La Vb llama la atención sobre que podría ser más seguro dirigir los cambios de traviesas en función de la distancia de las sujeciones operativas en lugar del número de traviesas sujetas, eligiendo un valor máximo adecuado"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-28",
+ "titulo_erail": "Train derailment, 28-11-15, Hárshegy (Hungary)",
+ "ubicacion_erail": "Hárshegy",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5354941,
+ "lng": 18.9611318,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hárshegy",
+ "estacion": "Hárshegy"
+}

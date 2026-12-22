@@ -1,0 +1,42 @@
+{
+ "id": "bg-10562",
+ "pais": "BG",
+ "erail_id": "BG-10562",
+ "md_es": "md-es/BG/2024/bg-10562 - final report_30114_nib bg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de pasajeros n.º 30114 en el tramo entre estaciones Koprivshtitsa y Anton (Bulgaria)",
+ "fecha_suceso": "2024-06-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Koprivshtitsa",
+  "provincia": null,
+  "pk": "98+349",
+  "linea": "Koprivshtitsa–Anton",
+  "texto": "Pk 98+349 entre las estaciones de Koprivshtitsa y Anton, después del túnel n.º 5, en curva derecha con radio R=550 m y pendiente de 3,40 ‰ en subida; vía soldada continua"
+ },
+ "entidades": [
+  "Compañía Nacional de Infraestructura Ferroviaria (SE NRIC)",
+  "BDZ-Passenger Services Ltd.",
+  "Transport Construction and Rehabilitation JSC (TCR JSC)"
+ ],
+ "resumen": "El 11/06/2024 a las 14:50 h, el tren de pasajeros n.º 30114 (2 coches, locomotora 91520044138-3) descarriló en el pk 98+349 en el tramo entre las estaciones Koprivshtitsa y Anton, tras detectar la tripulación un desplazamiento lateral de la vía. El descarrilamiento se produjo tras unos trabajos de mantenimiento medio (MMR) en la catenaria y la vía en ese tramo, realizados por TCR JSC bajo contrato con SE NRIC. No hubo heridos; los 8 pasajeros fueron transbordados en autobuses. Se produjeron daños materiales en el material rodante y la infraestructura.",
+ "causa_directa": "El incumplimiento de las instrucciones para el reemplazo de traviesas durante la ejecución de reparaciones medias en una vía soldada continua, con reemplazo de grupos consecutivos de hasta 7 traviesas no aptas sin apisonado ni balastado, lo que provocó el desplazamiento lateral de la vía y el descarrilamiento.",
+ "causas_sistemicas": "El contrato entre SE NRIC y TCR JSC no indicaba que la reparación se realizaba en un tramo con vía soldada continua. SE NRIC no ejerció control alguno sobre las actividades de reparación en la zona del accidente. El control sobre la reparación y el estado de la vía en horas de altas temperaturas fue insuficiente. La velocidad de los trenes en el tramo reparado no estaba limitada.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ PP EOOD deben familiarizar al personal interesado con el contenido del presente informe.",
+  "Recomendación 2: SE NRIC debe observar los requisitos de las «Normas técnicas para la planificación, construcción y reparación de una vía férrea no mantenida» tanto por parte de los contratistas como del inversor al llevar a cabo actividades de reparación en zonas con vía no mantenida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-06-11",
+ "titulo_erail": "Trains derailment, 11-06-24, along Anton-Koprivshtitsa interstation",
+ "ubicacion_erail": "along Anton-Koprivshtitsa interstation",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

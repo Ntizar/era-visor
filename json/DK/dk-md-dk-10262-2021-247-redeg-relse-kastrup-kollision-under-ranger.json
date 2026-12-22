@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-dk-10262-2021-247-redeg-relse-kastrup-kollision-under-ranger",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10262 - 2021-247 Redegørelse Kastrup kollision under rangering (18-07-2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-247",
+ "titulo": "Colisión durante maniobras de clasificación en la estación de Aeropuerto de Copenhague Kastrup el 18-07-2021",
+ "fecha_suceso": "2021-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aeropuerto de Copenhague Kastrup",
+  "provincia": null,
+  "pk": null,
+  "linea": "Copenhague H / Hvidovre Fjern – Peberholm (línea 11 de Banedanmark)",
+  "texto": "Vía 42 de la estación de Aeropuerto de Copenhague Kastrup, entre el área de estacionamiento del Centro de Preparación de Kastrup (KAC) y el andén de la vía 2. Punto de colisión a unos 75 m después de la señal D424."
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un tren regional (Tren B, ET 4403) en maniobras de clasificación desde el aparcamiento del centro de preparación KAC hacia la vía 2 de la estación de Aeropuerto de Copenhague Kastrup colisionó con un tren detenido (Tren A, compuesto por tres unidades) que esperaba delante de la señal P422. La colisión se produjo a unos 29 km/h, provocando daños extensos en los trenes y menores en la infraestructura; el tren detenido descarriló con un bogie. Cuatro empleados fueron trasladados al servicio de urgencias para revisión, sin heridas graves.",
+ "causa_directa": "El Tren B colisionó con el Tren A detenido porque la frenada se inició con retraso en relación con la velocidad a la que circulaba el tren. El maquinista no redujo la velocidad antes de la zona de visibilidad limitada y su atención se desvió unos 5 segundos por un incidente en la cabina (un termo cayó sobre una bolsa abierta).",
+ "causas_sistemicas": "El maquinista no tenía experiencia ni esperaba que la vía pudiera estar ocupada a tanta distancia de la siguiente señal. La normativa (SR § 44 y SODB) indica que el jefe de estación debe asegurarse de que la maniobra pueda realizarse sin riesgo cuando se establece una ruta hacia vía ocupada, pero no describe cómo debe garantizarlo. El maquinista interpretaba la indicación del jefe de estación de 'circular pegado' como intervalo corto temporal, no como corta distancia. La concentración en recuperar el retraso llevó a circular a la máxima velocidad permitida.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe concluye que el suceso y la información disponible no dan lugar a recomendaciones de carácter preventivo. DSB publicó en marzo de 2022 un boletín de seguridad describiendo el accidente y sus resultados.",
+ "fecha": "2021-07-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

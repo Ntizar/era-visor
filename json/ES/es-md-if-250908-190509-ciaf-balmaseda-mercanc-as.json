@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-250908-190509-ciaf-balmaseda-mercanc-as",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-250908-190509-CIAF_Balmaseda Mercancías.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0044/2008",
+ "titulo": "Deriva de automotor histórico BILLARD y choque contra topera en la estación de Balmaseda Mercancías (Vizcaya)",
+ "fecha_suceso": "2008-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Balmaseda Mercancías",
+  "provincia": "Vizcaya",
+  "pk": "284,050",
+  "linea": "31 León-Bilbao",
+  "texto": "Topera de hormigón armado al final de la vía 29M de la estación de Balmaseda Mercancías, trayecto Guardo–Balmaseda"
+ },
+ "entidades": [
+  "Feve",
+  "Asociación de Amigos del Ferrocarril de Bilbao"
+ ],
+ "resumen": "El 25 de septiembre de 2008, el automotor histórico BILLARD matrícula FA-0029, propiedad de la Asociación de Amigos del Ferrocarril de Bilbao, realizaba un viaje de pruebas desde la estación de Balmaseda Mercancías en dirección a León. A causa de una avería del motor diésel por problemas en el circuito de gasoil, el tren se detuvo en el P.K. 276,900. Durante la parada, el sistema neumático de frenado perdió toda el aire y los frenos de mano no funcionaron porque las timonerías no estaban conectadas con los tirantes, iniciándose la deriva del vehículo en sentido hacia Balmaseda. El automotor colisionó contra la topera de la vía 29M a unos 65 km/h, resultando dos heridos leves.",
+ "causa_directa": "Pérdida de los sistemas de frenado del automotor: al detenerse el vehículo por avería del motor, todo el sistema neumático se vació de aire y los frenos de mano no funcionaron ya que las timonerías no estaban conectadas con los tirantes, produciéndose la deriva del mismo.",
+ "causas_sistemicas": "Incumplimientos de varias normas de Feve: solicitud de circulación formulada oralmente en lugar de por escrito, circulación bajo bloqueo telefónico cuando estaba exigido bloqueo por ocupación, falta de Orden del Día, ausencia de señalización a la vía, falta de entrega de BOI al maquinista, y carencia de emisora de radio en el vehículo. Además, el taller donde se guarda el vehículo es de fácil acceso para personal ajeno a Feve, habiendo sido manipulado tras la autorización para circular.",
+ "recomendaciones": [
+  "Que se garantice que el material histórico que circule por su red cumpla las normas relativas al mantenimiento y a la autorización para circular que se recogen en su Norma Básica de Seguridad del Material. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-09-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

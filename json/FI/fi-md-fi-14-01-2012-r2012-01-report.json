@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-fi-14-01-2012-r2012-01-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2012/FI 14.01.2012 R2012-01-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2012-01",
+ "titulo": "Descarrilamiento de dos vagones de un tren de mercancías en la estación de clasificación de Kouvola (Finlandia)",
+ "fecha_suceso": "2012-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kouvola",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de mercancías de Kouvola"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 14 de enero de 2012 a las 0:15, los dos primeros vagones de un tren de mercancías en salida descarrilaron inmediatamente después de la partida en la estación de clasificación de Kouvola. El segundo vagón embistió un mástil de iluminación que se desplomó diez minutos más tarde sobre el portal eléctrico de la estación, arrastrando los cables eléctricos de siete vías. El accidente no causó daños personales. Se dañaron 40 metros de vía, el desvío 730 y el portal eléctrico.",
+ "causa_directa": "Un tope de detención había quedado bajo el tren de mercancías que partía. Las difíciles condiciones meteorológicas (oscuridad y ventisca de nieve) dificultaron la detección del tope. Además, el probador de frenos se concentró en empujar el tren más allá del señalizador de maniobras, desviándose del procedimiento normal.",
+ "causas_sistemicas": "Las instrucciones de trabajo de la estación de clasificación no contemplaban todas las situaciones que se presentaban en el trabajo práctico. La visibilidad del tope de detención era deficiente: pintura mal aplicada, forma estrecha y sin capacidad reflectante. Existía conciencia general del peligro pero no se había encontrado una solución para prevenir tales accidentes.",
+ "recomendaciones": [
+  "[S326] A la Autoridad Finlandesa de Seguridad del Transporte: los topes de detención deberían estar bien pintados para asegurar su visibilidad, y la visibilidad del tope debería mejorarse también por otros medios.",
+  "[S327] A la Autoridad Finlandesa de Seguridad del Transporte: las instrucciones de trabajo para la playa de maniobras deberían desarrollarse de modo que se tengan en cuenta todas las situaciones que surgen del trabajo práctico. Las instrucciones importantes para la seguridad deberían presentarse como lista de verificación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.865605,
+ "lng": 26.7049332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kouvola",
+ "estacion": "Kouvola"
+}

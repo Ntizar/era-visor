@@ -1,0 +1,39 @@
+{
+ "id": "cz-md-final-report-praha-zizkov-100411",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_report_Praha-Zizkov-100411.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-990/2011/DI",
+ "titulo": "Colisión de vehículos ferroviarios durante circulación no autorizada en patio de maniobras Praha-Žižkov, República Checa",
+ "fecha_suceso": "2011-04-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha-Žižkov",
+  "provincia": null,
+  "pk": "3,331",
+  "linea": "525E Praha-Malešice – Praha-Žižkov",
+  "texto": "Patio de maniobras de la estación Praha-Žižkov, primera vía, pk 3,331"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 10 de abril de 2011 se produjo la colisión de vehículos ferroviarios con posterior descarrilamiento durante una maniobra en el patio de mercancías de la estación Praha-Žižkov (República Checa). La maniobra de trenes de maniobras (PMD) circuló más allá del punto autorizado (km 3,3) sin consentimiento ni señales de maniobra, y los desvíos no estaban correctamente dispuestos hacia la segunda vía. No hubo fallecidos ni heridos, pero los daños materiales ascendieron a 8 309 047 CZK.",
+ "causa_directa": "Circulación no autorizada de los vehículos ferroviarios más allá del km 3,3 y posición e inmovilización incorrectas de los desvíos para la circulación de la maniobra a la segunda vía en el patio de maniobras de la estación Praha-Žižkov, antes de la salida de la maniobra anterior hacia la estación Praha-Malešice.",
+ "causas_sistemicas": "Procedimientos tecnológicos insuficientes (no unívocos) del gestor de la infraestructura para la operación en el patio de maniobras de la estación Praha-Žižkov. Incumplimiento de los procedimientos tecnológicos por parte del operador. Falta de responsabilidad clara sobre la custodia de llaves de desvíos y la disposición correcta de los mismos en viajes repetidos del PMD.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emitieron recomendaciones de seguridad dado que los procedimientos para estos servicios cambiarían el 10 de diciembre de 2011 al régimen de circulación de trenes. Se detectó manipulación del mecanismo horario del velocímetro del HDV 742.027-6 entre la ocurrencia del suceso y la extracción de la banda registradora.",
+ "fecha": "2011-04-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

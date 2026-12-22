@@ -1,0 +1,47 @@
+{
+ "id": "at-md-20140212-zp-hohlbach-eub-795-357-1-0-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2014/20140212_ZP_Hohlbach_EUB_795.357_1.0_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.357-IV/BAV/UUB/SCH/2014",
+ "titulo": "Colisión del tren de pasajeros Z 4382 con un turismo en el cruce ferroviario pk 36,438 en Hollenegg (Austria)",
+ "fecha_suceso": "2014-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hollenegg",
+  "provincia": "Estiria",
+  "pk": "36,438",
+  "linea": "Wies Eibiswald – Graz Hbf",
+  "texto": "Cruce ferroviario pk 36,438 entre la parada Hollenegg y la parada Schwanberg, señalizado con señal de tráfico «Alto» y cruces de San Andrés"
+ },
+ "entidades": [
+  "Graz-Köflacher Bahn und Busbetrieb GmbH"
+ ],
+ "resumen": "El 12 de febrero de 2014 a las 18:05 h, el tren de pasajeros Z 4382 colisionó con un turismo en el cruce ferroviario pk 36,438, situado entre las paradas Hollenegg y Schwanberg en Estiria (Austria). El cruce estaba señalizado con señal de tráfico «Alto» y保障ado con cruces de San Andrés. El conductor del turismo y tres pasajeros resultaron con lesiones mortales; la tripulación del tren y los pasajeros del tren resultaron ilesos. Ambos vehículos sufrieron daños graves y la infraestructura daños leves.",
+ "causa_directa": "El turismo entró en el cruce ferroviario inmediatamente antes del paso del tren Z 4382, incumpliendo las disposiciones legales sobre el comportamiento de los usuarios de la carretera al transitar por intersecciones ferroviarias.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Revisar los contenidos de formación para la obtención de la autorización de conducción e iniciar conversaciones con la asociación profesional de autoescuelas de la Cámara de Economía. Dirigida a: bmvit.",
+  "Realización de campañas de información sobre los cruces ferroviarios en general y sobre el comportamiento correcto de los participantes en el tráfico por carretera en particular. Dirigida a: bmvit o Landeshauptmann.",
+  "Celebración de actos informativos especiales sobre los cruces ferroviarios en el lugar (municipios, escuelas, directamente en las intersecciones ferroviarias). Dirigida a: bmvit o Landeshauptmann.",
+  "Realización de acciones prioritarias de los cuerpos de seguridad directamente en el lugar de los cruces ferroviarios en colaboración con la empresa de infraestructura ferroviaria competente. Dirigida a: bmvit o Landeshauptmann."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tras la verificación administrativa del 17 de abril de 2014 se ordenó la instalación de señales luminosas en el cruce, que se puso en servicio el 11 de noviembre de 2014. En este mismo cruce se habían producido otros dos sucesos previos (2001 y 2008).",
+ "fecha": "2014-02-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7865555,
+ "lng": 15.2356853,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hollenegg",
+ "estacion": "Hollenegg"
+}

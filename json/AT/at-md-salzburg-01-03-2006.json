@@ -1,0 +1,43 @@
+{
+ "id": "at-md-salzburg-01-03-2006",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2006/Salzburg 01.03.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795 011 II/BAV/UUB/SCH/2006 - . -",
+ "titulo": "Descarrilamiento del tren de mercancías 64346 en la estación Salzburg Gnigl Vbf-Grupo de entrada (Austria)",
+ "fecha_suceso": "2006-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Salzburg Gnigl Vbf-Grupo de entrada",
+  "provincia": null,
+  "pk": "3,066",
+  "linea": "Línea 101, Wien Westbahnhof – Lochau-Hörbranz",
+  "texto": "Pk 3,066, salida desde vía 21 a través de vía 99 en dirección a Salzburg Aigen, desvío 154"
+ },
+ "entidades": [
+  "ÖBB",
+  "ÖBB - Rail Cargo Austria",
+  "ÖBB - Infrastruktur Betrieb AG",
+  "ÖBB Traktion GmbH",
+  "ÖBB-Technische Services GmbH"
+ ],
+ "resumen": "El tren de mercancías local 64346, con locomotora 1044.006-3 y 4 coches, descarriló el 1 de marzo de 2006 a las 12:47 en la Bf Salzburg Gnigl Vbf-Grupo de entrada, pk 3,066, durante una salida autorizada a 40 km/h. El descarrilamiento afectó al tercer coche (vagón cisterna privado de VTG), cuyo bogie delantero se desplazó unos 70 cm hacia la izquierda, derribando la señal intermedia T 99. La rotura del eje de ruedas provocó la separación de la tubería principal de aire y un frenado de emergencia. Se dañaron gravemente el vehículo, la superestructura de vía en 70 m y la señal T 99, con cierre de las vías 98 y 99 y grandes retrasos en el tráfico de mercancías.",
+ "causa_directa": "Rotura del eje de ruedas del eje delantero del bogie delantero del tercer vagón en la zona de transición hacia el asiento de la rueda, debida a un daño previo que condujo a una rotura por fatiga con fractura frágil subsiguiente.",
+ "causas_sistemicas": "El daño previo y el origen de la grieta habrían debido ser detectados durante la inspección ZF (ensayo no destructivo). No existía marca de la última revisión del conjunto de ejes en el eje de ruedas, ya que ni el anillo de datos ni rastros de su instalación eran localizables.",
+ "recomendaciones": [
+  "Durante las inspecciones periódicas (revisiones) debe prestarse especial atención al estado de los ejes de ruedas y a la aplicación del marcado previsto (anillo de datos del conjunto de ejes) conforme a la norma DB 662 de ÖBB-Infrastruktur Betrieb AG."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-03-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "at-5670",
+ "pais": "AT",
+ "erail_id": "AT-5670",
+ "md_es": "md-es/AT/2018/AT-5670.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.394-IV/SUB/SCH/2018",
+ "titulo": "Colisión de maniobras en la estación de clasificación de Salzburg Hbf el 20 de abril de 2018",
+ "fecha_suceso": "2018-04-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Salzburg Hbf",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación principal de Salzburgo (Salzburg Hbf), zona de maniobras"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "Durante una maniobra de empuje en la estación de Salzburg Hbf, dos grupos de vagones colisionaron sin que se iniciara ninguna frenada. El maquinista (Tfzf) sufrió un desvanecimiento durante la maniobra, lo que impidió iniciar cualquier frenada. El jefe de maniobras (VL) no dispuso de un cabezal de freno de aire para reaccionar a corto plazo. La descripción de la estación no prescribía el uso de cabezal de freno de aire para este tipo de maniobra.",
+ "causa_directa": "El desvanecimiento del maquinista (Tfzf) impidió iniciar ninguna frenada durante la aproximación de la maniobra de empuje al grupo de vagones detenido. El jefe de maniobras (VL) no tuvo la posibilidad de reaccionar a corto plazo mediante un dispositivo de freno, ya que no se disponía de cabezal de freno de aire.",
+ "causas_sistemicas": "La descripción de la estación de servicio Bf Salzburg Hbf no prescribía el uso de un cabezal de freno de aire para las maniobras de empuje con vehículos ocupados por viajeros, lo que privó al jefe de maniobras de un medio de respaldo para detener la maniobra en caso de emergencia.",
+ "recomendaciones": [
+  "A-2018/003: Se recomienda que en todas las instalaciones de infraestructura ferroviaria de Austria, en las maniobras de empuje con vehículos ocupados por viajeros, se establezca obligatoriamente el uso de un dispositivo de freno (p. ej., cabezal de freno de aire) para el empleado a la cabeza de la maniobra, como nivel de respaldo para frenadas de emergencia. Los reglamentos afectados deben adaptarse o ampliarse en consecuencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2018-04-20",
+ "titulo_erail": "Trains collision, 20-04-18, Salzburg (Austria)",
+ "ubicacion_erail": "Salzburg",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

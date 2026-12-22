@@ -1,0 +1,45 @@
+{
+ "id": "de-md-de-10534-final-report-v1-0-trains-collision-mannheim-rbf-070",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2024/de-10534 final report v1.0 trains collision mannheim rbf 07032024.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2024-03/002-3323",
+ "titulo": "Colisión de trenes en la estación de clasificación Mannheim Rbf por paso indebido de señal indicadora de parada",
+ "fecha_suceso": "2024-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Mannheim Rbf",
+  "provincia": null,
+  "pk": "4171",
+  "linea": null,
+  "texto": "Ablaufberg A, grupo de entrada K, señal Ls 602II"
+ },
+ "entidades": [
+  "Deutsche Bahn AG (EIU)",
+  "EVU (empresa operadora del DGS 43373)"
+ ],
+ "resumen": "El 07.03.2024 a las 09:21 h, el tren de mercancías DGS 43373 al entrar en la estación de clasificación Mannheim Rbf pasó indebidamente la señal de bloqueo lumínico Ls 602II que indicaba parada, sin detenerse. El conductor interpretó erróneamente la señal como apagada debido a la conmutación nocturna aún activada y a la ausencia de influencia PZB de 2.000 Hz. La circulación colisionó con una locomotora de maniobras A2 detenida en el Ablaufberg A. Los dos conductores resultaron levemente heridos y se produjeron daños materiales en vehículos e infraestructura.",
+ "causa_directa": "El conductor del DGS 43373 pasó indebidamente la señal Ls 602II que indicaba parada [F1], confundiendo la imagen luminosa por la conmutación nocturna activa y la falta de equipamiento con imanes de vía de 2.000 Hz en dicha señal [F2], lo que impidió la activación de una frenada automática.",
+ "causas_sistemicas": "Falta de prescripción de planificación para el equipamiento de señales objetivo con imanes de vía PZB de 2.000 Hz en estaciones de clasificación [S2]. Las disposiciones de equipamiento provenían de la época de Deutsche Bundesbahn y estaban protegidas por derechos adquiridos, sin revisión adecuada por parte del EIU pese a pasos indebidos cada vez más frecuentes junto a señales indicadoras de parada. Además, el descanso de protección laboral no tomado previamente por el conductor y la posible fatiga elevada contribuyeron al error humano.",
+ "recomendaciones": [
+  "Recomendación 16/2025 – Destinatario: Autoridad de seguridad / EIU. Someter a evaluación de riesgos, conforme al Reglamento (UE) 2018/762 Anexo II punto 3.1.1.1., las señales de bloqueo utilizadas habitualmente como señales objetivo para circulaciones de trenes, en cuanto a su equipamiento con imanes de vía de 2.000 Hz."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.459238,
+ "lng": 8.5127941,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mannheim Rbf",
+ "estacion": "Mannheim Rbf"
+}

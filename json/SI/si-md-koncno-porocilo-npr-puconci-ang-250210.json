@@ -1,0 +1,45 @@
+{
+ "id": "si-md-koncno-porocilo-npr-puconci-ang-250210",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2010/Koncno_porocilo_NPr_Puconci_Ang-250210.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012317",
+ "titulo": "Colisión del tren de mercancías n.º 42083 con un vehículo en el paso a nivel Puconci-2 entre Ljutomer y Dankovci",
+ "fecha_suceso": "2010-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Puconci",
+  "provincia": null,
+  "pk": "44+435",
+  "linea": "Ormož–Hodoš (línea principal n.º 41)",
+  "texto": "Paso a nivel NPr-44+4 (Puconci-2) entre las estaciones de Murska Sobota y Dankovci, protegido con semibarreras mecánicas"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "Slovenske železnice, d.o.o., Infrastruktura"
+ ],
+ "resumen": "El 25 de febrero de 2010 a las 11:14, el tren de mercancías n.º 42083 colisionó con un vehículo de pasajeros en el paso a nivel Puconci-2 (pk 44+435) entre las estaciones de Murska Sobota y Dankovci. El conductor del vehículo, tras girar al carril contrario en una intersección próxima, rodeó la semibarrera bajada e incursionó sobre la vía. El tren golpeó el lateral izquierdo del vehículo, empujándolo 286,6 m antes de detenerse. El conductor y su pasajera fallecieron en el lugar. El dispositivo de protección del paso a nivel funcionaba perfectamente en el momento del accidente.",
+ "causa_directa": "La causa directa fue el vehículo de pasajeros que rodeó la semibarrera bajada circulando por el carril contrario. No se puede descartar que un paro cardíaco del conductor fuera la causa subyacente, dado que se detectaron modificaciones patológicas del miocardio en la autopsia.",
+ "causas_sistemicas": "El paso a nivel está situado dentro del área de una intersección viaria y cuenta con pantallas acústicas que reducen significativamente la visibilidad y la percepción del color de las semibarreras. La configuración geométrica del lugar exige procesar gran cantidad de información en muy poco tiempo, lo que representa un riesgo especialmente para conductores de edad avanzada o con capacidades disminuidas. La sección ferroviaria es relativamente nueva (desde 2001) y los usuarios locales no se han acostumbrado del todo a esta infraestructura.",
+ "recomendaciones": [
+  "Mejorar la protección del paso a nivel de Puconci 2 en el pk 44+435 entre Murska Sobota y Dankovci instalando semibarreras para todos los carriles, debido a la microlocalización del paso a nivel y a las barreras acústicas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7033222,
+ "lng": 16.1536804,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Puconci",
+ "estacion": "Puconci"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-230207-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-230207-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "012/2007",
+ "titulo": "Arrollamiento de una persona a la entrada de la estación de Madrid-Atocha Cercanías por tren de Cercanías",
+ "fecha_suceso": "2007-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Madrid-Atocha Cercanías",
+  "provincia": "Madrid",
+  "pk": "0,619",
+  "linea": "920 Móstoles El Soto-Parla",
+  "texto": "Pk 0,619 de la línea 920, playa de vías de la estación de Madrid-Atocha, entrada de la vía 8, sentido Méndez Álvaro-Madrid Atocha"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 23 de febrero de 2007 a las 23:52, el tren de Cercanías nº 17551 de Renfe Operadora, que prestaba servicio entre Humanes y Madrid Atocha, arrolló mortalmente a un varón que se encontraba deambulando por las vías a la altura del pk 0,619 de la línea 920, en la playa de vías de la estación de Madrid-Atocha Cercanías. El maquinista advirtió a la víctima con la bocina e aplicó el freno de urgencia, pero no pudo evitar el golpe. La prueba de alcoholemia del maquinista fue negativa y el tren circulaba por debajo de la velocidad máxima permitida.",
+ "causa_directa": "Imprudencia de la víctima al transitar e invadir un lugar indebido (vías férreas), donde está prohibido el tránsito de personas conforme al artículo 40 del Reglamento del Sector Ferroviario.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Fomentar campañas de sensibilización destinadas a la ciudadanía para concienciar del peligro que supone cruzar o transitar por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

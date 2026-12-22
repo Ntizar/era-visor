@@ -1,0 +1,49 @@
+{
+ "id": "at-md-eub-2012-12-08-zusammenprall-z-6427-mit-pkw-im-bf-winzendorf",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_2012_12_08_Zusammenprall_Z_6427_mit_PKW_im_Bf_Winzendorf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-7795.328-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión entre turismo y tren Z 6427 en cruce ferroviario km 10,439 cerca de la estación Winzendorf (Austria)",
+ "fecha_suceso": "2012-12-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Winzendorf",
+  "provincia": "Niederösterreich",
+  "pk": "10,439",
+  "linea": "Wiener Neustadt Hbf – Puchberg am Schneeberg",
+  "texto": "Cruce ferroviario (EK) en PK 10,439, carretera LH 87 «Wiener Neustädter Straße», sentido Wiener Neustadt–Puchberg am Schneeberg"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 8 de diciembre de 2012, aproximadamente a las 17:54, el tren regional Z 6427 que circulaba desde Wiener Neustadt Hbf hacia Puchberg am Schneeberg colisionó con un turismo que intentó cruzar el cruce ferroviario (EK) en el PK 10,439 pese a la señal luminosa en rojo. El vehículo fue lanzado a unos 10 m a través de un seto hasta un aparcamiento, resultando totalmente destruido. El conductor del turismo resultó levemente herido; el personal del tren y los viajeros quedaron ilesos. La vía quedó interrumpida entre Bad Fischau-Brunn y Winzendorf hasta las 19:38.",
+ "causa_directa": "Acción errónea del conductor del vehículo de motor, que no respetó la señal luminosa roja del cruce ferroviario ni cumplió las disposiciones de la EKVO.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A-2013/006: Realización de eventos informativos especiales en el lugar sobre el cruce ferroviario en general y sobre el comportamiento correcto de los participantes viales (dirigida al Landeshauptmann de Niederösterreich).",
+  "A-2013/007: Formación de los empleados policiales sobre el comportamiento conforme al StVO en cruces ferroviarios según la EisbKrV 2012 y acciones prioritarias directamente en el lugar (dirigida al Landespolizeikommando Niederösterreich).",
+  "A-2013/008: Comprobación de si es necesaria la instalación de una cámara de vigilancia de semáforo para supervisar el comportamiento vial ante señales luminosas de detención del cruce ferroviario (dirigida al Landeshauptmann de Niederösterreich).",
+  "A-2013/009: Comprobación de si las marcas viales propuestas en el estudio EPIGUS para la señalización de puntos de conflicto deben incluirse en la ordenanza sobre marcas viales (dirigida al BMVIT)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tres accidentes registrados en este cruce ferroviario entre 2007 y 2012. Existía una recomendación de seguridad previa (A-2012/069) emitida tras un accidente anterior el 17 de junio de 2012, sin información sobre medidas adoptadas.",
+ "fecha": "2012-12-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8110619,
+ "lng": 16.1115769,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Winzendorf",
+ "estacion": "Winzendorf"
+}

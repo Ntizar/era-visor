@@ -1,0 +1,47 @@
+{
+ "id": "fr-md-rapport-beatt-2009-001-030209",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/Rapport_BEATT_2009-001-030209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEA-TT-2009-001",
+ "titulo": "Colisión entre un TER y un autobús en el paso a nivel n.º 4 de Nevers (58) el 3 de febrero de 2009",
+ "fecha_suceso": "2009-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nevers",
+  "provincia": "Nièvre",
+  "pk": null,
+  "linea": "Imphy–Nevers",
+  "texto": "Paso a nivel n.º 4 (PN4), municipio de Nevers"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 3 de febrero de 2009 a las 13:28, un tren TER que realizaba el servicio Dijon-Nevers golpeó el ángulo trasero izquierdo de un autobús escolar que transportaba a 44 pasajeros (37 niños y 7 acompañantes) del trayecto Pouilly-sur-Loire-Nevers. El autobús invadió la vía férrea en el paso a nivel n.º 4 de Nevers tras adentrarse sin garantías de cruce total. El impacto se produjo a 38 km/h y no provocó daños personales significativos, pero ambos vehículos sufrieron daños materiales.",
+ "causa_directa": "Error de apreciación del conductor del autobús, que se adentró en el paso a nivel cuando las condiciones de circulación no garantizaban su cruce total, como exige el artículo R.422-3 del Código de la Circulación.",
+ "causas_sistemicas": "Dos factores pudieron desempeñar un papel: los límites de eficacia del dispositivo de gestión automática de colas de espera (el semáforo aguas arriba no permitió detener el autobús cuando una cola aguas abajo podía comprometer la liberación del paso a nivel) y los límites inherentes a la toma de decisión del conductor del tren para activar el frenado de emergencia con la suficiente antelación, por falta de elementos de apreciación adecuados.",
+ "recomendaciones": [
+  "R1 (municipio de Nevers): Evaluar y estudiar el sistema de regulación por semáforos del PN n.º 4 (y del PN n.º 5) para buscar medidas sencillas de optimización (duración de ciclos, coordinación de semáforos, retardo de activación, eficacia del bucle de detección) a fin de reducir el riesgo de invasión de la vía férrea por un vehículo detenido en la cola de espera aguas abajo del paso a nivel.",
+  "R2 (CERTU): Elaborar un documento técnico específico relativo a la configuración y el funcionamiento de los sistemas de regulación por semáforos del tráfico rodoviario que incorporen un dispositivo de gestión de las colas de espera aguas abajo de los pasos a nivel, basado en tres principios: minimizar el riesgo de invasión de la vía, reducir el riesgo de no activación de los bucles de detección e integrar la legibilidad vial.",
+  "R3 (RFF y SNCF): Proceder a una evaluación de las ventajas e inconvenientes de los dispositivos de detección automática de obstáculos fijos en los pasos a nivel puestos en marcha en el extranjero (en particular Israel y Japón) y organizar una vigilancia tecnológica sobre este tema."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.987297,
+ "lng": 3.1507219,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nevers",
+ "estacion": "Nevers"
+}

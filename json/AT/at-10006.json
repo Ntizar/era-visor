@@ -1,0 +1,42 @@
+{
+ "id": "at-10006",
+ "pais": "AT",
+ "erail_id": "AT-10006",
+ "md_es": "md-es/AT/2020/AT-10006 - Interim Statement - 795.401_ZB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0.869.954",
+ "titulo": "Colisión del tren 2371 con un grupo de vagones desprendido cerca de la parada de Kottingbrunn",
+ "fecha_suceso": "2020-12-05",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kottingbrunn",
+  "provincia": null,
+  "pk": "32,300",
+  "linea": "Břeclav–Wiener Neustadt (línea 10501)",
+  "texto": "pk 32,300, cerca de la parada de Kottingbrunn, vía m22"
+ },
+ "entidades": [
+  "RTS"
+ ],
+ "resumen": "El 5 de diciembre de 2020 a las 22:57, un grupo de vagones desprendido procedente de la estación de Leobersdorf colisionó con el tren de pasajeros 2371, que se encontraba detenido y con freno aplicado en la vía m22 cerca de la parada de Kottingbrunn. El maquinista, el auxiliar de a bordo, el maquinista acompañante y seis pasajeros resultaron ilesos. Los daños materiales se cifraron en 95.000 € para reparaciones y limpieza; la infraestructura quedó intacta.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-12-05",
+ "titulo_erail": "Runaway, 5/12/2020, Hst Kottingbrunn",
+ "ubicacion_erail": "Kottingbrunn/Austria",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9500962,
+ "lng": 16.2270557,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kottingbrunn",
+ "estacion": "Kottingbrunn"
+}

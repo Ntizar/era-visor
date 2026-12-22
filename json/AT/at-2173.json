@@ -1,0 +1,50 @@
+{
+ "id": "at-2173",
+ "pais": "AT",
+ "erail_id": "AT-2173",
+ "md_es": "md-es/AT/2013/20140603_SUB_SCH_EUB_795.339 27.03.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.339-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión de un tren de mercancías con un vagón de medición de vía estacionado en el IM-Bf (Austria)",
+ "fecha_suceso": "2013-03-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "IM-Bf, vía de estación 1"
+ },
+ "entidades": [
+  "IM"
+ ],
+ "resumen": "Un tren de mercancías colisionó con un vagón ligero de gran peso (SKl) de medición de vía estacionado en la vía de estación 1 del IM-Bf. La causa fue la no colocación de las agujas de bloqueo auxiliares y señales informativas necesarias para proteger la vía ocupada, junto con una comprobación insuficiente de la ruta al establecer el paso con señalización apta para el tren de mercancías. En el tren medidor de vía fallecieron dos empleados del IM y dos resultaron gravemente heridos; en la locomotora del tren de mercancías un maquinista resultó gravemente herido y otro levemente.",
+ "causa_directa": "La coincidencia de la no colocación de las agujas de bloqueo auxiliares y las señales informativas, y la autorización de la circulación del tren de mercancías sin una comprobación suficiente de la ruta.",
+ "causas_sistemicas": "La entrada de la maniobra lateral se realizó contrariamente al reglamento con un sistema de señalización inútil, por lo que el puesto de mando 2 no quedó incluido en la comprobación de itinerario. El IM-Bf no estaba equipado con un sistema de liberación de vía. Las normas del IM admitían circulaciones secundarias con diferentes niveles de seguridad, permitiendo interpretaciones ambiguas.",
+ "recomendaciones": [
+  "Comprobar si las estaciones con equipamiento técnico similar deben estar dotadas con dos personas (NSA → IM)",
+  "Comprobar si los tramos de línea no integrados en un centro de gestión de explotación deben ser supervisados por órganos de supervisión autorizados (NSA → IM)",
+  "Comprobar si las normas para desplazamientos secundarios deben trasladarse a un compendio con prioridad al nivel de seguridad más alto (NSA → IM)",
+  "Comprobar si en llamadas 'VO de línea principal' deben establecerse competencias y disposiciones administrativas para requisitos de cada línea (NSA → bmvit)",
+  "Comprobar si todas las comunicaciones discrecionales deben realizarse en principio por fmdl con grabación en almacenamiento de voz (NSA → IM)",
+  "Comprobar si las normas para operación de instalaciones de seguridad del IM deben incorporarse a normativa sujeta a autorización administrativa (NSA → IM)",
+  "Las designaciones 'NO-Fahrt' y 'NM-Fahrt' deberían figurar en el índice de abreviaturas de la BV del IM (NSA → IM)"
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2013-03-27",
+ "titulo_erail": "Trains collision, 27/03/2013, Station Obereggendorf (Austria)",
+ "ubicacion_erail": "Station Obereggendorf",
+ "n_recomendaciones_erail": 12,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8496331,
+ "lng": 16.2966778,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Obereggendorf",
+ "estacion": "Obereggendorf"
+}

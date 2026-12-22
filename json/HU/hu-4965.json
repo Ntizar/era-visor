@@ -1,0 +1,42 @@
+{
+ "id": "hu-4965",
+ "pais": "HU",
+ "erail_id": "HU-4965",
+ "md_es": "md-es/HU/2015/HU 01.12.2015 2015-1269-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1269-5 / 2015-1279-5",
+ "titulo": "Descarrilamientos por cambio de traviesas irregular en Hárshegy-Hűvösvölgy y Miskolc Gömöri pu. (Hungría)",
+ "fecha_suceso": "2015-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hárshegy - Hűvösvölgy / Miskolc Gömöri pu.",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ferrocarril Infantil de Széchenyi-hegy / línea nacional a Miskolc Gömöri",
+  "texto": "Primer suceso: tramo 94 de la línea del Ferrocarril Infantil de Széchenyi-hegy, trabajo sin cierre de vía. Segundo suceso: desvío n.º 12, vía IV de la estación de Miskolc Gömöri."
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV FKG Kft.",
+  "ZELEBAU Kft."
+ ],
+ "resumen": "El 28 de noviembre de 2015, en la línea del Ferrocarril Infantil de Széchenyi-hegy, la locomotora de un tren regional de pasajeros descarriló con 1 eje y su primer coche con 2 ejes en un tramo donde se estaban sustituyendo traviesas sin cierre de vía. El 1 de diciembre de 2015, el tren de mercancías n.º 49899 de RCH descarriló con sus coches 8.º, 9.º y 10.º al entrar en el desvío n.º 12 de la estación de Miskolc Gömöri, donde también se estaban cambiando las traviesas de la aguja sin cierre de vía. En ambos casos la causa fue la falta de sujeción de los raíles debida a un cambio de traviesas irregular. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "Falta de sujeción de los raíles causada por un cambio de traviesas irregular: en Hárshegy 11 traviesas (8,7 m) y en Miskolc Gömöri 9 traviesas no estaban sujetas cuando circuló el tren. No se cumplió el sistema de normas establecido para la ejecución de este tipo de trabajos.",
+ "causas_sistemicas": "Deficiencias en la formación y examen de los jefes de trabajos (no verifican competencias profesionales básicas como métodos de trabajo u organización). En Hárshegy el jefe de trabajos no disponía del examen prescrito. La señalización de limitaciones de velocidad no estaba en consonancia con la zona de trabajo. Práctica insuficientemente cuidadosa en la aplicación de las instrucciones sobre sujeción de traviesas durante cambios masivos.",
+ "recomendaciones": [
+  "La Vb llama la atención sobre que sería más seguro dirigir los cambios de traviesas en función de la distancia de las sujeciones operativas en lugar del número de traviesas sujetas, eligiendo un valor máximo adecuado (destinatario: empresas ferroviarias y gestores de infraestructura)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe combina dos sucesos distintos (2015-1269-5 y 2015-1279-5) con causa común. Emitido por el KBSZ (Organismo de Seguridad del Transporte de Hungría) en Budapest, 30 de mayo de 2017.",
+ "fecha": "2015-12-01",
+ "titulo_erail": "Train derailment, 01-12-15, Miskoc Gömöri pu. (Hungary)",
+ "ubicacion_erail": "Miskoc Gömöri pu.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

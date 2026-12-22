@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b2-2007r-report-050307",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B2_2007R_Report-050307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B2/2007R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte entre turismo y autobús de vía en Nivala, Finlandia",
+ "fecha_suceso": "2007-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ylivieska–Iisalmi",
+  "texto": "Paso a nivel sin vigilancia de Pahaoja, Niskakankaantie, Nivala"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 5 de marzo de 2007 a las 14:39 se produjo un accidente en el paso a nivel sin vigilancia de Pahaoja, en Nivala (Finlandia), entre un turismo Renault Laguna y un autobús de vía Dm12 que realizaba el trayecto Ylivieska–Iisalmi. El conductor y el pasajero del turismo fallecieron; el turismo quedó totalmente destruido y el tren sufrió daños menores. La causa inmediata fue que el conductor del turismo no se detuvo ante la señal STOP ni comprobó la aproximación del tren. Los costes materiales ascendieron a unos 70 000 €.",
+ "causa_directa": "El conductor del turismo no se detuvo antes de entrar en el paso a nivel. Es probable que no percibiera en absoluto el tren que se aproximaba, posiblemente distraído por una llamada telefónica del pasajero y por abrocharse el cinturón de seguridad, y con el tren corto oculto por las estructuras del vehículo.",
+ "causas_sistemicas": "El paso a nivel carecía de dispositivos de advertencia o barrera. Existía un patrón general de comportamiento entre los usuarios de no detenerse ante la señal STOP. La visibilidad hacia la derecha estaba obstaculizada por edificaciones y árboles junto a la vía. La visibilidad del autobús de vía Dm12 es deficiente.",
+ "recomendaciones": [
+  "[S228] Dotar el paso a nivel sin vigilancia de Pahaoja de un dispositivo de barrera parcial.",
+  "[S229] Hacer seguro el entorno del paso a nivel para el tráfico rodado, permitiendo limitar vegetación que obstaculice la visibilidad y modelando las pendientes de las plataformas de espera.",
+  "[S230] Construir el arado de ganado del autobús sobre raíles Dm12 de forma que sea de una sola pieza o con fijaciones adecuadas.",
+  "[S1/05R/S215] Mejorar la visibilidad del tren y del paso a nivel.",
+  "[B1/05R/S211] Desarrollar instrucciones para que desde el lugar del accidente se llame directamente al número de emergencias general además de a la central de gestión del tráfico.",
+  "[S1/05R/S213] Ampliar la educación sobre pasos a nivel, aumentar la supervisión y endurecer las sanciones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

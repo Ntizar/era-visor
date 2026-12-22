@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-01-07-2015-2015-0655-5-zj-miskolc-g-m-ri",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/HU 01.07.2015 2015-0655-5_zj_Miskolc-Gömöri.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0655-5",
+ "titulo": "Suceso imprevisto en estación Miskolc-Gömöri por aguja cortada durante maniobra previa a llegada de tren de pasajeros",
+ "fecha_suceso": "2015-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Miskolc-Gömöri",
+  "provincia": null,
+  "pk": null,
+  "linea": "92 Miskolc Tiszai pu. – Bánréve oh.",
+  "texto": "Estación Miskolc-Gömöri, aguja n.º 29, vía I de entrada"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El tren de pasajeros n.º 5433 entró en la estación de Miskolc-Gömöri con señal de llamada (15 km/h) y se detuvo antes de la aguja n.º 29, que desviaba incorrectamente hacia la vía II ocupada. Se descubrió que el cerrojo de gancho no enganchaba y que la aguja había sido cortada previamente durante una maniobra, sin que ello fuera detectado. El tren fue retrocedido y redirigido a la vía III libre. No hubo lesionados ni daños graves gracias a la rápida reacción del maquinista.",
+ "causa_directa": "Durante una maniobra previa, el agente de tráfico exterior n.º 2 cambió por error la aguja 29 mientras la locomotora se encontraba sobre ella, cortándola. Ni los participantes en la maniobra ni el agente percibieron el corte. Al establecer el itinerario del tren entrante no se realizó una prueba de establecimiento que habría revelado el corte.",
+ "causas_sistemicas": "El aparato de enclavamiento Siemens-Halske, de casi 100 años de antigüedad, no señala directamente el corte de aguja y depende de una regulación estricta de operación con alta posibilidad de error humano. Las instrucciones de operación del dispositivo no contienen una disposición clara para el caso de que el traba-desvío no pueda ser manipulado. Las normas de verificación de cambio por dos personas no prescriben la realización de una maniobra de prueba.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación considera que estos casos pueden evitarse mediante el cumplimiento de las normas vigentes, por lo que no emite recomendación de seguridad. Se señala similitud con el accidente de Szajol.",
+ "fecha": "2015-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.106505,
+ "lng": 20.8004302,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Miskolc-Gömöri",
+ "estacion": "Miskolc-Gömöri"
+}

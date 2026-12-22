@@ -1,0 +1,42 @@
+{
+ "id": "cz-947",
+ "pais": "CZ",
+ "erail_id": "CZ-947",
+ "md_es": "md-es/CZ/2010/ZZ_Usti-final-28062010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2180/2010/DI",
+ "titulo": "Descarrilamiento del tren regional Os 2316 en la estación Ústí nad Labem hl. n. – obvod jih (línea 527A)",
+ "fecha_suceso": "2010-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ústí nad Labem hlavní nádraží – obvod jih",
+  "provincia": null,
+  "pk": "514,908",
+  "linea": "Praha-Bubeneč – Děčín hl. n. (línea 527A)",
+  "texto": "Enlace de vía entre los desvíos nº 103 y nº 105, pk 514,908, dirección de entrada a la estación Ústí nad Labem hl. n."
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 2316, unidad eléctrica que circulaba desde Praha Masarykovo nádraží hacia Ústí nad Labem hl. n., descarriló el 28 de junio de 2010 a las 16:47 al aproximarse a la estación Ústí nad Labem hl. n. El tren entró en el enlace de vía entre los desvíos nº 103 y nº 105 a 107 km/h cuando la velocidad máxima permitida era de 40 km/h, superando el límite en 67 km/h. Tres coches descarrilaron e impactaron contra un muro de hormigón junto al paso a nivel P 2425. El maquinista falleció y nueve personas resultaron heridas. El daño total ascendió a 70 914 339 CZK.",
+ "causa_directa": "El tren entró en el enlace de vía entre los desvíos nº 103 y nº 105 a una velocidad 67 km/h superior a la máxima permitida (107 km/h en lugar de 40 km/h), sin respetar la señal de entrada 2L «Velocidad 40 km/h y espere 40 km/h» con placa indicadora «5».",
+ "causas_sistemicas": "El transportista České dráhy, a. s. no garantizó el cumplimiento de las normas de explotación, encomendando la conducción del tren a un maquinista que no era médicamente apto, aunque la médica evaluadora le había emitido incorrectamente un certificado de aptitud física vigente.",
+ "recomendaciones": [
+  "A České dráhy, a. s. y Správa železniční dopravní cesty: impedir que la médica evaluadora que emitió incorrectamente el dictamen de idoneidad física al maquinista del tren Os 2316 siga emitiendo evaluaciones de aptitud física para conductores y personal ferroviario.",
+  "A České dráhy, a. s. y Správa železniční dopravní cesty: garantizar inspecciones extraordinarias de revisión de la idoneidad física de todas las personas con dictámenes vigentes emitidos por dicha médica evaluadora.",
+  "A České dráhy, a. s. y Správa železniční dopravní cesty: si en las inspecciones se detecta actuación incorrecta de la médica, remitir propuesta a la Autoridad Ferroviaria para que la extienda a otros transportistas y gestores de infraestructura afectados."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 9,
+ "notas": null,
+ "fecha": "2010-06-28",
+ "titulo_erail": "Train derailment, 28/06/2010, Station Usti nad Labem - obvod jih. Switch No.103/105, km 514,908 (Czech Republic)",
+ "ubicacion_erail": "Station Usti nad Labem - obvod jih. Switch No.103/105, km 514,908",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

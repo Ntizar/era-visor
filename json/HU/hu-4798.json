@@ -1,0 +1,43 @@
+{
+ "id": "hu-4798",
+ "pais": "HU",
+ "erail_id": "HU-4798",
+ "md_es": "md-es/HU/2015/HU 19.05.2015 2015-0476-5_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0476-5",
+ "titulo": "Colisión entre tren de mercancías y camión en paso a nivel entre Szombathely y Ják-Balogunyom (Hungría)",
+ "fecha_suceso": "2015-05-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Vas",
+  "pk": "1185+93",
+  "linea": "GYSEV 21",
+  "texto": "Paso a nivel AS1185 con barrera lumínica y semibarrera en vía abierta, entre las estaciones de Szombathely y Ják-Balogunyom, sobre la carretera principal 86"
+ },
+ "entidades": [
+  "GYSEV Zrt.",
+  "MÁV"
+ ],
+ "resumen": "El 19 de mayo de 2015, un rayo inutilizó la barrera lumínica del paso a nivel PK 1185+93 entre Szombathely y Ják-Balogunyom. El tren de mercancías 97002, que partió de Szombathely con dos vagones vacíos hacia Körmend, fue notificado mediante orden escrita de la avería y se aproximó al paso a nivel a unos 20 km/h. Un camión eslovaco, el segundo de un convoy de tres vehículos, cruzó el paso a nivel sin detenerse pese a la advertencia acústica del maquinista, colisionando con la locomotora. La locomotora descarriló con sus cuatro ejes y el primer bogie del primer vagón también descarriló. El conductor del camión sufrió heridas graves y la línea permaneció cerrada 20 horas.",
+ "causa_directa": "El conductor del segundo camión no se percató de que se aproximaba a un paso a nivel y entró en él siguiendo sin reservas al vehículo que circulaba delante, sin detenerse ante la barrera lumínica apagada que le obligaba a parar.",
+ "causas_sistemicas": "La avería de la barrera lumínica por impacto de rayo contribuyó al suceso. La mala práctica del modo de marcha «ir en tren» entre conductores de camiones, con distancias de seguimiento muy cortas, limitó la visibilidad y la atención del conductor del segundo camión. El maquinista excedió ligeramente la velocidad prescrita (20 km/h en lugar de 15 km/h) al aproximarse al paso a nivel con barrera inutilizada.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-19",
+ "titulo_erail": "Level crossing accident, 19-05-15, Szombathely (Hungary)",
+ "ubicacion_erail": "Szombathely",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2373509,
+ "lng": 16.6327619,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szombathely",
+ "estacion": "Szombathely"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hu-4688",
+ "pais": "HU",
+ "erail_id": "HU-4688",
+ "md_es": "md-es/HU/2014/HU 30.12.2014 2014-1413-5_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1413-5",
+ "titulo": "Descarrilamiento de un tranvía en Móricz Zsigmond körtér, Budapest, el 30 de diciembre de 2014",
+ "fecha_suceso": "2014-12-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Móricz Zsigmond körtér",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "tranvía línea 47",
+  "texto": "Aguja de desvío n.º K2604, dirección a Városház tér (Budafok), Budapest"
+ },
+ "entidades": [
+  "BKV Zrt."
+ ],
+ "resumen": "El tranvía matrícula 1413, que circulaba en la línea 47 con dirección a Városház tér, descarriló en el Móricz Zsigmond körtér de Budapest al pasar por la aguja de desvío K2604, con ambos ejes del primer bogie. El suceso ocurrió a baja velocidad (3-5 km/h) y no se produjeron lesiones personales ni daños graves. La causa fue el estado obsoleto de la infraestructura: ampliación de la vía, desgaste del riel y ausencia total de riel en el lado izquierdo del desvío. Tres días antes ya había ocurrido otro descarrilamiento en el mismo lugar.",
+ "causa_directa": "Estado envejecido de la infraestructura ferroviaria: al circular por una vía con ampliación desde hacía tiempo, el riel izquierdo se desgastó, se debilitó y finalmente se desprende, dejando ambas ruedas del eje delantero del tranvía sin guiado y provocando el descarrilamiento.",
+ "causas_sistemicas": "Escasez de recursos financieros y humanos para el mantenimiento de la extensa red de vías de BKV Zrt. Las reparaciones se priorizan solo para averías críticas, lo que acelera el envejecimiento general de la infraestructura y aumenta la probabilidad de accidentes. El sistema de mantenimiento es apto a corto plazo pero conlleva riesgos crecientes.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tres días antes (27 de diciembre de 2014) se produjo otro descarrilamiento en el mismo desvío K2604 (expediente 2014-1407-5). Tras este segundo suceso, la renovación completa del tramo de vía estaba prevista para 2016.",
+ "fecha": "2014-12-30",
+ "titulo_erail": "Train derailment, 30-12-14, Budapest, Móricz Zsigmond körtér (Hungary)",
+ "ubicacion_erail": "Budapest, Móricz Zsigmond körtér",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4766126,
+ "lng": 19.0472593,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Móricz Zsigmond körtér",
+ "estacion": "Móricz Zsigmond körtér"
+}

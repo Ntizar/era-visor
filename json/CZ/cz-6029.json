@@ -1,0 +1,40 @@
+{
+ "id": "cz-6029",
+ "pais": "CZ",
+ "erail_id": "CZ-6029",
+ "md_es": "md-es/CZ/2019/CZ-6029 - 20200825_Trojska_190721.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2672/2019/DI",
+ "titulo": "Colisión del tranvía de la línea n.º 17 con un automóvil entre las paradas Trojská y Nad Trojou en Praga",
+ "fecha_suceso": "2019-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Praga",
+  "pk": null,
+  "linea": "ferrocarril de tranvía línea n.º 17, tramo interparadas Trojská – Nad Trojou",
+  "texto": "Cruce del ferrocarril de tranvía con una vía de comunicación terrestre de servicio (ramal sin salida de la calle Trojská), distrito municipal de Praga 7 – Troja"
+ },
+ "entidades": [
+  "Dopravní podnik hlavního města Prahy"
+ ],
+ "resumen": "El 21 de julio de 2019, un tranvía de la línea n.º 17 colisionó con un automóvil de turismo entre las paradas Trojská y Nad Trojou en Praga. El automóvil entró no autorizada en el espacio del cruce del tranvía con una vía terrestre de servicio sin ceder el paso al tranvía que se aproximaba. El suceso resultó en un fallecido y daños por 314 474 Kč.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el espacio de cruce del ferrocarril de tranvía con la vía de comunicación terrestre en el momento en que un tranvía se acercaba al mismo y no ceder el paso al tranvía.",
+ "causas_sistemicas": "Peores condiciones de visibilidad causadas por arbolado ornamental crecido que separa el ferrocarril de tranvía de la calle Trojská; señalización vial P 5 «¡Ceda el paso al tranvía!» mal situada en el espacio previo al cruce. Falta de dedicación plena a la conducción por parte de la conductora del automóvil. No existe normativa uniforme para la instalación de señalización y mantenimiento del arbolado en cruces de tranvía con vías terrestres en la República Checa.",
+ "recomendaciones": [
+  "Al Ministerio de Transporte de la República Checa: iniciar la creación de una normativa que establezca de forma uniforme, inequívoca y vinculante las reglas para la instalación de señalización vial y otros parámetros (marcado, protección, metodología de cálculo de visibilidad, mantenimiento del arbolado) para los cruces de ferrocarriles de tranvía con vías de comunicación terrestre y su entorno inmediato.",
+  "A las Autoridades Administrativas Ferroviarias competentes para el ferrocarril de tranvía: hasta el cumplimiento de la recomendación dirigida al Ministerio de Transporte, establecer y adoptar medidas transitorias en materia de mantenimiento del arbolado y eliminación de obstáculos en la visibilidad para los cruces de ferrocarriles de tranvía con vías de comunicación terrestre y su entorno inmediato."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-21",
+ "titulo_erail": "Trains collision with an obstacle, 21-07-19, Praha, between tram stops Trojská and Nad Trojou (Czech Republic)",
+ "ubicacion_erail": "Praha, between tram stops Trojská and Nad Trojou",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

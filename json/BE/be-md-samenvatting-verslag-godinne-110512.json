@@ -1,0 +1,51 @@
+{
+ "id": "be-md-samenvatting-verslag-godinne-110512",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/samenvatting_verslag_Godinne-110512.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de dos trenes de mercancías en la estación de Godinne (línea 154), Bélgica",
+ "fecha_suceso": "2012-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Godinne",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 154",
+  "texto": "Parada junto a las andenes de la estación de Godinne, vía B de la línea 154"
+ },
+ "entidades": [
+  "NMBS Logistics",
+  "Infrabel",
+  "NMBS technics"
+ ],
+ "resumen": "El 11 de mayo de 2012, el tren de mercancías E44785 colisionó contra la parte trasera del tren de mercancías EE44883 en la parada de la estación de Godinne, en la línea 154. El tren precedente había rebasado la señal B779 en rojo tras un fallo en la señalización provocado por una sobretensión causada por cables mal instalados en un locomóvil NMBS AM339. La sobretensión dañó los relés de seguridad del sistema de mando de la señal, que mostró luz verde en lugar de doble amarilla. El tren impactado llevaba cuatro vagones cisterna con sustancias peligrosas, aunque no se produjo ninguna fuga.",
+ "causa_directa": "Una sobretensión provocada por cables de alimentación del motor del locomóvil AM339 (NMBS) con longitud inadecuada, que al rozar contra los contactos de carril generaron un cortocircuito e inyectaron alta tensión en los circuitos de mando de la señalización, dañando los relés de seguridad de la señal B779 y haciendo que mostrara luz verde en lugar de doble amarilla.",
+ "causas_sistemicas": "Cultura reactiva ante accidentes e incidentes tanto en el gestor de infraestructura como en la empresa ferroviaria. El riesgo de sobretensión provocada por material rodante no había sido identificado en las evaluaciones de riesgo. Los técnicos no tenían una representación adecuada del riesgo por su experiencia limitada con este tipo de sobretensión. Pérdida de conocimiento por jubilación del personal sin documentación formalizada. Falta de eficacia en los procedimientos de comunicación interna para el análisis de datos disponibles. Ausencia de sistemas TBL1+ y ETCS en la línea.",
+ "recomendaciones": [
+  "Evaluar en qué medida el riesgo de sobretensión provocada por material rodante afecta a los análisis de riesgo de los procedimientos de señalización y adoptar medidas de reducción al nivel aceptable.",
+  "Implementar la nueva herramienta informática de Infrabel para inventariar incidentes en la red y crear a largo plazo una mesa de ayuda para contactar a los técnicos.",
+  "La NMBS debe controlar el cableado de todos los conjuntos motores del tipo AM80.",
+  "Inspeccionar las piezas del mando de la señalización en toda la red no equipada con sistema EBP informatizado; prever equipar toda la red con señalizadores EBP para 2016.",
+  "Evaluar los procedimientos de comunicación interna en uso en VBS y su correcta aplicación en los distintos servicios y niveles jerárquicos.",
+  "Garantizar un mejor uso del conocimiento adquirido mediante el sistema de tutoría introducido en los talleres."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3487405,
+ "lng": 4.8690539,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Godinne",
+ "estacion": "Godinne"
+}

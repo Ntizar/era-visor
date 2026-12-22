@@ -1,0 +1,45 @@
+{
+ "id": "cz-453",
+ "pais": "CZ",
+ "erail_id": "CZ-453",
+ "md_es": "md-es/CZ/2008/Investigation_report-11042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1164/2008/DI",
+ "titulo": "Colisión frontal de dos tranvías de la línea 5 en vía única entre Paruba koupaliste y Vresina, Ostrava",
+ "fecha_suceso": "2008-04-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrava",
+  "pk": "6,9115",
+  "linea": "Budišovice, Zátiší – Vřesinská",
+  "texto": "Tramo de vía tranviaria de vía única entre las paradas Poruba koupaliste y Vresina, pk 6,9115"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava a.s.",
+  "Drážní úřad"
+ ],
+ "resumen": "El 11 de abril de 2008 a las 17:51, dos tranvías de la línea n.º 5 (servicios 402 y 201) colisionaron frontalmente en un tramo de vía única de la red tranviaria de Ostrava, entre las paradas Poruba koupaliste y Vresina. Los tranvías circulaban en direcciones contrarias por la misma vía de ancho único. El accidente dejó 3 fallecidos, 11 heridos graves y numerosos heridos leves. La causa directa fue una infracción del conductor de uno de los tranvías al entrar en el tramo de vía única ocupado por el otro.",
+ "causa_directa": "Infracción del conductor de un tranvía al introducirse en un tramo de vía única ya ocupado por otro tranvía que circulaba en dirección contraria.",
+ "causas_sistemicas": "Procedimiento inadecuado para la operación en tramos de vía única bidireccionales sin sistema de bloqueo. Deficiencias en la organización del trabajo y en el sistema de gestión de seguridad (SMS). No se investigaron accidentes anteriores del mismo tipo.",
+ "recomendaciones": [
+  "A Dopravní podnik Ostrava a.s.: equipar las líneas de tranvía de vía única bidireccionales con un dispositivo de seguridad que impida la entrada de un tren de tranvía en la vía de circulación de un tren procedente en sentido contrario.",
+  "A Dopravní podnik Ostrava a.s.: equipar las líneas de tranvía de vía única bidireccionales con un dispositivo que permita cortar el suministro eléctrico de la catenaria en caso de entrada en vía ocupada por un tren en sentido contrario.",
+  "A Dopravní podnik Ostrava a.s.: garantizar técnica u organizativamente la detención inmediata de un tren de tranvía en caso de interrupción del suministro eléctrico en la catenaria.",
+  "A Dopravní podnik Ostrava a.s.: documentar el funcionamiento del dispositivo de seguridad mediante un dispositivo técnico registrador de datos.",
+  "A Dopravní podnik Ostrava a.s.: grabar las conversaciones mantenidas entre la persona que dirige el tráfico ferroviario y la persona que conduce el vehículo ferroviario.",
+  "A Drážní úřad (Oficina Ferroviaria): durante las reconstrucciones de tramos de vía única bidireccionales, evaluar siempre la forma de seguridad y tener en cuenta las recomendaciones anteriores."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 11,
+ "notas": null,
+ "fecha": "2008-04-11",
+ "titulo_erail": "Trains collision, 11/04/2008, Single-track tramway line between Poruba koupaliste and Vresina tram-stops (Czech Republic)",
+ "ubicacion_erail": "Single-track tramway line between Poruba koupaliste and Vresina tram-stops",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2017-1055-5-zj-alairva-21-08-17-hegyeshalom",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-1055-5_zj_alairva 21-08-17, Hegyeshalom.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1055-5",
+ "titulo": "Tren de mercancías rebasó el límite de seguridad y la aguja 447 en la estación de Hegyeshalom (Hungría)",
+ "fecha_suceso": "2017-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Hegyeshalom",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria principal n.º 1",
+  "texto": "Playa de clasificación de la estación de Hegyeshalom, vía R9, tras rebasar la aguja n.º 447"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "FoxRail Zrt."
+ ],
+ "resumen": "El 21 de agosto de 2017 a las 3:44, el tren de mercancías 44386 (itinerario Lökösháza–Nickelsdorf) entró en la playa de clasificación de la estación de Hegyeshalom por la vía R9. El tren no se detuvo en el límite de seguridad previsto y rebasó la aguja cerrada n.º 447, deteniéndose 61 metros más allá del punto designado. Se rompió el trinquete del enclavamiento de la aguja y la vía permaneció excluida del servicio durante 210 minutos. No hubo lesionados ni daños graves.",
+ "causa_directa": "La fuerza de frenado aplicada no fue suficiente para detener el tren porque el maquinista no devolvió el mando de tracción de la locomotora a la posición «0», por lo que la locomotora continuó emitiendo una orden de tracción.",
+ "causas_sistemicas": "El nivel de fatiga del maquinista, a pesar de que no lo reconoció, alcanzó el umbral en que se produce la posibilidad de error. El maquinista llevaba aproximadamente 19 horas despierto cuando se produjo el suceso.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9136287,
+ "lng": 17.1461248,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hegyeshalom",
+ "estacion": "Hegyeshalom"
+}

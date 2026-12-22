@@ -1,0 +1,47 @@
+{
+ "id": "it-md-relazione-indagine-260412",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/RELAZIONE_INDAGINE-260412.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren 9643 y colisión con el tren 9558 en la estación de Roma Termini",
+ "fecha_suceso": "2012-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Roma Termini",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Ámbito de la estación de Roma Termini, desvío 184/185"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI SpA"
+ ],
+ "resumen": "El 26 de abril de 2012 a las 18:57, el tren 9643 de Trenitalia (ETR 500-050), procedente de Milano Centrale, descarriló en el ámbito de la estación de Roma Termini al pasar por el desvío 184/185. El convoy tras el descarrilamiento entró en colisión lateral con el tren 9558 (ETR 500-026) procedente de Salerno, que circulaba en paralelo por vía adyacente, provocando también el descarrilamiento de algunos vagones del segundo tren. No se registraron heridos entre los viajeros. La causa directa fue un estado de desgaste excesivo del desvío 184/185.",
+ "causa_directa": "Las condiciones de desgaste medidas en la punta izquierda del bastidor n.º 1 del desvío 184/185 son compatibles con el ascenso de la rueda, generando una segunda cúspide por desgaste que favoreció el descarrilamiento.",
+ "causas_sistemicas": "Los controles previstos para los desgastes de las puntas y contrapuntas del desvío no se intensificaron incumpliendo el procedimiento vigente tras la detección de anomalías en febrero de 2010. Los procedimientos de verificación de desvíos no prevén la medición y monitorización de la cúspide generada por el fenómeno de desgaste en la parte más delgada de la punta izquierda del bastidor n.º 1.",
+ "recomendaciones": [
+  "Recomendación urgente n.º 1U (DGIF a RFI SpA): Realizar con urgencia una verificación autónoma y exhaustiva del estado de mantenimiento de todo el sistema de infraestructura de la estación de Roma Termini para restablecer condiciones óptimas de la vía.",
+  "Propuesta de Recomendación n.º 2 (a la Agencia Nacional para la Seguridad Ferroviaria): Intensificar las acciones de verificación del estado de mantenimiento de los desvíos presentes en los patios de las estaciones.",
+  "Propuesta de Recomendación n.º 3 (a la Agencia Nacional para la Seguridad Ferroviaria): Examinar la exhaustividad y eficacia de los procedimientos aplicados por RFI para las verificaciones de aptitud en servicio de los aparatos de vía, determinando si imponen medidas suficientes para garantizar la seguridad ante fenómenos de desgaste capaces de generar cúspides planimétricas en los desvíos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.9005815,
+ "lng": 12.5025272,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roma Termini",
+ "estacion": "Roma Termini"
+}

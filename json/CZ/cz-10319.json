@@ -1,0 +1,46 @@
+{
+ "id": "cz-10319",
+ "pais": "CZ",
+ "erail_id": "CZ-10319",
+ "md_es": "md-es/CZ/2022/CZ-10319 - ZZ_Final_report_Poricany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3503/2022/DI",
+ "titulo": "Circulación no autorizada del tren Pn 55098 más allá de la señal L4, colisión con tope de vía muerta y descarrilamiento en Poříčany",
+ "fecha_suceso": "2022-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poříčany",
+  "provincia": null,
+  "pk": "371,398",
+  "linea": null,
+  "texto": "Vía de estación n.º 4, señal principal de salida L4, pk 371,398. Lugar de la colisión con el tope de hormigón en vía de estación n.º 4a, pk 371,616."
+ },
+ "entidades": [
+  "Správa železnic",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 10 de octubre de 2022 a las 17:06 h, el tren de mercancías Pn 55098 superó la señal principal de salida L4 con señal de prohibición de circulación en la estación de Poříčany. El tren colisionó con el tope de hormigón de la vía muerta n.º 4a y posterior descarrilamiento. Hubo 2 heridos y daños materiales por un total de 32 959 867 CZK. La causa inmediata fue la percepción errónea de la señal anterior (señal principal de entrada 2L) por parte del maquinista y la no detención del tren ante la señal L4.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal de salida L4 por parte del maquinista del tren Pn 55098 debido a la percepción errónea de la señal anterior de la señal principal de entrada 2L y a la no detención del tren antes de la señal principal de salida L4 con señal de prohibición de circulación.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Drážní úřad (autoridad nacional de seguridad): reevaluar la instalación de topes fijos en las vías de seguridad y utilizar tipos de topes que presenten menor riesgo de puesta en peligro del perfil de circulación de las vías de tráfico en caso de colisión con un vehículo ferroviario.",
+  "Al Drážní úřad (referencia a recomendación previa del SU del 14.7.2021 en Poříčany): ampliar la implantación del sistema ETCS en la máxima medida posible; al menos en la red TEN-T implementar ETCS L2 con modo Full supervision lo antes posible, de modo que también los trenes en origen pasen las señales de salida ya en este régimen."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-10-10",
+ "titulo_erail": "Trains collision with an obstacle 10-10-22, Poříčany station (Czech Republic) ",
+ "ubicacion_erail": "Poříčany station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1111375,
+ "lng": 14.9221488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poříčany",
+ "estacion": "Poříčany"
+}

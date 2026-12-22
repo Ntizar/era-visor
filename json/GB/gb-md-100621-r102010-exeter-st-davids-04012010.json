@@ -1,0 +1,49 @@
+{
+ "id": "gb-md-100621-r102010-exeter-st-davids-04012010",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2010/100621_R102010_Exeter St Davids_04012010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10/2010",
+ "titulo": "Colisión entre trenes en la estación de Exeter St Davids, 4 de enero de 2010",
+ "fecha_suceso": "2010-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Exeter St Davids",
+  "provincia": "Devon",
+  "pk": null,
+  "linea": "Londres Paddington – Penzance",
+  "texto": "Andén 1 de la estación de Exeter St Davids, cerca del paso a nivel de Red Cow en el acceso este de la estación"
+ },
+ "entidades": [
+  "First Great Western (FGW)",
+  "South West Trains",
+  "Network Rail",
+  "Northern Trains Limited",
+  "Angel Trains",
+  "Consejo del Condado de Devon"
+ ],
+ "resumen": "Un tren de pasajeros procedente de Barnstaple operado por First Great Western colisionó con la parte trasera de otro tren detenido en el andén 1 de la estación de Exeter St Davids, a una velocidad de aproximadamente 11 mph (18 km/h). El conductor aplicó los frenos al aproximarse al andén ocupado, pero las ruedas comenzaron a deslizarse debido a una baja adherencia en la zona del paso a nivel de Red Cow. La unidad clase 142 «Pacer» implicada no estaba equipada con esparcidores de arena. La colisión causó lesiones a seis pasajeros y tres miembros del personal.",
+ "causa_directa": "La aplicación de los frenos por parte del conductor no detuvo el tren de Barnstaple antes de que colisionara con el tren Waterloo, debido a un tramo de baja adherencia en el paso a nivel de Red Cow y en el extremo este del andén 1.",
+ "causas_sistemicas": "Falta de equipo de esparcido de arena en la unidad de clase 142. No todos los operadores ferroviarios identifican sistemáticamente en sus evaluaciones de riesgo de ruta los peligros potenciales asociados con la baja adherencia donde pueda ser necesario que los trenes se detengan inmediatamente más allá de un paso a nivel.",
+ "recomendaciones": [
+  "Los operadores ferroviarios deben destacar en sus evaluaciones de riesgo de ruta y en su material de aprendizaje y briefing de ruta la posibilidad de que los maquinistas se encuentren con condiciones inesperadas de baja adherencia en pasos a nivel situados cerca de otros peligros (señales de alto riesgo, andenes muelles o estaciones con explotación permisiva), y el riesgo derivado del deslizamiento de ruedas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7292168,
+ "lng": -3.5436036,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Exeter St Davids",
+ "estacion": "Exeter St Davids"
+}

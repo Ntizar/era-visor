@@ -1,0 +1,48 @@
+{
+ "id": "uk-0710",
+ "pais": "GB",
+ "erail_id": "UK-0710",
+ "md_es": "md-es/UK/2012/131211_R222013_Barrow_Upon_Soar_27122012.md",
+ "modelo": "qwen4-max",
+ "expediente": "22/2013",
+ "titulo": "Descarrilamiento de un tren de mercancías por fallo del terraplén al norte de Barrow upon Soar, Leicestershire",
+ "fecha_suceso": "2012-12-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Barrow upon Soar",
+  "provincia": "Leicestershire",
+  "pk": "109 millas y 51 cadenas",
+  "linea": "East Midlands Route (London St Pancras–Sheffield), tramo Loughborough–Barrow upon Soar",
+  "texto": "Vía de ascenso lenta (up slow), aproximadamente 1 milla (1,6 km) al norte de la estación de Barrow upon Soar, poco después del puente 64 sobre el río Soar; pk 109 millas 51 cadenas desde London St Pancras"
+ },
+ "entidades": [
+  "Network Rail",
+  "DB Schenker Rail (UK) Ltd",
+  "Freightliner Heavy Haul"
+ ],
+ "resumen": "Aproximadamente a las 04:50 h del 27 de diciembre de 2012, el tren de mercancías 6L73 (02:15 h de Peak Forest a Ely), formado por una locomotora clase 66 y 20 vagones de tolva cargados de piedra (2036 toneladas), circulaba por la vía de ascenso lenta entre Loughborough y Barrow upon Soar cuando uno de los raíles se hundió al fallar el terraplén que lo soportaba. La locomotora y los diez primeros vagones permanecieron en vía, el undécimo y duodécimo descarrilaron por sus bogies delanteros, el decimotercero quedó en vía y los siete últimos, que se separaron del tren, descarrilaron y volcaron. No hubo heridos ni otros trenes en las inmediaciones, pero resultaron dañados la vía, el terraplén y varios vagones. Las vías lentas permanecieron cerradas doce días para la recuperación de los vagones y las reparaciones. La investigación concluyó que el agua contenida en el terraplén había reducido su estabilidad y que ningún proceso de Network Rail lo había detectado.",
+ "causa_directa": "El terraplén falló bajo el peso del tren que pasaba porque el agua contenida en su interior había reducido su estabilidad, provocando el hundimiento de uno de los raíles de la vía de ascenso lenta.",
+ "causas_sistemicas": "Ninguno de los procesos de Network Rail identificó la estabilidad reducida del terraplén: las circunstancias que debían desencadenar una evaluación de obras de tierra no estaban claras y no existía un proceso definido para informar de los eventos de activación; el proceso de evaluación no utilizaba datos de precipitaciones ni la evolución de la geometría de la vía; no se requería inspección adicional durante inundaciones porque no se consideró cómo se había construido el terraplén al evaluar el riesgo de fallo por agua; no estaba previsto ningún examen rutinario y la inspección visual básica de vía planificada tres días antes no se completó. Además, algunos defectos de vía detectados por el registro de geometría del 5 de noviembre de 2012 fueron omitidos.",
+ "recomendaciones": [
+  "Network Rail: enmendar sus normas de empresa para obligar al personal de mantenimiento de vía a notificar al equipo geotécnico de la Ruta si el pie de un terraplén está saturado, inundado o ha sido inundado recientemente y se detecta un defecto de geometría de vía o pérdida de balasto en la parte superior del terraplén.",
+  "Network Rail: enmendar sus procesos para que, al evaluar si un terraplén debe incluirse en la base de datos de alerta de inundaciones, se consideren factores adicionales como el modo de construcción del terraplén (efecto del agua entre distintos tipos de materiales) y el historial de inundaciones o encharcamientos en su pie.",
+  "Network Rail: enmendar sus normas de empresa para que las evaluaciones de obras de tierra consideren la evolución temporal de la geometría de la vía sobre el terraplén usando datos de los trenes de registro, y, cuando la evaluación se active por deterioro de la vía, inundación o encharcamiento, incluyan los niveles de lluvia recientes sobre la parte superior del terraplén."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones se dirigen formalmente a la Office of Rail Regulation conforme al artículo 12(1) de las Railways (Accident Investigation and Reporting) Regulations 2005. Network Rail verificó que no hubiera otros defectos de vía omitidos en la Ruta East Midlands y el jefe de sección del taller de Leicester introdujo comprobaciones locales.",
+ "fecha": "2012-12-27",
+ "titulo_erail": "Train derailment, 27/12/2012, Barrow-upon-Soar (United Kingdom)",
+ "ubicacion_erail": "Barrow-upon-Soar",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7494571,
+ "lng": -1.1456287,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Barrow-upon-Soar",
+ "estacion": "Barrow-upon-Soar"
+}

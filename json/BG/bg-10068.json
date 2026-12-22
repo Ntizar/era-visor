@@ -1,0 +1,44 @@
+{
+ "id": "bg-10068",
+ "pais": "BG",
+ "erail_id": "BG-10068",
+ "md_es": "md-es/BG/2020/BG-10068 - Final report_46041 (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de la locomotora n.º 46041 del tren de mercancías n.º 30682 al entrar en la estación de Kostenets",
+ "fecha_suceso": "2020-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kostenets",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bourgas – Zimnitsa – Karlovo – Plovdiv – Sofia – Iliyantsi – Pirdop",
+  "texto": "Tercera vía apartadero de recepción-expedición, en la curva izquierda (R=188 m) después del cambio n.º 15 (derecha), a las 09:50 h"
+ },
+ "entidades": [
+  "BDZ-Cargo Ltd.",
+  "SE NRIC"
+ ],
+ "resumen": "El 15/07/2020 el tren de mercancías directo n.º 30682, remolcado por la locomotora eléctrica n.º 46041 y con 42 vagones cisterna vacíos, entró en la tercera vía apartadero de la estación de Kostenets a 25 km/h. La tripulación percibió fuertes vibraciones y sacudidas, deteniendo el tren. Tras la inspección se constató que el primer y segundo eje de la locomotora habían descarrilado a la derecha en el sentido de marcha. El factor determinante fue el estado técnico insatisfactorio de la curva tras el cambio n.º 15, y como factor contribuyente el mal estado del acoplador interbogies de la locomotora.",
+ "causa_directa": "Combinación de discrepancias en el acoplador interbogies de la locomotora y una fuerza lateral horizontal sobre la rueda derecha delantera externa del primer eje, provocada por diferencias inadmisibles en la alineación de la vía en la curva izquierda con radio R=188 m.",
+ "causas_sistemicas": "Estado descuidado del acoplador interbogies de las locomotoras serie 46000 por mantenimiento insuficiente; violación de los parámetros admisibles de alineación de la vía en la tercera vía de Kostenets; desconocimiento por parte del jefe de circulación de turno de los parámetros degradados de la vía al desviar el tren a la tercera vía en lugar de la segunda vía principal según el plan.",
+ "recomendaciones": [
+  "Recomendación 1 – A «BDZ-Cargo» Ltd.: mejorar el servicio técnico del acoplador interbogies de las locomotoras serie 46000 respetando los requisitos de la documentación técnica para reparación y mantenimiento.",
+  "Recomendación 2 – A «BDZ-Cargo» Ltd.: realizar durante las reparaciones programadas de las locomotoras serie 46000 el desmontaje y medición de las características fuerza-deformación de todos los paquetes goma-metal con ajuste óptimo, y el equilibrado del sistema de muelles para igualar la carga vertical en las ruedas.",
+  "Recomendación 3 – A «BDZ-Cargo» Ltd.: construir e implementar un soporte/dispositivo electrónico para el ajuste y ensayo del acoplador entre bogies de las locomotoras serie 46000, con registro objetivo de parámetros y emisión de protocolo electrónico.",
+  "Recomendación 4 – A SE NRIC: disponer la tercera vía en la estación de Kostenets conforme a los requisitos de los apartados 3.3.12.7 y 3.3.6 relativos a curvas contrarias sin peralte, sin curvas de transición y sin tramo recto intermedio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-15",
+ "titulo_erail": "Train derailment, 15-07-2020, Kostenets station, Bulgaria",
+ "ubicacion_erail": "after switch No 15 (right) in counter-curve left on 3-rd track in Kostenets station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

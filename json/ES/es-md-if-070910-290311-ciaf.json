@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-070910-290311-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-070910-290311-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0050/2010",
+ "titulo": "Arrollamiento mortal de peatón en paso a nivel clase C entre Aranguren y Zalla (Vizcaya)",
+ "fecha_suceso": "2010-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Aranguren",
+  "provincia": "Vizcaya",
+  "pk": "0+388",
+  "linea": "1031 León – Bilbao",
+  "texto": "Paso a nivel nº 1, clase C, denominado \"La Papelera\", tramo Aranguren - Balmaseda, municipio de Zalla"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 7 de septiembre de 2010 a las 17:02, el tren regular de viajeros 8939 de Feve arrolló mortalmente a una mujer de 83 años que invadió el paso a nivel clase C situado en el P.K. 0+388 de la línea 1031 León–Bilbao, entre las estaciones de Aranguren y Zalla (Vizcaya). Los dispositivos de protección del paso se encontraban en funcionamiento con barreras bajadas. El maquinista utilizó repetidamente el silbato y activó el freno de emergencia sin poder evitar el arrollamiento.",
+ "causa_directa": "Invasión del gálibo de la vía por parte de la víctima, que cruzó el paso a nivel cuando pasaba el tren 8939 y los dispositivos de protección se encontraban en funcionamiento.",
+ "causas_sistemicas": "Deficiencias en la señalización del camino conforme a la Orden Ministerial de 2 de agosto de 2001: faltan señales fijas verticales (P-7, P-15, P-9, P-10, R-301, R-305), falta visera en foco derecho de señal luminosa en C1 y faltan sonerías en mecanismos de barrera de cuadrantes C2 y C4. La salida del apeadero de Aranguren está situada en el medio del paso a nivel (C3).",
+ "recomendaciones": [
+  "Adaptar la señalización del camino del paso a nivel conforme a lo establecido en la Orden Ministerial de 2 de agosto de 2001. (Destinatario: Ayuntamiento de Zalla)",
+  "Reforzar la señalización del paso en la zona donde confluye con la salida del andén del apeadero. (Destinatario: Feve)",
+  "Eliminar la semibarrera que es innecesaria, atendiendo al sentido de circulación del vial, y reponer las sonerías que faltan. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

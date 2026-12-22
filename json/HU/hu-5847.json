@@ -1,0 +1,47 @@
+{
+ "id": "hu-5847",
+ "pais": "HU",
+ "erail_id": "HU-5847",
+ "md_es": "md-es/HU/2018/HU-5847 - 2018-0901-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0901-5",
+ "titulo": "Paso de señal a peligro en la estación de Debrecen por fallo del dispositivo de influencia en el tren y error del maquinista",
+ "fecha_suceso": "2018-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Debrecen",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Debrecen, aproximación al segundo semáforo de entrada (señal «H» en posición ¡Alto!), aguja n.º 7"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "TH Kft. (Train Hungary Magánvasút Ipari, Kereskedelmi és Szolgáltató Kft.)"
+ ],
+ "resumen": "El 26 de julio de 2018, un tren operado por TH Kft. se aproximaba a la estación de Debrecen. El maquinista pasó junto al segundo semáforo de entrada en posición de «¡Alto!» a 33 km/h sin haberlo reconocido como propio, ya que el dispositivo de influencia en el tren no advirtió de la señal. El tren destrozó la aguja n.º 7 mal posicionada al no poder detenerse a tiempo. El maquinista detectó el desvío mal posicionado e inició un frenado de emergencia, deteniendo el tren antes de consecuencias más graves.",
+ "causa_directa": "El maquinista ignoró la segunda señal de entrada que daba la señal «¡Alto!» y, por ello, no accionó el dispositivo de freno a tiempo. No reconoció que el segundo semáforo de entrada situado en el lado izquierdo le correspondía a su tren.",
+ "causas_sistemicas": "La parte del dispositivo de influencia en el tren correspondiente a la vía no funcionó y no advirtió al maquinista de la señal «¡Alto!». La estructura y práctica de los recorridos de conocimiento de la línea no eran adecuadas. El Libro de Rutas no contenía datos adecuados sobre el lugar y la cantidad de señales afectadas durante la marcha del tren.",
+ "recomendaciones": [
+  "Llamar la atención a las empresas ferroviarias para que, aunque la normativa determine un número mínimo de recorridos de conocimiento de línea, realicen un análisis de riesgos por rutas y asignen tantos recorridos de instrucción como sean necesarios para la adquisición real del conocimiento de la línea.",
+  "Garantizar la disponibilidad de Libros de Rutas exactos y completos, con datos precisos sobre la ubicación y cantidad de señales.",
+  "Llamar la atención sobre lugares, situaciones y características específicas de la vía y de la circulación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-26",
+ "titulo_erail": "Spad, 26-07-18, Debrecen (Hungary)",
+ "ubicacion_erail": "Debrecen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.520539,
+ "lng": 21.6294996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Debrecen",
+ "estacion": "Debrecen"
+}

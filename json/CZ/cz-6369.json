@@ -1,0 +1,43 @@
+{
+ "id": "cz-6369",
+ "pais": "CZ",
+ "erail_id": "CZ-6369",
+ "md_es": "md-es/CZ/2020/CZ-6369-Investigation_report_Holkov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3015/2020/DI",
+ "titulo": "Colisión del tren Ex 334 con un automóvil en el paso a nivel P5570 en la estación ferroviaria de Holkov",
+ "fecha_suceso": "2020-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Holkov",
+  "provincia": null,
+  "pk": "98,133",
+  "linea": "Horní Dvořiště frontera estatal – České Budějovice",
+  "texto": "Paso a nivel P5570, pk 98,133, vía ferroviaria categoría nacional, ámbito de la estación ferroviaria de Holkov"
+ },
+ "entidades": [
+  "Správa železnic",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 6 de octubre de 2020 a las 17:38 h, el tren de pasajeros de larga distancia Ex 334 colisionó con un automóvil en el paso a nivel P5570, situado en el pk 98,133 en el ámbito de la estación ferroviaria de Holkov. El conductor del automóvil no respetó la alerta lumínica y acústica del dispositivo de señalización automática de paso a nivel y entró unauthorized en el paso a nivel mientras el tren lo cruzaba. Como consecuencia se registró un herido y daños por un total de 10 903 032 CZK. La investigación no detectó ninguna causa sistémica en el sistema de seguridad.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P5570 en el momento en que circulaba el tren Ex 334, causada por la actuación del conductor del automóvil, que no respetó la alerta lumínica y acústica del dispositivo de enclavamiento del paso a nivel y no se cercioró de si podía cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": "No se detectó ninguna causa sistémica. Como factor contribuyente se identificó la influencia de una sustancia adictiva en la conducta del conductor del automóvil.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-10-06",
+ "titulo_erail": "Level crossing accident, 06-10-20, Holkov station (Czech Republic)",
+ "ubicacion_erail": "Holkov station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8516913,
+ "lng": 14.4477084,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holkov",
+ "estacion": "Holkov"
+}

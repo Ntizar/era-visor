@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-270807-300108",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_270807_300108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "44/2007",
+ "titulo": "Arrollamiento de una persona en el paso a nivel C del PK 467,110 entre Murcia del Carmen y Los Ramos-Alquerías (Murcia)",
+ "fecha_suceso": "2007-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Murcia",
+  "pk": "467,110",
+  "linea": "320 Chinchilla a Cartagena",
+  "texto": "Paso a Nivel Clase C (S.B.A.) denominado Camino a Torreagüera, entre las estaciones de Murcia del Carmen y Los Ramos-Alquerías, tramo de vía doble con Bloqueo Telefónico"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 27 de agosto de 2007 a las 09:47, el tren de Media Distancia 4512 que realizaba el recorrido entre Murcia del Carmen y Cartagena arrolló mortalmente a una persona que intentó cruzar la vía por la parte izquierda en el sentido de la marcha del tren, en el paso a nivel Clase C del PK 467,110 (Camino a Torreagüera). El tren circulaba a 80 km/h, inferior a los 120 km/h asignados al tramo. Las barreras, señales luminosas y sonería del paso a nivel funcionaban correctamente. Se suspendió la circulación por ambas vías durante algo más de tres horas.",
+ "causa_directa": "Imprudencia de la víctima al cruzar las vías haciendo caso omiso de la señalización del paso a nivel. Se estima que acababa de pasar un tren por una vía y la víctima no se dio cuenta de que también venía otro tren por la vía contraria.",
+ "causas_sistemicas": "El paso a nivel presentaba un elevado tráfico (AxT de 50.100, muy superior al umbral LOTT de 24.000), por lo que ya se había optado por su supresión mediante la variante del Reguerón, entonces en obras.",
+ "recomendaciones": [
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar o deambular por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

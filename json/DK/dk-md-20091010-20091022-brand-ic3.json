@@ -1,0 +1,47 @@
+{
+ "id": "dk-md-20091010-20091022-brand-ic3",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2009/20091010-20091022_brand_IC3.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-000304",
+ "titulo": "Incendio de motor en trenes IC3 (MF 5044 y MF 5088) en Dinamarca, octubre de 2009",
+ "fecha_suceso": "2009-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Struer",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aproximadamente 6 km al sur de la estación de Struer, tras pasar la estación de Hjerm; segundo suceso a unos 200 m al sur de la estación de Viby"
+ },
+ "entidades": [
+  "DSB",
+  "Trafikstyrelsen",
+  "Bombardier",
+  "Deutz AG"
+ ],
+ "resumen": "El 10 de octubre de 2009 el tren IC3 MF 5044 experimentó un incendio en el bogie del motor B a unos 6 km al sur de Struer. El 22 de octubre de 2009 se produjo un incendio similar en el tren IC3 MF 5088 cerca de la estación de Viby. En ambos casos la alarma de humo funcionó correctamente y los motores fueron detenidos automáticamente. La investigación técnica determinó que una abrazadera mal sujetada del tubo de ventilación del cárter dañó una manguera de combustible, provocando una fuga de diésel sobre componentes calientes del motor.",
+ "causa_directa": "El apriete incorrecto del soporte de tubería del tubo de ventilación de la cárter del cigüeñal permitió que una abrazadera dañara una manguera de combustible, rociando diésel sobre el colector de escape caliente del turbocompresor e iniciando el incendio.",
+ "causas_sistemicas": "El soporte de conducción de tubos de la ventilación del cárter no estaba bien sujeto ni montado correctamente, posiblemente como consecuencia del proceso de sustitución de motores diésel realizado por DSB entre 2007 y 2008 con unidades completas suministradas por Bombardier.",
+ "recomendaciones": [
+  "Se recomienda que DSB, junto con el proveedor del programa de remotorización, realice una evaluación de si el enrutamiento de todas las mangueras y cables es correcto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Un tercer incendio similar ocurrió el 6 de noviembre de 2009 en el tren L 45 (MF 5006) cerca de Skørping, con la misma causa originaria. No hubo heridos en ninguno de los sucesos.",
+ "fecha": "2009-10-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.4915771,
+ "lng": 8.6017794,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Struer",
+ "estacion": "Struer"
+}

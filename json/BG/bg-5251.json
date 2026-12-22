@@ -1,0 +1,43 @@
+{
+ "id": "bg-5251",
+ "pais": "BG",
+ "erail_id": "BG-5251",
+ "md_es": "md-es/BG/2017/BG 09.02.2017 FR_Derailment in Dalgopol-Komunari.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón cisterna del tren de mercancías n.º 30582 entre Dalgopol y Komunari (línea n.º 2), Bulgaria",
+ "fecha_suceso": "2017-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Boryana",
+  "provincia": null,
+  "pk": null,
+  "linea": "n.º 2",
+  "texto": "Tramo entre las estaciones de Dalgopol y Komunari, cerca de la estación de parada de Boryana, en curva"
+ },
+ "entidades": [
+  "Compañía Ferroviaria Búlgara S.A. (BDZ AD)",
+  "Compañía Nacional de Infraestructura Ferroviaria",
+  "CFR SA"
+ ],
+ "resumen": "El 09/02/2017 el tren de mercancías n.º 30582, con 24 vagones remolcado por dos locomotoras eléctricas, circuló desde Razdelna hacia Karnobat. Un vagón cisterna (n.º 84537915420-4, serie Zagkks, cargado con propano-butano) descarriló en una curva en el tramo entre Dalgopol y Komunari, arrastrando su bogie a lo largo de 4477 m y destruyendo los desvíos n.º 3, 5 y 103 en la estación de Komunari. El vagón presentaba apoyos deslizantes fuertemente desgastados, una unión prensada rueda-eje fallida y un centro de gravedad desplazado transversalmente. La línea ferroviaria cumplía las normas vigentes.",
+ "causa_directa": "El vagón cisterna presentaba un centro de gravedad claramente desplazado en dirección transversal debido a los juegos existentes en los patines de los dos bogies y del vehículo, así como la unión prensada floja rueda-eje, lo que alteró las distancias entre las llantas del primer eje de rueda guía y obstaculizó el posicionamiento correcto del bogie en la curva.",
+ "causas_sistemicas": "Deficiente inspección técnica del vagón en el punto de tránsito fronterizo; estado deteriorado de los apoyos deslizantes no detectado durante las revisiones previas; falta de un sistema automatizado de monitorización del material rodante en movimiento para detectar daños en partes de rodadura.",
+ "recomendaciones": [
+  "Actualización de conocimientos y atención del personal de BDZ AD responsable de exámenes técnicos en puntos de tránsito fronterizo para vehículos de transportistas extranjeros — Destinatario: Compañía Ferroviaria Búlgara A.D.",
+  "Los maquinistas deberán prestar atención a cualquier particularidad durante la circulación y tomar medidas para detener el tren ante irregularidades en el material rodante — Destinatario: Compañía Ferroviaria Búlgara A.D.",
+  "Implantación de un sistema automatizado de monitorización y control del material rodante en movimiento para señalizar daños en partes de rodadura (ejes, cajas de ejes/grasa, suspensión, carga desigual) — Destinatario: Compañía Nacional de Infraestructura Ferroviaria"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-02-09",
+ "titulo_erail": "Train derailment, 09-02-17, Komunari - Dalgopol rail section (Bulgaria)",
+ "ubicacion_erail": "Komunari - Dalgopol rail section",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

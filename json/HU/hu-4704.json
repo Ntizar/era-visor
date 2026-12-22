@@ -1,0 +1,42 @@
+{
+ "id": "hu-4704",
+ "pais": "HU",
+ "erail_id": "HU-4704",
+ "md_es": "md-es/HU/2015/HU 16.01.2015 2015-0056-5_Szolnok.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0056-5",
+ "titulo": "Descarrilamiento de un tren de mercancías en la estación de clasificación de Szolnok (Hungría)",
+ "fecha_suceso": "2015-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szolnok-Rendező",
+  "provincia": null,
+  "pk": "10903+941",
+  "linea": null,
+  "texto": "Vía X de la estación de clasificación de Szolnok-Rendező, al inicio de una curva a la derecha de radio 200 m, a unos metros antes del punto de parada previsto"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Floyd Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 16 de enero de 2015, el tren de mercancías núm. 45423-2, procedente de İrihodos con destino a Kürtös, descarriló con una rueda durante la entrada a la vía X de la estación de clasificación de Szolnok-Rendező. La rueda delantera derecha de la locomotora cayó entre los raíles. La investigación determinó que el descarrilamiento fue causado por el estado deteriorado de la vía, cuyos traviesas no eran capaces de mantener el ancho de vía bajo la carga del tren. No hubo lesionados ni daños graves en la locomotora; se sustituyeron 10 traviesas tras el suceso.",
+ "causa_directa": "Las traviesas de la vía férrea en el lugar del accidente, debido a su estado de deterioro, no fueron capaces de mantener el ancho de vía y los raíles se abrieron bajo la locomotora.",
+ "causas_sistemicas": "La circulación habitual de locomotoras con carga por eje superior a la permitida (210 kN) sin medidas especiales contribuye a acelerar el deterioro de la vía y aumenta el riesgo de accidentes cuando la infraestructura ya está envejecida. La normalización de este exceso de carga por eje sienta las bases para futuros accidentes. Además, el certificado de puesta en servicio de la locomotora presentaba discrepancias respecto al certificado de tipo en dirección más peligrosa.",
+ "recomendaciones": [
+  "El Vb no propone emisión de recomendación de seguridad formal; señala que los sucesos pueden evitarse mediante la reparación oportuna de vías deterioradas o su exclusión de la circulación, y el cumplimiento de las instrucciones correspondientes.",
+  "Al operador ferroviario: gestión del riesgo asociado a la carga axial mediante el programa ya puesto en marcha en la red de vías correspondiente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-01-16",
+ "titulo_erail": "Train derailment, 16-01-15, Szolnok-Rendezo (Hungary)",
+ "ubicacion_erail": "Szolnok-Rendezo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

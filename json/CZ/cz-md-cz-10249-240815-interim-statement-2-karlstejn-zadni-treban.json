@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-10249-240815-interim-statement-2-karlstejn-zadni-treban",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2022/CZ-10249 - 240815_Interim_statement_2_Karlstejn_Zadni_Treban.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren R 753 con piedras desprendidas de un talud y descarrilamiento entre Karlštejn y Zadní Třebaň",
+ "fecha_suceso": "2022-06-30",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Karlštejn / Zadní Třebaň",
+  "provincia": null,
+  "pk": "28,285",
+  "linea": null,
+  "texto": "Vía férrea categoría nacional, tramo en abierto entre las estaciones de Karlštejn y Zadní Třebaň, km 28,285"
+ },
+ "entidades": [
+  "Správa železnic",
+  "STRIX Chomutov, a. s."
+ ],
+ "resumen": "El 30 de junio de 2022 a las 6:20 h, el tren de pasajeros de larga distancia R 753 colisionó con piedras desprendidas de un talud en la vía férrea entre las estaciones de Karlštejn y Zadní Třebaň (km 28,285), produciéndose el descarrilamiento de la locomotora y una unidad de material rodante. La Inspección Ferroviaria checa está investigando las causas y circunstancias del suceso, clasificándolo como suceso extraordinario con ID CZ-10249.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "ID del suceso: CZ-10249. Informe de progreso de investigación publicado en Praga el 25 de junio de 2024 por el Inspectorado Territorial de Bohemia.",
+ "fecha": "2022-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

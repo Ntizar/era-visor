@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-160708-281108-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-160708-281108-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0030/2008",
+ "titulo": "Arrollamiento de una persona por el tren de viajeros 1094 entre las señales de avanzada y entrada de Valencia Nord",
+ "fecha_suceso": "2008-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Valencia Nord",
+  "provincia": "Valencia",
+  "pk": "108,898",
+  "linea": "300 Madrid Chamartín – Valencia Estación de Nord",
+  "texto": "Vía II entre señales de avanzada y entrada de Valencia Nord"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de julio de 2008 a las 12:17 h, el tren de viajeros de larga distancia 1094 de Renfe Operadora arrolló mortalmente a un varón de 40 años en el P.K. 108,898 de la línea 300 Madrid Chamartín–Valencia Nord, entre las señales de avanzada y entrada de la estación de Valencia Nord. El maquinista detectó a la persona caminando por la vía de espaldas al tren con intención de cruzarla, utilizó el silbato repetidas veces y accionó el freno de emergencia, sin poder evitar el arrollamiento. La víctima falleció en el acto. En la zona del suceso existe un asentamiento chabolista, por lo que el tránsito de personas por la vía es frecuente.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por un lugar no autorizado para ello cuando el tren efectuaba su paso por dicho punto.",
+ "causas_sistemicas": "En las proximidades del lugar del arrollamiento existe un asentamiento chabolista y el tránsito de personas cerca de la vía es frecuente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

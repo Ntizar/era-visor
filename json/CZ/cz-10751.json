@@ -1,0 +1,43 @@
+{
+ "id": "cz-10751",
+ "pais": "CZ",
+ "erail_id": "CZ-10751",
+ "md_es": "md-es/CZ/2025/cz-10751 - final_report_prerov_cz-10751.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1546/2025/DI",
+ "titulo": "Descarrilamiento de un conjunto de maniobras en la estación de Přerov por incumplimiento de señal «Prohibido el maniobre»",
+ "fecha_suceso": "2025-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Přerov",
+  "provincia": null,
+  "pk": "184,016",
+  "linea": null,
+  "texto": "Vía férrea, categoría nacional, estación de Přerov, extremo en dirección a la aguja de enlace Dluhonice / Prosenice. Señal de maniobras Se20 en el pk 183,955; lugar del descarrilamiento entre las agujas n.º 10 y 12, en el pk 184,016."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a.s."
+ ],
+ "resumen": "El 26 de octubre de 2025, a las 16:29 h, se produjo la circulación no autorizada de un conjunto de maniobras más allá de la señal de maniobras Se20 de la estación de Přerov, con el consiguiente descarrilamiento entre las agujas n.º 10 y 12 (pk 184,016). El suceso no dejó daños personales pero ocasionó daños materiales valorados en 4 716 844 Kč. La causa inmediata fue el incumplimiento de la señal «Prohibido el maniobre» por parte del conductor del vehículo ferroviario del conjunto de maniobras, debido a un error inconsciente por falta de atención. No se identificaron factores contribuyentes ni causas sistémicas.",
+ "causa_directa": "Incumplimiento de la señal «Posun zakázán» emitida por la señal de enclavamiento Se20 de la estación de Přerov por la persona que conducía el vehículo ferroviario de la maniobra, causado por su error inconsciente – la falta de atención que, durante la maniobra, no registró la señal de enclavamiento Se20 y, por tanto, no detectó la luz azul de la señal «Posun zakázán», que prohibía la circulación de la maniobra más allá de su nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-10-26",
+ "titulo_erail": "Derailment of the shunting set of cars at Přerov station",
+ "ubicacion_erail": "Přerov station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4470511,
+ "lng": 17.444805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přerov",
+ "estacion": "Přerov"
+}

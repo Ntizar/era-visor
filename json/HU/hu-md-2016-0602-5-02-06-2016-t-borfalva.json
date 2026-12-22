@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2016-0602-5-02-06-2016-t-borfalva",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0602-5_02-06-2016 - Táborfalva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0602-5",
+ "titulo": "Colisión entre tren y automóvil en paso a nivel sin señalización entre Táborfalva y Lajosmizse (Hungría)",
+ "fecha_suceso": "2016-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Táborfalva - Lajosmizse",
+  "provincia": "Condado de Pest",
+  "pk": "591+39",
+  "linea": null,
+  "texto": "Paso a nivel sin señalización técnica situado entre los puntos kilométricos 591 y 592, entre las estaciones Táborfalva y Lajosmizse"
+ },
+ "entidades": [
+  "Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 2 de junio de 2016 a las 16:02, entre las estaciones Táborfalva y Lajosmizse, el tren regional n.º 2923 colisionó con un automóvil que cruzaba un paso a nivel sin señalización técnica. El conductor del vehículo falleció en el lugar; un pasajero menor de edad resultó con lesiones leves. La locomotora sufrió daños materiales que excluían su funcionamiento normal y la línea estuvo cortada 214 minutos. La causa se atribuyó al entorno deficiente del paso a nivel (vegetación que obstruía visibilidad y señales) y a la falta de precaución del conductor del vehículo.",
+ "causa_directa": "El conductor del vehículo entró en el paso a nivel sin haberse convencido previamente de la ausencia de peligro para cruzar, debido a la falta total de visibilidad causada por la vegetación que ocultaba la señal de inicio del paso a nivel y la imposibilidad de percibir el tren aproximante.",
+ "causas_sistemicas": "El paso a nivel carecía de instalación de aseguramiento ni de señal «¡Alto! Ceda el paso obligatorio» pese a no existir visibilidad suficiente. La vegetación obstruaba tanto la señalización como el triángulo de visión desde ambas direcciones. Los postes de hormigón armado a ambos lados del paso a nivel podían agravar las consecuencias de un accidente.",
+ "recomendaciones": [
+  "BA2016-0602-5-01A: A la Sección de Tráfico y Obras Públicas de la Delegación del Gobierno del Condado de Pest: examinar la configuración y el entorno del paso a nivel y adoptar medidas para garantizar el acceso más seguro posible al cruce carretera-vía férrea.",
+  "Garantizar la prioridad de la calle Zrínyi Miklós mediante señal «Ceda el paso obligatorio» colocada en la calle Vasút.",
+  "Atender de forma continua al mantenimiento y poda de la vegetación junto a la carretera y a lo largo de la vía ferroviaria.",
+  "Colocar señales de preaviso de paso a nivel a ambos lados para aumentar la detectabilidad del cruce.",
+  "Sustituir los postes verticales de hormigón por una barrera de seguridad o bordillo elevado integrado en la curva de enlace para atenuar consecuencias de un eventual accidente.",
+  "Instalar la señal «¡ALTO! Ceda el paso obligatorio» relativa al paso a nivel para aumentar la precaución de los usuarios.",
+  "KBSZ requiere al gestor de la línea ferroviaria y de la carretera afectados, así como a la autoridad competente, que adopten las medidas necesarias para eliminar las fuentes de peligro indicadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-06-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

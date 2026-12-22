@@ -1,0 +1,38 @@
+{
+ "id": "hu-6116",
+ "pais": "HU",
+ "erail_id": "HU-6116",
+ "md_es": "md-es/HU/2019/HU-6116_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0871-5",
+ "titulo": "Suceso ferroviario inesperado en la estación Hort-Csány por maniobra incorrecta del agente de tráfico",
+ "fecha_suceso": "2019-08-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Hort-Csány",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Hort-Csány, señal de salida V3, Hungría"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 9 de agosto de 2019, en la estación Hort-Csány (Hungría), el agente de tráfico realizó una serie de operaciones incorrectas en el enclavamiento al intentar activar la 'Señalización de Llamada' para el tren n.º 566. Como consecuencia de tener pulsadores calzados (fijados en posición pulsada), se cambiaron involuntariamente los desvíos n.º 1 y n.º 3, situando el desvío n.º 3 en posición errónea. El maquinista del tren n.º 566, circulando a velocidad reducida conforme a la Señal de llamada, detectó el desvío mal situado y detuvo el tren a tiempo, evitando un accidente más grave. No hubo fallecidos ni heridos, ni daños materiales.",
+ "causa_directa": "El agente de tráfico cambió de forma no intencionada el desvío n.º 3 situado delante del tren que salía con 'Señal de llamada', y no retiró los seguros de cambio dejando pulsadores calzados en el enclavamiento.",
+ "causas_sistemicas": "El agente de tráfico eligió una solución incorrecta al conflicto entre cumplimiento del horario y seguridad. El servicio especializado de enclavamientos no detectó en varias ocasiones la avería del inserto de aislamiento del desvío n.º 7. Durante las inspecciones no se detectó ni corrigió la práctica incorrecta de calzar pulsadores, lo que reforzó la conducta del agente de tráfico.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-09",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 09-08-19, Hort - Csány (Hungary)",
+ "ubicacion_erail": "Hort - Csány",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

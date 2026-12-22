@@ -1,0 +1,43 @@
+{
+ "id": "se-md-rj2009-08-torne-290708",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2009_08_Torne-290708.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-34/08",
+ "titulo": "Colisión entre tren de pasajeros 10093 y composición de coches en la estación de Torneträsk, Norrbotten, 29 julio 2008",
+ "fecha_suceso": "2008-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Torneträsk",
+  "provincia": "Norrbotten",
+  "pk": "1464",
+  "linea": "Malmbanan (Ferrocarril del Hierro)",
+  "texto": "Estación de Torneträsk, pk 1464"
+ },
+ "entidades": [
+  "SJ AB",
+  "Banverket Produktion",
+  "Banverket"
+ ],
+ "resumen": "El 29 de julio de 2008 se produjo una colisión entre el tren de pasajeros SJ 10093 y una composición de coches para transporte en la estación de Torneträsk. Durante una gran reforma de la estación, se había desviado el tráfico a la vía 2 tras la instalación de un nuevo cambio. El inspector principal, bajo fuerte presión y trabajando turnos muy largos, omitió una interdependencia de ruta al realizar conmutaciones sin documentación de proyecto válida, lo que permitió establecer una señal de «proceder» desde el norte hacia la vía 2 pese a haber vehículos en ella. La causa raíz fue el diseño incorrecto de las señales provisionales, derivado de deficiencias en el sistema de gestión de seguridad de Banverket y en la supervisión de la Agencia de Transporte.",
+ "causa_directa": "Se realizó una conmutación en el cuadro de conmutación en la que se omitió una interdependencia de la vía de circulación hacia la vía 3, lo que permitió establecer una señal de «proceder» desde el norte hacia una vía ocupada.",
+ "causas_sistemicas": "La documentación de proyecto disponible no estaba elaborada correctamente y no podía utilizarse, por lo que el personal realizó conmutaciones sin proyecto previo. El sistema de gestión de seguridad de Banverket (BVF 544.94001) no cumplía los requisitos de las normas SS-EN 50126 y 50129. La Agencia de Transporte no revisó adecuadamente el sistema de gestión de seguridad de Banverket ni la gestión de proyectos y consultoría técnica. El inspector principal trabajaba turnos muy largos bajo fuerte presión de múltiples fuentes, sin sustituto disponible ni proyectista contratado.",
+ "recomendaciones": [
+  "A la Agencia de Transporte: que vele por que el sistema de gestión de seguridad de Banverket abarque plenamente la construcción de sistemas críticos desde el punto de vista de la seguridad y cumpla los requisitos de la normativa de la Agencia de Transporte (RJ 2009:08 R1).",
+  "A la Agencia de Transporte: que vele por que el sistema de gestión de seguridad de Banverket abarque también la dirección y planificación de los proyectos y sea capaz de detectar deficiencias y desviaciones por parte del contratista (RJ 2009:08 R2).",
+  "A la Agencia de Transporte: que en el contexto de la evaluación de las autorizaciones de seguridad para los gestores de infraestructura se revise que disponen de un sistema de gestión de seguridad que abarque la construcción de componentes y subsistemas críticos desde el punto de vista de la seguridad, y que cumpla los requisitos de la normativa de la Agencia de Transporte (RJ 2009:08 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

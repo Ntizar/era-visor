@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-09-06-2017-2018-69-person-ramt-af-tog-i-overk-rsel-helsin",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2017/DK 09.06.2017 2018-69 Person ramt af tog i overkÃ¸rsel - Helsinge Station_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-69",
+ "titulo": "Persona atropellada por un tren en el paso a nivel 78 de Helsinge, Dinamarca",
+ "fecha_suceso": "2017-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Helsinge",
+  "provincia": null,
+  "pk": "14,622",
+  "linea": "Hillerød-Tisvildeleje",
+  "texto": "Paso a nivel 78 (Østergade), extremo norte de la estación de Helsinge, entre Kagerup y Tisvildeleje"
+ },
+ "entidades": [
+  "Lokaltog",
+  "Banedanmark"
+ ],
+ "resumen": "El 9 de junio de 2017, el tren 110046 procedente de Tisvildeleje atropelló a una persona que cruzó el paso a nivel 78 (Østergade) en Helsinge pese a tener las barreras bajadas y las señales de advertencia activas. La persona falleció dos días después, probablemente a causa de las lesiones sufridas. La Comisión de Investigación concluyó que la instalación del paso a nivel funcionó correctamente y que la peatón intentó cruzar las vías a pesar de las señales de advertencia. No se consideraron necesarias investigaciones adicionales ni recomendaciones preventivas.",
+ "causa_directa": "Una persona intentó cruzar las vías en el paso a nivel 78 a pesar de las campanas, el destello rojo en las señales viales y las barreras bajadas.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes optó por no realizar investigaciones adicionales conforme a la Ley de Ferrocarriles § 83, al no prever hallazgos relevantes para la seguridad ferroviaria.",
+ "fecha": "2017-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.0231203,
+ "lng": 12.2054546,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Helsinge",
+ "estacion": "Helsinge"
+}

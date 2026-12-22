@@ -1,0 +1,39 @@
+{
+ "id": "lv-10709",
+ "pais": "LV",
+ "erail_id": "LV-10709",
+ "md_es": "md-es/LV/2025/lv-10709 - lv_interim statement.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/2-25",
+ "titulo": "Daños en el pantógrafo de la unidad eléctrica y en la catenaria entre Olaine y Torņakalns (Rīga–Jelgava), 3 julio 2025",
+ "fecha_suceso": "2025-07-03",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "5+7",
+  "linea": "Olaine–Torņakalns (trayecto Rīga–Jelgava)",
+  "texto": "Tramo ferroviario Olaine – Torņakalns, km 5 pk 7, coordenadas GPS aprox. -56.720423, 24.822438"
+ },
+ "entidades": [
+  "A/S Pasažieru vilciens",
+  "Škoda Vagonka a.s.",
+  "Wabtec Corporation"
+ ],
+ "resumen": "El 3 de julio de 2025, durante la marcha del tren n.º 6728M en ruta Jelgava–Rīga, operado por la unidad eléctrica ŠKODA 16Ev n.º 0007, se produjo un incidente en el tramo Olaine–Torņakalns (pk 5+7). El maquinista detectó el aviso «ADD» en la pantalla de control, correspondiente a la actuación del dispositivo neumático de descenso automático del pantógrafo, y aplicó el frenado de emergencia. Tras la detención se constató que el segundo pantógrafo había sido arrancado del techo del coche motor n.º 94254116207-2 y que el hilo de contacto de la catenaria estaba roto, con daños adicionales en varios componentes del vehículo y de la catenaria. El tráfico se reorganizó por la vía B con trenes diésel, produciéndose supresiones y retenciones de numerosos trenes.",
+ "causa_directa": "Interacción incorrecta entre la banda de deslizamiento del pantógrafo y el hilo de contacto de la catenaria, que provocó la rotura del hilo de contacto y el arranque del pantógrafo. Inicialmente se dañó una pieza no controlada por el ADD (soporte de escobillas de carbono), y tras continuar la marcha con el pantógrafo dañado colapsó la pieza controlada por el ADD, activándose el sistema pero sin evitar el arranque completo del pantógrafo.",
+ "causas_sistemicas": "El maquinista no es informado oportunamente por los sistemas de seguridad ferroviaria sobre el daño producido en el pantógrafo. La documentación técnica del gestor de infraestructura está obsoleta tras la modernización de la catenaria, lo que puede afectar a la detección y respuesta ante incidencias.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe intermedio elaborado conforme al apartado 37 del Reglamento n.º 334 del Consejo de Ministros de Letonia. Se prevé la publicación del informe final a finales de 2026. Los resultados de los viajes de prueba solicitados a las entidades implicadas aún no han sido entregados a la Oficina de Investigación.",
+ "fecha": "2025-07-03",
+ "titulo_erail": "Other, 3/7/2025, On 3 July 2025, in the Riga–Jelgava railway section, between Olaine and Torņakalns stations",
+ "ubicacion_erail": "On 3 July 2025, in the Riga–Jelgava railway section, between Olaine and Torņakalns stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

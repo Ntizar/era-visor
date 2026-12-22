@@ -1,0 +1,46 @@
+{
+ "id": "ie-4959",
+ "pais": "IE",
+ "erail_id": "IE-4959",
+ "md_es": "md-es/IE/2015/IE-4959 - 151023_operational_incidents_at_ardrahan_and_spa.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-03",
+ "titulo": "Incidentes operativos por baja adherencia en Ardrahan (23/10/2015) y Spa (28/11/2015), Irlanda",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ardrahan / Spa",
+  "provincia": "Galway / Limerick",
+  "pk": null,
+  "linea": "Limerick–Galway / Ballybrophy–Limerick",
+  "texto": "SPAD en señal XE156DS en Ardrahan (Galway) y colisión con barreras del paso a nivel XN159 en Spa (Castleconnell, Limerick)"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "Railway Accident Investigation Unit (RAIU)",
+  "Comisión de Regulación Ferroviaria (CRR)"
+ ],
+ "resumen": "Dos incidentes que involucraron el mismo material rodante Clase 2600 ocurrieron en un plazo de cinco semanas. El 23 de octubre de 2015, el servicio de pasajeros desde Limerick a Galway sobrepasó andén y pasó una señal en peligro (SPAD) sin autorización en la estación de Ardrahan (Galway), atravesando el paso a nivel XE156 con las barreras levantadas. El 28 de noviembre de 2015, el servicio desde Ballybrophy a Limerick pasó la señal XN159DS en peligro y colisionó con las puertas del paso a nivel XN159 en Spa mientras se abrían, quedando irreparables.",
+ "causa_directa": "Tasa de adherencia insuficiente para detener el vehículo antes de las señales correspondientes en ambos casos (baja adherencia en carril, LRA).",
+ "causas_sistemicas": "Falta de sistemas de arenado en la flota Clase 2600; verificación inadecuada de diámetros de rueda en exámenes de mantenimiento; comunicación deficiente entre Agentes de Señalización y Guardabarreras en pasos a nivel.",
+ "recomendaciones": [
+  "IÉ-RU debería revisar todas las flotas de tracción que no tengan capacidades de arenado e instalar sistemas adecuados para minimizar el riesgo de incidentes de baja adherencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-23",
+ "titulo_erail": "Spad, 23-10-15, Ardrahan (Ireland)",
+ "ubicacion_erail": "Ardrahan",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.1572548,
+ "lng": -8.8146608,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ardrahan",
+ "estacion": "Ardrahan"
+}

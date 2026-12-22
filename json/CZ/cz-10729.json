@@ -1,0 +1,43 @@
+{
+ "id": "cz-10729",
+ "pais": "CZ",
+ "erail_id": "CZ-10729",
+ "md_es": "md-es/CZ/2025/cz-10729 - final_report_ vsetaty_cz-10729.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1332/2025/DI",
+ "titulo": "Circulación no autorizada tras señal de maniobras Se31 y entrada en la vía del tren Nex 55371 en la estación de Všetaty",
+ "fecha_suceso": "2025-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Všetaty",
+  "provincia": null,
+  "pk": "361,398",
+  "linea": null,
+  "texto": "Estación de Všetaty, extremo en dirección a Mělník, señal de maniobras Se31 en el km 361,398"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "METRANS Rail s.r.o."
+ ],
+ "resumen": "El 18 de septiembre de 2025, a las 10:20 h, una maniobra de maniobras en la estación de Všetaty no respetó la señal «Prohibido el paso» de la señal de maniobras Se31. El elemento de maniobra traccionado se adentró en la vía establecida para el tren de mercancías Nex 55371, provocando el paso forzado de un desvío (aguja n.º 55). No hubo daños personales; el daño material total fue de 7 340 Kč.",
+ "causa_directa": "Incumplimiento de la señal «Prohibido maniobrar» de la señal de clasificación Se31 de la estación de Všetaty por parte del maquinista del elemento de maniobra traccionado.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-09-18",
+ "titulo_erail": "Unauthorized movement (SPAD) of the shunting set of cars behind shunting signal device Se31 with consequent ride into the train route for the freight train\nNo. 55371 at Všetaty station",
+ "ubicacion_erail": "Všetaty station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2822189,
+ "lng": 14.5849699,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Všetaty",
+ "estacion": "Všetaty"
+}

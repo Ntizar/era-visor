@@ -1,0 +1,50 @@
+{
+ "id": "uk-929",
+ "pais": "GB",
+ "erail_id": "UK-929",
+ "md_es": "md-es/UK/2010/110714_R112011_Falls of Cruachan_06062010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "11/2011",
+ "titulo": "Descarrilamiento por bloque de roca caído sobre la vía en Falls of Cruachan, Argyll, línea Crianlarich a Oban",
+ "fecha_suceso": "2010-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Falls of Cruachan",
+  "provincia": "Argyll",
+  "pk": "53 millas 330 yardas",
+  "linea": "Crianlarich a Oban",
+  "texto": "PK 53 millas 330 yardas, 572 yardas al oeste de la estación de Falls of Cruachan, en el Pass of Brander, ferrocarril de vía única"
+ },
+ "entidades": [
+  "Network Rail",
+  "First ScotRail"
+ ],
+ "resumen": "El tren 1Y27, de las 18:20 de Glasgow Queen Street a Oban, chocó a las 20:55 del 6 de junio de 2010 con un bloque de roca caído sobre la vía justo al oeste de la estación de Falls of Cruachan, en el Pass of Brander. El impacto levantó el primer coche de la unidad diésel de dos coches clase 156 y lo descarriló hacia la izquierda y abajo por un terraplén. Se produjo un breve incendio de llama cuando el bloque dañó el motor y el depósito de combustible del primer coche, pero el fuego no entró al interior del tren. De los 64 pasajeros y tres tripulantes, ocho pasajeros fueron trasladados al hospital con lesiones leves.",
+ "causa_directa": "Un bloque de roca cayó sobre la vía desde la ladera del corte dentro del límite ferroviario. El bloque se había vuelto inestable debido al crecimiento de raíces de árboles que gradualmente lo desplazaron de su posición estable, junto con la erosión del suelo por lluvias normales.",
+ "causas_sistemicas": "El sistema de gestión de obras de tierra de Network Rail aplicado a las laderas de corte no había identificado el peligro de bloques de roca sueltos en la zona donde se produjo el accidente. La vegetación densa impidió inspecciones y evaluaciones adecuadas del estado de la ladera.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Revisar las disposiciones actuales de limpieza de vegetación en obras de tierra de Escocia para permitir inspecciones y evaluaciones adecuadas de las laderas.",
+  "Recomendación 2 (destinatario: Network Rail): Implantar disposiciones para que todas las trinchecas de tres metros o más que atraviesen terreno mixto de tierra y roca sean inspeccionadas e informadas en ambas partes de la ladera.",
+  "Recomendación 3 (destinatario: Network Rail): Enmendar el sistema de gestión de obras de tierra para que inspectores e ingenieros registren su juicio profesional sobre el estado de las laderas y se resuelvan inconsistencias entre valoraciones sucesivas.",
+  "Recomendación 4 (destinatario: Network Rail): Revisar el proceso de planificación de obras de reparación, incluyendo el Modelo de Priorización de Obras de Tierra, para mejorar la probabilidad de realizar reparaciones antes del fallo.",
+  "Recomendación 5 (destinatario: Network Rail): Revisar el algoritmo del índice de peligrosidad de la ladera de roca para que proporcione una indicación más realista del estado de una trinchera de roca ferroviaria.",
+  "Recomendación 6 (destinatario: First ScotRail): Evaluar el riesgo de que difusores de luz y otros paneles del salón se desplacen en caso de accidente y implantar medidas correctivas para reducir el riesgo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-06-06",
+ "titulo_erail": "Trains collision with an obstacle, 06/06/2010, Falls of Cruachan, Argyll, Scotland (United Kingdom)",
+ "ubicacion_erail": "Falls of Cruachan, Argyll, Scotland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.3939814,
+ "lng": -5.1124173,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Falls of Cruachan",
+ "estacion": "Falls of Cruachan"
+}

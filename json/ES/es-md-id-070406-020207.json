@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-070406-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-070406-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0016/2006",
+ "titulo": "Arrollamiento mortal de un joven en las proximidades de la estación de Villena, línea Madrid-Alicante",
+ "fecha_suceso": "2006-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Villena",
+  "provincia": "Alicante",
+  "pk": "395,415",
+  "linea": "Madrid-Alicante",
+  "texto": "Entrada de la estación de Villena, a unos 230 metros del paso a nivel, tramo Caudete-Villena, sentido de marcha del tren LD 15196"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren Larga Distancia nº 15196 de Renfe, compuesto por la locomotora 252035 y 18 vehículos, arrolló mortalmente a un joven de 15 años que se encontraba caminando por la banqueta de la vía cerca de la entrada de la estación de Villena. El suceso ocurrió el 7 de abril de 2006 a las 22:55 h, con el tren circulando a 85 km/h (velocidad máxima permitida 160 km/h). La víctima transitaba indebidamente por la vía junto a otras cuatro personas, que sí se retiraron al oír el silbato del maquinista. Se produjo un retraso de 105 minutos en el servicio.",
+ "causa_directa": "Imprudencia de la víctima, que transitaba por la banqueta de la vía de espaldas al tren y con auriculares puestos, lo que posiblemente le impidió escuchar el silbato del maquinista y no se percató de la llegada del tren.",
+ "causas_sistemicas": "Falta de conservación del vallado perimetral existente, con varias roturas y agujeros que permiten el acceso irregular a la vía, constituyendo pasos viciosos utilizados con frecuencia por jóvenes de la zona.",
+ "recomendaciones": [
+  "Proceder a la reparación del vallado actual en el tramo de línea que discurre por el municipio de Villena, reforzándolo en las zonas de mayor tránsito mediante la ejecución de un vallado perimetral que aumente la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

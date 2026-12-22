@@ -1,0 +1,43 @@
+{
+ "id": "be-6205",
+ "pais": "BE",
+ "erail_id": "BE-6205",
+ "md_es": "md-es/BE/2019/BE-6205 - rapport-Liege-Guillemins.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros vacío en la entrada de la estación de Lieja-Guillemins",
+ "fecha_suceso": "2019-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lieja-Guillemins",
+  "provincia": "Liège",
+  "pk": null,
+  "linea": null,
+  "texto": "Desviaciones a la entrada del recinto de la estación de Lieja-Guillemins, zona del cambio de aguja 14AE"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 11 de julio de 2019, tras una avería técnica en un tren de viajeros SNCB detenido en la estación de Waremme, se envió una locomotora de tipo 18 para remolcarlo hasta Lieja-Guillemins. Alrededor de las 9:48, mientras el tren llegaba a la estación, los primeros vagones descarrilaron en las desviaciones de entrada al recinto. El conductor utilizó exclusivamente el freno reostático (dinámico) al pasar por la zona de agujas a unos 30 km/h. No hubo víctimas y los daños materiales fueron de poca importancia. El OI encargó a la empresa Mastéris un análisis exhaustivo mediante simulaciones que identificó la confluencia de múltiples factores como causa del descarrilamiento.",
+ "causa_directa": "La confluencia de varios factores acumulados en la zona del cambio de aguja 14AE: uso exclusivo del freno dinámico (150 kN) generando esfuerzos de compresión longitudinales, alineación reducida de la vía (8,1 m), separación de vía aumentada (1448 mm), desgaste del perfil del carril, coeficiente de fricción rueda-carril y tipología del trazado (curva contra curva). La acumulación de estos factores alcanzó o superó los criterios de riesgo de descarrilamiento (ratio Y/Q > 0,8).",
+ "causas_sistemicas": "Falta de prohibición efectiva del uso exclusivo del freno dinámico en zonas con velocidad ≤40 km/h y pendientes pronunciadas; ausencia de registro de la intensidad del frenado dinámico en el sistema de registro a bordo de la locomotora; pérdida de elementos clave del lugar del accidente (gancho de acoplamiento, mangueras neumáticas) sin registro fotográfico ni documental previo a la llegada del OI, contraviniendo el artículo 8 del Real Decreto de 16 de enero de 2007; posible alineación de vía con separación superior a la nominal (1448 mm frente a 1435 mm).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye dos entregables de la empresa Mastéris como anexos. Las partes interesadas (SNCB e Infrabel) formularon observaciones sobre la metodología y resultados de las simulaciones.",
+ "fecha": "2019-07-11",
+ "titulo_erail": "Train derailment, 11-07-19, Liège-Guillemins (Belgium)",
+ "ubicacion_erail": "Liège-Guillemins",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6243785,
+ "lng": 5.5665643,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liège-Guillemins",
+ "estacion": "Liège-Guillemins"
+}

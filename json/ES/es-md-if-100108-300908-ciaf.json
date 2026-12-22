@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-100108-300908-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-100108-300908-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0001/2008",
+ "titulo": "Arrollamiento de un ciclista en paso a nivel de Alcolea de Córdoba por tren de mercancías 57361",
+ "fecha_suceso": "2008-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Alcolea de Córdoba",
+  "provincia": "Córdoba",
+  "pk": "429,825",
+  "linea": "400 Alcázar de San Juan-Cádiz",
+  "texto": "Paso a nivel clase C con semibarreras enclavadas (SBE), señalización acústica y luminosa, en el trayecto Alcolea de Córdoba-Los Cansinos"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 10 de enero de 2008 a las 15:26 h, el tren de mercancías 57361 de Renfe Operadora arrolló a un ciclista en el paso a nivel clase C de la estación de Alcolea de Córdoba (PK 429,825, línea 400 Alcázar de San Juan-Cádiz). La víctima cruzó el paso a nivel cuando las semibarreras estaban abatidas, sorteando la prohibición adecuadamente señalizada. El maquinista percibió un golpe lateral en la locomotora y tras detenerse comprobó que había sangre en el estribo izquierdo. El paso a nivel presenta un alto momento de circulación (8.776 vehículos/día) y ya está prevista su supresión.",
+ "causa_directa": "El accidente tuvo su origen en el intento de la víctima de cruzar el paso a nivel en el momento en que estaba prohibido y la prohibición adecuadamente señalizada, sorteando las semibarreras abatidas.",
+ "causas_sistemicas": "El paso a nivel presenta un elevado momento de circulación (8.776 vehículos/día), muy superior al límite de 1.500 vehículos/día fijado para la supresión de pasos a nivel según la Orden Ministerial de 2 de agosto de 2001, lo que indica una infraestructura de riesgo persistente.",
+ "recomendaciones": [
+  "Se propone estudiar la supresión del paso a nivel de esta localidad que presenta un alto momento de circulación (8.776 vehículos/día). Puesto que en la Base de Datos de Pasos a Nivel de la DGF se recoge la intención de suprimir este paso, se recomienda agilizar dicha actuación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-01-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

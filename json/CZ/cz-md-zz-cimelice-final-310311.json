@@ -1,0 +1,51 @@
+{
+ "id": "cz-md-zz-cimelice-final-310311",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Cimelice_final-310311.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-864/2011/DI",
+ "titulo": "Lesión de un pasajero al bajarse del tren regional Os 7905 en la estación de Čimelice (línea Zdice – Protivín)",
+ "fecha_suceso": "2011-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Čimelice",
+  "provincia": null,
+  "pk": "38,200",
+  "linea": "Zdice – Protivín",
+  "texto": "Estación de Čimelice, vía 1 de estación, línea principal entre las estaciones de Zdice y Protivín, pk 38,200"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 31 de marzo de 2011, durante el desembarque de pasajeros en la estación de Čimelice, el brazo de un pasajero quedó atrapado en las puertas del tren regional Os 7905. El tren arrastró al pasajero aproximadamente 15 metros antes de que se detuviera, causándole una lesión grave. La causa directa fue el cierre de las puertas mientras aún estaba en curso el desembarque. Se detectaron deficientes procedimientos de seguridad previos a la salida y falta de un sistema fiable de detección de cierre completo de las puertas en los automotores clase 842.",
+ "causa_directa": "Cierre de las puertas de acceso del vehículo en el momento en que aún estaba en curso el desembarque de un pasajero del tren en el lugar destinado a tal fin.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del transportista por parte del jefe de tren (comprobación insuficiente del fin del desembarque). Falta de equipamiento de los automotores clase 842 con un dispositivo que controle de forma fiable el cierre completo de las puertas en toda su anchura. El transportista České dráhy no estableció en sus procedimientos tecnológicos la obligación del maquinista de comprobar visualmente el cierre de todas las puertas antes de poner el tren en movimiento cuando las puertas no están equipadas con un dispositivo fiable de detección de cierre completo.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: establecer el valor límite de holgura entre las juntas de goma comprimidas del marco de las puertas de acceso y las puertas de acceso de la HDV serie 842 para minimizar la posibilidad de atrapamiento de extremidades de personas.",
+  "A České dráhy, a. s.: incorporar al sistema de niveles de mantenimiento inferiores de la HDV serie 842 la comprobación periódica de la holgura límite entre las juntas de goma y las puertas de acceso.",
+  "A České dráhy, a. s.: completar el circuito de comprobación del cierre de las puertas de acceso de la HDV serie 842 con un dispositivo que compruebe de forma fiable el cierre completo de las puertas a lo largo de toda su longitud.",
+  "A České dráhy, a. s.: modificar el mando interior de las puertas de acceso de la HDV serie 842 para impedir el cierre neumático cuando el conmutador S131/S132 esté en posición «OL» o «OP», evitando el cierre no deseado por activación accidental del pasajero.",
+  "A České dráhy, a. s.: completar el circuito de puesta en marcha de la HDV serie 842 con un dispositivo que bloquee la marcha cuando se indique cierre incompleto de las puertas.",
+  "A České dráhy, a. s.: incorporar a los procedimientos tecnológicos de todos los DKV la obligación del conductor de comprobar visualmente a lo largo de la composición el cierre de todas las puertas y la finalización segura del embarque/desembarque antes de la salida, en vehículos sin dispositivo fiable de detección de cierre completo.",
+  "A Drážní úřad (autoridad ferroviaria): adoptar una medida propia que garantice la implementación de las recomendaciones anteriores también por parte de otros operadores checos que utilicen la HDV serie 842."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4703782,
+ "lng": 14.0766916,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čimelice",
+ "estacion": "Čimelice"
+}

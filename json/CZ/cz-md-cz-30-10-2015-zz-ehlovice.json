@@ -1,0 +1,51 @@
+{
+ "id": "cz-md-cz-30-10-2015-zz-ehlovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2015/CZ 30.10.2015 ZZ Å˜ehlovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3500/2015/DI",
+ "titulo": "Circulación no autorizada del tren Nex 163602 más allá de la señal L2 en Řehlovice y colisión con el tren Pn 59040",
+ "fecha_suceso": "2015-10-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Řehlovice",
+  "provincia": null,
+  "pk": "7,356",
+  "linea": "entre las estaciones de Řehlovice y Úpořiny",
+  "texto": "Vía de estación n.º 2, señal de salida L2, pk 7,356; colisión y descarrilamiento en pk 12,320, vía de trazado n.º 2 entre las estaciones de Řehlovice y Úpořiny"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC)",
+  "UNIPETROL DOPRAVA, s. r. o.",
+  "SD - Kolejová doprava, a. s."
+ ],
+ "resumen": "El 30 de octubre de 2015 a las 4:57 h, el tren de mercancías Nex 163602 superó de forma no autorizada la señal de salida L2 de la estación de Řehlovice en posición de prohibición de circulación («Alto»). Posteriormente colisionó con el tren de mercancías Pn 59040 en el pk 12,320, en la vía de trazado n.º 2 entre las estaciones de Řehlovice y Úpořiny, descarrilando 4 vagones de este último. El suceso dejó un fallecido (el maquinista del tren Nex 163602) y daños materiales por un total de 20 837 339 Kč.",
+ "causa_directa": "Circulación no autorizada del tren Nex 163602 más allá de la señal de salida L2 con la señal «Alto» en la estación de Řehlovice.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que, ante un error del maquinista, hubieran impedido mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal de prohibición. Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del transportista por parte del maquinista del tren Nex 163602.",
+ "recomendaciones": [
+  "A SŽDC: Mediante la evaluación de los registros de los dispositivos ReDat, crear condiciones que permitan a todos los transportistas realizar una actividad de control más eficaz sobre los maquinistas centrada en la comprobación de la prueba de comunicación radiofónica según la norma interna SŽDC Z11.",
+  "A SŽDC: Tratar las deficiencias detectadas en la comprobación de la prueba de comunicación radiofónica con los transportistas correspondientes y exigir sistemáticamente el cumplimiento de las normas vinculantes del gestor de la infraestructura.",
+  "A SŽDC: Elaborar procedimientos tecnológicos para el caso en que el jefe de estación detecte la pérdida de la comunicación radiofónica con el maquinista.",
+  "A UNIPETROL DOPRAVA, s. r. o.: Reevaluar el sistema de control existente para aumentar permanentemente la actividad de control sobre los maquinistas relativa a la realización de la prueba de comunicación radiofónica según la norma SŽDC Z11.",
+  "A UNIPETROL DOPRAVA, s. r. o.: Establecer la comprobación de la funcionalidad de la comunicación radiofónica a través del teléfono móvil asignado antes de cada circulación de tren.",
+  "A la Autoridad Ferroviaria (Drážní úřad): Adoptar una medida propia encaminada a la realización de las recomendaciones anteriores también respecto de los demás gestores de infraestructura y transportistas de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-10-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6126978,
+ "lng": 13.9548583,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Řehlovice",
+ "estacion": "Řehlovice"
+}

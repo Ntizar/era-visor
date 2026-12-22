@@ -1,0 +1,45 @@
+{
+ "id": "cz-3344",
+ "pais": "CZ",
+ "erail_id": "CZ-3344",
+ "md_es": "md-es/CZ/2014/04.02.2014 ZZ_Jindrichov_ve_Slezsku.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-373/2014/DI",
+ "titulo": "Colisión del tren Sp 1661 con tres árboles caídos y posterior descarrilamiento entre Jindřichov ve Slezsku st. hr. y su estación",
+ "fecha_suceso": "2014-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Jindřichov ve Slezsku",
+  "provincia": null,
+  "pk": "25,155",
+  "linea": null,
+  "texto": "Vía de tráfico ferroviaria entre Jindřichov ve Slezsku st. hr. y la estación ferroviaria Jindřichov ve Slezsku, ferrocarril categoría estatal"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Sp 1661 colisionó con un obstáculo en la vía —tres árboles (robles) caídos— entre Jindřichov ve Slezsku st. hr. y la estación ferroviaria Jindřichov ve Slezsku, con posterior descarrilamiento. El suceso ocurrió el 4 de febrero de 2014 a las 6:28 h, en condiciones meteorológicas de viento fuerte a tempestuoso. No hubo heridos; los daños materiales ascendieron a 1 220 232 Kč.",
+ "causa_directa": "Infracción del perfil de circulación de la vía por un obstáculo originado por la caída de tres árboles (robles) situados en el perímetro de la vía a distancias de impacto del eje de la vía.",
+ "causas_sistemicas": "No eliminación de la fuente de peligro (tres robles crecidos a distancia de impacto del eje de la vía). No evaluación de los árboles crecidos en la franja de protección de la vía como fuente de peligro para la explotación segura del ferrocarril. El gestor de infraestructura SŽDC no consideró estos árboles como riesgo y no adoptó medidas para su eliminación, explotando la vía conscientemente con el riesgo de posible caída sobre ella.",
+ "recomendaciones": [
+  "Al Ministerio de Transporte de la República Checa, en colaboración con la Autoridad Ferroviaria: iniciar la modificación del § 8 apartado 2 de la Ley n.º 114/1992 Sb., de protección de la naturaleza y el paisaje, para que la tala de árboles en la franja de protección de la vía cuya altura aumentada en 2,5 m sea igual o mayor que la distancia al eje de la vía exterior no requiera autorización de los órganos de protección de la naturaleza, bastando notificación escrita con al menos 15 días de antelación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-02-04",
+ "titulo_erail": "Trains collision with an obstacle, 04/02/2014, Open line between Jindrichov ve Slezsku state border and Jindrichov ve Slezsku stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Jindrichov ve Slezsku state border and Jindrichov ve Slezsku stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2485783,
+ "lng": 17.5385423,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jindřichov ve Slezsku",
+ "estacion": "Jindřichov ve Slezsku"
+}

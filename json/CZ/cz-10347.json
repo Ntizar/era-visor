@@ -1,0 +1,40 @@
+{
+ "id": "cz-10347",
+ "pais": "CZ",
+ "erail_id": "CZ-10347",
+ "md_es": "md-es/CZ/2022/CZ-10347 - ZZ_Final_report_Brno-Malomerice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4280/2022/DI",
+ "titulo": "Descarrilamiento de 3 vehículos del tren de mercancías Nex 60310 en el desvío n.º 48a de la estación Brno-Maloměřice",
+ "fecha_suceso": "2022-12-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brno-Maloměřice",
+  "provincia": null,
+  "pk": "2,838",
+  "linea": null,
+  "texto": "Vía ferroviaria de categoría de ámbito nacional, estación ferroviaria Brno-Maloměřice, desvío n.º 48a, pk 2,838"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace (gestor de infraestructura)",
+  "ČD Cargo, a. s. (transportista)"
+ ],
+ "resumen": "El 8 de diciembre de 2022 a las 2:15 h, durante la circulación del tren de mercancías Nex 60310 operado por ČD Cargo, se produjo el descarrilamiento de 3 vehículos ferroviarios al pasar por el desvío n.º 48a de la estación de Brno-Maloměřice. La causa fue la rotura del gancho de bloqueo y el desprendimiento de la aguja no asegurada del desvío desde el raíl de soporte (circulación en horquilla). No hubo daños personales; el daño material total ascendió a 6 558 249 Kč.",
+ "causa_directa": "Rotura del gancho de cierre y desprendimiento de la lengüeta de aguja no sujeta del desvío n.º 48a desde el carril de apoyo durante la circulación del tren Nex 60310 (circulación en horquilla).",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (autoridad nacional de seguridad): resolver, en colaboración con el fabricante de cierres de mordaza (AŽD Praha), el fabricante de agujas (DT – Výhybkárna a strojírna) y los gestores de agujas de cruzamiento con cierres de mordaza, la cuestión de los contactos repetidos y no deseados y anormales de los ganchos de bloqueo con otros componentes de la aguja (el raíl de soporte), y eliminar definitivamente dichos contactos para prevenir la tensión no deseada de estos ganchos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Hallazgo complementario: la locomotora 363.247-8 que encabezaba el tren Nex 60310 no estaba equipada con los medios técnicos necesarios para ejecutar la orden de parada automática en la red GSM-R. Antecedente similar: descarrilamiento en la estación de Kolín (7.9.2018) por rotura de gancho de enganche en desvío n.º 169a. El gestor SŽ ordenó inspección extraordinaria de todos los ganchos de cierre fundidos en agujas de cruce y sustitución por versión forjada antes de finales de 2024.",
+ "fecha": "2022-12-08",
+ "titulo_erail": "Train derailment, 08-12-22, Brno-Maloměřice station (Czech Republic) ",
+ "ubicacion_erail": "Brno-Maloměřice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

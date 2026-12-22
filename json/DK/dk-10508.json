@@ -1,0 +1,42 @@
+{
+ "id": "dk-10508",
+ "pais": "DK",
+ "erail_id": "DK-10508",
+ "md_es": "md-es/DK/2023/dk-10508 - summary 2023-609.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-609",
+ "titulo": "Atropellamiento de una persona en el paso a nivel 115 al sur de la estación de Køge, Dinamarca",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Køge",
+  "provincia": null,
+  "pk": null,
+  "linea": "Næstved–Copenhagen H.",
+  "texto": "Paso a nivel 115, al sur de la estación de Køge, paso asegurado automáticamente con barreras completas"
+ },
+ "entidades": [
+  "Banedanmark"
+ ],
+ "resumen": "Un tren regional con destino desde Næstved hacia Copenhagen H. atropelló a una persona en el paso a nivel 115, situado al sur de la estación de Køge en infraestructura de Banedanmark. La persona falleció como consecuencia de la colisión. El tren circulaba a 54 km/h poco antes del paso a nivel, que estaba asegurado con barreras completas. El maquinista se percató de la presencia de la persona justo antes de pasar el paso a nivel y frenó de inmediato, pero la colisión era inevitable.",
+ "causa_directa": "La persona fallecida cruzó intencionadamente las barreras del paso a nivel. Se encontraba bajo los efectos del alcohol y probablemente llevaba auriculares en los oídos.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-12-09",
+ "titulo_erail": "Level crossing accident, 9/12/2023, Køge, levelcrossing 115",
+ "ubicacion_erail": "Køge, levelcrossing 115",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4579813,
+ "lng": 12.186418,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Køge",
+ "estacion": "Køge"
+}

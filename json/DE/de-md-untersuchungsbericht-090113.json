@@ -1,0 +1,51 @@
+{
+ "id": "de-md-untersuchungsbericht-090113",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht-090113.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2013-01/00028",
+ "titulo": "Colisión entre tren regional y coche en paso a nivel con vigilante en Espelkamp-Gestreringen, línea 2982",
+ "fecha_suceso": "2013-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Espelkamp",
+  "provincia": "Renania del Norte-Westfalia",
+  "pk": "23,873",
+  "linea": "VzG 2982 (tramo Espelkamp – Lübbecke (Westf.))",
+  "texto": "Paso a nivel km 23,873 en Gestringer Straße, distrito de Gestringen, Espelkamp, asegurado por vigilante con cinta de delimitación"
+ },
+ "entidades": [
+  "KEOLIS Deutschland GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 09.01.2013 sobre las 17:14 h, el tren regional DPN 90217 (operador KEOLIS Deutschland GmbH) que circulaba a unos 80 km/h entre Rahden y Bielefeld colisionó con un coche particular que atravesó la cinta de señalización del paso a nivel km 23,873 en Espelkamp, custodiado por vigilantes. El coche fue lanzado y quedó volcado junto al contenedor del personal de guardia. Falleció una ocupante trasera del coche y otras dos personas resultaron gravemente heridas. Los daños materiales se estimaron en aproximadamente 170.000 euros.",
+ "causa_directa": "La conductora del coche atravesó el paso a nivel a pesar de que este estaba asegurado por el vigilante mediante cinta de delimitación y una lámpara de luz roja para el paso del tren.",
+ "causas_sistemicas": "La falta de iluminación propia del paso a nivel, combinada con el contraluz de los vehículos, dificultó enormemente la visibilidad de los medios auxiliares (cinta de advertencia no reflectante) y de los vigilantes. Las señales luminosas averiadas de la instalación de protección no estaban cubiertas conforme a la Comunicación Técnica, lo que pudo inducir a error al conductor. La ropa de los vigilantes (solo chaleco reflectante) no cumplía los estándares de visibilidad nocturna recomendados (clase 3 DIN EN 471). La ausencia de cobertura uniforme de las señales luminosas no válidas generaba confusión sobre el estado real de la instalación.",
+ "recomendaciones": [
+  "Las señales de los agentes para detener el tráfico vial deberían seguir siendo válidas incluso después de la instalación de los dispositivos auxiliares; concretar en la Norma 456 (Ril 456) — Destinatario: Empresa de infraestructura ferroviaria",
+  "Identificar el riesgo de actuación errónea del agente durante paradas largas de BÜSA con protección manual y establecer definitivamente la duración máxima aceptable — Destinatario: Empresa de infraestructura ferroviaria",
+  "Coordinarse con las autoridades de tráfico en caso de paradas planificadas o de larga duración de BÜSA — Destinatario: Empresa de infraestructura ferroviaria",
+  "Emplear con mayor frecuencia sistemas de barreras móviles con señales luminosas (TH BÜP) y adaptar las normas sobre emisión de señales — Destinatario: Empresa de infraestructura ferroviaria",
+  "Los agentes deberían llevar ropa de señalización clase 3 como mínimo (chaleco y pantalón) — Destinatario: Empresa de infraestructura ferroviaria; Empresa de protección",
+  "La cobertura de señales luminosas no válidas debería realizarse de manera uniforme exclusivamente con medios conforme a la Comunicación Técnica y mejorar la visibilidad de los dispositivos auxiliares — Destinatario: Empresa de infraestructura ferroviaria",
+  "Emplear con mayor frecuencia dispositivos de iluminación móviles durante horas de oscuridad en paradas largas de BÜSA — Destinatario: Empresa de infraestructura ferroviaria"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3786947,
+ "lng": 8.6132708,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Espelkamp",
+ "estacion": "Espelkamp"
+}

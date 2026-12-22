@@ -1,0 +1,38 @@
+{
+ "id": "hu-4280",
+ "pais": "HU",
+ "erail_id": "HU-4280",
+ "md_es": "md-es/HU/2014/HU 16.09.2014 2014-0949-5_ZJ_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0949-5",
+ "titulo": "Incendio en automotora 414 012 del tren 2354 por sobrecalentamiento de bobina de suavizado-atenuación en Sződ-Sződliget",
+ "fecha_suceso": "2014-09-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Parada de Sződ-Sződliget",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest-Nyugati pályaudvar – Vác",
+  "texto": "Tramo Budapest-Nyugati – Vác, parada de Sződ-Sződliget"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "La automotora 414 012 psz. que remolcaba el tren regional de viajeros n.º 2354 en el tramo Budapest-Nyugati – Vác se incendió en la parada de Sződ-Sződliget a las 13:50. El revisor jefe detectó humo y olor a quemado antes de la parada de Felsőgöd e informó al maquinista, quien atribuyó los síntomas a un posible fallo de frenos y continuó la marcha. En Sződ-Sződliget el maquinista constató llamas saliendo de la caja de la bobina de suavizado-atenuación y extinguió el fuego con extintores de polvo. No hubo lesionados; la vía derecha entre Göd y Vác fue excluida del servicio durante unas cuatro horas.",
+ "causa_directa": "Refrigeración insuficiente de la bobina de suavizado-atenuación debida al desplazamiento de láminas aislantes de baquelita que redujeron la sección del conducto de aire interior, provocando el sobrecalentamiento del arrollamiento y su consiguiente incendio.",
+ "causas_sistemicas": "Las 8 láminas superiores de baquelita no disponían de taladro orientador ni estaban fijadas a una barra guía, lo que permitía su desplazamiento ante la disminución de la fuerza de apriete de las carcasas. Previamente, en noviembre de 2013, se había investigado un incendio similar causado por una bobina de atenuación (suceso 2013-0958-5). El maquinista no reconoció la gravedad de los síntomas comunicados por el revisor jefe (humo y olor a quemado), atribuyéndolos erróneamente a un fallo de frenos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-09-16",
+ "titulo_erail": "Fire in RS, 16-09-14, Szodliget (Hungary)",
+ "ubicacion_erail": "Szodliget",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "si-md-si-10877-final-report-postaja-se-ana-20-9-2018-era",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2018/si-10877 - final report, postaja sežana, 20. 9. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-28/2018/4",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 93724 en el desvío n.º 49 de la estación de Sežana, Eslovenia",
+ "fecha_suceso": "2018-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sežana",
+  "provincia": null,
+  "pk": "679.887,7",
+  "linea": "frontera estatal Sežana – Hodoš frontera estatal (red Ferrocarriles Eslovenos)",
+  "texto": "Desvío n.º 49 de la estación de Sežana, sentido Villa Opicina hacia vía n.º 14"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura d.o.o.",
+  "SŽ-VIT d.o.o.",
+  "SŽ-Tovorni promet d.o.o."
+ ],
+ "resumen": "El 20 de septiembre de 2018 a las 13:58, el tren internacional de mercancías n.º 93724, formado por la locomotora 363-031 y 20 vagones vacíos, descarriló al entrar en la vía n.º 14 de la estación de Sežana a través del desvío n.º 49. La rueda izquierda del primer eje de la locomotora montó sobre la punta de aguja derecha excesivamente desgastada, provocando el descarrilamiento tras recorrer 9,1 m. El tren provenía de Villa Opicina (Italia) con destino Hungría. No hubo víctimas mortales ni heridos graves.",
+ "causa_directa": "Estado excepcionalmente deficiente de la punta de aguja derecha del desvío n.º 49, que estaba muy desgastada en una longitud de 2,5 metros desde la punta de la aguja.",
+ "causas_sistemicas": "La aguja llevaba en servicio desde 1973 (45 años) sin ser sustituida, con una estabilidad deteriorada por las cargas pese al mantenimiento regular. La inversión en modernización de la infraestructura no ha seguido el ritmo creciente del tráfico. Las agujas UIC 49E con radio pequeño se desgastan rápidamente y ya no garantizan la seguridad con el volumen actual de tráfico. Además, la doble curva en «S» inmediatamente antes del desvío aumenta la resistencia a la marcha y exige mayor fuerza de tracción.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura d.o.o.: establecer un registro de desvíos de riesgo y un plan de inspección adaptado al tiempo de explotación y masa de mercancías transportadas; en desvíos más antiguos y cargados, inspecciones más frecuentes.",
+  "A SŽ-Infrastruktura d.o.o.: elaborar valores límite de desgaste para los distintos elementos del desvío, haciendo hincapié en el desgaste de las puntas de aguja de desviación.",
+  "A SŽ-VIT d.o.o. (operador de tracción): durante la formación de maquinistas, prestar mayor atención a la dinámica de marcha de la locomotora serie 363 a través de zonas de desvíos, dado que sus características de tracción son extremadamente desfavorables para circular sobre desvíos con radio pequeño y peralte curvilíneo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-09-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7040261,
+ "lng": 13.8633621,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sežana",
+ "estacion": "Sežana"
+}

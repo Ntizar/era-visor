@@ -1,0 +1,52 @@
+{
+ "id": "uk-749",
+ "pais": "GB",
+ "erail_id": "UK-749",
+ "md_es": "md-es/UK/2009/091119_R312009_EdenValleyLoop_04072009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "31/2009",
+ "titulo": "Puertas de contenedor golpean trenes de pasajeros, estación de Penrith y Bucle del Valle de Eden, Cumbria",
+ "fecha_suceso": "2009-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Penrith",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Línea Principal de la Costa Oeste",
+  "texto": "Estación de Penrith (51 millas desde Lancaster) y Bucle del Valle de Eden (48 millas desde Lancaster), vía descendente hacia Carlisle"
+ },
+ "entidades": [
+  "Direct Rail Services",
+  "Network Rail",
+  "Virgin Trains",
+  "TransPennine Express",
+  "Eddie Stobart Ltd",
+  "W H Malcolm",
+  "DB Schenker"
+ ],
+ "resumen": "El 4 de julio de 2009, dos puertas de contenedores vacíos de lona de 45 pies se abrieron en el tren de mercancías 4M16 de DRS, probablemente por acción delictiva mientras el tren estaba detenido en la Y «A». Las puertas golpearon tres trenes de pasajeros en la Línea Principal de la Costa Oeste: un TransPennine Express clase 185 en la estación de Penrith, un Virgin Trains Pendolino clase 390 y un Virgin Trains Super Voyager clase 221 en el Bucle del Valle de Eden. No hubo víctimas, pero los tres trenes sufrieron daños en carrocería, puertas y otros elementos. El maquinista identificó las puertas abiertas tras recibir informes de sonidos de rozamiento de otros maquinistas.",
+ "causa_directa": "Las puertas de dos contenedores se abrieron sin que esto hubiera sido identificado, probablemente como resultado de una acción criminal que interfirió con las puertas cerradas y precintadas durante una parada del tren en la Y «A».",
+ "causas_sistemicas": "Uso de precintos ligeros y desechables fáciles de retirar; ausencia de sujeción física en vagones IKA que impida que puertas abiertas sobresalgan fuera de la carga gaugé; inexistencia de Railway Group Standards sobre seguridad de contenedores y garantía de que las puertas no giren fuera de la carga gaugé.",
+ "recomendaciones": [
+  "Direct Rail Services y DB Schenker deben revisar sus medidas de control existentes para asegurar las puertas de los contenedores, y considerar si precintos más resistentes, como precintos de seguridad de uso pesado, reducirían el riesgo de vandalismo y apertura fuera de la carga gaugé.",
+  "Las Empresas Operadoras de Mercancías deben investigar e implementar, cuando sea razonablemente practicable, medidas para que las puertas de contenedores abiertas no puedan girar fuera de la carga gaugé.",
+  "Las Empresas Operadoras de Mercancías deben modificar sus especificaciones para futuras construcciones de vagones de contenedores a fin de incluir medidas que impidan que las puertas de contenedores abiertas giren fuera de la carga gaugé."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-07-04",
+ "titulo_erail": "Other, 04/07/2009, Eden Valley, south of Carlisle on West Coast mainline (United Kingdom)",
+ "ubicacion_erail": "Eden Valley, south of Carlisle on West Coast mainline",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.6619974,
+ "lng": -2.7588031,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Penrith (North Lakes)",
+ "estacion": "Penrith (North Lakes)"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b2-2010r-report-25022010",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B2_2010R_Report_25022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B2/2010R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Pori (Tattaritie), Finlandia",
+ "fecha_suceso": "2010-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Mäntyluoto–Pori",
+  "texto": "Paso a nivel sin vigilancia donde Tattaritie cruza la línea férrea Mäntyluoto–Pori, Pori"
+ },
+ "entidades": [
+  "Agencia Ferroviaria"
+ ],
+ "resumen": "El 25 de febrero de 2010 a las 12:42 se produjo un accidente en el paso a nivel sin vigilancia de Tattaritie, en la línea Mäntyluoto–Pori (Pori, Finlandia). Un automóvil no se detuvo en el paso a nivel y fue embistido por un tren de mercancías, quedando enganchado en la locomotora y arrastrado 304 metros. El conductor murió inmediatamente y un pasajero falleció posteriormente en el hospital. La causa fue que el conductor del automóvil detectó el tren demasiado tarde.",
+ "causa_directa": "El conductor del automóvil detectó el tren demasiado tarde y no llegó a detenerse ni a evitar el accidente de otra manera.",
+ "causas_sistemicas": "El paso a nivel era conocido para el conductor, lo que reduce la precaución; el paso a nivel no disponía de dispositivos de aviso ni de plataforma de espera adecuada; la pendiente de acceso era pronunciada y el pavimento resbaladizo; el automóvil tenía neumáticos de verano; en un tramo de 30 m había un paso a nivel y dos cruces con obligación de ceder el paso.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Tattari y construir una conexión viaria alternativa para la zona residencial a través de un paso a nivel vigilado cercano.",
+  "Reiteración de la recomendación S211 (informes B1/2005R y B1/2009R): desarrollar las instrucciones de avisos de emergencia para que, además de la notificación al centro de regulación de tráfico, se llame directamente al número de emergencia general desde el lugar del accidente cuando se requiera ayuda urgente de los servicios de rescate."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

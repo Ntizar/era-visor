@@ -1,0 +1,46 @@
+{
+ "id": "at-1102",
+ "pais": "AT",
+ "erail_id": "AT-1102",
+ "md_es": "md-es/AT/2008/2008-09-06_Entgleisung_Z_40667_Rosenbach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.109-II/BAV/UUB/SCH/2009",
+ "titulo": "Descarrilamiento del tren 40667 el 6 de septiembre de 2008 en la estación de Rosenbach (Austria)",
+ "fecha_suceso": "2008-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rosenbach",
+  "provincia": null,
+  "pk": "22,100",
+  "linea": null,
+  "texto": "Curva de radio 248 m en la zona de entrada a la estación de Rosenbach, tramo de velocidad reducida desde km 22,100 con 30 km/h"
+ },
+ "entidades": [
+  "ÖBB (gestor de infraestructura)"
+ ],
+ "resumen": "El tren de mercancías Z 40667 descarriló un vagón portador (4371 437 8 391-2) al pasar por una curva de radio 248 m en la zona de entrada de la estación de Rosenbach. El descarrilamiento se produjo en un tramo de velocidad reducida a 30 km/h (frente a los 60 km/h habituales), con una sobreelevación de vía de 138 mm y valores de torsión de vía de hasta 3,81 mm/m sobre base de 9 m. La causa fue la interacción de la geometría de la vía (torsión elevada sin medidas adicionales de lubricación), una diferencia de presión de rueda preexistente en el eje delantero del vagón, y la descarga de las ruedas exteriores debida a la baja velocidad en la curva.",
+ "causa_directa": "Interacción de varias circunstancias: geometría de la vía con torsión de hasta 3,81 mm/m (sin medidas adicionales conforme a ERRI B55 RP8), diferencia de presión de rueda preexistente con menor carga en la rueda exterior a la curva del eje delantero del vagón, y descarga de ruedas exteriores causada por la sobreelevación de 138 mm combinada con la velocidad reducida de 30 km/h en la curva.",
+ "causas_sistemicas": "Los umbrales de intervención inmediata para torsión de vía en el plan de mantenimiento DB IS 2 (4 mm/m) son superiores al límite de torsión admisible del vehículo según ERRI B55 RP8 (3,7 mm/m), lo que permite valores de vía que exceden la capacidad del material rodante. Ausencia de medidas adicionales como lubricación fija de flancos de pestañas de rueda en la curva. Las reducciones de velocidad en curvas con sobreelevación generan condiciones desfavorables para la estabilidad al descarrilamiento.",
+ "recomendaciones": [
+  "Revisar o adaptar los valores límite de los umbrales de intervención inmediata para torsión de vía en el plan de mantenimiento DB IS 2 del gestor de infraestructura, alineándolos con los límites de torsión para vehículos europeos conforme a ERRI B55 RP8 (3,7 mm/m). Destinatario: empresa ferroviaria / gestor de infraestructura.",
+  "Elaborar un catálogo de medidas que establezca la reducción máxima admisible de velocidad prescriptible en curvas y curvas de transición debido a la sobreelevación realmente existente, evitando reducciones de velocidad que generen falta de aceleración lateral libre. Destinatario: empresa ferroviaria / gestor de infraestructura.",
+  "Incluir la torsión del vehículo como parámetro necesario en las normas europeas de mantenimiento, evaluando desde qué antigüedad, en qué intervalos y con qué método debe verificarse la torsión real del vehículo en talleres. Destinatario: ERA."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-09-06",
+ "titulo_erail": "Train derailment, 06/09/2008, ÖBB-Strecke 22202 von Villach Süd Gvbf nach Staatsgrenze nächst Rosenbach (Jesenice). // ÖBB-Line 22202 from station Villach Süd Gvbf to Boarder near Rosenbach (Jesenice - SI). (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 22202 von Villach Süd Gvbf nach Staatsgrenze nächst Rosenbach (Jesenice). // ÖBB-Line 22202 from station Villach Süd Gvbf to Boarder near Rosenbach (Jesenice - SI).",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5305523,
+ "lng": 14.0350293,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rosenbach",
+ "estacion": "Rosenbach"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-31-01-2012-20120131-knallertk-rer-dr-bt-i-en-overk-rsel-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2012/DK 31.01.2012 20120131 KnallertkÃ¸rer drÃ¦bt i en overkÃ¸rsel 11 Sejstrup.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-2012-44",
+ "titulo": "Conductor de ciclomotor muerto atropellado por tren en paso a nivel 11 (Kirkevej) en Sejstrup, Dinamarca",
+ "fecha_suceso": "2012-01-31",
+ "tipo_informe": "otro",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sejstrup",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bramming - Frontera de Tønder (línea TIB 30)",
+  "texto": "Paso a nivel 11 (Kirkevej), vía única"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El 31 de enero de 2012, el tren Arriva 7339 (Lint 2041) atropelló y mató a un conductor de ciclomotor en el paso a nivel 11 (Kirkevej) en Sejstrup. El tren se descarriló tras el impacto y los datos indicaban una velocidad de 79 km/h. La instalación del paso a nivel fue sometida a pruebas funcionales inmediatamente después del accidente sin detectarse avería alguna. La Comisión decidió no ampliar la investigación al no considerar que arrojaría información relevante para la seguridad ferroviaria.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación concluyó que investigaciones adicionales no conducirían a recomendaciones preventivas ni pondrían de manifiesto circunstancias de importancia significativa para la seguridad ferroviaria, y decidió cerrar el caso conforme al artículo 21q de la Ley de Ferrocarriles.",
+ "fecha": "2012-01-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4352736,
+ "lng": 8.7334211,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sejstrup",
+ "estacion": "Sejstrup"
+}

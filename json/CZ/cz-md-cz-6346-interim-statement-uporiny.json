@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-6346-interim-statement-uporiny",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2020/CZ-6346 - Interim_statement_Uporiny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-6346",
+ "titulo": "Descarrilamiento de 5 vehículos del tren de mercancías Pn 69071 en la estación de Úpořiny (República Checa)",
+ "fecha_suceso": "2020-09-26",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Úpořiny",
+  "provincia": null,
+  "pk": "13,764",
+  "linea": null,
+  "texto": "Vía ferroviaria categoría estatal, pk 13,764, estación ferroviaria de Úpořiny"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Dicr)"
+ ],
+ "resumen": "El 26 de septiembre de 2020, a las 8:35 h, se produjo el descarrilamiento de 5 vehículos del tren de mercancías núm. 69071 en la vía ferroviaria de categoría estatal, en la estación de Úpořiny, pk 13,764. La Inspección Ferroviaria checa está investigando las causas y circunstancias del suceso. Se ha realizado la inspección del lugar, análisis de datos del velocímetro, declaraciones de empleados y análisis de documentación del gestor de infraestructura y operador ferroviario. Actualmente se está preparando un borrador del informe de investigación.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso de la investigación (información intermedia). El ID del suceso es CZ-6346.",
+ "fecha": "2020-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6092524,
+ "lng": 13.8785093,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Úpořiny",
+ "estacion": "Úpořiny"
+}

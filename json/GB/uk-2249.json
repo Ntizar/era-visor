@@ -1,0 +1,45 @@
+{
+ "id": "uk-2249",
+ "pais": "GB",
+ "erail_id": "UK-2249",
+ "md_es": "md-es/UK/2013/140224_R042014_Athelney_21032013.md",
+ "modelo": "qwen4-max",
+ "expediente": "04/2014",
+ "titulo": "Accidente mortal en el paso a nivel de Athelney, cerca de Taunton, Somerset",
+ "fecha_suceso": "2013-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Somerset",
+  "pk": null,
+  "linea": "London Paddington–Taunton vía Newbury y Castle Cary (Up Athelney)",
+  "texto": "Paso a nivel automático de semibarreras de Athelney, a 134 millas 79 cadenas de London Paddington, unas 3 millas 4 cadenas al este de Cogload Junction; carretera pública sin clasificar desde Curload, cerca de Stoke St. Gregory"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western",
+  "RSSB",
+  "Oficina de Regulación Ferroviaria"
+ ],
+ "resumen": "Aproximadamente a las 06:23 hrs del jueves 21 de marzo de 2013, un automóvil circuló por detrás de las barreras bajadas del paso a nivel automático de semibarreras de Athelney, cerca de Taunton (Somerset), y entró en la trayectoria del tren 1A73 de First Great Western (05:46 hrs Exeter St. Davids–Paddington). El HST impactó contra el vehículo, un Peugeot 306, a casi 100 mph (161 km/h) y el conductor del automóvil, único ocupante, falleció. El paso a nivel había estado cerrado al tráfico rodado durante más tiempo de lo normal antes de la llegada del tren debido a trabajos de ingeniería previos que afectaron al funcionamiento automático. Es posible que el conductor creyera que el paso a nivel había fallado con las barreras cerradas o que el tren se hubiera retrasado; no contactó por teléfono con el operador de enclavamiento antes de pasar. Las luces y barreras funcionaban correctamente y no se halló relación entre el estado o la conducción del tren y el accidente.",
+ "causa_directa": "El conductor del automóvil circuló por detrás de las barreras cerradas sin esperar a que pasara un tren y a que las barreras se reabrieran, situándose en la trayectoria del tren que se aproximaba a gran velocidad.",
+ "causas_sistemicas": "El paso a nivel estuvo cerrado al tráfico rodado durante más tiempo de lo normal antes de la llegada del tren, debido a trabajos de ingeniería anteriores que habían afectado al funcionamiento automático del paso a nivel (incluida la liberación de señales con los circuitos de control desincronizados, que puede mantener el paso a nivel funcionando entre 240 y 480 segundos). Los tiempos de funcionamiento prolongados reducen la confianza de los usuarios en el sistema y favorecen la impaciencia y las infracciones; los umbrales británicos de 50 y 75 segundos no se basaron en estudios del comportamiento de los conductores. También se identificaron deficiencias en la presentación de los teléfonos de uso no urgente y en la ubicación de las líneas de detención peatonales en Athelney.",
+ "recomendaciones": [
+  "A Network Rail: reducir el riesgo derivado de los tiempos de funcionamiento extendidos de los pasos a nivel automáticos.",
+  "A Network Rail: modificar la ubicación de las líneas de detención peatonales en el paso a nivel de Athelney.",
+  "A Network Rail, en colaboración con RSSB: considerar medios de mejorar la presentación de los teléfonos en los pasos a nivel automáticos para uso no urgente.",
+  "A la Oficina de Regulación Ferroviaria: incorporar cualquier mejora resultante que sea razonablemente viable en la guía que publica sobre pasos a nivel."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El informe está publicado por la Rama de Investigación de Accidentes Ferroviarios (RAIB), Departamento de Transporte, febrero de 2014. El texto facilitado omite parte del cuerpo del informe (páginas intermedias), por lo que algunos detalles de factores causales y acciones adoptadas no están disponibles.",
+ "fecha": "2013-03-21",
+ "titulo_erail": "Level crossing accident, 21/03/2013, Athelney Level Crossing (United Kingdom)",
+ "ubicacion_erail": "Athelney Level Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-407",
+ "pais": "CZ",
+ "erail_id": "CZ-407",
+ "md_es": "md-es/CZ/2007/Investigation_report-01122007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-40/2007/DI",
+ "titulo": "Descarrilamiento de siete vagones del tren SuperCity n.º 507 entre el desvío Kyje y Praha-Běchovice, línea 501",
+ "fecha_suceso": "2007-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha-Běchovice",
+  "provincia": null,
+  "pk": "400,500",
+  "linea": "501 Česká Třebová – Praha-Libeň",
+  "texto": "Primera vía de la línea, en el pk 400,500 entre el desvío Kyje y la estación de ferrocarril de Praha-Běchovice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD, a. s."
+ ],
+ "resumen": "El 1 de diciembre de 2007 a las 11:50, el tren SuperCity n.º 507 (Pendolino) descarriló siete vagones en la primera vía de la línea 501 entre el desvío Kyje y Praha-Běchovice, en el pk 400,500. El descarrilamiento fue provocado por una fractura por fatiga del carril con grietas crecientes en la superficie y el borde rodante. No hubo fallecidos ni heridos. Los daños materiales ascendieron a 25 330 271 CZK. La circulación se interrumpió hasta el 2 de diciembre a las 21:30.",
+ "causa_directa": "Desarrollo de una fractura por fatiga del carril debido al crecimiento de las grietas inclinadas en la superficie y el borde rodante del carril.",
+ "causas_sistemicas": "Las medidas preventivas adoptadas por el operador (observación reforzada dos veces por semana del defecto detectado) resultaron insuficientes para garantizar la seguridad de la explotación. La clasificación del defecto como categoría «D» bajo régimen de observación reforzada pudo no ser la más adecuada dada la coincidencia de criterios técnicos de ambos institutos.",
+ "recomendaciones": [
+  "Dirigida a Správa železniční dopravní cesty, s. o.: verificar todo el proceso de cualificación de las pruebas no destructivas, incluida la formación y la evaluación independientes del personal de control.",
+  "Dirigida a Správa železniční dopravní cesty, s. o.: incorporar en los procedimientos de evaluación, la cualificación del personal de ensayo de defectos y los requisitos sobre los equipos, los requisitos de las Normas Europeas vigentes, incluidos los requisitos ISO 9001.",
+  "Dirigida a Správa železniční dopravní cesty, s. o.: prestar especial atención a la evaluación del impacto de la combinación de defectos detectados en función de las consecuencias para la seguridad del transporte ferroviario.",
+  "Dirigida a Správa železniční dopravní cesty, s. o.: establecer la vida útil máxima de las vías en relación con su tiempo de servicio y el tipo de esfuerzo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-12-01",
+ "titulo_erail": "Train derailment, 01/12/2007, Open line between odbocka Kyje and Praha-Bechovice (Czech Republic)",
+ "ubicacion_erail": "Open line between odbocka Kyje and Praha-Bechovice",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0822331,
+ "lng": 14.5979391,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Běchovice",
+ "estacion": "Praha-Běchovice"
+}

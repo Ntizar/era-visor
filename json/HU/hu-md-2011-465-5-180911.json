@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2011-465-5-180911",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-465-5-180911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-465-5",
+ "titulo": "Incidente ferroviario imprevisto por sobrepaso de señal y descarrilamiento de punto entre las estaciones de Sopron y Baumgarten",
+ "fecha_suceso": "2011-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Sopron",
+  "provincia": null,
+  "pk": "848+70",
+  "linea": "Línea ferroviaria nº 8 Győr-Sopron oh.",
+  "texto": "Vía nº 1 de la estación de Sopron, sentido hacia Baumgarten. Punto kilométrico 848+70, sobre el paso a nivel con barreras SR3."
+ },
+ "entidades": [
+  "GYSEV Zrt.",
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 18 de septiembre de 2011, el tren de mercancías internacional nº 47116 superó el semáforo de salida individual «V1» de la estación de Sopron que mostraba señal de prohibición de avance, descarrilando el punto de cruce nº 3/a y deteniéndose sobre un paso a nivel cerrado. En ese momento, el tren de locomotoras nº 85875 se aproximaba en sentido contrario; su maquinista aplicó el freno de emergencia al ver cambiar la señal a rojo. No hubo víctimas. El incidente se debió a que el maquinista no observó la señal por una distracción y a que el sistema de control de tren había sido cambiado al modo INDUSI, impidiendo la activación automática del frenado de emergencia.",
+ "causa_directa": "El maquinista del tren nº 47116 no observó la indicación del semáforo de salida individual «V1» de la estación de Sopron y no se detuvo ante la señal que mostraba indicación de prohibir el avance, factor humano agravado por la distracción causada por personas observadas junto a la vía.",
+ "causas_sistemicas": "El cambio previo del sistema de control de tren al modo INDUSI en la playa de maniobras de Sopron-Rendező impidió que el dispositivo de control de tren recibiera señales evaluables en la estación de Sopron (equipada con EVM), eliminando la posibilidad técnica de frenado automático tras el sobrepaso de señal en «Alto». Además, no existía regulación sobre dónde debía realizarse el cambio entre sistemas de control de tren. También se incumplió la condición normativa para cruces simultáneos de trenes en sentidos opuestos (ambos debían estar parados según horario). La asignación del tren nº 47116 a la vía nº I generó una distracción adicional al maquinista por la observación de personas en el andén.",
+ "recomendaciones": [
+  "BA2011-465-05-01: La KBSZ recomienda a la Autoridad Nacional de Tráfico que examine el Plan de Medidas elaborado por GYSEV Zrt. y colabore en su implementación para instalar vías equipadas con accesorios INDUSI e imanes en la estación de Sopron, garantizando el control de tren en todas las circunstancias y reduciendo las consecuencias de un posible sobrepaso de señal en «Alto».",
+  "BA2011-465-05-02: La KBSZ recomienda a la Autoridad Nacional de Tráfico que obligue a GYSEV Zrt. a regularizar, en los tramos con sistemas de control de tren diferentes, en qué direcciones y puntos deben realizarse las conmutaciones de los dispositivos de control de tren, teniendo en cuenta también los dispositivos de las locomotoras en circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6776567,
+ "lng": 16.5869139,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sopron",
+ "estacion": "Sopron"
+}

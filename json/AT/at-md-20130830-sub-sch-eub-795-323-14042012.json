@@ -1,0 +1,39 @@
+{
+ "id": "at-md-20130830-sub-sch-eub-795-323-14042012",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20130830_SUB_SCH_EUB_795.323_14042012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.323-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión entre un tren de mercancías y una maniobra en una estación de Austria el 14 de abril de 2012",
+ "fecha_suceso": "2012-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Austria",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación del gestor de infraestructura (IM) en Austria; la maniobra en empuje sobrepasó una señal principal que indicaba parada e invadió la ruta de entrada del tren de mercancías"
+ },
+ "entidades": [
+  "Bundesanstalt für Verkehr"
+ ],
+ "resumen": "El 14 de abril de 2012 se produjo una colisión entre un tren de mercancías y una maniobra de empuje con un tren de trabajos en una estación del gestor de infraestructura (IM) en Austria. La maniobra, realizada por personal de una empresa externa (EIU), sobrepasó una señal principal que indicaba parada e invadió la ruta de entrada del tren entrante. El tren de mercancías frenó de emergencia a unos 41 km/h pero impactó a la maniobra a unos 15 km/h. Se produjeron daños materiales considerables en vehículos e infraestructura (aprox. 530.000 € en total), sin víctimas personales.",
+ "causa_directa": "El sobrepaso de la señal de salida que indicaba parada por parte de la maniobra en empuje. Un conocimiento insuficiente del lugar por parte del personal de la EIU puede considerarse causal del accidente.",
+ "causas_sistemicas": "El personal de la EIU perdió el conocimiento del lugar al no haber realizado maniobras en la estación durante más de 12 meses. La readquisición del conocimiento del lugar se realizó el mismo día del servicio (13 de abril de 2012), lo que constituyó un nivel bajo de capacitación que no tuvo plenamente en cuenta el tamaño de la estación. Las disposiciones del Reglamento de explotación del IM no exigían que la formación fuera impartida por personal de la propia IM ni preveían inspecciones obligatorias suficientes.",
+ "recomendaciones": [
+  "A la NSA: La instrucción para la adquisición y readquisición del conocimiento de la zona por parte del personal de maniobras debería realizarse únicamente por parte de una empresa ferroviaria en colaboración con la empresa de infraestructura ferroviaria, garantizando que se tenga en cuenta el tamaño de la instalación y sus particularidades. Deben preverse obligatoriamente inspecciones y un turno de servicio bajo la dirección de personal con conocimiento de la zona de una empresa ferroviaria. Se recomienda revisar y adaptar las disposiciones del Reglamento de explotación del IM, Adenda 16, sobre el conocimiento de la zona del personal de maniobras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-04-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

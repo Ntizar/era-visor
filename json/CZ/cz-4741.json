@@ -1,0 +1,42 @@
+{
+ "id": "cz-4741",
+ "pais": "CZ",
+ "erail_id": "CZ-4741",
+ "md_es": "md-es/CZ/2014/CZ 17.09.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2841/2014/DI",
+ "titulo": "Colisión del tren R 965 con una maniobra en el cambio de agujas de Praha-Vyšehrad, República Checa",
+ "fecha_suceso": "2014-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha-Vyšehrad",
+  "provincia": null,
+  "pk": "3,477",
+  "linea": null,
+  "texto": "Cambio de agujas de Praha-Vyšehrad, aguja n.º 12, pk 3,477"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "České dráhy, a. s.",
+  "MBM Rail, s. r. o."
+ ],
+ "resumen": "El 17 de septiembre de 2014 a las 21:56 h, el tren de larga distancia R 965 colisionó con una maniobra de maniobras detenida en el cambio de agujas de Praha-Vyšehrad (aguja n.º 12). Tras la colisión se produjeron descarrilamientos de la locomotora del tren R 965 y de los dos últimos vagones de la maniobra. El resultado fue 1 herido y daños totales de 4 308 345 Kč. La causa inmediata fue la circulación del tren por una vía establecida sobre la aguja ocupada por la maniobra, en contradicción con la Orden de corte de tráfico n.º 63246.",
+ "causa_directa": "Circulación del tren R 965 por la vía de tren establecida desde la vía 2 desde la est. Praha-Smíchov hacia la vía de estación n.º 3 a través de la aguja n.º 12, ocupada por la maniobra de maniobras.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura ferroviaria para las actividades de realización de maniobras y para la comprobación de la libertad de la vía de tren. No se detectaron causas en el sistema de seguridad.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, organización estatal: modificar su sistema actual relativo a las actividades de terceros sujetos jurídicos que realizan trabajos para el gestor, en el ámbito de las condiciones contractuales, fases preparatorias y control, para garantizar mejor supervisión sobre contratistas finales y el cumplimiento de las condiciones de explotación segura.",
+  "Al Drážní úřad (Organismo Ferroviario): adoptar una medida propia orientada a extender la recomendación anterior también a los demás gestores de la infraestructura ferroviaria de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-09-17",
+ "titulo_erail": "Trains collision, 17-09-14, Praha-VyÅ¡ehrad passing point (Czech Republic)",
+ "ubicacion_erail": "Praha-VyÅ¡ehrad passing point",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

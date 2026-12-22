@@ -1,0 +1,43 @@
+{
+ "id": "bg-5332",
+ "pais": "BG",
+ "erail_id": "BG-5332",
+ "md_es": "md-es/BG/2017/BG 04.05.2017 FR Train Derailment_BG-5332.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de la locomotora eléctrica n.º 86018.9 del tren de mercancías n.º 30690 al entrar en la estación de Pirdop",
+ "fecha_suceso": "2017-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pirdop",
+  "provincia": null,
+  "pk": "84+790",
+  "linea": "Tercera Línea Principal Ferroviaria Sofía – Karlovo – Burgas",
+  "texto": "PK 84+790, sección entre las estaciones de Anton y Pirdop, aproximación a la estación de Pirdop"
+ },
+ "entidades": [
+  "D. B. Cargo Bulgaria EOOD",
+  "Compañía Nacional de Infraestructura Ferroviaria",
+  "Express Service OOD"
+ ],
+ "resumen": "El 04.05.2017, al entrar el tren de mercancías n.º 30690 en la estación de Pirdop, el maquinista que acompañaba a la locomotora no operativa n.º 86018.9 percibió fuertes vibraciones y activó el freno de emergencia. El tren se detuvo en el PK 84+550 tras recorrer 130 m. Se comprobó que la locomotora había descarrilado por su primer eje en dirección de marcha (PK 84+790). La causa fue la rotura del eje por fatiga del material con múltiples grietas superficiales. La locomotora fue recuperada mediante grúa UNIMOG y cargada en un carro de rescate.",
+ "causa_directa": "Rotura del primer eje de ruedas en dirección de marcha de la locomotora n.º 86018.9 en la zona de transición a la parte trasera papilar del eje, resultante de la fatiga del material y la existencia de múltiples grietas en la superficie exterior del eje.",
+ "causas_sistemicas": "Deficiencias en los ensayos no destructivos ultrasónicos de ejes de ruedas; certificados de cualificación profesional del personal maquinista no expedidos conforme a la normativa vigente; omisiones en la cumplimentación de documentos del tren (certificados de masa frenante incompletos e incorrectos); ausencia de control eficiente sobre los puestos de trabajo por parte de los directivos inmediatos.",
+ "recomendaciones": [
+  "Dirigida a D. B. Cargo Bulgaria EOOD: el personal técnico relacionado con la seguridad del transporte ferroviario de material rodante no tractor deberá cumplir estrictamente los requisitos del art. 243 párr. 4 de la Ordenanza n.º 58/2006, art. 89 párr. 4 y art. 309 párrs. 1 y 3 de las Reglas sobre circulación de trenes y maniobras, así como el sistema de gestión de la seguridad.",
+  "Dirigida a D. B. Cargo Bulgaria EOOD: organizar la formación del personal de locomotoras en una institución educativa autorizada conforme al art. 18 apdo. 6 de la Ley sobre educación y formación profesionales y art. 44 párr. 1 punto 1 de la Ordenanza n.º 56/2003, dotando al personal de nuevos certificados de formación profesional.",
+  "Dirigida a Express Service OOD: adoptar medidas para la realización exhaustiva de ensayos no destructivos ultrasónicos de los ejes de ruedas de las locomotoras y ejes, y la aplicación estricta de la tecnología para el ajuste completo de los ejes de ruedas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-05-04",
+ "titulo_erail": "Train derailment, 04-05-17, Pirdop Station (Bulgaria)",
+ "ubicacion_erail": "Pirdop Station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

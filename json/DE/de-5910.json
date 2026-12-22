@@ -1,0 +1,42 @@
+{
+ "id": "de-5910",
+ "pais": "DE",
+ "erail_id": "DE-5910",
+ "md_es": "md-es/DE/2019/DE-5910 - Unkel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-02/006-3323",
+ "titulo": "Incendio de vehículo en tren de mercancías DGS 59970 en la estación de Unkel por freno fijo en vagón Laais",
+ "fecha_suceso": "2019-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Unkel",
+  "provincia": null,
+  "pk": "1070",
+  "linea": null,
+  "texto": "Vía 2 de la estación Unkel"
+ },
+ "entidades": [
+  "DB (Deutsche Bahn)"
+ ],
+ "resumen": "El 6 de febrero de 2019, durante la circulación del tren de mercancías DGS 59970 de Gunzenhausen a Langenfeld, se originó un incendio en un vagón de mercancías tipo Laais tras detenerse el tren en la vía 2 de la estación de Unkel para su inspección. La causa fue un freno fijo en el vagón 13 que provocó un vuelo de chispas hacia la chapa del suelo del vagón, calentándola hasta alcanzar la temperatura de ignición de las paletas con artículos de higiene transportadas. El incendio dañó gravemente dos partes de vagón y su carga, así como instalaciones de infraestructura y técnica de mando y seguridad. Una persona resultó levemente herida.",
+ "causa_directa": "Freno fijo en el vagón 13 del DGS 59970 que produjo un vuelo de chispas hacia la chapa del suelo del vagón de mercancías, calentándola intensamente. Por conducción de calor, las paletas con artículos de higiene transportadas en este vagón se incendiaron.",
+ "causas_sistemicas": "La válvula de control KE 1ad SL del vagón afectado pudo no haber compensado correctamente la sobrecarga de la cámara de control A tras operaciones repetidas de frenado y liberación, dejando el freno parcialmente aplicado. Los valores de temperatura elevados detectados por la FBOA nº 194 en Leutesdorf-Rheinbrohl (120–176 °C) no superaron los umbrales de alarma estándar y no se comunicaron al Fdl competente. El Fdl Oberlahnstein no inició medidas de peligro pese a recibir comunicaciones sobre irregularidades en el tren, contraviniendo la Ril 408.0553.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Como medida inmediata, el EVU ajustó el esquema de carga para no colocar sustancias inflamables directamente sobre el suelo del vagón. Los vagones Laais fueron sustituidos íntegramente por vehículos con deflectores de chispas montados y zapatas de freno compuestas.",
+ "fecha": "2019-02-06",
+ "titulo_erail": "Fire in RS, 06-02-19, Unkel (Germany)",
+ "ubicacion_erail": "Unkel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6029448,
+ "lng": 7.2196617,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Unkel",
+ "estacion": "Unkel"
+}

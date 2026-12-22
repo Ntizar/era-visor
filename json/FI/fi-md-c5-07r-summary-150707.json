@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c5-07r-summary-150707",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C5-07R-Summary-150707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de una locomotora de un tren de mercancías en Talviainen, Finlandia",
+ "fecha_suceso": "2007-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Talviainen",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Talviainen, aguja curva en el depósito"
+ },
+ "entidades": [],
+ "resumen": "El 15 de julio de 2007 a las 18:11 h, una de las dos locomotoras de un tren de mercancías descarriló tras pasar una aguja curva en la estación de Talviainen, Finlandia. La locomotora sufrié daños materiales. El descarrilamiento se debió a que la vía estaba deformada, dificultando el paso. Se detectaron deficiencias en la planificación y ejecución de la construcción de la vía en el depósito.",
+ "causa_directa": "La vía estaba deformada, lo que dificultaba el paso y provocó el descarrilamiento al pasar la aguja curva.",
+ "causas_sistemicas": "Deficiencias en la planificación y ejecución de la construcción de la vía en el depósito. No se tuvieron en cuenta las características especiales de la geometría inusual de la vía durante el proyecto de construcción. La geometría fue cuestionada durante la planificación pero no se abordó al formular los nuevos planes. No se observó la falta de espacio suficiente para igualar la altura en la aguja curva.",
+ "recomendaciones": [
+  "Que se formulen directrices de planificación para las agujas curvas (destinatario: Junta de Investigación de Accidentes / autoridades competentes)",
+  "Que los proyectos de construcción exigentes incluyan la medición de las geometrías de la vía con cargas antes de la puesta en servicio, a fin de garantizar que se cumplan los valores límite (destinatario: Junta de Investigación de Accidentes / autoridades competentes)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

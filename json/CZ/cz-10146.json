@@ -1,0 +1,43 @@
+{
+ "id": "cz-10146",
+ "pais": "CZ",
+ "erail_id": "CZ-10146",
+ "md_es": "md-es/CZ/2021/CZ-10146 - Investigation_report_Lochovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3226/2021/DI",
+ "titulo": "Circulación no asegurada (despacho) de un coche motor diésel en la estación ferroviaria de Lochovice",
+ "fecha_suceso": "2021-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lochovice",
+  "provincia": null,
+  "pk": "93,843",
+  "linea": "Zdice – Protivín / Zadní Třebaň – Lochovice",
+  "texto": "3.ª vía de estación de Lochovice, pk 93,843 (lugar de inicio); parada final en vía de tramo Zadní Třebaň – Lochovice, pk 25,100"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 26 de octubre de 2021 a las 16:13 h, un coche motor diésel perteneciente al tren regional Os 27716/27723 se puso en marcha sin control desde la 3.ª vía de la estación de Lochovice tras ser abandonado por el maquinista sin haberlo asegurado contra el movimiento no deseado. El coche motor recorrió un tramo hasta detenerse en la vía de tramo entre Lochovice y Hostomice pod Brdy, en el pk 25,100. No se produjeron daños personales ni materiales.",
+ "causa_directa": "Falta de aseguramiento del coche motor por parte de la persona que conducía la unidad de tracción ferroviaria contra el movimiento no deseado antes de abandonarlo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-10-26",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 26-10-21, Lochovice station (Czech Republic) ",
+ "ubicacion_erail": "Lochovice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8466212,
+ "lng": 13.9744114,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lochovice",
+ "estacion": "Lochovice"
+}

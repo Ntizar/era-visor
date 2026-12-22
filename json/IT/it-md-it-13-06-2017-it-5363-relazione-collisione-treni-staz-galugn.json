@@ -1,0 +1,48 @@
+{
+ "id": "it-md-it-13-06-2017-it-5363-relazione-collisione-treni-staz-galugn",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2017/IT 13.06.2017 IT-5363_relazione collisione treni staz.Galugnano_2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre trenes en las proximidades de la estación de Galugnano, línea Lecce–Gallipoli, Ferrovie del Sud Est",
+ "fecha_suceso": "2017-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Galugnano",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lecce – Gallipoli",
+  "texto": "Proximidades de la señal de protección lado Lecce de la estación de Galugnano"
+ },
+ "entidades": [
+  "Ferrovie del Sud Est e Servizi Automobilistici SpA",
+  "TRENITALIA"
+ ],
+ "resumen": "El 13 de junio de 2017, en la línea Lecce–Gallipoli gestionada por Ferrovie del Sud Est, se produjo una colisión entre el tren TVAT 554 (procedente de Zollino con destino a Lecce) y el tren TVAT 549 (procedente de Lecce con destino a Gallipoli), en las proximidades de la señal de protección lado Lecce de la estación de Galugnano. El automotor Aln 668 1940 del tren TVAT 554, tras ser abandonado por el maquinista sin asegurar el freno de mano y con las válvulas de descarga del freno («funicelle») accionadas, se puso en marcha por gravedad y colisionó con el tren TVAT 549 detenido. Resultaron heridas 11 personas de carácter no grave.",
+ "causa_directa": "Abandono de la cabina de conducción por parte del maquinista del tren TVAT 554 sin ejecutar las operaciones reglamentarias de estacionamiento seguro (sin accionar el freno de mano), y desfrenado completo del tren mediante tracción prolongada de las válvulas de descarga del freno («funicelle») en un tramo en pendiente, lo que provocó la marcha involuntaria del automotor hacia el tren TVAT 549 detenido.",
+ "causas_sistemicas": "Formación inadecuada del personal de conducción (desconocimiento del uso correcto de las «funicelle» del automotor Aln 668 serie 1900); proceso inadecuado de integración de competencias para vehículos alquilados no incluidos en el Certificado Complementario Armonizado; formación inadecuada del jefe de tren; escasa eficacia de los controles sobre el personal dedicado a actividades de seguridad; incompletitud del marco reglamentario vigente en Ferrovie Sud Est (falta de instrucciones específicas sobre el Freno Continuo Automático); incumplimiento sustancial del D.Lgs. 112/2015 y del Decreto MIT 05/08/2016.",
+ "recomendaciones": [
+  "Recomendación 1: A la ANSF y a la Dirección General del MIT, lograr que las empresas ferroviarias verifiquen que su documentación reglamentaria especifique de manera completa y detallada las modalidades de uso de todos los equipos con repercusiones en la seguridad (p. ej. «funicelle» del Aln 668 serie 1900), evaluando la posibilidad de indicar los riesgos derivados de un uso incorrecto.",
+  "Recomendación 2: A la ANSF y a la Dirección General del MIT, sensibilizar a las II.FF. sobre el cumplimiento del Anexo VI del D.lgs. 247/2010, asegurando que el uso en servicio de vehículos no incluidos en el Certificado Complementario Armonizado del personal vaya precedido de un proceso adecuado de integración de competencias profesionales.",
+  "Recomendación 3: A la ANSF y a la Dirección General del MIT, verificar que las II.FF. adopten una regulación adecuada del relevo del personal de a bordo entre trenes que se cruzan en estaciones intermedias, incluida la temporización necesaria y la trazabilidad del traspaso de responsabilidades.",
+  "Recomendación 4: A la ANSF y a la Dirección General del MIT, lograr que cada operador ferroviario, en caso de arrendamiento de material rodante de otro operador, defina claramente en los contratos las especificaciones técnicas de referencia (manuales de uso, mantenimiento, reparación, etc.) como base para las actividades de actualización formativa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-06-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.2566522,
+ "lng": 18.2063342,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Galugnano",
+ "estacion": "Galugnano"
+}

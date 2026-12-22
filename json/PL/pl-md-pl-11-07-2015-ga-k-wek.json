@@ -1,0 +1,51 @@
+{
+ "id": "pl-md-pl-11-07-2015-ga-k-wek",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2015/PL 11.07.2015 Gałkówek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/3/2015",
+ "titulo": "Atropello de personas por tren TLK 65111 en paso a nivel cat. A en el pk 23,506 de la línea 17 Łódź Fabryczna – Koluszki",
+ "fecha_suceso": "2015-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "23,506",
+  "linea": "17 Łódź Fabryczna – Koluszki",
+  "texto": "Paso a nivel con barreras cat. A en el tramo Gałkówek – Koluszki, vía n.º 1"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 11 de julio de 2015 a las 17:10, el tren TLK 65111 de la relación Wrocław Główny – Olsztyn Główny operado por PKP Intercity S.A. atropelló a personas en un paso a nivel con barreras de categoría A situado en el pk 23,506 del tramo Gałkówek – Koluszki de la línea n.º 17. El suceso fue calificado como grave accidente de categoría A-18. La investigación fue realizada por la Comisión Estatal de Investigación de Accidentes Ferroviarios (PKBWK) entre julio y diciembre de 2015.",
+ "causa_directa": null,
+ "causas_sistemicas": "Limitación de visibilidad causada por pantallas acústicas y la caseta del paso a nivel; acceso demasiado fácil para personas ajenas a la caseta del paso a nivel; ubicación de andenes que no garantiza que los trenes se detengan antes de cruzar el paso a nivel; falta de regulaciones detalladas sobre el lugar de emisión de la señal Rp1 «¡Atención!» por el maquinista; uso de identificador genérico «Jan Kowalski» en el sistema SCP-2; falta de anotaciones en el libro E1758 pese a controles realizados; error en la instrucción de operación del manipulador EMH-3.",
+ "recomendaciones": [
+  "Analizar la necesidad de cercar la caseta del paso a nivel en el pk 23,506 desde la calzada y el aparcamiento para eliminar el acceso directo de personas ajenas.",
+  "Precisar en los reglamentos técnicos de operación de pasos a nivel la disposición relativa al lugar donde debe encontrarse el guardabarreras durante la circulación del tren.",
+  "Lograr la conformidad entre la configuración real del puesto de trabajo del guardabarreras y la documentación de obra.",
+  "Garantizar la selectividad de activación de las Top en función de la vía y dirección de aproximación del tren en pasos a nivel cat. A.",
+  "Garantizar el trabajo con identificador y contraseña propios en el sistema SCP-2, sin usar el identificador de reserva «Jan Kowalski».",
+  "Verificar la vigencia de los certificados periódicos relativos a la operación de los sistemas SCP-2 y SPD-2.",
+  "Eliminar casos de trabajo de personas sin documentos vigentes en puestos relacionados con la seguridad de la circulación.",
+  "Establecer en las normas e instrucciones principios detallados sobre el lugar de emisión de la señal «¡Atención!» respecto al indicador W6a cuando el tiempo de llegada al paso a nivel sea notablemente mayor que el habitual.",
+  "Incluir en la formación de maquinistas la buena práctica de emitir la señal larga «¡Atención!» antes de finalizar el cruce con un tren en sentido contrario, especialmente en lugares propensos a invasión de personas.",
+  "Considerar incluir en el Registro de Amenazas del SMS de PKP PLK S.A. comportamientos incorrectos de usuarios de la vía en pasos a nivel y limitaciones de visibilidad por pantallas acústicas.",
+  "PKP PLK S.A.: comprobar en inspecciones la visibilidad de la zona de aproximación de trenes y de la señal D8 para maquinistas en todos los pasos a nivel cat. A.",
+  "Introducir prohibiciones de giro desde la DW 716 a la izquierda hacia calle Kolejowa y hacia el aparcamiento junto al puesto de guardia del paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "pl-md-makolowiec-2-18082010",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2010/Makolowiec_2-18082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren ROPJ nº 90036 en el apeadero Mąkołowiec (Polonia) por exceso de velocidad",
+ "fecha_suceso": "2010-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mąkołowiec",
+  "provincia": null,
+  "pk": "13,950",
+  "linea": "Tychy – Katowice Ligota",
+  "texto": "Apeadero Mąkołowiec, aguja del desvío nº 5, sentido Katowice Ligota, a la altura de la estación de maniobras"
+ },
+ "entidades": [
+  "Fábrica Silesiana de Transportes Regionales de Katowice",
+  "PKP Katowice",
+  "PKP PLK"
+ ],
+ "resumen": "El 18/08/2010 el tren regional ROPJ nº 90036 (vehículo Flirt EN 75 003), con destino Katowice desde Tychy Miasto, se detuvo durante 23 minutos ante el semáforo G'/ del apeadero Mąkołowiec que indicaba señal «Alto». Tras la parada, el semáforo mostró señal de autorización con luz naranja inferior y el indicador W 24, pero el maquinista interpretó erróneamente la indicación como vía libre por la vía nº 2. El tren alcanzó 119 km/h cuando la velocidad máxima permitida en sentido de vía contraria por los desvíos nº 5 y 4 era de 40 km/h, descarrilando a 118 km/h en la aguja del desvío nº 5 situada en posición de vía contraria.",
+ "causa_directa": "Superación de la velocidad máxima permitida de circulación del tren: 119 km/h reales frente a los 40 km/h permitidos en el sentido de vía contraria por los desvíos nº 5 y 4 con señal de autorización en el semáforo G'/.",
+ "causas_sistemicas": "La causa primaria fue la lectura incorrecta de las indicaciones del semáforo G'/ por parte del maquinista, favorecida por el cansancio acumulado tras siete jornadas consecutivas de trabajo, la presión temporal por recuperar retrasos y la larga espera bajo señal. También se señala la falta de información al maquinista sobre qué vía estaba cerrada y por qué vía se realizaba la circulación bidireccional en vía única.",
+ "recomendaciones": [
+  "La Fábrica Silesiana de Transportes Regionales de Katowice elaborará un boletín informativo sobre el accidente",
+  "Exponer en instrucciones periódicas para maquinistas, jefes de tren y reguladores las circunstancias, causas y conclusiones preventivas, prestando atención a conversaciones por radioteléfono, actuación de tripulación en paradas en plena línea, lugar de detención ante semáforo «Alto» y combinaciones de cámaras de señal",
+  "El propietario de los vehículos tipo «Flirt», junto con la Fábrica Silesiana de Transportes Regionales y el fabricante, valorará registrar imágenes de cámaras exteriores en disco duro",
+  "PKP Katowice realizará análisis detallado del tiempo de trabajo de maquinistas teniendo en cuenta desplazamiento hasta el lugar de trabajo para eliminar fatiga en empleo cíclico",
+  "El gestor de infraestructura y operadores implantarán señalización en cabina en vehículos de tracción",
+  "El gestor de infraestructura valorará modificar la construcción del indicador W 24 para mejorar visibilidad",
+  "El gestor de infraestructura limitará al mínimo indispensable los cierres de emergencia sin cambios previos en la organización del tráfico",
+  "El gestor de infraestructura junto con operadores valorará informar adicionalmente por radio a maquinistas sobre circulación por vía izquierda en sentido contrario al principal en situaciones de obras no planificadas",
+  "El gestor de infraestructura analizará la posibilidad de unificar la disposición de cámaras de luz del semáforo con mástil rojo-blanco"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Categoría del suceso: B 06. Antecedente similar: incidente C 44 del 26/07/2010 en el mismo punto (apeadero Mąkołowiec) por no detención ante semáforo «Alto».",
+ "fecha": "2010-08-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "at-md-eub-2012-06-17-zk-m-mure-u-ze-z611-zw-rottenmann-u-trieben",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_2012_06_17_ZK_m.Mure_u.ZE_Z611_zw.Rottenmann_u.Trieben.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.303-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión con desprendimiento de lodo y descarrilamiento del tren 611 entre Bf Trieben y Bf Rottenmann (Austria)",
+ "fecha_suceso": "2012-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Estiria",
+  "pk": "152,530",
+  "linea": "40401",
+  "texto": "Entre Bf Trieben y Bf Rottenmann, vía 2 (lado de montaña), pk 152,530"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 17 de junio de 2012 el tren regional Z 611, que circulaba de Salzburg Hbf a Graz Hbf con unos 300 viajeros, embistió una avenida de lodo en el tramo entre las estaciones de Trieben y Rottenmann (línea 40401, pk 152,530). La avenida de barro, originada por un temporal violento con lluvia torrencial, había cubierto ambas vías hasta aproximadamente 1 m de altura. El tren colisionó contra el lodo y los cinco primeros coches descarrilaron, con daños masivos en la infraestructura y el material rodante valorados en unos 3 millones de euros.",
+ "causa_directa": "La interacción de una modificación del estado hidrogeológico por encima de la traza ferroviaria (un terraplén construido presumiblemente sin licencia que desviaba grandes cantidades de agua hacia el Pöllingergraben) y la lluvia torrencial provocaron un desprendimiento de avenida de barro con el que colisionó el tren.",
+ "causas_sistemicas": "Construcción de un terraplén no autorizado en la cuenca de captación del Pöllingerbach que desvió el caudal de un arroyo sin nombre hacia el Pöllingergraben, creando condiciones hidrogeológicas propicias para avenidas de barro sobre la línea férrea.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emiten recomendaciones de seguridad dado que el gestor de infraestructura (IM) ya adoptó medidas: inspección in situ con perito judicial y solicitudes ante el BG Liezen para la retirada del terraplén y la investigación de su conformidad legal.",
+ "fecha": "2012-06-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

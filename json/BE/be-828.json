@@ -1,0 +1,51 @@
+{
+ "id": "be-828",
+ "pais": "BE",
+ "erail_id": "BE-828",
+ "md_es": "md-es/BE/2009/BE 19.11.2009 rapport_Mons.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros en Mons (Bélgica) el 19 de noviembre de 2009",
+ "fecha_suceso": "2009-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mons",
+  "provincia": null,
+  "pk": null,
+  "linea": "L97",
+  "texto": "Vía normal B de la línea 97, tras superar la señal NZ-27 a la entrada de la estación de Mons, lado de Saint Ghislain, en zona de transición parabólica entre dos curvas"
+ },
+ "entidades": [
+  "Infrabel",
+  "SNCB"
+ ],
+ "resumen": "El 19 de noviembre de 2009 a las 23h26, el tren de viajeros E922, un automotor AM96 de 3 coches procedente de Tournai con destino Charleroi-Sud, descarriló al pasar junto a la señal NZ-27 de la estación de Mons a unos 154 km/h, cuando la velocidad máxima autorizada era 60 km/h. El primer coche se desacopló y cruzó las vías adyacentes hasta quedar sobre la línea 96; los otros dos coches se detuvieron en el talud. La acompañante de tren falleció y el conductor resultó gravemente herido. Los daños al material rodante y a la infraestructura fueron importantes, interrumpiéndose las circulaciones entre Mons y Quévy (L96) y entre Mons y Saint Ghislain (L97).",
+ "causa_directa": "Velocidad excesiva del automotor en una curva en S debido a la falta de reacción del maquinista al no haber detectado el panel de anuncio de reducción de velocidad, lo que provocó el descarrilamiento.",
+ "causas_sistemicas": "Falta de impulso del crocodile del panel de anuncio de reducción de velocidad sin que el maquinista fuera informado; insuficiente reporte del fallo del crocodile por parte de los maquinistas; incumplimiento del procedimiento de comunicación del telegrama E361 por los agentes del gestor de infraestructura; ausencia de puntos de referencia durante la noche en una larga recta arbolada; todas las señales en verde impidieron al maquinista reevaluar su representación mental; ausencia de equipo técnico para controlar la velocidad y provocar frenado automático en caso de superación de la velocidad autorizada.",
+ "recomendaciones": [
+  "SNCB: Realizar controles de los procedimientos de transmisión del telegrama «crocodile» E361 por parte de los maquinistas.",
+  "SNCB: Recordar el procedimiento relativo a la prohibición de la presencia de terceros en un puesto de conducción en servicio.",
+  "Infrabel y SNCB: Añadir un panel de advertencia de reducción permanente de velocidad «panel bis» equipado con crocodile para reducciones de velocidad superiores a 50 km/h.",
+  "Infrabel y SNCB: Revisar el procedimiento de intercambio de telegramas E361 y modificar el formulario para localizar mejor el crocodile averiado.",
+  "Infrabel y SNCB: Evaluar la viabilidad de informar a los maquinistas de la avería de un crocodile vía GSM-R o radio tierra-tren.",
+  "Infrabel y SNCB: Evaluar la viabilidad de instalar un frenado por etapas en puntos de fuerte disminución de velocidad.",
+  "Infrabel: Recordatorio de las normas de comunicación entre el personal."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 5,
+ "notas": null,
+ "fecha": "2009-11-19",
+ "titulo_erail": "Train derailment, 19-11-09, Mons (Belgium)",
+ "ubicacion_erail": "Mons",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4540542,
+ "lng": 3.9419387,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mons",
+ "estacion": "Mons"
+}

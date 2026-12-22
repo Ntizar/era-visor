@@ -1,0 +1,42 @@
+{
+ "id": "ie-md-110717-raiu-investigation-report-final-2011-r005-270610",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2010/110717_RAIU_Investigation_Report_Final_2011_R005-270610.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-R005",
+ "titulo": "Persona atropellada en el paso a nivel XE039, Condado de Clare, 27 de junio de 2010",
+ "fecha_suceso": "2010-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Clare",
+  "pk": null,
+  "linea": "Ennis–Limerick",
+  "texto": "Paso a nivel de uso particular XE039"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "Un agricultor fue atropellado y falleció en el paso a nivel de uso particular XE039 mientras intentaba sacar una vaca de la vía férrea. El maquinista del tren de las 21:45 desde Ennis a Limerick hizo sonar el silbato al acercarse al paso a nivel, pero el agricultor continuó empujando la vaca hacia la línea. El tren impactó contra el agricultor y la vaca; el maquinista no se dio cuenta inicialmente de que había golpeado a una persona. La vegetación en el paso a nivel pudo haber afectado la capacidad del agricultor para ver el tren aproximándose.",
+ "causa_directa": "El tren llegó al paso a nivel XE039 mientras el agricultor intentaba sacar a la vaca de la línea férrea.",
+ "causas_sistemicas": "La información proporcionada al personal que realizaba levantamientos de medición en los pasos a nivel no incluía datos sobre la distancia mínima segura desde el carril más cercano desde la cual debían medirse las distancias visuales. El tiempo requerido para cruzar la línea férrea de forma segura cuando la trayectoria de cruce es oblicua no se tuvo en cuenta en el cálculo del tiempo de aviso de los trenes que se aproximan. La vegetación en XE039 pudo haber afectado la visibilidad del agricultor.",
+ "recomendaciones": [
+  "Iarnród Éireann debe garantizar que se realicen evaluaciones de riesgos para todos los pasos a nivel controlados por usuarios, con el fin de identificar todos los peligros específicos de cada paso a nivel.",
+  "Iarnród Éireann debe revisar su documentación sobre la medición de las distancias de visibilidad en los pasos a nivel existentes controlados por usuarios, para garantizar que dichas distancias proporcionen vistas suficientes de los trenes que se aproximan para permitir a los usuarios cruzar el paso a nivel con seguridad.",
+  "Iarnród Éireann debe revisar sus procedimientos para la gestión de accidentes, para garantizar que la comunicación con los servicios de emergencia sea clara y proporcione la información necesaria para localizar el lugar del accidente sin demoras indebidas y acceder a él por el punto más adecuado.",
+  "Iarnród Éireann debe desarrollar e implementar un programa de gestión de la vegetación que aborde dicha gestión basándose en el riesgo, priorizando las zonas de alto riesgo (reiterada de informe anterior de junio de 2008)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

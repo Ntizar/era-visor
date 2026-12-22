@@ -1,0 +1,49 @@
+{
+ "id": "ee-900",
+ "pais": "EE",
+ "erail_id": "EE-900",
+ "md_es": "md-es/EE/2010/Manniku.16.04.2010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros n.º 0041 y camión en el paso a nivel de Männiku (Estonia)",
+ "fecha_suceso": "2010-04-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de Harju",
+  "pk": "14,599",
+  "linea": "línea principal entre las estaciones de Liiva y Kiisa",
+  "texto": "Paso a nivel de Männiku, no automatizado ni regulado, situado en zona no urbanizada entre las estaciones de Liiva y Kiisa"
+ },
+ "entidades": [
+  "Edelaraudtee AS",
+  "Edelaraudtee Infrastruktuuri AS"
+ ],
+ "resumen": "El 16 de abril de 2010 a las 08:13, el tren de pasajeros n.º 0041 de Edelaraudtee AS colisionó con un camión MAN en el paso a nivel no automatizado de Männiku, entre las estaciones de Liiva y Kiisa (km 14,599). El conductor del camión falleció y un pasajero resultó con lesiones leves. La locomotora motora DR1B 3703 sufrió daños en la parte delantera, el parabrisas y otros componentes. El camión quedó totalmente destruido. La interrupción del tráfico duró 4 h y 17 min.",
+ "causa_directa": "Error humano del conductor del camión, quien no evaluó adecuadamente las exigencias de la señal de advertencia «Vía única» y la señal de prioridad «Deténgase y ceda el paso». Condujo sin detenerse a baja velocidad hacia el paso a nivel y fue impactado por el tren en el lado derecho.",
+ "causas_sistemicas": "El paso a nivel de Männiku ha registrado múltiples accidentes mortales en los últimos años, convirtiéndose en uno de los pasos a nivel más peligrosos. La obediencia a las señales de tráfico puede verse reducida por la experiencia del conductor al estar abierto al tráfico durante la mayor parte del tiempo. La geometría de la curva impide una posición perpendicular del vehículo antes de la señal de prioridad, limitando la visibilidad del conductor hacia el tren que se acerca.",
+ "recomendaciones": [
+  "A Edelaraudtee Infrastruktuuri AS: Coordinar la finalización de la construcción del nuevo paso a nivel de Männiku con la finalización de las obras de asfaltado de las vías de acceso organizadas por la Oficina Regional de Carreteras del Norte.",
+  "A Edelaraudtee Infrastruktuuri AS: Proceder al cierre del paso a nivel existente de Männiku a partir del mismo momento en que se abra al tráfico el nuevo paso a nivel.",
+  "Al Ayuntamiento del Municipio de Saku: Informar a los organismos y empresas que más utilizan el paso a nivel de Männiku de los accidentes ocurridos en los últimos años, solicitando que instruyan adicionalmente a los conductores sobre la peligrosidad del paso a nivel.",
+  "Al Ayuntamiento del Municipio de Saku: Consolidar las posiciones y los recursos de las partes interesadas para la construcción de una vía de acceso por parte de las canteras al nuevo paso a nivel ferroviario de Männiku.",
+  "Al Ayuntamiento del Municipio de Saku: Aplicar medidas temporales hasta el cierre del paso a nivel de Männiku para evitar que los vehículos que realicen un giro a la derecha procedentes de las canteras recorran la curva interior, lo que garantizaría una mejor visibilidad para el conductor en el punto de prioridad."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-04-16",
+ "titulo_erail": "Level crossing accident, 16/04/2010, Open line outside settlement between Liiva and Kiisa stations on the Männiku level crossing (km 14,599) (Estonia)",
+ "ubicacion_erail": "Open line outside settlement between Liiva and Kiisa stations on the Männiku level crossing (km 14,599)",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ee-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3874998,
+ "lng": 24.7230461,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liiva",
+ "estacion": "Liiva"
+}

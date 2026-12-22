@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-b4-08r-report-070708",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B4_08R_Report-070708.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B4/2008R",
+ "titulo": "Accidente en paso a nivel de Vehkatie con resultado de muerte en Kiuruvesi, Finlandia, el 7.7.2008",
+ "fecha_suceso": "2008-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Alta Savonia",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel sin vigilancia de Vehkatie / Kirkkoharjuntie, Kiuruvesi"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Group",
+  "Centro de Gestión Ferroviaria",
+  "Agencia Ferroviaria de Finlandia"
+ ],
+ "resumen": "El 7 de julio de 2008 a las 22:41, una furgoneta Toyota Hiace colisionó con un tren de mercancías (doble locomotora Dv12) en el paso a nivel sin vigilancia de Vehkatie en Kiuruvesi, Finlandia. El conductor de la furgoneta falleció y el vehículo quedó totalmente destruido. La estructura delantera y los bogies de la locomotora sufrieron daños menores. Los costes ferroviarios superaron los 50.000 €.",
+ "causa_directa": "El conductor del vehículo entró en el paso a nivel sin detenerse. Es probable que viera la locomotora demasiado tarde para evitar la colisión; la observación pudo verse perturbada por el sol bajo de la tarde y posible distracción por teléfono móvil.",
+ "causas_sistemicas": "El paso a nivel se encontraba en un ángulo oblicuo respecto a la vía, generando sectores ciegos. La visibilidad pudo verse reducida por el sol bajo. Los datos del paso a nivel en los sistemas ELS de emergencias estaban desactualizados, dificultando la localización precisa del lugar.",
+ "recomendaciones": [
+  "[S259] Suprimir el paso a nivel de Vehkatie. Antes de la supresión, la ciudad de Kiuruvesi debería cerrarlo mediante disposiciones temporales. Destinatario: ciudad de Kiuruvesi.",
+  "[S259] Prolongar la limitación de velocidad de 70 km/h otros 800 metros más allá del paso a nivel hasta su supresión.",
+  "[S259] Instalar inmediatamente señales de prohibición de paso en Vehkatie y en la intersección Ratakatu-Kirkkoharjuntie, y prohibir el tráfico de vehículos pesados en el paso a nivel.",
+  "[S259] Considerar la supresión de todos los pasos a nivel sin vigilancia situados al final de las playas de vías y prohibir en las Instrucciones Técnicas Ferroviarias la construcción de nuevos pasos a nivel públicos en playas de vías o sus extremos.",
+  "[S260] Los centros de emergencia deberían actualizar periódicamente los datos de localización de pasos a nivel en sus sistemas ELS para que coincidan con la base de datos tasoristeys.fi. Destinatario: centros de emergencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

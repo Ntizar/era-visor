@@ -1,0 +1,44 @@
+{
+ "id": "hr-md-hr-27-06-2018-ki-slavonski-brod-iskliznu-e-vagona-za-objavu",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2018/HR 27.06.2018 KI Slavonski Brod iskliznuÄ‡e vagona za objavu.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/18-02/16",
+ "titulo": "Descarrilamiento de vagones de mercancías durante maniobras en la estación de Slavonski Brod, 27 de junio de 2018",
+ "fecha_suceso": "2018-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Slavonski Brod",
+  "provincia": null,
+  "pk": null,
+  "linea": "M104",
+  "texto": "Vía 35 (desvío occidental), estación de Slavonski Brod, impacto contra el tope de vía"
+ },
+ "entidades": [
+  "HŽ Cargo"
+ ],
+ "resumen": "El 27 de junio de 2018 a las 08:06 horas, durante una maniobra de nueve vagones de mercancías en la estación de Slavonski Brod, los dos últimos vagones de la composición se desacoplaron y continuaron por inercia hasta impactar contra el tope de la vía 35. El enganche incorrecto provocó que un vagón de la serie Tadds-z destruyera el tope y descarrilara de ambos bogies. El encargado de maniobras sufrió heridas leves. La velocidad máxima alcanzada fue de 28 km/h, dentro del límite permitido.",
+ "causa_directa": "Enganche incorrecto del penúltimo vagón de mercancías en dirección al empuje de la composición de maniobras, lo que provocó el desacoplamiento e impacto de los dos últimos vagones contra el tope de la vía 35.",
+ "causas_sistemicas": "No seguimiento de la ruta planificada para la maniobra; ejecución incorrecta del procedimiento de enganche de los vagones conforme al Reglamento sobre el modo y las condiciones para la realización de la circulación ferroviaria segura; intercambio deficiente de información entre el encargado de maniobras y el maniobrista.",
+ "recomendaciones": [
+  "AIN/06 SR 3/2019 – Destinatario: Agencia de Seguridad del Transporte Ferroviario. El transportista ferroviario debería dedicar mayor atención en el Plan Marco y el Programa de formación del personal ejecutivo a los procedimientos laborales relacionados con el procedimiento de maniobra, de conformidad con el Reglamento sobre el procedimiento y las condiciones para la ejecución segura del tráfico ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-06-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.1634428,
+ "lng": 18.0111614,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Slavonski Brod",
+ "estacion": "Slavonski Brod"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "at-10269",
+ "pais": "AT",
+ "erail_id": "AT-10269",
+ "md_es": "md-es/AT/2016/AT-10269 - 795.371_EUB 1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.371-IV/BAV/UUB/SCH/2016",
+ "titulo": "Pérdida de una pieza del faldón lateral del RJ 160 en la estación de St. Pölten Hbf el 31 de mayo de 2016",
+ "fecha_suceso": "2016-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "St. Pölten Hbf",
+  "provincia": null,
+  "pk": "60,563",
+  "linea": "13001 (Viena Meidling – Linz Hbf)",
+  "texto": "Estación de St. Pölten Hbf, km 60,563, Bstg 5, Gl 204, inicio del andén"
+ },
+ "entidades": [
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Infrastruktur AG",
+  "Westbahn GmbH"
+ ],
+ "resumen": "El 31 de mayo de 2016 a las 7:59, un faldón lateral abierto del tren Railjet 160 de ÖBB PV AG que entraba en la estación de St. Pölten Hbf colisionó con el inicio del andén 5 en la vía 204, desprendiéndose del vehículo y quedando partes en la zona de la vía. El tren 904 de Westbahn GmbH que pasó posteriormente por la misma vía no sufrió colisión con los restos. Se determinó que el faldón lateral no estaba asegurado correctamente y se abrió durante la marcha sobresaliendo del perfil de carga.",
+ "causa_directa": "La faldilla lateral del RJ 160 no estaba debidamente asegurada, se abrió durante la marcha, sobresalía del perfil de carga y colisionó con el andén.",
+ "causas_sistemicas": "Falta de verificación adecuada del cierre y bloqueo de las tapas tras manipulaciones en la zona inferior de los trenes RailJet. Precedentes de incidentes similares en 2015 y 2016 con cortinas de aguas grises no cerradas correctamente en otras estaciones.",
+ "recomendaciones": [
+  "A-2016/006 (dirigida a NSA y EVU): Mediante un procedimiento adecuado, debe garantizarse que, tras la realización de manipulaciones en la zona inferior de los trenes RailJet (p. ej., llenado de agua, vaciado del depósito del WC, etc.), se verifique antes de la salida el correcto cierre o bloqueo de las tapas contra la apertura accidental, por personal formado y autorizado de conformidad con el § 13 ZSB 31.",
+  "A-2016/019 (dirigida a NSA): De conformidad con las disposiciones del § 42 apartado 8 ZSB 31, debe elaborarse un concepto de inspección para el tipo, alcance, lugar de inspección y frecuencia de un tratamiento técnico de vagón de conformidad con el § 42 apartado 3 ZSB 31. Debe examinarse si dichos conceptos de inspección están sujetos a un procedimiento de autorización administrativa.",
+  "A-2016/020 (dirigida a NSA): En relación con las disposiciones de la ZSB 31 relativas a la inspección de vehículos, deben examinarse las obligaciones mencionadas en el § 63 apartado 4 DV V3 para el personal de a bordo o el jefe de tren, a fin de determinar si dichas disposiciones son aplicables y en qué medida. Posteriormente, debería examinarse si para las actividades mencionadas en el § 63 apartado 4 DV V3 es necesaria una formación de conformidad con el § 13 ZSB 31."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-05-31",
+ "titulo_erail": "Trains collision with an obstacle, 31.05.2016, St. Pölten Hbf station",
+ "ubicacion_erail": "St. Pölten Hbf station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2146923,
+ "lng": 15.5865382,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Abzw St. Pölten Hbf 1",
+ "estacion": "Abzw St. Pölten Hbf 1"
+}

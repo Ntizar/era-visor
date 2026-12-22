@@ -1,0 +1,46 @@
+{
+ "id": "it-3518",
+ "pais": "IT",
+ "erail_id": "IT-3518",
+ "md_es": "md-es/IT/2014/relazione_incidentIT IT 07.04.2014 e_castelfranco_dopo_incontro_trenitaia_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/Div2/120/2014/7.1-9/Uscita",
+ "titulo": "Viajero abre puerta en movimiento y fallece arrastrado por el tren Regional 2287 en la estación de Castelfranco Emilia",
+ "fecha_suceso": "2014-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Castelfranco Emilia",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bologna Modena",
+  "texto": "Vía 3 de la estación de Castelfranco Emilia, tras reanudar la marcha; recorrido de unos 200 m hasta la detención"
+ },
+ "entidades": [
+  "Trenitalia"
+ ],
+ "resumen": "El 07/04/2014, el tren Regional 2287 entre Milán Centrale y Bolonia Centrale, operado por Trenitalia, prestaba servicio de viajeros en la estación de Castelfranco Emilia. Al reanudar la marcha, un viajero forzó voluntariamente la puerta trasera derecha del vagón 50832039565-2, logrando abrirla sin herramientas. El pasajero descendió del tren en movimiento y quedó atrapado con el tobillo derecho entre las hojas de la puerta, siendo arrastrado unos 200 m hasta fallecer. El tren fue detenido por otro viajero que accionó el freno de emergencia. El sistema DIS del semipiloto no funcionaba, lo que impidió verificar los tiempos a partir de datos objetivos.",
+ "causa_directa": "Comportamiento incorrecto del viajero que forzó voluntariamente la puerta ya cerrada para descender del tren. Los sistemas de monitorización y diagnóstico del estado de las puertas no permitieron la detención del convoy en el momento del primer movimiento de las hojas.",
+ "causas_sistemicas": "No conformidad con la norma EN 14752: el sistema instalado en estos vagones cierra pero no bloquea mecánicamente las hojas de fuelle. Falta de indicadores luminosos de bloqueo. Funcionamiento defectuoso del borde sensible por deformación de juntas. Avería del sistema DIS no investigada en profundidad, con cableado erróneo de luces indicativas.",
+ "recomendaciones": [
+  "Para la Empresa Ferroviaria: evaluar un plazo adecuado para modificar el diseño de las puertas de modo que, una vez ejecutado el cierre por parte del maquinista, no sea posible la reapertura salvo mediante un comando ejecutado por el Jefe de Tren (PdA) o Conductor de Tren (PdC).",
+  "Para la Empresa Ferroviaria: verificar que la lista de comprobación de verificación del cableado correcto del DIS tras un mantenimiento de segundo nivel se ejecute correctamente.",
+  "Para la Empresa Ferroviaria: introducir un procedimiento específico que, tras recibir notificaciones idénticas y repetidas en el libro de solicitud de reparaciones, obligue a plantear el problema al control de técnicos de nivel superior."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-04-07",
+ "titulo_erail": "Accident to persons caused by RS in motion, 07/04/2014, Castelfranco Emilia (Italy)",
+ "ubicacion_erail": "Castelfranco Emilia",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.597388,
+ "lng": 11.0564303,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Castelfranco Emilia",
+ "estacion": "Castelfranco Emilia"
+}

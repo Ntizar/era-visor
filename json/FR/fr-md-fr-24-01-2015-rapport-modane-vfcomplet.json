@@ -1,0 +1,50 @@
+{
+ "id": "fr-md-fr-24-01-2015-rapport-modane-vfcomplet",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2013/FR 24.01.2015 Rapport_Modane_VFcomplet.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2013-001",
+ "titulo": "Deriva de un vagón en una vía principal de fuerte pendiente el 24 de enero de 2013 en Modane (73)",
+ "fecha_suceso": "2013-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Modane",
+  "provincia": "Savoia (73)",
+  "pk": null,
+  "linea": "Modane – Bardonnèche",
+  "texto": "Vía principal de fuerte pendiente en la sección fronteriza Modane – Bardonnèche"
+ },
+ "entidades": [
+  "Captrain-Italia",
+  "SNCF",
+  "RFI"
+ ],
+ "resumen": "El 24 de enero de 2013, un tren n.º 47315 operado por Captrain-Italia sufrió la deriva de un vagón en una vía principal de fuerte pendiente en la sección Modane – Bardonnèche. La rotura del enganche del último vagón se debió a la falla del tensor de enganche, mientras que el mal funcionamiento del freno del último vagón impidió la aplicación efectiva del frenado. El distribuidor de tipo C3A del freno no garantizó la estanqueidad a bajas temperaturas, lo que provocó un régimen de frenado insuficiente en el último vagón.",
+ "causa_directa": "La rotura del tensor de enganche del último vagón, combinada con el mal funcionamiento del distribuidor de freno tipo C3A que no aseguró la continuidad del frenado en el último vagón, provocó la deriva y posterior descarrilamiento del vagón en una vía de fuerte pendiente.",
+ "causas_sistemicas": "Falta de estanqueidad del distribuidor de tipo C3A a bajas temperaturas; deficiencias en el mantenimiento de los tensores de enganche; calidad de la conducción de los agentes de Captrain-Italia en el emplazamiento de Modane; fiabilidad de los equipos SCMT en las locomotoras serie E436; gestión de la seguridad en la relación SNCF – Captrain-Italia.",
+ "recomendaciones": [
+  "Adecuación de los tensores de enganche a las normas recientes",
+  "Garantizar la estanqueidad de los distribuidores de tipo C3A a bajas temperaturas",
+  "Cumplimiento de las reglas de composición de los trenes",
+  "Mejora de la calidad de la conducción de los trenes por los agentes de Captrain-Italia en el emplazamiento de Modane",
+  "Verificación de la fiabilidad de los equipos a bordo del sistema SCMT en las locomotoras de la serie E436"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.193195,
+ "lng": 6.6593074,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Modane",
+ "estacion": "Modane"
+}

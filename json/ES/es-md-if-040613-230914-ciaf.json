@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-040613-230914-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_040613_230914_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0043/2013",
+ "titulo": "Rebasamiento de señal en rojo entre Sant Sadurní d'Anoia y Martorell por bloqueo erróneo de vía (Barcelona)",
+ "fecha_suceso": "2013-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Sant Sadurní d'Anoia",
+  "provincia": "Barcelona",
+  "pk": "64+600",
+  "linea": "240 Sant Vicent de Calders – L'Hospitalet de Llobregat",
+  "texto": "Plena vía entre las estaciones de Sant Sadurní d'Anoia y Martorell, entorno de la señal intermedia 642 (PK 64+073), sentido Martorell"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 4 de junio de 2013 sobre las 00:30 h, el jefe del CTC de Villafranca bloqueó por error la vía I en lugar de la vía II en el trayecto entre Sant Sadurní d'Anoia y Martorell, donde estaban programados trabajos. El tren de mercancías LK500 de Renfe Operadora circulaba por la vía II con señales en verde, pero al acercarse a la señal intermedia 642 ésta pasó a rojo debido a la colocación de una barra de shuntado por el encargado de trabajos. El tren rebasó la señal en rojo activándose el freno de urgencia del sistema ASFA, deteniéndose a 533 metros de la señal. No se produjeron daños personales ni materiales.",
+ "causa_directa": "Fallo humano del jefe del CTC al establecer incorrectamente el bloqueo en el trayecto entre Sant Sadurní d'Anoia y Martorell, bloqueando por error la vía I en lugar de la vía II.",
+ "causas_sistemicas": "El uso de la barra de shuntado como protección no era obligatorio según la Consigna C Experimental nº 58, lo que indica una carencia normativa en materia de protecciones para este tipo de trabajos.",
+ "recomendaciones": [
+  "Incluir dentro de la normativa de aplicación a los trabajos descritos en este informe, en especial en la Consigna C Experimental nº 58, el uso obligatorio de protecciones mediante útiles de cortocircuitado (en líneas con circuitos de vía eléctricos) y señales (en líneas sin circuitos de vía eléctricos). Destinatario: Adif."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-06-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

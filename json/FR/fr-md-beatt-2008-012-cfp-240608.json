@@ -1,0 +1,50 @@
+{
+ "id": "fr-md-beatt-2008-012-cfp-240608",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/BEATT_2008-012_CFP-240608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2008-012",
+ "titulo": "Incendio del automotor X 351 de los Chemins de Fer de Provence en Mezel (Alpes de Alta Provenza)",
+ "fecha_suceso": "2008-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Mezel",
+  "provincia": "Alpes de Alta Provenza",
+  "pk": "140,950",
+  "linea": "Niza-Digne",
+  "texto": "PK 140+950, en el municipio de Mezel, tren circulaba de Niza hacia Digne"
+ },
+ "entidades": [
+  "Chemins de Fer de Provence",
+  "Compañía Ferroviaria del Sur de Francia (CFSF)"
+ ],
+ "resumen": "El 24 de junio de 2008, el tren de viajeros n.º 3 que circulaba de Niza a Digne se incendió en marcha en el PK 140+950, término municipal de Mezel. El incendio se declaró en la locomotora del automotor X 351, un pasajero alertó tirando de la señal de alarma y se detuvo el tren. Se evacuó a los aproximadamente 78 pasajeros, en su mayoría personas mayores. A pesar de los intentos de extinción con extintores por la tripulación, el incendio destruyó por completo la locomotora. Solo se registraron dos heridos leves.",
+ "causa_directa": "Lesión del aislante de un cable eléctrico de potencia que asegura la carga de la batería, en su parte bajo el chasis, lo que permitió una corriente de fuga entre el conductor y la masa metálica del suelo, provocando el calentamiento y posterior inflamación de los aislantes del haz de cables.",
+ "causas_sistemicas": "Ausencia de protección mecánica de los cables bajo el chasis, especialmente en la zona vulnerable del paso del haz hacia el interior del chasis (armario eléctrico). Limpieza con chorro de agua a alta presión del fondo del chasis realizada esa misma mañana, que pudo concentrar elementos contaminantes combustibles en la zona de la lesión del cable. Mantenimiento en marcha del motor diésel durante los intentos de extinción, lo que permitió al generador seguir alimentando el circuito de carga de la batería con intensidad elevada, contribuyendo al fracaso de los intentos de extinción.",
+ "recomendaciones": [
+  "Adecuación del cableado eléctrico del automotor X 351 (en caso de reconstrucción) a las normas aplicables",
+  "Protección mecánica de los cables eléctricos bajo el chasis del automotor",
+  "Verificación del aislamiento del cableado eléctrico del automotor",
+  "Revisión de la organización de los servicios de emergencia y del Plan de Intervención y Socorro (PIS)",
+  "Mejora del funcionamiento de la radio tierra-tren para la llamada a servicios de emergencia en caso de incendio",
+  "Aplicación de medidas preventivas a los automotores «SY»"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.0097573,
+ "lng": 6.2007445,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mézel - Châteauredon",
+ "estacion": "Mézel - Châteauredon"
+}

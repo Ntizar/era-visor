@@ -1,0 +1,40 @@
+{
+ "id": "cz-6046",
+ "pais": "CZ",
+ "erail_id": "CZ-6046",
+ "md_es": "md-es/CZ/2019/CZ-6046 - 20200519_Tremosnice_Zavratec_190821.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3052/2019/DI",
+ "titulo": "Colisión del tren Os 15929 con un camión en el paso a nivel P3762 entre D3 Ronov nad Doubravou y Třemošnice, con descarrilamiento",
+ "fecha_suceso": "2019-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "16,382",
+  "linea": "Čáslav – Třemošnice",
+  "texto": "Paso a nivel P3762, pk 16,382, entre los puntos de explotación D3 Ronov nad Doubravou y Třemošnice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de agosto de 2019, el tren regional de pasajeros Os 15929 colisionó con un camión en el paso a nivel P3762, situado en la línea Čáslav – Třemošnice, entre los puntos de explotación D3 Ronov nad Doubravou y Třemošnice. El camión entró en el paso a nivel sin detenerse pese a la señal P6 «¡Alto, ceda el paso!», cuando el tren ya se aproximaba. La colisión provocó el descarrilamiento del tren. Se registraron 3 heridos y daños por valor de 2 150 000 Kč.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P3762 en el momento en que se aproximaba el tren Os 15929 y era posible verlo.",
+ "causas_sistemicas": "La actuación del conductor del camión delante del paso a nivel, donde no actuó con especial precaución ni se aseguró de si podía cruzarlo de forma segura. No se detectó causa sistémica adicional.",
+ "recomendaciones": [
+  "Al Ayuntamiento de Chrudim, como autoridad administrativa de carreteras competente: garantizar la complementación de la señalización horizontal en el ámbito del paso a nivel P3762, en particular la señal de tráfico V6b «Línea transversal continua STOP» conforme a la TP 133 y a una distancia mínima de 2200 mm del eje de la vía según la ČSN 73 6380."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-21",
+ "titulo_erail": "Level crossing accident, 21-08-19, open line between TremoÅ¡nice operating control point and Závratec railway stop (Czech Republic)",
+ "ubicacion_erail": "open line between TremoÅ¡nice operating control point and Závratec railway stop",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "uk-121",
+ "pais": "GB",
+ "erail_id": "UK-121",
+ "md_es": "md-es/UK/2006/070529_R142007_Deal_29072006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "14/2007",
+ "titulo": "Accidente mortal de un maquinista por contacto con carril colector energizado en Deal, Kent",
+ "fecha_suceso": "2006-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Deal",
+  "provincia": "Kent",
+  "pk": null,
+  "linea": "Dover Priory – Deal (Buckland Junction–Deal)",
+  "texto": "Vía de bajada, aproximación a la señal EBZ41, a 700 m al sur de la estación de Deal, dentro de una posesión de obra"
+ },
+ "entidades": [
+  "English Welsh and Scottish Railway (EWS)",
+  "Network Rail"
+ ],
+ "resumen": "El 29 de julio de 2006, el tren de obras 6Z25 llegó a la señal EBZ41 en la vía down entre Dover Priory y Deal, dentro de una posesión de obra. El maquinista fue informado de humo saliendo debajo de un vagón y decidió pasar entre dos vagones para llegar al otro lado del tren en lugar de rodearlo. Al hacerlo, entró en contacto simultáneo con el carril colector de corriente continua energizado y el tope del vagón, sufriendo lesiones mortales.",
+ "causa_directa": "Contacto de la pierna del maquinista con un carril colector de corriente en tensión mientras su brazo estaba en contacto con el tope del vagón, provocando una descarga eléctrica mortal.",
+ "causas_sistemicas": "Ausencia de normas específicas que prohibieran pisar un carril colector de corriente al pasar entre vehículos acoplados; falta de formación específica sobre procedimientos en zonas de electrificación CC; falta de declaraciones explícitas en el Libro de Reglas sobre el estado del carril colector dentro de posesiones de obra; redacción potencialmente engañosa del Aviso Operativo Semanal respecto a aislaciones CC; combustión de contaminación por aceite en bloques de freno calientes durante el descenso entre Martin Mill y Deal.",
+ "recomendaciones": [
+  "Mejorar la información y formación del personal sobre trabajo seguro en zonas de electrificación de tercera vía CC bajo posesión de obra",
+  "Mejorar la formación sobre práctica de trabajo segura al asistir trenes en proximidad a la tercera vía, incluyendo aclaración de requisitos sobre bandejas aislantes",
+  "Controlar la contaminación por aceite en los bloques de freno durante la lubricación",
+  "Exigir el uso de pantalones largos por parte del personal que pueda estar sobre o cerca de la vía en zonas de electrificación CC"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-07-29",
+ "titulo_erail": "Other, 29/07/2006, Deal (United Kingdom)",
+ "ubicacion_erail": "Deal",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2231021,
+ "lng": 1.3986147,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Deal",
+ "estacion": "Deal"
+}

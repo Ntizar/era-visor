@@ -1,0 +1,45 @@
+{
+ "id": "hu-3031",
+ "pais": "HU",
+ "erail_id": "HU-3031",
+ "md_es": "md-es/HU/2013/HU 18.10.2013 2013-892-5-zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-892-5",
+ "titulo": "Colisión entre tren IC72-1 y turismo en paso a nivel AS118 entre Maglód y Rákoshegy (Hungría)",
+ "fecha_suceso": "2013-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Maglód",
+  "provincia": null,
+  "pk": "118+21",
+  "linea": "120a Budapest (Rákos) - Újszász - Szolnok",
+  "texto": "Paso a nivel AS118 con barrera lumínica y semibarrera, término municipal de Maglód, colisión en PK 118+21"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 18 de octubre de 2013, el tren internacional IC72-1 que circulaba entre Kürtös y Bp. Keleti colisionó con un turismo en el paso a nivel AS118 entre Maglód y Rákoshegy. Previo al suceso, el tren se había detenido unos 12 minutos en vía abierta por un incendio en un coche, lo que provocó la avería de la barrera luminosa del paso a nivel. El conductor del turismo accedió al cruce sin detenerse, y el tren superó considerablemente la velocidad máxima aplicable (15 km/h). El turismo volcó en el foso junto a la vía; el conductor sufrió heridas leves.",
+ "causa_directa": "El conductor del turismo accedió al paso a nivel sin detenerse ni cerciorarse de la inocuidad del paso, combinado con que el tren superó significativamente la velocidad máxima aplicable de 15 km/h en aproximación a barrera en avería.",
+ "causas_sistemicas": "La barrera luminosa entró en avería por la permanencia prolongada del tren en vía abierta. No se colocaron los señales de intervalo en posición «¡Alto!» ni se adoptó ningún procedimiento posterior. El triángulo de visibilidad reducida no estaba garantizado debido a la vegetación crecida. El personal de circulación carecía de conocimientos sobre la obligación de colocar los señales en posición «¡Alto!». La Instrucción de Circulación F.2 presenta disposiciones dispersas que dificultan su aplicación correcta.",
+ "recomendaciones": [
+  "KBSZ ya emitió la Recomendación de Seguridad BA2012-179-5 relativa a la imposibilidad de devolución de llamadas desde el número central de la red interna de MÁV Zrt., lo cual constituye un riesgo de seguridad adicional."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-10-18",
+ "titulo_erail": "Level crossing accident, 18-10-13, Between Meglod and Rakoshegy station (Hungary)",
+ "ubicacion_erail": "Between Meglod and Rakoshegy station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4390574,
+ "lng": 19.3396039,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Maglód",
+ "estacion": "Maglód"
+}

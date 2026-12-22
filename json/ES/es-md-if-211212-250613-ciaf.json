@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-211212-250613-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_211212_250613_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0076/2012",
+ "titulo": "Conato de colisión por rebase indebido de señal E2B en la estación de Valencia-Font de Sant Lluis",
+ "fecha_suceso": "2012-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Valencia-Font de Sant Lluis",
+  "provincia": "Valencia",
+  "pk": "2+000",
+  "linea": "600 Valencia – Estació del Nord a Sant Vicenç de Calders",
+  "texto": "Tramo Valencia AG A.V. – Valencia-Font de Sant Lluis, a la entrada de la estación, PK 2+000, señal E2B"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 21 de diciembre de 2012 a las 11:15 h, el tren de viajeros 1112 de Renfe Operadora (origen Valencia-Joaquín Sorolla, destino Barcelona-Sants) rebasó indebidamente la señal E2B en indicación de parada a la entrada de la estación de Valencia-Font de Sant Lluis. El maquinista, distraído por una avería mostrada en la pantalla IDU de la cabina, no se percató del rebase ni de que la frenada de emergencia había sido activada por el ASFA. El tren invadió el cantón siguiente, ocupado por el tren 10596, produciéndose un conato de colisión entre ambos trenes.",
+ "causa_directa": "Rebase indebido del tren de viajeros 1112 de la señal de entrada E2B en indicación de parada, por incumplimiento de la orden dada por la señal al personal de conducción. La posible avería en la composición desvió la atención del maquinista en el momento de aproximarse a la señal.",
+ "causas_sistemicas": "Fallo humano del maquinista: desviación de la atención por alarma en la pantalla IDU, no concentración en las señales, y posterior rearme del sistema sin autorización tras el rebase. El vehículo no disponía de ASFA digital que reforzara la indicación del estado de la señal.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-12-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-160111-200911-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-160111-200911-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0003/2011",
+ "titulo": "Arrollamiento de vehículo de carretera en paso a nivel clase A del PK 87+782, término municipal de Aguadulce (Sevilla)",
+ "fecha_suceso": "2011-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Sevilla",
+  "pk": "87+782",
+  "linea": "422 Bif. Utrera a Fuente de Piedra",
+  "texto": "Paso a nivel clase A en el tramo Osuna – Pedrera, término municipal de Aguadulce (Sevilla)"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de enero de 2011, a las 13:18 h, el tren de viajeros de media distancia 13943 de Renfe Operadora, procedente de Almería con destino Sevilla Santa Justa, arrolló a un vehículo pesado de carretera (cabeza tractora y remolque) que invadió el paso a nivel clase A situado en el PK 87+782 de la línea 422 Bif. Utrera a Fuente de Piedra, entre las estaciones de Osuna y Pedrera, en el término municipal de Aguadulce (Sevilla). El maquinista utilizó el silbato y activó el freno de emergencia, pero no pudo evitar el arrollamiento. El vehículo quedó partido en dos interceptando el gálibo de la vía, resultando heridos leves el conductor del vehículo y una viajera del tren.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que cruzó el paso a nivel sin cerciorarse de la posible circulación de trenes cuando pasaba el tren 13943.",
+ "causas_sistemicas": "El paso a nivel tenía clasificación clase A cuando, según la Orden de 2 de agosto de 2001, debiera ser al menos clase B, dado que su momento de circulación (A×T) era superior a 1.000, A inferior a 100 y la velocidad del tramo superior a 40 km/h. Además existía otro paso a nivel clase B a menos de 1.000 metros de distancia.",
+ "recomendaciones": [
+  "Adecuar el paso a nivel a lo establecido en la OM de 2/8/2001: bien dotándolo de protección clase B, por ser su momento de circulación superior a 1.000; o bien proceder a su supresión promoviendo su concentración al paso a nivel del PK 86+900, por estar ambos situados a menos de 1.000 metros de distancia. (Destinatario: Dirección General de Infraestructuras Ferroviarias - DGIF)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

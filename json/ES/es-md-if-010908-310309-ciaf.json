@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-010908-310309-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-010908-310309-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0038/2008",
+ "titulo": "Colisión entre locomotora GLE57 y pala retroexcavadora que invadía el gálibo en la estación de Dueñas (Palencia)",
+ "fecha_suceso": "2008-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dueñas",
+  "provincia": "Palencia",
+  "pk": "279,000",
+  "linea": "100 Hendaya Madrid-Chamartín",
+  "texto": "P.K. 279,000, vía I de la estación de Dueñas, tramo Corcos Aguilarejo – Venta de Baños"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 1 de septiembre de 2008 a las 17:12 h, la locomotora aislada GLE57 (333326) de Renfe Operadora colisionó con una pala retroexcavadora que interceptaba el gálibo de la vía I en la estación de Dueñas, durante trabajos de obra civil subcontratados por Adif. El conductor de la pala retroexcavadora falleció en el acto y la locomotora descarriló, interceptando ambas vías. Los trabajos estaban amparados por el punto 294 del acta semanal de trabajos, pero no se cumplieron las normas del R.G.C. para la invasión del gálibo ni se colocaron los cartelones de silbar previstos.",
+ "causa_directa": "Invasión del gálibo de la vía por parte de la pala excavadora, previa autorización del agente piloto de Adif, sin atenerse éste a las normas establecidas en el Reglamento General de Circulación.",
+ "causas_sistemicas": "El agente piloto de Adif desconocía que la estación de Dueñas en período de cierre era gestionada por el PM de Miranda. El punto 294 del acta semanal de trabajos no contemplaba la necesidad de piloto de seguridad ni advertía sobre posibles afecciones a la circulación. No se colocaron los cartelones de silbar a 600 m previstos en el proyecto de construcción. No se cursaron los telefonemas previstos en el RGC para la interrupción de la circulación.",
+ "recomendaciones": [
+  "38/08-1 — Destinatario: Adif. Adoptará las medidas necesarias para que los pilotos cumplan con lo establecido en el Reglamento General de Circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-09-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

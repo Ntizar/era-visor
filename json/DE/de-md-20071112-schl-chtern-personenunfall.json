@@ -1,0 +1,43 @@
+{
+ "id": "de-md-20071112-schl-chtern-personenunfall",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2007/20071112 Schlüchtern, Personenunfall.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60Uu2007/1383-3323",
+ "titulo": "Atropellamiento de un soldador de vía por el ICE 75 en la estación de Schlüchtern (Alemania)",
+ "fecha_suceso": "2007-11-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Schlüchtern",
+  "provincia": null,
+  "pk": "75,200",
+  "linea": "Frankfurt (Main) Hbf – Göttingen (VzG 3600)",
+  "texto": "Estación de Schlüchtern, vía 204, desvío W 227, pk 75,200"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 12 de noviembre de 2007 a las 13:23 h, el tren ICE 75 (Hamburgo–Zúrich) atropelló a un soldador de vía que trabajaba en el desvío W 227 de la estación de Schlüchtern. El grupo de tres trabajadores realizaba tareas de soldadura durante pausas regulares del tren. Un trabajador falleció y dos resultaron gravemente heridos. La estación y la vía permanecieron cerradas varias horas, provocando desvíos amplios del tráfico de larga distancia y cercanías.",
+ "causa_directa": "Conducta errónea del encargado de tráfico (Fdl), que no colocó los bloqueos auxiliares ni las indicaciones de advertencia necesarios en el panel de control al bloquear el desvío W 227, incumpliendo la norma Ril 408.0472 secciones 5 y 8. Además, el recorrido no fue asegurado correctamente y el director de tráfico autorizó la circulación del ICE 75 pese a que el punto de cruce 227 seguía ocupado.",
+ "causas_sistemicas": "Aseguramiento deficiente del recorrido; condiciones previas para la circulación no cumplidas. La visibilidad limitada por curvas estrechas en la entrada a la estación dificultó la detección temprana de los trabajadores por parte del maquinista.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-11-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3414085,
+ "lng": 9.5099007,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schlüchtern",
+ "estacion": "Schlüchtern"
+}

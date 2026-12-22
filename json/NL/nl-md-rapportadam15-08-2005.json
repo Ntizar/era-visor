@@ -1,0 +1,40 @@
+{
+ "id": "nl-md-rapportadam15-08-2005",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2005/RapportAdam15-08-2005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "M2005RV0815-04",
+ "titulo": "Descarrilamiento de un tren interurbano en la playa de vías oeste de la estación central de Ámsterdam",
+ "fecha_suceso": "2005-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "estación central de Ámsterdam",
+  "provincia": null,
+  "pk": null,
+  "linea": "Maastricht – Haarlem",
+  "texto": "Playa de vías oeste de la estación central de Ámsterdam"
+ },
+ "entidades": [
+  "NS Reizigers",
+  "ProRail",
+  "Junta de Seguridad de los Países Bajos",
+  "Inspección de Transporte y Gestión del Agua"
+ ],
+ "resumen": "El 15 de agosto de 2005, un tren interurbano con destino a Haarlem descarriló en la playa de vías oeste de la estación central de Ámsterdam. Fue el tercer descarrilamiento en la misma playa de vías en un corto periodo (los anteriores fueron el 6 y 10 de junio de 2005). El bogie trasero del coche situado delante de la locomotora empujadora fue el primero en descarrilar hacia el lado interior de la curva. No hubo heridos pero sí cuantiosos daños materiales. La investigación concluyó que no existió una única causa, sino una combinación de factores.",
+ "causa_directa": "Combinación de factores: diseño de la infraestructura (curva cerrada, sección recta corta, curva de reserva ajustada), fuerza de empuje significativa, longitud del tren y su velocidad. Las simulaciones mostraron que conjuntamente estos factores crean un pico de fuerzas cerca de los umbrales de descarrilamiento en el lugar exacto donde el tren descarriló.",
+ "causas_sistemicas": "La combinación de un tipo de tren largo empujado por una locomotora potente circulando por la parte más crítica de la vía (curvas cerradas con radios reducidos seguidas de tramos rectos cortos) generó una situación de riesgo estructural. La admisión del tren se realizó con limitaciones (límite de 30 km/h en cambios de agujas cerrados) cuya aplicación efectiva era difícil de garantizar. El VGB caducó antes del descarrilamiento sin que ello se investigara más a fondo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-08-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

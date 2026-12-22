@@ -1,0 +1,43 @@
+{
+ "id": "cz-5736",
+ "pais": "CZ",
+ "erail_id": "CZ-5736",
+ "md_es": "md-es/CZ/2018/CZ 17.08.2018 20190304_Rymarov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2896/2018/DI",
+ "titulo": "Circulación no asegurada del tren Mn 81013 en su salida de D3 Rýmařov y descarrilamiento de un vehículo remolcado",
+ "fecha_suceso": "2018-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rýmařov",
+  "provincia": null,
+  "pk": "14,211",
+  "linea": "Valšov – Rýmařov",
+  "texto": "Puesto de mando de tráfico D3 Rýmařov, aguja n.º 8, vía férrea categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 17 de agosto de 2018, el tren de mercancías Mn 81013 salió sin circulación asegurada del puesto de mando de tráfico D3 Rýmařov. El vagón de viajeros remolcado situado al final del tren se detuvo en el área de la aguja n.º 8, que no estaba correctamente conmutada ni equipada con bloqueo mecánico de cambio. El tren circuló por dicha aguja y provocó el descarrilamiento del vehículo remolcado. No hubo daños personales; el daño material ascendió a 125 780 Kč.",
+ "causa_directa": "La circulación del tren Mn 81013 por la aguja n.º 8 del puesto de mando de tráfico D3 Rýmařov, que no estaba correctamente conmutada en el momento de la salida del tren.",
+ "causas_sistemicas": "La aguja n.º 8 no estaba dotada de un bloqueo mecánico de cambio para su aseguramiento y, por tanto, no debía ser recorrida por el tren. El maquinista no comprobó la posición real del vagón remolcado ni detectó su parada en el área de la aguja antes de iniciar la marcha.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-08-17",
+ "titulo_erail": "Train derailment, 17-08-18, Rýmarov operation control point (Czech Republic)",
+ "ubicacion_erail": "Rýmarov operation control point",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9296762,
+ "lng": 17.2844656,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rýmařov",
+ "estacion": "Rýmařov"
+}

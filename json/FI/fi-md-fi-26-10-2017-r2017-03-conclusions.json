@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-fi-26-10-2017-r2017-03-conclusions",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 26.10.2017 R2017-03 CONCLUSIONS.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente en paso a nivel de Skogby durante ejercicio militar en Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Skogby y la carretera 25"
+ },
+ "entidades": [
+  "Fuerzas de Defensa de Finlandia"
+ ],
+ "resumen": "Durante un ejercicio militar en Finlandia, un vehículo de alta movilidad de las Fuerzas de Defensa colisionó con un tren en el paso a nivel de Skogby (carretera 25). El paso a nivel presentaba un ángulo peligroso entre vía y carretera y carecía de dispositivos de aviso, siendo casi imposible ver el tren que se aproximaba. Se produjeron lesiones graves, en parte por la falta de uso de cinturones de seguridad. La atención de emergencia llegó con un retraso de 4-5 minutos debido al uso de una ruta alternativa más lenta.",
+ "causa_directa": "El paso a nivel de Skogby era particularmente peligroso debido al ángulo de la vía y la carretera y a la falta de dispositivos de aviso; desde la posición del conductor era casi imposible ver el tren que se aproximaba.",
+ "causas_sistemicas": "La velocidad del tren no se ajustó al límite de 80 km/h que exigía el decreto sobre líneas de visión. Las reparaciones de infraestructura no se centraron en los pasos a nivel más peligrosos. No se utilizó formulario adecuado para identificar riesgos del ejercicio. Los planes de comunicación con familiares no estaban actualizados. La coordinación entre actores del sistema de apoyo en crisis fue problemática.",
+ "recomendaciones": [
+  "Identificar y designar los riesgos implicados en un ejercicio para gestionar y advertir adecuadamente.",
+  "Mejorar la seguridad de los pasos a nivel peligrosos existentes en Finlandia.",
+  "Reducir la velocidad de los trenes para dar más tiempo de reacción a conductores de tren y vehículo, y reducir daños en posibles colisiones.",
+  "Desarrollar un mecanismo mejor para dirigir los recursos de mejora de infraestructura a los emplazamientos de pasos a nivel más peligrosos.",
+  "Facilitar el uso de cinturones de seguridad en vehículos de terreno de alta movilidad.",
+  "Mejorar la capacidad del centro de respuesta a emergencias para garantizar que las unidades alertadas lleguen al lugar lo más rápidamente posible.",
+  "Establecer un mando de zona operativa (OAC) de autoridad pública en lugares de accidente para facilitar la coordinación entre servicios de rescate, policía y otras autoridades.",
+  "Actualizar los planes de comunicación con los familiares de las víctimas en las Fuerzas de Defensa conforme a un entorno de comunicación moderno y rápido.",
+  "Mejorar la coordinación entre los distintos niveles de actores del sistema de apoyo en crisis."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

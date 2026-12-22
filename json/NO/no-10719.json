@@ -1,0 +1,43 @@
+{
+ "id": "no-10719",
+ "pais": "NO",
+ "erail_id": "NO-10719",
+ "md_es": "md-es/NO/2025/no-10719 - final report, 2026-03 gamme plo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2026/03",
+ "titulo": "Colisión entre un tren y un tractor en un paso a nivel sin proteger en la línea de Gjøvik, Gamme",
+ "fecha_suceso": "2025-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Eina",
+  "provincia": null,
+  "pk": "102.453",
+  "linea": "línea de Gjøvik",
+  "texto": "Paso a nivel sin protección de Gamme, al norte de la estación de Eina"
+ },
+ "entidades": [
+  "Vygruppen AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 25 de agosto de 2025 a las 19:06, el tren 17041 (tipo 75) de Vygruppen AS colisionó con un tractor con prensa de balas redondas en el paso a nivel sin proteger de Gamme, al norte de la estación de Eina, en la línea de Gjøvik. El tren no llevaba pasajeros y circulaba a unos 65 km/h. El conductor del tractor falleció; la tripulación del tren no sufrió lesiones físicas. No se encontraron fallos técnicos en el tren, el tractor ni la infraestructura. La NSIA desconoce por qué el tractor no se detuvo en el paso a nivel.",
+ "causa_directa": "El tractor entró en el paso a nivel sin detenerse para el tren que se aproximaba. No fue posible determinar la causa exacta de la falta de detención, aunque no puede descartarse que la transición de luz solar a sombra influyera en la percepción del conductor.",
+ "causas_sistemicas": "Este es uno de varios accidentes en pasos a nivel sin proteger investigados por la NSIA desde 2006, casi todos con resultado mortal. Rasgos comunes: pasos a nivel sin protección en carreteras privadas con poco tráfico, señalización correcta y visibilidad suficiente; la mayoría de los fallecidos conocían el lugar; cruce a velocidad baja y constante sin indicios de detención; ausencia de hallazgos técnicos; usuarios solos en sus vehículos. Existen casi 1.200 pasos a nivel sin protección en Noruega, muchos con tráfico limitado, lo que hace inviable dotarlos de protección técnica.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "No se formulan recomendaciones de seguridad como consecuencia de este accidente. Se identifican lecciones aprendidas dirigidas a usuarios de pasos a nivel sin proteger: detenerse siempre antes de cruzar, no confiarse por la familiaridad con el lugar, y no dejar que condiciones aparentemente favorables reduzcan la vigilancia.",
+ "fecha": "2025-08-25",
+ "titulo_erail": "Fatal accident at Gamme level crossing, km. 102,453 Gjøvikbanen.",
+ "ubicacion_erail": "Gamme level crossing km. 102,453, Gjøvikbanen line",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.6304641,
+ "lng": 10.5974031,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eina",
+ "estacion": "Eina"
+}

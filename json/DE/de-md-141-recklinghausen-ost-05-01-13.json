@@ -1,0 +1,43 @@
+{
+ "id": "de-md-141-recklinghausen-ost-05-01-13",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/141_Recklinghausen_Ost_05-01-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-01/014-3323",
+ "titulo": "Descarrilamiento de vagones cisterna del tren DGS 95748 en la estación de Recklinghausen Ost, línea 2222",
+ "fecha_suceso": "2013-01-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Recklinghausen Ost",
+  "provincia": null,
+  "pk": "4,75",
+  "linea": "2222",
+  "texto": "Zona justo después de la estructura de puente Ovelgönnestraße, pk 4,75, dirección hacia vía 2001 de la estación de Recklinghausen Ost"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "HSL Logistik GmbH"
+ ],
+ "resumen": "El 05.01.2013 a las 16:32 h, el sexto y séptimo vagón cisterna del tren de mercancías DGS 95748 descarrilaron durante la entrada a la vía 2001 de la estación de Recklinghausen Ost, aproximadamente en el pk 4,75, tras pasar la estructura de puente Ovelgönnestraße. El tren, compuesto por 25 vagones cisterna (24 vacíos y uno cargado) con una masa total de 723 t, circulaba desde Neuss Gbf hasta Bad Schandau Ost a unos 55 km/h. Los daños en los vehículos se consideraron secundarios al descarrilamiento. La causa principal se atribuyó a defectos en la superestructura de la vía derivados de una instalación incorrecta de las vigas del puente en abril de 2011.",
+ "causa_directa": "Defectos en la superestructura de la vía en la zona de la estructura de puente Ovelgönnestraße, causados por la instalación incorrecta de las vigas transversales del puente en abril de 2011 (giradas 180°), lo que generó peralte no permitido, rampas y errores de alineación y posición de la vía.",
+ "causas_sistemicas": "El gestor de la infraestructura no detectó el montaje incorrecto de las vigas ni los errores de alineación generados entre abril de 2011 y enero de 2013. No se presentaron actas de aceptación tras el montaje ni constataciones durante inspecciones. Cuando se detectó un límite excedido en la medición GMTZ de abril de 2012, en lugar de prohibir la circulación se impuso una restricción de velocidad a 20 km/h que fue levantada el mismo día. Tras el descarrilamiento se realizaron medidas de reparación no cualificadas que alteraron el estado original de la vía.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5989487,
+ "lng": 7.2265476,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Recklinghausen Ost",
+ "estacion": "Recklinghausen Ost"
+}

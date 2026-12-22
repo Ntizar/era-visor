@@ -1,0 +1,39 @@
+{
+ "id": "hu-473",
+ "pais": "HU",
+ "erail_id": "HU-473",
+ "md_es": "md-es/HU/2008/2008-052-5_Budafok-Haros-07022008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-0052-5",
+ "titulo": "Descarrilamiento de vagón cisterna de gasolina en la vía VII de la estación de Budafok-Háros, Hungría",
+ "fecha_suceso": "2008-02-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budafok-Háros",
+  "provincia": null,
+  "pk": "64+15",
+  "linea": "Budapest-Kelenföld – Pusztaszabolcs – Gyékényes",
+  "texto": "Vía VII de la estación de Budafok-Háros, junto al indicador de límite de seguridad de la vía VI-VII, punto kilométrico 64+15"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV TRAKCIÓ Zrt.",
+  "MÁV Cargo Zrt."
+ ],
+ "resumen": "El 7 de febrero de 2008, el tren de mercancías n.º 83521 descarriló al salir de la vía VII de la estación de Budafok-Háros. El sexto vagón, un vagón cisterna de gasolina (matrícula 33 55 785 1029-9), descarriló con las dos primeras bogies y volcó lateralmente a la velocidad permitida de 10 km/h. No hubo lesiones personales. La sección de catenaria estuvo desconectada varias horas y la maniobra de transvase de la carga finalizó a las 21:26 horas.",
+ "causa_directa": "Deformación permanente de la vía (dilatación del ancho de vía hasta 1475 mm) debida al fuerte envejecimiento de la infraestructura en la vía VII de la estación de Budafok-Háros, que provocó que las ruedas del vagón cayeran entre los carriles por el lado interior del riel.",
+ "causas_sistemicas": "Estado crítico y fuertemente deteriorado de toda la red de vías de la estación desde hace casi 10 años; falta de renovación de traviesas pese a ser necesaria desde 2007; escasez de financiación para reconstrucciones; regulación organizativa excesivamente compleja e ineficaz que impedía decisiones a tiempo; inspecciones de vía no realizadas conforme a la Orden n.º D 5; mediciones dinámicas raras y uso eventual de sus resultados; tráfico adicional de mercancías derivado de la reconstrucción de Budapest-Kelenföld que aumentaba el riesgo en una infraestructura degradada.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La KBSZ consideró que no era necesario emitir recomendación de seguridad dado que los accidentes similares pueden evitarse cumpliendo las normas aplicables y subsanando las deficiencias detectadas. Daños materiales: ~1.000.000 HUF en el vagón, 21.125.402 HUF en la vía y ~650.000 HUF en señalización.",
+ "fecha": "2008-02-07",
+ "titulo_erail": "Train derailment, 07/02/2008, Line 40: Budafok-Haros station (Hungary)",
+ "ubicacion_erail": "Line 40: Budafok-Haros station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

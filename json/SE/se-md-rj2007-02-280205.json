@@ -1,0 +1,38 @@
+{
+ "id": "se-md-rj2007-02-280205",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2005/RJ2007_02-280205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-01/05",
+ "titulo": "Colisión del tren de mercancías 5525 contra un tope de parada con descarrilamiento posterior en Ledsgård, Condado de N",
+ "fecha_suceso": "2005-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ledsgård",
+  "provincia": "Condado de N",
+  "pk": null,
+  "linea": "Línea de la Costa Oeste (entre Lindome y Kungsbacka)",
+  "texto": "Estación de Ledsgård, vía de protección al norte de la señal Lgd 33, dirección hacia Malmö"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Banverket"
+ ],
+ "resumen": "El 28 de febrero de 2005, el tren de mercancías 5525, compuesto por una locomotora eléctrica Rc 1301 y 12 vagones cisterna cargados con cloro, no pudo detenerse antes de la señal de parada Lgd 33 en la estación de Ledsgård. El tren colisionó contra un tope de parada, atravesándolo, y los vagones descarrilaron sobre una zona arcillosa. La causa principal fue que los datos de frenado introducidos en el sistema ATC eran incorrectos (índice de frenado 65 en lugar del valor real equivalente a 36), lo que provocó una curva de frenado insuficiente. El maquinista no percibió la eficacia reducida del frenado durante el trayecto.",
+ "causa_directa": "Los datos del tren introducidos en el sistema ATC en Sävenäs indicaban un índice de frenado significativamente inferior al real (65 frente a equivalente a 36), lo que resultó en una distancia de frenado calculada insuficiente para detener el tren antes de la señal de parada Lgd 33.",
+ "causas_sistemicas": "Procedimientos deficientes en la comprobación funcional y prueba de frenos; falta de consideración de las pendientes de la línea en el diseño del proyecto ATC; distancia de protección insuficiente hasta el tope de parada; ausencia de barreras organizativas claras para el cambio de maquinista y la transmisión correcta de datos de frenado; deficiencias en la gestión de la seguridad de Green Cargo en cuanto a formación, planificación y seguimiento de procedimientos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

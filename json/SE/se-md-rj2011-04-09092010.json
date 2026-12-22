@@ -1,0 +1,48 @@
+{
+ "id": "se-md-rj2011-04-09092010",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2010/RJ2011_04-09092010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2011:04",
+ "titulo": "Accidente en paso a nivel con el tren 3750 en el paso a nivel Solgården, provincia de Västra Götaland, el 9 de septiembre de 2010",
+ "fecha_suceso": "2010-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Stenungsund",
+  "provincia": "Västra Götaland",
+  "pk": "46+529",
+  "linea": "Stora Höga – Stenungsund",
+  "texto": "Paso a nivel Solgården pk 46+529, en el tramo entre Stora Höga y Stenungsund, 1160 m al sur de la estación de Stenungsund"
+ },
+ "entidades": [
+  "SJ AB",
+  "Västtrafik AB",
+  "Trafikverket"
+ ],
+ "resumen": "El 9 de septiembre de 2010, dos mujeres jóvenes fueron atropelladas y fallecieron por el tren 3750 cuando cruzaban el paso a nivel de peatones y ciclistas de Solgården, situado en el área urbana de Stenungsund. El paso a nivel estaba equipado con señales luminosas y acústicas, pero presentaba desviaciones respecto a las normas vigentes, carecía de valla y cartel, y los tiempos de señalización de advertencia eran insuficientes para cruzar de forma segura. La causa directa fue que las personas se encontraban en el cruce al mismo tiempo que pasaba el tren.",
+ "causa_directa": "Las personas fallecidas se encontraban en el cruce a nivel al mismo tiempo que un tren.",
+ "causas_sistemicas": "No se había realizado ningún análisis de riesgos sobre cómo el cambio en la instalación afectaba a otros factores como las condiciones modificadas en los pasos a nivel. El sistema de gestión de la seguridad de Trafikverket no logró detectar que existían defectos sistemáticos en la revisión de los pasos a nivel. Las normas para la selección de protecciones para cruces de nivel se aplicaban de manera diferente dentro de Trafikverket. El cruce presentaba desviaciones en su ejecución al carecer de valla y cartel exigidos por la norma.",
+ "recomendaciones": [
+  "A Transportstyrelsen: garantizar que Trafikverket realice una revisión de los pasos a nivel prestando atención a los pasos a nivel peligrosos y se elaboren planes de medidas actualizados para subsanarlos (RJ 2011:04 R1).",
+  "A Transportstyrelsen: garantizar que Trafikverket, en colaboración con partes interesadas afectadas (municipios, responsables del mantenimiento de carreteras), realice sistemáticamente una revisión de los criterios de protección en los pasos a nivel, elabore planes de medidas y subsane los defectos detectados (RJ 2011:04 R2).",
+  "A Transportstyrelsen: verificar en su supervisión que los gestores de la infraestructura realicen inspecciones de las instalaciones que afectan a la seguridad del tráfico, que estén documentadas y que los defectos detectados se subsanen (RJ 2011:04 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.0722356,
+ "lng": 11.8240469,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stenungsund",
+ "estacion": "Stenungsund"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hr-md-hr-02-11-2015-kona-no-izvje-e-ophodar-za-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 02.11.2015 konaÄ_no_ izvjeÅ¡Ä‡e_ophodar-za WEB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-6/1-16-45",
+ "titulo": "Atropello de un vigilante de vía por un tren en Subespera - Zaprešić, Croacia",
+ "fecha_suceso": "2015-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Zaprešić",
+  "provincia": null,
+  "pk": null,
+  "linea": "M101 (Podsused Tvornica – Zaprešić)",
+  "texto": "Tramo en curva entre Podsused Tvornica y Zaprešić, andén derecho, visibilidad limitada a unos 180 m"
+ },
+ "entidades": [
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 2 de noviembre de 2015, un guardafrenos – inspector de línea de HŽ Infrastruktura fue atropellado y fallecido por un tren de viajeros mientras realizaba una patrulla de inspección de la vía en el tramo M101 entre Podsused Tvornica y Zaprešić. El trabajador resbaló sobre una fina capa de hielo en el andén y cayó a la vía, sin poder ser detectado a tiempo por el maquinista debido a que la zona se encuentra en una curva con visibilidad limitada a unos 180 m y al ruido del tráfico rodado adyacente.",
+ "causa_directa": "La colisión de un tren de viajeros con el guardafrenos – inspector de línea, que resbaló y cayó a la vía.",
+ "causas_sistemicas": "La vía estaba cubierta por una fina capa de hielo; la vía se encuentra inmediatamente adyacente a una carretera con denso tráfico de vehículos que generan ruido significativo; el accidente ocurrió en un tramo en curva con visibilidad limitada a unos 180 m; se detectaron cambios degenerativos en las rodillas del trabajador que podían causar dificultades para el movimiento; no existía obligación reglamentaria de que los superiores informaran a los inspectores sobre las condiciones de trabajo difíciles en condiciones meteorológicas adversas ni comentaran los riesgos de seguridad; los maquinistas no recibían información sobre el movimiento del inspector de línea por la vía.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no emitió recomendaciones de seguridad relacionadas con este accidente. Como observación adicional, se sugiere que los responsables informen a los inspectores de línea sobre los posibles peligros en condiciones meteorológicas adversas y que el administrador de infraestructura informe a las empresas de transporte ferroviario cuando se realice una inspección de línea en esas condiciones.",
+ "fecha": "2015-11-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.844459,
+ "lng": 15.8130155,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zaprešić",
+ "estacion": "Zaprešić"
+}

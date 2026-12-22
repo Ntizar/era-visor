@@ -1,0 +1,50 @@
+{
+ "id": "fr-md-rapport-valence-vf-201011",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2011/Rapport_Valence_VF-201011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-014",
+ "titulo": "Descarrilamiento de tres vagones con choque de un TGV cruzero el 20/10/2011 en Valence d'Agen (82)",
+ "fecha_suceso": "2011-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Valence d'Agen",
+  "provincia": "Tarn-et-Garonne",
+  "pk": "158,900",
+  "linea": "Burdeos–Toulouse",
+  "texto": "Vía 1, curva a la izquierda de gran radio, pk 158,900, aproximación a Valence d'Agen. Los vagones descarrilados se detienen entre los kms 160,400 y 161,100."
+ },
+ "entidades": [
+  "SNCF",
+  "Fret SNCF",
+  "Infrarail",
+  "SNCF Infra",
+  "RFF"
+ ],
+ "resumen": "El 20 de octubre de 2011 a las 16h56, tres vagones tolva cargados de balasto del tren de mercancías SNCF n.º 815761, que circulaba entre Burdeos y Toulouse, descarrilaron poco antes de la estación de Valence d'Agen. El TGV n.º 8568 que circulaba por la vía adyacente recibió proyecciones de balasto y escombros, sufriendo daños en frontal y ventanas. Dos vagones volcados invadieron el gálibo de la vía 2, dañando la locomotora de cola del TGV. La vía 1 quedó gravemente deteriorada en casi 1,5 km. El accidente no causó víctimas.",
+ "causa_directa": "El desenganche en curva de la rueda derecha del eje de cabeza del 19.º vagón del tren de mercancías, provocado por un hundimiento inhabitual de la vía 1 (51 mm en fila izquierda, 13 mm en fila derecha) que generó un defecto de nivelación transversal largo de 38 mm sobre 30 m.",
+ "causas_sistemicas": "Los parámetros normalizados de seguimiento geométrico de la vía no detectan correctamente los defectos de nivelación transversal largos, no activando limitaciones temporales de velocidad. La superposición de defectos geométricos no críticos, combinada con un vagón rígido de centro de gravedad elevado, bastó para provocar el descarrilamiento sin que se impusiera restricción alguna.",
+ "recomendaciones": [
+  "Recomendación R1 (destinatario: SNCF Infra, RFF): Estudiar la pertinencia de introducir un nuevo parámetro de seguimiento geométrico de la vía o mejorar la explotación de los parámetros existentes para detectar eficazmente los defectos de nivelación transversal largo y activar en tiempo oportuno alertas, intervenciones o restricciones de circulación necesarias.",
+  "Invitación a la SNCF: Hacer aplicar sus reglas de conservación y archivado de documentos en sus establecimientos de mantenimiento del material rodante.",
+  "Invitación a la SNCF: Realizar los estudios de riesgos prescritos previamente a toda decisión de eximir a un tren del reconocimiento de aptitud para el transporte."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.1117716,
+ "lng": 0.8916547,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Valence d'Agen",
+ "estacion": "Valence d'Agen"
+}

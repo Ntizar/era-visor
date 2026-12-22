@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-cz-10332-final-report-m-ln-k-cz-10332",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2022/CZ-10332 - Final_Report_Mělník_CZ-10332.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3919/2022/DI",
+ "titulo": "Colisión tras circulación no autorizada de maniobra tras señal S10 con señal de prohibición en la estación de Mělník",
+ "fecha_suceso": "2022-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mělník",
+  "provincia": null,
+  "pk": "371,477",
+  "linea": null,
+  "texto": "Vía de estación n.º 10, señal de salida S10 en el pk 371,637; lugar de colisión en el desvío n.º 11, pk 371,477"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 9 de noviembre de 2022, una maniobra remolcada circuló sin autorización tras la señal principal de salida S10 con señal de prohibición en la estación de Mělník y colisionó con el tren de mercancías Nex 55530. El maquinista de la maniobra no comprobó directamente la indicación de la señal S10, existieron deficiencias de comunicación con el jefe de la cuadrilla de maniobras, y este emitió una instrucción no autorizada para poner en movimiento la maniobra sin acuerdo previo con el jefe de estación. La colisión se produjo sin daños personales, con un daño material total de 105.400 Kč.",
+ "causa_directa": "Circulación no autorizada tras la señal principal S10 con señal «Alto», precedida por la falta de comprobación directa de la señal por parte del maquinista, deficiencias en la comunicación entre el maquinista y el jefe de la cuadrilla de maniobras, y la emisión no autorizada de la instrucción de poner en movimiento la maniobra sin acuerdo con el jefe de estación ni permiso para la maniobra.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): modificar la redacción de la norma interna SŽ D1 para que las obligaciones del maquinista (art. 35, ap. 1, letra f, del decreto 173/1995 Sb.) no se trasladen exclusivamente al empleado que encabeza la maniobra en maniobras remolcadas con cuadrilla.",
+  "A la Autoridad Ferroviaria: modificar la redacción de la norma interna SŽ D1 en cuanto a la condición para la emisión de la instrucción de poner en movimiento la maniobra por parte del jefe de la cuadrilla de maniobras.",
+  "A la Autoridad Ferroviaria: modificar la redacción de la norma interna SŽ D1 en cuanto a la definición de la marcha a la vista."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-11-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3530018,
+ "lng": 14.4924015,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mělník",
+ "estacion": "Mělník"
+}

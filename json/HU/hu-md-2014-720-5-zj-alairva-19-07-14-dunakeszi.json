@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2014-720-5-zj-alairva-19-07-14-dunakeszi",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/2014-720-5_zj_alairva_19-07-14 - Dunakeszi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-720-5",
+ "titulo": "Paso de señal en rojo en la estación de Dunakeszi por el tren n.º 2135, encuentro con el tren n.º 2364",
+ "fecha_suceso": "2014-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Dunakeszi",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Dunakeszi, señal de entrada «D» en posición «¡Alto!», desvío 7 hacia vía VIII"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 2135 rebasó sin autorización la señal de entrada de la estación de Dunakeszi en posición «¡Alto!», desvió un cambio y accedió a la vía VIII, donde se encontró en sentido contrario con el tren n.º 2364 procedente de Budapest. Ambos trenes fueron detenidos a 38 m de distancia, uno por el dispositivo de influencia en la marcha y otro por el maquinista. El suceso se debió a que el maquinista del tren n.º 2135 no percibió las señales de advertencia, posiblemente por falta de aptitud psicológica en ese momento, y a fallos en la regulación del tráfico entre las estaciones implicadas.",
+ "causa_directa": "El maquinista del tren n.º 2135 no percibió el balizamiento de separación amarillo ni la señal repetidora, trató de forma refleja las llamadas de alerta comprimidas y pasó junto a la señal de entrada «D» en posición «¡Alto!» sin frenar. El jefe de vía que viajaba con él tampoco percibió la situación de peligro.",
+ "causas_sistemicas": "El dispositivo de control de tren (EÉVB) no exigía el inicio del frenado como condición para cancelar las alertas de vigilia. El operador de tráfico de Rákospalota-Újpest no siguió los procedimientos regulados ni comunicó las horas de salida. El operador de tráfico de Dunakeszi no exigió la realización correcta del trabajo. La exploración psicológica no es obligatoria en los reconocimientos médicos periódicos de los maquinistas. El proceso de selección de jefes de estación no evaluaba competencias directivas.",
+ "recomendaciones": [
+  "BA2014-720-5-1: Al Ministerio de Desarrollo Nacional — Modificar el Real Decreto n.º 203/2009 (IX.18.) Korm. para que el examen psicológico sea parte obligatoria de los reconocimientos médicos periódicos de los maquinistas.",
+  "BA2014-720-5-02: A la Autoridad Nacional de Transporte — Realizar análisis de riesgos sobre los dispositivos EÉVB instalados en locomotoras y adoptar medidas para reducir el riesgo de manipulación automática de las alertas de vigilia.",
+  "BA2014-720-5-03: A la Autoridad Nacional de Transporte — Examinar en el Sistema de Gestión de la Seguridad de MÁV Zrt. las normas y práctica de formación y nombramiento de directivos (jefes de estación), asegurando que las condiciones de personal para reducir riesgos sean realmente aplicadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-07-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6259102,
+ "lng": 19.1359673,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dunakeszi",
+ "estacion": "Dunakeszi"
+}

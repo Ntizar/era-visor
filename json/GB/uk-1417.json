@@ -1,0 +1,43 @@
+{
+ "id": "uk-1417",
+ "pais": "GB",
+ "erail_id": "UK-1417",
+ "md_es": "md-es/UK/2011/120530_R092012_King's_Cross_10102011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09/2012",
+ "titulo": "Pasajera atrapada en las puertas y arrastrada por el andén en la estación de King's Cross, Londres",
+ "fecha_suceso": "2011-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "King's Cross",
+  "provincia": null,
+  "pk": null,
+  "linea": "King's Cross – Royston",
+  "texto": "Andén 9 (andén terminal) de la estación de London King's Cross"
+ },
+ "entidades": [
+  "First Capital Connect",
+  "Eversholt Rail (365) Limited",
+  "Eversholt Rail UK (Ltd)",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "Una pasajera quedó atrapada en una puerta de un tren Clase 365 y fue arrastrada aproximadamente 20 metros por el andén 9 de la estación de King's Cross, Londres, el 10 de octubre de 2011. La mano izquierda de la pasajera quedó atrapada cuando intentó embarcar mientras se cerraban las puertas; el despachador no comprobó visualmente que nadie quedara atrapado antes de dar la señal de salida. La pasajera sufrió contusiones en los dedos de la mano izquierda. Cuando se activó la alarma de comunicación con pasajeros, el maquinista decidió continuar hasta la siguiente estación en lugar de detener el tren inmediatamente, lo cual era contrario al Libro de Reglas ferroviario.",
+ "causa_directa": "El despachador no cumplió plenamente con el requisito del Libro de Reglas ferroviario de comprobar visualmente que nadie quedara atrapado en las puertas del tren antes de señalar la salida. La dificultad para extraer los dedos atrapados en los sellos de borde de las puertas del tren Clase 365 contribuyó a que la pasajera fuera arrastrada.",
+ "causas_sistemicas": "La pasarela de acceso al andén 9 (andén terminal) obligaba a los pasajeros que partían a atravesar la parte trasera del tren, lo que generaba situaciones de cruce con otros pasajeros. El material de formación sobre el uso del PCA no explicaba con claridad que el tren debía detenerse inmediatamente si se accionaba la alarma al salir de una estación, y varios maquinistas de FCC habrían tomado la misma decisión que el maquinista del incidente.",
+ "recomendaciones": [
+  "Recomendación 1: Eversholt Rail UK (Ltd) debería determinar si la próxima sustitución prevista de los sellos de puerta de la Clase 365 ofrece la oportunidad de modificar los arreglos de sellado para reducir el riesgo de atrapamiento hasta el nivel tan bajo como sea razonablemente practicable; si es viable, considerar modificaciones similares en otras clases del Eversholt Rail Group y poner a disposición de otros propietarios de trenes la información necesaria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-10-10",
+ "titulo_erail": "Accident to persons caused by RS in motion, 10/10/2011, Kings Cross Station, London (United Kingdom)",
+ "ubicacion_erail": "Kings Cross Station, London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

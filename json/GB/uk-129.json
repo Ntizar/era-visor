@@ -1,0 +1,52 @@
+{
+ "id": "uk-129",
+ "pais": "GB",
+ "erail_id": "UK-129",
+ "md_es": "md-es/UK/2006/070524_R132007_East_Didsbury_27082006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13/2007",
+ "titulo": "Locomotora 66 084 se desacopló y se desplazó sin control cerca de East Didsbury, línea Styal, 27 agosto 2006",
+ "fecha_suceso": "2006-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "East Didsbury",
+  "provincia": null,
+  "pk": null,
+  "linea": "Styal",
+  "texto": "Área de obras entre las estaciones de Gatley y Mauldeth Road, aproximadamente 3 millas (4,8 km) al norte de Heald Green, en la vía descendente"
+ },
+ "entidades": [
+  "English, Welsh and Scottish Railway (EWS)",
+  "Network Rail"
+ ],
+ "resumen": "La locomotora no tripulada 66 084 se desacopló de la parte trasera del tren de mercancías 6L22 mientras este se acercaba a la estación de Heald Green. La locomotora retrocedió sin control durante aproximadamente 4,8 km a través de un área de obras entre Gatley y Mauldeth Road, pasando junto a la estación de East Didsbury donde trabajaba personal en la vía. No hubo heridos ya que los trabajadores estaban en otra vía. La causa fue la rotura del enganche de tiro con una fisura por fatiga preexistente, combinada con la ausencia de aire en los depósitos de la locomotora de cola porque la válvula AFT no se había abierto.",
+ "causa_directa": "El enganche de tiro del vagón más retrasado se rompió cuando el tren se encontraba en pendiente ascendente y la locomotora de cola no tenía suministro de aire disponible en sus depósitos para aplicar los frenos.",
+ "causas_sistemicas": "La inspección MPI del enganche no se realizó según lo programado; el único operario MPI carecía de certificación; la documentación indicaba falsamente que la MPI se había realizado; el maquinista no comprendía la necesidad de abrir la válvula AFT; la evaluación periódica de competencia no detectó esta falta; la información crítica se transmitía mediante breves explicaciones sin evaluación formal de comprensión; el riesgo de locomotoras de cola deslizándose sin control no se analizó con suficiente detalle al introducir el trabajo de cabeza y cola.",
+ "recomendaciones": [
+  "Rediseño de las válvulas AFT (destinatario: EWS)",
+  "Modificación de los procedimientos de mantenimiento (destinatario: EWS)",
+  "Formación de reciclaje de los maquinistas en relación con el uso de la válvula AFT (destinatario: EWS)",
+  "Modificación de los procedimientos de evaluación de los maquinistas (destinatario: EWS)",
+  "Descripción unificada para la válvula AFT dentro de EWS (destinatario: EWS)",
+  "Etiquetado claro de las válvulas AFT con nombre, función y posiciones de abierta/cerrada (destinatario: EWS)",
+  "Revisión completa de los procesos para transmitir información crítica a los conductores y evaluar su comprensión (destinatario: EWS)",
+  "Revisión de los procesos para identificar y mitigar peligros introducidos por cambios técnicos u operativos (destinatario: EWS)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-08-27",
+ "titulo_erail": "Other, 27/08/2006, Styal (East Didsbury) (United Kingdom)",
+ "ubicacion_erail": "Styal (East Didsbury)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4093155,
+ "lng": -2.2219984,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "East Didsbury",
+ "estacion": "East Didsbury"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-161009-270410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-161009-270410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0056/2009",
+ "titulo": "Arrollamiento de una persona en el paso a nivel clase C de la estación de Alfafar-Benetússer (Valencia)",
+ "fecha_suceso": "2009-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Alfafar-Benetússer",
+  "provincia": "Valencia",
+  "pk": "107+996",
+  "linea": "300 Madrid (Chamartín)-Valencia (estación del Nord)",
+  "texto": "Paso a nivel clase C, P.K. 107+996, a la salida hacia Valencia desde la estación de Alfafar-Benetússer, vía 2, sentido Valencia"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de octubre de 2009, a las 11:19 h, el tren de viajeros de cercanías 24228 de Renfe Operadora, procedente de Gandía y con destino Valencia-Nord, arrolló a una mujer de 78 años que cruzaba por uno de los pasos peatonales del paso a nivel clase C situado en el P.K. 107+996, en la estación de Alfafar-Benetússer. Las semibarreras estaban bajadas y la señalización indicaba la llegada del tren. La víctima quedó atrapada bajo el tercer coche de la composición en la vía 2. El maquinista hizo uso del silbato y del freno de emergencia, pero no pudo evitar el arrollamiento.",
+ "causa_directa": "La actuación de la víctima, que cruzó por el paso a nivel cuando circulaba el tren 24228, estando las semibarreras bajadas y la señalización alertando de la llegada del mismo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-15-11-2018-zz-velim",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 15.11.2018 ZZ Velim.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4227/2018/DI",
+ "titulo": "Circulación no asegurada de la unidad eléctrica ETR521 «HITACHI Caravaggio» y colisión con maniobra en el circuito de pruebas de Cerhenice",
+ "fecha_suceso": "2018-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "0,71530",
+  "linea": "Železniční zkušební okruh Cerhenice",
+  "texto": "circuito de pruebas ferroviarias Cerhenice, sector de vías de maniobras y estacionamiento (MOK), vía n.º 3; lugar de la colisión en las vías n.º 3 y 5 antes de la aguja n.º 11, km 0,73160"
+ },
+ "entidades": [
+  "Výzkumný Ústav Železniční, a. s.",
+  "Hitachi Rail Italy, S. p. A."
+ ],
+ "resumen": "El 15 de noviembre de 2018, la unidad eléctrica ETR521 «HITACHI Caravaggio», estacionada sin aseguramiento adecuado en la vía n.º 3 del circuito de pruebas ferroviarias de Cerhenice, se desplazó espontáneamente por la pendiente (1,4 ‰) hasta colisionar con una maniobra que circulaba en sentido contrario formada por la locomotora de maniobras HDV 794.001-8. El jefe de maniobras no colocó los topes de forma fiable para impedir el desplazamiento involuntario del tren. El daño total se estimó en 5 498 790 Kč, sin fallecidos ni heridos.",
+ "causa_directa": "No aseguramiento de los vehículos ferroviarios de la unidad eléctrica ETR521 «HITACHI Caravaggio» contra el desplazamiento no deseado. El jefe de maniobras no colocó los topes metálicos dobles en sentidos opuestos a ambos lados de la pendiente en los ejes de uno de los bogies extremos.",
+ "causas_sistemicas": "Descuido (imprudencia) del jefe de maniobras al estacionar la unidad eléctrica ETR521 «HITACHI Caravaggio». No se detectó causa sistémica adicional por parte de la Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad. VÚŽ, a. s. adoptó medidas correctivas internas tras el suceso, incluyendo controles de cumplimiento de procedimientos y una orden informativa sobre inmovilización correcta de DV.",
+ "fecha": "2018-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

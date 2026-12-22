@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-111209-270410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-111209-270410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0063/2009",
+ "titulo": "Rebase de señal por tren AE 147 en la estación de Renedo (Cantabria), con riesgo de colisión con tren de cercanías 26944",
+ "fecha_suceso": "2009-12-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Renedo",
+  "provincia": "Cantabria",
+  "pk": "495+043",
+  "linea": "Santander - Palencia",
+  "texto": "Señal de salida S1/1, tramo Torrelavega – Renedo, municipio de Renedo de Piélagos"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 11 de diciembre de 2009 a las 21:32 h, la locomotora aislada tren AE 147, procedente de Arévalo con destino Muriedes, rebasó indebidamente la señal de salida S1/1 de la estación de Renedo (Cantabria) que presentaba indicación de parada. El tren talonó el desvío nº 4 y quedó parado a 297 metros del tren de viajeros de cercanías 26944, que se encontraba detenido ante la señal de entrada E2, generando un conato de colisión. No hubo víctimas mortales ni heridos, pero se produjeron daños materiales en el espadín de la aguja del cambio nº 4 y una interceptación total de la vía durante 59 minutos.",
+ "causa_directa": "El incidente tuvo su origen en el incumplimiento de las órdenes dadas por las señales al personal de conducción, provocando que el tren AE 147 rebasara indebidamente la señal de salida S1/1, que se encontraba ordenando parada.",
+ "causas_sistemicas": "El maquinista no reconoció la señal de entrada E1 en indicación de anuncio de parada (amarillo), manteniendo e incluso aumentando la velocidad tras superarla. Se incumplieron el artículo 213 del Reglamento General de Circulación y la Carta Circular de Reglamentación nº 11. El maquinista atribuyó el suceso a un despiste.",
+ "recomendaciones": [
+  "63/09-1 (Destinatario: Renfe Operadora): Insistir en la aplicación de las medidas de gestión de seguridad existentes, destacando el aspecto formativo en el estricto cumplimiento de las normas establecidas en el Reglamento General de Circulación, la influencia de los procesos psicológicos en la conducción y la verificación de la aptitud del personal de conducción."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "dk-md-20060908-svenstrup-koll-ovk",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2006/20060908_Svenstrup-koll-ovk.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ610-000035",
+ "titulo": "Tren atropelló a un camión ligero detenido entre las barreras del paso a nivel 491 en Svenstrup (J)",
+ "fecha_suceso": "2006-09-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Svenstrup",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ålborg–Copenhague",
+  "texto": "Paso a nivel 491 en Svenstrup, poco antes del paso a nivel, sentido Copenhague"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El tren rápido 60, que viajaba de Ålborg a Copenhague, colisionó con un camión ligero detenido entre las barreras del paso a nivel 491 en Svenstrup. El maquinista aplicó el freno de emergencia a unos 122 km/h, pero el tren impactó al vehículo a unos 79 km/h tras recorrer 465 metros. El conductor había abandonado el vehículo al ver el tren acercarse. El camión sufrió daños importantes, así como el frontal y lateral del tren y parte de la instalación del paso a nivel.",
+ "causa_directa": "Con gran probabilidad, el conductor no se detuvo antes del paso a nivel después de que se hubiera iniciado el enclavamiento, quedando atrapado entre las barreras.",
+ "causas_sistemicas": "La demora inherente al sistema de barreras completas (unos 7 segundos entre cierre de barrera por carril) puede atrapar vehículos. La ausencia generalizada de detectores de objetos fijos de gran tamaño en los pasos a nivel impide advertir la presencia de un obstáculo antes de mostrar «paso a nivel asegurado» al maquinista.",
+ "recomendaciones": [
+  "La Autoridad de Transporte debe garantizar que la supervisión mediante detector se incluya en la evaluación de riesgos de seguridad de los pasos a nivel y valore si puede incluirse como parte de la especificación de requisitos para pasos a nivel, incluidos los de reconversión/modernización."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.97208,
+ "lng": 9.856217,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Svenstrup",
+ "estacion": "Svenstrup"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-c3-08r-report-300408",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C3_08R_Report-300408.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C3/2008R",
+ "titulo": "Colisión entre una unidad de maniobras y una carretilla elevadora en la vía del puerto profundo de Joensuu, Finlandia",
+ "fecha_suceso": "2008-04-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "vía 183 del puerto profundo (Syväsatama) de Joensuu",
+  "texto": "Vía 183 del puerto profundo (Djuphamn/Syväsatama) de Joensuu, Finlandia"
+ },
+ "entidades": [
+  "VR Cargo Joensuu",
+  "Joensuun Laivaus Oy",
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 30 de abril de 2008 a las 7:04, una unidad de maniobras compuesta por una locomotora Dr14 y 12 vagones de mercancías colisionó con una carretilla elevadora pesada que cruzaba la vía 183 del puerto profundo de Joensuu. El jefe de maniobras resultó gravemente herido, un vagón sufrió daños menores y la carretilla elevadora quedó muy dañada. La causa fue que el conductor de la carretilla no observó la unidad de maniobras que se aproximaba antes ni durante su giro para cruzar la vía.",
+ "causa_directa": "El conductor de la carretilla elevadora no observó la unidad de maniobras que se aproximaba antes de girar ni durante su giro para cruzar la vía; solo la observó en el momento de la colisión.",
+ "causas_sistemicas": "En la zona portuaria no había dispositivos de aviso que advirtieran de la presencia de una unidad de maniobras en movimiento. La lesión del jefe de maniobras se agravó porque, debido a su obligación de vigilancia, tuvo que permanecer de pie sobre el escalón del amortiguador derecho del primer vagón, sin poder situarse en el escalón angular por la presencia de un andén de carga elevado junto a la vía.",
+ "recomendaciones": [
+  "[S253] Trasladar los contenedores de almacenamiento situados junto a la vía más lejos de esta para que no obstaculicen la visibilidad al aproximarse al puerto.",
+  "Incluir en las instrucciones de las distintas partes información relativa a las luces de aviso (función y significado).",
+  "Retirar el andén de carga situado junto a la vía si ya no es necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-04-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

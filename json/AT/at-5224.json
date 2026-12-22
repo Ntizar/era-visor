@@ -1,0 +1,50 @@
+{
+ "id": "at-5224",
+ "pais": "AT",
+ "erail_id": "AT-5224",
+ "md_es": "md-es/AT/2016/795.376_EUB_1.0_final 26.12.2016.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.376-IV/SUB/SCH/2016",
+ "titulo": "Descarrilamiento del tren Z 48600 en la estación de Spittal-Millstättersee por rotura de eje de rodadura (fatiga)",
+ "fecha_suceso": "2016-12-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Spittal-Millstättersee",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Al entrar en la estación de Spittal-Millstättersee, sentido de circulación 2"
+ },
+ "entidades": [
+  "ÖBB-Produktion GmbH",
+  "Rail Cargo Austria AG",
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Technische Services GmbH",
+  "HŽ CARGO d.o.o.",
+  "WEGH Group SpA"
+ ],
+ "resumen": "El 26 de diciembre de 2016, al entrar el tren de mercancías Z 48600 en la estación de Spittal-Millstättersee, se produjo la rotura por fatiga del eje de rodadura delantero del bogie delantero del segundo vagón (31 78 6650 572-8), provocando un descarrilamiento y la separación del tren entre el primer y el segundo vagón. El maquinista percibió un tirón y una nube de polvo, activando una frenada de emergencia. Un portarrodillos arrancado fue lanzado a través del terraplén ferroviario hasta una vía pública. La investigación determinó que la causa fue una fisura por fatiga preexistente no detectada durante las inspecciones de mantenimiento previas.",
+ "causa_directa": "Rotura por fatiga del eje de rodadura delantero del bogie delantero del vagón de mercancías clase Fals-z 31 78 6650 572-8, originada por una fisura preexistente no detectada en las inspecciones de mantenimiento anteriores.",
+ "causas_sistemicas": "La fisura por fatiga no fue detectada en los mantenimientos previos del eje. Los métodos de inspección no destructiva aplicados (UT sin MT complementaria) pueden no ser suficientes para detectar fisuras superficiales o subsuperficiales. No se dispone de documentación sobre verificaciones EVIC realizadas al titular HŽ Cargo. La sobrecarga del vehículo puede haber contribuido al crecimiento de la fisura.",
+ "recomendaciones": [
+  "A 2017/017: Verificar si debe continuarse la verificación aleatoria conforme a EVIC por parte del RU. Nota: esto también afecta a otros tráficos de mercancías a granel. Destinatario: NSA / Todos los EVU.",
+  "A 2017/018: Verificar si debe intensificarse la supervisión permanente de los vagones de mercancías en cuanto a sobrecarga mediante puntos de control de recorrido de tren. Destinatario: NSA / IM."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-12-26",
+ "titulo_erail": "Train derailment, 26-12-16, Station Spittal-Millstättersee (Austria)",
+ "ubicacion_erail": "Station Spittal-Millstättersee",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7957318,
+ "lng": 13.4875151,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Spittal-Millstättersee",
+ "estacion": "Spittal-Millstättersee"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "si-10884",
+ "pais": "SI",
+ "erail_id": "SI-10884",
+ "md_es": "md-es/SI/2019/si-10884 - final report, postaja rimske toplice, 14. 8. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-18/2019/8",
+ "titulo": "Descarrilamiento del tren de mercancías internacional n.º 41914 en el desvío n.º 1 de la estación de Rimske Toplice, Eslovenia",
+ "fecha_suceso": "2019-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rimske Toplice",
+  "provincia": null,
+  "pk": "509,358",
+  "linea": "Zidani Most – Celje (línea n.º 30)",
+  "texto": "Desvío n.º 1 de la estación de Rimske Toplice, entrada a la vía n.º 2 desde la vía izquierda correcta del tramo entre Zidani Most y Rimske Toplice"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura d.o.o.",
+  "SŽ - Tovorni promet d.o.o.",
+  "SŽ - VIT d.o.o."
+ ],
+ "resumen": "El 14 de agosto de 2019 a las 17:20 h, durante la entrada del tren de mercancías internacional n.º 41914 a la vía n.º 2 de la estación de Rimske Toplice, la locomotora eléctrica 91 79 1 363-013-8 descarriló al pasar por el desvío n.º 1. Las ruedas izquierdas de los tres ejes del primer bogie treparon sobre la aguja izquierda y se deslizaron hacia el canal entre la aguja y el carril base, provocando el descarrilamiento también del segundo bogie. El frente de la locomotora se detuvo en el PK 509,434, a 83,56 m del punto inicial del descarrilamiento. Se produjeron daños en el dispositivo de enganche del primer vagón y en los desvíos n.º 1 y 3.",
+ "causa_directa": "La deformación del material de la cabeza del carril derecho base, extendido hacia ambos lados, junto con la adaptación progresiva de la forma de la cabeza del carril a la forma cónica-troncocónica de la superficie de rodadura de las ruedas, provocó que las ruedas izquierdas treparan sobre la aguja izquierda del desvío n.º 1.",
+ "causas_sistemicas": "El desvío n.º 1 estaba instalado en una zona desfavorable: en la transición desde una curva derecha hacia la recta, lo que generaba sobreelevación en el lado izquierdo y concentraba el centro de gravedad de los vehículos en el carril derecho inferior. Esta condición favorecía la compresión y deformación progresiva del carril base derecho durante las marchas en desvío, sin que se detectaran deformaciones ni desgastes suficientes en los mantenimientos previos.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura d.o.o.: Realizar trabajos de mantenimiento imprescindibles para reducir el riesgo antes de circulaciones intensivas en posición desviada a través de agujas desgastadas previstas para sustitución.",
+  "A SŽ-Infrastruktura d.o.o.: Elaborar procedimientos para cada elemento individual de aparato de cambio relativos al seguimiento y control del riesgo.",
+  "A SŽ-Infrastruktura d.o.o.: Durante la monitorización de los elementos de aparatos de cambio, detectar deformaciones y desgastes de las traviesas básicas, especialmente en las zonas de las agujas más expuestas al riesgo (zonas en curvas)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-14",
+ "titulo_erail": "Train derailment, 14/8/2019, Rimske Toplice station, switch No. 1 (km 509.358)",
+ "ubicacion_erail": "Rimske Toplice station, switch No. 1 (km 509.358)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.123666,
+ "lng": 15.203051,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rimske Toplice",
+ "estacion": "Rimske Toplice"
+}

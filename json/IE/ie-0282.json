@@ -1,0 +1,43 @@
+{
+ "id": "ie-0282",
+ "pais": "IE",
+ "erail_id": "IE-0282",
+ "md_es": "md-es/IE/2012/2013R002_Tractor_struck_train_20062012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2013-002",
+ "titulo": "Colisión entre un tractor y un tren en el paso a nivel XE020, Condado de Clare, Irlanda",
+ "fecha_suceso": "2012-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Clare",
+  "pk": null,
+  "linea": "Limerick–Galway",
+  "texto": "Paso a nivel XE020 en la carretera R462, cerca de Cratloe"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "El 20 de junio de 2012 a las 14:50, un tren de pasajeros que viajaba desde Limerick a Galway colisionó con un tractor en el paso a nivel XE020, cerca de Cratloe, Condado de Clare. El conductor del tren no fue inicialmente consciente de la colisión y continuó hasta Sixmilebridge. El conductor del tractor resultó ileso pero el tractor sufrió daños frontales. Se detectó un retraso sustancial en la comunicación con los servicios de emergencia.",
+ "causa_directa": "El tractor entró en la trayectoria barrida del tren mientras el tren pasaba por el paso a nivel.",
+ "causas_sistemicas": "Las distancias de visibilidad del paso a nivel no cumplían los requisitos de la norma técnica CCE-TMS-380. Iarnród Éireann no pudo cerrar el paso a nivel debido a la falta de acuerdo entre propietarios de terrenos y no introdujo medidas de seguridad adecuadas. El Modelo de Riesgo de Pasos a Nivel (LCRM) de IÉ podría no haber priorizado los trabajos en este cruce como resultado de bajas clasificaciones de riesgo.",
+ "recomendaciones": [
+  "IÉ debería cerrar, trasladar o modificar el paso a nivel para cumplir con las distancias de visibilidad requeridas en el estándar técnico CCE-TMS-380.",
+  "IÉ debería revisar sus sistemas de gestión de pasos a nivel que no cumplen con las distancias de visibilidad establecidas en el estándar técnico CCE-TMS 380, para garantizar que cualquier medida de mitigación sea eficaz para reducir el riesgo.",
+  "IÉ debería auditar su sistema LCRM para asegurar que identifica correctamente los pasos a nivel de alto riesgo e identifica medidas adecuadas de mitigación del riesgo para pasos a nivel individuales.",
+  "IÉ debería revisar sus procedimientos para la gestión de accidentes para asegurar que la comunicación con los servicios de emergencia es clara y proporciona la información necesaria para localizar un accidente sin demora indebida (reiterada).",
+  "El personal de IÉ que pueda ser requerido para contactar con los servicios de emergencia debería tener disponible fácilmente la información apropiada para poder dar instrucciones claras a los servicios de emergencia; esta información debería actualizarse en el Libro de Reglas de IÉ."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-06-20",
+ "titulo_erail": "Level crossing accident, 6/20/2012, XE020 (Ireland)",
+ "ubicacion_erail": "XE020",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

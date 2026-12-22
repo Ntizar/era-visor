@@ -1,0 +1,44 @@
+{
+ "id": "hu-0341",
+ "pais": "HU",
+ "erail_id": "HU-0341",
+ "md_es": "md-es/HU/2012/HU - 11.10.2012_685_5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-685-5; 2013-262-5",
+ "titulo": "Encuentros en sentido contrario de tranvías en tramo de vía única, línea 4, Szeged",
+ "fecha_suceso": "2012-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Szeged",
+  "pk": null,
+  "linea": "Línea de tranvía 4",
+  "texto": "Entre las paradas Dugonics tér y Vitéz utca (suceso 2012-685-5); desvío de Vám tér (suceso 2013-262-5)"
+ },
+ "entidades": [
+  "Szegedi Közlekedési Kft.",
+  "KBSZ"
+ ],
+ "resumen": "En la red de tranvías de Szeged se produjeron múltiples eventos ferroviarios imprevistos por encuentros en sentido contrario en tramos de vía única de la línea 4. El primero investigado (2012-685-5) ocurrió el 11 de octubre de 2012, cuando dos tranvías circularon en sentido contrario entre las paradas Dugonics tér y Vitéz utca sin colisionar. El segundo (2013-262-5) ocurrió el 9 de abril de 2013, cuando una composición salió del apartadero de Vám tér en sentido contrario a otro tranvía; durante la marcha atrás posterior, un bogie descarriló en el cambio de aguja. No hubo fallecidos ni heridos graves en ningún caso.",
+ "causa_directa": "Errores humanos de los conductores: partida de la parada sin esperar al tranvía que venía en sentido contrario, ignorando la información del horario de servicio sobre los cruces de vehículos.",
+ "causas_sistemicas": "Ausencia de un enlace de enclavamiento continuo en la línea 4 que impidiera la circulación en sentido contrario. La falta de identificación física visible de los números de tren en los vehículos dificultaba la identificación inequívoca del tren contrario. La división de la atención del maquinista en las paradas contribuyó a partidas prematuras. La normativa sobre flujo de información y competencias no estaba suficientemente armonizada entre instrucción sectorial e instrucciones de empresa.",
+ "recomendaciones": [
+  "Restablecer de inmediato el enclavamiento en caso de avería y procurar el mantenimiento continuo de su operatividad.",
+  "Colocar placas indicadoras de número de tren en lugar bien visible de los vehículos para facilitar la identificación del tren contrario.",
+  "Reforzar la conciencia del maquinista sobre la posibilidad de solicitar información al despachador por radio URH o teléfono móvil ante cualquier duda.",
+  "Armonizar las normas de la instrucción sectorial con las instrucciones de empresa respecto al orden de las fuentes de información utilizadas.",
+  "Realizar formaciones y formaciones periódicas de repetición para reforzar la atención a la información de cruces de vehículos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe cubre conjuntamente dos eventos (2012-685-5 y 2013-262-5) por su naturaleza similar e identidad de causas. Se documentan además múltiples sucesos previos y posteriores similares en las líneas 3, 3F y 4. En el suceso 2013-262-5 se produjo daño material aproximado de 300 000 Ft en el vehículo 901-902 psz por descarrilamiento durante la marcha atrás.",
+ "fecha": "2012-10-11",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 2012.10.11., Szeged, Dugonics tér (Hungary)",
+ "ubicacion_erail": "Szeged, Dugonics tér",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

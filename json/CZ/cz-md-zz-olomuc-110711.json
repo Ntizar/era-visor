@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-zz-olomuc-110711",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Olomuc-110711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2056/2011/DI",
+ "titulo": "Colisión del tren de mercancías Pn 67261 con un obstáculo en la estación Olomouc hl. n.",
+ "fecha_suceso": "2011-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Olomouc hl. n.",
+  "provincia": null,
+  "pk": "86,515",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "desvío n.º 89, pk 86,515, línea principal Přerov – Česká Třebová"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 11 de julio de 2011, el tren de mercancías Pn 67261 colisionó con equipo de mantenimiento de la infraestructura situado en el desvío n.º 89 de la estación Olomouc hl. n., que estaba fuera de servicio por reparación. El jefe de maniobras estableció una ruta para el tren a través del desvío excluido, ya que no existía un dispositivo auxiliar aprobado que impidiera el establecimiento accidental de dicha ruta. El maquinista detectó la situación y aplicó frenado de acción rápida, pero la corta distancia impidió detener el tren antes del impacto. No hubo fallecidos ni heridos; el coste total fue de 41.200 CZK.",
+ "causa_directa": "Establecimiento de una ruta de tren incorrecta para el tren Pn 67261 a través del punto excluido (aguja n.º 89) por infracción del personal de estación.",
+ "causas_sistemicas": "1) Posibilidad de establecer accidentalmente una ruta a través del desvío n.º 89 desde la vía de estación n.º 53 mediante la aguja n.º 103. 2) El puesto de mando central no estaba equipado con un dispositivo auxiliar de memoria aprobado para asegurar el conmutador de cambio individual de agujas n.º 89/103. 3) Falta de procedimientos definidos para prevenir el establecimiento no deseado de rutas a través de puntos excluidos cuando no puede utilizarse la señal temporal «Alto, vía cerrada».",
+ "recomendaciones": [
+  "Dirigida al gestor de la infraestructura SŽDC, s. o.: determinar un procedimiento tecnológico para las personas responsables de la cobertura de puntos excluidos en la estación en los casos en que la cobertura con señal móvil «Alto» no pueda realizarse, mediante la imposibilidad de establecer accidentalmente todas las rutas posibles o mediante la inmovilización de la aguja o troncalizador.",
+  "Dirigida a la Autoridad Ferroviaria Checa (Drážní úřad): adoptar medidas propias para garantizar que la recomendación anterior se aplique también en otros explotadores de vías ferroviarias de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

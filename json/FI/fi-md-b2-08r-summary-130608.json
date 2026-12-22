@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b2-08r-summary-130608",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B2-08R-Summary-130608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de tranvías en la parada Mäkelänrinne, Mäkelänkatu, Helsinki, Finlandia",
+ "fecha_suceso": "2008-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mäkelänrinne",
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Parada Mäkelänrinne, en Mäkelänkatu, Helsinki"
+ },
+ "entidades": [
+  "Helsinki City Transport"
+ ],
+ "resumen": "El 13 de junio de 2008 a las 13:50, un tranvía de la línea 1 colisionó con la parte trasera de un tranvía de la línea 7B en la parada Mäkelänrinne, en Mäkelänkatu, Helsinki. Dos personas resultaron gravemente heridas y un conductor más 22 personas resultaron levemente heridas. Los tranvías permanecieron sobre los raíles; la parte trasera del tranvía de la línea 7B quedó sustancialmente dañada y el frontal del tranvía de la línea 1 sufrió daños menores. Los daños supusieron un coste total de 60.000 EUR.",
+ "causa_directa": "El conductor del tranvía que se aproximaba por detrás no logró detener el tranvía a tiempo, intentándolo aparentemente mediante métodos de frenado incorrectos, en la creencia de que los frenos no funcionaban correctamente.",
+ "causas_sistemicas": "Inexperiencia del conductor, la posibilidad de que anticipara que el tranvía situado delante abandonaría la parada antes, y la sospecha del conductor de que los frenos no funcionaban correctamente, lo que condujo al uso del método de frenado incorrecto.",
+ "recomendaciones": [
+  "Enseñar a los conductores de tranvía a frenar de la manera adecuada.",
+  "Helsinki City Transport debería determinar la forma más eficiente de frenar para cada tipo de situación, concretando una única forma correcta de frenar en distintos tipos de situaciones.",
+  "Proporcionar a los conductores de tranvía un programa de formación personalizado y progresivo en el que se documente el rendimiento y se acredite que las competencias se han aprendido adecuadamente.",
+  "Buscar métodos para asegurar que las trampillas de suelo de los tranvías permanezcan aseguradas en todas las condiciones, para prevenir lesiones a pasajeros durante una colisión u otras situaciones.",
+  "Dotar a los tranvías de un botiquín de primeros auxilios para mejorar la disponibilidad de primeros auxilios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

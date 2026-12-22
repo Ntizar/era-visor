@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-140610-310111-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-140610-310111-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2010",
+ "titulo": "Descarrilamiento del tren de mercancías FR 901 de Feve entre Cerdido y Ortigueira (A Coruña)",
+ "fecha_suceso": "2010-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "A Coruña",
+  "pk": "43+559",
+  "linea": "11 Ferrol – Gijón",
+  "texto": "PK 43+559, entre las estaciones de Ponte Mera y Santa María de Mera, en el trayecto entre Cerdido y Ortigueira, curva a la derecha según sentido de marcha, radio 141 m"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 14 de junio de 2010 a las 08:32 h, el tren de mercancías FR 901 de Feve, procedente de Ferrol con destino Xove, descarrila en una curva a la derecha en el PK 43+559 de la línea 11 Ferrol–Gijón, entre Cerdido y Ortigueira. Seis vagones (plataformas) descarrilan hacia el lado exterior de la curva y el tren queda fraccionado en dos partes. El tren circulaba a 77 km/h cuando la velocidad máxima permitida era 60 km/h. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "El accidente se produce al circular el tren FR 901 con exceso de velocidad (77 km/h frente a los 60 km/h máximos permitidos).",
+ "causas_sistemicas": "Incorrecto establecimiento de la velocidad del tramo en la zona del accidente. La insuficiencia de peralte en la curva supera el valor máximo permitido por la norma NIF Vía 002, incluso adoptando el peralte máximo permitido en Feve.",
+ "recomendaciones": [
+  "Establecer un programa de sondeos con lecturas periódicas de los registradores de seguridad, con objeto de comprobar si el comportamiento de los maquinistas se ajusta a la reglamentación. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

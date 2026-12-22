@@ -1,0 +1,45 @@
+{
+ "id": "pl-md-final-report-mlawa1-10062008",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2008/Final-report-Mlawa1_10062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IZKI-732-15/2008",
+ "titulo": "Colisión entre tren expreso 3513 y vehículo en paso a nivel de categoría A en km 127,882, tramo Konopki–Mława",
+ "fecha_suceso": "2008-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "voivodato de Mazovia",
+  "pk": "127,882",
+  "linea": "009 Warszawa Wsch. Osob.–Gdańsk Gł., tramo Konopki–Mława",
+  "texto": "Paso a nivel categoría «A» en el pk 127,882, vía número 1, sentido Konopki–Mława, cruce con calles Szreńska y Sienkiewicza en Mława"
+ },
+ "entidades": [
+  "PKP Intercity S.A.",
+  "PKP PLK S.A.",
+  "PKP Cargo S.A.",
+  "Koleje Mazowieckie – KM Sp z o.o."
+ ],
+ "resumen": "El 9 de junio de 2008 a las 15:59, el tren expreso 3513 (Kraków–Gdynia), traccionado por la locomotora EP07-372 de PKP Intercity, circulaba a 115 km/h por la vía 1 del tramo Konopki–Mława cuando un automóvil Toyota Camry entró en el paso a nivel de categoría «A» del pk 127,882 con las barreras abiertas, siendo atropellado por el tren. El maquinista advirtió la situación señalando «atención» y activó la frenada de emergencia, pero no pudo evitar la colisión. La guardabarreras Ewa Lewicka se encontraba en la sala y no cerró las barreras ni emitió señales. El conductor del vehículo resultó herido y la guardabarreras fue trasladada al hospital.",
+ "causa_directa": "No cierre de las barreras del paso a nivel de categoría «A» antes del paso del tren expreso 3513 que se aproximaba, como consecuencia de lo cual se produjo el atropello del tren a un vehículo rodante.",
+ "causas_sistemicas": "Las condiciones ergonómicas del puesto de trabajo de la guardabarreras dificultan la visibilidad del frente del tren que se aproxima por la vía nº 1, impidiendo la reacción adecuada en el momento oportuno. Ausencia de notificación de los puestos anunciadores de las estaciones Mława y Konopki sobre la salida del tren. Arbustos y malas hierbas junto a la vía nº 2 limitan la visibilidad del conductor del vehículo rodante hacia la vía nº 1.",
+ "recomendaciones": [
+  "Establecimiento de Líneas Ferroviarias: introducir el principio de notificar a las guardianas de paso a nivel de cada tren mediante llamada individual y transmisión telefónica del número de tren, e indicar la hora de recepción de la notificación tanto para la guardiana como para el responsable de circulación.",
+  "PKP PLK S.A. Establecimiento de Líneas Ferroviarias en Olsztyn: elaborar un boletín informativo sobre el accidente de categoría A18 y distribuirlo a los establecimientos del grupo PKP y a los operadores ferroviarios con contratos de cesión de vías.",
+  "Establecimiento de Líneas Ferroviarias en Olsztyn: presentar solicitud de inversión a IR Gdańsk para la instalación de dispositivos de señalización de aproximación de trenes en el paso a nivel del km 127,882 de la línea 009.",
+  "Modernización en curso de la línea 009: prevé la construcción de un viaducto hasta 2010."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-6203",
+ "pais": "CZ",
+ "erail_id": "CZ-6203",
+ "md_es": "md-es/CZ/2020/CZ-6203-Investigation_report_Stara_Hut.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-624/2020/DI",
+ "titulo": "Colisión del tren Os 2012 con un camión en el paso a nivel P5737 entre Dobříš y Malá Hraštice con descarrilamiento",
+ "fecha_suceso": "2020-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Dobříš – Malá Hraštice",
+  "provincia": null,
+  "pk": "3,119",
+  "linea": "Dobříš – Apartadero Skochovice",
+  "texto": "vía ferroviaria de categoría regional, entre las estaciones ferroviarias de Dobříš y Malá Hraštice, paso a nivel ferroviario P5737 en el pk 3,119"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de febrero de 2020 a las 11:41 h, el tren regional de pasajeros Os 2012 colisionó con un camión (conjunto rodante) en el paso a nivel ferroviario P5737 entre las estaciones de Dobříš y Malá Hraštice, produciéndose el descarrilamiento del tren. El conductor del camión entró no autorizada en el paso a nivel cuando el tren se aproximaba y era posible verlo y oírlo. Se registraron 4 heridos y daños por un total de 12 552 081 Kč.",
+ "causa_directa": "Entrada no autorizada del conjunto rodante (camión) en el paso a nivel ferroviario P5737 en el momento en que se aproximaba el tren Os 2012 y era posible verlo y oírlo.",
+ "causas_sistemicas": "Visión limitada del conductor del camión hacia la vía y el tren debido a la orientación de la traza y la posición paralela de la carretera II/114 con la vía ferroviaria, visión degradada de vehículos en sentido contrario por crecimiento de vegetación en el borde del bosque, impedimento de visión del conductor del camión hacia el tren tras iniciar la maniobra de desvío, deficiencias en el cálculo del momento de tráfico del paso a nivel, control interno insuficiente, colocación incorrecta de la señal de aviso «Pite», y norma interna del gestor de infraestructura que permitía acortar las longitudes de visibilidad prescritas sin garantizar la seguridad.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar medida para dotar el paso a nivel P5737, actualmente protegido solo con cruces de San Andrés, de una instalación de señalización de paso a nivel con barreras, reduciendo la probabilidad de entrada no autorizada al paso a nivel.",
+  "Al Ayuntamiento de Dobříš: poda y recorte de vegetación (ramas de árboles, arbustos) o tala de árboles en el borde del bosque en el lado interior de la curva de la carretera II/114 para mejorar la visibilidad del conductor y permitir la detección temprana de vehículos en sentido contrario.",
+  "A la Autoridad Ferroviaria en colaboración con el Ayuntamiento de Dobříš: garantizar la instalación de un espejo retrovisor de tráfico junto al paso a nivel P5737 para mejorar las posibilidades de visión del conductor que gira desde la carretera II/114 (desde Stará Huť).",
+  "A la Autoridad Ferroviaria en colaboración con el Ayuntamiento de Dobříš: garantizar la seguridad vial mediante la instalación de la señal DZ P6 «¡Alto, ceda el paso!» antes del paso a nivel P5737 en el sentido procedente del recinto de la empresa Zdeněk Kulda, o mediante la eliminación del cartel publicitario o reducción de velocidad en la vía de servicio de dicha empresa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-21",
+ "titulo_erail": "Level crossing accident, 21-02-20, level crossing No. P5737 between DobríÅ¡ and Malá HraÅ¡tice stations (Czech Republic)",
+ "ubicacion_erail": "level crossing No. P5737 between DobríÅ¡ and Malá HraÅ¡tice stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

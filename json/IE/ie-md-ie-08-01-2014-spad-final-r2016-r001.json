@@ -1,0 +1,38 @@
+{
+ "id": "ie-md-ie-08-01-2014-spad-final-r2016-r001",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2014/IE 08.01.2014 SPAD_Final_R2016_R001.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-R001",
+ "titulo": "Investigación sobre los SPAD en la red de Iarnród Éireann, de enero de 2012 a junio de 2015",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Irlanda",
+  "pk": null,
+  "linea": "Red de IÉ (Iarnród Éireann)",
+  "texto": "Varios puntos kilométricos de la red de IÉ; casos de estudio en Millstreet (Cork), Gortavogher (Condado de Clare) y Muine Bheag"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "RAIU"
+ ],
+ "resumen": "La RAIU llevó a cabo una revisión completa de cuarenta y cinco eventos SPAD (Señal Pasada en Peligro) de Categoría A ocurridos en la red de Iarnród Éireann entre enero de 2012 y junio de 2015. Los SPAD se dividieron en tres tipos: SPAD durante operaciones normales, SPAD durante operaciones degradadas y SPAD de Salida Contra Señal/Salida en Amarillo. Se seleccionaron como principales estudios de caso tres SPAD con las clasificaciones de riesgo más altas: Millstreet (8/12/2013), Gortavogher (19/12/2013) y Muine Bheag (9/4/2013). En el caso de Millstreet, dos trenes ocuparon la misma sección de línea viajando uno hacia el otro tras un SPAD, deteniéndose a 175 metros de distancia.",
+ "causa_directa": "En el caso de Millstreet, el conductor del Tren A303 no vio que la señal TL223 mostraba indicación de parada y continuó conduciendo hacia la estación. En el caso de Gortavogher, fallos en equipos de señalización por descargas atmosféricas provocaron que señales y pasos a nivel quedaran sin iluminación.",
+ "causas_sistemicas": "Las habilidades no técnicas (como las Técnicas de Prevención de Errores) no se promueven, entrenan, evalúan ni supervisan adecuadamente durante la formación de conductores y la gestión de la competencia. El Manual del Regulador de Tráfico no incluye instrucciones específicas ni evaluación dinámica de riesgos para alterar movimientos programados. La Norma de Visibilidad y Espaciado de Señales de Vía de IÉ no aborda adecuadamente los riesgos asociados con elementos distractores cerca de las señales. La protección básica contra sobrepaso en zonas de vías únicas con apartaderos de cruce no proporciona protección suficiente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe basado en la revisión de 45 eventos SPAD en un período de tres años y medio. Incluye tres investigaciones exhaustivas como casos de estudio.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

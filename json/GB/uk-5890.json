@@ -1,0 +1,48 @@
+{
+ "id": "uk-5890",
+ "pais": "GB",
+ "erail_id": "UK-5890",
+ "md_es": "md-es/UK/2018/R122019_190926_Gatwick_02122018.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2019",
+ "titulo": "Casi accidente con un trabajador de vía cerca de la estación de Gatwick Airport",
+ "fecha_suceso": "2018-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Gatwick Airport",
+  "provincia": "Surrey y West Sussex",
+  "pk": null,
+  "linea": "línea principal entre Londres y Brighton",
+  "texto": "A unos 400 metros al norte de la estación de Gatwick Airport, en la vía principal entre Londres y Brighton, a unas 26 millas 22 cadenas desde London Bridge."
+ },
+ "entidades": [
+  "Network Rail",
+  "Southern (parte de Govia Thameslink Railway)",
+  "BAM Nuttall",
+  "Deploy UK Rail Ltd"
+ ],
+ "resumen": "El 2 de diciembre de 2018 a las 23:24, un controlador de seguridad en obra (COSS) evitó por poco ser alcanzado por un tren entre Horley y Gatwick Airport. El COSS realizaba trabajos relacionados con el aislamiento eléctrico de los raíles conductores y se apartó aproximadamente un segundo antes de que el tren, que circulaba a unos 56 km/h, lo alcanzara. La planificación del aislamiento no proporcionó información suficiente sobre la ubicación real del trabajo, y el sistema de trabajo previsto no ofrecía protección adecuada frente a movimientos de trenes en esa ubicación. El COSS reconoció la falta de protección pero ejecutó la tarea sin establecer un sistema seguro alternativo, y otro trabajador no cuestionó el método inseguro. Nadie resultó herido.",
+ "causa_directa": "El COSS realizó la tarea pese a reconocer que el sistema de trabajo planificado carecía de protección adecuada frente a los movimientos de trenes, sin implementar un sistema de trabajo seguro alternativo. Un segundo trabajador de vía no cuestionó el método de trabajo inseguro.",
+ "causas_sistemicas": "Los procesos de aislamiento de Network Rail no proporcionaban a los planificadores externos información suficiente para planificar siempre sistemas de trabajo seguros. Los planificadores de BAM Nuttall carecían de la información necesaria para determinar la ubicación exacta de los trabajos y de las habilidades y experiencia necesarias para comprender esta limitación, por lo que proporcionaron un sistema de trabajo sin protección frente a movimientos de trenes en la ubicación real de la tarea.",
+ "recomendaciones": [
+  "Network Rail debe mejorar sus procesos de planificación de aislamientos de raíl conductor para proporcionar a los planificadores de sistemas seguros de trabajo información sencilla, clara y precisa sobre las ubicaciones donde se realizará el trabajo de aislamiento.",
+  "BAM Nuttall debe mejorar sus procesos de planificación y verificación de sistemas seguros de trabajo para que todos los planes incluyan protección para las posiciones reales de trabajo, los planificadores busquen información adicional cuando sea necesaria y las personas responsables participen en la planificación según los estándares de Network Rail."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-12-02",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12-2-2018, Gatwick Airport (United Kingdom)",
+ "ubicacion_erail": "Gatwick Airport",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1567346,
+ "lng": -0.1609224,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gatwick Airport",
+ "estacion": "Gatwick Airport"
+}

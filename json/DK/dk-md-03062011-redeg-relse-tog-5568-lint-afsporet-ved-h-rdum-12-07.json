@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-03062011-redeg-relse-tog-5568-lint-afsporet-ved-h-rdum-12-07",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/03062011___Redegørelse___Tog_5568_(Lint)_afsporet_ved_Hørdum_(12.07.2012).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 610-2012-6",
+ "titulo": "Descarrilamiento de un coche Lint 41 en el paso a nivel 160 cerca de Hørdum, Dinamarca",
+ "fecha_suceso": "2011-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hørdum",
+  "provincia": null,
+  "pk": "52.087",
+  "linea": "Thisted–Struer",
+  "texto": "A menos de 2 km de la estación de Hørdum, inmediatamente después del paso a nivel 160, sentido Struer"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El tren 5568 con destino a Struer, compuesto por coches Lint 41 (número Arriva 1015), descarriló a las 23:10 del 3 de junio de 2011 a menos de 2 km de la estación de Hørdum. El engranaje de cambio de sentido de marcha (AVG) del bogie trasero se había desprendido del propio engranaje debido a tornillos faltantes y golpeó los bloques de hormigón del paso a nivel 160, que se introdujeron entre el raíl y la rueda provocando el descarrilamiento. El tren recorrió unos 125 metros tras el descarrilamiento antes de detenerse. No hubo heridos.",
+ "causa_directa": "El AVG se soltó del engranaje debido a que, en relación con la reparación, no se apretaron los tornillos conforme a las prescripciones de mantenimiento (falta de reapriete con el par de apriete correcto). El AVG caído golpeó los bloques de hormigón del paso a nivel 160, que se introdujeron entre el raíl y la rueda causando el descarrilamiento.",
+ "causas_sistemicas": "El subcontratista UL había introducido el uso de Loctite en el montaje de los tornillos del engranaje aproximadamente un mes antes de la reparación, posiblemente como compensación al aflojamiento de tornillos en servicio. La falta de verificación adecuada del par de apriete durante la reparación del engranaje contribuyó al hecho.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión estima que el hecho es un caso aislado. Arriva realizó controles inmediatos de todos los coches Lint con AVG cambiado y UL reforzó su control de supervisión del par de apriete.",
+ "fecha": "2011-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.8504984,
+ "lng": 8.4902463,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hørdum",
+ "estacion": "Hørdum"
+}

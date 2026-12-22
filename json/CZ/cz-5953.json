@@ -1,0 +1,39 @@
+{
+ "id": "cz-5953",
+ "pais": "CZ",
+ "erail_id": "CZ-5953",
+ "md_es": "md-es/CZ/2019/CZ-5953 - Investigation_Report_Brno_Masna.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1230/2019/DI",
+ "titulo": "Colisión de un trolebús de la línea 33 con un tranvía en sentido contrario en Brno, cruce de calles Masná, Křenová y Koželužská",
+ "fecha_suceso": "2019-04-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brno",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía de trolebús y tranvía, ciudad estatutaria de Brno, intersección de las calles Masná, Křenová y Koželužská"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s."
+ ],
+ "resumen": "El 1 de abril de 2019, a las 13:42 h, un trolebús de la línea 33 (curso 03315) colisionó con un tranvía que circulaba en sentido contrario (curso 60002, viaje de servicio) en la intersección de las calles Masná, Křenová y Koželužská en Brno. La causa fue la rotura de un tornillo avellanado del brazo inferior de la rueda delantera derecha, lo que provocó la pérdida instantánea de controlabilidad del eje delantero del trolebús y su desvío hacia la vía del tranvía. El suceso dejó 40 heridos y daños por 2 056 505 Kč.",
+ "causa_directa": "Desviación repentina del trolebús hacia la vía del tranvía que circulaba en sentido contrario, causada por la pérdida instantánea de controlabilidad del eje delantero debido a la rotura de parte de un tornillo avellanado en el anclaje del brazo inferior de la rueda delantera derecha.",
+ "causas_sistemicas": "Uso de un vehículo ferroviario en un estado técnico que no correspondía a la aptitud aprobada: los tornillos avellanados instalados no cumplían la documentación de fabricación (dimensiones incorrectas, roscas mecanizadas en lugar de laminadas), presentaban un defecto de fabricación oculto no detectable en servicio. DPMB no recibió del proveedor el producto solicitado y la reclamación fue rechazada basándose en ensayos inadecuados.",
+ "recomendaciones": [
+  "Al Órgano Ferroviario: instar a los explotadores del transporte ferroviario de la vía de trolebús a que, en el marco del mantenimiento de los vehículos ferroviarios, los componentes (piezas) que influyen en la explotación segura del transporte ferroviario se sustituyan exclusivamente por componentes conformes a la documentación de fabricación aprobada del vehículo ferroviario, o bien por piezas con parámetros idénticos, si dichos componentes ya no se fabrican por motivos tecnológicos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 15,
+ "notas": null,
+ "fecha": "2019-04-01",
+ "titulo_erail": "Trains collision, 01-04-19, Brno, Masná tram stop (Czech Republic)",
+ "ubicacion_erail": "Brno, Masná tram stop",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

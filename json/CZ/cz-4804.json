@@ -1,0 +1,49 @@
+{
+ "id": "cz-4804",
+ "pais": "CZ",
+ "erail_id": "CZ-4804",
+ "md_es": "md-es/CZ/2015/CZ 29.06.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2063/2015/DI",
+ "titulo": "Rotura del bulón de eje de un vagón del tren Nex 146893 entre Hranice na Moravě y Drahotuše con descarrilamiento en Prosenice",
+ "fecha_suceso": "2015-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Prosenice",
+  "provincia": null,
+  "pk": "208,792",
+  "linea": "Bohumín – Přerov",
+  "texto": "2.ª vía de tráfico entre las estaciones Hranice na Moravě y Drahotuše, pk 208,792; descarrilamiento en la estación de Prosenice, 2.ª SK, pk 191,109"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s.",
+  "CTL KOLZAP Sp. z o. o."
+ ],
+ "resumen": "El 29 de junio de 2015, durante la marcha del tren de mercancías Nex 146893 entre las estaciones Hranice na Moravě y Drahotuše (línea Bohumín – Přerov), se produjo la rotura del bulón de eje del vagón PL-CTLK Zaes 33 51 7984 332-1. El vehículo descarriló posteriormente en la estación de Prosenice, causando daños en la infraestructura ferroviaria. No se produjeron daños personales. El daño material total ascendió a 26 007 791 Kč.",
+ "causa_directa": "Fractura por fatiga del bulón de eje n.º 018970164 del vagón PL-CTLK Zaes 33 51 7984 332-1, iniciada por defectos superficiales de carácter de pitting por corrosión (fosas de corrosión de hasta 0,26 mm de profundidad).",
+ "causas_sistemicas": "No se garantizó el mantenimiento en la medida que asegurara el estado técnico adecuado del vagón PL-CTLK Zaes 33 51 7984 332-1 durante todo el tiempo de su utilización en la explotación del transporte ferroviario. El titular del vagón (CTL KOLZAP Sp. z o. o.) no cumplió las disposiciones del Contrato General sobre el uso de vagones de carga respecto a la idoneidad técnica y mantenimiento.",
+ "recomendaciones": [
+  "Al transportista ČD Cargo, a. s.: tratar con el titular del vagón el cumplimiento estricto del apartado 7.1 del Contrato General sobre el uso de vagones de carga para asegurar la idoneidad técnica permanente de los vehículos remolcados.",
+  "Al transportista ČD Cargo, a. s.: tratar con el titular del vagón y otros titulares el equipamiento de los vehículos remolcados, en particular los destinados a transporte de mercancías peligrosas, con un detector neumático de descarrilamiento.",
+  "A la Drážní úřad: adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores con los demás transportistas en territorio de la República Checa, incluidas las actividades internacionales.",
+  "Al Urząd Transportu Kolejowego (autoridad de seguridad de Polonia): adoptar una medida dirigida al titular del vagón CTL KOLZAP Sp. z o. o. para que se ocupe de sus vehículos remolcados, en particular los montados sobre ejes fabricados en Zakładach Naprawczych Taboru Kolejowego w Opolu en 1986 y anteriores, de modo que permanezcan técnicamente idóneos durante todo su uso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-06-29",
+ "titulo_erail": "Train derailment, 29-06-15, Hranice na Morave - DrahotuÅ¡e (Czech Republic)",
+ "ubicacion_erail": "Hranice na Morave - DrahotuÅ¡e",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5031043,
+ "lng": 17.4849266,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Prosenice",
+ "estacion": "Prosenice"
+}

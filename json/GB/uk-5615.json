@@ -1,0 +1,51 @@
+{
+ "id": "uk-5615",
+ "pais": "GB",
+ "erail_id": "UK-5615",
+ "md_es": "md-es/UK/2018/UK 31.01.2018 180903_R142018_Notting_Hill_Gate.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2018",
+ "titulo": "Pasajera atrapada en las puertas y arrastrada por un tren en la estación de Notting Hill Gate, Londres",
+ "fecha_suceso": "2018-01-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Notting Hill Gate",
+  "provincia": "Londres (oeste de Londres)",
+  "pk": null,
+  "linea": "Central",
+  "texto": "Andén 4 de la línea Central en dirección oeste, andén de categoría A con curva inversa; la pasajera fue arrastrada unos 75 m a lo largo del andén y unos 15 m dentro del túnel"
+ },
+ "entidades": [
+  "London Underground Limited (LUL)",
+  "Transport for London",
+  "Office of Rail and Road"
+ ],
+ "resumen": "Aproximadamente a las 16:00 horas del 31 de enero de 2018, una pasajera quedó atrapada por su bolsa en las puertas de un tren del Metro de Londres mientras intentaba subir a un servicio de la línea Central en dirección oeste en la estación de Notting Hill Gate. El sistema de control de puertas no detectó el objeto atrapado y el operador del tren inició la marcha sin percatarse de la situación; el tren alcanzó 35 km/h antes de que se aplicaran los frenos de emergencia. La pasajera fue arrastrada unos 75 metros a lo largo del andén y unos 15 metros más dentro del túnel, sufriendo múltiples fracturas y una grave lesión de tejidos blandos en la pierna derecha, permaneciendo hospitalizada hasta el 1 de marzo de 2018. La estación estuvo cerrada unos 90 minutos y las alteraciones del servicio continuaron hasta las 22:30 horas.",
+ "causa_directa": "La bolsa de la pasajera quedó atrapada en las puertas al intentar abordar el tren, el sistema de control de puertas no detectó la presencia del objeto atrapado y el operador del tren no era consciente de la pasajera atrapada antes de iniciar la partida.",
+ "causas_sistemicas": "Es probable que el operador del tren sufriera ceguera por inatención debido a factores interactivos asociados a la naturaleza de su tarea (conducción automática ATO e infracarga cognitiva), sin procesar conscientemente la información disponible; la imagen del monitor de CCTV de cabina no le ayudó adecuadamente a detectar el atrapamiento y se basó en otras señales para partir en lugar de realizar una comprobación exhaustiva del monitor. Como factor subyacente probable se identificaron deficiencias en los programas de formación de los operadores relativas a las técnicas de exploración de los monitores de CCTV de cabina y a la concienciación sobre las limitaciones de los enclavamientos de tracción-puerta. El andén 4 de Notting Hill Gate no estaba incluido originalmente en el proyecto GAPS de mejora de vistas de cámaras.",
+ "recomendaciones": [
+  "London Underground: garantizar que los sistemas de puertas del futuro material rodante tengan capacidad mejorada para detectar objetos pequeños, revisando la tecnología disponible y desarrollando un proceso de implantación.",
+  "London Underground: apoyar a los maquinistas de trenes ATO en el mantenimiento de la atención y la conciencia situacional mediante estrategias de diseño de tarea basadas en factores humanos y buenas prácticas (referencia al proyecto RSSB T1133), como períodos de conducción manual, actividades de vigilancia adicionales o alertas antes de iniciar el ATO.",
+  "London Underground: complementar el proyecto GAPS con objetivos adicionales para revisar la presentación de imágenes en los monitores de plataforma, considerando el número y configuración de las imágenes mostradas al maquinista según normas y buenas prácticas.",
+  "London Underground: revisar los programas de gestión de competencias de todos los maquinistas para garantizar coherencia en las técnicas de formación del barrido visual de los monitores de plataforma y la conciencia de las limitaciones de los sistemas de interbloqueo de puertas.",
+  "London Underground: revisar la información facilitada al personal sobre los pulsadores de parada de emergencia de plataforma (PESPs) e implantar medidas para promover su uso adecuado cuando estén disponibles.",
+  "Punto de aprendizaje: garantizar que los procedimientos de la empresa para pruebas de drogas y alcohol se lleven a cabo en cada ocasión en que deban realizarse."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Existe una recomendación previa de la RAIB (investigación de Clapham South) relevante para este suceso, comunicada como implementada por LUL, aunque el proyecto de mejora de vistas de cámaras seguía en curso.",
+ "fecha": "2018-01-31",
+ "titulo_erail": "Accident to persons caused by RS in motion, 31-01-18, Notting Hill Gate (United Kingdom)",
+ "ubicacion_erail": "Notting Hill Gate",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5086966,
+ "lng": -0.1960119,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Notting Hill Gate",
+ "estacion": "Notting Hill Gate"
+}

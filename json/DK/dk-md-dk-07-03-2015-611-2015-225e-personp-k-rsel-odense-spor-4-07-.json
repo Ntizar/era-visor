@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-07-03-2015-611-2015-225e-personp-k-rsel-odense-spor-4-07-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2015/DK 07.03.2015 611-2015-225e PersonpÃ¥kÃ¸rsel Odense spor 4 (07.03.2015).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "611 2015 225 - -",
+ "titulo": "Atropello de persona no autorizada en la vía 4 de la estación de Odense, Dinamarca",
+ "fecha_suceso": "2015-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Odense",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 4 de la estación de Odense, a cierta distancia del paso asfaltado"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DBSchenker RailScandinavia A/S"
+ ],
+ "resumen": "Un joven no autorizado fue atropellado y falleció en la vía 4 de la estación de Odense. Se presume que forzó la verja en Østre Stationsvej para atravesar la estación durante la noche, cuando el centro de la estación ya estaba cerrado. El tren de mercancías 44744 (Padborg–Nyborg) pasó por la vía 4 a unas 100 km/h a las 02:06; al examinarlo se encontraron rastros de sangre en la antena ATC. El cuerpo fue hallado sin vida a las 07:19 por un trabajador ferroviario.",
+ "causa_directa": "Persona no autorizada atravesó la zona de vías de la estación de Odense forzando una verja y fue alcanzada por el lateral del tren de mercancías 44744.",
+ "causas_sistemicas": "La estación de Odense divide la ciudad y, al cerrar el centro de la estación por la noche, se produce tránsito no autorizado a través de las vías, con signos de que se fuerza la verja en Østre Stationsvej.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar investigaciones adicionales al no considerar que conducirían a recomendaciones preventivas ni pondrían de manifiesto circunstancias de importancia significativa para la seguridad ferroviaria (Ley de ferrocarriles § 21q).",
+ "fecha": "2015-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4018379,
+ "lng": 10.3861989,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Odense",
+ "estacion": "Odense"
+}

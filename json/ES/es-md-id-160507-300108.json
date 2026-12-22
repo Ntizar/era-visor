@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-160507-300108",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_160507_300108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0032/2007",
+ "titulo": "Arrollamiento de una persona por tren de Cercanías en la línea Madrid-Barcelona, término municipal de Castelldefels (Barcelona)",
+ "fecha_suceso": "2007-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Castelldefels Playa",
+  "provincia": "Barcelona",
+  "pk": "656,750",
+  "linea": "200 Madrid-Barcelona",
+  "texto": "Plena vía, vía nº 1, trayecto Castelldefels-Garraf, próximo al apeadero de Castelldefels Playa, a la salida de una curva"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 16 de mayo de 2007 a las 09:09 h, el tren de viajeros de Corta Distancia 18473 de Cercanías, procedente de Sant Celoni con destino Sant Vicenc de Calders, arrolló a una persona que caminaba por la vía nº 1 en el PK 656/750, próximo al apeadero de Castelldefels Playa. El maquinista detectó a la víctima al salir de la curva, accionó el silbato y realizó una frenada de emergencia, pero no pudo evitar el impacto. La persona falleció como consecuencia del arrollamiento. La circulación quedó interrumpida por la vía 1 durante 83 minutos.",
+ "causa_directa": "La imprudencia de la víctima, que se encontraba en una zona no autorizada e invadiendo el gálibo de la vía nº 1 al momento de la llegada del tren de Cercanías.",
+ "causas_sistemicas": "Poca visibilidad de las circulaciones ferroviarias en el punto del suceso, próximo al apeadero de Castelldefels Playa.",
+ "recomendaciones": [
+  "Sensibilizar a la población en el respeto de las señales y el peligro que supone cruzar las vías o transitar por ellas.",
+  "Vallar la vía en los puntos más conflictivos de la línea."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

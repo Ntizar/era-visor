@@ -1,0 +1,40 @@
+{
+ "id": "de-5050",
+ "pais": "DE",
+ "erail_id": "DE-5050",
+ "md_es": "md-es/DE/2016/DE-5050.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-03/004-3323",
+ "titulo": "Colisión entre tren de pasajeros DPN 84102 y niveladora de balasto en la línea 5500 cerca de Neufahrn (Ndb.)",
+ "fecha_suceso": "2016-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Neufahrn (Ndb.)",
+  "provincia": null,
+  "pk": "100,7",
+  "linea": "5500",
+  "texto": "Vía general MNFR-MEGM, dirección Neufahrn–Eggmühl, pk 100,7"
+ },
+ "entidades": [
+  "Die Länderbahn GmbH",
+  "DB Netz AG",
+  "Leonhard Weiss",
+  "J. Hubert"
+ ],
+ "resumen": "El 20 de marzo de 2016 a las 08:07 h, el tren de pasajeros DPN 84102 de Länderbahn GmbH, que circulaba por la vía general en dirección Neufahrn–Eggmühl, colisionó con el lateral derecho del arado de flanco de una máquina niveladora de balasto que trabajaba en la vía contigua en el pk 100,7 de la línea 5500. No hubo daños personales; los daños materiales ascendieron a unos 3.500 €, principalmente un peldaño deformado en la locomotora y un avisador arrancado en la niveladora.",
+ "causa_directa": "El operador del arado de flanco derecho de la niveladora de balasto desactivó la limitación de giro para esquivar un obstáculo, giró el arado fuera del área de trabajo admisible invadiendo el perfil de carga de la vía contigua sin solicitar previamente el bloqueo de la vía conforme a Betra, y pasó por alto la advertencia del sistema automático de aviso ATWS ante la aproximación del tren.",
+ "causas_sistemicas": "El operador actuó orientado al logro de un buen resultado de trabajo y progreso laboral rápido, ponderando insuficientemente el aspecto de seguridad. La investigación no arrojó indicios de deficiencias en el sistema normativo ni en la actuación de otros implicados.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La empresa constructora afectada retiró temporalmente la licencia de conducción del operador y le proporcionó nueva formación e instrucción.",
+ "fecha": "2016-03-20",
+ "titulo_erail": "Trains collision, 20-03-16, Neufahrn (Niederbay) - Eggmühl (Germany)",
+ "ubicacion_erail": "Neufahrn (Niederbay) - Eggmühl",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

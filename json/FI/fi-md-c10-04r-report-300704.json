@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-c10-04r-report-300704",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2004/C10-04R-Report-300704.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 10/2004 R",
+ "titulo": "Descarrilamiento de dos vagones de mercancías en la playa de vías de viajeros de Kouvola el 30 de julio de 2004",
+ "fecha_suceso": "2004-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kouvola",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Extremo oeste de la playa de vías de tráfico de viajeros de Kouvola, zona de la intersección de raíles RR30"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Infraestructura Ferroviaria"
+ ],
+ "resumen": "El 30 de julio de 2004 a las 15:12, dos vagones de un tren de mercancías (T 3023) descarrilaron en el extremo oeste de la playa de vías de viajeros de Kouvola, Finlandia. El tren procedía de Lahti y circulaba por una ruta excepcional debida a obras en la playa de vías de mercancías. Se dañaron tres puntos de cruce y aproximadamente 60 metros de vía, con costes de reparación superiores a 60 000 €. El tráfico desde Kouvola hacia Lahti y Mikkeli quedó interrumpido hasta las 17:45.",
+ "causa_directa": "Durante el frenado del tren se generaron fuerzas longitudinales que redujeron las cargas verticales sobre las ruedas del bogie trasero de un vagón ruso situado en el punto de discontinuidad de la superficie de rodadura de la intersección de raíles, provocando el descarrilamiento.",
+ "causas_sistemicas": "El desgaste de los puntos de discontinuidad en las superficies de rodadura de la intersección de raíles, la presencia de un vagón pesado sin frenos detrás de vagones ligeros y la distribución desigual de pesos del tren contribuyeron al descarrilamiento.",
+ "recomendaciones": [
+  "Recordatorio a los formadores de maquinistas: la formación debe hacer hincapié en el riesgo de descarrilamiento en curvas y puntos de desvío"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2004-07-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.865605,
+ "lng": 26.7049332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kouvola",
+ "estacion": "Kouvola"
+}

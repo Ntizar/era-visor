@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk0211-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2015/DK0211~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 611-2015-233",
+ "titulo": "Atropello de persona en el paso a nivel del andén de la estación de Svebølle, Dinamarca",
+ "fecha_suceso": "2015-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Svebølle",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kalundborg–Copenhague",
+  "texto": "Paso a nivel del andén entre la vía 1 y la vía 2, estación de Svebølle"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un pasajero fue atropellado por un tren al cruzar la vía 1 desde el andén para llegar al andén de la vía 2 en la estación de Svebølle. El maquinista percibió a la persona pero no prestaba atención al tren ni se detuvo en el paso a nivel del andén. El tren continuó 40 metros tras iniciar la frenada antes de detenerse. La persona fue arrastrada unos 10 metros y falleció durante la noche siguiente a causa de sus heridas.",
+ "causa_directa": "El peatón no se detuvo en el paso a nivel del andén, dio un paso al exterior de la vía sin atender al tren que se aproximaba y fue alcanzado por el mismo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes Ferroviarios decidió no realizar investigaciones adicionales conforme a la Ley de Ferrocarriles § 83, al no considerar que arrojarían luz sobre circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "fecha": "2015-11-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6522903,
+ "lng": 11.2920852,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Svebølle",
+ "estacion": "Svebølle"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "uk-6134",
+ "pais": "GB",
+ "erail_id": "UK-6134",
+ "md_es": "md-es/UK/2019/R132020_201118_Neville_Hill_13112019.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2020",
+ "titulo": "Colisión y descarrilamiento de un tren Intercity Express con un HST en el depósito de Neville Hill, Leeds",
+ "fecha_suceso": "2019-11-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Leeds",
+  "provincia": null,
+  "pk": null,
+  "linea": "vía principal de Hull (sentido descendente) hacia el depósito de Neville Hill",
+  "texto": "Vía de llegada al depósito en la entrada al depósito de Neville Hill (Neville Hill West Jcn), Leeds; velocidad máxima 15 mph (24 km/h)"
+ },
+ "entidades": [
+  "London North Eastern Railway (LNER)",
+  "Hitachi",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "A las 21:41 del 13 de noviembre de 2019, un tren Intercity Express clase 800 de nueve coches de LNER, vacío, que se aproximaba al taller de mantenimiento de Neville Hill en Leeds, alcanzó y chocó con la parte trasera de un tren High Speed (HST) de LNER que se incorporaba al mismo taller por la misma vía. El tren delantero circulaba a unas 5 mph (8 km/h) y el que colisionó a unas 15 mph (24 km/h). No hubo heridos, pero sufrieron daños significativos el extremo delantero del clase 800 y la locomotora clase 43 trasera del HST. Como consecuencia del choque descarrilaron hacia la derecha, hasta 1,25 metros, el bogie trasero del segundo y tercer vehículo y el eje trasero del cuarto vehículo del tren Intercity Express. La RAIB consideró inusual este grado de descarrilamiento en una colisión a tan baja velocidad.",
+ "causa_directa": "El maquinista del tren Intercity Express estaba centrado en restablecer un sistema a bordo que había aislado recientemente en lugar de atender a la conducción, y ordenó involuntariamente demasiada aceleración debido a su falta de familiaridad con el tren.",
+ "causas_sistemicas": "La documentación ambigua de Hitachi llevó a LNER a malinterpretar el proceso de configuración del sistema de gestión del tren al desarrollar su programa de formación de maquinistas, lo que provocó que el maquinista aislara el sistema en Leeds; LNER no reconoció que las necesidades de formación de ese maquinista eran mayores que las de sus compañeros. El diseño del Intercity Express, con enganches de alta resistencia y grandes libertades de movimiento en cabeceo y guiñada, es susceptible de descarrilar en colisiones a baja velocidad, y los diseñadores no consideraron el impacto de estas características en la resistencia al descarrilamiento. El estándar de resistencia al impacto aplicado no exigía considerar la probabilidad de descarrilamiento por debajo de la velocidad de diseño de 22,5 mph (36 km/h) ni incluía criterios específicos de evaluación del descarrilamiento, por lo que la evaluación y validación del diseño no detectó el problema.",
+ "recomendaciones": [
+  "LNER: corregir su comprensión del procedimiento de configuración del sistema de gestión del tren.",
+  "LNER: garantizar que la documentación proporcionada por Hitachi no haya dado lugar a ningún otro problema de seguridad.",
+  "Hitachi: reevaluar la evaluación del diseño del tren Intercity Express frente a los requisitos del estándar de resistencia al impacto.",
+  "LNER: evaluar el riesgo de descarrilamiento de un tren Intercity Express implicado en una colisión a baja velocidad.",
+  "RSSB: considerar si es apropiado modificar el estándar de resistencia al impacto."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Reino Unido) publicado en noviembre de 2020; nadie resultó herido. El texto facilitado omite las páginas intermedias del análisis y el detalle literal de las recomendaciones.",
+ "fecha": "2019-11-13",
+ "titulo_erail": "Trains collision, 13-11-19, Neville Hill West Junction (United Kingdom)",
+ "ubicacion_erail": "Neville Hill West Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.794544,
+ "lng": -1.5459698,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leeds",
+ "estacion": "Leeds"
+}

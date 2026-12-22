@@ -1,0 +1,43 @@
+{
+ "id": "fi-1131",
+ "pais": "FI",
+ "erail_id": "FI-1131",
+ "md_es": "md-es/FI/2011/FI 24.02.2011 C02_2011R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C2/2011R",
+ "titulo": "Descarrilamiento de la rueda del bogie de una locomotora en Kolppi, Finlandia, por un enganche automático SA3 en la vía",
+ "fecha_suceso": "2011-02-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolppi",
+  "provincia": "Pedersöre",
+  "pk": null,
+  "linea": "Seinäjoki–Ylivieska",
+  "texto": "Estación de Kolppi, tramo de línea Seinäjoki–Ylivieska, tren de mercancías en ruta de Kokkola a Pietarsaari"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Group Ab",
+  "Liikenteen turvallisuusvirasto (Autoridad Finlandesa de Seguridad del Transporte)",
+  "Liikennevirasto (Agencia Finlandesa de Transportes)"
+ ],
+ "resumen": "El 24 de febrero de 2011 a las 4:55, el bogie delantero de la segunda locomotora del tren de mercancías 5478 descarriló en Kolppi (Pedersöre) al golpear un enganche automático SA3 que se encontraba en la vía. Este enganche había sido arrastrado hasta la vía por otro tren de mercancías (tren 3069) tras un desacoplamiento parcial provocado por una cuña de tracción mal asegurada. Se dañaron la locomotora, una aguja y 163 traviesas, con costes de reparación y despeje de 132 000 euros. El tráfico ferroviario en el tramo quedó interrumpido durante nueve horas.",
+ "causa_directa": "El descarrilamiento fue causado por un enganche automático SA3 en la vía, arrastrado por otro tren como resultado de procedimientos incorrectos tras el desacoplamiento del tren en dos partes. El enganche se separó del vagón porque la cuña de tracción se desprendió debido a la ausencia de un tornillo y a que el tornillo hexagonal restante era demasiado corto y carecía de tuerca.",
+ "causas_sistemicas": "El mantenimiento del vagón no se realizó conforme a las instrucciones de servicio, ya que no se detectó el mal anclaje de la cuña de tracción. El maquinista supuso erróneamente que la cadena de la palanca de desacoplamiento se rompería al ponerse en marcha, y el regulador de tráfico confió en esa valoración sin verificar. Los reguladores de tráfico carecían de instrucciones claras para situaciones excepcionales.",
+ "recomendaciones": [
+  "[S307] Sustituir los ganchos de tracción de los acoplamientos automáticos SA3 sin soportes de tornillo por otros con soporte de tornillo. Destinatario: VR Group, a través de la Autoridad Finlandesa de Seguridad del Transporte.",
+  "[S308] Emitir instrucciones precisas a los reguladores de tráfico sobre cómo obtener asesoramiento inmediato en situaciones excepcionales para resolver problemas de forma segura. Destinatarios: Agencia Finlandesa de Transportes y VR Group, a través de la Autoridad Finlandesa de Seguridad del Transporte."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-02-24",
+ "titulo_erail": "Train derailment, 24-02-11, Pedersöre, Kolppi station, Seinäjokiâ€“Ylivieska section of line (Finland)",
+ "ubicacion_erail": "Pedersöre, Kolppi station, Seinäjokiâ€“Ylivieska section of line",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

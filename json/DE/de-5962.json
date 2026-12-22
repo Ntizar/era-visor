@@ -1,0 +1,38 @@
+{
+ "id": "de-5962",
+ "pais": "DE",
+ "erail_id": "DE-5962",
+ "md_es": "md-es/DE/2019/DE-5962 - Final Report - UB_Birkenwerder.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-04/002-3323",
+ "titulo": "Descarrilamiento del tren RB 18479 en la aguja 28 de la estación de Birkenwerder (b. Berlin)",
+ "fecha_suceso": "2019-04-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Birkenwerder (b. Berlin)",
+  "provincia": null,
+  "pk": null,
+  "linea": "Berlin-Gesundbrunnen – Stralsund (VzG 6088)",
+  "texto": "Aguja 28, vía 2, entrada a la estación desde Borgsdorf, sentido Potsdam Hauptbahnhof"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 02.04.2019 hacia las 19:26 h, el tren RB 18479 de DB Regio AG, en trayecto Oranienburg–Potsdam Hauptbahnhof, descarriló con todos los ejes del bogie delantero al pasar por la aguja 28 averiada al entrar en la estación de Birkenwerder (b. Berlin). La aguja no llegó a su posición final debido a un esfuerzo de accionamiento anormalmente elevado, impidiendo que la señal de entrada pasara a vía libre. La jefa de maniobras autorizó la circulación del tren con paso junto a señal en parada, pero sin añadir la orden de circulación a la vista. El maquinista detectó la aguja fuera de posición e inició frenado de emergencia a 34 km/h, sin lograr detener el tren antes de la aguja.",
+ "causa_directa": "Error de trabajo de la Fdl, que permitió la circulación de un tren por orden aunque la vía de circulación no estaba protegida, sin añadir la orden n.º 12 de circulación a la vista.",
+ "causas_sistemicas": "Déficits en el conocimiento de las indicaciones del pupitre de mando y en la seguridad de actuación de la Fdl. No desactivó el funcionamiento automático de agujas al intentar establecer la señal de sustitución. Interpretó erróneamente la avería de la aguja 28 como una avería de señal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad. Daños estimados: 58.028 € (vehículos 13.028 €, infraestructura 45.000 €).",
+ "fecha": "2019-04-02",
+ "titulo_erail": "Train derailment, 02-04-19, Birkenwerder (Germany)",
+ "ubicacion_erail": "Bf Birkenwerder (b. Berlin)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

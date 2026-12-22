@@ -1,0 +1,45 @@
+{
+ "id": "fr-6357",
+ "pais": "FR",
+ "erail_id": "FR-6357",
+ "md_es": "md-es/FR/2020/FR-6357 - Rapport_Bourg-en-Bresse.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2020-08",
+ "titulo": "Colisión entre un tren exprés regional y un vehículo ligero en el paso a nivel n.º 7 de Bourg-en-Bresse (01)",
+ "fecha_suceso": "2020-10-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bourg-en-Bresse",
+  "provincia": "Ain",
+  "pk": null,
+  "linea": "Bourg-en-Bresse–Bellegarde",
+  "texto": "Paso a nivel n.º 7 del municipio de Bourg-en-Bresse (01), avenida Amédée Mercier (RD 979), equipado con SAL 2 (señalización automática luminosa y sonora con dos semibarreras)"
+ },
+ "entidades": [
+  "SNCF Voyageurs",
+  "SNCF Réseau"
+ ],
+ "resumen": "El 9 de octubre de 2020, un tren exprés regional (TER) procedente de Bourg-en-Bresse con destino a Oyonnax impactó contra un vehículo ligero (Citroën C5) detenido sobre la vía en el paso a nivel n.º 7, cuando el PN estaba cerrado y el tren circulaba a 100 km/h. Los dos ocupantes del vehículo (conductor de 71 años y pasajera de 72 años) murieron en el acto; ninguno de los ocupantes del tren resultó herido. El vehículo fue proyectado a más de 30 metros del PN pero el tren no descarriló. Los equipos del paso a nivel funcionaron correctamente y no se determinó con certeza la razón de la detención del vehículo.",
+ "causa_directa": "La detención del vehículo ligero sobre la vía férrea cuando el paso a nivel estaba cerrado. Las consecuencias se vieron agravadas por el hecho de que los ocupantes no evacuaron el vehículo.",
+ "causas_sistemicas": "La hipótesis más probable de la detención es una avería mecánica del vehículo relacionada con su mal estado de mantenimiento general (taponamiento anormal del filtro de combustible). No se pudo determinar si el vehículo entró en el PN antes, durante o después de la secuencia de cierre, ni si rodeó la semibarrera ya en posición baja.",
+ "recomendaciones": [
+  "R1 – Dirigida a la ciudad de Bourg-en-Bresse y al consejo departamental de Ain: Finalizar el estudio de la posibilidad de implantar una isleta central con bordillo del lado Bourg-en-Bresse del PN n.º 7, a fin de disuadir el cruce del PN en chicane por parte de usuarios procedentes del centro de la ciudad."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-10-09",
+ "titulo_erail": "Level crossing accident, 09-10-20, Bourg-en-Bresse (France)",
+ "ubicacion_erail": "Bourg-en-Bresse",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1998772,
+ "lng": 5.2143342,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bourg-en-Bresse",
+ "estacion": "Bourg-en-Bresse"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "hu-3386",
+ "pais": "HU",
+ "erail_id": "HU-3386",
+ "md_es": "md-es/HU/2014/HU 03.03.2014 2014-216-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-216-5",
+ "titulo": "Colisión entre tren de pasajeros y camión atascado en el paso a nivel AS19 Szegvár-Szentes (Hungría)",
+ "fecha_suceso": "2014-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Szegvár-Szentes",
+  "provincia": "Csongrád",
+  "pk": "21+00",
+  "linea": "Szegvár-Szentes",
+  "texto": "Paso a nivel AS19, protegido por barrera semafórica, situado delante de la localidad de Szentes"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 3 de marzo de 2014, un camión con semirremolque cargado de maíz se quedó atascado en el paso a nivel AS19 del tramo Szegvár-Szentes debido a que su dispositivo de nivelación de altura enganchó en la vía. El tren regional de pasajeros n.º 7245 colisionó con el vehículo, descarrilando la motriz Bzmot 259 y un coche anexo. El conductor del camión resultó gravemente herido, mientras que once pasajeros y el maquinista sufrieron lesiones leves. La investigación atribuyó el accidente a la geometría desfavorable del paso a nivel y a la ausencia del triángulo de visibilidad reducido.",
+ "causa_directa": "La alineación en altura de la carretera en el paso a nivel era peligrosa para vehículos largos y bajos, provocando el atascamiento del semirremolque en la vía. Además, no se garantizaba el triángulo de visibilidad reducido, por lo que el maquinista solo percibió el obstáculo dentro de la distancia de frenado del tren.",
+ "causas_sistemicas": "A pesar de la orden de la autoridad, no se ejecutó la corrección de la alineación en altura de la carretera ni se restringió la circulación de camiones antes del accidente. La vegetación en terreno privado contiguo a la vía obstruía el triángulo de visibilidad y no estaba bajo la gestión de la compañía ferroviaria.",
+ "recomendaciones": [
+  "BA2014-0216-5-01A: La KBSZ recomienda a la Inspección de Transporte de la Gobernación del Condado de Csongrád que adopte medidas para la reparación de la alineación de la carretera del paso a nivel y, hasta su ejecución, la restricción del tráfico de vehículos según sea necesario.",
+  "BA2014-0216-5-02A: La KBSZ recomienda a la Inspección de Transporte de la Gobernación del Condado de Csongrád que obligue a los propietarios de las fincas afectadas a retirar del triángulo de visibilidad reducido la vegetación que obstruye la visibilidad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-03-03",
+ "titulo_erail": "Level crossing accident, 03-03-14, Szentes és Szegvár állomások között (Hungary)",
+ "ubicacion_erail": "Szentes és Szegvár állomások között",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

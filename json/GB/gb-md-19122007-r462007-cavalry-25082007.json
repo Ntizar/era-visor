@@ -1,0 +1,40 @@
+{
+ "id": "gb-md-19122007-r462007-cavalry-25082007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/19122007_R462007_Cavalry_25082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "46/2007",
+ "titulo": "Colisión entre un tren y un tractor en el paso a nivel de Cavalry Horse del ferrocarril de vía estrecha de Leighton Buzzard",
+ "fecha_suceso": "2007-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Pages Park",
+  "provincia": "Bedfordshire",
+  "pk": null,
+  "linea": "Pages Park–Stonehenge Works (Leighton Buzzard Railway)",
+  "texto": "Paso a nivel trabajado por el usuario (UWC) de Cavalry Horse, a 3,74 km de la estación de Pages Park y a 0,82 km de Stonehenge Works, sentido Pages Park–Stonehenge Works"
+ },
+ "entidades": [
+  "Leighton Buzzard Railway Ltd"
+ ],
+ "resumen": "El 25 de agosto de 2007, el tren de las 12:20 h de Pages Park a Stonehenge Works del ferrocarril de vía estrecha de Leighton Buzzard colisionó a baja velocidad con un tractor en el paso a nivel de uso de usuarios de Cavalry Horse. Un pasajero resultó levemente herido y se causaron daños en la locomotora y en el tractor. La causa inmediata fue que el tractor se introdujo en el paso a nivel mientras el tren se aproximaba, con visibilidad inadecuada para el conductor del tractor desde el campo hacia la carretera debido a la vegetación.",
+ "causa_directa": "El tractor se introdujo en el paso a nivel mientras el tren se aproximaba. Los factores causales fueron la visibilidad inadecuada de los trenes que se aproximaban desde Pages Park para los conductores que cruzaban desde el campo a la carretera, y la falta de poda reciente de vegetación en el paso a nivel de Cavalry Horse.",
+ "causas_sistemicas": "La LBR no reconoció la necesidad de evaluar y mantener la visibilidad para los usuarios de vehículos por carretera en sus pasos a nivel agrícolas (causa subyacente). Además, la LBR nunca había informado al propietario del campo sobre cómo operarse el paso de forma segura, lo que impidió que los arrendatarios recibieran instrucciones de seguridad.",
+ "recomendaciones": [
+  "La LBR debe completar las sesiones informativas y los trabajos identificados en su evaluación de los pasos a nivel agrícolas con fecha de 25 de septiembre de 2007, en los plazos establecidos en dicho documento.",
+  "La LBR debe instalar señalización en todos los pasos a nivel agrícolas del ferrocarril para garantizar que los usuarios sean informados de cómo utilizar el paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

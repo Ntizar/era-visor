@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-fi-08-07-2016-r2016-03",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 08.07.2016 R2016-03.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-03",
+ "titulo": "Colisión de vagones cisterna con el tope de vía en maniobras de clasificación en Kotka Mussalo, Finlandia",
+ "fecha_suceso": "2016-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kotka Mussalo",
+  "provincia": "Kymenlaakso",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 822 del puerto de Mussalo de Kotka"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "HaminaKotka Satama Oy",
+  "VR Transpoint"
+ ],
+ "resumen": "El 8 de julio de 2016 a las 21:32, una unidad de maniobras chocó contra el tope de vía en la vía 822 del puerto de Kotka Mussalo durante maniobras de clasificación. Dos vagones cisterna descarrilaron como consecuencia de la colisión. El accidente ocurrió en instalaciones portuarias gestionadas por HaminaKotka Satama Oy, con operaciones de VR-Yhtymä Oy.",
+ "causa_directa": "La unidad de maniobras no fue capaz de detenerse antes de alcanzar el tope de vía, chocando contra él y provocando el descarrilamiento de dos vagones cisterna.",
+ "causas_sistemicas": "Deficiencias en la supervisión de las maniobras de clasificación, topes de vía antiguos con capacidad de detención insuficiente, longitudes de vías de las playas de clasificación no armonizadas, falta de cumplimiento del plan de emergencia local, y deficiencias en la gestión de la seguridad (dirección, evaluación de riesgos, supervisión y aprendizaje organizativo).",
+ "recomendaciones": [
+  "[2017-S7] Los titulares de la red ferroviaria se aseguren de que la longitud de las vías de las estaciones de clasificación sea uniforme; en zonas solo de clasificación debería utilizarse la longitud de uso.",
+  "[2017-S8] Las empresas ferroviarias cumplan el plan de emergencia local en los puertos y otras zonas en las que operan también otras empresas.",
+  "[2017-S9] Los titulares de la red ferroviaria renueven los topes de vía en las vías en las que se realizan maniobras de clasificación relacionadas con el transporte de mercancías peligrosas.",
+  "La Autoridad de Transporte debería poner a disposición de los demás titulares de la red ferroviaria su conocimiento adquirido sobre los topes de vía para apoyar los trabajos de renovación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

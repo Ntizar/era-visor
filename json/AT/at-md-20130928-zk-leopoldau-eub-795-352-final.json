@@ -1,0 +1,51 @@
+{
+ "id": "at-md-20130928-zk-leopoldau-eub-795-352-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20130928_ZK_Leopoldau_EUB_795.352_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.352-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión de un tren de mercancías con una grúa de obras ferroviarias en Leopoldau el 28 de septiembre de 2013",
+ "fecha_suceso": "2013-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Leopoldau",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Leopoldau, vía Gl 4"
+ },
+ "entidades": [
+  "ÖBB",
+  "ÖBB-Infrastruktur AG"
+ ],
+ "resumen": "El 28 de septiembre de 2013 a las 16:36 h, en la estación de Leopoldau, el tren de mercancías 48026 colisionó con el despejador de la locomotora 1116 y con la viga de izado de una grúa de obras ferroviarias que trabajaba en la vía contigua. Como consecuencia, la locomotora descarriló con ambos juegos de ruedas del bogie delantero y la viga de izado fue lanzada golpeando a un operario de obras que resultó gravemente herido. Se produjeron daños materiales considerables en la locomotora y en las instalaciones de infraestructura.",
+ "causa_directa": "Ausencia de indicaciones claras y de medidas de protección como bloqueo de vía o «Sin circulaciones» en la Betra 223211. Comunicación no conforme a las normas y deficiente entre los empleados en la obra y el centro de explotación, autorizándose la circulación del Z 48026 sin que los trabajos con la grúa hubieran sido suspendidos ni la zona de peligro despejada.",
+ "causas_sistemicas": "Definición insuficiente de las medidas de protección para los trabajos con la grúa de obras ferroviarias en la instrucción de explotación y de obras (Betra 223211). Falta de jerarquía clara de medidas de protección. Acuerdos sobre trabajos con la grúa realizados entre el Fdl y el conductor del SKl en lugar de entre el Fdl y el ÖbK competente, contraviniendo DB 601.02 §18. Ausencia de órdenes operativas adicionales (bloqueo de vía o «Sin circulaciones») conforme a DV V3 §85 Abs. 4.",
+ "recomendaciones": [
+  "A-2014/037 (dirigida a NSA, afecta al IM): Garantizar mediante prescripciones vinculantes y supervisión exhaustiva que se establezcan y apliquen medidas de protección para las obras en el ámbito de las vías conforme a las prescripciones legales, respetando la jerarquía clara de las medidas de protección.",
+  "A-2014/038 (dirigida a NSA, afecta al IM): Adoptar disposiciones organizativas para simplificar y unificar los documentos necesarios para la preparación y ejecución de las obras, evitando errores de planificación y aplicación.",
+  "A-2014/039 (dirigida a NSA, afecta al IM): Adoptar disposiciones organizativas para simplificar y unificar las funciones y tareas necesarias en la ejecución de obras en la zona de peligro de las vías, garantizando que todas las funciones exigidas legalmente estén efectivamente cubiertas y revisando las «funciones adicionales» no previstas legalmente.",
+  "A-2014/040 (dirigida a NSA, afecta al IM): Adoptar disposiciones organizativas para que las medidas necesarias se establezcan de forma clara y se cumplan de manera exhaustiva antes del comienzo de las obras.",
+  "A-2014/041 (dirigida a NSA, afecta al IM): Adoptar disposiciones organizativas para que las obras solo se inicien cuando todas las medidas preparatorias necesarias hayan quedado concluidas de forma fiable.",
+  "A-2014/042 (dirigida a NSA, afecta al IM): En el marco de la supervisión ferroviaria, adoptar medidas estructurales más amplias: revisión de reglamentos existentes, revisión de la dotación de funciones de coordinación en obras, y reducción de interfaces en obras en la zona de peligro de las vías.",
+  "A-2014/043 (dirigida a NSA, afecta al IM): Garantizar que al elaborar el Betra se incorporen adecuadamente todas las actividades relevantes y las medidas operativas necesarias, descritas de manera clara e inequívoca."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.277582,
+ "lng": 16.4520703,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leopoldau",
+ "estacion": "Leopoldau"
+}

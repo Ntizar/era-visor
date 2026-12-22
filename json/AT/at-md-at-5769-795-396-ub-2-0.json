@@ -1,0 +1,38 @@
+{
+ "id": "at-md-at-5769-795-396-ub-2-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2018/AT- 5769 - 795.396_UB_2.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMK-2020-0.583.840",
+ "titulo": "Colisión del tren Z 8502 con autobús urbano línea 33 en EK km 3,296 entre Hst Graz Webling y Hst Graz Wetzelsdorf",
+ "fecha_suceso": "2018-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Estiria",
+  "pk": "3,296",
+  "linea": "Graz Hbf - Graz Köflacherbahnhof - Köflach",
+  "texto": "EK km 3,296 entre Hst Graz Webling y Hst Graz Wetzelsdorf"
+ },
+ "entidades": [
+  "Graz-Köflacher Bahn und Busbetrieb GmbH (GKB)",
+  "Holding Graz – Kommunale Dienstleistungen GmbH"
+ ],
+ "resumen": "El 18 de septiembre de 2018 se produjo la colisión del tren regional Z 8502 con un autobús urbano de la línea 33 en el cruce ferroviario (EK) km 3,296 entre las paradas Graz Webling y Graz Wetzelsdorf, en la línea Graz Hbf–Graz Köflacherbahnhof–Köflach. El tren descarriló parcialmente tras la colisión. Se activaron los procedimientos de emergencia internos y externos. La investigación analizó factores como la visibilidad en el paso a nivel, posibles interferencias por luz solar y luz fantasma.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emitieron recomendaciones de seguridad según § 16 apartados 1 y 2 del UUG 2005.",
+ "fecha": "2018-09-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

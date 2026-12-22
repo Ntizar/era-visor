@@ -1,0 +1,48 @@
+{
+ "id": "rs-md-2023-11-17-collision-of-trains-25412-and-49028-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2023/2023-11-17_Collision of trains 25412 and 49028_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-01/23",
+ "titulo": "Colisión de trenes 25412 y 49028/73478 entre las estaciones de Ratkovo y Odžaci, línea regional 207, Serbia",
+ "fecha_suceso": "2023-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ratkovo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Novi Sad - Odžaci - Bogojevo (línea regional n.º 207)",
+  "texto": "Vía libre entre las estaciones de Ratkovo y Odžaci, municipio de Odžaci"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbijavoz a.d.",
+  "Transagent operator d.o.o."
+ ],
+ "resumen": "El 17 de noviembre de 2023 a las 18:42 se produjo la colisión de los trenes n.º 25412 y 49028/73478 en la vía libre entre las estaciones de Ratkovo y Odžaci, en la línea regional n.º 207 Novi Sad - Odžaci - Bogojevo. El tren n.º 49028/73478 se encontraba detenido por una avería del vehículo tractor cuando el tren n.º 25412 fue despachado desde la estación de Ratkovo sin la debida autorización, colisionando con el tren detenido. La causa directa fue la actuación del jefe de estación de Ratkovo, quien despachó el tren sin obtener la autorización del jefe de estación de Odžaci.",
+ "causa_directa": "El jefe de estación de Ratkovo despachó el tren n.º 25412 hacia la distancia entre estaciones donde el tren n.º 49028/73478 se encontraba detenido, sin haber buscado ni obtenido la autorización previa del jefe de estación de Odžaci.",
+ "causas_sistemicas": "Los dispositivos de señalización y telecomunicaciones en la línea 207 son técnicamente obsoletos, carecen de dependencias técnicas forzadas entre agujas y señales, lo que aumenta la influencia del factor humano. El sistema de comunicaciones por radio tiene capacidades limitadas. Las Instrucciones sobre Organización y Operación del Servicio Operativo del gestor de infraestructura no armonizan los plazos de información sobre averías con el Reglamento de Tráfico vigente, y las empresas ferroviarias no han adoptado dichas instrucciones en su normativa interna.",
+ "recomendaciones": [
+  "SR_01/24 – A la Dirección de Ferrocarriles: modificar y completar el Reglamento sobre Condiciones Técnicas y Mantenimiento de la Red de Telecomunicaciones Ferroviarias para definir requisitos técnicos mínimos inequívocos según velocidad, categorización de vía y volumen de tráfico.",
+  "SR_02/24 – A IŽS a.d.: reemplazar y completar los elementos faltantes y técnicamente defectuosos de los dispositivos de señalización en la línea 207 Novi Sad - Odžaci - Bogojevo.",
+  "SR_03/24 – A IŽS a.d.: reemplazar y completar los dispositivos e instalaciones de telecomunicaciones faltantes o desconectados en la línea 207 Novi Sad - Odžaci - Bogojevo.",
+  "SR_04/24 – A IŽS a.d.: considerar el reemplazo de los dispositivos de señalización y telecomunicaciones obsoletos en la línea 207 por dispositivos con mayor nivel de dependencias técnicas forzadas y sistemas de comunicación modernos, para reducir la influencia del factor humano.",
+  "SR_05/24 – A IŽS a.d.: constituir un Equipo para la evaluación de los elementos del factor humano en la ocurrencia de accidentes e incidentes, con el fin de crear un modelo de elementos críticos y medidas preventivas.",
+  "SR_06/24 – A IŽS a.d.: impartir formación profesional al personal responsable de la regulación del tráfico en la línea 207 conforme al Reglamento de Circulación.",
+  "SR_07/24 – A IŽS a.d.: armonizar el plazo de información sobre avería del vehículo tractor en las Instrucciones sobre Organización y Trabajo del Servicio Operativo con el artículo 234 del Reglamento de Circulación.",
+  "SR_08/24 – A IŽS a.d.: realizar cambios en las Instrucciones sobre Organización y Trabajo del Servicio Operativo para que las empresas ferroviarias conozcan las disposiciones relativas a la información sobre avería del vehículo tractor."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-11-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

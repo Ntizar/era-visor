@@ -1,0 +1,47 @@
+{
+ "id": "cz-5897",
+ "pais": "CZ",
+ "erail_id": "CZ-5897",
+ "md_es": "md-es/CZ/2019/CZ-5897-Investigation_report_Vratislavice_ID.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-628/2019/DI",
+ "titulo": "Colisión del tren Os 2652 con un camión en el paso a nivel P5508 entre Vesec u Liberce y Jablonec nad Nisou",
+ "fecha_suceso": "2019-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vesec u Liberce",
+  "provincia": null,
+  "pk": "5,446",
+  "linea": "Liberec – Tanvald",
+  "texto": "Paso a nivel P5508 entre las estaciones de ferrocarril Vesec u Liberce y Jablonec nad Nisou"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 22 de enero de 2019, el tren regional de pasajeros Os 2652 colisionó con un camión que había quedado atascado en el paso a nivel ferroviario P5508, situado entre las estaciones de Vesec u Liberce y Jablonec nad Nisou en la línea Liberec–Tanvald. El suceso no dejó heridos pero ocasionó daños materiales por un total de 25 314 966 Kč. La causa inmediata fue el atascamiento del camión en el paso a nivel, derivado de una clasificación incorrecta de la categoría y clase funcional de la carretera y de una pendiente longitudinal excesiva sin señalización restrictiva adecuada.",
+ "causa_directa": "Atascamiento del camión en el paso a nivel ferroviario P5508.",
+ "causas_sistemicas": "Clasificación errónea a largo plazo de la categoría y clase funcional (grupo) de la carretera sin detección durante la elaboración de documentación ni controles; pendiente longitudinal de la carretera en el paso a nivel y tramos adyacentes sin restricción de circulación en contradicción con la ČSN 73 6380, o ausencia de señalización vial restrictiva, sin detección en actividades de control; fracaso repetido de la actividad de control en la clasificación de la categoría y clase funcional de la carretera.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: modificar el sistema de seguridad para que el gestor de infraestructura pueda valorar críticamente los datos sobre categoría y clase funcional de la carretera obtenidos del gestor de la vía pública.",
+  "A la Autoridad Ferroviaria: obtener sistemáticamente la categoría y clase funcional (grupo) de la vía pública, incluida la garantía de la documentación del método de obtención de esta información.",
+  "A la Autoridad Ferroviaria: comprobar que la señalización vial antes de los pasos a nivel corresponde a la categoría y clase funcional (grupo) de la vía pública, y verificar el cumplimiento de las medidas establecidas en las inspecciones conjuntas de pasos a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-01-22",
+ "titulo_erail": "Level crossing accident, 22-01-19, open line between Vratislavice nad Nisou and Prosec nad Nisou stations (Czech Republic)",
+ "ubicacion_erail": "open line between Vratislavice nad Nisou and Prosec nad Nisou stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7435588,
+ "lng": 15.0806382,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vesec u Liberce",
+ "estacion": "Vesec u Liberce"
+}

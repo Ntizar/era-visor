@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-110210-280910-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-110210-280910-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0008/2010",
+ "titulo": "Descarrilamiento del tren de viajeros 27239 en la estación de Pinar de Las Rozas (Madrid)",
+ "fecha_suceso": "2010-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pinar de Las Rozas",
+  "provincia": "Madrid",
+  "pk": "20+658",
+  "linea": "100 Madrid - Hendaya",
+  "texto": "PK 20+658, a la altura del cambio nº 6, lado Las Matas, tramo Pinar de Las Rozas – Las Matas"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 11 de febrero de 2010 a las 19:10 h, el tren de viajeros de cercanías 27239 de Renfe Operadora, con origen en Guadalajara y destino Cercedilla, descarriló al salir de la estación de Pinar de Las Rozas. El primer bogie del segundo coche descarriló al pasar por el cambio nº 6 situado en el PK 20+658. No hubo víctimas mortales ni heridos. Los daños materiales se cuantificaron en 14.524,01 € en material rodante y 56.902,76 € en infraestructura.",
+ "causa_directa": "Fallo técnico en las instalaciones de la vía, dado el deficiente estado de la sujeción del carril de unión del desvío nº 6, así como el valor del ancho de vía en esa zona, que era superior al máximo permitido (hasta 1.725 mm).",
+ "causas_sistemicas": "Durante el año 2009 se realizaron intervenciones de mantenimiento, inspecciones de infraestructura e inspecciones a pie sin detectarse anomalías en el elemento implicado, lo que sugiere insuficiencia en los intervalos de mantenimiento e inspección para elementos sometidos a fuertes solicitaciones.",
+ "recomendaciones": [
+  "Adif (08/10-1): Analizar la viabilidad de acortar los intervalos de tiempo entre las actuaciones de mantenimiento de los elementos de la infraestructura análogos a los implicados en este accidente; es decir, sometidos a fuertes solicitaciones o de la misma tipología.",
+  "Adif (08/10-2): Analizar la viabilidad de incrementar las inspecciones a pie de los elementos de la infraestructura con condiciones análogas a los de la estación de Pinar de Las Rozas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

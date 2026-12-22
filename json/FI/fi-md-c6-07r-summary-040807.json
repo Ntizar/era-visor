@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-c6-07r-summary-040807",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C6-07R-Summary-040807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento y vuelco de ferrovillón cargado de ácido nítrico en playa de maniobras de Kemira GrowHow Oyj, Siilinjärvi",
+ "fecha_suceso": "2007-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Siilinjärvi",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Playa de maniobras de Kemira GrowHow Oyj, Siilinjärvi, Finlandia"
+ },
+ "entidades": [
+  "Kemira GrowHow Oyj"
+ ],
+ "resumen": "El 4 de agosto de 2007 a las 6:24 h, en la playa de maniobras de Kemira GrowHow Oyj en Siilinjärvi (Finlandia), un ferrovillón cargado de ácido nítrico colisionó con un desvío mal puesto, provocando su descarrilamiento y vuelco. El ferrovillón siguiente también descarriló, aunque permaneció en posición vertical. El coste total del accidente fue inferior a 50 000 euros.",
+ "causa_directa": "El desvío no se retiró antes de la maniobra de los ferrovillones y no se advirtió a tiempo que el desvío había quedado puesto. El jefe de maniobras dio la orden de maniobrar sin asegurar previamente la vía.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Que el correcto funcionamiento de los desvíos esté siempre asegurado de modo que no sea posible un funcionamiento erróneo ni que el desvío quede puesto sobre la vía (Junta de Investigación de Accidentes de Finlandia).",
+  "En playas de maniobras donde se manipulan mercancías peligrosas debe existir siempre una dependencia entre el desvío y el cambio de aguja que conduce a la vía (Junta de Investigación de Accidentes de Finlandia)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.0750568,
+ "lng": 27.6665498,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Siilinjärvi",
+ "estacion": "Siilinjärvi"
+}

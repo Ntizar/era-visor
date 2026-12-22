@@ -1,0 +1,48 @@
+{
+ "id": "at-md-ub-2011-02-10-spad",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/UB_2011-02-10_SPAD.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.232-IV/BAV/UUB/SCH/2011",
+ "titulo": "Colisión inminente con tren Z 3306 y choque en paso a nivel con turismo por el tren Z 3353 en Ferrocarril local del Pinzgau",
+ "fecha_suceso": "2011-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Fürth-Kaprun",
+  "provincia": "Salzburgo",
+  "pk": "6,580",
+  "linea": "Ferrocarril local del Pinzgau (Pinzgauer Lokalbahn) entre Piesendorf Bad y Bruckberg-Golfplatz",
+  "texto": "Vía única EK km 6,580, cerca de Bf Fürth-Kaprun"
+ },
+ "entidades": [
+  "Salzburger Lokalbahn",
+  "ÖBB"
+ ],
+ "resumen": "El tren Z 3353 del Ferrocarril local del Pinzgau circuló sin la autorización de marcha requerida, utilizando por error un informe de marcha obsoleto del tren anterior (Z 3351). El conductor creyó tener autorización hasta Bf Bruckberg-Golfplatz y atravesó la estación Bf Fürth-Kaprun sin detenerse, produciéndose una colisión inminente con el tren Z 3306 que venía en dirección contraria. Tras retroceder el Z 3353 hacia Bf Fürth-Kaprun, chocó contra un turismo en la vía única EK protegida técnicamente. La velocidad máxima permitida fue superada hasta en 20 km/h.",
+ "causa_directa": "Antes de la salida del tren Z 3353 en Bf Piesendorf Bad, el conductor colocó el informe de marcha de un trayecto ya realizado (tren Z 3351), que contenía la autorización de marcha hasta Bf Bruckberg-Golfplatz. Por esta confusión, el conductor creía tener autorización para circular más allá de Bf Fürth-Kaprun y no detuvo el tren en dicha estación.",
+ "causas_sistemicas": "Los factores humanos responsables del comportamiento erróneo no pudieron ser determinados por la UUB. Se detectaron irregularidades en los procedimientos operativos: notificación de llegada, solicitud de marcha y autorización de marcha no se realizaron en parte. La circulación desde el punto de encuentro hasta Bf Fürth-Kaprun se realizó sin consulta previa con el Zugleit-Fdl.",
+ "recomendaciones": [
+  "Garantizar que los informes de marcha que ya no estén vigentes no permanezcan en la cabina de conducción, sino que sean entregados y depositados por el conductor de forma agrupada en un lugar designado para ello. (Dirigida a IM)",
+  "Garantizar que la estación de control de tráfico (Zugleit-Bf) obtenga certeza oportuna sobre las notificaciones de recorrido de tren pendientes. (Dirigida a IM)",
+  "Realizar controles aleatorios de las velocidades máximas permitidas, p. ej., con pistolas radar. (Dirigida a IM y Sra. Gobernadora Provincial de Salzburgo como autoridad ferroviaria)",
+  "Comprobar si el incidente debe ser tratado en la formación interna y/o mediante el Sistema de Gestión de Seguridad de otros IM con condiciones operativas similares. (Dirigida a Autoridad de seguridad ferroviaria)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2879344,
+ "lng": 12.7448674,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fürth-Kaprun",
+ "estacion": "Fürth-Kaprun"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-zz-praha-hl-n-290312",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Praha_hl_n-290312.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1217/2012/DI",
+ "titulo": "Circulación no autorizada del tren R 791 más allá de la señal Lc26b en la estación Praha hl. nádraží, sin colisión con el tren R 783",
+ "fecha_suceso": "2012-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Praha hl. n.",
+  "provincia": null,
+  "pk": "186,118",
+  "linea": null,
+  "texto": "Señal principal (de salida) número Lc26b, andén nº 6, zona de entrada y salida de pasajeros"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "ČD, a. s."
+ ],
+ "resumen": "El tren de pasajeros de larga distancia R 791 superó de forma no autorizada la señal principal Lc26b en situación de «alto» en la estación Praha hl. nádraží, accediendo a la ruta del tren detenido R 783. Se abrió la aguja nº 84 y el tren circuló en sentido contrario contra el tren R 783, aunque se evitó la colisión. El maquinista del R 791 no respetó la señal en rojo. No hubo fallecidos ni heridos, con daños materiales estimados en 200 000 CZK.",
+ "causa_directa": "Error operativo del maquinista del tren R 791 al no respetar la señal «Alto» de la señal principal Lc26b de la estación Praha hl. nádraží.",
+ "causas_sistemicas": "Ausencia de equipamiento técnico que impidiera al tren pasar una señal en situación de peligro. Incumplimiento de los procedimientos tecnológicos del gestor de infraestructura para la salida de trenes de la estación. No adopción de medidas adecuadas para prevenir incidencias similares tras las recomendaciones de seguridad emitidas (ref. 6-538/2009/DI-1) tras un incidente anterior similar en la estación Paskov el 16 de febrero de 2009.",
+ "recomendaciones": [
+  "A SŽDC: acelerar la implantación del ETCS tanto en líneas principales como regionales.",
+  "A SŽDC: en líneas donde no se implantará ETCS, instalar equipamiento técnico de parada de emergencia de trenes que se active automáticamente ante el paso no autorizado de una señal (p. ej. sistema VNPN).",
+  "A SŽDC: instalar dispositivo técnico de parada de emergencia ante la sección no autorizada de un cambio.",
+  "A SŽDC: modificar la señalización acústica del equipamiento de enclavamiento para diferenciarla en caso de paso de señal en peligro, hasta la instalación del dispositivo de parada de emergencia.",
+  "A SŽDC: comprobar en el control interno si los empleados del puesto ESA 11 tienen activa la indicación acústica.",
+  "A SŽDC: en estaciones con jefe de estación permanente, no despachar trenes con pasajeros desde zona de embarque/desembarque solo mediante colocación de señal.",
+  "A ČD, a. s.: acelerar la instalación de los componentes móviles del ETCS en los vehículos ferroviarios.",
+  "A ČD, a. s.: modificar los procedimientos tecnológicos para que el maquinista inicie siempre una señal de advertencia verbal o técnica antes de poner en movimiento un tren con viajeros en zonas de embarque/desembarque.",
+  "A la Inspección Ferroviaria checa: adoptar medida propia para garantizar la implementación de las recomendaciones anteriores por parte de los demás operadores de infraestructura y transportistas en la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

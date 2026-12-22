@@ -1,0 +1,44 @@
+{
+ "id": "uk-887",
+ "pais": "GB",
+ "erail_id": "UK-887",
+ "md_es": "md-es/UK/2010/110124_R012011_Washwood_Heath_06032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2011",
+ "titulo": "Tren de pasajeros alcanzado por un trozo de riel durante trabajos de mantenimiento en Washwood Heath, Birmingham",
+ "fecha_suceso": "2010-03-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Washwood Heath",
+  "provincia": "Birmingham",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía principal de sentido ascendente (up main line), cerca del puesto de enclavamiento n.º 1 de Washwood Heath. El objeto impactante provenía de la vía de enlace de paso de Lawley Street donde se realizaban trabajos de reposición."
+ },
+ "entidades": [
+  "Network Rail",
+  "CrossCountry Trains (XC Trains Ltd)",
+  "AP Webb Ltd"
+ ],
+ "resumen": "El 6 de marzo de 2010, el tren 1D76 (servicio Birmingham New Street–Nottingham) fue golpeado por un trozo de riel que se estaba moviendo durante unos trabajos de reposición de vía en el emplazamiento de Washwood Heath, Birmingham. El impacto dañó el frontal y la parte inferior lateral del tren, hiriendo levemente al maquinista. Ningún pasajero ni trabajador resultó herido. El accidente fue causado por un sistema de trabajo inseguro para los trabajos de mantenimiento que no cumplía el libro de reglas ni los procedimientos de Network Rail.",
+ "causa_directa": "Un trozo de riel que se estaba moviendo como parte de los trabajos de reposición de vía en la vía de enlace de paso de Lawley Street fue golpeado por el frontal del tren que circulaba por la vía principal de sentido ascendente.",
+ "causas_sistemicas": "El sistema de trabajo inseguro adoptado para los trabajos de mantenimiento no cumplía el libro de reglas ni los procedimientos de Network Rail; el supervisor encargado de los trabajos de reposición no fue gestionado adecuadamente y no se le cuestionó sobre su método de trabajo inseguro; la falta de una revisión eficaz del sistema de trabajo seguro en las fases de planificación e implementación; el procedimiento de Network Rail permitía a los TSM y ATSM verificar sus propios sistemas de trabajo seguros; y la falta de supervisión eficaz del encargado de los trabajos de colocación de vía.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Establecer un sistema que exija que todos los documentos de sistemas de trabajo seguros sean verificados independientemente por una persona competente distinta de su autor, y auditar el cumplimiento del mismo.",
+  "Recomendación 2 (destinatario: Network Rail): Determinar por qué los sistemas de gestión no impidieron que se utilizara un sistema de trabajo inseguro para la colocación de vía y realizar los cambios necesarios para evitar su repetición, incluyendo la eficacia del procedimiento worksafe.",
+  "Recomendación 3 (destinatario: Network Rail): Ampliar los trabajos sobre métodos y criterios de selección de personal para funciones de liderazgo en seguridad, incluyendo la formación y evaluación de personal ya cualificado en dichas funciones.",
+  "Recomendación 4 (destinatario: Network Rail): Revisar la adecuación de los acuerdos para la comprobación rutinaria del cumplimiento del libro de normas durante ventanas de vía, incluidas las comprobaciones respecto de líneas adyacentes abiertas al tráfico."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-03-06",
+ "titulo_erail": "Trains collision with an obstacle, 06/03/2010, Washwood Heath, Birmingham (United Kingdom)",
+ "ubicacion_erail": "Washwood Heath, Birmingham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

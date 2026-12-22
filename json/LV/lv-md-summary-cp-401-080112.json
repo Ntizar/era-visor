@@ -1,0 +1,41 @@
+{
+ "id": "lv-md-summary-cp-401-080112",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2012/SUMMARY_CP_401-080112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de mercancías en el PK 401 km entre Daugavpils Indra y la frontera estatal (Letonia)",
+ "fecha_suceso": "2012-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Daugavpils Indra",
+  "provincia": null,
+  "pk": "401",
+  "linea": "línea ferroviaria entre la estación de Daugavpils Indra y la frontera estatal",
+  "texto": "PK 401 km, aguja n.º 1, sentido hacia la frontera estatal desde la estación de Daugavpils"
+ },
+ "entidades": [
+  "Oficina de Investigación de Accidentes e Incidentes de Transporte"
+ ],
+ "resumen": "El 8 de enero de 2012 a las 22:10, un tren de mercancías compuesto por 58 cisternas cargadas y un vagón tolva con carbón descarriló en el PK 401 km de la línea entre Daugavpils Indra y la frontera estatal, al pasar sobre la aguja n.º 1. Descarrilaron 17 cisternas de mercancías peligrosas; 16 volcaron y cinco sufrieron fugas parciales, vertiendo aproximadamente 180 toneladas de sustancias peligrosas al medio ambiente. El tráfico quedó cerrado durante más de 35 horas en varias secciones. La causa fue la rotura de la lengüeta izquierda de la aguja por fatiga del metal, defecto que había sido registrado por el equipo de ensayo ultrasónico pero no detectado por los operadores ni supervisores.",
+ "causa_directa": "Rotura de un fragmento de la lengüeta izquierda de la aguja n.º 1 debido a fatiga del metal, al pasar un tren de mercancías sobre dicha aguja.",
+ "causas_sistemicas": "Los operadores de detectores de defectos no encontraron el defecto en la inspección ultrasónica ni en la decodificación de datos en oficina, pese a que el detector sí lo registró. El jefe de equipo tampoco lo detectó. El gestor de la infraestructura no designó trabajadores independientes para la decodificación de datos. Los documentos internos no preveían decodificación independiente, los horarios no incluían tiempo adicional para esta tarea, las instrucciones no establecían responsabilidades claras y los cursos de formación carecían de evaluación.",
+ "recomendaciones": [
+  "Recomendación 2012-1: El gestor de la infraestructura debe analizar la organización del trabajo de las unidades de detección de defectos y garantizar la decodificación independiente de los datos de los detectores de defectos.",
+  "Recomendación 2012-2: El gestor de la infraestructura debe mejorar su documentación normativa interna que regula el procedimiento de decodificación de datos, los horarios de trabajo de los operadores y su formación.",
+  "Recomendación 2012-3: El gestor de la infraestructura debe examinar la posibilidad de utilizar equipos que reduzcan la influencia del error humano en la detección de defectos en vía y en la decodificación de datos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

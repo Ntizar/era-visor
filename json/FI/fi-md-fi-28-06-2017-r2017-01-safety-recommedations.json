@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-fi-28-06-2017-r2017-01-safety-recommedations",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 28.06.2017 R2017-01 Safety Recommedations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Recomendaciones de seguridad del informe R2018-S sobre incidente con máquina de mantenimiento en Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Finlandia"
+ },
+ "entidades": [
+  "Agencia Finlandesa de Seguridad del Transporte (Trafi)",
+  "Agencia Finlandesa de Transporte"
+ ],
+ "resumen": "El texto corresponde a la sección de recomendaciones de seguridad del informe de investigación R2018-S emitido por la Autoridad de Investigación de Seguridad finlandesa. El suceso investigado involucró una máquina de mantenimiento de vía con el sistema de frenos desgastado y mal ajustado, a pesar de haber pasado una inspección de aptitud para el tráfico. Se identificaron deficiencias en los sistemas de gestión de seguridad de contratistas, la falta de instrucciones sobre estacionamiento de material rodante, la desconexión de desvíos del control centralizado de tráfico y la insuficiente supervisión en campo de los trabajos de vía.",
+ "causa_directa": "El sistema de frenos de la máquina de mantenimiento estaba desgastado y mal ajustado, lo que permitió que el vehículo se desplazara involuntariamente.",
+ "causas_sistemicas": "Deficiencias en los sistemas de gestión de seguridad de los contratistas; ausencia de instrucciones sobre lugares de estacionamiento y aseguramiento del material rodante; desvíos no conectados al sistema de seguridad ferroviaria ni visibles para el control centralizado de tráfico; inspecciones de aptitud para el tráfico deficientes por falta de documentación de mantenimiento y criterios poco claros; supervisión en campo de los trabajos de vía insuficiente.",
+ "recomendaciones": [
+  "[2018-S1] Que la Agencia Finlandesa de Transporte exija a cada contratista principal un sistema propio de gestión de seguridad específico para trabajos de vía, incluyendo supervisión de subcontratistas.",
+  "[2018-S2] Que la Agencia Finlandesa de Transporte añada instrucciones sobre lugares de estacionamiento del material rodante y procedimientos de aseguramiento (topes, topes bloqueables) a las normas TURO y Jt.",
+  "[2018-S3] Que la Agencia Finlandesa de Transporte actualice las Directrices de Ingeniería Ferroviaria (RATO) para que los desvíos instalados en vías en uso estén siempre conectados al circuito de vía del sistema de seguridad ferroviaria y visibles en el control centralizado de tráfico.",
+  "[2018-S4] Que Trafi especifique con más detalle las comprobaciones requeridas en inspecciones de aptitud para el tráfico, los criterios de cualificación e independencia del inspector, y que la inspección se base en la documentación de mantenimiento del fabricante.",
+  "[R2013-02/S346] Que la Agencia Finlandesa de Transporte aumente la supervisión en campo de las normas de seguridad de los trabajos de vía asignando recursos adecuados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

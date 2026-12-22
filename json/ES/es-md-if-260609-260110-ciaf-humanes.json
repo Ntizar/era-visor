@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-260609-260110-ciaf-humanes",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-260609-260110-CIAF_HUMANES.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0032/2009",
+ "titulo": "Conato de colisión entre trenes de cercanías HU171 y LU110 en la estación de Humanes (Madrid)",
+ "fecha_suceso": "2009-06-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Humanes",
+  "provincia": "Madrid",
+  "pk": "22+800",
+  "linea": "500 Madrid Puerta de Atocha - Valencia de Alcántara, tramo Humanes – Fuenlabrada",
+  "texto": "Vía 1 de la estación de Humanes, PK 22+800"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de junio de 2009 a las 10:29 h, en la estación de Humanes (Madrid), se produjo un conato de colisión entre los trenes de cercanías HU171 y LU110, ambos de Renfe Operadora. La jefa de circulación intentó establecer el itinerario de salida del tren HU171 pero no logró la apertura de la señal S1; expidió igualmente el tren con BAR y señal de marche, dejando la aguja 2 en posición incorrecta. Seguidamente dispuso la entrada del tren LU110, moviendo la aguja 4 a normal y generando un itinerario incompatible. El maquinista del HU171 detectó el cambio mal dispuesto y detuvo el tren tras recorrer 220 metros.",
+ "causa_directa": "Fallo humano por error de la jefa de circulación en el establecimiento del itinerario de salida del tren HU171, dejando la aguja 2 en posición incorrecta y expedición posterior del tren con un itinerario incompatible al dispuesto para el tren LU110.",
+ "causas_sistemicas": "La jefa de circulación llevaba solo 12 días destinada en la estación de Humanes y poseía habilitación desde el 9/03/2009. La formación de los responsables de circulación no incluye la gestión en condiciones no habituales. Además, en el tramo Humanes–Illescas se había establecido bloqueo telefónico supletorio por avería en el contador de ejes.",
+ "recomendaciones": [
+  "Recomendación 32/09-1 (destinatario: Adif): La formación de los responsables de circulación debe incluir la gestión de la misma en condiciones no habituales, tanto la inicial como los sucesivos reciclajes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

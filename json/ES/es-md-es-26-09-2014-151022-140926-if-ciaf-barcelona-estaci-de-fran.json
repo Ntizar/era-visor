@@ -1,0 +1,40 @@
+{
+ "id": "es-md-es-26-09-2014-151022-140926-if-ciaf-barcelona-estaci-de-fran",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2014/ES 26.09.2014 151022-140926-IF-CIAF_BARCELONA ESTACIÓ DE FRANÇA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0053/2014",
+ "titulo": "Conato de colisión en Barcelona Estació de França por rebase indebido de señal S1/14 en indicación de parada",
+ "fecha_suceso": "2014-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Barcelona Estació de França",
+  "provincia": "Barcelona",
+  "pk": "685+128",
+  "linea": "200 Madrid Chamartín – Barcelona Estació de França",
+  "texto": "Señal de salida S1/14 (PK 685+128), tramo Bif. Clot – Barcelona Estació de França, vía 14"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de septiembre de 2014 a las 16:46 h en Barcelona Estació de França se produjo un conato de colisión entre el tren de viajeros 25538 y el material vacío (maniobra UT470120), ambos de Renfe Operadora. El maquinista del material vacío percibió erróneamente la señal de salida S1/14 en indicación de rebase autorizado, cuando en realidad indicaba parada, y rebasó dicha señal. Ambos trenes quedaron a unos 80 metros de distancia sin producirse heridos ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción del material vacío por un error en la percepción de la indicación de la señal S1/14, que en todo momento indicó parada y el maquinista percibió como «rebase autorizado», dando lugar al rebase de la misma y al consecuente incumplimiento reglamentario.",
+ "causas_sistemicas": "Como causa coadyuvante se apunta la falta de claridad y mal entendimiento entre el responsable de circulación y el maquinista del material vacío. Se observó que los rayos del sol incidían sobre los focos de la señal S1/14 generando dificultad de percepción por deslumbramiento.",
+ "recomendaciones": [
+  "53/14-1 (Destinatario: AESF): Que se analice conjuntamente por Adif y las empresas ferroviarias la existencia en otros puntos de la red de señales que presenten una situación similar a la del presente suceso (dificultad de percepción de su indicación por deslumbramiento) adoptando las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

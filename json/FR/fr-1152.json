@@ -1,0 +1,46 @@
+{
+ "id": "fr-1152",
+ "pais": "FR",
+ "erail_id": "FR-1152",
+ "md_es": "md-es/FR/2011/FR 31.05.2011 Rapport_BEATT_2011_007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-007",
+ "titulo": "Colisión entre un TER y un convoy excepcional en el paso a nivel n.º 66 de Mesvres (Saône-et-Loire)",
+ "fecha_suceso": "2011-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Saône-et-Loire",
+  "pk": null,
+  "linea": "Saincaize (Nevers) – Chagny",
+  "texto": "Paso a nivel n.º 66 de la carretera departamental n.º 61, en la travesía de Mesvres, tipo SAL 2"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 31 de mayo de 2011, hacia las 15h15, un convoy excepcional que transportaba una pala de aerogenerador fue embestido por el tren regional exprés (TER) que realizaba la relación Dijon–Nevers en el paso a nivel n.º 66 de Mesvres. El convoy formaba parte de un conjunto agrupado de tres convoyes idénticos, escoltados por la Gendarmería Nacional. No hubo víctimas, pero se ocasionaron importantes daños materiales tanto al convoy como al tren y a la infraestructura ferroviaria. El tren descarriló parcialmente tras golpear al semirremolque a 107 km/h.",
+ "causa_directa": "La detención del convoy excepcional cuando su remolque no había despejado totalmente la vía férrea. La razón de esta detención probablemente está relacionada con la distancia insuficiente respecto a los vehículos que le precedían.",
+ "causas_sistemicas": "No aplicación de las disposiciones reglamentarias que obligan a los transportistas a someter a la SNCF los programas de circulación de los convoyes excepcionales que no pueden cruzar un paso a nivel no vigilado en menos de siete segundos; gestión inadecuada del desplazamiento de los tres convoyes excepcionales en una zona difícil que acumula infraestructura estrecha en aglomeración y dos pasos a nivel.",
+ "recomendaciones": [
+  "R1 (Delegación de Seguridad y Circulación por Carretera): Modificar en el decreto de 4 de mayo de 2006 modificado relativo a los transportes excepcionales las reglas de cruce de vías férreas del artículo 12 a fin de hacerlas más fácilmente aplicables por los transportistas.",
+  "R2 (Dirección General de Infraestructura, Transportes y Mar): Velar por que los organismos acreditados para asegurar la formación de los conductores de los vehículos de protección y guiado de convoyes excepcionales presenten de manera profunda los riesgos inherentes a los cruces de pasos a nivel y las precauciones a tomar para prevenirlos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-05-31",
+ "titulo_erail": "Level crossing accident, 31-05-11, Mesvres; level crossing n°66 on the double track line between Nevers and Chagny (France)",
+ "ubicacion_erail": "Mesvres; level crossing n°66 on the double track line between Nevers and Chagny",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.8629361,
+ "lng": 4.2449844,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mesvres",
+ "estacion": "Mesvres"
+}

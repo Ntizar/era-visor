@@ -1,0 +1,51 @@
+{
+ "id": "uk-5039",
+ "pais": "GB",
+ "erail_id": "UK-5039",
+ "md_es": "md-es/UK/2016/UK 14.02.2016 R212016_Barrow_upon_Soar.md",
+ "modelo": "qwen4-max",
+ "expediente": "21/2016",
+ "titulo": "Colisión de un tren de pasajeros con el brazo de cinta transportadora de un vagón de áridos en Barrow-upon-Soar, Leicestershire",
+ "fecha_suceso": "2016-02-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Barrow upon Soar",
+  "provincia": "Leicestershire",
+  "pk": null,
+  "linea": "Londres St. Pancras – (Ruta London North Eastern y East Midlands de Network Rail)",
+  "texto": "Vías de clasificación/apartadero de Barrow-upon-Soar (denominadas Mountsorrel por Network Rail y Barrow Railhead por el operador), vía de apartadero WAB 1 junto a la vía principal descendente, a 108 millas (173 km) de Londres St. Pancras"
+ },
+ "entidades": [
+  "Network Rail",
+  "Tarmac Aggregates",
+  "Tarmac",
+  "Wabtec",
+  "East Midlands Trains"
+ ],
+ "resumen": "Alrededor de las 10:26 hrs del 14 de febrero de 2016, un tren de pasajeros que circulaba a unas 102 mph (163 km/h) colisionó con el brazo de una cinta transportadora de un vagón de descarga que sobresalía de un tren de áridos estacionado en una vía de apartadero de Barrow-upon-Soar, Leicestershire. El maquinista aplicó el freno de emergencia y el tren se detuvo a unos 1,17 km del punto de impacto; dos coches resultaron dañados pero el tren no descarriló. Un mecánico que trabajaba en el vagón resultó gravemente herido y fue trasladado al hospital en ambulancia aérea; nadie en el tren resultó herido. Durante el mantenimiento del vagón, un interruptor de botón pulsador que controlaba el movimiento del brazo quedó atascado en posición «on», haciendo que el brazo girara completamente e invadiera la vía principal adyacente. Tras el accidente, Tarmac retiró del servicio y almacenó todos los vagones SDT.",
+ "causa_directa": "El brazo de la cinta de descarga se encontraba en una posición que obstruía el paso del tren en la vía principal descendente. El bloque de contactos normalmente abierto del botón que comandaba el movimiento del brazo hacia el lado de la vía principal se había quedado atascado en posición activada, muy probablemente por productos de corrosión en sus partes móviles al haber sido usado en condiciones ambientales para las que no estaba calificado.",
+ "causas_sistemicas": "Se realizaban trabajos de mantenimiento en una vía lateral situada al alcance del brazo respecto a la vía principal, sin que las normas del sitio ni los sistemas de trabajo abordaran el riesgo de un movimiento descontrolado del brazo; las evaluaciones de riesgo se centraban solo en riesgos directos al personal y no en otras operaciones ferroviarias. Wabtec no tenía un control adecuado del mantenimiento del vagón REDA92545 para gestionar los riesgos del estado de su sistema eléctrico, y Tarmac no garantizó que dicho riesgo fuera gestionado adecuadamente tras conocer el estado inaceptable del sistema eléctrico. Además, el sistema de parada de emergencia del vagón no funcionaba en el momento del accidente y posiblemente desde mucho antes.",
+ "recomendaciones": [
+  "Tarmac y Wabtec: revisar y mejorar sus procesos de identificación de peligros y evaluación de riesgos para que incluyan el riesgo que sus operaciones ferroviarias, incluidas las actividades de mantenimiento, puedan plantear a otras operaciones ferroviarias.",
+  "Wabtec: revisar sus disposiciones de gestión en Barrow Railhead para garantizar que los procedimientos de mantenimiento e inspección estén claramente definidos, comprendidos y ejecutados correctamente, incluyendo la definición de áreas del sitio donde cada tipo de trabajo está prohibido o permitido; aplicable también a otros sitios de mantenimiento de Wabtec.",
+  "Tarmac: revisar sus procesos de gestión y su implementación para identificar por qué no se adoptó ninguna acción para gestionar el riesgo de seguir operando los vagones de descarga tras ser informado del estado inaceptable del sistema eléctrico, e introducir los cambios necesarios para evitar una repetición.",
+  "Titular registrado de los vehículos SDT: antes de cualquier reincorporación al servicio, asegurarse de que el estado del sistema eléctrico se restablezca para que sea seguro operar en el entorno previsto."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Las recomendaciones se dirigen a la Office of Rail and Road (ORR); las recomendaciones 1 y 3 también se comunicaron a la Health & Safety Executive. Se incluyen tres puntos de aprendizaje sobre las obligaciones de las Entidades Responsables del Mantenimiento (ECM) y de los titulares de registro de vehículos.",
+ "fecha": "2016-02-14",
+ "titulo_erail": "Trains collision with an obstacle, 14-02-16, Barrow-on-Soar (United Kingdom)",
+ "ubicacion_erail": "Barrow-on-Soar",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7494571,
+ "lng": -1.1456287,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Barrow-upon-Soar",
+ "estacion": "Barrow-upon-Soar"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10507-statement-k-benhavn-h-hvidovre-fjern-personp-k-rsel",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10507 - Statement København H. - Hvidovre Fjern Personpåkørsel (25-11-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-585",
+ "titulo": "Atropello de persona por tren regional en las proximidades de la estación de metro S Danshøj, Copenhague",
+ "fecha_suceso": "2023-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Danshøj",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea de larga distancia 1 (Copenhague–Nykøbing Falster)",
+  "texto": "A unos 200 metros al oeste de la estación de metro S Danshøj, sentido oeste hacia Høje Taastrup"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren regional 4009, que circulaba desde Copenhague hacia Nykøbing Falster a unos 104 km/h, atropelló a una persona en las proximidades de la estación de metro S Danshøj. La persona caminaba a lo largo de la vía con la espalda al tren y apareció en el haz de luz del tren. El maquinista frenó e hizo sonar el silbato, pero el atropello fue inevitable. La persona falleció como consecuencia del atropello.",
+ "causa_directa": "Persona no autorizada caminando por la vía con la espalda al tren; se encontraron auriculares inalámbricos en el lugar, lo que podría haber contribuido a que no percibiera la llegada del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al considerar que no conducirían a recomendaciones de seguridad preventivas.",
+ "fecha": "2023-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6643892,
+ "lng": 12.4937549,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Danshøj",
+ "estacion": "Danshøj"
+}

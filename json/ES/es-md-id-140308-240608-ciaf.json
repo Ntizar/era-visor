@@ -1,0 +1,38 @@
+{
+ "id": "es-md-id-140308-240608-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/ID-140308-240608-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0004/2008",
+ "titulo": "Arrollamiento de motocicleta en paso a nivel de Llinars del Vallés (Barcelona) por tren de Cercanías 28460",
+ "fecha_suceso": "2008-03-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Llinars del Vallés",
+  "provincia": "Barcelona",
+  "pk": "148/000",
+  "linea": "270 Barcelona-Cerbere",
+  "texto": "P.K. 148+000 entre las señales de entrada y salida de la estación de Llinars del Vallés, Paso a Nivel tipo C (Camino Rural de Can Moix), vía 2"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 14 de marzo de 2008 a las 19:54 h, el tren de Cercanías 28460 procedente de San Celoni con destino Villanova i la Geltrú, al efectuar su entrada en la estación de Llinars del Vallés, arrolló a una motocicleta que cruzaba indebidamente el paso a nivel situados en el P.K. 148/000 con las semibarreras bajadas. Dos motocicletas sortearon las barreras; la primera pasó antes que el tren y la segunda fue arrollada, resultando muerto su conductor de 17 años. El maquinista utilizó el silbato y aplicó el freno de emergencia, pero no pudo evitar el impacto.",
+ "causa_directa": "Cruce indebido del paso a nivel sorteando las semibarreras que se encontraban bajadas, haciendo caso omiso de la señalización.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

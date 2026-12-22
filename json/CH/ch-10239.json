@@ -1,0 +1,48 @@
+{
+ "id": "ch-10239",
+ "pais": "CH",
+ "erail_id": "CH-10239",
+ "md_es": "md-es/CH/2022/CH-10239 - 2022060202_EB_ESB_Zollikofen_Kollision_V7_2_D_lum.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022060202",
+ "titulo": "Colisión de un tren locomotora con un tren de mercancías en la estación de Zollikofen (BE)",
+ "fecha_suceso": "2022-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Zollikofen",
+  "provincia": "Berna (BE)",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Zollikofen, red SBBI"
+ },
+ "entidades": [
+  "SBB",
+  "SBBI",
+  "BLSC"
+ ],
+ "resumen": "El 2 de junio de 2022 a las 11:36 horas, en la estación de Zollikofen, un tren locomotora colisionó con el extremo trasero de un tren de mercancías. Una entrada incorrecta en los datos de configuración del sistema de control de trenes ZUB 262ct durante trabajos de mantenimiento no fue detectada en el control final, provocando una avería del sistema en la primera circulación. El maquinista desconectó el ZUB 262ct, quedando sin ningún sistema de control de trenes activo. Al pasar por señales que indicaban «Precaución» y «Parada», el maquinista realizó una valoración errónea y no pudo evitar la colisión al percibir el peligro.",
+ "causa_directa": "Una entrada incorrecta en los datos de configuración del ZUB 262ct durante los trabajos de mantenimiento no fue detectada durante el control final, lo que provocó una avería del sistema. El maquinista desconectó el ZUB 262ct, quedando sin sistema de control de trenes activo, y realizó una valoración errónea al pasar por la señal que indicaba «Parada».",
+ "causas_sistemicas": "Las prescripciones vigentes permitían circulaciones prolongadas (hasta 12 horas) con el control de trenes desconectado sin acompañamiento de un segundo maquinista. La directriz de solicitar un maquinista adicional no se aplicó de forma coherente. No se aprovechó la oportunidad de reparar o cambiar el vehículo en el lugar de mantenimiento desde el cual partía la locomotora. No existía una evaluación sistemática de los fallos del control de trenes ni una visión general de cuánto tiempo circulan tracciones sin este sistema. La OFT no conocía la cantidad diaria de sistemas de control de trenes no disponibles y no realizaba seguimiento al respecto.",
+ "recomendaciones": [
+  "Recomendación n.º 174: La Oficina Federal de Transportes (BAV/OFT) debería examinar hasta qué punto las prescripciones en caso de fallo del control de trenes deben adaptarse de manera que se priorice evitar la circulación con un control de trenes no funcional. Si para este fin aún son necesarias circulaciones, entonces deben preverse medidas que puedan reducir efectivamente el riesgo incrementado resultante.",
+  "Recomendación n.º 175: La Oficina Federal de Transportes (BAV/OFT) debería, en el marco de su actividad de supervisión, examinar si las gestoras de infraestructura y las empresas ferroviarias documentan sistemáticamente los fallos del control de trenes, extraen las conclusiones correctas de los avisos recibidos y derivan medidas de ello.",
+  "Aviso de seguridad n.º 33 (destinatarios: gestoras de infraestructura y empresas ferroviarias o bien tenedores de vehículos): Las gestoras de infraestructura y las empresas ferroviarias o bien los tenedores de vehículos deberían determinar conjuntamente cómo informarse mutuamente de manera sistemática sobre el período exacto, el lugar de detección de la avería, la distancia recorrida, así como las medidas adoptadas para la mitigación del riesgo en las circulaciones sin sistema de control de trenes, y evaluar los datos correspondientes."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-02",
+ "titulo_erail": "Trains collision, 2/6/2022, Zollikofen",
+ "ubicacion_erail": "Zollikofen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ch-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.0010485,
+ "lng": 7.4628395,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zollikofen",
+ "estacion": "Zollikofen"
+}

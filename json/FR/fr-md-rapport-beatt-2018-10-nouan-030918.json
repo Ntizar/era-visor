@@ -1,0 +1,49 @@
+{
+ "id": "fr-md-rapport-beatt-2018-10-nouan-030918",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2018/Rapport_BEATT_2018_10 - Nouan_030918.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2018-10",
+ "titulo": "Atropello de un peatón por un TER en el paso a nivel 112 de Nouan-le-Fuzelier (41) el 3 de septiembre de 2018",
+ "fecha_suceso": "2018-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nouan-le-Fuzelier",
+  "provincia": "Loir-et-Cher (41)",
+  "pk": null,
+  "linea": "Orléans-Vierzon",
+  "texto": "Paso a nivel vigilado y cerrado n.º 112 situado en la estación de Nouan-le-Fuzelier"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Mobilités",
+  "Gares & Connexions"
+ ],
+ "resumen": "Un adolescente de 15 años fue atropellado y falleció al cruzar las vías en el paso a nivel vigilado y cerrado n.º 112 de la estación de Nouan-le-Fuzelier. Tras descender de un TER que servía la estación, el joven utilizó un itinerario señalizado como prohibido para los viajeros, lo que le impidió ver las barreras cerradas del paso a nivel y la señalización luminosa activa. Distraído por su smartphone y con auriculares, no percibió las advertencias del guardabarreras ni de otros viajeros. Fue alcanzado por un tren cruzador (TER n.º 861 327) que circulaba a 145 km/h y falleció durante su traslado al hospital.",
+ "causa_directa": "El uso de un itinerario señalizado como prohibido para los viajeros, combinado con la falta de atención de la víctima, quien cruzaba distraída por el uso de su smartphone y auriculares, le privó de observar las barreras cerradas del paso a nivel y las señales de advertencia.",
+ "causas_sistemicas": "La señalización del itinerario prescrito es deficiente y el carácter de prohibido aparece tardíamente; no existe ningún obstáculo físico que impida la desviación hacia el recorrido alternativo más corto pero peligroso; los accidentes de peatones en pasos a nivel están poco documentados en comparación con los de vehículos rodaderos.",
+ "recomendaciones": [
+  "R1 – A SNCF Réseau: Poner en marcha en Nouan-le-Fuzelier y Theillay dispositivos en el extremo del andén que obliguen al respeto de los itinerarios previstos e impidan el incumplimiento de pasos prohibidos. Estudiar los demás PN vigilados próximos a puntos de servicio a viajeros en líneas con velocidad superior a 160 km/h y aplicar el mismo tratamiento.",
+  "R2 – A Gares & Connexions: Revisar la implantación de la señalética de seguridad y direccional de Nouan-le-Fuzelier para hacerlas visibles desde las alternativas de itinerario y disuadir tempranamente el uso de itinerarios prohibidos.",
+  "R3 – A SNCF Réseau: Extraer conclusiones concretas del estudio de riesgo sobre la seguridad de los peatones en los PN y poner en marcha un plan de acciones para asegurar el dominio de este riesgo.",
+  "Invitación a SNCF Réseau: Tratar las partes «Réservé» en su documentación relativa a los PN vigilados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-09-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.533798,
+ "lng": 2.0330976,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nouan-le-Fuzelier",
+ "estacion": "Nouan-le-Fuzelier"
+}

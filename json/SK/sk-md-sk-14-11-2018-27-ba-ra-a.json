@@ -1,0 +1,47 @@
+{
+ "id": "sk-md-sk-14-11-2018-27-ba-ra-a",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2018/SK 14.11.2018 27_BA-RaÄa.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09819/2019/SŽDD/11043",
+ "titulo": "Paso de señal que prohíbe la marcha por tren Os 4525 ZSSK en la estación Bratislava-Rača",
+ "fecha_suceso": "2018-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bratislava-Rača",
+  "provincia": null,
+  "pk": "8,005",
+  "linea": "125 A Púchov – Bratislava hlavná stanica",
+  "texto": "Vía de estación n.º 3, a la altura de la señal de salida S 3, sentido hacia Pezinok"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 14.11.2018 a las 16:47 h, el tren de viajeros Os 4525 ZSSK no se detuvo ante la señal de salida S 3 con indicación 1, Alto, en la NŽST Bratislava-Rača. El maquinista confundió erróneamente la señal 3, Vía libre, iluminada en la señal de salida S 1 de la vía contigua n.º 1, con la señal correspondiente a su propia vía n.º 3. Aplicó el frenado de emergencia pero el tren se detuvo más allá de la señal, ocupando el circuito común de cambio de agujas n.º 2 y 5. El incidente provocó el retraso de 6 trenes (115 minutos en total) y la supresión de 3 trenes de viajeros. No hubo daños materiales ni víctimas.",
+ "causa_directa": "Falta de atención del maquinista, que tomó erróneamente la señal 3, Vía libre, de la señal de salida S 1 de la vía contigua n.º 1, en lugar de la señal de salida S 3 con indicación 1, Alto, correspondiente a su vía.",
+ "causas_sistemicas": "La disposición de las señales en la cabecera de Pezinok, donde desde el punto de partida en tramo recto la señal de salida S 1 parecía aplicarse a la vía n.º 3, facilitando la percepción incorrecta por parte del maquinista.",
+ "recomendaciones": [
+  "ŽSR y ZSSK estudiarán las posibilidades de crear medidas técnicas y tecnológicas que prevengan la percepción incorrecta de las señales en estaciones con curva antes de la señal de salida.",
+  "ZSSK instruirá a los maquinistas sobre el procedimiento correcto para la salida de trenes en dichas estaciones.",
+  "Comunicar el cumplimiento de las tareas impuestas y las medidas adoptadas al MDV SR antes del 31.8.2019."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2091079,
+ "lng": 17.161029,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bratislava-Rača",
+ "estacion": "Bratislava-Rača"
+}

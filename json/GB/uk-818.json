@@ -1,0 +1,45 @@
+{
+ "id": "uk-818",
+ "pais": "GB",
+ "erail_id": "UK-818",
+ "md_es": "md-es/UK/2009/101028_R192010_Gillingham_Tunnel_28112009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2010",
+ "titulo": "Descarrilamiento por desprendimiento de tierra cerca del túnel de Gillingham, Dorset",
+ "fecha_suceso": "2009-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Dorset",
+  "pk": "107 millas 34 cadenas",
+  "linea": "Basingstoke–Exeter",
+  "texto": "Corte en el acceso este al túnel de Gillingham (también conocido como túnel de Buckhorn Weston), a 1½ millas al oeste de Gillingham y 23 millas al oeste de Salisbury"
+ },
+ "entidades": [
+  "Network Rail",
+  "South West Trains",
+  "Aecom"
+ ],
+ "resumen": "El 28 de noviembre de 2009, el tren diésel de tres vagones clase 159 Londres–Yeovil (servicio 1L53) descarriló al impactar contra los escombros de un desprendimiento de tierra en el corte norte del acceso este al túnel de Gillingham, en Dorset. El desprendimiento fue causado por el desbordamiento de agua desde una zanja obstruida en la parte superior de la ladera del corte. El primer vagón descarriló a 64 mph (103 km/h) y continuó hasta detenerse 200 metros dentro del túnel. Dos pasajeros resultaron con lesiones leves y unos 450 metros de vía requirieron reparación; la línea permaneció cerrada cinco días.",
+ "causa_directa": "El desprendimiento de tierra en la ladera del corte fue causado por el desbordamiento de agua desde una zanja obstruida en la cresta del corte, que debilitó el suelo y provocó el deslizamiento sobre la vía.",
+ "causas_sistemicas": "La zanja de la cresta del corte no estaba dentro del límite de Network Rail y no se mantenía adecuadamente. Los procesos de gestión de terrenos de Network Rail presentaban deficiencias en el cumplimiento de requisitos de inspección de obras de tierra, en la consideración de registros históricos y en la coordinación con los equipos de mantenimiento de drenajes. La carga de trabajo y los recursos del equipo de terrenos y drenajes (E&DT) podían ser insuficientes.",
+ "recomendaciones": [
+  "Recomendación 1 – Network Rail: Identificar todas las ubicaciones donde el funcionamiento deficiente del drenaje fuera de vía suponga un riesgo significativo para la seguridad ferroviaria y establecer un programa para determinar parámetros específicos de cada ubicación y mantener el drenaje conforme a ellos.",
+  "Recomendación 2 – Network Rail: Examinar el grado de cumplimiento de los requisitos de gestión de obras de tierra en el Territorio del Sureste y establecer procesos que garanticen el cumplimiento total, incluyendo instrucciones al personal, mejora del cumplimiento del requisito NR/L2/CIV/086 y un plan integral de tiempo extremo para la Ruta de Wessex.",
+  "Recomendación 3 – Network Rail: Modificar el proceso de reexamen de obras de tierra para que los examinadores confirmen expresamente la exactitud de todos los datos de examen, incluidos los datos sin cambios respecto del examen anterior.",
+  "Recomendación 4 – Network Rail: Determinar y mantener bajo revisión la carga de trabajo real del E&DT y si los recursos existentes son suficientes; proporcionar recursos adicionales acordes con la carga de trabajo si no lo son.",
+  "Recomendación 5 – Network Rail: Modificar los estándares de obras de tierra para exigir que el proceso de examen incluya la comprobación de que las observaciones de drenaje incluidas en el informe son coherentes con la información conocida por los equipos de mantenimiento sobre la ubicación y rendimiento de las alcantarillas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-11-28",
+ "titulo_erail": "Train derailment, 28/11/2009, Gillingham Tunnel (United Kingdom)",
+ "ubicacion_erail": "Gillingham Tunnel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

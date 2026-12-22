@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-04-06-2014",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 04 06 2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-06/002-3323",
+ "titulo": "Incendio de cables en locomotora BR 112 del RE 10637 entre Kamen y Üst Nordbögge (línea 2650)",
+ "fecha_suceso": "2014-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Kamen",
+  "provincia": null,
+  "pk": "137,800",
+  "linea": "2650",
+  "texto": "Entre la estación de Kamen y el punto de enlace (Üst) Nordbögge, pk 137,8, antes de la señal de bloqueo automático (Sbk) 55"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 04.06.2014 hacia las 23:10 h, el tren Regional-Express RE 10637 de DB Regio AG, en el recorrido Düsseldorf Abstellbahnhof − Hamm(Westf.) Pbf, se detuvo aproximadamente en el pk 137,8 de la línea 2650 entre Kamen y Üst Nordbögge debido a un incendio de cables en el motor de tracción 1 de la locomotora BR 112 134. Se produjo una explosión con llama en el puesto de mando 1 y un arco eléctrico entre las barras colectoras. El maquinista fue trasladado al hospital por sospecha de intoxicación por humo; los unos 40 viajeros resultaron ilesos. El daño material se estimó en varios miles de euros.",
+ "causa_directa": "Deficiente trabajo realizado por los empleados del taller de Dortmund, que no llevó a cabo la comprobación de los puntos de conexión del motor de tracción en los carriles de corriente durante la revisión IS 200 del 03.06.2014, incumpliendo las instrucciones de mantenimiento prescritas, lo que condujo al incendio de cables en el haz D1 del motor de tracción 1.",
+ "causas_sistemicas": "La construcción de las barras colectoras de aluminio con cuatro conexiones individualmente sujetas por cada conexión de motor de tracción, en combinación con el espacio de instalación reducido y el consiguiente mayor esfuerzo de mantenimiento necesario. Deficiente competencia profesional del personal del taller y estado general de mantenimiento deficiente del vehículo, pese a que los empleados habían sido informados de los cambios en el ámbito del mantenimiento.",
+ "recomendaciones": [
+  "Cumplir exactamente las disposiciones del IHB 901 10, las instrucciones de trabajo, las IW-P (146/2012, 309/2013) y la documentación de planos para evitar sucesos futuros similares",
+  "Considerar una revisión de la construcción electrotécnica, como el cambio de rieles de corriente de aluminio por rieles de cobre, teniendo en cuenta el riesgo de corrosión galvánica"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5852133,
+ "lng": 7.6611059,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kamen",
+ "estacion": "Kamen"
+}

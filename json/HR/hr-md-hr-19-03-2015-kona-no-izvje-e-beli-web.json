@@ -1,0 +1,38 @@
+{
+ "id": "hr-md-hr-19-03-2015-kona-no-izvje-e-beli-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 19.03.2015 KonaÄ_no_ izvjeÅ¡Ä‡e_Beli.web_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-35",
+ "titulo": "Colisión de un DMV contra un árbol caído sobre la vía en la línea M301 entre Čeminac y Beli Manastir",
+ "fecha_suceso": "2015-03-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "24+400",
+  "linea": "M301",
+  "texto": "Entre las estaciones de Čeminci y Beli Manastir, bosque Haljevo, PK 24+400"
+ },
+ "entidades": [
+  "HŽ Infrastruktura (HŽI Istok)",
+  "Hrvatske šume (Empresa Forestal Darda)"
+ ],
+ "resumen": "El 19 de marzo de 2015, durante trabajos de tala de árboles junto a la línea M301 en el bosque Haljevo, un árbol talado se dejó apoyado sobre dos árboles vecinos al no disponerse del equipo adecuado para derribarlo. Por la tarde, los dos árboles de soporte cayeron por su excesivo peso y el suelo empapado tras lluvias prolongadas, cayendo uno de ellos con su copa sobre la vía. A las 18:35, el DMV n.º 6214 colisionó contra el árbol caído en el PK 24+400, dañando la parte frontal del vehículo. El maquinista condujo el DMV dañado hasta Beli Manastir, donde se descarriló parcialmente al pasar por un punto de desvío. No hubo heridos.",
+ "causa_directa": "La colisión del tren contra un árbol que había caído sobre la vía.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos prescritos definidos en el Reglamento sobre protección en el trabajo en el sector forestal (NN10/86). Factores contribuyentes: densidad del bosque junto a la vía, periodo prolongado de precipitaciones que empapó el suelo, y evaluación errónea por parte de los trabajadores sobre la estabilidad del árbol apoyado.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-03-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "se-md-rj2008-04-160108",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2008_04-160108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-02/08",
+ "titulo": "Incidente de colisión con vagones en movimiento no autorizado en el tramo Alby – Ångebyn, condado de Västmanland",
+ "fecha_suceso": "2008-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Alby",
+  "provincia": "Västmanland",
+  "pk": null,
+  "linea": "Alby – Ångebyn",
+  "texto": "Estación de Alby y tramo Alby – Ångebyn, entre km 473.100 y km 481.887 (aprox.), vía 3"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Banverket"
+ ],
+ "resumen": "El 16 de enero de 2008, durante maniobras en la estación de Alby, dos vagones desacoplados del tren 9113 entraron en rodado sin control tras vaciarse el sistema de aire de frenos, sin haber sido asegurados contra el desplazamiento. Los vagones rodaron a través de Ovansjö hasta Ångebyn y regresaron varias veces antes de que dos técnicos de señalización de Banverket consiguieran detenerlos caminando junto a ellos y aplicando el freno de mano. El maniobrador carecía de experiencia previa en desacoplar vagones en la vía 3 de Alby y no conocía las condiciones de pendiente del lugar.",
+ "causa_directa": "Los vagones no se aseguraron contra el rodado cuando se vació de aire el sistema de frenos.",
+ "causas_sistemicas": "El jefe de maniobras no disponía de un conocimiento suficiente del lugar. No existían datos sobre las condiciones de pendiente en Alby en el plan de seguridad de Banverket que pudieran transferirse a las disposiciones internas de Green Cargo. Green Cargo no había realizado ninguna revisión del nuevo esquema de maniobras en la vía 3, y su sistema para controlar que el personal hubiera comprendido las nuevas disposiciones no era suficiente.",
+ "recomendaciones": [
+  "A la Agencia de Ferrocarriles: que los sistemas de dirección de la seguridad de las empresas ferroviarias sean suficientes para detectar que el personal tiene la competencia adecuada para realizar sus tareas (RJ 2008:04 R1).",
+  "A Banverket: que informe cuanto antes sobre las condiciones locales que puedan influir en las actividades de otros operadores, por ejemplo, las condiciones de pendiente (RJ 2008:04 R2).",
+  "A Banverket: que lleve a cabo las decisiones adoptadas que sean relevantes para la seguridad del tráfico, con especial atención a las decisiones que afectan a otros operadores (RJ 2008:04 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-01-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.2393093,
+ "lng": 17.8448067,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Alby",
+ "estacion": "Alby"
+}

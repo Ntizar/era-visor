@@ -1,0 +1,50 @@
+{
+ "id": "uk-371",
+ "pais": "GB",
+ "erail_id": "UK-371",
+ "md_es": "md-es/UK/2006/070808_R282007_PhippsBridge_25052006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "28/2007",
+ "titulo": "Descarrilamiento en Phipps Bridge en el sistema de tranvías Croydon Tramlink, 25 de mayo de 2006",
+ "fecha_suceso": "2006-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Phipps Bridge",
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Wimbledon–Croydon (Croydon Tramlink)",
+  "texto": "Puntos PBR02G, empalme de vía única a doble vía, aproximación a la parada de tranvía de Phipps Bridge, cerca de Merton, Surrey"
+ },
+ "entidades": [
+  "Tramtrack Croydon Ltd",
+  "Tram Operations Ltd",
+  "Transport for London",
+  "First Tram Operations Ltd",
+  "Bombardier Transportation Ltd",
+  "Mowlems (Carillion plc)"
+ ],
+ "resumen": "El tranvía 2532, con unos 180 pasajeros, descarriló al pasar por los puntos PBR02G en Phipps Bridge el 25 de mayo de 2006. Los puntos estaban incorrectamente en posición inversa y, tras pasar el bogie delantero, volvieron bruscamente a la posición normal bajo el tranvía, provocando el descarrilamiento del bogie central. El conductor no reaccionó ante la indicación de «puntos no situados correctamente» en el indicador de posición. No hubo heridos y los servicios se restablecieron esa misma noche.",
+ "causa_directa": "El conductor del tranvía no reaccionó a la indicación de «puntos no situados correctamente» en el indicador de posición de los puntos (PPI) y no detuvo el tranvía antes de alcanzar los puntos PBR02G.",
+ "causas_sistemicas": "Los puntos no volvieron a la posición normal tras el paso del tranvía anterior; la escasa visibilidad de la pantalla del indicador cuando los puntos no están correctamente situados; el personal de la sala de control no pudo alertar al conductor a tiempo; la falta de fiabilidad del conjunto de puntos no fue subsanada tras el descarrilamiento anterior de octubre de 2005; las recomendaciones del informe RAIB anterior sobre visibilidad del PPI y reducción de alarmas no se implementaron; ausencia de un enfoque sistemático para investigar y subsanar averías en el mecanismo de puntos.",
+ "recomendaciones": [
+  "TCL debe demostrar a HMRI que ha revisado los acuerdos para investigar y subsanar los fallos en los mecanismos de agujas Hanning y Kahl, con el fin de garantizar el control sistemático del riesgo de descarrilamiento.",
+  "TOL debe revisar su programa de formación de conductores, para asegurar que la formación impartida a los nuevos conductores mantiene los riesgos al nivel más bajo posible, razonablemente practicable."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-05-25",
+ "titulo_erail": "Train derailment, 25/05/2006, Phipps Bridge (United Kingdom)",
+ "ubicacion_erail": "Phipps Bridge",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4033515,
+ "lng": -0.1821142,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Phipps Bridge",
+ "estacion": "Phipps Bridge"
+}

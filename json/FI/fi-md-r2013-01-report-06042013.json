@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-r2013-01-report-06042013",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2013/R2013_01_Report_06042013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2013-01",
+ "titulo": "Descarrilamiento de 13 vagones de un tren de mercancías en la estación de Vammala (Finlandia) el 6.4.2013",
+ "fecha_suceso": "2013-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vammala",
+  "provincia": "Sastamala",
+  "pk": null,
+  "linea": "Tampere–Rauma",
+  "texto": "Cambio de aguja V003 de la estación de Vammala"
+ },
+ "entidades": [
+  "Autoridad de Seguridad del Transporte de Finlandia",
+  "VR Group"
+ ],
+ "resumen": "El tren de mercancías 3703, en trayecto desde Tampere hasta Rauma, descarriló el 6.4.2013 a las 3:22 en la estación de Vammala (Sastamala). En el cambio de aguja V003, el bogie trasero del vagón 15 o el delantero del vagón 16 se dirigió entre los rieles de cambio y los rieles de soporte, provocando que la parte trasera del tren comenzara a descarrilar. Dos vagones cisterna rusos volcaron y el tren se partió en dos; un total de 13 vagones descarrilaron. No hubo daños personales. Los costes totales ascendieron a unos 940 000 euros.",
+ "causa_directa": "El cambio de aguja giró bajo el tren. El movimiento de la aguja abierta provocó la apertura del bloqueo de aguja, permitiendo que la aguja cerrada se abriera y las ruedas de los vagones cayeran entre la aguja y el riel de soporte. El dispositivo de bloqueo estaba ajustado de forma excéntrica, con un espacio 10 mm demasiado pequeño entre la aguja abierta y el riel de soporte.",
+ "causas_sistemicas": "Deficiencias en la gestión de la seguridad: desviaciones detectadas sin notificar sistemáticamente, notificaciones repetidas de paso por la aguja durante al menos un año sin reaccionar ante ellas, datos de registro del sistema de seguridad no examinados ni analizados, falta de formación en mantenimiento de cambios de aguja, instrucciones actualizadas no accesibles para el personal práctico, supervisión insuficiente de la calidad del trabajo y deficiencias en la documentación del mantenimiento de cambios de aguja.",
+ "recomendaciones": [
+  "La Autoridad de Transporte debería crear un sistema y una metodología para el análisis de los registros de errores de los sistemas de seguridad, con el fin de garantizar que se detecten las fallas repetidas que ponen en peligro la seguridad.",
+  "La Autoridad de Transporte debería crear un sistema que garantice que se registre el motivo y la justificación del uso de mandos críticos.",
+  "La Autoridad de Transporte debería modificar los aparatos de cambio eléctrico de los cambios de aguja YV60-300-1:9 que permiten el paso por la aguja en las vías principales, de manera que la vibración provocada por el material rodante en circulación no pueda abrir el bloqueo de aguja.",
+  "La Autoridad de Transporte debería crear un programa de formación en el mantenimiento de los cambios de aguja claramente definido, así como un sistema de supervisión continua de las competencias de quienes realizan las tareas de mantenimiento y ajuste de los cambios de aguja.",
+  "Debería elaborarse una documentación sin lagunas sobre la instalación, las inspecciones y el mantenimiento del cambio de aguja y sus componentes. [B5/09R/S293]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-04-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.3495195,
+ "lng": 22.8876644,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vammala",
+ "estacion": "Vammala"
+}

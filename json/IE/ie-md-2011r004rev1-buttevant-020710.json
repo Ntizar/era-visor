@@ -1,0 +1,41 @@
+{
+ "id": "ie-md-2011r004rev1-buttevant-020710",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2010/2011R004Rev1_Buttevant-020710.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-R004",
+ "titulo": "Golpe a barrera en el paso a nivel de Buttevant (XC 219), Condado de Cork, el 2 de julio de 2010",
+ "fecha_suceso": "2010-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Buttevant",
+  "provincia": "Condado de Cork",
+  "pk": null,
+  "linea": "Heuston–Cork",
+  "texto": "Paso a nivel de Buttevant (XC 219), Vía Ascendente"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Lloyd Rail"
+ ],
+ "resumen": "El 2 de julio de 2010, un Vehículo de Registro de Vía (TRV) operado por Lloyd Rail golpeó una de las barreras del paso a nivel de Buttevant mientras el guardabarreras estaba en proceso de cerrar las barreras sobre la línea ferroviaria. El tren de pasajeros de las 08:00 entre Heuston y Cork había pasado previamente sin incidentes. No hubo heridos ni fallecidos, solo daños materiales en la barrera y el TRV.",
+ "causa_directa": "El Guarda estaba en proceso de cerrar las barreras del Paso a Nivel cruzando la línea ferroviaria cuando el Vehículo de Registro de Vía llegó al Paso a Nivel.",
+ "causas_sistemicas": "El Guarda no cumplió plenamente las instrucciones de operación para la apertura y cierre de las barreras. La coordinación y concentración del Guarda podrían haberse visto afectadas por la presencia de Cannabis en su organismo. No se introdujo ninguna salvaguardia técnica en el paso a nivel para impedir la apertura de barreras al tráfico rodado cuando un tren se aproximaba. No se realizó ningún proceso formal de evaluación de riesgos en el paso a nivel desde su instalación inicial para medir su cumplimiento frente a los criterios de la norma de señalización de IÉ.",
+ "recomendaciones": [
+  "IÉ debe identificar pasos a nivel vigilados similares donde el error humano podría dar lugar a la apertura de las barreras del paso a nivel al tráfico viario cuando un tren se aproxima; donde existan tales pasos a nivel, IÉ debe implementar medidas de protección técnicas, cuando proceda.",
+  "IÉ debe revisar su proceso de gestión de riesgos para los pasos a nivel vigilados para garantizar que los riesgos se identifican, evalúan y gestionan adecuadamente para asegurar que el equipo existente de los pasos a nivel cumple con los criterios establecidos en las normas de señalización de IÉ, cuando proceda."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

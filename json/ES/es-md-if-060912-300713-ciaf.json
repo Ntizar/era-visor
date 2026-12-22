@@ -1,0 +1,46 @@
+{
+ "id": "es-md-if-060912-300713-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_060912__300713_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0061/2012",
+ "titulo": "Descarrilamiento de vagón porta-automóviles del tren 82658 entre Almudévar y Tardienta (Huesca)",
+ "fecha_suceso": "2012-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tardienta",
+  "provincia": "Huesca",
+  "pk": "51+800",
+  "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
+  "texto": "PK 51+800, tramo entre las estaciones de Almudévar y Tardienta, municipio de Almudévar"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Semat Transfesa",
+  "Adif"
+ ],
+ "resumen": "El 6 de septiembre de 2012 a las 03:07, el tren de mercancías 82658 (locomotora 253013 de Renfe Operadora y 23 vagones porta-automóviles tipo Leks de Semat-Transfesa), procedente de Pamplona con destino Barcelona Casa Antúnez, se detuvo en el PK 51+800 entre Almudévar y Tardienta al notar el maquinista pérdida de freno. El reconocimiento reveló que el vagón decimocuarto estaba descarrilado de ambos ejes, habiendo perdido la caja de grasa derecha del segundo eje. Con anterioridad, el tren había dado alarma de caldeo por calentamiento del eje 33 en los DEC de Olite, Tudela y Casetas, pero el fallo informático del DEC de Casetas asignó erróneamente la última alarma al tren 81050, permitiendo que el 82658 continuara marcha.",
+ "causa_directa": "Rotura de la mangueta derecha del segundo eje del vagón decimocuarto como consecuencia del agarrotamiento del rodamiento de apoyo por aumento de temperatura en la caja de grasa, habiéndose superado el plazo límite de mantenimiento; junto con un fallo del DEC de Casetas que asignó erróneamente la alarma de caldeo a otro tren.",
+ "causas_sistemicas": "Incumplimiento del plan de mantenimiento de los ejes del vagón descarrilado (se superó en casi un año el periodo de vigencia de la revisión de ciclo de 6 años). Desajuste entre los ciclos de mantenimiento de vagones y ejes. Fallo no detectado desde agosto de 2009 en la aplicación informática del DEC de Casetas para la asignación correcta del número de tren. Ausencia del número de ejes por vagón en la hoja de material, dificultando la identificación del vagón con caldeo. Información errónea sobre la correspondencia rail/lado en las instrucciones del puesto de mando a los maquinistas.",
+ "recomendaciones": [
+  "61/12-1 (Transfesa): Poner al día la documentación del mantenimiento de vagones porta-automóviles tipo Leks de transporte peninsular, haciendo coincidir la duración del ciclo de mantenimiento de los ejes con la operación de mantenimiento tipo R de los vagones.",
+  "61/12-2 (Adif): Establecer de acuerdo con Transfesa el plan de adaptación e implantación de los ejes tipo 65 a los vagones tipo Leks de ejes tipo 66, realizando el seguimiento de su implantación así como de su resultado.",
+  "61/12-3 (Adif): Estudiar la viabilidad de incorporar a la hoja de material de los trenes el número de ejes por cada vagón de forma que sea fácilmente identificable el vagón al que corresponde un eje con indicios de caldeo.",
+  "61/12-4 (Adif): Realizar un reciclaje formativo en materia de gestión de alarmas de caldeo de ejes calientes al personal del puesto de mando de Miranda implicado en la gestión de la alarma de caldeo.",
+  "61/12-5 (Adif): Revisar la operativa de funcionamiento de los DECs instalados en la RFIG con el fin de evitar una posible asignación errónea del número de tren.",
+  "61/12-6 (DGF): Se reitera la recomendación nº 1 del expediente 51/2012: Estudiar la conveniencia de realizar modificaciones en la normativa existente sobre la gestión de las alarmas que se producen en los equipos de detectores de ejes calientes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

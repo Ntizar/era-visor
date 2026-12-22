@@ -1,0 +1,43 @@
+{
+ "id": "de-5505",
+ "pais": "DE",
+ "erail_id": "DE-5505",
+ "md_es": "md-es/DE/2017/DE-5505 - UB_Elmshorn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-11/006-3323",
+ "titulo": "Descarrilamiento del tren de pasajeros RE 11004 en la estación de Elmshorn (Alemania)",
+ "fecha_suceso": "2017-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Elmshorn",
+  "provincia": null,
+  "pk": "307",
+  "linea": "Hamburg-Altona – Kiel Hbf (VzG 1220) / bifurcación a Westerland (Sylt) (VzG 1210)",
+  "texto": "Enclavamiento de agujas W113/W114 de la estación Bf Elmshorn, aproximadamente en km 30,7, al salir de la vía 101"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 15 de noviembre de 2017, el tren de pasajeros RE 11004 de DB Regio AG, en su trayecto Hamburg-Altona a Westerland (Sylt), descarriló con ocho ejes al salir de la vía 101 de la estación de Elmshorn, en el enclavamiento de agujas W113/W114. Una persona resultó gravemente herida y dos más con heridas leves. Los daños totales se estimaron en 705 000 €. El descarrilamiento fue causado por una actuación operativa incorrecta del jefe de maniobras, quien estableció una ruta a través de la unión de desvíos W113/W114 que ya estaba desmantelada.",
+ "causa_directa": "Actuación operativa incorrecta del jefe de maniobras (Fdl), quien no cerró ni bloqueó los desvíos W113/W114 afectadas por obras, conforme a Ril 408.0471 § 2 (1) y (2). La ruta del tren se estableció a través de la unión de desvíos W113/W114 ya desmantelada.",
+ "causas_sistemicas": "Aplazamiento del inicio de la Betra n.º F 244182 tras un retraso de la primera fase de obras (Betra n.º F 244181), lo que provocó que los cierres de seguridad en los desvíos W113/W114 no se mantuvieran activos. La reapertura indebida de los desvíos por parte del Fdl, junto con la ausencia de ajustes de seguridad en la tecnología de mando y seguridad, permitió establecer una ruta sobre la unión de desvíos desmantelada. Además, contrariamente al horario especial vigente para puntos de enlace de trenes, el tren fue admitido en la vía 101 en lugar de la vía 102.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "No se formularon recomendaciones de seguridad. Medidas adoptadas: revisión sanitaria de empleados afectados, formación e instrucción, y mejora en la redacción de Betra para indicar siempre el cierre de uniones de desvíos y evitar transiciones sin solución de continuidad entre Betra.",
+ "fecha": "2017-11-15",
+ "titulo_erail": "Train derailment, 15-11-17, Elmshorn (Germany)",
+ "ubicacion_erail": "Elmshorn",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.7542251,
+ "lng": 9.6592636,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Elmshorn",
+ "estacion": "Elmshorn"
+}

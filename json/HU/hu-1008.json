@@ -1,0 +1,39 @@
+{
+ "id": "hu-1008",
+ "pais": "HU",
+ "erail_id": "HU-1008",
+ "md_es": "md-es/HU/2010/2010-304_en-16072010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-0304-5",
+ "titulo": "Colisión entre tren n.º 35045 y automóvil en el paso a nivel AS13 entre Nyékládháza y Hejőkeresztúr",
+ "fecha_suceso": "2010-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "13+75",
+  "linea": null,
+  "texto": "Paso a nivel AS13 entre las estaciones de Nyékládháza y Hejőkeresztúr, tramo ferroviario n.º 13+75"
+ },
+ "entidades": [],
+ "resumen": "El 16 de julio de 2010 a las 10:25 h, el tren n.º 35045 colisionó con un automóvil en el paso a nivel AS13 entre las estaciones de Nyékládháza y Hejőkeresztúr. El conductor del automóvil desatendió la señal de Stop de las luces de advertencia y no pudo cruzar el PN a tiempo, provocando la colisión. El conductor perdió la vida y su pasajero sufrió lesiones leves. Se cancelaron dos trenes y se retrasó otro 35 minutos.",
+ "causa_directa": "El conductor del automóvil entró en el PN sin la suficiente atención y precaución, desatendió la señal de Stop de las luces de advertencia y no pudo terminar de cruzar el PN a tiempo, lo que provocó la colisión.",
+ "causas_sistemicas": "La visibilidad de las luces de advertencia del PN es difícil desde la dirección de aproximación del automóvil. El triángulo de visibilidad no se garantiza debido a la altura y el grosor de la vegetación. La señalización del PN en la carretera es inadecuada e inequívoca: el panel indica límite de anchura (8 m) pero no la distancia al PN.",
+ "recomendaciones": [
+  "BA2010-304-5-01: A la NTA que examine la construcción del PN entre Nyékládháza y Hejőkeresztúr prestando especial atención a la visibilidad de las luces de advertencia y adopte las medidas necesarias.",
+  "BA2010-304-5-02: A la NTA que examine el PN prestando especial atención al triángulo de visibilidad y adopte las medidas necesarias para garantizarlo.",
+  "BA2010-304-5-03: A la NTA que examine la señalización del PN en la carretera y adopte las medidas necesarias para que el PN esté claramente y adecuadamente señalizado."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-07-16",
+ "titulo_erail": "Level crossing accident, 16/07/2010, Line 89: Between Nyekladhaza and Hejokeresztur stations (Hungary)",
+ "ubicacion_erail": "Line 89: Between Nyekladhaza and Hejokeresztur stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

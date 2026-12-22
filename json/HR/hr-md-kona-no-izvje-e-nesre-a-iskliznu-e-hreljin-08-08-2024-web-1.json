@@ -1,0 +1,44 @@
+{
+ "id": "hr-md-kona-no-izvje-e-nesre-a-iskliznu-e-hreljin-08-08-2024-web-1",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2024/konačno izvješće nesreća iskliznuće hreljin 08.08.2024. web (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-19",
+ "titulo": "Descarrilamiento de vagones del tren n.º 81292 entre las estaciones de Ogulinski Hreljin-Gomirje, Croacia",
+ "fecha_suceso": "2024-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ogulinski Hreljin-Gomirje",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "entre las estaciones de Ogulinski Hreljin y Gomirje"
+ },
+ "entidades": [
+  "Zagrebtrans d.o.o.",
+  "HŽ Cargo",
+  "HŽ Infrastruktura (HŽI)",
+  "Rail Net d.o.o.",
+  "OV – Održavanje vagona d.o.o.",
+  "TSŽV d.o.o."
+ ],
+ "resumen": "El 8 de agosto de 2024 se produjo el descarrilamiento de vagones del tren n.º 81292 entre las estaciones de Ogulinski Hreljin y Gomirje, mientras transportaba un transformador en un vagón para cargas especiales propiedad de Zagrebtrans. En el vagón había cinco trabajadores de Zagrebtrans: dos acompañantes de carga, dos operadores hidráulicos y un vigilante de carga. La investigación determinó que los factores causales estaban relacionados con la actividad laboral y las tareas organizativas de la empresa Zagrebtrans, que no disponía de procedimientos laborales precisos para los trabajadores que acompañan el transporte de cargas especiales. Durante la elaboración del informe se produjo otro incidente similar con Zagrebtrans el 14 de junio de 2025 en Slavonski Brod.",
+ "causa_directa": "Factores relacionados con la actividad laboral y las tareas organizativas de la empresa Zagrebtrans durante el transporte de cargas especiales, posiblemente asociadas al desplazamiento no autorizado de la carga o a la operación inadecuada del equipo hidráulico durante el trayecto.",
+ "causas_sistemicas": "La empresa Zagrebtrans no disponía de una especificación precisa de los procedimientos laborales y las tareas de los trabajadores que acompañan el transporte de cargas especiales. Previamente ya se habían producido varios incidentes similares con vagones Uaai de la misma empresa (2020-2021), lo que evidencia una deficiencia organizativa recurrente.",
+ "recomendaciones": [
+  "AIN/06-SR-02/2025: A Zagrebtrans d.o.o., como organizadora del transporte y propietaria del vagón para carga especial, debería garantizar una especificación precisa de los procedimientos de trabajo y las tareas de sus trabajadores que supervisan el transporte de carga en el vagón, a fin de lograr la ejecución segura del proceso de transporte y la comunicación coordinada de los trabajadores durante el transporte de cargas especiales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-08-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

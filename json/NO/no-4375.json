@@ -1,0 +1,49 @@
+{
+ "id": "no-4375",
+ "pais": "NO",
+ "erail_id": "NO-4375",
+ "md_es": "md-es/NO/2014/NO 03.11.2014 2015-07 Eidsvoll.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/07",
+ "titulo": "Descarrilamiento del tren de mercancías 5932 en la estación de Eidsvoll, Dovrebanen, Noruega",
+ "fecha_suceso": "2014-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eidsvoll",
+  "provincia": null,
+  "pk": "684,922",
+  "linea": "Dovrebanen",
+  "texto": "Vía 1, cambio de aguja V007, dirección a Alnabru"
+ },
+ "entidades": [
+  "Cargolink AS",
+  "Jernbaneverket",
+  "Railpool",
+  "Siemens",
+  "Statens jernbanetilsyn"
+ ],
+ "resumen": "El 3 de noviembre de 2014 a las 03:57, el tren de mercancías 5932 de Cargolink AS descarriló tres vagones al pasar por el cambio de aguja V007 de la vía 1 de la estación de Eidsvoll, en la línea Dovrebanen. La vía había sido reabierta esa misma mañana tras una reforma y ampliación de la zona de la estación, y este tren fue el primero en utilizarla. El desvío V007 estaba dispuesto incorrectamente debido a un cableado erróneo del motor de tracción, lo que provocó que los tres primeros vagones descarrilaran.",
+ "causa_directa": "El cambio de aguja V007 estaba dispuesto incorrectamente debido a un cableado erróneo del motor de tracción Siemens (montaje a la izquierda sin el recableado cruzado necesario), lo que impidió que el desvío se alineara correctamente con la vía 1 pese a contar con autorización de circulación.",
+ "causas_sistemicas": "Las rutinas de comprobación tras las obras no detectaron el cableado incorrecto. Se omitió la comprobación física de la posición del desvío durante la verificación final debido a malentendidos entre el responsable de la comprobación final y el ayudante en terreno. Las listas de comprobaciones no eran suficientemente detalladas y el ayudante no disponía de copia de los documentos. No existían formulaciones estandarizadas para la comunicación durante las pruebas y comprobaciones de funciones críticas para la seguridad.",
+ "recomendaciones": [
+  "Recomendación JB nº 2015/07T: Se recomienda al Organismo Ferroviario del Estado (Statens jernbanetilsyn) que aconseje a Jernbaneverket la implantación de requisitos que garanticen la redundancia y las barreras para que no se omitan puntos de control en relación con la realización de comprobaciones funcionales y finales.",
+  "Recomendación JB nº 2015/08T: Se recomienda al Organismo Ferroviario del Estado (Statens jernbanetilsyn) que aconseje a Jernbaneverket que evalúe la implantación de formulaciones fijas en la prueba y comprobación de funciones críticas para la seguridad de los sistemas de enclavamiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-03",
+ "titulo_erail": "Train derailment, 03-11-14, Eidsvoll station, Dovrebanen (Norway)",
+ "ubicacion_erail": "Eidsvoll station, Dovrebanen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.3296757,
+ "lng": 11.2476689,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eidsvoll",
+ "estacion": "Eidsvoll"
+}

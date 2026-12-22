@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-140710-250211-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-140710-250211-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0038/2010",
+ "titulo": "Descarrilamiento del tren de mercancías 9121 entre Ribadeo (Lugo) y Vegadeo (Asturias) por exceso de velocidad",
+ "fecha_suceso": "2010-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Lugo",
+  "pk": "148+845",
+  "linea": "11 Ferrol–Gijón, tramo 10 Ferrol–Pravia",
+  "texto": "P.K. 148+845, a la salida del túnel nº 31, en curva a la derecha según sentido de marcha, entre las estaciones de Ribadeo y Vegadeo, municipio de Ribadeo"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 14 de julio de 2010 a las 12:41 h, el tren de mercancías 9121 de Feve, procedente de Xove con destino Pravia, descarrila en el P.K. 148+845 de la línea 11 Ferrol-Gijón al tomar una curva a la derecha a 73 km/h, superando en un 21% la velocidad máxima permitida de 60 km/h. Descarrilan la segunda locomotora y diez plataformas, cayendo parte de los contenedores de madera a la ría de Ribadeo. No hubo víctimas mortales ni heridos. La vía quedó interceptada entre Ribadeo y Vegadeo durante aproximadamente dos días.",
+ "causa_directa": "El accidente se produce al circular el tren 9121 con exceso de velocidad (73 km/h frente a los 60 km/h máximos permitidos).",
+ "causas_sistemicas": "Incorrecto establecimiento de la velocidad máxima del tramo en la zona del accidente: para el radio de la curva (133 m) y la velocidad máxima de paso (60 km/h), la insuficiencia de peralte supera el valor máximo permitido según la norma NFI vía 002. Un mes antes se produjo otro descarrilamiento idéntico en el mismo tramo.",
+ "recomendaciones": [
+  "38/10-1 (destinatario: Feve): Establecer un programa de sondeos con lecturas periódicas de los registradores de seguridad, con objeto de comprobar si el comportamiento de los maquinistas se ajusta a la reglamentación.",
+  "38/10-2 (destinatario: Feve): Realizar una inspección del tramo Ferrol - Pravia mediante la auscultación de la vía, comprobando que los parámetros cumplen la norma NFI vía 002 'Parámetros geométricos' de Feve. Comprobar que las velocidades de los tramos y las limitaciones permanentes de velocidad son acordes a los parámetros auscultados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

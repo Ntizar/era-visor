@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-120908-200109-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-120908-200109-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0042/2008",
+ "titulo": "Arrollamiento de un peatón en el paso enmaderado de la estación de Martorell (Barcelona)",
+ "fecha_suceso": "2008-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Martorell",
+  "provincia": "Barcelona",
+  "pk": "73,130",
+  "linea": "240 San Vicente de Calders – L'Hospitalet de Llobregat",
+  "texto": "Paso enmaderado a la salida del túnel, vía II, sentido San Vicente de Calders"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 12 de septiembre de 2008 a las 19:49 h, el tren de mercancías 40360 de Renfe Operadora arrolló y mató a un varón de 19 años que cruzaba por un lugar no autorizado en el paso enmaderado de la estación de Martorell. El paso enmaderado se encuentra a solo 40 metros de la boca de salida de un túnel, con perfil curvo y escasa visibilidad agravada por el cambio brusco de luminosidad. El maquinista utilizó repetidamente el silbato antes y después de salir del túnel e accionó el freno de emergencia, pero no pudo evitar el arrollamiento. Existe un paso inferior a escasos 50 metros del paso enmaderado y carteles que prohíben cruzar las vías.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por un lugar no autorizado para ello, en el momento en que pasaba el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-09-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

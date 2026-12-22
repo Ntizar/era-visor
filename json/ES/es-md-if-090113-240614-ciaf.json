@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-090113-240614-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_090113_240614_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0001/2013",
+ "titulo": "Descarrilamiento del tren de viajeros 13096 en la estación de Villafranca de Córdoba (Córdoba)",
+ "fecha_suceso": "2013-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Villafranca de Córdoba",
+  "provincia": "Córdoba",
+  "pk": "415+648",
+  "linea": "400 Alcázar de San Juan – Cádiz",
+  "texto": "Cambio nº 2 de la estación de Villafranca de Córdoba, lado Alcázar de San Juan, tramo Los Siles – Alcolea Ag. 431+900"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 9 de enero de 2013 a las 11:22 h, el tren de viajeros de media distancia 13096 de Renfe Operadora, procedente de Jaén con destino Córdoba Central, descarriló al rebasar la señal de entrada a la estación de Villafranca de Córdoba con autorización de marcha de maniobras. El descarrilamiento se produjo en el cambio nº 2 (PK 415+648) cuando el tren circulaba a 20 km/h, tras haber pasado el primer bogie correctamente por la aguja. El segundo bogie descarriló porque el espadín de la aguja, acoplado pero no encerrojado, se abrió al paso del primer bogie. No se produjeron daños personales.",
+ "causa_directa": "Fallo técnico de las instalaciones: rotura del pasador de sujeción del bulón de acople del tirante de maniobra del cambio nº 2, lo que provocó la desconexión de la barra de mando del accionamiento eléctrico de agujas con el tirante de maniobra. La aguja quedó acoplada pero no encerrojada, y al pasar el primer bogie el espadín se abrió causando el descarrilamiento del segundo bogie.",
+ "causas_sistemicas": "La inspección visual de mantenimiento preventivo de los pasadores no incluía la extracción del pasador de su alojamiento para comprobar su estado mecánico y de oxidación, lo que impedía detectar un posible deterioro previo a la rotura.",
+ "recomendaciones": [
+  "Adif (01/13-1): Incluir en las operaciones de mantenimiento de cerrojos de uña (documento PEIS002F01.R06) una operación que complemente la inspección visual de los pasadores, consistente en sacarlos de su alojamiento y comprobar su estado mecánico y de oxidación, con periodicidad definida según características del material y condiciones de explotación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

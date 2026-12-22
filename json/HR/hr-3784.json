@@ -1,0 +1,45 @@
+{
+ "id": "hr-3784",
+ "pais": "HR",
+ "erail_id": "HR-3784",
+ "md_es": "md-es/HR/2014/HR 22.06.2014 KI.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-15-47",
+ "titulo": "Colisión evitada entre trenes por expedición en carril incorrecto – Dugo Selo (Croacia)",
+ "fecha_suceso": "2014-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dugo Selo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Osijek - Zagreb Glavni kolodvor (línea M102)",
+  "texto": "Tramo entre las estaciones de Sesvete y Dugo Selo, circulación por carril único debido a trabajos de renovación de vía"
+ },
+ "entidades": [
+  "HŽ Infrastruktura",
+  "Hrvatske Željeznice"
+ ],
+ "resumen": "Durante la renovación de la línea M102 entre Sesvete y Dugo Selo, el tráfico se realizaba por un solo carril. El despachador de la estación de Dugo Selo expidió el tren rápido 782 por el carril incorrecto sin verificar que el tren 8087, ya en marcha desde Sesvete, hubiera llegado a la estación. El maquinista del tren 782 detectó el tren contrario y aplicó el frenado de emergencia, evitando la colisión con el tren 8087, que estaba detenido ante la señal de entrada a Dugo Selo.",
+ "causa_directa": "Expedición del tren 782 para circular por el carril incorrecto sin haber asegurado previamente las condiciones para una expedición segura, incumpliendo las disposiciones del Reglamento sobre el modo y las condiciones para llevar a cabo el desarrollo seguro del tráfico ferroviario.",
+ "causas_sistemicas": "Aumento de la carga de trabajo del personal de tráfico; no verificación de las indicaciones de ocupación del carril en el panel de ambas estaciones adyacentes; organización del tráfico durante los trabajos en la vía; aumento del volumen de tráfico ferroviario entre Sesvete y Dugo Selo. Causa organizativa: el gestor de la infraestructura no había desarrollado dentro de su sistema de gestión de la seguridad un sistema que tuviera en cuenta la influencia del factor humano sobre el rendimiento de los empleados.",
+ "recomendaciones": [
+  "RS 3/15: Al gestor de la infraestructura – garantizar, a través del sistema de gestión de la seguridad, que las capacidades y limitaciones humanas y su influencia sobre el rendimiento de los empleados se tengan en cuenta mediante la aplicación de métodos reconocidos en el ámbito de la influencia del factor humano en la ejecución de las tareas laborales y la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-06-22",
+ "titulo_erail": "Trains collision near miss, 22-06-14, Dugo Selo (Croatia)",
+ "ubicacion_erail": "Dugo Selo",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8013632,
+ "lng": 16.2348059,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dugo Selo",
+ "estacion": "Dugo Selo"
+}

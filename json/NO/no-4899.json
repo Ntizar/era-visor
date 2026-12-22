@@ -1,0 +1,46 @@
+{
+ "id": "no-4899",
+ "pais": "NO",
+ "erail_id": "NO-4899",
+ "md_es": "md-es/NO/2015/N0 05.10.2015 2016-05.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/05",
+ "titulo": "Locomotor EL16 fuera de control entre el taller de Nyland y la terminal de Alnabru en Oslo, Noruega",
+ "fecha_suceso": "2015-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nyland",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Desde el taller de Mantena AS en Nyland (Grorud, Oslo) hasta la terminal de Alnabru"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Mantena AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 5 de octubre de 2015, un locomotor EL16 propiedad de CargoNet AS perdió el control durante maniobras de clasificación en el taller de Mantena AS en Nyland, Oslo. El maquinista aplicó el freno directo y el freno eléctrico de resistencia, pero el locomotor aceleró en lugar de frenar, alcanzando unos 79 km/h al pasar por encima de un desvío y continuando incontroladamente hacia la terminal de Alnabru a unos 103 km/h hasta que el maquinista logró desconectar la batería. La causa fue una conexión incorrecta de dos cables durante la reparación posterior a un incendio en el motor 3, que provocó que el freno eléctrico generara tracción en vez de frenado.",
+ "causa_directa": "Dos cables conectados incorrectamente durante la reparación del armario de motor tras un incendio provocaron que el interruptor de inhibición de tracción quedara en bypass y se introdujera un retraso en la señal de restablecimiento de tracción, haciendo que al colocar el controlador en posición de freno eléctrico de resistencia se obtuviera aceleración en lugar de frenado.",
+ "causas_sistemicas": "La reparación del armario de motor no fue identificada como actividad marcada con S (que requiere verificación adicional por compañero) ni por CargoNet AS ni por Mantena AS. Mantena AS no había experimentado sucesos similares y no incluyó el riesgo de material rodante con aceleración incontrolada en su análisis de riesgos. El desvío no tenía requisitos dimensionales especificados para soportar fuerzas y cargas del material rodante. La formación del maquinista no cubría adecuadamente las acciones de recuperación rápida de control ante fallos del sistema de frenado.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2016/05T: Se recomienda a la Autoridad Ferroviaria Estatal de Noruega que solicite a Jernbaneverket una revisión de la normativa sobre instalaciones de protección de trenes, incluida la evaluación de la construcción y función de los desvíos, para garantizar que constituyan barreras suficientes para detener el material rodante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-05",
+ "titulo_erail": "Runaway, 05-10-15, Nyland workshop to Alnabru shunting yard (Norway)",
+ "ubicacion_erail": "Nyland workshop to Alnabru shunting yard",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9436958,
+ "lng": 10.8707533,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyland",
+ "estacion": "Nyland"
+}

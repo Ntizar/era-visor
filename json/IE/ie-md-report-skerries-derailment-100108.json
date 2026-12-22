@@ -1,0 +1,45 @@
+{
+ "id": "ie-md-report-skerries-derailment-100108",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2008/Report Skerries derailment-100108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08011001",
+ "titulo": "Descarrilamiento de un tren de mercancías de Tara Mines al sur de la estación de Skerries, línea Dublín–Belfast",
+ "fecha_suceso": "2008-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Skerries",
+  "provincia": "Condado de Dublín",
+  "pk": "17 millas 585 yardas",
+  "linea": "Dublín Connolly – Belfast",
+  "texto": "Vía Ascendente (Up Road) en dirección a Dublín, al sur de la estación de Skerries, cerca del paso superior OB 49"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "El 10 de enero de 2008, un tren de mercancías de Tara Mines operado por Iarnród Éireann descarriló al sur de la estación de Skerries en la línea Dublín–Belfast. El primer vagón sufrió un quemado de caja de eje (BOJ) debido a un fallo catastrófico del rodamiento 633A, que había estado en servicio desde 1981 sin revisión general. El HABD registró una temperatura de 56 °C antes del descarrilamiento, pero no se activó ninguna alarma porque los umbrales estaban configurados demasiado altos. Se descarrilaron seis vagones y hubo daños considerables en la infraestructura, incluyendo el cruce SK 244.",
+ "causa_directa": "Fallo catastrófico del rodamiento 633A que condujo a un quemado de caja de eje (BOJ).",
+ "causas_sistemicas": "Los ajustes del HABD no activaron una alarma; la falta de un régimen robusto de mantenimiento de rodamientos; fallo en la detección del deterioro del rodamiento. El rodamiento llevaba más de 26 años en servicio sin revisión general y no existía un sistema de trazabilidad de componentes críticos para la seguridad.",
+ "recomendaciones": [
+  "Iarnród Éireann debe implementar un proceso basado en el riesgo para asegurar la revisión continua de la idoneidad de los ajustes de temperatura de los HABD.",
+  "Iarnród Éireann debe identificar los requisitos de mantenimiento necesarios para todos los rodamientos de Clase D, incluyendo procedimientos detallados de mantenimiento que tengan en cuenta sus condiciones operativas y permitan la trazabilidad de componentes críticos para la seguridad, solicitando asistencia del OEM cuando sea apropiado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-01-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.573986,
+ "lng": -6.1191988,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skerries",
+ "estacion": "Skerries"
+}

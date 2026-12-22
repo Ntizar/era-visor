@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b2-2010r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B2-2010R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B2/2010R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Tattaritie con la línea Mäntyluoto–Pori, con dos muertos en Pori",
+ "fecha_suceso": "2010-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Mäntyluoto–Pori",
+  "texto": "Paso a nivel sin vigilancia donde Tattaritie cruza la línea férrea Mäntyluoto–Pori, Pori"
+ },
+ "entidades": [
+  "Agencia Ferroviaria"
+ ],
+ "resumen": "El 25 de febrero de 2010 a las 12:42 se produjo un accidente en el paso a nivel sin vigilancia de Tattaritie, en Pori (Finlandia), entre un tren de mercancías y un automóvil. El maquinista observó que el automóvil no se detenía al aproximarse al paso a nivel e inició la frenada de emergencia, pero el tren chocó contra el lado izquierdo del vehículo. El automóvil quedó enganchado en la locomotora y fue empujado durante 304 metros hasta la detención del tren. El conductor murió inmediatamente y el pasajero falleció posteriormente en el hospital.",
+ "causa_directa": "El conductor del automóvil detectó el tren demasiado tarde y no llegó a detenerse ni a evitar el accidente de otra manera.",
+ "causas_sistemicas": "El paso a nivel era conocido por el conductor, lo que reduce la precaución; había cruzado el mismo paso a nivel en dirección contraria momentos antes. El paso a nivel no contaba con dispositivos de aviso ni con plataformas de espera adecuadas. La pendiente de acceso era pronunciada, favoreciendo que los conductores no se detuvieran antes del cruce, especialmente con pavimento resbaladizo. El automóvil tenía neumáticos de verano. En un tramo de 30 m había un paso a nivel ferroviario y dos cruces de carretera con obligación de ceder el paso.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Tattari y construir una conexión viaria alternativa para la zona residencial a través del paso a nivel vigilado cercano.",
+  "Repite recomendación S211 (informes B1/2005R y B1/2009R): desarrollar las instrucciones de avisos de emergencia para que, además de la notificación al centro de regulación de tráfico, se llame directamente al número de emergencia general desde el lugar del accidente cuando sea necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

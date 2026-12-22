@@ -1,0 +1,51 @@
+{
+ "id": "pt-md-pt-962-relat-rio-sumario-ferro-pt-962-rf202304",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2010/PT-962 - Relatório_Sumario_ferro_PT_962_RF202304.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20100716",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 51335 entre las estaciones de Válega y Ovar (Línea del Norte), el 16 de julio de 2010",
+ "fecha_suceso": "2010-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Válega",
+  "provincia": null,
+  "pk": "297,180",
+  "linea": "Linha do Norte",
+  "texto": "Curva a derecha con radio 925 m tras la estación de Válega, en sentido sur-norte, vía ascendente"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP Carga, S.A."
+ ],
+ "resumen": "El 16 de julio de 2010, el tren de mercancías n.º 51335, compuesto por una locomotora eléctrica 4706 y 18 vagones remolcados (948 t), circulaba por la Línea del Norte en sentido sur-norte cuando descarrilaron once vagones tras encontrar una deformación lateral significativa de la vía («garrote») en una curva posterior a la estación de Válega. El descarrilamiento se debió a trabajos nocturnos previos de sustitución de traviesas realizados sin supervisión del gestor de infraestructura y sin cumplir las condiciones técnicas aplicables. Se produjeron daños significativos en el material rodante y destrucción de vía y catenaria a lo largo de unos 250 metros, con un coste estimado de 439.123,78 €. Hubo dos lesionados leves en la tripulación.",
+ "causa_directa": "Defecto en la geometría de la vía (deformación lateral o «garrote»), originado por la sustitución no conforme de 15 traviesas de madera realizada la noche anterior sin apisonamiento mecánico, sin limitación de velocidad, sin estabilización de la superestructura y sin vigilancia posterior del tramo.",
+ "causas_sistemicas": "Los trabajos de mantenimiento se realizaron sin supervisión del gestor de infraestructura (práctica habitual); la sustitución de traviesas no cumplió las disposiciones normativas ni técnicas aplicables; no se asignaron recursos humanos para la supervisión de los trabajos; no se verificó la competencia técnica del contratista ni del personal implicado; el sistema de radio tren-tierra presentaba un error de software que impidió la comunicación y envío de alarmas desde la locomotora afectada.",
+ "recomendaciones": [
+  "Al contratista: Asegurar y garantizar la competencia técnica para la realización de la actividad de mantenimiento.",
+  "Al contratista: Garantizar que todo el personal con responsabilidades en los trabajos tenga conocimiento y cumpla con las condiciones técnicas y normativas para la ejecución de las labores de mantenimiento.",
+  "Al gestor de la infraestructura: Ajustar el seguimiento técnico de las acciones de mantenimiento en lo que respecta a la forma en que se elaboran y aprueban los programas de trabajo, en particular en el análisis riguroso de la naturaleza de las acciones y de sus medidas de seguridad.",
+  "Al gestor de la infraestructura: Asignación de recursos humanos para la estructura «Supervisión de los trabajos».",
+  "Al gestor de la infraestructura: Análisis de las competencias del personal para la actividad de mantenimiento.",
+  "Al gestor de la infraestructura: Implementación de un documento que acredite la aptitud para el desarrollo de la actividad de mantenimiento, que se aplicará también al prestador de servicios.",
+  "Al gestor de la infraestructura: Verificar la necesidad de cualquier actualización de la normativa relativa al mantenimiento de la vía, así como su compilación y difusión."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El GPIAAF decidió cerrar el proceso con la publicación de este informe factual dando cuenta de los hechos averiguados disponibles, sin realizar análisis propio ni presentar conclusiones sobre causas, dado que el suceso no configuraba accidente grave según el Decreto-Ley n.º 393/2007, el tiempo transcurrido, las lagunas del proceso previo y la ausencia de nuevos enseñamientos de seguridad. La comisión de investigación original (nombrada por el gestor de infraestructura) emitió informe con discordancias entre miembros. No hay información sobre si las recomendaciones propuestas fueron acogidas.",
+ "fecha": "2010-07-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.8341967,
+ "lng": -8.6015013,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Válega",
+ "estacion": "Válega"
+}

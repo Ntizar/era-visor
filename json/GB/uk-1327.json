@@ -1,0 +1,49 @@
+{
+ "id": "uk-1327",
+ "pais": "GB",
+ "erail_id": "UK-1327",
+ "md_es": "md-es/UK/2011/120927_R202012_Llanboidy_19122011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "20/2012",
+ "titulo": "Colisión entre un tren y un camión con remolque en el paso a nivel AHB de Llanboidy, Gales, 19 de diciembre de 2011",
+ "fecha_suceso": "2011-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Llanboidy",
+  "provincia": "Gales",
+  "pk": null,
+  "linea": "entre las estaciones de Whitland y Clunderwen",
+  "texto": "Paso a nivel de barrera automática de media barrera (AHB) de Llanboidy, cerca de Whitland, sur de Gales. Vía doble, curva a la izquierda en sentido del tren implicado."
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales",
+  "Angel Trains",
+  "Alstom",
+  "ORR",
+  "RAIB"
+ ],
+ "resumen": "Un tren de pasajeros (servicio 1W21, Milford Haven a Manchester Piccadilly, operado por Arriva Trains Wales) chocó con un camión con remolque cargado de paja en el paso a nivel AHB de Llanboidy el 19 de diciembre de 2011. El conductor del camión no llamó al señalero para solicitar permiso para cruzar y fue inducido a tomar una trayectoria hacia la derecha de la carretera por la desalineación de la vía sobre el paso a nivel, la mala posición de una señal wig wag y vehículos aparcados de contratistas cercanos. El impacto separó el camión de su remolque y lo empujó 78 metros por la vía. El conductor del camión resultó ligeramente herido por el remolque, 26 pasajeros sufrieron heridas leves y uno de ellas resultó grave.",
+ "causa_directa": "El conductor del camión detuvo su vehículo en el paso a nivel cuando descendieron las barreras para el paso del tren, tras no haber llamado al señalero para obtener permiso para cruzar y haber sido inducido a una trayectoria hacia la derecha de la carretera por factores locales.",
+ "causas_sistemicas": "La carretera sobre el paso a nivel no se alineaba con el resto de la carretera; la señal luminosa wig wag estaba mal situada; los contratistas estacionaron vehículos obstruyendo parcialmente la salida; el proceso de evaluación de riesgos de Network Rail (ALCRM) no contemplaba la desalineación carretera/paso a nivel; la guía de la ORR no ofrecía orientación sobre estos casos; Network Rail no instruía a su personal ni contratistas sobre dónde estacionar cerca de pasos a nivel.",
+ "recomendaciones": [
+  "Network Rail debería desarrollar una disposición alternativa para el paso a nivel de Llanboidy a fin de reducir la aparente desalineación de la carretera y ajustar marcas viales y equipos, y proponer a la ORR una revisión de la orden del paso a nivel.",
+  "La ORR debería revisar la Publicación 7 de Seguridad Ferroviaria «Pasos a nivel» para incluir orientación sobre cómo evaluar la desalineación entre la línea central de la carretera sobre el paso a nivel y los accesos, y cómo mitigar sus efectos.",
+  "Network Rail debería revisar su proceso de gestión de riesgos para pasos a nivel a fin de tener en cuenta los riesgos derivados de la desalineación de la carretera sobre el paso a nivel respecto del resto de la carretera.",
+  "Network Rail debería proporcionar orientación a su personal y contratistas sobre dónde estacionar sus vehículos cuando trabajen en o alrededor de pasos a nivel donde exista riesgo de bloqueo.",
+  "Angel Trains debería investigar e implantar medios para mitigar el riesgo para los ocupantes de la cabina derivado del desprendimiento de paneles de GRP en unidades clase 175 durante una colisión.",
+  "Alstom y Angel Trains deberían evaluar los riesgos de seguridad del diseño actual del montaje del tope lateral de enganche e implantar mejoras cuando sea razonablemente viable reducir el riesgo de descarrilamiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2011-12-19",
+ "titulo_erail": "Level crossing accident, 2011-12-19, Llanboidy between Clunderwen and Whitland (United Kingdom)",
+ "ubicacion_erail": "Llanboidy between Clunderwen and Whitland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

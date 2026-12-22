@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-010307-140907-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-010307-140907-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0018/2007",
+ "titulo": "Arrollamiento de una persona en la línea 430 Bifurcación Córdoba El Higuerón a Málaga, entre Valchillón y Córdoba El Higuerón",
+ "fecha_suceso": "2007-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Córdoba",
+  "pk": "5/350",
+  "linea": "Línea 430 Bifurcación Córdoba El Higuerón a Málaga",
+  "texto": "Plena vía, entre las estaciones de Valchillón y Córdoba El Higuerón, a la salida de una curva de 179 metros de transición, radio 972 metros"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren de viajeros de Media Distancia 3067 de Renfe, procedente de Bobadilla con destino Córdoba, arrolló a un varón que caminaba indebidamente por el centro de la caja de vía en el PK 5/350 de la línea 430. A pesar de que el maquinista hizo uso del silbato y accionó el freno de emergencia, no pudo evitar el arrollamiento. La víctima falleció. La incidencia tuvo una duración de 2 horas y 38 minutos, con un retraso de 43 minutos para el tren implicado.",
+ "causa_directa": "Imprudencia de la víctima al transitar indebidamente por la vía, de espaldas al tren y sin percatarse de su llegada, haciendo caso omiso de las señales acústicas (silbato) del maquinista, resultando inevitable el arrollamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Intensificar el Plan de instalación de cerramientos de las líneas.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar o deambular por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

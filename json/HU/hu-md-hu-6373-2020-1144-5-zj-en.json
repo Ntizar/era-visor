@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-hu-6373-2020-1144-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6373 - 2020-1144-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-1144-5",
+ "titulo": "Descarrilamiento del tren 4015 en la salida de la estación de Budakalász, Hungría",
+ "fecha_suceso": "2020-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budakalász",
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo entre las estaciones de Békásmegyer y Budakalász",
+  "texto": "Tramo de vía comprendido entre los desvíos nº 12 y 6, sentido de salida de Budakalász por la vía equivocada (lado derecho)"
+ },
+ "entidades": [
+  "MÁV-HÉV Zrt."
+ ],
+ "resumen": "El 14 de noviembre de 2020, durante trabajos en posesión de vía en la vía izquierda entre Békásmegyer y Budakalász, los trenes de número impar salían de Budakalász por la vía equivocada (lado derecho). El tercer vagón del tren nº 4015 descarriló en el tramo entre los desvíos nº 12 y 6 a las 12:52. Se detectó una distorsión en plano que superaba el valor límite de posesión de vía, originada por trabajos de mantenimiento previos que no fueron medidos tras su ejecución. No hubo heridos.",
+ "causa_directa": "Existía una distorsión en plano que superaba el límite de dimensión D en el lugar del descarrilamiento, pero la vía no fue excluida del tráfico ni se introdujo límite de velocidad. La distorsión se produjo como consecuencia de la sustitución y ajuste de traviesas en los desvíos conectados, sin que se midiera ni ajustara el tramo conectado tras los trabajos.",
+ "causas_sistemicas": "Las normas de mantenimiento de vía no requieren la inspección de la geometría de la vía en los casos en que la propia vía no fue desmontada pero su geometría cambió. Además, existe una inconsistencia en la regulación de la frecuencia de medición de la vía para líneas abiertas y enlaces utilizados por trenes.",
+ "recomendaciones": [
+  "BA2020-1144-5-01 – A MÁV-HÉV Zrt.: revisar los requisitos de frecuencia de las mediciones de la vía en las normas de supervisión aplicables a la infraestructura ferroviaria MÁV-HÉV, garantizando una frecuencia suficiente de evaluación de las vías utilizadas por trenes, con atención a las definiciones de los términos relacionados con las vías.",
+  "BA2020-1144-5-02 – A MÁV-HÉV Zrt.: ajustar las normas y la práctica de supervisión de la vía para que las mediciones de seguimiento al finalizar reparaciones cubran también una longitud apropiada de los tramos adyacentes no trabajados que pueden haber sufrido cambios geométricos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-11-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6161355,
+ "lng": 19.0549536,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budakalász",
+ "estacion": "Budakalász"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-5894",
+ "pais": "CZ",
+ "erail_id": "CZ-5894",
+ "md_es": "md-es/CZ/2019/CZ 10.01.2019 ZZ Liberec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-109/2019/DI",
+ "titulo": "Circulación no autorizada del tren Sp 1997 más allá de la señal Lc102 en Liberec, colisión con tope de vía y descarrilamiento",
+ "fecha_suceso": "2019-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Liberec",
+  "provincia": null,
+  "pk": "160,256",
+  "linea": "Jaroměř – Liberec",
+  "texto": "Vía de estación n.º 102, señal principal (de itinerario) Lc102; lugar de colisión con el tope de vía al final de la vía de estación n.º 102 en pk 160,2645"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 10 de enero de 2019, el tren regional de pasajeros Sp 1997 circuló más allá de la señal principal (de itinerario) Lc102 que mostraba señal «Alto» en la estación de ferrocarril de Liberec. El tren colisionó con el tope de vía situado al final de la vía de estación n.º 102, descarriló y chocó contra un panel de información electrónico y mobiliario junto al edificio «Ostrov». No se produjeron daños personales; el daño total ascendió a 553 761 Kč. El maquinista no observó la vía ni las señales, creyendo erróneamente que circulaba por la vía de paso n.º 101.",
+ "causa_directa": "No respeto de la señal «Alto», emitida por la señal principal (de itinerario) Lc102 de la estación de ferrocarril de Liberec, por la persona que conducía el vehículo ferroviario del tren Sp 1997.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que, ante un fallo (error o avería) del maquinista, hubieran impedido mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal. Modo de conducción inadecuado unido a la falta de atención del maquinista: en condiciones meteorológicas desfavorables no inició la frenada operativa con antelación suficiente y no frenó a tiempo para detener el tren antes de la señal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-01-10",
+ "titulo_erail": "Trains collision with an obstacle, 10-01-19, Liberec station (Czech Republic)",
+ "ubicacion_erail": "Liberec station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7613369,
+ "lng": 15.0453314,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liberec",
+ "estacion": "Liberec"
+}

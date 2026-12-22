@@ -1,0 +1,46 @@
+{
+ "id": "it-3898",
+ "pais": "IT",
+ "erail_id": "IT-3898",
+ "md_es": "md-es/IT/2014/IT 15.07.2014 investigazioni_ferroviarie_relazione_in_alia_n__7961_pdf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2Z/199/2014/7.1-9/Uscita",
+ "titulo": "Colisión entre tren regional 7961 y locomotora E402-026 en el desvío n.º 16 de la estación de Nápoles Central",
+ "fecha_suceso": "2014-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Nápoles Central",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Punto del desvío n.º 16, confluencia vías XI–XII, Estación de Nápoles Central"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "RFI S.p.A."
+ ],
+ "resumen": "El 15 de julio de 2014, a las 21:56, en la Estación de Nápoles Central, el tren regional 7961 (material EMU 075 'Minuetto') choca con la locomotora aislada E402-026 que realizaba una maniobra de avance desde el andén XII. El tren había salido del andén XI con señal dispuesta a vía libre, mientras la locomotora superó indebidamente la señal baja 32d dispuesta a vía impedida. El tren descarriló su primer eje y la locomotora salió completamente de la vía inclinándose unos 45°. No hubo daños a personas, pero se produjeron daños al material rodante y a la infraestructura, interrumpiéndose la circulación de los andenes IX al XII hasta el 17 de julio.",
+ "causa_directa": "Superación de la señal baja luminosa 'marmotta' 32d dispuesta a vía impedida por parte del maquinista de la locomotora aislada E402-026, quien la consideró dispuesta a vía libre, junto con una autorización indebida para la maniobra dada por el agente de la cabina ACEI.",
+ "causas_sistemicas": "Autorización indebida del personal de la cabina ACEI para la maniobra de la locomotora; inexistencia de condiciones para aplicar excepciones que permitieran maniobra en vía XII cuando se formaba itinerario de salida en vía XI (art. 7 IPCL), por no ser independientes ambas vías; posible desactualización de las normas técnicas y operativas.",
+ "recomendaciones": [
+  "Recomendación n.º 1: La ANSF debe promover ante los sujetos interesados la actualización de las normas técnicas y operativas específicas, prestando especial atención a la univocidad de los términos, sencillez de lectura y coherencia, en una perspectiva de simplificación y refundición de las normas vigentes.",
+  "Recomendación n.º 2: La ANSF debe gestionar ante el Gestor de la Infraestructura y las Empresas Ferroviarias para garantizar que todas las comunicaciones entre personal de conducción y personal de maniobras sean grabadas, independientemente del dispositivo de comunicación utilizado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-15",
+ "titulo_erail": "Trains collision, 15/07/2014, Napoli Centrale (Italy)",
+ "ubicacion_erail": "Napoli Centrale",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.8530238,
+ "lng": 14.2731399,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Napoli Centrale",
+ "estacion": "Napoli Centrale"
+}

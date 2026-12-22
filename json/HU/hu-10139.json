@@ -1,0 +1,38 @@
+{
+ "id": "hu-10139",
+ "pais": "HU",
+ "erail_id": "HU-10139",
+ "md_es": "md-es/HU/2021/HU-10139 - 2021-1092-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-1092-5",
+ "titulo": "Descarrilamiento de tres vagones vacíos del tren de mercancías nº 56554 en Miskolc-Rendező (Hungría)",
+ "fecha_suceso": "2021-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Miskolc-Rendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación terminal de Miskolc-Rendező, al entrar en la estación"
+ },
+ "entidades": [
+  "CFR MARFA",
+  "RCH Zrt."
+ ],
+ "resumen": "El 15 de octubre de 2021, tres vagones vacíos del tren de mercancías nº 56554 descarrilaron al entrar en la estación terminal de Miskolc-Rendező. La causa raíz fue el desprendimiento del triángulo de freno del sexto vagón, que quedó atascado en los elementos de la vía y provocó el descarrilamiento de otros dos vagones. Los vagones presentaban un estado técnico significativamente degradado, con corrosión crítica en las piezas relacionadas con la seguridad y reparaciones realizadas de manera no profesional.",
+ "causa_directa": "El conjunto de freno desprendido del vagón se atascó en los elementos de la vía y descarriló el vagón. El sistema de frenado y sus tirantes de seguridad estaban gravemente corroídos y se desmontaron. La avería aún no estaba presente en el momento de la inspección del vagón y su inminente aparición no era detectable.",
+ "causas_sistemicas": "El sistema de mantenimiento vigente no garantizó el buen estado técnico de los vagones; los defectos conocidos fueron ignorados o las reparaciones no se llevaron a cabo o se realizaron incorrectamente. La empresa ferroviaria mantuvo el contrato de servicio con el socio propietario del vagón pese a riesgos conocidos que habían existido durante mucho tiempo y en gran número.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El IC no considera justificada la emisión de una recomendación de seguridad dado que se adoptaron medidas tras el incidente. Se produjo un suceso similar el 1 de febrero de 2022 en Miskolc-Rendező con otro vagón de la misma tarea de transporte.",
+ "fecha": "2021-10-15",
+ "titulo_erail": "Train derailment, 15/10/2021, Miskolc-Rendező",
+ "ubicacion_erail": "Miskolc-Rendező station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

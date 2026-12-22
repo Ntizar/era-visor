@@ -1,0 +1,42 @@
+{
+ "id": "uk-301",
+ "pais": "GB",
+ "erail_id": "UK-301",
+ "md_es": "md-es/UK/2007/071127_R412007_Blackpool_24012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "41/2007",
+ "titulo": "Incendio en el tranvía prototipo 611 de Trampower en Blackpool, 24 de enero de 2007",
+ "fecha_suceso": "2007-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Blackpool Tramway",
+  "texto": "Cerca de Foxhall Square, Blackpool, cuando el tranvía regresaba al depósito tras completar las pruebas de circulación del día"
+ },
+ "entidades": [
+  "Blackpool Transport Services (BTS)",
+  "Trampower Ltd",
+  "Inspección Ferroviaria de Su Majestad (HMRI)"
+ ],
+ "resumen": "El 24 de enero de 2007, a las 16:15 hrs, el tranvía prototipo 611 de la clase City, propiedad de Trampower Ltd y utilizado por BTS para pruebas en el sistema de tranvías de Blackpool, se incendió mientras se encontraba detenido cerca de Foxhall Square. El conductor detectó humo y llamas detrás de la posición de conducción en el extremo B y evacuó el vehículo. No hubo víctimas. La causa probable fue una avería en el sistema eléctrico de baja tensión, y el estado del cableado y la instalación de equipos no cumplía un estándar aceptable para un tranvía que transporta pasajeros.",
+ "causa_directa": "Probablemente una avería en el sistema eléctrico de baja tensión del tranvía. El estado del cableado y la instalación de equipos no cumplía un estándar aceptable para un tranvía que transporta pasajeros.",
+ "causas_sistemicas": "BTS no realizó ninguna evaluación de riesgos documentada para la operación del vehículo, ni desarrolló arreglos de emergencia específicos. Los procedimientos de gestión de seguridad de BTS no cubrían adecuadamente la introducción de vehículos basados en nueva tecnología. La HMRI no estaba obligada a realizar comprobaciones específicas sobre la construcción del vehículo ni los ensayos, y era consciente de que los ensayos continuaban más allá de la fecha prevista sin intervenir.",
+ "recomendaciones": [
+  "Blackpool Transport Services debería desarrollar procedimientos de aceptación de vehículos e integrarlos en el procedimiento de «gestión del cambio» dentro del Sistema de Gestión de la Seguridad.",
+  "Trampower Ltd debería realizar una evaluación de riesgos apropiada relacionada con el diseño, construcción y operación del vehículo con referencia al Reglamento 3 de los Reglamentos de Gestión de la Salud y Seguridad en el Trabajo, considerando si los componentes y sistemas están adecuadamente construidos e instalados de manera apta para su uso previsto. Esta evaluación de riesgos y la documentación técnica deberían ser proporcionadas a los operadores de cualquier red donde se utilice el vehículo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-01-24",
+ "titulo_erail": "Fire in RS, 24/01/2007, Blackpool (United Kingdom)",
+ "ubicacion_erail": "Blackpool",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

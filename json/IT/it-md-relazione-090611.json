@@ -1,0 +1,45 @@
+{
+ "id": "it-md-relazione-090611",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/Relazione-090611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "37/DGIF",
+ "titulo": "Incendio del tren de mercancías 43762 en el interior del túnel ferroviario del Sempione (Italia) el 09.06.2011",
+ "fecha_suceso": "2011-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "15,500",
+  "linea": "Iselle – Brig",
+  "texto": "Interior del túnel 21S del Sempione (lado italiano), vía impar (200), a unos 6 km de la entrada lado Italia, territorio italiano pero línea gestionada por SBB CFF FFS"
+ },
+ "entidades": [
+  "BLS Cargo",
+  "Rete Ferroviaria Italiana S.p.A. (RFI)",
+  "SBB CFF FFS"
+ ],
+ "resumen": "El 09.06.2011, a las 5:55 h aproximadamente, se produjo el incendio del tren de mercancías 43762 de BLS Cargo en el interior del túnel del Sempione, a unos 6 km de la entrada italiana. El tren, compuesto por vagones Sdggmrs TWIN transportando semirremolques de carretera, se detuvo dentro del túnel tras detectarse cortocircuitos en la línea de contacto. Los dos primeros vagones fueron extraídos sin daños; los restantes fueron completamente destruidos por el incendio. El túnel 21S sufrió graves daños en toda el área afectada. La investigación identificó como causa más probable la apertura de las puertas traseras de un semirremolque, que provocaron el levantamiento de la viga de la lona por efecto del viento de marcha y consecutivos cortocircuitos.",
+ "causa_directa": "La hipótesis más probable es que las puertas traseras abiertas del semirremolque HRO KM 613 sobre el vagón 5-II elevaron la viga de la lona de cobertura plegable por efecto del viento de marcha, provocando una serie de cortocircuitos en la línea de contacto y el consiguiente incendio. Se sospecha además una acción ilícita de un desconocido.",
+ "causas_sistemicas": "Ausencia de un portal multifunción (Wayside Train Monitoring System) en el tramo italiano antes del túnel del Sempione para la localización automática de incendios y verificación del perfil límite. Falta de controles sistemáticos del tren en la estación de salida y durante el cambio de locomotora en Domodossola II. La entrega del tren bajo régimen de confianza impidió controles adicionales de la carga.",
+ "recomendaciones": [
+  "A RFI SpA: ampliar y transformar la instalación de control de trenes en Preglia, previendo en el tramo Iselle-Domodossola instalaciones para localización de cojinetes calientes y frenos bloqueados, verificación de carga por rueda, localización de incendios y fuga de productos químicos y verificación del perfil, integrables en el Wayside Train Monitoring System de SBB CFF FFS.",
+  "Al Ministerio de Infraestructuras y Transportes (en acuerdo con autoridades suizas): verificar el nivel de seguridad general del túnel del Sempione, con referencia al número de túneles transversales de conexión entre tubo I y tubo II, e instalar señalización reconocible también por viajeros de trenes de pasajeros.",
+  "A la ANSF: verificar en la estación de salida del tren la aplicación de los procedimientos de control de los semirremolques, comprobando que las lonas estén posicionadas correctamente y las puertas traseras adecuadamente cerradas.",
+  "A la ANSF: verificar la aplicación de los controles de calidad previstos por las «Condiciones para la visita técnica de intercambio de vagones» por parte de las empresas ferroviarias en las instalaciones de Domodossola II.",
+  "A la ANSF: evaluar la conveniencia de prever la repetición de la visita completa de origen en caso de parada prolongada de los trenes de mercancías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

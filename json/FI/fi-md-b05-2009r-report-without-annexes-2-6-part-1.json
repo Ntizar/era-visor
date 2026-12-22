@@ -1,0 +1,51 @@
+{
+ "id": "fi-md-b05-2009r-report-without-annexes-2-6-part-1",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B05-2009R-Report without annexes 2-6-Part 1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2009R",
+ "titulo": "Descarrilamiento de diez vagones de un tren de mercancías en Toijala, Finlandia",
+ "fecha_suceso": "2009-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Toijala",
+  "provincia": null,
+  "pk": null,
+  "linea": "Turku–Tampere",
+  "texto": "Estación de clasificación de Toijala, cambio V004"
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "Oy VR-Rata Ab",
+  "Ratahallintokeskus",
+  "Eltel Networks Oy"
+ ],
+ "resumen": "Diez vagones (los números 17 a 26) de un tren de mercancías de 30 vagones que viajaba de Turku a Tampere descarrilaron en Toijala el 16 de junio de 2009 a las 20:51, a una velocidad de 70 km/h. Cinco vagones volcaron y se dañaron la vía, los equipos de seguridad y la línea eléctrica, interrumpiéndose las comunicaciones de señalización y telecomunicaciones en la zona. La interrupción total del tráfico duró 5 h 20 min y se cancelaron 134 trenes de pasajeros y más de 100 de mercancías en toda Finlandia. Los daños directos superaron los dos millones de euros. El tráfico se restableció a la normalidad 15 días después del accidente.",
+ "causa_directa": "La desviación del cambio bajo el tren provocó el descarrilamiento. La interacción entre la geometría de la vía, los ajustes del cambio, las características de vibración del cambio y el material rodante que circuló por encima permitió que el bloqueo mecánico del cambio se abriera bajo el tren.",
+ "causas_sistemicas": "El ajuste del accionador de aguja del cambio era descentrado y el contacto del cambio permitía el movimiento de la lengüeta cerrada por encima del valor de consigna. No existía documentación exhaustiva sobre instalación, inspección y mantenimiento del cambio. Faltaba un plan de actuación para accidentes por parte del gestor de infraestructura y no estaban claramente definidas las formas de cooperación, distribución de tareas y responsabilidades a nivel nacional y local.",
+ "recomendaciones": [
+  "Los ajustes de los accionadores de aguja y del contacto del cambio situados en su posición deberían inspeccionarse y ajustarse de acuerdo con los valores de consigna.",
+  "Debería investigarse la apertura del bloqueo mecánico del cambio y las averías de vigilancia del cambio en condiciones normales.",
+  "Debería elaborarse una documentación continua sobre la instalación, la inspección y el mantenimiento del cambio y de sus componentes.",
+  "El gestor de la vía debe elaborar un plan de actuación para accidentes con el fin de gestionar la situación general.",
+  "Para la gestión de situaciones de emergencia deberían definirse las formas de cooperación, así como la distribución de tareas y responsabilidades, tanto a nivel nacional como local."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.1706098,
+ "lng": 23.8609068,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Toijala",
+ "estacion": "Toijala"
+}

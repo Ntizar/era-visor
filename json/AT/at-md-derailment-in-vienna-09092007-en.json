@@ -1,0 +1,53 @@
+{
+ "id": "at-md-derailment-in-vienna-09092007-en",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2007/Derailment in Vienna 09092007_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.077-II/BAV/UUB/SCH/2007",
+ "titulo": "Descarrilamiento del tren 41328 en la estación Wien Donaukaibf (Austria) el 9 de septiembre de 2007",
+ "fecha_suceso": "2007-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wien Donaukaibf",
+  "provincia": null,
+  "pk": "1.467",
+  "linea": "ÖBB 13201 (Wien Erdbergerlände – Wien Donaukaibf)",
+  "texto": "Vía 103, pk 1.467, antes del paso a nivel situado en el pk 1.647, curva a la izquierda (radio 200 m), sentido Wien Erdbergerlände → Wien Donaukaibf"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "CFR (Romanian Railways / Rumänische Eisenbahn)",
+  "RCA",
+  "ÖBB-Technische Services GmbH Knittelfeld"
+ ],
+ "resumen": "El 9 de septiembre de 2007 a las 03:38, el tren 41328 descarriló en la estación Wien Donaukaibf (línea ÖBB 13201, vía 103, pk 1.467). El descarrilamiento se produjo en el octavo eje del décimo vagón, un vagón RoLa de 10 ejes de CFR (nº 81 53 498 3 066-2). El conductor no percibió el incidente y continuó la marcha; la pérdida del eje dañó equipos de señalización (contadores de ejes e imanes PZB), provocando interferencias que obligaron a detener el tren en Klosterneuburg-Weidling, donde se constató la falta de un soporte de muelle y un eje completo.",
+ "causa_directa": "Con probabilidad rayana en la certeza, el descarrilamiento fue causado por la rotura del soporte de muelle del tren de rodaje de 3 ejes del vagón nº 81 53 498 3 066-2 y la consiguiente distribución desequilibrada de la carga.",
+ "causas_sistemicas": "Existían antecedentes de roturas en soportes de muelle de la misma serie desde 2004 (soldaduras defectuosas detectadas), con acciones parciales de sustitución e información al personal de servicio de vagones, pero los soportes de muelle de la serie CFR con soldaduras defectuosas no fueron todos reemplazados ni inspeccionados adecuadamente.",
+ "recomendaciones": [
+  "Utilizar los vagones RoLa de 10 ejes de CFR (Nos 81 53 498 3 000 a 159) equipados con soportes de muelle del mismo diseño solo después de la sustitución de los soportes de muelle ya instalados en los vagones RoLa de RCA. [Destinatario: RU]",
+  "Para evitar superar la carga máxima permitida de los vagones RoLa o generar datos incorrectos del tren, todos los camiones deben pesarse antes de la carga (incluso si están cargados fuera de Austria); las irregularidades deben detectarse y tomarse medidas. [Destinatario: RU]",
+  "Garantizar que, cuando se aplica el símbolo 'ÖBB' al material rodante, se demuestre la existencia de los documentos de autorización de circulación por las rutas de ÖBB-In frastruktur Betrieb AG. [Destinatario: RU]",
+  "Realizar comprobaciones en los vagones que llevan el símbolo 'ÖBB' en la cuadrícula del acuerdo para verificar si también existen las autorizaciones requeridas por la autoridad. [Destinatario: RU]",
+  "Comprobar hasta qué punto las disposiciones de AVV y ÖBB-ZSB 31 respecto a la entrada 'ÖBB' en la cuadrícula del acuerdo conciernen a IM o a diferentes empresas de transporte ferroviario como 'empresas ferroviarias'. [Destinatario: autoridad de seguridad ferroviaria]",
+  "Garantizar que todos los documentos de autorización necesarios para los vagones permitidos en una infraestructura se publiquen de forma adecuada y puedan consultarse sin demora; se sugiere la implementación de un registro nacional de material rodante. [Destinatario: autoridad de seguridad ferroviaria]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2029993,
+ "lng": 16.4367721,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Donaukaibf",
+ "estacion": "Wien Donaukaibf"
+}

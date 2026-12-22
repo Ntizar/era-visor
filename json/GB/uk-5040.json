@@ -1,0 +1,47 @@
+{
+ "id": "uk-5040",
+ "pais": "GB",
+ "erail_id": "UK-5040",
+ "md_es": "md-es/UK/2016/Knockmore_04022016.md",
+ "modelo": "qwen4-max",
+ "expediente": "20/2016",
+ "titulo": "Colisión de un tren de pasajeros con una cazo de excavadora dejada en la vía cerca de Knockmore Junction, Lisburn (Irlanda del Norte)",
+ "fecha_suceso": "2016-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Lisburn",
+  "provincia": "condado de Antrim",
+  "pk": null,
+  "linea": "Belfast–Dublín",
+  "texto": "Vía principal de subida entre Belfast y Dublín, cerca de Knockmore Junction y del paso superior de Knockmore Road, junto al recinto de obra y su RRAP temporal; a unas 103,75 millas (167 km) de Dublín Connolly y unos 2 km de la estación de Lisburn"
+ },
+ "entidades": [
+  "Northern Ireland Railways",
+  "FP McCann",
+  "NE Rail"
+ ],
+ "resumen": "Alrededor de las 06:53 hrs del jueves 4 de febrero de 2016, el tren B301, servicio de las 06:25 hrs de Belfast Great Victoria Street a Portadown, golpeó a 57 mph (92 km/h) una cazo de excavadora que había quedado sobre la vía principal de subida cerca de Knockmore Junction, a unos 2 km de la estación de Lisburn. El frontal del vehículo de cabeza se levantó y las ruedas del bogie delantero perdieron brevemente contacto con los raíles; el tren recorrió unos 330 metros empujando la cazo bajo el vehículo antes de detenerse, permaneciendo vertical y alineado con la vía. No hubo lesiones significativas entre los ocho pasajeros y tres miembros de la tripulación, pero el vehículo de cabeza sufrió graves daños en su carrocería y la vía requirió reparación antes de reabrirse al servicio la mañana siguiente. La cazo se había desprendido de una máquina excavadora empleada en trabajos nocturnos de sustitución de traviesas y fue olvidada por el conductor de la máquina; el coordinador de seguridad de la vía no estaba junto a la máquina y el resto del grupo no advirtió su presencia al retirar el equipo en la oscuridad.",
+ "causa_directa": "El tren colisionó con una cazo de excavadora que se había desprendido de la máquina durante los trabajos nocturnos de mantenimiento y quedó olvidada sobre la vía principal de subida, sin que nadie detectara la obstrucción antes de reabrir la línea al tráfico regular.",
+ "causas_sistemicas": "Ausencia de un proceso eficaz para comprobar que la vía quedaba libre de obstrucciones y en condiciones seguras antes de devolverla al servicio tras los trabajos de ingeniería; el coordinador de seguridad de la vía no permaneció junto a su grupo/máquina como exige el libro de reglas, por lo que desconocía el desprendimiento de la cazo; trabajo nocturno en oscuridad y baja visibilidad del equipo dejado en la vía; además, aunque no fue factor del accidente, el coordinador de seguridad de la vía y el supervisor de ingeniería organizaron el acceso al emplazamiento de obra mediante un método informal (uso de teléfonos) que incumplía los requisitos del libro de reglas.",
+ "recomendaciones": [
+  "Northern Ireland Railways: introducir un proceso que asigne de forma planificada, documentada y práctica al supervisor de ingeniería u otras personas designadas la realización de una inspección visual (o controles equivalentes) para confirmar que la vía queda segura tras los trabajos de ingeniería y antes de abandonar la obra, cubriendo todas las zonas de trabajo, puntos de acceso/salida y tramos de vía utilizados para desplazarse entre ellos.",
+  "Northern Ireland Railways: revisar los métodos de acceso y salida de las obras utilizados por el personal (como los coordinadores de seguridad de vía), incluyendo cómo y cuándo el supervisor de ingeniería da las instrucciones, cómo se asegura el cumplimiento de los procedimientos formalizados y posibles modificaciones como sistemas formalizados de acceso/salida por teléfono."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones se dirigen también al Department for Infrastructure a efectos del artículo 12(1) de las Railways (Accident Investigation and Reporting) Regulations 2005. NIR, con FP McCann y NE Rail, ya implantó la instrucción I/CIV/INS/1601 de registro e inventario independiente del equipo colocado en vía y pintado en colores vivos, y revisa su material de formación de supervisores de ingeniería. Se citan tres puntos de aprendizaje y una recomendación previa de RAIB dirigida a Network Rail (túnel de Watford).",
+ "fecha": "2016-02-04",
+ "titulo_erail": "Trains collision with an obstacle, 04-02-16, Knockmore Junction (United Kingdom)",
+ "ubicacion_erail": "Knockmore Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.5140264,
+ "lng": -6.045501,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lisburn",
+ "estacion": "Lisburn"
+}

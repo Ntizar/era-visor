@@ -1,0 +1,46 @@
+{
+ "id": "uk-5147",
+ "pais": "GB",
+ "erail_id": "UK-5147",
+ "md_es": "md-es/UK/2016/UK 01.08.2016 R102017_170606_Barrow_upon_Soar.md",
+ "modelo": "qwen4-max",
+ "expediente": "10/2017",
+ "titulo": "Colapso parcial de un puente sobre líneas ferroviarias en servicio en Barrow upon Soar, Leicestershire",
+ "fecha_suceso": "2016-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Leicestershire",
+  "pk": null,
+  "linea": "Midland Main Line",
+  "texto": "Puente que transporta Grove Lane sobre la Midland Main Line en Barrow upon Soar; colapso del muro de ala sureste («Sileby»); escombros sobre las vías rápidas ascendente y descendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Construction Marine Limited"
+ ],
+ "resumen": "Alrededor de las 23:50 horas del 1 de agosto de 2016, el puente de Grove Lane en Barrow upon Soar, sobre la Midland Main Line, colapsó parcialmente mientras se realizaban trabajos de toma de muestras de núcleo para investigar la subsidencia del sendero en el lado sur. Cuando la perforación alcanzó unos 1,4 metros de profundidad apareció agua en la superficie y poco después el muro de ala sureste se desprendió, llevándose parte del sendero, un tramo de tubería de agua de hierro fundido y el equipo de perforación. Unos 57 metros cúbicos de mampostería cayeron sobre las vías, obstruyendo completamente dos de las cuatro vías y dejando escombros en una tercera; los cinco trabajadores se pusieron a salvo y nadie resultó herido. No había trenes en la aproximación inmediata, aunque dos trenes habían pasado por las vías afectadas seis y dos minutos antes, y un tren de mercancías que se aproximaba fue detenido mediante llamada de emergencia a unos 500 metros del puente.",
+ "causa_directa": "El muro del puente, construido alrededor de 1840, no estaba diseñado para resistir el vuelco y había sido debilitado por una grieta vertical de altura completa. Los trabajos de perforación perturbaron la tubería de agua presurizada próxima a la grieta, que se rompió; la liberación de agua detrás del muro lo sobrecargó rápidamente y provocó su vuelco sobre la base.",
+ "causas_sistemicas": "Ni Network Rail ni Construction Marine Limited comprendieron el riesgo que la extracción de testigos en proximidad a la tubería principal de agua planteaba para la estructura del puente y para la vía abierta al tráfico. La probable fuga lenta de la tubería causaba una subsidencia continua del sendero peatonal, pero los informes de inspección del puente no registraban la presencia de la conducción de agua ni permitían relacionarla con los defectos observados. Faltaba competencia e información adecuadas en los equipos de gestión de activos y contratistas, así como aportación de ingeniería suficiente en la evaluación de riesgos de los trabajos intrusivos.",
+ "recomendaciones": [
+  "Network Rail: identificar en su base de datos de estructuras aquellas que albergan utilidades de agua (y otras), de modo que la información esté fácilmente disponible para ingenieros de activos, contratistas de inspección y de obras menores.",
+  "Network Rail: proporcionar formación y guía a sus ingenieros de activos y contratistas de inspección de estructuras para identificar la presencia de utilidades, reconocer defectos causados por fugas, conocer las consecuencias de una avería importante y decidir las acciones apropiadas.",
+  "Network Rail: introducir en sus procedimientos el requisito de notificar a la compañía de utilidades pertinente cualquier problema emergente que pueda afectar a la integridad de una estructura.",
+  "Network Rail: volver a formar a ingenieros de activos y contratistas de inspección sobre la importancia de registrar evidencia de utilidades subterráneas y cualquier cambio desde la inspección anterior, según sus estándares corporativos.",
+  "Network Rail: revisar cómo adquiere los trabajos intrusivos en estructuras que albergan utilidades de agua (y otras), verificando que el proceso permite la aportación suficiente de ingenieros cualificados para evaluar el riesgo estructural de los trabajos propuestos.",
+  "Network Rail: revisar su proceso para determinar el nivel apropiado de competencia para la supervisión en obra de los trabajos y abordar cualquier deficiencia encontrada.",
+  "Construction Marine Limited: revisar sus procesos de gestión para la planificación y ejecución de trabajos en estructuras que albergan servicios de agua (y otros), incluyendo formación, competencia y supervisión de los operarios que deban localizar tuberías, e implantar y supervisar un programa de mejoras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Punto de aprendizaje: los inspectores de puentes deben registrar evidencia de servicios subterráneos, incluidas las conducciones principales de agua, y cualquier cambio desde la inspección anterior, conforme al estándar NR/L3/CIV/006/2A de Network Rail. El informe cita sucesos similares investigados previamente: colapso de un muro de contención en Dryclough Junction (informe 17/2011) y movimiento de un terraplén en la Curva de Cricklewood (informe 02/2007).",
+ "fecha": "2016-08-01",
+ "titulo_erail": "Other event, 01-08-16, Grove Lane, Barrow on Soar (United Kingdom)",
+ "ubicacion_erail": "Grove Lane, Barrow on Soar",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

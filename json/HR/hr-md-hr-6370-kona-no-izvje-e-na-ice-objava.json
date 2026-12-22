@@ -1,0 +1,47 @@
+{
+ "id": "hr-md-hr-6370-kona-no-izvje-e-na-ice-objava",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-6370 - Konačno izvješće Našice objava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21-42",
+ "titulo": "Incendio de un tren de viajeros serie 7121 en el tren número 6016 cerca de la estación de Našice, Croacia",
+ "fecha_suceso": "2020-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Našice",
+  "provincia": null,
+  "pk": "072+600",
+  "linea": null,
+  "texto": "Vía de la señalización R202, pk 072+600, cerca de la estación de Našice"
+ },
+ "entidades": [
+  "HŽ PP",
+  "TSŽV",
+  "IM"
+ ],
+ "resumen": "El 16 de octubre de 2020 a las 21:10 h, durante la circulación del tren de pasajeros número 6016 por la vía de la señalización R202 en el pk 072+600 cerca de la estación de Našice, se produjo un incendio en el conjunto motor diésel de la serie 7121-101. Ninguno de los pasajeros ni del personal a bordo resultó herido, pero el conjunto motor diésel quedó completamente quemado. La causa directa fue una avería en las instalaciones eléctricas del vehículo.",
+ "causa_directa": "Avería en las instalaciones eléctricas del conjunto motor diésel de pasajeros de la serie 7121 (capítulo 4.3.1).",
+ "causas_sistemicas": "No identificación de la causa de la pérdida de aceite hidrostático por parte del mantenedor competente; no eliminación de la avería que provoca la pérdida de aceite hidrostático; no realización de la prueba de la instalación eléctrica del vehículo con cámara termográfica según recomendación SP 2/15; falta de actuación de los servicios competentes de mantenimiento de vehículos del transportista implicado en relación con el análisis de las averías frecuentes.",
+ "recomendaciones": [
+  "AIN/06-SR-07/2021: El ferroviario implicado debería adoptar acciones para la instalación de un detector de incendios en el compartimento del motor y un transmisor hidrostático en las unidades de las series 7121 y 7122.",
+  "AIN/06-SR-08/2021: El ferroviario implicado debería adoptar medidas para instalar un sistema automático de extinción de incendios en el siguiente proceso de reparación ordinaria en las unidades de las series 7121 y 7122."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4964457,
+ "lng": 18.1244006,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Našice",
+ "estacion": "Našice"
+}

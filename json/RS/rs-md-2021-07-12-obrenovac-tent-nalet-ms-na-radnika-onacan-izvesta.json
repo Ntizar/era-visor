@@ -1,0 +1,42 @@
+{
+ "id": "rs-md-2021-07-12-obrenovac-tent-nalet-ms-na-radnika-onacan-izvesta",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2021/2021-07-12_Obrenovac_TENT_Nalet MS na radnika_кonacan izvestaj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-02/21",
+ "titulo": "Atropello de un trabajador de vía por composición de maniobras empujada en Obrenovac (TENT)",
+ "fecha_suceso": "2021-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Obrenovac",
+  "provincia": null,
+  "pk": null,
+  "linea": "ferrocarril industrial TENT Obrenovac",
+  "texto": "segunda vía de la estación de Obrenovac, zona del desvío n.º 17"
+ },
+ "entidades": [
+  "Empresa Pública «EPS» Sucursal TENT de Obrenovac",
+  "«Pro Tent» d.o.o. de Obrenovac"
+ ],
+ "resumen": "El 12.07.2021 a las 07:43, un trabajador de vía empleado en «Pro Tent» d.o.o. de Obrenovac fue atropellado y falleció por una composición de maniobras empujada (locomotora 443-06 y dos vagones tipo Arbel serie Faboo) propiedad de la Empresa Pública «EPS» Sucursal TENT de Obrenovac. El operario se encontraba en la segunda vía de la estación de Obrenovac, en la zona del desvío n.º 17, realizando trabajos de limpieza de desvíos sin autorización del jefe de estación. La composición de maniobras estaba tripulada únicamente por el maquinista, sin agente ni jefe de maniobras presentes, por lo que la vigilancia de la ruta recayó exclusivamente en el maquinista, quien no detectó al operario.",
+ "causa_directa": "El operario de vía se encontraba en la segunda vía de la estación de Obrenovac, en la zona del desvío n.º 17, realizando trabajos de limpieza de desvíos en el momento de la llegada del tren de maniobras empujado, en contradicción con el Reglamento sobre medidas especiales de protección laboral en el tráfico ferroviario, creando así una situación peligrosa.",
+ "causas_sistemicas": "La composición de maniobras empujada estaba tripulada solo por el maquinista, sin agente ni jefe de maniobras, en contradicción con la Instrucción sobre maniobras 42. Los vagones tipo Arbel serie Faboo carecían de peldaños y asideros para el acompañante. El operario no obtuvo autorización del jefe de estación antes de acceder a la vía. El Reglamento Operativo de la Estación de Obrenovac no definía con precisión qué jefe de estación debía ejercer las funciones de jefe de maniobras, lo que pudo contribuir a la ausencia del mismo durante la maniobra.",
+ "recomendaciones": [
+  "BP_06/22 – JP \"EPS\", Sucursal TENT de Obrenovac: impartir formación al personal de maniobras sobre la correcta ejecución del trabajo de maniobras, haciendo hincapié en las condiciones para el inicio y desplazamiento seguro de la composición de maniobras y en la posición del operario y jefe de maniobra.",
+  "BP_07/22 – JP \"EPS\", Sucursal TENT de Obrenovac: realizar modificaciones al Reglamento de Trabajo de la estación de Obrenovac y definir con precisión qué empleados tienen la obligación de realizar las funciones de jefe de maniobra.",
+  "BP_08/22 – JP \"EPS\", Sucursal TENT de Obrenovac: estudiar la posibilidad de instalar peldaños y asideros en los extremos frontales de los vehículos tipo Arbel serie Faboo para garantizar la permanencia segura del acompañante durante las marchas de maniobras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-07-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

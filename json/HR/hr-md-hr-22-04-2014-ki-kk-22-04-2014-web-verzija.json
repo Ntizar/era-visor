@@ -1,0 +1,38 @@
+{
+ "id": "hr-md-hr-22-04-2014-ki-kk-22-04-2014-web-verzija",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 22.04.2014 KI_KK_22_04_2014_web_verzija.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-15-27",
+ "titulo": "Descarrilamiento de trenes de vía en la línea Knin-Zadar por colisión con desprendimiento de rocas en Oćestovo",
+ "fecha_suceso": "2014-04-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oćestovo",
+  "provincia": null,
+  "pk": "5+700",
+  "linea": "M606 Zadar-Knin",
+  "texto": "Parada de Oćestovo, entre las estaciones de Kistanje y Knin, tramo M606, sentido Kistanje hacia Knin"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Pružne Građevine d.o.o."
+ ],
+ "resumen": "El 22 de abril de 2014, un tren de fines especiales que circulaba a unos 30 km/h por el tramo M606 Zadar-Knin chocó contra una roca desprendida desde una ladera cercana en la parada de Oćestovo. El impacto provocó el descarrilamiento de los dos primeros vehículos del tren, mientras que los terceros y cuartos permanecieron sobre las vías. No hubo fallecidos ni heridos, pero sí daños materiales considerables en los vehículos y en la vía (35 traviesas destruidas). La roca se desprendió aproximadamente 100 m por encima de la vía tras lluvias intensas caídas en las 39 horas anteriores al accidente.",
+ "causa_directa": "Colisión del vehículo de vía con una roca desprendida sobre la vía, lo que provocó el descarrilamiento de dos vehículos de vía.",
+ "causas_sistemicas": "Abundantes precipitaciones (20-40 l/m² en 39 horas) en el lugar del desprendimiento el día anterior al accidente. Mala visibilidad a la distancia en la parada de Oćestovo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-04-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "fr-md-d-raillement-270207",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/Déraillement-270207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-001",
+ "titulo": "Descarrilamiento de un EMV en la estación de Carcassonne (Aude) con invasión de la vía principal 2",
+ "fecha_suceso": "2007-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Carcassonne",
+  "provincia": "Aude",
+  "pk": "346,628",
+  "linea": "Burdeos a Sète",
+  "texto": "Estación de Carcassonne, PK 347,282; descarrilamiento en el tope descarrilador n.º 122 situado en el PK 346,628, al franquear el Cv n.º 120 desde la vía 4 hacia la vía 1"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 27 de febrero de 2007, un vehículo de mantenimiento de vía tipo EMV 97 de SNCF descarriló sobre un tope descarrilador en la estación de Carcassonne durante una maniobra en vía de servicio. El conductor franqueó el cuadrado violeta n.º 120 en posición cerrada y chocó contra el tope descarrilador n.º 122, descarrilando e introduciéndose en la vía 2, por donde circulaban trenes a 110 km/h. No se produjeron víctimas ni heridos, pero el incidente podría haber derivado en un accidente grave si no se hubiera detenido un tren que se acercaba por la vía 2.",
+ "causa_directa": "El franqueo de un señal cuadrado cerrado (Cv n.º 120) por el maquinista del EMV. Además, el tope descarrilador no era adecuado para este tipo de vehículo equipado con desnieva-piedras, lo que provocó la invasión de la vía contigua, y el agente de circulación no informó al conductor de la presencia del Cv n.º 120 cerrado.",
+ "causas_sistemicas": "El agente de circulación no informó completamente al conductor del EMV sobre el estado del Cv n.º 120, quien no conocía bien las instalaciones de la estación. El dispositivo de protección (tope descarrilador) implantado bajo un túnel no era eficaz para vehículos equipados con arado desviador, desviando el vehículo hacia la vía 2 en lugar de protegerla.",
+ "recomendaciones": [
+  "R1 (SNCF): Recordar a los agentes de circulación la importancia de informar completamente a los agentes que participan en maniobras en estación y, en particular, a los agentes que conocen menos las instalaciones de la estación.",
+  "R2 (SNCF, RFF): Examinar la implantación de un descarrilador unificado en la vía 4 entre las agujas 120b y 118a."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.2181805,
+ "lng": 2.3518194,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carcassonne",
+ "estacion": "Carcassonne"
+}

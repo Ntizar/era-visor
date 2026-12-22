@@ -1,0 +1,53 @@
+{
+ "id": "gb-md-110811-r142011-sewage-works-lane-sudbury-suffolk-17082010",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2010/110811_R142011_Sewage_Works_Lane_Sudbury, Suffolk_17082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "14/2011",
+ "titulo": "Colisión entre un cisterna articulado y un tren de pasajeros en el paso a nivel de uso propio de Sewage Works Lane, cerca de Sudbury, Suffolk",
+ "fecha_suceso": "2010-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sudbury",
+  "provincia": "Suffolk",
+  "pk": null,
+  "linea": "Marks Tey–Sudbury",
+  "texto": "Punto 56 millas 62 eslabones, línea secundaria entre Marks Tey (Essex) y Sudbury (Suffolk), a aproximadamente dos millas (3,2 km) de la estación de Sudbury. Paso a nivel de uso propio (UWC) de Sewage Works Lane."
+ },
+ "entidades": [
+  "Network Rail",
+  "National Express East Anglia (NXEA)",
+  "Anglian Water Services Limited",
+  "JK Environmental Services UK",
+  "Porterbrook Leasing Company"
+ ],
+ "resumen": "El 17 de agosto de 2010, el tren 2T27 (servicio de las 17:31 desde Sudbury a Marks Tey) colisionó con un cisterna rodante articulado cargado de 44 toneladas en el paso a nivel de uso propio de Sewage Works Lane, cerca de Sudbury (Suffolk). La colisión provocó el descarrilamiento del bogie delantero del tren, hiriendo a varios pasajeros y al revisor; cuatro pasajeros y el maquinista resultaron gravemente heridos. El conductor del cisterna no utilizó el teléfono proporcionado antes de cruzar el paso a nivel, a pesar de ser un requisito obligatorio.",
+ "causa_directa": "El conductor del cisterna rodante no utilizó el teléfono proporcionado antes de conducir hacia el paso a nivel, aunque era un requisito hacerlo.",
+ "causas_sistemicas": "La empresa contratada (JK Environmental) no había recibido instrucciones de Anglian Water sobre cómo utilizar de forma segura el UWC. Los largos tiempos de espera para obtener permiso generaban un alto nivel de incumplimiento de procedimientos. Los procesos de Network Rail para identificar y responder al uso indebido en pasos a nivel de uso propio no eran claros y a veces no se cumplían. Las actividades de recopilación de datos de Network Rail para la evaluación de riesgos en este UWC se caracterizaron por errores y omisiones, y ninguna persona ni equipo tenía una comprensión completa del riesgo. El diseño de las mesas del tipo de tren implicado pudo agravar las consecuencias del accidente y la señalización en el UWC presentaba información poco clara.",
+ "recomendaciones": [
+  "Mejorar la seguridad en el UWC de Sewage Works Lane",
+  "Recordatorios a los usuarios empresariales en los pasos a nivel de uso propio de su responsabilidad de instruir a los contratistas sobre cómo utilizar dichos pasos a nivel de forma segura",
+  "Gestión del riesgo por parte de Network Rail en pasos a nivel donde existen largos tiempos de espera para los usuarios rodantes",
+  "Mejoras en los procesos de Network Rail para recopilar información en los pasos a nivel de uso propio",
+  "Cambios en el enfoque general de Network Rail para la gestión del riesgo en los pasos a nivel",
+  "Revisión del rendimiento en materia de capacidad de resistencia ante impactos de las mesas del tipo de tren implicado en el accidente"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.0362647,
+ "lng": 0.7355732,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sudbury",
+ "estacion": "Sudbury"
+}

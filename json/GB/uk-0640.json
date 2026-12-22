@@ -1,0 +1,45 @@
+{
+ "id": "uk-0640",
+ "pais": "GB",
+ "erail_id": "UK-0640",
+ "md_es": "md-es/UK/2012/130627_R072013_Roydon_16072012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2013",
+ "titulo": "Ocurrencia peligrosa con trabajadores en vía cerca de la estación de Roydon, Essex, 16 de julio de 2012",
+ "fecha_suceso": "2012-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Roydon",
+  "provincia": "Essex",
+  "pk": null,
+  "linea": "Cambridge–London Liverpool Street",
+  "texto": "Vía de subida, puente sobre el río Stort, justo al norte de la estación de Roydon (20 millas 9 cadenas desde London Liverpool Street)"
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "El 16 de julio de 2012, dos trabajadores en vía que estaban trabajando en un puente al norte de la estación de Roydon tuvieron que correr para evitar ser alcanzados por el tren 2H33 (servicio Cambridge–London Liverpool Street) a 100 km/h. El vigía del grupo no pudo dar aviso suficiente de la aproximación del tren porque el COSS había implementado un sistema de trabajo inadecuado para la naturaleza de la tarea y el lugar. El planificador seleccionó el sistema basándose en su conocimiento del lugar y experiencia previa, sin buscar la aprobación requerida por los estándares de Network Rail.",
+ "causa_directa": "El vigía del grupo no pudo dar a los trabajadores en vía del puente un aviso suficientemente anticipado de la aproximación del tren 2H33, debido a que el COSS había implementado un sistema de trabajo inadecuado dada la naturaleza de la tarea y el lugar donde se estaba realizando.",
+ "causas_sistemicas": "Inexperiencia del COSS y del grupo en la implementación de este tipo de sistema de trabajo; corto plazo en la planificación del trabajo; falta de aprobación del sistema SSOW por persona de mayor rango antes de emitirlo, como exigen los estándares de Network Rail; competencia del planificador para seleccionar un SSOW apropiado.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Revisar y mejorar los métodos por los que los responsables de la seguridad del emplazamiento evalúan tanto la distancia de visibilidad requerida como la disponible en los lugares de trabajo, incluyendo la precisión y presentación de información sobre distancias de visibilidad, identificación de métodos recomendados de evaluación y idoneidad de la formación existente.",
+  "Recomendación 2 (destinatario: Network Rail): Revisar y mejorar los métodos por los que los planificadores evalúan la idoneidad del trabajo en Zona Roja a la hora de seleccionar un sistema de trabajo seguro apropiado, incluyendo disponibilidad de información sobre distancias de visibilidad y tiempos de aviso, uso general de esa información y medios para identificar ubicaciones donde se necesitan múltiples vigías o equipos especiales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-07-16",
+ "titulo_erail": "Accident to persons caused by RS in motion, 2012-07-16, Roydon (United Kingdom)",
+ "ubicacion_erail": "Roydon",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.7754134,
+ "lng": 0.0369024,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roydon",
+ "estacion": "Roydon"
+}

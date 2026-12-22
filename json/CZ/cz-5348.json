@@ -1,0 +1,47 @@
+{
+ "id": "cz-5348",
+ "pais": "CZ",
+ "erail_id": "CZ-5348",
+ "md_es": "md-es/CZ/2017/CZ 05.06.2017 20180709_DI_Prerov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1905/2017/DI",
+ "titulo": "Circulación no autorizada del tren Ex 1342 más allá de la señal Sc5 en Přerov y colisión con tope de hormigón",
+ "fecha_suceso": "2017-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Přerov",
+  "provincia": null,
+  "pk": "183,376",
+  "linea": "Prosenice – Přerov",
+  "texto": "Vía de estación n.º 5, señal principal (de ruta) Sc5, pk 183,376; lugar de colisión con tope de hormigón en pk 183,381"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "LEO Express, a. s."
+ ],
+ "resumen": "El 5 de junio de 2017, el tren de larga distancia Ex 1342 de LEO Express superó la señal principal (de ruta) Sc5 de la estación de Přerov, que indicaba «Alto», y colisionó con el tope de hormigón al final de la vía de estación n.º 5. El suceso fue clasificado como accidente grave. Resultaron 31 personas lesionadas (28 pasajeros y 3 empleados del transportista). El daño total se estimó en 100 080 368 Kč.",
+ "causa_directa": "No respeto de la señal «Alto» indicada por la señal principal (de ruta) Sc5 de la estación de ferrocarril Přerov por parte de la persona que conduce el vehículo ferroviario del tren Ex 1342.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal. Fallo del maquinista que no actuó a tiempo según los hechos observados en la vía, por razones que la investigación no logró determinar de manera demostrable.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: procurar que al proyectar reconstrucciones o modernizaciones de la infraestructura ferroviaria se permita la instalación y puesta en marcha anticipada del sistema ERTMS, tanto en vías TEN-T como nacionales y regionales, y acortar el período de transición equipando los vehículos con las partes embarcadas del sistema ERTMS.",
+  "A la Autoridad Ferroviaria como organismo nacional de seguridad: adoptar medidas para garantizar que en líneas nacionales y regionales sin implantación prevista de ERTMS se instale otro sistema de seguridad nacional que impida automáticamente la circulación no autorizada más allá de señales prohibitivas, o bien un dispositivo técnico de parada de emergencia activado automáticamente, y equipar los vehículos ferroviarios correspondientes.",
+  "Advertencia al Organismo Ferroviario y al transportista LEO Express, a. s.: sobre riesgos de componentes del equipamiento de catering no asegurados frente al movimiento no controlado y marcos de unión de módulos interiores intercambiables insuficientemente asegurados en unidades Stadler FLIRT Leo Express 3kV DC."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 11,
+ "notas": null,
+ "fecha": "2017-06-05",
+ "titulo_erail": "Trains collision with an obstacle, 05-06-17, Prerov station (Czech Republic)",
+ "ubicacion_erail": "Prerov station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4470511,
+ "lng": 17.444805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přerov",
+ "estacion": "Přerov"
+}

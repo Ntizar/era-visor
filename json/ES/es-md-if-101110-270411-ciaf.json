@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-101110-270411-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-101110-270411-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0062/2010",
+ "titulo": "Descarrilamiento parcial de locomotora del tren de mercancías 81729 en la estación Betanzos-Infesta (A Coruña)",
+ "fecha_suceso": "2010-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Betanzos-Infesta",
+  "provincia": "A Coruña",
+  "pk": "524+416",
+  "linea": "800 A Coruña - León",
+  "texto": "P.K. 524+416, a la altura del cruzamiento del cambio 9, tramo Guitiriz – Betanzos-Infesta, trayecto Teixeiro - A Coruña, sentido A Coruña"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 10 de noviembre de 2010 a las 18:20 h, el tren de mercancías 81729 de Renfe Operadora, con parte de su carga compuesta por mercancías peligrosas (etanol), descarrila parcialmente cinco ejes de la locomotora al pasar por el cruzamiento del cambio 9 de la estación Betanzos-Infesta. El tren circulaba a 21 km/h cuando se produjo el descarrilamiento. No hubo víctimas mortales ni heridos, pero sí daños en la infraestructura (traviesas, elementos de sujeción y tramos de carril). La causa fue un fallo técnico en las instalaciones de la vía, con sujeción deficiente del desvío 9.",
+ "causa_directa": "Fallo técnico en las instalaciones de la vía: el deficiente estado de la sujeción del carril de unión del desvío 9 (traviesas defectuosas y tirafondos sueltos) provocó la apertura de la vía al paso de la locomotora y la posterior caída de los primeros ejes de la misma.",
+ "causas_sistemicas": "Las vigilancias periódicas de vía (realizadas dos veces en los cinco meses anteriores) no detectaron anomalías en la sujeción y clavazón del desvío 9, lo que indica insuficiencia en la detección del deterioro de las instalaciones durante las inspecciones.",
+ "recomendaciones": [
+  "Que en las inspecciones periódicas de la infraestructura se haga hincapié en el estado de las sujeciones. (Destinatario: Adif)",
+  "Insistir en la necesidad de un periódico y adecuado mantenimiento de todos los elementos de la infraestructura. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

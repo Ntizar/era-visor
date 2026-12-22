@@ -1,0 +1,53 @@
+{
+ "id": "uk-1262",
+ "pais": "GB",
+ "erail_id": "UK-1262",
+ "md_es": "md-es/UK/2011/Balcombe_tunnel_23_09_2011_final_report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13/2013",
+ "titulo": "Fallo parcial de una estructura en el interior del túnel de Balcombe, West Sussex",
+ "fecha_suceso": "2011-09-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Balcombe",
+  "provincia": "West Sussex",
+  "pk": null,
+  "linea": "London Victoria – Brighton",
+  "texto": "Interior del túnel de Balcombe, a 1 milla 10 cadenas (1810 m) al norte de la estación de Balcombe; portal norte en 32 millas 02 cadenas y portal sur en 32 millas 54 cadenas desde London Victoria. Sección de doble vía entre Three Bridges y Haywards Heath."
+ },
+ "entidades": [
+  "Network Rail",
+  "Railtrack plc",
+  "WS Atkins plc",
+  "Amey plc"
+ ],
+ "resumen": "El 23 de septiembre de 2011, la tripulación de un tren de ingeniería que atravesaba el túnel de Balcombe detectó que parte de una gran estructura de acero montada en el techo del túnel (bandeja de recogida de agua) se estaba hundiendo. La inspección de emergencia reveló que tres soportes se habían desprendido del revestimiento del túnel, dejando 12 metros parcialmente soportados y reduciendo la holgura entre la estructura y los techos de los trenes de 0,87 m a unos 0,3 m. Se encontraron 18 pernos (5%) faltantes y cinco flojos. La conexión mediante resina de poliéster resultó inadecuada por incompatibilidad con el ladrillo del túnel y posibles condiciones adversas de contracción y humedad.",
+ "causa_directa": "La conexión de los pernos anclados mediante resina de poliéster era inadecuada porque la resina no era compatible con el ladrillo del túnel y pudo haberse visto afectada negativamente por la contracción y las condiciones de humedad del túnel. Es probable que la resina se seleccionara con datos técnicos inadecuados y que se hubiera colocado una cantidad insuficiente de resina alrededor de algunos pernos.",
+ "causas_sistemicas": "Deficiencias en la notificación de sucesos previos (pernos caídos desde 2008), falta de apoyo suficiente para un empleado ferroviario con experiencia limitada que gestionaba aspectos del mantenimiento del túnel, y acceso inadecuado para las inspecciones de túneles debido a demandas contradictorias sobre el acceso limitado disponible.",
+ "recomendaciones": [
+  "Gestión de las conexiones existentes con resina de poliéster y control del uso futuro de este material (destinatario: Network Rail)",
+  "Confirmación de la compatibilidad de los materiales durante el diseño (destinatario: Network Rail)",
+  "Respuestas eficaces a los defectos y sucesos anómalos (destinatario: Network Rail)",
+  "Competencia del personal que gestiona estructuras (destinatario: Network Rail)",
+  "Acceso para la inspección de estructuras (destinatario: Network Rail)",
+  "Proceso de inspección de estructuras en túneles (destinatario: Network Rail)",
+  "Conservación de registros relativos a estructuras (destinatario: Network Rail)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Este informe sustituye al informe intermedio IR1/2013 publicado el 24 de enero de 2013. La RAIB identificó tres lecciones aprendidas: considerar la adecuación de la información en fichas técnicas de fabricantes, mantener concienciación sobre información publicada, y marcar defectos significativos de túneles visibles desde el nivel de la vía.",
+ "fecha": "2011-09-23",
+ "titulo_erail": "Other, 23/09/2011, Balcombe tunnel (United Kingdom)",
+ "ubicacion_erail": "Balcombe tunnel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0554676,
+ "lng": -0.1369393,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balcombe",
+ "estacion": "Balcombe"
+}

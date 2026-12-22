@@ -1,0 +1,48 @@
+{
+ "id": "fr-md-paris-est-050407",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/Paris-Est-050407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-004",
+ "titulo": "Impacto brusco del tren 117 120 Château-Thierry - París contra tope de vía en la estación de París-Est",
+ "fecha_suceso": "2007-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "París-Est",
+  "provincia": null,
+  "pk": null,
+  "linea": "Château-Thierry – París",
+  "texto": "Vía 21 (vía muerta) de la estación de París-Est, impacto contra tope de vía n.º 21"
+ },
+ "entidades": [
+  "BEA-TT",
+  "RATP"
+ ],
+ "resumen": "El 5 de abril de 2007, el tren regional 117 120 procedente de Château-Thierry con destino a París impactó bruscamente contra el tope de la vía 21 (vía muerta) de la estación de París-Est. El conjunto automotor Z2N n.º 161A entró en la estación a velocidad excesiva y el conductor no frenó de manera adecuada al aproximarse al final de la vía muerta. La investigación identificó un agotamiento parcial del freno neumático como factor contribuyente, junto con insuficiencias en la formación y el seguimiento profesional del conductor.",
+ "causa_directa": "Entrada en la estación de París-Est a velocidad excesiva sin frenado suficiente por parte del conductor, combinada con un agotamiento parcial del freno neumático que redujo la eficacia del frenado del conjunto automotor Z2N.",
+ "causas_sistemicas": "Insuficiente sensibilización del conductor sobre los riesgos de agotamiento del freno neumático; deficiencias en la formación y el seguimiento profesional de los conductores; falta de información adecuada al conductor sobre sucesos anteriores de insuficiencia de frenado; rendimiento de frenado limitado de los trenes Z2N.",
+ "recomendaciones": [
+  "Mejorar la utilización del freno por parte de los conductores",
+  "Sensibilizar a los conductores a ciertos riesgos de conducción, en particular el riesgo de agotamiento del freno",
+  "Mejorar el rendimiento de frenado de los trenes Z2N",
+  "Reducir los riesgos relacionados con un acoplamiento brusco contra tope de vía en vía muerta, limitando la velocidad de entrada de los trenes en estaciones en vía muerta y adoptando medidas para reducir la violencia del choque cuando este es inevitable"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8770979,
+ "lng": 2.3594905,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Paris Gare de l'Est",
+ "estacion": "Paris Gare de l'Est"
+}

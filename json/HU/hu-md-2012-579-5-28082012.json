@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2012-579-5-28082012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_579_5-28082012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-579-5",
+ "titulo": "Incendio de la unidad automotriz 95 55 5342 010-5 en la estación de clasificación Győr-Rendező (Hungría)",
+ "fecha_suceso": "2012-08-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Győr-Rendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación Győr-Rendező, vía T.3"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "Stadler Magyarország Vasúti Karbantartó Kft."
+ ],
+ "resumen": "El 28 de agosto de 2012 a las 16:43, en la estación de clasificación Győr-Rendező, se detectó que la unidad automotriz 95 55 5342 010-5, estacionada en la vía T.3 en modo «dormido», estaba echando humo. El incendio fue extinguido por un maquinista. La investigación determinó que el fuego se originó en el equipo de compresión de aire debido a la ausencia de una rueda de álabes del ventilador de refrigeración, combinada con la contaminación del compresor con lodo de aceite y materiales combustibles, y las altas temperaturas ambientales durante el almacenamiento prolongado del vehículo en modo «dormido» sin refrigeración forzada por viento.",
+ "causa_directa": "La ausencia de la rueda de álabes del ventilador del compresor, junto con la falta de refrigeración forzada generada por el viento de marcha (vehículo permanentemente detenido en modo «dormido») y las temperaturas ambientales elevadas, provocaron un sobrecalentamiento insuficiente del equipo. El compresor, contaminado con lodo de aceite y materiales combustibles (papel y hojas de árbol), se incendió como consecuencia del sobrecalentamiento.",
+ "causas_sistemicas": "Durante el mantenimiento R1 del vehículo (tras los 750 000 km), no se realizó la revisión de la unidad del compresor, a pesar de que estaba programada. La ausencia de la rueda de álabes del ventilador y la contaminación de la unidad no fueron detectadas ni subsanadas durante las inspecciones de mantenimiento previas. No existía un límite máximo de tiempo para el almacenamiento de vehículos de reserva en modo «dormido» ni una práctica establecida de incorporar periódicamente el vehículo al ciclo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Vb calificó la ausencia de la pala del ventilador como avería aislada y consideró que el sistema de mantenimiento está suficientemente regulado y documentado. No emitió recomendaciones de seguridad formales, pero llamó la atención sobre las deficiencias observadas durante el mantenimiento.",
+ "fecha": "2012-08-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

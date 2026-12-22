@@ -1,0 +1,48 @@
+{
+ "id": "uk-196",
+ "pais": "GB",
+ "erail_id": "UK-196",
+ "md_es": "md-es/UK/2006/061211_R242006_Archway_02062006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "24/2006",
+ "titulo": "Descarrilamiento de un tren de metro en la estación de Archway, línea Northern de London Underground, Londres",
+ "fecha_suceso": "2006-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Archway",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Northern line (London Underground)",
+  "texto": "Puntos 8A al norte de la estación de Archway, en la vía de cruce para maniobras de inversión entre las vías ascendente y descendente"
+ },
+ "entidades": [
+  "London Underground Ltd",
+  "Tube Lines",
+  "ALSTOM Transport"
+ ],
+ "resumen": "Un tren de metro de seis vagones de la línea Northern de London Underground descarriló al salir de la estación de Archway hacia la vía de cruce, al norte de Londres. El bogie trasero del último vagón descarriló y el vagón quedó cuñaado en la entrada al túnel de la vía de cruce. El conductor resultó ileso y no había pasajeros a bordo. Los servicios de la rama High Barnet se suspendieron el resto del día y se reanudaron a la mañana siguiente tras la recuperación del tren y las reparaciones de la vía.",
+ "causa_directa": "La rotura del riel móvil derecho de los puntos 8A en Archway, provocada por una fisura de fatiga que se originó en la presencia de una escama superficial y una muesca asociada en el borde posterior inferior del riel, junto con la falta de chaflán en dicho borde.",
+ "causas_sistemicas": "Presencia de vacíos bajo las traviesas de madera de los puntos que permitía deflexiones anormales de la vía; fijaciones sueltas derivadas del mal estado de las traviesas que impedían el correcto soporte del riel móvil por el riel de guía; imposibilidad de detectar fisuras en la parte del pie del riel no alineada con el alma; falta de coherencia entre inspecciones del estado de las traviesas de madera.",
+ "recomendaciones": [
+  "LUL debería modificar su especificación de diseño para el riel móvil de cabeza de tuerca para incluir un chaflán u otros medios que reduzcan la probabilidad de concentradores de tensiones en el borde mecanizado inferior del riel.",
+  "LUL debería evaluar el riesgo derivado del uso continuado de rieles móviles de cabeza de tuerca sin modificar en zonas de cruces (especialmente en puntos de frente) y sustituir dichos rieles cuando proceda.",
+  "Tube Lines debería llevar a cabo una revisión de su sistema de inspección de la vía para garantizar que las averías se detectan de forma coherente y se identifican correctamente, y que se programa el nivel adecuado de medidas correctivas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-06-02",
+ "titulo_erail": "Train derailment, 02/06/2006, Archway, London (United Kingdom)",
+ "ubicacion_erail": "Archway, London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5653116,
+ "lng": -0.1348189,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Archway",
+ "estacion": "Archway"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "hu-2033",
+ "pais": "HU",
+ "erail_id": "HU-2033",
+ "md_es": "md-es/HU/2013/HU 19.02.2013 2013_0141_5_Kamaraerdo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-0141-5",
+ "titulo": "Descarrilamiento de un tranvía de la línea 41 por desprendimiento de banda de rodadura en Budapest-Kamaraerdő",
+ "fecha_suceso": "2013-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 41 (Batthyány tér–Kamaraerdő)",
+  "texto": "Tramo recto cerca de la estación terminal Kamaraerdő, tras la parada Fővám tér, sentido Kamaraerdő"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "BKK Zrt."
+ ],
+ "resumen": "Un tranvía articulado Ganz de la línea 41 con destino Kamaraerdő descarriló el 19 de febrero de 2013 a las 8:01 en Budapest. El conductor había detectado previamente movimiento anormal del vehículo y comunicó que la placa de salvamento rozaba la rueda. Antes de llegar a la terminal, se desprendió la banda de rodadura de la rueda delantera derecha y el tranvía descarriló. No hubo lesiones personales ni daños significativos más allá de la rueda destruida.",
+ "causa_directa": "Probablemente el material de los elementos de caucho sufrió una alteración (compactación) que hizo que disminuyera la fuerza de sujeción entre las piezas de la rueda, produciéndose el desprendimiento de la banda de rodadura y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Un fallo de control no detectado en el vehículo causaba tirones que favorecían el desplazamiento anormal y la destrucción de los elementos de caucho de la rueda. La cadena de comunicación de averías falló: el despachador de gestión de tráfico carecía de conocimientos técnicos y transmitió erróneamente la anomalía como problema de puertas, impidiendo adoptar medidas inmediatas. Las tareas de gestión de tráfico las realizaba BKK Zrt., empresa que no es ferroviaria, sin unidad organizativa competente para la gestión de tráfico de tranvías conforme a la legislación.",
+ "recomendaciones": [
+  "Una selección cuidadosa del material de los elementos de caucho podría reducir la probabilidad de sucesos similares (dirigida al titular de la explotación).",
+  "Reafirma recomendación BA2013-0035-5-04: la Organización de Seguridad del Transporte recomienda a la Autoridad Nacional de Transporte que obligue a BKV Zrt., en su condición de empresa ferroviaria, a crear dentro de su propia organización una unidad organizativa competente dedicada a la gestión de tráfico de tranvías, cuyos empleados dispongan de la formación prescrita para el puesto de despachador de tráfico según el reglamento 19/2011. (V.10.) NFM."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-02-19",
+ "titulo_erail": "Train derailment, 2/19/2013, Budapest, Kamaraerdo (Hungary)",
+ "ubicacion_erail": "Budapest, Kamaraerdo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

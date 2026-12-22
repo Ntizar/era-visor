@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-fi-08-07-2016-r2016-03-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 08.07.2016 R2016-03 SUMMARY.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-03",
+ "titulo": "Colisión de vagones cisterna contra el tope de maniobra durante maniobras en Mussalo, Kotka",
+ "fecha_suceso": "2016-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Kotka",
+  "pk": null,
+  "linea": null,
+  "texto": "Puerto de Mussalo, Kotka"
+ },
+ "entidades": [
+  "VR Group Ltd"
+ ],
+ "resumen": "Una unidad de maniobras controlada por radio colisionó con un tope de maniobra y se descarrilaron dos vagones cisterna cargados de gasolina SPB en el puerto de Mussalo, en Kotka. El segundo vagón montó sobre el subchasis del primero, provocando un hundimiento de unos 25 cm en la cisterna sin fuga. No hubo heridos ni interrupciones del tráfico. Los costes totales fueron de unos 30.000 €. Se tardó nueve minutos en dar la alarma.",
+ "causa_directa": "La ubicación del jefe de maniobras no le permitía ver el final de la vía durante la fase final de la maniobra, lo que influyó en su suposición errónea de que el punto de separación quedaría dentro de la puerta.",
+ "causas_sistemicas": "Las instrucciones no definen con precisión la ubicación del jefe de maniobras ni la observación mediante control por radio. El sistema de gestión de la seguridad no abordó eficazmente la práctica errónea de elegir estaciones de control incorrectas. Las diferencias entre las instrucciones de los distintos operadores en la zona portuaria respecto a la alarma de accidentes retrasaron la respuesta.",
+ "recomendaciones": [
+  "Trafi y los operadores ferroviarios deberían mejorar la supervisión de los trabajos de maniobras.",
+  "Los gestores de infraestructura son responsables de garantizar que la longitud de vía utilizable en las estaciones de clasificación sea independiente del sistema.",
+  "Las empresas ferroviarias deberían cumplir los planes de emergencia locales en los puertos y otras zonas donde también operan otras empresas.",
+  "Los gestores de infraestructura deberían modernizar los topes de maniobras en las vías donde se realizan maniobras relacionadas con el transporte de mercancías peligrosas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Dado que el Decreto del Gobierno sobre el Transporte de Mercancías Peligrosas por Ferrocarril se revisa cada dos años y la formación de reciclaje de VR Group Ltd se organiza cada cinco años, podría haber dos enmiendas entre formaciones; dichas enmiendas deberían estar cubiertas por la Formación de Reciclaje en Seguridad del Tráfico (LIITU).",
+ "fecha": "2016-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

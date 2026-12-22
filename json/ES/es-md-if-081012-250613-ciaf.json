@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-081012-250613-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_081012_250613_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0064/2012",
+ "titulo": "Rotura del eje de un automotor de media distancia entre las estaciones de Villanueva de Gállego y Zuera (Zaragoza)",
+ "fecha_suceso": "2012-10-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Huesca",
+  "pk": "25+100",
+  "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
+  "texto": "Plena vía PK 25+100, tramo San Juan de Mozarrifar - Zuera, entre las estaciones de Villanueva de Gállego y Zuera, sentido Zuera"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 8 de octubre de 2012 a las 07:48, el tren 15640 de media distancia de Renfe Operadora, con origen Zaragoza Delicias y destino Canfranc, detuvo su marcha en plena vía en el PK 25+100 entre las estaciones de Villanueva de Gállego y Zuera (Huesca). El maquinista observó chispas en el primer bogie y al revisar el tren descubrió que las ruedas del segundo eje estaban inclinadas sobre el carril debido a la rotura del cuerpo del eje. No hubo víctimas mortales ni heridos. La circulación quedó interrumpida desde las 07:48 hasta las 15:03, con retrasos y supresiones de trenes.",
+ "causa_directa": "La rotura del segundo eje (motor) del primer bogie se produjo a partir de una fisura antigua superficial causada por el contacto esporádico del eje con algún elemento eléctrico (hipótesis más probable: contacto con un equipo de soldadura), que progresó por mecanismos de fatiga hasta provocar la rotura catastrófica del cuerpo del eje.",
+ "causas_sistemicas": "Se incumplió el plan de mantenimiento en la intervención tipo R (reparación general con inspección por ultrasonidos), ya que el eje había recorrido 504.817 km desde la última intervención de este tipo, sobrepasando el límite máximo de 500.000 km o 8 años. La inspección por ultrasonidos solo se realizaba en intervenciones tipo R, no en IM2 ni IM3.",
+ "recomendaciones": [
+  "64/12-1: Considerando adecuadas las medidas adoptadas, se recomienda analizar la viabilidad de extenderlas a vehículos con circunstancias similares. Destinatario: Dirección General de Ferrocarriles (DGF)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

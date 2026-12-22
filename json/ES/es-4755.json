@@ -1,0 +1,41 @@
+{
+ "id": "es-4755",
+ "pais": "ES",
+ "erail_id": "ES-4755",
+ "md_es": "md-es/ES/2015/ES 04.03.2015 160531150304IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2015",
+ "titulo": "Descarrilamiento del tren 35188 entre Puerto de Navacerrada y Collado Albo (Madrid) por mal estado de traviesas de madera",
+ "fecha_suceso": "2015-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Puerto de Navacerrada",
+  "provincia": "Madrid",
+  "pk": "7+855",
+  "linea": "116 Los Cotos – Cercedilla",
+  "texto": "PK 7+855 en plena vía, entre la estación de Puerto de Navacerrada y el apeadero de Collado Albo, sentido Cercedilla"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 4 de marzo de 2015 a las 19:17 h, el tren de cercanías 35188 de Renfe Viajeros descarriló entre la estación de Puerto de Navacerrada y el apeadero de Collado Albo (línea 116 Los Cotos–Cercedilla). El descarrilamiento afectó al último eje del coche de cola al pasar por una curva, y tras recorrer 365 metros descarriló también el otro eje del mismo bogie. El tren quedó semivolcado y apoyado sobre una columna de electrificación en el PK 7+445. No hubo víctimas mortales ni heridos, pero sí daños materiales en la vía y el tren.",
+ "causa_directa": "Fallo técnico de la infraestructura: las traviesas de madera y las sujeciones se encontraban en mal estado, provocando sobreanchos y la apertura de la vía al paso del tren.",
+ "causas_sistemicas": "Mantenimiento deficitario en la zona del descarrilamiento: traviesas deterioradas, sujeciones sueltas y balasto contaminado. Incumplimiento del procedimiento ADIF-301-001-Vía-03 en cuanto a inspecciones a pie durante 2014 (solo se realizó una de las dos requeridas). Existía un proyecto de sustitución de traviesas de madera por hormigón sin ejecutar desde la recomendación previa de la CIAF (32/2011-1) tras un suceso similar en 2011.",
+ "recomendaciones": [
+  "12/15-1 (destinatario: AESF, implementador: Adif): Insistir en la aplicación de la recomendación 32/11-1 de la CIAF: analizar la viabilidad de sustituir todo el tramo de traviesas de madera por otras de hormigón o reemplazar las que presentan mal estado, llevando a cabo la ejecución del proyecto de sustitución en el tramo de 4 km.",
+  "12/15-2 (destinatario: AESF, implementador: Adif): Cumplir la periodicidad y calidad de las visitas a pie establecidas para esta línea y reconsiderar las condiciones de circulación en función de las fichas de control y no conformidades resultantes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-03-04",
+ "titulo_erail": "Train derailment, 04-03-15, Between Collado Albo and Siete Picos stations (Madrid) (Spain)",
+ "ubicacion_erail": "Between Collado Albo and Siete Picos stations (Madrid)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

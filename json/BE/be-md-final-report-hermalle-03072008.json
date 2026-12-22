@@ -1,0 +1,43 @@
+{
+ "id": "be-md-final-report-hermalle-03072008",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/Final report Hermalle-03072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre dos trenes en Hermalle sous Huy (línea 125, Namur-Lieja)",
+ "fecha_suceso": "2008-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hermalle s/Huy",
+  "provincia": "Lieja",
+  "pk": "19,215",
+  "linea": "Línea 125 (Namur - Lieja)",
+  "texto": "PK 19,215, municipio de Hermalle s/Huy, vía B en sentido Namur-Lieja"
+ },
+ "entidades": [
+  "SNCB-HOLDING",
+  "Infrabel",
+  "TEC Lieja"
+ ],
+ "resumen": "El 3 de julio de 2008 a las 6h48, el tren de viajeros E2405 colisionó frontalmente con el tren de mercancías Z74070, que estaba detenido en la vía A delante de la señal C10 en rojo, en el PK 19,215 de Hermalle s/Huy. El maquinista del tren de viajeros superó la señal E10 en rojo y, pese al frenado de emergencia, impactó al tren de mercancías a 50 km/h. La investigación constató que la señal K10, que precedía a la señal E10, no mostró luz doble amarilla debido a una caída de tensión en el suministro eléctrico de la señalización, lo que impidió que el maquinista iniciara el frenado a tiempo.",
+ "causa_directa": "El conductor del tren de viajeros E2405 no inició inmediatamente un frenado de emergencia al aproximarse a la señal K10. Debido a una interrupción en el suministro eléctrico en el momento del paso por esta señal, el aspecto de la señal no podía ser más que rojo o apagado.",
+ "causas_sistemicas": "Ausencia de un equipo técnico que permita el control automático de la marcha de los trenes y provoque un frenado de emergencia cuando el tren supera una señal que impone la parada o está averiada.",
+ "recomendaciones": [
+  "Equipar la infraestructura ferroviaria belga con un sistema automatizado para controlar la velocidad de los trenes y obligar a las empresas ferroviarias a adaptar su material rodante. Continuar los programas en curso (TBL1+) con la mayor diligencia.",
+  "Las empresas ferroviarias deben continuar sus programas para evitar pasajes de señales en rojo, aumentar la vigilancia de los conductores y evitar distracciones en cabina. Infrabel y las empresas ferroviarias deben realizar análisis de riesgos concertados sobre puntos críticos.",
+  "Garantizar los criterios de calidad del suministro eléctrico: verificar la calidad de la alimentación de emergencia antes de una conmutación y cortar completamente el suministro si se constata la misma deficiencia en ambas alimentaciones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

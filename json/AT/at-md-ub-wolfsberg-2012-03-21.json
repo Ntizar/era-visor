@@ -1,0 +1,46 @@
+{
+ "id": "at-md-ub-wolfsberg-2012-03-21",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/UB-Wolfsberg-2012-03-21.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren Z 62580 con un turismo en el cruce ferroviario km 51,567 entre Wolfsberg y Sankt Stefan im Lavanttal",
+ "fecha_suceso": "2012-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Wolfsberg",
+  "provincia": "Carintia",
+  "pk": "51,567",
+  "linea": "Línea 45701 de la estación Zeltweg a Sankt Paul",
+  "texto": "Cruce ferroviario km 51,567, vía 1, entre la estación Wolfsberg y la estación Sankt Stefan im Lavanttal, término municipal de Wolfsberg, distrito de Priel"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "Rail Cargo Austria AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 21 de marzo de 2012 a las 09:42, el tren de mercancías regional Z 62580 (Villach Süd Gvbf – Bad Sankt Leonhard) colisionó con un turismo en el cruce ferroviario km 51,567, protegido con señales luminosas. El conductor del turismo no respetó la señal luminosa roja y cruzó el paso a nivel, resultando herido de gravedad con resultado de muerte. El personal del tren resultó ileso. El turismo fue arrastrado unos 30 m por la locomotora hasta ser empujado contra un contenedor del gestor de infraestructura.",
+ "causa_directa": "Incumplimiento de las disposiciones de la EKVO relativas al comportamiento de los participantes en el tráfico rodado al circular por un cruce ferroviario: el conductor del turismo atravesó el paso a nivel pese a la señal luminosa indicativa de ALTO.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Comprobar si debe realizarse una evaluación del cruce ferroviario km 51,567. Destinatario: Landeshauptmann von Kärnten."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.8421156,
+ "lng": 14.8384945,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wolfsberg",
+ "estacion": "Wolfsberg"
+}

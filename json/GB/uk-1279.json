@@ -1,0 +1,43 @@
+{
+ "id": "uk-1279",
+ "pais": "GB",
+ "erail_id": "UK-1279",
+ "md_es": "md-es/UK/2011/120919_R192012_Bordesley_Junction_26082011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2012",
+ "titulo": "Descarrilamiento de un tren de mercancías en la aproximación a Bordesley Junction, Birmingham",
+ "fecha_suceso": "2011-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bordesley Junction",
+  "provincia": "Birmingham",
+  "pk": null,
+  "linea": "líneas Main (Bordesley) / Camp Hill",
+  "texto": "Aproximación a la bifurcación de Bordesley, línea Down Main (Bordesley), punto 128 millas 11 cadenas desde Paddington"
+ },
+ "entidades": [
+  "Network Rail",
+  "Lafarge Aggregates Ltd"
+ ],
+ "resumen": "El 26 de agosto de 2011 a las 00:44 h, un tren de mercancías entre Banbury y Barrow-on-Soar descarriló en la aproximación a Bordesley Junction, Birmingham. Los cuatro vagones traseros descarrilaron e invadieron la vía adyacente durante 103 metros antes de volver a la vía. No hubo heridos. La causa inmediata fue el ascenso del borde de rueda delantera derecha del cuarto vagón sobre la cabeza del raíl, favorecido por una suspensión bloqueada y torsiones de vía no reparadas.",
+ "causa_directa": "El cuarto vagón desde la cola descarriló cuando el borde de su rueda delantera derecha ascendió sobre la cabeza del raíl justo antes de la bifurcación, debido a que la carga dinámica sobre esta rueda se redujo por una combinación de factores relacionados con la suspensión del vagón (suspensión trasera izquierda probablemente bloqueada) y la geometría de la vía (torsiones de vía presentes).",
+ "causas_sistemicas": "Los componentes de suspensión desgastados no se detectaron durante el mantenimiento planificado y no se modificó la suspensión pese a pruebas que mostraban propensión al bloqueo. Ninguna organización asumió la responsabilidad global del problema de bloqueos de suspensión. Las torsiones de vía se debían a deterioro de la formación de tierra; los trabajos de reparación se realizaron en el lugar equivocado y las averías recurrentes no se investigaron. Cuatro días antes del accidente, los trabajos nocturnos planificados para corregir estas averías se quedaron sin tiempo.",
+ "recomendaciones": [
+  "Al Organismo de Certificación de Red de Network Rail: mejorar la forma en que se gestiona el riesgo de operar vagones de propiedad privada una vez que se descubre un problema en toda la flota.",
+  "A Lafarge Aggregates Ltd: realizar una revisión fundamental de cómo se mantienen los componentes de suspensión de estos vagones.",
+  "A Lafarge Aggregates Ltd: implementar modificaciones en la suspensión de estos vagones que reduzcan el número y la duración de los bloqueos.",
+  "A Network Rail: cambiar el proceso de información al personal que controla los trabajos de máquinas en vía para que se proporcione información sobre las prioridades de sus trabajos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-08-26",
+ "titulo_erail": "Train derailment, 2011-08-26, Bordesley Junction (United Kingdom)",
+ "ubicacion_erail": "Bordesley Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

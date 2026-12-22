@@ -1,0 +1,47 @@
+{
+ "id": "bg-10353",
+ "pais": "BG",
+ "erail_id": "BG-10353",
+ "md_es": "md-es/BG/2023/BG-10353 - Final report 44169_NIB (01).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora n.º 91520044169-8 que remolcaba el tren rápido n.º 2610 en la estación de Mezdra Sur",
+ "fecha_suceso": "2023-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Mezdra Sur",
+  "provincia": null,
+  "pk": "85+090",
+  "linea": null,
+  "texto": "Segunda vía principal de la estación de Mezdra Sur, tras el edificio de viajeros, entre las estaciones de Mezdra y Mezdra Sur"
+ },
+ "entidades": [
+  "BDZ-Passenger Services EOOD",
+  "SE NRIC (National Railway Infrastructure Company)"
+ ],
+ "resumen": "El 06.01.2023, el tren rápido n.º 2610, remolcado por la locomotora n.º 91520044169-8, pasó por la estación de Mezdra Sur sin detenerse cuando el gestor de tráfico observó humo saliendo del equipo de tracción. El maquinista inició una parada de emergencia y el tren se detuvo a las 10:50, momento en el que la locomotora se incendió rápidamente. El incendio fue extinguido por bomberos a las 12:15. No hubo heridos ni daños en la infraestructura; solo la locomotora sufrió daños materiales. El tráfico se restableció a las 12:30.",
+ "causa_directa": "La rotura de la integridad de la junta flexible de goma del primer circuito de refrigeración provocó la fuga de aceite del transformador de tracción a alta temperatura, superando su punto de inflamación y causando la ignición. Los condensadores de las bombas-motor tenían capacidad reducida, lo que comprometió la refrigeración del aceite del transformador. El sistema FPEI no funcionó al activarse, permitiendo la propagación del fuego.",
+ "causas_sistemicas": "Los baroscopios estaban inoperativos, impidiendo detectar el caudal reducido de la bomba-motor. Las locomotoras están muy deterioradas por kilometrajes acumulados elevados y los intervalos entre reparaciones fueron incrementados significativamente mediante el reglamento interno PLS 100/18 sin justificación técnica suficiente. La misma locomotora ya había sufrido un incendio anterior en 2015.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ PS EOOD deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: BDZ PS EOOD debe restablecer la realización de charlas mensuales y formaciones para el personal de operación y reparación en los depósitos de locomotoras.",
+  "Recomendación 3: BDZ PS EOOD debe sustituir todas las juntas elásticas en los circuitos de refrigeración del aceite del transformador de las locomotoras series 44 y 45 por juntas metálicas elásticas.",
+  "Recomendación 4: BDZ PS EOOD debe realizar, dentro del periodo de revisión técnica (TI), comprobaciones sobre la operatividad de los baroscopios para controlar el funcionamiento de las bombas del motor, así como el estado de sus condensadores de arranque.",
+  "Recomendación 5: BDZ PS EOOD debe diseñar, desarrollar e instalar un nuevo FEI en las locomotoras de las series 44 y 45.",
+  "Recomendación 6: BDZ PS EOOD debe crear una organización para modificar y complementar el reglamento departamental PLS 100/2018 para el restablecimiento de las reparaciones capitales y los recorridos entre reparaciones de las locomotoras de las series 43, 44 y 45.",
+  "Recomendación 7: BDZ PS EOOD debe tomar medidas para limitar el acceso de la tripulación de la locomotora a los aparatos y conexiones eléctricas rígidas de control en los armarios de aparatos M1 y M2 en la primera y segunda cabinas de las locomotoras de las series 44 y 45.",
+  "Recomendación 8: BDZ PS EOOD debe instalar grabadoras de vídeo en las dos paredes frontales de las locomotoras con visibilidad hacia la infraestructura ferroviaria y en las dos cabinas de mando."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-01-06",
+ "titulo_erail": "Fire in RS, 6/1/2023, Mezdra South-Zverino interstation",
+ "ubicacion_erail": "Mezdra South-Zverino interstation",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "pt-313",
+ "pais": "PT",
+ "erail_id": "PT-313",
+ "md_es": "md-es/PT/2007/RF_F2020_05_PT_313_12052007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070512",
+ "titulo": "Colisión de tren con ciclomotor en el paso a nivel 143,998 (Linha do Oeste), cerca de Martingança, Portugal",
+ "fecha_suceso": "2007-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Martingança",
+  "provincia": null,
+  "pk": "143,998",
+  "linea": "Linha do Oeste",
+  "texto": "Paso a nivel pasivo en el Pk 143,998 entre las estaciones de Martingança y Pataias, lugar de Paio de Cima, freguesia de Pataias, concelho de Alcobaça"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 12 de mayo de 2007 a las 17:30, el tren regional de pasajeros n.º 6458 con destino a Caldas da Rainha colisionó con un ciclomotor en el paso a nivel pasivo del Pk 143,998 de la Linha do Oeste, entre Martingança y Pataias. El ciclomotor entró en el PN de derecha a izquierda respecto al sentido de circulación del tren cuando este se aproximaba a 74 km/h. El maquinista accionó la buzina y aplicó el freno hasta máximo, deteniéndose el tren unos 345 m después del PN. El usuario del ciclomotor resultó herido leve y los dos miembros de la tripulación sufrieron lesiones leves. La circulación quedó interrumpida hasta las 18:18.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Informe factual cerrado sin análisis de causas ni recomendaciones, dado que no era accidente grave según el Decreto-Lei n.º 394/2007, existían lagunas en el expediente original del INTF/GISAF, había transcurrido demasiado tiempo y no se extraían enseñanzas de seguridad. El PN fue eliminado antes de 2012.",
+ "fecha": "2007-05-12",
+ "titulo_erail": "Level crossing accident, 12/05/2007, Level crossing located in a isolated area with few vehicles crossing (Portugal)",
+ "ubicacion_erail": "Level crossing located in a isolated area with few vehicles crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.6872389,
+ "lng": -8.9459799,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Martingança",
+ "estacion": "Martingança"
+}

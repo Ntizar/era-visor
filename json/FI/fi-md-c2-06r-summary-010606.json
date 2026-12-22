@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c2-06r-summary-010606",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2006/C2-06R-Summary-010606.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Tren de mercancías que penetra una barrera ferroviaria en Karjaa, Finlandia",
+ "fecha_suceso": "2006-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Karjaa",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía muerta al final de la cual se encontraba la barrera ferroviaria"
+ },
+ "entidades": [],
+ "resumen": "El 1 de junio de 2006 un tren de mercancías (tren 3046) colisionó con una barrera ferroviaria situada al final de una vía muerta en Karjaa, Finlandia. La locomotora descarriló como consecuencia del impacto, sufriendo daños tanto la locomotora como la barrera. El conductor se pasó una señal en posición de parada sin autorización, confundido por una comunicación inadecuada con el operador de control remoto.",
+ "causa_directa": "El conductor del tren 3046 se pasó una señal en posición de parada sin autorización. La comunicación inadecuada entre el maquinista y el operador de control remoto contribuyó de manera esencial: el operador concedió el permiso de pasar la señal a otro tren mientras conversaba con el conductor del tren 3046 sobre una avería en un baliz, y este último creyó erróneamente que la autorización se le había concedido a él.",
+ "causas_sistemicas": "Comunicación inadecuada entre el maquinista y el operador de control remoto; incumplimiento de los procedimientos de comunicación especificados en el Reglamento de señalización ferroviaria (Junaturvallisuussääntö, Jt).",
+ "recomendaciones": [
+  "La Junta de Investigación de Accidentes de Finlandia no formula nuevas recomendaciones de seguridad, pero subraya la importancia del cumplimiento de los procedimientos de comunicación según el Reglamento de señalización ferroviaria (Junaturvallisuussääntö, Jt)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

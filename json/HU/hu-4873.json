@@ -1,0 +1,43 @@
+{
+ "id": "hu-4873",
+ "pais": "HU",
+ "erail_id": "HU-4873",
+ "md_es": "md-es/HU/2015/HU 27.08.2015 2015-0895-5_Fertoboz.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0895-5",
+ "titulo": "Paso de señal en la estación de Fertőboz: tren regional rebasa señal en alto y corta aguja (Hungría)",
+ "fecha_suceso": "2015-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Fertőboz",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal ferroviaria n.º 8 de GySEV, entre Pinnye y Sopron",
+  "texto": "Estación de Fertőboz, vía n.º 1, señal de salida V1, desvío n.º 1"
+ },
+ "entidades": [
+  "Győr-Sopron-Ebenfurthi Vasút Zrt.",
+  "Magyar Államvasutak Zrt."
+ ],
+ "resumen": "El 27 de agosto de 2015, el tren regional de pasajeros n.º 9912 en la estación de Fertőboz (Hungría), tras un cruce con el tren n.º 9915, reanudó la marcha sin percibir que la señal de salida indicaba ¡Alto!. El maquinista aceleró a 80 km/h hasta que percibió la señal, frenó de emergencia pero rebasó la señal y cortó la aguja n.º 1 no dispuesta para el tren. No hubo lesiones personales ni daños significativos en el material rodante; el desvío sufrió daños menores.",
+ "causa_directa": "El maquinista, probablemente por distracción de la atención, no percibió la indicación ¡Alto! de la señal de salida antes de partir. El jefe de tren dio la señal «¡Listo para salir!» sin comprobar la señal, actuando como confirmación errónea para el maquinista.",
+ "causas_sistemicas": "Error humano basado en la acción (jefe de tren) y en la memoria a corto plazo (maquinista). El regulador de tráfico gestionaba dos estaciones en líneas distintas, lo que aumentaba la carga cognitiva y el riesgo de error. La manipulación individual de los desvíos en el enclavamiento retardaba la preparación de rutas. El regulador transmitió información innecesaria al maquinista que afectaba negativamente su concentración.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Comisión de Investigación decidió no emitir recomendación de seguridad formal, considerando que este tipo de hechos pueden evitarse cumpliendo las normas y con atención suficiente. En noviembre de 2015 la gestión de Fertőboz pasó al centro de regulación de Csorna, suprimiendo la tecnología de dos líneas.",
+ "fecha": "2015-08-27",
+ "titulo_erail": "Spad, 27-08-15, Fertoboz (Hungary)",
+ "ubicacion_erail": "Fertoboz",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6247237,
+ "lng": 16.6919878,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fertőboz",
+ "estacion": "Fertőboz"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "hu-6302",
+ "pais": "HU",
+ "erail_id": "HU-6302",
+ "md_es": "md-es/HU/2020/HU-6302 - 2020-0685-5_zj (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0600-5, 2020-0670-5, 2020-0685-5",
+ "titulo": "Descarrilamiento de vagones renovados en el Ferrocarril Forestal Estatal de Lillafüred (Miskolc–Lillafüred–Garadna)",
+ "fecha_suceso": "2020-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Miskolc – Lillafüred – Garadna",
+  "texto": "Ferrocarril Forestal Estatal de Lillafüred, ancho de vía 760 mm; tres descarrilamientos en dos emplazamientos (tramo 43 y tramo 77)"
+ },
+ "entidades": [
+  "Északerdő Zrt. Lillafüredi Állami Erdei Vasút Üzemigazgatóság (LÁEV)",
+  "Magyar Államvasutak Zrt. (MÁV)",
+  "Tornádó International Jármű és Gépgyártó Kft.",
+  "Kelet-Út Építőipari Beruházó és Szállítmányozó Kft.",
+  "Sedulitas Szorgalom Bt."
+ ],
+ "resumen": "El 24 de junio, el 10 de julio y el 14 de julio de 2020, los vagones de pasajeros 012 y 301 descarrilaron en tres ocasiones en la línea Miskolc–Lillafüred–Garadna del Ferrocarril Forestal Estatal de Lillafüred. Los vagones habían sido sometidos a una renovación completa poco antes por Tornádó International Jármű és Gépgyártó Kft. La causa inmediata fue que las ruedas renovadas eran más sensibles a los defectos de la vía, con raíles gastados y ásperos. En el vagón 012 la rotación del bogie estaba obstaculizada y era sensible a la distorsión plana de la vía; en el vagón 301 el acoplamiento quedó enganchado con el del vagón vecino debido a la modificación estructural durante la renovación. No se produjeron lesiones personales.",
+ "causa_directa": "Las ruedas renovadas eran de por sí más sensibles a los defectos de la vía, los raíles se habían gastado hasta quedar ásperos (gran fricción). En el vagón 012 la rotación del bogie estaba obstaculizada y el vagón era sensible a la distorsión plana existente en la vía; en el vagón 301 su acoplamiento quedó enganchado con el del vagón vecino debido a la modificación de su estructura durante la renovación.",
+ "causas_sistemicas": "La organización de la renovación, en la que se procedió a la renovación de muchos vehículos a la vez en un único proyecto; la ausencia de normas y prescripciones adecuadas al sistema ferroviario y la aplicación de normas inadecuadas; la falta de una solución para la supervisión de la vía y de los vehículos en la empresa ferroviaria; la falta de dirección del proyecto de renovación.",
+ "recomendaciones": [
+  "Recomendaciones de seguridad sobre la estructura del acoplamiento emitidas durante la investigación",
+  "Recomendaciones de seguridad sobre las decisiones de ingeniería del proceso de renovación emitidas durante la investigación"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-14",
+ "titulo_erail": "Train derailment, 14-07-20, Papírgyár - Puskaporos (Hungary)",
+ "ubicacion_erail": "Papírgyár - Puskaporos",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

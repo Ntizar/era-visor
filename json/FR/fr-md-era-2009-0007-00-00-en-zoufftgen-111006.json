@@ -1,0 +1,38 @@
+{
+ "id": "fr-md-era-2009-0007-00-00-en-zoufftgen-111006",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2006/ERA-2009-0007-00-00-EN-Zoufftgen_111006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-013",
+ "titulo": "Colisión de trenes en la frontera franco-luxemburguesa en Zoufftgen (Mosela)",
+ "fecha_suceso": "2006-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Zoufftgen",
+  "provincia": "Mosela",
+  "pk": null,
+  "linea": "Thionville – Bettembourg",
+  "texto": "Frontera franco-luxemburguesa, cerca de Zoufftgen (Mosela), en la vía 1 entre Bettembourg y Thionville"
+ },
+ "entidades": [
+  "CFL",
+  "SNCF/RFF"
+ ],
+ "resumen": "El 11 de octubre de 2006 se produjo una colisión entre dos trenes en la frontera franco-luxemburguesa en Zoufftgen (Mosela). Un tren de mercancías (RET 837617) circuló por vía incorrecta más allá del punto de mínima seguridad fija (MFS) de Bettembourg sin detenerse, tras no poder establecerse la señal en «proceder» debido a una avería. El controlador de tráfico emitió una Orden Escrita A1 autorizando al maquinista a atravesar el MFS, pero el tren continuó hacia Thionville sin protección adecuada. La colisión ocurrió a las 11h44', cuando el tren de mercancías chocó con otro tren en el tramo fronterizo.",
+ "causa_directa": "El tren de mercancías RET 837617 atravesó el punto de mínima seguridad fija (MFS) en posición de detención tras recibir una Orden Escrita A1, circulando por vía incorrecta hacia Thionville sin la debida protección, y colisionó con otro tren en el tramo fronterizo de Zoufftgen.",
+ "causas_sistemicas": "Avería en el sistema WWFE (circulación en vía equivocada) que impidió poner la señal en «proceder»; deficiencias en los procedimientos de comunicación entre los puestos de control de Bettembourg (Luxemburgo) y Thionville (Francia); problemas en la radio tren-tierra que dificultaron la coordinación; fallos en los procedimientos de regulación y verificación entre ambos países; insuficiente experiencia del personal de explotación ante esta situación de emergencia.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "es-4824",
+ "pais": "ES",
+ "erail_id": "ES-4824",
+ "md_es": "md-es/ES/2015/ES 22.05.2015 160628-150522-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2015",
+ "titulo": "Conato de colisión en la estación de Vicálvaro (Madrid) por rebase indebido de señal de salida B107-3",
+ "fecha_suceso": "2015-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Vicálvaro",
+  "provincia": "Madrid",
+  "pk": "10+797",
+  "linea": "930 Madrid Atocha Cercanías - San Fernando de Henares",
+  "texto": "Señal de salida B107-3, tramo Vicálvaro-Vallecas Ind., vía 3"
+ },
+ "entidades": [
+  "Continental Rail",
+  "Tracción Rail",
+  "ADIF"
+ ],
+ "resumen": "El 22 de mayo de 2015 a las 21:26 h en la estación de Vicálvaro (Madrid), la locomotora aislada VK153 de Continental Rail rebasó indebidamente la señal de salida B107-3 que se encontraba en indicación de parada, produciéndose un conato de colisión con el tren 97131 de Tracción Rail que ya había superado dicha señal. El maquinista no advirtió a tiempo la señal en parada debido a la mayor aceleración de la locomotora aislada respecto a los trenes cargados que habitualmente conducía por ese itinerario. Se activó el freno de emergencia ASFA pero la locomotora recorrió 80 metros tras rebasar la baliza antes de detenerse. No hubo víctimas ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción de la locomotora aislada VK153 por falta de atención, dando lugar al rebase indebido de la señal de salida B107-3 en indicación de parada y al consecuente incumplimiento reglamentario. Como causa coadyuvante, el maquinista no tuvo en cuenta la diferencia de aceleración entre una locomotora aislada y un tren de mercancías cargado.",
+ "causas_sistemicas": "No se constató que en los cursos de reciclaje a maquinistas se insistiera sobre el diferente comportamiento del material móvil en lo relativo a su aceleración y frenado. Tampoco se constató la existencia dentro del SGS de Continental Rail de un procedimiento para la suspensión, revocación y recuperación de habilitaciones tras un fallo humano.",
+ "recomendaciones": [
+  "28/2015-1 (Destinatario: AESF / Implementador: Continental Rail): Que en los cursos de reciclaje a maquinistas se insista sobre el diferente comportamiento del material móvil en lo relativo a su aceleración y frenado en las distintas circunstancias en las que éste puede circular.",
+  "28/2015-2 (Destinatario: AESF / Implementador: Continental Rail): Que se elabore e incluya dentro del SGS de Continental Rail un procedimiento que establezca unos criterios generales para la suspensión, revocación y recuperación de las habilitaciones, tras un fallo humano en función de la gravedad de éste."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-22",
+ "titulo_erail": "Spad, 22-05-15, Vicálvaro station (Coslada) (Spain)",
+ "ubicacion_erail": "Vicálvaro station (Coslada)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

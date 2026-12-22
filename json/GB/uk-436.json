@@ -1,0 +1,53 @@
+{
+ "id": "uk-436",
+ "pais": "GB",
+ "erail_id": "UK-436",
+ "md_es": "md-es/UK/2008/0905021_R122009_Containers_01032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "12/2009",
+ "titulo": "Desprendimiento de contenedores de vagones de mercancías cerca de Cheddington y Hardendale, 1 de marzo de 2008",
+ "fecha_suceso": "2008-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "West Coast Main Line (WCML)",
+  "texto": "Dos incidentes separados: uno cerca de Cheddington, cerca de Leighton Buzzard, en la vía rápida de bajada (Down Fast line); otro junto a Hardendale Quarry, entre Tebay y Penrith, en la vía de bajada"
+ },
+ "entidades": [
+  "Network Rail",
+  "Directiva de Seguridad Ferroviaria 2004/49/EC",
+  "Office of Rail Regulation",
+  "RAIB",
+  "HMRI"
+ ],
+ "resumen": "El 1 de marzo de 2008, dos trenes de mercancías que circulaban por la West Coast Main Line a unos 75 mph sufrieron el desprendimiento de contenedores vacíos arrancados por vientos transversales fuertes. En Cheddington, dos contenedores vacíos fueron arrancados del tren 4E90 (Isle of Grain a Doncaster), compuesto por una locomotora Clase 56 y 20 vagones planos FEA-B. En Hardendale, cinco contenedores vacíos fueron arrancados del tren 4S83 (Tilbury a Coatbridge), con dos locomotoras Clase 86 y 20 vagones planos mixtos, incluidos diez FEA-B. Los contenedores desprendidos bloquearon las vías y causaron daños en el equipo de línea aérea y en la vía, sin heridos.",
+ "causa_directa": "El vuelco y desprendimiento de los contenedores vacíos y sin sujeción de sus vagones, debido a las fuerzas aerodinámicas resultantes de la combinación de vientos transversales fuertes y velocidades del tren.",
+ "causas_sistemicas": "Pérdida de concienciación y comprensión de la industria ferroviaria del Reino Unido sobre los requisitos de diseño, funcionamiento y mantenimiento de los espigones UIC; falta de consideración en el proceso de certificación de vehículos de elementos críticos para la seguridad no diseñados según los Estándares de Grupo Ferroviario; falta de un Estándar de Grupo Ferroviario (RGS) de diseño obligatorio relacionado con dispositivos de retención de carga; el fabricante no comprendió la función y principios de los espigones UIC; los operadores asumieron que los espigones cumplían la UIC 571-4 sin verificación propia.",
+ "recomendaciones": [
+  "Para los operadores de mercancías: revisar las velocidades de viento umbral en la NIR 2350 para tener en cuenta la topografía, pesos mínimos de contenedores, tamaños y diseño de vagones",
+  "Para los operadores de mercancías: comprobar los vagones equipados con espigones para asegurar el cumplimiento de la UIC 571-4 e identificar los vagones no conformes",
+  "Para los operadores de mercancías: desarrollar e implementar soluciones a largo plazo para retener los contenedores en los vagones identificados como no conformes",
+  "Para los operadores de mercancías: revisar los manuales de mantenimiento con respecto a los espigones y, cuando sea necesario, introducir comprobaciones periódicas de conformidad con la UIC 571-4",
+  "Para los operadores de mercancías: revisar el estado de cumplimiento de los vagones FEA-B con respecto al vuelco en condiciones ventosas frente al Estándar de Grupo Ferroviario GM/RT2142 y, cuando sea necesario, modificar sus operaciones",
+  "Para la Office of Rail Regulation: formular una propuesta a la European Rail Agency para aclarar la sección sobre espigones en el TSI de vagones de mercancías"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-03-01",
+ "titulo_erail": "Other, 01/03/2008, First incident occurred at Cheddington, between Hemel Hempstead and Leighton Buzzard, Bedfordshire. Second incident occurred adjacent to Hardendale Quarry, between Tebay and Penrith, in Cumbria. (United Kingdom)",
+ "ubicacion_erail": "First incident occurred at Cheddington, between Hemel Hempstead and Leighton Buzzard, Bedfordshire. Second incident occurred adjacent to Hardendale Quarry, between Tebay and Penrith, in Cumbria.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8582953,
+ "lng": -0.6620698,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cheddington",
+ "estacion": "Cheddington"
+}

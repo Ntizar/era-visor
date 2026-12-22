@@ -1,0 +1,42 @@
+{
+ "id": "at-0299",
+ "pais": "AT",
+ "erail_id": "AT-0299",
+ "md_es": "md-es/AT/2012/20130927_SUB_SCH_EUB_795.322_2012_28092012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.322-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento de un tren de pasajeros en una estación de Austria el 28 de septiembre de 2012",
+ "fecha_suceso": "2012-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "IM-Bf",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación IM-Bf, aguja 159, señal de salida AS «O 102»"
+ },
+ "entidades": [
+  "Bundesanstalt für Verkehr"
+ ],
+ "resumen": "Un tren de pasajeros (tren P) descarrilló en la estación IM-Bf el 28 de septiembre de 2012 a las 05:46 h. El descarrilamiento se produjo tras autorizar la marcha del tren mediante la activación de una señal sustitutiva en la señal de salida AS «O 102» sin una comprobación y aseguramiento suficientes del itinerario. Inmediatamente antes de que el tren pasara por la aguja 159, se detectó que esta aún se encontraba en posición desviada, pero el cambio de posición no fue suficiente para evitar el descarrilamiento. La instalación local de seguridad estaba disponible solo de forma limitada debido a una avería técnica existente desde hacía más de 16 horas.",
+ "causa_directa": "La coincidencia de la autorización de la marcha del tren P mediante la activación de la señal sustitutiva en el AS «O 102» sin una comprobación y aseguramiento suficientes del itinerario, junto con el cambio de posición de una aguja inmediatamente antes de ser cruzada por el tren P al detectar la posición incorrecta.",
+ "causas_sistemicas": "La instalación local de seguridad estaba disponible solo de forma limitada debido a una avería técnica que existía desde hacía más de 16 horas sin subsanarse completamente. Para la gestión de los movimientos de trenes debió aplicarse un procedimiento operativo y técnico de seguridad especial. La estación IM-Bf se clasificaba como de «alta carga» para el personal encargado de la gestión operativa.",
+ "recomendaciones": [
+  "A-2012/090 (dirigida a NSA): Comprobación de la gestión operativa en el IM-Bf por la Autoridad ferroviaria superior en el BMVIT. Recomendación urgente emitida el 08/10/2012, sigue vigente.",
+  "Dirigida a IM: Garantizar que la reparación de la avería de una instalación técnica de seguridad se lleve a cabo sin demora.",
+  "A-2013/059 (dirigida a IM): Los procedimientos operativos y técnicos de seguridad existentes para la continuación del servicio cuando se produce una avería en instalaciones técnicas de seguridad deben revisarse y, si es necesario, adaptarse a nuevos hallazgos.",
+  "A-2013/060 (dirigida a IM): Debe examinarse la posibilidad de crear una asignación inequívoca de una acción obligatoria de conteo a las respectivas instalaciones técnicas de seguridad en las impresoras de contadores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-09-28",
+ "titulo_erail": "Train derailment, 28/09/2012, Station in Austria (Austria)",
+ "ubicacion_erail": "Station in Austria",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

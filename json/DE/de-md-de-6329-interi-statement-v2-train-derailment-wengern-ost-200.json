@@ -1,0 +1,37 @@
+{
+ "id": "de-md-de-6329-interi-statement-v2-train-derailment-wengern-ost-200",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-6329 Interi Statement V2 train derailment Wengern Ost 200520.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-05/007-3323",
+ "titulo": "Descarrilamiento de un vagón del tren de mercancías DGS 43982 en la estación de Wengern Ost",
+ "fecha_suceso": "2020-05-20",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Estación de Wengern Ost",
+  "provincia": null,
+  "pk": "67,54",
+  "linea": "2400",
+  "texto": "PK 67,54, estación de Wengern Ost, trayecto Passau a Bochum-Langendreer"
+ },
+ "entidades": [],
+ "resumen": "El 20.05.2020 hacia las 16:46 h descarriló un vagón del tren de mercancías DGS 43982 en su trayecto de Passau a Bochum-Langendreer en la estación de Wengern Ost en el PK 67,54. No hubo personas heridas ni fallecidas, pero se produjeron daños materiales en el material rodante y en la infraestructura. La investigación se encuentra en fase de análisis de los hechos.",
+ "causa_directa": "El descarrilamiento se debió al corte del muñón del eje provocado por el sobrecalentamiento de un rodamiento de bogíe, con la consiguiente pérdida de capacidad de retención en la vía. Posiblemente un error de montaje fue la causa de la avería del rodamiento.",
+ "causas_sistemicas": "Posible error de montaje en el rodamiento de bogíe del fabricante Tatravagónka Poprad que pudo afectar a otros rodamientos del mismo fabricante.",
+ "recomendaciones": [
+  "Se recomienda identificar posiblemente afectados rodamientos de bogíe del fabricante Tatravagónka Poprad para rastrear las cadenas de suministro e informar a las empresas de transporte ferroviario y a los titulares de material rodante sobre un posible riesgo existente. (Destinatarios: fabricante de material rodante, titular de material rodante y empresas de transporte ferroviario)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-05-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

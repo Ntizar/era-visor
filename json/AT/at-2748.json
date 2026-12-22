@@ -1,0 +1,45 @@
+{
+ "id": "at-2748",
+ "pais": "AT",
+ "erail_id": "AT-2748",
+ "md_es": "md-es/AT/2012/20130919_SUB_SCH_EUB_795.330_2012_09122012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.330-IV/BAV/UUB/SCH/2012",
+ "titulo": "Avería en las puertas exteriores de un tren de viajeros en el túnel Stierschweiffeld el 9 de diciembre de 2012",
+ "fecha_suceso": "2012-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "línea de alta velocidad en Austria",
+  "texto": "Túnel Stierschweiffeld"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "Durante el cruce de dos trenes (Tren 1 a 200 km/h y Tren 2-HST a 230 km/h) en el túnel Stierschweiffeld, la onda de presión generada provocó que dos puertas laterales de acceso del Tren 1 se desplazaran fuera de sus cierres auxiliares inferiores con cuñas de cierre, quedando una separación de aprox. 2 cm en el borde inferior. Los vehículos del Tren 1 habían sido modificados previamente sustituyendo ganchos de retención por cuñas de cierre para reducir fluctuaciones de presión en el compartimento de pasajeros. El incidente no causó heridos ni daños materiales significativos.",
+ "causa_directa": "Los cierres adicionales de las puertas laterales de acceso en los vehículos del Tren 1 fueron modificados durante 2012 de ganchos de retención a cuñas de cierre para reducir las fluctuaciones de presión en el compartimento de pasajeros. Debido a golpes de presión durante un cruce de trenes (Tren 1 a 200 km/h y Tren 2-HST a 230 km/h) en el túnel, las puertas con cuñas de cierre se desplazaron de su posición de reposo.",
+ "causas_sistemicas": "La modificación de los cierres de las puertas no fue acompañada de una evaluación completa del impacto en la seguridad ante cargas de presión dinámicas. La designación de la función de aptitud para la presión no está regulada normativamente de forma obligatoria para vehículos ETI.",
+ "recomendaciones": [
+  "A-2013/061 (VK/RU): Garantizar que los vehículos del Tren 1 cumplan las disposiciones de la ETI HS RST y las normativas vigentes (EN), incluyendo aptitud para circular por líneas con alta proporción de túneles.",
+  "A-2013/062 (VK/RU): Garantizar que los vehículos del Tren 1 soporten sin perjuicio un cruce con vehículos que superan el gálibo reglamentario.",
+  "A-2013/063 (bmvit): Comprobar si los vehículos que no han sido objeto de un procedimiento de homologación en Austria deben someterse a una revisión oficial y verificación de compatibilidad de red adecuada a su uso.",
+  "12.4/A-2013/064 (bmvit/IM): Comprobar si en tráfico mixto en líneas de alta velocidad el IM debe establecer requisitos adicionales a la ETI sobre la aptitud para la presión de los vehículos.",
+  "A-2013/065 (bmvit): Comprobar si las especificaciones para el mantenimiento ante cambios en el concepto de uso de los vehículos deben adaptarse.",
+  "A-2013/066 (RU): Comprobar si la designación de la función de aptitud para la presión debe regularse normativamente.",
+  "A-2013/067 (RU): Comprobar si en el RIC, Anexo 2, bajo el código de país 81 deben establecerse condiciones especiales para la aptitud para la presión de vehículos en líneas rápidas con alta proporción de túneles."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-12-09",
+ "titulo_erail": "Other event, 09/12/2012, A station in Austria (Austria)",
+ "ubicacion_erail": "A station in Austria",
+ "n_recomendaciones_erail": 14,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

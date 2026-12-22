@@ -1,0 +1,49 @@
+{
+ "id": "uk-172",
+ "pais": "GB",
+ "erail_id": "UK-172",
+ "md_es": "md-es/UK/2005/060323_R022006_Watford_Junction_Yard_web_28102005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2006",
+ "titulo": "Descarrilamiento de una unidad múltiple eléctrica en las vías de maniobra de Watford Junction, 28 de octubre de 2005",
+ "fecha_suceso": "2005-10-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Watford Junction",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ramal de Watford Junction a St Albans Abbey",
+  "texto": "Vías de maniobra de Watford Junction, puntos que conectan la vía de estacionamiento n.º 1 con la línea de ramal hacia St Albans Abbey"
+ },
+ "entidades": [
+  "Silverlink",
+  "Network Rail",
+  "English Welsh & Scottish Railway (EWS)"
+ ],
+ "resumen": "Una unidad múltiple eléctrica de 4 coches clase 321 (n.º 321347), desplazándose como tren vacío sin viajeros desde la vía de estacionamiento n.º 1 hacia el ramal de St Albans Abbey, se descarriló en las vías de maniobra de Watford Junction a las 05:30 del 28 de octubre de 2005. El Gestor de Estación de Servicio (DSM) accionó la palanca de las agujas mientras el segundo vehículo del tren aún las cruzaba, provocando que los bogies traseros se desviasen a la vía lateral n.º 1 y el cuarto bogie descarrilara. No hubo heridos; los daños se limitaron al bogie descarrilado y a deformación lateral de la vía, reparándose esta para reabrir el ramal a las 16:00 del mismo día.",
+ "causa_directa": "El DSM cambió la configuración de las agujas bajo el segundo vehículo del tren en movimiento, lo que provocó que el cuarto bogie descarrilara en el cruce de las agujas.",
+ "causas_sistemicas": "Comprensión inadecuada por parte del personal de Silverlink del funcionamiento del circuito de vía ZA y de la luz indicadora 'F' del cuadro de mando local; ausencia de instrucciones escritas adecuadas para la operación del cuadro de mando local; ausencia de cualquier mecanismo de bloqueo que impidiera el movimiento de las agujas durante el paso de un tren; formación no documentada formalmente que no cumplía el Código de Prácticas GO/RC3560 del Rail Safety and Standards Board.",
+ "recomendaciones": [
+  "La dirección de Silverlink debe adoptar medidas inmediatas para asegurar que el personal que gestiona y opera el cuadro de mando local del patio de Watford tenga pleno conocimiento de la presencia, el propósito y el efecto de la luz indicadora y del circuito de vía ZA.",
+  "Silverlink debe emitir instrucciones inmediatamente para que los operadores se mantengan alejados del cuadro de mando local del patio de Watford y observen la finalización de un movimiento sobre las agujas antes de regresar al cuadro para maniobrar las agujas o devolver la liberación.",
+  "Tan pronto como sea práctico, Network Rail debe emitir instrucciones escritas para la operación del cuadro de mando local del patio de Watford, en coordinación con las TOC correspondientes, especificando e implementando la evaluación de competencia aplicable a todo el personal implicado.",
+  "A más largo plazo, Network Rail debería considerar la posibilidad de instalar un mecanismo de bloqueo en las agujas del cuadro de mando local del patio de Watford cuando se realicen modificaciones en el patio o en la señalización de la zona."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-10-28",
+ "titulo_erail": "Train derailment, 28/10/2005, Watford (United Kingdom)",
+ "ubicacion_erail": "Watford",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6639058,
+ "lng": -0.3962618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Watford Junction",
+ "estacion": "Watford Junction"
+}

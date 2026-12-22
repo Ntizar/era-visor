@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-151211-260612-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-151211-260612-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0062/2011",
+ "titulo": "Descarrilamiento de tren de cercanías a la entrada de Valencia Sant Isidre por barrón soporte ASFA desprendido",
+ "fecha_suceso": "2011-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Valencia Sant Isidre",
+  "provincia": "Valencia",
+  "pk": "84+565",
+  "linea": "310 Aranjuez – Valencia Estació del Nord",
+  "texto": "Plena vía, tramo Buñol – Valencia Sant Isidre, a la entrada de la estación de Valencia Sant Isidre, entre las señales E2 y R2"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Integria"
+ ],
+ "resumen": "El 15 de diciembre de 2011 a las 07:52, el tren de cercanías 24406 de Renfe Operadora descarrilló a la entrada de la estación de Valencia Sant Isidre al arrollar el barrón soporte del captador ASFA que se había desprendido previamente del tren 24403. El origen del suceso se remonta a un golpe sufrido por el tren 24404 contra la baliza de la señal 743, que dañó el captador ASFA y dejó el soporte en condiciones deficientes. Al no detectarse adecuadamente la anomalía, el vehículo continuó circulando y perdió el barrón en plena vía. El tren 24406 recorrió 84 metros descarrilado hasta detenerse entre las señales E2 y R2. No hubo heridos.",
+ "causa_directa": "Fallo técnico del material rodante: desprenderse en plena vía el barrón soporte del captador ASFA del automotor 592069 del tren 24403, produciendo el descarrilamiento del tren 24406 que circulaba a continuación.",
+ "causas_sistemicas": "Las bases del soporte del barrón presentaban fisuras previas con marcas de oxidación y fatiga. La inspección del plan de mantenimiento (IM3) con periodicidad de 300.000-350.000 km resultó insuficiente para detectar el deterioro del soporte. Además, tras la pérdida del captador ASFA en el tren 24404, la inspección en estación no detectó que el barrón seguía mal nivelado, permitiendo la salida del vehículo con defecto.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

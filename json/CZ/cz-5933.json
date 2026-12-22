@@ -1,0 +1,43 @@
+{
+ "id": "cz-5933",
+ "pais": "CZ",
+ "erail_id": "CZ-5933",
+ "md_es": "md-es/CZ/2019/CZ-5933 - Praha Smichov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-812/2019/DI",
+ "titulo": "Circulación no autorizada del tren Sv 1042 más allá de la señal de entrada 2L en la estación de ferrocarril Praha-Smíchov",
+ "fecha_suceso": "2019-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Praha-Smíchov",
+  "provincia": null,
+  "pk": "4,167",
+  "linea": "Praha hl. n. – Praha-Smíchov",
+  "texto": "Señal de entrada 2L en el pk 4,167, vía ferroviaria categoría nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "RegioJet, a. s."
+ ],
+ "resumen": "El tren Sv 1042, conducido por un maquinista en formación, superó de forma no autorizada la señal de entrada 2L de la estación Praha-Smíchov con indicación «Alto», entrando en la vía establecida para el tren de servicio Služ 171181. El maquinista en formación no detectó la señal y solo reaccionó 16 segundos y 187 metros después, al ver el tren Služ 171181 circulando en sentido contrario. El conductor del tren de servicio detuvo su tren e inició movimiento inverso, evitando consecuencias graves; los trenes quedaron a 39 metros de distancia. No hubo fallecidos ni heridos.",
+ "causa_directa": "No detección de la indicación «Alto» de la señal de entrada de la estación de ferrocarril Praha-Smíchov por parte del maquinista en formación, es decir, del maquinista del tren Sv 1042.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal. Priorización de actividades no relacionadas con la conducción sobre el seguimiento de la vía por parte del maquinista instructor. Desconocimiento de las condiciones locales por parte del maquinista en formación. Deficiencias en el sistema de garantía de seguridad de RegioJet respecto a la supervisión del maquinista en formación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad dado que la vía está incluida en el plan nacional de implantación de ERTMS. Se señala la ausencia en las normas de SŽDC de una instrucción equivalente al art. 53 de SŽDC (ČD) Z11 sobre la obligación de utilizar la función de Parada general en caso de amenaza inminente cuando la red GSM-R es la conexión básica.",
+ "fecha": "2019-03-02",
+ "titulo_erail": "Spad, 02-03-19, Praha-Smíchov station (Czech Republic)",
+ "ubicacion_erail": "Praha-Smíchov station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0609745,
+ "lng": 14.4079933,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Smíchov",
+ "estacion": "Praha-Smíchov"
+}

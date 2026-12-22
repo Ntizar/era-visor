@@ -1,0 +1,41 @@
+{
+ "id": "pt-75",
+ "pais": "PT",
+ "erail_id": "PT-75",
+ "md_es": "md-es/PT/2006/PT-75 - F_RF_202202_Colhida_trabalhador_Cacela_20060711 (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060711",
+ "titulo": "Atropello mortal de un trabajador por el tren de pasajeros n.º 5705 en el PK 387,264 de la Línea del Algarve",
+ "fecha_suceso": "2006-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Estación de Cacela",
+  "provincia": null,
+  "pk": "387,264",
+  "linea": "Linha do Algarve",
+  "texto": "Curva ligera a la derecha entre la estación de Cacela y el apeadero de Castro Marim, junto a las instalaciones del antiguo apeadero de Aroeira (desactivado), vía única"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 5705, que circulaba de Faro a Vila Real de Santo António a unos 87 km/h, atropelló mortalmente a un trabajador de una empresa subcontratada por el gestor de infraestructura que realizaba trabajos de control de vegetación. El trabajador caminaba junto a la vía, de espaldas al tren, tras depositar la motosserra, en dirección al apeadero desactivado de Aroeira. A pesar de que el supervisor del GI le gritó para que se apartara al ver aproximarse el tren, el accidente fue inevitable. El maquinista accionó el freno de emergencia y el tren se detuvo en el PK 387,600; el trabajador falleció en el lugar.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Que en todos los trabajos realizados en zona donde se invada el gálibo cinemático se implementen barreras físicas fácilmente desmontables y portátiles que puedan seguir la dinámica de los trabajos (propuesta de la CI)",
+  "Uso del sistema de anuncio y aviso manual definido en la norma IET 77, especialmente en lugares de visibilidad reducida (propuesta de la CI)"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El proceso de investigación fue abierto inicialmente por el INTF y posteriormente transferido al GPIAAF. Dadas las lagunas en la evidencia, el tiempo transcurrido y la imposibilidad de extraer lecciones de seguridad adicionales, GPIAAF decidió cerrar el expediente con la publicación de este informe factual sin análisis ni conclusiones sobre causas. La circulación entre Cacela y Vila Real de Santo António quedó suspendida entre las 11:19 y las 12:27, penalizándose 12 trenes con un retraso acumulativo de 5 horas y 21 minutos.",
+ "fecha": "2006-07-11",
+ "titulo_erail": "Accident to persons caused by RS in motion, 11/07/2006, between Cacela\nstation and Castro Marim station (Portugal)",
+ "ubicacion_erail": "between Cacela\nstation and Castro Marim station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-131029-r212013-saxilby-04122012",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/131029_R212013_Saxilby_04122012.md",
+ "modelo": "qwen4-max",
+ "expediente": "21/2013",
+ "titulo": "Arrollamiento mortal de un trabajador de vía (COSS) por un tren en Saxilby, cerca de Lincoln",
+ "fecha_suceso": "2012-12-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Saxilby",
+  "provincia": "Lincoln",
+  "pk": null,
+  "linea": "Lincoln–Gainsborough Lea Road (Great Northern/Great Eastern)",
+  "texto": "Espacio entre la vía ascendente y descendente («seis pies») junto al paso superior de Sykes Lane (puente 68), a unas ocho millas de Lincoln y de Gainsborough; el accidente ocurrió en la zona de la cuadrilla situada en 90 millas 02 cadenas de la vía descendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "SkyBlue Solutions",
+  "Carillion Construction Limited",
+  "Amey Colas",
+  "Northern Rail"
+ ],
+ "resumen": "A las 13:50 del martes 4 de diciembre de 2012, el tren 2P67, servicio de Northern Rail de las 11:19 de Scunthorpe a Lincoln (vía Sheffield), formado por una unidad diésel Clase 142 de dos coches, atropelló y causó lesiones mortales al trabajador de vía Sr. Scott Dobson en Saxilby, cerca de Lincoln. El fallecido desempeñaba funciones de Responsable de Seguridad del Emplazamiento (COSS) en trabajos de corrección de defectos de vía con martillos alternativos de gasolina, realizados en una de las dos vías, cerrada al tráfico mediante bloqueo de línea, mientras la vía adyacente permanecía abierta con velocidad máxima de 50 mph (80 km/h). La investigación determinó que el COSS retrocedió y se situó en el camino del tren cuando este pasaba por el emplazamiento de trabajo, sin haber implantado un sistema de trabajo seguro para la tarea que se realizaba en ese momento. Ninguno de los demás trabajadores cuestionó la ausencia de sistema seguro ni su presencia en zona insegura, y el COSS se distrajo y no vio ni oyó el tren que se aproximaba.",
+ "causa_directa": "El COSS retrocedió y se puso en el camino del tren que circulaba por la vía adyacente abierta al tráfico, al no haber implantado un sistema de trabajo seguro para la tarea que se estaba realizando y al distraerse, sin ver ni oír el tren que se aproximaba.",
+ "causas_sistemicas": "Ninguno de los demás trabajadores del emplazamiento cuestionó la ausencia de un sistema de trabajo seguro ni las acciones del COSS, que trabajaba dentro de una zona insegura; no se adoptó ninguna acción eficaz tras la implicación del COSS en otros dos incidentes de seguridad en los dos meses previos; SkyBlue, la agencia que lo contrataba, no le había realizado una revisión formal de desempeño eficaz; y las deficiencias y omisiones en los sistemas de gestión de SkyBlue no habían sido identificadas por su empresa matriz, Carillion.",
+ "recomendaciones": [
+  "A Network Rail: sobre el uso de personal de agencia en puestos de liderazgo en materia de seguridad",
+  "A Network Rail: medidas para abordar el riesgo derivado del uso de personal de agencia en cualquier función que implique trabajar en y alrededor de la vía",
+  "A Network Rail: revisión de sus procesos para entrevistar a testigos tras incidentes y accidentes graves, teniendo en cuenta el trauma sufrido",
+  "A Carillion en conjunto con SkyBlue: revisar la eficacia de los cambios realizados en los arreglos de gestión de seguridad tras el accidente de Saxilby"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El RAIB observó que los procesos empleados por la industria ferroviaria en su propia investigación del accidente pueden haber tenido en cuenta de forma insuficiente el trauma de algunos testigos por su proximidad al accidente. El diseño y estado de la señalización y las acciones de los señaleros, así como el estado del tren, no tuvieron relación con el accidente.",
+ "fecha": "2012-12-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.2673216,
+ "lng": -0.6646421,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saxilby",
+ "estacion": "Saxilby"
+}

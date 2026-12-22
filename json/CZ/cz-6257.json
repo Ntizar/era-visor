@@ -1,0 +1,50 @@
+{
+ "id": "cz-6257",
+ "pais": "CZ",
+ "erail_id": "CZ-6257",
+ "md_es": "md-es/CZ/2020/CZ-6257_Nyrany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1259/2020/DI",
+ "titulo": "Colisión del tren regional de pasajeros Os 27413 con un automóvil en el paso a nivel P647 entre Heřmanova Huť y Nýřany",
+ "fecha_suceso": "2020-04-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nýřany",
+  "provincia": null,
+  "pk": "1,856",
+  "linea": "Nýřany – Heřmanova Huť",
+  "texto": "Paso a nivel P647, pk 1,856, vía férrea categoría regional entre el puesto de tráfico D3 Heřmanova Huť y la estación de Nýřany"
+ },
+ "entidades": [
+  "Správa železnic, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 27 de abril de 2020 a las 9:10 h, el tren regional de pasajeros Os 27413 colisionó con un automóvil en el paso a nivel P647, situado entre el puesto de tráfico D3 Heřmanova Huť y la estación de Nýřany. El conductor del automóvil no reaccionó ni al tren que se aproximaba ni a las repetidas señales sonoras de advertencia emitidas por el maquinista, entrando de forma no autorizada en el paso a nivel. El resultado fue de 4 fallecidos y 1 herido, con daños totales de 776 200 CZK. El paso a nivel estaba protegido únicamente mediante una cruz de advertencia, sin barreras ni señalización luminosa.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel P647 en el momento en que se aproximaba el tren Os 27413. El conductor del automóvil no actuó con especial precaución y no se cercioró de si podía cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": "No se detectó ninguna causa sistémica derivada del marco legal ni del uso del sistema de garantía de la seguridad.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario (Správa železnic): garantizar que en reconstrucciones y modernizaciones de líneas y pasos a nivel, incluido el P647, solo se proyecte e instale equipamiento de seguridad luminoso complementado con barreras.",
+  "Al Organismo Ferroviario: dotar de inmediato la señalización vial en el paso a nivel P647 de un fondo retrorreflectante amarillo-verde.",
+  "Al Organismo Ferroviario: garantizar que los campos cultivados adyacentes al paso a nivel P647 no estén sembrados con cultivos que restrinjan la visibilidad hacia la vía en ningún cuadrante.",
+  "Al Ayuntamiento de Nýřany (autoridad de carreteras clase III): dotar de fondo retrorreflectante amarillo-verde las señales verticales A 31a, A 31b y A 31c situadas antes del paso a nivel P647 en ambos sentidos.",
+  "Al Ayuntamiento de Nýřany: añadir señalización horizontal V18 «Freno psicológico óptico» en la carretera clase III nº 2034 en ambos sentidos antes del paso a nivel P647.",
+  "Al Ayuntamiento de Nýřany: añadir señalización horizontal V15 «Texto en la calzada» – A 32a «Cruz de advertencia para paso a nivel de vía única», con posible complemento V15 – A30 «Paso a nivel sin barreras», en ambos sentidos antes del paso a nivel P647."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-04-27",
+ "titulo_erail": "Level crossing accident, 27-04-20, open line between Hermanova Hut operating control point and Nýrany station (Czech Republic)",
+ "ubicacion_erail": "open line between Hermanova Hut operating control point and Nýrany station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7149484,
+ "lng": 13.2094867,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nýřany",
+ "estacion": "Nýřany"
+}

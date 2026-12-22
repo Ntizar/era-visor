@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-140508-220708-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-140508-220708-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "016/2008",
+ "titulo": "Arrollamiento de una persona en el paso a nivel clase F del apeadero de Villadepalos (León), línea La Coruña-León",
+ "fecha_suceso": "2008-05-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Villadepalos",
+  "provincia": "León",
+  "pk": "263,566",
+  "linea": "800 La Coruña-León",
+  "texto": "Paso a nivel clase F en el pk 263,566 junto al apeadero de Villadepalos, entre las estaciones de Dehesas y Toral de los Vados, trayecto Toral de los Vados-Ponferrada"
+ },
+ "entidades": [
+  "Adif",
+  "Iberovías",
+  "Camifon"
+ ],
+ "resumen": "El 14 de mayo de 2008, la máquina de vía bateadora-niveladora-alineadora (tren TD200) de la empresa Iberovías, que realizaba el recorrido Toral de los Vados-Ponferrada, arrolló a una mujer de 41 años en el paso a nivel clase F situado junto al apeadero de Villadepalos. La víctima cruzaba la vía acompañada de dos perros sueltos; al intentar retirar uno de los animales que se había quedado parado en la vía, fue arrollada por el tren, que circulaba a unos 55 km/h. A pesar de las reiteradas señales acústicas del maquinista y los avisos verbales de obreros de Adif y viandantes, la mujer hizo caso omiso del peligro.",
+ "causa_directa": "La ocupación de la vía por la persona arrollada, al intentar sacar de la misma a uno de los dos perros que la acompañaban, en el momento en que circulaba la máquina de vía, tren TD 200.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

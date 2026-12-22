@@ -1,0 +1,45 @@
+{
+ "id": "cz-3343",
+ "pais": "CZ",
+ "erail_id": "CZ-3343",
+ "md_es": "md-es/CZ/2013/ZZ_Jaromerice_nad_Rokytnou_Kojetice_na_Morave-03.11.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3390/2013/DI",
+ "titulo": "Descarrilamiento de vehículos de mercancías sobre tope atascado en la estación ferroviaria Brno-Maloměřice, República Checa",
+ "fecha_suceso": "2013-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brno-Maloměřice",
+  "provincia": null,
+  "pk": "160,414",
+  "linea": null,
+  "texto": "Vía de estación n.º 405, pk 160,414, punto de cabeza de riel ensanchada en la ladera de clasificación"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 3 de noviembre de 2013 a las 19:45 h, durante unas maniobras de clasificación en la estación de Brno-Maloměřice, dos vehículos de mercancías descarrilaron al pasar por encima de un tope ferroviario de doble brida atascado en el punto de cabeza de riel ensanchada de la vía n.º 405. El suceso no dejó heridos y ocasionó daños materiales de 8 500 CZK. La causa inmediata fue el atascamiento del tope en la zona ensanchada de la cabeza del raíl.",
+ "causa_directa": "Atascamiento de un tope ferroviario de doble brida en el punto de ensanchamiento de la cabeza del raíl de la vía n.º 405.",
+ "causas_sistemicas": "Instrucciones al ferrocarril para organizar las maniobras con contradicciones y deficiencias en el sistema de gestión de seguridad (reglamento SŽDC D1), que no garantizaban un transporte fluido y seguro. Deficiencias y contradicciones en el sistema de gestión de seguridad de la explotación de la vía (reglamentos SŽDC S3 y SŽDC S2/3) que impidieron garantizar un transporte seguro conforme a las reglas de explotación y la autorización oficial.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC: implantar mediante estándares del proceso de aprobación los tipos de topes ferroviarios de obligado uso en las vías explotadas bajo su gestión.",
+  "Al gestor de infraestructura SŽDC: elaborar las condiciones para la certificación de los fabricantes de topes ferroviarios en el caso de los tipos implantados.",
+  "Al gestor de infraestructura SŽDC: utilizar la competencia del gestor de infraestructura y dar a los ferrocarriles instrucciones inequívocas relativas al uso del tipo aprobado de topes ferroviarios.",
+  "Al gestor de infraestructura SŽDC: elaborar la metodología y tecnología de control de la anchura de la cabeza de los raíles para las partes definidas de estaciones con desvíos donde se produce parada regular de vehículos mediante topes de doble brida.",
+  "Al gestor de infraestructura SŽDC: unificar los términos «ámbito de topes» y «zona de topes» en la documentación tecnológica y reglamento interno, definiéndolos de forma inequívoca.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medida propia encaminada a realizar las recomendaciones anteriores también en el resto de gestores de infraestructura y ferrocarriles de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-11-03",
+ "titulo_erail": "Train derailment, 03/11/2013, Brno - Malomerice station (Czech Republic)",
+ "ubicacion_erail": "Brno - Malomerice station",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

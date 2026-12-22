@@ -1,0 +1,39 @@
+{
+ "id": "be-md-be-6236-notice-de-securite-moelingen-french",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2020/BE-6236 - notice-de-securite-Moelingen-french.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidente con numerosos vehículos en un paso a nivel de Mouland (Bélgica) el 3 de marzo de 2020",
+ "fecha_suceso": "2020-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Flandes",
+  "pk": "17.893",
+  "linea": "Línea 40, tramo Visé - Maastricht",
+  "texto": "Paso a nivel 28 de la línea 40, calle de Navagne (Schansweg), pueblo de Mouland (Moelingen)"
+ },
+ "entidades": [
+  "Infrabel"
+ ],
+ "resumen": "El 3 de marzo de 2020 hacia las 16:23, el paso a nivel 28 de Mouland entró en alarma mayor: las luces rojas parpadearon alternativamente pero las barreras no se cerraron. Numerosos usuarios de la carretera —conductores de coches, furgonetas, un autobús escolar y un autobús— cruzaron el paso a nivel pese a las señales luminosas rojas. La intrusión no autorizada se clasificó como «enganche intempestivo del perfil de una vía por un tercero». El incidente fue investigado por el Organismo de Investigación de Accidentes e Incidentes Ferroviarios de Bélgica.",
+ "causa_directa": "El incumplimiento del código de la carretera que establece que las luces rojas de un paso a nivel deben respetarse en todo momento. Numerosos usuarios de la carretera cruzaron el paso a nivel averiado ignorando las señales.",
+ "causas_sistemicas": "Factores actitudinales de los usuarios de la carretera: actitud instrumental (análisis costes-beneficios), actitud afectiva (injusticia percibida), influencia social informativa (efecto espectador y prueba social), hábito (conocimiento erróneo de horarios) y falta de conciencia plena de los riesgos. Factor subyacente: la presencia misma del paso a nivel. También se constató que los conductores de autobús no contactan con la centralita de su empresa en caso de contratiempo.",
+ "recomendaciones": [
+  "Se recomienda a las empresas de autobús que velen por que sus conductores estén más concienciados sobre los peligros que supone el cruce de pasos a nivel y que conozcan mejor los procedimientos a seguir para contactar con la centralita."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Comunicado de seguridad publicado en enero de 2021. El desplazamiento de un microinterruptor en el mecanismo de la barrera provocó la alarma mayor. No se formularon recomendaciones adicionales dado que Infrabel ya realiza campañas regulares de concienciación, prevención y represión.",
+ "fecha": "2020-03-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

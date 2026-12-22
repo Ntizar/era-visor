@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-cz-12-01-2015-kupinec-kona-no",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2015/CZ 12.01.2015 Kupinec_Konačno_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-52",
+ "titulo": "Colisión entre tren rápido 703 y vehículo de carga en el paso a nivel ferroviario-carretera de Kupinec",
+ "fecha_suceso": "2015-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Samobor",
+  "pk": null,
+  "linea": "M202 (tramo Zdenčina–Horvati)",
+  "texto": "Paso a nivel ferroviario-carretera (PRC) de Kupinec, carretera local L31148 entre Pavučnjak y Kupinec, término municipal de Samobor"
+ },
+ "entidades": [
+  "HŽ (gestor de infraestructura ferroviaria)",
+  "Ciudad de Samobor (gestor de infraestructura carretera)",
+  "Komunalac d.o.o. Samobor"
+ ],
+ "resumen": "El 12 de enero de 2015, un vehículo de carga circulaba por la carretera local L31148 entre Pavučnjak y Kupinec cuando, al aproximarse al paso a nivel de Kupinec con las señales luminosas y sonoras activadas, no logró detenerse a tiempo debido a la calzada resbaladiza y helada. El camión derrapó y quedó parado sobre el paso a nivel; el conductor abandonó el vehículo. Minutos después, el tren rápido 703 (Rijeka–Osijek) impactó contra el vehículo. La evacuación de pasajeros se realizó sin dificultades.",
+ "causa_directa": "La salida de un vehículo de motor de mercancías al paso a nivel justo antes de la llegada del tren al mismo.",
+ "causas_sistemicas": "Velocidad excesiva del vehículo respecto al estado de la calzada, hielo en la calzada, posición del sol que podía distraer al conductor. La ciudad de Samobor y la empresa municipal Komunalac Samobor no tienen desarrollado un sistema de gestión de la seguridad, y no existe marco regulatorio que lo exija a la administración local.",
+ "recomendaciones": [
+  "SP 6/15 – A la ciudad de Samobor: los servicios competentes para el mantenimiento de la carretera deberían mantener el arbolado junto a la carretera en las proximidades del paso a nivel de Kupinec de manera que las señales de tráfico sean visibles para los participantes en el tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-01-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-fr-10015-rapport-beatt-2021-01-p-ronnas",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2021/FR-10015 - Rapport_BEATT_2021_01 - Péronnas.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2021_01",
+ "titulo": "Colisión entre un tren exprés regional y un vehículo ligero en el paso a nivel n.º 44 de Péronnas (Ain)",
+ "fecha_suceso": "2021-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ain",
+  "pk": null,
+  "linea": "Lyon–Bourg-en-Bresse",
+  "texto": "Paso a nivel n.º 44 del municipio de Péronnas, equipado con señalización automática luminosa y sonora con dos semibarreras (SAL 2)"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Voyageurs"
+ ],
+ "resumen": "El 15 de enero de 2021, el tren exprés regional (TER) n.º 889 474 procedente de Lyon con destino a Bourg-en-Bresse embistió un vehículo ligero en el paso a nivel n.º 44 de Péronnas. El tren circulaba a 134 km/h y no descarriló; ninguno de los 146 ocupantes resultó herido. La conductora del vehículo ligero, que se encontraba en su vehículo en el momento del impacto, falleció en el acto. Los daños muy importantes en el VL impidieron recuperar datos de la electrónica de a bordo para precisar la cinemática del vehículo antes de la colisión.",
+ "causa_directa": "La presencia del vehículo ligero en las vías férreas en el momento de la llegada del tren. No se ha podido identificar elementos que respalden la hipótesis de un acto voluntario por parte de la conductora del VL.",
+ "causas_sistemicas": "Deficiencias en la gestión de prioridades entre usuarios de carretera en la altura del PN, visibilidad reducida sobre los equipos del PN (vegetación en aproximación oeste, armario metálico ocultando semáforo rojo intermitente y semibarrera en aproximación este), y condiciones geométricas de aproximación sinuosas con curvas cerradas. Además, el maquinista estaba inicializando la radio tierra-tren apartando la vista de la vía justo antes del impacto.",
+ "recomendaciones": [
+  "R1 – Ville de Péronnas: Reglamentar y señalizar las reglas de prioridad entre usuarios de carretera que cruzan el PN n.º 44; estudiar con SNCF Réseau la ampliación de la anchura de la carretera y el aumento de los radios de las últimas curvas de aproximación para mejorar la visibilidad sobre la vía férrea.",
+  "R2 – Ville de Péronnas: Despejar la visibilidad sobre los equipamientos del PN en el sentido de aproximación por el oeste, eliminando la vegetación presente en las proximidades de la última curva y asegurando mantenimiento regular de los arcenes.",
+  "R3 – SNCF Réseau: En el sentido de aproximación al PN n.º 44 por el este, modificar en su caso la orientación del semáforo intermitente rojo de la derecha para que pueda verse hasta la altura del mismo.",
+  "R4 – Totalidad de las empresas ferroviarias: Sensibilizar a los agentes de conducción sobre la prioridad de inicializar la radio tierra-tren fuera de zonas con pasos a nivel u otros factores de riesgo notorio; en el diseño o renovación de materiales, reducir las duraciones durante las cuales el agente de conducción no puede observar la vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

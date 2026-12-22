@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-c9-02r-290602",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2002/C9-02R-290602.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 9/2002 R",
+ "titulo": "Funcionamiento erróneo de la señalización entre Kouvola y Harju (Finlandia)",
+ "fecha_suceso": "2002-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kouvola",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kouvola – Pieksämäki (tramo Kouvola – Harju)",
+  "texto": "Tramo inicial del segmento Kouvola–Pieksämäki, entre Kouvola y Harju. Señal P125 mostraba incorrectamente indicación «proceder» mientras el tren M 72 circulaba entre las señales E127 y E126."
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Red Ferroviaria",
+  "Alcatel SEL AG"
+ ],
+ "resumen": "El 29 de junio de 2002 se produjo un funcionamiento erróneo de los dispositivos de seguridad en el tramo entre Kouvola y Harju. El teleoperador había establecido una ruta para el tren M 72 desde Harju hacia Kouvola, pero el semáforo P125 en sentido contrario mostró simultáneamente la indicación «proceder», creando una situación de peligro. El fallo se debió a un defecto en el software de los dispositivos de seguridad que se manifestaba al cambiar rápidamente las conexiones de transmisión entre el enlace principal y el de respaldo. Se impuso temporalmente la restricción de circular solo un tren a la vez en el tramo hasta que el proveedor corrigió el defecto.",
+ "causa_directa": "Software defectuoso de los dispositivos de seguridad: el módulo de control de los semáforos presentaba un funcionamiento erróneo si las conexiones de transmisión cambiaban rápidamente del enlace principal al enlace de respaldo y viceversa.",
+ "causas_sistemicas": "El mantenimiento de los dispositivos de seguridad estaba repartido entre tres actores diferentes, lo que complicó los patrones de funcionamiento y provocó problemas en las interfaces para las reparaciones. Además, la entrega e instalación de los nuevos equipos se vio acompañada de retrasos y deficiencias cuya corrección posterior requería tiempo prolongado.",
+ "recomendaciones": [
+  "El mantenimiento de los dispositivos de seguridad debería asignarse en su totalidad a un único actor. [C9/02R/S205]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2002-06-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.865605,
+ "lng": 26.7049332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kouvola",
+ "estacion": "Kouvola"
+}

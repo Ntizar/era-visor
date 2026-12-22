@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-cz-31-03-2017-20180514-di-jihlava-mesto",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 31.03.2017 20180514_DI_Jihlava_mesto.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1057/2017/DI",
+ "titulo": "Entrada no intencionada del tren de mercancías Pn 62145 en vía ocupada en la estación Jihlava město",
+ "fecha_suceso": "2017-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Jihlava město",
+  "provincia": null,
+  "pk": "91,255",
+  "linea": "Veselí nad Lužnicí – Havlíčkův Brod",
+  "texto": "Aguja n.º 34, vía de estación n.º 13"
+ },
+ "entidades": [
+  "SŽDC (Administración de la Infraestructura Ferroviaria de Transporte)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren de mercancías Pn 62145 entró de forma no intencionada en la vía de estación n.º 13, ocupada por vehículos ferroviarios estacionados, cuando debía haber accedido a la vía n.º 5. La causa fue la rotura del cable de mando del desvío mecánico de la aguja n.º 34, que impidió su cambio a la posición correcta. El aparato de enclavamiento de estación permitió nonetheless la formación de la ruta con indicación favorable pese al defecto. No hubo daños personales ni materiales.",
+ "causa_directa": "No se accionó la aguja n.º 34 a la posición terminal correcta al preparar la ruta ferroviaria para la circulación del tren Pn 62145 hacia la vía n.º 5, debido a la rotura del cable de mando del desvío mecánico.",
+ "causas_sistemicas": "Error del factor humano de la operadora de señales St. 2 por incumplimiento de los procedimientos tecnológicos del gestor de la vía respecto al control de las agujas accionadas centralmente por desvíos mecánicos. Parámetros químicos y de resistencia inadecuados de los componentes del cable de mando del desvío mecánico, que no cumplían los requisitos de la norma SŽDC (ČD) T 121 y de la norma sectorial ON 42 6442. El aparato de enclavamiento de 2.ª categoría permitió la formación de la ruta pese al defecto en la aguja.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: sustitución progresiva del mando centralizado de agujas mediante desvíos mecánicos por un sistema con desvíos eléctricos con control eléctrico de la posición de la aguja en los aparatos de enclavamiento de 2.ª categoría existentes, especialmente en nudos de tráfico.",
+  "A la Autoridad Ferroviaria: prestar atención especial en las inspecciones periódicas a los componentes «problemáticos» del sistema de accionamiento mecánico de agujas mediante cables de mando, como eslabones de unión y ojos de aislantes del cable de mando.",
+  "A la Autoridad Ferroviaria: verificación exhaustiva y generalizada de los parámetros químicos y de resistencia de los componentes de los cables de mando de los desvíos mecánicos, garantizando el uso exclusivo de materiales conformes con las normas aplicables.",
+  "A la Autoridad Ferroviaria: revisión o modificación del sistema de formación profesional de los empleados del gestor de la vía para incluir formación práctica sobre la diferencia en la operación del dispositivo en caso de rotura del cable de mando, mediante simulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4039392,
+ "lng": 15.5834521,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jihlava město",
+ "estacion": "Jihlava město"
+}

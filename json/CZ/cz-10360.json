@@ -1,0 +1,43 @@
+{
+ "id": "cz-10360",
+ "pais": "CZ",
+ "erail_id": "CZ-10360",
+ "md_es": "md-es/CZ/2023/CZ-10360 - Final_report_Ostrava_Trebovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-245/2023/DI",
+ "titulo": "Colisión del tren R 843 con un automóvil en el paso a nivel P7724 en la estación de Ostrava-Třebovice",
+ "fecha_suceso": "2023-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ostrava-Třebovice",
+  "provincia": null,
+  "pk": "263,911",
+  "linea": "Ostrava-Svinov – Opava východ",
+  "texto": "Paso a nivel P7724, pk 263,911, extremo de Svinov, vía férrea de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de enero de 2023, a las 10:08 h, el tren de pasajeros de larga distancia R 843 colisionó con un turismo en el paso a nivel P7724, situado en la estación de Ostrava-Třebovice en la línea Ostrava-Svinov – Opava východ. El conductor del automóvil no respetó la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel y entró no autorizado cuando el tren se aproximaba. El suceso causó 2 fallecidos y 1 herido, con daños materiales de 492 119 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P7724 en el momento en que se aproximaba el tren R 843, causada por la actuación del conductor del automóvil, que no respetó la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel y no se cercioró de si podía cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-01-21",
+ "titulo_erail": "Level crossing accident, 21-01-23, between Ostrava-Svinov and Ostrava-Třebovice stations (Czech Republic) ",
+ "ubicacion_erail": "Ostrava-Třebovice station, the level crossing No. P7724, km 263,911.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8422238,
+ "lng": 18.1956843,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ostrava-Třebovice",
+ "estacion": "Ostrava-Třebovice"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "fr-5503",
+ "pais": "FR",
+ "erail_id": "FR-5503",
+ "md_es": "md-es/FR/2017/FR 02.11.2017 Rapport_BEATT_2017_05 - Bonneville-sur-Touques.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2017-05",
+ "titulo": "Colisión entre un TER y un automóvil en el paso a nivel n.º 8 de Bonneville-sur-Touques (Calvados) el 2/11/2017",
+ "fecha_suceso": "2017-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Calvados",
+  "pk": null,
+  "linea": "Lisieux–Trouville-Deauville",
+  "texto": "Paso a nivel n.º 8 (PN 8), chemin de la Libération, municipio de Bonneville-sur-Touques, no vigilado con cruz de San Andrés y placa STOP"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 2 de noviembre de 2017, el TER n.º 852429 procedente de Lisieux con destino a Trouville-Deauville embistió un automóvil en el paso a nivel n.º 8 de Bonneville-sur-Touques, circulando a 135 km/h. El tren descarriló bajo el impacto pero no se volcó. Los tres ocupantes del vehículo (una pareja y un niño de 11 años) fallecieron; no hubo víctimas entre las 95 personas a bordo del tren. La causa directa fue que el conductor del automóvil no percibió la llegada del tren antes de cruzar el PN.",
+ "causa_directa": "El conductor del vehículo rodante no percibió la llegada del tren antes de cruzar el paso a nivel. Se adentró en una vía sin salida, probablemente por error de orientación, realizó un giro en U tras comprobar la ausencia de pavimento vial y volvió a adentrarse en el PN con la llegada del TER.",
+ "causas_sistemicas": "El diagnóstico de seguridad del PN 8 no permitió identificar los factores de riesgo relacionados con el entorno (señalización de acceso a vía sin salida, finalización del pavimento vial justo después del PN). Durante el cruce, la atención del conductor no fue atraída por ningún dispositivo físico, luminoso y sonoro que se hubiera activado al menos 20 segundos antes de la llegada del TER. La elevada velocidad de circulación en la línea (140 km/h) agrava las consecuencias de este tipo de accidentes.",
+ "recomendaciones": [
+  "Implantar en las proximidades del PN un dispositivo que impida el acceso al paso a nivel a personas distintas de los titulares del derecho de paso.",
+  "Automatizar los pasos a nivel con cruces de San Andrés situados en líneas circuladas a 140 km/h."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-02",
+ "titulo_erail": "Level crossing accident, 02-11-17, Bonneville-sur-Touques (France)",
+ "ubicacion_erail": "Bonneville-sur-Touques",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "sk-4933",
+ "pais": "SK",
+ "erail_id": "SK-4933",
+ "md_es": "md-es/SK/2015/SK 01.10.2015 18_BA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21229/2015/C360-SŽDD/66887",
+ "titulo": "Paso de señal de parada y salida sin autorización del tren Pn 47770 LTESK en la estación de Bratislava-Lamač",
+ "fecha_suceso": "2015-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bratislava-Lamač",
+  "provincia": null,
+  "pk": "48,860",
+  "linea": "126 A Bratislava estación principal – Kúty – Lanžhot CZ",
+  "texto": "Vía de estación n.º 4 de la NŽST Bratislava-Lamač, en curva a derechas (R=540 m), señal de salida L 4"
+ },
+ "entidades": [
+  "LTE Logistik a Transport Slovakia s.r.o.",
+  "Železnice Slovenskej republiky",
+  "Železničná spoločnosť Slovensko, a. s."
+ ],
+ "resumen": "El 01.10.2015 a las 21:26 h, el tren de mercancías Pn 47770 LTESK salió sin autorización de la estación Bratislava-Lamač, atravesando la señal de salida L 4 que mostraba indicación Parada. El maquinista confundió la señal recibida desde la vía contigua con la señal de su propia vía. El tren recorrió 162 m antes de detenerse tras aplicar frenado de emergencia. Se produjeron retrasos de 49 minutos en 3 trenes de pasajeros de ZSSK y 242 minutos en el propio tren de mercancías. No hubo víctimas ni daños materiales.",
+ "causa_directa": "Falta de atención del maquinista a las señales de la señal de salida L 4 durante la salida del tren Pn 47770 LTESK de la NŽST Bratislava-Lamač. El maquinista puso en marcha el tren basándose en la señal «Vía libre» observada desde la vía contigua, en lugar de la señal correspondiente a su vía, que indicaba Parada.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "El transportista LTESK garantizará controles del desempeño de las actividades de los maquinistas y formación sobre los procedimientos de conducción de trenes, teniendo en cuenta el seguimiento de las señales principales y los riesgos derivados de no seguir dichas señales.",
+  "Notificar el cumplimiento de las tareas asignadas y las medidas adoptadas al MDVRR SR antes del 31.12.2015."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se registró un incidente similar de categoría C4 en la misma estación el 03.08.2015. El jefe de estación infringió los artículos 1244 del reglamento ŽSR Z 1 y 127 del reglamento ŽSR Z 17 al autorizar la maniobra de retroceso del tren sin consentimiento del investigador de ŽSR. La locomotora HV 91 80 6 193 215-1 era propiedad de European Locomotive Leasing GmbH Viena, Austria. El incidente es objeto de investigación por el departamento ŽP Bratislava.",
+ "fecha": "2015-10-01",
+ "titulo_erail": "Spad, 01-10-15, station Bratislava-Lamac (Slovak Republic)",
+ "ubicacion_erail": "station Bratislava-Lamac",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/sk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1848464,
+ "lng": 17.0507017,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bratislava-Lamač",
+ "estacion": "Bratislava-Lamač"
+}

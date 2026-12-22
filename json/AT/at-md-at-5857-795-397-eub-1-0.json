@@ -1,0 +1,43 @@
+{
+ "id": "at-md-at-5857-795-397-eub-1-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2018/AT- 5857 - 795.397_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMK-2020-0.394.130",
+ "titulo": "Descarrilamiento del tren Z 47395 en la estación de Neubau-Kreuzstetten el 8 de noviembre de 2018",
+ "fecha_suceso": "2018-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Neubau-Kreuzstetten",
+  "provincia": null,
+  "pk": null,
+  "linea": "11601",
+  "texto": "Estación de Neubau-Kreuzstetten, línea 11601"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB Produktion GmbH"
+ ],
+ "resumen": "El 8 de noviembre de 2018 se produjo el descarrilamiento del tren de mercancías Z 47395 en la estación de Neubau-Kreuzstetten (línea 11601, Austria). El suceso ocurrió durante operaciones de estacionamiento/maniobra en dicha estación. La investigación fue realizada por la Oficina Federal de Investigación de Accidentes (SUB) de Austria conforme a la Directiva 2004/49/CE y la UUG 2005.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Gran parte del contenido sustantivo del informe (descripción detallada de hechos, análisis causal, conclusiones y recomendaciones específicas) no está incluido en el texto proporcionado; solo se dispone del índice, datos generales, fuentes y anexo.",
+ "fecha": "2018-11-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.4973199,
+ "lng": 16.5007089,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Neubau-Kreuzstetten",
+ "estacion": "Neubau-Kreuzstetten"
+}

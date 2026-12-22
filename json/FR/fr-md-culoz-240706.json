@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-culoz-240706",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2006/Culoz-240706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-009",
+ "titulo": "Descarrilamiento de un tren de obras ocurrido el 24 de julio de 2006 en Culoz (01)",
+ "fecha_suceso": "2006-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Culoz",
+  "provincia": "Ain (01)",
+  "pk": null,
+  "linea": "Línea de acceso a Italia",
+  "texto": "Puente sobre el Ródano, cerca de Culoz"
+ },
+ "entidades": [
+  "SNCF",
+  "MATISA Matériel Industriel SA"
+ ],
+ "resumen": "El 24 de julio de 2006, el tren de obras 818 729, equipado con el equipo de renovación P21/95 fabricado por MATISA, descarriló su eje de contrapeso del grupo de trabajo mientras circulaba sobre el puente del Ródano cerca de Culoz. El descarrilamiento provocó la caída de piezas del equipo sobre la vía y en el Ródano, así como el impacto contra la viga del tablero del puente. El accidente puso en riesgo a las personas que se encontraban en la zona. La investigación identificó causas relacionadas con el estado y la homologación del equipo, así como deficiencias en los procedimientos de explotación.",
+ "causa_directa": "Descarrilamiento del eje G del conjunto P21/95 (grupo de trabajo) durante la circulación del tren de obras sobre el puente del Ródano, originado por una anomalía mecánica en el sistema de suspensión o unión del eje.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de control previos a la salida del tren, condiciones de aprobación y homologación del equipo P21/95 insuficientes, y factores agravantes vinculados a los procedimientos de explotación de los trenes de obras.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8431292,
+ "lng": 5.7786982,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Culoz",
+ "estacion": "Culoz"
+}

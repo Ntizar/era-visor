@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-170810-270411-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-170810-270411-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0046/2010",
+ "titulo": "Conato de colisión entre trenes de mercancías 82214 y LK289 por rebase de señal en la estación de Ponferrada (León)",
+ "fecha_suceso": "2010-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ponferrada",
+  "provincia": "León",
+  "pk": "250+553",
+  "linea": "800 A Coruña – León",
+  "texto": "Señal de salida S2/4, PK 250+553, tramo Folgoso - Ponferrada, vía única electrificada con bloqueo automático (BAU) y control de tráfico centralizado (CTC)"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 17 de agosto de 2010 a las 20:04 h, en la estación de Ponferrada (León), se produjo un conato de colisión entre los trenes de mercancías 82214 y LK289, ambos de Renfe Operadora. El tren 82214, procedente de O Irixo, rebasó indebidamente la señal de salida S2/4 en indicación de parada, ocupando el circuito de vía A1 y pasando por la aguja número 1 en posición invertida. En ese momento, el tren LK289, procedente de Sagunto, se encontraba en un circuito de vía contiguo, produciéndose un conato de colisión. Ambos trenes quedaron enfrentados a 141 metros de distancia. No hubo víctimas mortales ni heridos, pero se produjeron daños materiales en el cambio número 1 y retrasos de hasta 351 minutos en varios trenes.",
+ "causa_directa": "Rebase indebido por el tren de mercancías 82214 de la señal de salida S2/4 en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción. El maquinista atribuyó el suceso a un despiste provocado por la observación del guardia jurado saliendo al andén.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Considerando suficientes las medidas adoptadas por Renfe Operadora (creación de oficina de gestión del fallo humano, comunidad de gestión de conocimiento y programas formativos centrados en fiabilidad de la conducción), no se establecen recomendaciones.",
+ "fecha": "2010-08-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

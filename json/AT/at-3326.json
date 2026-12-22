@@ -1,0 +1,46 @@
+{
+ "id": "at-3326",
+ "pais": "AT",
+ "erail_id": "AT-3326",
+ "md_es": "md-es/AT/2012/UB_2012_03_20_EK_ZP_und_Entgleisung_Z_630_mit_PKW_20032012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.294-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión con turismo y descarrilamiento del Z 630 en paso a nivel PK 253,832 entre Thalheim-Pöls y Unzmarkt (Austria)",
+ "fecha_suceso": "2012-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sankt Georgen ob Judenburg",
+  "provincia": null,
+  "pk": "253,832",
+  "linea": "Línea 41301 Bruck an der Mur – Thörl-Maglern (frontera italiana)",
+  "texto": "Vía 1, pk 253,832 de la EK, entre las estaciones de Unzmarkt y Thalheim-Pöls, en el término municipal de Pichelhofen, sentido Villach Hbf – Wien Matzleinsdorf"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG",
+  "ÖBB Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 20 de marzo de 2012, a las 14:50, el tren O-IC 630 (Villach Hbf – Wien Matzleinsdorf) colisionó con un turismo atrapado entre los brazos de barrera bajados en el paso a nivel PK 253,832, cerca de la parada de Sankt Georgen ob Judenburg. El conductor del turismo no respetó el cierre de las barreras y quedó atrapado. Como consecuencia de la colisión, el coche DDm de primera posición del tren descarriló. El conductor del turismo resultó gravemente herido y el maquinista levemente herido. Los daños materiales se cifraron en 360 000 €.",
+ "causa_directa": "Incumplimiento por parte del conductor del turismo de las disposiciones de la EKVO respecto al comportamiento de los participantes en el tráfico rodado al circular por un paso a nivel: no respetó el cierre de las barreras y quedó atrapado entre los brazos bajados.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Comprobar si debe realizarse una evaluación del paso a nivel (dirigida a BMVIT). Ref. A-2012/050.",
+  "Garantizar que todos los vehículos integrados en los trenes dispongan de una inscripción válida en el Registro de Admisión de Vehículos Ferroviarios de Austria (dirigida a VK). Ref. A-2012/051."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2012-03-20",
+ "titulo_erail": "Level crossing accident, 3/20/2012, Tribuswinkel-Josefsthal (Austria)",
+ "ubicacion_erail": "Tribuswinkel-Josefsthal",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "lat": 47.2066759,
+ "lng": 14.4998429,
+ "metodo_geo": "poblacion_osm",
+ "geo_nota": "Sankt Georgen ob Judenburg"
+}

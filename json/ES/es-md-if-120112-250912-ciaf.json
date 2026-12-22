@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-120112-250912-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF-120112-250912-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0004/2012",
+ "titulo": "Colisión y descarrilamiento en la estación de San Claudio (Oviedo) por rebase indebido de señal de salida",
+ "fecha_suceso": "2012-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "San Claudio",
+  "provincia": "Asturias",
+  "pk": "5+265",
+  "linea": "12 Oviedo – San Esteban, tramo 71 Oviedo-Trubia",
+  "texto": "Estación de San Claudio, entre la señal de retroceso R2 y la aguja A2, lado Oviedo"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 12 de enero de 2012 a las 14:19 h, en la estación de San Claudio (Oviedo), el tren regional de viajeros 1301 de Feve rebasó indebidamente la señal de salida S1/2 que se encontraba en parada, tras una parada comercial sin esperar el cruce grafiado con el tren de cercanías 3720. El tren 1301 talonó la aguja A2 orientada hacia la vía 1 para el tren 3720, produciéndose una colisión frontal entre ambos trenes. Como consecuencia, el tren 3720 descarriló dos ejes del bogie trasero del vehículo de cabeza. Resultaron 9 heridos leves, 8 viajeros y el maquinista del tren 3720.",
+ "causa_directa": "Rebase indebido por el tren de viajeros 1301 de la señal de salida S1/2 en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción. El maquinista no comprobó la indicación de la señal ni verificó el cruzamiento prescrito antes de reanudar la marcha.",
+ "causas_sistemicas": "Incumplimiento normativo por parte del maquinista del tren 1301: falta de atención durante la conducción (art. 2/27/00 RCT), no comprobación de la señal S1/2 (art. 2/10/00 RCT), reanudación de la marcha sin verificar el cruzamiento con el tren 3720 (art. 2/14/00 RCT) y rebase de señal en parada (art. 2/04/00 RS). Error de percepción de la señal por parte del maquinista.",
+ "recomendaciones": [
+  "Insistir en el cumplimiento de la normativa al personal de conducción de Feve, especialmente el artículo 2.27.00 Capítulo II «Circulación de Trenes» del RCT. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

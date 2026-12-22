@@ -1,0 +1,37 @@
+{
+ "id": "de-445",
+ "pais": "DE",
+ "erail_id": "DE-445",
+ "md_es": "md-es/DE/2008/134_Hohenlimburg_-_Letmathe_07042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2008-04/026-3323",
+ "titulo": "Atropello de trabajadores de obra por tren 98520 entre Letmathe y Hohenlimburg (línea 2800)",
+ "fecha_suceso": "2008-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Hohenlimburg-Letmathe",
+  "provincia": null,
+  "pk": "18,7",
+  "linea": "2800",
+  "texto": "PK 18,7 línea 2800, entre las estaciones Letmathe y Hohenlimburg, en el área del paso superior ferroviario sobre el río Lenne, curva larga a derecha"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 07.04.2008 a las 04:10 h, el tren 98520 (un tren motor de reparación de catenaria que regresaba tras unos trabajos) chocó contra un grupo de cinco trabajadores de una empresa de construcción de vías que laboraban en la vía entre Letmathe y Hohenlimburg. El Fdl de Hohenlimburg había autorizado la circulación del tren en una vía cerrada según la Betra n.º F33 3133 y declarada como vía de construcción. El maquinista detectó a los trabajadores demasiado tarde y el tren los impactó a unos 59 km/h. Falleció una persona y hubo heridos.",
+ "causa_directa": "Error del encargado de tráfico (Fdl) de Hohenlimburg al autorizar la entrada del tren 98520 a una vía cerrada según el Reglamento de explotación y construcción (Betra) y declarada como vía de construcción.",
+ "causas_sistemicas": "La cadena de errores comenzó con el Fdl de Hagen-Kabel que ya había autorizado el tren auxiliar sin conocimiento del Técnico Autorizado. Las medidas prescritas para la protección de vías en obra no se aplicaron ni en los puestos de mando ni en las vías. La composición de un tren de socorro como paso de tren en un itinerario cerrado durante tres días por obras no debió haber tenido lugar; el organismo ordenante debió saber que no podían tener lugar pasos de tren en esos tramos. Factores agravantes: disposición en curva del tramo, oscuridad y falta de comunicación entre los participantes del lugar de trabajo.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2008-04-07",
+ "titulo_erail": "Trains collision with an obstacle, 07-04-08, Strecke Letmathe - Hohenlimburg (Germany)",
+ "ubicacion_erail": "Strecke Letmathe - Hohenlimburg",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

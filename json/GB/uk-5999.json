@@ -1,0 +1,43 @@
+{
+ "id": "uk-5999",
+ "pais": "GB",
+ "erail_id": "UK-5999",
+ "md_es": "md-es/UK/2019/R072020_200825_Willesden_High_Level_Junction_06052019.md",
+ "modelo": "qwen4-max",
+ "expediente": "07/2020",
+ "titulo": "Descarrilamiento de un vagón de un tren de mercancías en Willesden High Level Junction, noroeste de Londres",
+ "fecha_suceso": "2019-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Willesden High Level Junction",
+  "provincia": "Noroeste de Londres",
+  "pk": null,
+  "linea": "Up High Level line (desde Down West London line vía Mitre Bridge Junction)",
+  "texto": "Curva elevada sobre terraplén de tierra en la aproximación a Willesden High Level Junction (curva de Mitre Bridge), tras la señal NL1048; distancias referidas a Mitre Bridge Junction"
+ },
+ "entidades": [
+  "Network Rail",
+  "DB Cargo"
+ ],
+ "resumen": "Hacia las 21:30 del 6 de mayo de 2019, el vigésimo vagón (vacío, de dos ejes) del tren de mercancías 6L36, procedente de Hoo Junction Up Yard con destino a Whitemoor, descarriló a la izquierda al reanudar la marcha a 7,8 mph (12,6 km/h) en una curva elevada que se aproxima a Willesden High Level Junction. El vagón volvió a carrilar al pasar por el conjunto de agujas y cruces del cruce y el maquinista no advirtió el descarrilamiento; los señalistas detectaron una avería del contador de ejes y detuvieron el tren en Hampstead Heath para comprobar que no se hubiera dividido. El descarrilamiento no se identificó hasta las 14:00 del día siguiente, cuando técnicos de señalización informaron de daños en la vía y cables cortados. Nadie resultó herido y los daños del vagón se limitaron principalmente a los juegos de ruedas, pero existía potencial de invadir vías adyacentes con frecuentes servicios de pasajeros o de golpear estructuras.",
+ "causa_directa": "El vagón vacío de dos ejes encontró una torsión significativa de la vía, en un punto donde cambiaba la diferencia de nivel transversal, combinada con una distribución desigual (desequilibrio diagonal) de la carga en las ruedas. Ello dejó carga insuficiente en la rueda delantera izquierda, permitiendo que la pestaña trepara sobre el canto del carril. Un guardarrail habría evitado el descarrilamiento, pero Network Rail había concluido en su evaluación de riesgos que no era necesario en esa curva de radio pequeño.",
+ "causas_sistemicas": "La torsión de vía se desarrolló rápidamente por el mal estado del terraplén de tierra, monitorizado por Network Rail desde octubre de 2016 con movimiento estacional progresivo, y por la pérdida de apoyo del balasto bajo las traviesas; las medidas de inspección, mantenimiento y mitigación no fueron eficaces para detectar el riesgo y proteger la circulación. El arreglo de ajuste de la suspensión del vagón era susceptible de introducir desequilibrio diagonal de carga de ruedas y el mantenimiento rutinario no lo detectó. Como posible factor subyacente, la RAIB señala la falta de intercambio de información entre los equipos de Network Rail responsables del mantenimiento de vía y de la gestión de obras de tierra.",
+ "recomendaciones": [
+  "Network Rail: investigar si los avances en técnicas informáticas permiten analizar los datos de los trenes de medición de geometría de vía para identificar tendencias de movimiento indicativas de problemas en el lecho de vía y/o en las obras de tierra de soporte y, si es razonablemente practicable, desarrollar e implantar herramientas y procesos de análisis para los ingenieros responsables de esos activos.",
+  "Network Rail: revisar los arreglos para alertar a los equipos de mantenimiento de vía sobre datos faltantes de los trenes de medición de geometría de vía (incluidos los informes exigidos por NR/L2/TRK/038) y las acciones posteriores, mejorando procesos, instrucciones y orientación para abordar deficiencias que afecten a la circulación segura.",
+  "Network Rail: revisar y actualizar los procesos y la orientación de gestión de estructuras de obras de tierra para establecer monitorización adecuada de la vía cuando se identifique movimiento continuo de un terraplén, con frecuencia y alertas que permitan actuar ante deterioro rápido, y mejorar el intercambio de información entre los departamentos de obras de tierra y de mantenimiento de vía; debe implementarse junto con la Recomendación 3 del informe RAIB 04/2020 (Corby).",
+  "DB Cargo: revisar la eficacia de los procesos y arreglos de mantenimiento para controlar el desequilibrio diagonal de carga de ruedas de los vagones derivados del MGR, implantar los cambios necesarios para mantenerlo dentro de límites seguros (adecuación de los medios de determinación y ajuste, y necesidad de medir la carga de ruedas en el ciclo VIBT u otro intervalo) y compartir los resultados con otras entidades responsables del mantenimiento, p. ej. vía el Comité Técnico de Mercancías."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Puntos de aprendizaje: la falta de balasto en los extremos de las traviesas y una berma de balasto reducida pueden indicar mal soporte del lecho de vía; necesidad de buen contacto e intercambio de información entre mantenimiento de vía y gestión de activos de estructuras; necesidad de procesos para monitorizar y gestionar el desequilibrio diagonal de carga de ruedas en vagones con resistencia marginal al descarrilamiento en vía en torsión. Acciones comunicadas: Network Rail reparó la torsión el 8 de mayo de 2019 y realizó trabajos con soplador de balasto en septiembre de 2019, prevé renovar las laderas del terraplén de la curva de Mitre Bridge en la primera parte del Periodo de Control 6, y comparte datos de inclinómetros entre el SAE(G) de Anglia y el TME de Tottenham; DB Cargo revisa el estándar DBS/ES/0081 y evalúa una báscula portátil.",
+ "fecha": "2019-05-06",
+ "titulo_erail": "Train derailment, 06-05-19, Willesden High Level Junction (United Kingdom)",
+ "ubicacion_erail": "Willesden High Level Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

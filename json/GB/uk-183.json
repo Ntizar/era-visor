@@ -1,0 +1,47 @@
+{
+ "id": "uk-183",
+ "pais": "GB",
+ "erail_id": "UK-183",
+ "md_es": "md-es/UK/2006/070130_R052007_Chalmerston_21012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2007",
+ "titulo": "Descarrilamiento de tren de carbón cerca de Waterside, East Ayrshire, 21 de enero de 2006",
+ "fecha_suceso": "2006-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "East Ayrshire",
+  "pk": "53 millas 889 yardas (punto de descarrilamiento); tren detenido en PK 51¼",
+  "linea": "Dalrymple Junction–Chalmerston (rama de Waterside/Dalmellington)",
+  "texto": "Tramo de vía única propiedad de Scottish Coal entre Chalmerston y Dalrymple Junction, cerca de Patna, aproximadamente 1 milla del inicio del viaje"
+ },
+ "entidades": [
+  "Scottish Coal",
+  "English, Welsh and Scottish Railway (EWS)",
+  "Network Rail"
+ ],
+ "resumen": "El 21 de enero de 2006 a las 03:19 h, el tren de carbón 6C64, compuesto por la locomotora 66056 y 21 vagones HTA cargados, descarriló parcialmente en la línea de mercancías de Chalmerston con destino a la central eléctrica de Drax. Los seis últimos vagones se descarrilaron tras una fractura transversal del carril en el tramo propiedad de Scottish Coal. El tren continuó unos 3.800 m hasta detenerse en Patna, dañando más de 3 km de vía. No hubo heridos. La causa inmediata fue una fractura del carril no detectada debido a deficiencias en los regímenes de inspección y mantenimiento.",
+ "causa_directa": "Fractura transversal en el carril de rodadura dentro del tramo de vía propiedad de Scottish Coal en el PK 53 millas 889 yardas. La rotura, situada en el carril exterior de una curva a la derecha, permitió que el conjunto de ruedas delantero del vagón HTA 310724 subiera a la cabeza del carril y descarrilara.",
+ "causas_sistemicas": "Fallo del apoyo de la vía; régimen de inspección inadecuado para identificar defectos de vía y geometría; régimen de informes quincenal que no registraba adecuadamente el trabajo necesario; falta de entendimiento mutuo entre Scottish Coal y EWS sobre acuerdos de inspección y mantenimiento; mal estado general de la línea; falta de calibrador de nivel transversal funcional; informes fotocopiados sin cuantificar defectos; aplazamiento del mantenimiento durante al menos seis meses; falta de conocimientos especializados en mantenimiento de vías en Scottish Coal; decisión de EWS de mantener un acuerdo que no estipulaba claramente las normas.",
+ "recomendaciones": [
+  "Recomendación 1: Scottish Coal debe establecer y especificar las normas de inspección y mantenimiento de su infraestructura conforme a la Norma GC/RT5021, con evaluación de riesgos.",
+  "Recomendación 2: Scottish Coal debe garantizar disposiciones para que la inspección y mantenimiento se realicen conforme a las normas de la Recomendación 1.",
+  "Recomendación 3: Scottish Coal debe establecer disposiciones para supervisar la gestión de sus activos ferroviarios de forma independiente a sus contratistas.",
+  "Recomendación 4: EWS debe revisar sus procesos internos de aseguramiento de calidad para garantizar revisión del contenido en informes críticos y prohibir datos fotocopiados sin verificación.",
+  "Recomendación 5: EWS debe mejorar el nivel de información de los informes de inspección para proporcionar datos cuantitativos y orientación para la planificación del mantenimiento.",
+  "Recomendación 6: EWS debe revisar sus actividades con terceros a nivel nacional y corregir cualquier situación donde las disposiciones locales hayan permitido infraestructura por debajo de las normas.",
+  "Recomendación 7: Network Rail debe revisar el acuerdo existente con Scottish Coal para exigir compatibilidad con la Red NR y cumplimiento de las Normas del Grupo Ferroviario aplicables."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-21",
+ "titulo_erail": "Train derailment, 21/01/2006, Patna, near Ayr (United Kingdom)",
+ "ubicacion_erail": "Patna, near Ayr",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

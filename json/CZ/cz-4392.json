@@ -1,0 +1,50 @@
+{
+ "id": "cz-4392",
+ "pais": "CZ",
+ "erail_id": "CZ-4392",
+ "md_es": "md-es/CZ/2014/CZ 13.11.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3617/2014/DI",
+ "titulo": "Descarrilamiento del último vagón del tren de mercancías Nex 48305 en la estación ferroviaria de Přibyslav",
+ "fecha_suceso": "2014-11-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Přibyslav",
+  "provincia": null,
+  "pk": "103,866",
+  "linea": "Brno hl. n. – Kutná Hora hl. n.",
+  "texto": "cabecera de la vía 1 en la estación ferroviaria de Přibyslav"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 13 de noviembre de 2014 a las 23:05 h, el último vagón del tren de mercancías Nex 48305 descarriló en la cabecera de la vía 1 de la estación de Přibyslav, en el pk 103,866 de la línea Brno–Kutná Hora. El descarrilamiento se produjo al circular por una vía con lecho de balasto fuertemente encharcado y sin capacidad portante, superándose las desviaciones operativas límite de la posición geométrica de la vía bajo la carga del vehículo. El daño total ascendió a 4 681 498 Kč. No hubo fallecidos ni heridos.",
+ "causa_directa": "Circulación del vehículo ferroviario por una vía con lecho de balasto fuertemente encharcado e inservible; al someterse a la carga del vehículo se superaron las desviaciones operativas límite de los parámetros de la posición geométrica de la vía.",
+ "causas_sistemicas": "No garantizar la suficiente capacidad portante del lecho de traviesas en lugares con lecho de vía largamente contaminado y encharcado. Fallo del sistema de control e inspección del gestor de la vía: la ejecución incorrecta de las inspecciones en distintos niveles no permitió detectar a tiempo una grave anomalía en la vía, que se desarrolló hasta poner repetidamente en peligro la seguridad del transporte ferroviario.",
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC: elaborar esquemas y realizar formaciones periódicas orientadas a la resolución de situaciones ante la detección de un suceso excepcional o hechos que amenacen con su origen.",
+  "Al gestor de la vía SŽDC: trabajar continuamente con las mediciones continuas de la posición geométrica de la vía, rastreando y evaluando retrospectivamente la repetición o desarrollo de anomalías en los mismos lugares.",
+  "Al gestor de la vía SŽDC: ante la superación de desviaciones operativas de la posición geométrica de la vía en grados IL, establecer plazos inequívocos para la eliminación de dichas anomalías.",
+  "Al gestor de la vía SŽDC: establecer procedimientos tecnológicos y condiciones de seguridad para la medición de la vía bajo carga, y medir siempre bajo carga en investigaciones de sucesos excepcionales con sospecha de relación causal con la geometría de la vía.",
+  "A la Drážní úřad (Autoridad Ferroviaria): adoptar medidas para extender las recomendaciones anteriores a los demás gestores de vías ferroviarias de la República Checa.",
+  "A la Drážní úřad (Autoridad Ferroviaria): adoptar medidas para que todos los transportistas y titulares de vehículos de carga equipen progresivamente detectores neumáticos de descarrilamiento en todos los vehículos de remolque, principalmente los destinados al transporte de personas y mercancías peligrosas (RID)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-13",
+ "titulo_erail": "Train derailment, 13-11-14, Pribyslav station (Czech Republic)",
+ "ubicacion_erail": "Pribyslav station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5697143,
+ "lng": 15.7428752,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přibyslav",
+ "estacion": "Přibyslav"
+}

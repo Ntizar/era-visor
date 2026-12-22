@@ -1,0 +1,39 @@
+{
+ "id": "at-md-recommendations-23052011-en",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/Recommendations-23052011-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "121/A/87/2011",
+ "titulo": "Descarrilamiento de tren en el paso a nivel de Glinzendorf, 23/05/2011",
+ "fecha_suceso": "2011-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Glinzendorf"
+ },
+ "entidades": [],
+ "resumen": "El 23 de mayo de 2011 se produjo el descarrilamiento de un tren en el paso a nivel de Glinzendorf. El suceso está relacionado con la protección defectuosa del paso a nivel y la instalación de indicadores de limitación de velocidad. Se investigó si las disposiciones sobre señales de limitación de velocidad deberían agruparse en un conjunto de normas aplicable a todo el personal.",
+ "causa_directa": null,
+ "causas_sistemicas": "Disposiciones relativas a la instalación de indicaciones de limitación de velocidad no agrupadas en un conjunto de normas aplicable a todo el personal (operaciones/trenes y mantenimiento de infraestructura). Plazo de veinticuatro horas para instalar indicadores de limitación de velocidad en pasos a nivel con protección defectuosa podría ser excesivo. Falta de comprobaciones periódicas de la alineación de la vía tras obras que puedan afectarla.",
+ "recomendaciones": [
+  "Investigar si las disposiciones relativas a la instalación de indicaciones de limitación de velocidad deberían agruparse en un conjunto de normas aplicable a todo el personal (operaciones y trenes, y mantenimiento de infraestructura). Destinatario: gestor de infraestructura, autoridad nacional de seguridad.",
+  "Investigar si el plazo para instalar indicadores de limitación de velocidad debería acortarse a dos horas para pasos a nivel con protección defectuosa. Destinatario: gestor de infraestructura, autoridad nacional de seguridad.",
+  "Garantizar que se realicen comprobaciones periódicas de la alineación de la vía, incluidas al final de los períodos de trabajo, cuando se lleven a cabo obras que puedan afectar a la alineación de la vía. Destinatario: gestor de infraestructura, autoridad nacional de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

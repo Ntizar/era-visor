@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-r2016-04-2-safety-recommendations",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/R2016-04-2 Safety Recommendations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Recomendaciones de seguridad tras accidente de metro en Helsinki (colisión de trenes de metro)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Metro de Helsinki"
+ },
+ "entidades": [
+  "Helsinki City Transport",
+  "Autoridad de Investigación de Seguridad",
+  "Agencia Finlandesa de Seguridad del Transporte",
+  "Agencia Ferroviaria Europea (ERA)"
+ ],
+ "resumen": "Extracto de las recomendaciones de seguridad emitidas por la Autoridad de Investigación de Seguridad de Finlandia tras un accidente de colisión entre trenes de metro en Helsinki. Se identificaron anomalías de diseño en el dispositivo de seguridad transmitidas a lo largo de dos generaciones, deficiencias en el sistema de gestión de la seguridad de Helsinki City Transport y falta de planificación adecuada del tráfico nocturno. También se retoman recomendaciones pendientes sobre formación de conductores emitidas tras un accidente anterior de tranvías en Mäkelänkatu en 2008.",
+ "causa_directa": null,
+ "causas_sistemicas": "Anomalía de diseño en el dispositivo de seguridad transmitida a lo largo de dos generaciones; sistema de gestión de la seguridad poco desarrollado con deficiencias en el tratamiento de desviaciones de seguridad y riesgo de colisión no identificado; tráfico nocturno de pruebas y enseñanza no planificado ni coordinado suficientemente; programa de formación deficiente y sin documentación del progreso de aprendizaje.",
+ "recomendaciones": [
+  "[2017-S22] Helsinki City Transport y el proveedor del dispositivo de seguridad deben investigar y analizar exhaustivamente los requisitos relativos a la seguridad operativa del sistema ferroviario de metro, a fin de evitar que posibles anomalías se transmitan al siguiente sistema durante la revisión actual del dispositivo de seguridad.",
+  "[2017-S23] La Agencia Finlandesa de Seguridad del Transporte debe garantizar que el sistema de gestión de la seguridad de Helsinki City Transport se desarrolle de modo que cumpla los requisitos establecidos por la Agencia Ferroviaria Europea (ERA). Extender a todos los operadores de transporte ferroviario urbano.",
+  "[2017-S24] Helsinki City Transport debe programar los trenes de metro nocturnos y otras unidades y elaborar un programa de conducción para ellos.",
+  "[2017-S25] Helsinki City Transport debe garantizar que las recomendaciones S265 y S266 emitidas previamente por la Autoridad de Investigación de Seguridad se extiendan también al tráfico de metro."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se mencionan puertas cortafuegos antihumo en estaciones subterráneas del nuevo Metro Oeste como observación adicional sobre seguridad operativa.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

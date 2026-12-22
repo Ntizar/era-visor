@@ -1,0 +1,48 @@
+{
+ "id": "uk-304",
+ "pais": "GB",
+ "erail_id": "UK-304",
+ "md_es": "md-es/UK/2007/070808_R292007_Pickering_05052007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "29/2007",
+ "titulo": "Colisión de una locomotora de vapor con los coches en la estación de Pickering, North Yorkshire Moors Railway",
+ "fecha_suceso": "2007-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pickering",
+  "provincia": "North Yorkshire",
+  "pk": null,
+  "linea": "Grosmont–Pickering",
+  "texto": "Extremo sur de la estación de Pickering, terminal sur de la línea; maniobra de cambio de sentido desde el apartadero hacia la vía de andén uno"
+ },
+ "entidades": [
+  "North Yorkshire Moors Railway (NYMR)",
+  "Network Rail",
+  "RAIB"
+ ],
+ "resumen": "El 5 de mayo de 2007, a las 15:24 hrs, durante la maniobra de cambio de sentido del tren procedente de Grosmont en la estación de Pickering, la locomotora de vapor BR 62005 entró en la vía de andén de la que provenía y colisionó a baja velocidad con los coches que había dejado allí. La colisión fue causada porque el maquinista no cambió los desvíos antes de dar permiso al fogonero para conducir la locomotora a través de ellos. Varios pasajeros fueron derribados dentro del coche salón, aunque ninguno resultó gravemente herido. El maquinista alteró posteriormente la escena al mover la locomotora sin autorización de la RAIB.",
+ "causa_directa": "El maquinista no cambió los desvíos antes de volver a subir a la locomotora. Tenía la convicción de que ya lo había hecho y, al ver la señal de superficie en indicación de vía libre, dio permiso al fogonero para proceder.",
+ "causas_sistemicas": "El maquinista se sintió bajo presión de tiempo para preparar la salida del tren. Ninguno de los miembros de la tripulación podía ver la posición real de los desvíos desde la cabina debido a la proximidad y al tamaño de la caldera de la locomotora. La señal de superficie solo indicaba que la locomotora podía entrar en la estación, pero no indicaba la posición de los desvíos.",
+ "recomendaciones": [
+  "La NYMR debería dictaminar de inmediato que la persona que opere los desvíos manuales de Pickering sur debe permanecer en los desvíos después de operarlos, y solo ordenar el paso de una locomotora cuando la señal de superficie dé indicación de vía libre, tras volver a comprobar la posición de los desvíos.",
+  "La NYMR debería instalar un sistema en Pickering sur que proporcione a la tripulación del tren en la cabina una indicación sobre la posición de los desvíos.",
+  "La NYMR debería introducir procedimientos para garantizar que después de un accidente no se mueva ningún material rodante ni otra evidencia sin considerar el efecto sobre las personas implicadas, y solo en cumplimiento de las Rail Accident (Investigation and Reporting) Regulations, 2005."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-05-05",
+ "titulo_erail": "Trains collision, 05/05/2007, Pickering Station on the North Yorkshire Moors Railway (United Kingdom)",
+ "ubicacion_erail": "Pickering Station on the North Yorkshire Moors Railway",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.2472695,
+ "lng": -0.7784454,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pickering",
+ "estacion": "Pickering"
+}

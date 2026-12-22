@@ -1,0 +1,50 @@
+{
+ "id": "uk-522",
+ "pais": "GB",
+ "erail_id": "UK-522",
+ "md_es": "md-es/UK/2008/090211_R032009_Terryhoogan_09032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2009",
+ "titulo": "Descarrilamiento de un vehículo mixto carretera-ferrocarril en Terryhoogan, cerca de Scarva, Irlanda del Norte",
+ "fecha_suceso": "2008-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Terryhoogan",
+  "provincia": "Irlanda del Norte",
+  "pk": null,
+  "linea": "Dublín–Belfast",
+  "texto": "Terraplén estrecho con taludes empinados, línea 'down' hacia Belfast, a 1,37 millas (2,20 km) al sur de la estación en desuso de Tandragee, zona de trabajo"
+ },
+ "entidades": [
+  "NI Railways",
+  "McLaughlin and Harvey",
+  "Northern Excavators",
+  "Chieftain Trailers"
+ ],
+ "resumen": "Una excavadora mixta carretera-ferrocarril y dos vagones mixtos carretera-ferrocarril descarrilaron en Terryhoogan, cerca de Scarva, durante trabajos de refuerzo de un talud. La excavadora descendió por un talud pronunciado antes de volcarse y detenerse de costado. Su descenso descarriló los vagones arrastrándolos parcialmente por el borde del talud. Nadie resultó herido. Los daños se limitaron al tren de rodadura y carrocería de la excavadora y los vagones, y daños menores en la infraestructura.",
+ "causa_directa": "El ascenso de la pestaña de la rueda de riel trasera derecha de la excavadora: la fuerza de contacto lateral generó una fuerza vertical que excedió el peso aplicado a través de ella, forzando a la rueda a subir, pasar por encima y salir del riel.",
+ "causas_sistemicas": "Ni NI Railways ni McLaughlin and Harvey disponían de un proceso para planificar el trabajo con excavadora considerando la relación entre pendiente, lubricación por lluvia y carga de vagones, ni establecieron un límite al peso remolcado. El supervisor de ingeniería y el coordinador de seguridad de vía desconocían la necesidad de limitar la carga en pendientes. Tampoco existía un proceso para verificar que Northern Excavators mantenía los vehículos a un estándar aceptable.",
+ "recomendaciones": [
+  "The Downpatrick and County Down Railway debe mantener el excavador de modo que distribuya su peso adecuadamente en modo de circulación baja, modificar el manual de operación para prohibir ajustes de distribución de peso a sensación, y formar y evaluar a su personal en el método correcto de operación.",
+  "Northern Ireland Railways y McLaughlin and Harvey deben establecer un proceso de planificación del trabajo que considere todos los factores que puedan afectar a la operación segura de vehículos carretera-vía e identifique medidas para eliminar o mitigar dichos factores.",
+  "Northern Ireland Railways debe identificar claramente a los miembros del personal responsables de garantizar la seguridad de los movimientos de vehículos en los lugares de trabajo, comunicar el proceso de planificación y hacerlo parte de la formación y evaluación.",
+  "Northern Ireland Railways debe establecer un proceso para la inspección y evaluación periódicas de los vehículos carretera-vía y sus vagones asociados antes de permitir su operación en su infraestructura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-03-09",
+ "titulo_erail": "Train derailment, 09/03/2008, On the Belfast to Dublin route at a location known as Terryhoogan bog, near Scarva, Northern Ireland (United Kingdom)",
+ "ubicacion_erail": "On the Belfast to Dublin route at a location known as Terryhoogan bog, near Scarva, Northern Ireland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.3317503,
+ "lng": -6.3665402,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Scarva",
+ "estacion": "Scarva"
+}

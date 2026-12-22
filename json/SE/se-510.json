@@ -1,0 +1,42 @@
+{
+ "id": "se-510",
+ "pais": "SE",
+ "erail_id": "SE-510",
+ "md_es": "md-es/SE/2008/Report-extract_04062008-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2010:04",
+ "titulo": "Descarrilamiento del tren de viajeros 814 d entre Rotebro y Upplands Väsby, Suecia",
+ "fecha_suceso": "2008-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Estocolmo–Uppsala",
+  "texto": "Vía libre entre Rotebro y Upplands Väsby"
+ },
+ "entidades": [
+  "SJ (implicada por el tren de viajeros 814 d)",
+  "Transportstyrelsen (Agencia Sueca de Transportes)"
+ ],
+ "resumen": "El 4 de junio de 2008 a las 08:53, el primer eje de la locomotora delantera del tren de viajeros 814 d se descarriló en vía libre entre Rotebro y Upplands Väsby. El conductor había notado vibraciones y ruidos de golpeteo procedentes de la locomotora durante el trayecto desde Estocolmo hacia Uppsala. La causa inmediata fue el reventón de la pestaña de la rueda del primer eje lado izquierdo debido a la fatiga del material. El tren se detuvo tras recorrer aproximadamente 1 109 metros tras aplicarse los frenos de emergencia.",
+ "causa_directa": "La pestaña de la rueda del primer eje del lado izquierdo reventó debido a la fatiga del material y se desprendió, provocando el descarrilamiento de la locomotora.",
+ "causas_sistemicas": "El dispositivo destinado a mantener la pestaña en su lugar en caso de reventón no estaba diseñado para esa función. Faltaba retroalimentación sistemática de experiencias sobre incidentes anteriores de pestañas de rueda rotas, lo que habría podido llevar a inspecciones más exhaustivas de ruedas aplanadas. El apoyo a las operaciones no disponía de instrucciones y procedimientos suficientes sobre cómo responder a informes de ruedas aplanadas graves.",
+ "recomendaciones": [
+  "A la Agencia Sueca de Transportes (Transportstyrelsen): explorar la posibilidad de garantizar la implementación de un estudio exhaustivo sobre los riesgos de fatiga de materiales en las pestañas de las ruedas causada por largos recorridos o altas velocidades. (RJ 2010:04 R1)",
+  "A la Agencia Sueca de Transportes (Transportstyrelsen): garantizar que las empresas ferroviarias dispongan de procedimientos que aseguren que las ruedas se inspeccionen adecuadamente para evitar que ruedas con fracturas incipientes abandonen el taller sin ser atendidas. (RJ 2010:04 R2)",
+  "A la Agencia Sueca de Transportes (Transportstyrelsen): garantizar que las empresas ferroviarias dispongan de procedimientos que ayuden al personal a tomar las medidas adecuadas cuando informen de averías que puedan tener graves implicaciones para la seguridad. (RJ 2010:04 R3)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-06-04",
+ "titulo_erail": "Train derailment, 2008-06-04, Open line between the stations Rotebro and Upplands Väsby who are located om the main line between Stockholm and Uppsala. (Sweden)",
+ "ubicacion_erail": "Open line between the stations Rotebro and Upplands Väsby who are located om the main line between Stockholm and Uppsala.",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

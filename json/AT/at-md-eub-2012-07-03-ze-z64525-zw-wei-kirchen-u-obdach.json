@@ -1,0 +1,43 @@
+{
+ "id": "at-md-eub-2012-07-03-ze-z64525-zw-wei-kirchen-u-obdach",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_2012-07-03_ZE_Z64525_zw.Weißkirchen_u._Obdach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.307-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento del tren 64525 por inundación entre las estaciones de Weißkirchen y Obdach (Austria)",
+ "fecha_suceso": "2012-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Weißkirchen",
+  "provincia": "Estiria",
+  "pk": "11,700",
+  "linea": "45701",
+  "texto": "Tramo entre la estación de Weißkirchen y la estación de Obdach, pk 11,700, socavación del lecho de vía tras puente sobre el Kathalbach (km 11,935)"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "Rail Cargo Austria AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 3 de julio de 2012, tras lluvias torrenciales de hasta 180 mm/m² en 90 minutos, el arroyo Kathalbach desbordó por encima de la línea ferroviaria y del puente en el km 11,935. La obstrucción de una alcantarilla en el km 11,694 impidió el drenaje del agua, que fluyó sobre los raíles y socavó masivamente el lecho de vía en dos puntos (km 11,700 y km 11,820). El segundo y tercer vagón del tren de mercancías Z 64525 descarrilaron al pasar por la zona socavada en el km 11,700. No hubo heridos ni fallecidos; los daños materiales se estimaron en 160 000 €.",
+ "causa_directa": "Socavamiento de la superestructura del lecho de vía en el pk 11,700 como consecuencia de la obstrucción de una alcantarilla causada por un temporal violento con lluvia torrencial, lo que provocó el descarrilamiento del segundo y tercer vagón del tren Z 64525.",
+ "causas_sistemicas": "La alcantarilla en el km 11,694 no estaba dimensionada para el volumen de agua generado por la precipitación extrema (180 mm/m² en 90 minutos), impidiendo el drenaje controlado del desbordamiento del Kathalbach.",
+ "recomendaciones": [
+  "Garantizar que los tramos de vía amenazados (Zona Roja) sean incluidos a nivel nacional austriaco por los IM en un catálogo de «Peligros catastróficos por fenómenos naturales», y que durante y después de situaciones meteorológicas extremas solo puedan ser recorridos a la vista (con orden V). Dirigida a: todos los IM.",
+  "Garantizar que los datos del tren correspondan a la formación real del tren. Dirigida a: RU.",
+  "Comprobar si en las cartas hidrográficas la denominación correcta debe ser «Kathalbach» en lugar de «St Georgener Bach». Dirigida a: Landeshauptmann de Estiria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

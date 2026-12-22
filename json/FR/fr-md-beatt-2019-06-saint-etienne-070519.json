@@ -1,0 +1,48 @@
+{
+ "id": "fr-md-beatt-2019-06-saint-etienne-070519",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2019/BEATT-2019-06 - Saint-Etienne_070519.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2019-06",
+ "titulo": "Colisión entre un tren exprés regional y un vehículo ligero en el paso a nivel n.º 302 de Saint-Étienne (42)",
+ "fecha_suceso": "2019-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Saint-Étienne Chateaucreux",
+  "provincia": "Loire (42)",
+  "pk": null,
+  "linea": "Saint-Étienne a Roanne",
+  "texto": "Paso a nivel n.º 302, municipio de Saint-Étienne, bulevar Thiers, aproximación norte"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "BEA-TT"
+ ],
+ "resumen": "El 7 de mayo de 2019 hacia las 15:10, el tren exprés regional n.º 889 925 procedente de Boën-sur-Lignon con destino a Saint-Étienne Chateaucreux embistió un vehículo ligero (Renault Clio) en el paso a nivel n.º 302 de Saint-Étienne. El conductor del vehículo, de 20 años, no se detuvo pese a los semáforos intermitentes en rojo y la barrera bajada; rodeó la isleta central y tomó la vía en sentido contrario. El tren circulaba a 88 km/h y activó la frenada de emergencia al mismo segundo del choque. No hubo heridos ni en el vehículo ni en el tren.",
+ "causa_directa": "La entrada del conductor del vehículo ligero en el paso a nivel n.º 302 sin detenerse, bordeando la primera semibarrera en posición baja y girando a la derecha por la izquierda de la isla separadora central, mientras la señalización luminosa del PN estaba activada.",
+ "causas_sistemicas": "Desconocimiento del lugar por parte del conductor, seguimiento ciego de la navegación por teléfono móvil, baja legibilidad del panel de advertencia del PN desde la aproximación norte, proximidad entre el PN y un cruce semaforizado que podía mostrar semáforos en verde cuando el PN estaba cerrado, y abundancia de elementos visuales (publicidad, señalización direccional y de advertencia) que dificultaban la identificación de la información esencial de seguridad.",
+ "recomendaciones": [
+  "R1 – Dirigida a Saint-Étienne Métropole: Estudiar la mejora de la legibilidad del PN n.º 302 desde la aproximación norte, actuando especialmente sobre la señalización vertical y la vegetación.",
+  "R2 – Dirigida a Saint-Étienne Métropole: Estudiar las posibilidades de reorganizar la asignación de vías en el sentido norte-sur o modificar los flujos de entrada al PN n.º 302, y examinar la viabilidad de asignar un semáforo de giro a la derecha que permanezca en rojo cuando el PN esté cerrado.",
+  "R3 – Dirigida a Saint-Étienne Métropole: Estudiar la supresión de elementos de publicidad en propiedades rodadas que distraigan a los usuarios que se aproximan al PN n.º 302 y suprimir interferencias entre señalización direccional y de advertencia/reglamentación.",
+  "R4 – Dirigida a SNCF Réseau: Estudiar la supresión de elementos de publicidad eventualmente presentes en propiedades ferroviarias que puedan distraer a los usuarios rodados que se aproximan al PN n.º 302."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-05-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4436149,
+ "lng": 4.3996073,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saint-Étienne Châteaucreux",
+ "estacion": "Saint-Étienne Châteaucreux"
+}

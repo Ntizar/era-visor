@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-120507-140907",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_120507_140907.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "030/2007",
+ "titulo": "Arrollamiento de persona en pk 508+180 de la línea Santander-Palencia, cerca del antiguo apeadero de Camargo (Cantabria)",
+ "fecha_suceso": "2007-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "apeadero de Camargo",
+  "provincia": "Cantabria",
+  "pk": "508+180",
+  "linea": "Línea 160 Santander-Palencia",
+  "texto": "Plena vía, entre los apeaderos de Maliaño y Muriedas-Bahía, trayecto Boo-Muriedas, paso vicioso junto al antiguo apeadero de Camargo"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "El 12 de mayo de 2007 a las 21:55, el tren de larga distancia 77 (locomotora 269604, 9 vehículos) arrolló mortalmente a una persona externa a la actividad ferroviaria que cruzaba la vía por un paso no habilitado en el pk 508+180 de la línea Santander-Palencia, junto al antiguo apeadero de Camargo. El tren circulaba a 118 km/h cuando la víctima invadió el gálibo. La prueba de alcoholemia al maquinista fue negativa y su actuación fue considerada correcta.",
+ "causa_directa": "Imprudencia de la víctima al cruzar la vía por lugar no autorizado (paso vicioso), invadiendo el gálibo del tren 77.",
+ "causas_sistemicas": "Existencia de un paso vicioso no habilitado que da acceso a ambos lados de la vía junto al antiguo apeadero de Camargo; los cerramientos urbanos previstos estaban aprobados y licitados pero aún no ejecutados.",
+ "recomendaciones": [
+  "Ejecutar los cerramientos previstos en el paso vicioso a la mayor brevedad posible.",
+  "Intensificar la vigilancia de estos pasos viciosos y sensibilizar a la población de los riesgos de cruzar las vías por lugares no autorizados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

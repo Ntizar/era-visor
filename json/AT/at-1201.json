@@ -1,0 +1,43 @@
+{
+ "id": "at-1201",
+ "pais": "AT",
+ "erail_id": "AT-1201",
+ "md_es": "md-es/AT/2011/SB_2011-06-18_Entgleisung_Z_1207_Martinswand.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren ICE 1207 por flujo de lodo en la Gran galería de protección contra avalanchas, estación Martinswand",
+ "fecha_suceso": "2011-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Martinswand",
+  "provincia": "Tirol",
+  "pk": "7,040",
+  "linea": "35101",
+  "texto": "Vía 201 (lado de montaña), dentro de la «Gran galería de protección contra avalanchas» (pk 7,004 a pk 7,070), sentido Innsbruck"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB Infrastruktur AG",
+  "ÖBB Personenverkehr AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 18 de junio de 2011, tras lluvias intensas continuas, un arroyo normalmente seco se desbordó y penetró dentro de la «Gran galería de protección contra avalanchas» en la línea 35101, arrastrando unos 200 m³ de grava. El flujo de lodo alcanzó la vía justo cuando el tren ICE 1207 pasaba por el pk 7,040, provocando el descarrilamiento del coche transformador principal 1 situado en cabeza. El tren osciló y quedó detenido a unos 50 metros de la vía. No hubo heridos ni fallecidos; los daños materiales se estimaron en unos 600.000 €. La línea permaneció cortada entre Martinswand y Hochzirl durante aproximadamente dos días.",
+ "causa_directa": "Un arroyo normalmente seco, crecido por lluvias intensas continuas, abandonó su cauce rocoso junto a un camino forestal construido en otoño de 2010, excavó bajo las estructuras del camino y penetró dentro de la galería protectora contra avalanchas arrastrando unos 200 m³ de grava, lo que causó el descarrilamiento del coche transformador 1 del ICE 1207.",
+ "causas_sistemicas": "Entre el nuevo camino forestal (construido en otoño de 2010) y la galería protectora contra avalanchas se había acumulado un potente cuerpo de grava que facilitó la erosión subterránea hacia el interior de la galería. La lluvia torrencial continua fue el factor desencadenante adicional.",
+ "recomendaciones": [
+  "A 27/2011 – Garantizar que se restablezca lo antes posible un cauce consolidado entre el camino forestal y la galería para evitar un evento similar. Dirigida a: IM.",
+  "A 28/2011 – Comprobar si la acumulación de balasto en el techo de la galería debe eliminarse a intervalos regulares (aplicable también a otras galerías). Dirigida a: IM."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-06-18",
+ "titulo_erail": "Trains collision with an obstacle, 2011-06-18, ÖBB-Strecke 35101 von Innsbruck Westbf nach Staatsgrenze nächst Scharnitz (Mittenwald (D)) - Bf Martinswand // ÖBB-Line 35101 from station Innsbruck Westbf to Boarder near station Schrnitz (station Mittenwald (D)) - Station Martinswand. (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 35101 von Innsbruck Westbf nach Staatsgrenze nächst Scharnitz (Mittenwald (D)) - Bf Martinswand // ÖBB-Line 35101 from station Innsbruck Westbf to Boarder near station Schrnitz (station Mittenwald (D)) - Station Martinswand.",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

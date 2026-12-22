@@ -1,0 +1,43 @@
+{
+ "id": "hr-5576",
+ "pais": "HR",
+ "erail_id": "HR-5576",
+ "md_es": "md-es/HR/2017/HR 27.10.2017 KI Gornja Stubica web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-19 - 21",
+ "titulo": "Colisión entre tren de pasajeros y vehículo particular en el paso a nivel de Gornja Stubica, Croacia",
+ "fecha_suceso": "2017-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Gornja Stubica",
+  "provincia": null,
+  "pk": "12+477",
+  "linea": "L202 Hum – Lug – Gornja Stubica",
+  "texto": "Paso a nivel ŽCP Gornja Stubica, PK 12+477, línea L202"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ Passenger Transport (HŽ PT)"
+ ],
+ "resumen": "El 27 de octubre de 2017, un vehículo particular Audi A4 cruzó el paso a nivel de Gornja Stubica sin detenerse ni ceder el paso, siendo impactado por el tren de pasajeros n.º 3229 (unidad diésel serie 7121) que circulaba desde la estación Gornja Stubica hacia Zabok. El choque ocurrió a las 18:55 h con visibilidad reducida por oscuridad y niebla. No hubo heridos, pero sí daños materiales en los vehículos y en la infraestructura. El gestor de infraestructura HŽ Infrastruktura instaló posteriormente dispositivos activos de protección (luz, sonido y barrera semiautomática) en dicho paso a nivel, poniéndolos en servicio el 16 de abril de 2018.",
+ "causa_directa": "El cruce del paso a nivel por parte del vehículo particular inmediatamente antes de la llegada del tren de pasajeros al mismo.",
+ "causas_sistemicas": "El conductor del vehículo particular no se detuvo antes del paso a nivel ni cedió el paso al tren. Visibilidad reducida debido a la oscuridad y la niebla.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La AIN no emitió recomendaciones de seguridad para este accidente. El gestor de infraestructura HŽ Infrastruktura ya había adoptado medidas correctivas equipando el paso a nivel con señalización activa (SV+ZV+POL), en servicio desde el 16 de abril de 2018.",
+ "fecha": "2017-10-27",
+ "titulo_erail": "Level crossing accident, 27-10-17, Gornja Stubica (Croatia)",
+ "ubicacion_erail": "Gornja Stubica",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.9832623,
+ "lng": 16.004144,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gornja Stubica",
+ "estacion": "Gornja Stubica"
+}

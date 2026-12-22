@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2010-383-5-21082010-hajm-sk-r-p-tf-rd",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-383-5-21082010_Hajmáskér-Pétfürdő.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-383-5",
+ "titulo": "Atropellamiento de ciclista en paso a nivel AS316 entre las estaciones de Hajmáskér y Pétfürdő (Hungría)",
+ "fecha_suceso": "2010-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hajmáskér / Pétfürdő",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel AS316, en las afueras de la localidad de Öskü, entre las estaciones de Hajmáskér y Pétfürdő"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 21 de agosto de 2010 a las 16:50, el tren de viajeros n.º 9053 atropelló a un ciclista en el paso a nivel protegido por semáforo AS316, situado en Öskü, entre las estaciones de Hajmáskér y Pétfürdő. El ciclista accedió al paso a nivel ignorando la señal roja del semáforo que prohibía el avance y falleció en el lugar. El tren no superaba la velocidad autorizada de 80 km/h y el semáforo funcionaba correctamente. No hubo heridos en el tren ni daños en la infraestructura o el vehículo ferroviario.",
+ "causa_directa": "El ciclista accedió al paso a nivel ignorando la indicación del semáforo luminoso AS316, que funcionaba correctamente y prohibía el avance. La Comisión de Investigación atribuye el accidente a un factor humano relacionado con el ciclista (ceguera por inatención o infracción intencionada de las normas).",
+ "causas_sistemicas": "El triángulo de visibilidad reducido no está garantizado en ninguna dirección debido a las condiciones del terreno; sin embargo, esto no afectó a la visibilidad del paso a nivel ni a la detección de la señalización.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

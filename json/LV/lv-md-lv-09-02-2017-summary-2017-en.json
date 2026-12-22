@@ -1,0 +1,47 @@
+{
+ "id": "lv-md-lv-09-02-2017-summary-2017-en",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2017/LV 09.02.2017 Summary_2017 _EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de la sección B de la locomotora diésel 2TE10M n.º 3424 en la estación de Jelgava",
+ "fecha_suceso": "2017-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Jelgava",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía n.º 10 de la estación de Jelgava"
+ },
+ "entidades": [
+  "LDZ Rolling Stock Service, Ltd.",
+  "Inspección Técnica Ferroviaria Estatal"
+ ],
+ "resumen": "El 9 de febrero de 2017 a las 22:50, la sección «B» de la locomotora diésel 2TE10M n.º 3424 se incendió en la vía n.º 10 de la estación de Jelgava. El motor diésel comenzó a funcionar en régimen anormal tras ser puesto en marcha, y los intentos de la tripulación para detenerlo fracasaron. El compartimento del motor se llenó de humo y se originó un incendio en la zona del turbocompresor. La tripulación intentó extinguir el fuego con la espuma contra incendios estacionaria sin éxito.",
+ "causa_directa": "El funcionamiento del motor de la sección «B» en régimen anormal (sobrevolocidad) provocó el incendio. La sobrevolocidad fue causada por el giro del eje del barril de la bomba de inyección de combustible de alta presión, que perdió la conexión con la cremallera de la bomba.",
+ "causas_sistemicas": "Deficiencias en el inventario y control de componentes sustituidos durante el mantenimiento técnico y la reparación de renovación de la locomotora diésel. Falta de documentación y examen del alcance y calidad de los trabajos de mantenimiento y reparación.",
+ "recomendaciones": [
+  "Recomendación 2018-1: LDZ Rolling Stock Service, Ltd. debe implantar procedimientos para registrar cada componente sustituido en cada locomotora diésel durante el mantenimiento técnico y la reparación de renovación, incluyendo detalles del barril y del soporte, a fin de controlar la cantidad de reparaciones y la duración de la explotación del componente.",
+  "Recomendación 2018-2: LDZ Rolling Stock Service, Ltd. debe implantar procedimientos para que la ejecución del mantenimiento técnico y la reparación de renovación de la locomotora diésel sean examinados y documentados, a fin de controlar el alcance y la calidad de los trabajos realizados.",
+  "Recomendación 2018-3: La Inspección Técnica Ferroviaria Estatal debe presentar propuestas de modificación legislativa para establecer en la legislación la norma de investigar los incendios de material rodante que no constituyan accidentes graves."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-02-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.641437,
+ "lng": 23.7339107,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jelgava",
+ "estacion": "Jelgava"
+}

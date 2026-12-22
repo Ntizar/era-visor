@@ -1,0 +1,50 @@
+{
+ "id": "de-md-untersuchungsbericht-25-06-2012",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2012/Untersuchungsbericht 25 06 2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2012-06/168-3323",
+ "titulo": "Incendio de vehículo en tren regional RB 11958 entre Hp Eilendorf y Aachen-Rothe Erde (Alemania)",
+ "fecha_suceso": "2012-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Aachen-Rothe Erde",
+  "provincia": null,
+  "pk": "66,0",
+  "linea": "Stolberg(Rheinl.) Hbf – Aachen-Rothe Erde",
+  "texto": "Entre el punto de parada (Hp) Eilendorf y la estación (Bf) Aachen-Rothe Erde, vía 2600"
+ },
+ "entidades": [
+  "DB Regio NRW GmbH",
+  "DB Regio AG",
+  "Bombardier Transportation"
+ ],
+ "resumen": "El 25.06.2012, durante la circulación del tren regional RB 11958 entre Stolberg(Rheinl.) Hbf y Aachen-Rothe Erde, se produjo un incendio en uno de los dos trenes diésel de tracción múltiple VT 643 acoplados. El tren se detuvo mediante frenado de emergencia entre Hp Eilendorf y Bf Aachen-Rothe Erde. El VT 643 225-5 remolcado se quemó casi por completo, con daños materiales de aproximadamente 2.092.000 €. No hubo víctimas mortales ni heridas.",
+ "causa_directa": "Fallos de aislamiento en ambos trenes (TZ): uno en el circuito positivo de alta corriente y otro en el circuito negativo. Al acoplar los vehículos, se produjo una alta corriente de fuga que sobrecargó componentes y cables no dimensionados para ello, generando calor suficiente para provocar la ignición y el incendio del vehículo.",
+ "causas_sistemicas": "No se identificó un error sistémico como causa del incendio. Fue la concatenación de circunstancias extremadamente desfavorables: fallos de aislamiento ocultos o progresivos en ambos vehículos, combinados con la operación en tracción múltiple de dos unidades con errores de aislamiento opuestos (positivo y negativo). La supervisión preventiva técnicamente asistida no detectó los fallos previos.",
+ "recomendaciones": [
+  "M-1: Publicación inmediata de instrucciones para el centro de control y los conductores de las unidades motrices sobre la verificación de errores de aislamiento como parte del servicio diario de cierre, documentando el resultado en el libro de entrega.",
+  "Al tomar el vehículo, el conductor debe verificar la disposición operativa del tren motor; en caso de error de aislamiento en el área positiva, debe rechazar una tracción múltiple anunciada.",
+  "Los vehículos con errores de aislamiento detectados deben ser conducidos por el centro de control lo antes posible, máximo hasta la reparación planificada.",
+  "Los vehículos con errores de aislamiento no deben ser liberados para servicio de pasajeros tras inspección vinculada al mantenimiento; el fallo debe subsanarse en plazo ordenado.",
+  "M-3: Registrar y evaluar los vehículos afectados por errores de aislamiento (circuito positivo y negativo) en la documentación de mantenimiento; en caso de fallos frecuentes, realizar verificación especial y optimización constructiva."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7696106,
+ "lng": 6.1152222,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aachen-Rothe Erde",
+ "estacion": "Aachen-Rothe Erde"
+}

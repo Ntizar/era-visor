@@ -1,0 +1,46 @@
+{
+ "id": "uk-4749",
+ "pais": "GB",
+ "erail_id": "UK-4749",
+ "md_es": "md-es/UK/2015/UK 12.03.2015 Clapham.md",
+ "modelo": "qwen4-max",
+ "expediente": "04/2016",
+ "titulo": "Pasajera atrapada en las puertas del tren y arrastrada en la estación de Clapham South, Londres",
+ "fecha_suceso": "2015-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Clapham South",
+  "provincia": "Sur de Londres",
+  "pk": null,
+  "linea": "Northern line",
+  "texto": "Andén norte (sentido norte) de la estación de Clapham South, en túnel de vía única con curva a la derecha; aproximadamente a 7 km del extremo sur de la Northern line en Morden"
+ },
+ "entidades": [
+  "London Underground Ltd",
+  "Alstom Transport UK Ltd"
+ ],
+ "resumen": "Sobre las 08:00 horas del jueves 12 de marzo de 2015, el abrigo de una pasajera quedó atrapado en las puertas de un tren de la Northern line con destino norte en la estación de Clapham South del metro de Londres. Durante el cierre de puertas se detectó una obstrucción y las puertas se reabrieron; la pasajera, que había subido pero encontraba incómodo el espacio disponible, retrocedió al andén para esperar el siguiente tren y el borde de su abrigo quedó atrapado al cerrarse de nuevo las puertas. El objeto no era lo bastante grande para ser detectado por el sistema de control de puertas y el operador del tren, desconociendo la situación, puso el tren en marcha. Al observar movimientos inusuales en el andén a través de las cámaras de la cabina aplicó los frenos, pero antes de detenerse la pasajera cayó al suelo, se separó del abrigo y cayó al hueco entre el andén y el tren, que se detuvo tras unos 60 metros. La pasajera sufrió un brazo roto y lesiones en hombro y cara y fue trasladada al hospital; no hubo daños en el tren ni en la infraestructura y la estación reabrió a las 09:11 horas.",
+ "causa_directa": "El abrigo de la pasajera quedó atrapado en las puertas del tren al cerrarse estas de nuevo tras una reapertura por obstrucción, y al no ser detectado por el sistema de control de puertas el operador inició la marcha, arrastrándola por el andén hasta que cayó al hueco entre el andén y el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A London Underground: revisar la viabilidad y eficacia de las medidas para reducir los riesgos de pasajeros atrapados en las puertas y arrastrados en la interfaz andén-tren (PTI), considerando medidas ya evaluadas en su red, técnicas de otros operadores, medidas consideradas por RSSB y la última tecnología disponible, incluyendo mejor detección de objetos atrapados, mejora de los sellos de puerta para facilitar la extracción de objetos, mejor visión del PTI por los operadores (más cámaras CCTV, reubicación y monitores mayores), mejores medios para que el personal SATS alerte o detenga trenes en emergencia, rellenadores de huecos u otros medios para reducir el hueco andén-tren, adaptación de la señalización de andenes para reducir aglomeración junto a puertas/trenes y mayor concienciación de los pasajeros; la revisión debe concluir con un plan financiado y con plazos definidos.",
+  "Punto de aprendizaje para la industria ferroviaria: los diseñadores de andenes nuevos o renovados deberían incluir huecos bajo el andén para mitigar las consecuencias de caídas de pasajeros entre andén y tren/tranvía, salvo que se demuestre innecesario por puertas de borde de andén u otras medidas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Informe publicado por la Rail Accident Investigation Branch (RAIB), Department for Transport, en marzo de 2016. El texto intermedio del informe está omitido, por lo que no se dispone del detalle completo de factores causales y subyacentes.",
+ "fecha": "2015-03-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12-03-15, Clapham South (United Kingdom)",
+ "ubicacion_erail": "Clapham South",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4528372,
+ "lng": -0.1475523,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Clapham South",
+ "estacion": "Clapham South"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "bg-10433",
+ "pais": "BG",
+ "erail_id": "BG-10433",
+ "md_es": "md-es/BG/2023/BG-10433 - Final report 80132_NIB BG 2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora n.º 91520044063-3 del tren de pasajeros n.º 80132 en la estación de Yambol",
+ "fecha_suceso": "2023-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Yambol",
+  "provincia": null,
+  "pk": null,
+  "linea": "Zavoy – Yambol",
+  "texto": "Tramo entre las estaciones Zavoy y Yambol; el tren se detuvo en la tercera vía de recepción-expedición de la estación de Yambol"
+ },
+ "entidades": [
+  "BDZ-Passenger Services EOOD",
+  "SE NRIC (Empresa Estatal Compañía Nacional de Infraestructura Ferroviaria)"
+ ],
+ "resumen": "El 20/07/2023, durante la circulación del tren de pasajeros n.º 80132 entre las estaciones Zavoy y Yambol, se percibió humo en el compartimento motor de la locomotora n.º 91520044063-3. El maquinista desacopló la locomotora y continuó por inercia hasta la estación de Yambol, donde se detuvo el tren a las 15:45 h. Se declaró un incendio en la locomotora que fue extinguido por los bomberos a las 16:20 h. La locomotora quedó parcialmente calcinada y fuera de servicio. No hubo heridos ni daños a la infraestructura.",
+ "causa_directa": "Fallo en las válvulas del segundo compresor de aire, lo que provocó el funcionamiento continuo del motor eléctrico con alta intensidad de corriente y aumento inadisible de la temperatura de la unidad motriz y los cables, agravado por conexiones de cable flojas que inflamaron el aislamiento.",
+ "causas_sistemicas": "Ejecución deficiente de inspecciones y reparaciones; ampliación de los intervalos entre reparaciones de las locomotoras de las series 43, 44 y 45 mediante normativas internas departamentales; deterioro del estado técnico de las locomotoras por kilometraje acumulado y revisiones generales no realizadas; falta de trazabilidad de la calidad de las actividades de mantenimiento; carencia de unidades de rodaje y agregados suficientemente reparados; escasez de personal cualificado en los depósitos de locomotoras; modificación de la periodicidad de inspecciones sin mejorar el abastecimiento de repuestos.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ-Passenger Services EOOD deben informar al personal interesado sobre el contenido del presente informe.",
+  "Recomendación 2: BDZ PS EOOD debe realizar un análisis de los daños ocurridos que condujeron al accidente y de las subsiguientes reparaciones realizadas según fuera necesario.",
+  "Recomendación 3: BDZ PS EOOD debe llevar a cabo una revisión integral de los reglamentos de reparación y mantenimiento de las locomotoras eléctricas de las series 43, 44 y 45 que no hayan sido objeto de reparación general.",
+  "Recomendación 4: BDZ PS EOOD debe impartir formaciones periódicas para aumentar la cualificación profesional del personal de ingeniería y técnico involucrado en la reparación y mantenimiento de las locomotoras.",
+  "Recomendación 5: BDZ PS EOOD debe asignar a los depósitos de locomotoras cada locomotora que ingrese para Inspección Técnica, limpiar regularmente el compartimento del motor con aspiradora, y desmontar y limpiar minuciosamente los grandes agregados en cada Reparación Intermedia Programada.",
+  "Recomendación 6: BDZ PS EOOD debe dotar a los depósitos de locomotoras de cámaras infrarrojas para detectar puntos con temperatura elevada tras la operación prolongada de la locomotora."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-07-20",
+ "titulo_erail": "Fire occurred in locomotive of passenger train No 80132 in Yambol station on 20.07.2023",
+ "ubicacion_erail": "Yambol station",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

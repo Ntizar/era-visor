@@ -1,0 +1,52 @@
+{
+ "id": "nl-md-report-goods-train-derailment-near-apeldoorn-300403",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2003/report_goods_train_derailment_near_apeldoorn-300403.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de mercancías cerca de Apeldoorn el 30 de abril de 2003",
+ "fecha_suceso": "2003-04-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Apeldoorn",
+  "provincia": null,
+  "pk": null,
+  "linea": "Amersfoort – Apeldoorn",
+  "texto": "Cerca de Apeldoorn, al atravesar una serie de aparatos de vía con velocidad máxima permitida de 40 km/h"
+ },
+ "entidades": [
+  "Railion Nederland N.V.",
+  "ProRail Rail Traffic Control",
+  "ProRail Rail Infrastructure",
+  "Corus Strip Products IJmuiden",
+  "Inspección de Transporte y Gestión del Agua (IVW)",
+  "Ministerio de Transporte, Obras Públicas y Gestión del Agua"
+ ],
+ "resumen": "Un tren de mercancías cargado con bobinas de acero descarriló cerca de Apeldoorn el 30 de abril de 2003, causando considerables daños. El descarrilamiento se debió a que el tren atravesó una serie de aparatos de vía a 70 km/h cuando la velocidad máxima permitida era de 40 km/h. La velocidad excesiva fue causada por la falta de atención del maquinista, provocada por somnolencia y posible microsueño. Otro factor contribuyente fue el aseguramiento insuficiente de las bobinas de acero, que pudieron desplazarse durante la marcha.",
+ "causa_directa": "El tren de mercancías atravesó una serie de aparatos de vía a 70 km/h mientras la velocidad máxima permitida era de 40 km/h. La velocidad excesiva fue causada por la falta de atención del maquinista, provocada por somnolencia y la posibilidad de microsueño.",
+ "causas_sistemicas": "Deficiencias estructurales de seguridad: control insuficiente de la velocidad de los trenes de mercancías (el sistema ATB no supervisa la velocidad máxima del tren ni la curva de frenado; Railion no cartografió adecuadamente estos riesgos ni utilizó registros de viaje para supervisar a los maquinistas); aseguramiento insuficiente de la carga (coeficiente de fricción del acero aceitado no considerado adecuadamente en el proceso de Corus); supervisión insuficiente por parte de la IVW, que no trató las infracciones de velocidad en sus inspecciones ni advirtió sobre deficiencias en la evaluación de riesgos de Railion al emitir el certificado de seguridad.",
+ "recomendaciones": [
+  "A Railion Nederland N.V.: mejorar su sistema de gestión de la seguridad para reconocer y reducir los riesgos asociados a la circulación con trenes de mercancías, incluyendo proporcionar una instalación que supervise la velocidad máxima del tren cuando el maquinista falle, y supervisar el comportamiento de conducción de los maquinistas mediante lectura de registros de viaje y evaluación frecuente.",
+  "A Railion Nederland N.V.: identificar mejor los riesgos de los procesos de carga, considerando el coeficiente de fricción del acero aceitado y el riesgo de desplazamiento de bobinas, estableciendo instrucciones de carga inequívocas y eficaces.",
+  "A Corus Strip Products IJmuiden: identificar mejor los riesgos del proceso de carga (en particular bobinas aceitadas) y organizar el proceso de carga para garantizar el cumplimiento de las instrucciones de carga acordadas con el operador.",
+  "A la Inspección de Transporte y Gestión del Agua: aumentar la supervisión del transporte de mercancías, garantizando la integridad de la evaluación de riesgos del operador al emitir certificados de seguridad y elaborando un programa estructural de inspección sobre velocidades máximas de trenes de mercancías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2003-04-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2089862,
+ "lng": 5.9697859,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Apeldoorn",
+ "estacion": "Apeldoorn"
+}

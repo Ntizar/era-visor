@@ -1,0 +1,46 @@
+{
+ "id": "fr-md-versailles-130807",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/Versailles-130807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-013",
+ "titulo": "Impacto violento del tren 141 280 contra el tope en la estación de Versalles Rive Gauche (13 agosto 2007)",
+ "fecha_suceso": "2007-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Versailles Rive Gauche",
+  "provincia": null,
+  "pk": null,
+  "linea": "París-Invalides / Versalles Rive Gauche (línea C)",
+  "texto": "Vía 3, estación en vía muerta, choque contra el tope de fondo de vía a 6 km/h"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 13 de agosto de 2007 a las 10h27, el tren Transilien n.º 141 280 que realizaba el trayecto París-Invalides / Versalles Rive Gauche chocó contra el tope de la vía 3 de la estación de Versalles Rive Gauche a una velocidad de 6 km/h. El maquinista fue víctima de episodios de somnolencia irrefrenable durante la fase final de desaceleración, lo que le hizo perder el control de la conducción y no pudo frenar a tiempo. No hubo heridos; el accidente causó daños materiales en instalaciones fijas y material rodante. La causa directa se atribuyó a la somnolencia del maquinista, probablemente derivada de un déficit de sueño previo.",
+ "causa_directa": "Somnolencia irresistible del maquinista en el momento del acoplamiento del tren, probablemente originada por un déficit de sueño la noche anterior al día de servicio.",
+ "causas_sistemicas": "Déficit de sueño acumulado la noche anterior sin causa determinada con certeza. Monotonía de la conducción y baja exigencia física favorecieron la invasión del sueño. El umbral de desbloqueo de puertas a 6 km/h indujo al maquinista a reincorporar tracción cuando ya estaba en fase de somnolencia. Los topes de concepción antigua no absorbían adecuadamente la energía cinética.",
+ "recomendaciones": [
+  "R1 (SNCF): estudiar la viabilidad de reducir el umbral de velocidad por debajo del cual se desbloquean las puertas de acceso a viajeros antes de la parada del tren en las unidades automotoras Z2N; si se confirma, modificar todo el parque de unidades Z2N.",
+  "R2 (SNCF, RFF): estudiar para las vías de estaciones en vía muerta que reciban trenes Z2N la pertinencia y viabilidad de disposiciones técnicas (dispositivo amortiguador y/o última baliza de control de velocidad a ~4 km/h) para prevenir o minimizar las consecuencias de un choque contra el tope."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8003009,
+ "lng": 2.1290402,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Versailles Château Rive Gauche",
+ "estacion": "Versailles Château Rive Gauche"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c4-08r-summary-150508",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C4-08R-Summary-150508.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón cisterna de ácido sulfúrico durante maniobras en Ykspihlaja, Kokkola, Finlandia",
+ "fecha_suceso": "2008-05-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ykspihlaja",
+  "provincia": "Kokkola",
+  "pk": null,
+  "linea": null,
+  "texto": "Zona de desvíos en Ykspihlaja, Kokkola, durante maniobras"
+ },
+ "entidades": [],
+ "resumen": "El 15 de mayo de 2008 a las 17:28 h, un vagón cisterna que transportaba ácido sulfúrico descarriló durante maniobras en Ykspihlaja, Kokkola (Finlandia). El último bogie del penúltimo vagón se dirigió a la vía equivocada tras la forzada apertura de un desvío. Tres vagones sufrieron daños y la vía y el desvío también resultaron dañados. El descarrilamiento no causó trastornos al resto del tráfico ferroviario.",
+ "causa_directa": "La forzada apertura del desvío durante las maniobras provocó que el desvío volviera a su posición inicial mientras se tiraba por debajo del vagón, dirigiendo uno de los bogies a otra vía y causando el descarrilamiento. Además, la vigilancia durante las maniobras no se realizó de forma suficiente.",
+ "causas_sistemicas": "Deficiencia en la vigilancia durante las maniobras de los vagones.",
+ "recomendaciones": [
+  "A los operadores: colocar un vigilante en los escalones del último vagón cuando se maniobren varios vagones, si el vagón lo permite; si no es posible, el vigilante debe caminar junto a los vagones mientras se maniobran hacia adelante."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

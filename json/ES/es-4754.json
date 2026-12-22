@@ -1,0 +1,40 @@
+{
+ "id": "es-4754",
+ "pais": "ES",
+ "erail_id": "ES-4754",
+ "md_es": "md-es/ES/2015/ES 17.02.2015 151222-150217-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0011/2015",
+ "titulo": "Conato de colisión por rebase indebido de señal EB5 en la estación de Madrid Chamartín",
+ "fecha_suceso": "2015-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Madrid Chamartín",
+  "provincia": "Madrid",
+  "pk": "1+026",
+  "linea": "102 Bif. Aranda – Madrid Chamartín",
+  "texto": "Señal EB5 (PK 1+026), tramo Madrid Chamartín – Bif. Fuencarral, vía 4B"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 17 de febrero de 2015 a las 15:30 h en la estación de Madrid Chamartín se produjo un conato de colisión entre la maniobra para tren 21428 (material vacío de cercanías UTs 907174461505 y 907174461596) y la maniobra de la rama AVE 130003, ambas de Renfe Viajeros. El maquinista de la maniobra 21428 rebasó indebidamente la señal de entrada EB5 que se encontraba en indicación de parada, al percibir erróneamente su aspecto como «rebase autorizado». Las dos maniobras ocuparon circuitos de vía contiguos en sentido contrario, produciéndose el conato de colisión sin víctimas ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción de la maniobra para tren 21428, concretamente un error en la percepción de la indicación de la señal EB5, que en todo momento indicó parada pero el maquinista percibió como «rebase autorizado», dando lugar al rebase indebido y al consiguiente incumplimiento reglamentario.",
+ "causas_sistemicas": "Con el vehículo detenido delante de la señal EB5, en momentos puntuales el efecto del reflejo de la luz solar sobre el frontal del vehículo puede inducir a error de percepción del foco blanco de la señal a los maquinistas, haciéndoles pensar que la señal presenta indicación de rebase autorizado. La señal EB5 había sido rebasada previamente en tres ocasiones (oct-nov 2014).",
+ "recomendaciones": [
+  "No se establecen recomendaciones adicionales; se consideran adecuadas las medidas adoptadas: Adif retiró el foco blanco de la señal EB5 y Renfe Viajeros aplicó al maquinista la Carta Circular Operativa nº1 de Presidencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-17",
+ "titulo_erail": "Spad, 17-02-15, Madrid Chamartín station (Madrid) (Spain)",
+ "ubicacion_erail": "Madrid Chamartín station (Madrid)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

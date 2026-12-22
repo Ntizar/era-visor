@@ -1,0 +1,46 @@
+{
+ "id": "cz-6317",
+ "pais": "CZ",
+ "erail_id": "CZ-6317",
+ "md_es": "md-es/CZ/2020/CZ-6317-210317_Kolin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-983/2020/DI",
+ "titulo": "Colisión de una maniobra con vehículos ferroviarios detenidos en la estación de ferrocarril de Kolín",
+ "fecha_suceso": "2020-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "297,586",
+  "linea": "Havlíčkův Brod – Nymburk hl. n.",
+  "texto": "Estación de ferrocarril de Kolín, 2.º distrito de la estación de clasificación, vía de estación n.º 38"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 20 de marzo de 2020 a las 23:04 h, en la estación de ferrocarril de Kolín (República Checa), una maniobra formada por un par de vehículos ferroviarios de tracción autónomos colisionó con vehículos ferroviarios detenidos en la vía de estación n.º 38, km 297,586. No hubo daños personales, pero el daño material ascendió a 5 301 740 Kč. La causa inmediata fue la no adaptación de la velocidad de la maniobra a las condiciones de visibilidad. Se detectó una cadena de defectos en los procedimientos de autorización, información y ejecución de la maniobra.",
+ "causa_directa": "No ajuste de la velocidad de la maniobra por parte de la persona que conduce el vehículo ferroviario a la visibilidad, de modo que no se garantizó la seguridad de la maniobra.",
+ "causas_sistemicas": "Cadena de defectos: el permiso para la maniobra concedido por el despachador de la estación no contenía información mínima sobre las vías permitidas; el jefe de cuadrilla toleró dicha ausencia y no informó al conductor; la ruta de maniobra no fue establecida correctamente hasta el lugar determinado; la maniobra se puso en movimiento sin instrucción del jefe de cuadrilla, quien no adoptó posición para dirigir el movimiento ni conocía el procedimiento concreto de trabajo.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (NSA): adoptar una medida que garantice que Správa železnic, státní organizace y ČD Cargo, a. s., adopten medidas orientadas al cumplimiento estricto de las reglas de explotación al acordar la maniobra y conceder la autorización para maniobrar.",
+  "A la Autoridad Ferroviaria (NSA): ejercer la supervisión estatal sobre la actividad del gestor de infraestructura Správa železnic, státní organizace, del operador ferroviario ČD Cargo, a. s. y demás operadores, mediante inspecciones regulares y eficaces, en particular sobre los procedimientos durante la maniobra."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-20",
+ "titulo_erail": "Trains collision, 20-03-20, Kolín station (Czech Republic)",
+ "ubicacion_erail": "Kolín station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

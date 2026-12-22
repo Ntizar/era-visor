@@ -1,0 +1,43 @@
+{
+ "id": "de-md-135-emden-05-04-19",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2019/135_Emden_05-04-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-04/003-3323",
+ "titulo": "Colisión de tren de mercancías EZ 50783 con Tfz detenido en vía muerta 179 en Emden Rangierbahnhof",
+ "fecha_suceso": "2019-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Emden Rbf",
+  "provincia": null,
+  "pk": "0,96",
+  "linea": null,
+  "texto": "Vía 179 (vía muerta), estación Emden Rangierbahnhof, punto kilométrico 0,96"
+ },
+ "entidades": [
+  "DB Cargo AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 05.04.2019 a las 11:24 h, el tren de mercancías EZ 50783 de DB Cargo AG, al salir de la vía 145 de la estación Emden Rangierbahnhof, colisionó con un vehículo tractriz (Tfz) de la BR 294 que se encontraba detenido en la vía muerta 179. El Tfz fue empujado más allá del final de vía hasta el paso a nivel en el km 0,985, descarrilando con los cuatro ejes. No hubo fallecidos; el maquinista del Tfz resultó herido leve. Los daños materiales estimados ascienden a unos 295.000 euros.",
+ "causa_directa": "Error de trabajo del maquinista del tren EZ 50783: tras un empuje previo de unos 5 m para situarse junto a la señal, no volvió a poner el conmutador de dirección en posición de marcha hacia delante y puso el tren en movimiento erróneamente en sentido inverso, acelerando hasta 21 km/h durante 235 m hasta colisionar con el Tfz en la vía 179.",
+ "causas_sistemicas": "No se realizó la prueba de puesta en marcha prescrita según el reglamento de explotación (BRW 5333, apartado 3(3)) de DB Cargo AG. Posiblemente no pueda descartarse una alteración de la salud del Tf en la salida del tren; no existen datos sobre comprobación o resultado de ingesta de alcohol u otras sustancias embriagadoras.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-04-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3604719,
+ "lng": 7.2051683,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Emden Rbf",
+ "estacion": "Emden Rbf"
+}

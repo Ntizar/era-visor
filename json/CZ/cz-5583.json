@@ -1,0 +1,43 @@
+{
+ "id": "cz-5583",
+ "pais": "CZ",
+ "erail_id": "CZ-5583",
+ "md_es": "md-es/CZ/2018/CZ 24.01.2018 20180809_DI_Brvany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-281/2018/DI",
+ "titulo": "Colisión del tren regional Os 6707 con una retroexcavadora-cargadora y posterior descarrilamiento en el paso a nivel P2158 entre Břvany y Lenešice",
+ "fecha_suceso": "2018-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Břvany",
+  "provincia": null,
+  "pk": "104,952",
+  "linea": "Kralupy nad Vltavou – Obrnice",
+  "texto": "Paso a nivel ferroviario P2158 entre las estaciones ferroviarias de Břvany y Lenešice, vía categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 24 de enero de 2018, el tren regional de pasajeros Os 6707 colisionó con una retroexcavadora-cargadora detenida en la zona de peligro del paso a nivel ferroviario P2158, entre las estaciones de Břvany y Lenešice. La cargadora se había detenido en el paso a nivel por falta de combustible en el depósito, lo que le impidió abandonar la zona peligrosa. El maquinista detectó la presencia del vehículo y a una persona agitando los brazos a unos 100 m, activó el frenado de acción rápida y dio la señal de atención, pero no pudo evitar el choque dada la corta distancia. Se produjeron 3 lesiones leves y daños por un total de 3 442 569 Kč.",
+ "causa_directa": "Estacionamiento de la retroexcavadora-cargadora en la zona de peligro del paso a nivel ferroviario P2158 en el momento de la circulación del tren Os 6707.",
+ "causas_sistemicas": "No se detectó ninguna causa originada en el marco legal y en el uso del sistema de garantía de la seguridad. La causa fundamental fue la imposibilidad de que la cargadora abandonara la franja peligrosa del paso a nivel debido al motor parado por falta de cantidad suficiente de combustible en el depósito.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-24",
+ "titulo_erail": "Level crossing accident, 24-01-18, level crossing No. P2158 between LeneÅ¡ice and Brvany stations (Czech Republic)",
+ "ubicacion_erail": "level crossing No. P2158 between LeneÅ¡ice and Brvany stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4078476,
+ "lng": 13.7230368,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Břvany",
+ "estacion": "Břvany"
+}

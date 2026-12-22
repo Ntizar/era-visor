@@ -1,0 +1,44 @@
+{
+ "id": "uk-0551",
+ "pais": "GB",
+ "erail_id": "UK-0551",
+ "md_es": "md-es/UK/2012/R242014_ECML_Rail_Breaks_14092012.md",
+ "modelo": "qwen4-max",
+ "expediente": "24/2014",
+ "titulo": "Investigación de clase sobre roturas de riel en la East Coast Main Line (Corby Glen, Copmanthorpe y Hambleton)",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "East Coast Main Line",
+  "texto": "Roturas de riel en Corby Glen (unas 8 millas al sur de Grantham), Copmanthorpe (unas 4 millas al sur de York) y Hambleton (unas 15 millas al sur de York). La rotura de Corby Glen se produjo en el punto kilométrico 97 millas 62 yardas de la vía principal descendente."
+ },
+ "entidades": [
+  "Network Rail",
+  "Tata Steel Rail Technologies"
+ ],
+ "resumen": "Esta investigación de clase analiza la aparición y gestión de roturas de riel en la East Coast Main Line (ECML) de Network Rail, considerando tres roturas ocurridas en Corby Glen (14 de septiembre de 2012), Copmanthorpe (28 de noviembre de 2012) y Hambleton (1 de febrero de 2013), ninguna de las cuales causó lesiones ni daños a los trenes. La rotura de Corby Glen fue provocada por el desgaste de la placa bajo el riel, que permitió acumular humedad y corrosión, iniciando grietas de fatiga que culminaron en una fractura frágil con un hueco de 15 mm. Las roturas de Copmanthorpe y Hambleton se debieron a movimientos en juntas de riel causados por insuficiente resistencia del terreno subyacente. Las estadísticas muestran que la ECML presenta más roturas de riel que líneas principales comparables, siendo el factor más significativo la alta proporción de vía antigua entre 2009 y 2013. Network Rail está sustituyendo componentes antiguos y ha modificado criterios de mantenimiento, lo que parece reflejarse en una reciente reducción de roturas.",
+ "causa_directa": "En Corby Glen, el desgaste de la placa bajo el riel permitió la acumulación de humedad y corrosión, generando grietas de fatiga que crecieron hasta provocar una fractura frágil del riel. En Copmanthorpe y Hambleton, las roturas se debieron a movimientos en las juntas de riel causados por una insuficiente resistencia del terreno subyacente.",
+ "causas_sistemicas": "El factor más significativo del número relativamente alto de roturas de riel en la ECML entre 2009 y 2013 fue la proporción relativamente alta de vía antigua. También influyeron limitaciones en la detección de grietas precursoras pequeñas mediante ensayos ultrasónicos, la gestión de juntas hundidas y la falta de procesos rutinarios para identificar y sustituir placas de riel defectuosas, así como deficiencias en la difusión de cambios en las normas críticas para la seguridad.",
+ "recomendaciones": [
+  "Network Rail: investigar para mejorar la detección de las grietas precursoras muy pequeñas que aparecen en los rieles mucho antes de la rotura.",
+  "Network Rail: adoptar más ampliamente las lecciones aprendidas de la gestión de roturas de riel en la ECML.",
+  "Network Rail: establecer un proceso rutinario en toda su infraestructura para inspeccionar (de forma muestral) y sustituir las almohadillas/placas de riel defectuosas fuera de los proyectos de sustitución de riel cuando esté justificado por los beneficios.",
+  "Network Rail: completar el programa de ensayos de la UTU para extender la detección a toda la profundidad del carril y su cara inferior e implantar el equipo y procesos necesarios si resulta practicable.",
+  "Network Rail: modificar los procesos de preparación de documentos para que las marcas de cambios en normas y documentos críticos para la seguridad señalen claramente el cambio producido."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Investigación de clase (no referida a un único accidente); abarca incidentes de 2012 y 2013 sin lesiones ni daños a trenes. Las recomendaciones se dirigen también a la Office of Rail Regulation para su supervisión conforme al artículo 12 de las Reglamentaciones de 2005.",
+ "fecha": "2012-09-14",
+ "titulo_erail": "Broken rails, 14-09-12, Corby Glen (United Kingdom)",
+ "ubicacion_erail": "Corby Glen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

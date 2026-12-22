@@ -1,0 +1,43 @@
+{
+ "id": "rs-md-2017-11-03-derailment-56990-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-11-03_Derailment_56990_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-06/17",
+ "titulo": "Descarrilamiento del tren 56990 en la vía local Markovac–Resavica, entre Svilajnac y Despotovac (Serbia)",
+ "fecha_suceso": "2017-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Serbia",
+  "pk": "33+150",
+  "linea": "Markovac – Resavica",
+  "texto": "Vía libre entre las estaciones Svilajnac y Despotovac, pk 33+150"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "El 3 de noviembre de 2017 a las 15:25 se descarriló el tren n.º 56990 en la vía local Markovac–Resavica, entre las estaciones Svilajnac y Despotovac, en el pk 33+150. La investigación determinó que la causa fue el estado insatisfactorio de la vía, con sistemas de fijación ausentes o sueltos, traviesas podridas y agrietadas, y una torsión de la vía de 23 mm que superaba el máximo operativo permitido de 18 mm. El mantenimiento de la vía en el tramo estaba por debajo del mínimo técnicamente aceptable, con un 75,44 % de la vía medida en estado insatisfactorio según registros del coche de inspección de vía de mayo de 2016.",
+ "causa_directa": "Estado insatisfactorio de la vía ferroviaria en el tramo del accidente: ausencia y soltura de los sistemas de fijación, pudrimiento y agrietamiento de series de traviesas, combinados con una torsión de la vía de 23 mm que supera el máximo operativo permitido de 18 mm.",
+ "causas_sistemicas": "Mantenimiento de la vía por debajo del mínimo técnicamente aceptable. La Instrucción 339 permitía como medida alternativa la reducción de velocidad ante estado «insatisfactorio» de la vía, sin exigir medidas correctivas inmediatas ni cierre al tráfico. Ni la Instrucción 339 ni el Reglamento sobre superestructura de vías definen explícitamente los límites operativos para el estado de traviesas y sistemas de fijación que obligan a medidas correctivas inmediatas o cierre de la línea.",
+ "recomendaciones": [
+  "SR_23/18 – A la Dirección General de Ferrocarriles: definir en el Reglamento vigente sobre superestructura de vías los límites que requieren retirada inmediata o cierre de la vía al tráfico, eliminando cualquier condición no autorizada.",
+  "SR_24/18 – A IŽS a.d.: modificar la Instrucción 339 conforme a las disposiciones de la edición de 1989, y utilizar parámetros conforme a las normas EN 13848-1, EN 13848-2, EN 13848-6 para futuros exámenes de vía.",
+  "SR_25/18 – A IŽS a.d.: realizar una evaluación del riesgo del tráfico en la vía local Markovac–Resavica dado el extremadamente deficiente estado de la vía, adoptar medidas para reducir los riesgos a un nivel aceptable y elaborar una evaluación técnica de los recursos mínimos necesarios para el mantenimiento.",
+  "SR_26/18 – Al Ministerio de Construcción, Tráfico e Infraestructura, Sección de Inspección Ferroviaria: llevar a cabo una comprobación extraordinaria del estado de la infraestructura en la vía local Markovac–Resavica y adoptar medidas dentro de su competencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

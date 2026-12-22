@@ -1,0 +1,44 @@
+{
+ "id": "se-md-rj2013-03-021111",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2011/RJ2013_03-021111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-70/11",
+ "titulo": "Incidente de descarrilamiento en el tramo Malmö – Helgoland (Øresund), con el tren 15003, el 2 de noviembre de 2011",
+ "fecha_suceso": "2011-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Escania",
+  "pk": null,
+  "linea": "Malmö – Helgoland",
+  "texto": "Tramo Malmö, condado de Escania – Helgoland (Dinamarca), cruzando el enlace del Øresund"
+ },
+ "entidades": [
+  "DSB Sverige AB",
+  "Trafikverket",
+  "Banedanmark",
+  "ISS Trafficare AB",
+  "Euromaint"
+ ],
+ "resumen": "El 2 de noviembre de 2011 se produjo un incidente de descarrilamiento en el tramo Malmö–Helgoland a través del puente del Øresund. Una unidad de tracción X31 con una tralla instalada debido a un eje de rueda dañado fue acoplada indebidamente al tren 15003 y cruzó el Øresund a unos 180 km/h, pese a que tenía restricciones de velocidad de 5-20 km/h. Ninguno de los miembros del personal implicados (maniobristas ni maquinista) realizó la preparación ni verificación del tren conforme a las normas vigentes en Suecia. No hubo lesiones ni daños graves, aunque el suceso pudo haber provocado un descarrilamiento grave.",
+ "causa_directa": "La unidad remolcada con defecto se acopló a otras dos unidades para formar un tren, a pesar de que no debería haber circulado con ellas, y el viaje del tren se inició sin que el tren hubiera sido preparado y comprobado conforme a las normas de seguridad de la empresa ferroviaria.",
+ "causas_sistemicas": "Deficiencias tanto de DSB como de ISS Trafficare en lo que respecta a los procedimientos e instrucciones documentados para la transferencia de información, la comprobación de las funciones y la verificación, así como para el seguimiento de los conocimientos del personal en la práctica. Causa contribuyente: diferencias en la normativa entre Dinamarca y Suecia sobre las medidas de preparación del tren. Otra causa contribuyente posible: falta de tiempo durante el relevo de operarios de maniobras en el cambio de turno.",
+ "recomendaciones": [
+  "(RJ 2013:03 R1) A la Transportstyrelsen: adoptar medidas necesarias para garantizar que las empresas ferroviarias y sus contratistas dispongan de procedimientos adecuados para la transferencia de información, la comprobación de las funciones y la verificación, así como para el seguimiento de los conocimientos del personal en la práctica.",
+  "(RJ 2013:03 R2) A la Transportstyrelsen: adoptar medidas necesarias para garantizar que el personal de empresas ferroviarias o sus contratistas que realice en Suecia trabajos de importancia para la seguridad del tráfico, pero con empleo o formación en otro país, posea la formación necesaria sobre las disposiciones y procedimientos de comprobación y verificación vigentes en Suecia, y que dicha aplicación se supervise periódicamente por la empresa ferroviaria responsable."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

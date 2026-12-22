@@ -1,0 +1,45 @@
+{
+ "id": "ie-6291",
+ "pais": "IE",
+ "erail_id": "IE-6291",
+ "md_es": "md-es/IE/2020/IE-6291-200524 LC XA068 Ashfield.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021 – R003",
+ "titulo": "Persona atrapada en paso a nivel con CCTV en descenso, Ashfield, Offaly, 24 de mayo de 2020",
+ "fecha_suceso": "2020-05-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Offaly",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel CCTV XA068, Ashfield, Offaly"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "IÉ-IM"
+ ],
+ "resumen": "El 24 de mayo de 2020, un Operador de Control de Pasos a Nivel (LCCO) en el Centro de Control Local de Athlone liberó el paso a nivel CCTV XA068 en Ashfield, Offaly, para el Tren A703 (Galway–Heuston) mientras un miembro del público (MOP) seguía dentro de las barreras. El MOP había solicitado asistencia por teléfono y el LCCO le indicó que se colocara junto a los equipos del paso a nivel, pero no elevó las barreras ni pulsó el botón de Alerta de Emergencia. El tren pasó por el paso a nivel con el MOP atrapado dentro de las barreras. El MOP no sufrió lesiones.",
+ "causa_directa": "El LCCO no vio al MOP antes de pulsar los botones «Crossing Clear» (Paso Despejado) y no pulsó inmediatamente el botón «Emergency Alert» (Alerta de Emergencia) según lo establecido en las Instrucciones del Centro de Control de Pasos a Nivel de Athlone & Mallow cuando se percató de que el MOP estaba atrapado dentro de las barreras.",
+ "causas_sistemicas": "Las funciones del Paso a Nivel CCTV de Sección Intermedia permiten a los LCCOs tomar acciones alternativas a las prescritas en las Instrucciones del Centro de Control de Pasos a Nivel de Athlone & Mallow, ya que pueden operar los Controles de Señalización para cancelar y solicitar señales de protección en lugar de pulsar el botón de Alerta de Emergencia, lo cual podría resultar en un SPAD.",
+ "recomendaciones": [
+  "Recomendación 202103-01: IÉ-IM SET debe considerar, con enfoque basado en riesgos, la idoneidad de las funciones de Controles de Señales para los Cruces CCTV de Sección Intermedia; si tienen riesgo inaceptable, deben eliminarse de la consola del LCCO.",
+  "Recomendación 202103-02: IÉ-IM SET debe considerar la introducción de un retardo temporal entre los botones de Cruce Despejado para evitar que el LCCO pulse el segundo botón hasta que expire el tiempo del primero, permitiendo comprobar los límites del paso a nivel.",
+  "Recomendación 202103-03: IÉ-IM CCE debe examinar la viabilidad de instalar señalización dentro de las barreras de los pasos a nivel CCTV advirtiendo a los MOPs qué acciones tomar en caso de quedar atrapados.",
+  "Recomendación 202103-04: IÉ-IM debe desarrollar un medio para hacer más visibles a los MOPs si quedan atrapados dentro de las barreras y se posicionan adyacentes al mobiliario; donde no sea posible, considerar tecnologías para asistir a los LCCOs en la identificación de personas/obstáculos atrapados.",
+  "Recomendación 202103-05: IÉ-IM debe introducir medidas para disuadir a los peatones de utilizar rutas no autorizadas hacia los pasos a nivel CCTV.",
+  "Recomendación 202103-06: IÉ-IM debe llevar a cabo una revisión específica sobre los casos de atrapamiento de MOPs en Sydney Parade (LC XR004) y Serpentine Avenue (LC XR002) para identificar acciones preventivas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-05-24",
+ "titulo_erail": "Level crossing event, 24-05-20, XA068 Ashfield Co Offaly (Ireland)",
+ "ubicacion_erail": "XA068 Ashfield Co Offaly",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

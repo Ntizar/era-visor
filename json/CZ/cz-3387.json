@@ -1,0 +1,40 @@
+{
+ "id": "cz-3387",
+ "pais": "CZ",
+ "erail_id": "CZ-3387",
+ "md_es": "md-es/CZ/2014/ZZ_Palmovka 10.01.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-90/2014/DI",
+ "titulo": "Arrastre de una pasajera al arrancar el tranvía de la línea 25 desde la parada Palmovka (Na Žertvách) en Praga 8",
+ "fecha_suceso": "2014-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Palmovka (Na Žertvách)",
+  "provincia": "Praga",
+  "pk": "0,17",
+  "linea": "línea n.º 6B Libeňský most (metro Palmovka) – U Balabenky",
+  "texto": "Vía de tranvía, km 0,17 de la línea n.º 6B, parada de tranvía Palmovka (Na Žertvách), dirección al centro"
+ },
+ "entidades": [
+  "Dopravní podnik hl. m. Prahy, a. s."
+ ],
+ "resumen": "El 10 de enero de 2014, a las 17:54 h, una pasajera resultó lesionada grave al ser arrastrada por la vía de tranvía con la mano atrapada en la puerta del 2.º vehículo del tren de tranvía de la línea 25, servicio 3, al arrancar desde la parada Palmovka (Na Žertvách) en Praga 8. La conductora emitió la señal luminosa y acústica «No salga – No suba» antes del cierre de las puertas, y la pasajera subió tras dicha señal. Cuando los pasajeros accionaron el botón de intercomunicación interior para advertir del peligro, la conductora no detuvo el tranvía con todos los medios de frenado disponibles, recorriendo 123 m adicionales antes de pararlo.",
+ "causa_directa": "Atrapamiento de la mano de la pasajera en la puerta durante su subida no finalizada al vehículo ferroviario y posterior salida del tren de tranvía desde la parada; subida de la pasajera tras la emisión de la señal luminosa y acústica «No salga – No suba», emitida por la conductora antes del cierre de las puertas y de la salida de la parada.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía y del transportista para la actividad de las personas que conducen el vehículo ferroviario antes de la salida desde la parada y durante la marcha. No respeto de las instrucciones y órdenes del gestor de la vía y del transportista al subir al vehículo ferroviario. Deficiencia en la instrucción interna D 1/2 del DPP respecto a la obligación de emitir la señal «Atención» antes de cada puesta en marcha, en conflicto con el decreto n.º 173/1995 Sb.",
+ "recomendaciones": [
+  "Al operador DPP: dotar los vehículos ferroviarios, vagones de tranvía motor y de arrastre de todos los tipos destinados al transporte de pasajeros de un dispositivo técnico que garantice un mínimo de 3 segundos de duración de la advertencia acústica y de la señal óptica («No salga – No suba») antes del cierre de las puertas, de modo que las hojas de puerta solo se pongan en movimiento tras transcurrido dicho tiempo.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también en otros transportistas en las vías de tranvía de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-01-10",
+ "titulo_erail": "Accident to persons caused by RS in motion, 10/01/2014, Tram track between Palmovka - Palmovka metro stops (Czech Republic)",
+ "ubicacion_erail": "Tram track between Palmovka - Palmovka metro stops",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

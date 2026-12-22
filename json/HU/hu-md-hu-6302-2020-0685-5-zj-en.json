@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-hu-6302-2020-0685-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6302 - 2020-0685-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0600-5, 2020-0670-5, 2020-0685-5",
+ "titulo": "Descarrilamiento de vagones de pasajeros en la línea Miskolc–Lillafüred–Garadna del Lillafüredi ÁEV (jun–jul 2020)",
+ "fecha_suceso": "2020-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Miskolc – Lillafüred – Garadna",
+  "texto": "Tramo de Vía 43 y Tramo de Vía 77 de la línea del Lillafüredi Állami Erdei Vasút"
+ },
+ "entidades": [
+  "Lillafüredi Állami Erdei Vasút (LÁEV)",
+  "Északerdő Zrt."
+ ],
+ "resumen": "El 24 de junio, el 10 de julio y el 14 de julio de 2020, los vagones de pasajeros con números de registro 012 y 301 descarrilaron en tres ocasiones a lo largo de la línea Miskolc–Lillafüred–Garadna del Lillafüredi ÁEV. Los vagones habían pasado por una reconstrucción general poco antes. La causa directa fue la sensibilidad de las ruedas reconstruidas a las anomalías de la vía, combinada con raíles desgastados por fricción excesiva. En el vagón 012 el giro del bogie quedó obstruido; en el vagón 301 el dispositivo de enganche se enredó con el del vagón siguiente.",
+ "causa_directa": "Las ruedas reconstruidas presentaban un ángulo bajo de pestaña (resultado normal de la reconstrucción) y eran más sensibles a las anomalías de la vía. Los raíles se volvieron ásperos por fricción excesiva y falta de lubricación. En el vagón 012 la reconstrucción deficiente obstruyó el giro del bogie; en el vagón 301 el dispositivo de enganche modificado se enredó con el del vagón siguiente al ser alterada su disposición durante la reconstrucción.",
+ "causas_sistemicas": "Organización de la reconstrucción con un gran número de vehículos en un solo proyecto sin gestión competente ni ingeniero asignado. Falta de normas y especificaciones adecuadas para ferrocarriles forestales de vía estrecha, uso de normas incompatibles adoptadas de otras empresas ferroviarias sin crítica debida. Supervisión de vías y vehículos sin resolver en la empresa. Gestión insuficiente del proyecto de reconstrucción. Sobrecarga de la dirección de la división ferroviaria sin respuesta de la empresa. Infraestructura de mantenimiento de vehículos ausente por decisión empresarial.",
+ "recomendaciones": [
+  "BA2020-0685-5-01 (destinatario: Északerdő Zrt.): Elaborar estándares aplicables a los dispositivos de enganche para todos los tipos utilizados o utilizables, incluyendo disposiciones para un enganche seguro y/o limitaciones de aplicabilidad, en esfuerzo conjunto con otras empresas ferroviarias similares.",
+  "BA2020-0685-5-02 (destinatario: Északerdő Zrt.): Designar claramente a una persona responsable de las decisiones técnicas en los proyectos pendientes de reconstrucción de vehículos y de vía.",
+  "BA2020-0685-5-03 (destinatario: Comité Técnico Ferroviario): Elaborar las normas técnicas aplicables a los ferrocarriles de vía estrecha con la participación significativa de profesionales del sector y respetando requisitos regulatorios proporcionales a los riesgos y posibilidades inherentes a dichos ferrocarriles."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Extracción de los puntos 1, 5 y 6 de la versión húngara del Informe Final. La versión húngara es la auténtica y oficial. Se emitieron recomendaciones de seguridad durante la investigación (1 de septiembre de 2020) además de una al cierre.",
+ "fecha": "2020-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

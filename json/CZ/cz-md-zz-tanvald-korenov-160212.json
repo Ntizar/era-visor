@@ -1,0 +1,50 @@
+{
+ "id": "cz-md-zz-tanvald-korenov-160212",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Tanvald___Korenov-160212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-68/2012/DI y 6-668/2012/DI",
+ "titulo": "Circulación incontrolada de los trenes regionales Os 16218 y Os 16240 entre las estaciones de Kořenov y Dolní Polubný",
+ "fecha_suceso": "2012-01-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kořenov",
+  "provincia": null,
+  "pk": "32,100",
+  "linea": "Tanvald – Harrachov",
+  "texto": "Vía férrea entre las estaciones de Kořenov y Dolní Polubný, pk 32,100 y pk 32,440"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 5 de enero de 2012 y el 16 de febrero de 2012 se produjeron sendas circulaciones incontroladas de los trenes regionales de pasajeros n.º 16218 (paso ilegal de tres estaciones) y n.º 16240 (paso ilegal de cuatro estaciones) en la vía férrea entre las estaciones de Kořenov y Dolní Polubný. En ambos casos la causa fue el fallo del equipo neumático de freno de los vehículos ferroviarios serie 843 debido a la formación de hielo en los discos de freno. No hubo fallecidos ni heridos ni daños materiales.",
+ "causa_directa": "Fallo del equipo neumático de freno de los vehículos ferroviarios debido a la formación de hielo en los discos de freno.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos en la conducción de vehículos ferroviarios durante el periodo invernal en un ferrocarril con condiciones de pendiente específicas. La formación periódica obligatoria de los maquinistas no incluía las particularidades de la explotación en esta línea con DV equipados con frenos de disco, incluida la resolución de situaciones críticas.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: establecer requisitos más exigentes para el mecanismo de control con el fin de prevenir el fallo del factor humano y eliminar la actuación rutinaria de los empleados de explotación; aumentar la atención al cumplimiento de los procedimientos tecnológicos establecidos para la conducción de trenes en condiciones climáticas adversas.",
+  "A České dráhy, a. s.: garantizar en el HDV de la serie 843, por medios técnicos, la posibilidad de un control total de todas las operaciones relacionadas con su explotación por parte de las personas que dirigen el DV, con el fin de eliminar la influencia negativa del factor humano.",
+  "A České dráhy, a. s.: eliminar en el HDV de la serie 843 la vinculación de un sistema de freno al mando de los demás sistemas de freno, de modo que la EDB esté activa tanto en caso de reducción de la presión del aire en la tubería continua del freno automático por debajo de 3,5 bar como en caso de aplicación del frenado de acción rápida.",
+  "A České dráhy, a. s.: explotar en la línea Tanvald – Harrachov únicamente DV con la vinculación de sistemas de freno eliminada o DV que permitan utilizar fácilmente un sistema de frenado adicional, por ejemplo el freno electromagnético de riel.",
+  "A České dráhy, a. s.: tratar con el operador de la infraestructura si la tecnología de circulación de los DV actualmente establecida en la línea Tanvald – Harrachov en condiciones climáticas adversas es plenamente suficiente.",
+  "A České dráhy, a. s.: tener en cuenta las particularidades de cada unidad de tracción en relación con la diferencia de condiciones de explotación y ampliar los programas y el contenido de la formación obligatoria, incluida la resolución práctica de situaciones de crisis."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El DÚ Praga declaró la ineptitud del HDV serie 843 en la línea Liberec – Harrachov en el tramo Tanvald (pk 27,642) – Kořenov. El Ministerio de Transporte de la República Checa confirmó dicha decisión el 03.10.2012.",
+ "fecha": "2012-01-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7701376,
+ "lng": 15.3657255,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kořenov",
+ "estacion": "Kořenov"
+}

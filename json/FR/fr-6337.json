@@ -1,0 +1,43 @@
+{
+ "id": "fr-6337",
+ "pais": "FR",
+ "erail_id": "FR-6337",
+ "md_es": "md-es/FR/2020/FR-6337 - rapport_beatt_2020_04.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2019-14",
+ "titulo": "Atropello de tres agentes de mantenimiento de la infraestructura por un TER al norte de Estrasburgo (Schiltigheim)",
+ "fecha_suceso": "2020-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Estrasburgo",
+  "provincia": "67",
+  "pk": null,
+  "linea": null,
+  "texto": "Al norte de la estación de Estrasburgo, en Schiltigheim"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Voyageurs"
+ ],
+ "resumen": "El 18 de marzo de 2020 a las 9:37, tres agentes de mantenimiento de la infraestructura ferroviaria fueron atropellados por un tren exprés regional que circulaba a 96 km/h al norte de la estación de Estrasburgo. Los agentes cruzaban la vía para iniciar una operación de inspección sin haber obtenido un cierre de vía reglamentario; el responsable del equipo había concluido erróneamente, tras una conversación telefónica con el puesto de enclavamiento, que no había tráfico. Uno de los agentes falleció, otro resultó gravemente herido y otro levemente herido.",
+ "causa_directa": "Los agentes cruzaron la vía creyéndose protegidos por una presunta ausencia de circulación basada en una conversación telefónica mal interpretada con el puesto de enclavamiento, sin que se hubiera aplicado ningún procedimiento reglamentario de cierre de vía ni protección efectiva.",
+ "causas_sistemicas": "Contexto de pandemia (primer confinamiento en Francia) con ansiedad y perturbaciones organizativas; falta de rigurosidad en las comunicaciones de seguridad entre agentes; dinámica de arrastre dentro del equipo que impidió cuestionar las desviaciones; ausencia de supervisión y vigilancia de seguridad por parte de la dirección; uso de un procedimiento de solicitud de cierre de vía sensible al error humano cuando existían soluciones más seguras disponibles; no señalización del tren a los agentes.",
+ "recomendaciones": [
+  "R1 – SNCF Réseau: Desarrollar formaciones y entrenamientos específicos sobre las comunicaciones de seguridad entre agentes de mantenimiento y puestos de enclavamiento, y desarrollar la vigilancia sobre la calidad de estos intercambios utilizando medios adecuados (por ejemplo, grabaciones).",
+  "R2 – SNCF Réseau: Poner en marcha una vigilancia de seguridad que permita verificar la adecuación entre los turnos a pie en vía realizados y las seguros de obra efectivamente tomados allí donde se prescriben.",
+  "R3 – SNCF Réseau: Asegurar la puesta en marcha de un dispositivo moderno menos sensible al error humano para la seguridad del personal que trabaja en vías durante regeneraciones de sistemas de gestión de circulaciones, e inventariar las zonas de circulación densa ya cubiertas por dispositivos modernos.",
+  "R4 – SNCF Voyageurs: Estudiar los medios razonablemente previsibles para permitir que el avisador sonoro de un tren se active automáticamente cuando un conductor acciona el freno de emergencia en movimiento."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": "El BEA-TT emite además dos invitaciones: a SNCF Réseau y demás gestores de infraestructura a utilizar este accidente como retorno de experiencia sobre la seguridad del personal en vías, y a la EPSF a asociar a las demás empresas ferroviarias en la implementación de la recomendación R4.",
+ "fecha": "2020-03-18",
+ "titulo_erail": "Accident to persons caused by RS in motion, 18-03-20, Schiltigheim (France)",
+ "ubicacion_erail": "Schiltigheim",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-792",
+ "pais": "CZ",
+ "erail_id": "CZ-792",
+ "md_es": "md-es/CZ/2009/Final_Prerov_16102009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3305/2009/DI",
+ "titulo": "Colisión del tren de mercancías Rn 50238 con tren detenido Pn 61121 y descarrilamiento en la estación ferroviaria de Přerov",
+ "fecha_suceso": "2009-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Přerov",
+  "provincia": null,
+  "pk": "181,338",
+  "linea": "Břeclav – Přerov",
+  "texto": "Estación de Přerov, vía n.º 402A (vía de estación n.º 104), pk 181,338; señal de salida L104 en pk 181,638"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 16 de octubre de 2009, el tren de mercancías Rn 50238 superó la señal de salida L104 en situación «Alto» en la estación de Přerov y colisionó con el tren de mercancías detenido Pn 61121. Un vagón del tren Rn 50238 descarriló. El maquinista del tren Rn 50238 interpretó erróneamente la señal como «Aviso» en lugar de «Alto». Se produjo una lesión leve en el maquinista del tren Pn 61121. El coste total fue de CZK 4 348 036,23.",
+ "causa_directa": "Error operativo del maquinista del tren Rn 50238: no respetó la señal roja («Alto») de la señal de salida L104, al interpretar erróneamente que mostraba la señal «Aviso», y continuó circulando más allá de la señal hasta colisionar con el tren detenido Pn 61121.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran la circulación no autorizada del tren más allá de la señal principal que no permite la circulación. El sistema SZZ prohibía la circulación pero no disponía de capacidad técnica para impedir físicamente el paso más allá de la señal.",
+ "recomendaciones": [
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s. o.: acelerar la implantación del ETCS tanto en líneas principales como regionales.",
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s. o.: equipar las líneas regionales concurridas sin enclavamiento ni ETCS con un sistema de enclavamiento técnico que garantice que los trenes no puedan entrar más allá de la señal de parada.",
+  "Al operador ferroviario ČD Cargo, a. s.: acelerar la instalación de componentes móviles del ETCS en los vehículos ferroviarios para permitir el uso de toda la funcionalidad del ETCS tan pronto como la infraestructura esté lista.",
+  "A la Autoridad Ferroviaria Checa (Drážní úřad): adoptar medidas propias encaminadas a garantizar la realización de la recomendación anterior."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-10-16",
+ "titulo_erail": "Trains collision, 16/10/2009, Prerov station, track No. 402a, km 181,338 (Czech Republic)",
+ "ubicacion_erail": "Prerov station, track No. 402a, km 181,338",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4470511,
+ "lng": 17.444805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přerov",
+ "estacion": "Přerov"
+}

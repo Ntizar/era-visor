@@ -1,0 +1,47 @@
+{
+ "id": "ie-md-110330-suspension-failure-r2011-002-070510",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2010/110330_Suspension_failure_R2011_002-070510.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-R002",
+ "titulo": "Fallo de la suspensión secundaria en un tren UMD Clase 29000 en la Estación Connolly, Dublín",
+ "fecha_suceso": "2010-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Estación Connolly",
+  "provincia": "Dublín",
+  "pk": null,
+  "linea": "Longford–Connolly",
+  "texto": "Vía 1 de la Estación Connolly en Dublín"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Construcciones y Auxiliar de Ferrocarriles"
+ ],
+ "resumen": "El 7 de mayo de 2010, el servicio de pasajeros procedente de Longford llegó a la Estación Connolly en Dublín operado por una UMD Clase 29000 (Unidad 10). Se detectó que el extremo delantero del coche 29310 estaba elevado respecto al resto del tren. La suspensión secundaria del bogie delantero del coche 29310 estaba sobrehinchada, lo que provocó el fallo de los pernos de la placa de retención del pivote central y desprendió la carrocería del bogie.",
+ "causa_directa": "Las válvulas de nivelación de la suspensión secundaria fueron instaladas en los lados incorrectos del bogie durante el mantenimiento realizado antes de la entrada en servicio.",
+ "causas_sistemicas": "Diseño del sistema de suspensión secundaria que permitía que la avería evolucionara hasta un estado inseguro; ineficacia de los controles de mantenimiento y operativos para gestionar riesgos de sobrehinchamiento; ineficacia del registro de peligros para abordar los riesgos relacionados con el sobrehinchamiento y el fallo del pivote central.",
+ "recomendaciones": [
+  "Iarnród Éireann debe garantizar que todos los trabajos en los depósitos de mantenimiento de material rodante se realicen de acuerdo con su proceso de control.",
+  "Iarnród Éireann debe revisar su proceso de gestión del registro de peligros en relación con las unidades de la Clase 29000 para garantizar la adecuación de dicho proceso y verificar que la implementación de los argumentos de cierre sea eficaz.",
+  "Iarnród Éireann debe evaluar los riesgos relacionados con el fallo del pasador central de pivote debido al sobrehinchamiento de la suspensión secundaria y determinar si se requieren modificaciones de diseño para evitar fallos futuros."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-05-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3526804,
+ "lng": -6.2475985,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Connolly Station",
+ "estacion": "Connolly Station"
+}

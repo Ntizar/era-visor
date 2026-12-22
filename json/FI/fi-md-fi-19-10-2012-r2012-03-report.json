@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-fi-19-10-2012-r2012-03-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2012/FI 19.10.2012 R2012_03_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2012-03",
+ "titulo": "Situación de peligro por riesgo de colisión entre tren de mercancías y máquinas de trabajo en la estación de Vammala, Finlandia",
+ "fecha_suceso": "2012-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vammala",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lielahti–Kokemäki–Rauma",
+  "texto": "Estación de mercancías de Vammala, vía lateral 043, sentido desde Äetsä"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Track Oy"
+ ],
+ "resumen": "Durante un proyecto de gran envergadura de superestructura de vía entre Lielahti y Kokemäki, máquinas de trabajo fueron estacionadas tras la jornada laboral del viernes 19.10.2012 en la vía 043 de la estación de Vammala. El responsable de los trabajos en vía olvidó informar al regulador del tráfico sobre las máquinas dejadas en la vía, y se emitieron órdenes de liberación de emergencia para restablecer los contadores de ejes. A las 16:38, un tren de mercancías (número 3742) fue dirigido por itinerario hacia la vía 043 ocupada por máquinas de trabajo. El maquinista detectó las máquinas a unos 100 metros y frenó, deteniéndose a unos 50 metros. El tren debió retroceder y ser desviado a la vía 041, impidiendo el cruce previsto con el tráfico contrario.",
+ "causa_directa": "Las vías ocupadas por las máquinas de trabajo se liberaron mediante órdenes de liberación de emergencia, lo que permitió establecer un itinerario de tren hacia las máquinas situadas en la vía 043 de la estación de Vammala.",
+ "causas_sistemicas": "El responsable de los trabajos en vía olvidó informar al regulador del tráfico de las máquinas dejadas en la vía. No se utilizaron las órdenes de protección disponibles en el sistema de enclavamiento para proteger la obra. La actuación de ambas partes fue rutinaria y muy rápida sin revisión individual de cada sección de vía. El responsable tenía muchas tareas pendientes y la entrega de la vía era la última tarea de la semana laboral, lo que aumentaba la probabilidad de olvido. Las medidas de gestión de riesgos identificadas no se implementaron plenamente en la práctica.",
+ "recomendaciones": [
+  "La Autoridad de Transporte debe garantizar que se utilicen de forma eficaz en el control del tráfico los bloqueos de vía basados en órdenes que permite el enlace de sección. [R2012-03/S334]",
+  "La Autoridad de Transporte debe investigar las mejores formas de actuación para el restablecimiento del recuento de ejes a su estado base tras los trabajos ferroviarios e incluirlas en el Manual de control del tráfico ferroviario. [R2012-03/S335]",
+  "La Agencia Ferroviaria debería asegurarse de que la notificación de restricción de tráfico se utilice también cuando se deja material rodante almacenado en vías en servicio. [R2012-03/S336]",
+  "La Agencia de Seguridad del Tráfico debería asegurarse de que las medidas de gestión de riesgos previstas se instruyan de forma concreta, que las instrucciones se impartan a quienes ejecutan la actividad y que se supervise la implementación de las medidas de gestión de riesgos. [R2012-03/S337]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.3495195,
+ "lng": 22.8876644,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vammala",
+ "estacion": "Vammala"
+}

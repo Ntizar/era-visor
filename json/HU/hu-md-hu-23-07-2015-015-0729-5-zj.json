@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-hu-23-07-2015-015-0729-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/HU 23.07.2015 015-0729-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0729-5",
+ "titulo": "Colisión entre tren de pasajeros y turismo en paso a nivel SR1 de la estación de Csorna (Hungría)",
+ "fecha_suceso": "2015-07-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Csorna",
+  "provincia": "Győr-Moson-Sopron",
+  "pk": null,
+  "linea": "Győr–Sopron",
+  "texto": "Paso a nivel SR1 de la estación de Csorna, camino de tierra protegido por barrera semafórica"
+ },
+ "entidades": [
+  "GySEV Zrt.",
+  "MÁV"
+ ],
+ "resumen": "El 23 de julio de 2015 a las 11:10, en el paso a nivel SR1 de la estación de Csorna, un tren regional de pasajeros (n.º 9912) que circulaba entre Győr y Sopron chocó con un turismo que accedió a la vía a pesar de la señal de prohibición de la barrera semafórica. El tren impactó al vehículo a unos 92 km/h y lo arrastró 171 metros hasta detenerse. Las cuatro personas que viajaban en el turismo (dos adultos y dos niños) fallecieron en el lugar. La barrera semafórica funcionaba correctamente mostrando indicación de prohibido hacia la carretera.",
+ "causa_directa": "El conductor del turismo irrumpió en el paso a nivel a pesar de la señal de prohibición de la barrera semafórica, prescindiendo de observar la indicación del aparato de señalización luminosa, posiblemente por estar conversando, bajo leve influencia de alcohol y en estado de alteración emocional.",
+ "causas_sistemicas": "En el entorno del paso a nivel se detectaron circunstancias que generaban distracción: camiones estacionados regularmente en el lado norte ocultaban las señales de advertencia del paso a nivel y dificultaban la observación del aparato de señalización luminosa; tráfico rodado elevado por transporte de materiales de construcción y acceso a un depósito de chatarra; visibilidad reducida hacia la vía férrea (máximo 140 m); señales de carretera desgastadas y dañadas.",
+ "recomendaciones": [
+  "BA2015-0729-5-01A: KBSZ recomienda a la Inspección de Transporte de la Oficina del Gobierno del Condado de Győr-Moson-Sopron que examine la configuración y el entorno del paso a nivel, y adopte medidas para reparar las señales de tráfico y garantizar la visibilidad continua de la barrera de señalización luminosa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-07-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6018233,
+ "lng": 17.2488676,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Csorna",
+ "estacion": "Csorna"
+}

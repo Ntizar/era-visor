@@ -1,0 +1,42 @@
+{
+ "id": "de-2374",
+ "pais": "DE",
+ "erail_id": "DE-2374",
+ "md_es": "md-es/DE/2013/DE-2374 - Schkeuditz 11062013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-06/059-3323",
+ "titulo": "Descarrilamiento del tren RB-D 26225 por velocidad excesiva en la estación de Schkeuditz (vía 3101)",
+ "fecha_suceso": "2013-06-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Schkeuditz",
+  "provincia": null,
+  "pk": "1054",
+  "linea": null,
+  "texto": "Vía 3101, detrás del punto de cruce 31W10, en la entrada a la estación de Schkeuditz"
+ },
+ "entidades": [
+  "DB Regio AG"
+ ],
+ "resumen": "El 11.06.2013, el tren de viajeros RB-D 26225, en viaje desde Lutherstadt Wittenberg hasta Halle (Saale), descarriló en la estación de Schkeuditz en la vía 3101 detrás del punto de cruce 31W10. El maquinista no respetó la limitación de velocidad a 50 km/h indicada mediante Zs 3 con número indicativo 5 en la señal de entrada 31F y circuló por los puntos de vía 31W11/31W10 a 111 km/h. Dos personas resultaron heridas leves y se produjeron daños materiales en la infraestructura y en los vehículos.",
+ "causa_directa": "La circulación del tren por los puntos de vía 31W11 y 31W10 a una velocidad excesiva (111 km/h en lugar de los 50 km/h permitidos). El maquinista no percibió correctamente la indicación Zs 3 con número 5 en la señal de entrada 31F.",
+ "causas_sistemicas": "El maquinista pudo haber pasado por alto la señal complementaria Zs 3 con número 5 tras reconocer el concepto de salida en la señal principal Esig 31F. La ausencia de un imán de vía de 2.000 Hz para esta vía de circulación impidió una supervisión de velocidad adicional que podría haber evitado el descarrilamiento.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-06-11",
+ "titulo_erail": "Train derailment, 2013-06-11, Schkeuditz (Germany)",
+ "ubicacion_erail": "Schkeuditz",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4024585,
+ "lng": 12.2221962,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schkeuditz",
+ "estacion": "Schkeuditz"
+}

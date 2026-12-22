@@ -1,0 +1,48 @@
+{
+ "id": "se-875",
+ "pais": "SE",
+ "erail_id": "SE-875",
+ "md_es": "md-es/SE/2010/Report-extract_13032010-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2011:02",
+ "titulo": "Casi choque entre tren 9765 y tren 92 en Skutskär södra por fallo de frenado tras acoplamiento de locomotoras",
+ "fecha_suceso": "2010-03-13",
+ "tipo_informe": "extracto",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Skutskär södra",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre Bomansberget y Furuvik södra, sentido Gävle–Furuvik södra"
+ },
+ "entidades": [
+  "SJ"
+ ],
+ "resumen": "El 13 de marzo de 2010 se produjo un casi choque entre el tren 9765 (transporte de madera) y el tren 92 en Skutskär södra. El tren 9765 había sido recompuesto en la playa de mercancías de Gävle con dos locomotoras diésel y 22 vagones procedentes de Borlänge. Durante una prueba de desaceleración en Bomansberget, el maquinista detectó que el tren frenaba muy pobremente y la velocidad aumentaba en bajada. Tras unos 10 km logró detener el tren, habiendo superado una señal en stop y circulado por un cambio.",
+ "causa_directa": "La tubería principal del freno quedó bloqueada entre las dos locomotoras, impidiendo el correcto funcionamiento del sistema de frenado del tren.",
+ "causas_sistemicas": "No estaba claro qué requisitos eran aplicables a las pruebas de frenado al acoplar locomotoras. No había suficiente tiempo en el horario del maquinista para preparar adecuadamente las locomotoras.",
+ "recomendaciones": [
+  "A la Agencia de Transporte de Suecia: garantizar que el riesgo de fallos únicos en relación con la determinación de la capacidad de frenado de un tren se minimice, por ejemplo mediante listas de verificación (RJ 2007:02 R1).",
+  "A la Agencia de Transporte de Suecia: considerar si las normas para las pruebas de frenado pueden adaptarse para lograr mayor claridad, de modo que garanticen que el maquinista pueda frenar el tren (RJ 2011:02 R1).",
+  "A la Agencia de Transporte de Suecia: verificar en sus actividades de supervisión que las empresas ferroviarias disponen de sistemas que garanticen horas de trabajo suficientes para realizar las funciones prescritas (RJ 2011:02 R2).",
+  "A la Agencia de Transporte de Suecia: realizar y documentar evaluaciones de riesgo cuando se propongan cambios en las normas que puedan afectar a la seguridad del tráfico (RJ 2011:02 R3).",
+  "A la Agencia de Transporte de Suecia: investigar si los requisitos de protección para los conjuntos de trenes son suficientes para alcanzar el nivel necesario de seguridad en el sistema ferroviario (RJ 2011:02 R4)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-03-13",
+ "titulo_erail": "Spad, 2010-03-13, Furuvik station on the main line between Uppsala and Gävle (Sweden)",
+ "ubicacion_erail": "Furuvik station on the main line between Uppsala and Gävle",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.6513698,
+ "lng": 17.3303471,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Furuvik",
+ "estacion": "Furuvik"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-470",
+ "pais": "HU",
+ "erail_id": "HU-470",
+ "md_es": "md-es/HU/2007/2007-462-5_Kaba_EN-15122007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-0462-5",
+ "titulo": "Incidente ferroviario con descarga eléctrica a menores en vía XII de la estación de Kaba, Hungría",
+ "fecha_suceso": "2007-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kaba",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nyíregyháza – Budapest (línea principal n.º 100)",
+  "texto": "Vía XII de la estación de Kaba, vías privadas de la estación"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "CER Zrt."
+ ],
+ "resumen": "Dos niños subieron a la parte superior de una tolva Zaes almacenada permanentemente en la vía XII de la estación de Kaba. Uno de los niños sufrió una descarga eléctrica por proximidad a la línea aérea de contacto, resultando gravemente herido y trasladado en helicóptero. La vía no estaba cerrada físicamente para el acceso de personal no autorizado ni las líneas de contacto estaban desenergizadas.",
+ "causa_directa": "Un niño subió a un vagón almacenado permanentemente en una vía con línea aérea de contacto bajo tensión, sufriendo una descarga eléctrica. El peligro se vio incrementado porque los vagones almacenados no estaban en áreas cerradas al personal no autorizado.",
+ "causas_sistemicas": "Las vías donde se almacenan vagones permanentemente no están cerradas para el acceso del personal no autorizado, y las líneas aéreas de contacto se mantienen bajo tensión innecesariamente en esas vías, constituyendo una fuente de peligro adicional. Se documentaron incidentes similares en las estaciones de Sajószentpéter y Diósgyőr-Vasgyár.",
+ "recomendaciones": [
+  "BA2007-462-5-01: A MÁV Zrt. — Almacenar los vagones permanentes en vías sin líneas aéreas de contacto o mantener las líneas de contacto sin tensión. Los vagones también deben mantenerse en áreas físicamente valladas.",
+  "BA2007-462-5-02: Al Comité Nacional para la Prevención de Accidentes — Incluir las fuentes de peligro del transporte ferroviario (descargas eléctricas, saltar sobre y desde vehículos, cruzar vías, etc.) en su programa educativo dentro del marco de sus actividades formativas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2007-12-15",
+ "titulo_erail": "Other, 15/12/2007, Line 100: Kaba station (Hungary)",
+ "ubicacion_erail": "Line 100: Kaba station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3689609,
+ "lng": 21.2595445,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaba",
+ "estacion": "Kaba"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-2425",
+ "pais": "CZ",
+ "erail_id": "CZ-2425",
+ "md_es": "md-es/CZ/2013/ZZ_DP_Brno_final_report_20062013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1942/2013/DI",
+ "titulo": "Descarrilamiento del tranvía de la línea n.º 2 al salir del cuerpo tranviario independiente antes de la parada Celní en Brno",
+ "fecha_suceso": "2013-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Celní",
+  "provincia": "Brno",
+  "pk": null,
+  "linea": "línea n.º 2, bucle – Stará Osada (dirección Modřice)",
+  "texto": "ferrocarril tranviario, dirección Modřice, bucle – Stará Osada, a 20 m de una junta de dilatación"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s."
+ ],
+ "resumen": "El 20 de junio de 2013 a las 14:36 h, un tranvía de la línea n.º 2 en servicio regular en dirección a la parada Celní descarriló en Brno al circular por una curva a 24 km/h. El descarrilamiento se produjo por un defecto direccional y de altura surgido de forma repentina en la vía, con el primer bogie izquierdo saliendo de la vía y desprendiéndose el pantógrafo. No hubo lesionados; los daños materiales ascendieron a 80 000 Kč.",
+ "causa_directa": "La circulación del tranvía por una vía con defecto direccional y de altura, provocada por el desprendimiento del carril izquierdo de los dormientes de madera por insuficiente fijación de los carriles.",
+ "causas_sistemicas": "Método inadecuado de inspección de la vía de tranvía sobre cuerpo independiente en tramos con cobertura, en relación con la detección del estado de los elementos de fijación y del material menor de vía. Ausencia de documentación técnica actualizada sobre las vías explotadas por DPMB. Falta de reglamentos internos para la explotación, mantenimiento y reparación de la vía sin juntas. Carencia normativa nacional sobre parámetros técnicos de la vía sin juntas en tranvía.",
+ "recomendaciones": [
+  "A Dopravní podnik města Brna, a. s.: establecer un procedimiento sistemático de inspección del estado de los dormientes y de los elementos de fijación en las vías sobre cuerpo independiente de tranvía, en los tramos con elementos de fijación y dormientes cubiertos.",
+  "A Dopravní podnik města Brna, a. s.: establecer de forma unívoca y concreta las condiciones para la explotación, mantenimiento y reparación de la vía sin juntas.",
+  "Al Ministerio de Transporte de la República Checa: establecer en el reglamento de aplicación de la ley n.º 266/1994 Sb., al menos las condiciones básicas de los parámetros técnicos para la vía sin juntas en la vía de tranvía, para su control, explotación, mantenimiento y reparación.",
+  "A las Autoridades Ferroviarias: adoptar medidas propias encaminadas a la realización de las recomendaciones anteriores también para todos los demás operadores de vías de tranvía de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-06-20",
+ "titulo_erail": "Train derailment, 20.6.2013, Brno - Stara Osada (Czech Republic)",
+ "ubicacion_erail": "Brno - Stara Osada",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1790896,
+ "lng": 16.5953541,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Celní",
+ "estacion": "Celní"
+}

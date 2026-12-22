@@ -1,0 +1,45 @@
+{
+ "id": "no-10393",
+ "pais": "NO",
+ "erail_id": "NO-10393",
+ "md_es": "md-es/NO/2023/NO-10393 - 2024-02 Narvik.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024/02",
+ "titulo": "Descarrilamiento de un tren de mineral en la estación de Narvik en la línea de Ofoten el 12 de marzo de 2023",
+ "fecha_suceso": "2023-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Narvik",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ofoten (Ofotbanen)",
+  "texto": "Vía 4 / desvío 4 de la estación de Narvik, curva a la derecha después del desvío 4"
+ },
+ "entidades": [
+  "LKAB Malmtrafik AB",
+  "Bane NOR SF"
+ ],
+ "resumen": "Un tren de mineral completamente cargado de LKAB Malmtrafik AB, con 68 vagones y una longitud de 746 m, descarriló en el desvío 4 de la estación de Narvik en la línea de Ofoten mientras se dirigía desde Kiruna a la terminal del puerto de Narvik. El tren circulaba a 30–35 km/h cuando 24 vagones descarrilaron, volcando varios de ellos y derramando mineral de hierro, con daños extensos tanto en los vagones como en la infraestructura. Los costes directos de reparación se estiman en 16–20 millones de NOK, sin contar las consecuencias del cierre de la línea. La causa más probable fue un defecto de vía conocido y persistente en la zona, consistente en una combinación de alabeo y defecto lateral debido a las pobres condiciones del terreno.",
+ "causa_directa": "Defecto de vía conocido en la zona, consistente en una combinación de alabeo y defecto lateral, considerado la causa más probable del descarrilamiento. El defecto fue intentado reparar varias veces mediante ajustes de la vía y compactación del balasto, pero no se eliminó.",
+ "causas_sistemicas": "Finos en el balasto debidos a condiciones del terreno exigentes que contribuyeron a los defectos de vía recurrentes. La remodelación de la estación llevó a un cambio en la priorización de la reparación de defectos de vía: el defecto se reclasificó de prioridad 1 a prioridad 3 por la inminente reconstrucción. El proyecto de reconstrucción fue paralizado indefinidamente por motivos financieros en febrero de 2024, dejando la zona con riesgo permanente sin resolver.",
+ "recomendaciones": [
+  "Recomendación 2024/03T: La Autoridad Ferroviaria Noruega debe solicitar a Bane NOR SF que evalúe las consecuencias de seguridad de la paralización del proyecto de reconstrucción de la estación de Narvik y formule las medidas compensatorias que procedan."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-03-12",
+ "titulo_erail": "Derailment at Narvik station 12.03.2023, Ofotbanen, train 9912",
+ "ubicacion_erail": "Narvik station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 68.4415974,
+ "lng": 17.4432698,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Narvik",
+ "estacion": "Narvik"
+}

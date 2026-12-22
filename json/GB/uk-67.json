@@ -1,0 +1,50 @@
+{
+ "id": "uk-67",
+ "pais": "GB",
+ "erail_id": "UK-67",
+ "md_es": "md-es/UK/2005/060811_R142006_Liverpool_26102005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "14/2006",
+ "titulo": "Descarrilamiento de tren Merseyrail cerca de la estación subterránea de Liverpool Central, 26 octubre 2005",
+ "fecha_suceso": "2005-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Liverpool Central",
+  "provincia": null,
+  "pk": null,
+  "linea": "Liverpool Loop",
+  "texto": "Túnel del Liverpool Loop, a unos 222 m en aproximación a la estación subterránea de Liverpool Central, entre Lime Street y Central"
+ },
+ "entidades": [
+  "Merseyrail Services Holdings Ltd",
+  "Network Rail"
+ ],
+ "resumen": "El 26 de octubre de 2005 a las 17:41 h, el tren de pasajeros 2W43 de Merseyrail, una unidad múltiple eléctrica clase 508 de tres coches, descarriló en el túnel del Liverpool Loop a unos 222 m de la estación subterránea de Liverpool Central. El último bogie descarriló cuando la rueda derecha cayó por la cara del riel debido al ensanchamiento de la anchura de vía en mal estado. El tren circulaba a 19 km/h bajo una restricción temporal de velocidad de 32 km/h impuesta por el deterioro de la vía. No hubo lesiones graves, aunque 119 pasajeros fueron evacuados en unos 55 minutos.",
+ "causa_directa": "Ensanchamiento de la anchura de vía durante el paso del tren debido a que la vía estaba en mal estado. Se habían realizado intentos previos para controlar la anchura de vía instalando barras de unión y placas base adicionales, pero estas medidas fueron ineficaces para prevenir el descarrilamiento.",
+ "causas_sistemicas": "Sistema de mantenimiento inadecuado que no se ajustaba al grado de desgaste resultante de la interacción tren-vía; deficiencias en el sistema de inspección de la vía; mantenimiento inadecuado a la espera de una renovación planificada; insuficiencia del sistema de fijación del riel; uso inapropiado de barras de unión para mantener la anchura de vía; diseño sin riel de guía en el riel interior de la curva; posible asignación inadecuada de recursos de mantenimiento; ausencia de programa regular de limpieza de la formación de la vía.",
+ "recomendaciones": [
+  "Régimen de mantenimiento adaptado a la interacción entre los trenes y la vía",
+  "Competencia del personal de mantenimiento de la vía",
+  "Garantizar que se proporcionen recursos suficientes",
+  "Uso de barras de unión para controlar el ancho de vía",
+  "Limpieza del lecho de vía",
+  "Mejora del sistema de iluminación de emergencia instalado en los trenes de las clases 507 y 508"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-10-26",
+ "titulo_erail": "Train derailment, 26/10/2005, The train derailed when traversing the Liverpool loop, an underground single track line giving access from the Mersey Tunnel under the city. (United Kingdom)",
+ "ubicacion_erail": "The train derailed when traversing the Liverpool loop, an underground single track line giving access from the Mersey Tunnel under the city.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.404545,
+ "lng": -2.9809007,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liverpool Central",
+ "estacion": "Liverpool Central"
+}

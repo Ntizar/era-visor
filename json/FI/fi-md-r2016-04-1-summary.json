@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-r2016-04-1-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/R2016-04-1 SUMMARY.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-04",
+ "titulo": "Colisión de trenes de metro en la estación de Itäkeskus, Helsinki, el 27 de julio de 2016",
+ "fecha_suceso": "2016-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Itäkeskus",
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Zona de desvíos de la estación de metro de Itäkeskus"
+ },
+ "entidades": [
+  "Helsinki City Transport"
+ ],
+ "resumen": "Dos trenes de metro colisionaron en la estación de Itäkeskus, en Helsinki, a las 2:00 h del 27 de julio de 2016. Los laterales del tren de prueba en marcha y del tren de enseñanza estacionado en la zona de desvíos colisionaron, provocando el descarrilamiento del tren de prueba. No hubo heridos y los costes ascendieron a aproximadamente 626.000 EUR. El regulador de tráfico dio una señal excepcional al conductor del tren de prueba sin indicarle el motivo, y el conductor interpretó erróneamente que podía pasar junto al tren de enseñanza.",
+ "causa_directa": "El conductor del tren de prueba no logró reconocer el indicador de punto de invasión y mal calculó el espacio disponible para el adelantamiento, avanzando conforme a una señal excepcional sin comprender el riesgo.",
+ "causas_sistemicas": "Defecto de diseño funcional en los dispositivos de seguridad no detectado previamente que permitió formar una ruta con un tren estacionado en la zona de desvíos. Deficiencias en el sistema de gestión de seguridad del operador, que no había identificado el riesgo de colisión. Deficiencias en el sistema de formación de conductores. Costumbre no reconocida como peligro de estacionar trenes de enseñanza en la zona de desvíos durante las pausas.",
+ "recomendaciones": [
+  "Helsinki City Transport y el proveedor de dispositivos de seguridad deberían investigar y analizar exhaustivamente los requisitos relativos a la seguridad operativa del sistema ferroviario de metro, a fin de evitar que posibles defectos se trasladen al siguiente sistema durante la revisión actual de los dispositivos de seguridad.",
+  "La Agencia Finlandesa de Seguridad del Transporte debería asegurarse de que el sistema de gestión de seguridad de Helsinki City Transport se desarrolle de modo que cumpla los requisitos establecidos por la Agencia Ferroviaria Europea (ERA).",
+  "Helsinki City Transport debería programar los trenes de metro nocturnos y otras unidades y elaborar un programa de conducción para los mismos.",
+  "Helsinki City Transport debería asegurar que las recomendaciones S265 y S266 del informe B2/208R se extiendan también al tráfico de metro: proporcionar a los conductores un programa de formación personalizado y de progresión lógica (B2/08R/S265) y documentar el programa de formación sobre rendimiento en la conducción (B2/08R/S266)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2099882,
+ "lng": 25.0773613,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Itäkeskus",
+ "estacion": "Itäkeskus"
+}

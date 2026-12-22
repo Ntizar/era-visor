@@ -1,0 +1,49 @@
+{
+ "id": "pt-6313",
+ "pais": "PT",
+ "erail_id": "PT-6313",
+ "md_es": "md-es/PT/2020/PT-6313 - i007699.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2021/01",
+ "titulo": "Colisión de trenes en la estación de Soure, el 31-07-2020",
+ "fecha_suceso": "2020-07-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Soure",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea del Norte",
+  "texto": "Estación de Soure"
+ },
+ "entidades": [
+  "Infraestruturas de Portugal, S.A.",
+  "Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 31 de julio de 2020 se produjo una colisión entre un tren de pasajeros y un tren de servicio (VCC) en la estación de Soure, en la Línea del Norte. El accidente resultó en la muerte de trabajadores que se encontraban en el VCC. La investigación identificó como factor causal principal el rebasamiento indebido de una señal (SPAD) por parte del tren de servicio, junto con deficiencias en el sistema de gestión de seguridad de las entidades implicadas.",
+ "causa_directa": "Rebasamiento indebido de la señal de la estación de Soure (SPAD) por la tripulación del tren de servicio, que reinició la marcha sin tener las condiciones de señalización adecuadas.",
+ "causas_sistemicas": "Deficiencias en el sistema de gestión de seguridad (SGS) de Infraestruturas de Portugal, incluyendo lagunas en el aprendizaje a partir de incidentes previos, incumplimiento de recomendaciones anteriores (RS GPIAAF 2018/12 y 2018/16), falta de evaluación documentada de los puestos de trabajo de conductores y agentes de acompañamiento de VME, acumulación indebidamente de funciones en los agentes de acompañamiento que afectaba la vigilancia de infraestructura, y dependencia excesiva de una sola persona para el cumplimiento de la señalización en líneas no equipadas con CONVEL.",
+ "recomendaciones": [
+  "RS 2021/01 – Dirigida a IP (vía IMT): Reevaluación de los procesos relacionados con la prevención de SPAD y la seguridad operacional.",
+  "RS 2021/03 – Dirigida a IP (vía IMT): Reevaluación de los procesos operativos implicados en el accidente.",
+  "RS 2021/04 – Dirigida a IP (vía IMT): Implementar medidas correctivas en el plazo más corto posible.",
+  "RS 2021/06 – Dirigida a CP (vía IMT): Medidas relacionadas con la ergonomía y condiciones de trabajo en el puesto de conducción.",
+  "RS 2021/07 – Dirigida a IP (vía IMT): Realizar una evaluación estructurada y documentada de los puestos de trabajo de los agentes que desempeñan funciones de conducción y acompañamiento de VME en vía abierta a la explotación."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 3,
+ "notas": null,
+ "fecha": "2020-07-31",
+ "titulo_erail": "Trains collision, 31-07-20, Soure (Portugal)",
+ "ubicacion_erail": "Soure",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.0550122,
+ "lng": -8.6394636,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Soure",
+ "estacion": "Soure"
+}

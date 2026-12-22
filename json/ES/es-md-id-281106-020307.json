@@ -1,0 +1,47 @@
+{
+ "id": "es-md-id-281106-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-281106-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0052/2006",
+ "titulo": "Arrollamiento de una persona en la línea 300 Madrid Atocha-Valencia Nord, entre San Cristóbal de los Ángeles y San Cristóbal Industrial",
+ "fecha_suceso": "2006-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Cristóbal de Los Angeles",
+  "provincia": "Madrid",
+  "pk": "9,800",
+  "linea": "Línea 300 Madrid Atocha-Valencia Nord",
+  "texto": "Plena vía G3, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, sentido Madrid-Atocha"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 28 de noviembre de 2006, el tren de Cercanías nº 20017 de Renfe, procedente de Aranjuez con destino Madrid-Atocha, arrolló a una persona que falleció al cruzar las vías por un lugar no autorizado en el p.k. 9,800 de la línea 300 Madrid-Valencia Nord, entre los apeaderos de San Cristóbal de los Ángeles y San Cristóbal Industrial. La víctima carecía de documentación y transitaba por la margen de las vías dirigiéndose a un poblado chabolista cercano. El maquinista aplicó el freno de emergencia pero no pudo evitar el arrollamiento. Se produjeron retrasos acumulados de 118 minutos en Cercanías, 65 en Larga Distancia y 14 en Media Distancia.",
+ "causa_directa": "Imprudencia de la víctima que transitaba por las vías e intentaba cruzarlas por un lugar no autorizado y prohibido para personas y carruajes.",
+ "causas_sistemicas": "Existencia de un poblado chabolista junto a las vías que genera tránsito reiterado e irregular de personas por la zona. Roturas en el cerramiento perimetral no reparadas oportunamente. Falta de vigilancia efectiva en el apeadero de San Cristóbal de los Ángeles. Ausencia de alternativas de transporte o pasos inferiores adecuados para los residentes del poblado.",
+ "recomendaciones": [
+  "ADIF: Realizar intervención permanente de reparación del cerramiento e incrementar medidas barrera con cerramiento de mayor consistencia.",
+  "ADIF: Reforzar la acción de vigilancia en las estaciones de San Cristóbal Industrial y San Cristóbal de los Ángeles.",
+  "ADIF: Ejecutar un paso inferior para facilitar el cruce a distinto nivel.",
+  "ADIF: Crear un servicio lanzadera de transporte público y gratuito para los residentes del poblado.",
+  "RENFE: Realizar seguimiento exhaustivo del estado de la valla y reparar los trozos deteriorados en el plazo más breve posible.",
+  "Equipo de investigación: Intensificar la vigilancia en el apeadero de San Cristóbal de los Ángeles.",
+  "Equipo de investigación: Reparar el cerramiento actual y realizar campaña de exhaustivo seguimiento de su conservación.",
+  "Equipo de investigación: Intentar coordinar con el Ayuntamiento de Madrid algún tipo de transporte o actuación para estas personas que impida que deambulen por las vías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Cuarto accidente grave por arrollamiento en las proximidades de esta estación durante el año 2006 (18.04.06, 09.06.06, 27.11.06 y 28.11.06).",
+ "fecha": "2006-11-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

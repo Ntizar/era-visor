@@ -1,0 +1,45 @@
+{
+ "id": "hu-3613",
+ "pais": "HU",
+ "erail_id": "HU-3613",
+ "md_es": "md-es/HU/2014/HU 07.05.2014 2014-441-5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-441-5",
+ "titulo": "Colisión entre tren de pasajeros y turismo en paso a nivel no asegurado entre Veresegyház y Őrbottyán (línea 71)",
+ "fecha_suceso": "2014-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Veresegyház",
+  "provincia": "Pest",
+  "pk": "197",
+  "linea": "línea ferroviaria n.º 71",
+  "texto": "Paso a nivel no protegido técnicamente situado en el PK 197 de la línea n.º 71, entre las estaciones de Veresegyház y Őrbottyán, municipio de Veresegyház"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 7 de mayo de 2014 a las 4:50, el tren de pasajeros n.º 2429 que circulaba entre Őrbottyán y Veresegyház colisionó con un turismo en un paso a nivel no protegido técnicamente en el PK 197 de la línea 71. El vehículo, conducido por un residente local que conocía la zona, entró en el paso a nivel desde la calle Wesselényi y no pudo abandonarlo antes de la llegada del tren. El conductor falleció en el acto y el vehículo quedó siniestrado total. La vía fue excluida del servicio durante más de dos horas.",
+ "causa_directa": "El conductor del vehículo, pese a que se aproximaba un tren perceptiblemente desde la distancia adecuada, entró en el paso a nivel y no pudo abandonarlo antes de la llegada del tren.",
+ "causas_sistemicas": "La configuración del paso a nivel no cumplía la normativa vigente: triángulos de visibilidad reducido no garantizados por terreno y vegetación, falta de alumbrado del paso a nivel pese a existir alumbrado público cercano, señales de advertencia ocultas por vegetación y badenes reductores de velocidad situados demasiado cerca de la vía. Estas deficiencias no influyeron directamente en el accidente pero representan un riesgo de seguridad.",
+ "recomendaciones": [
+  "BA2014-441-5-01A: A la Inspección de Transporte de la Subdelegación del Gobierno del Condado de Pest, que examine la configuración del paso a nivel del PK 197 entre Veresegyház y Őrbottyán y, en caso necesario, obligue a los interesados a garantizar el estado establecido en la normativa (visibilidad, triángulos de visibilidad, iluminación, señalización y posición de los badenes)."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-05-07",
+ "titulo_erail": "Level crossing accident, 07-05-14, Veresegyház - Orbottyán (Hungary)",
+ "ubicacion_erail": "Veresegyház - Orbottyán",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6490786,
+ "lng": 19.2887777,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Veresegyház",
+ "estacion": "Veresegyház"
+}

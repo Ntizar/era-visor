@@ -1,0 +1,52 @@
+{
+ "id": "uk-5971",
+ "pais": "GB",
+ "erail_id": "UK-5971",
+ "md_es": "md-es/UK/2019/R012020_200203_Balham_20042019.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2020",
+ "titulo": "Movimiento no autorizado de una apisonadora en Balham Junction y estación de Balham, sur de Londres",
+ "fecha_suceso": "2019-04-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Balham",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "London Victoria–Brighton (vías rápidas de Brighton)",
+  "texto": "Balham Junction, inmediatamente al sureste de la estación de Balham; recorrido de unos 600 metros por la vía rápida descendente de Brighton en sentido ascendente (equivocado), a través del enlace hasta el andén 3 de la estación de Balham"
+ },
+ "entidades": [
+  "Network Rail",
+  "Vital Human Resources Ltd",
+  "Colas",
+  "Southern",
+  "Govia Thameslink Railway",
+  "RSSB"
+ ],
+ "resumen": "Alrededor de las 19:05 del sábado 20 de abril de 2019, una apisonadora que circulaba como tren de ingeniería 6J91 realizó un movimiento sin señalizar y no autorizado de unos 600 metros, pasando por Balham Junction y entrando en el andén 3 de la estación de Balham, al sur de Londres. El incidente ocurrió en el límite de una ocupación de ingeniería: estaba previsto que la máquina se cruzara de la vía descendente a la ascendente dentro del área bajo ocupación y saliera por la vía ascendente, pero el cruce no se efectuó y abandonó la ocupación por la vía equivocada. La apisonadora podría haber colisionado con el tren de pasajeros 1L56 (servicio de las 18:51 de Southern de London Victoria a East Grinstead), que había pasado por el mismo enlace unos 75 segundos antes. La máquina se detuvo en el andén cuando su tripulación advirtió que estaba en el lugar equivocado; no hubo daños ni lesiones personales.",
+ "causa_directa": "La apisonadora salió de la ocupación por la vía incorrecta porque no se realizó el movimiento de cruce previsto a la vía ascendente. Ello se debió a que el PICOP facilitó información incompleta sobre la posición de la máquina, el conductor y el conductor auxiliar no cuestionaron las instrucciones del PICOP y dos señalizadores no cuestionaron las instrucciones de otro PICOP.",
+ "causas_sistemicas": "El estándar de las comunicaciones críticas para la seguridad fue deficiente en todo el proceso, de modo que ninguna de las partes tenía una comprensión clara de la ubicación de la apisonadora ni de las acciones a realizar, y la gestión del papel de PICOP por Network Rail ha sido ineficaz. Como factores subyacentes, el proveedor de mano de obra que empleaba a los PICOP no gestionó eficazmente su propia política de monitorización de las comunicaciones críticas para la seguridad, y la estrategia de Network Rail para mejorar y mantener dicho estándar en el sector ha sido ineficaz, sin cambiar la cultura laboral ni garantizar la adopción de buenas prácticas en las comunicaciones con y entre señalizadores y otro personal de operaciones.",
+ "recomendaciones": [
+  "Network Rail: desarrollar e implementar una estrategia para mejorar significativamente las comunicaciones verbales críticas para la seguridad de su personal y contratistas, abordando formación y competencia en habilidades de comunicación, supervisión eficaz y los factores sociales, culturales y de comportamiento que inhibieron las comunicaciones eficaces, integrando protocolos estandarizados en la práctica cotidiana.",
+  "Network Rail: revisar el proceso de relevos entre señalizadores durante y al final de los turnos y desarrollar una estructura formal que dé al señalizador entrante plena conciencia de la información relevante sobre ubicación y movimientos previstos de los trenes y la explotación en su área de control.",
+  "Network Rail: revisar los requisitos sobre las ubicaciones en que los PICOP pueden desempeñar sus funciones, para que dispongan de instalaciones, información y equipos adecuados que les permitan controlar los movimientos de trenes asociados a las ocupaciones.",
+  "Network Rail: revisar sus estándares, procesos y disposiciones para gestionar los requisitos de competencia y el desarrollo profesional continuo de quienes controlan las ocupaciones de ingeniería con movimientos de trenes, incluyendo toma de decisiones, trabajo en equipo y comunicaciones entre PICOP y otro personal de explotación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Dos puntos de aprendizaje: valorar y registrar formalmente la realización de pruebas de drogas y alcohol «por causa» tras un incidente y a quién aplicarlas; y no utilizar teléfonos móviles al conducir vehículos de carretera, incluso con manos libres, conforme a la política de Network Rail. Vital Human Resources Ltd, Colas, Network Rail y RSSB ya habían adoptado o iniciado diversas medidas (suspensión de la competencia del PICOP de día, auditorías de comunicaciones, tabletas para documentación de ocupación, revisión del mantenimiento del CCTV de las máquinas, reinstrucción sobre el libro de reglas, grabación de llamadas móviles y nuevo formulario SMIS sobre comunicaciones).",
+ "fecha": "2019-04-20",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 20-04-19, Balham (United Kingdom)",
+ "ubicacion_erail": "Balham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4433857,
+ "lng": -0.1528977,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balham",
+ "estacion": "Balham"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2013-296-5-zjt-18-04-13",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/2013-296-5_zjt_18-04-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-296-5",
+ "titulo": "Descarrilamiento del tren n.º 8225 en la estación de Kaposvár por rotura de cadena de bloqueo del desvío n.º 19",
+ "fecha_suceso": "2013-04-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kaposvár",
+  "provincia": null,
+  "pk": null,
+  "linea": "41",
+  "texto": "Estación de Kaposvár, primera vía ocupada, desvío n.º 19"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 8225 descarriló con 10 ejes al entrar en la primera vía ocupada de la estación de Kaposvár. El descarrilamiento se debió a la rotura del cable de tracción (cadena de bloqueo) del desvío n.º 19, que impidió que la lengüeta de bloqueo fijara la aguja móvil. Las vibraciones del tren provocaron el desplazamiento de la aguja no fijada y la rueda de la locomotora cayó entre los raíles. No hubo lesiones personales, pero se causaron daños materiales significativos en la vía y los vehículos.",
+ "causa_directa": "La cadena de bloqueo del desvío n.º 19 se rompió por desgaste intenso durante la última fase del accionamiento del desvío, impidiendo que la lengüeta de bloqueo fijara la aguja móvil. Las vibraciones del tren entrante desplazaron la aguja no fijada y la rueda de la locomotora cayó en la holgura creada entre los raíles.",
+ "causas_sistemicas": "La normativa no prescribe la sustitución cíclica de las cadenas de aguja en el mantenimiento preventivo; solo se sustituyen en caso de avería. Las normas de mantenimiento vigentes no contienen tecnología específica detallada para la inspección de varillas de tracción y cadenas de aguja, por lo que el desgaste intenso de larga duración no fue detectado. La inspección exhaustiva requeriría desenganchar las cadenas, lo cual es laborioso, reduce la capacidad de la estación y no está contemplado en la instrucción vigente.",
+ "recomendaciones": [
+  "BR2013-296-5-1: El KBSZ recomienda a la Autoridad Nacional de Transporte que obligue a los gestores de explotación a realizar un análisis de riesgos de las normas de mantenimiento de los cambios de aguja de accionamiento central con varillas de tracción y adoptar las medidas necesarias para reducir los riesgos detectados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-04-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3526761,
+ "lng": 17.7948926,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaposvár",
+ "estacion": "Kaposvár"
+}

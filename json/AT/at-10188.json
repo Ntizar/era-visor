@@ -1,0 +1,42 @@
+{
+ "id": "at-10188",
+ "pais": "AT",
+ "erail_id": "AT-10188",
+ "md_es": "md-es/AT/2021/AT-10188 - 795.402_UB_2.0_komp.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0.789.225",
+ "titulo": "Colisión del tren Z 5517 con una furgoneta ligera en el pk 11,771 de la línea EK entre Hst Musau y Hst Pflach",
+ "fecha_suceso": "2021-12-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tirol",
+  "pk": "11,771",
+  "linea": "línea EK entre Hst Musau y Hst Pflach (línea 35201)",
+  "texto": "Paso a nivel (EK) en el pk 11,771, término municipal de Pflach, entre las paradas Musau y Pflach"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 10 de diciembre de 2021, el tren regional Z 5517 colisionó con una furgoneta ligera que cruzaba el paso a nivel (EK) situado en el pk 11,771 de la línea entre Hst Musau y Hst Pflach, en el término municipal de Pflach (Tirol). El suceso tuvo lugar en un paso a nivel no protegido técnicamente. La investigación fue realizada por la Oficina Federal de Investigación de Seguridad (SUB) de Austria.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-10",
+ "titulo_erail": "Level crossing accident, 10/12/2021, Level crossing km 11,771 between Bf Reutte and Bf Vils",
+ "ubicacion_erail": "Level crossing km 11,771 between Bf Reutte and Bf Vils",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4930798,
+ "lng": 10.7216384,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Reutte in Tirol",
+ "estacion": "Reutte in Tirol"
+}

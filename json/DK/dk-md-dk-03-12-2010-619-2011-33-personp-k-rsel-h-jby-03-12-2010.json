@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-03-12-2010-619-2011-33-personp-k-rsel-h-jby-03-12-2010",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2010/DK 03.12.2010 619-2011-33 PersonpÃ¥kÃ¸rsel HÃ¸jby (03.12.2010).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619-2011-33",
+ "titulo": "Atropello de un niño en el paso a nivel 23 de Højby en la línea Svendborgbanen, Dinamarca",
+ "fecha_suceso": "2010-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Højby",
+  "provincia": null,
+  "pk": "10,928",
+  "linea": "Odense-Svendborg (Svendborgbanen)",
+  "texto": "Paso a nivel 23 en el extremo norte de la estación de Højby, pk 10,928 de la línea de vía única Odense-Svendborg, cruzado por Højbyvej"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un tren regional RV 2818 (composición DSB MQ 4114) desde Odense hacia Svendborg atropelló y mató a un niño que cruzaba las vías por el paso a nivel 23 en el extremo norte de la estación de Højby. El niño salió al paso a nivel justo antes de que pasara el tren, a unos 120 km/h, pese a que las barreras estaban bajadas y funcionando correctamente. La instalación del paso a nivel estaba protegida con luces intermitentes y barreras semiautomáticas, todo en funcionamiento según los registros y testimonios.",
+ "causa_directa": "Un niño salió inadvertidamente al paso a nivel justo delante del tren entrante, cuando las barreras estaban bajadas. No había barrera peatonal que impidiera que personas en la acera salieran a las vías delante de trenes.",
+ "causas_sistemicas": "No se habían adoptado medidas de seguridad adicionales en conexión con la autorización para aumentar la velocidad de línea a 120 km/h, teniendo en cuenta el carácter del paso a nivel y del tráfico transversal. Las necesidades de mejora identificadas en 2004 y 2009 no se ejecutaron antes del accidente. Se utilizaron autorizaciones de puesta en servicio temporales sin realizar inspecciones y evaluaciones conjuntas de seguridad en los pasos a nivel previas a los aumentos de velocidad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Sucesos anteriores similares en este paso a nivel: atropello mortal de ciclomotorista en 2004, cruce indebido en 2005, casi atropello en 2007 y atropello de remolque en 2010. Banedanmark complementó durante 2011 las medidas de seguridad con una barrera sobre la acera norte.",
+ "fecha": "2010-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.3301247,
+ "lng": 10.4339728,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Højby",
+ "estacion": "Højby"
+}

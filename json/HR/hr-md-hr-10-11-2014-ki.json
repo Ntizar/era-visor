@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-10-11-2014-ki",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 10.11.2014 KI.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-38",
+ "titulo": "Descarrilamiento de una locomotora de maniobras en la estación de mercancías de Sisak, Croacia",
+ "fecha_suceso": "2014-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sisak",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía de unión entre los puntos de aguja n.º 36 y 37, vía 16t del área del Muelle y el Almacén (estación de mercancías de Sisak)"
+ },
+ "entidades": [
+  "HŽ Cargo",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 10 de noviembre de 2014, durante unas maniobras en la estación de mercancías de Sisak, la locomotora de maniobras 2041-104 descarrilló al circular por una vía de unión que estaba cerrada al tráfico debido al mal estado de la estructura de vía. El punto de aguja n.º 36, clavado en posición recta para impedir el acceso a dicha vía, fue desclavado manualmente por alguien sin autorización, permitiendo que el tren de maniobras accediera a vías cerradas. La vía, en mal estado y con durmientes podridos agravados por las lluvias, no soportó el peso de la locomotora y cambió su geometría, provocando el descarrilamiento.",
+ "causa_directa": "La circulación de la locomotora de maniobras por la vía de unión que conecta las vías 16t y 17t, cerrada al tráfico debido al mal estado de la estructura de vía. La vía, bajo el peso de la locomotora, cambió su geometría, lo que provocó el descarrilamiento.",
+ "causas_sistemicas": "Largo período de lluvias que saturó durmientes en mal estado, reduciendo su capacidad portante. El transportista ferroviario no respetó las órdenes verbales sobre vías cerradas, organización que no estaba anotada en el Reglamento de la Estación de Sisak. El administrador de la infraestructura no informó al transportista ferroviario del cierre de vías de manera prescrita ni señalizó adecuadamente las vías cerradas, y no verificó si continuaba realizándose tráfico por ellas.",
+ "recomendaciones": [
+  "RP 4/15: El gestor de la infraestructura debería incluir en la documentación de la inspección de la vía realizada, además de los resultados de las mediciones, el estado de la superestructura e infraestructura de la vía. Destinatario: Agencia de Seguridad del Transporte Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4919845,
+ "lng": 16.3733839,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sisak",
+ "estacion": "Sisak"
+}

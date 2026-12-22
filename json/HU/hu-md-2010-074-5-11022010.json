@@ -1,0 +1,44 @@
+{
+ "id": "hu-md-2010-074-5-11022010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-074-5-11022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-074-5",
+ "titulo": "Paso de señal en rojo del tren 1247 entre Andráshida y Zalaegerszeg, Hungría",
+ "fecha_suceso": "2010-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "12+58",
+  "linea": "línea ferroviaria n.º 25 (Bajánsenye oh. – Boba)",
+  "texto": "Semáforo principal YH, pk 12+58, entre las estaciones de Andráshida y Zalaegerszeg, paso a nivel SR4"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 11 de febrero de 2010 a las 12:15, el tren internacional rápido n.º 1247, que circulaba entre las estaciones de Andráshida y Zalaegerszeg, superó la señal luminosa de parada YH. La locomotora y el primer vagón atravesaron un paso a nivel con barreras SR4 en posición abierta. No se produjeron lesiones personales ni daños materiales. El maquinista detectó tarde la indicación de parada y aplicó el freno de emergencia, pero no pudo detener el tren antes de la señal.",
+ "causa_directa": "El maquinista del tren n.º 1247 no tuvo en cuenta la indicación de la preindicación de la señal YH y detectó tarde la señal de parada, por lo que a pesar de aplicar el freno de emergencia no pudo detener el tren antes de la señal.",
+ "causas_sistemicas": "Exceso de velocidad (68-70 km/h en lugar de los 60 km/h autorizados), lo que aumentó la distancia de frenado. Durante el tiempo de circulación hubo un relevo de servicio en la oficina de tráfico de Zalaszentiván y la vía del tren solo estaba preparada hasta el empalme de Andráshida, por lo que las barreras del paso a nivel SR4 no se cerraron. Ausencia de sistemas de control de trenes que impidan físicamente el paso de señales en rojo. Contradicciones entre las velocidades del Manual de Horarios y las Tablas Técnicas. Configuración normativa inadecuada del puesto de mando del empalme de Andráshida.",
+ "recomendaciones": [
+  "BA-2010-0074-5-01: A la Autoridad Nacional de Transporte (NKH) que, junto con las empresas ferroviarias gestoras de infraestructura, revise las normativas vigentes sobre velocidades máximas y garantice la armonización entre el Manual de Horarios y las Tablas Técnicas.",
+  "BA-2010-0074-5-02: A la Autoridad Nacional de Transporte (NKH) que obligue a revisar la Instrucción de Señalización n.º F.1. relativa a las señales de protección de pasos a nivel con cobertura, para que las imágenes de señalización sean interpretables conforme a la instrucción.",
+  "BA-2010-0074-5-03: A la Autoridad Nacional de Transporte (NKH), con la colaboración de MÁV Zrt., que revise la función del punto de servicio de Andráshida y establezca un sistema normativo uniforme para bifurcaciones y puntos de servicio de configuración similar.",
+  "BA-2010-0074-5-04: A la Autoridad Nacional de Transporte (NKH), conjuntamente con el gestor de infraestructura, que examine el sistema de imágenes de señalización de la señal YE de la bifurcación de Andráshida para eliminar el riesgo de entrada no advertida en desvío a 60 km/h desde velocidad de 100 km/h."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

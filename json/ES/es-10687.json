@@ -1,0 +1,45 @@
+{
+ "id": "es-10687",
+ "pais": "ES",
+ "erail_id": "ES-10687",
+ "md_es": "md-es/ES/2025/es-10687 - final report, 2025-17-0207-if.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IF 17/2025",
+ "titulo": "Rebase de señal en la estación de Las Matas (Madrid) el 7 de febrero de 2025",
+ "fecha_suceso": "2025-02-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Las Matas",
+  "provincia": "Madrid",
+  "pk": null,
+  "linea": null,
+  "texto": "Señal de salida S2/1 de la estación de Las Matas, durante operación de retorno a Vicálvaro-Clasificación"
+ },
+ "entidades": [
+  "Renfe Mercancías",
+  "Adif"
+ ],
+ "resumen": "El 7 de febrero de 2025, el tren de Renfe Mercancías 91804, formado por la composición del tren de mercancías 54147 y dos locomotoras de socorro, rebasó la señal de salida S2/1 de la estación de Las Matas que ordenaba parada. El suceso se debió a una capacidad de frenado insuficiente durante la operación de retorno a Vicálvaro-Clasificación tras el socorro al tren 54147, que se había detenido en plena vía por agotamiento de combustible. La acoplación de las locomotoras de socorro no se realizó correctamente, reduciendo la capacidad de frenado de la composición. No se registraron daños materiales ni personales como consecuencia del rebase.",
+ "causa_directa": "Insuficiencia de la capacidad de frenado del tren 91804, formado por la composición del tren 54147 y dos locomotoras de socorro, vinculada a la falta de continuidad de la TFA tras un acoplamiento incorrecto de las locomotoras de socorro.",
+ "causas_sistemicas": "Deficiencias en la gestión del repostaje del material motor; ausencia de procedimientos normalizados para la verificación de niveles de combustible; falta de definición de las operativas de relevo y toma al paso de circulaciones; insuficiencia formativa del personal del CGO sobre características del material motor y operativas de socorro; insuficiencia formativa del personal de conducción en operativas de socorro.",
+ "recomendaciones": [
+  "17/2025-1: Implantar un sistema de gestión y control del repostaje del material motor que garantice niveles adecuados de combustible antes del inicio y durante la continuidad de los servicios, incluyendo mecanismos de supervisión y trazabilidad. Destinatario: AESF. Implementador: Renfe Mercancías.",
+  "17/2025-2: Establecer procedimientos normalizados para la verificación de los niveles de combustible en el material motor, definiendo responsabilidades, momentos de comprobación y criterios de actuación ante niveles insuficientes. Destinatario: AESF. Implementador: Renfe Mercancías.",
+  "17/2025-3: Definir las operativas de toma y relevo al paso, especificando tareas a realizar, tiempos necesarios para su ejecución y canales de comunicación al personal de conducción. Destinatario: AESF. Implementador: Renfe Mercancías.",
+  "17/2025-4: Reforzar la formación del personal del Centro de Gestión Operativa (CGO) en relación con las características técnicas del material motor y la ejecución de operativas de socorro. Destinatario: AESF. Implementador: Renfe Mercancías.",
+  "17/2025-5: Mejorar la formación del personal de conducción en operativas de socorro. Destinatario: AESF. Implementador: Renfe Mercancías.",
+  "17/2025-6: Adoptar las medidas necesarias para evitar la alta rotación del personal del Centro de Gestión Operativa (CGO) y reforzar la presencia de personal de supervisión en dicho Centro. Destinatario: AESF. Implementador: Renfe Mercancías."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-02-07",
+ "titulo_erail": "Operational event, 7/2/2025, Las Matas (Madrid)",
+ "ubicacion_erail": "Las Matas (Madrid)",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

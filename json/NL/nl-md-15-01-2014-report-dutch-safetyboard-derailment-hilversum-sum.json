@@ -1,0 +1,51 @@
+{
+ "id": "nl-md-15-01-2014-report-dutch-safetyboard-derailment-hilversum-sum",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2014/15.01.2014 Report_Dutch_Safetyboard_Derailment_Hilversum___summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren Intercity en un desvío a la salida de la estación de Hilversum (Países Bajos)",
+ "fecha_suceso": "2014-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hilversum",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío justo a las afueras de la estación de Hilversum, poco después de la salida del tren"
+ },
+ "entidades": [
+  "ProRail",
+  "Bombardier"
+ ],
+ "resumen": "El 15 de enero de 2014, un tren Intercity de pasajeros descarriló en un desvío a la salida de la estación de Hilversum. La sección trasera del tren fue dirigida repentinamente hacia la vía adyacente al romperse una pieza del mecanismo del desvío (máquina de aguja) por fatiga. Un tren que circulaba en dirección opuesta fue detenido a tiempo, evitando una colisión. Varios pasajeros sufrieron heridas leves y se causaron daños materiales graves a la infraestructura y al tren.",
+ "causa_directa": "La fractura por fatiga de una pieza del mecanismo del desvío (máquina de aguja), causada por fuerzas adicionales debidas al contacto de flanco inverso (rozamiento de las ruedas contra las agujas del desvío) provocado por el mal estado de mantenimiento del desvío.",
+ "causas_sistemicas": "Normativas de mantenimiento insuficientes para prevenir contactos de flanco inverso; foco excesivo en la disponibilidad del servicio sobre la seguridad; supervisión deficiente por parte de ProRail del estado real de la infraestructura; cambio reciente de contratista de mantenimiento sin traspaso adecuado del estado técnico del desvío; intercambio insuficiente de información entre Bombardier y ProRail sobre cargas del motor de aguja; extracción insuficiente de lecciones de accidentes anteriores como Grayrigg (2007).",
+ "recomendaciones": [
+  "A ProRail: Organizar el mantenimiento ferroviario de manera que los riesgos para la seguridad se gestionen explícita y demostrablemente, independientemente de otros intereses. Desarrollar estímulos contractuales que incentiven activamente la seguridad ferroviaria. Supervisar que los contratistas realicen el mantenimiento necesario con el resultado deseado.",
+  "A ProRail: Garantizar que la información relevante de diseño, uso y mantenimiento esté disponible para los diversos socios de la cadena. Fomentar el intercambio activo de conocimientos sobre (casi) accidentes y desarrollos innovadores.",
+  "A ProRail: Endurecer la normativa sobre diseño, instalación e inspección/mantenimiento de desvíos para contrarrestar eficazmente los contactos por el dorso del rodillo. Incorporarla como obligatoria en los acuerdos contractuales.",
+  "A ProRail y contratistas de mantenimiento: Garantizar conjuntamente una imagen actualizada y completa del estado técnico de la infraestructura ferroviaria para una gestión adecuada de activos que garantice demostrablemente la seguridad.",
+  "A ProRail y contratistas de mantenimiento: Asegurarse, al transferir un contrato de mantenimiento, de que toda la información relevante sobre el estado técnico e historial de mantenimiento se transfiera íntegramente al futuro contratista.",
+  "A Bombardier: Al suministrar piezas ferroviarias (como el motor de aguja EBI), proporcionar especificaciones claras relacionadas con la seguridad, supervisar su cumplimiento en la práctica y advertir a los usuarios si no es así.",
+  "A la Secretaria de Estado de Infraestructura y Medio Ambiente: Asegurar que la usabilidad segura de la infraestructura ferroviaria tenga un peso suficiente frente a otros intereses, integrándolo en la revisión del marco político para la seguridad ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2265342,
+ "lng": 5.1812974,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hilversum",
+ "estacion": "Hilversum"
+}

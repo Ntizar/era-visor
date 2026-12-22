@@ -1,0 +1,49 @@
+{
+ "id": "it-10582",
+ "pais": "IT",
+ "erail_id": "IT-10582",
+ "md_es": "md-es/IT/2024/relazione di indagine_parma_11-07-2024.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10582",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 54266/54269 de Medway Italia en la estación de Parma, línea Bolonia-Piazenza",
+ "fecha_suceso": "2024-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Parma",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bolonia - Piazenza",
+  "texto": "Vía IV de la estación de Parma, tramo de vía continua (lrs) en el punto de cruce 8A"
+ },
+ "entidades": [
+  "Medway Italia",
+  "Rete Ferroviaria Italiana (RFI)",
+  "ANSFISA"
+ ],
+ "resumen": "El 11 de julio de 2024 se produjo el descarrilamiento del tren de mercancías n.º 54266/54269 operado por Medway Italia en la estación de Parma, línea Bolonia-Piazenza. El suceso fue causado por fenómenos de inestabilidad térmica (pandeo o buckling) de la vía en balasto continuo (lrs) de la vía IV, generados por una gestión incorrecta de la termicidad de la vía durante un período de fuerte calor. No se aplicaron las medidas previstas en la Instrucción Técnica RFI TC AR IT AR 01 008 para la constitución y control de la lrs, ni se reguló la tensión interna de los raíles en los tramos entre aparatos de vía con radio ≤400 m próximos a la lrs.",
+ "causa_directa": "Inestabilidad de la vía en balasto continuo (lrs) generada por una gestión incorrecta de la termicidad de la vía IV de la estación de Parma, sin aplicar las medidas preventivas previstas en la IT RFI TC AR IT AR 01 008 para períodos de fuerte calor.",
+ "causas_sistemicas": "Subestimación del riesgo derivado de la no ejecución de las medidas previstas en la IT RFI para la regulación de tensiones internas de raíles y las precauciones en períodos extremos de temperatura. Deficiente seguimiento por parte de RFI de las recomendaciones de seguridad emitidas tras el descarrilamiento del tren n.º 9311 en Roma Prenestina (2022), que presentaban elementos comunes. La acción frenante indebida y persistente en el vagón posición 14 pudo actuar como factor concausal.",
+ "recomendaciones": [
+  "Recomendación IT-10582-01: A ANSFISA para que RFI establezca en sus procedimientos operativos que la regulación de tensiones internas de raíles tras intervenciones en la superestructura debe realizarse de manera oportuna y antes de condiciones térmicas críticas, evitando posponerlas a años siguientes.",
+  "Recomendación IT-10582-02: A ANSFISA para que RFI disponga de los documentos de constitución de la vía lrs o datos sobre el estado tensional de las vías como condición vinculante en la fase de programación y ejecución de intervenciones; en su ausencia, adoptar medidas procedimentales específicas.",
+  "Recomendación IT-10582-03: A ANSFISA para que Medway adopte un procedimiento único para la manipulación de vagones etiquetados K que garantice la seguridad, resolviendo la incongruencia normativa entre el Contrato General de Uso y las Normas Técnicas para Vehículos Ferroviarios.",
+  "Recomendación IT-10582-04: A ANSFISA para que RFI refuerce el seguimiento de la aplicación de las recomendaciones de seguridad del Organismo de Investigación, garantizando control sistemático del estado de implementación y transmitiendo periódicamente los resultados también a la Oficina de Investigaciones Ferroviarias y Marítimas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-07-11",
+ "titulo_erail": "Train derailment, 11/7/2024, Parma",
+ "ubicacion_erail": "Parma",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.8099671,
+ "lng": 10.328444,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Parma",
+ "estacion": "Parma"
+}

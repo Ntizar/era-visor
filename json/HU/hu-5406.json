@@ -1,0 +1,44 @@
+{
+ "id": "hu-5406",
+ "pais": "HU",
+ "erail_id": "HU-5406",
+ "md_es": "md-es/HU/2017/HU 16.08.2017 2017-1036-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1036-5",
+ "titulo": "Descarrilamiento de un tranvía en la unión temporal de vías de la calle Haller, Budapest",
+ "fecha_suceso": "2017-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Calle Haller / Soroksári út",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación terminal temporal de la calle Haller / Soroksári út, Budapest"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt."
+ ],
+ "resumen": "El 16 de agosto de 2017, en Budapest, en la estación terminal temporal de la calle Haller / Soroksári út, un tranvía descarriló con dos ejes al pasar por una unión temporal de vías. El tranvía continuó circulando descarrilado y dañó la fila de topes esféricos que bordeaba la vía, deteniéndose a 53 metros del punto de descarrilamiento con el pantógrafo roto. La causa principal fue el desplazamiento de la estructura de la unión temporal de vías debido a un tornillo aflojado, combinado con la circulación del tranvía a velocidad sustancialmente superior a la permitida (5 km/h). No hubo fallecidos ni heridos graves.",
+ "causa_directa": "La rampa de descenso de la unión de vías provisional no encajaba con la precisión suficiente en el raíl, y el tranvía circulaba a una velocidad sustancialmente superior a la permitida durante el descenso de dicha unión.",
+ "causas_sistemicas": "El tornillo que fija la rampa de descenso se aflojó debido a deficiencias de ejecución; el defecto no fue reconocido pese a haber sido comunicado; el diseño de la estructura no incluye la solución prevista para el apoyo lateral; el operador de la red de vía no dispone de planos y descripciones técnicas correspondientes a la ejecución real; la velocidad permitida en la estructura es difícil de cumplir por parte del vehículo.",
+ "recomendaciones": [
+  "Asegurar la tuerca del tornillo que fija la rampa de descenso contra el desenroscado (destinatario: operador de la red de vía)",
+  "Emplear tecnología de taladrado o arandela que garantice el asentamiento adecuado sobre el raíl (destinatario: operador de la red de vía)",
+  "Garantizar la comprobabilidad del aflojamiento del tornillo mediante herramienta o diseño adecuados (destinatario: servicio de mantenimiento)",
+  "Encargar la elaboración de planos y tecnologías correspondientes a la construcción real (destinatario: operador de la red de vía)",
+  "Señalizar las limitaciones de velocidad con la mayor precisión posible en los extremos de las secciones de vía que las motivan (destinatario: operador de la red de vía)",
+  "Los conductores deben respetar las velocidades permitidas (destinatario: conductores)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-08-16",
+ "titulo_erail": "Train derailment, 16-08-17, Haller utca (Hungary)",
+ "ubicacion_erail": "Haller utca",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

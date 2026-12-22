@@ -1,0 +1,44 @@
+{
+ "id": "uk-3827",
+ "pais": "GB",
+ "erail_id": "UK-3827",
+ "md_es": "md-es/UK/2014/UK 24.06.2014 Redhill.md",
+ "modelo": "qwen4-max",
+ "expediente": "06/2015",
+ "titulo": "Arrollamiento de un trabajador de vía por un tren de pasajeros cerca de Redhill, línea Up Quarry (Surrey)",
+ "fecha_suceso": "2014-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Surrey",
+  "pk": "202",
+  "linea": "London–Brighton (línea Up Quarry)",
+  "texto": "Línea Up Quarry, unos 20 metros al sur del punto kilométrico 202, sobre un terraplén de unos diez metros de altura, entre Stoats Nest Junction y Earlswood Junction, al sur de Redhill"
+ },
+ "entidades": [
+  "Network Rail",
+  "Keltbray Ltd",
+  "Southern Railway Ltd"
+ ],
+ "resumen": "El 24 de junio de 2014, hacia las 10:41 horas, el tren 1U53 (servicio de las 10:35 de Gatwick Airport a London Victoria), que circulaba a unos 80 mph (129 km/h) por la línea Up Quarry cerca de Redhill, atropelló al supervisor responsable de una cuadrilla de doce personas que instalaban placas de sujeción de emergencia en raíles con grietas detectadas previamente. El trabajo se realizaba con ambas líneas abiertas al tráfico y protección mediante vigías situados a ambos lados del emplazamiento. Tras el paso de un tren con destino al sur, los vigías avisaron de otro tren con destino al norte antes de que el COSS hubiera autorizado el regreso a la vía; el supervisor comenzó a caminar por el lado de la línea con la espalda al tren que se aproximaba, se acercó a la vía y fue golpeado en el hombro derecho y arrojado por el terraplén. Sus compañeros le prestaron primeros auxilios y un helicóptero de ambulancia aérea lo trasladó al hospital con lesiones que cambiarían su vida.",
+ "causa_directa": "El supervisor, que caminaba junto a la vía con la espalda al tren que se aproximaba, se acercó a la línea Up Quarry y fue alcanzado por el tren; no era consciente del peligro inminente. La posición segura utilizada por el equipo no era adecuada porque no existía un lugar llano fuera de la vía donde situarse.",
+ "causas_sistemicas": "Falta de evaluación de la disponibilidad y adecuación de las posiciones de seguridad en los tramos donde se autoriza el trabajo con circulación de trenes; deficiencias en la interacción entre vigías y COSS/SWL para confirmar que es seguro regresar a la vía tras el paso de un tren y para señalar la falta de visibilidad del vigía; política e implementación insuficientes de cobertura de primeros auxilios para el personal que trabaja en o cerca de la vía.",
+ "recomendaciones": [
+  "Network Rail: revisar cada tramo de vía donde se autorice el trabajo con circulación de trenes y evaluar la disponibilidad y adecuación de las posiciones de seguridad; prohibir el trabajo con circulación de trenes cuando sean inadecuadas.",
+  "Network Rail: exigir explícitamente al personal responsable de establecer el sistema seguro de trabajo que considere los peligros que podrían cuestionar la adecuación de las posiciones de seguridad en todo el emplazamiento (número de personas, terreno llano, buen estado bajo los pies y libre de obstrucciones) antes de permitir el inicio del trabajo.",
+  "Network Rail: revisar su política de prestación de primeros auxilios (norma NR/L2/OHS/00110) y su implementación para garantizar una cobertura coherente y adecuada al personal que trabaja en o cerca de la vía, según la naturaleza del trabajo y el entorno.",
+  "Network Rail: revisar la formación de COSS/SWL y vigías sobre el trabajo bajo protección de vigías, incluyendo la confirmación mutua de que es seguro entrar en o cerca de la vía (especialmente tras el paso de un tren) y métodos para indicar positivamente la falta de visibilidad del vigía y la imposibilidad de reanudar el trabajo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "La RAIB identificó además tres lecciones aprendidas: que el personal se pronuncie si se siente inseguro, que los maquinistas hagan sonar una advertencia al aproximarse a grupos de trabajadores en o cerca de la vía, y la importancia de la formación en primeros auxilios en zonas de alto riesgo.",
+ "fecha": "2014-06-24",
+ "titulo_erail": "Accident to persons caused by RS in motion, 24-06-14, Between Redhill Tunnel and Quarry Tunnel. (United Kingdom)",
+ "ubicacion_erail": "Between Redhill Tunnel and Quarry Tunnel.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

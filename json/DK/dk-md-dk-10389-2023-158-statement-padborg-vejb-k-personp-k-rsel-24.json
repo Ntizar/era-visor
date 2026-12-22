@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-dk-10389-2023-158-statement-padborg-vejb-k-personp-k-rsel-24",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10389 -2023-158 Statement Padborg-Vejbæk Personpåkørsel (24-02-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-158",
+ "titulo": "Atropello de persona entre Padborg y Vejbæk (Dinamarca) el 24-02-2023",
+ "fecha_suceso": "2023-02-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Padborg",
+  "provincia": null,
+  "pk": "107,336",
+  "linea": null,
+  "texto": "Pk 107,336, en las afueras de la localidad de Padborg, en dirección norte, a unos 2,3 km al norte de la Estación de Padborg"
+ },
+ "entidades": [
+  "Banedanmark"
+ ],
+ "resumen": "El 24-02-2023 se encontró a una persona atropellada junto a la vía entre Padborg y Vejbæk, en Dinamarca. El hallazgo fue realizado por el personal de un vehículo de trabajo que observó prendas de ropa y una bolsa junto a la vía. La persona, de nacionalidad afgana, estaba parcialmente cubierta de hojas y se estimó que llevaba muerta varios días. No ha sido posible identificar la hora del atropello, el tren responsable, ni cómo la persona llegó a las vías.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no esperar recomendaciones de seguridad preventivas ni revelación de circunstancias relevantes para la seguridad ferroviaria.",
+ "fecha": "2023-02-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.8235559,
+ "lng": 9.3589629,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Padborg",
+ "estacion": "Padborg"
+}

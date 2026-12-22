@@ -1,0 +1,47 @@
+{
+ "id": "hu-1367",
+ "pais": "HU",
+ "erail_id": "HU-1367",
+ "md_es": "md-es/HU/2012/HU 25.02.2012 2012_135_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-135-5",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Rácalmás (Hungría), 25 de febrero de 2012",
+ "fecha_suceso": "2012-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rácalmás",
+  "provincia": null,
+  "pk": "187+70",
+  "linea": "42",
+  "texto": "PK 187+70, antes del paso a nivel SR2, en curva, sentido Eperjeske-Dunaújváros"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV-TAKTIÓ Zrt."
+ ],
+ "resumen": "El 25 de febrero de 2012 a las 10:11, el vagón de carga número 13 del tren de mercancías 66823-2 descarriló en el PK 187+70, antes del paso a nivel SR2 de la estación de Rácalmás. El vagón descarrilado recorrió unos 470 metros hasta la aguja número 2 de la estación, donde se atascó y provocó el apilamiento de 11 vagones, varios de los cuales volcaron. No hubo lesiones personales pero los daños ascendieron a 102 millones de forintos. El tramo afectado estuvo excluido del tráfico durante una semana.",
+ "causa_directa": "La caída del rodamiento del segundo eje del primer bogie fue causada por la rotura de la placa de seguridad de la tuerca del bulón del eje, originada por un montaje inadecuado con una placa de dimensiones inadecuadas forzada con martillo, lo que generó tensión interna, grietas y apoyo desigual.",
+ "causas_sistemicas": "La normativa de mantenimiento permitía la reutilización de placas de seguridad usadas sin separación física de las nuevas, y las verificaciones previas a la instalación no siempre se realizaban, lo que aumentaba el riesgo de instalar placas deformadas o inadecuadas.",
+ "recomendaciones": [
+  "BA2012-135-5-01A: A la Autoridad Nacional de Transporte — obligar a las compañías ferroviarias y empresas de mantenimiento a verificar extraordinariamente las placas de seguridad de extremos de eje y reemplazar inmediatamente las rotas, deformadas o defectuosas.",
+  "BA2012-135-02A: A la Autoridad Nacional de Transporte — prohibir la reutilización de placas de seguridad usadas de rodamientos de extremo de eje y promover la modificación del punto 3.2.3 de la norma MÁVSZ 1856-1 y de la instrucción tecnológica de las organizaciones de mantenimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Autoridad Nacional de Transporte no envió respuesta a las recomendaciones de seguridad, pero dictó por su cuenta la resolución UVH/VF/2814/0/2012 el 26 de marzo de 2012 estableciendo la baja de placas usadas y prohibiendo golpearlas con martillo.",
+ "fecha": "2012-02-25",
+ "titulo_erail": "Train derailment, 2/25/2012, Line 42: Racalmas station (Hungary)",
+ "ubicacion_erail": "Line 42: Racalmas station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.0242327,
+ "lng": 18.910103,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rácalmás",
+ "estacion": "Rácalmás"
+}

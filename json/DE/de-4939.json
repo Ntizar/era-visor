@@ -1,0 +1,43 @@
+{
+ "id": "de-4939",
+ "pais": "DE",
+ "erail_id": "DE-4939",
+ "md_es": "md-es/DE/2015/DE-4939 - UB_Treben-Lehma.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-11/006-3323",
+ "titulo": "Descarrilamiento de dos vagones del tren GA 52805 en la aguja 20 de la Üst Treben-Lehma (línea Leipzig Hbf – Hof)",
+ "fecha_suceso": "2015-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Treben-Lehma",
+  "provincia": null,
+  "pk": "33,08",
+  "linea": "Leipzig Hbf – Hof",
+  "texto": "Aguja 20, vía 2, Üst Treben-Lehma entre km 32,080 y km 33,390, dirección Bf Altenburg"
+ },
+ "entidades": [
+  "DB Schenker Rail",
+  "DB Netz AG"
+ ],
+ "resumen": "El 11.11.2015 a las 23:40 h descarrilaron dos vagones transportadores de automóviles (clase Laaeks) del tren GA 52805 de DB Schenker Rail en la aguja 20 de la Üst Treben-Lehma, en la línea Leipzig Hbf – Hof explotada por DB Netz AG. El tren circulaba como misión especial por la vía contraria debido a trabajos de construcción. El descarrilamiento se produjo porque el jefe de maniobras conmutó el desvío 20 bajo el tren antes de que hubiera pasado los desvíos del itinerario.",
+ "causa_directa": "La Fdl no colocó las agujas de seguridad para la protección del itinerario auxiliar o las retiró antes de que el tren GA 52805 hubiera pasado los desvíos, lo que permitió la conmutación inoportuna del desvío 20 bajo el tren.",
+ "causas_sistemicas": "Infracción de la Ril 408 – Instrucción de servicio de circulación – respecto a la protección del itinerario en circulaciones con encargo especial.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No hubo personas fallecidas ni heridas. Daños materiales estimados en 114.600 € (vehículos: 5.900 €, infraestructura: 108.700 €). No constan medidas adoptadas a raíz del suceso.",
+ "fecha": "2015-11-11",
+ "titulo_erail": "Train derailment, 11-11-15, Treben-Lehma (Germany)",
+ "ubicacion_erail": "Treben-Lehma",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.046594,
+ "lng": 12.4409037,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Treben-Lehma",
+ "estacion": "Treben-Lehma"
+}

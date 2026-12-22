@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2011-145-5-290311",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-145-5-290311.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-145-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil en paso a nivel AS 341 entre Mátészalka y Vásárosnamény (Hungría)",
+ "fecha_suceso": "2011-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hungría",
+  "pk": null,
+  "linea": "Mátészalka–Vásárosnamény",
+  "texto": "Paso a nivel AS 341, protegido por barreras luminosas, situado entre las estaciones de Mátészalka y Vásárosnamény"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 29 de marzo de 2011 a las 17:15 h, el tren de pasajeros n.º 6346, remolcado por una unidad motora Bzmot, colisionó con un automóvil en el paso a nivel AS 341 entre las estaciones de Mátészalka y Vásárosnamény. El conductor del automóvil ignoró la señal de alto de las barreras luminosas y entró en el paso a nivel desde la dirección este. El conductor del automóvil falleció en el lugar y la unidad motora descarriló con un eje, sin heridos entre los pasajeros. La barrera luminosa funcionaba correctamente y el tren circulaba a velocidad permitida.",
+ "causa_directa": "Factor humano del conductor del automóvil, que entró en el paso a nivel a pesar de la señal de stop de las barreras luminosas.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

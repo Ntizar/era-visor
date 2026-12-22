@@ -1,0 +1,37 @@
+{
+ "id": "hu-md-2017-0850-5alairva29-10-17-budapest",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0850-5alairva29-10-17, Budapest.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0850-5",
+ "titulo": "Descarrilamientos de tranvías en el apeadero de Újköztemető (Hungría) los 4 de julio y 29 de octubre de 2017",
+ "fecha_suceso": "2017-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Újköztemető",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía muerta de la estación terminal de tranvías de Újköztemető, Hungría"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt."
+ ],
+ "resumen": "El 4 de julio de 2017 un tranvía T5C5 de la línea 28A y el 29 de octubre de 2017 un tranvía TW6000 de la línea 37 descarrilaron al intentar entrar en la vía muerta de la estación terminal de Újköztemető. En ambos casos el desvío permaneció en posición intermedia (ni completamente abierto ni cerrado), lo que provocó el descarrilamiento con un eje en cada suceso. El indicador de desvío mostraba falsamente posición recta, y el conductor no percibió la posición anómala del desvío. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "La circulación por el desvío en posición media (intermedia) provocó el descarrilamiento. El conductor no percibió que el desvío no estaba en posición final porque el indicador de desvío mostraba falsamente una imagen de señalización de posición recta.",
+ "causas_sistemicas": "El desvío accionado con tranvías circulando dentro del límite de velocidad pero en su tramo superior funciona de forma insegura (el electroimán no logra superar el punto muerto del muelle). El indicador de desvío es engañoso: muestra posición recta incluso con carriles de aguja desplazados hasta 30 mm. La instrucción de circulación presenta inconsistencias internas sobre la fiabilidad del indicador de desvío. Los conductores solo notifican una pequeña parte de las averías experimentadas, y a pesar de las notificaciones previas no se adoptó una solución real al problema del desvío obsoleto.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

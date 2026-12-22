@@ -1,0 +1,43 @@
+{
+ "id": "cz-5531",
+ "pais": "CZ",
+ "erail_id": "CZ-5531",
+ "md_es": "md-es/CZ/2017/CZ 08.12.2017 20180514_DI_Plzen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4505/2017/DI",
+ "titulo": "Descarrilamiento de una maniobra en la estación Plzeň hlavní nádraží (República Checa)",
+ "fecha_suceso": "2017-12-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Plzeň hlavní nádraží",
+  "provincia": null,
+  "pk": "348,120",
+  "linea": "České Budějovice – Plzeň hl. n.",
+  "texto": "Ámbito de la estación de pasajeros, desvío n.º 253"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "Durante una maniobra de composition en la estación Plzeň hlavní nádraží, el 8 de diciembre de 2017 a las 6:24 h, se produjo la circulación no asegurada de una composición de maniobras arrastrada con el consiguiente descarrilamiento en el desvío n.º 253. El jefe de maniobras no comprobó la posición correcta del itinerario antes de iniciar la marcha traccionada de vuelta, y el desvío n.º 253 no había sido colocado en la posición final prescrita. No hubo heridos; los daños totales ascendieron a 950 000 Kč.",
+ "causa_directa": "No colocación del desvío n.º 253 en la posición final prescrita para el itinerario de circulación previsto.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía por parte del jefe de la cuadrilla de maniobras al no realizar la comprobación de la posición correcta del itinerario de maniobras.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-12-08",
+ "titulo_erail": "Train derailment, 08-12-17, Plzen hl. n. station (Czech Republic)",
+ "ubicacion_erail": "Plzen hl. n. station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.743329,
+ "lng": 13.3882551,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Plzeň hlavní nádraží",
+ "estacion": "Plzeň hlavní nádraží"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-hu-10400-2023-0366-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2023/HU-10400 - 2023-0366-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-0366-5",
+ "titulo": "Colisión de tren de mercancías con tren estacionado en vía ocupada en Rákosrendező (Vía XXII)",
+ "fecha_suceso": "2023-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rákosrendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía F22 de la estación de Rákosrendező, red de vías sin instalación de seguridad"
+ },
+ "entidades": [
+  "MÁV"
+ ],
+ "resumen": "El 15 de abril de 2023 a las 5:00 h, el tren de mercancías n.º 42290-1, que debía entrar en la vía F24 de la estación de Rákosrendező, entró en la vía F22 ocupada y colisionó con un tren estacionado. El accidente ocurrió en una red de vías sin instalación de seguridad donde los trenes circulan por desvíos sin bloqueo. No se realizó el enrutamiento de la vía ni el control de desvío tras una maniobra previa. No hubo heridos.",
+ "causa_directa": "El tren llegó a la vía F22 ocupada debido a una posición incorrecta de los desvíos y no se realizó la comprobación del desvío.",
+ "causas_sistemicas": "El riesgo creado por la reducción de personal a lo largo del tiempo no ha sido compensado por el gestor de infraestructuras mediante la instalación de bloqueos de enlace u otras medidas. La tecnología de la estación asigna a un segundo miembro del personal, entre quienes realizan principalmente otras tareas y gestionan el tráfico intenso, de forma caso por caso, para realizar el control de desvío.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La compañía ferroviaria indicó que había modificado el AVU de Rákosrendező a partir del 17 de julio.",
+ "fecha": "2023-04-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5269462,
+ "lng": 19.0908622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosrendező",
+ "estacion": "Rákosrendező"
+}

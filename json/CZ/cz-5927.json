@@ -1,0 +1,43 @@
+{
+ "id": "cz-5927",
+ "pais": "CZ",
+ "erail_id": "CZ-5927",
+ "md_es": "md-es/CZ/2019/CZ-5927 - Ejpovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-712/2019/DI",
+ "titulo": "Circulación no autorizada del tren Ex 350 más allá de la señal principal L2 y entrada en vía del tren Os 17816 en Ejpovice",
+ "fecha_suceso": "2019-02-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ejpovice",
+  "provincia": null,
+  "pk": "93,768",
+  "linea": "Beroun – Plzeň hl. n.",
+  "texto": "Estación de Ejpovice, 2.ª vía de estación, señal principal (de salida) L2 en el pk 93,768"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren expreso Ex 350 salió sin autorización de la estación de Ejpovice, superando la señal principal de salida L2 que indicaba «Alto», e invadió la vía establecida para el tren regional Os 17816. El maquinista no solicitó la expedición del tren al jefe de estación pese a no tener visibilidad de la señal desde el punto de detención. No hubo heridos ni daños materiales. El suceso se clasificó como incidente.",
+ "causa_directa": "Salida del tren Ex 350 de la estación de Ejpovice sin la correspondiente autorización de partida (expedición). El maquinista no solicitó la expedición al jefe de estación conforme a los procedimientos establecidos cuando la señal principal no era visible desde el punto de detención del tren.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad (sistema ETCS/ERTMS) que impidieran mediante intervención activa la circulación indebida del tren más allá del semáforo principal con señal prohibitoria. La infraestructura de la línea Beroun – Plzeň hl. n. no estaba equipada con ETCS, implantación prevista para 2021–2023 según el Plan Nacional de Implementación de ERTMS.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad dado que la implantación obligatoria de ERTMS en la línea está planificada a más tardar el 31.12.2023. ČD emitió una Hoja Informativa n.º 5/2019 conocida por todos los maquinistas e inspectores de OCP Střed. Se detectó además un incumplimiento de ČD respecto al descanso del maquinista del tren Os 17816 (§ 88 apart. 1 de la ley n.º 262/2006 Sb.).",
+ "fecha": "2019-02-22",
+ "titulo_erail": "Spad, 22-02-19, Ejpovice station (Czech Republic)",
+ "ubicacion_erail": "Ejpovice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7515632,
+ "lng": 13.5118604,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ejpovice",
+ "estacion": "Ejpovice"
+}

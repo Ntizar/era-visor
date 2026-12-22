@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2012-705-5-19102012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_705_5-19102012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-705-5",
+ "titulo": "Descarrilamiento de dos vagones de tren de mercancías en la aguja 17 de la estación de Aszód (Hungría)",
+ "fecha_suceso": "2012-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Aszód",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Aszód, zona de agujas, aguja 17, vía principal n.º VII no de paso"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 19 de octubre de 2012, el tren de mercancías n.º 55902-1 con destino a Ferencváros descarriló al entrar en la vía principal n.º VII de la estación de Aszód. Dos vagones cargados con mineral de hierro (vagones 25 y 26) descarrilaron cada uno con un bogie en la zona de la aguja 17, dañando gravemente los desvíos 17 y 21 y destrozando los balastos de la vía a lo largo de unos 300 m. El maquinista circulaba superando la velocidad permitida en un 30-40%, y la restricción de velocidad vigente no estaba señalizada. El estado técnico obsoleto de la aguja 17 fue determinado como apto para provocar el descarrilamiento.",
+ "causa_directa": "Deformación en la vía férrea en la aguja 17: la estructura de la vía no pudo resistir las fuerzas generadas por el paso del tren debido al estado obsoleto del balasto y traviesas envejecidas sin sustituir. Contribuyó también que el espesor de la pestaña de la rueda del vagón se encontraba en el límite inferior del margen permitido.",
+ "causas_sistemicas": "El sistema de mantenimiento de la vía no garantiza el mantenimiento adecuado del estado técnico de los desvíos: escaso presupuesto, procesos de decisión complejos y lentos, separación entre personal informador y personal con capacidad de decisión, y falta de planificación concreta de reconstrucción. No existen prescripciones que determinen qué restricciones deben imponerse en los desvíos según sus desviaciones dimensionales. La limitación de velocidad vigente no estaba señalizada. La documentación del tren (hoja de carga) presentaba datos imprecisos sobre la masa frenada.",
+ "recomendaciones": [
+  "BA2012-705-5-01: Se propone a la Autoridad Nacional de Transporte que solo apruebe la modificación de las instrucciones de supervisión de la vía y de las normas de mantenimiento si esta contiene la determinación de los procedimientos y restricciones necesarios en función de las desviaciones dimensionales de los desvíos, para que el personal especializado pueda determinar de forma fundamentada la velocidad admisible en desvíos desgastados o su exclusión de la circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6476137,
+ "lng": 19.492599,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aszód",
+ "estacion": "Aszód"
+}

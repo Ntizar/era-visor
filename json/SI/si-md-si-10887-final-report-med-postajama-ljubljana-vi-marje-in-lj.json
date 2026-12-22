@@ -1,0 +1,42 @@
+{
+ "id": "si-md-si-10887-final-report-med-postajama-ljubljana-vi-marje-in-lj",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2019/si-10887 - final report, med postajama ljubljana vižmarje in ljubljana šiška, 10. 11. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "00221736",
+ "titulo": "Colisión del tren local de pasajeros n.º 2408 contra un ciclista en el paso a nivel NPr 567.8 entre Ljubljana Vižmarje y Ljubljana Šiška",
+ "fecha_suceso": "2019-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ljubljana Šiška / Ljubljana Vižmarje",
+  "provincia": null,
+  "pk": "567,774",
+  "linea": "Línea principal n.º 20 (X Corredor), designación internacional E-65, Ljubljana–Jesenice",
+  "texto": "Paso a nivel para peatones NPr 567.8, entre las estaciones de Ljubljana Vižmarje y Ljubljana Šiška, sentido Ljubljana→Jesenice"
+ },
+ "entidades": [
+  "SŽ - Infrastruktura d.o.o.",
+  "SŽ - Potniški promet, d.o.o.",
+  "SŽ - VIT, d.o.o."
+ ],
+ "resumen": "El 10 de noviembre de 2019, el tren local de pasajeros n.º 2408 en la relación Ljubljana–Jesenice colisionó contra un ciclista de 15 años en el paso a nivel para peatones NPr 567.8, situado entre las estaciones de Ljubljana Vižmarje y Ljubljana Šiška. El ciclista accedió a la vía ignorando las señales luminosas intermitentes y la alarma acústica del paso a nivel, que funcionaban correctamente. El ciclista falleció en el lugar tras el impacto. La vía permaneció cerrada desde las 12:53 hasta las 16:00 horas.",
+ "causa_directa": "La imprudencia del ciclista, quien no hizo caso de las luces intermitentes de la señal de tráfico ni de la alarma sonora del dispositivo de seguridad, y accedió a la vía en el momento en que el tren se aproximaba a 23 m del paso a nivel.",
+ "causas_sistemicas": "El ciclista llevaba auriculares puestos mientras circulaba en bicicleta, lo que le impidió oír los sonidos del tren. La vegetación exuberante junto a la vía actuaba como excelente amortiguador del ruido. Las unidades múltiples eléctricas (EMG) generan muy poco ruido por sus características técnicas de tracción eléctrica. La protección existente del paso a nivel era inadecuada para impedir físicamente el cruce de peatones y vehículos ligeros.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura ferroviaria pública, conjuntamente con el Ayuntamiento de Liubliana: mejorar la protección existente del paso a nivel añadiendo semibarreras que impidan físicamente el paso de peatones y vehículos ligeros de una fila (bicicletas, ciclomotores). Recomendación aceptada y ejecutada tras el suceso.",
+  "Al gestor de la infraestructura ferroviaria pública Slovenske železnice, d.o.o., conjuntamente con el Ayuntamiento de Liubliana: proceder a la ordenación integral de la protección del entorno de la vía en el área más amplia del paso a nivel NPr 567.8, mediante barreras técnicas (valla adecuada) que impida el cruce de la vía. Aún no ejecutada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Antecedente similar: el 15.05.2018 un tren de mercancías n.º 53441 colisionó contra un ciclista en el mismo paso a nivel NPr 567.8. También el 12.09.2014 un tren locomotora n.º 95002 colisionó contra una joven en la misma zona. La valla perimetral de la vía estaba deteriorada y con vegetación densa en varios tramos.",
+ "fecha": "2019-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

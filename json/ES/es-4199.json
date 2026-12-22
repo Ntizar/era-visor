@@ -1,0 +1,41 @@
+{
+ "id": "es-4199",
+ "pais": "ES",
+ "erail_id": "ES-4199",
+ "md_es": "md-es/ES/2014/ES 31.08.2014 150803-140831-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0044/2014",
+ "titulo": "Descarrilamiento del tren de viajeros 632 en el cambiador de ancho de Zaragoza Delicias por fallo del sistema de cambio de ancho",
+ "fecha_suceso": "2014-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zaragoza Delicias",
+  "provincia": "Zaragoza",
+  "pk": "337+395",
+  "linea": "060 Bifurcación Cambiador de Zaragoza Delicias a Cambiador de Zaragoza Delicias",
+  "texto": "Cambiador de ancho de Zaragoza Delicias, PK 337+395, tramo CIM-Aguja km 337.1 a Cambiador Zaragoza Delicias"
+ },
+ "entidades": [
+  "Renfe Operadora"
+ ],
+ "resumen": "El 31 de agosto de 2014 a las 16:14 h, el tren de viajeros de larga distancia 632 de Renfe Operadora (material CAF serie 120, rama 120004), con origen en Barcelona Sants y destino Valladolid Campo Grande, descarriló al efectuar el cambio de ancho estándar a ibérico en el cambiador de Zaragoza Delicias. Los 15 primeros ejes realizaron correctamente el cambio de ancho, pero la rueda derecha del último eje (eje 16) no completó la traslación axial por agarrotamiento del semiacoplamiento, causado por la degradación de la grasa debida al desgaste de la junta (rascador). El tren quedó detenido con la rueda descarrilada. No se produjeron víctimas ni heridos.",
+ "causa_directa": "Fallo del material móvil: el sistema de cambio de ancho de la rueda derecha del último eje no realizó la traslación axial debido al agarrotamiento del sistema cónico dentado, generado por la degradación de la grasa contaminada por encontrarse la junta (rascador) desgastada y no ser totalmente estanca.",
+ "causas_sistemicas": "En las revisiones conforme al plan de mantenimiento no se detectó deterioro en la junta (rascador), que había recorrido 2.454.000 km sin ser sustituida. La medición de esfuerzos de traslación en una revisión V1 anterior arrojó valores superiores a los admisibles (+30%), sin ser detectados por el personal mantenedor. Tampoco existen registros de las dos V1 inmediatamente anteriores al suceso.",
+ "recomendaciones": [
+  "44/14-1 (Destinatario: AESF; Implementador: Renfe Operadora): Incluir en el plan de mantenimiento la sustitución sistemática de la junta (rascador) en los ciclos operativos GVG (1.200.000 km) y superiores, así como en operaciones donde se realice el desmontaje del sistema de acoplamiento.",
+  "44/14-2 (Destinatario: AESF; Implementador: Renfe Operadora): Seguimiento de las investigaciones relativas a la modificación de los rascadores y nuevo dentado del sistema de cambio de ancho. Plan de implantación del resultado de las mismas.",
+  "44/14-3 (Destinatario: AESF; Implementador: Renfe Operadora): Terminar de implantar todas las modificaciones en la realización de la operación de medición de fuerzas de traslación en el cambio de ancho establecidas en el punto 5 del Informe Final. Modificar la documentación de mantenimiento correspondiente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-08-31",
+ "titulo_erail": "Train derailment, 31-08-14, Zaragoza-Delicias station (Zaragoza) (Spain)",
+ "ubicacion_erail": "Zaragoza-Delicias station (Zaragoza)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

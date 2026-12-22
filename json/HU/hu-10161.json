@@ -1,0 +1,45 @@
+{
+ "id": "hu-10161",
+ "pais": "HU",
+ "erail_id": "HU-10161",
+ "md_es": "md-es/HU/2021/HU-10161_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-1302-5",
+ "titulo": "Colisión con objeto de tren de mercancías en la bifurcación Szolnok B (Hungria)",
+ "fecha_suceso": "2021-12-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Szolnok",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Bifurcación Szolnok B junto a la señal principal «K», cerca de Szolnok-Rendező"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MVÁ Kft."
+ ],
+ "resumen": "El 7 de diciembre de 2021, el tren de mercancías n.º 45999 pasó junto a la señal principal «K» en posición «¡Alto!» en la bifurcación Szolnok B con permiso concedido por teléfono móvil, desviándose a una vía muerta y chocando contra el terraplén al final de la misma. El locomotor descarriló con sus cuatro ejes produciendo daños materiales significativos sin lesiones personales. La causa fue un malentendido entre el maquinista y el agente de tráfico de la posición de guardia VI sobre la posición exacta del tren, sumado a que el agente no verificó en qué señal se encontraba el tren antes de conceder el permiso.",
+ "causa_directa": "El agente de tráfico de la posición de guardia VI concedió permiso al maquinista para pasar junto a la señal en posición «¡Alto!» sin comprobar en qué señal de la estación se encontraba el tren; el maquinista, basándose en ese permiso, superó la señal de entrada «K» de la bifurcación Szolnok B, aunque el permiso telefónico se refería a un balizamiento automático distinto.",
+ "causas_sistemicas": "La compañía ferroviaria empleadora sometió al maquinista a un examen de conocimiento de línea no autorizado, incluyendo el tramo implicado, lo que constituyó un factor de nivel sistémico organizativo.",
+ "recomendaciones": [
+  "BA2021-1302-5-01: recomendación dirigida a la organización correspondiente para mejorar la identificación precisa de la posición del tren durante las comunicaciones críticas para la seguridad"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-07",
+ "titulo_erail": "Notification of train collision with an obstacle at Szolnok at 07/12/2021",
+ "ubicacion_erail": "Szolnok",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1792403,
+ "lng": 20.1753294,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szolnok",
+ "estacion": "Szolnok"
+}

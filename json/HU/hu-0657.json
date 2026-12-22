@@ -1,0 +1,41 @@
+{
+ "id": "hu-0657",
+ "pais": "HU",
+ "erail_id": "HU-0657",
+ "md_es": "md-es/HU/2012/HU 21.06.2012 2012_402_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-402-5",
+ "titulo": "Colisión entre tren y automóvil en paso a nivel sin vigilancia entre Baja y Mátéházapuszta (Hungría)",
+ "fecha_suceso": "2012-06-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Bács-Kiskun",
+  "pk": "732",
+  "linea": null,
+  "texto": "Paso a nivel sin vigilancia situado en el pk 732 (731+58), entre las estaciones de Baja y Mátéházapuszta"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 21 de junio de 2012, el tren de viajeros de larga distancia n.º 7807 colisionó con un automóvil en un paso a nivel sin vigilancia situado en el pk 732 entre las estaciones de Baja y Mátéházapuszta. El conductor del automóvil perdió la vida y su pasajero sufrió lesiones graves. El coche motor quedó inutilizado. La causa directa fue que el conductor del automóvil se adentró en el paso a nivel sin asegurarse de que no se aproximaba ningún tren, agravado por la vegetación que obstruía la visibilidad en los triángulos de visibilidad reducidos.",
+ "causa_directa": "El conductor del automóvil se adentró en el paso a nivel sin comprobar la aproximación del tren, ya que la visibilidad estaba obstruida por vegetación en los triángulos de visibilidad reducidos, impidiéndole ver el tren que se aproximaba.",
+ "causas_sistemicas": "La vegetación obstruaba los triángulos de visibilidad reducidos prescritos (se requerían 500 m despejados). Aunque MÁV Zrt. detectó la vegetación durante una inspección de línea el 4 de mayo y solicitó a los propietarios de terrenos colindantes que la despejaran, no se recibió respuesta ni se adoptó medida alguna antes del accidente. Investigaciones anteriores del KBSZ habían señalado que la compañía ferroviaria no dispone de capacidad suficiente para mantener limpios los triángulos de visibilidad y que la empresa externa contratada no cumple los plazos establecidos.",
+ "recomendaciones": [
+  "BA2012-360-5-01A: A la Inspección de Transportes de la Subdelegación del Gobierno de la provincia de Bács-Kiskun: examinar el diseño del paso a nivel en el pk 731+58 entre Baja y Mátéházapuszta y, si es necesario, obligar a los interesados a garantizar el estado establecido por la normativa (visibilidad libre en triángulos de visibilidad reducidos y señalización en buen estado)."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2012-06-21",
+ "titulo_erail": "Level crossing accident, 6/21/2012, Between Matehazapuszta and Baja stations (Hungary)",
+ "ubicacion_erail": "Between Matehazapuszta and Baja stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

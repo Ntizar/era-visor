@@ -1,0 +1,49 @@
+{
+ "id": "si-10879",
+ "pais": "SI",
+ "erail_id": "SI-10879",
+ "md_es": "md-es/SI/2018/si-10879 - final report, postaja kresnice, 26. 11. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-36/2018/1",
+ "titulo": "Colisión del tren de pasajeros ICS n.º 20 contra un trabajador en la vía n.º 2 de la estación de Kresnice, Eslovenia",
+ "fecha_suceso": "2018-11-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Kresnice",
+  "provincia": null,
+  "pk": "541,945",
+  "linea": "tramo intermedio Kresnice - Litija / Kresnice - Laze",
+  "texto": "vía n.º 2 de la estación de Kresnice, espacio entre vías n.º 2 y 3, pk 541,945"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura, d.o.o.",
+  "SŽ - Potniški promet, d.o.o.",
+  "ŽGP d.d.",
+  "Espada, d.o.o."
+ ],
+ "resumen": "El 26 de noviembre de 2018 a las 15:30 h, en la estación de Kresnice (Eslovenia), el tren de pasajeros InterCity Slovenija n.º 20 colisionó con un trabajador que, durante los trabajos finales de renovación de la vía n.º 3, entró inesperadamente en el perfil libre de la vía n.º 2 por la que se aproximaba el tren. El trabajador, pese a haber sido advertido por el vigilante del grupo, se desplazó de espaldas hacia la zona peligrosa sosteniendo una herramienta manual. A pesar de las advertencias verbales, silbato y del maquinista, no hizo caso y fue impactado por el tren, siendo proyectado 11,4 m y falleciendo en el acto.",
+ "causa_directa": "La entrada del trabajador en la zona peligrosa de la vía adyacente a pesar de la advertencia del vigilante del grupo de trabajo, quien alertaba a los trabajadores de que por dicha vía se aproximaba un tren.",
+ "causas_sistemicas": "Omisión de la protección del lugar de trabajo tal como estaba prescrito en el punto 2.7 del Documento técnico Plan de Seguridad. Posible confusión del trabajador debido al ruido generado por la Fábrica de Cal de Kresnice cercana. Trabajadores sin experiencia previa (empleado desde agosto de 2018) y sin cascos de seguridad. Protección insuficiente basada solo en avisos verbales y silbato.",
+ "recomendaciones": [
+  "Para SŽ-Infrastruktura, d.o.o.: colaboración activa en la preparación y elaboración del Documento técnico, Plan de Seguridad para la ejecución de trabajos de mantenimiento de inversiones en la infraestructura.",
+  "Para SŽ-Infrastruktura, d.o.o.: el Documento técnico, Plan de Seguridad debería elaborarse según las fases principales del mantenimiento de inversiones (construcción de superestructura y subestructura, instalación y trabajos finales).",
+  "Para ŽGP d.d., ejecutor de las obras de inversión: colaboración activa en la preparación y elaboración del Documento técnico, Plan de Seguridad para la ejecución de trabajos de mantenimiento de inversiones en la infraestructura ferroviaria pública."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-11-26",
+ "titulo_erail": "Accident to persons caused by RS in motion, 26/11/2018, Kresnice station, between tracks No. 2 and 3 (km 541.945)",
+ "ubicacion_erail": "Kresnice station, between tracks No. 2 and 3 (km 541.945)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1029254,
+ "lng": 14.7917711,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kresnice",
+ "estacion": "Kresnice"
+}

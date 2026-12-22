@@ -1,0 +1,43 @@
+{
+ "id": "de-4762",
+ "pais": "DE",
+ "erail_id": "DE-4762",
+ "md_es": "md-es/DE/2015/DE-4762 - FR_184_Enzisweiler.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-03/004-3323",
+ "titulo": "Entrada indebida en tramo de vía ocupado en la estación de Enzisweiler (línea Friedrichshafen–Lindau)",
+ "fecha_suceso": "2015-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bf Enzisweiler",
+  "provincia": null,
+  "pk": "209",
+  "linea": "Friedrichshafen Stadt, W 105 – Abzw Lindau-Aeschach, W 2",
+  "texto": "Vía 2, aproximación desde dirección de Lindau"
+ },
+ "entidades": [
+  "DB ZugBus Regionalverkehr Alb-Bodensee GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 03.03.2015 el tren IRE 4226 entró en la vía 2 de la estación de Enzisweiler, aún ocupada por el tren RE 3245 detenido ante una señal de salida averiada. El jefe de maniobras (Fdl) estableció los itinerarios para el IRE 4226 sin colocar los bloqueos auxiliares obligatorios tras la retirada de la comunicación del RE 3245. El conductor del IRE 4226 detectó la ocupación e inició una frenada de emergencia, deteniéndose a unos 20 m del RE 3245. No hubo heridos ni daños materiales; la línea estuvo cerrada unas dos horas.",
+ "causa_directa": "Aplicación incorrecta de la comprobación de itinerario por medios indirectos, combinada con la no colocación de las señales auxiliares obligatorias tras la detención del tren RE 3245 antes del Asig D.",
+ "causas_sistemicas": "Falta de supervisión técnica de las zonas no visibles en el área de control del Stw Enzisweiler. Deficiencias en la formación y la instrucción local del Fdl: tiempos de formación práctica reducidos (93,5 h en lugar de 129 h), formación realizada en tecnología de enclavamiento distinta a la en que después se operó, e inseguridades del Fdl ante la situación operativa inusual favorecidas por dichas deficiencias.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-03-03",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 03/03/2015, Enzisweiler (Germany)",
+ "ubicacion_erail": "Bf Enzisweiler",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5640931,
+ "lng": 9.6656291,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Enzisweiler",
+ "estacion": "Enzisweiler"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-6188",
+ "pais": "HU",
+ "erail_id": "HU-6188",
+ "md_es": "md-es/HU/2020/HU-6188-Final-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0100-5",
+ "titulo": "Paso de señal en posición ¡Alto! por tren InterCity en el deltavía de la bifurcación de Jánosháza (Hungría)",
+ "fecha_suceso": "2020-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Jánosháza",
+  "provincia": null,
+  "pk": null,
+  "linea": "confluencia de las líneas ferroviarias n.º 20 y n.º 25",
+  "texto": "Deltavía que conecta las líneas ferroviarias n.º 20 y n.º 25 (bifurcación de Jánosháza), tras la señal «YV»"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START"
+ ],
+ "resumen": "El 28 de enero de 2020, el tren InterCity n.º 952 pasó sin autorización la señal «YV» en posición «¡Alto!» en el deltavía de la bifurcación de Jánosháza. El maquinista percibió la señal a unos 350 metros y aplicó frenado de emergencia, deteniéndose a 149 metros después de la señal. No hubo lesiones personales. El tren fue desviado hacia la vía muerta para no interferir con otro tren ya enrutado. Se detectaron fallos en la gestión del suceso por parte del operador, retrasando la comunicación a la autoridad investigadora.",
+ "causa_directa": "El maquinista no observó la indicación del preseñalizador «EJYV» y no esperaba la indicación «¡Alto!» en la señal «YV», por lo que no activó el dispositivo de freno a tiempo.",
+ "causas_sistemicas": "La formación de los maquinistas puede permitir que adquieran conocimiento de una línea para un tramo concreto sin haberlo recorrido realmente en su totalidad. La gestión interna del suceso no se realizó conforme al riesgo real ni a la normativa aplicable, retrasando la comunicación a la KBSZ y modificando el lugar del suceso sin autorización.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "MÁV Zrt. emitió opinión divergente sobre si el maquinista conocía el sistema de preseñalización de la señal «YV». La Vb no consideró justificada la emisión de recomendación de seguridad.",
+ "fecha": "2020-01-28",
+ "titulo_erail": "Spad, 28-01-20, Jánosháza elágazás (Hungary)",
+ "ubicacion_erail": "Jánosháza elágazás",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1154602,
+ "lng": 17.1716421,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jánosháza",
+ "estacion": "Jánosháza"
+}

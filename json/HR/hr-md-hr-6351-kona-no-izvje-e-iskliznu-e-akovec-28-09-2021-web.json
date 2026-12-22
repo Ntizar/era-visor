@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-hr-6351-kona-no-izvje-e-iskliznu-e-akovec-28-09-2021-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-6351 - Konačno izvješće iskliznuće Čakovec 28.09.2021 web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21-16",
+ "titulo": "Descarrilamiento del tren n.º 3321 en la estación de Čakovec, punto de cruce n.º 19, el 28.09.2020",
+ "fecha_suceso": "2020-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Čakovec",
+  "provincia": null,
+  "pk": null,
+  "linea": "M501",
+  "texto": "Estación de Čakovec, punto de cruce (punto de desvío) n.º 19, Instalación/Bloque II"
+ },
+ "entidades": [
+  "HŽ Infrastruktura (HŽI)",
+  "HŽ Putnički prijevoz d.o.o."
+ ],
+ "resumen": "El 28 de septiembre de 2020, el tren n.º 3321 (unidad motriz diésel n.º 95 78 7023 004) descarriló en la estación de Čakovec al cambiar el punto de cruce n.º 19 mientras el tren aún ocupaba dicha zona. El despachador de trenes desbloqueó la interdependencia de seguridad del punto de cruce sin verificar que el tren hubiera abandonado el área, y el operario de puntos cambió el punto de posición recta a posición de derivación. El tren descarriló con el segundo, tercer y cuarto bogie en dirección de la marcha.",
+ "causa_directa": "El agente de circulación de trenes desbloqueó la interdependencia de seguridad del punto de cruce n.º 19 sin asegurarse de que el tren n.º 3321 hubiera abandonado el área, y el operario de puntos-instalador cambió el punto de cruce de posición recta a posición de derivación sin comprobar que estuviera libre, provocando el descarrilamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no emitió recomendaciones de seguridad formales. No obstante, el gestor de infraestructura HŽI está elaborando los pliegos de condiciones para equipar la estación de Čakovec con un dispositivo electrónico de señalización y seguridad, como respuesta a una recomendación propuesta en el borrador del informe final.",
+ "fecha": "2020-09-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3843802,
+ "lng": 16.4204929,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čakovec",
+ "estacion": "Čakovec"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "fi-md-b01-2010r-report-04012010",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B01_2010R_Report_04012010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2010R",
+ "titulo": "Colisión de vagones de pasajeros con un tope de vía y un edificio de oficinas en la estación de Helsinki el 4.1.2010",
+ "fecha_suceso": "2010-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Helsinki",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ilmala–Helsinki",
+  "texto": "Vía de salida de la estación principal de ferrocarril de Helsinki; tren empujado desde el depósito de Ilmala a 4,5 km"
+ },
+ "entidades": [
+  "VR Group",
+  "VR-Yhtymä Oy",
+  "Avecra Oy",
+  "Trafikverket Ab",
+  "Trafiksäkerhetsverket"
+ ],
+ "resumen": "El 4 de enero de 2010, cuatro vagones se desprendieron de un tren de pasajeros que era empujado por una locomotora desde el depósito de Ilmala hasta la estación de Helsinki. Los vagones chocaron contra un tope de vía a unos 35 km/h y el primer vagón de dos plantas impactó contra la pared de un edificio de oficinas, hundándose parcialmente en su interior. La causa fue el desprendimiento del eslabón de enganche del acoplamiento de tornillo durante la maniobra de empuje, agravado por la acumulación de hielo y nieve entre los vagones y un acoplamiento insuficientemente apretado. Una persona resultó levemente herida y los daños materiales ascendieron a 825 000 euros.",
+ "causa_directa": "Desprendimiento del eslabón de enganche del gancho de tracción durante el empuje, provocado por la compresión de los topes de los vagones con un acoplamiento de tornillo endurecido por el frío y no apretado lo suficiente. El hielo y la nieve entre los vagones y la escasa iluminación dificultaron la detección del desprendimiento.",
+ "causas_sistemicas": "Falta de instrucciones inequívocas sobre el apriete del acoplamiento de tornillo para los distintos tipos de vagones. Ausencia de instrucciones sobre el uso del freno de mano al liberar frenos mediante «ordeñado». Falta de formación del personal del vagón-restaurante en dispositivos de seguridad. Inexistencia de un plan de contingencia para la dirección del tráfico ante situaciones excepcionales. Deshielo insuficiente y frecuente de los vagones (último deshielo nueve días antes), con acumulación de hielo y nieve en entrevagones y bogies.",
+ "recomendaciones": [
+  "S296: Elaborar instrucciones inequívocas sobre el apriete del acoplamiento de tornillo para los distintos tipos de vagones (destinatario: VR Group, vía Autoridad Finlandesa de Seguridad del Transporte).",
+  "S297: Elaborar instrucciones sobre el uso del freno de mano para garantizar que los vagones permanezcan inmóviles mientras se liberan los frenos «ordeñándolos» (destinatario: VR Group, vía Autoridad Finlandesa de Seguridad del Transporte).",
+  "S298: Organizar formación en el uso de dispositivos importantes para la seguridad también para el personal del vagón-restaurante (destinatario: VR Group y Avecra Oy, vía Autoridad Finlandesa de Seguridad del Transporte).",
+  "S299: Elaborar un plan de contingencia para la dirección del tráfico ante situaciones excepcionales, incluyendo ambas direcciones Ilmala–Helsinki y Helsinki–Ilmala, con ejercicios regulares (destinatario: Trafikverket Ab, vía Autoridad Finlandesa de Seguridad del Transporte)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1720965,
+ "lng": 24.9412486,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Helsinki",
+ "estacion": "Helsinki"
+}

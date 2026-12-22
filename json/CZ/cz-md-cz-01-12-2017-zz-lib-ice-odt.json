@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-01-12-2017-zz-lib-ice-odt",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 01.12.2017 ZZ LibÄice.odt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4402/2017/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 67260 entre las estaciones de Libčice nad Vltavou y Kralupy nad Vltavou",
+ "fecha_suceso": "2017-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "433,294",
+  "linea": "Praha-Bubeneč – Děčín hl. n.",
+  "texto": "2.ª vía entre las estaciones de Libčice nad Vltavou y Kralupy nad Vltavou"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a.s."
+ ],
+ "resumen": "El 1 de diciembre de 2017 a las 20:25 h, durante la circulación del tren de mercancías Pn 67260 por la 2.ª vía entre las estaciones de Libčice nad Vltavou y Kralupy nad Vltavou, se produjo la rotura por fatiga del muñón del eje del TDV Eaos n.º 31 51 5318 167-4, provocando su descarrilamiento y la posterior rotura del tren en tres tramos. El vagón descarrilado circuló en estado descarrilado hasta el km 434,840 causando daños considerables a la infraestructura. La caja de rodamiento derecha del tercer eje quedó localizada bajo el terraplén en el km 433,400. El daño total ascendió a 16 734 700 Kč sin víctimas mortales ni heridas.",
+ "causa_directa": "Rotura por fatiga del muñón del eje n.º 018895579 del TDV n.º 31 51 5318 167-4 y posterior caída de la caja de rodamiento.",
+ "causas_sistemicas": "Debilitamiento de la sección transversal del muñón del eje por el desarrollo de una rotura antigua que no era posible detectar mediante el mantenimiento ordinario ni las inspecciones no destructivas realizadas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-12-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

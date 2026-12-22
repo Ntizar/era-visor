@@ -1,0 +1,42 @@
+{
+ "id": "cz-10323",
+ "pais": "CZ",
+ "erail_id": "CZ-10323",
+ "md_es": "md-es/CZ/2022/CZ-10323 - 231024_Interim_statement_Brandys_Neratovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10323",
+ "titulo": "Colisión del tren regional Os 19406 con un camión en el paso a nivel P2752 entre Brandýs nad Labem y Neratovice",
+ "fecha_suceso": "2022-10-20",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Brandýs nad Labem",
+  "provincia": null,
+  "pk": "9,925",
+  "linea": "tramo entre las estaciones Brandýs nad Labem y Neratovice",
+  "texto": "Paso a nivel P2752, vía ferroviaria categoría regional, km 9,925, a las 8:14 h"
+ },
+ "entidades": [
+  "Inspección Ferroviaria de la República Checa (Úřad pro železniční inspekce)"
+ ],
+ "resumen": "El 20 de octubre de 2022 a las 8:14 h, en la vía ferroviaria de categoría regional en el paso a nivel P2752 (km 9,925) entre las estaciones Brandýs nad Labem y Neratovice, se produjo una colisión del tren de pasajeros regional Os 19406 con un camión. La Inspección Ferroviaria checa está investigando las causas y circunstancias del suceso extraordinario. Hasta la fecha se han realizado inspecciones del lugar, mediciones de visibilidad, análisis de frenado, declaraciones y peritajes.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": "Informe de información sobre el progreso de la investigación publicado el 18 de octubre de 2023 en Praga. ID DS: vi6aigp.",
+ "fecha": "2022-10-20",
+ "titulo_erail": "Collision of the regional passenger train No. 19406 with a lorry at the level crossing No. P2752 between Brandýs nad Labem and Neratovice stations.",
+ "ubicacion_erail": "Open line between Brandýs nad Labem and Neratovice stations, the level crossing No. P2752.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1834712,
+ "lng": 14.6551995,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brandýs nad Labem",
+ "estacion": "Brandýs nad Labem"
+}

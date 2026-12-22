@@ -1,0 +1,51 @@
+{
+ "id": "se-md-rj2008-03-131207",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2008_03-131207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-23/07",
+ "titulo": "Incidente de colisión en paso a nivel entre un camión y el tren de viajeros 2513 en Esplanaden, Sundbyberg",
+ "fecha_suceso": "2007-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sundbyberg",
+  "provincia": "condado AB (Estocolmo)",
+  "pk": "8609",
+  "linea": null,
+  "texto": "Paso a nivel de Esplanaden, km 8609, Sundbyberg"
+ },
+ "entidades": [
+  "Betongindustri AB",
+  "Stockholmståg KB",
+  "AB Storstockholms Lokaltrafik",
+  "Banverket",
+  "Vägverket",
+  "Järnvägsstyrelsen"
+ ],
+ "resumen": "El 13 de diciembre de 2007 un camión cargado con material de bombeo, conducido por un hombre de 29 años de la empresa Betongindustri AB, cruzó el paso a nivel de Esplanaden en Sundbyberg en sentido contrario al tráfico rodado tras girar a la derecha usando un mapa de taxis para orientarse. El conductor no percibió las señales luminosas ni acústicas del paso a nivel y quedó atrapado entre las barreras cuando estas descendieron. Simultáneamente, el tren de viajeros 2513 se dirigía hacia Sundbyberg desde Spånga; el maquinista vio algo sobre la vía entre las barreras, frenó y detuvo el tren junto al camión. No hubo lesiones personales ni daños en vehículos o infraestructura.",
+ "causa_directa": "El camión quedó atrapado y detenido en el paso a nivel entre las barreras porque el conductor no observó el sentido único ni las señales acústicas y luminosas, parcialmente debido a la visibilidad obstruida, y no forzó las barreras.",
+ "causas_sistemicas": "El entorno vial resultante de la remodelación de 1985 puede percibirse como confuso, con múltiples señales y postes que se obstruyen mutuamente. El diseño de los dispositivos de protección partía de la premisa de que no existiría tráfico girando a la derecha desde Järnvägsgatan hacia el sentido de circulación sobre la vía férrea. La secuencia de bajada de barreras atrapa al vehículo cuando circula contra el sentido único. No se utilizó el esquema de selección de dispositivo de protección recomendado por BVH 701. Falta de detección de obstáculos en el cruce. Falta de colaboración formal entre Vägverket, Banverket y el municipio en la planificación del paso a nivel.",
+ "recomendaciones": [
+  "A Järnvägsstyrelsen: Promover un mayor uso de sistemas de detección de obstáculos en los pasos a nivel (RJ 2008:03 R1).",
+  "A Vägverket y Banverket: Trabajar conjuntamente para desarrollar normas y métodos de trabajo comunes entre los titulares de la vía y los gestores de carreteras, y para desarrollar la colaboración entre el municipio y otras partes interesadas, de modo que el entorno del tráfico en los pasos a nivel sea evaluado tanto de forma continua como ante cambios (RJ 2008:03 R2).",
+  "A Vägverket y Banverket: Seguir trabajando para aumentar y mantener la conciencia de los usuarios de la vía pública sobre los riesgos en los pasos a nivel y sobre cómo actuar en caso de quedar atrapados entre las barreras (RJ 2008:03 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3607417,
+ "lng": 17.9718708,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sundbyberg",
+ "estacion": "Sundbyberg"
+}

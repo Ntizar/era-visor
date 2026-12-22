@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-b4-2009r-report-240509",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B4_2009R_Report-240509.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B4/2009R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Köykäntie con resultado de muerte en Eurajoki, Finlandia",
+ "fecha_suceso": "2009-05-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Eurajoki",
+  "pk": null,
+  "linea": "Rauma–Tampere",
+  "texto": "Paso a nivel sin vigilancia de Köykäntie, Eurajoki"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 24 de mayo de 2009 a las 14:28 se produjo un accidente fatal en el paso a nivel sin vigilancia de Köykäntie en Eurajoki (Finlandia). Un automóvil Mercedes-Benz E 270 CDI fue embestido por un tren de mercancías (número 3716, locomotora Sr2 y 37 vagones) que circulaba de Rauma a Tampere. El único ocupante del vehículo, el conductor, falleció en el lugar a pesar de los intentos de reanimación. Los daños en el material ferroviario ascendieron a unos 5.000 €.",
+ "causa_directa": "El automóvil de cambio automático se puso en movimiento de forma involuntaria a velocidad de arrastre mientras el conductor se inclinaba hacia el asiento delantero derecho o el espacio para los pies, posiblemente buscando objetos en una bolsa caída durante la frenada. El conductor había detenido el vehículo antes del paso a nivel al haber observado el tren que se aproximaba.",
+ "causas_sistemicas": "Existencia de un paso a nivel sin vigilancia que, según la normativa técnica RATO, debería estar equipado con barreras semiautomáticas dado el volumen de tráfico y el ángulo de unión entre carretera y vía. La falta de revisión periódica de la necesidad de los pasos a nivel sin vigilancia en la planificación del tráfico municipal.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel no vigilado de Köykäntie [B4/09R/S278]",
+  "El municipio de Eurajoki debe evaluar si el paso a nivel es necesario y eliminarlo en colaboración con la Autoridad de Transporte de Finlandia; si no se elimina, dotarlo de instalación de aviso con barreras semiautomáticas",
+  "Hasta que se elimine o dote de barrera semiautomática, mejorar la seguridad reduciendo el límite de velocidad, mejorando la visibilidad mediante tala de árboles o colocando señales de detención obligatoria antes del paso",
+  "Los municipios con tráfico ferroviario deberían revisar periódicamente la necesidad de los pasos a nivel sin vigilancia y dirigir el tráfico por rutas más seguras",
+  "Mediante colaboración entre municipios y la Autoridad de Transporte de Finlandia, identificar pasos a nivel peligrosos que puedan eliminarse con bajo coste"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-05-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

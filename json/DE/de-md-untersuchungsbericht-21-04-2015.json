@@ -1,0 +1,48 @@
+{
+ "id": "de-md-untersuchungsbericht-21-04-2015",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Untersuchungsbericht 21 04 2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-04/011-3323",
+ "titulo": "Descarrilamiento del último vagón del tren EK 53928 en la estación de Goslar por maniobra intempestiva de aguja",
+ "fecha_suceso": "2015-04-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Goslar",
+  "provincia": null,
+  "pk": "12780",
+  "linea": null,
+  "texto": "Vía 4, ámbito de la aguja 9, sentido a Salzgitter"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG",
+  "Verkehrsbetriebe Peine-Salzgitter GmbH (VPS)"
+ ],
+ "resumen": "El 21.04.2015 hacia las 21:36 h, el último vagón del tren de mercancías EK 53928 descarriló en la estación de Goslar durante la salida de la vía 4, en el ámbito de la aguja 9. El guardagujas del puesto de mando Go conmutó la aguja 9 mientras todavía estaba ocupada por el último vagón del tren saliente, sin haber asegurado previamente la ruta. El descarrilamiento afectó al primer eje del bogie delantero del vagón, que circuló después a dos vías y derribó una señal de bloqueo. No hubo muertos ni heridos; los daños materiales se estimaron en unos 96.000 euros.",
+ "causa_directa": "Una actuación operativa incorrecta del guardagujas (Ww) del puesto de mando Go, que cambió la aguja 9 cuando aún estaba ocupada por el último vagón del tren EK 53928, sin asegurarse de que estuviera libre ni haber asegurado previamente la ruta.",
+ "causas_sistemicas": "La longitud real utilizable de la vía 4 era casi 60 m menor que la indicada en las directrices locales, lo que provocaba que los trenes de mercancías fueran demasiado largos para esa vía y obligara a usar la liberación auxiliar de itinerario (FHT) de forma habitual, reduciendo el nivel de seguridad. La falta de aseguramiento de la ruta antes de la salida no se detectó ni corrigió pese a que supervisores y superiores tenían conocimiento de las dificultades relacionadas con el nuevo horario.",
+ "recomendaciones": [
+  "Modificación de la ocupación de vías en la estación de Goslar: circular los trenes 53922, 53924, 53926 y 53928 exclusivamente por la vía 5 (destinatario: DB Netz AG, sustituto del jefe de explotación ferroviaria región Norte).",
+  "Instrucción especial al personal de la estación sobre el establecimiento, comprobación y aseguramiento de la vía (destinatario: personal de estación operativa).",
+  "Instalación de una ruta de salida adicional con señal Asig correspondiente en dirección a Oker en la vía 4 (destinatario: DB Netz AG)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-04-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9116571,
+ "lng": 10.4207098,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Goslar",
+ "estacion": "Goslar"
+}

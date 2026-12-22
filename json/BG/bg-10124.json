@@ -1,0 +1,46 @@
+{
+ "id": "bg-10124",
+ "pais": "BG",
+ "erail_id": "BG-10124",
+ "md_es": "md-es/BG/2021/BG-10124 - Final report 50215 1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en un coche del tren de pasajeros n.º 50215 mientras permanecía en el patio de maniobras de Pernik",
+ "fecha_suceso": "2021-09-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Pernik",
+  "provincia": "Pernik",
+  "pk": null,
+  "linea": "Sofía – Pernik",
+  "texto": "cuarta vía principal del patio de maniobras de Pernik"
+ },
+ "entidades": [
+  "BDZ-Passenger Services Ltd.",
+  "SE NRIC",
+  "RAEA",
+  "NAMRTAIB"
+ ],
+ "resumen": "El 04.09.2021, el tren de pasajeros n.º 50215 en dirección a Pernik se detuvo tras la activación del freno de emergencia por un pasajero. El jefe de circulación de servicio observó humo saliendo del último coche n.º 51522563019-0 y comprobó que estaba ardiendo. Los pasajeros fueron evacuados, el coche fue desacoplado y el incendio fue extinguido a la 00:20 h por los bomberos. No hubo heridos; se causaron daños materiales significativos al coche incendiado.",
+ "causa_directa": "Ignición forzada por una fuente externa en la zona del altavoz y del transformador de adaptación del sistema de sonido, situado en el área de equipaje sobre los asientos del coche n.º 51522563019-0.",
+ "causas_sistemicas": "Presencia de elementos inflamables del equipo eléctrico. Ausencia de un sistema de alarma contra incendios en el coche, lo que contribuyó a la expansión del fuego y a la detección y extinción tardías.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ PS Ltd. deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: BDZ PS Ltd., al renovar o modernizar coches de pasajeros, debe incluir requisitos técnicos para equiparlos con un sistema de detección temprana de incendios (sistema de alarma contra incendios).",
+  "Recomendación 3: BDZ PS Ltd., al renovar o modernizar coches de pasajeros, debe incluir requisitos técnicos para que, al detectarse un incendio, se active una alarma óptica y acústica en el coche.",
+  "Recomendación 4: BDZ PS Ltd., al renovar o modernizar todas las series de coches de pasajeros, debe prever la instalación de cámaras de grabación de vídeo en ambos extremos del coche para supervisar las acciones de los pasajeros."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-09-04",
+ "titulo_erail": "Fire in passenger coach of passenger train № 50215 in Pernik marshalling yard on 04.09.2021",
+ "ubicacion_erail": "Pernik marshalling yard",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

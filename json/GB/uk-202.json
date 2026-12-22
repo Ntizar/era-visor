@@ -1,0 +1,42 @@
+{
+ "id": "uk-202",
+ "pais": "GB",
+ "erail_id": "UK-202",
+ "md_es": "md-es/UK/2006/070417_DR012007_Greenford_20112006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del vehículo de apoyo de la pluma de la grúa ADRC96702 en la curva Greenford East, oeste de Londres",
+ "fecha_suceso": "2006-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Londres (oeste)",
+  "pk": null,
+  "linea": null,
+  "texto": "Curva Greenford East, cerca de Greenford, oeste de Londres"
+ },
+ "entidades": [
+  "Network Rail",
+  "English, Welsh and Scottish Railways (EWS)",
+  "Southern Railway"
+ ],
+ "resumen": "El 20 de noviembre de 2006, el tren de averías 2Z99 que viajaba desde Brighton al depósito de Old Oak Common descarriló a las 15:40 h en la curva Greenford East. El conjunto de ruedas delantero del vehículo de apoyo de la pluma de la grúa ADRC96702 se descarriló a 13 mph (21 km/h). El tren avanzó unos 150 m antes de detenerse, causando daños al vehículo y a la vía sin heridos. La investigación determinó que un retorcimiento permanente del chasis del carro de la pluma, combinado con el nivel de torsión de la vía y el afilamiento local de la curva, provocaron la descarga de la rueda delantera izquierda y el posterior escalonamiento de la pestaña.",
+ "causa_directa": "El retorcimiento permanente del chasis del carro de la pluma provocó una distribución desigual de la carga sobre las ruedas, dejando la rueda delantera izquierda casi sin carga vertical. En combinación con la torsión de la vía (1 en 139) en el punto del descarrilamiento, la relación carga lateral/carga vertical superó el valor crítico y la pestaña de la rueda escaló, produciendo el descarrilamiento.",
+ "causas_sistemicas": "El vagón tiene más de treinta años y ha sido elevado regularmente de la vía durante operaciones de reencarrilamiento, colocándose sobre terreno posiblemente irregular, lo que pudo haber provocado la distorsión del chasis durante algún tiempo sin que se detectara.",
+ "recomendaciones": [
+  "Network Rail debe comprobar el retorcimiento y la distribución desigual de la carga sobre las ruedas de la grúa de Thornaby antes de volver a utilizarla.",
+  "Se ha informado a la Heritage Rail Association para que difunda la información entre sus miembros que puedan operar grúas de pluma fija similares con carros de pluma."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-11-20",
+ "titulo_erail": "Train derailment, 20/11/2006, Greenford East Curve (United Kingdom)",
+ "ubicacion_erail": "Greenford East Curve",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-10428-ki-incident-izbjegnut-sudar-su-ak-pe-ine-22-06-2023",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2023/HR-10428 - KI incident izbjegnut sudar Sušak Pećine 22.06.2023._.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-17",
+ "titulo": "Incidente, choque evitado entre los trenes 45997 y 69029 en la estación de Sušak Pećine, línea M202, el 22.06.2023",
+ "fecha_suceso": "2023-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sušak Pećine",
+  "provincia": null,
+  "pk": null,
+  "linea": "M202",
+  "texto": "Aproximación a la señal de entrada «A» de la estación de Sušak Pećine, con pendiente descendente de hasta 27 ‰"
+ },
+ "entidades": [
+  "RCCC",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El tren n.º 45997, compuesto por 14 vagones Tagnpps y dos locomotoras Siemens Vectron, se dirigía desde la estación de Moravice hacia Rijeka. Al aproximarse a la estación de Sušak Pećine con una señal de entrada mostrando «Parada», el conductor aplicó el frenado de emergencia a 110 m de la señal, pero el tren atravesó la señal mostradora y pasó junto al tren n.º 69029 estacionado, evitando la colisión gracias a la detención a 253 m de la señal. El análisis determinó que la pendiente descendente de hasta 27 ‰, la activación tardía del frenado y los procedimientos de frenado y protección contra el autodesplazamiento contribuyeron al incidente.",
+ "causa_directa": "La pendiente descendente de la vía (hasta 27 ‰), la activación tardía del frenado de emergencia teniendo en cuenta dicha pendiente, así como los procedimientos de frenado y de protección contra el autodesplazamiento del tren n.º 45997 y las maniobras realizadas durante la prueba de frenos.",
+ "causas_sistemicas": "Procedimientos inadecuados de frenado y garantía contra el autodesplazamiento del tren; insuficiencia en la formación práctica de los conductores en técnicas de frenado en vías con pendientes pronunciadas.",
+ "recomendaciones": [
+  "AIN/06-SR-01/2024: A la empresa ferroviaria RCCC, prestar mayor atención durante la formación práctica de los conductores de trenes a los procedimientos de frenado, la garantía contra el autodesplazamiento de los trenes y la realización de pruebas de frenado, especialmente en vías con pendientes más pronunciadas, con el fin de evitar incidentes similares en el futuro."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.320864,
+ "lng": 14.4637946,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sušak-Pećine",
+ "estacion": "Sušak-Pećine"
+}

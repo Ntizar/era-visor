@@ -1,0 +1,38 @@
+{
+ "id": "pl-md-makolowiec-1-18082010",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2010/Makolowiec_1-18082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PRRK 2 — 731-02/2010",
+ "titulo": "Descarrilamiento del tren ROPJ nº 90036 en el desvío nº 5 del puesto de desvío Mąkołowiec, línea 139",
+ "fecha_suceso": "2010-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mąkołowiec",
+  "provincia": "Silesia",
+  "pk": "14,164",
+  "linea": "139",
+  "texto": "Desvío nº 5, vía nº 1, tramo puesto de desvío Mąkołowiec – Katowice Ligota, pk 14,164 (primera huella de descarrilamiento). El tren recorrió 219 m hasta detenerse en pk 13,950."
+ },
+ "entidades": [
+  "Przewozy Regionalne sp. z o.o.",
+  "PKP Polskie Linie Kolejowe"
+ ],
+ "resumen": "El 18 de agosto de 2010 a las 10:48, el tren regional de pasajeros ROPJ nº 90036, tractado por un vehículo tipo Flirt EN 75-003, descarriló al pasar por el desvío nº 5 del puesto de desvío Mąkołowiec en la línea 139. Los primeros 8 ejes descarrilaron a la derecha y el último bogie a la izquierda, hundiéndose en el balasto y deformando la vía y el desvío nº 4. La circulación en ese momento se realizaba en vía única bidireccional por la vía nº 1 debido al cierre de la vía nº 2 para obras. Hubo 5 heridos leves entre pasajeros y 2 entre trabajadores; no se registraron fallecidos. La circulación se interrumpió desde las 10:48 hasta las 12:05.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe incluye análisis exhaustivo del sistema de gestión de seguridad, controles al maquinista (5 inspecciones sin observaciones), análisis de velocímetros y registradores de datos sin anomalías, y verificación de cualificaciones y descansos de toda la tripulación. Daños estimados incluyen PLN 183.900 en desvío, EUR 2.682.100 en vehículo de tracción y PLN 131.504 en retrasos de trenes.",
+ "fecha": "2010-08-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

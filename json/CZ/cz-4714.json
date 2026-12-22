@@ -1,0 +1,48 @@
+{
+ "id": "cz-4714",
+ "pais": "CZ",
+ "erail_id": "CZ-4714",
+ "md_es": "md-es/CZ/2015/CZ 28.01.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-290/2015/DI",
+ "titulo": "Colisión del tren Os 15501 con un macizo rocoso desprendido y descarrilamiento entre Poniklá y Hrabačov",
+ "fecha_suceso": "2015-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poniklá",
+  "provincia": null,
+  "pk": "10,367",
+  "linea": "510B Martinice v Krkonoších – Rokytnice nad Jizerou",
+  "texto": "Vía regional, vía de circulación, entre las estaciones de Poniklá y Hrabačov, pk 10,367"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 28 de enero de 2015 a las 6:33 h, el tren regional de pasajeros Os 15501 colisionó con un macizo rocoso desprendido sobre la vía en el kilómetro 10,367 de la línea 510B entre las estaciones de Poniklá y Hrabačov, produciéndose el consiguiente descarrilamiento. El suceso fue clasificado como accidente grave, con 12 personas heridas (1 grave y 11 leves) y daños materiales por 1 750 000 Kč. La causa inmediata fue el desprendimiento de un bloque rocoso sobre la vía, favorecido por la infiltración de agua en la discontinuidad del talud y sus ciclos de congelación y deshielo.",
+ "causa_directa": "Desprendimiento de un macizo rocoso sobre la vía en explotación.",
+ "causas_sistemicas": "Erosión del talud rocoso como causa fundamental. La infiltración de agua en la discontinuidad de la pared rocosa y su congelación y descongelación cíclicas actuaron como factor contribuyente. No se detectaron causas en el sistema de seguridad ni en el marco normativo.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, organización estatal: establecer un sistema de inspecciones preventivas especializadas regulares de laderas rocosas en el marco de las inspecciones integrales mediante reconocimiento por inspección local vinculado al reconocimiento geotécnico preliminar de los desmontes rocosos tenidos en consideración.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, organización estatal: incorporar de forma unívoca y concreta la realización de inspecciones preventivas especializadas de laderas rocosas en las fichas de trabajo de los empleados, estableciendo en las normas internas la cualificación, idoneidad profesional y conocimientos necesarios para esta actividad.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, organización estatal: establecer procedimientos tecnológicos unívocos para las inspecciones preventivas especializadas de laderas rocosas en el ámbito derivado de la cualificación e idoneidad profesional de los empleados designados.",
+  "Al Drážní úřad (Oficina Ferroviaria): adoptar medidas encaminadas a asegurar la realización de las recomendaciones anteriores también en los demás gestores de vías ferroviarias de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2015-01-28",
+ "titulo_erail": "Trains collision with an obstacle, 28-01-15, open line between Poniklá and Hrabacov stations (Czech Republic)",
+ "ubicacion_erail": "open line between Poniklá and Hrabacov stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6488689,
+ "lng": 15.4569924,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poniklá",
+ "estacion": "Poniklá"
+}

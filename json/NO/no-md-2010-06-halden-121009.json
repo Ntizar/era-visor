@@ -1,0 +1,45 @@
+{
+ "id": "no-md-2010-06-halden-121009",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-06 Halden-121009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/06",
+ "titulo": "Descarrilamiento del tren de mercancías 4957 en la estación de Halden (Noruega), 12 de octubre de 2009",
+ "fecha_suceso": "2009-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Halden",
+  "provincia": "Østfold",
+  "pk": "136,64",
+  "linea": "Østfoldbanen",
+  "texto": "Estación de Halden, extremo sur, desvío 2 en dirección hacia Kornsjø, km 136,64"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El tren de mercancías 4957, que viajaba de Kongsvinger a Halden con una locomotora y 15 vagones transportando madera, descarriló el 12 de octubre de 2009 al pasar el desvío 2 en el extremo sur de la estación de Halden. El vagón número 9 fue arrastrado hacia el puente de la ciudad, volcándose de lado. Los vagones 13 y 14 también descarrilaron al pasar una grieta en la vía. El tramo entre Halden y Kornsjø estuvo cerrado durante 24 horas.",
+ "causa_directa": "El descarrilamiento se produjo como consecuencia de una ampliación local de la anchura de vía, provocada por el mal estado de las traviesas de madera debida a un programa de mantenimiento insuficiente.",
+ "causas_sistemicas": "Mantenimiento y renovación deficientes durante varios años; falta de inventario de pernos de sujeción y su tiempo de instalación; ausencia de análisis comparativo de los resultados del tren de medición que habría permitido detectar el aumento progresivo de la anchura de vía; error en la indicación de puntos kilométricos que impidió localizar y corregir el defecto; gestión deficiente del mantenimiento según múltiples incidentes similares registrados.",
+ "recomendaciones": [
+  "Reiteración de JB 2009/11T: La Autoridad Ferroviaria del Estado (Statens jernbanetilsyn) debería ordenar a Jernbaneverket evaluar si las directrices, capacidad y competencia para el tratamiento y análisis de los resultados del tren de medición son suficientes para que la información relevante llegue al personal operativo de forma pertinente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.1203168,
+ "lng": 11.3838811,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Halden",
+ "estacion": "Halden"
+}

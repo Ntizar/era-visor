@@ -1,0 +1,44 @@
+{
+ "id": "hu-md-hu-10042-2021-0235-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2021/HU-10042 - 2021-0235-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0235-5",
+ "titulo": "Señal de peligro no respetada por tren de mercancías en la estación de Rákos, Hungría",
+ "fecha_suceso": "2021-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Rákos",
+  "provincia": null,
+  "pk": "15+60",
+  "linea": null,
+  "texto": "Tramo ferroviario nº 15+60, más allá de la señal de límite de maniobras del primer desvío de enlace, al llegar desde la dirección de Rákoshegy"
+ },
+ "entidades": [
+  "Train Hungary Magánvasút Kft."
+ ],
+ "resumen": "El 10 de marzo de 2021, el tren de mercancías nº 44290-1 pasó la señal de entrada N en peligro sin autorización al llegar a la estación de Rákos desde Rákoshegy. El maquinista no respondió a la tercera alerta de vigilancia tras la preseñalización en peligro, activándose el frenado automático del dispositivo de aviso de vigilancia y control del tren, pero resultó ineficaz debido a una avería técnica. El funcionamiento irregular distrajo la atención del maquinista. La empresa ferroviaria conocía el defecto del dispositivo pero no había adoptado medidas para eliminarlo.",
+ "causa_directa": "El maquinista no se preparó para detenerse delante de la señal de peligro; el dispositivo de aviso de vigilancia y control del tren no frenó el tren tras la alerta de vigilancia por avería técnica; y la empresa ferroviaria, a pesar de conocer el defecto, no adoptó medidas para su identificación y eliminación.",
+ "causas_sistemicas": "La empresa ferroviaria no cumplió el requisito de inspección de las grabaciones de los registradores de datos a bordo incluido en su sistema de gestión de seguridad. El sistema de gestión de seguridad no especifica un registro que permita la trazabilidad de las averías de las locomotoras, y la empresa no lleva tales registros.",
+ "recomendaciones": [
+  "Revisar el sistema de gestión de seguridad de Train Hungary Magánvasút Kft., centrándose en la exactitud de las normas de monitorización de defectos técnicos de los vehículos y su cumplimiento en la práctica, así como en el cumplimiento de las normas relativas a la inspección de las grabaciones de los registradores de datos a bordo. Destinatario: División de Autoridad Ferroviaria, Ministerio de Innovación y Tecnología."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-03-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4889958,
+ "lng": 19.1728443,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákos",
+ "estacion": "Rákos"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "de-10623",
+ "pais": "DE",
+ "erail_id": "DE-10623",
+ "md_es": "md-es/DE/2024/de-10623 final report excerpts v1.0 train derailment ludwigshafen-oggersheim 20241031.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren EZK 55240 en la estación de Ludwigshafen-Oggersheim el 31/10/2024",
+ "fecha_suceso": "2024-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ludwigshafen-Oggersheim",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvíos W7 y W9 de la estación de Ludwigshafen-Oggersheim"
+ },
+ "entidades": [
+  "Autoridad Federal de Investigación de Accidentes Ferroviarios"
+ ],
+ "resumen": "El 31/10/2024 a las 22:46, el agente de señalización de la estación de Ludwigshafen-Oggersheim autorizó la entrada del tren EZK 55240 mediante instrucción escrita, a pesar de que los desvíos W7 y W9 no se encontraban en la posición final requerida y mostraban averías. El descarrilamiento se debió a que un tercero había colocado objetos en las partes móviles de ambos desvíos horas antes, impidiendo su correcto posicionamiento. El agente de señalización no verificó la posición real de los desvíos en la instalación exterior como exigía la directriz 408. El EZK 55240 descarriló en el desvío W7 sin heridos, con daños materiales en infraestructura y unidad de tracción.",
+ "causa_directa": "Un tercero colocó objetos en las partes móviles de los desvíos W7 y W9 [F1], impidiendo su posicionamiento correcto. El agente de señalización no determinó la posición real de los desvíos en la instalación exterior [F2] y autorizó la entrada del EZK 55240 sin cumplir los requisitos necesarios para ello [F3].",
+ "causas_sistemicas": "No se identificó deficiencia sistémica. Los factores [F2] y [F3] fueron errores individuales situacionales del agente de señalización en la aplicación de los procedimientos de explotación. Se señala que la recomendación de seguridad n.º 04/2025 sobre mejora de la gestión de competencias podría aplicarse a las deficiencias detectadas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tras el suceso, el agente de señalización fue retirado del servicio operativo y sometido a reciclaje (formación teórica y simulador). No demostró fiabilidad operativa suficiente y no será utilizado como agente de señalización hasta nuevo aviso.",
+ "fecha": "2024-10-31",
+ "titulo_erail": "Train derailment, 31/10/2024, Ludwigshafen-Oggersheim",
+ "ubicacion_erail": "Ludwigshafen-Oggersheim",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4931776,
+ "lng": 8.3817422,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ludwigshafen-Oggersheim",
+ "estacion": "Ludwigshafen-Oggersheim"
+}

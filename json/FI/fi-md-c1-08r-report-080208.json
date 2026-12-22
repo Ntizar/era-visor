@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-c1-08r-report-080208",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C1_08R_Report-080208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C1/2008R",
+ "titulo": "Descarrilamiento de cinco vagones de una unidad de maniobras en la estación de clasificación de Heikkilä de Turku",
+ "fecha_suceso": "2008-02-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Heikkilä",
+  "provincia": "Turku",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 107 del patio de maniobras de Heikkilä en Turku, Finlandia"
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "Oy VR-Rata Ab"
+ ],
+ "resumen": "El 8 de febrero de 2008 a las 9:53, tres vagones cisterna rusos y dos vagones cubiertos rusos descarrilaron durante una maniobra de clasificación en la estación de clasificación de Heikkilä en Turku. La velocidad de la unidad de maniobras era de 26 km/h cuando se produjo el descarrilamiento en una curva. La vía resultó dañada a lo largo de unos 70 metros. Los vagones transportaban condensado de gas, una sustancia inflamable.",
+ "causa_directa": "La vía, fijada con espigas de riel y en mal estado, cedió bajo el peso de los pesados vagones cisterna. Los centros de bogies secos y sin lubricar de los vagones cisterna rusos aumentaron la carga producida en la curva de la vía.",
+ "causas_sistemicas": "Las traviesas de madera estaban en muy mal estado y las fijaciones con clavos de los raíles estaban significativamente aflojadas. La falta de lubricación regular de los centros de bogies de los vagones contribuyó al aumento de la rigidez de giro y a la mayor fuerza lateral en la curva.",
+ "recomendaciones": [
+  "Establecer un límite de velocidad de 20 km/h para los vagones de mercancías peligrosas en vías secundarias fijadas con espigas de riel [C1/08R/S245]",
+  "En la vigilancia del estado de los tramos de vía y estaciones de clasificación, y en el refuerzo de las fijaciones de raíles, prestar especial atención a las rutas y vías utilizadas para el transporte de mercancías peligrosas [C1/08R/S246]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

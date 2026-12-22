@@ -1,0 +1,52 @@
+{
+ "id": "fi-md-fi-28-06-2017-r2017-01-conclusions",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 28.06.2017 R2017-01 Conclusions.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Máquina de mantenimiento de vía rodada cuesta abajo en proyecto de vía Seinäjoki–Oulu (Finlandia)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Seinäjoki–Oulu",
+  "texto": "Puesto de trabajo de la vía, desvíos V113 y V114, acceso desde dirección de Ylivieska"
+ },
+ "entidades": [
+  "Viranomaisraportikeskus / Autoridad de Investigación de Seguridad (AIS) Finlandia",
+  "Agencia de Transporte de Finlandia",
+  "Agencia Finlandesa de Seguridad del Transporte"
+ ],
+ "resumen": "Una máquina de mantenimiento de vía estacionada en una ubicación inusual comenzó a rodar cuesta abajo tras disminuir la presión del sistema de freno. El freno de estacionamiento no estaba activado ni se utilizaron topes de ruedas. La máquina forzó un desvío asegurado con un solo perno de bloqueo. Se detectaron múltiples deficiencias sistémicas en la seguridad de los trabajos en vía, incluyendo falta de inducción adecuada, ausencia de auditorías al contratista principal, recursos de control insuficientes y frenos mal ajustados.",
+ "causa_directa": "La máquina comenzó a rodar cuesta abajo después de que la presión del sistema de freno disminuyera tanto que los frenos se liberaron. El freno de estacionamiento no estaba activado, no se utilizaron topes de ruedas y el sistema de freno estaba ajustado incorrectamente con mecanismo de enlace demasiado desgastado.",
+ "causas_sistemicas": "Diferencias organizativas y de experiencia entre tripulación y conductor; ausencia de sistema de inducción estandarizado; falta de auditoría al contratista principal pese a deficiencias detectadas previamente; contratista sin sistema propio de gestión de seguridad; ubicación inusual de estacionamiento eligiendo comodidad sobre seguridad; recursos de control insuficientes ya detectados en 2013; controlador de tráfico sin información actualizada sobre desvíos; falta de instrucciones sobre dónde estacionar máquinas; uso de un solo perno de bloqueo en desvío V114; inspecciones de la máquina insuficientes para garantizar funcionamiento de frenos; proceso de aprobación de máquinas usadas centrado en normativa de alto nivel dejando en segundo plano cuestiones de seguridad.",
+ "recomendaciones": [
+  "Establecer sistemas de inducción estandarizados para trabajadores en puestos de vía",
+  "Auditar al contratista principal pese a las deficiencias detectadas previamente",
+  "Desarrollar sistemas de gestión de seguridad específicos para cada contratista en vez de adaptar genéricamente el de la Agencia de Transporte de Finlandia",
+  "Asegurar que el plan de seguridad del tráfico se cumpla estrictamente, incluida la ubicación de estacionamiento de máquinas",
+  "Dotar de recursos suficientes al control de cumplimiento de normas de seguridad en proyectos de vía",
+  "Proporcionar al control de tráfico acceso a información suficiente para la conciencia situacional, incluidos desvíos nuevos",
+  "Crear instrucciones y normas sobre dónde pueden dejarse estacionadas las máquinas",
+  "Definir con precisión distribución de tareas, responsabilidades y métodos de trabajo en fases críticas",
+  "Mejorar las inspecciones de máquinas en pruebas de marcha y permisos de traslado para garantizar funcionamiento de frenos",
+  "Utilizar dos pernos de bloqueo en desvíos para evitar que máquinas en movimiento los fuercen",
+  "Revisar el método de trabajo de dispositivos de seguridad para que el control de tráfico disponga de información actualizada",
+  "Revisar los procesos de permiso de explotación de máquinas usadas de la Agencia Finlandesa de Seguridad del Transporte para dar mayor atención al estado técnico individual"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

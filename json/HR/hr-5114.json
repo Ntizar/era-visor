@@ -1,0 +1,42 @@
+{
+ "id": "hr-5114",
+ "pais": "HR",
+ "erail_id": "HR-5114",
+ "md_es": "md-es/HR/2016/HR 16.07.2016 KI Sljeme_2016_za_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-77",
+ "titulo": "Descarrilamiento por caída de bobinas de chapa en el túnel de Sljeme, Croacia, 16 de julio de 2016",
+ "fecha_suceso": "2016-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Túnel de Sljeme, en una curva horizontal"
+ },
+ "entidades": [
+  "HŽ Cargo",
+  "HŽ Infrastruktura",
+  "ZSSK Cargo",
+  "Luka Rijeka"
+ ],
+ "resumen": "El tren 60300, con destino Rijeka Luka, descarriló en el túnel de Sljeme el 16 de julio de 2016 a 40 km/h. La causa fue el desplazamiento de bobinas de chapa (carretillas de planchas de acero) dentro de un vagón de la serie Rilns, que cayeron al exterior del túnel y provocaron el descarrilamiento del noveno y duodécimo vagones y la separación entre el duodécimo y decimotercer vagón. El método de embalaje no se ajustaba a las Directrices UIC para la carga.",
+ "causa_directa": "Desplazamiento de las carretillas de planchas de acero y rotura de las correas de sujeción, lo que provocó la caída de una bobina fuera del vagón en el túnel de Sljeme y el posterior descarrilamiento.",
+ "causas_sistemicas": "La mercancía se transportó en un vagón sin laterales rígidos. El método de colocación y sujeción de la carga provocó que la fricción entre la carga y la paleta fuera menor que la fricción entre los trineos y el suelo del vagón, causando el desplazamiento ante fuerzas inerciales. Las dimensiones de la bobina (relación altura/diámetro 3/2 = 1,5) no cumplían las Directrices UIC (mínimo 7/10). El método de embalaje no contemplaba las soluciones previstas por las Directrices UIC.",
+ "recomendaciones": [
+  "AIN/06 SR 4/2017 – Al organismo nacional eslovaco competente en seguridad ferroviaria: el propietario de los vagones debería analizar el método de embalaje de las carretillas de planchas de acero para determinar su ajuste a las Directrices UIC y adoptar medidas preventivas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-07-16",
+ "titulo_erail": "Train derailment, 16-07-16, Tunel Sleme (Croatia)",
+ "ubicacion_erail": "Tunel Sleme",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

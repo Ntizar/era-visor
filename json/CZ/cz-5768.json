@@ -1,0 +1,39 @@
+{
+ "id": "cz-5768",
+ "pais": "CZ",
+ "erail_id": "CZ-5768",
+ "md_es": "md-es/CZ/2018/CZ 24.09.2018 20190604_Chvateruby_Uzice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3384/2018/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Mn 89551 entre las estaciones de Chvatěruby y Úžice (República Checa)",
+ "fecha_suceso": "2018-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "3,857",
+  "linea": "tramo entre las estaciones de Chvatěruby y Úžice",
+  "texto": "vía férrea de categoría de ámbito nacional, pk 3,857, curva a la derecha de radio r = 378 m, vía de tráfico"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "UNIPETROL DOPRAVA, s.r.o.",
+  "Skanska a.s."
+ ],
+ "resumen": "El 24 de septiembre de 2018, a las 16:34 h, descarriló la locomotora del tren de mercancías Mn 89551 en el pk 3,857 entre las estaciones de Chvatěruby y Úžice. El descarrilamiento fue provocado por un empalme de riel temporal mal ejecutado entre el riel desgastado y el nuevo insertado, con una diferencia de ancho de vía de 19 mm. Los tres primeros bogies de la locomotora descarrilaron por el lado izquierdo en el sentido de marcha. No hubo heridos ni daños al medio ambiente; el daño total ascendió a 96 479 Kč.",
+ "causa_directa": "Circulación del tren por un empalme de ril incorrectamente ejecutado entre el riel usado y el nuevo insertado, que no garantizaba la continuidad de la superficie rodante del carril.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la vía, de la normativa legal y de la norma técnica de referencia en el mantenimiento de la vía. Falta de aseguramiento de la correspondiente verificación y no detección de la ejecución incorrecta del empalme de riel antes de poner en servicio la vía.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-09-24",
+ "titulo_erail": "Train derailment, 24-09-18, open line between Chvateruby and ÚÅ¾ice stations (Czech Republic)",
+ "ubicacion_erail": "open line between Chvateruby and ÚÅ¾ice stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

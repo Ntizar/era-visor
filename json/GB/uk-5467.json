@@ -1,0 +1,47 @@
+{
+ "id": "uk-5467",
+ "pais": "GB",
+ "erail_id": "UK-5467",
+ "md_es": "md-es/UK/2017/R092018_180802_Ely_West_Junction_14082017.md",
+ "modelo": "qwen4-max",
+ "expediente": "09/2018",
+ "titulo": "Descarrilamiento de un tren de mercancías en Ely West Junction, línea Ely–Peterborough",
+ "fecha_suceso": "2017-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ely West Junction",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ely–Peterborough (línea Down Peterborough)",
+  "texto": "Vía llana entre la punta de los desvíos 1161A y su nariz de crucero, línea Down Peterborough; a 72 millas 39 cadenas de London (Liverpool Street); primeras marcas de descarrilamiento unos 24 m después de la punta"
+ },
+ "entidades": [
+  "GB Railfreight",
+  "Wabtec",
+  "Ricardo Rail",
+  "VPI",
+  "RSSB",
+  "Office of Rail and Road"
+ ],
+ "resumen": "A las 14:21 del lunes 14 de agosto de 2017, los 12 vagones traseros del tren de mercancías 4Z33 (servicio de las 11:18 de Felixstowe a Doncaster Railport, operado por GB Railfreight) descarrilaron en Ely West Junction, en la línea entre Ely y March. El tren circulaba a 41 mph (66 km/h) y recorrió unos 350 metros descarrilado hasta detenerse por una aplicación de freno tras la pérdida de presión en la tubería de freno. El primer vagón en descarrilar fue el decimonoveno, el FEA-A número 630034, equipado con bogies Y33, cuyo sistema de amortiguamiento era ineficaz por desgaste de sus componentes. Nadie resultó herido, pero los daños en la infraestructura obligaron a cerrar la línea durante una semana.",
+ "causa_directa": "El amortiguamiento de los bogies Y33 del vagón FEA-A nº 630034 era ineficaz debido al desgaste de los componentes de amortiguación, instalados desde su construcción en 2003 y gestionados según límites de mantenimiento incorrectos.",
+ "causas_sistemicas": "Los límites de mantenimiento no tenían en cuenta el desgaste futuro hasta la siguiente intervención ni eran compatibles con la intención de diseño del sistema de amortiguación; las intervenciones de mantenimiento desde la Reparación General de 2010 no detectaron el estado desgastado de los componentes; y es probable que GBRf no validara adecuadamente en 2009 la especificación de mantenimiento de Reparación General para garantizar la operación segura hasta la siguiente Reparación General prevista en 2017.",
+ "recomendaciones": [
+  "GBRf debe revisar y modificar su documentación de mantenimiento para prescribir límites de mantenimiento de los componentes de amortiguación de los bogies de la serie Y que tengan en cuenta el desgaste futuro antes de la siguiente intervención y sean compatibles con las dimensiones de fabricación del bogie y la intención de diseño del sistema de amortiguación, incluyendo medidas de inspección eficaces (aplicable también a otras Entidades Responsables del Mantenimiento).",
+  "Punto de aprendizaje 1: a quienes preparan y revisan instrucciones de mantenimiento, los «límites de reparación» declarados no deben usarse como «límites de mantenimiento» en componentes sujetos a desgaste, pues no garantizan vida útil ni operación segura hasta la siguiente intervención.",
+  "Punto de aprendizaje 2: a las Entidades Responsables del Mantenimiento, deben garantizar mediante un sistema de mantenimiento debidamente validado que los vehículos permanezcan en estado seguro de circulación.",
+  "Punto de aprendizaje 3: a los mantenedores de bogies de la serie Y, algunos bogies disponen de una ventana de inspección que permite evaluar visualmente la eficacia del sistema de amortiguación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tras el accidente, la flota de vagones FEA-A pasó por Reparación General (iniciada por Wabtec en Doncaster en junio de 2017 y completada en julio de 2018) y en noviembre de 2017 GBRf decidió reemplazar todos los componentes de amortiguación sustituibles. GBRf emitió el Informe Nacional de Incidentes NIR 3462 el 2 de mayo de 2018 y VPI modificó sus límites de reparación el 13 de julio de 2018.",
+ "fecha": "2017-08-14",
+ "titulo_erail": "Train derailment, 14-08-17, Ely West Junction (United Kingdom)",
+ "ubicacion_erail": "Ely West Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

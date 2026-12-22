@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-b2-07r-summary-050307",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B2-07R-Summary-050307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel en Nivala, Finlandia, entre turismo y autobús ferroviario",
+ "fecha_suceso": "2007-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": "Ylivieska–Iisalmi",
+  "texto": "Paso a nivel en Nivala"
+ },
+ "entidades": [],
+ "resumen": "El 5 de marzo de 2007 a las 14:39 h se produjo un accidente en un paso a nivel en Nivala, Finlandia, entre un turismo y un autobús ferroviario que viajaba de Ylivieska a Iisalmi. El conductor y el pasajero del turismo fallecieron, mientras que el personal del tren y los pasajeros resultaron ilesos. El turismo quedó destrozado más allá de toda reparación y el tren sufrió daños menores. Los costes materiales totales fueron de aproximadamente 70.000 EUR.",
+ "causa_directa": "El conductor del turismo accedió al paso a nivel sin detenerse. Presumiblemente ni el conductor ni el pasajero advirtieron la aproximación del autobús ferroviario desde la derecha.",
+ "causas_sistemicas": "El conductor se distrajo con una llamada telefónica recibida por el pasajero y posiblemente estaba buscando el teléfono móvil que sonaba; su atención estaba centrada en abrocharse el cinturón de seguridad; el tren corto que se aproximaba estaba en un punto ciego formado por las estructuras del vehículo en movimiento y el pasajero; el conductor no tenía la costumbre de detenerse cada vez en el paso a nivel.",
+ "recomendaciones": [
+  "Hacer seguro para el tráfico rodado el entorno del paso a nivel (Junta de Investigación de Accidentes de Finlandia)",
+  "Equipar el paso a nivel sin protección de Pahaoja con un sistema de medio cierre (Junta de Investigación de Accidentes de Finlandia)",
+  "Reiterar recomendaciones anteriores sobre la visibilidad de los trenes y los pasos a nivel (Comisión de Investigación)",
+  "Reiterar recomendaciones sobre la realización de llamadas de emergencia directamente desde el lugar del accidente (Comisión de Investigación)",
+  "Mejorar la información sobre los pasos a nivel, supervisarlos de manera más eficaz y agravar las penas por infracciones de tráfico relacionadas, conforme a la recomendación S1/05R/S213 (Comisión de Investigación)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

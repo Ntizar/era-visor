@@ -1,0 +1,41 @@
+{
+ "id": "de-4876",
+ "pais": "DE",
+ "erail_id": "DE-4876",
+ "md_es": "md-es/DE/2015/DE-4876-Tapfheim_-_Blindheim.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-08/002-3323",
+ "titulo": "Descarrilamiento del tren DGS 61970 entre Tapfheim y Blindheim por rotura de eje en máquina colocadora de balasto",
+ "fecha_suceso": "2015-08-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tapfheim–Blindheim",
+  "provincia": null,
+  "pk": "65,9",
+  "linea": "Ingolstadt-Seehof – Neuoffingen (línea 5381)",
+  "texto": "Entre las estaciones Tapfheim y Blindheim, aproximadamente en el km 65,9. La máquina descarriló finalmente atravesada sobre las vías 520 y 510 en el km 67,1 de la estación de Blindheim."
+ },
+ "entidades": [
+  "RTS Rail Transport Service GmbH",
+  "DB Netz AG",
+  "Swietelsky Baugesellschaft m.b.H.",
+  "Deutsche Plasser Bahnbau maschine GmbH",
+  "ROBEL Bahnbau maschine GmbH"
+ ],
+ "resumen": "El 02.08.2015 a las 05:06 h, el tren de mercancías DGS 61970, formado por una locomotora eléctrica serie 1216, una máquina Unimat 09-32/4S Dynamic y una máquina colocadora de balasto SSP 110 SW, descarriló entre las estaciones Tapfheim y Blindheim en la línea Ingolstadt-Seehof – Neuoffingen. El descarrilamiento fue provocado por la rotura por fatiga del eje motriz trasero de la máquina colocadora de balasto SSP 110 SW. La máquina se detuvo atravesada sobre las vías 520 y 510 en el km 67,1 de la estación de Blindheim, causando daños materiales considerables en la infraestructura y en el vehículo. No hubo heridos ni fallecidos.",
+ "causa_directa": "Rotura por fatiga del eje motriz trasero número 9321 en el asiento del engranaje de la máquina colocadora de balasto SSP 110 SW, con una superficie de rotura por fatiga de aproximadamente el 75 % del total.",
+ "causas_sistemicas": "La formación de grietas se inició en una zona dañada por corrosión por fricción. Se detectó una ligera infracción del contenido de manganeso y no se alcanzó el requisito mínimo de resistencia a la tracción del material, aunque no se considera causal para el suceso.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-08-02",
+ "titulo_erail": "Train derailment, 02-08-15, Tapfheim - Blindheim (Germany)",
+ "ubicacion_erail": "Tapfheim - Blindheim",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

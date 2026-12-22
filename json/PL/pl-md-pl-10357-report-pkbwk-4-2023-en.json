@@ -1,0 +1,47 @@
+{
+ "id": "pl-md-pl-10357-report-pkbwk-4-2023-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2022/PL-10357 - Report_PKBWK_4_2023_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2023",
+ "titulo": "Colisión entre tren de mercancías y turismo en paso a nivel de categoría C en la ruta Koziegłowy – Poznań Piątkowo",
+ "fecha_suceso": "2022-12-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Poznań Piątkowo",
+  "provincia": null,
+  "pk": "11.788",
+  "linea": "línea ferroviaria n.º 395 Zieliniec – Kiekrz",
+  "texto": "ruta Koziegłowy – Poznań Piątkowo, vía n.º 2, pk 11.788, paso a nivel de categoría C"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El 12 de diciembre de 2022 a las 02:35 h, un tren de mercancías (n.º 872000) operado por PKP CARGO S.A. colisionó con un turismo en un paso a nivel de categoría C situado en el pk 11.788 de la línea n.º 395, en la ruta Koziegłowy – Poznań Piątkowo. Los dispositivos del paso a nivel presentaban avería, y el despachador de trenes activó indebidamente el sistema automático de paso controlado por tren, lo que provocó una señalización errónea durante más de 9 horas y media. Además, un contenedor y una torre GSMR erigidos en el triángulo de visibilidad redujeron la visibilidad de la cabeza del tren a solo 5 metros para los usuarios de la carretera. El conductor del turismo no se detuvo pese a las señales luminosas de prohibición de paso.",
+ "causa_directa": "La entrada de un coche de pasajeros en un paso a nivel cuando un tren se aproximaba a dicho paso, ignorando el conductor del vehículo las señales luminosas que prohíben la entrada.",
+ "causas_sistemicas": "Interpretación inadecuada de la norma Ir-1 sobre limitación de velocidad de 20 km/h en pasos a nivel con avería; activación indebida por parte del despachador de trenes de los dispositivos del sistema automático de paso controlado por tren en un paso a nivel de categoría C, generando señalización errónea durante 9 h 30 min; ausencia de limitación de velocidad de 20 km/h impuesta al tren; contenedor y torre GSMR construidos en el triángulo de visibilidad reduciendo la visibilidad del tren a 5 m; falta de supervisión en la gestión de documentación de mantenimiento del material rodante.",
+ "recomendaciones": [
+  "Los gestores de infraestructura autorizados deberán refrescar las normas uniformes de actuación en caso de inactividad de los dispositivos de protección del tráfico en los pasos a nivel a su personal.",
+  "En caso de avería del sistema automático de paso, los gestores de infraestructura deberán hacer que la señal Osp-1 se visualice para todas las vías dentro del paso a nivel afectado.",
+  "PKP PLK S.A. deberá prohibir la reactivación del sistema automático de paso desde el nivel del dispositivo de control remoto por parte del personal de explotación tras apagar la señalización.",
+  "PKP PLK S.A. deberá inspeccionar y reforzar la supervisión de la corrección y completitud de las disposiciones establecidas en los Libros E1758.",
+  "PKP CARGO S.A. deberá reforzar la supervisión de la gestión de la documentación de mantenimiento del material rodante, en particular su exactitud sobre el estado del material.",
+  "PKP PLK S.A. deberá emprender acciones eficaces para sincronizar la hora en el sistema horario electrónico.",
+  "Los gestores de infraestructura autorizados deberán incluir en sus registros de peligros los relacionados con estructuras erigidas dentro del triángulo de visibilidad y realizar análisis de riesgo en la fase de diseño.",
+  "Los usuarios de apartaderos ferroviarios, operadores de ferrocarriles de vía estrecha y gestores de infraestructura exentos deberán inspeccionar las condiciones de desarrollo dentro de los triángulos de visibilidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-12-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

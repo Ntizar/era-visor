@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10334-2022-517-statement-odense-personp-k-rsel-12-11-2022",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10334 - 2022-517 Statement Odense personpåkørsel (12-11-2022) (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-517",
+ "titulo": "Atropello de persona en las vías del tren IC3 al salir de Odense hacia Fredericia, Dinamarca",
+ "fecha_suceso": "2022-11-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Odense",
+  "provincia": null,
+  "pk": "162,0",
+  "linea": "tramo Odense–Fredericia",
+  "texto": "Pk 162,0 al salir de Odense hacia Fredericia, justo después de una curva entre Rugårdsvej y Middelfartvej"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren IC3 90401 que salía de Odense hacia Fredericia atropelló a una mujer de 23 años en el pk 162,0, justo después de una curva entre Rugårdsvej y Middelfartvej. La fallecida se encontraba bajo los efectos del alcohol y estaba sentada junto a la vía con la espalda en sentido contrario a la marcha. El maquinista solo vio a la persona inmediatamente antes del atropello e aplicó la frenada de emergencia; el tren se detuvo unos 300 m después. La Comisión decidió no realizar investigaciones adicionales al no esperar que condujeran a recomendaciones de seguridad preventivas.",
+ "causa_directa": "Una persona bajo los efectos del alcohol se encontraba sentada junto a la vía ferroviaria en un lugar no cercano a un punto de acceso al ferrocarril. No ha sido posible determinar la causa exacta por la que la fallecida se encontraba en la zona ferroviaria.",
+ "causas_sistemicas": "El desconocimiento del lugar por parte de la fallecida (se había trasladado de Jutlandia a Odense unos meses antes), combinado con la influencia del alcohol, pudo haber contribuido a que se encontrara en el terreno ferroviario.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión concluyó que las investigaciones adicionales no conducirían a recomendaciones de seguridad preventivas ni pondrían de manifiesto circunstancias relevantes para la seguridad ferroviaria, y decidió cerrar el caso conforme al artículo 83 de la ley ferroviaria.",
+ "fecha": "2022-11-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4018379,
+ "lng": 10.3861989,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Odense",
+ "estacion": "Odense"
+}

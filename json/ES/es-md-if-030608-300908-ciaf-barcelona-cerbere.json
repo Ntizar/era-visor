@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-030608-300908-ciaf-barcelona-cerbere",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-030608-300908-CIAF_Barcelona-Cerbere.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0020/2008",
+ "titulo": "Arrollamiento de un peatón en el paso a nivel tipo C de la estación de Figueres, línea Barcelona-Cerbere",
+ "fecha_suceso": "2008-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Figueres",
+  "provincia": "Gerona",
+  "pk": "247,215",
+  "linea": "270 Barcelona-Cerbere",
+  "texto": "Paso a nivel tipo C en la estación de Figueres, PK 247,215, sentido de circulación del tren 15810 entrando en vía 2"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 3 de junio de 2008 a las 12:39 h, el tren de viajeros de media distancia 15810 de Renfe Operadora (U/T 440138) arrolló a un hombre de 91 años que se encontraba detenido en el paso a nivel tipo C situado en el PK 247,215 de la estación de Figueres. La víctima, presumiblemente esperando a que estuviera permitido cruzar, se apoyaba sobre una barandilla del paso peatonal y estaba muy próxima a la caja de la vía en el momento del paso del tren. El maquinista accionó el freno de emergencia al percibir el golpe. No se produjeron daños materiales ni en el material rodante ni en la infraestructura.",
+ "causa_directa": "La presencia de la víctima muy próxima a la caja de la vía en el momento que el tren cruzaba el paso a nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

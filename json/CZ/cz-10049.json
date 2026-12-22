@@ -1,0 +1,47 @@
+{
+ "id": "cz-10049",
+ "pais": "CZ",
+ "erail_id": "CZ-10049",
+ "md_es": "md-es/CZ/2021/CZ-10049 - Investigation_Report_Trebovice_Ceska_Trebova.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1192/2021/DI",
+ "titulo": "Colisión del tren Ex 1254 con piedras vertidas desde un camión tras accidente de tráfico entre Třebovice v Čechách y Česká Třebová",
+ "fecha_suceso": "2021-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Třebovice v Čechách",
+  "provincia": null,
+  "pk": "2,946",
+  "linea": "entre las estaciones de Třebovice v Čechách y Česká Třebová",
+  "texto": "2.ª vía de tráfico, ferrocarril categoría estatal, pk 2,946, entre las estaciones de Třebovice v Čechách y Česká Třebová"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Leo Express s. r. o."
+ ],
+ "resumen": "El 5 de mayo de 2021 a las 14:19 h, el tren de larga distancia Ex 1254 colisionó con un obstáculo formado por piedras vertidas a la vía desde un camión volcado como consecuencia de un accidente de tráfico en la carretera paralela de primera clase n.º 14, entre las estaciones de Třebovice v Čechách y Česká Třebová. No hubo daños personales, pero el daño material ascendió a 10 834 657 Kč. El tráfico ferroviario no fue detenido entre ambas estaciones pese a que se conocía la obstrucción.",
+ "causa_directa": "Creación de un obstáculo por vertido de carga al perfil de paso de la vía desde un camión volcado como consecuencia de un accidente de tráfico en la vía pública, y no detención del tráfico ferroviario entre las estaciones de Třebovice v Čechách y Česká Třebová.",
+ "causas_sistemicas": "Ausencia de un sistema fiable y correcto de orientación electrónica rápida y eficaz en los centros operativos del Sistema Integrado de Rescate para generar contactos dirigidos a empleados del gestor de la infraestructura capaces de detener la explotación ante una amenaza a la seguridad del tráfico ferroviario fuera de los pasos a nivel.",
+ "recomendaciones": [
+  "Al Drážní úřad en colaboración con el Ministerio del Interior: garantizar la ampliación de la función del sistema de información electrónica de los centros operativos del Hasičský záchranný sbor ČR para generar contactos directos con empleados de Správa železnic que puedan detener el tráfico ferroviario, no solo en pasos a nivel sino también en líneas abiertas y circuitos de puestos de operación.",
+  "Al Ayuntamiento de la Región de Pardubice: en la carretera de primera clase n.º 14, donde hay paralelismo con la línea ferroviaria, mejorar el arcén e instalar barreras de contención u otras medidas para aumentar la seguridad en el entorno de la línea ferroviaria.",
+  "Al Ministerio de Transporte de la República Checa: identificar lugares de la red de carreteras donde la proximidad a la infraestructura ferroviaria suponga riesgo de caída o vertido de carga al perfil de paso de la vía, e instalar sistemas de retención u otras medidas adecuadas en dichos lugares."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-05-05",
+ "titulo_erail": "Trains collision with an obstacle, 05-05-21, open line between Třebovice v Čechách and Česká Třebová stations (Czech Republic)",
+ "ubicacion_erail": "open line between Třebovice v Čechách and Česká Třebová stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8582341,
+ "lng": 16.4974184,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Třebovice v Čechách",
+ "estacion": "Třebovice v Čechách"
+}

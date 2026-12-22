@@ -1,0 +1,47 @@
+{
+ "id": "cz-4035",
+ "pais": "CZ",
+ "erail_id": "CZ-4035",
+ "md_es": "md-es/CZ/2014/CZ 30.08.2014 ZZ_Slatinany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2599/2014/DI",
+ "titulo": "Colisión del tren Služ 163920 con un ciclista en el paso a nivel P5339 entre Slatiňany y Chrudim (República Checa)",
+ "fecha_suceso": "2014-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Slatiňany",
+  "provincia": null,
+  "pk": "77,275",
+  "linea": "Havlíčkův Brod – Pardubice-Rosice nad Labem",
+  "texto": "Paso a nivel para peatones P5339, pk 77,275, vía de ámbito estatal, entre las estaciones Slatiňany y Chrudim"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "Traťová strojní společnost, a. s. (TSS)"
+ ],
+ "resumen": "El 30 de agosto de 2014 a las 16:15 h, el tren de servicio Služ 163920 colisionó con un ciclista en el paso a nivel para peatones P5339, situado en el pk 77,275 de la línea Havlíčkův Brod – Pardubice-Rosice nad Labem, entre las estaciones Slatiňany y Chrudim. El ciclista accedió al paso a nivel desde una vía ciclista adyacente en un momento en que se le acercaba un tren. El resultado fue un herido (el ciclista) y daños materiales por un total de 28 000 Kč.",
+ "causa_directa": "Entrada del ciclista en el paso a nivel en el momento en que se le acercaba un tren. Factores contribuyentes: atención insuficiente del ciclista y ausencia de señalización de tráfico u otras medidas delante del paso a nivel que prohibieran el paso de ciclistas.",
+ "causas_sistemicas": "Incumplimiento de las normas de circulación vial por parte del ciclista; incumplimiento de los requisitos constructivos establecidos por el gestor de la vía y la Oficina Ferroviaria para impedir el uso del paso a nivel por ciclistas, tanto por el constructor como en la recepción de la vía ciclista; procedimiento inconsistente del gestor de la vía en las inspecciones del paso a nivel P5339; deficiencias no detectadas por la Oficina de Inspección Ferroviaria en el sistema de seguridad.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): realizar inspección excepcional exhaustiva del estado real de la señalización de tráfico en todos los pasos a nivel protegidos únicamente con cruces de advertencia, centrándose en la prevención de amenazas al transporte ferroviario y a los usuarios.",
+  "Al gestor de la vía (SŽDC): valorar la instalación de torniquetes o barandillas en zigzag en los pasos a nivel donde el acceso de ciclistas se impide solo mediante señalización de tráfico, para impedir físicamente el acceso directo e imprevisto de ciclistas.",
+  "A la Oficina Ferroviaria (autoridad de seguridad): adoptar medida propia para que las recomendaciones anteriores se apliquen también en el resto de gestores de vías con pasos a nivel protegidos únicamente con cruces de advertencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-08-30",
+ "titulo_erail": "Level crossing accident, 8/30/2014, Open line between Slatinany and Chrudim stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Slatinany and Chrudim stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9189244,
+ "lng": 15.8251485,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Slatiňany",
+ "estacion": "Slatiňany"
+}

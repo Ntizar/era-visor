@@ -1,0 +1,48 @@
+{
+ "id": "dk-10283",
+ "pais": "DK",
+ "erail_id": "DK-10283",
+ "md_es": "md-es/DK/2022/DK-10283 - 2022-34 Report Ejby wheel failure_ EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-34",
+ "titulo": "Rotura de rueda en un vagón de mercancías del tren 42702 cerca de Ejby, Dinamarca, el 13-01-2022",
+ "fecha_suceso": "2022-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ejby",
+  "provincia": null,
+  "pk": "195.8",
+  "linea": null,
+  "texto": "Vía derecha entre Kauslunde y Ejby, pk 195.8"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Hector Rail",
+  "VTG",
+  "ECM"
+ ],
+ "resumen": "El tren de mercancías 42702, tirado por una locomotora BR 241.005 y con 21 vagones desde Krefeld (Alemania) con destino a Katrineholm (Suecia), sufrió la rotura de aproximadamente el 40% de la circunferencia de una rueda del vagón n.º 33 68 4955-387-8 mientras circulaba a 99 km/h cerca de Ejby. El maquinista detuvo el tren tras un cambio de señal a stop. La investigación reveló que la rueda de tipo BA004 había desarrollado grietas como resultado de uno o más eventos de sobrecarga térmica, y que el diámetro de la rueda estaba por debajo de los requisitos mínimos establecidos por ECM para este tipo de rueda.",
+ "causa_directa": "Uno o más eventos de sobrecarga térmica iniciaron una grieta en el interior del aro de la rueda de tipo BA004 del vagón 33 68 4955-387-8. La grieta se propagó hasta penetrar completamente en el aro, separando aproximadamente el 40% de la circunferencia de la rueda mientras el tren circulaba a 99 km/h.",
+ "causas_sistemicas": "Los proveedores de mantenimiento no cumplieron los requisitos más estrictos de ECM sobre el diámetro mínimo de ruedas tipo BA004; ECM decidió no realizar sus propias auditorías a proveedores auditados por VPI, reduciendo el enfoque en estos requisitos. El taller móvil utilizó un límite de minimis de pintura quemada de 50 mm que impidió la detección de signos de sobrecarga térmica (de aprox. 20 mm). La supervisión del trabajo de mantenimiento a través del sistema Hermes permitía registrar y cerrar trabajos con piezas incorrectas sin activar barreras de seguridad. El vagón estuvo en servicio desde 2019 con una rueda por debajo del diámetro mínimo requerido y con riesgo elevado de sobrecarga térmica tras la modificación a zapatas de freno compuestas.",
+ "recomendaciones": [
+  "DK-2024 R 2: AIB recomienda que Trafikstyrelsen notifique al organismo acreditado o autoridad nacional de seguridad sobre la mejora identificada, garantizando que VTG identifique las áreas donde VTG-MI contiene requisitos más estrictos que VPI-EMG y que VTG garantice que los proveedores de mantenimiento certificados por VPI cumplan los requisitos de VTG-MI.",
+  "DK-2024 R 3: AIB recomienda que Trafikstyrelsen notifique al organismo acreditado o autoridad nacional de seguridad sobre la mejora identificada, garantizando que VTG supervise las entregas de mantenimiento de proveedores certificados por VPI cuando VTG-MI contenga requisitos más estrictos de ejecución o tolerancias respecto a VPI-EMG."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La AIB publicó un informe preliminar el 10-01-2023. El conocimiento sobre la deformación de ruedas BA004 por sobrecarga térmica con pintura quemada por debajo del límite de detección fue trasladado al grupo de trabajo 'JNS Broken Wheels'. ECM declaró que no se habían realizado cambios en su sistema de mantenimiento tras el incidente, pese a ser consciente de la deficiencia de seguridad.",
+ "fecha": "2022-01-13",
+ "titulo_erail": "Broken wheels, 13/1/2022, Ejby (Denmark)",
+ "ubicacion_erail": "Ejby",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4287742,
+ "lng": 9.9301046,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ejby",
+ "estacion": "Ejby"
+}

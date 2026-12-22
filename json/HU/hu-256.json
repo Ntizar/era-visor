@@ -1,0 +1,41 @@
+{
+ "id": "hu-256",
+ "pais": "HU",
+ "erail_id": "HU-256",
+ "md_es": "md-es/HU/2007/2007-211-5_Pecel-18062007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-0211-5",
+ "titulo": "Colisión entre tren regional de pasajeros y vehículo de mercancías en paso a nivel AS 182 entre Pécel y Rákos (Hungría)",
+ "fecha_suceso": "2007-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "182+250",
+  "linea": "n.º 80 (Budapest Keleti pu. – Hatvan – Miskolc Tiszai pu. – Szerencs - Nyíregyháza)",
+  "texto": "Paso a nivel AS 182 protegido con semáforos de luz, entre las estaciones de Pécel y Rákos, vía izquierda"
+ },
+ "entidades": [
+  "MÁV Zrt",
+  "MÁV TRAKCIÓ Zrt"
+ ],
+ "resumen": "El 18 de junio de 2007, el tren regional de pasajeros n.º 3217, al aproximarse al paso a nivel AS 182 situado entre las estaciones de Pécel y Rákos, colisionó con un vehículo de transporte de mercancías que cruzaba la vía. El conductor del vehículo falleció en el lugar. El maquinista aplicó el freno de emergencia al percatarse de la presencia del vehículo pero no pudo evitar la colisión; abandonó la cabina por protección personal. Se dañó el coche piloto del tren, el poste de señalización del semáforo y el vehículo de carretera sufrió daños graves.",
+ "causa_directa": "El comportamiento del conductor del vehículo de carretera, como factor humano, puede señalarse como la causa directa del incidente.",
+ "causas_sistemicas": "Deficiencia en las normas de tráfico vigentes: no existía disposición que permitiera declarar inutilizable una barrera luminosa dañada físicamente cuando las luces de retroalimentación indicaban funcionamiento correcto, lo que impidió notificar a los trenes sobre la inutilidad del dispositivo durante varias horas tras el accidente.",
+ "recomendaciones": [
+  "AM2007-0211-5-01: Examinar si en el paso a nivel AS 182, protegido con barreras luminosas entre Rákos y Pécel, la seguridad del tráfico para los trenes es adecuada a la velocidad actualmente autorizada, o si es necesario imponer una señal de limitación de velocidad hasta la finalización de las obras de construcción de la autopista M0.",
+  "AM2007-0211-5-02: Completar las normas de tráfico con la disposición de que la barrera luminosa debe considerarse inutilizable cuando, independientemente de su señalización de retorno, esté dañada en tal medida que no pueda cumplir su función."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-06-18",
+ "titulo_erail": "Level crossing accident, 18/06/2007, Line 80 between Rákos and Pécel, at LC AS 182 (Hungary)",
+ "ubicacion_erail": "Line 80 between Rákos and Pécel, at LC AS 182",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

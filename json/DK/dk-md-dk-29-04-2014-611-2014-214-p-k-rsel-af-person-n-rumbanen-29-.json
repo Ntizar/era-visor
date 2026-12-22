@@ -1,0 +1,37 @@
+{
+ "id": "dk-md-dk-29-04-2014-611-2014-214-p-k-rsel-af-person-n-rumbanen-29-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2014/DK 29.04.2014 611-2014-214 - PÃ¥kÃ¸rsel af person NÃ¦rumbanen (29.04.2014).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611 2014 214",
+ "titulo": "Atropello de persona en el paso a nivel 15 de Nærumbanen entre Ørholm y Brede",
+ "fecha_suceso": "2014-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Nærum–Jægersborg",
+  "texto": "Paso a nivel 15 entre las estaciones de Ørholm y Brede, tramo de vía única"
+ },
+ "entidades": [
+  "Lokalbanen A/S"
+ ],
+ "resumen": "El 29 de abril de 2014 a las 15:18, una persona fue atropellada y falleció por el tren RegioSprinter 191514 de Lokalbanen en el paso a nivel 15 del tramo Nærum–Jægersborg. El maquinista observó a la persona agacharse para recoger algo en la curva que precede al paso a nivel; activó la bocina y el freno de emergencia, pero el atropello fue inevitable. El paso a nivel carece de barreras automáticas y está equipado únicamente con señales de tráfico tipo A74.1 y A72 con subseñal «Mire a ver si hay tren». La Comisión de Accidentes decidió no ampliar la investigación al no apreciar circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "causa_directa": "Una persona se agachó para recoger algo en el paso a nivel 15 y no llegó a salir de la vía pese al aviso sonoro y la aplicación del freno de emergencia por parte del maquinista, haciendo inevitable el atropello.",
+ "causas_sistemicas": "Visibilidad reducida en la curva de 90° entre Ørholm y Brede (aprox. 105-115 m). El paso a nivel carece de barreras físicas automáticas, contando solo con compuertas de madera desplazadas y señales de tráfico sin protección activa.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Accidentes concluyó que ulteriores investigaciones no darían lugar a recomendaciones preventivas ni revelarían circunstancias de importancia significativa para la seguridad ferroviaria, conforme a la Ley de Ferrocarriles § 21q.",
+ "fecha": "2014-04-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

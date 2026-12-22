@@ -1,0 +1,41 @@
+{
+ "id": "de-896",
+ "pais": "DE",
+ "erail_id": "DE-896",
+ "md_es": "md-es/DE/2010/Untersuchungsbericht-17042010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2010-04/00112",
+ "titulo": "Desprendimiento de puerta del ICE 105 en túnel de Dickheck entre Montabaur y Limburg (Lahn) Sur, dañando el ICE 612",
+ "fecha_suceso": "2010-04-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Montabaur / Limburg (Lahn) Sur",
+  "provincia": null,
+  "pk": "93,262",
+  "linea": "2690",
+  "texto": "Túnel de Dickheck (575 m), vía 2690, entre Montabaur vía principal y Limburg (Lahn) Sur"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El ICE 105 (Ámsterdam–Basilea SBB), compuesto por dos conjuntos motores de las series 406 y 403, perdió la hoja de puerta 1R del vagón 403 225-6 durante el paso por el túnel de Dickheck a unos 299 km/h. La puerta se desprendió y colisionó con el cable aéreo y el techo del túnel, dañando los vagones adyacentes del ICE 612 (Múnich–Dortmund) que circulaba por la vía contigua en dirección contraria. Seis personas resultaron heridas leves en el ICE 612 por fragmentos de vidrio. Los daños materiales ascendieron a aproximadamente 1.615.000 euros.",
+ "causa_directa": "Un error de mantenimiento en el ajuste de la barra de acoplamiento de la puerta 1R del vagón 403 225-6 impidió el correcto bloqueo de la puerta en los puntos central e inferior. Las fuerzas aerodinámicas generadas durante el cruce de ambos trenes en el túnel arrancaron la puerta de su soporte.",
+ "causas_sistemicas": "En el ICE 3 de la 1.ª serie de construcción solo existía un único interruptor de control de bloqueo (ICB) en la traba giratoria superior, lo que constituía un «doble punto débil constructivo»: la transmisión indirecta de la fuerza de cierre en los puntos de bloqueo 2 y 3 no estaba sometida a vigilancia, por lo que el defecto no fue detectado por el sistema de monitorización del tren.",
+ "recomendaciones": [
+  "Revisar el reglamento de mantenimiento de las puertas de los trenes de alta velocidad.",
+  "Adaptación técnica de los trenes ICE 3 de la 1.ª serie de construcción para dotar a todas las trabas giratorias de cilindros de bloqueo independientes e interruptores de control de bloqueo específicos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-04-17",
+ "titulo_erail": "Trains collision with an obstacle, 2010-04-17, Montabaur - Limburg Süd (Germany)",
+ "ubicacion_erail": "Montabaur - Limburg Süd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

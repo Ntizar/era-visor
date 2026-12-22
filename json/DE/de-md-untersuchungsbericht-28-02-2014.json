@@ -1,0 +1,40 @@
+{
+ "id": "de-md-untersuchungsbericht-28-02-2014",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 28 02 2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-02/006-3323",
+ "titulo": "Colisión entre tren DPN 87085 y turismo en paso a nivel de Pretzfeld, línea 5113 Forchheim–Ebermannstadt",
+ "fecha_suceso": "2014-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Forchheim Trubbachbrücke Abzw Ebermannstadt",
+  "provincia": null,
+  "pk": "12,401",
+  "linea": "5113 (Forchheim/Oberfranken – desvío Trubbachbrücke – Ebermannstadt)",
+  "texto": "Paso a nivel «Pretzfeld» pk 12,401, entre Abzw Trubbachbrücke y Bf Ebermannstadt, protegido con luces intermitentes sin barreras (Lo1/57 Pintsch), sin iluminación, en zona urbana"
+ },
+ "entidades": [
+  "agilis Verkehrsgesellschaft mbH & Co. KG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 28 de febrero de 2014 hacia las 18:54 h, el tren regional DPN 87085 operado por agilis recorría la línea 5113 entre Forchheim y Ebermannstadt. Tras detenerse en el Hp Pretzfeld para cambio de pasajeros, el conductor activó mediante pistola infrarroja la protección del paso a nivel «Pretzfeld» en el pk 12,401. Un turismo que se aproximaba por la carretera estatal 2760 ignoró las luces intermitentes rojas y colisionó con el tren. El conductor del turismo falleció. Las luces intermitentes estaban encendidas durante unos 33 segundos antes del choque.",
+ "causa_directa": "El conductor del turismo incumplió por descuido la luz intermitente roja de la instalación técnica de seguridad del paso a nivel y atravesó indebidamente el BÜ.",
+ "causas_sistemicas": "La activación manual del BÜ mediante pistola IRE no queda registrada técnicamente en el EFR, lo que impide verificar si el maquinista activó la protección. La instrucción de explotación de la instalación entregada por DB Netz AG en 2006 estaba desactualizada y contenía errores. El Bü 0 permanente en el repetidor Üs puede contribuir a un efecto de habituación.",
+ "recomendaciones": [
+  "Al EIU implicado (DB Netz AG): reubicar el repetidor Üs junto con una GM de 1000 Hz más cerca de la parada habitual para que la activación manual de la seguridad del BÜ por el personal del tren pueda ser supervisada y registrada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

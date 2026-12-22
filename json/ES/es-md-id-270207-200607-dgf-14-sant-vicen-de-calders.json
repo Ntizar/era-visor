@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-270207-200607-dgf-14-sant-vicen-de-calders",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-270207-200607-DGF_14_Sant Vicenç de Calders.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0014/2007",
+ "titulo": "Arrollamiento de un peatón en la estación de Sant Vicenç de Calders (Tarragona) al cruzar indebidamente las vías",
+ "fecha_suceso": "2007-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sant Vicenç de Calders",
+  "provincia": "Barcelona",
+  "pk": "618,000",
+  "linea": "Madrid-Barcelona",
+  "texto": "Paso entre andenes al final del andén lado Tarragona, vía I, pk 618,000"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 27 de febrero de 2007 a las 22:05 h, una persona fue arrollada y falleció en el paso entre andenes situado al final del andén de la estación de Sant Vicenç de Calders (pk 618,000, línea Madrid-Barcelona). El hecho ocurrió al pasar el tren de viajeros de larga distancia nº 15997 de Renfe Operadora, que circulaba por vía I con paso directo. La víctima cruzaba indebidamente por el paso entarimado entre andenes, destinado solo a personal autorizado, en lugar de utilizar el paso inferior existente en la estación. El maquinista detectó a la persona, utilizó el silbato y aplicó el freno de urgencia, pero no pudo evitar el arrollamiento.",
+ "causa_directa": "La persona accidentada cruzó indebidamente las vías por el paso entre andenes al final del andén, en vez de utilizar el paso inferior existente en la estación, sin percatarse de la llegada del tren 15997.",
+ "causas_sistemicas": "El paso entre andenes carecía de señalización disuasoria suficiente para impedir el acceso de personas no autorizadas. Además, el paso inferior no contaba con rampa o acceso para personas de movilidad reducida, lo que podía dificultar su uso.",
+ "recomendaciones": [
+  "Realizar un estudio para la adecuación de las instalaciones de la estación de Sant Vicenç de Calders que garantice el acceso a personas de movilidad reducida a los distintos andenes sin necesidad de utilizar el paso entre andenes.",
+  "Señalizar el paso entre andenes con cartelones que prohíban el acceso a personas no autorizadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

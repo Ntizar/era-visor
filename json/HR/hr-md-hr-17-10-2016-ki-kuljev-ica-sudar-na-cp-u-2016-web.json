@@ -1,0 +1,46 @@
+{
+ "id": "hr-md-hr-17-10-2016-ki-kuljev-ica-sudar-na-cp-u-2016-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2016/HR 17.10.2016 KI KuljevÄ_ica sudar na Å½CP-u 2016 web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-29",
+ "titulo": "Colisión de una máquina de mantenimiento de vía (TMD) con un vehículo de pasajeros en el cruce a nivel Kuljevčica, Croacia",
+ "fecha_suceso": "2016-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kuljevčica",
+  "provincia": null,
+  "pk": "314,193",
+  "linea": "L201 Varaždin – Golubovec",
+  "texto": "Paso a nivel (ŽCP) de Kuljevčica, tramo Golubovec – Kuljevčica, sentido Golubovec hacia Varaždin"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Obras de Vía d.o.o."
+ ],
+ "resumen": "El 17 de octubre de 2016, una máquina de mantenimiento de vía (TMD) serie 9111-562 que circulaba desde la estación de Golubovec hacia Varaždin por la línea L201 colisionó con un vehículo particular en el paso a nivel de Kuljevčica a las 8:17 horas. El vehículo particular se adelantó bajo el TMD sin detenerse, siendo empujado unos 37 metros por el TMD hasta terminar en el campo adyacente, quedando completamente destruido. El conductor del vehículo sufrió lesiones graves y el TMD descarriló tras el impacto. El TMD no había emitido la señal acústica de advertencia «Atención» al aproximarse al paso a nivel, como exigía la normativa.",
+ "causa_directa": "La salida del vehículo particular al paso a nivel (ŽCP) inmediatamente antes de la llegada del TMD al mismo, sin detenerse.",
+ "causas_sistemicas": "El TMD no emitió la señal sonora «Atención» al aproximarse al paso a nivel ni la repitió; la circulación del TMD se realizó en un horario en el que no circulan las líneas ferroviarias regulares habituales; deficientes procesos de control de los procesos de trabajo del conductor del TMD; falta de formación específica del conductor para el tramo de línea L201; deficiente sistema de gestión de registros de formación y capacitación del conductor del TMD en función del tramo de vía y de la serie del material rodante en la empresa Obras de Vía d.o.o.",
+ "recomendaciones": [
+  "AIN/06 SR 5/2017: La empresa empleadora del conductor del TMD debería definir en su SSG los procedimientos mediante los cuales tendría una visión exacta de las cualificaciones profesionales del personal de máquinas en función de la serie del material rodante y del tramo de vía. Destinatario: Agencia de Seguridad del Tráfico Ferroviario.",
+  "AIN/06 SR 6/2017: Las empresas que poseen vehículos de tracción que circulan por la infraestructura bajo la competencia de HŽ Infrastruktura d.o.o. deberían prestar mayor atención, durante la formación periódica y extraordinaria del personal de máquinas, a los procedimientos prescritos para el personal de máquinas al aproximarse a los pasos a nivel ferroviarios-carreteros. Destinatario: Agencia de Seguridad del Tráfico Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2280802,
+ "lng": 16.0937088,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kuljevčica",
+ "estacion": "Kuljevčica"
+}

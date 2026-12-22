@@ -1,0 +1,41 @@
+{
+ "id": "uk-3287",
+ "pais": "GB",
+ "erail_id": "UK-3287",
+ "md_es": "md-es/UK/2014/UK 22.01.2014 Newark.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2015",
+ "titulo": "Arrollamiento mortal de un trabajador de vía (vigía) cerca de la estación de Newark North Gate",
+ "fecha_suceso": "2014-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Newark North Gate",
+  "provincia": null,
+  "pk": null,
+  "linea": "East Coast main line (ECML)",
+  "texto": "Unos 70 metros al sur de las rampas de los andenes de Newark North Gate, en Newark South Junction; segundo enlace entre las agujas 2181A y 2181B, desde la vía principal de subida al Bucle de Pasajeros de bajada/subida. Estación situada a 120 millas 8 cadenas de Londres Kings Cross."
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "Sobre las 11:34 del 22 de enero de 2014, un trabajador de vía que actuaba como vigía fue atropellado por el tren de pasajeros 1B82 (servicio de las 10:08 de Londres Kings Cross a Newark North Gate) cuando este se aproximaba a la estación para finalizar en el andén 3. Formaba parte de un equipo de tres personas que realizaba una inspección ultrasónica rutinaria de dos conjuntos de agujas en Newark South Junction, con las vías abiertas al tráfico bajo un sistema seguro de trabajo preplanificado. Al sonar el silbato del tren, el vigía y el operador reconocieron el aviso y se desplazaron al apartadero «Barrow Road», designado como posición de seguridad por el COSS. Unos 12 segundos después, el vigía abandonó esa posición y entró en el segundo enlace, muy probablemente para comprobar si se aproximaban trenes en sentido contrario tras suponer que el tren iba directamente al andén 1. El tren frenó y tocó un segundo silbato, pero el vigía no miró hacia él hasta que fue demasiado tarde; sufrió lesiones graves y falleció en el hospital el 31 de enero de 2014.",
+ "causa_directa": "El vigía abandonó la posición de seguridad designada y se situó en la trayectoria del tren que se aproximaba por el segundo enlace, al creer erróneamente que el tren se dirigía directamente al andén 1, y no reaccionó a tiempo a los avisos acústicos del tren.",
+ "causas_sistemicas": "Deficiente disciplina y vigilancia en la seguridad del emplazamiento, especialmente en equipos que realizan tareas rutinarias y familiarizadas; aplicación inadecuada de los procedimientos de Network Rail para planificar sistemas seguros de trabajo, de modo que el método elegido no minimizaba el riesgo en la mayor medida razonablemente practicable (el trabajo con vigía es el último recurso de la jerarquía); e implementación insuficiente del proceso de garantía de competencias (AiTL) por falta de formación y de tiempo de trabajo de los mandos de primera línea.",
+ "recomendaciones": [
+  "A Network Rail: mejorar la disciplina y la vigilancia en la seguridad del lugar de trabajo, especialmente para equipos que realizan trabajos rutinarios con los que están familiarizados.",
+  "A Network Rail: mejorar la implementación de los procedimientos de planificación de sistemas seguros de trabajo, de modo que el método de trabajo elegido minimice el riesgo para los trabajadores de vía en la mayor medida razonablemente practicable.",
+  "Punto de aprendizaje: mejorar la implementación del proceso de garantía de competencias de Network Rail mediante formación y tiempo de trabajo suficiente para que los mandos de primera línea apliquen los procedimientos asociados según lo previsto."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones se dirigen formalmente a la Oficina de Regulación Ferroviaria (Office of Rail Regulation) para asegurar su consideración y seguimiento conforme al Reglamento de 2005. El informe cita numerosas investigaciones previas de la RAIB sobre atropellos de trabajadores de vía.",
+ "fecha": "2014-01-22",
+ "titulo_erail": "Accident to persons caused by RS in motion, 1/22/2014, Newark North Gate (United Kingdom)",
+ "ubicacion_erail": "Newark North Gate",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

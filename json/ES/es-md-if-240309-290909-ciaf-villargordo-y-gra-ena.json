@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-240309-290909-ciaf-villargordo-y-gra-ena",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-240309-290909-CIAF_VILLARGORDO Y GRAÑENA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0018/2009",
+ "titulo": "Arrollamiento de un vehículo en paso a nivel clase A entre Villargordo y Grañena (Jaén)",
+ "fecha_suceso": "2009-03-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Jaén",
+  "pk": "137,803",
+  "linea": "402 Espeluy Aguja Km. 340.1 - Jaén",
+  "texto": "Paso a nivel clase A en P.K. 137,803, entre los apeaderos de Villargordo y Grañena, tramo Mengíbar-Artichuela Jaén, sentido Jaén"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 24 de marzo de 2009 a las 22:25 h, el tren de viajeros 18032 de Renfe Operadora, circulando en sentido Jaén, arrolló a una furgoneta Ford Tourneo que invadió el paso a nivel clase A situado en el P.K. 137,803 entre los apeaderos de Villargordo y Grañena. El conductor y único ocupante del vehículo falleció como consecuencia del arrollamiento. El maquinista hizo uso del silbato y del freno de emergencia, pero no pudo evitar el impacto. El tren circulaba por debajo de la velocidad máxima permitida y todos los sistemas de seguridad funcionaban correctamente.",
+ "causa_directa": "El vehículo invade el paso a nivel en el momento en que el tren 18032 circulaba por él, no pudiendo el maquinista evitar el arrollamiento pese a utilizar el silbato y el freno de emergencia.",
+ "causas_sistemicas": "La señalización del camino de acceso al paso a nivel es incompleta: faltan las señales P-8 y P-11 previstas reglamentariamente, así como la placa complementaria de distancia, debido a la corta longitud del camino desde la carretera N-323-A.",
+ "recomendaciones": [
+  "Se recomienda que se mejore el acceso al paso a nivel y se instale la señalización prevista en el apartado 2.1.2. del artículo 9 de la Orden de 2 agosto de 2001 en materia de supresión y protección de pasos a nivel. Destinatario: titular del camino (Ayuntamiento de Jaén)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "hu-4940",
+ "pais": "HU",
+ "erail_id": "HU-4940",
+ "md_es": "md-es/HU/2015/HU 09.11.2015 2015-1187-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1187-5",
+ "titulo": "Colisión de tranvía en servicio de pruebas con tranvía estacionado en Hengermalom út, Budapest",
+ "fecha_suceso": "2015-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea de tranvía 1 (Bécsi út/Vörösvári út – Etele út/Fehérvári út)",
+  "texto": "Hengermalom út, distrito XI de Budapest, sección en curva antes de la estación terminal Etele út/Fehérvári út"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Budapesti Közlekedési Központ Zrt.",
+  "CAF"
+ ],
+ "resumen": "El 9 de noviembre de 2015, un tranvía CAF Urbos 3/9 nuevo circulando en servicio de pruebas en la línea de tranvía 1 de Budapest chocó a unos 5-6 km/h con un tranvía detenido en la vía en Hengermalom út. El conductor intentó frenar pero el modo de frenado empleado resultó ineficaz y tampoco el frenado de emergencia logró detenerlo a tiempo. No hubo lesiones personales, solo daños menores en los vehículos. La investigación determinó que concurrieron varios factores: exceso de velocidad, inoperatividad del freno de riel desde la cabina C1 por un fusible desconectado, y vía engrasada que provocó derrapaje de ruedas.",
+ "causa_directa": "El vehículo circulaba ligeramente por encima de la velocidad autorizada en una sección en curva, el equipo de frenado de riel desde la cabina C1 no funcionaba porque el fusible termomagnético común estaba desconectado durante toda la prueba, y la vía estaba engrasada lo que provocó derrapaje de las ruedas al frenar.",
+ "causas_sistemicas": "La conexión común del interruptor automático del freno de riel y su circuito de control en las unidades C1 y C2 supuso un riesgo de pérdida total de frenado de riel ante un único fallo. La inoperatividad del freno de riel no fue detectada durante la recepción técnica del vehículo. El mensaje de fallo mostrado al conductor era ambiguo y de categoría C, sin activar ninguna limitación de velocidad. Existía una barrera lingüística entre ingenieros de pruebas y conductor sin medidas para superarla. No había disposiciones específicas sobre experiencia mínima ni edad para conductores asignados a vehículos de nuevo tipo.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El Vb no emitió recomendación de seguridad formal dado que los interesados ya habían adoptado medidas correctivas tras el suceso: modificación de software para impedir la puesta en marcha con el automático del freno de riel desconectado, limitación de velocidad a 20 km/h ante dicho fallo, y separación de los circuitos del freno de riel y su control en automáticos propios.",
+ "fecha": "2015-11-09",
+ "titulo_erail": "Trains collision, 09-11-15, Budapest, Hengermalom str. (Hungary)",
+ "ubicacion_erail": "Budapest, Hengermalom str.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

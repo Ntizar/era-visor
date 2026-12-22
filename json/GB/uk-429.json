@@ -1,0 +1,49 @@
+{
+ "id": "uk-429",
+ "pais": "GB",
+ "erail_id": "UK-429",
+ "md_es": "md-es/UK/2008/090120_R012009_West_Lodge_22012008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2009",
+ "titulo": "Accidente mortal en el paso a nivel de West Lodge, Haltwhistle, 22 de enero de 2008",
+ "fecha_suceso": "2008-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Carlisle – Newcastle upon Tyne",
+  "texto": "Paso a nivel gestionado por el usuario de West Lodge, Haltwhistle, vía ascendente (up) hacia Newcastle upon Tyne"
+ },
+ "entidades": [
+  "English, Welsh & Scottish Railway (EWS)",
+  "Network Rail",
+  "K&G Fuels"
+ ],
+ "resumen": "Un tren de mercancías atropelló y mató a un joven de 17 años que cruzaba el paso a nivel gestionado por el usuario de West Lodge, Haltwhistle, sin ser consciente del tren que se aproximaba. El suceso ocurrió a las 17:13 horas del 22 de enero de 2008, en condiciones de oscuridad, lluvia y aguanieve. El joven era empleado de K&G Fuels y realizaba entregas de carbón en la zona. La investigación identificó que la distancia de visibilidad y el tiempo de aviso desde el lado de West Lodge eran inferiores a los requeridos, y que factores como la oscuridad, el ruido del tráfico y el viento impidieron que la persona percibiera la llegada del tren.",
+ "causa_directa": "La persona caminó sobre la vía cuando el tren se aproximaba, sin ser consciente del mismo.",
+ "causas_sistemicas": "Los sistemas de gestión de Network Rail no recogían los hallazgos de las inspecciones y evaluaciones locales ni actuaban para reducir los riesgos identificados. Los métodos de inspección y evaluación de pasos a nivel de Network Rail no consideraban las condiciones ambientales previsibles (oscuridad, ruido del tráfico, viento), lo que resultaba en que los usuarios no pudieran reconocer los focos del tren entre los de los vehículos viajeros ni oír sus sonidos.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe adoptar las disposiciones adecuadas para el uso peatonal seguro del paso a nivel de West Lodge, prestando especial atención al uso en la oscuridad: visibilidad de las características relevantes del paso a nivel, legibilidad de las señales de advertencia y legibilidad de las instrucciones para el uso del teléfono.",
+  "Recomendación 2: Network Rail debe identificar todos los pasos a nivel de sendero que no ofrezcan disposiciones adecuadas para proteger a los usuarios, y elaborar e implantar un programa priorizado para mejorarlos.",
+  "Recomendación 3: Network Rail debe revisar sus sistemas de gestión para que los resultados de las inspecciones y evaluaciones de los pasos a nivel sean reconocidos, priorizados y tenidos en cuenta, a fin de adoptar disposiciones que protejan adecuadamente a los usuarios.",
+  "Recomendación 4: Network Rail debe revisar sus métodos de inspección y evaluación de los pasos a nivel para confirmar que las disposiciones para proteger a los usuarios se mantienen adecuadas en todas las condiciones normales y previsibles de explotación, y que tienen en cuenta la movilidad de los usuarios probables."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-01-22",
+ "titulo_erail": "Level crossing accident, 22/01/2008, West Lodge level crossing, near Haltwhistle, Northumberland (United Kingdom)",
+ "ubicacion_erail": "West Lodge level crossing, near Haltwhistle, Northumberland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9679903,
+ "lng": -2.4627642,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Haltwhistle",
+ "estacion": "Haltwhistle"
+}

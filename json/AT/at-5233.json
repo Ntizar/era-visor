@@ -1,0 +1,42 @@
+{
+ "id": "at-5233",
+ "pais": "AT",
+ "erail_id": "AT-5233",
+ "md_es": "md-es/AT/2017/AT-5233-2021-0.110.589-1-A_-_Versand_UB_02.03.2021_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0.110.589",
+ "titulo": "Lesiones de personas causadas por vehículos ferroviarios en la estación de Kirchstetten (enero y marzo de 2017)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Kirchstetten",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Kirchstetten"
+ },
+ "entidades": [
+  "BMK - Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie"
+ ],
+ "resumen": "Suceso de lesiones de personas causado por vehículos ferroviarios en la estación de Kirchstetten, ocurrido el 12 de enero y el 3 de marzo de 2017. El Organismo Federal de Investigación de Seguridad de Austria llevó a cabo una investigación de seguridad conforme a la UUG 2005. Se emitió un informe de investigación definitivo que fue remitido a la Agencia de la Unión Europea para los Ferrocarriles.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "El texto del informe solo contiene la carta de remisión del informe de investigación definitivo; el contenido detallado del suceso no está incluido en el documento proporcionado.",
+ "fecha": "2017-01-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12-01-17, Kirchstetten (Austria)",
+ "ubicacion_erail": "Kirchstetten",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.190246,
+ "lng": 15.8216213,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kirchstetten",
+ "estacion": "Kirchstetten"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "uk-3251",
+ "pais": "GB",
+ "erail_id": "UK-3251",
+ "md_es": "md-es/UK/2013/23_2014_Denmark_Hill_Station 01.08.2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "23/2014",
+ "titulo": "Desprendimiento de revestimiento de hormigón de un puente sobre el andén 1 de la estación de Denmark Hill, Londres",
+ "fecha_suceso": "2013-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Denmark Hill",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Atlantic Lines",
+  "texto": "Puente que transporta Windsor Walk y los edificios de la estación sobre las vías; viga de borde de Windsor Walk sobre las Atlantic Lines, con caída de escombros en el andén 1 (junto a la Atlantic Line de subida)"
+ },
+ "entidades": [
+  "Network Rail",
+  "B & M McHugh Limited"
+ ],
+ "resumen": "Hacia las 16:00 horas del 1 de agosto de 2013 se desprendió parte del revestimiento de hormigón del puente que cruza la estación de Denmark Hill (Londres) y la mayor parte de los escombros cayó sobre el andén 1. Dos conductores de tren comunicaron el hecho al señalizador y se cerraron una y posteriormente otra vía para realizar reparaciones de emergencia. Nadie resultó alcanzado ni se produjeron daños en los trenes, pero los servicios quedaron interrumpidos hasta las 02:48 hrs del día siguiente. El revestimiento se había añadido a la estructura hacia 1910 y cayó por el deterioro gradual de sus sistemas de fijación, defecto comunicado a Network Rail durante al menos cuatro años sin que se adoptaran medidas eficaces.",
+ "causa_directa": "Fallo de los componentes de hormigón y acero del revestimiento de la viga metálica, deteriorados hasta el punto de que una sección de hormigón armado se desprendió y cayó sobre el andén inferior. Ni Network Rail ni su contratista de obras menores adoptaron medidas eficaces para evitar el fallo pese a que los inspectores habían identificado el deterioro.",
+ "causas_sistemicas": "No se tomaron acciones inmediatas pese a los informes repetidos que señalaban la necesidad de actuación urgente; faltaba información clave en la base de datos de gestión de activos CARRS o se introducía con gran demora; comunicación ineficaz entre los equipos de gestión de activos y de ejecución de obras y sus sistemas informáticos; especificación imprecisa del alcance y métodos de trabajo y personal no siempre competente para elegir el mejor método; ausencia de un proceso adecuado para confirmar que las obras se ejecutaron según lo previsto; falta de reconocimiento de la importancia de defectos repetidos del mismo tipo en el mismo lugar; alta carga de trabajo como posible explicación de algunas deficiencias. Como observación, intervalos excesivos entre exámenes y demora indebida en el procesamiento de los informes de examen (no causal).",
+ "recomendaciones": [
+  "Network Rail: revisar los medios por los que los defectos detectados en los exámenes de estructuras son evaluados por los gestores de activos y se ponen en marcha las reparaciones, e implantar las mejoras necesarias, considerando como mínimo: a) mejorar la integración de los sistemas de gestión de activos y de ejecución de obras (tecnología y/o mejores arreglos de gestión); b) las formas de encargar trabajos a los contratistas, especialmente los que dependen de la aplicación de juicio, y el grado de supervisión requerido; c) la solidez de los procesos para confirmar que los trabajos con impacto en la seguridad se completaron según lo previsto; d) el proceso para evaluar las implicaciones de defectos repetidos o similares en el mismo lugar. Dirigida también a la Oficina de Regulación Ferroviaria (ORR) para su seguimiento.",
+  "Punto de aprendizaje para el sector ferroviario: los gestores de activos de estructuras deben registrar rigurosamente todos los defectos observados por los inspectores; crear un nuevo registro del mismo defecto, aunque duplique una entrada anterior, puede ser vital para comprender y gestionar el riesgo de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe hace referencia a recomendaciones anteriores relevantes: recomendación 4 del informe 13/2013 (Balcombe Tunnel) y recomendación 2 del informe 17/2011 (Dryclough Junction), esta última también objeto de un Aviso de Mejora de la ORR (I/303293339/JPMcG). Acciones ya adoptadas: retirada del hormigón bajo la viga de borde de Windsor Walk y otras zonas del puente, programa nacional de revisión/reparación de estructuras con revestimiento similar, revisión nacional de recursos de gestión de activos y revisión de fotografías de trabajos declarados completados en la ruta Sudeste. El puente se cerró al tráfico rodado en agosto de 2014 por una razón no relacionada con los defectos del revestimiento.",
+ "fecha": "2013-08-01",
+ "titulo_erail": "Other, 01/08/2013, Denmark Hill station (United Kingdom)",
+ "ubicacion_erail": "Denmark Hill station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4684462,
+ "lng": -0.088564,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Denmark Hill",
+ "estacion": "Denmark Hill"
+}

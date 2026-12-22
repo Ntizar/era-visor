@@ -1,0 +1,42 @@
+{
+ "id": "hu-6025",
+ "pais": "HU",
+ "erail_id": "HU-6025",
+ "md_es": "md-es/HU/2019/HU-6025 - 2019-0775-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0775-5",
+ "titulo": "Descarrilamiento de tren de pasajeros en vía estrecha en Csillebérc (Hungría)",
+ "fecha_suceso": "2019-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Csillebérc",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Curva de radio 100 m a aproximadamente 39 m de la estación de Csillebérc, sentido ascendente"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt."
+ ],
+ "resumen": "El 16 de julio de 2019, el tren de pasajeros número 30125 descarriló tras salir de la estación de Csillebérc en una línea de vía estrecha húngara. La rueda delantera derecha del bogie trasero de la locomotora 002 se elevó sobre la cabeza del raíl y descendarriló a unos 5 metros de la salida, deteniéndose el tren a los 39 metros. No hubo fallecidos ni heridos graves. Se identificó una interacción desfavorable entre el estado de la vía y las características de oscilación de la locomotora como causa directa.",
+ "causa_directa": "La interacción desfavorable entre la vía férrea (exageración inferior a la prescrita y fluctuante) y la locomotora 002 n.º de matrícula, que presenta mayores aceleraciones y oscilaciones laterales que otras unidades de la misma serie.",
+ "causas_sistemicas": "La locomotora 002 entra en oscilación de forma anómala respecto a otras unidades; el velocímetro Teloc es inexacto (~12% de infrarregistro), provocando velocidades reales superiores a las indicadas al maquinista; la exageración de la vía es inferior a la prescrita y fluctúa más de lo permitido; las normas de construcción y mantenimiento de la vía están obsoletas (basadas en normas de hace 54 años).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El KBSZ concluyó que no era necesaria la emisión de recomendaciones de seguridad dado que las medidas adoptadas por el explotador (instalación de amortiguadores en la suspensión por rodamientos de las locomotoras Mk45) pueden evitar estos casos con alta probabilidad. La corrección de la inexactitud del velocímetro queda pendiente por hallarse la locomotora en reparación.",
+ "fecha": "2019-07-16",
+ "titulo_erail": "Train derailment, 16-07-19, Csillebérc (Hungary)",
+ "ubicacion_erail": "Csillebérc",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4981149,
+ "lng": 18.9614099,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Csillebérc",
+ "estacion": "Csillebérc"
+}

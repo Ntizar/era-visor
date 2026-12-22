@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-300407-190907-toc-n-montefr-o",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_300407_190907_Tocón - Montefrío.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0026/2007",
+ "titulo": "Arrollamiento de persona en bicicleta en la estación de Tocón - Montefrío (Granada)",
+ "fecha_suceso": "2007-04-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Tocón - Montefrío",
+  "provincia": "Granada",
+  "pk": "88,612",
+  "linea": "Línea 426 Granada – Fuente de Piedra",
+  "texto": "Paso entarimado entre andenes existente en el extremo de la estación de Tocón – Montefrío en el lado Fuente Piedra"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "Una persona resultó arrollada y fallecida al cruzar en bicicleta el paso entarimado entre andenes de la estación de Tocón - Montefrío, en el pk 88,612 de la Línea 426 Granada – Fuente de Piedra. El tren de Media Distancia 3927 de Renfe, que circulaba a 133 km/h (inferior a los 140 km/h autorizados), no paraba en dicha estación. El maquinista accionó repetidamente el silbato y el freno de emergencia, pero no pudo evitar el arrollamiento. La víctima llevaba auriculares e hizo caso omiso de las advertencias del maquinista y del Jefe de Circulación.",
+ "causa_directa": "Imprudencia de la persona arrollada que cruzó las vías subido en bicicleta por un paso entarimado entre andenes no autorizado, sin prestar atención al paso del tren, haciendo caso omiso de las advertencias del maquinista y del Jefe de Circulación.",
+ "causas_sistemicas": "Uso indebido del paso entarimado entre andenes para cruzar las vías, en lugar de utilizar uno de los dos pasos superiores existentes próximos a la estación.",
+ "recomendaciones": [
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar las vías del ferrocarril.",
+  "Tener en consideración la posible eliminación del paso entarimado entre andenes existente en la estación de Tocón - Montefrío, manteniéndose solo en el caso de ser estrictamente necesario.",
+  "En caso de no poder eliminarse el paso, estudiar la posibilidad de dotar este tipo de pasos con señalización luminosa y acústica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

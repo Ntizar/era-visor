@@ -1,0 +1,51 @@
+{
+ "id": "pl-md-poledno-cz4-15112007",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2007/Poledno-cz4-15112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros 57102 y vehículo rodado en paso a nivel km 405,859 línea 131 Chorzów Batory–Tczew",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Parlin",
+  "provincia": null,
+  "pk": "405,859",
+  "linea": "131 Chorzów Batory — Tczew",
+  "texto": "Paso a nivel de categoría «C» en el PK 405,859, vía número 2, sentido desde Terespol Pomorski hacia Parlin"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKBWK"
+ ],
+ "resumen": "Un vehículo rodado cruzó indebidamente el paso a nivel de categoría «C» en el PK 405,859 de la línea 131, con la señalización SPA-2A funcionando correctamente (luces rojas intermitentes y gong), colisionando con el tren de pasajeros rápido 57102 que circulaba a 109 km/h. El conductor del vehículo no observó las señales viales S1 y S2, apoyándose únicamente en el sonido del gong. La comisión determinó que la señalización ferroviaria funcionaba correctamente y clasificó el suceso como accidente de categoría A20.",
+ "causa_directa": "La entrada en el paso a nivel de categoría «C», con la señalización funcionando correctamente, de un vehículo rodado bajo el tren de pasajeros rápido 57102 que circulaba por la vía número 2 con dirección desde la estación Terespol Pomorski.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "PKP PLK S.A. división de Bydgoszcz: elaborar boletín informativo sobre el accidente A20 y remitirlo a divisiones interesadas, operadores ferroviarios y PKBWK.",
+  "PKP PLK S.A. división de Bydgoszcz: ejecutar la reclasificación del paso a nivel de «C» a «B» antes del 30.06.2009.",
+  "Divisiones de Líneas Ferroviarias de PKP PLK S.A.: solicitar controles continuos de cumplimiento de normas de circulación en pasos a nivel a Comisarías de Policía y SOK.",
+  "Divisiones de Líneas Ferroviarias de PKP PLK S.A.: solicitar a centros de formación de conductores que incluyan normas de comportamiento en pasos a nivel en la enseñanza práctica.",
+  "Presidente de PKBWK: organizar reunión con Policía y PKP PLK S.A. para mejorar seguridad en pasos a nivel.",
+  "Presidente de PKBWK: solicitar al Ministro modificaciones en la normativa de formación de conductores para incluir obligatoriamente el cruce de pasos a nivel ferroviarios en cursos y examen de conducir.",
+  "PKP PLK S.A.: continuar campaña «paso a nivel seguro» dirigida a conductores, personal de pasos a nivel y medios de comunicación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El producto del tráfico se calculó erróneamente en 2004 usando datos de intensidad media de carreteras provinciales paralelas en lugar del tráfico real en el paso a nivel, lo que elevaba innecesariamente la categoría. Tras el accidente se midió la intensidad real (601 vehículos/día) y se reafirmó la solicitud de reclasificación a categoría «B».",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3705998,
+ "lng": 18.2691021,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Parlin",
+ "estacion": "Parlin"
+}

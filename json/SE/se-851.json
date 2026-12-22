@@ -1,0 +1,50 @@
+{
+ "id": "se-851",
+ "pais": "SE",
+ "erail_id": "SE-851",
+ "md_es": "md-es/SE/2010/Report-extract_01022010-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2011:03",
+ "titulo": "Trabajador de vía atropellado por un tren durante la limpieza de nieve en puntos de aguja en Linghem, condado de E",
+ "fecha_suceso": "2010-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Linghem",
+  "provincia": "condado de E",
+  "pk": null,
+  "linea": "tramo de vía doble entre Linghem y Gistad",
+  "texto": "puntos de aguja 131 y 132, estación de Linghem"
+ },
+ "entidades": [
+  "Strukton Rail AB",
+  "Administración Nacional de Ferrocarriles"
+ ],
+ "resumen": "El 1 de febrero de 2010, un trabajador que realizaba la limpieza de nieve y hielo de los puntos de aguja 131 y 132 en Linghem fue atropellado y fallecido por un tren. El equipo de dos personas trabajó sin cerrar la vía ni contar con una protección formal, basándose en un acuerdo informal para que uno hiciera de centinela mientras el otro trabajaba. Cuando uno de los trabajadores comenzó a calentar puntales del punto de aguja suponiendo que su compañero vigilaba la aproximación de trenes, este último fue alcanzado por el tren.",
+ "causa_directa": "No había un protector y controlador de la seguridad del sitio formalmente designado que pudiera realizar una evaluación de riesgos del trabajo y establecer una protección adecuada.",
+ "causas_sistemicas": "Deficiencias en la gobernanza, la gestión y el seguimiento de la protección de los trabajos en vía. Deficiencias en la Administración Nacional de Ferrocarriles y en Strukton Rail AB que implicaron no darse cuenta de que se estaban realizando trabajos con una protección no permitida según las normas vigentes. A pesar de que las deficiencias eran conocidas, no se tomaron medidas.",
+ "recomendaciones": [
+  "Que la Agencia de Transporte, junto con la Autoridad de Seguridad y Salud en el Trabajo, tome las medidas necesarias para garantizar que los trabajos en vía se realicen con un nivel de seguridad adecuado (RJ 2011:03 R1).",
+  "Que la Agencia de Transporte examine los factores que pueden reducir la presión temporal que lleva al uso de prácticas no autorizadas (RJ 2011:03 R2).",
+  "Que la Agencia de Transporte, a través de su supervisión, verifique que los sistemas de gestión de la seguridad de las empresas capturen las desviaciones operativas (RJ 2011:03 R3).",
+  "Que la Agencia de Transporte utilice los informes de incidentes como base sistemática para tomar medidas inmediatas con el fin de prevenir accidentes e incidentes (RJ 2011:03 R4).",
+  "Que la Autoridad de Seguridad y Salud en el Trabajo, junto con la Agencia de Transporte, tome las medidas necesarias para garantizar que los trabajos en vía se realicen con un nivel de seguridad adecuado (RJ 2011:03 R5).",
+  "Que la Autoridad de Seguridad y Salud en el Trabajo, a través de su supervisión, verifique que el trabajo sistemático de las empresas en materia de seguridad y salud capture las desviaciones operativas (RJ 2011:03 R6)."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-02-01",
+ "titulo_erail": "Accident to persons caused by RS in motion, 2010-02-01, Linghem station, on the main line between Linköping and Norrköping (Sweden)",
+ "ubicacion_erail": "Linghem station, on the main line between Linköping and Norrköping",
+ "n_recomendaciones_erail": 12,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.4363826,
+ "lng": 15.7856811,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Linghem",
+ "estacion": "Linghem"
+}

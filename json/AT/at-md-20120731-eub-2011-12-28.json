@@ -1,0 +1,43 @@
+{
+ "id": "at-md-20120731-eub-2011-12-28",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/20120731_EUB_2011-12-28.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.279-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión entre el tren Z 72183 y un turismo en paso a nivel no protegido técnicamente entre Wieselburg a.d. Erlauf y Purgstall",
+ "fecha_suceso": "2011-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Wieselburg an der Erlauf",
+  "provincia": "Baja Austria",
+  "pk": "15,547",
+  "linea": "Pöchlarn – Kienberg-Gaming (Línea 15501)",
+  "texto": "Paso a nivel en el PK 15,547 entre las estaciones de Wieselburg an der Erlauf y Purgstall, vía única no electrificada"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB-Infrastruktur AG",
+  "Rail Cargo Austria AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 28 de diciembre de 2011 a las 10:17 se produjo una colisión entre el tren de mercancías Z 72183 y un turismo en un paso a nivel no protegido técnicamente en el PK 15,547 entre las estaciones de Wieselburg an der Erlauf y Purgstall. El conductor del turismo intentó cruzar el paso a nivel sin prestar atención al tren que se aproximaba, pese a las señales acústicas emitidas por la composición. A pesar del frenado de emergencia iniciado por el maquinista a unos 46 km/h, no fue posible evitar la colisión. El turismo resultó destruido y su conductor gravemente herido; el maquinista quedó ileso.",
+ "causa_directa": "Incumplimiento de las disposiciones de la EKVO por parte del conductor del turismo, que no observó las señales de prioridad ni prestó atención al tren Z 72183 al circular por un paso a nivel protegido mediante cruces de San Andrés y emisión de señales acústicas desde el vehículo ferroviario.",
+ "causas_sistemicas": "La resolución administrativa del paso a nivel data de 1967 y es posible que no todas las señales de tráfico y marcas viales prescritas estén correctamente colocadas, lo que podría haber contribuido a la falta de percepción del riesgo por parte del conductor del turismo.",
+ "recomendaciones": [
+  "Revisión de la EK en colaboración con el IM y el responsable de carreteras para garantizar que estén colocadas todas las señales de tráfico y marcas viales prescritas en la resolución. Dirigida al Gobernador del Estado de Baja Austria.",
+  "Revisar si en la hoja de recorrido del tren para el modelo de horario 153 pueden integrarse los datos de cabecera y los datos relevantes de las columnas 2 y 3 del modelo de horario 153, para resumir en un único documento dos documentos escritos disponibles para el Tfz. Dirigida al IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

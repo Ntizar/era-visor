@@ -1,0 +1,46 @@
+{
+ "id": "pl-md-pl-10760-report-pkbwk-03-2026-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2025/pl-10760 - report pkbwk 03 2026_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 03/2026",
+ "titulo": "Robo de línea de contacto aérea y objeto en vía en la línea 7 Warszawa Wschodnia Pasażerska – Dorohusk, tronco Zarzeka–Puławy Azoty",
+ "fecha_suceso": "2025-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "112.887 y 115.507",
+  "linea": "n.º 7 Warszawa Wschodnia Pasażerska – Dorohusk, tronco principal Zarzeka–Puławy Azoty",
+  "texto": "Vía n.º 1, pk 112.887 (colisión con hilo de contacto hundido a las 20:02) y vía n.º 1, pk 115.507 (objeto metálico en el raíl derecho a las 23:53)"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP PLK S.A. Planta de Línea Ferroviaria de Lublin",
+  "PGE Energetyka Kolejowa S.A. Zakład Mazowiecki",
+  "PKP Intercity S.A.",
+  "SOK (Straż Ochrony Kolei)"
+ ],
+ "resumen": "El 16 de noviembre de 2025 ocurrieron dos incidentes en la línea ferroviaria n.º 7, tronco Zarzeka–Puławy Azoty, en el ámbito del gestor de infraestructura PKP PLK S.A., Planta de Línea Ferroviaria de Lublin. En el primero, terceras personas cortaron secciones de 60 m del hilo de contacto DJP en las vías n.º 1 y 2; el tren MPE 83100/1 circulando por la vía n.º 1 a 159 km/h colisionó con el hilo de contacto hundido en el pk 112.887 a las 20:02. En el segundo incidente, terceras personas colocaron una placa metálica en el raíl derecho de la vía n.º 1 en el pk 115.507, que fue detectada a las 23:53. El material rodante y la infraestructura se encontraban en buen estado; ambos sucesos fueron causados por la interferencia de terceras personas.",
+ "causa_directa": "Primer suceso: entrada del tren en una sección donde la línea aérea había sido dañada y hundida como resultado del robo de secciones del hilo de contacto DJP por terceras personas. Segundo suceso: colocación por terceras personas de una placa metálica en el raíl derecho de la vía n.º 1 en el pk 115.507.",
+ "causas_sistemicas": "Interferencia de terceras personas (robos, vandalismo, hooliganismo y actos terroristas) contra elementos de la infraestructura ferroviaria. No se estaban utilizando sistemas antirrobo modernos para la línea de contacto aérea ferroviaria.",
+ "recomendaciones": [
+  "PKP Polskie Linie Kolejowe S.A. preparará un programa para la implantación de sistemas antirrobo modernos para la línea de contacto aérea en líneas ferroviarias de importancia nacional (sistemas electrónicos, protecciones estructurales, acciones organizativas).",
+  "PKP Polskie Linie Kolejowe S.A., en cooperación con la Guardia de Seguridad Ferroviaria y otros organismos competentes, adoptará acciones para aumentar el nivel de vigilancia en líneas seleccionadas de importancia nacional mediante intensificación de patrullas a pie y motorizadas.",
+  "PKP Polskie Linie Kolejowe S.A. implantará sistemas antirrobo modernos para la red de líneas de contacto aérea como parte de la construcción de nuevas líneas y modernización de existentes.",
+  "PKP Polskie Linie Kolejowe S.A. abordará cuestiones relativas a la protección de la infraestructura ferroviaria contra robos y actividad terrorista como parte de la formación y reuniones periódicas informativas para su personal."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-11-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

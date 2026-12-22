@@ -1,0 +1,41 @@
+{
+ "id": "no-md-2007-10-dover-dombas-260706",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/2007-10 Dover-Dombas-260706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/10",
+ "titulo": "Descarrilamiento de tren de mercancías entre Dovre y Dombås, línea Eidsvoll-Dombås, Noruega",
+ "fecha_suceso": "2006-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "339.700",
+  "linea": "Eidsvoll-Dombås",
+  "texto": "Entre las estaciones de Dovre y Dombås, pk 339.700, curva horizontal a la derecha con radio de 685 m y pendiente de 14.5–16‰, sentido Trondheim–Alnabru"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Administración Nacional Ferroviaria Noruega"
+ ],
+ "resumen": "El 26 de julio de 2006, los 7 vagones delanteros del tren de mercancías n.º 5718 descarrilaron entre Dovre y Dombås en la línea Eidsvoll-Dombås, a unos 83 km/h. El descarrilamiento se produjo tras unas obras de reparación de un pandeo comunicadas cinco días antes, que no cumplieron la normativa vigente. No hubo lesiones personales, pero se destruyeron varias mastilas de hilo de contacto, raíles y aproximadamente 500 traviesas de hormigón.",
+ "causa_directa": "Pandeo de la vía justo al sur del puente en el km 339.87, directamente relacionado con las obras de reparación del 23-24 de julio: no se cortó la vía para permitir la expansión térmica, la resistencia lateral se debilitó por las maniobras y apisonado, y se levantó la restricción de velocidad sin consolidar suficientemente el balasto.",
+ "causas_sistemicas": "Discrepancia entre regulaciones y ejecución real en prevención y reparación de pandeos. Falta de personal cualificado para cortar la vía. Incertidumbre sobre la temperatura neutra real (última neutralización conocida de 1985). Cuadrillas trabajaron de noche cuando el pandeo apenas era visible. Procedimientos de levantamiento de restricciones de velocidad insuficientemente formalizados. Nivel de concienciación insuficiente en la organización sobre el peligro del pandeo.",
+ "recomendaciones": [
+  "JB nº 2007/21T: La Inspección Nacional de Ferrocarriles de Noruega debe ordenar a la Administración Nacional de Ferrocarriles que investigue si existen condiciones en regulaciones, métodos, formación, organización o suministro de recursos que deban modificarse respecto a prevención y reparación de pandeos.",
+  "JB nº 2007/22T: La Inspección Nacional de Ferrocarriles debe ordenar a la Administración Nacional de Ferrocarriles que evalúe si las responsabilidades y procedimientos para levantar restricciones temporales de velocidad han sido suficientemente formalizados y puestos en práctica según lo previsto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

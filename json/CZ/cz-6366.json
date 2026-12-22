@@ -1,0 +1,45 @@
+{
+ "id": "cz-6366",
+ "pais": "CZ",
+ "erail_id": "CZ-6366",
+ "md_es": "md-es/CZ/2020/CZ-6366 - Investigation_report_Kolin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3335/2020/DI",
+ "titulo": "Descarrilamiento de la locomotora de una maniobra empujada en la estación de ferrocarril de Kolín",
+ "fecha_suceso": "2020-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "347,329",
+  "linea": "Kolín – Praha-Libeň",
+  "texto": "Ámbito de la estación de pasajeros, aguja n.º 106"
+ },
+ "entidades": [
+  "Správa železnic, organización estatal",
+  "RM LINES, a. s."
+ ],
+ "resumen": "El 6 de noviembre de 2020 a las 13:55 h, durante una maniobra empujada en la estación de Kolín, la locomotora descarriló al pasar por la aguja n.º 106 (pk 347,329) en la línea Kolín – Praha-Libeň. El suceso no produjo daños personales pero generó un daño total de 21 796 250 Kč. La causa inmediata fue la superación de los límites operativos de la anchura de vía en la sección de cambio de la aguja, como consecuencia de la insuficiente sujeción de los elementos de fijación en traviesas de madera degradadas.",
+ "causa_directa": "Superación de las desviaciones operativas límite de la anchura de vía y del cambio de anchura de vía en la sección de cambio de la aguja n.º 106 como consecuencia de la insuficiente sujeción de los elementos de fijación en las traviesas de madera deterioradas, debido a la no adopción de las medidas adecuadas para garantizar la explotación segura de la vía y del transporte ferroviario.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Ministerio de Trabajo y Asuntos Sociales de la República Checa, en colaboración con el Ministerio de Transportes: iniciar la modificación del Decreto gubernamental n.º 589/2006 Sb. sobre jornada laboral y tiempo de descanso de empleados del transporte, estableciendo reglas claras sobre tiempo de descanso, tiempo máximo diario de conducción, definición de circulación de servicio, obligación de frecuencia y duración de pausas, registro de pausas para conductores, y definición unívoca de conceptos como «tiempo diario», «tiempo diario de conducción», «trabajo nocturno» y «turno nocturno»."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-11-06",
+ "titulo_erail": "Train derailment, 06-11-20, Kolín station (Czech Republic)",
+ "ubicacion_erail": "Kolín station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "uk-201",
+ "pais": "GB",
+ "erail_id": "UK-201",
+ "md_es": "md-es/UK/2006/070913_R352007_Swanage_16112006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "35/2007",
+ "titulo": "Colisión de un tren de ingeniería con vagones estacionados en la estación de Swanage, Dorset",
+ "fecha_suceso": "2006-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Swanage",
+  "provincia": "Dorset",
+  "pk": null,
+  "linea": "Swanage Railway (Swanage–Norden)",
+  "texto": "Estación de Swanage, vía 2 (andén 2), terminal oriental de la línea"
+ },
+ "entidades": [
+  "Swanage Railway Company Ltd"
+ ],
+ "resumen": "El 16 de noviembre de 2006, un tren de ingeniería remolcado por la locomotora diésel clase 33/1 nº 33 108 entró en la vía 2 de la estación de Swanage y colisionó con cinco vagones de viajeros estacionados en dicha vía. La locomotora y un vagón quedaron enganchados por los topes, sufriendo daños en los mismos y en la carrocería circundante. Dos miembros del personal fueron atendidos por la ambulancia, aunque ninguno requirió tratamiento hospitalario.",
+ "causa_directa": "El maquinista de la locomotora no registró la ruta señalizada del tren cuando comprobó la señal antes de iniciar el movimiento del tren.",
+ "causas_sistemicas": "El maquinista controlaba la locomotora desde la cabina trasera; el telegrafista seleccionó una ruta hacia una vía ocupada; y existía falta de comprensión clara de los movimientos de maniobra entre el gerente de operaciones y el maquinista.",
+ "recomendaciones": [
+  "Recomendación 1: La Swanage Railway debería modificar su Libro de Reglas para garantizar que las maniobras se realicen por la ruta más segura posible y, siempre que sea posible, conduciendo desde la cabina delantera de la locomotora.",
+  "Recomendación 2: La Swanage Railway debería revisar su aplicación y supervisión de los requisitos del Libro de Reglas relativos a las comunicaciones críticas para la seguridad, e implementar los cambios necesarios.",
+  "Recomendación 3: La Swanage Railway debería modificar sus estándares médicos para los maquinistas a fin de cumplir con las nuevas directrices de la Heritage Railways Association cuando sean emitidas.",
+  "Recomendación 4: La Swanage Railway debería implementar un sistema que informe al personal de que los trenes no deben moverse mientras se realizan en ellos trabajos como mantenimiento o limpieza interior.",
+  "Recomendación 5: La Swanage Railway debería hacer cumplir la regla F 22.2, con luces iluminadas proporcionadas, cuando los vehículos estén estacionados en la plataforma de Swanage."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-11-16",
+ "titulo_erail": "Trains collision, 16/11/2006, Swanage (United Kingdom)",
+ "ubicacion_erail": "Swanage",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6099662,
+ "lng": -1.9602545,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Swanage",
+ "estacion": "Swanage"
+}

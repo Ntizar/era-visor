@@ -1,0 +1,50 @@
+{
+ "id": "sk-md-podunajsk-biskupice-02092012",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/Podunajské Biskupice_02092012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23310/2012-SŽDD/z.62244",
+ "titulo": "Paso de señal de parada sin detención del tren Os 4373 en el punto de tráfico Podunajské Biskupice (Eslovaquia)",
+ "fecha_suceso": "2012-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Podunajské Biskupice",
+  "provincia": null,
+  "pk": "10,235",
+  "linea": "124 A Komárno – Bratislava - Nové Mesto",
+  "texto": "Vía n.º 1, lugar designado para embarque y desembarque de pasajeros, nodo Podunajské Biskupice"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "RegioJet a.s."
+ ],
+ "resumen": "El 02.09.2012 a las 05:59 h, el tren maniobras Os 4373 del operador RegioJet a.s. no se detuvo en el punto de tráfico ferroviario Podunajské Biskupice, donde debía realizar parada para embarque y desembarque de pasajeros. El maquinista confundió el tren Os 4373 (que circula solo fines de semana) con el tren Os 4303 (que circula solo días laborables), y creyendo que conducía el Os 4303, pasó sin detenerse por la vía n.º 1 de la estación. No hubo lesiones ni daños materiales; el tren sufrió un retraso de 10 minutos.",
+ "causa_directa": "Falta de atención del maquinista durante la conducción del tren Rušiaci Os 4373, quien confundió el tren Os 4373 con el Os 4303 y no detuvo el tren en el punto de tráfico Podunajské Biskupice.",
+ "causas_sistemicas": "El diseño de la Tabla de Incorporación para el turno S 02 del depósito de Komárno, con notas horarias indicadas mediante círculos y cuadrados, pudo inducir a error al maquinista y provocar la confusión entre los trenes Os 4303 y Os 4373. Se registraron incidentes similares en la línea los días 21.01.2012, 25.01.2012, 02.05.2012 y 09.05.2012.",
+ "recomendaciones": [
+  "A operador RegioJet a.s.: adoptar medidas para que cada conductor se reporte ante su despachador antes de incorporarse al servicio, indicando a qué tren se incorpora y dónde se encuentra.",
+  "A ŽSR en ZCP: adoptar medidas para que las restricciones de operación de los trenes de pasajeros se indiquen directamente en el encabezado del tren.",
+  "A operador RegioJet a.s.: ordenar evaluación psicológica extraordinaria del maquinista implicado conforme al § 33(3) de la Ley n.º 513/2009 Coll.",
+  "A operador RegioJet a.s.: cambiar la numeración y categorización de los trenes de pasajeros para diferenciar categorías según número de paradas (p. ej. REX vs Os).",
+  "A operador RegioJet a.s.: adoptar medidas para que al entrar en una línea controlada a distancia el conductor se reporte también verbalmente al despachador mediante radioestación.",
+  "A ŽSR y operador RegioJet a.s.: notificar cumplimiento de tareas y medidas adoptadas al MDVRR SR antes del 31.12.2012."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El accidente es objeto de investigación adicional por la PZ SR, Departamento de Policía Ferroviaria de Bratislava.",
+ "fecha": "2012-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1318349,
+ "lng": 17.2206005,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Podunajské Biskupice",
+ "estacion": "Podunajské Biskupice"
+}

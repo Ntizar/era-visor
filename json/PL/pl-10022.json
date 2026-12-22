@@ -1,0 +1,51 @@
+{
+ "id": "pl-10022",
+ "pais": "PL",
+ "erail_id": "PL-10022",
+ "md_es": "md-es/PL/2021/PL-10022 - raport Gogolin_05 02 2021 PL-10022 _ PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 06/2022",
+ "titulo": "Incidente ferroviario en la estación de Gogolin por aguja no dependiente y señalización incorrecta durante obras de reconstrucción srk",
+ "fecha_suceso": "2021-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Gogolin",
+  "provincia": null,
+  "pk": "22,400",
+  "linea": "136 Kędzierzyn Koźle – Opole Groszowice",
+  "texto": "Vía n.º 6, pk 22,400, área del gestor de infraestructura PKP PLK S.A. Sección de Líneas Ferroviarias de Opole"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Cargo S.A."
+ ],
+ "resumen": "El tren nº 844000 con origen Szczecin Port Centralny - Chałupki del operador PKP Cargo S.A. entraba en la estación Gogolin con señal autorizadora en el semáforo Z1/2 por un camino de enclavamiento confirmado (enclavamiento z26). La circulación se realizó por un camino establecido incorrectamente: la aguja del desvío nº 42, no dependiente en el enclavamiento, estaba dirigida hacia el desvío nº 39ab y la vía lateral no electrificada nº 8 en lugar de la vía principal adicional 6. El incidente ocurrió durante la fase 27 de reconstrucción de los aparatos srk en la estación, con deficiencias en la recepción de las obras y ausencia de documentación actualizada.",
+ "causa_directa": "La aguja del desvío nº 42 establecida incorrectamente (no dependiente en el enclavamiento) dirigía el tren hacia el desvío nº 39ab y la vía lateral nº 8 en lugar de la vía principal adicional 6. La emisión de la señal autorizadora en el semáforo Z1/2 fue posible debido a la no realización de los circuitos de dependencia en el camino eléctrico.",
+ "causas_sistemicas": "Recepción insuficientemente exhaustiva de la fase 27 del Reglamento temporal nº 12/2018 sin verificación adecuada de la conformidad de la documentación de proyecto con el estado real. Ausencia de tabla de control de llaves activas en la sala de mando Gg2. Llamadas de agujas 39ab y 42 colocadas en armario no visible para el personal de servicio. Cerraduras de espiga temporales accesibles sin precinto. Ausencia de documentación actualizada (planos esquemáticos y tablas de dependencias) en la sala de mando. Incorrecta ejecución de las estipulaciones del contrato en materia de supervisión de autoría.",
+ "recomendaciones": [
+  "Recomendación temporal a PKP PLK S.A. Sección de Líneas Ferroviarias de Opole: ejecutar en la sala de mando Gg2 la tabla de llaves activas y colocarla en lugar visible para el personal de servicio.",
+  "Recomendación temporal a PKP PLK S.A. Sección de Líneas Ferroviarias de Opole: elaborar texto consolidado del Reglamento temporal de circulación durante obras nº 12/2018.",
+  "A PKP PLK S.A.: aumentar la supervisión del Centro de Realización de Inversiones sobre contratistas de obras en inversiones en curso.",
+  "A PKP PLK S.A.: mejorar calidad y exhaustividad de recepciones técnicas de fases de obras verificando conformidad de documentación de proyecto con estado real en campo.",
+  "A PKP PLK S.A.: incluir en cursos de formación del personal de puestos de tráfico cuestiones relacionadas con circulación de trenes durante restricciones, anuncio telefónico de trenes y ordenación telefónica.",
+  "A PKP PLK S.A.: ampliar alcance de inspección en cuanto a conformidad de fases ejecutadas con documentación, en particular durante cambios entre fases transitorias de obras de inversión.",
+  "A PKP PLK S.A.: tras cada etapa de inversión que contenga fases, elaborar nuevo reglamento temporal de circulación de trenes durante obras como continuación de la tarea de inversión."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-02-05",
+ "titulo_erail": "Operational event, 5/2/2021, station Gogolin, km 22,400 line 136 at 9:37",
+ "ubicacion_erail": "station Gogolin, km 22,400 line 136 at 9:37",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.493165,
+ "lng": 18.0186011,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gogolin",
+ "estacion": "Gogolin"
+}

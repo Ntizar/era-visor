@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-25-08-2017-zz-ma-kov-sedlice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 25.08.2017 ZZ MaÄkov - Sedlice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2951/2017/DI",
+ "titulo": "Colisión del tren regional Os 17911 con un tractor con cisterna y descarrilamiento en el paso a nivel P1361 entre Sedlice y Blatná",
+ "fecha_suceso": "2017-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Blatná",
+  "provincia": null,
+  "pk": "28,870",
+  "linea": "tramo entre el puesto de tráfico D3 Sedlice y la estación de Blatná",
+  "texto": "paso a nivel P1361, pk 28,870, vía férrea regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 25 de agosto de 2017, el tren regional Os 17911 colisionó con un conjunto tractor con cisterna enganchada detenido en el paso a nivel P1361, situado entre el puesto de tráfico D3 Sedlice y la estación de Blatná, produciéndose el consiguiente descarrilamiento. El conductor del tractor no pudo abandonar a tiempo la zona de peligro del paso a nivel debido a las insuficientes condiciones de visibilidad. No hubo lesiones personales, pero los daños ascendieron a 1 824 000 Kč.",
+ "causa_directa": "La longitud de visibilidad para el vehículo de carretera más lento Lp desde la dirección de circulación de los vehículos ferroviarios procedente del puesto de tráfico D3 Sedlice y desde la dirección de circulación de los vehículos de carretera procedente de la localidad de Němčice no permitió al conductor del vehículo de carretera implicado abandonar a tiempo la zona de peligro del paso a nivel.",
+ "causas_sistemicas": "La normativa interna del gestor de la infraestructura SŽDC (ČSD) S 4/3 permite acortar las longitudes de visibilidad para el vehículo de carretera más lento Lp únicamente a ½ de las longitudes de visibilidad prescritas, en discrepancia con la norma técnica ČSN 73 6380 Z3, sin garantizar la seguridad mediante otras medidas. Además, el maquinista del tren Os 17911 no emitió la señal acústica repetida prescrita «Atención» al aproximarse al paso a nivel P1361.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida propia encaminada a garantizar la implementación de todas las recomendaciones de seguridad ya emitidas por la DI, destinadas a aumentar el nivel de seguridad y prevenir sucesos, con especial énfasis en garantizar longitudes de visibilidad suficientes para los vehículos de carretera en los pasos a nivel.",
+  "A la Autoridad Ferroviaria: adoptar una medida propia que garantice la explotación segura del transporte ferroviario y de la circulación en la vía pública en el paso a nivel P1361."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4309045,
+ "lng": 13.8725786,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Blatná",
+ "estacion": "Blatná"
+}

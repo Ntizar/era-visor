@@ -1,0 +1,46 @@
+{
+ "id": "cz-5711",
+ "pais": "CZ",
+ "erail_id": "CZ-5711",
+ "md_es": "md-es/CZ/2018/CZ 11.07.2018 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2492/2018/DI",
+ "titulo": "Colisión del tren Ex 352 con un automóvil en el paso a nivel P619 de la estación de Staňkov",
+ "fecha_suceso": "2018-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Staňkov",
+  "provincia": null,
+  "pk": "148,280",
+  "linea": "Plzeň hl. n. – Česká Kubice frontera est.",
+  "texto": "Paso a nivel P619 en el pk 148,280, ámbito de la estación de Staňkov, vía férrea de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 11 de julio de 2018 a las 17:51 h, el tren expreso Ex 352 colisionó con un automóvil en el paso a nivel P619 situado en el pk 148,280, en el ámbito de la estación de Staňkov, en la línea Plzeň hl. n. – Česká Kubice frontera este. La conductora del automóvil ignoró la señalización luminosa y sonora del dispositivo de seguridad del paso a nivel (luces rojas intermitentes y campana) y entró indebidamente en el paso a nivel mientras el tren se aproximaba. El suceso dejó 1 fallecido y 3 heridos, con daños totales de 452 948 Kč. Se verificó que el equipo de seguridad del paso a nivel funcionaba correctamente y que la señalización se emitió con más de 34 segundos de antelación.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel P619 en el momento en que se aproximaba el tren Ex 352 y se estaba emitiendo la alerta luminosa y sonora por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia luminosa y sonora del dispositivo de seguridad del paso a nivel por parte de la conductora del automóvil; actuación de la conductora frente al paso a nivel sin la debida precaución. No se detectaron causas sistémicas adicionales.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida encaminada a garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria destinadas a elevar el nivel de seguridad o prevenir sucesos en pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe dispositivos de seguridad luminosos complementados con barreras automáticas.",
+  "A la Autoridad Ferroviaria: adoptar una medida que garantice la dotación del paso a nivel P619, actualmente protegido solo por señalización luminosa, de barreras automáticas que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa de alerta."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 3,
+ "notas": null,
+ "fecha": "2018-07-11",
+ "titulo_erail": "Level crossing accident, 11-07-18, level crossing No. P619 at Stankov station (Czech Republic)",
+ "ubicacion_erail": "level crossing No. P619 at Stankov station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.547608,
+ "lng": 13.0718384,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Staňkov",
+ "estacion": "Staňkov"
+}

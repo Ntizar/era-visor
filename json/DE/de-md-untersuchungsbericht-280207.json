@@ -1,0 +1,47 @@
+{
+ "id": "de-md-untersuchungsbericht-280207",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2007/Untersuchungsbericht-280207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2007/947",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Rotenburg/Wümme por rotura de eje tras recalentamiento del cojinete",
+ "fecha_suceso": "2007-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rotenburg/Wümme",
+  "provincia": null,
+  "pk": "280,4",
+  "linea": null,
+  "texto": "Vía 2, zona de entrada de la estación de Rotenburg/Wümme; el descarrilamiento inicial se produjo en el pk 280,4 y el cambio violento de la aguja 88 en el pk 283,3 provocó el descarrilamiento de 19 vagones adicionales"
+ },
+ "entidades": [
+  "Railion Deutschland AG",
+  "DB Netz AG",
+  "DB Fahrzeuginstandhaltung GmbH",
+  "DB Systemtechnik GmbH"
+ ],
+ "resumen": "El 28 de febrero de 2007 a las 12:13 h, el tren de mercancías FIR 51284 (Railion Deutschland AG), compuesto por la unidad motriz 152 108-7 y 42 vagones, descarriló con el 23.º vagón al pasar por la estación de Rotenburg/Wümme. El bogie descarrilado provocó un cambio violento de la aguja 88, causando el descarrilamiento de un total de 19 vagones que en su mayoría se volcaron. Un trabajador de la construcción resultó ligeramente herido por una pieza desprendida. Los daños materiales superaron los 4 millones de euros.",
+ "causa_directa": "La fractura del brazo del eje de rueda del 23.º vagón como consecuencia del recalentamiento y bloqueo del cojinete, con rotura de ambos anillos interiores. La causa que provocó la fractura de los anillos interiores no pudo determinarse.",
+ "causas_sistemicas": "Las distancias entre instalaciones HOA pueden llegar a 80 km en la red convencional (velocidades ≤200 km/h), superando el objetivo de 40-70 km establecido en la directriz 819.1601. No existen requisitos armonizados a nivel europeo sobre distancias entre instalaciones HOA, y las medidas complementarias para la detección temprana de recalentamientos no se exigen ni reflejan en los requisitos armonizados europeos.",
+ "recomendaciones": [
+  "Plantear en los círculos especializados si y en qué medida puede o debe optimizarse la distancia entre las instalaciones de localización de recalentamientos (HOA) para poder responder eficazmente a recalentamientos que se desarrollan relativamente rápido."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.112587,
+ "lng": 9.3901758,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rotenburg (Wümme)",
+ "estacion": "Rotenburg (Wümme)"
+}

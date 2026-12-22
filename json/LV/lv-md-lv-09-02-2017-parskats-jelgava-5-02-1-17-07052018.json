@@ -1,0 +1,48 @@
+{
+ "id": "lv-md-lv-09-02-2017-parskats-jelgava-5-02-1-17-07052018",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2017/LV 09.02.2017 Parskats_Jelgava_5_02_1_17_07052018.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/1-17",
+ "titulo": "Incendio en la sección «B» de la locomotora diésel 2TE10M N.º 3424 en la estación de ferrocarril de Jelgava",
+ "fecha_suceso": "2017-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Jelgava",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de ferrocarril de Jelgava, vía 10"
+ },
+ "entidades": [
+  "Latvijas dzelzceļš",
+  "LDZ CARGO",
+  "LDZ ritošā sastāva serviss"
+ ],
+ "resumen": "El 9 de febrero de 2017 a las 22:50 se produjo el incendio de la sección «B» de la locomotora diésel 2TE10M N.º 3424 en la estación de Jelgava, vía 10. El arranque automático del motor diésel falló y la tripulación decidió poner en marcha el motor mediante ayuda, desplazando manualmente la barra de tracción de las bombas de combustible de alta presión. Tras el cuarto intento, el motor funcionó en régimen desbocado (disparo), lo que provocó la combustión del aceite en los colectores de escape, turbocompresores y silenciadores, con propagación del fuego por la locomotora.",
+ "causa_directa": "El giro sobre su propio eje de la barra de tracción de las bombas de combustible de alta presión provocó que las llavetas salieran del engranaje con los piñones, quedando las bombas en posición de máximo suministro de combustible. Esto causó un aumento incontrolado del número de revoluciones del motor (régimen de disparo), la combustión del aceite en los colectores de escape y turbocompresores, y la posterior propagación del incendio.",
+ "causas_sistemicas": "Los daños del rodamiento no fueron detectados ni subsanados oportunamente durante el mantenimiento técnico o la reparación de renovación. No estaba previsto registrar la sustitución de piezas pequeñas del eje de accionamiento durante el mantenimiento, imposibilitando el seguimiento de su vida útil. Tampoco se documentaba la verificación de la calidad del trabajo realizado en el mantenimiento técnico y la reparación de renovación del eje de accionamiento y su soporte.",
+ "recomendaciones": [
+  "Recomendación 2018-1: SIA „LDZ ritošā sastāva serviss” debe implantar procedimientos para que, durante el mantenimiento técnico y la reparación de restauración, se registren las piezas sustituidas para cada locomotora diésel, incluidas las piezas del enganche y su soporte, con el fin de controlar el volumen de la reparación y la vida útil de las piezas.",
+  "Recomendación 2018-2: SIA „LDZ ritošā sastāva serviss” debe implantar procedimientos para que la ejecución del proceso de mantenimiento técnico y reparación de restauración de la locomotora diésel sea verificada y dicha verificación quede documentada, con el fin de controlar el volumen y la calidad de los trabajos realizados.",
+  "Recomendación 2018-3: La Inspección Técnica Ferroviaria Estatal debe presentar propuestas de modificación de la normativa para que se regule la investigación de incendios en material rodante que no constituyan accidentes graves."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-02-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.641437,
+ "lng": 23.7339107,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jelgava",
+ "estacion": "Jelgava"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-fr-10354-interim-statement-beatt-digifema-noteetapeenquete",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2022/FR-10354-Interim Statement_beatt-digifema_noteetapeenquete.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Inmovilización prolongada de un TGV en el túnel ferroviario del Fréjus (Mont-Cenis) a Modane (Savoie)",
+ "fecha_suceso": "2022-10-09",
+ "tipo_informe": "interino",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Modane",
+  "provincia": "Savoie",
+  "pk": null,
+  "linea": "Francia–Italia (frontera Turín/Lyon)",
+  "texto": "Túnel ferroviario del Fréjus (Mont-Cenis), parte francesa del túnel"
+ },
+ "entidades": [
+  "SNCF Voyages Italia (SVI)",
+  "Rete Ferroviaria Italiana (RFI)"
+ ],
+ "resumen": "El TGV n.º 9251 con destino a Milán y procedente de París Gare de Lyon dejó la estación de Modane el 9 de octubre de 2022 a las 17h00. En el túnel del Fréjus se activó una alarma de incendio en la locomotora de cabeza y, a continuación, el sistema de extinción de incendios. A las 17h05 el tren se detuvo en la parte francesa del túnel debido a una pérdida de tracción. Los procedimientos de desatascamiento no tuvieron éxito y se solicitó socorro a las 18h45. El convoy llegó a Modane a las 21h35, más de 4h30 después de la parada inicial, tras ser remolcado por otra locomotora.",
+ "causa_directa": "La alarma de incendio fue activada por sobrecalentamiento del cableado eléctrico. La pérdida de tracción está aún en investigación para consolidar las hipótesis sobre la avería constatada.",
+ "causas_sistemicas": "Se investiga si el sistema de gestión de la seguridad de la empresa ferroviaria SVI y del gestor de infraestructura RFI han podido constituir factores contribuyentes. Se examinan también los procedimientos de desatascamiento y socorro en un contexto transfronterizo y su eficiencia organizativa y humana.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Investigación conjunta abierta por el BEA-TT y la DiGIFeMa. Informe final pendiente.",
+ "fecha": "2022-10-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.193195,
+ "lng": 6.6593074,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Modane",
+ "estacion": "Modane"
+}

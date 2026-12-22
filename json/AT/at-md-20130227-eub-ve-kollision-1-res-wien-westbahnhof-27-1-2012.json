@@ -1,0 +1,47 @@
+{
+ "id": "at-md-20130227-eub-ve-kollision-1-res-wien-westbahnhof-27-1-2012",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20130227_eub_Ve_Kollision_1._Res_Wien_Westbahnhof_27.1.2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.285-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión de maniobras con grupo de vagones detenido en la estación de Wien Westbahnhof, Viena",
+ "fecha_suceso": "2012-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wien Westbahnhof",
+  "provincia": "Viena",
+  "pk": "1,405",
+  "linea": "Wien Westbahnhof – St. Pölten Hbf (línea 10101)",
+  "texto": "Vía 209, zona de control del Stw 2, km 1,405"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Produktion GmbH",
+  "ÖBB-Personenverkehr AG",
+  "Newrest Wagons-Lits Austria GmbH"
+ ],
+ "resumen": "El 27 de enero de 2012, a las 14:55, una maniobra de empuje de la 1.ª Reserva (locomotora Tfz 2070 063-9 con cinco coches de viajeros) colisionó a unos 28 km/h con un grupo de 23 vagones detenidos en la vía 209 de la estación Wien Westbahnhof. El operador de agujas y señales configuró erróneamente la aguja 232 hacia la vía ocupada 209 en lugar de la vía libre 207 acordada, e informó incorrectamente al jefe de maniobras de que la ruta era por la vía 207. Seis empleados resultaron heridos leves y los daños materiales se estimaron en aproximadamente 2 millones de euros.",
+ "causa_directa": "Posición incorrecta de la aguja 232: fue colocada erróneamente en dirección a la vía 209 ocupada en lugar de hacia la vía 207 acordada para la maniobra.",
+ "causas_sistemicas": "El sistema de seguridad del Stw 2 no permite configurar rutas de circulación completas; el operador debe colocar individualmente cada aguja sin interdependencia entre posición de agujas, señales de maniobra y ocupación de vía. No hubo comunicación vinculante de liberación de ruta. La velocidad máxima permitida de 25 km/h fue superada considerablemente (se alcanzó 34 km/h). En el periodo 2011-2012 se registraron cinco colisiones de maniobras en la misma estación.",
+ "recomendaciones": [
+  "A 2013/013 - Se recomienda intensificar la revisión del desarrollo de las maniobras respecto al cumplimiento de velocidades y disposiciones normativas, y examinar la posibilidad de limitar generalmente a 25 km/h la velocidad en maniobras en la estación Wien Westbahnhof (ámbito Stw 2 y puesto de agujas 1). Dirigida a: IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1965445,
+ "lng": 16.3362817,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Westbahnhof",
+ "estacion": "Wien Westbahnhof"
+}

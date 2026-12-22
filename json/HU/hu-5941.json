@@ -1,0 +1,40 @@
+{
+ "id": "hu-5941",
+ "pais": "HU",
+ "erail_id": "HU-5941",
+ "md_es": "md-es/HU/2019/HU-5941 - 2018-0068-5_zj_alairva (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0068-5, 2018-1588-5, 2019-0170-5",
+ "titulo": "Descarrilamiento de tranvías en el cruce de Török F. u. – Nagysándor József u. (Budapest), línea 52",
+ "fecha_suceso": "2018-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "52",
+  "texto": "Cruce de Bp. XX. distrito, Török Flóris u. – Nagysándor József u."
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 21 de enero de 2018, el 23 de diciembre de 2018 y el 16 de febrero de 2019 se produjeron tres descarrilamientos consecutivos de tranvías en el mismo cruce del distrito XX de Budapest (Török Flóris u.–Nagysándor József u.), en la línea 52. En los tres casos el mecanismo de aguja con muelle inadecuadamente precargado no lograba fijar el travesaño móvil en posición final, quedando la aguja en posición media, aunque el señal de cambio indicaba posición de desvío. El maquinista no percibió que la aguja no había conmutado correctamente y el tranvía descarriló al pasar por el desvío en posición media. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El desvío permaneció en posición media debido a que el muelle del mecanismo de bielas estaba precargado con una fuerza inadecuada, impidiendo la fijación del travesaño móvil. El maquinista no percibió la posición media porque el señal de cambio indicaba erróneamente posición de desvío.",
+ "causas_sistemicas": "El señal de cambio proporcionaba imagen de señalización engañosa (indicaba posición final incluso con aguja en posición media). La instrucción de circulación no proporcionaba reglas coherentes sobre la fiabilidad de las imágenes de los señales de cambio. Los maquinistas comunicaban solo una pequeña parte de las anomalías experimentadas. A pesar de las continuas averías registradas en el mecanismo de electroimán obsoleto, no se adoptó una solución definitiva.",
+ "recomendaciones": [
+  "BA2017-0850-5-01: Se recomienda a Budapesti Közlekedési Zrt. revisar la coherencia entre las soluciones técnicas y las normas de señalización aplicadas en los señales de aguja de la red de tranvías de BKV, y adoptar las medidas necesarias para que las normas se ajusten a las capacidades técnicas de los aparatos disponibles."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-16",
+ "titulo_erail": "Train derailment, 16-02-19, Budapest, Török flóris u. (Hungary)",
+ "ubicacion_erail": "Budapest, Török flóris u.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

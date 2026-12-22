@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2008-351-5-zj-14082008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-351-5_zj-14082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-351-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil particular en paso a nivel no protegido en Vámosgyörk – Gyöngyös",
+ "fecha_suceso": "2008-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "102+66",
+  "linea": "Vámosgyörk – Gyöngyös (línea n.º 85)",
+  "texto": "Paso a nivel no protegido con firme sólido, entre la estación de Gyöngyöshalász y la estación de Kitérőgyár"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 14 de agosto de 2008, el tren regional de pasajeros n.º 35616 que circulaba entre Vámosgyörk y Gyöngyös colisionó con un automóvil particular en el paso a nivel no protegido situado en el pk 102+66 de la línea n.º 85. El conductor del automóvil entró en el paso a nivel sin detenerse ni precaución adecuada, a pesar de circular previamente varios cientos de metros en paralelo a la vía. Cuatro de las cinco personas ocupantes del automóvil fallecieron en el acto y la quinta en la ambulancia. La locomotora V43-1372 quedó fuera de servicio y el tren fue remolcado a Vámosgyörk.",
+ "causa_directa": "El conductor del automóvil particular inició el cruce del paso a nivel sin la debida precaución, sin detenerse pese a la señalización de cesión de paso con obligación de detención, y a pesar de tener conocimiento del lugar por haber circulado en paralelo a la vía durante varios cientos de metros.",
+ "causas_sistemicas": "La vegetación abandonada en el entorno del paso a nivel obstaculizaba la visibilidad reducida hacia la vía pública, impidiendo que el conductor viera el tren aproximándose. Además, la señalización del paso a nivel no cumplía con la normativa al no prescribirse la obligación de detención hacia la vía pública. Existía un paso a nivel protegido a unos 700 m que podría haber sustituido al no protegido, pero no se había iniciado el procedimiento de eliminación.",
+ "recomendaciones": [
+  "BA2008-0351-5-01: Se recomienda a la Autoridad Nacional de Transporte que reexamine la necesidad de mantener el paso a nivel situado en la sección 102+66 de la línea ferroviaria Vámosgyörk – Gyöngyös n.º 85, especialmente si el bajo tráfico podría desviarse hacia el paso a nivel protegido de la sección 110+40."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

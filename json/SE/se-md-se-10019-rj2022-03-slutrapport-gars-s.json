@@ -1,0 +1,41 @@
+{
+ "id": "se-md-se-10019-rj2022-03-slutrapport-gars-s",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2021/SE-10019 - RJ2022_03-Slutrapport-Garsås.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2022:03",
+ "titulo": "Incidente de colisión entre el tren 8121 y el tren 9672 en el tramo Garsås–Rättvik, condado de Dalarna",
+ "fecha_suceso": "2021-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Dalarna",
+  "pk": null,
+  "linea": "Garsås–Rättvik",
+  "texto": "Tramo de bloqueo norte entre Garsås y Rättvik, aproximadamente cinco kilómetros de vía"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Green Cargo"
+ ],
+ "resumen": "El 1 de febrero de 2021, el tren de pasajeros 8121 dejó de ser detectado por el circuito de vía durante 54 segundos en el tramo Garsås–Rättvik. El cuadro de conmutación estableció automáticamente una ruta para el tren de mercancías 9672 desde Rättvik hacia Garsås, creando riesgo de colisión frontal. El despachador observó la anomalía y bloqueó la línea, deteniendo ambos trenes a unos 10 km de distancia. Se identificó una capa resistente de material a base de madera sobre ambos raíles que impedía el cortocircuito de las ruedas y la detección por presencia.",
+ "causa_directa": "Una capa de material a base de madera (probablemente astillas y corteza) sobre los raíles impidió que las vías circuitadas del cuadro de conmutación detectaran la presencia del tren 8121.",
+ "causas_sistemicas": "Aseguramiento insuficiente de la carga de astillas en contenedores abiertos, lo que permitió la caída de material a la zona de vía. El cuadro de conmutación carecía de control secuencial de movimientos de trenes en la línea. Los procedimientos de Trafikverket para la recopilación de datos en incidentes con fallos de señalización eran inadecuados, y no se convocó a un responsable del lugar del accidente (OPA).",
+ "recomendaciones": [
+  "Se recomienda a la Agencia Sueca de Transporte (Transportstyrelsen) que, en su supervisión, vigile cómo las empresas ferroviarias con certificado de seguridad para tráfico de mercancías garantizan la sujeción de astillas y corteza para evitar riesgos por viento y pérdida de carga en la zona de vía. (RJ 2022:03 R1)",
+  "Se recomienda a Trafikverket que revise las normas y el apoyo para garantizar la recopilación de datos en caso de incidentes que puedan derivar en accidentes con incidencia en la seguridad del tráfico. (RJ 2022:03 R2)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

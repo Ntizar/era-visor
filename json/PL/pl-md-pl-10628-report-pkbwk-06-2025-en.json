@@ -1,0 +1,40 @@
+{
+ "id": "pl-md-pl-10628-report-pkbwk-06-2025-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2024/pl-10628 - report pkbwk 06 2025_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 06/2025",
+ "titulo": "Colisión entre turismo y tren MPS 15102 en paso a nivel de la línea 219 Olsztyn Główny – Ełk, pk 76.274",
+ "fecha_suceso": "2024-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "76.274",
+  "linea": "n.º 219 Olsztyn Główny - Ełk",
+  "texto": "Paso a nivel de categoría D en la ruta Spychowo - Pisz, pk 76.274"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 3 de noviembre de 2024 a las 16:30 h, un turismo ignoró las señales B-20 «Alto» y G-3 y accedió al paso a nivel de categoría D del pk 76.274 de la línea 219 Olsztyn Główny – Ełk directamente delante del tren de pasajeros MPS 15102, provocando una colisión. El conductor del vehículo no se detuvo pese a que el maquinista del tren había advertido mediante la señal acústica Rp 1 «Atención». La investigación concluyó que neither el gestor de infraestructura ni el ferroviario incumplieron sus responsabilidades, atribuyendo el suceso exclusivamente a la conducta del conductor del turismo.",
+ "causa_directa": "La entrada del turismo en el paso a nivel Cat. D directamente delante del tren de pasajeros entrante MPS 15102, ignorando las señales B-20 «Alto» y G-3.",
+ "causas_sistemicas": "Falta de especial diligencia del conductor del vehículo al aproximarse y cruzar el paso a nivel; no detención conforme a la señal B-20 «Alto». Se identificó que la ausencia de una señal adicional A-7 «Ceda el paso» con placa T-1 podría ayudar a los conductores a ajustar la velocidad de antemano.",
+ "recomendaciones": [
+  "A PKP Intercity S.A.: inspeccionar los sistemas de grabación de imagen de visión frontal instalados en los vehículos ferroviarios de tracción en servicio, garantizar que el campo de visión de la cámara no esté obstruido y cubra la totalidad de la visión frontal; si se detecta imagen obstruida o distorsionada, ajustar la posición de la cámara o modificar el método de montaje."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Durante la recuperación de imágenes por parte de PKP Intercity S.A., se constató que la memoria del sistema de monitorización de visión frontal de la locomotora SU160-009 no contenía grabaciones del accidente. Tras el suceso, la Administración de Carreteras del Condado de Pisz renovó las líneas horizontales P-12 y colocó señales de límite de velocidad (B-33) reduciendo a 60 km/h y 30 km/h antes del paso a nivel. Se registraron múltiples sucesos similares previos en pasos a nivel de la línea 219, todos ellos delante de señales B-20 «Alto».",
+ "fecha": "2024-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

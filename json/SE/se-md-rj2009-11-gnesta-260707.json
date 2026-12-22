@@ -1,0 +1,46 @@
+{
+ "id": "se-md-rj2009-11-gnesta-260707",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2009_11_Gnesta-260707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-08/07",
+ "titulo": "Descarrilamiento del tren 412 en la estación de Gnesta, provincia de Södermanland, el 26 de julio de 2007",
+ "fecha_suceso": "2007-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gnesta",
+  "provincia": "Södermanland",
+  "pk": "65+320",
+  "linea": "línea principal occidental",
+  "texto": "Estación de Gnesta, pk 65+320 en la medición longitudinal; el descarrilamiento se produjo al pasar el primer desvío y el tren se detuvo tras 1310 metros en el pk 64+900"
+ },
+ "entidades": [
+  "SJ AB",
+  "Banverket"
+ ],
+ "resumen": "El 26 de julio de 2007, el tren de pasajeros 412 en dirección Gotemburgo–Estocolmo, compuesto por un conjunto motorizado X2, descarriló al acercarse a la estación de Gnesta. Una cubierta protectora del bogie delantero se soltó, arrastró contra el suelo y se enganchó en un desvío, levantando el segundo eje fuera de la vía. El tren continuó con un eje descarrilado durante 1310 metros hasta detenerse. No hubo lesiones personales, pero se produjeron daños en los vehículos y en la infraestructura, incluyendo grapas de resorte lanzadas al entorno.",
+ "causa_directa": "La cubierta protectora de la caja del acelerómetro del bogie delantero se soltó y levantó el eje fuera de la vía al engancharse en un desvío. La causa subyacente fue que los tornillos de la cubierta no estaban correctamente apretados tras una intervención de mantenimiento realizada el día anterior en el taller de Olskroken.",
+ "causas_sistemicas": "Los reparadores que montaron la cubierta no tenían experiencia previa en esta tarea. La verificación de los elementos de unión roscados de la cubierta protectora no formaba parte de los puntos documentados de inspección de seguridad. La construcción y el diseño de la cubierta permitían que unos tornillos mal apretados tuvieran consecuencias tan graves como un descarrilamiento. La cubierta protectora se añadió posteriormente al diseño original del bogie sin análisis de riesgos documentados. SJ no incluía en su sistema de gestión de seguridad requisitos de competencia para quienes realizan tareas relacionadas con la seguridad, delegándolo en los subcontratistas.",
+ "recomendaciones": [
+  "Se recomienda a Transportstyrelsen (Agencia de Transporte) utilizar las experiencias del descarrilamiento y la importancia del tren de rodaje para las consecuencias de un descarrilamiento en su trabajo de aprobación de vehículos y en el trabajo normativo europeo (RJ 2009:11 R1).",
+  "Se recomienda a Banverket (Administración Ferroviaria Sueca) estudiar más detenidamente la cuestión de las grapas de resorte volantes con el fin de reducir los riesgos para las personas y la propiedad cerca de la zona de vías (RJ 2009:11 R2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.0486637,
+ "lng": 17.3125489,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gnesta",
+ "estacion": "Gnesta"
+}

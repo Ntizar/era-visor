@@ -1,0 +1,46 @@
+{
+ "id": "es-md-2024-64-0625-if",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2024/2024-64-0625-if.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "64/2024",
+ "titulo": "Incidente operacional por rebase indebido de señal en la estación de Cuenca-Fernando Zóbel el 25 de junio de 2024",
+ "fecha_suceso": "2024-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Cuenca-Fernando Zóbel",
+  "provincia": "Cuenca",
+  "pk": null,
+  "linea": null,
+  "texto": "Señal de salida S1/5, vía 5, sentido Murcia del Carmen a Madrid-Puerta de Atocha"
+ },
+ "entidades": [
+  "ADIF",
+  "ADIF AV"
+ ],
+ "resumen": "El 25 de junio de 2024, a las 21:30 h, el tren de alta velocidad 05903 (Murcia del Carmen–Madrid-Puerta de Atocha) sufrió un incidente operacional tras rebase indebido de la señal de salida S1/5 en la estación de Cuenca-Fernando Zóbel. El maquinista interpretó erróneamente el aspecto FF7C (rojo fijo y azul fijo), no detuvo el tren y se activó el modo TRIP del ERTMS Nivel 1, provocando la parada automática. El Responsable de Circulación del CRC de Albacete autorizó indebidamente la reanudación de la marcha al no interpretar que se trataba de un rebase indebido, ordenándose posteriormente la detención y retroceso del tren a la estación.",
+ "causa_directa": "Interpretación errónea por parte del maquinista del mensaje transmitido por la señal S1/5, lo que ocasionó un rebase indebido, sumado a la autorización para reanudar la marcha emitida por el RC del CRC al no interpretar que se había producido el rebase indebido de la señal.",
+ "causas_sistemicas": "Similitud entre los aspectos FF7C y FF7D de la señal; necesidad de actuaciones diferentes por parte del maquinista ante el aspecto FF7C en un mismo servicio según el nivel de ERTMS; atención requerida para el control de la velocidad de liberación; equipamiento existente con Nivel 2 de ERTMS sin estar operativo en este trayecto; expectativa del maquinista de recibir la Orden de Marcha (señal de salida). Factores contribuyentes: experiencias previas del maquinista con modo TRIP, cambio de turno en el CRC, falta de verificación del aspecto de la señal y atención dividida por acceso de personal formador a la cabina.",
+ "recomendaciones": [
+  "Realizar estudios específicos para mejorar la ergonomía de las señales luminosas en alta velocidad, considerando el factor humano y realizando los análisis de riesgos correspondientes. (Destinatario: AESF)",
+  "Poner en servicio el Nivel 2 de ERTMS en las líneas equipadas con dicho nivel pero que aún no esté operativo. (Destinatario: AESF; Implementadores: ADIF y ADIF AV)",
+  "Estudiar la posibilidad, en líneas equipadas con ambos niveles de ERTMS, de desactivar el Nivel 1 suprimiendo el aspecto FF7D, previa análise de riesgos y evaluación de capacidad. (Destinatario: AESF; Implementadores: ADIF y ADIF AV)",
+  "Revisar los protocolos de actuación para autorización de reanudación de la marcha tras un modo TRIP, facilitando al RC la confirmación del nivel de ERTMS en casos de coexistencia de niveles. (Destinatario: AESF; Implementadores: ADIF y ADIF AV)",
+  "Establecer como medida mitigadora transitoria hasta la puesta en servicio de Nivel 2, la programación de los enrutadores automáticos en modo ASFA en las líneas equipadas con Nivel 2 pero no operativo. (Destinatario: AESF; Implementadores: ADIF y ADIF AV)",
+  "Establecer en los PPTP de los proyectos que afecten al subsistema CMS condiciones que garanticen la compatibilidad técnica con los de los tramos adyacentes. (Destinatario: AESF; Implementadores: ADIF y ADIF AV)",
+  "Potenciar los principios de cultura justa en lo referente a los rebases de señal. (Destinatario: AESF; Empresas ferroviarias)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

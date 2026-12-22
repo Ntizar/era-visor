@@ -1,0 +1,46 @@
+{
+ "id": "fr-3173",
+ "pais": "FR",
+ "erail_id": "FR-3173",
+ "md_es": "md-es/FR/2013/FR 26.11.2013 Rapport_Carbonne_VF-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2013-011",
+ "titulo": "Rotura múltiple de raíl franqueada a velocidad por trenes el 26 de noviembre de 2013 en Carbonne (Haute-Garonne)",
+ "fecha_suceso": "2013-11-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Carbonne",
+  "provincia": "Haute-Garonne",
+  "pk": "39+129",
+  "linea": "Toulouse–Tarbes",
+  "texto": "PK 39+129, carril derecho de la vía 1, andén derecho, nivel de la bifurcación A"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 26 de noviembre de 2013 se produjo una rotura múltiple de raíl en el PK 39+129 de la línea de Toulouse a Tarbes durante el paso de un tren. La rotura provocó la disfunción de una campana de anuncio de trenes en la estación de Carbonne, pero al no considerarse esta como instalación de seguridad no se impuso ninguna restricción de circulación. Seis trenes más franquearon la zona con una laguna de 1,30 m a velocidad normal sin descarrilar. El hueco fue descubierto casi cuatro horas después por un agente de mantenimiento de señalización.",
+ "causa_directa": "Rotura múltiple de raíl vinculada a la presencia, en corta distancia, de tres puntos de fragilidad del raíl y de un defecto de geometría de la vía asociado a oscilaciones. A ello se suma la ausencia de prescripción de medidas de seguridad ante la disfunción del dispositivo de anuncio y la lentitud de detección por no estar la vía equipada con circuitos de vía vinculados a la señalización.",
+ "causas_sistemicas": "Presencia de agujas de enlace con mecanizado antiguo del patín presentando un punto anguloso como puntos de fragilidad acumulados en corta distancia. Falta de circuitos de vía vinculados a instalaciones de seguridad que permitieran detectar automáticamente la rotura. Ausencia de protocolo de restricción de circulación ante anomalías en dispositivos de anuncio no clasificados como instalaciones de seguridad.",
+ "recomendaciones": [
+  "Realizar el seguimiento y la supresión de las agujas de enlace cuyo mecanizado del patín es de tipo antiguo, presentando un punto anguloso (destinatario: SNCF)",
+  "Estudiar la detección de las roturas de raíl mediante circuitos de vía no vinculados a instalaciones de seguridad (destinatario: SNCF)",
+  "Mejorar la detección de las roturas de raíl por los conductores de los trenes (destinatario: SNCF)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-11-26",
+ "titulo_erail": "Infrastructure events, 26-11-13, Carbonne (France)",
+ "ubicacion_erail": "Carbonne",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.2979926,
+ "lng": 1.2119356,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carbonne",
+ "estacion": "Carbonne"
+}

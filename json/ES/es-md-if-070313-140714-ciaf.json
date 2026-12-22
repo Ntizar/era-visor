@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-070313-140714-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_070313_140714_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0018/2013",
+ "titulo": "Conato de colisión por rebase indebido de señales en la estación de Viana de Cega (Valladolid)",
+ "fecha_suceso": "2013-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "conato_colision",
+ "ubicacion": {
+  "estacion": "Viana de Cega",
+  "provincia": "Valladolid",
+  "pk": "234+843",
+  "linea": "100 Madrid - Hendaya",
+  "texto": "Estación de Viana de Cega, lado Venta de Baños, PK 234+843, tramo Valdestillas – Valladolid Campo Grande"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 7 de marzo de 2013 a las 13:15 h, el tren complementario VB688 (material vacío) de Renfe Operadora rebasó indebidamente las señales de entrada E2 y retroceso R2 en indicación de parada en la estación de Viana de Cega. El maquinista, distraído por los problemas del motor del automotor, no redujo la velocidad al pasar la señal avanzada E'2 en anuncio de parada ni se detuvo ante la señal E2 en rojo. Se activó el frenado de urgencia por ASFA, pero el tren recorrió 643 m con freno de emergencia antes de detenerse, quedando enfrentado a 226 m del tren auscultador PD601 de Adif, con la aguja A8 en posición invertida comunicando itinerario de vía 2 a vía 4, produciéndose un conato de colisión sin daños personales ni materiales.",
+ "causa_directa": "Rebase indebido del tren VB688 de las señales de entrada E2 y retroceso R2 en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción, que se despistó al atender los problemas del motor del tren.",
+ "causas_sistemicas": "Problemas mecánicos recurrentes en uno de los motores del automotor 592 durante el viaje, que distraxeron al maquinista. Fallo en el sistema ASFA al no grabar las indicaciones de las balizas de las señales.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

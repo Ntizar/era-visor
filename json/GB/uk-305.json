@@ -1,0 +1,46 @@
+{
+ "id": "uk-305",
+ "pais": "GB",
+ "erail_id": "UK-305",
+ "md_es": "md-es/UK/2007/070830_R322007_Fisherground_12052007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "32/2007",
+ "titulo": "Descarrilamiento de un tren de pasajeros cerca de Fisherground en el Ravenglass & Eskdale Railway",
+ "fecha_suceso": "2007-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Fisherground",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ravenglass & Eskdale Railway",
+  "texto": "Curva a la izquierda en Hollin How, cerca de Fisherground, entre Dalegarth y Ravenglass"
+ },
+ "entidades": [
+  "Ravenglass and Eskdale Railway",
+  "Bure Valley Railway"
+ ],
+ "resumen": "El 12 de mayo de 2007, un tren de pasajeros tirado por una locomotora de vapor visitante del Bure Valley Railway, completamente lleno, viajaba de Dalegarth a Ravenglass cuando el eje motriz delantero del bogie trasero del tercer coche (Maxi 131) descarriló en Hollin How, cerca de Fisherground. El descarrilamiento se produjo a baja velocidad (5-7 mph) al negociar una curva a la izquierda. No hubo heridos ni daños significativos. La causa fue el ascenso de la pestaña de la rueda delantera derecha del bogie trasero, derivado del colapso previo de la suspensión en el lado izquierdo del bogie delantero debido al desprendimiento de una barra de compensación mal montada durante una revisión tres semanas antes.",
+ "causa_directa": "El trepado de la pestaña de la rueda delantera derecha del bogie trasero del Maxi coach 131 mientras se descargaba al negociar la curva izquierda en Hollin How. La descarga se debió directamente al previo colapso de la suspensión en el lado izquierdo del bogie delantero, causado por el desprendimiento de una barra de compensación que no se había montado correctamente durante el remontaje del bogie el 26 de abril de 2007.",
+ "causas_sistemicas": "La R&ER no disponía de un requisito de comprobación independiente tras el remontaje de bogies, y la instalación incorrecta de la barra compensadora pasó desapercibida. De forma más general, las comprobaciones independientes realizadas por personas competentes tras trabajos críticos para la seguridad no formaban parte intrínseca de los procedimientos de mantenimiento de la R&ER, basados en la costumbre y la práctica a lo largo de más de 40 años de operación. La presión de tiempo debida a la alta carga de trabajo pudo ser un factor contribuyente.",
+ "recomendaciones": [
+  "Ravenglass and Eskdale Railway: Revisar e identificar los elementos críticos de seguridad de los trabajos de ingeniería en sus bogies, incluido el remontaje de las barras de compensación, e implementar procedimientos de trabajo que incluyan una comprobación primaria realizada por la persona que lleva a cabo el trabajo y una comprobación secundaria independiente firmada por una persona competente de R&ER.",
+  "Ravenglass and Eskdale Railway: Revisar su sistema de gestión de seguridad y sus procedimientos operativos para identificar si existen otras áreas en las que se realicen trabajos de mantenimiento o diseño críticos de seguridad, o se tomen decisiones, que deban estar sujetas a una comprobación independiente, e implementar los cambios apropiados en los procedimientos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-05-12",
+ "titulo_erail": "Train derailment, 12/05/2007, Fisherground, Cumbria (United Kingdom)",
+ "ubicacion_erail": "Fisherground, Cumbria",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.3923259,
+ "lng": -3.3034231,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fisherground Halt",
+ "estacion": "Fisherground Halt"
+}

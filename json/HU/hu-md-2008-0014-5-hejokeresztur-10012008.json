@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2008-0014-5-hejokeresztur-10012008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-0014-5_Hejokeresztur-10012008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-0014-5",
+ "titulo": "Atropellamiento de dos trabajadores que afilaban motosierra junto al riel entre Hejőkeresztúr y Nyékládháza",
+ "fecha_suceso": "2008-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Hejőkeresztúr",
+  "provincia": null,
+  "pk": "31+200",
+  "linea": "89 Nyékládháza – Tiszaújváros",
+  "texto": "Entre las estaciones de Hejőkeresztúr y Nyékládháza, pk 31+200, en curva a la derecha"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Zrt"
+ ],
+ "resumen": "El 10 de enero de 2008, el tren regional de pasajeros n.º 35012 atropelló a dos trabajadores que realizaban labores de desbroce en el tramo entre las estaciones de Hejőkeresztúr y Nyékládháza (línea 89). Los trabajadores, munidos de un «Permiso de desbroce» pero sin formación en seguridad laboral ni designación de vigilante, se encontraban afilando la motosierra junto al riel dentro de la sección constructiva de la vía. La niebla densa limitaba la visibilidad por debajo de 200 metros y amortiguaba los sonidos, impidiendo que los trabajadores percibieran la aproximación del tren. Ambos fallecieron en el acto.",
+ "causa_directa": "Dos trabajadores, sin formación en seguridad laboral ni vigilante asignado, se introdujeron en la sección constructiva de la vía para afilar la motosierra junto al riel. Debido a la niebla densa no pudieron ver el tren acercándose ni oírlo, y el maquinista no pudo evitar la colisión pese a aplicar el freno de emergencia.",
+ "causas_sistemicas": "La «Autorización de desbroce» carecía de número de registro, lugar y horario precisos de ejecución. No se impartió formación en seguridad laboral a los contratistas externos, no se coordinó el tráfico con los trabajos, no se notificó a las estaciones vecinas, no se designó vigilante de seguridad y no se determinaron rutas de acceso seguras. Se detectaron múltiples autorizaciones similares emitidas sin los controles necesarios.",
+ "recomendaciones": [
+  "RA-2008-0014-1: Se recomienda a la Autoridad Nacional de Transporte que obligue a las empresas ferroviarias gestoras de infraestructura a elaborar documentos informativos escritos y guías de formación obligatoria como anexo a las autorizaciones de trabajos realizados por partes externas, complementados oralmente si es necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-01-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9604061,
+ "lng": 20.8695851,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hejőkeresztúr",
+ "estacion": "Hejőkeresztúr"
+}

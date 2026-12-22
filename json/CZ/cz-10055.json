@@ -1,0 +1,43 @@
+{
+ "id": "cz-10055",
+ "pais": "CZ",
+ "erail_id": "CZ-10055",
+ "md_es": "md-es/CZ/2021/CZ-10055 - ZZ_Olomouc_hl_n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1354/2021/DI",
+ "titulo": "Colisión de una maniobra empujada con vehículos ferroviarios estacionados en la estación Olomouc hlavní nádraží",
+ "fecha_suceso": "2021-05-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Olomouc hl. n.",
+  "provincia": null,
+  "pk": "86,982",
+  "linea": null,
+  "texto": "circuito de la estación de pasajeros, vía de estación n.º 8, pk 86,982"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de mayo de 2021 a las 9:36 h, en la estación ferroviaria Olomouc hl. n., una maniobra empujada colisionó con vehículos ferroviarios estacionados en la vía n.º 8 del circuito de la estación de pasajeros, en el pk 86,982. El suceso dejó 2 personas heridas y daños por un importe total de 26 423 Kč. La causa inmediata fue que el jefe de la cuadrilla de maniobras no dio instrucciones breves y comprensibles al maquinista para detener la maniobra antes de los vehículos estacionados. Como factor contribuyente se identificó una cadena de incumplimientos de las normas internas en la comunicación y la actuación del jefe de maniobras.",
+ "causa_directa": "No dar de forma inmediata una instrucción breve y comprensible por parte del jefe de la cuadrilla de maniobras de la 1.ª reserva de maniobras de la estación Olomouc hl. n. a la persona que conduce el vehículo ferroviario para detener la maniobra empujada de modo seguro como máximo en el punto de la vía situado delante de los vehículos ferroviarios estacionados.",
+ "causas_sistemicas": "No se ha identificado causa sistémica por parte del DI. Como factor contribuyente se señala una cadena de fallos en el cumplimiento de las normas internas del gestor de la infraestructura y del transportista por parte del jefe de la cuadrilla de maniobras en la comunicación con el controlador de tráfico y en la actuación tras detectar circunstancias peligrosas durante la maniobra.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-05-21",
+ "titulo_erail": "Train collision, 21-05-21, Olomouc hlavní nádraží station, Czech Republic",
+ "ubicacion_erail": "Olomouc hlavní nádraží station, Track No. 8, km 86,982",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5928973,
+ "lng": 17.2783556,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Olomouc hlavní nádraží",
+ "estacion": "Olomouc hlavní nádraží"
+}

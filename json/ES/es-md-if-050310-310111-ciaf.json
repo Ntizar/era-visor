@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-050310-310111-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-050310-310111-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0014/2010",
+ "titulo": "Arrollamiento de operario por tren 751 en la estación de Dueñas (Palencia)",
+ "fecha_suceso": "2010-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Dueñas",
+  "provincia": "Palencia",
+  "pk": "278+952",
+  "linea": "100 Madrid Chamartín – Hendaya",
+  "texto": "Estación de Dueñas, tramo Cubillas de Santa Marta a Venta de Baños, vía 1, sentido Venta de Baños"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 5 de marzo de 2010 a las 01:37 h, el tren de viajeros de larga distancia 751 (Madrid–Ferrol) arrolló a un operario de la empresa subcontratista MAQUISABA que realizaba trabajos de vía en la estación de Dueñas (Palencia). El operario invadió el gálibo de la vía 1 sin autorización del encargado de los trabajos de Adif. El maquinista activó el freno de emergencia pero no pudo evitar el arrollamiento. El operario falleció.",
+ "causa_directa": "El accidente se produce al invadir el operario el gálibo de la vía en el momento en que pasaba el tren 751, sin tener autorización del encargado de los trabajos (agente autorizado de Adif).",
+ "causas_sistemicas": "Ausencia de cartelones de 'Silbar Obreros' en la zona del accidente para informar a las circulaciones sobre la ejecución de trabajos. Ubicación incorrecta de una baliza de anuncio de limitación temporal de velocidad en la vía 1.",
+ "recomendaciones": [
+  "Adif – 14/10-1: Insistir en acciones formativas dirigidas a los empleados de empresas que participan en la realización de trabajos en vía, donde se ponga de manifiesto la importancia de seguir estrictamente la cadena de mando y la importancia de cumplir las órdenes con exactitud cuando se esté trabajando en la vía (o en sus inmediaciones) habiendo circulaciones simultáneamente a los trabajos.",
+  "Adif – 14/10-2: Realización de inspecciones dirigidas a neutralizar los incumplimientos de las normas establecidas para la realización de trabajos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

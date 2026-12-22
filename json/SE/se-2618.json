@@ -1,0 +1,40 @@
+{
+ "id": "se-2618",
+ "pais": "SE",
+ "erail_id": "SE-2618",
+ "md_es": "md-es/SE/2014/SE 09.07.2014 RJ2015_03.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-29/14",
+ "titulo": "Descarrilamiento del tren de mercancías 4343 entre Ovansjö y Alby, condado de Västernorrland, el 9 de julio de 2014",
+ "fecha_suceso": "2014-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Västernorrland",
+  "pk": "476+365",
+  "linea": "Ovansjö–Alby",
+  "texto": "Vía inferior en el pk 476+365, curva a la derecha de gran radio (>500 m), doble vía"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Trafikverket",
+  "Infranord AB",
+  "RWS 1435 AB"
+ ],
+ "resumen": "El tren de mercancías 4343, compuesto por dos locomotoras RC y 24 vagones, descarriló el 9 de julio de 2014 a las 15:49 entre los pk 477 y 476 en el tramo Ovansjö–Alby. El descarrilamiento comenzó en el vagón 4, y todos los vagones excepto los seis últimos descarrilaron; el tren se rompió entre los vagones 11 y 12. La causa fue una curvatura térmica (solcurve) en la vía provocada por temperaturas excepcionales (~30 °C) combinadas con un perfil de balasto deficiente en el lugar. No hubo lesiones personales, pero varios vagones sufrieron daños importantes y la infraestructura resultó gravemente dañada.",
+ "causa_directa": "En el pk 476+365 se formó una rotura de la vía debida a tensiones térmicas (curvatura térmica/solcurve). El cuarto vagón no pudo soportar la curvatura resultante y descarriló con un eje. Tras el desprendimiento de los resortes de fijación, no se pudo mantener el ancho de vía y los vagones subsiguientes descarrilaron.",
+ "causas_sistemicas": "Las deficiencias en el perfil del balasto no se detectaron durante las inspecciones realizadas porque la recepción final se hizo mediante inspección por muestreo y el lugar del accidente no estaba incluido en las muestras. Faltaba documentación de cualquier inspección posterior a la perfilación del balasto. No existía una dirección clara para el seguimiento de las actas de inspección ni un sistema para comunicar observaciones sobre condiciones de la vía entre cliente, contratista principal y subcontratistas. La temperatura sin tensión real de la vía no se había determinado desde 1997, utilizándose un valor estándar de 5 °C.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-09",
+ "titulo_erail": "Train derailment, 09-07-14, Alby - Ånge (Sweden)",
+ "ubicacion_erail": "Alby - Ånge",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

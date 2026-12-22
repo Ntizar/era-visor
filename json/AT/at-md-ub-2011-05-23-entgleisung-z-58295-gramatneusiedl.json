@@ -1,0 +1,47 @@
+{
+ "id": "at-md-ub-2011-05-23-entgleisung-z-58295-gramatneusiedl",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/UB_2011-05-23_Entgleisung_Z_58295_Gramatneusiedl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.245-IV/BAV/UUB/SCH/2011",
+ "titulo": "Descarrilamiento del tren 58295 en la estación de Gramatneusiedl, línea Wien Südbf – Nickelsdorf (Austria)",
+ "fecha_suceso": "2011-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gramatneusiedl",
+  "provincia": null,
+  "pk": "19,727",
+  "linea": "11801 Wien Südbf – Frontera estatal cerca de Nickelsdorf",
+  "texto": "Zona del punto kilométrico EK km 19,727, tramo de velocidad reducida por asentamiento geotécnico del subrasante"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen",
+  "Infrastruktur Management"
+ ],
+ "resumen": "El tren 58295 descarriló el 23 de mayo de 2011 en la zona del pk 19,727 de la línea 11801, cerca de la estación de Gramatneusiedl. Un asentamiento geotécnico del subrasante provocado por obras en la zona de pantallas hincadas causó un hundimiento de la vía y un error de torsión, que fue habilitado mediante un tramo de velocidad reducida a 60 km/h comunicado por orden escrita A. El conductor no respetó la velocidad máxima prescrita, acelerando en la zona de marcha lenta, lo que junto con los fenómenos dinámicos longitudinales del tren provocó el descarrilamiento.",
+ "causa_directa": "Incumplimiento de la velocidad reducida prescrita mediante orden A (vmax = 60 km/h). La aceleración del tren en la zona de velocidad reducida generó fenómenos dinámicos longitudinales que disminuyeron la fricción de los topes y favorecieron los movimientos verticales de los vehículos.",
+ "causas_sistemicas": "Un asentamiento geotécnico del subrasante en la zona de las pantallas hincadas provocó un hundimiento de la vía y un error de torsión. Las señales de velocidad reducida no estaban instaladas conforme a la normativa vigente al momento del descarrilamiento, y tampoco se había llevado a cabo ninguna protección técnica mediante PZB.",
+ "recomendaciones": [
+  "Comprobar si las disposiciones para la instalación de señales de velocidad reducida deben recopilarse en una normativa aplicable a todo el personal. Dirigida a: IM, NSA.",
+  "Comprobar si el plazo para la instalación de señales de velocidad reducida debe acortarse a 2 horas, como en los EK con sistema de seguridad averiado. Dirigida a: IM, NSA.",
+  "Garantizar que durante las obras que puedan influir en la posición de la vía se realice un control regular de la geometría de la vía o en caso de interrupción de los trabajos. Dirigida a: IM, NSA."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.036295,
+ "lng": 16.4883328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gramatneusiedl",
+ "estacion": "Gramatneusiedl"
+}

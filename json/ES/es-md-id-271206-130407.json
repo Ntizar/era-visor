@@ -1,0 +1,38 @@
+{
+ "id": "es-md-id-271206-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-271206-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0058/2006",
+ "titulo": "Arrollamiento de persona en paso a nivel entre Villafría y Burgos (línea Madrid-Hendaya)",
+ "fecha_suceso": "2006-12-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Villafría",
+  "provincia": "Burgos",
+  "pk": "371,068",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Paso a nivel de clase C entre las estaciones de Villafría y Burgos, trayecto BEM, en curva de transición con radio 1100 m y pendiente 5,69‰, dentro del núcleo urbano de Burgos"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "El 27 de diciembre de 2006, el tren de Media Distancia nº 8014 de RENFE arrolló a un varón de 46 años en el paso a nivel de clase C sito en el p.k. 371,068 de la línea Madrid-Hendaya, entre las estaciones de Villafría y Burgos. La víctima cruzaba las vías por un lugar no habilitado para el tránsito peatonal, con las semibarreras abatidas y los sistemas de sonería y luces activos anunciando la llegada del tren. El maquinista hizo uso reiterado del silbato pero el arrollamiento fue inevitable. No se produjeron daños materiales.",
+ "causa_directa": "Invasión indebida de las vías por la víctima, que trató de cruzar el paso a nivel por un lugar no habilitado para el tránsito de viandantes cuando se encontraban activados los sistemas de protección del paso por la llegada del tren 8014.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "En la actualidad se encuentra en fase de construcción la variante ferroviaria de Burgos, que eliminará el trazado ferroviario urbano y los pasos a nivel existentes, por lo que no se estiman recomendaciones de seguridad.",
+ "fecha": "2006-12-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

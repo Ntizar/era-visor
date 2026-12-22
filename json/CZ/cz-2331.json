@@ -1,0 +1,46 @@
+{
+ "id": "cz-2331",
+ "pais": "CZ",
+ "erail_id": "CZ-2331",
+ "md_es": "md-es/CZ/2013/ZZ_Kladno-23052013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1570/2013/DI",
+ "titulo": "Descarrilamiento de 4 vehículos del tren de mercancías Pn 69060 en la estación ferroviaria de Kladno, República Checa",
+ "fecha_suceso": "2013-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kladno",
+  "provincia": null,
+  "pk": "28,414",
+  "linea": "vía ferroviaria nacional",
+  "texto": "Estación ferroviaria de Kladno, vía de estación 11, aguja número 62, pk 28,414"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "SD-Kolejová doprava, a. s."
+ ],
+ "resumen": "El 23 de mayo de 2013 a las 16:21 h, durante la salida del tren de mercancías Pn 69060 de la estación ferroviaria de Kladno, descarrilaron 4 vehículos ferroviarios en la vía de estación 11, a la altura de la aguja número 62 (pk 28,414). El descarrilamiento fue provocado por la superación de las desviaciones operativas límite de la anchura de vía, causada a su vez por durmientes de madera podridos que impedían una retención insuficiente de los elementos de fijación. No hubo heridos y el daño total ascendió a 3 398 766 Kč. La Inspección Ferroviaria constató que el operador de la vía no había evaluado ni corregido defectos detectados previamente en mediciones de 2012 y 2013.",
+ "causa_directa": "Superación de las desviaciones operativas límite de la anchura de vía en la aguja número 62, con durmientes de madera podridos que causaban retención insuficiente de los elementos de sujeción.",
+ "causas_sistemicas": "Verificaciones e inspecciones periódicas realizadas de forma poco rigurosa a nivel operativo y ejecutivo del operador de la vía; evaluación incorrecta del estado técnico de la superestructura ferroviaria; falta de registro adecuado de los resultados de controles, inspecciones y medidas para garantizar la operatividad de la vía.",
+ "recomendaciones": [
+  "Al operador de la vía SŽDC: realizar antes del 30 de abril de 2014 una inspección extraordinaria de todas las vías y agujas asentadas sobre durmientes de madera, con especial atención al estado de los durmientes y a la retención de los elementos de fijación.",
+  "A la Autoridad Ferroviaria checa: adoptar una medida propia que garantice la aplicación de la recomendación anterior también en otros operadores de vías de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-05-23",
+ "titulo_erail": "Train derailment, 5/23/2013, Kladno station (Czech Republic)",
+ "ubicacion_erail": "Kladno station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1277192,
+ "lng": 14.113749,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kladno",
+ "estacion": "Kladno"
+}

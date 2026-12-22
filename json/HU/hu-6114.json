@@ -1,0 +1,43 @@
+{
+ "id": "hu-6114",
+ "pais": "HU",
+ "erail_id": "HU-6114",
+ "md_es": "md-es/HU/2019/HU-6114_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0235-5",
+ "titulo": "Paso de señal con indicación Alto por tren regional de pasajeros en la estación Miskolc-Repülőtér (Hungría)",
+ "fecha_suceso": "2019-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Miskolc-Repülőtér",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Miskolc-Repülőtér, vía II, derribó el cambio nº 15 y se detuvo ante el puesto de guardia"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 1 de marzo de 2019, el tren regional de pasajeros 35425 se aproximaba a la estación Miskolc-Repülőtér desde Sajóecseg. El maquinista pasó la señal de entrada con indicación ¡Alto! a 68 km/h sin observarla, aplicó frenado de emergencia tarde, derribó el cambio nº 15 y se detuvo cerca del tren 5416 que circulaba en sentido contrario. El operador de cambios dio señales manuales de ¡Alto! y colocó la señal de salida del tren 5416 en posición ¡Alto!, evitando una colisión. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El maquinista no inició a tiempo el frenado de su tren para detenerse antes de la señal de entrada con indicación ¡Alto!. Olvidó la preseñal recibida, supuso erróneamente que la señal autorizaría la continuación de la marcha y perdió la concentración en la tarea.",
+ "causas_sistemicas": "La baja carga de trabajo y la realización monótona del trabajo contribuyeron a la falta de atención del maquinista. La normativa sobre movimientos simultáneos prohibidos no exige la existencia de un control de trenes funcional, lo que puede conducir a sucesos con consecuencias graves.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-01",
+ "titulo_erail": "Spad, 01-03-19, Miskolc (Hungary)",
+ "ubicacion_erail": "Miskolc",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1338995,
+ "lng": 20.7888976,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Miskolc-Repülőtér",
+ "estacion": "Miskolc-Repülőtér"
+}

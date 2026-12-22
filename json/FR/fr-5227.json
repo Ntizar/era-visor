@@ -1,0 +1,46 @@
+{
+ "id": "fr-5227",
+ "pais": "FR",
+ "erail_id": "FR-5227",
+ "md_es": "md-es/FR/2016/FR 26.12.2016 rapport_beatt_2016_012 - Antibes.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2016-012",
+ "titulo": "Paso de una señal en rojo y batido del desvío 1310a por un TER en la estación de Antibes (06)",
+ "fecha_suceso": "2016-12-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Antibes",
+  "provincia": "Alpes Marítimos (06)",
+  "pk": null,
+  "linea": "Marsella – Ventimiglia",
+  "texto": "Estación de maniobras de Antibes, desvío 1310a, vía 2"
+ },
+ "entidades": [
+  "SNCF Mobilités",
+  "SNCF Réseau"
+ ],
+ "resumen": "El 26 de diciembre de 2016, el tren TER n.º 86036 (automotor Z55500) superó la señal de stop presentada en el panel C1324 de la estación de Antibes, batiendo el desvío 1310a. El suceso ocurrió a las 16 h 04, con riesgo de convergencia con un TGV que circulaba por la vía central. La causa directa fue la falta de atención del maquinista durante la preparación y conducción del tren, sumada a la pasividad ante la activación de una repetición inesperada «señal cerrada». Tres sistemas de cobertura no tuvieron efecto: el KVB (indisponibilidad no detectada), el detonador de stop (aislamiento acústico de la cabina) y la repetición de señales (infracción de la norma profesional).",
+ "causa_directa": "Paso del tren TER n.º 86036 por la señal de stop presentada en el panel C1324, consecuencia de la falta de atención del maquinista en la preparación y conducción del tren, así como de su pasividad ante la activación de una repetición inesperada «señal cerrada».",
+ "causas_sistemicas": "Tres sistemas de cobertura no tuvieron efecto: el KVB (fallo informático no detectado por el maquinista al poner en servicio la cabina), el detonador de stop (aislamiento acústico de cabinas modernas que dificulta la percepción) y la repetición de señales (infracción de la norma profesional de parada inmediata). Además, el agente de circulación tenía formación inadecuada para la gestión del puesto de Antibes y su diagnóstico resultó erróneo.",
+ "recomendaciones": [
+  "R1 (destinatario: SNCF Mobilités): Poner en marcha en el plazo más breve posible en todo el parque afectado equipado en KVB sobre DMI ERTMS la corrección del fallo informático que provoca el apagado de la pantalla del cuadro de mando.",
+  "R2 (destinatario: SNCF Réseau): Poner en marcha inmediatamente para los agentes trasladados de SNCF Mobilités a SNCF Réseau y que deban ocupar un puesto de agente de circulación un módulo completo de formación «Agente de Circulación Doble Vía»."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-12-26",
+ "titulo_erail": "Operational event, 26-12-16, Antibes (France)",
+ "ubicacion_erail": "Antibes",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.5859644,
+ "lng": 7.1193753,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Antibes",
+ "estacion": "Antibes"
+}

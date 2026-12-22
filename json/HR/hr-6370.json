@@ -1,0 +1,43 @@
+{
+ "id": "hr-6370",
+ "pais": "HR",
+ "erail_id": "HR-6370",
+ "md_es": "md-es/HR/2020/HR-6370 - Interim Statement.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/20-02/60",
+ "titulo": "Incendio de un tren de pasajeros serie 7121 integrado en el tren número 6016 cerca de Našice, Croacia",
+ "fecha_suceso": "2020-10-16",
+ "tipo_informe": "interino",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Našice",
+  "provincia": null,
+  "pk": "072+600",
+  "linea": "Varaždin - Dalj (R202)",
+  "texto": "Vía abierta R202, PK 072+600, cerca de la estación de Našice (PK 071+582), sentido Varaždin - Dalj"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ Putnički prijevoz d.o.o."
+ ],
+ "resumen": "El 16 de octubre de 2020 a las 21:10 h, durante la circulación del tren de pasajeros número 6016 por la vía R202 en el PK 072+600 cerca de la estación de Našice, se produjo un incendio en el conjunto motor diésel serie 7121-101. El tren transportaba aproximadamente 60 pasajeros y personal de acompañamiento. Ninguna persona resultó herida, pero el conjunto motor diésel quedó completamente consumido por el fuego. La AIN croata abrió la investigación el 12 de noviembre de 2020 y elaboró una declaración preliminar publicada el 21 de octubre de 2021.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Declaración preliminar; se prevé la emisión del Informe Final en noviembre de 2021. Se realizó también una investigación criminal independiente por parte de la Policía de Našice y la Fiscalía del Estado croata.",
+ "fecha": "2020-10-16",
+ "titulo_erail": "Fire in RS, 16-10-20, Railway station Nasice (Croatia)",
+ "ubicacion_erail": "Railway station Nasice",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4964457,
+ "lng": 18.1244006,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Našice",
+ "estacion": "Našice"
+}

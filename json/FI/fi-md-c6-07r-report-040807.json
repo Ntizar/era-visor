@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-c6-07r-report-040807",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C6-07R-Report-040807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C6/2007R",
+ "titulo": "Volcadura de un vagón cisterna cargado con ácido nítrico en la estación de clasificación de Kemira GrowHow Oyj en Siilinjärvi",
+ "fecha_suceso": "2007-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Siilinjärvi, estación industrial de Kemira GrowHow Oyj",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 64, playa de vías de clasificación de Kemira GrowHow Oyj"
+ },
+ "entidades": [
+  "Kemira GrowHow Oyj",
+  "VR-Yhtymä Oy",
+  "VR Cargo"
+ ],
+ "resumen": "El 4 de agosto de 2007 a las 6:24, en la estación de clasificación de Kemira GrowHow Oyj en Siilinjärvi, un vagón cisterna cargado con ácido nítrico chocó contra un aparato de guardaaguja (derailer) durante una maniobra de empuje, descarrilando y volcando. El vagón siguiente también descarriló pero permaneció en pie. Solo se filtraron unos 2 litros de ácido nítrico, que fueron recogidos. El coste total fue inferior a 50 000 euros y no hubo víctimas.",
+ "causa_directa": "El aparato de guardaaguja no se había retirado antes de empujar el tren hacia la vía en cuestión, y el aparato que había quedado puesto no se detectó a tiempo.",
+ "causas_sistemicas": "La función del semáforo puede ser engañosa: muestra señal blanca de circulación autorizada aunque el desvío V076 esté en posición normal hacia la vía 64. El semáforo no tiene interdependencia con la función del aparato de guardaaguja, y la vía 64 carece de desvío de seguridad u otra protección suficiente conforme a las instrucciones RATOn para vías de carga de sustancias peligrosas. Además, el jefe de maniobras dio la orden de empujar sin haber asegurado previamente la ruta de circulación.",
+ "recomendaciones": [
+  "[S247] Asegurar siempre el correcto funcionamiento del aparato de guardaaguja de modo que no sea posible el uso indebido ni que quede puesto en la vía por olvido.",
+  "[S247] Los aparatos de guardaaguja deberían tener siempre interdependencia con el desvío que conduce a la vía correspondiente.",
+  "[S247] Las estaciones de clasificación donde se manipulan sustancias peligrosas deberían construirse siempre conforme a las normativas vigentes (VAK/RATOn)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-ki-ma",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/KI_Ma&.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-14-31",
+ "titulo": "Descarrilamiento de vagones en la parada de Mađarevo, línea R201 Zaprešić-Čakovec (Croacia)",
+ "fecha_suceso": "2014-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mađarevo",
+  "provincia": null,
+  "pk": "068+720",
+  "linea": "R201 Zaprešić-Čakovec",
+  "texto": "Parada de Mađarevo, km 068+720, sentido Varaždin–Budinšćina"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Pružne građevine d.o.o."
+ ],
+ "resumen": "El 11 de julio de 2014, hacia las 18 h, un tren de uso especial n.º 79151 que circulaba a 40 km/h por la línea R201 Zaprešić-Čakovec desde Varaždin hacia Budinšćina sufrió el descarrilamiento de un vagón de carga de dos ejes (matrícula 44 78 9090 204-5 Ukk-ž) junto a la parada de Mađarevo. El descarrilamiento se debió a la rotura de la hoja de muelle de la rueda izquierda del segundo eje del vagón. No hubo heridos ni fallecidos, pero se produjeron daños menores en el vagón y la infraestructura. El tráfico quedó interrumpido durante 12 h y 50 min mientras se izaba el vagón y se remolcaba hasta la estación de Budinšćina, organizándose transporte alternativo en autobús.",
+ "causa_directa": "Rotura de la hoja de muelle de la rueda izquierda del segundo eje del vagón para usos especiales. Dado que el muelle roto fue desechado antes de ser inspeccionado, no se determinó la causa de la rotura.",
+ "causas_sistemicas": "La definición legal croata de transportista ferroviario no cubre a empresas como Pružne građevine d.o.o., que participan diariamente en el tráfico ferroviario sin estar registradas como operador ferroviario, lo que genera un vacío en la obligación de cumplir los requisitos de seguridad del sistema ferroviario.",
+ "recomendaciones": [
+  "Al Ministerio de Asuntos Marítimos, Transporte e Infraestructura: ampliar la definición de transportista ferroviario en la Ley sobre Seguridad e Interoperabilidad del Sistema Ferroviario conforme a la Directiva 2004/49/CE, para garantizar que la seguridad del sistema ferroviario sea respetada por toda empresa que utilice infraestructura ferroviaria no excluida según el artículo 2, apartado 2, de dicha Directiva, independientemente de si el transporte es la actividad principal de la empresa o no."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1695681,
+ "lng": 16.3105644,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mađarevo",
+ "estacion": "Mađarevo"
+}

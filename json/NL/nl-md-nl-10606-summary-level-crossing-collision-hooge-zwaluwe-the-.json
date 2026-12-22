@@ -1,0 +1,44 @@
+{
+ "id": "nl-md-nl-10606-summary-level-crossing-collision-hooge-zwaluwe-the-",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2024/nl-10606 - summary 'level crossing collision hooge zwaluwe (the netherlands)' dt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de mercancías y un camión en el paso a nivel de Zanddijk en Hooge Zwaluwe",
+ "fecha_suceso": "2024-08-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Lage Zwaluwe – Oosterhout Weststad",
+  "texto": "Paso a nivel sin protección de Zanddijk en Hooge Zwaluwe, tramo de línea ferroviaria portuaria e industrial utilizado exclusivamente por trenes de mercancías"
+ },
+ "entidades": [
+  "ProRail",
+  "DB Cargo Nederland"
+ ],
+ "resumen": "El 28 de agosto de 2024, un tren de mercancías colisionó con un camión que cruzaba el paso a nivel sin protección de Zanddijk en Hooge Zwaluwe. El maquinista falleció y uno de sus dos compañeros resultó herido; el conductor del camión no sufrió lesiones. La causa directa fue que el conductor del camión accedió al paso a nivel cuando un tren se aproximaba, sin verlo hasta estar ya sobre la vía. El diseño del lugar, la vegetación y la baja frecuencia de tráfico ferroviario generaban una falsa percepción de que el tramo no estaba en uso.",
+ "causa_directa": "El conductor del camión accedió al paso a nivel sin protección cuando un tren de mercancías se aproximaba. El conductor solo vio el tren cuando ya estaba sobre el paso a nivel.",
+ "causas_sistemicas": "El diseño y los alrededores del paso a nivel (vegetación, zona rural, baja frecuencia de tráfico) generaban en los usuarios la expectativa de que no se acercaría un tren. El gestor de la infraestructura ferroviaria, la empresa ferroviaria y el gestor de la infraestructura vial no valoraron estos riesgos. Los maquinistas operaban desde la plataforma exterior, lo que los hacía vulnerables, y las instrucciones de la empresa ferroviaria eran poco claras sobre si estaba permitido operar de ese modo en este tramo.",
+ "recomendaciones": [
+  "A ProRail: Considerar el comportamiento de los usuarios de la vía en pasos a nivel con baja frecuencia de tráfico dentro del Modelo de Riesgo de Pasos a Nivel (NORM).",
+  "A ProRail: Implementar medidas para garantizar activamente la seguridad en los pasos a nivel fuera de la red de pasajeros; si no son viables, considerar la eliminación del paso a nivel o del tramo de línea.",
+  "Al Secretario de Estado de Infraestructura y Gestión del Agua: Definir quién asume qué responsabilidad y costes en materia de seguridad en los pasos a nivel, incluso fuera de la red de pasajeros.",
+  "A DB Cargo Nederland: En la Evaluación y Valoración de Riesgos, instar activamente a los maquinistas a notificar riesgos para la seguridad, identificando también los relacionados con pasos a nivel sin protección.",
+  "A DB Cargo Nederland: Compartir estos riesgos y medidas con otras empresas ferroviarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-08-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

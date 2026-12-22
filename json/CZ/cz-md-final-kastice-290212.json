@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-final-kastice-290212",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/Final_Kastice-290212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-832/2012/DI",
+ "titulo": "Colisión del tren R 1195 con un camión en el paso a nivel P 1714 en la estación de Kaštice, con descarrilamiento",
+ "fecha_suceso": "2012-02-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kaštice",
+  "provincia": null,
+  "pk": "186,463",
+  "linea": "Most – Plzeň hl. n.",
+  "texto": "Paso a nivel activo P 1714 equipado con semáforos luminosos sin barreras (PZZ-AC), pk 186,463, en el ámbito de la estación de Kaštice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de febrero de 2012 a las 14:13 h, el tren regional de pasajeros R 1195 que circulaba desde la estación de Most hasta la estación de Plzeň hl. n. colisionó en el paso a nivel P 1714 (pk 186,463) con un camión con remolque cargado con astillas de madera. El conductor del camión no respetó la alarma luminosa y sonora del paso a nivel y entró en el espacio cerrado al tráfico por carretera. Como consecuencia de la colisión, el coche de mando descarriló y volcó, y simultáneamente descarriló la locomotora. Se produjeron 10 heridos y daños por un total de 12 615 533 CZK.",
+ "causa_directa": "Entrada no autorizada de un vehículo de transporte por carretera con remolque en el paso a nivel ferroviario en el momento en que se estaba emitiendo la alarma por sonido intermitente y la alarma por dos luces rojas intermitentes alternas del dispositivo de enclavamiento del paso a nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s.o.: aumentar la seguridad en los pasos a nivel protegidos por dispositivo luminoso sin barreras, instalando alarma mecánica complementaria (barreras) en la mayor medida posible; exigir que los nuevos pasos a nivel estén protegidos con barreras.",
+  "A la Autoridad Ferroviaria Checa (NSA): adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también en los demás gestores de infraestructuras ferroviarias, regionales y vías privadas de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2616928,
+ "lng": 13.4179357,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaštice",
+ "estacion": "Kaštice"
+}

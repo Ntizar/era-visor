@@ -1,0 +1,51 @@
+{
+ "id": "at-587",
+ "pais": "AT",
+ "erail_id": "AT-587",
+ "md_es": "md-es/AT/2007/Steyregg_27.02.2007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795 052 II/BAV/UUB/SCH/2007",
+ "titulo": "Admisión no autorizada del tren 3870 en un tramo de vía ocupado en la estación de Steyregg (Austria)",
+ "fecha_suceso": "2007-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Steyregg",
+  "provincia": null,
+  "pk": "5,891",
+  "linea": "Línea 22101 Linz Hbf – frontera estatal hacia Summerau-(Horni Dvoriste)",
+  "texto": "Estación de Steyregg, vía 1, pk 5,891, a la altura del desvío 2"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Traktion GmbH"
+ ],
+ "resumen": "El 27 de febrero de 2007 a las 15:43 h, en la estación de Steyregg (línea ÖBB 22101), el tren regional Z 3870 fue admitido sin autorización en la vía 1, que estaba ocupada por el tren de mercancías Z 44507 detenido para realizar un cruce. La causa fue un defecto técnico del electroimán de bloqueo de ruta que permitió cancelar prematuramente la ruta de circulación del tren entrante antes de la ocupación del punto de cierre, posibilitando colocar la aguja 1 en posición directa. El tren Z 3870 accedió a la vía 1 ocupada y el conductor detectó la circulación incorrecta, iniciando un frenado de emergencia y deteniéndose a unos 70 m del tren detenido. La línea permaneció cerrada hasta las 18:45 h.",
+ "causa_directa": "Desgaste mecánico del electroimán de bloqueo de ruta «A/H», lo que posibilitó la devolución prematura de la palanca de fijación de ruta, permitiendo colocar la aguja en posición directa con la vía aún ocupada.",
+ "causas_sistemicas": "La instalación de seguridad ferroviaria de la estación de Steyregg (enclavamiento central mecánico tipo 5007 con dos electroimanes de bloqueo de itinerario) existía únicamente una vez en toda la red ÖBB. No era posible establecer límites técnicos de desgaste para el bulón del electroimán de bloqueo, lo que requería una renovación programada como máximo cada 6 años.",
+ "recomendaciones": [
+  "Revisión de todos los electroimanes de bloqueo de ruta de diseño idéntico (destinatario: ÖBB-Infrastruktur Betrieb AG; ya realizada).",
+  "Los dos bulones de los electroimanes de bloqueo de itinerario deben renovarse en el marco de las revisiones generales, como máximo cada 6 años (destinatario: ÖBB-Infrastruktur Betrieb AG).",
+  "En la inspección mensual, comprobar la caída ligera y completa, así como el bloqueo mecánico seguro de los electroimanes de bloqueo de itinerario por un empleado cualificado (destinatario: ÖBB-Infrastruktur Betrieb AG).",
+  "Las ÖBB deben presentar al Ministerio Federal de Transporte, Innovación y Tecnología un concepto sobre la metodología para la construcción de una nueva instalación de seguridad ferroviaria en la estación de Steyregg antes de finales de septiembre de 2007.",
+  "Se sugiere que en el subapartado «Instalación de seguridad» se tenga debidamente en cuenta la verificación del circuito de liberación de itinerarios junto con su correspondiente iluminación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-02-27",
+ "titulo_erail": "Other, 27/02/2007, Strecke 22101 von Linz Hbf nach Staatsgrenze n. Summerau-(Horni Dvoriste) im Bahnhof Steyregg Gleis 1 km 5,891 Line 22101 from Linz Hbf to border n. Summerau-(Horni Dvoriste) in the station of Steyregg track 1 km 5,891 (Austria)",
+ "ubicacion_erail": "Strecke 22101 von Linz Hbf nach Staatsgrenze n. Summerau-(Horni Dvoriste) im Bahnhof Steyregg Gleis 1 km 5,891 Line 22101 from Linz Hbf to border n. Summerau-(Horni Dvoriste) in the station of Steyregg track 1 km 5,891",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2845439,
+ "lng": 14.3611614,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Steyregg",
+ "estacion": "Steyregg"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "pt-5759",
+ "pais": "PT",
+ "erail_id": "PT-5759",
+ "md_es": "md-es/PT/2017/PT 27.09.2017 F_RI2018_05_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F2018/05",
+ "titulo": "Descarrilamiento de locomotora en maniobras en la placa giratoria de la estación de Régua, el 27-09-2017",
+ "fecha_suceso": "2017-09-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Régua",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Placa giratoria de la estación de Régua"
+ },
+ "entidades": [
+  "Comboios de Portugal, E.P.E.",
+  "Infraestruturas de Portugal, S.A.",
+  "Instituto da Mobilidade e dos Transportes, I.P. (IMT)"
+ ],
+ "resumen": "El 27 de septiembre de 2017, una locomotora de la serie 1400 descarriló durante maniobras en la placa giratoria de la estación de Régua, Portugal. El suceso ocurrió al realizar una maniobra en la que el itinerario estaba mal establecido y no fue verificado correctamente por observación directa junto a la placa giratoria. El maquinista no solicitó el acompañamiento de un agente de apoyo al tratarse de una maniobra compleja. La investigación fue realizada por el GPIAAF.",
+ "causa_directa": "Error de concepción basado en el conocimiento por parte del operador de maniobras responsable de la realización de los itinerarios, que no efectuó la verificación/control del itinerario por observación directa junto a la placa giratoria, lo que le habría permitido detectar que el itinerario estaba mal establecido.",
+ "causas_sistemicas": "Déficit en la planificación de las maniobras a realizar; el maquinista no solicitó acompañamiento para la maniobra compleja; factores humanos asociados a la ejecución de maniobras; centralización de operaciones desde lugares remotos respecto al lugar de la maniobra.",
+ "recomendaciones": [
+  "Al IMT: evaluar, junto con el gestor de infraestructura y los operadores ferroviarios, las reglas establecidas en la IG 4 frente al contexto actual de reducción de recursos humanos y centralización de operaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-09-27",
+ "titulo_erail": "Train derailment, 27-09-17, Régua (Portugal)",
+ "ubicacion_erail": "Régua",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.1585519,
+ "lng": -7.7836522,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Régua",
+ "estacion": "Régua"
+}

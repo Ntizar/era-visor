@@ -1,0 +1,46 @@
+{
+ "id": "cz-5400",
+ "pais": "CZ",
+ "erail_id": "CZ-5400",
+ "md_es": "md-es/CZ/2017/CZ 30.07.2017 ZZ Lochovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2611/2017/DI",
+ "titulo": "Colisión del tren Os 27714 con un automóvil en el paso a nivel P558 entre Hostomice pod Brdy y Lochovice",
+ "fecha_suceso": "2017-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hostomice pod Brdy",
+  "provincia": null,
+  "pk": "25,744",
+  "linea": "Zadní Třebaň – Lochovice",
+  "texto": "Paso a nivel P558 entre la estación de circulación D3 Hostomice pod Brdy y la estación ferroviaria de Lochovice, vía ferroviaria categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 30 de julio de 2017 a las 17:13 h, el tren regional de pasajeros Os 27714 colisionó con un automóvil en el paso a nivel P558, situado en el pk 25,744 de la línea Zadní Třebaň – Lochovice, entre las estaciones de Hostomice pod Brdy y Lochovice. El conductor del automóvil, pese a la alerta luminosa (dos luces rojas intermitentes) y sonora del dispositivo de seguridad del paso a nivel, entró indebidamente en el mismo cuando se aproximaba el tren. El maquinista aplicó la frenada de acción rápida y advirtió con la bocina, pero la corta distancia impidió evitar la colisión. El conductor del automóvil falleció en el acto.",
+ "causa_directa": "Entrada indebida del automóvil en el paso a nivel en el momento en que se emitía la alerta luminosa (dos luces rojas intermitentes alternas) y sonora del aparato de enclavamiento del paso a nivel y en el que se aproximaba un tren.",
+ "causas_sistemicas": "No se detectó ninguna causa sistémica derivada del marco jurídico ni del uso del sistema de garantía de la seguridad.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: iniciar con el gestor de la infraestructura negociaciones sobre la modificación del modo de protección del paso a nivel P558, dotándolo de barreras, dado que ya se produjeron colisiones en 2010 y 2016 y es de doble vía.",
+  "A la Autoridad Ferroviaria: adoptar medidas propias para garantizar la realización de las recomendaciones de seguridad anteriores sobre pasos a nivel (expediente 877/2012/DI), dado que los pasos a nivel sin barreras producen el mayor número de colisiones con consecuencias más graves."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-07-30",
+ "titulo_erail": "Level crossing accident, 30-07-17, open line between Neumetely - Lochovice stations (Czech Republic)",
+ "ubicacion_erail": "open line between Neumetely - Lochovice stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8314863,
+ "lng": 14.047835,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hostomice pod Brdy",
+ "estacion": "Hostomice pod Brdy"
+}

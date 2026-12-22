@@ -1,0 +1,47 @@
+{
+ "id": "no-5242",
+ "pais": "NO",
+ "erail_id": "NO-5242",
+ "md_es": "md-es/NO/2017/NO 02.02.2017 2018-01 Holstein.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/01",
+ "titulo": "Muerte de una niña al caer entre el andén y un tren de metro en la estación de Holstein, Oslo",
+ "fecha_suceso": "2017-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Holstein",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Sognsvannsbanen",
+  "texto": "Estación de metro de Holstein, línea 5 hacia Sognsvann, tercera antes de la terminal"
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Oslo Vognselskap AS"
+ ],
+ "resumen": "Una niña de 16 años falleció al caer entre el andén y un tren de metro que salía de la estación de Holstein en Oslo. La joven había bajado del tren y realizaba un movimiento tipo baile en el andén cuando se tambaleó hacia el tren en movimiento y cayó a la vía en el hueco entre los conjuntos acoplados. El maquinista no advirtió la caída y fue informado en la estación terminal. La investigación no encontró fallos directos en el andén, el tren ni los procedimientos operativos.",
+ "causa_directa": "La niña realizó un movimiento de giro tipo baile en el andén mientras el tren estaba en movimiento, se tambaleó hacia el tren y pisó entre el andén y el lado del tren, cayendo a la vía en el hueco donde están acoplados los conjuntos.",
+ "causas_sistemicas": "Existen huecos entre los coches y en los puntos de acoplamiento lo suficientemente grandes para que personas caigan a la vía. No hay barreras físicas entre andenes y vía en las estaciones de metro de Oslo y Akershus. Tras un accidente similar en Høyenhall en 2013, Sporveien T-banen AS elaboró un análisis de riesgo con cinco medidas propuestas, pero algunas no se implementaron, incluyendo campañas de concienciación.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2018/01T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Sporveien T-banen AS que evalúe medidas que alerten a los viajeros del peligro de caer a la vía.",
+  "Recomendación JB n.º 2018/02T: Se recomienda a la Autoridad Ferroviaria Estatal que dé seguimiento al trabajo posterior de Sporveien T-banen AS para evaluar medidas en los trenes que reduzcan el riesgo de caer entre el tren y el andén.",
+  "Recomendación JB n.º 2018/03T: Se recomienda a la Autoridad Ferroviaria Estatal que dé seguimiento a que Sporveien T-banen AS tenga controlada la distancia entre el lado del tren y el borde del andén y que esta se mantenga al mínimo."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-02-02",
+ "titulo_erail": "Accident to persons caused by RS in motion, 02-02-17, Holstein (Norway)",
+ "ubicacion_erail": "Holstein",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9604561,
+ "lng": 10.7408722,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holstein",
+ "estacion": "Holstein"
+}

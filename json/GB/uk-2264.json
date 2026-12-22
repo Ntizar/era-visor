@@ -1,0 +1,49 @@
+{
+ "id": "uk-2264",
+ "pais": "GB",
+ "erail_id": "UK-2264",
+ "md_es": "md-es/UK/2013/140306_R052014_Lebanon_Road_13042013.md",
+ "modelo": "qwen4-max",
+ "expediente": "05/2014",
+ "titulo": "Tranvía circulando con las puertas abiertas en London Tramlink, Croydon",
+ "fecha_suceso": "2013-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lebanon Road y Sandilands",
+  "provincia": "Croydon, al sur de Londres",
+  "pk": null,
+  "linea": "London Tramlink (West Croydon–Beckenham Junction)",
+  "texto": "Entre las paradas de tranvía de Lebanon Road y Sandilands, en Croydon; tramo de doble vía separado de la calzada, sentido este"
+ },
+ "entidades": [
+  "Tram Operations Ltd",
+  "London Tramlink",
+  "Transport for London",
+  "Bombardier Transportation"
+ ],
+ "resumen": "El sábado 13 de abril de 2013, entre las 17:33 y las 17:38 hrs, el tranvía nº 2548 que cubría el trayecto de West Croydon a Beckenham Junction partió de las paradas de Lebanon Road y Sandilands con todas las puertas del lado izquierdo abiertas. Algunas puertas se cerraron automáticamente en el trayecto, pero un juego permaneció abierto durante todo el suceso, recorriendo casi 600 metros y alcanzando 27 km/h. El suceso terminó cuando un controlador de la sala de control de Therapia Lane observó por CCTV que el tranvía había salido de Sandilands con las puertas abiertas y consiguió detenerlo. No hubo víctimas, pero existía riesgo de lesiones graves porque el tranvía iba lleno y varios pasajeros estaban de pie junto a las puertas.",
+ "causa_directa": "El conductor activó accidentalmente el interruptor de Anulación de Averías (Fault Override), que elude el enclavamiento puerta-tracción, mientras intentaba resolver una avería del tranvía. Además, no cerró ni comprobó las puertas antes de salir de Lebanon Road y Sandilands, distraído por la avería y convencido de que el tranvía no podía moverse con puertas abiertas.",
+ "causas_sistemicas": "El diseño de los controles y pantallas de la cabina favoreció la activación accidental del interruptor de anulación de averías y la falta de percepción del estado de las puertas. Fallos de comunicación entre conductor y pasajeros y entre conductor y controlador (incluida la mala calidad del sistema de radio) impidieron detectar el problema antes de salir de Sandilands. También influyeron deficiencias en la formación y los procedimientos de gestión de averías y en el registro y seguimiento de las averías comunicadas.",
+ "recomendaciones": [
+  "Tram Operations Ltd: revisar la política de comunicaciones verbales para evitar llamadas por móvil a conductores con el tranvía en movimiento, minimizar la comunicación por radio en marcha (especialmente asuntos complejos como averías) y potenciar las repeticiones (readbacks) en comunicaciones críticas para la seguridad.",
+  "Tram Operations Ltd: revisar los módulos de formación y procedimientos de gestión de averías para mejorar la comprensión de modos de avería y efectos de los conmutadores de anulación, la cooperación conductor-controlador y aclarar el procedimiento para averías críticas tipo Alpha (número de intentos y retirada del servicio).",
+  "London Tramlink, en colaboración con Tram Operations Ltd: mejorar las pantallas y el rotulado de todas las cabinas, con indicación destacada del estado de las puertas e información clara sobre la función y efectos de la anulación de averías y otras anulaciones críticas.",
+  "Operadores de tranvías del Reino Unido: evaluar los controles de cabina de las flotas actuales y futuras que anulan sistemas de seguridad, valorar el riesgo de accionamiento accidental e implantar soluciones para minimizarlo.",
+  "Office of Rail Regulation: garantizar que se publique orientación adecuada y accesible a largo plazo sobre principios de ergonomía para el diseño de interfaces de cabina, incluida la protección de controles de seguridad frente a accionamientos accidentales.",
+  "Tram Operations Ltd: mejorar la claridad y coherencia del diseño de los controles y pantallas para pasajeros (alarmas de emergencia, intercomunicadores), teniendo en cuenta los resultados del proyecto T052c de RSSB.",
+  "London Tramlink: desarrollar e implantar un programa para priorizar y acelerar la actualización del sistema de radio, mejorando cobertura e intensidad de señal en toda la red (incluidos túneles) y su fiabilidad con meteorología adversa.",
+  "Tram Operations Ltd: mejorar los procesos de comunicación de averías para asegurar que se registren y se les dé seguimiento hasta su resolución."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Acciones ya adoptadas: memorándum de TOL a controladores (18/04/2013) y notificación operativa a conductores (20/06/2013); modificación de Bombardier del conmutador de anulación de averías con tapa operable mediante llave y sello verde instalada en toda la flota CR4000; nuevo procedimiento de comprobación física de puertas antes de accionar la anulación; nuevas terminales de radio en la sala de control (agosto de 2013).",
+ "fecha": "2013-04-13",
+ "titulo_erail": "Accident to persons caused by RS in motion, 4/13/2013, Lebanon Road, Sandilands. Croydon (United Kingdom)",
+ "ubicacion_erail": "Lebanon Road, Sandilands. Croydon",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

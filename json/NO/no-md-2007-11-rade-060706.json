@@ -1,0 +1,45 @@
+{
+ "id": "no-md-2007-11-rade-060706",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/2007-11 Rade-060706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2007/11",
+ "titulo": "Descarrilamiento de un tren de mercancías en la estación de Råde, línea Østfold (Noruega)",
+ "fecha_suceso": "2006-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Råde",
+  "provincia": null,
+  "pk": "77,5",
+  "linea": "Østfold",
+  "texto": "Pk 77,5 en la estación de Råde, dirección a Onsøy, vía única electrificada, curva suave a la derecha"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Administración Nacional de Ferrocarriles de Noruega"
+ ],
+ "resumen": "El 6 de julio de 2006, el tren de mercancías 45955 descarriló al salir de la estación de Råde en la línea Østfold. Los vagones 5-7 y 9-10 descarrilaron tras producirse un pandeo de la vía provocado por las fuerzas compresivas en los raíles debido a altas temperaturas (estimadas en 50-60 °C). Se dañaron aproximadamente 500 traviesas y dos mástiles de catenaria. No hubo lesiones personales.",
+ "causa_directa": "Pandeo de la vía en una curva con geometría horizontal alterada respecto a la neutralización original, combinado con resistencia debilitada al desplazamiento lateral y temperaturas de raíl posiblemente superiores a las suposiciones normativas (hasta 50-60 °C).",
+ "causas_sistemicas": "La temperatura de neutralización real de la vía no se verificaba mediante puntos de referencia fijos de topografía; los equipos para inspeccionar las tensiones reales en la vía no se utilizaban regularmente; baja concienciación organizativa sobre el peligro de acodamiento; estabilizaciones manuales realizadas durante período de calor intenso persistente sin las precauciones necesarias.",
+ "recomendaciones": [
+  "Recomendación JB nº 2007/21T: La Inspección Ferroviaria Nacional de Noruega debe ordenar a la Administración Ferroviaria Nacional que investigue si existen condiciones en la normativa, los métodos, la formación, la organización o la asignación de recursos que deban modificarse para prevenir acodamientos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Los datos del registrador de viaje de la locomotora desaparecieron tras ser entregados a EuroMaint en Sävenes el 07/07/2006. Investigación de alcance limitado con formato simplificado.",
+ "fecha": "2006-07-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3475892,
+ "lng": 10.8652217,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Råde",
+ "estacion": "Råde"
+}

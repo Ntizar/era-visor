@@ -1,0 +1,47 @@
+{
+ "id": "uk-5183",
+ "pais": "GB",
+ "erail_id": "UK-5183",
+ "md_es": "md-es/UK/2016/UK 07.08.2016 R092017_170525_Balham.md",
+ "modelo": "qwen4-max",
+ "expediente": "09/2017",
+ "titulo": "Pasajero fallecido al golpear un pórtico de señalización tras asomarse por la ventana cerca de Balham, Londres",
+ "fecha_suceso": "2016-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Balham",
+  "provincia": "sur de Londres",
+  "pk": null,
+  "linea": "London Victoria–Brighton (VTB1)",
+  "texto": "Pórtico de señalización VC641 en torno a 5 millas 12 cadenas desde London Victoria, vía rápida de Brighton sentido ascendente, al aproximarse a la bifurcación de Balham; curva a izquierda de radio 600 m"
+ },
+ "entidades": [
+  "Govia Thameslink Railway Limited (GTR)",
+  "Network Rail"
+ ],
+ "resumen": "Aproximadamente a las 17:24 h del domingo 7 de agosto de 2016, un pasajero del servicio Gatwick Express de las 17:05 h desde el Aeropuerto de Gatwick hasta London Victoria sufrió lesiones mortales en la cabeza al sacar la cabeza por una ventana e impactar contra un pórtico de señalización cerca de Balham, en el sur de Londres. El tren, una unidad eléctrica de Clase 442 (442 411), circulaba a unos 61 mph (98 km/h) por la vía rápida de Brighton de sentido ascendente. La ventana estaba en una puerta frente al compartimento del revisor, accesible a los pasajeros aunque no destinada a su uso. La distancia de seguridad entre el tren y el pórtico cumplía las normas para estructuras existentes, pero era inferior al mínimo recomendado para nuevas estructuras en líneas con trenes de ventanas abribles. No se halló evidencia que explique por qué el pasajero sacó la cabeza por la ventana.",
+ "causa_directa": "La cabeza del pasajero estaba fuera de la ventana, no había nada que impidiera a los pasajeros abrir la ventana o asomarse por ella, y la distancia de seguridad entre el tren y el pórtico de señalización era inferior al estándar normal.",
+ "causas_sistemicas": "El proceso de evaluación de compatibilidad del tren con la ruta no identificó el riesgo derivado de combinar distancias de seguridad reducidas en las estructuras con ventanas de pasajeros abribles; la holgura, aunque conforme a las normas para estructuras existentes, era inferior al mínimo recomendado por la industria para nuevas estructuras donde circulan trenes con ventanas abribles.",
+ "recomendaciones": [
+  "Network Rail, en colaboración con los operadores de trenes, debe introducir un proceso para intercambiar con los operadores los datos sobre las holguras entre las estructuras y los trenes a la altura de las ventanas, de modo que puedan tomar decisiones más informadas sobre la gestión del riesgo asociado a las ventanas abiertas.",
+  "Los operadores de trenes con material rodante de ventanas abiertas deben evaluar el riesgo derivado de la holgura reducida fuera de dichas ventanas e implementar toda medida razonablemente practicable para mitigarlo, basándose en los datos de Network Rail, considerando medios para impedir que las personas se asomen y/o mejorar la señalización de advertencia, abordando los riesgos para pasajeros y personal.",
+  "Punto de aprendizaje: importancia del control y la gestión periódicos del perfil de la estructura cuando las holguras se reducen respecto a lo normal, conforme a los estándares de Network Rail; cuando las mediciones se hacen a la altura del raíl debe considerarse explícitamente la holgura en el sector superior, teniendo en cuenta el alabeo y la curvatura de la vía, los salientes de la estructura y el vuelco del vehículo."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones se dirigen también a la Office of Rail and Road (ORR) para su seguimiento conforme al artículo 12 de las Reglamentaciones de 2005. Las unidades de Clase 442 fueron sustituidas por unidades de Clase 387.",
+ "fecha": "2016-08-07",
+ "titulo_erail": "Accident to persons caused by RS in motion, 07-08-16, Balham (United Kingdom)",
+ "ubicacion_erail": "Balham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4433857,
+ "lng": -0.1528977,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balham",
+ "estacion": "Balham"
+}

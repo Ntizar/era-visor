@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-110224-r032011-carrbridge-04012010",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2010/110224_R032011_Carrbridge_04012010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2011",
+ "titulo": "Descarrilamiento de un tren de mercancías en Carrbridge, Badenoch and Strathspey, Escocia",
+ "fecha_suceso": "2010-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Carrbridge",
+  "provincia": "Badenoch and Strathspey, Escocia",
+  "pk": null,
+  "linea": "Highland Main Line (Inverness–Perth)",
+  "texto": "Salida del tramo de frenada situado en el extremo norte del bucle de la estación de Carrbridge, circulando en dirección de subida (hacia Perth)"
+ },
+ "entidades": [
+  "DB Schenker Rail (UK) Ltd",
+  "Stobart Rail",
+  "Angel Trains Ltd",
+  "Porterbrook Leasing Company Ltd",
+  "Network Rail"
+ ],
+ "resumen": "El 4 de enero de 2010, con temperaturas bajo cero y condiciones nevadas, la parte delantera del tren de mercancías 4N47 que circulaba desde Inverness hacia Perth descarriló al salir del tramo de frenada de la estación de Carrbridge. El rendimiento de frenado del tren era muy inferior al esperado y el maquinista no era consciente de esta reducción antes de intentar frenar en la aproximación a Carrbridge. La parte descarrilada del tren se detuvo en un terraplén cerca de viviendas, causando daños a propiedades privadas, al tren y a la infraestructura. El maquinista y el técnico sufrieron lesiones leves.",
+ "causa_directa": "Una combinación de factores condujo al descarrilamiento: la entrada de nieve y hielo que redujo la eficacia de los frenos del tren; la forma en que el maquinista aplicó las normas para la circulación en condiciones nevadas en pendientes ascendentes pronunciadas; el empuje del tren contra nieve acumulada durante el trayecto; y la presencia de nieve acumulada en profundidad cerca de la vía férrea.",
+ "causas_sistemicas": "Las normas para la circulación de trenes en condiciones nevadas en pendientes ascendentes pronunciadas podían no ser adecuadas. Network Rail no había evaluado adecuadamente los riesgos en ubicaciones con pendientes pronunciadas en condiciones nevadas, ni los riesgos derivados de dejar nieve acumulada en profundidad cerca de las vías tras el uso prolongado de cierto tipo de equipo de despeje de nieve, ni el riesgo de que los trenes no se detuvieran cuando se les solicitara en la señal que controla la aproximación a Carrbridge desde Inverness.",
+ "recomendaciones": [
+  "A las empresas operadoras de mercancías, en colaboración con el RSSB, en relación con los cambios en las normas para la circulación de trenes en condiciones nevadas en pendientes ascendentes pronunciadas.",
+  "A Network Rail, en relación con la evaluación del riesgo en ubicaciones que incluyen pendientes pronunciadas cuando los trenes circulan sobre ellas en condiciones nevadas.",
+  "A Network Rail, en relación con la evaluación del riesgo cuando se deja nieve acumulada en profundidad cerca de las vías férreas tras el uso prolongado de un cierto tipo de equipo de despeje de nieve.",
+  "A Network Rail, en relación con la evaluación del riesgo en caso de que los trenes no se detengan cuando se les solicite en la señal que controla la aproximación a Carrbridge desde Inverness."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 57.279486,
+ "lng": -3.8282176,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carrbridge",
+ "estacion": "Carrbridge"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "no-md-2010-05-dalane-310110",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2010-05-Dalane-310110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/05",
+ "titulo": "Descarrilamiento de un tren de mercancías tras colisión con tope de final de vía en la estación de Dalane, 31/01/2010",
+ "fecha_suceso": "2010-01-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dalane",
+  "provincia": null,
+  "pk": null,
+  "linea": "Sørland",
+  "texto": "Estación de Dalane, vía 3, dirección a Langemyr, cerca del tope de final de vía tras pasar el desvío 7"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 31 de enero de 2010, el tren de mercancías 5828 descarriló tras colisionar con un tope de final de vía en la estación de Dalane. El tren se había detenido ante la señal de maniobras R 14 en «prohibido circular» al final de la ruta de entrada en la vía 3. Cuando la señal principal de salida M cambió a «permiso de circular» (puesta para el tren de pasajeros n.º 80), el maquinista interpretó erróneamente que era para su tren y arrancó desde la vía 3, pasando por alto la señal R 14. Activó el freno de emergencia tras pasar el desvío 7, pero la colisión con el tope fue inevitable. La locomotora atravesó el tope, descarriló con un bogie y se detuvo contra una valla junto a la carretera estatal 9.",
+ "causa_directa": "El maquinista pasó por alto la señal de enlace R 14 en «prohibido el paso» porque malinterpretó la señal principal de salida M común a todas las vías como destinada a su tren, y no existía ninguna barrera técnica (señal propia con ATC) que impidiera la colisión con el tope si la señal de enlace era omitida.",
+ "causas_sistemicas": "La estación carecía de señales principales de salida propias para cada vía con conexión ATC, lo que eliminaba cualquier barrera automática. El maquinista tenía menos de dos meses de experiencia, llevaba casi 6 horas de servicio con turnos extraordinarios el fin de semana previo, estaba cansado, necesitaba ir al baño y tenía la atención puesta en recibir el relevo próximo. Había ventisca en el tramo durante el trayecto.",
+ "recomendaciones": [
+  "Repetición de la recomendación JB nr. 2009/01T: La Inspección Ferroviaria Estatal debe exigir a Jernbaneverket la introducción de barreras que impidan que los trenes puedan pasar el último punto en la vía de entrada de trenes en estaciones que tengan una señal principal de salida común para varias vías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Suceso similar ocurrió el 23 de enero de 2008 (informe JB 2009/02). No hubo lesiones personales. Se habían producido tres incidentes graves previos en 2005, 2006 y 2008 con el mismo desenlace.",
+ "fecha": "2010-01-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.1625607,
+ "lng": 7.9516715,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dalane",
+ "estacion": "Dalane"
+}

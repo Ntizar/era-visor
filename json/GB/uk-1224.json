@@ -1,0 +1,49 @@
+{
+ "id": "uk-1224",
+ "pais": "GB",
+ "erail_id": "UK-1224",
+ "md_es": "md-es/UK/2011/120718_R152012_Gipsy_Lane_24082011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2012",
+ "titulo": "Accidente mortal de peatón en el paso a nivel peatonal de Gipsy Lane, Needham Market, Suffolk",
+ "fecha_suceso": "2011-08-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Needham Market",
+  "provincia": "Suffolk",
+  "pk": "77 millas 64 cadenas desde London Liverpool Street",
+  "linea": "London Liverpool Street–Norwich",
+  "texto": "Paso a nivel peatonal de Gipsy Lane, en las afueras del norte de Needham Market, Suffolk. Dos vías. El tren circulaba por la vía down (dirección Norwich)."
+ },
+ "entidades": [
+  "Network Rail",
+  "National Express East Anglia",
+  "Greater Anglia"
+ ],
+ "resumen": "El 24 de agosto de 2011, aproximadamente a las 13:52 horas, el tren 1P28 (servicio de las 12:30 de London Liverpool Street a Norwich) atropelló mortalmente a una peatona de 82 años en el paso a nivel peatonal de Gipsy Lane, cerca de Needham Market, Suffolk. El maquinista vio a la peatona en el paso a nivel y hizo sonar la bocina, pero ella continuó cruzando corriendo por delante del tren. La peatona se movió desde la vía adyacente al camino del tren, posiblemente porque no vio el tren, juzgó mal su velocidad o creyó que se aproximaba por otra vía.",
+ "causa_directa": "La peatona continuó cruzando cuando se percató del tren que se aproximaba. Se movió de la vía adyacente al camino del tren porque o bien no vio el tren que se aproximaba, o juzgó mal la velocidad del tren, o creyó que el tren se estaba aproximando a ella por la vía en la que se encontraba.",
+ "causas_sistemicas": "La advertencia acústica de un tren que se aproximaba por la vía descendente no era suficiente para usuarios vulnerables. No se tomaron acciones para abordar el riesgo hasta después de varias auditorías y revisiones (mayo-agosto 2011). La orientación del equipo nacional de pasos a nivel de Network Rail (diagrama de flujo de decisiones) desalentaba la implementación de medidas de mitigación a corto plazo. Los datos recopilados sobre el uso del paso no eran precisos ni coherentes.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Organizar el cierre del paso a nivel peatonal de Gipsy Lane o adoptar medidas de reducción de riesgo pertinentes para que los peatones dispongan de tiempo suficiente para cruzar con seguridad y sean advertidos adecuadamente de la aproximación de trenes.",
+  "Recomendación 2 (destinatario: Network Rail): Disponer de sistemas eficaces para la recopilación precisa de información durante las visitas de recogida de datos en los pasos a nivel, incluyendo número de usuarios, uso nocturno, usuarios vulnerables, ubicación de placas de aviso de silbato, longitud del paso, distancia de travesía y distancias a raíles.",
+  "Recomendación 3 (destinatario: Network Rail): Desarrollar orientaciones para equipos de pasos a nivel que incluyan definición clara de usuarios vulnerables «superior al habitual», implantación de medidas de reducción de riesgo en pasos con tiempos de visibilidad o aviso deficientes, y criterios para restricciones de velocidad.",
+  "Recomendación 4 (destinatario: Network Rail): Combinar dentro del ALCRM las dos herramientas distintas de análisis coste-beneficio utilizadas actualmente por los equipos de gestión de riesgos de pasos a nivel, de modo que todos los beneficios sean debidamente considerados."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-08-24",
+ "titulo_erail": "Level crossing accident, 24/08/2011, Gipsy Lane footpath level crossing, Needham Market, Suffolk (United Kingdom)",
+ "ubicacion_erail": "Gipsy Lane footpath level crossing, Needham Market, Suffolk",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.1526348,
+ "lng": 1.0555057,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Needham Market",
+ "estacion": "Needham Market"
+}

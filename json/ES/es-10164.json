@@ -1,0 +1,43 @@
+{
+ "id": "es-10164",
+ "pais": "ES",
+ "erail_id": "ES-10164",
+ "md_es": "md-es/ES/2021/ES-10164 - 220526-210129-IF-SN-EN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2021",
+ "titulo": "Incidente operacional por retroceso no autorizado de trenes en el apeadero de L'Énova-Manuel (Valencia)",
+ "fecha_suceso": "2021-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "L'Énova-Manuel",
+  "provincia": "Valencia",
+  "pk": null,
+  "linea": "Línea 300 Valencia Nord–Moixent",
+  "texto": "Apeadero de L'Énova-Manuel, vías I y II reversibles"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "ADIF"
+ ],
+ "resumen": "El 29 de enero de 2021, el tren 14423 (automotor 592.205) salió de Valencia Nord con destino Alcoi con 18 minutos de retraso por un problema en el equipo ASFA. La avería se reprodujo durante la marcha, quedando inoperativo el ASFA. El Centro de Gestión de Renfe Viajeros decidió retornar la composición y realizar cambio de material, personal y viajeros en el cruce con el tren 14422 en el apeadero de L'Énova-Manuel. Tras el transbordo, ambos maquinistas ocuparon la cabina opuesta a la de llegada y el tren 14423 inició un retroceso no autorizado hacia Valencia sobre vía ocupada y bloqueada en sentido contrario, deteniéndose al ver el tren de cercanías 24083 frente a la señal 659.",
+ "causa_directa": "La planificación y ejecución del retroceso no autorizado del material del tren 14423, y consiguientemente del tren 14422, conducidos desde la cabina de conducción contraria a la que habían llegado en servicio al apeadero, debido a la incorrecta asunción de responsabilidades entre el CG, los maquinistas y el PM.",
+ "causas_sistemicas": "Falta de procedimientos que regulen detalladamente las comunicaciones entre los CG y los PM; falta de definición concreta de las funciones dentro del PM entre los responsables de circulación y los reguladores.",
+ "recomendaciones": [
+  "08/2021-1 (destinatario: ADIF): Establecimiento de procedimientos para la comunicación entre los Puestos de Mando de ADIF y los Centros de Gestión de las empresas ferroviarias, regulando la transmisión de información fiable y concreta.",
+  "08/2021-2 (destinatario: ADIF): Preparación de un procedimiento específico, incluido en el SGS, que defina las responsabilidades y funciones de todo el personal de los Puestos de Mando, así como los procedimientos operativos de las tareas a realizar.",
+  "08/2021-3 (destinatario: Renfe Viajeros): Inclusión de las normativas de los Centros de Gestión en el SGS de Renfe Viajeros, modificándolas para especificar las comunicaciones de los CG con los PM de los administradores de infraestructura y las comunicaciones de los CG con los maquinistas.",
+  "08/2021-4 (destinatario: Renfe Viajeros): Reforzar el conocimiento de los maquinistas sobre la aplicación del reglamento de circulación para que no obeyezcan órdenes que no cumplan la normativa ni que no procedan de los reguladores de circulación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-01-29",
+ "titulo_erail": "Operational event, 29/1/2021, L'Enova-Manuel halt",
+ "ubicacion_erail": "L'Enova-Manuel halt",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

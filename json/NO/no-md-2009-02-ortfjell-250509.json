@@ -1,0 +1,42 @@
+{
+ "id": "no-md-2009-02-ortfjell-250509",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2009-02 Ortfjell-250509.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/11",
+ "titulo": "Descarrilamiento de un tren de mineral en la estación de Ørtfjell de la línea de Nordland el 25 de mayo de 2009",
+ "fecha_suceso": "2009-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ørtfjell",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea de Nordland",
+  "texto": "Estación de Ørtfjell, vía de apartadero tras tope de fin de vía"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "CargoNet AS",
+  "Rana Gruber AS",
+  "Statens jernbanetilsyn"
+ ],
+ "resumen": "El tren de mineral 5960, cargado en la instalación minera de Rana Gruber AS y destinado a Mo i Rana, descarriló al salir de la estación de Ørtfjell el 25 de mayo de 2009. Las agujas n.º 1 y 4 no se habían dispuesto correctamente tras el paso del tren nocturno Bodø–Trondheim, lo que condujo al tren a una vía de apartadero donde atravesó un tope de fin de vía. La locomotora quedó a medio camino en una empinada pendiente mientras los vagones permanecieron sobre la vía. No hubo lesiones personales. Se decidió investigar este suceso dado que se habían producido varios incidentes graves similares en la estación durante los cuatro últimos años.",
+ "causa_directa": "El director de tráfico olvidó accionar las agujas n.º 1 y 4 antes de dar la señal de salida al tren de mineral 5960, lo que provocó que el tren fuera conducido a una vía de apartadero y atravesara un tope de fin de vía.",
+ "causas_sistemicas": "La estación carecía de barreras técnicas contra errores simples (señal de entrada simple). El director de tráfico acumulaba servicios variables y largos con muchas horas extraordinarias previas al incidente. La baja densidad de tráfico (media de un tren por hora) podía reducir la concentración del personal. La construcción de un nuevo enclavamiento estaba detenida porque el tipo de instalación elegido no había sido aprobado por Statens jernbanetilsyn. No se habían adoptado medidas tras incidentes anteriores en la estación.",
+ "recomendaciones": [
+  "Que Statens jernbanetilsyn (Inspección Ferroviaria del Estado) ordene a Jernbaneverket el establecimiento de barreras que puedan prevenir más incidentes y accidentes ferroviarios graves en la estación de Ørtfjell y en estaciones protegidas de la misma manera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-05-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-05-04-2017-zz-brno-hl-n",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 05.04.2017 ZZ Brno hl. n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1113/2017/DI",
+ "titulo": "Descarrilamiento de maniobra y colisión con material rodante estacionado en el apartadero A de la estación Brno hl. n.",
+ "fecha_suceso": "2017-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brno hl. n.",
+  "provincia": null,
+  "pk": "142,282",
+  "linea": "Lanžhot st. hr. – Brno hl. n.",
+  "texto": "Estación ferroviaria Brno hl. n., estación de apartadero A, desvío n.º 23 en el pk 142,282"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 5 de abril de 2017 se produjo el descarrilamiento de una maniobra de maniobras en el desvío n.º 23 del apartadero A de la estación Brno hl. n., con posterior colisión contra material rodante estacionado. La causa inmediata fue el cambio no autorizado de posición del desvío n.º 23 mientras el último vehículo de la maniobra circulaba por él. El daño total ascendió a 880 288 Kč sin víctimas. La Inspección Ferroviaria checa no emitió recomendaciones de seguridad.",
+ "causa_directa": "Cambio de posición del desvío n.º 23 durante el paso del último material rodante de la maniobra de maniobras por dicho desvío.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía al cambiar la posición del desvío n.º 23 y de la Instrucción n.º 21/2016 del jefe del circuito de explotación de Brno para el seguimiento de la circulación de la maniobra de maniobras. Se detectó además que la señalera St 3 tenía solo 6 servicios realizados antes del suceso y que la normativa interna de la estación no exigía experiencia mínima para señaleros St 3, a diferencia de otros puestos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-04-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

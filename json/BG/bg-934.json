@@ -1,0 +1,47 @@
+{
+ "id": "bg-934",
+ "pais": "BG",
+ "erail_id": "BG-934",
+ "md_es": "md-es/BG/2010/Final_Report_LC_Vz_Bi__18.06.2010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren nº 70206 con un automóvil en paso a nivel del km 21+294 entre Vratsa y Beli Izvor (Bulgaria)",
+ "fecha_suceso": "2010-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vratsa – Beli izvor",
+  "provincia": null,
+  "pk": "21+294",
+  "linea": "Vratsa – Beli Izvor",
+  "texto": "Paso a nivel en el km 21+294 en el trayecto entre las estaciones de Vratsa y Beli Izvor, sentido hacia Beli Izvor"
+ },
+ "entidades": [
+  "Empresa Estatal \"Compañía Nacional de Infraestructura Ferroviaria\" (EE CNIF)",
+  "BDZ-Tracción Material Móvil (locomotoras) EOOD",
+  "BDZ-Transporte de Pasajeros EOOD",
+  "Agencia Ejecutiva «Administración Ferroviaria»"
+ ],
+ "resumen": "El 18 de junio de 2010, el tren de pasajeros nº 70206, que circulaba a 50 km/h entre las estaciones de Vratsa y Beli Izvor, colisionó con un automóvil ligero Volkswagen Golf en un paso a nivel situado en el km 21+294. El conductor del vehículo, pese a la activación correcta de la señalización automática del paso a nivel y a la luz roja parpadeante de los semáforos de carretera, se detuvo sobre la vía férrea. El maquinista aplicó el freno de emergencia pero no fue posible evitar la colisión. El conductor del automóvil falleció. Se constató que faltaban señales de tráfico obligatorias en el paso a nivel desde la parte de la carretera.",
+ "causa_directa": "Paso ilegal reiterado de un vehículo motorizado por un paso a nivel con la señalización automática activada debido al paso inminente del tren nº 70206, infringiendo la Ley de Circulación por Carreteras y el Reglamento de aplicación.",
+ "causas_sistemicas": "Faltaban las señales de tráfico A33 y A35 en la carretera del paso a nivel, defecto ya detectado en la revisión anual del 16.06.2010 pero no subsanado. No existían repetidores del semáforo vial en la carretera paralela a la línea férrea, lo que dificultaba la visibilidad de la señalización para conductores que circulaban por dicha carretera. La señalización del paso a nivel solo era visible desde la carretera perpendicular, no desde la paralela.",
+ "recomendaciones": [
+  "El gestor de la infraestructura ferroviaria debe analizar los pasos a nivel de riesgo y proponer su equipamiento con videovigilancia, conjuntamente con autoridades estatales y municipales.",
+  "El gestor de la infraestructura ferroviaria debe desarrollar el reequipamiento de pasos a nivel con tráfico intenso mediante Control Automático de Pasos a Nivel (CAPN) con barras de barrera secuenciales que cierren toda la calzada.",
+  "Debe analizarse el horario de circulación de trenes en zonas con tráfico intenso de vehículos en pasos a nivel para reducir el tiempo de cierre.",
+  "En la carretera paralela a la línea ferroviaria deben instalarse repetidores del semáforo vial conforme al art. 56, apdo. 3, del Reglamento n.º 4 de 27.03.1997.",
+  "Antes del 31.08.2010, la Agencia Ejecutiva «Administración Ferroviaria» debe notificar por escrito a la Dirección UIATAMF del Ministerio de Transportes sobre las medidas adoptadas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-06-18",
+ "titulo_erail": "Level crossing accident, 6/18/2010, Level-crossing located at 21 + 294 km. (Bulgaria)",
+ "ubicacion_erail": "Level-crossing located at 21 + 294 km.",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

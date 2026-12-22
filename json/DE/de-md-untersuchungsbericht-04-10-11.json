@@ -1,0 +1,43 @@
+{
+ "id": "de-md-untersuchungsbericht-04-10-11",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht_04-10-11.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2011-10/026-3323",
+ "titulo": "Descarrilamiento de tren de mercancías DBV 91048 en la estación de Frellstedt por rotura de eje de rueda",
+ "fecha_suceso": "2011-10-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Frellstedt",
+  "provincia": null,
+  "pk": "31,965",
+  "linea": "VzG 1900",
+  "texto": "Vía 202, entre los puntos de cruce 223 y 222, sentido Helmstedt–Varel (Oldb)"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Lappwaldbahn GmbH"
+ ],
+ "resumen": "El 4 de octubre de 2011, el tren de mercancías DBV 91048 de Lappwaldbahn GmbH descarriló al pasar por la vía 202 de la estación de Frellstedt. Once de los 32 vagones Eanos cargados se descarrilaron tras la rotura del brazo de un eje de rueda del octavo vagón (37 80 5377 110-1). No hubo heridos. Se produjeron daños considerables en la superestructura, la tecnología de mando y seguridad, y en los vagones accidentados.",
+ "causa_directa": "Rotura de un brazo de eje del bogie trasero del octavo vagón Eanos (37 80 5377 110-1) provocada por una fractura por fatiga originada en microfisuras superficiales causadas por la fragilización de la estructura del material debida a una aportación involuntaria de calor durante la fabricación del eje.",
+ "causas_sistemicas": "Una aportación de calor única e involuntaria en el brazo de eje del lado B durante el mecanizado posterior o procesamiento posterior a la fabricación provocó la transformación de la estructura ferrítica-perlítica en bainita de grano grueso, fragilizando la superficie del eje y favoreciendo la formación de microfisuras. No se pudo determinar con exactitud en qué fase de fabricación se produjo dicha aportación de calor.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2137235,
+ "lng": 10.9100723,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frellstedt",
+ "estacion": "Frellstedt"
+}

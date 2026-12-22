@@ -1,0 +1,47 @@
+{
+ "id": "no-865",
+ "pais": "NO",
+ "erail_id": "NO-865",
+ "md_es": "md-es/NO/2010/Preliminary-report-extract-EN-26012010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendios relacionados con los colectores de corriente en trenes de metro tipo MX 3000 en Oslo",
+ "fecha_suceso": null,
+ "tipo_informe": "interino",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea del metro de Oslo (incluye túnel del Tramo Común y línea al aire libre)",
+  "texto": "Tres incidentes: uno en el túnel del Tramo Común y dos en la línea al aire libre"
+ },
+ "entidades": [
+  "Oslo T-banedrift AS",
+  "Oslo Vognselskap AS",
+  "Junta Noruega de Investigación de Accidentes (AIBN)",
+  "Autoridad Ferroviaria Noruega"
+ ],
+ "resumen": "La AIBN investiga tres incendios ocurridos en trenes de metro tipo MX-3000 entre octubre de 2009 y enero de 2010 en Oslo. Los incendios fueron causados por arqueos eléctricos en los colectores de corriente. Uno ocurrió en el túnel del Tramo Común y los otros dos en la línea al aire libre. La frecuencia y el gran potencial de daños llevaron a la AIBN a emitir un informe preliminar con recomendación de seguridad inmediata.",
+ "causa_directa": "Arqueos y arcos eléctricos en el sistema de colectores de corriente y los huecos del raíl de corriente, que dan lugar a incendios y humo. La corriente no se desconecta automáticamente, lo que permite que un incendio escale a una situación grave.",
+ "causas_sistemicas": "La solución técnica actual de los colectores de corriente y los huecos del raíl de corriente hace posible que se produzcan arqueos y arcos eléctricos. Falta de mecanismos de corte automático de corriente ante incendios. Se identifican además áreas pendientes de investigación: examen técnico de ubicación y construcción de colectores, procedimientos de seguimiento del mantenimiento y el sistema de suministro de energía de 750 V en corriente continua.",
+ "recomendaciones": [
+  "La AIBN recomienda que la Autoridad Ferroviaria Noruega ordene a Oslo T-banedrift AS que evalúe e instale soluciones que prevengan los arqueos eléctricos que dan lugar a incendios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-01-26",
+ "titulo_erail": "Fire in RS, 26/01/2010, Holmen station, Oslo metroline (Norway)",
+ "ubicacion_erail": "Holmen station, Oslo metroline",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9459164,
+ "lng": 10.6677377,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holmen",
+ "estacion": "Holmen"
+}

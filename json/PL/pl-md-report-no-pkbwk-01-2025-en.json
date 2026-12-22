@@ -1,0 +1,44 @@
+{
+ "id": "pl-md-report-no-pkbwk-01-2025-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2024/report no pkbwk 01 2025_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 01/2025",
+ "titulo": "Colisión entre tren y camión en paso a nivel de cat. D en el tramo Rogoźno Wielkopolskie-Budzyń, línea 354",
+ "fecha_suceso": "2024-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "56.055",
+  "linea": "354 Poznań Główny POD-Piła Główna",
+  "texto": "Paso a nivel de categoría D en el tramo Rogoźno Wielkopolskie-Budzyń, vía n.º 1, pk 56.055, intersección con carretera municipal 201517P"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POLREGIOSA"
+ ],
+ "resumen": "El 10 de enero de 2024 a las 7:58, un tractor de carretera con semirremolque cargado con láminas de metal cruzó el paso a nivel de categoría D en el pk 56.055 de la línea 354 sin detenerse ante la señal B-20 STOP ni la línea de parada P-12, colisionando con un tren que se aproximaba. El conductor del camión no extremó las precauciones necesarias y utilizaba el teléfono con kit manos libres durante la conducción. La visibilidad del frente del tren desde la carretera estaba deteriorada por el ángulo agudo de intersección entre la línea férrea y la carretera (inferior a 60°). El suceso fue clasificado como accidente ferroviario grave.",
+ "causa_directa": "El tractor de carretera con semirremolque entró en el paso a nivel directamente por delante de un tren que se aproximaba, incumpliendo la señal B-20 STOP y la línea de parada P-12.",
+ "causas_sistemicas": "El ángulo de intersección inferior a 60° entre la línea férrea y la carretera deterioraba significativamente la visibilidad del frente del tren desde la posición del conductor. La normativa vigente sobre la determinación del triángulo de visibilidad no especifica cómo realizar las mediciones considerando las restricciones del diseño de los distintos tipos de vehículos de carretera, lo que no refleja las condiciones reales experimentadas por los usuarios.",
+ "recomendaciones": [
+  "PKP PLK S.A., junto con el operador de carretera y el Alcalde del Municipio de Budzyń: implementar una medida para mejorar la seguridad en el paso a nivel (reconfigurar el ángulo de intersección cercano a 90°, aumentar la categoría del paso a nivel, o eliminarlo).",
+  "PKP PLK S.A.: introducir límites de velocidad permanentes de 20 km/h para el frente del tren en el paso a nivel hasta que se implemente una de las medidas anteriores.",
+  "Ministro de Infraestructura: analizar el Reglamento sobre condiciones técnicas de pasos a nivel para determinar si es necesario añadir requisitos específicos de comprobación de visibilidad considerando condiciones reales de los conductores.",
+  "Empresas ferroviarias: comprobar los sistemas de grabación de vídeo orientados hacia delante y modificar los sistemas de suministro de energía para garantizar grabación continua incluso con pérdida de alimentación externa.",
+  "PKP PLK S.A.: verificar los resultados de evaluaciones de riesgo en pasos a nivel de cat. D con ángulo de intersección menor de 60° y tomar medidas oportunas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-01-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

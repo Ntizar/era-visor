@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2011-153-5-030411",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-153-5-030411.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-153-5",
+ "titulo": "Colisión entre tren de pasajeros y taxi en paso a nivel AS 399 entre Szentes y Gádoros (Hungría)",
+ "fecha_suceso": "2011-04-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Csongrád",
+  "pk": null,
+  "linea": "Szentes–Orosháza",
+  "texto": "Paso a nivel protegido por semáforos AS 399, entre las estaciones de Szentes y Gádoros, vía principal"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 3 de abril de 2011, el tren de pasajeros n.º 37454, formado por un vehículo motor Bzmot 178, chocó en el paso a nivel AS 399 entre Szentes y Gádoros con un taxi que entró a pesar de la señal luminosa roja intermitente del semáforo. El conductor del taxi no vio la barrera luminosa debido a la insolación y redujo la velocidad sin detenerse, pero no pudo ver el tren a tiempo. El conductor del vehículo y su pasajero resultaron heridos leves. La barrera luminosa funcionaba correctamente y el tren circulaba a la velocidad permitida.",
+ "causa_directa": "Factor humano del conductor del vehículo, que ignoró la señal luminosa roja intermitente de la barrera luminosa al no poder observarla debido a la dirección de la insolación, y entró en el paso a nivel sin detenerse.",
+ "causas_sistemicas": "Los triángulos de visibilidad reducidos no estaban despejados de obstáculos (vegetación). La distancia de colocación de las señales de paso a nivel (200 m) no cumplía la normativa aplicable, que exigía 250 m para la velocidad de 50 km/h.",
+ "recomendaciones": [
+  "BA-2011-153-5-01: A la Inspección de Tráfico de la Oficina Gubernamental del Condado de Csongrád: revisar la configuración del paso a nivel AS 399, despejar los triángulos de visibilidad reducidos y reubicar las señales de paso a nivel a la distancia reglamentaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

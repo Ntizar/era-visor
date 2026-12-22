@@ -1,0 +1,45 @@
+{
+ "id": "es-md-if-060910-290711-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-060910-290711-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0049/2010",
+ "titulo": "Arrollamiento de camión dumper por tren 17015 en paso a nivel provisional por obras en Carmonita (Badajoz)",
+ "fecha_suceso": "2010-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Badajoz",
+  "pk": "24+420",
+  "linea": "510 Aljucén - Cáceres",
+  "texto": "Paso a nivel provisional por obras entre las estaciones de Aldea del Cano y Aljucén, tramo Carmonita - Aljucén, término municipal de Carmonita"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Servicios Auxiliares Preman, S.L."
+ ],
+ "resumen": "El 6 de septiembre de 2010, el tren de viajeros 17015 de Renfe Operadora arrolló a un camión dumper que invadió el gálibo de la vía en un paso a nivel provisional por obras situado en el PK 24+420 de la línea 510 Aljucén-Cáceres. El camión, con las cadenas del paso sin echar, cruzó cuando pasaba el tren, provocando que este descarrilase totalmente sus tres coches. Fallecieron una pasajera y el conductor del camión; el maquinista y otro pasajero resultaron heridos graves.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del camión dumper, que cruza por el paso a nivel cuando pasaba el tren 17015, sin encontrarse echadas las cadenas del paso a nivel.",
+ "causas_sistemicas": "El piloto de seguridad desconocía la consigna reguladora del paso a nivel provisional. Existían contradicciones entre las declaraciones del piloto y los conductores de los camiones sobre la apertura/cierre del paso y el tránsito continuo de vehículos. Las comunicaciones entre pilotos y jefes de circulación no quedaban registradas. No se realizaban pruebas de alcoholemia ni drogas a todos los implicados. El paso superior en construcción impedía ver la llegada del tren desde el punto donde el camión iniciaba la bajada al paso.",
+ "recomendaciones": [
+  "Adif: Cuando solicite la autorización a la DGIF para establecer un paso provisional por obras adjuntará un análisis de riesgos del paso, en función de las características y necesidades de la obra, del tráfico y de la gestión de la línea.",
+  "DGIF: La autorización para el establecimiento de un paso provisional por obras deberá recoger las medidas de protección y regulación necesarias fundamentadas en el análisis de riesgos presentado por Adif, ajustándose a las clases de protección de la Orden de 2 agosto de 2001.",
+  "Adif: Implantar los medios técnicos necesarios para grabar las conversaciones entre los responsables de circulación y los pilotos de seguridad a cargo de los pasos provisionales por obras.",
+  "Adif: Se recuerda la obligación de realizar pruebas de consumo de alcohol y drogas a todos aquellos que hayan estado implicados en un accidente.",
+  "Adif: Incluir en los planes de seguridad visitas sistemáticas a los pasos provisionales por obras por parte del personal de seguridad para verificar la correcta aplicación de la consigna correspondiente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

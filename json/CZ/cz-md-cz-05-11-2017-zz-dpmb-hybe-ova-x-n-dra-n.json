@@ -1,0 +1,39 @@
+{
+ "id": "cz-md-cz-05-11-2017-zz-dpmb-hybe-ova-x-n-dra-n",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 05.11.2017 ZZ DPMB (HybeÅ¡ova x NÃ¡draÅ¾nÃ­).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4007/2017/DI",
+ "titulo": "Colisión frontal de tranvías de la línea n.º 1 en la intersección de las calles Hybešova y Nádražní en Brno",
+ "fecha_suceso": "2017-11-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brno",
+  "pk": null,
+  "linea": "Línea n.º 1 (tranvía)",
+  "texto": "Vía de tranvía, aguja n.º 709, intersección de las calles Hybešova y Nádražní en Brno"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s."
+ ],
+ "resumen": "El 5 de noviembre de 2017 a las 21:05 h se produjo una colisión frontal entre dos tranvías de la línea n.º 1 (servicios 17 y 3) en la intersección de las calles Hybešova y Nádražní en Brno. El tranvía del servicio 17 entró por la aguja n.º 709, que no estaba postada en la dirección requerida para su recorrido, sino desviada hacia la dársena Nové Sady. Como consecuencia del impacto, resultaron heridos 10 pasajeros y la conductora del tranvía del servicio 3, con daños totales de 523 000 Kč.",
+ "causa_directa": "Circulación del tranvía de la línea n.º 1, servicio 17, por la aguja n.º 709, que no estaba postada para la dirección de circulación requerida en el sentido del recorrido del tranvía. El conductor no respetó la velocidad máxima permitida de 15 km/h al circular contra la punta del corazón de la aguja, lo que contribuyó a las consecuencias del suceso.",
+ "causas_sistemicas": "Insuficiente comprobación de la postada de la aguja n.º 709, que estaba postada en el sentido de la dársena Nové Sady. La aguja era de mando manual y no tenía establecida una dirección preferente obligatoria. Este factor no fue detectado previamente por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "Al órgano administrativo ferroviario, Ayuntamiento de la ciudad de Brno: adoptar una medida encaminada a la sustitución de la aguja n.º 709 de conmutación manual por una aguja conmutada eléctricamente, o bien dotar la aguja n.º 709 con indicación de la posición de los corazones de la aguja."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-11-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

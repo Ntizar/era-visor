@@ -1,0 +1,44 @@
+{
+ "id": "lv-md-lv-07-09-2014-parskats-skirotava-07-09-2014-4",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2014/LV 07.09.2014 Parskats_Skirotava_07_09_2014_4.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/2-14",
+ "titulo": "Accidente con víctima mortal durante la circulación de material rodante en la estación de clasificación de Šķirotava",
+ "fecha_suceso": "2014-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Šķirotava",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Zona del montículo de clasificación de la estación de clasificación de Šķirotava, distrito de explotación de Riga"
+ },
+ "entidades": [
+  "Latvijas dzelzceļš"
+ ],
+ "resumen": "El 7 de septiembre de 2014, durante la descomposición del tren n.º 3605 en la estación de clasificación de Šķirotava, resultó mortalmente herido un formador de trenes. Se estaban realizando trabajos de reconstrucción del montículo de clasificación y los dispositivos SEB estaban desconectados del enclavamiento centralizado, por lo que el formador debía cambiar manualmente las agujas con llave mientras el tren se descomponía mediante maniobras de empuje. El formador se dirigió a cambiar la aguja n.º 321 sin comprobar el movimiento del corte de vagones que ya estaba en marcha, saliendo a la vía justo delante del mismo. La desaparición del formador no se detectó hasta aproximadamente 33 minutos después del accidente.",
+ "causa_directa": "El formador no se aseguró del movimiento de la separación y salió a la vía justo delante de la separación que estaba rodando.",
+ "causas_sistemicas": "Posiblemente el cansancio del formador y la pérdida momentánea de concentración se vieron favorecidos por el cambio de las condiciones de trabajo y el aumento de la carga laboral durante la reconstrucción del montículo. Posiblemente los problemas personales en la vida privada del formador pudieron contribuir a un deterioro temporal de las funciones de atención. El régimen de turnos de día y noche es fisiológicamente desfavorable para el ser humano.",
+ "recomendaciones": [
+  "Recomendación 2015-3: Que el gestor de la infraestructura ferroviaria examine la posibilidad de reducir los riesgos del entorno de trabajo de los formadores de trenes en los casos en que cambien la carga de trabajo y las obligaciones de los empleados, formando a los trabajadores sobre cómo utilizar ejercicios especiales breves para prevenir la somnolencia y el cansancio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.9046971,
+ "lng": 24.2110939,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Šķirotava",
+ "estacion": "Šķirotava"
+}

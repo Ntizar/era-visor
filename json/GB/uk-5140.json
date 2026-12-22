@@ -1,0 +1,49 @@
+{
+ "id": "uk-5140",
+ "pais": "GB",
+ "erail_id": "UK-5140",
+ "md_es": "md-es/UK/2016/UK 24.06.2016 R052017_170323_Shawford.md",
+ "modelo": "qwen4-max",
+ "expediente": "05/2017",
+ "titulo": "Casi accidente entre un tren y un trabajador de vía cerca de la estación de Shawford, Hampshire",
+ "fecha_suceso": "2016-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Shawford",
+  "provincia": "Hampshire",
+  "pk": null,
+  "linea": "Winchester–Eastleigh (Ruta de Wessex)",
+  "texto": "Al norte de la estación de Shawford, en la vía rápida de bajada entre Winchester y Eastleigh, a unas 69 millas 440 yardas desde el cero de referencia de London Waterloo"
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "A las 12:22 horas del 24 de junio de 2016, un tren que circulaba a unos 85 mph (137 km/h) estuvo a punto de atropellar a un trabajador de vía cerca de la estación de Shawford, Hampshire. El trabajador y un controlador de seguridad en obra (COSS) habían accedido a la vía para localizar un defecto de riel reportado, sin implementar el sistema de trabajo seguro requerido. El trabajador cruzó la vía sin permiso del COSS y, al regresar, se distrajo y se detuvo en una vía libre por la que circulaba el tren. El maquinista realizó una parada de emergencia; el trabajador no resultó herido pero quedó muy afectado, y el maquinista reportó el incidente y pudo continuar su viaje.",
+ "causa_directa": "El trabajador de vía se distrajo mientras se encontraba en una vía por la que circulaban trenes, debido a una ruptura de la disciplina y la vigilancia de seguridad: no se implementó el sistema de trabajo seguro requerido para acceder a la vía en Shawford, el trabajador cruzó la vía sin permiso del COSS y se detuvo en una vía libre al regresar.",
+ "causas_sistemicas": "Es probable que la alerta y la toma de decisiones del trabajador se vieran afectadas por la fatiga, ya que había dormido en su coche durante toda la semana para evitar largos desplazamientos diarios. Un posible factor subyacente era que la sección de ensayo y lubricación de rieles de la unidad de entrega de Network Rail implicada no era resistente a pérdidas de recursos ni a aumentos repentinos de carga de trabajo. Además, la planificación del sistema de trabajo seguro de la sección no cumplía los procesos de Network Rail, y los arreglos de gestión de la Ruta de Wessex no detectaron ni corrigieron estos incumplimientos.",
+ "recomendaciones": [
+  "A Network Rail: gestionar la fatiga del personal que necesita realizar largos trayectos antes y después de un turno.",
+  "A Network Rail: hacer que la sección de ensayo y lubricación de rieles de la unidad de entrega sea más capaz de acomodar una pérdida a corto plazo de recursos y picos de carga de trabajo.",
+  "A Network Rail: considerar las razones por las que sus arreglos de gestión en la Ruta de Wessex no detectaron y corrigieron los incumplimientos de los procesos para gestionar la seguridad de las personas que trabajan en o cerca de la vía.",
+  "Punto de aprendizaje: recordar al personal la importancia de seguir las reglas y procedimientos existentes.",
+  "Punto de aprendizaje: el uso temprano del silbato del tren por parte de los maquinistas para emitir una advertencia urgente (serie de pitidos cortos y secos) puede evitar un accidente cuando los trabajadores de vía no reconocen la primera advertencia del silbato.",
+  "Punto de aprendizaje: el personal de Network Rail debe comunicar de inmediato cualquier incidente operativo al control de Ruta o puesto de señalización de control y, después, a su responsable de línea."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB señala una ruptura similar de la disciplina y la vigilancia de seguridad en el accidente mortal de Newark North Gate (informe 01/2015), cuyas recomendaciones previas siguen en implementación.",
+ "fecha": "2016-06-24",
+ "titulo_erail": "Accident to persons caused by RS in motion, 24-06-16, Shawford Junction (United Kingdom)",
+ "ubicacion_erail": "Shawford Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0221625,
+ "lng": -1.3277225,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Shawford",
+ "estacion": "Shawford"
+}

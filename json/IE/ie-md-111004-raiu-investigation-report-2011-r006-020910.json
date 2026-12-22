@@ -1,0 +1,44 @@
+{
+ "id": "ie-md-111004-raiu-investigation-report-2011-r006-020910",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2010/111004_RAIU_Investigation_Report_2011-R006-020910.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-R006",
+ "titulo": "Vehículo de carretera arrollado en el paso a nivel XM096, Condado de Roscommon, 2 de septiembre de 2010",
+ "fecha_suceso": "2010-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Roscommon",
+  "pk": null,
+  "linea": "Athlone–Westport",
+  "texto": "Paso a nivel de uso particular XM096, entre Knockcroghery y Westport"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "Un tren de mercancías de las 09:30 procedente de Ballina con destino a North Wall arrolló un tractor detenido sobre la vía en el paso a nivel de uso particular XM096. El agricultor que conducía el tractor no se apartó de la línea férrea pese a tener visibilidad del tren acercándose. El tren se detuvo 469 metros más allá del paso a nivel. El agricultor falleció en el lugar.",
+ "causa_directa": "El tractor estaba detenido sobre la vía cuando el tren llegó al paso a nivel.",
+ "causas_sistemicas": "Es posible que el tractor se calara sobre la vía; es posible que la vegetación obstruyera la visión del tren que se aproximaba desde la posición del agricultor; es posible que el agricultor no estuviera buscando un tren que se aproximara, ya que algunos usuarios interpretaban incorrectamente la indicación verde del semáforo ferroviario como señal de que no se aproximaban trenes. No existía un proceso formal para garantizar la comunicación con los usuarios conocidos del paso a nivel, ni la señalización incluía información del folleto para usuarios sobre advertencia de semáforos y qué hacer en caso de dificultad al cruzar la vía.",
+ "recomendaciones": [
+  "IÉ debe establecer un proceso formal para identificar y comunicarse con los usuarios conocidos de los pasos a nivel gestionados por el usuario.",
+  "IÉ debe revisar la eficacia de su señalización en los pasos a nivel gestionados por el usuario y modificarla cuando sea apropiado, incluyendo información sobre uso de señales ferroviarias, qué hacer en caso de dificultad al cruzar la vía, y asegurar que esté ilustrada de manera clara y concisa.",
+  "IÉ debe actualizar su sistema de gestión de riesgos para garantizar que se establezcan medidas de control provisionales cuando los controles a largo plazo requieran tiempo para su implementación.",
+  "IÉ debe revisar cómo determina el tiempo seguro de cruce para los pasos a nivel operados por el usuario, para garantizar que permita un tiempo adecuado para los movimientos e incluya un margen de seguridad adicional al tiempo de cruce.",
+  "IÉ debe revisar su uso de raíles fuera de servicio como valla en los pasos a nivel operados por el usuario para garantizar que no puedan aumentar potencialmente la gravedad de una colisión y, en caso afirmativo, sustituirlos por una valla adecuada.",
+  "IÉ debe desarrollar e implementar un programa de gestión de la vegetación basado en el riesgo, priorizando las zonas de alto riesgo (reiterada)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk2010-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2016/DK2010~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-2016-249",
+ "titulo": "Incendio en el tren IC 829 en la estación de Odense, Dinamarca",
+ "fecha_suceso": "2016-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Odense",
+  "provincia": null,
+  "pk": null,
+  "linea": "Copenhague–Esbjerg",
+  "texto": "Vía 6 de la estación de Odense, tras desacoplamiento del tren trasero"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El tren IC 829, compuesto por un tren diésel IC3 (MF 5051) y un tren eléctrico (ER 2019), circulaba de Copenhague a Esbjerg cuando poco después de pasar Marslev se activó una alarma de humo. El tren continuó hasta la estación de Odense, donde se desacopló el tren trasero según lo previsto; al detenerse el tren delantero se constató fuego abierto en su parte trasera. Los pasajeros fueron evacuados y el maquinista avanzó el tren unos 100 metros para alejarlo del edificio de la estación. Se produjeron daños materiales importantes valorados en unos 30 millones de coronas danesas.",
+ "causa_directa": "La causa más probable fue una fuga de aceite hidráulico en el motor del ventilador de refrigeración que, al atomizarse sobre el depósito de combustible y entrar en contacto con una parte caliente del motor (probablemente el turbocompresor o el colector de escape), provocó la ignición del incendio.",
+ "causas_sistemicas": "Acumulación de hojas secas en la zona de admisión de aire que pudo contribuir a un fuego latente previo. Las mangueras flexibles de admisión de aire y de refrigeración del cuadro eléctrico en el compartimento del motor, al incendiarse, continúan ardiendo y propagan el fuego significativamente. Se han registrado incendios similares en otros dos trenes IC3 (MF5275 y MF5292), lo que sugiere un problema recurrente de diseño o mantenimiento.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4018379,
+ "lng": 10.3861989,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Odense",
+ "estacion": "Odense"
+}

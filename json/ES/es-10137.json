@@ -1,0 +1,44 @@
+{
+ "id": "es-10137",
+ "pais": "ES",
+ "erail_id": "ES-10137",
+ "md_es": "md-es/ES/2021/ES-10137 - 2021-64 IF v1.1 Medinaceli.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "64/2021",
+ "titulo": "Fallo de cargamento por caída de contenedores en el p.k. 161 de la línea 200 en Medinaceli (Soria)",
+ "fecha_suceso": "2021-08-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Medinaceli",
+  "provincia": "Soria",
+  "pk": "161+300 a 161+500",
+  "linea": "Línea 200 Madrid Chamartín - Barcelona França",
+  "texto": "Vía 2, entre las estaciones de Torralba y Medinaceli, en terraplén de unos 5 m de altura"
+ },
+ "entidades": [
+  "LCR (Low Cost Rail)",
+  "Renfe Mercancías",
+  "ADIF",
+  "RAXELL RAIL"
+ ],
+ "resumen": "El 11/08/2021 a las 22h15, el tren 90666 de LCR que circulaba entre Azuqueca-Puerto Seco y Zaragoza-Corbera Alta sufrió la caída de 5 contenedores vacíos de 40 pies tipo HC desde sus vagones al terraplén de la vía contraria (vía 1), entre los p.k. 161+300 y 161+500 de la línea 200, debido a una sujeción insuficiente frente a rachas de viento adversas. Uno de los contenedores derribó un poste de electrificación, descompensando la catenaria de la vía 1. A las 00h42 del día siguiente, el tren 55714 de Renfe Mercancías sufrió un enganchón del pantógrafo trasero con la catenaria en la zona del suceso.",
+ "causa_directa": "La utilización de un sistema de anclaje (esquineros) que no impedía el movimiento vertical de la carga, combinado con la formación de un fenómeno meteorológico puntual con rachas de viento que generaron una fuerza vertical ascendente sobre los contenedores vacíos tipo HC.",
+ "causas_sistemicas": "Falta de consideración de los riesgos de operación en los análisis de riesgo realizados durante los procedimientos de transformación de material ferroviario (los vagones Kglps habían sido modificados para usar esquineros en lugar de espigas ISO). También se detectó la falta de actualización del análisis de riesgo.",
+ "recomendaciones": [
+  "Recomendación 64/2021-1 (destinatario: AESF; implementador final: EF de mercancías): Informar a las EF de transporte de mercancías que los vagones no equipados con espigas ISO requieren la adopción de medidas de seguridad adicionales para evitar el vuelco de unidades de carga vacías causado por componentes de viento lateral.",
+  "Recomendación 64/2021-2 (destinatario e implementador final: AESF): Supervisar y controlar que todos los riesgos operativos se tengan en cuenta al modificar vagones; rastrear y asignar cualquier riesgo no mitigado al actor correspondiente.",
+  "Recomendación 64/2021-3 (destinatario: AESF; implementador final: EF de mercancías): Preparar y distribuir directrices y prescripciones aplicables a la carga, colocación y sujeción de mercancías, para que los ROC las implementen adecuadamente y las EF verifiquen que se cumplen los requisitos de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-08-11",
+ "titulo_erail": "Other event, 11/8/2021, Medinaceli, Spain",
+ "ubicacion_erail": "Medinaceli",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

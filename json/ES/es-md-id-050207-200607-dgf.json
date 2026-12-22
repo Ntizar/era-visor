@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-050207-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-050207-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "007/2007",
+ "titulo": "Arrollamiento de peatón en paso a nivel de Veguellina de Orbigo (León), línea León-La Coruña",
+ "fecha_suceso": "2007-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Veguellina de Orbigo",
+  "provincia": "León",
+  "pk": "157,671",
+  "linea": "800 León - La Coruña SD",
+  "texto": "Paso a nivel de clase C en la entrada de la estación de Veguellina de Orbigo, vía 1"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "Una mujer de 56 años fue arrollada y fallecida al cruzar las vías en el paso a nivel de clase C del PK 157,671 de la línea León-La Coruña SD, en Veguellina de Orbigo (León). El suceso ocurrió el 5 de febrero de 2007 a las 14:37 h, cuando el tren de larga distancia nº 280 (Renfe, procedente de Vigo con destino a Hendaya) se aproximaba al paso a nivel. Las barreras estaban abatidas y los sistemas de seguridad funcionaban correctamente. El maquinista advirtió a la víctima mediante silbato e intentó detener el tren con freno de emergencia, sin conseguirlo.",
+ "causa_directa": "Imprudencia de la víctima, que hizo caso omiso de las señales del paso a nivel y de las señales acústicas efectuadas por el tren, irrumpiendo en el paso a nivel en el momento de llegar el tren 280.",
+ "causas_sistemicas": "El camino que conduce al paso a nivel (titularidad de la Comunidad Autónoma de Castilla y León) no se adecua a las prescripciones establecidas en la Orden Ministerial de 02/08/2001 en cuanto a señalización.",
+ "recomendaciones": [
+  "Comunicar al titular del camino que conduce al paso a nivel la necesidad de completar la señalización de la carretera de acuerdo con la Orden Ministerial de 2 de agosto de 2001.",
+  "Sensibilizar a la población en el correcto uso de las zonas de paso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

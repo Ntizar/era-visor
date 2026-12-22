@@ -1,0 +1,46 @@
+{
+ "id": "no-3430",
+ "pais": "NO",
+ "erail_id": "NO-3430",
+ "md_es": "md-es/NO/2014/NO 09.02.2014 2015_02_Steinerud.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/02",
+ "titulo": "Atropellamiento de peatón en el paso a nivel de Steinerud, línea Holmenkollbanen (metro de Oslo), 9 de febrero de 2014",
+ "fecha_suceso": "2014-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Steinerud",
+  "provincia": null,
+  "pk": null,
+  "linea": "Holmenkollbanen, línea 1",
+  "texto": "Paso a nivel de Steinerud, sentido este"
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Sporveien Oslo AS",
+  "Oslo Vognselskap AS"
+ ],
+ "resumen": "Un peatón de 87 años fue atropellado y falleció al cruzar ilegalmente la barrera del paso a nivel de Steinerud por el extremo flexible (salida de emergencia) después de que la barrera hubiera bajado completamente. El tren de metro 108 en dirección este, conducido por un maquinista con licencia válida, tardó unos 146 metros en detenerse tras activar los frenos. La investigación reveló un elevado número de cruces ilegales en los pasos a nivel protegidos con barrera completa de la red de metro de Oslo, y que la solución de barrera completa con extremo flexible no había sido evaluada adecuadamente en los análisis de riesgo ni descrita en la normativa técnica.",
+ "causa_directa": "La víctima fatal cruzó la barrera tirando del extremo flexible hacia sí y fue alcanzada por el tren cuando entró en el paso a nivel. Es probable que no registrara el tren en dirección este debido a factores que influyeron en su comprensión de la situación y del riesgo.",
+ "causas_sistemicas": "Existencia de un alto número de cruces ilegales en pasos a nivel con barrera completa sin cumplimiento efectivo de la ley ni tradición sancionadora. La solución de barrera completa con salida de emergencia (extremo flexible) no estaba suficientemente evaluada en los análisis de riesgo ni descrita en la normativa técnica. Las condiciones locales (diseño físico, patrón de tráfico) no se evaluaron adecuadamente para garantizar una solución óptima. Falta de participación de expertos en factores humanos en los análisis de riesgo.",
+ "recomendaciones": [
+  "Recomendación JB 2015/02T: Se recomienda a la Autoridad Ferroviaria Noruega que solicite a Sporveien T-banen AS que documente que las instalaciones de protección vial con salida de emergencia han sido objeto de evaluación de riesgos y se han adaptado en la mayor medida posible a las condiciones locales para impedir el cruce ilegal de pasos a nivel."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-02-09",
+ "titulo_erail": "Level crossing accident, 2/9/2014, Steinerud Level crossing (Norway)",
+ "ubicacion_erail": "Steinerud Level crossing",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9389885,
+ "lng": 10.7044583,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Steinerud",
+ "estacion": "Steinerud"
+}

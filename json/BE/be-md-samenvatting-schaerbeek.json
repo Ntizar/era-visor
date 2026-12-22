@@ -1,0 +1,47 @@
+{
+ "id": "be-md-samenvatting-schaerbeek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2024/samenvatting schaerbeek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de una locomotora de maniobras con un tren de viajeros vacío estacionado en Schaarbeek",
+ "fecha_suceso": "2024-05-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Schaarbeek",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vías R de Schaarbeek, vía 727; la locomotora provenía de la vía 720 (vías G)"
+ },
+ "entidades": [
+  "NMBS",
+  "DVIS"
+ ],
+ "resumen": "El 13 de mayo de 2024, durante maniobras en las vías de Schaarbeek, la locomotora de maniobras HLD 7755 chocó contra el tren de viajeros vacío NMBS ER415 estacionado en la vía 727. A bordo de la locomotora viajaban cuatro personas: el maquinista, un maquinista en formación y dos Primeros Asistentes de Operaciones. Como consecuencia de la colisión resultaron heridas las dos Primeros Asistentes de Operaciones y el maquinista, además de daños en los topes del tren de viajeros.",
+ "causa_directa": "La locomotora desacoplada no pudo frenar a tiempo para evitar la colisión con el tren de viajeros vacío y estacionado. Un factor contribuyente es la visibilidad limitada de las vías desde las locomotoras de tipo 77 en el sentido de marcha con el morro largo hacia adelante.",
+ "causas_sistemicas": "Ausencia de procedimientos completamente desarrollados y estandarizados para ordenar maniobras, tanto verbalmente como por radio; falta del requisito de mencionar explícitamente si una vía está libre u ocupada; control y auditoría insuficientes de la comunicación de maniobras; peligro de colisión por visibilidad limitada en locomotoras conducidas con el morro largo hacia adelante no identificado suficientemente, sin normativa adicional que prescriba velocidad máxima adaptada o instrucciones específicas.",
+ "recomendaciones": [
+  "A la DVIS: supervisar que el estudio planificado por la NMBS sobre la estandarización de la comunicación para la ejecución de maniobras se base en un análisis de riesgos exhaustivo, teniendo en cuenta tanto el contenido como la forma de comunicación para limitar los riesgos de diferencias en la comprensión e interpretación.",
+  "A la DVIS: supervisar que la evaluación exhaustiva de las actividades de maniobra, incluida la comunicación, forme parte de los controles y/o auditorías de la empresa ferroviaria, para identificar y abordar riesgos de deficiencias y desviaciones.",
+  "A la DVIS: supervisar que la NMBS realice un estudio para determinar de qué manera puede mejorarse la seguridad de una maniobra con locomotoras de tipo 77 en el sentido de marcha con el morro largo hacia adelante en función de la visibilidad estructuralmente limitada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-05-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.878395,
+ "lng": 4.3784579,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schaerbeek - Schaarbeek",
+ "estacion": "Schaerbeek - Schaarbeek"
+}

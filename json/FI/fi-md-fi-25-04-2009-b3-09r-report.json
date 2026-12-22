@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-fi-25-04-2009-b3-09r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/FI 25.04.2009 B3-09R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B3/2009R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Ingvallsby con resultado de muerte en Mustio, Raasepori",
+ "fecha_suceso": "2009-04-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Raasepori",
+  "pk": null,
+  "linea": "Kirkniemi–Karjaa",
+  "texto": "Paso a nivel sin vigilancia de Ingvallsby (Ingvallsbyn tasoristeys, vartioimaton), Mustio, Raasepori"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 25 de abril de 2009 a las 13:08 se produjo un accidente en el paso a nivel sin vigilancia de Ingvallsby, en Mustio (Raasepori), entre un turismo Toyota Corolla y un tren de mercancías (número 3534, locomotora Dv12 y 7 vagones) en trayecto desde Kirkniemi hasta Karjaa. El conductor del automóvil falleció en el accidente; el maquinista no resultó herido. El automóvil quedó destruido más allá de toda reparación y el tren sufrió daños menores.",
+ "causa_directa": "El conductor del automóvil entró en el paso a nivel al mismo tiempo que se aproximaba desde la derecha un tren de mercancías. No ha sido posible determinar con certeza la razón por la que el conductor entró en el paso a nivel.",
+ "causas_sistemicas": "El paso a nivel carecía de vigilancia ni barreras. Se señala la necesidad de una respuesta diferenciada según el tipo de vehículo de carretera en accidentes de paso a nivel, así como la revisión del permiso de conducir para conductores con enfermedades o medicación que afecten a la capacidad de conducción.",
+ "recomendaciones": [
+  "Suprimir el paso a nivel sin vigilancia de Ingvallsby",
+  "Reiteración de la recomendación S211: establecer conexión telefónica directa desde el lugar del accidente al centro de emergencias",
+  "Que VR-Yhtymä Oy equipara todos los trenes con localizadores GPS adecuados para facilitar la comunicación unívoca de la ubicación del accidente al centro de emergencias",
+  "Considerar una respuesta propia según el tipo de vehículo de carretera en accidentes de paso a nivel",
+  "Considerar el permiso de conducir y su alcance en caso de que el conductor padezca enfermedades o medicación permanente que afecten a la capacidad de conducción"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-04-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

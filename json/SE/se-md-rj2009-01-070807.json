@@ -1,0 +1,45 @@
+{
+ "id": "se-md-rj2009-01-070807",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2009_01-070807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-11/07",
+ "titulo": "Incidente previo a colisión entre los trenes 90161 y 52517 en la estación central de Estocolmo, condado de AB",
+ "fecha_suceso": "2007-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Estocolmo Central",
+  "provincia": "condado de AB",
+  "pk": "1+367",
+  "linea": null,
+  "texto": "Estación central de Estocolmo, km 1+367 en dirección a Karlberg, vía C1"
+ },
+ "entidades": [
+  "SJ AB",
+  "Stockholmståg KB",
+  "Banverket"
+ ],
+ "resumen": "El 7 de agosto de 2007 se produjo un incidente previo a colisión entre los trenes de servicio 90161 (SJ AB) y 52517 (Stockholmståg KB) en la estación central de Estocolmo. El tren 90161 rebasó la señal Cst 566 que mostraba parada, adentrándose en la zona donde las trayectorias de ambos trenes se cruzaban. El maquinista del 90161 no percibió la señal anterior Cst 456 con indicación previa de precaución ni la señal 566 en parada, debido a la falta de habituación a circular por la vía C1 y a un entorno complejo y rico en información. Ambos conductores advirtieron la situación y detuvieron los trenes a unos 22 metros de distancia.",
+ "causa_directa": "El tren 90161 pasó la señal principal de bloqueo Cst 566 que mostraba «parada». El maquinista no tenía un conocimiento suficientemente bueno de las condiciones especiales existentes en la Estación Central de Estocolmo, en combinación con que el entorno circundante era complejo y rico en información.",
+ "causas_sistemicas": "La vía C1 no estaba equipada con ATC, lo que impedía la supervisión automática de señales en cabina. La señal Cst 456 con indicación previa «circule, 40, precaución» no fue percibida, impidiendo la preparación mental anticipada del maquinista. El maquinista tenía experiencia insuficiente circulando por la vía C1 (solo una o dos veces durante la formación). SJ AB carecía de procedimientos para comunicar al instructor la situación del alumno durante la formación específica sobre el vehículo.",
+ "recomendaciones": [
+  "A Transportstyrelsen: que Banverket acelere las medidas para equipar con ATC las denominadas «islas ATC» (RJ 2005:01 R1)",
+  "A Transportstyrelsen: que Banverket, mientras se lleva a cabo la recomendación anterior, adopte medidas para mejorar la posibilidad de que los maquinistas y otro personal reconozcan las distintas indicaciones de los semáforos principales (RJ 2005:01 R2)",
+  "A Transportstyrelsen: que las descripciones de ruta en los libros de ruta de las empresas ferroviarias se adapten para que sean fáciles de usar (RJ 2009:01 R1)",
+  "A Transportstyrelsen: que se introduzcan requisitos más claros sobre el conocimiento de la línea para estaciones complejas, p. ej., la estación central de Estocolmo (RJ 2009:01 R2)",
+  "A Transportstyrelsen: que Banverket revise el diseño de los entornos de información para que se adapten a las capacidades humanas (RJ 2009:01 R3)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

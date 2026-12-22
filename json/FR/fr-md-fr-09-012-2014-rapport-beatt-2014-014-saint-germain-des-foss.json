@@ -1,0 +1,44 @@
+{
+ "id": "fr-md-fr-09-012-2014-rapport-beatt-2014-014-saint-germain-des-foss",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2014/FR 09.012.2014 Rapport_BEATT_2014-014-Saint-Germain-des-Fossés.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2014-014",
+ "titulo": "Choque de un tren de vigilancia de la Infraestructura contra un TER estacionado en andén en Saint-Germain-des-Fossés (03)",
+ "fecha_suceso": "2014-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Saint-Germain-des-Fossés",
+  "provincia": "Allier",
+  "pk": null,
+  "linea": "Moulins–Clermont-Ferrand",
+  "texto": "Vía A en andén, segunda parte; maniobra desde vía de servicio n.º 5bis (señal Cv13) hacia vía A"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 15 de diciembre de 2014 a las 8h37, el tren de vigilancia de la Infraestructura n.º 819 070 chocó contra el TER n.º 873 355 que estacionaba en la vía A en andén de la estación de Saint-Germain-des-Fossés, con 80 viajeros a bordo. El tren de vigilancia realizaba una maniobra de retroceso desde una vía de servicio hacia la vía A, con visibilidad nula debido a la composición del convoy (vehículo plataforma en cabeza ocultando la vista al maquinista). La maniobra se efectuó sin jefe de maniobra, ausente por un error de organización, y tras un intercambio telefónico impreciso con el agente de circulación. Siete personas resultaron heridas: cuatro viajeros del TER y tres agentes de SNCF Réseau.",
+ "causa_directa": "Decisión del maquinista del tren de vigilancia de la Infraestructura de efectuar una maniobra de retroceso sin visibilidad, en dirección a las vías principales, sin ser guiado por un jefe de maniobra, en contradicción con los procedimientos reglamentarios y la lógica de seguridad.",
+ "causas_sistemicas": "Ausencia del jefe de maniobra designado por un error de organización; no utilización de un agente habilitado para suplir dicha ausencia; intercambio telefónico impreciso entre el agente de circulación y el conductor que llevó a suponer que la vía estaba libre; composición del tren (vehículo plataforma en cabeza) que impedía la visibilidad del maquinista; falta de grabación de las comunicaciones telefónicas de servicio.",
+ "recomendaciones": [
+  "R1 (SNCF Réseau): Garantizar el registro y la trazabilidad de los intercambios telefónicos entre los conductores de los trenes y los agentes del servicio gestor de los tráficos y de las circulaciones cuyos números de teléfono figuran en las informaciones técnicas de las líneas de la red ferroviaria nacional."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2090521,
+ "lng": 3.4304262,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saint-Germain-des-Fossés",
+ "estacion": "Saint-Germain-des-Fossés"
+}

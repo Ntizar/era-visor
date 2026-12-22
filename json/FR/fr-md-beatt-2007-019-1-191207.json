@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-beatt-2007-019-1-191207",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/BEATT_2007-019-1-191207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-019",
+ "titulo": "Colisión entre un TGV y un convoy excepcional detenido en el paso a nivel 34 de Tossiat (Ain)",
+ "fecha_suceso": "2007-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ain (01)",
+  "pk": null,
+  "linea": "MACON - AMBERIEU",
+  "texto": "Paso a nivel n.º 34, intersección de la RD 64 (carretera de Certines) con la línea ferroviaria MACON - AMBERIEU, en Tossiat"
+ },
+ "entidades": [
+  "SNCF",
+  "BEA-TT"
+ ],
+ "resumen": "El 19 de diciembre de 2007 a las 09h15, el tren TGV n.º 6561 impactó contra un convoy de carretera excepcional (central de asfalto) detenido en el paso a nivel 34 de Tossiat. El accidente provocó la muerte del conductor del convoy de carretera, lesiones leves a algunos pasajeros del tren y a su conductor, y daños materiales muy importantes. El convoy se había detenido sobre las vías tras una mala apreciación del perfil vial en forma de lomo de asno que provocó el enganche del pórtico de entrada del paso a nivel con el extremo trasero del elemento transportado. Los agentes no alertaron a la SNCF mediante el teléfono del paso a nivel durante casi cinco minutos.",
+ "causa_directa": "Mala apreciación del perfil del convoy excepcional y del efecto de variación de altura que provocaría el perfil de la carretera en forma de lomo de asno, derivando en el enganche del pórtico de entrada del PN con el extremo trasero del elemento transportado; y reacción inadecuada de los agentes, que detuvieron el convoy sobre las vías férreas para bajar la carga cuando nada impedía liberarlas, permaneciendo estacionados casi cinco minutos sin alertar a la SNCF.",
+ "causas_sistemicas": "Designación tardía del destino final de los convoyes cuando ya estaban en ruta; falta de solicitud de autorización para el trayecto terminal; falta de contacto con la SNCF para el cruce del paso a nivel; falta de rigor en la preparación del viaje por parte del transportista; desorganización del equipo por la partida del conductor más experimentado esa misma mañana; desconocimiento del funcionamiento de los pasos a nivel y de los riesgos de estacionar en ellos.",
+ "recomendaciones": [
+  "R1 (DSCR): Estudiar y poner en marcha un refuerzo de las sanciones de las infracciones cometidas por las empresas de transportes excepcionales para disuadirlas de infringir las normas de seguridad y procedimiento notificadas.",
+  "R2 (DSCR): Estudiar y poner en marcha un sistema de trazabilidad de las rutas de los transportes excepcionales gestionado por los operadores que acredite la conformidad de la ruta seguida con la ruta autorizada y facilite su control.",
+  "R3 (DGITM): Incitar a los operadores de transportes excepcionales a una organización rigurosa de la preparación del viaje y del trabajo de sus equipos en el terreno.",
+  "R4 (DGITM): Desarrollar módulos específicos de formación para los convoyes excepcionales que puedan derivar en una habilitación obligatoria para la conducción de estos convoyes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

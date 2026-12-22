@@ -1,0 +1,40 @@
+{
+ "id": "be-md-be-01-10-2013-resume-remersdaal-2013",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2013/BE 01.10.2013 resume_Remersdaal_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías cerca de la estación de Remersdaal (Bélgica), 1 de octubre de 2013",
+ "fecha_suceso": "2013-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Remersdaal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 24",
+  "texto": "Vía B de la línea 24, poco antes de la estación de Remersdaal, señal B335"
+ },
+ "entidades": [],
+ "resumen": "El 1 de octubre de 2013, un segundo tren de mercancías (Z65292) que circulaba por la vía B de la línea 24 en dirección a Amberes chocó contra la parte trasera del primer tren de mercancías (E47540), que se encontraba detenido ante una señal cerrada. El conductor del segundo tren cruzó la señal permisiva cerrada a la vista conforme al procedimiento, pero su representations mental errónea y la falta de visibilidad de la luz de cola del primer tren provocaron un frenado de emergencia demasiado tardío. No hubo víctimas, pero sí importantes daños en infraestructura y material rodante.",
+ "causa_directa": "El conductor del segundo tren cruzó la señal permisiva cerrada B335 a la vista y, debido a un error de captura (la señal verde del primer tren no destinado a él reforzó una representación mental errónea de vía libre) combinado con la falta de visibilidad de la luz de cola del vagón de cola del primer tren, activó el frenado de emergencia de forma demasiado tardía, provocando la colisión.",
+ "causas_sistemicas": "La normativa no prevé contacto entre el conductor y el puesto de señalización durante el cruce de señales permisivas cerradas; el puesto de señalización no tiene visibilidad sobre las señales no servidas. Los sistemas TBL1+ y ETCS niveles 1 y 2 no aportan apoyo tecnológico suficiente para gestionar la marcha a la vista cuando la detección se realiza mediante circuitos de vía fijos. Se detectaron problemas de compatibilidad entre luces de cola luminosas y soportes de algunos tipos de vagones que impedían el encendido correcto. La linterna de cola fue incautada por la policía y no se probó inmediatamente.",
+ "recomendaciones": [
+  "Reflexión de los actores del sector ferroviario sobre los riesgos de colisión tras el alcance de un tren por otro, identificando elementos organizativos, técnicos u operativos y medidas de control y recuperación (destinatario: actores del sector ferroviario)",
+  "Adoptar medidas para paliar los riesgos identificados de fallo de la batería de la linterna de cola",
+  "Adoptar medidas para resolver la inadecuación entre las linternas de cola y los soportes de los vagones",
+  "Adoptar medidas necesarias para sensibilizar al personal sobre la transmisión de información y la aplicación de los procedimientos descritos en el SGS"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Las conclusiones coinciden con las del accidente de Tintigny (mayo 2012), donde también se produjo una colisión por alcance tras el cruce a la vista de una señal permisiva cerrada.",
+ "fecha": "2013-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

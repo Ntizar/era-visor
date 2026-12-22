@@ -1,0 +1,43 @@
+{
+ "id": "be-md-be-03-07-2008-final",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/BE 03.07.2008 FINAL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre dos trenes en Hermalle sous Huy (línea 125 Namur-Lieja), Bélgica",
+ "fecha_suceso": "2008-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hermalle s/Huy",
+  "provincia": null,
+  "pk": "19,215",
+  "linea": "Línea 125 (Namur - Lieja)",
+  "texto": "PK 19,215, municipio de Hermalle s/Huy. Tren de viajeros E2405 por vía B sentido Lieja, colisiona con tren de mercancías Z74070 detenido en vía A delante de la señal C10"
+ },
+ "entidades": [
+  "SNCB-HOLDING",
+  "Infrabel",
+  "TEC Lieja"
+ ],
+ "resumen": "El 3 de julio de 2008 a las 6h48, el tren de viajeros E2405 (unidad múltiple AM 429) circulaba por la vía B de Namur a Lieja cuando colisionó frontalmente con el tren de mercancías Z74070, detenido en la vía A delante de la señal C10 en rojo, en el PK 19,215 de Hermalle s/Huy. El maquinista del tren de viajeros superó la señal E10 en rojo y no pudo evitar la colisión pese al frenado de emergencia iniciado, impactando a 50 km/h. La investigación determinó que la señal K10, que precedía a la señal E10, no mostró la luz doble amarilla esperada debido a una caída de tensión en el suministro eléctrico de la señalización.",
+ "causa_directa": "El conductor del tren de viajeros E2405 no inició inmediatamente un frenado de emergencia al aproximarse a la señal K10. Debido a una interrupción en el suministro eléctrico en el momento del paso por dicha señal, el aspecto de la señal no podía ser más que rojo o apagado, en lugar de la doble amarilla esperada.",
+ "causas_sistemicas": "Ausencia de un equipo técnico que permita el control automático de la marcha de los trenes y provoque automáticamente un frenado de emergencia cuando el tren excede una señal que impone la parada o que se encuentra averiada. Además, durante el conmutado, el suministro de emergencia presentaba las mismas averías que el suministro normal.",
+ "recomendaciones": [
+  "Equipar la infraestructura ferroviaria belga con un sistema automatizado para controlar la velocidad de los trenes y obligar a las empresas ferroviarias a adaptar su material rodante. Continuar los programas en curso (TBL1+) con máxima diligencia y sin retrasos.",
+  "Las empresas ferroviarias deben continuar sus programas para evitar pasajes por señales en rojo, aumentar la vigilancia de los conductores y evitar elementos distractores en la cabina de conducción. Infrabel y las empresas ferroviarias deben realizar análisis de riesgos concertados sobre puntos críticos.",
+  "Garantizar los criterios de calidad del suministro eléctrico: previo a una conmutación eléctrica, verificar la calidad del suministro de emergencia y cortar completamente el suministro si se constata la misma deficiencia en los suministros normales y de emergencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

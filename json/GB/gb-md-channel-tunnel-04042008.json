@@ -1,0 +1,41 @@
+{
+ "id": "gb-md-channel-tunnel-04042008",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2008/Channel tunnel-04042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2009",
+ "titulo": "Movimiento no controlado de un autocar en un tren lanzadera de pasajeros del Túnel de la Mancha, 4 de abril de 2008",
+ "fecha_suceso": "2008-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Túnel de la Mancha (Cheriton–Coquelles)",
+  "texto": "Terminal británica del sistema ferroviario del Túnel de la Mancha, vagón portador 6 de la lanzadera de pasajeros misión 6608"
+ },
+ "entidades": [
+  "Eurotunnel"
+ ],
+ "resumen": "El 4 de abril de 2008, mientras la lanzadera de pasajeros de las 17:06 desde Cheriton a Coquelles salía de la terminal británica del Túnel de la Mancha, un autocar de carretera se movió sin control dentro del vagón portador en el que era transportado, dañando el vagón y un turismo privado estacionado en él. El conductor del autocar resultó herido al intentar detenerlo. El grupo de escolares que viajaba en el autobús estaba sentado en el suelo del portador detrás del vehículo, lo que generó un potencial de lesiones adicionales. Se produjo una interrupción limitada de los servicios de Eurotunnel.",
+ "causa_directa": "El autocar no estaba suficientemente restringido contra el movimiento hacia atrás. El freno de estacionamiento no había sido aplicado, la primera marcha no estaba engranada y la cuña trasera de la rueda no estaba presente o estaba mal colocada.",
+ "causas_sistemicas": "No disponibilidad de cuñas correctas en el vagón; dificultad para confirmar el estado de los controles de los vehículos por carretera por parte de la tripulación del shuttle; posible interferencia con cuñas o controles; posibilidad de que el conductor estuviera distraído al estacionar.",
+ "recomendaciones": [
+  "Eurotunnel debería revisar sus procedimientos de explotación y mantenimiento para asegurar la disponibilidad de las cuñas correctas en cada vagón en la medida razonablemente practicable.",
+  "Eurotunnel debería revisar, y mejorar si procede, los procedimientos de comunicación para los conductores de coches destinados a asegurar que sus vehículos estén correctamente asegurados.",
+  "Eurotunnel debería revisar los anuncios realizados antes de la salida de los shuttles para asegurar que incluyan una advertencia a los pasajeros de no permanecer en la calzada de vehículos durante el tránsito."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-04-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

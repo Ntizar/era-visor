@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-b6-07r-report-061007",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B6_07R_Report-061007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B6/2007R",
+ "titulo": "Accidente en paso a nivel entre turismo y tren Pendolino con resultado de muerte en Perälä, Kempele (Finlandia)",
+ "fecha_suceso": "2007-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrobotnia del Norte",
+  "pk": null,
+  "linea": "Oulu–Helsinki",
+  "texto": "Paso a nivel sin vigilancia de Perälä, en Kempele, carretera Sohjanantie"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Group",
+  "Autoridad Ferroviaria Finlandesa",
+  "Dirección de Gestión Ferroviaria Finlandesa"
+ ],
+ "resumen": "El 6 de octubre de 2007 a las 11:36 un turismo colisionó con el tren Pendolino S52 (Oulu–Helsinki) en el paso a nivel sin vigilancia de Perälä, en Kempele. El conductor del turismo no se detuvo en la señal STOP y el tren, que circulaba a 140 km/h, impactó en el lateral izquierdo del vehículo, quedando este encajado bajo el morro del tren y arrastrado 592 metros hasta la parada de emergencia. El conductor del turismo falleció; los pasajeros y tripulantes resultaron ilesos. El tráfico ferroviario entre Oulu y Liminka se desvió a autobuses durante más de cinco horas.",
+ "causa_directa": "El conductor del turismo entró en el paso a nivel sin detenerse ni comprobar que la vía estuviera libre. Es probable que no percibiera el tren que se aproximaba por la izquierda.",
+ "causas_sistemicas": "El conductor se había equivocado de ruta y conducía en un entorno desconocido, con la atención dividida entre buscar un punto de giro y peatones con perros. El paso a nivel carecía de dispositivo de aviso activo pese a estar en una línea principal muy transitada. Sohjanantie carecía de señales de aproximación al paso a nivel. La vegetación entre la carretera y la vía dificultaba la visibilidad del tren. La carretera discurría paralela a la vía durante unos 250 m antes de girar perpendicularmente hacia ella solo 15 m antes del cruce.",
+ "recomendaciones": [
+  "[S251] Suprimir o sustituir el paso a nivel sin vigilancia de Perälä por un enlace a distinto nivel.",
+  "[S252] Rediseñar la estructura frontal inferior del tren eléctrico Sm3 (Pendolino) para evitar que los vehículos queden encajados bajo el morro.",
+  "Instalar en Sohjanantie las señales de aproximación al paso a nivel que faltan.",
+  "Instalar portales que mejoren la visibilidad del paso a nivel.",
+  "Retirar regularmente la vegetación que perjudica la visibilidad entre la carretera y la vía.",
+  "Dotar las locomotoras de dispositivos GPS y localización automática del teléfono móvil al marcar el número de emergencia (propuesta del Centro de Emergencias del Norte de Ostrobotnia y Kainuu)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-10-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

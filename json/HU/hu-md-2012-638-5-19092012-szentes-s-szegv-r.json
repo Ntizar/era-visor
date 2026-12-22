@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2012-638-5-19092012-szentes-s-szegv-r",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_638_5_19092012_Szentes és Szegvár.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-638-5",
+ "titulo": "Colisión entre tren de pasajeros n.º 7252 y camión en paso a nivel sin asegurar entre Szentes y Szegvár (Hungría)",
+ "fecha_suceso": "2012-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "41+10",
+  "linea": "línea ferroviaria 130, tramo Szentes–Szegvár",
+  "texto": "Paso a nivel sin asegurar en el pk 41+10, sección 41+10, entre las estaciones de Szentes y Szegvár"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren de pasajeros n.º 7252, que circulaba entre las estaciones de Szentes y Szegvár, colisionó con un camión con remolque en el paso a nivel sin asegurar situado en el pk 41+10 de la línea 130. El frontal del automotor resultó gravemente dañado (hundido unos 2,5-3 metros) y dos ventanas del coche de acompañamiento se rompieron. El revisor jefe y tres pasajeros sufrieron heridas leves. La causa del accidente fue la ignorancia de la señal «¡Alto! Ceda el paso» por parte del conductor del camión, que accedió al paso a nivel sin detenerse ni cerciorarse de la inocuidad del mismo.",
+ "causa_directa": "El conductor del vehículo por carretera accedió al paso a nivel ignorando la señal «¡Alto! Ceda el paso», sin detenerse ni comprobar la inocuidad del paso. La causa del accidente se debe a un factor humano relacionado con el conductor del camión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

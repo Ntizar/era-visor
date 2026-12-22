@@ -1,0 +1,39 @@
+{
+ "id": "cz-6324",
+ "pais": "CZ",
+ "erail_id": "CZ-6324",
+ "md_es": "md-es/CZ/2020/CZ-6324-Investigation_report_Brno_Horni_Herspice_Strelice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2446/2020/DI",
+ "titulo": "Colisión del tren regional Os 11542 con máquina de trabajo y atropello mortal entre Brno-Horní Heršpice y Střelice",
+ "fecha_suceso": "2020-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "147,745",
+  "linea": "Brno-Horní Heršpice – Jihlava",
+  "texto": "Vía de tráfico n.º 2 entre las estaciones Brno-Horní Heršpice y Střelice, km 147,745"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s.",
+  "Rocknet s.r.o."
+ ],
+ "resumen": "El 18 de agosto de 2020 a las 23:06 h, el tren regional de pasajeros Os 11542 colisionó con el panel de control abatible de una máquina de perforación (HÜTTE HBR 605-3) que invadía el perfil de rodaje de la vía de tráfico n.º 2 en obras. Como consecuencia del impacto, un empleado operativo de la entidad externa Rocknet s.r.o. fue atropellado y falleció. La máquina se encontraba trabajando entre la 1.ª vía desmantelada y la 2.ª vía en explotación en un puente ferroviario, y su panel de control, situado en el lado izquierdo, invadió el perfil de paso de la vía activa. El trabajador estaba bajo la influencia de una sustancia adictiva durante la jornada laboral.",
+ "causa_directa": "Invasión del perfil de paso de la vía en explotación por el panel de control de la máquina de trabajo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad ni determinó causa sistémica. El operador de la vía SŽ realizó un día de control extraordinario el 20/08/2020 con formación adicional para los trabajadores sobre trabajo seguro en proximidades de la vía en explotación. Daño total: 1 791 500 CZK.",
+ "fecha": "2020-08-18",
+ "titulo_erail": "Trains collision with an obstacle, 18-08-20, open line between Brno-Horní HerÅ¡pice and Strelice stations (Czech Republic)",
+ "ubicacion_erail": "open line between Brno-Horní HerÅ¡pice and Strelice stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

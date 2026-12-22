@@ -1,0 +1,42 @@
+{
+ "id": "se-md-rj2012-01-090611-nyhems",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2011/RJ2012_01-090611_Nyhems.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-37/11",
+ "titulo": "Propuesta de colisión entre dos trenes en la instalación de Nyhem, condado de Jämtland, el 9 de junio de 2011",
+ "fecha_suceso": "2011-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Nyhem",
+  "provincia": "Jämtland",
+  "pk": null,
+  "linea": "Nyhem – Grötingen",
+  "texto": "Plataforma de Nyhem y el tramo Nyhem – Grötingen"
+ },
+ "entidades": [
+  "GreenCargo AB",
+  "Cargonet AS",
+  "Trafikverket"
+ ],
+ "resumen": "El 9 de junio de 2011 se produjo una propuesta de colisión entre dos trenes de mercancías (42059 y 4004) en el tramo Nyhem – Grötingen. El tren 42059 recibió indicación de «proceder» en las señales a pesar de que el tramo hacia Grötingen no estaba libre, debido a que una conmutación errónea en un cable de telecomunicaciones había anulado parcialmente las dependencias de las vías de circulación del bloqueo de línea. El maquinista detectó el cambio de señal a «detención» y detuvo el tren dentro de la plataforma de Nyhem, evitando la colisión. La causa raíz fue la falta de competencia del técnico de telecomunicaciones, la ausencia de inspección de seguridad de señalización y la fatiga del técnico de señales.",
+ "causa_directa": "Una función se transfirió de un par de hilos a otro en un cable de cobre, y el nuevo par de hilos carecía de las conexiones con las funciones necesarias para que la instalación de señalización alcanzara una función plena, segura y prevista.",
+ "causas_sistemicas": "El técnico de telecomunicaciones carecía de conocimientos y experiencia sobre las instalaciones de telecomunicaciones de Trafikverket. No se realizó ninguna inspección de seguridad de señalización. El técnico de señales trabajaba turnos muy largos con poco descanso, lo que pudo afectar a su capacidad de decisión. La división de contratos entre distintos contratistas era nueva para el técnico de señales y no existía información local adecuada. Había ambigüedad sobre lo que implicaba un informe de liberación del centro de supervisión de redes de ICT (NOC).",
+ "recomendaciones": [
+  "Se recomienda a la Autoridad de Trabajo que lleve a cabo una inspección sobre si los contratistas ferroviarios de Trafikverket disponen de procedimientos documentados para garantizar que la distribución y la duración de las jornadas de trabajo sean tales que no se pongan en peligro las condiciones de trabajo y la seguridad (RJ 2012:01 R1).",
+  "Se recomienda a la Autoridad de Transporte que lleve a cabo una inspección de Trafikverket para examinar cómo ha garantizado Trafikverket, en su sistema de dirección de la seguridad, que los trabajos que afectan a la seguridad se ejecuten correctamente y por parte de personal con la competencia adecuada (RJ 2012:01 R2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-29-112007-i32",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/BE 29.112007 I32.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Circular sobre sistema de protección radio sin cobertura para agentes que trabajan en brigada",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [],
+ "resumen": "Circular n.º 36 I del Departamento de Infraestructura (Bruselas) que establece las directrices para un nuevo sistema de protección radio sin cobertura destinado a los agentes que trabajan en brigada. El sistema sustituye la audición de señales acústicas por comunicaciones por radio entre guardavías y el jefe de brigada, con el fin de mejorar la seguridad, reducir el número de agentes de protección y evitar la colocación de señales móviles de parada y petardos en la vía. Se describen tres casos de aplicación, anomalías de funcionamiento y casos particulares como trabajos en bifurcación, circulación paralela de trenes, zona de trabajo extendida y entorno ruidoso.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "El jefe de brigada debe asegurarse previamente de si otras redes de radio están o deben ponerse en servicio en la zona durante el mismo período y utilizar una frecuencia diferente en caso afirmativo.",
+  "Se recuerda que está prohibido el uso de este sistema durante la noche.",
+  "Está prohibido colocar a los agentes de seguridad a distancia sobre una obra de arte o en el talud.",
+  "El agente de seguridad colocado a proximidad de la brigada no puede autorizar al jefe de brigada a reanudar el trabajo solo con el mensaje del agente a distancia; debe esperar confirmación adicional.",
+  "Se debe realizar una prueba de buen funcionamiento de los equipos de radio cada tres minutos (cada minuto en el caso n.º 3).",
+  "Toda obediencia debe ser inmediata y pasiva a las señales de los agentes de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Documento normativo/circular interna, no es un informe de accidente. Referencia N.º 576.2.21, fechado el 31-12-1991, con entrada en vigor indicada como 22/01/92. Complemento al R.S.T. Parte III, Título IV, Capítulo I, Rúbrica 2.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

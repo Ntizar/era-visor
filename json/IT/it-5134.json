@@ -1,0 +1,46 @@
+{
+ "id": "it-5134",
+ "pais": "IT",
+ "erail_id": "IT-5134",
+ "md_es": "md-es/IT/2016/IT 12.07.2016 relazione-Andria-Corato-06.12.2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes entre las estaciones de Andria y Corato en la línea Bari–Barletta (12.07.2016)",
+ "fecha_suceso": "2016-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "51",
+  "linea": "Bari C.le – Barletta",
+  "texto": "PK 51, tramo entre las estaciones de Andria y Corato, en curva con densa vegetación lateral que impedía la visibilidad"
+ },
+ "entidades": [
+  "Ferrotramviaria S.p.A.",
+  "Rete Ferroviaria Italiana"
+ ],
+ "resumen": "El 12 de julio de 2016 a las 11:05 se produjo una colisión entre el tren ET 1016 (de Bari C.le a Barletta C.le) y el tren ET 1021 (de Barletta C.le a Bari C.le), ambos de Ferrotramviaria S.p.A., en el PK 51 de la línea Bari–Barletta, entre las estaciones de Andria y Corato. El tren ET 1016 circulaba a 94 km/h y el ET 1021 a 101 km/h, sin que se activara el frenado de emergencia, probablemente debido a la limitada visibilidad en un tramo en curva con densa vegetación lateral. Las causas directas fueron una gestión incorrecta del tráfico por parte de los reguladores de la circulación y una intervención incorrecta en la gestión de los cruces por parte del personal a bordo.",
+ "causa_directa": "Gestión incorrecta del tráfico por parte de los reguladores de la circulación e intervención incorrecta en la gestión de los cruces por parte del personal a bordo de los trenes.",
+ "causas_sistemicas": "Aplicación por parte del personal de procedimientos diferentes a los previstos reglamentariamente; condiciones de trabajo del Director Local; dependencia del factor humano del nivel de seguridad del régimen de bloqueo; deficiencias en la formación del personal; controles insuficientes sobre la actuación del propio personal.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Ministerio de Infraestructuras y Transportes): armonizar la normativa italiana con la europea en lo relativo a la correcta identificación de las redes funcionalmente aisladas, según la Directiva 2004/49/CE.",
+  "Recomendación 2 (destinatario: Ministerio de Infraestructuras y Transportes): integrar el DPR 753/1980 para extender la notificación de accidentes a los incidentes que afecten o puedan afectar la seguridad de la explotación.",
+  "Recomendación 3 (destinatario: Ministerio de Infraestructuras y Transportes): valorar que las notificaciones de accidentes e incidentes en todos los servicios colectivos de transporte terrestre público se transmitan a un organismo de investigación independiente.",
+  "Recomendación 4 (destinatario: Dirección General de sistemas de transporte con instalaciones fijas y transporte público local del MIT): verificar que en los RCT de empresas con bloqueo teleférico figure un control directo por terceros sobre la operación del Director Local para enviar el segundo tren.",
+  "Recomendación 5 (destinatarios: ANSF y Dirección General de sistemas de transporte con instalaciones fijas y transporte público local del MIT): verificar que la cumplimentación de los Protocolos de Circulación sea coherente con la situación real del material rodante gestionado por el Jefe de Estación.",
+  "Recomendación 6 (destinatario: ANSF): requerir a Ferrotramviaria S.p.A. que adopte medidas para impedir el acceso de terceros a las dependencias destinadas al personal en la sala del Jefe de Estación.",
+  "Recomendación 7 (destinatarios: ANSF y Dirección General de sistemas de transporte con instalaciones fijas y transporte público local del MIT): verificar que gestores de infraestructura y empresas ferroviarias realicen auditorías/inspecciones adecuadas sobre su personal con funciones de seguridad para el mantenimiento de competencias."
+ ],
+ "fallecidos": 23,
+ "heridos_graves": 50,
+ "notas": null,
+ "fecha": "2016-07-12",
+ "titulo_erail": "Trains collision, 12-07-16, Line Bari - Barletta, track section between Andria and Corato (Italy)",
+ "ubicacion_erail": "Line Bari - Barletta, track section between Andria and Corato",
+ "n_recomendaciones_erail": 14,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

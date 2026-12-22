@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2010-455-5-05102010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-455-5-05102010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-455-5",
+ "titulo": "Colisión entre tren de locomotora nº 6381 y vehículo Opel Corsa en paso a nivel entre Nyíradony y Nyírgelse (Hungría)",
+ "fecha_suceso": "2010-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nyíradony",
+  "provincia": null,
+  "pk": "313+59",
+  "linea": "línea nº 110",
+  "texto": "Paso a nivel no protegido entre las estaciones de Nyíradony y Nyírgelse, al final de la calle Fürdő, casco urbano de Nyírmihálydi"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 5 de octubre de 2010, el tren traccionado por locomotora nº 6381 (locomotora M44-433) que circulaba desde Nyírgelse hacia Nyíradony colisionó con un vehículo Opel Corsa en el paso a nivel no protegido del pk 313+59, en el término municipal de Nyírmihálydi. El conductor del automóvil, tras detenerse ante la señal de alto, ignoró el vehículo ferroviario que se aproximaba y entró en el paso a nivel. El maquinista aplicó el frenado de emergencia a unos 70 metros del paso a nivel, pero no pudo evitar la colisión. El conductor del vehículo resultó gravemente herido y fue trasladado en helicóptero; la locomotora sufrió daños menores y el vehículo quedó inutilizable.",
+ "causa_directa": "El conductor del automóvil ignoró el vehículo ferroviario que se aproximaba y entró en el paso a nivel, pese a haberse detenido previamente ante la señal de alto y deber de ceder el paso.",
+ "causas_sistemicas": "La colocación de las señales de tráfico KRESZ que advertían del paso a nivel no se ajustaba a la normativa vigente, y el triángulo de visibilidad reducido no estaba garantizado debido a la vegetación, aunque en este caso concreto no influyó en la capacidad de detectar el vehículo ferroviario.",
+ "recomendaciones": [
+  "BA2010-455-01: A la Autoridad Nacional de Transporte (Nemzeti Közlekedési Hatóság) que examine el régimen de tráfico de las calles que conducen al paso a nivel y las que se conectan con ellas, la colocación de las señales de tráfico o su eventual ausencia, así como la disponibilidad de los triángulos de visión, con especial atención al ángulo de cruce bajo (45°), y que adopte las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6990402,
+ "lng": 21.9025888,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyíradony",
+ "estacion": "Nyíradony"
+}

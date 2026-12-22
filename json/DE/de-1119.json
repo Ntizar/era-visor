@@ -1,0 +1,47 @@
+{
+ "id": "de-1119",
+ "pais": "DE",
+ "erail_id": "DE-1119",
+ "md_es": "md-es/DE/2011/Untersuchungsbericht_Hannover-Linden_08042011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2011-04/00043",
+ "titulo": "Descarrilamiento del tren de mercancías FZT 53820 en la estación de Hannover-Linden por defectos de alineación de vía",
+ "fecha_suceso": "2011-04-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hannover-Linden",
+  "provincia": null,
+  "pk": "21,250",
+  "linea": "Braunschweig Rbf – Seelze Sob",
+  "texto": "Vía 034, curva a la izquierda, pk 21,250, sentido Braunschweig Rbf hacia Seelze Sob"
+ },
+ "entidades": [
+  "DB Schenker Rail Deutschland AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El tren de mercancías FZT 53820 de DB Schenker Rail Deutschland AG descarriló el 8 de abril de 2011 sobre las 08:28 h al pasar por la estación de Hannover-Linden, vía 034, en una curva a la izquierda en el pk 21,250. El descarrilamiento fue provocado por errores de alineación de vía (defectos en altura longitudinal, altura transversal y torsión) justo antes del punto de descarrilamiento. Como consecuencia resultaron dañados unos 350 m de superestructura, dos agujas de curva y el vehículo motor, con daños totales estimados en más de 1 millón de euros. No hubo heridos.",
+ "causa_directa": "Errores de alineación de vía poco antes del punto de descarrilamiento en aprox. pk 21,250, consistentes en defectos en la altura longitudinal, la altura relativa (altura transversal) y la torsión de vía resultante de ello, que provocaron la descarga de la rueda delantera derecha del primer bogie y su posterior ascenso y descarrilamiento.",
+ "causas_sistemicas": "La inspección reglamentaria a pie del tramo según Ril 821.2003 se realizó 6 o 12 días después del plazo previsto, lo que impidió detectar el defecto a tiempo. Defectos en el subsuelo de la vía por falta de drenaje adecuado. Desviaciones no admisibles de la sobreelevación teórica respecto a la real (hasta 35 mm) que deberían haber motivado una reducción de velocidad. La unidad motriz serie 140, con 41 años en servicio y más de 5,3 millones de km recorridos, es más sensible a defectos de alineación de vía que vehículos más modernos.",
+ "recomendaciones": [
+  "A la autoridad de seguridad (EBA): inspección especial in situ sobre zonas de hundimiento (Schlammstellen) en el área del lugar del descarrilamiento.",
+  "A DB Netz AG: reparar de forma duradera la zona de hundimiento y restablecer el peralte nominal según el trazado predefinido.",
+  "Al responsable de infraestructura de superestructura (Alv Ob): realizar inspecciones especiales cada dos semanas hasta la ejecución de las medidas de reparación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-04-08",
+ "titulo_erail": "Train derailment, 08/04/2011, Bahnhof Hannover-Linden; Gleis 034, in km 21,250 (Germany)",
+ "ubicacion_erail": "Bahnhof Hannover-Linden; Gleis 034, in km 21,250",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3533451,
+ "lng": 9.7173774,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hannover Linden",
+ "estacion": "Hannover Linden"
+}

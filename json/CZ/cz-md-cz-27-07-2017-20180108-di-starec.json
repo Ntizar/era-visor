@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-27-07-2017-20180108-di-starec",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 27.07.2017 20180108_DI_Starec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2575/2017/DI",
+ "titulo": "Colisión del tren de mercancías Pn 68250 con un automóvil en el paso a nivel P3652 en la estación de Stařeč",
+ "fecha_suceso": "2017-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Stařeč",
+  "provincia": null,
+  "pk": "161,719",
+  "linea": "Šatov st. hr. – Okříšky",
+  "texto": "Paso a nivel P3652 en el ámbito de la estación de Stařeč, protegido por señal luminosa PZZ sin barreras"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 27 de julio de 2017 a las 15:18 h, el tren de mercancías Pn 68250 colisionó con un automóvil en el paso a nivel P3652, situado en el km 161,719 en el ámbito de la estación de Stařeč (línea Šatov st. hr. – Okříšky). El paso a nivel estaba protegido por una señal luminosa PZZ sin barreras, que emitía alerta luminosa y sonora cuando el tren se aproximaba. El conductor del automóvil no respetó la señalización y entró en el paso a nivel directamente delante del tren, que circulaba a 58 km/h. El automóvil quedó atrapado bajo la locomotora y fue empujado 223 metros; el conductor falleció. No se produjo descarrilamiento del tren.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel en el momento en que estaba prohibido a los usuarios de la vía pública, es decir, durante la emisión de la señalización luminosa y acústica del dispositivo de enclavamiento del paso a nivel.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria. Como causa fundamental se identificó la dedicación insuficiente a la conducción por parte del usuario de la vía pública, que pasó por alto la señalización de tráfico y la alerta luminosa y sonora del paso a nivel.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adopción de medidas propias encaminadas a garantizar la ejecución de todas las recomendaciones de seguridad emitidas anteriormente por la Inspección Ferroviaria para aumentar el nivel de seguridad de los pasos a nivel y prevenir sucesos ferroviarios.",
+  "A la Autoridad Ferroviaria: dotación del paso a nivel P3652, actualmente protegido mediante un dispositivo de enclavamiento luminoso, de barreras, que reducirán la probabilidad de que el conductor entre en el paso a nivel al no reaccionar a la señalización luminosa de alerta."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1951245,
+ "lng": 15.8042871,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stařeč",
+ "estacion": "Stařeč"
+}

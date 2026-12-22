@@ -1,0 +1,41 @@
+{
+ "id": "it-md-report-240911-recommendations",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/Report-240911-recommendations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/3S3/2012/7.1-9/Uscita",
+ "titulo": "Spezzamiento del tren de pasajeros EXP 13468 en la línea Verona-Brennero el 24/09/2011",
+ "fecha_suceso": "2011-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Verona-Brennero",
+  "texto": null
+ },
+ "entidades": [
+  "ANSF"
+ ],
+ "resumen": "El 24 de septiembre de 2011 se produjo un incidente ferroviario en la línea Verona-Brennero consistente en el spezzamiento (ruptura) del tren de pasajeros EXP 13468. La causa identificada fue la rotura frágil de una aste di traino (barra de tracción) por disuniformidad localizada de la dureza del material. La Dirección General para las Investigaciones Ferroviarias emitió una recomendación de seguridad dirigida a la ANSF para que se realicen investigaciones generalizadas sobre este tipo de barras de tracción en todo el material rodante circulante en territorio nacional.",
+ "causa_directa": "Rotura frágil de una aste di traino (barra de tracción) provocada por disuniformidad localizada de la característica de dureza del material.",
+ "causas_sistemicas": "Posible existencia generalizada del fenómeno de disuniformidad localizada de dureza en barras de tracción; posible insuficiencia de normas técnicas específicas para mantenimiento de estos componentes en composiciones con bloqueo de formación.",
+ "recomendaciones": [
+  "A la ANSF: curar que las empresas ferroviarias y/o detentores de carros realicen investigaciones generalizadas sobre la consistencia numérica y distribución de las aste di traino (barras de tracción) del tipo que sufrió rotura frágil, en los materiales rodantes de propiedad de esas entidades que circulan en territorio nacional.",
+  "A la ANSF: coordinar un análisis estadístico sobre una muestra significativa para medir la existencia y consistencia del fenómeno de disuniformidad localizada de dureza en dichas barras de tracción.",
+  "A la ANSF: evaluar si a partir de los resultados del estudio es necesario emitir normas técnicas más específicas para el mantenimiento de estos componentes en el caso de composiciones bloqueadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

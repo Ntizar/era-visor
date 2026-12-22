@@ -1,0 +1,45 @@
+{
+ "id": "hu-1011",
+ "pais": "HU",
+ "erail_id": "HU-1011",
+ "md_es": "md-es/HU/2010/2010-369-5-zj-17082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-369-5",
+ "titulo": "Colisión entre automotor del tren n.º 7254 y niño en bicicleta en paso a nivel peatonal entre Szentes y Szegvár",
+ "fecha_suceso": "2010-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Berekhát",
+  "provincia": null,
+  "pk": "24+90",
+  "linea": "Szentes–Szegvár",
+  "texto": "Paso a nivel peatonal en la parada de Berekhát, entre las estaciones de Szentes y Szegvár"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 7254, que había salido de la estación de Szentes, colisionó con un niño que iba en bicicleta en un paso a nivel peatonal situado en el pk 24+90, en la parada de Berekhát. El maquinista observó al niño a unos 130 m del paso a nivel y emitió la señal de «Atención», pero el automotor chocó contra la bicicleta a unos 75-78 km/h. La bicicleta fue proyectada hacia la derecha, impactando al niño, quien falleció en el lugar. Las ambulancias llegaron 11 minutos después del accidente y solo pudieron constatar el fallecimiento.",
+ "causa_directa": "La víctima no se aseguró de la seguridad del cruce antes de entrar en el paso a nivel peatonal.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Nacional de Transporte y al Centro de Exámenes Ferroviarios: incluir en los programas de formación inicial y periódica del personal involucrado en el tráfico ferroviario que, si no es posible notificar inmediatamente a las unidades de emergencia por la ruta de servicio establecida, se debe intentar hacerlo utilizando todos los medios y recursos disponibles, basándose en la obligación legal general."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-08-17",
+ "titulo_erail": "Level crossing accident, 17/08/2010, Line 130: Between Szentes and Szegvar stations (Hungary)",
+ "ubicacion_erail": "Line 130: Between Szentes and Szegvar stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.6346069,
+ "lng": 20.2727239,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Berekhát",
+ "estacion": "Berekhát"
+}

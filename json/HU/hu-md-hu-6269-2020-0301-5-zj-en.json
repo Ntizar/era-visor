@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-hu-6269-2020-0301-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6269 - 2020-0301-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0301-5",
+ "titulo": "Señal pasada en peligro por tren de mercancías en la estación de Isaszeg, Hungría",
+ "fecha_suceso": "2020-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Isaszeg",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía III de la estación de Isaszeg, tras pasar la señal de salida K3 en peligro"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "Un tren de mercancías nº 55907, que circulaba desde Miskolc-Gömöri hasta Ferencváros con un instructor y un conductor en prácticas a bordo, debió esperar en la Vía III de la estación de Isaszeg. A las 00:10 del 21 de marzo de 2020, el tren pasó la señal de salida K3 en peligro y se detuvo 200 metros después de la señal. Ni el conductor en prácticas ni el instructor notaron el aspecto de peligro de la señal de entrada, y percibieron la señal de salida demasiado tarde. El conductor en prácticas basaba su conducción en las señales del sistema de control de trenes, lo que retrasó la aplicación del freno.",
+ "causa_directa": "Ni el conductor en prácticas ni el instructor notaron el aspecto de la señal de entrada y notaron el aspecto de la señal de salida demasiado tarde. El conductor en prácticas basaba su estilo de conducción en las señales del sistema de control de trenes, comenzando a frenar demasiado tarde, mientras que el instructor no supervisó adecuadamente ni intervino en el momento oportuno.",
+ "causas_sistemicas": "La norma sobre instalación de señalización continua no garantiza que sea adecuada para apoyar la conducción o prevenir errores. Las regulaciones y la práctica de las empresas ferroviarias no contemplan situaciones en las que el conductor no tiene conocimiento técnicamente fiable de la línea. La formación y examen de instructores se centra en normas y reglamentos, no en capacidades de supervisión y transmisión de conocimientos.",
+ "recomendaciones": [
+  "BA2020-0301-5-01: Obligar a las empresas ferroviarias a incluir en sus sistemas de gestión de seguridad procedimientos que identifiquen y gestionen situaciones de conducción sin conocimientos actualizados de la línea, evalúen los riesgos y apliquen medidas de mitigación. Destinatario: División de Autoridad Ferroviaria, Ministerio de Innovación y Tecnología. Responsable de la introducción: Ferrocarriles (empresas ferroviarias).",
+  "BA2020-0301-5-02: Revisar la aplicabilidad de simuladores y realidad virtual en la formación en conocimientos de línea de conductores de locomotoras y diseñar e introducir un esquema de formación con simulador en el sector ferroviario húngaro. Destinatario: KTI Institute for Transport Sciences sin ánimo de lucro Ltd., Centro de Metodología de Formación Ferroviaria.",
+  "BA2020-0301-5-03: Revisar la longitud suficiente del tramo de instalación de señalización continua para apoyar la conducción segura y aplicar normas de tramos sin señalización continua a los tramos con instalación demasiado corta. Destinatario: División de Autoridad Ferroviaria, Ministerio de Innovación y Tecnología. Responsable de la introducción: MÁV Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El registrador de datos a bordo de la locomotora estaba fuera de servicio y la empresa ferroviaria no lo había detectado. El tren superó el límite de velocidad en diversos grados.",
+ "fecha": "2020-03-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5378901,
+ "lng": 19.3886934,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Isaszeg",
+ "estacion": "Isaszeg"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-191006-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-191006-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0039/2006",
+ "titulo": "Arrollamiento de vehículo en paso a nivel entre Briviesca y Calzada de Bureba (línea Madrid-Hendaya), dos fallecidos",
+ "fecha_suceso": "2006-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Briviesca",
+  "provincia": "Burgos",
+  "pk": "420,623",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Paso a nivel de clase B en el trayecto Briviesca-Calzada de Bureba, vía doble electrificada, bloqueo automático banalizado"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "El tren de viajeros de Media Distancia nº6021 de RENFE, tractado por la UT 440105, arrolló a un vehículo Citroën Berlingo que cruzaba indebidamente el paso a nivel de clase B sito en el PK 420,623 de la línea Madrid-Hendaya, entre las estaciones de Briviesca y Calzada de Bureba. El conductor y un acompañante fallecieron en el acto. El maquinista hizo uso repetido del silbato pero perdió la visión del vehículo debido a la caseta del paso a nivel. La incidencia tuvo una duración de 278 minutos con retrasos acumulados en 16 trenes.",
+ "causa_directa": "El conductor del vehículo invadió el paso a nivel haciendo caso omiso de la señalización luminosa y acústica del paso a nivel y del silbato que efectuaba el maquinista del tren 6021 en las cercanías del mismo.",
+ "causas_sistemicas": "La señalización vertical de carretera de titularidad municipal no se ajustaba a las prescripciones de la O.M. de 02.08.2001. Existía pérdida de visibilidad a medida que los usuarios se aproximaban al paso a consecuencia de la vegetación en la márgen de las vías y de la caseta de instalaciones del paso.",
+ "recomendaciones": [
+  "Que el Ayuntamiento de Briviesca, como titular del camino, disponga la señalización vertical del paso de acuerdo a lo establecido en la Orden Ministerial de 02.08.2001.",
+  "Mejorar la visibilidad en el paso a nivel mediante el despeje de vegetación.",
+  "Realizar un recuento de vehículos de carretera y, si fuera posible, dotar al paso de una protección de clase C."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

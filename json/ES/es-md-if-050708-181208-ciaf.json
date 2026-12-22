@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-050708-181208-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-050708-181208-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0029/2008",
+ "titulo": "Descarrilamiento del tren de viajeros 408 París-Madrid en la estación de Medina del Campo (Valladolid)",
+ "fecha_suceso": "2008-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Medina del Campo",
+  "provincia": "Valladolid",
+  "pk": "206,300",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Estación de Medina del Campo, vía 4, entrada en pendiente de 5 milésimas y alineación curva a izquierdas"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de julio de 2008 a las 11:56 h, el tren de viajeros de larga distancia 408, procedente de París con destino Madrid-Chamartín, descarriló sus siete primeros vehículos al entrar por vía 4 a la estación de Medina del Campo. El tren circulaba con 309 minutos de retraso y superó las señales de limitación de velocidad a 120 km/h y 90 km/h a 154 y 151 km/h respectivamente. Resultaron heridas leves 9 personas (8 viajeros y un camarero). La locomotora quedó encarrilada a unos 30 metros del primer vehículo descarrilado.",
+ "causa_directa": "Falta de adecuación de la conducción en un tramo en curva por parte del maquinista, quien no respetó las señales de limitación de velocidad de 120 km/h y 90 km/h, pasando por dichas señales a 154 y 151 km/h respectivamente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

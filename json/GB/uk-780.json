@@ -1,0 +1,49 @@
+{
+ "id": "uk-780",
+ "pais": "GB",
+ "erail_id": "UK-780",
+ "md_es": "md-es/UK/2009/100923_R162010_Halkirk_29092009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "16/2010",
+ "titulo": "Colisión entre tren y automóvil en el paso a nivel de Halkirk, Caithness, con tres fallecidos",
+ "fecha_suceso": "2009-09-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Caithness",
+  "pk": "145 millas 59 cadenas",
+  "linea": "Inverness–Wick",
+  "texto": "Paso a nivel AOCL sobre Bridge Street, al sur de la aldea de Halkirk, entre las estaciones de Scotscalder y Georgemas Junction"
+ },
+ "entidades": [
+  "First ScotRail",
+  "Network Rail",
+  "Highland Council"
+ ],
+ "resumen": "El 29 de septiembre de 2009 un tren de pasajeros (unidad diésel múltiple clase 158) chocó con un automóvil Nissan Almera en el paso a nivel de Halkirk, Caithness. Los tres ocupantes del automóvil fallecieron; no hubo heridos en el tren ni descarrilamiento. La causa más probable fue que el conductor del automóvil no vio ni reaccionó a las señales luminosas de tráfico porque su visión estaba por debajo del nivel estándar. Un factor subyacente fue que Network Rail no comprendió adecuadamente el riesgo en el paso a nivel porque no había tenido en cuenta el historial de accidentes anterior.",
+ "causa_directa": "El conductor del automóvil no vio ni reaccionó a las señales luminosas de tráfico porque su visión estaba por debajo del nivel estándar requerido para conducir.",
+ "causas_sistemicas": "Network Rail no comprendió adecuadamente el riesgo en el paso a nivel de Halkirk porque no había tenido en cuenta el historial de accidentes anterior. De haberlo hecho, el nivel de riesgo podría haber justificado medidas de reducción de riesgo más costosas, y las medidas identificadas podrían haberse implementado más rápidamente antes del accidente.",
+ "recomendaciones": [
+  "Recomendaciones para abordar los factores causales y contribuyentes dirigidas a Network Rail",
+  "Recomendaciones para abordar los factores subyacentes dirigidas a Network Rail",
+  "Evaluación del riesgo del paso a nivel",
+  "Mantenimiento de los paneles traseros de las señales luminosas de tráfico"
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-29",
+ "titulo_erail": "Level crossing accident, 29/09/2009, Halkirk Level Crossing, near Wick. (United Kingdom)",
+ "ubicacion_erail": "Halkirk Level Crossing, near Wick.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.4417398,
+ "lng": -3.098527,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wick",
+ "estacion": "Wick"
+}

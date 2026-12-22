@@ -1,0 +1,44 @@
+{
+ "id": "bg-3353",
+ "pais": "BG",
+ "erail_id": "BG-3353",
+ "md_es": "md-es/BG/2014/Fire_in_RS_01.02.2014_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora diésel n.º 07123.3 en el depósito de locomotoras de Gorna Oryahovitza",
+ "fecha_suceso": "2014-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Gorna Oryahovitza",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Depósito de locomotoras de Gorna Oryahovitza, Vía 21, junto al punto de repostaje"
+ },
+ "entidades": [
+  "BDZ Passenger Service Ltd",
+  "Holding – BDZ PLC",
+  "Agencia Ejecutiva de Administración Ferroviaria"
+ ],
+ "resumen": "El 1 de febrero de 2014 a las 01:25 se produjo un incendio en la locomotora diésel n.º 07123.3 estacionada en el depósito de locomotoras de Gorna Oryahovitza. El fuego se originó en la cabina de mando primera, probablemente por la ignición de acumulaciones de polvo y aceites cerca de un orificio técnico en el suelo, posiblemente activado por una fuente de llama abierta (antorcha de parafina) utilizada para descongelar componentes del sistema neumático. La locomotora quedó sin supervisión con el motor en marcha, lo que aceleró la propagación del incendio desde la cabina hacia el pasillo y el compartimento motor. El fuego fue extinguido por los bomberos a las 01:46 h tras utilizar 8300 litros de agua.",
+ "causa_directa": "Uso de una fuente de llama abierta (antorcha de parafina) para descongelar los separadores de agua (recipientes de condensado) con presión de 5 y 10 Bar de la instalación neumática situada bajo el suelo de la primera cabina. Dejar la locomotora sin supervisión con el motor diésel en funcionamiento condujo a la aceleración y expansión del incendio.",
+ "causas_sistemicas": "La locomotora quedó sin supervisión con el motor en marcha, violando la normativa interna. Falta de visibilidad directa desde la oficina del jefe del depósito hacia la locomotora. Presencia de gran cantidad de materiales combustibles en la locomotora (aislamiento combustible de cables, madera, polvos, aceites, plásticos). Inicio no adecuado del sistema de extinción de incendios de la locomotora. Efecto de refrigeración insuficiente de los extintores manuales de polvo. Condiciones meteorológicas adversas (viento, nevadas y bajas temperaturas). Uso de fuentes de ignición abiertas para descongelar elementos congelados de las instalaciones.",
+ "recomendaciones": [
+  "«Holding BDZ» PLC preparará una Instrucción sobre el mantenimiento de las locomotoras diésel en estado caliente cuando trabajen en condiciones invernales.",
+  "«Holding BDZ» PLC establecerá la organización necesaria y el control preventivo para garantizar que no se utilicen fuentes de ignición abiertas (llamas de lámparas de gasolina, quemadores de gas, antorchas de parafina, etc.) para descongelar elementos congelados de las instalaciones neumáticas y de calefacción de las locomotoras y automotores.",
+  "Se implementará una única comprobación de la funcionalidad de los sistemas de alarma contra incendios y supresión de incendios en todas las series de locomotoras diésel operadas por «Holding BDZ».",
+  "«Holding BDZ» estudiará la posibilidad e instalará sensores adicionales de temperatura o detectores ópticos de humo para la instalación de alarma contra incendios en las cabinas de mando, conectados a la instalación existente de Alarma Contra Incendios en las locomotoras diésel de las series 06000 y 07000."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-02-01",
+ "titulo_erail": "Fire in RS, 2/1/2014, Gorna Oryahovitza (Bulgaria)",
+ "ubicacion_erail": "Gorna Oryahovitza",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

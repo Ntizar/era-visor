@@ -1,0 +1,50 @@
+{
+ "id": "pl-md-pl-10352-report-en-no-pkbwk-03-2023",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2022/PL-10352 - Report_EN_No_PKBWK_03_2023.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 03/2023",
+ "titulo": "Parada del tren en posición incorrecta en la parada de pasajeros de Krzcięcice, línea 8 Warszawa Zachodnia - Kraków Główny",
+ "fecha_suceso": "2022-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Krzcięcice",
+  "provincia": null,
+  "pk": "244.636",
+  "linea": "línea ferroviaria n.º 8 Warszawa Zachodnia - Kraków Główny",
+  "texto": "parada de pasajeros de Krzcięcice, vía n.º 2, pk 244.636"
+ },
+ "entidades": [
+  "POLREGIO S.A.",
+  "PKP PLK S.A."
+ ],
+ "resumen": "El 3 de noviembre de 2022 a las 18:45, el tren MOJ 32318/9 (unidad de cuatro coches) se detuvo en posición incorrecta en la parada de pasajeros de Krzcięcice, con el extremo del tren sobrepasando el andén de 199,5 m por la vía 2. El conductor no advirtió que el tren se había detenido fuera del andén y ni el jefe de tren ni el despachador informaron al conductor de la situación. Un pasajero descendió sin percatarse de que no había andén a la altura de la puerta abierta, lo que generó un riesgo para los viajeros que bajaban del último vagón.",
+ "causa_directa": "Detención del tren MOJ 32318/9 por parte del conductor en el lugar equivocado, lo que no garantizó el descenso seguro de los pasajeros del último tramo.",
+ "causas_sistemicas": "Falta de vigilancia por parte del revisor del nivel del andén; ausencia de indicadores W32 en la parada de Krzcięcice; estimación errónea del conductor sobre la longitud del tren (64 m en vez de 87 m reales); incumplimiento de un pasajero al señalar que no había andén a la altura de la puerta abierta y continuar descendiendo hacia atrás.",
+ "recomendaciones": [
+  "Las RU que explotan servicios de pasajeros deberán impartir formación de actualización a las tripulaciones de tren sobre el cumplimiento de las disposiciones sobre el lugar de la cabeza del tren en el lugar designado en la estación y parada de pasajeros.",
+  "PKP PLK S.A. completará los indicadores W32 en estaciones y paradas de pasajeros con indicadores W4 para la cabeza de tren en andenes de más de 100 metros.",
+  "Las RU que prestan transporte de pasajeros realizarán una campaña de información entre los viajeros sobre el propósito y la posibilidad de uso de los intercomunicadores instalados en los trenes de pasajeros.",
+  "Las RU que explotan servicios de pasajeros deberán exigir a las tripulaciones de tren que comprueben la comunicación interna por intercomunicador al recibir un tren en la estación de origen.",
+  "Las RU que prestan servicios de transporte de pasajeros deberán incluir en sus instrucciones el intercambio de información a bordo del tren entre pasajero, tripulación y maquinista mediante medios técnicos disponibles en situaciones de amenaza para la seguridad.",
+  "El Departamento de Línea Ferroviaria PKP PLK en Kielce eliminará las irregularidades detectadas en la visita in situ (paso a nivel, vallado, pavimento del andén)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.587563,
+ "lng": 20.1406047,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krzcięcice",
+ "estacion": "Krzcięcice"
+}

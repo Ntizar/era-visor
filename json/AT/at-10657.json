@@ -1,0 +1,41 @@
+{
+ "id": "at-10657",
+ "pais": "AT",
+ "erail_id": "AT-10657",
+ "md_es": "md-es/AT/2024/at-10657 - final report 795.409 ub 1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2026-0.643.531",
+ "titulo": "Incendio en el vehículo del tren Z 150 de la línea U1 entre Taubstummengasse y Hauptbahnhof en Viena",
+ "fecha_suceso": "2024-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Viena",
+  "pk": null,
+  "linea": "U1",
+  "texto": "Entre las estaciones Taubstummengasse y Hauptbahnhof, túnel bajo Favoritenstraße (Viena, 4.º distrito)"
+ },
+ "entidades": [
+  "WIENER LINIEN GmbH & Co KG",
+  "Sécheron Hasler GmbH"
+ ],
+ "resumen": "El 19 de noviembre de 2024 se produjo un incendio en el vehículo del tren Z 150 de la línea subterránea U1 entre las estaciones Taubstummengasse y Hauptbahnhof en Viena. El fuego se originó en el interruptor principal del vehículo, probablemente a causa de un mantenimiento defectuoso que deterioró la resistencia de aislamiento del cableado del circuito principal. El incendio obligó a activar los procedimientos de emergencia ferroviaria y a evacuar a los pasajeros del túnel.",
+ "causa_directa": "Deterioro de la resistencia de aislamiento del cableado del circuito principal en el interruptor principal, provocado por un mantenimiento defectuoso durante el remontaje de la cámara de arcos, lo que generó un arco eléctrico e incendio.",
+ "causas_sistemicas": "Las instrucciones de montaje de la cámara de arcos proporcionadas por el fabricante del interruptor de potencia no fueron seguidas durante el remontaje; no se empleó ninguna plantilla para verificar el correcto montaje; ausencia de registros de mantenimiento completos; falta de mediciones regulares de aislamiento para detectar deterioro en fase temprana.",
+ "recomendaciones": [
+  "A-2026/002: Se recomienda documentar de forma completa todos los eventos de mantenimiento de componentes electrotécnicos relevantes para la seguridad, incluyendo la categorización de cada componente según los sistemas de identificación de equipos. Destinatarios: propietarios de vehículos y empresas ferroviarias.",
+  "A-2026/003: Se recomienda instar a los propietarios de vehículos y a las empresas ferroviarias u operadores de transporte a evaluar la viabilidad y conveniencia de realizar mediciones de aislamiento regulares y, cuando proceda, ensayos dieléctricos, a fin de detectar cualquier deterioro de la resistencia de aislamiento del cableado del circuito principal en una fase temprana. Destinatarios: propietarios de vehículos, EVU, ECM, BU, FH."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-11-19",
+ "titulo_erail": "Fire on the rail vehicle (subway)",
+ "ubicacion_erail": "Between subway station \"Taubstummengasse\" and subway station \"Hauptbahnhof\"",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

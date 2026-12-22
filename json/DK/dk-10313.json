@@ -1,0 +1,41 @@
+{
+ "id": "dk-10313",
+ "pais": "DK",
+ "erail_id": "DK-10313",
+ "md_es": "md-es/DK/2022/DK-10313 - SUMMARY in English.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropellamiento mortal de un jefe de seguridad ferroviario por un tren de alta velocidad entre Ringsted y Vigerslev",
+ "fecha_suceso": "2022-05-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Kværkeby",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 6 entre Ringsted y Vigerslev",
+  "texto": "primer tramo de la vía principal de la línea 6 entre Ringsted y Vigerslev; trabajos de infraestructura en una de las vías contiguas (estación de Kværkeby, línea 1)"
+ },
+ "entidades": [
+  "Banedanmark",
+  "AIB DK",
+  "Agencia de Transporte de Dinamarca (NSA)"
+ ],
+ "resumen": "El 29-05-2022 un trabajador ferroviario que desempeñaba la función de jefe de seguridad en unos trabajos de infraestructura fue atropellado y murió tras ser golpeado por un tren de alta velocidad. El trabajador caminaba solo por la vía con la espalda al tren, pretendiendo cruzar tres vías libres para dirigirse al lugar de trabajo. No tuvo en cuenta que se aproximaba un tren por detrás. AIB DK considera que la ausencia de un requisito normativo sobre rutas de acceso designadas a las vías bloqueadas aumentó el riesgo.",
+ "causa_directa": "El jefe de seguridad caminaba por la vía con la espalda al tren sin tener en cuenta que había un tren de alta velocidad que se aproximaba por detrás, al intentar cruzar tres vías libres hacia el lugar de trabajo.",
+ "causas_sistemicas": "El requisito de designar rutas de acceso a las vías bloqueadas no estaba cubierto por la normativa aplicable (plan de seguridad ferroviario o de otro modo), y el paso por y junto a las vías contiguas no cerradas quedaba previsto según el propio criterio y responsabilidad del trabajador, lo que aumenta el riesgo de accidentes e incidentes críticos.",
+ "recomendaciones": [
+  "Que la Agencia de Transporte de Dinamarca (NSA) garantice que Banedanmark (IM) valore si, en la descripción/planificación de los trabajos de infraestructura en general, debe tenerse en cuenta la necesidad de instrucciones para las rutas de acceso y posibles prohibiciones de tráfico en vías/áreas especiales donde pueda existir un mayor riesgo de accidentes, incluidas las colisiones con personas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-05-29",
+ "titulo_erail": "Accident to persons caused by RS in motion, 29/05/2022, Ringsted-Vigerslev (Denmark)",
+ "ubicacion_erail": "Between Ringsted and Vigerslev km 53,6 track no 1.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

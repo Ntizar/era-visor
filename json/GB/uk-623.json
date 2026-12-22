@@ -1,0 +1,45 @@
+{
+ "id": "uk-623",
+ "pais": "GB",
+ "erail_id": "UK-623",
+ "md_es": "md-es/UK/2008/091110_R282009_East_Somerset_10112008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "28/2009",
+ "titulo": "Descarrilamiento de dos locomotoras en las agujas de apartadero de East Somerset Junction, Somerset",
+ "fecha_suceso": "2008-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "East Somerset Junction",
+  "provincia": "Somerset",
+  "pk": null,
+  "linea": "Reading–Taunton / ramal de Cranmore (Merehead Quarry)",
+  "texto": "Agujas de apartadero (trap points) de East Somerset Junction, punto donde el ramal procedente de Cranmore se une a la línea principal Reading-Taunton, a unas 11 millas al oeste de Westbury"
+ },
+ "entidades": [
+  "Network Rail",
+  "English, Welsh and Scottish (EWS) Railways Ltd"
+ ],
+ "resumen": "El 10 de noviembre de 2008, aproximadamente a las 02:40 horas, las dos locomotoras que remolcaban el tren 7A91 desde la cantera de Merehead hasta Acton Yard descarrilaron en las agujas de apartadero de East Somerset Junction. Nadie resultó herido. El descarrilamiento causó daños en la vía y la posición de las locomotoras dificultó su realineación, no lográndose hasta el día siguiente. La causa inmediata fue que el operador de señales no accionó un juego de agujas a la posición correcta para la circulación segura del tren.",
+ "causa_directa": "El operador de señales no accionó un juego de agujas (agujas 943) a la posición correcta para la circulación segura del tren 7A91.",
+ "causas_sistemicas": "La avería del equipo de señalización en el ramal de Merehead; la falta de un método adicional a las tarjetas de enclavamiento de itinerario para verificar las acciones correctas durante la conducción con piloto; el operador de señales no consultó sus tarjetas de enclavamiento de itinerario; probable fatiga del operador de señales debido al patrón de turnos trabajado; el cuadrante de turnos modificado no fue evaluado mediante el Índice de Fatiga y Riesgo; el enfoque de Network Rail centrado en un pequeño número de límites de jornada laboral como principal medio contra la fatiga; ausencia de un marco adecuado de controles para gestionar la fatiga; ausencia de un representante de factores humanos en los Paneles de Revisión de Recomendaciones; y falta de un sistema formal de monitorización para identificar temas recurrentes en accidentes e incidentes.",
+ "recomendaciones": [
+  "Asistencia a los operadores de señales en la aplicación de procedimientos para abordar averías de equipos cuando trabajan solos",
+  "Cambios en las disposiciones de trabajo del Centro de Señalización Electrónica de Westbury",
+  "Cambios en la forma en que Network Rail aborda la fatiga en su personal crítico para la seguridad",
+  "Procesos mejorados para que Network Rail revise las recomendaciones de las investigaciones de accidentes e incidentes e identifique temas comunes",
+  "Monitorización por parte del organismo regulador de seguridad de los cambios en el enfoque de Network Rail respecto a la gestión de la fatiga",
+  "Procesos mejorados para que los operadores de señales, los reguladores de circulación y los responsables de Network Rail se preparen para y hagan frente a incidentes y accidentes"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-11-10",
+ "titulo_erail": "Train derailment, 10/11/2008, East Somerset junction (United Kingdom)",
+ "ubicacion_erail": "East Somerset junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

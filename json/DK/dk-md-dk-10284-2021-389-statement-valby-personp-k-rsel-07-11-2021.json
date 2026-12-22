@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10284-2021-389-statement-valby-personp-k-rsel-07-11-2021",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10284 - 2021-389 Statement Valby personpåkørsel (07-11-2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-389",
+ "titulo": "Atropello de persona en la estación de Valby (Dinamarca) el 07-11-2021",
+ "fecha_suceso": "2021-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Valby",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Valby, vía 3 (vía sur de las dos vías de trenes de cercanías S-tog)"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un joven cayó a la vía 3 de la estación de Valby tras permanecer de forma inestable en el andén durante varias horas. A las 03:18 un tren de cercanías (S-tog) llegó a la vía 3 y atropelló a la persona, que falleció. Ningún tren había comunicado previamente un atropello. La Comisión decidió no ampliar la investigación al no considerar que se derivarían recomendaciones de seguridad relevantes.",
+ "causa_directa": "Una persona cayó a la vía 3 de la estación de Valby y permaneció inmóvil en la vía; un tren de cercanías (S-tog) la atropelló al llegar a esa vía a las 03:18.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar investigaciones adicionales conforme al artículo 83 de la ley ferroviaria, al no esperar hallazgos con relevancia para la seguridad ferroviaria.",
+ "fecha": "2021-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6637187,
+ "lng": 12.5135906,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Valby",
+ "estacion": "Valby"
+}

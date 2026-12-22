@@ -1,0 +1,45 @@
+{
+ "id": "hu-6374",
+ "pais": "HU",
+ "erail_id": "HU-6374",
+ "md_es": "md-es/HU/2020/HU-6374_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-1179-5",
+ "titulo": "Suceso ferroviario imprevisto en la estación de Vácrátót: tren desvió un mal ajustado por fallo mecánico del enclavamiento",
+ "fecha_suceso": "2020-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vácrátót",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Vácrátót, salida desde la vía III con señalización, desvío n.º 2"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 25 de noviembre de 2020 en la estación de Vácrátót, el tren n.º 2517 salió de la vía III con señalización a favor, pero el desvío n.º 2 estaba incorrectamente configurado para él debido a un fallo mecánico del enclavamiento tipo Siemens-Halske. El desajuste se descubrió durante la configuración de la ruta de vías para el tren siguiente. No se produjeron lesiones personales. La investigación determinó que el operador de desvíos no colocó correctamente el desvío, pero el fallo mecánico permitió bloquear la ruta y autorizar la señal indebidamente.",
+ "causa_directa": "En el enclavamiento era posible establecer una ruta desde la vía III con independencia de la posición del desvío n.º 2 (fallo mecánico), y el operador de desvíos colocó el desvío n.º 2 en posición de desvío en lugar de en posición de recto para el tren n.º 2517.",
+ "causas_sistemicas": "Las tareas de mantenimiento trimestral prescritas no pudieron realizarse por falta de recursos, por lo que el fallo no se detectó. El mantenimiento y la explotación de enclavamientos con nivel técnico obsoleto plantean crecientes desafíos para el operador de la red ferroviaria; existe escasez de especialistas y dificultades para garantizar el suministro de piezas de repuesto tras el cierre de talleres internos y externos.",
+ "recomendaciones": [
+  "BA2020-1179-5-01: El KBSZ propone a la Sección Principal de Autoridad Ferroviaria del ITM que examine si los procesos definidos en el sistema de gestión de seguridad de MÁV Zrt. en materia de mantenimiento e inspección principal de los aparatos de enclavamiento son viables en la práctica y si se llevan a efecto, y que, si detecta deficiencias, adopte las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-11-25",
+ "titulo_erail": "Wrong-side signalling failure, 25-11-20, Vácrátót (Hungary)",
+ "ubicacion_erail": "Vácrátót",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7328775,
+ "lng": 19.2177725,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vácrátót",
+ "estacion": "Vácrátót"
+}

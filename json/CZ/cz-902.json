@@ -1,0 +1,49 @@
+{
+ "id": "cz-902",
+ "pais": "CZ",
+ "erail_id": "CZ-902",
+ "md_es": "md-es/CZ/2010/Final-Report-16042010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1371/2010/DI",
+ "titulo": "Colisión de la locomotora 230.103-4 con instalaciones técnicas y descarrilamiento del tren de mercancías Nex 40737 en Golčův Jeníkov",
+ "fecha_suceso": "2010-04-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Golčův Jeníkov",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Golčův Jeníkov, vía n.º 1"
+ },
+ "entidades": [
+  "ČD Cargo, a. s.",
+  "Správa železniční dopravní cesty, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 16 de abril de 2010, durante la circulación del tren de mercancías Nex 40737, una pieza defectuosa de la locomotora 230.103-4 (cable de retención y tornillos sueltos de la transmisión de fuerzas de tracción del bogie trasero) colisionó con el desvío n.º 5, el paso a nivel de madera y el desvío n.º 3, provocando el descarrilamiento del bogie trasero y su posterior realineamiento. El suceso no dejó fallecidos ni heridos, con un coste total de 400 000 CZK. La causa raíz se atribuyó a un mantenimiento inadecuado de los niveles «M» y «V» de la locomotora.",
+ "causa_directa": "Caída de los tornillos de unión de la carcasa de la guía de la piedra de la transmisión de fuerzas de tracción del bogie 1 del HDV 230.103-4 y falla de los cables de retención de las suspensiones de las barras inclinadas y horizontales de la transmisión de fuerzas de tracción del mismo bogie.",
+ "causas_sistemicas": "Realización incorrecta del mantenimiento de grado «M» y de la reparación periódica «V» del HDV 230.103-4. Además, el transportista ČD Cargo estableció el límite de 550 000 km para la comprobación de los cables de retención en la reparación «V», mientras que el fabricante recomendaba ya 300 000 km, y no existía un límite superior de kilómetros para los mantenimientos de nivel «V» y «H».",
+ "recomendaciones": [
+  "A ČD Cargo, a. s.: establecer en la directriz Kvsl-B-2009 un límite superior de km de recorrido para el grado de reparación «ajuste periódico V».",
+  "A los transportistas que exploten vehículos ferroviarios de tracción de las series 230, 240 y 242: incluir la inspección de los cables de retención de transmisión de las fuerzas de tracción en el grado de reparación respetando el km recomendado por el fabricante.",
+  "A los transportistas que exploten vehículos ferroviarios de tracción de las series 230, 240 y 242: realizar una inspección única centrada en el estado técnico y parámetros de los cables de retención de las barras inclinadas y horizontales de transmisión de fuerzas de tracción, la inspección de las horquillas de piedra y el apriete de los tornillos de unión del guiado de la piedra.",
+  "A la Autoridad Ferroviaria: adoptar medidas para garantizar que la recomendación anterior se aplique también por parte de otros operadores que utilicen vehículos ferroviarios de tracción de los tipos mencionados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-04-16",
+ "titulo_erail": "Trains collision, 16/04/2010, Golcuv Jenikov station, switch No. 5 and 3, km 266,787 (Czech Republic)",
+ "ubicacion_erail": "Golcuv Jenikov station, switch No. 5 and 3, km 266,787",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8366687,
+ "lng": 15.4680346,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Golčův Jeníkov",
+ "estacion": "Golčův Jeníkov"
+}

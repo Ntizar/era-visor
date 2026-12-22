@@ -1,0 +1,39 @@
+{
+ "id": "uk-68",
+ "pais": "GB",
+ "erail_id": "UK-68",
+ "md_es": "md-es/UK/2005/060328_R032006_Swainsthorpe_web_13112005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2006",
+ "titulo": "Colisión de un tren de pasajeros con un vehículo en el cruce a nivel de Swainsthorpe, Norfolk, 13 de noviembre de 2005",
+ "fecha_suceso": "2005-11-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Norfolk",
+  "pk": null,
+  "linea": "Norwich–Londres (línea principal)",
+  "texto": "Cruce a nivel de barrera semiautomática (AHB) de Swainsthorpe, a 109 millas y 54 cadenas desde la Estación de Liverpool Street, vía de subida (Up line), cinco millas al sur de Norwich"
+ },
+ "entidades": [
+  "One Railway",
+  "Network Rail",
+  "Porterbrook Leasing Company"
+ ],
+ "resumen": "El 13 de noviembre de 2005, el tren de pasajeros 1G33 procedente de Norwich con destino a Diss, operado por One Railway con una unidad Clase 170 número 170207, colisionó con un coche Ford Escort que había entrado en el cruce a nivel de Swainsthorpe después de que las señales luminosas de tráfico comenzaran a parpadear y las barreras se hubieran bajado. El coche fue empujado 375 m a lo largo de la vía y se incendió tras el impacto, quedando atascado bajo la parte delantera del tren. El conductor del coche falleció; los 15 pasajeros y la tripulación del tren no resultaron heridos y el tren no descarriló. La investigación concluyó que ni la conducción del tren, ni su mantenimiento, ni el funcionamiento del cruce a nivel contribuyeron a la colisión.",
+ "causa_directa": "Un coche entró en el cruce a nivel después de que la aproximación del tren 1G33 hubiera activado las señales luminosas de tráfico rodado y bajado las barreras del cruce. No hubo ninguna acción que el maquinista pudiera haber tomado para evitar la colisión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "La RAIB no formula recomendaciones como resultado de esta investigación. Se menciona que el deflector de obstáculos instalado en la clase 170 fue fundamental para evitar el descarrilamiento.",
+ "fecha": "2005-11-13",
+ "titulo_erail": "Level crossing accident, 13/11/2005, Swainsthorpe level crossing (United Kingdom)",
+ "ubicacion_erail": "Swainsthorpe level crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

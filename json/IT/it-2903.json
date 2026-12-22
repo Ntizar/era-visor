@@ -1,0 +1,46 @@
+{
+ "id": "it-2903",
+ "pais": "IT",
+ "erail_id": "IT-2903",
+ "md_es": "md-es/IT/2013/IT 24.10.2013 FINAL_REPORT-2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/ /,85 /2014",
+ "titulo": "Incendio en tren de mercancías peligrosas entre Locate Triulzi y Milán Rogoredo, operado por Trenitalia Cargo",
+ "fecha_suceso": "2013-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Locate Triulzi – Milán Rogoredo",
+  "texto": "Tramo entre las estaciones de Locate Triulzi y Milán Rogoredo"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "Trenitalia Cargo"
+ ],
+ "resumen": "El 24 de octubre de 2013 se produjo un incendio en el tren 50346 de la empresa ferroviaria Trenitalia Cargo, que transportaba mercancías peligrosas, en el tramo entre las estaciones de Locate Triulzi y Milán Rogoredo. El incidente estuvo relacionado con fallos en los convertidores estáticos ARSA de locomotoras eléctricas E655/E8655. Entre la alarma lanzada por el personal de conducción y la efectiva desconexión de tensión y puesta a tierra de la línea de contacto transcurrieron aproximadamente 40 minutos, lo que dificultó la intervención de los bomberos. La Comisión ministerial emitió recomendaciones de seguridad dirigidas a Trenitalia, al Gestor de la Infraestructura y a todas las empresas ferroviarias.",
+ "causa_directa": "Fallo en los condensadores del convertidor estático ARSA de las locomotoras eléctricas E655/E8655, que provocó un cortocircuito y posterior incendio en el material rodante.",
+ "causas_sistemicas": "Deficiencias en los planes de mantenimiento de los convertidores estáticos ARSA (controles visuales insuficientes, falta de verificaciones instrumentales, plazos de revisión demasiado amplios). Ausencia de sistemas contra incendios automáticos en las locomotoras. Instrumentación de cabina incompleta para detectar cortocircuitos. Procedimientos lentos de desconexión de tensión y puesta a tierra de la línea aérea de alimentación (aproximadamente 40 minutos). Deficiente coordinación de los socorros entre empresa ferroviaria, gestor de infraestructura y cuerpos de emergencia.",
+ "recomendaciones": [
+  "ANSF/Trenitalia: Introducir integraciones o modificaciones en los Planes de Mantenimiento de los convertidores estáticos ARSA (operación E.06.16), con controles visuales más exhaustivos, verificaciones instrumentales (valor capacitivo de condensadores, resistencias de precarga y descarga) y plazos más cercanos.",
+  "ANSF/Trenitalia: Realizar en plazo breve una campaña integral de controles exhaustivos (visuales e instrumentales) en los condensadores de todas las locomotoras E656/E8655 de 2ª serie equipadas con convertidor ARSA de 120 kVA.",
+  "ANSF/Trenitalia: Valorar la dotación de sistema contra incendios automático en todas las locomotoras E655.",
+  "ANSF/Trenitalia: Valorar la integración de la instrumentación de los bancos de conducción de todas las locomotoras E8655 con señales de posible cortocircuito en cabina AT para evitar reenganches indebidos del Interruptor Rápido.",
+  "ANSF/Gestor de Infraestructura: Reflexionar sobre la eficacia de los procedimientos de coordinación de socorros en eventos incidentales, incluyendo comunicaciones entre personal ferroviario, gestor de infraestructura y servicios de socorro, así como la identificación precisa de lugares y accesos no ferroviarios.",
+  "ANSF/Todas las Empresas Ferroviarias: Prever para el transporte de mercancías peligrosas el uso de locomotoras equipadas con sistema contra incendios automático.",
+  "ANSF/Gestor de Infraestructura: Verificar los procedimientos para lograr un desenganche rápido y controlado de la línea aérea de alimentación y puesta a tierra inmediata tras alerta de incendio en material rodante; considerar delegación a sujetos externos (empresas ferroviarias, bomberos) para comprimir tiempos de colocación de dispositivos de puesta a tierra."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-10-24",
+ "titulo_erail": "Fire in RS, 10/24/2013, Line between Locate Triulzi - Milano Rogoredo (Italy)",
+ "ubicacion_erail": "Line between Locate Triulzi - Milano Rogoredo",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

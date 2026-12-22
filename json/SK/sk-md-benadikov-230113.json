@@ -1,0 +1,42 @@
+{
+ "id": "sk-md-benadikov-230113",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2013/Benadiková-230113.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15824/2013/C320-SŽDD/29298",
+ "titulo": "Colisión del tren Ex 507 con un camión en paso a nivel entre Liptovský Mikuláš y Liptovský Hrádok (Eslovaquia)",
+ "fecha_suceso": "2013-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Liptovský Mikuláš – Liptovský Hrádok",
+  "provincia": null,
+  "pk": "251,968",
+  "linea": "Košice – Kraľovany (n.º 105 A)",
+  "texto": "Vía principal n.º 1, tramo interestación Liptovský Mikuláš – Liptovský Hrádok, paso a nivel ferroviario con PZS 2Z, identificador JIČ SP0144"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "ZSSK Slovensko a.s.",
+  "MDVRR SR"
+ ],
+ "resumen": "El 23 de enero de 2013 a las 20:49 h, el tren expreso Ex 507 de ZSSK colisionó con un camión pesado ŠKODA 706 que había quedado parado en el paso a nivel ferroviario del km 251,968 entre las estaciones Liptovský Mikuláš y Liptovský Hrádok. El camión, perteneciente a la Administración de Carreteras de Liptovský Mikuláš, había entrado en el paso a nivel para realizar mantenimiento invernal y su motor se averió, quedando detenido entre los brazos de las barreras. El maquinista falleció en el accidente y una pasajera resultó gravemente herida. El daño total provisional fue de 440 569,18 € y se produjo la interrupción del tráfico durante varias horas en ambas vías.",
+ "causa_directa": "El conductor del camión utilizó una técnica y forma de conducción incorrectas al cruzar el paso a nivel, lo que provocó la detención del vehículo sobre la vía. El vehículo no fue retirado antes de la llegada del tren, infringiendo la Ley NR SR n.º 8/2009 Z. z. sobre tráfico por carretera.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Que ŽSR y ZSSK adopten medidas dentro de sus posibilidades creando campañas de divulgación y publicidad sobre cómo reaccionar en caso de accidente en un PZZ e informando al público general sobre el número JIČ (por ejemplo, mediante publicidad en trenes, estaciones y horarios de viajes).",
+  "Comunicar el cumplimiento de las tareas asignadas y las medidas adoptadas al MDVRR SR antes del 1.8.2013."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

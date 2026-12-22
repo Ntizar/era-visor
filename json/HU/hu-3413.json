@@ -1,0 +1,43 @@
+{
+ "id": "hu-3413",
+ "pais": "HU",
+ "erail_id": "HU-3413",
+ "md_es": "md-es/HU/2014/05.03.2014 2014_223_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-223-5",
+ "titulo": "Descarrilamiento de tren n.º 22339 en la estación de Rákosrendező por vía alterada durante trabajos de mantenimiento",
+ "fecha_suceso": "2014-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rákosrendező",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea n.º 70 Budapest Nyugati pu. – Szob frontera estatal",
+  "texto": "Vía AB VI de la estación de Rákosrendező, tras la aguja núm. 517"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 5 de marzo de 2014, el tren de composición n.º 22339 descarriló con 4 ejes al entrar en la vía AB VI de la estación de Rákosrendező, tras la aguja núm. 517. El descarrilamiento se produjo porque durante los trabajos de mantenimiento de vía se habían desmontado cinco traviesas consecutivas sin cierre de vía, lo que hizo que la superestructura no soportara la carga del tren. No se produjeron lesiones personales ni se creó obstáculo en el tráfico ferroviario. La línea fue reabierta a las 17:15 con limitación de velocidad de 5 km/h.",
+ "causa_directa": "Durante la ejecución de obras de mantenimiento del ferrocarril se desmontó el raíl en tal medida (cinco traviesas consecutivas sin sujetar) que la superestructura ferroviaria no fue capaz de soportar la carga del tren que circuló sobre el tramo desmontado, resultando en el descarrilamiento.",
+ "causas_sistemicas": "No hubo comunicación entre el equipo de obra y el personal de estación sobre la imposibilidad temporal de circular por la vía afectada. A pesar de que el vigilante percibió la aproximación del tren a un tramo impracticable, no se adoptó ninguna medida para detenerlo.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-05",
+ "titulo_erail": "Train derailment, 3/5/2014, Rákosrendezo station (Hungary)",
+ "ubicacion_erail": "Rákosrendezo station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5269462,
+ "lng": 19.0908622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosrendező",
+ "estacion": "Rákosrendező"
+}

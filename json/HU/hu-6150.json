@@ -1,0 +1,47 @@
+{
+ "id": "hu-6150",
+ "pais": "HU",
+ "erail_id": "HU-6150",
+ "md_es": "md-es/HU/2019/HU-6150_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-1026-5",
+ "titulo": "Descarrilamiento de tren de mercancías en el desvío n.º 11 de la estación Miskolc-Tiszai (Hungría)",
+ "fecha_suceso": "2019-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Miskolc-Tiszai",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 11 de la estación Miskolc-Tiszai, extremo «a»"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Rail Cargo Hungaria Árufuvarozási Zrt."
+ ],
+ "resumen": "El 18 de septiembre de 2019, el tren de mercancías n.º 45233 descarriló al pasar por el desvío n.º 11 de la estación Miskolc-Tiszai. El descarrilamiento fue provocado por la expulsión del pasador de sujeción del carril de la aguja curvo tras unas obras nocturnas de sustitución de varillas de control y mecanismo de cierre. Dos trenes anteriores habían detectado un golpe anómalo al pasar por el mismo desvío, pero no se restringió la circulación antes del accidente. El tren transportaba 27 vagones cisterna con metanol, sin que se produjeran lesiones personales ni daños a los envases.",
+ "causa_directa": "La conexión entre el ojal del carril de la aguja curvo, la varilla de unión y la varilla de control se interrumpió debido a la expulsión del pasador, cuya sujeción no se realizó adecuadamente tras el desmontaje y remontaje nocturno de la varilla de control.",
+ "causas_sistemicas": "El dispositivo de enclavamiento no detectó la anomalía por su configuración estructural. Los maquinistas y el especialista de mantenimiento que detectaron la anomalía no reconocieron su peligrosidad e intervinieron tarde. El personal de tráfico mantuvo la circulación en el desvío sin esperar a su comprobación tras recibir avisos de anomalía.",
+ "recomendaciones": [
+  "Restringir o suspender la circulación ante señales de anomalía en la vía hasta la inspección y confirmación de inocuidad, dirigida al personal de tráfico.",
+  "Revisar procedimientos de verificación tras trabajos en desvíos para asegurar la correcta sujeción de todos los componentes, dirigida a la empresa de mantenimiento de infraestructura.",
+  "Evaluar la idoneidad del sistema de enclavamiento para detectar desplazamientos de agujas en casos de desconexión de varillas de control, dirigida al gestor de infraestructura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-09",
+ "titulo_erail": "Train derailment, 09-09-19, Miskolc-Tiszai (Hungary)",
+ "ubicacion_erail": "Miskolc-Tiszai",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0987059,
+ "lng": 20.8109398,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Miskolc-Tiszai",
+ "estacion": "Miskolc-Tiszai"
+}

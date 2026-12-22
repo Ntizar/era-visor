@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-060709-221209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-060709-221209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0031/2009",
+ "titulo": "Arrollamiento de un vehículo en el paso a nivel entre Ronda y Setenil (Málaga)",
+ "fecha_suceso": "2009-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Málaga",
+  "pk": "67+916",
+  "linea": "420 Bif. Las Maravillas – Algeciras",
+  "texto": "Paso a nivel clase B automático, P.K. 67+916, tramo Bobadilla–Ronda, entre las estaciones de Ronda y Setenil, municipio de Ronda"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 6 de julio de 2009 a las 16:54 h, el tren de viajeros de larga distancia 149 de Renfe Operadora arrolló a un automóvil Opel Corsa que invadió el paso a nivel tipo B del P.K. 67+916 de la línea 420 Bif. Las Maravillas – Algeciras, entre Ronda y Setenil, cuando las señales luminosas y acústicas indicaban la llegada del tren. La conductora y única ocupante del vehículo falleció. El maquinista hizo uso del silbato y del freno de emergencia sin poder evitar el arrollamiento.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo, que cruzó el paso a nivel cuando las señales acústicas y luminosas indicaban la llegada del tren 149, incumpliendo la señalización de carretera.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-final-prerov-070911",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_Prerov-070911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2636/2011/DI",
+ "titulo": "Descarrilamiento de dos vehículos remolcados del tren de mercancías Vn 48221 en la estación de Přerov (República Checa)",
+ "fecha_suceso": "2011-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Přerov",
+  "provincia": null,
+  "pk": "182,666",
+  "linea": "Přerov – Břeclav",
+  "texto": "cabeza norte de la estación de Přerov, aguja n.º 208ab, vía n.º 46"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 7 de septiembre de 2011, a las 14:21, el tren de mercancías n.º 48221 descarriló dos vehículos ferroviarios remolcados durante la llegada a la estación de Přerov, en la aguja n.º 208ab (pk 182,666). El descarrilamiento fue causado por la pérdida de la fuerza vertical de la rueda derecha del primer eje del primer bogie del vehículo, debida a un defecto en la vía n.º 46 y en la aguja n.º 208ab. No hubo heridos; el coste total ascendió a 676 329 CZK.",
+ "causa_directa": "Pérdida de la fuerza vertical de la rueda derecha del primer eje del primer bogie del vehículo ferroviario debido a un defecto en la vía n.º 46 y en la aguja n.º 208ab de la estación de Přerov.",
+ "causas_sistemicas": "Aseguramiento insuficiente de la inspección periódica adecuada y del mantenimiento de la vía en el lugar del accidente. El gestor de infraestructura SŽDC detectó desviaciones operativas y límites en la aguja n.º 208ab pero no adoptó medidas correctivas, explotando conscientemente la vía con averías progresivas. Además, el maquinista superó la velocidad máxima permitida en un 50% en la zona de marcha lenta.",
+ "recomendaciones": [
+  "Dirigida al gestor de infraestructura Správa železniční dopravní cesty, s. o.: mejorar los procedimientos tecnológicos para que el intervalo de inspecciones periódicas del desgaste de agujas y raíles se determine no solo en líneas férreas y vías principales de estación, sino también en otras vías de estación, documentando la medida.",
+  "Dirigida a la Autoridad Nacional de Seguridad checa (NSA): adoptar una medida propia que obligue a la aplicación de las recomendaciones anteriores por parte de otros gestores de infraestructura en la República Checa.",
+  "Dirigida a la Red de Autoridades Nacionales de Seguridad de la Agencia Ferroviaria Europea: implementar en su totalidad la recomendación de seguridad emitida con base en el accidente del 22 de julio de 2009 en Olomouc (CZ 736), recomendando desarrollar y adoptar en los Estados miembros de la UE un sistema común de identificación de piezas desmontables de la suspensión de vagones de mercancías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4470511,
+ "lng": 17.444805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přerov",
+ "estacion": "Přerov"
+}

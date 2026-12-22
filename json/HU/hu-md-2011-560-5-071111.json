@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2011-560-5-071111",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-560-5-071111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-560-5",
+ "titulo": "Colisión entre tren IC 622 y automóvil en paso a nivel AS35 cerca de Nyíregyháza, Hungría",
+ "fecha_suceso": "2011-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nyíregyháza-Sóstóhegy",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest–Záhony",
+  "texto": "Paso a nivel con barreras luminosas AS35, entre las estaciones de Nyíregyháza-Sóstóhegy, vía central (derecha) de la línea principal"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 7 de noviembre de 2011, el tren IC 622 que circulaba de Budapest-Nyugati a Záhony colisionó con un automóvil que atravesó un paso a nivel con semibarrera y señalización luminosa, sorteando la barrera cerrada. El conductor del vehículo falleció en el acto; la locomotora V43,2281 descarriló con una rueda y sufrió daños menores. La vía presentó daños significativos: aproximadamente 2000 tornillos rotos y dañados, así como cimentación de un poste de catenaria afectada. El automóvil quedó destruido irreparablemente. Diez trenes acumularon un retraso de 51 minutos como consecuencia del incidente.",
+ "causa_directa": "La conductora del automóvil sorteó activamente la barrera cerrada del paso a nivel, pese a que los dispositivos de señalización funcionaban correctamente, penetrando en la vía férrea.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

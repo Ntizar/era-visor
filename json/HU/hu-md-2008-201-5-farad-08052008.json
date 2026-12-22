@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2008-201-5-farad-08052008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-201-5_Farad-08052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-201-5",
+ "titulo": "Colisión entre tren rápido n.º 995 y vehículo en paso a nivel AS347 en la estación de Farád (Hungría)",
+ "fecha_suceso": "2008-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Farád",
+  "provincia": null,
+  "pk": "347+25",
+  "linea": "Győr-Sopron",
+  "texto": "Paso a nivel protegido por semáforo AS347, entre las estaciones de Csorna y Rábatamási, cruce con la carretera nacional n.º 8603 (pk 10+900), término municipal de Farád"
+ },
+ "entidades": [
+  "GYSEV S.A.",
+  "MÁV Trakció Zrt.",
+  "MÁV S.A."
+ ],
+ "resumen": "El 8 de mayo de 2008, el tren rápido n.º 995 colisionó con un vehículo de motor procedente de Jobaháza en el paso a nivel protegido por semáforo AS347, situado en la parada de Farád entre las estaciones de Rábatamási y Csorna. El conductor del vehículo perdió la vida en el lugar. El semáforo funcionaba correctamente y el tren no superaba la velocidad permitida. En el último año y medio se habían producido tres accidentes en dicho paso a nivel, dos de ellos mortales, sin que se adoptaran medidas eficaces para prevenir incidentes similares.",
+ "causa_directa": "La entrada del vehículo en el paso a nivel a pesar de la señal de prohibición del semáforo de protección, es decir, el factor humano del conductor del vehículo, causó el accidente.",
+ "causas_sistemicas": "No se garantizaba el triángulo de visibilidad reducido desde la dirección de Jobaháza hacia Rábatamási debido al entorno construido en el apeadero ferroviario, lo que aumentaba el riesgo de accidente. A pesar de los tres accidentes previos en el mismo paso a nivel en año y medio (dos mortales), no se adoptaron medidas eficaces para elevar el nivel de protección técnica.",
+ "recomendaciones": [
+  "MA2008-201-5-01: La Vb recomienda a GYSEV Zrt., como titular del mantenimiento de la infraestructura, elevar el nivel de protección técnica del cruce a nivel entre carretera y ferrocarril situado en el pk 347+25 entre las estaciones de Rábatamási y Csorna, complementándolo con un semáforo de medio paso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5960072,
+ "lng": 17.1959104,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Farád",
+ "estacion": "Farád"
+}

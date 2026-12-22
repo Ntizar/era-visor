@@ -1,0 +1,42 @@
+{
+ "id": "cz-1015",
+ "pais": "CZ",
+ "erail_id": "CZ-1015",
+ "md_es": "md-es/CZ/2010/Final-Report-Ostrava-31082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2828/2010/DI",
+ "titulo": "Colisión del tren de vía muerta 425040 con un vehículo en el paso a nivel pk 0,535 de la vía muerta Vlečková síť OKD, Doprava, a. s.",
+ "fecha_suceso": "2010-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "0,535",
+  "linea": "Vlečková síť OKD, Doprava, a. s.",
+  "texto": "Paso a nivel pasivo (solo señalización de tráfico), pk 0,535 (P10627), sentido desde la estación de clasificación de Rychvald hacia la maniobra de Heřmanice"
+ },
+ "entidades": [
+  "Advanced World Transport a. s."
+ ],
+ "resumen": "El 31 de agosto de 2010, el tren de vía muerta n.º 425040, remolcado por la locomotora 770.507-2, colisionó con un vehículo Toyota Yaris en el paso a nivel pasivo del pk 0,535 (P10627) de la vía privada Vlečková síť OKD, Doprava, a. s. La densa vegetación adventicia impedía la visibilidad del tren al conductor del vehículo, que entró igualmente en el paso a nivel sin precaución. El choque se produjo a 24,1 km/h. No hubo daños personales; el coste total fue de 60.000 CZK.",
+ "causa_directa": "Entrada de un vehículo en el paso a nivel en el momento en que se aproximaba el tren de vía privada 425040, combinada con la visibilidad no asegurada y obstaculizada hacia la vía por parte del gestor de la infraestructura debido a una densa franja de vegetación adventicia de frambuesa.",
+ "causas_sistemicas": "No existía procedimiento para la inspección y el mantenimiento del paso a nivel; el gestor de la infraestructura AWT no verificó las condiciones de visibilidad en función de los cambios provocados por la vegetación adventicia creciente, ni realizó inspecciones integrales que evaluaran dichas condiciones.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-08-31",
+ "titulo_erail": "Level crossing accident, 31/08/2010, Passive level crossing = traffic sign only, km 0,535 at siding â€žVleckova sit OKD, Doprava, a. s.â€œ (near Ostrava stred station) (Czech Republic)",
+ "ubicacion_erail": "Passive level crossing = traffic sign only, km 0,535 at siding â€žVleckova sit OKD, Doprava, a. s.â€œ (near Ostrava stred station)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8290814,
+ "lng": 18.2828316,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ostrava střed",
+ "estacion": "Ostrava střed"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "uk-3688",
+ "pais": "GB",
+ "erail_id": "UK-3688",
+ "md_es": "md-es/UK/2014/UK 12.05.2014 Inv_Report___Pdf_Version01.md",
+ "modelo": "qwen4-max",
+ "expediente": "04/2015",
+ "titulo": "Fuga de tren sin vigilancia y colisión con coches estacionados cerca de Loughborough Central, Great Central Railway",
+ "fecha_suceso": "2014-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Loughborough Central",
+  "provincia": null,
+  "pk": null,
+  "linea": "Great Central Railway",
+  "texto": "Vía principal de bajada, unos 450 metros al sur (en la aproximación) de la estación de Loughborough Central, dentro de los límites de estación de la caja de señales de Loughborough North; el tren se había dejado sin vigilancia frente a la caja de señales de Quorn (95 millas 16 cadenas), en pendiente descendente hacia Loughborough"
+ },
+ "entidades": [
+  "Great Central Railway",
+  "Great Central Railway PLC"
+ ],
+ "resumen": "Aproximadamente a las 12:35 h del lunes 12 de mayo de 2014, un tren sin personal a bordo formado por una locomotora diésel y un coche se fugó a lo largo de unas 1,8 millas (2,9 km) por la vía principal de bajada de la Great Central Railway, un ferrocarril patrimonial que ese día no prestaba servicio público. El tren había sido dejado sin vigilancia frente a la caja de señales de Quorn, en una pendiente descendente hacia Loughborough, con los frenos de aire de la locomotora aplicados y un solo tope de rueda colocado contra una rueda de la locomotora, sin aplicar los frenos de mano ni asegurar el coche. El tren acabó colisionando con un conjunto de cinco coches previamente estacionados y sin vigilancia a unos 450 metros de la estación de Loughborough Central. Nadie resultó herido, pero varios vehículos ferroviarios sufrieron daños significativos.",
+ "causa_directa": "El tren se fugó porque el tope de rueda se colocó contra la rueda de la locomotora de una manera que lo hizo ineficaz, y no se aplicaron los frenos de mano de la locomotora, que habrían proporcionado fuerza de frenado suficiente para retener el tren.",
+ "causas_sistemicas": "El conductor creía que los frenos de mano de esa clase de locomotora no eran eficaces y que el tope de rueda bastaría si se perdía la presión del freno de aire, pudiendo estar influido por las prácticas habituales del ferrocarril sobre el uso de frenos de mano. El tren no se dejó en una ubicación protegida por la disposición de la infraestructura, probablemente porque el personal consideraba que dichas ubicaciones no estaban disponibles o requerían un tiempo desproporcionado, y por una percepción reducida del riesgo. Las comprobaciones de los gestores de la Great Central Railway no detectaron todas las prácticas inseguras y no conformes en las vías libres, y algunas normas sobre cómo dejar vehículos sin vigilancia eran inconsistentes y potencialmente poco claras.",
+ "recomendaciones": [
+  "Great Central Railway: garantizar que las actividades que dan lugar a que los trenes queden sin vigilancia estén sujetas a controles de riesgo eficaces.",
+  "Great Central Railway: implementar el sistema de gestión de la seguridad del ferrocarril para garantizar que sus requisitos relativos a la formación y evaluación del personal sean eficaces.",
+  "Great Central Railway: garantizar que las no conformidades y las prácticas inseguras se detecten en el futuro.",
+  "Great Central Railway: garantizar una supervisión eficaz del mantenimiento que se realiza en las locomotoras diésel que circulan por su infraestructura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Ferrocarril patrimonial fuera de la red ferroviaria nacional de Gran Bretaña; no se prestaban servicios públicos el día del accidente. Lecciones aprendidas clave: evitar la circulación de trenes no conectados por un freno automático continuo o sin furgón de freno bajo el control de un guarda, y que las actividades críticas para la seguridad las realice un número adecuado de personal con las competencias correctas.",
+ "fecha": "2014-05-12",
+ "titulo_erail": "Runaway, 12-05-14, Loughborough Central (United Kingdom)",
+ "ubicacion_erail": "Loughborough Central",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7690651,
+ "lng": -1.1959184,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Loughborough Central",
+ "estacion": "Loughborough Central"
+}

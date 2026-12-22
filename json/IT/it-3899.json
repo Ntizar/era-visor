@@ -1,0 +1,42 @@
+{
+ "id": "it-3899",
+ "pais": "IT",
+ "erail_id": "IT-3899",
+ "md_es": "md-es/IT/2014/IT 17.07.2014 Final_report-3.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren regional Trenitalia y tres técnicos RFI en el tramo Butera-Falconara línea Caltanissetta-Gela",
+ "fecha_suceso": "2014-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Caltanissetta",
+  "pk": "217+590",
+  "linea": "Caltanissetta-Gela",
+  "texto": "Tramo Butera-Falconara, vía única no electrificada, dentro de curva de radio 300 m con terraplén que limita visibilidad"
+ },
+ "entidades": [
+  "Trenitalia",
+  "Rete Ferroviaria Italiana (RFI)"
+ ],
+ "resumen": "El 17 de julio de 2014 a las 17:55, el tren regional n.º 12852 procedente de Gela, operado por Trenitalia con una automotriz Aln 668 n.º 3022, colisionó con tres técnicos de RFI que realizaban actividades de mantenimiento en la vía en el pk 217+590 del tramo Butera-Falconara. Los operarios se encontraban en la vía sin las medidas de protección adecuadas y la visibilidad estaba limitada por un terraplén en una curva. El maquinista accionó el freno de emergencia al avistarlos a unos 30-50 metros, pero no fue posible evitar el impacto. Los tres técnicos fallecieron.",
+ "causa_directa": "Los técnicos de RFI adoptaron iniciativas de trabajo basándose solo en una comunicación telefónica para la seguridad, sin aplicar las normas vigentes sobre protección de la vía. La visibilidad del punto de colisión estaba limitada a unos 60 metros por un terraplén en el lado interno de la curva.",
+ "causas_sistemicas": "El jefe de sección de obras consideró erróneamente suficiente la detección de avería sin aplicar la metodología operativa de prevención y protección. El jefe de instalación no vigiló ni supervisó adecuadamente la aplicación de medidas de prevención. El DCO de turno dio una respuesta neutral limitándose a informar sin valorar el riesgo. El responsable de la unidad territorial no participó activamente en la organización de los trabajos. Cumplimiento aproximado de las normas y ausencia de la estructura organizativa completa en la gestión del chantier.",
+ "recomendaciones": [
+  "Evaluar un aparato organizativo ferroviario simplificado (aparato + normas) con roles y actividades inequívocamente identificados sin superposiciones, con servicio y mantenimiento escindidos de manera irrenunciable.",
+  "Garantizar que las actividades de mantenimiento sean realizadas por un número suficiente de equipos operativos apoyados por una estructura organizativa efectivamente proporcionada a la instalación gestionada.",
+  "Evitar superposiciones de mando y control que generan situaciones de libre arbitrio."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-17",
+ "titulo_erail": "Accident to persons caused by RS in motion, 7/17/2014, Butera - Falconara, line Gela - Caltanissetta (Italy)",
+ "ubicacion_erail": "Butera - Falconara, line Gela - Caltanissetta",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

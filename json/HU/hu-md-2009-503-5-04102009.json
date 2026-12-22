@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2009-503-5-04102009",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2009/2009-503-5-04102009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-0503-5",
+ "titulo": "Colisión entre tren suburbano HÉV y máquina agrícola en paso a nivel no protegido entre Tököl y Szigetcsép (Hungría)",
+ "fecha_suceso": "2009-10-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "267",
+  "linea": "Línea suburbana (HÉV) n.º 252",
+  "texto": "Paso a nivel no protegido en el km 267, entre las estaciones de Tököl y Szigetcsép, sentido Ráckeve"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 4 de octubre de 2009, el tren regional de pasajeros n.º 2042, operado por BKV Zrt. en la línea suburbana HÉV, colisionó con una máquina de trabajo agrícola en un paso a nivel no protegido situado en el km 267 entre las estaciones de Tököl y Szigetcsép. El maquinista detectó la máquina agrícola a unos 35 m del paso a nivel e intentó frenar de emergencia, pero no pudo evitar la colisión. Se dañaron los dos primeros coches del tren y la máquina agrícola, resultando tres viajeros con lesiones leves por cristales. La investigación determinó que la visibilidad en el paso a nivel estaba obstruida por vegetación densa y que el conductor de la máquina agrícola no se aseguró antes de cruzar.",
+ "causa_directa": "El conductor de la máquina agrícola no se aseguró de la seguridad del cruce antes de entrar en el paso a nivel. Además, la vegetación densa impedía la visibilidad adecuada (triángulo de visibilidad reducido) en ambos sentidos, impidiendo que los conductores se vieran entre sí.",
+ "causas_sistemicas": "El paso a nivel no cumplía la normativa húngara (Decreto KM 20/1984, punto 26.3 g)) al no garantizar ni el triángulo de visibilidad completo ni el reducido, debido a la vegetación densa no despejada.",
+ "recomendaciones": [
+  "BA2009-503-5-01A: La Vb recomienda al NKH que obligue al gestor de la infraestructura (BKV Zrt.) a garantizar el triángulo de visibilidad prescrito por la normativa entre las estaciones de Tököl y Szigetcsép, en el paso a nivel situado en el punto kilométrico 267, o bien, si ello no fuera posible, asegurar dicho paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

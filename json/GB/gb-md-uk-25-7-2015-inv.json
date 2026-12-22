@@ -1,0 +1,50 @@
+{
+ "id": "gb-md-uk-25-7-2015-inv",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2015/UK 25.7.2015 Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2016",
+ "titulo": "Pasajera atrapada y arrastrada por un tren en la estación de Hayes & Harlington, Londres",
+ "fecha_suceso": "2015-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Hayes & Harlington",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "London Paddington–Reading",
+  "texto": "Andén 4 (bidireccional, usado predominantemente en sentido ascendente hacia London Paddington), a 10 millas 71 cadenas de London Paddington; puerta trasera del tercer coche del tren 2P48"
+ },
+ "entidades": [
+  "First Great Western",
+  "GWR",
+  "RSSB",
+  "Angel Trains",
+  "Eversholt Rail",
+  "Office of Rail and Road"
+ ],
+ "resumen": "Alrededor de las 13:10 horas del 25 de julio de 2015, una pasajera fue arrastrada unos 19 metros por el andén 4 de la estación de Hayes & Harlington cuando el servicio de las 11:37 de First Great Western de Oxford a London Paddington (tren 2P48, unidad diésel clase 165 nº 165101) partió con su mano izquierda atrapada en una puerta cerrada. La pasajera había llegado al andén cuando las puertas estaban a punto de cerrarse y colocó deliberadamente la mano entre las hojas esperando que se reabrieran. El maquinista no detectó el atrapamiento y el tren se puso en marcha; la pasajera perdió el equilibrio, cayó al andén y sufrió lesiones en la cabeza, la mano y la espalda, mientras el tren continuaba su viaje sin que el maquinista se percatara.",
+ "causa_directa": "Tras cerrar las puertas, el maquinista o bien no realizó la comprobación final de seguridad previa a la salida, o bien esta no fue suficientemente detallada para detectar a la pasajera atrapada; pudo haberse dejado engañar por la luz de enclavamiento de puertas encendida, creyendo erróneamente que era seguro partir.",
+ "causas_sistemicas": "Malentendido compartido por el maquinista y otro personal ferroviario sobre las limitaciones del enclavamiento de puertas: se puede obtener el enclavamiento y tomar corriente aunque alguien tenga la mano atrapada. Comportamiento de riesgo de los pasajeros al obstruir puertas en cierre y falta de tecnología de borde de puerta sensible en la familia Networker. Uso de teléfono móvil personal por el maquinista mientras tenía el tren a su cargo, con riesgo de distracción. Deficiencias en los procesos de la empresa para identificar y escalar el caso de un maquinista con rendimiento por debajo del estándar, implicado en varios incidentes entre 2011 y 2015 y con un Plan de Desarrollo de Competencias prolongado repetidamente, así como falta de orientación a sus responsables.",
+ "recomendaciones": [
+  "RSSB: consolidar los hallazgos de la investigación existente y las buenas prácticas del sector, y realizar nueva investigación si es necesario, para identificar el medio óptimo de promover un comportamiento seguro de los pasajeros al subir y bajar de los trenes y disuadir la obstrucción de puertas.",
+  "Angel Trains y Eversholt Rail: ampliar la investigación sobre la instalación de tecnología de puertas con borde sensible en los trenes clase 365 a otras unidades de la familia Networker (clases 165, 166, 465 y 466) y elaborar un plan de instalación de puertas modificadas si se acreditan las razones para ello."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe incluye tres puntos de aprendizaje (enclavamiento de puertas y comprobación final de seguridad; uso de teléfonos móviles por maquinistas; gestión de los Planes de Desarrollo de Competencias). La RAIB emitió un Consejo de Seguridad Urgente el 30 de noviembre de 2015. Se registraron 66 accidentes de atrapamiento y arrastre en la red nacional entre abril de 2005 y mayo de 2015, excluido este.",
+ "fecha": "2015-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.503021,
+ "lng": -0.4203463,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hayes & Harlington",
+ "estacion": "Hayes & Harlington"
+}

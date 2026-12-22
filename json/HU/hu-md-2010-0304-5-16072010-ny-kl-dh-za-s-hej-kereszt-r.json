@@ -1,0 +1,48 @@
+{
+ "id": "hu-md-2010-0304-5-16072010-ny-kl-dh-za-s-hej-kereszt-r",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-0304-5-16072010_Nyékládháza és Hejőkeresztúr.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-0304-5",
+ "titulo": "Colisión entre tren de pasajeros y vehículo particular en paso a nivel entre Nyékládháza y Hejőkeresztúr",
+ "fecha_suceso": "2010-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nyékládháza",
+  "provincia": null,
+  "pk": "13+75,00",
+  "linea": "n.º 89 Nyékládháza – Tiszapalkonya-Erőmű",
+  "texto": "Paso a nivel protegido por barrera luminosa tipo AS13, entre las estaciones de Nyékládháza y Hejőkeresztúr"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 16 de julio de 2010, el tren regional de pasajeros n.º 35045 colisionó con un vehículo particular amarillo en un paso a nivel protegido por barrera luminosa AS13 entre las estaciones de Nyékládháza y Hejőkeresztúr. El conductor del automóvil no inició el cruce con la debida precaución, no tuvo en cuenta la señal roja del semáforo ferroviario y no pudo finalizar el cruce antes de la llegada del tren. El conductor del vehículo falleció en el lugar y su pasajero sufrió heridas leves. El automotor resultó dañado y quedó fuera de servicio; se cancelaron dos trenes y un tren sufrió un retraso de 35 minutos.",
+ "causa_directa": "El conductor del vehículo particular no inició el cruce del paso a nivel con la debida precaución, no tuvo en cuenta la señal prohibida del semáforo ferroviario y no pudo finalizar el cruce antes de la llegada del tren, lo que provocó la colisión.",
+ "causas_sistemicas": "La imagen de la señal del dispositivo de señalización luminosa de la barrera era difícilmente perceptible desde la dirección de circulación del vehículo implicado. La vegetación de gran altura impedía el triángulo de visibilidad reducida hacia la vía férrea. La señalización vial previa al paso a nivel presentaba señales incorrectas o mal colocadas (señal de limitación de anchura en lugar de distancia al paso a nivel, señal invertida en sentido contrario).",
+ "recomendaciones": [
+  "BA2010-304-5-01: A la NKH (Autoridad Nacional de Transporte) que examine la configuración del cruce a nivel y la perceptibilidad del dispositivo de señalización luminosa del semáforo ferroviario en el pk 13+75 entre Nyékládháza y Hejőkeresztúr, y adopte las medidas necesarias.",
+  "BA2010-304-5-02: A la NKH que examine la garantía del triángulo de visibilidad reducida hacia la vía férrea en el paso a nivel y adopte las medidas necesarias para eliminar las obstrucciones de vegetación.",
+  "BA2010-304-5-03: A la NKH que examine la adecuación de la señalización vial del paso a nivel para los usuarios de la carretera (señales de advertencia de dirección, distancia al paso a nivel, posición de las señales) y adopte las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9924946,
+ "lng": 20.840286,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyékládháza",
+ "estacion": "Nyékládháza"
+}

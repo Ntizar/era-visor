@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-300307-140907-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-300307-140907-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0016/2007",
+ "titulo": "Arrollamiento de un automóvil en el paso a nivel del PK 4/465 entre El Rebollar y Utiel, línea Aranjuez-Valencia",
+ "fecha_suceso": "2007-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "El Rebollar",
+  "provincia": "Valencia",
+  "pk": "4/465",
+  "linea": "Línea 310 Aranjuez - Valencia",
+  "texto": "Paso a nivel situado en el PK 4/465 entre las estaciones de El Rebollar y Utiel, tramo de vía recto y llano, vía única sin electrificar"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El tren de Media Distancia 4161 de Renfe, procedente de Cuenca con destino Valencia, arrolló un automóvil que irrompió en el paso a nivel del PK 4/465 de la línea 310 Aranjuez-Valencia. El accidente produjo una persona fallecida y dos heridas graves. El maquinista advirtió la proximidad del paso a nivel usando el silbato, pero no pudo evitar el arrollamiento pese a accionar el freno de emergencia. La investigación concluyó que la conductora del vehículo no respetó la señal de Stop.",
+ "causa_directa": "Imprudencia de la conductora del vehículo, que sin percibirse de la llegada del tren intentó cruzar por el paso a nivel sin respetar la señal de Stop.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el respeto a las normas y señales de circulación, y en el correcto uso de las zonas de paso.",
+  "Estudiar la posible supresión del paso a nivel, y en caso de no ser viable, mejorar la protección del mismo mediante la instalación de señales luminosas y acústicas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

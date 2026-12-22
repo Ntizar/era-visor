@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-050710-310111-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-050710-310111-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0033/2010",
+ "titulo": "Conato de colisión por rebase indebido de señal en la estación de Móstoles – El Soto (Madrid)",
+ "fecha_suceso": "2010-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "conato_colision",
+ "ubicacion": {
+  "estacion": "Móstoles – El Soto",
+  "provincia": "Madrid",
+  "pk": "20+655",
+  "linea": "920 Móstoles - El Soto - Parla",
+  "texto": "Señal de salida 1721, vía 2, tramo Móstoles - El Soto – Cuatro Vientos, municipio de Móstoles"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de julio de 2010 a las 10:01 h, en la estación de Móstoles – El Soto (línea 920), una maniobra de material vacío procedente del tren de cercanías 27753 rebasó indebidamente la señal de salida 1721 que se encontraba en indicación de parada (rojo). La maniobra recorrió 120 metros antes de que el maquinista actuara sobre el freno, deteniéndose a 225 metros del tren de cercanías 19819, que estaba parado ante la señal de entrada 1702. No se produjeron víctimas ni daños materiales.",
+ "causa_directa": "Rebase indebido, por la maniobra de material vacío (procedente del tren de cercanías 27753), de la señal de salida 1721 de la estación Móstoles – El Soto en indicación de parada (rojo), por incumplimiento de las órdenes dadas por las señales al personal del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

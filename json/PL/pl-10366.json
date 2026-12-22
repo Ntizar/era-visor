@@ -1,0 +1,47 @@
+{
+ "id": "pl-10366",
+ "pais": "PL",
+ "erail_id": "PL-10366",
+ "md_es": "md-es/PL/2023/PL-10366 - Raport nr PKBWK 01 2024_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 01/2024",
+ "titulo": "Colisión entre trenes en vía única Szczecin Podjuchy – Szczecin Port Centralny SPA, pk 349,520 línea 273",
+ "fecha_suceso": "2023-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Szczecin Port Centralny SPA",
+  "provincia": null,
+  "pk": "349,520",
+  "linea": "línea ferroviaria n.º 273 Wrocław Główny – Szczecin Główny",
+  "texto": "vía n.º 1 de la línea 273, tramo Szczecin Podjuchy – Szczecin Port Centralny SPA, pk 349,520"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "CTL Logistics Sp. z o.o."
+ ],
+ "resumen": "El 19 de enero de 2023 a las 18:37, el tren LTE 785009 (locomotora en vacío) fue expedido desde la estación Szczecin Podjuchy hacia Szczecin Port Centralny SPA sobre una vía única que estaba ocupada por el tren TME 684013 detenido ante la señal de entrada B con señal «Alto». El tren LTE 785009 embistió al final del tren TME 684013. La causa principal fue la expedición del tren a una vía ocupada, derivada de fallos en el procedimiento de anuncio telefónico entre los responsables de circulación de ambos puestos de anuncio.",
+ "causa_directa": "Expedición del tren LTE 785009 desde la estación Szczecin Podjuchy hacia una vía única ocupada por el tren TME 684013, lo que provocó el alcance del tren LTE 785009 al final del tren TME 684013.",
+ "causas_sistemicas": "Confirmación telefónica de llegada del tren sin comprobar si había entrado en la estación; concesión de autorización para expedir el tren con la vía ocupada; no aplicación del contenido reglamentario de los telegramas de anuncio según la instrucción Ir-1; falta de contacto del responsable de circulación SPA pese a doble llamada del maquinista; conversaciones ajenas a la circulación que redujeron la concentración del responsable; visibilidad limitada de la señal Pc 5 de fin de tren por oscuridad, curva e iluminación de obra adyacente.",
+ "recomendaciones": [
+  "A PKP PLK S.A.: prestar especial atención en formaciones periódicas y adicionales a la aplicación reglamentaria del contenido de los telegramas de anuncio durante la circulación basada en anuncio telefónico, conforme a la instrucción Ir-1.",
+  "A PKP PLK S.A.: someter a supervisión especial a empleados relacionados con la conducción de circulación ferroviaria con antigüedad inferior a dos años.",
+  "A PKP PLK S.A.: reforzar las escuchas periódicas de conversaciones registradas desde los puestos de circulación, especialmente durante restricciones vigentes.",
+  "A PKP PLK S.A.: establecer supervisión permanente sobre la correcta aplicación del contenido de los telegramas de anuncio durante la circulación basada en anuncio telefónico, conforme a la instrucción Ir-1.",
+  "A PKP PLK S.A.: comprobar en toda la red gestionada la presencia de indicadores de canal de radio W 28 en los lugares de cambio de canal de comunicación ferroviaria.",
+  "A los operadores ferroviarios: implantar la obligación de utilizar señales Pc 5 conformes a los requisitos técnicos de la parte II de la instrucción Ie-102 en trenes de mercancías que circulen por líneas gestionadas por PKP PLK S.A., para garantizar visibilidad del reflejo retrovisor en curvas.",
+  "A CTL Logistics Sp. z o.o.: garantizar la supervisión de la correcta configuración de los tiempos reales en los registradores de los vehículos de tracción.",
+  "A los gestores de infraestructura: exigir a los contratistas de obras la eliminación de la visibilidad de fuentes de luz que iluminen la zona de obra junto a vías en servicio y provoquen deslumbramiento de los conductores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El acta de inspección del lugar del accidente fue elaborada 4 días después sin la participación de representantes de los operadores ferroviarios, contraviniendo el §8 del Reglamento del Ministro de Infraestructura y Construcción de 16 de marzo de 2016. El equipo de investigación no identificó factores sistémicos adicionales ni medidas adoptadas tras el suceso.",
+ "fecha": "2023-01-19",
+ "titulo_erail": "Trains collision, 19/1/2023, railway line section Szczecin Podjuchy - Szczecin Port Centralny SPA",
+ "ubicacion_erail": "railway line section Szczecin Podjuchy - Szczecin Port Centralny SPA",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

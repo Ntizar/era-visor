@@ -1,0 +1,38 @@
+{
+ "id": "hu-5448",
+ "pais": "HU",
+ "erail_id": "HU-5448",
+ "md_es": "md-es/HU/2017/HU 28.03.2017 2017-0373-5_zj_Budapest XXII.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0373-5",
+ "titulo": "Descarrilamiento de un tranvía en el desvío n.º V5 de la estación terminal Városház tér, Budapest XXII distrito",
+ "fecha_suceso": "2017-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Városház tér",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "47",
+  "texto": "Estación terminal Városház tér, distrito XXII de Budapest, desvío n.º V5 (K 2730), vía de maniobras a vía 1"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "Budapesti Közlekedési Zrt."
+ ],
+ "resumen": "El 28 de marzo de 2017, en la estación terminal Városház tér de Budapest, el tranvía n.º 1360 de la línea 47, que circulaba sin pasajeros, descarriló con su tercer bogie al salir de la vía muerta a través del desvío n.º V5. El descarrilamiento se debió a que el tornillo de fijación del raíl de aguja izquierdo del desvío estaba aflojado, impidiendo que el raíl de aguja se separara correctamente del raíl de base en posición de desvío. No hubo lesiones personales y los daños fueron de menor cuantía.",
+ "causa_directa": "El tornillo de fijación de la pestaña de fijación del raíl de aguja izquierdo del desvío n.º V5 se aflojó, por lo que el raíl de aguja no quedó firmemente fijado a la barra de unión y no se separó en la medida suficiente del raíl de base. La rueda delantera del tercer bogie del tranvía montó sobre el raíl de aguja sobresaliente y el vehículo descarriló.",
+ "causas_sistemicas": "La inspección diaria obligatoria del desvío n.º V5 no se realizó ni el día anterior al suceso ni el día del suceso hasta la ocurrencia del accidente, contraviniendo las normativas aplicables. El defecto habría sido detectable y subsanable mediante una inspección adecuada y diligente.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Evento similar anterior: 2016-499-5 (descarrilamiento en Bécsi út por tornillos aflojados) y 2016-1294-5 (descarrilamiento en calle Csóka por rotura de tornillo de fijación). La Vb no formula recomendación de seguridad dado que el cumplimiento de las normativas existentes permite evitar este tipo de casos.",
+ "fecha": "2017-03-28",
+ "titulo_erail": "Train derailment, 28-03-17, Budapest XXII. Városház tér (Hungary)",
+ "ubicacion_erail": "Budapest XXII. Városház tér",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

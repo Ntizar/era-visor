@@ -1,0 +1,43 @@
+{
+ "id": "cz-6304",
+ "pais": "CZ",
+ "erail_id": "CZ-6304",
+ "md_es": "md-es/CZ/2020/CZ-6304 - Investigation_Report_Medlesice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2096/2020/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 5338 en la estación de Medlešice (República Checa)",
+ "fecha_suceso": "2020-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Medlešice",
+  "provincia": null,
+  "pk": "83,494",
+  "linea": null,
+  "texto": "Vía férrea categoría nacional, desvío n.º 1 en la entrada a la estación de Medlešice"
+ },
+ "entidades": [
+  "Správa železnic, organizace státu",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 15 de julio de 2020 a las 19:15 h, el último eje del tren regional de pasajeros Os 5338 descarriló al entrar en la estación de Medlešice, en el desvío n.º 1 (pk 83,494). El descarrilamiento fue provocado por un cambio no autorizado de la posición del desvío bajo el tren en marcha, precedido por la no verificación de si el tren había llegado íntegro a la vía designada y la cancelación prematura de la ruta. No hubo daños personales; el daño material ascendió a 587 000 CZK.",
+ "causa_directa": "Cambio no autorizado de la posición del desvío n.º 1 bajo el tren Os 5338 en marcha, precedido por la no verificación de si el tren había llegado íntegro a la vía designada y la cancelación prematura de la vía de tren establecida para dicho tren.",
+ "causas_sistemicas": "Factores situacionales y presión de tiempo derivados de los mismos, que no fueron eliminados subjetivamente por el jefe de estación debido a una insuficiente vigilancia y conciencia del riesgo. La DI no determinó causa sistémica.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-15",
+ "titulo_erail": "Train derailment, 15-07-20, MedleÅ¡ice station (Czech Republic)",
+ "ubicacion_erail": "MedleÅ¡ice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.974621,
+ "lng": 15.7676566,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Medlešice",
+ "estacion": "Medlešice"
+}

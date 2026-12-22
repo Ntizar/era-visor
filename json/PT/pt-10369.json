@@ -1,0 +1,43 @@
+{
+ "id": "pt-10369",
+ "pais": "PT",
+ "erail_id": "PT-10369",
+ "md_es": "md-es/PT/2022/PT-10369 - RI2023_01.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20221106",
+ "titulo": "Parada intempestiva del tren regional n.º 5708 en el PN 395,401 de la Línea del Algarve debida a prueba deportiva",
+ "fecha_suceso": "2022-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "395,401",
+  "linea": "Línea del Algarve",
+  "texto": "Paso a nivel (PN) 395,401"
+ },
+ "entidades": [
+  "CP – Comboios de Portugal, E.P.E.",
+  "Infraestruturas de Portugal, S.A."
+ ],
+ "resumen": "El tren regional n.º 5708 se detuvo de forma no planificada en la aproximación al paso a nivel PK 395,401 de la Línea del Algarve, debido a que una prueba de atletismo estaba en curso y un gran grupo de atletas ocupaba el paso a nivel. La organización del evento había planificado la salida en función del horario público del tren, pero el tren sufrió un retraso de 14 minutos y 30 segundos, lo que provocó la coincidencia con el paso de los atletas por el cruce. El incidente obligó a detener el tren hasta que el paso a nivel quedó despejado.",
+ "causa_directa": "La parada intempestiva fue causada por la coincidencia del paso de un gran grupo de atletas en el paso a nivel con la llegada del tren, derivada del retraso del tren n.º 5708 (14 min 30 seg) respecto al horario previsto, que la organización había utilizado para planificar la hora de salida de la prueba deportiva sin considerar la variabilidad real de la circulación ferroviaria.",
+ "causas_sistemicas": "La organización definió la hora de la prueba deportiva basándose únicamente en el horario público del tren n.º 5708, sin mecanismos para actualizar la información con el horario real ni considerar la posible variabilidad de la circulación ferroviaria respecto a los horarios publicados.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-11-06",
+ "titulo_erail": "Operational event, 6/11/2022, Vila Real de Santo António",
+ "ubicacion_erail": "Vila Real de Santo António",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 37.1996894,
+ "lng": -7.4214392,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vila Real de Santo António",
+ "estacion": "Vila Real de Santo António"
+}

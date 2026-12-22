@@ -1,0 +1,40 @@
+{
+ "id": "at-5746",
+ "pais": "AT",
+ "erail_id": "AT-5746",
+ "md_es": "md-es/AT/2018/AT 26.06.2018 795.395_EUB_1.1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.395-IV/SUB/SCH/2018",
+ "titulo": "Descarrilamiento del tren Z 6856 en la Mariazellerbahn el 26 de junio de 2018",
+ "fecha_suceso": "2018-06-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Niederösterreich",
+  "pk": null,
+  "linea": "Mariazellerbahn",
+  "texto": "Curva izquierda; pk 9389 aparece como referencia de tabla de velocidad"
+ },
+ "entidades": [
+  "NÖVOG (Niederösterreichische Verkehrsorganisationsgesellschaft m.b.H.)"
+ ],
+ "resumen": "El tren Z 6856 de la Mariazellerbahn descarriló y volcó al entrar en una curva izquierda con velocidad excesiva (70 km/h en lugar de los 35 km/h prescritos). El maquinista declaró haber perdido el control del tren debido a un problema de salud, sin realizar acciones de servicio desde el acoplamiento de potencia hasta el sonido de la bocina de Sifa. El sistema RTMS no pudo intervenir técnicamente porque la supervisión de infracciones de velocidad no estaba implementada. El descarrilamiento provocó la separación del tren y la colisión posterior del segundo vehículo con el primero volcado.",
+ "causa_directa": "La entrada en la curva izquierda con velocidad excesiva provocó, debido a las altas fuerzas centrífugas, el descarrilamiento y la consiguiente volcadura del conjunto que iba en cabeza.",
+ "causas_sistemicas": "El maquinista perdió el control del tren por un problema de salud sin que existiera intervención técnica posible: la supervisión de infracciones de velocidad no formaba parte del sistema RTMS implementado. La advertencia visual de exceso de velocidad carecía de apoyo acústico. El dispositivo Sifa, único respaldo técnico, activaba la frenada forzada solo después de 475 m, insuficiente para evitar el incidente.",
+ "recomendaciones": [
+  "A 2019/001: Debe comprobarse si pueden adoptarse medidas técnicas NSA IB/EVU para proteger las infracciones de velocidad. Destinatario: Landeshauptmann Niederösterreich.",
+  "A 2019/002: Las instrucciones de servicio del RTMS con NSA IB/EVU deben redactarse correctamente, de forma completa, coherente, fácilmente comprensible, actual y debidamente formulada. Destinatario: Landeshauptmann Niederösterreich."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2018-06-26",
+ "titulo_erail": "Train derailment, 26-06-18, Völlerndorf (Austria)",
+ "ubicacion_erail": "Völlerndorf",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

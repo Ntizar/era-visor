@@ -1,0 +1,43 @@
+{
+ "id": "it-4837",
+ "pais": "IT",
+ "erail_id": "IT-4837",
+ "md_es": "md-es/IT/2015/IT 20.07.2015 relazione evento del 20.07.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Desprendimiento de una hoja de puerta del tren 3171 durante el tránsito por la Galería de San Donato (Florencia SMN-Figline)",
+ "fecha_suceso": "2015-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Florencia SMN-Figline",
+  "texto": "Túnel de San Donato, entre PM Rovezzano y PC San Donato"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI S.p.A.",
+  "ANSF"
+ ],
+ "resumen": "El 20 de julio de 2015, el tren regional rápido RV n.º 3171 de Trenitalia (ETR 324 «Jazz»), en relación Florencia-Arezzo con 120 viajeros a bordo, se detuvo aproximadamente a las 14:10 h debido al desprendimiento de una hoja de la primera puerta del lado derecho del vehículo A41 motor, ocurrido durante el tránsito por el túnel de San Donato tras el cruce con el tren Frecciarossa n.º 9630. La depresión generada por el cruce provocó un empuje exterior sobre la puerta; la ausencia de tres de los cuatro tornillos de fijación de la guía inferior impidió contrarrestar dicho empuje, produciéndose la rotura de las fijaciones superiores y el desprendimiento total de la hoja. No se registraron fallecidos ni heridos graves.",
+ "causa_directa": "La ausencia de tres de los cuatro tornillos de fijación de la guía de deslizamiento inferior de la hoja de la puerta determinó la alteración de la fijación inferior, que no pudo contrarrestar el empuje exterior generado por la depresión aerodinámica del cruce en túnel, elevándose la puerta por efecto aerodinámico con rotura de las fijaciones superiores y desprendimiento total de la hoja.",
+ "causas_sistemicas": "Deficiencias en las modalidades de verificación en fase de construcción (montaje de puertas) y en las fases posteriores de mantenimiento. Falta de colaboración adecuada entre gestor de infraestructura y empresa ferroviaria en la evaluación de efectos aerodinámicos. El procedimiento de certificación de circulabilidad no contemplaba el análisis de los efectos aerodinámicos generados por la interacción del vehículo con la infraestructura y con otras tipologías de vehículos en condiciones más gravosas.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: ANSF): Que en la verificación de compatibilidad vehículo-infraestructura en líneas convencionales >200 km/h se realice también el análisis de los efectos aerodinámicos generados por la interacción del vehículo con la infraestructura y con otras tipologías de vehículos admitidos a circular, considerando las condiciones más gravosas detectables.",
+  "Recomendación 2 (destinatario: ANSF): Que se prevea que las empresas ferroviarias pongan a disposición las características de sus vehículos para pruebas de interacción en condiciones más gravosas; que los gestores de infraestructura faciliten información de sus redes necesaria para el análisis aerodinámico; y que los procedimientos de interfaz entre GI e IF incluyan dicho análisis.",
+  "Recomendación 3 (destinatario: ANSF): Que valore la oportunidad de proponer en sede internacional una integración a las especificaciones técnicas de interoperabilidad referida al análisis de los efectos aerodinámicos en líneas convencionales >200 km/h."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-07-20",
+ "titulo_erail": "Other event, 20-07-15, Line Firenze - Arezzo (Italy)",
+ "ubicacion_erail": "Line Firenze - Arezzo",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

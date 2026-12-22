@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10266-2021-353-statement-skive-personp-k-rsel-2-16-10-202",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10266 - 2021-353 Statement Skive personpåkørsel 2 (16-10-2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-353",
+ "titulo": "Atropello de persona en Skive (Dinamarca) el 16-10-2021",
+ "fecha_suceso": "2021-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Skive",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "415 metros al este del andén en la vía procedente de Højslev, bajo un puente"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El tren 5401, cuando frenaba para detenerse en el andén de Skive vía 2, golpeó a una persona que se encontraba junto a la vía bajo un puente, a 415 metros del andén. La velocidad era de unos 80 km/h y estaba oscuro; el maquinista no percibió inicialmente nada anormal. Tras inspeccionar la estación y solicitar la verificación del maquinista del tren cruzante 5408, se confirmó que se trataba de un atropello de persona con fallecimiento. Se presume que la víctima utilizaba la plataforma ferroviaria como atajo entre el centro de la ciudad y su domicilio.",
+ "causa_directa": "Una persona se encontraba en la plataforma ferroviaria bajo un puente, en zona sin acceso público, presumiblemente tomando un atajo, y fue atropellada por el tren 5401.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no considerarse que conducirían a recomendaciones de seguridad preventivas.",
+ "fecha": "2021-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.5612353,
+ "lng": 9.0259458,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skive",
+ "estacion": "Skive"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2007-323-5-tocovolgy-070308-290408-160508",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2007-323-5_Tocovolgy-070308 & 290408 & 160508.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-0323-5",
+ "titulo": "Colisión entre tren de viajeros y camión en paso a nivel entre las estaciones de Tócóvölgy y Balmazújváros",
+ "fecha_suceso": "2007-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tócóvölgy",
+  "provincia": null,
+  "pk": "41+26",
+  "linea": "Línea principal n.º 108 Debrecen – Füzesabony",
+  "texto": "Paso a nivel semafórico AS 41 entre las estaciones de Tócóvölgy y Balmazújváros"
+ },
+ "entidades": [
+  "MÁV Zrt",
+  "MÁV START Zrt"
+ ],
+ "resumen": "El 29 de agosto de 2007, el tren regional de viajeros n.º 6644 colisionó con un camión en un paso a nivel semafórico AS 41 situado entre las estaciones de Tócóvölgy y Balmazújváros, en la línea 108 Debrecen–Füzesabony. A pesar del frenado de emergencia, la cabina de control y un vagón descarrilaron y volcaron sobre su lateral. El maquinista y tres viajeros resultaron heridos leves. La vía quedó bloqueada y el tráfico ferroviario se suspendió temporalmente.",
+ "causa_directa": "Un vehículo de motor (camión) penetró en el paso a nivel durante la señal de prohibición de paso emitida por los semáforos AS 41 y colisionó con el tren de viajeros n.º 6644.",
+ "causas_sistemicas": "La configuración de la ingeniería de tráfico del paso a nivel es peligrosa: la señalización previa del paso a nivel es insuficiente (un único panel a 30 m), no hay carril separado para girar a la izquierda desde la carretera principal n.º 33 en dirección de salida de la ciudad, la visibilidad está limitada por el tráfico paralelo y la ausencia de señales de advertencia específicas para el giro al paso a nivel. Se han registrado múltiples accidentes recurrentes en este mismo cruce con vehículos que ignoran la señal de prohibición.",
+ "recomendaciones": [
+  "AM2008-0191-5-01: A la Autoridad Nacional de Transporte (NKH) — Reexaminar la configuración de la ingeniería de tráfico del paso a nivel AS 41 (pk 41+16) y del AS 47 (pk 47+72) entre las estaciones de Tócóvölgy y Balmazújváros, y valorar la necesidad de mejorar la protección técnica o instalar un sistema de regulación del tráfico dependiente del dispositivo de barreras.",
+  "A la Autoridad Nacional de Transporte (NKH) — Pintar marca vial amarilla discontinua para delimitar el área del paso a nivel e instalar espejo convexo en el entorno del dispositivo de señalización luminosa.",
+  "A MÁV Zrt — Conversión de las ópticas de los semáforos a tecnología LED (ya cumplido)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Durante la investigación se documentaron cuatro accidentes adicionales (marzo, abril, mayo y julio de 2008) en el mismo tramo con similares características, uno de ellos mortal.",
+ "fecha": "2007-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5293857,
+ "lng": 21.5884323,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tócóvölgy",
+ "estacion": "Tócóvölgy"
+}

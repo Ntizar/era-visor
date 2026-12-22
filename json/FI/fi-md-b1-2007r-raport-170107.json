@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-b1-2007r-raport-170107",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B1_2007R_Raport-170107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2007R",
+ "titulo": "Accidente en paso a nivel sin vigilancia con resultado de muerte en Närpiö, Finlandia",
+ "fecha_suceso": "2007-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrobotnia",
+  "pk": null,
+  "linea": "Seinäjoki–Kaskinen",
+  "texto": "Paso a nivel sin vigilancia de Kallmossvägen / Karlån en Närpiö"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Itella Oyj",
+  "Finlandia Posti",
+  "Centro de Gestión Ferroviaria"
+ ],
+ "resumen": "El 17 de enero de 2007 a las 10:50 un tren de mercancías con carga de madera en trayecto desde Seinäjoki a Kaskinen chocó con una furgoneta Opel Astra en un paso a nivel sin vigilancia en Närpiö. El conductor de la furgoneta falleció y el vehículo quedó destrozado más allá de toda reparación; la locomotora sufrió daños menores. El accidente se debió a que el conductor de la furgoneta no cedió el paso al tren que llegaba por la derecha, sin haber detectado el tren que se aproximaba.",
+ "causa_directa": "El conductor del furgón entró en el paso a nivel sin ceder el paso al tren que se aproximaba por la derecha. Es evidente que el conductor no miró en la dirección del tren que se aproximaba o no lo detectó.",
+ "causas_sistemicas": "La atención del conductor pudo verse dificultada por el conocimiento rutinario de la ruta (más de 20 años recorriendo la misma ruta), la sensación de prisa generada por personas que esperaban el correo, y la reciente pérdida de un familiar cercano. La velocidad máxima en la carretera (80 km/h) era excesiva para el paso a nivel. La visibilidad desde el sentido de circulación del coche hacia el del tren estaba limitada a unos 400 metros por la vegetación. El paso a nivel carecía de barrera.",
+ "recomendaciones": [
+  "[B1/07R/S224] Itella y demás entidades que realizan actividad de reparto pueden mejorar la seguridad planificando sus rutas de reparto evitando los pasos a nivel sin vigilancia.",
+  "[B1/07R/S225] Entre el correo a repartir podría colocarse una señal que advirtiera sobre el punto peligroso, lo que despertaría al repartidor al llegar al punto de la ruta detectado como peligroso.",
+  "[B1/07R/S226] En el navegador/dispositivo GPS del automóvil debería instalarse una advertencia sobre puntos peligrosos como los pasos a nivel.",
+  "[B1/07R/S227] La obligatoriedad de uso del cinturón de seguridad debe ampliarse para abarcar también a los conductores y pasajeros de los vehículos de reparto, independientemente del trayecto.",
+  "[S1/07R/S216] La velocidad máxima en la carretera debería ser, en el paso a nivel, como máximo de 50 km/h o incluso inferior en función del lugar."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-01-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

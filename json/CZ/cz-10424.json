@@ -1,0 +1,42 @@
+{
+ "id": "cz-10424",
+ "pais": "CZ",
+ "erail_id": "CZ-10424",
+ "md_es": "md-es/CZ/2023/CZ-10424 - Interim_Statement_Mnisek_u_Liberce_P2819.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren Os 6385 con un camión en el paso a nivel P2819 entre Mníšek u Liberce y Liberec",
+ "fecha_suceso": "2023-06-21",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Mníšek u Liberce",
+  "provincia": null,
+  "pk": "164,187",
+  "linea": "tramo entre las estaciones Mníšek u Liberce y Liberec",
+  "texto": "Paso a nivel ferroviario P2819, km 164,187, vía ferroviaria categoría estatal"
+ },
+ "entidades": [
+  "Správa železnic"
+ ],
+ "resumen": "El 21 de junio de 2023 a las 13:54 h, en la vía ferroviaria de categoría estatal, en el paso a nivel ferroviario P2819 situado en el km 164,187 entre las estaciones Mníšek u Liberce y Liberec, se produjo la colisión del tren regional de pasajeros Os 6385 con el remolque de un camión. La Inspección Ferroviaria checa está investigando las causas y circunstancias del suceso extraordinario. Hasta la fecha se ha realizado la inspección del lugar, mediciones de visibilidad, análisis del registro de funcionamiento de la instalación de seguridad del paso a nivel, ensayos periciales del material rodante y de la instalación de seguridad, así como declaraciones del maquinista, del conductor del camión y de testigos.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "ID del suceso: CZ-10424. El informe menciona también una referencia alternativa al paso a nivel como P3585 km 312,048 en la página 2, posiblemente un error tipográfico o referencia distinta.",
+ "fecha": "2023-06-21",
+ "titulo_erail": "Collision of the regional passenger train No. 6385 with a trailer of a lorry at the level\ncrossing No. P2819 between Mníšek u Liberce and Liberec stations",
+ "ubicacion_erail": "Open line between Mníšek u Liberce and Liberec, level crossing No. P2819",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.8325244,
+ "lng": 15.0653845,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mníšek u Liberce",
+ "estacion": "Mníšek u Liberce"
+}

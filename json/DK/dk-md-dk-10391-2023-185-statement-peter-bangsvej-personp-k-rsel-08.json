@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-dk-10391-2023-185-statement-peter-bangsvej-personp-k-rsel-08",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10391 - 2023-185 Statement Peter Bangsvej personpåkørsel (08-03-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-185",
+ "titulo": "Atropello de una persona en silla de ruedas eléctrica en la estación de cercanías de Peter Bangsvej",
+ "fecha_suceso": "2023-03-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Peter Bangsvej",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de cercanías de Peter Bangsvej, vía de la izquierda, andén junto al validador de tarjeta de viaje"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Una persona en silla de ruedas eléctrica se desplazó por encima del borde del andén de la estación de cercanías de Peter Bangsvej justo antes de que pasara el tren de cercanías 632237, que circulaba sin parar a unos 64 km/h. La persona fue atropellada y falleció como consecuencia del accidente. El bolso de la persona afectó involuntariamente al joystick de la silla de ruedas, poniéndola en marcha. La Comisión decidió no realizar investigaciones adicionales al no esperar recomendaciones de seguridad preventivas.",
+ "causa_directa": "El bolso de la persona fallecida afectó de forma involuntaria al joystick de la silla de ruedas, con lo que esta se puso en marcha y se desplazó por encima del borde del andén, cayendo justo delante del tren que circulaba sin parar.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar investigaciones adicionales conforme al artículo 83 de la Ley Ferroviaria, al considerar que no conducirían a recomendaciones de seguridad preventivas ni pondrían de manifiesto circunstancias de relevancia significativa para la seguridad ferroviaria.",
+ "fecha": "2023-03-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

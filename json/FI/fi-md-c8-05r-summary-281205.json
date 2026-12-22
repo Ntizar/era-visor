@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c8-05r-summary-281205",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C8-05R-Summary-281205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Desacoplamiento del dispositivo de tracción de locomotora y descarrilamiento de un vagón entre Ypykkävaara y Vartius, Finlandia",
+ "fecha_suceso": "2005-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Kontiomäki–Vartius",
+  "texto": "Tramo de línea entre Kontiomäki y Vartius, sector Ypykkävaara-Vartius"
+ },
+ "entidades": [],
+ "resumen": "El 28 de diciembre de 2005, en el tramo entre Kontiomäki y Vartius (sector Ypykkävaara-Vartius, Finlandia), se desacopló el dispositivo de tracción de una locomotora de un tren de mercancías, provocando el descarrilamiento del bogie trasero del tercer vagón. El incidente no causó lesiones personales pero dañó traviesas y los depósitos de combustible de las dos locomotoras quedaron perforados, derramándose combustible. La vía fue reparada al día siguiente. Los costes ascendieron a aproximadamente 108 000 euros.",
+ "causa_directa": "El desacoplamiento del dispositivo de tracción se debió al aflojamiento de los tornillos de retención del disco de sujeción del cuña del dispositivo de tracción, lo que provocó la caída del disco y la cuña y el consiguiente desacoplamiento de la locomotora.",
+ "causas_sistemicas": "Falta de verificación del apriete del disco de sujeción de la cuña del dispositivo de tracción en las instrucciones de mantenimiento de la locomotora Dr16.",
+ "recomendaciones": [
+  "La Junta de Investigación de Accidentes de Finlandia recomienda complementar las instrucciones de mantenimiento de la locomotora Dr16 con una verificación del apriete del disco de sujeción de la cuña del dispositivo de tracción."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

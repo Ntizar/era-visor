@@ -1,0 +1,48 @@
+{
+ "id": "fr-md-fr-09-12-2014-rapport-montauban-vf-all-g",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2014/FR 09.12.2014 Rapport_Montauban_VF-allégé.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2014-012",
+ "titulo": "Colisión entre un TER y un camión en el paso a nivel n.º 169 de Montauban (Tarn-et-Garonne)",
+ "fecha_suceso": "2014-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tarn-et-Garonne",
+  "pk": null,
+  "linea": "Bordeaux-Saint-Jean – Sète-Ville (línea ferroviaria 640000), servicio Agen – Toulouse-Matabiau",
+  "texto": "Paso a nivel n.º 169 sobre el chemin du Quart, municipio de Montauban"
+ },
+ "entidades": [
+  "SNCF",
+  "SNCF Réseau"
+ ],
+ "resumen": "El 9 de diciembre de 2014 a las 18:13, el TER n.º 871833 que realizaba el servicio Agen–Toulouse-Matabiau colisionó con un camión en el paso a nivel n.º 169 de Montauban, situado sobre el chemin du Quart. El camión había quedado inmovilizado tras el cruce de dos vehículos pesados en un paso a nivel de anchura reducida, lo que provocó la caída de las semibarreras y el impacto del tren contra el vehículo. Doce personas fueron atendidas en urgencias, ninguna hospitalizada.",
+ "causa_directa": "El cruce de dos camiones de gran tonelaje en el paso a nivel n.º 169, de anchura reducida, provocó la inmovilización del camión atropellado por el tren. El otro camión logró salir antes de la llegada del tren.",
+ "causas_sistemicas": "La circulación por el chemin du Quart de vehículos de más de 3,5 t pese a la prohibición reglamentaria. Deficiencias en la señalización (placas B13 mal ubicadas, suplementos «sauf riverains» ambiguos). La función de enlace («shunt») del chemin du Quart entre la RD 928 y la zona Albasud generaba tráfico pesado no autorizado.",
+ "recomendaciones": [
+  "R1 (Ville de Montauban): Repositionar conforme a la normativa la placa B13 en la entrada del chemin du Quart y completar la señalización vertical relativa a la prohibición de circulación de vehículos de más de 3,5 t procedentes del chemin de Chaubart, du Capperouge o de Bégué.",
+  "R2 (Ville de Montauban): Retirar los suplementos «sauf riverains» de las placas B13 del chemin du Quart y sustituirlos por «sauf véhicules autorisés». Poner en conformidad la orden de prohibición ad-hoc.",
+  "R3 (Ville de Montauban y SNCF Réseau): Impedir por cualquier medio adecuado el cruce del paso a nivel n.º 169 por vehículos pesados de más de 3,5 t, o bien ensanchar el paso a nivel n.º 169 y sus inmediaciones de 5 a 6 metros como mínimo.",
+  "Llamamiento a transportistas y conductores: importancia de una preparación rigurosa de los desplazamientos que identifique itinerarios adaptados a las características de los vehículos.",
+  "Invitación a SNCF: proporcionar a los organismos de formación profesional ilustraciones del comportamiento mecánico de las barreras de pasos a nivel tras un contacto con un vehículo pesado.",
+  "Invitación al promotor del proyecto Boulevard Urbain Oeste: continuar la realización del proyecto hasta el último tramo situado más al sur.",
+  "Invitación a SNCF Réseau: estimar con precisión el impacto en el tráfico del chemin du Quart de la futura LGV Bordeaux-Toulouse y sus acondicionamientos viales conexos.",
+  "Invitación a la Ville de Montauban: poner en conformidad la señalización respecto a la velocidad máxima autorizada en el chemin du Quart.",
+  "Invitación a SNCF: proceder con la Ville de Montauban a un diagnóstico de seguridad completo del paso a nivel con datos de tráfico actualizados y velocidad máxima conforme al decreto vigente (70 km/h)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-12-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

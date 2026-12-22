@@ -1,0 +1,43 @@
+{
+ "id": "pt-618",
+ "pais": "PT",
+ "erail_id": "PT-618",
+ "md_es": "md-es/PT/2008/L Oeste-12062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros nº 901 y quadriciclo en paso a nivel PK 69,446 entre Torres Vedras y Ramalhal",
+ "fecha_suceso": "2008-06-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Torres Vedras",
+  "provincia": null,
+  "pk": "69,446",
+  "linea": "Línea del Oeste",
+  "texto": "Paso a Nivel de Tipo D, PK 69,446, entre las estaciones de Torres Vedras y Ramalhal, cerca de la población de Ameal – Torres Vedras, zona rural"
+ },
+ "entidades": [
+  "REFER",
+  "CP (Comboios de Portugal)"
+ ],
+ "resumen": "El 12 de junio de 2008 a las 20H15, un quadriciclo colisionó con el tren interregional nº 901 en un paso a nivel de Tipo D situado en el PK 69,446 de la Línea del Oeste, entre Torres Vedras y Ramalhal. El quadriciclo entró indebidamente en el paso a nivel por el lado derecho, inmovilizándose sobre la vía, haciendo inevitable el impacto pese al uso de la bocina y la frenada de emergencia del maquinista. El tren circulaba a 70,5 km/h, velocidad inferior a la máxima permitida. Del accidente resultó la muerte de uno de los ocupantes del quadriciclo y heridas graves en el otro. No hubo heridos entre pasajeros ni tripulación del tren.",
+ "causa_directa": "El quadriciclo entró indebidamente en el paso a nivel cuando el tren se aproximaba, terminando inmovilizado sobre él, habiendo sido inevitable el impacto pese a los esfuerzos del maquinista.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2008-06-12",
+ "titulo_erail": "Level crossing accident, 12/06/2008, Linha do Oeste - LC Type D - Pk 69,446 (Portugal)",
+ "ubicacion_erail": "Linha do Oeste - LC Type D - Pk 69,446",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.0926884,
+ "lng": -9.254321,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Torres Vedras",
+ "estacion": "Torres Vedras"
+}

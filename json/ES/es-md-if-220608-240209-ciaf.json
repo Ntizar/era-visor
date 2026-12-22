@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-220608-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-220608-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0024/2008",
+ "titulo": "Arrollamiento de una persona en el P.K. 149,950 de la línea 200 Madrid-Barcelona, Tamarite–Almacelles (Huesca)",
+ "fecha_suceso": "2008-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Huesca",
+  "pk": "149,950",
+  "linea": "200 Madrid-Barcelona",
+  "texto": "Trayecto Tamarite–Almacelles, vía única con bloqueo automático y CTC, alineación recta, junto al centro de ocio Imperial Drink"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 22 de junio de 2008 a las 05:25 h, el tren de viajeros de Larga Distancia 11930 de Renfe Operadora, formado por la locomotora 252041 y 10 vehículos, arrolló a una mujer de 16 años que se encontraba en la vía en el P.K. 149,950 de la línea 200 Madrid-Barcelona, entre las estaciones de Tamarite y Almacelles (provincia de Huesca). La víctima resultó cadáver. El punto del suceso coincide con un centro de ocio denominado Imperial Drink, situado a unos 8 metros del carril más próximo, separando la vía de la carretera N-240. La circulación quedó interrumpida durante 2 horas y 13 minutos.",
+ "causa_directa": "El accidente tuvo su origen en la ocupación por la víctima del gálibo de la vía al paso del tren 11930. Es probable que la iluminación del centro de ocio y el ruido de los coches y la música impidieran que la víctima se percatara del acercamiento del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

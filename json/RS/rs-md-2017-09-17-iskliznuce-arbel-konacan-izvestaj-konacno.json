@@ -1,0 +1,49 @@
+{
+ "id": "rs-md-2017-09-17-iskliznuce-arbel-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-09-17_Iskliznuce Arbel_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-04/17",
+ "titulo": "Descarrilamiento de una composición de maniobras empujada entre el ramal K1 y la estación Rakovica (Belgrado)",
+ "fecha_suceso": "2017-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rakovica",
+  "provincia": null,
+  "pk": null,
+  "linea": "E70/E85: (Belgrado) - Rakovica - Jajinci - Mala Krsna - Velika Plana",
+  "texto": "Vía abierta entre el ramal «K1» y la estación de Rakovica"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Kargo a.d.",
+  "Železnice Srbije a.d.",
+  "Empresa Pública «EPS», sucursal TENT"
+ ],
+ "resumen": "El 17.09.2017 a las 08:45 se descarriló una composición de maniobras empujada en la línea principal E70/E85 entre el ramal K1 y la estación de Rakovica (Belgrado). El descarrilamiento se produjo inmediatamente después del arranque, al empujar vehículos vacíos de la serie Faboo tipo Arbel sobre un tramo con vía flexible por encima de los límites de explotación. Previamente, el 16.09.2017 ya había ocurrido un primer descarrilamiento en el mismo lugar. Tras sustituir la locomotora, no se entregó al maquinista el formulario S-52 con las condiciones especiales de seguridad que prohibían el empuje.",
+ "causa_directa": "La combinación de la flexibilidad de la vía por encima de los límites de explotación, los parámetros desfavorables de la construcción de los vehículos de la serie Faboo críticos para la circulación por vía flexible, y el empuje de la composición de vehículos vacíos a baja velocidad crearon las condiciones para el ascenso de la rueda sobre el carril y el descarrilamiento.",
+ "causas_sistemicas": "La especificación técnica de reparación mayor de los vehículos Faboo tipo Arbel no prevé una comprobación suficientemente detallada de los dispositivos de tracción-compresión entre elementos permanentemente acoplados. Al maquinista no se le entregaron las condiciones especiales de seguridad que incluían la prohibición de empuje tras la sustitución de locomotora. Se dio orden operativa de empujar la composición pese a la prohibición vigente. No se adoptaron medidas urgentes para eliminar errores de tipo «C» identificados en mediciones de la vía según la Instrucción 339.",
+ "recomendaciones": [
+  "BP_15/18 – Dirección de Ferrocarriles: verificar los permisos de uso de vehículos tipo Arbel serie Faboo e incluir condiciones especiales de uso con prohibición de empuje y transporte como envío especial.",
+  "BP_16/18 – Dirección de Ferrocarriles: actuar conforme al art. 22 de la Ley de Interoperabilidad al emitir permisos de uso para nuevos vehículos bajo permiso de tipo ya emitido, evitando concesión a vehículos no conformes con normativa técnica vigente.",
+  "BP_17/18 – Dirección de Ferrocarriles: ejercer supervisión sobre el certificado de seguridad de IŽS a.d. por falta de medidas para eliminar errores de tipo «C» en la vía y adoptar medidas conforme al art. 15 de la Ley de Seguridad Ferroviaria.",
+  "BP_18/18 – Dirección de Ferrocarriles: revisar el Reglamento sobre Condiciones Técnicas y Mantenimiento de la Superestructura e incluir parámetros límite del estado geométrico de la vía (torsión), basándose en SRPS EN 13848-5 y SRPS EN 13848-6, y definir obligación de medir la vía con vagones de medición.",
+  "BP_19/18 – Ministerio de Construcción, Transporte e Infraestructura, Sector de Inspección: realizar verificación extraordinaria del estado de la infraestructura en la línea E70/E85 entre Nudo «K1» y estación de Rakovica y adoptar medidas si es necesario.",
+  "BP_20/18 – IŽS a.d.: revisar razones por las que no se eliminan errores de tipo «C» detectados con vagones de medición, establecer coordinación entre servicios y adoptar medidas eficaces para eliminar deficiencias de seguridad.",
+  "BP_21/18 – Empresa Pública «EPS», sucursal TENT: exigir a proveedores en futuras adquisiciones la entrega de vehículos conformes con la normativa técnica actual.",
+  "BP_22/18 – Empresa Pública «EPS», sucursal TENT: revisar y completar instrucciones de mantenimiento de dispositivos de tracción y amortiguación entre unidades del vehículo tipo Arbel serie Faboo, prescribiendo control de elementos elásticos de barra de tracción y topes menores, con listas de medición y control."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

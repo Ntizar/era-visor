@@ -1,0 +1,46 @@
+{
+ "id": "no-md-fla-bergensbanen-061106",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Fla Bergensbanen-061106.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2008/01",
+ "titulo": "Descarrilamiento del tren nocturno 605 Oslo–Bergen por desprendimiento de rocas en túnel Nøbb, línea de Bergen",
+ "fecha_suceso": "2006-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Flå",
+  "provincia": null,
+  "pk": "166,97",
+  "linea": "Bergensbanen",
+  "texto": "Boca oeste del túnel Nøbb entre las estaciones Flå y Bergheim, dirección a Bergheim"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El tren nocturno 605 de NSB AS con destino Bergen, transportando 221 pasajeros y 3 miembros de tripulación, embistió un bloque de roca de unos 10 m³ desprendido de la excavación en la ladera oeste del túnel Nøbb, descarrilando a unas 80 km/h. La locomotora y los tres primeros coches cama acabaron en el lecho de un arroyo junto al río Hallingdalselva, en un lugar de difícil acceso. Nadie resultó gravemente herido. La evacuación de los pasajeros se realizó con ayuda del personal militar que viajaba en el tren y autobuses, finalizando entre las 0830 y las 0900.",
+ "causa_directa": "El tren embistió un gran bloque de roca (8-10 m³) desprendido de la excavación en la ladera oeste del túnel Nøbb, probablemente desprendido por una combinación de ciclos de congelación-deshielo, acción del agua helada y raíces/humus en las fracturas de la roca.",
+ "causas_sistemicas": "El intervalo de inspección de cortes y excavaciones en laderas de túneles se amplió de 12 a 24 meses sin base clara. El túnel Nøbb se había clasificado como objeto de muy bajo riesgo de desprendimientos pese a que se habían producido desprendimientos recientes en lugares no considerados propensos. Faltaba documentación adecuada del trabajo de inspección, limpieza y seguimiento de la sección.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2008/01T: Al Organismo Ferroviario del Estado (Statens jernbanetilsyn) que aconseje a Jernbaneverket evaluar la conveniencia de rutinas de revisión, inspección y seguimiento de túneles, excavaciones en laderas y cortes, así como requisitos de competencia y posible uso de competencia especializada.",
+  "Recomendación JB n.º 2008/02T: Al Organismo Ferroviario del Estado (Statens jernbanetilsyn) que aconseje a todos los operadores ferroviarios evaluar el aseguramiento/fijación del equipo de comunicación, herramientas y otro equipo auxiliar en cabina de conducción y sala de máquinas para garantizar vías de escape libres y la seguridad del maquinista."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.4321488,
+ "lng": 9.4734287,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Flå",
+ "estacion": "Flå"
+}

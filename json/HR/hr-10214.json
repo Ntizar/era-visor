@@ -1,0 +1,38 @@
+{
+ "id": "hr-10214",
+ "pais": "HR",
+ "erail_id": "HR-10214",
+ "md_es": "md-es/HR/2022/HR-10214- interim statement_2022-03-28.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/5-19",
+ "titulo": "Colisión de tren de viajeros contra trabajador de infraestructura entre las estaciones de Novska y Okučani, Croacia",
+ "fecha_suceso": "2022-03-28",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Sisak-Moslavina",
+  "pk": "294+100",
+  "linea": "M104 (Novska — Vinkovci — Tovarnik — frontera estatal)",
+  "texto": "PK 294+100, vía izquierda, tramo entre las estaciones Novska y Okučani, sentido Okučani — parada Rajić"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ putnički prijevoz d.o.o."
+ ],
+ "resumen": "El 28 de marzo de 2022 a las 10:31, en la línea M104 en el PK 294+100 entre las estaciones Novska y Okučani, el tren de viajeros número 2011 (trayecto Zagreb Glavni kolodvor — Vinkovci) colisionó contra un guardavía-patrullero de HŽ Infrastruktura que realizaba la inspección de la vía izquierda en el tramo Okučani — parada Rajić. El trabajador falleció a causa de la colisión. La investigación fue incoada por la AIN al considerarse que se había puesto en peligro la seguridad del sistema ferroviario.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Declaración preliminar publicada el 28 de marzo de 2023. Informe final previsto para mayo de 2023. Investigación en fase de borrador del informe final.",
+ "fecha": "2022-03-28",
+ "titulo_erail": "Accident to persons caused by RS in motion, 28-03-22, between stations Novska and Okucani",
+ "ubicacion_erail": "Between stations Novska and Okucani",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

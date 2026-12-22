@@ -1,0 +1,48 @@
+{
+ "id": "uk-5772",
+ "pais": "GB",
+ "erail_id": "UK-5772",
+ "md_es": "md-es/UK/2018/UK 01.09.2018 R062019_190710_Finchley_Road.md",
+ "modelo": "qwen4-max",
+ "expediente": "06/2019",
+ "titulo": "Tren circulando con las puertas abiertas en la línea Jubilee entre Finchley Road y West Hampstead, Londres",
+ "fecha_suceso": "2018-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Finchley Road",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Jubilee",
+  "texto": "Tramo en superficie de unos 600 metros entre las estaciones Finchley Road y West Hampstead, noroeste de Londres"
+ },
+ "entidades": [
+  "London Underground",
+  "Transport for London"
+ ],
+ "resumen": "Poco después de las 09:00 horas del sábado 1 de septiembre de 2018, un tren de la línea Jubilee de London Underground circuló entre las estaciones Finchley Road y West Hampstead con las puertas abiertas en diez accesos para pasajeros. El tren, que operaba en modo de conducción automática (ATO) y llevaba unos 30 pasajeros, alcanzó una velocidad máxima de 62 km/h durante los 56 segundos de trayecto. Al detenerse en Finchley Road algunas puertas se abrieron sin orden del operador y este no podía ni abrirlas ni cerrarlas desde sus mandos; mientras atendía la avería accionó un conmutador que anuló el circuito de enclavamiento de puertas y salió de la estación sin percatarse de que varias puertas seguían abiertas. Nadie cayó del tren y no se registraron heridos ni daños.",
+ "causa_directa": "El operador de tren accionó un conmutador que anuló el circuito de enclavamiento de puertas destinado a impedir la partida con puertas abiertas y no comprobó que algunas puertas permanecían abiertas al salir de Finchley Road. La apertura incontrolada de las puertas se debió probablemente a una sobrecarga del sistema de control por múltiples mensajes de avería de otros equipos del tren, que provocó el reinicio de los controladores y su paso al modo de pasajero predeterminado.",
+ "causas_sistemicas": "El tipo de tren implicado permitía circular con el circuito de enclavamiento de puertas anulado sin emitir advertencia acústica al operador, contrariamente a las normas de London Underground y a diferencia de otros trenes. Posiblemente la formación de los operadores no les preparaba adecuadamente para gestionar aumentos repentinos de carga de trabajo al atender averías bajo presión de tiempo en trenes en modo automático. Las acciones del operador pudieron estar influidas por el aumento súbito de carga de trabajo, fatiga por su patrón de sueño y niveles bajos de glucosa en sangre tras un periodo prolongado sin comer. También se detectaron botones locales de apertura de puertas defectuosos y falta de registro de determinados estados del sistema de control.",
+ "recomendaciones": [
+  "Mejorar los sistemas de control de puertas de los trenes de la línea Jubilee (London Underground).",
+  "Mejorar la formación de los operadores de tren para responder correctamente ante aumentos repentinos de carga de trabajo cuando operan trenes en modo automático (London Underground).",
+  "Aumentar la concienciación de los operadores de tren sobre los efectos adversos para la seguridad de un sueño insuficiente y de patrones alimentarios inadecuados (London Underground).",
+  "Mejorar la gestión de las averías de los trenes (London Underground)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La investigación identificó además tres puntos de aprendizaje: destacar en formación, normas y procedimientos las implicaciones de seguridad de operar conmutadores sellados; priorizar la comprobación cuidadosa del conmutador correcto frente a la puntualidad al rectificar averías técnicas; y la importancia de que el personal gestione su equilibrio entre trabajo y vida personal para no afectar al rendimiento en seguridad.",
+ "fecha": "2018-09-01",
+ "titulo_erail": "Other event, 01-09-18, Finchley Road (United Kingdom)",
+ "ubicacion_erail": "Finchley Road",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5472622,
+ "lng": -0.180773,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Finchley Road",
+ "estacion": "Finchley Road"
+}

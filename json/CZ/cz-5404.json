@@ -1,0 +1,47 @@
+{
+ "id": "cz-5404",
+ "pais": "CZ",
+ "erail_id": "CZ-5404",
+ "md_es": "md-es/CZ/2017/CZ 08.08.2017 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2725/2017/DI",
+ "titulo": "Descarrilamiento de dos vehículos ferroviarios de tracción durante maniobras en la estación de Bohumín (distrito Bohumín-Vrbice)",
+ "fecha_suceso": "2017-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bohumín",
+  "provincia": null,
+  "pk": "273,159",
+  "linea": "n.º 780 00 «Bohumín – Prosenice»",
+  "texto": "desvío n.º 606, distrito Bohumín-Vrbice, vía ferroviaria categoría nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "ČD Cargo, a. s.",
+  "TSL Silesia, Sp. z o. o."
+ ],
+ "resumen": "El 8 de agosto de 2017 a las 0:56 h se produjo el descarrilamiento de dos vehículos ferroviarios de tracción durante una maniobra en la estación de Bohumín (distrito Bohumín-Vrbice), en el desvío n.º 606 de la línea n.º 780 00. El tren de maniobras provenía del tren Pn 49259 y circulaba desde la señal principal Lc98a. No hubo daños personales; el daño material ascendió a 267 584 Kč. La causa inmediata fue la pérdida de la fuerza vertical de rueda en el bogie delantero del vehículo Eas107.13 debida a una carga mal distribuida y defectos geométricos de la vía en el desvío.",
+ "causa_directa": "Pérdida de la fuerza vertical de rueda de la rueda izquierda del eje 1.º del bogie delantero del vehículo ferroviario de tracción CZ-ČDC 31 54 5958 849-9 Eas107.13 como consecuencia de una carga mal distribuida y de defectos en los parámetros geométricos de la vía en el desvío n.º 606 de la estación de Bohumín.",
+ "causas_sistemicas": "Distribución desigual de la carga a lo largo de toda la superficie de carga del vehículo Eas107.13, superando la relación máxima admisible de masa entre ruedas izquierdas y derechas. Defectos en la elevación de la vía PK y en la variación del nivel transversal (ZK) en el desvío n.º 606 por no realización de un ajuste de calidad de la posición en altura de la vía tras los trabajos de mantenimiento. El método elegido para la carga de concentrado en polvo de mineral de hierro sobre la superficie de carga de cajas de vehículos de la serie Eas no permitía comprobar la distribución uniforme de la mercancía ni durante ni después de la carga.",
+ "recomendaciones": [
+  "Al Drážní úřad (Autoridad Ferroviaria): determinar mediante procedimientos tecnológicos qué trabajos de mantenimiento requieren un ajuste de calidad de la alineación y posición en altura de la vía (mediante línea de máquinas o apisonadora automática) para garantizar la estabilidad de la vía, especialmente en desvíos y vía soldada continua, e incorporarlos a los procedimientos del gestor de la vía SŽDC; influir asimismo en demás gestores de vías para que adopten medidas análogas.",
+  "Al Drážní úřad (Autoridad Ferroviaria): reevaluar los procedimientos de los operadores ferroviarios en la inspección del material rodante antes de su incorporación al tren, de modo que las personas cualificadas puedan detectar carga o aseguramiento incorrecto dentro de la caja del vehículo de paredes altas mediante construcciones, instalaciones técnicas o herramientas (plataformas, rampas, espejos telescópicos), para poder aplicar la Directiva de carga UIC y rechazar envíos que no la cumplan."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-08-08",
+ "titulo_erail": "Train derailment, 08-08-17, Bohumín-Vrbice station (Czech Republic)",
+ "ubicacion_erail": "Bohumín-Vrbice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9007686,
+ "lng": 18.3595735,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bohumín",
+ "estacion": "Bohumín"
+}

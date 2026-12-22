@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-270207-200607-dgf-el-carri-n",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-270207-200607-DGF_El Carrión.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "014/2007",
+ "titulo": "Arrollamiento de dos personas al final del andén del apeadero de El Carrión, línea Santander-Palencia (Palencia)",
+ "fecha_suceso": "2007-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Carrión",
+  "provincia": "Palencia",
+  "pk": "310,550",
+  "linea": "Santander-Palencia",
+  "texto": "Final del andén del apeadero de El Carrión, en zona urbana de Monzón de Campos, trazo recto, vía única con bloqueo telefónico, junto a paso a nivel de clase C"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El tren de Larga Distancia nº61 de Renfe Operadora, compuesto por la locomotora 269406 y 11 vehículos, arrolló a dos personas que se encontraban al final del andén del apeadero de El Carrión, en el pk 310,550 de la línea Santander-Palencia. Ambas víctimas fallecieron: un hombre de 77 años y una mujer de 75. Según testigos, el hombre inició una carrera introduciéndose en la caja de la vía mientras la mujer corría detrás de él para auxiliarle. El tren circulaba a 119 km/h, por debajo de la velocidad máxima permitida de 120 km/h, y el maquinista dio resultado negativo en la prueba de alcoholemia.",
+ "causa_directa": "Invasión del gálibo de vía por las víctimas al paso del tren nº61. El marido tropezó al subir la rampa de acceso al andén y se colocó de bruces sobre el carril derecho de la vía, mientras la esposa se apresuró a sacarle sin percatarse de la llegada del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Fomentar campañas de sensibilización destinadas a la ciudadanía para concienciar del peligro que supone cruzar o transitar por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

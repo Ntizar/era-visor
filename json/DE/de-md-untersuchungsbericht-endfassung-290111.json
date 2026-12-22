@@ -1,0 +1,42 @@
+{
+ "id": "de-md-untersuchungsbericht-endfassung-290111",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht_Endfassung-290111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre tren de mercancías DGS 69192 y tren de pasajeros DPN 80876 en el cambio de vía Hordorf",
+ "fecha_suceso": "2011-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hordorf",
+  "provincia": null,
+  "pk": "42,702",
+  "linea": "Magdeburg Hbf – Halberstadt (tramo n.º 6404)",
+  "texto": "Cambio de vía Hordorf, pk 42,702, tramo de vía única"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Verkehrsbetriebe Peine-Salzgitter (VPS)",
+  "Veolia Verkehr Sachsen-Anhalt GmbH"
+ ],
+ "resumen": "El 29 de enero de 2011 sobre las 22:28 h se produjo una colisión frontal en el cambio de vía Hordorf entre el tren de mercancías DGS 69192, que circulaba en dirección a Oschersleben, y el tren de pasajeros DPN 80876, que circulaba en dirección a Halberstadt, en un tramo de vía única. El tren de mercancías, con dos horas de retraso, atravesó las señales en posición de parada («Esperar parada» y «Parada») y forzó el aguja del desvío 1, colisionando con el tren de pasajeros que fue empujado y descarrilado por completo. Diez personas resultaron heridas mortales y veintitrés heridas, algunas graves.",
+ "causa_directa": "El maquinista del tren de mercancías DGS 69192 atravesó las señales Vb («Esperar parada») y B («Parada») en posición de parada, entrando en un tramo de vía ocupado y colisionando con el tren de pasajeros DPN 80876. Se atribuye a un error humano del maquinista.",
+ "causas_sistemicas": "La línea no disponía de sistemas de control de trenes (PZB) que pudieran detener automáticamente el tren ante un paso por alto no autorizado de señales en posición de parada. En Alemania se producen de media 33 pasos por alto no autorizados de señales «Parada» al mes en líneas sin equipamiento técnico de protección.",
+ "recomendaciones": [
+  "Adaptación de todas las líneas con control de trenes que permita la detención automática del tren en caso de paso por alto no autorizado de una señal que muestra «Parada» y que impida automáticamente un arranque no autorizado contra señales «Parada». Destinatario: empresas de infraestructura ferroviaria.",
+  "Hasta la adaptación de las líneas con control de trenes, adoptar medidas adicionales adecuadas para reducir la probabilidad de ocurrencia y/o la magnitud de las consecuencias de un paso por alto no autorizado de una señal «Parada». Destinatario: empresas de infraestructura ferroviaria y/o empresas de transporte ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

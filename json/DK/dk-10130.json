@@ -1,0 +1,43 @@
+{
+ "id": "dk-10130",
+ "pais": "DK",
+ "erail_id": "DK-10130",
+ "md_es": "md-es/DK/2017/DK-10130 - Skodsborg og Klampenborg (14.11.2017)_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ2017 46",
+ "titulo": "Tren regional colisionó con una excavadora entre Skodsborg y Klampenborg (Dinamarca)",
+ "fecha_suceso": "2017-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Skodsborg-Klampenborg",
+  "provincia": null,
+  "pk": "16,2",
+  "linea": "Kystbanen (Línea de la Costa), tramo Helsingør–Østerport",
+  "texto": "Tramo entre las estaciones de Skodsborg y Klampenborg, vía derecha, pk 16,2"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB",
+  "LM-Group",
+  "Transdev"
+ ],
+ "resumen": "El 14.11.2017 a las 07:43, el tren regional ØR 2026 (con unos 500 pasajeros) colisionó con una excavadora en el pk 16,2 entre Skodsborg y Klampenborg, en la Kystbanen. La excavadora había salido a la vía para cruzar un puente junto a un pequeño sendero sin que se hubiera establecido correctamente un bloqueo de vía. El conductor de la excavadora resultó herido leve tras saltar del vehículo; varios pasajeros fueron trasladados al hospital por latigazo cervical. La excavadora quedó destruida y hubo daños extensos en la unidad de tren y en la infraestructura.",
+ "causa_directa": "El jefe de estación se equivocó respecto a qué vía debía bloquearse, y ni el jefe de estación ni el responsable de trabajo SR cumplieron las normas sobre bloqueos de vía de corta duración (cobertura, comunicaciones). Formal y realmente no se trataba de un bloqueo de vía, a pesar de que la vía se hizo intransitable, y las barreras de seguridad quedaron fuera de servicio.",
+ "causas_sistemicas": "Existía la costumbre generalizada de incumplir las normas de seguridad en los bloqueos de vía cortos, posiblemente agravada por el estado técnico del sistema de bloqueo de línea en la Línea de la Costa. La dirección de seguridad de Banedanmark y su sistema de gestión de seguridad no detectaron ni intervinieron frente a estas prácticas, pese a dos sucesos anteriores similares (colisión en Køge-Herfølge 2015 y casi colisión en Esbjerg-Tjæreborg 2016).",
+ "recomendaciones": [
+  "DK-2018 R 6: Que Trafik-, Bygge- og Boligstyrelsen garantice que Banedanmark supervise los bloqueos de vía —en especial los de corta duración— con el fin de comprobar que las normas de seguridad sean cumplidas tanto por los directores de trabajo SR como por los jefes de estación, responsables de guardia y responsables de explotación tráfico, incluyendo la garantía de que la consideración de la circulación de trenes y la priorización del trabajo de los contratistas no conlleve en ningún momento el incumplimiento de las normas de seguridad.",
+  "DK-2018 R 7: Que Trafik-, Bygge- og Boligstyrelsen garantice que Banedanmark evalúe si las disposiciones de SR sobre interrupciones cortas de vía deben modificarse, de modo que no se permitan cuando la vía se vuelva impracticable (p. ej. cuando excavadoras deban entrar en la vía transitoriamente), y que las normas sobre interrupciones cortas de vía no puedan utilizarse en vías sin aislamiento de vía (SR Anexo 8) sin establecimiento de barreras complementarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-14",
+ "titulo_erail": "Train derailment, 14/11/2017, Skodsborg-Klampenborg, Denmark",
+ "ubicacion_erail": "Skodsborg-Klampenborg",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

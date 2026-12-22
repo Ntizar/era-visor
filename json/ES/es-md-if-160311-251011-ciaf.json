@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-160311-251011-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-160311-251011-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2011",
+ "titulo": "Colisión y descarrilamiento del tren de cercanías 25267 por desprendimiento de rocas entre Olesa de Montserrat y Vacarisses Torreblanca (Barcelona)",
+ "fecha_suceso": "2011-03-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Barcelona",
+  "pk": "323+320",
+  "linea": "220 Lleida Pirineus – L'Hospitalet de Llobregat",
+  "texto": "Plena vía, PK 323+320, entre los apeaderos de Olesa de Montserrat y Vacarisses Torreblanca, tramo S. Vicenç de Castellet–Terrassa, vía impar, municipio de Olesa de Montserrat"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de marzo de 2011 a las 20:19 h, el tren de viajeros de cercanías 25267 de Renfe Operadora, procedente de Martorell con destino Manresa, colisionó con tierras y rocas procedentes de un desprendimiento en el talud derecho, situadas en el gálibo de la vía en el PK 323+320 de la línea 220. La colisión provocó el descarrilamiento de todos los ejes de la UT de cabeza, invadiendo parte del material la vía par. Resultaron heridos leves el maquinista y diez viajeros. Se interceptaron ambas vías generales y se suspendió la circulación entre Terrassa y Manresa durante casi tres días.",
+ "causa_directa": "Colisión del tren 25267 con obstáculos –tierras y rocas– existentes en el gálibo de la vía, procedentes de un desprendimiento ocurrido en el talud derecho en el sentido de la marcha, destacando una roca de aproximadamente 27 metros cúbicos.",
+ "causas_sistemicas": "Precipitaciones de consideración en los días precedentes al accidente en la zona. La trinchera presentaba taludes casi verticales de hasta 10 metros de altura sin mallas de contención, con formación de rocas graníticas rodeadas de areniscas fácilmente erosionables por agentes meteorológicos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Consideradas adecuadas las medidas adoptadas por Adif (plan de tratamiento de explanaciones, consolidación de taludes, instalación de malla antidesprendimientos), no se establecen recomendaciones.",
+ "fecha": "2011-03-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

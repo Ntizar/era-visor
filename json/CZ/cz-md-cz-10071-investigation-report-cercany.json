@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-cz-10071-investigation-report-cercany",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2021/CZ-10071 - Investigation_report_Cercany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1694/2021/DI",
+ "titulo": "Colisión de una maniobra con el tren de pasajeros regional estacionado Os 9010 en la estación de Čerčany",
+ "fecha_suceso": "2021-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Čerčany",
+  "provincia": null,
+  "pk": "143,756",
+  "linea": null,
+  "texto": "Vía de estación 5c, pk 143,756 (lugar de la colisión); señal de enclavamiento Se12, pk 143,882 (lugar de la circulación no autorizada)"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de junio de 2021, a las 10:10 h, una maniobra de maniobras operada por ČD Cargo circuló indebidamente más allá de la señal de enclavamiento Se12 que indicaba «Prohibido el paso» y colisionó con el tren de pasajeros regional estacionado Os 9010 en la vía de estación 5c de la estación de Čerčany. El jefe de la cuadrilla de maniobras no respetó la indicación de la señal, y la maniobra no adaptó su velocidad a las condiciones de visibilidad limitada al circular por una curva con vagones estacionados en la vía contigua. El resultado fue 1 herido y daños por un importe total de 3 513 980 Kč.",
+ "causa_directa": "No respeto de la indicación «Prohibido el paso» de la señal de enclavamiento Se12 por parte del jefe de la cuadrilla de maniobras al frente de la maniobra. La continuación del proceso accidentógeno (colisión) se debió a la no adaptación de la velocidad de la maniobra a las condiciones de circulación según las condiciones de visibilidad al circular por una curva con visibilidad limitada causada por los vagones estacionados en la vía contigua.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Ministerio de Transportes: garantizar la modificación del decreto n.º 173/1995 Sb. para que las reglas sobre conducción de locomotoras individuales y conectadas (activas) sean cumplibles en la práctica, sencillas y unívocas; definir normas para la maniobra de locomotoras conectadas, para casos sin mejor visibilidad posible, límites superiores de velocidad según posición del maquinista, y modificar la definición de circulación según condiciones de visibilidad al menos para maniobra por empuje.",
+  "A la Autoridad Ferroviaria (ANS): exigir a todos los transportistas ferroviarios una normativa interna de referencia que haga las instrucciones para conducción de locomotoras individuales y conectadas cumplibles, sencillas y unívocas; hasta la modificación del decreto n.º 173/1995 Sb., definir reglas para el caso en que no sea posible conducir desde la posición con mejor visibilidad.",
+  "A la Autoridad Ferroviaria (ANS): exigir a todos los gestores de infraestructura ferroviaria una normativa interna de referencia que establezca los límites superiores de velocidad durante la maniobra en función de la posición del maquinista desde la que se controla la circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-06-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8507288,
+ "lng": 14.7019209,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čerčany",
+ "estacion": "Čerčany"
+}

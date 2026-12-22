@@ -1,0 +1,39 @@
+{
+ "id": "fr-503",
+ "pais": "FR",
+ "erail_id": "FR-503",
+ "md_es": "md-es/FR/2008/Summary_02062008_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Autobús de escolares embestido por tren Regional Express en paso a nivel n.º 68 en Allinges (Alta Saboya)",
+ "fecha_suceso": "2008-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Alta Saboya",
+  "pk": null,
+  "linea": "Evian–Annemasse",
+  "texto": "Paso a nivel n.º 68 de la línea férrea entre Evian y Annemasse y la RD 233 que conecta Allinges con la RD 1005, cerca de la localidad de Allinges, a orillas del lago de Ginebra"
+ },
+ "entidades": [],
+ "resumen": "Un autobús que transportaba escolares fue embestido por un tren Regional Express en el paso a nivel n.º 68 de la línea Evian–Annemasse, cerca de Allinges (Alta Saboya), aproximadamente a las 13:55 h del 2 de junio de 2008. El accidente se debió a que el autobús se había detenido en el paso a nivel con la parte trasera invadiendo la vía férrea. Se produjeron 7 fallecidos y 33 heridos, todos pasajeros del autobús. La causa principal fue la detención del autobús sobre la vía, posiblemente por una combinación de problemas mecánicos y factores humanos del conductor.",
+ "causa_directa": "El autobús se había detenido en el paso a nivel con la parte trasera invadiendo la calzada de la vía férrea. Posiblemente se debió a una combinación de problemas mecánicos (inyección, caja de cambios) y factores humanos (pánico del conductor, mala conducción).",
+ "causas_sistemicas": "La difícil geometría del cruce obligaba a los vehículos pesados a circular muy despacio, lo que alargaba el tiempo de cruce del paso a nivel. El estrecho margen de seguridad del intervalo entre la anunciación del tren y el cierre de las barreras no contemplaba el tiempo real que emplean los vehículos pesados en cruzar. El estado mecánico del autobús y la falta de experiencia del conductor en este vehículo también pudieron desempeñar un papel.",
+ "recomendaciones": [
+  "R1 (Departamento de Transportes, Carreteras y su Equipamiento - Sétra): Especificar las acciones a adoptar cuando durante las revisiones de seguridad de los pasos a nivel se detecten dificultades de cruce por parte de determinados vehículos viales autorizados, recomendando al titular de la obra que prohíba el paso de vehículos inseguros o realice un estudio complementario.",
+  "R2 (Dirección de Infraestructuras, Transporte y Mar – DGITM): Completar el decreto de 18 de marzo de 1991 (artículo 10) indicando que el plazo de cierre de un paso a nivel debe permitir que cualquier vehículo pesado vial autorizado haya cruzado la barrera de entrada antes de que esta descienda.",
+  "R3 (Dirección de Infraestructuras, Transporte y Mar – DGITM): En el decreto de 18 de marzo de 1991 (artículo 9), especificar el ámbito de aplicación de las luces rojas intermitentes adicionales colocadas detrás de las luces rojas del lado derecho de los pasos a nivel."
+ ],
+ "fallecidos": 7,
+ "heridos_graves": 3,
+ "notas": null,
+ "fecha": "2008-06-02",
+ "titulo_erail": "Level crossing accident, 02/06/2008, Accident arrived at level crossing n°68 at Allinges between Perrignier and Thonon Les Bains on the single track line Longereay-Leaz to Le Bouveret . Crossing road is CD 233. (France)",
+ "ubicacion_erail": "Accident arrived at level crossing n°68 at Allinges between Perrignier and Thonon Les Bains on the single track line Longereay-Leaz to Le Bouveret . Crossing road is CD 233.",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

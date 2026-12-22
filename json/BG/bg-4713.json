@@ -1,0 +1,45 @@
+{
+ "id": "bg-4713",
+ "pais": "BG",
+ "erail_id": "BG-4713",
+ "md_es": "md-es/BG/2015/BG 01.02.2015 FR_Derailment_BG_4713.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de pasajeros n.º 3011 en la estación de Hisar-Sofía (Bulgaria) el 01.02.2015",
+ "fecha_suceso": "2015-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Хисар-София",
+  "provincia": "Sofía",
+  "pk": "106+980",
+  "linea": "Koprishitsa–Hisar",
+  "texto": "Estación de servicio de Hisar-Sofía, km 106+980 de la línea férrea entre las estaciones de Koprushitsa y Hisar, desvío n.º 2"
+ },
+ "entidades": [
+  "НЕ МВТС",
+  "BD - Sofia",
+  "BD - Plovdiv",
+  "BD7-Passenger Services EOOD",
+  "BD7-Cargo EOOD"
+ ],
+ "resumen": "El 01.02.2015 a las 09:10 h, el tren de pasajeros n.º 3011 que circulaba bajo la dirección de Sofia-Kapovo descarriló al entrar en la estación de servicio de Hisar-Sofía. El descarrilamiento fue causado por una maniobra de entrada incorrecta para la aceptación del tren y un error humano en la segunda aceptación del desvío realizado por los sistemas n.º 2 y n.º 4 en la estación de servicio. La locomotora eléctrica n.º 44-179 y dos coches descarrilaron, bloqueando la vía. La circulación entre Koprishitsa e Hisar quedó interrumpida hasta las 00:50 h del 02.02.2015.",
+ "causa_directa": "Maniobra de entrada incorrecta para la aceptación del tren y error humano en la segunda aceptación del desvío realizado por los sistemas n.º 2 y n.º 4 en la estación de servicio de Hisar-Sofía. El desvío n.º 2 no estaba en posición correcta, lo que provocó el descarrilamiento del tren a velocidad superior a la permitida.",
+ "causas_sistemicas": "Deficiencias en la organización del tráfico ferroviario en la estación de Hisar-Sofía; incumplimiento de la Ordenanza n.º 58/2.08.2006 sobre normas de organización técnica del tráfico y seguridad en el transporte ferroviario; falta de cumplimiento de los procedimientos de aceptación de trenes y comprobación de desvíos.",
+ "recomendaciones": [
+  "Cumplimentar el registro de inspección de vías y desvíos antes de la aceptación del tren n.º 3011 en la estación de Hisar-Sofía (destinatario: personal de BD - Sofía)",
+  "Verificar el estado correcto de los desvíos y señales antes de la aceptación de trenes (destinatario: personal de señalización y tráfico)",
+  "Comprobar la posición del desvío n.º 2 y la configuración de la vía-ramal para el paso del tren por el desvío n.º 2 en la estación de Hisar-Sofía (destinatario: personal de tráfico)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe firmado por Yulian Yanev Resenkov (Stater Director de AMBA/AP, de NE MВТС). La investigación se realizó conforme al art. 115 letra 2 del Decreto n.º 59 de 05.12.2006 y la Directiva 2004/49/CE. La estación de servicio está operada por 'Tras Pas' para servicios de pasajeros.",
+ "fecha": "2015-02-01",
+ "titulo_erail": "Train derailment, 2/1/2015, Stryama station (Bulgaria)",
+ "ubicacion_erail": "Stryama station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

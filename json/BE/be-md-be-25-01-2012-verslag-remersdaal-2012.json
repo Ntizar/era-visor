@@ -1,0 +1,39 @@
+{
+ "id": "be-md-be-25-01-2012-verslag-remersdaal-2012",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 25.01.2012 verslag_Remersdaal_2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón de mercancías en Remersdaal (Bélgica), Línea 24",
+ "fecha_suceso": "2012-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Remersdaal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 24 (Montzen–Visé)",
+  "texto": "Vía B, a la altura de Remersdaal, cerca de la salida del túnel de Gulp"
+ },
+ "entidades": [
+  "Infrabel",
+  "NMBS Logistics",
+  "B-Logistics"
+ ],
+ "resumen": "El 25 de enero de 2012, el tren de mercancías E47544 circulaba por la vía B de la Línea 24 desde Montzen hacia Visé. A la altura de Remersdaal, el maquinista detectó un vaciado total de la tubería general de frenos y, tras inspeccionar el tren, constató el descarrilamiento del tercer vagón, que se inclinó hacia la vía intermedia con riesgo de invasión del perfil de espacio libre de la vía A. El bogie trasero del vagón se descarriló hacia el interior de la curva. La carga quedó dispersa en la vía intermedia y en la vía A. El examen técnico de los vagones no aportó elementos causales.",
+ "causa_directa": "La pérdida de contacto entre la vía y la rueda debido al despegue de la rueda trasera del bogie del vagón de mercancías 3, provocada por una combinación de factores: desviaciones longitudinales repetidas en la vía con un patrón de longitud de onda coincidente con la distancia entre ejes del bogie, nivelación transversal negativa, peso reducido del vagón, altura de pestaña reducida de las ruedas reprofiladas (26 mm), características de resorte del bogie y velocidad de 80 km/h.",
+ "causas_sistemicas": "El gestor de la infraestructura no identificó los riesgos asociados al fenómeno 'cyclic top' (techo cíclico). Aunque se constató el rápido deterioro de la geometría de las vías mediante inspecciones de rutina, nunca se midieron las desviaciones ni se observó el efecto de balanceo con medidor de balanceo para seguir su evolución. Las condiciones locales en la zona de salida del túnel de Gulp requerían más intervenciones de lo habitual para mantener la geometría de la vía dentro de los valores impuestos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El fenómeno 'cyclic top' (techo cíclico) es un fenómeno complejo y poco conocido aún no regulado en la normativa europea. Se menciona el proyecto D-Rail cofinanciado por la Comisión Europea, coordinado por la UIC y la Universidad de Newcastle, que atribuye aproximadamente el 12% de los descarrilamientos a problemas de cyclic top o torsión en las vías.",
+ "fecha": "2012-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

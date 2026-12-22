@@ -1,0 +1,48 @@
+{
+ "id": "se-340",
+ "pais": "SE",
+ "erail_id": "SE-340",
+ "md_es": "md-es/SE/2007/Report-extract_05082007-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2010:03",
+ "titulo": "Casi colisión entre el tren 219 y una maniobra descarrilada en Stockholms östra (Suecia)",
+ "fecha_suceso": "2007-08-05",
+ "tipo_informe": "extracto",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stockholms östra",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Zona del Museo en Stockholms östra, cambio de vía entre vías apartadas"
+ },
+ "entidades": [
+  "SL",
+  "SHK"
+ ],
+ "resumen": "El 5 de agosto de 2007 se produjo una casi colisión en Stockholms östra entre el tren 219 y una maniobra descarrilada. Durante un cambio de vía de una locomotora histórica, esta descarriló al pasar por encima de un bloqueo de vía que se plegó bajo ella, quedando obstruida la línea. El tren 219 se aproximaba con señal de vía libre debido a que un circuito de vía no estaba conectado al sistema de señalización tras una remodelación. El jefe de maniobras y el conductor lograron detener el tren antes de la colisión.",
+ "causa_directa": "La maniobra hacia la vía principal comenzó sin que el regulador de circulación hubiera dado permiso oral para iniciar la maniobra.",
+ "causas_sistemicas": "El circuito de vía de la sección no estaba conectado al sistema de señalización tras una remodelación, lo que permitía que la ruta se utilizara aunque la sección estuviera ocupada. Las instrucciones de seguridad del tráfico no contenían normas sobre cómo debía darse un permiso oral de inicio. SL carecía de un sistema suficientemente amplio para garantizar que los sistemas que entraban en funcionamiento tuvieran la función prevista, y el sistema de inspección y seguimiento no era exhaustivo.",
+ "recomendaciones": [
+  "A la Agencia de Transporte: verificar que el sistema de gestión de la seguridad garantice que los equipos críticos para la seguridad cumplan los requisitos de operaciones seguras (RJ 2010:03 R1).",
+  "A la Agencia de Transporte: llevar a cabo una auditoría sobre cómo se cumplen los requisitos de archivado de documentación, tanto en lo relativo a la cualificación del personal como a las inspecciones realizadas (RJ 2010:03 R2).",
+  "A la Agencia de Transporte: investigar la viabilidad de establecer un registro de cualificaciones similar al registro de licencias de conducción para todo el personal con funciones de importancia para la seguridad del tráfico (RJ 2010:03 R3).",
+  "A la Agencia de Transporte: en relación con la aprobación de las instrucciones de seguridad del tráfico, verificar que existan normas claras para las comunicaciones críticas para la seguridad que deban producirse para evitar malentendidos (RJ 2010:03 B4)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-08-05",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 2007-08-05, Stockholm ostra, which is the end station for the narrow gauge commuter train lines in the northern part of Stockholm. (Sweden)",
+ "ubicacion_erail": "Stockholm ostra, which is the end station for the narrow gauge commuter train lines in the northern part of Stockholm.",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3465554,
+ "lng": 18.0706402,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stockholms östra",
+ "estacion": "Stockholms östra"
+}

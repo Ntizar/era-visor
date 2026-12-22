@@ -1,0 +1,39 @@
+{
+ "id": "pl-md-01082013-part-2",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2013/01082013 Part 2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías detenido y tren n.º 653005 en el tramo Górki — Malinowo (Polonia)",
+ "fecha_suceso": "2013-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "729 Górki — Zajączkowo Tczewskie",
+  "texto": "Tramo Górki — Malinowo, vía n.º 1, cerca del semáforo de bloqueo automático SAZ 27P"
+ },
+ "entidades": [
+  "WAM Spółka z o.o.",
+  "PKP Cargo S.A.",
+  "PKP PLK S.A."
+ ],
+ "resumen": "El 1 de agosto de 2013, el tren de mercancías n.º 653005 embistió por detrás al tren n.º 453003 que se encontraba detenido en la vía n.º 1 del tramo Górki — Malinowo (línea 729). El maquinista del tren 653005 llevaba más de 30 horas de trabajo continuo, superando ampliamente el límite legal de 18 horas, lo que le provocó cansancio extremo. Afectado por el cansancio y el deslumbramiento solar, interpretó erróneamente la señal roja del semáforo de bloqueo automático 27P como ámbar/naranja, no reaccionó a tiempo y no aplicó el freno hasta ser demasiado tarde. Las locomotoras EU07-206 y SM42-2431, así como varios vagones de mercancías, sufrieron daños graves y fueron dadas de baja.",
+ "causa_directa": "El maquinista del tren n.º 653005, afectado por un cansancio extremo derivado de una jornada de trabajo prolongada (30 horas), observó incorrectamente la indicación del semáforo de bloqueo automático 27P (interpretó la señal roja como ámbar) y no reaccionó debidamente ante el tren detenido, colisionando con él.",
+ "causas_sistemicas": "Exceso del tiempo máximo de trabajo establecido en el Código del Trabajo (se superaron las 18 h permitidas, alcanzándose las 30 h). La organización de los relevos de maquinistas permitió que un solo maquinista condujera durante más de dos días sin relevo adecuado. Condiciones atmosféricas desfavorables (deslumbramiento solar) agravaron la fatiga.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-08-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

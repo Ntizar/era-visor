@@ -1,0 +1,44 @@
+{
+ "id": "bg-5100",
+ "pais": "BG",
+ "erail_id": "BG-5100",
+ "md_es": "md-es/BG/2016/BG 16.06.2016 BG-2016-3_Fire.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de la locomotora eléctrica n.º 44085.9 del tren rápido n.º 3622 en la estación de Sahrane (Bulgaria)",
+ "fecha_suceso": "2016-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Sahrane",
+  "provincia": null,
+  "pk": null,
+  "linea": "Burgas – Karlovo – Sofía",
+  "texto": "Tramo interestacional Dunavtsi–Sahrane y estación de Sahrane, segunda vía principal"
+ },
+ "entidades": [
+  "BDZ - Servicios de Pasajeros Ltd.",
+  "Empresa Estatal «National Railway Infrastructure Company» (SE NRIC)"
+ ],
+ "resumen": "El 16/06/2016, el tren rápido n.º 3622 remolcado por la locomotora eléctrica n.º 44085.9 circulaba en dirección Burgas-Karlovo-Sofía. Al pasar por la estación de Dunavtsi se observó humo procedente del mecanismo de tiro de la locomotora. El tren se detuvo brevemente en el tramo interestacional y continuó hasta la estación de Sahrane, donde la tripulación desacopló la locomotora e intentó extinguir el incendio con extintores, pero la instalación fija de extinción no funcionó. Se requirieron bomberos que llegaron a las 13:00 h y extinguieron el fuego sobre las 14:20 h. La locomotora quedó completamente calcinada y la circulación en la segunda vía principal de Sahrane quedó interrumpida hasta el día siguiente.",
+ "causa_directa": "La presencia de una pieza de madera bajo la rejilla de soporte del reactor de suavizado de las máquinas auxiliares, situada sobre el radiador de refrigeración por aceite del transformador de tracción. El calor acumulado del reactor (hasta 170 °C) provocó la incandescencia y posterior ignición de la madera, iniciando el incendio en la cámara de alta tensión.",
+ "causas_sistemicas": "La soldadura de la rejilla había sido reparada repetidamente debido a fatiga del material por vibraciones; tras la rotura definitiva de la soldadura, en lugar de restaurarla se colocó una pieza de madera como soporte improvisado. Además, la instalación de protección contra incendios de la locomotora no funcionó cuando fue activada por la tripulación, lo que permitió la expansión del incendio.",
+ "recomendaciones": [
+  "Comprobación inmediata de las instalaciones de extinción y alarma de incendios de todas las locomotoras operativas para verificar su correcto funcionamiento.",
+  "Refuerzo del control sobre las inspecciones de funcionamiento de las locomotoras en los depósitos principales, de relevo y puntos de servicio operativo.",
+  "Realización de sesiones periódicas de formación del personal de locomotoras sobre la estructura y funcionamiento de la instalación contra incendios y las acciones a emprender en caso de incendio.",
+  "Modernización de las locomotoras de las series 44 y 45 mediante la introducción de nuevas instalaciones de alarma y extinción de incendios con actuación automática y un agente extintor más eficaz.",
+  "Remodelación de la instalación existente contra incendios de las locomotoras y adición de sensores adicionales de humo y llama en zonas de peligro."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-06-16",
+ "titulo_erail": "Fire in RS, 16-06-16, Sahrane station (Bulgaria)",
+ "ubicacion_erail": "Sahrane station",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

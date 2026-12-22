@@ -1,0 +1,46 @@
+{
+ "id": "hu-2585",
+ "pais": "HU",
+ "erail_id": "HU-2585",
+ "md_es": "md-es/HU/2013/HU 19.06.2013 2013_0458_5_Devecser.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-458-5",
+ "titulo": "Descarrilamiento de vagones del tren de mercancías 94010 en la aguja n.º 16 de la estación de Devecser (Hungría)",
+ "fecha_suceso": "2013-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Devecser",
+  "provincia": null,
+  "pk": null,
+  "linea": "ruta alternativa Székesfehérvár – Veszprém – Devecser entre Budapest y Győr",
+  "texto": "aguja de enlace n.º 16, vía V de la estación de Devecser"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 19 de junio de 2013, tres vagones del tren de mercancías n.º 94010 descarrilaron en la aguja de enlace n.º 16 mientras entraban en la vía V de la estación de Devecser. El suceso se produjo en el marco de una desviación de tráfico por la crecida del Danubio, que obligó a redirigir los trenes de mercancías entre Budapest y Győr por esta ruta. Se dañó gravemente la aguja implicada y, en menor medida, los vagones descarrilados. La causa directa fue el estado técnico obsoleto del balasto de la aguja, agravado por un espesor de pestaña de rueda próximo al límite inferior permitido.",
+ "causa_directa": "Deformación de la vía en la aguja n.º 16 debido al estado obsoleto del lecho de balasto, que impidió resistir las fuerzas elásticas adicionales. Contribuyó el hecho de que el espesor de la pestaña de la rueda del vagón descarrilado se encontraba dentro del rango permitido pero en su límite inferior.",
+ "causas_sistemicas": "El operador de la red no disponía de recursos y materiales suficientes para un mantenimiento adecuado de los desvíos; los procesos de decisión eran complejos y lentos, con separación entre quien decide y quien dispone de la información técnica; las tolerancias de mantenimiento no estaban vinculadas a parámetros de tráfico; el sistema de gestión de seguridad no se aplicaba conforme a lo establecido en el manual propio del operador; el desvío llevaba 10 años esperando ser dado de baja sin que se realizara el recambio del lecho.",
+ "recomendaciones": [
+  "BA2013-458-5-01: Se recomienda a la Autoridad Nacional de Transporte (NKH) que examine si los procesos internos y prescripciones de MÁV Zrt. son adecuados para alcanzar los objetivos de seguridad del Manual de Gestión de la Seguridad, con especial atención a la detección, evaluación y gestión regulada de los riesgos derivados de las desviaciones dimensionales constatadas durante el mantenimiento de los desvíos.",
+  "Se mantiene la recomendación de seguridad emitida con motivo del suceso 2012-705-5 (Aszód) sobre la precisión de las prescripciones dimensionales de las agujas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-06-19",
+ "titulo_erail": "Train derailment, 6/19/2013, Devecser (Hungary)",
+ "ubicacion_erail": "Devecser",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1121581,
+ "lng": 17.4358754,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Devecser",
+ "estacion": "Devecser"
+}

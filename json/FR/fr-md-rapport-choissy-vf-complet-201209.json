@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-rapport-choissy-vf-complet-201209",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/Rapport-Choissy-VF-complet-201209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2009-012",
+ "titulo": "Descarrilamiento de un tren del RER C por caída de un bloque de parapeto en Choisy-le-Roi (94)",
+ "fecha_suceso": "2009-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Val-de-Marne (94)",
+  "pk": null,
+  "linea": "París–Orleans",
+  "texto": "Puente carretero que cruza las vías férreas en quai Jules Guesde, Choisy-le-Roi"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 20 de diciembre de 2009 a las 20h36, el tren RER 145867 embistió un bloque de piedra caído sobre la vía en Choisy-le-Roi. El bloque, procedente del parapeto de piedra del puente carretero que cruza las vías, había sido proyectado sobre la vía unos minutos antes por un automóvil (Renault Clio) cuyo conductor perdió el control, posiblemente bajo influencia de estupefacientes y a velocidad excesiva. Tras el choque, el tren descarriló, arrancó la vía y las catenarias de las cuatro vías en unos 500 metros, afectando a la vía adyacente. El balance fue de 37 heridos, de los cuales 2 graves, todos situados en el primer coche del tren.",
+ "causa_directa": "La pérdida de control de un vehículo ligero (Renault Clio) que golpeó el parapeto de piedra de un puente y lo proyectó sobre la vía férrea, provocando que el tren RER C embistiera dicho bloque y descarrilara.",
+ "causas_sistemicas": "Cuatro factores contribuyeron a la pérdida de control del vehículo: velocidad excesiva, consumo de estupefacientes, estado de la calzada húmeda y la falta de dispositivos de retención adecuados en el parapeto del puente próximo a la vía férrea. Además, la alerta al dominio ferroviario no fue inmediata.",
+ "recomendaciones": [
+  "A las autoridades viales (Ministerio de Ecología): instalar sistemas de contención más eficaces en puentes próximos a vías férreas para evitar que fragmentos sean proyectados sobre las vías.",
+  "A la SNCF: mejorar la señalización y protección de pasos inferiores bajo puentes carreteros para alertar visualmente a los conductores del riesgo de desprendimiento hacia la vía.",
+  "Al Ministerio del Interior: reforzar los controles sobre la conducción bajo influence de estupefacientes.",
+  "A la autoridad competente: evaluar la conveniencia de instalar pantallas de contención entre la calzada del puente y las vías férreas adyacentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

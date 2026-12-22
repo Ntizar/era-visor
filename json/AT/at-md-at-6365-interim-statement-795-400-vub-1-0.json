@@ -1,0 +1,43 @@
+{
+ "id": "at-md-at-6365-interim-statement-795-400-vub-1-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2020/AT-6365 - Interim Statement - 795.400_VUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0.631.037",
+ "titulo": "Descarrilamiento del tren de mercancías Z 91005 en la estación de St. Valentin (Austria) el 30 de octubre de 2020",
+ "fecha_suceso": "2020-10-30",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "St. Valentin",
+  "provincia": null,
+  "pk": null,
+  "linea": "10102",
+  "texto": "Estación de St. Valentin, línea 10102"
+ },
+ "entidades": [
+  "ÖBB",
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El 30 de octubre de 2020, el tren de mercancías Z 91005 descarriló en la estación de St. Valentin (Austria), provocando daños en la infraestructura, entre ellos un mástil de catenaria volcado y catenaria rota. El suceso generó consecuencias operativas relevantes en la red ferroviaria austriaca. La investigación fue realizada por la Oficina Federal de Investigación de Seguridad (SUB) de Austria conforme al § 4 UUG 2005.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de investigación preliminar; las recomendaciones de seguridad conforme al § 16 apartado 1 UUG 2005 se incorporarán con el informe final.",
+ "fecha": "2020-10-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1789148,
+ "lng": 14.5219995,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "St. Valentin",
+ "estacion": "St. Valentin"
+}

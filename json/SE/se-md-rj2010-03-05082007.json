@@ -1,0 +1,43 @@
+{
+ "id": "se-md-rj2010-03-05082007",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2010_03-05082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-09/07",
+ "titulo": "Incidente de colisión entre el tren de viajeros 219 y una maniobra descarrilada en la estación de Stockholm Östra",
+ "fecha_suceso": "2007-08-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Stockholm Östra",
+  "provincia": "Stockholm",
+  "pk": null,
+  "linea": "Roslagsbanan",
+  "texto": "Estación de Estocolmo Este, zona Museum (antiguo depósito de automotores), vías secundarias"
+ },
+ "entidades": [
+  "Roslagståg AB",
+  "AB Storstockholms Lokaltrafik"
+ ],
+ "resumen": "El 5 de agosto de 2007 se produjo un incidente con riesgo de colisión en la estación de Stockholm Östra entre el tren de viajeros 219 y un automotor histórico X4P37 que descarriló durante una maniobra de cambio de vía. El jefe de maniobras interpretó erróneamente una barrera abatida como autorización para iniciar la maniobra sin contar con la autorización verbal del regulador de tráfico. El automotor descarriló al pasar sobre un tope de vía que cambió a posición de bloqueo bajo el vehículo, ocupando la vía adyacente. El tren 219 recibió señal de vía libre a pesar de que la ruta no estaba libre de obstáculos, debido a que un circuito de vía no estaba conectado tras una reforma. Se logró detener el tren 219 a tiempo.",
+ "causa_directa": "Se inició una maniobra hacia la vía principal sin que el regulador de tráfico hubiera emitido una autorización verbal para dicha maniobra.",
+ "causas_sistemicas": "El circuito de vía del tramo correspondiente no estaba conectado a la instalación de señalización tras una remodelación, lo que permitió establecer una ruta pese a que el tramo estaba ocupado. La instrucción de seguridad del tráfico no contenía normas sobre cómo debía otorgarse una autorización verbal de inicio de maniobra. SL carecía de un sistema suficientemente exhaustivo para garantizar que las instalaciones puestas en servicio tuvieran la función prevista, y el sistema de inspección y seguimiento no era totalmente exhaustivo.",
+ "recomendaciones": [
+  "A Transportstyrelsen: verificar que el sistema de gestión de la seguridad garantice que los equipos críticos para la seguridad cumplan los requisitos de funcionamiento seguro exigibles (RJ 2010:03 R1).",
+  "A Transportstyrelsen: realizar una auditoría sobre cómo se cumplen los requisitos de archivo de documentación relativa a la habilitación del personal y a las inspecciones realizadas (RJ 2010:03 R2).",
+  "A Transportstyrelsen: estudiar las condiciones para implantar un registro de habilitaciones similar al registro de licencias de conducción para todo el personal cuyas tareas sean relevantes para la seguridad del tráfico, con el fin de facilitar la transición entre distintos operadores (RJ 2010:03 R3).",
+  "A Transportstyrelsen: verificar que existan normas claras sobre cómo debe realizarse la comunicación crítica para la seguridad, a fin de evitar malentendidos (RJ 2010:03 R4)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

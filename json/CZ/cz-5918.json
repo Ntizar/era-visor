@@ -1,0 +1,43 @@
+{
+ "id": "cz-5918",
+ "pais": "CZ",
+ "erail_id": "CZ-5918",
+ "md_es": "md-es/CZ/2019/CZ 15.02.2019 20190801_Kamenice_n_Lipou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-595/2019/DI",
+ "titulo": "Descarrilamiento del tren de pasajeros regional Os 21221 en el punto de control D3 Kamenice nad Lipou",
+ "fecha_suceso": "2019-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kamenice nad Lipou",
+  "provincia": null,
+  "pk": "20,244",
+  "linea": "Jindřichův Hradec – Obrataň",
+  "texto": "Vía n.º 1, instalación D3 Kamenice nad Lipou, aguja n.º 2, pk 20,244"
+ },
+ "entidades": [
+  "Jindřichohradecké místní dráhy, a. s.",
+  "SŽDC"
+ ],
+ "resumen": "El 15 de febrero de 2019 a las 4:49 h, el tren de pasajeros regional Os 21221 descarriló al salir del punto de control de tráfico D3 Kamenice nad Lipou. El jefe de tren dio la señal de salida sin haber retirado el tope de riel colocado para inmovilizar el tren durante las maniobras previas. El tope fue empujado por la rueda hasta encastrarse en el corazón de la aguja n.º 2, provocando el descarrilamiento de ambos ejes del bogí delantero del TDV. No hubo heridos ni fallecidos; el daño total se estimó en 53 809 Kč.",
+ "causa_directa": "No retirada del dispositivo de inmovilización del material rodante contra el desplazamiento no controlado (tope de riel) antes de poner en movimiento los materiales rodantes del tren Os 21221.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía y del transportista ferroviario.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-15",
+ "titulo_erail": "Train derailment, 15-02-19, Kamenice nad Lipou operating control point (Czech Republic)",
+ "ubicacion_erail": "Kamenice nad Lipou operating control point",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2948536,
+ "lng": 15.0747315,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kamenice nad Lipou",
+ "estacion": "Kamenice nad Lipou"
+}

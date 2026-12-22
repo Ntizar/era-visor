@@ -1,0 +1,41 @@
+{
+ "id": "se-md-rj2009-07-170608",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2009_07-170608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-27/08",
+ "titulo": "Colisión entre el tren 7081 y la formación de vagones 76910 en la estación de Klockarbäckens, tramo Umeå–Brännland",
+ "fecha_suceso": "2008-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Klockarbäckens",
+  "provincia": "AC",
+  "pk": "881,027",
+  "linea": "Umeå – Brännland",
+  "texto": "Estación de línea de Klockarbäckens, km 881,027, tramo Umeå – Brännland"
+ },
+ "entidades": [
+  "SJ AB",
+  "GreenCargo AB",
+  "Banverket"
+ ],
+ "resumen": "El 17 de junio de 2008 se produjo una colisión entre el tren de viajeros 7081 (SJ AB) y la formación de vagones 76910 (GreenCargo AB) en la estación de Klockarbäckens. El despachador de trenes de larga distancia, que había iniciado su turno poco antes y experimentaba estrés por la avería del sistema ASTA, concedió autorización al tren 7081 para superar señales en «detención» en Brännland creyendo que había un error en el sistema. La formación de vagones 76910 fue dirigida a Klockarbäcken sin bloqueo adecuado del tramo, y el maquinista del tren 7081 observó que el punto de vía estaba en posición incorrecta, frenando el tren, pero la colisión ocurrió igualmente.",
+ "causa_directa": "No se realizaron las comprobaciones suficientes para garantizar que el tramo entre Brännland y Umeå estaba libre antes de permitir que el tren 7081 saliera al tramo.",
+ "causas_sistemicas": "El sistema TI disponible para crear e imprimir los gráficos diarios no contaba con el soporte técnico necesario para cumplir las normas vigentes sobre la anotación de las maniobras de extracción de vagones planificadas. Las maniobras quedaron anotadas como maniobras de transporte, lo cual no requería el bloqueo del tramo de la estación, y el despachador no recibió apoyo inmediato para ser alertado sobre los diferentes tipos de maniobras. Además, el sistema de seguimiento en el centro de control de tráfico no detectó las deficiencias existentes en las anotaciones en la representación gráfica.",
+ "recomendaciones": [
+  "Se recomienda a la Agencia Sueca de Transporte que actualice la BV-FS 2000:4 de modo que se evalúen adecuadamente los distintos tipos de maniobras de extracción de vagones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

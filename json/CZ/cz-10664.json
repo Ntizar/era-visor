@@ -1,0 +1,43 @@
+{
+ "id": "cz-10664",
+ "pais": "CZ",
+ "erail_id": "CZ-10664",
+ "md_es": "md-es/CZ/2025/cz-10664 - 260814_final_report_hustopece_n_b_250228.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-303/2025/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 52690, colisión con soporte de catenaria e incendio en la estación de Hustopeče nad Bečvou",
+ "fecha_suceso": "2025-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hustopeče nad Bečvou",
+  "provincia": null,
+  "pk": "15,966",
+  "linea": "Horní Lideč frontera estatal – Hranice na Moravě",
+  "texto": "Aguja n.º 2, pk 15,966, vía férrea categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Ostravská dopravní společnost - Cargo, a.s."
+ ],
+ "resumen": "El 28 de febrero de 2025 a las 11:37 h, el tren de mercancías Pn 52690 descarriló en el ámbito de la aguja n.º 2 de la estación de Hustopeče nad Bečvou (pk 15,966) al circular por encima de la velocidad máxima permitida de 40 km/h. Como consecuencia se produjo la colisión de los vehículos remolcados contra un soporte de catenaria, el incendio de los vagones cisterna que transportaban benceno y un daño medioambiental. El daño total ascendió a 434 314 147 Kč. No hubo daños personales.",
+ "causa_directa": "Superación de la velocidad máxima permitida de 40 km/h en el ámbito de las agujas adyacentes a la señal principal (de entrada) 2L de la estación de Hustopeče nad Bečvou, causada por el incumplimiento de las instrucciones indicadas por las señales «Espere velocidad 40 km/h» (señal de sección 2-173) y «Velocidad 40 km/h y vía libre» (señal de entrada 2L), debido a una suposición incorrecta (rutinaria) del maquinista-instructor y el maquinista sobre las señales indicadas, sin verificarlas visualmente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-02-28",
+ "titulo_erail": "Train derailment, 28-02-25, Hustopeče nad Bečvou station (Czech Republic)",
+ "ubicacion_erail": "Hustopeče nad Bečvou station, the switch No. 2, km 15,966.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5235059,
+ "lng": 17.8642722,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hustopeče nad Bečvou",
+ "estacion": "Hustopeče nad Bečvou"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-05-04-2017-20170405-di-kralupy",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 05.04.2017 20170405_DI_Kralupy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1116/2017/DI",
+ "titulo": "Circulación no autorizada del tren Nex 41363 más allá del semáforo Sc7 en posición «Alto» en la estación de Kralupy nad Vltavou",
+ "fecha_suceso": "2017-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou",
+  "provincia": null,
+  "pk": "437,331",
+  "linea": "Praha-Holešovice-Stromovka – Kralupy nad Vltavou",
+  "texto": "Vía de estación n.º 7, semáforo principal (de itinerario) Sc7 en el pk 437,331"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s.",
+  "Advanced World Transport, a. s."
+ ],
+ "resumen": "El tren de mercancías Nex 41363 superó indebidamente el semáforo principal (de itinerario) Sc7 en posición «Alto» en la estación de Kralupy nad Vltavou, adentrándose en la vía establecida para el tren regional de viajeros Os 9770. El maquinista del tren Os 9770 detectó la circulación indebida y frenó deteniéndose a 50 m del tren contrario. No se produjeron daños personales ni materiales. La causa fue un error inconsciente del maquinista del Nex 41363, que prestó atención a personas cruzando un paso a nivel de servicio en lugar de observar la señalización.",
+ "causa_directa": "No respetar la indicación «Alto» del semáforo principal (de itinerario) Sc7 de la estación de Kralupy nad Vltavou por parte de la persona que conducía el vehículo ferroviario del tren Nex 41363.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que, ante un descuido del maquinista, hubieran impedido mediante una intervención activa en la conducción del tren la circulación no autorizada más allá del semáforo principal. Descuido inconsciente del maquinista, que priorizó la observación de personas cruzando el paso a nivel de servicio frente a la observación de la señalización del semáforo Sc7. Visibilidad limitada del semáforo Sc7 por su tipo (enano) y las condiciones espaciales locales.",
+ "recomendaciones": [
+  "Al Órgano Ferroviario (Drážní úřad), en colaboración con el gestor de la infraestructura Správa železniční dopravní cesty, státní organizace: valorar, en el marco de reconstrucciones, modernizaciones o reparaciones de la infraestructura de la estación de Kralupy nad Vltavou, la posibilidad de cambiar el tipo de semáforo principal Sc7 utilizado, pasando de uno de enano a, por ejemplo, un semáforo de mástil con longitud de mástil reducida, teniendo en cuenta las condiciones espaciales locales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-04-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2384726,
+ "lng": 14.3149742,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kralupy nad Vltavou",
+ "estacion": "Kralupy nad Vltavou"
+}

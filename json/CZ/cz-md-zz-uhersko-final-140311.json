@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-zz-uhersko-final-140311",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Uhersko_final-140311.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-687/2011/DI",
+ "titulo": "Rotura total de la banda de rodadura de la rueda del HDV 362.161-2 durante el paso del tren R867 por la estación Uhersko",
+ "fecha_suceso": "2011-03-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Uhersko",
+  "provincia": null,
+  "pk": "286.160",
+  "linea": "línea principal entre las estaciones Česká Třebová y Praha-Libeň",
+  "texto": "estación Uhersko, vía de estación n.º 1"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de marzo de 2011, al acercarse a la estación Uhersko, se produjo la rotura total de la banda de rodadura de una rueda del vehículo de tracción (HDV) 362.161-2 que tiraba del tren de pasajeros de larga distancia n.º 867. El suceso no provocó descarrilamiento. El origen de la fractura fue un defecto metalúrgico del material de la banda originado en el proceso de fabricación, que generó una grieta interna en desarrollo no detectada durante las intervenciones de mantenimiento periódico.",
+ "causa_directa": "Defecto metalúrgico del material de la banda originado en el proceso de fabricación, combinado con la no detección del defecto ni de la grieta en desarrollo durante las intervenciones de mantenimiento periódico.",
+ "causas_sistemicas": "Tolerancia excesiva para defectos detectables por control no destructivo en piezas forjadas de bandas según la norma ČD TÚP/TDPP 1140/I. No inclusión de ensayos de control no destructivo de las bandas en el sistema de intervenciones periódicas de mantenimiento preventivo del HDV ni en las reparaciones que implican tratamiento térmico y torneado de la superficie de rodadura.",
+ "recomendaciones": [
+  "Dirigida a České dráhy, a. s.: Incluir en el sistema de mantenimiento periódico, en los niveles superiores de mantenimiento, la realización de ensayos de control no destructivo de las bandas de los vehículos ferroviarios de tracción.",
+  "Dirigida a České dráhy, a. s.: Incluir en las normas internas sobre la organización del mantenimiento de los vehículos ferroviarios los ensayos de control no destructivo de las bandas tras las reparaciones en las que se someten a tratamiento térmico y tras el torneado de la superficie de rodadura.",
+  "Dirigida a České dráhy, a. s.: Endurecer la tolerancia para defectos detectables por control no destructivo de las bandas en las condiciones técnicas y de recepción «Bandas laminadas sin mecanizar de acero no aleado para HDV».",
+  "Dirigida a la Autoridad Ferroviaria Checa (Drážní úřad): Adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también por parte de los demás operadores de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9873725,
+ "lng": 16.014718,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Uhersko",
+ "estacion": "Uhersko"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "es-md-if-110512-290113-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_110512_290113_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0035/2012",
+ "titulo": "Descarrilamiento y vuelco del tren de cercanías 1903 de Feve por colisión con árbol caído entre Xubia y Ferrerías (La Coruña)",
+ "fecha_suceso": "2012-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Xubia",
+  "provincia": "La Coruña",
+  "pk": "8+645",
+  "linea": "11 Ferrol – Gijón",
+  "texto": "PK 8+645, en plena vía, entre la estación de Xubia y el apeadero de Ferrerías, municipio de Narón, a la salida de una curva a la derecha en sentido de la marcha"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 11 de mayo de 2012 a las 20:34 h, el tren de viajeros de cercanías 1903 de Feve, con origen en Ferrol y destino Cerdido, colisionó contra un pino gallego de grandes dimensiones caído sobre la vía en el PK 8+645 entre las estaciones de Xubia y Ferrerías. El árbol había sido derribado por fuertes ráfagas de viento y presentaba pudrición en raíces y tronco. La colisión provocó el descarrilamiento del primer bogie de la UTDH y su posterior vuelco hacia el lado izquierdo de la vía. No se produjeron víctimas mortales ni heridos.",
+ "causa_directa": "Colisión del tren 1903 con un obstáculo —un pino de grandes dimensiones— caído y que ocupaba el gálibo de la vía, derribado por fuertes ráfagas de viento y por el estado de pudrición de sus raíces y tronco.",
+ "causas_sistemicas": "En el tramo Ferrol–Mosende se habían registrado previamente cuatro incidencias por caída de árboles a la vía durante 2011 y hasta junio de 2012. La zona presentaba bosques y matorrales junto a la vía con visibilidad reducida por la geometría del trazado.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

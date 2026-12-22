@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-270709-260110-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-270709-260110-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0038/2009",
+ "titulo": "Rebase indebido de la señal de entrada E2 en Bif. Clot (Barcelona) por el tren 15052, conato de colisión",
+ "fecha_suceso": "2009-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bif. Clot",
+  "provincia": "Barcelona",
+  "pk": "102+700",
+  "linea": "Barcelona Sagrera - Bif. Clot",
+  "texto": "P.K. 102+700, PB Barcelona Marina (Bif. Clot), tramo Barna-Clot-Aragó Barna-Sagrera, vía doble con BAD y CTC, alineación en curva cerrada dentro de un túnel"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 27 de julio de 2009 a las 20:16, el tren de viajeros de media distancia 15052, procedente de Bif. Aragó con destino Estación de França, rebasó indebidamente la señal de entrada E2 de Bifurcación Clot que se encontraba ordenando parada. El maquinista, tras recibir indicación de vía libre en la baliza previa, aumentó la velocidad hasta 50 km/h sin divisar el tren 25552 que le precedía debido a la curva y al túnel. Activó el freno de emergencia pero no logró detenerse antes de rebasar la señal, recorriendo 24 metros adicionales. Se produjo un conato de colisión con el tren 25552. No hubo víctimas ni daños materiales; el retraso total fue de 22 minutos.",
+ "causa_directa": "Rebase indebido por el tren 15052 de la señal de entrada E2 que se encontraba ordenando parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción (artículo 217 del RGC).",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Insistir en la aplicación de las medidas de gestión de seguridad existentes, destacando el aspecto formativo en el estricto cumplimiento de las normas establecidas en el Reglamento General de Circulación, la influencia de los procesos psicológicos en la conducción y la verificación de la aptitud del personal de conducción. (Destinatario: Renfe Operadora)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

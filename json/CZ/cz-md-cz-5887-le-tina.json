@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-5887-le-tina",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2019/CZ-5887 - Leština.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-93/2019/DI",
+ "titulo": "Circulación no asegurada y posterior circulación no autorizada del tren Os 5935 sobre vía excluida en Leština u Světlé (República Checa)",
+ "fecha_suceso": "2019-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Leština u Světlé",
+  "provincia": null,
+  "pk": "251,017",
+  "linea": "Brno hl. n. – Kutná Hora hl. n.",
+  "texto": "Estación de ferrocarril de Leština u Světlé, vía de estación n.º 1, pk 251,017; paso a nivel abierto P3696 en el pk 247,933"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 9 de enero de 2019, el tren regional de pasajeros Os 5935 circuló sin seguridad desde la estación de Leština u Světlé tras haberse establecido incorrectamente una ruta sobre la vía 1ª excluida. El maquinista no reaccionó a la señal portátil «Alto» colocada como protección y continuó la marcha por la vía excluida, atravesando el paso a nivel abierto P3696 con las barreras levantadas. No se produjeron fallecidos ni heridos, ni daños materiales. La causa inmediata fue la establecimiento errónea de la ruta de tren sobre la vía excluida por parte del jefe de estación.",
+ "causa_directa": "La establecimiento de la ruta de tren para el tren Os 5935 desde la estación de Leština u Světlé en dirección a Světlá nad Sázavou sobre la vía 1ª excluida, debido al incumplimiento por parte del jefe de estación de los procedimientos tecnológicos que obligan a asegurar los elementos de control durante la interrupción del tráfico.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7611957,
+ "lng": 15.398748,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leština u Světlé",
+ "estacion": "Leština u Světlé"
+}

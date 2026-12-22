@@ -1,0 +1,48 @@
+{
+ "id": "it-10168",
+ "pais": "IT",
+ "erail_id": "IT-10168",
+ "md_es": "md-es/IT/2021/IT-10168 - Relazione finale_Cedegolo_23-11-2022_pubblicazione.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10168",
+ "titulo": "Colisión contra un bloque en la vía y subsiguiente descarrilamiento del tren n.º 1917 de Trenord en Cedegolo, línea Brescia-Iseo-Edolo",
+ "fecha_suceso": "2021-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Cedegolo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Brescia-Iseo-Edolo",
+  "texto": "Entrada del túnel lado Edolo, cerca de Cedegolo"
+ },
+ "entidades": [
+  "Trenord",
+  "FERROVIENORD"
+ ],
+ "resumen": "El 1 de diciembre de 2021, el tren n.º 1917 de Trenord colisionó contra un bloque de roca desprendido del muro superior a la entrada del túnel lado Edolo, cerca de Cedegolo, en la línea Brescia-Iseo-Edolo. La colisión provocó el descarrilamiento del tren. El servicio en el tramo Edolo-Cedegolo se suprimió temporalmente y se activaron servicios sustitutivos con autobuses. Tras el suceso se instalaron dispositivos de monitorización en el talud afectado.",
+ "causa_directa": "Desprendimiento de roca del muro superior a la entrada del túnel, lado Edolo, situado por debajo de la red de protección contra caídas de bloques.",
+ "causas_sistemicas": "Ineficacia de las medidas adoptadas en relación con los fenómenos de fisuración presentes; ausencia de dispositivos de monitorización de desplazamientos de roca en el talud; ausencia de dispositivos para la prealerta del personal de conducción sobre la presencia de elementos pétreos u obstáculos en la sección ferroviaria.",
+ "recomendaciones": [
+  "Recomendación IT-10168-01 (destinatario: ANSFISA): Que los gestores de infraestructuras verifiquen la eficacia de las actividades de monitorización de taludes y galerías con fenómenos evolutivos, evaluando instrumentación capaz de transmitir información de alarma en tiempo real.",
+  "Recomendación IT-10168-02 (destinatario: ANSFISA): Que los gestores de infraestructuras dispongan un procedimiento específico de inspección en caso de derrumbes rocosos, incluso de reducida entidad, que hayan afectado a la vía férrea.",
+  "Recomendación IT-10168-03 (destinatario: ANSFISA): Que FERROVIENORD lleve a cabo una clasificación de los túneles de la línea Iseo-Edolo en función de los factores de riesgo asociados al estado de fisuración del contexto específico de cada uno.",
+  "Recomendación IT-10168-04 (destinatario: ANSFISA): Que los gestores de infraestructura evalúen la conveniencia de implementar el SGS en relación con intervenciones y procedimientos en caso de vertido de combustible para la tracción como consecuencia de incidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-01",
+ "titulo_erail": "Trains collision with an obstacle, 1/12/2021, Cedegolo (Brescia)",
+ "ubicacion_erail": "Cedegolo (Brescia)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0724819,
+ "lng": 10.3499276,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cedegolo",
+ "estacion": "Cedegolo"
+}

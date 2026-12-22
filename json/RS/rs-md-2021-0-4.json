@@ -1,0 +1,42 @@
+{
+ "id": "rs-md-2021-0-4",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2021/2021-0~4.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-02/21",
+ "titulo": "Rebasamiento de composición de maniobras empujada sobre trabajador ferroviario en TENT Obrenovac, Serbia",
+ "fecha_suceso": "2021-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Obrenovac",
+  "provincia": null,
+  "pk": null,
+  "linea": "ferrocarril industrial de JP «EPS» Sucursal TENT de Obrenovac",
+  "texto": "Segunda plataforma del desvío n.º 17, segunda vía de la estación de Obrenovac"
+ },
+ "entidades": [
+  "JP «EPS» Sucursal TENT de Obrenovac",
+  "«Pro Tent» d.o.o. de Obrenovac"
+ ],
+ "resumen": "El 12 de julio de 2021 a las 07:43, una composición de maniobras empujada (locomotora 443-06 y dos vagones tipo Arbel serie Faboo) rebasó sobre un trabajador ferroviario empleado por «Pro Tent» d.o.o. de Obrenovac que realizaba la limpieza de los desvíos en la segunda vía de la estación de Obrenovac, en el desvío n.º 17. El trabajador resultó mortalmente herido. La composición se desplazaba empujada con solo el maquinista observando la ruta, sin operador de maniobras ni guardafrenos presentes.",
+ "causa_directa": "El trabajador ferroviario estaba situado en la segunda vía de la estación de Obrenovac, en la zona del desvío n.º 17, realizando la limpieza de los desvíos en el momento de la llegada de la composición de maniobras empujada, sin haber recibido la aprobación del jefe de estación para acceder a la vía, lo cual es contrario al Reglamento sobre medidas especiales de seguridad laboral en el tráfico ferroviario.",
+ "causas_sistemicas": "La composición de maniobras empujada no contaba con operador de maniobras ni guardafrenos, solo el maquinista observaba la ruta, contradiciendo la Instrucción de Maniobras 42. Los vagones tipo Arbel serie Faboo no disponen constructivamente de estribos ni pasamanos para que un acompañante observe la ruta desde el frente. La Orden de Servicio de la estación de Obrenovac n.º 32063/1 no define con precisión qué jefe de estación debe desempeñar las funciones de operador de maniobras, lo que pudo contribuir a la ausencia del mismo durante la maniobra.",
+ "recomendaciones": [
+  "SR_06/22: A JP «EPS» Sucursal TENT de Obrenovac, realizar formación extraordinaria del personal de maniobras (maquinista, operador de maniobras y guardagujas) sobre la correcta ejecución de tareas de maniobra, condiciones para el inicio seguro y movimiento de la composición, y posición del guardagujas y operador de maniobras durante la conducción de la composición empujada.",
+  "SR_07/22: A JP «EPS» Sucursal TENT de Obrenovac, modificar la Orden de Servicio de la estación de Obrenovac para definir con precisión qué empleados en qué puestos están obligados a desempeñar las funciones de operador de maniobras.",
+  "SR_08/22: A JP «EPS» Sucursal TENT de Obrenovac, considerar la instalación de peldaños y pasamanos en los frentes de los vagones tipo Arbel serie Faboo para la permanencia segura del personal durante maniobras, o aplicar otras medidas para realizar marchas de maniobras con personal acompañante."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-07-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

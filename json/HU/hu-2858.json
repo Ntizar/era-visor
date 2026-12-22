@@ -1,0 +1,45 @@
+{
+ "id": "hu-2858",
+ "pais": "HU",
+ "erail_id": "HU-2858",
+ "md_es": "md-es/HU/2013/HU 29.09.2013 2013-821-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-821-5",
+ "titulo": "Descarrilamiento de un tren de mercancías en la estación de Szenta (Hungría)",
+ "fecha_suceso": "2013-09-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szenta",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía n.º II de la estación de Szenta, desvío n.º 3; segunda parte del tren desviada a la vía n.º I"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "RAILCARGO Hungaria Árufuvarozási Zrt."
+ ],
+ "resumen": "El 29 de septiembre de 2013, el tren de mercancías n.º 88843 entraba en la estación de Szenta por la vía n.º II cuando el operador de desvíos conmutó el desvío n.º 3 bajo el tren en circulación, desviando la segunda mitad del tren a la vía n.º I. Un vagón quedó transversal entre ambas vías, derribando una señal de salida, dos postes de catenaria y un poste de iluminación. Cinco vagones descarrilaron y la vía resultó dañada en unos 100 metros. Los daños materiales ascendieron a 25 millones de forintos. No hubo lesiones personales.",
+ "causa_directa": "El operador de desvíos accionó el desvío n.º 3 bajo el tren que entraba, sin esperar a que el tren hubiera completado su paso por la zona de desvíos.",
+ "causas_sistemicas": "La avería del contacto del detector de vía aislada en la instalación de enclavamiento impidió la protección técnica contra la liberación prematura del itinerario. El agente de tráfico liberó el campo de bloqueo sin esperar el informe de llegada completa del tren. Existía una mala práctica consistente en omitir las comunicaciones prescritas para acelerar la operación del enclavamiento. Este tipo de avería solo se detecta durante actividades contrarias a instrucciones, por lo que el personal no la comunica por temor a un castigo.",
+ "recomendaciones": [
+  "Se recomienda la inclusión del caso como estudio de caso en la temática formativa"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-09-29",
+ "titulo_erail": "Train derailment, 29-09-13, Szenta (Hungary)",
+ "ubicacion_erail": "Szenta",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.273692,
+ "lng": 17.1808265,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szenta",
+ "estacion": "Szenta"
+}

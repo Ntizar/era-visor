@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-02-02-16-2016-0137-5-zj-alairva",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/02-02-16 - 2016-0137-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0137-5",
+ "titulo": "Paso de señal por tranvía en la estación terminal Bécsi út de Budapest",
+ "fecha_suceso": "2016-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bécsi út",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación terminal Bécsi út, distrito III de Budapest, desvío n.º 6"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "Un tranvía 19, circulando sin pasajeros hacia el depósito de Ferencváros, pasó sin autorización la señal «G» de parada en la estación terminal Bécsi út y desalojó el desvío n.º 6, poniendo en peligro un itinerario ya establecido para un tranvía 1 saliente. El conductor se atribuyó erróneamente la señalización autorizativa de la señal «G», que estaba destinada a otro movimiento. No se produjeron lesiones personales ni daños materiales, pero se generó una perturbación de 75 minutos en la circulación de los tranvías de la línea 1.",
+ "causa_directa": "El conductor se atribuyó erróneamente la señalización de paso de la señal «G», influenciado por un nivel de estrés aumentado (necesidad fisiológica y conflicto con trabajadores en vía), desconocimiento del emplazamiento, información errónea recibida el día anterior y la disposición ambigua de las señales «F» y «G» en el tramo.",
+ "causas_sistemicas": "El horario aplicado no era compatible con la capacidad real de la estación terminal Bécsi út, lo que generaba acumulaciones de tranvías, tiempos de permanencia insuficientes para los conductores y aumento de carga de trabajo. La introducción de la red de tranvías enlazados triplicó las líneas en Bécsi út sin aumentar la capacidad de la cabecera. Además, los desvíos situados en sectores de seguridad de ruta asegurada carecían de placa indicadora de imposibilidad de apertura, lo que podría haber ayudado al conductor a reconocer su error.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-02-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

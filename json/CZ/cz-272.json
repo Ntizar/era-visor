@@ -1,0 +1,46 @@
+{
+ "id": "cz-272",
+ "pais": "CZ",
+ "erail_id": "CZ-272",
+ "md_es": "md-es/CZ/2007/Investigation_report-14072007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-30/2007/DI",
+ "titulo": "Colisión del tren rápido R 633 con una composición detenida en la estación de Čerčany (línea 519A)",
+ "fecha_suceso": "2007-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Čerčany",
+  "provincia": null,
+  "pk": "143,767",
+  "linea": "519A Benešov u Prahy – Praha-Vršovice",
+  "texto": "Vía 1 de la estación de Čerčany, pk 143,767"
+ },
+ "entidades": [
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de julio de 2007, el tren rápido R 633 colisionó con el tren de viajeros vacío Os 9122, que se encontraba detenido en la vía 1 de la estación de Čerčany. La causa fue la autorización de entrada del tren R 633 a una vía ocupada por parte del personal de despacho y señalistas, sumado al incumplimiento por parte del maquinista de las condiciones de circulación según visibilidad. El resultado fue un fallecido (mecánico del tren de viajeros) y seis heridos leves.",
+ "causa_directa": "Autorización de la entrada del tren R 633 a la vía 1 de la estación de Čerčany con la vía ocupada por otros vehículos ferroviarios, combinada con el incumplimiento por parte del maquinista de las condiciones de circulación conforme a las condiciones de visibilidad.",
+ "causas_sistemicas": "No se detectaron causas fundamentales ni causas derivadas del marco normativo y del uso del sistema de garantía de la seguridad.",
+ "recomendaciones": [
+  "Al gestor de infraestructura České dráhy, a. s.: ampliar las revisiones médicas preventivas del personal que dirige el transporte ferroviario con edad superior a 50 años con un examen neurológico; en caso de sospecha de procesos patológicos en el SNC, ordenar examen de control por psicólogo clínico.",
+  "Al gestor de infraestructura České dráhy, a. s.: ordenar exámenes psicológicos de control por parte de un psicólogo ferroviario también cuando el examen médico periódico indique un trastorno somático que pueda influir en la aptitud laboral psicológica.",
+  "A la Autoridad Ferroviaria (Drážní úřad): garantizar la realización de estas recomendaciones de seguridad por parte de los demás operadores de vías férreas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-07-14",
+ "titulo_erail": "Trains collision, 14/07/2007, Station: Cercany (Czech Republic)",
+ "ubicacion_erail": "Station: Cercany",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8507288,
+ "lng": 14.7019209,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čerčany",
+ "estacion": "Čerčany"
+}

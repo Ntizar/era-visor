@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-10-09-2015-rapport-buizingen-2015",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2015/BE 10.09.2015 rapport_Buizingen_2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de la SNCB ocurrido en Buizingen el 10 de septiembre de 2015",
+ "fecha_suceso": "2015-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Buizingen",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 96 (Schaerbeek–Geraardsbergen)",
+  "texto": "Punto de aguja 11BD-11AD, cambio de vía normal a vía contraria, junto a las andenas de la estación de Buizingen"
+ },
+ "entidades": [
+  "SNCB"
+ ],
+ "resumen": "El 10 de septiembre de 2015, el tren de viajeros E8574 de la SNCB (locomotora eléctrica tipo 21 con 8 coches M4) que realizaba el trayecto Schaerbeek–Geraardsbergen descarriló al entrar en los puntos de aguja 11BD-11AD a unos 120 km/h en lugar de 50 km/h. El maquinista, poco experimentado, no percibió correctamente el aspecto VJH de la señal K-D.1 con panel triangular de advertencia «5», funcionando en modo rutinario. Solo el primer bogie del primer coche descarriló. 39 viajeros resultaron contusionados, 10 trasladados al hospital.",
+ "causa_directa": "La excedencia de velocidad del tren en el punto de los puntos de aguja que conducen el tren desde la vía normal a la vía contraria, habiendo sido el frenado activado tardíamente por el maquinista.",
+ "causas_sistemicas": "Mala percepción del aspecto de la señal K-D.1 por parte del maquinista poco experimentado, debida a la preponderancia de un esquema de acción rutinario inadecuado para la situación, probablemente reforzado por un déficit de atención momentáneo. Ausencia de un sistema ETCS a bordo y en la vía (solo TBL1+, sin control continuo de velocidad). Períodos largos de vacaciones tras la formación que debilitan automatismos profesionales aún mal arraigados. Falta de seguimiento estructurado de casos de excedencia de velocidad. Carácter poco intuitivo de la señalización previa a los puntos de aguja (reducción de 160 a 50 km/h indicada mediante panel triangular no luminoso).",
+ "recomendaciones": [
+  "Recomendación 1: Al SSICF que se asegure de que la empresa ferroviaria, en colaboración con los centros de formación, sensibilice a los aprendices maquinistas sobre los errores de rutina y las posibles trampas de las situaciones operativas poco frecuentes.",
+  "Recomendación 2: Que la empresa ferroviaria identifique normas de buenas prácticas a aplicar en la gestión de las vacaciones y los retornos de las mismas.",
+  "Recomendación 3: Al SSICF que se asegure de que la empresa ferroviaria realice un muestreo suficiente de las cintas de velocidad para garantizar una gestión eficaz de los riesgos de excedencia de velocidad, y estadísticas que permitan cruzar los datos en función de factores explicativos potenciales.",
+  "Recomendación 4: Que el gestor de infraestructura revise su gestión actual de riesgos para determinar si nuevos elementos en correlación con el accidente analizado no requieren una adaptación de dicha gestión de riesgos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7513515,
+ "lng": 4.2583879,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Buizingen",
+ "estacion": "Buizingen"
+}

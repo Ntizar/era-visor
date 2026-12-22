@@ -1,0 +1,45 @@
+{
+ "id": "cz-5383",
+ "pais": "CZ",
+ "erail_id": "CZ-5383",
+ "md_es": "md-es/CZ/2017/CZ 12.07.2017 20170712_DI_Klatovy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2391/2017/DI",
+ "titulo": "Colisión del tren Os 17505 con un automóvil en el paso a nivel P8385, estación de Klatovy, República Checa",
+ "fecha_suceso": "2017-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Klatovy",
+  "provincia": null,
+  "pk": "56,202",
+  "linea": "Horažďovice předměstí – Domažlice",
+  "texto": "Paso a nivel P8385 en el pk 56,202, ámbito de la est. Klatovy, vía única"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 12 de julio de 2017 a las 7:23 h, el tren regional Os 17505 colisionó con un automóvil Volkswagen POLO en el paso a nivel P8385, situado en el pk 56,202 en el ámbito de la estación de Klatovy. El paso a nivel estaba protegido por un dispositivo de enclavamiento luminoso sin barreras y se había activado la alerta luminosa (luces rojas intermitentes) y acústica con 36 segundos de antelación antes de la entrada del tren. La conductora del automóvil no respetó la señal de advertencia y entró indebidamente en el paso a nivel. La conductora falleció en el acto; no hubo heridos en el tren.",
+ "causa_directa": "Entrada indebida de un automóvil en el paso a nivel en el momento en que se emitía la alerta luminosa (con luces rojas intermitentes alternas) y la alerta acústica del dispositivo de enclavamiento del paso a nivel, y en el que un tren se aproximaba al paso a nivel.",
+ "causas_sistemicas": "La conductora no actuó con especial precaución delante del paso a nivel y no se aseguró de que podía cruzarlo de forma segura. Incumplimiento de la señal de advertencia del dispositivo de enclavamiento del paso a nivel. Se han registrado dos incidencias similares previas en el tramo Běšiny – Klatovy con la misma causa, y la DI ha emitido repetidamente recomendaciones anteriores para elevar el nivel de protección de estos pasos a nivel sin barreras.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: iniciar con el gestor de la infraestructura negociaciones sobre la elevación del grado de protección del paso a nivel P8385 y de los demás pasos a nivel concurridos, dotando sus dispositivos de enclavamiento con barreras físicas, para reducir la probabilidad de que un conductor entre en el paso a nivel cuando no responda a la señal de advertencia."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-07-12",
+ "titulo_erail": "Level crossing accident, 12-07-17, open line between Klatovy mesto - Klatovy station (Czech Republic)",
+ "ubicacion_erail": "open line between Klatovy mesto - Klatovy station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4014745,
+ "lng": 13.2741198,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Klatovy",
+ "estacion": "Klatovy"
+}

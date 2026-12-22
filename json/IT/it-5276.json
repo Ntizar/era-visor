@@ -1,0 +1,49 @@
+{
+ "id": "it-5276",
+ "pais": "IT",
+ "erail_id": "IT-5276",
+ "md_es": "md-es/IT/2017/IT 02.03.2017 Relazione Bivio D'Aurisina.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías Mercitalia Rail y locomotora de maniobras sin tripulación en Bivio d'Aurisina",
+ "fecha_suceso": "2017-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bivio d'Aurisina",
+  "provincia": null,
+  "pk": null,
+  "linea": "Villa Opicina – Venecia",
+  "texto": "IV vía, a la altura de la señal repetidora de salida QI de Bivio d'Aurisina"
+ },
+ "entidades": [
+  "Mercitalia Rail",
+  "R.F.I.",
+  "RFI SpA"
+ ],
+ "resumen": "El 2 de marzo de 2017, el tren de mercancías 48748 de Mercitalia Rail, procedente de Villa Opicina con destino a Rovigo, fue impactado por la cola mientras transitaba por el IV vía de la estación de Bivio d'Aurisina. El impacto fue provocado por la locomotora de maniobras diésel D 145 1034 de RFI, sin tripulación, que se había escapado de Villa Opicina y había recorrido de forma autónoma los casi 15 km hasta la estación. Como consecuencia del impacto, el tren de mercancías se rompió a mitad del convoy y se activó el freno de emergencia, interrumpiéndose la circulación en ambas vías de la línea.",
+ "causa_directa": "Incumplimiento de las disposiciones que regulan las modalidades de estacionamiento de la locomotora, en particular la falta de verificación del funcionamiento del freno de estacionamiento mediante la realización de la prueba de tracción.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Recomendación 1 (ANSF y Dirección General de sistemas de transporte fijo del MIT): Sensibilizar al personal encargado de las operaciones de estacionamiento de vehículos sobre la importancia de dichas actividades, en particular la verificación de la eficacia del freno de estacionamiento mediante prueba de tracción.",
+  "Recomendación 2 (ANSF y Dirección General de sistemas de transporte fijo del MIT): Verificar que el personal encargado del control de vehículos rodantes se asegure de la correcta funcionalidad del dispositivo de registro en papel (zona del tacógrafo).",
+  "Recomendación 3 (ANSF y Dirección General de sistemas de transporte fijo del MIT): Verificar que los gestores de infraestructuras y empresas ferroviarias tengan actividades adecuadas de auditoría/inspección sobre su personal con funciones de seguridad para el mantenimiento de competencias y correcta asimilación de procedimientos.",
+  "Recomendación 4 (ANSF y Dirección General del transporte e infraestructuras ferroviarias del MIT): Evaluar la inclusión, entre los requisitos esenciales de seguridad de las S.T.I., de la función de inmovilización automática del vehículo en el momento del estacionamiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-02",
+ "titulo_erail": "Trains collision, 02-03-17, Bivio d'Aurisina (Italy)",
+ "ubicacion_erail": "Bivio d'Aurisina",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7541044,
+ "lng": 13.6559776,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bivio d'Aurisina",
+ "estacion": "Bivio d'Aurisina"
+}

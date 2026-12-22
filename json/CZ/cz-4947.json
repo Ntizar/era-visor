@@ -1,0 +1,43 @@
+{
+ "id": "cz-4947",
+ "pais": "CZ",
+ "erail_id": "CZ-4947",
+ "md_es": "md-es/CZ/2015/CZ03.11.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3564/2015/DI",
+ "titulo": "Colisión de maniobras con otra maniobra detenida en la vía de enlace n.º 90 en la estación Česká Třebová",
+ "fecha_suceso": "2015-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Česká Třebová",
+  "provincia": null,
+  "pk": "0,865",
+  "linea": "501C Česká Třebová grupo de entrada – Odb. Parník",
+  "texto": "Vía de Enlace Sur n.º 90, delante de la señal Lc 403"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC, s. o.)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 3 de noviembre de 2015, una segunda unidad de maniobras operada por ČD Cargo colisionó contra el extremo de una primera unidad de maniobras detenida en la vía de enlace n.º 90 de la estación Česká Třebová, delante de la señal Se 239 en posición «Maniobras prohibidas». La colisión se produjo a unos 30 km/h y provocó el descarrilamiento de los dos últimos vagones de la primera maniobra y daños en la locomotora y la locomotora transportada de la segunda. El maquinista de la segunda unidad de maniobras resultó lesionado. El daño total ascendió a 7 680 500 CZK.",
+ "causa_directa": "Incumplimiento de las condiciones para la circulación según las condiciones de visibilidad durante la maniobra realizada por el maquinista de la 2.ª unidad de maniobras, quien no prestó suficiente atención a la conducción, no vigiló la vía y no actuó de manera adecuada.",
+ "causas_sistemicas": "No fueron detectadas por la Drážní inspekce.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-03",
+ "titulo_erail": "Trains collision, 03-11-15, Ceská Trebová station (Czech Republic)",
+ "ubicacion_erail": "Ceská Trebová station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8969937,
+ "lng": 16.446617,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Česká Třebová",
+ "estacion": "Česká Třebová"
+}

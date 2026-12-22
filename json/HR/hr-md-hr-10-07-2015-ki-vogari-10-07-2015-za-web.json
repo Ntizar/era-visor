@@ -1,0 +1,49 @@
+{
+ "id": "hr-md-hr-10-07-2015-ki-vogari-10-07-2015-za-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 10.07.2015 KI Å vogari 10_ 07_ 2015_za_WEB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-70",
+ "titulo": "Accidente grave en el paso a nivel de Švogari (Kanfanar), colisión tren de mercancías con vehículo, 10 de julio de 2015",
+ "fecha_suceso": "2015-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kanfanar",
+  "provincia": "Istria",
+  "pk": null,
+  "linea": "tramo Kanfanar – Sveti Petar u Šumi",
+  "texto": "Paso a nivel (ŽCP) Švogari, tramo entre las estaciones de Kanfanar y Sveti Petar u Šumi"
+ },
+ "entidades": [
+  "Agencia para la Investigación de Accidentes en el Tráfico Aéreo, Marítimo y Ferroviario (AIN)",
+  "Municipio de Žminj"
+ ],
+ "resumen": "El 10 de julio de 2015 se produjo un accidente grave en el paso a nivel de Švogari, cerca de Kanfanar (Croacia), cuando un tren de mercancías (número 4710) colisionó con un vehículo en dicho paso a nivel. El paso a nivel no estaba señalizado ni contaba con la protección pasiva reglamentaria: el triángulo de visibilidad no tenía las dimensiones necesarias. La señalización de tráfico en los accesos al paso era incompleta y potencialmente confusa. El gestor de la infraestructura ferroviaria no había establecido medidas adicionales ante la visibilidad insuficiente.",
+ "causa_directa": "Colisión de un tren de mercancías con un vehículo en un paso a nivel no señalizado (ŽCP Švogari) cuando se aproximaba el tren número 4710.",
+ "causas_sistemicas": "Inexistencia de parte de la señalización de tráfico en el paso a nivel; señalización de tráfico confusa e incompleta hacia el paso a nivel; protección pasiva inadecuada por triángulo de visibilidad insuficiente; el gestor de la infraestructura viaria no estableció un sistema de control del triángulo de visibilidad fuera de la zona ferroviaria; el gestor de la infraestructura no previó medidas para aumentar la seguridad cuando el triángulo de visibilidad no es satisfactorio; la vegetación boscosa atenúa la señal acústica de precaución del tren hasta hacerla inaudible para los usuarios del paso a nivel.",
+ "recomendaciones": [
+  "SP 6/16: Al gestor de la infraestructura — establecer en todas las líneas un sistema de control del triángulo de visibilidad conforme al Reglamento sobre la forma de garantizar el tráfico en los pasos a nivel ferroviarios y peatonales sobre la línea (NN 111/15).",
+  "SP 7/16: Al gestor de la infraestructura — ajustar la velocidad del tren a la situación real del terreno (triángulo de visibilidad disponible) en los pasos protegidos con señales de tráfico en los que no se cumple el triángulo de visibilidad.",
+  "SP 8/16: Al gestor de la infraestructura — equipar el paso a nivel Švogari con protección activa.",
+  "SP 9/16: Al Municipio de Žminj — equipar la vía de acceso al paso a nivel Švogari con la señalización de tráfico prescrita.",
+  "SP 10/16: Al Municipio de Žminj — establecer un sistema de control del triángulo de visibilidad y coordinarlo con el Gestor de la Infraestructura, y elaborar un plan de mantenimiento del triángulo de visibilidad bajo su competencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-07-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.1171648,
+ "lng": 13.8367337,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kanfanar",
+ "estacion": "Kanfanar"
+}

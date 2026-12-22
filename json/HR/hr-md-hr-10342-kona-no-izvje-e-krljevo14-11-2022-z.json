@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-10342-kona-no-izvje-e-krljevo14-11-2022-z",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2022/HR-10342 - Konačno izvješće Škrljevo14.11.2022 z.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21",
+ "titulo": "Colisión del tren de mercancías n.º 62077 contra vagones abandonados en la estación de Škrljevo, Croacia",
+ "fecha_suceso": "2022-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Škrljevo",
+  "provincia": null,
+  "pk": "641+103",
+  "linea": "M202",
+  "texto": "PK 641+103, vía principal de paso (vía 3) de la estación de Škrljevo"
+ },
+ "entidades": [
+  "HŽ Cargo",
+  "IM (gestor de infraestructura)"
+ ],
+ "resumen": "El tren de mercancías n.º 81278 se descompuso en dos partes al llegar a la estación de Škrljevo, dejando 11 vagones cisterna en la vía 3. El operario de trenes interno autorizó erróneamente al maquinista del tren de mercancías n.º 62077 a superar las señales en rojo, concluyendo que el dispositivo SS estaba averiado, sin verificar visualmente que la vía 3 estaba ocupada. El tren n.º 62077 colisionó a 38 km/h con los vagones abandonados en el PK 641+103.",
+ "causa_directa": "El operario de trenes interno no verificó personalmente el estado de la vía 3 y llegó erróneamente a la conclusión de que el dispositivo SS estaba averiado, autorizando al maquinista del tren n.º 62077 a superar las señales anticipada «PsB» y «B» en rojo, pese a que la vía 3 estaba ocupada por 11 vagones del tren n.º 81278.",
+ "causas_sistemicas": "La comunicación entre el personal del gestor de infraestructura y los maquinistas se realizó fuera del sistema cerrado oficial de comunicación, sin utilizar el método prescrito de comunicación probada. Se reitera la recomendación AIN/06-SR10/2022 sobre esta práctica.",
+ "recomendaciones": [
+  "AIN/06-SR12/2023: El gestor de infraestructura debería desarrollar adicionalmente el proceso tecnológico de trabajo de la estación de Škrljevo para los casos de descomposición de trenes de mercancías con destino final en la estación de Šoići. Destinatario: Agencia de Seguridad Ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-11-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3245462,
+ "lng": 14.5390069,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Škrljevo",
+ "estacion": "Škrljevo"
+}

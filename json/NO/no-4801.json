@@ -1,0 +1,46 @@
+{
+ "id": "no-4801",
+ "pais": "NO",
+ "erail_id": "NO-4801",
+ "md_es": "md-es/NO/2015/NO 20.05.2015 2016-04.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/04",
+ "titulo": "Descarrilamiento de un vagón de mercancías del tren 45958 en Oppegård, línea Østfoldbanen (Noruega)",
+ "fecha_suceso": "2015-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oppegård",
+  "provincia": null,
+  "pk": "18.690",
+  "linea": "Østfoldbanen",
+  "texto": "Entre la estación de Oppegård y la estación de Greverud, ca. pk 18.690, en una curva pronunciada"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 20 de mayo de 2015, hacia las 10:06, un vagón de mercancías Lgjns (de 1976) del tren 45958 descarriló entre las estaciones de Oppegård y Greverud en la línea Østfoldbanen. El tren de Green Cargo AB se dirigía desde Gotemburgo a Alnabru (Oslo). El vagón 3 descarriló durante unos 840 metros tras producirse un despegue de ruedas en el bogie delantero derecho al pasar por una curva pronunciada. La investigación determinó que varios factores contribuyeron al accidente: distribución desigual de la carga, fuertes fuerzas de tope en la curva durante la frenada, posibles grietas preexistentes en la viga longitudinal del vagón y condiciones de la vía cerca del límite de mantenimiento.",
+ "causa_directa": "Despegue de ruedas en el bogie delantero derecho del vagón al encontrarse en una curva pronunciada, posiblemente provocado por la diferencia de peso con el vagón anterior (considerablemente más pesado), generando fuertes fuerzas de tope en la curva cerrada durante una frenada, combinado con la probable existencia de grietas preexistentes en la viga longitudinal del vagón que actuaron como líneas de fractura ante la sobrecarga.",
+ "causas_sistemicas": "Distribución desigual de la carga en el vagón (1,53 veces más carga en el eje trasero que en el delantero); posible estado defectuoso del vagón no detectado en inspecciones visuales; calidad insuficiente de soldaduras en la zona donde las guías de caja de eje están fijadas a la viga longitudinal; partes de la curva de transición cerca del límite de mantenimiento para la torsión de la vía; diseño del vagón Lgjns (bajo peso, corta distancia entre ejes y gran voladizo) que lo hace más propenso al descarrilamiento.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2016/03T: A la Autoridad Ferroviaria Estatal (Jernbaneverket) que solicite a Green Cargo AB que garantice que los futuros trabajos de soldadura en la zona donde las guías de caja de eje están fijadas a la viga longitudinal en los vagones Lgjns se realicen y documenten de acuerdo con las normas de soldadura vigentes.",
+  "Recomendación JB n.º 2016/04T: A la Autoridad Ferroviaria Estatal (Jernbaneverket) que solicite a Green Cargo AB que verifique que los principios de carga vigentes son suficientes para este tipo de vagón."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-20",
+ "titulo_erail": "Train derailment, 20-05-15, Near Oppegård station (Norway)",
+ "ubicacion_erail": "Near Oppegård station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.7651085,
+ "lng": 10.8130379,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oppegård",
+ "estacion": "Oppegård"
+}

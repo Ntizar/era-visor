@@ -1,0 +1,47 @@
+{
+ "id": "hu-6261",
+ "pais": "HU",
+ "erail_id": "HU-6261",
+ "md_es": "md-es/HU/2020/HU-6261_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0418-5",
+ "titulo": "Paso de señal en la Estación de Budapest-Déli: tren 20348-1 no se detuvo y avanzó hacia zona de andenes",
+ "fecha_suceso": "2020-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Budapest-Déli",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Grupo de vías de almacenamiento de la Estación de Budapest-Déli, vía T4, sentido hacia zona de andenes"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 29 de abril de 2020, el tren de composición 20348-1 entró en el grupo de vías de almacenamiento de la Estación de Budapest-Déli a 37-38 km/h sin detenerse en la señal de límite de seguridad al final de la vía T4. El tren cambió indebidamente la aguja 30/b y avanzó unos 280 metros en dirección a la estación de pasajeros hasta detenerse al principio de la vía Cs5, ocupada por los vagones del futuro tren 904. No hubo lesiones personales ni daños materiales. La causa directa fue la combinación de que el maquinista no se detuvo en la señal y de que el jefe de maniobras no recibió el tren ni dio las señales prescritas.",
+ "causa_directa": "El maquinista no se detuvo en el límite de seguridad situado en el extremo de la vía T4 y el jefe de maniobras (revisor) no recibió el tren delante del puesto de guardia B ni dio las señales «¡Despacio!» y «¡Alto!» según lo prescrito por la ÁVU.",
+ "causas_sistemicas": "La sobrecarga de trabajo del personal del puesto de revisor puede impedir el desempeño pleno de sus tareas; el examen de conocimiento de línea vigente de los maquinistas no garantiza un conocimiento de línea efectivamente adecuado y actualizado, y este riesgo no es gestionado por el sistema de gestión de seguridad.",
+ "recomendaciones": [
+  "Mejorar la formación y evaluación del conocimiento de línea de los maquinistas para asegurar un conocimiento técnico y contenido efectivo y actualizado, especialmente en líneas o tramos recorridos con poca frecuencia.",
+  "Gestionar la carga de trabajo del personal del puesto de jefe de maniobras en la estación para garantizar el desempeño íntegro de sus funciones.",
+  "Entrenar al personal en comunicaciones críticas de seguridad mediante ejercicios situacionales, priorizando la transmisión de órdenes claras de parada inmediata ante situaciones de riesgo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-04-29",
+ "titulo_erail": "Spad, 29-04-20, Budapest-Déli pályaudvar (Hungary)",
+ "ubicacion_erail": "Budapest-Déli pályaudvar",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": "Not found in original export",
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4994789,
+ "lng": 19.0248757,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Déli",
+ "estacion": "Budapest-Déli"
+}

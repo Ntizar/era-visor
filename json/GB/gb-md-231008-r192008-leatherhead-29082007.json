@@ -1,0 +1,50 @@
+{
+ "id": "gb-md-231008-r192008-leatherhead-29082007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/231008_R192008_Leatherhead_29082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2008",
+ "titulo": "Atropellamiento de un vigilante de vía durante una patrulla de inspección en la intersección de Leatherhead, Surrey",
+ "fecha_suceso": "2007-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Leatherhead",
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Londres (Waterloo y Victoria) – Horsham vía Dorking (líneas de Portsmouth)",
+  "texto": "Intersección de Leatherhead, a unos 50 m al sur de la estación de Leatherhead, donde las líneas de Bookham se bifurcan de las líneas de Portsmouth"
+ },
+ "entidades": [
+  "Network Rail",
+  "South West Trains"
+ ],
+ "resumen": "El 29 de agosto de 2007, un vigilante de vía de Network Rail fue atropellado y gravemente herido por un tren de pasajeros de South West Trains mientras realizaba trabajos rutinarios de inspección de desvíos y cruceros en la intersección de Leatherhead, cerca de la estación de Leatherhead. El vigilante permaneció en el espacio entre las vías mientras se aproximaban trenes por ambas líneas. Un segundo tren que circulaba en sentido contrario llegó al lugar poco después y se detuvo tras pasar el punto donde yacía el vigilante.",
+ "causa_directa": "El vigilante permaneció en el espacio entre las líneas de Bookham de sentido ascendente y descendente mientras se aproximaban trenes por ambas líneas.",
+ "causas_sistemicas": "La inspección de patrulla de desvíos y cruceros (S&C) se estaba llevando a cabo mientras circulaban trenes, y la industria ferroviaria no había logrado minimizar la exposición de los trabajadores de la vía a los riesgos derivados de esta práctica. Además, no se prohibió el trabajo en zona roja en la intersección de Leatherhead a pesar de los tiempos de visibilidad inadecuados. La dirección no había identificado deficiencias en el método de trabajo utilizado por la cuadrilla de patrulla, y el COSS no había recibido suficiente orientación sobre la colocación de vigías.",
+ "recomendaciones": [
+  "Prohibición del trabajo en zona roja en la intersección de Leatherhead",
+  "Revisión de los arreglos para la inspección de S&C, para proteger al personal de los movimientos de trenes",
+  "Revisión de los arreglos para proteger al personal de patrulla de los movimientos de trenes",
+  "Arreglos para la evaluación y el seguimiento del personal cuyas funciones incluyen la puesta en marcha de sistemas seguros de trabajo en o cerca de la vía",
+  "Implementación de técnicas de inspección mecanizadas para la vía llana",
+  "Normas y procedimientos para la inspección de S&C en rutas donde la inspección de vía llana está mecanizada"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2991176,
+ "lng": -0.3330626,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leatherhead",
+ "estacion": "Leatherhead"
+}

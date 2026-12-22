@@ -1,0 +1,38 @@
+{
+ "id": "uk-1389",
+ "pais": "GB",
+ "erail_id": "UK-1389",
+ "md_es": "md-es/UK/2011/120329_R062012_White_House_Farm_25092011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2012",
+ "titulo": "Colisión entre un tren y un tractor en el paso a nivel trabajado por el usuario White House Farm, Reino Unido",
+ "fecha_suceso": "2011-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Kings Lynn–Watlington",
+  "texto": "Paso a nivel trabajado por el usuario (UWC) White House Farm, entre las estaciones de Kings Lynn y Watlington, vía única"
+ },
+ "entidades": [
+  "First Capital Connect",
+  "Network Rail"
+ ],
+ "resumen": "El 25 de septiembre de 2011, el servicio de las 10:10 de Kings Lynn a Ely, operado por First Capital Connect, embistió a un tractor en el paso a nivel UWC White House Farm. El tractor se incorporó al paso a nivel cuando el tren no estaba a más de 100 metros y circulaba a 70 mph. El conductor del tractor sufrió una clavícula rota, cortaduras y contusiones; el conductor del tren sufrió una lesión en el pecho y shock. El segundo bogie del tren descarriló tras la colisión pero el tren se mantuvo erguido. La evacuación de los pasajeros tardó tres horas debido a que el equipo de alimentación eléctrica se había desprendido y colgaba cerca de la vía.",
+ "causa_directa": "El operador de maniobras dio permiso al conductor del tractor para cruzar antes de confirmar que el tren había pasado, y el conductor del tractor se incorporó al paso a nivel sin comprobar la aproximación de trenes, considerando el permiso como garantía suficiente de seguridad.",
+ "causas_sistemicas": "El método adoptado para el funcionamiento del UWC durante el periodo de uso intensivo (cosecha de remolacha azucarera) no había identificado ni controlado el riesgo derivado de la mala comunicación entre el operador de cambio y el conductor del tractor. Además, la indisponibilidad de personal local capacitado para poner a tierra el equipo de línea aérea retrasó la evacuación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "La RAIB no formuló recomendaciones adicionales dado que ya existían recomendaciones previas y Network Rail había adoptado acciones correctivas. Se identificaron siete puntos de aprendizaje dirigidos a Network Rail sobre transmisión de mensajes críticos para la seguridad, documentación de métodos no estándar, disponibilidad de personal para puesta a tierra, medición de distancias de visibilidad, interacción con usuarios autorizados en evaluaciones de riesgo, comprobación de teléfonos y señales, y actualización de registros de usuarios autorizados.",
+ "fecha": "2011-09-25",
+ "titulo_erail": "Trains collision with an obstacle, 25/09/2011, White House Farm (Hatsons) (United Kingdom)",
+ "ubicacion_erail": "White House Farm (Hatsons)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

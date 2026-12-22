@@ -1,0 +1,42 @@
+{
+ "id": "es-4726",
+ "pais": "ES",
+ "erail_id": "ES-4726",
+ "md_es": "md-es/ES/2015/ES 12.01.2015 160223-150112-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0005/2015",
+ "titulo": "Conato de colisión entre trenes de cercanías por rebase indebido de señal en estación de Barcelona Marina",
+ "fecha_suceso": "2015-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Barcelona Marina",
+  "provincia": "Barcelona",
+  "pk": "364+859",
+  "linea": "266 Bif. Glorias – Bif. Vilanova",
+  "texto": "Señal 3646, PK 364+859, línea 266 Bif. Glorias – Bif. Vilanova"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 12 de enero de 2015 a las 21:14 h, en la estación de Barcelona Marina, se produjo un conato de colisión entre los trenes de cercanías 25780 y 25386, ambos de Renfe Viajeros. El tren 25780 rebasó indebidamente la señal 3646 en indicación de parada y continuó hacia el desvío B3, donde se encontraba enclavado para el itinerario del tren 25386. El maquinista del tren 25386 percibió la presencia del otro tren y detuvo su marcha, evitando la colisión. No hubo heridos ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 25780 por falta de atención, que dio lugar al rebase indebido de la señal 3646 en indicación de parada. Como factor coadyuvante, el incumplimiento normativo al reiniciar la marcha sin haberse comunicado con el puesto de mando.",
+ "causas_sistemicas": "El maquinista tenía solo 13 días de antigüedad en el servicio de Cercanías de Barcelona. La señal 3646 carecía de baliza previa por limitaciones técnicas de distancia. El SGS de Renfe Viajeros no disponía de un procedimiento reglado que garantizara la trazabilidad de la formación práctica para habilitaciones de infraestructura.",
+ "recomendaciones": [
+  "05/15-1 (Destinatario: AESF, Implementador: Adif): Estudiar la posibilidad de cambiar de posición la señal 3646 para mejorar su visibilidad y dotarla, en su caso, de baliza previa.",
+  "05/15-2 (Destinatario e implementador: AESF): Requerir a empresas ferroviarias y administradores de infraestructura que incluyan en sus SGS un procedimiento de trazabilidad de las actuaciones formativas, en especial las prácticas, concretando los modelos de actividad para cada responsable.",
+  "05/15-3 (Destinatario e implementador: AESF): Concretar un plazo máximo para que las disposiciones de la Resolución de 23 de diciembre de 2015 de la AESF estén incorporadas en los SGS de empresas ferroviarias y administradores de infraestructura y sean plenamente operativas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-01-12",
+ "titulo_erail": "Spad, 12-01-15, Barcelona Marina (Barcelona) (Spain)",
+ "ubicacion_erail": "Barcelona Marina (Barcelona)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

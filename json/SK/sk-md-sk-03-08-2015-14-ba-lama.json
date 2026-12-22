@@ -1,0 +1,46 @@
+{
+ "id": "sk-md-sk-03-08-2015-14-ba-lama",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2015/SK 03.08.2015 14_BA LamaÄ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Pasada de señal de Parada (no detención) de un tren de pasajeros en la estación de Bratislava-Lamač",
+ "fecha_suceso": "2015-08-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bratislava-Lamač",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación ferroviaria no autónoma de Bratislava-Lamač, señal 1 de salida con señal Parada"
+ },
+ "entidades": [
+  "ŽSR",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 3 de agosto de 2015 a las 5:59, un tren de pasajeros pasó de largo la señal de Parada (señal 1 de salida) en la estación ferroviaria no autónoma de Bratislava-Lamač, sin detenerse ante la misma. El incidente fue clasificado como categoría C4. No se produjeron consecuencias personales ni materiales.",
+ "causa_directa": "La pasada de la señal de Parada y la no detención del tren ante la señal de salida con la señal 1, Parada.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Para ŽSR: evaluar en NŽST Bratislava-Lamač, así como en otras empresas ferroviarias y en otras líneas, la posibilidad de establecer la transmisión de las señales principales mediante repetidor de señales al vehículo motor.",
+  "Para ZSSK: formación de los maquinistas sobre los procedimientos cuando el tren no es despachado por el jefe de circulación, sino que el «Permiso de salida» lo da al maquinista el personal del tren, y el maquinista en el momento de recibir esta señal no ve la señal de la señal de salida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-08-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1848464,
+ "lng": 17.0507017,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bratislava-Lamač",
+ "estacion": "Bratislava-Lamač"
+}

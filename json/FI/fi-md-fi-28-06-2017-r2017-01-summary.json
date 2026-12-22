@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-fi-28-06-2017-r2017-01-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 28.06.2017 R2017-01 SUMMARY.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2017-01",
+ "titulo": "Fuga de una máquina de mantenimiento de vía en Ylivieska, Finlandia, el 28 de junio de 2017",
+ "fecha_suceso": "2017-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ylivieska",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kokkola–Ylivieska / Ylivieska–Iisalmi",
+  "texto": "Enlace cruzado entre la vía este utilizada por tráfico y la doble vía oeste en construcción, al sur de la estación de Ylivieska; la máquina rodó hacia el norte por la vía utilizada por tráfico durante un kilómetro hasta detenerse en la vía 1 de la estación de Ylivieska"
+ },
+ "entidades": [
+  "Agencia de Transporte de Finlandia (Trafi)"
+ ],
+ "resumen": "Una máquina de mantenimiento de vía autopropulsada utilizada para apisonado se desplazó por sí sola desde el emplazamiento de trabajo al sur de Ylivieska tras no activarse el freno de estacionamiento ni colocarse topeantes. La máquina arrastró un desvío hacia una vía utilizada por tráfico y recorrió un kilómetro hasta detenerse en la estación de Ylivieska, justo antes de que pasaran trenes de mercancías y pasajeros. El incidente dañó el aparato de cambio (25.000 EUR) y retrasó tres trenes de pasajeros, siendo el más afectado con 2,5 horas.",
+ "causa_directa": "La máquina comenzó a rodar después de que se liberaran sus frenos neumáticos, ya que el freno de estacionamiento no había sido activado y no se habían utilizado los topeantes destinados a asegurarla en su lugar.",
+ "causas_sistemicas": "No existía una distribución clara de tareas críticas para la máquina y las operaciones críticas no fueron verificadas al dejarla estacionada. La articulación del sistema de frenos estaba desgastada y mal ajustada sin ser detectada en inspecciones previas. La ubicación elegida conflictuaba con el plan de seguridad del tráfico y la tripulación no había recibido formación al respecto. El contratista no disponía de sistema propio de gestión de seguridad y no fue auditado. La supervisión de seguridad en campo era insuficiente. El control de tráfico carecía de esquema de vías actualizado y los desvíos añadidos no estaban conectados al sistema centralizado de control de tráfico.",
+ "recomendaciones": [
+  "A Trafi: exigir en la fase de licitación que cada contratista principal participe en proyectos de vía que disponga de su propio sistema de gestión de seguridad adaptado a sus características, e incluir la supervisión de dichos sistemas en el proceso de auditoría.",
+  "A Trafi: añadir instrucciones a TURO y Jt sobre los lugares donde puede dejarse estacionado el material rodante y los procedimientos requeridos para asegurarlo en su lugar.",
+  "A Trafi: actualizar la Parte 6 (Dispositivos de seguridad) de RATO para que la sección de un desvío por la que circula tráfico instalada en un tramo de vía utilizado por tráfico esté siempre conectada al circuito de vía del sistema de seguridad ferroviaria como elemento propio y conectada a la supervisión del control de tráfico centralizado cuando sea técnicamente posible.",
+  "A Trafi: especificar con mayor detalle las comprobaciones requeridas durante una inspección de aptitud para el tráfico, así como los criterios de cualificación e independencia de la parte que realiza la inspección.",
+  "A Trafi: aumentar la supervisión en campo de las normativas de seguridad de los trabajos en vía asignando recursos adecuados [reiteración de R2013-02/S346]."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-06-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 64.0719538,
+ "lng": 24.5406515,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ylivieska",
+ "estacion": "Ylivieska"
+}

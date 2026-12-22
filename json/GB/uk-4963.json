@@ -1,0 +1,50 @@
+{
+ "id": "uk-4963",
+ "pais": "GB",
+ "erail_id": "UK-4963",
+ "md_es": "md-es/UK/2015/UK 03.11.2015 Reading_Ruscombe.md",
+ "modelo": "qwen4-max",
+ "expediente": "18/2016",
+ "titulo": "Dos pasos de señal en peligro por fatiga de conductores en Reading Westbury Line Junction y Ruscombe Junction",
+ "fecha_suceso": "2015-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Reading",
+  "provincia": null,
+  "pk": null,
+  "linea": "Up Westbury / Down Relief",
+  "texto": "Señal T1729 en la línea Up Westbury en Reading Westbury Line Junction, al oeste de la estación de Reading (36 millas 29 cadenas); señal T1627 en la línea Down Relief en Ruscombe Junction, cerca de Twyford (29 millas 16 cadenas)"
+ },
+ "entidades": [
+  "DB Schenker Rail (UK)",
+  "DB Cargo (UK) Ltd",
+  "Network Rail",
+  "RSSB",
+  "ORR"
+ ],
+ "resumen": "El 28 de marzo de 2015 a las 08:22 el tren de mercancías 7C29 (servicio Acton–Merehead Quarry), operado por DB Schenker Rail (UK), rebasó la señal en peligro T1729 en Reading Westbury Line Junction a 13 mph (21 km/h), deteniéndose 24 metros más allá. El 3 de noviembre de 2015 a las 06:11 otro tren del mismo servicio, el 7C29, rebasó la señal en peligro T1627 en Ruscombe Junction, cerca de Twyford, a 33 mph (53 km/h), deteniéndose 164 metros después. En ambos casos los conductores declararon haberse quedado dormidos momentáneamente en la aproximación a las señales, por falta de sueño y por encontrarse al final de un largo turno nocturno; ninguno se declaró no apto para el servicio. Las instalaciones de descanso de Acton no eran aptas para su propósito. No hubo daños ni lesiones, y la RAIB investigó ambos incidentes conjuntamente por sus similitudes.",
+ "causa_directa": "Los conductores estaban demasiado fatigados para controlar adecuadamente sus trenes y se quedaron dormidos momentáneamente antes de rebasar las señales; sufrían fatiga por no haber dormido lo suficiente y por estar al final de un largo turno nocturno. Ninguno de los dos se declaró no apto para el servicio.",
+ "causas_sistemicas": "Deficiencias en la supervisión y la gestión en la base de origen de los conductores en Westbury y en el enfoque general de la gestión de la fatiga dentro de la empresa; instalaciones de descanso de Acton no aptas para su propósito; diagramas de servicio y turnos con alto riesgo de fatiga, especialmente nocturnos y con inicios entre las 04:00 y las 08:00 horas (ventana de mínimo circadiano).",
+ "recomendaciones": [
+  "DB Cargo (UK) Ltd: revisar los diagramas de servicio y turnos de los conductores del depósito de Westbury para identificar los de mayor riesgo de fatiga y modificar hora, duración y/u operación de esos trenes, teniendo en cuenta las conclusiones de la investigación, las buenas prácticas, los niveles de plantilla y los comentarios de los conductores.",
+  "Empresas operadoras de mercancías: acelerar la revisión de sus sistemas de gestión del riesgo de fatiga (normas de turnos y plantilla, uso de modelos biomatemáticos como el FRI, formación sobre fatiga, comprobaciones de aptitud al registrarse para el servicio, recogida de comentarios de los trabajadores y detección/tratamiento de trastornos del sueño).",
+  "DB Cargo (UK) Ltd, en cooperación con otras empresas operadoras de mercancías: presentar a RSSB una propuesta de investigación para un análisis más detallado de los patrones de incidentes con datos normalizados, aprovechando los avances en el análisis de datos de SPAD."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe conjunto sobre dos incidentes (28/03/2015 y 03/11/2015); la fecha indicada corresponde al primero. Se identifican además dos puntos de aprendizaje sobre preparación para el servicio/declaración de fatiga y sobre el papel de las siestas y las instalaciones para dormir.",
+ "fecha": "2015-11-03",
+ "titulo_erail": "Spad, 03-11-15, Ruscombe Junction (United Kingdom)",
+ "ubicacion_erail": "Ruscombe Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4592903,
+ "lng": -0.9715095,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Reading",
+ "estacion": "Reading"
+}

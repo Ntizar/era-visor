@@ -1,0 +1,41 @@
+{
+ "id": "cz-461",
+ "pais": "CZ",
+ "erail_id": "CZ-461",
+ "md_es": "md-es/CZ/2008/Investigation_report-10042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1140/08/DI",
+ "titulo": "Colisión de un tranvía vacío descontrolado con otro tranvía en Brno, cruce Husova – Palackého",
+ "fecha_suceso": "2008-04-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brno",
+  "pk": null,
+  "linea": null,
+  "texto": "Cruce de las calles Husova – Palackého, Brno. El vehículo salió del depósito de Medlánky y recorrió vía propia hasta la intersección."
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s.",
+  "Drážní úřad"
+ ],
+ "resumen": "El 10 de abril de 2008, un tranvía KT8D5 n.º 1724 vacío, estacionado en el depósito de Medlánky para una prueba de circulación, se puso en marcha descontrolado tras que una persona no identificada cerrara las puertas desde el exterior. La corrosión del conector KP3 provocó una avería eléctrica que activó simultáneamente las órdenes de freno y marcha, desplazándose el vehículo con máxima potencia de tracción. Aproximadamente 30 segundos después, el tranvía impactó contra la parte trasera de otro tranvía KT8D5 n.º 1711 que giraba en la intersección Husova – Palackého, descarrilando el cuarto bogie del vehículo golpeado. No hubo muertos ni heridos; el tráfico se interrumpió durante 3 horas y 53 minutos con un coste estimado de 3.000.000 CZK.",
+ "causa_directa": "Avería técnica del vehículo: estado de aislamiento deficiente entre los conductores 311 y 283 debido a la corrosión de los contactos del conector KP3 en la cabina de conducción A, lo que permitió la excitación indebida del relé de marcha ORJ.",
+ "causas_sistemicas": "Insuficiencia del proceso de mantenimiento e inspección, que no detectó la corrosión del conector KP3 causada por infiltración prolongada de agua en la cabina A. Deficiencia en el diseño de la instalación eléctrica TV3, donde un único relé (ORJ) decide la configuración marcha/frenado sin garantizar la prioridad del frenado ante fallo del relé.",
+ "recomendaciones": [
+  "A los operadores de tranvías KT8D5 con instalación eléctrica TV3: incluir en los procedimientos tecnológicos de mantenimiento la obligación de inspeccionar el estado de los conectores KP1 a KP4, incluida su parte posterior.",
+  "A la Autoridad Ferroviaria (Drážní úřad): considerar la realización de una modificación en todos los vehículos con instalación eléctrica TV3 que garantice el funcionamiento correcto del pedal de freno en caso de excitación defectuosa del relé ORJ."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-10",
+ "titulo_erail": "Trains collision, 10/04/2008, Palackeho - Hudcova crossing (Czech Republic)",
+ "ubicacion_erail": "Palackeho - Hudcova crossing",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

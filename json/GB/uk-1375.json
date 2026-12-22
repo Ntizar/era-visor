@@ -1,0 +1,51 @@
+{
+ "id": "uk-1375",
+ "pais": "GB",
+ "erail_id": "UK-1375",
+ "md_es": "md-es/UK/2012/130328_R042013_East_Croydon_17022012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "04/2013",
+ "titulo": "Descarrilamiento de un tranvía en los desvíos ECR06M al aproximarse a la parada de tranvía de East Croydon",
+ "fecha_suceso": "2012-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "East Croydon",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "London Tramlink",
+  "texto": "Desvíos motorizados ECR06M, 98 m al este de la parada de tranvía de East Croydon, dirección oeste, cerca del paso a nivel de Billinton Hill"
+ },
+ "entidades": [
+  "London Tramlink",
+  "Tram Operations Ltd (TOL)",
+  "First Group plc",
+  "Bombardier Transportation",
+  "Hanning and Kahl (H&K)",
+  "Transport for London"
+ ],
+ "resumen": "El 17 de febrero de 2012, a las 06:23, el tranvía 2538 descarriló al pasar por encima de los desvíos ECR06M al aproximarse a la parada de tranvía de East Croydon en dirección oeste. El circuito de vía no detectó el tranvía y no bloqueó los desvíos, que se movieron bajo el bogie delantero mientras el vehículo pasaba sobre ellos,forcing a los bogies central y trasero hacia la derecha. El bogie central descarriló cuando las rutas divergieron. Aproximadamente 100 pasajeros abandonaron el tranvía sin heridos.",
+ "causa_directa": "Un circuito de vía no respondió a la presencia del tranvía en aproximación y no bloqueó los desvíos para impedir su movimiento. El circuito de vía no estaba correctamente ajustado y la cabeza del raíl podía estar contaminada de limo, lo que impidió la detección del tranvía.",
+ "causas_sistemicas": "La integración de sistemas era inadecuada: no existía una coordinación adecuada entre los ajustes de los circuitos de vía y las características eléctricas de los tranvías (resistencia de llanta de rueda a llanta de rueda). La modificación del diseño estándar del controlador de desvíos permitió la liberación de datos almacenados que pudo provocar el movimiento intempestivo de los desvíos.",
+ "recomendaciones": [
+  "London Tramlink debe revisar las disposiciones de explotación y señalización en East Croydon para considerar si se está depositando una confianza indebida en el correcto funcionamiento de los circuitos de vía, e implantar medidas adicionales si es necesario.",
+  "London Tramlink debe identificar las zonas de vía pavimentada donde se acumula limo e instaurar un régimen mejorado de inspección y limpieza cuando dicho limo pueda afectar a la operación segura del sistema de tranvías.",
+  "London Tramlink debe realizar una revisión fundamental de los ajustes de los circuitos de vía y de las resistencias de llanta de rueda a llanta de rueda, e implantar un sistema de mantenimiento que garantice que el equipamiento de señalización y los tranvías se mantienen a estándares mutuamente compatibles."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-02-17",
+ "titulo_erail": "Train derailment, 2012-02-17, Croydon tramlink â€“ East Croydon station. (United Kingdom)",
+ "ubicacion_erail": "Croydon tramlink â€“ East Croydon station.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3758448,
+ "lng": -0.0927317,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "East Croydon",
+ "estacion": "East Croydon"
+}

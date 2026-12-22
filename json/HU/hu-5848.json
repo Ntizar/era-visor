@@ -1,0 +1,43 @@
+{
+ "id": "hu-5848",
+ "pais": "HU",
+ "erail_id": "HU-5848",
+ "md_es": "md-es/HU/2018/HU-5848 - 2018-1273-5_ZJ_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-1273-5",
+ "titulo": "Circulación en vía ocupada por tren de mercancías en la estación de Berettyóújfalu (Hungría)",
+ "fecha_suceso": "2018-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Berettyóújfalu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Berettyóújfalu, vía IV, encuentro de trenes regional de pasajeros 6433 con tren de mercancías 47488-1"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros S.A.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 18 de septiembre de 2018, el tren regional de pasajeros número 6433 llegó a la vía IV de la estación de Berettyóújfalu, que estaba ocupada por el tren de mercancías número 47488-1 (353 m de longitud). El agente de circulación designó incorrectamente la vía de entrada y el operador de desvíos la aceptó sin comprobación. El tren de pasajeros retrocedió desde la vía IV hasta la III para poder salir. El suceso no fue comunicado al organismo de investigación por el personal, que tuvo conocimiento del mismo a través de una fuente externa.",
+ "causa_directa": "El operador de desvíos no realizó la comprobación de ocupación de la vía IV antes de aceptar la ruta, y el responsable del tráfico señaló erróneamente la vía de entrada en el aparato de enclavamiento.",
+ "causas_sistemicas": "Comunicación deficiente en el trabajo en equipo; falta de cohesión en el equipo (el operador de desvíos no cuestionó la designación inesperada de vía); cultura de seguridad débil que no fomenta la comunicación de eventos excepcionales; el personal temía represalias por comunicar el suceso; el aparato de enclavamiento obsoleto no comprueba la ocupación de la vía.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El suceso no fue comunicado por el personal al KBSZ. Se detectó el uso de una línea telefónica no grabada para comunicaciones intencionadamente no registradas entre el regulador de tráfico y el agente de circulación. La Comisión de Investigación no pudo realizar inspección in situ por falta de notificación.",
+ "fecha": "2018-09-18",
+ "titulo_erail": "Other event, 18-09-18, Berettyóújfalu (Hungary)",
+ "ubicacion_erail": "Berettyóújfalu",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2121948,
+ "lng": 21.532285,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Berettyóújfalu",
+ "estacion": "Berettyóújfalu"
+}

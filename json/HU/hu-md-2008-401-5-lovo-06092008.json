@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2008-401-5-lovo-06092008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-401-5_Lovo-06092008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-0401-5",
+ "titulo": "Colisión entre tren de pasajeros y vehículo en paso a nivel SR1 de la estación de Lövő (línea Sopron–Szombathely)",
+ "fecha_suceso": "2008-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lövő",
+  "provincia": null,
+  "pk": null,
+  "linea": "Sopron – Szombathely (línea n.º 15)",
+  "texto": "Paso a nivel SR1 en el área de la estación de Lövő, a 145 m del semáforo de entrada «B», sentido Szombathely"
+ },
+ "entidades": [
+  "GySEV Zrt"
+ ],
+ "resumen": "El 6 de septiembre de 2008, el tren regional de pasajeros n.º 9947, que entraba en la estación de Lövő procedente de Szombathely, colisionó con un turismo VW Passat en el paso a nivel SR1, protegido por barreras luminosas que funcionaban correctamente. El conductor del vehículo atravesó el paso a nivel pese a las barreras cerradas. El tren circulaba a unos 66-68 km/h en lugar de los 40 km/h prescritos al pasar junto al semáforo de entrada. Cuatro ocupantes del vehículo fallecieron en el acto y una persona resultó herida grave.",
+ "causa_directa": "El conductor del vehículo inició el cruce del paso a nivel a pesar de la señalización prohibidora de las barreras. Además, el tren n.º 9947 circuló a velocidad excesiva (66-68 km/h) en lugar de los 40 km/h autorizados al pasar junto al semáforo de entrada.",
+ "causas_sistemicas": "La reubicación de la señal de entrada durante las obras de renovación de la estación aumentó la distancia entre la señal y el punto de cruce (301 m). La ausencia de teleseñalización en la línea puede favorecer la práctica del maquinista de mantener alta velocidad hasta cerca del punto de cruce para reducir el tiempo de viaje, lo cual contradice las normas pero no genera una situación de peligro directo por sí sola.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Autoridad Nacional de Transporte formuló observaciones considerando innecesario no emitir recomendaciones dado el exceso significativo de velocidad del tren. GySEV Zrt adoptó medidas post-incidente: uso del accidente en la formación mensual de octubre de 2008 y procedimiento disciplinario contra el maquinista.",
+ "fecha": "2008-09-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.509619,
+ "lng": 16.777372,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lövő",
+ "estacion": "Lövő"
+}

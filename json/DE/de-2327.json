@@ -1,0 +1,43 @@
+{
+ "id": "de-2327",
+ "pais": "DE",
+ "erail_id": "DE-2327",
+ "md_es": "md-es/DE/2013/DE-2327-Hannover-Linden.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-03/007-3323",
+ "titulo": "Descarrilamiento de dos vagones de tren de mercancías en la estación Hannover-Linden (Alemania)",
+ "fecha_suceso": "2013-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hannover-Linden",
+  "provincia": null,
+  "pk": "21,6",
+  "linea": "Wunstorf – Lehrte Nord (VzG 1750 / VzG 1760)",
+  "texto": "Punto de cruce 13 de la estación Hannover-Linden, zona de conexión de las agujas 11 y 12, vía 6"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "EUB"
+ ],
+ "resumen": "El 02.03.2013 a las 01:37 h, el tren de mercancías KT 50528 procedente de Bebra con destino Hamburgo descarriló dos vagones (posiciones 18 y 19) al entrar en la estación Hannover-Linden. El descarrilamiento se produjo en la zona de conexión de las agujas 11 y 12, donde existían desviaciones significativas de la posición nominal de la vía. No hubo heridos ni fallecidos, pero sí daños materiales en la infraestructura y los vehículos.",
+ "causa_directa": "Las desviaciones de la posición nominal de la vía y el error combinado de posición de la vía en el área de la conexión de puntos de cruce de las agujas 11 y 12 de la estación Hannover-Linden provocaron una excitación de los vehículos que causó el descarrilamiento de los vagones 18 y 19.",
+ "causas_sistemicas": "Trabajos de alineación previos no realizados de forma reglamentaria ni técnicamente competente en toda la longitud de la derivación; inspecciones periódicas deficientes que no detectaron las desviaciones pronunciadas de SR; tolerancia del estado defectuoso sin reparación exhaustiva; medición incompleta de la conexión de la derivación tras el descarrilamiento; reanudación del servicio pese a la persistencia de defectos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-03-02",
+ "titulo_erail": "Train derailment, 2013-03-02, Hannover Linden (Germany)",
+ "ubicacion_erail": "Hannover Linden",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3533451,
+ "lng": 9.7173774,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hannover Linden",
+ "estacion": "Hannover Linden"
+}

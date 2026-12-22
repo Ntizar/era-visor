@@ -1,0 +1,43 @@
+{
+ "id": "cz-10103",
+ "pais": "CZ",
+ "erail_id": "CZ-10103",
+ "md_es": "md-es/CZ/2021/CZ-10103 - Investigation_report_Radonice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2220/2021/DI",
+ "titulo": "Colisión del tren Ex 351 con el tren Os 7406 en la estación de adelantamiento de Radonice (República Checa)",
+ "fecha_suceso": "2021-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Radonice",
+  "provincia": null,
+  "pk": "161,638",
+  "linea": null,
+  "texto": "Señal principal (de salida) S1, vía de estación n.º 1, pk 161,638; lugar de colisión en desvío n.º 1, pk 161,551"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de agosto de 2021, el tren de larga distancia Ex 351 rebasó la señal principal de salida S1 con indicación «Alto» en la estación de adelantamiento de Radonice, entrando en el itinerario establecido para el tren regional en sentido contrario Os 7406. Se produjo la colisión entre ambos trenes y el posterior descarrilamiento de los dos trenes. El suceso dejó 3 fallecidos y 56 heridos, con daños materiales estimados en 178 108 332 Kč.",
+ "causa_directa": "Incumplimiento de la señal «Alto» de la señal principal (de salida) S1 de la estación de adelantamiento de Radonice por parte de la persona que conducía el vehículo ferroviario de tracción del tren Ex 351.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 3,
+ "heridos_graves": 26,
+ "notas": "La DI no emitió recomendaciones de seguridad formales, pero advirtió de la necesidad de acelerar la implantación del sistema ETCS como medio técnico de seguridad para impedir la circulación no autorizada más allá de señales prohibitivas. El número final de heridos no se precisó a fecha del informe por desconocerse el alcance de las lesiones de pasajeros de nacionalidad extranjera. El importe del daño no era definitivo.",
+ "fecha": "2021-08-04",
+ "titulo_erail": "Train collision, 4/8/2021, Radonice overtaking station",
+ "ubicacion_erail": "Radonice overtaking station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2980391,
+ "lng": 13.2768738,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Radonice u Kadaně",
+ "estacion": "Radonice u Kadaně"
+}

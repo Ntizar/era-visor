@@ -1,0 +1,44 @@
+{
+ "id": "bg-5466",
+ "pais": "BG",
+ "erail_id": "BG-5466",
+ "md_es": "md-es/BG/2017/BG 12.10.2017 FR_Fire in RS_12 10 2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora eléctrica n.º 44134.2 que atendía el tren rápido n.º 8693 en la estación de Dimitrovgrad (Bulgaria)",
+ "fecha_suceso": "2017-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Dimitrovgrad",
+  "provincia": null,
+  "pk": null,
+  "linea": "Sofía – Plovdiv – Dimitrovgrad – Stara Zagora – Burgas",
+  "texto": "Segunda vía de la estación de Dimitrovgrad, durante maniobra de desacoplamiento de la locomotora tras la llegada del tren rápido n.º 8693"
+ },
+ "entidades": [
+  "BDZ Passenger Transport EOOD",
+  "BDZ Freight Transport EOOD"
+ ],
+ "resumen": "El 12/10/2017, la locomotora eléctrica n.º 44134.2 que atendía el tren rápido n.º 8693 experimentó repetidos circuitos de tierra durante el trayecto desde Sofía hacia Dimitrovgrad. Tras la llegada a la estación de Dimitrovgrad y durante una maniobra de desacoplamiento, se encendió la lámpara indicadora de peligro de incendio y se observó humo bajo el segundo bogie. Se constató emisión de llamas alrededor del módulo de lectura de potencia eléctrica en la sala de máquinas. El incendio fue sofocado por el Servicio de Seguridad Contra Incendios a las 17:32 h mediante extintores portátiles.",
+ "causa_directa": "Circuito a tierra que evolucionó hasta convertirse en cortocircuito, con descarga superficial en un elemento aislante de textolita que soporta el sistema de barras colectoras del devanado secundario del transformador de tracción. El circuito a tierra se produjo por el envejecimiento de la superficie de las placas soporte de textolita, contaminadas con polvo metálico y con condensación de humedad debida a diferencias de temperatura. El arco eléctrico y el cobre fundido generaron las condiciones para la ignición del aislamiento del cableado y el incendio.",
+ "causas_sistemicas": "Envejecimiento de los elementos aislantes de textolita sin renovación adecuada; contaminación por polvo metálico y humedad en la zona del transformador de tracción; insuficiencia de los sistemas de detección y extinción de incendios existentes en las locomotoras series 43, 44 y 45; deficiencias en las inspecciones operativas previas que no permitieron detectar el deterioro de los aislantes.",
+ "recomendaciones": [
+  "Refuerzo del control sobre la realización de las inspecciones operativas de las locomotoras en los principales depósitos de locomotoras y en las estaciones operativas. Destinatario: BDZ Passenger Transport EOOD y BDZ Freight Transport EOOD.",
+  "Modernización de las locomotoras mediante la instalación de nuevos sistemas de señalización de incendios y extinción de incendios orientados a una reacción rápida y oportuna por parte de la dotación. Destinatario: BDZ Passenger Transport EOOD y BDZ Freight Transport EOOD.",
+  "Mejora del sistema existente de extinción de incendios y adición de sensores de detección de humo y llama en las zonas de riesgo, conectados al sistema de señalización de incendios. Destinatario: BDZ Passenger Transport EOOD y BDZ Freight Transport EOOD.",
+  "Eliminación de las causas de aparición de procesos de descarga en las placas de aislamiento de textolita que soportan el sistema de barras de baja tensión del transformador de potencia; aislamiento adecuado de las barras en la zona de transición a través de las placas de soporte de textolita. Destinatario: BDZ Passenger Transport EOOD y BDZ Freight Transport EOOD."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-10-12",
+ "titulo_erail": "Fire in RS, 12-10-17, Dimitrovgrad rail station (Bulgaria)",
+ "ubicacion_erail": "Dimitrovgrad rail station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

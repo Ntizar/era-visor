@@ -1,0 +1,44 @@
+{
+ "id": "hu-md-hu-10324-2022-1184-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2022/HU-10324 - 2022-1184-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-1184-5",
+ "titulo": "Descarrilamiento de locomotora sin tren en la salida de la estación de Kaposvár, Hungría",
+ "fecha_suceso": "2022-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kaposvár",
+  "provincia": null,
+  "pk": "297+98",
+  "linea": null,
+  "texto": "Vía en llano a la salida de la zona de maniobras del extremo superior de la estación de Kaposvár, PK 297+98"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 21 de octubre de 2022 a las 2:57, la locomotora sin tren nº 14879 descarriló al salir de la estación de Kaposvár, con su eje delantero, circulando a 40-41 km/h. La causa directa fue una deformación del raíl que superaba el límite fuera de servicio en el lugar del accidente. Se detectó un defecto de subestructura en la vía que provocaba una larga serie de intervenciones ineficaces por parte de la unidad local de mantenimiento de vía. No hubo lesiones personales.",
+ "causa_directa": "En el lugar del accidente existía una deformación del raíl en el plano de la vía que estaba dentro del límite fuera de servicio y provocó el descarrilamiento de la locomotora.",
+ "causas_sistemicas": "El gestor de infraestructuras (MÁV Zrt.) no tiene un concepto para la reparación de los casi 500 km de vía con defectos de subestructura en todo el país, y las reparaciones de subestructura solo se llevan a cabo de forma ad hoc, lo que no permite la eliminación a largo plazo del problema a nivel de red.",
+ "recomendaciones": [
+  "BA2022-1184-5-01: La TSB recomienda a MÁV Zrt. que desarrolle e implemente un concepto ejecutable para la eliminación de los defectos de subestructura en su red. Dirigida a: Departamento de Autoridad Ferroviaria, Ministerio de Construcción y Transporte. Responsable de la implementación: MÁV Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-10-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3526761,
+ "lng": 17.7948926,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaposvár",
+ "estacion": "Kaposvár"
+}

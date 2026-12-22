@@ -1,0 +1,46 @@
+{
+ "id": "hu-467",
+ "pais": "HU",
+ "erail_id": "HU-467",
+ "md_es": "md-es/HU/2007/2007-328-5_Keleti-07092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-328-5",
+ "titulo": "Descarrilamiento de tren regional en la estación de Budapest Keleti por fallo en la fijación del punto de cruce n.º 6",
+ "fecha_suceso": "2007-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budapest Keleti",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Punto de cruce n.º 6, zona de las agujas exteriores de la estación de Budapest Keleti, sentido hacia Sülysáp"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 7 de septiembre de 2007, el tren suburbano n.º 3434 que salía de la estación de Budapest Keleti con destino a Sülysáp se descarriló al pasar por el punto de cruce n.º 6. Los coches n.º 1-2 y 4-5 descarrilaron con un número variable de ejes (de 1 a 4), sin volcadura lateral. No hubo heridos, pero se produjeron daños en los vagones y en la vía. El incidente causó importantes retrasos en el tráfico ferroviario al ocurrir en hora punta del viernes por la tarde.",
+ "causa_directa": "La falta de un pasador de seguridad en el tornillo de fijación de la varilla de accionamiento del punto móvil del desvío de cruce n.º 6 provocó la separación del gancho de suspensión; debido a la elasticidad de la punta móvil, esta se acercó críticamente al carril adyacente, causando el descarrilamiento.",
+ "causas_sistemicas": "Durante la última reparación de la hoja del punto no se realizó el aseguramiento de los tornillos y la deficiencia no fue detectada en la recepción del trabajo. Las inspecciones periódicas de desvíos tampoco detectaron la falta de dispositivos de aseguramiento ni el aflojamiento de los tornillos. La normativa de inspección vigente no cubre la unión atornillada que falló.",
+ "recomendaciones": [
+  "BA-2007-328-5-01: Se recomienda a las empresas ferroviarias que exijan que tras la reparación de las agujas solo se reciban y pongan en servicio equipos montados correctamente por personal cualificado, revisando la práctica de recepción y elaborando directrices detalladas sobre los aspectos a verificar."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-09-07",
+ "titulo_erail": "Train derailment, 07/09/2007, Budapest-Keleti station (Hungary)",
+ "ubicacion_erail": "Budapest-Keleti station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.500412,
+ "lng": 19.08398,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Keleti",
+ "estacion": "Budapest-Keleti"
+}

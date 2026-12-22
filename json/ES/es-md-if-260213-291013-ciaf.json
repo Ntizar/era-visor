@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-260213-291013-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_260213_291013_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0015/2013",
+ "titulo": "Colisión lateral entre tren de cercanías y vehículo precipitado desde paso superior carretero entre San Fernando de Henares y Coslada",
+ "fecha_suceso": "2013-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Madrid",
+  "pk": "16+100",
+  "linea": "930 Madrid-Atocha Cercanías a San Fernando de Henares",
+  "texto": "PK 16+100, entre las estaciones de San Fernando de Henares y Coslada, vía I, municipio de Coslada"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de febrero de 2013 a las 09:05, un vehículo de carretera se precipitó desde un paso superior carretero (calle La Rioja) al gálibo de la línea 930 entre las estaciones de San Fernando de Henares y Coslada. El tren de cercanías 21626 detectó el vehículo a tiempo y se detuvo sin colisionar. Sin embargo, el puesto de mando no pudo avisar a tiempo al maquinista del tren 21809, que circulaba a 82 km/h por la vía I; éste aplicó el freno de urgencia pero golpeó lateralmente el vehículo antes de detenerse. El conductor del vehículo resultó herido leve.",
+ "causa_directa": "Invasión del gálibo de vía por un vehículo de carretera que se precipitó desde un paso superior carretero tras la rotura de la barandilla metálica por impacto.",
+ "causas_sistemicas": "La barandilla del paso superior tenía una altura de 98 cm con solo 3 tubos metálicos horizontales y existía un desnivel de 15 cm entre la calzada y la barandilla, lo que facilitó la penetración del vehículo. No había malla anticaída de objetos en ese punto.",
+ "recomendaciones": [
+  "Estudiar la posibilidad de exigir en los proyectos de construcción de pasos superiores la aplicación de la vigente «Orden Circular 23/2008 sobre criterios de aplicación de pretiles metálicos en carretera», de la Dirección General de Carreteras del Ministerio de Fomento. (Destinatario: Adif)",
+  "Estudiar la posibilidad de la instalación de caída de objetos a la vía relacionándola con la señalización ferroviaria, en aquellos casos en que los tráficos de carretera y ferroviarios lo aconsejen y las instalaciones existentes lo hagan viable. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-02-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

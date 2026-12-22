@@ -1,0 +1,47 @@
+{
+ "id": "si-md-si-10878-final-report-med-postajama-la-ko-in-celje-23-11-201",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2018/si-10878 - final report, med postajama laško in celje, 23. 11. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-35/2018/1",
+ "titulo": "Roce del tren IC n.º 18 con máquina perforadora cargada sobre vagón entre las estaciones de Laško y Celje, Eslovenia",
+ "fecha_suceso": "2018-11-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "524,125",
+  "linea": "Zidani Most - Šentilj d.m., línea principal n.º 30",
+  "texto": "Entre las estaciones de Laško y Celje, pk 524,125, vía derecha (vía única reconfigurada por cierre de la vía izquierda), sentido Ljubljana–Maribor"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura d.o.o.",
+  "SŽ-Potniški promet d.o.o.",
+  "SŽ-VIT d.o.o.",
+  "Kolektor Koling d.o.o.",
+  "CGP Novo Mesto",
+  "SGD Celje",
+  "Geokop inženiring",
+  "Tegrad"
+ ],
+ "resumen": "El 23 de noviembre de 2018 a las 14:32 h, el tren de viajeros IC n.º 18 (Ljubljana–Maribor) rozó con su lado izquierdo un elemento de acoplamiento de una máquina perforadora autopropulsada sobre orugas Comacchio MC 600, cargada sobre un vagón plataforma Laaps, situada en el exterior de la vía izquierda cerrada pero invadiendo el gálibo de la vía derecha por la que circulaba el tráfico. El suceso ocurrió durante la renovación de la vía izquierda entre Rimske Toplice, Laško y Celje, con tráfico desviado a vía única por la vía derecha. Se rompieron 6 vidrios, el espejo frontal izquierdo y se dañaron puertas y chapa lateral del EMG 312-119/120-317-110. La línea estuvo cerrada entre 14:32 y 15:52 h; los pasajeros fueron trasladados en autobús a Celje.",
+ "causa_directa": "La invasión del perfil dinámico libre de la vía derecha por la máquina perforadora (propiedad del subcontratista Geokop inženiring, cargada sobre vagón del subcontratista Tegrad) durante la ejecución de trabajos en el exterior de la vía izquierda cerrada, sin detener el tráfico de trenes por la vía adyacente como exigían las disposiciones básicas de seguridad.",
+ "causas_sistemicas": "Protección inadecuada de la zona de trabajo: no se marcó el perfil dinámico normal de la vía de circulación mediante cuerdas de advertencia en los perfiles angulares, como prescribía el punto 19 del Plan de Seguridad. El vigilante de vía no notificó a los jefes de estación ni al vigilante principal de la zona de trabajo, infringiendo el Reglamento de Tráfico y el Aviso n.º 278.1-3/2018. Deficiencias en la elaboración y aplicación del plan de seguridad para la gestión del tráfico durante renovaciones de vía en línea de doble vía con tráfico desviado.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura d.o.o.: implicarse activamente en la elaboración del plan de seguridad, redactado por fases individuales de la renovación inversora de la vía o línea (fase de construcción, instalación y trabajos finales), debido a la especificidad de los procesos tecnológicos y de la mecanización.",
+  "A SŽ-Infrastruktura d.o.o.: supervisar la seguridad durante la ejecución de trabajos en la vía cerrada y la protección de la delimitación entre la vía de circulación y la vía cerrada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

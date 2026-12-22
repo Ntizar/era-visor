@@ -1,0 +1,46 @@
+{
+ "id": "be-md-be-6205-resume-liege-guillemins",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2019/BE-6205 - resume-Liege-Guillemins.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros vacío en la entrada de la estación de Liège-Guillemins",
+ "fecha_suceso": "2019-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Liège-Guillemins",
+  "provincia": "Lieja",
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío a la entrada del recinto de la estación de Liège-Guillemins, zona 14AE"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 11 de julio de 2019, un tren de viajeros SNCB quedó detenido en la estación de Waremme por una avería técnica y fue remolcado hasta Liège-Guillemins por una locomotora de socorro tipo 18. A las 9:48, al llegar a la entrada de la estación, los primeros vagones descarrilaron en un desvío. No hubo víctimas y los daños materiales fueron leves. El OI decidió investigar tras detectar complejidad en el análisis y falta de consenso entre SNCB e Infrabel. Se encargó a la empresa Mastéris un análisis paramétrico y simulaciones informáticas para identificar la conjugación de factores que contribuyeron al descarrilamiento.",
+ "causa_directa": "La conjugación de múltiples factores —frenado dinámico (reostático) exclusivo a alta intensidad (150 kN), ancho de vía superior al nominal (hasta 1461 mm frente a 1448 mm), perfil de riel desgastado, defecto de gauche (desviación lateral del bogie y/o vía) y coeficiente de fricción elevado por carril seco— generó condiciones capaces de superar los criterios de descarrilamiento (levantamiento de rueda y ratio Y/Q) en la zona sensible de curvas y contracurvas a la entrada de la estación.",
+ "causas_sistemicas": "Uso exclusivo del freno dinámico en zona con velocidad limitada a 30 km/h con curvas y contracurvas, pese a la existencia de una norma interna SNCB que prohíbe esta práctica. Falta de registro de parámetros clave como la intensidad del frenado dinámico, el coeficiente de adherencia y mediciones de ancho de vía. Presencia de elementos del material rodante modificados sin registro previo al llegada del OI, contraviniendo el artículo 8 del Real Decreto de 16/01/2007. Ausencia de consenso entre SNCB e Infrabel sobre las causas.",
+ "recomendaciones": [
+  "Las partes interesadas deberían recopilar todos los datos útiles relativos a la infraestructura, al material rodante y a las acciones realizadas por los operadores para determinar los factores contributivos al accidente.",
+  "Se debería preservar el estado del lugar del accidente (material rodante, gancho de acoplamiento, mangueras neumáticas) sin modificaciones previas sin registro ni fotografía, conforme al artículo 8 del RD 16/01/2007."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6243785,
+ "lng": 5.5665643,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liège-Guillemins",
+ "estacion": "Liège-Guillemins"
+}

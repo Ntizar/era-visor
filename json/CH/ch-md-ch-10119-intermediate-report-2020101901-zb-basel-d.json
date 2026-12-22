@@ -1,0 +1,46 @@
+{
+ "id": "ch-md-ch-10119-intermediate-report-2020101901-zb-basel-d",
+ "pais": "CH",
+ "erail_id": null,
+ "md_es": "md-es/CH/2020/CH-10119 - Intermediate report - 2020101901_ZB_Basel_D.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020101901",
+ "titulo": "Incidentes con fuga de ácido clorhídrico en vagones cisterna Zacns en Basilea SBB RB y Lüsslingen (Suiza)",
+ "fecha_suceso": "2020-10-19",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Basilea SBB RB",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Haz de entrada A, Basilea SBB RB. Segundo incidente en Lüsslingen (SO) durante maniobra de clasificación desde Solothurn hasta Arch."
+ },
+ "entidades": [
+  "Ermewa SA",
+  "SBB",
+  "HAW Linings GmbH",
+  "Tatrawagonka a. s.",
+  "Thommen-Furler AG",
+  "Chiresa AG",
+  "Lormafer"
+ ],
+ "resumen": "El 19 de octubre de 2020 en Basilea SBB RB se detectó una fuga de ácido clorhídrico (~1000 litros) desde un orificio en un vagón cisterna Zacns durante un control técnico. Un inspector resultó intoxicado y fue trasladado al hospital. El 6 de julio de 2021, en Lüsslingen, otro vagón cisterna de la misma serie (N-310-02) presentó una fuga similar por humo y líquido escapando cerca de la abertura de acceso. En ambos casos el revestimiento protector interior de caucho (HAW-H94) falló, permitiendo que el ácido contactara con el manto de acero y generara corrosión hasta perforarlo.",
+ "causa_directa": "Fallo del revestimiento protector interno de caucho (HAW-H94), que permitió la corrosión del ácido clorhídrico sobre el manto de acero del vagón cisterna hasta provocar una perforación y fuga de mercancías peligrosas.",
+ "causas_sistemicas": "Posibles defectos de calidad en la fabricación del revestimiento protector no detectados durante las inspecciones iniciales. Marcas de abrasión extraordinarias en un vagón nuevo apuntan a defectos de fabricación. No se puede excluir que otros vagones idénticos de la serie N-310-02 puedan presentar perforaciones similares.",
+ "recomendaciones": [
+  "Retirar de servicio todos los vagones cisterna Zacns de la serie N-310-02 equipados con el revestimiento protector HAW-H94 y someter dicho revestimiento a revisión por un organismo independiente (dirigida a NSA-NL y NSA-FR vía Oficina Federal de Transportes BAV).",
+  "Investigar si otros vagones cisterna con revestimiento protector comparable podrían estar afectados y adoptar las medidas correspondientes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

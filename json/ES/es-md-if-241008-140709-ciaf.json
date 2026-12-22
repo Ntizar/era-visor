@@ -1,0 +1,44 @@
+{
+ "id": "es-md-if-241008-140709-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-241008-140709-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0054/2008",
+ "titulo": "Descarrilamiento de tren de mercancías por rotura de rueda en la estación de Moncófar (Castellón)",
+ "fecha_suceso": "2008-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Moncófar",
+  "provincia": "Castellón",
+  "pk": "48,748",
+  "linea": "600 Valencia Estación del Nord - San Vicente de Calders",
+  "texto": "Cambios de salida de la estación de Moncófar, lado Tarragona, vía 2, tramo Sagunt - Vila-Real"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 24 de octubre de 2008 a las 6:28 h, el tren de mercancías 50460 de Renfe Operadora, con origen en Silla y destino Tarragona/Bilbao, descarriló a la altura de los cambios de salida de la estación de Moncófar (vía 2, lado Tarragona). La locomotora quedó volcada interceptando las dos vías generales y 6 de los 15 vagones descarrilaron. El maquinista resultó herido leve. La causa fue la rotura de la rueda izquierda del tercer eje del segundo bogie, originada por una entalla producida por las garras del torno empleado para el retorneado de ruedas.",
+ "causa_directa": "Rotura de la rueda izquierda del tercer eje, primero del segundo bogie, originando el decalado y siendo la rueda derecha la que golpea en la pata de liebre y provoca el remonte de la pestaña y el descarrilamiento. La rotura fue provocada por una entalla desde la que se desarrolla una grieta que por fatiga progresa hasta producir el colapso del material.",
+ "causas_sistemicas": "La entalla fue producida por las garras del torno empleado para el retorneado de las ruedas después del calado de centros. Existían referencias previas de otras dos ruedas del mismo tipo encontradas agrietadas días antes del accidente, con las mismas marcas coincidentes con las garras del torno.",
+ "recomendaciones": [
+  "54/08-1 (Renfe Operadora): Establecer procedimientos y fichas de inspección para comprobación de entallas o marcas de sujeción de torno, inspección por magnetoscopia de la zona afectada y eliminación de las citadas marcas, afectando a todos los tipos de ruedas torneadas en los tornos que produzcan el problema.",
+  "54/08-2 (Renfe Operadora): Establecer para cada serie de vehículos afectados un plan de actuación indicando en qué intervención de mantenimiento se realizará la aplicación de cada procedimiento e introducir estas operaciones en los Planes de Mantenimiento.",
+  "54/08-3 (Renfe Operadora): Seguimiento del avance de las actuaciones y resultado en cada serie, llevando un control de resultados; cuando se garantice la desaparición del problema, modificar los Planes de Mantenimiento adaptándolos al plan normal de este tipo de ejes.",
+  "54/08-4 (Renfe Operadora): Modificar en el procedimiento de torneado los sistemas de sujeción de las ruedas para garantizar que no se producen entallas o marcas, estableciendo en el control de calidad una ficha de inspección de comprobación a la salida del torno.",
+  "54/08-5 (Empresas Ferroviarias / Centros de Mantenimiento / Adif): Comunicar todas las actuaciones anteriores a las Empresas Ferroviarias cuyas ruedas hayan podido ser torneadas en tornos que produzcan entallas o marcas, introduciendo actuaciones similares en sus planes de mantenimiento y comprobando que los torneados de las empresas fabricantes no produzcan los citados defectos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fr-md-balbigny-vf-250111",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2011/Balbigny_VF-250111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-002",
+ "titulo": "Colisión entre un tren de mercancías y un convoy excepcional en el PN n.º 222 de Balbigny (Loira)",
+ "fecha_suceso": "2011-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Loira (42)",
+  "pk": null,
+  "linea": "Roanne – Saint-Étienne",
+  "texto": "Paso a nivel n.º 222, Balbigny, camino del bosque verde"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 25 de enero de 2011, poco después de las 8:00, un tren de mercancías que circulaba por la línea Roanne–Saint-Étienne embistió en el paso a nivel n.º 222 de Balbigny un convoy excepcional que transportaba dos vigas de acero. El remolque del conjunto rodante quedó atascado en un badén de la carretera y el convoy se inmovilizó sobre la plataforma ferroviaria. El tren impactó contra el convoy a 63 km/h, proyectando la locomotora al aire y causando daños materiales importantes tanto en el convoy como en el tren y la infraestructura. El maquinista resultó ligeramente herido.",
+ "causa_directa": "La inmovilización en la zona de servidumbre ferroviaria del conjunto por carretera, cuyo remolque quedó atascado en el badén que presenta la vía en ese punto. El conjunto se adentró muy probablemente en el paso a nivel sin que su remolque hubiera sido previamente alzado para aumentar su altura libre al suelo.",
+ "causas_sistemicas": "Complejidad y ambigüedad de la reglamentación que rige las condiciones de paso de pasos a nivel por convoys excepcionales, que dificulta su comprensión por parte de los transportistas. Infravaloración por parte del transportista del riesgo que presentaba dicho paso para un vehículo largo y lento.",
+ "recomendaciones": [
+  "R1 (Delegación para la Seguridad y el Tráfico por Carretera): Modificar en el decreto de 4 de mayo de 2006 las reglas de paso de vías férreas del artículo 12 a fin de hacerlas más fácilmente aplicables por los transportistas.",
+  "R2 (Dirección General de Infraestructuras, Transportes y Mar): Invitar a los prefectos a hacer instalar paneles de señalización apropiados en la aproximación a los pasos a nivel identificados por la SNCF como presentando dificultades de paso para vehículos rebajados.",
+  "R3 (Dirección General de Infraestructuras, Transportes y Mar): Hacer que RFF y la SNCF diseñen y difundan entre las organizaciones profesionales del transporte por carretera información sobre la peligrosidad particular de los pasos a nivel para convoys excepcionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

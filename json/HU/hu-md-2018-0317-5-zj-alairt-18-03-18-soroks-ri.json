@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2018-0317-5-zj-alairt-18-03-18-soroks-ri",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-0317-5_zj_alairt 18-03-18, Soroksári.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0317-5",
+ "titulo": "Descarrilamiento de un eje de locomotora en la vía X del aparato de clasificación de Soroksári út (Hungría)",
+ "fecha_suceso": "2018-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Soroksári út",
+  "provincia": null,
+  "pk": null,
+  "linea": "Rajka – aparato de clasificación de Soroksári út",
+  "texto": "Vía X del aparato de clasificación de Soroksári út, Budapest"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Floyd Zrt."
+ ],
+ "resumen": "El tren de mercancías n.º 44281, remolcado por la locomotora 91 55 0450 007-4 desde Ferencváros hacia el aparato de clasificación de Soroksári út, descarriló con un eje al entrar en la vía X a una velocidad de aproximadamente 18 km/h, superando los 10 km/h permitidos. La rueda delantera izquierda cayó entre las vías y, tras recorrer 26 traviesas, la rueda delantera derecha saltó por encima del carril derecho. Entre la huella de descarrilamiento y el salto, el riel se rompió en ambos carriles. No hubo lesionados ni daños en la mercancía; los daños en la locomotora fueron leves.",
+ "causa_directa": "Estado muy deteriorado y envejecido de la vía en toda la estación; en el lugar del accidente la locomotora aplastó los raíles bajo sí misma. Además, el tren superó considerablemente la velocidad autorizada (18 km/h frente a 10 km/h), aumentando las fuerzas sobre la vía.",
+ "causas_sistemicas": "La vía electrificada solo es transitable para locomotoras eléctricas en un tramo corto (161 m), lo que induce al maquinista a exceder la velocidad para alcanzar el final de la vía en pendiente ascendente. Por la vía de mala calidad circulan habitualmente locomotoras con carga por eje superior a la autorizada (la locomotora superaba en un 8,4 % la carga por eje permitida). La suciedad de la vía impide una supervisión adecuada. El permiso de tipo y el permiso de puesta en servicio de la locomotora no están en concordancia. La Instrucción de Ejecución de Estación contiene datos falsos sobre la longitud de la vía electrificada. Tras un descarrilamiento similar en 2015 no se adoptaron medidas correctivas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-03-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

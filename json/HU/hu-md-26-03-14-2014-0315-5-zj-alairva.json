@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-26-03-14-2014-0315-5-zj-alairva",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/26-03-14- 2014-0315-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-315-5",
+ "titulo": "Accidente ferroviario en metro M2 de Budapest entre Keleti pályaudvar y Puskás Ferenc Stadion por desprendimiento de panel",
+ "fecha_suceso": "2014-03-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": "67+90",
+  "linea": "M2",
+  "texto": "Túnel entre las estaciones Keleti pályaudvar y Puskás Ferenc Stadion, dirección a Keleti pályaudvar, pk 67+90"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El tren n.º K16 del metro M2 de Budapest se detuvo e quedó inmovilizado en el túnel entre las estaciones Keleti pályaudvar y Puskás Ferenc Stadion debido al desprendimiento de la tapa del Input Box del primer coche motor. La tapa desprendida provocó un cortocircuito y daños mecánicos que desconectaron los interruptores generales y dañaron la válvula del depósito de aire. Los pasajeros fueron evacuados a pie a través del túnel hasta la estación Keleti pályaudvar. El tren de asistencia K11 impactó contra la tapa, quedando también detenido. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "Las varillas roscadas de los mecanismos de bloqueo de la tapa del Input Box se rompieron como consecuencia del efecto combinado de la calidad del material de la varilla roscada (vacíos de fundición), de las tuercas bajas empleadas y de las vibraciones mecánicas durante la marcha. La tapa solo quedó sostenida por los cables de puesta a tierra y al chocar con elementos estructurales de la vía se desprendió, provocando cortocircuitos y daños.",
+ "causas_sistemicas": "El diseño y la ubicación de las cerraduras impiden verificar su estado abierto/cerrado salvo desde un pozo de inspección, y su integridad solo tras desmontaje. La tecnología de mantenimiento vigente asignaba la inspección del Input Box no a la inspección diaria sino a un evento de mantenimiento de nivel superior, con menor frecuencia.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-03-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "bg-md-fr-bg-2010-03-07-fire-in-rs-bg",
+ "pais": "BG",
+ "erail_id": null,
+ "md_es": "md-es/BG/2010/FR_BG_2010_03_07_Fire_in_RS_BG.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en el tren de pasajeros n.º 80251 en el tramo Aytos–Búlgarovo (Bulgaria), EMV serie 32-00",
+ "fecha_suceso": "2010-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Aytos",
+  "provincia": "Burgas",
+  "pk": "260+650",
+  "linea": "Karnobat–Burgas",
+  "texto": "Tramo entre estaciones Aytos y Búlgarovo, vía n.º 1, dirección Karnobat–Burgas, pk 260+650"
+ },
+ "entidades": [
+  "«BDŽ – Transporte de Pasajeros» EOOD",
+  "«BDŽ – Material motor de tracción (locomotoras)» EOOD",
+  "Empresa Pública «Compañía Nacional de Infraestructura Ferroviaria»",
+  "Agencia Ejecutiva «Administración Ferroviaria»"
+ ],
+ "resumen": "El 3 de julio de 2010, el tren suburbano de pasajeros n.º 80251, atendido por una EMV n.º 32-157.0/32-358.4, salió de la estación de Aytos en dirección a Burgas cuando comenzó a salir humo y chispas del segundo coche remolcado n.º 32-357.4. El maquinista aplicó frenado de emergencia y el tren se detuvo a 1150 m de la estación. Los ocupantes fueron desembarcados y el incendio fue extinguido por bomberos a las 07:30. La causa fue un cortocircuito en el circuito de potencia originado por la perforación de diodos avalancha del rectificador de tracción, agravada por la humedad de la lluvia torrencial nocturna.",
+ "causa_directa": "Cortocircuito surgido en el circuito de potencia en modo marcha de la sección n.º 32-157.0/32-357.4 de la EMV tras la salida del tren de Aytos, provocado por la perforación de los diodos avalancha del brazo VP1 del rectificador de tracción, causada por una avería previa en el controlador principal no corregida tras la reparación de depósito.",
+ "causas_sistemicas": "Deficiencias en el trabajo y control del personal de reparación durante la GPR de la EMV en el depósito de Plovdiv-zona Stara Zagora. Falta de verificación de la distribución de corriente en los diodos tras la sustitución del controlador principal. No actuación de la protección contra sobrecorriente del rectificador por ajuste incorrecto o deficiencias en su reparación. Ausencia de requisito normativo para comprobar los elementos del rectificador tras reparaciones parciales. Certificado de seguridad caducado desde julio de 2009. Condición ambiental de gran humedad que redujo la rigidez dieléctrica de los diodos.",
+ "recomendaciones": [
+  "«Ferrocarriles Estatales Búlgaros» EAD debe renovar el certificado de seguridad de aptitud para circular, caducado desde 01.07.2009.",
+  "«Ferrocarriles Estatales Búlgaros» EAD debe ordenar instrucción especial a tripulaciones sobre peligro de incendios en rectificadores de tracción, controladores principales, reactores y cables de EMV serie 32-00.",
+  "Experimentar e implantar sistema local de extinción de incendios por aerosol en armarios del rectificador de tracción, controlador principal y reactor suavizador.",
+  "«Ferrocarriles Estatales Búlgaros» EAD debe regular normativamente comprobaciones y reparaciones de todos los elementos del circuito de potencia tras cualquier avería o reparación por necesidad.",
+  "Realizar medición del diagrama angular del controlador principal, distribución de corriente de rectificadores y ajuste de protecciones contra sobrecorriente en EMV serie 32-00 tras toda avería o reparación del circuito de potencia.",
+  "Adoptar medidas de formación adicional y conocimiento técnico para el personal de reparación de EMV serie 32-00; intensificar control técnico en recepción, reparación y entrega.",
+  "Controlar estado y poner en condiciones operativas las juntas de estanqueidad de tapas de cajas del rectificador de tracción, controlador principal y reactor suavizador."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

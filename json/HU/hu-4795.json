@@ -1,0 +1,43 @@
+{
+ "id": "hu-4795",
+ "pais": "HU",
+ "erail_id": "HU-4795",
+ "md_es": "md-es/HU/2015/HU 12.05.2015 2015-459-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0459-5",
+ "titulo": "Descarrilamiento de un coche de tren regional de vía estrecha tras la estación de Jánoshegy (Hungría)",
+ "fecha_suceso": "2015-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Jánoshegy",
+  "provincia": null,
+  "pk": null,
+  "linea": "Széchenyihegy–Hővösvölgy",
+  "texto": "Entre los tramos 46-47, después de la estación de Jánoshegy, ladera occidental de János-hegy"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 12 de mayo de 2015, el segundo coche de un tren regional de pasajeros con destino a Hővösvölgy desde Széchenyihegy descarriló con su primer bogie tras la estación de Jánoshegy. El tren continuó unos 30 metros hasta detenerse. La causa fue la fractura acumulativa de las láminas del muelle de hoja del primer eje, que se había roto con anterioridad al accidente sin ser detectado en las inspecciones. No hubo heridos ni fallecidos; los daños fueron leves.",
+ "causa_directa": "La fractura de dos láminas secundarias del muelle de hoja de la rueda descarrilada, producida con considerable antelación al accidente y no detectada, provocó la pérdida de carga sobre las ruedas y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Las inspecciones diarias de coches asignadas a los maquinistas carecían de marco temporal definido y no se realizaban con la eficacia necesaria. El bogie no recibió el torneado de ruedas ni la inspección principal del muelle justificados desde 2001, pese a que la norma establecía una vigencia de 4 años. No existía un registro de circulación adecuado para el mantenimiento. Las ruedas presentaban desgaste excesivo fuera de los límites dimensionales permitidos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-12",
+ "titulo_erail": "Train derailment, 12-05-15, Jánoshegy (Hungary)",
+ "ubicacion_erail": "Jánoshegy",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5148926,
+ "lng": 18.9508991,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jánoshegy",
+ "estacion": "Jánoshegy"
+}

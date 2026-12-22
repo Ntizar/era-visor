@@ -1,0 +1,38 @@
+{
+ "id": "de-4301",
+ "pais": "DE",
+ "erail_id": "DE-4301",
+ "md_es": "md-es/DE/2014/DE-4301 - 20141020 Bf Eisenach Zugentgleisung.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-10/008-3323",
+ "titulo": "Descarrilamiento del tren RB 16335 en la estación de Eisenach por ruta a través de unión de agujas bloqueada durante obras",
+ "fecha_suceso": "2014-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eisenach",
+  "provincia": null,
+  "pk": "1648",
+  "linea": "Halle (Saale) Hauptbahnhof – Estación de Baunatal-Guntershausen (VzG 6340)",
+  "texto": "Estación de Eisenach, vía 403, enlace entre las agujas 327 y 326, dirección a Wutha"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 20 de octubre de 2014, hacia las 19:16 h, el tren RB 16335 de DB Regio AG descarriló en la estación de Eisenach al salir de la vía 403 con destino a Halle (Saale). Cuatro vagones descarrilaron en un enlace de vía entre las agujas 327 y 326 que presentaba un hueco de unos 30 cm debido a obras no finalizadas. El jefe de maniobras (Fdl) estableció la ruta a través de dicha unión de agujas bloqueada, desconocendo los contenidos de la Betra F 42 0835 14 vigente. No hubo heridos ni muertos; los daños materiales ascendieron a 565.000 euros.",
+ "causa_directa": "El Fdl responsable estableció la ruta del tren a través de la unión de agujas 327/326 bloqueada por las obras, desconociendo los contenidos relevantes de la Betra F 42 0835 14. Además, el Técnico Autorizado no exigió explícitamente el bloqueo de la unión de agujas 326/327 en la notificación de transitableidad de las vías 301 y 302. La falta de señal de guarda (placa Sh 2-) impidió que el maquinista detectara el tramo no transitable y frenara a tiempo.",
+ "causas_sistemicas": "El Fdl llevaba más de diez años en el puesto pero no había estudiado la Betra correspondiente tras unas vacaciones largas, debido al elevado volumen de trabajo causado por las obras. Las anotaciones en el registro de cambios temporales y las órdenes sobre tráfico de trenes no correspondían al estado actual. La circulación comenzó desde la vía 403 en lugar de la vía 401, lo que obligaba a pasar por la unión bloqueada. No se colocó señal de guarda en la unión bloqueada por motivos de espacio según indicaciones del operador de infraestructura.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se formularon recomendaciones de seguridad formales. DB Netz AG adoptó medidas internas en su Ejecución de la producción Erfurt para mejorar la instrucción del personal durante obras y la protección de agujas.",
+ "fecha": "2014-10-20",
+ "titulo_erail": "Train derailment, 20/10/2014, Eisenach (Germany)",
+ "ubicacion_erail": "Bf Eisenach",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

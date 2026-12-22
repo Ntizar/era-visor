@@ -1,0 +1,48 @@
+{
+ "id": "pl-10075",
+ "pais": "PL",
+ "erail_id": "PL-10075",
+ "md_es": "md-es/PL/2021/PL-10075 - Report_PKBWK_5_2022_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 05/2022",
+ "titulo": "Colisión entre tren y turismo en paso a nivel de la estación de Kochanówka Pustków, línea 25 Łódź Kaliska – Dębica",
+ "fecha_suceso": "2021-06-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kochanówka Pustków",
+  "provincia": null,
+  "pk": "313.328",
+  "linea": "25 Łódź Kaliska – Dębica",
+  "texto": "Vía n.º 1, paso a nivel de categoría C en el pk 313.328, acceso por carretera comarcal n.º 1283R Brzeźnica – Krownice"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "Zakład Linii Kolejowych w Rzeszów"
+ ],
+ "resumen": "El 15 de junio de 2021 a las 10:05, un turismo accedió al paso a nivel de categoría C situado en el pk 313.328 de la línea ferroviaria n.º 25, con equipo ssp no puesto en servicio, y fue embestido directamente delante del tren en aproximación ZNS 339009. El conductor del vehículo desobedeció las señales de tráfico G1-a, G1-b, G1-c y la señal B-20 «detención», circulando a velocidad considerable sin detenerse ante la aproximación del tren. Las luces de la señal de tráfico estaban cubiertas con una película negra y no orientadas de forma que permitieran ver las cámaras, lo que pudo inducir al conductor a error sobre el estado operativo del equipo ssp.",
+ "causa_directa": "La entrada de un vehículo rodante en un paso a nivel de cat. C con equipo ssp no puesto en servicio, directamente delante de un tren en aproximación ZNS 339009. El conductor desobedeció las señales G1-a, G1-b, G1-c y la señal B-20 «detención» y, circulando a velocidad considerable, no detuvo el vehículo a distancia segura del paso cuando se aproximaba un tren.",
+ "causas_sistemicas": "Ausencia de regulación respecto a la obligación de orientar perpendicularmente a la línea ferroviaria y cubrir las cámaras de las señales de tráfico de un paso cuando estas han sido construidas pero no puestas en servicio, lo que pudo hacer que el conductor interpretara erróneamente que el equipo ssp estaba operativo.",
+ "recomendaciones": [
+  "Los Gestores de Infraestructura deberán incluir en su normativa interna la obligación de orientar las señales de tráfico del paso en sentido contrario y de cubrirlas de manera que las cámaras de señalización no sean visibles para los usuarios del paso cuando las señales estén instaladas pero aún no hayan sido puestas en servicio.",
+  "Los gestores de infraestructura deberán adoptar medidas para introducir mecanismos de inspección eficaz de la correcta ejecución de las pruebas diagnósticas de los pasos a nivel; la obligación de realizar pruebas diagnósticas periódicas recaerá sobre el gestor de infraestructura.",
+  "Es imperativo que los despachadores de vehículos especiales implementen las recomendaciones pendientes de los Informes del PKBWK (n.º 3 del Informe PKBWK/05/2018 y n.º 4 del Informe PKBWK/03/2020) relativas al equipamiento de vehículos auxiliares con registradores a bordo de parámetros de conducción y elementos reflectantes de visibilidad lateral.",
+  "El Gestor de Carreteras va a establecer el límite de velocidad de hasta 50 km/h en la carretera n.º 1283R en los accesos al paso a nivel debido al riesgo aumentado de accidentes relacionado con la velocidad excesiva."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-15",
+ "titulo_erail": "Level crossing accident, 15/6/2021, level crossing category C at km 313.328 of railway line no. 25 Łódź Kaliska – Dębica  station Kochanówka Pustków",
+ "ubicacion_erail": "level crossing category C at km 313.328 of railway line no. 25 Łódź Kaliska – Dębica  station Kochanówka Pustków",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1113301,
+ "lng": 21.4923801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kochanówka Pustków",
+ "estacion": "Kochanówka Pustków"
+}

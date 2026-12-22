@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-b6-2010r-report-without",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B6-2010R-Report-without.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B6/2010R",
+ "titulo": "Colisión entre tren de mercancías y vehículo con carga de madera en paso a nivel de Kyrö, Finlandia",
+ "fecha_suceso": "2010-06-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kyrö",
+  "provincia": null,
+  "pk": null,
+  "linea": "Turku–Toijala",
+  "texto": "Paso a nivel equipado con barreras semiautomáticas en la zona de Kyrö del municipio de Pöytyä, sobre la vía Turku-Toijala"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto",
+  "Liikenteen turvallisuusvirasto (Trafi)"
+ ],
+ "resumen": "El 23 de junio de 2010 a las 15:44, un conjunto de vehículos con carga de madera comenzó a maniobrar para rodear las barreras semiautomáticas que estaban bajadas en el paso a nivel de Kyrö, momento en el cual un tren de mercancías que había salido de la estación de Kyrö con dirección a Tampere colisionó con su remolque. Las dos locomotoras del tren descarrilaron y sufrieron daños; el remolque quedó destruido y las barreras resultaron gravemente dañadas, con costes de reparación de 150 000 €. No hubo lesiones graves. El accidente se produjo tras una larga espera de vehículos con las barreras bajadas durante 13 minutos, originada por un malentendido entre el operador remoto y el maquinista.",
+ "causa_directa": "El conductor del vehículo articulado con carga de madera decidió maniobrar para rodear las barreras semiautomáticas en posición baja, y en ese momento el tren de mercancías colisionó con el remolque del vehículo.",
+ "causas_sistemicas": "Las barreras permanecieron bajadas durante 13 minutos porque el maquinista no observó la señal de autorización de salida del operador remoto. La falta de comunicación formalizada entre el operador remoto y el maquinista provocó un malentendido y retraso en la salida del tren. El operador remoto no contactó con el maquinista tras la alarma de barreras bajadas ni adoptó medidas para despejar los atascos. La presión de la cola, el temor a exceder el tiempo máximo de conducción y el mal ejemplo de otros conductores que ya habían rodeado las barreras influyeron en la decisión del conductor. Desde 1996 existían estudios y planes para mejorar la seguridad del paso a nivel sin que se materializaran acciones concretas.",
+ "recomendaciones": [
+  "La comisión respalda la construcción rápida de un paso inferior en el paso a nivel de Kyrö para resolver los problemas de tráfico actuales.",
+  "Si no es posible establecer una comunicación formal, deberían desarrollarse otros métodos para garantizar la correcta transmisión de mensajes entre el regulador remoto y los maquinistas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

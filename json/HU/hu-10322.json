@@ -1,0 +1,46 @@
+{
+ "id": "hu-10322",
+ "pais": "HU",
+ "erail_id": "HU-10322",
+ "md_es": "md-es/HU/2022/HU-10322 - 2022-1166-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-1166-5",
+ "titulo": "Incendios en material rodante del metro M1 de Budapest en Deák Ferenc tér y Széchenyi fürdő (octubre 2022)",
+ "fecha_suceso": "2022-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Deák Ferenc Square",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "M1",
+  "texto": "Estación Deák Ferenc Square, línea de metro M1 de Budapest; segundo incidente el 21/10/2022 en la estación Széchenyi Bad (Széchenyi fürdő)"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "ÉKM VHF"
+ ],
+ "resumen": "El 17 de octubre de 2022 se inició un incendio en el tren M04 (n.º 33) que llegaba a la estación Deák Ferenc Square de la línea M1 de Budapest, extinguido por el maquinista con un extintor. Cuatro días después, el 21 de octubre, otro tren M10 (n.º 40) de la misma línea experimentó humo en el conducto de túnel B-C al llegar a Széchenyi Bad, también extinguido por el maquinista. Ambos incendios tuvieron causas distintas pero compartían el factor sistémico de vehículos Ganz MillFAV obsoletos operados más allá de su vida útil de diseño. La investigación también reveló deficiencias en la supervisión visual de las estaciones por parte de los guardias de andén.",
+ "causa_directa": "En el suceso del 17/10/2022, la rotura de una abrazadera de cable de alta tensión en la caja de conexiones del conducto de túnel B-C provocó un arco eléctrico que incendió la cubierta de otros cables. En el suceso del 21/10/2022, un contacto móvil de alta tensión del cilindro de inversión se desprendió y provocó un cortocircuito.",
+ "causas_sistemicas": "Uso de vehículos Ganz MillFAV más allá de su vida útil de diseño; diseño obsoleto del vehículo con piezas móviles en circuitos de alta tensión; esfuerzo mecánico continuo sobre el cableado debido al diseño original; dificultad creciente para obtener piezas de repuesto.",
+ "recomendaciones": [
+  "BA2022-1166-5-01 (destinatario: BKV Zrt.): investigar la posibilidad de instalar una placa de rodadura para proteger el cableado del motor durante el mantenimiento en los conductos de túnel de los vehículos MillFAV.",
+  "BA2022-1166-5-02 (destinatario: BKV Zrt.): considerar formas de proporcionar a los guardias de andén una visión continua de los acontecimientos en las estaciones bajo su supervisión."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Extracto traducido del informe final húngaro (puntos 1, 5 y 6). La versión húngara es la auténtica y oficial.",
+ "fecha": "2022-10-17",
+ "titulo_erail": "Fire in RS, 17/10/2022, Budapest, Metro line M1, Deák Ferenc tér station",
+ "ubicacion_erail": "Budapest, Metro line M1, Deák Ferenc tér station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4987174,
+ "lng": 19.0535832,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Deák Ferenc tér",
+ "estacion": "Deák Ferenc tér"
+}

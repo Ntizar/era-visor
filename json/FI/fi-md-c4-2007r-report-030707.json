@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c4-2007r-report-030707",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C4_2007R_Report-030707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C4/2007R",
+ "titulo": "Descarrilamiento de ocho vagones de un tren de mercancías entre Saarijärvi y Äänekoski (Finlandia) el 3.7.2007",
+ "fecha_suceso": "2007-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "438+925",
+  "linea": "Äänekoski–Saarijärvi",
+  "texto": "Sección de línea entre Saarijärvi y Äänekoski, en una curva cerca del pk 438+925, zona donde se habían realizado trabajos de refuerzo de la vía"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Rautatievirasto",
+  "Ratahallintokeskus"
+ ],
+ "resumen": "El 3 de julio de 2007 a las 16:01, ocho vagones de un tren de mercancías que transportaba madera descarrilaron en la sección de línea entre Saarijärvi y Äänekoski, en Finlandia. Cuatro vagones sufrieron daños graves y cuatro daños leves, y unos 170 metros de vía resultaron dañados. El primer vagón descarrilado era el vagón 16 del tren, cargado con madera de pino (más pesada que la de abeto). La causa fue el mal estado de la vía combinado con una velocidad excesiva para las condiciones de la misma; el raíl exterior de la curva cedió y la distancia entre raíles aumentó hasta que las ruedas cayeron entre ellos.",
+ "causa_directa": "El mal estado de la vía y la velocidad excesiva del tren teniendo en cuenta el estado de la vía. En el lugar del descarrilamiento se habían realizado trabajos de refuerzo que alteraron la estabilidad de la vía mediante pequeños realineamientos y desplazamientos laterales. El raíl exterior de la curva cedió bajo la carga del vagón de madera de pino (más pesado), aumentando la separación entre raíles y provocando que las ruedas cayeran entre ellos.",
+ "causas_sistemicas": "La vía presentaba deficiencias generalizadas: traviesas viejas en mal estado, clavos de fijación sueltos o extraíbles manualmente, anclaje de raíles insuficiente que no cumplía las normativas, y arrastre de raíles que desplazaba las juntas. La velocidad máxima permitida de 40 km/h era excesiva para el estado de la vía, especialmente en curvas con cargas axiales de 16-20 toneladas. Una inspección previa (abril 2007) ya había señalado la deficiencia del soporte del terraplén en la zona.",
+ "recomendaciones": [
+  "[S242] Cartografiar las curvas en mal estado del tramo de vía y establecer un límite de velocidad de 20 km/h para cargas axiales de 16-20 toneladas hasta que las curvas sean reparadas.",
+  "[S181 – reiterada desde accidente de Huutokoski 2002] Reparar la vía inmediatamente y sustituir las traviesas antiguas defectuosas por nuevas. Considerar la sustitución del fijado con clavos por tornillos, la sustitución de los raíles por otros más resistentes y la sustitución de la gravilla del lecho ferroviario por balasto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

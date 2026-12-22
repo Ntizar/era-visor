@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2011-106-5-zj-060311",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-106-5-zj-060311.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-106-5",
+ "titulo": "Incidente ferroviario imprevisto por traspaso de señal en el cruce de vía de tráfico de Ötvös, Hungría",
+ "fecha_suceso": "2011-03-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ötvös",
+  "provincia": null,
+  "pk": "250+90",
+  "linea": "Boba – Hodos oh.",
+  "texto": "Línea ferroviaria n.º 25 Boba – Hodos oh., cruce de vía de tráfico de Ötvös, vía n.º 1"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 6 de marzo de 2011, el tren de mercancías n.º 42001-2/48081-2 traspasó sin autorización la señal de salida V1 en posición «Alto» en el cruce de vía de tráfico de Ötvös, dañó el desvío n.º 1 y atravesó el paso a nivel con barrera luminosa SR1 clausurada. En ese momento circulaba el tren de viajeros n.º 9534 en sentido contrario, cuyo maquinista detectó al otro tren y aplicó el freno de emergencia; ambos trenes se detuvieron a unos 400 metros de distancia. No se produjeron lesiones personales ni daños en el material rodante, pero el desvío fue dañado ligeramente.",
+ "causa_directa": "El maquinista del tren de mercancías no observó la indicación de la señal de entrada del desvío de tráfico de Ötvös, no se preparó para detenerse y, debido al fuerte sol que le daba directamente en los ojos, detectó tarde la indicación de Detención (Megállj) de la señal de salida luminosa V1; a pesar de aplicar el freno de emergencia, no pudo detener el tren antes de la señal.",
+ "causas_sistemicas": "La Instrucción de Tráfico n.º F.2 no contenía normas específicas para casos de restricción de visibilidad. El empleado de tráfico no disponía de medios técnicos ni personal local para verificar la ausencia de restricción de visibilidad. En el tramo no estaba instalado un sistema de transmisión de señales ni bloqueo automático, por lo que no existía obligación técnica de frenado de emergencia al rebasar señales en «Alto». La distancia entre la señal de salida V1 y el indicador de límite de seguridad era de 49 m (inferior a los 50 m requeridos).",
+ "recomendaciones": [
+  "BA2011-106-05-01: Se recomienda a la Autoridad Nacional de Transporte que revise el sistema de normas relativas a la restricción de la visibilidad en las líneas KÖFI, para que la información necesaria esté a disposición del personal de regulación del tráfico ante circunstancias externas influyentes.",
+  "BA2011-106-05-02: Se recomienda a MÁV Zrt. que establezca para el tramo Boba-Bajánsenye oh. que los cruces de trenes no se realicen como tráfico simultáneo, sino que el regulador del tráfico tenga información sobre la parada real de los trenes antes de autorizar la continuación al tren que se aproxima en dirección contraria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

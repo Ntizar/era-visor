@@ -1,0 +1,40 @@
+{
+ "id": "at-5582",
+ "pais": "AT",
+ "erail_id": "AT-5582",
+ "md_es": "md-es/AT/2017/AT 22.12.2017 795.391_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.391-IV/SUB/SCH/2017",
+ "titulo": "Descarrilamiento del tren Z 43144 entre las paradas de Gries y St. Jodok el 22 de diciembre de 2017",
+ "fecha_suceso": "2017-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tirol",
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las paradas de Gries y St. Jodok, cerca del túnel de Stafflach"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG",
+  "TX Logistik Austria GmbH",
+  "ÖBB Produktion GmbH",
+  "ÖBB Technische Services GmbH"
+ ],
+ "resumen": "El tren Z 43144, compuesto por dos locomotoras (Tfz 9180 619-3 y Tfz 9180 619-6) en tándem y arrastrando carga, descarriló entre las paradas de Gries y St. Jodok el 22 de diciembre de 2017. El descarrilamiento provocó daños en la catenaria, vagones arrancados y carga dispersa en el talud. Se investigaron posibles fallos técnicos en los sistemas de seguridad del tren (Sifa, WTB), así como factores humanos y procedimentales relacionados con la prueba de frenos y el uso de los sistemas de frenado disponibles.",
+ "causa_directa": "El tren se puso en marcha sin cumplir el procedimiento prescrito de prueba de frenos y en la situación de emergencia no se emplearon todos los sistemas de frenado disponibles.",
+ "causas_sistemicas": "Deficiencias en el sistema de gestión de la seguridad: falta de datos sobre el marco organizativo, emisión y ejecución de instrucciones, requisitos del personal, rutinas de inspecciones y auditorías internas, e interfaz entre los distintos actores en relación con la infraestructura. También se señala la insuficiente explicación del concepto de mando a distancia WTB y la posible falta de intercambio de información entre gestor de vía, empresa de transporte y fabricantes.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-12-22",
+ "titulo_erail": "Train derailment, 22-12-17, Brenner (Austria)",
+ "ubicacion_erail": "Brenner",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

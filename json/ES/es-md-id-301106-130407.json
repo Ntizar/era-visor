@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-301106-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-301106-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0053/2006",
+ "titulo": "Arrollamiento de un peatón en la línea Redondela-Santiago de Compostela, entre Arcade y Pontevedra (Pontevedra)",
+ "fecha_suceso": "2006-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Arcade",
+  "provincia": "Pontevedra",
+  "pk": "10,320",
+  "linea": "Redondela-Santiago de Compostela",
+  "texto": "Plena vía, entre las estaciones de Arcade y Figueirido, trayecto Arcade-Pontevedra, sentido de marcha del tren 2422"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 30 de noviembre de 2006, el tren de Larga Distancia nº 2422 de Renfe (automotor 598.001, recorrido Vigo–La Coruña) arrolló a un peatón de 81 años que cruzaba la vía por un paso abusivo en el p.k. 10,320 de la línea Redondela-Santiago de Compostela, entre Arcade y Pontevedra. El maquinista utilizó la bocina y aplicó el freno de emergencia circulando a 111 km/h (inferior a los 120 km/h permitidos), pero no pudo evitar el arrollamiento. La víctima falleció. Se produjeron retrasos acumulados de 132 minutos en 5 trenes de Media Distancia, 16 minutos en un tren de Larga Distancia y 100 minutos en un tren de Mercancías.",
+ "causa_directa": "Imprudencia de la víctima, que cruzó la vía por un lugar no autorizado e indebido (paso abusivo) en vez de utilizar la pasarela peatonal existente a 140 metros, ignorando la señalización acústica del tren.",
+ "causas_sistemicas": "Existencia de varios pasos viciosos o irregulares en la zona; ausencia de vallado perimetral en el tramo; escasa visibilidad por la traza en curva del tramo.",
+ "recomendaciones": [
+  "Proceder a la eliminación de los pasos viciosos o irregulares mediante la instalación de cartelones que indiquen la presencia de circulaciones, el peligro que supone cruzar las vías del ferrocarril y la recomendación de utilizar la pasarela peatonal."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "uk-1345",
+ "pais": "GB",
+ "erail_id": "UK-1345",
+ "md_es": "md-es/UK/2012/130520_R062013_Littleport_05012012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2013",
+ "titulo": "Caída del pantógrafo de un tren de pasajeros por contacto con la línea aérea de contacto cerca de Littleport, Cambridgeshire",
+ "fecha_suceso": "2012-01-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Littleport",
+  "provincia": "Cambridgeshire",
+  "pk": null,
+  "linea": "Kings Lynn–Cambridge",
+  "texto": "Vía ascendente, punto kilométrico 74 millas 02 eslabones, a unas 2 millas (3,2 km) al sur de Littleport"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Capital Connect Limited",
+  "Eversholt Rail (365) Limited",
+  "Eversholt Rail (UK) Limited"
+ ],
+ "resumen": "El 5 de enero de 2012, el conjunto del pantógrafo cayó del techo del tren 1T53 (servicio Kings Lynn–London King's Cross) cuando circulaba a unos 80 mph cerca de Littleport. El pantógrafo perdió contacto con la línea aérea de contacto y golpeó una estructura en voladizo, lo que rompió los aisladores y provocó que cayera al suelo, rompiendo dos ventanas del tren. Un pasajero requirió tratamiento por cortes leves y otros dos sufrieron shock leve. La investigación determinó que la línea aérea de contacto no se había ajustado para tener en cuenta los movimientos a largo plazo de las bases de los mástiles, combinados con la fuerza del viento.",
+ "causa_directa": "La cabeza del pantógrafo perdió contacto con la línea aérea de contacto y se elevó por encima de ella, golpeando una estructura en voladizo. El impacto rompió los aisladores eléctricos sobre los que estaba montado el conjunto del pantógrafo, lo que permitió que cayera del techo del tren.",
+ "causas_sistemicas": "El mantenimiento de la línea aérea de contacto no se llevó a cabo conforme a los estándares de Network Rail; la línea aérea no se ajustó para tener en cuenta los movimientos a largo plazo de las bases de los mástiles de soporte. Además, se emitieron certificados de No Conformidad Temporal sin evaluar ni mitigar adecuadamente los riesgos asociados.",
+ "recomendaciones": [
+  "Network Rail debería revisar la manera en que se están utilizando los certificados de No Conformidad Temporal (TNC) en relación con la línea aérea, y adoptar medidas correctivas si se están emitiendo sin que los riesgos se evalúen y mitiguen adecuadamente.",
+  "Network Rail debería revisar las normas y procedimientos para la gestión de la alineación de la línea aérea con el fin de proporcionar al personal de mantenimiento un medio sencillo de relacionar las mediciones registradas en campo con los criterios de alineación requeridos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Punto de aprendizaje identificado por la RAIB: debería considerarse el uso de aisladores poliméricos o compuestos para soportar los pantógrafos de los trenes, ya que tienen el potencial de mitigar los riesgos derivados de que los pantógrafos golpeen estructuras.",
+ "fecha": "2012-01-05",
+ "titulo_erail": "Other, 2012-01-05, Between Littleport & Ely North Junction (United Kingdom)",
+ "ubicacion_erail": "Between Littleport & Ely North Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4623343,
+ "lng": 0.3163815,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Littleport",
+ "estacion": "Littleport"
+}

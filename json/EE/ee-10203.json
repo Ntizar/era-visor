@@ -1,0 +1,50 @@
+{
+ "id": "ee-10203",
+ "pais": "EE",
+ "erail_id": "EE-10203",
+ "md_es": "md-es/EE/2022/EE-10203 - Ropka 11.03.22 juurdlusaruanne.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R110322",
+ "titulo": "Accidente grave en el paso a nivel de Ropka (condado de Tartu, Estonia) entre tren de pasajeros y camión, 11/03/2022",
+ "fecha_suceso": "2022-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de Tartu",
+  "pk": "436,018",
+  "linea": "Tartu – Valga",
+  "texto": "Paso a nivel de Ropka, zona no urbana, tramo de vía única, infraestructura de AS Eesti Raudtee"
+ },
+ "entidades": [
+  "AS Eesti Liinirongid (Elron)",
+  "AS Eesti Raudtee (EVR)",
+  "OÜ Reinpaul"
+ ],
+ "resumen": "El tren diésel de dos coches Stadler Flirt DMU n.º 2233 de AS Eesti Liinirongid (Elron), que circulaba como tren de pasajeros n.º 0334 en la línea Tartu – Valga, impactó lateralmente en el paso a nivel de Ropka contra el remolque semirremolque del camión Scania 450 de OÜ Reinpaul. La señal del paso a nivel para usuarios de carretera cambió a roja no antes de 2 segundos antes de la llegada del tren y el camión, y el camión cruzó a 65 km/h. El tren descarriló tras realizar un frenado de emergencia. Dos pasajeros sufrieron lesiones graves y seis leves.",
+ "causa_directa": "La señal no prohibitiva (blanca) del semáforo del paso a nivel para los usuarios de la carretera cambió a prohibitiva (roja) no antes de 2 segundos antes de que el tren y el camión llegaran al punto del paso a nivel con visibilidad limitada. El camión logró cruzar el paso a una velocidad de 65 km/h y el tren impactó lateralmente contra el remolque semirremolque mientras realizaba un frenado de emergencia.",
+ "causas_sistemicas": "Interrupción inesperada de la transmisión de códigos ALSN a la señal de la locomotora por pérdida del cortocircuito en la zona de aproximación al paso a nivel. Las instrucciones de organización del tráfico ferroviario de EVR no establecían claramente la obligación del conductor de informar al despachador ante dicha interrupción. El conductor carecía de visión general de la situación y de la obligación de comunicarla. Deficiencias en la cultura de comunicación dentro del sistema de gestión de seguridad. Antigüedad de los dispositivos del paso a nivel (diseño 1988, modernización máxima 2012).",
+ "recomendaciones": [
+  "A AS Eesti Raudtee (vía Autoridad de Seguridad): Desarrollar la cultura de seguridad como parte de la cultura de comunicación, actualizando las instrucciones para la organización segura del tráfico ferroviario y las maniobras, añadiendo la exigencia de informar inmediatamente al despachador de trenes ante un cambio repentino e inesperado de la indicación de la cabina del conductor en líneas con bloqueo automático y señalización automática de locomotoras.",
+  "A AS Eesti Raudtee (vía Autoridad de Seguridad): Actualizar las instrucciones internas de organización del trabajo con la exigencia de verificar las circunstancias del cambio repentino de la indicación de la cabina del conductor recibido por el despacho y proporcionar las instrucciones necesarias al maquinista como retroalimentación.",
+  "A AS Eesti Raudtee (vía Autoridad de Seguridad): Hasta la reconstrucción del centro de control de tráfico de la estación de Ropka y la renovación de los dispositivos del paso a nivel en 2024, prestar especial atención al funcionamiento de los dispositivos e intensificar su inspección técnica.",
+  "A AS Eesti Liinirongid: Utilizar el material del accidente de Ropka del 11.03.2022 en la formación de conductores, fomentando una actitud orientada al desarrollo de la cultura de comunicación con los organizadores del tráfico ferroviario para transmitir información sobre cambios inesperados.",
+  "Al Centro de Emergencias: Analizar todas las características del concepto «titular de la información» y armonizar su uso con el espíritu de la Ley de Emergencias, la Ley Ferroviaria y el Reglamento sobre la base de datos de comunicaciones de emergencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2022-03-11",
+ "titulo_erail": "Level crossing accident, 11/3/2022, Ropka level crossing",
+ "ubicacion_erail": "Ropka level crossing",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ee-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.3147853,
+ "lng": 26.6285709,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ropka",
+ "estacion": "Ropka"
+}

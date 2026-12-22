@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-fi-13-08-2016-r2016-06-finalreport",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 13.08.2016 R2016-06 FinalReport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-06",
+ "titulo": "Colisión de un tren de mercancías con vagones estacionados en la estación de mercancías de Oulu el 13.8.2016",
+ "fecha_suceso": "2016-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Oulu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de mercancías de Oulu"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Finrail Oy"
+ ],
+ "resumen": "El 13 de agosto de 2016, un tren de mercancías (T5316) colisionó con vagones estacionados en la estación de clasificación de mercancías de Oulu. El itinerario del tren se estableció sobre una vía ocupada, lo que provocó la colisión. La investigación examinó las actuaciones del director de trabajos, del director de tráfico, del cambiavías y del maquinista antes y durante el accidente, así como los sistemas de gestión de seguridad de las organizaciones implicadas.",
+ "causa_directa": "El itinerario del tren T5316 se aseguró sobre una vía ocupada por vagones estacionados, y el maquinista no detectó la ocupación de la vía al llegar a la zona de la estación de mercancías, produciéndose la colisión.",
+ "causas_sistemicas": "Deficiencias en los sistemas de gestión de seguridad de VR-Yhtymä Oy y Finrail Oy: falta de evaluación de riesgos adecuada, insuficiente supervisión propia, problemas de comunicación de información entre operadores, instrucciones de control de tráfico contradictorias o desactualizadas, y falta de claridad en responsabilidades y tareas entre distintos operadores en la estación.",
+ "recomendaciones": [
+  "Limitar la circulación de trenes en vías que no estén bajo el control técnico del operador de tráfico, para evitar que se aseguren itinerarios sobre vías ocupadas.",
+  "Renovar las instrucciones de control del tráfico ferroviario para eliminar contradicciones y referencias obsoletas, garantizando formación suficiente y publicación con antelación.",
+  "Establecer una obligación de observación del maquinista en el tráfico de trenes, sin modificar la responsabilidad del control de tráfico sobre la protección del itinerario.",
+  "Si en Oulu se desea seguir asegurando el itinerario del tren como trabajo de tráfico (no maniobras), construir una ruta dedicada bajo el control del regulador de tráfico, equipando los desvíos con accionamiento eléctrico e indicando libertad de vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 65.0113317,
+ "lng": 25.4843355,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oulu",
+ "estacion": "Oulu"
+}

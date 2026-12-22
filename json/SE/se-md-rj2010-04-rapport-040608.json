@@ -1,0 +1,42 @@
+{
+ "id": "se-md-rj2010-04-rapport-040608",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2010_04_rapport-040608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-23/08",
+ "titulo": "Descarrilamiento del tren 814 por rotura de aro de rueda en el tramo Rotebro – Upplands Väsby, condado de AB",
+ "fecha_suceso": "2008-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de AB",
+  "pk": "21+025",
+  "linea": "Rotebro – Upplands Väsby",
+  "texto": "Vía U1, tramo Rotebro – Upplands Väsby, pk 21+025"
+ },
+ "entidades": [
+  "SJ AB",
+  "Banverket"
+ ],
+ "resumen": "El 4 de junio de 2008 a las 08:53, el tren de viajeros 814 descarriló con el primer eje de la locomotora delantera Rc6 1348 en el tramo Rotebro – Upplands Väsby. El maquinista había percibido vibraciones y golpes en las ruedas desde Estocolmo, y el conductor anterior también había informado de golpes anormales sin que se adoptaran medidas suficientes. La causa fue la rotura por fatiga del aro de rodadura de la rueda izquierda del primer eje, que se desprendió provocando el descarrilamiento. No hubo lesiones personales, pero hubo daños considerables en la locomotora delantera y en el puente de la vía.",
+ "causa_directa": "La rotura por fatiga del aro de rodadura de la rueda izquierda del primer eje de la locomotora, lo que provocó que el aro se desprendiera y la locomotora descarrilara. SHK no pudo determinar qué inició la rotura por fatiga.",
+ "causas_sistemicas": "Deficiencias en la retroalimentación de experiencias procedentes de incidentes anteriores con aros de rodadura rotos; falta de instrucciones y procedimientos suficientes en el apoyo operativo para actuar ante informes de golpes graves en las ruedas; el dispositivo destinado a mantener el aro en su sitio en caso de rotura no cumplía la función prevista; insuficiencia de los procedimientos de inspección de ruedas durante el mantenimiento; absence de análisis documentado sobre riesgos de fatiga por largos recorridos y altas velocidades.",
+ "recomendaciones": [
+  "A la Agencia de Transporte: investigar la posibilidad de garantizar una inspección exhaustiva de los riesgos de fatiga del material en las ruedas derivados de un largo recorrido de rodadura o de altas velocidades (RJ 2010:04 R1).",
+  "A la Agencia de Transporte: velar por que las empresas ferroviarias dispongan de procedimientos de mantenimiento que garanticen una inspección adecuada de las ruedas para impedir que ruedas con grietas incipientes abandonen el taller sin intervención (RJ 2010:04 R2).",
+  "A la Agencia de Transporte: velar por que las empresas ferroviarias dispongan de procedimientos que faciliten al personal la adopción de medidas correctas ante la notificación de un defecto que pueda tener graves consecuencias para la seguridad (RJ 2010:04 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

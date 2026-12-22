@@ -1,0 +1,46 @@
+{
+ "id": "no-md-no-01-07-2018-2019-05-gj-vikbanen",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2018/NO 01.07.2018 2019-05 GjÃ¸vikbanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Frenado no intencionado en vagón de mercancías provoca incendios forestales en la línea de Gjøvik entre Sandermosen y Hakadal",
+ "fecha_suceso": "2018-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Hakadal",
+  "provincia": null,
+  "pk": "12–32",
+  "linea": "Gjøvikbanen (Sandermosen–Hakadal)",
+  "texto": "Entre las estaciones de Kjelsås y Sandermosen hasta Hakadal, dirección sur desde Alnabru"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF",
+  "MantenaAS"
+ ],
+ "resumen": "El 1 de julio de 2018, el tren de mercancías 85811 de CargoNet provocó varios incendios de bosque y matorral a lo largo de unos 20 km de la línea de Gjøvik, entre Sandermosen y Hakadal. El incendio fue causado por el frenado no intencionado (freno fantasma) en 4 ejes del vagón número diez, que generó calor y chispas por fricción entre ruedas y balatas. El tren se detuvo e inspeccionó en la estación de Hakadal. La línea permaneció cerrada desde el domingo por la noche hasta el lunes siguiente y los bomberos continuaron las labores de extinción hasta el miércoles 4 de julio.",
+ "causa_directa": "Frenado no intencionado en 4 de los 6 ejes del vagón número diez (Sdggmrs 33 76 4955 020-5), posiblemente provocado por una avería en la válvula de control Knorr KE1 con sobrecarga de la cámara A debida a suciedad o partículas. La fricción entre ruedas y balatas desarrolló calor y chispas que incendiaron la vegetación seca a lo largo de la vía.",
+ "causas_sistemicas": "Durante la prueba de frenos previa a la salida se detectó una irregularidad (fuga de aire al abrir la ML) que se corrigió pero no se siguió con una nueva prueba de frenos. Condiciones meteorológicas extremadamente secas y cálidas incrementaban el riesgo de incendio. La vegetación cortada por trituradora quedó sin retirar a lo largo de la vía, aumentando la carga de material combustible.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2019/03T: La Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) debería aconsejar a las empresas ferroviarias que se aseguren de contar con procedimientos para realizar una nueva prueba cuando se produzcan irregularidades durante la realización de la prueba de frenos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1174726,
+ "lng": 10.829088,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hakadal",
+ "estacion": "Hakadal"
+}

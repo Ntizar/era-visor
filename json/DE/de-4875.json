@@ -1,0 +1,39 @@
+{
+ "id": "de-4875",
+ "pais": "DE",
+ "erail_id": "DE-4875",
+ "md_es": "md-es/DE/2015/DE-4875.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-07/013-3323",
+ "titulo": "Colisión con rama de catenaria e incendio posterior en vehículo LINT 622 entre Himmelsthür y Hildesheim Hbf",
+ "fecha_suceso": "2015-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Himmelsthür (Desv.)",
+  "provincia": null,
+  "pk": "43,200",
+  "linea": "1770",
+  "texto": "Entre Himmelsthür (Abzw) y Hildesheim Hbf, pk 43,200"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Energie GmbH",
+  "Erixx GmbH"
+ ],
+ "resumen": "El 25 de julio de 2015 a las 19:11 h, el tren DPN 83719 operado por Erixx GmbH embistió una rama colgante de la catenaria en la línea 1770 entre Himmelsthür y Hildesheim Hbf. La baja velocidad de impacto evitó daños en el material rodante y daños personales gracias a la rápida actuación del personal. Sin embargo, la rama húmeda estableció una conexión eléctrica entre el hilo de contacto (15 kV) y el techo del vehículo, provocando arcos eléctricos repetidos que originaron un incendio con daños materiales de aproximadamente 2.500.000 €.",
+ "causa_directa": "Una rama maciza se desprendió de la vegetación al lado de la línea debido a la tormenta y quedó enganchada en la catenaria, provocando arcos eléctricos repetidos entre el hilo de contacto bajo tensión y el techo del vehículo que causaron un incendio.",
+ "causas_sistemicas": "Convergencia de varias circunstancias: tormenta fuerte con ráfagas de 100 km/h y lluvia abundante que arrancó ramas; deficientes condiciones de visibilidad para el maquinista; proximidad de árboles y arbustos al lecho de la vía y a la catenaria; numerous cortes en el suministro de tracción durante la tormenta que permitieron contactos recurrentes antes de la interrupción definitiva de la alimentación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-07-25",
+ "titulo_erail": "Trains collision with an obstacle, 25-07-15, Himmelsthür (Abzw) - Hildesheim Hbf (Germany)",
+ "ubicacion_erail": "Himmelsthür (Abzw) - Hildesheim Hbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

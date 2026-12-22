@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-b7-2009r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B7-2009R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel no protegido de Rauhalantie en Loviisa, Finlandia",
+ "fecha_suceso": "2009-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel no protegido de Rauhalantie, Loviisa"
+ },
+ "entidades": [
+  "Administración Ferroviaria Finlandesa",
+  "Agencia Ferroviaria Finlandesa",
+  "Trafi"
+ ],
+ "resumen": "El 17 de julio de 2009, a las 9:50 h, un conductor de edad avanzada falleció tras ser arrollado por un tren de mercancías en el paso a nivel no protegido de Rauhalantie en Loviisa, Finlandia. La causa más probable fue la falta de percepción del tren en aproximación, posiblemente agravada por capacidades físicas disminuidas y visión deteriorada. La supresión del paso a nivel mediante una conexión viaria alternativa por Seppäläntie se ha considerado durante décadas pero finalmente se optó por equipar el paso con una instalación de aviso.",
+ "causa_directa": "Falta de percepción del tren en aproximación por parte del conductor de edad avanzada, posiblemente debido a capacidades físicas disminuidas por enfermedades y visión deteriorada.",
+ "causas_sistemicas": "Conocimiento insuficiente del conductor sobre el paso a nivel; capacidades físicas disminuidas por enfermedades y visión deteriorada; tráfico intenso en el paso a nivel; demora en la supresión del paso a nivel pese a llevar considerándose tres décadas; divergencia entre las partes sobre la obligación de despejar las líneas de visión.",
+ "recomendaciones": [
+  "Al Ministerio de Transportes y Comunicaciones: garantizar que se emitan directrices coherentes sobre la obligación de despejar las líneas de visión que resulten aceptables para todas las partes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

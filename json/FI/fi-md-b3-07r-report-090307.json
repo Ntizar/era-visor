@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b3-07r-report-090307",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B3-07R-Report-090307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B3/2007R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte entre automóvil y autobús ferroviario en Särkisalmi, Parikkala",
+ "fecha_suceso": "2007-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Corea del Sur de Finlandia",
+  "pk": null,
+  "linea": "Savonlinna–Parikkala",
+  "texto": "Paso a nivel sin vigilancia de Sinkonen, núcleo urbano de Särkisalmi, en Parikkala"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Ratahallintokeskus",
+  "Rautatievirasto"
+ ],
+ "resumen": "El 9 de marzo de 2007 a las 16:13 se produjo un accidente en el paso a nivel sin vigilancia de Sinkonen, en Särkisalmi (Parikkala), entre un automóvil Mercedes Benz 190D y un autobús ferroviario Dm12 que realizaba el tren regional 746 en trayecto Savonlinna–Parikkala. El conductor y el pasajero del automóvil fallecieron; el personal y los pasajeros del tren no resultaron heridos. El automóvil quedó totalmente destruido y el tren sufrió daños menores. La causa inmediata fue que el conductor del automóvil no miró con la debida diligencia hacia la vía al entrar en el paso a nivel.",
+ "causa_directa": "El conductor del automóvil no miró con la suficiente atención hacia la vía al entrar en el paso a nivel. También pudo influir el hecho de que el conductor pudiera haberse asegurado de que el paso estaba libre ya mientras circulaba por la carretera de Melkoniemi, paralela a la vía, y no volvió a mirar hacia la vía al llegar al paso a nivel.",
+ "causas_sistemicas": "Los requisitos de visibilidad del paso a nivel no se cumplían en ninguna dirección. El paso a nivel no contaba con dispositivos de aviso. La carretera privada discurría en paralelo a la vía a solo 14 metros, lo que pudo inducir al conductor a confiar en una observación previa realizada desde la carretera paralela.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Sinkonen situado en el núcleo urbano de Särkisalmi [B3/07R/S237]",
+  "Si el paso a nivel no se elimina, instalar dispositivos de aviso conforme al punto 9.2.1.3 de las Normas y Directrices Técnicas Ferroviarias (RAMO)",
+  "Si no se elimina ni se equipa con dispositivos de aviso, despejar las zonas de visibilidad del paso a nivel de Sinkonen de conformidad con las normas por parte del responsable de la carretera",
+  "Si el paso a nivel no se elimina, prolongar la zona de limitación de velocidad de 70 km/h existente en la vía en la dirección de Savonlinna más allá del paso a nivel de Sinkonen"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

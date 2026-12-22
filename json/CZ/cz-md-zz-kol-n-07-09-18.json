@@ -1,0 +1,51 @@
+{
+ "id": "cz-md-zz-kol-n-07-09-18",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/ZZ Kolín 07-09-18.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3133/2018/DI",
+ "titulo": "Descarrilamiento de cinco vehículos del tren Sv 10220 en la estación de Kolín por rotura del gancho de bloqueo de aguja n.º 169a",
+ "fecha_suceso": "2018-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "298,425",
+  "linea": "Kutná Hora hl. n. – Lysá nad Labem",
+  "texto": "Vía férrea categoría nacional, estación de ferrocarril de Kolín, aguja n.º 169 parte «a», pk 298,425"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 7 de septiembre de 2018 a las 20:49 h, el tren Sv 10220 descarriló cinco vehículos remolcados al pasar por la aguja n.º 169 parte «a» en la estación de Kolín. La causa fue la rotura del gancho de bloqueo de la lengüeta interna derecha curva del cierre de cambio de aguja, provocada por grietas de fatiga acumuladas progresivamente. El suceso fue clasificado como accidente grave sin heridos, con daños materiales de 18 090 000 Kč.",
+ "causa_directa": "Rotura del gancho de enganche y desprendimiento de la lengüeta no asegurada de la aguja n.º 169 parte «a» durante la circulación del tren Sv 10220 (circulación en horquilla).",
+ "causas_sistemicas": "Aparición y desarrollo progresivo de grietas de fatiga parciales en el punto de reducción de la sección portante del gancho de enganche del cierre de cambio de aguja, causadas por defectos de construcción e inhomogeneidades estructurales bajo acción prolongada de fuerzas externas no estándar y variables; carga operativa intensiva por circulación de vehículos ferroviarios; no detección de grietas de fatiga en las inspecciones realizadas según los procedimientos del explotador de la infraestructura.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: verificar el estado técnico general de la aguja n.º 169a en la estación Kolín y del cierre de cambio de aguja relacionado, y abordar la situación con el explotador y los fabricantes.",
+  "A la Autoridad Ferroviaria: garantizar que SŽDC exija a sus fabricantes una evaluación integral de resistencia a la fatiga y vida útil antes de introducir nuevos elementos de agujas y cierres de cambio en servicio.",
+  "A la Autoridad Ferroviaria: garantizar que SŽDC utilice solo ganchos de bloqueo modificados con mejores propiedades de fatiga en cruces en aguja y PHS.",
+  "A la Autoridad Ferroviaria: garantizar que SŽDC realice una inspección puntual de todos los cruces en aguja y PHS con enclavamientos de mordaza (aprox. 122 uds.) para detectar grietas en ganchos de bloqueo.",
+  "A la Autoridad Ferroviaria: garantizar la sustitución de ganchos de bloqueo dañados por ganchos modificados mejorados, con carácter preferente en agujas con intensa carga operativa y mayor velocidad.",
+  "A la Autoridad Ferroviaria: valorar la ampliación del sistema de inspección de agujas o la sustitución de ganchos de bloqueo existentes por modelos mejorados.",
+  "A los demás gestores de infraestructura de la República Checa: adoptar medidas propias para implementar las recomendaciones anteriores."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-09-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

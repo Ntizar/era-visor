@@ -1,0 +1,49 @@
+{
+ "id": "cz-5952",
+ "pais": "CZ",
+ "erail_id": "CZ-5952",
+ "md_es": "md-es/CZ/2019/CZ-5952_Veseli_nad_Moravou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1206/2019/DI",
+ "titulo": "Circulación no asegurada de una locomotora de vapor, colisión con tope de vía y descarrilamiento en Veselí nad Moravou",
+ "fecha_suceso": "2019-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Veselí nad Moravou",
+  "provincia": null,
+  "pk": "88,566",
+  "linea": "Velká nad Veličkou státní hranice – Veselí nad Moravou",
+  "texto": "Vía muerta n.º 9a, pk 88,566, lugar de la colisión con el tope de vía; circulación no asegurada iniciada en vía n.º 102 del apartadero Vlečka DPOV Veselí nad Moravou"
+ },
+ "entidades": [
+  "DPOV, a. s.",
+  "České dráhy, a. s.",
+  "Správa železniční dopravní cesty"
+ ],
+ "resumen": "El 29 de marzo de 2019, una locomotora de vapor circulaba en solitario cuando se puso espontáneamente en marcha desde la vía de apartadero n.º 102 del apartadero Vlečka DPOV Veselí nad Moravou. La locomotora recorrió la vía del apartadero ČD, a. s. – Veselí nad Moravou hasta la vía muerta n.º 9a de la línea nacional, donde colisionó con el tope de vía al final de la misma y descarriló. El suceso dejó una persona herida y daños por un importe de 352 416 CZK.",
+ "causa_directa": "Colapso de la tubería de aporte (que suministra vapor a la máquina de vapor de la locomotora) causado por sobrepresión externa y rotura de la pared en la zona de su adelgazamiento.",
+ "causas_sistemicas": "Adelgazamiento local y muy desigual por corrosión del espesor de la pared de la tubería de aporte; no detección del adelgazamiento crítico y del colapso elástico gradual incipiente de dicha tubería; ausencia del medio necesario para el mando del dispositivo de retorno servo-motor de la locomotora ČKD y del freno de aire; fallo no detectado por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (NSA): garantizar que el operador České dráhy realice inspecciones del estado de las tuberías de aporte (medición de espesor de pared e inspección visual exterior e interior) para todas las locomotoras de vapor en servicio, al menos durante las inspecciones y pruebas de calderas.",
+  "A la Autoridad Ferroviaria (NSA): garantizar la sustitución de las tuberías de aporte no conformes basándose en los resultados de las inspecciones.",
+  "A la Autoridad Ferroviaria (NSA): actualizar o emitir normativa interna sobre explotación de calderas de locomotora teniendo en cuenta la explotación irregular y el cambio general del enfoque de su explotación, como máximo en el momento de la próxima solicitud del certificado de seguridad del operador ferroviario.",
+  "A la Autoridad Ferroviaria (NSA): adoptar medidas propias para implementar las recomendaciones anteriores respecto de los demás operadores de locomotoras de vapor relevantes en la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-29",
+ "titulo_erail": "Train derailment, 29-03-19, Veselí nad Moravou station (Czech Republic)",
+ "ubicacion_erail": "Veselí nad Moravou station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9485917,
+ "lng": 17.3822314,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Veselí nad Moravou",
+ "estacion": "Veselí nad Moravou"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "de-md-de-10525-final-report-excerpts-v1-0-trains-collision-near-mi",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2024/de-10525 final report excerpts v1.0 trains collision near miss bruchköbel-nidderau 10022024.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidencia por error operativo entre las estaciones de Bruchköbel y Nidderau el 10/02/2024",
+ "fecha_suceso": "2024-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Nidderau",
+  "provincia": "Hessen",
+  "pk": null,
+  "linea": "Bruchköbel–Nidderau",
+  "texto": "Bloque 492 entre las estaciones de Bruchköbel y Nidderau; sección 316"
+ },
+ "entidades": [
+  "DB (Deutsche Bahn)"
+ ],
+ "resumen": "El 10/02/2024, el agente de señalización de Bruchköbel utilizó la señal auxiliar para autorizar la entrada del ICE 1672 en el bloque 492 entre Bruchköbel y Nidderau, que seguía ocupado por el tren de mercancías DGS 48508. La causa inicial fue un fallo en el sistema de informe de vía libre en la sección 316 debido a un defecto en un alimentador, lo que desencadenó una cadena de errores operativos. El agente de señalización de Nidderau no observó el paso del DGS 48508 y proporcionó incorrectamente un mensaje de salida al agente de Bruchköbel. El agente de Nidderau advirtió su error y transmitió una orden de parada de emergencia; el ICE 1672 se detuvo a tiempo sin heridos ni daños materiales.",
+ "causa_directa": "Una secuencia de factores críticos permitió que se autorizara al ICE 1672 a circular en un bloque ya ocupado por el DGS 48508. Se originó por un fallo en el sistema de informe de vía libre en la sección 316 (defecto en un alimentador), combinado con la falta de observación del tren por parte del agente de señalización de Nidderau y el uso incorrecto de términos operativos.",
+ "causas_sistemicas": "El sistema de números de tren ZNL800 utiliza exclusivamente posiciones de parada de señales como criterio de avance, sin tecnología fiable, pero se trata como si lo fuera. No se facilita ningún mensaje de fallo específico para el caso «avance de número de tren sin circulación de tren». Deficiencias en la formación y competencia del personal de enclavamiento respecto al funcionamiento del ZNL800 y los procedimientos operativos según directriz 408.",
+ "recomendaciones": [
+  "No se emite recomendación específica; se remite a la recomendación de seguridad n.º 04/2025 sobre gestión de competencias (referida a la colisión Meinersen–Leiferde).",
+  "No se emite recomendación específica; se remite a la recomendación de seguridad n.º 01/2023 sobre la corrección de la información mostrada por sistemas de números de tren (referida a la colisión Altheim–Dieburg)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-02-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2310258,
+ "lng": 8.8800504,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nidderau",
+ "estacion": "Nidderau"
+}

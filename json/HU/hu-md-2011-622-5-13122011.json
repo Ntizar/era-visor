@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2011-622-5-13122011",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011_622_5_13122011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-622-5",
+ "titulo": "Superación de señal y desvío no autorizado en la estación de Albertfalva por tren de mercancías 14789-2",
+ "fecha_suceso": "2011-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Albertfalva",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 30",
+  "texto": "Estación de Albertfalva, señal de salida V1, desvío n.º 5"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "BSS2000 Kft."
+ ],
+ "resumen": "El vehículo de mantenimiento de catenaria con tren n.º 14789-2 superó sin autorización la señal de salida «V1» en posición «¡Deténgase!» en la estación de Albertfalva, desvió el punto n.º 5 en posición recta y salió al tramo de vía única ocupado por el tren de pasajeros n.º 4647 que se acercaba. La tripulación del tren 14789-2 detectó la situación de peligro, detuvo el tren y emitió señales luminosas hacia el maquinista del tren 4647, logrando que ambos trenes se detuvieran a 1100 m de distancia. No se produjeron lesiones personales; los daños fueron de aproximadamente 30 000 HUF.",
+ "causa_directa": "Factor humano del personal de la máquina de trabajo (que ignoró la señal «¡Deténgase!» de la señal de salida V1) y del personal de la estación (que no realizó la comprobación obligatoria de la ruta antes de establecer la vía del tren 4647).",
+ "causas_sistemicas": "Inadecuada aplicación de las normas de formación y evaluación: el personal del tren implicado no poseía realmente el conocimiento de la línea pese a figurar como cualificado, y tras el incidente no superó el examen de tráfico obligatorio debido al cambio de empleador.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La estación de Albertfalva desapareció durante la reconstrucción de la línea ferroviaria n.º 30 tras el incidente. La KBSZ no recomendó ninguna medida de seguridad al considerar que incidentes similares pueden evitarse respetando las normas aplicables.",
+ "fecha": "2011-12-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.440794,
+ "lng": 19.0338674,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Albertfalva",
+ "estacion": "Albertfalva"
+}

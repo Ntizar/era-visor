@@ -1,0 +1,45 @@
+{
+ "id": "cz-98",
+ "pais": "CZ",
+ "erail_id": "CZ-98",
+ "md_es": "md-es/CZ/2007/Investigation_report-19032007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-19/2007/DI",
+ "titulo": "Colisión del tren rápido R 784 con un vehículo en paso a nivel entre Vraňany y Dolní Beřkovice (línea 527, Rep. Checa)",
+ "fecha_suceso": "2007-03-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vraňany – Dolní Beřkovice",
+  "provincia": null,
+  "pk": "451,415",
+  "linea": "527 Praha-Bubeneč - Děčín",
+  "texto": "Paso a nivel activo en el PK 451,415 entre las estaciones de Vraňany y Dolní Beřkovice, segunda vía, sentido desde Vraňany hacia Dolní Beřkovice"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "SŽDC"
+ ],
+ "resumen": "El 19 de marzo de 2007, un turismo fue manipulado intencionadamente en un paso a nivel de la línea 527 entre Vraňany y Dolní Beřkovice para provocar su daño y fraude de seguros. El vehículo quedó invadiendo el gálibo de la segunda vía. La policía informó al jefe de estación de Vraňany, pero debido a la ambigüedad en la identificación del paso a nivel, se detuvo la circulación solo en la línea regional, no en la línea principal. El tren rápido R 784, a 136 km/h, colisionó con el turismo y posterior descarrilamiento de la locomotora y tres vehículos de viajeros. Hubo 2 heridos leves y un coste total de 27 598 393 CZK.",
+ "causa_directa": "Alteración del perfil de gálibo de la segunda vía por un turismo deliberadamente introducido en el perímetro de la vía inaccesible al público por terceros con fines de fraude de seguros.",
+ "causas_sistemicas": "Ausencia de un sistema general de identificación inequívoca de los pasos a nivel que permita su identificación clara entre policía, gestores de infraestructura y servicios de emergencia.",
+ "recomendaciones": [
+  "Al gestor de infraestructura České dráhy, a. s.: Establecer un sistema de identificación único e inequívoca de cada paso a nivel, con placa física e incluye números de teléfono de emergencia.",
+  "Al gestor de infraestructura České dráhy, a. s.: Incluir la identificación asignada a los pasos a nivel en la tabla de condiciones de la línea para cada tramo.",
+  "Al gestor de infraestructura České dráhy, a. s.: Transmitir la identificación de los pasos a nivel a los componentes del Sistema Integrado de Rescate.",
+  "Al gestor de infraestructura České dráhy, a. s.: Garantizar campaña mediática informando a los usuarios sobre la identificación de pasos a nivel y comportamiento adecuado en emergencias.",
+  "Al gestor de infraestructura České dráhy, a. s.: Adoptar medidas para que empleados ante información imprecisa sobre peligro en vías actúen como si se tratara de un accidente ferroviario.",
+  "A la Autoridad Ferroviaria (Drážní úřad): Ampliar las recomendaciones a todos los operadores de vías nacionales, regionales y privadas y establecer criterios comunes de identificación de pasos a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-03-19",
+ "titulo_erail": "Level crossing accident, 19/03/2007, Active level crossing with automatic barriers in km 451.420 between stations Vranany and Dolni Berkovice. (Czech Republic)",
+ "ubicacion_erail": "Active level crossing with automatic barriers in km 451.420 between stations Vranany and Dolni Berkovice.",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

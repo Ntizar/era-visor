@@ -1,0 +1,48 @@
+{
+ "id": "uk-3826",
+ "pais": "GB",
+ "erail_id": "UK-3826",
+ "md_es": "md-es/UK/2014/UK 11.05.2014 Inv_Report___Pdf_Version02.md",
+ "modelo": "qwen4-max",
+ "expediente": "05/2015",
+ "titulo": "Colisión de un tren de pasajeros con una motocicleta en el paso a nivel de Frampton, cerca de Frampton Mansell (Gloucestershire)",
+ "fecha_suceso": "2014-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gloucestershire",
+  "pk": null,
+  "linea": "Swindon–Gloucester (líneas Up y Down Kemble)",
+  "texto": "Paso a nivel de Frampton, cerca del pueblo de Frampton Mansell, unas 6 millas (10 km) al este de Stroud; el tren circulaba por la línea Down Kemble en sentido Swindon a Gloucester"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western",
+  "Office of Rail and Road",
+  "Department for Transport",
+  "Rail Accident Investigation Branch"
+ ],
+ "resumen": "Alrededor de las 18:45 del domingo 11 de mayo de 2014, el tren de pasajeros 2G98 (servicio de las 18:18 de Swindon a Gloucester) chocó con una trail bike en el paso a nivel de Frampton, cerca de Frampton Mansell (Gloucestershire). El conductor de la motocicleta, último de un grupo de tres que habían llegado por un camino sin pavimentar desde una carretera secundaria cercana a Sapperton, resultó herido de gravedad; el tren no descarriló y no hubo heridos a bordo. Los conductores no utilizaron el teléfono del paso para consultar al señalizador porque creían que podían cruzar con seguridad mirando si se aproximaban trenes y porque las señales no captaban suficientemente su atención. Una curva en la vía y la vegetación limitaban la visibilidad a unos 175 metros (unos 8 segundos de aviso), y la bocina del tren no fue oída debido a los cascos integrales y al ruido de los motores. Los conductores desconocían que no estaban autorizados a usar vehículos en ese paso, ya que ni la señalización ni otras indicaciones lo advertían.",
+ "causa_directa": "Los conductores de trail bikes cruzaron la vía sin utilizar el teléfono del paso para obtener autorización del señalizador, confiando en su propia observación, cuando la curvatura de la vía y la vegetación reducían el tiempo de aviso a unos 8 segundos, insuficiente para decidir si era seguro cruzar.",
+ "causas_sistemicas": "Señalización poco conspicua y con información incompleta sobre el uso obligatorio del teléfono y sobre quién estaba autorizado a cruzar con vehículos; ausencia de requisito legal u organizativo para indicar al público general la prohibición de llevar vehículos al paso; Network Rail conocía indicios de uso por motocicletas de trail pero no adoptó medidas eficaces para gestionar el riesgo de uso inseguro, al basar la gestión del riesgo en el uso permitido y no en el uso real; falta de concienciación pública sobre las restricciones de tráfico en los pasos a nivel.",
+ "recomendaciones": [
+  "Network Rail: identificar los pasos a nivel donde la posición de las señales difiere significativamente de las directrices y normas y reubicarlas correctamente, salvo que la posición propuesta contravenga investigaciones recientes.",
+  "Network Rail: actualizar sus directrices de señalización e información al usuario en pasos a nivel de bridleway y footpath usando esta investigación y la disponible (incluido el informe RSSB T983), considerando pasos contiguos de otro tipo, prohibiciones de uso y cuándo los peatones deben usar el teléfono; coordinarse con la ORR y solicitar apoyo del Department for Transport para cambios legislativos.",
+  "Office of Rail and Road: actualizar sus directrices de buenas prácticas de señalización e información al usuario en pasos de bridleway y footpath con los mismos criterios y solicitar al Department for Transport los cambios legislativos necesarios.",
+  "Department for Transport: trabajar con Network Rail y la ORR para identificar y, si es necesario, impulsar los cambios legislativos que permitan la señalización mejorada solicitada en las recomendaciones 2 y 3.",
+  "Network Rail: modificar procedimientos, directrices y formación para comprender mejor el uso real de los pasos a nivel (redes sociales y vídeos en internet, visitas por la tarde y fines de semana, equipos de vigilancia) y controlar adecuadamente los riesgos asociados.",
+  "Network Rail: identificar los pasos cuya seguridad depende de que el público sepa que no puede usarlos con vehículos y, en ellos, coordinarse con las autoridades de vías públicas para reflejar la restricción en los registros, difundir las prohibiciones entre organizaciones de usuarios (4x4, trail) e instalar señales en los accesos y en el propio paso."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El informe incluye además tres observaciones no relacionadas con las causas del accidente (señalización de pasos a nivel, uso correcto de las bocinas de aviso y fiabilidad de las cámaras CCTV a bordo) y un punto de aprendizaje sobre sonar el aviso acústico al pasar las señales de silbato y no antes.",
+ "fecha": "2014-05-11",
+ "titulo_erail": "Level crossing accident, 11-05-14, Frampton Mansell, between Kemble and Stroud. User Worked Crossing (United Kingdom)",
+ "ubicacion_erail": "Frampton Mansell, between Kemble and Stroud. User Worked Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

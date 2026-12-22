@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2010-069-5-09022010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-069-5-09022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-069-5",
+ "titulo": "Descarrilamiento de un vagón del tren n.º 2759 en la estación de Budapest-Nyugati (Hungría)",
+ "fecha_suceso": "2010-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budapest-Nyugati",
+  "provincia": null,
+  "pk": null,
+  "linea": "Szolnok – Cegléd – Budapest",
+  "texto": "Vía continua n.º XIV de la estación de Budapest-Nyugati, entre los desvíos de cruce n.º 13 y 19"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 9 de febrero de 2010 a las 08:27 h, el quinto vagón del tren regional de viajeros n.º 2759, que entraba en la vía n.º XIV de la estación de Budapest-Nyugati, descarriló con sus cuatro ejes en la vía curva comprendida entre los desvíos n.º 13 y 19. El tren se separó y el enganche del cuarto vagón se rompió. No hubo lesiones personales, pero se produjeron daños leves en la vía y en dos coches. Las vías XII a XIV tuvieron que ser excluidas del tráfico durante más de 15 horas, acumulándose un retraso total de 961 minutos en 65 trenes.",
+ "causa_directa": "Expansión significativa del ancho de vía en el lugar del descarrilamiento, superando el valor límite para el mantenimiento en servicio, favorecida por el estado desgastado de la vía y la rotura de un tirante (dispositivo de compresión) instalado previamente.",
+ "causas_sistemicas": "Falta de recursos (mano de obra y materiales) del gestor de la red para el mantenimiento reglamentario de la vía. La organización del trabajo con contratistas externos no garantiza que los trabajos se realicen de manera profesional y en el momento adecuado. Las cuñas de emergencia instaladas como solución temporal permanecen de forma permanente en la vía por falta de capacidad reparadora. La contradicción entre la autorización de operación de la empresa ferroviaria y la realidad de los recursos disponibles no es detectada adecuadamente por el proceso de supervisión.",
+ "recomendaciones": [
+  "BA-2010-069-5-01: Se recomienda a la NKH que examine si en la zona afectada (Estación de Budapest-Nyugati) los recursos necesarios para cumplir las condiciones de seguridad (capacidad financiera y técnica) están disponibles en consonancia con la autorización de operación de la empresa ferroviaria, y si el sistema de uso de dichos recursos garantiza el cumplimiento de las condiciones de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5111566,
+ "lng": 19.0589919,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Nyugati",
+ "estacion": "Budapest-Nyugati"
+}

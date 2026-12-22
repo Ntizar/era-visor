@@ -1,0 +1,47 @@
+{
+ "id": "uk-345",
+ "pais": "GB",
+ "erail_id": "UK-345",
+ "md_es": "md-es/UK/2006/070426_R092007_Sizewell_22052006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09/2007",
+ "titulo": "Colisión de un tren con un vehículo en el paso a nivel de uso propio Bratts Blackhouse No 1, cerca de Sizewell, Suffolk",
+ "fecha_suceso": "2006-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Suffolk",
+  "pk": null,
+  "linea": "Rama de Sizewell (entre Saxmundham y Sizewell)",
+  "texto": "Paso a nivel sin barreras de uso propio (UWC) Bratts Blackhouse No 1, vía única, sentido Saxmundham–Sizewell"
+ },
+ "entidades": [
+  "Network Rail",
+  "Direct Rail Services Ltd"
+ ],
+ "resumen": "El 22 de mayo de 2006, un tren de mercancías operado por Direct Rail Services que transportaba una vasija nuclear desde Willesden Brent hasta Sizewell colisionó con un vehículo Ford Focus en el paso a nivel sin barreras de Bratts Blackhouse No 1. El conductor del vehículo no se detuvo en la señal de Stop designada y entró en el paso a nivel sin mirar, siendo golpeado por el tren que circulaba a 19 mph (30 km/h). Nadie resultó herido y tanto el tren como el coche sufrieron daños leves. Las barreras del paso a nivel habían permanecido abiertas durante algún tiempo debido a vegetación crecida y mantenimiento inadecuado.",
+ "causa_directa": "El conductor del vehículo no se detuvo en la Señal de Parada designada y entró directamente en el paso a nivel, en la trayectoria del tren que se acercaba, sin mirar.",
+ "causas_sistemicas": "Las barreras del paso a nivel habían permanecido abiertas durante algún tiempo y no podían cerrarse, debido a la vegetación crecida, al mantenimiento inadecuado de las barreras y a la no aplicación de las conclusiones de las inspecciones del paso a nivel. Además, el conductor no buscó trenes que se acercaran porque nunca se había encontrado con un tren en el paso a nivel anteriormente.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe explicar a los usuarios autorizados el método de operación segura del paso a nivel de Bratts Blackhouse No 1 UWC y sus responsabilidades, confirmar por escrito y verificar el cumplimiento.",
+  "Recomendación 2: Network Rail debe auditar la eficacia y la aplicación de las medidas de mantenimiento e inspección para los pasos a nivel de uso exclusivo de usuarios (UWC) y modificar las prácticas deficientes detectadas.",
+  "Recomendación 3: Network Rail debe duplicar la señal de parada en el lado norte, situándola en el lado izquierdo del poste de la barrera de bisagra.",
+  "Recomendación 4: Network Rail debe aplicar el Modelo de Evaluación de Riesgos de Todos los Pasos a Nivel (ALCRM) a los UWC y asegurar medidas de mitigación cuando el tiempo de aviso sea insuficiente.",
+  "Recomendación 5: Network Rail debe asegurar que todo el personal de mantenimiento de vía en el área de Anglia esté informado sobre la necesidad de preservar las pruebas tras un accidente notificado al RAIB.",
+  "Recomendación 6: Network Rail debe modificar sus normas para exigir la inclusión de un número de teléfono del telegrafista en todas las señales de los UWC.",
+  "Recomendación 7: Network Rail debe asegurar que el telegrafista de Saxmundham tenga conocimiento de los fallos de suministro eléctrico y de las UPS que afecten a la grabadora de voz y otros equipos de seguridad.",
+  "Recomendación 8: Network Rail debe instalar una señal con el nombre del paso a nivel en todos los UWC."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-05-22",
+ "titulo_erail": "Level crossing accident, 22/05/2006, Saxmundham Junction (United Kingdom)",
+ "ubicacion_erail": "Saxmundham Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

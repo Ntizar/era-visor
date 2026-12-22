@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-r2016-03-2-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/R2016-03-2 SUMMARY.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-03",
+ "titulo": "Colisión de vagones cisterna con el tope de maniobra durante maniobras en Mussalo, Kotka",
+ "fecha_suceso": "2016-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Kotka",
+  "pk": null,
+  "linea": null,
+  "texto": "Puerto de Mussalo, Kotka"
+ },
+ "entidades": [
+  "VR Group Ltd"
+ ],
+ "resumen": "Una unidad de maniobras controlada por radio colisionó con un tope de maniobra y dos vagones cisterna cargados de gasolina SPB descarrilaron en el puerto de Mussalo, en Kotka, durante la noche del 8 de julio de 2016. El primer vagón hundió unos 25 cm su cisterna por la fuerza del enganche del segundo vagón, aunque no se produjo fuga. No hubo lesiones ni interrupciones del tráfico. El coste total fue de unos 30.000 €. Se tardó nueve minutos en dar la alarma, debido a diferencias entre las instrucciones de los distintos operadores portuarios.",
+ "causa_directa": "La ubicación del jefe de maniobras durante las maniobras no le permitía ver el final de la vía durante la fase final de la maniobra, lo que influyó en su suposición errónea de que el punto de desenganche quedaría dentro de la puerta.",
+ "causas_sistemicas": "Las instrucciones vigentes no definen con precisión la ubicación del jefe de maniobras ni la observación mediante control por radio. El sistema de gestión de la seguridad no fue capaz de abordar eficazmente la práctica errónea de elegir estaciones de control incorrectas. La supervisión por parte del jefe de maniobras no funciona como exige el sistema de gestión de la seguridad. Existen diferencias entre las instrucciones de los distintos operadores en la zona portuaria respecto a la alarma de accidentes.",
+ "recomendaciones": [
+  "Que la Agencia Finlandesa de Seguridad del Transporte (Trafi) y los operadores ferroviarios mejoren la supervisión de los trabajos de maniobras.",
+  "Que los gestores de infraestructura garanticen que la longitud de vía utilizable en las estaciones de clasificación sea independiente del sistema.",
+  "Que las empresas ferroviarias cumplan los planes de emergencia locales en los puertos y otras zonas donde también operan otras empresas.",
+  "Que los gestores de infraestructura modernicen los topes de maniobra en las vías donde se realizan trabajos de maniobras relacionados con el transporte de mercancías peligrosas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Dado que el Decreto del Gobierno sobre el Transporte de Mercancías Peligrosas por Ferrocarril se revisa cada dos años y la formación de reciclaje en mercancías peligrosas de VR Group Ltd se organiza cada cinco años, podría haber dos enmiendas al Decreto entre formaciones. Dichas enmiendas deberían quedar cubiertas por la Formación de Reciclaje en Seguridad del Tráfico (LIITU).",
+ "fecha": "2016-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

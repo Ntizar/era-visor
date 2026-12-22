@@ -1,0 +1,43 @@
+{
+ "id": "cz-3869",
+ "pais": "CZ",
+ "erail_id": "CZ-3869",
+ "md_es": "md-es/CZ/2014/CZ 12.04.2014 ZZ_Praha___Libe&.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1060/2014/DI",
+ "titulo": "Colisión de vehículos ferroviarios de tracción durante maniobras en la estación de Praha-Libeň",
+ "fecha_suceso": "2014-04-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha-Libeň",
+  "provincia": null,
+  "pk": "405,007",
+  "linea": "Česká Třebová – Praha-Libeň",
+  "texto": "Estación de Praha-Libeň, vía de estación n.º 54, pk 405,007"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 12 de abril de 2014, durante maniobras en la estación de Praha-Libeň, un vehículo ferroviario de tracción (HDV serie 742) colisionó con otro HDV detenido (serie 363) en la vía de clasificación 54. El maquinista entró en la sección de maniobra sin permiso y sin prestar debida atención a la conducción, a una velocidad de 38 km/h. Como consecuencia de la colisión, el HDV detenido descarriló con un eje y ambos resultaron considerablemente dañados. El maquinista del tren en maniobra resultó levemente herido.",
+ "causa_directa": "Incumplimiento de las condiciones establecidas para la circulación de la sección de maniobra según las condiciones de visibilidad por parte de la persona que conducía el vehículo ferroviario de tracción.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía y del ferrocarril titular para las actividades de realización de maniobras por parte del empleado que dirigía la maniobra. Realización de la maniobra sin autorización ni permiso de maniobra. Falta de dedicación plena a la conducción por parte del maquinista, quien padecía fatiga por descanso insuficiente entre turnos anteriores.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-04-12",
+ "titulo_erail": "Trains collision, 4/12/2014, Praha Liben station (Czech Republic)",
+ "ubicacion_erail": "Praha Liben station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1011172,
+ "lng": 14.499976,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Libeň",
+ "estacion": "Praha-Libeň"
+}

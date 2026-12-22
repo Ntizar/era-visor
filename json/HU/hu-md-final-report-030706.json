@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-final-report-030706",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/Final report-030706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0023-5",
+ "titulo": "Colisión entre automóvil y tren de viajeros en el paso a nivel AS15 entre Érd-elágazás y Tárnok (Hungría)",
+ "fecha_suceso": "2006-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Érd-elágazás / Tárnok",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal n.º 30 Budapest-Déli pu. – Gyékényes",
+  "texto": "Paso a nivel AS15 entre las estaciones de Érd-elágazás y Tárnok, tramo abierto"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 3 de julio de 2006 a las 11:35, un automóvil particular Opel Vectra chocó contra el lateral de la locomotora eléctrica V43-1179 del tren de viajeros n.º 9734 (Budapest-Déli–Balatonfüred) en el paso a nivel AS15, situado entre las estaciones de Érd-elágazás y Tárnok. El paso a nivel estaba protegido por semáforo y barrera automática en estado de avería, con la luz apagada hacia la vía pública. Como consecuencia del choque, una persona resultó gravemente herida y tres sufrieron heridas leves. La locomotora y el coche de viajeros sufrieron daños menores, con un coste total aproximado de 400.000 HUF.",
+ "causa_directa": "El paso a nivel AS15 se encontraba en estado de avería, con la luz apagada hacia la vía pública, lo que permitió que un automóvil particular cruzara y chocara contra el lateral del tren en circulación.",
+ "causas_sistemicas": "Avería del sistema de señalización y protección del paso a nivel sin detección ni resolución inmediata; deficiencias en los procedimientos de notificación y gestión de barreras averiadas; falta de grabación de comunicaciones telefónicas utilizadas para la organización del tráfico.",
+ "recomendaciones": [
+  "RA 23.2: Establecer procedimiento para la anulación de la avería de barreras luminosas y la inutilidad de la barrera luminosa, con anotación obligatoria en el Diario de Reservas de Control de Línea. Destinatario: MÁV Zrt.",
+  "BA 23.3: Evaluar la activación de señal de detención en el tramo ante avería de barrera de carretera. Destinatario: MÁV Zrt.",
+  "BA 23.4: Extender función de señalización de bloques de vía diseñada para alta velocidad a todos los sistemas de señalización. Destinatario: MÁV Zrt.",
+  "BA2006-0023-5-05: Resolver la grabación de conversaciones en teléfonos móviles utilizados para la organización del tráfico por personal de conducción y gestión del tráfico. Destinatario: MÁV Zrt.",
+  "BA2006-0023-5-06: Resolver la grabación de conversaciones en teléfonos utilizados para la organización del tráfico, al menos por agentes de tráfico de estaciones adyacentes en líneas principales. Destinatario: MÁV Zrt.",
+  "BA2006-0023-5-07: Resolver la grabación de conversaciones en teléfonos fijos y móviles de despachadores de sistemas de señalización y seguridad. Destinatario: MÁV Zrt.",
+  "BA2006-0023-5-08: Dar preferencia en futuras inversiones a la instalación de señales y sistemas de señalización y seguridad dotados de registro de funcionamiento. Destinatarios: NKH y MÁV Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "at-md-2010-01-18-versa-study-on-train-derailments-en",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2009/2010-01-18_VERSA_study_on_train_derailments-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.136/-II/BAV/UUB/SCH/2010",
+ "titulo": "Descarrilamientos de vagones de carga en Austria por interacción entre torsión del vehículo y parámetros de vía",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Austria",
+  "pk": null,
+  "linea": null,
+  "texto": "Múltiples localizaciones en Ferrocarriles Austriacos: Neulengbach, Rosenbach, Leithabrücke–Ebenfurth, Villach–Förderlach, Ebenfurth, Semmering–Breitenstein, Villach Oeste"
+ },
+ "entidades": [
+  "ÖBB",
+  "ÖBB Traktion GmbH",
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "Se produjeron siete descarrilamientos de vagones de mercancías en los Ferrocarriles Austriacos entre agosto de 2008 y septiembre de 2009, todos con rieles secos. La investigación determinó que la torsión de ensayo del vehículo según la TSI de Vagones de Mercancías es menor que la torsión de vía permitida según la TSI de Infraestructura de Alta Velocidad y otras normas, lo que genera una incompatibilidad normativa. Los vehículos y la infraestructura cumplían las regulaciones vigentes, pero la interpretación demasiado permisiva de las normativas de infraestructura respecto al peralte y el radio de curvatura puede provocar descarrilamientos por torsión.",
+ "causa_directa": "La torsión de ensayo del vehículo según la TSI de Vagones de Mercancías es menor que la torsión de vía permitida según la TSI de Infraestructura de Alta Velocidad y otras normas, lo que produce descarrilamientos por torsión en curvas con sobreelevación excesiva y borde de rodadura seco.",
+ "causas_sistemicas": "Interpretación demasiado permisiva de las normativas de infraestructura (peralte no limitado en función del radio de curvatura), incumplimiento de las disposiciones de ORE B55/RP8 en los reglamentos de vía y mantenimiento, velocidades lentas en curvas cerradas con alta sobreelevación, borde de rodadura seco, y falta de equipos fijos de lubricación del borde de rodadura en tramos expuestos.",
+ "recomendaciones": [
+  "Investigar si los vagones de mercancías conforme a la ETI de Vagón de Mercancías o RIV pueden utilizar tramos conforme a la ETI de Infraestructura HS sin cumplir ORE B55/RP8. Destinatario: NSA, ERA.",
+  "Investigar si es necesario revisar los reglamentos de vía (p. ej., ÖBB-DB 50-2) para que el peralte esté limitado en función del radio. Destinatario: IM.",
+  "Investigar si sería conveniente reducir el peralte actual en ciertos tramos (p. ej., tramo Semmering). Destinatario: IM.",
+  "Revisar los reglamentos de mantenimiento (p. ej., ÖBB-DB IS 2) en lo relativo a los parámetros de mantenimiento permitidos para el giro de vía permitido en conjunción con el peralte de vía. Destinatario: IM.",
+  "Instalar equipos fijos para la lubricación de los bordes de rodadura, especialmente delante de tramos expuestos de vía (radios de curvatura ajustados y grandes peraltes y también en la aproximación a ciertas estaciones con parámetros especiales de alineación de vía). Destinatario: IM.",
+  "Garantizar que, tras trabajos en la vía (p. ej., nueva vía instalada, pulido de carriles), exista una lubricación básica adecuada del borde de rodadura antes de dar la autorización operativa para la puesta en servicio. Destinatario: NSA.",
+  "La ETI de infraestructura debe tener en cuenta no solo los giros permitidos sino también el peralte como una función del radio de curvatura. Destinatario: ERA.",
+  "Revisar la EN 13803-1 en relación con el giro y el peralte permitido como función del radio de curvatura. Destinatario: ÖNORM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

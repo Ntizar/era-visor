@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-181008-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-181008-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0051/2008",
+ "titulo": "Arrollamiento de peatón en paso a nivel clase C de la estación de Figueres (Gerona) por tren de mercancías",
+ "fecha_suceso": "2008-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Figueres",
+  "provincia": "Gerona",
+  "pk": "247,215",
+  "linea": "270 Portbou-Cerbere-Barcelona-Sant Andreu Comtal",
+  "texto": "Paso a nivel clase C en el P.K. 247,215, trayecto Figueres – Portbou"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Ministerio de Fomento",
+  "Sociedad Estatal de Infraestructuras del Transporte Terrestre (SEITT)",
+  "INECO S.A."
+ ],
+ "resumen": "El 18 de octubre de 2008 a las 8:06, el tren de mercancías 58551 de Renfe Operadora arrolló a un hombre de 81 años que cruzaba el paso a nivel clase C situado en el P.K. 247,215 de la estación de Figueres con las barreras bajadas y los sistemas de aviso luminoso y acústico activados. La víctima cayó tras el paso del tren y falleció minutos después. El maquinista hizo uso insistentemente del silbato al percatarse de la presencia del peatón, pero no pudo evitar el accidente. Las instalaciones del paso a nivel funcionaban correctamente y el tren circulaba a 70 km/h, por debajo de los 100 km/h permitidos.",
+ "causa_directa": "El accidente tuvo su origen en el cruce de la víctima por el paso a nivel cuando éste se encontraba con las barreras bajadas y sus sistemas de aviso luminoso y acústico activados.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El 3 de junio de 2008 se produjo un suceso similar en este mismo paso a nivel, en el que resultó muerto un hombre de 90 años. No se estiman recomendaciones puesto que la supresión de este paso a nivel está prevista dentro del proyecto de la obra Variante de Figueres (Línea Barcelona-Portbou, Fase I).",
+ "fecha": "2008-10-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

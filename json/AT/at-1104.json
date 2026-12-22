@@ -1,0 +1,48 @@
+{
+ "id": "at-1104",
+ "pais": "AT",
+ "erail_id": "AT-1104",
+ "md_es": "md-es/AT/2009/UB-2009-09-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren 47022 y colisión con el tren 753 en la línea Semmeringstrecke (Austria), 19/09/2009",
+ "fecha_suceso": "2009-09-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Breitenstein",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 10501 Semmeringstrecke",
+  "texto": "Túnel Weinzettelfeld, cerca de la estación Breitenstein"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El tren de mercancías Z 47022 descarriló en la curva/torsión del túnel Weinzettelfeld en la línea Semmeringstrecke. El 5º vagón descarrilado invadió el gálibo libre de la vía contraria y colisionó (rozó) con la locomotora y el 1er coche del tren Z 753 que circulaba en sentido contrario. El tren descarrilado recorrió unos 3,5 km durante 4 min 40 s hasta detenerse sin que se detectara el descarrilamiento. La falta de observación del tren en la estación Breitenstein impidió avisar a los maquinistas.",
+ "causa_directa": "La causa del descarrilamiento es la superación inadecuada del coeficiente de descarrilamiento (Y/Q=3,5) debida a la combinación de descarga inadecuada de las ruedas por defectos en la lubricación de los topes, defectos en la nivelación longitudinal de la geometría de la vía y defectos en la anchía de vía, junto con un aumento simultáneo de la fuerza lateral de rueda al recorrer la curva o inicio de la torsión de la curva de transición. La causa de la colisión con el tren Z 753 es la falta de observación de trenes o su sustitución mediante instalaciones de detección de descarrilamiento existentes según el estado de la técnica.",
+ "causas_sistemicas": "Defectos no menores en la lubricación de los topes de los vagones; defectos en la nivelación longitudinal de la geometría de la vía y en la anchía de vía; ausencia de sistemas de detección de descarrilamiento en la infraestructura desde 1977; no utilización del freno del tren; aplicación inadecuada de los frenos eléctricos en pendiente descendiente.",
+ "recomendaciones": [
+  "Sustituir la observación de trenes ausente mediante instalaciones técnicas adecuadas (detectores de descarrilamiento).",
+  "Ubicar detectores de descarrilamiento a distancia suficiente de puntos de riesgo (estaciones, puentes inaccesibles, túneles), especialmente antes de estaciones y después de curvas cerradas con radio R < 200 m en el Semmering.",
+  "Como mínimo, sustituir la observación de trenes ausente desde 1977 mediante detectores de descarrilamiento para proteger andenes y agujas en estaciones y apeaderos.",
+  "Integrar los detectores de descarrilamiento en la gestión operativa.",
+  "Mediante una advertencia definida al maquinista, detener el tren descarrilado y poner en posición de parada la señal principal para el tren contrario, acortando la longitud de vía destruida y reduciendo personas expuestas al peligro."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-19",
+ "titulo_erail": "Trains collision, 2009-09-19, ÖBB-Strecke 10501 zwischen Semmering - Breitenstein. (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 10501 zwischen Semmering - Breitenstein.",
+ "n_recomendaciones_erail": 28,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6599849,
+ "lng": 15.8202947,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Breitenstein",
+ "estacion": "Breitenstein"
+}

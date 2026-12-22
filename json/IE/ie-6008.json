@@ -1,0 +1,41 @@
+{
+ "id": "ie-6008",
+ "pais": "IE",
+ "erail_id": "IE-6008",
+ "md_es": "md-es/IE/2019/IE-6008 - 190620 SET Worker Rush Lusk.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-R003",
+ "titulo": "Casi colisión con un trabajador SET de Iarnród Éireann en la estación de Rush and Lusk, 20 de junio de 2019",
+ "fecha_suceso": "2019-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Rush and Lusk",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía Ascendente y Vía Descendente de la estación de Rush and Lusk"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ-IM)",
+  "Iarnród Éireann (IÉ RU)"
+ ],
+ "resumen": "Un trabajador del Departamento SET de IÉ-IM accedió a la vía en la estación de Rush and Lusk para inspeccionar equipos eléctricos. Caminó por la Vía Ascendente y luego cruzó a la Vía Descendente sin encontrarse en posición de seguridad cuando pasó el tren vacío de Pearse a Drogheda. El trabajador tropieza durante la subida por la rampa del andén y no se alejó a tiempo de la vía. No sufrió lesiones. La causa inmediata fue que el trabajador se colocó en posición de peligro al no cumplir los requisitos del Libro de Reglas de IÉ ni de la Evaluación de Riesgos SET.",
+ "causa_directa": "El Trabajador SET se colocó en una posición de peligro al no cumplir los requisitos establecidos en el Libro de Reglas de IÉ o en la Evaluación de Riesgos SET para realizar la tarea; una tarea que podría haberse llevado a cabo sin caminar por la vía.",
+ "causas_sistemicas": "No existe documentación formal para el personal del Departamento SET que deba cumplimentarse antes de acceder a la vía o sus proximidades, con listas de comprobación para gestionar riesgos, ni que ponga de manifiesto que no es seguro acceder a la vía sin un SSOW adecuado. A pesar de que el IÉ Rule Book es sólido en la protección del personal que accede a la vía, la suite de documentos SMS del SET no refleja dicha solidez para garantizar que se capturan y gestionan los riesgos asociados a los miembros del personal SET que trabajan solos.",
+ "recomendaciones": [
+  "Recomendación 2020003-01: El Departamento SET de IÉ-IM debe desarrollar un proceso formalizado, a través de su conjunto de documentos SMS, para el personal SET que camina/trabaja solo, el cual debe completarse antes de que cualquier miembro del personal SET acceda o esté cerca de la línea.",
+  "Recomendación 2020003-02: IÉ-IM debe informar a todo el personal de sus requisitos, conforme al Reglamento de IÉ, de llevar correctamente su ropa de alta visibilidad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-20",
+ "titulo_erail": "Other event, 20-06-19, Rush and Lusk Station (Ireland)",
+ "ubicacion_erail": "Rush and Lusk Station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

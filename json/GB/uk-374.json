@@ -1,0 +1,46 @@
+{
+ "id": "uk-374",
+ "pais": "GB",
+ "erail_id": "UK-374",
+ "md_es": "md-es/UK/2006/060706_R182006_BlackpoolPleasureBeach_06072006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2006",
+ "titulo": "Descarrilamiento de un tranvía en el cambio de agujas manual de Blackpool Pleasure Beach, 6 de julio de 2006",
+ "fecha_suceso": "2006-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Blackpool Pleasure Beach",
+  "provincia": null,
+  "pk": null,
+  "linea": "Blackpool tramway (Cleveleys–Starr Gate)",
+  "texto": "Cambio de agujas accionado manualmente en la intersección de la vía de sentido sur y el bucle (loop), velocidad máxima 4 mph"
+ },
+ "entidades": [
+  "Blackpool Transport Services (BTS)",
+  "Consejo del Borough de Blackpool (BBC)"
+ ],
+ "resumen": "El 6 de julio de 2006, el tranvía 720 descarriló a menos de 4 mph al pasar por un cambio de agujas accionado manualmente en Blackpool Pleasure Beach. El tren de ruedas delantero circuló correctamente hacia la vía normal de sentido sur, pero los trenes de ruedas traseros se desviaron hacia el bucle, subiendo la rueda por el carril y descarrilando. No hubo heridos y solo se produjeron marcas menores en las puntas de las agujas y el hormigón circundante. Los servicios de tranvía al sur del lugar se suspendieron unos 90 minutos.",
+ "causa_directa": "Los trenes de ruedas traseros del tranvía circularon hacia la vía lateral (bucle) después de que el tren de ruedas delantero hubiera circulado correctamente hacia la vía normal, porque el mecanismo del cambio de agujas manual no se había devuelto correctamente a la posición normal y se encontraba en un estado inestable antes del paso del tranvía 720.",
+ "causas_sistemicas": "La causa subyacente fue el procedimiento para accionar el mecanismo del cambio de agujas manual: ni el método basado en la costumbre y práctica de BTS ni el prescrito en el manual de formación eliminaban satisfactoriamente el riesgo de generar un estado inestable en el mecanismo. Factores contribuyentes: rigidez del accionamiento del mecanismo, alteración de las agujas por el paso del tren de ruedas delantero del tranvía precedente, y guiñamiento del bogie delantero en la aproximación a las agujas.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Blackpool Transport Services): desarrollar y documentar un método para la operación de puntos manuales que garantice que el mecanismo no quede en un estado inestable.",
+  "Recomendación 2 (destinatario: Blackpool Transport Services): establecer un sistema que garantice que el método identificado en la Recomendación 1 se forme correctamente en la inducción y se aplique en las operaciones diarias por parte del personal durante todo su empleo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-07-06",
+ "titulo_erail": "Train derailment, 06/07/2006, Blackpool Pleasure Beach (United Kingdom)",
+ "ubicacion_erail": "Blackpool Pleasure Beach",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.787882,
+ "lng": -3.0538832,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Blackpool Pleasure Beach",
+ "estacion": "Blackpool Pleasure Beach"
+}

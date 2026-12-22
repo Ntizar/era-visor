@@ -1,0 +1,46 @@
+{
+ "id": "cz-447",
+ "pais": "CZ",
+ "erail_id": "CZ-447",
+ "md_es": "md-es/CZ/2008/Investigation_report-23012008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-211/2008/DI",
+ "titulo": "Colisión del tren IC 540 con un vehículo de maniobras para fresado de agujas y raíles en la estación de Třebovice v Čechách",
+ "fecha_suceso": "2008-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Třebovice v Čechách",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "aguja n.º 5 (punto de cruce n.º 5) de la estación de Třebovice v Čechách, vía doble a 120 km/h"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Inspección Ferroviaria de la República Checa"
+ ],
+ "resumen": "El 23 de enero de 2008, el tren de pasajeros de larga distancia IC 540 colisionó con una fresadora de raíles que trabajaba en la aguja n.º 5 de la estación de Třebovice v Čechách. Los trabajadores de la vía fueron advertidos por radio de la aproximación del tren, pero no dispusieron de tiempo suficiente para despejar el lugar de trabajo. El tren no descarriló y los trabajadores lograron escapar a tiempo sin heridas. El coste total fue de 69 090 CZK.",
+ "causa_directa": "Falta de acompañamiento del vehículo ligero de vía por parte de la guardia de seguridad adelantada con condiciones de visibilidad adecuadas (incumplimiento del artículo 1154 del reglamento ČD D2) e insuficiente antelación de la notificación por radio de la aproximación del tren.",
+ "causas_sistemicas": "El reglamento interno ČD Op 16 no establece para las guardias de seguridad condiciones de visibilidad adecuadas en función de la velocidad en línea y del tiempo necesario para despejar de forma segura el lugar de trabajo. Tampoco exige acordar expresamente la antelación temporal de la notificación antes de iniciar los trabajos.",
+ "recomendaciones": [
+  "A los operadores de ferrocarriles nacionales y regionales: establecer de manera inequívoca en sus reglamentos la obligación de comunicar al responsable de las notificaciones sobre el movimiento de vehículos, antes del inicio de los trabajos, el tiempo necesario para despejar de forma segura el lugar de trabajo.",
+  "A los operadores de ferrocarriles nacionales y regionales: verificar si sus reglamentos garantizan la seguridad de las personas que trabajan en las vías en función de la velocidad en línea y del tiempo necesario para despejar de forma segura el lugar de trabajo, y subsanar las posibles deficiencias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-01-23",
+ "titulo_erail": "Trains collision with an obstacle, 23/01/2008, Switch No. 5 (Czech Republic)",
+ "ubicacion_erail": "Switch No. 5",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8582341,
+ "lng": 16.4974184,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Třebovice v Čechách",
+ "estacion": "Třebovice v Čechách"
+}

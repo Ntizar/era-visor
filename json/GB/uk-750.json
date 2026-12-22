@@ -1,0 +1,46 @@
+{
+ "id": "uk-750",
+ "pais": "GB",
+ "erail_id": "UK-750",
+ "md_es": "md-es/UK/2009/100603_R092010_Norbreck_05082009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09/2010",
+ "titulo": "Accidente mortal en Norbreck, Blackpool: peatón atropellado por tranvía en paso a nivel",
+ "fecha_suceso": "2009-08-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Norbreck",
+  "provincia": "Blackpool",
+  "pk": null,
+  "linea": "Tranvía de Blackpool (Starr Gate–Fleetwood)",
+  "texto": "Parada de tranvía de Norbreck, dirección sur, paso a nivel entre las paradas norte y sur, a unos 9 km al norte de Starr Gate"
+ },
+ "entidades": [
+  "Blackpool Transport Services Limited (BTS)",
+  "Ayuntamiento de Blackpool"
+ ],
+ "resumen": "El 5 de agosto de 2009, el tranvía número 719 que circulaba hacia el sur desde Cleveleys hacia Blackpool atropelló a una peatón de 70 años que cruzaba las vías por un paso a nivel en la parada de tranvía de Norbreck. El tranvía había reducido la velocidad pero no se detuvo en la parada, ya que el conductor consideró que los usuarios esperados no pretendían subir. La pareja de peatones comenzó a cruzar; el marido se detuvo pero su esposa continuó adentrándose en la trayectoria del tranvía y fue alcanzada. Falleció en el hospital aproximadamente cinco semanas después.",
+ "causa_directa": "La peatón se adentró en el camino del tranvía, que no pudo detenerse a tiempo para evitar la colisión.",
+ "causas_sistemicas": "El tranvía no respetó la velocidad máxima de 4 mph exigida para los pasos a nivel, circulando entre 12 y 18 mph. No existía señalización de velocidad máxima en la aproximación al paso a nivel de Norbreck. BTS no disponía de una política general documentada sobre velocidades máximas ni de un sistema eficaz de supervisión del cumplimiento. Además, el procedimiento de formación para mirar hacia atrás al pasar junto a paradas sin detenerse desviaba la atención del conductor de lo que había delante, aumentando el riesgo en pasos a nivel próximos a paradas.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: BTS): La dirección de BTS debe desarrollar y documentar una política de ámbito general para la determinación y aplicación de las velocidades máximas en toda la red, incluyendo una velocidad máxima para tranvías que circulen sin detenerse por paradas próximas a pasos a nivel, así como una política de señalización de velocidades máximas.",
+  "Recomendación 2 (destinatario: BTS): BTS debe desarrollar y documentar un sistema eficaz y coherente para supervisar el cumplimiento de las velocidades máximas por parte de los conductores de tranvía, y ajustar los procedimientos de contratación, formación y cumplimiento según sea necesario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2009-08-05",
+ "titulo_erail": "Level crossing accident, 05/08/2009, Norbreck at Blackpool Tramway (United Kingdom)",
+ "ubicacion_erail": "Norbreck at Blackpool Tramway",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.8577979,
+ "lng": -3.0500807,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Norbreck",
+ "estacion": "Norbreck"
+}

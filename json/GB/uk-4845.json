@@ -1,0 +1,50 @@
+{
+ "id": "uk-4845",
+ "pais": "GB",
+ "erail_id": "UK-4845",
+ "md_es": "md-es/UK/2015/UK 26.07.2015 Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "05/2016",
+ "titulo": "Descarrilamiento de un tren de pasajeros tras atropellar ocho vacas en Godmersham, Kent",
+ "fecha_suceso": "2015-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Kent",
+  "pk": null,
+  "linea": "Ashford (Kent) a Ramsgate (vía Canterbury West)",
+  "texto": "Vía descendente en Godmersham, entre las estaciones de Wye y Chilham; primer impacto unos 28 m más allá del hito kilométrico 62¼ millas, detención unos 7 m antes del hito 62½; cerca de Trimworth Bridge"
+ },
+ "entidades": [
+  "Network Rail",
+  "Southeastern",
+  "London & South Eastern Railway Limited",
+  "Govia Thameslink Railway",
+  "Porterbrook Leasing Company Limited",
+  "Eversholt Rail Group",
+  "Siemens Rail Automation Ltd",
+  "RSSB"
+ ],
+ "resumen": "Alrededor de las 21:40 del domingo 26 de julio de 2015, el tren 2R66 de Southeastern (servicio 20:10 de London Charing Cross a Ramsgate) atropelló ocho vacas que habían accedido a la vía en Godmersham, Kent, entre Wye y Chilham. Circulaba a 69 mph (111 km/h) y recorrió unos 365 metros tras el primer impacto, deteniéndose con el coche delantero totalmente descarrilado e inclinado unos 20 grados sobre un terraplén; el tren destruyó el muro de parapeto de Trimworth Bridge y causó daños importantes en la vía. Una hora antes se había avisado de una vaca en la vía, pero el maquinista del siguiente tren no encontró nada al examinarla y no se recibieron más avisos. Viajaban 67 pasajeros y tres miembros del personal y no se registraron heridos. Como la radio del tren dejó de funcionar, el maquinista corrió a pie unos tres cuartos de milla hasta otro tren detenido por el señalero para usar su radio y comunicar el accidente.",
+ "causa_directa": "El descarrilamiento se produjo porque las vacas accedieron a la vía a través de una valla perimetral que no había sido mantenida de forma que impidiera su paso, y el tren las atropelló a 111 km/h. La respuesta ferroviaria al aviso previo de una vaca dentro de la valla fue insuficiente para prevenir el accidente.",
+ "causas_sistemicas": "Deficiencias en el proceso de inspección y mantenimiento del vallado ganadero; falta de claridad en el Libro de Reglas sobre cómo deben responder los señalizadores a los avisos de grandes animales dentro de la valla perimetral (duración de las advertencias a los trenes y qué significa estar «seguros» de que la vía está despejada); ausencia de deflectores de obstáculos en unidades Electrostar equipadas con soportes para ellos; y falta de resiliencia del sistema de radio GSM-R y de procedimientos alternativos de llamada de emergencia tras un accidente.",
+ "recomendaciones": [
+  "Network Rail: mejorar el proceso de inspección del vallado perimetral/ganadero.",
+  "Network Rail: aclarar a los señalizadores la interpretación del Libro de Reglas ante avisos de incursiones de animales, incluyendo cuánto tiempo deben seguir advirtiendo a los trenes y qué constituye estar «seguros» de que la vía está despejada, y reinstruir al personal (párrafo 91b).",
+  "London & South Eastern Railway Limited, con Govia Thameslink Railway, Porterbrook Leasing Company Limited y Eversholt Rail Group: desarrollar e implantar un programa para instalar deflectores de obstáculos en las unidades Electrostar que no los lleven pero tengan soportes para ellos (párrafo 91c).",
+  "RSSB: consultar al sector y evaluar el caso para instalar deflectores de obstáculos en otras unidades no equipadas, reevaluando investigaciones anteriores y priorizando las flotas con mayor probabilidad de caso favorable (párrafo 91c).",
+  "London & South Eastern Railway Limited, con Siemens Rail Automation Ltd y Network Rail: completar el estudio del fallo del sistema GSM-R e implantar medidas practicables para garantizar la llamada de emergencia (mayor resiliencia del GSM-R, radios portátiles, números de los puestos de enclavamiento en los móviles de empresa, orientación a los maquinistas), y actualizar el Informe Nacional de Incidentes (párrafos 93b y 114)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Reino Unido) publicado en abril de 2016; identifica dos puntos de aprendizaje y cinco recomendaciones. Las localizaciones se expresan en millas y cadenas según la práctica ferroviaria británica.",
+ "fecha": "2015-07-26",
+ "titulo_erail": "Train derailment, 26-07-15, Godmersham, Kent (United Kingdom)",
+ "ubicacion_erail": "Godmersham, Kent",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

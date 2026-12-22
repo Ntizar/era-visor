@@ -1,0 +1,43 @@
+{
+ "id": "no-3606",
+ "pais": "NO",
+ "erail_id": "NO-3606",
+ "md_es": "md-es/NO/2014/NO 15.04.2014 2015_03_Svene.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/03",
+ "titulo": "Descarrilamiento de maniobra con astillas de madera en Svene, línea Numedalsbanen (Noruega)",
+ "fecha_suceso": "2014-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "113,720",
+  "linea": "Numedalsbanen (Línea 1700)",
+  "texto": "Ca. 300 m al norte de la cantera de Svene Pukkverk, en corte entre la carretera provincial 88 (Østsida) y el río Numedalslågen"
+ },
+ "entidades": [
+  "TX Logistik AB",
+  "Jernbaneverket",
+  "BLS Rail AB",
+  "Svenska godsvagnar AB",
+  "Statens Jernbanetilsyn"
+ ],
+ "resumen": "El 15 de abril de 2014, un maniobrista de TX Logistik AB compuesto por una locomotora TMZ 1408 y 22 vagones cargados con astillas de madera con destino a Suecia descarriló al norte de la cantera de Svene en la línea Numedalsbanen. Ocho vagones descarrilaron completamente y dos más lo hicieron parcialmente, produciéndose daños materiales considerables tanto en el material rodante como en la infraestructura. Las investigaciones revelaron que la línea estaba en un estado significativamente peor del que Jernbaneverket suponía, con traviesas podridas, sujeción en mal estado y raíles oxidados. Se descubrieron además grandes debilidades en la línea desde el punto del descarrilamiento hasta Flesberg que debían repararse antes de restablecer el tráfico.",
+ "causa_directa": "La calidad deficiente de la vía, con traviesas podridas, sujeción en mal estado y raíles oxidados, combinada con las grandes fuerzas ejercidas por un tren pesado en curvas cerradas con gran sobreelevación y baja velocidad, provocó el descarrilamiento.",
+ "causas_sistemicas": "La línea había sido relegada en materia de mantenimiento con el tiempo; no existía un plan de mantenimiento para el tramo según exigía el sistema de gestión de Jernbaneverket; un informe de estado de 2010 con medidas propuestas no fue seguido; durante los 6 meses de tráfico no se realizaron inspecciones del estado de la línea; varios vagones tenían insuficiente holgura de suspensión ya señalada en inspección de Statens Jernbanetilsyn un mes antes sin haber sido corregidos; cuando Jernbaneverket permitió el tráfico de este tipo en el tramo, la pesadez y características de circulación del material no se incluyeron en una evaluación del impacto sobre la línea.",
+ "recomendaciones": [
+  "Dirigida a Statens Jernbanetilsyn: Asegurarse de que la base de decisión de Jernbaneverket para permitir un aumento del tráfico en tramos ferroviarios que han estado sin tráfico ordinario durante mucho tiempo se base en el grado en que el tramo ha sido mantenido antes del aumento del tráfico y en los requisitos de seguimiento para supervisar la evolución del estado de la línea."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-04-15",
+ "titulo_erail": "Train derailment, 4/15/2014, Svene at the Numedal line (Norway)",
+ "ubicacion_erail": "Svene at the Numedal line",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

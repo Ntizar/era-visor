@@ -1,0 +1,46 @@
+{
+ "id": "cz-5395",
+ "pais": "CZ",
+ "erail_id": "CZ-5395",
+ "md_es": "md-es/CZ/2017/CZ 25.07.2017 20180312_DI_Vracov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2544/2017/DI",
+ "titulo": "Colisión del tren Sp 1723 con un automóvil en el paso a nivel P7939 entre las estaciones de Vlkoš y Vracov",
+ "fecha_suceso": "2017-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vlkoš",
+  "provincia": null,
+  "pk": "73,647",
+  "linea": "Veselí nad Moravou – Brno hl. n.",
+  "texto": "Paso a nivel P7939, 1.ª vía de tráfico, entre la estación de Vlkoš y la parada de Vracov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 25 de julio de 2017 a las 10:42 h, el tren de pasajeros Sp 1723 colisionó con un automóvil en el paso a nivel P7939, situado entre la estación de Vlkoš y la parada de Vracov, en la línea Veselí nad Moravou – Brno hl. n. El conductor del automóvil no respetó la advertencia luminosa y sonora emitida por la instalación de seguridad del paso a nivel y entró en el mismo mientras el tren se aproximaba. El automóvil quedó encastrado bajo los topes de la locomotora y fue empujado 225 m hasta el punto de detención del tren. Se produjo un incendio incipiente en la parte motriz del automóvil, extinguido inmediatamente por el maquinista. Como consecuencia hubo un fallecido (conductor del automóvil) y un herido leve (maquinista en formación).",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel en el momento en que un tren se aproximaba al mismo y se estaba emitiendo la advertencia luminosa y acústica por parte de la instalación de seguridad del paso a nivel.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adopción de medidas propias encaminadas a garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria para aumentar el nivel de seguridad de los pasos a nivel y prevenir sucesos ferroviarios.",
+  "A la Autoridad Ferroviaria: dotación del paso a nivel P7939, actualmente protegido por una instalación de seguridad lumínica sin barreras, de barreras, que reducirán la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa de advertencia."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-07-25",
+ "titulo_erail": "Level crossing accident, 25-07-17, between VlkoÅ¡ and Bzenec stations (Czech Republic)",
+ "ubicacion_erail": "between VlkoÅ¡ and Bzenec stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9878666,
+ "lng": 17.166581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vlkoš",
+ "estacion": "Vlkoš"
+}

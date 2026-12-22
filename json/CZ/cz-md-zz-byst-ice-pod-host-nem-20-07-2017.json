@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-zz-byst-ice-pod-host-nem-20-07-2017",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/ZZ Bystřice pod Hostýnem 20.07.2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2487/2017/DI",
+ "titulo": "Colisión del tren Os 3905 con un automóvil en el paso a nivel P7272 de la estación de Bystřice pod Hostýnem",
+ "fecha_suceso": "2017-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bystřice pod Hostýnem",
+  "provincia": null,
+  "pk": "35,293",
+  "linea": "Valašské Meziříčí – Kojetín",
+  "texto": "Paso a nivel P7272, pk 35,293, extremo de Osí, vía ferroviaria categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 20 de julio de 2017, el tren regional de pasajeros Os 3905 colisionó con un automóvil en el paso a nivel P7272 de la estación de Bystřice pod Hostýnem. El conductor del automóvil entró indebidamente en el paso a nivel durante la emisión de la advertencia lumínica y sonora del dispositivo de enclavamiento, cuando ya se aproximaba el tren. El suceso resultó en 1 fallecido y 2 heridos, con daños totales de 619 000 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P7272 en el momento en que estaba prohibido a los usuarios de la vía pública, es decir, durante la emisión de la advertencia lumínica y sonora del dispositivo de enclavamiento del paso a nivel, y cuando se aproximaba al paso a nivel el tren Os 3905.",
+ "causas_sistemicas": "Insuficiente atención del usuario de la vía pública a la conducción del automóvil, con el resultado de no observar la señalización de tráfico situada antes del paso a nivel: no registrar la advertencia lumínica (dos luces rojas intermitentes alternas) ni la advertencia sonora del dispositivo de enclavamiento del paso a nivel P7272. La Drážní inspekce no detectó causa sistémica adicional.",
+ "recomendaciones": [
+  "Al Drážní úřad: elevar el nivel de protección de los demás pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y autorice el dispositivo de enclavamiento del paso a nivel luminoso complementado con barreras.",
+  "Al Ayuntamiento de Bystřice pod Hostýnem: colocar señales verticales de tráfico que regulen la prioridad en la circulación para los usuarios de las vías públicas en la intersección de la calle Sokola Tůmy y la calle sin nombre que cruza el paso a nivel P7272."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3930742,
+ "lng": 17.6656422,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bystřice pod Hostýnem",
+ "estacion": "Bystřice pod Hostýnem"
+}

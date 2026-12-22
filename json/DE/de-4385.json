@@ -1,0 +1,45 @@
+{
+ "id": "de-4385",
+ "pais": "DE",
+ "erail_id": "DE-4385",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht-29.10.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-10/011-3323",
+ "titulo": "Descarrilamiento del tren de mercancías EZ 52201 en la estación de clasificación Hagen-Vorhalle (Alemania)",
+ "fecha_suceso": "2014-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hagen-Vorhalle",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Salida de la vía 643, zona de agujas 642/641, estación de clasificación Hagen-Vorhalle"
+ },
+ "entidades": [
+  "DB Schenker Rail AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 29.10.2014, durante las maniobras de clasificación en la estación de Hagen-Vorhalle, un vagón Rmms descarriló en el freno de dirección de la vía 643 tras ser embestido por un grupo de clasificación con un vagón pesado que no debía ser clasificado allí. El descarrilamiento no fue detectado y el vagón fue acoplado automáticamente a la composición del tren EZ 52201. A las 23:37 h, al salir el tren de la vía 643, el eje descarrilado provocó el descarrilamiento completo de otro vagón y el acolchado excesivo de dos vagones adicionales en la zona de agujas.",
+ "causa_directa": "El descarrilamiento previo de un vagón Rmms en el freno de dirección de la vía 643 durante las maniobras de clasificación, no detectado durante la formación del tren, provocó el posterior descarrilamiento del tren EZ 52201 en la zona de agujas a la salida de la vía.",
+ "causas_sistemicas": "Se despachó un vagón pesado pese a existir prohibición de clasificación, lo que causó la colisión con dos vagones vacíos casi detenidos. Los procesos de inspección por parte del enganchador y del jefe de vagones no detectaron el eje descarrilado ni los daños en la instalación automática de formación de trenes. Se señala la necesidad de una verificación y supervisión más estrictas de los flujos de trabajo en las maniobras de clasificación y en la formación de trenes en Hagen-Vorhalle, dada la frecuencia de sucesos.",
+ "recomendaciones": [
+  "Verificación y supervisión más estrictas de los flujos de trabajo en las maniobras de clasificación y en la formación de trenes en Hagen-Vorhalle (destinatario: DB Schenker Rail AG / DB Netz AG)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-10-29",
+ "titulo_erail": "Trains collision, 29-10-14, Hagen Vorhalle (Germany)",
+ "ubicacion_erail": "Hagen Vorhalle",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3881374,
+ "lng": 7.4336701,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hagen-Vorhalle",
+ "estacion": "Hagen-Vorhalle"
+}

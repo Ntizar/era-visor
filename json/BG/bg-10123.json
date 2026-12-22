@@ -1,0 +1,42 @@
+{
+ "id": "bg-10123",
+ "pais": "BG",
+ "erail_id": "BG-10123",
+ "md_es": "md-es/BG/2021/BG-10123 - FINAL REPORT 30610.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías directo nº 30610 entre las estaciones Shivatchevo y Tvarditsa (Bulgaria)",
+ "fecha_suceso": "2021-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Shivatchevo",
+  "provincia": null,
+  "pk": "260+302",
+  "linea": "Sliven – Dabovo – Tulovo – Karlovo – Pirdop",
+  "texto": "Tramo entre las estaciones Shivatchevo y Tvarditsa, pk 260+302, en curva a derecha de radio 300 m"
+ },
+ "entidades": [
+  "SE NRIC",
+  "BDZ-Cargo Ltd."
+ ],
+ "resumen": "El 12.03.2021 el tren de mercancías directo nº 30610, compuesto por 17 vagones cargados con mercancía a granel y remolcado por la locomotora eléctrica nº 46032, descarriló entre las estaciones Shivatchevo y Tvarditsa en Bulgaria. El decimosexto vagón (nº 31525400845-3) descarriló con los dos ejes del primer bogie en el pk 260+302, tras una curva a derecha. El maquinista detectó una caída de presión en el MAD y detuvo el tren a las 17:04 h. Se causaron daños significativos a 3400 m de infraestructura ferroviaria y al vagón descarrilado.",
+ "causa_directa": "La distribución desigual de la carga a granel en el cuerpo del vagón provocó un desplazamiento del centro de masas hacia la derecha, lo que causó la elevación de la rueda izquierda del segundo eje del primer bogie sobre el carril y su posterior descarrilamiento.",
+ "causas_sistemicas": "Combinación de factores desfavorables: carga asimétrica de los vagones, baja velocidad del tren (37 km/h) en curva de radio pequeño (300 m) y desviaciones en el nivel de la vía dentro de los límites admisibles pero contribuyentes al descarrilamiento.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ-Cargo Ltd. deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: SE NRIC debe organizar formaciones periódicas para actualizar los conocimientos del personal técnico, controlador de vía y estructuras, jefe de sección de mantenimiento de vía y estructuras/RRS conjunto, jefe técnico de grupo RRS y técnico de construcción de transporte, respecto a los requisitos de las «Instrucciones para la construcción y mantenimiento de la vía férrea y los cambios de aguja».",
+  "Recomendación 3: BDZ-Cargo Ltd. debe controlar el proceso de carga de los vagones durante el transporte de mercancías a granel."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-12",
+ "titulo_erail": "Derailment of direct freight train № 30610 between the stations Shivatchevo – Tvarditsa on 12.03.2021",
+ "ubicacion_erail": " between the stations Shivatchevo – Tvarditsa (open line)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

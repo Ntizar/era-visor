@@ -1,0 +1,49 @@
+{
+ "id": "se-5922",
+ "pais": "SE",
+ "erail_id": "SE-5922",
+ "md_es": "md-es/SE/2019/RJ2020_01 Slutrapport. 07.02.2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-5/19",
+ "titulo": "Colisión entre una maniobra y un tren de viajeros en la terminal de Helsingborg, provincia de Escania",
+ "fecha_suceso": "2019-02-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Helsingborg",
+  "provincia": "Escania",
+  "pk": null,
+  "linea": null,
+  "texto": "Terminal de Helsingborg"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Transdev Sverige AB",
+  "ISS Facility Services AB"
+ ],
+ "resumen": "El 7 de febrero de 2019 a las 18:49 se produjo una colisión entre una maniobra y el tren de viajeros 11080 en la terminal de Helsingborg. El inspector de maniobras de ISS Facility Services interpretó erróneamente que había recibido autorización de inicio en la señal dwarf 110, lo que llevó a que la maniobra pasara la señal y entrara en la vía del tren de viajeros. La comunicación ambigua entre el inspector y el despachador de trenes, junto con la distracción del inspector por tareas laborales paralelas, fueron factores contribuyentes clave.",
+ "causa_directa": "El inspector de maniobras entendió que había recibido autorización de inicio en la señal dwarf 110, lo que llevó a que la maniobra pasara la señal y entrara en la vía de circulación del tren de viajeros 11080.",
+ "causas_sistemicas": "Las maniobras se realizan sin sistemas de protección físicos o técnicos. La comunicación entre el despachador de trenes y el inspector de maniobras fue ambigua. El inspector realizaba tareas laborales distractores durante la conducción del vehículo. Existían deficiencias en el conocimiento de los despachadores sobre las funciones de emergencia en MATS y inconsistencias en las listas de comprobación de Trafikverket para accidentes.",
+ "recomendaciones": [
+  "(RJ 2020:01 R1) Se recomienda a Transdev Sverige AB que garantice de manera adecuada que los maquinistas de tren estén al tanto de cuándo debe enviarse un mensaje de emergencia y de cómo proceder para redactar y enviar dicho mensaje.",
+  "(RJ 2020:01 R2) Se recomienda a Trafikverket que realice una revisión de las normas de tráfico ferroviario (TTJ) con el fin de regular de manera más clara cómo debe intercambiarse la información, por ejemplo, entre un despachador de tráfico y un inspector de maniobras.",
+  "(RJ 2020:01 R3) Se recomienda a Trafikverket que investigue si las maniobras en situaciones similares a la actual, cuando las maniobras pueden entrar en conflicto con los trenes de viajeros, se realizan de manera suficientemente segura y, si se considera justificable desde el punto de vista de la seguridad, proponga las medidas adecuadas.",
+  "(RJ 2020:01 R4) Se recomienda a Trafikverket que realice una revisión de ambas versiones de la lista de comprobación para accidentes, incidentes o desviaciones, de modo que proporcionen un apoyo uniforme y igualmente claro al gestor de la alarma, independientemente de la versión utilizada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-07",
+ "titulo_erail": "Trains collision, 07-02-19, Helsingborg (Sweden)",
+ "ubicacion_erail": "Helsingborg",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.0438534,
+ "lng": 12.6946833,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Helsingborg C",
+ "estacion": "Helsingborg C"
+}

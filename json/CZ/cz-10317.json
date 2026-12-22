@@ -1,0 +1,43 @@
+{
+ "id": "cz-10317",
+ "pais": "CZ",
+ "erail_id": "CZ-10317",
+ "md_es": "md-es/CZ/2022/CZ-10317 - Interim_Statement_Podebrady_P 3585.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10317",
+ "titulo": "Colisión de convoy de maniobras con automóvil en paso a nivel P3585 entre Libice nad Cidlinou y Poděbrady",
+ "fecha_suceso": "2022-10-07",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "312,048",
+  "linea": null,
+  "texto": "Paso a nivel n.º P3585, vía ferroviaria categoría nacional, tramo en abierto entre las estaciones Libice nad Cidlinou y Poděbrady"
+ },
+ "entidades": [
+  "Správa železnic (gestor de la vía, implícito)",
+  "Inspección Ferroviaria Checa (RCH – Drážní inspekce)"
+ ],
+ "resumen": "El 7 de octubre de 2022 a las 9:05 h se produjo la colisión de un convoy de maniobras que circulaba entre instalaciones de explotación por una vía excluida con un automóvil en el paso a nivel n.º P3585, situado en el km 312,048 entre las estaciones Libice nad Cidlinou y Poděbrady. La Inspección Ferroviaria checa inició la investigación el 10 de octubre de 2022 y ha publicado información sobre el progreso de la misma.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-10-07",
+ "titulo_erail": "Level crossing accident, 07-10-22, open line between Libice nad Cidlinou and Poděbrady stations (Czech Republic) ",
+ "ubicacion_erail": "open line between Libice nad Cidlinou and Poděbrady stations, the level crossing No. P3585, km 245,044.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1277038,
+ "lng": 15.1829951,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Libice nad Cidlinou",
+ "estacion": "Libice nad Cidlinou"
+}

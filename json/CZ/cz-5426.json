@@ -1,0 +1,43 @@
+{
+ "id": "cz-5426",
+ "pais": "CZ",
+ "erail_id": "CZ-5426",
+ "md_es": "md-es/CZ/2017/CZ 12.09.2017 ZZ Beroun.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3175/2017/DI",
+ "titulo": "Quema del catenaria sobre una composición detenida en la estación de Beroun (República Checa)",
+ "fecha_suceso": "2017-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Beroun",
+  "provincia": null,
+  "pk": "38,865",
+  "linea": "Beroun – Plzeň",
+  "texto": "Vía férrea categoría nacional, estación de Beroun, vía de estación n.º 5, pk 38,865"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 12 de septiembre de 2017 a las 5:23 h se produjo la fusión (quema) del hilo de contacto de perfil de la catenaria sobre una composición detenida en la vía de estación n.º 5 de Beroun, preparada para el tren regional de pasajeros n.º 8811. El sobrecalentamiento fue provocado por el paso de corriente de tracción a través del contacto con los raíles del pantógrafo, agravado por la reducción de la capacidad de carga de la catenaria derivada de las obras de construcción en la estación y por diversas deficiencias en las interconexiones eléctricas no restablecidas tras las mismas. No hubo heridos y el daño total ascendió a 1 557 Kč.",
+ "causa_directa": "Fusión del hilo de contacto de perfil de la catenaria causada por su sobrecalentamiento al paso de la corriente de tracción en el contacto con los raíles del pantógrafo.",
+ "causas_sistemicas": "Reducción de la capacidad de carga de corriente de la catenaria sobre las vías del grupo impar de la estación de Beroun debido a las obras de construcción; conexión de corriente no restablecida entre la 3.ª y la 5.ª vía; insuficiente conexión galvánica de desvíos recién insertados; conexión sustitutiva de raíles desmontados con cables de sección insuficiente; defecto técnico en el separador de sección tensado n.º ÚPD 13v en el pk 38,455.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-09-12",
+ "titulo_erail": "Other event, 12-09-17, Beroun station (Czech Republic)",
+ "ubicacion_erail": "Beroun station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9577034,
+ "lng": 14.0775711,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Beroun",
+ "estacion": "Beroun"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-10163",
+ "pais": "CZ",
+ "erail_id": "CZ-10163",
+ "md_es": "md-es/CZ/2021/CZ-10163 - Investigation_report_Letohrad_Jablonne_nad_Orlici_09_12_21.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3745/2021/DI",
+ "titulo": "Colisión del tren regional Os 7153 con un camión y posterior descarrilamiento en el paso a nivel P4073 entre Letohrad y Jablonné nad Orlicí",
+ "fecha_suceso": "2021-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "97,346",
+  "linea": "Lichkov st. hr. – Ústí nad Orlicí",
+  "texto": "Paso a nivel P4073 entre las estaciones de Letohrad y Jablonné nad Orlicí"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Leo Express Tenders s.r.o."
+ ],
+ "resumen": "El 9 de diciembre de 2021, el tren regional de pasajeros Os 7153 colisionó con un camión que se había quedado atascado en el gálibo de la vía en el paso a nivel P4073, km 97,346, entre las estaciones de Letohrad y Jablonné nad Orlicí. La colisión provocó el posterior descarrilamiento del tren. El suceso dejó un herido y daños materiales por un total de 13 493 296 Kč.",
+ "causa_directa": "Atascamiento del camión, causado por una avería técnica repentina e inesperada, en el gálibo de la vía en el paso a nivel, y su no retirada antes de la llegada del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-09",
+ "titulo_erail": "Level crossing accident, 09/12/2021, open line between Jablonné nad Orlicí and Letohrad stations",
+ "ubicacion_erail": "Open line between Jablonné nad Orlicí and Letohrad stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

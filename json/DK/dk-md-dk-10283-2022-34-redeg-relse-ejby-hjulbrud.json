@@ -1,0 +1,47 @@
+{
+ "id": "dk-md-dk-10283-2022-34-redeg-relse-ejby-hjulbrud",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10283 - 2022-34 Redegørelse Ejby hjulbrud.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-34",
+ "titulo": "Rotura de rueda en un vagón de mercancías cerca de Ejby (Dinamarca) el 13-01-2022",
+ "fecha_suceso": "2022-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ejby",
+  "provincia": null,
+  "pk": "195,8",
+  "linea": null,
+  "texto": "Vía derecha entre Kauslunde y Ejby, pk 195,8"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Hector Rail",
+  "VTG"
+ ],
+ "resumen": "El tren de mercancías 42702 circulaba a 99 km/h cuando se rompió aproximadamente el 40% de la circunferencia de una rueda del vagón 33 68 4955 387-8. El tren se detuvo tras una caída a stop de las señales de salida de andén en Ejby. La investigación reveló que la rueda tenía un diámetro inferior a los requisitos reforzados del propietario desde 2019, y que uno o varios eventos de sobrecarga térmica desarrollaron grietas que finalmente provocaron la rotura. Se detectaron deficiencias significativas en el sistema de mantenimiento, incluida la falta de supervisión del cumplimiento de requisitos reforzados por parte de los proveedores de mantenimiento.",
+ "causa_directa": "Una grieta en la llanta de la rueda, desarrollada como consecuencia de uno o varios eventos de sobrecarga térmica, se propagó hasta provocar la rotura de aproximadamente el 40% de la circunferencia de la rueda a 99 km/h.",
+ "causas_sistemicas": "La rueda circuló desde 2019 con un diámetro inferior al exigido por el responsable del mantenimiento para el tipo BA004. Los proveedores de mantenimiento no eran conscientes de los requisitos reforzados del propietario y no fueron auditados en cuanto a su cumplimiento. El umbral de bagatela del taller móvil (50 mm de desprendimiento de pintura) impidió la inspección más detallada de la rueda pese a mostrar signos de sobrecarga térmica. La supervisión del trabajo de mantenimiento a través del sistema Hermes podía permitir registrar y finalizar trabajos con repuestos incorrectos sin activar barreras de seguridad.",
+ "recomendaciones": [
+  "DK-2024 R 2: Que Trafikstyrelsen comunique a los organismos o autoridades nacionales competentes en materia de acreditación o reconocimiento el resultado de la investigación y la mejora identificada, garantizando que VTG identifique las áreas donde VTG-MI contiene requisitos más estrictos que VPI-EMG y realice actividades para que los proveedores certificados por VPI cumplan los requisitos de VTG-MI en dichas áreas.",
+  "DK-2024 R 3: Que Trafikstyrelsen comunique a los organismos o autoridades nacionales competentes en materia de acreditación o reconocimiento el resultado de la investigación y la mejora identificada, garantizando que VTG supervise las prestaciones de mantenimiento de los proveedores certificados por VPI en los casos en que VTG-MI contenga requisitos más estrictos de ejecución o tolerancias respecto a VPI-EMG."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión publicó un informe provisional el 10-01-2023. El conocimiento sobre la deformación de ruedas BA004 por sobrecarga térmica con desprendimiento de pintura por debajo del umbral fue trasladado al grupo de trabajo 'JNS Broken Wheels'.",
+ "fecha": "2022-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4287742,
+ "lng": 9.9301046,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ejby",
+ "estacion": "Ejby"
+}

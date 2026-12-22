@@ -1,0 +1,45 @@
+{
+ "id": "hu-384",
+ "pais": "HU",
+ "erail_id": "HU-384",
+ "md_es": "md-es/HU/2007/2007-017-5_Zagyvapalfalva-17012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-0017-5",
+ "titulo": "Encuentro de trenes en vía única entre las estaciones de Zagyvapálfalva y Kisterenye (línea 81, Hungría)",
+ "fecha_suceso": "2007-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Zagyvapálfalva",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hatvan – frontera de Somoskőújfalu (línea principal n.º 81)",
+  "texto": "Entre las estaciones de Kisterenye y Zagyvapálfalva, vía única"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 17 de enero de 2007, los trenes de pasajeros n.º 5823 (desde Zagyvapálfalva) y n.º 5836 (desde Kisterenye) salieron simultáneamente por la misma vía de vía única en sentidos opuestos, produciendo un encuentro de trenes en vía abierta. Los encargados de tráfico detectaron la situación de peligro y ordenaron la detención de ambos trenes mediante teléfono móvil, deteniéndose a unos 4400 metros de distancia. No hubo lesiones personales ni daños materiales. El tren n.º 5823 salió de Zagyvapálfalva sin la autorización de salida prescrita.",
+ "causa_directa": "El tren n.º 5823 partió de la estación de Zagyvapálfalva sin contar con la autorización de salida prescrita en las instrucciones ferroviarias vigentes, lo que provocó el encuentro de ambos trenes en vía única.",
+ "causas_sistemicas": "La ejecución rutinaria del trabajo: en estaciones donde no se realizan cruces de trenes habituales, el personal tiende a actuar por costumbre, autorizando la salida del tren tras la bajada/subida de pasajeros sin verificar si se ha producido un cruce extraordinario debido a retrasos u otros eventos. La ausencia de soluciones técnicas de bloqueo contra el sentido contrario y la falta de grabadora de voz en las comunicaciones inter站ales agravaron el riesgo.",
+ "recomendaciones": [
+  "RA 2007-0017-5-01: Se recomienda a MÁV Zrt., como gestora de la red ferroviaria, que en estaciones de líneas de vía única sin solución técnica que excluya el adelantamiento o el sentido contrario, donde no se realiza el cruce de trenes según la tecnología habitual y existe riesgo de ejecución rutinaria del trabajo, se introduzca un método de trabajo (regulación del tráfico, organización, notificación, etc.) que elimine dicho riesgo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-01-17",
+ "titulo_erail": "Spad, 17/01/2007, Line 81: Between Zagyvapalfalva and Kisterenye stations (Hungary)",
+ "ubicacion_erail": "Line 81: Between Zagyvapalfalva and Kisterenye stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0675509,
+ "lng": 19.784993,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zagyvapálfalva",
+ "estacion": "Zagyvapálfalva"
+}

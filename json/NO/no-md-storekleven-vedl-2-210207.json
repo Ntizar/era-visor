@@ -1,0 +1,47 @@
+{
+ "id": "no-md-storekleven-vedl-2-210207",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2007/Storekleven-vedl-2-210207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "AS06016",
+ "titulo": "Descarrilamiento del tren 62 por alud de nieve en la línea de Bergen cerca de Myrdal, km 328,5",
+ "fecha_suceso": "2007-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Myrdal",
+  "provincia": null,
+  "pk": "328,5",
+  "linea": "Bergensbanen (línea de Bergen)",
+  "texto": "Km 328,5 a unos 995 m.s.n.m., vía recta justo después de una curva a la izquierda, sobre una repisa/terraplén en terreno fuertemente inclinado, dirección este"
+ },
+ "entidades": [
+  "Jernbaneverket"
+ ],
+ "resumen": "El 21 de febrero de 2007 el tren 62, encabezado por una locomotora BM 73.007 con material tipo 73, embistió un alud de nieve al este de Myrdal en la línea de Bergen y descarriló a unos 55 km/h. Los dos primeros coches se salieron de la vía por un terraplén y quedaron apoyados en diagonal hacia abajo; el tercer coche descarriló en el primer bogie. El tren permaneció acoplado y de pie, con daños mínimos gracias a que fue detenido por la nieve. La visibilidad era muy deficiente debido a ventisca de nieve y viento fuerte, lo que impidió al maquinista ver el alud.",
+ "causa_directa": "La nieve compactada embaecida (de apenas 20 cm de espesor dejada por el faldón frontal) entró en el agarre rueda-vía elevando la rueda del primer eje lo suficiente para que el borde de la pestaña superara el canto del raíl, mientras que la inclinación del alud generó una gran fuerza lateral en el lado izquierdo del tren, provocando el descarrilamiento del primer eje hacia la derecha.",
+ "causas_sistemicas": "Visibilidad muy deficiente por ventisca de nieve que impidió detectar el alud. La normativa permitía aumentar la velocidad cuando el maquinista confirmara visualmente que el tramo estaba libre de aludes, pero no era posible verificarlo. La carga por eje del tipo 73 es menor que la de otros materiales como el El 18, lo que reduce el margen frente a la salida de vía en condiciones extremas. La forma del faldón frontal del tipo 73 ofrece mayor resistencia al despeje de nieve comparado con las palas de las locomotoras El 17 y El 18.",
+ "recomendaciones": [
+  "Instalar una pala aún más baja o un despejador de vía eficaz delante de las ruedas",
+  "Reducir la velocidad ante riesgo de aludes",
+  "Instalar avisadores de aludes en mayor medida u otras medidas preventivas frente a la nieve a lo largo de la vía",
+  "Aumentar la carga por eje en el material rodante"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.7351714,
+ "lng": 7.1228288,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Myrdal",
+ "estacion": "Myrdal"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "nl-10405",
+ "pais": "NL",
+ "erail_id": "NL-10405",
+ "md_es": "md-es/NL/2023/NL-10405 - Final report_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de tren de mercancías con grúa y posterior descarrilamiento de Intercity en Voorschoten (Países Bajos)",
+ "fecha_suceso": "2023-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Voorschoten",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tramo entre el puente Vinkbrug y la estación de De Vink, zona de trabajos de mantenimiento en vía cuádruple"
+ },
+ "entidades": [
+  "ProRail",
+  "DB Cargo",
+  "VolkerRail"
+ ],
+ "resumen": "En la noche del 4 de abril de 2023, un tren de mercancías colisionó con una grúa sobre camiones que se encontraba indebidamente en una vía en servicio en Voorschoten. El operador de la grúa falleció y el maquinista resultó herido. Parte de la grúa y escombros quedaron en la vía adyacente, donde un Intercity colisionó con ellos, descarriló y se partió en dos, hiriendo gravemente a varios viajeros. El accidente ocurrió durante trabajos ordinarios de mantenimiento de la vía entre el puente Vinkbrug y la estación de De Vink.",
+ "causa_directa": "El Consejo de Seguridad no ha podido determinar la causa directa del accidente. Se identificaron factores contribuyentes: la circulación de trenes junto a los trabajos, el aislamiento y la visibilidad de la zona de trabajo, y la comunicación y acompañamiento deficientes.",
+ "causas_sistemicas": "Los riesgos derivados del tráfico ferroviario junto a los trabajos en tramos de cuatro vías fueron un aspecto poco destacado en la transición hacia el cierre completo de servicio. Los riesgos no son analizados de forma integral por gestores de infraestructura, empresas ferroviarias y contratistas. La puesta fuera de servicio tipo isla no cumplía las directrices sectoriales. ProRail recibió indicaciones desde 2012 sobre puntos de acceso arriesgados pero no estableció requisitos retroactivos para los existentes. Las partes aprenden poco de los accidentes anteriores. ProRail externaliza la responsabilidad de seguridad y el mantenimiento ferroviario tiene baja prioridad en la supervisión.",
+ "recomendaciones": [
+  "Analizar de forma integral e integrada los riesgos de los trabajos de mantenimiento en la vía con trains circulando junto a la zona de trabajo, incluyendo seguridad laboral y seguridad ferroviaria",
+  "Revisar y cumplir las directrices sectoriales sobre puestas fuera de servicio tipo isla y puntos de acceso ferroviarios",
+  "Mejorar la visibilidad y el aislamiento de la zona de trabajo para prevenir la entrada involuntaria de maquinaria en vías en servicio",
+  "Mejorar la comunicación y el acompañamiento entre todas las partes implicadas en los trabajos en vía",
+  "Considerar la restricción del trabajo nocturno o la implementación de medidas adicionales dado que el trabajo nocturno aumenta el riesgo",
+  "Que las empresas ferroviarias incluyan los riesgos de trabajos en la vía en sus análisis de riesgos (RI&E)"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 33,
+ "notas": "Informe publicado por el Onderzoeksraad voor Veiligheid (Consejo de Seguridad de los Países Bajos) en mayo de 2024.",
+ "fecha": "2023-04-04",
+ "titulo_erail": "Trains collision with an obstacle, 4/4/2023, Voorschoten",
+ "ubicacion_erail": "Voorschoten",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/nl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.12615,
+ "lng": 4.4338366,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Voorschoten",
+ "estacion": "Voorschoten"
+}

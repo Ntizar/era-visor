@@ -1,0 +1,45 @@
+{
+ "id": "ee-md-toila-10-07-07",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2007/Toila.10.07.07.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías y camión en el paso a nivel de Toila (Estonia), 10 de julio de 2007",
+ "fecha_suceso": "2007-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ida-Viru",
+  "pk": "271,461",
+  "linea": "tramo entre las estaciones de Jõhvi y Oru",
+  "texto": "Paso a nivel de Toila, categoría II, sin barreras ni semáforos automáticos, carretera T-32 Jõhvi–Vasknarva km 0,172"
+ },
+ "entidades": [
+  "AS Eesti Raudtee",
+  "Westgate Transport OÜ",
+  "Transsped AS"
+ ],
+ "resumen": "El 10 de julio de 2007 a las 08:32 se produjo la colisión entre el tren de mercancías n.º 1552 y un camión Scania con semirremolque Krone cargado de madera aserrada en el paso a nivel de Toila, entre las estaciones de Jõhvi y Oru. El conductor del camión sufrió lesiones graves y el maquinista lesiones leves. La locomotora diésel 2TE116 nº 1682 descarriló parcialmente y la infraestructura ferroviaria sufrió daños en 325 metros. El tráfico ferroviario se interrumpió durante 20 horas y 49 minutos. Se produjo una pequeña contaminación medioambiental por fuga de combustible.",
+ "causa_directa": "Error humano del conductor del camión, que al detenerse antes del paso a nivel junto a la señal de prioridad no se aseguró de que se acercaba un tren y condujo hasta el paso a nivel, cruzando las vías por delante del tren.",
+ "causas_sistemicas": "El paso a nivel de Toila, pese a ser de categoría II, no estaba equipado con semáforos automáticos de paso a nivel, lo que habría impedido al conductor avanzar ante la aproximación de un tren. Además, los conductores que se detenían ante la señal de ceda el paso pero no verificaban adecuadamente la ausencia de trenes, optaban por una posibilidad aleatoria para cruzar. También se observó que Westgate Transport OÜ permitía iniciar turnos con periodos de descanso insuficientes entre turnos.",
+ "recomendaciones": [
+  "AS Eesti Raudtee: Considerar prioritaria la instalación de semáforos de paso a nivel automáticos en el paso a nivel de Toila.",
+  "AS Eesti Raudtee: Corregir los datos del paso a nivel de Toila.",
+  "Transsped AS: Analizar las circunstancias del accidente con los conductores de la empresa y prestar especial atención a los riesgos asociados al cruce de la vía férrea y a su prevención.",
+  "Inspección del Trabajo: Solicitar que se verifique el cumplimiento de las disposiciones de la Ley sobre el tiempo de trabajo y de descanso por parte de las tripulaciones de locomotoras de Westgate Transport OÜ.",
+  "Westgate Transport OÜ: Garantizar la autorización de las tripulaciones de locomotoras de conformidad con la Ley sobre el tiempo de trabajo y de descanso y con la Guía sobre la organización del trabajo del personal relacionado con la explotación de locomotoras de la empresa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

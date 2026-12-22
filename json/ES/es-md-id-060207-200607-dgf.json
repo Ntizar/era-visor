@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-060207-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-060207-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0008/2007",
+ "titulo": "Arrollamiento de un peatón que cruzaba indebidamente las vías en la señal de entrada de la estación de Catarroja (Valencia)",
+ "fecha_suceso": "2007-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Catarroja",
+  "provincia": "Valencia",
+  "pk": "106,066",
+  "linea": "La Encina - Valencia",
+  "texto": "Plena vía, en la señal de entrada E-1 de la estación de Catarroja, entre Massanassa y Catarroja, sobre el puente del Barranco de Chiva"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 6 de febrero de 2007 a las 12:12, un varón de 91 años falleció al ser arrollado por el tren Larga Distancia 1091 de Renfe Operadora (Barcelona-Alicante) cuando intentaba cruzar las vías en un paso vicioso próximo a la señal de entrada de Catarroja. El maquinista accionó el freno de emergencia y utilizó el silbato, pero no consiguió que la persona detuviera el cruce. El tren circulaba a 138 km/h, por debajo del límite de 140 km/h del tramo. Se constató la existencia de pasos viciosos frecuentes y un vallado defectuoso en la zona.",
+ "causa_directa": "Imprudencia de la víctima que transitaba indebidamente por la infraestructura ferroviaria e invasión indebida de la vía en el momento de pasar el tren.",
+ "causas_sistemicas": "Existencia de varios pasos viciosos en la zona, defectuoso estado de mantenimiento del vallado existente (carece de continuidad y presenta roturas), y falta de vallado en una longitud de 175 metros en el lado izquierdo.",
+ "recomendaciones": [
+  "Completar el vallado en ambos márgenes de la vía entre los dos núcleos de población y entre los dos polígonos industriales (destinatario: ADIF).",
+  "Reparación y adecuado mantenimiento del cerramiento existente (destinatario: ADIF)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

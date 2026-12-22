@@ -1,0 +1,49 @@
+{
+ "id": "pt-77",
+ "pais": "PT",
+ "erail_id": "PT-77",
+ "md_es": "md-es/PT/2006/PT-77 - F_RF2022_01_PN_Minho_2006mai18_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060518",
+ "titulo": "Fallo de sistemas del paso a nivel del PK 100,762 de la Linha do Minho con paso del tren n.º 3205, Moledo do Minho",
+ "fecha_suceso": "2006-05-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Apeadeiro de Moledo do Minho",
+  "provincia": "concelho de Caminha",
+  "pk": "100,762",
+  "linea": "Linha do Minho",
+  "texto": "Paso a nivel automático tipo B en el PK 100,762 de la Linha do Minho, freguesia de Moledo, concelho de Caminha, sentido ascendente (Viana do Castelo–Valença), vía única no electrificada"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E.",
+  "EFACEC",
+  "Alstom",
+  "CSSE"
+ ],
+ "resumen": "El 18 de mayo de 2006, el tren regional n.º 3205 (DMU 462) que cubría la ruta Viana do Castelo–Valença se aproximaba al apeadero de Moledo do Minho cuando el maquinista visualizó un automóvil atravesando el paso a nivel del PK 100,762. Los sistemas de aviso y protección del paso a nivel automatizado con semibarreras no se activaron: ni las luces rojas intermitentes, ni las campanillas, ni las semibarreras bajaron. El tren rebasó el paso a nivel a unos 20 km/h tras un frenado máximo de servicio. El fallo fue detectado por testigos como posterior al paso del tren, lo que indica que solo se activó el sistema secundario de proximidad. El paso a nivel quedó guarnecido hasta el 22 de mayo de 2006.",
+ "causa_directa": "La causa probable de la anomalía fue la ausencia del filtro CEM (compatibilidad electromagnética) en los equipos de anuncio del paso a nivel, según el informe técnico del fabricante Alstom. Este filtro había sido adoptado por SNCF desde 1992 para prevenir perturbaciones electromagnéticas en pasos a nivel automáticos similares.",
+ "causas_sistemicas": "El paso a nivel entró en servicio el 24-02-1994 sin filtro CEM, a pesar de que este tipo de filtro ya se utilizaba en Francia desde 1992 para prevenir fallos similares. Existían numerosos pasos a nivel similares instalados por EFACEC en la red ferroviaria nacional con fecha de entrada en servicio anterior a 1999 que carecían de dicha protección. Además, no existía un sistema de monitorización y registro completo de todas las acciones del paso a nivel que permitiera detectar anomalías de forma proactiva.",
+ "recomendaciones": [
+  "Realizar un estudio por parte de la Dirección de Ingeniería del gestor de infraestructura para definir la influencia del filtro CEM en el normal funcionamiento de los pasos a nivel automáticos, dada la elevada cantidad de pasos similares instalados por EFACEC con entrada en servicio anterior a 1999.",
+  "Estudiar la aplicación de un sistema de monitorización y registro de forma a registar todas as ações de uma PN automática."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "GPIAAF decidió cerrar el proceso con un informe factual sin análisis ni conclusiones sobre causas, dado que el suceso no constituía accidente grave, el tiempo transcurrido, las lagunas en la evidencia y las alteraciones introducidas en los sistemas implicados. Dos lesionados leves en tripulación. El paso a nivel permaneció guarnecido hasta el 22-05-2006.",
+ "fecha": "2006-05-18",
+ "titulo_erail": "Other, 18/05/2006, level crossing near Moledo do Minho station (Portugal)",
+ "ubicacion_erail": "level crossing near Moledo do Minho station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.847915,
+ "lng": -8.8643344,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Moledo do Minho",
+ "estacion": "Moledo do Minho"
+}

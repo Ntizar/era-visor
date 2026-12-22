@@ -1,0 +1,47 @@
+{
+ "id": "at-681",
+ "pais": "AT",
+ "erail_id": "AT-681",
+ "md_es": "md-es/AT/2008/2008-09-12_Entgleisung_Z66969_Linz_Vbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.108-II/BAV/UUB/SCH/2008",
+ "titulo": "Descarrilamiento del tren de mercancías Z 66969 en la estación Linz Verschiebebahnhof (Austria)",
+ "fecha_suceso": "2008-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Linz Verschiebebahnhof",
+  "provincia": null,
+  "pk": "184,500",
+  "linea": "Línea 22112 / Línea 20801",
+  "texto": "Estación Bf Linz Vbf, vía Gl 2a, desvíos W 315/316"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB Infrastruktur Betrieb AG",
+  "Rail Cargo Austria AG (RCA AG)",
+  "ÖBB-Traktion GmbH"
+ ],
+ "resumen": "El 12 de septiembre de 2008 a las 22:38 h, el tren de mercancías local Z 66969 descarriló en la estación Linz Verschiebebahnhof, vía Gl 2a, en los desvíos W 315/316. Se descarrilaron el 37.º y 38.º vagón (vagones plataforma Lgss vacíos para contenedores) con ambos ejes, produciéndose una rotura del tren entre el 36.º y 37.º vagón. El descarrilamiento se debió a una descarga de eje del eje delantero del 37.º vagón causada por la combinación de varios factores, entre ellos la ausencia de discos espaciadores, una curva cerrada de radio 190 m y un frenado brusco desde 21 km/h a 5 km/h.",
+ "causa_directa": "Descarga de eje del eje delantero del 37.º vagón provocada por la interacción de: pendiente descendente tras tramo ascendente, frenado de servicio brusco (solo locomotora), ausencia de discos espaciadores entre rodamiento y paquete de muelles (juego del eje), curva cerrada de radio 190 m, tornillo guía de rueda faltante y juego en la junta del trozo de cruce.",
+ "causas_sistemicas": "Estado subóptimo de la vía en la zona del incidente; proliferación descontrolada de zonas de velocidad reducida de larga duración (más de 2 años) especialmente en grandes estaciones, lo que representa una restricción de la calidad y seguridad operativa.",
+ "recomendaciones": [
+  "Eliminación (reparación) lo más rápida posible de las zonas de velocidad reducida de larga duración, especialmente en grandes estaciones, ya que representan una restricción de la calidad y de la seguridad operativa — Dirigida a: IM, BMVIT"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-09-12",
+ "titulo_erail": "Train derailment, 12/09/2008, Linz Verschiebebahnhof (Austria)",
+ "ubicacion_erail": "Linz Verschiebebahnhof",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm_texto), no contrastado con la red del país",
+ "lat": 48.2656892,
+ "lng": 14.3206143,
+ "metodo_geo": "estacion_osm_texto",
+ "geo_nota": "Linz Vbf",
+ "estacion": "Linz Vbf"
+}

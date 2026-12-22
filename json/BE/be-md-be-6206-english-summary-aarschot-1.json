@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-6206-english-summary-aarschot-1",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2019/BE-6206 - english summary aarschot (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de mercancías y un vehículo en el paso a nivel 99 de Aarschot (Bélgica)",
+ "fecha_suceso": "2019-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Aarschot",
+  "provincia": null,
+  "pk": "86,958",
+  "linea": "Línea 35",
+  "texto": "Paso a nivel 99 (2.ª cat.), Winterstraat en Langdorp, vía B"
+ },
+ "entidades": [
+  "Railtraxx"
+ ],
+ "resumen": "Un tren de mercancías Z49514 de Railtraxx experimentó problemas de tracción cerca de Langdorp. Se envió una unidad de emergencia desde Hasselt para remolcarlo hacia atrás. Durante el movimiento de retroceso, el tren colisionó con un vehículo en el paso a nivel 99, ya que las barreras no se activaron a tiempo. El ocupante del vehículo falleció y otros dos resultaron heridos leves.",
+ "causa_directa": "Las barreras del paso a nivel no se cerraron a tiempo porque la zona de anuncio era corta; solo 2 segundos antes de la colisión se activaron las luces rojas intermitentes y la señal acústica.",
+ "causas_sistemicas": "La medida adoptada tras el accidente de Pécrot en 2001 aún no se había implementado en la línea 35 en Aarschot. Todavía existen 30 tramos de vía de este tipo repartidos en un total de 12 líneas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-06-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9841941,
+ "lng": 4.8232626,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aarschot",
+ "estacion": "Aarschot"
+}

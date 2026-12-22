@@ -1,0 +1,47 @@
+{
+ "id": "uk-2375",
+ "pais": "GB",
+ "erail_id": "UK-2375",
+ "md_es": "md-es/UK/2012/130729_R112013_Lindridge_Farm_22032012.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2013",
+ "titulo": "Permiso erróneo para cruzar el paso a nivel de uso particular de Lindridge Farm, cerca de Bagworth (Leicestershire)",
+ "fecha_suceso": "2012-03-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Leicestershire",
+  "pk": null,
+  "linea": "Up & Down Burton (Knighton Junction–Bagworth Junction)",
+  "texto": "Paso a nivel de uso particular de Lindridge Farm, en el punto 105 millas 64 cadenas desde el cero de London St Pancras, sobre la vía única Up & Down Burton, entre Knighton Junction y Bagworth Junction; velocidad permitida 20 mph (32 km/h)"
+ },
+ "entidades": [
+  "Network Rail",
+  "DB Schenker",
+  "Network Rail Infrastructure Projects",
+  "Invensys Rail",
+  "Signalling Design Group (SDG) de Network Rail"
+ ],
+ "resumen": "Aproximadamente a las 07:38 del 22 de marzo de 2012, un conductor llamó por el teléfono del paso a nivel de uso particular de Lindridge Farm, cerca de Bagworth (Leicestershire), al operador de enclavamientos del East Midlands Control Centre (EMCC) de Network Rail para pedir autorización para cruzar la vía única. El operador comprobó las indicaciones de su vista del puesto de trabajo de Leicester, creyó que un tren ya había pasado el paso a nivel y concedió el permiso. El conductor abrió la puerta cercana, cruzó la vía a pie y, al abrir la puerta lejana, vio aproximarse un tren de mercancías (tren 6Z75 de DB Schenker); volvió a llamar al operador para informar de lo ocurrido. Más tarde esa mañana se quejó ante otro operador de enclavamientos, la queja llegó al Jefe de Turno y Network Rail inició una investigación. El error de ubicación del paso a nivel en la vista existía desde la puesta en servicio del puesto de trabajo el 3 de enero de 2012.",
+ "causa_directa": "El operador de enclavamientos creyó que el tren ya había pasado el paso a nivel cuando concedió el permiso para cruzar, porque la vista de su puesto de trabajo mostraba el paso a nivel de Lindridge Farm en el lugar equivocado (sección de vía T511 en lugar de T510).",
+ "causas_sistemicas": "El proyecto de recontrol (parte 5 del EMSR) redibujó el plano de señalización del área de Leicester e introdujo un error al denominar incorrectamente un circuito de vía (T510C como T511C); el error no se detectó y se copió en el plano de esquema usado para verificar el diseño de las vistas. En la reunión de correlación del 12 de agosto de 2011 se trasladó el paso a nivel a la sección de vía equivocada para ajustarlo al plano de esquema erróneo, sin advertir el fallo. Las pruebas no identificaron el error y los errores de plano detectados se consideraron menores y se aplazaron para corregirse tras la puesta en servicio como actualizaciones 'según lo construido', con gestión deficiente del registro de pruebas aplazadas. El plano de señalización del área no se había correlacionado desde 1984. Además, otros dos pasos a nivel de uso particular (Merry Lees No.1 y No.2 y Merry Lees No.3) también se mostraban en el lugar equivocado, tanto en el nuevo puesto de trabajo como previamente en el panel de la caja de señales de Leicester, donde se habían añadido con etiquetas impresas y rotulador; los teléfonos de esos pasos a nivel se instalaron sin controles adecuados. El operador de enclavamientos no informó del suceso de inmediato.",
+ "recomendaciones": [
+  "Network Rail: mejorar la gestión de los registros de origen de señalización necesarios para un proyecto de recontrol.",
+  "Network Rail: establecer formas de reducir la probabilidad de errores en los planos de señalización o de esquema.",
+  "Network Rail: asegurar la correlación de las nuevas pantallas de señalización con la pantalla existente.",
+  "Network Rail: mejorar la gestión de los registros de pruebas aplazadas.",
+  "Network Rail: implantar mejores controles para la instalación de teléfonos en los pasos a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB identificó además un punto de aprendizaje para el sector ferroviario sobre la importancia de informar inmediatamente de las denuncias de sucesos recibidas de ciudadanos. Solo circulan trenes de mercancías por la línea, principalmente con destino a las canteras de Bardon Hill y Cliffe Hill Stud Farm.",
+ "fecha": "2012-03-22",
+ "titulo_erail": "Level crossing near miss, 22/03/2012, Lindridge Farm UWB, near Bagworth in Leicestershire (United Kingdom)",
+ "ubicacion_erail": "Lindridge Farm UWB, near Bagworth in Leicestershire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

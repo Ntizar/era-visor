@@ -1,0 +1,45 @@
+{
+ "id": "cz-10003",
+ "pais": "CZ",
+ "erail_id": "CZ-10003",
+ "md_es": "md-es/CZ/2020/CZ-10003 - ZZ_Hluboka_nad_Vltavou-Zamosti.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3767/2020/DI",
+ "titulo": "Descarrilamiento del tren R 655 en la estación ferroviaria Hluboká nad Vltavou-Zámostí (República Checa)",
+ "fecha_suceso": "2020-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hluboká nad Vltavou-Zámostí",
+  "provincia": null,
+  "pk": "10,991",
+  "linea": null,
+  "texto": "Vía ferroviaria de categoría de ámbito nacional, aguja n.º 11 en el pk 10,991"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 19 de diciembre de 2020 a las 18:23 h, durante la marcha del tren de larga distancia R 655, se produjo el descarrilamiento de la locomotora y de cuatro vehículos remolcados al pasar por la aguja n.º 11 de la estación Hluboká nad Vltavou-Zámostí. La causa fue la rotura repentina del carril de aguja recto izquierdo debido a una grieta de fatiga oculta no detectada. No hubo daños personales; el daño material ascendió a 3 401 648 Kč.",
+ "causa_directa": "Rotura repentina del carril de aguja recto izquierdo de la aguja n.º 11 durante el paso del tren R 655, causada por una grieta de fatiga oculta que no pudo ser detectada mediante los métodos de inspección habituales.",
+ "causas_sistemicas": "No se identificó ninguna causa sistémica por parte de Drážní inspekce. Factores contribuyentes: tensión cíclica a largo plazo por intenso tráfico ferroviario; imposibilidad de detectar la grieta de fatiga oculta mediante las inspecciones del gestor de la vía; muy baja tenacidad a la entalla del material del raíl, que aumenta la probabilidad de rotura a temperaturas reducidas.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medidas que garanticen en el gestor de la vía Správa železnic la verificación sistemática y evaluación de todos los métodos de detección de defectos disponibles para detectar defectos ocultos en la zona del talón del carril de aguja en el lado adyacente al carril de soporte, y aplicar los más eficaces en el sistema de inspección."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-12-19",
+ "titulo_erail": "Derailment of the long distance passenger train No. 655 at Hluboká nad Vltavou -Zámostí station;",
+ "ubicacion_erail": "Hluboká nad Vltavou-Zámostí station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0506896,
+ "lng": 14.4642056,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hluboká nad Vltavou-Zámostí",
+ "estacion": "Hluboká nad Vltavou-Zámostí"
+}

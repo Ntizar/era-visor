@@ -1,0 +1,38 @@
+{
+ "id": "de-md-untersuchungsbericht-19-01-2014",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 19 01 2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-01/007-3323",
+ "titulo": "Descarrilamiento del tren de mercancías GB 49152 en la estación de Obernjesa (Alemania) por rotura de muñón de eje",
+ "fecha_suceso": "2014-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Obernjesa",
+  "provincia": null,
+  "pk": "237,330",
+  "linea": "3600",
+  "texto": "Vía 2 de la estación de Obernjesa, pk 237,330, sentido Seelze Rbf"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG"
+ ],
+ "resumen": "El 19 de enero de 2014, hacia las 02:53 h, el 13.º vagón del tren de mercancías GB 49152 (DB Schenker Rail AG), en trayecto desde Bludenz (Austria) hasta Seelze Rbf, descarriló en la vía 2 de la estación de Obernjesa (línea 3600). El descarrilamiento fue provocado por la rotura del muñón del eje derecho del juego de ruedas trasero del vagón, causada por un fallo del rodamiento con elevadas temperaturas. No hubo heridos, pero se produjeron daños materiales considerables en la infraestructura y en el vagón, estimados en unos 1,05 millones de euros.",
+ "causa_directa": "Rotura del muñón del eje derecho del juego de ruedas trasero del vagón 13, causada por un fallo del rodamiento debido a un anillo interior flojo (presumiblemente el delantero), lo que generó una carga térmica extrema y la consiguiente destrucción del rodamiento y corte del eje.",
+ "causas_sistemicas": "La larga inmovilización del juego de ruedas y una distribución de grasa desfavorable asociada a la misma pudieron agravar el desarrollo del suceso. La documentación del historial del eje no reflejaba correctamente que el eje dañado debía estar sin kilometraje desde la IS 3 realizada en diciembre de 2009.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-01-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

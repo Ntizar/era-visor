@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2009-531-5-17102009",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2009/2009-531-5-17102009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-531-5",
+ "titulo": "Colisión entre tren de locomotoras n.º 6588 y vehículo en paso a nivel AS2179 entre Ebes y Debrecen (Hungría)",
+ "fecha_suceso": "2009-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hungría",
+  "pk": "2179+40",
+  "linea": "Püspökladány–Debrecen",
+  "texto": "Cruce a nivel protegido por semáforo y barrera AS2179, entre las estaciones de Ebes y Debrecen, vía derecha"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Cargo Zrt.",
+  "ÖBB",
+  "Vasútvill Kft."
+ ],
+ "resumen": "El 17 de octubre de 2009 a las 12:10 h, el tren de locomotoras n.º 6588 colisionó con un vehículo de motor en el cruce a nivel AS2179 entre las estaciones de Ebes y Debrecen. La causa fue la pérdida de detección del tren en el punto de entrada del semáforo, provocada por una sustancia extraña aislante depositada sobre los rieles que se adhirió a las ruedas de la locomotora. Tras la colisión, tanto el vehículo como la locomotora se incendiaron; el conductor del automóvil falleció en el lugar. Los bomberos tardaron 42 minutos en iniciar la extinción debido a la demora en la emisión del permiso de trabajo para la desenergización de la línea aérea de contacto.",
+ "causa_directa": "La sustancia extraña aislante depositada sobre los rieles impidió la detección del tren en el circuito de vía del semáforo AS2179, permitiendo que la barrera se abriera para otro tren y que el vehículo de carretera chocara contra el tren n.º 6588.",
+ "causas_sistemicas": "Presencia de una mancha continua de contaminación de origen desconocido en ambos carriles entre Ebes y Debrecen (PK 2096–2198). La locomotora equipaba frenos de disco, sin zapatas de freno que limpiaran la superficie de rodadura. El retraso de 42 minutos en el inicio de la extinción se debió a la falta de un procedimiento ágil para la desenergización y puesta a tierra bajo la línea aérea de contacto.",
+ "recomendaciones": [
+  "RA2009-531-5-01: Se recomienda a MÁV Zrt. que, conjuntamente con el cuerpo de protección civil, elabore una normativa que permita el inicio lo más pronto posible de la extinción de incendios producidos bajo la línea aérea de contacto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

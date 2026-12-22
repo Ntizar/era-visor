@@ -1,0 +1,38 @@
+{
+ "id": "es-md-id-260108-240608-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/ID-260108-240608-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0002/2008",
+ "titulo": "Arrollamiento de un peatón en la vía entre Montefurado y A Rúa Petín, línea León-La Coruña (Ourense)",
+ "fecha_suceso": "2008-01-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "A Rúa Petín",
+  "provincia": "Orense",
+  "pk": "310/412",
+  "linea": "800 La Coruña-León",
+  "texto": "P.K. 310/412, entre las señales de entrada y avanzada de la estación de A Rúa Petín, trayecto Montefurado-A Rúa Petín, vía única"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de enero de 2008 a las 18:27 h, el tren de media distancia 12608 (automotor 440.166-7), que realizaba el recorrido Vigo-Ponferrada, arrolló mortalmente a un varón de 68 años que cruzaba la vía por un lugar no autorizado entre las estaciones de Montefurado y A Rúa Petín. El maquinista advirtió la presencia de la persona y utilizó repetidamente el silbato y el freno de emergencia, pero no pudo evitar el impacto. El tren circulaba a 73 km/h, por debajo de los 75 km/h permitidos. No se produjeron daños materiales.",
+ "causa_directa": "El accidente tuvo su origen en el cruce de la vía por la víctima por un lugar no habilitado para ello, en el momento en que circulaba el tren 12608.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-01-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

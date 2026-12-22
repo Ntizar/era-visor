@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-uk-02-10-2014-porthkerry",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2014/UK 02 10 2014 Porthkerry.md",
+ "modelo": "qwen4-max",
+ "expediente": "10/2015",
+ "titulo": "Descarrilamiento de un tren de carbón en Porthkerry, línea del Vale of Glamorgan, Gales del Sur",
+ "fecha_suceso": "2014-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gales del Sur",
+  "pk": "1 milla 326 yardas",
+  "linea": "Vale of Glamorgan (entre Barry y Rhoose)",
+  "texto": "Vía down, curva a la izquierda en pendiente ascendente, punto kilométrico 1 milla 326 yardas medido desde el cero de referencia en Barry Junction; velocidad máxima 50 mph (80 km/h)"
+ },
+ "entidades": [
+  "DB Schenker",
+  "Network Rail",
+  "Amey Seco Joint Venture",
+  "Sperry Europe",
+  "Sperry UK",
+  "Harsco"
+ ],
+ "resumen": "A las 02:30 horas del jueves 2 de octubre de 2014, un tren de mercancías cargado de carbón (locomotora clase 66 y 21 vagones HTA) que circulaba de Avonmouth Docks a la central eléctrica de Aberthaw descarriló en Porthkerry, entre Barry y Rhoose, en la línea del Vale of Glamorgan. Los dos últimos vagones descarrilaron al colapsar el raíl izquierdo bajo ellos, sin que nadie resultara herido. Unos 75 metros de vía quedaron destruidos y la línea permaneció cerrada hasta las 04:50 horas del 6 de octubre para la recuperación de los vagones y la reparación de la vía. La rotura se debió a un defecto metalúrgico (rasgadura longitudinal vertical, VLS) originado por impurezas presentes desde la fabricación del acero; el raíl, anterior a 1976, había sido reutilizado e instalado en Porthkerry en 2008 sin detectarse el defecto. El defecto se detectó finalmente el 30 de julio de 2014 durante una inspección destinada a otro tipo de defecto, pero según los estándares de Network Rail no requería atención urgente y se concedió un plazo de 52 semanas para su sustitución.",
+ "causa_directa": "El raíl izquierdo se fragmentó mientras el tren lo cruzaba, debido a la rotura de una sección del raíl provocada por un defecto metalúrgico inherente (impurezas en el acero presentes desde su fabricación).",
+ "causas_sistemicas": "El defecto inherente no se detectó cuando el raíl se recicló e instaló en el emplazamiento en 2008 (bien porque el defecto VLS no estaba presente, era demasiado pequeño para ser detectado o el raíl no fue ensayado). El raíl no se sustituyó antes del colapso porque no se realizaron las inspecciones visuales destinadas a identificar defectos VLS en raíles anteriores a 1976, las inspecciones visuales regulares de la vía no encontraron el defecto, el VLS no se confirmó tras ensayos anteriores con el tren ultrasónico (UTU) y, una vez descubierto, no se identificó como requiriendo atención urgente, concediéndose un plazo de 52 semanas para su reemplazo.",
+ "recomendaciones": [
+  "Network Rail: revisar y mejorar los métodos de verificación de sospechas de defectos VLS en raíles para aumentar la probabilidad de detección, incluyendo el uso siempre de ensayo U8 al verificar sospechas de VLS, independientemente de la pérdida de señal en la base del raíl.",
+  "Network Rail: mejorar la detección de grietas superficiales y de su propagación en la cabeza del raíl, considerando ensayos no destructivos como penetración por líquidos o inspección por partículas magnéticas, particularmente en el radio del filete superior.",
+  "Network Rail: evaluar el riesgo de tener en uso raíl anterior a 1976 no identificado, en particular en emplazamientos donde se haya instalado raíl en cascada, y adoptar medidas para mitigar ese riesgo.",
+  "Punto de aprendizaje para la industria: cuando se delega la inspección de un ingeniero de mantenimiento de vía, la persona que la realiza y el ingeniero deben discutir los hallazgos y dejar claro quién dará seguimiento a las acciones identificadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Nadie resultó herido. Acciones ya adoptadas: Sperry informa de la longitud de los sospechosos lineales (noviembre 2014), mejoras en el RDMS de Network Rail (diciembre 2014), reensayos de emplazamientos RCF y VLS en la Ruta de Gales (se hallaron dos nuevos defectos VLS), nota informativa de octubre de 2014 sobre pruebas U8 adicionales en raíl anterior a 1976, e instrucción de NDS de 2011 prohibiendo suministrar raíl anterior a 1976 como apto para el servicio.",
+ "fecha": "2014-10-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

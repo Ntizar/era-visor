@@ -1,0 +1,49 @@
+{
+ "id": "uk-64",
+ "pais": "GB",
+ "erail_id": "UK-64",
+ "md_es": "md-es/UK/2005/060714_R082006_Hatherley_18102005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2006",
+ "titulo": "Descarrilamiento de tren de mercancías en Hatherley, cerca de Cheltenham Spa",
+ "fecha_suceso": "2005-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Cheltenham Spa",
+  "provincia": null,
+  "pk": null,
+  "linea": "Birmingham–Bristol (Down Birmingham to Bristol line)",
+  "texto": "Vía de bajada (Down line) en Hatherley, justo al sur de la estación de Cheltenham Spa, en los puntos de aguda 673B"
+ },
+ "entidades": [
+  "English, Welsh & Scottish Railway (EWS)",
+  "Network Rail",
+  "Angel Trains"
+ ],
+ "resumen": "El 18 de octubre de 2005 a las 05:20, el tren de mercancías 6V19 entre Bescot y Margam descarriló en Hatherley, cerca de Cheltenham Spa. El vagón SSA 470028, con el freno de mano aplicado desde el patio de Bescot, desarrolló falsas bridas en su bogía delantero por el patinaje sobre los raíles durante casi 68 millas. Al pasar por los puntos de aguda 673B, las falsas bridas provocaron que el bogía subiera por encima del carril y se descarrilara. El tren recorrió 4 millas más acoplado antes de detenerse controladamente en Barnwood, causando daños extensos en la vía. La línea quedó parcialmente bloqueada durante ocho días.",
+ "causa_directa": "La interacción entre las falsas bridas desarrolladas en el bogía delantero del vagón SSA 470028 y los puntos de aguda 673B en Hatherley provocó que el bogía subiera por encima del carril y se descarrilara hacia la derecha.",
+ "causas_sistemicas": "El freno de mano del vagón no se soltó durante la preparación del tren en Bescot, posiblemente por presión temporal (llegada tardía de la locomotora) y por un mantenimiento deficiente del mecanismo de freno de mano que indujo a error al preparador. El freno aplicado no fue detectado durante el examen de paso (roll-by) debido a iluminación insuficiente, falta de marcas distintivas en las ruedas y confusión sobre si dicha inspección era obligatoria. Tampoco fue detectado durante el trayecto por la ausencia de detectores de ruedas calientes (HWD) en la ruta y porque el espejo retrovisor de la locomotora no se utilizó.",
+ "recomendaciones": [
+  "EWS debe implantar un sistema para garantizar que todo el personal encargado de la preparación del tren sea instruido y evaluado periódicamente sobre la obligación de realizar el examen de rodadura (roll-by examination) a la salida de cada tren desde las zonas de clasificación donde sean obligatorias.",
+  "Los operadores de mercancías deben revisar la eficacia del examen de rodadura como medida de protección, incluyendo la mejora de instalaciones (iluminación, marcas en ruedas) y la ampliación de ubicaciones donde se realizan pruebas de rodadura.",
+  "Los operadores de mercancías deben determinar límites adecuados de fuerza del freno de mano, mantener los frenos de mano de flotas SSA y otras dentro de esos límites, y garantizar que los indicadores de freno de mano proporcionen indicación fiable.",
+  "Los operadores de mercancías y Network Rail deben investigar conjuntamente la estrategia óptima para reducir el riesgo de vehículos con freno de mano puesto al entrar en tráfico, considerando pruebas de rodadura obligatorias, bloqueos de freno de mano, instalación de detectores de eje caliente (HWD) y cambios normativos para una práctica uniforme en todo el Reino Unido."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-10-18",
+ "titulo_erail": "Train derailment, 18/10/2005, The freight train derailed near Hatherley, just south of Cheltenham Spa station. (United Kingdom)",
+ "ubicacion_erail": "The freight train derailed near Hatherley, just south of Cheltenham Spa station.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8972642,
+ "lng": -2.0998638,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cheltenham Spa",
+ "estacion": "Cheltenham Spa"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-270",
+ "pais": "CZ",
+ "erail_id": "CZ-270",
+ "md_es": "md-es/CZ/2007/Investigation_report-21062007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6–29/2007–ÚI 4",
+ "titulo": "Entrada del tren R 641 en una vía ocupada en la estación de Chotoviny (línea České Budějovice – Benešov u Prahy)",
+ "fecha_suceso": "2007-06-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Chotoviny",
+  "provincia": null,
+  "pk": "90,355",
+  "linea": "České Budějovice – Benešov u Prahy",
+  "texto": "Estación de control de tráfico (ŽST) de Chotoviny, pk 90,355, línea nacional de vía única"
+ },
+ "entidades": [
+  "ČD, a. s.",
+  "Správa železnic"
+ ],
+ "resumen": "El 21 de junio de 2007 a las 15:15 (hora local), el tren rápido R 641 entró en una vía ocupada por otro tren rápido (R 644) en la estación de Chotoviny, en la línea České Budějovice – Benešov u Prahy. El incidente se debió al incumplimiento de los procedimientos tecnológicos establecidos por el gestor de infraestructura y de la normativa sobre protección de la circulación. No hubo fallecidos ni heridos, y no fue necesaria la intervención de los servicios de rescate.",
+ "causa_directa": "La autorización de la circulación del tren R 641 a una vía ocupada por el tren R 644, por incumplimiento del Decreto n.º 173/1995 Coll. (art. 15) y de los procedimientos tecnológicos establecidos por el gestor de infraestructura (reglamento ČD D2).",
+ "causas_sistemicas": "No se detectaron causas sistémicas provocadas por el marco normativo ni por el uso del sistema de garantía de seguridad. No se detectó incumplimiento en la cualificación del personal ni en el mantenimiento.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-06-21",
+ "titulo_erail": "Other, 21/06/2007, Chotoviny station (Czech Republic)",
+ "ubicacion_erail": "Chotoviny station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4724759,
+ "lng": 14.6692799,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chotoviny",
+ "estacion": "Chotoviny"
+}

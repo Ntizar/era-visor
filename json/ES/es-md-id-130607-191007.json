@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-130607-191007",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_130607_191007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0037/2007",
+ "titulo": "Arrollamiento de una persona en la línea Madrid–Barcelona vía Caspe, próximo al apeadero de Vilaseca (Tarragona)",
+ "fecha_suceso": "2007-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Vilaseca",
+  "provincia": "Tarragona",
+  "pk": "93/250",
+  "linea": "Madrid - Barcelona vía Caspe",
+  "texto": "Plena vía, próximo al apeadero de Vilaseca, pk 93/250, tramo vallado aunque con puntos de acceso"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 13 de junio de 2007 a las 03:35 h se produjo el arrollamiento de una persona en el pk 93/250 de la línea Madrid–Barcelona vía Caspe, cerca del apeadero de Vilaseca. El cadáver fue localizado por la Policía Local de Vilaseca y se confirmaron restos de arrollamiento en el estribo derecho de la locomotora 289039 del tren de mercancías 93556. El accidente fue calificado como grave y investigado por la Dirección General de Ferrocarriles.",
+ "causa_directa": "Imprudencia de la víctima que invadió el gálibo de la vía al paso del tren, desconociéndose las causas de dicha conducta.",
+ "causas_sistemicas": "Existencia de un vallado incompleto en el tramo, con posibles puntos de entrada a las vías.",
+ "recomendaciones": [
+  "Revisar el vallado de dicho tramo, eliminando posibles puntos de entrada a las vías.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar o deambular por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-06-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

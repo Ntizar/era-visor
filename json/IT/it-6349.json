@@ -1,0 +1,50 @@
+{
+ "id": "it-6349",
+ "pais": "IT",
+ "erail_id": "IT-6349",
+ "md_es": "md-es/IT/2020/IT-6349 - Relazione finale Carnate_2022-07-20_sito.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-6349",
+ "titulo": "Descarrilamiento del tren de pasajeros 10776 de Trenord en la estación de Carnate Usmate, línea Milán Porta Garibaldi–Bérgamo",
+ "fecha_suceso": "2020-08-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Carnate Usmate",
+  "provincia": null,
+  "pk": null,
+  "linea": "Milán Porta Garibaldi – Bérgamo",
+  "texto": "Vía n.º 5 de la estación de Carnate; el convoy se liberó desde la vía n.º 2 de la estación de Paderno Robbiate y descendió por pendiente hasta impactar contra el tope del desvío"
+ },
+ "entidades": [
+  "Trenord",
+  "RFI"
+ ],
+ "resumen": "El 19/08/2020, el tren regional 10776 de Trenord, estacionado en la vía n.º 2 de la estación de Paderno Robbiate tras llegar como tren 10767, se liberó espontáneamente y descendió de forma incontrolada por la pendiente hasta la estación de Carnate Usmate, donde impactó contra el tope del desvío de la vía n.º 5, descarrilando la cabina de mando delantera y las tres primeras unidades. El suceso se produjo con los viajeros ya embarcados para la salida prevista a las 12:22. La liberación se atribuyó a una incorrecta activación del modo parking y al incumplimiento de los procedimientos de estacionamiento.",
+ "causa_directa": "Liberación indebida del material rodante estacionado en modo «parking» en la vía n.º 2 de la estación de Paderno Robbiate.",
+ "causas_sistemicas": "Ineficacia del sistema de monitorización de la seguridad (precursores); criticidad en los canales de comunicación o procesos para la transferencia de información; posible insuficiente profundización en el proceso de aprendizaje organizativo (conciencia del estado de la situación). Factores concausales incluyen colocación incorrecta del rubinetto Oerlikon, incumplimiento del freno de mano, ausencia de guardia a bordo, gestión inadecuada de un episodio análogo previo, falta de independencia de la vía y mantenimiento ineficaz en la cabina de mando.",
+ "recomendaciones": [
+  "IT-6349-01: A ANSFISA que verifique que Trenord haya identificado riesgos graves para la seguridad ferroviaria y adoptado medidas mitigadoras adecuadas, incluido el estacionamiento, según especificidad del material rodante en uso.",
+  "IT-6349-02: A ANSFISA que verifique que Trenord y demás empresas ferroviarias, con participación de la alta dirección, apliquen correctamente el SGS en formación de personal de conducción, escolta y mantenimiento, promoviendo una cultura positiva de seguridad.",
+  "IT-6349-03: A ANSFISA que verifique que las empresas ferroviarias tengan procedimientos con nivel adecuado de fiabilidad, trazabilidad y seguimiento de los procesos de formación, adiestramiento y mantenimiento de competencias de conductores, jefes de tren y mantenedores.",
+  "IT-6349-04: A ANSFISA que solicite a RFI y demás gestores de infraestructura una verificación de las disposiciones para el estacionamiento de trenes en localidades con desnivel, previendo cuando sea posible la independencia de la vía.",
+  "IT-6349-05: A ANSFISA que verifique que las empresas ferroviarias tengan un método sistemático basado en factores humanos y organizativos reconocido dentro de su SGS.",
+  "IT-6349-06: A ANSFISA que verifique que gestores de infraestructura y empresas ferroviarias comuniquen e informen a su personal sobre investigaciones de accidentes e incidentes para extraer enseñanzas y adoptar medidas correctivas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-08-19",
+ "titulo_erail": "Runaway, 19-08-20, Carnate (Italy)",
+ "ubicacion_erail": "Carnate",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.6531829,
+ "lng": 9.3749134,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carnate-Usmate",
+ "estacion": "Carnate-Usmate"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-070311-290512-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-070311-290512-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0015/2011",
+ "titulo": "Conato de colisión por rebase de señal avanzada E'2 en la estación de Flaçà (Girona)",
+ "fecha_suceso": "2011-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Flaçà",
+  "provincia": "Girona",
+  "pk": "224+794",
+  "linea": "270 Barcelona San Andrés Condal - Cerbere",
+  "texto": "Entrada de la estación de Flaçà (lado Cerbere), a la altura de la señal avanzada E'2, vía II, tramo Girona - Vilamalla"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 7 de marzo de 2011 a las 21:22 h, el tren de viajeros de larga distancia 212 (Renfe Operadora) rebasó indebidamente la señal avanzada E'2 en indicación de parada en la entrada de la estación de Flaçà. El maquinista actuó conforme a la indicación de vía libre que le proporcionaba erróneamente el sistema ASFA embarcado al pasar por la baliza de pie de señal de la intermedia 2268, cuando la señal real indicaba anuncio de parada. Al visualizar la señal E'2 en parada activó el freno de urgencia pero no logró detener el tren, rebasando la señal 16 metros e invadiendo el cantón ocupado por el tren de mercancías 93580, produciéndose un conato de colisión. Ambos trenes quedaron detenidos a 1.500 metros de distancia sin daños materiales ni heridos.",
+ "causa_directa": "Rebase indebido por el tren de viajeros 212 de la señal avanzada E'2 en indicación de parada, por incumplimiento de las órdenes dadas por la señal al personal de conducción del tren.",
+ "causas_sistemicas": "Funcionamiento anómalo del sistema ASFA: discrepancia entre el estado real de la señal (anuncio de parada) y la indicación del equipo embarcado (vía libre). No se logró determinar la causa exacta de dicha discrepancia pese a las investigaciones realizadas con distintas entidades y fabricantes.",
+ "recomendaciones": [
+  "Vigilancia del comportamiento de la baliza ASFA de pie de señal de la 2268 (anterior a la avanzada E'2 de Flaçá) con objeto de detectar funcionamientos anómalos de la misma. (Destinatario: Adif)",
+  "Seguimiento del comportamiento del equipo ASFA embarcado en el tren 212, con el objeto de detectar si su funcionamiento es correcto. (Destinatario: Renfe Operadora)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

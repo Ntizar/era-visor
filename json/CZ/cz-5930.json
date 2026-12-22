@@ -1,0 +1,43 @@
+{
+ "id": "cz-5930",
+ "pais": "CZ",
+ "erail_id": "CZ-5930",
+ "md_es": "md-es/CZ/2019/CZ-5930_Jihlava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-755/2019/DI",
+ "titulo": "Colisión de una maniobra con el tren regional Os 8353 estacionado en la vía de estación n.º 5b en Jihlava",
+ "fecha_suceso": "2019-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Jihlava",
+  "provincia": null,
+  "pk": "198,615",
+  "linea": "Brno hl. n. – Jihlava",
+  "texto": "Estación ferroviaria de Jihlava, vía de estación n.º 5b"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 26 de febrero de 2019, una unidad de maniobras operada por České dráhy colisionó contra el tren regional Os 8353 estacionado en la vía de estación n.º 5b de la estación de Jihlava. El maquinista de la maniobra perdió la comunicación con el jefe de maniobras sin darse cuenta y no detuvo la marcha, chocando contra el tren detenido a unos 10 km/h. Se produjeron 2 heridos y no se registraron daños materiales significativos.",
+ "causa_directa": "Pérdida de comunicación con el jefe de maniobras no detectada por el maquinista y, en consecuencia, parada inmediata de la maniobra de maniobras no efectuada.",
+ "causas_sistemicas": "Incumplimiento de las disposiciones de los procedimientos tecnológicos por parte del maquinista de la maniobra en caso de interrupción de la comunicación por radio durante la maniobra. Además, se constataron deficiencias en la autorización de la maniobra acordada entre SŽDC y ČD (falta de indicación de horarios y vías permitidas, y circulación sin autorización formal).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-26",
+ "titulo_erail": "Trains collision, 26-02-19, Jihlava station (Czech Republic)",
+ "ubicacion_erail": "Jihlava station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4145045,
+ "lng": 15.5993887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jihlava",
+ "estacion": "Jihlava"
+}

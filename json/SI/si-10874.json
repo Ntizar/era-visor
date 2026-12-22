@@ -1,0 +1,48 @@
+{
+ "id": "si-10874",
+ "pais": "SI",
+ "erail_id": "SI-10874",
+ "md_es": "md-es/SI/2018/si-10874 - final report, postaja ljubljana, 19. 7. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-21/2018/4",
+ "titulo": "Colisión entre trenes de mercancías 42021 y 93600 en el desvío 149 AB/CD de la estación de Liubliana, 19.07.2018",
+ "fecha_suceso": "2018-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Liubliana",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hodoš - Koper Cargas / Koper - Jesenice",
+  "texto": "Desvío de cruce n.º 149 ab/cd, vía n.º 123 (prolongación de la vía n.º 23), PK 565+571"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura, d.o.o.",
+  "SŽ-VIT, d.o.o."
+ ],
+ "resumen": "El 19 de julio de 2018 a las 15:56 h, en la estación de Liubliana, el tren de mercancías n.º 42021 colisionó lateralmente contra la locomotora del tren de mercancías n.º 93600 en el desvío de cruce n.º 149 ab/cd. Ambos trenes excedían la longitud útil de las vías donde fueron introducidos tras cambios de maquinista, por lo que el agente de circulación debió prolongar sus rutas mediante señales de maniobra más allá de señales principales con indicación «Alto». El maquinista del tren 42021 interpretó incorrectamente una señal de protección como señal de maniobra durante la comunicación radial con el agente de circulación, y arrancó sin autorización adecuada, provocando la colisión. La locomotora 363-026 del tren 42021 descarriló y dañó un vagón del tren 93600 y la catenaria.",
+ "causa_directa": "Incumplimiento de los protocolos establecidos para las autorizaciones durante la circulación de trenes más allá de señales principales que muestran indicación «Alto».",
+ "causas_sistemicas": "Exceso de confianza del maquinista y del agente de circulación; abandono de procedimientos reglamentarios; comunicación deficiente entre maquinista y agente de circulación (falta de identificación del tren); alta carga de trabajo en la gestión del tráfico en la estación de Liubliana; práctica habitual de prolongar itinerarios mediante señales de maniobra al superar los trenes de mercancías la longitud útil de las vías, transfiriendo la protección desde el equipo de señalización al factor humano; automatización y rutinización en el desempeño del trabajo.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura, d.o.o.: formar a los trabajadores que participan en la gestión del tráfico en la estación de Liubliana, durante la actualización técnica periódica, sobre los protocolos prescritos relativos a la circulación de trenes entre las zonas de estación cubiertas por señales de protección.",
+  "A SŽ-Infrastruktura, d.o.o.: complementar el punto 8 de la Instrucción de Trabajo 925-DNO7 con una nueva viñeta que permita controlar los protocolos del personal en tareas críticas de seguridad mediante grabaciones de comunicaciones verbales.",
+  "A SŽ-Infrastruktura, d.o.o.: retirar de los locales donde se realiza la gestión del tráfico todos los dispositivos que influyen en la concentración y perturban los procesos de trabajo (receptores de radio, televisión, etc.).",
+  "A SŽ-VIT, d.o.o.: supervisar las comunicaciones entre el personal de tracción y el personal de gestión del tráfico durante tareas críticas para la seguridad, mediante dispositivos de grabación, con énfasis en la aplicación de los protocolos relativos a la circulación de trenes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-19",
+ "titulo_erail": "Trains collision, 19/7/2018, Ljubljana station, double slip switch No. 149 ab/cd",
+ "ubicacion_erail": "Ljubljana station, double slip switch No. 149 ab/cd",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0581713,
+ "lng": 14.5102776,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ljubljana",
+ "estacion": "Ljubljana"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "at-md-20140724-eub-sch-eub-795-341-11-06-2013",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20140724_EUB_SCH_EUB_795.341 11.06.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.341-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión del tren Z 41945 con una maniobra en la estación de clasificación de Wels (Austria)",
+ "fecha_suceso": "2013-06-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wels Vbf",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de Wels, desvío 403"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 11 de junio de 2013, el tren de mercancías Z 41945 colisionó con siete vagones acoplados en la cola de una maniobra que circulaba sola en la estación de clasificación de Wels Vbf. La causa fue la infracción de la señal de maniobras «V 570» en posición «PROHIBICIÓN DE MANIOBRAS», cuya visibilidad estaba limitada por el crecimiento de árboles y arbustos. El maquinista de la maniobra no percibió la señal y avanzó hacia el desvío 403, donde se produjo la colisión con los vagones del tren Z 41945. No hubo descarrilamiento ni heridos.",
+ "causa_directa": "Infracción de la señal de maniobras «V 570» en la posición «PROHIBICIÓN DE MANIOBRAS» por parte de la locomotora que circulaba sola como maniobra. La visión de la señal estaba limitada por el crecimiento de árboles y arbustos.",
+ "causas_sistemicas": "Limitación de visibilidad de la señal de maniobras «V 570» por vegetación no detectada en las inspecciones periódicas de mantenimiento de instalaciones de vía.",
+ "recomendaciones": [
+  "Comprobar si, para las revisiones periódicas visuales de la supervisión general de la línea según el reglamento 06.01.01 «Plan de mantenimiento de instalaciones de vía», deben elaborarse y aplicarse obligatoriamente listas de verificación para el alcance de la inspección de cada punto de control, en función del lugar y de la época del año. Destinatario: NSA e IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-06-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1821485,
+ "lng": 14.0608286,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wels Vbf",
+ "estacion": "Wels Vbf"
+}

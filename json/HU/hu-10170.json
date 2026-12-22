@@ -1,0 +1,43 @@
+{
+ "id": "hu-10170",
+ "pais": "HU",
+ "erail_id": "HU-10170",
+ "md_es": "md-es/HU/2021/HU-10170_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0330-5 (HU-10170)",
+ "titulo": "Entrada de tren en vía ocupada por conmutación errónea de desvíos en la estación de Bicske, Hungría",
+ "fecha_suceso": "2021-04-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bicske",
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo entre las estaciones de Bicske y Szárliget",
+  "texto": "Estación de Bicske, vía IV, entrada al apeadero. Circulación restringida a la vía izquierda por cierre de vía en la derecha."
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 10 de abril de 2021, entre las estaciones de Bicske y Szárliget, el tren n.º 4951 entró en la estación de Bicske con señal de llamada por la vía izquierda y se introdujo en la vía IV, que estaba ocupada por el tren n.º 4948, sin aviso previo. La distancia entre ambos trenes tras la detención fue de aproximadamente 200 metros y no hubo lesiones personales. El agente de tráfico, ante una ocupación aparente del desvío n.º 5 que impedía establecer la señal de avance, hizo entrar el tren con señal de llamada hacia la vía V; sin embargo, conmutó los desvíos del itinerario de salida del tren n.º 4948 antes de que el tren n.º 4951 hubiera llegado a su posición prevista, desviándolo hacia la vía IV ocupada.",
+ "causa_directa": "El agente de tráfico actuó con precipitación y cambió la posición de los desvíos antes de la entrada completa del tren n.º 4951, interpretando erróneamente la liberación del itinerario como que el tren ya había entrado en la vía V.",
+ "causas_sistemicas": "El personal se ha habituado a las interferencias ocasionales en la devolución de la información de ocupación en el aparato de enclavamiento, y el servicio especializado de aparatos de enclavamiento las tolera. El fallo conocido desde hace tiempo del aparato de enclavamiento, consistente en indicaciones engañosas de ocupación de vía, contribuyó al error.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-04-07",
+ "titulo_erail": "Other,  10/04/2021 at Bicske station",
+ "ubicacion_erail": "Bicske",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4841787,
+ "lng": 18.617494,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bicske",
+ "estacion": "Bicske"
+}

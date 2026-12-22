@@ -1,0 +1,45 @@
+{
+ "id": "no-5837",
+ "pais": "NO",
+ "erail_id": "NO-5837",
+ "md_es": "md-es/NO/2018/NO 21.10.2018 2019-08 Auma.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2019/08",
+ "titulo": "Vagones en servicio en el desvío de Auma, línea secundaria Rørosbanen (Noruega)",
+ "fecha_suceso": "2018-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Auma",
+  "provincia": null,
+  "pk": null,
+  "linea": "Rørosbanen",
+  "texto": "Desvío de Auma, vía 2, entre Tynset y Alvdal"
+ },
+ "entidades": [
+  "Grenland Rail",
+  "Bane NOR"
+ ],
+ "resumen": "El 21 de octubre de 2018, una composición de cinco vagones vacíos especiales para transporte de material militar, estacionada en el desvío de Auma en relación con el ejercicio OTAN Trident Juncture, entró en movimiento sin control. Los dos primeros vagones rodaron sobre una cubierta antinieve y un tope de vía, saliendo a la línea de Røros; el vagón número tres descarriló en el tope de vía deteniendo la composición. La causa fue que los frenos no se activaron correctamente al estacionar y la pendiente de 3,8 ‰ junto con la energía de amortiguadores comprimidos puso los vagones en movimiento. La cubierta antinieve, fabricada con acero demasiado grueso, funcionó como guía en lugar de romperse, impidiendo el correcto funcionamiento del tope de vía.",
+ "causa_directa": "Los vagones no estaban suficientemente frenados al estacionarse: la tubería principal y las válvulas de control no se despresurizaron, imposibilitando comprobar el frenado. La pendiente de 3,8 ‰ y la liberación de energía de amortiguadores comprimidos pusieron los vagones en movimiento.",
+ "causas_sistemicas": "Falta de exigencia normativa sobre despresurización del sistema de frenos al estacionar. Carencia de frenos de estacionamiento en algunos vagones sin reorganización de los mismos. Cubierta antinieve construida con material incorrecto (acero de 3,3 mm en vez de 0,9 mm galvanizado) debido a pérdida de especificaciones durante reorganizaciones. Pendientes inferiores a 5 ‰ no señalizadas. Competencia del personal en sistemas de frenos posiblemente insuficiente.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2019/06T: Se recomienda a la Autoridad Ferroviaria Estatal que aconseje a los operadores de tráfico reforzar las rutinas para garantizar que los vagones estén suficientemente frenados al estacionarse."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-10-21",
+ "titulo_erail": "Runaway, 21-10-18, Auma siding, Rørosbanen (Norway)",
+ "ubicacion_erail": "Auma siding, Rørosbanen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.2207579,
+ "lng": 10.6588176,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Auma",
+ "estacion": "Auma"
+}

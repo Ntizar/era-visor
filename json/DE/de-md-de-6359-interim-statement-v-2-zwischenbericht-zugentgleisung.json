@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-6359-interim-statement-v-2-zwischenbericht-zugentgleisung",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-6359- Interim Statement v.2 Zwischenbericht_Zugentgleisung_Bietigheim-Bissingen V3.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-09/011-3323",
+ "titulo": "Descarrilamiento de tren de mercancías GC 68327 en la estación de Bietigheim-Bissingen por apertura involuntaria de compuertas",
+ "fecha_suceso": "2020-09-24",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bietigheim-Bissingen",
+  "provincia": null,
+  "pk": "23262",
+  "linea": "4900",
+  "texto": "Estación de Bietigheim-Bissingen, línea 4900, pk 23262"
+ },
+ "entidades": [
+  "Oficina Federal de Investigación de Accidentes Ferroviarios (BEU)"
+ ],
+ "resumen": "El 24 de septiembre de 2020, el tren de mercancías GC 68327 descarriló en la estación de Bietigheim-Bissingen. Anteriormente, el octavo vagón perdió unilateralmente carga en varios puntos durante la marcha. El octavo vagón fue arrastrado unos metros dentro del tren tras el descarrilamiento y volcó hacia el lado aún cargado. El noveno vagón también descarriló con todos los ejes. Se produjeron daños materiales en los vehículos, en la superestructura y en la tecnología de mando y seguridad.",
+ "causa_directa": "Ambas compuertas de descarga de un lado del vagón automotor de descarga propia de la clase Talns no estaban completamente bloqueadas y se abrieron de forma involuntaria durante la marcha, provocando pérdida unilateral de carga que derivó en el descarrilamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Investigación en fase de proceso 4 - Análisis de los hechos.",
+ "fecha": "2020-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9479046,
+ "lng": 9.1371243,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bietigheim-Bissingen",
+ "estacion": "Bietigheim-Bissingen"
+}

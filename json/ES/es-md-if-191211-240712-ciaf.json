@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-191211-240712-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-191211-240712-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0061/2011",
+ "titulo": "Incidente por discordancia de agujas tras trabajos de mantenimiento en la estación de Madrid Chamartín",
+ "fecha_suceso": "2011-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Madrid Chamartín",
+  "provincia": "Madrid",
+  "pk": null,
+  "linea": "900 Madrid-Chamartín a Madrid–Atocha Cercanías (Túnel de Sol)",
+  "texto": "Estación de Madrid Chamartín, aguja nº 27 y aguja nº 9, sentido Túnel de Sol"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Alstom"
+ ],
+ "resumen": "El 19 de diciembre de 2011, en la estación de Madrid Chamartín, se produjeron tres incidencias consecutivas con trenes de cercanías (20204, 20004 y 20207) debido a que los conectores de las agujas nº 9 y nº 27 fueron conectados de forma incorrecta tras unos trabajos de mantenimiento del enclavamiento. La discordancia entre la posición real de las agujas y la indicada en el CTC provocó que los maquinistas detectaran la anomalía y detuvieran los trenes antes de talonar. Se interrumpió la circulación por el Túnel de Sol, desviando los trenes por el Túnel de Recoletos hasta las 14:00 horas.",
+ "causa_directa": "Fallo humano al conexionarse de forma incorrecta los conectores que reciben y transmiten la información de los motores de las agujas nº 9 y nº 27 al módulo de mando de agujas del enclavamiento, intercambiándose entre sí, lo que permitió itinerarios correctamente establecidos en el CTC discordantes en el terreno.",
+ "causas_sistemicas": "Causa subyacente: no realizar pruebas de concordancia en el terreno una vez finalizados los trabajos. Causas coadyuvantes: ausencia de etiquetas en los conectores, falta de conexión individualizada y longitud de cable idéntica para cada conector, lo que facilitó el erróneo intercambio.",
+ "recomendaciones": [
+  "Que se extienda a los encargados de trabajos del resto de la red la sesión de formación y reciclaje impartida al encargado de Chamartín. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

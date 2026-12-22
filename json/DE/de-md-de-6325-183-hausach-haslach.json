@@ -1,0 +1,39 @@
+{
+ "id": "de-md-de-6325-183-hausach-haslach",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-6325 - 183_Hausach_-_Haslach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-07/006-3323",
+ "titulo": "Incendio de un tren automotor de torre de combustión (TVT) y rodaje incontrolado en la línea entre Hausach y Haslach",
+ "fecha_suceso": "2020-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Bf Hausach – Bf Haslach",
+  "provincia": null,
+  "pk": "305",
+  "linea": "4250",
+  "texto": "Vía de la línea 4250 entre las estaciones Hausach y Haslach, pk 305"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 09.07.2020, el tren automotor de torre de combustión (TVT) que circulaba como NbZ 19964 se detuvo a las 11:04 h debido a un incendio de vehículo originado por una fuga de aceite hidráulico en un motor ventilador. Tras la salida del personal de conducción para investigar la avería, el vehículo en llamas se puso en movimiento por sí solo y rodó sin conductor aproximadamente 22 km río abajo hasta la estación de Gengenbach, donde fue detenido mediante un descarrilamiento intencionado. El vehículo sufrió daño total y la infraestructura resultó dañada puntualmente en la zona del descarrilamiento. No hubo personas perjudicadas.",
+ "causa_directa": "Una fuga de aceite hidráulico en el motor ventilador hidráulico 3 junto al turbocompresor del motor de tracción 2 provocó la ignición del aerosol de aceite y el consiguiente incendio. La propagación del incendio dañó el sistema eléctrico y varios componentes del sistema de frenado, impidiendo la retención del vehículo tras la parada y provocando el rodaje incontrolado.",
+ "causas_sistemicas": "Ausencia de un sistema de detección temprana de incendios en los vehículos de la serie 711.1. Deficiencias en el diseño del sistema de freno (activación del freno de resorte de acumulación y acoplamiento neumático de los frenos de aire comprimido). Falta de consideración explícita del riesgo de incendio en el marco de un análisis de riesgos conforme al Reglamento (UE) 2018/762. Sucesos anteriores de incendio similar en la misma serie constructiva (TVT 711 120, 2010) no habían derivado en medidas constructivas suficientes.",
+ "recomendaciones": [
+  "A la Autoridad Nacional de Seguridad: Se recomienda elaborar e implementar en un plan de acción medidas de minimización de riesgos frente al rodaje incontrolado en los vehículos de la serie 711.1, considerando especialmente medidas en los ámbitos de origen y detección de incendios, así como la optimización del sistema de frenado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-07-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

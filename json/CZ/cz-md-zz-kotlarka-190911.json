@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-zz-kotlarka-190911",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Kotlarka-190911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2789/2011/DI",
+ "titulo": "Colisión de tranvías en la parada Kotlářka de Praga 5 por indisposición médica súbita del conductor",
+ "fecha_suceso": "2011-09-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kotlářka",
+  "provincia": "Praga",
+  "pk": "3,68",
+  "linea": "Palackého náměstí – Sídliště Řepy, vía tranviaria n.º 12",
+  "texto": "Parada de tranvía Kotlářka, Praga 5, vía tranviaria n.º 12"
+ },
+ "entidades": [
+  "Dopravní podnik hlavního města Prahy, a. s."
+ ],
+ "resumen": "El tranvía n.º 20/8 (tipo T6A5) colisionó con el tranvía n.º 14/10 (tipo 14T) detenido en la parada de tranvía Kotlářka en Praga 5, a una velocidad de 65,2 km/h. El conductor del tranvía 20/8 sufrió una indisposición médica repentina que provocó la pérdida de control del vehículo; tras la colisión, el tranvía 20/8 descarriló y su cabina se deformó. El conductor falleció por causa natural súbita, sin que las lesiones de la colisión hubieran influido en su muerte. No hubo heridos en pasajeros.",
+ "causa_directa": "Movimiento incontrolado del tranvía n.º 20/8 debido a una indisposición médica repentina del conductor durante la circulación.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad (función de hombre muerto / vigilancia de la atención del conductor) en los tranvías antiguos tipo T6A5 que impidieran detener el vehículo ante una avería, indisposición médica o fallecimiento del conductor. La mayoría de los tranvías T6A5 en operación en DPP carecían de dicho dispositivo.",
+ "recomendaciones": [
+  "Dirigida a Dopravní podnik hlavního města Prahy, a. s.: sustituir progresivamente el mando manual sin mecanismo de vigilancia de la atención del conductor (sin función de hombre muerto) por uno equipado con dicha función.",
+  "Dirigida a la Autoridad Ferroviaria (NSA): adoptar medida propia para garantizar la implementación de la recomendación anterior también en otros transportistas de tranvía de la República Checa.",
+  "Dirigida al Ministerio de Transportes: ampliar los requisitos de equipamiento de los vehículos ferroviarios de tracción de la vía de tranvía en el Anexo n.º 3 Parte IV del decreto n.º 173/1995 Sb., incluyendo un dispositivo de control de la atención del conductor."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0695825,
+ "lng": 14.3629917,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kotlářka",
+ "estacion": "Kotlářka"
+}

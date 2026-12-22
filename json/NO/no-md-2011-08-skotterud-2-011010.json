@@ -1,0 +1,47 @@
+{
+ "id": "no-md-2011-08-skotterud-2-011010",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2011-08_Skotterud_2-011010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/08",
+ "titulo": "Descarrilamiento del tren 55 en la estación de Skotterud, línea de Kongsvinger (Noruega)",
+ "fecha_suceso": "2010-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Skotterud",
+  "provincia": null,
+  "pk": "127,138",
+  "linea": "Línea de Kongsvinger",
+  "texto": "Vía 1 (vía principal), sentido Oslo–Estocolmo, dentro de la estación"
+ },
+ "entidades": [
+  "SJ AB",
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 1 de octubre de 2010, el tren de pasajeros 55/846 que viajaba de Oslo a Estocolmo descarriló a 95 km/h al pasar por la vía 1 de la estación de Skotterud, en la línea de Kongsvinger. La causa fue la rotura de la rueda derecha del primer eje del bogie trasero del primer coche. El coche se desplazó lateralmente, impactó contra el borde del andén, un quiosco de relés, barreras de un paso a nivel y un mástil de catenaria, perdió un bogie y volcó. 36 personas resultaron heridas.",
+ "causa_directa": "Rotura de la rueda derecha del primer eje del bogie trasero del primer coche, lo que provocó la pérdida de control del bogie y su colocación transversal.",
+ "causas_sistemicas": "Deficiencias en las rutinas de inspección y mantenimiento de ruedas y juegos de ruedas por parte de SJ AB; falta de un sistema de gestión de la seguridad eficaz para detectar este tipo de fallos a tiempo; deficiencias en la comunicación entre el regulador de tráfico y el personal de rescate.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario Noruego (SJT): asegurarse de que las empresas ferroviarias que operan en Noruega dispongan de un sistema de gestión de la seguridad que detecte este tipo de desarrollo de fallos a tiempo.",
+  "Revisar las rutinas de comunicación entre el regulador de tráfico y el personal de intervención con miras a garantizar una comunicación rápida y eficaz entre ellos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9833054,
+ "lng": 12.1206161,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skotterud",
+ "estacion": "Skotterud"
+}

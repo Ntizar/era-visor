@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2017-12-23-iskliznuce-53527-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-12-23_Iskliznuce 53527_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-07/17",
+ "titulo": "Descarrilamiento del tren 53527 en la zona de la estación de Novi Bečej, Serbia",
+ "fecha_suceso": "2017-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Novi Bečej",
+  "provincia": null,
+  "pk": null,
+  "linea": "Pančevo Glavna stanica - Zrenjanin - Kikinda - frontera estatal - (Jimbolia)",
+  "texto": "Zona de la estación de Novi Bečej entre la señal de entrada y el primer desvío de entrada"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "MSK a.d. Kikinda"
+ ],
+ "resumen": "El 23 de diciembre de 2017 a las 13:15 se produjo el descarrilamiento del tren de mercancías n.º 53527 en la zona de la estación de Novi Bečej, en la línea regional Pančevo Glavna stanica – Zrenjanin – Kikinda – frontera con Rumanía. El tren transportaba ácido acético en vagones cisterna, varios de los cuales volcaron y presentaron fugas del producto peligroso. La causa inmediata fue el estado insatisfactorio de la vía, con material de fijación ausente o suelto, traviesas podridas y agrietadas, y parámetros geométricos de la vía que superaban los límites operativos. El mantenimiento de la vía estaba por debajo del mínimo técnicamente aceptable, agravado por la práctica prolongada de circular trenes sobrecargados.",
+ "causa_directa": "Estado insatisfactorio de la vía: ausencia y soltura del material de fijación y unión, traviesas podridas y agrietadas en serie, combinadas con ampliación (41 mm), desnivel (-27 mm) y torsión (36 mm) de la vía en la zona del descarrilamiento, superando el máximo operativo.",
+ "causas_sistemicas": "Práctica prolongada de utilizar la línea con trenes sobrecargados (cargas que superan las cargas proyectadas) combinada con un mantenimiento de la vía por debajo del mínimo técnico. La Instrucción 339 introdujo la «reducción de velocidad» como medida alternativa ante estado «insatisfactorio» de la vía, eliminando la obligación de actuar antes de alcanzar los límites operativos. El Reglamento vigente no establece explícitamente los límites operativos para el estado de traviesas y material de fijación que requieran medidas correctivas inmediatas o cierre de la vía.",
+ "recomendaciones": [
+  "RS_27/18 – Dirección de Ferrocarriles: definir en el Reglamento sobre condiciones técnicas y mantenimiento de la superestructura de las vías férreas los estados límite de los elementos de la superestructura que requieran eliminación inmediata o cierre de la vía al tráfico.",
+  "RS_28/18 – IŽS a.d.: modificar y complementar la Instrucción 339 conforme a las disposiciones de la edición de 1989; para futuros coches de medición aplicar parámetros conforme a SRPS EN 13848-1, -2 y -6.",
+  "RS_29/18 – IŽS a.d.: realizar evaluación del riesgo del tráfico de trenes en la línea Pančevo Glavna stanica – Zrenjanin – Kikinda – (Jimbolia) y adoptar medidas para reducir el riesgo a nivel aceptable; evaluar recursos mínimos necesarios para el mantenimiento de la vía.",
+  "RS_30/18 – IŽS a.d.: revisar los procedimientos y criterios para la aprobación del tráfico de trenes con sobrepeso y limitarlo únicamente a casos excepcionales individuales, no como práctica diaria.",
+  "RS_31/18 – Ministerio de Construcción, Transporte e Infraestructura, Sector de Inspección: realizar verificación extraordinaria del estado de la infraestructura ferroviaria en la línea Pančevo Glavna stanica – Zrenjanin – Kikinda – (Jimbolia) y adoptar medidas dentro de su competencia.",
+  "RS_32/18 – MSK a.d. Kikinda: prestar mayor atención al procedimiento de cierre de las escotillas de carga de los vagones cisterna para ácido acético y realizar formación adicional del personal.",
+  "RS_33/18 – MSK a.d. Kikinda: definir el procedimiento de cierre de las tapas de las escotillas de carga en los vagones cisterna mediante instrucción que prescriba el par de apriete de los tornillos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-12-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

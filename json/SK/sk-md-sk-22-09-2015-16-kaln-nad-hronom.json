@@ -1,0 +1,47 @@
+{
+ "id": "sk-md-sk-22-09-2015-16-kaln-nad-hronom",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2015/SK 22.09.2015 16_Kalná_nad_Hronom.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21229/2015/C360-SŽDD/66887",
+ "titulo": "No detención del tren Pn 67 311 ZSSKC ante señal de parada en la estación Kalná nad Hronom (Eslovaquia)",
+ "fecha_suceso": "2015-09-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kalná nad Hronom",
+  "provincia": null,
+  "pk": "6,532",
+  "linea": "121 A Hronská Dúbrava – Palárikovo",
+  "texto": "Vía n.º 1, paso de la señal 1 Parada del enclavamiento de salida S 1, sentido hacia Levice"
+ },
+ "entidades": [
+  "Železničná spoločnosť Cargo Slovakia, a. s. (ZSSKC)",
+  "ŽSR – Železnice Slovenskej republiky",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 22.09.2015 a las 20:00 h el tren de mercancías Pn 67 311 ZSSKC no se detuvo ante la señal 1 Parada del enclavamiento de salida S 1 en la estación Kalná nad Hronom. El maquinista, tras registrar un preaviso con señal Vía libre, supuso que podría atravesar la estación sin detenerse y no registró la señal de entrada ni la de salida. Aplicó el freno de emergencia a ~75 km/h pero el tren se detuvo 146 m más allá del enclavamiento. La circulación en el tramo Kalná nad Hronom – Levice quedó interrumpida durante 50 minutos, retrasándose dos trenes de viajeros de ZSSK. No hubo heridos ni daños materiales.",
+ "causa_directa": "Incumplimiento de la señal 1 Alto del enclavamiento de salida S 1 por parte del maquinista del tren Pn 67 311 ZSSKC, debido a una vigilancia insuficiente de las señales principales.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "El transportista ZSSK CARGO garantizará los controles del desempeño de las funciones de los maquinistas y la instrucción sobre los procedimientos para la conducción de trenes, teniendo en cuenta el seguimiento de las señales de los dispositivos principales de señalización y los riesgos derivados de no seguir dichas señales.",
+  "Comunicar al MDVRR SR, antes del 31.12.2015, el cumplimiento de las tareas asignadas así como las medidas adoptadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2041136,
+ "lng": 18.5167698,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kalná nad Hronom",
+ "estacion": "Kalná nad Hronom"
+}

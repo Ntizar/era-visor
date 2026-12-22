@@ -1,0 +1,48 @@
+{
+ "id": "uk-181",
+ "pais": "GB",
+ "erail_id": "UK-181",
+ "md_es": "md-es/UK/2006/060720_R102006_HaywardsHeath_12012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10/2006",
+ "titulo": "Salida de la vía en la estación de Haywards Heath, 12 de enero de 2006",
+ "fecha_suceso": "2006-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Haywards Heath",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bedford–Brighton",
+  "texto": "Estación de Haywards Heath, aproximadamente a las 05:25 h"
+ },
+ "entidades": [
+  "Southern",
+  "Thameslink",
+  "First Capital Connect",
+  "Alstom"
+ ],
+ "resumen": "El servicio de las 02:40 h de Bedford a Brighton, compuesto por dos unidades múltiples eléctricas clase 319 (319004 y 319432), salió de la vía en la estación de Haywards Heath una distancia aproximada de 4 longitudes de vehículo al aproximarse a las 05:25 h. La causa fue un defecto de frenado provocado por una arandela suelta de 6 mm que causaba un cortocircuito en el conmutador de tambor de la unidad líder, impidiendo la aplicación de los pasos de freno 2 y 3. El origen de la arandela no se pudo determinar. El tren fue recuperado hasta el depósito de Lovers Walk en Brighton con precaución.",
+ "causa_directa": "Presencia de una arandela extraña de 6 mm en el conmutador de tambor de la unidad 319004 que causó un cortocircuito eléctrico impidiendo la aplicación de los Pasos de Freno 2 y 3.",
+ "causas_sistemicas": "Dificultad para examinar la sección frontal del conmutador de tambor durante las inspecciones de mantenimiento, lo que pudo haber llevado a que se pasara por alto la presencia de la arandela. Posible material suelto dejado tras la atención en los talleres de Wolverton de Alstom.",
+ "recomendaciones": [
+  "First Capital Connect (anteriormente Thameslink) y Southern deben gestionar que se utilice un espejo de inspección al examinar el interior del conmutador de tambor.",
+  "Alstom debe revisar los procedimientos, procesos y equipos con el fin de identificar un medio eficaz para evitar que el material suelto interfiera con el funcionamiento del conmutador de tambor."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-12",
+ "titulo_erail": "Other, 12/01/2006, Haywards Heath (United Kingdom)",
+ "ubicacion_erail": "Haywards Heath",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0049043,
+ "lng": -0.1053994,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Haywards Heath",
+ "estacion": "Haywards Heath"
+}

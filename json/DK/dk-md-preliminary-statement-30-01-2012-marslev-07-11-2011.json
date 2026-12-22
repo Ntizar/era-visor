@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-preliminary-statement-30-01-2012-marslev-07-11-2011",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/Preliminary_statement_30-01-2012_Marslev_07-11-2011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "611-2011-23",
+ "titulo": "Tren IC4 pasó una señal en posición stop en Marslev (Dinamarca) el 7 de noviembre de 2011",
+ "fecha_suceso": "2011-11-07",
+ "tipo_informe": "interino",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Marslev",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nyborg–Odense",
+  "texto": "Señal AM 2173 en posición stop, a 651 m después de la señal. Sentido hacia Odense."
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El tren IC4 (MG5627), línea 47, pasó la señal AM 2173 en posición stop a alta velocidad (~131 km/h) en la estación de Marslev, deteniéndose a 374 m detrás de un tren de mercancías (G9233). La distancia de frenado fue anormalmente larga (unos 2800 m desde 180 km/h frente a los menos de 2000 m esperados). Los ensayos con raíles aceitados reprodujeron la misma distancia de frenado, lo que indica que los raíles estaban muy resbaladizos. El freno magnético de vía estaba desconectado y el sistema ATC registró datos incorrectos de distancia y velocidad debido al bloqueo total/parcial de las ruedas.",
+ "causa_directa": "Raíles resbaladizos combinados con el funcionamiento inadecuado del sistema WSP (bloqueo de ruedas), frenos de riel magnéticos desconectados y datos faltantes (velocidad real y distancia recorrida) en el sistema ATC fueron las causas más importantes del suceso.",
+ "causas_sistemicas": "El sistema WSP del IC4 no protege contra el bloqueo total/parcial de ruedas en condiciones de gran resbalamiento; el bloqueo de ruedas provoca registro insuficiente de distancia y velocidad real; la falta de conexión en serie entre TC y ATC impide informar al ATC de pérdidas de capacidad de frenado; un fallo en la traducción danesa de la advertencia en inglés pudo contribuir a que el freno magnético de vía estuviera desconectado; discrepancies en el diámetro de rueda registrado entre sistemas.",
+ "recomendaciones": [
+  "A Trafikstyrelsen (Autoridad de Transporte de Dinamarca): tener en cuenta que el sistema WSP de los IC4 no puede proteger contra el bloqueo total/parcial de ruedas en condiciones de gran resbalosidad antes de la vuelta al servicio de los IC4.",
+  "A Trafikstyrelsen: tener en cuenta que el bloqueo total/parcial de ruedas da lugar a una insuficiente registración de la distancia realmente recorrida y de la velocidad real al frenar bajo condiciones especialmente resbaladizas.",
+  "A Trafikstyrelsen: tener en cuenta que los datos faltantes en el sistema ATC sobre la distancia recorrida y la velocidad real pueden dar lugar a que el sistema de seguridad no pueda reaccionar como se espera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Declaración preliminar – versión actualizada (30.1.2012). Suceso similar previo el 4 de noviembre de 2011 en Høje Tåstrup con otro tren IC4 (MG5643).",
+ "fecha": "2011-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "cz-10758",
+ "pais": "CZ",
+ "erail_id": "CZ-10758",
+ "md_es": "md-es/CZ/2025/cz-10758 - final_report_muzeum.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1678/2025/DI",
+ "titulo": "Colisión del tren de servicio S04 con un trabajador externo en la estación de metro Muzeum A, Praga",
+ "fecha_suceso": "2025-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Muzeum",
+  "provincia": "Praga",
+  "pk": "20,426",
+  "linea": "línea A (metro de Praga)",
+  "texto": "vía ferroviaria categoría especial, ciudad de Praga, estación de metro Muzeum, línea A, vía 2, pk 20,426"
+ },
+ "entidades": [
+  "Dopravní podnik hlavního města Prahy, a. s.",
+  "Genio s.r.o."
+ ],
+ "resumen": "El 20 de noviembre de 2025 a las 0:58 h, el tren de servicio S04 colisionó con un trabajador externo (empleado de Genio s.r.o.) durante la realización de obras de construcción en la estación de metro Muzeum, línea A, en Praga. El jefe del tren de servicio ordenó al maquinista poner en marcha la composición sin informar a los trabajadores próximos ni verificar el estado de los elementos de seguridad laterales del vagón plataforma, que en posición desabrochada invadían el perfil de circulación. El resultado fue un herido y daños materiales de 0 CZK.",
+ "causa_directa": "El jefe del tren de servicio S04 emitió una instrucción al maquinista para poner en movimiento la composición sin informar a los trabajadores situados en la inmediata proximidad del tren de su movimiento previsto, y sin cerciorarse del estado de los elementos de seguridad de los costados del vagón plataforma acoplado, que en su estado desabrochado sobresalían fuera del perfil de circulación de la composición.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Ayuntamiento de la Capital de Praga: adoptar, en el marco de su actividad como autoridad administrativa ferroviaria, una medida que garantice en Dopravní podnik hl. m. Prahy, a. s. la modificación del texto de la norma interna D 2/1 de modo que se especifique la distancia que delimita la inmediata proximidad de los vehículos del tren de servicio, a cuyo respecto la tripulación del tren está obligada a informar a los trabajadores que se encuentran en dicha proximidad de cada movimiento previsto del tren."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-11-20",
+ "titulo_erail": "Collision of the service train No. S04 with a person (an external worker)\nat Muzeum A metro station at Prague",
+ "ubicacion_erail": "Muzeum station (metro line A)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0798885,
+ "lng": 14.4313252,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Muzeum",
+ "estacion": "Muzeum"
+}

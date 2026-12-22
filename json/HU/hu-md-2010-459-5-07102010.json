@@ -1,0 +1,41 @@
+{
+ "id": "hu-md-2010-459-5-07102010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-459-5-07102010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-459-5",
+ "titulo": "Superación de señal en posición de alto y recorte de aguja en la estación de Budapest-Ferencváros (Hungría)",
+ "fecha_suceso": "2010-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Budapest-Ferencváros",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest-Ferencváros – Kőbánya-felső – Rákos",
+  "texto": "Estación de Budapest-Ferencváros, señal de salida K9m, punto de aguja n.º 32"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV Trakció Zrt."
+ ],
+ "resumen": "El 7 de octubre de 2010, el tren de mercancías n.º 71350 superó el semáforo de salida K9m en posición de alto en la estación de Budapest-Ferencváros y recortó el punto de aguja n.º 32. El maquinista, con solo 1-2 meses de experiencia, interpretó incorrectamente una indicación de señalización correspondiente a otro tren. La locomotora M44 432 no estaba equipada con dispositivo EÉVB, por lo que el tren no se detuvo automáticamente. El tren continuó hacia Kőbánya-Kispest en lugar de Rákos. No hubo lesiones personales ni daños significativos.",
+ "causa_directa": "Factor humano: el maquinista, con muy poca experiencia (1-2 meses), procesó una información incorrecta correspondiente a otro tren y no identificó la indicación correcta que le correspondía, superando la señal en posición de alto.",
+ "causas_sistemicas": "La definición del concepto «trenes que prestan servicio en redes ferroviarias de nodos y de uso propio» (punto 1.2.13 de la Instrucción F 2) no es suficientemente precisa, lo que permite aplicar de forma arbitraria la excepción a la obligación de equipar las locomotoras con sistema de control de trenes (ATP). La locomotora M44 432 no estaba equipada con EÉVB.",
+ "recomendaciones": [
+  "BA-2010-459-01: Se recomienda a la Autoridad Nacional de Transportes que, en colaboración con las empresas ferroviarias afectadas, revise las normas relativas a la circulación de los «servicios de apoyo a los nodos», adopte medidas para determinar con precisión las instalaciones de servicio pertinentes desde el punto de vista del servicio, y permita la circulación sin sistema de control de trenes solo excepcionalmente y con justificación adecuada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

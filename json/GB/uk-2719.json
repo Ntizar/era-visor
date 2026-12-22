@@ -1,0 +1,50 @@
+{
+ "id": "uk-2719",
+ "pais": "GB",
+ "erail_id": "UK-2719",
+ "md_es": "md-es/UK/2013/UK 27.08.2013 Inv_Report___Pdf_27082013.md",
+ "modelo": "qwen4-max",
+ "expediente": "02/2015",
+ "titulo": "Descarrilamiento de un tren de mercancías en el paso a nivel de Stoke Lane, cerca de Nottingham",
+ "fecha_suceso": "2013-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Carlton",
+  "provincia": null,
+  "pk": null,
+  "linea": "Newark–Nottingham (líneas de subida y bajada de Lincoln, referencia NOB1)",
+  "texto": "Centro del paso a nivel de Stoke Lane, vía de subida, a 3 millas 54 cadenas de la estación de Nottingham; el tren se detuvo 1,3 km después en la estación de Carlton"
+ },
+ "entidades": [
+  "Network Rail",
+  "Morgan Sindall"
+ ],
+ "resumen": "El 27 de agosto de 2013, hacia las 04:27 h, el tren de mercancías 6M35 (locomotora Clase 66 y 30 vagones cisterna cargados de combustible diésel), servicio de las 02:05 h desde la refinería de Humber a las vías de clasificación de Kingsbury, circulaba a 53 mph (85 km/h) por la línea de Newark a Nottingham. Al cruzar el paso a nivel de Stoke Lane descarrilaron los ejes traseros de los vagones 26.º y 28.º debido a un hundimiento severo de la vía que se desarrolló rápidamente bajo la parte delantera del tren. El daño en la parte trasera provocó una fuga de aire y la aplicación automática de los frenos, deteniéndose el tren unos 1,3 km más adelante en la estación de Carlton. Los vagones permanecieron verticales y alineados, sin obstaculizar la vía adyacente ni producir fugas de diésel; la vía resultó dañada a lo largo de unos 800 metros y el maquinista no sufrió heridas. La línea permaneció cerrada por reparaciones hasta las 15:30 h del 8 de septiembre de 2013.",
+ "causa_directa": "Hundimiento severo de la vía (unos 100 mm en ambos raíles de la vía de subida) que se desarrolló rápidamente bajo la parte delantera del tren, al deformarse los raíles sobre un vacío del terreno que dejó la vía sin soporte a lo largo de unos 3 metros.",
+ "causas_sistemicas": "El vacío bajo el ferrocarril, y otros hallados bajo la carretera adyacente, se originaron por una pérdida excesiva de terreno durante la construcción reciente (siete semanas antes) de un microtúnel tipo cruce bajo la vía (UTX) a lo largo del eje de Stoke Lane; el RAIB considera que la explicación más probable es una sobreexcavación del terreno durante los trabajos. Se identificaron deficiencias en el estándar de protección de activos de Network Rail para cruces bajo la vía (falta de un estándar unificado aplicable a terceros y a la propia Network Rail), conocimientos técnicos insuficientes y falta de tiempo y asistencia especializada de los ingenieros de protección de activos, e inadecuación de los límites de actuación del estándar de monitorización del movimiento de la vía sobre o junto a obras de ingeniería civil.",
+ "recomendaciones": [
+  "Difundir las lecciones clave del accidente a la industria británica de túneles a través de la Health and Safety Executive y los organismos sectoriales pertinentes.",
+  "Network Rail: mejorar su estándar de protección de activos para la construcción de cruces bajo la vía (UTX), de modo que exista un estándar unificado aplicable tanto a partes externas como a Network Rail.",
+  "Network Rail: mejorar los conocimientos técnicos de sus ingenieros de protección de activos sobre UTX y, cuando sea necesario, proporcionar formación adecuada (tipos de UTX, métodos de construcción, mejores prácticas, modos de fallo y búsqueda de asistencia especializada).",
+  "Network Rail: revisar la dotación de los equipos de protección de activos para asegurar tiempo suficiente asignado a los ingenieros y acceso a asistencia técnica especializada, realizando los cambios necesarios (párrafo 105b).",
+  "Network Rail: revisar la idoneidad y los límites de actuación de su estándar de monitorización del movimiento de la vía sobre o adyacente a obras de ingeniería civil, incluidos los UTX, considerando las predicciones de asentamiento, las tasas de movimiento y el enmascaramiento por estructuras existentes, sin depender de estándares de mantenimiento de vía inadecuados (párrafo 105d).",
+  "Network Rail: realizar los cambios necesarios en sus procedimientos de monitorización y transmitirlos a los empleados relevantes (párrafo 105d)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe del RAIB (Rail Accident Investigation Branch), Department for Transport, publicado en abril de 2015. Velocidad máxima de la línea: 60 mph (96 km/h). El UTX, de unos 53 m de longitud y 1 m de diámetro interior, se construyó con una TBM de escudo de lodo para alojar seis cables de 132 kV de una nueva subestación en Stoke Bardolph.",
+ "fecha": "2013-08-27",
+ "titulo_erail": "Train derailment, 8/27/2013, Stoke Lane level crossing (United Kingdom)",
+ "ubicacion_erail": "Stoke Lane level crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.9650524,
+ "lng": -1.0787671,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carlton",
+ "estacion": "Carlton"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "pt-5209",
+ "pais": "PT",
+ "erail_id": "PT-5209",
+ "md_es": "md-es/PT/2016/PT 08.11.2016 F_RI_2018_04_PNSantarem_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F2018/04",
+ "titulo": "Colisión de un tren de pasajeros con un vehículo pesado en el PN 69,474 de la Línea del Norte, el 08-11-2016",
+ "fecha_suceso": "2016-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Santarém",
+  "pk": "69,474",
+  "linea": "Linha do Norte",
+  "texto": "Paso a nivel (PN) 69,474 de la Linha do Norte"
+ },
+ "entidades": [
+  "Infraestruturas de Portugal, S.A.",
+  "CP – Comboios de Portugal, E.P.E.",
+  "GPIAAF",
+  "IMT",
+  "ANPC"
+ ],
+ "resumen": "El 8 de noviembre de 2016 se produjo la colisión de un tren de pasajeros con un vehículo pesado de mercancías en el paso a nivel n.º 69,474 de la Linha do Norte, en el distrito de Santarém (Portugal). El GPIAAF investigó el accidente conforme al Decreto-Lei n.º 394/2007 y emitió un informe final de investigación de seguridad con recomendaciones dirigidas a distintas entidades implicadas, entre ellas Infraestruturas de Portugal, CP y las autoridades viales y de protección civil.",
+ "causa_directa": null,
+ "causas_sistemicas": "Riesgo no identificado ni controlado en el paso a nivel por parte del gestor de la infraestructura ferroviaria; falta de coordinación entre el gestor de infraestructura ferroviaria y el gestor de infraestructura viaria (Ayuntamiento de Santarém); intrusión del CDOS en las responsabilidades del gestor de infraestructura durante las operaciones de emergencia.",
+ "recomendaciones": [
+  "Recomendación 2018/20: dirigida al IMT e Infraestruturas de Portugal para la mitigación del riesgo existente en el PN mediante análisis técnico y operativo.",
+  "Recomendación 2018/21: dirigida a Infraestruturas de Portugal para la identificación de riesgos en otros pasos a nivel con condiciones similares y presentación de evidencias a los gestores de infraestructura viaria afectados.",
+  "Recomendación 2018/23: dirigida al gestor de la infraestructura viaria para la adopción de medidas de corto y largo plazo en cuanto a restricciones viarias en el PN.",
+  "Recomendación 2018/25: referida a medidas adicionales (IP consideró que perdía oportunidad tras las medidas anteriores).",
+  "Recomendación 2018/27: dirigida a CP – Comboios de Portugal respecto a la comunicación inmediata de incidencias con riesgo para la seguridad de la circulación al CCO."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-11-08",
+ "titulo_erail": "Level crossing accident, 08-11-16, Vale de Santarém (Portugal)",
+ "ubicacion_erail": "Vale de Santarém",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.1883802,
+ "lng": -8.7238608,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vale de Santarém",
+ "estacion": "Vale de Santarém"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "uk-4774",
+ "pais": "GB",
+ "erail_id": "UK-4774",
+ "md_es": "md-es/UK/2015/UK 10.04.2015 Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "03/2016",
+ "titulo": "Pasajera atrapada por la correa de su mochila y arrastrada bajo un tren en la estación de West Wickham (Londres)",
+ "fecha_suceso": "2015-04-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "West Wickham",
+  "provincia": "distrito londinense de Bromley (sur de Londres)",
+  "pk": null,
+  "linea": "London Cannon Street–Hayes (Kent)",
+  "texto": "Andén 2 de la estación de West Wickham; puertas traseras de pasajeros del cuarto coche de la unidad delantera (clase 465/1 nº 465 184); a unas 12,5 millas (20 km) desde London Cannon Street"
+ },
+ "entidades": [
+  "Southeastern",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "Alrededor de las 11:35 h del 10 de abril de 2015, una pasajera que descendía en West Wickham del servicio de Southeastern de las 11:00 h de London Cannon Street a Hayes (Kent) quedó con la correa de su mochila atrapada en las puertas al cerrarse estas de forma rápida e inesperada. Al partir el tren fue arrastrada por el andén, perdió el equilibrio y cayó al hueco entre el andén y el tren, sufriendo lesiones que cambiaron su vida. El tren, formado por dos unidades clase 465 'Networker', era conducido por un maquinista en formación supervisado por un maquinista instructor en régimen de conducción exclusiva por el maquinista (DOO), con monitores de CCTV en el andén; ninguno de los dos advirtió a la pasajera atrapada antes de iniciar la marcha. La investigación descubrió que el botón iluminado de apertura de puertas permitía abrir una puerta durante un breve intervalo (menos de un segundo) tras iniciarse la secuencia de cierre, comportamiento desconocido por el propietario y el operador, lo que motivó un asesoramiento urgente de seguridad y la identificación de otros 21 tipos de tren con características similares.",
+ "causa_directa": "La correa de la mochila de la pasajera quedó atrapada cuando las puertas se cerraron rápida y con fuerza después de haberse abierto solo parcialmente, al pulsar ella el botón iluminado de apertura de puertas poco después de que el maquinista iniciara la secuencia de cierre. El objeto atrapado era demasiado estrecho para impedir el circuito de enclavamiento de puertas, por lo que el tren obtuvo tracción y partió sin que los maquinistas detectaran la situación insegura.",
+ "causas_sistemicas": "Diseño del sistema de control de puertas de accionamiento eléctrica que mantiene iluminado el botón de apertura y permite abrir puertas durante el período de aviso, sin alarma acústica en los coches donde no se ha abierto ninguna puerta; comportamiento de las puertas desconocido por el propietario y el operador del material rodante. Deficiencias en la comprobación visual del tren mediante los monitores de CCTV antes de la salida en régimen DOO y confianza en la luz de enclavamiento de puertas; falta de concienciación y formación de los maquinistas sobre estas circunstancias, así como insuficiente tiempo de apertura de puertas para el descenso seguro de pasajeros.",
+ "recomendaciones": [
+  "A los operadores y propietarios de trenes con puertas de accionamiento eléctrico: identificar y corregir todos los sistemas de control de puertas que presenten las características inseguras detectadas en esta investigación (posibilidad de abrir las puertas una vez iniciada la secuencia de cierre).",
+  "A la RSSB: modificar los documentos de orientación para que, cuando sea practicable, el personal que despacha los trenes observe las puertas mientras se cierran, además de comprobarlas una vez cerradas.",
+  "Asesoramiento urgente de seguridad (23 de abril de 2015) a todos los operadores de trenes con puertas de accionamiento eléctrica del Reino Unido: evaluar si su material rodante presenta las mismas condiciones y realizar una revisión urgente de los medios para reducir el riesgo de atrapamiento, valorando eliminar la capacidad de los pasajeros de abrir las puertas tras iniciarse el cierre.",
+  "Asesoramiento urgente de seguridad a los operadores ferroviarios: re-instruir a los maquinistas y demás personal de expedición sobre la monitorización de las puertas durante el cierre y la realización de una comprobación final de seguridad exhaustiva antes de poner el tren en marcha."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "El informe incluye cinco puntos de aprendizaje y referencias a accidentes previos similares (Huntingdon 2006, King's Cross 2011, Brentwood 2011, James Street 2011 y Newcastle Central 2013). Los ensayos de la RAIB midieron fuerzas de cierre de puerta de hasta 635 N de media y fuerzas de extracción de la correa de entre 88 N y más de 500 N según la dirección y configuración.",
+ "fecha": "2015-04-10",
+ "titulo_erail": "Accident to persons caused by RS in motion, 10-04-15, West Wickham (United Kingdom)",
+ "ubicacion_erail": "West Wickham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3814027,
+ "lng": -0.0144917,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "West Wickham",
+ "estacion": "West Wickham"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-231009-270410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-231009-270410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0057/2009",
+ "titulo": "Arrollamiento de una persona entre L'Hospitalet de Llobregat y Cornellá (Barcelona)",
+ "fecha_suceso": "2009-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Ildefonso",
+  "provincia": "Barcelona",
+  "pk": "94+316",
+  "linea": "240 Sant Vicent de Calders - L'Hospitalet de Llobregat",
+  "texto": "P.K. 94+316, vía 1, tramo Molins de Rei-L'Hospitalet de Llobregat, próximo al apeadero de San Ildefonso, entre las estaciones de L'Hospitalet de Llobregat y Cornellá, municipio de Cornellá de Llobregat"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 23 de octubre de 2009 a las 12:30 h, el tren de viajeros de cercanías 25143 de Renfe Operadora, procedente de Terrasa y destino Martorell, arrolló a un hombre de 58 años que caminaba por la banqueta de balasto entre la cuneta y el carril derecho de la vía 1, en el P.K. 94+316, entre las estaciones de L'Hospitalet de Llobregat y Cornellá. El maquinista advirtió a la persona con el silbato y activó el freno de urgencia, pero no pudo evitar el arrollamiento. La circulación quedó interrumpida durante 83 minutos.",
+ "causa_directa": "La víctima transitó por la zona de libre gálibo de circulación de trenes de la vía 1 cuando efectuaba su paso el tren de viajeros 25143.",
+ "causas_sistemicas": "En la zona del accidente no existe vallado de cerramiento y existen pasos viciosos para salvar la infraestructura del ferrocarril. La vegetación de altura media se acerca hasta los postes de catenaria, dificultando la visión lateral a los maquinistas y obligando a las personas que transiten a invadir la zona de seguridad del ferrocarril.",
+ "recomendaciones": [
+  "Realizar vallado adecuado en la zona para impedir la existencia de pasos viciosos para personas (destinatario: Adif, nº 57/09-1)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

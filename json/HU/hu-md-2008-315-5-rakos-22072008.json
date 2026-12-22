@@ -1,0 +1,48 @@
+{
+ "id": "hu-md-2008-315-5-rakos-22072008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-315-5_Rakos-22072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-315-5",
+ "titulo": "Descarrilamiento de dos vagones por cambio de desvíos bajo tren en la estación de Rákos (Hungría)",
+ "fecha_suceso": "2008-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rákos",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía VII de la estación de Rákos, Budapest"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV CARGO Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 22 de julio de 2008, el tren de mercancías n.º 53612 entró en la vía VII de la estación de Rákos con señal de llamada. Durante la entrada del tren, los desvíos n.º 6 y n.º 12 cambiaron bajo el tren provocando que dos vagones descarrilaran (uno con 2 ejes y otro con 4 ejes). Además se dañaron otros vagones, tres desvíos y la vía entre el desvío n.º 6 y el desvío n.º 20. El maquinista aplicó frenado de emergencia al percibir el descarrilamiento. No hubo lesiones personales.",
+ "causa_directa": "La pulsación simultánea de los botones «K5», «a» y el botón de desconexión de la sección aislada desactivó la función de protección del equipo D55 que impedía el cambio de desvíos ocupados, provocando que los desvíos n.º 6 y n.º 12 cambiaran bajo el tren entrante.",
+ "causas_sistemicas": "El desviador n.º 74b fue desviado durante maniobras previas sin que se registrara ni detectara, lo que hizo que la vía de entrada no estuviera correctamente bloqueada. El personal emitió una señal de llamada considerando erróneamente la vía como bloqueada. La severa sanción por el desvío del desviador fomentó su ocultamiento por parte del personal afectado.",
+ "recomendaciones": [
+  "BA2008-315-5-01: A MÁV Zrt. — Modificar el equipo de seguridad para que sea imposible que la operación del botón de desconexión de la sección aislada anule la protección contra el cambio de desvíos ocupados bajo vehículo.",
+  "BA2008-315-5-02: A MÁV Zrt. — Revisar el panel de control de la estación de Rákos, eliminando deficiencias: pintura desgastada difícil de leer y resorte roto de la lengüeta que impide la pulsación accidental.",
+  "BA2008-315-5-03: A MÁV Zrt. — Revisar la valoración y sanción del hecho del desvío del desviador; la severidad actual fomenta el ocultamiento de hechos en lugar de facilitar investigaciones exhaustivas para la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4889958,
+ "lng": 19.1728443,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákos",
+ "estacion": "Rákos"
+}

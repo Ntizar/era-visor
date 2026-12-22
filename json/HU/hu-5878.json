@@ -1,0 +1,43 @@
+{
+ "id": "hu-5878",
+ "pais": "HU",
+ "erail_id": "HU-5878",
+ "md_es": "md-es/HU/2018/HU-5878 - 2018-0004-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0004-5",
+ "titulo": "Colisión de tren de pasajeros con catenaria rota entre Győrszentiván y Győr (Hungría)",
+ "fecha_suceso": "2018-01-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Győrszentiván - Győr",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tramo entre las estaciones de Győrszentiván y Győr, tramos 1381–1382, vía derecha"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 1 de enero de 2018, el tren de pasajeros n.º 932 que circulaba entre Győrszentiván y Győr colisionó con un hilo de contacto de la catenaria que se había roto previamente y quedaba colgando en el gálibo de la vía. La estructura aislante del techo de la cabina de conducción de la locomotora contactó con la catenaria bajo tensión, produciéndose un arco eléctrico con gran efecto sonoro y lumínico que fundió el poste central de aluminio del parabrisas. El material fundido salpicó al maquinista, causándole ardor en la cabeza y el brazo. La avería de la catenaria no fue detectada por el sistema de alimentación porque no se produjo cortocircuito a tierra.",
+ "causa_directa": "La catenaria se rompió entre los tramos 1381–1382 y el hilo desprendido quedó colgando en el gálibo de la vía. La cabina de conducción de la locomotora, fabricada con material eléctricamente aislante, colisionó con la catenaria rota, provocando un arco de cortocircuito a través del poste central de aluminio del parabrisas que fundió dicho material y lo salpicó sobre el maquinista.",
+ "causas_sistemicas": "La rotura de la catenaria no fue detectada porque el sistema de alimentación eléctrica no es capaz de detectarla en ausencia de cortocircuito a tierra.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-01",
+ "titulo_erail": "Trains collision with an obstacle, 01-01-18, Gyor (Hungary)",
+ "ubicacion_erail": "Gyor",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6820845,
+ "lng": 17.6348269,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Győr",
+ "estacion": "Győr"
+}

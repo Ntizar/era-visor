@@ -1,0 +1,48 @@
+{
+ "id": "gb-md-uk-14-06-2017-r082017-170503-dock-lane",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2016/UK 14.06.2017 R082017_170503_Dock_Lane.md",
+ "modelo": "qwen4-max",
+ "expediente": "08/2017",
+ "titulo": "Casi accidente entre un tren y un usuario del paso a nivel de Dock Lane, Melton, Suffolk",
+ "fecha_suceso": "2016-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Melton",
+  "provincia": "Suffolk",
+  "pk": null,
+  "linea": "East Suffolk (Woodbridge–Melton)",
+  "texto": "Paso a nivel gestionado por los usuarios con teléfono de Dock Lane, en el extremo este de Dock Lane, Melton; punto milla 80 eslabón 6 (medido desde London Liverpool Street), en vía única entre Woodbridge y Melton, unos 280 m al suroeste de la estación de Melton"
+ },
+ "entidades": [
+  "Network Rail",
+  "Abellio Greater Anglia"
+ ],
+ "resumen": "El 14 de junio de 2016, sobre las 13:25 horas, el tren 2D81 (servicio de las 12:07 de Lowestoft a Ipswich) pasó por el paso a nivel gestionado por los usuarios de Dock Lane, en Melton (Suffolk), mientras el pasajero de un automóvil abría las barreras para cruzar. El conductor había llamado por el teléfono del paso a nivel y el operador de la estación de enclavamiento de Saxmundham le había concedido permiso para cruzar, pese a conocer la proximidad del tren, que acababa de salir de la estación de Melton y circulaba a entre 48 y 56 km/h. El operador advirtió su error inmediatamente después de la llamada. No se produjo colisión ni hubo heridos o daños, y el tren no redujo la velocidad ni se detuvo.",
+ "causa_directa": "El operador de la estación de enclavamiento de Saxmundham concedió permiso de cruce al automóvil sin utilizar la información de la que disponía sobre la proximidad del tren al paso a nivel; posiblemente dio una respuesta automática debido al carácter rutinario de la llamada y a la fatiga mental derivada de mantener la conciencia de la posición de los trenes con información limitada.",
+ "causas_sistemicas": "Elevada carga de trabajo del operador de señalización de Saxmundham por el gran número de llamadas telefónicas de pasos a nivel gestionados por usuarios, con una probabilidad alta de que acabara cometiendo un error; información limitada sobre la ubicación de los trenes en tramos largos de vía; falta de iniciativa del operador para verificar la información durante la llamada; procesos de evaluación de riesgos de los pasos a nivel que no consideraban adecuadamente el error humano del operador de señalización ni criterios claros para evaluar o reevaluar su carga de trabajo.",
+ "recomendaciones": [
+  "Network Rail: revisar sus procesos de gestión de riesgos para tener en cuenta el riesgo de error de los operadores de señalización al controlar pasos a nivel con teléfono, considerando la probabilidad de error y el número de decisiones de cruce, e identificar claramente quién es responsable de evaluar ese riesgo.",
+  "Network Rail: reevaluar los riesgos asociados a la carga de trabajo del operador de señalización de Saxmundham con todas las herramientas disponibles, considerando la complejidad de las tareas, el número de llamadas de pasos a nivel y medidas para reducirlo, con un plan de mejoras con plazos.",
+  "Network Rail: identificar otros puestos de señalización y ubicaciones con alto volumen de llamadas de pasos a nivel telefónicos, reevaluar los riesgos de su carga de trabajo y elaborar planes priorizados y con plazos para las mejoras necesarias.",
+  "Network Rail: definir criterios para cuándo evaluar o reevaluar la carga de trabajo de los operadores de señalización (mejoras del puesto, cambios de equipo o de uso, tasas de incidentes, preocupaciones detectadas, evaluación periódica) e implantar procesos para asegurar su cumplimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB identificó además puntos de aprendizaje: tomar la iniciativa y verificar la información en las llamadas de los usuarios, considerar el comando «stop all trains» del GSM-R para detener trenes en emergencia, y notificar todos los casi accidentes y errores operativos. Network Rail tenía planes de cierre de pasos a nivel gestionados por usuarios en la zona de Woodbridge y una estrategia nacional para cerrar o mitigar todos los UWC-T antes de 2025.",
+ "fecha": "2016-06-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.1043512,
+ "lng": 1.3381527,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Melton",
+ "estacion": "Melton"
+}

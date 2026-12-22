@@ -1,0 +1,49 @@
+{
+ "id": "hu-4816",
+ "pais": "HU",
+ "erail_id": "HU-4816",
+ "md_es": "md-es/HU/2015/HU 29.05.2015 2015_0516_5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0516-5",
+ "titulo": "Rotura de pantógrafos por catenaria desprendida en la estación de Szajol (Hungría), trenes 45415-2 y 346-1",
+ "fecha_suceso": "2015-05-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Szajol",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Szajol, unos 100 m tras el paso a nivel SR3 en el lado terminal de la estación"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "RCH Zrt."
+ ],
+ "resumen": "El 29 de mayo de 2015, en la estación de Szajol (Hungría), se produjo la rotura del pantógrafo de dos trenes tras chocar contra una catenaria desprendida. El tren de mercancías 45415-2 (operado por RCH Zrt.) atravesó la estación por inercia y dañó su pantógrafo al pasar bajo la línea aérea desprendida. Aproximadamente 35 minutos después, el tren internacional de pasajeros 346-1 (operado por MÁV-START Zrt.) también entró en la estación y sufrió la misma rotura de pantógrafo. No hubo lesiones personales, pero sí daños materiales tanto en los vehículos como en la infraestructura.",
+ "causa_directa": "La rotura del hilo de sostén del hilo de contacto superior provocó un cortocircuito permanente y la catenaria quedó desprendida sobresaliendo en el gálibo. Los trenes fueron introducidos en la estación sin que se determinara el lugar ni la causa del cortocircuito, por lo que no se detectaron los elementos de infraestructura que ponían en peligro la circulación.",
+ "causas_sistemicas": "El agente de servicio de tráfico no prohibió la circulación de trenes al detectar el cortocircuito porque no sospechaba una rotura de catenaria. El gestor eléctrico no cumplió las disposiciones de la instrucción E.101 que exigían examinar el estado de la catenaria y no enviar trenes al tramo afectado hasta evaluar la situación. Las normas sobre catenaria están recogidas en una instrucción separada de las normas de explotación general (F.2), pese a la similitud de procedimientos, lo que puede dificultar su aplicación correcta. Se había producido un suceso similar en la estación de Herceghalom en 2013 en circunstancias prácticamente idénticas, lo que indica una deficiencia sistémica no corregida.",
+ "recomendaciones": [
+  "El personal de explotación debe observar la catenaria ante anomalías y notificarlas sin dilación (instrucción E101).",
+  "En el lugar del suceso y su entorno debe examinarse el estado de la catenaria.",
+  "Hasta la evaluación de la situación y, en su caso, hasta el final del examen, no se debe enviar ningún tren al tramo de línea afectado.",
+  "Cualquier avería o daño en las puestas a tierra de protección contra contactos debe notificarse inmediatamente al director de explotación eléctrica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-29",
+ "titulo_erail": "Trains collision with an obstacle, 29-05-15, Szajol (Hungary)",
+ "ubicacion_erail": "Szajol",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1703699,
+ "lng": 20.2951966,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szajol",
+ "estacion": "Szajol"
+}

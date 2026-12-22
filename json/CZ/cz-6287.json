@@ -1,0 +1,43 @@
+{
+ "id": "cz-6287",
+ "pais": "CZ",
+ "erail_id": "CZ-6287",
+ "md_es": "md-es/CZ/2020/CZ_6287-210113_Most_nove_nadrazi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1872/2020/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Mn 86658 en la estación Most nové nádraží (República Checa)",
+ "fecha_suceso": "2020-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Most nové nádraží",
+  "provincia": null,
+  "pk": "2,251",
+  "linea": "Třebušice – Most nové nádraží",
+  "texto": "Desvío n.º 32 en el pk 2,251, vía férrea de categoría nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 25 de junio de 2020 a las 1:20 h, el tren de mercancías Mn 86658 descarriló en el desvío n.º 32 de la estación Most nové nádraží (República Checa). El maniobrador retiró solo uno de los dos topes de cobertura (dispositivos de inmovilización) antes de acoplar la locomotora a la composición, olvidando retirar el tope de la banda de carril izquierda. Al poner en movimiento el tren, el tope no retirado provocó el descarrilamiento. No hubo daños personales; el daño material total fue de 904 295 CZK.",
+ "causa_directa": "No retirada del dispositivo de inmovilización del material rodante frente al desplazamiento no controlado —el tope de riel— antes de poner en movimiento los vehículos ferroviarios del tren Mn 86658.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-25",
+ "titulo_erail": "Train derailment, 25-06-20, Most nové nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "Most nové nádraÅ¾í station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.541649,
+ "lng": 13.6213789,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Most nové nádraží",
+ "estacion": "Most nové nádraží"
+}

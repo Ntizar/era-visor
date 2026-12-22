@@ -1,0 +1,52 @@
+{
+ "id": "at-1116",
+ "pais": "AT",
+ "erail_id": "AT-1116",
+ "md_es": "md-es/AT/2010/UB_2010-01-29_Entgleisung_Z_55201_Wampersdorf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.181-II/BAV/UUB/SCH/2010",
+ "titulo": "Descarrilamiento del tren 55201 entre las estaciones Bf Mitterndorf-Moosbrunn y Bf Wampersdorf (Austria)",
+ "fecha_suceso": "2010-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Wampersdorf",
+  "provincia": null,
+  "pk": "0,615",
+  "linea": "Línea 11901",
+  "texto": "Entre la estación Bf Mitterndorf-Moosbrunn y la estación Bf Wampersdorf, zona km 0,612-0,615"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen",
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 29 de enero de 2010, el tren de mercancías Z 55201 descarriló a aproximadamente 100 km/h en la línea 11901 entre las estaciones Bf Mitterndorf-Moosbrunn y Bf Wampersdorf. El descarrilamiento se debió a la superación de las características de calidad de la altura longitudinal de la vía, que no fue detectada por el personal de mantenimiento. También se considera que el estado de acoplamiento posiblemente no conforme a la normativa pudo ser una causa concurrente.",
+ "causa_directa": "Superación de las características de calidad de la altura longitudinal de la vía. El personal del servicio de mantenimiento no pudo detectar las superaciones de dichas características de calidad.",
+ "causas_sistemicas": "No se detectaron las superaciones de los parámetros de calidad de la geometría longitudinal de la vía durante las inspecciones de mantenimiento. El estado de acoplamiento posiblemente no conforme a la normativa (acoplamiento suelto) permitió movimientos verticales amplios entre vagones sin amortiguación.",
+ "recomendaciones": [
+  "A 21/2011 - Garantizar que durante la formación del tren se establezca un estado de acoplamiento conforme a la normativa. Dirigida a: RU (ÖBB-Rail Cargo Austria AG).",
+  "A 22/2011 - Revisar si las disposiciones sobre acoplamiento en la DV V3 § 16 apartado 4 deben definirse con mayor precisión respecto al número de vueltas completas del husillo tras tocar los topes en vía recta. Dirigida a: IM (ÖBB-Infrastruktur AG).",
+  "A 23/2011 - Revisión del DB IS 2 Parte 1 punto 3.1.3 sobre desviación estándar de la altura longitudinal promediada sobre 100 m, valores para ES y SES. Dirigida a: IM (ÖBB-Infrastruktur AG).",
+  "A 24/2011 - Transmisión de una tabla de defectos de geometría de vía a la autoridad ferroviaria competente, incluyendo tramos con superaciones y medidas previstas. Dirigida a: IM (ÖBB-Infrastruktur AG).",
+  "A 25/2011 - Garantizar que para todos los rangos de velocidad se establezcan SES para la torsión de 3 m y para la posición relativa de altura conforme al DB IS 2 Parte 1. Dirigida a: IM (ÖBB-Infrastruktur AG).",
+  "A 26/2011 - Revisar si los reglamentos necesarios para el mantenimiento de la infraestructura deben ser aprobados por la autoridad ferroviaria. Dirigida a: BMVIT."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-01-29",
+ "titulo_erail": "Train derailment, 2010-01-29, ÖBB-Strecke 11901 von Bf Gramatneusiedl nach Bf Wampersdorf, zwischen Bf Mitterndorf-Moosbrunn und Bf Wampersdorf. // ÖBB-Line 11901 from station Gramatneusiedl to station Wampersdorf, between station Mitterndorf-Moosbrunn and station Wampersdorf. (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 11901 von Bf Gramatneusiedl nach Bf Wampersdorf, zwischen Bf Mitterndorf-Moosbrunn und Bf Wampersdorf. // ÖBB-Line 11901 from station Gramatneusiedl to station Wampersdorf, between station Mitterndorf-Moosbrunn and station Wampersdorf.",
+ "n_recomendaciones_erail": 12,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9315309,
+ "lng": 16.4173097,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wampersdorf",
+ "estacion": "Wampersdorf"
+}

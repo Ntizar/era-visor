@@ -1,0 +1,47 @@
+{
+ "id": "cz-2145",
+ "pais": "CZ",
+ "erail_id": "CZ-2145",
+ "md_es": "md-es/CZ/2013/ZZ_Tabor_Chotoviny_24032013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-888/2013/DI",
+ "titulo": "Descarrilamiento de un vehículo ferroviario por un bogie del tren R 1540 entre las estaciones de Tábor y Chotoviny",
+ "fecha_suceso": "2013-03-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tábor",
+  "provincia": null,
+  "pk": "87,663",
+  "linea": "České Budějovice – Benešov u Prahy",
+  "texto": "Vía nacional entre las estaciones de Tábor y Chotoviny, pk 87,663"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 24 de marzo de 2013, durante la circulación del tren regional R 1540 entre las estaciones de Tábor y Chotoviny, descarriló el segundo eje del primer bogie del vehículo TDV CZ-ČD 51 54 21 70 029-2 serie Bmee en el pk 87,663. El tren recorrió 1.609 m en estado de descarrilamiento hasta detenerse con freno de emergencia, accionado por una pasajera que iba sentada sobre el compartimento del bogie descarrilado. La causa fue la rotura del soporte inferior del portamuelles de la suspensión secundaria del bogie GP 200S. No hubo heridos; los daños totales ascendieron a 510.000 Kč.",
+ "causa_directa": "Rotura del soporte inferior de la suspensión secundaria del bogie TDV CZ-ČD 51 54 21 70 029-2 serie Bmee (bogie GP 200S).",
+ "causas_sistemicas": "La rotura completa del anclaje inferior del soporte de muelles de la suspensión secundaria del bogie GP 200S, junto con la superación en múltiples ocasiones del kilometraje recomendado para la presentación del coche a la reparación periódica de ajuste (recorrido real de 916.282 km frente al recomendado de 250.000 km), lo que impidió la realización de la inspección endoscópica del bogie. La norma interna ČD V 25 establecía únicamente un valor recomendado de kilometraje en lugar de un límite superior vinculante.",
+ "recomendaciones": [
+  "Al transportista České dráhy, a. s.: fijar en el anexo núm. 1 de la norma interna ČD V 25 un límite superior vinculante del kilometraje recorrido para la presentación de los coches a la reparación periódica de ajuste, garantizando así la realización periódica de las inspecciones de detección de defectos del bogie.",
+  "Al transportista České dráhy, a. s.: modificar la redacción del artículo 20 de la norma interna ČD V 25 en el sentido de vincular el límite superior del kilometraje recorrido a la reparación periódica de ajuste.",
+  "A la Autoridad Ferroviaria checa: adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también para los demás transportistas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-03-24",
+ "titulo_erail": "Train derailment, 24.3.2013, open line between Tabor and Chotoviny stations (Czech Republic)",
+ "ubicacion_erail": "open line between Tabor and Chotoviny stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4142206,
+ "lng": 14.6769689,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tábor",
+ "estacion": "Tábor"
+}

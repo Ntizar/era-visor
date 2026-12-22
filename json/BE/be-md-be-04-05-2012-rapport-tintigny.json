@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-04-05-2012-rapport-tintigny",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 04.05.2012 rapport_Tintigny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de dos trenes de mercancías en Tintigny (Bélgica), línea 165, el 4 de mayo de 2012",
+ "fecha_suceso": "2012-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Meix-devant-Virton",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 165",
+  "texto": "Vía B, a la salida del túnel de Lahage, entre Meix-devant-Virton y St-Vincent-Bellefontaine, dirección Antwerpen Berendrecht"
+ },
+ "entidades": [
+  "SNCB Logistics",
+  "SNCF"
+ ],
+ "resumen": "El 4 de mayo de 2012, un primer tren de mercancías (EE36282) quedó detenido a la salida del túnel de Lahage por problemas de patinaje y dificultades para subir una pendiente del 15‰ en condiciones lluviosas. El segundo tren de mercancías (EE44883) cruzó la señal B1076 en parada (permisiva) a la vista, sin saber que había un tren detenido en la sección, ya que el maquinista interpretó erróneamente que la señal estaba cerrada por un funcionamiento anómalo del paso a nivel número 20. Al salir del túnel en curva, el maquinista del segundo tren avistó la parte trasera del primer tren y no pudo evitar la colisión a unos 28 km/h. El impacto provocó el descarrilamiento del último bogie del último vagón del tren impactado y la liberación de acrilato de metilo estabilizado (mercancía peligrosa).",
+ "causa_directa": "El maquinista del tren EE44883 cruzó la señal B1076 en parada a la vista sin conocer que un tren se encontraba detenido en la sección, al no haber recibido información sobre las dificultades del tren precedente. La curvatura del túnel de Lahage impidió visualizar el obstáculo con suficiente antelación para detener el tren.",
+ "causas_sistemicas": "Fallo del principio de control que establece que las señales deben garantizar el espaciado entre trenes y prevenir la colisión por alcance. Ausencia de dispositivos tecnológicos a bordo que asistan al maquinista tras cruzar una señal permisiva cerrada. Falta de obligación de comunicación entre el centro de control de tráfico y el maquinista del tren que cruza una señal cerrada permisiva. El riesgo asociado a la situación fue subestimado: la extensión de vía visible libre no es suficientemente larga para detener el tren de forma segura en ese punto de la línea.",
+ "recomendaciones": [
+  "La Autoridad de Seguridad debería velar por que el gestor de infraestructura y la empresa ferroviaria adopten las medidas necesarias para paliar el riesgo identificado de colisión debido al alcance de un tren por otro durante una marcha a la vista tras haber cruzado una señal cerrada permisiva.",
+  "La Autoridad de Seguridad debería verificar la necesidad de extender la recomendación a las demás empresas ferroviarias.",
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria SNCB Logistics realice una auditoría de los procedimientos adoptados por sus subcontratistas y socios a fin de verificar, entre otras cosas, los procedimientos de redacción de documentos durante la formación de los trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

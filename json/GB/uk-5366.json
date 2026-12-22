@@ -1,0 +1,49 @@
+{
+ "id": "uk-5366",
+ "pais": "GB",
+ "erail_id": "UK-5366",
+ "md_es": "md-es/UK/2017/UK 01.06.2017 R072018_180521_Trenos.pd_.md",
+ "modelo": "qwen4-max",
+ "expediente": "07/2018",
+ "titulo": "Arrollamiento mortal de una peatona en el paso a nivel peatonal de Trenos, cerca de Llanharan (Gales del Sur)",
+ "fecha_suceso": "2017-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Llanharan",
+  "provincia": "Rhondda Cynon Taf, Gales del Sur",
+  "pk": "184 millas 1276 yardas",
+  "linea": "línea principal de Gales del Sur entre Cardiff y Bridgend",
+  "texto": "Paso a nivel peatonal de Trenos, cerca de Trenos Farm, entre las estaciones de Llanharan y Pencoed; vía descendente (sentido oeste hacia Bridgend), a unos 1,3 km al oeste de Llanharan"
+ },
+ "entidades": [
+  "Network Rail Wales Route",
+  "Arriva Trains Wales",
+  "Arriva UK Trains"
+ ],
+ "resumen": "Hacia las 15:50 del 1 de junio de 2017, una peatona de 87 años fue arrollada y resultó muerta por el tren 2L59 (Cheltenham Spa–Maesteg) de Arriva Trains Wales en el paso a nivel peatonal de Trenos, cerca de Llanharan. El tren circulaba por la vía descendente a unas 54 mph (87 km/h) y el maquinista hizo sonar repetidamente el silbato y aplicó el freno de emergencia, pero la peatona no se apartó. Unos 20 minutos antes, otro tren (1W66) se había detenido al ver a la peatona cruzando lentamente y su maquinista avisó por radio; el mensaje se retransmitió desde Cardiff al señalero de Port Talbot. Este, guiándose por una pantalla desactualizada que aún mostraba el paso a nivel de Llanharan (cerrado en 2007 y retirado en 2009), detuvo los trenes en señales de un paso equivocado situado a unas 0,75 millas (1,2 km) y poco después devolvió las señales a verde, por lo que el tren accidentado no fue advertido y llegó a velocidad normal.",
+ "causa_directa": "La peatona caminó hasta el paso a nivel de Trenos y entró en la trayectoria del tren 2L59 que se aproximaba, sin apartarse pese al silbato y al frenado de emergencia.",
+ "causas_sistemicas": "El tren 2L59 no recibió la advertencia (caution) prescrita, que posiblemente habría evitado el accidente; la información gráfica de la pantalla del señalero de Port Talbot estaba desactualizada y era engañosa, pues seguía mostrando el paso a nivel de Llanharan retirado en 2009, y el diseño de retirada no eliminó esas referencias del sistema de señalización; posible influencia de la fatiga por falta de sueño en la toma de decisiones del señalero; ausencia de diagramas de referencia actualizados y fácilmente accesibles en la caja de señales.",
+ "recomendaciones": [
+  "Network Rail Wales Route debe comprobar que las pantallas de visualización de los señaleros reflejen con precisión los cambios en los pasos a nivel realizados desde el diseño de las pantallas, adoptar medidas de mitigación de riesgos cuando no sea así e informar a otras Rutas del alcance de las inconsistencias encontradas.",
+  "Punto de aprendizaje: el personal con funciones críticas para la seguridad debe organizar su tiempo libre para dormir suficientemente antes del turno e informar a sus responsables si la fatiga puede impedirle desempeñar sus funciones con seguridad.",
+  "Punto de aprendizaje: los señaleros deben tener acceso fácil y estar familiarizados con información de infraestructura actualizada para responder a incidentes comunicados.",
+  "Punto de aprendizaje: los señaleros deben registrar el motivo y la ubicación de las precauciones aplicadas a los trenes (Registro de Trenes o Libro de Ocurrencias) y cuándo y por qué se retiran."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Acciones ya comunicadas: actualización del folleto de diagramas de línea de Port Talbot para eliminar el paso de Llanharan; reinstrucción a señaleros sobre fatiga; programa de formación sobre reenvío de llamadas GSM-R; instalación en Trenos de un dispositivo acústico de aviso que reproduce el sonido de la bocina al aproximarse un tren. La RAIB no investigó por qué la peatona estaba en el paso, al considerarlo competencia del tribunal forense (Inquest).",
+ "fecha": "2017-06-01",
+ "titulo_erail": "Level crossing accident, 01-06-17, Trenos Footpath Crossing (United Kingdom)",
+ "ubicacion_erail": "Trenos Footpath Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5376296,
+ "lng": -3.4416549,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Llanharan",
+ "estacion": "Llanharan"
+}

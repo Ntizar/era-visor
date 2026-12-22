@@ -1,0 +1,45 @@
+{
+ "id": "bg-10711",
+ "pais": "BG",
+ "erail_id": "BG-10711",
+ "md_es": "md-es/BG/2025/bg-10711 - final report_nib bg_ 80694 2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías DFT n.º 80694 entre Lyubenovo y Simeonovgrad (Bulgaria) el 15.08.2025",
+ "fecha_suceso": "2025-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lyubenovo",
+  "provincia": "Haskovo",
+  "pk": null,
+  "linea": "línea ferroviaria n.º 83 Nova Zagora – Simeonovgrad",
+  "texto": "Tramo entre la estación de clasificación de Lyubenovo y Simeonovgrad, pendiente descendente de 2‰"
+ },
+ "entidades": [
+  "SE NRIC (National Railway Infrastructure Company)",
+  "Bulmarket Rail Cargo EOOD"
+ ],
+ "resumen": "El 15 de agosto de 2025, el tren de mercancías DFT n.º 80694 descarriló en el tramo entre las estaciones de clasificación de Lyubenovo y Simeonovgrad, en la línea ferroviaria n.º 83. El descarrilamiento afectó a un segundo vagón que arrastró los 12 vagones cisterna restantes; 11 cisternas quedaron tumbadas lateralmente, fueron perforadas y se produjo fugas de gasóleo que en parte se incendiaron. La velocidad registrada era de 56 km/h, inferior al límite permitido de 60 km/h. Los documentos indicaban que locomotoras y vagones estaban en buen estado técnico.",
+ "causa_directa": "Defectos de alineación longitudinal (axle) y de nivel (level) antes y alrededor del punto de elevación de la vía, que provocaron deriva transversal horizontal y rebotes verticales, causando el descarrilamiento de los vagones.",
+ "causas_sistemicas": "La SE NRIC no había obtenido un permiso de puesta en servicio del subsistema «Energía» para la electrificación de la línea n.º 83 Simeonovgrad – Nova Zagora tras la finalización de las obras en 2021. Existían defectos de geometría de la vía que no cumplían los requisitos de clase C para velocidades ≤60 km/h, identificados desde mediciones de 2023 pero sin corrección. Deficiencias formativas del personal de mantenimiento de la línea y del personal de gestión de locomotoras en la operación de trenes pesados en secciones complejas.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y Bulmarket Rail Cargo EOOD deben familiarizar al personal interesado con el contenido del informe.",
+  "Recomendación 2: SE NRIC debe analizar los datos de TINSA Ltd./EM-120 y adoptar medidas para eliminar los defectos de vía (desniveles/torsión, nivelación, deformaciones verticales en juntas) que no cumplen clase C para ≤60 km/h, o realizar una revisión general completa.",
+  "Recomendación 3: SE NRIC debe obtener de la RAEA un permiso de puesta en servicio del subsistema estructural «Energía» para la electrificación de la línea n.º 83 Simeonovgrad – Nova Zagora.",
+  "Recomendación 4: SE NRIC debe impartir formación al personal directivo y operativo responsable del mantenimiento y reparación de la línea n.º 83 Simeonovgrad – Nova Zagora.",
+  "Recomendación 5: Bulmarket Rail Cargo EOOD debe impartir formación adicional al personal de gestión de locomotoras (instructores y maquinistas) sobre gestión de trenes de mercancías pesados y de larga distancia en secciones complejas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-08-15",
+ "titulo_erail": "Derailment of direct freight train 80694",
+ "ubicacion_erail": "Lyubenovo-Simeonovgrad interstation",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

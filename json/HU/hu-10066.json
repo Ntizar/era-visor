@@ -1,0 +1,43 @@
+{
+ "id": "hu-10066",
+ "pais": "HU",
+ "erail_id": "HU-10066",
+ "md_es": "md-es/HU/2021/HU-10066_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0561-5",
+ "titulo": "Paso de señal en la estación de Sárosd: tren 4018 rebasó señal de salida en «¡Alto!» el 15 de junio de 2021",
+ "fecha_suceso": "2021-06-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Sárosd",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Sárosd, señal de salida V2, desvío n.º 1"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 15 de junio de 2021 a las 22:15, tras el intercambio de pasajeros en la estación de Sárosd, el tren n.º 4018 partió y rebasó sin autorización la señal de salida V2 que indicaba «¡Alto!», accionando el desvío n.º 1 incorrectamente dispuesto para él. El sistema de control de tren detuvo el tren mediante frenado forzoso al pasar junto a la señal. El tren se detuvo a 228 metros del tren n.º 28279, que circulaba en sentido contrario y estaba detenido en el señal de entrada. No se produjeron lesiones personales.",
+ "causa_directa": "El maquinista no observó la imagen de la señal de salida (que indicaba «¡Alto!») y puso en marcha el tren con aceleración intensa tras recibir la señal «Listo para la salida» del jefe de tren, debido a que su nivel de conciencia situacional había disminuido por mantener una conversación telefónica durante la entrada en la vía.",
+ "causas_sistemicas": "El jefe de tren fue asignado al servicio desde su día de descanso, lo que le generó mayor cansancio de lo habitual, y cometió un error basado en la acción al dar la señal «Listo para la salida» pese a que la señal de salida indicaba «¡Alto!». El dispositivo de control de tren EÉVB/EVM no siempre ofrece protección cuando el tren se detiene entre la señal previa y la señal principal en «¡Alto!» y vuelve a partir, ya que la función de detención solo se activa al pasar junto al señal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-15",
+ "titulo_erail": "Spad, 15-06-2021, Sárosd, Hungary",
+ "ubicacion_erail": "Sárosd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.0395458,
+ "lng": 18.6602571,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sárosd",
+ "estacion": "Sárosd"
+}

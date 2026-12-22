@@ -1,0 +1,43 @@
+{
+ "id": "cz-2052",
+ "pais": "CZ",
+ "erail_id": "CZ-2052",
+ "md_es": "md-es/CZ/2013/ZZ_Karlovy_Vary_26022013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-602/2013/DI",
+ "titulo": "Descarrilamiento de seis vagones de mercancías del tren Pn 67613 entre Karlovy Vary-Dvory y Karlovy Vary",
+ "fecha_suceso": "2013-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Karlovy Vary",
+  "provincia": null,
+  "pk": "186,732",
+  "linea": "Kadaň-Prunéřov – Cheb",
+  "texto": "1.ª vía de circulación, tramo entre la desviación de Karlovy Vary-Dvory y la estación de Karlovy Vary"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 26 de febrero de 2013, durante la circulación del tren de mercancías Pn 67613 en la 1.ª vía entre la desviación de Karlovy Vary-Dvory y la estación de Karlovy Vary, se produjo el descarrilamiento de seis vagones de mercancías en el pk 186,732. El primer vagón descarriló en un tramo con velocidad lenta temporal (18 km/h) por deformaciones previas del terraplén; al reengancharse, provocó el descarrilamiento de otros cinco vagones consecutivos. No hubo heridos y los daños materiales ascendieron a 1 350 466 Kč.",
+ "causa_directa": "Superación de los valores límite de deformación (alabeo) de la vía en el pk 186,732, 1.ª vía de tráfico.",
+ "causas_sistemicas": "Estado deficiente a largo plazo del subsuelo: terreno inestable del terraplén en el tramo entre la estación de Karlovy Vary y la desviación de Karlovy Vary-Dvory, con deformaciones recurrentes desde 2004. Un cambio meteorológico el 23 de febrero de 2013 (temperaturas por encima del punto de congelación) pudo contribuir a un hundimiento más rápido del terraplén.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-02-26",
+ "titulo_erail": "Train derailment, 26.2.2013, open line between branch Karlovy Vary Dvory and Karlovy Vary station (Czech Republic)",
+ "ubicacion_erail": "open line between branch Karlovy Vary Dvory and Karlovy Vary station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2354942,
+ "lng": 12.8668937,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Karlovy Vary",
+ "estacion": "Karlovy Vary"
+}

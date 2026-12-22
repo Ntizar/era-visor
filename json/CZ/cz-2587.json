@@ -1,0 +1,43 @@
+{
+ "id": "cz-2587",
+ "pais": "CZ",
+ "erail_id": "CZ-2587",
+ "md_es": "md-es/CZ/2013/ZZ_Hluboka_nad_Vltavou_03082013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2375/2013/DI",
+ "titulo": "Descarrilamiento de un vagón del tren de mercancías Pn 58790 en la estación ferroviaria Hluboká nad Vltavou",
+ "fecha_suceso": "2013-08-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hluboká nad Vltavou",
+  "provincia": null,
+  "pk": "221,668",
+  "linea": null,
+  "texto": "Vía nacional, 3.ª vía de estación, aguja n.º 2, pk 221,668"
+ },
+ "entidades": [
+  "Administración de la Vía Ferroviaria de Transporte (SŽDC, s.o.)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 3 de agosto de 2013 a las 18:45 h, el tren de mercancías Pn 58790 descarriló su decimoctavo vagón (un TDV de la serie Falls n.º 81 54 6679 867-6) al entrar en la estación de Hluboká nad Vltavou a 40 km/h por el desvío n.º 2. El descarrilamiento fue provocado por la rotura total del muelle principal en la posición 1L del bogie «a» del vagón. No hubo heridos y el daño total ascendió a 204 700 Kč. La Inspección Ferroviaria determinó que el transportista ČD Cargo cumplió todas las inspecciones técnicas y de mantenimiento exigidas, pero no pudo detectar el defecto por encontrarse la rotura en zona adyacente al bastidor del bogie.",
+ "causa_directa": "Cambio de las presiones en las ruedas del eje delantero del bogie «a» del TDV de la serie Falls n.º 81 54 6679 867-6, provocado por la rotura total del muelle principal en la posición 1L de dicho bogie.",
+ "causas_sistemicas": "No se constataron causas sistémicas derivadas del marco normativo ni del sistema de garantía de la seguridad. La rotura por fatiga se encontraba en la zona del muelle adyacente al bastidor del bogie, lo que impedía su detección mediante inspección visual durante los controles ordinarios.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-03",
+ "titulo_erail": "Train derailment, 03/08/2013, Hluboka nad Vltavou station (Czech Republic)",
+ "ubicacion_erail": "Hluboka nad Vltavou station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0324904,
+ "lng": 14.4202021,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hluboká nad Vltavou",
+ "estacion": "Hluboká nad Vltavou"
+}

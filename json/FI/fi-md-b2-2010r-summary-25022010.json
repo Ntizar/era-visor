@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-b2-2010r-summary-25022010",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B2_2010R_Summary_25022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel de Tattaritie en Pori, Finlandia, entre turismo y tren",
+ "fecha_suceso": "2010-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Mäntyluoto-Pori",
+  "texto": "Paso a nivel en la intersección de Tattaritie y la línea ferroviaria Mäntyluoto-Pori, Pori"
+ },
+ "entidades": [],
+ "resumen": "El 25 de febrero de 2010 a las 12:42 se produjo un accidente fatal en el paso a nivel de Tattaritie en Pori, Finlandia. Un turismo no se detuvo en el paso a nivel y fue impactado por el lado izquierdo por un tren. El vehículo quedó encastrado en la locomotora y fue empujado 304 metros hasta que el tren se detuvo. El conductor del vehículo falleció instantáneamente y un pasajero falleció posteriormente en el hospital.",
+ "causa_directa": "El conductor del vehículo no advirtió la aproximación del tren con la suficiente antelación y ya no pudo detenerse ni evitar la colisión de otra manera.",
+ "causas_sistemicas": "El paso a nivel era conocido por el conductor, lo que reducía su vigilancia. El paso a nivel no estaba equipado con instalaciones de aviso ni con plataformas de espera adecuadas. La carretera asciende antes del paso a nivel, dificultando la detención especialmente en condiciones húmedas o resbaladizas. El vehículo tenía neumáticos de uso estival. En los 30 metros anteriores al paso a nivel había dos intersecciones con señales de ceda el paso.",
+ "recomendaciones": [
+  "Suprimir el paso a nivel de Tattari y construir una ruta alternativa a través de la zona residencial mediante un paso a nivel protegido cercano.",
+  "Desarrollar instrucciones para que, en todos los casos en los que se requiera asistencia urgente de los servicios de rescate, se realice una llamada al número de emergencias general desde el lugar del accidente, además de la notificación al control de tráfico (reiteración de la recomendación S211 de los informes B1/2005R y B1/2009R)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

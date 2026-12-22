@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c1-08r-datasummary-080208",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C1-08R-DataSummary-080208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de unidad de maniobras en el patio de vías de Turku, Heikkilä (Finlandia)",
+ "fecha_suceso": "2008-02-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Turku",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Patio de vías de Turku, Heikkilä"
+ },
+ "entidades": [
+  "Sammandriftning"
+ ],
+ "resumen": "El 8 de febrero de 2008 a las 9:53 se produjo el descarrilamiento de una unidad de maniobras compuesta por una locomotora Dv12 y 13 vagones de mercancías en el patio de vías de Turku, zona de Heikkilä. Se sustituyó un juego de ruedas del primer vagón cisterna descarrilado. La vía resultó dañada a lo largo de 70 metros. No hubo heridos ni fallecidos.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.4565639,
+ "lng": 22.2607558,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Turku",
+ "estacion": "Turku"
+}

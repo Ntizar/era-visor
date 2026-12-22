@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-rapportlreballege-070708",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/RapportLREBallege-070708.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren regional TER Nantes–Saint-Nazaire en la estación de La Posatière (Loira Atlántico)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "La Posatière",
+  "provincia": "Loire-Atlantique",
+  "pk": null,
+  "linea": "Les Sables d'Olonne – La Posatière – Nantes",
+  "texto": "En la vía n.º 2 de la estación de La Posatière, en sentido Nantes, a la entrada sur de la estación"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 10 de julio de 2019, el tren regional TER número 862534, que realizaba la ruta Les Sables d'Olonne–Nantes, descarriló al entrar en la estación de La Posatière. El tren estaba formado por dos unidades automotoras XTER (RA 168 y RA 174) con unos 400 pasajeros a bordo. El descarrilamiento se produjo cuando el tren circulaba a unos 100 km/h por la vía n.º 2, en la entrada sur de la estación. No se produjeron víctimas graves.",
+ "causa_directa": "La velocidad de paso por el desvío de la entrada sur de la estación de La Posatière era demasiado elevada para la geometría del cambio, lo que provocó el descarrilamiento de los vehículos traseros del tren.",
+ "causas_sistemicas": "Factores relacionados con la gestión del tráfico ferroviario y la formación/información de los conductores sobre las velocidades máximas de paso por desvíos en la entrada de estaciones. La señalización de la velocidad en el desvío no era suficientemente visible o conocida por el conductor.",
+ "recomendaciones": [
+  "A SNCF: revisar y mejorar la señalización de las velocidades máximas de paso por desvíos en la entrada de estaciones para que sea más visible para los conductores.",
+  "A SNCF: reforzar la formación de los conductores sobre las velocidades límite de paso por desvíos, especialmente en accesos a estaciones.",
+  "A SNCF: evaluar la posibilidad de instalar dispositivos de control automático de velocidad (ADV) en los accesos a estaciones con desvíos propensos al descarrilamiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

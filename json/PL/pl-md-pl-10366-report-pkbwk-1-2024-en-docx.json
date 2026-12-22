@@ -1,0 +1,47 @@
+{
+ "id": "pl-md-pl-10366-report-pkbwk-1-2024-en-docx",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2023/PL-10366 - Report PKBWK 1 2024_EN.docx.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 01/2024",
+ "titulo": "Colisión por impacto trasero entre trenes en la ruta Szczecin Podjuchy – Szczecin Port Centralny SPA, línea 273",
+ "fecha_suceso": "2023-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "349.520",
+  "linea": "Wrocław Główny – Szczecin Główny (línea n.º 273), tramo Szczecin Podjuchy – Szczecin Port Centralny SPA",
+  "texto": "Vía n.º 1, pk 349.520, área del gestor de infraestructura PKP PLK S.A. Planta de Línea Ferroviaria de Szczecin"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "CTL Logistics Sp. z o.o."
+ ],
+ "resumen": "El 19 de enero de 2023 a las 18:37 h, el tren LTE 785009 (locomotora sola) fue despachado desde la estación de Szczecin Podjuchy hacia Szczecin Port Centralny SPA por una ruta de vía única que estaba ocupada por el tren TME 684013, colisionando con la parte trasera de dicho tren. El señalero del punto SPA confirmó telefónicamente la llegada del tren TME 684013 sin verificar que hubiera entrado en la estación y autorizó el despacho del tren LTE 785009 con la ruta aún ocupada. La visibilidad del maquinista del tren LTE 785009 se vio reducida por la oscuridad, la geometría de la curva y las luces de una obra adyacente a la vía.",
+ "causa_directa": "El despacho del tren LTE 785009 desde Szczecin Podjuchy hacia Szczecin Port Centralny SPA por una ruta de vía única ocupada por el tren TME 684013, lo que provocó que el tren LTE 785009 impactara en la parte trasera del tren TME 684013.",
+ "causas_sistemicas": "Factores contribuyentes: confirmación telefónica no verificada de la llegada del tren; autorización de despacho con ruta ocupada; incumplimiento de plantillas de mensajes de señalización telefónica según Instrucción Ir-1; falta de contacto del señalero SPA pese a dos llamadas del maquinista; conversaciones ajenas al tráfico que redujeron la concentración del señalero; visibilidad limitada del maquinista del tren LTE 785009 por oscuridad, curva y luces de obra.",
+ "recomendaciones": [
+  "A PKP PLK S.A.: prestar especial énfasis en la formación periódica sobre el uso prescrito de los mensajes de señalización telefónica según la Instrucción Ir-1.",
+  "A PKP PLK S.A.: extender supervisión especial a señaleros y operadores de punto con menos de dos años de antigüedad.",
+  "A PKP PLK S.A.: reforzar la reproducción periódica de conversaciones grabadas en estaciones de explotación de tráfico, en particular bajo restricción vigente.",
+  "A PKP PLK S.A.: introducir supervisión permanente del uso correcto de los mensajes de señalización telefónica según plantillas de la Instrucción Ir-1.",
+  "A PKP PLK S.A.: verificar la presencia de indicadores W28 «Indicadores de canal de radio» en los lugares de cambio prescrito de canal de comunicación radio.",
+  "A transportistas ferroviarios: implementar la obligación de utilizar discos de señal Pc 5 conforme a los requisitos técnicos de la Parte II de la Instrucción Ie-102 para buena visibilidad en curvas.",
+  "A CTL Logistics Sp. z o.o.: garantizar la supervisión de la configuración correcta de la hora real en los registradores de los vehículos de tracción.",
+  "A gestores de infraestructura: procurar que contratistas de obras eliminen la visibilidad de fuentes de luz que deslumbren a los maquinistas en el área de vías activas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe de inspección del lugar del accidente fue elaborado 4 días después sin participación de representantes de los transportistas ferroviarios, lo cual el Equipo de Investigación consideró una irregularidad respecto al §8 del Reglamento del Ministro de Infraestructura de 16 de marzo de 2016.",
+ "fecha": "2023-01-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "sk-md-35-nov-z-mky-dvory-nad-itavou",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2024/35_nové zámky - dvory nad žitavou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13293/2024/SŽDD",
+ "titulo": "Colisión entre tren EC 279 y autobús en paso a nivel ferroviario en tramo Nové Zámky – Dvory nad Žitavou (Eslovaquia)",
+ "fecha_suceso": "2024-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Eslovaquia",
+  "pk": "147,088",
+  "linea": "120 A Szob (HU) – Štúrovo – Bratislava estación central, tramo interestacional Nové Zámky – Dvory nad Žitavou",
+  "texto": "Paso a nivel ferroviario activo con barrera automática, vía principal n.º 1, SP 2018, JIIC del paso a nivel"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s.",
+  "Arriva Nové Zámky, a.s."
+ ],
+ "resumen": "El 27 de junio de 2024 a las 17:03 h, el tren Expreso (EC) 279 de ZSSK colisionó con un autobús IVECO Crossway de la empresa Arriva Nové Zámky en un paso a nivel ferroviario activo situado en la vía principal n.º 1 del tramo interestacional Nové Zámky – Dvory nad Žitavou, en el pk 147,088. El accidente se produjo porque tras los trabajos de reparación de la catenaria no se volvió a conectar la dependencia de los equipos de protección de pasos a nivel (PZZ) respecto al contador de ejes, y no se adoptaron medidas de marcha lenta para la circulación del tren. Como consecuencia fallecieron 7 personas y resultaron gravemente heridas 5. La operación ferroviaria quedó interrumpida durante 602 minutos en ambas vías principales del tramo.",
+ "causa_directa": "La autorización de circulación del tren Ex (EC) 279 ZSSK a través del paso a nivel en el pk 147,088, en el cual, tras finalizar los trabajos de reparación en la catenaria, no se volvió a conectar la dependencia de los PZZ respecto al contador de ejes en la primera vía de línea, y no existía una orden escrita que dispusiera la circulación a través de los pasos a nivel mediante marcha lenta.",
+ "causas_sistemicas": "El comportamiento del equipo de seguridad por relés en la estación ŽST en caso de desconexión del PZZ de la dependencia respecto al paso del vehículo ferroviario: funciona normalmente solo hasta que la última rueda abandona el perímetro de la estación, cesando la emisión de advertencia en los PZZ sin que exista ninguna indicación sobre los PZZ desconectados.",
+ "recomendaciones": [
+  "Al gestor de infraestructura (ŽSR): integrar una alarma en los reglamentos de explotación de las estaciones ŽST para los empleados que dirigen la circulación, indicando que el equipo de seguridad por relés emite advertencia en los PZZ y cierra el paso a nivel solo hasta que la última rueda abandona el circuito de vía de la estación, cesando después la advertencia.",
+  "Al gestor de infraestructura (ŽSR): introducir el uso obligatorio de la Placa de Advertencia para la vía de línea correspondiente en caso de avería y desconexión del equipo de protección de pasos a nivel PZZ.",
+  "Al gestor de infraestructura (ŽSR): iniciar el proceso de modificación de las Normas Técnicas Eslovacas STN pertinentes (STN 34 2650 y STN P 34 2651) para integrar en los equipos PZS de categoría 2 una nueva indicación sobre el estado sin exclusión de la vía, y en los de categoría 3 la vinculación de la exclusión del PZS con las señales que protegen el paso a nivel afectado.",
+  "Al gestor de infraestructura (ŽSR): tras la modificación de las Normas Técnicas STN, realizar el cambio de los equipos PZS de las estaciones ŽST afectadas en las próximas reconstrucciones o modernizaciones, cumpliendo estrictamente los puntos 1 y 2 hasta el momento del cambio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-06-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

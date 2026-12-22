@@ -1,0 +1,37 @@
+{
+ "id": "cz-10421",
+ "pais": "CZ",
+ "erail_id": "CZ-10421",
+ "md_es": "md-es/CZ/2023/CZ-10421 - Interim_statement_Kolin_Kutna Hora.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10421",
+ "titulo": "Descarrilamiento de 2 vehículos del tren de mercancías Nex 53109 entre Kolín y Kutná Hora hl. n., km 292,067",
+ "fecha_suceso": "2023-06-08",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolín / Kutná Hora hl. n.",
+  "provincia": null,
+  "pk": "292,067",
+  "linea": "línea abierta entre Kolín y Kutná Hora hl. n.",
+  "texto": "vía 1.ª, kilómetro 292,067, vía férrea categoría nacional"
+ },
+ "entidades": [
+  "Správa železnic (gestor de infraestructura, implícito)"
+ ],
+ "resumen": "El 8 de junio de 2023 a las 19:22 h se produjo el descarrilamiento de 2 vehículos remolcados durante la circulación del tren de mercancías Nex 53109 en la vía 1.ª, en el km 292,067 de la línea entre las estaciones Kolín y Kutná Hora hl. n. La Inspección Ferroviaria Tcheca abrió la investigación el mismo día del suceso. Se han realizado inspecciones del lugar, análisis de registros, datos del velocímetro, documentación y peritajes sobre la interacción vehículo-infraestructura.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de progreso de la investigación (ID DS: vi6aigp). En curso análisis de la instrucción del gestor de infraestructura sobre limitación de velocidad para vehículos serie L y de la implementación de la TSI TAF.",
+ "fecha": "2023-06-08",
+ "titulo_erail": "Derailment of two rolling stocks of the freight train No. 53109 between Kolín and Kutná Hora hl. n. stations",
+ "ubicacion_erail": "Open line between Kolín and Kutná Hora hl. n. stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

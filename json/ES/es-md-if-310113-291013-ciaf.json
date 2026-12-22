@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-310113-291013-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_310113_291013_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2013",
+ "titulo": "Descarrilamiento del tren de mercancías 9565 entre las estaciones de Unquera y Pesués (Cantabria) por exceso de velocidad",
+ "fecha_suceso": "2013-01-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Unquera - Pesués",
+  "provincia": "Cantabria",
+  "pk": "457+381",
+  "linea": "770 Valdecilla - La Marga a Oviedo",
+  "texto": "Plena vía, curva a la izquierda de radio aprox. 110 m, cerca del paso inferior de la carretera CA-181, sentido Oviedo-Unquera"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 31 de enero de 2013 a las 15:36, el tren de mercancías 9565 de Renfe Operadora, con origen en El Berrón y destino Aritz, descarrilló entre las estaciones de Unquera y Pesués (Cantabria) en la línea de ancho métrico 770. El tren circulaba a 61 km/h cuando la velocidad máxima permitida era de 40 km/h, excediendo en un 52% la limitación permanente de velocidad. Se descarrilaron los vagones del 1º al 11º, quedando encarriladas las dos locomotoras y los tres vagones de cola. No hubo víctimas mortales ni heridos, pero sí daños en infraestructuras, carga y material rodante.",
+ "causa_directa": "Fallo humano del maquinista al circular con exceso de velocidad, yendo a 61 km/h cuando no debía exceder la velocidad máxima permitida de 40 km/h.",
+ "causas_sistemicas": "La revisión R1 obligatoria de ruedas de la plataforma Sgh 9062 no se había realizado dentro del plazo de 1,5 años indicado en el plan de mantenimiento. Existía una sobreperaltación de la curva (74 mm frente a los 57 mm previstos para 40 km/h), lo que admitiría teóricamente una velocidad máxima de unos 45 km/h.",
+ "recomendaciones": [
+  "Reiteración de la recomendación nº 1 del expediente 28/2012 dirigida a Renfe Operadora: Analizar la viabilidad de establecer un procedimiento sistemático para el seguimiento y evaluación del cumplimiento de las velocidades máximas por parte del personal de conducción.",
+  "Reiteración de la recomendación nº 2 del expediente 74/2012 dirigida a Renfe Operadora: Realizar auditoría sobre el cumplimiento de los ciclos de mantenimiento del material móvil adscrito a la Red de Ancho Métrico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

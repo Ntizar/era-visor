@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20120626-eub-ek-zp-z-8716-mit-pwk-hst-lutzmannsdorf",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20120626_eub_EK_ZP_Z_8716_mit_PWK_Hst_Lutzmannsdorf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.306-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren Z 8718 con un turismo en el paso a nivel km 35,204 de la línea Unzmarkt–Tamsweg (Austria)",
+ "fecha_suceso": "2012-06-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lutzmannsdorf",
+  "provincia": "Estiria",
+  "pk": "35,204",
+  "linea": "Unzmarkt – Tamsweg",
+  "texto": "Paso a nivel no protegido técnicamente en el pk 35,204 de la línea de vía estrecha (760 mm) Unzmarkt–Tamsweg, próximo a la parada de Lutzmannsdorf"
+ },
+ "entidades": [
+  "Steiermärkische Landesbahnen (STLB / Ferrocarriles Regionales de Estiria)"
+ ],
+ "resumen": "El 26 de junio de 2012 a las 17:55 se produjo una colisión entre el tren Z 8718 y un turismo en el paso a nivel no protegido técnicamente del pk 35,204 de la línea Unzmarkt–Tamsweg, próximo a la parada de Lutzmannsdorf. El turismo entró en el paso a nivel por delante del tren y quedó detenido sobre la vía. Como consecuencia, el coche piloto delantero del Z 8718 descarriló hacia la derecha, chocó contra el talud y volcó lateralmente. Resultaron heridos leves 13 viajeros (12 de ellos niños) y el conductor del turismo.",
+ "causa_directa": "Acción errónea humana del conductor del turismo, que entró en el paso a nivel antes de la llegada del tren Z 8718, incumpliendo las disposiciones del Reglamento de Pasos a Nivel Ferroviarios (EKVO).",
+ "causas_sistemicas": "La velocidad máxima permitida según el horario de marcha (50 km/h) había sido superada por el tren (~60 km/h). La indicación del punto kilométrico 35,2 para la parada de Lutzmannsdorf en el horario de marcha no correspondía al kilometraje real, proporcionando al maquinista un punto de referencia erróneo sobre el cambio de velocidad. Además, la señal de peligro 'Paso a nivel sin barreras' exigida por la resolución provincial no estaba instalada.",
+ "recomendaciones": [
+  "Eliminación de discrepancias en el horario oficial de marcha (Buchfahrplan) en lo relativo al kilometraje, así como la revisión y reducción de cambios bruscos de velocidad en el horario oficial de marcha. Dirigida a: Ferrocarriles Regionales de Estiria (STLB).",
+  "Verificación mediante muestreo de las velocidades máximas permitidas por parte de la empresa ferroviaria o la autoridad ferroviaria competente. Dirigida a: Ferrocarriles Regionales de Estiria (STLB) y Oficina de la Junta Provincial de Estiria.",
+  "Evaluación del paso a nivel (EK) conforme a las disposiciones del Reglamento de Pasos a Nivel Ferroviarios de 2012 (EisbKrV 2012). Dirigida a: Oficina de la Junta Provincial de Estiria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1036864,
+ "lng": 14.0755292,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lutzmannsdorf",
+ "estacion": "Lutzmannsdorf"
+}

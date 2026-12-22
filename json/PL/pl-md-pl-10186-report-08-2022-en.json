@@ -1,0 +1,49 @@
+{
+ "id": "pl-md-pl-10186-report-08-2022-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2022/PL-10186 - Report 08 2022_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 08/2022",
+ "titulo": "Colisión entre tren APM y vehículo Volkswagen Passat en paso a nivel de la estación de Kolbuszowa, línea 71",
+ "fecha_suceso": "2022-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kolbuszowa",
+  "provincia": null,
+  "pk": "46.925",
+  "linea": "71 Ocice - Rzeszów Główny",
+  "texto": "Paso a nivel de categoría C en el pk 46.925, vía n.º 1Wb, ámbito del gestor de infraestructura PKP PLK S.A. Departamento de Líneas Ferroviarias en Rzeszów"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POLREGIO S.A.",
+  "PKN ORLEN S.A."
+ ],
+ "resumen": "El 14 de enero de 2022 a las 10:48 h, un vehículo Volkswagen Passat entró en un paso a nivel de categoría C en la estación de Kolbuszowa directamente delante del tren APM n.º 32432 (RAJ 33506), pese a las señales luminosas y acústicas activadas. El tren impactó al vehículo, arrancando la puerta de la cabina y provocando una explosión por vapores inflamables transportados por un camión de reparto estacionado cerca. Tres personas murieron: dos conductor y pasajero del vehículo en el lugar, y un tercero en el hospital. La visibilidad del paso a nivel estaba obstruida por un camión de reparto que esperaba para salir a la calle Warszawska.",
+ "causa_directa": "El conductor de un vehículo Volkswagen Passat no obedeció las señales luminosas (luces rojas intermitentes) ni las señales acústicas del tren, entrando en el paso a nivel directamente delante del tren RAJ 33506 que circulaba en sentido contrario.",
+ "causas_sistemicas": "1) Se permitió que el paso a nivel funcionara a pesar del abandono de la Fase II del proyecto de reconstrucción, sin imponer restricciones al movimiento ferroviario y de carretera. 2) Falta del gestor de infraestructura de adoptar medidas correctoras y preventivas derivadas del sistema de gestión de seguridad tras el accidente de categoría B ocurrido el 04/05/2018. Las inspecciones internas no revelaron riesgos de seguridad.",
+ "recomendaciones": [
+  "PKN ORLEN S.A. designará un equipo para evaluación y valoración de riesgos en el paso a nivel y la vía n.º 101, incluyendo representantes del Gestor de Infraestructura Ferroviaria, Gestor de Carreteras, Usuario de la Vía de Servicio y organizador del transporte.",
+  "PKN ORLEN S.A., en consulta con PKP PLK S.A., actualizará el inicio de la vía de servicio de la Terminal de Combustible en Widełka en la documentación pertinente.",
+  "PKP PLK S.A. eliminará los raíles verticales sobredimensionados a lo largo de la línea n.º 71, utilizando los postes de catenaria existentes como puntos fijos.",
+  "Los operadores ferroviarios licenciados para el transporte de pasajeros equiparán los vehículos ferroviarios en zonas accesibles a los operadores con camillas de rescate u otro equipo para el traslado de personas heridas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2454136,
+ "lng": 21.7850466,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolbuszowa",
+ "estacion": "Kolbuszowa"
+}

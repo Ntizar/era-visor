@@ -1,0 +1,41 @@
+{
+ "id": "dk-10467",
+ "pais": "DK",
+ "erail_id": "DK-10467",
+ "md_es": "md-es/DK/2023/DK-10467 - 2023-452 Summary conclusion and recommendations_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-452",
+ "titulo": "Casi accidente de trabajadores de vía en Vigerslev por suspensión prematura de bloqueo de vía de corta duración",
+ "fecha_suceso": "2023-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vigerslev",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las vías 21 y 22 en Vigerslev"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Trafikstyrelsen"
+ ],
+ "resumen": "Durante un trabajo nocturno para colocar cajas transformadoras de calefacción de desvíos entre las vías 21 y 22 en Vigerslev, se utilizó un bloqueo de vía de corta duración no planificado para la vía 21. Un COSS suspendió el bloqueo antes de asegurarse de que los trabajadores hubieran cesado y estuvieran fuera de la distancia de seguridad, tras una llamada del Operador de señalización con prisa por un tren inminente. Un tren entró en la vía 21 donde tres trabajadores estaban tendiendo cables; el tren frenó de emergencia y sonó el claxon, y los trabajadores lograron apartarse a tiempo.",
+ "causa_directa": "El COSS retiró la protección y suspendió el bloqueo de vía de corta duración sin asegurarse de que el trabajo hubiera terminado y de que los trabajadores de vía estuvieran fuera de la distancia de seguridad yhubieran sido instruidos sobre la suspensión del bloqueo.",
+ "causas_sistemicas": "La planificación del trabajo era genérica y no contemplaba el bloqueo de la vía 21. El uso de bloqueos de vía de corta duración no planificados condujo a un nivel de seguridad inferior al previsto. Las intenciones originales sobre los bloqueos de vía de corta duración no estaban descritas en las normas del gestor de infraestructura. El proceso de revisión y aprobación del Gestor de Infraestructura no identificó la necesidad de una planificación más detallada. La presión de tiempo por parte del Operador de señalización impidió seguir la rutina normal del COSS.",
+ "recomendaciones": [
+  "DK-2024 R 5: AIB Denmark recomienda que Trafikstyrelsen garantice que Banedanmark introduzca medidas para que las normas sobre bloqueos de vía de corta duración incluyan los factores limitantes comunicados en 'SR information EXTRA N.º 4 de diciembre de 2011', evitando un nivel inferior de planificación y garantizando la conciencia de los empleados sobre el Sistema de Gestión de Seguridad.",
+  "DK-2024 R 6: AIB Denmark recomienda que Trafikstyrelsen garantice que Banedanmark revise las normas y directrices para los Planes de Seguridad Ferroviaria, incluida su revisión, de modo que actúen como barreras eficaces frente a los peligros pertinentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-09-06",
+ "titulo_erail": "Other, 6/9/2023,Vigerslev",
+ "ubicacion_erail": "Vigerslev",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

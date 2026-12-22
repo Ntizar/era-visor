@@ -1,0 +1,41 @@
+{
+ "id": "hu-5169",
+ "pais": "HU",
+ "erail_id": "HU-5169",
+ "md_es": "md-es/HU/2016/HU 30.08.2016 2016-0952-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0952-5",
+ "titulo": "Descarrilamiento de tranvía por rebasamiento de señal en terminal Festetics Gy. u., Budapest VIII",
+ "fecha_suceso": "2016-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Festetics Gy. u.",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Közvágóhíd – Keleti pu.",
+  "texto": "Terminal de la calle Festetics Gy., distrito VIII de Budapest, vía de tranvía embebida en el pavimento"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt."
+ ],
+ "resumen": "El 30 de agosto de 2016, un tranvía tipo TW6000 (nº 1590) de la línea Közvágóhíd – Keleti pu. entró en la terminal de Festetics Gy. u. (Budapest VIII) y rebasó sin autorización la señal principal en indicación «¡Alto!». El segundo bogie descarriló al pasar por el primer desvío, que fue maniobrado simultáneamente por el operador de tabulador mientras el vehículo ya transitaba por él. La atención del conductor fue distraída por un grito proveniente del pasillo de pasajeros. No hubo fallecidos ni heridos graves; la vía estuvo excluida del servicio durante 188 minutos.",
+ "causa_directa": "El conductor no observó la señal «¡Alto!» de la señal principal porque su atención fue distraída por un grito desde el pasillo de pasajeros. Simultáneamente, el operador de tabulador maniobró el desvío bajo el vehículo, ya que la señalización indicaba erróneamente que el desvío estaba libre.",
+ "causas_sistemicas": "La falta de práctica del conductor (2 semanas en servicio autónomo), el agotamiento derivado del sistema de turnos, el estrés psicológico-existencial actual, la ausencia de un programa unificado del empleador para gestionar eventos en el pasillo de pasajeros, el diseño defectuoso de la señalización (detector de pantógrafo situado demasiado cerca de la señal, lo que permitía la maniobra del desvío cuando el vehículo ya estaba sobre él), y la configuración general del sistema de señalización que no favorece la observación consciente de las señales.",
+ "recomendaciones": [
+  "BKV Zrt.: impartir formación extraordinaria al personal afectado en relación con las particularidades de funcionamiento del aparato de señales (ya realizada).",
+  "BKV Zrt.: implantar la comprobación de ocupación del sector de agujas (prevista en plan de inversiones de 2019).",
+  "BKV Zrt.: regular que el operador debe cerciorarse mediante una mirada al espacio de que no hay movimiento de vehículos y de que el desvío está libre (medida adoptada tras el accidente)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-08-30",
+ "titulo_erail": "Train derailment, 30-08-16, Festetics u. (Hungary)",
+ "ubicacion_erail": "Festetics u.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

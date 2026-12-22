@@ -1,0 +1,48 @@
+{
+ "id": "rs-md-2023-11-17-sudar-25412-i-49028-konacan-izvestaj",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2023/2023-11-17_Sudar_25412 i 49028_Konacan_izvestaj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-01/23",
+ "titulo": "Colisión de trenes 25412 y 49028/73478 entre las estaciones de Ratkovo y Odžaci, línea 207 Novi Sad–Odžaci–Bogojevo",
+ "fecha_suceso": "2023-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Municipio de Odžaci",
+  "pk": null,
+  "linea": "Línea regional n.º 207 Novi Sad - Odžaci - Bogojevo",
+  "texto": "Entre las estaciones de Ratkovo y Odžaci, en línea abierta"
+ },
+ "entidades": [
+  "Infraestructura Ferroviaria de Serbia (IŽS) a.d.",
+  "Srbiavoz a.d.",
+  "Transagent operator d.o.o."
+ ],
+ "resumen": "El 17 de noviembre de 2023 a las 18:42 se produjo la colisión de los trenes n.º 25412 y 49028/73478 en la línea regional n.º 207 Novi Sad - Odžaci - Bogojevo, entre las estaciones de Ratkovo y Odžaci, municipio de Odžaci, República de Serbia. El accidente fue clasificado como grave por colisión de trenes. La investigación determinó que el expedidor de trenes de la estación de Ratkovo despachó el tren n.º 25412 sin haber solicitado y obtenido previamente la autorización del expedidor de trenes de la estación de Odžaci. Se identificaron deficiencias en los sistemas de señalización y telecomunicaciones obsoletos en la línea, así como inconsistencias normativas sobre los plazos de notificación de averías del vehículo tractor.",
+ "causa_directa": "El expedidor de trenes de la estación de Ratkovo despachó el tren n.º 25412 hacia la estación de Odžaci sin haber solicitado y obtenido previamente la autorización del expedidor de trenes de la estación de Odžaci, lo que provocó la colisión con el tren n.º 49028/73478.",
+ "causas_sistemicas": "Los dispositivos de señalización y telecomunicaciones en la línea 207 estaban técnicamente obsoletos, con desgaste y escasa disponibilidad de repuestos. Las estaciones de Ratkovo y Odžaci carecían de dependencia técnica forzada entre agujas y señales de entrada, y no había señales de salida vinculadas a la autorización de despacho, lo que incrementaba el riesgo derivado del factor humano. El sistema de radioenlace era de comunicaciones de conferencia limitado, aumentando la carga del personal. Existía una discrepancia normativa entre la Instrucción del gestor de infraestructura y el Reglamento de Tráfico vigente respecto al plazo de notificación de averías del vehículo tractor. Los transportistas ferroviarios no habían adoptado ni incorporado dicha instrucción en sus registros normativos.",
+ "recomendaciones": [
+  "BP_01/24 A la Dirección de Ferrocarriles: modificar y completar el Reglamento relativo a los requisitos técnicos y mantenimiento de la red de telecomunicaciones ferroviarias, definiendo los requisitos técnicos mínimos para la dotación de equipos de telecomunicaciones según velocidad, categoría de línea y volumen de tráfico.",
+  "BP_02/24 A IŽS a.d.: sustituir e integrar los elementos faltantes o excluidos por avería técnica de los equipos y sistemas de SSS en la línea regional 207 Novi Sad - Odžaci - Bogojevo.",
+  "BP_03/24 A IŽS a.d.: sustituir e integrar los equipos de telecomunicaciones faltantes o desconectados por avería técnica en la línea regional 207 Novi Sad - Odžaci - Bogojevo.",
+  "BP_04/24 A IŽS a.d.: estudiar la posibilidad de sustituir los equipos de SSS carentes de dependencia técnica forzada y los equipos de telecomunicaciones limitados por otros con mayor grado de dependencia técnica forzada y telecomunicaciones comerciales más modernas en la línea 207.",
+  "BP_05/24 A Infraestructura Ferroviaria de Serbia a.d.: constituir un Equipo para la evaluación de los elementos del factor humano en la ocurrencia de accidentes e incidentes, elaborando un modelo de elementos críticos con clasificación y ranking de prevalencia.",
+  "BP_06/24 A Infraestructura Ferroviaria de Serbia a.d.: llevar a cabo la formación profesional del personal que regula el tráfico (jefes de estación) en la línea 207 Novi Sad - Odžaci - Bogojevo conforme al Reglamento de Tráfico.",
+  "BP_07/24 A Infraestructura Ferroviaria de Serbia a.d.: armonizar el plazo de notificación por parte del maquinista sobre avería del vehículo tractor con la disposición del artículo 234 del Reglamento de Tráfico, independientemente de la categoría de línea.",
+  "BP_08/24 A Infraestructura Ferroviaria de Serbia a.d.: modificar el Manual sobre organización y funcionamiento del servicio operativo para prever disposiciones por las que las empresas transportistas ferroviarias deban estar informadas del citado manual."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-11-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

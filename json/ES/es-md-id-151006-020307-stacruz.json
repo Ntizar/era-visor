@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-151006-020307-stacruz",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-151006-020307-STACRUZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0038/2006",
+ "titulo": "Arrollamiento de peatón en la estación de Santa Cruz de Mudela (Ciudad Real), línea Alcázar de San Juan-Cádiz",
+ "fecha_suceso": "2006-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Santa Cruz de Mudela",
+  "provincia": "Ciudad Real",
+  "pk": "239,544",
+  "linea": "Alcázar de San Juan-Cádiz",
+  "texto": "Zona de desvíos de entrada a la estación, vía II, a 505 m del edificio de viajeros"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "Un varón de 80 años falleció al ser arrollado por el tren de viajeros nº 15695 (Málaga–Barcelona) mientras cruzaba las vías de la estación de Santa Cruz de Mudela, lugar donde está prohibido el tránsito de personas. El tren circulaba a 96 km/h, por debajo de los 110 km/h permitidos. El maquinista utilizó el silbato y el freno de emergencia, pero no pudo evitar el atropello. La estación carece de un cerramiento perimetral en condiciones aceptables.",
+ "causa_directa": "Tránsito no autorizado de la víctima por las vías de la estación de Santa Cruz de Mudela, lugar donde está prohibida la entrada y el tránsito de personas según el artículo 295 de la LOTT.",
+ "causas_sistemicas": "El perímetro de la estación no dispone de un cerramiento en condiciones aceptables, lo que facilita el acceso no autorizado de personas a las vías.",
+ "recomendaciones": [
+  "Recomendar al administrador de la infraestructura (ADIF) el vallado de aquellas zonas particularmente expuestas al tránsito irregular por personas no autorizadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

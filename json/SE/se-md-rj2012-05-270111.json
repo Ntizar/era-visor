@@ -1,0 +1,48 @@
+{
+ "id": "se-md-rj2012-05-270111",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2011/RJ2012_05-270111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-08/11",
+ "titulo": "Accidente con pérdida de carga del tren 9132 en la terminal de Frövi, provincia de Örebro, Suecia",
+ "fecha_suceso": "2011-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Frövi",
+  "provincia": "Örebro",
+  "pk": "501+200",
+  "linea": null,
+  "texto": "Terminal de Frövi, entre Arboga y Lindesberg, aprox. pk 501+200 en medición longitudinal"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Trafikverket"
+ ],
+ "resumen": "El 27 de enero de 2011 a las 20:42, el tren de mercancías 9132, que salía de Oxelösund con destino a Borlänge, perdió una pieza de acero de unas 23 toneladas durante el trayecto. La pieza impactó contra el cimiento de un puente de una puerta de vía en la plataforma de explotación de Frövi. El accidente se debió a una carga inadecuada en un vagón cuyo suelo no estaba limpio; la nieve y el hielo impidieron que la sujeción funcionara. Se detectó al llegar a Borlänge que uno de los vagones presentaba frenado espontáneo y se comprobó la pérdida de la pieza.",
+ "causa_directa": "Las piezas de acero estaban cargadas de manera inadecuada en un vagón cuyo suelo no estaba limpio. La nieve y el hielo entre las piezas y entre el suelo y la pieza inferior provocaron que el aseguramiento de la carga no funcionara, desplazándose la carga fuera del vagón.",
+ "causas_sistemicas": "Instrucciones de carga insuficientes y desactualizadas; personal de carga sin formación suficiente en fijación de cargas; personal inspector sin conocimientos ni competencia adecuados; falta de control suficiente del aseguramiento de la carga antes de la salida; deficiencias en el seguimiento de actividades de carga e inspección y en la gestión de desviaciones; ninguna parte implicada consideró propia la responsabilidad de verificar la carga; falta de trabajo proactivo en la gestión de riesgos por parte de la empresa.",
+ "recomendaciones": [
+  "A la Agencia de Transporte (Transportstyrelsen): en el marco de la concesión de licencias y la supervisión, centrarse en el papel y la responsabilidad de las distintas partes/contrapartes contractuales para garantizar una actividad segura conforme a la Ley Ferroviaria (RJ 2012:05 R1).",
+  "A la Agencia de Transporte: en el marco de la concesión de licencias y supervisión de empresas ferroviarias, prestar especial atención a los procedimientos de gestión de riesgos y seguimiento de la actividad, incluida la organización y gestión de normas y procedimientos (RJ 2012:05 R2).",
+  "A la Agencia de Transporte: en el marco de la revisión de licencias y auditorías, examinar las supervisiones anteriores y los puntos pendientes para garantizar que las deficiencias detectadas hayan sido subsanadas (RJ 2012:05 R3).",
+  "A la Agencia de Transporte: valorar iniciar un trabajo sobre la responsabilidad por la fijación de la carga en el ferrocarril, similar al enfoque identificado para el tráfico por carretera (RJ 2012:05 R4)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.4675863,
+ "lng": 15.3632403,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frövi",
+ "estacion": "Frövi"
+}

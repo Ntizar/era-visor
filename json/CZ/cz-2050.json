@@ -1,0 +1,43 @@
+{
+ "id": "cz-2050",
+ "pais": "CZ",
+ "erail_id": "CZ-2050",
+ "md_es": "md-es/CZ/2012/ZZ_kolin_Polabi 24.10.2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3730/2012/DI",
+ "titulo": "Descarrilamiento de vagón de mercancías durante maniobra en el apartadero ZZN Polabí, a. s. – Kolín (República Checa)",
+ "fecha_suceso": "2012-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "0,449",
+  "linea": null,
+  "texto": "Apartadero ZZN Polabí, a. s. – apartadero Kolín, vía n.º 3, pk 0,449"
+ },
+ "entidades": [
+  "Lovochemie, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 24 de octubre de 2012, durante una operación de maniobras en el apartadero ZZN Polabí, a. s. – apartadero Kolín, se descarriló el 2.º bogie trasero del vagón de mercancías n.º 31 80 082 3 195-9 Tadgs-y tras la colisión con el tope en la vía n.º 3. El suceso ocurrió sin lesiones y con daños materiales de 49 759 Kč. La causa inmediata fue la entrada de la unidad de maniobras sobre un vagón insuficientemente asegurado contra el desplazamiento. La causa fundamental fue el incumplimiento de los procedimientos tecnológicos del gestor de la vía para la realización de maniobras y el aseguramiento de los vehículos contra el desplazamiento.",
+ "causa_directa": "Entrada de la unidad de maniobras sobre un vehículo ferroviario insuficientemente sujeto contra el desplazamiento.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía (VPŘ) para la realización de maniobras y para la sujeción de los vehículos ferroviarios contra el desplazamiento. Deficiencias en la entrega-recogida mutua de DV entre gestor de vía y transportista, falta de aseguramiento del lugar del suceso y dirección de maniobras por personal no competente según el VPŘ.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-10-24",
+ "titulo_erail": "Train derailment, 24/10/2012, Kolin - ZZN Polabí a. s., siding (Czech Republic)",
+ "ubicacion_erail": "Kolin - ZZN Polabí a. s., siding",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

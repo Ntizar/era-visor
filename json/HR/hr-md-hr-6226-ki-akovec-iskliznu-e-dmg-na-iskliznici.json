@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-6226-ki-akovec-iskliznu-e-dmg-na-iskliznici",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-6226-KI Čakovec iskliznuće DMG na iskliznici.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21-20",
+ "titulo": "Descarrilamiento del tren de pasajeros n.º 3300 en la estación de Čakovec, Croacia, el 20.03.2020",
+ "fecha_suceso": "2020-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Čakovec",
+  "provincia": null,
+  "pk": "060+983",
+  "linea": "M501 (Varaždin–Kotoriba)",
+  "texto": "Derivación I-3 al inicio de la vía 21 (ciega), detrás del desvío n.º 18, en el trayecto Varaždin-Kotoriba"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ Passenger Transport"
+ ],
+ "resumen": "El 20 de marzo de 2020, el tren de pasajeros n.º 3300 descarriló en la estación de Čakovec durante la salida desde la vía 1 hacia Kotoriba. El despachador interno, externo y el conmutador del bloque II pasaron por alto que el tren había sido recibido en la vía 1 (no en la vía 2 reglamentaria, que estaba ocupada) y establecieron la ruta de salida desde la vía 2. El maquinista no verificó la posición correcta del desvío antes de la salida. El remolque DMG 4 121 028 descarriló en el descarrilador I-3 a las 07:08 h. No hubo víctimas mortales ni heridos; los daños materiales fueron menores.",
+ "causa_directa": "El tren pasó por el conmutador n.º 18 establecido para la circulación «en línea recta» en lugar de «para el desvío», descarrilando el remolque DMG 4 121 028 en el descarrilador identificado como I-3 en la vía 21 (ciega).",
+ "causas_sistemicas": "No cumplimiento de los procesos de trabajo prescritos por el despachador de trenes interno, el despachador de trenes externo, el conmutador del bloque II y el maquinista. Salida del tren desde una vía no prescrita según el Reglamento de la Estación. Deficiente intercambio de información entre los despachadores interno y externo y entre el despachador interno y el conmutador del bloque II.",
+ "recomendaciones": [
+  "AIN/06 SR 01/2021: Los transportistas ferroviarios deberían prestar mayor atención durante la formación regular del personal técnico a los procedimientos prescritos durante la salida y el paso de los trenes en las estaciones y entre estaciones. (Destinatario: Agencia de Seguridad del Tráfico Ferroviario)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-03-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3843802,
+ "lng": 16.4204929,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čakovec",
+ "estacion": "Čakovec"
+}

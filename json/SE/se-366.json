@@ -1,0 +1,44 @@
+{
+ "id": "se-366",
+ "pais": "SE",
+ "erail_id": "SE-366",
+ "md_es": "md-es/SE/2007/Report-extract_19102007-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2008:02",
+ "titulo": "Cuasi-colisión entre los trenes 67373 y 3743 en el tramo Stenungsund–Ytterby (Suecia)",
+ "fecha_suceso": "2007-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Stenungsund–Ytterby",
+  "texto": "Tramo de línea sin sistema de bloqueo automático, con sistema de bloqueo telefónico («tambana»)"
+ },
+ "entidades": [
+  "Administración Ferroviaria Sueca",
+  "Agencia Sueca de Transporte"
+ ],
+ "resumen": "El 19 de octubre de 2007 se produjo una cuasi-colisión entre los trenes 67373 y 3743 en el tramo Stenungsund–Ytterby, una línea sin sistema de bloqueo automático que opera con bloqueo telefónico. El regulador de circulación en Stenungsund puso la señal de salida en «vía libre» para el tren 3743 sin haber obtenido la autorización de paso, mientras el tren 67373 ya se encontraba en el tramo. La investigación concluye que barreras técnicas podrían haber prevenido el incidente y que no se han introducido nuevas medidas de seguridad en estos tramos.",
+ "causa_directa": "El regulador de circulación en Stenungsund puso la señal de salida en «vía libre» para el tren 3743 sin haber recibido la «señal de liberación» ni la autorización de paso para dicho tren, mientras el tren 67373 estaba ya en el tramo.",
+ "causas_sistemicas": "La Agencia Sueca de Transporte no hizo un seguimiento suficiente de cómo la Administración Ferroviaria Sueca identificaba e introducía barreras adecuadas en el sistema de notificación de trenes. No se han introducido nuevas barreras en los tramos sin bloqueo automático y las mejoras previstas (control centralizado de tráfico o ERTMS) se han pospuesto indefinidamente, sin evaluaciones ni análisis de riesgos documentados.",
+ "recomendaciones": [
+  "A la Agencia Sueca de Transporte: garantizar que la Administración Ferroviaria Sueca adopte medidas para que los reguladores de circulación dispongan de los requisitos necesarios para obtener fácilmente los números de teléfono correctos para contactar con los conductores (RJ 2008:2 R1).",
+  "A la Agencia Sueca de Transporte: garantizar que la Administración Ferroviaria Sueca adopte medidas para que el sistema de seguimiento individual tenga en cuenta las variaciones que surgen en los turnos de servicio (RJ 2008:2 R2).",
+  "A la Administración Ferroviaria Sueca (previa RJ 2004:2 R1): desarrollar con carácter urgente un sistema de bloqueo automático o un sistema de seguridad basado en ERTMS en las líneas de notificación de trenes con tráfico intenso.",
+  "A la Administración Ferroviaria Sueca (previa RJ 2004:2 R2): identificar e introducir barreras más eficaces en el sistema de notificación de trenes.",
+  "A la Administración Ferroviaria Sueca (previa RJ 2004:2 R6): crear sistemas de seguimiento eficaces para detectar deficiencias y desviaciones sistemáticas, por ejemplo en el cumplimiento de normas y prácticas locales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones repiten en gran medida las presentadas previamente en el informe RJ 2004:2, que no han dado lugar a cambios importantes.",
+ "fecha": "2007-10-19",
+ "titulo_erail": "Trains collision near miss, 2007-10-19, Open line between Gothenburg and Uddevalla (Sweden)",
+ "ubicacion_erail": "Open line between Gothenburg and Uddevalla",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "de-md-de-3694-ub-herne",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/DE-3694 - UB_Herne.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-06/003-3323",
+ "titulo": "Descarrilamiento de dos bogies del tren de cercanías S 30294 en la aguja DKW 77 de la estación Herne (Alemania)",
+ "fecha_suceso": "2014-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Herne",
+  "provincia": null,
+  "pk": "99,0",
+  "linea": "Köln-Deutz (vía de largo recorrido) – Hamm Pbf vía principal (número de línea 2650)",
+  "texto": "DKW 77 c/d del Bf Herne, aproximadamente en el km 99,0 de la línea, vía de aguja derecha"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 5 de junio de 2014, hacia las 19:20 h, el tren de cercanías S 30294 de DB Regio AG, en trayecto Dortmund Hbf–Recklinghausen Hbf, descarriló con dos bogies al entrar en la vía 7 de la estación Herne, en la aguja de cruzamiento doble DKW 77. La causa fue la pérdida de la posición final de la aguja exterior derecha, que no fue detectada por el sistema de señalización. A bordo viajaban unos 60 pasajeros sin fallecidos ni heridos; los daños materiales se estimaron en unos 570.000 €.",
+ "causa_directa": "Pérdida de la posición final de la aguja exterior derecha de la DKW 77 c/d, con rotura de la barra de acoplamiento entre las agujas de vía derecha exterior e interior. El accionamiento presentaba huellas de elevado desgaste y fuerte suciedad, y los ganchos de bloqueo indicaban erróneamente una posición final asegurada.",
+ "causas_sistemicas": "Mantenimiento gravemente deficiente e inspecciones insuficientes de la instalación. Plazos de inspección y mantenimiento fijados de forma muy generosa, con aplazamientos documentados de trabajos necesarios. Uso de piezas no conformes con las especificaciones del fabricante (arandelas de 2 mm en palancas de bloqueo, ausencia de discos de compensación), lo que provocó carga unilateral y envejecimiento prematuro de los componentes. Deficiencia en la documentación y verificación de inspecciones previas, con cierre de reparaciones datado cinco días después del suceso.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emitieron recomendaciones de seguridad. DB Netz AG ordenó inspecciones especiales de todas las agujas inspeccionadas por el equipo afectado y de todos los DKW de tipo idéntico en todo el país antes de finales de noviembre de 2014, pero no consta documentación de la realización y resultados.",
+ "fecha": "2014-06-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5445088,
+ "lng": 7.2187328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Herne Bahnhof",
+ "estacion": "Herne Bahnhof"
+}

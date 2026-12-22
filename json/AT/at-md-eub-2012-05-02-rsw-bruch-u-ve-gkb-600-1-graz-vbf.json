@@ -1,0 +1,45 @@
+{
+ "id": "at-md-eub-2012-05-02-rsw-bruch-u-ve-gkb-600-1-graz-vbf",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_2012_05_02_RSW_Bruch_u._VE_GKB_600.1_Graz_Vbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.312-IV/BAV/UUB/SCH/2012",
+ "titulo": "Rotura de una rueda motriz en el TFZ GKB DH 600.1 y descarrilamiento de maniobras en Bft Graz Vbf",
+ "fecha_suceso": "2012-05-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bft Graz Vbf",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso de la vía 114 a la vía 118 durante maniobras"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "Graz-Köflacher Bahn und Busbetrieb GmbH",
+  "ÖBB-Technische Services GmbH"
+ ],
+ "resumen": "Durante maniobras en Bft Graz Vbf el 2 de mayo de 2012, al pasar el tren Z 71358 de la vía 114 a la vía 118, se produjo la rotura del eje motriz (eje 3) del vehículo de tracción DH 600.1 (92 81 2600 001-9), con el consiguiente descarrilamiento. Tras el reenganche, al intentar remolcar el vehículo en dirección Bf Graz Köflacherbf, se produjo un nuevo descarrilamiento, destruyéndose además el imán PZB de la señal intermedia E118.",
+ "causa_directa": "La rotura de un eje de rueda con taladro longitudinal del eje 3 del Tfz 92 81 2600 001-9. El eje procedía del parque antiguo de la JŽ y fue instalado en el Tfz en 1995. La grieta no fue detectada en el ensayo por ultrasonidos realizado el 18 de octubre de 2011 debido al eco de forma en el área de mayor variación de diámetro del eje.",
+ "causas_sistemicas": "El eje de rueda tenía décadas de servicio previo en ferrocarriles yugoslavos (JŽ). Los métodos de inspección por ultrasonidos en estado instalado no fueron capaces de detectar la grieta en zonas con variación de diámetro. No se establecieron diámetros mínimos admisibles para los ejes tras reparación.",
+ "recomendaciones": [
+  "Comprobar si la inspección de grietas de los ejes de rueda mediante ultrasonidos en zonas con eco de forma debe complementarse con un ensayo por polvos magnéticos en el eje desmontado. (Dirigida a: VK GKB)",
+  "En el certificado de recepción de ensayo del ensayo por ultrasonidos de los ejes de rueda deberían indicarse las zonas que no fueron evaluadas debido a ecos de forma. (Dirigida a: Oficina Técnica de Ensayos de Materiales)",
+  "Para el mantenimiento de los ejes deberían establecerse los diámetros mínimos admisibles de los ejes de rueda tras una reparación del eje de rueda. (Dirigida a: VK GKB)",
+  "Comprobar si para los ejes de los Tfz, de forma análoga a los vagones de mercancías, deberían aplicarse los requisitos del European Wheelset Traceability y del European Visible Inspection Catalogue. (Dirigida a: VK GKB)",
+  "Para la circulación en la red del IM ÖBB debería existir para el Tfz una autorización correspondiente o el Tfz debería circular como envío excepcional. (Dirigida a: IM ÖBB, VK GKB)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-10177",
+ "pais": "HU",
+ "erail_id": "HU-10177",
+ "md_es": "md-es/HU/2022/HU-10177 - 2022-0049-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0049-5",
+ "titulo": "Tren desbocado entre Hidasnémeti y Zsujta mh. (Hungría), 10 de enero de 2022",
+ "fecha_suceso": "2022-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hidasnémeti",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hidasnémeti – Zsujta mh.",
+  "texto": "Tramo entre las estaciones de Hidasnémeti y Zsujta mh., Hungría; separación de vehículos en la estación de Bárca (Eslovaquia)"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 10 de enero de 2022, el tren de mercancías nº 47920 que partía hacia Eslovaquia a través de Hidasnémeti se desprendió en la estación de Bárca (Eslovaquia) durante la inspección perimetral y retrocedió hacia Hungría como tren desbocado. El personal eslovaco no pudo informar a tiempo a la gestión de tráfico húngara debido a barreras lingüísticas. La gestión del tráfico en Hungría solo pudo actuar basándose en conjeturas y el proceso fue deficiente. El tren se detuvo finalmente en la vía abierta antes de Zsujta gracias al terreno, pero esto se comunicó 34 minutos después. La causa raíz de la separación fue que la prueba de frenos previa a la salida no se realizó profesionalmente por falta de personal, y la válvula de freno de la locomotora quedó en posición de marcha.",
+ "causa_directa": "La válvula de freno de la locomotora diésel al final del tren permaneció en posición de «marcha», lo que provocó que durante la inspección perimetral en Bárca el freno principal se presurizara y el freno de aire se liberara. Además, la prueba de frenos previa a la salida en Hidasnémeti no fue profesional y el tren no se aseguró contra el desbocamiento durante la inspección perimetral.",
+ "causas_sistemicas": "El gestor de infraestructura no garantizó que se designara un gestor de tráfico con competencias lingüísticas necesarias para la gestión del tráfico transfronterizo, conforme al contrato local vigente. La empresa ferroviaria no proporcionó el personal necesario para realizar correctamente la prueba de frenos.",
+ "recomendaciones": [
+  "BA2022-0049-5-01: El TSB recomienda a MÁV Zrt. que revise el cumplimiento de las competencias del personal previstas en su sistema de gestión de la seguridad para garantizar que las competencias lingüísticas del personal y la lengua aplicable en los contratos de tránsito fronterizo sean coherentes. Destinatario: División de la Autoridad Ferroviaria, Ministerio de Tecnología e Industria.",
+  "BA2022-0049-5-02: El TSB recomienda a MÁV Zrt. que garantice que la grabación de audio del equipo de comunicación (incluidos los teléfonos móviles de servicio) utilizado en la estación de Hidasnémeti se implemente correctamente, incluido el acceso al material de voz. La División de la Autoridad Ferroviaria, TIM, debería obligar al gestor de infraestructura a proporcionar servicios de grabación de voz adecuados cuando sea necesario. Destinatario: División de la Autoridad Ferroviaria, Ministerio de Tecnología e Industria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-01-10",
+ "titulo_erail": "Runaway, 10/1/2022, Hidasnémeti",
+ "ubicacion_erail": "Hidasnémeti",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.5088735,
+ "lng": 21.2301362,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hidasnémeti",
+ "estacion": "Hidasnémeti"
+}

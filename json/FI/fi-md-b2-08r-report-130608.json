@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-b2-08r-report-130608",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B2_08R_Report-130608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B2/2008R",
+ "titulo": "Colisión de tranvías en Mäkelänkatu, Helsinki, 13.6.2008",
+ "fecha_suceso": "2008-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mäkelänrinne",
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Parada de tranvía de Mäkelänrinne n.º 0269, Mäkelänkatu 45, Helsinki"
+ },
+ "entidades": [
+  "HKL (Helsinki City Transport)"
+ ],
+ "resumen": "El 13 de junio de 2008 a las 13:50, un tranvía de la línea 1 chocó contra la parte trasera de un tranvía de la línea 7B en la parada de Mäkelänrinne, en Mäkelänkatu, Helsinki. Dos pasajeros resultaron heridos de gravedad, el conductor y 22 pasajeros de gravedad leve, y muchos otros sufrieron lesiones menores. La parte trasera del tranvía de la línea 7B sufrió graves daños, deformándose el bastidor de la sección trasera. El coste total de los daños ascendió a 60 000 euros.",
+ "causa_directa": "El conductor del tranvía no logró detener el vehículo e intentó probablemente frenar con un método incorrecto cuando los frenos parecían dejar de funcionar.",
+ "causas_sistemicas": "La inexperiencia del conductor, la posible anticipación de que el tranvía situado delante arrancara, la sospecha del conductor de que los frenos no funcionaban, y la consiguiente forma errónea de frenar.",
+ "recomendaciones": [
+  "Formar a los conductores de tranvía en el frenado correcto.",
+  "HKL debería determinar el método de frenado más eficaz del tranvía en diferentes condiciones para establecer un único método correcto de frenado.",
+  "Elaborar un programa de formación detallado, progresivo y lógicamente estructurado para los conductores de tranvías, documentando las competencias relacionadas con la conducción para asegurar el aprendizaje.",
+  "Garantizar que las escotillas del suelo de los tranvías permanezcan fijadas en todas las condiciones para evitar que se desprendan en una colisión y causen lesiones.",
+  "Equipar los tranvías con un botiquín de primeros auxilios para mejorar la preparación en primeros auxilios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1978083,
+ "lng": 24.949199,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mäkelänrinne",
+ "estacion": "Mäkelänrinne"
+}

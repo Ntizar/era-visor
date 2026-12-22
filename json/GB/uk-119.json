@@ -1,0 +1,53 @@
+{
+ "id": "uk-119",
+ "pais": "GB",
+ "erail_id": "UK-119",
+ "md_es": "md-es/UK/2007/070926_R362007_Aylesford_05022007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "36/2007",
+ "titulo": "Colisión entre un tren y un vehículo rodado de inspección de puentes en puente elevado M20, Aylesford",
+ "fecha_suceso": "2007-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Maidstone Barracks / Aylesford",
+  "provincia": "Kent",
+  "pk": null,
+  "linea": "Medway Valley",
+  "texto": "Puente carretero sobre el ferrocarril donde la autopista M20 cruza la línea Medway Valley, entre las salidas 5 y 6 de la autopista y entre las estaciones Maidstone Barracks y Aylesford. Puente identificado como M20//55.20 por Highways Agency y 935B por Network Rail."
+ },
+ "entidades": [
+  "Network Rail",
+  "Southeastern railway",
+  "Highways Agency",
+  "InterRoute Ltd",
+  "E.S. Access Platforms (NE) Ltd"
+ ],
+ "resumen": "El 5 de febrero de 2007, una unidad de inspección de puentes 'Moog' alquilada para trabajos en la autopista M20 fue desplegada indebidamente sobre un puente ferroviario entre las estaciones Maidstone Barracks y Aylesford, mientras la línea estaba abierta al tráfico normal. El pórtico fue alcanzado por el tren de pasajeros Southeastern 2T83 a 105 km/h, causando daños significativos en el primer coche y destrozando el pórtico. El maquinista y un pasajero resultaron levemente heridos. La línea estuvo cerrada aproximadamente 14 horas.",
+ "causa_directa": "Un malentendido entre el inspector de puentes de InterRoute y el operador de la grúa Moog provocó que el pórtico se desplegara sobre la vía ferroviaria sin autorización ni ocupación concedida. No existía declaración de método de trabajo, no se proporcionó sesión informativa de seguridad al operador, y el operador no solicitó confirmación de un COSS antes de trabajar cerca de la vía.",
+ "causas_sistemicas": "Falta de cumplimiento de los procedimientos internos de InterRoute respecto a inducción de seguridad, verificación de competencia y sesiones informativas previas a la obra. Ausencia de contrato o declaración de método escrito entre InterRoute y E.S. Access. Supervisión inadecuada del inspector de puentes. Falta de concienciación sobre la presencia de la línea ferroviaria bajo el puente. Las tarjetas de inducción de InterRoute carecían de fecha de caducidad.",
+ "recomendaciones": [
+  "InterRoute debe revisar el proceso de información a sus empleados y contratistas para asegurarse de que todos sean conscientes de cualquier ferrocarril que cruce o adyacente a la obra en la carretera.",
+  "InterRoute debe volver a informar al inspector de puentes sobre los procesos de gestión de la seguridad en una obra.",
+  "InterRoute debe revisar sus sistemas para asegurarse de que la competencia de supervisión en obra sea eficaz para las funciones requeridas.",
+  "E.S. Access Platforms (NE) Ltd debe asegurarse de que el operador de Moog sea reciclado en Seguridad Personal en Vía (PTS).",
+  "E.S. Access Platforms (NE) Ltd debe asegurarse de que su personal sepa que debe recibir una información de seguridad en obra antes de entrar en una obra, y solicitarla si no es proporcionada.",
+  "InterRoute debe revisar su sistema de Inducción de Seguridad para que las tarjetas emitidas tengan una fecha de caducidad, y exista un método sólido de volver a informar al personal cuando se realicen cambios en las prácticas de trabajo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-02-05",
+ "titulo_erail": "Trains collision with an obstacle, 05/02/2007, Aylesford, Kent (United Kingdom)",
+ "ubicacion_erail": "Aylesford, Kent",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3015492,
+ "lng": 0.4656379,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aylesford",
+ "estacion": "Aylesford"
+}

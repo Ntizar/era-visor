@@ -1,0 +1,46 @@
+{
+ "id": "de-md-24-07-u-29-09-2012",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2012/24.07. u. 29.09.2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2012-09/00205",
+ "titulo": "Descarrilamientos del IC 2312 en la salida desde la vía 10 de la estación central de Stuttgart Hbf (24.07 y 29.09.2012)",
+ "fecha_suceso": "2012-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stuttgart Hbf",
+  "provincia": null,
+  "pk": "0,600",
+  "linea": null,
+  "texto": "Vía 10, zona de salida entre las agujas 211, 218, 227, 228, 230 y 212, curva en S con recta intermedia"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 24.07.2012 a las 11:38 h y el 29.09.2012 a las 11:42 h, el tren IC 2312 descarriló en el km 0,600 durante la salida desde la vía 10 de la estación central de Stuttgart. En ambos descarrilamientos descalzaron la unidad motriz empujadora serie 101 y varios vagones de viajeros, incluyendo el vagón restaurante WRmz. El descarrilamiento del 29.09.2012 dejó 8 heridos y daños graves en catenaria, señalización y superestructura. La investigación concluye que los descarrilamientos se debieron principalmente a un fallo de los topes en los vagones WRmz, cuyas curvas de rigidez de los muelles estaban fuera de los rangos establecidos y generaban fuerzas de empuje excesivas.",
+ "causa_directa": "Fallo de los topes en los vagones WRmz que formaban parte de la composición del tren y/o de los vagones adyacentes inmediatos, cuyas curvas de rigidez de los muelles se encontraban fuera de los rangos establecidos y las fuerzas de empuje autorizadas eran excesivamente altas, provocando la rotura de los platos de tope.",
+ "causas_sistemicas": "Influencias de la infraestructura y trazado local al límite de sus posibilidades como factores contribuyentes: concentración de elementos de trazado (radios de 190 m, rectas intermedias de solo 6 m, agujas de cruce empinadas) en una zona limitada que implicaba desviaciones de los valores reglamentarios motivadas por consideraciones económicas; topes construidos según norma UIC 528 de 1968 no adaptados al procedimiento de explotación «servicio de empuje» ni a fuerzas excéntricas ≥ 300 kN; en 14 de 16 topes examinados las curvas características admisibles de los muelles se situaban por encima del rango admisible; error en la hoja de comprobación utilizada en inspecciones de mantenimiento de la aguja sin detección del defecto.",
+ "recomendaciones": [
+  "Revisión y concreción de la norma Ril 800 0110 y Ril 800 0120 con el objetivo de regularizar más estrictamente los trazados fuera de los valores estándar y las especificaciones objetivo. (Destinatario: DB Netz AG)",
+  "Realizar investigaciones más exhaustivas sobre la verificación general de la aptitud ilimitada del tipo de tope en vagones de viajeros largos en maniobras de empuje, teniendo en especial consideración las fuerzas de sujeción y todos los parámetros límite posibles en la red. Si no pudiera demostrarse esta aptitud, no volver a utilizar este tipo de tope en vagones de viajeros largos en maniobras de empuje. (Destinatario: EVU)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7852549,
+ "lng": 9.1836566,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stuttgart Hbf",
+ "estacion": "Stuttgart Hbf"
+}

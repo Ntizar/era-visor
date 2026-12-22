@@ -1,0 +1,45 @@
+{
+ "id": "si-md-grosuplje-an-final-110309",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/Grosuplje_AN_FINAL-110309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-11/2009/20",
+ "titulo": "Colisión del tren de mantenimiento n.º 90433 con el vehículo motorizado de vía TMD-44 en la línea cerrada Grosuplje–Kočevje",
+ "fecha_suceso": "2009-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "3+480",
+  "linea": "Grosuplje – Kočevje",
+  "texto": "Línea ferroviaria cerrada de vía única, PK 3+480, aproximadamente en el centro de la segunda curva a la izquierda vista desde Grosuplje"
+ },
+ "entidades": [
+  "Slovenske železnice d.o.o."
+ ],
+ "resumen": "El 11 de marzo de 2009 se produjo una colisión frontal entre el tren de mantenimiento n.º 90433 y el vehículo motorizado de vía (dresina) TMD-44 en la línea ferroviaria cerrada de vía única Grosuplje–Kočevje, en el PK 3+480. El tren de mantenimiento circulaba desde Grosuplje hacia un lugar de trabajo, mientras que el TMD-44 regresaba sin autorización desde dicho lugar de trabajo hacia Grosuplje. La visibilidad era muy reducida debido a las curvas estrechas y la vegetación boscosa del tramo. El conductor del TMD-44 excedió la velocidad máxima permitida en 12 km/h y no había sido informado de la circulación del tren de mantenimiento.",
+ "causa_directa": "La circulación del vehículo motorizado de vía TMD-44 desde el lugar de trabajo hacia la estación de Grosuplje sin estar autorizado por el regulador de tráfico de la estación de Grosuplje, violando el apartado 1 del artículo 189 de las Normas de Circulación.",
+ "causas_sistemicas": "Interpretación errónea de las disposiciones del artículo 189 por parte del jefe de circulación y los maquinistas; redacción inconsistente de la sección III del Pase P-15 que permitía interpretar que el permiso cubría también el regreso; exceso de velocidad del TMD-44 (12 km/h sobre el máximo); falta de información al conductor del TMD-44 sobre la circulación del tren de mantenimiento; forma de comunicación no estipulada entre el jefe de circulación y los conductores en la línea bajo reconstrucción.",
+ "recomendaciones": [
+  "Modificación del título «Ejecución de trabajos bajo tráfico» en el artículo 39 de la Ley de Seguridad del Transporte Ferroviario para definir con precisión el término «tráfico ferroviario».",
+  "Modificación del segundo párrafo del artículo 96 de las Normas de Tráfico, añadiendo una nueva tarea fundamental para el personal de gestión del tráfico durante cierres programados e imprevistos de líneas y vías férreas.",
+  "Modificación del artículo 169 de las Normas de Tráfico para detallar el contenido de la solicitud escrita de cierre de línea y de la orden de cierre emitida por el personal de gestión del tráfico.",
+  "Armonización del apartado 1 del artículo 189 de las Normas de Tráfico con la sección III del Pase P-15, eliminando la ambigüedad sobre si el permiso cubre el regreso a la estación de origen.",
+  "Modificación del artículo 183 de las Normas de Tráfico, añadiendo condiciones precisas para expedir vehículos ferroviarios a ubicaciones específicas en líneas abiertas y para retirarlos cuando haya otros vehículos por delante.",
+  "Modificación del artículo 186 de las Normas de Tráfico, añadiendo descripción detallada de las condiciones para circular con trenes de mantenimiento hacia líneas cerradas cuando haya otros vehículos posicionados en dicha línea.",
+  "Modificación del artículo 189 de las Normas de Tráfico, añadiendo disposiciones sobre la forma de comunicación entre jefes de circulación, maquinistas y jefes de tren en movimientos en líneas cerradas, y sobre la provisión de información a las tripulaciones sobre otros vehículos presentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

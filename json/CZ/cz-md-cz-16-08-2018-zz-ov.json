@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-16-08-2018-zz-ov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 16.08.2018 ZZ ÄŒÃ­Å¾ovÃ¡.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2888/2018/DI",
+ "titulo": "Colisión del tren regional Os 7912 con un tractor con remolque y descarrilamiento en el paso a nivel P491 de Čížová",
+ "fecha_suceso": "2018-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Čížová",
+  "provincia": null,
+  "pk": "20,786",
+  "linea": "Zdice – Protivín",
+  "texto": "Paso a nivel P491 en la estación de Čížová, vía férrea de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 16 de agosto de 2018 a las 18:56 h, el tren regional Os 7912 colisionó con un tractor Zetor con remolque cargado de ensilaje que cruzaba indebidamente el paso a nivel P491 en la estación de Čížová (pk 20,786), pese a que el dispositivo de seguridad emitía advertencia luminosa y acústica. Tras la colisión, el frontal de la locomotora descarriló con ambos bogies hacia la derecha. El maquinista resultó herido; ningún pasajero lo fue. El daño total se estimó en 2 868 000 Kč.",
+ "causa_directa": "Entrada no autorizada del conjunto rodante (tractor con remolque) en el paso a nivel P491 en el momento en que se aproximaba el tren Os 7912 y se estaba emitiendo la advertencia luminosa y acústica por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel por parte del conductor del conjunto rodante; el conductor no procedió con especial precaución ante el paso a nivel.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida propia para garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria destinadas a prevenir sucesos en pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe equipo de seguridad luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: adoptar una medida que garantice la dotación del paso a nivel P491, actualmente protegido solo con equipo luminoso, de barreras que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa de advertencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3536123,
+ "lng": 14.0978127,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čížová",
+ "estacion": "Čížová"
+}

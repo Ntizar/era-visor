@@ -1,0 +1,40 @@
+{
+ "id": "at-1354",
+ "pais": "AT",
+ "erail_id": "AT-1354",
+ "md_es": "md-es/AT/2011/2011-10-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.272-IV/BAV/UUB/SCH/2011",
+ "titulo": "Colisión del tren Z 2711 con un vehículo agrícola en el paso a nivel PK 56,756 de la línea Wiener Neustadt–Fehring",
+ "fecha_suceso": "2011-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Estiria",
+  "pk": "56,756",
+  "linea": "Wiener Neustadt Hbf – Fehring",
+  "texto": "Paso a nivel km 56,756 entre la estación de Grafendorf y la estación de Hartberg, sentido hacia Fehring"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG"
+ ],
+ "resumen": "El 19 de octubre de 2011, aproximadamente a las 13:29, el tren regional Z 2711 (TW 5022 053-0) colisionó con una cosechadora en el paso a nivel del PK 56,756 de la línea de vía única Wiener Neustadt–Fehring, protegido mediante cruces de San Andrés y señales acústicas. El conductor del vehículo agrícola falleció; no hubo heridos en el tren. El vehículo agrícola cruzó el paso a nivel sin prestar atención al tren que se aproximaba, y el tren no tuvo posibilidad de evitar la colisión ni de minimizar sus consecuencias.",
+ "causa_directa": "Inobservancia de las disposiciones del Reglamento de Pasos a Nivel (EKVO §17) relativas al comportamiento al cruzar un paso a nivel protegido con Cruz de San Andrés y emisión de señales acústicas, probablemente debida a la falta de atención del conductor del vehículo agrícola.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Debe comprobarse si la ubicación de la señal «baliza de grupo para silbato» cumple con las disposiciones de la DV V2 y con las directrices de instalación según la circular de aplicación del EKVO. Destinatario: LH IM."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-10-19",
+ "titulo_erail": "Level crossing accident, 2011-10-19, Level crossing km 56,756 between station Grafendorf and station Hartberg (Austria)",
+ "ubicacion_erail": "Level crossing km 56,756 between station Grafendorf and station Hartberg",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

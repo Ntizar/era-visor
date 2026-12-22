@@ -1,0 +1,51 @@
+{
+ "id": "it-10276",
+ "pais": "IT",
+ "erail_id": "IT-10276",
+ "md_es": "md-es/IT/2022/IT-10276 - Relazione Finale_Rastignano_19-03-2022.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10276",
+ "titulo": "Colisión lateral entre trenes en la línea Bologna–Prato, entre Rastignano y Pianoro (Italia)",
+ "fecha_suceso": "2022-03-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "84+706",
+  "linea": "Bologna – Prato",
+  "texto": "Entre Rastignano y Pianoro, pk 84+706"
+ },
+ "entidades": [
+  "RFI",
+  "MERCITALIA RAIL"
+ ],
+ "resumen": "El 19 de marzo de 2022 se produjo una colisión lateral entre dos trenes en la línea Bologna–Prato, entre las localidades de Rastignano y Pianoro, en el pk 84+706. El suceso involucró al tren 35295 de mercancías operado por Mercitalia Rail. La investigación identificó deficiencias en la cumplimentación de formularios de explotación (M.100 b y M40a), en la claridad de las comunicaciones entre los reguladores de circulación y los agentes de conducción, así como en la evaluación posterior del maquinista sobre los daños sufridos por el material rodante, que subestimó la gravedad de la rotura del soporte del amortiguador antiserpenteo del vagón n.º 1.",
+ "causa_directa": null,
+ "causas_sistemicas": "Aplicación incorrecta o incompleta de las disposiciones sobre registro de comunicaciones por parte del DCO; formulación no conforme de los formularios M40a por el AdC del tren 35295 (renumerados manualmente, sin progresión); comunicaciones someras y susceptibles de interpretación errónea por parte de los AdC; falta de gestión eficaz del riesgo asociado a violaciones intencionales en el ámbito de la seguridad física (acceso indebido de terceros a vagones de mercancías); subestimación del maquinista de la magnitud de los daños y posible continuación del tren en condiciones inseguras.",
+ "recomendaciones": [
+  "IT-10276-01: A la ANSF, solicitar a RFI que profundice en la formación del personal sobre la cumplimentación del formulario M.100 b y la formulación y registro de comunicaciones de explotación, en particular la identificación del agente y la claridad de la información.",
+  "IT-10276-02: A la ANSF, solicitar a las empresas ferroviarias que profundicen en la preparación del personal sobre la numeración regular y progresiva de los formularios M40a y la claridad de las comunicaciones con el RdC.",
+  "IT-10276-03: A la ANSF, gestionar que las empresas ferroviarias de mercancías propongan en las mesas técnicas europeas la modificación de la ETI vigente para considerar también la protección contra desplazamientos por manipulación deliberada de terceros. Extiende también a la ERA.",
+  "IT-10276-04: A la ANSF, solicitar a las empresas ferroviarias de mercancías que verifiquen la eficacia de las medidas de seguridad frente a apertura indebida de partes móviles de vagones e incluyan en su registro de peligros el riesgo de acceso indebido por terceros.",
+  "IT-10276-05: A la ANSF, solicitar a las empresas ferroviarias de pasajeros que verifiquen la integridad y claridad de las disposiciones sobre verificación del material rodante y limitaciones de velocidad en caso de avería, y actualicen la formación del personal.",
+  "IT-10276-06: A la ANSF, solicitar a RFI que verifique si las medidas adoptadas por los RdC ante obstáculos o cargas dispersas en vía son adecuadas para garantizar la seguridad en todo el tramo afectado.",
+  "IT-10276-07: A la ANSF, solicitar a gestores de infraestructuras y empresas ferroviarias la conservación de registros digitales (vídeo y conversaciones) durante períodos más largos (al menos un mes para vídeo y un año para conversaciones), y la adquisición inmediata de copias al inicio de una investigación de la DiGIFeMa. Solicitar además a los gestores que verifiquen la presencia de sistemas de videovigilancia eficientes en las LdS donde los trenes de mercancías pueden estar sujetos a manipulaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-03-19",
+ "titulo_erail": "Trains collision, 19/3/2022, Rastignano, Bologna-Prato line",
+ "ubicacion_erail": "Rastignano, Bologna-Prato line",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.4432425,
+ "lng": 11.357488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rastignano",
+ "estacion": "Rastignano"
+}

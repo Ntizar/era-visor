@@ -1,0 +1,46 @@
+{
+ "id": "no-0304",
+ "pais": "NO",
+ "erail_id": "NO-0304",
+ "md_es": "md-es/NO/2012/Final_report_Dal_26092012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/08",
+ "titulo": "Casi colisión entre tren de pasajeros y tren de mercancías en la estación de Dal, Noruega",
+ "fecha_suceso": "2012-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Dal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal (dirección a Oslo)",
+  "texto": "Estación de Dal, aguja entre vía 1 y vía 2, sentido Oslo"
+ },
+ "entidades": [
+  "NSB AS",
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 26 de septiembre de 2012 a las 19:03 se produjo casi una colisión lateral entre un tren de pasajeros (NSB AS) y un tren de mercancías (CargoNet AS) en la estación de Dal. El tren de pasajeros partió del andén en la vía 1 con la señal de salida en indicación de alto, probablemente inducido a creer que tenía señal libre por un cuadro de señales confuso y la coincidencia con la hora de salida. El tren de mercancías circulaba a 80 km/h por la vía 2 y el maquinista activó el frenado de emergencia deteniéndose a unos 50 metros de la aguja. El tren de pasajeros quedó detenido en la aguja entre vías 1 y 2, en una vía hostil para el tren de mercancías.",
+ "causa_directa": "El personal del tren de pasajeros percibió erróneamente que la señal de vía mostraba dos luces blancas (señal de circulación reducida), cuando en realidad no estaba encendida. El cuadro de señales confuso en la estación de Dal, combinado con la hora de salida y la campana del paso a nivel, contribuyó a que el personal creyera que tenía señal libre para circular.",
+ "causas_sistemicas": "Jernbaneverket tenía conocimiento del riesgo de pasar señal en parada en Dal desde al menos 2007, pero transcurrieron casi 6 años hasta que se realizaron cambios físicos. Se habían registrado varios sucesos similares previos en la estación. La Comisión señala deficiencias en los procesos de Jernbaneverket para detectar, evaluar y priorizar sucesos notificados que requieren medidas inmediatas, aceptando con frecuencia ejercicios de escritorio como medida satisfactoria en lugar de acciones físicas urgentes.",
+ "recomendaciones": [
+  "Que la Inspección Ferroviaria del Estado (Statens jernbanetilsyn) dé seguimiento a que Jernbaneverket revise y mejore los procesos destinados a detectar y evaluar los casos notificados que requieren medidas inmediatas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-09-26",
+ "titulo_erail": "Trains collision near miss, 26/09/2012, Dal (Norway)",
+ "ubicacion_erail": "Dal",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2491331,
+ "lng": 11.2029108,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dal",
+ "estacion": "Dal"
+}

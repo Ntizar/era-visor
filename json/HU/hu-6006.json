@@ -1,0 +1,45 @@
+{
+ "id": "hu-6006",
+ "pais": "HU",
+ "erail_id": "HU-6006",
+ "md_es": "md-es/HU/2019/HU-6006 - 2019-0697-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0697-5",
+ "titulo": "Suceso ferroviario imprevisto en la estación Budapest-Déli por admisión de tren en vía ocupada",
+ "fecha_suceso": "2019-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Budapest-Déli",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Budapest-Déli, vía cs3"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 28 de junio de 2019 en la estación Budapest-Déli un tren entrante fue admitido en una vía (cs3) donde ya se encontraban dos formaciones preparadas para la salida. Los agentes de tráfico olvidaron que había dos trenes en esa vía y la tripulación no realizó la comprobación de vía libre. El aparato de enclavamiento, obsoleto, no proporcionó protección frente a la admisión en vía ocupada. El tren entró a baja velocidad y el maquinista pudo detenerlo a tiempo, evitando consecuencias graves.",
+ "causa_directa": "Los agentes de tráfico olvidaron que en la vía cs3 había dos formaciones de tren preparadas para la salida, la tripulación no realizó la comprobación de vía libre y el aparato de enclavamiento no proporcionó protección frente a la admisión de trenes en una vía ocupada.",
+ "causas_sistemicas": "No existe un medio o procedimiento fiable para el seguimiento de la ocupación de vías; la carga de trabajo del personal de estación es significativa; el aparato de enclavamiento obsoleto no permite gestionar adecuadamente el tráfico real; la tecnología implementada no aprovecha las ventajas de los trenes de composición automotriz sobrecargando las capacidades; no hay reservas proporcionales a las averías en la planificación de rotación de material; no existe concepto de desarrollo de la estación preparado.",
+ "recomendaciones": [
+  "BA2019-0697-5-01: Se recomienda a MÁV-Start Zrt. (con la participación de MÁV Zrt. si es necesario) que revise la tecnología de trenes de composición automotriz (organización del mantenimiento, parámetros del tráfico periódico, etc.) con el fin de aprovechar sus ventajas y reducir la maniobra en la estación cabecera, disminuyendo así la carga mental y las posibilidades de error."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-28",
+ "titulo_erail": "Railway vehicle movement events, 28-06-19, Budapest-Déli (Hungary)",
+ "ubicacion_erail": "Budapest-Déli",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4994789,
+ "lng": 19.0248757,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Déli",
+ "estacion": "Budapest-Déli"
+}

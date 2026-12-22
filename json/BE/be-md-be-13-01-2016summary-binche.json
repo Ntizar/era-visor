@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-13-01-2016summary-binche",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/BE 13.01.2016summary_Binche.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de pasajeros de SNCB/NMBS en la estación de Binche",
+ "fecha_suceso": "2016-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Binche",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Binche, vía II"
+ },
+ "entidades": [
+  "SNCB/NMBS",
+  "Infrabel",
+  "DRSI"
+ ],
+ "resumen": "El 13 de enero de 2016 sobre las 20:53, el tren de pasajeros vacío ME3421 de SNCB/NMBS impactó contra la parte trasera del tren E3440 al entrar en la estación de Binche. No hubo víctimas y los daños fueron limitados, afectando únicamente al material rodante. La colisión fue posible debido a la posición de una conexión aislada en un circuito de vía que no garantizaba correctamente la detección de trenes. Los maquinistas de ambos trenes respetaron las señales y la normativa.",
+ "causa_directa": "La colisión fue posible debido a la posición de una conexión aislada en un circuito de vía: mientras el tren E3440 había liberado una parte de su ruta al pasar por esta conexión, aún se encontraba dentro del perfil de vía de la vía adyacente II. Al liberarse el circuito de vía, se autorizó el movimiento del tren ME3421 hacia la vía II e impactó contra la parte trasera del tren E3440.",
+ "causas_sistemicas": "En 2011 las instalaciones de Binche cambiaron a EBP/PLP sin prever procedimientos de verificación; el plano 1002 no se modificó y el error en el mismo no se detectó durante el cambio de tecnología y de lógica. La configuración de parámetros se realizó según la experiencia de la época, sin procedimientos escritos formales, lo que no permitió tener en cuenta los riesgos asociados al uso de la nueva tecnología (cambio a EBP). Según la DRSI, este cambio constituía un cambio importante que requería evaluación de seguridad y aplicación exhaustiva de la MSC conforme al Reglamento 402/2013.",
+ "recomendaciones": [
+  "Recomendación n.º 1: El gestor de la infraestructura debe garantizar que sus procedimientos internos reflejen la experiencia adquirida y la formalización de los resultados de los análisis de riesgos en documentos, para validar cada etapa de estudios, obras y pruebas en alteraciones de instalaciones de señalización.",
+  "Recomendación n.º 2: La DRSI debe garantizar el seguimiento de la implementación de un plan de acción exhaustivo para las mejoras realizadas por Infrabel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4088012,
+ "lng": 4.1731355,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Binche",
+ "estacion": "Binche"
+}

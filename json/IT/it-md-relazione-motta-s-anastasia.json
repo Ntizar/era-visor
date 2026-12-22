@@ -1,0 +1,41 @@
+{
+ "id": "it-md-relazione-motta-s-anastasia",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2008/RELAZIONE MOTTA S.ANASTASIA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "D.D. prot. n.º 3092 del 1 de septiembre de 2008",
+ "titulo": "Atropellamiento de dos trabajadores por tren regional en la estación de Motta S. Anastasia, línea Palermo–Catania",
+ "fecha_suceso": "2008-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Motta S. Anastasia",
+  "provincia": null,
+  "pk": "223+132",
+  "linea": "Palermo - Caltanissetta - Catania",
+  "texto": "Punto de cruce n.º 2, vía 11 (vía de circulación), sentido Palermo–Catania"
+ },
+ "entidades": [
+  "RFI S.p.A.",
+  "TRENITALIA S.p.A."
+ ],
+ "resumen": "El 1 de septiembre de 2008, el tren regional n.º 3832 «Minuetto» procedente de Palermo y con destino a Catania atropelló a dos trabajadores de mantenimiento de RFI que realizaban el corte de una espiga mediante amoladora angular en el punto de cruce n.º 2 de la estación de Motta S. Anastasia, pk 223+132. Los trabajadores estaban dentro de la vía de circulación, de espaldas al tren, sin protección adecuada, y no percibieron la llegada del tren pese a las señales acústicas del maquinista. El tren se detuvo aproximadamente 150 m después del impacto. Ambos trabajadores fallecieron en el lugar.",
+ "causa_directa": "Aplicación errónea o falta de aplicación de las normas vigentes en materia de seguridad y protección de las obras ferroviarias, en particular la Instrucción para la Protección de las Obras (IPC). Los trabajadores no disponían de personal suficiente para la organización protectora, no usaron dispositivos de protección individual ni chalecos de alta visibilidad, y confiaron erróneamente en un conocimiento incorrecto de los horarios de paso de los trenes.",
+ "causas_sistemicas": "Uno de los trabajadores fallecidos había sido declarado no apto para actividades relacionadas con la seguridad desde hacía nueve meses, pero continuaba formando parte del equipo operativo por su experiencia y autoridad informal. La designación del encargado del equipo no se realizó formalmente en cada ocasión según lo previsto. La norma IPC privilegia el régimen de liberación de la vía por avistamiento basándose fuertemente en actividades manuales del personal, con gran dependencia del factor humano y sin tecnologías automáticas de aviso y protección.",
+ "recomendaciones": [
+  "Iniciar un proceso de modificación de las normas relativas a la protección de las obras ferroviarias, previendo en general la adopción del régimen de interrupción de la vía, preferentemente en coincidencia con los intervalos horarios.",
+  "Cuando sea necesario recurrir al régimen de liberación de la vía por avistamiento, introducir medidas adicionales de seguridad: contemplar estaciones no atendidas por Director de Movimiento; definir número mínimo de personas exclusivamente dedicadas a la protección; limitar el número máximo de vigilantes; determinar adecuadamente el tiempo de seguridad; valorar equipos automáticos de aviso y protección; mejorar la eficacia de la formación del personal; programar intervenciones de manera que puedan imponerse reducciones de velocidad a los trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-09-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

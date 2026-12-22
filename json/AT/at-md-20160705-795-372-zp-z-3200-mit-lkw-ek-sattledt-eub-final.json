@@ -1,0 +1,43 @@
+{
+ "id": "at-md-20160705-795-372-zp-z-3200-mit-lkw-ek-sattledt-eub-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2016/20160705_795.372_ZP Z 3200 mit LKW_EK Sattledt_EUB_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.372-IV/BAV/UUB/SCH/2016",
+ "titulo": "Colisión del tren Z 3200 con un camión en el paso a nivel PK 11,780 entre Sattledt y Unterhart (Austria)",
+ "fecha_suceso": "2016-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sattledt",
+  "provincia": "Alta Austria",
+  "pk": "11,780",
+  "linea": "ÖBB 25201 (Wels Hbf – Grünau im Almtal)",
+  "texto": "Paso a nivel no protegido técnicamente en el PK 11,780, entre la estación de Sattledt y la parada de Unterhart, sentido Grünau im Almtal a Wels Hbf"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB Personen AG"
+ ],
+ "resumen": "El 5 de julio de 2016 a las 05:47 h, el tren Z 3200 que circulaba desde Grünau im Almtal con destino a Wels Hbf colisionó con un camión en el paso a nivel no protegido técnicamente del PK 11,780 entre Sattledt y Unterhart. El camión, cuyo conductor quedó deslumbrado por el sol naciente, se adentró en el cruce inmediatamente antes del tren. Se produjeron daños materiales considerables en el material rodante, el vehículo y la infraestructura, así como contaminación por fuga de combustibles.",
+ "causa_directa": "Circulación del camión por el cruce ferroviario no protegido técnicamente inmediatamente antes del tren Z 3200 que se aproximaba.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.074127,
+ "lng": 14.0579416,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sattledt",
+ "estacion": "Sattledt"
+}

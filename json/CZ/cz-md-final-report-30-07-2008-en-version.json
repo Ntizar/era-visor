@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-final-report-30-07-2008-en-version",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2008/Final report 30-07-2008-EN version.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-08/2469-ÚI4",
+ "titulo": "Incendio en la unidad de tracción del tren R 766 entre las estaciones de Pňovany y Vranov u Stříbra, República Checa",
+ "fecha_suceso": "2008-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "374,100",
+  "linea": "Pilsen hl. n. a Cheb",
+  "texto": "Línea abierta entre las estaciones de Pňovany y Vranov u Stříbra, pk 374,100"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Správa ţelezniční dopravní cesty, s. o."
+ ],
+ "resumen": "El 30 de julio de 2008 se produjo un incendio en la unidad de tracción (locomotora 242.264-0) del tren rápido n.º 766 mientras circulaba entre las estaciones de Pňovany y Vranov u Stříbra. El fuego se originó por el aflojamiento gradual de un cable de alimentación del cuarto motor de tracción en la placa de bornes intermedia bajo el cuerpo de la locomotora, lo que provocó una descarga de arco e ignición de materiales inflamables. No hubo fallecidos ni heridos. El coste total fue de 7 326 528,40 CZK.",
+ "causa_directa": "Cable de alimentación suelto en la placa de bornes intermedia del cuarto motor de tracción de la unidad tracción, lo que provocó una descarga de arco y la ignición de materiales inflamables alrededor de la placa de bornes intermedia.",
+ "causas_sistemicas": "Incumplimiento del reglamento interno ČD V 25 para la organización del mantenimiento; diseño inadecuado del marco normativo de mantenimiento; el operador no aceptó solicitudes de reparación periódica principal de la RVD Pilsen (2001 y 2004) ni verificó el estado técnico real del vehículo; la unidad recorrió 758 057 km sin inspección general de soldadura y anclaje desde la última reparación ECAL en 1999; incumplimiento tolerado e incluso ordenado del marco normativo; explotación de un vehículo que no cumplía los requisitos de seguridad para el transporte ferroviario.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: adoptar medidas eficaces que comprendan la armonización de las normas y órdenes internas para la organización del mantenimiento de los vehículos ferroviarios con la legislación vigente y las recomendaciones de los fabricantes.",
+  "A České dráhy, a. s.: establecer medidas eficaces que restrinjan la tolerancia o la ordenación de incumplimientos del marco normativo.",
+  "A la Autoridad Nacional de Seguridad (Drážní úřad): adoptar una medida especial consistente en verificar si el operador cumple las condiciones de seguridad tras cualquier cambio posterior eventual de la información presentada con su solicitud de certificación de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

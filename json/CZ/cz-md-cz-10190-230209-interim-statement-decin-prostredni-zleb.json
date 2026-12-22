@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-10190-230209-interim-statement-decin-prostredni-zleb",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2022/CZ-10190 - 230209_Interim_statement_Decin_Prostredni_Zleb.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10190",
+ "titulo": "Marcha no asegurada del tren de mercancías Nex 45326 más allá de la señal L2 en la estación Děčín-Prostřední Žleb",
+ "fecha_suceso": "2022-02-10",
+ "tipo_informe": "interino",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Děčín-Prostřední Žleb",
+  "provincia": null,
+  "pk": "4,419",
+  "linea": null,
+  "texto": "Vía ferroviaria categoría nacional, entre las señales de maniobras Se14 y Se15, más allá de la señal L2"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Dicr)",
+  "Nex"
+ ],
+ "resumen": "El 10 de febrero de 2022, a las 4:51 h, se produjo una marcha no asegurada del tren de mercancías Nex 45326 más allá de la señal L2 con señal que permite la circulación, en la estación ferroviaria Děčín-Prostřední Žleb. El tren ocupó el tramo de vía entre las señales de maniobras Se14 y Se15, donde se encontraba una unidad de maniobras estacionada. La Inspección Ferroviaria checa inició la investigación el mismo día del suceso conforme a la Ley núm. 266/1994 Sb.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso de investigación (información intermedia). Se han realizado inspecciones del lugar, verificación del equipo de areneado de la locomotora, comprobación del aparato de enclavamiento, análisis de registradores de velocidad y datos del enclavamiento, uso de métodos SHELL y modelo de Reason para el factor humano, y solicitud de documentación al gestor de la vía sobre la gestión del riesgo de no detectar la pérdida de la conexión de derivación de la unidad de maniobras.",
+ "fecha": "2022-02-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7937727,
+ "lng": 14.2306016,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Děčín-Prostřední Žleb",
+ "estacion": "Děčín-Prostřední Žleb"
+}

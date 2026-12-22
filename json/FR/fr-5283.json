@@ -1,0 +1,42 @@
+{
+ "id": "fr-5283",
+ "pais": "FR",
+ "erail_id": "FR-5283",
+ "md_es": "md-es/FR/2017/FR 13.03.2017 Rapport_BEATT_2017-03_Sibelin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2017-03",
+ "titulo": "Descarrilamiento y pérdida de carga de un tren de mercancías que transportaba etanol en la estación de clasificación de Sibelin (Solaize)",
+ "fecha_suceso": "2017-03-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sibelin",
+  "provincia": "Ródano (69)",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de Sibelin, desvío de enlace norte-sur, vía 101, municipio de Solaize"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 13 de marzo de 2017 se produjo el descarrilamiento de un tren de mercancías que transportaba etanol en la estación de clasificación de Sibelin (Solaize, departamento 69). El suceso tuvo lugar en el desvío de enlace norte-sur, vía 101. Se investigaron las causas directas e indirectas del accidente, incluyendo la rotura de raíl, el estado de mantenimiento de la vía, la vigilancia ultrasónica de raíles y la eficacia de las fijaciones en curvas de pequeño radio. El informe incluye recomendaciones preventivas dirigidas al gestor de infraestructura.",
+ "causa_directa": "Rotura de raíl en la vía 101 del desvío de enlace norte-sur de la estación de clasificación de Sibelin, que provocó el descarrilamiento de varios vagones cisterna del tren de mercancías.",
+ "causas_sistemicas": "Deficiencias en el control de la fisuración de raíles en vías de servicio, insuficiente eficacia de las fijaciones de vía en curvas de pequeño radio, estado general de mantenimiento de la infraestructura mejorable, y posibles incumplimientos de la normativa aplicable al transporte de materias peligrosas en el emplazamiento.",
+ "recomendaciones": [
+  "Mejorar el control de la fisuración de los raíles en vías de servicio (dirigida a SNCF Réseau)",
+  "Asegurar la eficacia de las fijaciones del raíl en curvas de pequeño radio (dirigida a SNCF Réseau)",
+  "Revisar el estado general de mantenimiento de la infraestructura (dirigida a SNCF Réseau)",
+  "Verificar la conformidad de la instalación con la regulación aplicable al transporte de materias peligrosas"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-13",
+ "titulo_erail": "Train derailment, 13-03-17, Solaize (France)",
+ "ubicacion_erail": "Solaize",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

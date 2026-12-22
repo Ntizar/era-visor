@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b5-07r-summary-130807",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B5-07R-Summary-130807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal en paso a nivel de Röykkä, Nurmijärvi (Finlandia) entre automóvil y tren de mercancías",
+ "fecha_suceso": "2007-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nurmijärvi",
+  "pk": null,
+  "linea": "Kirkniemi–Riihimäki",
+  "texto": "Paso a nivel Korpi, cruce de la carretera Leppälammentie con la vía"
+ },
+ "entidades": [],
+ "resumen": "El 13 de agosto de 2007 un automóvil colisionó con un tren de mercancías en el paso a nivel Korpi en Röykkä, Nurmijärvi. El conductor se detuvo en la señal STOP pero el motor del automóvil se paró y quedó atascado en el paso a nivel. A pesar de la frenada de emergencia del tren, la colisión lanzó el automóvil al terraplén, provocando la muerte del pasajero y lesiones graves al conductor.",
+ "causa_directa": "El automóvil de pasajeros se paró en medio del paso a nivel sin reiniciarse y el tren no pudo detenerse a tiempo a pesar de aplicar la frenada de emergencia.",
+ "causas_sistemicas": "Posible error del conductor que provocó la parada del motor; avería técnica que impidió reiniciar el motor; merma del juicio del pasajero por intoxicación que influyó en la decisión del conductor de no abandonar el vehículo; sobresalto provocado por el tren acercándose.",
+ "recomendaciones": [
+  "Que el paso a nivel Korpi se equipé con semibarreras.",
+  "[B1/00R/S143] Los pasos a nivel deberían equiparse con paneles de señalización que muestren al menos el nombre del paso a nivel y su ubicación en coordenadas y punto kilométrico, claramente visible en ambos sentidos de circulación.",
+  "[B1/05R/S211] Desarrollar instrucciones para elaborar un aviso de emergencia que garantice que siempre que se necesite ayuda urgente se llame también al número general de emergencias además de notificar a la unidad de control del tráfico.",
+  "[B1/05R/S212] Garantizar la conformidad de los datos de localización utilizados por el ferrocarril con el sistema de datos de los Centros de Respuesta a Emergencias, instalando los datos del punto kilométrico en dicho sistema."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

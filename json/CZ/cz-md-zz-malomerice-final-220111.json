@@ -1,0 +1,44 @@
+{
+ "id": "cz-md-zz-malomerice-final-220111",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Malomerice_final-220111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-205/2011/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Rn 52336 por rotura de lengüeta del desvío n.º 43 en Brno-Maloměřice",
+ "fecha_suceso": "2011-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brno-Maloměřice",
+  "provincia": null,
+  "pk": "160,662",
+  "linea": "Desvío Brno-Židenice – línea principal Svitavy",
+  "texto": "Estación ferroviaria Brno-Maloměřice, desvío n.º 43"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 22 de enero de 2011, el tren de mercancías Rn 52336 descarriló en la estación de Brno-Maloměřice debido a la rotura de la lengüeta del desvío n.º 43, causada por una fisura por fatiga no detectada durante las inspecciones periódicas. La lengüeta tenía más de 20 años en servicio y presentaba un desgaste considerable. Como consecuencia del descarrilamiento, el tren de pasajeros regional Os 4938 colisionó con un poste derribado de la catenaria. No hubo fallecidos ni heridos, con un coste total estimado de 4.152.112 CZK.",
+ "causa_directa": "Fisura por fatiga no detectada durante las inspecciones realizadas según los procedimientos del gestor de infraestructura, que se desarrolló en la superficie lateral de la lengüeta del desvío n.º 43, provocando su rotura y el posterior descarrilamiento del tren de mercancías Rn 52336.",
+ "causas_sistemicas": "Inspecciones regulares de agujas realizadas de forma insuficiente; deficiente mantenimiento de la lengüeta y del soporte; reparación simulada (registrada administrativamente pero sin ejecución real); fallo repetido del sistema de supervisión interna del IM; norma interna del IM con redacción ambigua que permitía interpretaciones contradictorias sobreinspecciones y responsabilidades.",
+ "recomendaciones": [
+  "Dirigida a SŽDC: acortar los plazos de inspecciones por defectoscopia en todas las lengüetas con más de 15 años en servicio y garantizar que la inspección detecte también defectos ocultos.",
+  "Dirigida a SŽDC: establecer la vida útil máxima de las lengüetas de agujas en función de su tiempo de servicio y modo de carga.",
+  "Dirigida a SŽDC: modificar la norma interna «SŽDC (ČD) S 2/3» para eliminar ambigüedades en la organización de inspecciones y reinspecciones y establecer inequívocamente la responsabilidad personal.",
+  "Dirigida a la Autoridad Ferroviaria Checa (Drážní úřad): adoptar una medida propia que garantice la aplicación de las dos primeras recomendaciones también por parte de los demás explotadores de infraestructura ferroviaria en la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

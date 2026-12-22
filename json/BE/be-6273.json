@@ -1,0 +1,42 @@
+{
+ "id": "be-6273",
+ "pais": "BE",
+ "erail_id": "BE-6273",
+ "md_es": "md-es/BE/2020/BE-6273 - Report Tubize (FR).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de una planchadora (tren de obras) de Infrabel en el punto de aguja 02C de Tubize",
+ "fecha_suceso": "2020-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tubize",
+  "provincia": "Brabante Valón",
+  "pk": "18,458",
+  "linea": "Línea 96 (Bruselas-Mediocentro – Feignies)",
+  "texto": "Punto de aguja 02C a la salida de la estación de Tubize en dirección a Braine-le-Comte, tramo entre Lembeek y Braine-le-Comte"
+ },
+ "entidades": [
+  "Infrabel"
+ ],
+ "resumen": "Durante trabajos nocturnos en la línea 96 entre Lembeek y Braine-le-Comte, una máquina repartidora de balasto de Infrabel descarriló al pasar por el punto de aguja 02C a la altura de la estación de Tubize. El descarrilamiento se debió al movimiento de las hojas del punto de aguja durante el paso del tren, consecuencia de un bloqueo insuficiente tras una maniobra manual realizada en vía fuera de servicio. La circulación quedó interrumpida en ambas vías durante más de dos horas. No hubo víctimas, pero se produjeron daños en la infraestructura y en el material rodante.",
+ "causa_directa": "El movimiento de la aguja del punto de aguja 02C durante el paso de la planchadora, debido a la ausencia de bloqueo del punto de aguja tras una maniobra realizada manualmente en una vía puesta fuera de servicio para la realización de obras.",
+ "causas_sistemicas": "El procedimiento no exige verificar los dos indicadores disponibles (el clic característico de final de carrera y la posición visual de los diabolos bajo el tragaluces), sino solo uno a elección. El control único mediante el clic característico aumenta el riesgo de error humano, particularmente en entornos ruidosos como los trabajos en vía. Además, el ventanal del tragaluces estaba sucio, impidiendo la verificación visual de los diabolos, y la lista de verificación de inspección no especifica explícitamente la limpieza de dicho ventanal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El Organismo de Investigación no emite recomendaciones adicionales dado que Infrabel ya propuso medidas correctivas: oficialización de un rol «agente iniciado – agente autorizado», adaptación de la formación A.R.E.T., elaboración de instrucciones específicas para la maniobra de agujas en vías fuera de servicio y adaptación de la lista de verificación E12 para incluir la limpieza del tragaluces del motor de la aguja.",
+ "fecha": "2020-04-14",
+ "titulo_erail": "Train derailment, 14-04-20, Tubize (Belgium)",
+ "ubicacion_erail": "Tubize",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6917535,
+ "lng": 4.2058358,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tubize",
+ "estacion": "Tubize"
+}

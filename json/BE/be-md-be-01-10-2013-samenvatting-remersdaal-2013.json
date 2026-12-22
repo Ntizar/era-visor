@@ -1,0 +1,40 @@
+{
+ "id": "be-md-be-01-10-2013-samenvatting-remersdaal-2013",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2013/BE 01.10.2013 samenvatting_Remersdaal_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías en Remersdaal (Bélgica), 1 de octubre de 2013",
+ "fecha_suceso": "2013-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Remersdaal",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 24",
+  "texto": "Vía B de la línea 24, antes de la estación de Remersdaal, semáforo B335"
+ },
+ "entidades": [],
+ "resumen": "El 1 de octubre de 2013, un segundo tren de mercancías (Z65292) embistió por la parte trasera contra un primer tren de mercancías (E47540) que se encontraba detenido ante un semáforo cerrado permisivo cerca de la estación de Remersdaal. El maquinista del segundo tren había rebasado el semáforo cerrado a la vista conforme al procedimiento, pero en ese momento el semáforo del primer tren cambió a verde, lo que pudo inducir un error de percepción. La colisión provocó daños considerables en el material rodante, sin víctimas mortales.",
+ "causa_directa": "Error de percepción y automatismo del maquinista del segundo tren al rebasar el semáforo cerrado permisivo B335 a la vista, agravado por la ausencia de un semáforo de cierre visible (incompatible con el soporte del vagón) y la activación tardía del freno de emergencia.",
+ "causas_sistemicas": "La normativa no prevé contacto entre el maquinista y el centro de control durante el rebasamiento de un semáforo cerrado permisivo no vigilado; eficacia insuficiente de los sistemas TBL1+ y ETCS niveles 1 y 2 para apoyar al maquinista en conducciones a la vista; incompatibilidad entre señales de cierre y soportes de ciertos vagones; falta de mecanismos técnicos de contención como ETCS nivel 3 o RCAS.",
+ "recomendaciones": [
+  "Que los actores del sector ferroviario reflexionen sobre los riesgos de colisión derivados del adelantamiento de un tren a otro que le precede e identifiquen medidas de control y contención a nivel organizativo, técnico u operativo.",
+  "Adoptar medidas para gestionar los riesgos identificados de fallo de la batería de la señal de cierre.",
+  "Adoptar medidas para resolver la incompatibilidad entre las señales de cierre y los soportes de las señales de cierre en los vagones.",
+  "Adoptar medidas necesarias para sensibilizar al personal sobre la transmisión de la información y la aplicación de los procedimientos descritos en el VBS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

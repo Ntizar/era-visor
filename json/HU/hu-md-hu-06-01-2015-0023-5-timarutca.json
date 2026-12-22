@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-hu-06-01-2015-0023-5-timarutca",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/HU 06 01 2015-0023-5_Timarutca.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0023-5",
+ "titulo": "Descarrilamiento de un tren suburbano en la parada Tímár utca de Budapest el 6 de enero de 2015",
+ "fecha_suceso": "2015-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tímár u.",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Szentendre–Batthyány tér (BHÉV)",
+  "texto": "Parada Tímár u., durante la fase de frenado al aproximarse a la parada, sentido Szentendre hacia Budapest Batthyány tér"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El tren suburbano BHÉV n.º 4093, compuesto por seis coches, descarriló con dos ejes del bogie delantero del coche remolque n.º 774 al aproximarse a la parada Tímár u. en fase de frenado. El bogie descarrilado recorrió unos 50 metros dañando durmientes, tornillos de riel, borde del andén y cables del enclavamiento. No se identificó una causa directa única; la investigación determinó que los componentes de suspensión instalados no eran adecuados, los sistemas eran asimétricos, y existía una distorsión plana en la vía cuya reparación no se realizó o no fue duradera tras los trabajos de mantenimiento tres semanas antes. No hubo heridos ni fallecidos.",
+ "causa_directa": "No fue posible identificar una causa directa relacionada claramente con el descarrilamiento. La coincidencia de factores desfavorables —suspensión asimétrica del vehículo, distorsión plana no corregida en la vía y fallo de mando que provocaba tirón— contribuyó conjuntamente al suceso.",
+ "causas_sistemicas": "El sistema de mantenimiento de la compañía ferroviaria no garantiza la conformidad de los muelles ni evita la instalación de piezas no conformes. El taller no dispone de un método fiable para medir la carga de las ruedas. Los trabajos de regulación de vía realizados tres semanas antes no se ejecutaron correctamente o su efecto no fue duradero. Las mediciones de supervisión de vía evalúan las distorsiones planas con longitudes base que no corresponden a la separación de ejes de los vehículos que circulan por la línea.",
+ "recomendaciones": [
+  "BA2015-0023-5-01: La KBSZ propone a la Autoridad Nacional de Transporte que revise la eficacia de las normas y prácticas de supervisión de vía de la red BHÉV y las modifique si es necesario, a fin de aplicar una longitud base adecuada a la separación de ejes de los trenes que circulan.",
+  "La Vb llama la atención de la compañía ferroviaria sobre la necesidad de ejecutar el programa de mejora del sistema de mantenimiento elaborado durante la investigación.",
+  "La Vb llama la atención sobre la correcta calidad de ejecución de los trabajos de regulación de la vía y sobre la verificación precisa de la eficacia de la intervención."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-01-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

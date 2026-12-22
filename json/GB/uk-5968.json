@@ -1,0 +1,51 @@
+{
+ "id": "uk-5968",
+ "pais": "GB",
+ "erail_id": "UK-5968",
+ "md_es": "md-es/UK/2019/R022020_200206_Beddgelert_16042019.md",
+ "modelo": "qwen4-max",
+ "expediente": "02/2020",
+ "titulo": "Locomotora diésel desbocada al descender hacia la estación de Beddgelert, Welsh Highland Railway (Gwynedd)",
+ "fecha_suceso": "2019-04-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Beddgelert",
+  "provincia": "Gwynedd, Gales del Norte",
+  "pk": null,
+  "linea": "Welsh Highland Railway (Caernarfon–Porthmadog)",
+  "texto": "Pendiente de 1 en 40 descendiendo hacia la estación de Beddgelert; la locomotora atravesó la estación, rebasó la señal de salida en peligro y recorrió unos 1,7 km por la sección de vía única hasta detenerse donde la pendiente se niveló (zona del puente Bryn-y-Felin)"
+ },
+ "entidades": [
+  "Festiniog Railway Company",
+  "Welsh Highland Railway",
+  "Ffestiniog Railway",
+  "Heritage Railway Association",
+  "Office of Rail and Road"
+ ],
+ "resumen": "Sobre las 09:17 horas del 16 de abril de 2019, la locomotora diésel «Vale of Ffestiniog» no pudo detenerse mientras descendía una pendiente de 1 en 40 hacia la estación de Beddgelert, en el ferrocarril de vía estrecha Welsh Highland Railway (Gwynedd). Atravesó la estación a unos 10 mph (16 km/h), rebasó una señal en peligro y entró sin autorización en una sección de vía única. El maquinista intentó varias formas de aumentar el esfuerzo de frenado sin lograr reducir la velocidad; tras recorrer unos 1,7 km la locomotora se detuvo al aplanarse la pendiente. Nadie resultó herido y no había otros trenes en la vía en ese momento.",
+ "causa_directa": "Los frenos de la locomotora habían sido modificados de forma que limitaba el movimiento de las balatas; junto con el estado de ajuste de los frenos y las condiciones húmedas del día, esto impidió aplicar la fuerza de frenado necesaria para reducir la velocidad en la pendiente.",
+ "causas_sistemicas": "La modificación del sistema de frenado no fue documentada ni controlada adecuadamente y el problema pasó inadvertido durante los 18 años transcurridos desde que se realizó; deficiencias en la gestión del cambio de ingeniería y en el control y documentación de los procesos de mantenimiento (no existía un procedimiento documentado de inspección de frenos). Además, el sistema de seguridad «hombre muerto» (deadman) no estaba activado durante la conducción en solitario, y las investigaciones internas del ferrocarril sobre sus propios incidentes no identificaban los problemas sistémicos subyacentes.",
+ "recomendaciones": [
+  "Festiniog Railway Company: desarrollar e implementar un proceso sólido de gestión de cambios de ingeniería que abarque todo el material rodante y las locomotoras.",
+  "Festiniog Railway Company: revisar sistemáticamente cómo supervisa, garantiza y registra la inspección y el mantenimiento de los frenos y otros sistemas críticos para la seguridad de su material rodante y locomotoras, e implementar medidas para corregir las deficiencias encontradas.",
+  "Festiniog Railway Company: revisar los arreglos de trabajo en solitario y la política de uso de los sistemas «deadman» instalados cuando los trenes sean conducidos por una sola persona, actualizando el libro de reglas con los cambios.",
+  "Heritage Railway Association: difundir el aprendizaje de seguridad de este informe entre sus miembros y la industria de ferrocarriles patrimoniales, destacando la evaluación de riesgos de los cambios de ingeniería, el mantenimiento adecuado de los sistemas críticos para la seguridad y la investigación exhaustiva de los factores subyacentes a accidentes e incidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tres puntos de aprendizaje para ferrocarriles patrimoniales: evaluar, verificar y documentar las modificaciones críticas para la seguridad; comprender los riesgos de todos los sistemas críticos para la seguridad y la dependencia del rendimiento humano; e investigar a fondo los incidentes. Tras el suceso, FRC restauró la geometría original de la transmisión de freno, documentó el procedimiento de ajuste de las locomotoras «Vale of Ffestiniog» y «Caernarfon Castle», añadió testigos para la comprobación diaria del ajuste de frenos e inició formación en investigación de accidentes y factores humanos.",
+ "fecha": "2019-04-16",
+ "titulo_erail": "Runaway, 16-04-19, Beddgelert (United Kingdom)",
+ "ubicacion_erail": "Beddgelert",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.0117659,
+ "lng": -4.1078052,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Beddgelert",
+ "estacion": "Beddgelert"
+}

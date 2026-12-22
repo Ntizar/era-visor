@@ -1,0 +1,44 @@
+{
+ "id": "uk-5766",
+ "pais": "GB",
+ "erail_id": "UK-5766",
+ "md_es": "md-es/UK/2018/R052019_190625_Dollands_Moor_04092018.md",
+ "modelo": "qwen4-max",
+ "expediente": "05/2019",
+ "titulo": "Colisión entre un tren de mercancías y un buggy de servicio en el patio de Dollands Moor, Kent",
+ "fecha_suceso": "2018-09-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dollands Moor",
+  "provincia": "Kent",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel que abarca varias vías muertas en el extremo oeste del patio de mercancías de Dollands Moor, situado entre Sandling y Folkestone West, a 3,5 km del portal británico del Túnel de la Mancha"
+ },
+ "entidades": [
+  "DB Cargo",
+  "Office of Rail and Road"
+ ],
+ "resumen": "Aproximadamente a las 03:39 h del 4 de septiembre de 2018, un tren de mercancías que entraba en el patio de Dollands Moor a 22 mph (35 km/h) colisionó con un pequeño buggy de gasolina detenido en un paso a nivel del extremo oeste del patio. El maquinista solo vio el buggy poco antes del impacto y no pudo detenerse a tiempo. El maniobrador que iba sentado en el buggy intentó saltar a un lado, pero fue arrastrado más de 20 metros y sufrió lesiones que le cambiaron la vida; el maquinista resultó ileso. El buggy fue empujado unos 105 metros hasta la detención del tren y se produjo un incendio grave que lo destruyó y dañó la cabina delantera de la locomotora. La costumbre y la práctica en el patio habían normalizado el uso de los pasos a nivel por los buggies sin protección de señales, en lugar del paso subterráneo disponible.",
+ "causa_directa": "El vehículo todo terreno (buggy) se encontraba en una posición insegura sobre el paso a nivel cuando el tren se aproximaba, y su conductor no era consciente de estar en la trayectoria del tren hasta que fue demasiado tarde para evitar las lesiones.",
+ "causas_sistemicas": "La gestión por parte de DB Cargo del uso de buggies, pasos subterráneos y pasos a nivel en Dollands Moor fue inadecuada: la costumbre y la práctica normalizaron cruzar los pasos a nivel sin protección de señalización en lugar de usar el paso subterráneo del extremo este (cuya iluminación estaba averiada), desapareció de la documentación el requisito de usar los pasos subterráneos, no había barreras, señales ni instrucciones escritas, la formación y la mentoría transmitían la práctica insegura, los buggies no eran visibles para los maquinistas, las evaluaciones de riesgos, visitas y auditorías de seguridad pasaron por alto el problema y no se implantó la acción de suspender su uso hasta completar la formación; además, hubo deficiencias de supervisión corporativa, agravadas por la vacante durante más de 12 meses del puesto de gerente de entrega de servicio.",
+ "recomendaciones": [
+  "Recomendación 1 a DB Cargo: mejorar los arreglos de gestión de seguridad en Dollands Moor, garantizando sistemas seguros de trabajo documentados y respaldados por evaluaciones de riesgos adecuadas para el movimiento de personas y vehículos hacia y desde los trenes.",
+  "Recomendación 1 a DB Cargo: garantizar que los vehículos utilizados en o cerca de la vía en explotación sean visibles para los maquinistas (balizas intermitentes naranjas, material reflectante, color apropiado).",
+  "Recomendación 1 a DB Cargo: considerar la reinstalación de uno o ambos pasos subterráneos y prever su mantenimiento futuro si se requiere su uso por vehículos.",
+  "Recomendación 1 a DB Cargo: establecer arreglos adecuados para idear, documentar, comprobar y supervisar los sistemas seguros de trabajo.",
+  "Recomendación 2 a DB Cargo: revisar y, si es necesario, mejorar la supervisión corporativa y la verificación de los arreglos de seguridad y la supervisión de seguridad en todas las ubicaciones de DB Cargo del Reino Unido."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Las recomendaciones se dirigen también a la Office of Rail and Road conforme al artículo 12 de las Reglamentaciones de Ferrocarriles de 2005. DB Cargo comunicó acciones ya adoptadas: retirada del buggy restante, proyecto nacional de radios digitales con grabación de llamadas, sistema centralizado de gestión documental de seguridad y revisión de las instrucciones de la caja de enclavamiento.",
+ "fecha": "2018-09-04",
+ "titulo_erail": "Accident to persons caused by RS in motion, 04-09-18, Dollands Moor yard (United Kingdom)",
+ "ubicacion_erail": "Dollands Moor yard",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

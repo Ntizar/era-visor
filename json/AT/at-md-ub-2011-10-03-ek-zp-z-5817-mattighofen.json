@@ -1,0 +1,48 @@
+{
+ "id": "at-md-ub-2011-10-03-ek-zp-z-5817-mattighofen",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/UB_2011_10_03_EK_ZP_Z_5817_Mattighofen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.268-IV/BAV/UUB/SCH/2011",
+ "titulo": "Colisión del tren Z 5817 con un turismo en paso a nivel entre Munderfing y Mattighofen (Austria)",
+ "fecha_suceso": "2011-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Munderfing",
+  "provincia": "Alta Austria",
+  "pk": "16,604",
+  "linea": "Steindorf bei Straßwalchen – Braunau am Inn",
+  "texto": "Paso a nivel (EK) en km 16,604, tramo libre antes de la señal avanzada de entrada «a» de Bf Mattighofen, entre Bf Munderfing y Bf Mattighofen, sobre la calle municipal Stallhofnerstraße"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen",
+  "ÖBB Infrastruktur AG",
+  "ÖBB Personenverkehr AG",
+  "ÖBB Produktion GmbH"
+ ],
+ "resumen": "El 3 de octubre de 2011 a las 14:33 h, el tren regional Z 5817 colisionó con un turismo (PKW) en el paso a nivel del km 16,604 entre las estaciones de Munderfing y Mattighofen, en la línea Steindorf bei Straßwalchen – Braunau am Inn. El conductor del turismo falleció; los viajeros y el personal del tren resultaron ilesos. El maquinista detectó la aproximación del turismo, emitió señal acústica de atención e inició frenado de emergencia, pero no pudo evitar la colisión. La causa fue que el conductor del turismo cruzó el paso a nivel pese a la aproximación del tren, incumpliendo la Ordenanza sobre Pasos a Nivel.",
+ "causa_directa": "Incumplimiento de las disposiciones de la Ordenanza sobre Pasos a Nivel (EKVO) por parte del usuario de la vía pública: el conductor del PKW cruzó el paso a nivel protegido con cruz de San Andrés sin respetar la aproximación del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Se propone una revisión del paso a nivel en colaboración con el gestor de infraestructura ferroviaria y el titular de la responsabilidad de la construcción de carreteras. Destinatario: Landeshauptmann de Alta Austria.",
+  "Garantizar que se implemente la gestión de emergencias. Destinatario: IM (gestor de infraestructura)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0735493,
+ "lng": 13.1798653,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Munderfing",
+ "estacion": "Munderfing"
+}

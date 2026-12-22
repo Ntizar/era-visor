@@ -1,0 +1,45 @@
+{
+ "id": "hu-10011",
+ "pais": "HU",
+ "erail_id": "HU-10011",
+ "md_es": "md-es/HU/2021/HU-10011 - 2021-0039-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0039-5",
+ "titulo": "Descarrilamiento de tren de mercancías en el desvío de cruce n.º 73 de la estación de Murakeresztúr (Hungría)",
+ "fecha_suceso": "2021-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Murakeresztúr",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío de cruce n.º 73, vía I, acceso a la estación de Murakeresztúr desde Őrtilos"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "PKP Cargo International HU Zrt."
+ ],
+ "resumen": "El 17 de enero de 2021, la locomotora de un tren de mercancías que entraba en la estación de Murakeresztúr procedente de Őrtilos circuló por el desvío de cruce n.º 73 en la vía I, pero los vagones entraron en la vía II. Los dos primeros vagones descarrilaron (6 y 2 ejes respectivamente) y un contenedor cayó del primero. La causa directa fue un defecto del desvío: faltaba el bloqueo de alambre en el pasador que asegura la unión entre el carril de punta y la barra de unión, lo que permitió que ambos carriles de punta se ajustaran al carril base. El defecto probablemente se originó unos 3 meses antes durante un ajuste del desvío y no fue repuesto ni detectado en las verificaciones posteriores.",
+ "causa_directa": "Defecto del desvío de cruce n.º 73: ausencia del bloqueo de alambre en el pasador que asegura la unión entre el carril de punta y la barra de unión, lo que provocó que el pasador se saliera de su posición y ambos carriles de punta se ajustaran al carril base desde la dirección de llegada del tren.",
+ "causas_sistemicas": "El bloqueo de alambre probablemente se desmontó unos 3 meses antes durante un ajuste del desvío y no se repuso; la deficiencia no fue detectada ni corregida en tres verificaciones sucesivas. Además, el desvío estaba clasificado como permanentemente cerrado, por lo que no era necesario realizar una comprobación de utilizabilidad antes de la llegada del tren, eliminando así una barrera de protección adicional.",
+ "recomendaciones": [
+  "BA2021-0039-5-01 — Destinatario: Departamento Principal de Autoridad Ferroviaria del ITM. Responsable de la implantación: MÁV Magyar államvasutak Zrt. Realizar un análisis de riesgo sobre las condiciones bajo las cuales los desvíos pueden mantenerse permanentemente cerrados y, en función de su resultado, modificar las normas al respecto según sea necesario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "MÁV Zrt. formuló observación divergente contra la recomendación BA2021-0039-5-01, argumentando que la avería (ausencia de fijación de alambre) no queda cubierta por la comprobación de utilizabilidad independientemente del estado del desvío, y que la norma vigente debe seguir aplicándose.",
+ "fecha": "2021-01-17",
+ "titulo_erail": "Train derailment, 17/1/2021, Murakeresztúr",
+ "ubicacion_erail": "Murakeresztúr",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3638317,
+ "lng": 16.8766647,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Murakeresztúr",
+ "estacion": "Murakeresztúr"
+}

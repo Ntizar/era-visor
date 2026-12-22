@@ -1,0 +1,48 @@
+{
+ "id": "de-md-untersuchungsbericht-20150407-eschhofen-zugentgleisung",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Untersuchungsbericht_20150407_Eschhofen,_Zugentgleisung.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-04/003-3323",
+ "titulo": "Descarrilamiento del RB 15423 por rotura de eje en la estación de Eschhofen (Alemania)",
+ "fecha_suceso": "2015-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eschhofen",
+  "provincia": null,
+  "pk": "66,2",
+  "linea": "línea 3610 (tramo Limburg an der Lahn – Frankfurt am Main)",
+  "texto": "Salida de la estación de Eschhofen, desvío 611, pk 66,2"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Regio AG"
+ ],
+ "resumen": "El 07.04.2015 sobre las 11:23 h, el tren regional RB 15423 descarrila en la salida de la estación de Eschhofen con el bogie trasero del material tractor en el desvío 611. La causa fue la rotura por fatiga del eje de un juego de ruedas del segundo bogie del material tractor 91 80 6143 021-4, originada por inclusiones no metálicas en la microestructura del eje que favorecieron la formación y propagación de grietas de fatiga. El tren había circulado previamente desde Limburg (Lahn) con tirones leves y temperatura elevada en los rodamientos del eje afectado, señales que no fueron suficientemente tenidas en cuenta para detener el servicio. Una persona resultó levemente herida durante la evacuación y se produjeron daños materiales en infraestructura y vehículo.",
+ "causa_directa": "Rotura por fatiga del eje de un juego de ruedas en el segundo eje del bogie trasero del material tractor 91 80 6143 021-4, causada por inclusiones no metálicas en la microestructura del eje que originaron grietas de fatiga longitudinales. La ampliación de la medida Ar provocó marcas de golpe en los guía-ruedas y, al pasar por el desvío 611 en Eschhofen, se produjo el descarrilamiento del segundo bogie.",
+ "causas_sistemicas": "Defectos de fabricación en los ejes de juegos de ruedas (inclusiones no metálicas en el material A4T) que aumentan el riesgo de formación de grietas de fatiga. Se han detectado casos similares en otros ejes BR 143 en 2003 y 2014, todos fabricados en la fábrica de Ilsenburg. Además, la decisión del maquinista y del despachador de continuar el viaje desde Limburg a pesar de los tirones y la temperatura elevada en los rodamientos no fue la más adecuada según los protocolos de eliminación de peligros.",
+ "recomendaciones": [
+  "DB Regio AG: Directriz IW-P (S) 137/2015 — inspección ampliada de los ejes de juegos de ruedas mediante sondeo axial (HPS) para detectar precozmente posibles formaciones de grietas.",
+  "DB Regio AG: Ampliación del ámbito de ensayo mediante ajuste de software en los ensayos UT (HPS), permitiendo detectar defectos a partir de 2 mm en la zona del taladro longitudinal.",
+  "DB Regio AG: Instrucción W-R-012/2015 — sensibilización del personal de conducción respecto a la detección de roturas de ejes en explotación (tirones, funcionamiento irregular, traqueteo).",
+  "Empresas EVU adquirentes de BR 143 (RBH Logistik GmbH, Mitteldeutsche Eisenbahn GmbH): Incorporación de la directriz IW-P(S) 137/2015 a sus programas de mantenimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3937793,
+ "lng": 8.1057124,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eschhofen",
+ "estacion": "Eschhofen"
+}

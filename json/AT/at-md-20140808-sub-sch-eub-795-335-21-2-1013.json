@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20140808-sub-sch-eub-795-335-21-2-1013",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20140808_SUB_SCH_EUB_795.335 21.2.1013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.335-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión del Z 167 con instalación de infraestructura y descarrilamiento del Z 20261 en Viena Hütteldorf",
+ "fecha_suceso": "2013-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wien Hütteldorf",
+  "provincia": "Viena",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Viena Hütteldorf"
+ },
+ "entidades": [
+  "ÖBB Personenverkehr AG",
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "El tren RailJet Z 167 colisionó con una instalación de infraestructura en la estación de Viena Hütteldorf, y a continuación el tren Z 20261 descarriló tras chocar con parte del vehículo desprendido. La causa fue la apertura no detectada de una puerta de acceso lateral del RailJet durante la marcha, que se abrió al pasar por un túnel y golpeó una instalación fija. El suceso ocurrió debido a la pérdida del suministro eléctrico de 400V que impidió la supervisión del estado de las puertas.",
+ "causa_directa": "La puerta de acceso lateral del tren RailJet se abrió durante la marcha al perderse el suministro eléctrico de 400V, lo que desactivó la supervisión de puertas. La hoja de la puerta se deformó fuera del perfil del vehículo, probablemente por efectos aerodinámicos en la boca de un túnel, y colisionó con una instalación de infraestructura.",
+ "causas_sistemicas": "La pérdida del suministro eléctrico de 400V impidió la supervisión del estado de las puertas cerradas con llave. No existían medidas constructivas para supervisar puertas cerradas en escenarios de fallo eléctrico. La normativa interna (BF-RailJet) sobre retirada del servicio de trenes con averías de puertas no contemplaba adecuadamente los efectos aerodinámicos del tráfico de alta velocidad. Además, el cambio reciente en la instalación telefónica del puesto de mando dificultó la comunicación entre el personal de señalización.",
+ "recomendaciones": [
+  "Comprobar si el término «Reisende» (viajeros) en todos los compendios normativos aprobados por las autoridades ferroviarias debe ser sustituido por el término «Fahrgäste» (pasajeros). Destinatario: NSA – todas las empresas ferroviarias de Austria.",
+  "Desarrollar e implantar puntos de control de recorrido de tren capaces de detectar anomalías en el gálibo, como puertas abiertas o deformadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-02-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1973277,
+ "lng": 16.2612741,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Hütteldorf",
+ "estacion": "Wien Hütteldorf"
+}

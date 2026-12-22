@@ -1,0 +1,42 @@
+{
+ "id": "no-md-s-ter-060806",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Sæter-060806.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/03",
+ "titulo": "Descarrilamiento de un tranvía SL95 en la parada de Sæter, Ekebergbanen, Oslo",
+ "fecha_suceso": "2006-08-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sæter",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ekebergbanen, línea 18/19",
+  "texto": "Desvío justo antes de la parada de Sæter, sentido Ljabru–centro de Oslo"
+ },
+ "entidades": [
+  "Oslo Sporvognsdrift AS",
+  "Kollektivtransportproduksjon AS"
+ ],
+ "resumen": "El 6 de agosto de 2006 a las 21:23, un tranvía tipo SL95 nº 157 descarriló en un desvío de la línea 18/19 (Ekebergbanen) justo antes de la parada de Sæter, dirigiéndose desde Ljabru hacia el centro de Oslo. El último bogie descarriló y el coche trasero chocó contra un mástil de catenaria. No hubo lesiones personales y los daños fueron menores en el tranvía, la vía, el desvío y el mástil. La velocidad registrada al entrar en el desvío era de 23,8 km/h, superando el límite de 15 km/h para esta maniobra.",
+ "causa_directa": "Combinación de labios de las ruedas considerablemente por debajo de las medidas límite, corona de giro relativamente lenta, velocidad excesiva al entrar en el desvío y contrapendiente negativa leve en el desvío.",
+ "causas_sistemicas": "Las alturas de los labios de las ruedas estaban muy por debajo del límite sin que se detectara en varias revisiones de los 3.000 km. Existía incertidumbre sobre cómo se establecieron las medidas límite de las ruedas y si constituían un límite de intervención o de prohibición de circulación. Se recibía información contradictoria sobre los valores límite entre diferentes fuentes, lo que indicaba incertidumbre organizativa sobre la normativa vigente.",
+ "recomendaciones": [
+  "JB n.º 2007/07T – La Autoridad Ferroviaria del Estado (Statens jernbanetilsyn) debería valorar imponer a Oslo Sporvognsdrift AS la revisión y mejora del sistema de límites de las ruedas y de la vía, identificando los límites de seguridad y especificando claramente las medidas a adoptar en caso de superación.",
+  "JB n.º 2007/08T – La Autoridad Ferroviaria del Estado (Statens jernbanetilsyn) debería valorar imponer a Oslo Sporvognsdrift AS la verificación de que los límites y las medidas a adoptar en caso de superación son conocidos por el personal afectado y se aplican en la práctica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-08-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

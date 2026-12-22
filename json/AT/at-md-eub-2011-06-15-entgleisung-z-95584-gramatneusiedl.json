@@ -1,0 +1,47 @@
+{
+ "id": "at-md-eub-2011-06-15-entgleisung-z-95584-gramatneusiedl",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/EUB_2011_06_15_Entgleisung_Z_95584_Gramatneusiedl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.248-IV/BAV/UUB/SCH/2011",
+ "titulo": "Descarrilamiento del tren 95584 en la estación de Gramatneusiedl, vía 3, km 19,587 (Austria)",
+ "fecha_suceso": "2011-06-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gramatneusiedl",
+  "provincia": "Niederösterreich",
+  "pk": "19,587",
+  "linea": "Línea 11801",
+  "texto": "Estación de Gramatneusiedl, vía 3, zona de curva de transición con radio de 1750 m sin peralte"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El 15 de junio de 2011, el tren de mercancías 95584 descarriló en la vía 3 de la estación de Gramatneusiedl, en la línea 11801, a aproximadamente el km 19,587. El descarrilamiento se produjo en una zona de curva de transición donde se detectaron hundimientos significativos en la vía (aproximadamente 30 mm en el carril izquierdo). La causa principal fue la descarga de las ruedas debida a defectos de posición de la vía (nivel relativo) que no fueron reconocidos durante la medición manual periódica.",
+ "causa_directa": "Descarga de las ruedas debido a los defectos de posición de la vía (nivel relativo) no reconocidos mediante la medición manual. El vagón descarrilado intensificó la descarga mediante distribución de carga desfavorable y estado de acoplamiento no conforme a normativa debido a la ausencia de un tope.",
+ "causas_sistemicas": "Los defectos de posición de la vía en estado sin carga no fueron detectados por la medición manual periódica. Los valores de torsión según DB IS2-T1 superaban en un 44% el valor admisible según EisbBBV. La verificación periódica de otras vías principales con velocidad limitada se realizaba solo cada 2 años mediante medición manual, sin uso de carro de medición.",
+ "recomendaciones": [
+  "Garantizar que los resultados de las inspecciones periódicas de las instalaciones operativas (medición manual con galga o medición con carro de mano electrónico) se conserven. Dirigida a: IM (A-2012/003)",
+  "Garantizar que otras vías principales sin limitación de la velocidad programada deban ser verificadas periódicamente en plazos más cortos mediante carro de medición. Dirigida a: IM (A-2012/004)",
+  "Garantizar que en DB IS2-T1, punto 3.1.6, los valores relativos a la torsión de 5 m de curvas de transición para la medición manual no superen el valor admisible según § 6 apdo. 5 EisbBBV. Debe considerarse la vía sin carga. Dirigida a: IM (A-2012/005)",
+  "Garantizar que, mediante un proceso continuo de mejora con participación de expertos internos y externos, el DB IS2-T1 se adapte a las TSI, EN y demás normativas vigentes. Dirigida a: IM / BMVIT (A-2012/006)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.036295,
+ "lng": 16.4883328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gramatneusiedl",
+ "estacion": "Gramatneusiedl"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2011-384-5-080811",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-384-5-080811.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-384-5",
+ "titulo": "Caída de pasajera desde tren de viajeros n.º 9202 entre Tatabánya y Tata (Hungría)",
+ "fecha_suceso": "2011-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "779",
+  "linea": null,
+  "texto": "Entre las estaciones de Tatabánya y Tata, pk 779+16, vía izquierda, en dirección de la marcha"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "GySEV Zrt.",
+  "Deutsche Bahn AG"
+ ],
+ "resumen": "El 8 de agosto de 2011, una pasajera del tren de viajeros de larga distancia n.º 9202, con origen en Budapest-Keleti y destino Szombathely y Sopron, cayó por la puerta abierta del último vagón (tipo Halberstadt) entre las estaciones de Tatabánya y Tata, en el pk 779. La mujer falleció tras ser trasladada al hospital. El comité de investigación determinó que el dispositivo de cierre dependiente de la velocidad del vagón no funcionaba y que la puerta estaba abierta en el momento del accidente. La pasajera pretendía cruzar el vestíbulo del vagón y, probablemente al perder el equilibrio, cayó por la puerta abierta.",
+ "causa_directa": "El dispositivo de accionamiento de las puertas dependiente de la velocidad del vagón no funcionó, por lo que dos puertas podían permanecer abiertas. Es muy probable que la pasajera perdiera el equilibrio en el vestíbulo del vagón y cayera por la puerta de acceso abierta.",
+ "causas_sistemicas": "La puerta corredera interior presentaba un atasco que requería mayor fuerza para abrirla y el suelo del vestíbulo tenía una pendiente hacia las puertas que contribuía a la pérdida de equilibrio. No existía un mecanismo de retroalimentación funcional desde la explotación hacia el sistema de mantenimiento de los vagones, ni durante las inspecciones se detectaban y reparaban con frecuencia las averías. El revisor de billetes jefe no era consciente de sus obligaciones de control y supervisión.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

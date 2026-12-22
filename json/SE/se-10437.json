@@ -1,0 +1,48 @@
+{
+ "id": "se-10437",
+ "pais": "SE",
+ "erail_id": "SE-10437",
+ "md_es": "md-es/SE/2023/se-10437 - final report shk 2024_14 slutrapport - iggesund.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-9/23",
+ "titulo": "Descarrilamiento de tren de viajeros SJ entre Iggesund y Hudiksvall por deslizamiento de terraplén tras tormenta Hans",
+ "fecha_suceso": "2023-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gävleborg",
+  "pk": "254+520",
+  "linea": "tramo entre Iggesund y Hudiksvall (Estocolmo–Sundsvall)",
+  "texto": "pk 254+520, tramo entre Iggesund y Hudiksvall, sentido Sundsvall"
+ },
+ "entidades": [
+  "SJ AB",
+  "Trafikverket",
+  "Transportstyrelsen",
+  "SOS Alarm Sverige AB"
+ ],
+ "resumen": "El 7 de agosto de 2023, durante la tormenta Hans, el tren de viajeros SJ 50562 (Estocolmo C–Sundsvall, ~100 pasajeros) descarriló tres de sus cuatro vagones al pasar por un terraplén que se había deslizado entre Iggesund y Hudiksvall. El maquinista de un tren anterior había informado del inicio del deslizamiento, pero solo se redujo la velocidad a 40 km/h en lugar de cerrar la línea. La causa directa fue que el drenaje no estaba dimensionado para el caudal de agua del temporal sobre un suelo ya saturado. La intervención de rescate se retrasó más de diez minutos por falta de localización precisa del accidente.",
+ "causa_directa": "El drenaje en el lugar no estaba dimensionado para el caudal de agua producido durante el temporal Hans. Grandes cantidades de precipitación sobre un suelo ya saturado socavaron el terraplén, afectando su capacidad portante y provocando el colapso cuando el tren pasó.",
+ "causas_sistemicas": "Trafikverket no gestionó adecuadamente los riesgos del temporal Hans a nivel sistémico ni en la dirección operativa regional. Los documentos normativos para grandes cantidades de lluvia solo se conocían parcialmente y no se habían implementado en el centro de tráfico pertinente. La alta carga de trabajo del despachador de tráfico pudo haber dificultado la evaluación correcta de la información del maquinista. Se cuestiona si la vigilancia de las precipitaciones y el uso de apoyos disponibles fueron suficientes. Se observan deficiencias en la cultura de seguridad y un posible desequilibrio entre requisitos de seguridad y de producción.",
+ "recomendaciones": [
+  "A Transportstyrelsen: llevar a cabo una supervisión dirigida a cómo Trafikverket fomenta una cultura de seguridad positiva, teniendo en cuenta la investigación sobre cultura de seguridad realizada entre 2015 y 2017. (R1)",
+  "A Trafikverket: garantizar que la inspección de seguridad u otro tipo de control comprenda los objetos que tienen impacto en el terraplén y el drenaje del terraplén. (R2)",
+  "A Trafikverket: garantizar que los documentos y procedimientos establecidos se implementen y que se supervise el cumplimiento de los procedimientos y las listas de verificación. (R3)",
+  "A Trafikverket: crear mejores bases y apoyo para las funciones encargadas de identificar y evaluar riesgos y áreas problemáticas. (R4)",
+  "A Trafikverket: en colaboración con empresas ferroviarias, elaborar apoyo para la evaluación y criterios para maquinistas y despachadores de tráfico a la hora de informar y evaluar averías repentinas o riesgos en la vía, incluyendo la identificación y clarificación de la información que un maquinista debe facilitar al despachador. (R5)",
+  "A Trafikverket: investigar la necesidad y posibilidades de aumentar la información sobre talas de bosques que afectan a la infraestructura u otros cambios en el uso del suelo que afecten al escurrimiento superficial junto a la red ferroviaria e introducir un procedimiento si procede. (R6)",
+  "A Trafikverket: en consulta con SOS Alarm Sverige AB y las empresas ferroviarias, elaborar una forma de poder localizar un accidente ferroviario sin demora. (R7)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-08-07",
+ "titulo_erail": "Train derailment, 07/08/2023, Iggesund - Hudiksvall",
+ "ubicacion_erail": "Iggesund - Hudiksvall",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

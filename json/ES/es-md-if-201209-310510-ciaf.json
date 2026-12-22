@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-201209-310510-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-201209-310510-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0066/2009",
+ "titulo": "Arrollamiento de un niño en paso a nivel clase C de Sant Guim de Freixenet (Lérida)",
+ "fecha_suceso": "2009-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sant Guim de Freixenet",
+  "provincia": "Lérida",
+  "pk": "253+775",
+  "linea": "220 Lérida Pirineos – L'Hospitalet de Llobregat",
+  "texto": "Paso a nivel clase C en P.K. 253+775, próximo al apeadero de Sant Guim de Freixenet, tramo Cervera - Manresa, dentro del casco urbano"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 20 de diciembre de 2009 a las 17:07, el tren de viajeros de media distancia 15624 de Renfe Operadora arrolló a un niño de 9 años que cruzaba corriendo por el paso a nivel clase C situado en el P.K. 253+775 de la línea 220 Lérida Pirineos – L'Hospitalet de Llobregat, próximo al apeadero de Sant Guim de Freixenet. Las semibarreras estaban bajadas y la señalización indicaba la llegada del tren. El maquinista hizo uso del silbato y del freno de emergencia, pero no pudo evitar el arrollamiento. El niño falleció en el acto.",
+ "causa_directa": "La víctima cruzó la vía por el paso a nivel cuando circulaba el tren 15624, estando las barreras bajadas y la señalización alertando de la llegada del mencionado tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

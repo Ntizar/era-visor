@@ -1,0 +1,49 @@
+{
+ "id": "fr-md-rapport-bully-vf-290710",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2010/Rapport_Bully_VF-290710.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2010-012",
+ "titulo": "Descarrilamiento de un tren de carbón el 29 de julio de 2010 en Bully-Grenay (62)",
+ "fecha_suceso": "2010-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bully-Grenay",
+  "provincia": "Pas-de-Calais (62)",
+  "pk": null,
+  "linea": "Arras – Dunkerque",
+  "texto": "Vía 2 a la entrada de la estación de Bully-Grenay, en la primera aguja"
+ },
+ "entidades": [
+  "Fret SNCF",
+  "SNCF",
+  "RFF",
+  "LORMAFER"
+ ],
+ "resumen": "El 29 de julio de 2010 a las 11h10, los 19 vagones de cabeza del tren de mercancías 88214 de Fret SNCF, cargados de carbón, descarrilaron en la vía 2 a la entrada de la estación de Bully-Grenay (62). Los vagones se pusieron de través y obstruyeron las dos vías principales, causando daños importantes en la infraestructura a lo largo de unos 600 m. El accidente fue provocado por una disfunción del distribuidor de freno del primer vagón que bloqueó los dos primeros ejes, socavando su banda de rodadura y generando el descarrilamiento. La anomalía no pudo ser detectada a tiempo ni por los agentes ni por los detectores automáticos.",
+ "causa_directa": "Disfunción del distribuidor de freno del primer vagón del convoy que provocó el bloqueo de los dos primeros ejes, la socavación de su banda de rodadura por el roce con el riel y, posteriormente, el descarrilamiento en la primera aguja de la estación de Bully-Grenay. Dicha disfunción es probablemente debida a la presencia de partículas sólidas procedentes de un exceso de cola de sellado dejado durante la última revisión del distribuidor.",
+ "causas_sistemicas": "Deficiencia en la calidad de las intervenciones del taller reparador del distribuidor (exceso de cola de sellado no eliminado). Limitaciones del sistema de vigilancia y detección de anomalías de los trenes en marcha: los bloqueos de ejes son difíciles de detectar visualmente y los detectores automáticos DBC y DFS son poco eficaces para este tipo de anomalía.",
+ "recomendaciones": [
+  "R1 (LORMAFER): Explicitar en los documentos de reparación de los distribuidores de freno la necesidad de evitar todo exceso de productos de adhesión o de estanqueidad y, en su caso, de eliminar dichos excesos antes del remontaje del aparato. Difundir estos documentos y velar por su aplicación.",
+  "R2 (DGITM): Contribuir, a nivel europeo, a la creación y la puesta en marcha de un sistema obligatorio de cualificación y seguimiento de los talleres llamados a intervenir sobre los distribuidores de freno y, más en general, sobre los órganos más críticos para la seguridad.",
+  "R3 (RFF): Realizar una comparación, con las principales redes europeas, de la composición, la densidad y la calidad de los sistemas de vigilancia y detección de anomalías de los trenes en marcha (fuera de LAV) y una búsqueda de sistemas innovadores en proyecto o en experimentación. Compartir los resultados con las principales partes interesadas en la seguridad de la red ferroviaria nacional y extraer las enseñanzas útiles para el equipamiento de dicha red."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4486544,
+ "lng": 2.7333896,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bully - Grenay",
+ "estacion": "Bully - Grenay"
+}

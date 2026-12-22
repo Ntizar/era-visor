@@ -1,0 +1,52 @@
+{
+ "id": "be-md-final-report-houyet-02092007",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/Final report Houyet-02092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de dos vagones de un tren de mercancías entre Ottignies y Genval (Bélgica)",
+ "fecha_suceso": "2007-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Genval",
+  "provincia": null,
+  "pk": "22.566",
+  "linea": "L161 (Bruselas-Namur)",
+  "texto": "Entre Ottignies y Genval, vía B hacia Bruselas; origen del descarrilamiento en el TJS nº 78 de la estación de Ottignies (PK 29.080), parada final del convoy en PK 22.566 a la entrada de Genval"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel",
+  "SNCF Fret"
+ ],
+ "resumen": "El 2 de septiembre de 2007, el tren de mercancías E47896, con 44 vagones tolva vacíos procedentes de Creutzwald (Francia) con destino a Amberes Zandvliet, circulaba por la línea 161 entre Ottignies y Genval cuando los vagones 3º y 4º descarrilaron. El descarrilamiento se originó en el aparato de vía TJS nº 78 de la estación de Ottignies, provocado por el aflojamiento del rodamiento de la rueda derecha del primer eje del cuarto vagón. El tren continuó 6,5 km arrastrando el vagón descarrilado hasta que, en el punto de cruce 4AC a la entrada de Genval, levantó el último bogie del tercer vagón, produciéndose la rotura del enganche y la parada del tren. No hubo consecuencias humanas, pero se registraron daños importantes en la vía y en la señalización.",
+ "causa_directa": "Aflojamiento del rodamiento de la rueda derecha del primer eje del cuarto vagón, causado por la pérdida de apriete debida a la disminución del espesor del rodamiento (34 mm). El laminado del metal durante la circulación, combinado con los esfuerzos de frenado y calentamientos, provocó la rotación del rodamiento respecto a la llanta y su desunión completa.",
+ "causas_sistemicas": "La inspección técnica del tren a la salida de Creutzwald no permitió detectar una avería grave que probablemente ya existía. El código de anomalías del apéndice 1 del anexo 9 del CUU puede resultar insuficiente para detectar ruedas con llanta defectuosas. La persistencia del uso de ruedas con banda rodante, cuyo riesgo aumenta al ser menos familiares para los servicios técnicos, constituye un factor de riesgo sistémico.",
+ "recomendaciones": [
+  "Acelerar al máximo la evolución natural hacia el abandono de las ruedas con banda rodante e incluso prohibir su utilización en toda la red ferroviaria comunitaria en un plazo razonable (destinatario: empresas ferroviarias).",
+  "Adoptar medidas de prevención complementarias para reducir los riesgos del mantenimiento del uso de ruedas con banda rodante.",
+  "Reevaluar el valor del espesor mínimo de la banda de la rueda en lo que respecta a los vagones no SS.",
+  "Desarrollar un seguimiento específico de los ejes montados en caja (EMB) para asegurar la trazabilidad detallada de las operaciones de mantenimiento y controles durante su vida útil (destinatario: cada empresa ferroviaria).",
+  "Estudiar y poner en marcha un sistema de identificación adecuado para los ejes equipados con ruedas con banda rodante.",
+  "Revisar los procedimientos de inspección técnica antes de la salida de los trenes para asegurarse de su correcta ejecución, eficacia y aplicabilidad de las modalidades previstas por la reglamentación vigente (CUU, entre otras).",
+  "Considerar si la frecuencia entre inspecciones sucesivas debería tener en cuenta la distancia recorrida, en particular para ruedas con banda rodante."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe incluye también un segundo descarrilamiento ocurrido el 29/01/2008 en Houyet (tren E48816, línea L154 entre Beauraing y Dinant, PK 15.988), provocado por un vagón mal descargado (descarga parcial unilateral) no detectado en la inspección previa. Ambos accidentes refuerzan la incertidumbre sobre la eficacia de las inspecciones técnicas de trenes.",
+ "fecha": "2007-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7255244,
+ "lng": 4.5151179,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Genval",
+ "estacion": "Genval"
+}

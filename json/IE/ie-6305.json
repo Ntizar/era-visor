@@ -1,0 +1,47 @@
+{
+ "id": "ie-6305",
+ "pais": "IE",
+ "erail_id": "IE-6305",
+ "md_es": "md-es/IE/2020/IE-6305 - 200707_locomotive_224.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021 – R004",
+ "titulo": "Fractura de la placa del bastidor en locomotora General Motors Clase 201, Locomotora 224, Estación de Heuston, Dublín",
+ "fecha_suceso": "2020-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Estación de Heuston",
+  "provincia": "Dublín",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Heuston, Dublín, mientras la locomotora esperaba ser trasladada a los Talleres de Inchicore"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "General Motors (GM)"
+ ],
+ "resumen": "La Locomotora 224 de Iarnród Éireann (Clase 201, fabricada por General Motors) sufrió una fractura de la Placa del Bastidor el 7 de julio de 2020 en la Estación de Heuston. El día anterior, durante un servicio de pasajeros de Cork Kent a Dublin Heuston, la locomotora experimentó una fuga de refrigerante y una avería eléctrica que provocaron su parada cerca de Limerick Junction. La inspección posterior identificó una grieta en el bastidor principal causada por fatiga, originada en una reparación de soldadura inadecuada de la Placa de Base que se había extendido innecesariamente a la Placa del Bastidor. La investigación metalúrgica determinó que las altas tensiones residuales de tracción generadas en la soldadura de reparación, combinadas con cargas cíclicas en servicio, provocaron la propagación de la grieta.",
+ "causa_directa": "Las Placas de Apoyo planas no fueron sustituidas por Placas de Apoyo curvadas según el Aviso de Servicio SA 08-007 del fabricante original, y durante una reparación por soldadura de la Placa de Apoyo esta fue soldada innecesariamente a la Placa del Bastidor, generando tensiones residuales que propiciaron la fatiga y fractura.",
+ "causas_sistemicas": "Existía una dependencia excesiva del conocimiento del soldador para desarrollar y llevar a cabo un procedimiento de reparación sin ninguna instrucción formal ni supervisión. Además, IÉ-RU no había adoptado la serie de normas EN 15085 sobre soldadura de vehículos ferroviarios, y las implicaciones del Aviso de Servicio SA 08-007 no fueron debatidas a nivel de gestión antes del incidente.",
+ "recomendaciones": [
+  "2021004-01: El CME de IÉ-RU debería revisar todas las reparaciones por soldadura realizadas en estructuras de todo el material rodante para evaluar el riesgo planteado por dichas reparaciones y mitigar el modo de fallo.",
+  "2021004-02: El CME de IÉ-RU debería desarrollar un procedimiento para evaluar los consejos de mantenimiento recibidos de fabricantes originales u otras organizaciones ferroviarias, con el fin de determinar su aplicabilidad a las flotas de IÉ y evaluar los riesgos asociados.",
+  "2021004-03: El CME de IÉ-RU y el Departamento del Ingeniero Jefe de Obra Civil (CCE) del Gestor de Infraestructura (IM) de IÉ deberían realizar una evaluación de riesgos sobre las implicaciones del aumento de la carga por eje de una Locomotora 201."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-07",
+ "titulo_erail": "Other event, 07-07-20, Heuston Station, Dublin (Ireland)",
+ "ubicacion_erail": "Heuston Station, Dublin",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3465025,
+ "lng": -6.2929685,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dublin Heuston",
+ "estacion": "Dublin Heuston"
+}

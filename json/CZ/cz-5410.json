@@ -1,0 +1,45 @@
+{
+ "id": "cz-5410",
+ "pais": "CZ",
+ "erail_id": "CZ-5410",
+ "md_es": "md-es/CZ/2017/CZ 18.08.2017 ZZ Olbramkostel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2869/2017/DI",
+ "titulo": "Colisión del tren regional Os 24811 con un automóvil en el paso a nivel P3627 en la estación de Olbramkostel",
+ "fecha_suceso": "2017-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Olbramkostel",
+  "provincia": null,
+  "pk": "113,102",
+  "linea": "(Retz) Znojmo frontera estatal – Okříšky",
+  "texto": "extremo de la estación de Olbramkostel (tramo de vía entre la señal de entrada S y la primera aguja desviadora n.º 7), paso a nivel P3627"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de agosto de 2017 a las 14:33 h, el tren regional Os 24811 colisionó con un automóvil detenido en la zona de peligro del paso a nivel P3627 en la estación de Olbramkostel. El resultado fue de 2 fallecidos y 1 herido, con daños totales de 379 199 Kč. La causa inmediata fue la detención del automóvil en la zona de peligro durante el tránsito del tren. No se pudo determinar de forma inequívoca por qué el vehículo no respetó las alertas del semáforo de cruce.",
+ "causa_directa": "Detención del automóvil en la zona de peligro del paso a nivel en el momento de la circulación del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Departamento de Transporte de la Oficina Municipal de Znojmo: tratar con el propietario de la finca 668/1 el riesgo de seguridad que se genera al circular en dirección al paso a nivel desde su vía de servicio."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2017-08-18",
+ "titulo_erail": "Level crossing accident, 18-08-17, Olbramkostel station (Czech Republic)",
+ "ubicacion_erail": "Olbramkostel station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9031607,
+ "lng": 15.9490877,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Olbramkostel",
+ "estacion": "Olbramkostel"
+}

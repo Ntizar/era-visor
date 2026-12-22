@@ -1,0 +1,39 @@
+{
+ "id": "dk-10465",
+ "pais": "DK",
+ "erail_id": "DK-10465",
+ "md_es": "md-es/DK/2023/DK-10465 - 2023-422 Resume conclusion and recommendation.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-422",
+ "titulo": "Atropellamiento de ciclista en paso a nivel de tranvía ligero en Tueager, Aarhus, 17-08-2023",
+ "fecha_suceso": "2023-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Aarhus",
+  "pk": null,
+  "linea": "Tranvía Ligero de Aarhus",
+  "texto": "Paso a nivel para bicicletas y peatones entre las paradas de tranvía ligero Aarhus Universitetshospital y Gl. Skejby, Tueager"
+ },
+ "entidades": [
+  "Tranvía Ligero de Aarhus"
+ ],
+ "resumen": "El 17-08-2023 un ciclista fue atropellado por un tranvía ligero en un paso a nivel para bicicletas y peatones situado en Tueager, Aarhus, entre las paradas de tranvía Aarhus Universitetshospital y Gl. Skejby. El ciclista salió a la pista por delante del tranvía en marcha y resultó gravemente herido. La causa principal fue la falta de atención del ciclista al cruzar las vías.",
+ "causa_directa": "La falta de atención del ciclista hacia el tranvía ligero al cruzar las vías del tranvía ligero.",
+ "causas_sistemicas": "La estructura física de las barreras semiautomáticas podía hacer que los ciclistas solo se percataran de un posible tranvía inminente justo antes de cruzar. Un edificio obstruía parcialmente la visión de los ciclistas procedentes de Tueager. Circular en bicicleta eléctrica podía aumentar la velocidad y distraer al ciclista. La experiencia previa del ciclista con el paso a nivel, combined con escuchar música en auriculares, pudo reducir su atención al entorno.",
+ "recomendaciones": [
+  "DK-2024 R 4: La Junta de Investigación de Accidentes recomienda que la Agencia de Transporte de Dinamarca se asegure de que el Tranvía Ligero de Aarhus realice una evaluación de riesgos sobre si las condiciones de seguridad para los ciclistas procedentes de Tueager son suficientes en relación con el uso real del paso a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2023-08-17",
+ "titulo_erail": "Level crossing accident, 17/8/2023, Aarhus, Tueager",
+ "ubicacion_erail": "Aarhus, Tueager",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

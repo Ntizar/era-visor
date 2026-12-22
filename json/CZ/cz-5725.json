@@ -1,0 +1,42 @@
+{
+ "id": "cz-5725",
+ "pais": "CZ",
+ "erail_id": "CZ-5725",
+ "md_es": "md-es/CZ/2018/CZ 31.07.2018 20190503_Pisek_Putim.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2714/2018/DI",
+ "titulo": "Colisión del tren Os 8409 con un tractor en el paso a nivel P483 entre las estaciones de Putim y Písek",
+ "fecha_suceso": "2018-07-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "10,934",
+  "linea": "Zdice – Protivín",
+  "texto": "Paso a nivel P483 entre las estaciones de ferrocarril Putim y Písek"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 31 de julio de 2018, el tren regional de pasajeros Os 8409 colisionó con un tractor de ruedas con un disco subsolador enganchado que se encontraba detenido en la franja de peligro del paso a nivel P483, invadiendo el perfil libre de la vía, a pesar de que el aparato de enclavamiento emitía señales luminosas y acústicas de advertencia. El maquinista no pudo evitar la colisión dada la velocidad y la distancia al paso a nivel. Se produjeron 6 heridos y daños por un total de 13 960 000 Kč.",
+ "causa_directa": "Estacionamiento no autorizado del conductor del tractor de ruedas en el perfil libre de la vía y en la zona de peligro del paso a nivel P483 en el momento en que se aproximaba el tren Os 8409 y se emitían avisos luminosos y acústicos por parte del aparato de enclavamiento.",
+ "causas_sistemicas": "Actuación del conductor del tractor de ruedas ante el paso a nivel P483, donde no procedió con especial precaución.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar la ejecución de todas las recomendaciones de seguridad previas para que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyecte, instale y apruebe aparato de enclavamiento luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: dotar el paso a nivel P483 de barreras que reduzcan la probabilidad de que un vehículo entre en el paso a nivel aunque el conductor reaccione a la señalización luminosa y acústica pero se detenga en la franja de peligro e invada el perfil libre de la vía.",
+  "Al Ayuntamiento de Písek como autoridad administrativa de carreteras locales: complementar la señalización de tráfico antes del paso a nivel P483 con símbolos de señalización horizontal (línea transversal continua nº V 5, rampa psicológica nº V 18 o cruz de advertencia nº A 32)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-31",
+ "titulo_erail": "Level crossing accident, 31-07-18, open line between Písek and Putim stations (Czech Republic)",
+ "ubicacion_erail": "open line between Písek and Putim stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-3364",
+ "pais": "ES",
+ "erail_id": "ES-3364",
+ "md_es": "md-es/ES/2014/ES 23.01.2014 IF_230114_270115_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0005/2014",
+ "titulo": "Arrollamiento de plataforma de trabajos entre Calzada de Bureba y Briviesca (Burgos) por bloqueo erróneo de vía",
+ "fecha_suceso": "2014-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Calzada de Bureba",
+  "provincia": "Burgos",
+  "pk": "422+950",
+  "linea": "100 Hendaya a Madrid-Chamartín",
+  "texto": "PK 422+950, tramo Briviesca–Pancorbo, vía II, entre las estaciones de Calzada de Bureba y Briviesca, municipio de Fuentebureba"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 23 de enero de 2014 a las 11:43 h, el tren de viajeros L.D. 282 de Renfe Operadora (Irún–Vigo-Guixar) arrolló una plataforma portaherramientas de Adif situada en la vía II entre las estaciones de Calzada de Bureba y Briviesca, a 126 km/h. El jefe del CTC de Miranda de Ebro había concedido el bloqueo de la vía II al encargado de trabajos para operaciones de soldadura de carriles, pero por error bloqueó la vía I. Al circular el tren por la vía II con señales en verde, los operarios se retiraron a tiempo sin daños personales, pero la plataforma fue arrollada.",
+ "causa_directa": "Fallo humano del jefe del CTC de Miranda de Ebro al bloquear por error la vía I en lugar de la vía II entre Calzada de Bureba y Briviesca, permitiendo que el tren 282 circulara por la vía donde se encontraban los trabajos.",
+ "causas_sistemicas": "El uso de la barra de shuntado no es obligatorio en la Consigna C Experimental nº 58, aunque su empleo habría podido evitar el suceso como medida de protección. Se han producido sucesos similares por fallo humano del jefe del CTC al establecer el itinerario (Socuéllamos 2012, expediente 22/2012; Martorell 2013, expediente 43/2013).",
+ "recomendaciones": [
+  "05/14-1 (destinatario: Adif): Incluir dentro de la normativa de aplicación a los trabajos descritos en este informe, en especial en la Consigna C Experimental nº 58, el uso obligatorio de protecciones mediante útiles de cortocircuitado (en líneas con circuitos de vía eléctricos) y señales (en líneas sin circuitos de vía eléctricos)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-01-23",
+ "titulo_erail": "Trains collision with an obstacle, 1/23/2014, Between Briviesca and Calzada de Bureba (Burgos) (Spain)",
+ "ubicacion_erail": "Between Briviesca and Calzada de Bureba (Burgos)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

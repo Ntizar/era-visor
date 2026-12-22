@@ -1,0 +1,46 @@
+{
+ "id": "no-5697",
+ "pais": "NO",
+ "erail_id": "NO-5697",
+ "md_es": "md-es/NO/2018/NO 29.05.2018 2019-03 Oslo S.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2019/03",
+ "titulo": "Incendio en la locomotora El 14.2188 por explosión del regulador de tensión, tren 5301, Brynsbakken (Oslo)",
+ "fecha_suceso": "2018-05-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Oslo S",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal entre Bryn y Oslo S (ruta Alnabru–Drammen)",
+  "texto": "Señal principal de entrada B202 OSL en Brynsbakken, sección de línea al aire libre"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Mantena AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 29 de mayo de 2018 a las 09:02 se produjo una explosión en el regulador de tensión de la locomotora El 14.2188 del tren de mercancías 5301 de CargoNet AS, cuando el tren estaba detenido en la señal B202 OSL en Brynsbakken, en ruta desde Alnabru hasta Drammen. La explosión atomizó el aceite del regulador de tensión y las chispas lo incendiaron, desencadenando un incendio explosivo en la sala de máquinas. El Servicio de Bomberos y Rescate de Oslo apagó rápidamente el incendio. No fue posible determinar la causa exacta de la explosión tras los exámenes realizados.",
+ "causa_directa": "No se pudo determinar la causa desencadenante exacta. Se consideran tres posibles causas: corrientes de fuga, conexión entre los pasos del regulador sin limitación de corriente en el instante de la conexión, o brazo de contacto quedado entre los pasos provocando agarre y quemaduras.",
+ "causas_sistemicas": "Los locomotores El 14 son de tipo antiguo, sin detección de humo ni equipo de extinción automático. Varios sucesos similares con este tipo de locomotor han ocurrido anteriormente sin que las medidas adoptadas hayan sido suficientes para resolver los problemas.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2019/01T: La Autoridad Ferroviaria Noruega debería recomendar a CargoNet AS revisar y documentar las medidas preventivas y de reducción de consecuencias frente a este tipo de sucesos (explosiones e incendios en la sala de máquinas de locomotoras El 14)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-05-29",
+ "titulo_erail": "Fire in RS, 29-05-18, Oslo s (Norway)",
+ "ubicacion_erail": "Oslo s",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9110251,
+ "lng": 10.7531379,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oslo S",
+ "estacion": "Oslo S"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10265-2021-294-statement-j-gersborg-personp-k-rsel-01-09-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10265 - 2021-294 Statement Jægersborg personpåkørsel (01.09.2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-294",
+ "titulo": "Atropello de persona en la estación de Jægersborg el 01-09-2021",
+ "fecha_suceso": "2021-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Jægersborg",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 1, estación de Jægersborg"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un hombre de edad avanzada cayó a las vías entre el borde del andén y la vía en la estación de Jægersborg alrededor de las 22:50 del 01-09-2021. Poco después fue alcanzado por el tren de cercanías 617167 que circulaba a unos 40 km/h. La persona no fue vista hasta la mañana siguiente, cuando amaneció alrededor de las 06:14, al comprobar el tren 642117 que había una persona tendida entre el borde del andén y las vías. Se constató que la persona había fallecido.",
+ "causa_directa": "La persona cayó a las vías entre la vía y el borde inferior del andén, donde quedó oculta por la oscuridad y la ubicación, siendo alcanzada por el tren de cercanías 617167 sin que el maquinista pudiera verla.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar ulteriores investigaciones al no conducirán a recomendaciones preventivas ni poner de manifiesto circunstancias de relevancia significativa para la seguridad ferroviaria.",
+ "fecha": "2021-09-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.7616945,
+ "lng": 12.5211854,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jægersborg",
+ "estacion": "Jægersborg"
+}

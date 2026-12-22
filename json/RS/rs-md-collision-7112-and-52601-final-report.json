@@ -1,0 +1,44 @@
+{
+ "id": "rs-md-collision-7112-and-52601-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2024/collision_7112 and 52601_final_report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-01/24",
+ "titulo": "Colisión de los trenes n.º 7112 y 52601 en el túnel de Vračar, Belgrado, entre Vukov Spomenik y Pančevački Most",
+ "fecha_suceso": "2024-05-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Vukov Spomenik",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal arterial n.º 107 Belgrado Centro - Pančevo glavna - Vršac - frontera estatal - (Stamora Moravita)",
+  "texto": "Túnel de Vračar, entre la estación de Vukov Spomenik y el enlace y apeadero de Pančevački Most"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbijavoz a.d.",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "El 17 de mayo de 2024 a las 18:24 se produjo la colisión de los trenes n.º 7112 y 52601 en el túnel de Vračar, en la línea n.º 107 Belgrado Centro – Pančevo glavna – Vršac, entre la estación de Vukov Spomenik y el apeadero de Pančevački Most. El tren n.º 52601 estaba detenido en una sección de bloqueo único cuando el tren n.º 7112, que circulaba en movimiento, colisionó con él. El conductor del tren n.º 7112 pasó la señal protectora Su92 que mostraba parada, sin tener orden para hacerlo. La investigación concluye que la causa directa fue la presencia simultánea de dos trenes en una sección de bloqueo único.",
+ "causa_directa": "Dos trenes estaban al mismo tiempo en una sección de bloqueo único, donde un tren estaba detenido (tren n.º 52601) mientras que el otro tren estaba en movimiento (tren n.º 7112), lo cual es contrario al apartado 3 del artículo 122 del Reglamento de Circulación.",
+ "causas_sistemicas": "El conductor del tren n.º 7112 carecía de experiencia profesional suficiente y recibió una orden mediante Orden General I sobre la marcha permitida más allá de una señal equivocada (señal T12 en lugar de Su92). Además, se detectaron deficiencias en los documentos operativos (Normas de Explotación e Instrucciones de tráfico) que hacían referencia a normativa no vigente y estaciones fuera de servicio, así como falta de repuestos para dispositivos de señalización que prolongaba las perturbaciones y reducía la seguridad.",
+ "recomendaciones": [
+  "BP_08/25 – A IŽS a.d.: Modificar las Normas de Explotación de la estación de Vukov Spomenik parte I y las Instrucciones sobre organización del tráfico entre Beograd Centar, Pančevo Glavna, Rakovica y Topčider para armonizarlas con la normativa vigente y la situación real.",
+  "BP_09/25 – A IŽS a.d.: Garantizar que los reguladores de trenes inicien y cierren sesión en el dispositivo MMI con su propia cuenta de usuario al inicio y fin de turno.",
+  "BP_10/25 – A IŽS a.d.: Analizar las causas de perturbaciones de larga duración en dispositivos SS y adoptar medidas para eliminar deficiencias de seguridad (repuestos, maquinaria, mano de obra).",
+  "BP_11/25 – A Srbijavoz a.d.: Llevar a cabo formación profesional para los maquinistas conforme al Reglamento sobre tipos de señales y al Reglamento de Tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-05-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

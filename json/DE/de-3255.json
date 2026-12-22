@@ -1,0 +1,43 @@
+{
+ "id": "de-3255",
+ "pais": "DE",
+ "erail_id": "DE-3255",
+ "md_es": "md-es/DE/2014/DE-3255 - UB_Bitterfeld_-_Wolfen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-01/008-3323",
+ "titulo": "Descarrilamiento del tren de transporte de automóviles GA 49382 entre Bitterfeld y Wolfen por fallo de rodamiento de eje",
+ "fecha_suceso": "2014-01-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Wolfen",
+  "provincia": null,
+  "pk": "45,1",
+  "linea": "6411",
+  "texto": "Entre las estaciones Bf Bitterfeld y Bf Wolfen, km 45,1; el descarrilamiento se originó en el km 46,5 con rotura de muñón y pérdida del cojinete"
+ },
+ "entidades": [
+  "DB Schenker Rail AG",
+  "GEFCO"
+ ],
+ "resumen": "El 26.01.2014, el tren de transporte de automóviles GA 49382 (GA 49352), operado por cuenta de GEFCO desde Děčin východ hasta Gelsenkirchen-Bismarck, descarriló entre las estaciones Bitterfeld y Wolfen en el km 45,1. La causa fue la rotura de un rodamiento de cilindros trasero en el eje derecho del sexto vehículo, que provocó un punto caliente, la fractura del muñón del eje y la pérdida del cojinete. El tren recorrió unos 2.000 m tras el descarrilamiento sin que el maquinista lo detectara, dañando los desvíos 2812 y 2811 en la estación Wolfen. Se produjeron daños materiales considerables por unos 870.000 euros, sin heridos.",
+ "causa_directa": "La rotura del rodamiento trasero de rodillos cilíndricos en el cojinete de rodamiento del eje derecho del segundo eje del sexto vehículo (n.º 43 87 4272 721-9) provocó un punto caliente, la fractura del muñón del eje y la pérdida del cojinete, causando el descarrilamiento.",
+ "causas_sistemicas": "Una aplanación singular en la superficie de rodadura del disco de rueda ya superaba la cota límite del AVV antes de entrar en Alemania, pero no fue detectada ni corregida. La inspección en Leipzig-Engelsdorf no identificó anomalías suficientes para retirar el vehículo. La jaula de acero del rodamiento era frágil y carecía de propiedades de funcionamiento en caso de avería (Notlaufeigenschaften). Además, el rodamiento intacto presentaba indicios de montaje incorrecto (tornillos cortos y flojos, holguras excesivas).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-01-26",
+ "titulo_erail": "Train derailment, 26/01/2014, Bitterfeld - Wolfen (Germany)",
+ "ubicacion_erail": "Bf Bitterfeld – Bf Wolfen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6611965,
+ "lng": 12.2795161,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wolfen (Bitterfeld)",
+ "estacion": "Wolfen (Bitterfeld)"
+}

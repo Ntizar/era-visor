@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-01-07-2018-zz-vesel-nad-moravou",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 01.07.2018 ZZ VeselÃ­ nad Moravou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2384/2018/DI",
+ "titulo": "Circulación no asegurada del tren Sp 1724 contra el tren Sp 1721 en la estación ferroviaria de Veselí nad Moravou",
+ "fecha_suceso": "2018-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Veselí nad Moravou",
+  "provincia": null,
+  "pk": "87,324",
+  "linea": "Veselí nad Moravou – Brno hl. n.",
+  "texto": "Estación ferroviaria de Veselí nad Moravou, señal de salida L1, pk 87,324, vía 1 (1. TK)"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 1 de julio de 2018, a las 9:06 h, se produjo una circulación no asegurada del tren regional de pasajeros Sp 1724 en la estación de Veselí nad Moravou. El señalero estableció incorrectamente la vía de tren hacia la 1.ª vía (1. TK), ocupada por el tren Sp 1721 que circulaba en sentido contrario y estaba detenido ante una señal prohibidora. El tren Sp 1724 se lanzó hacia el tren detenido y los maquinistas accionaron el freno rápido; el jefe de estación activó la función «Parada general», deteniéndose ambos trenes sin colisión ni daños.",
+ "causa_directa": "Vía de tren establecida incorrectamente para el tren Sp 1724, dirigiéndolo hacia la 1.ª vía ocupada por el tren Sp 1721 en sentido contrario.",
+ "causas_sistemicas": "Falta de atención y procedimiento incorrecto del señalero al establecer la vía de tren para el tren Sp 1724. Se había colgado la llave con etiqueta cuadrada (desvíos en dirección recta) en lugar de la triangular (desvíos en dirección desviada) en la tabla de bloqueo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9485917,
+ "lng": 17.3822314,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Veselí nad Moravou",
+ "estacion": "Veselí nad Moravou"
+}

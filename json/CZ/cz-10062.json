@@ -1,0 +1,47 @@
+{
+ "id": "cz-10062",
+ "pais": "CZ",
+ "erail_id": "CZ-10062",
+ "md_es": "md-es/CZ/2021/CZ-10062 - 220805_Final_report_Trinec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1551/2021/DI",
+ "titulo": "Colisión del tren Lv 53484 con equipo técnico instalado en el hilo de contacto (hákovnice) en la estación de Třinec",
+ "fecha_suceso": "2021-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Třinec",
+  "provincia": null,
+  "pk": "312,820",
+  "linea": "Mosty u Jablunkova – Chotěbuz",
+  "texto": "Estación de Třinec (Trzyniec), cabecera de Český Těšín, pk 312,820"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "LOKORAIL, a. s."
+ ],
+ "resumen": "El 5 de junio de 2021 a las 21:18 h, el tren Lv 53484 operado por LOKORAIL colisionó con un equipo técnico instalado en el hilo de contacto (llamado «hákovnice») en la estación de Třinec, pk 312,820. El suceso se produjo por la elevación intempestiva del colector de corriente de la locomotora en un lugar donde se había ordenado circular con el colector retraído, sin que el maquinista recibiera instrucción para hacerlo. No hubo daños personales; el daño material total ascendió a 593 900 Kč.",
+ "causa_directa": "Elevación intempestiva del colector de corriente de la locomotora del tren Lv 53484 en el lugar de la circulación ordenada con el colector de corriente retraído, sin que la persona que conducía el vehículo ferroviario recibiera para ello la instrucción correspondiente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar mediante herramientas adecuadas la minimización de los casos en que los gestores de infraestructura ordenen la retracción de colectores de corriente mediante señales portátiles, especialmente en obras, utilizando medidas administrativas y técnicas como la inserción temporal de separadores de sección en la línea de contacto.",
+  "A la Autoridad Ferroviaria: verificar y aplicar las opciones disponibles del ETCS para la transmisión de información sobre señales para tracción eléctrica (incluidas las portátiles) desde la parte fija a la parte móvil del ETCS y su procesamiento y utilización.",
+  "Al Ministerio de Transporte en colaboración con la Autoridad Ferroviaria: revisar integralmente el decreto n.º 173/1995 Sb. relativo a las señales para tracción eléctrica, de modo que en la explotación se utilicen únicamente señales portátiles de color azul con borde naranja."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-05",
+ "titulo_erail": "Train collision with technical device, 05-06-21, Třinec (Czech Republic)",
+ "ubicacion_erail": "Třinec station, km 312,820",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6873991,
+ "lng": 18.6617328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Třinec",
+ "estacion": "Třinec"
+}

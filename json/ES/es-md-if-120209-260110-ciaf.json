@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-120209-260110-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-120209-260110-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0011/2009",
+ "titulo": "Conato de colisión por rebase de señal entre maquinaria de vía MQ577 y tren de mercancías 53584 en Cerdanyola del Vallés",
+ "fecha_suceso": "2009-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Cerdanyola del Vallés",
+  "provincia": "Barcelona",
+  "pk": "351+200",
+  "linea": "224 Cerdanyola Universitat – Cerdanyola del Vallés",
+  "texto": "Estación de Cerdanyola del Vallés, PK 351+200, a la salida de la estación, tramo Cerdanyola Universitat - Cerdanyola Vallés"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 12 de febrero de 2009 a las 22:07 se produce un conato de colisión entre la maquinaria de vía de Adif (tren MQ577) y el tren de mercancías 53584 de Renfe Operadora. La maquinaria de vía rebasa indebidamente la señal de salida S1/4 con indicación de parada (rojo), talonando la aguja número dos. Ambos trenes quedan enfrentados y detenidos a unos 400 metros de distancia. No se producen víctimas mortales ni heridos. La circulación queda interrumpida durante varias horas, suprimiéndose 4 trenes y retrasándose otros.",
+ "causa_directa": "Rebase indebido por el tren MQ577 de la señal de salida S1/4 con indicación de parada (rojo), incumpliendo las órdenes dadas por la señalización.",
+ "causas_sistemicas": "Ninguno de los agentes que circulaban en la maquinaria de vía estaba habilitado para ello; sus títulos y habilitaciones se encontraban suspendidos conforme a la Orden FOM/2520/2006.",
+ "recomendaciones": [
+  "Cumplimiento de la Orden FOM/2520/2006, de 27 de julio, sobre obtención de títulos y habilitaciones del personal ferroviario relacionadas con la seguridad. Destinatario: Adif (11/09-1).",
+  "Implantar un procedimiento que verifique que el personal de conducción y acompañamiento de los trenes de Adif cumpla los requisitos de la Orden FOM/2520/2006. Destinatario: Adif (11/09-2).",
+  "Analizar la posibilidad de cambio normativo para que trenes de maquinaria de vía sin ASFA ni registrador de seguridad circulen en vía con tráfico abierto sean remolcados por máquinas tractoras con dichos sistemas o circulen al amparo del bloqueo por ocupación. Destinatario: DGIF (11/09-3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

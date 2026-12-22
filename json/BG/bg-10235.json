@@ -1,0 +1,45 @@
+{
+ "id": "bg-10235",
+ "pais": "BG",
+ "erail_id": "BG-10235",
+ "md_es": "md-es/BG/2022/BG-10235 - Final report 7623_NIB ENG.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren rápido n.º 7623 contra un camión en el paso a nivel entre las estaciones de Dimovo y Oreshets (Bulgaria)",
+ "fecha_suceso": "2022-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "127+123",
+  "linea": "Mezdra – Vidin",
+  "texto": "Paso a nivel ferroviario de cuarta categoría entre las estaciones de Dimovo y Oreshets, vía única electrificada, séptima línea principal"
+ },
+ "entidades": [
+  "BDZ PS EOOD («BDZ-Passenger Services» EOOD)",
+  "SE NRIC (Empresa Estatal «Compañía Nacional de Infraestructura Ferroviaria»)"
+ ],
+ "resumen": "El 07.06.2022 a las 13:28 h, el tren rápido n.º 7623 (Vidin–Sofía), operado por BDZ PS EOOD, colisionó con un camión Iveco cargado que cruzaba ilegalmente el paso a nivel en el km 127+123 entre las estaciones de Dimovo y Oreshets, pese a que el dispositivo automático de paso a nivel (ALCD) estaba activado y el semáforo emitía señal prohibitiva. El conductor del camión y los dos maquinistas fallecieron; tres pasajeros resultaron heridos leves y el primer coche descarriló. La circulación se interrumpió durante aproximadamente 14 horas.",
+ "causa_directa": "El conductor del camión Iveco cargado no se detuvo ante la indicación prohibitiva del semáforo (dos luces rojas intermitentes y señal acústica) ni cumplió la señal de tráfico B2 («¡Alto! ¡Ceda el paso!»), cruzando ilegalmente el paso a nivel ferroviario en el km 127+123.",
+ "causas_sistemicas": "Faltaban señales de tráfico A33 (paso a nivel sin barreras) y A35 (balizas) en los accesos por carretera al paso a nivel. El paso a nivel estaba equipado solo con ALCD (sin barreras), lo que ofrecía menor protección física frente a conductores que ignoraban las señales.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y «BDZ-Passenger Services» EOOD deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: RAEA debe organizar y proponer modificaciones a la Ordenanza n.º 4 de 27.03.1997 sobre pasos a nivel ferroviarios para incluir un representante de la Agencia Estatal en la comisión prevista en el capítulo cinco «Seguridad vial».",
+  "Recomendación 3: RAEA debe organizar y proponer una modificación a la Ordenanza n.º 4/27.03.1997 para actualizar la categorización de los pasos a nivel equipados con ALCD en líneas principales y reequiparlos con semibarreras automáticas (ASB).",
+  "Recomendación 4: SE NRIC debe desarrollar un programa de reequipamiento progresivo de pasos a nivel con ALCD en líneas principales con semibarreras automáticas (ASB).",
+  "Recomendación 5: SE NRIC debe instalar gradualmente videovigilancia 24 horas en los pasos a nivel de las líneas ferroviarias principales.",
+  "Recomendación 6: El Municipio de Dimovo debe restablezca y mantenga las señales de tráfico faltantes A33 y A35 en los dos accesos por carretera al paso a nivel del km 127+123."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-07",
+ "titulo_erail": "Level crossing accident, 7/6/2022, between the stations Dimovo and Oreshets",
+ "ubicacion_erail": " At level-crossing between the stations Dimovo and Oreshets",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

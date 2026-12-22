@@ -1,0 +1,42 @@
+{
+ "id": "ie-5197",
+ "pais": "IE",
+ "erail_id": "IE-5197",
+ "md_es": "md-es/IE/2013/IE 18.12.2013 Structural.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2014-005",
+ "titulo": "Fallo estructural de la marquesina de un andén en la Estación de Kent, Cork, 18 de diciembre de 2013",
+ "fecha_suceso": "2013-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Estación de Kent",
+  "provincia": "Cork",
+  "pk": null,
+  "linea": null,
+  "texto": "Marquesina sobre los Andenes 1 y 2"
+ },
+ "entidades": [
+  "IÉ (Iarnród Éireann)",
+  "RAIU"
+ ],
+ "resumen": "El 18 de diciembre de 2013, a las 15:01 h, la marquesina sobre los Andenes 1 y 2 en la Estación de Kent, Cork, colapsó tras ser expuesta a vientos inusualmente fuertes. La marquesina consistía en un techo voladizo principalmente de madera soportado por diecisiete columnas de hierro fundido; catorce de estas columnas se fracturaron en un elemento decorativo en su base que actuaba como concentrador de tensiones. El estudio de Fluvio R&D Limited concluyó que la estructura falló inicialmente en el extremo más alejado de la estación y luego las columnas se fracturaron secuencialmente hacia la estación.",
+ "causa_directa": "Un aumento significativo de la velocidad del viento provocó una mayor presión actuando sobre el dosel de los Andenes 1 y 2, resultando en la rápida rotura de las columnas de hierro fundido.",
+ "causas_sistemicas": "FC-01: El uso de hierro fundido y los detalles decorativos en la columna implicaban debilidades inherentes de diseño. FC-02: Condiciones meteorológicas con vientos inusualmente fuertes. CS-01: IÉ CCE no disponía de un protocolo de gestión meteorológica para proteger estructuras en riesgo ante condiciones meteorológicas adversas. OA-01: La marquesina no había recibido inspección conforme a las normas de IÉ y varias inspecciones anuales carecían de firmas requeridas.",
+ "recomendaciones": [
+  "IÉ IM debe identificar todas las estructuras de hierro fundido en la red y adoptar un enfoque basado en el riesgo para la inspección de estos activos durante las inspecciones rutinarias.",
+  "IÉ IM debe establecer un procedimiento formalizado para gestionar el riesgo asociado con los efectos adversos de los vientos fuertes.",
+  "IÉ IM debe revisar los regímenes de inspección estructural y anual para Edificios e Instalaciones (B&F) para garantizar que todos los activos sean inspeccionados según las normas prescritas y que toda la documentación asociada se complete adecuadamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-12-18",
+ "titulo_erail": "Spad, 18-12-13, Ireland (Ireland)",
+ "ubicacion_erail": "Ireland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

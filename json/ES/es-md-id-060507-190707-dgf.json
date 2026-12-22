@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-060507-190707-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-060507-190707-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2007",
+ "titulo": "Arrollamiento de una persona en paso vicioso entre Vilanova La Geltrú y Cunit, línea Madrid–Barcelona",
+ "fecha_suceso": "2007-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Barcelona",
+  "pk": "632,800",
+  "linea": "Línea 200 Madrid–Barcelona",
+  "texto": "Paso vicioso entre Vilanova La Geltrú y Cunit, vía I banalizada, a la salida de curva de radio 2.500 m"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "El 6 de mayo de 2007 a las 15:41, una mujer de 36 años fue arrollada y falleció al intentar cruzar las vías por un paso vicioso de acceso a la playa en el pk 632,800 de la línea 200 Madrid–Barcelona, entre Vilanova La Geltrú y Cunit. El tren implicado era el servicio de Media Distancia 8257 (UT.447026 y UT.447071) de RENFE, con origen en Sant Andreu Comtal y destino Tortosa, que circulaba a 102 km/h. El lugar carecía de vallado perimetral. Se produjo un retraso acumulado significativo en los servicios de Cercanías, Larga Distancia y Media Distancia.",
+ "causa_directa": "Invasión indebida del gálibo de la vía por la víctima al intentar cruzar las vías por un punto no autorizado (paso vicioso), cuando circulaba el tren de Media Distancia nº 8257.",
+ "causas_sistemicas": "Inexistencia de vallado perimetral en el tramo limítrofe con la playa, lo que facilita el acceso no autorizado a las vías. Existencia de un paso vicioso conocido de acceso a la playa sin medidas de prevención.",
+ "recomendaciones": [
+  "Realizar el vallado de la línea en todo el tramo limítrofe con la playa.",
+  "Impulsar campañas de concienciación en las localidades costeras sobre el peligro que supone no hacer uso de las correctas zonas de paso a la hora de acceder a las playas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

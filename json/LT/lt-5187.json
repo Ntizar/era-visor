@@ -1,0 +1,46 @@
+{
+ "id": "lt-5187",
+ "pais": "LT",
+ "erail_id": "LT-5187",
+ "md_es": "md-es/LT/2016/LT 18.10.2016 Gelezinkelio transporto eismo ivykio faktine ataskaita-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "(8.4.5)1A-66(G-16/01)",
+ "titulo": "Locomotora TGK-2 sin control colisiona con TEM TMH en vía de acceso Petrašiūnai, estación de Kaunas; maquinista herido grave",
+ "fecha_suceso": "2016-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kaunas",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 19 de la vía de acceso n.º 14 Petrašiūnai, haz Palemono de la estación de ferrocarril de Kaunas"
+ },
+ "entidades": [
+  "AB „Lietuvos geležinkeliai“",
+  "UAB „R. Baltic“",
+  "UAB „Kauno keliai“"
+ ],
+ "resumen": "El 18 de octubre de 2016, durante trabajos de maniobra en la vía de acceso n.º 14 de UAB „R. Baltic“ en Petrašiūnai (estación de Kaunas), la locomotora TGK-2 n.º 7477 comenzó a rodar descontrolada cuesta abajo por una pendiente del 5,5 ‰. El maquinista intentó detenerla corriendo hacia ella, pero al no tener tiempo suficiente para subir por los peldaños fue prensado contra la locomotora TEM TMH n.º 982400000260 que estaba detenida, resultando gravemente herido con politraumatismo.",
+ "causa_directa": "La locomotora TGK-2, encendida y sin asegurar junto al desvío n.º 20 en una pendiente del 5,5 ‰, comenzó a rodar descontrolada. El maquinista, trabajando solo sin jefe de maniobras, bajó de la locomotora y al intentar detenerla no tuvo tiempo de subir por los peldaños, siendo prensado contra la TEM TMH estacionada.",
+ "causas_sistemicas": "UAB „R. Baltic“ no disponía de la figura de jefe de maniobras ni de competencias en materia de seguridad de la circulación ferroviaria. Los maquinistas y el formador de trenes carecían de información sobre los trabajos realizados por las partes contrarias en los apartaderos. No se siguió el procedimiento establecido para la organización de la circulación cuando continuaron los trabajos tras la llegada de la composición. La notificación del incidente se retrasó 3 horas, impidiendo evaluar el estado de los frenos de la locomotora TGK-2.",
+ "recomendaciones": [
+  "La Agencia de Seguridad del Transporte de Lituania obligó a UAB „R. Baltic“ a no utilizar la infraestructura ferroviaria hasta obtener los certificados de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2016-10-18",
+ "titulo_erail": "Accident to persons caused by RS in motion, 18-10-16, Siding track No. 14, Palemonas yard, Kaunas train station, Lithuania (Lithuania)",
+ "ubicacion_erail": "Siding track No. 14, Palemonas yard, Kaunas train station, Lithuania",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.886228,
+ "lng": 23.9317431,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaunas",
+ "estacion": "Kaunas"
+}

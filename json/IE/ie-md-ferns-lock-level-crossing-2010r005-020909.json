@@ -1,0 +1,40 @@
+{
+ "id": "ie-md-ferns-lock-level-crossing-2010r005-020909",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2009/Ferns Lock level crossing 2010R005-020909.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-R005",
+ "titulo": "Funcionamiento irregular de las Barreras Automáticas de Media Vía en Ferns Lock, Condado de Kildare, Línea Dublín-Sligo",
+ "fecha_suceso": "2009-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Kildare",
+  "pk": null,
+  "linea": "Línea Sligo & Northern (Dublín-Sligo)",
+  "texto": "Paso a nivel automático de semibarreras (AHB) de Ferns Lock, designación XG019"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "Durante trabajos programados de actualización en el paso a nivel AHB de Ferns Lock, se cortó accidentalmente un cable de alimentación, lo que provocó el descenso automático de las barreras y la necesidad de un Operador de Emergencia para gestionar el cruce. El agente de circulación de control (Agente B), habitualmente asignado a la Red Suburbana sin pasos AHB, no informó al EO sobre la aproximación del tren A907 ni instruyó al maquinista para detenerse antes del paso a nivel. Como resultado, el tren de pasajeros atravesó el AHB con las barreras en posición elevada, abiertas al tráfico rodado.",
+ "causa_directa": "El Agente de Señalización B no siguió los requisitos de las «Instrucciones Generales para Agentes de Señalización» durante operaciones degradadas en un paso a nivel AHB, no informando al EO sobre la aproximación del tren.",
+ "causas_sistemicas": "El sistema de gestión de competencias no garantizaba que los agentes de circulación de relevo estuvieran adecuadamente formados para gestionar operaciones degradadas en un paso a nivel AHB. El Agente B nunca había experimentado un AHB en modo degradado, ni en formación, ni operativamente.",
+ "recomendaciones": [
+  "Reiteración: Iarnród Éireann debería revisar sus sistemas de formación y gestión de competencias de los guardagujas, teniendo en cuenta el trabajo como relevo (procedente de informe 2010-R001).",
+  "Iarnród Éireann debería revisar las competencias de todos los guardagujas para asegurar que, cuando se asignen funciones de relevo, estos tengan la formación y experiencia necesarias para desempeñar dichas funciones adecuadamente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

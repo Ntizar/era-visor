@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-16-05-16-2016-0534-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/16-05-16 - 2016-0534-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0534-5",
+ "titulo": "Colisión entre tren regional de pasajeros y turismo en paso a nivel entre Veresegyház y Őrbottyán (Hungría)",
+ "fecha_suceso": "2016-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Veresegyház – Őrbottyán",
+  "provincia": "Pest",
+  "pk": "220+42",
+  "linea": "Vác – Veresegyház – Budapest-Nyugati pu.",
+  "texto": "Paso a nivel protegido por semáforo de barrera, tramo entre las estaciones de Veresegyház y Őrbottyán, pk 220+42, cerca del andén de la parada de Vicziántelep"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 16 de mayo de 2016 a las 12:02, el tren regional de pasajeros n.º 2425, que se aproximaba a unos 40 km/h al paso a nivel situado en el pk 220+42 entre Veresegyház y Őrbottyán, colisionó con un turismo que ignoró la señal roja del semáforo de barrera y giró bruscamente hacia la vía férrea desde una carretera paralela. El conductor del turismo sufrió lesiones graves potencialmente mortales, del que posteriormente se recuperó. El vehículo quedó completamente destrozado y el tren sufrió daños en su revestimiento exterior y varios elementos estructurales. También se dañaron elementos del andén de la parada de Vicziántelep. La línea estuvo excluida del servicio durante 200 minutos.",
+ "causa_directa": "Factor humano del conductor del turismo: ignorando la señal roja del semáforo de barrera que funcionaba correctamente, giró hacia la vía férrea sin la precaución necesaria, cruzando el paso a nivel cuando se aproximaba el tren.",
+ "causas_sistemicas": "La visibilidad hacia la vía férrea no cumple con la norma húngara 20/1984 (XII. 21.) KM; la vegetación oculta las señales de tráfico y el dispositivo de señalización luminosa desde varias direcciones. La configuración del paso a nivel (curva cerrada a izquierda desde un camino de tierra paralelo a la vía) exige gran atención del conductor y dificulta la observación de la barrera luminosa. No había señales de peligro en el camino de tierra advirtiendo del paso a nivel.",
+ "recomendaciones": [
+  "BA2016-0534-5-01A: Al Sección de Transporte y Obras Viarias del Gobierno del Condado de Pest — examinar la configuración y el entorno del paso a nivel afectado y adoptar medidas para garantizar la aproximación más segura posible al cruce carretero-ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

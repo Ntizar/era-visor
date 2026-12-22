@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2017-1162-5-13-09-17-vep",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-1162-5_13-09-17,Vep.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1162-5",
+ "titulo": "Descarrilamiento de tren de mercancías en Vép (Hungría) por apertura de la vía bajo el tren en marcha",
+ "fecha_suceso": "2017-09-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vép",
+  "provincia": "Condado de Vas",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Vép, vías III–IV–V, desvíos n.º 11 y 17"
+ },
+ "entidades": [
+  "Ferrocarril Győr-Sopron-Ebenfurth Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 13 de septiembre de 2017, un tren de mercancías (número 97943) operado por Rail Cargo Hungaria Zrt. descarriló en la estación de Vép (Hungría). Siete vagones cisterna descarrilaron y sufrieron daños, derramándose aproximadamente 100 m³ de gasóleo al suelo. La causa directa fue que las traviesas y los elementos de unión no mantuvieron el ancho de vía, provocando que la vía se abriera bajo el tren en marcha. El daño ascendió a unos 1.000 millones de HUF y se produjo contaminación del suelo y de las aguas subterráneas.",
+ "causa_directa": "Las traviesas y los elementos de unión no mantuvieron el ancho de vía, por lo que la vía se abrió bajo el tren en marcha.",
+ "causas_sistemicas": "El defecto de nivel de la plataforma del desvío pudo reforzar la oscilación del vehículo y de la carga; la supervisión de la vía detectó el defecto pero no tomó medidas, tratando la vía como vía de almacenamiento; la medición de vías de 2017 se aplazó debido al almacenamiento de vagones; la conservación de la documentación de supervisión de la vía es incompleta; no se cumplieron las normas de carga y las compañías ferroviarias no lo detectaron; el tipo de vagón facilitado no era adecuado para transportar la mercancía prevista.",
+ "recomendaciones": [
+  "No se emite recomendación de seguridad formal: el suceso puede evitarse con el mantenimiento adecuado de las vías.",
+  "Se sugiere investigar el efecto perjudicial de los fluidos ondulantes mediante ulteriores investigaciones y mediciones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2357451,
+ "lng": 16.7271137,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vép",
+ "estacion": "Vép"
+}

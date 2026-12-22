@@ -1,0 +1,44 @@
+{
+ "id": "bg-10330",
+ "pais": "BG",
+ "erail_id": "BG-10330",
+ "md_es": "md-es/BG/2022/BG-10330 - Final report 2613_NIB BG.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en tren rápido n.º 2613 entre las estaciones de Kaspitchan y Provadiya (Bulgaria) el 03.11.2022",
+ "fecha_suceso": "2022-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Kaspitchan",
+  "provincia": null,
+  "pk": "462+000",
+  "linea": "Shumen - Varna",
+  "texto": "Trayecto interestación Kaspitchan - Provadiya, vía n.º 1, dirección a Provadiya"
+ },
+ "entidades": [
+  "BDZ-Passenger Services EOOD",
+  "SE NRIC"
+ ],
+ "resumen": "El 3 de noviembre de 2022, el tren rápido n.º 2613 que circulaba entre Sofía y Varna se detuvo a unos 2 km de la estación de Kaspitchan por una caída de presión en el tubo principal de aire. Un pasajero detectó humo y fuego en el segundo coche y activó el freno de emergencia. El incendio, originado en un inversor de potencia de los dispositivos de iluminación fluorescente, se propagó al primer coche, calcinándose ambos completamente. La tripulación desacopló la locomotora y la alejó a distancia segura, evitando su combustión. No hubo heridos; se dañó la catenaria y los dos primeros coches.",
+ "causa_directa": "Ignición del inversor de potencia de la unidad de iluminación fluorescente situado en el pasillo hacia la salida, frente a la unidad de aseos del segundo coche, causada por errores sistemáticos acumulados durante la reparación de los accesorios de iluminación y la instalación de elementos inadecuados, lo que provocó calentamiento excesivo, fusión e ignición de los componentes y su aislamiento.",
+ "causas_sistemicas": "Reparaciones de baja calidad en el inversor (soldaduras incorrectas, haz de cables no abrazado sino pintado con pintura blanca que deterioró sus propiedades aislantes y empeoró el intercambio térmico). Diseño antiguo del interior del coche que no cumplía los requisitos modernos de protección contra incendios del Reglamento (UE) n.º 1302/2014. Ausencia de procedimientos prescritos para la desconexión y reconexión de la tensión en la catenaria en caso de incendio durante la circulación del tren entre estaciones.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ-Passenger Services EOOD deben dar a conocer al personal interesado el contenido del informe.",
+  "Recomendación 2: BDZ PS EOOD debe organizar debates mensuales y poner en conocimiento del personal de operaciones y reparación de los talleres de reparación de vagones las circunstancias y causas del accidente.",
+  "Recomendación 3: BDZ PS EOOD debe controlar, al realizar reparaciones mayores de coches de pasajeros, el cumplimiento de los requisitos de protección contra incendios aplicables a instalaciones eléctricas y equipo interior según el Reglamento (UE) n.º 1302/2014.",
+  "Recomendación 4: BDZ PS EOOD debe realizar inspecciones y mediciones de instalaciones y equipos eléctricos durante las revisiones eléctricas mensuales de coches de pasajeros series 1974 y 2974, e instalar cámaras de videovigilancia.",
+  "Recomendación 5: La Agencia Ejecutiva de Administración Ferroviaria (RAEA) debe modificar y ampliar la legislación sobre actuaciones del personal operativo relacionadas con la desconexión y conexión de la tensión en la catenaria en casos de emergencia por incendio en material rodante durante la circulación entre estaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-11-03",
+ "titulo_erail": "Fire in RS, 3/11/2022, between the stations Kaspitchan and Provadia",
+ "ubicacion_erail": "between the stations Kaspitchan and Provadia",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

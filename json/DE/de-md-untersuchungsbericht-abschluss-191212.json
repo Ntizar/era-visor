@@ -1,0 +1,40 @@
+{
+ "id": "de-md-untersuchungsbericht-abschluss-191212",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2012/Untersuchungsbericht_Abschluss-191212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2012-12/00145",
+ "titulo": "Colisión de dos trenes de mercancías con un autobús en el paso a nivel «Am Hackenbruch» en Düsseldorf",
+ "fecha_suceso": "2012-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Düsseldorf-Rath / Düsseldorf-Eller",
+  "provincia": null,
+  "pk": "27,764",
+  "linea": "2324 (Duisburg-Wedau – Niederlahnstein)",
+  "texto": "Paso a nivel «Am Hackenbruch», pk 27,764, protegido por BÜSA"
+ },
+ "entidades": [
+  "DB Schenker Rail AG",
+  "Rheinbahn AG"
+ ],
+ "resumen": "El 19.12.2012, un autobús de la empresa Rheinbahn AG quedó inmovilizado en el paso a nivel «Am Hackenbruch» en Düsseldorf debido a un defecto técnico. El tren de mercancías KT 41953 colisionó con el autobús a unos 82 km/h, descarrilando la locomotora y cuatro vagones. Aproximadamente 20 segundos después, el tren de mercancías EZ 45722, que circulaba en sentido contrario, también colisionó con los restos del autobús y descarriló con ambas locomotoras. Los maquinistas resultaron ligeramente heridos y se produjeron daños materiales considerables, estimados en unos 5 millones de euros.",
+ "causa_directa": "El conductor del autobús cruzó el paso a nivel con el sistema de protección (BÜSA) desactivado y, debido a un defecto técnico en su vehículo, no pudo liberar la zona de cruce a tiempo. Por motivos inherentes al sistema, las maquinistas no pudieron detener sus trenes y evitar las colisiones.",
+ "causas_sistemicas": "Los pasos a nivel con señales luminosas y barreras semiantiguas no disponen de dispositivos para detectar vehículos inmovilizados en la zona de peligro, lo que conduce casi inevitablemente a colisiones cuando un vehículo queda detenido en el cruce. Desde 2009 se han documentado otros 16 accidentes similares por esta causa.",
+ "recomendaciones": [
+  "En el marco de la planificación y autorización de los pasos a nivel automáticos con barrera y semáforo (BÜSA), la aplicación de las protecciones técnicas debería concretarse como resultado de una evaluación de riesgos y modificarse con el objetivo de minimizar los daños debidos a vehículos inmovilizados en la zona de peligro del paso a nivel. (Destinatario: Empresas de infraestructura ferroviaria)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-12-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

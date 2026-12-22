@@ -1,0 +1,48 @@
+{
+ "id": "be-362",
+ "pais": "BE",
+ "erail_id": "BE-362",
+ "md_es": "md-es/BE/2007/Final report Genk-19062007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un tren detenido por una maniobra de empuje en la estación de mercancías de Genk el 19 de junio de 2007",
+ "fecha_suceso": "2007-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Genk Goederen",
+  "provincia": "Genk",
+  "pk": null,
+  "linea": "L 21A",
+  "texto": "Vía 5 del conjunto de vías de la estación de clasificación de Genk-Mercancías"
+ },
+ "entidades": [
+  "NMBS B-Cargo",
+  "Infrabel"
+ ],
+ "resumen": "El 19 de junio de 2007, durante maniobras de clasificación en la estación de mercancías de Genk, una tripulación de NMBS B-Cargo realizaba una maniobra de empuje de vagones hacia la vía 5. El operario de tierra, situado en el estribo del primer vagón, ordenó la maniobra por radio portátil, pero el conductor no reaccionó a las órdenes de parada y los vagones colisionaron gravemente con un tren detenido en la vía 5. El operario de tierra falleció a causa de sus heridas. La colisión provocó daños materiales importantes, estimados en al menos 250.000 EUR.",
+ "causa_directa": "No se pudo determinar una causa única. La concurrencia simultánea de varios factores condujo al accidente: probable pérdida de contacto por radio entre el maquinista y el operario de tierra, velocidad excesiva (30 km/h frente al máximo de 20 km/h), y falta de contacto visual y vigilancia por parte del maquinista que confió exclusivamente en la comunicación por radio.",
+ "causas_sistemicas": "Falta de innovación en los métodos de trabajo y bajo uso de equipamiento técnico moderno para mejorar la seguridad; tecnología de radio insuficiente y actitud inadecuada en su uso; formación práctica y continua del personal insuficiente; deficiente supervisión del cumplimiento de la normativa vigente.",
+ "recomendaciones": [
+  "Mejorar la formación inicial y continua del personal (clasificador, conductor-maniobras) adaptándola a las condiciones reales de trabajo y prestando atención a los principios fundamentales del reglamento: vigilancia, implicación, contacto visual y actitud adecuada frente a medios técnicos auxiliares.",
+  "Garantizar una amplia trazabilidad de las actividades mediante registro de movimientos de trenes y comunicaciones por radio, para asegurar el cumplimiento normativo y facilitar la supervisión y control.",
+  "Investigar si equipos técnicos con mayor fiabilidad operativa (especialmente en comunicación por radio) mejorarían la seguridad; cambiar sistemáticamente a radios instaladas en locomotoras y continuar las acciones de mejora de NMBS B-Cargo.",
+  "Analizar exhaustivamente los métodos de trabajo en estaciones de clasificación junto con Infrabel, explorar alternativas con tecnología moderna, considerar la posibilidad de que el operario en el terreno pueda detener el tren en emergencias, e instalar equipo técnico que limite automáticamente la velocidad durante el empuje."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-06-19",
+ "titulo_erail": "Trains collision, 19/06/2007, Genk Goederen (Belgium)",
+ "ubicacion_erail": "Genk Goederen",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9926083,
+ "lng": 5.4701772,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Genk-Goederen",
+ "estacion": "Genk-Goederen"
+}

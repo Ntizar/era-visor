@@ -1,0 +1,40 @@
+{
+ "id": "no-md-2011-01-gr-kallbanen1-051109",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2011-01 Gråkallbanen1-051109.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/01",
+ "titulo": "Colisión entre un tranvía y un autobús en Ila, Trondheim (Noruega), el 5 de noviembre de 2009",
+ "fecha_suceso": "2009-11-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Trondheim",
+  "pk": null,
+  "linea": "Gråkallbanen",
+  "texto": "Señal de tráfico por carretera delante de la iglesia de Ila, Kongensgate, Trondheim"
+ },
+ "entidades": [
+  "Veolia Transport Bane AS",
+  "Gråkallbanen",
+  "Team Trafikk AS",
+  "Municipio de Trondheim"
+ ],
+ "resumen": "El 5 de noviembre de 2009 a las 17:47, un tranvía del Gråkallbanen chocó contra la parte trasera de un autobús que se había detenido ante una señal de tráfico en rojo junto a la iglesia de Ila en Trondheim. Cuatro personas resultaron heridas, una de ellas gravemente con fracturas. El conductor del tranvía vio la señal roja e intentó frenar, pero los raíles estaban resbaladizos debido a la aplicación previa de cloruro de magnesio en las calles para fijar el polvo. El sistema de esparcido de arena del tranvía no funcionaba y el fusible automático de un freno magnético había fundido. La investigación concluyó que el cloruro de magnesio aplicado en las vías reduce significativamente la adherencia y aumenta las distancias de frenado.",
+ "causa_directa": "Los raíles estaban resbaladizos debido a la aplicación de cloruro de magnesio en las calles, lo que impidió la detención del tranvía pese a la frenada de emergencia del conductor. Además, el sistema de esparcido de arena no funcionaba y el fusible de un freno magnético estaba fundido.",
+ "causas_sistemicas": "El municipio de Trondheim aplica cloruro de magnesio en las calles en otoño y primavera para fijar el polvo, lo que vuelve resbaladizos los raíles del tranvía. No siempre se informa adecuadamente al operador del tranvía cuando se realiza esta aplicación. El tranvía no tenía instalado registrador de datos de a bordo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se formulan recomendaciones de seguridad en este informe; el objetivo es informar a operadores de tranvías y gestores de carreteras sobre los riesgos asociados a la aplicación de cloruro de magnesio en calles con vías de tranvía.",
+ "fecha": "2009-11-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

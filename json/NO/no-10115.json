@@ -1,0 +1,42 @@
+{
+ "id": "no-10115",
+ "pais": "NO",
+ "erail_id": "NO-10115",
+ "md_es": "md-es/NO/2021/NO-10115 - 2022-05 Storo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2022/05",
+ "titulo": "Colisión entre dos tranvías en la intersección de Storo (Storokrysset), Oslo",
+ "fecha_suceso": "2021-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Intersección de Storo (Storokrysset), Oslo"
+ },
+ "entidades": [
+  "Sporveien Trikken"
+ ],
+ "resumen": "El 3 de julio de 2021 se produjo una colisión entre el tranvía 132 y el tranvía 135 en la intersección de Storo, en Oslo. El conductor del tranvía 132 no comprobó la posición del aparato de vía, que estaba desviado hacia la izquierda por el paso anterior al taller de Grefsen, y colisionó con el tranvía 135 que circulaba en sentido contrario. La comisión no determinó una causa clara, pero señala que el conductor había estado implicado unos días antes en una colisión con un automóvil que pudo haber afectado a su capacidad de rendimiento, además de estar muy concentrado en el tráfico de vehículos de la intersección.",
+ "causa_directa": "Falta de atención a la posición del aparato de vía por parte del conductor del tranvía 132, que pasó por alto que las agujas estaban posicionadas hacia la izquierda, desviándose hacia Grefsen y colisionando con el tranvía 135 en sentido contrario.",
+ "causas_sistemicas": "El conductor había estado involucrado unos días antes en una colisión con un coche que pudo haber afectado a su capacidad de rendimiento, sin que ni el responsable de dotación, ni el jefe de sección, ni el propio conductor detectaran esta situación. No existía un proceso adecuado para dar seguimiento a conductores tras incidentes cuando no suponen infracción del reglamento. Además, la medida acordada tras el accidente (conductor con instructor en los primeros turnos) no se implantó debido a falta de comunicación entre jefes de sección.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-03",
+ "titulo_erail": "Trains collision, 3/7/2021, Storo, Oslo",
+ "ubicacion_erail": "Storo, Oslo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9446397,
+ "lng": 10.7786176,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Storo",
+ "estacion": "Storo"
+}

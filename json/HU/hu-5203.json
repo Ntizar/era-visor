@@ -1,0 +1,43 @@
+{
+ "id": "hu-5203",
+ "pais": "HU",
+ "erail_id": "HU-5203",
+ "md_es": "md-es/HU/2016/HU 08.09.2016 2016-0557-5_Szechenyihegy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0557-5 y 2016-0996-5",
+ "titulo": "Descarrilamiento de tranvía de cremallera en la terminal de Széchenyi-hegy (Budapest), mayo y septiembre de 2016",
+ "fecha_suceso": "2016-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Széchenyi-hegy",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Tranvía 60 (de cremallera)",
+  "texto": "Terminal de Széchenyi-hegy, desvío de entrada, línea de tranvía de cremallera 60"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 22 de mayo de 2016 y el 8 de septiembre de 2016, dos trenes de cremallera (matrículas 55-65 y 56-66) descarrilaron al entrar en la terminal de Széchenyi-hegy del tranvía 60 de cremallera de Budapest. En ambos casos el último bogie descarriló en la parte intermedia del desvío de entrada, donde la barra de unión se desmontó durante la circulación del tren debido al aflojamiento de la tuerca de fijación. La investigación determinó que la vía estaba extremadamente desgastada y obsoleta, y que el operador había reducido la plantilla de mantenimiento en años anteriores, haciendo la vía excesivamente arriesgada.",
+ "causa_directa": "La barra de unión de la parte intermedia del desvío se desmontó debido al aflojamiento de la tuerca de fijación, por lo que el piñón de arrastre del vehículo quedó atascado en el raíl.",
+ "causas_sistemicas": "La fijación de la barra de unión no incluye aseguramiento de tornillería y su dimensión fue modificada sin autorización. El sistema de control del aparato de cambio no era capaz de verificar la posición de una de las mitades del cambio. El raíl de cremallera desgastado provocaba vibraciones significativas que aceleraban el aflojamiento. No había personal de mantenimiento propio para el ferrocarril de cremallera y la plantilla y las inversiones de mantenimiento se redujeron cuando la vía ya estaba envejecida y requería mantenimiento reforzado. Las inspecciones diarias obligatorias no se cumplían.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitió ninguna recomendación de seguridad formal porque la empresa ya había adoptado todas las medidas correctivas necesarias: inspección diaria garantizada desde junio de 2016, ampliación de plantilla de mantenimiento (+5 personas), sustitución de raíles de cremallera iniciada en diciembre de 2016, y rediseño del tirante con pasador de seguridad. El KBSZ señala además la importancia de que la comprobación de posición final de los cambios permita detectar este tipo de fallos a tiempo.",
+ "fecha": "2016-09-08",
+ "titulo_erail": "Train derailment, 08-09-16, Széchenyi-hegy (Hungary)",
+ "ubicacion_erail": "Széchenyi-hegy",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4951223,
+ "lng": 18.979836,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Széchenyi-hegy, Gyermekvasút",
+ "estacion": "Széchenyi-hegy, Gyermekvasút"
+}

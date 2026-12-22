@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-r2012-02-summary-220512",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2012/R2012_02_Summary-220512.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de vagones de transporte de agujas en los patios ferroviarios de Riihimäki y Kouvola, Finlandia",
+ "fecha_suceso": "2012-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Extremo sur del patio ferroviario de Riihimäki (22 mayo 2012) y patio ferroviario de Kouvola (28 junio 2012), Finlandia"
+ },
+ "entidades": [],
+ "resumen": "El 22 de mayo de 2012, un vagón de transporte de agujas descarriló en el patio ferroviario de Riihimäki mientras circulaba a 26 km/h por las agujas del patio. Un mes después, el 28 de junio de 2012, otro vagón similar descarriló en el patio de Kouvola a 14 km/h. En ambos casos la causa principal fue una carga desequilibrada que generaba una relación de peso por rueda de 1:1,96, inclinaba el bastidor del vagón y dificultaba el giro de los bogies. Los defectos de la vía (raíl agrietado en Riihimäki, aguja desgastada en Kouvola) contribuyeron de forma decisiva al descarrilamiento.",
+ "causa_directa": "Una carga desequilibrada provocó una distribución lateral muy desigual del peso (relación 1:1,96), lo que inclinó el bastidor del vagón sobre los bloques de apoyo lateral, generando fricción que dificultaba el giro de los bogies. En Riihimäki la cabeza del raíl estaba agrietada y en Kouvola la aguja presentaba desgaste excesivo y abolladuras, lo que permitió que la pestaña de la rueda subiera por encima de los raíles.",
+ "causas_sistemicas": "Falta de instrucciones de carga inequívocas y precisas para el vagón de transporte de agujas; evaluación de riesgos del sistema de gestión de seguridad no extendida a actividades estandarizadas existentes; agujas en mal estado no reparadas ni sustituidas pese a ser detectadas; ausencia de instrucciones operativas claras sobre mantenimiento y limitaciones de tráfico cuando se superan los valores de medida de las agujas.",
+ "recomendaciones": [
+  "Modificar el vagón de transporte de agujas para garantizar que la relación de peso por rueda cumpla con las instrucciones generales de carga (máximo 1,25:1).",
+  "Completar la redacción de las instrucciones de carga del vagón de transporte de agujas para que sean inequívocas y precisas y garanticen el cumplimiento de la relación de peso por rueda y el gálibo de material rodante.",
+  "Extender la evaluación de riesgos del sistema de gestión de seguridad también a las actividades estandarizadas existentes.",
+  "Reparar o sustituir las agujas comprobadas en mal estado en el sistema de monitorización del estado de las agujas para garantizar que cumplan los valores de medida y otros requisitos establecidos.",
+  "Establecer instrucciones operativas inequívocas sobre el mantenimiento y las limitaciones de tráfico para los casos en que se superen los valores de medida y los límites agudos determinados para las agujas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hr-3680",
+ "pais": "HR",
+ "erail_id": "HR-3680",
+ "md_es": "md-es/HR/2014/HR 02.06.2014 KI_Kuka&.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-15-45",
+ "titulo": "Colisión del tren n.º 4059 con una máquina ligera de vía en Kukača, Croacia",
+ "fecha_suceso": "2014-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kukača",
+  "provincia": null,
+  "pk": "521+000",
+  "linea": "M202",
+  "texto": "Línea M202, PK 521+000, a aproximadamente 1,5 km del apeadero de Kukača, zona boscosa tras una curva"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Pružne građevine d.o.o."
+ ],
+ "resumen": "El 2 de junio de 2014, el tren n.º 4059 colisionó con una máquina ligera de vía durante la ejecución de obras de mantenimiento ordinario en la línea M202, cerca del apeadero de Kukača. Las obras se realizaban con tráfico ferroviario en servicio, sin cierre de vía ni restricción de velocidad. El controlador de tráfico envió un tren hacia la zona de obras sin solicitar autorización al responsable de las obras, y este último, al creer que el tren procedía de un apeadero más lejano, comenzó a retirar la maquinaria de la vía sin tiempo suficiente para completar la maniobra antes de la llegada del tren.",
+ "causa_directa": "Falta de coordinación y comunicación entre el controlador de tráfico y el responsable de las obras de vía en relación con el punto de salida del tren.",
+ "causas_sistemicas": "Retirada intempestiva de partes de la maquinaria ligera de vía de los raíles; baja visibilidad a larga distancia en el lugar de las obras; ruido de los motores de combustión interna en la máquina de apriete de pernos; transferencia de información de calidad insuficiente al controlador de tráfico sobre el tipo de obras en el tramo bajo su gestión; ausencia de un sistema de comunicación desarrollado para el caso de comunicación mediante radio.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "El Gestor de la Infraestructura (HŽ Infrastruktura d.o.o.) subsanó las deficiencias identificadas mediante la Comunicación de valor permanente n.º 6/14 emitida el 18 de noviembre de 2014, por lo que la AIN no emitió recomendaciones de seguridad adicionales.",
+ "fecha": "2014-06-02",
+ "titulo_erail": "Trains collision with an obstacle, 02-06-14, Kukaca - Gornja Dubrava (Croatia)",
+ "ubicacion_erail": "Kukaca - Gornja Dubrava",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.2340012,
+ "lng": 15.33331,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kukača",
+ "estacion": "Kukača"
+}

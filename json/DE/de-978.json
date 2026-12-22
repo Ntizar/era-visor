@@ -1,0 +1,47 @@
+{
+ "id": "de-978",
+ "pais": "DE",
+ "erail_id": "DE-978",
+ "md_es": "md-es/DE/2010/Untersuchungsbericht-01092010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2010-09/002-3323#002-083",
+ "titulo": "Descarrilamiento del tren de mercancías CS 47925 por rotura de cojinete en la estación de Bacharach",
+ "fecha_suceso": "2010-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bacharach",
+  "provincia": null,
+  "pk": "138,7",
+  "linea": "Bacharach – Niederheimbach",
+  "texto": "Vía 1, estación de Bacharach, sentido hacia Niederheimbach. Huellas de descarrilamiento desde pk 138,7 hasta parada del tren en pk 140,3."
+ },
+ "entidades": [
+  "Deutsche Bahn AG",
+  "DB Schenker Rail Deutschland AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 01.09.2010 sobre las 18:29 h, el tren de mercancías CS 47925 (Neuss Gbf – Passau Frontera - Voestalpine), compuesto por 40 vagones Faln cargados con mineral de hierro y tracción doble, descarriló al pasar por la estación de Bacharach, vía 1. El descarrilamiento fue provocado por la pérdida del cojinete del eje izquierdo del segundo bogie del vagón 81 80 6640 706-0. Se dañaron aproximadamente 1.600 m lineales de vías y aparatos de cambio, con daños estimados en 495.000 EUR.",
+ "causa_directa": "La rotura del cojinete del eje izquierdo del segundo bogie del vagón 81 80 6640 706-0. Lo más probable es que la rotura de un perno de la bomba del eje provocara el bloqueo del eje y, como consecuencia, la rotura del brazo del eje.",
+ "causas_sistemicas": "La inspección del eje tras la alarma del sistema HOA en Bad Breisig no se realizó de manera profesional o no se llevó a cabo correctamente. Además, los pesos de carga transmitidos por el remitente presentaban desviaciones significativas (hasta 5.900 kg por vagón), lo que afectaba a la hoja de frenado y permitía sobrecargas del conjunto rodante sin ser detectadas.",
+ "recomendaciones": [
+  "Revisar y corregir el procedimiento de incorporación de los pesos de carga procedentes de terceros, así como las disposiciones relativas a la inspección de vagones por el encargado de vagones. Afecta a: DB Schenker Rail Deutschland AG.",
+  "Adaptar la disposición de la Ril 408.0581 3 (5) sobre llamada de emergencia para que el maquinista inicie inmediatamente un frenado rápido al recibir una llamada de emergencia no comprendida, en lugar de continuar a 40 km/h. Afecta a: DB Netz AG."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-09-01",
+ "titulo_erail": "Train derailment, 2010-09-01, Bahnhof Bacharach (Germany)",
+ "ubicacion_erail": "Bahnhof Bacharach",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0554626,
+ "lng": 7.7699825,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bacharach",
+ "estacion": "Bacharach"
+}

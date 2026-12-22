@@ -1,0 +1,38 @@
+{
+ "id": "hr-md-hr-6281-kona-no-izvje-e-brdovec",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-6281-Konačno izvješće Brdovec_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21-31",
+ "titulo": "Accidente grave en el paso a nivel ferroviario-carretero «Brdovec», colisión entre tren de mercancías y vehículo de carretera, 26.04.2020",
+ "fecha_suceso": "2020-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "443+898",
+  "linea": "M101 (Dobova)-Frontera estatal-Savski Marof-Zagreb Glavni kolodvor",
+  "texto": "PPN «Brdovec», intersección de la calle Savska y la calle Dragutina Butorca (carretera condal 3035), vía izquierda, sentido Savski Marof–Zaprešić"
+ },
+ "entidades": [
+  "HŽ Infrastruktura",
+  "HŽI"
+ ],
+ "resumen": "El 26 de abril de 2020 a las 20:20 h, un tren de mercancías n.º 69617 que circulaba a 60 km/h por la línea M101 impactó contra un vehículo de carretera que cruzaba indebidamente el paso a nivel «Brdovec» pese a estar activadas las señales luminosas y acústicas. El vehículo fue lanzado hacia la vía derecha y chocó contra la valla de protección. Falleció una pasajera del vehículo y dos personas resultaron heridas de menor gravedad. Se registraron daños materiales considerables en el vehículo, la locomotora y la infraestructura.",
+ "causa_directa": "El cruce del vehículo de carretera por el PPN inmediatamente antes de la llegada del tren de mercancías n.º 69617 a pesar de la señalización luminosa y acústica activa, y el consiguiente paso por debajo del mismo.",
+ "causas_sistemicas": "Visibilidad reducida nocturna; reducción de la intensidad del tráfico ferroviario debido a la pandemia de Covid; no detención del conductor del vehículo antes del PPN; pérdida de conciencia situacional de la conductora respecto a la aproximación al PPN.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

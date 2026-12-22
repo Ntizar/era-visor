@@ -1,0 +1,53 @@
+{
+ "id": "rs-md-annual-report-for-2023",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2023/annual report for 2023.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "340-00-7/2024-02-52",
+ "titulo": "Informe anual del CINS (Serbia) sobre investigaciones de accidentes ferroviarios en 2023 y estado de recomendaciones",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República de Serbia",
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "CINS",
+  "IŽS a.d.",
+  "JP «EPS» Sucursal TENT od Obrenovac",
+  "Atir-Rail SA",
+  "Dirección General de Ferrocarriles",
+  "Ministerio de Construcción, Transporte e Infraestructura"
+ ],
+ "resumen": "El CINS (Centro de Investigación de Accidentes en el Transporte de la República de Serbia) publica su informe anual correspondiente a 2023. El documento describe la labor del organismo, los procedimientos de investigación, las investigaciones iniciadas y cerradas durante 2023, y el estado de las recomendaciones de seguridad emitidas desde 2018 hasta 2023. Se detallan múltiples sucesos investigados, incluyendo descarrilamientos, colisiones, atropellos e incendios en diversas líneas ferroviarias serbias. También se recogen las medidas adoptadas por las autoridades competentes en respuesta a cada recomendación.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "SR_01/23: A la Dirección General de Ferrocarriles supervisar el certificado de seguridad de IŽS a.d. por falta de medidas urgentes para rectificar errores tipo «C» en la vía y mantenimiento inadecuado.",
+  "SR_02/23: A la Dirección General de Ferrocarriles modificar el Reglamento sobre Mantenimiento de Superestructura y Subestructura eliminando la reducción de velocidad como medida ante parámetros de geometría de vía fuera de límite.",
+  "SR_03/23: A la Dirección General de Ferrocarriles modificar el artículo 4 del Reglamento sobre Frenos y Frenado conforme a IRS 40421.",
+  "SR_04/23: A IŽS a.d. revisar causas de gran número de errores tipo «C» detectados con coches de inspección de vía y adoptar medidas eficaces.",
+  "SR_05/23: A IŽS a.d. modificar y completar la Instrucción 339 sobre criterios únicos para el control del estado de la vía.",
+  "SR_06/23: A IŽS a.d. realizar evaluación de riesgos para el tráfico en la línea troncal 106 Niš-Dimitrovgrad y evaluar recursos mínimos necesarios para mantenimiento de la vía.",
+  "SR_07/23: A IŽS a.d. considerar un número adecuado de personal en el sector de construcción de vías para garantizar operación segura.",
+  "SR_08/23: Al MGSI, Departamento de Inspección del Tráfico Ferroviario, realizar inspección extraordinaria del estado de infraestructura en la línea 106 Niš-Pirot.",
+  "SR_09/23: Al MGSI, Sector de Ferrocarriles, considerar modificación del Art. 51 de la Ley sobre Seguridad Ferroviaria para exigir equipo de protección respiratoria en locomotoras.",
+  "SR_10/23: A Atir-Rail SA realizar seguimiento adicional del estado de válvulas de llenado y vaciado de cisternas tras reparación ordinaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Este es un informe anual general del CINS de Serbia, no un informe de accidente individual. Cubre múltiples investigaciones y recomendaciones de seguridad acumuladas entre 2018 y 2023.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

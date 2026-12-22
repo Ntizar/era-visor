@@ -1,0 +1,47 @@
+{
+ "id": "it-10312",
+ "pais": "IT",
+ "erail_id": "IT-10312",
+ "md_es": "md-es/IT/2022/IT-10312 - RELAZIONE-INDAGINE_FSE_22.07.2022-pubblica_ok.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10312",
+ "titulo": "Incendio a bordo del tren n.º 92140 de Ferrovie del Sud Est en Martina Franca, línea Bari–Taranto, el 22/07/2022",
+ "fecha_suceso": "2022-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Martina Franca",
+  "provincia": "TA (Taranto)",
+  "pk": null,
+  "linea": "Bari – Taranto",
+  "texto": null
+ },
+ "entidades": [
+  "Ferrovie del Sud Est",
+  "DiGIFeMa"
+ ],
+ "resumen": "El 22/07/2022 se produjo un incendio a bordo del tren n.º 92140 operado por Ferrovie del Sud Est, un automotor ATR serie 220 de fabricación PESA, en la estación de Martina Franca (TA), en la línea Bari–Taranto. El fuego se originó en la cámara exterior de paso del tubo de escape de gases de combustión del módulo de cola n.º 222, donde confluyen el tubo de suministro de gasóleo y el tubo de escape. El gasóleo derramado durante el reabastecimiento previo a la salida entró en contacto con la superficie caliente del tubo de escape, iniciando el incendio que se propagó al interior del vehículo.",
+ "causa_directa": "La falta de adherencia del tubo de suministro de gasóleo al lateral del tren determinó el desbordamiento de gasóleo a lo largo del propio tubo o su percolación en la parte inferior de la cámara, y la pérdida de aislamiento en algún punto de la malla de protección del tubo de escape causó el contacto accidental del gasóleo con el tubo de escape de gases de combustión.",
+ "causas_sistemicas": "Acumulación de follaje y otro material inflamable, mezclados con derrames de gasóleo, en la curva del carenado de protección del tubo de escape y del tubo de suministro, lo que aumentó la carga de incendio en la cámara. Ausencia de sistemas de recuperación de posibles pérdidas o derrames entre la puerta de suministro y el tubo de gasóleo.",
+ "recomendaciones": [
+  "Recomendación IT-10312-01: Se recomienda a ANSFISA que instigue a las Empresas Ferroviarias a instalar en todos los ATR serie 220 de fabricación PESA un sistema eficaz de sellado/captación del posible percolado, valorando extenderlo a otros vehículos con motores térmicos.",
+  "Recomendación IT-10312-02: Se recomienda a ANSFISA que instigue a las Empresas Ferroviarias a colocar en ambas cabinas de conducción de los ATR serie 220 de fabricación PESA cuñas de seguridad, valorando extenderlo a otros vehículos.",
+  "Recomendación IT-10312-03: Se recomienda a ANSFISA que instigue a las Empresas Ferroviarias a programar en todos los ATR serie 220 de fabricación PESA la adecuación de la instalación contra incendios previendo sistemas de extinción por lluvia tipo water mist system para los salones de pasajeros, valorando extenderlo a otros vehículos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-07-22",
+ "titulo_erail": "Fire in RS, 22/7/2022, Martina Franca (Taranto, Puglia)",
+ "ubicacion_erail": "Martina Franca (Taranto, Puglia)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.7006123,
+ "lng": 17.3315945,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Martina Franca",
+ "estacion": "Martina Franca"
+}

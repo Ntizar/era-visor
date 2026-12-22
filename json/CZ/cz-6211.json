@@ -1,0 +1,43 @@
+{
+ "id": "cz-6211",
+ "pais": "CZ",
+ "erail_id": "CZ-6211",
+ "md_es": "md-es/CZ/2020/CZ-6211_Tabor.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-739/2020/DI",
+ "titulo": "Colisión del tren regional de pasajeros Os 18402 con un empleado del gestor de infraestructura en la estación de Tábor",
+ "fecha_suceso": "2020-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Tábor",
+  "provincia": null,
+  "pk": "68,891",
+  "linea": "Horní Cerekev – Tábor",
+  "texto": "Estación de ferrocarril de Tábor, aguja n.º 301, pk 68,891"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 28 de febrero de 2020 a las 6:13 h, el tren regional de pasajeros Os 18402 colisionó con un empleado del gestor de la infraestructura (Správa železnic) en la aguja n.º 301 de la estación de Tábor, pk 68,891. El empleado falleció como resultado del impacto. El trabajador se encontraba en la vía de tráfico en servicio sin haber abandonado el perfil de paso antes del paso del tren.",
+ "causa_directa": "Movimiento del empleado del gestor de la infraestructura en la vía de circulación en servicio y no abandono del perfil de paso antes de la circulación del tren Os 18402.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la infraestructura para las actividades en la vía no excluida durante el movimiento, la permanencia y las actividades de los empleados en la vía. No verificación y no exigencia del cumplimiento de las medidas de seguridad ordenadas, y por tanto no garantía de la seguridad del empleado fallecido durante su movimiento, permanencia y actividad en la vía.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-28",
+ "titulo_erail": "Accident to persons caused by RS in motion, 28-02-20, Tábor station (Czech Republic)",
+ "ubicacion_erail": "Tábor station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4142206,
+ "lng": 14.6769689,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tábor",
+ "estacion": "Tábor"
+}

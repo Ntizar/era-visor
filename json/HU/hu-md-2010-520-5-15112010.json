@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2010-520-5-15112010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-520-5-15112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-520-5",
+ "titulo": "Colisión entre tren de viajeros y automóvil en paso a nivel AS105 entre las estaciones de Sóstóhegy y Kemecse (Hungría)",
+ "fecha_suceso": "2010-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sóstóhegy",
+  "provincia": null,
+  "pk": "105+90",
+  "linea": "100 Budapest – Szolnok – Nyíregyháza – Záhony",
+  "texto": "Paso a nivel con semáforo luminoso y barrera, identificado como AS105, entre las estaciones de Sóstóhegy y Kemecse"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Zrt."
+ ],
+ "resumen": "El 15 de noviembre de 2010 a las 11:01, el tren de viajeros n.º 6200, que circulaba a 105-107 km/h, colisionó con un automóvil en el paso a nivel AS105 entre las estaciones de Sóstóhegy y Kemecse. El conductor del automóvil, un varón de 79 años, atravesó el paso a nivel pese a la señal prohibida del semáforo y la barrera cerrada, rompiendo la barra de cierre. El maquinista detectó la situación a unos 50 m del paso a nivel, aplicó el freno de emergencia y emitió la señal acústica, pero no pudo evitar la colisión. El conductor del automóvil falleció en el lugar y la locomotora quedó fuera de servicio.",
+ "causa_directa": "El conductor del vehículo de motor se acercó al paso a nivel sin la debida precaución e ingresó en él a pesar de la señal prohibida del semáforo y la posición cerrada de la barrera, rompiendo la barra de cierre. No pudo completar el cruce antes de la llegada del tren, provocando la colisión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0129293,
+ "lng": 21.7438175,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sóstóhegy",
+ "estacion": "Sóstóhegy"
+}

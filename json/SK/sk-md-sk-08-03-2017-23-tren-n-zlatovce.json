@@ -1,0 +1,48 @@
+{
+ "id": "sk-md-sk-08-03-2017-23-tren-n-zlatovce",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2017/SK 08.03.2017 23_TrenÄÃ­n _Zlatovce.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07082/2017/SŽDD/22526",
+ "titulo": "Paso de señal en rojo y corte de cambio de aguja por tren de mercancías ZSSKC en la estación de Trenčín, sector Zlatovce",
+ "fecha_suceso": "2017-03-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Trenčín",
+  "provincia": null,
+  "pk": "121,753",
+  "linea": "n.º 125A Púchov – Bratislava estación principal",
+  "texto": "ŽST Trenčín, sector Zlatovce, vía de estación n.º 101, semáforo de ruta luminoso Sc101"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Cargo, a. s. (ZSSKC)"
+ ],
+ "resumen": "El 08.03.2017 a las 15:44 h, el tren de mercancías Rv 2. nsl. 47910 ZSSKC superó la señal en rojo del semáforo de ruta luminoso Sc101 en la ŽST Trenčín, sector Zlatovce, y forzó violentamente el cambio de aguja n.º 104 con las ruedas del vehículo motorizado HKV 91 56 6 363 091-0. El maquinista no observó la señal de alto y continuó avanzando hacia una vía ocupada por el tren de pasajeros Os 3320 ZSSK, deteniéndose ambos trenes a 100 m de distancia sobre el viejo puente ferroviario. Se produjo la interrupción total de la circulación durante 156 minutos entre los sectores Trenčín y Zlatovce, con retrasos acumulados de 718 min para once trenes de pasajeros y 134 min para un tren de mercancías. El daño total estimado fue de 17.511,52 €.",
+ "causa_directa": "No observación de las señales indicativas (señal 1, Alto) en el semáforo de ruta luminoso Sc101 por parte del maquinista del tren Rv 2. nsl. 47910 ZSSKC, infringiendo los reglamentos ŽSR Z 1 art. 44, art. 58 y el reglamento ZSSKC V2 art. 22.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "La Autoridad de Transporte (Dopravný úrad), como NSA, examinará las posibilidades de verificar el nivel de formación y pruebas realizadas en funciones con impacto en la seguridad ferroviaria (maquinistas, jefes de estación, agujeros y señaleros), mediante encuesta anónima a participantes y formadores, para mejorar la preparación del personal ante situaciones no estándar.",
+  "La Autoridad de Transporte (Dopravný úrad), como NSA, examinará la calidad, frecuencia y eficacia de los controles realizados a maquinistas y otros empleados clave, evaluando si se necesitan medidas correctivas para aumentar la seguridad y prevenir accidentes.",
+  "La Autoridad de Transporte (Dopravný úrad), como NSA, examinará la posibilidad de llevar un registro de maquinistas que hayan obtenido licencia, tengan la licencia retirada, hayan causado un accidente o deban superar una reevaluación profesional, para impedir el ejercicio de la función antes de superar nuevamente la prueba profesional.",
+  "Notificar el cumplimiento de las tareas asignadas y las medidas adoptadas al MDV SR antes del 30.9.2017."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-03-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8966328,
+ "lng": 18.0521884,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trenčín",
+ "estacion": "Trenčín"
+}

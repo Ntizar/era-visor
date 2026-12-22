@@ -1,0 +1,43 @@
+{
+ "id": "hr-10727",
+ "pais": "HR",
+ "erail_id": "HR-10727",
+ "md_es": "md-es/HR/2025/hr-10727 - interim report privremena izjava oriovac web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/4-21",
+ "titulo": "Colisión de vehículos ferroviarios especiales en la estación de Oriovac, línea M104, con un fallecido",
+ "fecha_suceso": "2025-08-11",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Oriovac",
+  "provincia": null,
+  "pk": "241+197",
+  "linea": "M104 (Novska-Tovarnik - frontera estatal)",
+  "texto": "Tramo cerrado de vía durante trabajos de regulación mecánica del punto de desvío n.º 5"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Prugne građevine"
+ ],
+ "resumen": "El 11 de agosto de 2025, a las 07:20, en la estación de Oriovac (línea M104, km 241+197), se produjo una colisión lateral entre el rodillo UNIMAT 4S y un vagón empujado por la drezina TMD durante trabajos de regulación mecánica del punto de desvío n.º 5 en un tramo cerrado al tráfico. Un trabajador del contratista Prugne građevine falleció al intentar evitar la colisión. La investigación fue incoada por la AIN croata el 8 de septiembre de 2025 y se encuentra en curso, con previsión de informe final para el cuarto trimestre de 2026.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-08-11",
+ "titulo_erail": "Collision between special purpose railway vehicles, 11-08-2025, station Oriovac (Croatia)",
+ "ubicacion_erail": "Station Oriovac, line M104",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.1612641,
+ "lng": 17.753742,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oriovac",
+ "estacion": "Oriovac"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-5943",
+ "pais": "CZ",
+ "erail_id": "CZ-5943",
+ "md_es": "md-es/CZ/2019/CZ-5943 - 20200228_Most.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-941/2019/DI",
+ "titulo": "Circulación no asegurada del tren de mercancías Pn 62502 hacia vía ocupada por maniobra en estación Most nové nádraží",
+ "fecha_suceso": "2019-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Most nové nádraží",
+  "provincia": null,
+  "pk": "2,826",
+  "linea": "Třebušice – Most nové nádraží",
+  "texto": "vía de estación n.º 37, semáforo de vía Lc37, pk 2,826"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 11 de marzo de 2019, el tren de mercancías Pn 62502 fue dirigido sin asegurar la libertad de la vía desde la vía de estación n.º 37 (ámbito St 1) hacia la vía n.º 91 (ámbito St 5) en la estación Most nové nádraží. La vía estaba ocupada por una unidad de maniobras detenida ante la señal Se 37 desde las 7:45 h. El jefe de estación St 5 preparó la ruta del tren sin comprobar la libertad de la misma, y el jefe de estación St 1 canceló el consentimiento para la maniobra sin comunicación telefónica previa con St 5. El tren detectó la maniobra detenida y se detuvo bruscamente a 3 km de la señal Lc37, sin heridos ni daños materiales.",
+ "causa_directa": "No finalización de la maniobra interferente y no comprobación de la libertad de la vía de tren para la circulación del tren Pn 62502.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la infraestructura por parte del jefe de estación St 5 al comprobar la libertad de vía y preparar la ruta de tren. No se detectaron causas sistémicas adicionales por la Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-11",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 11-03-19, Most nové nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "Most nové nádraÅ¾í station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.541649,
+ "lng": 13.6213789,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Most nové nádraží",
+ "estacion": "Most nové nádraží"
+}

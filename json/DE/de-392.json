@@ -1,0 +1,46 @@
+{
+ "id": "de-392",
+ "pais": "DE",
+ "erail_id": "DE-392",
+ "md_es": "md-es/DE/2007/Wuppertal_Untersuchungsbericht-26072007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2007/451-3323#002",
+ "titulo": "Colisión del tren FIR 51104 contra andamio de construcción en paso superior «Fingscheid» entre Wuppertal Oberbarmen y Wuppertal Hbf",
+ "fecha_suceso": "2007-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wuppertal Oberbarmen",
+  "provincia": null,
+  "pk": "117,760",
+  "linea": "VzG 2550 (Aachen Hbf – Hagen Hbf – Kassel Hbf)",
+  "texto": "Vía principal entre Wuppertal Oberbarmen y Wuppertal Hbf, paso superior de la carretera «Fingscheid», pk 117,760"
+ },
+ "entidades": [
+  "Railion Deutschland AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 26.07.2007 a las 02:35 h, el tren de mercancías FIR 51104 (Hagen-Vorhalle – Gremberg) chocó contra un andamio de construcción situado en la vía principal entre Wuppertal Oberbarmen y Wuppertal Hbf, en el paso superior de la carretera «Fingscheid». El despachador de tráfico («Of») confundió la comunicación del técnico autorizado (TB) correspondiente a la orden de trabajo n.º 26317 (trabajos en estación) con la finalización de los trabajos de la orden de trabajo n.º 26286 (vía principal con catenaria desactivada), levantando indebidamente el bloqueo de la vía. Los trabajadores en el andamio saltaron al ver acercarse el tren por una vía que creían bloqueada, resultando varias personas heridas.",
+ "causa_directa": "Deficiencias de comunicación entre el jefe de explotación (Fdl) del puesto de mando «Of» y el técnico autorizado (TB) según la Betra n.º 26317, tras el final de los trabajos en la estación de Wuppertal Oberbarmen, vía 6. El Fdl interpretó erróneamente la «despedida» del TB como finalización de los trabajos en la vía principal, levantando el bloqueo de forma incorrecta.",
+ "causas_sistemicas": "Incumplimiento de la Ril 481 (disciplina de la comunicación): el TB no se identificó al inicio de la conversación indicando su función y ubicación; el Fdl tampoco preguntó quién era su interlocutor ni qué puesto de trabajo se despedía. Falta de transmisión y documentación por parte del TB/solicitante de maniobras de la ejecución efectiva de la desactivación y puesta a tierra de la catenaria, lo que habría alertado sobre el levantamiento erróneo del bloqueo. No se realizó la interrupción prevista de la pausa de bloqueo a las 00:50 h.",
+ "recomendaciones": [
+  "Medida inmediata operativa: el Fdl «Of» fue relevado y recibió formación complementaria.",
+  "Los dos Técnicos Autorizados competentes fueron instruidos en relación con las comunicaciones y las órdenes en el Betra."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2007-07-26",
+ "titulo_erail": "Trains collision with an obstacle, 2007-07-26, Strecke: Wuppertal Hbf - Wuppertal Oberbarmen (Germany)",
+ "ubicacion_erail": "Strecke: Wuppertal Hbf - Wuppertal Oberbarmen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2738356,
+ "lng": 7.2212577,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wuppertal-Oberbarmen",
+ "estacion": "Wuppertal-Oberbarmen"
+}

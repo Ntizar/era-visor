@@ -1,0 +1,46 @@
+{
+ "id": "at-md-ub-2011-07-06-bremsanstand-z-99840-arlbergstrecke",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/UB_2011_07_06_Bremsanstand_Z_99840_Arlbergstrecke.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.252-IV/BAV/UUB/SCH/2011",
+ "titulo": "Pérdida de eficacia de frenado del tren SKl 99480 en la línea del Arlberg (Austria), cerca de Bludenz",
+ "fecha_suceso": "2011-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bludenz",
+  "provincia": null,
+  "pk": "65,500",
+  "linea": "Línea 10105 – Línea del Arlberg",
+  "texto": "Vía principal 2, entre la estación de Bludenz y el apeadero de Nüziders, pk 65,500"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El 6 de julio de 2011, durante una marcha con pendiente continua del 30‰ en la línea del Arlberg, el tren SKl 99480 perdió eficacia de frenado en el bogie 2. El cilindro de freno de dicho bogie no podía ejercer toda la potencia de frenado porque la barra del pistón presionaba sobre la palanca del freno manual, transmitiendo la fuerza al bastidor en lugar de al mecanismo de frenado. La máquina alcanzó unos 80 km/h y finalmente se detuvo en el pk 65,500 entre las estaciones de Bludenz y Nüziders.",
+ "causa_directa": "Montaje defectuoso (invertido 180°) de la pieza intermedia para la palanca de freno manual durante la última revisión, lo que provocó que el cilindro de freno del bogie 2 tuviera recorrido restringido y no pudiera ejercer toda la potencia de frenado.",
+ "causas_sistemicas": "La concatenación de tres factores independientes: montaje invertido de la pieza intermedia, aflojamiento excesivo del freno manual que deformó el alojamiento del husillo unos 3 cm, y zapatas de freno desgastadas casi hasta la mitad que acercaban el recorrido del cilindro al límite de reajuste. Además, la disposición constructiva de la barra del pistón y la palanca fue considerada poco acertada por el fabricante. Las comprobaciones de seguridad conforme a DB 663 realizadas en 2010 y 2011 no detectaron el montaje incorrecto.",
+ "recomendaciones": [
+  "Garantizar que las medidas adoptadas por VK se incorporen a los reglamentos de mantenimiento para vehículos con frenos de construcción similar y que VK sea informado de ello. Dirigida a: Fabricante del vehículo.",
+  "Verificar si mediante la instalación de reguladores de varillaje de freno (conforme a UIC 542 y UIC 543) se puede evitar un mantenimiento extraordinario. Dirigida a: VK y Fabricante del vehículo.",
+  "Verificar si la aplicación de barniz protector térmico en las ruedas frenadas con zapata proporciona al conductor del SKl indicaciones sobre deficiencias e irregularidades en el sistema de frenos. Dirigida a: IM, VK y Fabricante del vehículo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1547225,
+ "lng": 9.8148945,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bludenz",
+ "estacion": "Bludenz"
+}

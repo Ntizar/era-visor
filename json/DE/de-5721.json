@@ -1,0 +1,43 @@
+{
+ "id": "de-5721",
+ "pais": "DE",
+ "erail_id": "DE-5721",
+ "md_es": "md-es/DE/2018/DE-5721.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-07/009-3323",
+ "titulo": "Descarrilamiento del tren RE 4550 en la estación Groß-Rohrheim (línea 4010, Riedbahn)",
+ "fecha_suceso": "2018-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Groß-Rohrheim",
+  "provincia": null,
+  "pk": "31,275",
+  "linea": "4010 (Riedbahn)",
+  "texto": "Desvío 303 de la estación Groß-Rohrheim, acceso desde señal de entrada Esig A 328, a unos 31 km/h"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Regio AG"
+ ],
+ "resumen": "El 30.07.2018 hacia las 05:11 h, el tren regional RE 4550 (Mannheim Hbf – Frankfurt/M) descarriló al entrar en el desvío 303 de la estación Groß-Rohrheim, en la línea 4010 (Riedbahn). El desvío 303 presentaba una avería de vigilancia que impidió confirmar su posición final correcta. Pese a ello, la responsable de la circulación (Fdl-in) autorizó la paso del tren mediante orden por delante de señales en indicación de alto. No hubo heridos ni fallecidos; los dos vehículos delanteros resultaron dañados y se produjeron importantes restricciones en la línea.",
+ "causa_directa": "Actuación operativa incorrecta de la responsable de la circulación (Fdl-in): autorizó la circulación del tren RE 4550 mediante orden, a pesar de que el desvío 303 debía considerarse averiado y no debía ser tomado según las disposiciones de la Ril 408 y Ril 482.",
+ "causas_sistemicas": "No se cumplieron íntegramente las disposiciones de la Ril 408.0231, 408.0232 y Ril 482.9001 para verificar la posición final asegurada del desvío antes de autorizar la circulación. La instrucción de trabajo 17/2018 sobre medidas adicionales en la primera circulación con encargo especial tampoco se aplicó de forma sistemática.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Fdl-in fue retirada del servicio de explotación por decisión de la dirección de la ejecución de la producción.",
+ "fecha": "2018-07-30",
+ "titulo_erail": "Train derailment, 30-07-18, Groß Rohrheim (Germany)",
+ "ubicacion_erail": "Groß Rohrheim",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7139369,
+ "lng": 8.4766797,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Groß-Rohrheim",
+ "estacion": "Groß-Rohrheim"
+}

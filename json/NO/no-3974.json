@@ -1,0 +1,49 @@
+{
+ "id": "no-3974",
+ "pais": "NO",
+ "erail_id": "NO-3974",
+ "md_es": "md-es/NO/2014/NO 16.07.2014 2015-06.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/06",
+ "titulo": "Colisión de tren de metro con barras de perforación geotécnica en el túnel de Oppsal, Oslo, 16 julio 2014",
+ "fecha_suceso": "2014-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Oppsal",
+  "provincia": null,
+  "pk": "8,770",
+  "linea": "Østensjø",
+  "texto": "Túnel de Oppsal (km 8.620–8.960), a unos 150 m de la estación de metro de Oppsal, sentido Mortensrud–Sinsen"
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Oslo Vognselskap AS",
+  "Sporveien Oslo AS",
+  "Mesta AS",
+  "Dr. Ing. Aas-Jakobsen AS / Geovita AS",
+  "COWI"
+ ],
+ "resumen": "El 16 de julio de 2014, hacia las 11:08, el tren de metro 307 de la línea Østensjø chocó con barras de un taladro de investigación geotécnica que había atravesado la bóveda del túnel de Oppsal desde la superficie. Mesta AS realizaba perforaciones por encargo de Dr. Ing. Aas-Jakobsen AS/Geovita AS en el marco de la modernización de la línea promovida por Sporveien Oslo AS. El punto de perforación se consideraba fuera del trazado de la vía y se esperaba roca maciza en todo el túnel, por lo que no se fijó profundidad máxima; al encontrarse solo materiales sueltos, la perforación alcanzó la bóveda del túnel. Los pasajeros percibieron un estruendo y chispas, y el vagón quedó a oscuras. Se evacuaron al menos 44 personas.",
+ "causa_directa": "Un equipo de perforación geotécnica atravesó la bóveda del túnel de Oppsal al no establecerse una profundidad máxima de perforación, pese a que el terreno consistía en materiales sueltos en lugar de roca maciza como se esperaba. Las barras de perforación quedaron sobre la vía y un tren de metro con pasajeros colisionó con ellas.",
+ "causas_sistemicas": "Los implicados en el proyecto tenían expectativas diferentes sobre el flujo de información. No se realizaron evaluaciones de riesgo documentadas ni se consideraron las investigaciones geotécnicas como posible factor de riesgo para el tráfico. Sporveien tenía la práctica de no elaborar el plan SHA hasta la fase de construcción, dejando sin abordar los riesgos durante la planificación e ingeniería. La información disponible sobre las condiciones del terreno sobre el túnel no se recopiló ni aprovechó adecuadamente. Se generó una forma de trabajo en la que las interfaces críticas entre agentes no recibían suficiente atención, con exceso de confianza en que las demás partes detectarían y transmitirían la información esencial.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2015/06T: La Autoridad Ferroviaria Noruega debe velar por que Sporveien T-banen AS disponga, en su gestión de proveedores, de un proceso que garantice que se atiendan las condiciones de riesgo derivadas del trabajo en y junto a las vías, y que los proveedores dispongan de la información documental pertinente para el trabajo que deba realizarse."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-16",
+ "titulo_erail": "Trains collision with an obstacle, 16-07-14, Tunnel nearby Oppsal metro station on the Østensjø line (Norway)",
+ "ubicacion_erail": "Tunnel nearby Oppsal metro station on the Østensjø line",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.8929813,
+ "lng": 10.839809,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oppsal",
+ "estacion": "Oppsal"
+}

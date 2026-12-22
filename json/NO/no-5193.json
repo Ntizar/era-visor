@@ -1,0 +1,47 @@
+{
+ "id": "no-5193",
+ "pais": "NO",
+ "erail_id": "NO-5193",
+ "md_es": "md-es/NO/2016/NO 27.10.2016 2017-07 Marnardal.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/07",
+ "titulo": "Descarrilación de un aspirador de balasto Railvac 17000 en la estación de Marnardal, línea Sørlandsbanen",
+ "fecha_suceso": "2016-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Marnardal",
+  "provincia": null,
+  "pk": "405",
+  "linea": "Sørlandsbanen",
+  "texto": "Área de trabajo entre Marnardal y Audnedal, pendiente del 25‰, vía única"
+ },
+ "entidades": [
+  "NJD Railvac AS",
+  "Bane NOR SF",
+  "Mantena",
+  "Norsk jernbanedrift AS"
+ ],
+ "resumen": "El 27 de octubre de 2016, un vagón aspirador de balasto Railvac 17000 comenzó a rodar sin control por una pendiente del 25‰ en la línea Sørlandsbanen tras ser desacoplado de la locomotora de tracción. La máquina recorrió 5,6 km antes de descarrilar cerca de Marnardal, quedando totalmente destruida y causando daños a la infraestructura y al entorno natural. La investigación identificó dos escenarios posibles: un fallo técnico en el sistema de frenos o errores operativos en la preparación de la máquina para el trabajo.",
+ "causa_directa": "No se pudo determinar con certeza la causa exacta debido a los daños en el material. Se plantean dos escenarios posibles: un fallo técnico en una válvula de purga del sistema de freno directo, o errores operativos como no tener en cuenta la gran pendiente, no asegurar la máquina con el freno de estacionamiento, prueba de freno deficiente y no utilizar el sistema de frenado de emergencia.",
+ "causas_sistemicas": "Errores en los planos técnicos del sistema de frenos y ausencia de evaluaciones de riesgos al introducir nuevos componentes y funciones. NJD Railvac AS realizó modificaciones en el sistema de frenado sin comunicarlo a Bane NOR SF ni someterlo a evaluación de riesgos. Los procedimientos operativos presentaban deficiencias y falta de cumplimiento. Bane NOR SF prestó demasiado poca atención a la gestión de la seguridad en el seguimiento de NJD Railvac tras un incidente similar anterior en Midtsandan.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2017/07T: La Autoridad Ferroviaria Estatal debe solicitar a Bane NOR SF que refuerce el control de la gestión de la seguridad de los proveedores a través de su gestión de proveedores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-27",
+ "titulo_erail": "Train derailment, 27-10-16, Marnardal (Norway)",
+ "ubicacion_erail": "Marnardal",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.2128265,
+ "lng": 7.5123339,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Marnardal",
+ "estacion": "Marnardal"
+}

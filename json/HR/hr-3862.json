@@ -1,0 +1,45 @@
+{
+ "id": "hr-3862",
+ "pais": "HR",
+ "erail_id": "HR-3862",
+ "md_es": "md-es/HR/2014/HR 11.07.2014 KI_Ma&.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-14-31",
+ "titulo": "Descarrilamiento de vagones en la parada de Mađarevo, línea R201 Zaprešić-Čakovec (Croacia)",
+ "fecha_suceso": "2014-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mađarevo",
+  "provincia": null,
+  "pk": "068+720",
+  "linea": "R201 Zaprešić-Čakovec",
+  "texto": "Inmediatamente junto a la parada de Mađarevo, km 068+720, sentido Varaždin–Budinšćina"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Pružne građevine d.o.o."
+ ],
+ "resumen": "El 11 de julio de 2014, hacia las 18 h, en la línea R201 Zaprešić-Čakovec, junto a la parada de Mađarevo, se descarriló un vagón de uso especial (matrícula 44 78 9090 204-5 Ukk-ž) perteneciente al tren n.º 79151 que circulaba a 40 km/h desde Varaždin hacia Budinšćina. El descarrilamiento fue causado por la rotura de la hoja de muelle de la rueda izquierda del segundo eje del vagón. Se produjeron daños materiales menores en el vagón y en la infraestructura, y el tráfico quedó interrumpido durante 12 h y 50 min mientras se recuperaba el vagón y se organizó transporte alternativo en autobús. No hubo heridos ni fallecidos.",
+ "causa_directa": "Fractura del muelle de hojas de la rueda izquierda de la segunda rueda del vagón para usos especiales. Dado que el muelle roto no fue inspeccionado, no se determinó la causa de su rotura.",
+ "causas_sistemicas": "La definición legal de transportista ferroviario en la Ley croata sobre seguridad e interoperabilidad no cubre claramente a empresas como Pružne građevine d.o.o., que utilizan vehículos propios en el tráfico ferroviario sin estar registradas como transportistas, lo que genera incertidumbre sobre las obligaciones de mantenimiento y seguridad aplicables.",
+ "recomendaciones": [
+  "Al Ministerio de Marina, Transporte e Infraestructura: ampliar la definición de transportista ferroviario en la Ley sobre la seguridad y la interoperabilidad del sistema ferroviario (conforme a la Directiva 2004/49/CE), para garantizar que la seguridad del sistema ferroviario sea respetada por toda empresa que utilice la infraestructura ferroviaria, independientemente de si dicha actividad constituye o no la actividad principal de la empresa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-11",
+ "titulo_erail": "Train derailment, 11-07-14, Novi Marof - BudinÅ¡cina (Croatia)",
+ "ubicacion_erail": "Novi Marof - BudinÅ¡cina",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1695681,
+ "lng": 16.3105644,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mađarevo",
+ "estacion": "Mađarevo"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "es-md-if-220609-221209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-220609-221209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2009",
+ "titulo": "Arrollamiento de peatón en paso a nivel clase C nº 236 de Infiesto (Asturias) por invasión del gálibo",
+ "fecha_suceso": "2009-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Infiesto",
+  "provincia": "Asturias",
+  "pk": "361+975",
+  "linea": "Oviedo – Santander",
+  "texto": "P.K. 361+975, paso a nivel clase C nº 236, dentro de la estación de Infiesto, lado Santander, entre la señal de retroceso R2 y el desvío A2"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 22 de junio de 2009 a las 9:20 h, el tren de viajeros 5950 de Feve, procedente de Llanes con destino Oviedo, arrolló a un varón de 90 años que cruzaba por el paso a nivel clase C nº 236 de Infiesto (Asturias) con las barreras bajadas. La víctima sorteó la barrera por el lado izquierdo (calle Camino Real) e invadió el gálibo de la vía cuando el tren estaba próximo al paso a nivel. El maquinista hizo uso del silbato y aplicó el freno de emergencia sin poder evitar el arrollamiento. El paso a nivel estaba correctamente formado, con sonería e indicadores luminosos activos.",
+ "causa_directa": "Invasión del gálibo de la vía por la víctima, que cruzó sorteando la barrera bajada cuando el tren estaba próximo al paso a nivel, pese a que la sonería había actuado correctamente y los indicadores luminosos se encontraban activados.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

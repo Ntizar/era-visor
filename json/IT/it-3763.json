@@ -1,0 +1,43 @@
+{
+ "id": "it-3763",
+ "pais": "IT",
+ "erail_id": "IT-3763",
+ "md_es": "md-es/IT/2014/IT 24.06.2014 RELAZIONE_FINALE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Caída de viajera al bajar del tren regional 2193 con el tren en movimiento en Ronco Scrivia (GE), línea Tortona–Génova",
+ "fecha_suceso": "2014-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ronco Scrivia",
+  "provincia": "GE",
+  "pk": null,
+  "linea": "Tortona – Génova",
+  "texto": "Estación de Ronco Scrivia, vía 5, andén, sentido de marcha hacia Génova"
+ },
+ "entidades": [
+  "Rete Ferroviaria Italiana (RFI)",
+  "Trenitalia"
+ ],
+ "resumen": "El 24 de junio de 2014, una viajera bajó del tren regional n.º 2193 (servicio Milán–Génova) con el tren en movimiento en la estación de Ronco Scrivia, resultando herida. El tren se detuvo brevemente debido a un fallo en el sistema de cierre de puertas; durante esa parada se detectaron dos puertas con precintos rotos en el cuarto vagón. La mujer fue hallada en el suelo del andén por un miembro de la Cruz Roja y trasladada al Hospital Villa Scassi de Génova. La POLFER concluyó que todo indicaría una bajada deliberada con el tren en movimiento.",
+ "causa_directa": "Bajada indebida del tren por parte de la viajera con el tren en movimiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "La cámara n.º 6 de CCTV tenía una mancha de suciedad que impidió visualizar la apertura de la puerta con el tren en movimiento ni la caída. Los rastros de sangre y verduras se encontraron al final del andén, en el sentido de marcha, mientras que el cuarto vagón se detuvo casi en el centro del andén.",
+ "fecha": "2014-06-24",
+ "titulo_erail": "Accident to persons caused by RS in motion, 6/24/2014, Ronco Scrivia (Italy)",
+ "ubicacion_erail": "Ronco Scrivia",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.6155063,
+ "lng": 8.9485654,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ronco Scrivia",
+ "estacion": "Ronco Scrivia"
+}

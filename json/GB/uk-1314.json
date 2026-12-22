@@ -1,0 +1,44 @@
+{
+ "id": "uk-1314",
+ "pais": "GB",
+ "erail_id": "UK-1314",
+ "md_es": "md-es/UK/2011/120621_R102012_Mexico_FPC_03102011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10/2012",
+ "titulo": "Accidente mortal en el paso para peatones de Mexico (cerca de Penzance), Cornwall, 3 de octubre de 2011",
+ "fecha_suceso": "2011-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cornwall",
+  "pk": null,
+  "linea": "Paddington a Penzance",
+  "texto": "Paso para peatones de Mexico, a 325 millas 02 cadenas de London Paddington (vía Bristol), tramo de vía única entre las estaciones de Penzance y St Erth"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western"
+ ],
+ "resumen": "Un peatón de 73 años fue atropellada y murió por el tren 2C47 (servicio Plymouth–Penzance) en el paso para peatones de Mexico, cerca de Penzance en Cornwall. El maquinista había visto a la peatona de pie junto a la vía y había sonado el silbato antes de que el tren alcanzara el paso, pero ella intentó cruzar igualmente y fue atropellada. La RAIB considera que la peatona o bien subestimó la velocidad del tren o malinterpretó su posición, probablemente viendo el tren demasiado tarde para juzgar si podía cruzar. El sonido del silbato cuando el tren estaba a 15-16 segundos del paso no cumplió su función de advertencia.",
+ "causa_directa": "La peatona intentó cruzar el paso para peatones de Mexico cuando el tren se aproximaba, posiblemente porque subestimó la velocidad del tren o malinterpretó su posición. El sonido del silbato del tren emitido a 15-16 segundos del paso no fue efectivo como advertencia para la peatona.",
+ "causas_sistemicas": "Las condiciones de visibilidad hacia el este desde el lado sur del paso estaban restringidas por el talud. La posición de las señales de silbato podía no ser óptima para maximizar la audibilidad en el paso. El cambio de 2007 a solo tono grave de bocina entre las 07:00 y 23:00 hrs pudo haber reducido la efectividad de la advertencia sonora. No existía un enfoque nacional estandarizado para la identificación y señalización de los puntos de decisión en pasos a nivel.",
+ "recomendaciones": [
+  "Recomendación 1 – Network Rail: Considerar mejoras en las condiciones de visibilidad hacia el este para peatones en el lado sur del paso para peatones de Mexico, y determinar la posición óptima de las señales de silbato para mejorar la audibilidad de las bocinas en el paso.",
+  "Recomendación 2 – RSSB: Identificar datos adicionales a recopilar en el SMIS sobre accidentes e incidentes casi ocurridos en pasos a nivel, y revisar el impacto del cambio de 2007 de hacer sonar solo el tono grave de la bocina entre las 07:00 y 23:00 hrs.",
+  "Recomendación 3 – Network Rail (en colaboración con RSSB): Desarrollar e implementar un enfoque nacional estándar para identificar, señalizar y utilizar el punto de decisión óptimo en cada paso a nivel de peatonal y de uso manual.",
+  "Recomendación 4 – First Great Western: Proponer a la RSSB una modificación de los Estándares del Grupo Ferroviario para exigir pruebas objetivas de bocinas después de que un tren se vea implicado en un accidente o incidente donde la bocina fuera exigida o utilizada.",
+  "Recomendación 5 – Network Rail: Realizar una revisión en toda la red para optimizar las advertencias a peatones en pasos equipados con señales de silbato, considerando costes/beneficios de advertencias locales audibles o visibles y la optimización de la posición de las señales."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-10-03",
+ "titulo_erail": "Level crossing accident, 03/10/2011, Mexico Footpath Crossing, near Penzance, Cornwall (United Kingdom)",
+ "ubicacion_erail": "Mexico Footpath Crossing, near Penzance, Cornwall",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

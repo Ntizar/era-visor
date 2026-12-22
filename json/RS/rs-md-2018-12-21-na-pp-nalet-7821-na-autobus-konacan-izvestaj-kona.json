@@ -1,0 +1,50 @@
+{
+ "id": "rs-md-2018-12-21-na-pp-nalet-7821-na-autobus-konacan-izvestaj-kona",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-12-21_ na PP nalet 7821 na autobus_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-04/18",
+ "titulo": "Colisión entre tren 7821 y autobús en paso a nivel de Donje Međurovo, estación Međurovo, Serbia",
+ "fecha_suceso": "2018-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Međurovo",
+  "provincia": null,
+  "pk": null,
+  "linea": "E 70/E 85: Belgrado - Mladenovac - Lapovo - Niš - Preševo - frontera estatal - (Tabanovce)",
+  "texto": "Paso a nivel protegido por señales de tráfico en la vía y zona de visibilidad necesaria, localidad de Donje Međurovo, área del bloque de maniobras 2 de la estación de Međurovo"
+ },
+ "entidades": [
+  "CIINS",
+  "IŽS",
+  "Železnice Srbije a.d.",
+  "Srbija Voz a.d."
+ ],
+ "resumen": "El 21.12.2018 a las 07:30, el tren número 7821 colisionó contra un autobús en un paso a nivel protegido por señales de tráfico en la línea principal E 70/E 85, en el término municipal de Donje Međurovo, cerca de la estación de Međurovo (Serbia). El accidente fue clasificado como grave. Tras el suceso se sustituyó la estructura de calzada de traviesas de madera por paneles de goma y se elevaron las medidas de protección del paso a nivel instalando semibarreras, señalización luminosa y acústica, videovigilancia e iluminación, poniéndolo en servicio el 04.01.2019.",
+ "causa_directa": null,
+ "causas_sistemicas": "Inconsistencias normativas en el Reglamento sobre cruce de vías férreas con carreteras (Sl. glasnik RS 89/2016): falta de metodología para calcular los elementos de la zona de visibilidad necesaria, contradicciones en la definición del punto B entre artículos y anexo, error en la fórmula de cálculo de la longitud de aproximación del vehículo ferroviario. Colocación no conforme de la señal II-2 «Parada obligatoria» respecto al Reglamento de señalización de tráfico. Ausencia de disposiciones que regulen la instalación de señales de parada obligatoria en pasos a nivel cuando existe visibilidad pero no es posible garantizar la zona de visibilidad necesaria.",
+ "recomendaciones": [
+  "RS_24/19 – Al Ministerio de Construcción, Transporte e Infraestructura: definir la metodología para calcular los elementos de la zona de visibilidad necesaria (dpz y Spžv) del Anexo 9 del Reglamento sobre cruce de vías férreas con carreteras.",
+  "БП_25/19 – Al Ministerio de Construcción, Transporte e Infraestructura: definir el procedimiento a seguir cuando exista visibilidad necesaria pero no sea posible garantizar la zona de visibilidad necesaria, considerando la instalación de la señal II-2 «Parada obligatoria».",
+  "БП_26/19 – Al Ministerio de Construcción, Transporte e Infraestructura: corregir la fórmula del artículo 14 del Reglamento sobre cruce, colocando signo «-» delante de s en lugar de «+».",
+  "БП_27/19 – Al Ministerio de Construcción, Transporte e Infraestructura: armonizar la descripción de la posición del punto B en los artículos 14, 15 y el Anexo 6 del Reglamento sobre cruce.",
+  "БП_28/19 – Al Ministerio de Construcción, Transporte e Infraestructura: completar el Reglamento de señalización de tráfico con disposiciones que permitan la instalación de la señal II-2 «Parada obligatoria» ante los pasos a nivel.",
+  "БП_29/19 – Al Ministerio de Construcción, Transporte e Infraestructura: reformular y armonizar el artículo 153.2 de la Ley de Seguridad Vial con el artículo 97.1 de la Ley de Seguridad Ferroviaria para establecer disposiciones más precisas sobre la instalación de semáforos.",
+  "БП_30/19 – A IŽS a.d.: elaborar una evaluación de riesgos profesionalmente fundamentada para todos los pasos a nivel conforme a todos los parámetros relevantes, independientemente de si han ocurrido accidentes.",
+  "БП_31/19 – A IŽS a.d.: elaborar un documento «Programa de resolución de pasos a nivel» basado en la evaluación de riesgos, para emprender actividades adecuadas de elevación de la seguridad del tráfico.",
+  "БП_32/19 – A Srbija Voz a.d.: impartir formación extraordinaria al personal de tracción sobre la correcta aplicación de la señal luminosa 67 «Atención», conforme al Reglamento de Señalización."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-12-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

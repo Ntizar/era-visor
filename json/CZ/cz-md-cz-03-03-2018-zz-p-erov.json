@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-03-03-2018-zz-p-erov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 03.03.2018 ZZ PÅ™erov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-757/2018/DI",
+ "titulo": "Descarrilamiento de un vehículo ferroviario remolcado durante la circulación del tren Nex 45730 en la estación de Přerov",
+ "fecha_suceso": "2018-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Přerov",
+  "provincia": null,
+  "pk": "182,595",
+  "linea": "Prosenice – Přerov",
+  "texto": "Ámbito de la estación ferroviaria de Přerov, aguja n.º 213, vía ferroviaria categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "ČD Cargo, a. s.",
+  "Železničná spoločnosť Cargo Slovakia, a. s."
+ ],
+ "resumen": "El 3 de marzo de 2018, durante la circulación del tren de mercancías Nex 45730, un vehículo ferroviario remolcado descarriló por ambos bogies en la aguja n.º 213 de la estación de Přerov. El descarrilamiento fue provocado por el impacto de la rueda izquierda del tercer eje del vehículo sobre la punta dañada del corazón de la aguja. No hubo daños personales, pero el daño material ascendió a 498 111 Kč. La causa fundamental fue el uso inconsistente del sistema de garantía de seguridad de la explotación de la vía, que permitió mantener en servicio una aguja con defectos que amenazaban directamente la seguridad.",
+ "causa_directa": "Impacto y salida de la rueda izquierda del tercer eje del vehículo ferroviario remolcado SK-ZSSKC 31 56 4768 555-3 del tren Nex 45730 sobre la punta dañada del corazón de la aguja n.º 213 de la estación ferroviaria de Přerov.",
+ "causas_sistemicas": "Uso inconsistente del sistema establecido de garantía de la seguridad de la explotación de la vía, con el resultado de dejar la aguja n.º 213 de la estación ferroviaria de Přerov en servicio con defectos que amenazaban directamente la seguridad de la explotación de la vía y del transporte ferroviario. Se detectaron deficiencias en la inspección y documentación de mantenimiento: reparaciones provisionales no registradas adecuadamente, ausencia de inspecciones no destructivas, mediciones complementarias y barras de unión no realizadas, y anotaciones incompletas en los libros de control.",
+ "recomendaciones": [
+  "Al Drážní úřad (Organismo Ferroviario): adoptar una medida propia dirigida no solo al gestor de la vía SŽDC sino también a los demás gestores de vías férreas en la República Checa, que garantice que establezcan de forma inequívoca en sus procedimientos tecnológicos si las roturas o fisuras transversales en la cabeza del soporte de agujas de 1.ª generación (o 2.ª generación sobre traviesas de madera) pueden repararse provisionalmente mediante estribo u otra modificación para evitar su mayor desarrollo, y el procedimiento concreto de reparación si dicha reparación provisional es posible."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-03-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4470511,
+ "lng": 17.444805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přerov",
+ "estacion": "Přerov"
+}

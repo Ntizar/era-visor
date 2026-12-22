@@ -1,0 +1,46 @@
+{
+ "id": "no-5364",
+ "pais": "NO",
+ "erail_id": "NO-5364",
+ "md_es": "md-es/NO/2017/N0 18.06.2017 2018-05 Stavanger.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/05",
+ "titulo": "Material rodante descontrolado en la estación de maniobras de Stavanger, 18 de junio de 2017",
+ "fecha_suceso": "2017-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stavanger",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de maniobras de Stavanger, vía 26"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Infranord AS"
+ ],
+ "resumen": "Durante unas maniobras el domingo 18 de junio de 2017 sobre las 15:53, una composición de tres vagones rodó descontroladamente hacia la vía 26 de la estación de maniobras de Stavanger y colisionó con tres vagones estacionados. A bordo del primer vagón se encontraba un señalero que tuvo que saltar en movimiento y sufrió fracturas graves en ambas piernas. El olvido de acoplar los vagones al resto de la maniobra provocó el desplazamiento incontrolado. Los implicados eran subcontratistas del contratista Infranord AS.",
+ "causa_directa": "Se olvidó desconectar una composición de tres vagones del resto de la maniobra, lo que provocó que rodaran de forma incontrolada y colisionaran con tres vagones estacionados. Un malentendido sobre quién debía realizar el acoplamiento entre dos vagones hizo que esta no se llevara a cabo.",
+ "causas_sistemicas": "La orden de trabajo estaba deficientemente descrita y evaluada en cuanto al riesgo. La falta de personal con competencia en maniobras y acoplamiento de vagones. Cambios y retrasos durante el proceso generaron un nivel de estrés innecesariamente alto en el maquinista. El maquinista no participó en el SJA realizado antes del trabajo. El riesgo de material descontrolado no aparecía en el plan SHA ni en las evaluaciones de riesgo del proyecto. La falta de información actualizada para el maquinista aumentó el riesgo de sucesos.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2018/08T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Bane NOR SF que refuerce la gestión de la seguridad para detectar cambios en las premisas de los proyectos en los que la empresa es el promotor de la obra.",
+  "Recomendación JB n.º 2018/09T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Bane NOR SF que evalúe las consecuencias del cambio normativo sobre la competencia en maniobras de clasificación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2017-06-18",
+ "titulo_erail": "Trains collision, 18-06-17, Stavanger shunting yard (Norway)",
+ "ubicacion_erail": "Stavanger shunting yard",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.9662259,
+ "lng": 5.7331014,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stavanger",
+ "estacion": "Stavanger"
+}

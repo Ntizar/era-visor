@@ -1,0 +1,43 @@
+{
+ "id": "es-md-if-260310-281210-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-260310-281210-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0018/2010",
+ "titulo": "Colisión por alcance entre trenes de mercancías en las proximidades de la estación de Arévalo (Ávila)",
+ "fecha_suceso": "2010-03-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Arévalo",
+  "provincia": "Segovia",
+  "pk": "172+050",
+  "linea": "100 Madrid Chamartín – Hendaya",
+  "texto": "P.K. 172+050, vía 2, entre la señal avanzada 1734 y la señal de entrada E2 de la estación de Arévalo, tramo Arévalo – Palacios de Goda, término municipal de Martín Muñoz de la Dehesa"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "UTE Dimetronic-Thales"
+ ],
+ "resumen": "El 26 de marzo de 2010 a las 00:33 h, en el P.K. 172+050 de la línea 100 Madrid Chamartín–Hendaya, se produjo una colisión por alcance entre los trenes de mercancías 58242 y 58244, ambos de Renfe Operadora. El tren 58242 estaba parado ante la señal de entrada E2 en indicación de parada, cuando el tren 58244 encontró la señal avanzada 1734 en indicación de vía libre pese a que el circuito posterior estaba ocupado. El accidente ocurrió durante unos trabajos de cambio de enclavamiento en la estación de Arévalo para la instalación de bloqueo automático banalizado con CTC. La locomotora del tren 58244 quedó elevada sobre los vagones del tren siniestrado, descarrilándose varios vagones.",
+ "causa_directa": "Fallo técnico en las instalaciones de seguridad, en concreto en la señalización fija, producido por los cambios en el enclavamiento de la estación de Arévalo (instalación de nuevas tarjetas y software). La señal de avanzada 1734 presentó indicación de vía libre con el circuito posterior ocupado y la señal de entrada E2 en indicación de parada.",
+ "causas_sistemicas": "No interrupción completa de las circulaciones durante los trabajos ni establecimiento de medidas de seguridad alternativas (bloqueo alternativo o actuación sobre señales afectadas). No verificación en campo de la concordancia del estado de las señales con lo establecido en la consigna. Incorrecta evaluación del riesgo de los trabajos. Ausencia de constancia documental de verificación y validación del enclavamiento en fábrica.",
+ "recomendaciones": [
+  "Adif (18/10-1): Establecer un sistema de análisis y evaluación de las actuaciones de seguridad de la empresa instaladora en trabajos de enclavamientos o sistemas de bloqueo, de acuerdo con la norma UNE-EN 50126 y el plan de seguridad del proyecto (caso de seguridad).",
+  "Adif (18/10-2): En trabajos que afecten a instalaciones de seguridad, interrumpir circulaciones o establecer bloqueo alternativo; verificar en campo la concordancia de todas las instalaciones antes de permitir circulación normal; recoger todo en la consigna correspondiente con análisis de riesgos documentado junto a la empresa instaladora.",
+  "UTE Dimetronic-Thales (18/10-3): Revisar procesos del sistema de Gestión de Seguridad/Calidad relativos a instalaciones de seguridad; clarificar funciones del jefe de puesta en servicio; controlar la verificación/validación de sistemas; tener constancia documental (caso de seguridad) antes de autorizar la puesta en servicio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

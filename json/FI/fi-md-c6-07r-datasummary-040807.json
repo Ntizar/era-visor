@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c6-07r-datasummary-040807",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C6-07R-DataSummary-040807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de unidad de maniobras en patio ferroviario industrial de Kemira GrowHow Oyj en Siilinjärvi",
+ "fecha_suceso": "2007-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Patio ferroviario industrial de Kemira GrowHow Oyj, Siilinjärvi"
+ },
+ "entidades": [
+  "Kemira GrowHow Oyj"
+ ],
+ "resumen": "El 4 de agosto de 2007 a las 6:24 se produjo el descarrilamiento de una unidad de maniobras compuesta por 3 locomotoras diésel Dv12 y 6 vagones cisterna en el patio ferroviario industrial de Kemira GrowHow Oyj en Siilinjärvi. Un vagón cisterna volcó, dañando su aislamiento, bogies y las estructuras de los extremos de dos vagones más. El desvío y 5 metros de vía resultaron dañados. No hubo fallecidos ni heridos.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

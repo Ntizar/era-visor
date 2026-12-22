@@ -1,0 +1,49 @@
+{
+ "id": "uk-4628",
+ "pais": "GB",
+ "erail_id": "UK-4628",
+ "md_es": "md-es/UK/2014/UK 17.11.2014 R152015_150923_Newbury.md",
+ "modelo": "qwen4-max",
+ "expediente": "15/2015",
+ "titulo": "Colisión de un tren con un poste de señal colapsado cerca de Newbury (línea Berks and Hants)",
+ "fecha_suceso": "2014-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Newbury",
+  "provincia": null,
+  "pk": "52 millas 54 cadenas",
+  "linea": "Reading–Westbury («Berks and Hants»)",
+  "texto": "Entre las estaciones de Newbury y Newbury Racecourse, pk 52 millas 54 cadenas (medido desde London Paddington); la señal cayó sobre la vía Down Westbury y sus indicadores de itinerario invadían la vía Up Westbury, por la que circulaba el tren; zona controlada desde el puesto de Newbury del Thames Valley Signalling Centre (Didcot)"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Greater Western Limited",
+  "Amey plc"
+ ],
+ "resumen": "Aproximadamente a las 14:35 del lunes 17 de noviembre de 2014, un tren de alta velocidad (HST) que circulaba a 110 mph (177 km/h) por la vía Up Westbury golpeó los indicadores de itinerario situados en la parte superior de una señal que se había colapsado y caído sobre la vía entre Newbury y Newbury Racecourse. El poste obstruía completamente la vía Down Westbury e invadía parcialmente la vía Up Westbury. No hubo heridos ni descarrilamiento, aunque el tren sufrió daños exteriores; las consecuencias podrían haber sido mucho más graves si el primer tren en encontrar la señal hubiera circulado a velocidad por la vía totalmente obstruida. El poste, de acero tubular hueco, se había corroído casi por completo a nivel del suelo, tanto interna como externamente, y los exámenes visuales anuales y un examen de 2012 para un proyecto de reseñalización no detectaron el defecto al estar oculto por el balasto.",
+ "causa_directa": "El colapso del poste de señal porque su base, de acero tubular hueco, se había corroído hasta perder casi todo el espesor de pared a nivel del suelo y justo por encima, con corrosión interna por entrada de agua sin drenaje y externa favorecida por el balasto que retenía humedad y dañaba el recubrimiento protector.",
+ "causas_sistemicas": "El régimen de exámenes visuales anuales era propenso a pasar por alto defectos ocultos por el balasto, por lo que el defecto no se detectó, notificó ni subsanó (tampoco en el examen de 2012 del proyecto de reseñalización). Posibles factores subyacentes: gestión de los niveles de balasto alrededor de las bases de los postes, gestión de la competencia de los examinadores de estructuras y pérdida del conocimiento corporativo sobre las especificaciones de diseño originales de las estructuras de señalización.",
+ "recomendaciones": [
+  "Network Rail: mejorar la gestión, el examen y la resiliencia de las estructuras de señalización frente a fallos por corrosión (cuatro recomendaciones dirigidas a Network Rail).",
+  "Network Rail: revisar el proceso y los estándares de examen de estructuras, incluyendo requisitos para elementos enterrados de postes plantados, evaluación del estado interno de estructuras huecas, rediseño de los formularios de examen y de las líneas de informe entre Network Rail y sus contratistas, revisión de los estándares de competencia del personal examinador y mantenimiento cíclico de los tratamientos superficiales, comunicando los cambios a todos los implicados y actualizando los documentos pertinentes.",
+  "Amey: revisar de inmediato sus procesos de gestión de competencias del personal que realiza exámenes de estructuras conforme a los hallazgos de la investigación (párrafo 97b), permitiendo ajustes posteriores tras la respuesta de Network Rail a la recomendación 3.",
+  "Network Rail: desarrollar una especificación de nuevo poste de señal o una modificación de los existentes que elimine o mitigue el riesgo de corrosión interna (impedir entrada de agua, mejorar drenaje, tratamientos superficiales internos), valorando la adecuación de la galvanización especificada desde 1993, e implantarla en nuevas instalaciones o sustituciones cuando las evaluaciones de riesgo lo justifiquen."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB identificó además un punto de aprendizaje sobre el proceso de realización de exámenes visuales de estructuras como los postes de señal. Parte del texto intermedio del informe no estaba disponible.",
+ "fecha": "2014-11-17",
+ "titulo_erail": "Trains collision with an obstacle, 17-11-14, Newbury (United Kingdom)",
+ "ubicacion_erail": "Newbury",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3975897,
+ "lng": -1.3227131,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Newbury",
+ "estacion": "Newbury"
+}

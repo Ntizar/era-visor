@@ -1,0 +1,43 @@
+{
+ "id": "hu-6051",
+ "pais": "HU",
+ "erail_id": "HU-6051",
+ "md_es": "md-es/HU/2019/HU-6051_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0928-5",
+ "titulo": "Descarrilamiento de vagón de tren de mercancías en la estación de Vámosgyörk por aflojamiento de llanta de rueda",
+ "fecha_suceso": "2019-08-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vámosgyörk",
+  "provincia": null,
+  "pk": null,
+  "linea": "Békéscsaba–Felsőzsolca",
+  "texto": "Desvío núm. 14 al entrar en la estación de Vámosgyörk"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros S.A.",
+  "MÁV Nosztalgia Kft."
+ ],
+ "resumen": "El 23 de agosto de 2019, el tren de mercancías núm. 77559-2, compuesto por 33 vagones vacíos de 4 ejes, circulaba por el tramo Békéscsaba–Felsőzsolca. Al entrar en la estación de Vámosgyörk, el penúltimo vagón descarriló con dos ejes en el desvío núm. 14 debido al deslizamiento de la llanta de una rueda. El tren se detuvo desprendiéndose los conjuntos de ruedas, que arrastraron elementos de la vía. Un solo vagón resultó gravemente dañado junto con la vía férrea.",
+ "causa_directa": "En la rueda número 4 izquierda en sentido de marcha del vagón (bulón n.º 8), la llanta de la rueda se deslizó, quedando el conjunto de rueda sin guía y provocando el descarrilamiento. El aflojamiento fue un proceso prolongado y permaneció oculto durante la inspección del vagón por la ausencia de la marca de unión.",
+ "causas_sistemicas": "El grosor de la llanta se aproximaba a su medida mínima; la presión entre el bastidor de la rueda y la llanta desapareció o se redujo tanto que la llanta se aflojó. Se constató además un efecto de frenado irreal en trenes anteriores que transportaban el mismo vagón, lo que constituye un riesgo adicional de sobrefrenado y calentamiento de llantas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-23",
+ "titulo_erail": "Train derailment, 23-08-19, Vámosgyörk (Hungary)",
+ "ubicacion_erail": "Vámosgyörk",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.686224,
+ "lng": 19.9284279,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vámosgyörk",
+ "estacion": "Vámosgyörk"
+}

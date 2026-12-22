@@ -1,0 +1,38 @@
+{
+ "id": "cz-10733",
+ "pais": "CZ",
+ "erail_id": "CZ-10733",
+ "md_es": "md-es/CZ/2025/cz-10733 inal_report_zadulka_opatov_cz-10733.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1328/2025/DI",
+ "titulo": "Rotura de un material rodante y descarrilamiento del tren de mercancías Nex 54155 entre Zádulka y Opatov",
+ "fecha_suceso": "2025-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Opatov",
+  "provincia": null,
+  "pk": "239,246",
+  "linea": null,
+  "texto": "Vía férrea de categoría nacional, vía de tráfico n.º 1, pk 239,246, entre el Apartadero de Zádulka y la estación de Opatov"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "NZ Rail CZ s.r.o."
+ ],
+ "resumen": "El 17 de septiembre de 2025 a las 23:37 h, durante la circulación del tren de mercancías Nex 54155, se produjo la rotura de un vagón de carga (material rodante n.º 33 75 4953 077-8) con su posterior descarrilamiento entre el Apartadero de Zádulka y la estación de Opatov. El suceso no causó daños personales pero generó daños materiales por un total de 1 053 443 CZK. La investigación determinó que la causa inmediata fue la utilización de un vehículo cuya fabricación no siguió el procedimiento tecnológico correcto de enfriamiento controlado de las soldaduras.",
+ "causa_directa": "Uso del vehículo ferroviario 33 75 4953 077-8, durante cuya fabricación no se siguió el procedimiento tecnológico correcto para el enfriamiento controlado de las soldaduras realizadas.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-09-17",
+ "titulo_erail": "Fracture of a rolling stock while running the freight train No. 54155 with consequent derailment between Zádulka junction point and Opatov station",
+ "ubicacion_erail": "open line between Zádulka junction point and Opatov station, the line track No. 1, km 239,246",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

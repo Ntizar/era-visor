@@ -1,0 +1,46 @@
+{
+ "id": "no-4722",
+ "pais": "NO",
+ "erail_id": "NO-4722",
+ "md_es": "md-es/NO/2015/NO-4722 - 09.02.2015 Rapport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/09",
+ "titulo": "Colisión entre el tren 411 y el tope de vía en el carril 23 de la estación central de Trondheim, Trønderbanen",
+ "fecha_suceso": "2015-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "estación central de Trondheim",
+  "provincia": "Trønderbanen",
+  "pk": null,
+  "linea": null,
+  "texto": "Carril 23 (carril sin salida con tope de vía), estación central de Trondheim"
+ },
+ "entidades": [
+  "NSB AS",
+  "NSB Persontog AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El lunes 9 de febrero de 2015 a las 07:47, el tren 411 de NSB AS (tipo 92) colisionó con el tope de vía del carril 23 de la estación central de Trondheim a unos 17 km/h. El fin de semana anterior un temporal de fuerza 10 había soplado agua marina sobre la zona de la estación, formando una capa resbaladiza sobre los raíles. El maquinista aplicó los frenos al pasar el desvío de acceso al carril 23, pero estos tuvieron poco o ningún efecto debido a las bajas condiciones de adherencia; activó el freno de emergencia, pero la velocidad no se redujo suficientemente. La vía no se había utilizado desde el viernes por la tarde.",
+ "causa_directa": "Raíles resbaladizos causados por agua marina soplada durante un temporal de fuerza 10 el fin de semana anterior, que generaron condiciones de adherencia muy deficientes impidiendo la frenada efectiva del tren.",
+ "causas_sistemicas": "La instrucción de Jernbaneverket para medidas ante situaciones meteorológicas desfavorables no cubre los peligros derivados de condiciones costeras (agua marina, salpicaduras). El NSB tipo 92 no dispone de un sistema de frenado óptimo para condiciones de adherencia muy deficientes: el arenado no se activa automáticamente en frenada de emergencia, solo está montado en el bogie motriz y el dispositivo antideslizante no puede ser anulado. El equipo interior del tren estaba insuficientemente sujeto, aumentando el potencial de daños a pasajeros y tripulantes.",
+ "recomendaciones": [
+  "Se recomienda a la Autoridad Ferroviaria Estatal (Statens jernbanetilsyn) que recomiende a Jernbaneverket revisar su instrucción para medidas en situaciones meteorológicas desfavorables, de modo que se identifiquen las condiciones de riesgo en zonas costeras y se adopten las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-09",
+ "titulo_erail": "Trains collision with an obstacle, 09-02-15, Dovrebanen Trondheim station (Norway)",
+ "ubicacion_erail": "Dovrebanen Trondheim station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.4365032,
+ "lng": 10.3980694,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trondheim",
+ "estacion": "Trondheim"
+}

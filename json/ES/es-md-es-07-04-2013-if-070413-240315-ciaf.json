@@ -1,0 +1,44 @@
+{
+ "id": "es-md-es-07-04-2013-if-070413-240315-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/ES 07 04 2013 IF-070413-240315-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0027/2013",
+ "titulo": "Desprendimiento de puerta del tren 2164 y su arrollamiento por el AVE 2361 en túnel de Venta La Inés (Ciudad Real)",
+ "fecha_suceso": "2013-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Venta La Inés",
+  "provincia": "Ciudad Real",
+  "pk": "245+885 a 247+555",
+  "linea": "010 Madrid Puerta de Atocha - Sevilla Santa Justa",
+  "texto": "Interior del túnel de Venta La Inés, entre las estaciones de Venta La Inés y Conquista, tramo Puertollano - Conquista, municipio de Almodóvar del Campo"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Talgo",
+  "Adif"
+ ],
+ "resumen": "El 7 de abril de 2013 a las 17:31 h, durante la parada en Puertollano del tren de larga distancia 2164 (Madrid–Cádiz), la puerta izquierda del coche 3 no cerró correctamente. El interventor en ruta la cerró manualmente y la condenó, pero no la enclavó adecuadamente al no recuperar el cuadradillo de la maneta. Al circular a 245 km/h por el interior del túnel de Venta La Inés, la puerta se desprendió por la diferencia de presión y cayó sobre la vía I, donde fue arrollada por el tren de alta velocidad 2361 (Sevilla–Madrid) que circulaba en sentido contrario. No se produjo descarrilamiento ni daños personales.",
+ "causa_directa": "Fallo humano del interventor en ruta del tren 2164 al manipular incorrectamente el sistema de apertura/cierre manual de la puerta izquierda del coche nº 3, dejando la puerta cerrada y condenada pero no enclavada, lo que provocó su desprendimiento por diferencia de presión al pasar por el interior del túnel.",
+ "causas_sistemicas": "El interventor en ruta desconocía la diferencia entre condenar y enclavar una puerta. El diseño del mecanismo permitía condenar la puerta sin que los ganchos de retención estuvieran dispuestos, facilitando un error operativo con consecuencias graves.",
+ "recomendaciones": [
+  "Por parte de Talgo: Revisión de la normativa técnica sobre puertas exteriores.",
+  "Por parte de Talgo: Montaje en las series S-130 y S-730 de un mecanismo que impide el accionamiento de la condena de la puerta exterior sin los ganchos de retención dispuestos.",
+  "Por parte de Talgo: Nuevas normas de condena de puertas en trenes de nueva construcción.",
+  "Por parte de Renfe Operadora: Elaboración de un glosario de definiciones para la unificación de términos, y su inclusión en los cursos de reciclaje."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

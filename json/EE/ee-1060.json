@@ -1,0 +1,46 @@
+{
+ "id": "ee-1060",
+ "pais": "EE",
+ "erail_id": "EE-1060",
+ "md_es": "md-es/EE/2010/Aegviidu.23.12.2010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre tren eléctrico ER2 2203/2204 y tren de mercancías 2020 entre Kehra y Aegviidu (Estonia)",
+ "fecha_suceso": "2010-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kehra–Aegviidu",
+  "provincia": "condado de Harju",
+  "pk": "157,880",
+  "linea": "tramo entre las estaciones de Kehra y Aegviidu",
+  "texto": "vía principal II, zona no urbana entre las estaciones de Kehra y Aegviidu, pk 157,880"
+ },
+ "entidades": [
+  "Elektriraudtee AS",
+  "AS EVR Cargo",
+  "AS EVR Infra",
+  "AS Eesti Raudtee"
+ ],
+ "resumen": "El 23 de diciembre de 2010 a las 02:41 se produjo una colisión frontal entre el material rodante eléctrico sin pasajeros ER2 nº 2203/2204 y el tren de mercancías nº 2020 en la vía principal II entre las estaciones de Kehra y Aegviidu (condado de Harju, Estonia). El maquinista del tren eléctrico falleció en el accidente, mientras que el maquinista del tren de mercancías sufrió lesiones leves. La infraestructura ferroviaria resultó dañada, incluyendo el punto de cruce nº 18 de la estación de Aegviidu y 100 m de vía. El tráfico se interrumpió durante 16 horas y 45 minutos, con importantes retrasos y cancelaciones de trenes.",
+ "causa_directa": "La acción provocada por el comportamiento subjetivo de una persona en estado de embriaguez alcohólica, que ignorando las señales de tráfico y sin la autorización del despachador de trenes, condujo el conjunto de trenes 2203/2204 hasta colisionar con el tren de mercancías.",
+ "causas_sistemicas": "La vía 5 de la estación de Aegviidu no estaba codificada, lo que permitía al maquinista anular la limitación de velocidad durante la inmovilidad del conjunto de trenes en la vía de estación. Deficiencias en la organización del trabajo, normativas internas, formación del personal y dispositivos de almacenamiento de datos a bordo de la locomotora.",
+ "recomendaciones": [
+  "Al propietario del material rodante eléctrico (Elektriraudtee AS): 5 propuestas relativas a la organización del trabajo y a las normas internas de la empresa.",
+  "Al operador de transporte, propietario del tren de mercancías (AS EVR Cargo): 3 propuestas relativas a la formación del personal y a los dispositivos de almacenamiento de datos a bordo de la locomotora.",
+  "Al servicio ferroviario del Ministerio de Economía y Comunicaciones: propuesta para el desarrollo de la política de seguridad ferroviaria y definición de plazos escalonados para la puesta en servicio del ETCS y GSM-R.",
+  "Al operador de infraestructura ferroviaria (AS EVR Infra): 5 propuestas relativas a organización del trabajo, búsqueda de soluciones tecnológicas y organización de la formación del personal.",
+  "A la Autoridad Nacional de Seguridad (Agencia de Supervisión Técnica): 4 propuestas relativas a la mejora de la regulación jurídica, reconstrucción de vías de estación sobre concesión de licencias de construcción, supervisión del material motor y requisitos reforzados para sistemas de seguridad de dispositivos a bordo."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-12-23",
+ "titulo_erail": "Trains collision, 23.12.2010, Open line without settlement between Kehra and Aegviidu stations (km 157.880). (Estonia)",
+ "ubicacion_erail": "Open line without settlement between Kehra and Aegviidu stations (km 157.880).",
+ "n_recomendaciones_erail": 18,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ee-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

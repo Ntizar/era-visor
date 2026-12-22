@@ -1,0 +1,45 @@
+{
+ "id": "no-5083",
+ "pais": "NO",
+ "erail_id": "NO-5083",
+ "md_es": "md-es/NO/2016/NO 08.05.2016 2017-02 Skarpsno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/02",
+ "titulo": "Accidente personal con descarga eléctrica en Skarpsno, línea Dovrebanen, Noruega, 8 de mayo de 2016",
+ "fecha_suceso": "2016-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Skarpsno",
+  "provincia": null,
+  "pk": "15306",
+  "linea": "Dovrebanen",
+  "texto": "Entre las estaciones de Moelv y Rudshøgda, tramo definido como área de obras entre Espa y Lillehammer"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Baneservice AS"
+ ],
+ "resumen": "El domingo 8 de mayo de 2016 sobre las 03:30, tres alumnos de una escuela folkehøyskole de Ringsaker escalaron un tren de trabajo estacionado en Skarpsno, entre las estaciones de Moelv y Rudshøgda en la línea Dovrebanen. El tren realizaba trabajos de limpieza de balasto y estaba aparcado en vía abierta durante la pausa nocturna. Una persona entró en contacto con la catenaria energizada y sufrió una descarga eléctrica fatal. La catenaria estaba sin tensión durante los trabajos pero se reconnectó durante la pausa nocturna conforme a la normativa interna de Bane NOR.",
+ "causa_directa": "Una persona al escalar el tren de trabajo estacionado entró en contacto con la catenaria energizada y sufrió una descarga eléctrica mortal. La catenaria estaba bajo tensión durante la pausa nocturna del trabajo conforme a la práctica y normativa vigente de Bane NOR.",
+ "causas_sistemicas": "Las evaluaciones de riesgo realizadas ni por Bane NOR ni por Baneservice no identificaron el riesgo de descarga eléctrica para terceros al estacionar material en vía abierta. La normativa interna de Bane NOR no regula la desconexión de la corriente durante pausas en trabajos cuando el material está aparcado en línea abierta. No existe instrucción escrita para el vigilante ni requisitos de dimensionamiento de la guardia. La valla perimetral (alambre de ~1 m) no ofrece protección eficaz contra el escalado.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2017/02T: Se recomienda a la Dirección de Protección Civil y Planificación de Emergencias que solicite a Bane NOR SF que realice una evaluación de riesgo de la normativa interna y la práctica de conexión y desconexión de la tensión al estacionar material rodante en líneas abiertas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-05-08",
+ "titulo_erail": "Electric shock, 08-05-16, Skarpsno (Norway)",
+ "ubicacion_erail": "Skarpsno",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9142994,
+ "lng": 10.7025357,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skarpsno",
+ "estacion": "Skarpsno"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "cz-md-cz-08-05-2017-zz-t-inec",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 08.05.2017 ZZ TÅ™inec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1510/2017DI",
+ "titulo": "Colisión de una maniobra con el jefe de maniobras en la vía lateral Vlečka Třineckých železáren a.s., Třinec",
+ "fecha_suceso": "2017-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vlečka Třineckých železáren a.s., Třinec",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía n.º 3832, nave de la Plancha de Colada (nave ÚLD), ámbito de tráfico del puesto de mando maestro n.º 34 – parte 38"
+ },
+ "entidades": [
+  "Třinecké železárny a. s."
+ ],
+ "resumen": "El 8 de mayo de 2017, durante una maniobra de empuje en la vía lateral de la siderurgia Třinecké železárny en Třinec, el jefe de maniobras fue arrollado al descender de la plataforma de frenos del primer vagón de protección y no adoptar una posición segura al entrar la unidad de maniobra en la nave ÚLD. La placa de colada cargada en el primer vagón de la unidad V1 impactó contra el jefe de maniobras, quedando aprisionado entre la placa y el muro de la rampa izquierda. El resultado fue una persona herida grave sin daños materiales.",
+ "causa_directa": "Incumplimiento de la obligación del jefe de maniobras consistente en no prestar atención a su seguridad, no garantizar la operación segura del transporte ferroviario y no abstenerse de todo lo que pudiera poner en peligro el transporte, manifestado en no adoptar una posición y lugar seguros durante el desplazamiento de vehículos destinados al servicio tecnológico de la producción.",
+ "causas_sistemicas": "No fueron detectadas por la Drážní inspekce. Se constató como causa fundamental la entrada del jefe de maniobras en el perfil del vehículo en movimiento empujado destinado al servicio tecnológico de la producción.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

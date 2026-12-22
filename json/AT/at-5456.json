@@ -1,0 +1,47 @@
+{
+ "id": "at-5456",
+ "pais": "AT",
+ "erail_id": "AT-5456",
+ "md_es": "md-es/AT/2017/AT-5456 - 95.389_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.389-IV/SUB/SCH/2017",
+ "titulo": "Lesión mortal de un lactante en la parada Puch bei Hallein por colisión con tren Z 41820 en paso, Austria",
+ "fecha_suceso": "2017-10-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Puch bei Hallein",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén 1 de la parada Puch bei Hallein"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG",
+  "ÖBB Rail Cargo Austria AG",
+  "ÖBB Produktion GmbH"
+ ],
+ "resumen": "El 4 de octubre de 2017 a las 10:41, durante el paso del tren de mercancías Z 41820 por la parada Puch bei Hallein, un carrito de bebé que rodaba por el borde del andén fue alcanzado por el tren y empujado hacia el lado opuesto del andén. El lactante que iba sentado en el carrito fue expulsado del mismo y sufrió lesiones mortales como consecuencia de la colisión con el tren en paso.",
+ "causa_directa": "La salida involuntaria del carrito de bebé en dirección al borde del andén, con la consiguiente colisión con el tren Z 41820 que pasaba de largo.",
+ "causas_sistemicas": "La ráfaga de viento provocada por el paso del tren Z 41820 con retraso; la persona supervisora estaba distraída y tuvo el carrito fuera de su campo de visión durante un breve periodo; el freno del carrito no estaba activado y la posición de sentado desfavorable del niño permitieron que rodara en dirección al borde del andén.",
+ "recomendaciones": [
+  "A-2017/015: Debe garantizarse que, con el paso de trenes por el andén 1 de la parada Puch bei Hallein, el área delante de la sala de espera y en el andén 2 el área delante de las escaleras/sala de espera se señale de forma comprensible como superficie que debe mantenerse libre, y que se avise mediante anuncios por megafonía. Hasta la aplicación de estas medidas, debería limitarse la velocidad a 60 km/h para trenes de mercancías y 100 km/h para trenes de viajeros en ambas vías y sentidos.",
+  "A-2017/016: Las empresas de infraestructura ferroviaria deben garantizar que se identifiquen las estaciones con condiciones similares (muros de protección acústica como límite exterior del andén, anchura de 3,5 m o menos) y que se adopten medidas conforme a la recomendación A-2017/015. Dichas estaciones deben comunicarse a la SUB para ulteriores investigaciones."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-10-04",
+ "titulo_erail": "Accident to persons caused by RS in motion, 04-10-17, Puch bei Hallein (Austria)",
+ "ubicacion_erail": "Puch bei Hallein",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7129833,
+ "lng": 13.0906416,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Puch bei Hallein",
+ "estacion": "Puch bei Hallein"
+}

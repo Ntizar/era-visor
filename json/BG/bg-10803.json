@@ -1,0 +1,46 @@
+{
+ "id": "bg-10803",
+ "pais": "BG",
+ "erail_id": "BG-10803",
+ "md_es": "md-es/BG/2026/bg-10803 - final report 44144.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10-20-24/04.09.2026",
+ "titulo": "Incendio a bordo de la locomotora n.º 91520044144-1 que operaba el tren rápido n.º 9623 entre Hitrino y Visoka Polyana",
+ "fecha_suceso": "2026-04-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Principal n.º 9",
+  "texto": "Tramo abierto entre las estaciones de Hitrino y Visoka Polyana, Bulgaria"
+ },
+ "entidades": [
+  "BDZ – Passenger Services EOOD",
+  "Empresa Estatal Compañía Nacional de Infraestructura Ferroviaria (NRIC)",
+  "Agencia Ejecutiva de Administración Ferroviaria (RAEA)",
+  "Trade Engineering EOOD"
+ ],
+ "resumen": "El 17 de abril de 2026, durante la circulación del tren rápido n.º 9623 entre las estaciones de Hitrino y Visoka Polyana en la Línea Principal n.º 9 de Bulgaria, se produjo un incendio a bordo de la locomotora n.º 91520044144-1. El fuego se originó en los contactos S del cambiador de tomas del autotransformador (ATC), donde una leva desgastada impidió el cierre correcto del contacto S3, provocando un arco eléctrico y la ignición del contacto. La investigación determinó que este no fue un caso aislado: en un periodo de seis meses se habían registrado fallos similares del ATC en otras cinco locomotoras del mismo depósito, todos asociados a contactos nuevos suministrados por Trade Engineering EOOD.",
+ "causa_directa": "La leva desgastada del contacto S3 impidió su cierre completo en modo de marcha libre, lo que mantuvo el contacto en posición semiabierta, impidió la extinción del arco eléctrico y provocó el aumento de temperatura y la ignición del contacto en el cambiador de tomas del autotransformador (ATC).",
+ "causas_sistemicas": "Fallos recurrentes del ATC en múltiples locomotoras del Depósito de Locomotoras de Plovdiv durante un periodo de seis meses, todos con contactos nuevos del proveedor Trade Engineering EOOD. Se identificaron deficiencias en los procedimientos de mantenimiento, diagnóstico y seguimiento del estado técnico de los ATC, así como en la metodología de evaluación objetiva de su estado. La geometría del contacto de los repuestos no garantizaba la presión de contacto necesaria en estado cerrado.",
+ "recomendaciones": [
+  "Recomendación 1: NRIC y BDZ – Passenger Services EOOD deberán dar a conocer al personal pertinente el contenido del presente informe.",
+  "Recomendación 2: En caso de avería de un par de contactos en el bloque de contactores de los ATC, BDZ Passenger Services EOOD deberá sustituir todos los cuerpos de contacto de la unidad.",
+  "Recomendación 3: BDZ Passenger Services EOOD deberá diseñar e implantar equipos y tecnología para el diagnóstico de los cambiadores de tomas de autotransformador que proporcionen información sobre el estado técnico de la unidad.",
+  "Recomendación 4: BDZ Passenger Services EOOD deberá realizar diagnósticos técnicos de los ATC durante cada inspección técnica para garantizar el seguimiento periódico de la unidad y, cuando sea necesario, llevar a cabo trabajos de reparación.",
+  "Recomendación 5: BDZ Passenger Services EOOD deberá desarrollar una metodología para la evaluación objetiva del estado de los ATC basada en parámetros y mediciones registrados objetivamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2026-04-17",
+ "titulo_erail": "Fire in locomotive No. 91520044144-1, servicing regional train No. 9623 between the stations Visoka Polyana - Hitrino on 17.04.2026",
+ "ubicacion_erail": "Between the stations Visoka Polyana - Hitrino",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

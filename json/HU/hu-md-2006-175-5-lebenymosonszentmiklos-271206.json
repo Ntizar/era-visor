@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2006-175-5-lebenymosonszentmiklos-271206",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/2006-175-5_LebenyMosonszentmiklos-271206.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0175-5",
+ "titulo": "Descarrilamiento de vagones del tren de mercancías 47182 entre las estaciones de Lébény-Mosonszentmiklós y Kimle",
+ "fecha_suceso": "2006-12-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lébény-Mosonszentmiklós",
+  "provincia": null,
+  "pk": "1675",
+  "linea": "Línea principal ferroviaria n.º 1",
+  "texto": "Entre las estaciones de Lébény-Mosonszentmiklós y Kimle, vía derecha, paso a nivel AS1675, sentido Tiszavasvári–Hegyeshalom"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "CER Zrt.",
+  "SNCF"
+ ],
+ "resumen": "El 27 de diciembre de 2006 a las 19:01, el tren de mercancías n.º 47182, operado por CER Zrt., descarriló entre las estaciones de Lébény-Mosonszentmiklós y Kimle en la línea ferroviaria n.º 1 húngara. El vagón n.º 5 (matrícula 33 87 933 4530-1) cayó sobre su lado izquierdo bloqueando ambas vías, y varios vagones más sufrieron descarrilamientos parciales. Se dañaron aproximadamente 1600 metros de durmientes de hormigón y fue necesario reconstruir un tramo adicional de unos 200 metros. El coste total de la restauración ascendió a 359 757 105 HUF según la factura de MÁV Zrt. No hubo lesiones personales.",
+ "causa_directa": "Sobrecalentamiento y rotura del eje izquierdo del segundo eje del bogie trasero del vagón de mercancías matrícula 33 87 933 4530-1, propiedad de SNCF, seguido del consiguiente deslizamiento que provocó el descarrilamiento.",
+ "causas_sistemicas": "Factor humano: no se adoptaron medidas inmediatas para detener el tren cuando se detectó la anomalía (ruido y chispas) en el vagón que posteriormente descarriló; el personal que detectó o fue informado del fenómeno no evaluó la gravedad en consonancia con su peligrosidad.",
+ "recomendaciones": [
+  "RA2006-0175-5-01: Se recomienda a MÁV Zrt. que, con el fin de reducir el número de accidentes provocados por averías técnicas detectables durante la vigilancia del tren, preste especial atención, durante la formación profesional y la formación periódica del personal participante en la explotación del tráfico, a los fenómenos detectables durante la vigilancia del tren, a sus posibles causas, a su peligrosidad y a la importancia de las medidas inmediatas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-12-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7558863,
+ "lng": 17.4254383,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lébény-Mosonszentmiklós",
+ "estacion": "Lébény-Mosonszentmiklós"
+}

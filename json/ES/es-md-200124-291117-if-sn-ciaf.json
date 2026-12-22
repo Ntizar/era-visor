@@ -1,0 +1,42 @@
+{
+ "id": "es-md-200124-291117-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2017/200124-291117-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0055/2017",
+ "titulo": "Descarrilamiento de tren de media distancia en plena vía entre El Sorbito y Arahal (Sevilla) por inundación",
+ "fecha_suceso": "2017-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Sevilla",
+  "pk": "20+350",
+  "linea": "422 Bif. Utrera a Fuente de la Piedra, trayecto El Sorbito-Arahal",
+  "texto": "Plena vía en el p.k. 20+350 del trayecto El Sorbito-Arahal, cerca del puente sobre el arroyo Alameda"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 29 de noviembre de 2017 a las 10:10 h, el tren de viajeros de media distancia 13901 de Renfe Viajeros, procedente de Málaga con destino Sevilla, descarriló en plena vía en el p.k. 20+350 del trayecto entre las estaciones de El Sorbito y Arahal. El descarrilamiento se debió a la falta de consolidación y desguarnecido de la vía, provocado por la acumulación de agua tras el desbordamiento de los cauces próximos debido a fuertes lluvias. Se produjeron 31 heridos (29 leves y 2 graves) y cuantiosos daños materiales tanto en el tren como en la infraestructura.",
+ "causa_directa": "El descarrilamiento tuvo lugar como consecuencia de la súbita alteración y deformación de la vía, con desconsolidación y pérdida de elementos de la superestructura, al ser sobrepasada por la altura del agua debido a las inundaciones por fuertes lluvias que ocasionaron el desbordamiento de los cauces de los ríos próximos, provocando una fuerte avenida de agua y un arrastre de los materiales de la vía.",
+ "causas_sistemicas": "Causa subyacente: en el diseño del proyecto no se tuvieron en cuenta las condiciones topográficas, hidrológicas e hidráulicas de la zona, incluyendo la concurrencia en un punto bajo de tres estructuras (puente sobre el arroyo Alameda, vía férrea y paso superior). Causa raíz (i): falta de identificación metódica de zonas inundables con afección a las vías férreas de la RFIG, por lo que el punto del suceso no estaba incluido entre los puntos de riesgo de la línea. Causa raíz (ii): el Plan de Contingencias presenta carencias para abordar fenómenos meteorológicos similares, siendo las medidas adoptadas claramente insuficientes. Factor coadyuvante: inexistencia de obras específicas de drenaje o encauzamiento perimetral.",
+ "recomendaciones": [
+  "55/2017-1 (Destinatario: AESF, Implementador: Adif): Diseñar un protocolo para la identificación y revisión de puntos y tramos con riesgo de inundación por desbordamiento de ríos y arroyos que puedan afectar a las vías férreas.",
+  "55/2017-2 (Destinatario: AESF, Implementador: Adif): Estudiar la implantación de un protocolo o procedimiento operativo para coordinar las informaciones sobre posibles avenidas o crecidas de los cauces fluviales detectadas por las confederaciones hidrográficas, que puedan afectar a las vías férreas, y la interpretación de esos datos.",
+  "55/2017-3 (Destinatario: AESF, Implementador: Adif): Estudiar la modificación del Manual de Prevención y Gestión de Incidencias (Ficha II) del Plan de Contingencias en lo relacionado con el tratamiento de las lluvias y de los fenómenos extraordinarios que acontecen."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-11-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

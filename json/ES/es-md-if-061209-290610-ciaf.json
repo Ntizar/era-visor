@@ -1,0 +1,45 @@
+{
+ "id": "es-md-if-061209-290610-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-061209-290610-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0064/2009",
+ "titulo": "Conato de colisión en la estación de Granollers Centre (Barcelona) entre los trenes 10371 y 30557",
+ "fecha_suceso": "2009-12-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Granollers Centre",
+  "provincia": "Barcelona",
+  "pk": "136+551",
+  "linea": "270 Cerbère – Barcelona Sant Andreu Comtal",
+  "texto": "Señal de salida B1357 de la estación de Granollers Centre, tramo Granollers Centre – Sant Celoni"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 6 de diciembre de 2009 a las 08:40, a la salida de la estación de Granollers Centre, se produjo un conato de colisión entre el tren de larga distancia 10371 y el tren de media distancia 30557, ambos de Renfe Operadora. El tren 10371 rebasó la señal de salida B1357, que estaba en rojo con cruz de San Andrés, tras recibir una orden de marche el tren indebidamente por parte de la auxiliar de circulación, estando el cantón aún ocupado por el tren 30557 que no había llegado a Cardedeu. El incidente fue detectado por el jefe de circulación, que comunicó la situación al puesto de mando de Barcelona, deteniéndose el tren 10371 en el PK 136+551.",
+ "causa_directa": "Expedición indebida del tren 10371 por el personal de circulación de la estación de Granollers Centre, incumpliendo las normas reglamentarias del bloqueo telefónico en vía doble. La auxiliar de circulación dio la orden de marche el tren al 10371 estando el cantón ocupado por el tren 30557, y el jefe de circulación no comprobó que dicha orden hubiera sido comprendida correctamente.",
+ "causas_sistemicas": "El jefe de circulación no comprobó el estado de las instalaciones (señal de salida B1357). La consigna ATO 136 CTO 128 y la noticia TO 193 eran incompletas, sin enumerar las señales fuera de servicio ni detallar tareas y medidas para los distintos equipos. Los maquinistas no comunicaron la anomalía de la señal de salida B1357 con cruz de San Andrés. El puesto de mando de Barcelona no informó del incidente a los servicios afectados en tiempo y forma.",
+ "recomendaciones": [
+  "Adif 64/09-1: En las estaciones en las que exista una distribución de responsabilidades en las tareas fundamentales de circulación, se establecerá una Consigna C que defina exactamente los cometidos de cada agente y la relación entre ellos (Art.311.4).",
+  "Adif 64/09-2: Realizar un análisis sobre la calidad de la formación inicial y de reciclaje de los responsables de circulación, en el aspecto específico de la gestión de la circulación en condiciones no habituales. En función de los resultados establecer las acciones necesarias para mejorar este aspecto.",
+  "Adif 64/09-3: Los distintos departamentos que participan en la ejecución de los trabajos tendrán que elaborar un protocolo común de actuación que garantice la perfecta coordinación de las actividades a realizar y la cadena de transmisión de las órdenes entre el interlocutor responsable de la comunicación con el Jefe de Circulación y los equipos de trabajo.",
+  "Adif 64/09-4: Las consignas deberán especificar qué instalaciones son motivo de modificación y el estado en el que se encuentran en las diferentes fases de la ejecución de los trabajos, notificando al personal de conducción las que les afecten.",
+  "Adif 64/09-5: Los responsables de la ejecución de las obras deberán incrementar sus esfuerzos en transmitir a todos los que participen en los trabajos la necesidad de conocer completamente el contenido y alcance de las tareas asignadas. Además, cada miembro del equipo que tenga a su cargo personal, trasladará las instrucciones pertinentes con claridad y se asegurará que han sido comprendidas en su totalidad.",
+  "Adif 64/09-6: Trasladar al puesto de mando de Barcelona la necesidad del estricto cumplimiento de lo establecido en el punto 5.3. Notificación del accidente o incidente, segundo párrafo, de la Circular de Presidencia nº 1, de 1 de enero de 2005."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

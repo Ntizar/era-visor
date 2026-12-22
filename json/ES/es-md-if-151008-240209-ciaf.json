@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-151008-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-151008-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0050/2008",
+ "titulo": "Arrollamiento mortal de un peatón en el apartadero de El Caleyo, línea 130 Venta de Baños - Gijón",
+ "fecha_suceso": "2008-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Caleyo",
+  "provincia": "Asturias",
+  "pk": "134,396",
+  "linea": "130 Venta de Baños - Gijón",
+  "texto": "Vía 1 del apartadero de El Caleyo, trayecto Soto del Rey - Oviedo, sentido de la marcha del tren"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 15 de octubre de 2008 a las 7:31 h, el tren de cercanías 22003 de Renfe Operadora arrolló mortalmente a un hombre de 90 años que transitaba por la caja de la vía 1 del apartadero de El Caleyo, sin estar autorizado para ello. La víctima, que portaba bastón y paraguas, intentó subir al andén al percatarse del tren pero no lo consiguió. El maquinista accionó el silbato y el freno de emergencia, pero no pudo evitar el arrollamiento. El accidente se produjo en zona semirural, con curvas a la entrada y salida del apartadero que reducían la visibilidad.",
+ "causa_directa": "Tránsito de la víctima por el lugar por donde pasaba el tren, sin estar autorizado para ello.",
+ "causas_sistemicas": "Existencia de un paso entablonado como acceso único entre andenes sin señalización ni protección adecuada; falta de vallado perimetral en una carretera paralela a la vía; cercanía a viviendas y edificación nueva que incrementa el uso no autorizado del apartadero; anterior accidente mortal en el mismo punto (abril 2007).",
+ "recomendaciones": [
+  "Evaluar, por la autoridad competente, las condiciones de seguridad del cruce a nivel entre andenes y establecer la conveniencia de mejorar la señalización, instalar protección o construir un paso a distinto nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

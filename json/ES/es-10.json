@@ -1,0 +1,38 @@
+{
+ "id": "es-10",
+ "pais": "ES",
+ "erail_id": "ES-10",
+ "md_es": "md-es/ES/2014/ES 10 07 2014 150428-140710-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0037/2014",
+ "titulo": "Conato de colisión por rebase indebido de señal S2/1B en la estación de Sant Vicenç de Calders (Tarragona)",
+ "fecha_suceso": "2014-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sant Vicenç de Calders",
+  "provincia": "Tarragona",
+  "pk": "25+379",
+  "linea": "240 Sant Vicenç de Calders – L'Hospitalet de Llobregat",
+  "texto": "Señal de salida S2/1B, PK 25+379, tramo Sant Vicenç de Calders – L'Arboç, municipio de El Vendrell"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 10 de julio de 2014 a las 11:30 h, el tren de mercancías BAX80 de Renfe Operadora rebasó indebidamente la señal de salida S2/1B en indicación de parada en la estación de Sant Vicenç de Calders. En ese momento, el tren de viajeros 28026 circulaba en el mismo sentido sin que existiera ninguna señal entre ambos trenes que pudiera detener al BAX80, produciéndose un conato de colisión. El sistema ASFA activó el freno de emergencia y el tren quedó detenido tras recorrer 65 metros desde la activación. No se produjeron víctimas ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción del tren de mercancías BAX80, concretamente un error de percepción de la indicación de la señal S2/1B, debido posiblemente a una falta de atención en la conducción, incumpliéndose los artículos 217.1 y 320.4 del Reglamento General de Circulación.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-04-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 21/04/2006, Grijota flag stop (Palencia) Railway line from Venta de Baños to Gijón, at kilometre point 5,800. (Spain)",
+ "ubicacion_erail": "Grijota flag stop (Palencia) Railway line from Venta de Baños to Gijón, at kilometre point 5,800.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

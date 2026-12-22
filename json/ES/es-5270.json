@@ -1,0 +1,42 @@
+{
+ "id": "es-5270",
+ "pais": "ES",
+ "erail_id": "ES-5270",
+ "md_es": "md-es/ES/2017/ES 15.01.2017 N181219-170115-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0007/2017",
+ "titulo": "Exceso de velocidad en entrada a vía desviada en estación de Arahal (Sevilla), tren MD 13903 de RENFE VIAJEROS",
+ "fecha_suceso": "2017-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Arahal",
+  "provincia": "Sevilla",
+  "pk": "27+019",
+  "linea": "422 Bifurcación de Utrera a Fuente de Piedra",
+  "texto": "Estación de Arahal, pk 27+019, línea 422, entre las estaciones de Marchena y El Sorbito, acceso por vía desviada lado Fuente de Piedra"
+ },
+ "entidades": [
+  "RENFE VIAJEROS",
+  "ADIF",
+  "Agencia Estatal de Seguridad Ferroviaria (AESF)"
+ ],
+ "resumen": "El 15 de enero de 2017 a las 12:42 h, el tren de viajeros de Media Distancia 13903 de RENFE VIAJEROS, procedente de Málaga con destino Sevilla Sta. Justa, entra por vía desviada en la estación de Arahal a velocidad muy superior a la máxima permitida (116 km/h al pasar la aguja A1), sin respetar las señales avanzada E'1 (anuncio de precaución) y entrada E1 (anuncio de parada). El fuerte movimiento lateral provocado por el exceso de velocidad en el desvío causa contusiones leves a seis viajeros. No se producen daños en el material rodante ni en la infraestructura.",
+ "causa_directa": "Fallo humano del maquinista del tren MD 13903 al entrar por vía desviada en la estación de Arahal a velocidad muy superior a la máxima permitida, no respetando lo ordenado por la señal avanzada E'1 (anuncio de precaución, art. 211 RGC) y la señal de entrada E1 (anuncio de parada, art. 213 RGC). Como factor coadyuvante, la inexistencia en el tramo Arahal – Fuente de Piedra de un sistema de protección del tren que mitigue los posibles errores debidos al factor humano.",
+ "causas_sistemicas": "Inexistencia en el tramo Arahal – Fuente de Piedra de la línea 422 de un sistema de protección del tren (bloqueo telefónico sin ASFA) que mitigue los posibles errores debidos al factor humano.",
+ "recomendaciones": [
+  "Recomendación 7/17-1 (destinatario: AESF / ADIF): Agilizar la tramitación del Proyecto «B.L.A.U. con C.T.C. y sistema de protección ASFA digital en el tramo Arahal – Fuente Piedra», a fin de suprimir el bloqueo telefónico actual sustituyéndolo por un BLAU telemandado desde el CTC de Sevilla.",
+  "Recomendación 7/17-2 (destinatario: AESF / RENFE VIAJEROS): En la formación impartida al personal de conducción, insistir en la vital importancia de adecuar su marcha a lo reglamentariamente prescrito y mantener constantemente la atención a las órdenes e indicaciones de la señalización en vía, adecuando el contenido práctico para la habilitación de infraestructura a tramos con características similares (señalización mecánica sin sistema de protección del tren)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-01-15",
+ "titulo_erail": "Other event, 15-01-17, El Arahal (Spain)",
+ "ubicacion_erail": "El Arahal",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "no-md-skogn-290408",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2008/Skogn-290408.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/04",
+ "titulo": "Descarrilamiento de dos contenedores en el tren de mercancías 5795 en la estación de Skogn, Noruega",
+ "fecha_suceso": "2008-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Skogn",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea de Nordland",
+  "texto": "Desvío n.º 1, entrada a la vía 2 de la estación de Skogn, entre las vías 1 y 2"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "Un tren de mercancías n.º 5795 de CargoNet AS en ruta desde Trondheim hacia Bodø descarriló al entrar en la estación de Skogn. Los dos últimos vagones descarrilaron en el desvío n.º 1 debido a un fallo en un cable de señalización enterrado entre el quiosco VAS 2 del enclavamiento de vía y el armario de aparatos AS II del enclavamiento de la estación. El penúltimo vagón se cruzó transversalmente entre las vías y golpeó el extremo del andén, desprendiéndose el enganche del último vagón, que quedó en la vía 1 donde esperaba un tren local. Un contenedor cayó del vagón descarrilado.",
+ "causa_directa": "Defecto en una funda de empalme de un cable de señalización enterrado entre el quiosco VAS 2 del enclavamiento de vía y el armario de aparatos AS II del enclavamiento de la estación, que provocó arcos eléctricos y fallos de aislamiento a tierra, causando que el desvío cambiara de posición mientras los dos últimos vagones lo cruzaban.",
+ "causas_sistemicas": "El cable no había sido inspeccionado según los procedimientos genéricos establecidos. Diseño desafortunado de los puntos de conexión de cables, escasez de recursos humanos de señales (inspector con ~400 km de tramo), retroalimentación insatisfactoria del contratista al inspector de mantenimiento, gestión deficiente de la seguridad de Jernbaneverket sin grupo local de RAMS, base de datos Maximo confusa y sistemas de gestión del mantenimiento poco integrados. La funda de cable utilizada no había sido aprobada centralmente por Jernbaneverket.",
+ "recomendaciones": [
+  "JB 2009/07T: A la Autoridad Ferroviaria del Estado que pida a Jernbaneverk que verifique si existen otras estaciones con soluciones similares de interfaz de cables entre el enclavamiento de vía y el puesto de mando, y que adopte medidas para evitar defectos similares.",
+  "JB 2009/08T: A la Autoridad Ferroviaria del Estado que pida a Jernbaneverk que evalúe una mejor solución para las conexiones de cable a fin de poder realizar mediciones de inspección genéricas de forma más sencilla y segura en cables críticos para la seguridad.",
+  "JB 2009/09T: A la Autoridad Ferroviaria del Estado que inste a Jernbaneverk a revisar y coordinar los diferentes sistemas de gestión del mantenimiento para que sean herramientas convenientes de seguimiento, y que establezca grupos de RAMS.",
+  "JB 2008/03T (repetida): A la autoridad de supervisión que ordene a Jernbaneverk que evalúe si el personal técnico que realiza el empalme de cables recibe formación completa y mantiene los conocimientos al respecto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-04-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.7050994,
+ "lng": 11.1940599,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skogn",
+ "estacion": "Skogn"
+}

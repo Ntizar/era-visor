@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c9-05r-summary-311205",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C9-05R-Summary-311205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón de mercancías y lesiones del jefe de maniobras en Tuupovaara el 31/12/2005",
+ "fecha_suceso": "2005-12-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tuupovaara",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Patio ferroviario de Tuupovaara"
+ },
+ "entidades": [],
+ "resumen": "El 31 de diciembre de 2005 a las 9:14 h se produjo un accidente de maniobras en el patio ferroviario de Tuupovaara. Un grupo de vagones vacíos para transporte de productos de madera, empujados por una locomotora, chocó contra un desviador no retirado, descarrilando el primer vagón. El jefe de maniobras, situado en el escalón izquierdo del extremo del vagón, cayó entre las vías y fue arrastrado varios metros por el escalón del vagón siguiente, resultando gravemente herido.",
+ "causa_directa": "El desviador no había sido retirado de la vía y el jefe de maniobras no se percató de ello a tiempo. La llave podía extraerse del candado de seguridad del desviador aunque el desviador no hubiera sido retirado de la vía.",
+ "causas_sistemicas": "Deficiencia en el diseño del candado de seguridad del desviador, que permitía extraer la llave sin haber retirado previamente el desviador de la vía.",
+ "recomendaciones": [
+  "Modificar el funcionamiento del candado de seguridad del desviador de tal manera que la llave de seguridad no pueda extraerse antes de que el desviador haya sido retirado de la vía (Junta de Investigación de Accidentes).",
+  "Prestar mayor atención a las medidas de seguridad para los trabajadores de maniobras durante las labores de limpieza de nieve en los patios ferroviarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

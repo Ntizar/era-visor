@@ -1,0 +1,45 @@
+{
+ "id": "hu-10224",
+ "pais": "HU",
+ "erail_id": "HU-10224",
+ "md_es": "md-es/HU/2021/HU-10224 - 2021-0797-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0797-5",
+ "titulo": "Colisión entre locomotora de empuje y tren de pasajeros detenido en la vía abierta entre Kerepes y Mogyoród",
+ "fecha_suceso": "2021-08-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kerepes",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria nº 253 (tramo H8)",
+  "texto": "Vía abierta entre las estaciones de Kerepes y Mogyoród, cerca de la señal de entrada de la estación de Kerepes «C»"
+ },
+ "entidades": [
+  "MÁV-HÉV Zrt."
+ ],
+ "resumen": "Una línea de turbonadas provocó una avería de suministro eléctrico en el tramo ferroviario H8 de MÁV-HÉV Zrt., deteniendo el tren de pasajeros nº 1082 en la vía abierta entre Kerepes y Mogyoród. Se despachó una locomotora de empuje para asistir al tren detenido, pero el gestor de tráfico de la estación de Kerepes tenía una imagen mental errónea de la posición del tren nº 1082. La locomotora de empuje colisionó con el automotor nº 920 del tren de pasajeros, causando daños considerables. A pesar de que había pasajeros a bordo, no se produjeron lesiones.",
+ "causa_directa": "El maquinista de la locomotora de empuje tenía un conocimiento incorrecto de la posición del tren detenido, lo que le hizo aproximarse a velocidad superior a la segura. El gestor de tráfico de Kerepes determinó de forma inexacta la posición del tren y el maquinista del tren nº 1082 no especificó la ubicación exacta donde su tren se había vuelto inutilizable.",
+ "causas_sistemicas": "El entorno normativo vigente no imponía obligación de proteger el tren a la tripulación de trenes detenidos en la vía abierta por causa extraordinaria, ni requería requisitos específicos sobre la determinación de la posición de tales trenes. Además, los niveles de comunicación crítica para la seguridad eran bajos, con información no transmitida o sin acuse de recibo.",
+ "recomendaciones": [
+  "BA2021-0797-5-01 – A MÁV-HÉV Zrt.: desarrollar un estándar uniforme para empleados en puestos relacionados con la seguridad ferroviaria, garantizando que la designación de puntos individuales de la red se realice siempre en un sistema de referencia uniforme y claro.",
+  "BA2021-0797-5-02 – A MÁV-HÉV Zrt.: revisar los temas de formación básica y periódica para empleados en puestos relacionados con la seguridad ferroviaria, garantizando que la comunicación crítica para la seguridad se practique conscientemente durante la formación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-08-09",
+ "titulo_erail": "Trains collision, 09/08/2021, between Kerepes and Mogyoród stations",
+ "ubicacion_erail": "Railway line no. 253, between Kerepes and Mogyoród stations (Suburban railway network of Budapest)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5527591,
+ "lng": 19.2704087,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kerepes",
+ "estacion": "Kerepes"
+}

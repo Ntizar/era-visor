@@ -1,0 +1,45 @@
+{
+ "id": "fi-368",
+ "pais": "FI",
+ "erail_id": "FI-368",
+ "md_es": "md-es/FI/2007/FI 13.08.2007 b52007r_tutkintaselostus Copy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2007R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Röykkä, Nurmijärvi, el 13.8.2007",
+ "fecha_suceso": "2007-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nurmijärvi",
+  "pk": null,
+  "linea": "Kirkniemi–Riihimäki",
+  "texto": "Paso a nivel de Korpi (Korven), en Röykkä, Nurmijärvi"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Ratahallintokeskus",
+  "Rautatievirasto"
+ ],
+ "resumen": "El 13 de agosto de 2007 a las 15:15 se produjo un accidente en el paso a nivel de Korpi en Röykkä, Nurmijärvi, entre un turismo y un tren de mercancías que viajaba de Kirkniemi a Riihimäki. El turismo sufrió una avería del motor y quedó parado en medio del paso a nivel; el tren de mercancías lo impactó por el lado derecho pese a la frenada de emergencia del maquinista. El pasajero del turismo falleció y el conductor resultó gravemente herido. El vehículo quedó totalmente destrozado y fue lanzado 18 metros desde el punto de colisión.",
+ "causa_directa": "El turismo sufrió una parada del motor en medio del paso a nivel y no pudo volver a arrancar, y el tren no pudo detenerse a pesar de la frenada de emergencia iniciada a unos 150 metros del paso a nivel.",
+ "causas_sistemicas": "El conductor cometió posiblemente un error de manipulación del vehículo que provocó la parada del motor. Una avería técnica en el vehículo impidió el reinicio del motor. El estado de embriaguez del pasajero mermó su capacidad de juicio e influyó en la decisión del conductor de no abandonar el vehículo. El pánico del conductor también influyó en la decisión de no salir del coche. La vegetación creciente alrededor del paso a nivel impedía el mantenimiento de la visibilidad conforme a los requisitos.",
+ "recomendaciones": [
+  "Dotar el paso a nivel de Korpi de barreras semiautomáticas. [B5/07R/S241]",
+  "La Administración Ferroviaria Finlandesa debe supervisar activamente los cambios en la frecuencia del tráfico en pasos a nivel similares y revisar los dispositivos de seguridad en intervalos adecuados.",
+  "Los pasos a nivel deben estar equipados con carteles claramente visibles en ambos sentidos de circulación que indiquen al menos el nombre del paso a nivel y su ubicación en coordenadas y punto kilométrico. [B1/00R/S143]",
+  "Desarrollar las instrucciones para emitir alertas de emergencia de modo que, desde el lugar del accidente, se llame también directamente al número general de emergencias además de notificar al control de tráfico. [B1/05R/S211]",
+  "Garantizar la compatibilidad de los datos de localización ferroviarios con el sistema de datos de los centros de respuesta a emergencias, por ejemplo instalando datos de puntos kilométricos en dichos sistemas. [B1/05R/S212]"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2007-08-13",
+ "titulo_erail": "Level crossing accident, 13-08-07, Nurmijärvi, Röykkä, Leppälammentie / Unprotected Korpi level crossing, Karjaa - Hyvinkää section of line. (Finland)",
+ "ubicacion_erail": "Nurmijärvi, Röykkä, Leppälammentie / Unprotected Korpi level crossing, Karjaa - Hyvinkää section of line.",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

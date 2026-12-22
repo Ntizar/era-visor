@@ -1,0 +1,38 @@
+{
+ "id": "de-4958",
+ "pais": "DE",
+ "erail_id": "DE-4958",
+ "md_es": "md-es/DE/2015/DE-4958 - UB_Bremerhaven_Seehafen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-11/014-3323",
+ "titulo": "Colisión entre tren de mercancías y maniobra con vehículo de trabajo en vía en Bremerhaven Seehafen",
+ "fecha_suceso": "2015-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "BremerhavenSeehafen",
+  "provincia": null,
+  "pk": "1936",
+  "linea": null,
+  "texto": "Sección de estación (Bft) Bremerhaven-Speckenbüttel, vía 282"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG"
+ ],
+ "resumen": "El 28.11.2015 hacia las 02:07 h, el tren de mercancías GA 52828, en trayecto desde Bremerhaven hasta Fallersleben, colisionó en la sección de estación Bremerhaven-Speckenbüttel con una maniobra empujada formada por un vehículo de trabajo en vía (GAF) y un remolque de vía H 27. La maniobra, que circulaba a unos 40 km/h cuando la velocidad máxima permitida era de 25 km/h, embistió la parte trasera del tren de mercancías que se aproximaba. El conductor del GAF no respetó las normas de maniobras ni la prohibición de viajar en el remolque de vía. Falleció una persona y cuatro resultaron levemente heridas.",
+ "causa_directa": "Actuaciones erróneas del conductor del GAF: no respetó la velocidad máxima de maniobra de 25 km/h (circulaba a unos 40 km/h), no vigiló suficientemente el itinerario debido a la oscuridad y no pudo detenerse a tiempo delante del tren GA 52828 detenido.",
+ "causas_sistemicas": "El conductor del GAF se encontraba indebidamente en el remolque del vehículo de vía en lugar de la cabina de conducción, lo que influyó de manera determinante en las consecuencias del suceso. Saltó las normas de prevención de accidentes vigentes y la placa de instrucciones del vagón de vía.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-28",
+ "titulo_erail": "Trains collision, 28-11-15, Bremerhaven-Speckbüttel (Germany)",
+ "ubicacion_erail": "Bremerhaven-Speckbüttel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

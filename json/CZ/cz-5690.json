@@ -1,0 +1,41 @@
+{
+ "id": "cz-5690",
+ "pais": "CZ",
+ "erail_id": "CZ-5690",
+ "md_es": "md-es/CZ/2018/CZ 11.06.2018 20190226_Rejkovice_Jince.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2107/2018/DI",
+ "titulo": "Colisión del tren Os 7909 con un automóvil en el paso a nivel P551 entre las estaciones de Lochovice y Jince",
+ "fecha_suceso": "2018-06-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "87,149",
+  "linea": "Zdice – Protivín",
+  "texto": "Paso a nivel P551 entre las estaciones de ferrocarril Lochovice y Jince, vía férrea de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 11 de junio de 2018, el tren regional de pasajeros Os 7909 colisionó con un automóvil Škoda Fabia en el paso a nivel P551 (km 87,149) entre las estaciones de Lochovice y Jince, en la línea Zdice – Protivín. El conductor del automóvil no respetó la advertencia luminosa y sonora del dispositivo de seguridad del paso a nivel y entró en el mismo mientras se aproximaba el tren. El automóvil fue desplazado fuera de la vía y volcó sobre el techo. El conductor del automóvil falleció; ni el maquinista ni los pasajeros resultaron heridos. El daño total ascendió a 512 420 Kč.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel en el momento en que se aproximaba un tren y se estaba emitiendo la advertencia luminosa y acústica por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto por parte del conductor del automóvil de la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel; actuación del conductor del automóvil frente al paso a nivel sin la debida precaución. No se detectó causa sistémica adicional.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida para garantizar la ejecución de todas las recomendaciones de seguridad emitidas anteriormente destinadas a prevenir sucesos en pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se instale dispositivo de seguridad luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: adoptar una medida que garantice la dotación del paso a nivel P551, actualmente protegido solo por señalización luminosa, de barreras que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-11",
+ "titulo_erail": "Level crossing accident, 11-06-18, open line between Lochovice and Jince stations (Czech Republic)",
+ "ubicacion_erail": "open line between Lochovice and Jince stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-c4-2009r-report-011009",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/C4_2009R_Report-011009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C4/2009R",
+ "titulo": "Desvío de un tren de pasajeros a la vía incorrecta en Koria, Finlandia",
+ "fecha_suceso": "2009-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Koria",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lahti–Kouvola",
+  "texto": "Cambios de aguja del extremo oeste de la estación de Koria, sentido Kouvolan por vía norte"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Autoridad Ferroviaria (RVI)",
+  "Administración Ferroviaria (RHK)"
+ ],
+ "resumen": "El 1 de octubre de 2009 a las 12:29 se produjo una situación de peligro en la estación de Koria, en el tramo Lahti–Kouvola, cuando un tren de pasajeros IC6 que llegaba desde Kouvolan se desvió a la vía sur por delante de un tren de mercancías detenido. El maquinista del tren de pasajeros detectó el riesgo de colisión a tiempo y detuvo el tren 200 metros antes de la locomotora del tren de mercancías. El suceso ocurrió durante la puesta en servicio de un nuevo sistema de enclavamiento en el marco del proyecto Lahti–Luumäki–Vainikkala, con el ATP fuera de servicio y procedimientos especiales en vigor.",
+ "causa_directa": "El regulador de tráfico estableció una ruta transversal para el tren de mercancías por delante del tren de pasajeros, basándose en una imagen situacional no actualizada con una percepción errónea de la posición del tren de pasajeros.",
+ "causas_sistemicas": "La señal E había sido retirada del servicio y el enclavamiento no se utilizó para proteger todas las rutas. Una característica del enclavamiento permitía el giro de agujas con tramos de vía ocupados en el área del cambio. La regulación del tráfico durante las obras no había recibido instrucciones unívocas y el modelo de funcionamiento no utilizaba las características de seguridad del enclavamiento de la mejor manera posible. La planificación de la seguridad en la fase de transición no fue satisfactoria en su conjunto.",
+ "recomendaciones": [
+  "[C4/09R/S280] Realizar una evaluación de riesgos de los sistemas de seguridad técnica, así como la planificación, implementación, suministro de instrucciones y supervisión de medidas de mejora de la seguridad basadas en dicha evaluación, en conjunto con todos los proyectos de construcción que impliquen trabajos en dispositivos de seguridad.",
+  "Identificar y evaluar los riesgos relacionados con el hecho de que los sistemas de dispositivos de seguridad existentes no se actualicen para satisfacer las demandas de los nuevos sistemas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.8470824,
+ "lng": 26.6012815,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Koria",
+ "estacion": "Koria"
+}

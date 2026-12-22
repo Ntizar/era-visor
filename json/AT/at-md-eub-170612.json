@@ -1,0 +1,46 @@
+{
+ "id": "at-md-eub-170612",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB-170612.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.302-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren regional Z 6422 con un turismo en el paso a nivel km 10,439 en la estación de Winzendorf (Austria)",
+ "fecha_suceso": "2012-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Winzendorf",
+  "provincia": "Baja Austria",
+  "pk": "10,439",
+  "linea": "16301 Wiener Neustadt Hbf – Puchberg am Schneeberg",
+  "texto": "Paso a nivel km 10,439 protegido por señales luminosas, sentido de marcha 2 (Z 6422 hacia Wiener Neustadt Hbf), aprox. 50 m desde la estación de Winzendorf"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 17 de junio de 2012, el tren regional Z 6422 que cubría la ruta entre Puchberg am Schneeberg y Wiener Neustadt Hbf embistió a un turismo que intentó cruzar el paso a nivel km 10,439 a pesar de la señal luminosa en rojo. El tren había activado correctamente el sistema de protección del paso a nivel (EKSA) tras la parada en la estación de Winzendorf. El conductor del turismo falleció como consecuencia de la colisión. Los pasajeros y el personal del tren resultaron ilesos.",
+ "causa_directa": "Inobservancia de las disposiciones de la EKVO relativas al comportamiento de los usuarios de la vía pública al cruzar un paso a nivel protegido por señales luminosas; el conductor del turismo no respetó la luz roja.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Revisión de si debe realizarse una evaluación de la EK, incluyendo especialmente la ubicación de los equipos técnicos y las señales de tráfico o semáforos (puntos de instalación, visibilidad de los equipos, líneas de detención, etc.). Dirigida a: Landeshauptmann von Niederösterreich."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8110619,
+ "lng": 16.1115769,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Winzendorf",
+ "estacion": "Winzendorf"
+}

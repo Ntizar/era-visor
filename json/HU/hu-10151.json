@@ -1,0 +1,47 @@
+{
+ "id": "hu-10151",
+ "pais": "HU",
+ "erail_id": "HU-10151",
+ "md_es": "md-es/HU/2021/HU-10151 - 2021-1166-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-1166-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil en paso a nivel AS460 en Pápa - Mezőlak, Hungría",
+ "fecha_suceso": "2021-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 10",
+  "texto": "Paso a nivel nº AS460 (AS 460) en Pápa - Mezőlak, protegido con semáforos de aviso"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "GYSEV Zrt.",
+  "ITM"
+ ],
+ "resumen": "El 6 de noviembre de 2021, el tren de pasajeros nº 9600-1 con un tren motor serie 1426 que viajaba de Balatonszentgyörgy a Győr colisionó con un automóvil en el paso a nivel AS460. Los semáforos de aviso mostraban luz blanca intermitente hacia la carretera porque las ruedas contaminadas del tren impedían que los circuitos de vía de 13 kHz detectaran su presencia. La avería no fue un incidente aislado; había ocurrido regularmente en los días anteriores en esta línea. El diseño del vehículo (lubricador de pestaña de rueda y frenos de disco) contribuyó a la acumulación de suciedad aislante en las ruedas.",
+ "causa_directa": "El circuito de vía de detección de tren de los semáforos de aviso no detectó el tren motor porque las ruedas estaban contaminadas, impidiendo la conducción eléctrica entre rueda y vía. Además, el sistema técnico ocultaba la avería al conductor y el conductor del vehículo de carretera no se aseguró de que el paso fuera seguro.",
+ "causas_sistemicas": "La empresa ferroviaria reconoció años atrás el riesgo asociado a la incompatibilidad entre material rodante moderno y circuitos de vía, pero tardó en abordarlo. La legislación permite la instalación de pasos a nivel donde las averías de detección de tren quedan ocultas al conductor.",
+ "recomendaciones": [
+  "BA2021-1166-5-01A: Se recomienda a la división de la Autoridad Ferroviaria del ITM que considere obligar a los gestores de infraestructura nacionales (MÁV Zrt., GYSEV Zrt.) a realizar un análisis de riesgos sobre la cooperación entre circuitos de vía de 13 kHz y vehículos con frenos de disco, y adoptar medidas para evitar casos similares."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-11-06",
+ "titulo_erail": "Level crossing accident, 6/11/2021, Pápa",
+ "ubicacion_erail": "Pápa",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3404928,
+ "lng": 17.4588546,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pápa",
+ "estacion": "Pápa"
+}

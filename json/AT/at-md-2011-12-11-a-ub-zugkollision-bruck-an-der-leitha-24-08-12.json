@@ -1,0 +1,49 @@
+{
+ "id": "at-md-2011-12-11-a-ub-zugkollision-bruck-an-der-leitha-24-08-12",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/2011_12_11_A_UB_Zugkollision_Bruck_an_der_Leitha_24_08_12.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.277-IV/BAV/UUB/SCH/2011",
+ "titulo": "Colisión de los trenes Z 7825 y Z 7630 en la estación Bruck an der Leitha el 11 de diciembre de 2011",
+ "fecha_suceso": "2011-12-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bruck an der Leitha",
+  "provincia": null,
+  "pk": "41,720",
+  "linea": "Wien Südbahnhof (Ostbahn) – Frontera estatal cerca de Nickelsdorf (Hegyeshalom)",
+  "texto": "Km 41,720, aproximación a la estación Bruck an der Leitha, señal intermedia G2"
+ },
+ "entidades": [
+  "SUB (Sicherheitsuntersuchungsstelle des Bundes)",
+  "ÖBB"
+ ],
+ "resumen": "El 11 de diciembre de 2011 se produjo la colisión entre los trenes Z 7825 (automotor Tw 4124 033-4) y Z 7630 (Tw 4124 023-5) en la estación Bruck an der Leitha, Austria. El conductor del Z 7825 accionó la tecla de liberación de la supervisión restrictiva de velocidad PZB durante una parada en la estación, pese a que la señal intermedia mostraba «Parada», lo que permitió que el tren acelerara hasta 76 km/h y rebasara indebidamente la señal intermedia G2. La falta de imanes de vía de 500 Hz impidió que se activara una frenada de emergencia al rebasar la señal. La colisión ocurrió tras una frenada de emergencia a 46 km/h.",
+ "causa_directa": "Al liberarse de la supervisión restrictiva de velocidad ante una señal intermedia «G2» que indicaba «Parada», el tren Z 7825 pudo acelerar hasta 76 km/h y rebasó indebidamente dicha señal. La ausencia de equipamiento de la infraestructura con imanes de vía de 500 Hz impidió cualquier frenado forzoso posterior.",
+ "causas_sistemicas": "La instrucción del operador de tracción (TR-B 045-2008) obliga al Tfzf a liberarse de la supervisión restrictiva de velocidad bajo ciertas condiciones, lo cual solo aporta ventaja de seguridad en líneas completamente protegidas por imanes de 500 Hz. En ausencia de dicho equipamiento, la liberación constituye un retroceso en seguridad técnica sin protección adicional contra el paso indebido de señales.",
+ "recomendaciones": [
+  "Tratar el accidente en el marco de la formación interna con todos los conductores de vehículos de tracción para sensibilizar sobre la liberación de la supervisión restrictiva de velocidad. (Operador de tracción)",
+  "Dejar sin efecto la instrucción TR-B 045-2008 de 24.11.2008 sobre liberación de la supervisión de velocidad de 1000 Hz hasta que exista equipamiento adecuado de la infraestructura con imanes de 500 Hz. (Operador de tracción / NSA)",
+  "Impulsar el equipamiento de la infraestructura con imanes de vía de 500 Hz para ofrecer protección técnica contra pasos indebidos de señales debidos a errores humanos. (Gestor de infraestructura / NSA)",
+  "Verificar si la instrucción TR-B 045-2008 de 24.11.2008 requeriría una autorización ferroviaria por parte de la autoridad competente. (NSA)",
+  "Realizar una evaluación de riesgos para la estación Bf Bruck an der Leitha conjuntamente por el gestor de infraestructura y el operador de tracción. (Gestor de infraestructura / Operador de tracción)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0188811,
+ "lng": 16.7810454,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bruck an der Leitha",
+ "estacion": "Bruck an der Leitha"
+}

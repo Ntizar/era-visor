@@ -1,0 +1,43 @@
+{
+ "id": "cz-10643",
+ "pais": "CZ",
+ "erail_id": "CZ-10643",
+ "md_es": "md-es/CZ/2025/cz-10643 - final_report_jihlava_cz-10643.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-63/2025/DI",
+ "titulo": "Circulación no autorizada de maniobras más allá de la señal Se9 con «Maniobras prohibidas» en la estación de Jihlava",
+ "fecha_suceso": "2025-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Jihlava",
+  "provincia": null,
+  "pk": "198,464",
+  "linea": null,
+  "texto": "Vía de estación n.º 5a, señal de maniobras Se9, pk 198,464"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de enero de 2025 a las 9:42 h, una composición de maniobras empujada superó la señal de maniobras Se9 en la estación de Jihlava con señal «Maniobras prohibidas», entrando en la vía establecida para el tren de larga distancia R 668. El jefe de cuadrilla de maniobras, que se encontraba al frente de la composición y actuaba como responsable de la maniobra, no detectó la señal prohibitiva. La maniobra no había sido acordada previamente con el jefe de estación. No hubo daños personales; el daño material total fue de 11 037 Kč.",
+ "causa_directa": "No identificación de la señalización «Posun zakázán» (Maniobras prohibidas) de la señal de maniobras Se9 en la estación de Jihlava por parte del jefe de cuadrilla de maniobras, que se encontraba en la cabeza de la unidad de maniobras empujada.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-01-13",
+ "titulo_erail": "Unauthorized movement (SPAD) of the shunting operation behind the shunting signal device Se9 with consequent ride to train route for the long distance passenger train No. 668 at Jihlava station",
+ "ubicacion_erail": "Jihlava station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4145045,
+ "lng": 15.5993887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jihlava",
+ "estacion": "Jihlava"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "uk-5171",
+ "pais": "GB",
+ "erail_id": "UK-5171",
+ "md_es": "md-es/UK/2016/UK 16.09.2016 R112017_170810_Watford.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2017",
+ "titulo": "Descarrilamiento por desprendimiento de tierras y colisión posterior en el túnel de Watford",
+ "fecha_suceso": "2016-09-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hertfordshire",
+  "pk": null,
+  "linea": "línea principal de la costa oeste",
+  "texto": "Aproximación al portal norte del túnel de las vías lentas de Watford, vía lenta de sentido ascendente; entre Watford Junction y Kings Langley."
+ },
+ "entidades": [
+  "London Midland",
+  "Network Rail",
+  "Rail Delivery Group",
+  "RSSB",
+  "Siemens"
+ ],
+ "resumen": "El 16 de septiembre de 2016, poco antes de las 07:00 h, el tren de London Midland 2K04 chocó contra un desprendimiento de tierras en la entrada del túnel de las vías lentas de Watford. Todas las ruedas del coche delantero descarrilaron hacia la derecha y el tren se detuvo dentro del túnel obstruyendo parcialmente la vía lenta de sentido descendente. Unos nueve segundos después, el tren 2Y59 que circulaba en sentido contrario golpeó de refilón el coche delantero, tras haber recibido una advertencia por radio y reducido su velocidad mediante frenado. Ambos trenes sufrieron daños y no hubo heridos graves entre pasajeros o tripulantes.",
+ "causa_directa": "El tren 2K04 chocó contra tierra y rocas arrastradas sobre la vía por un desprendimiento de tierras inducido por lluvias excepcionalmente intensas. El agua de las tierras adyacentes fluyó hacia el corte cerca del portal del túnel y provocó el arrastre sobre la vía.",
+ "causas_sistemicas": "Network Rail no había identificado el emplazamiento como vulnerable a un desprendimiento de tierras inducido por inundaciones. Un desprendimiento similar ocurrido en 1940 y los planos de una estructura de reparación de la pendiente estaban en archivos de Network Rail, pero no disponibles para el equipo de gestión de activos ni para los diseñadores del proyecto de protección de pendientes en curso. Como consecuencia, dicho proyecto no previó drenaje.",
+ "recomendaciones": [
+  "Network Rail: mejorar el drenaje del emplazamiento.",
+  "Network Rail: mejorar la identificación de emplazamientos vulnerables al arrastre.",
+  "Rail Delivery Group, en colaboración con RSSB: revisar cómo el diseño de bogies, equipos montados en bogies o características de infraestructura puede limitar la desviación lateral durante descarrilamientos; compartir resultados con los Comités de Normas pertinentes y difundir requisitos de diseño para futuras normas.",
+  "Siemens, en colaboración con las ROSCOs pertinentes: revisar y mejorar la seguridad física y/o la ubicación del equipo de emergencia transportado en las cabinas de conducción de trenes clase 350 y otras clases Desiro, para minimizar lesiones secundarias durante una colisión.",
+  "Network Rail: mejorar los planes de emergencia revisando y, cuando proceda, mejorando los procesos para contactar rápidamente con servicios de bomberos y rescate y ambulancias, y coordinándose con el servicio local de bomberos y rescate, incluidas inspecciones conjuntas de puertas de acceso.",
+  "Network Rail: elaborar y comprometerse con un plan con plazos definidos para completar el levantamiento de activos de drenaje, incluyendo estudio documental de registros de archivo y actuales e inspecciones sobre el terreno."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-09-16",
+ "titulo_erail": "Infrastructure events, 16-09-16, Watford Tunnel (United Kingdom)",
+ "ubicacion_erail": "Watford Tunnel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

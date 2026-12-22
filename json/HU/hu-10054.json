@@ -1,0 +1,42 @@
+{
+ "id": "hu-10054",
+ "pais": "HU",
+ "erail_id": "HU-10054",
+ "md_es": "md-es/HU/2021/HU-10054_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0459-5",
+ "titulo": "Paso de señal en la estación de Gödöllő: tren 3135 rebasó señal de salida K4 en «¡Detenerse!» sin autorización",
+ "fecha_suceso": "2021-05-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Gödöllő",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Gödöllő, señal de salida K4, desvío n.º 22"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 17 de mayo de 2021, a las 11:16, el tren n.º 3135 pasó sin autorización la señal de salida K4 que indicaba «¡Detenerse!» en la estación de Gödöllő, cruzó el desvío n.º 22 y circuló hasta la estación de Isaszeg. El maquinista partió tras interpretar erróneamente los movimientos involuntarios del agente de circulación exterior como una señal «Llamada», lo que llevó al personal revisor a dar la señal «Listo para la salida». No se produjeron lesiones personales ni se puso en peligro ningún tren.",
+ "causa_directa": "El maquinista partió con el tren sin autorización y en ausencia de una señal que autorizara la continuación de la marcha en la señal de salida.",
+ "causas_sistemicas": "La emisión de señales no funciona para el tren saliente tras un cambio de sentido hasta que se establece la ruta desde la vía correspondiente, por lo que no aparece la imagen de señal «¡Detenerse!» en el puesto de conducción ni se produce frenado forzoso al pasar junto a la señal. La configuración del sistema de emisión de señal requiere que el sentido de circulación y el de alimentación sean opuestos, pero al cambiar el sentido de marcha este último no se invierte automáticamente.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-05-17",
+ "titulo_erail": "Spad, 17-05-21 Gödöllő, Hungary",
+ "ubicacion_erail": "Gödöllő (47.592476, 19.358295), Hungary",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5925365,
+ "lng": 19.3585805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gödöllő",
+ "estacion": "Gödöllő"
+}

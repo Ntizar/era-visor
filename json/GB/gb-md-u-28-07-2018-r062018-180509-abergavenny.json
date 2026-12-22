@@ -1,0 +1,50 @@
+{
+ "id": "gb-md-u-28-07-2018-r062018-180509-abergavenny",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2017/U 28.07.2018 R062018_180509_Abergavenny.md",
+ "modelo": "qwen4-max",
+ "expediente": "06/2018",
+ "titulo": "Pasajeros alcanzados por un cable volador en la estación de Abergavenny (Y Fenni)",
+ "fecha_suceso": "2017-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Abergavenny",
+  "provincia": null,
+  "pk": null,
+  "linea": "Newport–Hereford",
+  "texto": "Paso superior peatonal que conecta el extremo sur de los andenes 1 y 2; tren en dirección norte (hacia Hereford) entrando por la Línea Principal Ascendente, a 22 millas 63 cadenas de la referencia cero en la antigua intersección de Rotherwas, cerca de Hereford"
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales",
+  "Office of Rail and Road (ORR)"
+ ],
+ "resumen": "Aproximadamente a las 18:05 horas del 28 de julio de 2017, mientras el tren 1W96 (17:16 de Cardiff a Holyhead) entraba en dirección norte en la estación de Abergavenny, un cable de suministro eléctrico que colgaba del paso superior peatonal quedó enganchado en una antena GSM-R del techo del vehículo trasero. El tren arrastró el cable, arrancándolo de sus fijaciones restantes hasta que su extremo se desprendió del armario de distribución. Una vez libre, el cable se agitó violentamente y golpeó a un grupo de pasajeros en las escaleras del paso superior, causando lesiones leves a tres de ellos; un miembro del personal en el andén estuvo a punto de ser alcanzado. El cable alimentaba la cabina de señales de Abergavenny y colgaba porque las bridas de nylon que lo fijaban a la bandeja de cables se habían roto. El suceso causó además daños en el cableado y la bandeja del paso superior, en los edificios de la estación, en el tren y en una señal del extremo del andén.",
+ "causa_directa": "El cable de suministro eléctrico se había desprendido de la bandeja de cables del paso superior peatonal al romperse las bridas de nylon que lo fijaban, quedando colgando hasta interferir con el gálibo del tren, que lo enganchó con la antena del techo del vehículo trasero y lo arrancó.",
+ "causas_sistemicas": "El cable no fue inspeccionado periódicamente conforme a lo exigido para las instalaciones eléctricas; el cable colgante no se detectó en las inspecciones del paso superior ni se reportó durante las revisiones rutinarias de seguridad de la estación, incluso cuando ya colgaba por debajo de la parte inferior del paso superior. Como factor subyacente, Network Rail carecía de controles establecidos para la gestión de cables de suministro de baja tensión que cruzan líneas en explotación a través de sus estructuras elevadas, y no estaba clara la responsabilidad de las pruebas e inspecciones periódicas.",
+ "recomendaciones": [
+  "Network Rail: completar la sustitución del alojamiento/bandeja eléctrica existente que transporta cables por el paso superior de Abergavenny y/o redirigir los cables para reducir el riesgo de que queden sin soporte y cuelguen.",
+  "Network Rail, en consulta con los operadores de estaciones: documentar y publicar controles para la gestión de cables que cruzan vías en explotación a través de estructuras superiores en estaciones, cubriendo instalación, inspección y prueba, con métodos aprobados de soporte de cables interiores y exteriores (considerando efectos ambientales en las fijaciones) y periodicidades de inspección y prueba basadas en el riesgo.",
+  "Network Rail, junto con los operadores de estaciones: completar en cada estación la identificación de cables que cruzan sobre el ferrocarril en explotación a través de estructuras superiores con potencial de colgar y ser enganchados por un tren, y documentar claramente la organización responsable de sus pruebas e inspecciones periódicas, incluidas las instalaciones futuras.",
+  "Punto de aprendizaje: las organizaciones responsables de las comprobaciones periódicas de seguridad en estaciones deben instruir al personal para reportar cualquier cable colgante o suspendido sobre la vía en explotación e incluir esa búsqueda en las listas de comprobación.",
+  "Punto de aprendizaje: el personal debe reportar cualquier cable que vea colgando o suspendido sobre la vía en explotación, indicando el cable y su ubicación, a su centro de control o enclavamiento de control y a su responsable (RAIB Urgent Safety Advice 01/2017)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tres pasajeros sufrieron lesiones leves. La RAIB emitió el Consejo de Seguridad Urgente 01/2017 el 17 de agosto de 2017 sobre el aseguramiento de cables de alimentación aéreos en y alrededor de las estaciones. Tras la revisión de Wales Route, la ORR pidió al resto de rutas de Network Rail información sobre sus acciones; se identificó un caso similar en el paso superior de la estación de Helsby, en obras de renovación.",
+ "fecha": "2017-07-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8171063,
+ "lng": -3.0089734,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Abergavenny",
+ "estacion": "Abergavenny"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "cz-10229",
+ "pais": "CZ",
+ "erail_id": "CZ-10229",
+ "md_es": "md-es/CZ/2022/CZ-10229 - 230626_final_report_Kolin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1681/2022/DI",
+ "titulo": "Daño en la salud de un empleado del gestor de infraestructura por descarga eléctrica durante reparación de catenaria en Kolín",
+ "fecha_suceso": "2022-05-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "348,152",
+  "linea": null,
+  "texto": "Vía férrea categoría estatal, estación de ferrocarril de Kolín, 1.º ámbito de la estación de viajeros, vía de estación n.º 101a, campo de enclavamientos de separación mecánica/eléctrico ÚO 441"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "Un empleado del gestor de infraestructura Správa železnic sufrió daños en la salud por una descarga eléctrica mientras reparaba el hilo de contacto dañado de la catenaria en la vía de estación n.º 101a de la estación de Kolín. La causa fue la circulación del tren regional Os 5005 con el pantógrafo levantado sobre el separador de tramos n.º 54, lo que conectó el tramo de catenaria bajo tensión con el tramo desenergizado donde se estaban realizando los trabajos. La situación se agravó por una cadena de anomalías en la comunicación entre el jefe de trabajos, el electrodespachante y el despachante de línea, así como por una incorrecta puesta a tierra de la catenaria.",
+ "causa_directa": "La circulación del tren Os 5005 con el colector de corriente levantado sobre el separador de tramos n.º 54 conectó el tramo de catenaria bajo tensión con el tramo desenergizado donde se realizaban trabajos, sumado a la incorrecta puesta a tierra de la catenaria en el lugar de los trabajos.",
+ "causas_sistemicas": "El sistema de seguridad del gestor de infraestructura contenido en las normas internas SŽDC E6 y SŽDC E10 no estaba actualizado ni armonizado con el estado real en el momento de la incidencia. El despachante de línea 114 no utilizaba los medios de recordatorio pertinentes.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Autoridad Nacional de Seguridad): adoptar medidas para garantizar en Správa železnic, mediante la modificación del reglamento interno SŽDC E6 Reglamento para la actividad de los electrodespachantes o de otros reglamentos internos relacionados, la orientación de la estructura de las instrucciones dadas por el electrodespachante independiente (orden de despacho), así como las instrucciones relativas a las condiciones para la circulación de vehículos ferroviarios de tracción eléctrica y otras medidas de tráfico necesarias, mediante su definición precisa y la determinación marco del contenido del mensaje, o bien la determinación de una estructura fija del contenido del mensaje (redacción obligatoria)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2022-05-19",
+ "titulo_erail": "Electric shock, 19/5/2022, Kolín station (Czech Republic)",
+ "ubicacion_erail": "Kolín station, station track No. 101a, km 348,152",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

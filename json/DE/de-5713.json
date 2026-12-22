@@ -1,0 +1,43 @@
+{
+ "id": "de-5713",
+ "pais": "DE",
+ "erail_id": "DE-5713",
+ "md_es": "md-es/DE/2018/DE-5713.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-05/004-3323",
+ "titulo": "Colisión entre tren regional DPN-G 24796 y camión en el paso a nivel de Großen-Buseck, línea Gießen-Fulda",
+ "fecha_suceso": "2018-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Großen-Buseck",
+  "provincia": null,
+  "pk": "11,138",
+  "linea": "Gießen - Fulda (línea 3700)",
+  "texto": "Paso a nivel protegido técnicamente (BÜSA) en Großen-Buseck, pk 11,138"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "HLB Hessenbahn GmbH"
+ ],
+ "resumen": "El 22 de mayo de 2018, el tren diésel regional DPN-G 24796 (recorrido Grünberg–Gießen) colisionó con un camión en el paso a nivel protegido de Großen-Buseck, pk 11,138 de la línea Gießen-Fulda. El camión se había detenido en el paso a nivel debido a un atasco del tráfico vial, impidiendo que la barrera descendiera por completo, lo que provocó una avería en la instalación de seguridad BÜSA. El tren impactó al camión a unos 97 km/h, resultando tres heridos graves y 17 leves.",
+ "causa_directa": "Conducta imprudente del conductor del camión, que accedió al paso a nivel sin asegurarse de que pudiera quedar completamente despejado, deteniéndose sobre la vía debido a un atasco del tráfico vial conforme al § 19 apartado 3 StVO.",
+ "causas_sistemicas": "Intenso tráfico de suministro hacia el polígono industrial que genera retención de tráfico en dirección al paso a nivel. Deficiencias detectadas en el entorno del paso a nivel en revisiones previas del tráfico que no se implementaron con la urgencia debida.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2018-05-25",
+ "titulo_erail": "Level crossing accident, 22-05-18, Reiskirchen â€“ Großen Buseck (Germany)",
+ "ubicacion_erail": "Reiskirchen â€“ Großen Buseck",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6057707,
+ "lng": 8.7830888,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Großen-Buseck",
+ "estacion": "Großen-Buseck"
+}

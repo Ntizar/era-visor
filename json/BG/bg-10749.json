@@ -1,0 +1,46 @@
+{
+ "id": "bg-10749",
+ "pais": "BG",
+ "erail_id": "BG-10749",
+ "md_es": "md-es/BG/2025/bg-10749 - final report_ nib bg_91520044060-9 (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora n.º 91520044060-9 que remolcaba el tren rápido n.º 8650 entre Stara Zagora y Kaloyanovets",
+ "fecha_suceso": "2025-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones de Stara Zagora y Kaloyanovets"
+ },
+ "entidades": [
+  "BDZ-Passenger Transport EOOD",
+  "SE NRIC"
+ ],
+ "resumen": "El 1 de julio de 2025 se produjo un incendio en la locomotora n.º 91520044060-9 que remolcaba el tren rápido n.º 8650 entre las estaciones de Stara Zagora y Kaloyanovets. El incendio fue provocado por el movimiento prolongado de la locomotora en modo frenado con el freno directo aplicado, lo que generó virutas calientes de las pastillas de freno que cayeron sobre la carcasa del ventilador horizontal bajo el bastidor e incendiaron partículas de polvo oleoso acumuladas. El tráfico se restableció a las 17:28 h del mismo día. La locomotora fue trasladada al Depósito de Locomotoras de Plovdiv para su inspección.",
+ "causa_directa": "Movimiento prolongado de la locomotora en modo frenado con el freno directo aplicado, lo que provocó la separación de virutas calientes de las pastillas de freno que cayeron sobre la carcasa del ventilador horizontal situado bajo el bastidor, donde encendieron partículas de polvo oleoso acumuladas.",
+ "causas_sistemicas": "La normativa RTOSART (art. 289) excluye la masa en servicio y la masa de frenado de las locomotoras del cálculo de la masa bruta y disponible del tren, lo que reduce el porcentaje real de frenado. Las locomotoras de las series 43, 44 y 45 de BDZ PP EOOD sin revisión general presentan frecuentemente un estado técnico que genera riesgo de incendios. Entre 2009 y 2025 se investigaron 17 accidentes similares de incendio en locomotoras eléctricas de esas series.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ-Passenger Transport EOOD deben dar a conocer al personal interesado el contenido del informe.",
+  "Recomendación 2: SE NRIC debe realizar cambios en RTOSART, parte quinta, art. 289, apdo. 2 y 3, relativos a la dotación de trenes con masa frenante y la inclusión de la masa de servicio y masa frenante de las locomotoras.",
+  "Recomendación 3: BDZ PP EOOD debe mantener conversaciones con los maquinistas para operar los trenes de forma competente y correcta en modo frenado, evitando la sobrecarga térmica de las unidades de fricción.",
+  "Recomendación 4: BDZ PP EOOD debe restablecer el freno electrodinámico de las locomotoras de las series 44 y 45 para reducir el uso de los frenos de fricción.",
+  "Recomendación 5: BDZ PP EOOD debe adaptar el material motor con pastillas de freno de composite o sinterizadas para evitar chispas y reducir emisiones nocivas y ruido.",
+  "Recomendación 6: BDZ PP EOOD debe instalar los cables de alimentación de los ventiladores de los motores bajo bastidor en tubos metálicos corrugados.",
+  "Recomendación 7: BDZ PP EOOD debe limpiar periódicamente los depósitos situados bajo el transformador de tracción y el cuerpo de la locomotora durante las reparaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-07-01",
+ "titulo_erail": "Fire in locomotive № 91520044060-9, serviced fast train № 8650 between the stations Stara Zagora – Kaloyanovets",
+ "ubicacion_erail": "Interstation",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

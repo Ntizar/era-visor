@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-27-07-2017-zz-novosedly",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 27.07.2017 ZZ Novosedly.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2579/2017/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 68253 en la vía de estación n.º 3 de la estación ferroviaria Novosedly",
+ "fecha_suceso": "2017-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Novosedly",
+  "provincia": null,
+  "pk": "117,280",
+  "linea": "Břeclav – Znojmo",
+  "texto": "Estación ferroviaria Novosedly, vía de estación n.º 3, pk 117,280, línea de categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a.s."
+ ],
+ "resumen": "El 27 de julio de 2017 a las 17:31 h, el tren de mercancías Pn 68253 descarriló en la vía de estación n.º 3 de la estación ferroviaria Novosedly, en la línea regional Břeclav – Znojmo, en el pk 117,280. El descarrilamiento se produjo al circular por una vía en estado técnico deficiente, con traviesas de madera con podredumbre interna y sujeción deteriorada de los elementos de fijación, lo que provocó la superación de las desviaciones operativas límite del ancho de vía tras la carga del tren. Además,存在 un problema persistente de valores negativos del peralte (elevamiento) en la zona, agravado por un método de medición inadecuado con el vehículo Krab. El daño total ascendió a 159 827 Kč.",
+ "causa_directa": "La circulación del tren por una vía en estado técnico deficiente, cuando tras la carga de la vía se produjo la superación de las desviaciones operativas límite del ancho de vía.",
+ "causas_sistemicas": "Estado técnico deficiente de las traviesas de madera (podredumbre interna) con deterioro de la sujeción de los elementos de fijación; detección repetida fallida del problema del parámetro de elevamiento a valores negativos debido al método de medición y evaluación inadecuado; no adopción de medidas para garantizar la explotación segura de la vía; no introducción de los datos de entrada necesarios en el vehículo de medición Krab antes de la medición, impidiendo obtener los valores reales del peralte total de la vía.",
+ "recomendaciones": [
+  "A la Oficina de Ferrocarriles (Organismo Ferroviario): garantizar que las mediciones de los valores del perfil longitudinal total de la vía sean sin distorsión y siempre unívocas, de modo que sea posible evaluar correctamente la magnitud del peralte y adoptar las medidas oportunas para la prevención de sucesos ferroviarios.",
+  "A la Oficina de Ferrocarriles (Organismo Ferroviario): garantizar que los gestores de vía establezcan, a más tardar a mediados de 2019, los procedimientos de evaluación de las salidas de las mediciones y los procedimientos de trabajo para todos los empleados afectados, y capaciten de forma demostrable a los empleados que trabajan con las salidas del vagón de medición Krab."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8257513,
+ "lng": 16.4941882,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Novosedly",
+ "estacion": "Novosedly"
+}

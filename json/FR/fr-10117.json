@@ -1,0 +1,44 @@
+{
+ "id": "fr-10117",
+ "pais": "FR",
+ "erail_id": "FR-10117",
+ "md_es": "md-es/FR/2021/FR-10117 - Rapport_BEATT_2021_07 - Saint-Hilaire-au-Temple.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEA-TT-2021-07",
+ "titulo": "Descarrilamiento de un tren de transporte de cereales por rotura múltiple de raíl en Saint-Hilaire-au-Temple (Marne)",
+ "fecha_suceso": "2021-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Saint-Hilaire-au-Temple",
+  "provincia": "Marne (51)",
+  "pk": null,
+  "linea": "Châlons-en-Champagne–Reims",
+  "texto": "Poco antes de un puente ferroviario que permite el paso bajo la LGV Este-Europea, entre Châlons-en-Champagne y Reims, lado bajo de una curva"
+ },
+ "entidades": [
+  "Fret SNCF",
+  "SNCF Réseau"
+ ],
+ "resumen": "El 26 de agosto de 2021 a las 22:04, el tren de mercancías n.º 71 646 de Fret SNCF, con 20 vagones de transporte de cereales, descarriló en Saint-Hilaire-au-Temple circulando de Châlons-en-Champagne a Tergnier. La causa fue una rotura múltiple de raíl con fisuración longitudinal vertical de la cabeza (defecto 213) preexistente desde hacía varios años. La locomotora y los 7 últimos vagones permanecieron sobre los raíles, mientras 13 vagones se volcaron y dos impactaron contra el muro de apoyo del puente de la LGV Este-Europea. El maquinista resultó herido y conmocionado, la catenaria cayó al suelo y la vía quedó destruida en 150 m. El tráfico entre Châlons-en-Champagne y Reims se suspendió durante 35 días.",
+ "causa_directa": "Rotura múltiple de raíl bajo el tren, en el lado bajo de la curva, debida a una fisuración longitudinal vertical de la cabeza (codificada 213) preexistente desde hacía varios años en un raíl de reutilización de perfil bajo y fabricación antigua (1955).",
+ "causas_sistemicas": "Las condiciones de explotación del tramo (velocidad y carga) se intensificaron aumentando las solicitaciones dinámicas sobre los raíles. La política de vigilancia de raíles no permitió detectar a tiempo el defecto de fisuración longitudinal vertical ni intervenir correctamente. La parada brusca del tren se produjo por el encastramiento de dos vagones contra un estribo del puente de la LGV Este-Europea.",
+ "recomendaciones": [
+  "Fiabilizar los datos del patrimonio de raíles respecto al estado real de los raíles de reutilización y reexaminar las prescripciones de troquelado y renovación de raíles reutilizados, para garantizar la erradicación progresiva de los raíles más antiguos o su buen estado de funcionamiento.",
+  "Adaptar las modalidades de vigilancia del estado real de los raíles para tratar los riesgos ligados a la obsolescencia de raíles antiguos y muy especialmente los defectos de fisuración longitudinal vertical de la cabeza.",
+  "Mejorar la detección de los defectos de fisuración longitudinal vertical por los vehículos pesados de auscultación de raíles mediante nuevos medios técnicos y el cruce útil de las bases de datos de descripción del patrimonio de raíles.",
+  "Verificar que los agentes encargados de las rondas de raíles hayan adquirido las competencias necesarias, estén bien formados y dispongan de soportes prácticos adaptados.",
+  "Revisar la ficha UIC 777-2 para mejorar el tratamiento del riesgo para las circulaciones ferroviarias que impacten un obstáculo franco constituido por una obra de arte."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-08-26",
+ "titulo_erail": "Train derailment, 26/8/2021, Saint-Hilaire-au-Temple",
+ "ubicacion_erail": "Saint-Hilaire-au-Temple",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

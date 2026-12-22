@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-final-report-velke-pavlovice-050312",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/Final_report_Velke_Pavlovice-050312.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-875/2012/DI",
+ "titulo": "Colisión del tren Os 14506 con un camión en el paso a nivel P 7140 y posterior descarrilamiento entre Kobylí na Moravě y Velké Pavlovice",
+ "fecha_suceso": "2012-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "4,740",
+  "linea": "Kobylí na Moravě – Velké Pavlovice",
+  "texto": "Paso a nivel activo P 7140 equipado con semáforos, pk 4,740, entre las estaciones Kobylí na Moravě y Velké Pavlovice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 14506, que circulaba desde Hodonín hacia Zaječí, colisionó el 5 de marzo de 2012 a las 7:41 con un camión Iveco en el paso a nivel P 7140, pk 4,740, entre las estaciones Kobylí na Moravě y Velké Pavlovice. El conductor del camión no respetó la señal luminosa y sonora de advertencia del paso a nivel y entró en el mismo cuando se aproximaba el tren. Como consecuencia de la colisión, el camión fue proyectado fuera de la vía y destruyó el señalizador «B», y el material rodante del tren descarriló a la derecha. Hubo 6 heridos (el maquinista y 5 pasajeros) y daños por un total de 1.068.347 CZK.",
+ "causa_directa": "Entrada no autorizada de un camión en el paso a nivel en el momento en que se aproximaba un tren y se emitía tanto una alerta sonora como una alerta luminosa mediante dos luces rojas intermitentes alternas de la señal del dispositivo de enclavamiento del paso a nivel.",
+ "causas_sistemicas": "La mayoría de las colisiones en pasos a nivel con peores consecuencias se producen en pasos a nivel protegidos con señalización luminosa sin barreras. Las barreras constituyen un obstáculo visual evidente para el conductor de un vehículo por carretera y reducen significativamente el número de accidentes y víctimas.",
+ "recomendaciones": [
+  "Dirigida al gestor de infraestructura Správa železniční dopravní cesty, s.o.: aumentar el nivel de protección de los pasos a nivel equipados con semáforos de modo que, en las reconstrucciones y modernizaciones de líneas y pasos a nivel, solo se proyecte e instale dispositivos de enclavamiento luminoso complementados con barreras.",
+  "Dirigida a la Autoridad Ferroviaria checa (NSA): adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también en los demás gestores de las vías férreas regionales de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

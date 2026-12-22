@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk1511-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2016/DK1511~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Ciclista atropellado por un tren en el paso a nivel 173 de Kvissel, Dinamarca",
+ "fecha_suceso": "2016-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kvissel",
+  "provincia": null,
+  "pk": "327,1",
+  "linea": "Frederikshavn–Kvissel",
+  "texto": "Paso a nivel 173, Mariendalsvej en Kvissel, entre Frederikshavn y Kvissel"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un ciclista de edad avanzada fue atropellado y fallecido por el tren L 58 de DSB procedente de Frederikshavn en el paso a nivel 173 de Kvissel. El ciclista evadió la barrera del paso a nivel, que estaba bajada con luces rojas encendidas, y salió por delante del tren que se aproximaba a unos 108 km/h. El maquinista activó los frenos cuando el tren estaba a unos 50 metros del paso a nivel, pero no pudo evitar el atropello. El sistema del paso a nivel funcionaba correctamente según las pruebas realizadas.",
+ "causa_directa": "El ciclista evadió la barrera del paso a nivel y salió por delante del tren que se aproximaba, pese a que el sistema de señalización del paso a nivel indicaba que estaba asegurado y funcionaba sin fallos.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar investigaciones adicionales al no encontrar motivos que conduzcan a recomendaciones preventivas ni circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "fecha": "2016-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 57.4720123,
+ "lng": 10.4124483,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kvissel",
+ "estacion": "Kvissel"
+}

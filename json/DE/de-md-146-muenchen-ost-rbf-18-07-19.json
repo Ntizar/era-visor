@@ -1,0 +1,39 @@
+{
+ "id": "de-md-146-muenchen-ost-rbf-18-07-19",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2019/146_Muenchen_Ost_Rbf_18-07-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-07/003-3323",
+ "titulo": "Colisión de trenes de mercancías en la aguja 307 de la estación München Ost Rbf (Alemania)",
+ "fecha_suceso": "2019-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "München Ost Rbf",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal Múnich-Trudering – Múnich Ost Rbf (VzG 5611)",
+  "texto": "aguja 307, vía 9, lado este, inmediaciones del puesto de mando (Stw) 6"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Lokomotion GmbH",
+  "DB Cargo AG"
+ ],
+ "resumen": "El 18 de julio de 2019 a las 00:34 h, el tren de mercancías GA 47120 (DB Cargo AG), en trayecto Györ–Ingolstadt Nord, colisionó en la aguja 307 de la estación München Ost Rbf con la locomotora del tren detenido DGS 43133 (Lokomotion GmbH), que sobresalía del perfil libre en la vía 9. El guardagujas del Stw 6 estableció la ruta para el tren entrante sin comprobar visualmente que la vía estaba ocupada más allá del dispositivo de protección de flanco. El maquinista del GA 47120 detectó la locomotora sobresaliente e inició una frenada de emergencia, pero no pudo evitar la colisión. Los daños materiales ascendieron a unos 140.000 euros.",
+ "causa_directa": "Error de trabajo del guardagujas (Ww): no comprobó la ruta por inspección visual antes de autorizar la circulación del tren GA 47120, y puso la señal de entrada en posición de vía libre pese a que una locomotora sobresalía del espacio de protección de flanco en la vía destino.",
+ "causas_sistemicas": "La tecnología de enclavamiento mecánico instalada en el Bf München Ost Rbf no disponía de instalación de liberación de vía que impidiera técnicamente la apertura de rutas sobre tramos ocupados, por lo que dependía exclusivamente del procedimiento de comprobación visual prescrito en la Ril 408.0231.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-07-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

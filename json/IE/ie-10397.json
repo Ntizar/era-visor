@@ -1,0 +1,49 @@
+{
+ "id": "ie-10397",
+ "pais": "IE",
+ "erail_id": "IE-10397",
+ "md_es": "md-es/IE/2021/IE-10397 - 211207 Clontarf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-R001",
+ "titulo": "Doble SPAD en la Estación de Clontarf Road, Dublín, 7 de diciembre de 2021",
+ "fecha_suceso": "2021-12-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Clontarf Road",
+  "provincia": "Dublín",
+  "pk": null,
+  "linea": "DART (Malahide–Bray)",
+  "texto": "Vía Ascendente de la Estación de Clontarf Road, señales DN287 y DN295; casi colisión con el Tren E120 detenido en la Rampa de Tripulación del Depósito de Fairview"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "IÉ-RU (Empresa Ferroviaria de Iarnród Éireann)",
+  "IÉ-IM (Gestor de Infraestructura de Iarnród Éireann)"
+ ],
+ "resumen": "El 7 de diciembre de 2021, el Tren DART E240 (Howth–Bray) pasó las señales DN287 y DN295 en peligro sin autorización (doble SPAD) en la Estación de Clontarf Road. El tren circulaba a 79 km/h cuando la velocidad permitida se reducía a 30 km/h, activándose el freno penalizador ATP sobre un riel degradado por la Tormenta Barra, lo que provocó patinaje de ruedas y una pérdida severa de capacidad de frenado. El tren se detuvo justo antes de la Rampa de Tripulación de Fairview, donde el Tren E120 estaba realizando un cambio de conductor, evitando así una colisión trasera. El conductor del E240 alertó al Jefe de Circulación Central del riesgo de colisión.",
+ "causa_directa": "El Conductor E240 tenía una dependencia excesiva del sistema ATP para controlar la velocidad del tren, no aplicó las técnicas de conducción correctas ante la reducción brusca de velocidad (de 75 a 30 km/h) y las condiciones de baja adherencia rueda-riel causadas por la Tormenta Barra, pasando las señales DN287 y DN295 en peligro.",
+ "causas_sistemicas": "El sistema de gestión de competencias para conductores no identificó la dependencia excesiva del ATP (SF-01). Los riesgos asociados con 'conducir hacia los circuitos de vía' no fueron plenamente apreciados y las recomendaciones internas de seguridad de 2017 derivadas de un SPAD anterior permanecieron abiertas sin urgencia de cierre (SF-02).",
+ "recomendaciones": [
+  "Recomendación 2023001-01: El Responsable de Salud y Seguridad de IÉ-RU debe organizar el desarrollo y emisión de un documento de orientación para conductores sobre comprensión del equipo ATP y técnica de conducción requerida, con nuevos materiales de formación, seguimiento y evaluación.",
+  "Recomendación 2023001-02: El Responsable de Salud y Seguridad de IÉ-RU debe organizar una sesión informativa para los DTE sobre análisis de tendencias de conducción mediante el uso del OTDR.",
+  "Recomendación 2023001-03: El CME de IÉ-RU debe actualizar los OTDR de la flota EMU serie 8500 a la versión más reciente para garantizar que se registren señales digitales en aplicaciones de frenado penal por ATP.",
+  "Recomendación 2023001-04: El CME de IÉ-RU debe considerar la instalación retroactiva de un Sistema de Diagnóstico Remoto en todas las flotas de EMU para notificar inmediatamente a los DTE de las aplicaciones de frenado penal por ATP."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-07",
+ "titulo_erail": "Operational event, 7/12/2021, Clontarf",
+ "ubicacion_erail": "Clontarf",
+ "n_recomendaciones_erail": 12,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3628154,
+ "lng": -6.2276058,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Clontarf Road",
+ "estacion": "Clontarf Road"
+}

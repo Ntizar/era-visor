@@ -1,0 +1,43 @@
+{
+ "id": "cz-6183",
+ "pais": "CZ",
+ "erail_id": "CZ-6183",
+ "md_es": "md-es/CZ/2020/CZ-6183 - 220207_Final_report_Praha_Masarykovo_ n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-405/2020/DI",
+ "titulo": "Circulación no autorizada de una maniobra más allá de la señal Se2 y entrada en la vía del tren Os 8617 en Praha Masarykovo nádraží",
+ "fecha_suceso": "2020-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Praha Masarykovo nádraží",
+  "provincia": null,
+  "pk": "409,428",
+  "linea": "Praha-Libeň – Praha Masarykovo nádraží",
+  "texto": "Señal de maniobras Se2 en el km 409,428, estación de ferrocarril Praha Masarykovo nádraží"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de febrero de 2020 a las 22:31 h, un elemento de maniobras (HDV 854 010-6) superó de forma no autorizada la señal de maniobras Se2 en posición de prohibición de circulación en la estación de Praha Masarykovo nádraží, entrando en la vía establecida para el tren regional de pasajeros Os 8617. El desvío n.º 8 cambió de posición al pasar el elemento de maniobras, generando una situación de riesgo. El maquinista del tren Os 8617 detectó la anomalía y evitó una colisión. No hubo heridos ni daños materiales.",
+ "causa_directa": "No respeto de la señal «Prohibido el paso de maniobras» de la señal de maniobras Se2 de la estación de ferrocarril Praha Masarykovo nádraží por parte del maquinista del elemento de maniobras.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del transportista y del gestor de la infraestructura para la realización de maniobras por parte del maquinista, que no siguió las señales dadas por el gestor de la infraestructura. Se detectaron además múltiples infracciones reglamentarias por parte tanto del transportista ČD como del gestor de la vía SŽ durante la maniobra.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad dado que ya se habían emitido repetidamente en el pasado basándose en excepciones anteriores con hallazgos similares (Kolín, Česká Lípa, Mělník). El transportista ČD adoptó medidas internas para debatir la causa y responsabilidad en una reunión ampliada de dirección de OCP Střed con plazo hasta el 31/05/2020.",
+ "fecha": "2020-02-04",
+ "titulo_erail": "Spad, 04-02-20, Praha Masarykovo nádraží (Czech Republic)",
+ "ubicacion_erail": "Praha Masarykovo nádraží station, the shunting signal device Se2, km 409,428.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0876843,
+ "lng": 14.4342025,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha Masarykovo nádraží",
+ "estacion": "Praha Masarykovo nádraží"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "lv-625",
+ "pais": "LV",
+ "erail_id": "LV-625",
+ "md_es": "md-es/LV/2008/Ventspils_p_20.12.2008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "TNGIIB N.º 1/2009",
+ "titulo": "Colisión de dos trenes de mercancías en la estación de Ventspils-II (Letonia)",
+ "fecha_suceso": "2008-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ventspils-II",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Haz de la estación de Ventspils-II, vía n.º 2, entrando desde el lado de la estación de Elkskenes"
+ },
+ "entidades": [
+  "Latvijas dzelzceļš",
+  "SIA „LDz Cargo”"
+ ],
+ "resumen": "El 20 de diciembre de 2008 a las 9:29 h, el tren de mercancías n.º 2445 (locomotora 2TE10M-3453 y 59 vagones cargados) entró en la vía n.º 2 de Ventspils-II, que estaba ocupada por el tren detenido n.º 1703 (61 vagones cargados), colisionando con el último vagón de dicho tren. La colisión provocó la muerte de los dos miembros de la tripulación del tren n.º 2445 y un incendio que dañó gravemente ambos trenes. Se incendiaron la locomotora del tren n.º 2445, sus dos primeros vagones, ocho vagones del tren n.º 1703 con combustible y seis vagones estacionados en la vía n.º 3.",
+ "causa_directa": "El maquinista del tren n.º 2445 no respetó la parada ante el semáforo de entrada a la estación de Ventspils-II, penetrando en una vía ocupada por el tren detenido n.º 1703.",
+ "causas_sistemicas": "La despachadora de trenes del sector Ventspils–Jelgava no disponía de información completa sobre la ocupación de las vías; la jefa de estación de Ventspils-II trabajaba de forma autónoma solo desde hacía siete turnos y carecía de experiencia para actuar en situaciones no estándar; falta de coordinación entre la jefa de estación de Naftas-Austrumu parka y otros empleados; el sector Ventspils-Tukums-II no está equipado con dispositivos de señalización automática continua en campo (codificación de circuitos de vía); la orden n.º DK-3/46 sobre control mutuo e información entre maquinistas, jefes de estación y despachadores había quedado obsoleta.",
+ "recomendaciones": [
+  "Recomendación 2009-1: Al gestor de infraestructura Latvijas dzelzceļš – estudiar la posibilidad de dotar la infraestructura de las líneas principales con dispositivos automáticos de señalización de locomotoras en campo (codificación de circuitos de vía).",
+  "Recomendación 2009-2: A los transportistas – estudiar la posibilidad de equipar las locomotoras con dispositivos de control de vigilancia del maquinista que permitan controlar continuamente la aptitud del maquinista y detener el tren si no se reduce la velocidad al acercarse a un semáforo con señal de parada.",
+  "Recomendación 2009-3: Que SIA „LDZ Cargo” y otros transportistas realicen una auditoría del sistema de supervisión interna de seguridad del tráfico, prestando especial atención al cumplimiento del reglamento de comunicación mutua entre maquinistas y ayudantes.",
+  "Recomendación 2009-4: Al gestor de infraestructura Latvijas dzelzceļš – actualizar el procedimiento de transmisión por radio de información al maquinista sobre retenciones o paradas no previstas, y revisar la Orden n.º DK-3/46 de 4 de febrero de 2002."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-12-20",
+ "titulo_erail": "Trains collision, 20/12/2008, Station: Ventspils (Latvia)",
+ "ubicacion_erail": "Station: Ventspils",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 57.3843461,
+ "lng": 21.6699824,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ventspils II",
+ "estacion": "Ventspils II"
+}

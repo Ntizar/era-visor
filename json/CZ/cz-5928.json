@@ -1,0 +1,45 @@
+{
+ "id": "cz-5928",
+ "pais": "CZ",
+ "erail_id": "CZ-5928",
+ "md_es": "md-es/CZ/2019/CZ-5928_Ceske_Budejovice_190223.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-715/2019/DI",
+ "titulo": "Colisión de dos locomotoras durante maniobras en la estación ferroviaria de České Budějovice",
+ "fecha_suceso": "2019-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "České Budějovice",
+  "provincia": null,
+  "pk": "213,331",
+  "linea": "České Velenice frontera estatal – České Budějovice",
+  "texto": "Ámbito de la estación de viajeros, vía de estación n.º 1"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 23 de febrero de 2019 a las 5:42 h, durante maniobras en la estación de České Budějovice, dos locomotoras (serie 362 y serie 242) colisionaron debido al fallo del sistema de frenos de la locomotora 91 54 7 362 055-6. El fallo fue causado por juntas de goma incorrectas instaladas en los pistones de los cilindros de freno, que endurecidas por la helada (-10 °C) y combinadas con desgaste-cavitación provocaron una fuga esencial de aire comprimido. El maquinista no realizó correctamente la prueba de frenos antes de la salida, lo que constituye un factor contribuyente. Se registró 1 herido y daños por 6 906 387 Kč.",
+ "causa_directa": "Fallo del sistema de frenos del vehículo ferroviario de tracción 91 54 7 362 055-6 causado por un defecto técnico (fuga de aire) de sus unidades de frenos, originado por juntas de goma incorrectas en los pistones de los cilindros de freno que, endurecidas por la helada y combinadas con desgaste-cavitación, provocaron la fuga esencial de aire comprimido.",
+ "causas_sistemicas": "Instalación de juntas de goma incorrectas en los pistones de los cilindros de freno; incumplimiento del procedimiento tecnológico por el maquinista al no comprobar el correcto funcionamiento del sistema de frenos antes de la salida; tras un suceso similar anterior (28.12.2018) con el mismo HDV, el transportista ČD no realizó la inspección técnica obligatoria según el § 64 apartado 3 del decreto n.º 173/1995 Sb. y admitió el vehículo al servicio regular sin verificación adecuada.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Oficina Ferroviaria): adoptar medida propia encaminada a la realización de controles sobre la posible instalación de juntas de goma incorrectas en los pistones de los cilindros de freno de las unidades de frenos de los vehículos ferroviarios de tracción, especialmente de las series 362, 363, 162 y 163, en todos los transportistas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-23",
+ "titulo_erail": "Trains collision, 23-02-19, Ceské Budejovice station (Czech Republic)",
+ "ubicacion_erail": "Ceské Budejovice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9744387,
+ "lng": 14.4886059,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "České Budějovice",
+ "estacion": "České Budějovice"
+}

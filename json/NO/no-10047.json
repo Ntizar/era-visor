@@ -1,0 +1,43 @@
+{
+ "id": "no-10047",
+ "pais": "NO",
+ "erail_id": "NO-10047",
+ "md_es": "md-es/NO/2021/NO-10047 - 2022-06 Rosenholm.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022/06",
+ "titulo": "Accidente ferroviario grave en la parada de Rosenholm en la línea Østfoldbanen por rotura del cable portador de la catenaria",
+ "fecha_suceso": "2021-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Rosenholm",
+  "provincia": null,
+  "pk": "11,85–11,95",
+  "linea": "Østfoldbanen",
+  "texto": "Pk 11,85–11,95, unos 450 m al sur de la parada de Rosenholm, línea Østfoldbanen"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Vygruppen AS"
+ ],
+ "resumen": "El 14 de abril de 2021 se rompió el cable portador de la catenaria al sur de la parada de Rosenholm en la línea Østfoldbanen. El cable energizado a 15 000 V entró en contacto con la vía provocando un cortocircuito e incendio en la vegetación. Un tren de pasajeros procedente de Oslo perdió la alimentación y, al pasar por la subestación de Holmlia, el primer pantógrafo provocó un nuevo cortocircuito que quemó la catenaria y el segundo pantógrafo la derribó hasta que el tren se detuvo en Rosenholm. Componentes de la catenaria rompieron ventanas del tren y dos pasajeros sufrieron cortes superficiales. Los bomberos apagaron el incendio y ayudaron a poner a tierra la catenaria para permitir la evacuación.",
+ "causa_directa": "La Comisión no ha podido concluir sobre ninguna causa clara de la rotura del cable portador. Se evaluaron diferentes tipos de esfuerzos mecánicos, resistencia y condiciones externas, pero no se encontraron indicios concluyentes.",
+ "causas_sistemicas": "Una protección en la casa de maniobras de Ski permitió repetidas tentativas de reconexión manual hacia una zona en cortocircuito. Las herramientas de los operadores de energía eléctrica de Bane NOR no son lo suficientemente precisas para identificar rápidamente la ubicación exacta de una avería. La falta de mediciones continuas y registro de corriente y tensión en este tramo impide descubrir fallos transitorios a posteriori.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Comisión de Investigación de Accidentes de Noruega (SHK) no emite recomendaciones de seguridad adicionales tras el accidente. Bane NOR ya había adoptado medidas como sustituir cables portadores de cobre por bronce y tender nueva catenaria en el tramo.",
+ "fecha": "2021-04-14",
+ "titulo_erail": "Other - 14-04-21, Rosenholm Station, Norway",
+ "ubicacion_erail": "Rosenholm Stop, Østfold Line",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.8239968,
+ "lng": 10.7979074,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rosenholm",
+ "estacion": "Rosenholm"
+}

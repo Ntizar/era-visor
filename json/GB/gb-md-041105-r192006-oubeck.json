@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-041105-r192006-oubeck",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2005/041105_R192006_Oubeck.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2006",
+ "titulo": "Descarrilamiento de tren de pasajeros por deslave en Oubeck North, cerca de Lancaster, 4 de noviembre de 2005",
+ "fecha_suceso": "2005-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oubeck North",
+  "provincia": null,
+  "pk": "18 millas 320 yardas",
+  "linea": "West Coast Main Line (Línea Principal de la Costa Oeste), tramo Preston-Lancaster",
+  "texto": "Vía principal de bajada, corte de 6 m de altura justo al norte de Oubeck, aproximadamente 3 km al sur de Lancaster"
+ },
+ "entidades": [
+  "Network Rail",
+  "TransPennine Express",
+  "Alstom",
+  "Angel Trains Ltd"
+ ],
+ "resumen": "El tren de pasajeros 1C62, una DMU Clase 175 de TransPennine Express que circulaba a 92 mph con 141 pasajeros, impactó contra material de un deslave en un corte en Oubeck North y descarriló. El conjunto de ruedas trasero del bogie delantero descarriló hacia el espacio libre de las vías. El tren recorrió 1430 m adicionales antes de detenerse en posición vertical. Dos topes laterales de enganche se desprendieron y provocaron daños en el chasis, incluida la perforación del depósito de combustible. Se produjeron dieciocho fracturas de riel y daños extensos en los sistemas de fijación de la vía, bloqueando ambas vías hasta el 7 de noviembre.",
+ "causa_directa": "El tren impactó contra material depositado en la vía como resultado del deslave en el corte. La pendiente del corte falló debido al volumen de agua que fluía a través de un drenaje de campo hacia el cuerpo de la pendiente, probablemente mayor de lo habitual por el período húmedo precedente y las lluvias excesivas del día anterior.",
+ "causas_sistemicas": "El drenaje de campo estaba oculto a la vista. Factores contribuyentes: grado de dependencia de normas distintas a NR/SP/CIV/065 en la gestión del riesgo de cortes; viabilidad de ejecutar todas las inspecciones especificadas dada la inaccesibilidad de la pendiente sin incluir limitaciones en la asignación de riesgo; falta de orientación sobre el proceso de evaluación; clasificación del corte como apto para el servicio (bajo riesgo). En cuanto a los topes laterales de enganche: diseño ranurado del sistema de montaje combinado con fuerzas de colisión y ausencia de retención secundaria; el proceso de diseño no anticipó un elemento longitudinal de cargas similar a la experimentada.",
+ "recomendaciones": [
+  "Modificaciones para interceptar el drenaje de campo en las propiedades de Network Rail y descargarlo a través de un drenaje de ingeniería",
+  "Identificación, priorización y gestión de pendientes de corte significativamente propensas a fallas por flujo de tierra debido a flujos de drenaje de propiedades vecinas",
+  "Cambios en las normas asociadas al régimen general de examen de terraplenes y drenaje",
+  "RSSB debe revisar los casos de carga que representan escenarios de accidente creíbles en la Norma GM/RT 2100 para asegurar combinaciones adecuadas de cargas laterales, verticales y longitudinales en la cabeza del enganche",
+  "Alstom debe revisar el diseño de las disposiciones de montaje de los topes laterales de golpeo del enganche para los trenes de las clases 175 y 180 frente a escenarios de accidente creíbles",
+  "Angel Trains Limited debe implementar cualquier modificación de diseño realizada por Alstom en los trenes de las clases 175 y 180 de su propiedad"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-11-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

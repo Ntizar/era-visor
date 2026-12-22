@@ -1,0 +1,39 @@
+{
+ "id": "cz-6096",
+ "pais": "CZ",
+ "erail_id": "CZ-6096",
+ "md_es": "md-es/CZ/2019/CZ-6096 - 20200417_Liberty_190930.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3589/2019/DI",
+ "titulo": "Descarrilamiento de un vehículo ferroviario de tracción del tren Mn 80301 en el apartadero Liberty Ostrava a.s.",
+ "fecha_suceso": "2019-09-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía privada del apartadero «Liberty Ostrava a.s.», vía n.º 18, 2 m detrás del desvío n.º 65"
+ },
+ "entidades": [
+  "Liberty Ostrava, a. s.",
+  "ČD Cargo, a. s.",
+  "ArcelorMittal Ostrava, a. s."
+ ],
+ "resumen": "El 30 de septiembre de 2019, a las 6:55 h, el tren de mercancías Mn 80301 descarriló un vehículo de tracción (TDV CZ-ČDC 81 54 6995 040-7) al circular por la vía n.º 18 del apartadero privado Liberty Ostrava a.s., concretamente en la zona del desvío n.º 65. El descarrilamiento fue provocado por defectos geométricos en la vía que causaron la pérdida de la fuerza vertical de rueda del bogie trasero. No hubo fallecidos ni heridos; los daños materiales ascendieron a 48 000 CZK.",
+ "causa_directa": "Defectos en los parámetros geométricos de la vía en el desvío n.º 65 y en la sección adyacente de la vía n.º 18 del apartadero Liberty Ostrava a.s. que provocaron la pérdida de la fuerza vertical de rueda de la rueda derecha del eje 1 del bogie trasero del TDV, causando su trepada sobre el canto del carril y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "No se garantizó la inspección ni el mantenimiento periódicos de la vía en el lugar del suceso. A pesar de que mediciones previas (septiembre 2018, enero 2019, julio 2019) detectaron incumplimientos de los límites operativos en el desvío n.º 65, no se adoptaron medidas correctivas para su eliminación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-30",
+ "titulo_erail": "Train derailment, 30-09-19, Liberty Ostrava a.s. siding (Czech Republic)",
+ "ubicacion_erail": "Liberty Ostrava a.s. siding",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

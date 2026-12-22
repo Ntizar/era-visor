@@ -1,0 +1,48 @@
+{
+ "id": "si-md-si-10880-final-report-med-postajama-ljubljana-rakovnik-in-ko",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2019/si-10880 - final report, med postajama ljubljana rakovnik in škofljica, 25. 5. 2019_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-W2019/3",
+ "titulo": "Colisión del tren local de pasajeros n.º 3281 contra un camión en paso a nivel entre Ljubljana Rakovnik y Škofljica",
+ "fecha_suceso": "2019-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ljubljana Rakovnik",
+  "provincia": null,
+  "pk": "146,457",
+  "linea": "Metlika–Ljubljana (n.º 80)",
+  "texto": "Paso a nivel protegido con semibarreras MPr-146.5, calle Jurčkova cesta, entre las estaciones de Ljubljana Rakovnik y Škofljica"
+ },
+ "entidades": [
+  "SŽ - Potniški promet, d.o.o.",
+  "SŽ - Infrastruktura, d.o.o.",
+  "SŽ - VIT, d.o.o.",
+  "Metalka Commerce, d.d."
+ ],
+ "resumen": "El 25.05.2019 a las 07:43, el tren local de pasajeros n.º 3281, que circulaba de Ljubljana a Novo mesto por la línea n.º 80, colisionó contra un vehículo motor de mercancías por carretera (frigorífico) que se encontraba sobre la vía del paso a nivel protegido con semibarreras entre Ljubljana Rakovnik y Škofljica. El camión no logró retirarse de la zona peligrosa debido a la densidad del tráfico rodado provocada por la entrada al aparcamiento ViatoršVektor. El tren empujó el vehículo y descarriló con el primer bogie, recorriendo 106,5 m hasta detenerse. Hubo tres heridos leves y daños materiales significativos en el tren, la vía y el vehículo de carretera.",
+ "causa_directa": "La presencia del vehículo motor de mercancías por carretera en la zona de peligro de la vía en el momento en que el tren activó el dispositivo de protección del paso a nivel. El vehículo no logró retirarse a tiempo debido a la densidad del tráfico rodado mientras bajaban las semibarreras.",
+ "causas_sistemicas": "La parada de vehículos de mercancías en la entrada del aparcamiento ViatoršVektor provoca congestión en el cruce y consecuentemente en el paso a nivel. La visibilidad reducida hacia la vía debido a árboles y arbustos que crecen junto a la línea férrea obstruye la visión de los conductores. La concentración de infraestructura vial (dos cruces y un paso a nivel en 680 m) genera condiciones extremadamente riesgosas para los conductores.",
+ "recomendaciones": [
+  "Al gestor del aparcamiento ViatoršVektor (parking) de Liubliana: trasladar la entrada situada en el lado sur del aparcamiento junto a la línea ferroviaria desde la calle Cvetkova hacia la dirección de la calle Kumarjeva.",
+  "Al gestor de la infraestructura ferroviaria SŽ – Infrastruktura, d.o.o.: eliminación de los árboles y arbustos entre la calle Cvetkova y la línea ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-05-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0369249,
+ "lng": 14.5188276,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ljubljana Rakovnik",
+ "estacion": "Ljubljana Rakovnik"
+}

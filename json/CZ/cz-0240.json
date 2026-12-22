@@ -1,0 +1,52 @@
+{
+ "id": "cz-0240",
+ "pais": "CZ",
+ "erail_id": "CZ-0240",
+ "md_es": "md-es/CZ/2012/ZZ_Blansko_Adamov_Brno_Malomerice_10092012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3158/2012/DI",
+ "titulo": "Desvío repetido de un vehículo ferroviario durante la marcha del tren Nex 47763 entre Blansko, Adamov y Brno-Maloměřice",
+ "fecha_suceso": "2012-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Blansko",
+  "provincia": null,
+  "pk": "173,624",
+  "linea": "entre las estaciones ferroviarias de Blansko, Adamov y Brno-Maloměřice",
+  "texto": "1.ª vía de tráfico, km 173,624; segundo descarrilamiento en km 163,881"
+ },
+ "entidades": [
+  "Administración de la Vía de Transporte Ferroviario (SŽDC, s. o.)",
+  "Advanced World Transport a. s."
+ ],
+ "resumen": "El 10 de septiembre de 2012 a las 5:17 h, el tren de mercancías Nex 47763 sufrió el desvío repetido de un vehículo ferroviario de arrastre (cisterna Zas n.º 33 54 7854 152-7) entre las estaciones de Blansko, Adamov y Brno-Maloměřice. El rodamiento del segundo eje se agarrotó provocando la torsión del eje y el descarrilamiento inicial en el km 173,624. El tren no fue detenido ni inspeccionado, produciéndose un segundo descarrilamiento en el km 163,881 a las 5:29 h con mayor destrucción de infraestructura. El daño total ascendió a 8 485 810 Kč.",
+ "causa_directa": "Rodamiento agarrotado y posterior torsión del eje del vehículo ferroviario de arrastre de la serie Zas n.º 33 54 7854 152-7, en el lado izquierdo del segundo eje en el sentido de marcha del tren.",
+ "causas_sistemicas": "La microestructura de grano grueso del material de los remaches en el lado de la brida de la jaula del rodamiento provocó una reducción de los valores mecánicos del material y condujo a la pérdida de tenacidad por envejecimiento. Además, el gestor de la vía no garantizó técnicamente que la jefa de estación de Adamov pudiera detener automáticamente el tren o establecer comunicación rápida con él; los jefes de estación de Adamov y Brno-Maloměřice no emitieron instrucciones de detención inmediata e inspección del tren; y el maquinista no detuvo ni inspeccionó el tren pese a la información recibida sobre la posible amenaza a la seguridad.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): ampliar en el menor plazo posible la red de dispositivos de diagnóstico de temperaturas de rodamientos en líneas nacionales con tráfico intenso; reevaluar la configuración de las temperaturas límite de IHL hasta entonces.",
+  "Al gestor de la vía (SŽDC): incorporar en los procedimientos tecnológicos la disposición de que el tren se detenga en la estación más próxima ante un diagnóstico IHL de nivel «K» y un diagnóstico IHO e IPK de niveles «S» y «K».",
+  "Al gestor de la vía (SŽDC): instalar en líneas nacionales y regionales dispositivos que permitan emitir siempre una orden de detención automática de la circulación en situaciones de amenaza inminente a la seguridad.",
+  "Al gestor de la vía (SŽDC): realizar controles sistemáticos centrados en el cumplimiento por parte de los transportistas de la Instrucción del explotador de la vía n.º 8/2010, modificación n.º 1, ref. S-10259/2012-OAE.",
+  "Al gestor de la vía (SŽDC) y al transportista Advanced World Transport: incorporar en los procedimientos tecnológicos la prueba de funcionalidad de la comunicación entre el tren y la persona que dirige el transporte; analizar y resolver sistemáticamente los intentos fallidos de comunicación.",
+  "Al gestor de la vía (SŽDC) y al transportista Advanced World Transport: centrarse en la formación práctica de resolución de situaciones críticas en las formaciones periódicas.",
+  "Al Ministerio de Transporte: apoyar y promover que la función de parada remota del tren se implemente en el sistema GSM-R, o bien presentar una propuesta de modificación de las directivas y especificaciones europeas para asignar máxima prioridad a la orden de parada automática en GSM-R.",
+  "A la Autoridad Ferroviaria: adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores por parte de los demás gestores de la vía y del transporte ferroviario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-09-10",
+ "titulo_erail": "Train derailment, 10.9.2012, stations and open line among Blansko - Adamov - Brno Malomerice stations (Czech Republic)",
+ "ubicacion_erail": "stations and open line among Blansko - Adamov - Brno Malomerice stations",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3525436,
+ "lng": 16.6470776,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Blansko",
+ "estacion": "Blansko"
+}

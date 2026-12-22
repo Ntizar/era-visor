@@ -1,0 +1,39 @@
+{
+ "id": "be-md-be-10718-verslag-verrebroek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2025/be-10718 - verslag verrebroek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un camión con un tren de mercancías en el paso a nivel 1321 de Verrebroek",
+ "fecha_suceso": "2025-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Beveren",
+  "pk": "0.336",
+  "linea": "L 211/2, Y Haandorp - Y Aven Ackers",
+  "texto": "Paso a nivel 1321 de la Schoorhavenweg en Verrebroek, zona portuaria de Amberes"
+ },
+ "entidades": [
+  "Railtraxx",
+  "Infrabel",
+  "Bleiras Logistics"
+ ],
+ "resumen": "El 29 de julio de 2025, un tren de mercancías Z60225 de Railtraxx colisionó con un camión de Bleiras Logistics en el paso a nivel 1321 de la Schoorhavenweg en Verrebroek (puerto de Amberes). El tren, compuesto por 30 vagones y conducido por un aprendiz bajo supervisión, circulaba desde el ramal B3 de Amberes-Norte hacia Amberes W.H.-B. Krommenhoek a 35,8 km/h cuando impactó contra el camión. Tras la colisión, el tren descarriló y se detuvo a varios metros de distancia, provocando daños considerables en la infraestructura y el material rodante. No hubo heridos.",
+ "causa_directa": "El camión se encontraba dentro del perfil de libre paso de la vía férrea durante el paso del tren, pese a que la señalización activa del paso a nivel estaba encendida, lo que constituye una infracción del Código de la Carretera.",
+ "causas_sistemicas": "Falta de uniformidad en los dispositivos de seguridad adicionales de los pasos a nivel en zonas portuarias y en el diseño de la infraestructura viaria próxima a los pasos a nivel, lo que provoca variación en la eficacia de las medidas. Ausencia de disposiciones sobre la visibilidad de un paso a nivel. La toma de decisiones sobre equipamiento y supervisión de los pasos a nivel está repartida entre distintos actores, tanto ferroviarios como viarios.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El OOIS no formula recomendaciones dado que Infrabel ya ha instalado una cámara de detección de obstáculos en el paso a nivel 1321 y está desarrollando un modelo de riesgo para los pasos a nivel en zonas portuarias.",
+ "fecha": "2025-07-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

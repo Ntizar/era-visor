@@ -1,0 +1,39 @@
+{
+ "id": "cz-5265",
+ "pais": "CZ",
+ "erail_id": "CZ-5265",
+ "md_es": "md-es/CZ/2017/CZ 01.03.2017 ZZ Hradec Kralove.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-726/2017/DI",
+ "titulo": "Colisión entre maniobra y tren de mercancías Mn 83044 con descarrilamiento en la estación Hradec Králové hl. n.",
+ "fecha_suceso": "2017-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hradec Králové hl. n.",
+  "provincia": null,
+  "pk": "23,066",
+  "linea": "505C Pardubice hl. n. – Jaroměř",
+  "texto": "Señal de salida L6, pk 23,066; lugar de colisión en el corazón del desvío n.º 100XB, pk 23,115"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 1 de marzo de 2017, una maniobra de tren operada por České dráhy (formada por una unidad motor de dos coches Regionova) superó sin autorización la señal de salida L6 con indicación «Alto» en la estación Hradec Králové hl. n., entrando en el itinerario del tren de mercancías Mn 83044 en sentido contrario. La colisión se produjo a 30 km/h en el corazón del desvío n.º 100XB, provocando el descarrilamiento del segundo bogie de la unidad motor y su desplazamiento 38 m hacia atrás. No hubo heridos y los daños materiales ascendieron a 3 178 870 Kč.",
+ "causa_directa": "Incumplimiento de la señal «Alto» de la señal de salida L6 de la estación Hradec Králové hl. n. por parte del maquinista de la maniobra, que no respetó la indicación que prohibía la circulación.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del transportista y del gestor de la vía por parte del maquinista de la maniobra, que no siguió las señales emitidas por el gestor de la vía. No se detectaron otras causas sistémicas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-01",
+ "titulo_erail": "Trains collision, 01-03-17, Hradec Králové station (Czech Republic)",
+ "ubicacion_erail": "Hradec Králové station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

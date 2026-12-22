@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-b6-2010r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B6-2010R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente en paso a nivel de Kyrö entre tren de mercancías y vehículo articulado de transporte de madera, Finlandia",
+ "fecha_suceso": "2010-06-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kyrö",
+  "provincia": "Pöytyä",
+  "pk": null,
+  "linea": "Kyrö–Tampere",
+  "texto": "Paso a nivel equipado con barreras semiautomáticas en la zona de Kyrö del municipio de Pöytyä"
+ },
+ "entidades": [],
+ "resumen": "El 23 de junio de 2010 un vehículo articulado de transporte de madera comenzó a maniobrar para pasar las barreras semiautomáticas bajadas en el paso a nivel de Kyrö, colisionando con un tren de mercancías que salía de la estación de clasificación de Kyrö en dirección a Tampere. Ambas locomotoras del tren se descarrilaron y resultaron daños materiales considerables, con costes de reparación estimados en 150.000 EUR. El conductor del vehículo cedió a la presión de la cola y al ver que otros conductores pasaban las barreras, interpretando erróneamente que estas no funcionaban correctamente.",
+ "causa_directa": "El conductor del vehículo articulado decidió maniobrar para pasar las barreras semiautomáticas en posición baja, lo que provocó la colisión con el tren de mercancías.",
+ "causas_sistemicas": "El maquinista no prestó atención a la señal del regulador remoto y el tren no salió cuando se concedió el permiso, generando una cola prolongada. La falta de comunicación formal entre el regulador remoto y el maquinista provocó un malentendido. El regulador remoto no logró contactar con el maquinista ni adoptar medidas para aliviar la cola antes de la salida del tren. Los problemas de seguridad del paso a nivel venían siendo objeto de estudios desde 1996 sin que se materializara ninguna mejora.",
+ "recomendaciones": [
+  "Debería construirse un paso subterráneo en el paso a nivel de Kyrö lo antes posible para resolver los problemas de tráfico actuales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

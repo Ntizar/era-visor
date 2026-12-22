@@ -1,0 +1,48 @@
+{
+ "id": "uk-221",
+ "pais": "GB",
+ "erail_id": "UK-221",
+ "md_es": "md-es/UK/2006/070529_R162007_Crofton_18052006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "16/2007",
+ "titulo": "Dos incidentes de colisión inminente en el paso a nivel Crofton Old Station No. 1, cerca de Wakefield, West Yorkshire",
+ "fecha_suceso": "2006-05-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Crofton Old Station No. 1",
+  "provincia": "West Yorkshire",
+  "pk": null,
+  "linea": "Goole–Wakefield Kirkgate",
+  "texto": "Paso a nivel Crofton Old Station No. 1, 52 millas y 25 cadenas en las líneas principales de doble vía de Goole hacia/desde Wakefield Kirkgate"
+ },
+ "entidades": [
+  "Network Rail",
+  "Bombardier Transportation",
+  "Freightliner",
+  "Northern Rail",
+  "ORR (HMRI)"
+ ],
+ "resumen": "El 1 y el 18 de mayo de 2006 se produjeron dos incidentes de colisión inminente en el paso a nivel Crofton Old Station No. 1, cerca de Wakefield, West Yorkshire. En ambos casos, la señal de protección de la vía de bajada O313 mostraba aspecto libre para los trenes mientras las barreras del paso a nivel estaban abiertas al tráfico rodado. En el primer incidente, un tren de carga operado por Freightliner cruzó el paso con las barreras abiertas; en el segundo, un tren de pasajeros de Northern Rail cruzó mientras el guardián intentaba cerrar las barreras. No hubo lesiones ni daños.",
+ "causa_directa": "La señal de protección de la vía de bajada del paso a nivel, la señal O313, mostraba un aspecto de vía libre para el paso de trenes mientras las barreras del paso a nivel estaban abiertas al tráfico rodado.",
+ "causas_sistemicas": "No existía interlocking entre las barreras del paso a nivel y su señal de protección O313. El nuevo método de manejo introducido en febrero de 2006 era susceptible a errores humanos. La evaluación de riesgos no tuvo en cuenta los riesgos de error humano en el nuevo método de trabajo. Tampoco se proporcionó interlocking en el momento del desarrollo del depósito en 2000, cuando el paso fue reclasificado como MGH, ni una vez conocido el alto uso del paso a nivel, debido a limitaciones financieras y de instalación.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe proporcionar enclavamiento entre las barreras y todas las señales de protección en el paso a nivel No. 1 de la antigua estación de Crofton, garantizando que las señales no puedan indicar vía libre cuando las barreras no estén cerradas. Debe realizarse una evaluación de riesgos para mitigar cualquier riesgo residual derivado de error humano.",
+  "Recomendación 2: Network Rail debe realizar una evaluación de riesgos de todos los pasos a nivel atendidos sin enclavamiento entre barreras y señales, para garantizar que los riesgos derivados de errores humanos sean considerados y mitigados.",
+  "Recomendación 3: Network Rail debe revisar las normas operativas de los pasos a nivel atendidos donde el sistema seguro dependa exclusivamente del correcto seguimiento de los procedimientos, imponiendo la evaluación del riesgo derivado de errores en el seguimiento de procedimientos.",
+  "Recomendación 4: ORR (HMRI) debe tener procesos establecidos para garantizar que, al emitir órdenes de paso a nivel, cualquier evaluación de riesgos de apoyo sea adecuada y suficiente.",
+  "Recomendación 5: ORR (HMRI) debe tener procesos establecidos para garantizar que se hayan implementado los requisitos dentro de las órdenes de paso a nivel y que se adopten medidas necesarias para garantizar el cumplimiento.",
+  "Recomendación 6: Network Rail debe evaluar la extensión y revisar la práctica de los «giros rápidos» en cruces de funcionamiento manual donde las barreras no están enclavadas con la señalización, para garantizar que dicha práctica esté prohibida o que los riesgos se mitiguen razonablemente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Segundo incidente el 18 de mayo de 2006. En ambos incidentes no hubo lesiones ni daños. Network Rail instaló un sistema de cerradura de llave no estándar en noviembre de 2006.",
+ "fecha": "2006-05-18",
+ "titulo_erail": "Other, 18/05/2006, Crofton Depot (United Kingdom)",
+ "ubicacion_erail": "Crofton Depot",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

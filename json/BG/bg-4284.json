@@ -1,0 +1,41 @@
+{
+ "id": "bg-4284",
+ "pais": "BG",
+ "erail_id": "BG-4284",
+ "md_es": "md-es/BG/2014/FR_LC_at_Obelja_09.10.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre locomotora diésel n.º 55078.0 y turismo Seat Toledo en paso a nivel del apeadero de Obelya (Bulgaria)",
+ "fecha_suceso": "2014-10-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Obelya",
+  "provincia": null,
+  "pk": "5+375",
+  "linea": "Sofía-Kalotina",
+  "texto": "Paso a nivel protegido con barreras eléctricas gestionadas por guarda, en el apeadero de Obelya entre las estaciones de Sofía-Voluyak, vía izquierda (Dragomanski), sentido Sofía"
+ },
+ "entidades": [
+  "BDZ Cargo EOOD",
+  "SE NRIC (Compañía Nacional de Infraestructura Ferroviaria)"
+ ],
+ "resumen": "El 09.10.2014, la locomotora diésel n.º 55078.0 que arrastraba el tren n.º 10997 desde Voluyak hacia el patio de maniobras de Poduyane colisionó con un turismo Seat Toledo que cruzaba el paso a nivel del apeadero de Obelya (pk 5+375) con las barreras levantadas y la señalización desactivada. El guarda del paso a nivel se había ausentado al baño tras levantar las barreras para dejar pasar un vehículo motorizado, sin haber recibido correctamente el telegrama telefónico sobre la salida del tren n.º 10997. La colisión provocó la muerte del pasajero sentado junto al conductor del turismo. La circulación quedó interrumpida durante varias horas.",
+ "causa_directa": "El jefe de circulación de turno (primera persona) en la estación de Voluyak no comunicó correctamente al guarda del paso a nivel del apeadero de Obelya la salida del tren n.º 10997 mediante telegrama telefónico conforme al art. 347(1) de las ROT, por lo que las barreras no fueron bajadas antes del paso del tren.",
+ "causas_sistemicas": "Inspecciones previas (mayo y agosto de 2014) ya habían documentado graves violaciones recurrentes en la estación de Voluyak respecto al registro de telegramas telefónicos con los pasos a nivel y otros procedimientos operativos. El paso a nivel de Obelya debía haber sido cerrado tras la apertura de un paso inferior en 2007, pero continuaba operativo como instalación temporal sin barreras automáticas.",
+ "recomendaciones": [
+  "El Director General de SE NRIC deberá iniciar el procedimiento para el cierre del paso a nivel en el km 5+375 del apeadero de Obelya entre las estaciones Sofía-Voluyak, conforme a la Ordenanza No 4 de 27.03.1997, a más tardar el 30.12.2014.",
+  "La Agencia Ejecutiva de Administración Ferroviaria y SE NRIC deberán notificar por escrito a la Dirección AMRAIUD del MTITC sobre las acciones emprendidas para implementar la recomendación de seguridad, a más tardar el 30.12.2014."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-10-09",
+ "titulo_erail": "Level crossing accident, 10/9/2014, LC at km 5+375 in the Volujak-Sofia inter-station section. (Bulgaria)",
+ "ubicacion_erail": "LC at km 5+375 in the Volujak-Sofia inter-station section.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

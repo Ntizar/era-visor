@@ -1,0 +1,53 @@
+{
+ "id": "pl-6348",
+ "pais": "PL",
+ "erail_id": "PL-6348",
+ "md_es": "md-es/PL/2019/PL-6348 - Report nr PKBWK 01 2023_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 01/2023",
+ "titulo": "Incendio en la estación de control de enclavamiento de Leszczyny, línea 140 Katowice Ligota - Nędza",
+ "fecha_suceso": "2019-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Leszczyny",
+  "provincia": null,
+  "pk": "31.738",
+  "linea": "140 Katowice Ligota - Nędza",
+  "texto": "Estación de control de enclavamiento (sala de relés), km 31.738"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Zakłady Automatyki Kombud S.A."
+ ],
+ "resumen": "El 16 de octubre de 2019 se produjo un incendio en la sala de relés del centro de control de enclavamiento de Leszczyny, en el km 31.738 de la línea 140. El fuego fue originado por un exceso de temperatura en los componentes del módulo 4 de la bandeja de expansión del PLC A, provocado por una tensión superior al máximo permitido por el fabricante y conexiones no autorizadas en el armario informático del sistema MOR-1. El sistema automático de extinción no se activó y la extinción del incendio fue tardía. Como consecuencia, los trenes se operaron sobre la base de anuncios telefónicos durante el tiempo que duró la avería.",
+ "causa_directa": "Excesivo aumento de temperatura de los componentes del módulo 4 en la bandeja de expansión del PLC A como resultado de un suministro prolongado de energía a una tensión superior al máximo permitido por el fabricante, combinado con una modificación no autorizada del cableado del armario informático y un fallo del termostato para detectar el aumento de temperatura por dejar la puerta del armario abierta.",
+ "causas_sistemicas": "Falta de normativa sobre la participación del fabricante en el proceso de aceptación interna del equipo antes de su puesta en servicio; falta de regulación en la documentación técnica del fabricante que obligue a mantener cerrada permanentemente la puerta del armario informático; extinción de incendios tardía y poco profesional; sistema automático de extinción apagado tras la recepción del equipo; instalación no reglamentaria de un botón de emergencia de extinción en la sala del agente de tráfico; pérdida de conexión estable en la regleta de bornes por múltiples conexiones; ubicación incorrecta del termostato; disposición de las casetas RX3i no conforme a la documentación del fabricante; violación de normas de preservación de pruebas; conflicto de intereses en la comisión ferroviaria de investigación.",
+ "recomendaciones": [
+  "Los gestores de infraestructura deberán introducir un requisito de participación del fabricante o su representante autorizado en el proceso de aceptación interna del equipo antes de su puesta en servicio.",
+  "Los gestores de infraestructura deberán incluir en los programas de formación periódica la materia de explotación de equipos de extinción de incendios, en particular equipos fijos con gases.",
+  "Los gestores de infraestructura deberán instalar un botón de extinción de emergencia en las salas del personal de explotación de equipos SRK en estaciones equipadas con sistema automático de extinción.",
+  "PKP PLK S.A. deberá completar los registros del Registro de Riesgos en cuanto a los riesgos diagnosticados de origen de incendio de equipos ferroviarios.",
+  "PKP PLK S.A. deberá cambiar la ubicación de los conmutadores de incendio en la sala de relés de la estación de enclavamiento de Leszczyny e instalar un botón blanco de 'bloqueo de extinción'.",
+  "Zakłady Automatyki Kombud S.A. deberá especificar en la DTR del equipo el tiempo permisible de puerta abierta, la temperatura ambiente máxima y los límites de ajuste del termostato del ventilador del armario informático.",
+  "Zakłady Automatyki Kombud S.A. deberá realizar cambios en el sistema MOR-1 respecto al envío de información al agente de tráfico sobre alarmas de superación de temperatura de los PLC.",
+  "Zakłady Automatyki Kombud S.A. deberá cambiar la ubicación del termostato del ventilador en los armarios informáticos del sistema MOR-1 para detectar el aumento de temperatura en la parte superior del armario.",
+  "Zakłady Automatyki Kombud S.A. deberá instalar elementos de armario informático en instalaciones MOR-1 de nueva construcción que aseguren la disposición de los controladores con espacio libre mínimo según requisitos del fabricante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-10-16",
+ "titulo_erail": "other events, 16-10-19, Leszczyny (Poland)",
+ "ubicacion_erail": "station Leszczyny km 31.738 railway line no. 140\n",
+ "n_recomendaciones_erail": 9,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1397517,
+ "lng": 18.6176364,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leszczyny",
+ "estacion": "Leszczyny"
+}

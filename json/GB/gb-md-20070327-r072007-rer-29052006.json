@@ -1,0 +1,46 @@
+{
+ "id": "gb-md-20070327-r072007-rer-29052006",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/20070327_R072007_RER_29052006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2007",
+ "titulo": "Descarrilamientos de trenes de pasajeros en el Ravenglass & Eskdale Railway, 29 de mayo y 5 de julio de 2006",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Ravenglass & Eskdale Railway",
+  "texto": "Curva de Spout House (aprox. 9,2 km de Ravenglass) y Millwood Bank (aprox. 2,4 km de Ravenglass), ferrocarril patrimonial de vía estrecha de 381 mm"
+ },
+ "entidades": [
+  "Ravenglass & Eskdale Railway"
+ ],
+ "resumen": "El 29 de mayo de 2006, un tren de pasajeros del R&ER que circulaba de Dalegarth a Ravenglass descarriló en la Curva de Spout House; el bogie delantero del sexto coche se descarriló por el ascenso de la pestaña de la rueda delantera derecha, causado por una avería en la caja de rodamiento y el estado de la vía. El 5 de julio de 2006, otro tren similar descarriló en Millwood Bank; el bogie delantero del quinto coche (vacío) se descarriló por trepado del borde de la rueda delantera derecha debido a una combinación de vía irregular, velocidad excesiva y configuración inadecuada de la suspensión. En ambos accidentes no hubo víctimas ni daños significativos.",
+ "causa_directa": "En ambos casos, el ascenso de la pestaña (flange climb) de la rueda delantera derecha: en Spout House por la combinación de holguras insuficientes en la caja de rodamiento y huecos bajo el raíl; en Millwood Bank por balanceo excesivo del vehículo derivado de vía irregular, velocidad excesiva y suspensión intolerante a defectos de vía.",
+ "causas_sistemicas": "Los posibles modos de fallo de la suspensión y la sensibilidad de los vehículos a las tolerancias del estado de la vía no se habían tenido adecuadamente en cuenta en los procedimientos de mantenimiento existentes. El peligro de la vía en mal estado en Millwood Bank y la sensibilidad de los coches salón al balanceo excesivo no fueron suficientemente reconocidos. El sistema de comunicación de defectos de vía no era obligatorio ni se utilizaba.",
+ "recomendaciones": [
+  "Ravenglass and Eskdale Railway: Realizar revisión completa de holguras de cajas de ejes, reparaciones necesarias e incluir comprobaciones periódicas en la documentación de mantenimiento; evaluar lubricación en interfaz caja de eje/guias de cuernos.",
+  "Ravenglass and Eskdale Railway: Examen exhaustivo de la vía para identificar áreas en mal estado e implementar programa planificado de reparaciones, con especial atención a vacíos; usar restricciones temporales de velocidad hasta completar obras.",
+  "Ravenglass and Eskdale Railway: Desarrollar régimen de mantenimiento del material rodante basado en evaluación de peligros y análisis de posibles modos de fallo futuros, incluyendo tolerancias admisibles del estado de la vía.",
+  "Ravenglass and Eskdale Railway: Garantizar que maquinistas, guardas y personal de mantenimiento de vía conozcan los signos de balanceo excesivo y el riesgo de descarrilamiento.",
+  "Ravenglass and Eskdale Railway: Revisar eficacia del sistema de notificación de defectos de vía, priorización de reparaciones y uso de restricciones temporales de velocidad; formalizar e imponer el sistema.",
+  "Ravenglass and Eskdale Railway: Establecer sistema de inspección rutinaria del estado de la vía y normas para aplicar restricciones temporales de velocidad y/u obras de reparación ante riesgo de balanceo excesivo.",
+  "Ravenglass and Eskdale Railway: Revisar configuración de suspensión y régimen de mantenimiento de bogies tipo Severn Lamb para determinar coherencia con el estado de la vía.",
+  "Ravenglass & Eskdale Railway: Desarrollar e implementar medios para garantizar que los apoyos carrocería/bogie permanezcan lubricados entre comprobaciones de mantenimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

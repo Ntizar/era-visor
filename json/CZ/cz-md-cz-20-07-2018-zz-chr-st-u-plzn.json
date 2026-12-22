@@ -1,0 +1,39 @@
+{
+ "id": "cz-md-cz-20-07-2018-zz-chr-st-u-plzn",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 20.07.2018 ZZ ChrÃ¡st u PlznÄ›.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2602/2018/DI",
+ "titulo": "Colisión del tren Sv 21920 con el tren Nex 61400 entre las estaciones Chrást u Plzně y Plzeň hlavní nádraží",
+ "fecha_suceso": "2018-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "107,883",
+  "linea": "Beroun – Plzeň hl. n.",
+  "texto": "Tramo intermedio Chrást u Plzně – Plzeň hlavní nádraží, 2.ª vía de tráfico, pk 107,883"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 20 de julio de 2018 a las 22:59 h, el tren de conjunto Sv 21920 colisionó con el último vehículo del tren de mercancías Nex 61400, que estaba detenido ante el semáforo de entrada 2L de la estación Plzeň hlavní nádraží. El tren Sv 21920 había pasado un semáforo de sección con señal «Alto» y debía circular según condiciones de visibilidad en un bloque ocupado, pero no detuvo el tren antes del final del tren estacionado. No hubo heridos; el daño total fue de 26 770 Kč.",
+ "causa_directa": "No detención del tren Sv 21920 antes del final del tren Nex 61400 al circular según condiciones de visibilidad en un tramo de vía ocupado de bloqueo automático.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura por parte del maquinista del tren Sv 21920 al no cumplir las condiciones de circulación según las condiciones de visibilidad. La Inspección Ferroviaria no detectó causa sistémica adicional.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

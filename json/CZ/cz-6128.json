@@ -1,0 +1,46 @@
+{
+ "id": "cz-6128",
+ "pais": "CZ",
+ "erail_id": "CZ-6128",
+ "md_es": "md-es/CZ/2019/CZ-6128 - 20200519_Decin_vychod_191118.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4370/2019/DI",
+ "titulo": "Circulación no autorizada de maniobra más allá de la señal «Označník» y entrada en tramo ocupado por tren Lv 57478 en Děčín východ dolní nádraží",
+ "fecha_suceso": "2019-11-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Děčín východ dolní nádraží",
+  "provincia": null,
+  "pk": "457,771",
+  "linea": "Děčín východ dolní nádraží – Děčín-Prostřední Žleb",
+  "texto": "Vía ferroviaria categoría nacional, cabecera en dirección est. Děčín-Prostřední Žleb, pk 457,771"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "IDS CARGO a. s."
+ ],
+ "resumen": "El 18 de noviembre de 2019, una maniobra de maniobras circuló de forma no autorizada más allá del nivel de la señal «Označník» (que indicaba «Posun zakázán» / maniobras prohibidas) y entró en el tramo entre estaciones que estaba ocupado por el tren Lv 57478, en la estación Děčín východ dolní nádraží. El suceso fue clasificado como incidente, sin heridos ni daños materiales. La causa inmediata fue el no respeto de la señal de maniobras prohibidas emitida por la señal «Označník». Se detectaron además factores contribuyentes relacionados con la puesta en marcha no autorizada de la maniobra y la emisión de la orden de ruta sin permiso previo.",
+ "causa_directa": "No respeto de la instrucción del gestor de la vía, es decir, la señal «Posun zakázán» (maniobras prohibidas), emitida por la señal «Označník».",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la vía mediante la circulación de la maniobra más allá de la señal «Označník» sin el permiso de la persona responsable del tráfico ferroviario. Práctica generalizada de maquinistas trabajando para varios transportistas sin autorización, lo que dificulta el control del descanso entre turnos.",
+ "recomendaciones": [
+  "Al operador de la vía Správa železnic: valorar la introducción de una disposición análoga al art. 53 SŽDC (ČD) Z11 (válido solo para red TRS) para la función de Parada general en la red GSM-R, con obligación clara de utilizarla ante amenaza inminente al tráfico ferroviario.",
+  "A los operadores de vía y transportistas implicados: centrarse en el cumplimiento riguroso y el control del cumplimiento de las obligaciones establecidas para las maniobras, aprovechar las violaciones detectadas para la formación periódica y la actividad de control, evitando así riesgos de ocurrencia de sucesos y su repetición."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-18",
+ "titulo_erail": "Spad, 18-11-19, Decín východ station (Czech Republic)",
+ "ubicacion_erail": "Decín východ station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7766791,
+ "lng": 14.223886,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Děčín východ dolní nádraží",
+ "estacion": "Děčín východ dolní nádraží"
+}

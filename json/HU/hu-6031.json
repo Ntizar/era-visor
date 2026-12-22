@@ -1,0 +1,46 @@
+{
+ "id": "hu-6031",
+ "pais": "HU",
+ "erail_id": "HU-6031",
+ "md_es": "md-es/HU/2019/HU-6031 - 2019-0560-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0560-5",
+ "titulo": "Evento ferroviario imprevisto por paso de señal a peligro en Rákosliget (Hungría)",
+ "fecha_suceso": "2019-05-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Rákosliget",
+  "provincia": null,
+  "pk": null,
+  "linea": "Rákos Pécel – Desvío de tráfico de Rákosliget",
+  "texto": "Enlace de circulación de Rákosliget, señal de entrada B"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro S.A.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 30 de mayo de 2019, un tren regional de pasajeros (número 3028) circulaba por el enlace de circulación de Rákosliget cuando el conductor no observó la señal de entrada B, que estaba en posición ¡Alto!, presumiendo erróneamente una señal de llamada y sin detener el tren. El suceso se produjo en un tramo con catenaria aislada donde la circulación a distancia de estación presentaba dificultades técnicas. No hubo fallecidos ni heridos graves ni daños materiales.",
+ "causa_directa": "El conductor de locomotoras no observó la señal de entrada, presumió en ella una señal de llamada y no detuvo su tren conforme a la señal ¡Alto!.",
+ "causas_sistemicas": "La tecnología del lugar fue diseñada de modo que no puede ejecutarse reglamentariamente con un doble tren de composición, y con uno simple solo de forma eventual. Las normas de tráfico no siguieron el desarrollo técnico de la red; la tecnología efectivamente aplicable solo consta en instrucciones de ejecución complementarias. La práctica habitual entre conductores de apartarse de las normas en situaciones difíciles se ha consolidado. El sistema de instrucciones complejo y fragmentado impide un trabajo reglamentario fiable.",
+ "recomendaciones": [
+  "BA2019-0560-5-01: Se recomienda a la Sección Principal de Autoridad Ferroviaria del ITM que, en la revisión de las instrucciones de circulación, exija al responsable una regulación clara y con nivel de detalle adecuado del tráfico a distancia de estación entre las agujas de enlace y las estaciones.",
+  "BA2019-0560-5-02: Se recomienda a la Sección Principal de Autoridad Ferroviaria del ITM que revise la visibilidad de las señales del enlace de circulación de Rákosliget y, si es necesario, ordene garantizar la visibilidad adecuada o instalar una señal repetidora."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-05-30",
+ "titulo_erail": "Spad, 30-05-19, Rákosliget (Hungary)",
+ "ubicacion_erail": "Rákosliget",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4860288,
+ "lng": 19.2581758,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosliget",
+ "estacion": "Rákosliget"
+}

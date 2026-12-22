@@ -1,0 +1,44 @@
+{
+ "id": "no-md-ofotbanen-200611",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/Ofotbanen-200611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/02",
+ "titulo": "Colisión entre máquinas de trabajo LM6 y LM2 junto a la señal de entrada B de la estación de Rombak, Ofotbanen",
+ "fecha_suceso": "2011-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rombak",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ofotbanen",
+  "texto": "Junto a la señal principal de entrada B de la estación de Rombak, tramo Katterat–Rombak, pendiente descendente del 16 ‰"
+ },
+ "entidades": [
+  "Jernbaneverket"
+ ],
+ "resumen": "El 20 de junio de 2011, al finalizar unos trabajos de mantenimiento dentro de un área de obra-ferrocarril en Ofotbanen, la máquina de trabajo LM6 (tren 59009) embistió a la máquina LM2 (tren 59007), que estaba detenida junto a la señal de entrada B de la estación de Rombak. El conductor de la LM2 olvidó mantener pulsado el botón de parada de pasajeros del sistema ATC para evitar el freno de emergencia al pasar la señal, lo que provocó la detención súbita de la LM2. La LM6, con menor porcentaje de frenado (66 % frente al 100 %) y circulando cuesta abajo, no pudo detenerse a tiempo en los ~100 metros de distancia entre ambas máquinas. Dos personas resultaron con lesiones leves.",
+ "causa_directa": "La distancia elegida entre las dos máquinas era insuficiente dada la gran diferencia en eficacia de frenado: la LM6 tenía una distancia de frenado considerablemente mayor que la LM2, sin luces de frenado que indicasen la aplicación de los frenos, y en pendiente descendente del 16 ‰.",
+ "causas_sistemicas": "Las máquinas de trabajo carecían de luces de frenado u otras indicaciones visuales de frenado. Las dos máquinas eran de fabricantes y años distintos, lo que hacía laborioso prepararlas para circular acopladas. Habían ocurrido previamente varias colisiones entre máquinas de trabajo y trenes en Ofotbanen (2006 y 2009). La normativa permitía soluciones intermedias (circular juntas sin acoplar) que podían ser inseguras si no se consideraba adecuadamente la diferencia en prestaciones de frenado.",
+ "recomendaciones": [
+  "Se recomienda a la Autoridad Ferroviaria Noruega que ordene a la Administración Ferroviaria verificar cómo se cumplen y mantienen las Reglas de Tráfico y los procedimientos internos para el desplazamiento de varias máquinas dentro de un área de obra-ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 68.403638,
+ "lng": 17.7909272,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rombak",
+ "estacion": "Rombak"
+}

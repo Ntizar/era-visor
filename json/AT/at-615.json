@@ -1,0 +1,42 @@
+{
+ "id": "at-615",
+ "pais": "AT",
+ "erail_id": "AT-615",
+ "md_es": "md-es/AT/2007/2007-10-29_Zusammenprall_Z_2123_Ludweishofen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.085-II/BAV/UUB/SCH/2007",
+ "titulo": "Colisión del tren Z 2127 con un turismo en el paso a nivel km 102,763 entre Hötzelsdorf-Geras e Irnfritz, Austria",
+ "fecha_suceso": "2007-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "102,763",
+  "linea": "ÖBB 10901 Viena Franz-Josefs-Bahnhof – Frontera estatal hacia Gmünd Baja Austria (Ceske V.)",
+  "texto": "Paso a nivel sobre la carretera L1186, entre Hötzelsdorf-Geras e Irnfritz, término municipal de Ludweishofen, municipio de Pernegg"
+ },
+ "entidades": [
+  "ÖBB Personenverkehr AG",
+  "ÖBB-Traktion GmbH"
+ ],
+ "resumen": "El 29 de octubre de 2007 a las 18:28 h, el tren regional Z 2127 (Gmünd N.Ö.–Viena FJBf) colisionó con un turismo SKODA Fabia en el paso a nivel con semáforos del pk 102,763 de la línea ÖBB 10901. El turismo fue embestido y arrastrado unos 470 m. Los dos ocupantes del vehículo fallecieron; maquinista, jefe de tren y 48 pasajeros resultaron ilesos. Se produjeron daños materiales considerables en el coche piloto 50 81 8073 111-1.",
+ "causa_directa": "Desatención del semáforo del paso a nivel por parte del conductor del turismo, que no detuvo el vehículo pese a la señal luminosa activada por el paso del tren.",
+ "causas_sistemicas": "Condiciones de visibilidad limitadas por niebla densa en el momento del suceso.",
+ "recomendaciones": [
+  "Realización de una campaña informativa a nivel nacional austriaco sobre los pasos a nivel y el comportamiento correcto de los usuarios de la vía pública (medios de comunicación, autoridades, asociaciones de automovilistas, autoescuelas, etc.).",
+  "Celebración de jornadas informativas específicas in situ sobre los pasos a nivel y el comportamiento correcto de los usuarios de la vía pública (en municipios, escuelas, directamente en los pasos a nivel, etc.).",
+  "Acción prioritaria de las fuerzas de seguridad directamente in situ en los pasos a nivel."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-10-29",
+ "titulo_erail": "Level crossing accident, 29/10/2007, Strecke Wien - Franz-Josefs-Bahnhof - Staatsgrenze nach Gmünd N.Ö. (Ceske V.), zwischen Hötzelsdorf-Geras und Imfritz, km 102,763 (Austria)",
+ "ubicacion_erail": "Strecke Wien - Franz-Josefs-Bahnhof - Staatsgrenze nach Gmünd N.Ö. (Ceske V.), zwischen Hötzelsdorf-Geras und Imfritz, km 102,763",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

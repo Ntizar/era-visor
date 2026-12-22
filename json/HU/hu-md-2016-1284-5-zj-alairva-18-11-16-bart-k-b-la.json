@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2016-1284-5-zj-alairva-18-11-16-bart-k-b-la",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-1284-5_zj_alairva_18-11-16, Bartók Béla.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-1284-5",
+ "titulo": "Descarrilamiento de un tranvía en el enlace de cambio de agujas de la parada Csóka utca, distrito XI de Budapest",
+ "fecha_suceso": "2016-11-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Csóka utca",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "línea 49 (tranvía)",
+  "texto": "Enlace de cambio de agujas de la parada de la calle Csóka, distrito XI de Budapest"
+ },
+ "entidades": [
+  "BKV Zrt. (Budapesti Közlekedési Zrt.)",
+  "Budapesti Közlekedési Vállalat Zrt."
+ ],
+ "resumen": "El 18 de noviembre de 2016, un tranvía de la línea 49 descarriló en el enlace de cambio de agujas de la parada Csóka utca en Budapest. El conductor del tranvía 19 se detuvo en la vía de tráfico en lugar de desviarse al depósito de vehículos, bloqueando la circulación. El conductor del tranvía 49, sin saber que el 19 se había detenido, puso en marcha y quedó obstruido. Al intentar retroceder para liberar la vía, el tranvía 49 descarriló porque sus bogies atravesaron un desvío en posición incorrecta. No hubo heridos graves ni fallecidos.",
+ "causa_directa": "El segundo bogie del tranvía circuló hacia el desvío en posición de desvío mientras el primer bogie circulaba en línea recta, provocando el descarrilamiento. El conductor no se aseguró de dónde se encontraba su vehículo.",
+ "causas_sistemicas": "El despachador no notificó al conductor del tranvía 49 sobre la detención planificada del tranvía 19. Los principios de comunicación crítica para la seguridad no se imparten en la formación. El conductor del tranvía 19 desconocía las costumbres procedimentales locales de detención en la vía del depósito.",
+ "recomendaciones": [
+  "Tener en cuenta el efecto en cadena de medidas a corto plazo al resolver perturbaciones del tráfico",
+  "Realizar formación exhaustiva sobre costumbres locales a personas nuevas o trasladadas desde otra zona",
+  "No actuar en situaciones críticas para la seguridad hasta que quede claro cuál es la tarea"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-11-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

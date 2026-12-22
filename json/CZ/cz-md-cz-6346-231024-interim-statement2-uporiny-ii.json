@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-6346-231024-interim-statement2-uporiny-ii",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2020/CZ-6346 - 231024_Interim_statement2_Uporiny_II.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-6346",
+ "titulo": "Descarrilamiento de 5 vagones del tren de mercancías Pn 69071 en la estación de Úpořiny (República Checa)",
+ "fecha_suceso": "2020-09-26",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Úpořiny",
+  "provincia": null,
+  "pk": "13,764",
+  "linea": null,
+  "texto": "Vía férrea de categoría nacional, pk 13,764, estación ferroviaria de Úpořiny"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Inspectorado Territorial de Bohemia)"
+ ],
+ "resumen": "El 26 de septiembre de 2020 a las 8:35 h se produjo el descarrilamiento de 5 vagones del tren de mercancías Pn 69071 en la vía férrea de categoría nacional, en la estación ferroviaria de Úpořiny, en el pk 13,764. La Inspección Ferroviaria inició la investigación de causas y circunstancias del suceso extraordinario el mismo día. Se ha identificado la rotura de un eje del bogie como elemento relevante. El informe detalla las actividades de investigación realizadas hasta la fecha, incluida la preparación del proyecto de informe final.",
+ "causa_directa": "Se produjo la rotura de un eje del bogie de un vehículo ferroviario implicado, lo que originó el descarrilamiento de 5 vagones.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso de la investigación publicado el 26 de septiembre de 2023 por el Inspectorado Territorial de Bohemia (Praga). Firmado por Ing. Jan Novák.",
+ "fecha": "2020-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6092524,
+ "lng": 13.8785093,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Úpořiny",
+ "estacion": "Úpořiny"
+}

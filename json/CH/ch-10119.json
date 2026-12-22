@@ -1,0 +1,51 @@
+{
+ "id": "ch-10119",
+ "pais": "CH",
+ "erail_id": "CH-10119",
+ "md_es": "md-es/CH/2020/CH-10119 - 2020101901_EB_SB-EU_Basel_Gefahrgutereignis_V7_1_D_lus.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020101901",
+ "titulo": "Fuga de ácido clorhídrico por fallo del revestimiento protector de vagones cisterna en Basel SBB RB y Lüsslingen (Suiza)",
+ "fecha_suceso": "2020-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Basel SBB RB",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Basel SBB RB (Basilea) y Lüsslingen (SO), Suiza"
+ },
+ "entidades": [
+  "SBB Cargo International AG (SBBIN)",
+  "SBB Cargo AG (SBBC)",
+  "SBB AG, Infrastruktur (SBBI)",
+  "Ermewa (ERMEWA S.A.)",
+  "Tatravagonka a.s.",
+  "HAW Linings GmbH",
+  "Technická inšpekcia, a.s.",
+  "Bureau Veritas Industry Services GmbH"
+ ],
+ "resumen": "El 19 de octubre de 2020 en Basel SBB RB se detectó una fuga de ácido clorhídrico en un vagón cisterna, hiriendo por inhalación a un inspector técnico. El 6 de julio de 2021 en Lüsslingen otro vagón cisterna de la misma serie presentó una fuga similar durante una maniobra de clasificación. En ambos casos el daño fue atribuible al fallo prematuro del revestimiento protector interior del tanque, que no respondió a las expectativas de vida útil. Se detectaron defectos en 13 de los 70 vagones cisterna nuevos de la serie N-310-02.",
+ "causa_directa": "La salida de mercancías peligrosas es atribuible al fallo del revestimiento protector interior de los respectivos vagones cisterna tras solo 16 o 30 meses de operación.",
+ "causas_sistemicas": "Los defectos en la fabricación del revestimiento protector no fueron descubiertos pese a las inspecciones prescritas de diversos organismos de inspección. No se realizó una inspección física independiente del revestimiento protector en el interior de los tanques por parte de un perito reconocido conforme al RID. La calidad de los certificados de inspección fue deficiente, sin trazabilidad ni rastreabilidad. No existen criterios claros para la evaluación de las no conformidades de los revestimientos protectores.",
+ "recomendaciones": [
+  "Recomendación de seguridad n.º 167 del informe intermedio Reg.-Nr. 2020101901, relativa a la serie N-310-02 (ya implementada). No se emiten recomendaciones adicionales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe final aprobado por la SUST el 2 de julio de 2024 en Berna. Incluye dos sucesos: 19/10/2020 en Basel SBB RB y 06/07/2021 en Lüsslingen.",
+ "fecha": "2020-10-19",
+ "titulo_erail": "Dangerous goods release, 19/10/2020 and  06/07/2021, Basel SBB RB (BL) and Lüsslingen (SO)",
+ "ubicacion_erail": "Basel RB (19.10.2020) and Lüssligen (06.07.2021)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ch-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5362551,
+ "lng": 7.6462992,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Basel SBB RB",
+ "estacion": "Basel SBB RB"
+}

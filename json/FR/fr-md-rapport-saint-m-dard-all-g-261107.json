@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-rapport-saint-m-dard-all-g-261107",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/Rapport_Saint-médard_allégé-261107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren regional TER Burdeos–Saintry–Créteil en la estación de Dammarie-lès-Lys (Francia)",
+ "fecha_suceso": "2011-05-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dammarie-lès-Lys",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea P",
+  "texto": "Estación de Dammarie-lès-Lys, sentido Paris–Meaux, vía principal"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 30 de mayo de 2011, un tren regional TER que realizaba la ruta Burdeos–Saintry–Créteil descarriló al llegar a la estación de Dammarie-lès-Lys. El tren, formado por dos unidades automáticas de tren (AUT), había partido de Burdeos con destino Meaux y transportaba unos 400 pasajeros. El descarrilamiento se produjo al entrar en la estación, con varios coches fuera de vía. La investigación fue realizada por el BEA-TT.",
+ "causa_directa": "La velocidad excesiva a la entrada de la estación de Dammarie-lès-Lys provocó el descarrilamiento del tren.",
+ "causas_sistemicas": "Factores relacionados con la señalización y la supervisión de la velocidad del tren; posible insuficiencia de medios para garantizar el respeto de las velocidades máximas en la aproximación a la estación.",
+ "recomendaciones": [
+  "Reforzar la vigilancia del respeto de las velocidades máximas en la aproximación a estaciones",
+  "Revisar los procedimientos de formación y evaluación de los conductores en cuanto a control de velocidad",
+  "Evaluar la conveniencia de equipar las AUT con dispositivos adicionales de limitación y vigilancia de velocidad"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

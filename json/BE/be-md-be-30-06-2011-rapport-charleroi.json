@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-30-06-2011-rapport-charleroi",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/BE 30 06 2011 rapport_Charleroi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre dos trenes de pasajeros por sobrepaso de señal de parada en Charleroi",
+ "fecha_suceso": "2011-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Charleroi",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Salida del Taller de Charleroi, señal IY-H.20, pequeño señal de parada GY-H.20, andén VII, hacia Binche"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El tren ME3916 sale con retraso de los talleres de Charleroi en maniobra de pequeño movimiento, con autorización del señal IY-H.20 (rojo blanco lunar). En la proximidad de dicho señal había un crocodile de prueba no acoplado al señal que provocó un error de interpretación en el maquinista, quien continuó en movimiento normal ignorando la señalización de pequeño movimiento y rebasó el pequeño señal de parada GY-H.20 cerrado. Al aproximarse al andén VII detectó el tren de viajeros E3836 en la misma vía y activó el freno de emergencia, deteniéndose a unos cincuenta metros. Se evitó una colisión frontal grave; en circunstancias ligeramente diferentes el tren habría sobrepasado el punto peligroso en 337 metros.",
+ "causa_directa": "El maquinista del ME3916 rebasó el pequeño señal de parada GY-H.20 cerrado debido a un error de interpretación de la señalización provocado por el encendido de la lámpara MEMOR al pasar sobre un crocodile de prueba no acoplado al señal IY-H.20, lo que le hizo creer erróneamente que la señal indicaba doble amarillo en movimiento grande.",
+ "causas_sistemicas": "Ergonomía inadecuada: ausencia de sistema en cabina para advertir al conductor del régimen de pequeño movimiento y del rebasamiento de señal pequeña de parada cerrada. El sistema TBL1+ no estaba previsto para señales pequeñas de parada, por lo que no se activó el frenado automático. Falta de controles y recuperación de la situación. Los informes de investigación internos de Infrabel y SNCB no incluían análisis sistémico ni organizativo de las barreras de seguridad.",
+ "recomendaciones": [
+  "Al SSICF: asegurarse de que el gestor de infraestructura analiza la pertinencia del uso sistemático del procedimiento de maniobras de pequeño movimiento y verifica el buen funcionamiento del mismo, evaluando la ganancia real de tiempo frente al aumento del riesgo de rebasamiento de señales pequeñas de parada y, en su caso, implementando barreras de defensa.",
+  "Al SSICF: asegurarse de que el gestor de infraestructura y la empresa ferroviaria estructuran los informes de investigación para que aparezca en ellos el análisis sistémico y organizativo.",
+  "Al SSICF: asegurarse de que el gestor de infraestructura y la empresa ferroviaria tienen y ponen en práctica un procedimiento de decisión para la apertura de investigaciones a fondo de cuasiaccidentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

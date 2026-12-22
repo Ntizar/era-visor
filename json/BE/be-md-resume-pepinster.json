@@ -1,0 +1,45 @@
+{
+ "id": "be-md-resume-pepinster",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/resume_Pepinster.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros en Pepinster (Bélgica) el 28 de enero de 2011",
+ "fecha_suceso": "2011-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pepinster",
+  "provincia": "Liège",
+  "pk": null,
+  "linea": "Línea 37",
+  "texto": "Entre Olne y Pepinster, zona de obras en túneles, desvío del tren a contravía (vía B)"
+ },
+ "entidades": [
+  "SNCB"
+ ],
+ "resumen": "El tren de viajeros E507 con destino a Eupen, empujado por una locomotora tipo 13, fue desviado a contravía tras una zona de obras entre Olne y Pepinster. Tras pasar una señal con restricción de 40 km/h para el paso por dos desvíos que forman curva y contracurva de radio reducido, el conductor aceleró cuando la velocidad era de 33 km/h. La aceleración generó fuerzas laterales suficientes para provocar el levantamiento de ruedas, causando un primer descarrilamiento y un segundo del coche 11, que colisionó de través contra un tren detenido (E5280) en la vía B. El choque dañó gravemente la cabina del conductor del otro tren, hiriendo levemente a este y a nueve pasajeros.",
+ "causa_directa": "La velocidad del tren en los desvíos fue de 42 km/h en lugar de los 40 km/h permitidos. El movimiento empujado durante la aceleración creó fuerzas laterales suficientes para provocar el levantamiento de ruedas, pérdida de guiado y descarrilamiento al pasar por dos desvíos que forman curva y contracurva de radio reducido.",
+ "causas_sistemicas": "Enganche entre coches 9, 10 y 11 no apretado correctamente (demasiado apretado delante e insuficiente detrás), lo que impidió compensar las fuerzas durante la aceleración. Amortiguadores antibalanceo del coche 10 no montados correctamente. Doble normativa UIC/SNCB sobre anillos de limitación de acoplamiento sin control efectivo de su presencia. Formación limitada de conductores en gestión de aceleración y recuperación de velocidad tras el panel de velocidad de referencia. Ausencia de mecanismos para que el conductor detecte un descarrilamiento durante la marcha empujada. Casos similares identificados en Países Bajos y Alemania.",
+ "recomendaciones": [
+  "Verificación por un organismo independiente o sistema de calidad interno de la empresa ferroviaria de la presencia y uniformidad de instrucciones de montaje de amortiguadores antibalanceo según Especificaciones Técnicas de Interoperabilidad",
+  "Control de la presencia de anillos de separación en los vehículos; nuevas instrucciones SNCB describen metodología pero no prevén control de presencia"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5680523,
+ "lng": 5.8066979,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pepinster",
+ "estacion": "Pepinster"
+}

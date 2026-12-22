@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-final-slatinany-120911",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_Slatinany-120911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2690/2011/DI",
+ "titulo": "Descarrilamiento de dos vehículos en maniobra empujada sobre desvío no plegado en la estación de Slatiňany, con víctima mortal",
+ "fecha_suceso": "2011-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Slatiňany",
+  "provincia": null,
+  "pk": "76.356",
+  "linea": "Havlickuv Brod – Pardubice Rosice nad Labem",
+  "texto": "vía de maniobras n.º 7, desvío n.º Vk3"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 12 de septiembre de 2011, durante una maniobra empujada en la estación de Slatiňany, dos vehículos ferroviarios descarrilaron al pasar por un desvío (Vk3) cuya aguja se encontraba en posición sobre el raíl. Un agente de maniobras que iba de pie resbaló y cayó bajo el segundo vehículo descarrilado, falleciendo en el acto. La causa inmediata fue la concesión del permiso para la maniobra sin la previa garantía correcta de la ruta de maniobra. Como factor contribuyente se identificó la hierba demasiado alta en la zona del desvío, que impidió comprobar visualmente que la aguja no estaba plegada.",
+ "causa_directa": "Concesión del permiso para el movimiento de maniobra sin la previa garantía correcta de la vía de maniobra. Factor contribuyente: hierba demasiado alta en la zona del desvío n.º Vk3, lo que impidió comprobar que el desvío no estaba plegado y constituía un obstáculo en la ruta.",
+ "causas_sistemicas": "Error del factor humano: el jefe de estación de Žďárec u Skutče tuvo una mala valoración de la situación y tomó una decisión incorrecta sobre la forma de establecer la ruta de maniobra, sin observar que estaba confeccionada incorrectamente. Además, las normas internas SŽDC (ČD) D2 sobre maniobras eran interpretadas de forma contradictoria por los distintos empleados implicados, evidenciando falta de claridad e inequívocidad en los procedimientos tecnológicos.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC, s. o.: armonizar la normativa interna SŽDC (ČD) D2 «Normativa para la organización y explotación del transporte ferroviario» para que las obligaciones del empleado que dirige la maniobra y del maniobrador durante la maniobra y la maniobra por empuje sean claras e inequívocas, evitando interpretaciones divergentes.",
+  "A la Autoridad Ferroviaria Nacional Checa: adoptar una medida propia que garantice la implementación de la recomendación anterior también en el resto de operadores ferroviarios y de ramales privados de la República Checa.",
+  "Al Ministerio de Transporte de la República Checa: establecer en la legislación unas normas básicas más amplias y concretas relativas a las maniobras y la maniobra por empuje, para unificar las obligaciones importantes y aumentar la seguridad en todos los operadores ferroviarios e infraestructuras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9189244,
+ "lng": 15.8251485,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Slatiňany",
+ "estacion": "Slatiňany"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "cz-759",
+ "pais": "CZ",
+ "erail_id": "CZ-759",
+ "md_es": "md-es/CZ/2009/Final_report_23062009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2002/2009/DI",
+ "titulo": "Colisión de la locomotora 362.171-1 con vehículos aparcados durante maniobras en la estación de Brno hl. n.",
+ "fecha_suceso": "2009-06-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Brno hl. n.",
+  "provincia": null,
+  "pk": "0,564",
+  "linea": null,
+  "texto": "Patio de maniobras, vía n.º 512"
+ },
+ "entidades": [
+  "Správa železnicní dopravní cesty, státní organizace (IM)",
+  "České dráhy, a. s. (RU)"
+ ],
+ "resumen": "El 23 de junio de 2009, a las 04:31 h, la locomotora 362.171-1 aceleró espontáneamente durante unas maniobras en el patio de la estación de Brno, colisionando contra un grupo de vehículos ferroviarios vacíos aparcados en la vía n.º 512. La causa fue la aplicación arbitraria de tracción debida a una señal eléctrica defectuosa originada por la tarjeta de control A0311 instalada en una ranura incorrecta del CRC, lo que impedía desconectar la señal de tracción. El maquinista no accionó el botón de desconexión del interruptor principal en el tiempo de reacción adecuado. No hubo fallecidos ni heridos; el coste total fue de 3.280.053 CZK.",
+ "causa_directa": "Aplicación arbitraria y no deseada de tracción en la locomotora 362.171-1 causada por la posición incorrecta de la tarjeta de control A0311 en el CRC, que impedía desconectar la señal «Wi» conducida al regulador de tracción EDYN 22 ante una orden accidental en los contadores CRC.",
+ "causas_sistemicas": "El sistema de mantenimiento preventivo de niveles inferiores no incluía la comprobación de la posición correcta de la tarjeta de control A0311 en el CRC. La formación periódica de los maquinistas no contemplaba procedimientos de emergencia para situaciones como la aceleración espontánea de la locomotora. El operador no garantizó el uso del HDV en un estado técnico correspondiente a la aptitud aprobada.",
+ "recomendaciones": [
+  "Dirigidas a České dráhy, a. s. y demás operadores que utilicen locomotoras series 162, 163, 362 y 363: Incorporar al sistema de mantenimiento inferior la verificación periódica de la posición correcta de las tarjetas en la CRC, incluida la tarjeta de control A0311.",
+  "Dirigidas a České dráhy, a. s. y demás operadores: Garantizar la posición de la tarjeta de control A0311 frente a manipulación no autorizada.",
+  "Dirigidas a České dráhy, a. s. y demás operadores: Proteger los campos de conectores de los pupitres de mando (conectores XK 21 a XK 36) contra la entrada de agua y suciedad.",
+  "Dirigidas a České dráhy, a. s. y demás operadores: Incorporar a la formación periódica de conductores contenido centrado en la resolución de situaciones de crisis con comportamiento no estándar de la locomotora, incluida la aceleración espontánea.",
+  "Dirigida a la Autoridad Ferroviaria Checa (Drážní úřad): Exigir la aplicación de las recomendaciones anteriores a todos los operadores checos que utilicen locomotoras de las series 162, 163, 362 y 363."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-06-23",
+ "titulo_erail": "Trains collision, 23/06/2009, Brno station, shunting area \"B\", track No. 512 (Czech Republic)",
+ "ubicacion_erail": "Brno station, shunting area \"B\", track No. 512",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1904544,
+ "lng": 16.6131745,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brno hl.n.",
+ "estacion": "Brno hl.n."
+}

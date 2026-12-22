@@ -1,0 +1,43 @@
+{
+ "id": "hu-6202",
+ "pais": "HU",
+ "erail_id": "HU-6202",
+ "md_es": "md-es/HU/2020/HU-6202_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0211-5",
+ "titulo": "Salida sin autorización y rebasamiento de señal de salida en la estación de Lőkösháza (Vía II), Hungría",
+ "fecha_suceso": "2020-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Lőkösháza",
+  "provincia": null,
+  "pk": "1136",
+  "linea": "Kürtös–Szolnok",
+  "texto": "Vía II de la estación de Lőkösháza, señal de salida K2, desvío nº 2, hito kilométrico nº 1136"
+ },
+ "entidades": [
+  "CER Hungary Zrt.",
+  "MÁV Zrt."
+ ],
+ "resumen": "El 21 de febrero de 2020, el tren de locomotora nº 27355, que circulaba desde Kürtös hasta Szolnok, partió sin autorización de la vía II de la estación de Lőkösháza a las 15:04 y rebasó la señal de salida K2 que indicaba «Alto», pasando por encima del desvío nº 2. Casi simultáneamente, el tren rápido 7504 había partido de la estación contigua de Kétegyháza hacia Lőkösháza, encontrándose a unos 6800 metros cuando se detectó el suceso. El maquinista recordó erróneamente la imagen de una señal de entrada con luz verde y observó tarde la señal de salida K2. La conversación telefónica con el despachador y la interrupción del proceso de trabajo por la recepción de documentación contribuyeron a la distracción del maquinista.",
+ "causa_directa": "El maquinista partió sin autorización y observó tarde la imagen de señalización de la señal de salida K2. Recordó erróneamente la imagen de una señal de entrada que daba señalización con luz verde, posiblemente confundida con la del preseñalizador «B Ej».",
+ "causas_sistemicas": "La planificación flexible de turnos obligó al maquinista a salir de su domicilio unas cuatro horas antes del inicio del servicio, reduciendo su capacidad de atención. La falta de uso operativo del sistema GSM-R y la interrupción del flujo de trabajo por tareas no relacionadas con la conducción (conversación telefónica, cumplimentación documental) contribuyeron al suceso.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El OSB no emitió recomendaciones de seguridad al considerar que estos casos pueden evitarse mediante el cumplimiento de las normas y la atención exigible a la tripulación. El caso se incorporó como punto destacado en la formación trimestral de maquinistas celebrada tras el suceso.",
+ "fecha": "2020-02-21",
+ "titulo_erail": "Spad, 21-02-20, Lokösháza (Hungary)",
+ "ubicacion_erail": "Lokösháza",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.4324862,
+ "lng": 21.2377806,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lőkösháza",
+ "estacion": "Lőkösháza"
+}

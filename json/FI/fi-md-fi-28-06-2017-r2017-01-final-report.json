@@ -1,0 +1,51 @@
+{
+ "id": "fi-md-fi-28-06-2017-r2017-01-final-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 28.06.2017 R2017-01 Final Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2017-01",
+ "titulo": "Situación de peligro por despacho no intencionado de una máquina de obras ferroviarias en Ylivieska",
+ "fecha_suceso": "2017-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ylivieska",
+  "provincia": null,
+  "pk": null,
+  "linea": "Seinäjoki–Oulu",
+  "texto": "Desvío V114, zona de trabajos en vía entre Karhukangas y Ylivieska"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Sundström Ab Oy",
+  "RSC-Services Oy",
+  "Finrail Oy",
+  "Destia Oy",
+  "Welado Oy"
+ ],
+ "resumen": "El 28 de junio de 2017 en Ylivieska, una máquina de obras ferroviarias (máquina de apuntalado) se desplazó involuntariamente a través del desvío V114 hacia la vía principal, generando una situación de peligro. El tren de mercancías T5416 fue alertado para detenerse antes de alcanzar la zona. La máquina no estaba correctamente frenada ni calzada al ser dejada sin vigilancia. Se activaron los procedimientos de emergencia y se detuvo el tráfico en la zona.",
+ "causa_directa": "La máquina de obras ferroviarias fue puesta en marcha sin acoplar el freno de estacionamiento ni colocar los calzos, y el sistema de frenos presentaba un mal estado, lo que permitió que la máquina se desplazara por el desvío V114 hacia la vía 1.",
+ "causas_sistemicas": "Deficiencias en los sistemas de gestión de seguridad de los contratistas en las obras ferroviarias; falta de competencia suficiente del personal para verificar la aptitud para el tráfico de la máquina tras modificaciones; uso de máquinas nuevas en la red ferroviaria estatal antes de verificar suficientemente su seguridad e interoperabilidad; insuficiente supervisión de los procedimientos de aseguramiento de la máquina antes de dejarla sin vigilancia.",
+ "recomendaciones": [
+  "Mejorar los sistemas de gestión de la seguridad por contratista en las obras ferroviarias",
+  "Garantizar que la empresa operadora de la máquina y su personal tengan competencia suficiente para verificar la aptitud para el tráfico tanto después de modificaciones como durante el uso habitual",
+  "No utilizar máquinas nuevas en obras en la red ferroviaria estatal antes de verificar la seguridad e interoperabilidad con la red en un nivel suficiente"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-06-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 64.0719538,
+ "lng": 24.5406515,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ylivieska",
+ "estacion": "Ylivieska"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "hu-md-hu-6321-2020-0789-5-zj-alairt",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6321 - 2020-0789-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0789-5",
+ "titulo": "Explosión en sala de máquinas de locomotora eléctrica por avería de condensador en Biatorbágy",
+ "fecha_suceso": "2020-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Biatorbágy",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Antes de la estación de Biatorbágy, Hungría"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Vasúti Személyszállító Zrt.",
+  "ÖBB Technische Services GmbH"
+ ],
+ "resumen": "El 14 de agosto de 2020, en la locomotora eléctrica 1116 048 del tren de mercancías 92905 con destino a Ferencváros desde Győr, se produjo una explosión en la sala de máquinas tras la estación de Biatorbágy. La explosión arrancó el techo de la locomotora y los fragmentos desprendidos entraron en el gálibo de la vía adyacente, donde el tren InterCity 910 chocó con ellos sufriendo daños exteriores. La causa fue la avería de un condensador (SR2) que generó gases inflamables al sobrecalentarse, los cuales explotaron ante las fuentes de ignición presentes en la locomotora. El maquinista recibió una alarma de incendio unos 2 minutos antes pero la consideró falsa y no adoptó medidas.",
+ "causa_directa": "La avería del condensador SR2 provocó la generación y liberación de gases inflamables que, al entrar en contacto con fuentes de ignición presentes en la locomotora eléctrica, causaron la explosión. El sobrecalentamiento pudo deberse a un defecto de fabricación no determinado con mayor precisión o posiblemente a una circunstancia de explotación.",
+ "causas_sistemicas": "Averías en serie ya reconocidas años antes del suceso en condensadores del mismo tipo, con riesgos de seguridad debido a la construcción del condensador (generación de gases inflamables). Los condensadores presentaban fenómenos indicativos del final de su vida útil antes de la indicada por el fabricante. El maquinista no adoptó las medidas esperadas ante la señal de alarma de incendio.",
+ "recomendaciones": [
+  "Sustituir los condensadores similares de las locomotoras por productos de otro fabricante con relleno de aceite (destinatario: organización encargada del mantenimiento)",
+  "Revisar las normas sobre comprobaciones periódicas de los condensadores, tratando las averías de forma más estricta con mediciones más frecuentes (destinatario: organización encargada del mantenimiento)",
+  "Adoptar medidas para el tratamiento más estricto de las alarmas de incendio por parte del maquinista"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-08-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4802289,
+ "lng": 18.8345246,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Biatorbágy",
+ "estacion": "Biatorbágy"
+}

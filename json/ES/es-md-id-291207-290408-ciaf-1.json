@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-291207-290408-ciaf-1",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-291207-290408-CIAF[1].md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "065/2007",
+ "titulo": "Arrollamiento de una persona en el apeadero de Abaroa-San Miguel (Vizcaya), línea Intermodal Abando Ind. Prieto-Casetas",
+ "fecha_suceso": "2007-12-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Abaroa-San Miguel",
+  "provincia": "Vizcaya",
+  "pk": "241,860",
+  "linea": "700 Intermodal Abando Ind. Prieto-Casetas",
+  "texto": "Apeadero de Abaroa-San Miguel, vía 1, tramo Orduña-Bilbao, municipio de Bidebieta, en curva de radio 364"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 29 de diciembre de 2007 a las 22:42 h, el tren de mercancías nº 50565 de Renfe Operadora, al entrar por la vía 1 del apeadero de Abaroa-San Miguel (PK 241,860 de la línea 700 Intermodal Abando Ind. Prieto-Casetas), arrolló a una mujer de 16 años que cruzaba las vías desde el andén 2 al 1 tras bajarse de un tren de Cercanías. El maquinista aplicó el freno de urgencia pero no pudo evitar el arrollamiento. La víctima falleció en el acto. La velocidad del tren era de 61 km/h, inferior a los 70 km/h permitidos.",
+ "causa_directa": "Imprudencia de la víctima al cruzar las vías por un lugar no autorizado, sin utilizar los pasos superiores habilitados en el apeadero y sin comprobar previamente la proximidad de circulaciones.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Potenciar la señalización de advertencia, instando al uso de los pasos habilitados para el cruce de las vías en todos los andenes de estaciones y apeaderos, sin perjuicio de que el viajero deba adoptar las precauciones necesarias al cruzar una vía de ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

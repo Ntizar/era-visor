@@ -1,0 +1,47 @@
+{
+ "id": "cz-2130",
+ "pais": "CZ",
+ "erail_id": "CZ-2130",
+ "md_es": "md-es/CZ/2013/CZ-2130- ZZ_Prelouc.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-752/2013/DI",
+ "titulo": "Descarrilamiento de un vagón de carga del tren Pn 66301 en el desvío n.º 109 de la estación de Přelouč",
+ "fecha_suceso": "2013-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Přelouč",
+  "provincia": null,
+  "pk": "317,449",
+  "linea": "línea de ámbito nacional",
+  "texto": "desvío n.º 109, estación de ferrocarril de Přelouč, pk 317,449"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 12 de marzo de 2013 a las 16:23 h, durante la salida del tren de carga Pn 66301, descarriló un vagón (Zacs 33 51 PL-KSG 78-67 170-7) en el desvío n.º 109 de la estación de Přelouč. El descarrilamiento fue provocado por el estado técnico no conforme del vagón —con distribución desigual de cargas entre ruedas y anomalías en los bogies— combinado con el estado técnico no conforme del desvío, cuya posición geométrica superaba las tolerancias permitidas. No hubo heridos; el daño material ascendió a 228 784 CZK.",
+ "causa_directa": "Estado técnico no conforme del vagón Zacs 33 51 PL-KSG 78-67 170-7 (cargas desiguales en ruedas del bogie «b», tubos de engrase obstruidos, pasadores ausentes en cuñas de freno) y estado técnico no conforme del desvío n.º 109 en la estación de Přelouč (anchura de vía y posición geométrica fuera de tolerancias).",
+ "causas_sistemicas": "Incumplimiento por parte del titular del vagón (KIZCHS Siarkopol S.A.) del Convenio General sobre uso de vagones de carga y de la normativa para el mantenimiento y explotación de vehículos remolcados. Incumplimiento de las normas obligatorias y procedimientos tecnológicos del gestor de la infraestructura (SŽDC) para el mantenimiento de los desvíos.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): ampliar la diagnóstica de los vehículos ferroviarios en circulación con función de medición de presiones de las ruedas y facilitar las salidas de medición a los transportistas correspondientes, incorporándolo al reglamento vinculante.",
+  "Al gestor de la vía (SŽDC): tras la implantación de la solución técnica de medición de presiones de ruedas, establecer la obligación para todos los transportistas de utilizar estas salidas y adoptar medidas eficaces ante defectos detectados, incorporándolo al reglamento vinculante.",
+  "A la Autoridad Ferroviaria Checa: adoptar una medida propia que garantice la aplicación de las recomendaciones anteriores también en los demás gestores de infraestructura de la República Checa y apoyar y promover su implementación en el marco internacional."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-03-12",
+ "titulo_erail": "Train derailment, 12/03/2013, Prelouc station (Czech Republic)",
+ "ubicacion_erail": "Prelouc station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.039623,
+ "lng": 15.5745488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přelouč",
+ "estacion": "Přelouč"
+}

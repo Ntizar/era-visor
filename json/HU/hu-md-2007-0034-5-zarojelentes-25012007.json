@@ -1,0 +1,49 @@
+{
+ "id": "hu-md-2007-0034-5-zarojelentes-25012007",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2007/2007-0034-5_zarojelentes-25012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-0034-5",
+ "titulo": "Descarrilamiento de vagones cisterna por colapso del tanque tras descarga con vapor en estación de Szolnok",
+ "fecha_suceso": "2007-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szolnok",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 100",
+  "texto": "vía XVIII de la estación de pasajeros de Szolnok, antes del desvío n.º 84"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Cargo Zrt.",
+  "Lesaffre Magyarország Kft.",
+  "VTG"
+ ],
+ "resumen": "El 25 de enero de 2007, un vagón cisterna vacío que había transportado melaza y fue descargado con vapor en Budafok-Háros sufrió el colapso de su tanque mientras circulaba como parte del tren de mercancías n.º 63000 al entrar en la vía XVIII de la estación de Szolnok. El colapso provocó el patinaje de cuatro ejes del vagón y arrastró consigo otro vagón cisterna adyacente, dañando el mecanismo de agujas del desvío n.º 110b, derribando la señal K18 y deteriorando la vía en unos 150 metros. El tanque colapsó debido a la diferencia de presión generada al cerrarse la tapa del domo en caliente sin haberse enfriado el contenido interior hasta la temperatura ambiente.",
+ "causa_directa": "La tapa del domo del vagón cisterna se cerró antes de que el aire caliente interior se enfriara hasta la temperatura ambiente. La pieza de madera colocada para evitar el vacío desapareció durante el transporte, permitiendo el cierre de la tapa por gravedad. El enfriamiento del tanque cerrado generó una diferencia de presión interna-externa que colapsó el cuerpo del tanque, provocando la deformación geométrica del vehículo y su posterior descarrilamiento.",
+ "causas_sistemicas": "La norma tecnológica de descarga de Lesaffre Magyarország Kft. no establecía medidas para garantizar el enfriamiento de los vagones cisterna ni la despresurización tras la descarga, ni disposiciones sobre la medición de la temperatura interna ni sobre el momento y forma de cierre de las tapas de las válvulas de inspección. Tampoco se verificó tras la devolución del vagón si el enfriamiento había sido adecuado.",
+ "recomendaciones": [
+  "BA2007-0034-5-01: Se recomienda a Lesaffre Magyarország Kft. revisar su «Norma tecnológica» de «Descarga y entrega», incluyendo medidas para garantizar el enfriamiento y despresurización de los vagones cisterna tras la descarga, así como procedimientos de medición de temperatura interna y cierre de tapas de válvulas.",
+  "BA2007-0034-5-02: Se recomienda, a través de la Agencia Ferroviaria Europea, a las compañías ferroviarias de mercancías en la UE y a los transportistas con tecnologías similares que revisen las tecnologías de descarga existentes y realicen modificaciones para garantizar el enfriamiento y la despresurización de los vagones cisterna.",
+  "BA2007-0034-5-03: Se recomienda a MÁV Cargo Zrt. informar a sus clientes que realicen descargas con tecnologías similares sobre el incidente, sus causas y las medidas necesarias para evitar su repetición, especialmente sobre la medición de temperatura interna y el cierre correcto de las tapas de las válvulas de inspección."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1792403,
+ "lng": 20.1753294,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szolnok",
+ "estacion": "Szolnok"
+}

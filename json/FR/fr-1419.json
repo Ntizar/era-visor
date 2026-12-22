@@ -1,0 +1,42 @@
+{
+ "id": "fr-1419",
+ "pais": "FR",
+ "erail_id": "FR-1419",
+ "md_es": "md-es/FR/2012/Rapport_Mercues_VF_22052012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2012-009",
+ "titulo": "Descarrilamiento de un TER por derrumbe de muro de paramento al sur del túnel de Mercuès (Lot)",
+ "fecha_suceso": "2012-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Lot",
+  "pk": "593,932",
+  "linea": "Paris-Austerlitz a Toulouse",
+  "texto": "Vía 2, entre los PK 593,932 y 593,944, al sur del túnel de Mercuès, en la trinchera rocosa revestida que domina la línea ferroviaria"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 22 de mayo de 2012, el TER n.º 871644 en dirección a Brive-la-Gaillarde chocó a 88 km/h contra un amasijo de rocas procedentes del derrumbe de una parte del muro de paramento de piedra de sillería de una trinchera rocosa al sur del túnel de Mercuès. La locomotora descarriló y recorrió unos 300 metros, retenida por el raíl de seguridad sobre la plataforma ferroviaria que sobrevuela la carretera departamental RD 811 y el río Lot. No hubo víctimas. El derrumbe fue provocado por el deslizamiento de las masas rocosas a las que el muro estaba apoyado.",
+ "causa_directa": "Derrumbe de 12,50 metros de longitud de una parte del muro de paramento de la trinchera rocosa al sur del túnel de Mercuès, provocado por el deslizamiento de las masas rocosas a las que el muro de piedra de sillería estaba apoyado.",
+ "causas_sistemicas": "Tres factores contribuyeron: (1) los procedimientos de vigilancia separaban demasiado claramente el seguimiento de obras de arte del de obras en tierra, impidiendo un diagnóstico completo del estado de la trinchera rocosa revestida; (2) insuficiente consideración de los riesgos de deslizamiento de tierras identificados en los documentos públicos de información sobre riesgos graves; (3) ausencia de dispositivos simples de alerta en tiempo real del tráfico ferroviario ante riesgos de derrumbe o caída de piedras.",
+ "recomendaciones": [
+  "R1 (RFF, SNCF Infra): Definir y aplicar procedimientos y métodos de seguimiento de las obras mixtas que permitan asegurar su vigilancia en su globalidad, en particular cuando comprendan una obra en tierra sensible.",
+  "R2 (RFF, SNCF Infra): Tomar sistemáticamente en cuenta, en el conocimiento del entorno de las obras y en la definición de las modalidades de su vigilancia, los datos contenidos en los distintos documentos de información y prevención relativos a los riesgos naturales graves elaborados por los poderes públicos.",
+  "R3 (RFF, SNCF Infra): Elaborar, inspirándose en realizaciones carreteras y ferroviarias nacionales o extranjeras, dispositivos simples de alerta en tiempo real de los tráficos ferroviarios que puedan aplicarse rápidamente, a la espera de medidas permanentes, en caso de trastornos peligrosos que afecten a las obras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-05-22",
+ "titulo_erail": "Trains collision with an obstacle, 22/05/2012, Mercues, on the double track line between Cahors and Brive-la-gaillarde (France)",
+ "ubicacion_erail": "Mercues, on the double track line between Cahors and Brive-la-gaillarde",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

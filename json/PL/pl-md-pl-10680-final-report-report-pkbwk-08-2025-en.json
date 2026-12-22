@@ -1,0 +1,49 @@
+{
+ "id": "pl-md-pl-10680-final-report-report-pkbwk-08-2025-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2025/pl-10680 - final report - report pkbwk 08 2025_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 08/2025",
+ "titulo": "Colisión entre tren de pasajeros y furgoneta en paso a nivel Cat. A de la estación de Aleksandrów Kujawski, línea 18 Kutno–Piła Główna",
+ "fecha_suceso": "2025-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Aleksandrów Kujawski",
+  "provincia": null,
+  "pk": "90.472",
+  "linea": "18 Kutno – Piła Główna",
+  "texto": "Paso a nivel de categoría A en el pk 90.472 de la línea ferroviaria n.º 18 Kutno – Piła Główna, vía 101, área del operador de infraestructura PKP PLK S.A. Planta de Línea Ferroviaria de Bydgoszcz"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POLREGIO S.A."
+ ],
+ "resumen": "El 5 de mayo de 2025 a las 08:40 h, un tren de pasajeros (ROJ 55575) colisionó con una furgoneta en el paso a nivel de categoría A situado en el pk 90.472 de la línea 18 Kutno – Piła Główna, en la estación de Aleksandrów Kujawski. El trabajador que operaba el paso elevó los brazos de barrera a pesar de haber reconocido previamente la entrada del tren, permitiendo que vehículos de carretera entraran en el paso. El conductor de la furgoneta ignoró las señales acústicas del tren y cruzó la línea P4 que prohibía dicha maniobra. El material rodante, el vehículo y la infraestructura eran técnicamente aptos para el servicio.",
+ "causa_directa": "El trabajador del paso a nivel elevó los brazos de barrera a pesar de haber reconocido la entrada del tren ROJ 55575, permitiendo la entrada de vehículos en el paso. El conductor de la furgoneta entró en el paso a nivel cuando los semáforos prohibían el paso más allá de la señal de tráfico S2, no observó el entorno ni respondió a las señales acústicas del tren.",
+ "causas_sistemicas": "Organización inadecuada del puesto de trabajo del operador del paso a nivel, que impedía la observación adecuada de trenes y maniobras desde la dirección de la estación de Nieszawa Waganiec. Ausencia de medidas complementarias como radioteléfono, dispositivo SWDP o señalización de proximidad. Falta de señalización en el enlace entre la vía de acceso y la vía pública. Incumplimiento por parte del gestor de infraestructura PKP PLK S.A. de adoptar las medidas indicadas en la recomendación 3a del Informe PKBWK/01/2017 respecto a la conexión del sistema de tráfico semiautomático del paso con el sistema de la estación, pese a tener el riesgo registrado en el Punto 5.11.31 del Registro de Peligros.",
+ "recomendaciones": [
+  "La Autoridad de Carreteras del Voivodato en Bydgoszcz deberá renovar la señalización horizontal de las líneas P-4 y P-14 en la vía de acceso al paso, además de completar la línea P-4 en la plataforma del paso.",
+  "La Autoridad de Carreteras del Voivodato en Bydgoszcz deberá complementar la señal F-6a existente en la salida de la calle Halinowo con una señal A-9 en el giro a la derecha.",
+  "La Autoridad de Carreteras del Voivodato en Bydgoszcz deberá organizar el tráfico de modo que se prohíba salir de la vía de acceso hacia el paso a nivel.",
+  "PKP Polskie Linie Kolejowe S.A. deberá conectar el sistema de tráfico semiautomático del paso a nivel con el sistema de la estación haciendo que los aspectos mostrados por la señal dependan de la posición de los brazos de barrera, hasta que se modernice el equipo de señalización de la estación de Aleksandrów Kujawski.",
+  "PKP Polskie Linie Kolejowe S.A. deberá comprobar durante las inspecciones de pasos a nivel Cat. A la ergonomía de los puestos de trabajo del personal que opera los pasos a nivel y, si no se garantiza la observación adecuada de trenes y maniobras, adoptar las medidas apropiadas para minimizar el riesgo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-05-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.8758646,
+ "lng": 18.6963912,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aleksandrów Kujawski",
+ "estacion": "Aleksandrów Kujawski"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-10042",
+ "pais": "HU",
+ "erail_id": "HU-10042",
+ "md_es": "md-es/HU/2021/HU-10042 - 2021-0235-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0235-5",
+ "titulo": "Paso de señal en posición «¡Alto!» por tren de mercancías en la estación de Rákos (Hungría), 10 de marzo de 2021",
+ "fecha_suceso": "2021-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Rákos",
+  "provincia": null,
+  "pk": "15+60",
+  "linea": null,
+  "texto": "Señal de entrada «N» en posición «¡Alto!»; el tren se detuvo en el PK 15+60, más allá del indicador de límite de seguridad del desvío afectado desde la primera vía"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Train Hungary Magánvasút Kft."
+ ],
+ "resumen": "El 10 de marzo de 2021, el tren de mercancías n.º 44290-1 que llegaba a la estación de Rákos procedente de Rákoshegy pasó sin autorización la señal de entrada «N» en posición «¡Alto!». El maquinista no atendió la tercera llamada de atención tras el balizamiento de preaviso, activándose el dispositivo de vigilancia y de influencia en el tren (EVM), pero la frenada automática no fue eficaz debido a una avería técnica conocida previamente por la empresa ferroviaria. El tren se detuvo más allá del límite de seguridad del desvío. La empresa no había reparado el fallo del EVM ni verificaba los registros del registrador de velocidad, que contenían indicios claros de la avería.",
+ "causa_directa": "El maquinista no se preparó para detenerse ante la señal en posición «¡Alto!» y no atendió la tercera llamada de atención; el dispositivo de vigilancia y de influencia en el tren (EVM) ordenó la aplicación del freno, pero no fue eficaz debido a una avería técnica en la locomotora.",
+ "causas_sistemicas": "La empresa ferroviaria no cumplió la disposición de su sistema de gestión de la seguridad relativa a la verificación de los registros del registrador de velocidad y de distancia, pese a que presentaban indicios claros de la avería del EVM. Además, el sistema de gestión de la seguridad no establece un registro para la trazabilidad de los fallos de las locomotoras, y la empresa no dispone de uno.",
+ "recomendaciones": [
+  "BA2021-0235-5-01: Se recomienda al ITM (Sección Principal de Autoridad Ferroviaria), con responsabilidad de implantación en Train Hungary Magánvasút Kft., la revisión del sistema de gestión de la seguridad de la empresa ferroviaria y del cumplimiento de los procedimientos en él recogidos, prestando especial atención a la exactitud de las normas relativas a la trazabilidad de las averías técnicas de los vehículos y a su aplicación práctica, así como a la aplicación de las normas relativas a la verificación de los registros del registrador de velocidad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-10",
+ "titulo_erail": "SPAD, 10-03-21, Rákos station (Hungary)",
+ "ubicacion_erail": "Rákos Station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4889958,
+ "lng": 19.1728443,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákos",
+ "estacion": "Rákos"
+}

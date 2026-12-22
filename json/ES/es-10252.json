@@ -1,0 +1,45 @@
+{
+ "id": "es-10252",
+ "pais": "ES",
+ "erail_id": "ES-10252",
+ "md_es": "md-es/ES/2022/ES-10252 - 2022-46-0601-IF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "46/2022",
+ "titulo": "Retroceso no autorizado del tren Rodalies 77721 en el apeadero de El Papiol, Barcelona",
+ "fecha_suceso": "2022-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "El Papiol",
+  "provincia": "Barcelona",
+  "pk": null,
+  "linea": "L240",
+  "texto": "Vía I del apeadero de El Papiol, circuló en sentido contrario al bloqueo establecido hasta detenerse ante la señal E4 entrada a la estación de Molins de Rei"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "ADIF"
+ ],
+ "resumen": "El 1 de junio de 2022 a las 11:09 h el tren de Rodalies 77721, que cubría el trayecto entre Terrassa y Castellbisbal, realizó un retroceso no autorizado en la vía I del apeadero de El Papiol, circulando en sentido contrario al bloqueo establecido hasta detenerse ante la señal E4 de la estación de Molins de Rei. El maquinista confundió el apeadero de El Papiol con la estación de Castellbisbal, donde tenía prevista la rotación debido a las obras del tercer carril en la L240. No se logró establecer comunicación con el personal de conducción durante varios minutos, lo que obligó al RC a detener temporalmente otro tren y al CTC a contactar con el maquinista a través de un operador del Centro de Gestión.",
+ "causa_directa": "La confusión del apeadero de El Papiol con la estación de Castellbisbal, así como la falta de cumplimiento de los procedimientos que hubieran podido prevenir el inicio de la marcha y el propio retroceso no autorizado.",
+ "causas_sistemicas": "Falta de apreciación del riesgo (atención a dispositivos electrónicos durante maniobras, conducción en condiciones psico-físicas inadecuadas, inicio del servicio sin comprensión adecuada de la información). Falta de procedimientos adecuados de reincorporación al trabajo tras largos periodos de ausencia. Insuficiente comunicación, colaboración y coordinación entre mentores y maquinistas. Deficiencias en los exámenes psico-físicos de acceso y actualización. Limitaciones en personal cualificado y experimentado para supervisar maquinistas noveles. Necesidad de reforzar mecanismos de transmisión de información del servicio. Insuficiente formación teórica y práctica en instalaciones y señales. Falta de procedimientos formales de notificación en estaciones muy congestionadas.",
+ "recomendaciones": [
+  "046/2022-01: Implementar procedimientos de reincorporación al trabajo para maquinistas tras largos periodos de ausencia, considerando formación adicional y verificación del SMS sobre actualizaciones de infraestructura. Destinatario: RUs.",
+  "046/2022-02: Completar una nueva herramienta para exámenes psicológicos de maquinistas; verificar contenido y criterios de evaluaciones y tests de acceso y actualización; comprobar exámenes adicionales tras largos periodos de baja según motivos médicos. Destinatarios: NSA-ES y Centros Médicos Homologados (CMC).",
+  "046/2022-03: Promover supervisión y mentorización de maquinistas en sus tareas diarias; establecer coordinación, formación y procedimientos de mentorización continua para mejorar la comunicación y un entorno de confianza; evaluar disponibilidad de personal cualificado para supervisar maquinistas noveles. Destinatario: Renfe Viajeros.",
+  "046/2022-04: Reforzar la formación teórica y práctica de acceso y actualización para mejorar la apreciación del riesgo durante operaciones críticas de seguridad; concienciar al personal sobre sus obligaciones de reporte respecto a su aptitud para conducir. Destinatarios: RUs.",
+  "046/2022-05: Verificar los procedimientos de comunicación 'Ready-to-depart' cuando las comunicaciones verbales están operativamente restringidas, para evitar movimientos no autorizados. Destinatarios: RUs e IM.",
+  "046/2022-06: Aplicar la Recomendación Técnica 'RT1/2020' de la NSA-ES y garantizar que los maquinistas dispongan de tiempo suficiente antes del servicio para comprender la información esencial; establecer medidas de vigilancia para evaluar la comprensión y ofrecer apoyo si surgiera alguna complicación. Destinatario: RUs."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-01",
+ "titulo_erail": "Operational event, 1/6/2022, El Papiol (Barcelona)",
+ "ubicacion_erail": "El Papiol (Barcelona)",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

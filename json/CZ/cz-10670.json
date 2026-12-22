@@ -1,0 +1,40 @@
+{
+ "id": "cz-10670",
+ "pais": "CZ",
+ "erail_id": "CZ-10670",
+ "md_es": "md-es/CZ/2025/cz-10670 - final_report_ostrava_hl_n_cz-10670.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-496/2025/DI",
+ "titulo": "Descarrilamiento del tren Ex 1004 en la estación de Ostrava hl. n. por fallo en aguja de enlace n.º 103ab",
+ "fecha_suceso": "2025-04-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ostrava hl. n.",
+  "provincia": null,
+  "pk": "266,795",
+  "linea": null,
+  "texto": "aguja de enlace n.º 103ab (desvío de cruzamiento), vía férrea categoría estatal"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "RegioJet a.s."
+ ],
+ "resumen": "El 2 de abril de 2025 a las 6:54 h, el tren de larga distancia Ex 1004 descarriló en la aguja de enlace n.º 103ab de la estación de Ostrava hl. n. El descarrilamiento se produjo tras la desconexión mecánica del aparato de cambio electromotor de la barra de acoplamiento del desvío, sin que se garantizara la fuerza de retención requerida para asegurar las cuchillas en posición final. No hubo daños personales, pero los daños materiales ascendieron a 9 660 000 Kč.",
+ "causa_directa": "Desprendimiento del carril guía interior derecho del carril de soporte en la rama por la que circula el tren Ex 1004 de la aguja de enlace n.º 103ab, debido a que no se aseguró su bloqueo por fuerza en la posición final tras la desconexión mecánica previa del aparato de cambio electromotor, sin que la «Orden de obturación n.º 25011» lo ordenara.",
+ "causas_sistemicas": "Ausencia de procedimientos tecnológicos unívocos que definieran de forma completa y precisa la obligación de bloquear con cerradura de cambio portátil, cerradura de empuje portátil o cerradura de mordaza las agujas cuando, tras la desconexión del aparato de cambio electromotor, no se garantiza la fuerza de retención requerida y es necesario circular por ellas.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (autoridad nacional de seguridad): adoptar medidas que garanticen que Správa železnic y demás gestores de infraestructura incluyan en sus normativas internas procedimientos completos y precisos sobre qué cuchillas del desvío deben bloquearse, en qué posición y mediante qué tipo de cerradura portátil (cambio, empuje o mordaza), incluyendo si es necesario combinarlas, en situaciones donde tras la desconexión del aparato electromotor no se garantice la fuerza de retención y sea necesario circular por el desvío."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-04-02",
+ "titulo_erail": "Derailment of the long distance passenger train No. 1004 at Ostrava hl. n. station",
+ "ubicacion_erail": "Ostrava hl. n. station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

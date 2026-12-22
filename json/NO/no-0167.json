@@ -1,0 +1,45 @@
+{
+ "id": "no-0167",
+ "pais": "NO",
+ "erail_id": "NO-0167",
+ "md_es": "md-es/NO/2012/NO_21.08.2012_Evja.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/05",
+ "titulo": "Casi atropello en paso a nivel de Evja, cerca de Mjøndalen (línea de Sørland), tren 521, 22 de agosto de 2012",
+ "fecha_suceso": "2012-08-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Mjøndalen",
+  "provincia": null,
+  "pk": "64,632",
+  "linea": "Línea de Randsfjord (tramo Hokksund–Drammen)",
+  "texto": "Paso a nivel de Evja para peatones, pk 64,632 entre Steinberg y Mjøndalen"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 22 de agosto de 2012, el tren 521 estuvo a punto de atropellar a un joven que empujaba una bicicleta por el paso a nivel de Evja, cerca de la estación de Mjøndalen. La persona no advirtió la llegada del tren porque utilizaba un reproductor de música con auriculares. El tren impactó en la bicicleta desde atrás y por detrás, destruyéndola, pero la persona resultó ilesa. La visibilidad era buena en todas las direcciones. Este suceso presenta similitudes con atropellos previos en Hokksund (2011) y Viken/Gjøvik (2010).",
+ "causa_directa": "La persona cruzaba el paso a nivel escuchando música con auriculares, sin percibir la aproximación del tren.",
+ "causas_sistemicas": "El problema de la música en los oídos es recurrente y creciente. Se han registrado 15 ocurrencias en el plo de Evja desde agosto de 2000. El requisito de visibilidad basado en un tiempo de cruce de 3,75 segundos puede ser insuficiente para personas con niños, discapacidad o personas mayores.",
+ "recomendaciones": [
+  "Recomendación JB-2013-04T: A la Inspección Ferroviaria Noruega, que aconseje a la Administración Ferroviaria Nacional, en colaboración con otros gestores de infraestructura pertinentes, que evalúe la necesidad de campañas de concienciación sobre el uso de auriculares, la atención y la presencia mental en el panorama vial general."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El paso a nivel de Evja fue cerrado y suprimido el 28 de mayo de 2013 según circular Jernbaneverket S 54/2013.",
+ "fecha": "2012-08-21",
+ "titulo_erail": "Level crossing near miss, 21/08/2012, Evja level crossing (Norway)",
+ "ubicacion_erail": "Evja level crossing",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.7509402,
+ "lng": 10.0114625,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mjøndalen",
+ "estacion": "Mjøndalen"
+}

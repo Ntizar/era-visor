@@ -1,0 +1,46 @@
+{
+ "id": "nl-md-derailments-amsterdam-060605",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2005/Derailments Amsterdam-060605.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "M2005RV0606-04 / M2005RV0610-02",
+ "titulo": "Descarrilamientos en la Estación Central de Ámsterdam el 6 y el 10 de junio de 2005",
+ "fecha_suceso": "2005-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Estación Central de Ámsterdam",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Instalación occidental (lado oeste) de la Estación Central de Ámsterdam"
+ },
+ "entidades": [
+  "ProRail",
+  "Voestalpine Railpro",
+  "Railion",
+  "Strukton",
+  "AEA Technology (AEAT)",
+  "NedTrain",
+  "Inspectie V&W"
+ ],
+ "resumen": "El 6 de junio de 2005 un tren de mercancías que transportaba grava se descarriló a las 18:34 en el lado oeste de la Estación Central de Ámsterdam. La causa fue una llanta floja desprendida del eje trasero de un vagón de mercancías. Tras el primer descarrilamiento, los trabajos de reparación de la infraestructura fueron deficientes, lo que provocó un daño en un cambio de agujas y un segundo descarrilamiento el 10 de junio de 2005. Se concluyó que no existía una causa común entre ambos descarrilamientos ni con un tercero ocurrido el 15 de agosto.",
+ "causa_directa": "Primer descarrilamiento (6 de junio): llanta floja desprendida del eje trasero de un vagón de mercancías, sin abrazadera de llanta ni marcas de comprobación. Segundo descarrilamiento (10 de junio): cambio de agujas dañado como consecuencia de reparaciones deficientes de la infraestructura tras el primer descarrilamiento.",
+ "causas_sistemicas": "Deficiencias en el sistema de inspecciones técnicas antes de la salida; toma de decisiones defectuosa en relación con el elemento de puente instalado tras el primer descarrilamiento; falta de comprobación antes de transferir la responsabilidad sobre la vía; puntos débiles en los procedimientos de emergencia; normativa insuficiente.",
+ "recomendaciones": [
+  "Recomendaciones relativas al descarrilamiento del 6 de junio (destinatario no especificado en el texto disponible)",
+  "Recomendaciones relativas al descarrilamiento del 10 de junio (destinatario no especificado en el texto disponible)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe cubre los dos primeros descarrilamientos (6 y 10 de junio de 2005). Un tercer descarrilamiento ocurrió el 15 de agosto de 2005 y se investigó por separado.",
+ "fecha": "2005-06-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

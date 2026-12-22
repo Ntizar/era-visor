@@ -1,0 +1,48 @@
+{
+ "id": "de-md-untersuchungsbericht-11-11-13",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_11-11-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-11/075-3323",
+ "titulo": "Colisión entre dos trenes de mercancías en la vía 4 de la estación de Hosena (Alemania)",
+ "fecha_suceso": "2013-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hosena",
+  "provincia": null,
+  "pk": "88,485",
+  "linea": null,
+  "texto": "Vía 4 de la estación de Hosena, pk 88,485"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail Deutschland AG",
+  "Freightliner DE GmbH"
+ ],
+ "resumen": "El 11.11.2013 a las 18:26 h se produjo una colisión entre los trenes de mercancías DGS 90981 y GM 61649 en la vía 4 de la estación de Hosena. El GM 61649 recibió autorización para entrar en la vía 4, que seguía ocupada por el DGS 90981. La locomotora del GM 61649 quedó destruida y descarriló; varios vagones de ambos trenes descarrilaron y sufrieron graves daños, además de daños considerables en la infraestructura.",
+ "causa_directa": "La entrada del GM 61649 en el tramo de vía ocupado aún por el DGS 90981, provocada por actuaciones operativas erróneas del personal local en la central de maniobras B1 y en la central de aguja W3. El jefe de tráfico y el guardagujas no comprobaron adecuadamente que la vía 4 estaba libre antes de autorizar la entrada del GM 61649.",
+ "causas_sistemicas": "Ausencia de un sistema automático de ocupación de vías en la estación de Hosena, lo que obligaba a la comprobación visual de la vía libre. Deficiencias de iluminación nocturna que impedían la visibilidad completa del sector de comprobación de vía desde el puesto de maniobras W3. Falta de registro del DGS 90981 en el libro de circulación de la línea Schwarzbach–Schwarzkollm, lo que sugiere que fue 'olvidado' en la vía 4.",
+ "recomendaciones": [
+  "DB Netz AG informó a todos los encargados de tráfico y conmutadores sobre la problemática mediante instrucción especial sobre «Comprobación de la ruta» y «Momento de la entrega de autorizaciones para la circulación» en formaciones «Fit» y controles de puestos de trabajo.",
+  "Se dotó la estación de Hosena de un sistema automático de detección de libre circulación de vías con la instalación del central electrónico de señales.",
+  "Se adaptó la iluminación de las vías de la estación tras el suceso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4547472,
+ "lng": 14.0158266,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hosena / Hóznja",
+ "estacion": "Hosena / Hóznja"
+}

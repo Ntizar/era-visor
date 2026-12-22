@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-cz-26-05-2016-20160527-di-praha-hl-n",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2016/CZ 26.05.2016 20160527_DI_Praha_hl_n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1671/2016/DI",
+ "titulo": "Descarrilamiento del tren Sv 560 en la estación de tren Praha hl. n., República Checa",
+ "fecha_suceso": "2016-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha hl. n.",
+  "provincia": null,
+  "pk": "185,424",
+  "linea": null,
+  "texto": "aguja de enlace (desvío de cruzamiento) n.º 8a/b, vía férrea de ámbito estatal"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 27 de mayo de 2016 a las 11:08 h, el tren Sv 560 descarriló al salir de la estación Praha hl. n. al circular a través del desvío de cruzamiento n.º 8a/b, cuya placa base de la doble rana presentaba un estado técnico deficiente debido a soldaduras ejecutadas de forma no profesional. No hubo heridos y los daños materiales ascendieron a 2 917 276 Kč. La causa inmediata fue la circulación por una aguja en mal estado; la causa fundamental fue el incumplimiento de los procedimientos de inspección del gestor de la infraestructura SŽDC.",
+ "causa_directa": "Circulación del tren Sv 560 a través del desvío de cruzamiento n.º 8a/b con la placa de sujeción de la barra de retención del doble corazón en un estado técnico no satisfactorio.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía vinculados a la actividad de control e inspección, al no detectar el estado deficiente del desvío n.º 8a/b ni adoptar medidas. Ejecución no profesional de las soldaduras de las piezas de las placas de sujeción del doble corazón. Ausencia de procedimientos tecnológicos para la medición de vía en corazones dobles fijos, clasificación de grietas en soldaduras y resolución de las mismas.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): garantizar que los gestores de infraestructura creen procedimientos tecnológicos para la comprobación, evaluación de la gravedad de los defectos y método de reparación de grietas en las soldaduras de herraduras y bases de placas de apoyo.",
+  "A la Autoridad Ferroviaria (Drážní úřad): garantizar la implantación de la obligación para el gestor de infraestructura de registrar todos los trabajos de soldadura en todos los componentes de la superestructura ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-05-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

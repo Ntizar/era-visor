@@ -1,0 +1,52 @@
+{
+ "id": "uk-179",
+ "pais": "GB",
+ "erail_id": "UK-179",
+ "md_es": "md-es/UK/2006/060919_R172006_Carlisle_06022006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2006",
+ "titulo": "Descarrilamiento de una furgoneta de frenos con arado de balasto en Carlisle, 6 de febrero de 2006",
+ "fecha_suceso": "2006-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Carlisle",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Principal de la Costa Oeste",
+  "texto": "Punto 756A en el extremo norte de la estación de Carlisle"
+ },
+ "entidades": [
+  "Network Rail",
+  "EWS",
+  "First Engineering Track Renewals Division (FETRD)",
+  "WA Developments"
+ ],
+ "resumen": "Un tren de ingeniería (número de informe 6L57) descarriló en los puntos del extremo norte de la estación de Carlisle a las 13:20 horas del 6 de febrero de 2006. El tren transitaba tras su uso dentro de una posesión de ingeniería cerca de Barrow-in-Furness. El descarrilamiento se limitó a todas las ruedas de una furgoneta de frenos con arado Shark DB993747 en la parte trasera del tren. No hubo heridos y los daños fueron menores en la vía y en el vehículo.",
+ "causa_directa": "El arado de balasto en el extremo delantero de la furgoneta de frenos entró en contacto con un carril de circulación adyacente al aproximarse a un conjunto de puntos, porque durante el almacenamiento del arado las llaves de bloqueo no se colocaron.",
+ "causas_sistemicas": "No existía ningún medio secundario, ni mecánico ni procedimental, que asegurara que las llaves de bloqueo estaban colocadas antes de que la furgoneta de frenos con arado se desplazara del lugar.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: EWS): Asegurar que los consejos e instrucciones dados a los preparadores de trenes de obra en el Consejo del Resumen de Explotación Número 121 se incorporen a los procedimientos normales de trabajo.",
+  "Recomendación 2 (destinatario: EWS): Considerar proporcionar asistencia adicional a los preparadores de trenes respecto al almacenamiento del arado pintando las llaves de bloqueo de un color brillante y/o colocando avisos de recordatorio/advertencia en el exterior de los vehículos.",
+  "Recomendación 3 (destinatario: EWS): Volver a informar a los preparadores de trenes de obra de que deben recibir un CoR en el formato correcto, tal como se muestra en The White Pages, antes de aceptar los trenes de ingeniería tras su uso en posesiones.",
+  "Recomendación 4 (destinatario: EWS): Asegurar que el «billete de autorización / billete de conductor sustituto» no oficial se retire del uso.",
+  "Recomendación 5 (destinatario: Network Rail): Revisar sistemas, procedimientos y documentación para asegurar que los trenes que salen de las obras de ingeniería se encuentran en un estado seguro y operativamente seguro, considerando requisitos de personal competente y necesidades de competencia/formación.",
+  "Recomendación 6 (destinatarios: WAD y FETRD): Revisar sus procedimientos para asegurar que se identifique claramente a una persona competente adecuada para realizar las funciones requeridas durante la carga y descarga."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-02-06",
+ "titulo_erail": "Train derailment, 06/02/2006, Carlisle (North Junction) (United Kingdom)",
+ "ubicacion_erail": "Carlisle (North Junction)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.8902575,
+ "lng": -2.9330473,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carlisle",
+ "estacion": "Carlisle"
+}

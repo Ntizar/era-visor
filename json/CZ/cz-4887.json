@@ -1,0 +1,53 @@
+{
+ "id": "cz-4887",
+ "pais": "CZ",
+ "erail_id": "CZ-4887",
+ "md_es": "md-es/CZ/2015/CZ 07.09.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2803/2015/DI",
+ "titulo": "Colisión del tren regional Os 5449 con un camión en el paso a nivel P3540 de la estación de Šluknov, con descarrilamiento",
+ "fecha_suceso": "2015-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Šluknov",
+  "provincia": null,
+  "pk": "8,971",
+  "linea": null,
+  "texto": "Paso a nivel P3540, vía de estación n.º 1, cabecera de la estación de Šluknov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 7 de septiembre de 2015, el tren regional Os 5449 colisionó con un camión en el paso a nivel P3540 situado en la cabecera de la estación de Šluknov (pk 8,971), produciéndose el consiguiente descarrilamiento. El conductor del camión no respetó la señal luminosa y acústica del dispositivo de seguridad del paso a nivel y entró cuando se estaba emitiendo la alarma y se aproximaba el tren. Se registraron 7 heridos y daños por un total de 14 898 826 Kč.",
+ "causa_directa": "Entrada no autorizada del conjunto rodante (camión) en el paso a nivel en el momento en que se aproximaba un tren y se estaba emitiendo la señal de aviso del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "Sustitución del dispositivo de seguridad del paso a nivel mecánico con barreras (PZM) por uno con señalización luminosa sin barreras en el paso a nivel P3540, en el marco de la actuación inversora «Reconstrucción del dispositivo de paso a nivel luminoso pk 8,971 y 9,251» en el año 2005. Metodología incorrecta para el cálculo del momento de tráfico facilitada por SŽDC, que reducía el valor resultante e influía en la decisión sobre el equipamiento del paso a nivel con barreras o sin ellas.",
+ "recomendaciones": [
+  "A Správa železniční dopravní cesty, o. s.: aumentar la seguridad en el paso a nivel P3540 mediante la instalación de barreras mecánicas complementarias al PZS.",
+  "A Správa železniční dopravní cesty, o. s.: prestar mayor atención, en colaboración con los gestores de las vías, al mantenimiento y renovación de la señalización horizontal en las inmediaciones de los pasos a nivel.",
+  "A Správa železniční dopravní cesty, o. s.: realizar siempre un análisis integral de la solución en reconstrucciones y modernizaciones de pasos a nivel, evitando crear nuevos obstáculos que empeoren las condiciones visuales.",
+  "A Správa železniční dopravní cesty, o. s.: garantizar la máxima seguridad en pasos a nivel existentes protegidos con PZS luminoso sin barreras, aumentando su protección con barreras mecánicas; al planificar nuevos pasos a nivel, proyectar siempre protección con barrera mecánica.",
+  "A Správa železniční dopravní cesty, o. s.: no reducir el alcance de la protección de cruces a nivel sustituyendo protecciones con barreras por protecciones sin barreras.",
+  "A České dráhy, a. s.: exigir de forma estándar que el lado interior de las puertas que comunican el puesto del maquinista con el compartimento de pasajeros esté equipado con un pasamanos antipánico transversal.",
+  "A la Oficina Regional de la Región de Ústí: adoptar medidas en la carretera II/266 encaminadas a la realización de la señalización horizontal V18 «Freno psicológico óptico» hacia el paso a nivel P3540.",
+  "A la Oficina Regional de la Región de Ústí: prestar mayor atención, en colaboración con los operadores de la vía, al mantenimiento y renovación de la señalización horizontal en las inmediaciones de los pasos a nivel.",
+  "Al Drážní úřad: adoptar medidas que garanticen la realización de las recomendaciones anteriores también para el resto de transportistas, gestores de vías férreas, regionales y de servicio en la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2015-09-07",
+ "titulo_erail": "Level crossing accident, 07-09-15, Å luknov (Czech Republic)",
+ "ubicacion_erail": "Å luknov",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0064636,
+ "lng": 14.4615938,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Šluknov",
+ "estacion": "Šluknov"
+}

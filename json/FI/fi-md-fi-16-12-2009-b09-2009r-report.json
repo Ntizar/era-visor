@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-fi-16-12-2009-b09-2009r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/FI 16.12.2009 B09-2009R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B9/2009R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Lemettilä, Laukaa (Finlandia)",
+ "fecha_suceso": "2009-12-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Laukaa",
+  "pk": null,
+  "linea": "Jyväskylä–Äänekoski",
+  "texto": "Paso a nivel sin vigilancia de Lemettilä (Lemettilänmäentie / Lemettilän tasoristeys), Laukaa"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 16 de diciembre de 2009 a las 13:26 se produjo un accidente en el paso a nivel sin vigilancia de Lemettilä, en Laukaa (Finlandia). Una furgoneta Volkswagen Transporter (1998) con dos ocupantes se incorporó al paso a nivel por delante de un tren de mercancías (número 3365, locomotora diésel Dv12 y 23 vagones) que realizaba el trayecto desde Jyväskylä hasta Äänekoski. El conductor y el pasajero de la furgoneta fallecieron de forma inmediata a causa de las heridas sufridas en la colisión. Los daños al material rodante ascendieron a 1 300 €; la furgoneta quedó totalmente destruida.",
+ "causa_directa": "El conductor de la furgoneta se incorporó al paso a nivel sin detenerse, probablemente porque no detectó el tren que se aproximaba por la derecha. La observación se vio dificultada porque el paso a nivel aparenta ser inofensivo al aproximarse, pero era excepcionalmente exigente debido a la proximidad de una carretera, la caída del perfil de la carretera, las deficiencias en la visibilidad y el deslumbramiento del sol desde la dirección de llegada del tren.",
+ "causas_sistemicas": "Condiciones geométricas y de visibilidad deficientes del paso a nivel sin vigilancia: proximidad de una carretera al paso a nivel, caída del perfil de la carretera antes del cruce, obstáculos a la visibilidad y deslumbramiento solar. El paso a nivel carecía de dispositivos de advertencia automáticos (barreras o semibarreras).",
+ "recomendaciones": [
+  "Eliminar el paso a nivel sin vigilancia de Lemettilä.",
+  "Si no se lleva a cabo la eliminación, dotar el paso a nivel de una instalación de semibarreras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "at-595",
+ "pais": "AT",
+ "erail_id": "AT-595",
+ "md_es": "md-es/AT/2007/Kollision_Goetzendorf_12.10.2007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.082-II/BAV/UUB/SCH/2007",
+ "titulo": "Colisión del tren Z 2699 con un grupo de personas en la estación de Götzendorf el 12 de octubre de 2007",
+ "fecha_suceso": "2007-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Götzendorf",
+  "provincia": null,
+  "pk": "26,345",
+  "linea": "11801 Wien Südbahnhof – Frontera estatal hacia Nickelsdorf (Hegyeshalom)",
+  "texto": "Vía 2 de la estación de Götzendorf, junto a la señal de salida H2"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Traktion GmbH",
+  "LTE Logistik- und Transport GmbH"
+ ],
+ "resumen": "El 12 de octubre de 2007, tres técnicos de seguridad de ÖBB-Infrastruktur were trabajando en la vía 2 de la estación de Götzendorf para verificar el imán de vía PZB de la señal de salida H2 tras unos trabajos nocturnos. Los tres técnicos no se registraron ante el jefe de circulación ni adoptaron medidas de protección, y fueron arrollados por el tren Z 2699 que entraba a 85 km/h a las 9:21 h, resultando fallecidos. Se presume que los técnicos centraron su atención en el paso del tren Z 7614 por la vía contigua y no percibieron el Z 2699.",
+ "causa_directa": "Los tres técnicos de señalización y seguridad trabajaron en la zona de peligro de las vías sin adoptar las medidas de protección correspondientes y sin notificar los trabajos al Jefe de Estación competente de Götzendorf para acordar el bloqueo de la vía 2 o una cuadrilla protegida contra riesgos.",
+ "causas_sistemicas": "La liberación de la vía 2 se realizó sin verificar el montaje correcto ni la funcionalidad del imán de vía PZB tras los trabajos nocturnos. La desmontaje y montaje del imán fue realizado por empleados de la línea especializada Vía en ausencia de técnicos de seguridad. No se pudo presentar prueba de la instrucción conforme al §14 de la Ley Federal de Protección de los Trabajadores para uno de los empleados accidentados.",
+ "recomendaciones": [
+  "IM ÖBB-Infrastruktur Betrieb AG debe garantizar, mediante instrucciones de trabajo o de procedimiento, que tras cualquier trabajo en instalaciones PZB la funcionalidad y el montaje correcto sean verificados por un técnico formado adecuadamente antes de reanudar la operación o levantar el bloqueo de la vía.",
+  "IM ÖBB-Infrastruktur Betrieb AG debe asegurar información y formación sostenibles de todos los empleados afectados de los ISC sobre las medidas de protección necesarias para los trabajos en la zona de vías, en el marco de formaciones periódicas conforme al Reglamento de Protección de los Trabajadores Ferroviarios. El cumplimiento debería ser verificado puntualmente por la empresa ferroviaria o autoridad laboral competente."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-10-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12/10/2007, Strecke 11801, Wien Südbahnhof - Staasgrenze n. Nickelsdorf (Hegyeshalom) (Austria)",
+ "ubicacion_erail": "Strecke 11801, Wien Südbahnhof - Staasgrenze n. Nickelsdorf (Hegyeshalom)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0257099,
+ "lng": 16.5863078,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Götzendorf an der Leitha",
+ "estacion": "Götzendorf an der Leitha"
+}

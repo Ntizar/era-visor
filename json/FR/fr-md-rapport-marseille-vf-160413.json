@@ -1,0 +1,40 @@
+{
+ "id": "fr-md-rapport-marseille-vf-160413",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2013/Rapport_Marseille_VF-160413.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un TER y una grúa móvil en un paso a nivel de Marsella (13) el 16 de abril de 2013",
+ "fecha_suceso": "2013-04-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Bouches-du-Rhône",
+  "pk": null,
+  "linea": "Marseille-Saint-Charles – Miramas",
+  "texto": "Paso a nivel del boulevard des Dames en Marsella (Bouches-du-Rhône)"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 16 de abril de 2013, un tren regional exprés (TER) que circulaba entre Marsella Saint-Charles y Toulon colisionó con una grúa móvil que realizaba obras viales en el paso a nivel del boulevard des Dames en Marsella. La grúa, tras terminar sus trabajos, no pudo retroceder por la presencia de vehículos aparcados y quedó bloqueada sobre las vías, sin que sus conductores advirtieran la llegada del tren. El tren impactó la parte trasera de la grúa, arrancando la superestructura y lanzando escombros contra los coches, hiriendo a varios pasajeros. No hubo fallecidos.",
+ "causa_directa": "La grúa móvil quedó inmovilizada sobre el paso a nivel al no poder retroceder debido a vehículos aparcados en la calzada, y los ocupantes no advirtieron la llegada del tren, no activando las barreras ni el aviso acústico.",
+ "causas_sistemicas": "Falta de visibilidad desde la grúa hacia la vía férrea; ausencia de un dispositivo de señalización adecuado detrás de la grúa para advertir al conductor del tren; la configuración del entorno urbano (aparcamiento de vehículos, edificación) dificultó la percepción mutua entre la grúa y el tren.",
+ "recomendaciones": [
+  "A SNCF Réseau: instalar paneles reflectantes o balizas luminosas en la parte trasera de las señales de STOP A Y SIGUIENDO EL ALTAVOZ para mejorar la visibilidad nocturna del cruce.",
+  "A los conductores de vehículos pesados que circulan por pasos a nivel: extremar la precaución y verificar que pueden retroceder libremente antes de situarse sobre la calzada en el cruce."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-04-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

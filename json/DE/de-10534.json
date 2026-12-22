@@ -1,0 +1,44 @@
+{
+ "id": "de-10534",
+ "pais": "DE",
+ "erail_id": "DE-10534",
+ "md_es": "md-es/DE/2024/de-10534 final report excerpts v1.0 collision mannheim rbf 07032024.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de tren al pasar señal sin autorización en la estación de clasificación de Mannheim el 07/03/2024",
+ "fecha_suceso": "2024-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "estación de clasificación de Mannheim",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vías de llegada K, terraplén de clasificación A, señal de maniobras ligera 602II"
+ },
+ "entidades": [
+  "Deutsche Bahn AG"
+ ],
+ "resumen": "El 07/03/2024 a las 09:21 h, el DGS 43373 al entrar en la estación de clasificación de Mannheim pasó sin autorización la señal de maniobras ligera 602II que indicaba alto. En el terraplén de clasificación A, la maniobra colisionó con la locomotora de maniobras Aଶ detenida. Los dos conductores sufrieron heridas leves y hubo daños materiales en material rodante e infraestructura.",
+ "causa_directa": "El conductor del DGS 43373 pasó sin autorización la señal de maniobras ligera 602II que indicaba alto, por falta de fiabilidad operativa (no reconoció la señal de mástil blanco-rojo-blanco). Además, la señal no estaba equipada con imán de vía de 2.000 Hz, por lo que no hubo parada automática del tren.",
+ "causas_sistemicas": "No existe requisito de planificación para que las señales de destino en estaciones de clasificación estén equipadas con PZB. La falta de equipamiento PZB se remonta a principios de planificación de la época de la Deutsche Bundesbahn y se ha mantenido como statu quo desde la reorganización en Deutsche Bahn AG. El gestor de infraestructura había identificado previamente el problema de la falta de señalización de preaviso pero no aplicó los requisitos reforzados a la estación de clasificación de Mannheim.",
+ "recomendaciones": [
+  "Recomendación 16/2025 – Destinatario: Autoridad de seguridad / Gestor de infraestructura. Se recomienda que las señales de maniobras que pueden utilizarse regularmente como señales de destino para los movimientos de trenes se sometan a una evaluación de riesgos de conformidad con el Reglamento (UE) 2018/762, Anexo II, punto 3.1.1.1, en relación con su equipamiento con imanes de vía de 2000 Hz."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-03-07",
+ "titulo_erail": "Trains collision, 7/3/2024, Mannheim Rbf.",
+ "ubicacion_erail": "Mannheim Rbf.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.459238,
+ "lng": 8.5127941,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mannheim Rbf",
+ "estacion": "Mannheim Rbf"
+}

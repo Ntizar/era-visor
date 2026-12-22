@@ -1,0 +1,39 @@
+{
+ "id": "de-10636",
+ "pais": "DE",
+ "erail_id": "DE-10636",
+ "md_es": "md-es/DE/2024/de-10636 final report v1.1 trains collision bf. dorsfeld 20241122.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2024-11/005-3323",
+ "titulo": "Colisión entre tren de mercancías DGS 42506 y tren de obras en la estación de Dorsfeld (Alemania)",
+ "fecha_suceso": "2024-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "BfDorsfeld",
+  "provincia": null,
+  "pk": "258",
+  "linea": null,
+  "texto": "Vía 2 de la estación de Dorsfeld, km 25,8"
+ },
+ "entidades": [
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 22 de noviembre de 2024, hacia las 01:06 h, el tren de mercancías DGS 42506, en trayecto de Germersheim a Amberes-Zuid (Bélgica), colisionó con un tren de obras estacionado en la vía 2 de la estación de Dorsfeld. La causa principal fue que la jefa de maniobras (Fdl-in) autorizó la entrada del tren en una vía que seguía ocupada por vehículos de obras, al no tener información precisa sobre dicha ocupación. Una persona resultó gravemente herida y dos levemente heridas, con daños materiales estimados en aproximadamente 4.900.000 euros.",
+ "causa_directa": "La jefa de maniobras (Fdl-in) autorizó la circulación del tren DGS 42506 hacia la vía 2 de la estación de Dorsfeld, que estaba ocupada por vehículos de obras, incumpliendo el Principio Operativo Fundamental n.º 1 que exige garantizar distancia segura entre trenes.",
+ "causas_sistemicas": "Deficiencias en la gestión y comunicación de la información sobre la ocupación de vías principales tras bloqueos o trabajos de construcción; falta de un sistema uniforme del EIU para transferir y gestionar la información de ocupación de vías a la Fdl; múltiples déficits de actuación de la jefa de maniobras en los procesos operativos; el BÜB emitió una comunicación de vía libre basándose en una suposición subjetiva sin realizar una constatación exhaustiva; sucesos anteriores de naturaleza similar no fueron corregidos sistémicamente.",
+ "recomendaciones": [
+  "Recomendación 15/2025 – Destinatario: Autoridad de seguridad / EIU. Mejorar la gestión de la información de la ocupación restante de vías principales, en particular tras cortes con base en instrucciones escritas, estados de vías de obra, cortes de vía, bifurcaciones de trenes o cambio a otras circulaciones de trenes, conforme al Reglamento Delegado (UE) 2016/762, Anexo II, criterio 4.4.3 a) a g)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2024-11-22",
+ "titulo_erail": "Trains collision, 22/11/2024, Dorsfeld",
+ "ubicacion_erail": "Dorsfeld",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

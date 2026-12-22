@@ -1,0 +1,49 @@
+{
+ "id": "it-md-relazione-finale-ceglie-francavilla-10072018",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2017/relazione finale_Ceglie_Francavilla_10072018.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "No colisión entre los trenes TVAT 269 y TVAT 260 en el tramo Ceglie Messapica–Francavilla Fontana (línea Martina Franca–Lecce)",
+ "fecha_suceso": "2017-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ceglie Messapica",
+  "provincia": null,
+  "pk": "27+650 – 28+300",
+  "linea": "Martina Franca – Lecce",
+  "texto": "Tramo de vía única entre las estaciones de Ceglie Messapica y Francavilla Fontana, en tramo recto y en plano"
+ },
+ "entidades": [
+  "Ferrovie del Sud Est e Servizi Automobilistici S.r.l.",
+  "Rete Ferroviaria Italiana SpA"
+ ],
+ "resumen": "El 11/09/2017 sobre las 19:20 h, en la línea Martina Franca–Lecce gestionada por Ferrovie del Sud Est, los trenes TVAT 260 y TVAT 269 ocuparon simultáneamente el tramo de vía única entre Ceglie Messapica y Francavilla Fontana. Ambos trenes habían recibido autorización del DCO para circular superando señales de salida en vía impedida, debido a un fallo del bloqueo por contador de ejes provocado por condiciones meteorológicas adversas. Los trenes se avistaron mutuamente y se detuvieron a unos 600 m de distancia, sin daños personales ni materiales.",
+ "causa_directa": "Ocupación simultánea del tramo entre Ceglie Messapica y Francavilla Fontana por parte de los trenes TVAT 260 y TVAT 269, debida a una gestión incorrecta del tráfico por parte del regulador de la circulación (DCO) que operaba en condiciones degradadas.",
+ "causas_sistemicas": "Condiciones de trabajo del DCO; disponibilidad técnica insuficiente con fallos repetidos de las instalaciones de seguridad (bloqueo por contador de ejes); dependencia del factor humano del nivel de seguridad del régimen de circulación aplicado en condiciones degradadas; incumplimiento sustancial del D.Lgs. 112/2015 y del Decreto MIT 05/08/2016 en cuanto a la adopción efectiva del sistema de gestión de la seguridad.",
+ "recomendaciones": [
+  "Recomendación n.º 1 (28.11.2017) a Ferrovie del Sud-Est: garantizar que en condiciones de avería de puestos periféricos CTC en líneas de vía única, cuando los puestos telecontrolados afectados no estén atendidos, el personal de los trenes intervenga en el control de los cruces.",
+  "Recomendación n.º 2 a ANSF y Dirección General MIT: asegurar que los gestores de infraestructuras, en condiciones de degradación por averías técnicas, hayan identificado procedimientos operativos que garanticen la aceptabilidad de los riesgos asociados, previendo también la remodelación del servicio.",
+  "Recomendación n.º 3 a ANSF y Dirección General MIT: solicitar a los gestores de infraestructuras una evaluación de las posibles criticidades relacionadas con interferencias entre DCO que operen simultáneamente en el mismo entorno.",
+  "Recomendación n.º 4 a ANSF y Dirección General MIT: verificar que gestores de infraestructura y empresas ferroviarias lleven a cabo actividades adecuadas y estructuradas de formación, mantenimiento de competencias y control del cumplimiento normativo para el personal dedicado a actividades de seguridad.",
+  "Recomendación n.º 5 a ANSF y Dirección General MIT: verificar que ante la reiteración continua de averías de sistemas de seguridad los gestores de infraestructuras identifiquen las causas técnicas y realicen intervenciones resolutivas definitivas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.6469604,
+ "lng": 17.522042,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ceglie Messapica",
+ "estacion": "Ceglie Messapica"
+}

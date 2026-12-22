@@ -1,0 +1,47 @@
+{
+ "id": "it-3171",
+ "pais": "IT",
+ "erail_id": "IT-3171",
+ "md_es": "md-es/IT/2013/IT 01.12.2013 Relazione_finale_d___indagine_relativa__azioni_Tecniche_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/287/2014/7.L-9",
+ "titulo": "Descarrilamiento del tren regional 3546 por inundación en la línea Foggia-Potenza, tramo Cervaro-Ordona (Italia)",
+ "fecha_suceso": "2013-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "15+450",
+  "linea": "Foggia-Potenza (tramo Cervaro-Ordona)",
+  "texto": "PK 15+450, proximidades de un pequeño puente hidráulico sobre el arroyo Carapelle y canal Ponte Rotto; punto de detención del tren en PK 15+364"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "Red Ferroviaria Italiana S.p.A. (RFI)"
+ ],
+ "resumen": "El 01/12/2013 el tren regional n.º 3546 de Trenitalia, compuesto por la automotora ALn 668 mat. 3132, circulaba entre Potenza y Foggia cuando a las 22:48, en las proximidades del PK 15+450, se produjo la eliminación de un tramo del terraplén ferroviario como consecuencia de una intensa inundación con desbordamiento del arroyo Carapelle y del canal Ponte Rotto. La vía sufrió intrusión por socavación del terraplén y el tren descarriló, deteniéndose en posición oblicua en el PK 15+364. El maquinista y el jefe de tren resultaron gravemente heridos, así como dos pasajeros con lesiones leves. La línea permaneció cerrada unos cuatro meses hasta marzo de 2014.",
+ "causa_directa": "Descarrilamiento debido a la intrusión del armamento causada por la eliminación de un tramo del terraplén ferroviario subyacente como efecto de un evento de inundación de notable magnitud con desbordamiento del arroyo Carapelle y del canal Ponte Rotto. Causa directa correlacionada: inadecuada evacuación de los caudales de inundación por parte de las obras hidráulicas del tramo, que determinó la socavación del terraplén.",
+ "causas_sistemicas": "La infraestructura no estaba adecuadamente dimensionada para fenómenos aluvionales, pese a que episodios análogos se habían registrado en 1983, 1985, 2003 y 2012. Las obras de consolidación realizadas tras la inundación de 2003 no fueron completamente idóneas ni adherentes a las previsiones proyectuales. El tramo no estaba clasificado como «punto singular» en el sistema In.Rete 2000 de RFI, por lo que no se activaron procedimientos de control extraordinario. Los sensores hidrométricos no se instalaron desde el evento de 2003. Además, las graves lesiones se agravaron por bordes afilados y rebajas en la cabina y por la falta de anclaje del asiento del conductor al suelo.",
+ "recomendaciones": [
+  "A la ANSF: esforzarse para que RFI continúe el análisis para verificar la correspondencia efectiva de la clasificación de puntos singulares con el dato real, actualizando la casuística de eventos meteorológicos de particular intensidad, y que adopte medidas preventivas adecuadas en los puntos identificados como de riesgo.",
+  "A la ANSF: evaluar la oportunidad de seguir y estimular procesos de coordinación a medio plazo con los Entes responsables de la gestión del territorio, orientados a la gestión coordinada de problemáticas de seguridad hidrogeológica.",
+  "A la ANSF: esforzarse para que las empresas de transporte ferroviario preparen mejoras de la seguridad de conducción del material rodante y de las condiciones de habitabilidad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2013-12-01",
+ "titulo_erail": "Train derailment, 12/1/2013, km 10+200 line Foggia - Metaponto (Italy)",
+ "ubicacion_erail": "km 10+200 line Foggia - Metaponto",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.4659474,
+ "lng": 15.555882,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Foggia",
+ "estacion": "Foggia"
+}

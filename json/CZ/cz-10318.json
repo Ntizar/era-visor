@@ -1,0 +1,46 @@
+{
+ "id": "cz-10318",
+ "pais": "CZ",
+ "erail_id": "CZ-10318",
+ "md_es": "md-es/CZ/2022/CZ-10318 - Final_report_Stritez_nad_Becvou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3517/2022/DI",
+ "titulo": "Colisión del tren regional Os 14342 con un camión con descarrilamiento en el paso a nivel P7414 entre Střítež nad Bečvou y Valašské Meziříčí",
+ "fecha_suceso": "2022-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Valašské Meziříčí",
+  "provincia": null,
+  "pk": "3,779",
+  "linea": "Rožnov pod Radhoštěm – Valašské Meziříčí",
+  "texto": "Paso a nivel P7414, pk 3,779, vía abierta entre el puesto de tráfico D3 Střítež nad Bečvou y la estación ferroviaria de Valašské Meziříčí"
+ },
+ "entidades": [
+  "Správa železnic",
+  "ARRIVA vlaky, s. r. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 11 de octubre de 2022, a las 14:50 h, el tren regional de pasajeros Os 14342 colisionó con un camión en el paso a nivel P7414, situado entre el puesto de tráfico D3 Střítež nad Bečvou y la estación de Valašské Meziříčí (pk 3,779). La colisión provocó el descarrilamiento de dos coches del tren (KŘV-A 948.202-7 y KŘV-B 948.702-6). El suceso dejó 6 heridos y daños materiales por un total de 19 548 932 CZK. La causa fue la entrada no autorizada del camión en el paso a nivel pese a la señalización luminosa y acústica de alerta.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P7414 en el momento en que se aproximaba el tren Os 14342, causada por la actuación del conductor del camión, que no respetó la alerta luminosa y acústica del dispositivo de seguridad del paso a nivel y no se cercioró de si podía cruzarlo con seguridad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Oficina de Ferrocarriles (DÚ): adoptar una medida que garantice la dotación del paso a nivel P7414 con barreras que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa en estado de alerta."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Hallazgo complementario: en el operador ferroviario ARRIVA, un dispensador de agua potable ubicado en la zona de acceso del KŘV-A 948.202-7 no estaba debidamente asegurado contra el movimiento, lo que provocó su desplazamiento incontrolado durante el accidente. Suceso anterior similar en el mismo paso a nivel P7414 el 14 de marzo de 2022 (colisión del tren Os 3912 con un camión, sin lesiones).",
+ "fecha": "2022-10-11",
+ "titulo_erail": "Level crossing accident, 11-10-22, Střítež nad Bečvou operating point and Valašské Meziříčí station (Czech Republic) ",
+ "ubicacion_erail": "Střítež nad Bečvou operating point and Valašské Meziříčí station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4746011,
+ "lng": 17.9606825,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Valašské Meziříčí",
+ "estacion": "Valašské Meziříčí"
+}

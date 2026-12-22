@@ -1,0 +1,43 @@
+{
+ "id": "no-6123",
+ "pais": "NO",
+ "erail_id": "NO-6123",
+ "md_es": "md-es/NO/2019/NO-6123 - 2021-05 Temarapport lagerhavari.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Bane 2021/05",
+ "titulo": "Informe temático sobre dos descarrilamientos por avería de rodamientos de eje en vagones Lgns (Noruega)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Dos incidentes en Noruega: 7 de noviembre de 2019 y 27 de marzo de 2020. Se mencionan los lugares Bergen y Bergseng."
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Mantena AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "Informe temático que analiza dos descarrilamientos ocurridos el 7 de noviembre de 2019 y el 27 de marzo de 2020, ambos con el mismo tipo de vagón de mercancías de dos ejes (Lgns) de CargoNet AS. En ambos casos, la avería de un rodamiento de eje provocó calentamiento y deformación del rodamiento y del eje de la rueda, causando la pérdida de posición de la rueda y el descarrilamiento. Los componentes quedaron muy dañados por el calor y las cargas elevadas, dificultando la interpretación del patrón de daños. La investigación también detectó daños por paso de corriente eléctrica en rodamientos de eje inspeccionados al microscopio, algo no considerado previamente como un problema significativo.",
+ "causa_directa": "Avería del rodamiento de eje que provocó calentamiento y deformación del rodamiento y del eje de la rueda del vagón, causando que la rueda perdiera su posición y se saliera de la vía.",
+ "causas_sistemicas": "Falta de documentación completa del proceso de mantenimiento de rodamientos de eje por parte del proveedor Mantena AS (prácticas establecidas y valoraciones subjetivas no documentadas). Ausencia de sistemas de supervisión que captaran señales de sobrecalentamiento con antelación. Daños por erosión por paso de corriente eléctrica detectados en una proporción significativa de rodamientos sin haber sido considerados previamente como un problema importante. Falta de colaboración entre agentes para abordar estos riesgos sistémicos.",
+ "recomendaciones": [
+  "Recomendación 2021/12T: La Autoridad Ferroviaria Noruega debería solicitar a CargoNet AS que coopere con Mantena AS para documentar los tipos de daños encontrados en rodamientos de eje descartados durante las inspecciones.",
+  "Recomendación 2021/13T: La Autoridad Ferroviaria Noruega debería solicitar a Bane NOR SF que coordine la colaboración entre agentes pertinentes para registrar las causas, el alcance y la gravedad de la erosión por corriente de fuga en rodamientos de eje.",
+  "Recomendación 2021/14T: La Autoridad Ferroviaria Noruega debería solicitar a Bane NOR SF que, en colaboración con las partes relevantes, examine la eficacia del sistema actual y las necesidades futuras de monitorización de fallos en el material rodante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-07",
+ "titulo_erail": "Train derailment, 07-11-19, Bergen central station (Norway)",
+ "ubicacion_erail": "Bergen central station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "uk-529",
+ "pais": "GB",
+ "erail_id": "UK-529",
+ "md_es": "md-es/UK/2008/090914_R242009_Leigh_on_Sea_26042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "24/2009",
+ "titulo": "Colisión de un tren de ingeniería con otro tren detenido entre Leigh-on-Sea y Chalkwell, 26 de abril de 2008",
+ "fecha_suceso": "2008-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Leigh-on-Sea",
+  "provincia": null,
+  "pk": null,
+  "linea": "London Fenchurch Street – Shoeburyness",
+  "texto": "Entre Leigh-on-Sea y Chalkwell, dentro de un lugar de trabajo (site) entre Pitsea Junction y Shoeburyness"
+ },
+ "entidades": [
+  "Network Rail",
+  "Balfour Beatty Rail Infrastructure Services",
+  "GB Rail Freight (First GBRf)",
+  "English Welsh and Scottish Railway (EWS)"
+ ],
+ "resumen": "El 26 de abril de 2008, la locomotora 66719 que operaba el tren de ingeniería 6T64 colisionó con la parte trasera del tren 6T63 a unos 15 mph (22 km/h) entre Leigh-on-Sea y Chalkwell, dentro de una zona de trabajo para obras de renovación de vía. Dos vagones del tren 6T64 sufrieron daños graves y los topes de la locomotora resultaron dañados. No se registraron lesiones. El maquinista no controló la velocidad del tren y no reconoció que se encontraba dentro del lugar de trabajo, en un estado de fatiga agravado por su patrón de turnos.",
+ "causa_directa": "El maquinista no controló la velocidad del tren para poder detenerse antes de alcanzar el tren detenido en la vía situada por delante.",
+ "causas_sistemicas": "La planilla base de First GBRf incluía una hora de inicio inconsistente, un período de descanso prohibitivo y un patrón de turno inverso que contribuyeron a la fatiga del maquinista. La ausencia de un procedimiento formal documentado de comunicación entre el Supervisor de Ingeniería, el maquinista y la persona competente. Los procesos de planificación de Balfour Beatty y Network Rail no destacaron los riesgos asociados a la gestión del movimiento de trenes de ingeniería dentro de una única zona de trabajo grande. Se observó que trenes de ingeniería circulaban dentro de la zona de trabajo a velocidades superiores al paso del pie sin que se informara al Supervisor de Ingeniería.",
+ "recomendaciones": [
+  "Necesidad de un procedimiento de comunicación documentado entre un Supervisor de Ingeniería, un maquinista y una 'persona competente'",
+  "Mejorar los procesos de planificación, cuestionamiento y evaluación de riesgos relativos a la duración de las vías ocupadas (possessions) y las zonas de trabajo",
+  "Identificar los riesgos cuando existen múltiples movimientos de trenes de ingeniería dentro de largas vías ocupadas y zonas de trabajo, incorporando este riesgo en la lista de peligros del paquete de la Persona a Cargo de la Vía Ocupada (PICOP)",
+  "Mejorar los procesos de planificación utilizados para elaborar los planes de ocupación (possession plans)",
+  "Definir los requisitos del Libro de Reglas para el Supervisor de Ingeniería y la función y competencia de la 'persona competente'"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-26",
+ "titulo_erail": "Trains collision, 26/04/2008, Leigh on Sea (United Kingdom)",
+ "ubicacion_erail": "Leigh on Sea",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5412775,
+ "lng": 0.6399567,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leigh-on-Sea",
+ "estacion": "Leigh-on-Sea"
+}

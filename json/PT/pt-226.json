@@ -1,0 +1,38 @@
+{
+ "id": "pt-226",
+ "pais": "PT",
+ "erail_id": "PT-226",
+ "md_es": "md-es/PT/2006/RF_F2021_03_PT_226_PN_BBaixa_2006nov07.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20061107",
+ "titulo": "Colisión de tren con furgoneta en el paso a nivel 62,542 de la Linha da Beira Baixa, cerca de Rodão (Portugal)",
+ "fecha_suceso": "2006-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Estação de Rodão",
+  "provincia": null,
+  "pk": "62,542",
+  "linea": "Linha da Beira Baixa",
+  "texto": "Paso a nivel automatizado con semibarreras entre las estaciones de Fratel y Rodão, parroquia y municipio de Vila Velha de Rodão"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 25625, formado por la UTE 2261 con destino a Castelo Branco, colisionó con un vehículo automóvil ligero de mercancías inmovilizado sobre el tablero del paso a nivel automatizado del pk 62,542 de la Linha da Beira Baixa. El primer bogie del tren pasó por encima del vehículo rodoviario, descarrilando, y el automóvil quedó atrapado debajo del primer vehículo de la unidad triple mientras esta continuó hacia el interior del túnel. La circulación se interrumpió hasta las 16:50, efectuándose transbordo por carretera. Se registraron 2 lesiones leves en la tripulación y 1 usuario del paso a nivel.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el expediente mediante informe fáctico sin análisis ni conclusiones sobre causas, dado que no constituía accidente grave según el Decreto-Ley n.º 393/2007, la investigación original fue realizada por el INTF (no independiente), habían transcurrido muchos años y no se esperaban nuevos aprendizajes relevantes. Como acciones posteriores, se sustituyó el firme del paso a nivel por tableros sintéticos con mejores características de adherencia y se mejoraron los accesos a la vía.",
+ "fecha": "2006-11-07",
+ "titulo_erail": "Level crossing accident, 07/11/2006, Level crossing located in open line near a tunnel (Portugal)",
+ "ubicacion_erail": "Level crossing located in open line near a tunnel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "it-md-relazione-031205",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2005/RELAZIONE-031205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "D.D. n.º 36 del 5 de diciembre de 2005",
+ "titulo": "Atropello de personas y vehículos por locomotora descontrolada en la vía de conexión Salerno Estación – Salerno Puerto",
+ "fecha_suceso": "2005-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Salerno",
+  "provincia": "Salerno",
+  "pk": null,
+  "linea": "Salerno Estación – Salerno Porto",
+  "texto": "Tramo de conexión entre la Estación de Salerno y Salerno Porto, cerca de la señal baja «marmotta» 052, dirección al puerto"
+ },
+ "entidades": [
+  "R.F.I. S.p.A.",
+  "Trenitalia S.p.A."
+ ],
+ "resumen": "El 3 de diciembre de 2005, a las 8:20 h aprox., una locomotora diésel-eléctrica R.F.I. DE 345-1057, detenida, aislada y sin vigilancia en el tramo Salerno Estación – Salerno Porto junto a la señal baja «marmotta» 052, se puso en marcha siguiendo la pendiente natural de la vía. Durante unos 1500 metros recorridos de forma descontrolada, la locomotora chocó contra numerosos vehículos de turismo y atropelló a varias personas. Una mujer falleció tras ser arrastrada entre los ejes delanteros de la locomotora durante unos 500 metros. También resultaron heridas tres personas y seis turismos sufrieron daños evidentes.",
+ "causa_directa": "La locomotora D 345-1057 fue dejada estacionada en el ramal Salerno Estación – Salerno Porto de manera no conforme a las normas de seguridad, sin un resguardo adecuado (freno de mano insuficiente y sin cuñas), lo que permitió que se pusiera en marcha siguiendo la pendiente natural de la vía.",
+ "causas_sistemicas": "Excesiva longitud del tren de maniobra respecto a la capacidad de recepción de la vía de maniobras Porto; maniobra de corte del tren realizada de forma no conforme a las normas y con tiempos excesivamente largos; incumplimiento parcial de las normas ferroviarias por parte de todas las figuras profesionales involucradas; ocupación de la vía n.º 1 de la Estación de Salerno por material rodante en salida, que impidió realizar con celeridad las maniobras de resguardo en dos tiempos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.6754966,
+ "lng": 14.7726212,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Salerno",
+ "estacion": "Salerno"
+}

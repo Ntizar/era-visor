@@ -1,0 +1,46 @@
+{
+ "id": "cz-6113",
+ "pais": "CZ",
+ "erail_id": "CZ-6113",
+ "md_es": "md-es/CZ/2019/CZ-6113-Investigation_report_Cachnov_Skutec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4150/2019/DI",
+ "titulo": "Circulación no asegurada del tren regional Os 15356 en el tramo entre estaciones Čachnov y Skuteč ocupado por mecanismos de trabajo",
+ "fecha_suceso": "2019-11-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Čachnov",
+  "provincia": null,
+  "pk": "37,240",
+  "linea": "Svitavy – Žďárec u Skutče",
+  "texto": "Señal de entrada S en la estación Čachnov, tramo entre estaciones Čachnov – Skuteč, vía ferroviaria categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 15356 accedió al tramo entre las estaciones Čachnov y Skuteč que estaba ocupado por mecanismos de trabajo (maniobra entre instalaciones de explotación). La entrada se produjo basándose en una información de seguridad (odhláška) que indicaba que la vía estaba libre, lo cual contradecía la realidad objetiva, ya que parte de los mecanismos de trabajo no habían regresado a la estación. El tren fue detenido en el km 40,330 gracias a la función de parada general activada por el despachador. No hubo heridos ni daños materiales.",
+ "causa_directa": "Entrada del tren Os 15356 en el tramo entre estaciones ocupado por material rodante sobre la base de la información de seguridad recibida (odhláška), cuyo contenido estaba en contradicción con la realidad objetiva.",
+ "causas_sistemicas": "La entrega de la información de seguridad al despachador por parte del operador de vía de SŽDC que no estaba autorizado para esta actividad en el caso de maniobras entre instalaciones y no comprobó la integridad de la composición; la no conexión de la composición durante el regreso del maniobras entre instalaciones a la estación de Skuteč; el incumplimiento de las obligaciones prescritas por parte del maquinista y del jefe de cuadrilla de maniobras del transportista; la actuación confusa de los empleados del gestor de infraestructura y del transportista con transferencia caótica de competencias.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): apelar a los gestores de la infraestructura para que los trabajos de mantenimiento y reparaciones en la vía (especialmente con uso de maquinaria de vía) se realicen preferentemente durante un corte de vía, en el que rigen normas más estrictas especialmente en lo relativo al inicio y finalización del corte, que durante una ventana de tren."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-05",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 05-11-19, open line between Cachnov and Skutec stations (Czech Republic)",
+ "ubicacion_erail": "open line between Cachnov and Skutec stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7530195,
+ "lng": 16.0598651,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čachnov",
+ "estacion": "Čachnov"
+}

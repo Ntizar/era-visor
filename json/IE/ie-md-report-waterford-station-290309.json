@@ -1,0 +1,40 @@
+{
+ "id": "ie-md-report-waterford-station-290309",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2009/Report Waterford Station-290309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-R001",
+ "titulo": "Colisión de una locomotora con coches de pasajeros en la Estación de Plunkett en Waterford, línea Limerick a Rosslare",
+ "fecha_suceso": "2009-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Estación de Plunkett",
+  "provincia": "Waterford",
+  "pk": "75 ¾ millas desde Mallow vía Fermoy",
+  "linea": "Línea Limerick a Rosslare",
+  "texto": "Vía de Andén, andenes 3 y 4, Estación de Plunkett en Waterford"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "El 29 de marzo de 2009, tras la llegada del servicio de las 17:35 desde Dublín a Waterford, la locomotora fue desacoplada de los coches para ser trasladada al otro extremo. El maquinista no pudo cambiar de cabina debido a una válvula MU-2-B1 defectuosa y condujo desde la cabina trasera. La locomotora fue encaminada incorrectamente hacia los coches por el agente de señalización y colisionó con ellos. Cuatro ruedas descarrilaron y un maniobrista resultó herido.",
+ "causa_directa": "La ruta no se configuró correctamente para el movimiento de la locomotora, provocando que la locomotora colisionara con los coches.",
+ "causas_sistemicas": "Falta de requisitos formales para la formación de reciclaje y evaluación de agentes de señalización en cabinas donde trabajan como suplentes; locomotora en servicio con válvula MU-2-B1 defectuosa; falta de instrucción al maquinista sobre el funcionamiento correcto de la válvula MU-2-B1.",
+ "recomendaciones": [
+  "Iarnród Éireann debería revisar sus sistemas de formación y gestión de competencias de los agentes de señalización, asegurándose de que se tenga en cuenta el trabajo como agente de señalización sustituto.",
+  "Iarnród Éireann debería garantizar que se establezcan procedimientos para la operación y mantenimiento de las válvulas MU-2-B1."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

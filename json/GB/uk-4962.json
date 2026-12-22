@@ -1,0 +1,46 @@
+{
+ "id": "uk-4962",
+ "pais": "GB",
+ "erail_id": "UK-4962",
+ "md_es": "md-es/UK/2015/UK 22.10.2015 Shalesmoor.md",
+ "modelo": "qwen4-max",
+ "expediente": "17/2016",
+ "titulo": "Colisión entre dos tranvías en la parada de Shalesmoor, Sheffield (Sheffield Supertram)",
+ "fecha_suceso": "2015-10-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Shalesmoor",
+  "provincia": "South Yorkshire",
+  "pk": null,
+  "linea": "Malin Bridge–centro de Sheffield (red Sheffield Supertram)",
+  "texto": "Parada de tranvía de Shalesmoor, en sentido inbound hacia el centro de Sheffield; aproximación desde Hillsborough con vía integrada en la calzada y luego segregada en la mediana de Netherthorpe Road"
+ },
+ "entidades": [
+  "Stagecoach Supertram",
+  "South Yorkshire Passenger Transport Executive (SYPTE)"
+ ],
+ "resumen": "A las 08:25 del 22 de octubre de 2015, el tranvía 120 de Sheffield Supertram, procedente de Malin Bridge en sentido inbound, colisionó por alcance con el tranvía 118, que estaba detenido en la parada de Shalesmoor tras llegar desde Middlewood. La velocidad en el punto de colisión era de unas 8 mph (13 km/h). El accidente se produjo en condiciones de baja adherencia de la cabeza del raíl: el tranvía 120 no se conducía de forma adecuada a esas condiciones y sus frenos no proporcionaron el nivel de frenado esperado por el conductor. El tranvía 118 no había podido salir de la parada porque el tráfico rodante acumulado en una intersección con retícula amarilla situada más adelante le bloqueaba el paso. Quince pasajeros y un miembro del personal sufrieron lesiones leves, ambos tranvías resultaron gravemente dañados y la vía por Shalesmoor quedó cerrada el resto del día.",
+ "causa_directa": "El tranvía 120 no pudo detenerse antes de alcanzar al tranvía 118, que estaba inmóvil en la misma vía en la parada de Shalesmoor.",
+ "causas_sistemicas": "La gestión de la baja adherencia de la cabeza del raíl por parte de Stagecoach Supertram no cumplía sus propios procedimientos. Como factores causales adicionales: conducción no adaptada a las condiciones, frenado inferior al esperado por la baja adherencia y permanencia del tranvía 118 en la parada por bloqueo del tráfico rodante. Se observó además que las evaluaciones de riesgo de ruta no documentaban la baja adherencia como peligro, que no se obtuvo una descarga completa de datos del tranvía 120 y que otros operadores de ferrocarril ligero muestran cierta sobredependencia del rendimiento de los frenos magnéticos de vía.",
+ "recomendaciones": [
+  "Recomendación 1 (a los operadores de tranvías del Reino Unido, dirigida a la Office of Rail and Road): revisar los procesos de evaluación y gestión del riesgo de condiciones de baja adherencia en sus redes, incluyendo la formación e información a los conductores para la temporada de baja adherencia y otras medidas de gestión, y establecer un programa de mejoras en un plazo adecuado cuando la revisión lo demuestre necesario.",
+  "Punto de aprendizaje 1: el rendimiento de los frenos magnéticos de vía puede verse afectado negativamente por la contaminación de la cabeza del carril, igual que los frenos de fricción de las ruedas; los conductores deben adoptar una conducción defensiva en baja adherencia sin confiar en exceso en el esfuerzo de frenado adicional de los frenos de vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Stagecoach Supertram comunicó acciones ya en marcha (predicciones meteorológicas de baja adherencia difundidas a conductores y equipo de instalaciones, aplicación preventiva de removedor de película de tráfico, recursos adicionales, modificación del reglamento del tranvía sobre comunicación de baja adherencia al OCC y sensibilización del personal del OCC), con implantación prevista para otoño de 2016. Límites de velocidad en la aproximación final: 20 mph (32 km/h) desde 224 m antes de la parada y 15 mph (24 km/h) desde 56 m antes.",
+ "fecha": "2015-10-22",
+ "titulo_erail": "Trains collision, 22-10-15, Shalesmoor tram stop (United Kingdom)",
+ "ubicacion_erail": "Shalesmoor tram stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3886571,
+ "lng": -1.4779651,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Shalesmoor",
+ "estacion": "Shalesmoor"
+}

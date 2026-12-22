@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-300708-281108-ciaf-andoa-n-guip-zcoa",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-300708-281108-CIAF_Andoaín, Guipúzcoa.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0031/2008",
+ "titulo": "Arrollamiento de una persona en el apeadero de Andoaín Centro (Guipúzcoa) al cruzar el paso entre andenes",
+ "fecha_suceso": "2008-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Andoaín Centro",
+  "provincia": "Guipúzcoa",
+  "pk": "608+155",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Paso enmaderado entre andenes del apeadero, a la salida de un túnel, en transición de curva a izquierda y con rampa del 0.75‰, trayecto Villabona-Andoaín"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 30 de julio de 2008 a las 07:15, el tren de mercancías 91608 arrolló mortalmente a una persona en el apeadero de Andoaín Centro (p.k. 608+155, línea 100 Madrid-Hendaya). La víctima, un varón de 40 años con discapacidad mental, intentaba cruzar desde el andén de vía II hacia el andén de vía I por el paso enmaderado entre andenes para adquirir su billete. Caminaba con auriculares puestos y no percibió la llegada del tren pese a los pitos del maquinista. El tren circulaba a 93 km/h, por debajo de la velocidad máxima permitida de 95 km/h.",
+ "causa_directa": "La víctima cruzó el paso enmaderado entre andenes en el momento en que el tren efectuaba su paso por el mismo, sin percibir la llegada del tren debido a que llevaba puestos auriculares.",
+ "causas_sistemicas": "La víctima tenía una discapacidad mental y era usuaria habitual del apeadero, siempre con auriculares. La configuración del apeadero genera riesgo elevado: la taquilla está en la vía I obligando a cruzar dos veces, la visibilidad es limitada por la curva y la salida del túnel, y el sistema B.A.B permite circulación por vías no habituales aumentando el riesgo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Antecedente similar: el 30 de abril de 2007 se produjo otro arrollamiento en el mismo punto con结果 de herida grave. Están previstos un paso inferior con ascensores y escaleras (convenio Ministerio de Fomento-Ayuntamiento de Andoaín-Adif) y un cerramiento urbano del entorno del apeadero.",
+ "fecha": "2008-07-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

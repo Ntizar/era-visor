@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-131209-270410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-131209-270410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0062/2009",
+ "titulo": "Arrollamiento de un vehículo en el paso a nivel clase A del P.K. 164+429, apeadero de Orbita-Espinosa (Ávila)",
+ "fecha_suceso": "2009-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Orbita - Espinosa",
+  "provincia": "Ávila",
+  "pk": "164+429",
+  "linea": "100 Madrid – Hendaya",
+  "texto": "Paso a nivel tipo A (Cordel de Toledo), al final del andén lado Hendaya del apeadero de Orbita-Espinosa, tramo Ávila-Arévalo"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 13 de diciembre de 2009 a las 18:27 h, el tren de viajeros de media distancia 17212 (Valladolid Campo Grande–Madrid Atocha Cercanías) arrolló a un vehículo Renault 11 que cruzaba el paso a nivel clase A del P.K. 164+429 en las inmediaciones del apeadero de Orbita-Espinosa (Ávila). El único ocupante del vehículo, un varón de 68 años, falleció como consecuencia del impacto y posterior arrollamiento. El vehículo fue arrastrado 319 metros tras el impacto hasta la parada total del tren. La vía par quedó interceptada durante 4 horas y 56 minutos.",
+ "causa_directa": "El accidente tuvo su origen al cruzar el vehículo, ocupado por la víctima, por el paso a nivel cuando circulaba el tren 17212, pese a que el maquinista había advertido con silbato y foco de gran intensidad.",
+ "causas_sistemicas": "La señalización de carretera del paso a nivel es incompleta y no se adapta a lo establecido en la Orden Ministerial de 2 agosto de 2001 sobre supresión y protección de pasos a nivel.",
+ "recomendaciones": [
+  "62/09-1: Adecuar la señalización de carretera conforme a lo establecido en la Orden de 2 agosto de 2001 por la que se desarrolla el artículo 235 del Reglamento de la Ley de Ordenación de los Transportes Terrestres, en materia de supresión y protección de pasos a nivel. Destinatario: Ayuntamiento de Orbita."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

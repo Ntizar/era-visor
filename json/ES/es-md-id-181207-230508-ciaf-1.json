@@ -1,0 +1,37 @@
+{
+ "id": "es-md-id-181207-230508-ciaf-1",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-181207-230508-CIAF[1].md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0062/2007",
+ "titulo": "Arrollamiento de un peatón por vagoneta de electrificación en la línea Monforte de Lemos-Vigo, provincia de Pontevedra",
+ "fecha_suceso": "2007-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pontevedra",
+  "pk": "165,160",
+  "linea": "810 Monforte de Lemos-Vigo",
+  "texto": "Plena vía, entre las estaciones de Louredo Valos y Redondela, trayecto Guillarei-Redondela"
+ },
+ "entidades": [
+  "Adif"
+ ],
+ "resumen": "El 18 de diciembre de 2007, a las 14:10 h, una vagoneta de electrificación de Mantenimiento de Infraestructura de Adif (tren GY259) arrolló a un varón de 86 años que cruzaba la vía por un lugar no autorizado en el PK 165,160 de la línea 810 Monforte de Lemos-Vigo. El maquinista accionó la bocina y el freno sin poder evitar el arrollamiento. La víctima falleció horas después en el hospital.",
+ "causa_directa": "El accidente tuvo su origen en el intento de la víctima de cruzar la vía por un lugar no habilitado para ello cuando se acercaba el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

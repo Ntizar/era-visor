@@ -1,0 +1,43 @@
+{
+ "id": "hu-10291",
+ "pais": "HU",
+ "erail_id": "HU-10291",
+ "md_es": "md-es/HU/2021/HU-10291_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-1067-5",
+ "titulo": "Descarrilamiento del tren de viajeros n.º 7726 en la estación Szeged-Rókus por rotura del raíl en el desvío n.º 10",
+ "fecha_suceso": "2021-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szeged-Rókus",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 10 de la estación Szeged-Rókus, sentido hacia Békéscsaba desde Szeged"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 10 de octubre de 2021, durante la entrada en la estación Szeged-Rókus del tren de viajeros n.º 7726 con destino a Békéscsaba, la locomotora eléctrica acoplada detrás del tren descarriló con 4 ejes junto con los 2 primeros ejes del vagón de viajeros situado a continuación, tras romperse el raíl intermedio del desvío n.º 10. La rotura se debió a una fractura frágil iniciada por una grieta superficial que creció bajo la carga dinámica de las ruedas. No se produjeron lesiones personales. El estado deteriorado de la base de madera del desvío contribuyó al accidente al aumentar la solicitación del raíl.",
+ "causa_directa": "Rotura del raíl producida en la parte intermedia de la aguja n.º 10, causada por una fractura frágil desarrollada a partir de una grieta superficial. En el punto de rotura se formó un escalón lateral que hizo subir las ruedas izquierdas a la cabeza del raíl, provocando el descarrilamiento.",
+ "causas_sistemicas": "El estado deteriorado de la base de madera del desvío n.º 10 (traviesas podridas por falta de drenaje, tornillos arrancados) aumentó la distancia de apoyo y la carga sobre los raíles. La inspección por ultrasonidos no fue capaz de detectar el defecto superficial que condujo a la rotura. La instrucción de supervisión de vías de MÁV Zrt. no sometía la aguja implicada a inspección por corrientes de Foucault, que sí habría podido detectarlo, dado que el desvío estaba clasificado en grupo «B». Una recomendación de seguridad emitida tras sucesos similares anteriores para ampliar las inspecciones de grietas superficiales no fue implementada.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La KBSZ no emitió nueva recomendación de seguridad en relación con este accidente, ya que existía una recomendación previa (tras el suceso de Püspökladány, 22/03/2020) sobre la ampliación de inspecciones de grietas superficiales que no fue implementada por el operador.",
+ "fecha": "2021-10-10",
+ "titulo_erail": "Train derailment, 10/10/2021, Szeged-Rókus station",
+ "ubicacion_erail": "Railway line no. 135., Szeged-Rókus station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2669679,
+ "lng": 20.1256137,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szeged-Rókus",
+ "estacion": "Szeged-Rókus"
+}

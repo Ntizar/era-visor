@@ -1,0 +1,42 @@
+{
+ "id": "no-10648",
+ "pais": "NO",
+ "erail_id": "NO-10648",
+ "md_es": "md-es/NO/2025/no-10648 - final report, 2026-02 pran plo_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2026/02",
+ "titulo": "Colisión entre un camión articulado y un tren de pasajeros en el paso a nivel sin protección de Pran, línea de Kongsvinger",
+ "fecha_suceso": "2025-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "71,718",
+  "linea": "Kongsvinger",
+  "texto": "Paso a nivel sin protección de Pran (KO-PLO-000045), camino de granja, Seterstøa–Disenå"
+ },
+ "entidades": [
+  "Bane NOR",
+  "Vygruppen AS"
+ ],
+ "resumen": "El 22 de enero de 2025 a las 13:53 se produjo una colisión entre un camión articulado y un tren de pasajeros en el paso a nivel sin protección de Pran, en la línea de Kongsvinger. El conductor del camión falleció y un pasajero resultó herido leve. El camión se aproximó al paso a nivel a velocidad baja y constante, y continuó cruzando sin detenerse ante el tren que se aproximaba; el maquinista interpretó la baja velocidad como señal de que el camión se detendría y no pudo evitar la colisión.",
+ "causa_directa": "No ha sido posible determinar a dónde estaba dirigida la atención del conductor del camión inmediatamente antes del accidente, por lo que no puede establecerse una causa definitiva. El camión se aproximó al paso a nivel a velocidad baja y constante pero no se detuvo para el tren que se aproximaba.",
+ "causas_sistemicas": "El conductor no había obtenido descanso diario suficiente según las normativas de tiempos de conducción y descanso, seguido de una jornada laboral prolongada, lo que pudo afectar negativamente a la vigilancia, el juicio y el tiempo de reacción. Además, el conductor estaba manteniendo una conversación telefónica (probablemente con manos libres) en el momento del accidente, lo que pudo reducir la atención y capacidad cognitiva. Los pasos a nivel sin protección representan puntos inherentemente de alto riesgo dentro del sistema ferroviario.",
+ "recomendaciones": [
+  "Punto de aprendizaje: El cumplimiento de las normas de conducción y de tiempo de descanso es un prerrequisito fundamental para una conducción segura; un descanso insuficiente combinado con largas jornadas laborales puede afectar negativamente a la vigilancia, el juicio y el tiempo de reacción del conductor.",
+  "Punto de aprendizaje: La atención y la gestión de las distracciones son críticas en situaciones de tráfico que requieren observación continua; actividades como el uso del teléfono móvil, incluida la operación manos libres, pueden ocupar parte de la capacidad cognitiva del conductor.",
+  "Punto de aprendizaje: La concienciación del riesgo en los pasos a nivel es esencial; para todos los pasos a nivel, estén equipados con sistemas de protección o no, los usuarios de la carretera deben ser conscientes de los riesgos inherentes y observar activamente la aproximación de trenes."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "La Comisión de Investigación de Accidentes del Estado (SHK/NSIA) no formuló recomendaciones de seguridad formales tras este accidente, solo puntos de aprendizaje. Se emitió el 1 de julio de 2026 desde Lillestrøm.",
+ "fecha": "2025-01-22",
+ "titulo_erail": "Fatal accident at Pran level crossing, km. 71,718 Kongsvingerbanen.",
+ "ubicacion_erail": "Pran level crossing km. 71,718, Kongsvinger line .",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

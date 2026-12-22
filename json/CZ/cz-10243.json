@@ -1,0 +1,43 @@
+{
+ "id": "cz-10243",
+ "pais": "CZ",
+ "erail_id": "CZ-10243",
+ "md_es": "md-es/CZ/2022/CZ-10243 - Investigation_Report_Stupno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2085/2022/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 17806 en el puesto de mando de tráfico D3 Stupno",
+ "fecha_suceso": "2022-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "D3 Stupno",
+  "provincia": null,
+  "pk": "19,437",
+  "linea": null,
+  "texto": "Vía férrea categoría regional, aguja n.º 3sv, pk 19,437, puesto de mando de tráfico D3 Stupno"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 19 de junio de 2022 a las 9:48 h, el tren regional de pasajeros Os 17806 descarriló en la aguja n.º 3sv del puesto de mando de tráfico D3 Stupno (pk 19,437). El suceso se debió a una circulación no asegurada: el maquinista no respetó la instrucción del gestor de la vía indicada por la señal luminosa Sv3, no detuvo el tren antes de la aguja y no comprobó su correcta conmutación. No hubo daños personales; el daño material total ascendió a 333 500 Kč.",
+ "causa_directa": "El maquinista del tren Os 17806 no respetó la instrucción del gestor de la infraestructura dada por la señal luminosa Sv3 antes de entrar en la aguja n.º 3sv en el punto de control de tráfico D3 Stupno, no detuvo el tren antes de la aguja y no comprobó su correcta disposición.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-19",
+ "titulo_erail": "Derailment of the regional passenger train No. 17806 at Stupno operating control point",
+ "ubicacion_erail": "Stupno operating point",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8262451,
+ "lng": 13.5769166,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stupno",
+ "estacion": "Stupno"
+}

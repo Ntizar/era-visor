@@ -1,0 +1,48 @@
+{
+ "id": "no-10078",
+ "pais": "NO",
+ "erail_id": "NO-10078",
+ "md_es": "md-es/NO/2020/NO-10078 - 2021-05 Temarapport lagerhavari.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Bane 2021/05",
+ "titulo": "Dos descarrilamientos por avería de rodamientos de eje en vagones de mercancías Lgns de CargoNet AS en Noruega (2019 y 2020)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Noruega",
+  "pk": null,
+  "linea": null,
+  "texto": "Dos incidentes: 7 de noviembre de 2019 (Bergen) y 27 de marzo de 2020 (Bergseng), Noruega"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Mantena AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "Informe temático sobre dos descarrilamientos ocurridos el 7 de noviembre de 2019 y el 27 de marzo de 2020, causados por averías de rodamientos de eje en vagones de mercancías de dos ejes (Lgns) de CargoNet AS. En ambos casos, el sobrecalentamiento y la deformación del rodamiento provocaron que la rueda perdiera su posición y descarrilara. La investigación examinó las causas habituales de sobrecalentamiento, los procesos de mantenimiento y se detectaron daños por paso de corriente eléctrica en los rodamientos. No existía un sistema de supervisión que detectara previamente signos de sobrecalentamiento.",
+ "causa_directa": "Avería del rodamiento de eje que provocó calentamiento y deformación del rodamiento y del eje de rueda del vagón, causando que la rueda perdiera su posición y se saliera de la vía.",
+ "causas_sistemicas": "Falta de documentación completa de los procesos de trabajo de mantenimiento; ausencia de registro de tipos de daños en rodamientos descartados; falta de sistemas de detección de sobrecalentamiento en la red; daños por paso de corriente eléctrica no investigados adecuadamente; dificultad para comprender las descripciones de trabajo de un proveedor ECM certificado.",
+ "recomendaciones": [
+  "Recomendación 2021/12T: Solicitar a CargoNet AS que coopere con Mantena AS para documentar los tipos de daños encontrados en los rodamientos de eje descartados.",
+  "Recomendación 2021/13T: Solicitar a Bane NOR SF que coordine la colaboración entre los operadores relevantes con el fin de registrar las causas, el alcance y la gravedad de la erosión por paso de corriente en los rodamientos de eje.",
+  "Recomendación 2021/14T: Solicitar a Bane NOR SF que colabore con las partes relevantes para examinar la eficacia del sistema actual y las necesidades futuras de monitorización de fallos en el material rodante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-27",
+ "titulo_erail": "Train derailment, 27-03-20, Bergseng, Dovrebane (Norway)",
+ "ubicacion_erail": "Bergseng, Dovrebane",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.0362492,
+ "lng": 10.4859768,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bergseng",
+ "estacion": "Bergseng"
+}

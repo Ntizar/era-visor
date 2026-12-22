@@ -1,0 +1,47 @@
+{
+ "id": "cz-0011",
+ "pais": "CZ",
+ "erail_id": "CZ-0011",
+ "md_es": "md-es/CZ/2013/CZ 11.10.2013 Final_report___Karlov_pod_Jestedem.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3109/2013/DI",
+ "titulo": "Colisión del tren de composición Sv 101155 con un empleado de mantenimiento de la vía en la estación de Karlov pod Ještědem",
+ "fecha_suceso": "2013-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Karlov pod Ještědem",
+  "provincia": null,
+  "pk": "135,900",
+  "linea": "Děčín východ – Česká Lípa hl.n. - Liberec main line",
+  "texto": "Vía nº 1, extremo de la vía de estación, vía en servicio no excluida"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizácia estatal (SŽDC)",
+  "České dráhy, a. s.",
+  "Chládek & Tintěra, a. s."
+ ],
+ "resumen": "El 11 de octubre de 2013, a las 09:25 h, el tren de composición sin pasajeros Sv 101155 colisionó con un empleado de la empresa contratista Chládek & Tintěra, a. s., que realizaba trabajos de mantenimiento en la vía en servicio no excluida en el extremo de la vía de la estación de Karlov pod Ještědem (pk 135,900). El trabajador fue arrollado por el tren al no haber sido advertido de la circulación del mismo por la persona encargada de vigilar el puesto de trabajo. El suceso dejó un fallecido y daños materiales por 83 118 Kč.",
+ "causa_directa": "Interrupción del trabajo del empleado del contratista en la vía en servicio no excluida en el momento en que circulaba el tren Sv 101155, debido a que no fue advertido de la circulación del tren por la persona que vigilaba el puesto de trabajo. Incumplimiento de las condiciones para la vigilancia del puesto de trabajo por falta de información sobre la situación de tráfico actual y por establecimiento de una distancia insuficiente del inicio del tramo vigilado al puesto de trabajo, con retraso en la emisión de señales de advertencia.",
+ "causas_sistemicas": "No creación de un sistema de control suficiente que impidiera, ante la delegación no autorizada de la responsabilidad sistémica de las actividades de explotación de la vía del gestor de la infraestructura al contratista (CPS): la realización de trabajos sin permiso del empleado del gestor de la vía; el ejercicio de funciones de director de trabajos por persona no cualificada profesionalmente; y la obtención de cualificación por personas incapaces de aplicar las normas de seguridad en la práctica.",
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC: designar en los Contratos de Obra celebrados con la CPS a un empleado responsable de SŽDC que siempre, antes del inicio del trabajo de la CPS en la vía en servicio no excluida, realice una comprobación del cumplimiento de los procedimientos tecnológicos correspondientes establecidos para el trabajo previsto en la instalación.",
+  "Al gestor de la vía SŽDC: garantizar, mediante la modificación del sistema de formación y de control, que solo las personas capaces de aplicar en la práctica las reglas para la explotación y el mantenimiento seguros del sistema de dirección y seguridad del tráfico posean la cualificación correspondiente para las actividades en la vía en servicio no excluida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-01",
+ "titulo_erail": "Train derailment, 01-12-14, Pacejov - HoraÅ¾dovice predmestí (Czech Republic)",
+ "ubicacion_erail": "Pacejov - HoraÅ¾dovice predmestí",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7737085,
+ "lng": 14.9837104,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Karlov pod Ještědem",
+ "estacion": "Karlov pod Ještědem"
+}

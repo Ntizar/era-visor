@@ -1,0 +1,49 @@
+{
+ "id": "fr-5595",
+ "pais": "FR",
+ "erail_id": "FR-5595",
+ "md_es": "md-es/FR/2017/FR 14.12.2017 BEATT-2017-006 - Millas.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2017-06",
+ "titulo": "Colisión entre un tren de viajeros y un autobús escolar en el paso a nivel n.º 25 de Millas (Pirineos Orientales)",
+ "fecha_suceso": "2017-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pirineos Orientales",
+  "pk": null,
+  "linea": "Villefranche Vernet-les-Bains – Perpignan",
+  "texto": "Paso a nivel n.º 25 de la carretera departamental n.º 612, municipio de Millas"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Mobilité"
+ ],
+ "resumen": "El 14 de diciembre de 2017 hacia las 16:07, un tren exprés regional (TER) que une Villefranche Vernet-les-Bains con Perpignan impactó contra un autobús escolar en el paso a nivel n.º 25 de la RD612 en Millas, Pirineos Orientales. La colisión ocasionó la muerte de 6 adolescentes y lesiones graves a otras 18 personas del autobús, además de daños importantes al autobús, al material y a la infraestructura ferroviaria. El BEA-TT determinó que no hubo disfuncionamiento del tráfico ferroviario ni de los equipos del paso a nivel.",
+ "causa_directa": "La no detención del autobús en el paso a nivel a pesar de las luces rojas intermitentes y la barrera que lo exigían. El escenario más probable es la no percepción por parte de la conductora del estado cerrado del paso a nivel a pesar de la señalización existente.",
+ "causas_sistemicas": "Reducida visibilidad de la señalización luminosa de posición, en particular la luz roja intermitente derecha; parada de las señales sonoras del paso a nivel cuando las semibarreras estaban descendidas; geometría de la intersección vial en la aproximación que obligaba a la conductora a concentrarse en la maniobra de giro, reduciendo su capacidad para percibir la activación del paso a nivel; insuficiencia de las reglas técnicas y de uso existentes para los equipamientos de pasos a nivel; diagnóstico de seguridad de 2009 que no identificó el problema de geometría de la aproximación para vehículos pesados.",
+ "recomendaciones": [
+  "R1 (dirigida a la DGITM): Elaborar, en coordinación con SNCF Réseau y la DSR, un referencial técnico que fije prestaciones y un procedimiento de evaluación de la conformidad de los equipamientos de los pasos a nivel, así como reglas de puesta en servicio e implantación.",
+  "R2 (dirigida a SNCF Réseau): Estudiar equipamientos que permitan la difusión de una señal sonora de alerta continua desde el descenso de las barreras hasta su elevación, dirigida a todos los usuarios. En el marco de vehículos conectados, estudiar la viabilidad de trasladar la alerta de cierre del PN al interior de los vehículos mediante GPS y cartografía embarcada.",
+  "R3 (dirigida al consejo departamental de los Pirineos Orientales): Estudiar modalidades de ampliación de las intersecciones existentes a ambos lados del PN25 para facilitar giros de vehículos pesados; en su defecto, prohibir los giros a la izquierda hacia el PN a estas categorías de vehículos.",
+  "R4 (dirigida a la DSR y a la DGITM): Actualizar y completar las disposiciones de las circulares relativas a la seguridad de los pasos a nivel y sus documentos de aplicación, para que los diagnósticos de seguridad se conviertan en análisis de riesgos más completos y de calidad.",
+  "R5 (dirigida a SNCF Réseau y SNCF Mobilité): Estudiar la viabilidad e instalar una cámara frontal en la cabeza de composición para grabación de acontecimientos en caso de accidente. Estudiar la viabilidad e instalar cámaras de vídeo al menos en algunos pasos a nivel para grabación durante el paso de trenes."
+ ],
+ "fallecidos": 6,
+ "heridos_graves": 18,
+ "notas": null,
+ "fecha": "2017-12-14",
+ "titulo_erail": "Level crossing accident, 14-12-17, Millas (France)",
+ "ubicacion_erail": "Millas",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 42.6888961,
+ "lng": 2.6937502,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Millas",
+ "estacion": "Millas"
+}

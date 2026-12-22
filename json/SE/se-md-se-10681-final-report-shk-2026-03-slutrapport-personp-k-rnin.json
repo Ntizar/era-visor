@@ -1,0 +1,45 @@
+{
+ "id": "se-md-se-10681-final-report-shk-2026-03-slutrapport-personp-k-rnin",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2025/se-10681 - final report, shk 2026_03 slutrapport-personpåkörning malmö godsbangård - rättad.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-4/25",
+ "titulo": "Atropello de peatón en la estación de mercancías de Malmö, Escania",
+ "fecha_suceso": "2025-04-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "estación de mercancías de Malmö",
+  "provincia": "Escania",
+  "pk": null,
+  "linea": null,
+  "texto": "Punto de cruce (desvío) 717, vía 61, zona operativa de la estación de mercancías de Malmö"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Infranord AB",
+  "Rail Solutions Scandinavia AB (RSAB)",
+  "Transdev Sverige AB"
+ ],
+ "resumen": "Una brigada de trabajo compuesta por un responsable de seguridad (SoS) y un técnico de vías de RSAB, contratada por Infranord para el mantenimiento de la instalación ferroviaria en la estación de mercancías de Malmö, se encontraba en una vía en circulación sin medidas de protección cuando fue atropellada por un tren que circulaba a 158 km/h. El SoS falleció y el técnico de vías resultó gravemente herido. La brigada no estaba autorizada para permanecer en dicha estación según las normas vigentes, y el plan de seguridad elaborado era general y no abordaba todos los riesgos específicos del lugar.",
+ "causa_directa": "La brigada de trabajo se encontraba en una vía en circulación sin que se hubieran planificado ni adoptado medidas de protección.",
+ "causas_sistemicas": "Deficiencias en la introducción, la planificación y la ejecución del trabajo en la zona de las vías, no detectadas por el empleador, el contratista de vías ni el administrador de la infraestructura. A nivel sistémico, existieron deficiencias en la supervisión de Trafikverket sobre los trabajos en zona de vías y en la gestión de desviaciones e incidentes. También se identificaron carencias en el seguimiento de jornadas laborales por parte de RSAB e Infranord.",
+ "recomendaciones": [
+  "Se recomienda a Transportstyrelsen (Agencia de Transporte) que realice inspecciones sobre cómo Trafikverket garantiza su control de riesgos en todos los niveles de contratistas durante los trabajos en zona de vía (SHK 2026:03 R1).",
+  "Se recomienda a Trafikverket que adopte medidas para reforzar la seguridad en los trabajos en vía y garantice que los riesgos se sigan sistemáticamente dentro del proceso de supervisión, incluyendo examen de procedimientos SoS, refuerzo de información local al SoS, revisión de trabajos sin evaluación de riesgos adecuada, mejora de inspecciones del lugar de trabajo y refuerzo de la cultura de notificación de incidentes con atropello de personas (SHK 2026:03 R2).",
+  "Se recomienda a Trafikverket que, en consulta con las partes interesadas, examine si los procedimientos existentes para el acceso de las autoridades de emergencia a la playa de vías funcionan de manera satisfactoria (SHK 2026:03 R3).",
+  "Se recomienda a Infranord AB que examine sus formas de trabajo para garantizar que el personal contratado disponga de suficiente conocimiento local, refuerce la planificación como base de apoyo más sólida para el SoS, y desarrolle procedimientos para un seguimiento más sistemático de los trabajos planificados y realizados (SHK 2026:03 R4)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-04-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

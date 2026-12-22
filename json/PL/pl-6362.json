@@ -1,0 +1,50 @@
+{
+ "id": "pl-6362",
+ "pais": "PL",
+ "erail_id": "PL-6362",
+ "md_es": "md-es/PL/2020/PL-6362-raport_nr_PKBWK_02_2021 Baby final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK.4631.08.2020",
+ "titulo": "Colisión entre coche y tren de pasajeros MPE71106 en paso a nivel km 120,779 tramo Rokiciny – Baby, línea 1 Warszawa Zachodnia – Katowice",
+ "fecha_suceso": "2020-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "120,779",
+  "linea": "línea ferroviaria n.º 1 Warszawa Zachodnia - Katowice",
+  "texto": "Paso a nivel ferroviario-carretero de categoría C en el pk 120,779, vía n.º 2, tramo Rokiciny – Baby, Sección de Líneas Ferroviarias de Łódź"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 21 de octubre de 2020 a las 12:52 se produjo un grave accidente (categoría A20) en el paso a nivel ferroviario-carretero de categoría C situado en el pk 120,779 de la línea 1 Warszawa Zachodnia – Katowice, tramo Rokiciny – Baby. Un coche Volkswagen Passat entró en el paso a nivel directamente delante del tren de pasajeros MPE71106 que se aproximaba, pese a que el semáforo del sistema automático de paso indicaba luz roja intermitente y el conductor no respetó la señal B20 «Stop». El conductor del coche circulaba bajo los efectos del alcohol con una tasa de 3,92 promilas de etanol en sangre. El maquinista del tren emitió la señal acústica Rp1 «Atención», pero el conductor del coche no reaccionó.",
+ "causa_directa": "La entrada del coche Volkswagen Passat en el paso a nivel ferroviario-carretero de categoría C directamente delante del tren de pasajeros MPE71106 que se aproximaba.",
+ "causas_sistemicas": "No se detectaron causas sistémicas. Como causas primarias e intermedias se identificaron: conducción bajo los efectos del alcohol (3,92 promilas), falta de cuidado y verificación por parte del conductor, entrada en el paso pese a la luz roja intermitente del SSP, incumplimiento de la señal B20 «Stop» y falta de reacción a la señal acústica Rp1 «Atención» del maquinista.",
+ "recomendaciones": [
+  "Recomendación 1: La Dirección de Carreteras del Distrito de Tomaszów Mazowiecki completará la señal de tráfico F-6a en la carretera que se une a la carretera del distrito nº 4321E por el lado izquierdo del paso a nivel en el km 120,779 de la línea 1.",
+  "Recomendación 2: La Dirección de Carreteras del Distrito de Tomaszów Mazowiecki adoptará acciones para subsanar de forma inmediata todas las irregularidades comunicadas por PKP PLK S.A. derivadas de inspecciones y pruebas diagnósticas de pasos a nivel.",
+  "Recomendación 3: La Dirección de Carreteras del Distrito de Tomaszów Mazowiecki retirará las señales B-20 en el paso a nivel en el km 120,779 y en los demás pasos de categoría C de su gestión, conforme al reglamento vigente.",
+  "Recomendación 4: La Dirección de Carreteras del Distrito de Tomaszów Mazowiecki llevará a cabo actuaciones para la retirada de árboles y arbustos junto a los pasos a nivel, garantizando la visibilidad de semáforos, barreras y señales.",
+  "Recomendación 5: PKP PLK S.A. y demás gestores de infraestructura garantizarán que el personal utilice el número identificativo de los pasos a nivel al comunicar sucesos al Centro de Notificación de Emergencias, regulando esta cuestión en los Reglamentos Técnicos de las estaciones.",
+  "Recomendación 6: PKP PLK S.A. y demás gestores de infraestructura incluirán en las instrucciones periódicas para celadores de circulación los principios de actuación en caso de amenaza a la seguridad y accidentes recogidos en los §§ 69–79 de la Instrucción Ir-1.",
+  "Recomendación 7: Gestores de infraestructura ferroviaria y de carreteras mejorarán la colaboración en la fase de proyecto, ejecución y recepciones finales de inversiones relativas a accesos a pasos a nivel.",
+  "Recomendación 8: PKP PLK S.A. desmontará el armario de alimentación inactivo de dispositivos SRK junto al paso y comprobará en cada examen diagnóstico si hay objetos que oculten la visibilidad de la cabeza del tren desde los accesos a 5 m del paso.",
+  "Recomendación 9: PKP PLK S.A. acelerará la instalación en pasos a nivel de dispositivos de monitorización de infracciones cometidas por conductores, conllevando imposición de multas.",
+  "Recomendación 10: PKP Intercity S.A. garantizará el registro correcto de parámetros en los registradores instalados en vehículos ferroviarios con tracción e incluirá controles adicionales en su sistema SMS.",
+  "Recomendación 11: PKP Intercity S.A. continuará con el equipamiento sistemático de vehículos ferroviarios con tracción, incluida la locomotora EP07-411, con sistemas de monitorización de la vía (cámaras digitales)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe aprobado por Resolución de la Comisión Estatal de Investigación de Accidentes Ferroviarios N.º 02/PKBWK/2021 de fecha 23.03.2021. Categoría del accidente: A20. Recomendaciones dirigidas: n.º 1-4 al gestor de carretera (Dirección de Carreteras Provinciales de Tomaszów Mazowiecki); n.º 2, 3, 5-11 al Presidente de la Autoridad Ferroviaria (UTK).",
+ "fecha": "2020-10-21",
+ "titulo_erail": "Level crossing accident, 21-10-20, Rokiciny - Baby (Poland)",
+ "ubicacion_erail": "Rokiciny - Baby",
+ "n_recomendaciones_erail": 11,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

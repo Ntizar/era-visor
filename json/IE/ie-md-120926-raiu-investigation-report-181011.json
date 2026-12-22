@@ -1,0 +1,49 @@
+{
+ "id": "ie-md-120926-raiu-investigation-report-181011",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2011/120926_RAIU_Investigation_report-181011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-R003",
+ "titulo": "Fallo de rodamiento en un tren en la estación de Connolly, Dublín, 18 de octubre de 2011",
+ "fecha_suceso": "2011-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Connolly",
+  "provincia": "Dublín",
+  "pk": null,
+  "linea": "Belfast–Dublín",
+  "texto": "Estación de Connolly, Dublín; alarma inicial de HABD cerca de Drogheda"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Ferrocarriles de Irlanda del Norte"
+ ],
+ "resumen": "El servicio de las 16:10 desde Belfast a Dublín activó una alarma de un Detector de Cajas de Eje Calientes (HABD) cerca de Drogheda. El conductor inspeccionó todas las cajas de eje sin encontrar problemas y se permitió que el tren continuara hasta la estación de Connolly. Allí, un miembro del personal de mantenimiento detectó una caja de eje al rojo vivo y humeante en la locomotora, con un rodamiento de muñón de eje fallado. La causa inmediata del fallo no pudo determinarse debido al daño extenso al rodamiento.",
+ "causa_directa": "La causa inmediata del fallo del rodamiento no pudo determinarse debido al daño extenso al rodamiento, lo cual puede ocurrir tras un sobrecalentamiento sustancial y deformación del material.",
+ "causas_sistemicas": "No existían controles establecidos para abordar la observación subjetiva de rodamientos sobrecalentados por parte de los conductores de tren; el sistema de gestión de competencias para señeros en CTC no evaluaba competencias relacionadas con alarmas HABD; no existían procedimientos establecidos que rigieran el apoyo de los Servicios Técnicos de Flota tras alarmas de HABD.",
+ "recomendaciones": [
+  "IÉ debe establecer disposiciones para asistir a los conductores de tren en la tarea de identificar si existe un fallo en una caja de eje.",
+  "IÉ debe garantizar que el sistema de gestión de competencias para los señeros incluya la evaluación de las funciones relacionadas con HABD que desempeñan.",
+  "IÉ debe establecer procedimientos formales que regulen el papel del personal de FTS en relación con los detectores de cajas de eje calientes.",
+  "IÉ debe garantizar que se establezca un sistema sólido para la evaluación de competencias del personal de mantenimiento de material rodante crítico para la seguridad.",
+  "IÉ debe actualizar su sistema de gestión de competencias para los conductores de trenes e incluir la evaluación de su competencia en relación con sus tareas tras una alarma HABD."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3526804,
+ "lng": -6.2475985,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Connolly Station",
+ "estacion": "Connolly Station"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-zz-cervenka-moravicany-15-01-2014",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2014/ZZ_Cervenka___Moravicany 15.01.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-742/2014/DI",
+ "titulo": "Colisión del tren Ex 444 con un automóvil en el paso a nivel P6520 entre las estaciones de Červenka y Moravičany",
+ "fecha_suceso": "2014-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Červenka",
+  "provincia": null,
+  "pk": "61,599",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "2.ª vía férrea, paso a nivel P6520 en el pk 61,599, entre las estaciones de ferrocarril Červenka y Moravičany"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizácia štátu (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 15 de marzo de 2014, el tren expreso Ex 444 colisionó con un automóvil FORD Galaxy que había quedado atascado en el paso a nivel P6520, situado en el pk 61,599 entre las estaciones de Červenka y Moravičany. El operador del sistema integrado de rescate transmitió la solicitud de detención del tráfico ferroviario al jefe de despachadores del CDP Přerov, quien solo actuaba como intermediario sin medios para detener eficazmente el tren. La orden de parada de emergencia se envió únicamente mediante el código GS, 11 segundos después de la colisión. No se produjeron lesiones personales; el daño total ascendió a 1 513 132 Kč.",
+ "causa_directa": "Atasco del automóvil en el paso a nivel P6520 y no detención del tráfico ferroviario entre las estaciones Červenka y Moravičany tras recibir la solicitud de detenerlo.",
+ "causas_sistemicas": "No establecimiento de la prioridad (importancia en el orden) de los contactos telefónicos facilitados por el gestor de la infraestructura al sistema integrado de rescate, ante los cuales el operador del IZS debe solicitar la detención de la explotación del transporte ferroviario ante un peligro inminente. La transmisión de la solicitud de detención recayó en un empleado del gestor de la infraestructura que no disponía de medios para adoptar medidas eficaces y que cumplía únicamente el papel de intermediario.",
+ "recomendaciones": [
+  "A Správa železniční dopravní cesty, organizácia štátu: establecer para el sistema integrado de rescate la prioridad de los contactos telefónicos ante los cuales el operador del IZS debe contactar con el gestor de la infraestructura y transmitir la solicitud de adopción de medidas para garantizar la explotación segura del ferrocarril.",
+  "A Drážní úřad (Autoridad Ferroviaria): adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también en otros gestores de infraestructura ferroviaria en la República Checa.",
+  "A Správa silnic Olomouckého kraje (Gerencia de Carreteras de la Región de Olomouc): colocar en la carretera III/4496 señales verticales de advertencia de curva o curvas consecutivas antes del paso a nivel P6520, u otras medidas para aumentar la seguridad en sus inmediaciones.",
+  "Al Ministerio de Transporte de la República Checa en colaboración con la Autoridad Ferroviaria: ampliar la obligación de los participantes en la circulación de conocer la ubicación y uso de los números de identificación uniforme de los pasos a nivel, y ampliar la concienciación pública sobre dichos números."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-03-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7239841,
+ "lng": 17.0913195,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Červenka",
+ "estacion": "Červenka"
+}

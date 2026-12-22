@@ -1,0 +1,45 @@
+{
+ "id": "sk-md-sk-13-08-2015-15-mn-chova-lehota-b-novce-nb",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2015/SK 13.08.2015 15_Mníchova_Lehota_Bánovce_nB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21229/2015/C360-SŽDD/66887",
+ "titulo": "Colisión de tren de mercancías con vehículo de carretera en paso a nivel pasivo entre Mníchova Lehota y Bánovce nad Bebravou",
+ "fecha_suceso": "2015-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "distrito de Bánovce nad Bebravou",
+  "pk": "22,080",
+  "linea": "Trenčín – Chynorany (línea 130A), tramo entre estaciones Mníchova Lehota – Bánovce nad Bebravou",
+  "texto": "Paso a nivel ferroviario pasivo en el pk 22,080, vía única no electrificada de categoría 2, sentido hacia NŽST Chynorany, localidad de Ruskovce"
+ },
+ "entidades": [
+  "TSS GRADE, a. s.",
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť CARGO Slovakia, a. s."
+ ],
+ "resumen": "El 13 de agosto de 2015 a las 08:58 h, el tren de mercancías Pn 55000 TSSTT circulaba por la línea Trenčín – Chynorany cuando colisionó con un vehículo de carretera Citroën C5 en un paso a nivel ferroviario pasivo en el pk 22,080, en el tramo entre estaciones Mníchova Lehota – Bánovce nad Bebravou. El conductor del vehículo detuvo su coche justo detrás de la señal de ceda el paso y, al percatarse de la aproximación del tren, intentó retroceder sin éxito. El maquinista accionó el frenado rápido pero no pudo detenerse a tiempo. Se produjo una interrupción total de la explotación durante cerca de dos horas y daños estimados en 1.500 €. El único ocupante del vehículo resultó ileso.",
+ "causa_directa": "La entrada del vehículo de carretera en el paso a nivel ferroviario pasivo en un momento en que un tren se aproximaba por la vía principal, violando la Ley NR SR n.º 8/2009 Coll. sobre tráfico viario por parte del usuario del paso a nivel – conductor del CV Citroën C5 (código de causa 901).",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "ŽSR examinará si en las normas de ŽSR están incluidas todas las disposiciones normativas necesarias para la seguridad del transporte ferroviario y propondrá completarlas en caso de detectar faltantes.",
+  "La operadora TSS GRADE, a. s., garantizará controles del desempeño de las funciones de los maquinistas y formación sobre los procedimientos de conducción de trenes, teniendo en cuenta el cumplimiento de la velocidad establecida y los riesgos derivados de su superación.",
+  "La operadora TSS GRADE, a. s., garantizará controles aleatorios de las bandas de los registradores de velocidad de los trenes bajo su mando y presentará al ministerio un informe sobre los hallazgos durante 2015 y 2016.",
+  "La Autoridad de Transporte evaluará si la operadora n.º 9006 TSS GRADE, a. s., cumple las condiciones de la licencia, certificado de competencia vigente y si su actividad se ajusta a la normativa nacional de seguridad.",
+  "Comunicar al MDVRR SR, antes del 31.12.2015, el cumplimiento de las tareas impuestas así como las medidas adoptadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

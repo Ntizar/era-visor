@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-140109-190509-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-140109-190509-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0002/2009",
+ "titulo": "Arrollamiento de peatón en paso a nivel de la estación de Avilés por tren de cercanías 22321 (línea San Juan de Nieva–Villabona)",
+ "fecha_suceso": "2009-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Avilés",
+  "provincia": "Asturias",
+  "pk": "16,863",
+  "linea": "144 San Juan de Nieva – Villabona",
+  "texto": "Paso a nivel clase C, P.K. 16,863, tramo Nubledo - Avilés, zona urbana"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 14 de enero de 2009 a las 10:57, el tren de cercanías 22321 de Renfe Operadora, procedente de Oviedo y destino San Juan de Nieva, arrolló mortalmente a una mujer que cruzaba el paso a nivel clase C del P.K. 16,863 en la estación de Avilés. La víctima sorteó las semibarreras que estaban bajadas y funcionando correctamente, así como las señales acústicas y luminosas. El maquinista hizo uso repetido del silbato y del freno de emergencia, pero no pudo evitar el arrollamiento. No se produjeron daños materiales ni en el material rodante ni en la infraestructura.",
+ "causa_directa": "La víctima cruzó el paso a nivel sorteando las barreras bajadas, en el momento en que el tren 22321 circulaba por él.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

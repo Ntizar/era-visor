@@ -1,0 +1,46 @@
+{
+ "id": "it-3170",
+ "pais": "IT",
+ "erail_id": "IT-3170",
+ "md_es": "md-es/IT/2013/IT 07.11.2013 RELAZIONE_FINALE-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren regional y ambulancia en paso a nivel automático PK 16+279 de la línea Lecco–Brescia",
+ "fecha_suceso": "2013-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "16+279",
+  "linea": "Lecco – Brescia",
+  "texto": "Paso a nivel automático (PLA) en el PK 16+279, entre las estaciones Ambivere M. y Cisano C.B."
+ },
+ "entidades": [
+  "Trenord",
+  "RFI"
+ ],
+ "resumen": "El 7 de noviembre de 2013, a las 09:53, una ambulancia cruzaba el paso a nivel automático del PK 16+279 de la línea Lecco–Brescia con las barreras indebidamente abiertas, colisionando con la locomotora del tren regional 5036 de Trenord a unos 93 km/h. El maquinista vio el vehículo y activó el frenado de emergencia, pero no logró detenerse antes del impacto. La colisión provocó dos fallecidos en la ambulancia, heridas graves en su conductor y heridas leves en el jefe de tren y cuatro pasajeros. La circulación ferroviaria se interrumpió durante varias horas.",
+ "causa_directa": "Error humano del Director de Movimiento (DM) de Ambivere M., que accionó indebidamente la palanca TlPL para abrir las barreras del paso a nivel sin verificar la presencia o ausencia de un tren en la vía, como prevén los reglamentos.",
+ "causas_sistemicas": "Incumplimiento por parte del DM de Ambivere M. de lo previsto en el art. 6.5 del IEPL y del cap. III.1.B del RDS M365 Ambivere, al no solicitar inmediatamente la intervención de los técnicos IS al Coordinador de Movimiento tras el primer accionamiento del botón TlPL. Anomalías en las anotaciones del formulario M125a y falta de alineación temporal entre los registradores cronológicos de eventos (RCE) de las estaciones de Ambivere M. y Cisano C.B.",
+ "recomendaciones": [
+  "ANSF: que el Gestor de la Infraestructura introduzca una lógica de interbloqueo que condicione la reapertura de las barreras del paso a nivel a la verificación eléctrica de libertad de la vía, aprovechando conexiones existentes entre estaciones limítrofes.",
+  "ANSF: que a nivel reglamentario y/o dispositivo se proteja la conservación de los datos de todos los dispositivos de registro en la zona del accidente en las fases posteriores a accidentes graves, para fines de investigación.",
+  "ANSF: que el Gestor de la Infraestructura restrinja de forma rastreable el acceso a los equipos de seguridad para mantenimiento, requiriendo autorización del regulador del tráfico y medidas de seguridad adecuadas."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2013-11-07",
+ "titulo_erail": "Level crossing accident, 11/7/2013, km 16+279, line Lecco - Bergamo (Italy)",
+ "ubicacion_erail": "km 16+279, line Lecco - Bergamo",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con la red del país",
+ "lat": 45.77337435,
+ "lng": 9.5341878,
+ "metodo_geo": "linea_entre",
+ "geo_nota": "entre Lecco y Bergamo"
+}

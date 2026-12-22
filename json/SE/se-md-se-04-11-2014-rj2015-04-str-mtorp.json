@@ -1,0 +1,39 @@
+{
+ "id": "se-md-se-04-11-2014-rj2015-04-str-mtorp",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2014/SE 04.11.2014 RJ2015_04_StrÃ¶mtorp.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-49/14",
+ "titulo": "Incidente de colisión entre los trenes 634 y 8919 en Strömtorp, condado de Örebro, el 4 de noviembre de 2014",
+ "fecha_suceso": "2014-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Strömtorp",
+  "provincia": "Örebro",
+  "pk": null,
+  "linea": null,
+  "texto": "Terminal de Strömtorp, vía única, durante cruce de trenes en vías 3 y 4"
+ },
+ "entidades": [
+  "Trafikverket",
+  "SJ AB",
+  "Tågkompaniet AB"
+ ],
+ "resumen": "Durante un cruce de trenes en la terminal de Strömtorp, el tren 8919 fue desviado inesperadamente hacia la vía 4, donde ya se encontraba el tren 634. El maquinista del 8919 detectó que el cambio de vía estaba en posición incorrecta y logró detener el tren antes de la colisión. El incidente fue provocado por un defecto de diseño en el circuito de desbloqueo del sistema de interbloqueo (stlv 59), que liberaba prematuramente la ruta del tren para trenes cortos. No hubo lesiones ni daños materiales.",
+ "causa_directa": "Funcionamiento defectuoso del sistema de control y seguridad (interlocking) en Strömtorp: el circuito de liberación de la vía del tren desde la señal 21 hasta la señal 31 estaba diseñado de manera incorrecta, provocando que para trenes de longitud inferior a unos 100 m la ruta se liberara demasiado pronto, permitiendo el cambio de vía 23a/b hacia la vía 4 mientras el tren 8919 aún no había alcanzado dicho punto.",
+ "causas_sistemicas": "Posibles deficiencias en el encargo de la reconstrucción del central de conmutación (entre 1995 y 1997), en el propio trabajo de diseño y en la revisión del mismo. El defecto no se detectó durante la revisión de diseño ni durante la verificación de puesta en servicio, ya que no se probaron todas las rutas de tren reformadas. La configuración compleja de la playa de vías contribuyó al problema.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-11-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

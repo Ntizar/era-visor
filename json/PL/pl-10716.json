@@ -1,0 +1,45 @@
+{
+ "id": "pl-10716",
+ "pais": "PL",
+ "erail_id": "PL-10716",
+ "md_es": "md-es/PL/2025/pl-10716 - raport pkbwk 01 2026_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 01/2026",
+ "titulo": "Colisión entre tren de pasajeros MOJ 17505 y turismo en paso a nivel de la línea 272 Kluczbork – Poznań Główny, pk 182.466",
+ "fecha_suceso": "2025-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "182.466",
+  "linea": "272 Kluczbork – Poznań Główny",
+  "texto": "Ruta Pierzchno - Gądki, vía n.º 1, paso a nivel de categoría D, pk 182.466"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POLREGIO S.A."
+ ],
+ "resumen": "El 15 de agosto de 2025 a las 13:52 h, el tren de pasajeros regional MOJ 17505 colisionó con un turismo BMW X3 en el paso a nivel de categoría D situado en el pk 182.466 de la línea ferroviaria n.º 272 Kluczbork – Poznań Główny, en la ruta Pierzchno – Gądki. El conductor del turismo accedió al paso a nivel directamente delante del tren en aproximación, sin comprobar si se acercaba un tren y sin responder a la señal acústica Rp1 «Atención» emitida por el conductor del tren. La investigación determinó que el gestor de infraestructura cumplía correctamente sus obligaciones de mantenimiento en las proximidades del paso a nivel.",
+ "causa_directa": "La entrada del turismo en el paso a nivel de Cat. D directamente delante del tren de pasajeros MOJ 17505 que se aproximaba, lo que provocó que el tren colisionara con el vehículo.",
+ "causas_sistemicas": "Factores contribuyentes: omisión por parte del conductor del BMW X3 de ejercer la debida diligencia; omisión de comprobar si se aproximaba un tren; omisión de responder a la señal Rp1 «Atención» emitida por el conductor del tren MOJ 17505. Se identificaron además irregularidades no relacionadas con los factores causales: mala visibilidad de la señal G1c desde la dirección del vehículo que se aproxima al paso a nivel, omisión de registrar correctamente parámetros del vehículo EN57AL-1222, y presencia de una persona no autorizada en la cabina de conducción.",
+ "recomendaciones": [
+  "POLREGIO S.A.: llevar a cabo una inspección extraordinaria de su material rodante para garantizar que los registradores de datos a bordo estén registrando correctamente los parámetros del viaje.",
+  "POLREGIO S.A.: reforzar la supervisión del trabajo de los conductores de tren para garantizar que cumplan correctamente con las señales y signos a lo largo de la ruta, incluidas las señales W6b, y que se adhieran a las normas que rigen el transporte de pasajeros en cabinas activas de vehículos de tracción.",
+  "PKP PLK S.A.: realizar formación para el personal de los puestos de enclavamiento sobre notificación adecuada de servicios de emergencia de incidentes ferroviarios, conforme al apartado 4 de la Instrucción Ir-8.",
+  "Alcalde del Municipio y Distrito de Kórnik (gestor de la carretera n.º 332010P): garantizar que los arcenes se seguen regularmente para que la señalización en los pasos a nivel permanezca claramente visible.",
+  "Usuarios de vehículos ferroviarios (empresas ferroviarias, gestores de infraestructura, operadores de vehículos con sistemas electrónicos de registro): especificar el alcance de los parámetros a registrar en normativas internas, incluir sistema de monitorización interno con comprobaciones sistemáticas de exactitud.",
+  "Empresas ferroviarias certificadas y exentas de certificado: revisar instrucciones internas e introducir requisito de que, antes de una sesión de formación o inspección, el instructor verifique la manera en que el conductor opera otros trenes mediante análisis de datos de registradores (al menos 3 trenes aleatorios)."
+ ],
+ "fallecidos": 4,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-08-15",
+ "titulo_erail": "Level crossing accident, 15/8/2025, section Pierzchno - Gądki, km 182,466 line 272, track 1",
+ "ubicacion_erail": "section Pierzchno - Gądki, km 182,466 line 272, track 1",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "nl-md-rapport-rr-totaal-261106",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2006/Rapport_RR_totaal-261106.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "M2006RV1129-04",
+ "titulo": "Descarrilamientos en RandstadRail entre La Haya, Róterdam y Zoetermeer (Países Bajos)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "RandstadRail (La Haya–Róterdam–Zoetermeer)",
+  "texto": "Varios puntos: cambio de vía cerca de la parada Forepark en Leidschenveen, curva cerca de la parada Ternoot junto a Den Haag Centraal, cambios móviles de la red de tranvías urbanos de La Haya"
+ },
+ "entidades": [
+  "HTM",
+  "RET",
+  "Stadsgewest Haaglanden",
+  "Gemeente Den Haag (municipio de La Haya / PoRR)",
+  "Stadsregio Rotterdam",
+  "Ministerie van Verkeer en Waterstaat",
+  "HTM Infra"
+ ],
+ "resumen": "En el plazo de un mes desde el inicio del servicio de pasajeros con RandstadRail se produjeron cinco descarrilamientos, y en total se registraron nueve. El primero, el 29 de noviembre de 2006, tuvo lugar en un cambio de vía dañado cerca de la parada Forepark en Leidschenveen, con 17 heridos; ese mismo día otro descarriló en una curva cerca de Ternoot. Tras la suspensión temporal del servicio por la Inspección VenW, se produjeron otros cuatro descarrilamientos al reanudar parcialmente la explotación. Los descarrilamientos tenían causas diferentes clasificables en cuatro categorías, relacionadas con daños en cambios de vía recién instalados, geometría desfavorable de curvas y deficiencias en la gestión de la seguridad.",
+ "causa_directa": "Diversas causas técnicas: daños en cambios de vía recién instalados no previstos por la Organización del Proyecto, geometría de curva menos favorable de lo supuesto por HTM, y fallos en cambios móviles de la red de tranvías urbanos de La Haya.",
+ "causas_sistemicas": "Deficiencias en la gestión de la seguridad por parte de HTM, del municipio de La Haya (PoRR) y del Stadsgewest Haaglanden. Presión temporal en la realización del proyecto, falta de experiencia en tren ligero en Haaglanden y La Haya, estructura organizativa compleja para el traspaso de infraestructura, insuficiente supervisión externa y marco legal/normativo inadecuado para un sistema de este tipo.",
+ "recomendaciones": [
+  "Reinstrucción de todos los conductores de RandstadRail sobre desvíos de aguja flexible (klapwissels).",
+  "Instalación de carteles en los desvíos de aguja flexible para que los conductores vean claramente desde qué punto quedan libres del desvío.",
+  "Modificación definitiva de la geometría de la curva del viaducto cercano a Ternoot (realizada en febrero-marzo de 2007), poniéndola conforme a normas.",
+  "Aplicación de un régimen de inspección más intensivo de lo habitual por parte de HTM Infra en la zona exterior de RandstadRail.",
+  "Puesta al nivel de norma de nueva construcción de todas las curvas implicadas en Den Haag Centraal, con lubricación adicional."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

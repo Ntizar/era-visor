@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-rapportneufchteau-250108",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/RapportNeufchteau-250108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2008-002",
+ "titulo": "Colisión entre un tren de mercancías y un automóvil en el paso a nivel n.º 82 de Neufchâteau (Vosgos)",
+ "fecha_suceso": "2008-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Neufchâteau",
+  "provincia": "Vosgos (88)",
+  "pk": "72,547",
+  "linea": "Culmont-Chalindrey – Toul",
+  "texto": "Paso a nivel n.º 82 (PE 82), SAL 2, sobre la carretera departamental RD164 (Neufchâteau–Commercy), a 1,7 km al norte del edificio de viajeros de Neufchâteau, vía 2"
+ },
+ "entidades": [
+  "SNCF",
+  "BEA-TT"
+ ],
+ "resumen": "El 25 de enero de 2008, un conductor de un automóvil robado (Peugeot 309) perseguido por tres gendarmes eludió la semibarrera bajada del paso a nivel n.º 82 cerrado y penetró en el dominio ferroviario, deteniéndose en la vía 2 tras cruzar el tren de mercancías 58289. Los tres gendarmes bajaron de su vehículo y se dirigieron al delincuente en la plataforma de la vía 2. El tren de mercancías 49250 llegó unos veinte segundos después por la vía 2 y embistió el automóvil detenido y a los gendarmes, falleciendo los cuatro en el acto o tras su traslado al hospital. La intrusión del vehículo en el PE fue voluntaria y el funcionamiento del PE era normal.",
+ "causa_directa": "Intrusión voluntaria de un vehículo en el paso a nivel cerrado, con posterior arrollamiento de los ocupantes del vehículo por un tren de mercancías que circulaba por la vía 2.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La investigación del BEA-TT se limitó a los aspectos ferroviarios dado que la actuación de los gendarmes ya fue investigada por la Gendarmería Nacional. No se emitió ninguna recomendación de seguridad.",
+ "fecha": "2008-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.3582182,
+ "lng": 5.6903773,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Neufchâteau",
+ "estacion": "Neufchâteau"
+}

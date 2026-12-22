@@ -1,0 +1,48 @@
+{
+ "id": "cz-md-cz-21-11-2018-zz-strakonice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 21.11.2018 ZZ_Strakonice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4303/2018/DI",
+ "titulo": "Descarrilamiento de una maniobra en el desvío n.º 36 de la estación de Strakonice",
+ "fecha_suceso": "2018-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Strakonice",
+  "provincia": null,
+  "pk": "272,794",
+  "linea": "České Budějovice – Plzeň hl. n.",
+  "texto": "Vía ferroviaria de categoría de ámbito nacional, estación de Strakonice, desvío n.º 36, pk 272,794"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de noviembre de 2018 a las 22:32 h, durante una maniobra de maniobras en el desvío n.º 36 de la estación de Strakonice (línea České Budějovice – Plzeň hl. n.), un vehículo ferroviario de tracción independiente (locomotora diésel hidráulica serie 242, n.º 242.226-9) descarriló al entrar en la aguja n.º 36. La causa fue la rotura de la biela frontal del dispositivo de transmisión de fuerzas de tracción en la soldadura entre el ojo y el cuerpo de la biela, lo que provocó el descenso unilateral del equipo por debajo del nivel de la cabeza del raíl. No hubo heridos y los daños ascendieron a 4 953 972 Kč.",
+ "causa_directa": "Descenso unilateral del dispositivo de transmisión de fuerzas de tracción por debajo del nivel de la cabeza del raíl, provocado por la rotura de la biela de tracción frontal en la soldadura entre el ojo y el cuerpo de la biela.",
+ "causas_sistemicas": "La inspección no destructiva regular solo cubría el área roscada del eje terminal de las barras inclinadas, no la zona de la soldadura entre el ojo y el cuerpo donde se produjo la rotura, por lo que no fue posible detectar la grieta durante el mantenimiento regular. Además, los intervalos kilométricos de las reparaciones periódicas superior e intermedia no eran vinculantes según la norma interna ČD V 25.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Oficina Ferroviaria): fijar el límite superior del intervalo de recorrido kilométrico en los niveles de mantenimiento «reparación periódica de ajuste» y «reparación periódica principal» en el anexo n.º 1 de la instrucción interna ČD V 25.",
+  "A la Autoridad Ferroviaria: modificar el texto del art. 20 de la instrucción interna ČD V 25 para que el límite superior del intervalo de recorrido kilométrico sea vinculante también para la «reparación periódica de ajuste» y la «reparación periódica principal».",
+  "A la Autoridad Ferroviaria (incluidas actividades internacionales): garantizar la realización de una inspección puntual de las locomotoras de las series 230, 240 y 242 centrada en el estado técnico de las bielas delanteras del dispositivo de transmisión de fuerzas de tracción, concretamente en la zona de la soldadura entre el ojo y el cuerpo de las bielas delanteras.",
+  "A la Autoridad Ferroviaria (incluidas actividades internacionales): garantizar la realización regular no solo de la inspección no destructiva del perno terminal de las bielas delanteras, sino también de la inspección no destructiva de la soldadura entre el ojo y el cuerpo de las bielas delanteras de las locomotoras de las series indicadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2552668,
+ "lng": 13.9169914,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Strakonice",
+ "estacion": "Strakonice"
+}

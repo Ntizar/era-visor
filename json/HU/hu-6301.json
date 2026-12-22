@@ -1,0 +1,49 @@
+{
+ "id": "hu-6301",
+ "pais": "HU",
+ "erail_id": "HU-6301",
+ "md_es": "md-es/HU/2020/HU-6301 - 2020-0685-5_zj (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0600-5",
+ "titulo": "Descarrilamiento de vagones de pasajeros en el Ferrocarril Forestal Estatal de Lillafüred ( Hungría )",
+ "fecha_suceso": "2020-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Miskolc – Lillafüred – Garadna",
+  "texto": "Ferrocarril Forestal Estatal de Lillafüred, ancho de vía 760 mm; tres descarrilamientos en dos emplazamientos (PK 43 y PK 77)"
+ },
+ "entidades": [
+  "Ferrocarril Forestal Estatal de Lillafüred (LÁEV)",
+  "Északerdő Zrt.",
+  "Tornádó International Jármű és Gépgyaprtó Kft.",
+  "Kelet-Út Építőipari Beruházó és Szállítmányozó Kft.",
+  "Sedulitas Szorgalom Bt."
+ ],
+ "resumen": "El 24 de junio, el 10 de julio y el 14 de julio de 2020, los vagones de pasajeros n.º de vía 012 y 301 descarrilaron en tres ocasiones y en dos emplazamientos distintos de la línea Miskolc – Lillafüred – Garadna del Ferrocarril Forestal Estatal de Lillafüred. Los vagones habían sido objeto de una renovación completa poco antes. La causa inmediata fue que las ruedas renovadas eran más sensibles a los defectos de la vía, los rieles estaban gastados y ásperos, y en el vagón 012 la rotación del bogie estaba obstaculizada mientras que en el vagón 301 el acoplamiento se enganchó con el del vagón contiguo debido a la modificación estructural durante la renovación.",
+ "causa_directa": "Las ruedas renovadas eran más sensibles a los defectos de la vía y los rieles estaban gastados hasta quedar ásperos (fricción elevada). En el vagón 012 la rotación del bogie estaba obstaculizada por la calidad de la renovación y era sensible a la distorsión plana de la vía; en el vagón 301 el acoplamiento se enganchó con el del vagón contiguo debido a la modificación de su estructura durante la renovación.",
+ "causas_sistemicas": "La organización de la renovación (muchos vehículos a la vez en un único proyecto), la ausencia de normas y prescripciones adecuadas al sistema ferroviario con aplicación de normas inadecuadas, la falta de una solución para la supervisión de la vía y de los vehículos en la compañía ferroviaria, y la falta de dirección del proyecto de renovación.",
+ "recomendaciones": [
+  "Recomendaciones sobre la estructura del acoplamiento (emitidas durante la investigación)",
+  "Recomendaciones sobre las decisiones de ingeniería del proceso de renovación (emitidas durante la investigación)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tres descarrilamientos en fechas diferentes (24/06, 10/07 y 14/07/2020) con expedientes relacionados: 2020-0600-5, 2020-0670-5, 2020-0685-5 (HU-6300, HU-6301, HU-6302).",
+ "fecha": "2020-07-10",
+ "titulo_erail": "Train derailment, 10-07-20, Lillafüred (Hungary)",
+ "ubicacion_erail": "Lillafüred",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1036266,
+ "lng": 20.6227281,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lillafüred",
+ "estacion": "Lillafüred"
+}

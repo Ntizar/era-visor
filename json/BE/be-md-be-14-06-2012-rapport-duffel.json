@@ -1,0 +1,49 @@
+{
+ "id": "be-md-be-14-06-2012-rapport-duffel",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 14 06 2012 rapport_Duffel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de pasajeros y una excavadora en la estación de Duffel (Bélgica), 14 de junio de 2012",
+ "fecha_suceso": "2012-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Duffel",
+  "provincia": "Amberes",
+  "pk": null,
+  "linea": "Línea 25 / Línea 27",
+  "texto": "Estación de Duffel, zona de obras de renovación de andenes junto al andén intermedio"
+ },
+ "entidades": [
+  "Infrabel",
+  "NMBS/SNCB"
+ ],
+ "resumen": "Durante la ejecución de trabajos de renovación de andenes en la estación de Duffel, una excavadora operada por el subcontratista colisionó con un tren de pasajeros. El suceso ocurrió en el marco de las obras de infraestructura encomendadas por Infrabel al contratista principal, que a su vez subcontrató los trabajos. La investigación revela fallos en la comunicación, la coordinación de seguridad y el conocimiento de las medidas de protección contra la intrusión en la vía.",
+ "causa_directa": "Los operadores directamente implicados no tenían suficiente conocimiento de qué medidas de seguridad se aplicaban en qué lugar de la obra a lo largo de las vías y en qué momento. La excavadora invadió la zona de peligro de la vía sin que se hubieran adoptado las medidas de protección adecuadas contra la intrusión.",
+ "causas_sistemicas": "Comunicación insuficiente entre gestor de infraestructura, contratista principal y subcontratista; análisis de riesgos incompletos; debilitamiento progresivo de las normas de seguridad más estrictas definidas para la obra; abundancia de normativa con márgenes de interpretación amplios; falta de uniformidad en la aplicación de normas entre distritos; personas encargadas de vigilar la llegada de trenes podían participar en tareas de trabajo; defectos en la interfaz entre los distintos actores presentes en la infraestructura.",
+ "recomendaciones": [
+  "Al DVVIS: velar ante el gestor de infraestructura para que el sistema de insignias (badges) se generalice a los contratos públicos adjudicados antes de 2010 que aún están en ejecución.",
+  "Al DVVIS: velar ante el gestor de infraestructura para que se garantice y mantenga la motivación para trabajar con seguridad en las obras ferroviarias por parte de todos, tanto para obras iniciadas antes como después de 2010.",
+  "Al DVVIS: velar ante el gestor de infraestructura para que se produzca una consolidación y racionalización de las normas, claras para todos, que minimicen el margen de interpretaciones y debilitamientos.",
+  "Al DVVIS: velar ante el gestor de infraestructura para que tanto en trabajos de infraestructura como de mantenimiento se apliquen las normas de seguridad más estrictas según la naturaleza de las actividades.",
+  "Al DVVIS: velar ante el gestor de infraestructura para que las personas que deben vigilar la llegada de trenes reciban formación uniforme y en ninguna situación realicen otras actividades distintas de velar por la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0913785,
+ "lng": 4.492756,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Duffel",
+ "estacion": "Duffel"
+}

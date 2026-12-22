@@ -1,0 +1,45 @@
+{
+ "id": "uk-4839",
+ "pais": "GB",
+ "erail_id": "UK-4839",
+ "md_es": "md-es/UK/2015/UK 30.06.2015.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2016",
+ "titulo": "Descarrilamiento de un tren de mercancías por abombamiento de la vía cerca de Langworth, Lincolnshire",
+ "fecha_suceso": "2015-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Langworth",
+  "provincia": "Lincolnshire",
+  "pk": "35 millas 1686 yardas",
+  "linea": null,
+  "texto": "Vía principal de subida (up), inmediatamente más allá de la bifurcación con las vías muertas de la terminal de petróleo de Welton, cerca de Langworth, al noreste de Lincoln; sección de agujas y cruces en vía recta y llana"
+ },
+ "entidades": [
+  "Network Rail",
+  "DB Schenker Rail (UK) Limited (ahora conocida como DB Cargo (UK) Limited)",
+  "VTG"
+ ],
+ "resumen": "Aproximadamente a las 14:15 horas del 30 de junio de 2015, el tren de mercancías de DB Schenker de las 10:39 desde la terminal de petróleo de Kingsbury a la refinería de Humberside, formado por una locomotora y 22 vagones cisterna vacíos de diésel, descarriló sobre un abombamiento de la vía cerca de Langworth, Lincolnshire. Circulando a unas 46 mph (74 km/h) por una sección de agujas y cruces, la locomotora y los diez primeros vagones pasaron el abombamiento; los vagones 11 a 20 descarrilaron, cuatro volcaron y uno quedó atravesado en ambas vías, y el tren se separó entre los vagones 13 y 14. No hubo heridos ni fugas de combustible, pero se produjeron daños importantes en el tren y la infraestructura a lo largo de unos 400 metros, y ambas vías permanecieron cerradas hasta el 9 de julio. La vía se abombó en el día más caluroso del año hasta entonces porque las fuerzas de dilatación térmica superaron la capacidad de contención del balasto en un punto con una desalineación previa, y la amplitud del abombamiento creció bajo el tren al ser su velocidad demasiado alta para la condición vulnerable de la vía y la temperatura del raíl.",
+ "causa_directa": "La vía se abombó porque las fuerzas en los raíles derivadas de la dilatación térmica, en el día más caluroso del año hasta la fecha, superaron la capacidad del balasto para contener la vía; el abombamiento se inició en un punto con una desalineación previa que reducía la resistencia, y su amplitud aumentó bajo el tren porque la velocidad permitida era demasiado alta para esa condición vulnerable de la vía y la temperatura del raíl.",
+ "causas_sistemicas": "Falta de comprensión de la vulnerabilidad de la vía al abombamiento, con datos poco fiables sobre la temperatura libre de esfuerzos e interpretación incoherente de los factores de riesgo al calcular las temperaturas críticas de raíl. La infradotación del equipo de mantenimiento de la base de Lincoln, que obligó a repriorizar y cancelar continuamente tareas de mantenimiento (incluida la preparación de la vía ante el calor), fue un posible factor subyacente.",
+ "recomendaciones": [
+  "Network Rail: mejorar la fiabilidad y precisión de las temperaturas libres de esfuerzos registradas en su base de datos de esfuerzos de raíl, revisando la orientación a los mantenedores sobre cuándo procede una nueva medición o el re-tensionado a 27 ºC, considerando factores no cubiertos por la norma (secciones cortas de vía en llano entre puntas de desvíos adyacentes, naturaleza del mantenimiento realizado).",
+  "Network Rail: desarrollar un programa para ejecutar las acciones derivadas de esa revisión, incluidas enmiendas a las normas y re-instrucción temprana del personal de mantenimiento de vía.",
+  "Network Rail: evaluar y aclarar los descriptores de condiciones de falta de balasto en sus normas y guías para permitir un cálculo coherente de las temperaturas críticas de raíl, valorando tolerancias adicionales para combinaciones de condiciones (falta localizada de balasto en desvíos y cruces, especialmente junto a soportes de aparatos de maniobra, desalineaciones por debajo del nivel de intervención y mantenimiento que afecte a la temperatura libre de esfuerzos), con un programa de enmiendas normativas y reorientación del personal.",
+  "Network Rail: revisar la cartera de trabajo de mantenimiento de vía Ellipse de la zona de la base de Lincoln para determinar la adecuación de los recursos para preparar la vía ante el calor, teniendo en cuenta la carga global y los recursos evaluados en la reorganización «Phase 2BC», e implantar un plan para gestionar cualquier déficit.",
+  "Network Rail: examinar el proceso de supervisión directiva de la repriorización y anulación de órdenes de trabajo en la base de Lincoln, asegurando el cumplimiento de los procedimientos de la empresa, decisiones técnicamente sólidas y basadas en el riesgo y medidas de mitigación interinas cuando sea necesario (aplicable también de forma más amplia al mantenimiento de Network Rail)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Dos puntos de aprendizaje: completar los registros de las intervenciones de mantenimiento que puedan afectar a la resistencia al abombamiento e investigar comportamientos anómalos del raíl durante dichas intervenciones; y comprobar la integridad de las arandelas de muelle al mantener los desvíos de ajuste para asegurar la correcta fijación de los pernos de la placa de sujeción.",
+ "fecha": "2015-06-30",
+ "titulo_erail": "Train derailment, 30-06-15, Langworth, Lincoln (United Kingdom)",
+ "ubicacion_erail": "Langworth, Lincoln",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

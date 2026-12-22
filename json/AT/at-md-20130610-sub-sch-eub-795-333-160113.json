@@ -1,0 +1,48 @@
+{
+ "id": "at-md-20130610-sub-sch-eub-795-333-160113",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20130610_SUB_SCH_EUB_795.333_160113.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.333-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión de un tren de pasajeros con una maniobra en una estación de Austria el 16 de enero de 2013",
+ "fecha_suceso": "2013-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Austria",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación del gestor de infraestructura (IM-Bf), señal de protección «Sch6», vía 4N"
+ },
+ "entidades": [
+  "IM (gestor de infraestructura)",
+  "RU (empresa ferroviaria / operador del Tren 1)"
+ ],
+ "resumen": "El 16 de enero de 2013 se produjo la colisión entre un tren de pasajeros (tren 2) y una maniobra (tren 1) en una estación austriaca. La maniobra del tren 1 infringió la señal de protección «Sch6» en indicación de alto, penetrando en la vía ocupada por el tren 2. El automotor Twg BR 4062 que realizaba la maniobra no logró detenerse a tiempo. Se detectaron diversas irregularidades en la documentación de frenado, en los horarios y en la descripción operativa de la estación.",
+ "causa_directa": "La causa de la colisión es la infracción de la señal de protección «Sch6» en indicación de alto por la maniobra del tren 1.",
+ "causas_sistemicas": "El procedimiento operativo para trenes procedentes de la línea secundaria que continúan hacia el sur en el IM-Bf (entrada en vía 6s con andén, continuación inmediata como maniobra sin cambio de pasajeros tras la señal de maniobras «V33» y maniobra hacia la vía 2s) es cuestionable desde el punto de vista de la explotación. El intervalo entre la salida del tren 1 y la llegada del tren 2 es demasiado corto según los hallazgos disponibles. Las indicaciones de frenado en el vehículo no coinciden con la base de datos del IM. La colocación del imán PZB en el vehículo está detrás del bogie principal, lo que puede afectar la capacidad de respuesta ante señales de protección.",
+ "recomendaciones": [
+  "A-2013/033 (IM): Verificación de la descripción de la estación de servicio del IM-Bf sobre su idoneidad operativa («Procedimiento para trenes desde Übelbach vía IM-Bf hacia Graz Hbf»).",
+  "A-2013/034 (IM): Realización de una determinación de la ubicación de la señal de protección «Sch6» en el IM-Bf; visibilidad durante la oscuridad en cuanto a deslumbramiento por la iluminación del andén y por trenes que se aproximan en sentido contrario.",
+  "A-2013/035 (IM): Verificación de si en lugar de la señal de maniobras «V33» debería instalarse una señal de protección, para permitir circulación protegida tras el cambio de dirección.",
+  "A-2013/036 (IM/RU): Comprobación de si la orden de servicio asumida por el IM el 17 de enero de 2013 y por el RU el 18 de enero de 2013 debe ser observada y aplicada exclusivamente por el IM-Bf.",
+  "A-2013/037 (IM): Comprobación de si mediante la instalación de un enlace de aguja entre la vía 6 y la vía 2 al sur de los andenes 2 y 3 se elimina la realización de maniobras de cambio de sentido.",
+  "A-2013/038 (IM): Garantizar que en la documentación de horarios las horas de llegada del tren 1 coincidan.",
+  "A-2013/039 (RU): Garantizar que las masas y dimensiones de frenado aplicadas en la lista de vagones correspondan a los valores establecidos en la base de datos de vehículos del IM.",
+  "A-2013/040 (VK/IM): Garantizar que las direcciones de vehículo de las dimensiones de frenado correspondan a los valores establecidos en la base de datos de vehículos del IM.",
+  "A-2013/041 (RU): Garantizar que el algoritmo de cálculo aplicado en la lista de vagones para el cálculo de los «centésimos de freno disponibles» proporcione un resultado matemáticamente plausible."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

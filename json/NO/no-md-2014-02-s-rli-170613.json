@@ -1,0 +1,39 @@
+{
+ "id": "no-md-2014-02-s-rli-170613",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2013/2014_02_Sørli-170613.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2014/02",
+ "titulo": "Colisión entre dos tranvías en la parada Sørli de la línea Ekebergbanen, Oslo, 17 de mayo de 2013",
+ "fecha_suceso": "2013-05-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sørli",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Ekebergbanen",
+  "texto": "Parada Sørli, tramo Holtet–Sørli, sentido Oslo–Ljabru"
+ },
+ "entidades": [
+  "Sporveien Trikken AS"
+ ],
+ "resumen": "El 17 de mayo de 2013 a las 13:25, el tranvía n.º 104 embistió al tranvía n.º 114 que estaba detenido en la parada Sørli de la línea Ekebergbanen en Oslo, realizando operaciones de embarque y desembarque. El conductor del tranvía 104 no mantuvo la distancia reglamentaria y, pese a los intentos de frenado, el vehículo patinó y colisionó con el tranvía delantero a unos 30 km/h. Se registraron 18 personas con lesiones o dolores y daños materiales en ambos tranvías.",
+ "causa_directa": "El conductor del tranvía 104 no condujo conforme al Reglamento de explotación para tranvías de Sporveien Trikken AS, no manteniendo la distancia mínima de 200 m al tranvía precedente ni evitando la entrada simultánea a una parada no dimensionada para dos tranvías.",
+ "causas_sistemicas": "La parada Sørli tiene menos de 40 m de longitud y no está dimensionada para dos tranvías. La circulación se realiza a la vista sin sistemas ATP ni ATC. La selección y formación de conductores es menos exhaustiva que en otros sistemas como el Bybanen, con menor implicación de personal médico y psicológico. No existen sistemas técnicos de asistencia al conductor en los tranvías.",
+ "recomendaciones": [
+  "JB nº 2014/03T: La Comisión Noruega de Investigación de Accidentes recomienda que la Inspección Ferroviaria Noruega dé seguimiento a que Sporveien Trikken AS evalúe barreras que puedan prevenir colisiones entre tranvías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

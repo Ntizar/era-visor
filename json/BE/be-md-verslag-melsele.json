@@ -1,0 +1,43 @@
+{
+ "id": "be-md-verslag-melsele",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/verslag melsele.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un tren de pasajeros de NMBS con una grúa carretera-vía en Melsele",
+ "fecha_suceso": "2016-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Melsele",
+  "provincia": null,
+  "pk": null,
+  "linea": "L.59 entre Y-Melsele y Y-Fort Zwijndrecht",
+  "texto": "Zona de trabajos en vía B entre Melsele-Rooster y Zwijndrecht-Wijksporen, cerca del paso a nivel 9 y la señal FX-C.12"
+ },
+ "entidades": [
+  "NMBS",
+  "Infrabel"
+ ],
+ "resumen": "El 15 de octubre de 2016 se produjo la colisión de un tren de pasajeros de NMBS con el brazo de una grúa carretera-ferroviaria durante unos trabajos de renovación de barras de vía entre Melsele y Fort Zwijndrecht. El gestor de infraestructura (Infrabel) había planificado la aplicación del método de seguridad S_460 con semáforos de parada grandes accionados para proteger la zona de trabajos cuando la vía A volviera a estar en servicio. Sin embargo, el responsable de la circulación decidió no aplicar el método previsto y aplicó un método alternativo no acordado que no se activó efectivamente. La grúa realizó un movimiento de giro con su brazo sin protección adecuada, colisionando con el tren de pasajeros.",
+ "causa_directa": "El responsable de la circulación aplicó un método de seguridad no previsto ni acordado que no garantizó eficazmente la protección contra la intrusión en el perfil de libertad de la vía, permitiendo que el brazo de la grúa colisionara con un tren de pasajeros.",
+ "causas_sistemicas": "Deficiencias en los métodos de seguridad, la comunicación entre las partes implicadas, los procedimientos y la documentación, así como insuficiencias en las formaciones del personal. Los análisis de riesgos del gestor de infraestructura y del contratista no contemplaron adecuadamente los riesgos asociados a la transición entre métodos de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2108218,
+ "lng": 4.2880062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Melsele",
+ "estacion": "Melsele"
+}

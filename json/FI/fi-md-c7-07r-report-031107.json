@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-c7-07r-report-031107",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C7_07R_Report-031107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C7/2007R",
+ "titulo": "Descarrilamiento de un eje de bogie de una locomotora durante maniobras en la playa de vías de Vainikkala, Finlandia",
+ "fecha_suceso": "2007-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vainikkala",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aguja V123 de la playa de vías de Vainikkala, empuje hacia la vía 121"
+ },
+ "entidades": [
+  "VR Cargo",
+  "Oy VR-Osakeyhtiö"
+ ],
+ "resumen": "El 3 de noviembre de 2007 a las 12:59, durante unas maniobras en la playa de vías de Vainikkala (Finlandia), el primer eje del bogie de una locomotora Di4 descarriló en la aguja V123 mientras la unidad empujaba 15 vagones cisterna hacia la vía 121. La lengua del cambio se torció y el bloqueo Railex resultó dañado. El operador de cambios accionó el pulsador de mando local dos veces con la locomotora sobre el cambio; durante el segundo comando, la aguja comenzó a volver a su posición original permitiendo que los demás ejes pasaran correctamente.",
+ "causa_directa": "El operador de maniobras accionó el pulsador de mando local del cambio dos veces con la locomotora sobre la aguja. Durante el primer cambio, el primer eje descarriló; al dar la segunda orden a mitad del movimiento, la aguja comenzó a volver a su posición y los demás ejes pasaron correctamente.",
+ "causas_sistemicas": "La caseta de cambio se encontraba a unos 120 metros de la aguja V123, lo que dificultaba al operador verificar visualmente si la aguja estaba libre. Con la autorización local activada, el sistema permitía cambiar la aguja con material rodante encima, sin impedimento técnico.",
+ "recomendaciones": [
+  "Los botones de control local de los desvíos deberían situarse lo más cerca posible de los desvíos que se cambian. [C7/07R/S254] – Recomendado por la Junta de Investigación de Accidentes de Finlandia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.8634759,
+ "lng": 28.3049253,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vainikkala",
+ "estacion": "Vainikkala"
+}

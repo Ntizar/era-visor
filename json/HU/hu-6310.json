@@ -1,0 +1,42 @@
+{
+ "id": "hu-6310",
+ "pais": "HU",
+ "erail_id": "HU-6310",
+ "md_es": "md-es/HU/2020/HU-6310_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0722-5",
+ "titulo": "Tren 2077 sobrepasa sin autorización la señal de entrada «B» con indicación «¡Alto!» en la estación Piliscsaba",
+ "fecha_suceso": "2020-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Piliscsaba",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 2",
+  "texto": "Señal de entrada «B» de la estación de Piliscsaba, visible a unos 130 m (distancia reglamentaria: 233 m), sin señal repetidora"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El tren n.º 2077, el 27 de julio de 2020 a las 9:29, sobrepasó sin autorización la señal de entrada «B» de la estación de Piliscsaba que indicaba «¡Alto!», deteniéndose a unos 5 metros después de la señal. No se produjeron lesiones personales ni riesgo de colisión, ya que el desvío n.º 1 estaba dispuesto en dirección recta y el otro tren ya se había detenido. La ocurrencia se atribuye a una pérdida momentánea de atención del maquinista, agravada por la falta de visibilidad de la señal y la ausencia de un sistema de influencia en la marcha de trenes.",
+ "causa_directa": "El maquinista no reguló la velocidad del tren conforme a la indicación recibida en el preaviso (luz amarilla indicando señal prohibida), sufriendo una alteración momentánea de la atención dividida tras el intercambio de viajeros.",
+ "causas_sistemicas": "La indicación de la señal principal no era visible desde la distancia reglamentaria (130 m frente a los 233 m exigidos) y no se instaló una señal repetidora. Tampoco funciona ningún sistema de influencia en la marcha de trenes en esta línea ferroviaria de una sola vía y concurrida.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-27",
+ "titulo_erail": "Spad, 27-07-20, Piliscsaba (Hungary)",
+ "ubicacion_erail": "Piliscsaba",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6387588,
+ "lng": 18.8286181,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Piliscsaba",
+ "estacion": "Piliscsaba"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "no-10127",
+ "pais": "NO",
+ "erail_id": "NO-10127",
+ "md_es": "md-es/NO/2021/NO-10127 - 2022-07 Sarpsborg stasjon.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2022/07",
+ "titulo": "Incendio en locomotora EL 16-2206 de CargoNet AS en la estación de Sarpsborg, Østfoldbanen",
+ "fecha_suceso": "2021-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Sarpsborg",
+  "provincia": "Østfold",
+  "pk": null,
+  "linea": "Østfoldbanen",
+  "texto": "Estación de Sarpsborg, tren 41978"
+ },
+ "entidades": [
+  "CargoNet AS"
+ ],
+ "resumen": "El 2 de octubre de 2021 se produjo un incendio en la locomotora EL 16-2206 de CargoNet AS que circulaba como locomotora trasera en tracción múltiple con la EL 16-2210, en la estación de Sarpsborg. La locomotora quedó totalmente destruida. El incendio se originó por una avería en el motor 2 del bogie 2, causada por una rotura en la banda del rotor que provocó contacto mecánico con la rueda del bogie, generando chispas que incendiaron el cableado del armario S8 en la sala de máquinas. Tras extinguir el incendio, se decidió transportar la locomotora inactiva en el tren de regreso a Oslo, sin detectar daños ocultos en la rueda y el freno que podrían haber provocado un descarrilamiento.",
+ "causa_directa": "Rotura en la banda del extremo exterior del rotor del motor 2 del bogie 2, que provocó el desenroscamiento del rotor, contacto mecánico con la rueda del bogie, sobrecalentamiento y chispas que incendiaron el cableado y componentes del armario S8 en la sala de máquinas.",
+ "causas_sistemicas": "La antigüedad de la locomotora EL 16 impide disponer de sistemas de detección, prevención o extinción automática de incendios. En circulación en tracción múltiple desde otra locomotora, la información disponible para el maquinista sobre la locomotora trasera es limitada, lo que dificulta la localización y corrección de averías. La evaluación post-incendio para decidir el transporte posterior fue realizada por el maquinista y personal de operaciones sin inspección técnica exhaustiva, con riesgo de no detectar daños ocultos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Autoridad Noruega de Investigación de Accidentes (SHK/NSIA) no formula recomendaciones de seguridad dado que la causa directa de la rotura de la banda del rotor no se ha determinado y debido a la construcción y antigüedad del material rodante.",
+ "fecha": "2021-10-02",
+ "titulo_erail": "Fire in RS, 2/10/2021, Sarpsborg",
+ "ubicacion_erail": "Sarpsborg",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.2860585,
+ "lng": 11.1181871,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sarpsborg",
+ "estacion": "Sarpsborg"
+}

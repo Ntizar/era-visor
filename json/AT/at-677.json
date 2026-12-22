@@ -1,0 +1,45 @@
+{
+ "id": "at-677",
+ "pais": "AT",
+ "erail_id": "AT-677",
+ "md_es": "md-es/AT/2007/Wien_Matzleinsdorf_02.08.2007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.075-II/BAV/UUB/SCH/2007",
+ "titulo": "Descarrilamiento del tren 54093 en la estación de Wien Matzleinsdorf (Austria) el 2 de agosto de 2007",
+ "fecha_suceso": "2007-08-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wien Matzleinsdorf",
+  "provincia": null,
+  "pk": "1,710",
+  "linea": "12501 (Wien Matzleinsdorf – Wien Südbf Fbf)",
+  "texto": "Vía 52, km 1,710 (kilometraje de la línea paralela 10501), sentido hacia Wien Zvbf"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB Infrastruktur Betrieb AG",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Technische Services GmbH"
+ ],
+ "resumen": "El 2 de agosto de 2007, durante la reanudación de la marcha del tren de mercancías Z 54093 tras una parada operativa en la estación Wien Matzleinsdorf, descarriló y volcó el vagón cisterna n.º 23 (33 87 785 3 603-1). El vuelco arrastró consigo el descarrilamiento de los vagones adyacentes n.º 22 y n.º 24. Los tres vagones eran cisternas vacías cuya última carga había sido Heizöl Leicht. La causa fue la inspección de fisuras insuficiente o no realizada en el bastidor del bogie del vagón n.º 23, que provocó la rotura de la travesaña transversal tubular por fatiga.",
+ "causa_directa": "Inspección de fisuras claramente insuficiente o no realizada en el bastidor del bogie del vagón 33 87 785 3 603-1 (conforme al RIV 2000, punto 29.12.1), lo que permitió la formación de fisuras en la travesaña transversal tubular del bastidor del bogie por la acción variable de las fuerzas durante el frenado y la fatiga del material, provocando su rotura y el consiguiente descarrilamiento y vuelco.",
+ "causas_sistemicas": "Mantenimiento deficiente de los bogies del vagón; intervalo de revisión de seis años inadecuado para vagones con antigüedad superior a 40 años (fabricados en 1963); bogies instalados con características esenciales diferentes al tipo Y25 sin certificación verificable de inspección de fisuras; defectos acumulados en topes, ruedas y其他 componentes indicativos del mal estado general de conservación del vehículo.",
+ "recomendaciones": [
+  "Utilización de bogies con certificación verificable de inspección de fisuras, especialmente en vagones con bogies del tipo utilizado en el vagón 33 87 785 3 603-1. Destinatario: RU (propietario del vehículo).",
+  "Introducción de una inspección de vagones basada en el uso, adaptada a la antigüedad del vehículo (acortamiento de plazos de revisión a partir de 30 años de antigüedad y kilometraje desde 10 000 km/año). Destinatario: BMVIT.",
+  "Introducción de una comprobación de seguridad al realizar mantenimientos extraordinarios, actualmente solo se subsanan daños según protocolo. Destinatario: RU (propietario del vehículo).",
+  "Comprobación de si es necesaria una base normativa para tener en cuenta el coeficiente de corrección κ en la determinación de los centésimos de freno para trenes de mercancías con longitudes > 500 m. Destinatario: BMVIT (IM)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-08-02",
+ "titulo_erail": "Train derailment, 02/08/2007, ÖBB-Strecke 12501 Wien Matzleinsdorf - Wien Südbahnhof Frachtenbahnhof, Bahnhof Wien Matzleinsdorf // ÖBB-Line 12501 Wien Matzleinsdorf - Wien Südbahnhof Frachtenbahnhof, station Wien Matzleinsdorf (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 12501 Wien Matzleinsdorf - Wien Südbahnhof Frachtenbahnhof, Bahnhof Wien Matzleinsdorf // ÖBB-Line 12501 Wien Matzleinsdorf - Wien Südbahnhof Frachtenbahnhof, station Wien Matzleinsdorf",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

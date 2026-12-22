@@ -1,0 +1,39 @@
+{
+ "id": "dk-10401",
+ "pais": "DK",
+ "erail_id": "DK-10401",
+ "md_es": "md-es/DK/2023/DK-10401 - 2023-163 EN Report Summary Conclusion and Recommendations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-163",
+ "titulo": "Riesgo de descarrilamiento por irregularidad vertical en la vía entre Roskilde y Viby Sj. tras perforación HDD",
+ "fecha_suceso": "2023-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Roskilde-Viby Sj",
+  "provincia": null,
+  "pk": "39,817",
+  "linea": "Roskilde–Viby Sj.",
+  "texto": "Km 39,817, vía derecha, sentido hacia Roskilde"
+ },
+ "entidades": [
+  "Banedanmark"
+ ],
+ "resumen": "Al pasar el tren regional 2233 por el km 39,817 entre Roskilde y Viby Sj., una irregularidad vertical de 55 mm causada por un reventón (blow-up) de una perforación direccional horizontal (HDD) generó un riesgo de descarrilamiento a unos 155 km/h. El reventón se debió probablemente a que la ruta de perforación atravesó un área con suelo previamente excavado para la instalación de una tubería de drenaje, no contemplada en la evaluación de riesgos del proyecto. El supervisor encargado de vigilar la vía durante los trabajos de HDD no detectó la irregularidad antes del paso del tren, ya que consideraba que el peligro había desaparecido cuando el reamer ya no trabajaba directamente bajo la vía.",
+ "causa_directa": "Un reventón de la perforación direccional horizontal (HDD) creó una irregularidad vertical de 55 mm en la vía, lo que a una velocidad de ~155 km/h constituyó un riesgo de descarrilamiento. El reventón ocurrió porque la perforación pasó cerca de un área donde el suelo había sido excavado para instalar una tubería de drenaje en 2022.",
+ "causas_sistemicas": "La coincidencia geográfica entre el proyecto de drenaje y el proyecto HDD no se identificó, impidiendo una gestión de riesgos adecuada. El riesgo de irregularidad vertical no se cuantificó como magnitud medible comparable con los valores límite normativos (BN1-38-6). La formación del supervisor no incluía cuestiones sobre HDD ni vigilancia de vías en servicio en relación con perforaciones, y su comprensión del riesgo se basó solo en experiencias previas. Se asumió que la vigilancia visual podía detectar irregularidades a distancia, sin garantía real de hacerlo a tiempo.",
+ "recomendaciones": [
+  "DK-2024 R1: La AIB Dinamarca recomienda que la Autoridad de Transporte de Dinamarca garantice que Banedanmark, a través de la gestión de riesgos de la actividad Perforación Direccional Horizontal, teniendo en cuenta los factores humanos, introduzca barreras proactivas y/o reactivas suficientes y eficaces para reducir el riesgo planteado por las irregularidades de la vía a un nivel aceptable."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-02-28",
+ "titulo_erail": "Roskilde-Viby Sjælland, risk of train derailment, ",
+ "ubicacion_erail": "Between Roskilde and Viby Sjælland",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

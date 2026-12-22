@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-c2-2007r-report-210307",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C2_2007R_Report-210307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C2/2007R",
+ "titulo": "Descarrilamiento de un vagón de mercancías en la estación de Ylivieska (Finlandia) el 21.3.2007",
+ "fecha_suceso": "2007-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ylivieska",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oulu–Ylivieska",
+  "texto": "Aguja del extremo norte de la playa de vías de la estación de Ylivieska, cuando el tren cambiaba de la vía principal a una vía de la playa de vías de mercancías"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión Ferroviaria"
+ ],
+ "resumen": "Un vagón de un tren de mercancías (tren 5406, locomotora Sr1 + 23 vagones) en ruta de Oulu a Ylivieska descarriló el 21.3.2007 a las 10:33 en la aguja del extremo norte de la playa de vías de la estación de Ylivieska, mientras el tren cambiaba de la vía principal a una vía de la playa de mercancías. Antes del descarrilamiento se había roto la hoja superior del paquete de muelles del vagón y este se había desprendido, además de que se dañó un rodamiento y se produjo un golpe en una rueda. El vagón rompió los mecanismos de conmutación eléctrica de dos agujas y se dañaron los enganches y topes de varios vagones. El tráfico desde Ylivieska hacia el norte estuvo interrumpido tres horas y media y hacia el este un día. El coste total fue de 24 000 euros.",
+ "causa_directa": "La ausencia del paquete de muelles impidió que la rueda no cargada del juego de ruedas delantero se guiara en el desvío, por lo que el bogie no giró e intentó continuar en línea recta. El paquete de muelles se desprendió porque la hoja superior que lo mantenía en su lugar se había roto, probablemente por el golpe en la rueda y la fatiga de la hoja bajo carga.",
+ "causas_sistemicas": "La rotura de la hoja del muelle no fue detectada en la inspección de salida del tren en Oulu. El punto de rotura permanecía oculto dentro del amarre del resorte. Tampoco se detectó en las inspecciones acústicas la muesca existente en la rueda que superaba el límite de servicio.",
+ "recomendaciones": [
+  "[C2/07R/S238] Que las inspecciones conforme a las instrucciones de inspección de vagones de mercancías se realicen con mayor rigor y que los defectos detectados se atiendan más rápidamente de lo que es actualmente el caso.",
+  "[C2/07R/S238] Para que la inspección sea eficaz, debe garantizarse que los inspectores estén cualificados para identificar daños como los descritos anteriormente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 64.0719538,
+ "lng": 24.5406515,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ylivieska",
+ "estacion": "Ylivieska"
+}

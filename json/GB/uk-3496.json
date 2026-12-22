@@ -1,0 +1,50 @@
+{
+ "id": "uk-3496",
+ "pais": "GB",
+ "erail_id": "UK-3496",
+ "md_es": "md-es/UK/2013/140327_R062014_Buttington_Hall_16072013.md",
+ "modelo": "qwen4-max",
+ "expediente": "06/2014",
+ "titulo": "Colisión de un tren de pasajeros con un remolque agrícola en el paso a nivel de Buttington Hall, Welshpool",
+ "fecha_suceso": "2013-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Welshpool",
+  "provincia": "Powys",
+  "pk": null,
+  "linea": "Shrewsbury–Machynlleth (línea de Cambrian)",
+  "texto": "Paso a nivel gestionado por los usuarios (UWC) de Buttington Hall, a unas 16 ¾ millas (26,8 km) del enlace de Sutton Bridge, Shrewsbury, y a 2 ⅛ millas (3,4 km) de la estación de Welshpool; vía única en curva a la derecha en el sentido de marcha del tren"
+ },
+ "entidades": [
+  "Arriva Trains Wales",
+  "Network Rail",
+  "DM Roberts",
+  "Buttington Old Hall"
+ ],
+ "resumen": "A las 11:44 h del martes 16 de julio de 2013, el tren 1J11 (servicio de las 10:08 h de Birmingham International a Aberystwyth y Pwllheli), operado por Arriva Trains Wales con dos unidades clase 158 de 2 coches y 140 pasajeros, embistió un remolque agrícola en el paso a nivel gestionado por los usuarios de Buttington Hall, cerca de Welshpool, circulando a 120 km/h. Ese día el paso se utilizaba intensivamente para transportar la cosecha de ensilaje desde campos situados al otro lado de la línea hasta la granja Buttington Old Hall, trabajo contratado a DM Roberts, que había dispuesto un vigilante para llamar al señalero y manejar las barreras. El sistema de trabajo era inherentemente inseguro, lo que provocó un control ineficaz de los movimientos de vehículos y cruces frecuentes sin contactar con el operador de maniobras; finalmente el tractor y el remolque cruzaron cuando el tren se aproximaba. El conductor del tractor y otros dos trabajadores sufrieron lesiones leves y dos pasajeros fueron trasladados al hospital, siendo dados de alta ese mismo día. El tren no descarriló pero sufrió daños importantes en su extremo delantero y la vía permaneció cerrada hasta las 17:30 h.",
+ "causa_directa": "El tractor y el remolque cruzaron la vía cuando el tren se estaba aproximando.",
+ "causas_sistemicas": "El sistema de trabajo empleado en el paso a nivel era inherentemente inseguro, lo que dio lugar a un control ineficaz de los movimientos de vehículos y al uso del paso sin contactar con el operador de maniobras, y dicho sistema se desmoronó. Factores subyacentes de gestión: DM Roberts no estableció un sistema de trabajo seguro y eficaz; la evaluación de riesgos de Network Rail mediante el ALCRM se basa en un tráfico rodado promediado a lo largo del año y no identifica el riesgo en períodos de uso intensivo como la cosecha; las instrucciones de Network Rail a los usuarios autorizados no cubrían esos períodos; y el método de trabajo del operador de maniobras no exigía una llamada de confirmación de que el paso quedaba libre tras una serie de cruces.",
+ "recomendaciones": [
+  "Network Rail y Northern Ireland Railways (y potencialmente otros gestores de infraestructura): revisar y mejorar los procesos de evaluación del riesgo en los pasos a nivel gestionados por los usuarios para tener adecuadamente en cuenta el riesgo incrementado durante los períodos de uso intensivo (p. ej. la cosecha).",
+  "Network Rail y Northern Ireland Railways: definir uno o varios métodos de trabajo seguros y prácticos para los pasos a nivel gestionados por los usuarios durante los períodos de uso intensivo, informar claramente al personal y a los usuarios autorizados sobre cómo y cuándo aplicarlos, y reflejarlos en las instrucciones y la formación del personal ferroviario.",
+  "RSSB: revisar y mejorar, cuando proceda, las medidas del conjunto de herramientas de gestión de riesgos de pasos a nivel destinadas a mitigar el riesgo en los cruces gestionados por los usuarios en momentos de uso intensivo.",
+  "Punto de aprendizaje 1 (gestores de infraestructura, en colaboración con la policía): cuando un paso automático permanezca cerrado al tráfico rodado durante un período prolongado tras un suceso, adoptar rápidamente medidas para gestionar el tráfico, reabrir la carretera y disuadir a los usuarios de cruzar las luces intermitentes (wig-wags) sin autorización."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La línea está controlada por ERTMS nivel 2 desde el centro de señalización de Machynlleth; la curvatura de la vía impide la distancia de visión requerida, por lo que el paso dispone de teléfonos y señales que obligan a llamar antes de cruzar con vehículos o animales. Tras el accidente, el cercano paso AHB de Buttington sobre la carretera A458 permaneció cerrado 50 minutos (hasta las 12:35 h) y muchos conductores esquivaron las barreras. Antecedente similar: colisión con tractor y remolque en el UWC de White House Farm, cerca de Kings Lynn, el 25 de septiembre de 2011 (informe RAIB 06/2012).",
+ "fecha": "2013-07-16",
+ "titulo_erail": "Level crossing accident, 7/16/2013, Buttington Hall (United Kingdom)",
+ "ubicacion_erail": "Buttington Hall",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.6580323,
+ "lng": -3.1394424,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Welshpool",
+ "estacion": "Welshpool"
+}

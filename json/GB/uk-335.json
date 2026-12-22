@@ -1,0 +1,50 @@
+{
+ "id": "uk-335",
+ "pais": "GB",
+ "erail_id": "UK-335",
+ "md_es": "md-es/UK/2007/090212_R042009_Glasgow_03092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "04/2009",
+ "titulo": "Descarrilamiento de un tren EMU clase 318 cerca de la estación Exhibition Centre, Glasgow, 3 de septiembre de 2007",
+ "fecha_suceso": "2007-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Exhibition Centre",
+  "provincia": "Glasgow",
+  "pk": null,
+  "linea": "Argyle Line (Rutherglen–Partick)",
+  "texto": "Túnel de Stobcross entre las estaciones Exhibition Centre y Anderston, Glasgow. Aparatos de vía 201A de enlace, en sentido de avance."
+ },
+ "entidades": [
+  "Network Rail",
+  "First ScotRail",
+  "HSBC Rail (UK) Ltd",
+  "Railcare Springburn Ltd"
+ ],
+ "resumen": "El último coche de una unidad EMU clase 318 de tres coches, vacía, descarriló a baja velocidad al pasar por los aparatos de vía 201A en el túnel de Stobcross entre las estaciones Exhibition Centre y Anderston en Glasgow. El coche volcó hacia la izquierda y quedó detenido en un ángulo de aproximadamente 75 grados contra la pared del túnel. Cuatro miembros del personal de First ScotRail viajaban a bordo; dos de ellos sufrieron heridas leves. Los servicios ferroviarios se suspendieron durante dos días en la Argyle Line.",
+ "causa_directa": "Las agujas 201A no estaban en condiciones para el paso de trenes en sentido de avance, debido a un perfil de riel defectuoso y a la falta de lubricación del riel de aguja recién rectificado.",
+ "causas_sistemicas": "No se proporcionó ninguna demostración práctica en el uso del calibrador de vía TGP8 en la formación impartida al equipo de inspección/mantenimiento. Falta de supervisión independiente del rectificado y la inspección. Rectificado incompleto e inspección incorrecta al corregir un defecto existente en el riel de aguja.",
+ "recomendaciones": [
+  "Introducción de una política para demostraciones prácticas durante la formación",
+  "Evaluación de los riesgos asociados a los aparatos de vía sobre placa de hormigón",
+  "Investigación para estudiar los efectos de los descarrilamientos en aparatos de vía sobre placa de hormigón",
+  "Revisión de los procesos de control de calidad de los trabajos en aparatos de vía y cruceros"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-09-03",
+ "titulo_erail": "Train derailment, 03/09/2007, Between Exhibition Centre and Anderston stations, Glasgow (United Kingdom)",
+ "ubicacion_erail": "Between Exhibition Centre and Anderston stations, Glasgow",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.8613947,
+ "lng": -4.2831967,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Exhibition Centre",
+ "estacion": "Exhibition Centre"
+}

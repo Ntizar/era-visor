@@ -1,0 +1,46 @@
+{
+ "id": "uk-822",
+ "pais": "GB",
+ "erail_id": "UK-822",
+ "md_es": "md-es/UK/2009/100902_R152010_Whitehall_West_Jn_02122009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2010",
+ "titulo": "Accidente mortal de un trabajador de vía en la bifurcación de Whitehall West, Leeds, Reino Unido",
+ "fecha_suceso": "2009-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Leeds",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bifurcación de Whitehall West, líneas desde y hacia Shipley y Doncaster",
+  "texto": "Aproximadamente 800 metros al oeste de la estación de Leeds, sur de la bifurcación de Whitehall West, donde la línea desde Leeds se bifurca hacia Shipley y Doncaster"
+ },
+ "entidades": [
+  "Network Rail",
+  "Northern Rail"
+ ],
+ "resumen": "El 2 de diciembre de 2009, un tren de formación de conductores (sin pasajeros) conducido por un aprendiz bajo supervisión atropelló y mató a un trabajador de la vía que actuaba como vigilante orientado al oeste en la bifurcación de Whitehall West, cerca de Leeds. El vigilante se había apartado de una posición segura, posiblemente sin ser consciente de que estaba en el paso de los trenes, y probablemente no percibió la aproximación del tren debido al ruido ambiente y al silencio del tren eléctrico. Los trabajadores realizaban tareas de nivelación de la vía con la línea abierta al tráfico (trabajo en zona roja).",
+ "causa_directa": "El vigilante orientado al oeste no se apartó del paso del tren a medida que se aproximaba.",
+ "causas_sistemicas": "El vigilante se apartó de una posición segura y posiblemente no era consciente de que se encontraba en el paso de los trenes; además, posiblemente no era consciente de que un tren se estaba aproximando hacia él. La falta de marcas físicas que delimitaran la posición segura pudo contribuir a que el vigilante se desplazara sin darse cuenta.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debería considerar formas de reducir el riesgo de que los vigilantes se acerquen peligrosamente a los trenes y adoptar arreglos para identificar físicamente una posición segura (marcar límites en el suelo, colocar barreras, instalar reposo en posición segura u otros arreglos).",
+  "Recomendación 2: Los servicios de ambulancia del Reino Unido deberían considerar formas de reducir el riesgo de que los conductores de ambulancia no puedan localizar lugares del ferrocarril sin códigos postales y adoptar arreglos para navegar hasta dichos lugares usando referencias de cuadrícula u otros métodos."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-12-02",
+ "titulo_erail": "Accident to persons caused by RS in motion, 02/12/2009, Whitehall West Junction, Leeds. (United Kingdom)",
+ "ubicacion_erail": "Whitehall West Junction, Leeds.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.794544,
+ "lng": -1.5459698,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leeds",
+ "estacion": "Leeds"
+}

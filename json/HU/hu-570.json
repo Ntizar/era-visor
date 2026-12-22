@@ -1,0 +1,44 @@
+{
+ "id": "hu-570",
+ "pais": "HU",
+ "erail_id": "HU-570",
+ "md_es": "md-es/HU/2008/2008-446-5-finalreport-06102008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-0446-5",
+ "titulo": "Colisión entre tren de cercanías 2537 y tren InterCity 560-1 entre las estaciones de Monor y Pilis (Hungría)",
+ "fecha_suceso": "2008-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "entre las estaciones de Monor y Pilis",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tramo entre las estaciones de Pilis y Monor, Hungría"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "Bombardier MÁV Kft."
+ ],
+ "resumen": "El 6 de octubre de 2008, el tren de viajeros de cercanías n.º 2537 colisionó con el último coche del tren InterCity n.º 560-1 entre las estaciones de Pilis y Monor. Cuatro personas fallecieron y cuatro resultaron gravemente heridas. Antes del accidente, la centralita de vía entre ambas estaciones quedó fuera de servicio por un cable en cortocircuito, dejando inoperativos el sistema de control de bloques y la centralita de la estación de Pilis. El personal de control del tráfico no cambió al procedimiento de tráfico por distancias de estación. El tren de cercanías superó señales de bloqueo a alta velocidad (hasta 107 km/h) en lugar de respetar el límite de 15 km/h aplicable bajo señal subsidiaria.",
+ "causa_directa": "El maquinista del tren de viajeros n.º 2537 desactivó el limitador de velocidad del sistema de control del tren y aceleró hasta 100-107 km/h en vía libre, superando una señal de bloque oscura y un LC con barreras abiertas sin respetar las restricciones de velocidad de 15 km/h aplicables cuando el equipo de bloqueo automático está inoperativo.",
+ "causas_sistemicas": "El reglamento E.1 de MÁV sobre desactivación del sistema de control del tren contenía directrices demasiado generales. Los reglamentos sobre cuándo pueden considerarse inoperativas las señales de bloque otorgaban demasiada libertad al personal para tomar decisiones. El personal de control del tráfico no utilizó su autoridad para declarar inoperativas las señales de bloque ni cambiar al tráfico por distancias de estación. El diseño y construcción del mobiliario del coche InterCity contribuyó probablemente a la gravedad de las heridas de los pasajeros.",
+ "recomendaciones": [
+  "Revisar las directrices del reglamento E.1 de MÁV sobre las circunstancias en que puede desactivarse el sistema de control del tren (emitida el 9 de octubre de 2008).",
+  "Revisar el límite de velocidad de 15 km/h que debe observarse bajo señal subsidiaria.",
+  "Prestar más atención al procedimiento en caso de inutilidad del equipo de bloqueo automático."
+ ],
+ "fallecidos": 4,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2008-10-06",
+ "titulo_erail": "Trains collision, 06/10/2008, Line 100: Between Pilis and Monor stations, left track, section 441 (Hungary)",
+ "ubicacion_erail": "Line 100: Between Pilis and Monor stations, left track, section 441",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

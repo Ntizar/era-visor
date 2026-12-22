@@ -1,0 +1,41 @@
+{
+ "id": "no-10029",
+ "pais": "NO",
+ "erail_id": "NO-10029",
+ "md_es": "md-es/NO/2021/NO-10029 - 2022-03 Loenga.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2022/03",
+ "titulo": "Colisión entre un tren de pasajeros y un camión en la zona de obras de Loenga, línea Østfoldbanen",
+ "fecha_suceso": "2021-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Loenga",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Østfoldbanen",
+  "texto": "Zona de obras de Bane NOR SF en Loenga, Oslo"
+ },
+ "entidades": [
+  "Vygruppen AS",
+  "Bane NOR SF",
+  "Infranord AS",
+  "Norva24 Øst AS",
+  "Norske Tog AS"
+ ],
+ "resumen": "El 3 de marzo de 2021 a las 13:25, el tren de pasajeros 1119 de Vygruppen colisionó con un camión situado en una zona de obras de Bane NOR SF en Loenga, en la línea Østfoldbanen. El camión, propiedad de Norva24 Øst AS, había accedido sin escolta a la zona de obras y quedó atascado en el balasto suelto junto a la vía; al intentar sacarlo, se desplazó aún más cerca de la vía. La colisión solo causó daños materiales menores, pero bajo circunstancias ligeramente diferentes podría haber provocado un descarrilamiento y consecuencias graves.",
+ "causa_directa": "Durante las maniobras, el camión quedó atascado en el balasto suelto junto a la vía, y en el intento de liberarlo se movió aún más cerca de la vía, siendo alcanzado por el tren de pasajeros.",
+ "causas_sistemicas": "Deficiencias en el control de acceso a la zona de obras que permitieron al conductor del camión entrar sin escolta ni formación de seguridad válida. El pedido a Infranord carecía de requisitos de cursos de seguridad o escolta, y el conductor de Norva24 Øst no fue informado. No se realizaron evaluaciones de riesgo al trasladar las casetas (que debían vaciarse) a una zona difícil de acceder para vehículos grandes. Las rondas de seguridad separadas por contratista debido a la Covid-19 no cumplían el objetivo de coordinación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La comisión no emite recomendaciones de seguridad porque las partes implicadas ya han adoptado medidas correctivas tras el accidente.",
+ "fecha": "2021-03-03",
+ "titulo_erail": "Trains collision with an obstacle, Loenga (NO), 3/3/21",
+ "ubicacion_erail": "Loenga",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

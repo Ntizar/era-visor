@@ -1,0 +1,48 @@
+{
+ "id": "no-md-ingedal-210606",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Ingedal-210606.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/08",
+ "titulo": "Desplazamiento de carga en vagón semirremolque y daños en catenaria en estación de Ingedal, línea Østfoldbanen",
+ "fecha_suceso": "2006-06-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ingedal",
+  "provincia": "Østfold",
+  "pk": null,
+  "linea": "Østfoldbanen",
+  "texto": "Estación de Ingedal, tramo Kornsjø–Tistedal–Berg, sentido Göteborg–Alnabru (Oslo)"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "CargoNet AB",
+  "Jernbaneverket",
+  "Green Cargo AB"
+ ],
+ "resumen": "El 21 de junio de 2006, un tren de mercancías de CargoNet que circulaba desde Göteborg hacia Alnabru (Oslo) arrastró y dañó la catenaria en la estación de Ingedal y en los túneles del tramo Kornsjø–Tistedal–Berg. El suceso fue provocado por el desplazamiento de un semirremolque mal asegurado sobre el vagón portacontenedores, cuyo pivote (kingpin) no estaba encajado en el soporte de sujeción. En otro vagón, el soporte de enganche presentaba un mecanismo atascado por falta de lubricación y corrosión. La carga (madera) resultó parcialmente dañada y hubo daños considerables en la infraestructura de la catenaria.",
+ "causa_directa": "El semirremolque no estaba correctamente asegurado al vagón: el pivote (kingpin) no estaba encajado en el orificio del soporte de sujeción, careciendo de sujeción lateral. Además, en otro vagón el soporte de enganche no podía bloquearse debido a la falta de lubricación y la corrosión por uso de sal.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de control tras la carga y antes de la salida en CargoNet AB (filial sueca), que utilizaba el procedimiento de Green Cargo AB sin incluir la verificación explícita del kingpin. Ampliación de los plazos de inspección de vagones y supresión de la revisión periódica del soporte sin evaluación de riesgos específica. Falta de transmisión efectiva del sistema de gestión de seguridad a filiales y contratistas. Corrosión de componentes mecánicos por uso de sal en invierno sin medidas de mantenimiento adecuadas.",
+ "recomendaciones": [
+  "JB n.º 2007/16T: A Statens jernbanetilsyn (Autoridad Ferroviaria Noruega) que valore ordenar a CargoNet AS que modifique los procedimientos de control/revisión del soporte de enganche en los vagones de mercancías para semirremolque.",
+  "JB n.º 2007/17T: A Statens jernbanetilsyn (Autoridad Ferroviaria Noruega) que valore centrarse específicamente en la transmisión de la gestión de seguridad a filiales y contratistas en sus revisiones de las empresas ferroviarias, incluidos tranvía y metro."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.1586661,
+ "lng": 11.2395597,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ingedal",
+ "estacion": "Ingedal"
+}

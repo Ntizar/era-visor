@@ -1,0 +1,50 @@
+{
+ "id": "pl-5371",
+ "pais": "PL",
+ "erail_id": "PL-5371",
+ "md_es": "md-es/PL/2016/PL 02.12.2016 Raport B-13 Myszkow -Zawiercie dn.02.12.2016.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/05/2017",
+ "titulo": "Colisión entre dos trenes de mercancías en el tramo Myszków–Zawiercie, línea 1 Warszawa–Katowice (Polonia)",
+ "fecha_suceso": "2016-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Myszków",
+  "provincia": null,
+  "pk": "263,830",
+  "linea": "línea ferroviaria nº 1: Warszawa Zachodnia – Katowice",
+  "texto": "Tramo Myszków – Zawiercie, vía de tráfico nº 2, pk 263,830"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP CARGO S.A.",
+  "Euronaft Trzebinia Sp. z o.o."
+ ],
+ "resumen": "El 2 de diciembre de 2016 a las 04:11, el tren de mercancías TME 452012 colisionó contra la parte trasera del tren de mercancías TME 362012 en el tramo Myszków–Zawiercie, en la vía de tráfico nº 2 de la línea 1 Warszawa–Katowice, en el pk 263,830. El accidente se produjo en condiciones nocturnas y con malas condiciones atmosféricas. La causa directa fue la colisión por no adecuación de la velocidad del tren TME 452012 a la situación de señales dudosas en los semáforos del bloque automático de varios sectores.",
+ "causa_directa": "Colisión del tren de mercancías n.º TME 452012 contra la parte trasera del tren de mercancías n.º TME 362012, debida a la no adecuación de la velocidad del tren TME 452012 a la situación de ausencia de señales mostradas en los semáforos del bloque automático de varios sectores (señal dudosa).",
+ "causas_sistemicas": "Renuncia a la aplicación de la señal luminosa Pc5 en horario nocturno en tramos equipados con bloque automático sin ensayos previos que determinen sus efectos. No consideración en el diseño de la línea nº 4 (CMK) del trazado paralelo con la línea nº 1 en el tramo Myszków–Zawiercie, donde los semáforos no están alineados y no se garantiza la continuidad de la luz roja para la línea nº 1 en caso de falta de suministro de la SBL de la línea de consumos no de tracción, pudiendo provocar lectura errónea por parte del maquinista en horario nocturno y malas condiciones atmosféricas.",
+ "recomendaciones": [
+  "Restablecer la aplicación de las señales Pc5 nocturnas también en los trenes de mercancías en líneas con bloque automático en línea de varios (automático) sectores.",
+  "Implantar la aplicación de los discos de señal Pc5 conforme a las dimensiones recogidas en la Instrucción Ie-102.",
+  "Renovar los mástiles de los semáforos SBL con pintura blanca de señal.",
+  "Los Gestores de Infraestructura emprenderán acciones encaminadas a la instalación del bloque en línea con garantía de la continuidad de la luz de la señal S1 en los semáforos SBL en caso de pérdida de suministro de la línea de consumos no de tracción.",
+  "PKP Cargo S.A. y Euronaft Trzebinia Sp. z o.o. implantarán la orden del Presidente de la UTK n.º DBK-550/R-03/KB/12 sobre la obligación de instalar dispositivos de registro (cámaras digitales o grabadores de vídeo) en los vehículos ferroviarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-12-02",
+ "titulo_erail": "Trains collision, 02-12-16, section Myszków - zawiercie (Poland)",
+ "ubicacion_erail": "section Myszków - zawiercie",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5743116,
+ "lng": 19.3290231,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Myszków",
+ "estacion": "Myszków"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-091108-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-091108-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0060/2008",
+ "titulo": "Arrollamiento de un vehículo en paso a nivel clase A entre Almagro y El Campillo, línea Manzanares-Ciudad Real",
+ "fecha_suceso": "2008-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Campillo",
+  "provincia": "Ciudad Real",
+  "pk": "226,669",
+  "linea": "522 Manzanares-Ciudad Real",
+  "texto": "Paso a nivel clase A entre Almagro y el apeadero de El Campillo, trayecto Manzanares-Almagro"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 9 de noviembre de 2008, el tren de media distancia 18081 de Renfe Operadora arrolló a un vehículo Peugeot 406 que cruzaba el paso a nivel clase A situado en el PK 226,669 entre Almagro y el apeadero de El Campillo. El maquinista se percató del vehículo, realizó señales acústicas y luminosas y accionó el freno de emergencia, pero no pudo evitar el arrollamiento. El conductor del vehículo falleció en el acto.",
+ "causa_directa": "El accidente tuvo su origen en el cruce de la víctima por el paso a nivel sin percatarse de la presencia del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-10400",
+ "pais": "HU",
+ "erail_id": "HU-10400",
+ "md_es": "md-es/HU/2023/HU-10400 - 2023-0366-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-0366-5",
+ "titulo": "Colisión de tren de mercancías con composición estacionada en la estación Rákosrendező (Hungría)",
+ "fecha_suceso": "2023-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rákosrendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía F22 de la estación Rákosrendező, red sin instalación de enclavamiento"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Train Hunary Magánvasút Kft."
+ ],
+ "resumen": "El 15 de abril de 2023 a las 5:00, el tren de mercancías n.º 42290-1, previsto para ser recibido en la vía F24 de la estación Rákosrendező, entró en la vía F22 ocupada y colisionó con una composición estacionada. El suceso ocurrió en una red de vías sin enclavamiento donde los trenes circulan por desvíos sin bloqueo. Tras unas maniobras previas en las vías afectadas, no se estableció la ruta de vía ni se realizó la comprobación de los desvíos. No se produjeron lesiones personales.",
+ "causa_directa": "No se procedió al establecimiento de la ruta de vía ni a la comprobación de los desvíos tras las maniobras previas, y la atención del maquinista no era suficientemente activa.",
+ "causas_sistemicas": "La plantilla de la estación se ha reducido significativamente en los últimos años, por lo que la comprobación de los desvíos debe ser realizada por un empleado que desempeña principalmente otra tarea y gestiona tráfico intenso. El riesgo generado por la reducción de la plantilla no fue contrarrestado por el explotador de la infraestructura mediante la instalación de bloqueos de desvío u otros procedimientos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Comisión de Investigación no consideró justificada la emisión de una recomendación de seguridad dado que estos casos pueden evitarse mediante el cumplimiento de las normas de comprobación de desvíos y la atención exigible al personal.",
+ "fecha": "2023-04-15",
+ "titulo_erail": "Trains collision, 15/4/2023, Komárom",
+ "ubicacion_erail": "Komárom",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5269462,
+ "lng": 19.0908622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosrendező",
+ "estacion": "Rákosrendező"
+}

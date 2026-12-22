@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-070409-271009-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-070409-271009-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0019/2009",
+ "titulo": "Arrollamiento de una niña en el paso entre andenes de la estación de Las Navas del Marqués (Ávila)",
+ "fecha_suceso": "2009-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Las Navas del Marqués",
+  "provincia": "Ávila",
+  "pk": "83,700",
+  "linea": "100 Madrid - Hendaya",
+  "texto": "Paso entre andenes de la estación, tramo Santa María de la Alameda – Herradón Cañada, vía 1, sentido Madrid"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 7 de abril de 2009 a las 20:04 h, el tren de viajeros de larga distancia 407 de Renfe Operadora, procedente de Madrid Chamartín con destino París, arrolló a una niña de 13 años que cruzaba por el paso entre andenes de la estación de Las Navas del Marqués. El maquinista hizo uso del silbato y del freno de emergencia sin lograr evitar el arrollamiento. La víctima falleció en el hospital Nuestra Señora de Sonsoles de Ávila en la madrugada del día 8. En ese momento, otro tren (18006) circulaba por la vía 2, lo que pudo distraer la atención de la víctima.",
+ "causa_directa": "La víctima cruzó por el paso entre andenes sin percatarse de que en ese momento el tren 407 circulaba por la estación. La presencia simultánea del tren 18006 por la vía 2 pudo distraer su atención.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

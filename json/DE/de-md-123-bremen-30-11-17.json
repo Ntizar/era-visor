@@ -1,0 +1,48 @@
+{
+ "id": "de-md-123-bremen-30-11-17",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2017/123_Bremen_30-11-17.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-11/010-3323",
+ "titulo": "Descarrilamiento de vagones del tren de mercancías DGS 88963 en la estación Bremen Hbf por rueda caliente y rotura de muñón de eje",
+ "fecha_suceso": "2017-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bremen Hbf",
+  "provincia": null,
+  "pk": "44,6",
+  "linea": null,
+  "texto": "Vía 1 de la estación Bremen Hbf, a la altura del borde del andén, PK 44,6"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Heavy Haul Power International GmbH (HHPI)",
+  "LINEAS NV",
+  "TRW NV"
+ ],
+ "resumen": "El 30.11.2017 hacia las 01:16 h, el vagón 42 del tren de mercancías DGS 88963 descarriló en la vía 1 de la estación Bremen Hbf mientras circulaba desde Wilhelmshaven Ölweiche hasta Minden (Westfalen). La causa fue un rodamiento sobrecalentado que provocó la rotura del muñón de eje del bogie trasero del vagón. A unos 1,6 km se produjo además el descarrilamiento del vagón 43 y la rotura del tren. No hubo daños personales, pero los daños materiales en infraestructura, LST y vehículos ascendieron a unos 2,45 millones de euros a lo largo de un tramo de 1600 m.",
+ "causa_directa": "Un rodamiento de juego de ruedas sobrecalentado (Heißläufer) en el vagón 42 provocó la rotura del muñón de eje del bogie trasero, con la consiguiente pérdida de guía del juego de ruedas y el descarrilamiento del vagón.",
+ "causas_sistemicas": "La instalación HOA «Bookholzberg» no alertó al Fdl de Delmenhorst pese a detectar una temperatura de 174 °C (umbral de alarma: 102 °C), aparentemente debido a un error de software en la función «clasificación solar». Además, los datos de plazos de mantenimiento no se anotaban de forma uniforme en las etiquetas PMB de los vehículos de la flota Falns.",
+ "recomendaciones": [
+  "Aplicar de forma uniforme los datos de plazos de mantenimiento en las etiquetas PMB de los vehículos de la flota Falns.",
+  "Desactivar la función «clasificación solar» en todas las instalaciones HOA/FBOA de DB Netz AG hasta nuevo aviso y desarrollar un clasificador solar mejorado para reducir el riesgo residual."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-11-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.0833147,
+ "lng": 8.8148343,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bremen Hbf",
+ "estacion": "Bremen Hbf"
+}

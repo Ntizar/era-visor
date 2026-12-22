@@ -1,0 +1,43 @@
+{
+ "id": "no-md-hval-250708",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2008/Hval-250708.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/05",
+ "titulo": "Descarrilamiento del tren de mercancías 5505 en la línea Roa-Hønefoss entre Hval y Hønefoss, Noruega",
+ "fecha_suceso": "2008-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "87",
+  "linea": "Roa-Hønefoss",
+  "texto": "Línea Roa-Hønefoss en el km 87, a unos 100 m después de pasar un puente sobre el río Randselva, entre las estaciones de Hval y Hønefoss"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "CargoNet AS",
+  "Ahaus Alstätter Eisenbahn (AAE)",
+  "Statens jernbanetilsyn"
+ ],
+ "resumen": "El viernes 25 de julio de 2008, el tren de mercancías 5505, compuesto por 14 vagones tirados por una locomotora EL 14 en ruta desde Alnabru hacia Bergen, descarriló entre las estaciones de Hval y Hønefoss. Los vagones en posiciones 6 a 11 descarrilaron y tres de ellos (posiciones 7, 8 y 9) se volcaron. El accidente no provocó daños personales, pero los vagones sufrieron daños de moderados a considerables y la vía se destruyó en un tramo de unos 250 m, quedando la línea cerrada durante unos tres días.",
+ "causa_directa": "Un aumento local de la anchura de vía en el lugar del descarrilamiento debido a traviesas de madera fuertemente deterioradas de 1961. El apisonado realizado antes del paso del vehículo de medición en junio pudo haber agravado el estado de las traviesas, y la fuerte radiación solar y alta temperatura del día pudieron contribuir a la expansión de la vía.",
+ "causas_sistemicas": "Infradimensionamiento prolongado del mantenimiento en la línea Roa-Hønefoss, que tenía prioridad baja (prioridad de línea 4). La normativa sobre traviesas de madera era poco explícita y en parte engañosa. La presión para evitar restricciones al tráfico impidió priorizar el mantenimiento. No se realizaron análisis comparativos de los resultados del tren de medición que habrían revelado un aumento de 10 mm en la anchura de vía como señal de peligro grave. La capacidad analítica estaba limitada por una vacante temporal.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2009/10T: A la Autoridad Ferroviaria de Noruega (Statens jernbanetilsyn) que ordene a la Administración Ferroviaria (Jernbaneverket) evaluar si la normativa aplicable al control de las traviesas de madera, los valores límite establecidos y las medidas prescritas en caso de incumplimiento son suficientes y se aplican según lo previsto.",
+  "Recomendación JB n.º 2009/11T: A la Autoridad Ferroviaria de Noruega (Statens jernbanetilsyn) que ordene a la Administración Ferroviaria (Jernbaneverket) evaluar si las directrices, la capacidad y la competencia para el tratamiento y análisis de los resultados del tren de medición son suficientes, de modo que la información relevante llegue al personal operativo de forma pertinente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

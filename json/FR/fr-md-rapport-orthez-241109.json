@@ -1,0 +1,47 @@
+{
+ "id": "fr-md-rapport-orthez-241109",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/Rapport_Orthez_241109.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de dos vagones de materias peligrosas en Orthez (Pirineos Atlánticos), 24/11/2009",
+ "fecha_suceso": "2009-11-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Orthez",
+  "provincia": "Pyrénées-Atlantiques (64)",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Orthez, departamento de Pirineos Atlánticos (64), sur de Francia"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 24 de noviembre de 2009 se produjo el descarrilamiento de dos vagones que transportaban materias peligrosas (GLP) en la estación de Orthez. El tren provenía de Lacq y se dirigía a Toulouse. Los vagones descarrilaron tras un fallo en la vía, con riesgo de fuga de gas. No se produjeron víctimas, pero se activaron los procedimientos de emergencia por la naturaleza peligrosa del transporte.",
+ "causa_directa": "Fallo en la vía (defecto de la vía) que provocó el descarrilamiento de los vagones de GLP.",
+ "causas_sistemicas": "Deficiencias en el mantenimiento de la vía; factores relacionados con las condiciones de circulación y la configuración de la estación de Orthez.",
+ "recomendaciones": [
+  "Al operador ferroviario: mejorar el control y la vigilancia de la vía para prevenir descarrilamientos.",
+  "Al operador ferroviario: reforzar la formación de los conductores en la gestión de emergencias con materias peligrosas.",
+  "Al gestor de infraestructuras: revisar los procedimientos de mantenimiento de la vía en estaciones.",
+  "A las autoridades: evaluar la pertinencia de limitar el tráfico de materias peligrosas en núcleos urbanos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-11-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.4842154,
+ "lng": -0.7676454,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Orthez",
+ "estacion": "Orthez"
+}

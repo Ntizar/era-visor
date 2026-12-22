@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10453-2023-482-statement-k-ge-personp-k-rsel-24-09-2023",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10453 - 2023-482 Statement Køge Personpåkørsel (24-09-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-482",
+ "titulo": "Atropello de persona en Køge (Dinamarca) el 24-09-2023, fallecido",
+ "fecha_suceso": "2023-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Køge",
+  "provincia": null,
+  "pk": "38,4",
+  "linea": null,
+  "texto": "Km 38,4, a unos 500 m antes de la estación de Køge por la vía 7, al norte del andén, zona sin acceso público"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB S-tog"
+ ],
+ "resumen": "Al entrar en la estación de Køge por la vía 7, el tren de cercanías 613259 atropelló a una persona que caminaba en medio de la vía con la espalda al tren. El suceso ocurrió en el km 38,4, a unos 500 m antes de la estación, en una zona sin acceso público. La persona atropellada, un hombre de edad avanzada con demencia, falleció como consecuencia del atropello. El maquinista aplicó la frenada de emergencia pero no tenía posibilidad de evitarlo.",
+ "causa_directa": "Una persona accedió a una zona ferroviaria sin acceso público y fue atropellada por un tren de cercanías mientras caminaba en medio de la vía. No ha sido posible determinar cómo ni por qué había accedido a la zona.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar más investigaciones conforme al artículo 83 de la Ley Ferroviaria, al no conducir las investigaciones adicionales a recomendaciones de seguridad preventivas.",
+ "fecha": "2023-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4579813,
+ "lng": 12.186418,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Køge",
+ "estacion": "Køge"
+}

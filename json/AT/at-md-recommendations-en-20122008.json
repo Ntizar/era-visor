@@ -1,0 +1,45 @@
+{
+ "id": "at-md-recommendations-en-20122008",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2008/Recommendations_EN-20122008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.122-II/BAV/UUB/SCH/2008",
+ "titulo": "Descarrilamiento del tren 44852 el 20/12/2008 en Austria",
+ "fecha_suceso": "2008-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "Extracto del informe de investigación sobre el descarrilamiento del tren 44852 ocurrido el 20/12/2008 en Austria. El informe incluye recomendaciones de seguridad dirigidas principalmente al gestor de infraestructura (IM), al operador de material rodante (RU) y a proveedores de mantenimiento. Se aborda la necesidad de puntos de parada previos definidos para reducir consecuencias en caso de anomalías como cajas calientes, así como mejoras en los procesos de reacondicionamiento de ejes montados.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en las instrucciones de proceso HOA/FOA/SOA respecto a la distancia desde el punto de parada definido hasta la instalación; daños no registrados ni subsanados en ejes montados de vehículos descarrilados durante maniobras; deficiencias en los procesos de producción de ejes montados (ajuste a presión, calidad de grasa de rodamientos).",
+ "recomendaciones": [
+  "Comprobar si en todos los HOA/FOA/SOA austriacos se ha mantenido lo más corta posible la distancia desde el punto de parada definido hasta la instalación. (Dirigida a: IM)",
+  "Comprobar las instrucciones de proceso para ver si los puntos de parada previstos para la investigación de las causas podrían ser adelantados por el maquinista de la unidad de tracción. (Dirigida a: IM)",
+  "Comprobar si es posible la señalización electrónica para notificar al maquinista sobre cajas calientes, incluida la transmisión mediante ETCS. (Dirigida a: IM)",
+  "Incluir el Anexo 1 de las instrucciones de proceso HOA/FOA/SOA en el Bsb del patio de clasificación Hallwang – Elixhausen. (Dirigida a: IM)",
+  "Registrar y subsanar defectos en todos los vehículos descarrilados durante las maniobras para evitar o poder comprender daños posteriores en los ejes montados. (Dirigida a: RU)",
+  "Mejorar los procesos de reacondicionamiento de ejes montados: aumentar superposición dimensional, mejorar calidad de grasa de rodamientos y comprobar investigaciones de calidad de grasa antes de renovación. (Dirigida a: Proveedor de mantenimiento de material rodante y Autoridad de seguridad ferroviaria)",
+  "Comprobar si las instrucciones de proceso HOA/FOA/SOA deberían estar sujetas a aprobación por parte de las autoridades."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Traducción facilitada por la Agencia a título informativo. La única versión válida es la original proporcionada por el NIB.",
+ "fecha": "2008-12-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

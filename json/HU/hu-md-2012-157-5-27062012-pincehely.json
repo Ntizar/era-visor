@@ -1,0 +1,48 @@
+{
+ "id": "hu-md-2012-157-5-27062012-pincehely",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_157_5_27062012_Pincehely.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-157-5 / 2012-434-5",
+ "titulo": "Problema de frenado en trenes IC533 (Hatvan) e IC806 (Pincehely) por pastillas de freno deficientes, Hungría",
+ "fecha_suceso": "2012-03-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest Keleti-Hidasnémeti n.º 80",
+  "texto": "Trayecto Hidasnémeti–Hatvan; segundo suceso en estación de Pincehely"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-Trakció Zrt.",
+  "ZSSK"
+ ],
+ "resumen": "El 6 de marzo de 2012 el tren IC533 presentó un efecto de frenado insuficiente tras la salida de Hidasnémeti; los vagones carecían de pastillas de freno o estas estaban desgastadas. El tren continuó circulando 177 km hasta Hatvan con velocidad reducida sin que se detectara ni subsanara el fallo. Durante la investigación se descubrió un incidente similar el 27 de junio de 2012 con el tren IC806 en Pincehely, también con vagones ZSSK eslovacos con problemas de frenado. En ambos casos no se adoptó la detención inmediata del tren pese a detectar la insuficiencia del frenado.",
+ "causa_directa": "Los vagones acoplados al tren no se encontraban en estado técnico adecuado: faltaban pastillas de freno o estaban desgastadas/rotas por debajo del tamaño permitido, impidiendo la frenada a velocidad prescrita.",
+ "causas_sistemicas": "Ninguno de los responsables de adoptar medidas (inspectores y directivos) decidió prohibir la circulación del tren pese a conocer el problema de frenado. Se dio orden contraria a las instrucciones de continuar a velocidad determinada por estimación empírica en lugar de cálculo prescrito. La prueba de frenado de tipo E en frontera no permite comprobar el estado de pastillas de freno de disco.",
+ "recomendaciones": [
+  "La Vb no considera necesario emitir recomendación de seguridad formal; el estricto cumplimiento de normas y las medidas ya adoptadas por MÁV-START y ZSSK garantizan la prevención.",
+  "Se considera de especial importancia que, ante incidentes similares, los responsables del control y la dirección emitan disposiciones conforme a las instrucciones y priorizando la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

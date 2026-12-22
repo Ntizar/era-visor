@@ -1,0 +1,43 @@
+{
+ "id": "bg-10089",
+ "pais": "BG",
+ "erail_id": "BG-10089",
+ "md_es": "md-es/BG/2021/BG-10089 - Final report 90593 NIB BG 3.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de cinco vagones cisterna del tren de mercancías DFT n.º 90593 entre Vetovo y Senovo, Bulgaria",
+ "fecha_suceso": "2021-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "38+504",
+  "linea": "Vetovo – Senovo",
+  "texto": "Tramo entre las estaciones Vetovo y Senovo, pk 38+504, curva izquierda con radio de 482 m, peralte de 105 mm, pendiente ascendente del 2,3‰, zona de la primera reducción de velocidad a 25 km/h"
+ },
+ "entidades": [
+  "BRC A.D.",
+  "SE NRIC"
+ ],
+ "resumen": "El 23 de abril de 2021, el tren de mercancías directo n.º 90593, compuesto por 28 vagones (incluidos 26 cisternas cargadas con gasolina), descarriló en el tramo entre las estaciones Vetovo y Senovo, Bulgaria. Cinco vagones cisterna descarrilaron, dos de ellos volcados, tras una caída brusca de la presión del conducto principal de aire. El descarrilamiento se originó en el sexto vagón en el pk 38+504, en una curva con peralte elevado. Se causaron daños significativos a la infraestructura ferroviaria y a los vagones. La circulación entre Vetovo y Senovo fue restablecida el 1 de mayo de 2021 a 25 km/h tras las obras de restauración.",
+ "causa_directa": "Peralte inaceptablemente elevado en la curva circular izquierda (radio 482 m) debido a la deficiente consolidación de la vía tras la reparación con sustitución mecanizada de traviesas de hormigón armado. La baja velocidad de los trenes de carga provocó sobrecarga del hilo interior izquierdo del carril, lo que aumentó el peralte hasta valores inadmisibles, reduciendo la adherencia de la rueda derecha del primer eje del sexto vagón y causando su ascenso sobre el carril y posterior descarrilamiento.",
+ "causas_sistemicas": "Incumplimiento de la tecnología constructiva para la reparación de la vía con sustitución mecanizada de traviesas de hormigón armado de la Sección Ferroviaria Gorna Oryahovitsa (deficiente consolidación de la vía). Alta intensidad de tráfico de mercancías derivada del gran número de trenes de carga entre el 17 y el 22 de abril de 2021, combinada con la baja velocidad de circulación en la sección con reducciones hasta 25 km/h.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BRC EAD deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: SE NRIC debe cumplir con los requisitos establecidos en el Art. 89 de la Ordenanza n.º 59 sobre las actividades relacionadas con la reconstrucción de la infraestructura ferroviaria.",
+  "Recomendación 3: SE NRIC debe aumentar el control durante y hasta la finalización de las reparaciones de la infraestructura ferroviaria mediante asignación con contratista externo y de forma económica, y que la inspección «Seguridad del transporte» lleve a cabo inspecciones in situ para verificar el cumplimiento de las normas para ajustar los parámetros de la vía.",
+  "Recomendación 4: SE NRIC debe desarrollar y aprobar tecnologías uniformes para la reparación y el mantenimiento de la vía en relación con los tipos de actividades de reparación realizadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-04-23",
+ "titulo_erail": "Train derailment, 23/4/2021, between the stations Vetovo-Senovo, Bulgaria",
+ "ubicacion_erail": "between the stations Vetovo-Senovo",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

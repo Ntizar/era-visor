@@ -1,0 +1,47 @@
+{
+ "id": "uk-326",
+ "pais": "GB",
+ "erail_id": "UK-326",
+ "md_es": "md-es/UK/2007/081120_R232008_Didcot_22082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23/2008",
+ "titulo": "Paso de señal en situación de peligro y posterior casi accidente en la unión de Didcot North",
+ "fecha_suceso": "2007-08-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Didcot Parkway",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal Great Western",
+  "texto": "Down Avoiding line, 225 m al sur de la intersección de Didcot North, al norte de la estación Didcot Parkway"
+ },
+ "entidades": [
+  "First Great Western",
+  "Network Rail"
+ ],
+ "resumen": "El tren 1W47, servicio de pasajeros de First Great Western de London Paddington a Worcester Shrub Hill, pasó la señal SB2209 en situación de peligro en la Down Avoiding line al norte de Didcot Parkway. En ese momento, el tren 2P66 (Oxford–London Paddington) estaba pasando la unión. A pesar del funcionamiento correcto del TPWS, el tren 1W47 no se detuvo hasta que había invadido la Up Oxford line y la zona de la intersección. No hubo lesiones ni daños, pero si las circunstancias hubieran sido ligeramente diferentes podría haberse producido una colisión entre ambos trenes.",
+ "causa_directa": "La señal SB2209 fue pasada en situación de peligro porque el conductor no respondió correctamente al aspecto de la señal anterior (de precaución), SB913.",
+ "causas_sistemicas": "Network Rail aún no había instalado equipo TPWS mejorado en esta ubicación tras un incidente anterior, a pesar de existir un claro motivo para hacerlo tras las evaluaciones de riesgo realizadas y una recomendación del panel de investigación. El Panel Local de Revisión de Recomendaciones no reconoció las implicaciones de riesgo de las disposiciones de señalización en Didcot al considerar el plazo de implementación de las recomendaciones formuladas tras la investigación formal del incidente anterior.",
+ "recomendaciones": [
+  "Realización de evaluaciones de riesgo para las señales de intersección, metodologías para hacerlo e implementación de medidas adicionales identificadas como necesarias (tres recomendaciones para Network Rail)",
+  "Revisión de los estándares de rendimiento de frenado de los trenes y difusión de información sobre el rendimiento de frenado del material rodante existente (dos recomendaciones para RSSB)",
+  "Desarrollo de la política de conducción y los sistemas asociados de gestión de competencias (dos recomendaciones para First Great Western y dos para RSSB y ATOC)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-08-22",
+ "titulo_erail": "Other, 22/08/2007, North of Didcot, Oxfordshire (United Kingdom)",
+ "ubicacion_erail": "North of Didcot, Oxfordshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6110889,
+ "lng": -1.2426332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Didcot Parkway",
+ "estacion": "Didcot Parkway"
+}

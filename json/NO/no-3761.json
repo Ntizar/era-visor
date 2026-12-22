@@ -1,0 +1,43 @@
+{
+ "id": "no-3761",
+ "pais": "NO",
+ "erail_id": "NO-3761",
+ "md_es": "md-es/NO/2014/NO 30.05.2014 2015_04_Trofors.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/04",
+ "titulo": "Descarrilamiento del tren de mercancías 5790 en la estación de Trofors, línea Nordlandsbanen (Noruega)",
+ "fecha_suceso": "2014-05-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Trofors",
+  "provincia": null,
+  "pk": "366,08",
+  "linea": "Nordlandsbanen",
+  "texto": "Señal principal de entrada A de la estación de Trofors, sentido sur hacia Trondheim, entre km 366,1 y km 365,0"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "CargoNet AS"
+ ],
+ "resumen": "El 30 de mayo de 2014, el tren de mercancías 5790 de CargoNet AS descarriló en la señal de entrada A de la estación de Trofors en la línea Nordlandsbanen. Los vagones 15, 16, 17 y 19 descarrilaron y el tren continuó unos 1000 metros tras el descarrilamiento, causando daños en raíles, traviesas y sistemas de fijación. El descarrilamiento fue provocado por un alabeo térmico derivado de tensiones de compresión excesivas en la vía, originadas por trabajos de soldadura de raíles realizados en octubre de 2013 sin neutralización posterior, combinado con ajustes menores de vía efectuados esa misma mañana que debilitaron la estabilidad lateral.",
+ "causa_directa": "Alabeo térmico (pandeo lateral) de la vía provocado por altas tensiones de compresión debidas a la falta de neutralización tras la soldadura de raíles en octubre de 2013, agravado por los ajustes de vía realizados esa misma mañana que redujeron la estabilidad lateral y la resistencia al pandeo.",
+ "causas_sistemicas": "La neutralización pendiente no se registró como mantenimiento correctivo aplazado (UKV) en BaneData, por lo que no se generó orden de trabajo ni se incluyó en los planes de mantenimiento para la primavera de 2014. La tarea quedó olvidada por fallo en la gestión y el seguimiento del mantenimiento de la infraestructura.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se formula ninguna recomendación de seguridad. Jernbaneverket ya ha reforzado los procedimientos: no se realizará soldadura de raíles sin neutralización simultánea, o se usarán juntas de empalme fuera del rango de temperatura neutral.",
+ "fecha": "2014-05-30",
+ "titulo_erail": "Train derailment, 5/30/2014, Trofors station, Nordlandsbanen (Norway)",
+ "ubicacion_erail": "Trofors station, Nordlandsbanen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 65.5374777,
+ "lng": 13.3828671,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trofors",
+ "estacion": "Trofors"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-060508-181208-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-060508-181208-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2008",
+ "titulo": "Caída de un viajero a la vía al apearse del tren MD 15015 en marcha en la estación de Fabara (Zaragoza)",
+ "fecha_suceso": "2008-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Fabara",
+  "provincia": "Zaragoza",
+  "pk": "470+754",
+  "linea": "210 de Miraflores a Tarragona",
+  "texto": "Estación de Fabara, andén principal, vía 2, PK 470+754, línea 210 de Miraflores a Tarragona"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 6 de mayo de 2008, a las 19:20 h, una persona que viajaba en el tren de Media Distancia 15015 (Renfe Operadora), procedente de Barcelona San Andrés con destino Zaragoza Delicias, cayó a la vía cuando la composición iniciaba su marcha desde la estación de Fabara. El maquinista observó la caída por el espejo retrovisor y accionó el freno de emergencia, evitando el arrollamiento. La víctima, un varón de 79 años, fue trasladada al Hospital de Alcañiz donde falleció horas después.",
+ "causa_directa": "La víctima se apeó del tren por la segunda puerta del primer coche cuando éste había iniciado la marcha, cayendo a la vía entre el primer y segundo coche.",
+ "causas_sistemicas": "Mal funcionamiento del dispositivo de la puerta por la que presumiblemente cayó la víctima: el eje de la bisagra sobre el que se acopla la biela de accionamiento de la plataforma se encontraba seccionado, dejando los peldaños ocultos y no accesibles, con una altura del piso respecto al andén de 58 cm.",
+ "recomendaciones": [
+  "Se recomienda que Renfe Operadora introduzca en el plan de mantenimiento existente para la serie 444 la comprobación de desgastes y holguras en los mecanismos de actuación (bielas, ejes de actuación, etc.), reemplazándolos en caso necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

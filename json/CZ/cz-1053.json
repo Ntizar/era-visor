@@ -1,0 +1,46 @@
+{
+ "id": "cz-1053",
+ "pais": "CZ",
+ "erail_id": "CZ-1053",
+ "md_es": "md-es/CZ/2010/ZZ_Lipova-Lazne_final-07122010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4121/2010/DI",
+ "titulo": "Descarrilamiento de un coche del tren rápido R 900 en el pk 33,046 entre las estaciones Jeseník y Lipová Lázně",
+ "fecha_suceso": "2010-12-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mikulovice",
+  "provincia": null,
+  "pk": "33,046",
+  "linea": "línea entre Jeseník y Lipová Lázně (frontera de estación de Mikulovice – línea principal Hanušovice)",
+  "texto": "pk 33,046, en paso a nivel con carril rebajado en el km 33,044"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 7 de diciembre de 2010, durante la circulación del tren rápido R 900 entre las estaciones Jeseník y Lipová Lázně, se produjo la rotura de una rueda del coche TDV serie B n.º 50 54 20 41 408-6. La causa fue una carga térmica excesiva provocada por el frenado permanente del coche debido a la avería del distribuidor de freno Dako CVI R 20\". La pieza defectuosa colisionó con un carril en un paso a nivel, produciendo un cambio de anchura de vía y el posterior descarrilamiento de los ejes 3 y 4 del bogie trasero. Un pasajero advirtió el funcionamiento anormal y accionó el freno de emergencia, deteniendo el tren. No hubo fallecidos ni heridos.",
+ "causa_directa": "Influencia térmica en la rueda maciza del tercer eje del TDV, producida como consecuencia de una carga térmica excesiva derivada del frenado permanente (prolongado) del coche por avería del distribuidor de freno, que provocó una fractura ramificada de la rueda.",
+ "causas_sistemicas": "No detección de huellas de influencia térmica en las ruedas por parte de personal cualificado en inspecciones previas, agravado por condiciones meteorológicas adversas (nieve y hielo cubriendo bogies). Procedimiento de identificación de ruedas afectadas térmicamente definido de forma imprecisa e inequívoca en el sistema de garantía de seguridad del transportista.",
+ "recomendaciones": [
+  "Dirigida a ČD, a. s.: utilizar en los TDV con freno de pastillas ruedas optimizadas tensionalmente y deformacionalmente, resistentes a carga térmica elevada y con bajo nivel de tensiones residuales internas y deformaciones permanentes.",
+  "Dirigida a la Autoridad Ferroviaria Checa (Drážní úřad): adoptar medida propia para garantizar la aplicación de la recomendación anterior también en otros transportistas que utilicen TDV con freno de pastillas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-12-07",
+ "titulo_erail": "Train derailment, 07/12/2010, Open line between Jesenik and Lipova Lazne stations, km 33,046 (Czech Republic)",
+ "ubicacion_erail": "Open line between Jesenik and Lipova Lazne stations, km 33,046",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3021921,
+ "lng": 17.319806,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mikulovice",
+ "estacion": "Mikulovice"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "gb-md-uk-07-03-2015-scout",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2015/UK 07.03.2015 Scout.md",
+ "modelo": "qwen4-max",
+ "expediente": "19/2015",
+ "titulo": "Desprendimientos de contenedores por viento en Scout Green (Cumbria) y cerca de Deeping St Nicholas (Lincolnshire)",
+ "fecha_suceso": "2015-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "West Coast Main Line",
+  "texto": "Scout Green, Cumbria, vía principal down de la West Coast Main Line, unas 2,5 millas al sur de Shap Summit; el contenedor cruzó la vía up adyacente y se detuvo en la base del talud del lado este. Segundo suceso cerca de Deeping St Nicholas, Lincolnshire, en la vía descendente principal."
+ },
+ "entidades": [
+  "Freightliner Ltd",
+  "GB Railfreight Limited",
+  "Network Rail"
+ ],
+ "resumen": "El 7 de marzo de 2015, hacia las 02:20 horas, un contenedor vacío de 30 ft fue arrancado por el viento del tren de mercancías 4S83 de Freightliner (Basford Hall–Coatbridge) mientras circulaba a unas 75 mph (121 km/h) por la vía down de la West Coast Main Line en Scout Green, Cumbria; el contenedor volcó sobre la vía up adyacente y se detuvo en la base del talud, sin daños a la infraestructura ni a otros trenes, aunque un tren nocturno había pasado unos cuatro minutos antes. El 31 de marzo de 2015, hacia las 15:22 horas, un contenedor vacío de 40 ft fue arrancado del tren 4Z33 de GB Railfreight (Felixstowe South–Doncaster Railport) cerca de Deeping St Nicholas, Lincolnshire, circulando a unas 38 mph (61 km/h); el contenedor fue arrastrado una corta distancia causando daños extensos en la infraestructura y provocó la aplicación automática de los frenos al golpear las manillas de freno de mano. Ambos desprendimientos se debieron a fuertes ráfagas de viento transversal combinadas con la velocidad de los trenes y un diseño defectuoso de retención de contenedores (espigones UIC no conformes en vagones FEA-B y FEA-S). Las circunstancias eran muy similares a los incidentes de Hardendale y Cheddington de 2008, cuyas recomendaciones no se habían implementado.",
+ "causa_directa": "Fuertes ráfagas de viento transversal combinadas con la velocidad de los trenes y un diseño defectuoso del sistema de retención de contenedores: espigones UIC con bisagra interior que no cumplían las tolerancias dimensionales de la norma UIC 571-4, instalados en vagones FEA-B y FEA-S.",
+ "causas_sistemicas": "No se habían implementado las recomendaciones del informe RAIB 12/2009 sobre Hardendale y Cheddington, pese a haber transcurrido siete años; retraso en el desarrollo de una solución de ingeniería permanente para los espigones no conformes. Los umbrales de viento de los procedimientos operativos de las empresas no se derivaron de una modelización adecuada de todos los factores de riesgo (topografía local, terraplenes, ráfagas máximas), y las previsiones de viento no reflejaban las condiciones reales en la vía. Deficiencias en la comunicación de avisos de viento por Network Rail a los operadores de mercancías y falta de integración de los procedimientos operativos de las empresas con los de Network Rail, lo que impedía su aplicación fiable.",
+ "recomendaciones": [
+  "No se formulan nuevas recomendaciones en este informe, por estar ya cubiertas por las del informe RAIB 12/2009 (Hardendale y Cheddington).",
+  "Recomendación de Seguridad Urgente (25/03/2015) a Network Rail y a las Empresas Operadoras de Mercancías: revisión urgente de la adecuación y aplicación de los procedimientos para gestionar el riesgo de pérdida de contenedores en vagones con espigones UIC no conformes, considerando si los umbrales de acción son apropiados y si los datos previstos reflejan las condiciones reales a lo largo de la vía.",
+  "Reiteración de la Recomendación 3 del informe RAIB 12/2009: las Empresas Operadoras de Mercancías que operen vagones con espigones UIC no conformes deben desarrollar e implementar soluciones para retener de forma fiable contenedores vacíos o ligeros en condiciones de viento, eliminando la necesidad de medidas especiales a largo plazo.",
+  "Punto de aprendizaje 1: los procedimientos operativos usados para mitigar riesgos deben basarse en una buena comprensión del riesgo, con umbrales de viento derivados de una modelización adecuada de factores como la topografía local y las ráfagas máximas (Recomendación 1 del informe de Hardendale y Cheddington sigue vigente).",
+  "Punto de aprendizaje 2: necesidad urgente de una solución de ingeniería para los espigones UIC no conformes, dado el potencial de daños significativos de los desprendimientos de contenedores (Recomendación 3 sigue vigente).",
+  "Punto de aprendizaje 3: los procedimientos operativos de los operadores de mercancías deben acordarse con todas las partes, probarse e integrarse con los de Network Rail dentro de un sistema integral con información, formación, instrucciones y supervisión."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe combinado de dos sucesos (7 de marzo de 2015 en Scout Green y 31 de marzo de 2015 cerca de Deeping St Nicholas). Incluye un Consejo/Recomendación de Seguridad Urgente emitido el 25 de marzo de 2015. Tras el incidente, Freightliner redujo el umbral de activación de 55 mph (88 km/h) a 41 mph (66 km/h) y emitió un Informe Nacional de Incidentes (NIR).",
+ "fecha": "2015-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "hu-1010",
+ "pais": "HU",
+ "erail_id": "HU-1010",
+ "md_es": "md-es/HU/2010/2010-354en-12082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-354-5",
+ "titulo": "Colisión entre tren n.º 9235 y motocicleta en paso a nivel AS386 entre Pápa y Vaszar (Hungría)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Pápa",
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo ferroviario n.º 386",
+  "texto": "Paso a nivel n.º AS386 entre las estaciones de Pápa y Vaszar"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El tren n.º 9235 colisionó con una motocicleta en el paso a nivel PA AS386, protegido con luces de advertencia, entre las estaciones de Pápa y Vaszar. El motociclista perdió la vida en el lugar. El tren sufrió daños pero permaneció operativo; la motocicleta sufrió daños menores. La vía férrea fue cerrada al tráfico hasta las 17:13 h. Las luces de advertencia indicaban luces rojas intermitentes en el momento del accidente.",
+ "causa_directa": "El motociclista entró en el paso a nivel ignorando la señal roja intermitente de las luces de advertencia. El accidente se atribuye a factores humanos relacionados con el conductor del vehículo.",
+ "causas_sistemicas": "El triángulo de visibilidad reducido no estaba garantizado debido a la vegetación densa (árboles y arbustos crecidos), aunque no influyó directamente en la capacidad del motociclista para observar las señales.",
+ "recomendaciones": [
+  "BA2010-354-5-01: Se recomienda a la Autoridad Nacional de Transporte (NTA) que obligue al gestor de la infraestructura (MÁV Zrt.) a garantizar el triángulo de visibilidad reducido en el paso a nivel n.º AS386 entre las estaciones de Pápa y Vaszar."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-08-12",
+ "titulo_erail": "Level crossing accident, 12/08/2010, Line 10: Between Papa and Vaszar statinos (Hungary)",
+ "ubicacion_erail": "Line 10: Between Papa and Vaszar statinos",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3404928,
+ "lng": 17.4588546,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pápa",
+ "estacion": "Pápa"
+}

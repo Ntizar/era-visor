@@ -1,0 +1,50 @@
+{
+ "id": "no-6264",
+ "pais": "NO",
+ "erail_id": "NO-6264",
+ "md_es": "md-es/NO/2020/NO-6264 - 2021-04 Borgestad.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021/04",
+ "titulo": "Colisión entre el tren 811 y un tren de vagones en el paso a nivel de Borgestad Fabrikker, línea Bratsbergbanen, 29 de abril de 2020",
+ "fecha_suceso": "2020-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Borgestad",
+  "provincia": "Skien",
+  "pk": "187,369",
+  "linea": "Bratsbergbanen",
+  "texto": "Paso a nivel de Borgestadbakken (BORGESTAD FAB NR 190), antes de la estación de Borgestad, entre Porsgrunn y Skien, vía 2, municipio de Skien"
+ },
+ "entidades": [
+  "Vygruppen AS",
+  "Bane NOR SF",
+  "Statens vegvesen",
+  "Skien kommune"
+ ],
+ "resumen": "El 29 de abril de 2020 a las 11:48, el tren 811 de Vygruppen AS colisionó con un tractor con remolque de cuello de cisne que transportaba una embarcación de recreo, quedando atascado en el paso a nivel de Borgestadbakken. El conductor había elevado el tractor sobre las suspensiones neumáticas para cruzar el paso a nivel, pero el carro quedó enganchado tras superar el desnivel. El dispositivo de protección del paso a nivel se activó y las barreras bajaron mientras el conductor intentaba llamar al 112, sin que llegara a recibir respuesta antes de la colisión. La investigación puso de relieve la responsabilidad no aclarada entre el municipio de Skien y Bane NOR SF respecto de la seguridad vial en los pasos a nivel.",
+ "causa_directa": "Un vehículo articulado de baja altura libre al suelo quedó atascado en el paso a nivel debido al trazado vertical desfavorable de la carretera que cruza la vía, impidiendo que el remolque superase el desnivel. El conductor no logró evacuar el vehículo ni advertir a tiempo al tren antes de la colisión.",
+ "causas_sistemicas": "Responsabilidad no aclarada entre Bane NOR SF y el municipio de Skien respecto de la seguridad vial en los pasos a nivel en carreteras públicas. Ausencia de requisitos y recomendaciones para el diseño de carreteras sobre pasos a nivel por parte del propietario de la carretera. Infravaloración del riesgo de que vehículos de baja altura con larga distancia entre ejes se queden atascados en pasos a nivel. Falta de expectativas y controles para que el sector del transporte evalúe los riesgos de sus operaciones.",
+ "recomendaciones": [
+  "Bane NOR SF debería cartografiar los pasos a nivel con riesgo de que vehículos de baja altura con larga distancia entre ejes puedan quedarse atascados e informar al propietario correspondiente de la carretera (Recomendación 2021/08T, a la Autoridad Ferroviaria Noruega).",
+  "El Ministerio de Transporte y Comunicaciones debería hacer que los propietarios de carreteras públicas sean conscientes de que la responsabilidad general de la seguridad vial y la circulabilidad en sus carreteras incluye el cruce de pasos a nivel (Recomendación 2021/09T).",
+  "La Dirección de Carreteras de Noruega (Statens vegvesen) debería ofrecer orientación a todos los propietarios de carreteras en la evaluación de riesgos de los pasos a nivel (Recomendación 2021/10T).",
+  "La Dirección de Carreteras de Noruega (Statens vegvesen) debería desarrollar sus servicios de información de modo que incluyan información sobre pasos a nivel con desafíos especiales (Recomendación 2021/11T)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-04-29",
+ "titulo_erail": "Level crossing accident, 29-04-20, Tegleverket Railroad crossing, Bratsberbanen (Norway)",
+ "ubicacion_erail": "Borgestad fabrikker level crossing",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.166975,
+ "lng": 9.6449172,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Borgestad",
+ "estacion": "Borgestad"
+}

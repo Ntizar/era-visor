@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-070913-r342007-epsom-12092006",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/070913_R342007_Epsom_12092006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "34/2007",
+ "titulo": "Descarrilamiento de un tren de South West Trains en la aproximación a la estación de Epsom, Surrey",
+ "fecha_suceso": "2006-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Epsom",
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Londres Waterloo – Raynes Park – Epsom",
+  "texto": "A las millas 14 cadenas 9 desde Londres Waterloo, en el cruce de vías recta formado por los puntos 840B dentro de una curva a la derecha, vía descendente, aproximación a la estación de Epsom"
+ },
+ "entidades": [
+  "South West Trains",
+  "Network Rail"
+ ],
+ "resumen": "El tren 2D57, servicio de South West Trains desde Londres Waterloo a Effingham Junction, descarriló mientras se aproximaba a la estación de Epsom, Surrey, a las 19:42 h del 12 de septiembre de 2006. El bogie delantero del cuarto vagón descarriló con ambos ejes hacia la izquierda al pasar por los puntos 840B a unos 17 mph (27 km/h). El tren se detuvo parcialmente en la estación y los entre 300 y 400 pasajeros fueron evacuados al andén sin heridos ni daños importantes.",
+ "causa_directa": "Dos gargantas de rueda ascendieron por la cabeza del riel inmediatamente más allá de la junta del talón de los puntos 840B.",
+ "causas_sistemicas": "Mala geometría de la vía por desalineación lateral y vertical, daño local del riel y desgaste lateral; ausencia de lubricación del riel tras la retirada del lubricador local y el fallo del lubricador remoto; falta de atención de mantenimiento adecuada; no renovación del juego de agujas derecho de los puntos 840B planificada durante varios años por mala situación de recursos; falta de seguimiento efectivo de inspecciones que identificaron fallos durante dos años; escasez de personal de mantenimiento de la vía y carga de trabajo excesiva; fallo del personal para comprender las consecuencias de la retirada del lubricador; ausencia de mantenimiento adecuado a un lubricador defectuoso.",
+ "recomendaciones": [
+  "Revisar la dotación de recursos de la organización de mantenimiento de la vía en el área de Wessex de Network Rail",
+  "Proporcionar orientación al personal de inspección de la vía sobre las medidas a tomar cuando se encuentren defectos",
+  "Revisar la norma de Network Rail para la provisión, uso y mantenimiento de lubricadores montados sobre rieles"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3347075,
+ "lng": -0.268833,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Epsom",
+ "estacion": "Epsom"
+}

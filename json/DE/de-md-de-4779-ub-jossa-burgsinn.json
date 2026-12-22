@@ -1,0 +1,39 @@
+{
+ "id": "de-md-de-4779-ub-jossa-burgsinn",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/DE-4779 - UB_Jossa_-_Burgsinn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-02/008-3323",
+ "titulo": "Entrada indebida en tramo de vía ocupado por el tren RB 58043 entre Jossa y Burgsinn (Alemania)",
+ "fecha_suceso": "2015-02-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Jossa–Burgsinn",
+  "provincia": null,
+  "pk": "3859",
+  "linea": "3825",
+  "texto": "Tramo de bloqueo 941 entre las estaciones Jossa y Burgsinn, línea principal de vía doble electrificada"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "boxXpress.de GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 18 de febrero de 2015, el jefe de maniobras (Fdl) de Jossa autorizó la entrada del tren de pasajeros RB 58043 en el tramo de bloqueo 941, que estaba ocupado por el tren de mercancías DGS 69235. La causa fue una avería de avance en el sistema ZNL800 que generó un número de tren erróneo, y los Fdl de Jossa y Burgsinn interpretaron erróneamente la señalización como una avería del bloque automático de vía. El Fdl de Jossa autorizó la circulación sin emitir la orden escrita 9 de circular a la vista exigida normativamente. La colisión se evitó gracias a la rápida reacción del maquinista del RB 58043, que frenó de emergencia a unos 70 m del tren de mercancías.",
+ "causa_directa": "El Fdl de Jossa autorizó la entrada del tren RB 58043 en el tramo de bloqueo 941 ocupado por el DGS 69235, tras interpretar erróneamente la indicación de ocupación como una avería del sistema de bloqueo. No emitió la orden escrita 9 de circular a la vista exigida según Ril 408.0622 Secc. 1.",
+ "causas_sistemicas": "Manual de operación de la ZNL800 obsoleto en el Stw Jossa; Directriz Ril 482.9112 no disponible; falta de formación adecuada del Fdl en la gestión de averías de avance del sistema ZN; distracción del Fdl por dos aprendices presentes en la sala de enclavamiento y por el cruce simultáneo de dos trenes de mercancías; los Fdl no comprobaron si realmente había un tren en el tramo ocupado pese a dos sistemas independientes que lo indicaban así.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se formularon recomendaciones de seguridad en este informe. El maquinista del RB 58043 fue relevado en Würzburg Hbf por un shock.",
+ "fecha": "2015-02-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

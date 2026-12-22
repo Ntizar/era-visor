@@ -1,0 +1,38 @@
+{
+ "id": "cz-10431",
+ "pais": "CZ",
+ "erail_id": "CZ-10431",
+ "md_es": "md-es/CZ/2023/CZ-10431 - Final_report_Cerhenice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2469/2023/DI",
+ "titulo": "Circulación no asegurada de maniobra, colisión con vehículos estacionados y descarrilamiento en el Circuito Ferroviario de Pruebas de Cerhenice",
+ "fecha_suceso": "2023-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "0,097",
+  "linea": "Circuito Ferroviario de Pruebas de Cerhenice",
+  "texto": "Ámbito de las vías de maniobras y estacionamiento del Circuito Ferroviario de Pruebas de Cerhenice, desvío n.º 7, pk 0,097; lugar de la colisión: vía de estación n.º 3, pk 0,184"
+ },
+ "entidades": [
+  "Výzkumný Ústav železniční, a. s.",
+  "ČDC"
+ ],
+ "resumen": "El 18 de julio de 2023, a las 14:43 h, una unidad de maniobras circuló sin aseguramiento más allá de la señal Se2 en el Circuito Ferroviario de Pruebas de Cerhenice, colisionando con vehículos ferroviarios estacionados en la vía de estación n.º 3, con consiguiente descarrilamiento. El resultado fue un herido y daños materiales por un total de 153 624 341 Kč. La causa inmediata fue la circulación de la maniobra sin haber acordado previamente la misma, junto con el incumplimiento de las condiciones de visibilidad por parte del maquinista y la falta de atención del jefe de maniobras.",
+ "causa_directa": "Circulación de la maniobra más allá de la señal Se2 sin haber acordado la maniobra; incumplimiento de las disposiciones para circular según condiciones de visibilidad por parte del maquinista; falta de atención a la maniobra en curso y comunicación engañosa por parte del jefe de maniobras que provocó una percepción errónea en el maquinista sobre el desarrollo de la ruta.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-07-18",
+ "titulo_erail": "Unauthorized train movement other than SPAD, 18-07-23, testing railway Železniční zkušební okruh Cerhenice (Czech Republic) ",
+ "ubicacion_erail": " Cerhenice railway test circuit",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-c5-08r-report-080608",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C5_08R_Report-080608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C5/2008R",
+ "titulo": "Colisión entre una locomotora y una máquina estabilizadora de agujas en la estación de clasificación de Jyväskylä",
+ "fecha_suceso": "2008-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Jyväskylä",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Patio de maniobras (estación de clasificación) de Jyväskylä, cerca de las agujas V024 y V032"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 8 de junio de 2008 a las 5:48, en la estación de clasificación de Jyväskylä, una composición de tres locomotoras Dv12 colisionó con una máquina estabilizadora de agujas Ttk2-857 que realizaba trabajos de estabilización de balasto en la aguja V032. El maquinista aplicó el freno de emergencia, pero no logró detener las locomotoras a tiempo y el frontal derecho de la primera locomotora golpeó el flanco izquierdo de la máquina. El accidente causó lesiones leves al jefe de vía y daños por un total de 214 000 € en material rodante y vía.",
+ "causa_directa": "La parte delantera de la máquina estabilizadora de agujas, que trabajaba en la aguja V032, se extendió tan cerca de la aguja V024 que las locomotoras no pudieron pasar junto a ella con seguridad. El regulador de tráfico utilizó la orden VHP para preparar una ruta sin conocer la ubicación precisa de la máquina estabilizadora.",
+ "causas_sistemicas": "Las notificaciones de trabajos en vía no definían con precisión los límites del área de trabajo. Ni el jefe de vía ni el regulador de tráfico acordaron los límites exactos del área de trabajo. Las pantallas de información y los esquemas del patio de maniobras no permitían deducir las distancias reales entre las agujas.",
+ "recomendaciones": [
+  "[S261] En las notificaciones de trabajos en vía deberían definirse con precisión los límites exteriores de las áreas de trabajo.",
+  "[S262] Antes de utilizar la orden VHP, el regulador de tráfico debería asegurarse de que no haya otras unidades en la aguja a la que se emite la orden ni en su inmediata proximidad.",
+  "[S180 - repetida de B1/02R] La formación de orientación de los operadores de trenes debería ampliarse para que conozcan todos los puntos de tráfico de su área de responsabilidad y puedan responder por la seguridad del tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.2414552,
+ "lng": 25.7549839,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jyväskylä",
+ "estacion": "Jyväskylä"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "dk-md-dk2807-1-0",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2017/DK2807~1_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ2017 132",
+ "titulo": "Persona atropellada y fallecida en el paso entre andenes de la estación de Bred, Dinamarca",
+ "fecha_suceso": "2017-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bred T",
+  "provincia": "Fionia",
+  "pk": "181,1",
+  "linea": "tramo entre Tommerup y Årup (línea Fredericia-Copenhague)",
+  "texto": "Paso entre andenes sobre la vía 1, sentido Fredericia-Copenhague, tramo de doble vía"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El 28.07.2017 a las 00:20, un joven de 17 años fue alcanzado por el tren IC4 1680 de DSB en el paso entre andenes de la estación de Bred. El joven había bajado del tren 2785 procedente de Odense junto con tres compañeros y, al cruzar la vía 1 por el paso entre andenes, quedó rezagado y vaciló antes de retroceder, sin llegar a un lugar seguro. El sistema de aviso del paso estaba activo con luz roja y sonido. El joven falleció como consecuencia del atropello.",
+ "causa_directa": "El joven salió al paso entre andenes pasando por alto o ignorando las advertencias del sistema de aviso y, posteriormente, vaciló tanto antes de retroceder que no llegó a un lugar totalmente seguro. No puede descartarse que su vacilación se debiera al deseo de seguir a sus compañeros y a una reducción de la capacidad de reacción por influencia del alcohol.",
+ "causas_sistemicas": "La inconsistencia entre el carácter de advertencia del mensaje sonoro y el carácter de prohibición de la luz roja encendida con antelación puede dar lugar a que los pasajeros perciban que deben valorar por sí mismos si es razonable cruzar. La señalización de zona de seguridad no incluye el lado del andén de la vía 1 que da al paso, lo que puede socavar el respeto por las medidas de seguridad. Los pasos entre andenes con velocidades superiores a 140 km/h no han sido mejorados ni suprimidos pese a que el SODB ya en 1995 indicaba que no debían establecerse nuevos pasos y a que todos los pasos a nivel de suelo fueron suprimidos con motivo de la actualización de velocidad.",
+ "recomendaciones": [
+  "A la Autoridad de Transporte, Construcción y Vivienda: que haga evaluar la seguridad en todos los pasos a nivel de andén orientados al público de Dinamarca, en continuidad con el informe de Banedanmark de 31.05.2018.",
+  "A la Autoridad de Transporte, Construcción y Vivienda: que haga evaluar si las medidas de protección actuales en los pasos a nivel de andén son suficientes y adecuadas a la situación actual en relación con el patrón de uso y el comportamiento de los pasajeros, y en relación con las mejoras de seguridad introducidas en los pasos a nivel de ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "at-680",
+ "pais": "AT",
+ "erail_id": "AT-680",
+ "md_es": "md-es/AT/2009/04.03.2009_Kollision_Lz85609_mit_Arbeitsgeraet_im_Bf_Himberg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren de cabecera 85609 con un aparato de trabajo en la estación de Himberg",
+ "fecha_suceso": "2009-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Himberg",
+  "provincia": null,
+  "pk": "14,100",
+  "linea": "11801 Wien Südbf – Frontera estatal cerca de Nickelsdorf (Hegyeshalom)",
+  "texto": "km 14,100, vía 2, desvío W 54, estación de Himberg"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Traktion GmbH"
+ ],
+ "resumen": "El 4 de marzo de 2009 a las 12:47 h, el tren de cabecera 85609 colisionó con una máquina atornilladora perteneciente a una cuadrilla expuesta al peligro situada en el desvío W 54 de la estación de Himberg. La cuadrilla había sido dada de alta como «Cuadrilla expuesta al peligro» a las 12:35 h desde la estación de Gramatneusiedl. Los empleados implicados pudieron alejarse a tiempo de la zona de peligro sin resultar heridos. La máquina atornilladora quedó destruida y el quitanieves del vehículo tractor resultó doblado.",
+ "causa_directa": "Incumplimiento de las disposiciones ÖBB-DV V3 §35(5) sobre «Cuadrilla expuesta al peligro en la estación»: no se instaló el aviso reglamentario ni se desconectó el modo automático, y la cuadrilla no fue avisada antes de autorizar la marcha del tren en la vía de trabajo.",
+ "causas_sistemicas": "Deficiencias en la formación de los jefes de circulación y falta de controles regulares sobre los flujos de trabajo y la correcta aplicación de las normas reglamentarias por parte del gestor de infraestructura.",
+ "recomendaciones": [
+  "Sensibilización de los empleados respecto a las disposiciones sobre la notificación y gestión de una «Cuadrilla expuesta al peligro» (dirigida al IM)",
+  "Revisión y, en su caso, modificación de las directrices existentes para la formación de los Jefes de circulación (dirigida al IM y BMVIT)",
+  "Realización de controles regulares de los flujos de trabajo y de la correcta aplicación de las normas reglamentarias (dirigida al IM)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-03-04",
+ "titulo_erail": "Other, 04/03/2009, Bahnhof Himberg (Austria)",
+ "ubicacion_erail": "Bahnhof Himberg",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0819817,
+ "lng": 16.445093,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Himberg",
+ "estacion": "Himberg"
+}

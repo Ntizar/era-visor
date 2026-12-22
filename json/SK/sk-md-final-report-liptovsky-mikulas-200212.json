@@ -1,0 +1,41 @@
+{
+ "id": "sk-md-final-report-liptovsky-mikulas-200212",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/Final_report-Liptovsky_Mikulas-200212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías 1Q432 en la estación de La Farga, término de Adif",
+ "fecha_suceso": "2015-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "La Farga",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de La Farga, término de Adif, km 4"
+ },
+ "entidades": [
+  "ADIF"
+ ],
+ "resumen": "El 17 de junio de 2015, el tren de mercancías 1Q432 descarriló al llegar a la estación de La Farga, término de Adif, situado en el km 4. El convoy estaba formado por dos locomotoras clase TAF y catorce vagones con rollos de acero laminado en caliente, más un vagoneta vacía. Las investigaciones determinaron que la causa fue una sobrecarga no detectada en uno de los vagones, que provocó su basculamiento y posterior descarrilamiento.",
+ "causa_directa": "Sobrecarga del vagón n.º 8 (aproximadamente 1.000 kg por encima del máximo permitido), que provocó su basculamiento y el descarrilamiento al entrar en la vía de la estación de La Farga.",
+ "causas_sistemicas": "Deficiencias en los procesos de control de carga de los vagones; limitaciones en los medios técnicos disponibles para la detección de sobrecargas; insuficiente supervisión en los procedimientos de pesaje y verificación del contenido de los vagones.",
+ "recomendaciones": [
+  "Reforzar los controles de carga y los procedimientos de pesaje para detectar sobrecargas en los vagones de mercancías.",
+  "Mejorar los medios técnicos para la detección de sobrecargas en la carga de los trenes.",
+  "Revisar y actualizar los procedimientos operativos relacionados con la verificación del contenido y peso de los vagones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-06-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

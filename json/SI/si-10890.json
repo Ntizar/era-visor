@@ -1,0 +1,49 @@
+{
+ "id": "si-10890",
+ "pais": "SI",
+ "erail_id": "SI-10890",
+ "md_es": "md-es/SI/2020/si-10890 - final report, postaja ljubljana, 4. 6. 2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-20/2020/3",
+ "titulo": "Colisión de composiciones de maniobra vacías en el desvío n.º 105 de la estación de Liubliana, Eslovenia",
+ "fecha_suceso": "2020-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Liubliana",
+  "provincia": null,
+  "pk": "565,136",
+  "linea": null,
+  "texto": "Desvío n.º 105 (aguja de cruce) de la estación de Liubliana, zona Liubliana Norte"
+ },
+ "entidades": [
+  "SŽ — Potniški promet d.o.o.",
+  "SŽ - Tovorni promet d.o.o.",
+  "SŽ — Infrastruktura d.o.o.",
+  "SŽ - VIT, d.o.o."
+ ],
+ "resumen": "El 04.06.2020 a las 06:53, en la estación de Liubliana, colisionaron dos composiciones de maniobra vacías dirigidas hacia el desvío n.º 105: una unidad múltiple eléctrica EMG 312-121/122 y una locomotora D-lok 643-038 con 4 coches BI. La locomotora 643-038 impactó contra el lateral izquierdo de la EMG 312-121/122 porque esta última rebasó la señal de maniobra 105L que indicaba «Maniobra Prohibida». El maquinista de la EMG 312 se encontraba en formación durante la conducción y no prestó suficiente atención a las señales de maniobra. No hubo víctimas mortales ni heridas graves; solo daños materiales en los vehículos, la infraestructura y la catenaria.",
+ "causa_directa": "Falta de atención del maquinista de la composición de maniobra formada por la EMG 312-121/122, quien se encontraba realizando prácticas de conducción durante la marcha y no observó las señales de maniobra, rebasando la señal 105L que mostraba «Maniobra Prohibida».",
+ "causas_sistemicas": "Mala visibilidad de la señal de maniobra n.º 105L debido a su instalación delante del pórtico de la catenaria y a la baja luminosidad de la luz roja. Ausencia de elementos registradores de tiempo integrados en el sistema ERSV para documentar tiempos de establecimiento de rutas. Riesgo inherente de que la detención ante señales de maniobra dependa únicamente del factor humano.",
+ "recomendaciones": [
+  "A SŽ - Vleka in tehnika, d.o.o.: Elaborar un plan de riesgos para la realización de maniobras en las distintas estaciones, que incluya elementos de observación de las rutas de maniobra establecidas así como el cruce o convergencia de rutas de maniobra, especialmente en zonas donde la visibilidad esté obstaculizada por condiciones específicas del terreno.",
+  "A SŽ - Vleka in tehnika, d.o.o.: Elaborar un plan de gestión de riesgos para la realización de maniobras en las distintas estaciones.",
+  "A SŽ — Infrastruktura d.o.o.: Elaborar un plan de gestión de riesgos para la dirección del tráfico durante el establecimiento de rutas de maniobra simultáneas, en las distintas estaciones, a través de puntos de cruce o convergencia de rutas, donde la visibilidad esté obstaculizada por condiciones específicas del terreno."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-04",
+ "titulo_erail": "Trains collision, 4/6/2020, Ljubljana station, switch No. 105 (km 565.136)",
+ "ubicacion_erail": "Ljubljana station, switch No. 105 (km 565.136)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0581713,
+ "lng": 14.5102776,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ljubljana",
+ "estacion": "Ljubljana"
+}

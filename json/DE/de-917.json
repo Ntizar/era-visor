@@ -1,0 +1,43 @@
+{
+ "id": "de-917",
+ "pais": "DE",
+ "erail_id": "DE-917",
+ "md_es": "md-es/DE/2010/DE-917-Rheydt-Gbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2010-05/107-3323",
+ "titulo": "Descarrilamiento del tren CFN 47595 en Rheydt Gbf por desprendimiento de aro de rueda en vagón de mercancías",
+ "fecha_suceso": "2010-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "RheydtGbf",
+  "provincia": null,
+  "pk": "11,55",
+  "linea": null,
+  "texto": "Justo detrás del desvío 242 de la estación Rheydt Gbf, en la vía de entrada de la 20.ª vía"
+ },
+ "entidades": [
+  "DB Schenker Rail AG",
+  "ferrobelga SNCB"
+ ],
+ "resumen": "El 26.05.2010 alrededor de las 15:20 h, el tren de mercancías CFN 47595, operado por DB Schenker Rail AG desde Aquisgrán Oeste hacia Dortmund-Oberbuerger, descarriló en la parte de estación de Rheydt Gbf en el pk 11,55. El descarrilamiento fue causado por el desprendimiento del aro de rueda de la rueda B de un juego de ruedas de un vagón de carga fabricado en 1961. El maquinista no percibió el descarrilamiento y condujo el tren unos 11 km adicionales hasta que fue detectado por el maquinista del RE 10220 en sentido contrario. No hubo heridos ni fallecidos; los daños materiales ascendieron a aproximadamente 8.060.000 euros.",
+ "causa_directa": "Desprendimiento del borde de la pestaña (aro de rueda) de la rueda B del juego de ruedas del vagón accidentado, provocado por una holgura entre el cuerpo de rueda y el aro debida a un cantidad de roscado insuficiente, lo que generó corrosión por microfrotamiento y propagación de grietas hasta el desprendimiento del aro.",
+ "causas_sistemicas": "Deficiencias en el montaje de la unión por interferencia entre llanta y cuerpo de rueda durante la fabricación del vagón (en 1961), con holgura y cantidad de roscado insuficiente. La falta de documentación del vehículo impidió reconstruir cuándo y dónde se produjeron estos errores de montaje.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-05-26",
+ "titulo_erail": "Train derailment, 26/05/2010, Bahnhof Rheydt Gbf; ca. 5 Meter hinter Weiche 242 // station Rheydt Gbf; about 5 meters after the switch 242 (Germany)",
+ "ubicacion_erail": "Bahnhof Rheydt Gbf; ca. 5 Meter hinter Weiche 242 // station Rheydt Gbf; about 5 meters after the switch 242",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": "DE-917-Rheydt-Gbf.pdf",
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1507633,
+ "lng": 6.4301448,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rheydt Gbf",
+ "estacion": "Rheydt Gbf"
+}

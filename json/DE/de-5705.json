@@ -1,0 +1,43 @@
+{
+ "id": "de-5705",
+ "pais": "DE",
+ "erail_id": "DE-5705",
+ "md_es": "md-es/DE/2018/DE-5705 Final Report Oberhausen_West.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-06/010-3323",
+ "titulo": "Colisión del tren de mercancías GM 41590 con tope de vía no retirado en la estación Oberhausen West, con descarrilamiento posterior",
+ "fecha_suceso": "2018-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Oberhausen West",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Salida de la estación Oberhausen West, vía 1 (grupo de vías de dirección 1), aguja 20"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Cargo AG"
+ ],
+ "resumen": "El 24.06.2018, el tren de mercancías GM 41590, en trayecto desde Oberhausen West hasta Amsterdam Westhaven, colisionó al salir de la estación con un calzo de freno (tope de vía) no retirado colocado el día anterior para la inmovilización del tren. El tope fue arrastrado unos 700 m hasta enclavarse en la aguja 20, provocando el descarrilamiento de los dos últimos vagones. No hubo heridos, pero se produjeron daños materiales por aproximadamente 3.100.000 € en instalaciones de LST, superestructura y vehículos.",
+ "causa_directa": "Un tope de vía (calzo de freno) no fue retirado tras la inmovilización del tren. Colisionó con el tren en marcha, fue arrastrado y se enclavó en la aguja 20, provocando el descarrilamiento de los dos últimos vagones.",
+ "causas_sistemicas": "Falta de diligencia en la aplicación de las reglas prescritas: se superó el plazo de 24 horas entre colocación y retirada de medios de inmovilización sin que se realizara una comprobación exhaustiva del tren en ambos lados según el reglamento vigente. El calzo de freno no estaba anotado en la Hoja de aviso de inmovilización ni en el Aviso de preparación del tren. Además, el calzo utilizado no era el adecuado para el perfil de riel existente (ancho de cabeza de carril de 67 mm frente a diseño previsto para 53-62 mm) y presentaba un mal estado visual con pintura apenas reconocible, lo que aumentó la probabilidad de error.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-24",
+ "titulo_erail": "Trains collision with an obstacle, 24-06-18, Oberhausen West (Germany)",
+ "ubicacion_erail": "Oberhausen West",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4755767,
+ "lng": 6.8256516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oberhausen West",
+ "estacion": "Oberhausen West"
+}

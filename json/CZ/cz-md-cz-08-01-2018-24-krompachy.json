@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-cz-08-01-2018-24-krompachy",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 08.01.2018 24_Krompachy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10586/2018/SŽDD/13036",
+ "titulo": "Paso de señal que prohíbe la marcha: tren R 763 ZSSK no se detuvo en el andén de NŽST Krompachy (Eslovaquia)",
+ "fecha_suceso": "2018-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "NŽST Krompachy",
+  "provincia": null,
+  "pk": "143,936",
+  "linea": "105A Košice – Kraľovany",
+  "texto": "Vía n.º 1 en la NŽST Krompachy, pk 143,936, sentido Margecany"
+ },
+ "entidades": [
+  "ŽSR",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 08.01.2018 a las 06:16 h, durante la circulación del tren R 763 ZSSK en la NŽST Krompachy, el tren no se detuvo en el lugar destinado al embarque y desembarque de pasajeros, a pesar de que según el cuaderno de horarios (ZCP nº 105) tenía parada regular en dicha estación. El jefe de tren observó que el tren no se detenía y accionó el freno de emergencia, deteniéndose el tren con el final a 520 m del final del andén n.º 1. El maquinista comprobó que no tenía reparado el ZCP nº 105 asignado. No hubo heridos ni daños materiales; solo se produjo un retraso de 2 trenes de pasajeros.",
+ "causa_directa": "Descuido del maquinista: no realizó la reparación del ZCP nº 105 y no detuvo el tren R 763 ZSSK en la NŽST Krompachy en el lugar destinado al desembarco y embarque de pasajeros.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "La Autoridad de Transporte, como Organismo Nacional de Seguridad, examinará cómo ZSSK y otros transportistas garantizan la información de los maquinistas sobre cambios en cuadernos de horarios y demás ayudas del gráfico de circulación ferroviaria y reglamentos pertinentes, y cuántas verificaciones se realizaron en 2017.",
+  "Comunicar los hallazgos y medidas adoptadas al MDV SR antes del 31.7.2018."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

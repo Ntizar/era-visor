@@ -1,0 +1,45 @@
+{
+ "id": "de-6204",
+ "pais": "DE",
+ "erail_id": "DE-6204",
+ "md_es": "md-es/DE/2020/DE-6204 - Interim Statement_v2 - 34_Zwischenbericht_Griesen_Oberbayern.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-01/018-3323",
+ "titulo": "Evento peligroso por actuación operativa incorrecta en la estación de Griesen (Alta Baviera), línea Garmisch-Partenkirchen",
+ "fecha_suceso": "2020-01-22",
+ "tipo_informe": "interino",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Griesen (Alta Baviera)",
+  "provincia": "Alta Baviera",
+  "pk": "136",
+  "linea": "Garmisch-Partenkirchen – Griesen (Alta Baviera) – Ehrwald Zugspitzbahn – Reutte in Tirol",
+  "texto": "A unos 20 m antes de la RegioBahn 5523, que esperaba en la señal de entrada F en dirección contraria, tras salida de la estación de Griesen (Alta Baviera)"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "El 22.01.2020 hacia las 16:46, el tren de pasajeros RB 5522 se detuvo a unos 20 metros antes del tren RegioBahn 5523, que esperaba en la señal de entrada F en dirección contraria, tras una frenada de emergencia al salir de la estación de Griesen (Alta Baviera). El evento fue provocado por un procedimiento de comunicación de trenes no realizado conforme a lo prescrito, que permitió conceder a dos trenes la autorización para circular mediante señal principal hacia la misma línea de vía única en direcciones opuestas. No hubo heridos ni daños materiales. La investigación identificó la ausencia de protección técnica de sucesión y circulación en sentido contrario como problema de seguridad clave.",
+ "causa_directa": "Procedimiento de comunicación de trenes no realizado conforme a lo prescrito, que resultó en la concesión de autorización para circular a dos trenes de pasajeros hacia la misma línea de vía única en dirección y contrariedad.",
+ "causas_sistemicas": "Ausencia de protección técnica de sucesión y circulación en sentido contrario en el tramo de línea afectado. DB Netz AG explota 53 tramos de línea sin dicha protección, afectando a unos 900 trenes diarios (~330.000 circulaciones anuales). La evaluación de los criterios para la selección del procedimiento de explotación y el equipamiento de la línea parece planteada de forma demasiado permisiva según la directriz DS 818 y la directriz 413.",
+ "recomendaciones": [
+  "Recomendación 05/2020: Las líneas sin protección técnica de sucesión y de circulación en sentido contrario deberían someterse a una evaluación de seguridad más allá de las regulaciones adoptadas hasta la fecha. Con base en los resultados, deberían adoptarse medidas adicionales adecuadas para excluir la entrada no intencionada de un tren en un tramo de línea ya ocupado por otro tren. Destinatario: Empresa de infraestructura ferroviaria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-22",
+ "titulo_erail": "Trains collision near miss, 22/1/2020, Griesen (Oberbay)",
+ "ubicacion_erail": "Griesen (Oberbay)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4781927,
+ "lng": 10.946117,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Griesen (Oberbay)",
+ "estacion": "Griesen (Oberbay)"
+}

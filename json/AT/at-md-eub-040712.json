@@ -1,0 +1,42 @@
+{
+ "id": "at-md-eub-040712",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB-040712.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.308-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren Z 6423 con un turismo en paso a nivel entre Grünbach am Schneeberg y Puchberg am Schneeberg (Austria)",
+ "fecha_suceso": "2012-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "26,618",
+  "linea": "16301 Wiener Neustadt Hbf – Puchberg am Schneeberg",
+  "texto": "Paso a nivel EK km 26,618 sobre la carretera provincial LH 138 «Ascherstraße», entre Bf Grünbach am Schneeberg y Bf Puchberg am Schneeberg, protegido por instalación de señales luminosas"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "IM ÖBB-Infrastruktur AG",
+  "RU ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 4 de julio de 2012 a las 16:23 h, el tren regional Z 6423 colisionó con un turismo que cruzaba ilegalmente el paso a nivel del PK 26,618, entre las estaciones de Grünbach am Schneeberg y Puchberg am Schneeberg, pese a que la señal luminosa ordenaba alto. El conductor del turismo falleció y un acompañante resultó gravemente herido. Los viajeros y el personal del tren no sufrieron heridas. La causa fue la inobservancia del usuario de la vía pública de las disposiciones del reglamento de pasos a nivel (EKVO).",
+ "causa_directa": "Inobservancia de las disposiciones de la EKVO relativas al comportamiento de los usuarios de la vía pública al cruzar una EK asegurada con señales luminosas. El conductor del turismo ignoró la señal luminosa roja.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Evaluación de la EK conforme a las disposiciones de la EisbKrV (en vigor desde 1 de septiembre de 2012), comprobando si las dos EK (km 26,618 y km 26,654) pueden fusionarse desde el punto de vista de la seguridad en una sola EK. Dirigida a: Landeshauptmann de Baja Austria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

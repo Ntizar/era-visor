@@ -1,0 +1,43 @@
+{
+ "id": "de-4785",
+ "pais": "DE",
+ "erail_id": "DE-4785",
+ "md_es": "md-es/DE/2015/DE-4785_Ruhland.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-04/014-3323",
+ "titulo": "Paso de un tren por señal de parada en la estación Ruhland, invadiendo aguja doble y poniendo en peligro otro tren",
+ "fecha_suceso": "2015-04-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ruhland",
+  "provincia": "Brandeburgo",
+  "pk": "98,8",
+  "linea": "Horka Grenze – Roßlau (número VzG 6207)",
+  "texto": "Señal de salida (Asig) F5 del Bf Ruhland, vía 5, dirección Lauchhammer, km 98,8"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "ITL"
+ ],
+ "resumen": "El 24.04.2015 a las 22:45 h, el tren DGS 95312 pasó indebidamente junto a la señal de salida Asig F5 que indicaba parada en la estación de Ruhland, invadiendo la aguja doble DKW 7 que estaba dispuesta para la circulación del tren Bauz 63009. Ambos trenes fueron detenidos mediante parada de emergencia, deteniéndose a unos 25 m de distancia. No hubo heridos ni daños materiales significativos. El suceso ocurrió durante unas obras (Betra F 410247 15) que obligaban a circular por la vía contraria con señales sustitutivas Zs 1 y Zs 6.",
+ "causa_directa": "Error del conductor (Tf) del DGS 95312, que pasó por delante de la señal Asig F5 que indicaba detención sin el consentimiento del jefe de maniobras (Fdl). Además, evitó la frenada automática activando la tecla de mando al recibir la influencia de 2.000 Hz.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-04-24",
+ "titulo_erail": "Spad, 24/04/2015, Ruhland (Germany)",
+ "ubicacion_erail": "Ruhland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4552602,
+ "lng": 13.8701069,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ruhland",
+ "estacion": "Ruhland"
+}

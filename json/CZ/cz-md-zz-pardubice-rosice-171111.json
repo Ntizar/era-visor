@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-zz-pardubice-rosice-171111",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Pardubice-Rosice-171111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3525/2011/DI",
+ "titulo": "Descarrilamiento del tren regional Os 6256 por rotura de raíl entre Pardubice-Rosice nad Labem y Stéblová, pk 4,250",
+ "fecha_suceso": "2011-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pardubice-Rosice nad Labem",
+  "provincia": null,
+  "pk": "4,250",
+  "linea": "Pardubice hl. n. - Jaroměř",
+  "texto": "Vía única en tramo abierto entre estaciones Pardubice-Rosice nad Labem y Stéblová, pk 4,250"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 17 de noviembre de 2011, el tren regional de pasajeros Os 6256 descarriló a 6 km/h en la vía entre las estaciones Pardubice-Rosice nad Labem y Stéblová (pk 4,250) tras pasar sobre un trozo de raíl fracturado. La rotura fue causada por grietas de fatiga que se desarrollaron a partir de defectos superficiales preexistentes en la cabeza del raíl, no detectados ni corregidos durante inspecciones previas. El maquinista del tren anterior (Os 5619) había percibido un golpe al pasar por la zona dañada e informó al jefe de estación, quien advirtió verbalmente al maquinista del Os 6256. No hubo heridos; el coste total fue de CZK 389 254.",
+ "causa_directa": "Defectos detectados por inspección sin desmontaje de la parte rodante del raíl que dieron lugar al desarrollo de grietas por fatiga que condujeron a la rotura y desintegración de una parte del raíl.",
+ "causas_sistemicas": "No adopción de medidas adecuadas y verificaciones deficientes por parte del gestor de la infraestructura respecto al estado de los defectos visibles del raíl. Deficiente estado técnico del raíl con defectos visibles en desarrollo que desembocaron en fracturas. Retrasos en la entrega de partes de defectos detectados por ensayo no destructivo a los jefes de centro de explotación.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s. o.: realizar en el menor tiempo posible y antes del inicio del invierno comprobaciones extraordinarias sobre la aparición y el estado de los defectos del raíl, centrándose en el desarrollo de grietas en todos los desvíos.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s. o.: reducir el plazo entre las comprobaciones por inspección sin desmontaje para garantizar la operación segura.",
+  "A la Autoridad Ferroviaria Nacional Checa: adoptar una medida propia que fuerce la implementación de las anteriores recomendaciones para el resto de gestores de infraestructura en la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0455655,
+ "lng": 15.7428363,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pardubice-Rosice nad Labem",
+ "estacion": "Pardubice-Rosice nad Labem"
+}

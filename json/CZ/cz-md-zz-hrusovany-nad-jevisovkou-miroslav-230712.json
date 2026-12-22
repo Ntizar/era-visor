@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-zz-hrusovany-nad-jevisovkou-miroslav-230712",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Hrusovany_nad_Jevisovkou__Miroslav-230712.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2659/2012/DI",
+ "titulo": "Colisión del tren de mercancías Mn 82623 con un andamio portátil en la línea Střelice – Hrušovany nad Jevišovkou",
+ "fecha_suceso": "2012-07-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "105,190",
+  "linea": "Střelice – Hrušovany nad Jevišovkou",
+  "texto": "pk 105,190, entre las estaciones Střelice y Hrušovany nad Jevišovkou, bajo el puente de carretera n.º 4152-1 Dolenice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren de mercancías n.º 82623 colisionó con un andamio portátil que invadía el perfil de circulación de la vía en el pk 105,190 de la línea entre Střelice y Hrušovany nad Jevišovkou, bajo el puente de carretera n.º 4152-1 Dolenice. El andamio había sido colocado por trabajadores de un subcontratista que realizaban obras no autorizadas en la zona de protección de la vía sin permiso del gestor de infraestructura. Un trabajador del subcontratista resultó levemente herido al caer sobre la parte lateral del vehículo diésel hidráulico tras el impacto. El coste total se estimó en CZK 152 960.",
+ "causa_directa": "Violación del perfil de circulación de la vía por la ejecución no autorizada de obras de construcción por parte de los trabajadores de un subcontratista en el recinto de la vía sin permiso del gestor de la infraestructura y sin cumplimiento de las condiciones establecidas por SŽDC, s. o. y la DÚ para la autorización de la obra.",
+ "causas_sistemicas": "Procedimiento ambiguo del gestor de la infraestructura para la provisión de información de seguridad; no se facilitó el documento «Vyjádření k ohlášení stavby» de la dirección de SŽDC, s. o. al responsable del centro operativo presente en la zona de obras el día del inicio de las obras; actuación del responsable del centro operativo TO Hrušovany nad Jevišovkou fuera de sus competencias y sin garantizar la seguridad conforme a la normativa; los despachantes de trenes de la estación Miroslav proporcionaron información sobre la situación del tráfico a trabajadores del contratista sin la competencia profesional requerida.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, státní organizace: describir y establecer los procedimientos de transmisión de información de seguridad y los procedimientos de control de su transmisión en el documento «Elementos básicos del sistema de garantía de la seguridad de la explotación ferroviaria» de manera más clara, unívoca y coherente, de conformidad con la recomendación del documento «PROTOCOLO sobre el ejercicio de la supervisión estatal en materia ferroviaria» ref. núm.: 7-469/2011/DI-2.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, státní organizace: complementar el documento «Elementos básicos del sistema de garantía de la seguridad de la explotación ferroviaria» en el capítulo e) «procedimientos y métodos de evaluación del riesgo y de adopción de medidas para la gestión del riesgo», con la metodología de consideración del riesgo derivado de la actividad de otras personas, de conformidad con el artículo 9 apartado 2 de la Directiva 2004/49/CE del Parlamento Europeo y del Consejo (Directiva sobre seguridad ferroviaria)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

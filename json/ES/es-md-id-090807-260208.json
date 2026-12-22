@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-090807-260208",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_090807_260208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0042/2007",
+ "titulo": "Arrollamiento de peatón en paso a nivel del Apeadero de Ciaño (Langreo, Asturias) por tren de Cercanías",
+ "fecha_suceso": "2007-08-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Apeadero de Ciaño",
+  "provincia": "Asturias",
+  "pk": "19/338",
+  "linea": "Soto de Rey a El Entrego",
+  "texto": "Paso a Nivel Clase C al final del Apeadero de Ciaño, lado El Entrego, trayecto Sama–El Entrego, sentido Soto de Rey a El Entrego, zona urbana, municipio de Langreo"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 9 de agosto de 2007, el tren de Cercanías 22236 (autopropulsado 440241) que realizaba el recorrido Oviedo–El Entrego arrolló a una persona que intentaba cruzar el paso a nivel Clase C del PK 19/338, situado al final del Apeadero de Ciaño. La víctima utilizó un paso peatonal existente en el paso a nivel, con las semibarreras bajadas y la señalización funcionando correctamente. El maquinista advirtió con el silbato y aplicó el freno de emergencia, pero no pudo evitar el arrollamiento. La persona falleció.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del peatón, que hizo caso omiso de la señalización del paso a nivel (semibarreras bajadas, señales acústicas y luminosas), irrumpiendo en la vía en el momento de llegada del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Acelerar los trámites para hacer efectiva cuanto antes la eliminación del paso a nivel dentro del estudio especial de supresión de pasos a nivel de difícil eliminación en la comarca del Nalón.",
+  "Comunicar al Ayuntamiento de Langreo la obligatoriedad de señalizar el paso a nivel de acuerdo a la O.M. 2/08/01.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar las vías del ferrocarril así como el correcto uso de las zonas de paso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "pl-md-pl-10422-interim-statement-nr-pkbwk-01-t1-2024-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2022/PL-10422 - Interim statement Nr PKBWK 01_T1-2024_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 01/T1/2024",
+ "titulo": "Descarrilamiento de locomotora EU07-1529 en el desvío n.º 140 de la estación de Poznań Główny por cambio de agujas bajo el tren",
+ "fecha_suceso": "2022-04-12",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Poznań Główny",
+  "provincia": null,
+  "pk": "-0,184",
+  "linea": "351 Poznań Główny – Szczecin Główny",
+  "texto": "Desvío n.º 140 instalado en la vía n.º 51, pk –0,184"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El tren THE 575001 de PKP CARGO S.A., compuesto por las locomotoras EU07-1529 y SM42-1290, circulaba a unos 32 km/h por el itinerario consolidado G251b² por la vía 51 en la estación de Poznań Główny. El responsable de circulación introdujo una orden de enclavamiento especial ZW para liberar parte del itinerario y posteriormente emitió una orden para establecer un itinerario de maniobras desde la señal Tm60 hasta la señal M55. Como resultado, las agujas del desvío n.º 140 cambiaron a la posición menos (-) mientras la locomotora EU07-1529 estaba pasando por dicho desvío, provocando una doble marcha y el descarrilamiento del primer bogie de dos ejes y el primer eje del segundo bogie. La segunda locomotora no se descarriló.",
+ "causa_directa": "Introducción en el sistema de la orden de enclavamiento para establecer el itinerario de maniobras desde la vía n.º 51 a la vía 55, a pesar de que el tren THE 575001 circulaba por la vía 51 realizando el itinerario de tren G251b², lo que provocó el cambio de posición de las agujas del desvío n.º 140 bajo la locomotora EU07-1529.",
+ "causas_sistemicas": "Problemas identificados en la organización de la circulación de trenes en la estación de Poznań Główny, en la aplicación y puesta en práctica de las normas de conducción de la circulación de trenes conforme a la normativa, así como en el diseño de los dispositivos de control de tráfico, en particular la aplicación de la orden especial ZW (liberación inmediata de parte del itinerario).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe provisional publicado al no ser posible publicar el informe definitivo en el plazo de 12 meses. El procedimiento fue asumido por PKBWK a petición de la comisión ferroviaria, transcurridos 14 meses desde el suceso. Se encuentra en fase de concreción de factores contribuyentes y recomendaciones.",
+ "fecha": "2022-04-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4016269,
+ "lng": 16.9115788,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poznań Główny",
+ "estacion": "Poznań Główny"
+}

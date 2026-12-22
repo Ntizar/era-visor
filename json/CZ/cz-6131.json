@@ -1,0 +1,46 @@
+{
+ "id": "cz-6131",
+ "pais": "CZ",
+ "erail_id": "CZ-6131",
+ "md_es": "md-es/CZ/2019/CZ-6131 - 20201108_Praha_Bechovice_191127.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4479/2019/DI",
+ "titulo": "Circulación no autorizada del tren de mercancías Pn 57506 más allá de la señal S0a y entrada en vía del tren Ex 285 en Praha-Běchovice",
+ "fecha_suceso": "2019-11-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Praha-Běchovice",
+  "provincia": null,
+  "pk": "394,592",
+  "linea": "Kolín – Praha-Libeň",
+  "texto": "Vía de estación n.º 0a, señal principal (de salida) S0a en el km 394,592"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 27 de noviembre de 2019 a las 20:05 h, el tren de mercancías Pn 57506 circuló de forma no autorizada más allá de la señal principal (de salida) S0a con indicación «Alto» en la estación de Praha-Běchovice. El maquinista confundió en la oscuridad la señal S1a (velocidad 100 km/h y vía libre) con la señal S0a (Alto). El tren forzó el desvío n.º 6 y entró en la vía establecida para el tren Expreso 285. No hubo daños personales; el daño material ascendió a 310 855 Kč.",
+ "causa_directa": "No respeto de la indicación «Alto», emitida por la señal principal (de salida) S0a de la estación de Praha-Běchovice por parte de la persona que conduce el vehículo ferroviario de tracción del tren Pn 57506.",
+ "causas_sistemicas": "Error involuntario del maquinista al confundir en la oscuridad la señal S1a («Velocidad 100 km/h y vía libre») con la señal S0a («Alto»). Priorización de las actividades relacionadas con la conducción del vehículo ferroviario por encima de la observación de la vía y del repetidor de señales. Ausencia de medios técnicos de seguridad que impidieran mediante intervención activa la circulación no autorizada más allá de la señal.",
+ "recomendaciones": [
+  "Al Ministerio de Transportes, en colaboración con la Oficina Ferroviaria (Drážní úřad): iniciar la modificación y complemento del contenido del punto 1.7 del anexo 3 de la disposición n.º 16/2012 Sb., relativo a informar sobre los sucesos ferroviarios relevantes ocurridos en la vía designada o en una parte de ella, refiriéndolos a todos los transportistas y no solo a uno."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-27",
+ "titulo_erail": "Spad, 27-11-19, Praha-Behovice station (Czech Republic)",
+ "ubicacion_erail": "Praha-Behovice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0822331,
+ "lng": 14.5979391,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Běchovice",
+ "estacion": "Praha-Běchovice"
+}

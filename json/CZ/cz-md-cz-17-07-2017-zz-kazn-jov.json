@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-17-07-2017-zz-kazn-jov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 17.07.2017 ZZ KaznÄ›jov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2452/2017/DI",
+ "titulo": "Colisión del tren R 1081 con un camión en el paso a nivel P1679 entre las estaciones de Horní Bříza y Kaznějov",
+ "fecha_suceso": "2017-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "22,694",
+  "linea": "Plzeň hl. n. – Žatec-Velichov",
+  "texto": "Paso a nivel P1679, vía férrea categoría nacional, entre las estaciones de Horní Bříza y Kaznějov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "GW Train Regio, a. s."
+ ],
+ "resumen": "El 17 de julio de 2017, el tren de larga distancia R 1081 colisionó con un camión en el paso a nivel P1679, situado entre las estaciones de Horní Bříza y Kaznějov (línea Plzeň hl. n. – Žatec-Velichov). El paso a nivel tenía desconectado el dispositivo de aviso de paso a nivel (PZZ), por lo que no había señalización luminosa activa. El maquinista no respetó la velocidad prescrita de 10 km/h para circular con precaución reforzada antes del paso a nivel, circulando a velocidades muy superiores. El conductor del camión tampoco se aseguró suficientemente antes de cruzar el paso a nivel. No hubo heridos; el daño total ascendió a 475 760 Kč.",
+ "causa_directa": "Incumplimiento por parte del maquinista del tren R 1081 del modo de conducción prescrito con precaución reforzada antes del paso a nivel y en el ámbito del mismo, e incumplimiento por parte del conductor del camión del modo de conducción prescrito y entrada indebida en el paso a nivel cuando se aproximaba un tren.",
+ "causas_sistemicas": "No respeto por parte del gestor de la vía (SŽDC) de las señales emitidas al maquinista al conducir la locomotora. Actuación inadecuada del conductor del camión ante el paso a nivel, sin asegurarse suficientemente de si podía cruzarlo de forma segura. El jefe de señalización desconectó el PZZ sin notificarlo al jefe de estación ni anotarlo en el registro de averías, infringiendo la normativa interna SŽDC T 100.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad dado que el gestor de la vía ya planeaba completar el paso a nivel P1679 con barreras en 2018. El gestor de la vía adoptó medidas internas: reexamen extraordinario de conocimientos del jefe de técnica de telecomunicación y enclavamiento, e inclusión de la cuestión de desconexión de dispositivos de enclavamiento en la formación técnica periódica (28.11.2017).",
+ "fecha": "2017-07-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

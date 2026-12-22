@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2017-0771-5alairva-17-06-17-budapest-k-zv-g-h-d",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0771-5alairva 17-06-17, Budapest, Közvágóhíd.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0771-5",
+ "titulo": "Descarrilamiento de tranvía en la aguja K1415 de la estación terminal de Közvágóhíd, Budapest",
+ "fecha_suceso": "2017-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Közvágóhíd",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 24 (tranvía)",
+  "texto": "Aguja K1415 de entrada a la estación terminal de tranvía de Közvágóhíd, Budapest"
+ },
+ "entidades": [
+  "Empresa de Transporte de Budapest S.A. (BKV Zrt.)",
+  "Centro de Transporte de Budapest (BKK)"
+ ],
+ "resumen": "El 17 de junio de 2017, durante la entrada en la estación terminal de tranvía de Közvágóhíd en Budapest, los dos últimos bogies del tranvía de la línea 24 (vehículo n.º 1548) descarrilaron en la aguja K1415. El descarrilamiento fue causado por la rotura de la placa de sujeción de la aguja, que impidió garantizar la fijación de la posición final del cambio. El operador de tabulador había maniobrado manualmente el cambio a desvío tras detectar una avería, pero no comprobó la fijación real de la aguja debido a lagunas formativas y normativas. El pantógrafo quedó enganchado en la catenaria y se rompió.",
+ "causa_directa": "La rotura de la placa de sujeción de la aguja del cambio K1415 impidió garantizar la fijación de la posición final del cambio. Al carecer de fijación, los raíles de aguja se abrían progresivamente bajo las ruedas, permitiendo que las ruedas del cuarto bogie rodaran entre el raíl de aguja abierto y el raíl de vía, causando el descarrilamiento.",
+ "causas_sistemicas": "Los reglamentos vigentes de la BKV no exigían la comprobación de la fijación de los cambios maniobrados manualmente tras perder su posición final, solo la adherencia visual del raíl de aguja. La formación del operador de tabulador no incluía conocimientos suficientes sobre cómo verificar la fijación interna del mecanismo de aguja (situado en un foso cubierto). Además, el operador de tabulador realizaba también actividad comercial, lo que podía distraerle de su función reguladora de tráfico en horas punta.",
+ "recomendaciones": [
+  "BA2017-0771-1: Se recomienda a la BKV Zrt. que, durante la formación práctica y la ejecución del trabajo de los operadores de tabulador, se conceda mayor énfasis a las condiciones de seguridad del tráfico al cambiar manualmente agujas de mando central que han perdido su posición terminal, y que se examine la posibilidad de incorporar a las acciones obligatorias la verificación de la fijación de dichas agujas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-06-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4662006,
+ "lng": 19.0773396,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Közvágóhíd",
+ "estacion": "Közvágóhíd"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "it-10576",
+ "pais": "IT",
+ "erail_id": "IT-10576",
+ "md_es": "md-es/IT/2024/relazione_finale_centola_09-07-2024_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10576",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 64995 de Mercitalia Rail en la parada de Centola-Palinnuro-Marina di Camerota",
+ "fecha_suceso": "2024-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Centola-Palinnuro-Marina di Camerota",
+  "provincia": "SA (Salerno)",
+  "pk": null,
+  "linea": "Battipaglia-Paola",
+  "texto": "Parada de Centola-Palinnuro-Marina di Camerota, en la zona de transición entre rampas con variaciones significativas de pendiente"
+ },
+ "entidades": [
+  "Mercitalia Rail",
+  "Rete Ferroviaria Italiana",
+  "RFI"
+ ],
+ "resumen": "El 9 de julio de 2024, el tren de mercancías n.º 64995 de Mercitalia Rail descarriló en la parada de Centola-Palinnuro-Marina di Camerota, en la línea Battipaglia-Paola. El descarrilamiento se produjo tras trabajos nocturnos de renovación de la vía (sustitución de rieles y traviesas) realizados entre el 8 y el 9 de julio, que no fueron ejecutados conforme a las reglas del arte ni debidamente consolidados. La reactivación de la circulación se autorizó sin verificaciones adecuadas de la consolidación y el guarnecido de la balasta. Un vagón bimódulo con acoplamiento rígido entre módulos (vagón n.º 8) contribuyó al descarrilamiento en la zona de transición entre rampas.",
+ "causa_directa": "Falta de consolidación y guarnecido de la balasta tras los trabajos de renovación de la vía, junto con supervisión y verificaciones no ejecutadas correctamente antes de la reactivación de la circulación ferroviaria.",
+ "causas_sistemicas": "No aplicación de instrucciones técnicas para la velocidad de reactivación post-trabajos; presencia concomitante del acoplamiento rígido del vagón bimódulo n.º 8 con el perfil altimétrico del tramo; no uso de estabilizadora dinámica durante la renovación; procedimientos de control de no conformidades no aplicados eficazmente; ausencia de evaluación de riesgo adecuada antes de la reactivación; supervisión insuficiente durante y después de los trabajos de renovación; SGS del gestor de infraestructura no detectó a tiempo las criticidades operativas; falta de percepción por parte de los operadores de los riesgos asociados a las no observancias reglamentarias.",
+ "recomendaciones": [
+  "IT-10576-01: A la Agencia Nacional para la Seguridad de los Ferrocarriles, que inste a RFI a introducir en sus procedimientos de reactivación post-obras la obligación de acreditar mediante pruebas objetivas la aptitud de la infraestructura para su puesta en servicio en las condiciones prescritas.",
+  "IT-10576-02: A la Agencia Nacional para la Seguridad de los Ferrocarriles, que inste a RFI a verificar sistemáticamente que se hayan facilitado las pruebas objetivas relativas a la aptitud de la infraestructura para ser puesta de nuevo en servicio.",
+  "IT-10576-03: A la Agencia Nacional para la Seguridad de los Ferrocarriles, que inste a gestores de infraestructura y empresas ferroviarias a verificar que las limitaciones de velocidad post-obras garanticen la seguridad también de vagones bimodulares con acoplamiento rígido entre módulos.",
+  "IT-10576-04: A la Agencia Nacional para la Seguridad de los Ferrocarriles, que inste a RFI a activar acciones de formación permanentes y recurrentes para los operadores implicados centradas en la plena observancia de las disposiciones reglamentarias, especialmente en procedimientos de restablecimiento de circulación tras obras de rehabilitación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-07-09",
+ "titulo_erail": "Train derailment, 9/7/2024, Centola (Salerno)",
+ "ubicacion_erail": "Centola (Salerno)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

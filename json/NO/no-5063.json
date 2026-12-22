@@ -1,0 +1,46 @@
+{
+ "id": "no-5063",
+ "pais": "NO",
+ "erail_id": "NO-5063",
+ "md_es": "md-es/NO/2016/N0 30.03.2016 2016-06 Fauske.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/06",
+ "titulo": "Atropellamiento mortal de un peatón en el paso a nivel de la estación de Fauske (Noruega) por el tren 471",
+ "fecha_suceso": "2016-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Fauske",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel entre la vía 1 y la vía 2 en el extremo sur de la estación de Fauske"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 30 de marzo de 2016, sobre las 16:35, el tren 471 de NSB (Trondheim–Bodø) entró en la estación de Fauske por la vía 1, cruzando el paso a nivel del extremo sur, mientras que el tren local 1790 debía ocupar la vía 2. Un pasajero que pretendía tomar el tren local se dirigía al paso a nivel y, distraído por el uso de un teléfono inteligente con auriculares, no percibió la llegada del tren; fue atropellado y falleció. El agente de trenes (Txp) estaba presente en el andén pero no pudo intervenir a tiempo. La comisión considera que la asignación de vías obliga a los pasajeros a cruzar una vía activa y que la protección del paso a nivel es insuficiente ante el uso creciente de auriculares y smartphones.",
+ "causa_directa": "Un peatón fue atropellado por el tren 471 al cruzar el paso a nivel de la estación de Fauske. Se considera probable que el uso de un teléfono inteligente con auriculares desvió su atención del entorno, impidiéndole detectar el tren que se aproximaba.",
+ "causas_sistemicas": "La asignación de vías en la estación de Fauske obliga a los trenes de larga distancia a cruzar el paso a nivel durante la entrada, exponiendo a los pasajeros que deben cambiar de vía. El paso a nivel carece de cierre mecánico, aviso sonoro ni aviso luminoso. La presencia de personal en el andén no garantiza capacidad real de intervención, y en el futuro más estaciones quedarán sin personal, lo que exige una mayor protección pasiva de los pasos a nivel.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2016/06T — A Jernbaneverket (vía la Autoridad Ferroviaria Estatal): revisar y, si es posible, modificar la selección de vías en los cruces con intercambio de pasajeros donde el tren que llega pasa por encima de un paso a nivel.",
+  "Recomendación JB n.º 2016/07T — A Jernbaneverket (vía la Autoridad Ferroviaria Estatal): revisar y precisar los requisitos de protección de los pasos a nivel en las estaciones, en relación con el uso creciente de auriculares y teléfonos inteligentes."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-03-30",
+ "titulo_erail": "Level crossing accident, 30-03-16, Fauske station (Norway)",
+ "ubicacion_erail": "Fauske station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 67.2640513,
+ "lng": 15.3989998,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fauske / Fuossko",
+ "estacion": "Fauske / Fuossko"
+}

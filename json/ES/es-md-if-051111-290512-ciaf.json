@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-051111-290512-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-051111-290512-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0051/2011",
+ "titulo": "Conato de colisión por rebase indebido de señal en Bifurcación Sagrera (Barcelona)",
+ "fecha_suceso": "2011-11-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bifurcación Sagrera",
+  "provincia": "Barcelona",
+  "pk": "110+311",
+  "linea": "268 Bif. Aragó – Barcelona Sant Andreu Comtal",
+  "texto": "Señal de entrada 1107 al final del andén del apeadero del Clot Aragó, tramo en túnel, vía impar"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de noviembre de 2011 a las 10:43 h, el tren de viajeros 37537 (material vacío de tren 874) de Renfe Operadora, procedente de Barcelona Sants con destino Barcelona Sagrera, rebasó indebidamente la señal de entrada 1107 de Bifurcación Sagrera que se encontraba en indicación de parada. En ese momento el tren 274 ya había rebasado la señal 1108 y circulaba por la diagonal hacia Barcelona Marina, produciéndose un conato de colisión entre ambos trenes. El tren 37537 fue detenido 3 metros después de la señal por activación del sistema ASFA. No hubo víctimas ni daños materiales.",
+ "causa_directa": "Rebase indebido por el tren 37537 de la señal 1107 que ordenaba parada, por incumplimiento de las órdenes dadas por la señal al personal de conducción (artículo 217 del RGC).",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

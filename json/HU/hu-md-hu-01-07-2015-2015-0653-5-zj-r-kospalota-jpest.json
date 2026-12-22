@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-01-07-2015-2015-0653-5-zj-r-kospalota-jpest",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/HU 01.07.2015 2015_0653_5_zj_Rákospalota-Újpest.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-653-5",
+ "titulo": "Evento ferroviario inesperado por circulación sobre vía ocupada en estación de Rákospalota-Újpest, Hungría",
+ "fecha_suceso": "2015-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Rákospalota-Újpest",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea n.º 70",
+  "texto": "Vía n.º V del puesto de servicio, estación de Rákospalota-Újpest"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MMV Zrt"
+ ],
+ "resumen": "El 1 de julio de 2015 a las 00:24, el tren de mercancías n.º 44471 fue conducido sin aviso previo a la vía n.º V de la estación de Rákospalota-Újpest, que estaba ocupada por la composición almacenada del tren n.º 2420. El maquinista detuvo el tren de forma extraordinaria al percibir la vía ocupada, quedando una distancia de aproximadamente 300 metros entre ambas composiciones. No se produjeron lesiones personales ni daños materiales. El suceso fue atribuible a un fallo humano del personal de estación, que no siguió el procedimiento reglamentario al establecer la ruta.",
+ "causa_directa": "El personal de estación implicado en la gestión del tráfico ferroviario no siguió el procedimiento prescrito al establecer la ruta de vía del tren n.º 44471 y, en consecuencia, no reconoció que la vía asignada estaba ocupada, conduciendo el tren de mercancías sin aviso previo a la vía n.º V ocupada.",
+ "causas_sistemicas": "El enclavamiento de estación instalado en el puesto de servicio no proporcionaba retroalimentación al personal sobre la ocupación de la red de vías de la estación, ni comprobaba de forma automática la ocupación actual de las vías durante la activación de señales de vía libre. Se observó además una comunicación crítica para la seguridad deficiente (uso de textos preestablecidos simplificados, falta de repetición para comprobar comprensión) e intención del personal de ocultar el suceso, comunicándolo con retraso y contenido inexacto.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Registrado en la base de datos de la Agencia Ferroviaria Europea con el número HU-4817. La Vb consideró que cumpliendo las instrucciones pertinentes el suceso podía haberse prevenido, por lo que no emitió recomendación de seguridad formal, pero llamó la atención sobre la importancia de las verificaciones periódicas del trabajo del personal de tráfico.",
+ "fecha": "2015-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5660521,
+ "lng": 19.1124453,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákospalota-Újpest",
+ "estacion": "Rákospalota-Újpest"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "gb-md-20080925-r182008-barrowuponsoar-01022008",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2008/20080925_R182008_BarrowuponSoar_01022008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2008",
+ "titulo": "Colisión de un tren con un paso elevado demolido por un camión volquete en Barrow upon Soar, Leicestershire",
+ "fecha_suceso": "2008-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Barrow upon Soar",
+  "provincia": "Leicestershire",
+  "pk": "108 millas 75 cadenas",
+  "linea": "Leicester a Nottingham/Derby",
+  "texto": "A 450 metros al norte de la estación de Barrow upon Soar, vía rápida de subida, sentido sur"
+ },
+ "entidades": [
+  "Network Rail",
+  "East Midlands Trains",
+  "Midland Quarry Products",
+  "J & G Vestey Haulage"
+ ],
+ "resumen": "El 1 de febrero de 2008, el tren 1L03 (Nottingham–Norwich) colisionó con los restos de un paso inferior peatonal derrumbado sobre la vía tras ser golpeado por la caja elevada de un camión volquete que entregaba balasto para una obra de Network Rail. El tren descarriló y recorrió 170 metros hasta detenerse parcialmente bajo un paso superior carretero. El COSS contactó con el señalero solicitando la detención de trenes, pero no se logró parar el tren 1L03 a tiempo. La cabina del tren quedó gravemente dañada y varios ocupantes fueron trasladados al hospital.",
+ "causa_directa": "El tren no pudo detenerse antes de impactar con el paso elevado que había sido derribado por el carro basculante elevado del camión volquete.",
+ "causas_sistemicas": "Factor causal: el conductor del camión olvidó bajar completamente el carro porque se distrajo al desbloquear la puerta de pasajeros para permitir el acceso del COSS. Factor contribuyente: ineficacia del sistema de alarma en la cabina del camión que indicaba que el carro estaba elevado. Causa subyacente: ausencia de un proceso formal de Network Rail para evaluar y gestionar los riesgos de las operaciones de tránsito de vehículos por carretera hacia y desde frentes de trabajo en su propiedad.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Evaluar los riesgos para la seguridad surgidos del tránsito y operación de vehículos por carretera en terrenos cercanos a la vía de circulación para entregar materiales, incluyendo sistemas de alarma de camiones y control de vehículos en terrenos de Network Rail.",
+  "Recomendación 2 (destinatario: Network Rail): Revisar e implementar procedimientos para gestionar dichos riesgos, incluyendo el énfasis en los medios apropiados de protección de la vía.",
+  "Recomendación 3 (destinatario: RSSB): Considerar la practicabilidad de elementos de diseño en el bogie que limiten el grado de desviación de la vía tras los descarrilamientos y, cuando proceda, formular propuestas a los organismos pertinentes.",
+  "Recomendación 4 (destinatario: Network Rail): Revisar los arreglos para garantizar que su personal y contratistas comprendan las diferencias entre protecciones T2 y T12 y la aplicabilidad de cada una."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7494571,
+ "lng": -1.1456287,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Barrow-upon-Soar",
+ "estacion": "Barrow-upon-Soar"
+}

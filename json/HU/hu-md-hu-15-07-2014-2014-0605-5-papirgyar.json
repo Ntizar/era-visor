@@ -1,0 +1,41 @@
+{
+ "id": "hu-md-hu-15-07-2014-2014-0605-5-papirgyar",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 15.07.2014 2014_0605_5_Papirgyar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0605-5",
+ "titulo": "Descarrilamiento de tren de pasajeros en la línea del Ferrocarril Estatal Forestal de Lillafüred, Papírgyár-Puskaporos",
+ "fecha_suceso": "2014-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Papírgyár-Puskaporos",
+  "provincia": null,
+  "pk": "53",
+  "linea": "Ferrocarril Estatal Forestal de Lillafüred (Lillafüredi Állami Erdei Vasút)",
+  "texto": "PK 53, tramo entre las estaciones Papírgyár-Puskaporos"
+ },
+ "entidades": [
+  "É szakedıZrt.",
+  "LÁEV (Lillafüredi Állami Erdei Vasút)"
+ ],
+ "resumen": "En la línea del Ferrocarril Estatal Forestal de Lillafüred, dos locomotoras (con el mismo tipo de bogie) descarrilaron con un eje cada una en cinco ocasiones en un período corto de tiempo mientras remolcaban trenes de pasajeros. El suceso investigado (2014-0605-5) corresponde al tercer descarrilamiento, ocurrido el 18 de junio de 2014 con la locomotora D02-510 ps. en el PK 53. No se produjeron lesiones personales ni daños materiales, pero dada la repetición seriada de los sucesos, el KBSZ decidió investigar a partir del tercer evento. La investigación determinó que tanto defectos técnicos en los vehículos como deficiencias en el sistema de mantenimiento fueron factores determinantes.",
+ "causa_directa": "Defectos técnicos en las locomotoras: muelles más blandos de lo necesario instalados en los bogies renovados (sucesos 1-3) y bulón de pivote defectuoso (sucesos 4-5), que provocan una marcha inestable y pueden dar lugar a un descarrilamiento.",
+ "causas_sistemicas": "El taller de reparación fue demolido sin que previamente se hubiera sustituido, imposibilitando un mantenimiento adecuado de los vehículos. No existen procesos de mantenimiento organizados (normas, medios, documentación), no se dispone de instrumentos básicos de medición para la seguridad de circulación, y no hay un sistema de mantenimiento verificable que permita controlar el estado de los vehículos. Las normas aplicadas a la vía son obsoletas e injustificadamente estrictas sin justificación.",
+ "recomendaciones": [
+  "A la empresa ferroviaria: eliminación de las deficiencias en materia de mantenimiento de vehículos; implantación de un sistema de mantenimiento que requiera la determinación objetiva, el registro y la verificación periódica de las dimensiones y datos de seguridad de circulación; implantación y funcionamiento del sistema documental.",
+  "A los ferrocarriles de ancho métrico: elaboración de su instrucción de supervisión de la vía (con la aprobación administrativa necesaria), con límites dimensionales proporcionales a los riesgos de seguridad y justificadamente permisivos, coherentes con la carga por eje soportable por la vía férrea y la carga por eje autorizada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

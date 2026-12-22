@@ -1,0 +1,46 @@
+{
+ "id": "gb-md-2007-08-22-r302007-badminton-31102006",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/2007-08-22-R302007-Badminton_31102006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "30/2007",
+ "titulo": "Colisión de dos máquinas de mantenimiento de vía cerca de la antigua estación de Badminton, Gloucestershire",
+ "fecha_suceso": "2006-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Badminton Old Station",
+  "provincia": "Gloucestershire",
+  "pk": "100 millas desde Londres (Paddington)",
+  "linea": "Línea entre Wootton Bassett Junction y Westerleigh Junction (entre Bristol Parkway y Swindon)",
+  "texto": "Vía de subida, tramo cerrado al tráfico normal para trabajos de renovación de vía, cerca de la antigua estación de Badminton"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Engineering Ltd",
+  "Swietelsky Construction Co Ltd",
+  "Bridgeway Consulting Ltd",
+  "New ISG"
+ ],
+ "resumen": "El 31 de octubre de 2006 a las 22:54 h, una niveladora de vía Plasser & Theurer 09-3x colisionó con un regulador de balasto USP5000RT detenido en la vía de subida cerca de la antigua estación de Badminton, Gloucestershire. La niveladora circulaba a unos 35 mph (56 km/h) dentro de una zona de trabajo en un tramo cerrado al tráfico para obras de renovación de vía. Las cuatro personas a bordo resultaron heridas, dos de ellas de gravedad. No hubo daños en la vía ni en la señalización.",
+ "causa_directa": "El conductor de la niveladora no controló su velocidad ni reaccionó ante la presencia del regulador detenido en la vía delante, de modo que pudo detenerse antes de él.",
+ "causas_sistemicas": "La fatiga del conductor pudo haberle dificultado mantenerse alerta; la circulación de la niveladora y el regulador por separado en lugar de acoplarlos; la costumbre de los conductores de OTM de circular a más de 20 mph en zonas de trabajo sin supervisión efectiva; la falta de un límite de velocidad definido para movimientos en zonas de trabajo; la extrema longitud de la zona de trabajo permitía a las máquinas circular largas distancias simultáneamente sin protección de señalización ni medidas operativas adecuadas; la falta de definición de zona de trabajo en el Libro de Reglas.",
+ "recomendaciones": [
+  "Recomendación 1: La RSSB debe presentar una propuesta para modificar el Módulo T3 del Libro de Reglas, exigiendo que las zonas de obras se mantengan lo más cortas posible.",
+  "Recomendación 2: First Engineering debe revisar su sistema de monitorización y evaluación de los conductores para garantizar que se detecten y gestionen eficazmente los incidentes de exceso de velocidad.",
+  "Recomendación 3: La RSSB debe presentar una propuesta para modificar el Módulo T11 del Libro de Reglas, exigiendo que las máquinas sobre raíles se operen en tándem/múltiple dentro de las posesiones y zonas de obras cuando sea factible.",
+  "Recomendación 4: Los operadores y proveedores de máquinas sobre raíles deben evaluar los peligros para el personal derivados del contacto con bordes y esquinas afiladas, y tomar medidas para reducir el riesgo de lesiones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-03-11-2014-nl-verslag-linkebeek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2014/BE 03.11.2014 NL verslag_linkebeek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal y por la cola entre una locomotora de trabajo y un tren de viajeros en Linkebeek, línea L.124",
+ "fecha_suceso": "2014-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Linkebeek",
+  "provincia": null,
+  "pk": null,
+  "linea": "L.124",
+  "texto": "Parada de Linkebeek, gran semáforo de parada al final del andén"
+ },
+ "entidades": [
+  "NMBS",
+  "TUC Rail"
+ ],
+ "resumen": "El 3 de noviembre de 2014, el tren de viajeros E2163 (Braine l'Alleud - Aalst) no pudo detenerse a tiempo en la parada de Linkebeek en la línea L.124, superando el gran semáforo de parada abierto. Minutos después, una locomotora desacoplada que seguía al tren superó el semáforo cerrado y colisionó con el tren detenido. Los primeros informes mencionaron 18 heridos, de los cuales 20 viajeros fueron trasladados a hospitales para asistencia. La causa directa fue la falta de frenado a tiempo de la locomotora de trabajo debido a la reducida adherencia causada por hojas muertas en las vías.",
+ "causa_directa": "Falta de frenado a tiempo del tren de trabajo debido a la adherencia muy reducida, causada principalmente por la presencia de hojas muertas en las vías.",
+ "causas_sistemicas": "Causas indirectas: la no limpieza de las vías, lo que permite la acumulación de suciedad; la no notificación y la identificación tardía de los problemas de adherencia durante el día del accidente, impidiendo informar a los conductores del peligro. Causa subyacente: identificación poco clara de los riesgos asociados al peligro de mala adherencia y, más específicamente, del riesgo de choque por problemas de adherencia durante el frenado en pendiente descendente. Constatación adicional: contaminación considerable de las vías con restos de grasa procedentes de la lubricación de la banda de rodadura del material rodante, que habría aumentado desde el cambio de lubricación mediante graseras a lubricación de la banda de rodadura.",
+ "recomendaciones": [
+  "Recomendaciones relacionadas con las causas del accidente (destinatario no especificado en el texto disponible)",
+  "Recomendaciones relativas a las consecuencias del accidente (destinatario no especificado en el texto disponible)",
+  "Recomendaciones en relación con otras constataciones (destinatario no especificado en el texto disponible)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe formula 5 recomendaciones en total. En caso de contradicción entre palabras y términos, se debe remitir a la versión neerlandesa.",
+ "fecha": "2014-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7734259,
+ "lng": 4.3397887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Linkebeek",
+ "estacion": "Linkebeek"
+}

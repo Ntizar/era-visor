@@ -1,0 +1,53 @@
+{
+ "id": "at-md-recommendations-en-31102007",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2007/Recommendations_EN-31102007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.087-II/BAV/UUB/SCH/2007",
+ "titulo": "Descarrilamiento del tren de mercancías 54352 en Austria, 31/10/2007 – recomendaciones de seguridad",
+ "fecha_suceso": "2007-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Tauern Südrampe",
+  "texto": null
+ },
+ "entidades": [
+  "ÖBB",
+  "VTG AG",
+  "ÖBB-Infrastruktur AG"
+ ],
+ "resumen": "Extracto del informe de investigación sobre el descarrilamiento del tren de mercancías 54352 el 31 de octubre de 2007 en Austria. El documento corresponde a la sección de recomendaciones de seguridad del informe BMVIT-795.087-II/BAV/UUB/SCH/2007. Se emiten múltiples recomendaciones dirigidas al propietario del vehículo (VTG AG), a la NSA austriaca, a la ERA, a las empresas ferroviarias y al gestor de infraestructura. Las causas del accidente incluyen grietas no detectadas durante el mantenimiento programado y problemas de compatibilidad térmica en los discos de rueda.",
+ "causa_directa": "Grietas en los discos de rueda que no fueron detectadas durante el último mantenimiento programado, posiblemente relacionadas con incompatibilidad térmica de los discos de rueda.",
+ "causas_sistemicas": "Falta de normativas uniformes para el mantenimiento de vagones de mercancías; insuficiente sensibilización del personal sobre identificación de discos de rueda con susceptibilidad térmica; ausencia de detectores de descarrilamiento en vagones de mercancías peligrosas; factores relacionados con el cálculo de frenado y acondicionamiento de frenos en tramos descendentes prolongados.",
+ "recomendaciones": [
+  "Garantizar que el mantenimiento se realice de acuerdo con las normativas (Destinatario: Propietario del vehículo VTG AG)",
+  "Crear normativas uniformes para el mantenimiento de vagones de mercancías (Destinatario: NSA, ERA)",
+  "Comprobar si para ciertas ruedas sobrecalentadas se debe realizar una comprobación adicional acorde con el estado de la técnica de los discos de rueda (Destinatario: ERA, RU)",
+  "Comprobar si son necesarias medidas para identificar discos de rueda que hayan mostrado susceptibilidad térmica (Destinatario: NSA, ERA)",
+  "Comprobar si es necesario instalar detectores de descarrilamiento en vagones de mercancías utilizados para transporte de mercancías peligrosas (Destinatario: NSA)",
+  "Comprobar si deben utilizarse detectores de descarrilamiento fijos antes de lugares críticos como túneles y puentes (Destinatario: IM)",
+  "Tener en cuenta el factor de multiplicación del 75% del valor P para vehículos con frenos de zapata tipo G conforme al folleto UIC 544-1 (Destinatario: IM)",
+  "Comprobar si es necesaria una base normativa para tener en cuenta el factor kappa en la determinación de la potencia efectiva de frenado para vehículos de mercancías con longitud >500 m (Destinatario: IM)",
+  "Comprobar si las normativas sobre acondicionamiento de frenos o las condiciones previas a la entrada en tramos descendentes son suficientes (Destinatario: IM)",
+  "Comprobar si la disposición sobre trayectos en rampas descendentes necesita ser evaluada sobre la base de las medidas de expansión de la red (Destinatario: IM)",
+  "Cuando se designe un perito, velar por que las muestras de ensayo entregadas para la investigación sean devueltas al cliente y no destruidas (Destinatario: ERA, RU)",
+  "Instruir a los empleados para que tengan especialmente en cuenta la adición y retirada de unidades de tracción al generar datos de trenes (Destinatario: RU)",
+  "Comprobar el valor K aplicado y los valores límite admisibles en el ensayo de tensiones residuales (Destinatario: Servicios Técnicos ÖBB)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Documento extractivo correspondiente únicamente a la sección de recomendaciones del informe final. No contiene detalles completos del suceso ni ubicación exacta.",
+ "fecha": "2007-10-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

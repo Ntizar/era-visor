@@ -1,0 +1,45 @@
+{
+ "id": "hu-5516",
+ "pais": "HU",
+ "erail_id": "HU-5516",
+ "md_es": "md-es/HU/2017/HU 30.11.2017 2017-1544-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1544-5",
+ "titulo": "Descarrilamiento de tranvía en la estación terminal de Közvágóhíd (Budapest) por cambio de aguja bajo el vehículo",
+ "fecha_suceso": "2017-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Közvágóhíd",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación terminal de Budapest, primer punto de cambio de aguja por el que pasó el tranvía"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 30 de noviembre de 2017, el último bogie del tranvía que entraba en la estación terminal de Közvágóhíd (Budapest) descarriló en el primer punto de cambio de aguja. El descarrilamiento se produjo tras una liberación forzosa de ruta realizada por el operador del tabulador justo antes de la entrada del tranvía, que conmutó el desvío bajo el vehículo sin comprobar que estuviera libre. El conductor no observó el cambio de la señal a rojo. No hubo fallecidos ni heridos graves; los daños materiales fueron aproximadamente 200 eFt.",
+ "causa_directa": "El operador del tabulador liberó forzosamente la ruta y accionó el desvío bajo el tranvía sin asegurarse previamente de que estuviera libre. Además, el conductor no percibió el cambio de la indicación del semáforo a rojo.",
+ "causas_sistemicas": "El aparato de señalización está obsoleto y presenta averías técnicas muy frecuentes (74 notificaciones en 6 meses), lo que lleva al personal a gestionar las liberaciones forzosas de forma rutinaria y sin precaución. La elevada intensidad de tráfico en la estación terminal dificulta una gestión atenta y reflexiva de las averías. El operador de la red de vías mantiene en servicio un equipo inadecuado para su función.",
+ "recomendaciones": [
+  "Renovación o sustitución total del aparato de señalización de la estación terminal, o restricciones del tráfico que tengan en cuenta las capacidades limitadas del equipo (destinatario: operador de la red de vías / Budapesti Közlekedési Zrt.)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-30",
+ "titulo_erail": "Train derailment, 30-11-17, Budapest, Közvágóhíd (Hungary)",
+ "ubicacion_erail": "Budapest, Közvágóhíd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4662006,
+ "lng": 19.0773396,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Közvágóhíd",
+ "estacion": "Közvágóhíd"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "de-md-150-storzingen-inzigkofen-24-10-19",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2019/150_Storzingen_-_Inzigkofen_24-10-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-10/004-3323",
+ "titulo": "Automotor IRE 3257 rodó sin conductor 470 m por el túnel de Hönberg entre Storzingen e Inzigkofen (Tübingen–Sigmaringen)",
+ "fecha_suceso": "2019-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Storzingen–Inzigkofen",
+  "provincia": null,
+  "pk": "80,450",
+  "linea": "Tübingen – Sigmaringen (línea 4630)",
+  "texto": "Tramo entre los puntos de explotación Storzingen e Inzigkofen, en el túnel de Hönberg, dirección a Sigmaringen"
+ },
+ "entidades": [
+  "DB ZugBus Regionalverkehr Alb-Bodensee GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 24.10.2019, durante el trayecto del IRE 3257 en tracción doble de Stuttgart a Sigmaringen, se produjo repetidamente una señalización de avería por separación no autorizada del tren debida a un defecto en los contactos del acoplamiento eléctrico del vehículo líder BR 612 020. El maquinista intentó resolver la avería desacoplando indebidamente ambas unidades en vía libre y, al abandonar el vehículo líder para purgar el freno de aire comprimido, no lo aseguró contra movimientos no intencionados. El vehículo rodó cuesta abajo unos 470 m a través del túnel de Hönberg hasta detenerse en el km 80,920. No hubo heridos ni daños graves; el freno de riel magnético impidió que el vehículo alcanzara mayor velocidad.",
+ "causa_directa": "Varios errores de trabajo del maquinista al intentar subsanar una avería del vehículo: desacopló indebidamente las unidades en vía libre y, antes de abandonar el vehículo líder, olvidó asegurar el freno de resorte de acumulación, lo que provocó que el vehículo rodara cuesta abajo.",
+ "causas_sistemicas": "La avería recurrente en el acoplamiento eléctrico del vehículo líder no fue subsanada de forma duradera en una estancia anterior en el taller. Las supervisiones anteriores del ejercicio del servicio del maquinista no incluyeron los puntos de comprobación «aseguramiento del vehículo» y «procedimientos ante averías del vehículo», lo que indica una deficiencia en la supervisión interna de la empresa.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-10-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

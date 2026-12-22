@@ -1,0 +1,43 @@
+{
+ "id": "cz-10327",
+ "pais": "CZ",
+ "erail_id": "CZ-10327",
+ "md_es": "md-es/CZ/2022/CZ-10327 - Final_report_Vlastec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3762/2022/DI",
+ "titulo": "Circulación no autorizada del tren Os 8415 más allá de la señal S1 en la estación de Vlastec, República Checa",
+ "fecha_suceso": "2022-10-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vlastec",
+  "provincia": null,
+  "pk": "44,791",
+  "linea": "vía ferroviaria categoría regional",
+  "texto": "señal de salida S1, pk 44,791"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a.s."
+ ],
+ "resumen": "El 30 de octubre de 2022 a las 20:02 h, el tren regional de pasajeros Os 8415 circuló sin autorización más allá de la señal principal de salida S1 con indicación «Alto» en la estación de Vlastec, adentrándose en la vía establecida para el tren en sentido contrario Os 8416. El suceso se debió a la puesta en marcha del tren sin instrucción del gestor de la infraestructura y al incumplimiento de la señal por parte del maquinista. No hubo daños personales; los daños materiales ascendieron a 6 703 Kč.",
+ "causa_directa": "Puesta en movimiento del tren Os 8415 sin instrucción dada por el gestor de la vía e incumplimiento de la señal «Alto» de la señal de salida S1 de la estación de Vlastec por parte del maquinista de dicho tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Hallazgo complementario: durante la circulación no autorizada no se activaron los avisos VNPN en el monitor del Puesto Unificado de Control en la estación de Záhoří ni la señalización acústica exterior en el sentido hacia Červená nad Vltavou. El transportista ČD decidió incluir la causa en la próxima reunión ampliada de la Dirección Regional de Transporte de Pasajeros Oeste.",
+ "fecha": "2022-10-30",
+ "titulo_erail": "SPAD, 30-10-22, Vlastec station (Czech Republic)",
+ "ubicacion_erail": "Vlastec station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3692222,
+ "lng": 14.2232877,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vlastec",
+ "estacion": "Vlastec"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "cz-6367",
+ "pais": "CZ",
+ "erail_id": "CZ-6367",
+ "md_es": "md-es/CZ/2020/CZ-6367 - 220216_Interim_statement_Poricany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-6367",
+ "titulo": "Colisión del tren regional Os 9318 con un camión en la estación de Poříčany (República Checa)",
+ "fecha_suceso": "2020-11-06",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poříčany",
+  "provincia": null,
+  "pk": "371,968",
+  "linea": null,
+  "texto": "Vía de estación 0, km 371,968, vía ferroviaria categoría nacional"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Úřad pro železniční inspekce / Dopravní inspektorát)"
+ ],
+ "resumen": "El 6 de noviembre de 2020 a las 7:55 h, en la estación ferroviaria de Poříčany, el tren regional de pasajeros Os 9318 colisionó con un camión que invadió la estructura de calibración en la vía de estación 0, km 371,968. La Inspección Ferroviaria checa lleva a cabo la investigación de causas y circunstancias del suceso extraordinario. Se han realizado inspecciones del lugar, análisis del velocímetro registrador de la locomotora, datos del tacógrafo del camión, documentación del gestor de la vía, transportista y Policía, así como la declaración del conductor del camión.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de progreso de investigación; se está preparando un borrador del informe final.",
+ "fecha": "2020-11-06",
+ "titulo_erail": "Trains collision with an obstacle, 06-11-20, Porícany station (Czech Republic)",
+ "ubicacion_erail": "Poříčany station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1111375,
+ "lng": 14.9221488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poříčany",
+ "estacion": "Poříčany"
+}

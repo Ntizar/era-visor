@@ -1,0 +1,53 @@
+{
+ "id": "at-md-kollision-18-10-2006",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2006/Kollision_18.10.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795037 II/BAV/UUB/SCH/2006",
+ "titulo": "Colisión del tren regional 5276 con el contrapeso de una grúa de vía KRC 1200 en Kirchberg in Tirol (Austria)",
+ "fecha_suceso": "2006-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kirchberg in Tirol",
+  "provincia": "Tirol",
+  "pk": "170,975",
+  "linea": "ÖBB línea 10103 Salzburg Hbf–Wörgl",
+  "texto": "Entre la estación Bf Kirchberg in Tirol y el ramal de bifurcación Abzw Kirchberg in Tirol 2, vía 2, curva a izquierda radio 545 m, pendiente 16‰"
+ },
+ "entidades": [
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Infrastruktur Bau AG",
+  "Swietelsky Baugesellschaft mbH"
+ ],
+ "resumen": "El 18 de octubre de 2006 se procedía a la instalación de un puente auxiliar tipo SFH 187 (~60 t) mediante una grúa de vía SKl X 980.009-5 (tipo KRC 1200 UIC) sobre la vía 1 cerrada al tráfico, entre las estaciones Kirchberg in Tirol y Abzw Kirchberg in Tirol 2. Durante el paso del tren regional 5276 por la vía 2 contigua, todos los coches de viajeros y el vehículo tractor situado en cola colisionaron con el borde exterior del contrapeso de la grúa de vía, que había derivado automáticamente hacia el gálibo libre de la vía 2 debido a un fallo del freno del anillo de giro. Se produjeron daños materiales considerables en la composición del tren y en el vehículo tractor; la grúa sufrió daños menores. Ninguna persona resultó herida.",
+ "causa_directa": "Fallo de funcionamiento del freno del anillo de giro debido a un defecto en el relé de control de la placa de circuito impreso, que mantenía el freno permanentemente abierto y provocaba un movimiento automático del contrapeso hacia el gálibo libre de la vía contigua (vía 2). La presión de control y el estado operativo del freno no estaban integrados en la lógica de seguridad del control, por lo que ni el sistema ni el operador podían detectar el fallo.",
+ "causas_sistemicas": "La vía 2 no fue cerrada durante la operación de la grúa pese a que era previsible la restricción del gálibo. Ni en la planificación de la obra ni en la Betra 42672 se adoptaron medidas organizativas para proteger a las personas en los trenes que pasaban junto al lugar de trabajo. No se establecieron medidas para el tráfico durante la operación de una carga excepcional con la grúa. El software del control de la grúa no estaba configurado para registrar la posición angular del contrapeso. No se verificó mediante medición topográfica el respeto del límite del gálibo libre en la vía contigua. Las definiciones de términos de supervisión en las instrucciones internas de ÖBB no estaban armonizadas con los reglamentos legales vigentes.",
+ "recomendaciones": [
+  "(1) Reevaluación de las grúas del tipo KRC 1200 autorizadas en Austria respecto a la funcionalidad de los dispositivos de seguridad; integrar y supervisar desde la lógica de control el estado operativo del freno de giro de la pluma para excluir movimientos automáticos del contrapeso.",
+  "(2) Establecer que las disposiciones de las ÖBB ZOV 7 se apliquen analógicamente tanto al gálibo como a los espacios laterales (2500 mm hacia afuera desde el eje de la vía) en el uso previsto de grúas de vía.",
+  "(3) Suspender el tráfico en las vías adyacentes durante procesos de elevación, descarga o transporte en la pluma de la grúa de vía cuando no se pueda impedir de forma segura la intrusión de la carga elevada en el gálibo de las vías adyacentes.",
+  "(4) Elaborar instrucciones de trabajo para la ejecución de obras de construcción con asignación inequívoca de responsabilidades y competencias.",
+  "(5) Armonizar las definiciones de términos (Supervisor local responsable, Supervisión de seguridad, Supervisión de obra, etc.) en las DV y ayudas de ÖBB con los términos de los reglamentos legales vigentes.",
+  "(6) Realizar verificaciones por muestreo de la ejecución de obras de construcción in situ por parte de la empresa ferroviaria o autoridad supervisora competente.",
+  "Medida inmediata (GZ.BMVIT-795.037/0002/II/BAV/UUB/SCH/2006): Durante los trabajos en la zona de vía con grúas de vía del tipo KIROW KRC 1200, no permitir circulaciones en el radio de giro de la grúa; antes de permitir circulaciones, interrumpir los trabajos con la grúa. Dirigida a: ÖBB-Infrastruktur Betrieb AG, ÖBB-Infrastruktur Bau AG, Swietelsky Baugesellschaft mbH, Bahnbau Wels, Montafonerbahn AG, Wiener Lokalbahn AG, Graz-Köflacherbahn GmbH, Raab-Ödenburg-Ebenfurter Eisenbahn AG, Salzburger Lokalbahn, Steiermärkische Landesbahn, Stern&Hafferl Verkehrs GmbH."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4489297,
+ "lng": 12.3091216,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kirchberg in Tirol",
+ "estacion": "Kirchberg in Tirol"
+}

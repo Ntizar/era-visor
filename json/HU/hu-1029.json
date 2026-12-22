@@ -1,0 +1,43 @@
+{
+ "id": "hu-1029",
+ "pais": "HU",
+ "erail_id": "HU-1029",
+ "md_es": "md-es/HU/2010/2010-482-5-zarojel-15102010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-482-5",
+ "titulo": "Atropello mortal de un conmutador al cruzar vías en la estación de Nyíregyháza durante maniobra",
+ "fecha_suceso": "2010-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Nyíregyháza",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Nyíregyháza, zona del puesto de conmutación I, cruce de vías entre vía de desvío y vía de Szerencs"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 15 de octubre de 2010 en la estación de Nyíregyháza, un conmutador jefe (switchman) regresó a su puesto desde la cabina de la locomotora V63,040 y cruzó la vía por la que se estaba realizando una maniobra de empuje con la locomotora M44,423. Fue atropellado por dicha locomotora y falleció en el lugar. Los participantes en la maniobra no percibieron el accidente debido a la visibilidad limitada desde la cabina de la locomotora M44. El maquinista continuó la maniobra sin detenerse hasta que posteriormente se descubrió el atropello.",
+ "causa_directa": "Factor humano: el conmutador cruzó las vías sin detectar a tiempo la maniobra de empuje que se aproximaba, posiblemente por no haber percibido el ruido de la misma (amplificado por el paso de un tren de viajeros cercano) o por mala estimación de distancia/velocidad. Al reconocer el peligro entre los raíles, sufrió una reacción de bloqueo ante la situación súbita que le impidió reaccionar.",
+ "causas_sistemicas": "La visibilidad desde la cabina de conducción de la locomotora M44 es muy limitada: el morro largo oculta un área significativa (50-150 m) delante del vehículo, lo que impide al maquinista detectar personas u obstáculos en esa zona y reaccionar ante situaciones de peligro.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-10-15",
+ "titulo_erail": "Accident to persons caused by RS in motion, 15/10/2010, Line 100: Nyiregyhaza station (Hungary)",
+ "ubicacion_erail": "Line 100: Nyiregyhaza station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9465412,
+ "lng": 21.7051514,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyíregyháza",
+ "estacion": "Nyíregyháza"
+}

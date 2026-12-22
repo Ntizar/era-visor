@@ -1,0 +1,49 @@
+{
+ "id": "hr-4820",
+ "pais": "HR",
+ "erail_id": "HR-4820",
+ "md_es": "md-es/HR/2015/HR 10.07.2015 KI.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-70",
+ "titulo": "Accidente grave en el paso a nivel de carretera Švogari (Kanfanar), colisión entre tren de mercancías y vehículo pesado, 10.07.2015",
+ "fecha_suceso": "2015-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kanfanar",
+  "provincia": "Croacia",
+  "pk": null,
+  "linea": "R 101 D.g. – Buzet – Pula",
+  "texto": "Paso a nivel a nivel de carretera (ŽCP) Švogari, tramo entre las estaciones de Kanfanar y Sveti Petar u Šumi"
+ },
+ "entidades": [
+  "HŽ (gestor de infraestructura ferroviaria)",
+  "Municipio de Žminj"
+ ],
+ "resumen": "El 10 de julio de 2015 se produjo un accidente grave en el paso a nivel de carretera Švogari, situado en la línea R 101 entre las estaciones de Kanfanar y Sveti Petar u Šumi (Croacia). Un vehículo pesado accedió al paso a nivel no señalizado cuando se aproximaba el tren de mercancías número 4710, produciéndose la colisión. El paso a nivel carecía de señalización de tráfico reglamentaria y el triángulo de visibilidad no cumplía las dimensiones exigidas por la normativa. La investigación identificó deficiencias en múltiples barreras de seguridad, desde la falta de señalización vial hasta la inadecuada visibilidad y la velocidad del tren no ajustada a las condiciones reales del terreno.",
+ "causa_directa": "La entrada de un vehículo pesado en un paso a nivel a nivel de carretera no señalizado cuando se aproximaba al mismo el tren número 4710.",
+ "causas_sistemicas": "Inexistencia de parte de la señalización de tráfico en el PAN; señalización de tráfico engañosa e incompleta hacia el PAN; protección pasiva del PAN inadecuada por triángulo de visibilidad insuficiente; el gestor de la infraestructura viaria no estableció sistema de control del triángulo de visibilidad fuera de la zona ferroviaria; el gestor de la infraestructura no previó medidas para aumentar la seguridad cuando el triángulo de visibilidad no era satisfactorio; vegetación boscosa que amortiguaba la señal sonora de aviso del tren; velocidad prescrita superior a la resultante de las dimensiones reales del triángulo de visibilidad.",
+ "recomendaciones": [
+  "RP 6/16: Al gestor de la infraestructura — establecer en todas las líneas un sistema de control del triángulo de visibilidad conforme al Reglamento sobre la forma de garantizar el tráfico en los pasos a nivel ferroviario-carreteros y los pasos peatonales sobre la línea (NN 111/15).",
+  "RP 7/16: Al gestor de la infraestructura — ajustar la velocidad del tren a la situación real en el terreno (triángulo de visibilidad disponible) en los pasos protegidos con señales de tráfico (PAN de protección pasiva) en los que no se cumple el triángulo de visibilidad.",
+  "RP 8/16: Al gestor de la infraestructura — equipar el PAN Švogari con protección activa.",
+  "RP 9/16: Al Municipio de Žminj — equipar la carretera hacia el PAN Švogari con la señalización de tráfico prescrita.",
+  "RP 10/16: Al Municipio de Žminj — establecer un sistema de control del triángulo de visibilidad y coordinarlo con el Gestor de la Infraestructura, y elaborar un plan de mantenimiento del triángulo de visibilidad bajo su competencia."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2015-07-10",
+ "titulo_erail": "Level crossing event, 10-07-15, Å vogari (Croatia)",
+ "ubicacion_erail": "Å vogari",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.1171648,
+ "lng": 13.8367337,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kanfanar",
+ "estacion": "Kanfanar"
+}

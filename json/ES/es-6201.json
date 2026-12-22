@@ -1,0 +1,44 @@
+{
+ "id": "es-6201",
+ "pais": "ES",
+ "erail_id": "ES-6201",
+ "md_es": "md-es/ES/2020/ES-6201 - 210520-200124-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IF 04/2020",
+ "titulo": "Descarrilamiento del tren Renfe Viajeros 04171 en Bifurcación Cerrato (Palencia) por mal acoplamiento de aguja nº4",
+ "fecha_suceso": "2020-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bifurcación Cerrato",
+  "provincia": "Palencia",
+  "pk": null,
+  "linea": "LAV Madrid - Valladolid – León",
+  "texto": "Desvío nº4, aguja nº4, paso por señal E9 de vía 1, sentido Gijón San Crespo"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "ADIF",
+  "ADIF-Alta Velocidad",
+  "Ineco"
+ ],
+ "resumen": "El 24 de enero de 2020, el desvío nº4 de Bifurcación Cerrato no daba comprobación a posición invertida. Tras la inspección errónea de la brigada de desvíos, que asumió indebidamente que el desvío estaba dispuesto a vía desviada, se emitió un telefonema de entrega de vía con indicación errónea. El RC del CRC autorizó el rebase de la señal E9 al tren 04171 de Renfe Viajeros (procedencia Madrid Chamartín, destino Gijón San Crespo), que descarriló su primer bogie al pasar por la aguja nº4 a las 19:01.",
+ "causa_directa": "Disposición incompleta de la punta de la aguja a posición desviada en la zona del primer motor del cambio, combinada con una inspección errónea del desvío nº4 por parte de la brigada de desvíos que asumió que estaba dispuesto a vía desviada y emitió consecuentemente un telefonema de entrega de vía con indicación errónea.",
+ "causas_sistemicas": "Ausencia de comunicación reglada entre el Oficial 1ª y el PSH; escasa experiencia en materia de desvíos entre los miembros de la brigada; descoordinación entre brigada de desvíos y brigada de señalización; limitaciones para disponer de personal con la experiencia exigida; falta de coordinación entre distintos contratos de mantenimiento en materia correctiva; ausencia de prescripciones contractuales sobre requisitos de seguridad y mecanismos de supervisión; falta de procedimientos específicos en el SGS de ADIF-AV para gestión de anomalías y averías por falta de comprobación de agujas.",
+ "recomendaciones": [
+  "04/2020-1 (Destinatario: AESF, Implementador: ADIF y ADIF-AV): Formalizar protocolos de verificación de agujas que determinen comprobaciones adicionales a las visuales y acústicas para garantizar el acoplamiento y encerrojamiento tras operaciones de reparación y ajuste, antes de permitir la circulación sobre ellas.",
+  "04/2020-2 (Destinatario: AESF, Implementador: ADIF y ADIF-AV): Asegurar la idoneidad de los participantes en los trabajos correctivos de reparación urgente en base a su capacitación, experiencia y, en su caso, habilitación.",
+  "04/2020-3 (Destinatario: AESF, Implementador: ADIF y ADIF-AV): Exigencia en los PPT para la contratación de los servicios de mantenimiento de establecer condiciones y requisitos específicos de seguridad y sus mecanismos de supervisión, así como garantizar la coordinación con otros contratistas y con el resto de la organización de ADIF."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-24",
+ "titulo_erail": "Train derailment, 24-01-20, Cerrato junction (Spain)",
+ "ubicacion_erail": "Cerrato junction",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

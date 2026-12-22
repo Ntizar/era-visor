@@ -1,0 +1,46 @@
+{
+ "id": "pl-md-era0001-16062008",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2008/ERA0001-16062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren regional 65704 en la estación de Białystok (Polonia)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Białystok",
+  "provincia": "Podlaskie",
+  "pk": null,
+  "linea": "linia nr 6 (Białystok–Terespol)",
+  "texto": "Estación Białystok, vías 1-4; tren regional 65704 descarriló entre las vías 3 y 4"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A."
+ ],
+ "resumen": "El 28 de julio de 2019, el tren regional 65704 (composición de dos vehículos SA105+SA105) descarriló al llegar a la estación de Białystok. Los daños se concentraron en los bogies del segundo vehículo, que se separó del primero. El tren circulaba desde Pruzany hacia Białystok con 12 pasajeros y 2 miembros de la tripulación. No hubo heridos. La causa probable fue una vía defectuosa en el cambio de aguja número 16.",
+ "causa_directa": "Defecto de la vía: rotura del riel izquierdo en la sección del cambio de aguja n.º 16 (desgaste por corrosión con pérdida de sección), lo que provocó el descarrilamiento del segundo vehículo de la composición.",
+ "causas_sistemicas": "La inspección visual no permitió detectar el defecto del riel porque estaba oculto por corrosión bajo la placa de huella. Se detectaron deficiencias en los procedimientos de revisión de cambios de aguja y en la evaluación del estado técnico de la vía.",
+ "recomendaciones": [
+  "A PKP PLK S.A.: mejorar los métodos de inspección de cambios de aguja para detectar defectos ocultos por corrosión bajo la placa de huella",
+  "A PKP PLK S.A.: reforzar los procedimientos de mantenimiento y revisión técnica de la vía, especialmente en cambios de aguja",
+  "A PKP PLK S.A.: revisar la frecuencia e intensidad de las inspecciones visuales y técnicas de la infraestructura en la línea n.º 6"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.1336211,
+ "lng": 23.1354375,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Białystok",
+ "estacion": "Białystok"
+}

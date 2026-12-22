@@ -1,0 +1,47 @@
+{
+ "id": "uk-5228",
+ "pais": "GB",
+ "erail_id": "UK-5228",
+ "md_es": "md-es/UK/2016/UK 22.12.2016 R132017_170927_Woodbourn_Road.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2017",
+ "titulo": "Colisión mortal entre un tranvía y un peatón en la parada de Woodbourn Road, Sheffield",
+ "fecha_suceso": "2016-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Woodbourn Road",
+  "provincia": "Sheffield",
+  "pk": null,
+  "linea": "línea «Amarilla» de la red de tranvía de Sheffield (centro de Sheffield–Meadowhall)",
+  "texto": "Paso a nivel peatonal del extremo norte de la parada de tranvía de Woodbourn Road, que cruza ambas vías entre el andén en dirección de entrada y Woodbourn Road; tramo segregado de doble vía, sentido de salida hacia Meadowhall"
+ },
+ "entidades": [
+  "Stagecoach Supertram",
+  "UK Tram Limited",
+  "Office of Rail and Road"
+ ],
+ "resumen": "A las 10:02 del 22 de diciembre de 2016, un peatón que acababa de bajar de un tranvía en dirección de entrada fue arrollado por el tranvía 105, que circulaba en dirección de salida desde el centro de Sheffield hacia Meadowhall, mientras cruzaba el paso peatonal del extremo norte de la parada de Woodbourn Road. Como no había pasajeros esperando ni solicitudes de parada, el tranvía atravesaba la parada sin detenerse a unos 13 mph (21 km/h) y no emitió advertencia acústica. El conductor estaba mirando los espejos en lugar de la vía y no vio al peatón a tiempo; llevaba gafas de sol y el peatón se encontraba en una zona en sombra. El peatón resultó gravemente herido y falleció en el hospital al día siguiente. Stagecoach Supertram no había evaluado el riesgo de los movimientos sin parada desde la implantación del sistema de paradas a petición en torno a 1999.",
+ "causa_directa": "El conductor del tranvía no vio al peatón que cruzaba el paso porque su atención estaba centrada en los espejos del tranvía y no en mirar hacia adelante, por lo que no pudo reaccionar a tiempo para evitar la colisión.",
+ "causas_sistemicas": "Stagecoach Supertram no evaluó el riesgo de que tranvías en servicio circularan sin parar por las paradas cuando introdujo el sistema de paradas a petición hacia 1999, y existían inconsistencias entre la formación y las evaluaciones de los nuevos conductores y las normas operativas sobre los movimientos sin parada. Posibles factores contributivos: uso de gafas de sol que reducían la visibilidad del peatón situado en zona de sombra y posible reducción del nivel de concentración del conductor en esa fase del trayecto; ausencia de advertencia acústica y aparente falta de conciencia del peatón sobre la aproximación del tranvía.",
+ "recomendaciones": [
+  "Stagecoach Supertram: continuar y completar la revisión de los requisitos de las normas operativas frente al material de formación actual para detectar inconsistencias, actualizar ambos documentos de modo que exista un conjunto coherente de requisitos e informar a los conductores de los cambios.",
+  "Operadores de tranvías del Reino Unido, en colaboración con UK Tram Limited: crear un grupo de trabajo sectorial para supervisar el desarrollo y aplicación de tecnología de detección de peatones, con vistas a su instalación en tranvías nuevos y su adaptación a flotas existentes cuando sea viable y fiable."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Acciones ya notificadas por Stagecoach Supertram que evitaron recomendaciones adicionales: exigencia de advertencias audibles en todos los movimientos sin parada, medidas para reducir la distracción por el uso de espejos, actualización de las evaluaciones de riesgos por ruta y por cada cruce peatonal, señalización adicional en el paso y mejora de las auditorías de cruces peatonales. Tres lecciones aprendidas: evaluar y gestionar el riesgo añadido de los movimientos sin parada para los usuarios de los pasos peatonales; usar los espejos solo para tareas esenciales durante dichos movimientos; comprender el efecto de las gafas de sol al pasar de zonas soleadas a zonas en sombra, especialmente en invierno.",
+ "fecha": "2016-12-22",
+ "titulo_erail": "Accident to persons caused by RS in motion, 22-12-16, Woodbourn Road Tram Stop (United Kingdom)",
+ "ubicacion_erail": "Woodbourn Road Tram Stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3888526,
+ "lng": -1.4346076,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Woodbourn Road",
+ "estacion": "Woodbourn Road"
+}

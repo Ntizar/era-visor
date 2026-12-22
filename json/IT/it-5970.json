@@ -1,0 +1,50 @@
+{
+ "id": "it-5970",
+ "pais": "IT",
+ "erail_id": "IT-5970",
+ "md_es": "md-es/IT/2018/IT-5970 - Relazione-finale-incendio-Lomello.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de la locomotora D445.1015 en tren de mercancías 39765 en la localidad de Lomello (tramo Mede–Torreberetti), línea Pavía–Alessandria",
+ "fecha_suceso": "2018-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Lomello",
+  "provincia": null,
+  "pk": null,
+  "linea": "Pavía – Alessandria (Sannazzaro-Alessandria)",
+  "texto": "Tras superar la estación de Mede, cerca de un paso a nivel, en sentido hacia Alessandria"
+ },
+ "entidades": [
+  "Mercitalia Rail S.r.l.",
+  "Rete Ferroviaria Italiana",
+  "Agenzia Nazionale per la Sicurezza delle Ferrovie"
+ ],
+ "resumen": "El 17 de octubre de 2018, el tren de mercancías 39765, operado por Mercitalia Rail con la locomotora diésel D445.1015 y 14 vagones cisterna con propileno, experimentó un incendio en el compartimento del motor tras detectar el personal de conducción una anomalía en el motor durante el trayecto desde Sannazzaro hacia Alessandria. El sistema antincendio a bordo no funcionó debido a defectos en múltiples componentes. El incendio se propagó de forma incontrolable y fue extinguido por los Bomberos cerca de un paso a nivel tras superar la estación de Mede. No hubo daños graves a personas ni al medio ambiente, pero la locomotora sufrió daños importantes.",
+ "causa_directa": "Sobrecalentamiento de la turbina de gases de escape y rotura del acoplamiento de dilatación del conducto de admisión de aire sobrecalentado en el Intercooler, con salida de gases de escape incandescentes, sumado al funcionamiento defectuoso del sistema Antincendio a bordo.",
+ "causas_sistemicas": "Defectos en los equipos técnicos del panel de instrumentos; inadecuación de componentes y materiales del acoplamiento de dilatación; presencia de goma, pintura fundida y residuos de aceite y gasóleo que favorecieron la propagación; controles y mantenimientos realizados de manera no eficaz; no asunción de recomendaciones previas emitidas por Digifema tras un incendio análogo en 2013 y prescripciones de ANSF, lo que permitió la repetición del suceso tres veces en pocos años.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: ANSF): Solicitar a Mercitalia Rail que mantenga las medidas cautelares adoptadas el 19.11.2018 relativas al uso de locomotoras D445 y D345 en trenes con vagones cargados con mercancías RID, hasta determinar acciones mitigadoras de las causas directas identificadas. Valorar extensión a otras empresas ferroviarias y servicios de pasajeros.",
+  "Recomendación 2 (destinatario: ANSF): Garantizar que los Sujetos Responsables del Mantenimiento realicen un control extraordinario de todos los dispositivos de corte de membrana de las válvulas distribuidoras del fluido en las botellas del sistema antincendios de locomotoras D445, verificando calibración y funcionalidad, y establezcan controles periódicos adecuados. Extender verificación análoga a sistemas similares en otras locomotoras.",
+  "Recomendación 3 (destinatario: ANSF): Verificar que Mercitalia Rail tenga actividades eficaces de selección, formación, auditoría e inspección del personal encargado de la conducción de locomotoras y de la verificación de los sistemas antincendios antes de la salida del tren.",
+  "Recomendación 4 (destinatario: ANSF): Impulsar que las empresas ferroviarias valoren el uso de listas de verificación específicas por parte del Agente de Conducción antes de la salida, cuya marca puede ser determinante sobre la posibilidad de uso de la locomotora.",
+  "Recomendación 5 (destinatario: ANSF): Garantizar que los Sujetos Responsables del Mantenimiento aseguren el funcionamiento y la fiabilidad de todas las sondas térmicas que determinan el envío de la señal de alarma antincendios al Agente de Conducción."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-10-17",
+ "titulo_erail": "Fire in RS, 17-10-18, Lomello, line Pavia - Torreberetti (Italy)",
+ "ubicacion_erail": "Lomello, line Pavia - Torreberetti",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.1172768,
+ "lng": 8.7991296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lomello",
+ "estacion": "Lomello"
+}

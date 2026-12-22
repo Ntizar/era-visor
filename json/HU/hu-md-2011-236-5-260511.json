@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2011-236-5-260511",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-236-5-260511.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-236-5",
+ "titulo": "Colisión entre tren regional n.º 2966 y vehículo en paso a nivel AS24 entre Lajosmizse y Kecskemét alsó (Hungría)",
+ "fecha_suceso": "2011-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lajosmizse / Kecskemét alsó",
+  "provincia": null,
+  "pk": "24+35",
+  "linea": "Budapest – Lajosmizse – Kecskemét n.º 142",
+  "texto": "Paso a nivel de carretera n.º AS24 protegido con semáforos y barreras luminosas, pk 24+35, entre las estaciones de Lajosmizse y Kecskemét alsó"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 26 de mayo de 2011 a las 15:56, el tren regional de pasajeros n.º 2966, que circulaba a unos 60 km/h entre los apeaderos de Miklóstelep y Kecskemét alsó, colisionó con un vehículo de motor en el paso a nivel de la carretera AS24 (pk 24+35). El conductor del vehículo atravesó el paso a nivel pese a la señal roja de prohibición de la barrera luminosa. El maquinista detectó el peligro a unos 50 metros del cruce e aplicó el freno de emergencia, pero no pudo evitar la colisión. El conductor del vehículo sufrió lesiones graves; ningún viajero resultó herido.",
+ "causa_directa": "El conductor del vehículo de motor se aproximó al paso a nivel sin la debida precaución y entró en él a pesar de la señal de «Prohibido» del dispositivo de señalización luminosa, invadiendo el perfil de gálibo ferroviario sin poder abandonarlo antes de la llegada del tren.",
+ "causas_sistemicas": "No se garantiza el triángulo de visibilidad reducido desde la dirección de llegada del vehículo hasta la dirección de llegada del tren, debido a la obstrucción causada por el entorno construido.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

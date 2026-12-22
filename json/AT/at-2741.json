@@ -1,0 +1,38 @@
+{
+ "id": "at-2741",
+ "pais": "AT",
+ "erail_id": "AT-2741",
+ "md_es": "md-es/AT/2012/20130816_SUB_SCH_EUB_795.298_2012_21052012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "795.298-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento de una maniobra de clasificación en una estación de Austria el 21 de mayo de 2012",
+ "fecha_suceso": "2012-05-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "IM-Bf",
+  "provincia": null,
+  "pk": "0,370",
+  "linea": null,
+  "texto": "Vía principal 305, paso a nivel en PK 0,370, maniobra de formación por empuje desde vía 207 hacia vía de servicio"
+ },
+ "entidades": [
+  "Bundesanstalt für Verkehr (IM)",
+  "DU"
+ ],
+ "resumen": "Durante una maniobra de formación por empuje en la estación IM-Bf, un tren de mercancías con locomotora BR2070 y ocho vagones descarriló al cruzar el paso a nivel situado en el PK 0,370 de la vía 305. El descarrilamiento fue provocado por un zapato de freno (calzo) atascado entre el carril derecho y el revestimiento de hormigón del paso a nivel, probablemente dejado allí por vehículos de carretera durante obras previas. Tres empleados resultaron heridos graves. Se produjeron daños materiales considerables tanto en infraestructura como en vehículos.",
+ "causa_directa": "Un zapato de freno (Hemmschuh) estaba atascado entre el carril derecho y el revestimiento de hormigón en el paso a nivel del PK 0,370 sobre la vía 305. Los ejes del primer vagón y el eje delantero del segundo vagón pasaron sobre dicho objeto y descarrilaron hacia la derecha en sentido de marcha.",
+ "causas_sistemicas": "La vía principal 305 fue utilizada repetidamente para estacionar vehículos y maquinaria de obra durante los trabajos de construcción BETRA 21177, sin que existiera un protocolo de registro correspondiente para las maniobras de formación, a diferencia de los trayectos de tren. No se pudo determinar quién era responsable de los desplazamientos ni de la seguridad de los vehículos estacionados.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 3,
+ "notas": "El informe no formula recomendaciones de seguridad. Tras el incidente, el paso a nivel en el PK 0,370 fue equipado con una barrera bloqueable en el lado de la carretera.",
+ "fecha": "2012-05-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 21/05/2012, A station in austria (Austria)",
+ "ubicacion_erail": "A station in austria",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10520-thisted-station-personp-k-rsel-d-05-02-2024",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2024/dk-10520 - thisted station personpåkørsel d. 05-02-2024.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-104",
+ "titulo": "Atropello de persona en la Estación de Thisted, Dinamarca, el 05-02-2024",
+ "fecha_suceso": "2024-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Thisted",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 1 de la Estación de Thisted, justo antes del final del andén"
+ },
+ "entidades": [
+  "Banedanmark",
+  "GoCollective"
+ ],
+ "resumen": "Un tren regional (tren 5572) con salida a las 19:35 atropelló a una persona en la vía 1 de la Estación de Thisted. El maquinista observó un breve destello de luz procedente de la vía justo antes del final del andén e inmediatamente oyó un golpe, iniciando la frenada. En el lugar se encontró un teléfono móvil que probablemente emitió el destello de luz. No fue posible determinar los movimientos del fallecido entre las 19:14 y las 19:35 ni por qué se encontraba sobre las vías.",
+ "causa_directa": "Una persona se encontraba sobre las vías en la Estación de Thisted y fue atropellada por el tren 5572. Se valoró que, con alta probabilidad, el fallecido se encontraba bajo los efectos del alcohol en el momento del accidente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al considerar que no conducirían a recomendaciones de seguridad preventivas ni pondrían de manifiesto circunstancias de relevancia significativa para la seguridad ferroviaria (§83 de la Ley Ferroviaria).",
+ "fecha": "2024-02-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.952519,
+ "lng": 8.6877636,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Thisted",
+ "estacion": "Thisted"
+}

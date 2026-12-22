@@ -1,0 +1,45 @@
+{
+ "id": "fr-10271",
+ "pais": "FR",
+ "erail_id": "FR-10271",
+ "md_es": "md-es/FR/2022/FR-10271- Interim Statement_St-Chamond_note-etape.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Caída de un camión de volteo sobre las vías férreas en Saint-Chamond (Loire)",
+ "fecha_suceso": "2022-06-02",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Saint-Chamond",
+  "provincia": "Loire",
+  "pk": null,
+  "linea": null,
+  "texto": "Bulevar de Fonsala, paso a nivel con obra de cruce de las vías férreas"
+ },
+ "entidades": [
+  "SNCF",
+  "BEA-TT"
+ ],
+ "resumen": "El 2 de junio de 2022, un camión de volteo cayó desde el bulevar de Fonsala (más de 9 metros) sobre las vías de la SNCF en Saint-Chamond, tras salir de su vía de circulación justo antes del paso a nivel. La caída arrancó los catenarias, provocando un fallo en el suministro eléctrico de 1500 V CC para los trenes en las dos vías. Ningún tren circulaba en las inmediaciones en el momento del accidente. El conductor resultó levemente herido y pudo extraerse por sí mismo.",
+ "causa_directa": "El camión entró en la curva con una velocidad superior a la autorizada en aglomeración, lo que provocó que saliera de su trayectoria y cayera sobre las vías férreas.",
+ "causas_sistemicas": "La obra de cruce solo está equipada con guardarruedas en un lado, sin dispositivos equivalentes a ambos lados, lo que constituye una falencia de seguridad y un factor contribuyente. Otros accidentes de misma naturaleza ponen de manifiesto fragilidades de seguridad en las obras existentes de cruce de vías férreas frente a caídas de vehículos rodados.",
+ "recomendaciones": [
+  "El BEA-TT ha decidido realizar un estudio de los sistemas de protección de las obras existentes en un subconjunto de la red ferroviaria nacional frente a caídas de vehículos rodados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe interino basado en elementos parciales. El informe final se publicará antes del final de 2023, incluyendo resultados del estudio sobre protección de obras de cruce.",
+ "fecha": "2022-06-02",
+ "titulo_erail": "Trains collision near miss, 2/6/2022, Saint-Chamond",
+ "ubicacion_erail": "Saint-Chamond",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4723695,
+ "lng": 4.5170182,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saint-Chamond",
+ "estacion": "Saint-Chamond"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "de-2014",
+ "pais": "DE",
+ "erail_id": "DE-2014",
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_14022013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-02/075-3323",
+ "titulo": "Descarrilamiento de vagón de transporte de automóviles del tren de mercancías DGS 90156 entre Vahr y Bremen Hbf",
+ "fecha_suceso": "2013-02-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vahr (Abzw)",
+  "provincia": null,
+  "pk": "2,55",
+  "linea": "1401",
+  "texto": "Entre el punto de desvío (Abzw) Vahr y Bremen Hbf, aproximadamente en el kilómetro de vía 2,55"
+ },
+ "entidades": [
+  "BLP Wiebe Logistik GmbH",
+  "DB Netz AG",
+  "DB Fahrzeuginstandhaltung GmbH"
+ ],
+ "resumen": "El 14 de febrero de 2013, durante el trayecto entre el punto de desvío Vahr y Bremen Hbf, se descarriló un vagón vacío de transporte de automóviles de doble piso (Hccrrs) situado en la posición 16 del tren de mercancías DGS 90156 de BLP Wiebe Logistik GmbH. El descarrilamiento provocó daños graves en la superestructura, la tecnología de mando y seguridad y la catenaria en una longitud de aproximadamente 2.000 metros, con un importe total estimado de 4.253.000 €. La explotación en la estación de Bremen Hbf se vio dificultada durante varios días. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Un freno de estacionamiento aplicado en la unidad de vagones trasera del vagón Hccrrs provocó el bloqueo de los ejes rodantes tres y cuatro, generando fuertes desgaste y acumulaciones de material en las superficies de rodadura que impidieron el rodaje rectilíneo, causando el descarrilamiento hacia la derecha.",
+ "causas_sistemicas": "No se pudo determinar por qué ni por quién se había aplicado el freno de estacionamiento antes de la puesta en marcha del tren.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-02-14",
+ "titulo_erail": "Train derailment, 14/02/2013, Bremen-Vahr - Bremen Hbf (Germany)",
+ "ubicacion_erail": "Bremen-Vahr - Bremen Hbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

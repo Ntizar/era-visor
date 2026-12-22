@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-25-11-2017-zz-t-inec",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 25.11.2017 ZZ TÅ™inec.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4307/2017/DI",
+ "titulo": "Carrera no controlada de 9 vehículos ferroviarios con colisión y descarrilamiento de 2 en Vlečka Třineckých železáren a.s., Třinec",
+ "fecha_suceso": "2017-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Třinec",
+  "provincia": null,
+  "pk": null,
+  "linea": "Vlečka Třineckých železáren a.s., Třinec",
+  "texto": "Vía n.º 1508, ámbito de tráfico St. 15 de la estación principal n.º 15 (carrilera de la estación de clasificación), entre el desvío n.º 156 y el límite de balizamiento tras el desvío n.º 156, cabecera de Český Těšín"
+ },
+ "entidades": [
+  "TŘINECKÉ ŽELEZÁRNY, a. s."
+ ],
+ "resumen": "El 25 de noviembre de 2017, un grupo de 9 vehículos ferroviarios vacíos estacionados en la vía n.º 1508 del ramal Vlečka Třineckých železáren a.s. se puso en movimiento espontáneamente por la pendiente de la vía (4‰) al no haber sido correctamente inmovilizados. El grupo chocó contra los vehículos de una maniobra remolcada (PČ 13) que transitaba por la misma zona, descarrilando 2 de los 9 vehículos y dañando un total de 9 vehículos. No hubo víctimas ni intervención de los servicios de emergencia.",
+ "causa_directa": "Puesta en movimiento espontánea de un grupo de 9 vehículos ferroviarios en la dirección de la pendiente de la vía, debido a la falta de aseguramiento adecuado mediante freno de mano insuficientemente apretado y ausencia de topes dobles colocados.",
+ "causas_sistemicas": "El jefe de maniobras PČ 03 no ensured el grupo de 9 TDV conforme a los procedimientos tecnológicos uniformes: apretó el freno de mano solo parcialmente (no en los 4 patines de freno accesibles) y no colocó tope doble delante de las ruedas del primer eje del TDV extremo desde la cabecera de Český Těšín.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6873991,
+ "lng": 18.6617328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Třinec",
+ "estacion": "Třinec"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-c4-04r-110504",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2004/C4-04R-110504.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 4/2004 R",
+ "titulo": "Descarrilamiento de vagones del tren de mercancías T 2211A en la playa de vías de Pieksämäki (Finlandia)",
+ "fecha_suceso": "2004-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pieksämäki",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kouvola–Pieksämäki",
+  "texto": "Vía 808 de la playa de vías de Pieksämäki, en una curva"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Vía"
+ ],
+ "resumen": "El 11 de mayo de 2004 a las 12:57, el quinto y sexto vagón del tren de mercancías T 2211A, que viajaba desde Kouvola hacia Pieksämäki, descarrilaron en la vía 808 de la playa de vías de Pieksämäki. Los bogies del sexto vagón sufrieron daños graves y la vía resultó dañada en un tramo de unos 80 metros. La causa fue el mal estado de la vía, con durmientes de madera deteriorados y desviaciones laterales en las juntas de los raíles. El transporte de raíles por los tres primeros vagones del tren contribuyó al descarrilamiento al provocar torsiones en el riel exterior de la curva.",
+ "causa_directa": "Mal estado de la vía: durmientes de madera deteriorados y rebordes laterales formados en las juntas de los raíles. El transporte de raíles en los tres primeros vagones contribuyó al accidente al provocar torsiones en el carril exterior de la curva y empeorar el estado de la vía durante su paso.",
+ "causas_sistemicas": "Los trabajos de sustitución de durmientes realizados en 2003 no incluyeron la zona de la curva donde ocurrió el accidente, dejando pendiente dicha renovación para el verano de 2004 sin ejecutarla. La ruta propuesta por el operador de conmutación priorizó no interrumpir los trabajos de soldadura en lugar de considerar las condiciones de la vía y el tipo de carga del tren.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2004-05-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.301252,
+ "lng": 27.1675271,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pieksämäki",
+ "estacion": "Pieksämäki"
+}

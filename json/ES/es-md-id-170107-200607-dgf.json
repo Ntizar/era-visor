@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-170107-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-170107-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2007",
+ "titulo": "Arrollamiento de un peatón en el paso entarimado para carretillas de la estación de Sigüenza (Guadalajara)",
+ "fecha_suceso": "2007-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sigüenza",
+  "provincia": "Guadalajara",
+  "pk": "139,840",
+  "linea": "Madrid-Barcelona",
+  "texto": "Paso entarimado para carretillas al final del andén de vía I de la estación de Sigüenza"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 17 de enero de 2007 a las 11:02, un varón de 88 años fue arrollado y falleció al intentar cruzar las vías por el paso entarimado para carretillas en la estación de Sigüenza. El tren de mercancías nº 54615 de Renfe Operadora, remolcado por la locomotora 269.106 con origen en Bilbao y destino Azuqueca, circulaba a 101 km/h cuando impactó contra la víctima. Las condiciones meteorológicas eran de niebla intensa, lo que redujo significativamente la visibilidad. El maquinista utilizó el silbato y aplicó el freno de emergencia, pero no pudo evitar el atropello.",
+ "causa_directa": "Invasión indebida de las vías por la víctima, quien transitaba indebidamente por las instalaciones de la estación y cruzó las vías en el momento del paso del tren.",
+ "causas_sistemicas": "La avanzada edad y movilidad reducida de la víctima dificultaron que pudiera salir de la trayectoria del tren a tiempo, circunstancia acentuada por la densa niebla. Los avisos acústicos del apeadero no son perceptibles desde el paso entarimado. No existe paso a distinto nivel para el cruce de vías.",
+ "recomendaciones": [
+  "Suprimir los dos pasos entre andenes existentes en el apeadero de Sigüenza situados a 48 metros del eje de la estación de viajeros respectivamente.",
+  "Dotar al paso entre andenes situado en el eje de la estación de una señalización luminosa y acústica, similar a la de los pasos a nivel peatonales, que indique la presencia de circulaciones por el apeadero."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-01-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

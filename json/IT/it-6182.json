@@ -1,0 +1,44 @@
+{
+ "id": "it-6182",
+ "pais": "IT",
+ "erail_id": "IT-6182",
+ "md_es": "md-es/IT/2020/IT-6182 - RELAZIONE INDAGINE SVIO PM LIVRAGA_2022-01-28_Finale_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-6182",
+ "titulo": "Descarrilamiento del tren de pasajeros 9595 de Trenitalia en la línea AV/AC Milán–Bolonia, junto al PM Livraga (06/02/2020)",
+ "fecha_suceso": "2020-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "AV/AC Milano – Bologna",
+  "texto": "Junto al PM (Punto di Mutua) Livraga"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI"
+ ],
+ "resumen": "El 6 de febrero de 2020 el tren de pasajeros regional 9595 operado por Trenitalia descarriló en la línea de alta velocidad y alta capacidad Milán–Bolonia, junto al Punto di Mutua (PM) de Livraga. El suceso se produjo tras trabajos de mantenimiento sobre una aguja de desvío con actuadores oleohidráulicos Alstom, donde la verificación de concordancia entre la configuración física de la aguja y la comandada desde el ACC no se realizó correctamente. La investigación identificó causas directas e indirectas relacionadas con fallos en los procedimientos de verificación post-mantenimiento y en el control de calidad de los actuadores.",
+ "causa_directa": "La aguja no estaba correctamente posicionada tras los trabajos de mantenimiento, debido a que la verificación de concordancia entre la configuración física de la aguja y la comandada remotamente no se ejecutó de forma adecuada, permitiendo la entrada del tren en posición incorrecta.",
+ "causas_sistemicas": "Deficiencias en el Plan de Control de Calidad de los actuadores oleohidráulicos (inspección visual insuficiente, falta de prueba funcional de conexión entrada-salida); ausencia de documentación y formación que exigiera explícitamente la verificación de concordancia post-mantenimiento; procedimientos internos inadecuados para la inmovilización de agujas durante el mantenimiento; falta de un circuito de control capaz de señalar la posición real de cada actuador de la aguja hidráulica.",
+ "recomendaciones": [
+  "Recomendación 1 – A la ANSF: solicitar a los gestores de infraestructura la revisión del Plan de Control de Calidad de los actuadores de agujas hidráulicas, introduciendo pruebas funcionales de conexión entrada-salida en lugar de simple inspección visual de cableados.",
+  "Recomendación 2 – A la ANSF: solicitar a los gestores de infraestructura que adapten la documentación y formación para que toda actividad de mantenimiento sobre agujas concluya siempre con una verificación de concordancia entre la configuración física y la comandada, documentada visualmente.",
+  "Recomendación 3 – A la ANSF: solicitar a los gestores de infraestructura que, ante comportamientos anómalos de dispositivos tras mantenimiento, la puesta en servicio se realice adoptando siempre la medida más restrictiva para la seguridad (principio de precaución).",
+  "Recomendación 4 – A la ANSF: solicitar a los gestores de infraestructura la reorganización de los procedimientos internos para el uso de dispositivos de inmovilización de agujas por parte del personal de mantenimiento.",
+  "Recomendación 5 – A la ANSF: solicitar a los gestores de infraestructura el diseño e implementación de agujas hidráulicas con circuito de control capaz de señalar la posición de cada actuador, y la adaptación de la lógica del ACC para gestionar adecuadamente las magnitudes de control."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-02-06",
+ "titulo_erail": "Train derailment, 06-02-20, Livraga, line high speed Milano - Bologna (Italy)",
+ "ubicacion_erail": "Livraga, line high speed Milano - Bologna",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "bg-10063",
+ "pais": "BG",
+ "erail_id": "BG-10063",
+ "md_es": "md-es/BG/2020/BG-10063-FINAL REPORT N. Z. _80561- ENG ERA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías n.º 80561 en los aparatos de entrada de la estación de Nova Zagora",
+ "fecha_suceso": "2020-05-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nova Zagora",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aparatos de entrada de la estación de Nova Zagora, cambio de vía n.º 20, cuarta vía principal"
+ },
+ "entidades": [
+  "NRIC (Compañía Nacional de Infraestructura Ferroviaria)",
+  "DB Cargo Bulgaria EOOD"
+ ],
+ "resumen": "El tren de mercancías directo n.º 80561, con 25 vagones cargados de pirita de cobre y un peso bruto de 2148 toneladas, entró en los aparatos de entrada de la estación de Nova Zagora a 67,7 km/h. La locomotora y los cinco primeros vagones pasaron correctamente por el cambio de vía n.º 20, pero al pasar el sexto vagón se produjo una inversión espontánea del cambio desde la posición recta hacia la desviada, descarrilando 10 vagones (del 6.º al 15.º). El tren se detuvo en la estación y la circulación quedó interrumpida entre las 03:20 y las 08:10 h. Se causaron daños en la vía, cambios de vía, equipos de seguridad, catenaria y en los 10 vagones descarrilados.",
+ "causa_directa": "Un brazo oscilante de resorte mal regulado y mantenido montado en el cambio de vía n.º 20 estaba en posición de equilibrio (intermedia), lo que permitió vibraciones descontroladas y desplazamientos de las lenguetas al pasar el sexto vagón, provocando la inversión espontánea del cambio y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "El brazo oscilante de resorte no había sido ajustado correctamente ni inspeccionado periódicamente desde su puesta en servicio. Los pernos de soporte y las bielas de conexión estaban mal calibrados. El personal de NRIC no estaba formado para mantener este tipo de dispositivos auxiliares de inversión y de resorte, sin protocolos de formación establecidos. Existía una dispersión en el mantenimiento de los desvíos UIC60 entre divisiones (Señalización y Telecomunicaciones mantenía el EPM, mientras Vía e Instalaciones mantenía el brazo oscilante y el dispositivo Spherolock). No se habían notificado ni analizado las indicaciones previas de corte del desvío n.º 20 registradas durante el mes anterior al accidente.",
+ "recomendaciones": [
+  "Recomendación 1: Realizar una reunión informativa extraordinaria del personal relacionado con la seguridad del transporte en DB Cargo Bulgaria EOOD y NRIC para conocer el contenido del informe final.",
+  "Recomendación 2: NRIC debe reequipar las básculas de plataforma en los puntos operativos de carga de vagones para una medición precisa y exacta de los vagones cargados tanto por ejes como por ruedas.",
+  "Recomendación 3: NRIC, junto con Voestalpine Railway Systems Bulgaria OOD, debe modificar y completar el Manual de instalación, operación y mantenimiento de un brazo oscilante de resorte con dos brazos, especificando los datos paramétricos para reparación y mantenimiento conforme a las normas para la operación segura de los desvíos.",
+  "Recomendación 4: NRIC debe asignar a las Unidades de Material de vía y equipo ferroviario y de Señalización y telecomunicaciones que las operaciones de reparación y mantenimiento de la parte eléctrica y mecánica de los desvíos UIC 60 se realicen conjuntamente según sus competencias.",
+  "Recomendación 5: NRIC debe confiar el mantenimiento de determinadas estaciones equipadas con desvíos UIC 60 a Voestalpine Railway Systems Bulgaria OOD, responsable de su mantenimiento y estado técnico conforme a las normas para la operación segura.",
+  "Recomendación 6: NRIC debe actualizar la Instrucción para el trabajo con el sistema de control del material rodante en el tramo Sofía - Plovdiv en la parte relativa a la velocidad mínima para medir y registrar los parámetros del material rodante, con el fin de registrar los datos de forma precisa y completa.",
+  "Recomendación 7: DB Cargo Bulgaria EOOD debe impartir formación al personal de locomotoras en una institución acreditada para adquirir la cualificación profesional para las respectivas series de locomotoras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-05-15",
+ "titulo_erail": "Train derailment, 15-05-2020, entrance switches of Nova Zagora station, Bulgaria",
+ "ubicacion_erail": "Entrance switches of Nova Zagora station",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

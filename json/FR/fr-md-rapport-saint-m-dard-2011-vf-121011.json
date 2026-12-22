@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-rapport-saint-m-dard-2011-vf-121011",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2011/Rapport_Saint-Médard_2011_VF-121011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-011",
+ "titulo": "Colisión entre un TER y un conjunto rodante en el paso a nivel n.º 11 de Saint-Médard-sur-Ille (35)",
+ "fecha_suceso": "2011-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ille-et-Vilaine",
+  "pk": null,
+  "linea": "Rennes–Saint-Malo",
+  "texto": "Paso a nivel n.º 11 de Saint-Médard-sur-Ille (35), carretera departamental RD 106"
+ },
+ "entidades": [
+  "Réseau Ferré de France"
+ ],
+ "resumen": "El 12 de octubre de 2011, un tren exprés regional (TER) colisionó con un conjunto rodante pesado que había detenido indebidamente en el paso a nivel n.º 11 de Saint-Médard-sur-Ille. El conductor del camión no percibió las luces rojas intermitentes durante unos diez segundos antes de adentrarse en la plataforma ferroviaria, frenando al ver bajar una semibarrera. Tras detenerse, intentó maniobra marcha atrás para despejar la vía pero sin éxito, siendo embestido por el tren. Este paso a nivel ya había sido objeto de un accidente similar en 2007 y las medidas de mejora identificadas entonces no se habían implementado.",
+ "causa_directa": "La detención del conjunto rodante en el paso a nivel mientras las semibarreras se estaban bajando, seguida de una ausencia de reanudación inmediata en marcha adelante, debida a una reacción inadecuada del conductor que no percibió las luces rojas intermitentes.",
+ "causas_sistemicas": "Las características geométricas del paso a nivel y sus alrededores viales inmediatos pudieron crear una impresión de atasco y contribuir a la vacilación del conductor. Las condiciones de clasificación de pasos a nivel como preocupantes y la programación posterior de obras de mejora no permitieron tratar este cruce con la prioridad que merecía, pese a que sus dificultades habían sido identificadas desde el accidente de 2007.",
+ "recomendaciones": [
+  "R1 (Réseau Ferré de France, Departamento de Ille-et-Vilaine, Comuna de Saint-Médard-sur-Ille, Prefectura de Ille-et-Vilaine): Completar en los plazos más rápidos la aplicación de las medidas de seguridad del paso a nivel n.º 11 anunciadas en noviembre de 2011, en particular la instalación de radares que permitan detectar los pasos indebidos con luces R24 intermitentes en rojo y el alejamiento del paso a nivel del enlace de la vía comunal n.º 10 con la RD 106.",
+  "R2 (Dirección General de Infraestructuras, Transportes y Mar – DGITM): Realizar una evaluación de las condiciones de aplicación de la política de mejora de la seguridad de los pasos a nivel, abarcando criterios de clasificación de pasos a nivel preocupantes, vinculación con diagnósticos de seguridad, procedimientos derivados de la inscripción en dicha lista, dirección y seguimiento de la política, y el papel de la instancia nacional de coordinación. Poner en marcha los ajustes que se deriven de esta evaluación.",
+  "Llamamiento a formadores de conductores profesionales de carretera y autoridades públicas: sensibilizar sobre la brevedad de los ciclos de funcionamiento de los pasos a nivel y sobre la posibilidad de romper sus barreras si se encuentran atrapados en la plataforma ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "at-2406",
+ "pais": "AT",
+ "erail_id": "AT-2406",
+ "md_es": "md-es/AT/2013/20140728_SUB_SCH_EUB_1.2 19.06.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.343-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión del tren Z 2703 con un grupo de personas entre las estaciones de Bierbaum y Fürstenfeld (Austria)",
+ "fecha_suceso": "2013-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "24,020",
+  "linea": "16701",
+  "texto": "Entre la estación de Bierbaum y la estación de Fürstenfeld, en el km 24,020 de la EK, zona de peligro de vía"
+ },
+ "entidades": [
+  "ÖBB",
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "El 19 de junio de 2013, el tren Z 2703 colisionó con un grupo de cuatro personas que se encontraban en la zona de peligro de la vía entre las estaciones de Bierbaum y Fürstenfeld. Las personas afectadas eran dos puestos de protección, un supervisor técnico de cables y el capataz de la empresa constructora contratada, que realizaban obras de instalación de señalización luminosa. La causa fue una comunicación insuficiente dentro de la obra, lo que provocó que los trabajadores no se encontraran en los lugares establecidos para la correcta ejecución de las medidas de protección. A pesar de una frenada rápida desde 76 km/h, la colisión no pudo evitarse.",
+ "causa_directa": "Comunicación insuficiente dentro de la obra de vía, en relación con la permanencia de un grupo de personas en la zona de peligro de una vía sin las medidas de protección correspondientes.",
+ "causas_sistemicas": "Las disposiciones sobre medidas de protección no se coordinaban adecuadamente con el tipo de actividades a realizar. La jerarquía de medidas de protección no se respetaba debidamente. Los documentos operativos necesarios para la preparación y ejecución de obras presentaban complejidad y falta de armonización. Las funciones adicionales no previstas legalmente podían producir efectos contrarios a la seguridad.",
+ "recomendaciones": [
+  "A-2014/018: Garantizar que el establecimiento de medidas de protección para la seguridad de las personas que trabajan en la zona de peligro de las vías se coordine con el tipo de actividades a realizar.",
+  "A-2014/019: Garantizar que en todos los dispositivos técnicos utilizados para la comunicación operativa se realicen grabaciones de voz y se revisen periódicamente.",
+  "A-2014/020: La empresa ferroviaria debe garantizar mediante disposiciones vinculantes y supervisión exhaustiva que las medidas de protección para obras en la zona de peligro se establezcan y apliquen conforme a las disposiciones legales, respetando la jerarquía clara de medidas de protección.",
+  "A-2014/021: La empresa ferroviaria debe simplificar y unificar los documentos necesarios para la preparación y ejecución de obras de construcción para evitar errores de planificación y aplicación.",
+  "A-2014/022: La empresa ferroviaria debe simplificar y unificar las funciones y tareas necesarias en la ejecución de obras en la zona de peligro de las vías, garantizando que todas las funciones exigidas por las disposiciones legales estén efectivamente cubiertas.",
+  "A-2014/023: La empresa ferroviaria debe adoptar medidas organizativas para que las medidas necesarias se establezcan de forma clara y se cumplan exhaustivamente antes del inicio de las obras de construcción.",
+  "A-2014/024: La empresa ferroviaria debe adoptar medidas organizativas para que las obras de construcción solo se inicien cuando todas las medidas de preparación necesarias estén concluidas de forma fiable.",
+  "A-2014/025: Medidas estructurales más amplias en materia de seguridad en obras situadas en el entorno de las vías: revisión de disposiciones existentes, reconsideración de la dotación de funciones de coordinación y reducción de interfaces."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2013-06-19",
+ "titulo_erail": "Accident to persons caused by RS in motion, 19/06/2013, Kollission eines Personenzuges mit einer Personengruppe auf der freien Strecke zwischen zwei BH in Österrreich (Austria)",
+ "ubicacion_erail": "Kollission eines Personenzuges mit einer Personengruppe auf der freien Strecke zwischen zwei BH in Österrreich",
+ "n_recomendaciones_erail": 16,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "gb-md-20061220-r262006-sudbury-270106",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/20061220_R262006_Sudbury_270106.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "26/2006",
+ "titulo": "Colisión entre tren y topes de andén en la Estación de Sudbury, 27 de enero de 2006",
+ "fecha_suceso": "2006-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sudbury",
+  "provincia": null,
+  "pk": null,
+  "linea": "Marks Tey–Sudbury",
+  "texto": "Estación de Sudbury, vía única terminal sin aguja ni señalización tradicional, topes de andén al final del andén"
+ },
+ "entidades": [
+  "one",
+  "Network Rail"
+ ],
+ "resumen": "El 27 de enero de 2006 a las 18:27, un tren de pasajeros diésel (unidad 156422) operado por «one» impactó contra los topes de andén de la Estación de Sudbury a unos 10 km/h. A bordo había unos 100 pasajeros; varios sufrieron heridas leves por caídas debidas a la rápida desaceleración, y uno sospecha de costillas fracturadas. La causa inmediata fue la aplicación tardía e inadecuada de los frenos durante la aproximación final al andén, atribuida a un error de juicio del maquinista. Los topes eran de diseño tradicional sin mecanismo de retardo ni absorción de energía.",
+ "causa_directa": "La aplicación tardía de los frenos durante la aproximación final por la vía de andén, causada probablemente por un error de juicio del conductor.",
+ "causas_sistemicas": "Aparte del error humano no se encontraron factores causales identificables. El diseño del tope (sin amortiguación ni retardo controlado) y el número de pasajeros de pie afectaron a la gravedad de las consecuencias.",
+ "recomendaciones": [
+  "«one» debería proporcionar una orientación clara a la tripulación del tren sobre el orden ideal para atender las diversas tareas tras un accidente (Recomendación 1).",
+  "Network Rail debería llevar a cabo una revisión con análisis de coste-beneficio sobre la viabilidad de instalar topes absorbentes de energía en andenes terminales, proporcionar copia de la revisión a la autoridad de seguridad y desarrollar un programa de instalación donde sea razonablemente práctico (Recomendación 2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-01-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.0362647,
+ "lng": 0.7355732,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sudbury",
+ "estacion": "Sudbury"
+}

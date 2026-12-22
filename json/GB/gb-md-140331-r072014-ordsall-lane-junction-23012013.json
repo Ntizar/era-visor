@@ -1,0 +1,43 @@
+{
+ "id": "gb-md-140331-r072014-ordsall-lane-junction-23012013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/140331_R072014_Ordsall_Lane_Junction_23012013.md",
+ "modelo": "qwen4-max",
+ "expediente": "07/2014",
+ "titulo": "Descarrilamiento e incendio de una locomotora clase 47 en la bifurcación de Ordsall Lane, Salford",
+ "fecha_suceso": "2013-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Salford (Gran Manchester)",
+  "pk": null,
+  "linea": "Down Bolton (Manchester Piccadilly–Castlefield–Bolton)",
+  "texto": "Curva de radio pequeño (radio mínimo 178 m) al aproximarse a la bifurcación de Ordsall Lane, cerca del hito kilométrico 190¼ millas desde London Euston, justo después del puente 130B, línea Down Bolton; velocidad permitida 30 mph (48 km/h)"
+ },
+ "entidades": [
+  "Network Rail",
+  "West Coast Railway Company Limited",
+  "Siemens"
+ ],
+ "resumen": "A las 14:34 del 23 de enero de 2013 la locomotora diésel 47500, remolcada en la cola del tren vacío 5Z47 entre el depósito de Ardwick (Manchester) y Carnforth Steamtown, descarriló hacia el exterior de una curva de radio pequeño al aproximarse a la bifurcación de Ordsall Lane, en Salford. Las fuerzas laterales en la interfaz rueda-vía hicieron que la rueda delantera derecha trepara sobre el raíl; no había raíl de guarda (contrarriel) en la curva pese a estar exigido por las normas. El tren circuló descarrilado unos 70 metros antes de detenerse, con daños importantes en la vía y en la locomotora, que además se incendió. No hubo heridos, pero existía riesgo de consecuencias graves si un tren de pasajeros hubiera circulado por la línea Up Bolton adyacente invadida.",
+ "causa_directa": "Las fuerzas laterales en la interfaz rueda-vía al recorrer la curva fueron suficientes para que la rueda delantera derecha trepara sobre el raíl; la ausencia del raíl de guarda exigido por las normas permitió el desplazamiento lateral de las ruedas y el descarrilamiento.",
+ "causas_sistemicas": "Concurrencia de varios factores sin incumplimiento individual de normas: cara interior del raíl exterior seca y limpia con alta fricción tras la modificación reciente de los arreglos de lubricación; reperfilado reciente de las ruedas que eliminó lubricantes y contaminantes y dejó un ángulo de contacto de pestaña bajo; ancho de vía mayor de lo normal en la curva. El enfoque de gestión del riesgo se basa en normas separadas de vehículo y vía que no exigen considerar la peor combinación posible de condiciones, dejando un riesgo residual que tradicionalmente mitigaban los contrarrieles y los lubricadores de riel; los cambios en su provisión o gestión pueden reducir el nivel de seguridad.",
+ "recomendaciones": [
+  "A Network Rail: identificar todas las curvas que incumplen GC/RT5021 y NR/L2/TRK/2102 respecto a la necesidad de contrarriel y mitigar el riesgo de salida de vía (instalando contrarriel y/o gestionando la lubricación del riel a un nivel de disponibilidad adecuado), revisando si es necesario la información de curvatura registrada por el tren de medición de geometría de vía.",
+  "A Network Rail: revisar la gestión de los cambios que puedan afectar a la fricción en curvas de pequeño radio para detectar aumentos de fricción derivados de alteraciones de infraestructura o de gestión, y reducir el riesgo asociado lo razonablemente practicable mediante mejoras en los equipos/procesos de lubricación y/o la instalación de contrarrieles.",
+  "A Network Rail: desarrollar e implementar criterios para evaluar formalmente cuándo es necesario adaptar los activos de vía existentes a las normas de diseño actuales durante renovaciones o mantenimiento mayor, y un proceso para registrar los resultados de dichas evaluaciones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB decidió no profundizar en la rugosidad superficial de las ruedas tras el reperfilado, ligeramente fuera de especificación, por ser un incumplimiento marginal y existir evidencia contradictoria sobre su efecto en la fricción. La zona se verá afectada por el proyecto Northern Hub y la nueva conexión Ordsall Chord.",
+ "fecha": "2013-01-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

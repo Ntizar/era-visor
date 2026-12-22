@@ -1,0 +1,49 @@
+{
+ "id": "cz-0814",
+ "pais": "CZ",
+ "erail_id": "CZ-0814",
+ "md_es": "md-es/CZ/2013/ZZ_Kolin_22012013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-215/2013/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 8663 más allá de la señal principal (de salida) S1a en la estación de Kolín",
+ "fecha_suceso": "2013-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "344,760",
+  "linea": null,
+  "texto": "Vía nacional, estación ferroviaria de Kolín, vía de estación 1a, pk 344,760, señal principal (de salida) S1a"
+ },
+ "entidades": [
+  "Administración de la Vía Ferroviaria de Transporte (SŽDC)",
+  "Ferrocarriles Checos (České dráhy, a. s.)"
+ ],
+ "resumen": "El tren regional Os 8663 superó la señal principal de salida S1a con indicación «Alto» en la estación de Kolín, el 22 de enero de 2013 a las 17:53 h. El maquinista no respetó la indicación preanunciada en el repetidor de señal del dispositivo automático de seguridad del tren (HDV). El tren se detuvo a distancia suficiente para evitar una colisión con el tren de larga distancia IC 1015. No hubo heridos ni daños materiales.",
+ "causa_directa": "No detención del tren Os 8663 ante la indicación «Alto» de la señal principal (de salida) S1a de la estación de Kolín y no respeto de la indicación «Alto» preanunciada en el repetidor de señal del dispositivo automático de seguridad del tren (HDV).",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad en la estación de Kolín que impidieran la circulación no autorizada ante un error del maquinista. No aviso al maquinista de la retención del tren por motivos de circulación conforme al procedimiento tecnológico del gestor de infraestructura. No adopción de medidas adecuadas por parte del gestor de infraestructura y la empresa ferroviaria para prevenir sucesos similares tras recomendaciones previas emitidas tras incidentes en Paskov, Přerov, Baška y Praha-Libeň.",
+ "recomendaciones": [
+  "Al gestor de infraestructura (SŽDC): acelerar la implantación del sistema europeo de seguridad del tren ETCS en servicio en todas las vías nacionales y regionales.",
+  "Al gestor de infraestructura (SŽDC): en líneas donde no se vaya a implantar ETCS a largo plazo, instalar un dispositivo técnico de parada de emergencia activado automáticamente por la circulación no autorizada más allá de la señal principal (p. ej. sistema VNPN).",
+  "Al gestor de infraestructura (SŽDC): en estaciones sin dispositivo técnico de parada automática, garantizar el procedimiento conforme al art. 2979 letra e) de la normativa interna SŽDC D1 cuando la señal de salida prohíba la circulación por motivos de tráfico y el maquinista no haya sido informado.",
+  "A la empresa ferroviaria České dráhy, a. s.: acelerar la implantación y equipamiento de los vehículos ferroviarios con la parte móvil del sistema ETCS para aprovechar plenamente sus funciones cuando el sistema entre en servicio.",
+  "A la Autoridad Ferroviaria checa: adoptar medidas propias para garantizar la realización de las recomendaciones anteriores por parte de los demás gestores de infraestructura y empresas ferroviarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-01-22",
+ "titulo_erail": "Spad, 22.1.2013, Kolin station (Czech Republic)",
+ "ubicacion_erail": "Kolin station",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

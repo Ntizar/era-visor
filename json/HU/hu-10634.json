@@ -1,0 +1,45 @@
+{
+ "id": "hu-10634",
+ "pais": "HU",
+ "erail_id": "HU-10634",
+ "md_es": "md-es/HU/2024/hu-10634 - 2024-1232-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-1232-5",
+ "titulo": "Circulación en sentido contrario del tren 3815 en Tárnok – Martonvásár, Hungría",
+ "fecha_suceso": "2024-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Tárnok",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 30a Kőbánya-Kispest – Tárnok/Martonvásár",
+  "texto": "entre las estaciones Tárnok y Martonvásár, Hungría"
+ },
+ "entidades": [
+  "MÁV Pályaműködtetési Zrt.",
+  "MÁV Személyszállítási Zrt."
+ ],
+ "resumen": "El 7 de noviembre de 2024, el maquinista del tren de pasajeros 3815 partió sin autorización desde la estación de Tárnok y pasó sin permiso la señal de salida «K4» que indicaba «¡Alto!». El tren circuló posteriormente en sentido contrario por la vía, siendo detenido por el dispositivo de influencia en la marcha del tren (ETCS L2). El suceso fue detectado cuando el maquinista del tren 3542, al aproximarse a una señal de entrada con指示 «¡Alto!», observó que circulaba otro tren en sentido contrario, deteniendo su composición y notificando al regulador KÖFI.",
+ "causa_directa": "El maquinista del tren 3815 partió sin autorización y pasó sin permiso la señal de salida «K4» que indicaba «¡Alto!».",
+ "causas_sistemicas": "El sistema de formación no transmitió al maquinista implicado el nivel de conocimiento de ETCS necesario para un uso confiado del equipo. MÁV Személyszállítási Zrt. no dispone de un procedimiento elaborado para imponer la selección del dispositivo de influencia en la marcha del tren conforme a las prescripciones.",
+ "recomendaciones": [
+  "BA2024-1232-5-01: Implantar en las vías de recepción de trenes de estación equipadas para la influencia en el tren a 75 Hz una solución técnica que garantice la emisión de señal también en caso de cambio de cabina —desde la dirección de circulación opuesta—, incluso sin la maniobra del aparato de enclavamiento. Destinatario: KBM Sección Principal de Autoridad Ferroviaria. Responsable de la implantación: MÁV Pályaműködtetési Zrt."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-11-07",
+ "titulo_erail": "Unauthorized movement",
+ "ubicacion_erail": "Martonvásár",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3652962,
+ "lng": 18.8735221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tárnok",
+ "estacion": "Tárnok"
+}

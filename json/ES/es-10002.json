@@ -1,0 +1,44 @@
+{
+ "id": "es-10002",
+ "pais": "ES",
+ "erail_id": "ES-10002",
+ "md_es": "md-es/ES/2020/ES-10002 - 210916-200304-IF_sn_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2020",
+ "titulo": "Incidente ferroviario por expedición indebida de tren sin bloqueo establecido en el tramo Xeraco–Tavernes (Valencia)",
+ "fecha_suceso": "2020-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Xeraco",
+  "provincia": "Valencia",
+  "pk": null,
+  "linea": "tramo Xeraco–Tavernes (vía única)",
+  "texto": "Estaciones de Xeraco y Tavernes (Valencia) y trayecto entre ambas, de vía única. Aguja A1 en la estación de Xeraco."
+ },
+ "entidades": [
+  "Adif (Administrador de Infraestructuras Ferroviarias)",
+  "Agencia Estatal de Seguridad Ferroviaria (AESF)"
+ ],
+ "resumen": "El 4 de marzo de 2020 se produjo un incidente operacional en las estaciones de Xeraco y Tavernes (Valencia), en una línea de vía única. Inicialmente, una avería en la aguja A1 de Xeraco obligó al regulador del CTC a desactivar los automatismos GRP de Xeraco y Gandía Mercancías, pero olvidó hacerlo en Tavernes. El GRP de Tavernes, aún activo, estableció automáticamente el bloqueo en sentido contrario (Tavernes–Xeraco) y expidió el tren 24279 hacia Xeraco. Simultáneamente, el regulador autorizó la salida del tren 24294 desde Xeraco hacia Tavernes sin haber establecido previamente el bloqueo correspondiente. Ambos trenes fueron detenidos antes de alcanzar una situación de riesgo inminente de colisión, quedando separados unos 2.500 metros.",
+ "causa_directa": "Fallo humano del regulador de circulación del CTC, que expidió el tren 24294 sin haber establecido previamente el bloqueo del itinerario Xeraco–Tavernes y sin haber desconectado el sistema GRP de la estación de Tavernes.",
+ "causas_sistemicas": "La normativa del sistema GRP (AOI 28/17) es ambigua al no indicar claramente que el sistema debe desconectarse también en estaciones colaterales (como Tavernes), además de las estaciones con incidencias directas. La avería en la aguja A1 de Xeraco generó la situación operativa degradada que propició el incidente.",
+ "recomendaciones": [
+  "19/20–1: En la formación y reciclaje de reguladores, insistir en que en líneas de vía única con bloqueo automático en servicio, el bloqueo del itinerario debe asegurarse previamente por el regulador en cada expedición mediante autorización de rebase de señal. Destinatario: Adif (IM).",
+  "19/20–2: Analizar posibles restricciones técnicas para impedir que el sistema GRP expida trenes automáticamente cuando exista un problema de seguridad en la estación de destino. Destinatario: Adif (IM).",
+  "19/20–3: Actualizar las normas del sistema GRP y la formación asociada de reguladores para indicar expresamente que el GRP debe desconectarse en ambas estaciones (salida y llegada) cuando, por cualquier incidencia en instalaciones, sea necesario expedir trenes autorizando el rebase de señal. Destinatario: Adif (IM).",
+  "19/20–4: En la formación de reguladores y señaladores, insistir en que ante un riesgo inminente la actuación debe ser inmediata, utilizando los medios disponibles (cierre de señales y bloqueos, radio de emergencia o incluso corte de alimentación), para garantizar la detención inmediata de los trenes afectados. Destinatario: Adif (IM).",
+  "19/20–5: Ajustar las instrucciones locales de explotación de la estación de Xeraco a la norma general NAS 806 respecto a la detección de material rodante en deriva, así como los indicadores que muestra la pantalla del Centro de Control en dicho caso. Aplicarlo, si procede, a las instrucciones locales de otras estaciones de la línea donde se den las mismas circunstancias. Destinatario: Adif (IM)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-04",
+ "titulo_erail": "Operational event, 4/3/2020, Xeraco",
+ "ubicacion_erail": "Xeraco station (province of Valencia)",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

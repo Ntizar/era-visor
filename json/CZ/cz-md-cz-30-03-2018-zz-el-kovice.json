@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-30-03-2018-zz-el-kovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 30.03.2018 ZZ ÄŒelÃ¡kovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1146/2018/DI",
+ "titulo": "Descarrilamiento de una maniobra en la estación de Čelákovice por aguja no dispuesta en posición prescrita",
+ "fecha_suceso": "2018-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Čelákovice",
+  "provincia": null,
+  "pk": "8,764",
+  "linea": "Lysá nad Labem – Praha-Vysočany",
+  "texto": "Estación de Čelákovice, desvío n.º 19, pk 8,764, vía férrea de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 30 de marzo de 2018 a las 2:06 h, durante una maniobra de empuje en la estación de Čelákovice, un vehículo ferroviario descarriló en el desvío n.º 19 porque la aguja no había sido conmutada a la posición prescrita para la ruta de maniobra prevista. La jefe de estación dio el consentimiento para la maniobra sin comprobar la correcta disposición de la ruta, incumpliendo los procedimientos tecnológicos del gestor de la infraestructura. El descarrilamiento dañó componentes de la vía y provocó un cortocircuito en la línea de tracción. No hubo heridos y el daño total ascendió a 1 605 200 Kč.",
+ "causa_directa": "No se dispuso la aguja n.º 19 en la posición prescrita para la ruta de circulación prevista de la maniobra.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura por parte de la jefe de estación de Čelákovice, al no realizar la comprobación de la correcta disposición de la ruta de maniobra antes de dar el consentimiento para la maniobra. Además, no utilizó la funcionalidad del SZZ para rutas de marcha de emergencia ni verificó la lista de condiciones no cumplidas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-03-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1582123,
+ "lng": 14.7545098,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čelákovice",
+ "estacion": "Čelákovice"
+}

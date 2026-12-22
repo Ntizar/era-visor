@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10132-2018-97-valby-station-05-02-2018",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2018/DK-10132 - 2018-97 Valby Station (05.02.2018).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ2018 97",
+ "titulo": "Pasajero atropellado por un suicida en la estación de Valby el 5 de febrero de 2018",
+ "fecha_suceso": "2018-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Valby",
+  "provincia": null,
+  "pk": "3,9",
+  "linea": "Copenhague - Korsør",
+  "texto": "Vía principal 1, última estación de larga distancia antes de Copenhague H"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren rápido 6 con destino a Copenhague circulaba sin parar por la estación de Valby en la vía principal 1 a unos 60 km/h. Una persona saltó delante del tren y fue proyectada contra las puertas de la torre de escaleras del andén, donde golpeó a un pasajero que bajaba hacia el andén. El pasajero resultó gravemente herido y continúa hospitalizado, mientras que la persona que saltó delante del tren falleció en el atropello.",
+ "causa_directa": "Una persona saltó delante del tren, presumiblemente con intención de suicidarse, tan tarde que fue proyectada de vuelta hacia el andén, impactando contra un pasajero que se dirigía al andén.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no esperar que conduzcan a recomendaciones preventivas ni revelen circunstancias de importancia significativa para la seguridad ferroviaria (Ley de Ferrocarriles § 83).",
+ "fecha": "2018-02-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6637187,
+ "lng": 12.5135906,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Valby",
+ "estacion": "Valby"
+}

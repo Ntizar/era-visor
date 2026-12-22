@@ -1,0 +1,38 @@
+{
+ "id": "de-0132",
+ "pais": "DE",
+ "erail_id": "DE-0132",
+ "md_es": "md-es/DE/2012/Untersuchungsbericht 21082012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2012-08/00129",
+ "titulo": "Descarrilamiento de tren de cercanías S-Bahn en la estación de Berlín-Tegel, Alemania",
+ "fecha_suceso": "2012-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Berlín-Tegel",
+  "provincia": null,
+  "pk": "11,214",
+  "linea": "Berlín-Schönholz – Tegel – Hennigsdorf",
+  "texto": "Vía 1, punto de cruce (desvío) 74, dirección a Hennigsdorf"
+ },
+ "entidades": [
+  "S-Bahn Berlin GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 21 de agosto de 2012 a las 11:42 h, el tren de cercanías S 25068 de la línea S 25 descarriló en la estación de Berlín-Tegel. Los vagones 3 y 4 descarrilaron en el punto kilométrico 11,214 de la vía 1, en el punto de cruce 74, cuando dicho desvío cambió de posición bajo el tren en movimiento. Seis viajeros resultaron ligeramente heridos. El suceso fue provocado por una perturbación previa causada por un rayo que afectó al sistema de liberación de vía, obligando a circular bajo señalización sustitutoria (Zs 1).",
+ "causa_directa": "El cambio de posición del punto de cruce (desvío) 74 bajo el tren de cercanías S 25068 en movimiento, lo que desvió los vagones centrales hacia la vía muerta del Ferrocarril Niederbarnim y provocó el descarrilamiento.",
+ "causas_sistemicas": "Una caída de rayo el día anterior provocó perturbaciones en el sistema de liberación de vía y en el sistema de protección del paso a nivel, impidiendo la circulación bajo señalización normal. La operación bajo señalización sustitutoria (Zs 1) requirió maniobras manuales del jefe de tráfico que no fueron debidamente documentadas en el registro del centro de maniobras (218 maniobras obligatorias sin anotar), lo que dificultó la trazabilidad y posiblemente la seguridad del procedimiento de establecimiento de la ruta.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tras el suceso se llevaron a cabo medidas de personal, incluyendo formaciones y pruebas relativas al comportamiento en caso de avería.",
+ "fecha": "2012-08-21",
+ "titulo_erail": "Train derailment, 21/08/2012, Berlin Tegel (Germany)",
+ "ubicacion_erail": "Berlin Tegel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

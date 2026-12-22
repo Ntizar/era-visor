@@ -1,0 +1,50 @@
+{
+ "id": "uk-2446",
+ "pais": "GB",
+ "erail_id": "UK-2446",
+ "md_es": "md-es/UK/2013/140515_R112014_Llandovery_06062013.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2014",
+ "titulo": "Casi accidente en el paso a nivel de Llandovery, Carmarthenshire (Gales), con barreras abiertas al tráfico rodado",
+ "fecha_suceso": "2013-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Llandovery",
+  "provincia": "Carmarthenshire",
+  "pk": null,
+  "linea": "línea de Gales Central (Heart of Wales), Llanelli–Craven Arms",
+  "texto": "Paso a nivel sobre Tywi Avenue (carretera A40) en el extremo norte de la estación de Llandovery, operado por la tripulación del tren desde un panel en el andén ascendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales"
+ ],
+ "resumen": "Alrededor de las 05:56 hrs del 6 de junio de 2013, el tren 2M43, servicio de pasajeros de las 04:34 hrs de Swansea a Shrewsbury formado por una unidad diésel clase 150 «Sprinter», atravesó el paso a nivel de Llandovery (Carmarthenshire, Gales) con las barreras levantadas y las señales de tráfico rodado («wig-wags») inactivas. Una furgoneta circuló justo por delante del tren y un testigo que trabajaba en un taller junto al paso a nivel comunicó el suceso a la policía. El paso a nivel debía ser operado por el revisor del tren desde un panel situado en el andén de la estación, pero este no accionó los controles, posiblemente por un lapsus de concentración y distracciones en la estación. El maquinista tampoco advirtió que el paso a nivel no había sido cerrado, debido a distracciones previas y durante la parada, a la ubicación subóptima del equipo y a que la única indicación era la ausencia de la luz blanca intermitente.",
+ "causa_directa": "El revisor del tren 2M43 no operó los controles del paso a nivel de Llandovery, por lo que el tren circuló sobre él con las barreras levantadas y las señales de tráfico rodado inactivas; probablemente sufrió un lapsus de concentración y se distrajo por otros sucesos en la estación. El maquinista no detectó que el paso a nivel seguía abierto al tráfico rodado.",
+ "causas_sistemicas": "Ausencia de un método de trabajo claro y formalizado para el personal de tren que opera en Llandovery; disposición subóptima del equipamiento y señalización en el andén, con la luz blanca de la señal de parada fuera de la línea de visión normal del maquinista; indicación del estado del paso a nivel basada solo en la ausencia de la luz blanca intermitente, más fácil de pasar por alto que una indicación positiva; oportunidad perdida de integrar la operación del paso a nivel en la señalización durante las obras de mejora de Llandovery entre 2007 y 2010; procesos de gestión de riesgos operativos de Arriva Trains Wales que no gestionaban eficazmente dichos riesgos; y permitir que el personal de tren siguiera conduciendo tras un incidente operativo grave.",
+ "recomendaciones": [
+  "Arriva Trains Wales: identificar todos los lugares donde el personal de tren realiza actividades operativas (intercambio de testigos, explotación de pasos a nivel, expedición de trenes) y desarrollar métodos de trabajo evaluados según el riesgo, comunicarlos, formar al personal, incorporarlos a la monitorización del desempeño y revisarlos periódicamente.",
+  "Arriva Trains Wales: revisar la ubicación del equipamiento de andén y la señalización usados por el personal de tren en estaciones sin personal y acordar mejoras con Network Rail, identificando la posición óptima de parada de los trenes y evaluando la ubicación de los equipos de control (como los controles de pasos a nivel).",
+  "Network Rail: mejorar los procesos de diseño de señalización nueva y modificada para exigir la consideración activa de oportunidades razonables de mejora del control del riesgo más allá del alcance inmediato de los trabajos, incluida la identificación de errores de operadores que puedan generar condiciones inseguras.",
+  "Arriva Trains Wales: revisar y mejorar sus disposiciones de gestión de riesgos operativos (evaluación de riesgos en estaciones y rutas, expedición en andenes sin personal, planes de expedición, comprobaciones de cumplimiento, gestión de la fatiga según ORR y RSSB, y revisión de formación y materiales para maquinistas, conductores y reguladores).",
+  "Network Rail: revisar las disposiciones para indicar al maquinista el estado del paso a nivel de Llandovery, considerando una indicación activa cuando siga abierto al tráfico rodado (p. ej. luz roja intermitente), y extender la revisión a otros pasos a nivel operados por la tripulación de diseño similar.",
+  "Arriva Trains Wales: revisar y mejorar la formación y orientación de sus responsables de control de servicio sobre los pasos a seguir cuando el personal de tren esté implicado en un incidente operativo grave al que sus acciones contribuyeron directamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Acción ya adoptada: se ha colocado un indicador de parada de vehículos a 8 metros de la aproximación a la señal de parada del paso a nivel de la estación de Llandovery para mejorar la visibilidad de la luz blanca intermitente.",
+ "fecha": "2013-06-06",
+ "titulo_erail": "Level crossing near miss, 6/6/2013, Llandovery Staion Level Crossing (United Kingdom)",
+ "ubicacion_erail": "Llandovery Staion Level Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9953309,
+ "lng": -3.8029408,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Llandovery",
+ "estacion": "Llandovery"
+}

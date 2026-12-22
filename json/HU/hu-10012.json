@@ -1,0 +1,46 @@
+{
+ "id": "hu-10012",
+ "pais": "HU",
+ "erail_id": "HU-10012",
+ "md_es": "md-es/HU/2021/HU-10012_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0079-5",
+ "titulo": "Descarrilamiento de un tren en Tatabánya (línea 1, Hungría), 1 de febrero de 2021",
+ "fecha_suceso": "2021-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tatabánya",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria nº 1 (Budapest–Hegyeshalom)",
+  "texto": null
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "GYSEV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 1 de febrero de 2021 un tren descarriló y se rompió en las inmediaciones de Tatabánya, en la línea ferroviaria nº 1 (Budapest–Hegyeshalom). El maquinista interpretó erróneamente la notificación previa recibida sobre el corte de vía, almacenándola con un contenido informativo incorrecto, lo que le generó una conciencia situacional errónea al partir. La velocidad excesiva a la que circulaba el tren provocó el descarrilamiento bajo la acción de fuerzas laterales. El equipo de influencia sobre el tren empleado no era apto para evitar la velocidad excesiva ni imponer la circulación a velocidad reducida.",
+ "causa_directa": "La velocidad excesiva del tren al pasar por el tramo afectado provocó el descarrilamiento bajo la acción de fuerzas laterales sobre los vehículos; el equipo de influencia sobre el tren empleado no era apto para evitar la velocidad excesiva ni para imponer la circulación a velocidad reducida.",
+ "causas_sistemicas": "En líneas donde coexisten el sistema de influencia sobre el tren de 75 Hz y el sistema ETCS, el entorno normativo permite elegir el modo de influencia sobre el tren, y las empresas ferroviarias no priorizan el uso del ETCS. Además, el maquinista pudo verse influenciado por factores de estrés de origen personal que dificultaron la toma de conciencia de los datos necesarios.",
+ "recomendaciones": [
+  "Propuesta nº 2021-0079-5-01: El KBSZ propone al Ministerio de Construcción y Transporte, Subsecretaría de Estado responsable de la Estrategia de Transporte, que evalúe el grado de preparación de las empresas ferroviarias para la aplicación del sistema ETCS y elabore un estudio de impacto sobre las medidas necesarias para que, en caso de imposición normativa del uso de ETCS, las empresas puedan cumplirlo plenamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-02-01",
+ "titulo_erail": "Train derailment, Tatabánya, 01/02/21",
+ "ubicacion_erail": "Tatabánya ",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5854431,
+ "lng": 18.3928956,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tatabánya",
+ "estacion": "Tatabánya"
+}

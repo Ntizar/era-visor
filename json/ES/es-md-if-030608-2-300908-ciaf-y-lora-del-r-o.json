@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-030608-2-300908-ciaf-y-lora-del-r-o",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-030608-2-300908-CIAF_y Lora del Río.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0021/2008",
+ "titulo": "Arrollamiento de un turismo en paso a nivel particular entre las estaciones de El Priorato y Lora del Río (Sevilla)",
+ "fecha_suceso": "2008-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Sevilla",
+  "pk": "511,635",
+  "linea": "400 Alcázar de San Juan-Cádiz",
+  "texto": "Paso a nivel tipo P «Hacienda Salta la Mula», entre las estaciones de El Priorato y Lora del Río"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 3 de junio de 2008 a las 19:57 h, el tren de mercancías 55340 de Renfe Operadora arrolló a un turismo (Ford Fiesta) que invadió el paso a nivel particular «Hacienda Salta la Mula» en el PK 511,635 de la línea 400 Alcázar de San Juan-Cádiz. El coche quedó empotrado debajo de la locomotora y fue arrastrado unos 265 metros. El conductor, único ocupante, falleció minutos después. El paso a nivel carecía de cadenas, candados y señalización completa.",
+ "causa_directa": "El accidente tuvo su origen en el cruce del vehículo por el paso a nivel en el momento que circulaba el tren de mercancías 55340.",
+ "causas_sistemicas": "El paso a nivel carecía de cadenas y candados a ambos lados del camino, presentaba un estado de conservación deficiente y carecía de señales de carretera (Situación del paso a nivel y Detención obligatoria). Los titulares no atendían debidamente a su conservación, protección y señalización.",
+ "recomendaciones": [
+  "Se recomienda la clausura del paso a nivel «Hacienda Salta la Mula» por incumplimiento del apartado 5 del artículo 8 de la Ley 39/2003 del Sector Ferroviario; debe incluirse en el plan de revisión de autorizaciones que Adif ha de presentar ante la Dirección General de Ferrocarriles antes del 31/12/2009."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

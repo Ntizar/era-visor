@@ -1,0 +1,51 @@
+{
+ "id": "uk-819",
+ "pais": "GB",
+ "erail_id": "UK-819",
+ "md_es": "md-es/UK/2009/100923_R172010_Feltham_14112009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2010",
+ "titulo": "Fallo del puente RDG1 48 sobre el River Crane entre Whitton y Feltham, oeste de Londres",
+ "fecha_suceso": "2009-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Feltham",
+  "provincia": "Gran Londres",
+  "pk": null,
+  "linea": "Clapham Junction a Reading vía Staines",
+  "texto": "Puente RDG1 48 sobre el River Crane, entre las estaciones de Feltham y Feltham Junction, a 0,9 millas al este de Feltham, 13 millas 79 cadenas de London Waterloo"
+ },
+ "entidades": [
+  "South West Trains",
+  "Network Rail",
+  "Amey"
+ ],
+ "resumen": "El 14 de noviembre de 2009, los cimientos de un puente victoriano que lleva el ferrocarril sobre el River Crane cerca de Feltham fallaron sin previo aviso, provocando el hundimiento de una parte del puente. La primera indicación fue un defecto de vía informado por el maquinista del tren 2S74. El personal de mantenimiento bloqueó la línea a todo el tráfico cuando detectó un defecto grave en la estructura. Un total de 21 trenes cruzaron el puente en proceso de fallo antes del cierre de la línea. No hubo descarrilamientos ni lesiones.",
+ "causa_directa": "La obstrucción del cauce del río por una rama de sauce cortada que restringía el flujo del agua provocó socavación de los cimientos del estribo este del puente original de 1848, que solo tenía 0,65 m de profundidad bajo el lecho del río, causando su fallo estructural.",
+ "causas_sistemicas": "Deficiencias en el proceso de inspección rutinaria de puentes sobre cauces: falta de comprobaciones obligatorias de obstrucciones en caras aguas arriba; insuficiente revisión de informes de examen visual por parte del ingeniero examinador; omisión de exámenes subacuáticos obligatorios para evaluar el riesgo de socavación; y ausencia de mecanismos para que la Environment Agency comunicara obstrucciones detectadas en cauces a los propietarios de infraestructura ferroviaria.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Identificar positivamente qué estructuras requieren comprobación de obstrucciones contra las caras aguas arriba y con qué frecuencia; hacer obligatorias dichas comprobaciones y mejorar el proceso para garantizar tiempo, competencia e información suficientes.",
+  "Recomendación 2 (destinatario: Network Rail): Proporcionar medios para que miembros del público puedan comunicar obstrucciones o defectos en puentes, incluyendo placas de identificación con número de teléfono y referencia de ubicación.",
+  "Recomendación 3 (destinatario: Network Rail): Reconsiderar el propósito del papel del ingeniero examinador e identificar la información y recursos necesarios para realizar la revisión eficazmente, incluyendo listas de comprobación y fotografías de apoyo.",
+  "Recomendación 4 (destinatario: Network Rail): Revisar las listas de tareas de exámenes subacuáticos en todo el país para comprobar omisiones y requerir que los exámenes subacuáticos se realicen normalmente con antelación a las evaluaciones de socavación.",
+  "Recomendación 5 (destinatario: Environment Agency): Introducir procesos, en colaboración con propietarios de infraestructura ferroviaria, que permitan la comunicación inmediata de obstrucciones en cauces adyacentes a estructuras ferroviarias, independientemente de que exista riesgo de inundación.",
+  "Recomendación 6 (destinatario: Network Rail): Revisar la orientación proporcionada al personal no especialista para evaluar el fallo del soporte de la vía en inmediaciones de una estructura y determinar si es seguro que los trenes circulen por ella."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-11-14",
+ "titulo_erail": "Track buckles, 14/11/2009, Between Feltham and Feltham Junction (United Kingdom)",
+ "ubicacion_erail": "Between Feltham and Feltham Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.447781,
+ "lng": -0.4104829,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Feltham",
+ "estacion": "Feltham"
+}

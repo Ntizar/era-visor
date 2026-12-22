@@ -1,0 +1,48 @@
+{
+ "id": "sk-5679",
+ "pais": "SK",
+ "erail_id": "SK-5679",
+ "md_es": "md-es/SK/2018/SK 16.02.2018 26_Trencin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10586/2018/SŽDD/14551",
+ "titulo": "Paso de señal de prohibición (Alto) del semáforo de entrada 2L por tren Pn 61700 ZSSKC en NŽST Trenčín – obvod Trenčín",
+ "fecha_suceso": "2018-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "NŽST Trenčín – obvod Trenčín",
+  "provincia": null,
+  "pk": "124,801",
+  "linea": "125A Púchov – Bratislava hlavná stanica",
+  "texto": "Vía 2.ª, pk 124,801, sentido hacia sector Trenčín - Zlatovce"
+ },
+ "entidades": [
+  "Železničná spoločnosť Cargo, a. s.",
+  "Železnice Slovenskej republiky",
+  "LOKORAIL, a. s."
+ ],
+ "resumen": "El 16.02.2018 a las 04:28 h, durante la circulación del tren de mercancías Pn 61700 ZSSKC en la vía 2.ª de NŽST Trenčín – obvod Trenčín, el maquinista no detuvo el tren ante el semáforo de entrada luminoso 2L que mostraba señal 1, Alto. El tren superó la señal y se detuvo 403 m más allá. El incidente fue causado porque los maquinistas, empleados de LOKORAIL (no de ZSSK CARGO), no habían recibido formación sobre los reglamentos de ZSSK CARGO ni poseían el certificado armonizado del operador. No hubo daños materiales ni consecuencias para la seguridad; solo un retraso de 3 minutos.",
+ "causa_directa": "Falta de observación de las señales del semáforo de entrada luminoso 2L en NŽST Trenčín por parte del maquinista del tren Pn 61700 ZSSKC, quien no detuvo el tren ante dicha señal a pesar de que mostraba señal 1, Parada.",
+ "causas_sistemicas": "Los maquinistas del operador LOKORAIL no estaban autorizados para conducir trenes de ZSSK CARGO, no poseían el certificado armonizado de ZSSK CARGO ni habían sido formados en sus reglamentos. El contrato entre ZSSK CARGO y LOKORAIL contenía disposiciones no conformes con la normativa legal aplicable. Personas no autorizadas condujeron el tren, incumpliendo la normativa vigente.",
+ "recomendaciones": [
+  "El operador ZSSK Cargo verificará cómo cumple los reglamentos en la conducción de sus trenes por parte de maquinistas que no son sus empleados y adoptará medidas para evitar accidentes debido al desconocimiento de los reglamentos por parte de los maquinistas.",
+  "La Autoridad de Transporte (Dopravný úrad), como Organismo Nacional de Seguridad, evaluará el sistema de gestión de la seguridad del operador ZSSK Cargo y la forma de operación de los trenes por parte de maquinistas que no son empleados fijos del operador.",
+  "Comunicar los hallazgos así como las medidas adoptadas al MDV SR antes del 31.10.2018."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-16",
+ "titulo_erail": "Spad, 16-02-18, Trencín station (Slovak Republic)",
+ "ubicacion_erail": "Trencín station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/sk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8966328,
+ "lng": 18.0521884,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trenčín",
+ "estacion": "Trenčín"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2011-213-5-11052011",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011_213_5_11052011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-213-5",
+ "titulo": "Colisión entre tren de viajeros y motocicleta en paso a nivel no protegido en Tiborszállás (Hungría)",
+ "fecha_suceso": "2011-05-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tiborszállás",
+  "provincia": "Szabolcs-Szatmár-Bereg",
+  "pk": "162",
+  "linea": null,
+  "texto": "Paso a nivel no protegido en pk 162, después de la parada de carga y descarga de Tiborszállás, en curva de radio 400 m"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 18 de mayo de 2011, el tren internacional de viajeros n.º 36322, compuesto por un coche motor Bzmot n.º 402 que circulaba de Nagykároly (Carei) a Mátészalka, colisionó con una motocicleta en un paso a nivel no protegido situado en el pk 162, tras la parada de carga y descarga de Tiborszállás. El conductor de la motocicleta, un residente local de 55 años, falleció en el lugar. El maquinista detectó la motocicleta a unos 20-30 m y frenó intensamente, pero el coche motor se detuvo 75 m después del paso a nivel. La motocicleta transportaba una bolsa lateral de aproximadamente 20 kg de herramientas que contribuyó a su inestabilidad, y el conductor presentaba una leve influencia alcohólica.",
+ "causa_directa": "Factor humano del conductor de la motocicleta: al entrar sobre los raíles la motocicleta se volcó, impidiendo cruzar el paso a nivel. Contribuyeron la inestabilidad causada por la carga transportada (~20 kg de herramientas) y la leve influencia alcohólica del conductor.",
+ "causas_sistemicas": "El triángulo de visibilidad reducido desde la dirección del tren estaba obstruido por árboles, limitando la distancia visible a 120 m. La señal con letra V de Tiborszállás no cumplía las prescripciones de la normativa vigente (letra V negra sobre fondo blanco en vez de blanca sobre fondo negro). Tiborszállás no es una estación propiamente dicha y las normas de señalización carecen del concepto de «recinto del lugar de servicio», lo que generó ambigüedad sobre la obligación de instalar semáforo de paso a nivel.",
+ "recomendaciones": [
+  "Revisión del diseño del paso a nivel de Tiborszállás"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8152711,
+ "lng": 22.402822,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tiborszállás",
+ "estacion": "Tiborszállás"
+}

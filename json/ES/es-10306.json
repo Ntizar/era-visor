@@ -1,0 +1,43 @@
+{
+ "id": "es-10306",
+ "pais": "ES",
+ "erail_id": "ES-10306",
+ "md_es": "md-es/ES/2022/ES-10306- 202270 0815 IF Manresa (english version).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "70/2022",
+ "titulo": "Incidente operacional con riesgo de colisión en la estación de Manresa (Barcelona) el 15 de agosto de 2022",
+ "fecha_suceso": "2022-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Manresa",
+  "provincia": "Barcelona",
+  "pk": null,
+  "linea": "220 – Lleida-Pirineus– Bifurcación Vilanova",
+  "texto": "Estación de Manresa, lado Sant Vicenç de Castellet, señal de entrada 3023, desvío nº 19"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Viajeros"
+ ],
+ "resumen": "El responsable de circulación de Manresa autorizó al tren 95128 a emprender la marcha desde vía 5 hacia Sant Vicenç de Castellet. Minutos después, sin que el tren hubiera iniciado aún la marcha, autorizó al tren 78443 a rebasar la señal de entrada 3023 disponiendo un itinerario incompatible. El tren 95128 talonó el desvío nº 19 y continuó por vía 1, donde circulaba de frente el tren 78443. Ambos maquinistas detuvieron los trenes a 40 metros de distancia. Solo se produjeron daños en el desvío nº 19, sin daños personales ni en material rodante.",
+ "causa_directa": "Autorización indebida de rebase de señal al tren 78443 sin haber comprobado si el tren 95218 había emprendido la marcha y liberado la ruta, e inicio de marcha del tren 95218 estando su orden de marcha invalidada al no haber salido inmediatamente tras la emisión del primer telefonema.",
+ "causas_sistemicas": "Peculiaridades y limitaciones del enclavamiento eléctrico de Manresa que generan situaciones degradadas; condiciones de visualización de expedición de trenes deficientes en dicha estación; deficiencias en las habilidades asertivas del personal de circulación; problemas recurrentes de comunicación entre maquinistas y responsables de circulación; interferencias de los Centros de Gestión de empresas ferroviarias en la gestión del tráfico local.",
+ "recomendaciones": [
+  "70/2022-1 (destinatario: ADIF): Fomento de las habilidades asertivas del personal de circulación que ayuden a hacer efectiva su competencia de dirección de la circulación y refuercen su autoridad frente a posibles injerencias por parte de otros agentes ferroviarios.",
+  "70/2022-2 (destinatario: ADIF): Reforzar la supervisión de las actividades relacionadas con la circulación para garantizar suficiente formación teórico-práctica de los RC tanto antes de asignarles las tareas como durante el desarrollo de estas.",
+  "70/2022-3 (destinatario: ADIF y Empresas ferroviarias): Establecer un canal y procedimiento de interlocución entre los RC de las estaciones en mando local y los CG de las empresas ferroviarias, de forma que no se interfiera en la coordinación y supervisión de la información que precisan estos RC para el desarrollo de sus funciones.",
+  "70/2022-4 (destinatario: Renfe Viajeros): Instruir al personal de conducción en la importancia que tiene la correcta transmisión de información entre ellos y los responsables de circulación y la formalización de las comunicaciones para garantizar la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-08-15",
+ "titulo_erail": "Operational event, 15/8/2022, Manresa (Barcelona)",
+ "ubicacion_erail": "Manresa (Barcelona)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

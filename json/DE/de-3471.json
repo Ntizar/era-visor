@@ -1,0 +1,41 @@
+{
+ "id": "de-3471",
+ "pais": "DE",
+ "erail_id": "DE-3471",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 20.03.2014_Maschen Rbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-03/009-3323",
+ "titulo": "Descarrilamiento del tren DGV 93505 en Maschen Rbf por carga desigual de carriles largos S 54",
+ "fecha_suceso": "2014-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Maschen Rbf",
+  "provincia": null,
+  "pk": null,
+  "linea": "hacia Hamburg-Harburg",
+  "texto": "Vía 2472, primera curva a la derecha antes de la aguja 2635, sentido Hamburg-Harburg"
+ },
+ "entidades": [
+  "Die-Lei GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 20.03.2014 hacia las 20:36 h, el tren DGV 93505 descarriló en la estación Maschen Rbf durante la salida de la vía 2472 en dirección a Hamburg-Harburg. El tren, de 36,5 m de longitud, estaba cargado con seis carriles largos S 54 de 30 m apilados en dos capas de tres en el lado derecho de los vehículos. El primer vagón remolcado (Kla 03) descarriló hacia la izquierda en una curva a la derecha. No hubo heridos; los daños materiales ascendieron a unos 4.000 € en infraestructura y 1.200 € en el vehículo.",
+ "causa_directa": "El método de carga desigual de las seis traviesas largas S 54, apiladas en el extremo derecho del tren sin contrapeso en el lado izquierdo, provocó una carga unilateral que, combinada con la diferencia de altura entre el SKL 26 líder y el Kla 03 (~15 cm), descargó los ejes izquierdos del vagón descarrilado. Al recorrer la curva a la derecha, las fuerzas transversales generaron la pérdida de guiado de los ejes izquierdos y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "La EVU se sobrepuso a sus propias directrices y normas internas de explotación tanto en la planificación como en la ejecución del transporte. El dispositivo PZB del SKL líder no estaba activado. La línea principal de freno (HLL) entre el segundo y tercer Kla estaba interrumpida por grifos de corte de aire cerrados, infringiendo el § 23 EBO. La seguridad de la carga era insuficiente y la formación del tren era improcedente e inadecuada para el transporte de traviesas de 30 m.",
+ "recomendaciones": [
+  "A petición de la EUB, la EVU debe concretar la orden de servicio sobre el transporte de traviesas largas basándose en las directrices de carga de la UIC y reciclar a los empleados sobre esta base.",
+  "La EVU reforzará los viajes de supervisión sin aviso previo para evitar sucesos de este tipo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-20",
+ "titulo_erail": "Train derailment, 20/03/2014, Maschen Rbf (Germany)",
+ "ubicacion_erail": "Maschen Rbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2011-588-5-201111",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-588-5-201111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-588-5",
+ "titulo": "Colisión entre tren de pasajeros HÉV y vehículo en paso a nivel AS306 en parada Gödöllő, Erzsébet park",
+ "fecha_suceso": "2011-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Gödöllő, Erzsébet park",
+  "provincia": null,
+  "pk": null,
+  "linea": "HÉV H8 (línea ferroviaria suburbana n.º 253)",
+  "texto": "Paso a nivel n.º AS306 protegido con barrera luminosa, antes de la parada Gödöllő, Erzsébet park, sentido Örs vezér tere"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 20 de noviembre de 2011, el tren de pasajeros n.º 1067 de la línea HÉV H8 colisionó con un vehículo de motor en el cruce a nivel AS306, en la parada Gödöllő, Erzsébet park. El conductor del automóvil ignoró los semáforos de luz que mostraban señal roja intermitente y entró en la vía ferroviaria. El maquinista detectó la intención de giro del coche, activó la señal acústica y el freno de emergencia, pero no pudo evitar la colisión. El tren empujó el vehículo unos 25 metros hasta detenerse. Una persona resultó gravemente herida y dos sufrieron heridas leves.",
+ "causa_directa": "El conductor del vehículo de motor hizo caso omiso de los semáforos de luz que funcionaban correctamente y mostraban luz roja intermitente, entrando en la vía ferroviaria contra la señal de prohibición.",
+ "causas_sistemicas": "La aparición frecuente de anomalías en la barrera luminosa (debida al uso de arena en la rampa ascendente) puede erosionar la función de seguridad del paso a nivel: los residentes locales pueden conocer este fenómeno y cuestionar la validez de las señales. Además, la tripulación no registra por separado los consumos de arena, práctica incorrecta consolidada que dificulta la investigación precisa de incidentes relacionados con la barrera.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

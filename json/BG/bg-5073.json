@@ -1,0 +1,52 @@
+{
+ "id": "bg-5073",
+ "pais": "BG",
+ "erail_id": "BG-5073",
+ "md_es": "md-es/BG/2016/BG 13.04.2016 FR_Fire.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de la locomotora eléctrica nº 44081.8 que remolcaba el tren nº 8626 en el trayecto Aytos – Chernograd (Bulgaria)",
+ "fecha_suceso": "2016-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Aytos",
+  "provincia": null,
+  "pk": "254+000",
+  "linea": "Aytos – Chernograd",
+  "texto": "Vía nº 2, tramo entre las estaciones Aytos y Chernograd, antes de la rampa Karageorgievo, km 254+000"
+ },
+ "entidades": [
+  "BDŽ „Transporte de Pasajeros“ EOOD",
+  "BDŽ NKZH",
+  "BDŽ – PP EOOD",
+  "BZhK AD",
+  "Bulmarket Rail Cargo EOOD",
+  "Agencia Ejecutora „Administración Ferroviaria“"
+ ],
+ "resumen": "El 13 de abril de 2016, la locomotora eléctrica nº 44081.8 que remolcaba el tren de pasajeros nº 8626 (Burgas – Yambol – Plovdiv – Sofía) experimentó un incendio durante el trayecto entre las estaciones Aytos y Chernograd. El fuego se originó en la zona del convertidor de corriente de tracción del primer grupo, posiblemente por la destrucción mecánica de condensadores del grupo R-C. La tripulación intentó desacoplar la locomotora y extinguir el incendio sin éxito, y los bomberos tardaron en llegar. La locomotora quedó completamente calcinada y la catenaria cayó sobre la vía. La circulación en el tramo quedó interrumpida desde las 23:02 del 13/04 hasta las 19:03 del 16/04/2016.",
+ "causa_directa": "Estado insatisfactorio del equipo eléctrico de la locomotora nº 44081.8. La causa más probable es la destrucción mecánica de condensadores del grupo R-C para supresión de sobretensiones internas en el convertidor de corriente de tracción del primer grupo, cuyo líquido inflamable entró en contacto con elementos calientes del bastidor del convertidor e inició la combustión.",
+ "causas_sistemicas": "Parque de locomotoras obsoleto y muy amortizado; negligencia del personal de conducción respecto a la ignición; falta de activación de ninguna indicación ni protección de la locomotora pese a que el incendio ya había estallado; acciones inadecuadas de la tripulación al no desconectar los ventiladores ni el motor-ventilador, lo que avivó el fuego; interrupción de la extinción del incendio para repostar agua a los vehículos contra incendios.",
+ "recomendaciones": [
+  "Realización obligatoria de la inspección de las instalaciones contra incendios y protecciones básicas de todas las locomotoras.",
+  "Refuerzo del control sobre las inspecciones operativas de las locomotoras en los depósitos principales y secundarios, y en los puntos operativos.",
+  "Instalación de sensores adicionales junto a la instalación detectora de incendios y rociadores junto a la instalación extintora de incendios en las zonas de riesgo de incendio.",
+  "Modernización de las locomotoras de las series 44 y 45 mediante la construcción de nuevas instalaciones detectoras y extintoras de incendios.",
+  "Refuerzo del control sobre las inspecciones y comprobaciones relativas al estado del equipamiento eléctrico conforme al Reglamento para la reparación y mantenimiento de las locomotoras eléctricas de BDŽ.",
+  "Refuerzo del control sobre el cumplimiento de las normas para la admisión a la explotación de máquinas y aparatos eléctricos en las locomotoras.",
+  "Realización de formación periódica del personal de locomotoras sobre el dispositivo y funcionamiento de la instalación contra incendios y sobre las acciones en caso de incendio durante el movimiento.",
+  "Mejorar la coordinación en la interacción de los servicios operativos independientes en DN NKZHI con los transportistas ferroviarios licenciados en caso de accidentes e incidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-04-13",
+ "titulo_erail": "Fire in RS, 13-04-16, Aytos - Chernograd intersection (Bulgaria)",
+ "ubicacion_erail": "Aytos - Chernograd intersection",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

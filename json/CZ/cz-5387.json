@@ -1,0 +1,42 @@
+{
+ "id": "cz-5387",
+ "pais": "CZ",
+ "erail_id": "CZ-5387",
+ "md_es": "md-es/CZ/2017/CZ 19.07.2017 20180118_DI_Cejl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2474/2017/DI",
+ "titulo": "Colisión de tranvías en la parada Tkalcovská de Brno: el tranvía de línea 4 embistió al tranvía de línea 2 detenido",
+ "fecha_suceso": "2017-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Tkalcovská",
+  "provincia": "Brno",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía tranviaria, calle Cejl, espacio de la parada de tranvía Tkalcovská en Brno, en dirección al centro"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s."
+ ],
+ "resumen": "El 19 de julio de 2017 a las 7:13 h, el tranvía de la línea n.º 4 embistió la parte trasera del tranvía de la línea n.º 2 que estaba detenido en la parada Tkalcovská de Brno para el ascenso y descenso de pasajeros. Una pasajera del tranvía n.º 4 cayó a los escalones durante el impacto, golpeándose la cabeza, y falleció tras ser trasladada al Hospital Universitario de San Ana en Brno. El daño material ascendió a 214 278 Kč. La Inspección Ferroviaria checa clasificó el suceso como accidente grave.",
+ "causa_directa": "No detención del tranvía de la línea n.º 4 delante del tranvía detenido de la línea n.º 2 en el ámbito de la parada Tkalcovská.",
+ "causas_sistemicas": "Fallo del factor humano – conductor del tranvía de la línea n.º 4: incorrecta priorización al evaluar los estímulos percibidos durante la circulación; conducción según el campo visual sin garantizar la explotación segura del transporte ferroviario; falta de dedicación completa a la conducción al aproximarse a la parada Tkalcovská.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-07-19",
+ "titulo_erail": "Trains collision, 19-07-17, Cejl street (Czech Republic)",
+ "ubicacion_erail": "Cejl street",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.19983,
+ "lng": 16.6259037,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tkalcovská",
+ "estacion": "Tkalcovská"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-2578",
+ "pais": "CZ",
+ "erail_id": "CZ-2578",
+ "md_es": "md-es/CZ/2013/ZZ_Vodnany-02082013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2361/2013/DI",
+ "titulo": "Descarrilamiento del tren regional Os 18008 en el desvío n.º 2Sv de la estación de Vodňany (República Checa)",
+ "fecha_suceso": "2013-08-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vodňany",
+  "provincia": null,
+  "pk": "4,274",
+  "linea": "Číčenice – Volary (n.º 708 A)",
+  "texto": "Vía regional, estación de Vodňany, aguja con desvío automático n.º 2Sv, pk 4,274"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizácia estatal (SŽDC, gestor de la vía)",
+  "České dráhy, a. s. (transportista)"
+ ],
+ "resumen": "El 2 de agosto de 2013 a las 13:56 h, el tren regional de pasajeros Os 18008 descarriló al entrar en el desvío con aguja de retorno automático n.º 2Sv en la estación de Vodňany, en la línea Číčenice – Volary. La señal luminosa Sv2 no indicaba «Marcha asegurada», pero el maquinista no se detuvo ante la aguja ni comprobó su correcta posición. Los dos materiales rodantes de la composición Regionova (814.135-0 y 914.135-9) descarrilaron con los cuatro bogies; la composición recorrió 40 m descarrilada y se detuvo en el pk 4,314. No hubo heridos y el daño total ascendió a 246 950 Kč.",
+ "causa_directa": "El maquinista no respetó la indicación del gestor de la vía dada por la señal Sv2 antes de entrar en la aguja n.º 2Sv.",
+ "causas_sistemicas": "No detener el tren Os 18008 ante la aguja n.º 2Sv en la estación de Vodňany y no comprobar su correcto cambio. Además, se detectó una infracción por superación de la velocidad máxima permitida en 9 km/h al entrar en la estación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-02",
+ "titulo_erail": "Train derailment, 8/2/2013, Vodnany station (Czech Republic)",
+ "ubicacion_erail": "Vodnany station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1451243,
+ "lng": 14.1800109,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vodňany",
+ "estacion": "Vodňany"
+}

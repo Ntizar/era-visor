@@ -1,0 +1,42 @@
+{
+ "id": "uk-4982",
+ "pais": "GB",
+ "erail_id": "UK-4982",
+ "md_es": "md-es/UK/2015/UK 31.12.2015 R222016_Lamington_viaduct.md",
+ "modelo": "qwen4-max",
+ "expediente": "22/2016",
+ "titulo": "Fallo estructural por socavación en el viaducto de Lamington sobre el río Clyde, South Lanarkshire",
+ "fecha_suceso": "2015-12-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "South Lanarkshire",
+  "pk": null,
+  "linea": "West Coast Main Line (Lockerbie–Carstairs)",
+  "texto": "Viaducto de Lamington sobre el río Clyde, entre Lockerbie y Carstairs; deformación de la vía descendente sobre el pilar central del río"
+ },
+ "entidades": [
+  "Network Rail",
+  "Virgin West Coast"
+ ],
+ "resumen": "El 31 de diciembre de 2015, tras el alto caudal del río Clyde provocado por la tormenta Frank, el pilar central del viaducto de Lamington quedó parcialmente socavado, provocando una grave deformación de la vía. A las 07:28 el maquinista de un tren Pendolino de Virgin West Coast informó de un hundimiento al cruzar el viaducto, y los trenes siguientes pasaron a baja velocidad mientras se desplazaba un equipo de mantenimiento de vía de Network Rail. El equipo no encontró defectos significativos y se reanudó la circulación normal; a las 08:40 el servicio de pasajeros de las 05:57 de Crewe a Glasgow cruzó a unas 110 mph (177 km/h) y el personal observó grandes movimientos y «hundimientos ondulados» en la vía descendente. Se impuso una restricción de velocidad de emergencia y a las 08:52 se cerró la línea al comprobar que faltaba un bloque de piedra del pilar central y había grandes fracturas. No hubo heridos ni daños en los trenes, y la línea permaneció cerrada más de siete semanas, hasta el 22 de febrero de 2016.",
+ "causa_directa": "El pilar central del río del viaducto había sido parcialmente socavado por el alto caudal del río el día anterior, lo que provocó el colapso parcial de la sección de mampostería del pilar y la deformación de la vía al paso del tren.",
+ "causas_sistemicas": "El viaducto cruza un meandro que hace que el agua lave los laterales de los pilares y tenía cimientos poco profundos, por lo que en 2005 se identificó como de alto riesgo de socavación. El proyecto de protección permanente contra la socavación previsto para 2015 se aplazó a mediados de 2016 por falta de una aprobación ambiental. El proceso de precauciones especiales durante inundaciones (monitorización de niveles del río y cierre de la línea al superarse un nivel predeterminado) ya no se utilizaba, dejando sin mitigación eficaz más de 100 de las estructuras más vulnerables de Escocia, en parte porque los cambios organizativos en Network Rail provocaron pérdida de conocimiento y de titularidad de algunos problemas de estructuras. Además, los defectos del pilar central no habían sido abordados íntegramente por el mantenimiento planificado y no existía un nivel de referencia marcado en la estructura que permitiera comparar información topográfica de distintas fuentes.",
+ "recomendaciones": [
+  "A Network Rail: mejorar la gestión del riesgo de socavación en las estructuras sobre agua.",
+  "A Network Rail: mejorar la respuesta a los informes de defectos que afectan a estructuras sobre agua.",
+  "A Network Rail: mejorar la gestión de los procedimientos del centro de control."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye además cinco puntos de aprendizaje relacionados con la gestión eficaz del riesgo de socavación. La investigación se realizó conforme a la Directiva de Seguridad Ferroviaria 2004/49/CE.",
+ "fecha": "2015-12-31",
+ "titulo_erail": "Other event, 31-12-15, Lamington Viaduct (United Kingdom)",
+ "ubicacion_erail": "Lamington Viaduct",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "si-md-si-10885-final-report-med-postajama-rakovnik-in-kofljica-24-",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2019/si-10885 - final report, med postajama rakovnik in škofljica, 24. 9. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-28/2019/6",
+ "titulo": "Colisión del tren de pasajeros local n.º 3212 contra un camión en paso a nivel entre Ljubljana Rakovnik y Škofljica, pk 143.033",
+ "fecha_suceso": "2019-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ljubljana Rakovnik",
+  "provincia": null,
+  "pk": "143.033",
+  "linea": "n.º 80 (Metlika–Ljubljana)",
+  "texto": "Paso a nivel no protegido regulado y señalizado con señales de tráfico en la calle Pod Strahom, entre las estaciones de Ljubljana Rakovnik y Škofljica, vía única"
+ },
+ "entidades": [
+  "SŽ - Infrastruktura d.o.o.",
+  "SŽ - Potniški promet d.o.o.",
+  "Občina Škofljica"
+ ],
+ "resumen": "El 24/09/2019 a las 12:19 h, el tren de pasajeros local n.º 3212, que circulaba de Metlika a Ljubljana por la línea n.º 80, colisionó contra un vehículo motor de mercancías por carretera (Volvo 280 Euro 5, longitud total 9350 mm) en el paso a nivel no protegido del pk 143.033, entre las estaciones de Ljubljana Rakovnik y Škofljica. El camión invadió la zona peligrosa del paso a nivel justo cuando el tren se aproximaba, y el maquinista no pudo evitar la colisión porque el conductor introdujo el vehículo en la vía demasiado tarde. El tren impactó al camión a 64 km/h y recorrió 225,6 m hasta detenerse. Se produjeron heridas leves en un particular y daños materiales tanto en la DMG como en el camión.",
+ "causa_directa": "Visibilidad insuficiente desde la carretera hacia la vía en dirección a la estación de Škofljica debido a la vegetación que crece junto al lado derecho de la vía en la zona del paso a nivel y obstruye la vista hacia la línea. El conductor del camión no logró apartar el vehículo a tiempo de la zona peligrosa.",
+ "causas_sistemicas": "Vehículos de carga estacionados en el aparcamiento de la panadería Pečjak que invaden la franja de protección de la vía a 200 m antes del paso a nivel, reduciendo la visibilidad (causa indirecta). Concentración de elementos de infraestructura vial (dos intersecciones y un paso a nivel) en solo 35 m, lo que limita la capacidad de procesamiento del conductor. En los últimos 10 años se registraron tres accidentes similares en el mismo paso a nivel.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura vial, el Municipio de Škofljica: establecer la prohibición de circulación para vehículos motorizados de carretera de longitud superior a 4 m en el paso a nivel 143.033 hasta que se acuerde con la empresa Pečjak d.o.o. que estacione sus vehículos fuera de la franja ferroviaria.",
+  "Al gestor de la infraestructura ferroviaria, SŽ – Infrastruktura d.o.o.: eliminación de árboles y vegetación alta en la franja ferroviaria entre la vivienda Dolenjska cesta 432 y la línea ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0369249,
+ "lng": 14.5188276,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ljubljana Rakovnik",
+ "estacion": "Ljubljana Rakovnik"
+}

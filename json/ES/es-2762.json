@@ -1,0 +1,39 @@
+{
+ "id": "es-2762",
+ "pais": "ES",
+ "erail_id": "ES-2762",
+ "md_es": "md-es/ES/2013/ES 12.08.2013 IF_120813_100215_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0062/2013",
+ "titulo": "Descarrilamiento de vagoneta de electrificación entre Salomó y Valls por rotura de mangueta del eje trasero",
+ "fecha_suceso": "2013-08-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Salomó",
+  "provincia": "Tarragona",
+  "pk": "18+920",
+  "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
+  "texto": "Plena vía, tramo Valls – Roda de Bará, entre las estaciones de Salomó y Valls, municipio de Salomó"
+ },
+ "entidades": [
+  "Adif"
+ ],
+ "resumen": "El 12 de agosto de 2013 sobre las 09:12 horas descarriló la vagoneta de electrificación SC507 de Adif que realizaba trabajos de mantenimiento preventivo de la línea aérea de contacto en el tramo entre Salomó y Valls. El descarrilamiento se produjo en el PK 18+920 por la rotura de la mangueta derecha del segundo eje (eje trasero) del vehículo. La vagoneta recorrió unos 70 metros descarrilada hasta detenerse en el PK 18+850. Como consecuencia resultaron cuatro heridos leves, todos ellos operarios de electrificación a bordo.",
+ "causa_directa": "El descarrilamiento se produjo por fallo del material móvil, concretamente por la rotura de la mangueta derecha del segundo eje según el sentido de la marcha.",
+ "causas_sistemicas": "El plan de mantenimiento de las vagonetas VLD EL preveía el desmontaje de cajas de grasa y la inspección de ejes mediante ultrasonidos y magnetoscopía únicamente en la intervención IM (cada 10 años), sin realizar estas comprobaciones en intervenciones intermedias IS1 e IS2, lo que podía dificultar la detección temprana del deterioro del eje.",
+ "recomendaciones": [
+  "Adif (62/13-1): Estudiar la posibilidad de modificar los planes de mantenimiento de vehículos similares (vagonetas, dresinas, etc.) para que las operaciones de desmontaje de cajas de grasa e inspecciones de ejes mediante ultrasonidos y magnetoscopía se realicen en un mayor número de intervenciones, sin limitarse sólo a las de mayor nivel, con objeto de acortar el tiempo entre las citadas intervenciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-12",
+ "titulo_erail": "Train derailment, 8/12/2013, Between Salomó and Vilabella, (Tarragona) (Spain)",
+ "ubicacion_erail": "Between Salomó and Vilabella, (Tarragona)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

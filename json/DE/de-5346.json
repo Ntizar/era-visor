@@ -1,0 +1,42 @@
+{
+ "id": "de-5346",
+ "pais": "DE",
+ "erail_id": "DE-5346",
+ "md_es": "md-es/DE/2017/DE-5346 - Interim Statement -06_Zwischenbericht_Muenchen_Riem_Ubf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-02/003-3323",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación München-Riem Ubf (Alemania)",
+ "fecha_suceso": "2017-02-06",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "München-Riem Ubf",
+  "provincia": null,
+  "pk": "75",
+  "linea": "5600",
+  "texto": "Vía 81 de la estación München-Riem Ubf, PK 75 de la línea 5600"
+ },
+ "entidades": [
+  "Oficina Federal de Investigación de Accidentes Ferroviarios"
+ ],
+ "resumen": "El 6 de febrero de 2017 hacia las 21:15 h, el tren de mercancías KT 62902 en circulación de München-Riem Ubf a Hamburg-Billwerder Ubf descarriló en la vía 81 de la estación München-Riem Ubf. El bogie posterior del tercer vagón portacontenedores descarriló a la derecha en el sentido de la marcha. No hubo heridos ni muertos, pero se produjeron daños materiales en el material rodante y en la infraestructura.",
+ "causa_directa": "Se presume que el vagón afectado fue elevado durante la manipulación de contenedores, haciendo que al menos un juego de ruedas perdiera la guiada en vía. Dicho juego de ruedas ya se encontraba al inicio de la circulación con el canto de la rueda sobre la superficie de rodadura del raíl derecho.",
+ "causas_sistemicas": "En el marco del tratamiento del vagón y de la preparación del tren, el descarrilamiento pasó desapercibido, lo que indica deficiencias en los procesos de inspección y control previo a la salida del tren.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-02-06",
+ "titulo_erail": "Train derailment, 06-02-17, München-Riem Ubf (Germany)",
+ "ubicacion_erail": "Bft München-Riem Ubf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1458531,
+ "lng": 11.6979837,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "München-Riem Ubf",
+ "estacion": "München-Riem Ubf"
+}

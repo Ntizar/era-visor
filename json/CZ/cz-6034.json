@@ -1,0 +1,45 @@
+{
+ "id": "cz-6034",
+ "pais": "CZ",
+ "erail_id": "CZ-6034",
+ "md_es": "md-es/CZ/2019/CZ-6034 - 20200228_Hradec_Moravice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2788/2019/DI",
+ "titulo": "Colisión del tren regional de pasajeros Os 23477 con un camión en el paso a nivel P7812 entre Moravice y Hradec nad Moravicí",
+ "fecha_suceso": "2019-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "4,982",
+  "linea": "Opava východ – Hradec nad Moravicí",
+  "texto": "Vía entre la desviación de Moravice y el punto de control de tráfico D3 Hradec nad Moravicí, paso a nivel P7812 en el pk 4,981; lugar de colisión en el pk 4,982"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 30 de julio de 2019, el tren regional de pasajeros Os 23477 colisionó con un camión formado por tractor de semirremolques y semirremolque en el paso a nivel P7812 entre la desviación de Moravice y el punto de control de tráfico D3 Hradec nad Moravicí. El camión invadió indebidamente el paso a nivel en el momento en que se aproximaba el tren, a una velocidad de 57 km/h. El maquinista actuó correctamente al detectar la situación y activar el freno de emergencia, pero no pudo evitar la colisión. Se produjeron 9 heridos y daños totales de 4 292 665 CZK.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P7812 en el momento en que se aproximaba a él el tren Os 23477.",
+ "causas_sistemicas": "La disposición espacial del cruce de las carreteras de clase I nº 57 y de clase III nº 44346, situado inmediatamente detrás del paso a nivel sin carriles de enlace o de giro que faciliten el cambio entre carretera secundaria y principal, influyó negativamente en la conducta del conductor del camión. Además, el operador de la vía SŽDC no explotó la vía conforme a las normas al evaluar la protección del paso a nivel sin comprobar la intensidad real del tráfico rodante, y el gestor viario SSMSK no aseguró el trazado correcto de las señales de tráfico horizontales antes del paso a nivel.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a asegurar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria destinadas a elevar el nivel de seguridad y prevenir accidentes en pasos a nivel, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel se proyecte, instale y apruebe únicamente equipamiento de señalización luminoso complementado con barreras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-30",
+ "titulo_erail": "Level crossing accident, 30-07-19, level crossing No. P7812 between Hradec nad Moravicí operating control point and Odbocka Moravice junction point (Czech Republic)",
+ "ubicacion_erail": "level crossing No. P7812 between Hradec nad Moravicí operating control point and Odbocka Moravice junction point",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8775576,
+ "lng": 17.875936,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hradec nad Moravicí",
+ "estacion": "Hradec nad Moravicí"
+}

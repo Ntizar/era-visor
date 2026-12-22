@@ -1,0 +1,46 @@
+{
+ "id": "pt-md-pt-15-01-2017-ri-2019-03-inv-20170115-descarrilamento-livra-",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2017/PT 15.01.2017 RI_2019_03_Inv_20170115_Descarrilamento_LivraÃ§Ã£o_pub.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2019/03",
+ "titulo": "Descarrilamiento del tren n.º 868 a la entrada de la estación de Livração, en la Linha do Douro, el 15-01-2017",
+ "fecha_suceso": "2017-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Livração",
+  "provincia": null,
+  "pk": null,
+  "linea": "Linha do Douro",
+  "texto": "Entrada de la estación de Livração"
+ },
+ "entidades": [
+  "GPIAAF",
+  "IP (Infraestruturas de Portugal)",
+  "CP (Comboios de Portugal)"
+ ],
+ "resumen": "El 15 de enero de 2017 se produjo el descarrilamiento parcial del tren n.º 868 a la entrada de la estación de Livração, en la Linha do Douro. El suceso estuvo relacionado con una avería en un brazo del balanceo de una AMV (unidad triple diésel) serie 592.2, que presentaba fisuras no detectadas durante las inspecciones de mantenimiento. Los trabajadores implicados ocultaron el fallo y la avería en la AMV, lo que contribuyó al descarrilamiento. La investigación identificó factores humanos y organizacionales como parte causal del accidente.",
+ "causa_directa": "Rotura del brazo del balanceo de la AMV por fisuras preexistentes no detectadas, combinada con el paso por aguja en desvío (talonamiento) en falso, agravado por la ocultación del fallo por parte de los trabajadores implicados.",
+ "causas_sistemicas": "Las fisuras en el brazo del balanceo no fueron detectadas por los procedimientos de mantenimiento vigentes ni por personal especializado. Persistía entre los trabajadores ferroviarios operativos la percepción de sanción disciplinaria ante fallos, lo que motivó la ocultación del fallo y la avería. La cultura de seguridad aún no había alcanzado un efectivo clima de confianza mutua en el sector.",
+ "recomendaciones": [
+  "Revisar los procedimientos de inspección y mantenimiento para detectar fisuras no visibles a simple vista en componentes críticos como el brazo del balanceo de las AMV, acompañada del refuerzo de medios y recursos necesarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.2168329,
+ "lng": -8.1556966,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Livração",
+ "estacion": "Livração"
+}

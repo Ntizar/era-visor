@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-300407-190707-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-300407-190707-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0027/2007",
+ "titulo": "Arrollamiento de una persona en el paso entre andenes de la estación de San Sebastián (Guipúzcoa)",
+ "fecha_suceso": "2007-04-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Sebastián",
+  "provincia": "Guipúzcoa",
+  "pk": "622,516",
+  "linea": "Madrid-Hendaya",
+  "texto": "Paso entre andenes de la estación de San Sebastián, vía 1, línea Madrid-Hendaya"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "Una mujer de 23 años resultó arrollada y fallecida al cruzar el paso entre andenes de la estación de San Sebastián, en lugar de utilizar el paso inferior con ascensores disponible. El hecho ocurrió a las 22:06 del 30 de abril de 2007 cuando entraba el tren de Cercanías 26877 de Renfe. La víctima hizo caso omiso de las advertencias del maquinista y del jefe de circulación de la estación.",
+ "causa_directa": "La víctima utilizó indebidamente el paso entre andenes para cruzar las vías en lugar del paso inferior existente en la estación, invadiendo la vía de forma imprudente sin percatarse de la llegada del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar un estudio para impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar las vías del ferrocarril.",
+  "Tener en consideración la posible eliminación de los dos pasos entre andenes existentes en la estación de San Sebastián, manteniéndose solo en el caso de ser estrictamente necesarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

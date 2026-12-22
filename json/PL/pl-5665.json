@@ -1,0 +1,53 @@
+{
+ "id": "pl-5665",
+ "pais": "PL",
+ "erail_id": "PL-5665",
+ "md_es": "md-es/PL/2018/PL 10.05.2018 RAPORT WRONKI.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/02/2019",
+ "titulo": "Descarrilamiento del tren TME 484028/9 en estación de Wronki, línea 351 Poznań Główny – Szczecin Główny",
+ "fecha_suceso": "2018-05-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wronki",
+  "provincia": null,
+  "pk": "50,474",
+  "linea": "351 Poznań Główny – Szczecin Główny",
+  "texto": "Estación de Wronki, vía nº 1, pk 50,474"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "CTL Logistics Sp. z o.o.",
+  "WWK Łapy"
+ ],
+ "resumen": "El 10 de mayo de 2018 a las 16:12 se produjo el descarrilamiento del tren TME 484028/9 con destino Łaziska Średnie – Police Chemia, conducido por la locomotora ET22-408 del operador CTL Logistics Sp. z o.o., en la estación de Wronki (vía nº 1, pk 50,474 de la línea 351). La causa directa fue el arrancamiento del muñón derecho del eje del segundo juego de ruedas del primer bogie del octavo vagón (nº 84515331491-7). El suceso quedó clasificado como categoría B11.",
+ "causa_directa": "Arrancamiento del muñón derecho del eje del segundo juego de ruedas del primer bogie del octavo vagón nº 84515331491-7, provocado por el bloqueo de los rodamientos de rodadura y la ejecución incorrecta del mantenimiento P5 con elementos de rodamiento usados de distintos fabricantes y años de fabricación.",
+ "causas_sistemicas": "Supervisión insuficiente del mantenimiento por parte del responsable ECM; ausencia de procedimientos de documentación de recepciones parciales intermedias en el MMS; ausencia de la función del comisario de recepción en el sistema MMS; falta de requisitos para contratistas de mantenimiento P4/P5; ausencia de normativa interna que determine las funciones detalladas del comisario de recepción.",
+ "recomendaciones": [
+  "Operadores ferroviarios y responsables de mantenimiento: fijar los rodamientos en las cajas de grasa mediante tornillos nuevos y arandelas de seguridad tras el montaje en los muñones.",
+  "Empresas de revisiones P3, P4 y P5: estampar en las arandelas de seguridad características individuales de identificación del trabajador y fecha de montaje.",
+  "Responsables de mantenimiento de vagones de mercancías (ECM): introducir la obligación de sustituir rodamientos por nuevos hasta los 25 años de explotación durante revisiones P4/P5.",
+  "Entidades responsables del mantenimiento: verificar los sistemas MMS e incluir requisitos detallados para contratistas P4/P5 y tareas detalladas para comisarios de recepción.",
+  "PKP PLK S.A.: equipar los dispositivos dSAT existentes en la línea 351 con dispositivos para ambas vías.",
+  "PKP PLK S.A.: dotar sistemáticamente de dispositivos de detección de averías del material rodante las líneas en explotación basándose en análisis de riesgos.",
+  "CTL Logistics: aumentar la supervisión de la ejecución de los procedimientos del MMS y garantizar supervisión detallada de proveedores como WWK Łapy.",
+  "WWK Łapy: aumentar la supervisión y el control de calidad de las reparaciones de material rodante realizadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-05-10",
+ "titulo_erail": "Train derailment, 10-05-18, Wronki (Poland)",
+ "ubicacion_erail": "Wronki",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7050338,
+ "lng": 16.3861889,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wronki",
+ "estacion": "Wronki"
+}

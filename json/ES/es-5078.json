@@ -1,0 +1,44 @@
+{
+ "id": "es-5078",
+ "pais": "ES",
+ "erail_id": "ES-5078",
+ "md_es": "md-es/ES/2016/ES 17.04.2016 171017-160417-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0021/2016",
+ "titulo": "Colisión por alcance en la estación de Hernani (Guipúzcoa) entre trenes de Renfe Viajeros y Renfe Mercancías",
+ "fecha_suceso": "2016-04-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hernani",
+  "provincia": "Guipúzcoa",
+  "pk": "616+351",
+  "linea": "100 Hendaya a Madrid Chamartín",
+  "texto": "Estación de Hernani, vía 2 (tren 26882) colisiona con vagón de cola del tren 82692 estacionado en vía 4"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Renfe Mercancías",
+  "Adif"
+ ],
+ "resumen": "El 17 de abril de 2016 a las 21:34 h, en la estación de Hernani (Guipúzcoa), se produjo una colisión por alcance entre el tren 26882 de Renfe Viajeros y el tren 82692 de Renfe Mercancías. El coche de cabeza del tren 26882, al entrar a la vía 2, colisionó con el vagón de cola del tren 82692 que estaba estacionado en la vía 4, rebasando el piquete de las vías 2-4. El accidente fue provocado por el fallo del circuito de vía CVA4, que no detectó la presencia del último vagón del tren 82692 debido a la falta de shuntado causada por el exceso de óxido en los carriles. Como resultado, cinco viajeros resultaron heridos y se produjeron daños materiales.",
+ "causa_directa": "Fallo del circuito de vía CVA4, al no detectar la presencia del último vagón del tren 82692 estacionado sobre él y rebasando el piquete de las vías 2-4. La no ocupación eléctrica del circuito permitió al enclavamiento establecer itinerario por vía 2 al tren 26882. Como factor coadyuvante, el jefe del CTC no comprobó la longitud de la vía frente a la del tren ni verificó de forma fehaciente la liberación del circuito CVA4.",
+ "causas_sistemicas": "Exceso de óxido en los carriles de la vía 4 (poco utilizada) que impidió el shuntado del circuito CVA4, aspecto no contemplado en las actividades de mantenimiento preventivo de la vía. No completa verificación del funcionamiento del circuito CVA4 en la revisión de mantenimiento realizada el 27/1/2014. Ausencia en el SGS de Adif de un procedimiento específico para la vigilancia del estado de la superficie del carril (óxido) y de un procedimiento para la vigilancia y mantenimiento de circuitos de vía.",
+ "recomendaciones": [
+  "21/2016-1 (Destinatario: AESF / Implementador: Adif): Incluir en los cursos de reciclaje del personal de circulación la necesidad de verificar de forma fehaciente la liberación de circuitos eléctricos en vías poco utilizadas y comprobar la longitud de las vías de estacionamiento frente a la de los trenes.",
+  "21/2016-2 (Destinatario: AESF / Implementador: Adif): Establecer un plan de inspección del óxido en los desvíos de la red ferroviaria que dan acceso desde vía general a desviadas, comprobando el correcto shuntado de los circuitos de vía y procediendo a su limpieza.",
+  "21/2016-3 (Destinatario: AESF / Implementador: Adif): Incluir en el Procedimiento SGSC-PO-24.00.08 de vigilancia de infraestructura y vía la revisión del exceso de óxido como elemento a tratar, con el fin de impedir posibles defectos de shuntado.",
+  "21/2016-4 (Destinatario: AESF / Implementador: Adif): Incluir en el SGS de Adif un procedimiento para la vigilancia y mantenimiento de los circuitos de vía que permita la detección de problemas de shuntado tanto en situación de circuito libre como ocupado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-04-17",
+ "titulo_erail": "Trains collision, 17-04-16, Hernani station (Guipúzcoa) (Spain)",
+ "ubicacion_erail": "Hernani station (Guipúzcoa)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "cz-6212",
+ "pais": "CZ",
+ "erail_id": "CZ-6212",
+ "md_es": "md-es/CZ/2020/CZ-6212_Revnice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-740/2020/DI",
+ "titulo": "Descarrilamiento del tren de servicio Služ 57394 y colisión con vehículo ferroviario especial en la estación de Řevnice",
+ "fecha_suceso": "2020-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Řevnice",
+  "provincia": null,
+  "pk": "23,834",
+  "linea": "Praha-Smíchov – Beroun",
+  "texto": "Aguja n.º 9 en el pk 23,834; lugar del descarrilamiento en el aparato de desvío Vk2 en el pk 23,777 en la 5. SK"
+ },
+ "entidades": [
+  "Správa železnic"
+ ],
+ "resumen": "El 28 de febrero de 2020, durante trabajos de reparación en el desvío n.º 9 de la estación de Řevnice, este fue desconectado del accionamiento mecánico y del enclavamiento central sin adoptar las medidas de tráfico correspondientes. El tren de servicio Služ 57394 entró en la estación con la señal de entrada dispuesta hacia la 5. SK a través del desvío n.º 9, lo que provocó su descarrilamiento en el aparato de desvío Vk2 y la colisión con un vehículo ferroviario de tracción especial detenido. No hubo fallecidos ni heridos; el daño total se cuantificó en 237 987 Kč.",
+ "causa_directa": "Circulación no intencionada del tren de servicio Služ 57394 a través del desvío n.º 9 en la estación de Řevnice conmutado en la dirección (de desvío) incorrecta hacia la 5. SK.",
+ "causas_sistemicas": "Desconexión del desvío n.º 9 de la estación de Řevnice del aparato de cambio de aguja mecánico y del enclavamiento central sin la adopción de las medidas de tráfico correspondientes en el marco de los trabajos de reparación. Los técnicos de señalización no informaron al jefe de estación ni al señalero del St 2 del desconectamiento del desvío, y ninguno de los empleados implicados se aseguró de que el desvío quedara en la posición correcta tras la manipulación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-28",
+ "titulo_erail": "Train derailment, 28-02-20, Revnice station (Czech Republic)",
+ "ubicacion_erail": "Revnice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9165148,
+ "lng": 14.2386891,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Řevnice",
+ "estacion": "Řevnice"
+}

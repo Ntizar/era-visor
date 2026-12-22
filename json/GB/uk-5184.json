@@ -1,0 +1,48 @@
+{
+ "id": "uk-5184",
+ "pais": "GB",
+ "erail_id": "UK-5184",
+ "md_es": "md-es/UK/2016/UK 05.10.2016 R142017_171026_Alice_Holt.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2017",
+ "titulo": "Accidente mortal de usuario de scooter de movilidad en el paso a nivel de peatones de Alice Holt, Bentley (Hampshire)",
+ "fecha_suceso": "2016-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bentley",
+  "provincia": "Hampshire",
+  "pk": null,
+  "linea": "línea de ramal de Alton (Alton single / Down Bentley Loop)",
+  "texto": "Paso a nivel de peatones de Alice Holt, punto 44 millas 20 cadenas medido desde Waterloo por la ruta anterior vía Tongham, en el extremo este de la estación de Bentley; cruza la línea Alton single y el Down Bentley Loop"
+ },
+ "entidades": [
+  "Network Rail",
+  "South West Trains",
+  "Consejo del Condado de Hampshire"
+ ],
+ "resumen": "A las 16:20 horas del miércoles 5 de octubre de 2016, el tren de pasajeros 1A54, servicio de las 16:15 de Alton a London Waterloo, alcanzó y causó la muerte al usuario de un scooter de movilidad en el paso a nivel de peatones de Alice Holt, en Bentley (Hampshire). Este paso es pasivo: los usuarios deben mirar y escuchar si se acercan trenes antes de decidir si es seguro cruzar. Las imágenes de CCTV sugieren que el usuario había cruzado previamente de forma segura, y no está claro por qué decidió cruzar cuando no era seguro; es probable que no viera el tren o juzgara mal su tiempo de llegada, quizá por el resplandor del sol. La visibilidad estaba limitada por el diseño del paso, en particular la vallada, y el usuario no reaccionó a la bocina del tren, posiblemente porque no la oyó. La RAIB comprobó que las directrices de Network Rail para gestores de pasos a nivel no incluían consejos sobre el uso por scooters de movilidad ni consideraban a estos usuarios vulnerables.",
+ "causa_directa": "El usuario del scooter de movilidad comenzó a cruzar la vía cuando no era seguro hacerlo.",
+ "causas_sistemicas": "Factores causales: el usuario probablemente no sabía que era inseguro cruzar con el frontal del scooter en la línea blanca; no se detuvo ante el aviso sonoro de la bocina al pasar el tren la placa de silbato, posiblemente por no ser consciente del sonido; continuó cruzando tras pasar la apertura de la valla; y los arreglos del paso restringían su oportunidad de ver los trenes que se aproximaban. Factor subyacente probable: el proceso de gestión de pasos a nivel de Network Rail no tuvo plenamente en cuenta el uso por parte de scooters de movilidad.",
+ "recomendaciones": [
+  "A Network Rail: revisar y, cuando sea necesario, modificar sus procesos de gestión de pasos a nivel pasivos para tener en cuenta el uso por personas en scooters de movilidad, considerando tamaño, velocidad y características de giro de los scooters, la posición de la cabeza del usuario respecto al suelo y al vehículo, y el uso creciente de estos vehículos.",
+  "A Network Rail: que las evaluaciones de riesgo de cada paso a nivel consideren la probabilidad de uso por scooters de movilidad y si es necesario y razonablemente practicable mejorar los arreglos del paso (áreas de decisión seguras, mejora de líneas de visión, avisos visuales/táctiles).",
+  "A Network Rail: educar a los usuarios de scooters de movilidad sobre cómo cruzar la vía de forma segura mediante publicidad dirigida, colaboración con grupos de interés, redes sociales y sitios web, con contenido coherente con la evaluación de riesgos (p. ej., girar perpendicularmente a la vía antes de decidir cruzar)."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Acciones ya adoptadas: Network Rail rebajó las tres vallas del paso de Alice Holt y ensanchó el camino de acceso del lado sur; el repavimentado figura como recomendación en la evaluación de riesgos de noviembre de 2016. Se actualizaron las guías de censo de pasos a nivel (LCG02 versiones 2 y 3) incluyendo a los usuarios de scooters como usuarios vulnerables con un 50 % de tiempo de cruce adicional. RSSB registró 95 incidentes con scooters de movilidad y sillas motorizadas en pasos a nivel desde 2002 (12 con lesiones) y siete incidentes en Alice Holt entre 2006 y el accidente.",
+ "fecha": "2016-10-05",
+ "titulo_erail": "Level crossing accident, 05-10-16, Alice Holt footpath crossing (United Kingdom)",
+ "ubicacion_erail": "Alice Holt footpath crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1812254,
+ "lng": -0.8681985,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bentley",
+ "estacion": "Bentley"
+}

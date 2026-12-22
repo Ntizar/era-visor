@@ -1,0 +1,48 @@
+{
+ "id": "bg-2062",
+ "pais": "BG",
+ "erail_id": "BG-2062",
+ "md_es": "md-es/BG/2012/Fire_in_RS_Shumen_19.12.2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de la locomotora eléctrica n.º 42081.0 del tren de pasajeros n.º 90101 en la estación de Shumen",
+ "fecha_suceso": "2012-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Shumen",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Segunda vía de recepción-expedición (VRE), estación de ferrocarril de Shumen"
+ },
+ "entidades": [
+  "BDZ - Passenger services EOOD",
+  "Holding BDZ ЕАД",
+  "EA «Administración Ferroviaria»",
+  "SE «NCRI»"
+ ],
+ "resumen": "El 19/12/2012, alrededor de las 11:38, la locomotora eléctrica n.º 42081.0 que trataba el tren de pasajeros n.º 90101 se incendió mientras estaba estacionada en la segunda vía de la estación de Shumen, cinco minutos después de desembarcar los pasajeros. El fuego se originó en el panel de control de la primera cabina por un cortocircuito eléctrico en los cables conectados al interruptor de control 370. A pesar de las medidas de extinción por parte de la dotación y del personal de estación, el fuego creció con gran intensidad, alcanzando temperatures superiores a 1085 °C y quemando la catenaria y los fuelles de goma del coche contiguo. El fuego fue extinguido por bomberos a las 12:50.",
+ "causa_directa": "Cortocircuito eléctrico primario en los cables operativos conectados al interruptor de control 370 montado en la columna central del Panel de Control en la 1ª cabina de la locomotora eléctrica, provocado por envejecimiento del aislamiento, humedad, vibración, conexiones flojas y malfuncionamiento de contactos del interruptor.",
+ "causas_sistemicas": "Presencia de materiales combustibles en la cabina; ausencia de sistema de alarma contra incendios en las locomotoras serie 42000; malas condiciones atmosféricas (viento fuerte desde la locomotora hacia los vagones); ausencia de miembro de la brigada en la cabina trasera; práctica generalizada de no realizar pruebas de alcoholímetro a las dotaciones por falta de equipos íntegros y calibrados en los depósitos.",
+ "recomendaciones": [
+  "Director Ejecutivo de EA «Administración Ferroviaria»: celebrar reunión extraordinaria informativa de brigadas de locomotoras sobre procedimientos de seguridad contra incendios y emergencias (plazo: 28.06.2013).",
+  "Director Ejecutivo de EA «Administración Ferroviaria»: unificar extintores portátiles por tipo y planos de ubicación para todas las series de locomotoras eléctricas en servicio (plazo: 28.06.2013).",
+  "Director Ejecutivo de EA «Administración Ferroviaria»: inspección puntual de todas las locomotoras eléctricas de Holding BDZ conforme a normas de reparación y mantenimiento (plazo: 30.08.2013).",
+  "Director Ejecutivo de EA «Administración Ferroviaria»: inspección puntual de funcionalidad de sistemas de alarma y extinción de incendios de todas las locomotoras eléctricas de Holding BDZ (plazo: 28.06.2013).",
+  "Director Ejecutivo de EA «Administración Ferroviaria»: organizar inspecciones sobre cumplimiento de requisitos médicos y psicológicos previos al turno para el personal ferroviario (plazo: 28.06.2013).",
+  "Director Ejecutivo de Holding BDZ ЕАД: adoptar medidas para cumplir e implementar requisitos de la Ordenanza № 13 de 30.12.2005 sobre condiciones de trabajo sanas y seguras (plazo: 31.07.2013).",
+  "Director Ejecutivo de Holding BDZ ЕАД: estudiar instalación adicional de medios avanzados de extinción por aerosol en cabina y compartimento motor del material rodante de tracción (plazo: 30.09.2013)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-12-19",
+ "titulo_erail": "Fire in RS, 12/19/2012, Shumen Railway Station (Bulgaria)",
+ "ubicacion_erail": "Shumen Railway Station",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

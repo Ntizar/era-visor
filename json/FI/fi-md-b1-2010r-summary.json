@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-b1-2010r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B1-2010R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de coches de pasajeros contra barrera ferroviaria y edificio de oficinas en la Estación Central de Helsinki, Finlandia",
+ "fecha_suceso": "2010-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Estación Central de Ferrocarril de Helsinki",
+  "provincia": null,
+  "pk": null,
+  "linea": "depósito de Ilmala – Estación Central de Helsinki",
+  "texto": "Vía 13 o 14 de la estación, al final de la vía, durante maniobra de empuje desde el depósito de Ilmala a 4,5 km"
+ },
+ "entidades": [
+  "Agencia de Transporte de Finlandia"
+ ],
+ "resumen": "El 4 de enero de 2010, cuatro coches de pasajeros que se habían separado de un tren maniobrado desde el depósito de Ilmala chocaron contra una barrera ferroviaria al final de la vía en la Estación Central de Helsinki a unos 35 km/h. El primer coche de dos pisos impactó contra la barrera, el tope de hormigón y la pared del edificio de oficinas, penetrando parcialmente en el mismo. Una persona resultó levemente herida y los daños materiales ascendieron a 825 000 €. El accidente fue provocado por el desprendimiento del eslabón de enganche congelado durante la maniobra de empuje.",
+ "causa_directa": "El desprendimiento del eslabón de enganche del gancho durante la maniobra de empuje provocó que el tren se partiera en dos. El eslabón se elevó fuera del gancho al comprimirse los topes de los coches, agravado porque el enganche de tornillo no se había apretado correctamente y la visibilidad era deficiente por hielo y nieve.",
+ "causas_sistemicas": "Falta de instrucciones claras sobre el apriete del enganche de tornillo; iluminación deficiente entre coches; falta de deshielo con frecuencia suficiente (último deshielo nueve días antes); agua del desagüe del lavabo del coche-restaurante aumentó la formación de hielo; ausencia de formación al personal del coche-restaurante sobre dispositivos de seguridad.",
+ "recomendaciones": [
+  "Elaborar instrucciones inequívocas relativas al apriete del enganche de tornillo en los distintos tipos de coches.",
+  "Elaborar instrucciones sobre el uso del freno de mano para garantizar que los coches permanezcan inmóviles mientras se liberan los frenos mediante el «ordeño».",
+  "Organizar formación para el personal del coche-restaurante sobre el uso de dispositivos importantes por razones de seguridad.",
+  "Elaborar un plan de preparación para circunstancias excepcionales para el control de la circulación.",
+  "Recordar que los coches y espacios entre coches deben deshelarse con frecuencia suficiente para permitir inspecciones necesarias; si no puede inspeccionarse un espacio entre coches por hielo, el coche debe remitirse siempre para su deshielo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

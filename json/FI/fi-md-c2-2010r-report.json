@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c2-2010r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/C2-2010R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C2/2010R",
+ "titulo": "Descarrilamiento de tres vagones de un tren de mercancías en la estación de clasificación de Joensuu, Finlandia",
+ "fecha_suceso": "2010-03-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Joensuu",
+  "provincia": null,
+  "pk": null,
+  "linea": "Joensuu–Uimaharju",
+  "texto": "Estación de clasificación de Joensuu, sección de la estación de tráfico de Peltola, vía 061"
+ },
+ "entidades": [
+  "Autoridad de Seguridad del Transporte de Finlandia"
+ ],
+ "resumen": "El 24 de marzo de 2010 a las 13:12, tres vagones vacíos de un tren de mercancías (tren 4719) descarrilaron en la estación de clasificación de Joensuu al partir hacia Uimaharju por la vía 061. El descarrilamiento se debió a que dos topes de detención no se retiraron de la vía antes de la salida. Se dañó la vía en un tramo de 700 metros, cuatro agujas y un poste eléctrico ferroviario. El accidente causó perturbaciones en el tráfico durante cuatro horas, con sustitución de trenes de pasajeros por autobuses. Los costes totales fueron de 10 000 €.",
+ "causa_directa": "Se habían olvidado dos topes de detención en la vía cuando el tren comenzó a moverse, lo que provocó que los últimos vagones descarrilaran al encajarse los topes en el cruzamiento de agujas.",
+ "causas_sistemicas": "La radio de la estación de clasificación cayó al foso de las mangueras de freno y su recuperación distrajo la atención del inspector de frenos, quien entonces olvidó retirar los topes de detención de la vía derecha.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Centro de investigación de accidentes no emite nuevas recomendaciones de seguridad porque la Autoridad de Seguridad del Transporte ya ha dictado disposiciones claras sobre inspección de aptitud para la circulación y comunicación estandarizada.",
+ "fecha": "2010-03-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.6000931,
+ "lng": 29.7770726,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Joensuu",
+ "estacion": "Joensuu"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "fr-md-rapport-millau-241104",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2004/Rapport_Millau-241104.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2004-009",
+ "titulo": "Colisión entre tren y semirremolque inmovilizado en el paso a nivel n.º 71 de Millau (Aveyron)",
+ "fecha_suceso": "2004-11-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Aveyron",
+  "pk": null,
+  "linea": "Béziers–Neussargues",
+  "texto": "Paso a nivel n.º 71, intersección con la carretera nacional n.º 9 (RN 9), avenida Édouard Alfred Martel, núcleo urbano de Millau"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF",
+  "DDE",
+  "France Télécom"
+ ],
+ "resumen": "El 24 de noviembre de 2004, hacia las 17h07, un semirremolque quedó inmovilizado sobre la vía férrea en el paso a nivel n.º 71 de Millau a la llegada del tren Gran Línea n.º 5941 (París-Béziers). A pesar de un frenado de emergencia, el tren no pudo detenerse antes del choque. El accidente causó tres heridos leves. En el momento del suceso se estaban ejecutando obras viarias en las inmediaciones del paso a nivel, lo que contribuía al riesgo de congestión.",
+ "causa_directa": "Error de conducción del conductor del conjunto rodoviario, que avanzó sobre el paso a nivel sin asegurarse previamente de que tenía espacio para liberarlo por completo.",
+ "causas_sistemicas": "El entorno del paso a nivel, situado en zona urbana, estaba sujeto a congestiones frecuentes de tráfico. Las obras viarias ejecutadas en las proximidades del PN no habían integrado el riesgo adicional de congestión de la vía férrea que generaban, y existía una falta de coordinación entre los distintos intervinientes (DDE, SNCF, Ayuntamiento de Millau, France Télécom). Además, los paneles luminosos de advertencia habían sido neutralizados durante los trabajos sin que esta neutralización fuera aparente para los usuarios.",
+ "recomendaciones": [
+  "R1 (Ayuntamiento de Millau): estudiar medios para mejorar la percepción del paso a nivel, por ejemplo mediante señalización horizontal (franjas de cebra) de la zona que debe mantenerse libre.",
+  "R2 (Instancia central de coordinación de la política nacional de mejora de la seguridad de los pasos a nivel): para pasos a nivel sujetos a frecuentes atascos, promover disposiciones que permitan evitar el accidente o reducir su gravedad en caso de bloqueo de un vehículo en la vía férrea: refuerzo de la percepción de las zonas libres, espacio de liberación lateral para un vehículo atrapado.",
+  "R3 (DSCR, Sétra): en las guías y materiales de formación sobre señalización temporal de obras, llamar la atención sobre las precauciones que deben tomarse durante los trabajos situados en las inmediaciones de un paso a nivel. Los responsables deben asegurarse de no aumentar los riesgos de ocupación de la vía férrea y adoptar las disposiciones necesarias con todas las partes interesadas, incluida la SNCF."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2004-11-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

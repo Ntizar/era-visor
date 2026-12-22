@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-050407-140907",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_050407_140907.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "022/2007",
+ "titulo": "Arrollamiento de peatón en paso a nivel de La Garriga (Barcelona), línea 222 Barcelona-Ripoll",
+ "fecha_suceso": "2007-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "La Garriga",
+  "provincia": "Barcelona",
+  "pk": "37,492",
+  "linea": "222 Barcelona-Ripoll",
+  "texto": "Paso a nivel peatonal de clase C, PK 37+492, vía I, sentido L'Hospitalet de Llogregat–Ribes de Freser"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 5 de abril de 2007 a las 08:54, una persona fue arrollada y falleció al cruzar el paso a nivel peatonal de clase C sito en el PK 37,492 de la estación de La Garriga (línea 222 Barcelona-Ripoll). El paso se encontraba enclavado y cerrado con semibarreras abatidas y señalización peatonal luminosa indicando prohibición de paso en el momento del paso del tren de Cercanías nº 25373. La víctima cruzaba de izquierda a derecha, en el sentido de la marcha del tren, haciendo caso omiso a las señales. El maquinista realizó aviso acústico sin poder evitar el arrollamiento.",
+ "causa_directa": "La víctima se dispuso a cruzar las vías del paso a nivel haciendo caso omiso a la indicación de las señales luminosas peatonales que indicaban la prohibición de pasar, estando las barreras abatidas por el paso del tren nº 25373.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Sensibilizar a la población en el correcto uso de las zonas de paso (con carácter general)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

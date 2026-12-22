@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-10091-220718-interim-statement-poricany",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2021/CZ-10091 - 220718_Interim_statement_Poricany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Circulación no autorizada del tren Os 9344 e invasión de itinerario en la estación de Poříčany (República Checa)",
+ "fecha_suceso": "2021-07-14",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Poříčany",
+  "provincia": null,
+  "pk": "371,398",
+  "linea": null,
+  "texto": "Vía ferroviaria categoría nacional, en el nivel de la señal de salida L6, pk 371,398"
+ },
+ "entidades": [
+  "ČR – Inspección Ferroviaria"
+ ],
+ "resumen": "El 14 de julio de 2021 a las 17:23 h, en la estación ferroviaria de Poříčany, se produjo una circulación no autorizada del tren regional de pasajeros Os 9344 detrás de la señal de salida L6. El tren invadió el itinerario establecido para el tren de larga distancia R 924. La Inspección Ferroviaria checa inició la investigación el mismo día del suceso y ha publicado información sobre el progreso de la misma.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "ID del suceso: CZ-10091. ID DS: vi6aigp. Se han utilizado los métodos SHELL y el modelo de Reason para la investigación del factor humano.",
+ "fecha": "2021-07-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1111375,
+ "lng": 14.9221488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poříčany",
+ "estacion": "Poříčany"
+}

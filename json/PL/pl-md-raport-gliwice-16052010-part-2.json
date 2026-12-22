@@ -1,0 +1,47 @@
+{
+ "id": "pl-md-raport-gliwice-16052010-part-2",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2010/Raport_Gliwice_16052010_part-2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren 63130 y microbús de vía ZRM22 detenido tras semáforo sbl 230 en tramo Gliwice–Zabrze",
+ "fecha_suceso": "2010-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "22.857",
+  "linea": "Gliwice–Zabrze",
+  "texto": "Vía n.º 2, intervalo 230 del bloqueo automático en vía, a 48 m tras el semáforo sbl 230, sentido Zabrze"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "Przewozy Regionalne"
+ ],
+ "resumen": "El microbús de vía ZRM22 fue detenido por su toromistrz en la vía n.º 2 del tramo Gliwice–Zabrze, a 48 m tras el semáforo sbl 230 que indicaba señal «alto», para investigar la presencia de personas ajenas en la vía. El tren 63130 no se detuvo ante dicho semáforo y colisionó con el microbús, que fue desplazado 300 m y descarriló. El maquinista del tren 63130 no observó las señales de los semáforos sbl 240 y sbl 230, guiándose erróneamente por la pantalla ToB en condiciones de lluvia y crepúsculo. El toromistrz detuvo el microbús sin notificar al responsable de circulación y sin poseer la cualificación requerida.",
+ "causa_directa": "No detención del tren n.º 63130 antes del semáforo del bloqueo automático en vía 230 que indicaba la señal S1 «alto» y colisión con el tren ZRM22 detenido a 48 m tras dicho semáforo (microbús ferroviario con remolque).",
+ "causas_sistemicas": "Evaluación errónea de la situación por parte del toromistrz; observación insuficiente de la vía por el maquinista del tren 63130; reacción inadecuada ante las indicaciones de los semáforos sbl 240 y 230; confusion del maquinista entre la pantalla ToB y el semáforo sbl 230 en condiciones meteorológicas desfavorables (crepúsculo y lluvia); incumplimiento generalizado de instrucciones Ir-1 y Pt-2; tiempo insuficiente para el relevo de tripulaciones «de mano a mano»; ausencia de jefe de tren mercantil y de trabajo en el ZRM22.",
+ "recomendaciones": [
+  "Transportes Regionales sp. z o.o.: elaborar para cada tipo de vehículo ferroviario con propulsión el tiempo requerido para la entrega del vehículo por las tripulaciones de tracción y adaptar el horario de circulación.",
+  "Departamento Silesio de Transportes Regionales de Katowice: elaborar un boletín informativo sobre el accidente.",
+  "Departamento Silesio de Transportes Regionales de Katowice y Departamento de Pequeña Polonia de Transportes Regionales de Cracovia: analizar todas las circunstancias del accidente en las próximas instrucciones periódicas en los puestos de las tripulaciones de trenes.",
+  "Departamento de Líneas Ferroviarias de Tarnowskie Góry: regularar la circulación de vehículos auxiliares y material ferroviario especial conforme a la instrucción Ir-1 (R-1).",
+  "Departamento de Líneas Ferroviarias de Tarnowskie Góry: valorar la posibilidad de desplazar la pantalla ToB a la altura del semáforo sbl 230 conforme a la instrucción WTBE-10.",
+  "Departamento de Líneas Ferroviarias de Tarnowskie Góry: regularar la documentación de las órdenes de salida relativas a vehículos auxiliares y material ferroviario especial emitidas por el despachador.",
+  "Departamento de Líneas Ferroviarias de Tarnowskie Góry: actualizar los Reglamentos de los equipos viales de eliminación rápida de averías e incidencias.",
+  "Departamento de Líneas Ferroviarias de Tarnowskie Góry: analizar todas las circunstancias del accidente en las próximas instrucciones periódicas en los puestos de conductor de drezina, jefe de tren mercantil y de trabajo, toromistrz y responsable de circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

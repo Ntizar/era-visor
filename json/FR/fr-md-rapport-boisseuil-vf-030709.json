@@ -1,0 +1,42 @@
+{
+ "id": "fr-md-rapport-boisseuil-vf-030709",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/Rapport-Boisseuil-VF-030709.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2009-006",
+ "titulo": "Colisión entre un tren de viajeros y un remolque agrícola caído sobre las vías en Boisseuil (87)",
+ "fecha_suceso": "2009-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Haute-Vienne (87)",
+  "pk": "414,800",
+  "linea": "Les Aubrais / Montauban (línea 590 000)",
+  "texto": "Lugar denominado «Pereix», en la vía 1, cerca del túnel de Pouzol"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 3 de julio de 2009, en Boisseuil (87), un remolque agrícola cargado con fardos de heno se soltó de los calzos y rodó cuesta abajo hasta caer sobre las vías férreas. El tren de pasajeros Corail Téoz 3661 (París/Cahors) impactó contra el remolque en la vía 1 y descarriló. El balance fue de 13 heridos, uno de ellos grave. La causa directa fue el obstáculo sobre las vías creado por la caída del remolque.",
+ "causa_directa": "El obstáculo sobre las vías férreas creado por la caída del remolque agrícola, desprendido debido a la ineficacia del freno de estacionamiento y al uso de calzos inadecuados.",
+ "causas_sistemicas": "Cuatro factores contribuyeron al fracaso de los intentos para detener el tren: la ausencia de alerta inmediata a la Guardia Civil por parte del conductor del tractor; la ausencia de percepción de la llamada radiofónica por parte del conductor del tren 3661; la falta de rigor en el intercambio de información de seguridad que hizo creer al regulador que todos los trenes habían sido alertados; y la no utilización del corte de emergencia eléctrico como medio de parada del tren por parte del regulador.",
+ "recomendaciones": [
+  "R1 (AXEMA, FG Industries): Prever y describir en los manuales de los remolques agrícolas las prescripciones a aplicar para el mantenimiento y la verificación periódica de los frenos de inmovilización.",
+  "R2 (RFF, SNCF): Evaluar la oportunidad de instalar la alerta radio tierra-tren (SAR) en los Centros Operativos de Gestión de la Circulación (COGC) y en los puestos de circulación, para alertar eficazmente a los trenes en caso de obstáculo en las vías o de peligro inminente.",
+  "R3 (SNCF): Introducir en el documento de trabajo del regulador IN 3790, y en las formaciones de los operadores de los COGC, el uso del corte de emergencia para detener los trenes en caso de necesidad, de conformidad con el documento IN 1511 (S2B)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

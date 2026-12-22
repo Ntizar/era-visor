@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-260506-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-260506-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0023/2006",
+ "titulo": "Arrollamiento de un peatón en paso a nivel de San Feliu de Llobregat (Barcelona), línea Tarragona-Barcelona-Francia",
+ "fecha_suceso": "2006-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Feliu de Llobregat",
+  "provincia": "Barcelona",
+  "pk": "88,906",
+  "linea": "240 Tarragona-Barcelona-Francia",
+  "texto": "Paso a nivel de clase C sito en P.K. 88,906, intersección con el Paseo de Vilardaba, municipio de San Feliu de Llobregat, vía II dirección Barcelona"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE"
+ ],
+ "resumen": "El 26 de mayo de 2006, el tren de Cercanías nº 25228 de RENFE arrolló a un varón de 97 años que falleció en el acto en el paso a nivel de clase C de San Feliu de Llobregat (PK 88,906 de la línea 240 Tarragona-Barcelona-Francia). La víctima cruzó indebidamente el paso a nivel ignorando las señales luminosas de prohibición y teniendo las barreras abatidas por el paso del tren. El paso a nivel había estado averiado desde las 11:00 hasta las 11:41, siendo el tren 25228 la primera circulación que pasaba tras la reparación. El maquinista circulaba a 80 km/h, inferior a los 120 km/h permitidos, y superó la prueba de alcoholemia con resultado negativo.",
+ "causa_directa": "La víctima cruzó el paso a nivel cuando las señales luminosas peatonales indicaban la prohibición de pasar y estando las barreras abatidas por el paso del tren 25228, realizando un tránsito indebido.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Que se procediera a la supresión del paso a nivel y ejecución de un paso inferior para tráfico peatonal y carretero.",
+  "Que la Dirección General de Ferrocarriles agilizara los trámites para iniciar la fase de obra del soterramiento en este municipio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-05-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

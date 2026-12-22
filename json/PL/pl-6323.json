@@ -1,0 +1,42 @@
+{
+ "id": "pl-6323",
+ "pais": "PL",
+ "erail_id": "PL-6323",
+ "md_es": "md-es/PL/2020/PL-6323 - Raport nr PKBWK 04 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2021",
+ "titulo": "Colisión entre camión y tren de pasajeros MPE26105 en paso a nivel del pk 119,080, tramo Nisko – Rudnik nad Sanem",
+ "fecha_suceso": "2020-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "119,080",
+  "linea": "línea ferroviaria n.º 68 Lublin Główny - Przeworsk",
+  "texto": "tramo Nisko – Rudnik nad Sanem, vía n.º 1, cruce ferroviario-carretero de categoría C en el p.k. 119,080"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 18 de agosto de 2020 a las 07:29 un camión entró en el paso a nivel de categoría C situado en el pk 119,080 de la línea n.º 68, en el tramo Nisko – Rudnik nad Sanem, directamente por delante del tren de pasajeros MPE26105 que se aproximaba. El maquinista había dado señal acústica de atención al observar que el camión entraba en el paso a nivel, pero el conductor no reaccionó. El accidente fue clasificado como grave de categoría A20. Se detectaron irregularidades en la visibilidad del paso a nivel, la señalización y la ficha del mismo.",
+ "causa_directa": "Entrada del camión en el paso a nivel directamente por delante del tren de pasajeros MPE26105 que se aproximaba.",
+ "causas_sistemicas": "No realización por parte del gestor de la infraestructura ferroviaria (PKP PLK S.A.) de la evaluación de la importancia del cambio derivado del contrato nº 21/203/0048/19 de fecha 27 de agosto de 2019, y ausencia de evaluación de riesgo en relación con el cambio introducido. También se detectaron anomalías en la señalización del paso a nivel, visibilidad inadecuada desde la vía de acceso del camión, y falta de sincronización del velocímetro del vehículo ferroviario.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura PKP Polskie Linie Kolejowe S.A.: realizará la evaluación de la importancia del cambio y del riesgo, teniendo en cuenta las irregularidades recogidas en los puntos II.1.5., IV.5.3., IV.5.4. y IV.6. del Informe.",
+  "A los gestores de la infraestructura ferroviaria: ampliarán las obligaciones de realización de comprobaciones de la visibilidad del paso a nivel desde las carreteras de acceso, de los triángulos de visibilidad, de los semáforos de tráfico y su visibilidad, y de la vigencia y conformidad de la ficha del paso a nivel.",
+  "Al gestor de la infraestructura PKP Polskie Linie Kolejowe S.A.: adoptará acciones dirigidas a mejorar la eficacia de los procedimientos SMS (PW-01 y PR-03) y de los controles y ensayos diagnósticos de los pasos a nivel, e implantará mecanismos eficaces de supervisión del cumplimiento de dichas obligaciones."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-08-18",
+ "titulo_erail": "Level crossing accident, 18-08-20, Nisko - Rudnik nad Sanem (Poland)",
+ "ubicacion_erail": "Nisko - Rudnik nad Sanem",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

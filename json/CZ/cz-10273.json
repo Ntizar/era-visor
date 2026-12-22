@@ -1,0 +1,43 @@
+{
+ "id": "cz-10273",
+ "pais": "CZ",
+ "erail_id": "CZ-10273",
+ "md_es": "md-es/CZ/2022/CZ-10273 - Investigation_report_Straz_u_Tachova_Bor.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2521/2022/DI",
+ "titulo": "Colisión del tren regional Os 7214 con un automóvil en el paso a nivel P751 entre Stráž u Tachova y Bor, con descarrilamiento",
+ "fecha_suceso": "2022-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bor",
+  "provincia": null,
+  "pk": "56,357",
+  "linea": null,
+  "texto": "Paso a nivel P751 entre el puesto de tráfico D3 Stráž u Tachova y la estación de ferrocarril Bor, pk 56,357"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 24 de julio de 2022, el tren regional Os 7214 colisionó con un automóvil en el paso a nivel P751 entre Stráž u Tachova y Bor (pk 56,357), produciéndose el descarrilamiento del coche de mando por ambos bogies. El conductor del automóvil no respetó la advertencia luminosa y acústica del equipo de seguridad del paso a nivel y realizó un adelantamiento indebido aproximándose al paso a nivel. Se registró 1 fallecido y 2 heridos, con daños totales de 2 249 846 Kč.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel P751 en el momento en que lo cruzaba el tren Os 7214, causada por la actuación del conductor del automóvil, que no respetó la advertencia luminosa y sonora del dispositivo de enclavamiento del paso a nivel y no se aseguró de si podía cruzar el paso a nivel de forma segura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2022-07-24",
+ "titulo_erail": "Level crossing accident, 24/07/2022, Open line between Stráž u Tachova and Bor stations",
+ "ubicacion_erail": "Open line between Stráž u Tachova operating control point and Bor station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7176152,
+ "lng": 12.7785392,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bor",
+ "estacion": "Bor"
+}

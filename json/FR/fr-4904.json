@@ -1,0 +1,50 @@
+{
+ "id": "fr-4904",
+ "pais": "FR",
+ "erail_id": "FR-4904",
+ "md_es": "md-es/FR/2015/FR 12.10.2015 rapport St-P V1 04-01-17.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2015-012",
+ "titulo": "Descarrilamiento por doble vía del TER n.º 859100 en la estación de Sainte-Pazanne (Loira Atlántico)",
+ "fecha_suceso": "2015-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sainte-Pazanne",
+  "provincia": "Loira Atlántico (44)",
+  "pk": null,
+  "linea": "Nantes a Saint-Gilles-Croix-de-Vie y Pornic",
+  "texto": "Aguja 310b en la entrada de la estación de Sainte-Pazanne"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Mobilités",
+  "EPSF"
+ ],
+ "resumen": "El 12 de octubre de 2015 a las 5h40, el automotor X 73811 que realizaba el tren express regional n.º 859100 descarriló por doble vía a baja velocidad en la aguja 310b situada en la entrada de la estación de Sainte-Pazanne. El suceso no causó víctimas entre los 12 viajeros y el personal del tren. Los daños materiales se limitaron a los órganos de rodadura del automotor, la aguja embestida y unos 30 metros de vía. El descarrilamiento se debió al desplazamiento de la aguja 310b entre los dos bogies del automotor, provocado por un desenganche de 2,7 segundos en el circuito de vía ITE de la zona 325 combinado con el registro de un itinerario incompatible autorizado por una dispensa S6A n.º 4.",
+ "causa_directa": "Desplazamiento de la aguja 310b entre los dos bogies del automotor, causado por un desenganche de 2,7 segundos en el circuito de vía ITE de la zona 325 y el registro de un itinerario incompatible con el del tren en presencia de una circulación de categoría A, autorizado por la consigna S6A n.º 4 del establecimiento Infra-Exploitation Pays de Loire.",
+ "causas_sistemicas": "Presencia de contaminación u oxidación sobre la línea tras un año de cierre para renovación de vía; fenómeno de ensuciamiento de las ruedas de determinados equipos rodantes puesto de manifiesto por primera vez; falta de supervisión en la concesión de las dispensas de aplicación de la consigna S6A4; funcionalidades de los puestos modernos desplegadas sistemáticamente durante el reemplazo de los puestos antiguos.",
+ "recomendaciones": [
+  "R1 (EPSF, SNCF Réseau, SNCF Mobilités): Lanzar estudios para mejorar el conocimiento del fenómeno de ensuciamiento de las ruedas, tener en cuenta este riesgo en circuitos ITE, examinar la pertinencia de equipar los X 73500 con scrubbers, e integrar resultados en los marcos de admisión europeos.",
+  "R2 (SNCF Réseau): Examinar la pertinencia de prever una limpieza sistemática de los raíles después de la renovación, incluidas las zonas fuera de los circuitos de vía.",
+  "R3 (SNCF Réseau): Formalizar los criterios y el proceso de atribución de las dispensas S6A n.º 4 para limitarlas a casos con necesidad real para la explotación del puesto concernido.",
+  "R4 (SNCF Réseau): Llevar a cabo una reflexión sobre las funcionalidades de los puestos modernos para adaptarlos a las necesidades reales de las estaciones y limitar su vulnerabilidad ante desenganches.",
+  "R5 (SNCF Réseau): En la retroexperiencia sobre desenganches, distinguir sistemáticamente los principales tipos de circuitos de vía concernidos, en particular UM71 e ITE."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-12",
+ "titulo_erail": "Train derailment, 12-10-15, Sainte-Pazanne (France)",
+ "ubicacion_erail": "Sainte-Pazanne",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1054412,
+ "lng": -1.8139605,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sainte-Pazanne",
+ "estacion": "Sainte-Pazanne"
+}

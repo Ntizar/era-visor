@@ -1,0 +1,47 @@
+{
+ "id": "bg-10748",
+ "pais": "BG",
+ "erail_id": "BG-10748",
+ "md_es": "md-es/BG/2025/bg-10748 - final report station eliseyna.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de la unidad múltiple diésel-eléctrica de mercancías MDTV n.º 48131 en la estación de Eliseyna",
+ "fecha_suceso": "2025-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eliseyna",
+  "provincia": null,
+  "pk": "64+559,37",
+  "linea": "Sofía – Mezdra (línea de circulación n.º 1)",
+  "texto": "Estación de Eliseyna, desvío 3/5, cambio n.º 5, dirección de marcha del tren"
+ },
+ "entidades": [
+  "NRIC (Compañía Nacional de Infraestructura Ferroviaria)",
+  "Bulmarket Rail Cargo EOOD"
+ ],
+ "resumen": "El 21 de septiembre de 2025, la unidad múltiple diésel-eléctrica de mercancías IDFT n.º 48131 descarriló en el desvío 3/5 de la estación de Eliseyna. La locomotora tractora fue la primera en descarrilar al atravesar una sección fracturada de la lengüeta del cambio n.º 5, arrastrando a los tres primeros vagones que volcaron o descarrilaron parcialmente. La fractura de la lengüeta se debió a una combinación de desalineamiento horizontal inducido por estrés mecánico, concentradores de tensiones causados por conectores de soldadura aplicados directamente sobre el raíl y corrosión en el área del talón.",
+ "causa_directa": "Insuficiente capacidad de carga de la lengüeta divergente izquierda del cambio n.º 5 en la dirección de marcha del tren, provocada por una grieta precursora que condujo a la fractura total de la lengüeta al paso de la locomotora, alterando gravemente la interfaz rueda-raíl y desencadenando el descarrilamiento.",
+ "causas_sistemicas": "La lengüeta fue instalada bajo estrés mecánico inducido por cargas de flexión (desalineamiento horizontal de ~30 mm). Los conectores de soldadura (cables puente) aplicados directamente sobre el raíl actuaron como concentradores críticos de tensiones, promoviendo la propagación de grietas. El diseño inherente del cambio carecía de una sección intermedia. Existía un área corroída en el talón de la lengüeta donde la grieta precursora había iniciado antes de la fractura final.",
+ "recomendaciones": [
+  "Recomendación 1: NRIC y Bulmarket Rail Cargo EOOD deben familiarizar activamente a su personal operativo pertinente con los hallazgos detallados y el contenido de este informe.",
+  "Recomendación 2: NRIC debe implementar un programa de sustitución por fases dentro de las estaciones para eliminar los cambios dobles (tipo inglés) que presentan agujas internas y conexiones en S.",
+  "Recomendación 3: NRIC debe limitar estrictamente las velocidades de explotación a un máximo de 25 km/h en todos los cambios dobles restantes (tipo inglés) con agujas internas hasta que sean totalmente sustituidos.",
+  "Recomendación 4: NRIC debe garantizar el cumplimiento del Artículo 113 de las Normas para la Explotación Técnica de la Infraestructura Ferroviaria de 2021, prohibiendo incondicionalmente la soldadura de cables de conexión (puente) directamente al patín o al alma del carril.",
+  "Recomendación 5: NRIC debe asegurar, a través de su Centro de Cualificación Profesional, una formación periódica obligatoria para todo el personal responsable de medir los parámetros de aparatos de vía y trazado, así como para cumplimentar los formularios de Declaración de Hallazgos sobre el Estado de la Vía Férrea.",
+  "Recomendación 6: Bulmarket Rail Cargo EOOD debe actualizar el Procedimiento de Seguridad PS-34 y el PS-36 para ampliar y definir con precisión las funciones específicas, competencias y obligaciones del personal que ejecuta funciones de control relacionadas con el estado técnico del material rodante.",
+  "Recomendación 7: Bulmarket Rail Cargo EOOD debe modificar el Procedimiento de Seguridad PS-45 relativo a los periodos planificados entre revisiones intermedias, reduciéndolos a 3 años para el material rodante sujeto a explotación agresiva constante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-09-21",
+ "titulo_erail": "Derailment of international direct freight train (IDFT) No 48131 in Elitseina station",
+ "ubicacion_erail": "Elitseina station, switch",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

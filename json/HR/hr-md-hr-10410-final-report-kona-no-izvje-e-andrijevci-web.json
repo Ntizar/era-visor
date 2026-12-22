@@ -1,0 +1,40 @@
+{
+ "id": "hr-md-hr-10410-final-report-kona-no-izvje-e-andrijevci-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2023/HR-10410 - Final Report KONAČNO izvješće Andrijevci WEB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/5-26",
+ "titulo": "Incidente, colisión evitada entre los trenes n.º 2018 y 2011, entre las estaciones de Andrijevci-Garčin, el 05.05.2023",
+ "fecha_suceso": "2023-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Andrijevci-Garčin",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones de Andrijevci-Garčin, Croacia"
+ },
+ "entidades": [
+  "HŽI",
+  "Agencia de Seguridad Ferroviaria"
+ ],
+ "resumen": "El 5 de mayo de 2023 se produjo un incidente de colisión evitada entre los trenes n.º 2018 y 2011 entre las estaciones de Andrijevci-Garčin en Croacia. El despachador/conductor de trenes de la estación de Andrijevci, sustituto ese día, experimentó una disminución de la conciencia situacional que provocó una omisión en la realización de una tarea laboral debido a la carga de trabajo. Ese día se estaban realizando obras de construcción que alteraban la circulación por las vías. El suceso fue investigado por la Agencia croata AIN.",
+ "causa_directa": "El despachador/conductor de trenes de la estación de Andrijevci experimentó una reducción de la conciencia situacional que condujo a una omisión en la realización de una tarea laboral debido a la carga de trabajo.",
+ "causas_sistemicas": "Carga de trabajo elevada durante la realización de obras de construcción; falta de personal para el desarrollo del tráfico ferroviario (despachadores/conductores de tren); necesidad de mejorar el sistema de gestión de la seguridad del gestor de infraestructura para la regulación segura del tráfico durante obras.",
+ "recomendaciones": [
+  "AIN/06-SR-02/2024: El gestor de infraestructura, HŽI, debería mejorar su propio sistema de gestión de la seguridad aumentando la tarifa horaria estimada en los planes de ejecución de la formación regular sobre la materia de los procesos prescritos al realizar trabajos en los subsistemas de infraestructura técnica y regulando el tráfico. Destinatario: Agencia de Seguridad Ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-05-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

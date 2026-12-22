@@ -1,0 +1,38 @@
+{
+ "id": "no-10423",
+ "pais": "NO",
+ "erail_id": "NO-10423",
+ "md_es": "md-es/NO/2022/NO-10423 - 2023-05 Alnabru.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2023/05",
+ "titulo": "Locomotora desbocada en la terminal de mercancías de Alnabru, Oslo",
+ "fecha_suceso": "2022-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Desde el campo de vías 626 (Kaffestikken) cuesta abajo hasta la vía C5b del Terminal de Contenedores Marítimos (Gamla), terminal de mercancías de Alnabru"
+ },
+ "entidades": [
+  "Green Cargo AS",
+  "Bane NOR"
+ ],
+ "resumen": "La locomotora T44-275 de Green Cargo comenzó a rodar desde el campo de vías 626 (Kaffestikken), en pendiente del 19‰, hasta la vía C5b del terminal de contenedores marítimos en la terminal de Alnabru. La locomotora había sido estacionada con el motor apagado durante unas 12 horas; tras escaparse suficiente aire del sistema de aire comprimido, el freno de estacionamiento resultó insuficiente para retenerla. La locomotora fue localizada a unos 170 metros del tope de fondo sin daños. El suceso no causó daños personales ni daños en vehículos.",
+ "causa_directa": "El freno de estacionamiento de la locomotora no fue capaz de retenerla donde estaba estacionada cuando el sistema de aire comprimido se quedó sin aire tras unas 12 horas. No se realizó ninguna prueba de marcha para asegurarse de que el freno de estacionamiento proporcionaba suficiente fuerza de frenado para mantener la locomotora inmóvil.",
+ "causas_sistemicas": "Falta de uso de pruebas de marcha al estacionar; práctica establecida y aceptada de estacionar locomotoras en el campo de vías 626 en pendiente del 19‰ sin acuerdos escritos entre Green Cargo y Bane NOR; tiempo de estacionamiento más largo de lo habitual por menor actividad nocturna; falta de coordinación y organización del trabajo de seguridad y salud (PRL); ausencia de una empresa principal con responsabilidad general conforme a la Ley de entorno laboral.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La actividad noruega de Green Cargo fue clausurada tras el suceso, por lo que no se formulan recomendaciones de seguridad a este actor. La Comisión espera que los operadores actuales de la terminal de Alnabru y otras terminales de mercancías de Noruega evalúen sus rutinas a la luz de las deficiencias señaladas. Bane NOR ha asumido el rol de empresa principal desde el 5 de mayo de 2023.",
+ "fecha": "2022-10-23",
+ "titulo_erail": "Runaway, 23/10/2022, Alnabru freight terminal (Norway)",
+ "ubicacion_erail": "Alnabruterminalen",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

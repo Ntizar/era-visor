@@ -1,0 +1,48 @@
+{
+ "id": "hu-5104",
+ "pais": "HU",
+ "erail_id": "HU-5104",
+ "md_es": "md-es/HU/2016/HU 25.06.2016 2016-0699-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0699-5",
+ "titulo": "Colisión entre tren de pasajeros y extremo de grúa en la estación de Hatvan (vías IV-V), Hungría",
+ "fecha_suceso": "2016-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Hatvan, vías IV-V"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV Felépítménykarbantartó és Gépjavító Kft."
+ ],
+ "resumen": "El tren de pasajeros n.º 5108, con destino a Miskolc desde Budapest-Keleti, chocó al entrar en la vía IV de la estación de Hatvan con el extremo de una grúa que trabajaba en la vía V para el cambio del desvío n.º 24. La grúa se encontraba girada en posición de trabajo, con su parte trasera sobresaliendo al gálibo de la vía IV contigua. No hubo fallecidos ni heridos graves, pero la locomotora y tres vehículos resultaron significativamente dañados (366,4 MFt). La investigación determinó deficiencias en la preparación de los cierres de vía, la gestión de riesgos y la coordinación entre las empresas implicadas.",
+ "causa_directa": "La grúa que participaba en el cambio de una aguja en un cierre de vía en la vía V se encontraba girada en posición de trabajo, dentro del gálibo de la vía contigua (IV), cuando se estaba produciendo circulación de trenes en dicha vía adyacente, y la atención del maquinista no fue la adecuada para percibir a tiempo la situación peligrosa de la grúa.",
+ "causas_sistemicas": "Los trabajadores conocían de forma imprecisa a qué vías se extendía el cierre de vía. No existía relación jurídica regulada entre el contratista titular del cierre de vía y la empresa que realizaba los trabajos de grúa. La preparación de los trabajos no incluyó la identificación y gestión de los posibles riesgos de seguridad. La persona que dirigiría efectivamente los trabajos no participó en la preparación ni disponía de documentación adecuada. La cobertura prescrita de las vías cerradas no estaba prevista ni los límites de la zona de trabajo señalizados de forma visible. El sistema de formación es unilateralmente de enfoque circulatorio, sin preparación para la dirección de trabajos entre organizaciones participantes.",
+ "recomendaciones": [
+  "BA2016-0699-5-01: A la Sección Principal de Autoridad Ferroviaria del Ministerio de Desarrollo Nacional: investigar si el sistema de gestión de la seguridad de MÁV Zrt. determina el procedimiento a seguir en caso de cambio de la persona responsable del bloqueo de vía, garantizando que el personal de tráfico conozca la identidad y datos de contacto de la nueva persona.",
+  "BA2016-0699-5-02: A la Sección Principal de Autoridad Ferroviaria del Ministerio de Desarrollo Nacional: investigar si el sistema de gestión de la seguridad de MÁV Zrt. incluye adecuadamente la gestión de los riesgos de los trabajos de construcción y mantenimiento, y si la misma se materializa en la práctica.",
+  "BA2016-0699-5-03: A la Sección Principal de Autoridad Ferroviaria del Ministerio de Desarrollo Nacional: revisar en el sistema de gestión de la seguridad de MÁV Zrt. las normas que acompañan la planificación, ejecución y cierre del proceso de bloqueo de vía, garantizando que las organizaciones que trabajan juntas conozcan exactamente las necesidades y limitaciones de las demás y aclaren sus competencias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-06-25",
+ "titulo_erail": "Trains collision, 25-06-16, Hatvan (Hungary)",
+ "ubicacion_erail": "Hatvan",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

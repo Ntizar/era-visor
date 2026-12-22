@@ -1,0 +1,42 @@
+{
+ "id": "hu-6023",
+ "pais": "HU",
+ "erail_id": "HU-6023",
+ "md_es": "md-es/HU/2019/HU-6023 - 2019-0712-5_Vadaspark.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0712-5",
+ "titulo": "Descarrilamiento de un tren regional de pasajeros en Jánoshegy - Szépjuhászné (Vadaspark mh.), Hungría",
+ "fecha_suceso": "2019-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szépjuhászné",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tras la estación Szépjuhászné, en el tramo de vía a recorrer lentamente, aproximadamente 25 m después de la junta identificada como lugar del descarrilamiento"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro S.A."
+ ],
+ "resumen": "El 2 de julio de 2019, un tren regional de pasajeros (n.º 30125) de ancho métrico descarriló tras salir de la estación Szépjuhászné. La rueda delantera izquierda del primer bogie del primer vagón saltó la vía en una junta, y a continuación descarriló el segundo eje. El tren recorrió unos 25 m hasta detenerse, con daños leves en la vía y el vehículo. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "Las holguras de apoyo de deslizamiento del vagón eran nulas, lo que impidió que los bogies bascularan respecto a la carrocería ante la distorsión plana de la vía, provocando una carga por eje anormalmente alta y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "No se llevaban a cabo mediciones ni documentación periódicas de las holguras de apoyo de deslizamiento del vagón. Es probable que los elementos de caucho se compactaran tras su instalación, reduciendo la holgura ajustada. Además, la distorsión plana de la vía —dentro de los límites normativos— contribuyó al descarrilamiento dado que superaba la altura del labio del raíl a la distancia entre centros de bogie.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El mismo vagón había descarrilado previamente el 10 de abril de 2018 en la aguja n.º 1 de la estación Szépjuhászné (expediente 2018-0424-5). La compañía ferroviaria adoptó medidas poniendo en servicio los vehículos con holguras de apoyo de deslizamiento mayores y organizó su verificación periódica posterior a la puesta en servicio. El KBSZ consideró que no era necesaria la emisión de recomendación de seguridad dado que las medidas adoptadas podían evitar este tipo de sucesos con alta probabilidad.",
+ "fecha": "2019-07-02",
+ "titulo_erail": "Train derailment, 02-07-19, Vadaskert (Hungary)",
+ "ubicacion_erail": "Vadaskert",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5284007,
+ "lng": 18.9552207,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szépjuhászné",
+ "estacion": "Szépjuhászné"
+}

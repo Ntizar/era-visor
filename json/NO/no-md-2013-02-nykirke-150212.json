@@ -1,0 +1,42 @@
+{
+ "id": "no-md-2013-02-nykirke-150212",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2012/2013_02_Nykirke-150212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/02",
+ "titulo": "Descarrilamiento del tren 12926 en la estación de Nykirke, línea Vestfoldbanen, 15 de febrero de 2012",
+ "fecha_suceso": "2012-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nykirke",
+  "provincia": null,
+  "pk": "92,14",
+  "linea": "Vestfoldbanen",
+  "texto": "Estación de Nykirke entre Skoppum y Holmestrand, km 92,14, dirección norte"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket",
+  "Stadler Bussnang AG",
+  "Stadler Rail AG"
+ ],
+ "resumen": "El tren 12926, un conjunto NSB Tipo 74 en proceso de entrega por parte del fabricante Stadler Bussnang AG a NSB AS, descarriló en la estación de Nykirke en la línea Vestfoldbanen el 15 de febrero de 2012 a las 10:30. El tren viajaba con cinco personas a bordo durante una prueba de «burn-in» del vehículo. Una persona resultó gravemente herida y tres levemente heridas. Los cinco vagones quedaron totalmente dañados. La causa fue que el conductor no observó una reducción de velocidad señalizada de 130 km/h a 70 km/h, iniciando la frenada demasiado tarde.",
+ "causa_directa": "El tren circulaba a una velocidad excesiva en el tramo. El conductor había pasado por alto una reducción de velocidad señalizada de 130 km/t a 70 km/t, de modo que la frenada se inició tarde.",
+ "causas_sistemicas": "La mayor parte de la red ferroviaria noruega no está equipada con ningún tipo de supervisión de la velocidad que pueda impedir que un tren circule demasiado rápido en relación con la velocidad de la línea. La reorganización de NSB AS en 2011 no había sido implementada en los niveles operativos de la organización, aunque la comisión considera que esto no influye en el resultado final.",
+ "recomendaciones": [
+  "Jernbaneverket debe cartografiar los lugares donde grandes reducciones de velocidad pueden suponer un peligro e implementar barreras que puedan detectarlo y evitar que dé lugar a un accidente"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

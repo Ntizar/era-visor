@@ -1,0 +1,47 @@
+{
+ "id": "uk-5581",
+ "pais": "GB",
+ "erail_id": "UK-5581",
+ "md_es": "md-es/UK/2017/UK 15.12.2017 R152018_180910_Radford_Road.md",
+ "modelo": "qwen4-max",
+ "expediente": "15/2018",
+ "titulo": "Carrito de bebé atrapado en las puertas de un tranvía y arrastrado en la parada de Radford Road, Nottingham",
+ "fecha_suceso": "2017-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Radford Road",
+  "provincia": "Nottingham",
+  "pk": null,
+  "linea": "Hucknall–Toton Lane / Phoenix Park–Clifton South",
+  "texto": "Parada de tranvía de Radford Road, Nottingham, con vías en calzada compartida; tranvías circulan hacia el sur en dirección a Hyson Green Market y al centro de Nottingham. El carrito fue arrastrado unos 400 metros hasta la parada de Hyson Green Market."
+ },
+ "entidades": [
+  "Nottingham Trams Ltd",
+  "Alstom (UK) Ltd"
+ ],
+ "resumen": "El 15 de diciembre de 2017, sobre las 13:29 h, un carrito de bebé vacío quedó atrapado por su cubierta de lluvia de plástico entre las puertas cerradas y bloqueadas de un tranvía en la parada de Radford Road, Nottingham. Una pasajera había sacado el carrito mientras las puertas se cerraban para permanecer con otra pasajera retirada del tranvía por un agente de control de billetes de Nottingham Trams. La cubierta era demasiado fina para activar el sistema de reapertura automática de puertas y el conductor no detectó el objeto en la comprobación visual final a través del monitor de CCTV de la cabina. El tranvía salió y arrastró el carrito unos 400 metros hasta la parada de Hyson Green Market, donde quedó aplastado contra el bordillo. Nadie resultó físicamente herido.",
+ "causa_directa": "La cubierta de lluvia de plástico del carrito quedó enganchada entre los bordes de las puertas al cerrarse, siendo demasiado fina para activar el sistema de detección de obstáculos, y el conductor no advirtió el atrapamiento en la comprobación visual final antes de poner el tranvía en marcha.",
+ "causas_sistemicas": "Evaluación de riesgos inadecuada por parte de Nottingham Trams, causa subyacente probable de que su personal confiara indebidamente en la indicación de puertas cerradas y bloqueadas, desconociera la importancia de la comprobación visual final de las puertas y de los cambios introducidos en los arreglos de CCTV del tranvía (una modificación del sistema impedía una imagen mayor del objeto). La formación de los agentes de control de billetes también resultó inadecuada, y estos y otros empleados en la parada no pudieron impedir la salida del tranvía.",
+ "recomendaciones": [
+  "Nottingham Trams Limited: revisar y mejorar los arreglos para gestionar el riesgo de atrapamiento y arrastre durante la expedición de tranvías, considerando equipo, prácticas operativas y su interacción: dotar a los maquinistas de medios para una comprobación visual final eficaz de todas las puertas tras obtener el enclavamiento; modificar el CCTV para asegurar buena visibilidad de las zonas de posible atrapamiento; investigar mejoras de los sellos de puerta y programar su instalación; formación inicial, de actualización y monitorización de maquinistas y de agentes de control de billetes (procedimientos de retirada de pasajeros, comprensión del riesgo de atrapamiento y arrastre y respuesta ante emergencias).",
+  "Nottingham Trams Limited: revisar su proceso de evaluación de riesgos para incorporar mejor los aprendizajes de otras partes de las industrias de tranvías y ferrocarriles, considerar explícitamente cómo pueden fallar las medidas de mitigación y sus consecuencias, y evaluar el impacto en la seguridad de los cambios de diseño y procedimientos; implementar los cambios y actualizar las evaluaciones de riesgo existentes.",
+  "Lección aprendida dirigida a todos los conductores de tranvía: no confiar únicamente en las indicaciones de puertas cerradas y bloqueadas (enclavamiento); realizar una comprobación visual final exhaustiva de todas las puertas, usando CCTV si procede, antes de mover el tranvía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB publicó el Consejo de Seguridad Urgente 01/2018 el 7 de febrero de 2018, dirigido a los operadores de tranvías del Reino Unido, sobre la comprobación de que las puertas son seguras antes de salir de las paradas. Nottingham Trams comunicó acciones ya adoptadas: instrucciones a los agentes de control para acompañar a los grupos retirados del tranvía y usar los botones de ayuda de emergencia si necesitan más tiempo, y desarrollo conjunto de un modelo de riesgo de seguridad con otros operadores. Se citan las recomendaciones 1 y 2 del informe RAIB 18/2017 (vuelco de Sandilands, Croydon) y la creación del grupo LRTSSB.",
+ "fecha": "2017-12-15",
+ "titulo_erail": "Accident to persons caused by RS in motion, 15-12-17, Radford Road tram stop (United Kingdom)",
+ "ubicacion_erail": "Radford Road tram stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.9697456,
+ "lng": -1.1739284,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Radford Road",
+ "estacion": "Radford Road"
+}

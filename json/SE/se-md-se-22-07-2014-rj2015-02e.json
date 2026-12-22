@@ -1,0 +1,49 @@
+{
+ "id": "se-md-se-22-07-2014-rj2015-02e",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2014/SE 22 07 2014 RJ2015_02e.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-33/14",
+ "titulo": "Incidente de colisión entre el tren 44660 y el tren 1859 en Bjuv, condado de Skåne, el 22 de julio de 2014",
+ "fecha_suceso": "2014-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bjuv",
+  "provincia": "Skåne",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Bjuv, condado de Escania (Skåne), Suecia"
+ },
+ "entidades": [
+  "TX Logistik AB",
+  "Arriva Sverige AB",
+  "NetRail AB",
+  "Interlink Logistik AB",
+  "Ahus-Alstätter Eisenbahn AG",
+  "TX Logistik AG"
+ ],
+ "resumen": "El 22 de julio de 2014 se produjo un incidente de casi colisión en la estación de Bjuv entre el tren de mercancías 44660 (operado por TX Logistik AB) y el tren de pasajeros 1859 (operado por Arriva Sverige AB). La causa fue una constricción en la tubería del tren del vagón 3, provocada por una manguera mal reinstalada tras una reparación de fuga de aire, lo que retardó anormalmente la activación de los frenos. La constricción no fue detectada durante las inspecciones posteriores a la reparación ni durante la prueba de frenos previa a la salida.",
+ "causa_directa": "El tiempo anormalmente largo que tardaron en activarse los frenos, debido a una constricción de la línea principal de la tubería del tren en el vagón 3, causada por un acoplamiento de manguera reinstalado de manera que introdujo una torsión que redujo el flujo de aire.",
+ "causas_sistemicas": "Falta de directrices claras por parte de la empresa ferroviaria (TX Logistik AB) y de la entidad responsable del mantenimiento (AAE) sobre el procedimiento correcto para instalar y comprobar la manguera tras reparaciones. El contratista de mantenimiento (NetRail AB) no utilizó las instrucciones específicas del vagón emitidas por la ECM. TX Logistik AB no había realizado análisis de riesgos, auditorías ni seguimiento de sus contratistas, y los acuerdos contractuales carecían de elementos requeridos por su propio sistema de gestión de seguridad.",
+ "recomendaciones": [
+  "Se recomienda a Ahus-Alstätter Eisenbahn AG verificar que cualquier mantenimiento realizado en vehículos para los cuales es la entidad responsable del mantenimiento se lleve a cabo de acuerdo con las instrucciones pertinentes y, si se identifica la necesidad, destacar cualquier peligro particular asociado con las operaciones de mantenimiento en vehículos o sus subsistemas (RJ 2015:02 R1)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-07-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.0830628,
+ "lng": 12.9119347,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bjuv",
+ "estacion": "Bjuv"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hr-md-hr-08-05-2016-ki-zapadni-2016-kona-no-za-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2016/HR 08.05.2016 KI Zapadni-2016 - konaÄ_no-za-web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-29",
+ "titulo": "Descarrilamiento de una locomotora de maniobras en la estación Zagreb Zapadni (Zagreb Estación Occidental), 08.05.2016",
+ "fecha_suceso": "2016-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zagreb Zapadni",
+  "provincia": null,
+  "pk": "428+290",
+  "linea": "M101",
+  "texto": "Vía 9 de la zona de mercancías de la estación de Zagreb Zapadni, dirección este-oeste, en el punto de transición entre traviesas de madera y traviesas de hormigón"
+ },
+ "entidades": [
+  "HŽ – Ferrocarriles Croatas"
+ ],
+ "resumen": "El 8 de mayo de 2016, alrededor de las 17:00 h, un conjunto de maniobra compuesto por una locomotora de la serie 2132-305 y dieciocho vagones de mercancías circulaba por la vía 9 de la estación de Zagreb Zapadni a velocidad inferior a 14 km/h. En el pk 428+290 se descarriló la locomotora con el primer eje en dirección de marcha, en un punto donde confluyen tramos con traviesas de madera y de hormigón. La investigación determinó que tanto el vehículo como la infraestructura cumplían los parámetros dimensionales establecidos, sin poder identificar una causa inmediata concreta. Se observó que en los tres años anteriores se habían producido tres descarrilamientos de locomotoras de maniobras en el mismo punto de la vía 9.",
+ "causa_directa": "La investigación no permitió determinar la causa inmediata del descarrilamiento. Tanto el vehículo como la infraestructura se encontraban dentro de los parámetros dimensionales establecidos.",
+ "causas_sistemicas": "Las malas condiciones meteorológicas (vía húmeda y resbaladiza por precipitaciones) afectaron al contacto entre las ruedas de la locomotora y el carril. El comportamiento diferente de la vía según estuviera construida con traviesas de hormigón o de madera contribuyó al suceso. Se registraron 11 incidentes en la estación en los últimos diez años, con tres descarrilamientos de locomotoras de maniobras en el mismo punto en los últimos tres años.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El gestor de la infraestructura sustituyó las traviesas de hormigón de la vía 9 por traviesas de madera para eliminar la mezcla de materiales. La AIN no emitió recomendaciones de seguridad.",
+ "fecha": "2016-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8091127,
+ "lng": 15.9542259,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zagreb Zapadni kolodvor",
+ "estacion": "Zagreb Zapadni kolodvor"
+}

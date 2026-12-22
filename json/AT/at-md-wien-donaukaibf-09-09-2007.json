@@ -1,0 +1,52 @@
+{
+ "id": "at-md-wien-donaukaibf-09-09-2007",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2007/Wien_Donaukaibf_09.09.2007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.077-II/BAV/UUB/SCH/2007",
+ "titulo": "Descarrilamiento del tren 41328 en la estación Wien Donaukaibf (Austria) el 9 de septiembre de 2007",
+ "fecha_suceso": "2007-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wien Donaukaibf",
+  "provincia": null,
+  "pk": "1,467",
+  "linea": "13201 (Wien Erdbergerlände – Wien Donaukaibf)",
+  "texto": "Vía 103, p.k. 1,467, curva a la izquierda (radio 200 m) con pendiente descendente del 12‰, antes del paso a nivel en el p.k. 1,647"
+ },
+ "entidades": [
+  "ÖBB",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "CFR MAFRA SA"
+ ],
+ "resumen": "El 9 de septiembre de 2007 a las 03:38, el tren RoLa Z 41328 descarriló a 33 km/h en la estación Wien Donaukaibf, vía 103, p.k. 1,467. El descarrilamiento afectó al octavo eje del 10.º coche (vagón RoLa de CFR 81 53 498 3 066-2), que perdió el eje y dañó los equipos de seguridad de la vía. El maquinista no percibió el incidente y continuó la marcha; el tren fue detenido en Klosterneuburg-Weidling donde se detectó la falta del eje y del soporte de muelle. Los 27 pasajeros y el maquinista no resultaron heridos.",
+ "causa_directa": "Ausencia/rotura del soporte de muelle del bogie de 3 ejes del vagón n.º 81 53 498 3 066-2 y la consiguiente distribución desigual de la carga, causantes del descarrilamiento.",
+ "causas_sistemicas": "Soldadura deficiente en los soportes de muelle de la serie CFR, defectos ya detectados en incidentes previos (2004, 2005 y dos veces en 2007). Datos incorrectos sobre el peso total de la carga proporcionados por el conductor del camión en la estación de expedición.",
+ "recomendaciones": [
+  "RU: Utilizar únicamente los vagones RoLa de 10 ejes de CFR equipados con soportes de muelle de construcción idéntica a los examinados en ÖBB-Technische Services GmbH, tras haber sustituido los soportes de muelle.",
+  "RU: Pesar todos los camiones antes de la carga para evitar la superación de la carga máxima admisible de los vagones RoLa o datos erróneos de peso; registrar irregularidades y adoptar medidas correctivas.",
+  "RU: Garantizar que al aplicar la marca «ÖBB» en vehículos existan documentalmente los expedientes de autorización para circular por las líneas de ÖBB-Infrastruktur Betrieb AG.",
+  "RU: Comprobar si los vagones que llevan la marca «ÖBB» en la cuadrícula de acuerdo disponen también de las autorizaciones oficiales requeridas.",
+  "Eisenbahnsicherheitsbehörde: Verificar en qué medida las disposiciones del AVV o de la ÖBB-ZSB 31 afectan a la inscripción «ÖBB» en la cuadrícula de acuerdo como «ferrocarriles receptores» IM o diferentes EVU.",
+  "Eisenbahnsicherheitsbehörde: Garantizar que los expedientes de autorización necesarios estén disponibles y puedan ser solicitados inmediatamente; implementar un registro nacional de vehículos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2029993,
+ "lng": 16.4367721,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Donaukaibf",
+ "estacion": "Wien Donaukaibf"
+}

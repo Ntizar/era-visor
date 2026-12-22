@@ -1,0 +1,43 @@
+{
+ "id": "hu-5236",
+ "pais": "HU",
+ "erail_id": "HU-5236",
+ "md_es": "md-es/HU/2017/HU 26.01.2017 2017-0119-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0119-5",
+ "titulo": "Paso de señal por tren 702 en la estación de Csengele (Hungría), desvío de aguja n.º 3",
+ "fecha_suceso": "2017-01-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Csengele",
+  "provincia": null,
+  "pk": "784+25",
+  "linea": null,
+  "texto": "Estación de Csengele, vía n.º II, punto kilométrico 784+25"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt"
+ ],
+ "resumen": "El 26 de enero de 2017 a las 08:57, el tren InterCity n.º 702 pasó sin autorización la señal de salida individual V2 en posición «¡Alto!» de la estación de Csengele. El maquinista mantenía una conversación telefónica con el inspector de locomotoras sobre una avería técnica del locomotor y no percibió la indicación de la señal ni las llamadas de alerta comprimidas del EÉVB. El tren desvió la aguja n.º 3, que estaba dispuesta para el tren regional n.º 7037 que circulaba en dirección contraria, y se detuvo a 410 metros de dicho tren. No hubo heridos; la aguja n.º 3 sufrió daños menores y siete trenes de cercanías acumularon un retraso total de 799 minutos.",
+ "causa_directa": "La atención del maquinista del tren 702 estuvo dividida por una conversación telefónica con el revisor de locomotora durante la entrada en la estación. A pesar de la preseñalización amarilla y de tres llamadas de alerta comprimidas del EÉVB, no reconoció la señal de salida en posición ¡Alto! ni pudo detener el tren antes de rebasarla.",
+ "causas_sistemicas": "Los maquinistas no fueron informados por el director KÖFI de la reubicación del punto de cruce entre los trenes 702 y 7037, lo que habría contribuido a una mejor formación de la representación mental situacional. La Instrucción de Tráfico no prescribe dicha información, pero su omisión redujo la seguridad adicional disponible. Además, el radio de locomotora del tren 702 no estaba operativo durante la circulación, limitando la accesibilidad del maquinista.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La KBSZ no emitió recomendación de seguridad formal, considerando que este tipo de sucesos pueden evitarse cumpliendo las normas existentes. Señaló como lecciones aprendidas la importancia de la información complementaria en la formación periódica del personal de tráfico y la necesidad de incluir en las instrucciones internas la compartición de información crítica para la seguridad más allá del simple mando a distancia.",
+ "fecha": "2017-01-26",
+ "titulo_erail": "Spad, 26-01-17, Csengele railway station (Hungary)",
+ "ubicacion_erail": "Csengele railway station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5383935,
+ "lng": 19.9091095,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Csengele",
+ "estacion": "Csengele"
+}

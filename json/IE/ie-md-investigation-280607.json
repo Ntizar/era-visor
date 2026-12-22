@@ -1,0 +1,46 @@
+{
+ "id": "ie-md-investigation-280607",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2007/Investigation_280607.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros y tractor en el paso a nivel agrícola XN 104 entre Ballybrophy y Killonan",
+ "fecha_suceso": "2007-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Irlanda",
+  "pk": "35 millas 777 yardas (tramo Roscrea a Birdhill)",
+  "linea": "Ballybrophy–Killonan",
+  "texto": "Paso a nivel agrícola sin personal XN 104, tramo Roscrea a Birdhill"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Railway Safety Commission"
+ ],
+ "resumen": "El 28 de junio de 2007, aproximadamente a las 20:00, el tren de pasajeros A464 (servicio de las 18:55 desde Ballybrophy a Limerick) colisionó con un tractor y su remolque en el paso a nivel agrícola sin personal XN 104. El tractor regresaba al campo para recoger silo cuando fue golpeado por el tren. El tren no descarriló y se detuvo 81 m más allá del paso a nivel. No se reportaron lesiones. La línea fue reabierta al día siguiente tras la retirada de los vehículos y las reparaciones.",
+ "causa_directa": "El tractor cruzó la vía férrea sin detenerse ni comprobar la aproximación de un tren.",
+ "causas_sistemicas": "Las barreras del paso a nivel estaban abiertas para permitir movimientos de ida y vuelta mientras se realizaban trabajos en el campo adyacente; la visibilidad de la vía desde el tractor era limitada debido a la vegetación al borde de la vía; el conductor del tractor desconocía el procedimiento correcto para utilizar pasos a nivel sin personal según la publicación de Iarnród Éireann.",
+ "recomendaciones": [
+  "Iarnród Éireann debe revisar las diversas fuentes de información sobre pasos a nivel y desarrollar un conjunto de normas que consolide especificaciones de ingeniería civil, señalización, visibilidad de trenes e inspección/mantenimiento.",
+  "Iarnród Éireann debe desarrollar un sistema robusto que identifique a los propietarios de terrenos con pasos a nivel y registre la entrega de información, incluyendo a contratistas y recordatorios previos a la temporada de ensilaje.",
+  "Iarnród Éireann debe desarrollar e implementar un programa de gestión de vegetación basado en el riesgo, priorizando áreas de alto riesgo.",
+  "Iarnród Éireann debe garantizar un sistema eficaz de implementación de normas existentes y gestión puntual de nuevas normas revisadas.",
+  "Iarnród Éireann debe revisar las normas relativas a registradores de datos a bordo, garantizando funcionamiento correcto, precisión y descargas post-incidente.",
+  "Iarnród Éireann debe revisar la norma 'Monitoring the Speed of Trains', incluida la evaluación de la eficacia mediante registros de cabinas de señales.",
+  "La Railway Safety Commission debe revisar y emitir las 'Guidelines for the Design of Railway Infrastructure and Rolling Stock'."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-06-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

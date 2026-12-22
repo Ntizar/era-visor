@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-c8-2005r-report-281205",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C8_2005R_Report-281205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 8/2005 R",
+ "titulo": "Desprendimiento del dispositivo de tracción de la locomotora y descarrilamiento de un vagón entre Ypykkävaara y Vartius",
+ "fecha_suceso": "2005-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vartius",
+  "provincia": null,
+  "pk": "745+800",
+  "linea": "Kontiomäki–Vartius",
+  "texto": "Tramo entre Ypykkävaara y Vartius, pk 745+800, a ocho km de la estación de Vartius"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Red Ferroviaria"
+ ],
+ "resumen": "El 28.12.2005, el tren de mercancías 5630 con tres locomotoras Dr16 acopladas en conducción múltiple y nueve vagones rusos vacíos descendió por rotura de la línea de frenado tras desprenderse el dispositivo de tracción de la primera locomotora. El dispositivo desprendido giró entre los vehículos y enganchó el bogie trasero del tercer vagón, provocando su descarrilamiento. No hubo lesiones personales, pero se dañaron dos locomotoras, un vagón y 18 traviesas de hormigón. Se derramaron unos 6.600 litros de combustible sobre la vía al perforarse los depósitos de las locomotoras. Los costes ascendieron a aproximadamente 108.000 €.",
+ "causa_directa": "Los tornillos de fijación de la placa de retención de la cuña del dispositivo de tracción se habían aflojado y roto, lo que provocó la caída de la placa de retención y la cuña, y el consiguiente desprendimiento del dispositivo de tracción de la locomotora.",
+ "causas_sistemicas": "Las directrices de mantenimiento de la locomotora Dr16 no incluían una instrucción de inspección para la fijación de la cuña de la placa de retención del dispositivo de tracción. Las roscas de los orificios estaban oxidadas y dañadas, y uno de los tornillos ya estaba fracturado previamente sin que se detectara en las inspecciones habituales.",
+ "recomendaciones": [
+  "Añadir a las instrucciones de mantenimiento de la locomotora Dr16 como punto de inspección la verificación de la fijación de la placa de retención de la cuña del dispositivo de tracción. [C8/05R/S209]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

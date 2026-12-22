@@ -1,0 +1,48 @@
+{
+ "id": "ie-3133",
+ "pais": "IE",
+ "erail_id": "IE-3133",
+ "md_es": "md-es/IE/2013/IE 31.12.2013 2014R006_Waterford_Rockfall.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2014-006",
+ "titulo": "Desprendimiento de rocas en la estación de Plunkett, Waterford, 31 de diciembre de 2013",
+ "fecha_suceso": "2013-12-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Plunkett (Waterford)",
+  "provincia": "Waterford",
+  "pk": null,
+  "linea": null,
+  "texto": "Dos vías que pasan bajo la Cabina de Señalización y a través de la Estación de Plunkett (Waterford)"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)"
+ ],
+ "resumen": "El 31 de diciembre de 2013, aproximadamente a las 18:45 horas, una gran porción de la pared rocosa adyacente a la estación de Plunkett colapsó sobre las dos vías que pasan bajo la Cabina de Señalización de Waterford. El desprendimiento fue probablemente causado por el vuelco de la parte superior de la masa rocosa al norte de la estructura, seguido de la rotación de la masa rocosa volcada, resultando en escombros cayendo al suelo. La intensa lluvia de las semanas anteriores fue probablemente el disparador final. No hubo fallecidos ni heridos.",
+ "causa_directa": "Vuelco de la parte superior de la masa rocosa al norte de la estructura, seguido de la rotación de la masa rocosa volcada, resultando en escombros de roca cayendo al suelo. El disparador final fue probablemente la intensa lluvia de las semanas anteriores.",
+ "causas_sistemicas": "La formación real de la roca (estructura fuertemente inclinada con juntas y fallas generalizadas) como posible factor contribuyente. Se identificaron observaciones adicionales sobre deficiencias en los sistemas de inspección estructural de IÉ: herramienta de puntuación de calificación de estado ineficaz, tarjetas de inspección cumplimentadas incorrectamente, inconsistencia entre documentos normativos y orientativos, proceso de verificación de cumplimiento ineficaz, y falta de competencia actualizada de los Inspectores de Estructuras.",
+ "recomendaciones": [
+  "IÉ IM CCE debe completar un examen exhaustivo de CCE-STR-STD-2100 en relación con la aplicación de las clasificaciones de estado sobre los activos para garantizar que reflejen fielmente el estado del activo y que se aplique la frecuencia de inspección adecuada.",
+  "IÉ IM CCE debe completar un examen exhaustivo de la Tarjeta de Inspección de Desmontes, Terraplenes y Defensas Costeras/Fluviales establecida en CCE-STR-STD-2100 para garantizar que los Inspectores de Estructuras dispongan de los medios correctos para cumplimentar la tarjeta sin alterar plantillas o términos definidos, y revisar el proceso de aprobación para asegurar que sean revisadas y aprobadas por el STSE.",
+  "IÉ IM CCE debe completar exámenes exhaustivos de CCE-STR-STD-2100 y CCE-STR-GDN-2802 en cuanto a los requisitos de mantenimiento para garantizar la coherencia en ambos documentos.",
+  "IÉ IM CCE debe adoptar plenamente el proceso de verificación del cumplimiento y garantizar que dicho proceso incluya un medio eficaz para revisar la calidad de los documentos cumplimentados por el personal.",
+  "IÉ IM CCE debe revisar su Sistema de Gestión de Competencias en cuanto a la identificación y seguimiento de la formación de actualización obligatoria para la competencia de los Inspectores de Estructuras, y la revisión anual del trabajo de inspección de los Inspectores de Estructuras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-12-31",
+ "titulo_erail": "Other event, 31-12-13, Waterford Central Rail Station Ireland (Ireland)",
+ "ubicacion_erail": "Waterford Central Rail Station Ireland",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2663764,
+ "lng": -7.1178049,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Waterford Plunkett",
+ "estacion": "Waterford Plunkett"
+}

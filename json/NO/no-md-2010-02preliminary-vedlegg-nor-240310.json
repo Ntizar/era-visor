@@ -1,0 +1,39 @@
+{
+ "id": "no-md-2010-02preliminary-vedlegg-nor-240310",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2010-02preliminary-Vedlegg-NOR - 240310.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Vagones desbocados desde la estación de clasificación de Alnabru hasta Sjursøya (puerto de Oslo), 24 de marzo de 2010",
+ "fecha_suceso": "2010-03-24",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": null,
+  "pk": null,
+  "linea": "Alnabru – Loenga – Sjursøya",
+  "texto": "Composición de vagones-contenedor vacíos que comenzó a rodar de forma incontrolada desde la vía A5 de la estación de clasificación de Alnabru, pasó por Bryn y Loenga, descarriló en Sørenga y acabó en el terminal de contenedores del puerto de Oslo hacia Sjursøya"
+ },
+ "entidades": [
+  "Jernbaneverket"
+ ],
+ "resumen": "El 24 de marzo de 2010, una composición de 16 vagones-contenedor vacíos estacionada en la vía A5 de la estación de clasificación de Alnabru comenzó a rodar de forma incontrolada tras liberarse el freno de retención sin que la máquina de maniobras estuviera acoplada. Los vagones pasaron las vías G4/G5 sin barreras de protección, abandonaron Alnabru a unos 30 km/h, atravesaron Bryn y Loenga alcanzando hasta 120 km/h, y finalmente los vagones más traseros descarrilaron en Sørenga mientras el resto chocó contra el edificio terminal del puerto de Oslo. Se produjeron tres fallecidos, cuatro heridos graves y daños extensos en edificios, infraestructura, automóviles y vagones.",
+ "causa_directa": "Falta de claridad entre el despachador de trenes y el jefe de maniobras: el despachador liberó el freno de retención de la vía A5 creyendo que la máquina de maniobras estaba acoplada a la composición, cuando no lo estaba, provocando que los vagones comenzaran a rodar sin control.",
+ "causas_sistemicas": "Deficiencias en la gestión de seguridad y de riesgos; falta de barreras físicas para detener vagones desbocados en las vías G de Alnabru y en el tramo posterior hasta Loenga/Sjursøya; reestructuración y aumento del tráfico de mercancías sin adaptación adecuada de las instalaciones; ausencia de norma de comunicación y lectura de vuelta entre despachador y jefe de maniobras; análisis de riesgos incompletos o no finalizados; pérdida de competencias críticas por frecuentes reorganizaciones y cambios de personal; régimen de aprobación de instalaciones insuficiente.",
+ "recomendaciones": [
+  "Recomendación inmediata: La Inspección Ferroviaria Estatal debe ordenar a Jernbaneverket que analice la situación de explotación en Alnabru e implante las barreras necesarias para que los vagones desbocados no puedan salir de la estación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

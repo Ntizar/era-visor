@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-4926-interim-statement-51-zwischenbericht-hamm-rbf",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/DE-4926 - Interim Statement - 51_Zwischenbericht_Hamm_Rbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-10/009-3323",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación Hamm Rbf (aguja 135), Alemania",
+ "fecha_suceso": "2015-10-23",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hamm Rbf",
+  "provincia": null,
+  "pk": "7300",
+  "linea": null,
+  "texto": "Estación Hamm Rbf, aguja 135, PK 7300"
+ },
+ "entidades": [
+  "Oficina Federal de Investigación de Accidentes Ferroviarios"
+ ],
+ "resumen": "El 23 de octubre de 2015 hacia las 02:37 h, el tren de mercancías DGS 75828, en ruta desde Rheinhausen Pbf hasta Pirna Gbf, descarriló con tres vagones en la aguja 135 de la estación Hamm Rbf. No hubo heridos ni fallecidos. Se produjeron daños en la superestructura y en los vagones afectados por un importe de aproximadamente 150.000 euros.",
+ "causa_directa": "Una combinación de factores relacionados con la infraestructura, la explotación y la técnica del material rodante generó altas fuerzas de presión longitudinal en el tren, provocando un rebasamiento de topes y el descarrilamiento en la aguja 135.",
+ "causas_sistemicas": "Considerados individualmente, los factores no eran relevantes para el descarrilamiento; solo la interacción entre factores de infraestructura, explotación y técnica del material rodante condujo al suceso.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-10-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6583185,
+ "lng": 7.7948864,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hamm (Westf) Rbf",
+ "estacion": "Hamm (Westf) Rbf"
+}

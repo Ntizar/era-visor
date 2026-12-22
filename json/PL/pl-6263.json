@@ -1,0 +1,44 @@
+{
+ "id": "pl-6263",
+ "pais": "PL",
+ "erail_id": "PL-6263",
+ "md_es": "md-es/PL/2020/PL-6263-Report_No_PKBWK_10_2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK.4631.4.2020",
+ "titulo": "Colisión entre camión y tren de pasajeros en paso a nivel del pk 15,753 de la línea 356 Poznań Wschód – Bydgoszcz Główna",
+ "fecha_suceso": "2020-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gran Polonia",
+  "pk": "15,753",
+  "linea": "356 Poznań Wschód – Bydgoszcz Główna",
+  "texto": "Paso a nivel ferroviario-carretero de categoría «B» en el pk 15,753, vía nº 1, tramo Bolechowo – Murowana Goślina, sentido de kilómetro decreciente"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Koleje Wielkopolskie Sp. z o. o."
+ ],
+ "resumen": "El 29 de abril de 2020 a las 17:32, un camión MAN 19.464 entró en el paso a nivel ferroviario-carretero de categoría «B» situado en el pk 15,753 de la línea 356, colisionando con el tren de pasajeros nº 77472/3 operado por Koleje Wielkopolskie. El camión presentaba una avería en el sistema de frenos que impidió al conductor detenerlo antes del cruce. Los dispositivos de seguridad del paso a nivel funcionaban correctamente. El maquinista activó el frenado de emergencia al percatarse de la entrada del camión al paso a nivel.",
+ "causa_directa": "Entrada de un camión en el paso a nivel ferroviario-carretero directamente antes del tren de pasajeros nº 77472/3, con los dispositivos de seguridad del paso a nivel funcionando correctamente.",
+ "causas_sistemicas": "Ninguna según el informe. Como factores influyentes se señala la falta de inspección técnica obligatoria vigente del camión MAN y la no ejecución por parte del gestor de carretera de la recomendación de pintar la línea P-14 en la calzada antes del paso a nivel.",
+ "recomendaciones": [
+  "Gestor de carretera junto con gestor de infraestructura ferroviaria: valorar la construcción de un viaducto sobre la línea ferroviaria para eliminar el paso a nivel del pk 15,753 de la línea 356.",
+  "Gestor de carretera: colocar la señal vertical A-29 «Señales luminosas» a ambos lados del paso a nivel y completar la señalización horizontal con la línea P-14 «línea de detención condicional».",
+  "PKP PLK S.A. división de Líneas Ferroviarias de Poznań (destinatario: Presidente de UTK): instalar un sistema de vigilancia en el paso a nivel del pk 15,753 de la línea 356.",
+  "PKP PLK S.A. división de Líneas Ferroviarias de Poznań (destinatario: Presidente de UTK): modificar los contratos para permitir acceso directo a los registros del estado de los dispositivos remotos sin necesidad de solicitarlos al proveedor cada vez.",
+  "PKP PLK S.A. división de Líneas Ferroviarias de Poznań (destinatario: Presidente de UTK): modificar el software informático del LCS Wągrowiec para generar automáticamente los diagramas de circulación de trenes; hasta su implantación, llevar diagrama manual conforme al Anexo nº 2 de la Instrucción Ir-11."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 5,
+ "notas": null,
+ "fecha": "2020-04-29",
+ "titulo_erail": "Level crossing accident, 29-04-20, Bolechowo - Murowana Goslina (Poland)",
+ "ubicacion_erail": "Bolechowo - Murowana Goslina",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

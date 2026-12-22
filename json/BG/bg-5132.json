@@ -1,0 +1,44 @@
+{
+ "id": "bg-5132",
+ "pais": "BG",
+ "erail_id": "BG-5132",
+ "md_es": "md-es/BG/2016/BG 08.07.2016 Fire.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora eléctrica n.º 44141.0 que remolcaba el tren rápido n.º 4681 entre Mihaylovo y Svoboda (Bulgaria)",
+ "fecha_suceso": "2016-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Mihaylovo – Svoboda",
+  "provincia": null,
+  "pk": "76+550",
+  "linea": "Varna – Gorna Oryahovitsa – Stara Zagora – Plovdiv",
+  "texto": "Trayecto entre estaciones, dirección Svoboda, tras pasar el apeadero de Samouilovo"
+ },
+ "entidades": [
+  "BDZ - Passenger Services Ltd.",
+  "Empresa Nacional de Infraestructura Ferroviaria (NRIC)"
+ ],
+ "resumen": "El 08/07/2016, el tren rápido n.º 4681, remolcado por la locomotora eléctrica n.º 44141.0, circulaba de Varna a Plovdiv. En el trayecto entre las estaciones Mihaylovo y Svoboda, a las 12:10 h, se detectó humo saliendo del tercer eje de la locomotora. El tren se detuvo en el pk 76+550 y se constató un incendio bajo la carrocería. La tripulación intentó extinguirlo sin éxito y evacuó a los pasajeros. Los bomberos tardaron unos 60 minutos en llegar y el fuego fue extinguido completamente a las 17:00 h. La circulación quedó cerrada hasta las 23:50 h.",
+ "causa_directa": "La ignición fue causada por la combustión del aceite del conmutador autotransformador (ATS) como resultado de la destrucción de su carcasa, provocada por un arco voltaico debido a una carta de funcionamiento rota. El aceite ardiendo fluyó hacia los cables de alimentación de los ventiladores bajo la carrocería, extendiendo el fuego.",
+ "causas_sistemicas": "Las locomotoras de las series 44 y 45 tienen entre 35 y 40 años de antigüedad y se observó un aumento de incendios en 2016. BDZ-Passenger Services Ltd. no había evaluado adecuadamente el riesgo de incendios en material rodante de tracción durante el movimiento ni en los distintos niveles de mantenimiento y reparación.",
+ "recomendaciones": [
+  "BDZ Passenger Services Ltd.: realizar un análisis y evaluación del riesgo como resultado de los incendios más frecuentes ocurridos en el TRS y preparar medidas para minimizar el riesgo.",
+  "BDZ Passenger Services Ltd.: introducir modificaciones e integraciones en la «Metodología para el análisis y evaluación del riesgo para la seguridad» incluyendo y evaluando las probabilidades de posible riesgo de ocurrencia de incendios en el TRS durante el movimiento.",
+  "BDZ Passenger Services Ltd.: realizar una evaluación del riesgo y de los peligros relacionados con el factor subjetivo (tripulaciones) y el factor técnico (mantenimiento y reparación de locomotoras eléctricas).",
+  "BDZ Passenger Services Ltd.: completar el Registro de peligros para las actividades de mantenimiento evaluando los posibles riesgos de incendios en aparatos y conjuntos separados tras la reparación del TRS.",
+  "BDZ Passenger Services Ltd.: proporcionar máscaras protectoras a las tripulaciones de las locomotoras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-07-08",
+ "titulo_erail": "Fire in RS, 08-07-16, Mihailovo - Svoboda intersection (Bulgaria)",
+ "ubicacion_erail": "Mihailovo - Svoboda intersection",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-4753",
+ "pais": "ES",
+ "erail_id": "ES-4753",
+ "md_es": "md-es/ES/2015/ES 13.02.2015 160531150213IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0010/2015",
+ "titulo": "Descarrilamiento del tren 1112 de Renfe Viajeros en la estación de Barcelona Estació de França",
+ "fecha_suceso": "2015-02-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Barcelona Estació de França",
+  "provincia": "Barcelona",
+  "pk": "684+991",
+  "linea": "200 Madrid Chamartín – Barcelona Estació de França",
+  "texto": "Vía 3 de estacionamiento, curva a derecha de radio 220 m, zona de andenes exterior de la marquesina, tramo Bif. Clot – Barcelona Estació de França"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 13 de febrero de 2015 a las 14:36 h, el tren de viajeros 1112 de Renfe Viajeros, procedente de Valencia Joaquín Sorolla con destino Barcelona Estació de França, descarriló al efectuar su entrada a la vía 3 de la estación. El descarrilamiento se originó en la rueda derecha del primer eje de la composición cuando circulaba a 24 km/h por una curva de radio 220 m. La rueda quedó suspendida sin tocar el balasto y el tren avanzó 256 metros descarrilado hasta detenerse ante la topera. No se produjeron víctimas mortales ni heridos.",
+ "causa_directa": "Fallo técnico de la infraestructura de vía en la zona del accidente, principalmente por la existencia de sobreanchos y deficiencias en las sujeciones del carril.",
+ "causas_sistemicas": "No se realizaron labores de mantenimiento en la zona de andenes de la vía 3 para paliar los defectos detectados en inspecciones previas, debido a la priorización de recursos en vías principales. El procedimiento general de Adif para gestión de No Conformidades (PG-104-003-003) es de complicada aplicación en lo relativo al mantenimiento de infraestructura.",
+ "recomendaciones": [
+  "10/15-1 (Destinatario: AESF, Implementador: Adif): Revisar y/o complementar el procedimiento general PG-104-003-003 «No Conformidades, Acciones Correctivas, Preventivas y de Mejora» para detallar y concretar el tratamiento y gestión de no conformidades detectadas en inspección y vigilancia de infraestructura, mejorando la operativa y asegurando su cumplimiento.",
+  "10/15-2 (Destinatario: AESF, Implementador: Adif): Una vez revisado el procedimiento PG-104-003-003 según la Recomendación 10/15-1, comprobar que la sistemática es operativa y asegurar que es conocida por el personal involucrado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-13",
+ "titulo_erail": "Train derailment, 13-02-15, Barcelona Estació de França station (Barcelona) (Spain)",
+ "ubicacion_erail": "Barcelona Estació de França station (Barcelona)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

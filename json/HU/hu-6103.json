@@ -1,0 +1,40 @@
+{
+ "id": "hu-6103",
+ "pais": "HU",
+ "erail_id": "HU-6103",
+ "md_es": "md-es/HU/2019/HU-6103 - 2019-0939-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0939-5",
+ "titulo": "Descarrilamiento de un tranvía en el depósito de coches de Budafok durante una maniobra, 26 de agosto de 2019",
+ "fecha_suceso": "2019-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Depósito de coches de Budafok",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "56",
+  "texto": "Depósito de coches de Budafok, Hungría; curva de pequeño radio dentro del depósito"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Organización de Seguridad del Transporte (KBSZ)"
+ ],
+ "resumen": "En el depósito de coches de Budafok, un tranvía descarriló durante una maniobra en las instalaciones y derribó un elemento de la valla del depósito. El conductor superó ampliamente la velocidad permitida de 10 km/h, circulando a 26 km/h en una curva de pequeño radio, lo que generó una aceleración lateral excesiva que provocó el balanceo y posterior descarrilamiento de los módulos traseros. No hubo fallecidos ni heridos graves. El daño material ascendió a 4.080.969 Ft.",
+ "causa_directa": "Al circular a gran velocidad (26 km/h en lugar de 10 km/h permitidos) en una curva de pequeño radio sin sobreelevación, se produjo una aceleración lateral excesiva que desequilibró la carrocería del tranvía, provocando el balanceo y el descarrilamiento del bogie trasero.",
+ "causas_sistemicas": "La excesión de velocidad puede convertirse en práctica generalizada entre maniobradores bajo presión temporal; la técnica de conducción no tiene en cuenta el diseño constructivo específico del vehículo (tranvía CAF largo con mayor brazo de palanca); la limitación de velocidad de 10 km/h en recintos de vehículos no es prescripción ni práctica habitual entre conductores; las auditorías internas no suelen extenderse al personal que trabaja en cocheras.",
+ "recomendaciones": [
+  "El KBSZ recomienda el cumplimiento de la limitación de velocidad y el uso de las funciones del vehículo que apoyan dicho cumplimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-26",
+ "titulo_erail": "Trains collision with an obstacle, 26-08-19, Budafok KSZ (Hungary)",
+ "ubicacion_erail": "Budafok KSZ",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

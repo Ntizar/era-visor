@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-c5-07r-report-150707",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C5_07R_Report-150707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C5/2007R",
+ "titulo": "Descarrilamiento de una locomotora de un tren de mercancías en la estación de Talviainen (Finlandia) el 15.7.2007",
+ "fecha_suceso": "2007-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Talviainen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Orivesi–Jämsänkoski",
+  "texto": "Extremo sur de la estación de Talviainen, a unos 3,6 m después de la parte final del cambio 711"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Maansiirto Veli Hyyryläinen Oy",
+  "Finnish Railway Agency",
+  "Finnish Railway Administration"
+ ],
+ "resumen": "El 15 de julio de 2007 a las 18:11, uno de los dos locomotoras diésel Dv12 del tren de mercancías 3913 descarriló al pasar por el cambio curvo V711 en la estación de Talviainen. El descarrilamiento se debió a la deformación del raíl y los problemas de circulación derivados de la misma. Como factores de fondo se constataron deficiencias en la planificación y ejecución de la obra, sin identificar en ninguna fase las características especiales de la geometría anómala del cambio en curva.",
+ "causa_directa": "La deformación del raíl (raíl inclinado) y los problemas de circulación que de ello se derivaron provocaron el descarrilamiento.",
+ "causas_sistemicas": "Deficiencias en la planificación y ejecución de la obra. En ninguna fase del proyecto se identificaron todas las características de la geometría anómala del cambio en curva. La geometría ya había sido cuestionada previamente pero no se corrigió al elaborar nuevos planes. No se detectó la falta de espacio suficiente para compensar la sobreelevación en el desvío curvo.",
+ "recomendaciones": [
+  "Deberían elaborarse directrices de diseño para desvíos curvos. [S248]",
+  "Los proyectos de construcción de superestructuras exigentes deberían incluir mediciones de la geometría de la vía antes de la puesta en servicio de la vía, comparándolas con los valores límite establecidos. [S249]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

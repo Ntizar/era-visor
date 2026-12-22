@@ -1,0 +1,50 @@
+{
+ "id": "be-md-summary-melsele",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/summary melsele.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un tren de pasajeros SNCB/NMBS con la pluma de una grúa ferroviaria en Melsele",
+ "fecha_suceso": "2016-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Melsele",
+  "provincia": null,
+  "pk": null,
+  "linea": "L.59 entre Y-Melsele y Y-Fort Zwijndrecht",
+  "texto": "Zona de la señal FX-C.12, cerca del paso a nivel 9, entre Melsele-Rooster y Zwijndrecht-Wijksporen"
+ },
+ "entidades": [
+  "SNCB/NMBS"
+ ],
+ "resumen": "Durante trabajos de renovación de raíles en la vía B entre Y-Melsele y Y-Fort Zwijndrecht, un tren de pasajeros IC E727 colisionó con el brazo de una grúa ferroviaria que se balanceaba hacia la vía adyacente A. El impacto descarriló la grúa y hirió gravemente a un obrero. La causa fue la intrusión del brazo de la grúa en la zona de carga segura de la vía adyacente sin que se activara un método de seguridad efectivo.",
+ "causa_directa": "La intrusión del brazo de la grúa en la zona de carga segura de la vía adyacente y la capacidad del tren para entrar en esta zona sin que se activara un método de seguridad efectivo.",
+ "causas_sistemicas": "Fallo de comunicación entre el puesto de bloqueo y el lugar de las obras; cambio no previsto del método de seguridad 2 al 3 sin discusión previa; falta de procedimientos desarrollados por el gestor de infraestructura para transiciones dinámicas entre métodos de seguridad; incumplimiento rutinario de normas de «vía despejada» y uso de formularios; ausencia de análisis de riesgos del contratista sobre los métodos de seguridad impuestos; formación limitada en peligros de circunstancias operativas dinámicas.",
+ "recomendaciones": [
+  "Rec. 1: El gestor de la infraestructura debe garantizar que exista un método de seguridad activo en todo momento cuando se realicen trabajos.",
+  "Rec. 2: El gestor de la infraestructura y el contratista deben garantizar que la comunicación entre las distintas partes implicadas sea completa e inequívoca, tanto al inicio como al final de un método de seguridad, así como al cambiar entre métodos de seguridad.",
+  "Rec. 3: El gestor de la infraestructura y el contratista deben garantizar que se sigan estrictamente las normas de «vía despejada» y las instrucciones para el uso de formularios.",
+  "Rec. 4: El gestor de la infraestructura debe supervisar y garantizar que se desarrollen procedimientos completos para el inicio, la finalización y el cambio entre métodos de seguridad.",
+  "Rec. 5: El contratista debe garantizar que se elabore un análisis de riesgos (incluidas las medidas acompañantes) para la aplicación de las medidas de seguridad impuestas por el gestor de la infraestructura.",
+  "Rec. 6: El gestor de infraestructura y el contratista deben garantizar que el contratista incluya un análisis de riesgos de los métodos de seguridad previstos en su plan de salud y seguridad.",
+  "Rec. 7: El contratista y el gestor de infraestructura deben garantizar que las sesiones de formación presten consideración a los peligros y riesgos relacionados con un cambio en las circunstancias operativas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2108218,
+ "lng": 4.2880062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Melsele",
+ "estacion": "Melsele"
+}

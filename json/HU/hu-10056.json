@@ -1,0 +1,43 @@
+{
+ "id": "hu-10056",
+ "pais": "HU",
+ "erail_id": "HU-10056",
+ "md_es": "md-es/HU/2021/HU-10056 - 2021-0507-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0507-5",
+ "titulo": "Colisión entre tren regional y camión en paso a nivel de Sátoraljaújhely (SR 2), Hungría, 31 de mayo de 2021",
+ "fecha_suceso": "2021-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sátoraljaújhely",
+  "provincia": null,
+  "pk": null,
+  "linea": "Szerencs–Sátoraljaújhely",
+  "texto": "Paso a nivel SR 2 de la carretera principal n.º 37, en la estación de Sátoraljaújhely"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 31 de mayo de 2021 a las 20:10, el tren regional de pasajeros n.º 5228 colisionó con un conjunto de vehículos de carretera cargado (tractor de semirremolque y semirremolque) en el paso a nivel SR 2 de la estación de Sátoraljaújhely. Como consecuencia del impacto, el semirremolque se desprendió del tractor y el coche de mando del tren descarriló, chocando contra un edificio de almacén. El conductor del camión resultó herido leve y el maquinista herido grave. Se produjeron daños materiales significativos.",
+ "causa_directa": "El conductor del camión hizo entrar su vehículo en el paso a nivel a pesar de la señal intermitente en rojo de la barrera automática, detectando tarde la señal pese a que era perfectamente visible.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "El maquinista superaba la velocidad permitida (80 km/h) en el tramo entre Sárospatak y Sátoraljaújhely, alcanzando hasta 93-95 km/h. La KBSZ no consideró justificada la emisión de ninguna recomendación de seguridad.",
+ "fecha": "2021-05-31",
+ "titulo_erail": "Level crossing accident, 31-05-21, Sátoraljaújhely, Hungary",
+ "ubicacion_erail": "Sátoraljaújhely",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.3858892,
+ "lng": 21.6576038,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sátoraljaújhely",
+ "estacion": "Sátoraljaújhely"
+}

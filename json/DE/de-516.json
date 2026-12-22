@@ -1,0 +1,40 @@
+{
+ "id": "de-516",
+ "pais": "DE",
+ "erail_id": "DE-516",
+ "md_es": "md-es/DE/2008/120_Koeln_Hbf_09072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2008-07/012-3323",
+ "titulo": "Descarrilamiento del tren ICE 518 por rotura de eje en la estación central de Colonia (Köln Hbf)",
+ "fecha_suceso": "2008-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Köln Hbf",
+  "provincia": null,
+  "pk": "0,2",
+  "linea": "Colonia Hbf – Colonia-Deutz / Colonia Steinstraße – Frankfurt/Main Stadion",
+  "texto": "Vía 5, dirección al puente Hohenzollern, tras cambio de sentido de marcha"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 9 de julio de 2008 a las 16:12 h, el tren ICE 518 de DB Fernverkehr AG, que circulaba de Múnich a Dortmund, descarriló en la estación central de Colonia (Köln Hbf) al salir por la vía 5 en dirección al puente Hohenzollern. El descarrilamiento fue provocado por la rotura del primer eje del bogie trasero del vagón 403 710-7. No hubo heridos y los daños fueron menores debido a la baja velocidad.",
+ "causa_directa": "Rotura por fatiga de un eje de rueda motriz del vagón 403 710-7, originada por una fisura iniciada en una zona con inclusiones no metálicas excesivamente grandes en el material del eje.",
+ "causas_sistemicas": "Inhomogeneidades de la estructura del material del eje no detectadas por los métodos de inspección ultrasónica utilizados; intervalos de inspección demasiado elevados respecto a la velocidad de propagación de fisuras; documentación incompleta o inexistente por parte del explotador; peso actual del vehículo desconocido para el explotador; ausencia de cálculos de ejes adaptados al peso real del vehículo.",
+ "recomendaciones": [
+  "Recomendación de seguridad para los trenes ICE-3 con ejes de acero 34CrNiMo6: verificar los datos de entrada de los materiales en el dimensionamiento del eje, en lo que respecta a la justificación de la resistencia a la fatiga."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-07-09",
+ "titulo_erail": "Train derailment, 09-07-08, Köln Hbf (Germany)",
+ "ubicacion_erail": "Köln Hbf",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

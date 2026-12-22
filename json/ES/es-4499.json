@@ -1,0 +1,38 @@
+{
+ "id": "es-4499",
+ "pais": "ES",
+ "erail_id": "ES-4499",
+ "md_es": "md-es/ES/2014/ES 11.10.2014 160628-141011-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0064/2014",
+ "titulo": "Descarrilamiento del último vagón del tren de mercancías CGX32 en el apartadero de Sestao (Bizkaia)",
+ "fecha_suceso": "2014-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Desertu-Barakaldo",
+  "provincia": "Bizkaia",
+  "pk": "9+606",
+  "linea": "720 Abando Indalecio Prieto - Santurtzi",
+  "texto": "Apartadero de Sestao, vía 2, tramo Desertu-Barakaldo–Santurtzi, municipio de Sestao"
+ },
+ "entidades": [
+  "Tracción Rail",
+  "CIAF"
+ ],
+ "resumen": "El 11 de octubre de 2014 a las 11:05, el tren de mercancías CGX32 de Tracción Rail, procedente de Bilbao Mercancías con destino Valencia Fuente de San Luis, descarriló el último vagón (plataforma PMMC vacío) al pasar por el apartadero de Sestao. El vagón circuló descarrilado durante 3.006 metros hasta detenerse en la entrada de la estación de Zorrotza, ocasionando daños en balizas, cruzamientos, desvíos y traviesas, y perdiendo los dos ejes del segundo bogie. No hubo víctimas mortales ni heridos, pero sí daños materiales significativos en instalaciones y material rodante.",
+ "causa_directa": "La hipótesis más probable es la suma de diferentes factores (infraestructura, estado de la rodadura, suspensión del vehículo, manipulación de tracción y freno por parte del maquinista, y circular vacío en último lugar el vagón) que por un efecto sinérgico sobre la dinámica del vehículo pueden producir el descarrilamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-10-11",
+ "titulo_erail": "Train derailment, 11-10-14, Sestao siding (Vizcaya) (Spain)",
+ "ubicacion_erail": "Sestao siding (Vizcaya)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

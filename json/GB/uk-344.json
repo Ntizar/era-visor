@@ -1,0 +1,48 @@
+{
+ "id": "uk-344",
+ "pais": "GB",
+ "erail_id": "UK-344",
+ "md_es": "md-es/UK/2006/060818_R152006_Thirsk_11012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2006",
+ "titulo": "Corte de riel en vía abierta al tráfico, cerca de la estación de Thirsk, Línea Principal de la Costa Este",
+ "fecha_suceso": "2006-01-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Thirsk",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Principal de la Costa Este (East Coast Main Line)",
+  "texto": "Vía lenta de bajada en aproximación a la señal Y427, justo al norte de la estación de Thirsk"
+ },
+ "entidades": [
+  "Network Rail",
+  "Bridgeway Consulting"
+ ],
+ "resumen": "Una cuadrilla de trabajadores de vía comenzó a retirar un riel de la vía lenta de bajada en el aproximación a la señal Y427, al norte de la estación de Thirsk, sin que existiera una posesión de ingeniería vigente. La acción interrumpió un circuito de vía, que pasó a mostrar ocupación, impidiendo despejar la señal Y423 donde se encontraba detenido el tren 1P64 procedente del Aeropuerto de Mánchester con destino a Newcastle. Se descubrió que el lugar de trabajo se había establecido fuera de un periodo de bloqueo de vía para obras.",
+ "causa_directa": "El lugar de trabajo se estableció fuera de una posesión de ingeniería, retirándose un riel de una vía que seguía abierta al tráfico, lo que provocó la interrupción de un circuito de vía y la detención de un tren en servicio.",
+ "causas_sistemicas": "Incumplimiento del proceso para la inclusión de nuevos elementos de trabajo en el Aviso Operativo Semanal (WON). Errores no detectados en la documentación de planificación local. El WON no se consultaba siempre al planificar lugares de trabajo. La PICOP no identificó la discrepancia entre ubicación del lugar de trabajo y límites de la posesión. La reunión previa a la posesión no identificó la discrepancia. Falta de comunicación entre PICOP y Supervisor de Ingeniería sobre la ubicación exacta del lugar de trabajo. Comprensión incompleta de los procesos de planificación por parte de directivos y personal. Ausencia de diagramas de línea estandarizados y controlados.",
+ "recomendaciones": [
+  "Recomendación 5: Network Rail debe implementar un sistema para garantizar que todo el personal relevante tenga acceso sencillo a información precisa de kilometraje para todos los límites de ocupación publicados.",
+  "Recomendación 6: Network Rail y los proveedores del servicio PICOP deben implementar acuerdos de gestión formales para las reuniones informativas del PICOP.",
+  "Recomendación 7: El procedimiento NR/PRC/MTC/PL0056 debe mejorarse mediante revisión de información crítica para la seguridad en cada reunión, incluyendo comprobación de coherencia del kilometraje con los límites de ocupación.",
+  "Recomendación 8: El procedimiento NR/PRC/MTC/PL0056 debe mejorarse proporcionando orientación clara sobre quién es responsable de tramitar solicitudes de cambios y adiciones a los lugares de trabajo acordados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-11",
+ "titulo_erail": "Other, 11/01/2006, Thirsk station (United Kingdom)",
+ "ubicacion_erail": "Thirsk station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.2286468,
+ "lng": -1.3732622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Thirsk",
+ "estacion": "Thirsk"
+}

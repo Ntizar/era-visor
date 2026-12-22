@@ -1,0 +1,46 @@
+{
+ "id": "cz-893",
+ "pais": "CZ",
+ "erail_id": "CZ-893",
+ "md_es": "md-es/CZ/2010/Investigation-Ostrava-07032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-865/2010/DI",
+ "titulo": "Pasajero atrapado por la puerta de una automotora y arrastrado durante maniobra en estación Ostrava hlavní nádraží",
+ "fecha_suceso": "2010-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ostrava hlavní nádraží – báňské nádraží",
+  "provincia": null,
+  "pk": "0,247",
+  "linea": "Ostrava hl. n. – Valašské Mezříčí línea principal",
+  "texto": "Vía de estación n.º 804, andén n.º 5, pk 0,247"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "Un pasajero fue atrapado por el tobillo en la puerta deslizante derecha de una automotora clase 842 (HDV 842.025-9) durante el desembarco en la estación Ostrava hlavní nádraží – báňské nádraží. A pesar de las advertencias luminosa («NO BAJEN») y acústica previas al cierre de las puertas, el pasajero no abandonó a tiempo el espacio de las puertas. El HDV fue puesto en movimiento para una maniobra y el pasajero fue arrastrado por la extremidad inferior. Se registró una lesión grave.",
+ "causa_directa": "El pasajero no abandonó el espacio de las puertas de acceso del HDV 842.025-9 pese a haber recibido advertencia luminosa y acústica antes y durante el cierre de las puertas.",
+ "causas_sistemicas": "Los HDV de la serie 842 no están equipados con un dispositivo que controle de forma fiable el cierre completo de las puertas de acceso a lo largo de toda su longitud. La responsabilidad de verificar el cierre recae íntegramente en el maquinista (factor humano). Además, el transportista no garantizó que la jefa de tren comprobara que todos los pasajeros hubieran desembarcado antes de poner el HDV en movimiento.",
+ "recomendaciones": [
+  "A ČD, a. s.: fijar el valor límite de holgura entre juntas de goma y puertas de acceso de automotoras serie 842 para minimizar el riesgo de atrapamiento al indicar cierre de puertas.",
+  "A ČD, a. s.: incorporar al mantenimiento de automotoras serie 842 la comprobación periódica de la holgura límite entre juntas y puertas.",
+  "A ČD, a. s.: completar el circuito de control de cierre de puertas de automotoras serie 842 con un dispositivo que verifique de forma fiable el cierre completo a lo largo de toda la longitud de las puertas.",
+  "A ČD, a. s.: modificar el mando interior de puertas de automotoras serie 842 para impedir el cierre neumático cuando el conmutador S131/S132 esté en posición «OL» o «OP», evitando cierres no deseados por accionamiento accidental de un pasajero.",
+  "A ČD, a. s.: completar el circuito de ordenación de potencia de automotoras serie 842 con un dispositivo que bloquee la tracción mientras las puertas no estén cerradas.",
+  "A ČD, a. s.: en vehículos sin dispositivo fiable de detección de cierre de puertas, imponer al conductor la obligación de comprobar visualmente (sin retrovisores) el cierre de todas las puertas y la finalización segura del embarque/desembarque tras recibir la indicación de cierre.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medida propia para garantizar que otros operadores checos que utilicen HDV serie 842 apliquen la recomendación de comprobación visual previa a la salida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2010-03-07",
+ "titulo_erail": "Accident to persons caused by RS in motion, 07/03/2010, Ostrava main station, platform No. 5 + station track No. 804 (Czech Republic)",
+ "ubicacion_erail": "Ostrava main station, platform No. 5 + station track No. 804",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

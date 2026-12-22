@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-30-08-2016-zz-koli-n",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2016/CZ 30.08.2016 ZZ Koli­n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2723/2016/DI",
+ "titulo": "Descarrilamiento de seis vehículos remolcados del tren Pn 360542 en la aguja n.º 38 del patio de clasificación de Kolín",
+ "fecha_suceso": "2016-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "346,325",
+  "linea": "vía nacional",
+  "texto": "Patio de clasificación de la estación de Kolín, aguja n.º 38, pk 346,325"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 30 de agosto de 2016, durante la circulación del tren de mercancías Pn 360542, se produjo el descarrilamiento de seis vehículos ferroviarios cargados remolcados en la aguja n.º 38 del patio de clasificación de la estación de Kolín (pk 346,325). El descarrilamiento se debió a la superación de las desviaciones operativas límite de la anchura de vía y de la variación de la anchura de vía en la sección de cambio de la aguja. Se constató un estado técnico deficiente de los soportes de traviesa y una retención insuficiente de los elementos de fijación. No hubo heridos; el daño total ascendió a 1 931 860 Kč.",
+ "causa_directa": "Superación de las desviaciones operativas límite de la anchura de vía y de la variación de la anchura de vía en la parte de cambio del desvío (aguja) n.º 38.",
+ "causas_sistemicas": "Estado técnico inadecuado de los soportes de traviesa y de la adherencia de los elementos de fijación, que no garantizaba el mantenimiento de la anchura de vía dentro de los límites establecidos. No adopción de las medidas adecuadas para garantizar la explotación segura de la línea y del transporte ferroviario por parte del gestor de infraestructuras (SŽDC), que no evaluó suficientemente el estado de la infraestructura ni realizó inspecciones detalladas pese a tener registrados defectos previos en la hoja de desvío.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a modificar el sistema de control interno de los gestores de infraestructura ferroviaria para garantizar plenamente el cumplimiento de los procedimientos tecnológicos de detección, registro y eliminación de defectos en la superestructura ferroviaria (desviaciones operativas de GPK, estado de soportes de carril y elementos de fijación), y que las deficiencias en todos los niveles de gestión sean detectadas a tiempo con medidas eficaces de corrección."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-08-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

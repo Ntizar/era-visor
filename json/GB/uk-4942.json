@@ -1,0 +1,49 @@
+{
+ "id": "uk-4942",
+ "pais": "GB",
+ "erail_id": "UK-4942",
+ "md_es": "md-es/UK/2015/UK 11.09.2015 Fletton.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2016",
+ "titulo": "Exceso de velocidad en Fletton Junction, cerca de Peterborough, tren de pasajeros de Virgin Trains East Coast",
+ "fecha_suceso": "2015-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Peterborough",
+  "provincia": null,
+  "pk": null,
+  "linea": "East Coast main line",
+  "texto": "Fletton Junction, unas 1,25 millas (2 km) al sur de la estación de Peterborough y a 75 millas y 2 cadenas de King's Cross; enlace donde las vías up slow y up fast se fusionan en la vía up main, sentido sur hacia London King's Cross"
+ },
+ "entidades": [
+  "Virgin Trains East Coast",
+  "Network Rail"
+ ],
+ "resumen": "Alrededor de las 17:11 horas del viernes 11 de septiembre de 2015, el servicio de pasajeros de Virgin Trains East Coast de las 14:25 desde Newcastle a London King's Cross (tren 1Y38) pasó por Fletton Junction, cerca de Peterborough, a 51 mph (82 km/h), aproximadamente el doble de la velocidad permitida de 25 mph (40 km/h). Los coches se balancearon lateralmente, causando lesiones leves a tres miembros del personal y a un pasajero. El maquinista no notificó el exceso de velocidad; fueron las lesiones a bordo las que se comunicaron al centro de control de Virgin Trains East Coast. El suceso podría haber tenido consecuencias más graves si el tren hubiera descarrilado o volcado, ya que la disposición de la vía estaba diseñada para una velocidad máxima de 27 mph (43 km/h).",
+ "causa_directa": "Es probable que el maquinista hubiera olvidado la existencia de la restricción de velocidad porque estaba distraído y fatigado debido a problemas relacionados con su familia.",
+ "causas_sistemicas": "Las señales a pie de vía y las advertencias en cabina pudieron contribuir a que el maquinista no respondiera adecuadamente al acercarse a la restricción, y los controles de ingeniería (TPWS) no evitaron el exceso de velocidad. Ni Virgin Trains East Coast ni el maquinista habían detectado que la distracción y la fatiga por problemas familiares afectaban probablemente a la seguridad de su conducción. La evaluación de riesgos de la ruta de Virgin Trains East Coast no había reconocido los riesgos específicos de exceso de velocidad en Fletton Junction, y Network Rail no había identificado que la señal de límite de velocidad al inicio de la restricción era más pequeña de lo exigido por sus normas. Además, la configuración del TPWS (velocidad establecida de 76 mph) superaba las velocidades permisibles máximas de todos los trenes en la aproximación, anomalía conocida por Network Rail en esta y otras restricciones permanentes.",
+ "recomendaciones": [
+  "A Virgin Trains East Coast: mejorar la gestión del personal crítico para la seguridad que está experimentando problemas relacionados con su vida personal.",
+  "A Virgin Trains East Coast: considerar los problemas de la vida personal durante la investigación de sucesos inseguros.",
+  "A Virgin Trains East Coast: evaluar y mitigar los riesgos en las restricciones de velocidad.",
+  "A Network Rail (recomendación asociada): evaluar y mitigar los riesgos en las restricciones de velocidad.",
+  "A Network Rail: sustituir la señalización operativa cuando no cumpla las normas pertinentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye lecciones aprendidas sobre la gestión de problemas personales que pueden afectar al rendimiento de los maquinistas, sobre la importancia de notificar con prontitud sucesos que puedan haber dañado la vía (el maquinista no notificó el exceso de velocidad) y sobre la comprensión de la eficacia real de la mitigación aportada por la infraestructura y la señalización (TPWS).",
+ "fecha": "2015-09-11",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 11-09-15, Fletton junction, Peterborough (United Kingdom)",
+ "ubicacion_erail": "Fletton junction, Peterborough",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5746038,
+ "lng": -0.2503162,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Peterborough",
+ "estacion": "Peterborough"
+}

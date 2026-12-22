@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-090212-271112-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF-090212-271112-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0010/2012",
+ "titulo": "Colisión del tren de cercanías 28867 contra la topera de la vía 4 en la estación de Mataró (Barcelona)",
+ "fecha_suceso": "2012-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mataró",
+  "provincia": "Barcelona",
+  "pk": "28+158",
+  "linea": "276 Maçanet-Massanes a Bifurcación Sagrera",
+  "texto": "Topera de la vía 4, tramo Bifurcación Sagrera km 0,9 – Mataró, municipio de Mataró"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 9 de febrero de 2012 a las 09:43, el tren de viajeros de cercanías 28867 de Renfe Operadora, procedente de Molins de Rei y con destino final en Mataró, colisionó contra la topera de la vía 4 de la estación. El tren circulaba por encima de la velocidad máxima permitida al pasar por los desvíos y no hizo uso del freno durante los últimos 290 metros previos al impacto. El automotor en cabeza quedó acaballado sobre la topera y dos coches descarrilaron parcialmente. Resultaron heridas 11 personas: el maquinista de carácter grave y 10 viajeros de carácter leve.",
+ "causa_directa": "Fallo humano del personal de conducción, por incumplimiento de las órdenes dadas por las señales y no prestar la debida atención durante la conducción. El maquinista excedió la velocidad de 30 km/h prescrita al pasar por las agujas y no se puso en condiciones de parar ante el final de la vía.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Estudiar la posibilidad de instalar balizas ASFA con fondo fijo L7 (control de velocidad) en vías con topera y un elevado número de entradas de trenes de viajeros. Destinatario: Adif.",
+  "Estudiar la posibilidad de instalar toperas que absorban y amortigüen el impacto de los trenes en aquellas vías en las que un alto número de trenes de viajeros finalicen su recorrido. Destinatario: Adif."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

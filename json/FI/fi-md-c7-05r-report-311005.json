@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c7-05r-report-311005",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C7-05R-Report-311005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 7/2005 R",
+ "titulo": "Descarrilamiento de la locomotora y del vagón de un tren de mercancías en Peräseinäjoki (Finlandia) el 31.10.2005",
+ "fecha_suceso": "2005-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Peräseinäjoki",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lielahti–Seinäjoki",
+  "texto": "Playa de vías de Peräseinäjoki, extremo norte, zona de cruce del desvío V008, al salir del vía 3"
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "Centro de Gestión de la Infraestructura Ferroviaria"
+ ],
+ "resumen": "El 31 de octubre de 2005 a las 14:35, la locomotora y un vagón de un tren de mercancías con carga de madera aserrada (tren 3253) descarrilaron en la playa de vías de Peräseinäjoki, Finlandia, cuando salía del vía 3 y se acercaba al desvío V008 con destino a Seinäjoki. El descarrilamiento dañó la vía, los equipos de vía, varios cientos de metros de cable de contacto y un poste de línea eléctrica. Los daños ascendieron a unos 175 000 €. No hubo lesiones personales.",
+ "causa_directa": "El mal estado y el anclaje de las traviesas permitieron la flexión del riel en la zona del desvío; el desvío V008 estaba desgastado y no cumplía todas las disposiciones de medición; los juegos de ruedas muy desgastados de la locomotora pudieron contribuir a que la rueda se dirigiera al lado incorrecto del riel de guía del desvío.",
+ "causas_sistemicas": "El desvío V008, instalado en 1978, no cumplía todos los valores de medición requeridos según el acta de inspección de abril de 2005 y debía ser sustituido por uno nuevo en 2006 según el plan de mantenimiento. Las ruedas de la locomotora habían sido torneadas en abril de 2005 y ya no tenían margen de trabajo, pero seguían dentro de los valores límite.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Centro de Investigación de Accidentes de Finlandia no formula recomendaciones ya que el desvío V008 fue reparado inmediatamente después del accidente y posteriormente sometido a una reparación mecánica en septiembre de 2006.",
+ "fecha": "2005-10-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

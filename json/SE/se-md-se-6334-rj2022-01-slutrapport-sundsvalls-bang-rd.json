@@ -1,0 +1,51 @@
+{
+ "id": "se-md-se-6334-rj2022-01-slutrapport-sundsvalls-bang-rd",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2020/SE-6334 - RJ2022_01-Slutrapport-Sundsvalls-bangård.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-21/20",
+ "titulo": "Accidente mortal de un clasificador durante maniobra de clasificación en Sundsvall C, condado de Västernorrland",
+ "fecha_suceso": "2020-08-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Sundsvall C",
+  "provincia": "Västernorrland",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación central de Sundsvall, terminal de mercancías"
+ },
+ "entidades": [
+  "CFL cargo Sverige AB",
+  "Sandahls Goods & Parcel AB",
+  "Green Cargo",
+  "VTG"
+ ],
+ "resumen": "El 5 de agosto de 2020 se produjo un accidente mortal en la estación central de Sundsvall durante una maniobra de clasificación con vagones de mercancías en retroceso hacia una terminal. El clasificador (señalista) que viajaba de pie en el primer vagón en la dirección del movimiento cayó al frenar la maniobra, fue atropellado y falleció a causa de las lesiones. A nivel sistémico, los riesgos acumulados del trabajo de clasificación no se gestionaron adecuadamente desde la perspectiva del entorno físico de trabajo, las competencias profesionales y las condiciones personales.",
+ "causa_directa": "No se ha podido determinar la causa directa. Una causa directa probable fue que el clasificador perdió el apoyo o el equilibrio en el momento en que la maniobra de clasificación frenaba. También podría haber tropezado o pisado mal sin influencia directa de las fuerzas vinculadas al desplazamiento.",
+ "causas_sistemicas": "Los riesgos combinados del trabajo de maniobras, desde la perspectiva del medio ambiente de trabajo físico, el conocimiento profesional y las condiciones personales, no se gestionaron de manera adecuada. Falta de asas de sujeción u otro tipo de apoyo en el vagón Sdgms832 que impidiera al clasificador perder el equilibrio y caer delante del vagón. Ausencia de seguimiento real por parte de CFL y Sandahls sobre cómo el personal realizaba el trabajo de maniobras.",
+ "recomendaciones": [
+  "Se recomienda a CFL cargo Sverige AB que continúe desarrollando su sistema de gestión de la seguridad en lo relativo a los riesgos para la seguridad de las personas durante las maniobras. (RJ 2022:01 R1)",
+  "Se recomienda a CFL cargo Sverige AB que continúe desarrollando los procedimientos para verificar que los servicios adquiridos prestados por subcontratistas cumplen los requisitos comprendidos en el sistema de gestión de la seguridad. (RJ 2022:01 R2)",
+  "Se recomienda a Sandahls Goods & Parcel AB que desarrolle el trabajo sistemático en materia de seguridad y salud en el trabajo en lo relativo a las maniobras, teniendo en cuenta factores concurrentes como el entorno físico de trabajo, el conocimiento profesional, las condiciones personales, la notificación de desviaciones y la evaluación de riesgos, en colaboración con empresas ferroviarias, gestores de infraestructura y propietarios del material rodante. (RJ 2022:01 R3)",
+  "Se recomienda a la Agencia de Transporte que mediante su actividad de supervisión siga cómo los sistemas de gestión de la seguridad de las empresas ferroviarias abordan los riesgos para la seguridad de las personas durante las maniobras. (RJ 2022:01 R4)",
+  "Se recomienda a la Agencia Sueca del Medio Ambiente de Trabajo que en colaboración con la Agencia de Transporte desarrolle su supervisión de las estaciones de clasificación y las maniobras de vagones ferroviarios con el fin de mejorar la seguridad de las personas durante las maniobras. (RJ 2022:01 R5)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-08-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.3863884,
+ "lng": 17.315347,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sundsvall C",
+ "estacion": "Sundsvall C"
+}

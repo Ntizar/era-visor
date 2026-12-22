@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-dkac24-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DKAC24~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-451",
+ "titulo": "Casi colisión entre dos trenes regionales en la Nærumbanen por paso de señal en situación de parada en Ørholm",
+ "fecha_suceso": "2021-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ørholm",
+  "provincia": null,
+  "pk": "4,6",
+  "linea": "Nærumbanen (tramo Jægersborg–Nærum, TIB 70)",
+  "texto": "Entre las estaciones de Ørholm y Fuglevad, vía única, dirección desde Brede hacia Ørholm"
+ },
+ "entidades": [
+  "Lokaltog A/S"
+ ],
+ "resumen": "El 21-12-2021 a las 11:58, dos trenes regionales estuvieron a punto de colisionar en la vía de vía única entre las estaciones de Ørholm y Fuglevad (Nærumbanen). El tren 240168 partió de la estación de Ørholm sin autorización ni señal verde, entrando en la sección hacia Fuglevad donde el tren 240161 se dirigía hacia Ørholm. La alarma de paso de señal en situación de parada activada en el Centro de Control a Distancia de Hillerød permitió al jefe de estación contactar por radio con el maquinista del tren 240161 y ordenarle detenerse. Ambos trenes se detuvieron a unos 26 metros de distancia. No hubo daños personales ni materiales.",
+ "causa_directa": "El tren 240168 salió de la estación de Ørholm sin autorización (señal en rojo) y entró en la sección hacia Fuglevad, donde circulaba el tren 240161. El maquinista no observó la luz roja de la señal U ni que el desvío 01 estuviera en posición incorrecta.",
+ "causas_sistemicas": "La falta de un sistema de control de trenes en el tramo impidió la aplicación automática del freno de emergencia ante el paso de señal en situación de parada. Se identificaron factores humanos como la no realización de la pausa programada (costumbre entre maquinistas), el horario ajustado, los tiempos de maniobra cortos, la conducción monótona y la posición del sol bajo como posibles factores influyentes en la concentración del maquinista. Lokaltog no era consciente de que los maquinistas prescindían sistemáticamente de sus pausas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales ni emitir recomendaciones de seguridad preventivas, concluyendo que las medidas ya adoptadas por Lokaltog (obligatoriedad de pausas, parada obligatoria en Ørholm, traslado de marca de parada para mejorar visibilidad de señal U) eran suficientes.",
+ "fecha": "2021-12-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.799759,
+ "lng": 12.5097837,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ørholm",
+ "estacion": "Ørholm"
+}

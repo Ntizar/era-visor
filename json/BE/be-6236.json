@@ -1,0 +1,40 @@
+{
+ "id": "be-6236",
+ "pais": "BE",
+ "erail_id": "BE-6236",
+ "md_es": "md-es/BE/2020/BE-6236 - Report Moelingen (NL).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidente con múltiples vehículos en un paso a nivel defectuoso en Moelingen (Bélgica)",
+ "fecha_suceso": "2020-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Flandes",
+  "pk": "17,893",
+  "linea": "línea 40, tramo Wezet - Maastricht",
+  "texto": "Paso a nivel n.º 28 de la línea 40, Schansweg (carretera regional N602), Moelingen"
+ },
+ "entidades": [
+  "Infrabel"
+ ],
+ "resumen": "El 3 de marzo de 2020, sobre las 16:23, se activó la alarma máxima en el paso a nivel n.º 28 de Moelingen (línea 40) debido a un microinterruptor desplazado en el mecanismo de las barreras. Las luces rojas de tráfico parpadearon alternativamente durante unos 34 minutos, pero las barreras no se cerraron y no se emitió señal acústica. Numerosos usuarios de la vía —conductores de automóviles, furgonetas, un autobús escolar y un autobús de línea— cruzaron el paso a nivel pese a las señales luminosas rojas. El incidente fue catalogado como intrusión intempestiva en el perfil de espacio libre por parte de un tercero.",
+ "causa_directa": "La inobservancia del código de la carretera, que establece que las luces de tráfico rojas en un paso a nivel deben respetarse en todo momento. Numerosos usuarios de la vía cruzaron el paso a nivel defectuoso ignorando las señales.",
+ "causas_sistemicas": "Factores actitudinales de los usuarios de la vía: actitud instrumental (análisis coste-beneficio), actitud afectiva (percepción de injusticia), influencia social informativa (efecto espectador y prueba social), hábito (familiaridad con horarios) y falta de plena conciencia de los riesgos. También se identifica como factor subyacente la presencia misma del paso a nivel y la gestión de la seguridad ante pasos a nivel en alarma máxima.",
+ "recomendaciones": [
+  "Se recomienda a las empresas de autobuses que aseguren que los conductores sean sensibilizados adicionalmente sobre los peligros de los pasos a nivel ferroviarios.",
+  "Se recomienda a las empresas de autobuses que se aseguren de que los procedimientos para contactar con el centro de control sean más conocidos por sus conductores de autobús."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Comunicación de seguridad emitida por el Órgano de Investigación de Accidentes e Incidentes Ferroviarios de Bélgica (OOIS-be). La alarma máxima se mantuvo activa entre las 16:23 y las 16:57. No se formuló recomendación respecto a la causa directa ni a los factores subyacentes dado que Infrabel ya realiza campañas de sensibilización, prevención y medidas repressivas.",
+ "fecha": "2020-03-03",
+ "titulo_erail": "Level crossing event, 03-03-20, Moelingen (Belgium)",
+ "ubicacion_erail": "Moelingen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

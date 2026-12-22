@@ -1,0 +1,45 @@
+{
+ "id": "cz-3510",
+ "pais": "CZ",
+ "erail_id": "CZ-3510",
+ "md_es": "md-es/CZ/2014/CZ 28.03.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-897/2014/DI",
+ "titulo": "Circulación no autorizada del tren Os 8830 más allá de la señal de salida S11a en la estación Praha hlavní nádraží",
+ "fecha_suceso": "2014-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Praha hlavní nádraží",
+  "provincia": null,
+  "pk": "185,636",
+  "linea": null,
+  "texto": "Vía férrea de ámbito nacional, vía de estación 11a, señal de salida S11a, pk 185,636"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 28 de marzo de 2014 a las 12:20 h, el tren regional de pasajeros Os 8830 circuló de forma no autorizada más allá de la señal principal de salida S11a que mostraba señal «Alto» en la estación Praha hlavní nádraží. El maquinista puso el tren en movimiento sin comprobar visualmente si la señal permitía la circulación. No hubo lesionados y los daños materiales ascendieron a 15 455 Kč.",
+ "causa_directa": "No respeto de la indicación «Alto» de la señal principal de salida S11a de la estación Praha hlavní nádraží por parte del conductor del tren Os 8830.",
+ "causas_sistemicas": "Sustitución de la expedición de trenes por la señal «Salida» dada por el jefe de estación en trenes con transporte de viajeros en la est. Praha hlavní nádraží, eliminando la salvaguarda de seguridad (jefe de estación) sin sustituirla por una solución técnica u organizativa, a pesar de que el gestor de la vía fue reiteradamente advertido por la Drážní inspekce sobre los riesgos asociados a este cambio. Ausencia de medios técnicos de protección en la estación para impedir la circulación no autorizada ante un fallo del maquinista.",
+ "recomendaciones": [
+  "Al Ministerio de Transporte, en colaboración con la Autoridad Ferroviaria: modificar las normas de explotación de la infraestructura de modo que el procedimiento tecnológico de expedición de trenes con transporte de viajeros mediante la señal del semáforo principal (de salida) sea utilizado únicamente en casos vinculados a una salvaguarda de seguridad adicional, técnica u organizativa, que minimice el riesgo de salida no autorizada del tren sin expedición ante un fallo del maquinista."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-28",
+ "titulo_erail": "Spad, 28-03-14, Praha hlavni nadrazi station (Czech Republic)",
+ "ubicacion_erail": "Praha hlavni nadrazi station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0829628,
+ "lng": 14.4360939,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha hlavní nádraží",
+ "estacion": "Praha hlavní nádraží"
+}

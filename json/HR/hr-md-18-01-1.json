@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-18-01-1",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2019/18-01-~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-20-27",
+ "titulo": "Descarrilamiento de una locomotora de maniobras en el punto de cruce número 43 de la estación de Zagreb Glavni Kolodvor",
+ "fecha_suceso": "2019-01-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zagreb Glavni Kolodvor",
+  "provincia": null,
+  "pk": "424+912",
+  "linea": "M 102 Zagreb GK – Dugo Selo",
+  "texto": "Punto de aguja n.º 43, al entrar desde la vía 11 hacia la vía 9"
+ },
+ "entidades": [
+  "HŽ Putnički prijevoz d.o.o.",
+  "HŽ Infrastruktura d.o.o."
+ ],
+ "resumen": "El 18 de enero de 2019 a las 20:15 horas, la locomotora de maniobras n.º 2132 322-5 descarriló en el punto de aguja n.º 43 de la estación de Zagreb Glavni Kolodvor durante unas maniobras desde la vía 11 hacia la vía 9. El agente de tráfico de maniobras instaló el trayecto y dio la orden de puesta en marcha, pero el desvío aún no había completado su instalación (faltaban al menos 2 segundos), lo que provocó el descarrilamiento con la primera rueda fuera del desvío. No hubo víctimas ni daños materiales significativos. La velocidad máxima registrada fue de 19,05 km/h, dentro de los límites permitidos.",
+ "causa_directa": "El descarrilamiento de la locomotora de maniobras con una rueda al circular por el punto de aguja n.º 43, ya que el desvío no había finalizado su instalación cuando la locomotora inició la circulación.",
+ "causas_sistemicas": "Visibilidad reducida debido a la noche. Deficiencias en el intercambio de información entre el agente de maniobras B y el maquinista. Tiempo insuficiente transcurrido entre el enclavamiento del punto de aguja y la orden de inicio de la circulación.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no formula recomendaciones de seguridad para este accidente. HŽ Infrastruktura d.o.o. incluyó el accidente en su programa de formación periódica para todo el personal implicado.",
+ "fecha": "2019-01-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8044245,
+ "lng": 15.9788209,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zagreb Glavni kolodvor",
+ "estacion": "Zagreb Glavni kolodvor"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "cz-md-cz-23-05-2017-zz-louky-nad-ol",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 23.05.2017 ZZ_Louky_nad_OlÅ¡Ã­.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1723/2017/DI",
+ "titulo": "Descarrilamiento de 5 vehículos durante maniobra de empuje en apartadero Odvalová kolej 6a, 6b, Louky n. Olší (República Checa)",
+ "fecha_suceso": "2017-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Odvalová kolej 6a, 6b, Louky n. Olší",
+  "provincia": null,
+  "pk": "0,472",
+  "linea": null,
+  "texto": "Vía nº 6b del apartadero, rampa de descarga junto a la vía nº 6b, pk 0,472"
+ },
+ "entidades": [
+  "Advanced World Transport, a. s.",
+  "AWT Rekultivace, a. s."
+ ],
+ "resumen": "El 23 de mayo de 2017, durante una maniobra de empuje en la vía nº 6b del apartadero Odvalová kolej 6a, 6b, Louky n. Olší, se descarrilaron 5 vehículos ferroviarios. El descarrilamiento fue provocado por el cambio de la posición geométrica de la vía, causado por el vuelco de los paneles de carretera del muro de la rampa de descarga hacia el foso tras la extracción del material de la superficie de recogida del punto de vuelco. No hubo daños personales; el daño total estimado fue de 2 219 660 Kč.",
+ "causa_directa": "Cambio de la posición geométrica de la vía nº 6b provocado por el vuelco de los paneles de carretera del muro de la rampa de descarga al foso tras la extracción del material de la superficie de recogida del punto de vuelco.",
+ "causas_sistemicas": "Reducción del nivel de la superficie de recogida del punto de vuelco a lo largo del muro de la rampa de descarga mediante la extracción del material hasta el nivel de su base, superando el límite de extracción posible que garantizaba la estabilidad del muro. Además, se emitieron procedimientos tecnológicos uniformes que permitían la extracción de material por debajo del nivel previsto en la documentación de proyecto aprobada de la obra.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar medidas para revisar todos los procedimientos tecnológicos uniformes del operador de la vía Advanced World Transport, a. s., o de operadores similares, emitidos para garantizar la seguridad de las maniobras en zonas con muelles de descarga, de modo que estén conformes con la documentación de proyecto aprobada y no permitan actividades que modifiquen los parámetros de la instalación de explotación del muelle de descarga."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

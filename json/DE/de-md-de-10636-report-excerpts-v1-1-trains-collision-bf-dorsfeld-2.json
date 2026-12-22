@@ -1,0 +1,40 @@
+{
+ "id": "de-md-de-10636-report-excerpts-v1-1-trains-collision-bf-dorsfeld-2",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2024/de-10636 report excerpts v1.1 trains collision bf. dorsfeld 20241122.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías y tren de obras en la estación de Dorsfeld el 22/11/2024",
+ "fecha_suceso": "2024-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dorsfeld",
+  "provincia": null,
+  "pk": "25.8",
+  "linea": null,
+  "texto": "Vía 2 de la estación de Dorsfeld"
+ },
+ "entidades": [
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 22/11/2024 a las 01:06 h, el tren de mercancías DGS 42506, que circulaba de Germersheim a Antwerpen-Zuid (Bélgica), colisionó con un tren de obras en el pk 25.8 de la vía 2 de la estación de Dorsfeld. Una persona resultó gravemente herida y dos sufrieron heridas leves. Los daños materiales ascendieron a aproximadamente 4.900.000 EUR. La causa principal fue la falta de información sobre la ocupación real de la vía tras el final de las obras, lo que llevó al señalero a autorizar incorrectamente la entrada del tren.",
+ "causa_directa": "El operador de señales carecía de panorámica de la ocupación de vías en la estación de Dorsfeld tras el final de las obras, no realizó correctamente la comprobación de sección y autorizó la entrada del tren DGS 42506 a una vía que seguía ocupada por vehículos.",
+ "causas_sistemicas": "No existen normas sistemáticas para el gestor de infraestructura sobre la transmisión inmediata y el almacenamiento consistente de información sobre la ocupación de vías principales tras trabajos de reparación, cierres, divisiones o cambio de vehículos a otros movimientos de tren. La gestión de la información de seguridad sobre vías ocupadas es deficiente y los procedimientos operativos no son consistentemente realizables ni aplicables de forma plausible en situaciones reales.",
+ "recomendaciones": [
+  "Recomendación 15/2025 al gestor de infraestructuras: mejorar la gestión de la información relativa a vías principales que siguen ocupadas, particularmente después de cierres por instrucciones escritas, estados de vías de trabajo, división de trenes y/o cambios a otros movimientos de tren, conforme al Reglamento Delegado (UE) n.º 2016/762, Anexo II, criterio 4.4.3 a) a g).",
+  "Recomendación 04/2025 (referenciada): reforzar el enfoque orientado al riesgo en todas las fases de la gestión de competencias; inspeccionar y mejorar los procedimientos de mantenimiento y actualización de conocimientos y habilidades relacionados con la seguridad para cada centro de trabajo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

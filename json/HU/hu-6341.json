@@ -1,0 +1,38 @@
+{
+ "id": "hu-6341",
+ "pais": "HU",
+ "erail_id": "HU-6341",
+ "md_es": "md-es/HU/2020/HU-6341_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0797-5",
+ "titulo": "Descarrilamiento de 3 vagones de tren de mercancías entre Szakály-Hőgyész y Kurd, Hungría",
+ "fecha_suceso": "2020-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "1334–1336",
+  "linea": "Szentlőrinc – Százhalombatta",
+  "texto": "Entre las estaciones de Szakály-Hőgyész y Kurd, entre los PK 1336 y 1334"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Felépítménykarbantartó és Gépjavító Korlátolt Felelősségű Társaság"
+ ],
+ "resumen": "El 16 de agosto de 2020 a las 14:15, los tres últimos vagones cargados del tren de mercancías 85811, que circulaba desde Szentlőrinc hacia Százhalombatta, descarrilaron entre las estaciones de Szakály-Hőgyész y Kurd. Dos de los vagones volcaron de costado sufriendo daños graves, además de daños significativos en la vía. El tráfico ferroviario se reanudó siete días después, el 23 de agosto de 2020. La causa se atribuyó a un factor técnico relacionado con la geometría de la vía, con varios defectos acumulados en un corto tramo cuyo efecto combinado resultó desfavorable para vehículos con centro de gravedad elevado.",
+ "causa_directa": "Defectos combinados de geometría de la vía en un corto tramo (PK 1334–1336), desarrollados de forma independiente entre sí, cuyo efecto conjunto fue desfavorable para vehículos ferroviarios con centro de gravedad elevado.",
+ "causas_sistemicas": "En el servicio técnico encargado de la supervisión de la vía no se compararon los resultados de las mediciones de geometría con las anteriores, impidiendo el seguimiento de la evolución continua de los defectos. El tramo donde ocurrió el accidente ya estaba registrado como defectuoso en la subestructura por el servicio de supervisión de vía (MÁV Zrt. Pályalétesítményi Szakszolgálat Dombóvár).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El KBSZ no emite ninguna recomendación de seguridad porque este tipo de accidentes puede evitarse mediante el cumplimiento de las normas vigentes y la atención razonablemente exigible al personal.",
+ "fecha": "2020-08-16",
+ "titulo_erail": "Train derailment, 16-08-20, Szakály-Hogyész - Kurd (Hungary)",
+ "ubicacion_erail": "Szakály-Hogyész - Kurd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

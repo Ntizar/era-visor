@@ -1,0 +1,46 @@
+{
+ "id": "cz-4882",
+ "pais": "CZ",
+ "erail_id": "CZ-4882",
+ "md_es": "md-es/CZ/2015/CZ 09.09.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2832/2015/DI",
+ "titulo": "Desprendimiento de conjunto de traviesas sobre bogies Vz 53 en vía excluida, colisión con 2 personas y descarrilamiento en estación Golčův Jeníkov",
+ "fecha_suceso": "2015-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Golčův Jeníkov",
+  "provincia": null,
+  "pk": "258,732",
+  "linea": "línea 324 Brno – Kutná Hora hl. n.",
+  "texto": "Tramo entre la est. Vlkaneč y la est. Golčův Jeníkov; desprendimiento en pk 258,732, colisión con personas en pk 266,349, choque en la 3.ª VE en pk 267,126"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "OHL ŽS, a. s."
+ ],
+ "resumen": "Un conjunto de traviesas cargado sobre dos bogies Vz 53/77, estacionado en una vía excluida entre las estaciones Vlkaneč y Golčův Jeníkov, se desprendió y recorrió dicha vía en sentido hacia Vlkaneč. Durante su recorrido colisionó con dos empleados del gestor de infraestructura que realizaban mediciones de detección de defectos, accedió a la vía de estacionamiento 3.ª no excluida de la estación Golčův Jeníkov, donde chocó contra 7 conjuntos de traviesas estacionados, provocando el descarrilamiento del primer bogie del conjunto desprendido y del último bogie de los conjuntos estacionados. El resultado fue 1 fallecido y 1 herido.",
+ "causa_directa": "Insuficiente aseguramiento del conjunto de traviesas estacionado en la vía excluida contra su desprendimiento (fuga).",
+ "causas_sistemicas": "Incumplimiento de las disposiciones de los procedimientos tecnológicos que establecen el uso de medios y condiciones para asegurar los vehículos contra la puesta en movimiento. No notificación por parte de SŽDC y del contratista OHL ŽS de la presencia de empleados trabajando en la vía excluida. Texto ambiguo del contrato de obra que impedía determinar unívocamente la obligación de informar sobre la presencia de personal del cliente en la obra.",
+ "recomendaciones": [
+  "A SŽDC (explotador de la vía): reconsiderar (modificar) su sistema actual relacionado con las actividades en las obras, en particular que los textos de los contratos con entidades externas sean siempre claros, comprensibles e inequívocos, y que se establezca claramente la obligación y responsabilidad de informar oportunamente al coordinador de obra de la presencia de sus empleados, incluidos los contactos de dichas personas.",
+  "A la Autoridad Ferroviaria (organismo nacional de seguridad): adoptar una medida propia dirigida a la realización de la recomendación anterior también en los demás explotadores ferroviarios competentes de la República Checa."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2015-09-09",
+ "titulo_erail": "Accident to persons caused by RS in motion, 09-09-15, open line between Vlkanec - Golcuv Jeníkov stations (Czech Republic)",
+ "ubicacion_erail": "open line between Vlkanec - Golcuv Jeníkov stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8366687,
+ "lng": 15.4680346,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Golčův Jeníkov",
+ "estacion": "Golčův Jeníkov"
+}

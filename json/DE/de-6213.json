@@ -1,0 +1,43 @@
+{
+ "id": "de-6213",
+ "pais": "DE",
+ "erail_id": "DE-6213",
+ "md_es": "md-es/DE/2020/DE-6213 - 205_Bremen-Neustadt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-02/003-3323",
+ "titulo": "Descarrilamiento de tren de mercancías GM 60856 en la estación Bremen-Neustadt por rotura de muelle parabólico",
+ "fecha_suceso": "2020-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bremen-Neustadt",
+  "provincia": null,
+  "pk": "4238",
+  "linea": null,
+  "texto": "Vía 404, curva a la izquierda inmediatamente antes del puente sobre el Weser, sentido hacia Bremen-Neustadt"
+ },
+ "entidades": [
+  "DB Cargo AG",
+  "IGE GmbH & Co KG"
+ ],
+ "resumen": "El 04.02.2020, el tren de mercancías GM 60856, en su trayecto de Oberhausen West a Wilhelmshaven Ölweiche, descarriló con 10 vagones al entrar en la estación Bremen-Neustadt. La causa fue la rotura por fatiga de las láminas de un muelle parabólico del vagón 81 80 664 5 492-2 (posición 15), provocada por daños por corrosión bajo el ojo de muelle. El primer eje descarrilado arrastró a otros ocho vagones y se dañaron tres desvíos tras el puente sobre el Weser. No hubo fallecidos ni heridos; los daños materiales ascendieron a 1.080.000 euros.",
+ "causa_directa": "Rotura por fatiga de la primera y segunda lámina de muelle de un muelle parabólico del vagón 81 80 664 5 492-2, causada por un considerable efecto entallante debida a la acción de la corrosión bajo el ojo de muelle, lo que provocó la desaliviación del rueda derecha del primer eje del bogie delantero y su posterior descarrilamiento.",
+ "causas_sistemicas": "Daños por corrosión posiblemente debidos a una protección contra la corrosión defectuosa o inexistente desde el origen. La ejecución constructiva de 1996 con una holgura bajo el enrollamiento del ojo de muelle de aproximadamente 2 mm pudo haber favorecido la rotura; esta se modificó en 1998 a una holgura de aproximadamente 4 mm para evitar depósitos de granallado y defectos de capa en el hueco del ojo. Un error de alineación de vía dentro de tolerancias pudo haber contribuido marginalmente.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-04",
+ "titulo_erail": "Train derailment, 04-02-20, Bremen - Neustadt (Germany)",
+ "ubicacion_erail": "Bremen - Neustadt",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.0761509,
+ "lng": 8.7860771,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bremen Neustadt",
+ "estacion": "Bremen Neustadt"
+}

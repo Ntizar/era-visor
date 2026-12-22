@@ -1,0 +1,46 @@
+{
+ "id": "at-md-recommendations-en-09042009",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2009/Recommendations_EN-09042009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.135-II/BAV/UUB/SCH/2009",
+ "titulo": "Descarrilamiento del tren 45904 el 09/04/2009 – Recomendaciones de seguridad (extracto)",
+ "fecha_suceso": "2009-04-09",
+ "tipo_informe": "relacion",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "DBAG",
+  "ERA"
+ ],
+ "resumen": "Extracto del informe de investigación sobre el descarrilamiento del tren 45904 ocurrido el 09/04/2009. El documento contiene las recomendaciones de seguridad emitidas por el Ministerio Federal Austriaco de Transportes como organismo nacional de investigación de accidentes, basándose en las conclusiones de la Autoridad Federal Alemana de Ferrocarriles. Las recomendaciones abordan la reducción de carga por bogie para vagones con ejes tipo 088 y 188, directrices europeas uniformes de mantenimiento, certificación de talleres, verificación de cuadrículas de límites de carga, acondicionamiento de superficies de eje y posibles cambios de diseño de ejes.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Reducir la carga por bogie a 20 t para el tipo de vagón afectado y los vagones de DBAG con ejes tipo 088 y tipo 188 con parámetros técnicos similares (Destinatario: RU Propietario del vehículo).",
+  "Comprobar si la carga por bogie debería reducirse por debajo de 20 t para vagones con ejes BA088 y BA188 por razones de resistencia a la fatiga según diámetros de asientos de discos de rueda (Destinatario: Autoridades de seguridad ferroviaria).",
+  "Crear directrices europeas uniformes de mantenimiento que correspondan al estado de la técnica, incluyendo comprobación automatizada mediante ultrasonidos para grietas y ensayo de tensiones residuales de discos de rueda (Destinatario: ERA, Autoridades de seguridad ferroviaria).",
+  "Certificación de los talleres de mantenimiento por parte de la ERA y verificación periódica por la ERA o autoridades designadas (Destinatario: ERA, Autoridades de seguridad ferroviaria).",
+  "Verificación a nivel europeo de la cuadrícula de límites de carga y de todas las aprobaciones de las cuadrículas de acuerdos (Destinatario: IM RU, Propietario del vehículo).",
+  "Comprobar que el acondicionamiento (limpieza) de la superficie del eje para acoplamiento sin problemas del cabezal de ensayo UT conforme a DIN 27201-7 no contradice el requisito de rugosidad superficial máxima de 63 μm (Destinatario: ERA, Autoridades de seguridad ferroviaria).",
+  "Comprobar si un cambio en el diseño de los ejes (p. ej., con taladro hueco como los bogies de las unidades motrices) facilitaría su inspección (Destinatario: ERA, Autoridades de seguridad ferroviaria)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Extracto parcial del informe; solo contiene la sección de recomendaciones de seguridad.",
+ "fecha": "2009-04-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

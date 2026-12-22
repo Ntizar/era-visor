@@ -1,0 +1,46 @@
+{
+ "id": "de-5861",
+ "pais": "DE",
+ "erail_id": "DE-5861",
+ "md_es": "md-es/DE/2012/DE-5861.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2012-09/00205",
+ "titulo": "Descarrilamientos del tren IC 2312 en la salida de la vía 10 de la estación Stuttgart Hbf (julio y septiembre de 2012)",
+ "fecha_suceso": "2012-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stuttgart Hbf",
+  "provincia": null,
+  "pk": "0,600",
+  "linea": null,
+  "texto": "Salida desde la vía 10 de la estación central de Stuttgart, pasando por las agujas 211, 218, 227, 228, 230 y 212"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El tren IC 2312 descarriló el 24.07.2012 a las 11:38 h y el 29.09.2012 a las 11:42 h al salir de la vía 10 de la estación Stuttgart Hbf, en un tramo con curva en S formada por radios estrechos de 190 m con una recta intermedia de solo 6 m. En ambos casos la causa fue la falla de los platos de los topes entre vagones, provocada por las tensiones generadas al pasar por la curva en S con fuerzas de compresión elevadas. El descarrilamiento del 29.09.2012 dejó 8 heridos. La investigación concluyó que la geometría de la vía presentaba desviaciones respecto a los valores reglamentarios, motivadas aparentemente por consideraciones económicas.",
+ "causa_directa": "Falla de los platos de los topes entre vagones Avmz y WRmz causada por las fuerzas de tensión generadas al pasar por la curva en S con radios de 190 m y recta intermedia de 6 m, combinadas con fuerzas de compresión excesivas durante la aceleración en ese sector.",
+ "causas_sistemicas": "La geometría de la vía de salida desde la vía 10 presentaba desviaciones de los valores reglamentarios/directrices en parámetros como radios de vía/agujas, pendiente longitudinal y longitud de tramos rectos intermedios, legitimadas aparentemente por consideraciones económicas. Los topes no estaban diseñados para el procedimiento operativo de servicio de empuje ni para fuerzas excéntricas ≥ 300 kN según UIC 528 VE 7ª edición. Se detectaron desviaciones globales SR 100 en la superestructura que podían afectar negativamente a la seguridad contra el descarrilamiento. Además, se utilizó la hoja de comprobación incorrecta en dos inspecciones consecutivas sin que se detectara el error.",
+ "recomendaciones": [
+  "Revisión y concreción de la norma Ril 800 0110 y .800.0120 con el objetivo de regular más estrictamente los trazados fuera de los valores estándar y las especificaciones objetivo. Destinatario: DB Netz AG.",
+  "Investigaciones más exhaustivas sobre la verificación general de la aptitud ilimitada del tipo de tope en vagones de viajeros largos en maniobras de empuje, teniendo especialmente en cuenta las fuerzas de sujeción y todos los parámetros límite posibles en la red. Si no se pudiera demostrar lo anterior, se recomienda no volver a utilizar este tipo de tope en vagones de viajeros largos en maniobras de empuje. Destinatario: EVU."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-09-29",
+ "titulo_erail": "Train derailment, 29-09-12, Stuttgart Hbf (Germany)",
+ "ubicacion_erail": "Stuttgart Hbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7852549,
+ "lng": 9.1836566,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stuttgart Hbf",
+ "estacion": "Stuttgart Hbf"
+}

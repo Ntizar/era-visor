@@ -1,0 +1,43 @@
+{
+ "id": "de-5319",
+ "pais": "DE",
+ "erail_id": "DE-5319",
+ "md_es": "md-es/DE/2017/DE-5319 - FR_Frankfurt_Oder_Oderbruecke.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-03/006-3323",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación Frankfurt (Oder) Oderbrücke (Alemania)",
+ "fecha_suceso": "2017-03-22",
+ "tipo_informe": "relacion",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Frankfurt(Oder)Oderbrücke",
+  "provincia": null,
+  "pk": "2,3",
+  "linea": "Frankfurt (Oder) Pbf – Frankfurt (Oder) Grenze (línea 6155)",
+  "texto": "Entre los desvíos 115 y 116, al entrar a la vía 101 desde la vía principal continua 204"
+ },
+ "entidades": [
+  "DeltaRail GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 22 de marzo de 2017, el tren de mercancías DGS 49691 de DeltaRail GmbH descarriló al entrar en la estación Frankfurt (Oder) Oderbrücke a unos 30 km/h. El primer bogie del último vagón (clase Sggmrss90') perdió el contacto con el raíl entre las agujas 115 y 116, aproximadamente en el PK 2,3. No hubo heridos y los daños totales se estimaron en 180 000 €. La investigación determinó que la causa fue una interacción entre la sensibilidad del vehículo a la torsión, la carga desigual y las características geométricas de la vía.",
+ "causa_directa": "Interacción entre el vehículo (sensible a la torsión a bajas velocidades por su longitud y distancias entre ejes), la carga desigual en dirección longitudinal y los parámetros de trazación con curvas de vía de sentido contrario y cambios de pendiente pronunciados en un tramo corto de 13,6 m.",
+ "causas_sistemicas": "La zona no estaba sujeta a inspecciones periódicas obligatorias con vehículos de medición de vías por no ser vía principal continua. Existía una torsión problemática para trenes lentos combinada con dos cambios de pendiente consecutivos en un tramo corto. Se produjo otro descarrilamiento similar en la misma zona el 21.05.2022.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Los hallazgos de esta investigación se incorporan al informe sobre el descarrilamiento similar ocurrido el 21.05.2022 en la misma zona.",
+ "fecha": "2017-03-22",
+ "titulo_erail": "Train derailment, 22-03-17, Frankfurt (Oder) Oderbrücke (Germany)",
+ "ubicacion_erail": "Frankfurt (Oder) Oderbrücke",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3160672,
+ "lng": 14.5595817,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frankfurt (Oder) Oderbrücke",
+ "estacion": "Frankfurt (Oder) Oderbrücke"
+}

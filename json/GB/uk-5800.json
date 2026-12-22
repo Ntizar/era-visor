@@ -1,0 +1,44 @@
+{
+ "id": "uk-5800",
+ "pais": "GB",
+ "erail_id": "UK-5800",
+ "md_es": "md-es/UK/2018/UK 19.09.2018 R082019_190716_Cholmondeston.md",
+ "modelo": "qwen4-max",
+ "expediente": "08/2019",
+ "titulo": "Colisión entre un distribuidor de balasto y un transporte de personal en Cholmondeston, Cheshire (línea Chester–Crewe)",
+ "fecha_suceso": "2018-09-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cheshire",
+  "pk": null,
+  "linea": "Chester–Crewe",
+  "texto": "Línea descendente cerca de Cholmondeston, en el emplazamiento de trabajo próximo a 162 millas 1450 yardas, más allá del punto de acceso de Cholmondeston; los vehículos accedieron por el RRAP de Calveley (166 millas 221 yardas)"
+ },
+ "entidades": [
+  "Network Rail",
+  "AP Webb Plant Hire",
+  "Railability",
+  "RSSB",
+  "Office of Rail and Road (ORR)"
+ ],
+ "resumen": "En las primeras horas del 19 de septiembre de 2018, durante trabajos nocturnos de reparación de vía en la línea entre Chester y Crewe, un vehículo carretera-ferrocarril distribuidor de balasto circulaba en marcha atrás por la línea descendente. Alrededor de las 02:30 colisionó con un pequeño RRV de transporte de personal («kubota») que estaba detenido en el emplazamiento de trabajo, cerca de Cholmondeston, Cheshire. Dos trabajadores de vía sentados en la parte trasera de la kubota resultaron heridos; uno sufrió lesiones en piernas y espalda que le cambiaron la vida y el otro esguinces y contusiones en el brazo. La kubota descarriló y sufrió daños importantes, el mecanismo de la cinta transportadora del distribuidor de balasto también resultó dañado y hubo daños menores en la vía.",
+ "causa_directa": "El diseño del distribuidor de balasto limitaba mucho la visibilidad de la vía por delante al circular en marcha atrás y nadie controlaba sus movimientos desde el suelo, como exigen el Libro de Reglas ferroviario y las restricciones operativas del vehículo; además circulaba a una velocidad muy superior a la máxima permitida por su certificación operativa y por el Libro de Reglas.",
+ "causas_sistemicas": "Confusión entre el personal sobre la ubicación del trabajo y del personal, que llevó a quienes iban en el distribuidor de balasto a creer que la kubota estaba más adelante en la vía; uso de métodos de operación no oficiales y falta de cumplimiento de las limitaciones del ECC; deficiencias en la formación y tutoría de operadores de máquinas; gestión insuficiente del riesgo en frentes de trabajo largos y en los movimientos OTP dentro de la posesión, así como normas técnicas (RIS-1530-PLT) que permiten controles de ingeniería y procedimentales poco eficaces frente al uso indebido previsible.",
+ "recomendaciones": [
+  "RSSB, en consulta con el sector, debe revisar la eficacia y practicabilidad de los controles de ingeniería y procedimentales permitidos por RIS-1530-PLT para el desplazamiento seguro de vehículos carretera-ferrocarril, considerando el uso indebido razonablemente previsible, los requisitos de visibilidad de la vía por delante (especialmente en marcha atrás) y la gestión de la velocidad, y modificar la norma según sea necesario.",
+  "Network Rail, antes de cualquier cambio derivado de la recomendación 1, debe revisar todos los RRV basados en vehículos de carretera unidireccionales que permite operar en su infraestructura para identificar el potencial de uso indebido operativo en marcha atrás (visibilidad de la vía por delante y superación de los límites de velocidad) e introducir o modificar las mitigaciones necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "La RAIB identificó además cinco puntos de aprendizaje sobre protocolos de comunicación de seguridad, visibilidad comprometida de la vía por delante, consideración de las limitaciones de las máquinas en la planificación, control del riesgo en frentes de trabajo largos y formación práctica de los operadores. Tras el accidente, Network Rail prohibió temporalmente este tipo de distribuidor de balasto y luego lo readmitió exigiendo controlador de máquinas en el suelo; Railability limitó por software la velocidad en marcha atrás a unas 6 mph (10 km/h) y añadió velocímetro y señalización de límites en cabina; la ORR emitió una notificación de mejora a Network Rail.",
+ "fecha": "2018-09-19",
+ "titulo_erail": "Trains collision, 19-09-18, Cholmondeston (United Kingdom)",
+ "ubicacion_erail": "Cholmondeston",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

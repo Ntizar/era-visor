@@ -1,0 +1,43 @@
+{
+ "id": "cz-5718",
+ "pais": "CZ",
+ "erail_id": "CZ-5718",
+ "md_es": "md-es/CZ/2018/CZ 20.07.2018 ZZ Brno hl. n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2595/2018/DI",
+ "titulo": "Colisión de una maniobra con el tren regional de pasajeros Os 4615 en la estación de Brno hl. n.",
+ "fecha_suceso": "2018-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Brno hlavní nádraží",
+  "provincia": null,
+  "pk": "143,488",
+  "linea": null,
+  "texto": "vía de estación n.º 1, junto al andén n.º 1"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 20 de julio de 2018, a las 11:11 h, una maniobra por empuje colisionó con el tren regional de pasajeros Os 4615, que estaba preparado para salir de la vía de estación n.º 1 en la estación de Brno hlavní nádraží. El suceso fue clasificado como accidente grave, con 7 heridos y daños totales de 63 330 Kč. La causa inmediata fue el incumplimiento de las condiciones de circulación a la vista durante la maniobra. El factor contribuyente fueron las instrucciones insuficientes impartidas por el jefe de cuadrilla de maniobras al maquinista.",
+ "causa_directa": "Incumplimiento de las condiciones de conducción según las condiciones de visibilidad durante la maniobra realizada. El maniobrador situado en la cabeza de la unidad de maniobras no garantizó la seguridad de la maniobra por empuje.",
+ "causas_sistemicas": "Instrucciones insuficientes para garantizar la seguridad durante la maniobra por parte del jefe de cuadrilla de maniobras al maquinista. Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del transportista para las actividades de maniobra por parte del jefe de cuadrilla de maniobras. Deficiencias en el registro de la coordinación de la maniobra y en la comunicación entre señaleros, jefe de maniobras y empleado que dirigía la maniobra.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-20",
+ "titulo_erail": "Trains collision, 20-07-18, open line between Chrást u Plzne and Plzen hlavní nádraÅ¾í stations (Czech Republic)",
+ "ubicacion_erail": "open line between Chrást u Plzne and Plzen hlavní nádraÅ¾í stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1898123,
+ "lng": 16.610296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brno hlavní nádraží",
+ "estacion": "Brno hlavní nádraží"
+}

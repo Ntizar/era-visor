@@ -1,0 +1,39 @@
+{
+ "id": "rs-md-2019-06-25-resnik-usmrcen-radnik-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2019/2019-06-25_Resnik_Usmrcen radnik_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-02/19",
+ "titulo": "Fallecimiento de maquinista al saltar de un tren en movimiento en la estación de Resnik, Serbia",
+ "fecha_suceso": "2019-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Resnik",
+  "provincia": null,
+  "pk": null,
+  "linea": "E70/E85: Belgrado - Mladenovac - Lapovo - Niš - Preševo - frontera estatal - (Tabanovce)",
+  "texto": "Tercera vía de la estación de Resnik, municipio de Rakovica, localidad de Resnik"
+ },
+ "entidades": [
+  "Srbija Kargo a.d.",
+  "Srbija Voz a.d.",
+  "Infraestructura Ferroviaria de Serbia (IŽS)"
+ ],
+ "resumen": "Un maquinista empleado por «Srbija Kargo» a.d. falleció al caer desde la locomotora 441-604 del tren n.º 432 de «Srbija Voz» a.d. mientras el tren se encontraba en movimiento en la estación de Resnik. El maquinista viajaba hacia su puesto de trabajo y, aunque pretendía bajar en la estación de Rakovica, decidió hacerlo en Resnik al temer que el tren se detuviera por razones de tráfico. No disponía de la autorización de conducción prescrita para viajar en la cabina de mando y no estaba inscrito en la hoja de ruta del tren.",
+ "causa_directa": "El maquinista empleado por «Srbija Kargo» a.d. salió de la locomotora de tracción 441-604 en el momento en que el tren estaba en movimiento, creando así una situación peligrosa que provocó el accidente.",
+ "causas_sistemicas": "Es frecuente que se admita en la cabina de conducción a colegas que van a trabajar sin derecho a conducir material motor, y es habitual que no se inscriban en la hoja de ruta todas las personas que se encuentran en la cabina de mando, en contra de lo prescrito en el Reglamento 2 y el artículo 243 del Reglamento sobre tracción de trenes.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

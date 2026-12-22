@@ -1,0 +1,49 @@
+{
+ "id": "de-870",
+ "pais": "DE",
+ "erail_id": "DE-870",
+ "md_es": "md-es/DE/2010/Untersuchungsbericht-05032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2010-03/031-3323#002",
+ "titulo": "Descarrilamiento del tren de mercancías FIR 51649 en la estación de Herlasgrün por rotura de muñón del eje",
+ "fecha_suceso": "2010-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Herlasgrün",
+  "provincia": null,
+  "pk": "101,970",
+  "linea": "Leipzig Connewitz – Hof Hbf (línea 6362)",
+  "texto": "Vía 2 (operativa 8302) de la estación de Herlasgrün, km 101,970"
+ },
+ "entidades": [
+  "DB Schenker Rail Deutschland AG",
+  "DB Netz",
+  "Deutsche Bahn AG"
+ ],
+ "resumen": "El 05.03.2010 sobre las 21:07 h, el tren de mercancías FIR 51649 (Leipzig Engelsdorf – clasificación de Núremberg) descarriló al atravesar la estación de Herlasgrün. El vagón que descarriló era un vagón cisterna cargado con metanol en tercera posición de la composición. No hubo víctimas ni heridos, pero se produjeron daños graves en la superestructura de la vía en unos 330 m y las agujas 83W22, 83W23 y 83W24 tuvieron que ser sustituidas. Los daños materiales se estimaron en aproximadamente 573.000 EUR.",
+ "causa_directa": "La destrucción de la caja del cojinete del tercer eje del tercer vagón, debida a la rotura de la jaula de latón remachada con pasadores de acero del cojinete (fabricado en 1972), seguida de sobrecalentamiento, bloqueo del eje y rotura del muñón del eje.",
+ "causas_sistemicas": "El uso de cojinetes con jaulas de latón remachadas con pasadores de acero (antiguas, de 1972) favorece fallos espontáneos. La no circularidad no admisible de la rueda (RA = 0,8 mm frente al límite de 0,6 mm) pudo contribuir al fallo. Los intervalos de mantenimiento de los cojinetes podrían reducirse hasta los ejes para evitar circunstancias concomitantes. Las distancias entre instalaciones HOA (detección de sobrecalentamiento) están formuladas de manera muy flexible, permitiendo separaciones de hasta 30 km en vías con velocidad ≤ 200 km/h, lo que dificulta la detección temprana de sobrecalentamientos.",
+ "recomendaciones": [
+  "Sustituir las jaulas de latón remachadas con pasadores de acero por jaulas de plástico en los cojinetes para aumentar la capacidad de funcionamiento en condiciones de emergencia y evitar fallos generalizados.",
+  "Reducir los intervalos de mantenimiento de los cojinetes hasta los ejes para evitar circunstancias concomitantes que favorezcan el fallo, como irregularidades de las ruedas.",
+  "Mejorar la aplicación de los sistemas de gestión de la seguridad bajo la responsabilidad de las empresas ferroviarias (según informe ERA 2012).",
+  "Mejorar la aplicación del sistema de mantenimiento de los vagones de mercancías bajo la responsabilidad de las entidades responsables del mantenimiento (ECM)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-03-05",
+ "titulo_erail": "Train derailment, 05/03/2010, Bahnhof Herlasgrün; Gleis 2 (Germany)",
+ "ubicacion_erail": "Bahnhof Herlasgrün; Gleis 2",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5705892,
+ "lng": 12.2351655,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Herlasgrün",
+ "estacion": "Herlasgrün"
+}

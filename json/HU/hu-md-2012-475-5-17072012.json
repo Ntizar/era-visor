@@ -1,0 +1,41 @@
+{
+ "id": "hu-md-2012-475-5-17072012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_475_5_17072012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-475-5",
+ "titulo": "Descarrilamientos de tranvías de la línea 2 en Budapest, Szalay utca, 17 y 18 de julio de 2012",
+ "fecha_suceso": "2012-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szalay utca",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "tranvía línea 2",
+  "texto": "Curva después de la parada de Szalay utca en dirección a Jászai Mari tér, Budapest"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 17 de julio de 2012 un tranvía de la línea 2 descarriló a baja velocidad en una curva tras la parada de Szalay utca en Budapest. Tras reparar la vía mediante soldadura de aporte durante la noche, el primer convoy del día siguiente (18 de julio) volvió a descarrilar en el mismo punto. Los descarrilamientos fueron causados por defectos en la ejecución de la soldadura de aporte y por el elevado desgaste lateral de los raíles en la curva. No hubo heridos ni daños significativos en el material rodante o la infraestructura.",
+ "causa_directa": "Defecto de forma (abombamiento) en la superficie de guiado del hilo de riel exterior derivado de la soldadura de relleno y su corrección inadecuada, que facilitó el enganche de la rueda, combinado con la ausencia de la pestaña del carril interior que impidió el efecto de guiado.",
+ "causas_sistemicas": "Aplazamiento de la reparación del desgaste lateral más allá de lo técnicamente justificado, generando defectos secundarios. Ausencia de regulación sobre el valor máximo de desgaste lateral en servicio. Verificación insuficiente de los trabajos de soldadura (no se esmeriló la superficie de guiado ni se verificó adecuadamente). Normas de recepción de obras no suficientemente eficaces desde el punto de vista de la seguridad del tráfico.",
+ "recomendaciones": [
+  "BA2012-475-5-01: Proponer a la Autoridad Nacional de Transporte que complete las normas de mantenimiento de la vía, incorporando valores límite que conlleven la exclusión de vías del servicio y medidas/limitaciones de velocidad para el desgaste lateral de raíles.",
+  "BA2012-475-5-02: Proponer a la Autoridad Nacional de Transporte que revise las normas relativas a la recepción de obras en empresas operadoras de red ferroviaria local, para garantizar que solo se devuelva al tráfico una vía suficientemente segura."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

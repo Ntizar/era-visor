@@ -1,0 +1,43 @@
+{
+ "id": "de-5797",
+ "pais": "DE",
+ "erail_id": "DE-5797",
+ "md_es": "md-es/DE/2018/DE-5797 - 182_Duisburg-Wedau.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-10/002-3323",
+ "titulo": "Descarrilamiento de tren de mercancías DGS 48502 en la aguja 05W12 de la estación de Duisburg-Wedau",
+ "fecha_suceso": "2018-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Duisburg-Wedau",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Duisburg-Wedau, vía 4, aguja 05W12"
+ },
+ "entidades": [
+  "Lineas N. V.",
+  "DB Netz AG"
+ ],
+ "resumen": "El 01.10.2018 hacia las 16:35 h, el tren de mercancías DGS 48502 de la empresa belga Lineas N. V., en su recorrido de Duisburg-Wedau a Kinkempois (Bélgica), descarriló en la estación de Duisburg-Wedau en la aguja 05W12 con la locomotora y los cuatro primeros vagones. El descarrilamiento fue causado por un error del jefe de maniobras (Fdl) que estableció una ruta incorrecta y, al intentar corregirlo, anuló la ruta mientras el tren aún estaba en circulación, provocando el cambio de posición de la aguja por delante de la locomotora. No hubo fallecidos ni heridos; los daños materiales se estimaron en unos 380.000 euros.",
+ "causa_directa": "El Fdl infringió los principios para la anulación de rutas de tren (Ril 408.0251(4)) y las normas para la evitación de conducciones erróneas (Ril 408.0458(1)), anulando la ruta de salida establecida incorrectamente mientras el tren aún estaba en circulación, lo que provocó el cambio de la aguja 05W12 por delante de la locomotora y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "El Fdl había completado una formación funcional relativamente corta de cinco meses y obtuvo la habilitación para prestar servicio en el ESTW solo unos ocho meses después, cumpliendo formalmente los requisitos pero con una experiencia limitada.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad. Tras el suceso, DB Netz AG dejó de emplear al Fdl como empleado del servicio de explotación.",
+ "fecha": "2018-10-01",
+ "titulo_erail": "Train derailment, 01-10-18, Duisburg-Wedau (Germany)",
+ "ubicacion_erail": "Bf Duisburg‐Wedau",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3991091,
+ "lng": 6.803632,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Duisburg-Wedau Pbf",
+ "estacion": "Duisburg-Wedau Pbf"
+}

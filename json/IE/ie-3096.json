@@ -1,0 +1,42 @@
+{
+ "id": "ie-3096",
+ "pais": "IE",
+ "erail_id": "IE-3096",
+ "md_es": "md-es/IE/2013/IE-3096 and IE 5197 - spad_final_r2016_r001.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-R001",
+ "titulo": "Investigación sobre los SPAD en la red de IÉ, de enero de 2012 a junio de 2015",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Red de Iarnród Éireann (IÉ)",
+  "texto": "Diversas localizaciones de la red ferroviaria irlandesa de IÉ"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)"
+ ],
+ "resumen": "La RAIU llevó a cabo una revisión completa de cuarenta y cinco eventos SPAD (Señal Pasada en Peligro) de Categoría A ocurridos en la red de IÉ entre enero de 2012 y junio de 2015. Los SPAD se dividieron en tres tipos: SPAD durante operaciones normales, SPAD durante operaciones degradadas, y SPAD de Inicio Contra Señal/Inicio en Amarillo. Se seleccionaron tres casos principales para investigación exhaustiva: el SPAD en Millstreet (8/12/2013), Gortavogher (19/12/2013) y Muine Bheag (9/4/2013). En Millstreet, dos trenes ocuparon la misma sección de vía a gran velocidad antes de detenerse a 175 metros de distancia.",
+ "causa_directa": "En el caso de Millstreet, el conductor del Tren A303 no vio que la señal TL223 mostraba indicación de parada y continuó conduciendo hacia la estación, perdiendo la conciencia situacional por factores de estrés y distracción.",
+ "causas_sistemicas": "El Manual del Regulador de Tráfico no incluye evaluación dinámica de riesgos al alterar movimientos programados; la norma de visibilidad de señales I-SIG-2043 no aborda adecuadamente elementos distractores cerca de señales; las habilidades no técnicas (EPT) no se promueven, entrenan, evalúan ni supervisan adecuadamente en la formación y gestión de competencia de conductores según los documentos SMS de IÉ.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe temático que revisa 45 eventos SPAD en un período de 3 años y medio. Incluye investigaciones detalladas de tres casos representativos con las clasificaciones de riesgo más altas.",
+ "fecha": "2013-12-08",
+ "titulo_erail": "Spad, 2013-12-08, Millstreet Station (Ireland)",
+ "ubicacion_erail": "Millstreet Station",
+ "n_recomendaciones_erail": 12,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.077397,
+ "lng": -9.070116,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Millstreet",
+ "estacion": "Millstreet"
+}

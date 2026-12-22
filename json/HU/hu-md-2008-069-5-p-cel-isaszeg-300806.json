@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2008-069-5-p-cel-isaszeg-300806",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/2008-069-5-Pécel-Isaszeg-300806.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-069-5",
+ "titulo": "Colisión entre tren de viajeros y camión mezclador de hormigón caído desde el cruce de Nagytarcsa sobre la vía, Hungría",
+ "fecha_suceso": "2006-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pécel",
+  "provincia": null,
+  "pk": "255+92",
+  "linea": "línea ferroviaria n.º 80",
+  "texto": "PK 255+92, vía izquierda, entre las estaciones de Pécel e Isaszeg, cruce de Nagytarcsa"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 30 de agosto de 2006 a las 10:00, el tren de viajeros n.º 3237 en el trayecto Gödöllő – Budapest-Keleti pu. chocó contra un camión mezclador de hormigón que había caído desde el cruce de Nagytarcsa sobre la vía férrea tras perder velocidad y no poder girar. El coche de mando del tren descarriló y sufrió daños graves, además de daños en la vía y la catenaria. Tres personas sufrieron heridas graves y una leve. Ambas vías quedaron bloqueadas durante varias horas, acumulándose un retraso total de 3051 minutos en 29 trenes.",
+ "causa_directa": "El conductor del camión mezclador de hormigón, debido a la alta velocidad, no pudo realizar el giro a la izquierda ni reducir lo suficiente para girar a la derecha en el cruce de Nagytarcsa, atravesó la barrera de seguridad y cayó desde una altura de aproximadamente 3 metros sobre la vía férrea, donde colisionó con el tren de viajeros n.º 3237.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El KBSZ consideró que el caso no requería investigación técnica ni medidas adicionales. No se emitió recomendación de seguridad.",
+ "fecha": "2006-08-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4938532,
+ "lng": 19.3365221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pécel",
+ "estacion": "Pécel"
+}

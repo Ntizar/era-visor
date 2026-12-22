@@ -1,0 +1,43 @@
+{
+ "id": "de-5932",
+ "pais": "DE",
+ "erail_id": "DE-5932",
+ "md_es": "md-es/DE/2019/DE-5932.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-02/008-3323",
+ "titulo": "Descarrilamiento de tres vagones del tren de mercancías DGS 52760 en la estación Moers Gbf (Alemania)",
+ "fecha_suceso": "2019-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "MoersGbf",
+  "provincia": null,
+  "pk": "73",
+  "linea": null,
+  "texto": "Vía 501, entrada a la estación de mercancías Moers Gbf, aguja 001"
+ },
+ "entidades": [
+  "Hafen Krefeld GmbH & Co KG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 25 de febrero de 2019, hacia las 07:32 h, los tres primeros vagones del tren de mercancías DGS 52760 descarrilaron durante la entrada en la estación de mercancías Moers Gbf. El jefe de maniobras liberó la fijación de la aguja 001 y la cambió mientras el tren ya se encontraba sobre ella, tras haber recibido la señal de entrada 501 indicación de vía libre. Los daños materiales ascendieron a unos 1.890.000 euros sin fallecidos ni heridos graves.",
+ "causa_directa": "El jefe de maniobras (Fdl) de la estación Moers liberó la fijación de la aguja 001 y la cambió mediante el WAT a pesar de que sobre la misma había una ruta establecida y la señal de entrada 501 indicaba vía libre, provocando el descarrilamiento bajo el segundo vagón.",
+ "causas_sistemicas": "La indicación de paso no autorizado de la aguja 001 fue probablemente causada por un fallo en el dispositivo de vigilancia, con averías previas registradas en el libro de trabajo. Las instalaciones de seguridad no pudieron impedir el cambio de aguja bajo vehículos ocupados en las circunstancias dadas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-25",
+ "titulo_erail": "Train derailment, 25-02-19, Moers Gbf (Germany)",
+ "ubicacion_erail": "Moers Gbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4402793,
+ "lng": 6.6513098,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Moers Gbf",
+ "estacion": "Moers Gbf"
+}

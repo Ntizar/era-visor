@@ -1,0 +1,47 @@
+{
+ "id": "cz-5149",
+ "pais": "CZ",
+ "erail_id": "CZ-5149",
+ "md_es": "md-es/CZ/2016/CZ 30.08.2016 20160830_DI_Chvalkov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2722/2016/DI",
+ "titulo": "Colisión del tren MOs 203 con el tren MOs 204 entre los puntos de operación de control Včelnička y Chválkov",
+ "fecha_suceso": "2016-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Chválkov",
+  "provincia": null,
+  "pk": "30,244",
+  "linea": "Jindřichův Hradec – Obrataň",
+  "texto": "Vía abierta entre las estaciones de Včelnička y Chválkov, pk 30,244. Balizamiento entre la 1.ª y la 2.ª vía en la cabecera de Jindřichův Hradec de la estación de Chválkov, pk 30,408."
+ },
+ "entidades": [
+  "Jindřichohradecké místní dráhy, a. s.",
+  "Drážní inspekce"
+ ],
+ "resumen": "El 30 de agosto de 2016, el tren regional de pasajeros MOs 203 se desplazó más allá del balizamiento delantero en la estación de Chválkov sin esperar la llegada del tren MOs 204 que circulaba en sentido contrario. El maquinista del MOs 203 incumplió los procedimientos tecnológicos establecidos en el Reglamento de tráfico y señales del gestor de infraestructura. Se produjo una colisión entre ambos trenes en vía abierta entre Včelnička y Chválkov. El resultado fue de 9 personas heridas y daños materiales por un total de 12.220.997 Kč.",
+ "causa_directa": "No haber esperado la llegada del tren MOs 204 y la salida del tren MOs 203 de la estación de Chválkov antes de la llegada del tren MOs 204 a dicha estación.",
+ "causas_sistemicas": "Incumplimiento por parte del maquinista del tren MOs 203 de los procedimientos tecnológicos del gestor de la vía para la dirección del tráfico ferroviario (Reglamento de tráfico y señales). Además, se constató que la forma de dirigir el tráfico ferroviario en las líneas explotadas por JHMD no se ajusta al § 19 del decreto n.º 173/1995 Sb., ya que el tráfico no se dirige desde un único punto.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: verificar en todos los operadores ferroviarios de la República Checa que utilicen la dirección simplificada del tráfico ferroviario si sus procedimientos están en consonancia con el § 19 del decreto n.º 173/1995 Sb.",
+  "A la Autoridad Ferroviaria: recomendar a los transportistas y operadores de dichas líneas la modificación del GVD para que en las estaciones donde se produzca al menos un cruce regular de trenes, todos los trenes tengan ordenada parada y permanencia obligatoria.",
+  "A la Autoridad Ferroviaria: recomendar a los transportistas y operadores de dichas líneas la instalación de dispositivos técnicos de seguridad que excluyan la posibilidad de fallo humano en la organización del tráfico o conducción de vehículos ferroviarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-08-30",
+ "titulo_erail": "Train derailment, 30-08-16, Kolín station (Czech Republic)",
+ "ubicacion_erail": "Kolín station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3416514,
+ "lng": 14.984299,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chválkov",
+ "estacion": "Chválkov"
+}

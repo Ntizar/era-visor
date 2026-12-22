@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-010109-190509-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-010109-190509-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0001/2009",
+ "titulo": "Arrollamiento de un peatón al intentar subir a un tren de cercanías en la estación de Sitges (Barcelona)",
+ "fecha_suceso": "2009-01-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sitges",
+  "provincia": "Barcelona",
+  "pk": "643,230",
+  "linea": "200 Madrid Chamartín - Barcelona Sants",
+  "texto": "Andén de la vía 1, tramo Sitges - Castelldefels, sentido San Vicente de Calders"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 1 de enero de 2009, a las 08:13, el tren de cercanías 28467 de Renfe Operadora, procedente de Barcelona con destino San Vicente de Calders, arrolla a un hombre que intentaba subir al tren antes de que éste quedara completamente estacionado en la vía 1 de la estación de Sitges. La víctima cayó aprisionada entre el muro del andén y el segundo bogie del tercer coche, falleciendo mientras era atendida por los servicios sanitarios. El maquinista detuvo el tren inmediatamente al oír el golpe. Los equipos de seguridad del tren y las instalaciones funcionaban correctamente.",
+ "causa_directa": "El accidente tuvo su origen en el acercamiento de la víctima al tren antes de que éste estuviera completamente parado.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

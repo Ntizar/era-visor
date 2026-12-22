@@ -1,0 +1,43 @@
+{
+ "id": "cz-10315",
+ "pais": "CZ",
+ "erail_id": "CZ-10315",
+ "md_es": "md-es/CZ/2022/CZ-10315 - Final_Report_Liskovec_u_Frydku.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2710/2022/DI",
+ "titulo": "Colisión del tren regional Os 20119 con un camión en el paso a nivel P7405 en la estación Lískovec u Frýdku",
+ "fecha_suceso": "2022-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lískovec u Frýdku",
+  "provincia": null,
+  "pk": "19,684",
+  "linea": "Vratimov – Valašské Meziříčí",
+  "texto": "Paso a nivel P7405, pk 19,684, vía ferroviaria de categoría regional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 10 de agosto de 2022 a las 14:05 h, el tren regional Os 20119 colisionó con un camión en el paso a nivel P7405 de la estación Lískovec u Frýdku, en la línea Vratimov – Valašské Meziříčí. El conductor del camión no respetó la alerta luminosa y acústica del dispositivo de enclavamiento del paso a nivel y entró no autorizado en el mismo mientras el tren se aproximaba. Como consecuencia se produjeron 2 heridos y daños por un importe total de 26 249 950 CZK.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P7405 en el momento en que se aproximaba el tren Os 20119, causada por la actuación del conductor del camión, que no respetó la alerta luminosa y acústica del dispositivo de enclavamiento del paso a nivel y no se cercioró de si podía cruzarlo con seguridad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-08-10",
+ "titulo_erail": "Level crossing accident, 10/08/2022, Lískovec u Frýdku station ",
+ "ubicacion_erail": "Lískovec u Frýdku station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6987804,
+ "lng": 18.3280432,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lískovec u Frýdku",
+ "estacion": "Lískovec u Frýdku"
+}

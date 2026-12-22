@@ -1,0 +1,41 @@
+{
+ "id": "hu-md-2010-382-5-21082010-rbotty-n-s-v-cr-t-t",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-382-5-21082010_Őrbottyán és Vácrátót.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-382-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil en paso a nivel no protegido entre Őrbottyán y Vácrátót",
+ "fecha_suceso": "2010-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pest",
+  "pk": "235+95",
+  "linea": "línea ferroviaria n.º 71 (Budapest Nyugati–Vác)",
+  "texto": "Paso a nivel no protegido en el casco urbano del municipio de Őrbottyán, entre las estaciones de Őrbottyán y Vácrátót, pk 235+95"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 21 de agosto de 2010, el tren de pasajeros n.º 2422 que circulaba entre Őrbottyán y Vácrátót colisionó con un automóvil particular en un paso a nivel no protegido situado en el pk 235+95, dentro del casco urbano de Őrbottyán. El conductor del automóvil entró en el paso a nivel sin detenerse ni ceder el paso pese a la aproximación del tren. El conductor del vehículo sufrió heridas graves y fue trasladado en helicóptero al hospital de Vác. El tren sufrió daños por aproximadamente 1,2 millones de forintos y el automóvil quedó destruido.",
+ "causa_directa": "El conductor del vehículo de motor entró en el paso a nivel sin detenerse ni ceder el paso al tren que se acercaba. La KBSZ atribuye la ocurrencia del accidente a un factor humano relacionado con el conductor del automóvil, cuya atención pudo haberse visto distraída por las malas condiciones del pavimento de acceso al paso a nivel.",
+ "causas_sistemicas": "La superficie de la carretera de acceso al paso a nivel estaba deteriorada y presentaba baches, lo que distraía la atención del conductor y dificultaba la observación del vehículo ferroviario. La señal de tráfico «Inicio de paso a nivel» estaba rota desde la dirección de llegada del vehículo. Desde la calle Rákóczi Ferenc no se garantizaba el triángulo de visibilidad reducido debido a la vegetación de juncos junto a la vía.",
+ "recomendaciones": [
+  "BA01-2010-382-5: La Inspección de Tráfico de la Oficina Gubernamental del Condado de Pest (PMKH Közlekedési Felügyelősége) debe examinar la configuración del paso a nivel y adoptar medidas para subsanar las deficiencias: reparar el revestimiento de asfalto deteriorado, sustituir la señal de tráfico dañada y garantizar el triángulo de visibilidad reducido despejando la vegetación. Destinatarios adicionales: Ayuntamiento del Municipio Grande de Őrbottyán como gestor de la carretera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

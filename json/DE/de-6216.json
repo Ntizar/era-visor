@@ -1,0 +1,43 @@
+{
+ "id": "de-6216",
+ "pais": "DE",
+ "erail_id": "DE-6216",
+ "md_es": "md-es/DE/2020/DE-6216 - Weil_am_Rhein.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-02/005-3323",
+ "titulo": "Locomotora sin conductor colisiona con barrera de obra y descarrilla en la estación de Weil am Rhein",
+ "fecha_suceso": "2020-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Weil am Rhein",
+  "provincia": null,
+  "pk": "268054",
+  "linea": null,
+  "texto": "Vía 8 de la estación de Weil am Rhein, a unos 20 km/h al pasar por la barrera de obra 5"
+ },
+ "entidades": [
+  "BLS Cargo AG",
+  "Oficina Federal de Investigación de Accidentes Ferroviarios (BEU)"
+ ],
+ "resumen": "El 25.02.2020 hacia las 10:58 h, la segunda locomotora de la circulación de locomotoras 99276, que rodaba sin conductor tras una separación del tren, colisionó con una barrera de vía de obra en la vía 8 de la estación de Weil am Rhein y descarriló con tres ejes. El conductor había acoplado incorrectamente las dos locomotoras, conectando solo la línea de mando eléctrica y omitiendo el acoplamiento mecánico y neumático. Tras la salida de Basel Bad Bf, el cable de mando se separó entre ambas locomotoras por las diferentes velocidades, dejando la segunda sin control ni conductor. No hubo personas lesionadas y los daños en infraestructura fueron menores.",
+ "causa_directa": "Errores de trabajo del conductor durante la formación del tren: acopló las dos locomotoras únicamente mediante la línea de mando eléctrica, omitiendo el acoplamiento mecánico y neumático prescrito, lo que provocó la separación del tren poco después de la salida.",
+ "causas_sistemicas": "El EVU no aportó pruebas de supervisión directa del Tf durante la prestación de servicios desde 2018. El SMS del EVU carecía de un procedimiento adecuado para verificar la eficacia de los procesos prescritos. La funcionalidad del vehículo conducido no contemplaba una frenada automática tras la pérdida de conexión de comunicación, lo que permitió el rodaje sin control.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-25",
+ "titulo_erail": "Trains collision with an obstacle, 25-02-20, Weil am Rhein (Germany)",
+ "ubicacion_erail": "Weil am Rhein",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.594178,
+ "lng": 7.6085847,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Weil am Rhein",
+ "estacion": "Weil am Rhein"
+}

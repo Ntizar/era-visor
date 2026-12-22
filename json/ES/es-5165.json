@@ -1,0 +1,38 @@
+{
+ "id": "es-5165",
+ "pais": "ES",
+ "erail_id": "ES-5165",
+ "md_es": "md-es/ES/2016/ES 09.09.2016 190329-160909-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0041/2016",
+ "titulo": "Descarrilamiento del tren 420 «Tren Celta» en la estación de O Porriño (Pontevedra)",
+ "fecha_suceso": "2016-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "O Porriño",
+  "provincia": "Pontevedra",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de O Porriño"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 9 de septiembre de 2016 se produjo el descarrilamiento del tren nº 420 «Tren Celta» en la estación de O Porriño (Pontevedra). El suceso quedó registrado por los equipos embarcados Memotel y Convel. La CIAF abrió la investigación correspondiente al expediente nº 0041/2016 y emitió un informe final.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 4,
+ "heridos_graves": 13,
+ "notas": null,
+ "fecha": "2016-09-09",
+ "titulo_erail": "Train derailment, 09-09-16, O Porriño (Pontevedra) (Spain)",
+ "ubicacion_erail": "O Porriño (Pontevedra)",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

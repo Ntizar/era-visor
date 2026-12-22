@@ -1,0 +1,39 @@
+{
+ "id": "cz-md-cz-06-01-2018-zz-dpo-zahr-dky",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 06.01.2018 ZZ DPO ZahrÃ¡dky.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-52/2018/DI",
+ "titulo": "Colisión de un tranvía de la línea 3 con un empleado de Dopravní podnik Ostrava en la parada Zahrádky, Ostrava",
+ "fecha_suceso": "2018-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Zahrádky",
+  "provincia": "Ostrava",
+  "pk": null,
+  "linea": "línea n.º 03 «Ostrava – Poruba»",
+  "texto": "Vía tranviaria Dopravní podnik Ostrava, a.s., vía n.º 1, dirección Nám. Republiky – bucle Vřesinská, parada Zahrádky"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s."
+ ],
+ "resumen": "El 6 de enero de 2018, el tranvía de la línea n.º 3, servicio 105, operado por Dopravní podnik Ostrava, a. s., colisionó con un operario de vía que trabajaba en la vía n.º 1 de la parada Zahrádky sin que el puesto de trabajo estuviera protegido por señal alguna. El conductor no se dedicó plenamente a la conducción y activó los frenos demasiado tarde, a solo 17,4 m del operario. Tras atropellar al trabajador, el tranvía chocó contra una carretilla de obra situada en la vía. Se registró 1 herido y daños de 3 000 Kč.",
+ "causa_directa": "No detención del tranvía de la línea n.º 3, servicio 105, ante el operario de vía que trabajaba en la vía n.º 1 de la parada Zahrádky, ni ante el obstáculo (carretilla de obra) situado tras él.",
+ "causas_sistemicas": "Fallo del conductor por falta de plena atención a la conducción; inicio consciente de trabajos en una vía no asegurada con señal fija; falta de cuidado de la propia seguridad por parte de los operarios de vía; no designación de la persona responsable de proteger el puesto de trabajo con señales establecidas antes del inicio de los trabajos.",
+ "recomendaciones": [
+  "Al órgano administrativo ferroviario (Ayuntamiento de la ciudad de Ostrava): adoptar medidas para concretar la forma modificada de organización del trabajo y procedimientos laborales del gestor de la vía Dopravní podnik Ostrava, a. s., de modo que se designe de forma comprobable a una persona instruida, competente y cualificada responsable de dar señales a los conductores y de la correcta colocación de señales portátiles para proteger el puesto de trabajo antes del inicio de los trabajos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

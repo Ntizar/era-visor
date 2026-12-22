@@ -1,0 +1,39 @@
+{
+ "id": "es-4757",
+ "pais": "ES",
+ "erail_id": "ES-4757",
+ "md_es": "md-es/ES/2015/ES 09.02.2015 160927150209IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0017/2015",
+ "titulo": "Arrollamiento de topera y descarrilamiento en la estación de A Susana (A Coruña) durante maniobra de formación de tren",
+ "fecha_suceso": "2015-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "A Susana",
+  "provincia": "A Coruña",
+  "pk": "366+849",
+  "linea": "822 Zamora-A Coruña",
+  "texto": "Topera de la vía 2, tramo Vedra–Rivadulla a bifurcación A Grandeira p.k. 85.0"
+ },
+ "entidades": [
+  "Renfe Mercancías",
+  "Adif",
+  "Logirail"
+ ],
+ "resumen": "El 9 de febrero de 2015 a las 08:58, durante una maniobra para formar el tren 60222 en la estación de A Susana (línea Zamora-A Coruña), se produjo el arrollamiento de la topera de la vía 2 y el posterior descarrilamiento de tres vagones vacíos. El auxiliar de operaciones del tren (AOT) de Logirail estableció incorrectamente el itinerario al no accionar la botonera que debía colocar las agujas A4 y A2 a posición desviada, orientando la maniobra hacia la topera en lugar de la vía 1. La maniobra, compuesta por dos locomotoras serie 333 y catorce vagones empujadas a 14 km/h, colisionó con la topera a 38 metros de la aguja A4. No hubo víctimas mortales ni heridos, pero sí daños materiales en la vía y los vagones.",
+ "causa_directa": "Fallo humano del auxiliar de operaciones del tren al no establecer correctamente el itinerario de la maniobra y no comprobar la correcta disposición de la posición de las agujas antes de ordenar el movimiento de empujar.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-09",
+ "titulo_erail": "Trains collision with an obstacle, 09-02-15, A Susana statio (A Coruña) (Spain)",
+ "ubicacion_erail": "A Susana statio (A Coruña)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

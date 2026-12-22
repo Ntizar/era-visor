@@ -1,0 +1,48 @@
+{
+ "id": "cz-6033",
+ "pais": "CZ",
+ "erail_id": "CZ-6033",
+ "md_es": "md-es/CZ/2019/CZ-6033 - DI_Chodova_Plana.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2759/2019/DI",
+ "titulo": "Descarrilamiento de una locomotora y 13 vehículos del tren Pn 64520 entre Chodová Planá y Mariánské Lázně",
+ "fecha_suceso": "2019-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "422,162",
+  "linea": "Plzeň hl. n. – Cheb",
+  "texto": "Vía de tráfico entre las estaciones de Chodová Planá y Mariánské Lázně, vía ferroviaria categoría nacional, km 422,162"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 28 de julio de 2019, durante la circulación del tren de mercancías Pn 64520 entre las estaciones de Chodová Planá y Mariánské Lázně, se produjo el descarrilamiento de la locomotora y 13 vehículos remolcados en el km 422,162. El suceso fue clasificado como accidente grave, sin daños personales y con un daño total de 27 996 729 Kč. La causa inmediata fue el exceso de velocidad por 61 km/h respecto al límite de 30 km/h indicado por señal fija de velocidad N.",
+ "causa_directa": "Exceso de la velocidad máxima permitida en 61 km/h a la altura de la señal fija de velocidad N con la indicación «Velocidad de vía» con el dígito «30» por parte del maquinista del tren Pn 64520.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran el exceso de velocidad ante un fallo humano. Desconocimiento por parte del maquinista de los cambios en los parámetros técnicos de construcción de las vías (TTP de la línea 713B), con la contribución de la ambigüedad en la forma establecida de acreditación del conocimiento de dichos cambios por parte de los maquinistas del transportista ČD Cargo.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: exigir la modificación de los artículos de la normativa interna SŽDC D1 relativos a la colocación de preseñales y señales de velocidad, considerando la obligación de colocar preseñales de repetición cuando sean necesarias entre señales fijas.",
+  "A la Autoridad Ferroviaria: recomendar a los gestores de infraestructura la evaluación de la posibilidad de aplicar avisos de distancia o preseñales de repetición en casos de reducción fundamental de velocidad.",
+  "A la Autoridad Ferroviaria: exigir a los gestores de infraestructura la mejora de la legibilidad de los datos en las TTP, resaltando cambios vigentes y reducciones de velocidad críticas para la seguridad.",
+  "A la Autoridad Ferroviaria: exigir a los transportistas la creación de un sistema de gestión para detectar e impedir la conducción por maquinistas no informados de cambios en parámetros técnicos de las vías.",
+  "A la Autoridad Ferroviaria: exigir a los transportistas un método inequívoco de acreditación documentada de la familiarización de maquinistas con cambios en parámetros técnicos y TTP.",
+  "A la Autoridad Ferroviaria: iniciar la evaluación de la posibilidad de completar el TJŘ con columnas que contengan datos esenciales de las TTP, especialmente limitaciones permanentes de velocidad.",
+  "A la Autoridad Ferroviaria: recomendar a los transportistas la reducción del plazo de vigencia del conocimiento de las circunstancias del trazo para maquinistas.",
+  "A la Autoridad Ferroviaria: garantizar que el sistema de gestión de seguridad sea aplicado de manera más eficaz a situaciones operativas concretas.",
+  "A la Autoridad Ferroviaria: iniciar la mejora de la cooperación entre gestores de infraestructura y transportistas en la gestión de riesgos, mediante disposiciones concretas en los Contratos de explotación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-28",
+ "titulo_erail": "Train derailment, 28-07-19, open line between Chodová Planá and Mariánské Lázne stations (Czech Republic)",
+ "ubicacion_erail": "open line between Chodová Planá and Mariánské Lázne stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

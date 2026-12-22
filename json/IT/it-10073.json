@@ -1,0 +1,48 @@
+{
+ "id": "it-10073",
+ "pais": "IT",
+ "erail_id": "IT-10073",
+ "md_es": "md-es/IT/2021/IT-10073 - Relazione-di-indagine_Roma-Lido_finale.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10073",
+ "titulo": "Caída de la línea de contacto y colisión del tren 126, e incendio del tren 2061 en la línea Roma-Lido (Roma)",
+ "fecha_suceso": "2021-04-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Roma",
+  "pk": null,
+  "linea": "Roma-Lido",
+  "texto": "Tramo EUR Magliana-Vitinia (evento 02.04.2021) y tramo Acilia-Ostia Antica (evento 09.12.2021)"
+ },
+ "entidades": [
+  "ATAC",
+  "DiGIFeMa",
+  "ANSF"
+ ],
+ "resumen": "El 02.04.2021 se produjo la caída de la línea de contacto y la consiguiente colisión del tren n.º 126 en el tramo EUR Magliana-Vitinia de la línea Roma-Lido. El 09.12.2021 se produjo un inicio de incendio en el tren n.º 2061 y la caída de la línea aérea de contacto en el tramo Acilia-Ostia Antica. En ambos eventos se detectaron deficiencias en el mantenimiento de la línea de tracción y en los sistemas de protección eléctrica. Algunos pasajeros abandonaron el tren por iniciativa propia abriendo las puertas mediante la manilla de emergencia con la línea aún alimentada.",
+ "causa_directa": "En el evento del 09.12.2021, la avería del interruptor rápido (IR) que no logró completar la extinción del arco eléctrico durante la apertura, junto con la no intervención del IR 1 de la SSE de Ostia Antica, provocó la fusión y rotura de la línea aérea de contacto en 4 puntos en correspondencia con los pantógrafos.",
+ "causas_sistemicas": "Mantenimiento insuficiente de la línea de tracción (se declara solo al 50%); revisiones intermedias y generales del material rodante no realizadas; falta de certificación de calibraciones de los interruptores extrarrápidos de máquina; anomalías en parámetros de calibración de los IR respecto a proyecto; personal sin medios para descarga de datos; horarios de sistemas no sincronizados; gestión ineficaz de emergencias; tiempos de cierre manual del IR no conformes con objetivos operativos; discrepancias entre estado real y sistema de información.",
+ "recomendaciones": [
+  "IT-10073-01: Al gestor de infraestructura: poner a disposición informes de verificación periódica de calibrados con inyección de corriente, verificar conformidad de parámetros de calibrado respecto a proyecto, verificar procedimientos en situaciones degradadas, y controlar eficiencia de prueba de línea en todas las EEI.",
+  "IT-10073-02: A la empresa ferroviaria: verificación constante del estado de mantenimiento del material rodante, trazabilidad del mantenimiento según plan aprobado, certificado de calibrado del interruptor extrarrápido de máquina, y verificación del sistema de comunicación a bordo para gestión de emergencias.",
+  "IT-10073-03: Al gestor de infraestructura: implementar sistema eficiente de interconexión entre EEI para que la apertura de un IR arrastre también la apertura del IR correspondiente que alimenta el mismo tramo.",
+  "IT-10073-04: A empresa ferroviaria/gestor de infraestructura: programa de formación específico para personal con funciones de seguridad del tráfico en condiciones de emergencia, y proporcionar los medios necesarios para el cumplimiento de tareas.",
+  "IT-10073-05: Al gestor de infraestructura: prever en el plan de mantenimiento procedimientos para verificación periódica del posicionamiento de la línea de contacto y respeto de distancias de seguridad eléctricas.",
+  "IT-10073-06: Al gestor de infraestructura: desarrollar análisis de riesgos para evacuación de personal y viajeros, previendo senderos peatonales y puntos de encuentro seguros a lo largo de la línea.",
+  "IT-10073-07: A la empresa ferroviaria: verificar estado de funcionalidad y eficiencia de los interruptores extrarrápidos de máquina de todo el parque CAF MA300.",
+  "IT-10073-08: A la empresa ferroviaria: adoptar iniciativas para respetar el plan de mantenimiento del rodante CAF MA300 previsto por el fabricante, garantizando los controles compensativos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe cubre dos eventos distintos (02.04.2021 y 09.12.2021) en la misma línea aislada Roma-Lido. La fecha indicada corresponde al primer evento.",
+ "fecha": "2021-04-02",
+ "titulo_erail": "Trains collision with an obstacle, 2/4/2021, Roma-Lido line",
+ "ubicacion_erail": "Roma-Lido line",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

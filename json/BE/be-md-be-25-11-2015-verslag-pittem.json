@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-25-11-2015-verslag-pittem",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2015/BE 25.11.2015 verslag_Pittem.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un autobús de línea con un tren de viajeros de NMBS en un paso a nivel en Pittem",
+ "fecha_suceso": "2015-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Pittem",
+  "provincia": null,
+  "pk": null,
+  "linea": "L.73",
+  "texto": "Cruce de las calles Meulebekestraat – Spoorweglaan, paso a nivel 25 - L.73, AP 34673, velocidad autorizada de la línea 120 km/h"
+ },
+ "entidades": [
+  "De Lijn",
+  "NMBS"
+ ],
+ "resumen": "Un autobús articulado de De Lijn, desviado de su ruta planificada debido a obras viales y una hormigonera que bloqueaba el desvío, queda atascado en el paso a nivel 25 de Pittem al intentar girar sobre la vía. El conductor abandona el autobús al activarse la señal acústica del paso a nivel, pero vuelve a subir para intentar liberarlo. Un tren IC Landen–De Panne de NMBS colisiona con el autobús; el maquinista aplica el freno de emergencia pero no puede evitar la colisión. El conductor del autobús fallece, el primer conjunto del tren descarrila y se producen daños materiales importantes.",
+ "causa_directa": "La presencia de un autobús detenido en un paso a nivel durante el paso del tren por dicho paso a nivel. Debido a una mala estimación, el autobús entra en el paso a nivel no cerrado y se queda atascado contra la señalización del paso a nivel.",
+ "causas_sistemicas": "Insuficiente concienciación de los conductores de autobús y de sus empleadores sobre los riesgos asociados a la desviación de la ruta planificada y a los pasos a nivel. Falta de comunicación entre el conductor del autobús y el Centro de Control (Dispatching). Incumplimiento por parte del conductor del autobús de los acuerdos sobre la ruta a seguir. La maniobra de giro en el paso a nivel no fue verificada previamente como viable para autobuses articulados.",
+ "recomendaciones": [
+  "A las partes directamente implicadas: desarrollo y adopción de medidas que fomenten la comunicación y desarrollo de un análisis de riesgos y procedimientos de emergencia relativos a cruces peligrosos en pasos a nivel.",
+  "A la FBAA: desarrollo e inclusión en los módulos de formación de medidas de sensibilización para los conductores de autobuses.",
+  "A las autoridades locales: adoptar medidas específicas destinadas a prevenir un nuevo accidente en el paso a nivel en cuestión."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

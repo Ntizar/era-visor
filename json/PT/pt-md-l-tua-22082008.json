@@ -1,0 +1,45 @@
+{
+ "id": "pt-md-l-tua-22082008",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2008/L Tua-22082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren 6202 en el PK 20,400 de la Línea del Tua, entre Cachão y Santa Luzia",
+ "fecha_suceso": "2008-08-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Cachão",
+  "provincia": null,
+  "pk": "20,400",
+  "linea": "Línea del Tua",
+  "texto": "PK 20,399–20,3954, zona de transición a la salida de curva, carril exterior (fila alta), sentido descendente, vía única ancho métrico"
+ },
+ "entidades": [
+  "REFER",
+  "EMEF",
+  "CP",
+  "Metropolitano Ligeiro de Mirandela"
+ ],
+ "resumen": "El 22 de agosto de 2008, alrededor de las 11:00, el vehículo LRV 9503 que realizaba el servicio del tren regional 6202 descarriló en el PK 20,400 de la Línea del Tua, entre las estaciones de Cachão y Santa Luzia. El descarrilamiento se inició en el PK 20,399 en la fila alta, en una zona de transición de salida de curva, y el vehículo volcó sobre su lado izquierdo cayendo al talud del terraplén. Resultaron un fallecido y 41 heridos, además de daños en la infraestructura y el material rodante. La circulación ferroviaria entre Tua y Cachão quedó interrumpida por orden del Instituto da Mobilidade e dos Transportes Terrestres.",
+ "causa_directa": "Los sucesivos y alternados defectos de alineación (alabeos) existentes en la vía alcanzaron valores inadmisibles en el lugar del descarrilamiento, provocando la pérdida de contacto de la rueda izquierda delantera (rueda de guía) con el riel; al posarse, lo hizo con el verdugo sobre la cabeza del riel, quedando sin guía y originando el descarrilamiento.",
+ "causas_sistemicas": "La norma IT.VIA.018, basada en la norma europea EN 13848-5 para ancho 1435 mm, se aplicó directamente a la vía métrica sin corrección, resultando límites más permisivos que generaban mayores solicitudes sobre las suspensiones de vehículos ligeros modernos. No existía una norma específica para vía métrica. Además, el vehículo circulaba por debajo de su velocidad de equilibrio en la curva, lo que aumentó el efecto descarrilador.",
+ "recomendaciones": [
+  "Corregir de inmediato las irregularidades de la vía en el tramo en cuestión, restituyendo los valores normalizados de todos los parámetros.",
+  "Antes de reabrir la línea a la explotación, realizar el levantamiento de las condiciones geométricas de vía en toda la línea y proceder a su rectificación donde sea necesario.",
+  "Elaborar una norma específica para vía métrica, equivalente a la IT.VIA.018, como referencia para este tipo de vía.",
+  "Los órganos de las empresas implicadas en la interacción Material Rodante–Vía deben establecer mecanismos de intercambio de conocimientos y divulgarlos a los agentes en terreno."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

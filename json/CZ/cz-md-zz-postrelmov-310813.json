@@ -1,0 +1,51 @@
+{
+ "id": "cz-md-zz-postrelmov-310813",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2013/ZZ__Postrelmov-310813.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2617/2013/DI",
+ "titulo": "Circulación no autorizada del tren R 1234 más allá de la señal principal (de salida) S1 en la estación de Postřelmov",
+ "fecha_suceso": "2013-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Postřelmov",
+  "provincia": null,
+  "pk": "4,681",
+  "linea": "Zábřeh na Moravě – Bludov (línea 311B)",
+  "texto": "Estación de ferrocarril de Postřelmov, señal principal (de salida) S1, pk 4,681"
+ },
+ "entidades": [
+  "Správa železnic (Administración de la Vía Ferroviaria de Transporte / SŽDC, s. o.)",
+  "České dráhy (Ferrocarriles Checos, a. s. / ČD, a. s.)"
+ ],
+ "resumen": "El 31 de agosto de 2013, el tren de larga distancia R 1234 superó la señal principal (de salida) S1 que indicaba «Alto» en la estación de Postřelmov. El tren forzó el cambio de aguja n.º 1 y se adentró en la vía establecida para el tren contrario Os 3714, pasando por el paso a nivel P 6655 sin que el aparato de seguridad advirtiera a los usuarios de la vía pública. El daño total fue de 10 306 Kč sin víctimas. La incidencia fue clasificada como amenaza.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de salida) S1 de la estación de Postřelmov por parte del maquinista del tren R 1234.",
+ "causas_sistemicas": "Descuido inconsciente del maquinista: puesta en marcha sin verificar visualmente la señal S1 y prioridad dada a la manipulación de la radio y al horario en formato libro frente a la observación de la vía. Ausencia de medios técnicos de seguridad (como ETCS) que impidieran la circulación no autorizada más allá de una señal en alto. No adopción por parte del gestor de la vía y del transportista de medidas adecuadas basadas en recomendaciones de seguridad previas. Reducción del nivel de seguridad en la estación de Postřelmov desde marzo de 2012 al permitir el despacho de trenes con pasajeros detenidos en andén mediante señal principal, eliminando la garantía de seguridad del jefe de estación, pese a las advertencias repetidas de la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): acelerar la implantación del ETCS en servicio en las líneas nacionales del sistema ferroviario europeo convencional; elaborar plan y calendario de implantación progresiva en el resto de líneas.",
+  "Al gestor de la vía (SŽDC): en líneas sin previsión de ETCS, instalar un dispositivo técnico de parada de emergencia activado automáticamente por la circulación no autorizada más allá de una señal principal.",
+  "Al gestor de la vía (SŽDC): en estaciones atendidas permanentemente por jefe de estación, no despachar trenes con pasajeros detenidos en andén mediante colocación de la señal principal en señal que autoriza la circulación.",
+  "Al gestor de la vía (SŽDC): hasta la sustitución plena de la garantía de seguridad del jefe de estación, no ampliar el número de estaciones donde se despachen trenes con pasajeros detenidos en andén mediante señal principal.",
+  "Al transportista (České dráhy, a. s.): acelerar la implantación y equipamiento de los vehículos ferroviarios con la parte móvil del ETCS.",
+  "Al transportista (České dráhy, a. s.): modificar los procedimientos tecnológicos previos a la puesta en marcha de trenes con pasajeros en estaciones con despacho mediante señal principal, incorporando participación significativa del jefe de servicio del tren en la verificación de la señal.",
+  "A la Autoridad Ferroviaria: adoptar medidas para garantizar que estas recomendaciones se apliquen también por otros operadores y transportistas de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9101406,
+ "lng": 16.9230287,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Postřelmov",
+ "estacion": "Postřelmov"
+}

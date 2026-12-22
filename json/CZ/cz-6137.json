@@ -1,0 +1,48 @@
+{
+ "id": "cz-6137",
+ "pais": "CZ",
+ "erail_id": "CZ-6137",
+ "md_es": "md-es/CZ/2019/CZ-6137-Investigation_Report_Zamrsk.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4640/2019/DI",
+ "titulo": "Colisión del tren Ex 282 con la tapa de calefacción eléctrica de los desvíos en la estación ferroviaria Zámrsk",
+ "fecha_suceso": "2019-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Zámrsk",
+  "provincia": null,
+  "pk": "279,139",
+  "linea": "Česká Třebová – Praha-Libeň",
+  "texto": "Estación ferroviaria Zámrsk, desvío n.º 5, pk 279,139"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 9 de diciembre de 2019 a las 9:03 h, el tren de larga distancia Ex 282 colisionó con la primera tapa de calefacción eléctrica de los desvíos (EOV) del desvío n.º 5 en la estación de Zámrsk. La tapa no había sido cerrada ni asegurada antes del paso del tren e invadía la sección libre. El quitanieves de la locomotora HDV impactó contra la tapa, desprendiéndola y provocando daños en los componentes inferiores del tren y la parada del mismo. El daño total ascendió a 8 849 034 Kč sin daños personales.",
+ "causa_directa": "La circulación del tren Ex 282 por el desvío n.º 5 con la primera tapa de calefacción eléctrica abierta, que invadía la sección libre.",
+ "causas_sistemicas": "No se garantizó el cierre y la sujeción oportunos de la primera tapa de calefacción eléctrica del desvío n.º 5, y por tanto no se mantuvo el gálibo seguro para la circulación de los vehículos ferroviarios por dicho desvío. No se detectaron causas sistémicas adicionales por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar que los gestores de vía realicen formación extraordinaria de seguridad sobre la manipulación de las tapas de calefacción eléctrica de los desvíos y de las tapas de los travesaños huecos de los desvíos a todos los empleados correspondientes.",
+  "A la Autoridad Ferroviaria: incluir dicha formación en el contenido de las formaciones de seguridad iniciales y periódicas de los empleados correspondientes.",
+  "A la Autoridad Ferroviaria: ordenar el control continuo del cierre, la sujeción y el estado general de las tapas de desvíos dentro de la actividad de control periódico.",
+  "A la Autoridad Ferroviaria: establecer reglas para la actividad de control interno de las administraciones técnicas y unidades de explotación al trabajar en dispositivos situados en la vía en servicio, incluidos requisitos claros para dichos controles (frecuencia, tipos, forma, registro)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-12-09",
+ "titulo_erail": "Trains collision with an obstacle, 09-12-19, Zámrsk station (Czech Republic)",
+ "ubicacion_erail": "Zámrsk station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.99493,
+ "lng": 16.1083845,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zámrsk",
+ "estacion": "Zámrsk"
+}

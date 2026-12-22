@@ -1,0 +1,42 @@
+{
+ "id": "es-md-es-26-09-2014-150922-140926-if-ciaf-santa-mar-a-de-la-alamed",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2014/ES 26.09.2014 150922-140926-IF-CIAF_SANTA MARÍA DE LA ALAMEDA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0052/2014",
+ "titulo": "Colisión por alcance de locomotora aislada contra vagón de tren detenido en plena vía entre Santa María de la Alameda y Las Navas del Marqués",
+ "fecha_suceso": "2014-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Santa María de la Alameda",
+  "provincia": "Ávila",
+  "pk": "73+885",
+  "linea": "100 Madrid Chamartín - Hendaya",
+  "texto": "Plena vía, vía 1, entre las estaciones de Santa María de la Alameda (Madrid) y Las Navas del Marqués (Ávila), a la salida del túnel número 6"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Continental Rail",
+  "Transfesa Rail",
+  "Adif"
+ ],
+ "resumen": "El 26 de septiembre de 2014 a las 06:51 h, en el PK 73+885 de la línea 100 Madrid Chamartín-Hendaya, se produjo la colisión por alcance de una locomotora aislada de Transfesa Rail (tren SU101) contra el vagón de cola del tren de mercancías 97469 de Continental Rail, que estaba detenido tras el tren 58425 de Renfe Operadora, paralizado por un incendio en su locomotora. La locomotora segregada circulaba con «marcha a la vista» a unos 67 km/h y no pudo evitar la colisión al avistar el tren detenido a la salida del túnel 6, impactando a unos 35 km/h. El maquinista y un agente de conducción en prácticas resultaron heridos leves.",
+ "causa_directa": "Fallo humano del personal de conducción de la locomotora aislada, concretamente por incumplimiento reglamentario del artículo 141.1 del RGC, al no cumplimentarse adecuadamente la orden de «marcha a la vista».",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "52/14-1: Insistir en los cursos de reciclaje del personal de conducción en el cumplimiento de las condiciones de circulación con «marcha a la vista». Destinatario: AESF. Implementador: Transfesa Rail."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

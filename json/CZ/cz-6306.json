@@ -1,0 +1,45 @@
+{
+ "id": "cz-6306",
+ "pais": "CZ",
+ "erail_id": "CZ-6306",
+ "md_es": "md-es/CZ/2020/CZ-6306 - Investigation_Report_Cermna_Borohradek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2147/2020/DI",
+ "titulo": "Colisión del tren Sp 1797 con un camión en el paso a nivel P4875 entre las estaciones de Čermná nad Orlicí y Borohrádek",
+ "fecha_suceso": "2020-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "14,025",
+  "linea": "Choceň – Velký Osek",
+  "texto": "Paso a nivel P4875, pk 14,025, vía abierta entre las estaciones de Čermná nad Orlicí y Borohrádek"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de julio de 2020 a las 16:43 h, el tren regional de pasajeros n.º 1797 colisionó con un camión en el paso a nivel n.º P4875, situado en la línea Choceň – Velký Osek entre las estaciones de Čermná nad Orlicí y Borohrádek. El suceso resultedó con 2 personas fallecidas y daños totales de 583 000 CZK. La causa directa fue la entrada no autorizada del camión en el paso a nivel por parte de la conductora, que no respetó la señal «¡Pare, ceda el paso!». No se detectó ningún factor contribuyente ni causa sistémica.",
+ "causa_directa": "Entrada no autorizada de un vehículo de trabajo (camión) en el paso a nivel P4875 en el momento en que se aproximaba el tren Sp 1797, causada por la actuación de la conductora, que ante la señal de tráfico «¡Pare, ceda el paso!» no detuvo el vehículo en un lugar que le permitiera disponer de la visibilidad adecuada de la vía y no se cercioró de si podía cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Nacional de Seguridad Ferroviaria (ANS): en colaboración con los gestores de infraestructura y el Ministerio de Transporte, centrarse de forma sistemática en los pasos a nivel protegidos solo con cruces de advertencia con velocidad superior a 60 km/h, suprimirlos o protegerlos con señalización luminosa con barreras, y supervisar periódicamente el cumplimiento del plan.",
+  "Al Ministerio de Transporte en colaboración con la ANS: iniciar la modificación de la Ley n.º 266/1994 Sb. y del Decreto n.º 177/1995 Sb. para mejorar las inspecciones conjuntas de pasos a nivel ferroviarios, con evaluación exhaustiva de seguridad desde ambas perspectivas.",
+  "Al Ministerio de Transporte en colaboración con la ANS: establecer la obligación de recopilar, registrar, comparar y confirmar los datos sobre el paso a nivel y la carretera en las inspecciones conjuntas, conservar la documentación y verificar el cumplimiento de las medidas adoptadas.",
+  "Al Ministerio de Transporte en colaboración con la ANS: permitir mediante modificación legislativa que el gestor de infraestructura o propietarios de carreteras adyacentes utilicen auditorías de seguridad vial en las inspecciones de pasos a nivel.",
+  "A la ANS en colaboración con la Oficina Municipal de Kostelec nad Orlicí y el gestor Správa železnic: garantizar la seguridad en el paso a nivel P4875, atendiendo a la proximidad de la carretera III/3172, la ubicación de la señal B 11 tras el paso a nivel y los problemas de longitud de visión para el vehículo más lento Lp.",
+  "La Inspección Ferroviaria señala la falta de documentación de construcción del paso a nivel P4875; sería conveniente elaborar la documentación basándose en un levantamiento geodésico que verificara los datos reales del paso a nivel."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-21",
+ "titulo_erail": "Level crossing accident, 21-07-20, open line between Cermná nad Orlicí and Borohrádek stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Čermná nad Orlicí a Borohrádek stations, the\nlevel crossing No. P4875, km 14,025.",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

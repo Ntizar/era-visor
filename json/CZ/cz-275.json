@@ -1,0 +1,43 @@
+{
+ "id": "cz-275",
+ "pais": "CZ",
+ "erail_id": "CZ-275",
+ "md_es": "md-es/CZ/2006/Investigation_report-26122006-Brandys_nad_Orlici.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2-3133/2006/DI",
+ "titulo": "Colisión del tren EC 278 con una persona en la estación de Brandýs nad Orlicí, línea Česká Třebová – Praha Libeň",
+ "fecha_suceso": "2006-12-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Brandýs nad Orlicí",
+  "provincia": null,
+  "pk": "266,049",
+  "linea": "Česká Třebová – Praha Libeň",
+  "texto": "Paso a nivel de la vía 2a entre andén I y andén II, pk 266,049"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "ZSSK, a. s."
+ ],
+ "resumen": "El 26 de diciembre de 2006 a las 19:16 h, el tren rápido EC 278 atropelló y mató a una pasajera que había bajado del tren Os 5029 en la estación de Brandýs nad Orlicí. La mujer cayó al paso a nivel de la vía 2a (pk 266,049) al intentar cruzarlo para acceder al andén I, en un lapso insuficiente de tiempo antes de la entrada del EC 278. La causa fue la infracción por parte del gestor de infraestructura del artículo 72(2) del Decreto n.º 173/1995 Sb., que exige garantizar el acceso seguro de los pasajeros a los trenes en estaciones sin paso superior. Factores contribuyentes: iluminación insuficiente del andén II y del paso a nivel, y presión temporal sobre los guardafrenos por el retraso del EC 278.",
+ "causa_directa": "Infracción del artículo 72, apartado 2, del Decreto n.º 173/1995 Sb. por parte del gestor de la infraestructura: entrada del tren EC 278 en el paso a nivel en el momento en que se encontraba en él una viajera que había bajado del tren Os 5029.",
+ "causas_sistemicas": "Iluminación insuficiente del andén II y del paso a nivel en el pk 266,049 (el paso se encuentra en sombra entre dos conos de luz). Presión temporal de los guardafrenos derivada del intento de no detenerse ante la señal de entrada del tren EC 278 retrasado. Falta de señalización advertidora «Prohibida la entrada de viajeros a las vías» en la zona de acceso al andén opuesta al edificio de la estación.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-12-26",
+ "titulo_erail": "Accident to persons caused by RS in motion, 26/12/2006, Station: Brandys nad Orlici (Czech Republic)",
+ "ubicacion_erail": "Station: Brandys nad Orlici",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0001873,
+ "lng": 16.2841226,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brandýs nad Orlicí",
+ "estacion": "Brandýs nad Orlicí"
+}

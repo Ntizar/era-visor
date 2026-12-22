@@ -1,0 +1,49 @@
+{
+ "id": "at-md-at-2015-07-15-zk-leopoldau-795-368-eub-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2015/AT 2015 07 15_ZK_Leopoldau_795.368_EUB_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.368-IV/BAV/UUB/SCH/2015",
+ "titulo": "Colisión del tren Z 35438 con el tren de mercancías Z 48071 en la estación de Leopoldau (Viena)",
+ "fecha_suceso": "2015-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Leopoldau",
+  "provincia": "Viena",
+  "pk": "9,960",
+  "linea": "línea principal 11401 (Wien Praterstern – frontera este) / línea 13901",
+  "texto": "Aguja 154, vía 104, estación de Leopoldau"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "Cargo Service GmbH",
+  "ÖBB-Produktion GmbH",
+  "Logistik Service GmbH"
+ ],
+ "resumen": "El 15 de julio de 2015, el tren de pasajeros vacío Z 35438 colisionó con el tren de mercancías Z 48071 en la aguja 154 de la estación de Leopoldau (Viena). El Z 35438 invadió indebidamente la señal de entrada ES X005 que indicaba «Alto», provocando una frenada de emergencia por el sistema PZB. Tras detenerse, el maquinista reanudó la marcha sin obtener la autorización del jefe de maniobras competente y, tras avanzar unos 350 m, se produjo la colisión lateral con el Z 48071. Descarrilaron varios bogies de ambos trenes, con daños materiales considerables pero sin heridos ni fallecidos.",
+ "causa_directa": "Paso por la señal ES X005 que indicaba «Alto» por parte del Z 35438, probablemente por confusión con la señal ES Z012 que se encontraba en liberación para el Z 48071. Tras la frenada forzada PZB, la circulación se reanudó sin obtener la autorización para continuar la marcha del Fdl competente.",
+ "causas_sistemicas": "La observancia de las señales y la conducción conforme a la señalización depende del factor humano; el sistema PZB actúa como respaldo técnico. La disposición de las señales de entrada en la estación de Leopoldau podía propiciar confusiones entre carriles. Las señales «Kennzeichnung» de preseñalización estaban muy meteorizadas e ilegibles.",
+ "recomendaciones": [
+  "A-2016/007: Para futuras obras de reestructuración en la estación de Leopoldau, construir un puente de señales para las señales ES X005, Z012 y Y011, lo que permitiría una asignación inequívoca de vía y minimizar el riesgo de confusión. Destinatario: NSA ÖBB e IM (ÖBB-Infrastruktur AG).",
+  "A-2016/018: Sustituir las señales «Kennzeichnung» de preseñalización de la señal ES X005, que están muy meteorizadas e ilegibles, en el marco de las próximas labores de inspección. Destinatario: NSA ÖBB e IM (ÖBB-Infrastruktur AG)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.277582,
+ "lng": 16.4520703,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leopoldau",
+ "estacion": "Leopoldau"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "uk-538",
+ "pais": "GB",
+ "erail_id": "UK-538",
+ "md_es": "md-es/UK/2008/New_Southgate_27072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2009",
+ "titulo": "Colisión entre trenes cerca de New Southgate por desprendimiento de puerta de furgoneta de equipajes HST",
+ "fecha_suceso": "2008-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "New Southgate",
+  "provincia": null,
+  "pk": "6 ¾ milla (10,8 km) al norte de King's Cross",
+  "linea": "East Coast Main Line",
+  "texto": "Vía rápida up, a unas 6¾ de milla (10,8 km) al norte de King's Cross, cerca de New Southgate"
+ },
+ "entidades": [
+  "National Express East Coast",
+  "Network Rail",
+  "Brush Traction",
+  "Angel Trains",
+  "Porterbrook"
+ ],
+ "resumen": "El 27 de julio de 2008, una puerta corredera de la furgoneta de equipajes del tren 1S13 (HST de King's Cross a Aberdeen) se desprendió y colisionó con el tren 1A16 (de Leeds a King's Cross) cerca de New Southgate, a una velocidad de aproximación de unos 196 mph. La noche anterior, personal de mantenimiento en Bounds Green había detectado una avería grave en la puerta (rodillo central desprendido, carro central deformado, pasador arrancado) y la forzó en posición cerrada sin poder repararla. El flanco del tren 1A16 sufrió daños significativos, aunque el compartimento de pasajeros no fue penetrado.",
+ "causa_directa": "El rodillo central de la puerta fue arrancado del raíl central por fuerzas aerodinámicas cuando el tren circulaba a alta velocidad.",
+ "causas_sistemicas": "National Express East Coast no valoró plenamente el riesgo asociado a las puertas de vagones de equipaje de los HST; las lecciones de incidentes anteriores no se incorporaron a los procesos vigentes. No existía ningún procedimiento para indicar al personal cómo afrontar una puerta con avería grave que no pudieran reparar. Se produjo una pérdida general de concienciación sobre la criticidad de la puesta en servicio y el mantenimiento de estas puertas en el sector.",
+ "recomendaciones": [
+  "Recomendación 1: Los propietarios de HST, National Express East Coast y demás operadores de HST deberían reexaminar los requisitos de configuración y mantenimiento de las puertas de las furgonetas de equipaje de los HST, incluyendo inspección de carros centrales, pasadores, rodillos, bloques de leva, muelles del cerrojo principal y enganche del cerrojo con la placa de choque.",
+  "Recomendación 2: Los propietarios y operadores de HST deberían considerar si los pasadores centrales remachados deberían sustituirse por un pasador fijado de forma más fiable, y orientar las cabezas hacia la puerta.",
+  "Recomendación 3: National Express East Coast debería establecer procedimientos que obliguen a supervisar la frecuencia con la que se encuentran abiertas las puertas de las furgonetas de equipaje en circulación y establecer acciones correctivas.",
+  "Recomendación 4: National Express East Coast debería modificar su Plan de Contingencia de Equipos Defectuosos a Bordo para definir Bounds Green como depósito de mantenimiento de HST y generar procedimientos fiables de aseguramiento de puertas fuera de servicio.",
+  "Recomendación 5: Los propietarios de HST y operadores de material rodante con diseños de puerta similares (Mk 3 y Mk 4 Driving Van Trailers) deberían considerar la aplicabilidad de las Recomendaciones 1, 2 y 3 a sus operaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-07-27",
+ "titulo_erail": "Accident to persons caused by RS in motion, 27/07/2008, New Southgate, North London (United Kingdom)",
+ "ubicacion_erail": "New Southgate, North London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6142621,
+ "lng": -0.1435109,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "New Southgate",
+ "estacion": "New Southgate"
+}

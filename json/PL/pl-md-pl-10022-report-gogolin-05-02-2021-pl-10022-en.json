@@ -1,0 +1,51 @@
+{
+ "id": "pl-md-pl-10022-report-gogolin-05-02-2021-pl-10022-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2021/PL-10022 - report Gogolin_05 02 2021 PL-10022 - EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 06/2022",
+ "titulo": "Incidente ferroviario en la estación de Gogolin, línea 136, pk 22.400 – entrada con señal permisiva por aguja mal establecida",
+ "fecha_suceso": "2021-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Gogolin",
+  "provincia": null,
+  "pk": "22.400",
+  "linea": "136 Kędzierzyn Koźle – Opole Groszowice",
+  "texto": "Vía n.º 6 de la estación de Gogolin, señal Z1/2, ruta desde 26"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El 5 de febrero de 2021 a las 09:37, el tren n.º 844000 del transportista PKP Cargo S.A., procedente de Szczecin Port Centralny hacia Chałupki, entró en la estación Gogolin con señal permisiva en el semáforo Z1/2, circulando por una ruta mal establecida. La aguja n.º 42, que no tenía dependencia en la circulación según la situación real, estaba establecida hacia la vía lateral no electrificada n.º 8 en lugar de la vía principal n.º 6. La señal permisiva fue posible debido a la falla de los circuitos de dependencia en la ruta eléctrica. El suceso ocurrió durante la reconstrucción de los equipos de control, mando y señalización de la estación bajo la Regulación Temporal n.º 12/2018.",
+ "causa_directa": "El tren entró en la estación por una ruta mal establecida: la aguja n.º 42 (sin dependencia en la circulación) estaba establecida hacia la vía lateral n.º 8 en lugar de la vía principal n.º 6, y la señal permisiva en Z1/2 fue posible por la falla de los circuitos de dependencia en la ruta eléctrica.",
+ "causas_sistemicas": "La aceptación de la fase 27 de la Regulación Temporal n.º 12/2018 no se realizó de manera suficientemente exhaustiva, sin comprobación adecuada de la conformidad de la documentación con el estado real de los equipos. Faltaba un tablero de control de llaves activas en el puesto Gg2. Las llaves activas estaban en un armario no visible para el personal de explotación. Los bloqueos de pasador permitían operación libre sin sellado. La documentación actualizada de señalización no estaba bloqueada en el puesto de mando. Existía discrepancia entre la hoja de bloqueo/plano esquemático y la situación factual de la aguja n.º 42. Supervisión inadecuada del autor del proyecto para actualizar el diseño tras la puesta en servicio.",
+ "recomendaciones": [
+  "Recomendación interina al Departamento Ferroviario en Opole: elaborar un tablero con llaves activas en el puesto dependiente Gg2 en la estación Gogolin y colocarlo en lugar visible para el personal de explotación.",
+  "Recomendación interina al Departamento Ferroviario en Opole: preparar el texto consolidado de las Regulaciones sobre Gestión Temporal del Tráfico durante obras en vías férreas n.º 12/2018 en las instalaciones de PKP PLK S.A. Zakład Linii Kolejowych en Opole.",
+  "A PKP PLK S.A.: aumentar la supervisión del Centro de Ejecución de Inversiones de los contratistas de obras de construcción como parte de las inversiones en curso.",
+  "A PKP PLK S.A.: mejorar la calidad y profundidad de la aceptación técnica de las etapas individuales de las obras en términos de inspección de la conformidad de la documentación del proyecto con el estado en el terreno.",
+  "A PKP PLK S.A.: incluir en las formaciones para el personal de las estaciones cuestiones relacionadas con la operación de trenes en la estación y rutas adyacentes durante restricciones, anuncio telefónico de trenes, recomendación telefónica y notificación de la preparación de rutas.",
+  "A PKP PLK S.A.: ampliar el alcance de la inspección respecto al cumplimiento de las fases ejecutadas con la documentación, en particular durante los cambios entre fases transitorias sucesivas de las obras de inversión.",
+  "A PKP PLK S.A. Zakład Linii Kolejowych: después de la finalización de cada etapa de un proyecto de inversión que contenga fases, elaborar nuevas regulaciones temporales de tráfico ferroviario durante la ejecución de obras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-02-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.493165,
+ "lng": 18.0186011,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gogolin",
+ "estacion": "Gogolin"
+}

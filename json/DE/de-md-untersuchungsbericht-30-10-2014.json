@@ -1,0 +1,43 @@
+{
+ "id": "de-md-untersuchungsbericht-30-10-2014",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 30 10 2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-10/012-3323",
+ "titulo": "Descarrilamiento parcial (circulación por dos vías) del tren de mercancías EK 54514 en la estación de Dahlbruch",
+ "fecha_suceso": "2014-10-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dahlbruch",
+  "provincia": null,
+  "pk": "5,73",
+  "linea": "red ferroviaria (VzG) 2870",
+  "texto": "Aguja 17, vía 4, estación de Dahlbruch, sentido Hilchenbach–Ferndorf"
+ },
+ "entidades": [
+  "Siegener Kreisbahn GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 30 de octubre de 2014, el tren de mercancías EK 54514 de Siegener Kreisbahn GmbH circulaba hacia la vía 4 de la estación de Dahlbruch. El maquinista detuvo el tren unos 250 m antes de la parada habitual para recibir una orden, dejando parte del tren sobre la aguja 17. La jefa de maniobras liberó el itinerario y accionó la aguja bajo el quinto vagón, provocando que este circulara por dos vías entre las vías 3 y 4, derribando la señal N3 y separando la tubería de freno principal (HLL). No hubo daños personales; los daños materiales se estimaron en 30.582 euros.",
+ "causa_directa": "La jefa de maniobras liberó el itinerario y conmutó la aguja 17 bajo el quinto vagón del tren sin que este hubiera pasado por el punto de cierre de tren ni alcanzado su parada habitual, lo que provocó la circulación por dos vías del vagón.",
+ "causas_sistemicas": "Práctica no reglamentaria de detener el tren antes de la parada habitual para acortar recorridos a pie, que permitió la liberación prematura del dispositivo de seguridad (tecla de colaboración). Deficiente observación del tren por parte de la Fdl'in. Posible presión por cumplir horarios al establecer simultáneamente el itinerario del tren de pasajeros cruzado.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Medidas adoptadas: entrevista de instrucción con el maquinista por parte del empleador; reciclaje interno de la Fdl'in en temas de comprobación y aseguramiento de itinerarios y posiciones de cierre de tren en estaciones con tecnología mecánica.",
+ "fecha": "2014-10-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9704146,
+ "lng": 8.0534651,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dahlbruch",
+ "estacion": "Dahlbruch"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fr-6338",
+ "pais": "FR",
+ "erail_id": "FR-6338",
+ "md_es": "md-es/FR/2020/FR-6338 - Interim Statement - BEATT_2020_06_VilleneuveSurYonne_Note-Etape_ENG.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de mercancías de la SNCF en la línea de París a Lyon en Sens / Saint-Julien-du-Sault (Yonne)",
+ "fecha_suceso": "2020-08-19",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sens / Saint-Julien-du-Sault",
+  "provincia": "Yonne",
+  "pk": "131.8",
+  "linea": "París–Lyon",
+  "texto": "Vía 1bis, norte de Saint-Julien-du-Sault, plataforma de 4 vías. Huellas de descarrilamiento desde Pk 123.5 hasta Pk 131.8."
+ },
+ "entidades": [
+  "SNCF",
+  "SNCF Réseau"
+ ],
+ "resumen": "El 19 de agosto de 2020, un tren de mercancías de la SNCF de 1.800 toneladas y 31 vagones portacontenedores, algunos con mercancías peligrosas, circulaba por la vía 1bis en la línea de París a Lyon cuando el primer eje del vagón 29 descarriló en las proximidades de Sens. El descarrilamiento fue provocado por la rotura de una caja de rodamiento tras un sobrecalentamiento que derritió el muñón del eje. El tren había recibido varias detecciones de rodamientos calientes en Liancourt, Bobigny y Moret sin que se tomara una decisión adecuada. La vía tuvo que ser reemplazada completamente entre el Pk 123.450 y el Pk 131.950.",
+ "causa_directa": "Incumplimiento de los procedimientos reglamentarios para hacer frente a un «rodamiento caliente», lo que permitió que la caja de rodamiento del vagón 29 continuara calentándose hasta fundir el muñón del eje y provocar el descarrilamiento.",
+ "causas_sistemicas": "El sistema de gestión de la seguridad para gestionar la aparición de un rodamiento caliente no funcionó correctamente: el maquinista debió inspeccionar un tren largo de noche, bajo lluvia torrencial y sin herramientas especiales; el intercambio de información entre el maquinista y los agentes de circulación no siempre se formalizó adecuadamente.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Nota informativa de progreso del BEA-TT (junio 2022). La investigación técnica aún no ha finalizado. Se espera que la causa del sobrecalentamiento de la caja de rodamientos se establezca tras los resultados de las pruebas de laboratorio en el marco judicial.",
+ "fecha": "2020-08-19",
+ "titulo_erail": "Train derailment, 19-08-20, Villeneuve-sur-Yonne (France)",
+ "ubicacion_erail": "Villeneuve-sur-Yonne",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0851042,
+ "lng": 3.2866333,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Villeneuve-sur-Yonne",
+ "estacion": "Villeneuve-sur-Yonne"
+}

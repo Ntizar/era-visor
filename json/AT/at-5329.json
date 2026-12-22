@@ -1,0 +1,45 @@
+{
+ "id": "at-5329",
+ "pais": "AT",
+ "erail_id": "AT-5329",
+ "md_es": "md-es/AT/2017/795.382_EUB_1.0 15.04.2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.382-IV/SUB/SCH/2017",
+ "titulo": "Colisión del tren Z 631 con una maniobra en la estación de Viena Meidling el 15 de abril de 2017",
+ "fecha_suceso": "2017-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wien Meidling",
+  "provincia": "Viena",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Viena Meidling, zona de cruce de agujas DKW 282/283"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG",
+  "ÖBB"
+ ],
+ "resumen": "El tren Z 631 colisionó con una maniobra remolcada (con unidad de tracción 1144.106-2) en la estación de Viena Meidling el 15 de abril de 2017. La colisión provocó el descarrilamiento posterior de varios vagones del Z 631 (coches 4 a 7). El suceso se produjo en la zona del cruce de agujas 282/283, donde el señal de maniobras V 282 no fue respetado por el maquinista de la maniobra.",
+ "causa_directa": "La maniobra no se detuvo en el señal de maniobras V 282 que indicaba «maniobras prohibidas», y avanzó más allá del punto permitido hasta invadir la vía del tren Z 631, produciendo la colisión.",
+ "causas_sistemicas": "Falta de dispositivo de protección lateral adecuado para la aguja 282; programación errónea del enclavamiento automático al no desactivarse pese a constituir maniobra peligrosa según § 39 Abs. 5 V 3; visibilidad deficiente del señal V 282 tras unos 400 m; falta de análisis de riesgo previo del operador de infraestructura para el área del accidente; insuficiencia en la formación periódica de maquinistas sobre el tipo de vehículo 1144; conflicto entre protección lateral y continuidad de vías resuelto de forma inadmisible en detrimento de la seguridad.",
+ "recomendaciones": [
+  "Recomendaciones de seguridad conforme al § 16 Abs. 1 UUG 2005 (Tabla 4)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se publicó un informe intermedio el 11 de abril de 2018. El texto incluye observaciones críticas de un experto externo sobre deficiencias del informe preliminar y propuestas urgentes de seguridad.",
+ "fecha": "2017-04-15",
+ "titulo_erail": "Trains collision, 15-04-17, Station Meidling (Austria)",
+ "ubicacion_erail": "Station Meidling",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1745297,
+ "lng": 16.3339652,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Meidling",
+ "estacion": "Wien Meidling"
+}

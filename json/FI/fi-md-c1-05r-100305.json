@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c1-05r-100305",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C1-05R-100305.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 1/2005 R",
+ "titulo": "Colisión entre una unidad de maniobras y una combinación de vehículos en un paso a nivel en Mäntyluoto",
+ "fecha_suceso": "2005-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Mäntyluoto",
+  "provincia": null,
+  "pk": "340+655",
+  "linea": "tramo de vía entre Mäntyluoto y Tahkoluoto",
+  "texto": "Paso a nivel de la carretera que conduce a la zona industrial de Kemira Pigments Oy (paso a nivel de Kirrintie)"
+ },
+ "entidades": [
+  "Dirección Central de Infraestructura Ferroviaria",
+  "VR-Yhtymä Oy",
+  "Kemira Pigments Oy"
+ ],
+ "resumen": "El 10 de marzo de 2005, una unidad de maniobras colisionó con una combinación de vehículos en el paso a nivel de Kirrintie en Mäntyluoto. La locomotora descarriló y la combinación de vehículos resultó dañada hasta ser irreparable. El conductor del vehículo articulado percibió la unidad de maniobras tras la cobertura de los árboles e intentó frenar, pero no pudo evitar la colisión debido a dos averías simultáneas en el sistema de frenado del camión y del remolque, así como a la intención del conductor de no detenerse en el paso a nivel.",
+ "causa_directa": "La baja potencia de los frenos del camión (debida al atascamiento de la válvula ALB y a la retirada del tubo de aire de retorno) junto con la inoperatividad del sistema ABS del remolque provocaron un comportamiento de frenado inesperado para el conductor. Además, la velocidad excesiva y la intención del conductor de no detenerse en la plataforma de espera resbaladiza influyeron esencialmente en la aparición del accidente.",
+ "causas_sistemicas": "Las averías típicas en la válvula ALB no siempre se detectan con la suficiente precisión en las inspecciones y el mantenimiento de los sistemas de frenado. Existe un gran número de combinaciones de vehículos con frenos en mal estado circulando por la vía pública sin supervisión adecuada, lo que supone un riesgo tanto para el tráfico por carretera como para el tráfico ferroviario en pasos a nivel. La visibilidad en el paso a nivel estaba limitada por árboles más allá del área inmediata.",
+ "recomendaciones": [
+  "[S203] Mejora de la formación y aumento del control de los talleres autorizados para la reparación de frenos A. El Centro de Gestión de Vehículos debería aumentar el control de la formación y la actividad de los talleres autorizados para la reparación de frenos A y establecer que la realización de reparaciones de frenos en vehículos pesados requiera una autorización personal para el ejecutor.",
+  "[S204] Aumento del control del estado de los frenos mediante el uso de dinamómetros móviles. Debería aumentarse el control conjunto del estado de los frenos mediante el uso de dinamómetros móviles realizado por la Policía de Tráfico y las autoridades de inspección técnica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-03-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

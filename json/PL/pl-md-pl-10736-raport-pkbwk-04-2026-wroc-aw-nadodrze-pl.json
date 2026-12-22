@@ -1,0 +1,53 @@
+{
+ "id": "pl-md-pl-10736-raport-pkbwk-04-2026-wroc-aw-nadodrze-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2025/pl-10736 - raport_pkbwk_04_2026 wrocław nadodrze_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2026",
+ "titulo": "Grave accidente ferroviario en la estación Wrocław Nadodrze, vía 209, desvío 205, embestida a trabajador de seguridad",
+ "fecha_suceso": "2025-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Wrocław Nadodrze",
+  "provincia": null,
+  "pk": "161,089",
+  "linea": "143 Kalety – Wrocław Popowice WP2",
+  "texto": "Estación Wrocław Nadodrze, vía n.º 209, desvío n.º 205, pk 161,089, base SPRT"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Wolf Służba Ochrony Sp. z o.o."
+ ],
+ "resumen": "El 6 de octubre de 2025 a las 11:45 se produjo un grave accidente ferroviario en la estación Wrocław Nadodrze, vía n.º 209, desvío n.º 205, pk 161,089 de la línea 143 Kalety – Wrocław Popowice WP2, en el ámbito del gestor de infraestructura PKP PLK S.A. Una composición de maniobras embistió a un trabajador de seguridad de la base SPRT (Tren Especial de Rescate Técnico) que se desplazaba por el eje de la vía. El maquinista realizaba sus funciones en estado de embriaguez y el jefe de maniobras ocupaba un lugar inadecuado en la composición, lo que impidió detectar al trabajador en la vía.",
+ "causa_directa": "La embestida de la composición de maniobras al trabajador de seguridad que se desplazaba en la vía nº 209 en el desvío nº 205.",
+ "causas_sistemicas": "Contratación de un trabajador para puesto relacionado con conducción de tráfico ferroviario sin reconocimientos médicos obligatorios; supervisión inadecuada del sistema de gestión de seguridad de PKP PLK S.A. en cuanto a organización del trabajo de maniobras en la base SPRT, trabajadores y vigencia de reconocimientos médicos; realización del trabajo de maniobras basándose en disposiciones no vigentes del Reglamento Técnico de la Estación Wrocław Nadodrze y del Reglamento Técnico-Organizativo del Tren Especial de Rescate Técnico; supervisión inadecuada de la actualización de documentos sobre la organización del trabajo en la base SPRT; supervisión inadecuada del proceso de habilitación de trabajadores directamente relacionados con la conducción de vehículos ferroviarios y la seguridad del tráfico.",
+ "recomendaciones": [
+  "Verificar los registros de reglamentos técnicos de estación y demás normativas internas en cuanto a la designación y descripción de accesos seguros a todos los lugares donde los empleados realicen actividades (destinatario: gestores de infraestructura autorizados, usuarios de vías de maniobras y gestores exentos de autorización de seguridad).",
+  "Garantizar la vigencia de los reglamentos técnicos de estación y demás reglamentos especiales, así como la conformidad de los registros con la situación real (destinatario: gestores de infraestructura autorizados, usuarios de vías de maniobras y gestores exentos de autorización de seguridad).",
+  "Reforzar la supervisión de la forma en que los empleados realicen las maniobras, incluida la explicación, ocupación del lugar correcto, emisión correcta de señales y observación de la vía de recorrido (destinatario: gestores de infraestructura autorizados, usuarios de vías de maniobras y gestores exentos de autorización de seguridad).",
+  "PKP PLK S.A. reforzará la supervisión del cumplimiento de la instrucción Ik-3 en materia de control del estado de sobriedad y presencia de sustancias de efecto similar al alcohol de empleados relacionados con la conducción de vehículos ferroviarios.",
+  "PKP PLK S.A. reforzará la supervisión del proceso de habilitación de empleados para el trabajo en materia de vigencia de los reconocimientos médicos.",
+  "Reforzar la supervisión de contratistas que realicen trabajos en el terreno ferroviario, en cuanto a eliminación de desplazamientos por vías en servicio sin habilitaciones ni reconocimientos médicos requeridos, y formación sobre normas de ejecución segura (destinatario: gestores de infraestructura autorizados, usuarios de vías de maniobras y gestores exentos de autorización de seguridad).",
+  "PKP PLK S.A. revisará el registro de riesgos y procedimientos del Sistema de Gestión de la Seguridad en cuanto a adecuación de medios de control, actualización con riesgos derivados de controles internos ineficaces y corrección de la descripción del proceso de gestión del personal en materia de reconocimientos médicos.",
+  "PKP PLK S.A. recordará durante instrucciones periódicas a los empleados las normas de notificación al Centro de Notificación de Emergencias (nº 112), las normas de frenado de control y las normas de realización de maniobras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-10-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1256579,
+ "lng": 17.0329905,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wrocław Nadodrze",
+ "estacion": "Wrocław Nadodrze"
+}

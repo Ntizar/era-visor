@@ -1,0 +1,49 @@
+{
+ "id": "be-md-be-25-10-2008-5-191-248-08",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/BE 25.10.2008 5.191.248.08.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal a un agente de Infrabel durante trabajos de renovación de traviesas en la línea 132 Walcourt",
+ "fecha_suceso": "2008-10-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Walcourt",
+  "provincia": "Charleroi",
+  "pk": "85.350",
+  "linea": "132 Charleroi – Couvin",
+  "texto": "PK 85.350, espacio intermedio entre vía A (en servicio, sentido Charleroi-Couvin) y vía B (fuera de servicio), a ±600 m de la estación de Walcourt, zona no iluminada"
+ },
+ "entidades": [
+  "Infrabel",
+  "SNCB-HOLDING"
+ ],
+ "resumen": "El sábado 25 de octubre de 2008 hacia las 20h10, en la línea 132 Charleroi-Couvin a la altura de Walcourt, el jefe de trabajo del tren de obras P 811 de Infrabel fue arrollado por el tren de viajeros Z6169 que circulaba por la vía A en servicio. El horario de inicio de los trabajos se había adelantado de las 22h50 a las 20h15 tras una reunión matinal, sin formalización escrita. La víctima comenzó los trabajos antes de que el sistema de protección (telegrama S460) estuviera operativo y, tras resolver un problema técnico en el tren de obras, saltó al espacio intermedio donde se encontró dentro del perfil de la vía A en el momento del paso del tren. Falleció en el acto.",
+ "causa_directa": "Presencia de la víctima en el espacio intermedio en el marco de trabajos iniciados prematuramente, antes de que se hubiera establecido el dispositivo de protección.",
+ "causas_sistemicas": "Factor humano: medidas de seguridad sujetas a autorizaciones particulares conocidas por la víctima pero no aplicadas. Factor organizativo: la decisión de adelantar el inicio de los trabajos se tomó oralmente esa mañana sin procedimiento escrito. Factor de planificación temporal: retraso previo por rotura de la cadena del carro portaejes llevó a la decisión de adelantar el inicio para no comprometer la planificación global de la obra.",
+ "recomendaciones": [
+  "Todas las decisiones que modifiquen el desarrollo habitual de una obra deberían someterse a un procedimiento escrito que permita la trazabilidad.",
+  "Los procedimientos deberían explicarse claramente al inicio de la obra y cada vez que se produzcan modificaciones en la organización de la obra.",
+  "Recuerdo de las normas de seguridad.",
+  "Aplicación y recuerdo de los procedimientos.",
+  "Controles interno y externo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2595466,
+ "lng": 4.4361381,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Walcourt",
+ "estacion": "Walcourt"
+}

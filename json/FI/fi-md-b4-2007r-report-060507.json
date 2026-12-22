@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b4-2007r-report-060507",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B4_2007R_Report-060507.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B4/2007R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Kiuruvesi (Pohja), Finlandia",
+ "fecha_suceso": "2007-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ylivieska–Iisalmi",
+  "texto": "Paso a nivel no vigilado de Pohja, en Kiuruvesi, cerca de Aittojärvi"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión Ferroviaria (Ratahallintokeskus)",
+  "Autoridad Ferroviaria"
+ ],
+ "resumen": "El 6 de mayo de 2007 a las 15:33, un automóvil que circulaba por un camino privado de Pohja embistió sin detenerse un autobús de vía férrea (tren regional 494) que viajaba de Ylivieska a Iisalmi en el paso a nivel no vigilado de Pohja, en Kiuruvesi. El conductor del automóvil falleció y el pasajero del asiento delantero resultó gravemente herido. Los costes totales ascendieron a unos 50 000 €. Las operaciones de rescate se retrasaron porque la alerta del regulador de tráfico se envió al centro de emergencias equivocado.",
+ "causa_directa": "El conductor del automóvil no detectó el tren y se aproximó al paso a nivel sin detenerse. El ángulo de cruce y la corta visibilidad del paso a nivel dificultaron la observación; la familiaridad con el paso y el escaso volumen de tráfico ferroviario probablemente redujeron la atención del conductor.",
+ "causas_sistemicas": "El paso a nivel no cumple las instrucciones relativas a visibilidad y ángulo de cruce establecidas en las normas técnicas ferroviarias. La activación de las operaciones de rescate se retrasó porque la alerta del regulador de tráfico se dirigió al centro de emergencias equivocado y la localización del lugar del accidente presentó dificultades.",
+ "recomendaciones": [
+  "[S234] Cerrar el paso a nivel de Pohja y construir una conexión sustitutiva a través del puente de Hilapparannantie.",
+  "[S235] El Centro de Gestión Ferroviaria debería identificar de forma sistemática pasos a nivel que tengan cerca un puente o cuyo tráfico pueda desviarse por otra ruta más segura, y eliminarlos aunque su volumen de tráfico y nivel de riesgo sean bajos.",
+  "[S236] Los reguladores de tráfico deberían tener la disposición para emitir la alerta al centro de emergencias cuya área corresponda a la ubicación del lugar del accidente.",
+  "[S211] Desarrollar las instrucciones de alerta para que, además de la notificación a la regulación del tráfico, se llame directamente al número de emergencias general desde el lugar del accidente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "no-10625",
+ "pais": "NO",
+ "erail_id": "NO-10625",
+ "md_es": "md-es/NO/2024/no-10625 - final report, 2025-02 avsporing nygata x storgata (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2025/02",
+ "titulo": "Descarrilamiento de un tranvía SL18 en la intersección entre Nygata y Storgata en Oslo, 29 de octubre de 2024",
+ "fecha_suceso": "2024-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Línea 19",
+  "texto": "Intersección entre Nygata y Storgata, centro de Oslo, desvío (aguja) 17"
+ },
+ "entidades": [
+  "Sporveien Trikken AS",
+  "Sporveien AS"
+ ],
+ "resumen": "El tranvía SL18 número 414 de la línea 19 descarriló en la aguja de la intersección entre Nygata y Storgata en Oslo cuando circulaba a 37 km/h, muy por encima del límite de 15 km/h del desvío. El conductor sufrió un malestar agudo por Norovirus que le provocó una pérdida de conciencia (sincope vasovagal), y al mismo tiempo la palanca de conducción se situó en posición de plena aceleración y se soltó el pomo del hombre muerto. El sistema del hombre muerto funcionó según lo previsto, pero tardaba 10 segundos en activar los frenos y la distancia hasta el punto de descarrilamiento era demasiado corta para que interviniera. El tranvía chocó contra una tienda causando daños extensos; el conductor y tres pasajeros resultaron con lesiones leves.",
+ "causa_directa": "Velocidad excesiva en el desvío (aguja 17) causada por la pérdida de conciencia del conductor debida a un cuadro agudo de Norovirus (sincope vasovagal). En el momento de la pérdida de conciencia, la palanca de conducción quedó en posición de plena aceleración y se soltó el pomo del hombre muerto.",
+ "causas_sistemicas": "La distancia hasta el punto crítico de descarrilamiento era demasiado corta para que el sistema de vigilancia de la alerta del vehículo (sistema del hombre muerto) llegara a intervenir, ya que tarda 10 segundos en activar los frenos. El SL18 no dispone de sistemas anticolisión (CAS) ni de supervisión automática de velocidad (ATSM).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emiten recomendaciones de seguridad. Se destaca como lección aprendida general la pérdida de conciencia como consecuencia del Norovirus y la importancia de una buena higiene de manos y de cocina como medida preventiva.",
+ "fecha": "2024-10-29",
+ "titulo_erail": "Derailment of CAF Urbos 100 in intersection between Nygata and Storgata in Oslo",
+ "ubicacion_erail": "Oslo, intersection between Nygata and Storgata",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

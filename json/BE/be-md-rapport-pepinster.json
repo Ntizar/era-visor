@@ -1,0 +1,47 @@
+{
+ "id": "be-md-rapport-pepinster",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/rapport_Pepinster.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de pasajeros en Pepinster (Bélgica) el 28 de enero de 2011",
+ "fecha_suceso": "2011-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pepinster",
+  "provincia": "Lieja",
+  "pk": null,
+  "linea": "Línea 37",
+  "texto": "Entre Olne y Pepinster, zona de desvíos que forman curva en S (02BI y 04AI), vía A"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El tren de viajeros E507 Ostende-Eupen, empujado por una locomotora tipo 13 con 12 coches, circulaba por la vía B de la línea 37 entre Olne y Pepinster cuando descarriló al pasar por unos desvíos que forman una curva en S. El maquinista aceleró tras superar una señal con limitación de 40 km/h, generando fuerzas laterales que provocaron el levantamiento de ruedas y el descarrilamiento de los vagones 10 y 11. El vagón descarrilado colisionó lateralmente con el automotor AM 373 del tren E5280 detenido en la vía B, causando daños materiales e hiriendo a varios ocupantes.",
+ "causa_directa": "La aceleración del tren mientras se encontraba en la curva en S formada por los desvíos generó fuerzas laterales suficientes para provocar el levantamiento de las ruedas del vagón, causando la pérdida de guiado y el descarrilamiento. La velocidad estimada era de 42 km/h en lugar de los 40 km/h permitidos.",
+ "causas_sistemicas": "Acoplamientos mal ajustados (demasiado apretado entre vagones 9-10, insuficientemente apretado entre 10-11). Anillos de separación no utilizados pese a prescripción SNCB, con doble normativa (nacional e UIC) que no facilita la gestión. Amortiguadores antibalanceo montados incorrectamente en vagón transformado sin detección por el sistema de calidad. Falta de control de hábitos de aceleración del maquinista. Riesgo elevado de error al evaluar si todo el material ha superado el panel de velocidad de referencia. Procedimientos de certificación de transformaciones incompletos (Módulo SB no preveía verificación de todos los vagones ni del sistema de calidad interno).",
+ "recomendaciones": [
+  "A la Autoridad de Seguridad: velar por que la empresa ferroviaria identifique mejor los riesgos de descarrilamiento tras una aceleración en combinación de factores tales como movimiento empujado y curva en S de radio reducido, y tome medidas para reducirlos mediante controles, formaciones, instrucciones, etc.",
+  "A la Autoridad de Seguridad: velar por que la empresa ferroviaria informe mejor sobre los riesgos asociados al apriete no conforme de los acoplamientos y uniformice las normas o instrucciones relativas al montaje, inspección y uso de los acoplamientos.",
+  "A la Autoridad de Seguridad: velar por que la empresa ferroviaria garantice que, para modificaciones del material rodante, el riesgo de ejecución defectuosa de las obras de acondicionamiento sea identificado y se adopten medidas para atenuarlo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5680523,
+ "lng": 5.8066979,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pepinster",
+ "estacion": "Pepinster"
+}

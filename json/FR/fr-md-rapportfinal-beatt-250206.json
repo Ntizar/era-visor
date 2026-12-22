@@ -1,0 +1,48 @@
+{
+ "id": "fr-md-rapportfinal-beatt-250206",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2006/RapportFinal_BEATT-250206.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-003",
+ "titulo": "Descarrilamiento del tren 5941 ocurrido el 25 de febrero de 2006 en Saint-Flour (Cantal)",
+ "fecha_suceso": "2006-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Saint-Flour",
+  "provincia": "Cantal",
+  "pk": null,
+  "linea": "Clermont-Ferrand / Béziers (tramo Neussargues-Béziers)",
+  "texto": "Curva con radio inferior a 500 m, sentido Béziers, vía equipada con riel DC"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 25 de febrero de 2006, el tren Corail 5941 (París-Béziers) descarriló en las proximidades de Saint-Flour, en la línea Clermont-Ferrand/Béziers. El descarrilamiento se produjo tras la rotura del riel DC en el punto de una soldadura aluminotérmica, agravada por el estado degradado de una traviesa y la presencia de una traviesa nueva oscilante. La expulsión de una cuña de fijación provocó la pérdida de sujeción del riel, que finalmente se rompió bajo los esfuerzos de circulación en curva. La discontinuidad generada por la rotura causó el desencaje y posterior descarrilamiento del tren.",
+ "causa_directa": "La rotura del riel DC en el lugar de una soldadura aluminotérmica, precedida por la expulsión de una cuña de fijación de una traviesa degradada (T2), lo que permitió un desalojo importante entre los extremos del riel roto al paso del tren en curva, causando el descarrilamiento.",
+ "causas_sistemicas": "Uso de riel DC fuera de edad y vulnerable a roturas; casi desaparición del balasto que impide un nivelado correcto de la vía; política de mantenimiento basada en reemplazo puntual de traviesas («suelo continuo») sin regeneración integral; ausencia de circuito de vía para detectar automáticamente roturas de riel; número reducido de traviesas por kilómetro que aumenta los esfuerzos sobre el riel.",
+ "recomendaciones": [
+  "R1 (SNCF): Elaborar una metodología para definir zonas particulares en líneas con riel DC donde se prescriban limitaciones de velocidad que eviten el descarrilamiento en caso de rotura de riel.",
+  "R2 (RFF, SNCF): En caso de defecto en riel DC que requiera reemplazo parcial, evitar la soldadura y sustituir el riel en su totalidad.",
+  "R3 (RFF, SNCF): En tramos con riel DC, priorizar los reemplazos masivos de traviesas asociados a un levantamiento del balasto.",
+  "R4 (RFF, SNCF): Elaborar un programa de actualización de las líneas abiertas al tráfico de viajeros equipadas con riel DC, organizando a largo plazo el reemplazo progresivo por raíles Vignole."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.0350199,
+ "lng": 3.1062173,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saint-Flour - Chaudes-Aigues",
+ "estacion": "Saint-Flour - Chaudes-Aigues"
+}

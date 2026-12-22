@@ -1,0 +1,48 @@
+{
+ "id": "uk-1089",
+ "pais": "GB",
+ "erail_id": "UK-1089",
+ "md_es": "md-es/UK/2011/111020_R172011_Dryclough_Jn_05022011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2011",
+ "titulo": "Descarrilamiento de un tren de pasajeros cerca de Dryclough Junction, Halifax, por escombros de un muro de contención",
+ "fecha_suceso": "2011-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dryclough Junction",
+  "provincia": null,
+  "pk": "31",
+  "linea": "Milner Royd Junction – Dryclough Junction (referencia de línea del ingeniero MRB)",
+  "texto": "Vía descendente entre Bank House Tunnel y Dryclough Junction, PK 31, en curva a la izquierda"
+ },
+ "entidades": [
+  "Northern Rail Ltd",
+  "Network Rail",
+  "Amey",
+  "Amco Rail",
+  "Calderdale Metropolitan Borough Council",
+  "Angel Trains Ltd"
+ ],
+ "resumen": "El 5 de febrero de 2011 a las 06:07, el tren de pasajeros 2T02 (Hebden Bridge–Leeds) descarriló cerca de Dryclough Junction tras embestir escombros de piedra caídos sobre la vía. Los escombros procedían del derrumbe parcial de un muro de contención junto a la línea, ocurrido durante la noche tras un período de lluvias intensas. Ambos vehículos de la unidad diésel múltiple de dos coches se descarrilaron por sus bogies delanteros, sin que resultara herido nadie. El departamento de carreteras del Calderdale MBC había informado previamente a Network Rail de grietas en el muro. La investigación detectó deficiencias en la inspección del muro y en la gestión de los informes de terceros por parte de Network Rail.",
+ "causa_directa": "El descarrilamiento fue causado por el choque del tren con escombros de piedra caídos desde un muro de contención que se derrumbó parcialmente durante la noche, probablemente agravado por lluvias intensas previas.",
+ "causas_sistemicas": "Deficiencias en el proceso de inspección del muro de contención realizado por Amey como contratista de Network Rail; falta de eficacia en la forma en que Network Rail gestionó los informes del Calderdale MBC sobre problemas con el muro; reparaciones limitadas realizadas en el muro en 2006 que no restauraron su integridad estructural original; ausencia de un sistema eficaz para identificar inspecciones de estructuras vencidas o no registradas en CARRS.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Revisar las disposiciones para controlar la ejecución de obras civiles menores, incluyendo cómo se identifican, evalúan y aceptan las desviaciones del diseño, para que la intención original de la obra civil no se vea comprometida.",
+  "Recomendación 2 (destinatario: Network Rail): Implementar un proceso que identifique y señale inspecciones de estructuras vencidas o cuyo informe no se ha transferido al sistema CARRS, defina acciones ante informes ausentes y alerte sobre inspecciones inminentes no programadas.",
+  "Recomendación 3 (destinatario: Network Rail y Amey): Revisar conjuntamente la eficacia del régimen de inspección de estructuras e implementar cambios necesarios, incluyendo por qué los inspectores no siempre informan de defectos persistentes y si debe exigirse inspección periódica por supervisores/ingenieros.",
+  "Recomendación 4 (destinatario: Network Rail): Establecer disposiciones adecuadas para abordar informes externos sobre posibles problemas con estructuras y movimientos de tierras, con formación, plazos de respuesta, criterios de priorización y seguimiento de defectos.",
+  "Recomendación 5 (destinatario: Network Rail LNE Route): Comprobar si hay movimientos de tierras ausentes de la base de datos de inspecciones, insertarlos y establecer disposiciones para inspeccionarlos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-02-05",
+ "titulo_erail": "Trains collision with an obstacle, 05/02/2011, Dryclough Junction, Halifax (United Kingdom)",
+ "ubicacion_erail": "Dryclough Junction, Halifax",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

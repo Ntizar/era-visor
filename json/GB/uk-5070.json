@@ -1,0 +1,47 @@
+{
+ "id": "uk-5070",
+ "pais": "GB",
+ "erail_id": "UK-5070",
+ "md_es": "md-es/UK/2016/UK 10.04.2016 R042017_170314_Hockham_Road.md",
+ "modelo": "qwen4-max",
+ "expediente": "04/2017",
+ "titulo": "Colisión entre un tren de pasajeros y un tractor en el paso a nivel operado por usuarios de Hockham Road, cerca de Thetford",
+ "fecha_suceso": "2016-04-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Harling Road",
+  "provincia": "Norfolk",
+  "pk": "99 millas 67 cadenas",
+  "linea": "Ely–Norwich",
+  "texto": "Paso a nivel operado por usuarios de Hockham Road (UWC(T)), vía ascendente (up line) entre Harling Road y Thetford, punto 99 millas 67 cadenas"
+ },
+ "entidades": [
+  "Abellio Greater Anglia",
+  "Network Rail"
+ ],
+ "resumen": "A las 12:30 del 10 de abril de 2016, el tren de pasajeros 1K77, servicio de las 12:04 de Norwich a Cambridge operado por Abellio Greater Anglia, colisionó con un tractor agrícola y su remolque alimentador de animales en el paso a nivel operado por usuarios de Hockham Road, cerca de Thetford (Norfolk). El tren circulaba a 87 mph (140 km/h); el maquinista vio el tractor aproximándose a la vía, hizo sonar el silbato y aplicó el freno de emergencia, pero no pudo evitar la colisión. El tren no descarriló, aunque su cabina de conducción resultó dañada; el maquinista y cuatro de los 135 pasajeros sufrieron lesiones leves y el conductor del tractor resultó gravemente herido. Aproximadamente un minuto antes, el operador de señales de la cabina de Network Rail en Cambridge había dado permiso telefónico al conductor del tractor para cruzar cuando no quedaba tiempo suficiente antes de la llegada del tren. Un sistema de luces verdes/rojas instalado en el paso a nivel en 2012 estaba fuera de servicio, tras ser dado de baja por Network Rail por dudas sobre su integridad de seguridad.",
+ "causa_directa": "El operador de señales de Cambridge concedió al conductor del tractor permiso para cruzar cuando no había tiempo suficiente antes de que el tren llegara al paso a nivel, al haber perdido la conciencia de la posición del tren.",
+ "causas_sistemicas": "Los niveles de concentración del operador de señales pudieron haberse desvanecido y su competencia para manejar la estación de trabajo de forma segura y eficaz no había sido monitorizada adecuadamente. Los arreglos de la cabina de señales de Cambridge para gestionar la fatiga del personal de señalización eran inadecuados. Además, Network Rail no alcanzó un entendimiento claro con el fabricante del sistema de luces sobre cómo el equipo cumplía el nivel de integridad de seguridad requerido y, tras evaluar los riesgos, decidió apagarlo mientras se realizaban mejoras, obligando a los usuarios a solicitar permiso por teléfono al operador de señales.",
+ "recomendaciones": [
+  "A Network Rail: revisar su enfoque para gestionar los pasos a nivel operados por usuarios, con el fin de eliminar la necesidad de que un operador de señales decida si es seguro que un usuario cruce, o proporcionar mejor información a los operadores de señales al tomar esas decisiones.",
+  "A Network Rail: mejorar los procesos utilizados al introducir nuevo equipo de señalización cuya interfaz de operación difiere significativamente del equipo existente.",
+  "A Network Rail: gestionar la competencia de los jefes de turno de señalización cuando también operan equipo de señalización."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2016-04-10",
+ "titulo_erail": "Level crossing accident, 10-04-16, Hockham Road level crossing near Thetford, Norfolk (United Kingdom)",
+ "ubicacion_erail": "Hockham Road level crossing near Thetford, Norfolk",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4538578,
+ "lng": 0.9093112,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Harling Road",
+ "estacion": "Harling Road"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "no-md-no-10-10-2016-2017-06-roms-s",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2016/NO 10.10.2016 2017-06 RomsÃ¥s.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/06",
+ "titulo": "Accidente personal en la estación de metro de Romsås: usuario de silla de ruedas cae fuera del andén y sufre descarga eléctrica",
+ "fecha_suceso": "2016-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Romsås",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea Grorud",
+  "texto": "Estación de metro de Romsås, línea Grorud, extremo del andén"
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Oslo Vognselskap AS"
+ ],
+ "resumen": "El 10 de octubre de 2016, un tren de metro de 6 coches (MX3000) se detuvo en posición incorrecta en la estación de Romsås, entre la marca de parada de 3 y 6 vagones, dejando las dos puertas traseras fuera del andén. Un usuario de silla de ruedas salió marcha atrás por la puerta trasera y cayó al balasto entre la vía y el muro del túnel, resultando con heridas leves. Un pasajero que intentó ayudar sufrió una descarga eléctrica al tocar la silla de ruedas, que probablemente estaba en contacto con los colectores de corriente bajo tensión del tren.",
+ "causa_directa": "El tren de metro se detuvo en una posición incorrecta (entre la marca de parada de 3 y 6 vagones), dejando las puertas traseras fuera del andén. La silla de ruedas cayó al balasto y entró en contacto con los colectores de corriente bajo tensión del tren, provocando una descarga eléctrica a un pasajero que intentaba ayudar.",
+ "causas_sistemicas": "No existen barreras técnicas u operativas que garanticen que los trenes de metro se detengan en la marca de parada correcta; la responsabilidad recae en gran medida en el maquinista. El trabajo monótono y parcialmente automatizado, combinado con la alternancia entre distintas líneas y longitudes de tren, favorece errores de juicio. Los colectores de corriente están situados justo debajo de las puertas, lo que aumenta la probabilidad de contacto con objetos o personas que caen fuera del tren. Ni maquinistas ni pasajeros valoraron el riesgo de descarga eléctrica a través de la silla de ruedas.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2017/06T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Sporveien T-banen AS la adopción de medidas para garantizar que los trenes del metro se detengan con mayor precisión en la marca de parada correcta."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9625545,
+ "lng": 10.8926908,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Romsås",
+ "estacion": "Romsås"
+}

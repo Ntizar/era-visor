@@ -1,0 +1,46 @@
+{
+ "id": "no-5550",
+ "pais": "NO",
+ "erail_id": "NO-5550",
+ "md_es": "md-es/NO/2017/NO 23.11.2017 2018-09 Finneid bru.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/09",
+ "titulo": "Contenedor intercambiable desprendido del tren de mercancías en el puente de Finneid, línea de Nordland",
+ "fecha_suceso": "2017-11-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Fauske",
+  "provincia": "Nordland",
+  "pk": null,
+  "linea": "línea de Nordland (Nordlandsbanen)",
+  "texto": "Puente de Finneid, al sur de la estación de Fauske, entre la vía férrea y la carretera E6"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 23 de noviembre de 2017, un contenedor intercambiable de 25 pies del tren de mercancías 5790 se desprendió y cayó desde el puente de Finneid, al sur de la estación de Fauske en la línea de Nordland. El tren viajaba en dirección sur desde Bodø hasta Trondheim durante la tormenta Ylva. Los daños en el techo elevable del contenedor y las estructuras del refugio de nieve de Stokkalia indicaron que el contenedor fue la causa de los daños en la infraestructura. Las investigaciones determinaron que el techo del contenedor no se había cerrado completamente tras la carga en Bodø y que una ráfaga de viento superior a 33 m/s pudo haberlo volcado.",
+ "causa_directa": "El techo del contenedor intercambiable no se cerró completamente tras la carga en Bodø, y el sistema hidráulico que bloquea el techo en posición cerrada se desprendió de sus fijaciones. Una ráfaga de viento superior a 33 m/s durante la tormenta Ylva volcó el contenedor vacío de 25 pies desde el vagón portacontenedores.",
+ "causas_sistemicas": "CargoNet AS no utiliza cerraduras adicionales para asegurar contenedores intercambiables durante el transporte, práctica común en toda Europa. Bane NOR SF no disponía de un sistema de aviso a operadores ferroviarios sobre vientos fuertes previstos. No existían procedimientos establecidos para ajustar las operaciones ferroviarias ante avisos meteorológicos de viento fuerte.",
+ "recomendaciones": [
+  "Bane NOR SF debe revisar su preparación ante el mal tiempo e implantar un sistema que avise a los operadores ferroviarios cuando la situación meteorológica haga previsible la presencia de vientos fuertes.",
+  "Los operadores ferroviarios deben valorar la implantación de procedimientos que describan las medidas necesarias para la circulación segura de trenes ante un aviso de Bane NOR de viento fuerte, incluyendo rutinas para evaluar la sujeción de la carga."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-23",
+ "titulo_erail": "Railway vehicle movement events, 23-11-17, Finneid bridge close to Fauske on Nordlandsbanen (Norway)",
+ "ubicacion_erail": "Finneid bridge close to Fauske on Nordlandsbanen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 67.2640513,
+ "lng": 15.3989998,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fauske / Fuossko",
+ "estacion": "Fauske / Fuossko"
+}

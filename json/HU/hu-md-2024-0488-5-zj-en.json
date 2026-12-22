@@ -1,0 +1,44 @@
+{
+ "id": "hu-md-2024-0488-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2024/2024-0488-5_zj_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-0488-5",
+ "titulo": "Admisión involuntaria de tren de pasajeros en vía ocupada por tren de mercancías en la estación de Kaposmérő",
+ "fecha_suceso": "2024-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kaposmérő",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Kaposmérő, vía III"
+ },
+ "entidades": [
+  "MÁV Pályaműködtetési Zrt."
+ ],
+ "resumen": "El 8 de mayo de 2024 a las 23:03, el tren de pasajeros n.º 8251 fue admitido por error en la vía III de la estación de Kaposmérő, que estaba ocupada por el tren de mercancías n.º 45991-2, sin que se comprobara la liberación previa de la vía. El maquinista detuvo el tren a unos 100 metros del tren de mercancías, evitando la colisión gracias a la baja velocidad de entrada. El equipamiento de seguridad de la estación no comprueba la ocupación de las vías, lo que genera un alto riesgo de error humano.",
+ "causa_directa": "El regulador de tráfico asignó incorrectamente la ruta del tren a la vía III ocupada en lugar de la vía II libre; el personal de tráfico no comprobó si la vía estaba libre antes de establecer la ruta; el equipamiento de seguridad no comprueba la ocupación de las vías de recepción.",
+ "causas_sistemicas": "El equipamiento de seguridad de la estación cumple las normas de seguridad de la primera mitad del siglo XX y depende en gran medida de la intervención humana para garantizar la seguridad. Las normas de explotación del equipamiento de seguridad están desactualizadas.",
+ "recomendaciones": [
+  "BA2024-0488-5-01 (Dirigida a: Departamento de Autoridad Ferroviaria, Ministerio de Construcción y Transporte; Responsable de su introducción: MÁV Pályaműködtetési Zrt.): Revisar y, si es necesario, modificar las normas y procedimientos relativos a la operación de los dispositivos de seguridad que no comprueban la ocupación de las vías, a fin de proporcionar un apoyo más fiable a la atención y la memoria del personal de tráfico en relación con la ocupación de las vías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Factores de aumento del riesgo no relacionados con la ocurrencia del incidente: el frente del tren en la vía III no estaba marcado conforme a la normativa; las señales de aproximación conectadas a las señales de entrada no funcionan; las normas de explotación del equipamiento de seguridad están desactualizadas; el personal de la estación intentó ocultar el incidente.",
+ "fecha": "2024-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3654936,
+ "lng": 17.6994925,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaposmérő",
+ "estacion": "Kaposmérő"
+}

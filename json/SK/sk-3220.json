@@ -1,0 +1,49 @@
+{
+ "id": "sk-3220",
+ "pais": "SK",
+ "erail_id": "SK-3220",
+ "md_es": "md-es/SK/2013/Leopoldov_09112013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05270/2014/C320-SŽDD/00320",
+ "titulo": "Impacto del tren R 723 ZSSK contra el tope de vía en la estación de Leopoldov (Eslovaquia)",
+ "fecha_suceso": "2013-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Leopoldov",
+  "provincia": null,
+  "pk": "64,189",
+  "linea": "125 A Púchov – Bratislava estación principal",
+  "texto": "Tope de vía de la vía n.º 9a, pk 64,189, estación de Leopoldov"
+ },
+ "entidades": [
+  "ŽSR",
+  "ZSSK Slovensko a.s."
+ ],
+ "resumen": "El 9 de noviembre de 2013 a las 11:50 h, el tren R 723 de ZSSK impactó contra el tope de parada de la vía muerta n.º 9a en la estación de Leopoldov. El maquinista, tras acoplar la locomotora HDV al conjunto de vehículos, no observó la señal de salida S9b que indicaba parada y puso el tren en movimiento hacia la vía sin salida. La causa fue la inobservancia de las señales principales por parte del conductor durante la salida del tren. Se produjo el descarrilamiento de la locomotora y daños en 2 coches y en instalaciones de infraestructura, con un daño total estimado de 176.326,20 €. No hubo lesiones personales.",
+ "causa_directa": "Inobservancia de las señales principales por parte del maquinista durante la salida del tren R 723 ZSSK desde la estación de Leopoldov (código de causa 217). La señal de salida S9b indicaba parada (señal n.º 1) pero el maquinista creyó ver velocidad 40 km/h y vía libre.",
+ "causas_sistemicas": "No se detectaron causas sistémicas relacionadas con el marco legal ni con conocimientos profesionales, procedimientos y mantenimiento.",
+ "recomendaciones": [
+  "El operador ZSSK adoptará medidas respecto al empleado responsable conforme a la Ley n.º 513/2009 Coll., incluyendo pérdida de aptitud profesional, revisión médica y examen psicológico extraordinario.",
+  "El operador ZSSK, en colaboración con ŽSR, informará en formaciones periódicas a todos los empleados en puestos de maquinista, jefe de tren y revisor sobre el accidente B1 ocurrido el 09.11.2013 en Leopoldov.",
+  "El operador ZSSK garantizará el aumento de la frecuencia de controles a los maquinistas durante maniobras y marcha, relativos al uso de tecnologías de conducción prescritas según la serie de HDV operada.",
+  "El gestor de infraestructura ŽSR evaluará la posibilidad de convocar reuniones de trabajo con ZSSK a.s. y Cargo a.s. para debatir accidentes recientes y posibilidades de aumentar la atención y conciencia de responsabilidad en seguridad.",
+  "Comunicar al MDVRR SR el cumplimiento de las tareas impuestas antes del 28.02.2014."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-11-09",
+ "titulo_erail": "Trains collision with an obstacle, 09/11/2013, Leopoldov station (Slovak Republic)",
+ "ubicacion_erail": "Leopoldov station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/sk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.4414225,
+ "lng": 17.7585893,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leopoldov",
+ "estacion": "Leopoldov"
+}

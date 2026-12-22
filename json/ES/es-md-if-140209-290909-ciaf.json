@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-140209-290909-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-140209-290909-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0009/2009",
+ "titulo": "Rebase de señal en rojo a la salida de la estación de Lieres, talonamiento del desvío 3 y conato de colisión entre trenes de Feve",
+ "fecha_suceso": "2009-02-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Lieres",
+  "provincia": "Asturias",
+  "pk": "340,807",
+  "linea": "21 Oviedo-Santander, tramo Oviedo-Llanes",
+  "texto": "A la salida de la estación de Lieres, PK 340,807, trayecto Nava-Pola de Siero, señal S2/3"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 14 de febrero de 2009, el tren de cercanías 5714 de Feve, procedente de Infiesto con destino a Oviedo, rebasó la señal de salida S2/3 de la estación de Lieres que indicaba parada, provocando el talonamiento del desvío nº 3 orientado hacia la vía 1 para la entrada del tren 5901. Se produjo un conato de colisión con el tren 5901, que quedó detenido ante la señal E'1 en rojo. El incidente se originó por un mal entendimiento entre el maquinista del tren 5714 y el factor de circulación del CTC respecto a la autorización para rebasar la señal en rojo.",
+ "causa_directa": "Mal entendimiento entre el maquinista del tren 5714 y el factor de circulación del CTC: el maquinista creyó recibir autorización para rebasar la señal S2/3 en rojo (constando en su libro de telefonemas pero no en el del CTC), y arrancó sin percatarse de que el desvío no estaba dispuesto hacia él, talonándolo.",
+ "causas_sistemicas": "Deficiencias complementarias en el sistema de comunicaciones entre maquinistas y CTC: interferencias y atenuación en las grabaciones de audio, discrepancias en los registros de telefonemas entre el libro del maquinista y el del CTC, y falta de atención del maquinista al iniciar la marcha sin comprobar la disposición del desvío.",
+ "recomendaciones": [
+  "Comprobación del buen funcionamiento de los sistemas de comunicación entre los maquinistas y el CTC que garantice la perfecta comunicación entre ambos y asegure el perfecto entendimiento entre los interlocutores. (Destinatario: Feve)",
+  "Realizar una auditoría para evaluar el grado de cumplimiento de los procedimientos establecidos para el registro de las comunicaciones (telefonemas escritos). (Destinatario: Feve)",
+  "Insistir en el cumplimiento riguroso de las normas en las comunicaciones de explotación, así como en el mantenimiento de la atención debida en la conducción, especialmente cuando se circula en circunstancias de anormalidad. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

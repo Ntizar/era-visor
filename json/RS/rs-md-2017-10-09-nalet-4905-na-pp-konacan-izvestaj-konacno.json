@@ -1,0 +1,45 @@
+{
+ "id": "rs-md-2017-10-09-nalet-4905-na-pp-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-10-09_Nalet 4905 na PP_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-05/17",
+ "titulo": "Accidente grave en paso a nivel entre Grdelica y Preševo: impacto del tren 4905 contra vehículo de turismo",
+ "fecha_suceso": "2017-10-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Grdelica",
+  "provincia": null,
+  "pk": "304+430",
+  "linea": "E 70/E 85: Belgrado - Mladenovac - Lapovo - Niš - Preševo - frontera estatal (Tabanovce)",
+  "texto": "Paso a nivel con señalización pasiva (señales I-34 y II-2) entre las estaciones Grdelica y Predejane, tramo entre Niš y Preševo"
+ },
+ "entidades": [
+  "Infraestructura Ferroviaria de Serbia",
+  "Srbija Voz"
+ ],
+ "resumen": "El 09.10.2017 a las 20:26, el tren número 4905 impactó contra un vehículo de turismo en un paso a nivel con señalización pasiva situado entre las estaciones Grdelica y Predejane, en la línea principal E 70/E 85. El conductor del vehículo no respetó la señal de parada obligatoria y salió a la vía justo delante del tren, que circulaba a unos 48 km/h. Falleció una persona y otra sufrió lesiones graves. La interrupción del tráfico ferroviario duró desde las 20:26 hasta las 23:00.",
+ "causa_directa": "El vehículo de carretera se encontró en la vía justo antes de la llegada del tren, creando una situación peligrosa. El conductor incumplió las disposiciones de la Ley de Seguridad Vial al no respetar la señal de parada obligatoria.",
+ "causas_sistemicas": "La zona de visibilidad necesaria prescrita por el Reglamento no estaba garantizada en el paso a nivel debido a la geometría de la vía y los objetos situados en ese lugar. Además, no se pudo determinar con fiabilidad si el maquinista emitió la señal acústica de atención conforme al Reglamento de Señalización, lo cual pudo haber contribuido al accidente.",
+ "recomendaciones": [
+  "BP_09/18 – Ministerio de Construcción, Transporte e Infraestructura: adaptar el Reglamento sobre cruce de vía férrea y carretera a las prestaciones reales de los vehículos de carretera y al estado real de la infraestructura ferroviaria, revisando la velocidad de paso de 4 km/h utilizada en los cálculos.",
+  "BP_10/18 – Infraestructura Ferroviaria de Serbia S.A.: estudiar la introducción de señalización activa en los pasos a nivel donde no sea posible asegurar la visibilidad necesaria, o resolver el problema de otra manera.",
+  "BP_11/18 – Infraestructura Ferroviaria de Serbia S.A.: realizar una evaluación de riesgos técnicamente fundamentada para todos los pasos a nivel, independientemente de si se han producido accidentes en ellos.",
+  "BP_12/18 – Infraestructura Ferroviaria de Serbia S.A.: prestar mayor atención a la recopilación de todos los hechos relevantes en la investigación de accidentes en pasos a nivel.",
+  "BP_13/18 – Infraestructura Ferroviaria de Serbia S.A.: elaborar un documento «Programa de resolución de pasos a nivel» conforme a la evaluación de riesgos previa.",
+  "BP_14/18 – Srbija Voz S.A.: prestar mayor atención a la recopilación de todos los hechos relevantes en la investigación de accidentes en pasos a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-10-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

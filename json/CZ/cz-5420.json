@@ -1,0 +1,47 @@
+{
+ "id": "cz-5420",
+ "pais": "CZ",
+ "erail_id": "CZ-5420",
+ "md_es": "md-es/CZ/2017/CZ 31.08.2017 20180322_DI_Bludov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3010/2017/DI",
+ "titulo": "Circulación no autorizada del tren Mn 81300 más allá de la señal S90P en la estación de Bludov, con descarrilamiento de la locomotora",
+ "fecha_suceso": "2017-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bludov",
+  "provincia": null,
+  "pk": "0,106",
+  "linea": "Bludov Sudkov – Bludov Chromeč",
+  "texto": "Vía de estación n.º 90, extremo de Postřelmov, señal principal (de salida) S90P, pk 0,106; lugar del descarrilamiento: desvío n.º 2, pk 0,093"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren de mercancías Mn 81300 superó de forma no autorizada la señal principal de salida S90P de la estación ferroviaria de Bludov, que indicaba «Alto», provocando el descarrilamiento de la locomotora en el desvío n.º 2. El suceso ocurrió el 31 de agosto de 2017 a las 1:36 h. No hubo daños personales y los daños materiales ascendieron a 79 863 Kč. La causa inmediata fue el no respeto de la señal por parte del maquinista.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de salida) S90P de la estación ferroviaria de Bludov por parte de la persona que conducía la locomotora del tren Mn 81300.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal. El modo de circulación elegido por el maquinista no permitió detener el tren de forma segura antes de la señal.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: actuar para que el equipamiento de las líneas permita realizar con antelación el calendario vinculante para la futura instalación y puesta en marcha sencilla del sistema ERTMS, no solo en líneas TEN-T sino también en vías nacionales y regionales.",
+  "A la Autoridad Ferroviaria: esforzarse por acortar el plazo de equipamiento de los vehículos ferroviarios con partes a bordo del sistema ERTMS para minimizar el período de transición y la operación paralela analógica-digital.",
+  "A la Autoridad Ferroviaria como organismo nacional de seguridad: adoptar medidas que garanticen la instalación de un sistema nacional de seguridad o dispositivo técnico de parada de emergencia automática en vías sin implantación prevista de ERTMS, que impida la circulación no autorizada más allá de señales principales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-08-31",
+ "titulo_erail": "Train derailment, 31-08-17, Bludov station, switch No. 2 (Czech Republic)",
+ "ubicacion_erail": "Bludov station, switch No. 2",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9278034,
+ "lng": 16.9389107,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bludov",
+ "estacion": "Bludov"
+}

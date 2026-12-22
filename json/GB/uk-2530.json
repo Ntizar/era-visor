@@ -1,0 +1,49 @@
+{
+ "id": "uk-2530",
+ "pais": "GB",
+ "erail_id": "UK-2530",
+ "md_es": "md-es/UK/2013/140501_R092014_Norwich_21072013.md",
+ "modelo": "qwen4-max",
+ "expediente": "09/2014",
+ "titulo": "Colisión de un tren de pasajeros con un tren estacionado en el andén 6 de la estación de Norwich",
+ "fecha_suceso": "2013-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Norwich",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ascendente de Lowestoft (Great Yarmouth–Norwich)",
+  "texto": "Andén 6 de la estación terminal de Norwich, a 124 millas y 9 cadenas de London Liverpool Street vía Cambridge; aproximación desde Great Yarmouth por la línea ascendente de Lowestoft, señal CO531 situada a 712 m del inicio de la rampa del andén 6"
+ },
+ "entidades": [
+  "Greater Anglia",
+  "Network Rail"
+ ],
+ "resumen": "A las 00:11 horas del domingo 21 de julio de 2013, el tren 2C45, servicio de pasajeros de las 23:34 de Great Yarmouth a Norwich operado por Greater Anglia con 35 pasajeros, colisionó a 8 mph (13 km/h) con un tren vacío estacionado en el andén 6 de la estación de Norwich. El acceso al andén ocupado se realizó mediante trabajo permisivo autorizado ('llamada a andén') desde la señal CO531, controlada por el puesto de señalización de Network Rail en Colchester. Ocho pasajeros resultaron heridos y fueron trasladados al hospital, siendo dados de alta ese mismo día; otros recibieron atención en el lugar por heridas leves. El tren estacionado fue empujado hacia atrás contra otro tren vacío del mismo andén, que no sufrió daños, y se produjeron daños menores en el pasillo del tren 2C45 y en los enganches de ambos trenes. El RAIB concluyó que el maquinista sufrió un lapsus de concentración o un microsueño durante los últimos 20 segundos de la aproximación.",
+ "causa_directa": "Durante los últimos 20 segundos de la aproximación a la estación, el maquinista sufrió un lapsus de concentración o un microsueño, por lo que no detuvo el tren antes de alcanzar el tren estacionado en el andén 6.",
+ "causas_sistemicas": "El ruido de los pasajeros inmediatamente detrás de la cabina y los diversos pensamientos que ocupaban su atención pudieron explicar el lapsus de concentración. El maquinista tenía un historial operativo previo indicativo de propensión a lapsos de concentración que no fue detectado por el sistema de gestión de competencias de Greater Anglia; el gestor de maquinistas que investigó los incidentes anteriores carecía de formación para relacionar incidentes aparentemente distintos con problemas de comportamiento subyacentes. Se perdieron oportunidades de revisar formalmente su historial operativo, sin que las auditorías internas de Greater Anglia lo detectaran. Además, el maquinista estaba cansado por falta de sueño a corto plazo y su rendimiento pudo verse afectado por la medicación prescrita que tomaba. El trabajo permisivo está autorizado en todos los andenes de Norwich, con riesgo asociado a estos movimientos y a las alteraciones a corto plazo de la asignación de andenes.",
+ "recomendaciones": [
+  "Greater Anglia: mejorar su sistema de gestión de competencias para detectar historiales operativos indicativos de lapsos de concentración.",
+  "Greater Anglia: revisar sus procedimientos de investigación de accidentes e incidentes, incluida la formación de los gestores de maquinistas para identificar problemas de comportamiento subyacentes comunes a incidentes aparentemente distintos.",
+  "Greater Anglia: mejorar sus procesos de auditoría interna para detectar oportunidades perdidas de revisión formal del historial operativo de los maquinistas.",
+  "Greater Anglia: mejorar su sistema de gestión de la fatiga.",
+  "Network Rail, con el apoyo de Greater Anglia: evaluar el riesgo asociado al funcionamiento permisivo en la estación de Norwich, teniendo en cuenta las limitaciones y procesos actuales para las alteraciones a corto plazo de la asignación de andenes, e implementar las medidas de control de riesgo necesarias informando al personal."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe identifica además dos lecciones aprendidas: la importancia de notificar todos los incidentes a los señaleros y la de proporcionar a los médicos de salud laboral toda la información médica relevante durante la consulta. Tren implicado: DMU clase 156 de dos coches; trenes estacionados: DMU clase 158 de dos coches. Velocidad máxima de aproximación a la estación: 25 mph (40 km/h); longitud del andén 6: 132 metros.",
+ "fecha": "2013-07-21",
+ "titulo_erail": "Trains collision, 7/21/2013, Norwich station (United Kingdom)",
+ "ubicacion_erail": "Norwich station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.6262601,
+ "lng": 1.3074282,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Norwich",
+ "estacion": "Norwich"
+}

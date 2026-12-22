@@ -1,0 +1,49 @@
+{
+ "id": "uk-616",
+ "pais": "GB",
+ "erail_id": "UK-616",
+ "md_es": "md-es/UK/2008/091119_R322009_BaylesWylies_22112008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "32/2009",
+ "titulo": "Doble fallecimiento en el paso a nivel peatonal de Bayles & Wylies, Bestwood, Nottingham",
+ "fecha_suceso": "2008-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nottingham",
+  "pk": null,
+  "linea": "Línea Robin Hood (Mansfield Junction–Worksop)",
+  "texto": "Paso a nivel peatonal de Bayles and Wylies, suburbios del norte de Nottingham, entre Bestwood Village y Hucknall"
+ },
+ "entidades": [
+  "Network Rail Infrastructure Ltd",
+  "East Midlands Trains Ltd",
+  "Nottingham Express Transit (NET)",
+  "Nottinghamshire County Council"
+ ],
+ "resumen": "El 22 de noviembre de 2008 a las 18:38, el tren 2D22, una unidad diésel múltiple Clase 158 que circulaba de Worksop a Nottingham, atropelló y mató a una mujer y a un niño en el paso a nivel peatonal de Bayles and Wylies. Inmediatamente antes, un tranvía había cruzado el paso a nivel adyacente en la misma dirección. Los peatones no percibieron la aproximación del tren al cruzar por delante de él.",
+ "causa_directa": "Los peatones no eran conscientes del tren que se aproximaba al cruzar por delante de él. O no miraron para comprobar si venía un tren, o al mirar no percibieron la presencia del tren, o una vez decidido cruzar no fueron conscientes de la aproximación del tren hasta que fue demasiado tarde.",
+ "causas_sistemicas": "Las inspecciones de Network Rail no identificaron que el punto de decisión podía desplazarse más cerca de la vía, presentando riesgo para los peatones. No se consideraron los efectos de la iluminación ni el riesgo derivado de la operación de tranvías. Network Rail no apreció que los pasos a nivel en la oscuridad presentan riesgos diferentes. Los problemas identificados en investigaciones anteriores seguían presentes en este paso a nivel.",
+ "recomendaciones": [
+  "Instalación de señales en los extremos exteriores del paso a nivel para advertir a los peatones de que trenes y tranvías pueden aproximarse desde cualquier dirección en cualquier momento",
+  "Evaluación de la iluminación pública en el paso a nivel",
+  "Determinar si son apropiadas medidas de protección adicionales en este paso a nivel",
+  "Realizar inspecciones del paso a nivel durante las horas de oscuridad",
+  "Modificar los procesos para reevaluar los pasos a nivel cuando las circunstancias hayan cambiado",
+  "Revisar los procesos para comparar y resolver diferencias en los datos procedentes de distintas inspecciones",
+  "Evaluar el riesgo derivado de la operación de trenes con faros que emiten una intensidad luminosa inferior a la requerida por las normas vigentes",
+  "Aplicar las lecciones de este accidente a otros pasos a nivel similares"
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-11-22",
+ "titulo_erail": "Level crossing accident, 22/11/2008, Bayles and Wylies footpath crossing, Bestwood Park, Nottingham (United Kingdom)",
+ "ubicacion_erail": "Bayles and Wylies footpath crossing, Bestwood Park, Nottingham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "hu-3411",
+ "pais": "HU",
+ "erail_id": "HU-3411",
+ "md_es": "md-es/HU/2014/HU 10.02.2014 2014-0143-5_zarojel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0143-5",
+ "titulo": "Descarrilamiento de tranvía en terminal Erdőkerülő u. de Budapest, línea 69",
+ "fecha_suceso": "2014-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Erdőkerülő u.",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "línea 69",
+  "texto": "Terminal de Erdőkerülő u., doble unión de vías situada antes de la terminal, desvío K3121"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "BKK Zrt."
+ ],
+ "resumen": "El 10 de febrero de 2014, un tranvía TW6000 (matrícula 1553) de la línea 69 descarriló en el desvío K3121 de la terminal de Erdőkerülő u. en Budapest. Un tranvía anterior había detectado 37 minutos antes que el desvío no se encontraba en posición correcta y lo había comunicado al regulador, pero no se adoptó ninguna medida restrictiva. Ambos ejes del primer bogie descarrilaron a 10 km/h. No hubo lesiones personales; los daños fueron leves y la circulación se interrumpió durante 112 minutos.",
+ "causa_directa": "El conductor no percibió, antes de acceder al desvío, que el carril de punta se separaba del carril de vía (aproximadamente 12-15 mm), probablemente debido a la fuerza insuficiente del muelle de restitución y al estado de los cantos de riel.",
+ "causas_sistemicas": "La avería del desvío era conocida desde 37 minutos antes del accidente pero no se adoptaron medidas de restricción ni de precaución reforzada. La dirección de la circulación estaba externalizada (BKK/BKV) sin una conexión informativa eficaz entre los despachadores y el personal implicado en la circulación, lo que generó decisiones contradictorias y falta de coordinación.",
+ "recomendaciones": [
+  "Se llama la atención sobre los riesgos graves de externalizar la dirección de la circulación fuera del operador en la gestión de situaciones excepcionales. En 2015 se adoptó una medida administrativa para crear la propia organización de dirección de la circulación de BKV.",
+  "BKV Zrt. renovará su certificado de seguridad ferroviaria incluyendo la división de tareas entre BKV-BKK en el nuevo Manual del Sistema de Gestión de la Seguridad.",
+  "El jefe de despacho principal de BKV ha obtenido acceso a FUTÁR para facilitar la emisión de disposiciones de dirección de la circulación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-02-10",
+ "titulo_erail": "Train derailment, 10-02-14, Budapest, Zsókavár utca (Hungary)",
+ "ubicacion_erail": "Budapest, Zsókavár utca",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

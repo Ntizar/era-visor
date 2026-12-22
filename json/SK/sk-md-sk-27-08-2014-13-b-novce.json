@@ -1,0 +1,41 @@
+{
+ "id": "sk-md-sk-27-08-2014-13-b-novce",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2014/SK 27.08.2014 13_Bánovce.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "27430/2014/C360-SŽDD/74326",
+ "titulo": "Colisión del tren Os 5402 ZSSK con camión en paso a nivel entre Bánovce nad Bebravou y Rybany (Eslovaquia)",
+ "fecha_suceso": "2014-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bánovce nad Bebravou – Rybany",
+  "provincia": null,
+  "pk": "14,796",
+  "linea": "130A Trenčín – Chynorany",
+  "texto": "Paso a nivel ferroviario pasivo (sin protección activa ni barreras), vía principal, tramo entre estaciones Bánovce nad Bebravou – Rybany"
+ },
+ "entidades": [
+  "ZSSK a. s.",
+  "ŽSR"
+ ],
+ "resumen": "El 27 de agosto de 2014 a las 14:35 h, el tren de pasajeros Os 5402 de ZSSK circulaba por la vía principal en el tramo entre Bánovce nad Bebravou y Rybany cuando colisionó con un camión Mercedes Benz Axor con semirremolque que entró en un paso a nivel ferroviario pasivo sin detenerse. El maquinista advirtió repetidamente con la bocina y aplicó el frenado rápido, pero la distancia era insuficiente para evitar el impacto. La destrucción total del coche motor obligó a darlo de baja. Ocho personas sufrieron heridas graves y siete leves; no hubo víctimas mortales. El daño total estimado fue de 246 780,63 € y la circulación se interrumpió durante 460 minutos.",
+ "causa_directa": "Entrada del vehículo de carga en el paso a nivel ferroviario en el momento en que circulaba un tren por la vía principal, que era visible y audible (código de causa 902, colisión de tren con vehículo de carretera en paso a nivel).",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "El operador ZSSK, en colaboración con ŽSR, informará durante las formaciones periódicas a todos los empleados en puestos tipo de maquinista, jefe de tren y acompañante sobre el accidente A 3 ocurrido el 27.08.2014 en el tramo entre estaciones Bánovce nad Bebravou – Rybany.",
+  "La notificación del cumplimiento de la tarea asignada debe comunicarse al MDVRR SR antes del 01.04.2015."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-08-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

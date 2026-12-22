@@ -1,0 +1,41 @@
+{
+ "id": "it-3491",
+ "pais": "IT",
+ "erail_id": "IT-3491",
+ "md_es": "md-es/IT/2014/Relazione_finale_Bozzolo_Marcaria 25.02.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/302/2014",
+ "titulo": "Atropellamiento de motocicleta en paso a nivel automático km 65+637, línea Cremona – Mantova (tramo Bozzolo–Marcaria)",
+ "fecha_suceso": "2014-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "65+637",
+  "linea": "Cremona – Mantova, tramo Bozzolo–Marcaria",
+  "texto": "Paso a nivel automático (PLA) km 65+637, Carretera Tezzoglio"
+ },
+ "entidades": [
+  "Trenord",
+  "RFI"
+ ],
+ "resumen": "El 25 de febrero de 2014, a las 16:00 h aproximadamente, el tren regional 2655 (Milán Central – Mantua), operado por Trenord, atropelló a una motocicleta con dos ocupantes que invadió indebidamente la vía férrea en el paso a nivel automático km 65+637 de la línea Cremona – Mantova. El conductor de la motocicleta circulaba por el carril opuesto y trató de realizar una maniobra de zigzag entre las semibarreras, que estaban correctamente cerradas con señales luminosas y acústicas activas. Ambos ocupantes de la motocicleta fallecieron en el acto. La motocicleta quedó destruida y se produjeron daños menores al material rodante y a la infraestructura.",
+ "causa_directa": "La indebida ocupación del tramo ferroviario a la altura del PLA km 65+637 por parte de la motocicleta, consecuencia del intento del conductor de cruzar el paso a nivel realizando una maniobra de zigzag entre las semibarreras regularmente cerradas, en violación del Código de la Carretera italiano (D.Lgs 285/1992, art. 147 apartados 1 y 3 y art. 148 apartado 11).",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Gestor de Infraestructura (GI): evaluar la conveniencia de sustituir el paso a nivel con semibarreras por uno con barreras completas (p. ej., dobles barreras), dado el intenso tráfico de vehículos pesados y ligeros y los menores índices de accidentalidad de este tipo.",
+  "Al Gestor de Infraestructura (GI): evaluar la conveniencia de adoptar sistemas para la detección automática de infracciones en el paso a nivel (y los correspondientes carteles de aviso), dado que las señales de protección actuales resultaron insuficientes."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-02-25",
+ "titulo_erail": "Level crossing accident, 25/02/2014, LC km 65+637 line Cremona - Mantova (Italy)",
+ "ubicacion_erail": "LC km 65+637 line Cremona - Mantova",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

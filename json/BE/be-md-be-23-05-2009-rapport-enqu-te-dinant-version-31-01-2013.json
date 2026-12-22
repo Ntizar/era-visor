@@ -1,0 +1,46 @@
+{
+ "id": "be-md-be-23-05-2009-rapport-enqu-te-dinant-version-31-01-2013",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2009/BE 23.05.2009 RAPPORT_enquête_Dinant_version_31_01_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente de embarque de un viajero ocurrido el 23 de mayo de 2009 en la estación de Dinant",
+ "fecha_suceso": "2009-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Dinant",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Dinant, vía 3, tren IC 6948 con destino a Houyet"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 23 de mayo de 2009, durante la salida del tren IC 6948 con destino a Houyet en la estación de Dinant, un viajero y el acompañante de tren cayeron gravemente heridos entre el tren y el andén mientras el convoy iniciaba la marcha. El escenario más probable es que el viajero intentó sacar a su hija por la última puerta que permanecía abierta a pesar de la prohibición verbal del acompañante, mientras el tren arrancaba. La investigación revela que el procedimiento actual para la comunicación de «Operaciones Finalizadas» genera una zona gris entre el cierre de puertas y la puesta en marcha, fuente de numerosos incidentes entre acompañantes y viajeros.",
+ "causa_directa": "Pérdida de equilibrio durante la puesta en marcha del tren: el viajero habría intentado sacar a su hija por la última puerta que permanecía abierta a pesar de la prohibición verbal del acompañante, mientras el tren iniciaba la marcha.",
+ "causas_sistemicas": "El procedimiento vigente para la transmisión de la información «Operaciones Finalizada» por parte del acompañante crea una zona gris entre el cierre de puertas y la partida del tren. La última puerta permanece abierta para el acceso del acompañante, lo que invita a los viajeros retrasados a precipitarse hacia el tren ignorando las prohibiciones verbales. El conductor, al no notar nada anormal, parte sin asegurarse de la presencia del acompañante a bordo, incumpliendo las exigencias del RSEIF 4.1 del gestor de infraestructura.",
+ "recomendaciones": [
+  "Que la empresa ferroviaria proponga medidas para garantizar la presencia a bordo del tren del acompañante antes de la partida (destinatario: empresa ferroviaria)",
+  "Que el conductor se asegure de la presencia del acompañante a bordo conforme al RSEIF 4.1 (destinatario: conductor/empresa ferroviaria)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2611436,
+ "lng": 4.9077552,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dinant",
+ "estacion": "Dinant"
+}

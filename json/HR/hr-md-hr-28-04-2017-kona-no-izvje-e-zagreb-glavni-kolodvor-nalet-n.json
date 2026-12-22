@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-hr-28-04-2017-kona-no-izvje-e-zagreb-glavni-kolodvor-nalet-n",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2017/HR 28.04.2017 KonaÄ_no izvjeÅ¡Ä‡e Zagreb Glavni_kolodvor nalet na prsobran web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/17-02/32",
+ "titulo": "Choque de un tren contra el tope de vía en la estación de Zagreb Glavni (Croacia)",
+ "fecha_suceso": "2017-04-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Zagreb Glavni",
+  "provincia": null,
+  "pk": null,
+  "linea": "M202",
+  "texto": "Vía VD-1, cruzando el desvío 202, dirección oeste, tras cambio de cabina de control"
+ },
+ "entidades": [
+  "HŽ PP d.o.o.",
+  "Tehnički servisi željezničkih vozila d.o.o."
+ ],
+ "resumen": "El 8 de abril de 2017, un conjunto motor eléctrico (EMG) serie 6111-015 circulaba en la línea M202 en la estación de Zagreb Glavni. Tras iniciar la marcha desde la zona de REMIZA II hacia la vía Velika Botanika, el maquinista detuvo el tren, cambió de cabina y arrancó hacia la vía VD-1. Al aproximarse al tope de vía, activó el frenado, pero se produjo el impacto contra el tope. El EMG quedó declarado como pérdida total y hubo daños importantes en el tope de vía. No hubo heridos ni viajeros a bordo.",
+ "causa_directa": "La causa directa no pudo determinarse con certeza. Las condiciones meteorológicas adversas (abundantes precipitaciones) pudieron contribuir al accidente.",
+ "causas_sistemicas": "No se realizaron los procesos de inspección KP2 conforme a las condiciones definidas por el propietario del vehículo. Determinados parámetros del equipo de frenado se desviaban de los valores prescritos. El dispositivo analógico de registro no permitía verificar si los frenos estaban activados en el momento crítico.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-04-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8044464,
+ "lng": 15.9788333,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zagreb Glavni kolodvor",
+ "estacion": "Zagreb Glavni kolodvor"
+}

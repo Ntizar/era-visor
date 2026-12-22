@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-10008-kona-no-izvje-e-iskliznu-e-bregi-13-01-2021",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2021/HR-10008 - Konačno izvješće iskliznuće Bregi 13.01.2021._.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/21-02/02",
+ "titulo": "Descarrilamiento de vagones de mercancías durante maniobras en la estación de Bregi, Croacia, el 13.01.2021",
+ "fecha_suceso": "2021-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bregi",
+  "provincia": null,
+  "pk": "200+290",
+  "linea": "R202",
+  "texto": "Estación de Bregi, vía R202, desvío n.º 6, tramo con curva en «S», PK 200+290"
+ },
+ "entidades": [
+  "HŽ Transport – RU (RU)",
+  "Hrvatske željeznice – IM (IM)"
+ ],
+ "resumen": "El 13 de enero de 2021 a las 10:30 h, durante una maniobra de un grupo de 28 vagones con la locomotora 92812016081-9 desde la vía 4 a la vía 3 en la estación de Bregi, se produjo el descarrilamiento y vuelco de cinco vagones de mercancías. Los vagones 33879339564-5, 33879333902-3 y 33879334741-4 volcaron, y los vagones 33879334641-6 y 33879334625-9 descarrilaron parcialmente. No hubo víctimas mortales ni heridos, pero se produjeron daños materiales considerables en los vagones y en la infraestructura.",
+ "causa_directa": "El mal estado de la vía en el desvío n.º 6, con durmientes de madera deterioradas y podridas que no podían soportar la carga por eje para la cual fueron proyectadas. Las fuerzas laterales generadas por la circulación provocaron el ensanchamiento del riel izquierdo y su rotura en la soldadura AT, causando el descarrilamiento.",
+ "causas_sistemicas": "Envejecimiento general de las traviesas de madera y deficiente mantenimiento de la vía en el tramo con curva en «S» del desvío n.º 6. La composición de maniobras superó en 90 m el límite permitido de maniobras, aunque esta irregularidad no fue causal del accidente.",
+ "recomendaciones": [
+  "AIN/06-SR-09/2021: El Gestor de la Infraestructura debería desarrollar procedimientos/métodos adicionales para la evaluación de riesgos en tramos de vía donde se han instalado durmientes de madera, teniendo en cuenta su antigüedad, y determinar las medidas necesarias para mantener el riesgo bajo control."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1267317,
+ "lng": 16.8918635,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bregi",
+ "estacion": "Bregi"
+}

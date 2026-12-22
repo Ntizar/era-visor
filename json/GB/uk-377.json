@@ -1,0 +1,50 @@
+{
+ "id": "uk-377",
+ "pais": "GB",
+ "erail_id": "UK-377",
+ "md_es": "md-es/UK/2007/071024_R382007_Snow_Hill_29012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "38/2007",
+ "titulo": "Descarrilamiento del bogie central de un tranvía en el S&C de aproximación a Birmingham Snow Hill, Midland Metro",
+ "fecha_suceso": "2007-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Birmingham Snow Hill",
+  "provincia": "West Midlands",
+  "pk": null,
+  "linea": "Midland Metro (Wolverhampton–Birmingham)",
+  "texto": "Desvío y cruzamiento (S&C) en la aproximación al terminal de Birmingham Snow Hill, donde la vía única se convierte en vía doble"
+ },
+ "entidades": [
+  "Travel Midland Metro (TMM)",
+  "Carillion Rail",
+  "Centro",
+  "SkyBlue"
+ ],
+ "resumen": "El 29 de enero de 2007, el bogie central del tranvía 06 descarriló en el desvío y cruzamiento (S&C) en la aproximación al terminal de Birmingham Snow Hill mientras realizaba el servicio Wolverhampton–Birmingham. El S&C había sido reparado por soldadura en noches consecutivas (22-24 de enero), pero el carril de aguja izquierdo no se restauró a su geometría de diseño tras la soldadura. La aguja no fue sometida a una inspección post-reparación adecuada antes de restituir la vía a la explotación.",
+ "causa_directa": "La interacción entre la rueda y la punta de la aguja provocó que la rueda subiera a la parte superior del carril de aguja.",
+ "causas_sistemicas": "Ni el personal de TMM ni el de Carillion tenían la competencia suficiente para inspeccionar y mantener adecuadamente las agujas y crucetas (S&C). Los estándares y procedimientos de TMM no eran lo suficientemente prescriptivos en cuanto a inspección, mantenimiento y reparación de S&C. Además, no se definieron alcances de trabajo ni estándares contractuales claros para la reparación.",
+ "recomendaciones": [
+  "Recomendación 1: TMM debería contratar o proporcionar desde otro lugar personal competente para especificar y aprobar la inspección, el mantenimiento y la reparación de agujas y crucetas.",
+  "Recomendación 2: TMM debería desarrollar o adoptar e implementar estándares y procedimientos para una inspección, un mantenimiento y una reparación eficaces de agujas y crucetas.",
+  "Recomendación 3: Carillion debería verificar mediante auditoría que el trabajo en agujas y crucetas que su Doncaster Welding Depot realiza en otros lugares sea llevado a cabo por personal competente.",
+  "Recomendación 4: TMM debería verificar, mediante seguimiento y auditoría, que la inspección, el mantenimiento y la reparación de agujas y crucetas sean realizados por ellos o en su nombre a un estándar que garantice la operación segura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-01-29",
+ "titulo_erail": "Train derailment, 29/01/2007, Birmingham Snow Hill Station (United Kingdom)",
+ "ubicacion_erail": "Birmingham Snow Hill Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4837984,
+ "lng": -1.8996588,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Birmingham Snow Hill",
+ "estacion": "Birmingham Snow Hill"
+}

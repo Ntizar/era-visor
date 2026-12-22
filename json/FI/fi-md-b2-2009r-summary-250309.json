@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-b2-2009r-summary-250309",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B2-2009R-Summary-250309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal en paso a nivel de Hyvämäki en Nurmijärvi, Finlandia, entre furgoneta y tren de mercancías",
+ "fecha_suceso": "2009-03-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nurmijärvi",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Hyvämäki, Nurmijärvi"
+ },
+ "entidades": [
+  "VR Group"
+ ],
+ "resumen": "El 25 de marzo de 2009 se produjo un accidente mortal en el paso a nivel de Hyvämäki, en Nurmijärvi (Finlandia), que implicó a una furgoneta y un tren de mercancías. El conductor de la furgoneta falleció, mientras que el maquinista, el jefe de maniobras y dos maniobristas salieron ilesos. La furgoneta quedó destrozada más allá de toda reparación y el tren sufrió daños menores. La causa directa fue que el conductor de la furgoneta avanzó sobre el paso a nivel sin detenerse en la señal de STOP.",
+ "causa_directa": "El conductor de la furgoneta avanzó sobre el paso a nivel sin detenerse en la señal de STOP. Es probable que no llegara a advertir el tren de mercancías que se aproximaba por la derecha, posiblemente debido a la falta de visibilidad, la distracción del conductor y el sol que le daba en la cara.",
+ "causas_sistemicas": "El tabique intermedio entre la cabina y el espacio de carga de la furgoneta, junto con la ausencia de ventanas en el espacio de carga, dificultaban la visibilidad lateral. El sol cegaba al conductor. Las plataformas de espera del paso a nivel estaban deterioradas y los enlaces viarios próximos no estaban suficientemente alejados del paso a nivel.",
+ "recomendaciones": [
+  "Renovar las plataformas de espera del paso a nivel de Hyvämäki.",
+  "Trasladar los enlaces viarios próximos a una distancia suficiente del paso a nivel.",
+  "Equipar el paso a nivel con una instalación de aviso con barreras semiautomáticas.",
+  "Reiteración de la recomendación S143: equipar los pasos a nivel con paneles de señalización claramente visibles en ambas direcciones que muestren el nombre del paso a nivel, su ubicación en coordenadas y el punto kilométrico correspondiente.",
+  "Elaborar una lista de pasos a nivel con sus ubicaciones dentro de los sectores de línea y ponerla a disposición de conductores de tren, reguladores de tráfico y centro de respuesta a emergencias.",
+  "La Administración del Centro de Respuesta a Emergencias debería garantizar que la información de ubicación se introduzca de forma uniforme en todos los centros de respuesta a emergencias.",
+  "Declaración de la Administración del Centro de Respuesta a Emergencias: VR Group debería equipar todos los trenes con dispositivos GPS para transmitir coordenadas precisas de cualquier accidente al centro de respuesta correspondiente.",
+  "Garantizar una conexión telefónica móvil directa desde los lugares de los accidentes al centro de emergencias correspondiente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

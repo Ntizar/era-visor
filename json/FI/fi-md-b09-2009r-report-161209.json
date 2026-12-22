@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b09-2009r-report-161209",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B09-2009R-Report_161209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B9/2009R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Lemettilä, Laukaa, Finlandia",
+ "fecha_suceso": "2009-12-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Laukaa",
+  "pk": null,
+  "linea": "Jyväskylä–Äänekoski",
+  "texto": "Paso a nivel sin vigilancia de Lemettilä, Lemettilänmäentie, Laukaa"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 16 de diciembre de 2009 a las 13:26, una furgoneta Volkswagen Transporter (modelo 1998) con dos ocupantes entró en el paso a nivel sin vigilancia de Lemettilä, en Laukaa, por delante de un tren de mercancías (número 3365, locomotora Dv12 y 23 vagones) que realizaba el trayecto desde Jyväskylä hasta Äänekoski. El conductor y el pasajero de la furgoneta fallecieron inmediatamente a causa de las heridas sufridas en la colisión. Los daños al material rodante ascendieron a 1 300 €. La investigación determinó que el conductor no detuvo el vehículo ni detectó el tren que se aproximaba por la derecha.",
+ "causa_directa": "El conductor de la furgoneta entró en el paso a nivel sin detenerse, probablemente porque no detectó el tren que se aproximaba por la derecha. La observación se vio dificultada por la proximidad de una carretera al cruce, la caída del perfil de la carretera, deficiencias en la visibilidad y el deslumbramiento del sol proveniente de la dirección de llegada del tren.",
+ "causas_sistemicas": "El paso a nivel aparenta ser inofensivo al aproximarse, pero era excepcionalmente exigente debido a la proximidad de una carretera al cruce, la caída del perfil de la carretera antes del paso a nivel, las deficiencias en la visibilidad y el deslumbramiento solar en la dirección del tren.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel sin vigilancia de Lemettilä.",
+  "Si no se elimina el paso a nivel, equiparlo con una instalación de barreras semiautomáticas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

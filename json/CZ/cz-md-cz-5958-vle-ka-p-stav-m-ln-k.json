@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-cz-5958-vle-ka-p-stav-m-ln-k",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2019/CZ-5958 Vlečka - přístav Mělník.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1405/2019/DI",
+ "titulo": "Colisión tras circulación no asegurada de maniobra, descarrilamiento de 4 vehículos e incendio en apartadero Vlečka – přístav Mělník",
+ "fecha_suceso": "2019-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Vlečka – přístav Mělník",
+  "provincia": null,
+  "pk": "0,793",
+  "linea": null,
+  "texto": "Apartadero Vlečka – přístav Mělník, desvío n.º 402 en pk 0,761; lugar de colisión en corazón del desvío n.º 403 en pk 0,793; lugar del descarrilamiento en pk 0,795"
+ },
+ "entidades": [
+  "České přístavy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 13 de abril de 2019 a las 5:37 h, una maniobra de maniobras remolcada por ČD Cargo circuló sin la debida seguridad a través del desvío n.º 402 del apartadero Vlečka – přístav Mělník, gestionado por České přístavy. La maniobra colisionó con vehículos ferroviarios estacionados en la vía de apartadero n.º 404, descarrilando 4 vehículos ferroviarios y provocando el incendio de un vehículo de tracción. El suceso fue clasificado como accidente grave, con 1 herido y daños totales de 19 380 241 Kč.",
+ "causa_directa": "Ruta de maniobras establecida incorrectamente.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos por no comprobar que la ruta de maniobras estaba correctamente establecida por parte del jefe de maniobras; incumplimiento de los procedimientos tecnológicos para la conducción del vehículo ferroviario de tracción por parte del maquinista. Factores contribuyentes: incumplimiento de la circulación según las condiciones de visibilidad por no adaptar la velocidad de la maniobra, y no seguimiento de las señales ni actuación sobre la base de los hechos constatados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-04-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

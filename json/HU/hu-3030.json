@@ -1,0 +1,38 @@
+{
+ "id": "hu-3030",
+ "pais": "HU",
+ "erail_id": "HU-3030",
+ "md_es": "md-es/HU/2013/HU 04.08.2013 2013_0621_5_Vagohid.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-621-5",
+ "titulo": "Descarrilamiento de tren regional de pasajeros en Budapest, Közvágóhíd por rotura de tornillos de tapa de muelle del bogie",
+ "fecha_suceso": "2013-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Közközvágóhíd",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Ráckeve–Vágóhíd",
+  "texto": "Paso a nivel empedrado con adoquines, a 45 m tras abandonar el sector de agujas de la estación terminal Vágóhíd, sentido Ráckeve"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 4 de agosto de 2013, un tren regional de pasajeros con destino a Ráckeve descarriló al salir de la estación Közvágóhíd de Budapest, tras abandonar el sector de agujas y en un paso a nivel empedrado. El descarrilamiento fue causado por el desprendimiento de una tapa de muelle del bogie del automotor 951, provocado por la rotura sucesiva de los tres tornillos de fijación por fatiga del material. No se produjeron lesiones personales, pero quedó destruido el bastidor motor del vehículo y se dañó la infraestructura (semáforo, barandilla, vía y pavimento). La avería no pudo ser detectada durante las inspecciones periódicas habituales.",
+ "causa_directa": "La rotura por fatiga de los tornillos de fijación de una tapa de muelle del bogie, no detectada durante las inspecciones. La tapa quedó colgando sujeta solo por un tornillo hasta que se enganchó en un adoquín junto a la vía, elevando el bogie y provocando el descarrilamiento.",
+ "causas_sistemicas": "El sistema de mantenimiento preventivo no contemplaba la sustitución programada de los tornillos sometidos a fatiga transcurrido cierto tiempo (tenían entre 30 y 37 años de servicio). La construcción del sistema de fijación dificultaba la detección visual de la rotura de los tornillos, y tras la rotura del primer tornillo se aceleraba significativamente la destrucción de los restantes. El registrador de datos del vehículo no funcionaba.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El titular de la explotación (BKV Zrt.) adoptó medidas correctivas durante la investigación: sustitución de todos los tornillos de función similar en toda la flota, modificación de la tecnología de inspección (golpeo, mayor frecuencia), y planificación de reconstrucción de pasos a nivel empedrados. Por ello no se emitió recomendación de seguridad formal.",
+ "fecha": "2013-08-04",
+ "titulo_erail": "Train derailment, 8/4/2013, Budapest, Ken utca stop (Hungary)",
+ "ubicacion_erail": "Budapest, Ken utca stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

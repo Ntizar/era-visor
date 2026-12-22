@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-211207-290408-ciaf-1",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-211207-290408-CIAF[1].md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "063/2007",
+ "titulo": "Arrollamiento de una persona al cruzar las vías en la estación de Salou (Tarragona)",
+ "fecha_suceso": "2007-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Salou",
+  "provincia": "Tarragona",
+  "pk": "263,600",
+  "linea": "600 Valencia-San Vicente Calders",
+  "texto": "Estación de Salou, vía 1, a la altura de un paso entarimado, por el lado izquierdo en sentido de la marcha del tren"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 21 de diciembre de 2007 a las 07:32, el tren Regional Express nº 18059, operado por Renfe Operadora con una U/T 470035, al entrar por la vía 1 de la estación de Salou golpeó a un varón de 65 años que cruzaba las vías por un paso vicioso practicado en el vallado. La víctima falleció durante su traslado en ambulancia. El maquinista circulaba a 37 km/h, velocidad inferior a la permitida, y superó los controles de alcoholemia y drogas con resultado negativo.",
+ "causa_directa": "Imprudencia de la víctima al cruzar indebidamente las vías sin percatarse de la llegada del tren, ignorando las señales de aviso existentes en el andén.",
+ "causas_sistemicas": "Existencia de un paso vicioso practicado en el vallado de la estación que facilitaba el acceso indebido al recinto ferroviario. Condiciones atmosféricas adversas (noche, fuerte lluvia y viento) que disminuyeron la visibilidad.",
+ "recomendaciones": [
+  "Mantenimiento del vallado de la estación de Salou (destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

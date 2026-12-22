@@ -1,0 +1,43 @@
+{
+ "id": "fr-5704",
+ "pais": "FR",
+ "erail_id": "FR-5704",
+ "md_es": "md-es/FR/2018/FR 22.02.2018 BEATT_2018-03 - Ecommoy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2018-03",
+ "titulo": "Atropello de un peatón por un tren en un paso a nivel con plataforma (TVP) en la estación de Écommoy (Sarthe)",
+ "fecha_suceso": "2018-02-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Écommoy",
+  "provincia": "Sarthe",
+  "pk": null,
+  "linea": "Tours–Le Mans",
+  "texto": "Paso a nivel con plataforma (TVP) en la estación de Écommoy"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "BEA-TT"
+ ],
+ "resumen": "El 22 de febrero de 2018, un peatón fue atropelado mortalmente por un tren en un paso a nivel con plataforma (TVP) equipado con señalización luminosa (pictogramas) en la estación de Écommoy, línea Tours–Le Mans. La víctima, tras descender de un TER, cruzó las vías por la TVP mientras se aproximaba un tren cruzante. La investigación analizó el comportamiento del público en los cruces, la eficacia de la señalización luminosa, la posición de parada de los trenes y el enmascaramiento sonoro del tren entrante.",
+ "causa_directa": "Un peatón cruzó las vías por la TVP con los pictogramas encendidos, siendo atropellado por un tren cruzante que llegaba al mismo tiempo.",
+ "causas_sistemicas": "La ineficacia demostrada de los pictogramas luminosos para modificar los comportamientos del público; la discrepancia entre el comportamiento esperado y el real de los peatones; la posición de parada de los trenes que genera enmascaramiento sonoro del tren cruzante; la visibilidad insuficiente de la señalética de seguridad; la falta de sensibilización adecuada del público sobre los riesgos ferroviarios en la estación.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-22",
+ "titulo_erail": "Accident to persons caused by RS in motion, 22-02-18, Ecommoy (France)",
+ "ubicacion_erail": "Ecommoy",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8244661,
+ "lng": 0.2689994,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Écommoy",
+ "estacion": "Écommoy"
+}

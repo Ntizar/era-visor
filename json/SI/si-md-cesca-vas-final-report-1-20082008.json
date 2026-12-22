@@ -1,0 +1,41 @@
+{
+ "id": "si-md-cesca-vas-final-report-1-20082008",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2008/Cesca_vas_Final_report_1_20082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "010-138/2008/402",
+ "titulo": "Colisión entre tren de mercancías y vehículo pesado en el paso a nivel de Cešca Vas pri Novem Mestu, 20/08/2008",
+ "fecha_suceso": "2008-08-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "4,236",
+  "linea": "Novo Mesto – Straža",
+  "texto": "Paso a nivel organizado sin protección (sin barreras ni semibarreras) de la carretera local Straška Cesta – Cešca Vas – Zalog – Vavta Vas – Resa, señalizado con Cruz de San Andrés, zona urbanizada de Cešca Vas"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "Ayuntamiento de Novo Mesto"
+ ],
+ "resumen": "Un tren de mercancías n.º 56367 que circulaba desde Straža hacia Novo Mesto colisionó a las 15:02 con un vehículo pesado por carretera en el paso a nivel de Cešca Vas. El conductor del vehículo pesado no redujo la velocidad y entró en el paso a nivel justo delante del tren, a pesar de que el maquinista activó el freno de alta velocidad e hizo sonar el silbato. El conductor del vehículo falleció y otro ocupante resultó herido grave. La investigación determinó como causa directa la falta de concentración del conductor del vehículo pesado y como causa indirecta la insuficiente señalización y visibilidad del paso a nivel debido a la vegetación y a caravanas estacionadas.",
+ "causa_directa": "Falta de concentración por parte del conductor del vehículo pesado de mercancías, quien se dirigió hacia el paso a nivel sin reducir la velocidad y no observó que el tren tiene prioridad sobre los vehículos por carretera.",
+ "causas_sistemicas": "Insuficiente señalización del paso a nivel: la señal de Cruz de San Andrés solo es visible a 58,92 m antes del cruce para conductores que vienen desde la dirección de Novo Mesto, obstruida por vegetación (árboles con follaje completo) y por caravanas estacionadas en una zona privada junto a la carretera. La línea ferroviaria apenas es perceptible debido a la densa vegetación a lo largo de toda la ruta hasta el paso a nivel.",
+ "recomendaciones": [
+  "Señalización adicional del paso a nivel mediante señales de tráfico I-37 (aproximación al paso a nivel sin barreras ni semibarreras) a distancias de 240, 160 y 80 metros, en beneficio de los usuarios de la vía pública.",
+  "Reducir la velocidad máxima permitida para los vehículos de carretera en la dirección Bršljin–Zalog de 50 km/h a un máximo de 30 km/h a distancia adecuada antes del paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

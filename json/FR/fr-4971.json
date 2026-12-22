@@ -1,0 +1,46 @@
+{
+ "id": "fr-4971",
+ "pais": "FR",
+ "erail_id": "FR-4971",
+ "md_es": "md-es/FR/2015/FR 01.12.2015 laroche-.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2015-017",
+ "titulo": "Descarrilamiento de un TER a consecuencia de un choque de aguja en la estación de Laroche-Migennes (Yonne)",
+ "fecha_suceso": "2015-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Laroche-Migennes",
+  "provincia": "Yonne",
+  "pk": null,
+  "linea": "Dijon–Villeneuve-Saint-Georges",
+  "texto": "Aguja Tb de la vía A, punto R de la estación de Laroche-Migennes"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "BEA-TT"
+ ],
+ "resumen": "El 1 de diciembre de 2015 a las 8h02, el TER n.º 891 350 que circulaba entre Dijon y Villeneuve-Saint-Georges descarriló a 22 km/h en la aguja Tb de la vía A de la estación de Laroche-Migennes. La causa fue que un vehículo de mantenimiento había utilizado dicha aguja hacia las 4h00 sin restablecerla en su posición correcta ni devolver la llave de seguridad. Un responsable de guardia intervino con una llave de emergencia para devolver la autorización sin verificar la posición de la aguja. Un primer tren cruzó la aguja mal posicionada a las 6h30, dañándola, y el TER posterior descarriló al pasar por la punta. No hubo heridos.",
+ "causa_directa": "El paso por la parte trasera de un tren anterior sobre la aguja Tb, que resultó dañada al forzar la apertura de la hoja de aguja, provocó el descarrilamiento del TER n.º 891 350.",
+ "causas_sistemicas": "El formalismo previsto para el uso de una llave de rescate no permite al agente de circulación saber con precisión qué aparatos se están maniobrando y qué maniobras se realizan, máxime cuando la instalación incluye aparatos de vía no controlados a distancia. La intervención de múltiples intervinientes ajenos al emplazamiento en procedimientos de seguridad y la falta de formalismo en la ejecución de los procedimientos contribuyeron al suceso.",
+ "recomendaciones": [
+  "R1 (SNCF Réseau): Precisar los procedimientos de uso de las instalaciones de seguridad del Punto R y en particular en caso de empleo de la llave de rescate.",
+  "R2 (SNCF Réseau): Precisar las funciones y misiones de los responsables operativos permanentes de nivel regional y nacional, en particular en materia de seguridad, para no interferir en las misiones incumbentes a los operadores locales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-12-01",
+ "titulo_erail": "Train derailment, 01-12-15, Laroche-Migennes (France)",
+ "ubicacion_erail": "Laroche-Migennes",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9610304,
+ "lng": 3.5130434,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Laroche - Migennes",
+ "estacion": "Laroche - Migennes"
+}

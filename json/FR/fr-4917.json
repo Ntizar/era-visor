@@ -1,0 +1,52 @@
+{
+ "id": "fr-4917",
+ "pais": "FR",
+ "erail_id": "FR-4917",
+ "md_es": "md-es/FR/2015/FR 20.10.2015 Rapport_Serqueux_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2015-013",
+ "titulo": "Deriva del TER n.º 848973 entre Formerie (60), Serqueux (76) y Sommery (76) tras colisión contra dos bovinos",
+ "fecha_suceso": "2015-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Formerie",
+  "provincia": null,
+  "pk": null,
+  "linea": "Amiens-Rouen",
+  "texto": "Poco después de la estación de Formerie, en dirección a Serqueux; el tren derivó unos 20 km hasta frenar en la rampa en dirección a Sommery"
+ },
+ "entidades": [
+  "SNCF Mobilités",
+  "SNCF Réseau",
+  "EPSF",
+  "BEA-TT"
+ ],
+ "resumen": "El 20 de octubre de 2015 a las 7h35, el TER n.º 848973 que circulaba entre Abancourt y Rouen embistió a plena velocidad dos bovinos escapados poco después de la estación de Formerie. Tras el choque, el tren perdió todas sus capacidades de frenado neumático y electromagnético y derivó a unos 100 km/h durante cerca de 20 km, atravesando la estación de Serqueux a 80 km/h, hasta detenerse en la rampa hacia Sommery a las 7h49. El suceso no causó víctimas y los daños materiales fueron limitados.",
+ "causa_directa": "La pérdida de todas las capacidades de frenado neumático y electromagnético tras la colisión contra dos bovinos, causada por la sensibilidad del sistema de purga y su protección insuficiente, el posicionamiento inadecuado del choque-obstáculos y la vulnerabilidad de ciertas funciones de seguridad en caso de cortocircuito en el acoplador de enganche.",
+ "causas_sistemicas": "Debilidades en la explotación de la retroalimentación de experiencias (caso Sallanches 2009), falta de información al fabricante sobre modificaciones decididas, normas de gálibo del material rodante con holguras excesivas que reducen la eficacia del choque-obstáculos, y ausencia de análisis prospectivos de riesgos compartidos en el sector.",
+ "recomendaciones": [
+  "R1 – Dirigida a SNCF Mobilités: Poner en marcha efectivamente sobre la totalidad del parque concernido las modificaciones de las válvulas de purga y de su protección antes de finales de diciembre de 2017 y las modificaciones del circuito eléctrico 72 V antes de finales de septiembre de 2019.",
+  "R2 – Dirigida a la EPSF: Asociando al sector ferroviario, explicitar la manera de calcular y explotar el gálibo de construcción del material rodante para optimizar el posicionamiento del choque-obstáculos, y formular prescripciones para la identificación, protección y posicionamiento en altura de los órganos sensibles bajo caja respecto al choque-obstáculos.",
+  "Invitación a SNCF Réseau: Extraer las enseñanzas de la debilidad de la retroalimentación de experiencias de Sallanches, recordando a los delegados territoriales del departamento Vigilancia-Seguridad la necesidad de poner mejor de manifiesto la criticidad de ciertos eventos.",
+  "Invitación a la EPSF: Tener en cuenta el ejemplo de los sucesos de Sallanches y Serqueux e integrarlo en sus reflexiones sobre la retroalimentación de experiencias colectiva del sector ferroviario francés.",
+  "Invitación a la EPSF: Llevar a cabo una reflexión sobre la pertinencia de las reglas de cálculo del gálibo de los choques-obstáculos y las reglas que rigen sus características geométricas.",
+  "Invitación a la EPSF y a la FIF: Interrogarse sobre el interés de compartir listas de eventos temidos genéricos a nivel del sector ferroviario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-20",
+ "titulo_erail": "Trains collision with an obstacle, 20-10-15, Serqueux (France)",
+ "ubicacion_erail": "Serqueux",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6542178,
+ "lng": 1.7229081,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Formerie",
+ "estacion": "Formerie"
+}

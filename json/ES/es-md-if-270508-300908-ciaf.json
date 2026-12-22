@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-270508-300908-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-270508-300908-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0018/2008",
+ "titulo": "Arrollamiento de retroexcavadora por tren MD 18765 en paso a nivel entre Santa Cruz de la Zarza y Ocaña (Toledo)",
+ "fecha_suceso": "2008-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Toledo",
+  "pk": "36,950",
+  "linea": "310 Madrid-Valencia",
+  "texto": "P.K. 36,950, paso a nivel tipo B, entre las estaciones de Santa Cruz de la Zarza y Ocaña, trayecto Ocaña - Santa Cruz de la Zarza"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 27 de mayo de 2008 a las 18:00 h, el tren de Media Distancia 18765 de Renfe Operadora, compuesto por automotor 592-215, arrolló a una retroexcavadora que invadió el paso a nivel tipo B situado en el P.K. 36,950 de la línea 310 Madrid-Valencia. El conductor de la excavadora falleció y dos pasajeros resultaron heridos leves. La vía quedó interceptada durante 5 horas y 20 minutos.",
+ "causa_directa": "El conductor de la excavadora hizo caso omiso de las señales que avisaban de la prohibición de cruzar el paso a nivel, invadiendo la vía en el momento en que circulaba el tren de media distancia 18765.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Fomento de campañas de educación que incidan en el respeto a las señales de los pasos a nivel"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

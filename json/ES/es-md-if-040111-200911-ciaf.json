@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-040111-200911-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-040111-200911-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0007/2011",
+ "titulo": "Descarrilamiento del tren de viajeros 621 en el cambiador de ancho de Zaragoza Delicias por fallo en tornillería del mecanismo de cambio de ancho",
+ "fecha_suceso": "2011-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zaragoza Delicias",
+  "provincia": "Zaragoza",
+  "pk": "305+740",
+  "linea": "060 Cambiador de Zaragoza Delicias - Bifurcación Cambiador de Zaragoza Delicias",
+  "texto": "Cambiador de ancho de Zaragoza Delicias, PK 305+740, tramo Ricla-La Almunia Cambiador-Ag. Km 308+6"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "CAF"
+ ],
+ "resumen": "El 4 de enero de 2011 a las 19:20 h, el tren de viajeros de larga distancia 621 (material CAF serie 120.050 de Renfe Operadora, origen Vigo, destino Barcelona Sants) descarrila al pasar por el cambiador de ancho de Zaragoza Delicias. La rueda derecha del segundo eje del primer bogie no efectúa el cambio de ancho convencional a UIC debido a la pérdida de un tornillo y el aflojamiento del otro en el soporte de la palanca del cerrojo que libera el mecanismo de bloqueo. La rueda queda en ancho convencional, remonta el carril de guiado y circula descarrilada unos 25 metros hasta la detención del tren.",
+ "causa_directa": "Fallo en los dispositivos de cambio de ancho de la rueda descarrilada, perteneciente al segundo eje del primer bogie en el sentido de la marcha, debido a defectos en la tornillería de anclaje del soporte de la palanca del cerrojo que libera el mecanismo de bloqueo del cambio de ancho.",
+ "causas_sistemicas": "El plan de mantenimiento no contemplaba la comprobación del par de apriete de los tornillos de fijación del soporte palanca del dispositivo de seguridad en las revisiones ES (cada 4.500 km), solo en las V1 (cada 27.000 km). Existía una incidencia similar previa el 23 de diciembre de 2007.",
+ "recomendaciones": [
+  "07/11-1 (Renfe Operadora): Modificar el sistema de sujeción de los tornillos soporte del mecanismo de bloqueo del cambio de ancho de los ejes BRAVA añadiendo una «chapa tope» a las unidades de la flota S121 que aún no hayan sido modificadas.",
+  "07/11-2 (CAF): Estudiar, diseñar e implantar un sistema que asegure la sujeción de los tornillos soporte del mecanismo de bloqueo del cambio de ancho del eje BRAVA en los ejes de nueva fabricación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

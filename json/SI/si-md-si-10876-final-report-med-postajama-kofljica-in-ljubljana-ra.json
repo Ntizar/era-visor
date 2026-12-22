@@ -1,0 +1,47 @@
+{
+ "id": "si-md-si-10876-final-report-med-postajama-kofljica-in-ljubljana-ra",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2018/si-10876 - final report, med postajama škofljica in ljubljana rakovnik, 16. 8. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-25/2018/3",
+ "titulo": "Colisión del tren local de pasajeros n.º 3204 contra una peatona en paso a nivel ilegal entre Škofljica y Ljubljana Rakovnik",
+ "fecha_suceso": "2018-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Škofljica",
+  "provincia": null,
+  "pk": "142.819",
+  "linea": "n.º 80, d.m. Metlika – Ljubljana",
+  "texto": "Vía única no electrificada n.º 80, entre las estaciones de Škofljica y Ljubljana Rakovnik, pk 142.819, paso a nivel no regularizado y no señalizado (ilegal), sentido Novo mesto–Ljubljana"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura, d.o.o.",
+  "SŽ-Potniški promet, d.o.o.",
+  "SŽ-VIT, d.o.o."
+ ],
+ "resumen": "El 16 de agosto de 2018 a las 6:38, el tren local de pasajeros n.º 3204, que circulaba de Metlika a Ljubljana por la vía única n.º 80, colisionó contra una ciclista que cruzaba la vía por un sendero ilegal no regularizado ni señalizado en el pk 142.819, entre las estaciones de Škofljica y Ljubljana Rakovnik. La peatona-ciclista sufrió graves lesiones y fue trasladada al Centro Clínico de Liubliana. El maquinista percibió a la peatona aproximadamente 41 metros antes de la colisión y activó el freno rápido, pero la distancia de frenado fue de unos 140 m. La vía quedó abierta al tráfico a las 07:48.",
+ "causa_directa": "La infracción del apartado 1, artículo 31, de la Ley de Seguridad en el Transporte Ferroviario (Boletín Oficial RS n.º 30/2018) por parte de la peatona que cruzó la vía por un paso a nivel no regularizado y no señalizado (ilegal).",
+ "causas_sistemicas": "Los gestores de la infraestructura viaria y ferroviaria no instalaron barreras físicas que impidieran o dificultaran el cruce de la vía en ese punto, mostrando claramente que el cruce no está permitido. El sendero peatonal había sido utilizado durante un largo período por un número considerable de vecinos como atajo hacia la parada de autobús en Dolenjska cesta. La visibilidad para los peatones que cruzan en ese punto es especialmente peligrosa debido a la configuración de la línea (curva a tramo recto).",
+ "recomendaciones": [
+  "A los gestores de la infraestructura pública viaria (Ayuntamiento de Škofljica) y ferroviaria (SŽ-Infrastruktura, d.o.o.): eliminar el sendero peatonal y acondicionar el terraplén de grava y la subestructura de la vía de modo que el cruce resulte dificultado (profundizar el canal de drenaje de aguas pluviales).",
+  "A los gestores de la infraestructura pública viaria (Ayuntamiento de Škofljica) y ferroviaria (SŽ-Infrastruktura, d.o.o.): construcción de una barrera de contención vial entre la línea ferroviaria y la carretera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.9843722,
+ "lng": 14.5727108,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Škofljica",
+ "estacion": "Škofljica"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-hr-10-03-2017-kona-no-izvje-e-iskliznu-e-vagona-zve-aj-10-03",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2017/HR 10.03.2017 KonaÄ_no izvjeÅ¡Ä‡e iskliznuÄ‡e vagona ZveÄ_aj 10.03.2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/03-18-72",
+ "titulo": "Descarrilamiento de un vagón cisterna cerca de la estación de Zvečaj, Croacia, 10 de marzo de 2017",
+ "fecha_suceso": "2017-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zvečaj",
+  "provincia": null,
+  "pk": "496+935",
+  "linea": "M202 (Duga Resa–Zvečaj)",
+  "texto": "Línea M202, entre las estaciones de Duga Resa y Zvečaj, PK 496+935, en curva de transición con sobreelevación del riel izquierdo"
+ },
+ "entidades": [
+  "HŽV",
+  "INA d.d."
+ ],
+ "resumen": "El 10 de marzo de 2017 a las 23:58 h, el tren de mercancías n.º 46801, compuesto en Zagreb Žitnjak con destino Škrljevo, descarrilló cerca de la estación de Zvečaj en la línea M202. El decimocuarto vagón (cisterna) descarriló a 19 km/h durante la desaceleración, en una curva de transición. El vagón chocó con el borde del andén de la estación de Zvečaj y arrastró al decimoquinto vagón, recorriendo aproximadamente 1810 m hasta detenerse.",
+ "causa_directa": "Descarrilamiento del primer eje del segundo bogie giratorio del decimocuarto vagón debido al ascenso de la banda de rodadura de la rueda izquierda sobre el carril. No ha sido posible determinar la causa inmediata exacta del descarrilamiento.",
+ "causas_sistemicas": "Factores que pudieron contribuir: la desaceleración del tren mediante frenado (empuje local entre vagones), el estado de la superficie de la caja de pivote del bogie (corrosión superficial), y el estado de la vía (desplazamiento vertical local). Factor organizativo: el propietario del material rodante no tenía definidos los criterios de aceptabilidad del estado de la superficie de deslizamiento de la caja de pivote en la recepción tras revisión.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN declara que no tiene recomendaciones de seguridad relacionadas con este accidente. El propietario del material rodante ya complementó su documentación de mantenimiento con descripción más detallada de inspección y reparación de cajas de pivote.",
+ "fecha": "2017-03-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3957502,
+ "lng": 15.4309652,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zvečaj",
+ "estacion": "Zvečaj"
+}

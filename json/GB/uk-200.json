@@ -1,0 +1,50 @@
+{
+ "id": "uk-200",
+ "pais": "GB",
+ "erail_id": "UK-200",
+ "md_es": "md-es/UK/2006/070808_R272007_Purley_18082006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "27/2007",
+ "titulo": "Franqueo de señal en rojo (SPAD) y reinicio incorrecto del TPWS en la estación de Purley, Surrey",
+ "fecha_suceso": "2006-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Purley",
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": null,
+  "texto": "Señal T172, extremo norte del andén 4 de la estación de Purley, sentido hacia Londres. El tren fue detenido finalmente en la señal T160 de la estación de Purley Oaks."
+ },
+ "entidades": [
+  "Network Rail",
+  "English Welsh and Scottish Railways Ltd (EWS)",
+  "Southern Railway"
+ ],
+ "resumen": "El 18 de agosto de 2006, un tren de mercancías (6V66) de EWS que transportaba vagones vacíos desde el patio de Purley al patio de Acton franqueó la señal T172 en rojo en la estación de Purley tras una maniobra de empuje. El sistema TPWS intervino deteniendo el tren, pero el maquinista reinició el equipo sin comunicarse con el señalizador y continuó su viaje. Un tren de viajeros de Southern (2Y52) se alejaba simultáneamente por una vía conflictiva con señal verde (T174), lo que generó riesgo de colisión; el maquinista detuvo su tren a tiempo. El tren de mercancías fue finalmente detenido en la señal T160 de Purley Oaks, donde el señalizador había cambiado la señal a rojo.",
+ "causa_directa": "La causa inmediata del SPAD fue que el maquinista del tren 6V66 asumió incorrectamente que el señal adyacente (T174), que se encontraba en verde, se aplicaba a él. La causa inmediata del incidente de «reiniciar y continuar» del TPWS fue que el maquinista no aplicó los procedimientos establecidos y no se comunicó con el señalizador tras la intervención del TPWS.",
+ "causas_sistemicas": "El maquinista había posicionado su locomotora incorrectamente y no podía ver el señal T172 desde el lugar donde se detuvo. No se proporcionó ningún marcador de parada específico en el andén 4. Es probable que el maquinista estuviera confundido porque había operado previamente la anulación de la parada del tren del TPWS al salir del patio. Se detectó falta de conocimiento y comprensión del funcionamiento del TPWS por parte del maquinista.",
+ "recomendaciones": [
+  "Instalar un marcador de parada específico a 26 m en el aproximación al señal T172 en el andén 4 de la estación de Purley o prohibir el uso del andén 4 por parte de los trenes de mercancías que salen del patio",
+  "Formación específica en TPWS para todos los maquinistas, tanto nuevos como experimentados",
+  "Revisión de la declaración del Método de Trabajo existente asociada a la información del personal de EWS y Network Rail",
+  "Medidas para abordar la seguridad de los maniobreros",
+  "Enmiendas a las Normas del Grupo Ferroviario pertinentes"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-08-18",
+ "titulo_erail": "Spad, 18/08/2006, Purley (United Kingdom)",
+ "ubicacion_erail": "Purley",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.337074,
+ "lng": -0.114268,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Purley",
+ "estacion": "Purley"
+}

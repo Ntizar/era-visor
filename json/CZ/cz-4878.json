@@ -1,0 +1,43 @@
+{
+ "id": "cz-4878",
+ "pais": "CZ",
+ "erail_id": "CZ-4878",
+ "md_es": "md-es/CZ/2015/CZ 14.08.2015 ZZ_Uhersky_Ostroh_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2540/2015/DI",
+ "titulo": "Colisión del tren de mercancías Mn 82100 con un automóvil en el paso a nivel P7953 entre Uherský Ostroh y Ostrožská Nová Ves",
+ "fecha_suceso": "2015-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "94,356",
+  "linea": "317D Kunovice – Veselí nad Moravou",
+  "texto": "Tramo abierto entre las estaciones Uherský Ostroh y Ostrožská Nová Ves, paso a nivel P7953, pk 94,356"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 14 de agosto de 2015 a las 14:51 h, el tren de mercancías Mn 82100 colisionó con un automóvil en el paso a nivel P7953 situado en el pk 94,356 de la vía regional 317D entre las estaciones Uherský Ostroh y Ostrožská Nová Ves. El conductor del automóvil entró en el paso a nivel cuando ya era visible el tren que se aproximaba, sin respetar las señales de advertencia. El accidente causó 2 fallecidos (conductor y pasajero del automóvil) y 2 heridos (pasajeros del automóvil), con daños totales de 181 360 CZK.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel en el momento en que se aproximaba un tren. El conductor del automóvil incumplió las normas de circulación, no actuó con la debida precaución y no se aseguró de poder cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": "No se detectaron causas sistémicas por parte de la DI. Como deficiencias complementarias se señala la longitud insuficiente del campo de visibilidad (430 m frente a los 570 m exigidos por la norma ČSN 73 6380) debido a vegetación, y que la protección del paso a nivel (solo cruces de advertencia) no cumplía el § 4 del decreto 177/1995 Sb., que limita este tipo de protección a velocidades máximas de 60 km/h, cuando la velocidad de la vía es de 100 km/h.",
+ "recomendaciones": [
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s. o.: realizar el cambio de la protección del paso a nivel P7953 a una instalación de señalización luminosa complementada con barreras.",
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s. o.: aumentar el nivel de protección de los pasos a nivel durante reconstrucciones y modernizaciones de líneas, instalando únicamente instalaciones de señalización luminosa con barreras completas.",
+  "Al Organismo Ferroviario (Drážní úřad): adoptar medidas propias para garantizar la realización de la recomendación anterior (punto 2) también para el resto de operadores de vías en la República Checa.",
+  "Al Ministerio de Transportes de la República Checa: incorporar la recomendación de seguridad (punto 2) en la ley núm. 266/1994 Sb. de ferrocarriles, en su versión vigente."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2015-08-14",
+ "titulo_erail": "Level crossing accident, 14-08-15, OstroÅ¾ská Nová Ves - Uherský Ostroh (Czech Republic)",
+ "ubicacion_erail": "OstroÅ¾ská Nová Ves - Uherský Ostroh",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

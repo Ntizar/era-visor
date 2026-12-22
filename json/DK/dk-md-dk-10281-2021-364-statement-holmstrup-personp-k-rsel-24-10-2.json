@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10281-2021-364-statement-holmstrup-personp-k-rsel-24-10-2",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10281 - 2021-364 Statement Holmstrup personpåkørsel (24-10-2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-364",
+ "titulo": "Atropello de persona en Holmstrup, línea entre Holmstrup y Odense, Dinamarca",
+ "fecha_suceso": "2021-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Holmstrup",
+  "provincia": null,
+  "pk": "165,1",
+  "linea": "línea 1 entre Holmstrup y Odense",
+  "texto": "Pk. 165,1 de la línea 1 entre Holmstrup y Odense, doble vía"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Tras salir de la estación de Holmstrup con destino a Odense, el maquinista del tren 2748 vio a una persona en la vía y aplicó frenado de emergencia, lo que provocó que la persona cruzara a la vía contigua. Simultáneamente, el tren 70005 circulaba desde Odense hacia Middelfart a unos 160 km/h; el maquinista tenía el sol en los ojos y solo vio a la persona a 20-30 m, siendo inevitable el atropello. La víctima era un hombre mayor con demencia que procedía de un centro de atención cercano y había sido denunciada como desaparecida.",
+ "causa_directa": "Una persona no autorizada (hombre mayor con demencia) se encontraba caminando junto a/sobre la vía, y el maquinista del tren 70005 no pudo evitar el atropello al tener el sol en los ojos y ver a la persona solo a 20-30 m.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar ulteriores investigaciones al no conducir a recomendaciones de seguridad preventivas relevantes.",
+ "fecha": "2021-10-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.3619911,
+ "lng": 10.2718863,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holmstrup",
+ "estacion": "Holmstrup"
+}

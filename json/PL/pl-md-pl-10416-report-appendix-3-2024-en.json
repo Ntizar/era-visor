@@ -1,0 +1,37 @@
+{
+ "id": "pl-md-pl-10416-report-appendix-3-2024-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2023/PL-10416 - Report_appendix_3 2024_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren n.º 347 y coche en paso a nivel cat. D pk 18+805 de la línea WKD n.º 47",
+ "fecha_suceso": null,
+ "tipo_informe": null,
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "18,805",
+  "linea": "línea n.º 47 WKD",
+  "texto": "Paso a nivel categoría D en pk 18+805, calle Warszawska / calle Pruszkowska, entre Podkowa Leśna Główna y Komorów"
+ },
+ "entidades": [
+  "WKD"
+ ],
+ "resumen": "Colisión entre el tren n.º 347 y un turismo en el paso a nivel categoría D situado en el pk 18+805 de la línea n.º 47 WKD, en la intersección con las calles Warszawska y Pruszkowska. La visibilidad desde el paso a nivel estaba limitada a 5 metros por la presencia de armarios junto a vía y una señal F-6a. El suceso ocurrió en zona de viviendas unifamiliares.",
+ "causa_directa": null,
+ "causas_sistemicas": "La visibilidad del paso a nivel estaba reducida a solo 5 m debido a la ubicación de armarios junto a vía y la señal F-6a.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El texto proporcionado corresponde únicamente a la leyenda de la figura 1 (pág. 14) del informe; no se incluye el cuerpo del mismo.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

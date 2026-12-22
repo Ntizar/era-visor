@@ -1,0 +1,51 @@
+{
+ "id": "pl-6227",
+ "pais": "PL",
+ "erail_id": "PL-6227",
+ "md_es": "md-es/PL/2020/PL-6227-Szymankowo-raport_nr_PKBWK_01_2021 final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK.4631.3.2020",
+ "titulo": "Colisión entre tren LTE 555122 y coche motor WMB10-182 en la estación de Szymankowo, línea 9, pk 287,360",
+ "fecha_suceso": "2020-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Szymankowo",
+  "provincia": null,
+  "pk": "287,360",
+  "linea": "línea ferroviaria n.º 9 Warszawa Wschodnia Osobowa – Gdańsk Główny",
+  "texto": "Estación de Szymankowo, vía n.º 2, pk 287,360"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "HSL Polska Sp. z o.o."
+ ],
+ "resumen": "El 9 de marzo de 2020 a las 04:15 se produjo una colisión entre el tren LTE 555122 (locomotora en vacío) y el tren de trabajo Rob.1 (coche motor WMB10-182) en la estación de Szymankowo, en la vía n.º 2 del pk 287,360 de la línea 9. El coche motor había sido expedido desde Tczew sin orden escrita «S» ni jefe de tren de trabajo, y su maquinista pasó la señal de entrada «P» que emitía señal S1 «Alto» al mismo tiempo que entraba el tren LTE 555122. La causa raíz fue el incumplimiento de las normas de circulación por parte del celador de tráfico, el jefe de vía y el maquinista del coche motor.",
+ "causa_directa": "Colisión del tren LTE 555122 (locomotora en vacío) con el tren n.º Rob.1 (coche motor WMB10-182) detenido en su ruta de circulación.",
+ "causas_sistemicas": "No se constataron causas sistémicas según el informe.",
+ "recomendaciones": [
+  "A PKP PLK S.A.: evaluar y valorar los riesgos relacionados con las amenazas identificadas en el informe y adoptar medidas para reducirlos.",
+  "A PKP PLK S.A.: incorporar al registro de amenazas el uso de teléfonos móviles para emisión de órdenes de tráfico en lugar de medios admitidos, y adoptar medidas para reducir ese riesgo.",
+  "A PKP PLK S.A.: cumplir estrictamente la recomendación del Informe anual de actividades de la PKBWK 2013 sobre verificación de controles internos (conversaciones, registros técnico-operativos, averías de equipos de seguridad).",
+  "A PKP PLK S.A.: incluir en el programa de formación los principios de entrada, salida y paso de trenes (§ 61 Instrucción Ir-1), organización del trabajo del jefe de circulación, emisión de órdenes y autorizaciones, y comunicación con maquinista y jefe de tren de trabajo (§ 23 Instrucción Ir-1).",
+  "A PKP PLK S.A. y HSL Polska Sp. z o.o.: eliminar otras irregularidades sin relación causal recogidas en el punto IV.6 del informe.",
+  "A PKP PLK S.A.: implantar eficazmente la prohibición de utilizar teléfonos móviles durante funciones relacionadas con conducción del tráfico ferroviario, maniobras y trenes relacionados con cierres.",
+  "A PKP PLK S.A.: hacer cumplir la obligación de señalizar la vía cerrada mediante la aguja «D1» conforme al § 53 apartado 6 de la Instrucción Ir-1 y aplicar medios auxiliares de advertencia conforme al § 50."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-09",
+ "titulo_erail": "Trains collision, 09-03-20, Szymankowo (Poland)",
+ "ubicacion_erail": "Szymankowo",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.0727108,
+ "lng": 18.9275111,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szymankowo",
+ "estacion": "Szymankowo"
+}

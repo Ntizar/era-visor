@@ -1,0 +1,47 @@
+{
+ "id": "se-416",
+ "pais": "SE",
+ "erail_id": "SE-416",
+ "md_es": "md-es/SE/2008/Report-extract_16012008-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2008:04",
+ "titulo": "Casi accidente por vagones fuera de control tras desacoplamiento en la vía 3 de Alby, tramo Alby–Ångebyn",
+ "fecha_suceso": "2008-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Alby",
+  "provincia": "Västernorrland",
+  "pk": null,
+  "linea": "Alby – Ångebyn",
+  "texto": "Vía 3 de Alby; los vagones rodaron hacia Ovansjö y Ångebyn"
+ },
+ "entidades": [
+  "Green Cargo",
+  "Administración Ferroviaria Sueca"
+ ],
+ "resumen": "El 16 de enero de 2008 se produjo un casi accidente en el tramo Alby–Ångebyn (Västernorrland) con vagones que rodaron fuera de control. Tras desacoplar dos vagones en la vía 3 de Alby, el jefe de maniobras desechó el aire de los frenos sin asegurarlos contra el rodaje, provocando que rodaran hacia Ovansjö y Ångebyn, dando varias vueltas. Dos reparadores de señales bajaron las barreras del paso a nivel de Ovansjö y lograron detener los vagones caminando junto a ellos cuando su velocidad era muy baja. Green Cargo no había realizado ninguna revisión previa de la nueva disposición para las maniobras en la vía 3 de Alby.",
+ "causa_directa": "Los vagones no fueron asegurados contra el rodaje cuando el sistema de frenado se descargó de aire.",
+ "causas_sistemicas": "El jefe de maniobras no tenía suficiente familiaridad con el lugar implicado ni experiencia previa en el desacoplamiento en la vía 3 de Alby. No había información sobre las condiciones de pendiente en Alby en el plan de seguridad de la Administración Ferroviaria Sueca que pudiera transferirse a las instrucciones internas de Green Cargo. Green Cargo no había realizado ninguna revisión de la nueva disposición para las maniobras en la vía 3.",
+ "recomendaciones": [
+  "A la Agencia de Transportes Sueca: garantizar que los sistemas de gestión de seguridad de las empresas ferroviarias sean adecuados para identificar si el personal tiene las competencias correctas para sus tareas laborales (RJ 2008:04 R1).",
+  "A la Administración Ferroviaria Sueca: proporcionar con carácter urgente información sobre las condiciones locales que puedan afectar a otros operadores, por ejemplo, las condiciones de pendiente (RJ 2008:04 R2).",
+  "A la Administración Ferroviaria Sueca: aplicar las decisiones ya adoptadas relevantes para la seguridad del tráfico, con especial atención a las que afecten a otros operadores (RJ 2008:04 R3)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-01-16",
+ "titulo_erail": "Runaway, 2008-01-16, Alby station and open line on the main line between Ljusdal and Ånge. (Sweden)",
+ "ubicacion_erail": "Alby station and open line on the main line between Ljusdal and Ånge.",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.2393093,
+ "lng": 17.8448067,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Alby",
+ "estacion": "Alby"
+}

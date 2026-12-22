@@ -1,0 +1,47 @@
+{
+ "id": "si-10883",
+ "pais": "SI",
+ "erail_id": "SI-10883",
+ "md_es": "md-es/SI/2019/si-10883 - final report, postaja rimske toplice, 6. 8. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-17/2019/5",
+ "titulo": "Descarrilamiento del tren internacional de pasajeros n.º 247 en el desvío n.º 1 de la estación de Rimske Toplice",
+ "fecha_suceso": "2019-08-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rimske Toplice",
+  "provincia": null,
+  "pk": "509.350",
+  "linea": "Zidani Most–Celje (tramo interestacional Zidani Most–Rimske Toplice)",
+  "texto": "Desvío n.º 1, aguja n.º 1, vía n.º 3 de la estación de Rimske Toplice, pk 509.350,4, a 1,5 m de la punta de la lengua izquierda"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura d.o.o.",
+  "SŽ-Potniški promet d.o.o.",
+  "MAV-START Vasúti Személyszállító Zrt."
+ ],
+ "resumen": "El 6 de agosto de 2019, durante la entrada del tren internacional de pasajeros n.º 247 a la vía n.º 3 de la estación de Rimske Toplice, las ruedas izquierdas de ambos ejes del segundo bogie del primer vagón treparon sobre la aguja izquierda del cambio n.º 1, provocando el descarrilamiento de dos vagones y daños en las agujas n.º 1, 3 y 4. El tren se desacopló automáticamente entre la locomotora y el primer vagón, activándose el freno de emergencia. No hubo fallecidos ni heridos. En el último decenio habían ocurrido otros dos accidentes similares en el mismo cambio n.º 1.",
+ "causa_directa": "El material estirado hacia la izquierda y derecha en la cabeza del carril base derecho, así como el cambio de ángulo en la superficie superior de la cabeza del carril, que con el tiempo se había adaptado a la forma cónica de las ruedas de los vehículos ferroviarios.",
+ "causas_sistemicas": "La aguja está instalada en un lugar desfavorable: en la zona de transición desde una curva derecha hacia un tramo recto, lo que provoca que el centro de gravedad de los vehículos se concentre en el carril inferior derecho durante las marchas en desvío, comprimiendo y aplastando la cabeza del carril. Además, no se detectaron procedimientos adecuados de seguimiento y gestión del riesgo para componentes envejecidos y muy cargados.",
+ "recomendaciones": [
+  "Antes de realizar marchas intensivas en desvío a través de agujas previstas para sustitución debido a su desgaste, es necesario llevar a cabo las tareas de mantenimiento imprescindibles para reducir el riesgo (destinatario: SŽ-Infrastruktura d.o.o.).",
+  "Durante el seguimiento de los elementos de las agujas, es necesario detectar las deformaciones y el desgaste de los carriles base, especialmente en las partes de las agujas situadas en curvas, y sustituirlas oportunamente (destinatario: SŽ-Infrastruktura d.o.o.)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-06",
+ "titulo_erail": "Train derailment, 6/8/2019, Rimske Toplice station, switch No. 1 (km 509.350)",
+ "ubicacion_erail": "Rimske Toplice station, switch No. 1 (km 509.350)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.123666,
+ "lng": 15.203051,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rimske Toplice",
+ "estacion": "Rimske Toplice"
+}

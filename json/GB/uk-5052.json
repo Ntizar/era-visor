@@ -1,0 +1,48 @@
+{
+ "id": "uk-5052",
+ "pais": "GB",
+ "erail_id": "UK-5052",
+ "md_es": "md-es/UK/2016/UK 02.03.2016 R242016_Ealing_Broadway.md",
+ "modelo": "qwen4-max",
+ "expediente": "24/2016",
+ "titulo": "Descarrilamiento de un tren de la línea District del Metro de Londres en las agujas junto a Ealing Broadway",
+ "fecha_suceso": "2016-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ealing Broadway",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "District",
+  "texto": "Agujas 39A, unos 74 metros al este del andén 7 de la estación de Ealing Broadway, terminal occidental de la línea District; ruta desde la señal WP17 hacia el andén 7"
+ },
+ "entidades": [
+  "London Underground Limited",
+  "Network Rail"
+ ],
+ "resumen": "A las 01:29 h del 2 de marzo de 2016, todas las ruedas del bogie delantero del tren 011 de la línea District del Metro de Londres (material D, unidad delantera 7036) descarrilaron en las agujas 39A, justo fuera de la estación de Ealing Broadway, circulando a menos de 5 mph (8 km/h). A bordo viajaban 19 pasajeros y dos miembros del personal y nadie resultó herido; el tren sufrió daños menores y las agujas quedaron gravemente dañadas. El tren había permanecido detenido desde las 00:35 h ante una señal en peligro (WP17) por una avería en un circuito de vía, y el personal debía asegurar las agujas de la ruta antes de autorizar el rebase. Uno de los juegos de agujas necesarios para llegar al andén 7 no fue identificado como parte de la ruta y quedó en posición incorrecta, provocando el descarrilamiento al autorizarse el paso de la señal en peligro.",
+ "causa_directa": "El descarrilamiento se produjo porque uno de los juegos de agujas necesarios para que el tren transitara desde la señal WP17 hacia el andén 7 no fue identificado como parte de la ruta y no se aseguró en la posición correcta, autorizándose al tren a pasar la señal en peligro con las agujas mal dispuestas.",
+ "causas_sistemicas": "Información inadecuada en cantidad y calidad para el personal de control de servicio; mala relación e interfaces deficientes entre las dos salas de control implicadas; falta de comprensión de cómo se representaba el tipo de agujas (single slip) en los distintos diagramas disponibles; diagramas obsoletos e imprecisos en poder del operador de señales y panel de señalización que no indicaba claramente la posición o extensión de las agujas; comunicación ineficaz entre el personal de control y el equipo de mantenimiento, sin alcanzar una comprensión completa de los requisitos de la ruta; desestimación de las preocupaciones planteadas por el operador de señales y deficiencias en el trabajo en equipo y la toma de decisiones en funcionamiento degradado.",
+ "recomendaciones": [
+  "A London Underground Limited: proporcionar a los operadores de señales y, según corresponda, al personal de control de servicio, medios adecuados para determinar la posición de las agujas y un método claro para identificar las agujas requeridas y sus posiciones, de modo que se alcance un entendimiento y acuerdo completos sobre las acciones necesarias para establecer una ruta y rebasar una señal en peligro (párrafo 129c).",
+  "A London Underground Limited: revisar y modificar la formación en comunicaciones críticas para la seguridad, incluyendo al personal que pueda necesitar proporcionar información al personal operativo, para asegurar la transmisión de información adecuada, exacta y completa y un pleno entendimiento (párrafo 129f).",
+  "A London Underground: identificar las barreras para una buena toma de decisiones del personal de control de servicio, especialmente en interfaces entre líneas, y desarrollar su capacidad para comunicarse eficazmente, cuestionar decisiones ante duda o incertidumbre, ser consciente de las lagunas de información y del riesgo de las suposiciones, y gestionar la influencia negativa de ciertos comportamientos (párrafos 129b, 129g).",
+  "Consejo Urgente de Seguridad (16 de marzo de 2016) a London Underground Ltd: adoptar medidas urgentes para asegurar un proceso adecuado de emisión, gestión y control de la documentación crítica para la seguridad de operadores de señales, controladores de línea y otro personal responsable de la circulación segura de trenes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Puntos de aprendizaje: no realizar trabajos cerca de conductores eléctricos en servicio sin un arreglo local autorizado u otra mitigación aprobada; respetar la transmisión de mensajes entre los roles designados, sin modificar el mensaje ni incorporarse a la cadena de comunicación. La unidad 7036 fue retirada del servicio tras el accidente; las agujas se repararon en el turno de noche del 5-6 de marzo de 2016. Las recomendaciones se dirigen también a la Office of Rail and Road conforme al artículo 12 de las Reglamentaciones de 2005.",
+ "fecha": "2016-03-02",
+ "titulo_erail": "Train derailment, 02-03-16, Ealing Broadway (United Kingdom)",
+ "ubicacion_erail": "Ealing Broadway",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5149803,
+ "lng": -0.3004067,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ealing Broadway",
+ "estacion": "Ealing Broadway"
+}

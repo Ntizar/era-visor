@@ -1,0 +1,43 @@
+{
+ "id": "dk-10133",
+ "pais": "DK",
+ "erail_id": "DK-10133",
+ "md_es": "md-es/DK/2020/DK-10133 - 2020-104 , Odder, (05.03.2020).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-104",
+ "titulo": "Colisión entre tranvía y furgoneta en el paso a nivel 63 de Aarhus Letbane (Odder)",
+ "fecha_suceso": "2020-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "12,131",
+  "linea": "Línea 1 Aarhus H-Odder",
+  "texto": "Paso a nivel 63 Århusvej, Odder, entre las paradas Rude Havvej og Assedrup, sentido Odder"
+ },
+ "entidades": [
+  "Aarhus Letbane",
+  "Keolis"
+ ],
+ "resumen": "Una furgoneta entró en el paso a nivel 63 sobre la línea 1 Aarhus H-Odder de Aarhus Letbane y fue alcanzada por el tranvía 12273 (unidad nº 1106) que procedía de Odder a unos 62 km/h. El conductor del coche resultó gravemente herido. El conductor del tranvía detectó la furgoneta y activó la frenada de emergencia a unos 40-45 m del paso a nivel, pero no pudo evitar la colisión. La Comisión concluyó que no había asuntos de relevancia significativa para la seguridad ferroviaria que justificasen una investigación adicional.",
+ "causa_directa": "El conductor del coche no respetó la obligación de ceder el paso al cruzar el paso a nivel cuando se podía ver que un tren se aproximaba, infringiendo el § 5 de la Ley de Tráfico.",
+ "causas_sistemicas": "La señalización del paso a nivel presentaba deficiencias: indicación borrosa e incorrecta de la distancia en la señal A 72 (placa «20 m» en lugar de la correcta) y ausencia de la señal UA 73 «Aviso de línea electrificada». No se observó mejora de la señalización/seguridad del paso a nivel con motivo de la puesta en marcha del servicio de tranvía el 25-08-2018.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-03-05",
+ "titulo_erail": "Level crossing accident, 05/03/2020, Odder, Denmark",
+ "ubicacion_erail": "Odder",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.9718333,
+ "lng": 10.1505062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Odder",
+ "estacion": "Odder"
+}

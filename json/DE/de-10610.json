@@ -1,0 +1,44 @@
+{
+ "id": "de-10610",
+ "pais": "DE",
+ "erail_id": "DE-10610",
+ "md_es": "md-es/DE/2024/de-10610 final report excerpts v1.0 accident to person bf eberbach 20240723.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello de un niño en bicicleta en el paso a nivel peatonal de la estación de Eberbach (22/07/2024)",
+ "fecha_suceso": "2024-07-22",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Eberbach",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel peatonal protegido por barrera deslizante eléctrica entre los andenes 3 y 4, andén 3"
+ },
+ "entidades": [
+  "DB (gestor de infraestructura)"
+ ],
+ "resumen": "El 22/07/2024 a las 20:14, el tren EZ 51978 atropelló a un niño en bicicleta que entró en la zona de peligro del paso a nivel peatonal de la estación de Eberbach. El niño falleció; su madre y el maquinista sufrieron heridas leves por el shock. La investigación identificó como factores causales el acceso al paso peatonal mientras circulaba un tren y el diseño insuficiente del paso peatonal para proteger a todos los pasajeros frente a los peligros ferroviarios.",
+ "causa_directa": "El niño accedió a la zona de peligro del paso peatonal mientras circulaba un tren, siendo atropellado por el EZ 51978 [F1]. El diseño del sistema antiguo no era adecuado para evitar sistemática y seguramente los errores de los pasajeros [F2].",
+ "causas_sistemicas": "La política interna de antigüedad del gestor de infraestructura eximía a los sistemas antiguos de aplicar los requisitos perfeccionados de la directriz 816, pese a que eran adecuados para reducir riesgos a niveles aceptables. No existía documentación que acreditara la revisión periódica del sistema existente en Eberbach conforme a la responsabilidad dinámica del explotador (sección 4(3) AEG). La percepción social de los riesgos ha cambiado, y las disposiciones de la EBO de 1967 pueden estar desactualizadas.",
+ "recomendaciones": [
+  "Recomendación 12/2025 – Destinatario: Autoridad de seguridad. Se recomienda que los riesgos de los pasos peatonales existentes, como mínimo aquellos con barreras unilaterales, sean reevaluados de conformidad con el Reglamento (UE) 2018/762 Anexo II sección 3.1.1.1 y que, si fuera necesario, se desarrollen medidas de seguridad."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Extracto traducido del informe alemán. Estado a 04/06/2025, versión 1.0. Desde el 06/02/2025 el gestor de infraestructura bloqueó temporalmente las operaciones en los andenes 3 y 4.",
+ "fecha": "2024-07-23",
+ "titulo_erail": "Accident to persons caused by RS in motion, 23/7/2024, Eberbach",
+ "ubicacion_erail": "Eberbach",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.465931,
+ "lng": 8.9839621,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eberbach",
+ "estacion": "Eberbach"
+}

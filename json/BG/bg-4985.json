@@ -1,0 +1,48 @@
+{
+ "id": "bg-4985",
+ "pais": "BG",
+ "erail_id": "BG-4985",
+ "md_es": "md-es/BG/2016/BF 23.01.2016 FR_Derailment.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de nueve vagones de mercancías del tren n.º 50601 al entrar en la estación de Dupnitsa (Bulgaria)",
+ "fecha_suceso": "2016-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dupnitsa",
+  "provincia": null,
+  "pk": null,
+  "linea": "Iliyantsi - Voluyak - Razmenna - Batanovtsi - Dupnitsa",
+  "texto": "Al entrar en la cuarta vía de la estación de Dupnitsa, tras pasar los cambios n.º 2 (derecha), n.º 4 (izquierda, R=300 m) y n.º 10 (izquierda, R=190 m)"
+ },
+ "entidades": [
+  "BDZ Cargo Ltd.",
+  "Empresa Nacional de Infraestructura Ferroviaria",
+  "Holding BDZ EAD"
+ ],
+ "resumen": "El tren de mercancías n.º 50601, con 13 vagones cargados de cemento y atendido por la locomotora eléctrica n.º 43552.9, descarriló al entrar en la estación de Dupnitsa a las 00:04 h del 23/01/2016. El descarrilamiento se originó en el tercer vagón, arrastrando otros ocho vagones más de la composición durante más de 250 m, que descarrilaron y derramaron la carga. La causa fue la insuficiente masa de frenado del tren, originada por el incumplimiento de la prueba corta del freno automático en la estación de Delyan y por la gestión inadecuada del tren en una larga pendiente descendente con temperaturas inferiores a -10 °C. La velocidad del tren aumentó hasta 80 km/h antes de entrar en la estación, superando la velocidad permitida para la vía de desvío.",
+ "causa_directa": "Efecto de frenado insuficiente del freno automático del tren, que condujo al exceso de velocidad permitido al entrar en la vía de desvío de la estación de Dupnitsa. Las causas del efecto de frenado insuficiente son el incumplimiento de las disposiciones sobre la prueba corta (prueba D) del freno automático en la estación de Delyan y el incumplimiento de la tecnología para la gestión del tren en largas pendientes descendentes a bajas temperaturas.",
+ "causas_sistemicas": "Incumplimiento sistemático de los procedimientos de prueba del freno automático (prueba D) en la estación de Delyan: no se purgó la tubería principal desde la llave hasta el último vagón, no se verificó correctamente el estado de los frenos, y no se esperó el tiempo necesario para la liberación y carga del sistema de frenado. Temperaturas extremadamente bajas (-10 °C) afectaron el funcionamiento de las válvulas de freno. Deficiencias en la formación y equipamiento del personal para gestionar trenes largos en pendientes descendentes a bajas temperaturas.",
+ "recomendaciones": [
+  "Que la 'Holding BDZ' EAD organice, a través del Centro de Formación Profesional (VTC), formación periódica para refrescar los conocimientos del personal directamente relacionado con la Seguridad del transporte sobre las disposiciones normativas vigentes (operacionales).",
+  "Que la 'Holding BDZ' EAD organice comprobaciones y pruebas periódicas de los reguladores directos y de tren, y de los velocímetros registradores de las locomotoras de todas las series, y que lea y siga regularmente las cintas de los velocímetros de las locomotoras con un estricto seguimiento del registro de todos los parámetros.",
+  "Que la 'Holding BDZ' EAD tome medidas para el diseño, construcción e implementación de bancos electrónicos para pruebas de unidades de freno en los principales depósitos de locomotoras de BDZ EAD.",
+  "Que la 'Holding BDZ' EAD diseñe, construya e implemente un banco informático en ambas empresas para la inspección y pruebas de los velocímetros registradores de locomotoras.",
+  "Que la 'Holding BDZ' EAD organice la implementación de todos los dispositivos de locomotora para registrar digitalmente y almacenar todos los datos sobre el estado de la locomotora.",
+  "Que la 'Holding BDZ' EAD encargue la construcción de un simulador para la formación y prueba de las habilidades prácticas de los maquinistas en el control de frenos.",
+  "Sugerimos a la SE Compañía Nacional de Infraestructura Ferroviaria que modifique e integre el texto del Reglamento de transporte ferroviario - Parte II - Artículo 334 de las Reglas para la circulación de trenes y maniobras en ferrocarriles, añadiendo un nuevo párrafo 2: los maquinistas, tras la salida de un tren de mercancías de una estación perfilada, deben verificar la eficacia del freno del tren a una temperatura inferior a menos 10 °C."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-01-23",
+ "titulo_erail": "Train derailment, 23-01-16, Dupnitsa Station (Bulgaria)",
+ "ubicacion_erail": "Dupnitsa Station",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

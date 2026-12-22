@@ -1,0 +1,40 @@
+{
+ "id": "de-10771",
+ "pais": "DE",
+ "erail_id": "DE-10771",
+ "md_es": "md-es/DE/2025/de-10771 - interim statement intermediate report train derailment bf rosenheim- hp pfraundorf 31122025.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2025-12/006-3323",
+ "titulo": "Descarrilamiento de tren de mercancías entre Rosenheim y Pfraundorf (Inn) el 31.12.2025 por rueda rota",
+ "fecha_suceso": "2025-12-31",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Estación de Rosenheim–Parada de Pfraundorf (Inn)",
+  "provincia": null,
+  "pk": "4,41",
+  "linea": "5702",
+  "texto": "Entre la estación de Rosenheim y la parada de Pfraundorf (Inn), km 4,41 de la línea 5702; eje arrastrado hasta paso a nivel en km 6,035"
+ },
+ "entidades": [
+  "DB InfraGO AG",
+  "Locomotion Gesellschaft für Schienentraktion GmbH",
+  "Mercitalia Intermodal S.p.A.",
+  "Cosmef WM"
+ ],
+ "resumen": "El 31.12.2025 hacia las 13:42 h, el tren de mercancías DGS 43119 (München Ost Rbf–Verona Quadrante Europa) descarriló entre la estación de Rosenheim y la parada de Pfraundorf (Inn). El descarrilamiento se originó en un vagón portacontenedores (décima posición) con una rueda monobloco rota, cuyo eje fue arrastrado unos 1.500 m hasta el paso a nivel en km 6,035, donde se descarriló el bogie completo. Se produjeron daños considerables en la infraestructura y en el vagón, incluida la carga, pero no hubo heridos ni fallecidos.",
+ "causa_directa": "Rueda monobloco rota del vagón portacontenedores clase Sgnss n.º 31 85 4552 414-8, que provocó el descarrilamiento del eje delantero del segundo bogie y el posterior arrastre del eje a lo largo de unos 1.500 m.",
+ "causas_sistemicas": "Posible pertenencia a una serie de accidentes en el sistema ferroviario europeo referida a roturas de ruedas de bloque en vagones de carga, objeto de amplias consultas de expertos desde hace varios años.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La BEU ha solicitado ensayos metalúrgicos sobre la rueda monobloco rota y los demás ejes del vagón. Investigación en fase 3 (Determinación de los hechos).",
+ "fecha": "2025-12-31",
+ "titulo_erail": "Train derailment, 31.12.2025, Bf Rosenheim - Hp Pfraundorf",
+ "ubicacion_erail": "Bf Rosenheim - Hp Pfraundorf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

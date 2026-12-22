@@ -1,0 +1,47 @@
+{
+ "id": "no-799",
+ "pais": "NO",
+ "erail_id": "NO-799",
+ "md_es": "md-es/NO/2009/NO-799 - 2010-04_Strommen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/04",
+ "titulo": "Embarque y desembarque de pasajeros fuera de andén en estación de Strømmen, tren 1507, 20 de agosto de 2009",
+ "fecha_suceso": "2009-08-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Strømmen",
+  "provincia": null,
+  "pk": "17,852",
+  "linea": "Línea principal",
+  "texto": "Estación de Strømmen, vía 2 (vía de paso sin andén), sentido Oslo"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket",
+  "CargoLink AS"
+ ],
+ "resumen": "El tren de pasajeros 1507 de NSB AS fue dirigido por error a la vía 2 de la estación de Strømmen, una vía de paso sin andén, debido a que el regulador de tráfico confundió el tren de pasajeros con un tren de mercancías. Se decidió evacuar a los pasajeros por el balasto hacia el andén de la vía 1, pero no se bloqueó la vía con imanes de contacto ni se informó adecuadamente al despachador de trenes. Mientras tanto, el tren de mercancías 5935 recibió permiso para pasar por la vía 1, donde se encontraban los pasajeros. El maquinista del tren de mercancías fue advertido por un viajero y detuvo el tren a 25-30 m de los pasajeros, evitando heridas.",
+ "causa_directa": "El regulador de tráfico confundió el tren de pasajeros 1507 con el tren de mercancías 5935 que venía detrás y le estableció la ruta hacia la vía 2 (vía de paso sin andén) en lugar de la vía 3 con andén.",
+ "causas_sistemicas": "Comunicación deficiente entre el maquinista, el responsable a bordo y el despachador de trenes; falta de bloqueo de la vía con imanes de contacto durante el desembarque; ausencia de mecanismos de control rutinarios sobre la disciplina de las conversaciones; formación sin entrenamiento conjunto entre personal de tren y reguladores de tráfico; el regulador de tráfico no consideró la situación como un desembarque fuera de plataforma sino como una perturbación del servicio.",
+ "recomendaciones": [
+  "JB n.º 2010/07T: La Autoridad Ferroviaria Estatal debe recomendar a Jernbaneverket, en colaboración con todas las empresas de tráfico, que establezca un sistema en el que el personal de tren y los reguladores de tráfico puedan entrenar juntos en la gestión de situaciones anómalas.",
+  "JB n.º 2010/08T: La Autoridad Ferroviaria Estatal debe recomendar a Jernbaneverket, en colaboración con todas las empresas de tráfico, que establezca un sistema permanente para verificar que la disciplina en las conversaciones se ajusta a la normativa vigente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-10",
+ "titulo_erail": "Other, 10/09/2009, Strømmen St. Hovedbanen (Norway)",
+ "ubicacion_erail": "Strømmen St. Hovedbanen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9493761,
+ "lng": 11.0019618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Strømmen",
+ "estacion": "Strømmen"
+}

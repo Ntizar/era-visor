@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-260513-140714-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_260513_140714_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0042/2013",
+ "titulo": "Descarrilamiento y colisión en la estación de Sevilla Santa Justa (Sevilla) por fallo de infraestructura en desvío nº 18",
+ "fecha_suceso": "2013-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sevilla Santa Justa",
+  "provincia": "Sevilla",
+  "pk": "570+580",
+  "linea": "400 Alcázar de San Juan - Cádiz",
+  "texto": "Aguja nº 18, tramo Sevilla CTT – Sevilla Santa Justa, vía II"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de mayo de 2013 a las 15:13 h, una composición vacía del tren de viajeros 39324 (automotores 121.010 y 121.009) descarriló al pasar por la aguja nº 18 de la estación de Sevilla Santa Justa, invadiendo el gálibo de la vía contigua y colisionando con la cabeza motriz trasera del tren de viajeros 2135 que circulaba en sentido contrario. No se produjeron víctimas. El descarrilamiento fue causado por el mal estado de las sujeciones y traviesas del desvío nº 18, con ancho de vía fuera de tolerancia normativa.",
+ "causa_directa": "Fallo en la infraestructura: las sujeciones y las traviesas del desvío nº 18 se encontraban en estado deficiente, lo que permitió que la vía se abriera al paso del tren.",
+ "causas_sistemicas": "Ancho de vía fuera de tolerancia normativa en la zona del suceso; mal estado de la sujeción de la vía con traviesas con grietas y tirafondos flojos; último tratamiento preventivo del desvío 18 realizado en junio de 2012 y última intervención con maquinaria pesada en octubre de 2012; inspecciones previas no detectaron deficiencias de seguridad.",
+ "recomendaciones": [
+  "Adif – 42/13-1: Hacer un plan de inspección específico de los desvíos situados en vías de acceso a instalaciones ferroviarias que soporten un número elevado de circulaciones. Ante la existencia de deficiencias de seguridad, actuar en consecuencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

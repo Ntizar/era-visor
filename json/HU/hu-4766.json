@@ -1,0 +1,43 @@
+{
+ "id": "hu-4766",
+ "pais": "HU",
+ "erail_id": "HU-4766",
+ "md_es": "md-es/HU/2015/HU 20.04.2015 2014-0572-5_ZJ_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0572-5 / 2015-0365-5",
+ "titulo": "Descarrilamientos por rotura de bulones de eje en trenes de mercancías en Füzesabony (2014) y Pécel (2015), Hungría",
+ "fecha_suceso": "2014-06-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Füzesabony",
+  "provincia": null,
+  "pk": "1275+12",
+  "linea": null,
+  "texto": "Entre Mezőkövesd y Füzesabony, preseñal de la señal de entrada de la estación de Füzesabony; segundo suceso en la estación de Pécel, pk 212, aguja 7"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 10 de junio de 2014, el tren de mercancías n.º 53015 entre Bükkábrány y Visontai Kombinát descarriló cerca de Füzesabony por la rotura del bulón del eje de un vagón, con daños graves en vía y catenaria. El 20 de abril de 2015, el tren de mercancías 65822-1 descarriló en la estación de Pécel por una rotura similar del bulón de eje. En ambos casos la causa fue la avería de rodamientos debida a un ajuste insuficiente de los anillos interiores y defectos superficiales en las pistas de rodadura causados por soldadura incorrecta durante el mantenimiento. No hubo víctimas. La investigación concluyó que existen deficiencias sistémicas en el montaje y mantenimiento de rodamientos.",
+ "causa_directa": "Los anillos interiores de los rodamientos se montaron con una sobrecubierta menor que la prescrita; junto con defectos superficiales por soldadura incorrecta y contaminación, se generó calentamiento progresivo que aflojó los anillos sobre el muñón del eje, provocando la rotura del bulón y el descarrilamiento.",
+ "causas_sistemicas": "Deficiencias en el sistema de montaje y mantenimiento de rodamientos de vagones: documentación incompleta del libro de montaje, imposibilidad de verificar correcciones de medición, falta de formación documentada en tecnología de montaje de rodamientos, uso de tecnología de soldadura por arco eléctrico inadecuada que generaba pitting en superficies de rodadura, e inoperatividad del dispositivo indicador de sobrecalentamiento sin detección ni medidas correctivas previas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-04-20",
+ "titulo_erail": "Train derailment, 20-04-15, Pécel (Hungary)",
+ "ubicacion_erail": "Pécel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7512151,
+ "lng": 20.4144571,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Füzesabony",
+ "estacion": "Füzesabony"
+}

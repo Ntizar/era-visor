@@ -1,0 +1,41 @@
+{
+ "id": "cz-639",
+ "pais": "CZ",
+ "erail_id": "CZ-639",
+ "md_es": "md-es/CZ/2009/Investigation_report-08012009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-65/2009/DI",
+ "titulo": "Colisión del tren de pasajeros Os 8043 con un automóvil atrapado en el paso a nivel del km 222,975, línea Plzeň – České Budějovice",
+ "fecha_suceso": "2009-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "222,975",
+  "linea": "Plzeň – České Budějovice",
+  "texto": "Paso a nivel Vondrov, km 222,975 de la vía férrea de ámbito nacional Plzeň – České Budějovice"
+ },
+ "entidades": [
+  "České Dráhy, a. s.",
+  "Správa železniční dopravní cesty, s. o."
+ ],
+ "resumen": "Un automóvil (Opel Astra) quedó atrapado en el paso a nivel del km 222,975 en la línea Plzeň – České Budějovice. La conductora alertó al gestor de la infraestructura a través del número de emergencia 158, pero debido a dificultades para identificar inequívocamente la ubicación del paso a nivel, el tráfico ferroviario no se interrumpió en el lugar correcto. La jefa de estación de Hluboká nad Vltavou detuvo el tráfico en un tramo equivocado por un malentendido en la identificación del paso a nivel. El tren regional de pasajeros Os 8043 colisionó con el automóvil a las 6:52:34 h.",
+ "causa_directa": "La parada de un automóvil (Opel Astra) atrapado en el paso a nivel ferroviario en el km 222,975 en el momento en que circulaba el tren Os 8043. Factor contribuyente: la no adaptación de la velocidad de circulación por parte de la conductora al estado helado de la calzada.",
+ "causas_sistemicas": "Ausencia de un sistema común de identificación uniforme de pasos a nivel ferroviarios que permita la identificación única e inequívoca de cada paso a nivel con fines de emergencia, tanto para gestores de vías y transportistas como para usuarios de carretera y componentes del sistema integrado de emergencia. Recomendaciones previas de la Inspección Ferroviaria sobre este mismo asunto no fueron implementadas.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s. o.: desarrollar e implantar un sistema uniforme de señalización de los pasos a nivel ferroviarios que permita la identificación única de cada paso a nivel con fines de emergencia.",
+  "A la Autoridad Ferroviaria (Drážní úřad) como organismo nacional de seguridad: ampliar la recomendación anterior a todos los demás explotadores de líneas nacionales, regionales y de ramales industriales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-01-08",
+ "titulo_erail": "Level crossing accident, 08/01/2009, Active level crossing (equipped with warning lights), km 222.975, between Hluboka nad Vltavou and Zliv stations (Czech Republic)",
+ "ubicacion_erail": "Active level crossing (equipped with warning lights), km 222.975, between Hluboka nad Vltavou and Zliv stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

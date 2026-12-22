@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-v2-090129-r202008-grayrigg-23022007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/V2_090129_R202008_Grayrigg_23022007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "20/2008",
+ "titulo": "Descarrilamiento del tren Pendolino Euston-Glasgow en los desvíos Lambrigg 2B cerca de Grayrigg, Cumbria",
+ "fecha_suceso": "2007-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Grayrigg",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "West Coast Main Line (Línea Principal de la Costa Oeste)",
+  "texto": "Enlace de emergencia de Lambrigg, desvíos Lambrigg 2B, sentido Londres-Glasgow"
+ },
+ "entidades": [
+  "Network Rail",
+  "Virgin Trains",
+  "West Coast Trains Ltd",
+  "Virgin Rail Group"
+ ],
+ "resumen": "El 23 de febrero de 2007 a las 20:12 h, el tren expreso de pasajeros 1S83 (servicio 17:15 de Londres Euston a Glasgow), operado por Virgin Trains con una unidad Clase 390 Pendolino, descarriló a 95 mph (153 km/h) al pasar por los desvíos Lambrigg 2B cerca de Grayrigg. Los nueve vehículos descarrilaron; ocho cayeron por una ladera y cinco se volcaron. Un pasajero falleció, 30 personas resultaron heridas graves y 58 leves. La causa fue el estado inseguro de la aguja 2B, provocado por el fallo de la unión atornillada de la tercera tirante de estabilización, una apertura residual excesiva y la omisión de la inspección semanal programada.",
+ "causa_directa": "Una combinación de fallos en las tirantes de estabilización y su unión a los carriles de aguja permitió que el carril de aguja izquierdo se moviera hacia el carril contiguo. Las ruedas izquierdas del primer o segundo bogie pasaron por el lado incorrecto del carril y descarrilaron al trepar sobre los carriles.",
+ "causas_sistemicas": "Deficiencias en los sistemas de gestión de la seguridad de Network Rail: fallo de la unión atornillada de la tercera tirante de estabilización, configuración incorrecta de la aguja con apertura residual excesiva, y omisión de la inspección semanal programada el 18 de febrero de 2007 sin que se informara. El deterioro progresivo de las tirantes ocurrió durante al menos once días sin detección.",
+ "recomendaciones": [
+  "Revisar el método y frecuencia de inspección y mantenimiento para evitar la pérdida de integridad de sujetadores de barras de estiramiento y barras fracturadas, particularmente en cambios de aguja de frente (propietarios y mantenedores de infraestructura)",
+  "Comprender los casos de carga de las uniones atornilladas en desvíos de profundidad total, especialmente entre soportes de travesaños de enlace y raíl",
+  "Garantizar que las soluciones de diseño existentes y futuras soporten los casos de carga identificados en uniones atornilladas",
+  "Tener en cuenta el efecto del montaje, métodos de apriete, reutilización de tuercas y pernos, y efectos de lubricación en la integridad de las uniones",
+  "Evaluar la eficacia de la frecuencia, regímenes e instrucciones de inspección y vigilancia de las uniones hasta que se garantice su integridad respecto a los casos de carga reales",
+  "Revisar las técnicas de inspección actuales para identificar fallos por fatiga en barras de estiramiento de vía permanente y sus soportes asociados"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

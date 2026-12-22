@@ -1,0 +1,48 @@
+{
+ "id": "uk-1112",
+ "pais": "GB",
+ "erail_id": "UK-1112",
+ "md_es": "md-es/UK/2011/120227_R032012_Clapham-Earlsfield_08032011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2012",
+ "titulo": "Dos incidentes con trabajadores en vía entre Clapham Junction y Earlsfield, 8 de marzo de 2011",
+ "fecha_suceso": "2011-03-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Clapham Junction / Earlsfield",
+  "provincia": null,
+  "pk": null,
+  "linea": "Líneas Wessex (Down Main Fast)",
+  "texto": "Línea Down Main Fast entre las estaciones de Clapham Junction y Earlsfield. Primer incidente en 4 millas 14 cadenas; segundo incidente en 4 millas 76 cadenas."
+ },
+ "entidades": [
+  "Network Rail",
+  "South West Trains"
+ ],
+ "resumen": "El 8 de marzo de 2011, dos cuadrillas de mantenimiento de vía de Network Rail fueron implicadas en incidentes con trenes en la línea Down Main Fast entre Clapham Junction y Earlsfield. Las cuadrillas estaban estableciendo una restricción de velocidad de emergencia (ESR) tras detectar un defecto en el raíl, trabajando tras la devolución tardía de una ventana de intervención. En ambos casos, el señalero no era consciente de la presencia del personal en vía y señalizó trenes mientras los trabajadores seguían en la zona. El primer tren rebasó sorpresivamente a la primera cuadrilla; el segundo tren aplicó frenos de emergencia ante la segunda cuadrilla. No hubo víctimas.",
+ "causa_directa": "El personal implicado no siguió las normas para establecer sistemas de trabajo seguros y adecuados. En ambos casos, el señalero no era consciente de la presencia del personal en la vía y señalizó trenes a lo largo de la línea Down Main Fast mientras los trabajadores seguían en ella.",
+ "causas_sistemicas": "Combinación de factores: carga de trabajo excesiva, presión por terminar el trabajo, cansancio y/o fatiga, complejidad de las normas, ausencia de verificación de los arreglos por parte de un tercero, ineficacia del proceso de gestión de competencias de Network Rail y escasez de personal.",
+ "recomendaciones": [
+  "Recomendación a Network Rail sobre los arreglos para llevar a cabo trabajos no planificados y/o de emergencia",
+  "Recomendación a Network Rail sobre la presión sobre quienes son responsables de establecer los arreglos de protección para el acceso al ferrocarril en situaciones de emergencia",
+  "Recomendación a Network Rail sobre la carga de trabajo de los Jefes de Sección de Vía",
+  "Recomendación a Network Rail sobre la competencia del personal en situaciones que se encuentran con poca frecuencia",
+  "Recomendación a Network Rail sobre la confirmación al señalero de que se ha establecido una restricción de velocidad de emergencia"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-03-08",
+ "titulo_erail": "Other, 08/03/2011, Between Clapham Junction and Earlsfield stations, London (United Kingdom)",
+ "ubicacion_erail": "Between Clapham Junction and Earlsfield stations, London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (linea_entre), no contrastado con la red del país",
+ "lat": 51.4534311,
+ "lng": -0.17910605,
+ "metodo_geo": "linea_entre",
+ "geo_nota": "entre Clapham Junction y Earlsfield"
+}

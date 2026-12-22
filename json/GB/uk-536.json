@@ -1,0 +1,46 @@
+{
+ "id": "uk-536",
+ "pais": "GB",
+ "erail_id": "UK-536",
+ "md_es": "md-es/UK/2008/Poplar_Farm_01072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "14/2009",
+ "titulo": "Casi accidente en el paso a nivel de Poplar Farm, Attleborough, Norfolk, 1 de julio de 2008",
+ "fecha_suceso": "2008-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Attleborough",
+  "provincia": "Norfolk",
+  "pk": "107 millas 21 cadenas (medido desde London Liverpool Street)",
+  "linea": "Ely–Norwich",
+  "texto": "Paso a nivel de Poplar Farm, vía ascendente hacia Ely, 78 cadenas al oeste de la estación de Attleborough"
+ },
+ "entidades": [
+  "Network Rail Infrastructure Limited",
+  "East Midlands Trains"
+ ],
+ "resumen": "Un scooter de movilidad fue conducido hasta el paso a nivel privado de Poplar Farm y entró en el camino del tren 1M30 (Norwich–Liverpool Lime Street) en aproximación. El guardián del paso a nivel abrió las barreras a pesar de que el indicador de la vía ascendente mostraba «tren en sección», confundiendo la ubicación del tren. El maquinista vio el scooter pero no pudo detener el tren a tiempo. El scooter se apartó antes de la llegada del tren sin heridos ni daños.",
+ "causa_directa": "El guardián del paso a nivel abrió las barreras cuando el indicador de la vía ascendente mostraba «tren en sección», confundiendo incorrectamente la posición del tren y creyendo erróneamente que el tren se encontraba en la otra sección o ya había pasado.",
+ "causas_sistemicas": "Procedimientos de operación del paso a nivel que no reducían suficientemente la posibilidad de confusión por parte del guardián sobre la ubicación del tren indicada por los indicadores; vegetación que ocultaba la vista de los trenes aproximándose; método de inspección y evaluación de riesgos del paso a nivel que no contemplaba adecuadamente los factores locales de operación ni cambios en los niveles de tráfico.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe revisar sus procedimientos para la operación del paso a nivel de Poplar Farm con el objetivo de identificar mejoras que reduzcan la posibilidad de que se cometan errores en la operación del paso a nivel, incluyendo la consideración de los niveles actuales y futuros de tráfico rodante y ferroviario, y medidas para reducir la probabilidad de que los guardianes confundan la ubicación de los trenes indicada por «tren en sección».",
+  "Recomendación 2: Network Rail debe revisar su método actual de inspección de pasos a nivel para tener en cuenta factores locales relacionados con el método de operación de los pasos a nivel y cambios en los niveles de tráfico, informando a los evaluadores de riesgo de cualquier cambio identificado que probablemente aumente el riesgo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-07-01",
+ "titulo_erail": "Level crossing accident, 01/07/2008, Poplar Farm level crossing, Attleborough, Norfolk (United Kingdom)",
+ "ubicacion_erail": "Poplar Farm level crossing, Attleborough, Norfolk",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5144457,
+ "lng": 1.0221941,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Attleborough",
+ "estacion": "Attleborough"
+}

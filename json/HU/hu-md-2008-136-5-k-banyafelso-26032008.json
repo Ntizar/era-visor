@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2008-136-5-k-banyafelso-26032008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-136-5_köbanyafelso-26032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-0136-5",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 44405 en la estación de Kőbánya-felső (Hungría)",
+ "fecha_suceso": "2008-03-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kőbánya-felső",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal n.º 80",
+  "texto": "Estación de Kőbánya-felső, desvío n.º 22, vías XIII y XIV"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Cargo Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 26 de marzo de 2008 a las 01:18, el tren internacional de mercancías n.º 44405, operado por MÁV Cargo Zrt., descarriló al entrar en la estación de Kőbánya-felső por la vía XIII. El descarrilamiento se produjo en el desvío n.º 22, donde los vagones gemelos de transporte de automóviles n.os 15 y 16 derraparon y el vagón n.º 15 chocó contra vagones almacenados en la vía XIV. La causa fue la apertura del carril de punta del desvío durante el paso del tren. No hubo lesiones personales; los daños afectaron a la vía y a los vehículos, con unos 200 metros de daño en la subestructura.",
+ "causa_directa": "La apertura de la aguja n.º 22, accionada manualmente en el lugar, durante el paso del tren. El carril de punta no estaba adecuadamente adherido al carril de base y bajo el peso del vagón n.º 15 se separó, permitiendo que los vagones posteriores se desviaran a otra vía.",
+ "causas_sistemicas": "La operación del tráfico de trenes y su documentación en la estación no se realizó conforme a las instrucciones vigentes. El conocimiento de algunos empleados sobre conceptos fundamentales era incierto, y las disposiciones de la Instrucción n.º F.2 no se aplicaban debido a la falta de conocimientos y a malas prácticas consolidadas. La llevanza del libro de anotaciones en la torre n.º II fue imprecisa en varias ocasiones.",
+ "recomendaciones": [
+  "La KBSZ llama la atención de las organizaciones involucradas en la operación del transporte ferroviario sobre la importancia de las verificaciones integradas en el proceso de trabajo exhaustivo, prestando atención especial al cumplimiento de las instrucciones, la eliminación de prácticas incorrectas y el mantenimiento de un nivel adecuado de conocimientos teóricos y prácticos profesionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4917627,
+ "lng": 19.1330048,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kőbánya felső",
+ "estacion": "Kőbánya felső"
+}

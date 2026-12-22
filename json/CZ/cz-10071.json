@@ -1,0 +1,42 @@
+{
+ "id": "cz-10071",
+ "pais": "CZ",
+ "erail_id": "CZ-10071",
+ "md_es": "md-es/CZ/2021/CZ-10071 - 220616_Interim_statement_Cercany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10071",
+ "titulo": "Colisión tras circulación no autorizada de maniobra más allá de la señal Se12 en la estación de Čerčany",
+ "fecha_suceso": "2021-06-18",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Čerčany",
+  "provincia": null,
+  "pk": "143,882",
+  "linea": null,
+  "texto": "Vía ferroviaria de categoría de ámbito nacional, km 143,882; colisión producida en el km 143,756 en la vía de estación n.º 5c"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Drážní inspekce)"
+ ],
+ "resumen": "El 18 de junio de 2021 a las 10:10 h, en la estación ferroviaria de Čerčany (km 143,882), se produjo una circulación no autorizada de una maniobra más allá del nivel de la señal Se12. Posteriormente, en el km 143,756, la maniobra colisionó con el tren regional de pasajeros Os 9010 que se encontraba detenido en la vía de estación n.º 5c. La Inspección Ferroviaria inició la investigación el mismo día del suceso y ha publicado información sobre el progreso de la misma.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de progreso de la investigación (según § 53e, apartado 2, de la Ley núm. 266/1994 Sb.). Se han realizado inspecciones del lugar, análisis de registradores de velocidad, pruebas de frenado de locomotoras serie 742 y análisis normativos.",
+ "fecha": "2021-06-18",
+ "titulo_erail": "Train collision, 18-06-2021, Čerčany station,Czech Republic",
+ "ubicacion_erail": "Čerčany station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8507288,
+ "lng": 14.7019209,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čerčany",
+ "estacion": "Čerčany"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-fi-09-03-2007-b3-07r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/FI 09.03.2007 B3-07R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B3/2007R",
+ "titulo": "Accidente en paso a nivel entre automóvil y autobús ferroviario con dos fallecidos en Särkisalmi, Parikkala",
+ "fecha_suceso": "2007-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia meridional (Karelia del Sur)",
+  "pk": null,
+  "linea": "Savonlinna–Parikkala",
+  "texto": "Paso a nivel sin vigilancia de Sinkonen, núcleo urbano de Särkisalmi, Parikkala"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Ratahallintokeskus (Administración de la Vía Férrea)",
+  "Rautatievirasto (Oficina Ferroviaria)"
+ ],
+ "resumen": "El 9 de marzo de 2007 a las 16:13 se produjo un accidente en el paso a nivel sin vigilancia de Sinkonen, en Särkisalmi (Parikkala), entre un automóvil Mercedes Benz 190D y un autobús ferroviario Dm12 que cubría la ruta Savonlinna–Parikkala. El conductor y un pasajero del automóvil fallecieron; el tren sufrió daños menores y no hubo heridos en el convoy. El automóvil quedó totalmente destrozado tras ser impactado por el lateral del tren a 75 km/h. El paso a nivel carecía de señales STOP y dispositivos de aviso, y los requisitos de visibilidad no se cumplían en ninguna dirección.",
+ "causa_directa": "El conductor del automóvil no miró con la suficiente diligencia hacia la vía al entrar en el paso a nivel. También pudo influir el hecho de que el conductor pudiera haberse asegurado de que el paso estaba libre ya mientras circulaba por la carretera Melkoniementie, paralela a la vía, y no volviera a mirar al llegar al cruce.",
+ "causas_sistemicas": "Los requisitos de visibilidad del paso a nivel no se cumplían en ninguna dirección (visibilidad izquierda era de 410 m frente a los 660 m requeridos). El paso a nivel no contaba con dispositivos de aviso ni señales STOP. La carretera Melkoniementie discurría en paralelo a la vía a solo 14 metros del cruce, lo que podía inducir al conductor a confiar en una comprobación visual previa. El ángulo entre la vía y la carretera era de 60°, dificultando la visibilidad.",
+ "recomendaciones": [
+  "[S237] Eliminar el paso a nivel de Sinkonen situado en el núcleo urbano de Särkisalmi.",
+  "Si el paso a nivel no se elimina, instalar dispositivos de aviso conforme al punto 9.2.1.3 de las Disposiciones y Directrices Técnicas Ferroviarias (RAMO).",
+  "Si el paso a nivel no se elimina ni se equipa con dispositivos de aviso, despejar las zonas de visibilidad conforme a disposiciones del mantenedor de la carretera.",
+  "Si el paso a nivel no se elimina, prolongar la zona de limitación de velocidad de 70 km/h en la dirección de Savonlinna más allá del paso a nivel de Sinkonen."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

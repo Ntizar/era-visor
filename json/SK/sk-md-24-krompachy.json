@@ -1,0 +1,41 @@
+{
+ "id": "sk-md-24-krompachy",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2018/24_Krompachy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10586/2018/SŽDD/13036",
+ "titulo": "Paso de señal que prohíbe la marcha por tren R 763 ZSSK en NŽST Krompachy, Eslovaquia",
+ "fecha_suceso": "2018-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "NŽST Krompachy",
+  "provincia": null,
+  "pk": "143,936",
+  "linea": "105A Košice - Kraľovany",
+  "texto": "Vía n.º 1, pk 143,936, junto al andén n.º 1"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 08.01.2018 a las 06:16 h, el tren R 763 ZSSK no se detuvo en el lugar designado para el descenso y ascenso de pasajeros en la NŽST Krompachy, pese a tener parada programada según el ZCP n.º 105. El jefe de tren accionó el freno de emergencia al percatarse de que el tren no se detenía. El tren se detuvo 520 metros más allá del final del andén n.º 1. No hubo daños materiales ni lesiones, pero se produjeron retrasos de 19 minutos en el tren R 763 y 2 minutos en el tren Os 7807.",
+ "causa_directa": "Negligencia del maquinista, quien no ejecutó la corrección del horario de circulación (ZCP) n.º 105 y no detuvo el tren R 763 ZSSK en la estación NŽST Krompachy en el lugar designado para el descenso y ascenso de pasajeros.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "La Autoridad de Transporte (Dopravný úrad), como Organismo Nacional de Seguridad, examinará cómo ZSSK garantiza que los maquinistas estén informados de los cambios en el horario de circulación y las normativas pertinentes, así como la eficacia de las inspecciones realizadas en 2017.",
+  "Notificar los hallazgos y medidas adoptadas al MDV SR antes del 31.7.2018."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

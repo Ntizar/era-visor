@@ -1,0 +1,53 @@
+{
+ "id": "be-md-be-15-02-2010-rapport-nl",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2010/BE 15 02 2010 rapport_NL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre los trenes E3678 y E1707 en Buizingen (Bélgica), 15 de febrero de 2010",
+ "fecha_suceso": "2010-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Buizingen",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 96",
+  "texto": "Entre la estación de Halle y la parada no vigilada de Buizingen, vía A de la línea 96"
+ },
+ "entidades": [
+  "NMBS",
+  "Infrabel"
+ ],
+ "resumen": "El 15 de febrero de 2010 a las 8h28m19s, los trenes E3678 (cercanías Lovaina–Bruselas) y E1707 (Quiévrain–Liège), explotados por NMBS, chocaron casi frontalmente entre la estación de Halle y la parada no vigilada de Buizingen en la línea 96. El tren E3678, tras detenerse en el andén de Buizingen, rebasó la señal principal H-E.1 que estaba en posición cerrada (roja) a unos 60 km/h, colisionando con el tren E1707 que circulaba por la vía B. La investigación determinó que la señal H-E.1 estuvo probablemente en rojo durante todo el arranque y aceleración del tren E3678, sin que se identificara causa física alguna para una aparición prematura de señal verde.",
+ "causa_directa": "El tren E3678 rebasó la señal principal H-E.1 en posición cerrada (roja) a unos 60 km/h, colisionando con el tren E1707 que cruzaba su trayectoria en la vía B de la línea 96. No se identificó ninguna causa física que explicara una aparición prematura de señal verde.",
+ "causas_sistemicas": "Subestimación del riesgo de cruce de señales cerradas durante la última década; implementación lenta del sistema VBS (Sistema de Gestión de la Seguridad); falta de un detector de señales que advirtiera a tiempo a los maquinistas del cruce de señales cerradas; deficiencias en la interfaz entre los distintos actores presentes en la infraestructura; el sistema Gong-Fluit no preveía parada automática al rebasar una señal en rojo.",
+ "recomendaciones": [
+  "Aceleración del programa de inversiones previsto TBL1+ (destinatario: NMBS)",
+  "Inversión acelerada en ETCS (destinatario: NMBS)",
+  "Instalación de una luz de memoria en los vehículos equipados con el sistema Gong-Fluit (destinatario: NMBS)",
+  "Apoyo a los maquinistas (destinatario: NMBS)",
+  "Modificación del material rodante equipado con el sistema Gong-Fluit (destinatario: Infrabel)",
+  "Sensibilización en el marco de los cruces de señales (destinatario: Infrabel)",
+  "Estrategia TBL1+ 2009-2015 (destinatario: Infrabel)",
+  "STM Siemens ETCS / TBL1+ (destinatario: Infrabel)",
+  "Estrategia ETCS 2010-2025 (destinatario: Infrabel)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7513515,
+ "lng": 4.2583879,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Buizingen",
+ "estacion": "Buizingen"
+}

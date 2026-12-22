@@ -1,0 +1,49 @@
+{
+ "id": "pt-5681",
+ "pais": "PT",
+ "erail_id": "PT-5681",
+ "md_es": "md-es/PT/2018/PT 05.06.2018 RI_F2019_02_Inv_Colhida LSA_pub.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F2019/02",
+ "titulo": "Atropellamiento de trabajador por material móvil en la estación de Lisboa Santa Apolónia, el 05-06-2018",
+ "fecha_suceso": "2018-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Lisboa Santa Apolónia",
+  "provincia": "Lisboa",
+  "pk": null,
+  "linea": null,
+  "texto": "Parque de material rodante (PMC) de la estación de Lisboa Santa Apolónia"
+ },
+ "entidades": [
+  "Comboios de Portugal, E.P.E. (CP)",
+  "ETFCP",
+  "Grupo 8"
+ ],
+ "resumen": "Un trabajador vigilante fue atropellado y fallecido por material rodante en maniobras dentro del parque de material móvil de la estación de Lisboa Santa Apolónia, el 5 de junio de 2018. El vigilante cruzaba las vías sin haber sido advertido de la maniobra en curso, lo que constituyó una transgresión de rutina. La investigación identificó la falta de formación específica en seguridad ferroviaria del trabajador y la ausencia de medidas de protección adecuadas para peatones que circulan por el parque de material.",
+ "causa_directa": "El vigilante no recibió formación específica de seguridad en contexto ferroviario y cruzó las vías sinpercatarse de la aproximación de la unidad motora en maniobras, incurriendo en una transgresión de rutina.",
+ "causas_sistemicas": "Falta de formación específica en seguridad ferroviaria del personal de vigilancia contratado por empresas subcontratistas; rotación elevada del personal proveedor de servicios; condiciones de seguridad deficientes en el parque de material móvil de Santa Apolónia (falta de pasos peatonales definidos, iluminación insuficiente); presión operativa derivada de la degradación del parque de material móvil que genera tiempos de maniobra ajustados.",
+ "recomendaciones": [
+  "Formación en seguridad ferroviaria a todos los vigilantes que desempeñan funciones en instalaciones con entorno ferroviario (destinatario: Grupo 8 / empresa de vigilancia)",
+  "Implementación de medidas de ingeniería para mitigar el riesgo de cruce de vías en el PMC (pasos peatonales, señalización, iluminación) (destinatario: CP)",
+  "Revisión de la evaluación de riesgos del PMC de Santa Apolónia (destinatario: Grupo 8)",
+  "Suspensión de rondas que impliquen cruce de vías férreas mientras no se implementen medidas de ingeniería (destinatario: Grupo 8)"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-05",
+ "titulo_erail": "Accident to persons caused by RS in motion, 05-06-18, Lisboa - Santa Apolónia (Portugal)",
+ "ubicacion_erail": "Lisboa - Santa Apolónia",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 38.7137802,
+ "lng": -9.1229108,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lisboa Santa Apolónia",
+ "estacion": "Lisboa Santa Apolónia"
+}

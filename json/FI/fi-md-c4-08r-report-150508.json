@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-c4-08r-report-150508",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C4-08R-Report-150508.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C4/2008R",
+ "titulo": "Descarrilamiento de un vagón cisterna durante maniobras en Ykspihlaja, Kokkola, el 15.5.2008",
+ "fecha_suceso": "2008-05-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ykspihlaja",
+  "provincia": "Kokkola",
+  "pk": null,
+  "linea": "red ferroviaria industrial de Ykspihlaja",
+  "texto": "Estación de clasificación de Ykspihlaja, zona industrial de Kokkola, cerca del paso a nivel"
+ },
+ "entidades": [
+  "VR Cargo",
+  "VR-Yhtymä Oy",
+  "Outokumpu"
+ ],
+ "resumen": "Un vagón cisterna cargado con ácido sulfúrico descarriló el 15 de mayo de 2008 a las 17:28 durante maniobras de empuje en la estación de clasificación de Ykspihlaja, Kokkola. Durante el empuje se forzó la apertura del desvío V012 bajo los vagones; al traccionar, las agujas volvieron a su posición original y el bogie trasero del penúltimo vagón fue dirigido a otra vía, provocando el descarrilamiento. Tres vagones sufrieron daños, así como la vía y el desvío (32 metros de vía y el desvío debieron renovarse). No hubo víctimas ni daños personales.",
+ "causa_directa": "Apertura forzada del desvío V012 durante el empuje de los vagones. El desvío abierto se desplazó lateralmente a su posición inicial bajo el vagón mientras se traccionaba, dirigiendo el segundo bogie a otra vía y provocando el descarrilamiento. La vigilancia durante el empuje no se realizó de forma adecuada.",
+ "causas_sistemicas": "Los desvíos de la estación de clasificación son de operación manual y sin posiciones básicas, lo que aumenta la dependencia de la memoria del personal. El aumento del tráfico y la longitud de las unidades de maniobras incrementan la presión operativa. La presencia de un paso a nivel con tráfico intenso dificulta el desplazamiento de largos grupos de vagones. Varias unidades de maniobras comparten las mismas vías y desvíos.",
+ "recomendaciones": [
+  "El Centro de Investigación de Accidentes recuerda a los operadores que los movimientos de empuje de largos grupos de vagones deberían realizarse con un vigilante en el estribo del último vagón visto desde la dirección de empuje, si el equipamiento del material rodante lo permite. Si no es posible viajar con el vagón, la vigilancia debería realizarse caminando al lado de la unidad durante el movimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

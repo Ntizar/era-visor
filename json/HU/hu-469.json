@@ -1,0 +1,47 @@
+{
+ "id": "hu-469",
+ "pais": "HU",
+ "erail_id": "HU-469",
+ "md_es": "md-es/HU/2007/2007-400-5_Pestszentlorinc-02112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007-400-5",
+ "titulo": "Colisión de camiones de obra con trenes en la estación de Pestszentlőrinc (Hungría)",
+ "fecha_suceso": "2007-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pestszentlőrinc",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Pestszentlőrinc, lugar del futuro andén entre la nueva primera vía y la segunda vía en servicio"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Cargo Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 2 de noviembre de 2007, durante las obras de renovación de la estación de Pestszentlőrinc, un camión que transportaba material para la construcción de un andén, circulando en marcha atrás prolongada entre dos vías, colisionó con el tren de mercancías 63203 a las 09:24. Tras la restauración del tráfico, el mismo accidente se repitió 4 horas y 22 minutos después con el tren 6205 a las 13:46. No hubo lesiones personales; los vehículos sufrieron daños menores y 51 trenes acumularon un retraso total de 3301 minutos.",
+ "causa_directa": "No se garantizó la delimitación adecuada de la trayectoria de los vehículos de carretera respecto al perfil de gálibo de la vía ferroviaria en servicio, y no se estableció coordinación con el empleado de tráfico para evitar el uso del gálibo cuando circulaba tráfico ferroviario.",
+ "causas_sistemicas": "El personal, incluido el jefe de obra, no conocía adecuadamente las normas ferroviarias. La documentación de seguridad no estaba disponible en el lugar de trabajo. El acta de entrega del área contenía prescripciones genéricas e imprecisas. La organización del trabajo con múltiples subcontratistas carecía de supervisión adecuada. A pesar del primer accidente no se adoptaron medidas correctivas antes del segundo.",
+ "recomendaciones": [
+  "RA-2007-0400-5-01: Se recomienda a la Autoridad Nacional de Transporte que controle con mayor frecuencia el cumplimiento normativo de los trabajos de construcción ferroviaria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-11-02",
+ "titulo_erail": "Trains collision with an obstacle, 02/11/2007, Line 100: Pestszentlorinc station (Hungary)",
+ "ubicacion_erail": "Line 100: Pestszentlorinc station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4548436,
+ "lng": 19.1827618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pestszentlőrinc",
+ "estacion": "Pestszentlőrinc"
+}

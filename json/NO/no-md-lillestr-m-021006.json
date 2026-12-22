@@ -1,0 +1,46 @@
+{
+ "id": "no-md-lillestr-m-021006",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Lillestrøm-021006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2008/04",
+ "titulo": "Descarrilamiento del tren de pasajeros n.º 1606 por rotura de aguja en la estación de Lillestrøm",
+ "fecha_suceso": "2006-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lillestrøm",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hovedbanen / Kongsvingerbanen",
+  "texto": "Zona de cambios de agujas en el extremo norte de la estación de Lillestrøm, entre las vías 6 y 7, a aprox. 50 m al norte del final del andén"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket (Administración Nacional Ferroviaria de Noruega)"
+ ],
+ "resumen": "El lunes 2 de octubre de 2006 a las 07:02, el tren de pasajeros n.º 1606, un conjunto múltiple unitario clase 72 (n.º 72015) procedente de Eidsvoll con destino a Oslo S, descarriló al pasar sobre un doble cambio de agujas en la estación de Lillestrøm a unos 35 km/h. La causa fue la rotura de una lengüeta de aguja (cambio n.º 47/20) que presentaba una zona previa de fatiga no detectada. Nadie resultó herido y los daños fueron moderados. El examen metalúrgico determinó que la aguja estaba fabricada con acero R260 en lugar del R350HT exigido por la normativa vigente desde 1996.",
+ "causa_directa": "El tren pasó sobre una lengüeta de aguja rota en el talón (cambio n.º 47/20), con las secciones desplazadas lo suficiente para provocar el levantamiento de la pestaña de la rueda motriz del riel. La rotura se originó por fatiga a partir de grietas o picaduras de corrosión, posiblemente agravada por tensiones elevadas debidas a la alta carga de tráfico y a la geometría particular del enlace de agujas dobles.",
+ "causas_sistemicas": "El sistema de control y mantenimiento del JBV no detectó el desarrollo de la avería: la pestaña de base de las lengüetas de aguja no se examinaba rutinariamente con ultrasonidos ni mediante comprobaciones periódicas programadas. Se permitió el uso de lengüetas de acero R260 en lugar de R350HT mediante dispensas al reglamento técnico JD 530. Los procesos de adaptación local de los procedimientos genéricos de mantenimiento no funcionaron como se requería, y la normativa central carecía de disposiciones explícitas para la comprobación de grietas en agujas de desvío.",
+ "recomendaciones": [
+  "JB n.º 2008/08T — A la Inspección Nacional de Ferrocarriles: ordenar a la Administración Nacional Ferroviaria de Noruega que evalúe si sus normativas para la comprobación de desvíos deberían incluir disposiciones explícitas para la comprobación de grietas, especificando métodos, zonas, frecuencia y requisitos de documentación.",
+  "JB n.º 2008/09T — A la Inspección Nacional de Ferrocarriles: ordenar a la Administración Nacional Ferroviaria de Noruega que evalúe si las directrices para la adaptación local de los procedimientos de trabajo genéricos para la comprobación y el mantenimiento de los desvíos son adecuadas y se aplican como se pretende."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9534148,
+ "lng": 11.0451526,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lillestrøm",
+ "estacion": "Lillestrøm"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-2341",
+ "pais": "HU",
+ "erail_id": "HU-2341",
+ "md_es": "md-es/HU/2013/HU 26.05.2013 2013_394_5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-394-5",
+ "titulo": "Paso de señal a autorización en la estación de Városföld por el tren n.º 780-1, Hungría",
+ "fecha_suceso": "2013-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Városföld",
+  "provincia": null,
+  "pk": null,
+  "linea": "Baja – Kecskemét",
+  "texto": "Señal de salida K1 de la estación de Városföld, corte del desvío n.º 6"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 26 de mayo de 2013, el tren de pasajeros n.º 780-1 sobrepasó la señal individual de salida «K1» de la estación de Városföld, que indicaba señal de prohibición de continuar, y cortó el desvío n.º 6, entrando en la vía de salida cerrada del tren n.º IC709. El maquinista percibió la señal roja a unos 25 m y aplicó frenado de emergencia, deteniéndose a 76 m tras la señal. No se produjeron lesiones ni daños materiales. El suceso se debió a que el maquinista no observó la señal de salida ni ignoró las llamadas del EÉVB, y a que el jefe de tren dio la señal de «Listo para la partida» sin verificar la señal de salida.",
+ "causa_directa": "El maquinista del tren n.º 780-1 no observó la posición de la señal de salida K1 ni la posición correcta del desvío n.º 6, e ignoró las llamadas de alerta acelerada del EÉVB.",
+ "causas_sistemicas": "El jefe de tren dio la señal «Listo para la salida» sin haberse cerciorado de la señal de la señal de salida, transmitiendo información errónea al maquinista. El maquinista hablaba por teléfono móvil durante la conducción, lo que le distrajo. La normativa vigente sobre la transferencia de información entre jefe de tren y maquinista genera una falsa sensación de seguridad y un trabajo rutinario que aumenta la probabilidad de omisión de la señal de salida.",
+ "recomendaciones": [
+  "Revisión de las normas relativas a la autorización de los conductores de locomotoras de los trenes para la salida y el paso, dirigida a la Autoridad Nacional de Transporte (Nemzeti Közlekedési Hatóság) ante la empresa ferroviaria responsable de la Instrucción de Circulación F.2"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-05-26",
+ "titulo_erail": "Spad, 5/26/2013, Városföld (Hungary)",
+ "ubicacion_erail": "Városföld",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.8158425,
+ "lng": 19.7535973,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Városföld",
+ "estacion": "Városföld"
+}

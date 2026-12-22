@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2010-128-5-zarojel-miskolc-15032010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-128-5_zarojel_Miskolc -15032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-128-5",
+ "titulo": "Descarrilamiento de tren de mercancías n.º 53410 en Miskolc-Rendező (Hungría) por fractura de cojinete de eje",
+ "fecha_suceso": "2010-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Miskolc-Rendező",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest-Miskolc",
+  "texto": "Antes del punto de cruce n.º 520 de la estación de Miskolc-Rendező, tren con destino a Bánrévé"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungária Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 15 de marzo de 2010, el tren de mercancías n.º 53410 que partía de la estación de Miskolc-Rendező hacia Bánrévé descarriló antes del punto de cruce n.º 520. Los vagones 23, 24 y 25 se descarrilaron tras la caída del alojamiento del cojinete del eje n.º 6 del vagón cisterna Zas n.º 24, de propiedad polaca. La avería del cojinete ya existía desde hace tiempo y no pudo ser detectada mediante inspecciones habituales. No hubo lesiones personales ni vertidos de materiales peligrosos.",
+ "causa_directa": "La fractura del eje trasero del vagón cisterna Zas n.º 3351 795 2507-6 como resultado final de una avería preexistente en el cojinete, que provocó la caída del alojamiento del cojinete y la consiguiente pérdida de carga sobre la rueda, causando el descarrilamiento.",
+ "causas_sistemicas": "Deficiencias en el sistema de mantenimiento del vagón: documentación incompleta del propietario, certificados que no cumplían los requisitos reglamentarios, falta de trazabilidad del kilometraje y reutilización de tornillos sin sustitución durante la reparación de cojinetes.",
+ "recomendaciones": [
+  "A las empresas de mantenimiento y propietarias del vagón: mantener una cooperación más eficaz en relación con la calidad de las actividades de mantenimiento, formación y sistema de documentación.",
+  "Al propietario del vagón: determinar instrucciones relativas a la reparación de cojinetes conforme a la normativa legal y especificaciones técnicas.",
+  "A las empresas implicadas: la documentación debe cumplir con las prescripciones del reglamento ministerial correspondiente.",
+  "Al propietario del vagón: unificar el sistema de documentación utilizado durante el mantenimiento.",
+  "A las empresas de mantenimiento: durante la reparación y el mantenimiento de los cojinetes, se sustituyan los tornillos por nuevos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

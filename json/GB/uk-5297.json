@@ -1,0 +1,44 @@
+{
+ "id": "uk-5297",
+ "pais": "GB",
+ "erail_id": "UK-5297",
+ "md_es": "md-es/UK/2017/UK 20.03.2017 R192017_171213_East_Somerset_Junction.md",
+ "modelo": "qwen4-max",
+ "expediente": "19/2017",
+ "titulo": "Descarrilamiento de un tren de mercancías en East Somerset Junction, entre Westbury y Castle Cary",
+ "fecha_suceso": "2017-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "East Somerset Junction",
+  "provincia": null,
+  "pk": null,
+  "linea": "Up Westbury / East Somerset Branch (WEY / ESB)",
+  "texto": "Tramo corto de vía bidireccional conocido como «Link Line» en East Somerset Junction, a 11 cadenas (221 m) del emplazamiento de la antigua estación de Witham; el tren se incorporaba a la línea Up Westbury desde la East Somerset Branch, en el emplazamiento de las antiguas agujas 945"
+ },
+ "entidades": [
+  "Network Rail",
+  "Mendip Rail Ltd"
+ ],
+ "resumen": "Aproximadamente a las 17:49 h del 20 de marzo de 2017, seis vagones (del 24.º al 29.º) del tren de mercancías 7Z15 de Mendip Rail, cargado con áridos desde la cantera de Merehead hacia la estación de clasificación de Acton, descarrilaron en East Somerset Junction mientras se incorporaban a la línea Up Westbury desde la East Somerset Branch. Los vagones 27.º y 28.º volcaron de costado y el tren se dividió entre los vagones 21.º y 22.º; los frenos se aplicaron automáticamente tras la rotura de un enganche y la parte delantera se detuvo en la línea Up Westbury. No hubo heridos, pero ambas líneas quedaron bloqueadas para la recuperación de los vagones y la reparación de la vía, reabriéndose el 24 de marzo. El descarrilamiento se debió a la pérdida de integridad de la vía por rotura progresiva de los tornillos de la base del raíl derecho bajo las cargas de los trenes de mercancías en curva, provocando separación de la anchura de vía.",
+ "causa_directa": "Pérdida de integridad de la vía: se perdió la fijación del raíl derecho por la rotura progresiva de los tornillos de la base bajo las cargas de los trenes de mercancías que transitaban por la curva, lo que condujo a una separación de la anchura de vía (gauge spread).",
+ "causas_sistemicas": "Diseño de vía subóptimo tras la sustitución de un juego de agujas (antiguas agujas 945) por vía continua en 2010; los signos de separación de la anchura de vía no fueron detectados en las inspecciones del personal del depósito de mantenimiento de vía de Westbury; el tramo no había sido objeto de mediciones geométricas obligatorias debido a errores en la identificación de la vía (GEOGIS) y en la planificación/enmienda de los RST por Asset Information Services, que dejaron la Link Line sin registrar por el tren de medición.",
+ "recomendaciones": [
+  "A Network Rail: mejorar los procedimientos para la conversión de juegos de agujas en vía continua.",
+  "A Network Rail: mitigar el riesgo en los lugares donde las agujas se han convertido previamente en vía continua.",
+  "A Network Rail: mejorar la planificación de la operación de los trenes de medición de geometría de vía.",
+  "A Network Rail: evaluar la ejecución de las actividades clave de mantenimiento de vía en el área de Westbury.",
+  "Punto de aprendizaje: reforzar la importancia de identificar la separación de la anchura de vía en tramos en curva que pueden estar sujetos a altas cargas laterales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Existe un descarrilamiento anterior en el mismo nudo (agujas 943B) el 10 de noviembre de 2008, informe RAIB 28/2009.",
+ "fecha": "2017-03-20",
+ "titulo_erail": "Train derailment, 20-03-17, East Somerset Junction (United Kingdom)",
+ "ubicacion_erail": "East Somerset Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

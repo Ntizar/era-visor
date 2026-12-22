@@ -1,0 +1,45 @@
+{
+ "id": "fr-md-beatt-2008-015-110908-fr",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/BEATT_2008_015-110908_FR.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2008-015",
+ "titulo": "Incendio a bordo de la lanzadera de mercancías Eurotunnel 7412 en el túnel bajo el Canal de la Mancha, 11/09/2008",
+ "fecha_suceso": "2008-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Folkestone – Coquelles (Canal de la Mancha)",
+  "texto": "Interior del túnel bajo el Canal de la Mancha, lanzadera de mercancías n.º 7412"
+ },
+ "entidades": [
+  "Eurotunnel"
+ ],
+ "resumen": "El 11 de septiembre de 2008 se produjo un incendio a bordo de la lanzadera de mercancías Eurotunnel 7412 mientras circulaba por el túnel bajo el Canal de la Mancha. Se activó el plan de emergencia binacional y se evacuaron los pasajeros y la tripulación hacia la terminal francesa. La investigación fue realizada conjuntamente por el BEA-TT (Francia) y el RAIB (Reino Unido). El suceso generó graves perturbaciones en la circulación y puso de manifiesto deficiencias en la evacuación, las telecomunicaciones, la lucha contra incendios y la gestión de la seguridad.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en los procedimientos de evacuación y comunicación durante emergencias; condiciones difíciles de recepción de radio en el interior del túnel; diseño subóptimo del sistema de mando de la ventilación; sobrecarga de trabajo en el Centro de Control Ferroviario (RCC); limitaciones en la capacidad de lucha contra incendios y en la puesta a tierra de la catenaria; insuficiente integración del sistema de gestión de la seguridad de Eurotunnel.",
+ "recomendaciones": [
+  "Rec. 10: Eurotunnel debería incorporar las conclusiones de esta investigación en el briefing y los procedimientos de formación de los inspectores RTM y EMS, revisando los puntos relativos al incumplimiento de procedimientos identificados.",
+  "Rec. 11: Eurotunnel debería revisar el diseño del sistema de mando de la ventilación para reducir la posibilidad de que los inspectores seleccionen una configuración subóptima.",
+  "Rec. 12: Eurotunnel debería garantizar el acceso inmediato del FDC al código postal de la zona de recepción de Longport.",
+  "Rec. 13: Eurotunnel, de acuerdo con los servicios de emergencia franceses y británicos, debería realizar un estudio para determinar la posibilidad de reducir el tiempo necesario para la puesta a tierra de la catenaria en situación de emergencia e implementar la mejor solución lo antes posible.",
+  "Rec. 14: Eurotunnel, conjuntamente con los servicios de emergencia, debería revisar su plan de emergencia y las disposiciones bilaterales correspondientes para que las personas que toman decisiones estratégicas dentro de las PCO dispongan inmediatamente de información precisa del lugar de los hechos.",
+  "Rec. 15: Eurotunnel, conjuntamente con los servicios de socorro, debería revisar sus métodos para que los incidentes de seguridad graves sean estudiados formalmente por las diversas partes implicadas y extraer lecciones de forma colectiva.",
+  "Rec. 16: Eurotunnel debería modificar el procedimiento RTM para incorporar la obligación formal de informar al Supervisor del RCC cuando se reciba un mensaje relativo a una alarma de incendio en una nave de camiones pesados y aclarar el desarrollo de las operaciones si se producen casi simultáneamente una alarma que afecte al material rodante y una alarma de Nivel 2."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe conjunto BEA-TT/RAIB publicado en noviembre de 2010. Incluye recomendaciones pendientes de incendios anteriores (1996 y 2006).",
+ "fecha": "2008-09-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

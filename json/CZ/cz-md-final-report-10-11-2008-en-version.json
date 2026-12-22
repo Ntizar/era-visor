@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-final-report-10-11-2008-en-version",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2008/Final report 10-11-2008-EN version.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3715/2008/DI",
+ "titulo": "Colisión del tren de pasajeros n.º 5307 con un tren de mercancías de maniobras entre Hlinsko v Čechách y Ždírec nad Doubravou",
+ "fecha_suceso": "2008-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ždírec nad Doubravou",
+  "provincia": null,
+  "pk": "27,634",
+  "linea": "Hlinsko v Čechách – Ždírec nad Doubravou",
+  "texto": "Vía libre entre las estaciones de Hlinsko v Čechách y Ždírec nad Doubravou, cerca del dispositivo de señalización «S» que marca el límite de la estación"
+ },
+ "entidades": [
+  "ČD Cargo, a.s.",
+  "Czech Railways (ČD)",
+  "Drážní úřad"
+ ],
+ "resumen": "Un tren de mercancías que realizaba operaciones de maniobras en la estación de Ždírec nad Doubravou sobrepasó el límite de la estación y se situó parcialmente más allá de la señal de entrada. El tren de pasajeros regional n.º 5307, que se aproximaba a la estación, colisionó con el tren de mercancías de maniobras en vía libre. Los trenes no descarrilaron. Hubo 4 heridos graves y 7 heridos leves entre los pasajeros, sin fallecidos.",
+ "causa_directa": "Error del maquinista al ignorar la señal del dispositivo de señalización «S» que marca el límite de la estación, más la organización incorrecta del transporte ferroviario por parte del personal de la estación, que permitió una maniobra más allá del hito kilométrico sin obtener el consentimiento de línea para el tramo adyacente.",
+ "causas_sistemicas": "Factor humano: infracción de las normas de explotación y procedimientos tecnológicos establecidos por el operador ferroviario. Deficiencias adicionales: el despachador de trenes no fue informado de la modificación del procedimiento de maniobras aprobado; el gestor de maniobras no pudo supervisar la operación por radio; el maquinista excedió sus cualificaciones profesionales al no estar familiarizado con las condiciones de la vía en ese tramo.",
+ "recomendaciones": [
+  "Dirigida a Drážní úřad (autoridad nacional de seguridad), fabricante y operadores de vehículos de conducción Clase 914 y similares: Modificar el diseño de las particiones acristaladas entre la sección de suelo bajo y el compartimento de pasajeros para garantizar que la resistencia de estas particiones en caso de colisión no sea inferior a la resistencia de otras particiones acristaladas, construcciones y accesorios en los compartimentos de pasajeros y cabinas de conducción."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7000629,
+ "lng": 15.8044146,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ždírec nad Doubravou",
+ "estacion": "Ždírec nad Doubravou"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-6075",
+ "pais": "CZ",
+ "erail_id": "CZ-6075",
+ "md_es": "md-es/CZ/2019/CZ-6075 - 20200317_Lipa_nad_Drevnici_190831.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3164/2019/DI",
+ "titulo": "Circulación no asegurada del tren regional Os 14226 y descarrilamiento en el desvío n.º 1sv en la estación de Lípa nad Dřevnicí",
+ "fecha_suceso": "2019-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lípa nad Dřevnicí",
+  "provincia": null,
+  "pk": "18,931",
+  "linea": "Vizovice – Otrokovice",
+  "texto": "Estación de ferrocarril Lípa nad Dřevnicí, desvío n.º 1sv, pk 18,931, vía férrea categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 31 de agosto de 2019, el tren regional de pasajeros Os 14226 circuló sin seguridad asegurada y descarriló en el desvío n.º 1sv al entrar en la estación de Lípa nad Dřevnicí. El desvío estaba equipado con un acoplador autorretornante y la aguja no había sido conmutada a la posición terminal para la dirección prioritaria de circulación. El jefe de estación no pudo establecer la señal de autorización en la señal de entrada L y no se aplicaron los procedimientos de bloqueo de agujas previstos para averías. El daño total ascendió a 791 897 Kč sin fallecidos ni heridos.",
+ "causa_directa": "Permiso para la circulación del tren por el desvío en modo de retorno automático que no había sido conmutado a la posición terminal para la dirección prioritaria de circulación.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía (SŽDC) para garantizar la seguridad durante la circulación del tren en el momento de la avería de la posición prioritaria del desvío en modo de retorno automático. No se detectó causa en el sistema de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-31",
+ "titulo_erail": "Train derailment, 31-08-19, Lípa nad Drevnicí station (Czech Republic)",
+ "ubicacion_erail": "Lípa nad Drevnicí station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2159543,
+ "lng": 17.7700137,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lípa nad Dřevnicí",
+ "estacion": "Lípa nad Dřevnicí"
+}

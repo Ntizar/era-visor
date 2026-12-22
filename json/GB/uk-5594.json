@@ -1,0 +1,48 @@
+{
+ "id": "uk-5594",
+ "pais": "GB",
+ "erail_id": "UK-5594",
+ "md_es": "md-es/UK/2018/R102018_180807_Loch_Eilt_22012018.md",
+ "modelo": "qwen4-max",
+ "expediente": "10/2018",
+ "titulo": "Desprendimiento de tierras y descarrilamiento del tren 1Y42 en Loch Eilt, cerca de Glenfinnan (Escocia)",
+ "fecha_suceso": "2018-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Glenfinnan",
+  "provincia": "Highlands (Tierras Altas de Escocia)",
+  "pk": null,
+  "linea": "West Highland (Glasgow–Mallaig), tramo de vía única entre Lochailort y Glenfinnan",
+  "texto": "A unas 19 millas 200 yardas (millaje medido desde Banavie), en una curva a la derecha de la vía única, unas cinco millas al oeste de Glenfinnan, junto a la orilla sur de Loch Eilt"
+ },
+ "entidades": [
+  "Network Rail (Scotland Route)",
+  "Fairhurst",
+  "Mitie",
+  "Scottish Environment Protection Agency (SEPA)"
+ ],
+ "resumen": "Sobre las 06:42 del lunes 22 de enero de 2018, el servicio de las 06:03 de Mallaig a Glasgow Queen Street (tren 1Y42, dos coches) colisionó a unos 40 mph (64 km/h) con los escombros de un desprendimiento que bloqueaba la vía única entre Lochailort y Glenfinnan. El vehículo delantero descarriló hacia la izquierda y se detuvo tras recorrer unos 30 metros entre los escombros, quedando inclinado y parcialmente sumergido en barro y agua; no hubo heridos entre pasajeros ni personal. Se estima que se filtraron unos 700 litros de combustible diésel, parte de los cuales fue arrastrado por el agua hacia el drenaje de la vía y llegó a Loch Eilt. El desprendimiento se originó en una ladera natural fuera de los límites del ferrocarril, a unos 80 m de la valla perimetral y 46 m sobre el nivel de la vía, por la combinación de lluvia y deshielo rápido de nieve, desbordando una valla atrapaescombros instalada en 2017. Debido a lo remoto e inaccesible del lugar, el personal de control de la contaminación no llegó hasta casi 29 horas después de la llamada de emergencia.",
+ "causa_directa": "El tren 1Y42 colisionó con los escombros de un desprendimiento de tierras que obstruía la vía mientras circulaba a unos 40 mph (64 km/h). Network Rail no era consciente del desprendimiento antes de que el tren llegara al mismo.",
+ "causas_sistemicas": "Las condiciones meteorológicas combinadas (lluvia y deshielo rápido de nieve, con posible descongelación de terreno previamente saturado) aumentaron el riesgo de inestabilidad de la ladera. Los procesos de tiempo adverso de Network Rail no valoraban el riesgo adicional de desprendimiento por deshielo de nieve y descongelación del terreno, porque el proceso de interpretación del pronóstico era insuficiente (el cambio brusco de temperatura no alcanzó el umbral de 13 °C para la alerta amarilla). Además, el emplazamiento no figuraba en la lista de ubicaciones vulnerables a desprendimientos por lluvia intensa, y la respuesta a la emergencia medioambiental se retrasó por deficiencias en los arreglos de contrato de llamada y en el acceso a la vía.",
+ "recomendaciones": [
+  "Network Rail: completar la evaluación de los medios para incorporar el deshielo de la nieve y la descongelación del terreno en los procesos de tiempo adverso aplicables a obras de tierra y, si se justifica, incluir mejoras de monitorización de estos efectos en la próxima generación de herramientas de información meteorológica para la gestión del riesgo de desprendimientos (dirigida también a la Office of Rail and Road).",
+  "Punto de aprendizaje: disponer de disposiciones eficaces y verificadas para los contratos de llamada, en particular los que cubren la respuesta a peligros medioambientales en zonas remotas e inaccesibles, incluyendo el acceso rápido y seguro del personal a la vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Acciones ya adoptadas o en curso: ampliación del programa de monitorización de laderas de Network Rail (piloto de 200 taludes de mayor riesgo desde mediados de 2018) e instalación de equipo de monitorización en el lugar del accidente antes de la reapertura; Scotland Route solicitó incluir el riesgo de deshielo de nieve en el pronóstico meteorológico diario. La SEPA se declaró en general satisfecha con la respuesta global al incidente de contaminación pese al inicio retrasado.",
+ "fecha": "2018-01-22",
+ "titulo_erail": "Train derailment, 22-01-18, Loch Eilt (United Kingdom)",
+ "ubicacion_erail": "Loch Eilt",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.8724192,
+ "lng": -5.4492711,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Glenfinnan",
+ "estacion": "Glenfinnan"
+}

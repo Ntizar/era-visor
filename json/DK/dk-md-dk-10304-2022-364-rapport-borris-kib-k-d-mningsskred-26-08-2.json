@@ -1,0 +1,46 @@
+{
+ "id": "dk-md-dk-10304-2022-364-rapport-borris-kib-k-d-mningsskred-26-08-2",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10304- 2022-364 Rapport Borris-Kibæk dæmningsskred (26-08-2022).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-364",
+ "titulo": "Derrumbe de un terraplén en Kibæk durante el paso de un tren regional el 26-08-2022",
+ "fecha_suceso": "2022-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kibæk",
+  "provincia": null,
+  "pk": "88,65",
+  "linea": "Skjern – Herning (tramo 35)",
+  "texto": "Terraplén en Borris-Kibæk pk 88,65, tramo 35 Skjern–Herning, antiguo puente de albañilería sobre cauce de agua"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El 26-08-2022 a las 17:43, el tren regional 5362 que circulaba de Skjern a Herning atravesó un terraplén parcialmente derrumbado en el pk 88,65 del tramo 35. Tras intensas lluvias, el agua provocó el colapso del terraplén alrededor de un paso de agua en fábrica (caja de piedra), arrastrando grandes partes del material bajo la vía. El tren cruzó la zona a 87 km/h sin poder detenerse a tiempo, dando un salto violento y causando golpes a varios pasajeros. Pocos minutos después del paso del tren, unos 10 metros del terraplén habían desaparecido. Los daños en el material y la infraestructura fueron extensos.",
+ "causa_directa": "El derrumbe del terraplén fue causado por la fuerte presión y circulación de agua tras un aguacero intenso, que colapsó el antiguo puente de albañilería sobre un cauce de agua en el pk 88,65, arrastrando el balasto y el terraplén bajo la vía.",
+ "causas_sistemicas": "Las inspecciones y el mantenimiento periódicos no constituyeron barreras suficientes para evitar que el tramo quedara intransitable. No se siguieron las normas operativas relativas a la gestión de alertas por chubascos locales. Banedanmark no activó el dispositivo de emergencia por lluvia porque los avisos de chubascos se consideraban imprecisos. Los jefes de estación y maquinistas carecían de conocimientos para evaluar cuándo la cantidad de agua podía ser crítica para la infraestructura. La documentación de reparaciones y evaluaciones de riesgos del terraplén y el paso de agua no estaba disponible. La circulación con vigilancia reforzada no exigía que los trenes pudieran detenerse antes de un obstáculo.",
+ "recomendaciones": [
+  "DK-2023 R 3: Que Trafikstyrelsen garantice que Banedanmark documente y archive información relevante para la seguridad relativa a reparaciones y evaluaciones de riesgos en los elementos de drenaje del ferrocarril, así como garantice la trazabilidad entre los elementos de drenaje y la información archivada.",
+  "DK-2023 R 3: Que Trafikstyrelsen garantice que Banedanmark examine si las normas de circulación con vigilancia reforzada (SR) y vigilancia durante la circulación con velocidad máxima de 40 km/h (ORF) en tramos con riesgo de verse afectados por agua, asentamientos de la vía, falta de balasto o deslizamientos en terraplenes, proporcionan protección suficiente frente a los peligros asociados a que los trenes recorran partes de la infraestructura intransitables."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-08-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.0322903,
+ "lng": 8.852003,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kibæk",
+ "estacion": "Kibæk"
+}

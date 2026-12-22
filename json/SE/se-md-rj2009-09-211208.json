@@ -1,0 +1,49 @@
+{
+ "id": "se-md-rj2009-09-211208",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2009_09-211208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-53/08",
+ "titulo": "Descarrilamiento con arrastre de vagones 73664 en la estación de Kimstad, condado de Östergötland",
+ "fecha_suceso": "2008-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kimstad",
+  "provincia": "Östergötland",
+  "pk": "200+900",
+  "linea": null,
+  "texto": "Estación de Kimstad, Elän 200+900, punto kilométrico en la medición longitudinal. Señal de entrada 55 hacia Kimstad."
+ },
+ "entidades": [
+  "TGOJ AB",
+  "Banverket"
+ ],
+ "resumen": "El 21 de diciembre de 2008 el conjunto de vagones 73664 superó la señal de entrada 55 hacia Kimstad con indicación «detención». Los vagones atravesaron la vía de protección, superaron el tope y se detuvieron aproximadamente 40 m después del final de la vía, descarrilándose la parte delantera e invadiendo la vía adyacente. La causa fue que la tubería principal no estaba abierta entre las dos locomotoras acopladas, lo que hizo insuficiente la capacidad de frenado. No hubo lesiones personales.",
+ "causa_directa": "La tubería principal no estaba abierta entre la primera y la segunda locomotora, por lo que la capacidad de frenado era insuficiente en relación con la velocidad a la que circulaba el conjunto de vagones, y estos superaron la señal de entrada 55 con indicación «stop».",
+ "causas_sistemicas": "Las pruebas de frenado no se realizaron correctamente ni de forma completa en Norrköping. El maquinista no estaba acostumbrado a acoplar dos locomotoras y realizar pruebas de frenado correspondientes. La empresa no disponía de un plan de formación para maquinistas procedentes de la formación KY. Se habían detectado deficiencias en el sistema de gestión de la seguridad de la empresa pero no se habían adoptado medidas correctivas.",
+ "recomendaciones": [
+  "A la Agencia de Transporte: minimizar el riesgo de errores únicos en la determinación de la capacidad de frenado de un tren, por ejemplo mediante listas de comprobación (RJ 2007:02 R1).",
+  "A la Agencia de Transporte: valorar si es necesario elaborar principios y normas generales para las vías de protección/seguridad, centrados en cómo debe producirse una frenada segura de los vehículos (RJ 2007:02 R5).",
+  "A la Agencia de Transporte: tener en cuenta las experiencias de las pruebas de selección para determinar qué características evaluar en la evaluación psicológica (RJ 2009:09 R1).",
+  "A la Agencia de Transporte: revisar cómo se han llevado a cabo las propuestas de medidas del informe de la Autoridad Ferroviaria 2007:6 Formación KY, formación continua y competencias (RJ 2009:09 R2).",
+  "A la Agencia de Transporte: realizar una revisión de si las disposiciones de tráfico deben modificarse de modo que las pruebas de frenado de control solo puedan utilizarse cuando no sea posible otro tipo de prueba de frenado (RJ 2009:09 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-12-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.5461831,
+ "lng": 15.9719739,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kimstad",
+ "estacion": "Kimstad"
+}

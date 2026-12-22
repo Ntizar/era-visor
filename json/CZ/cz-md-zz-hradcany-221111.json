@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-zz-hradcany-221111",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Hradcany-221111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3586/2011/DI",
+ "titulo": "Colisión de un envío especial con carga excedida del tren de mercancías Pn 47824 con el andén de la parada de Hradčany, línea 324",
+ "fecha_suceso": "2011-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hradčany",
+  "provincia": null,
+  "pk": "27,832",
+  "linea": "línea 324 Brno hl. n. – Kutná Hora hl. n., tramo entre Kuřim y Tišnov",
+  "texto": "vía de tráfico n.º 2, pk 27,832, parada de Hradčany"
+ },
+ "entidades": [
+  "ČD Cargo, a. s.",
+  "Správa železniční dopravní cesty, státní organizace"
+ ],
+ "resumen": "El 22 de noviembre de 2011, el tren de mercancías Pn 47824, que transportaba un envío especial con carga que excedía la medida de carga, colisionó con el borde del andén de la parada ferroviaria de Hradčany en el pk 27,832 de la vía n.º 2 de la línea 324, entre Kuřim y Tišnov. El andén no figuraba como obstáculo en las medidas de transporte emitidas para la expedición excepcional, ya que no estaba registrado gráficamente en la base de datos de obstáculos. No hubo lesionados; el coste total fue de 198 907 CZK.",
+ "causa_directa": "Circulación del tren Pn 47824 con un envío de carga excedida por un lugar con un obstáculo (andén de la parada Hradčany) que no figuraba en las medidas de tráfico de la orden de transporte.",
+ "causas_sistemicas": "No se incluyó el obstáculo (andén de la parada Hradčany) en los datos gráficos del registro central de obstáculos tras una actualización de 2003. La detección repetida de que no constaba el registro gráfico del obstáculo no fue identificada durante las verificaciones periódicas ni en la prueba gráfica de marzo de 2011.",
+ "recomendaciones": [
+  "Al gestor de infraestructura Správa železniční dopravní cesty, státní organizace: realizar en plazo breve (antes de finales de 2012) una inspección extraordinaria verificando toda la base de datos de obstáculos de capacidad de paso espacial y compararla con los obstáculos reales en toda la red.",
+  "Al gestor de infraestructura Správa železniční dopravní cesty, státní organizace: elegir un método eficaz de control del registro de obstáculos que evite la no detección de discrepancias entre los datos de medición fotogramétrica y los obstáculos reales situados en la línea.",
+  "Al Organismo Ferroviario (Autoridad Nacional de Seguridad Checa): adoptar una medida propia que garantice la realización de las recomendaciones anteriores, también con otros explotadores de líneas regionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3346215,
+ "lng": 16.4372848,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hradčany",
+ "estacion": "Hradčany"
+}

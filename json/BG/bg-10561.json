@@ -1,0 +1,45 @@
+{
+ "id": "bg-10561",
+ "pais": "BG",
+ "erail_id": "BG-10561",
+ "md_es": "md-es/BG/2024/bg-10561 - final report_nib bg_2654.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello y colisión de dos empleados durante trabajos en vía entre Telish y Gorni Dabnik, Bulgaria",
+ "fecha_suceso": "2024-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Telish-Gorni Dabnik",
+  "provincia": "Vratsa",
+  "pk": "164+769",
+  "linea": null,
+  "texto": "Sección intermedia entre las estaciones Telish y Gorni Dabnik, vía n.º 2, pk 164+769"
+ },
+ "entidades": [
+  "BDZ PP EOOD",
+  "SE NRIC"
+ ],
+ "resumen": "Durante trabajos de renovación integral de vía en la sección intermedia Telish–Gorni Dabnik (vía n.º 1), una máquina RSPM desplazó a un responsable del grupo de transporte hacia la vía n.º 2 en activo. El tren rápido n.º 2654 impactó contra dicha persona, que fue arrollada, y los cables de aire de la locomotora resultaron desconectados con restos de un chaleco reflectante. El ingeniero jefe también resultó herido junto a la RSPM en la vía n.º 1. El suceso ocurrió alrededor de las 22:03 h, con mala visibilidad nocturna y sin señalización ni iluminación adecuadas en el lugar de trabajo.",
+ "causa_directa": "El responsable del grupo de transporte descendió de la RSPM y cruzó a la vía n.º 2 en activo sin protección ni señalización, siendo arrollado por el tren FT n.º 2654. No se había señalizado el puesto de trabajo conforme a las normas vigentes ni se habían establecido reducciones de velocidad para la circulación nocturna.",
+ "causas_sistemicas": "Falta de señalización del puesto de trabajo según las normas; ausencia de iluminación nocturna en el lugar de obra pese a lo previsto en la tecnología de reparación; libro de instrucciones sin especificación del punto kilométrico de inicio ni del procedimiento de desplazamiento del grupo al lugar de trabajo; falta de control de los trabajos en obra; insuficiente evaluación de riesgos para trabajos nocturnos en doble vía.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ PP EOOD deben dar a conocer al personal interesado el contenido del presente informe.",
+  "Recomendación 2: La Inspección de Salud y Seguridad en el Trabajo de SE NRIC debe llevar a cabo inspecciones sistemáticas sobre la calidad de los informes impartidos por los gestores y las anotaciones en los libros de informes.",
+  "Recomendación 3: La Inspección Estatal de Salud y Seguridad en el Trabajo debe organizar e impartir formaciones para los gestores que imparten informes al personal, con especial atención a los peligros asociados a los trabajos en la vía férrea.",
+  "Recomendación 4: La Inspección de Salud y Seguridad en el Trabajo de SE NRIC debe realizar inspecciones en las divisiones relativas al análisis y complemento de la evaluación de riesgos en relación con el boletín de alarma emitido el 19.06.2024.",
+  "Recomendación 5: SE NRIC debe elaborar y aprobar la tecnología para llevar a cabo el tipo de reparación correspondiente en los emplazamientos ejecutados de forma económica por las divisiones.",
+  "Recomendación 6: BDZ PP EOOD debe instruir al personal de locomotoras para que, al cruzar secciones con trabajos de reparación en la infraestructura ferroviaria, permanezcan alerta y preparados para una parada rápida."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2024-06-06",
+ "titulo_erail": "Accident to persons caused by RS in motion, 6/6/2024, along Telizh-Gorni Dabnik interstation, track 2",
+ "ubicacion_erail": "along Telizh-Gorni Dabnik interstation, track 2",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

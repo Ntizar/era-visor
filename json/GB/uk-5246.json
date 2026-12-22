@@ -1,0 +1,52 @@
+{
+ "id": "uk-5246",
+ "pais": "GB",
+ "erail_id": "UK-5246",
+ "md_es": "md-es/UK/2017/UK 24.01.2017 180228_R042018_Lewisham.md",
+ "modelo": "qwen4-max",
+ "expediente": "04/2018",
+ "titulo": "Descarrilamiento de un tren de mercancías en Lewisham, sureste de Londres",
+ "fecha_suceso": "2017-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lewisham",
+  "provincia": "sureste de Londres",
+  "pk": null,
+  "linea": "Up Courthill Loop",
+  "texto": "Courthill Loop South Junction, vía recién instalada entre las agujas 871 del Up Slow y el crucero en diamante del Down Slow; el tren circulaba a unas 20 mph (32 km/h)"
+ },
+ "entidades": [
+  "Network Rail",
+  "GB Railfreight",
+  "Vossloh Cogifer UK",
+  "RSSB"
+ ],
+ "resumen": "Aproximadamente a las 05:30 h del 24 de enero de 2017, dos vagones del tren de áridos 6M90, que transportaba arena desde el terminal de Grain hasta Neasden, descarrilaron sobre una vía recién instalada en Courthill Loop South Junction, en Lewisham (sureste de Londres). El vagón 16 descarriló a la izquierda entre las agujas 871 del Up Slow y el crucero en diamante del Down Slow, dañó la vía, fue arrastrado hacia las líneas de enlace y volcó derramando su carga; el vagón 17 descarriló como consecuencia pero permaneció vertical. Los frenos se aplicaron automáticamente y detuvieron la parte delantera del tren tras recorrer otros 190 metros por la línea Up Courthill Loop. La vía se había instalado en los trabajos de renovación del fin de semana del 14 y 15 de enero de 2017 con paneles de S&C modular, y el descarrilamiento ocurrió al día siguiente de que las comprobaciones de devolución de la vía confirmaran una geometría adecuada. No hubo heridos, pero se produjeron graves alteraciones de los servicios mientras se recuperaban los vagones y se restablecía la infraestructura.",
+ "causa_directa": "El primer vagón descarrilado, que probablemente transportaba una carga desigual, encontró una torsión significativa de la vía, de modo que la carga en la rueda delantera izquierda fue insuficiente para evitar que su labra trepase sobre la cabeza del raíl.",
+ "causas_sistemicas": "La torsión de la vía se desarrolló rápidamente tras la devolución porque el soporte ofrecido por el lecho de la vía a los soportes de hormigón era deficiente y porque la flexibilidad inherente de las abrazaderas de soporte («bearer ties») entre los dos raíles de circulación hacía un lado de la vía más susceptible que el otro a esa deficiencia. Como factor subyacente, los procesos de ingeniería de Network Rail para la especificación y el desarrollo de las disposiciones de S&C modular eran inadecuados para controlar los riesgos de descarrilamiento por trepada de labra.",
+ "recomendaciones": [
+  "Network Rail: revisar los procesos para identificar y gestionar los riesgos asociados a las características de la geometría vertical de la vía tras la renovación y el mantenimiento intensivo de la vía.",
+  "Network Rail: revisar el diseño y la validación de la atadura de traviesa estándar («bearer tie») empleada en las disposiciones de S&C modular, considerando sus aplicaciones y cómo su comportamiento mecánico favorece defectos de torsión y pendientes de alabeo no deseadas.",
+  "Network Rail: utilizar las conclusiones de esa revisión para determinar la validez de los requisitos y la orientación de sus normas técnicas y dibujos de diseño estándar, enmendarlos y difundirlos a diseñadores, proveedores, instaladores y demás personal (incluidos proveedores y contratistas).",
+  "RSSB: acelerar, en el marco del Grupo de Trabajo Intersectorial sobre Descarrilamientos en el Transporte de Mercancías, la definición de un límite aceptable para el descentrado lateral de la carga de los vagones tolva a granel autorizados a circular por la red nacional, e investigar y proponer cómo gestionar su cumplimiento.",
+  "Punto de aprendizaje: los gestores de infraestructura deben identificar de forma sistemática y sólida el trabajo emergente adicional necesario para cumplir los requisitos de geometría de la vía y planificar los recursos, equipos e instalaciones precisos.",
+  "Punto de aprendizaje: las entidades responsables del mantenimiento deben asegurar que sus procedimientos de mantenimiento rutinario incluyan el examen de todos los componentes de suspensión críticos para el riesgo de descarrilamiento y su rectificación oportuna."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe indica cinco recomendaciones (cuatro a Network Rail y una a RSSB); el texto disponible está parcialmente omitido, por lo que solo se recogen las formuladas explícitamente. Las distancias en millas del informe se miden desde Charing Cross, Londres.",
+ "fecha": "2017-01-24",
+ "titulo_erail": "Train derailment, 24-01-17, Lewisham (United Kingdom)",
+ "ubicacion_erail": "Lewisham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4655922,
+ "lng": -0.0130335,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lewisham",
+ "estacion": "Lewisham"
+}

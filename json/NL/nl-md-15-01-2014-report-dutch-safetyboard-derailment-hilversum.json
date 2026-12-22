@@ -1,0 +1,50 @@
+{
+ "id": "nl-md-15-01-2014-report-dutch-safetyboard-derailment-hilversum",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2014/15.01.2014 Report_Dutch_Safetyboard_Derailment_Hilversum.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren en Hilversum (Países Bajos), 15 de enero de 2014",
+ "fecha_suceso": "2014-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hilversum",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cambio 3B en la estación de Hilversum"
+ },
+ "entidades": [
+  "ProRail",
+  "NS Reizigers",
+  "ILT (Inspectie Leefomgeving en Transport)",
+  "Bombardier"
+ ],
+ "resumen": "El 15 de enero de 2014 se produjo el descarrilamiento de un tren en el cambio 3B de la estación de Hilversum. La causa directa estuvo relacionada con un fallo en el mecanismo de liberación del cambio EBI, concretamente en el anillo diseñado para romperse en caso de un evento de paso a través. El informe analiza además factores subyacentes relacionados con el mantenimiento de agujas, el intercambio de conocimientos entre las partes implicadas y la gestión y supervisión del mantenimiento de la infraestructura.",
+ "causa_directa": "Fallo en el anillo del mecanismo de liberación del cambio EBI instalado en el desvío 3B de la estación de Hilversum, que no funcionó correctamente durante el paso del tren.",
+ "causas_sistemicas": "Deficiencias en el intercambio de conocimientos entre ProRail, contratistas y fabricantes; enfoque inadecuado del mantenimiento de cambios de vía; deficiencias en la gestión y supervisión del mantenimiento subcontratado; falta de aprendizaje a partir de incidentes y accidentes previos relacionados con defectos de infraestructura.",
+ "recomendaciones": [
+  "A ProRail: mejorar la gestión del conocimiento y el intercambio de información sobre riesgos de seguridad en la cadena de mantenimiento de infraestructura.",
+  "A ProRail: revisar el enfoque del mantenimiento de cambios de vía y los contratos de mantenimiento (OPC/PGO) para garantizar una gestión adecuada de riesgos.",
+  "A ProRail: fortalecer la supervisión de los contratistas de mantenimiento y asegurar un aprendizaje efectivo de incidentes y accidentes previos.",
+  "A la ILT: supervisar el progreso de las medidas de mejora adoptadas por ProRail para garantizar la disponibilidad segura de la red."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2265342,
+ "lng": 5.1812974,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hilversum",
+ "estacion": "Hilversum"
+}

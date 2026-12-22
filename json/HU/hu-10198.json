@@ -1,0 +1,38 @@
+{
+ "id": "hu-10198",
+ "pais": "HU",
+ "erail_id": "HU-10198",
+ "md_es": "md-es/HU/2021/HU-10198_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0616-5",
+ "titulo": "Descarrilamiento de locomotora entre las estaciones de Eplény y Zirc, Hungría, 25 de junio de 2021",
+ "fecha_suceso": "2021-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "605+68",
+  "linea": null,
+  "texto": "Entre las estaciones de Eplény y Zirc, pk 605+68"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 25 de junio de 2021 a las 18:02, entre las estaciones de Eplény y Zirc en el pk 605+68, descarrilaron los dos primeros ejes de la locomotora matrícula 92 55 0418 310-2 que circulaba con el tren n.º 39523. No se produjeron lesiones personales. La causa directa fue que las dos primeras ruedas delanteras derechas treparon a la cabeza del raíl y rodaron sobre los bordes, perdiendo la fuerza de guiado y cayendo al balasto. El efecto combinado del estado de la vía y del material rodante fue apto para provocar el descarrilamiento.",
+ "causa_directa": "Las dos primeras ruedas delanteras derechas de la locomotora treparon a la cabeza del raíl y siguieron rodando sobre los bordes de las cabezas del raíl. Debido a la desaparición de la fuerza de guiado, los dos primeros ejes cayeron al balasto. El rozamiento y desgaste desfavorables entre ruedas y carriles al circular en un arco de radio pequeño y a baja velocidad aumentaron hasta que las ruedas treparon al carril exterior.",
+ "causas_sistemicas": "Ni el estado de la vía ni el del material rodante justificaban por sí solos el descarrilamiento, pero su efecto combinado sí fue apto para provocarlo.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-25",
+ "titulo_erail": "Train derailment,  25/06/2021, between Zirc and Eplény stations",
+ "ubicacion_erail": "Railway line no. 11, between Zirc and Eplény stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

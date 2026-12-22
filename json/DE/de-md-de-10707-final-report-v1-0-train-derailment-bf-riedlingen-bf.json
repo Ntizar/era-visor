@@ -1,0 +1,37 @@
+{
+ "id": "de-md-de-10707-final-report-v1-0-train-derailment-bf-riedlingen-bf",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2025/de-10707 final report v1.0 train derailment bf riedlingen – bf rechtenstein 27072025.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2025-07/009-3323",
+ "titulo": "Descarrilamiento del tren RE 3227 tras colisión con avenida torrencial de ladera en Riedlingen-Zell",
+ "fecha_suceso": "2025-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Riedlingen–Bf Rechtenstein",
+  "provincia": null,
+  "pk": "5888",
+  "linea": "4540",
+  "texto": "Entre las estaciones Bf Riedlingen y Bf Rechtenstein, en las inmediaciones de la localidad de Riedlingen-Zell"
+ },
+ "entidades": [
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 27.07.2025 hacia las 18:08 h, el tren de pasajeros RE 3227, en circulación desde Sigmaringen hasta Ulm, colisionó con depósitos de una colada de lodo originada por una avenida torrencial de ladera desencadenada por lluvias torrenciales, y descarriló con casi todos los ejes en las inmediaciones de Riedlingen-Zell. El vehículo principal se deslizó cuesta arriba y fue destruido por una posterior colisión contra árboles. Tres personas fallecieron, cinco resultaron gravemente heridas y 31 levemente heridas. Los daños materiales ascendieron a aproximadamente 10 M€.",
+ "causa_directa": "Pérdida de la guiatura del RE 3227 tras una colisión con una avenida torrencial de ladera que había descendido a la zona de la vía, desencadenada por un suceso de lluvias torrenciales. La alta velocidad del tren en curva y la forma redondeada del faldón frontal inferior favorecieron el despegue del bogie delantero al impactar contra el desprendimiento de ladera.",
+ "causas_sistemicas": "Los riesgos potenciales por desprendimientos de ladera en el tramo estaban identificados en cartografía teórica (DZSF y ciudad de Riedlingen) pero no se comunicaron al personal responsable de instalaciones de DB InfraGO AG. El estado de las instalaciones municipales de aguas residuales situadas por encima del talud ferroviario no era adecuado para desviar eficazmente los caudales de agua. Los centros de mando de explotación del EIU y EVU no identificaron necesidad de medidas preventivas ante los pronósticos meteorológicos. La estrategia de resiliencia de DB InfraGO AG aún no había incorporado plenamente estos hallazgos de riesgo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La BEU no emite recomendaciones de seguridad adicionales dado que el EIU ya desarrolla amplias actividades preventivas (estrategia de resiliencia, nuevo departamento de Gestión de Riesgos Naturales, proyectos de investigación del DZSF).",
+ "fecha": "2025-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

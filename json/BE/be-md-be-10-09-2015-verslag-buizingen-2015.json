@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-10-09-2015-verslag-buizingen-2015",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2015/BE 10.09.2015 verslag_Buizingen_2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de NMBS en Buizingen - 10 de septiembre de 2015",
+ "fecha_suceso": "2015-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Buizingen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 96 (Schaerbeek–Geraardsbergen)",
+  "texto": "Paso junto a los semáforos K-D.1 y C-D.1, cambio de vía normal a vía contraria mediante los puntos 11BD-11AD, frente a las andenes de la OSP de Buizingen"
+ },
+ "entidades": [
+  "NMBS"
+ ],
+ "resumen": "El 10 de septiembre de 2015, el tren de pasajeros E8574 de la NMBS que cubría la línea Schaerbeek–Geraardsbergen descarriló al tomar los puntos 11BD-11AD a unos 120 km/h en lugar de los 50 km/h permitidos. El maquinista, poco experimentado, interpretó incorrectamente la señal de advertencia GGH del semáforo K-D.1 con panel triangular «5», circulando a velocidad excesiva al pasar el semáforo C-D.1. Solo descarriló el primer bogie del primer vagón; 39 viajeros resultaron heridos leves. La investigación concluyó que la causa directa fue el exceso de velocidad por frenado tardío, agravado por la falta de atención y los hábitos del conductor.",
+ "causa_directa": "Exceso de velocidad del tren en el tramo de las agujas que desvían el tren de la vía normal a la vía contraria, habiendo el conductor comenzado a frenar demasiado tarde.",
+ "causas_sistemicas": "Mala interpretación de la señal de advertencia por parte de un maquinista poco experimentado debido a hábitos creados en viajes anteriores con configuración diferente, carga de trabajo intensa, breve falta de atención, carácter no intuitivo de la señalización antes de las agujas, ausencia de ETCS a bordo ni en tierra, gestión deficiente de permisos y reanudaciones al trabajo, y falta de seguimiento estructurado de excesos de velocidad.",
+ "recomendaciones": [
+  "Recomendación 1: Se recomienda a DVIS que garantice que la empresa ferroviaria, en colaboración con los centros de formación, sensibilice a los aprendices de conductor sobre los errores habituales y las posibles trampas en caso de situaciones operativas poco frecuentes.",
+  "Recomendación 2: El OO recomienda a la empresa ferroviaria que establezca buenas prácticas y las aplique en la gestión de permisos y reincorporaciones al trabajo.",
+  "Recomendación 3: El OO recomienda a DVIS que garantice que la empresa ferroviaria realice muestras suficientes para una gestión eficiente del riesgo de exceder los límites de velocidad y lleve un registro de las estadísticas para comparar los datos en función de los posibles factores explicativos.",
+  "Recomendación 4: El OO recomienda que el gestor de la infraestructura revise su gestión actual de los análisis de riesgo con el fin de determinar si nuevos elementos relacionados con el accidente analizado implican la necesidad de revisarlos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7513515,
+ "lng": 4.2583879,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Buizingen",
+ "estacion": "Buizingen"
+}

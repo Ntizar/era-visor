@@ -1,0 +1,43 @@
+{
+ "id": "es-4493",
+ "pais": "ES",
+ "erail_id": "ES-4493",
+ "md_es": "md-es/ES/2014/ES 09.11.2014 151124-141109-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0060/2014",
+ "titulo": "Arrollamiento de vehículo en paso a nivel clase A PK 130+742 entre Los Milanos y Calañas (Huelva)",
+ "fecha_suceso": "2014-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Calañas",
+  "provincia": "Huelva",
+  "pk": "130+742",
+  "linea": "512 Zafra – Huelva Cargas",
+  "texto": "Paso a nivel clase A entre el apeadero de Los Milanos y la estación de Calañas, tramo Calañas – Gibraleón, municipio de Calañas"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 9 de noviembre de 2014 a las 11:47 h, el tren de viajeros MD 17907 de Renfe Viajeros, procedente de Huelva y con destino Madrid Atocha Cercanías, arrolló a un vehículo de carretera que invadió el gálibo al cruzar el paso a nivel clase A del PK 130+742 de la línea 512 Zafra – Huelva Cargas. El vehículo provenía de un camino paralelo a la vía por el lado izquierdo en el mismo sentido de circulación del tren. En el interior viajaban dos personas; el conductor resultó herido grave y el acompañante fallecido. El maquinista hizo uso del silbato y activó el freno de emergencia, pero no pudo evitar el arrollamiento.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que accedió al paso a nivel cuando se aproximaba el tren 17907.",
+ "causas_sistemicas": "El paso a nivel carecía de señalización fija vertical y horizontal en el camino, incumpliéndose lo dispuesto en el artículo 9.2 de la Orden FOM de 2 de agosto de 2001.",
+ "recomendaciones": [
+  "60/14-1 (Implementador: Ayuntamiento de Calañas): Adecuar la señalización de los caminos de acceso al paso a nivel del PK 130+742 de la línea 512 Zafra – Huelva Cargas, a lo dispuesto en el artículo 9.2 de la Orden FOM de 2 de agosto de 2001.",
+  "60/14-2 (Implementador: Adif): Analizar la posibilidad de supresión del paso a nivel situado en el PK 130+742 de la línea 512 Zafra – Huelva Cargas, aprovechando la existencia de un paso superior de carretera en las inmediaciones.",
+  "60/14-3 (Implementador: AESF): Estudiar la modificación del artículo 12 de la Orden FOM de 2 de agosto de 2001 para dotar de protección clase B a todos los pasos clase A con distancia de visibilidad real inferior a la técnica en alguno de sus cuadrantes, independientemente del valor AxT.",
+  "60/14-4 (Implementador: AESF): Estudiar la preparación de un plan de actuación para la conversión de pasos clase A en clase B de forma que, en función del riesgo, todos los pasos a nivel de la red dispongan de un sistema de aviso activo hacia el usuario de la carretera."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-09",
+ "titulo_erail": "Level crossing accident, 09-11-14, Between Calañas and Los Milanos (Huelva), PK 130+742 (Spain)",
+ "ubicacion_erail": "Between Calañas and Los Milanos (Huelva), PK 130+742",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "be-3984",
+ "pais": "BE",
+ "erail_id": "BE-3984",
+ "md_es": "md-es/BE/2014/BE 28.07.2014 rapport_Ottignies.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidente de señalización en la estación de Ottignies por destrucción de itinerario durante recorrido de tren",
+ "fecha_suceso": "2014-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ottignies",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Red de la estación de Ottignies, desde la señal D10-R.29 vía 120 hacia la vía 012"
+ },
+ "entidades": [
+  "Infrabel",
+  "Siemens"
+ ],
+ "resumen": "El 28/07/2014 en la estación de Ottignies, tras el paso del tren E2020, el itinerario no se liberó debido a un fallo fugaz del pedal asociado a la señal D10-R.29. El operador aplicó una función de emergencia NT para destruir el itinerario, pero los comandos de cancelación (NIR) se intercalaron con los comandos de trazado de ruta del segundo tren (E6592) generados automáticamente por el sistema ARS. Como resultado, la segunda parte del itinerario del tren E6592 fue destruida mientras el tren ya lo estaba recorriendo, provocando una detección intempestiva de movimiento (DOBMI). No hubo peligro ni consecuencias para el tráfico.",
+ "causa_directa": "La destrucción del itinerario del tren E6592 mientras el tren lo recorría, causada por la intercalación de comandos NIR (de seguridad) del mandato NT del primer tren con los comandos de trazado de ruta del segundo tren, debido al modo de gestión de la interfaz entre el sistema EBP y el enclavamiento SmartLock que permitía el envío simultáneo de comandos normales y de emergencia.",
+ "causas_sistemicas": "Los análisis realizados durante la introducción de los enclavamientos SmartLock en sustitución de los SSI no pusieron de manifiesto la existencia de este problema potencial en la gestión de la interfaz EBP/SmartLock. A diferencia de la interfaz EBP/SSI, que no autorizaba el envío de mandatos normales hasta ejecutar todos los mandatos de emergencia, la interfaz EBP/SmartLock permitía su envío concomitante, lo que podía provocar un funcionamiento no deseado.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe concluye que el incidente fue gestionado de forma profesional, fundada y reproducible, y no conduce a ninguna recomendación. Se adoptó un correctivo en la programación del EBP para apilar los mandatos de seguridad antes de los normales, implementado en toda la red de Infrabel.",
+ "fecha": "2014-07-28",
+ "titulo_erail": "Other event, 7/28/2014, Ottignies (Belgium)",
+ "ubicacion_erail": "Ottignies",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.674557,
+ "lng": 4.5685648,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ottignies",
+ "estacion": "Ottignies"
+}

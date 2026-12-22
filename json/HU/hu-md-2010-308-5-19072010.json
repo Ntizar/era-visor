@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2010-308-5-19072010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-308-5-19072010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-308-5",
+ "titulo": "Choque de la locomotora V43-3224 contra su propio tren en la estación de Pécs (Hungría)",
+ "fecha_suceso": "2010-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pécs",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía III de la estación de Pécs, durante maniobra de entrada en composición"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Start Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 19 de julio de 2010, durante una maniobra de acoplamiento en la estación de Pécs, la locomotora V43-3224 colisionó contra el tren n.º 8015 (tres coches) que se encontraba detenido en la vía III. El maquinista detectó que la eficacia de frenado era insuficiente a unos 26 km/h e aplicó el freno de emergencia, pero la velocidad de impacto fue de 15 km/h. Dos pasajeros cayeron y resultaron heridos leves. La causa determinada fue que la carrera de los cilindros de freno superaba significativamente el límite prescrito (120 mm) pese a que aún faltaba cerca de un tercio del ciclo de inspección diaria, además de la rotura del vástago del regulador de freno de una rueda.",
+ "causa_directa": "La carrera del cilindro de freno superó significativamente el límite superior prescrito (120 mm) a pesar de que aún faltaba casi un tercio del ciclo de inspección diaria, lo que redujo considerablemente la eficacia de frenado y aumentó la distancia de frenado. Además, el vástago del regulador de freno de la rueda J2 estaba roto, impidiendo el frenado de dicha rueda.",
+ "causas_sistemicas": "La prohibición de liberar el dispositivo de freno de la unidad de tracción y la reducción de la categoría de freno de los coches provocaron una mayor carga de frenado sobre las locomotoras, acelerando el desgaste de las zapatas. La inspección visual de la carrera del cilindro de freno era prácticamente imposible para los maquinistas debido al diseño técnico del vehículo. Las modificaciones normativas se realizaron sin actualizar formalmente la Instrucción E.2, generando un marco jurídico cuestionable.",
+ "recomendaciones": [
+  "BA2010-308-5-01: Al NKH (Autoridad Nacional de Transporte) — obligar a las empresas operadoras a garantizar que la carrera del cilindro de freno de las locomotoras que arrastran trenes con menos de 20 ejes frenados sea adecuada hasta el final del ciclo de inspección, mediante modificación del valor de ajuste o reducción del tiempo de ciclo.",
+  "BA2010-308-5-02: A MÁV-Trakció Zrt. — equipar las locomotoras de la serie V43 con un dispositivo indicador del recorrido del cilindro de freno (mecánico o electrónico)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0663656,
+ "lng": 18.2253315,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pécs",
+ "estacion": "Pécs"
+}

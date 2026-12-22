@@ -1,0 +1,47 @@
+{
+ "id": "rs-md-2018-03-30-fire-on-the-train-2746-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-03-30_Fire on the train_2746_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-01/18",
+ "titulo": "Incendio en el tren 2746 (DMK 710-004) entre las estaciones de Matejevac y Svrljig, Serbia",
+ "fecha_suceso": "2018-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Matejevac",
+  "provincia": null,
+  "pk": null,
+  "linea": "Crveni krst - Zaječar - Prahovo Pristanište",
+  "texto": "Vía libre entre las estaciones de Matejevac y Svrljig"
+ },
+ "entidades": [
+  "Srbija voz a.d.",
+  "Infraestructura de Ferrocarriles Serbios",
+  "Dirección General de Ferrocarriles"
+ ],
+ "resumen": "El 30 de marzo de 2018 a las 17:50 se produjo un incendio en el automotor diésel (DMK) 710-004 que operaba como tren n.º 2746 en la ruta regional Crveni krst - Zaječar - Prahovo Pristanište, entre las estaciones de Matejevac y Svrljig. El fuego se originó junto a la toma de aire del motor diésel A, en la zona del colector de escape, tras una avería en el motor B que impidió la tracción conjunta. La elevada carga del motor A al superar una rampa ascendente provocó un aumento de temperatura y flujo de gases de escape que, al carecer de junta de estanqueidad en la conexión de brida, inflamó revestimientos y materiales plásticos y de madera.",
+ "causa_directa": "La elevada carga del DM «A» porque el DM «B» no pudo conectarse a tracción conjunta debido a una avería provocó, al superar una rampa ascendente, un aumento de temperatura y flujo de gases de escape a través del colector de escape. La inexistencia de junta de estanqueidad en la conexión de brida permitió que los gases calientes actuaran directamente sobre el tubo protector, calentándolo e inflamando revestimientos, piezas de plástico y madera.",
+ "causas_sistemicas": "Se observan inconsistencias en los registros de mantenimiento presentados por Srbija voz a.d., con alta frecuencia de fallos en el sistema de propulsión del DMK 710-004. Se llevan a cabo reparaciones para eliminar consecuencias sin determinar las causas raíz de las averías. A pesar de cuatro incendios previos en la serie 710 de DMK, la empresa no realizó análisis ni adoptó medidas preventivas antes del accidente.",
+ "recomendaciones": [
+  "SR_01/19 – Srbija voz a.d.: Revisar el diseño constructivo del extremo del colector de escape en los DMK serie 710 e instalar una junta adecuada para evitar fugas de gases de escape calientes.",
+  "SR_02/19 – Srbija voz a.d.: Controlar la calidad de las reparaciones y revisión final de los DMK serie 710 conforme al Artículo 8 del Reglamento sobre Mantenimiento de vehículos ferroviarios.",
+  "SR_03/19 – Srbija voz a.d.: Realizar comprobaciones y pruebas de partes de los DMK serie 710 cuya frecuencia de fallos supere la definida por el fabricante.",
+  "SR_04/19 – Srbija voz a.d.: Llevar a cabo investigaciones tecnológicas del funcionamiento conjunto motor diésel - transmisor hidrodinámico - sistema de refrigeración e implementar mejoras del sistema de tracción.",
+  "SR_05/19 – Srbija voz a.d.: Analizar la posibilidad de acortar el período hasta la ejecución de las reparaciones periódicas de los DMK serie 710.",
+  "SR_06/19 – Srbija voz a.d.: En la próxima reparación periódica, aplicar materiales de conformidad con EN 45545-1 y EN 45545-2:2013+А1 en la reconstrucción del interior.",
+  "SR_07/19 – Dirección General de Ferrocarriles: Verificar la licencia de uso de los DMK serie 710 en términos de mejora de soluciones técnicas del sistema de tracción y aplicación de materiales adecuados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-03-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

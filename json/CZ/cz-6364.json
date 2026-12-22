@@ -1,0 +1,37 @@
+{
+ "id": "cz-6364",
+ "pais": "CZ",
+ "erail_id": "CZ-6364",
+ "md_es": "md-es/CZ/2020/CZ-6364-Investigation_report_DP_Ostrava_Opavska_x_Martinovska.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3266/2020/DI",
+ "titulo": "Colisión entre dos tranvías de la línea 7 por circulación no asegurada en aguja n.º 644 en Ostrava, cruce Opavská-Martinovská",
+ "fecha_suceso": "2020-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrava",
+  "pk": null,
+  "linea": "Tranvía línea n.º 7, tramo entre paradas Telekomunikační škola y Třebovická (Sokolovská)",
+  "texto": "Aguja n.º 644 en el cruce de las calles Opavská y Martinovská, vía n.º 2; lugar de colisión: cruce de vías K39, vía n.º 1"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s."
+ ],
+ "resumen": "El 29 de octubre de 2020 a las 17:22 h, un tranvía de la línea n.º 7, servicio 6/402, circuló sin asegurar correctamente la aguja n.º 644, desviándose hacia la vía contraria. El tranvía colisionó con otro tranvía de la misma línea en sentido contrario, servicio 7/276, en el cruce de vías K39. El suceso dejó 10 heridos y daños materiales de 2 471 062 Kč. La conductora del servicio 6/402 no detectó la señal luminosa del señalizador de aguja ni la posición incorrecta de las lengüetas.",
+ "causa_directa": "No detección de la señal indicada por el semáforo de aguja de la aguja n.º 644 y de la posición incorrecta de los rieles de la aguja n.º 644 por parte de la conductora del tranvía de la línea n.º 7, servicio 6/402.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-10-29",
+ "titulo_erail": "Trains collision, 29-10-20, Ostrava, crossroad Opavská x Martinovská (Czech Republic)",
+ "ubicacion_erail": "Ostrava, crossroad Opavská x Martinovská",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

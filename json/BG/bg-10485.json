@@ -1,0 +1,44 @@
+{
+ "id": "bg-10485",
+ "pais": "BG",
+ "erail_id": "BG-10485",
+ "md_es": "md-es/BG/2023/BG-10485 - Final report 44202_NIB BG ENG 1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora 91520044202-7 del tren internacional IFT 464 entre las estaciones de Zmeyovo y Tulovo (Bulgaria)",
+ "fecha_suceso": "2023-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "226+900",
+  "linea": "Dimitrovgrad–Gorna Oryahovitsa",
+  "texto": "Entre las estaciones de Zmeyovo y Tulovo, km 226+900; el tren fue remolcado hasta el km 226+642 para la extinción"
+ },
+ "entidades": [
+  "BDZ-Passenger Services EOOD",
+  "SE NRIC"
+ ],
+ "resumen": "El 01.12.2023 a las 07:46 h, durante la circulación del tren rápido internacional n.º 464 entre las estaciones de Zmeyovo y Tulovo, se produjo un incendio en el compartimento motor de la locomotora eléctrica n.º 91520044202-7. El maquinista detuvo el tren e intentó extinguir el fuego con un extintor, pero sin éxito; el sistema de extinción de incendios (FEI) tampoco funcionó. Se remolcó el tren hasta el km 226+642 y los bomberos extinguieron el incendio a las 11:30 h. No hubo heridos; la circulación entre Zmeyovo y Tulovo quedó interrumpida desde las 07:46 hasta las 14:41 h.",
+ "causa_directa": "Sobrecalentamiento térmico de la unidad auxiliar de potencia 221 que alimentaba al compresor-motor 235, agravado por la falta de refrigeración de los ventiladores cuando la locomotora circulaba por inercia con los ventiladores desconectados.",
+ "causas_sistemicas": "El FEI no funcionó al activarse, lo que favoreció la propagación del incendio. Las locomotoras de las series 44 y 45 no sometidas a revisión general presentan frecuentemente un estado técnico que conduce al riesgo de incendios. BDZ PS EOOD no elaboró ni presentó los informes mensuales ni el informe anual de seguimiento del riesgo de seguridad según su metodología vigente.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y BDZ-Passenger Services EOOD deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: BDZ PS EOOD debe emprender la sustitución de los condensadores electrolíticos de los grupos R-C por condensadores de tipo seco en las locomotoras de las series 44 y 45.",
+  "Recomendación 3: BDZ PS EOOD debe instalar medios técnicos (termostatos) para el control de temperatura de los grupos rectificadores 020 y 022 de las locomotoras de las series 44 y 45.",
+  "Recomendación 4: BDZ PS EOOD debe restablecer la alimentación eléctrica a la unidad electrónica de control de las máquinas auxiliares Y2 desde su propio transformador 222, de conformidad con los esquemas de diseño de la planta de fabricación para las series 44 y 45.",
+  "Recomendación 5: BDZ PS EOOD debe organizar y llevar a cabo la renovación (revisión general) de las locomotoras de las series 44 y 45 que les corresponda revisión general."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-12-01",
+ "titulo_erail": "Fire in locomotive serviced IFT No 464 along the interstation Zmeiovo-Tulovo, 1/12/2023",
+ "ubicacion_erail": "Zmeiovo-Tulovo interstation",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

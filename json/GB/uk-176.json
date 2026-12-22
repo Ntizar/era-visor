@@ -1,0 +1,43 @@
+{
+ "id": "uk-176",
+ "pais": "GB",
+ "erail_id": "UK-176",
+ "md_es": "md-es/UK/2006/070718_R242007_Maltby_28062006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "24/2007",
+ "titulo": "Descarrilamiento de un tren de mercancías en Maltby North, Reino Unido",
+ "fecha_suceso": "2006-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Maltby North",
+  "provincia": null,
+  "pk": null,
+  "linea": "South Yorkshire Joint Line",
+  "texto": "Puntos 31B, entre Doncaster y Worksop, dirección hacia Worksop"
+ },
+ "entidades": [
+  "Network Rail",
+  "Freightliner Heavy Haul"
+ ],
+ "resumen": "El 28 de junio de 2006, el tren de carbón 6C51 de Freightliner Heavy Haul, procedente de Redcar con destino a West Burton, descarriló al atravesar los puntos 31B en Maltby North a las 03:00 h. Tres vagones se descarrilaron mientras la locomotora y el primer bogie del primer vagón tomaron la ruta normal; los puntos conmutaron a la posición inversa mientras el tren pasaba. El tren circulaba a 27 km/h y fue detenido rápidamente por el freno de aire automático. Nadie resultó herido y la vía resultó dañada en 80 m.",
+ "causa_directa": "El movimiento de los puntos 31B desde la posición normal a la inversa mientras el tren circulaba por ellos. El bloqueo por tiempo de operación para estos puntos no se aplicó; de haberse aplicado, se habría prevenido el accidente.",
+ "causas_sistemicas": "La señal M36 está mal situada, con solo 3 m entre ella y los puntos 31B. Es probable que el maquinista no observara la señal M36 y la cruzara en rojo. Es probable que el telegrafista accionara la palanca de los puntos 31 justo cuando la locomotora alcanzaba la señal M36. La duración de los turnos de trabajo de los telegrafistas en Maltby los hacía propensos a la fatiga durante el turno nocturno. El diseño del enclavamiento de las agujas 31 no es conforme con los principios de diseño actuales.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Implementar un sistema para evitar que los puntos 31 de Maltby operen mientras se aproxima un tren o circula sobre ellos.",
+  "Recomendación 2 (destinatario: Network Rail): Determinar si existen otras instalaciones similares donde se especifique el bloqueo por tiempo de operación pero no se haya implementado, e implementar medidas de control adecuadas para gestionar el riesgo.",
+  "Recomendación 3 (destinatario: Network Rail): Diseñar los turnos de las casetas de señalización atendidas por una sola persona de tal manera que el telegrafista no esté sometido a fatiga excesiva.",
+  "Recomendación 4 (destinatario: Network Rail): Modificar el diseño del enclavamiento en Maltby para que el movimiento de la palanca 31 destruya positivamente la detección en los puntos hasta que estos hayan cambiado a la nueva posición."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-06-28",
+ "titulo_erail": "Train derailment, 28/06/2006, Maltby (United Kingdom)",
+ "ubicacion_erail": "Maltby",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

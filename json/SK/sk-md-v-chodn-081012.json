@@ -1,0 +1,44 @@
+{
+ "id": "sk-md-v-chodn-081012",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/Východná-081012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "25443/2012-SŽDD/z.69714",
+ "titulo": "Descarrilamiento del tren Pn 49716 en la estación NŽST Východná (Eslovaquia) por torsión del perno de un bogie",
+ "fecha_suceso": "2012-10-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "NŽST Východná",
+  "provincia": null,
+  "pk": "230,812",
+  "linea": "105A Košice estación de mercancías – Kraľovany",
+  "texto": "Vía 2, desvío n.º 10, km 230,812"
+ },
+ "entidades": [
+  "ZSSK CARGO",
+  "ŽSR",
+  "ZSSK Slovensko a.s."
+ ],
+ "resumen": "El 08.10.2012 a las 08:20 h, durante la circulación del tren de mercancías Pn 49716 en la estación NŽST Východná, se descarriló el vagón RIV 3156 597 5908–0 situado como 12.º detrás de la locomotora, debido a la torsión del perno izquierdo del primer bogie. El vehículo recorrió 291 m en estado de descarrilamiento, provocando la rotura del tren en dos partes y daños en la superestructura de vía e instalaciones de seguridad. La circulación quedó interrumpida entre Kráľova Lehota y Východná desde las 08:23 hasta las 16:26 h, con retrasos en 38 trenes de pasajeros y 6 de mercancías. El daño total provisional fue de 135 980,69 €. No hubo lesiones personales.",
+ "causa_directa": "Torsión del perno izquierdo del primer bogie del vagón RIV 3156 597 5908–0 en sentido de marcha del tren, lo que provocó el desprendimiento de la caja de rodamientos y el posterior descarrilamiento del vehículo.",
+ "causas_sistemicas": "No se detectaron causas sistémicas ni relacionadas con conocimientos profesionales o mantenimiento. Se observó que el jefe del NPP no aseguró el material probatorio (caja de rodamientos), que fue robado por persona desconocida, impidiendo determinar la causa exacta de la torsión del perno.",
+ "recomendaciones": [
+  "Advertencia del MDVRR SR a ZSSK CARGO sobre imposición de multa (1 000–15 000 €) ante futuras deficiencias en la preservación de material probatorio para la investigación.",
+  "ŽSR: adoptar medidas para que los controles ordinarios se centren en el seguimiento de las circulaciones de trenes por parte de los empleados que preparan y configuran rutas de trenes.",
+  "ZSSK CARGO: adoptar medidas para que se realicen controles sobre la corrección, integridad y detalle de las inspecciones realizadas en los trenes de mercancías de salida y llegada.",
+  "Notificar al MDVRR SR el cumplimiento de las tareas asignadas y las medidas adoptadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

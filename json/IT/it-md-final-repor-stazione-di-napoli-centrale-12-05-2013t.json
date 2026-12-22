@@ -1,0 +1,39 @@
+{
+ "id": "it-md-final-repor-stazione-di-napoli-centrale-12-05-2013t",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2013/Final_repor stazione di Napoli Centrale 12 05 2013t.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/150/2013/7.1-9",
+ "titulo": "Accidente mortal por atropellamiento de Jefe de Zona durante maniobra de corte de convoy en estación de Nápoles Central",
+ "fecha_suceso": "2013-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Nápoles Central",
+  "provincia": "Campania",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía «Prolongación 2 barra de maniobra», conjunto de vagones de Nápoles Central, pendiente del 5,13 ‰"
+ },
+ "entidades": [
+  "Trenitalia s.p.a."
+ ],
+ "resumen": "Durante una maniobra de corte de convoy en la vía «Prolongación 2 barra de maniobra» del conjunto de vagones de Nápoles Central, el vagón E) (último de cola, Coche Piloto Doble Planta n.º 50832639849.4) fue desacoplado y, al separarse del resto del material rodante, se desplazó espontáneamente por la pendiente de la vía, atropellando al Jefe de Zona que se encontraba junto al vehículo para reparar un cable. El trabajador falleció tras ser trasladado al hospital. El suceso no provocó daños a otras personas ni repercusiones en la circulación ferroviaria.",
+ "causa_directa": "Movimiento repentino e imprevisto del vagón ferroviario que, una vez aislado del resto del tren, se desplazó por la pendiente de la vía y atropelló al Jefe de Zona.",
+ "causas_sistemicas": "Falta de normas más precisas que regulen los procedimientos para el corte del tren, incluyendo la secuencia de inmovilización de vehículos antes y durante las maniobras de desacoplamiento.",
+ "recomendaciones": [
+  "Recomendación n.º 1: Completar las modalidades de estacionamiento de vagones de viajeros mediante una precisa secuencia de actividades: inmovilizar previamente el vagón afectado de forma estable (freno de estacionamiento, verificación de ventanillas rojas); disponer cuñas suficientes antes de iniciar el desacoplamiento y colocarlas inmediatamente tras desconectar conducciones; colocar las cuñas antes de ordenar a la locomotora alejarse tras el desacoplamiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

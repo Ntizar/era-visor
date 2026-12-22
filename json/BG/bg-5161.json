@@ -1,0 +1,46 @@
+{
+ "id": "bg-5161",
+ "pais": "BG",
+ "erail_id": "BG-5161",
+ "md_es": "md-es/BG/2016/BG 03.09.2016 FR_BG-5161_Derailment.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de seis vagones del tren de mercancías n.º 50501 en el trayecto entre Voluyak y Hrabarsko (Bulgaria)",
+ "fecha_suceso": "2016-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Voluyak",
+  "provincia": null,
+  "pk": "14+055",
+  "linea": "Voluyak – Hrabarsko",
+  "texto": "Trayecto entre las estaciones Voluyak y Hrabarsko, pk 14+055, tramo recto con pendiente ascendente del 6‰"
+ },
+ "entidades": [
+  "BDZ-Cargo Ltd.",
+  "NRIC",
+  "BDZ-Passenger Services Ltd.",
+  "TBD CARGO PLC",
+  "BRC AD"
+ ],
+ "resumen": "El 3 de septiembre de 2016, el tren de mercancías n.º 50501, compuesto por 18 vagones cargados de carbón remolcado por la locomotora eléctrica n.º 46033.7, descarriló en el trayecto entre Voluyak y Hrabarsko. El duodécimo vagón descarriló primero en el pk 14+055 con el primer bogie hacia la derecha, y el tren continuó circulando sin que la tripulación lo percibiera. Al entrar en una curva de radio R=500 m cerca del pk 23+164, otros cinco vagones descarrilaron y el tren se partió en dos lugares. No hubo heridos, pero se causaron daños materiales significativos por un total de 602.839,52 BGN y la sección permaneció cerrada al tráfico hasta el 11 de noviembre de 2016.",
+ "causa_directa": "La carga irregular y la distribución desigual de la carga a granel en el duodécimo vagón provocaron que el apoyo central del primer bogie actuara de forma anormal durante la marcha, obstaculizando la inscripción del bogie y causando que la rueda derecha del primer eje subiera sobre la cabeza del carril, produciendo el descarrilamiento.",
+ "causas_sistemicas": "Falta de instalaciones de pesaje para verificar la carga vertical por rueda antes de la formación del tren; ausencia de sistemas de control del material rodante en movimiento; deficiencias en el control de la carga correcta de los vagones por parte de BDZ-Cargo Ltd.; desgaste del inserto del apoyo central y de los deslizadores del bogie del vagón descarrilado.",
+ "recomendaciones": [
+  "BDZ-Cargo Ltd. y los remitentes de carga a granel deberán construir instalaciones de pesaje-medición para la carga vertical de cada rueda de los vagones de mercancías en las regiones donde se realizan actividades de carga-descarga.",
+  "Se deberá construir un sistema de control del material rodante en movimiento «Check Point» en la infraestructura ferroviaria de NRIC, en caso de posibilidad técnica.",
+  "BDZ Cargo Ltd. deberá reforzar el control sobre la correcta carga de los vagones antes de su inclusión en la composición de un tren.",
+  "BDZ Cargo Ltd. deberá reforzar el control sobre el cumplimiento de las obligaciones de las tripulaciones de locomotoras durante el servicio de trenes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-09-03",
+ "titulo_erail": "Train derailment, 03-09-16, Voluyak - Hrabarsko intersection (Bulgaria)",
+ "ubicacion_erail": "Voluyak - Hrabarsko intersection",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

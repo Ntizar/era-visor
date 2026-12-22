@@ -1,0 +1,43 @@
+{
+ "id": "cz-6198",
+ "pais": "CZ",
+ "erail_id": "CZ-6198",
+ "md_es": "md-es/CZ/2020/CZ-6198-Investigation_report_Lichkov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-587/2020/DI",
+ "titulo": "Colisión del tren de mercancías Pn 44251 con un empleado de empresa externa entre la estación de Lichkov y la frontera estatal",
+ "fecha_suceso": "2020-02-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Lichkov",
+  "provincia": null,
+  "pk": "112,379",
+  "linea": "Lichkov est. frontera – Ústí nad Orlicí",
+  "texto": "Vía de tráfico explotada entre la estación de Lichkov y la frontera estatal de Lichkov, pk 112,379"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 18 de febrero de 2020, el tren de mercancías Pn 44251 colisionó con un empleado de una empresa contratista externa (CPS) que trabajaba en la vía de tráfico explotada entre la estación de Lichkov y la frontera estatal de Lichkov. El trabajador fue atropelado y arrollado al entrar en el perfil de rodadura de la vía durante el paso del tren junto a su puesto de trabajo. Se registró un fallecido. El comportamiento del empleado se vio influido por una sustancia adictiva durante el turno laboral.",
+ "causa_directa": "Entrada del empleado de una empresa externa en el perfil de rodadura de la vía férrea por la que circula el tren, durante el paso del tren junto al puesto de trabajo.",
+ "causas_sistemicas": "Influencia de una sustancia adictiva en el comportamiento del empleado durante el turno laboral. Incumplimiento por parte del empleado de la obligación de velar por su seguridad y salud, de no acceder a la vía sin concentrarse en la circulación y de vigilar los trenes que pasan. Deficiencias en la organización de los trabajos CPS: falta de designación de responsable de trabajos en el contrato, falta de notificación al jefe de estación, falta de acuerdo de condiciones de trabajo, ausencia de vigilancia del puesto de trabajo y de información interna sobre los trabajos planificados.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-18",
+ "titulo_erail": "Accident to persons caused by RS in motion, 18-02-20, open line between Lichkov station and Lichkov state border (Czech Republic)",
+ "ubicacion_erail": "open line between Lichkov station and Lichkov state border",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0973064,
+ "lng": 16.6589581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lichkov",
+ "estacion": "Lichkov"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-hu-16-04-2014-2014-379-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 16.04.2014 2014-379-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0379-5",
+ "titulo": "Paso de señal en posición «Alto» y descarrilamiento en la estación de Püspökladány, Hungría",
+ "fecha_suceso": "2014-04-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Püspökladány",
+  "provincia": null,
+  "pk": "1772+87",
+  "linea": null,
+  "texto": "Lado del punto inicial de la estación de Püspökladány, junto a la señal de entrada señalizada «B», perfil 1772+87"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "Rail Cargo Hungaria"
+ ],
+ "resumen": "El 16 de abril de 2014, el tren de pasajeros 6160 rebasó sin autorización la señal de entrada «B» en posición «¡Alto!» en la estación de Püspökladány. El maquinista no detectó el paso de señal y, al continuar, percibió que el desvío n.º 8 estaba en posición incorrecta; aplicó frenado de emergencia pero el tren descarriló y se detuvo en el perfil 1772+87. Simultáneamente, el tren de mercancías 63251 partió desde la vía n.º XVIII y fue detenido a 206 metros del tren descarrilado. El suceso ocurrió durante trabajos de sustitución de cables en el marco de la reconstrucción del enclavamiento de la estación.",
+ "causa_directa": "El suceso se atribuye a un factor humano del maquinista del tren 6160, quien no consideró sospechosa la señal amarilla del preaviso ni la señal «---» de la cabina digital, no pudo evaluar correctamente la señal de entrada (la consideró apagada) y pasó junto a ella, además de percibir tarde la posición incorrecta del cambio y forzarlo.",
+ "causas_sistemicas": "Las señales de entrada no emitían el ritmo prescrito hacia las vías y la intensidad luminosa se mantuvo por debajo de lo prescrito (luz rojo oscuro en la señal «B»). Durante la transformación temporal del enclavamiento no se realizó entrega-recepción técnica entre constructor y operador, por lo que los fallos de construcción no se detectaron. Tampoco se elaboró ni aplicó la tecnología de tráfico necesaria para ejecutar el tráfico de forma segura con el nivel de servicio reducido, y no se informó a la tripulación de los cambios.",
+ "recomendaciones": [
+  "BA2014-379-5-1: La KBSZ propone a la Autoridad Nacional de Transporte que examine en el Sistema de Gestión de la Seguridad de MÁV Zrt. las normas relacionadas con los trabajos de dispositivos de enclavamiento realizados por empresas externas y su recepción, para determinar si contienen procedimientos de entrega-recepción que garanticen la operación segura de la infraestructura, y adopte las medidas necesarias.",
+  "BA2014-379-5-2: La KBSZ propone a la Autoridad Nacional de Transporte que examine en el Sistema de Gestión de la Seguridad de MÁV Zrt. las normas de planificación, implantación y ejecución de las transformaciones de las instalaciones de enclavamiento desde el punto de vista de si garantizan la realización segura del tráfico ferroviario y adopte las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-04-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3279281,
+ "lng": 21.1285324,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Püspökladány",
+ "estacion": "Püspökladány"
+}

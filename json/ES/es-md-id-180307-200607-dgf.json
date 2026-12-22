@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-180307-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-180307-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0021/2007",
+ "titulo": "Arrollamiento de una persona en la línea Madrid-Hendaya, entre Hernani Centro y Hernani (Guipúzcoa)",
+ "fecha_suceso": "2007-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Hernani",
+  "provincia": "Guipúzcoa",
+  "pk": "615,644",
+  "linea": "Línea 100 Madrid-Hendaya",
+  "texto": "Plena vía, entre el apeadero de Hernani Centro y la estación de Hernani, tramo en curva de transición, a unos 100 m de la señal E1 de entrada a la estación de Hernani, B.A.D. en vía doble"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El tren de viajeros Larga Distancia 311 de Renfe Operadora, procedente de Fuentes de Oñoro con destino Hendaya, arrolló a un varón de 32 años que transitaba por la caja de vía entre el apeadero de Hernani Centro y la estación de Hernani, en el PK 615/644 de la línea Madrid-Hendaya. El suceso ocurrió a las 06:03 horas, de noche, y la víctima falleció. La investigación concluyó que la causa fue la imprudencia de la peatón, quien se desplazaba indebidamente por la vía, posiblemente para acortar el trayecto entre los festejos de 'La Sidra' y su domicilio.",
+ "causa_directa": "Imprudencia de la víctima que transitaba indebidamente por las vías sin percatarse de la llegada del tren 311, invadiendo el gálibo de la vía en horas nocturnas y de difícil visualización.",
+ "causas_sistemicas": "Existen puntos próximos al lugar del suceso en los que el vallado perimetral metálico se encuentra en mal estado, con roturas que podrían facilitar el acceso indebido a la vía.",
+ "recomendaciones": [
+  "Se recomienda revisar el vallado metálico perimetral a su paso por Hernani, procediendo a la reparación en aquellos puntos donde se encuentre dañado o roto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

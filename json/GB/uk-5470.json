@@ -1,0 +1,44 @@
+{
+ "id": "uk-5470",
+ "pais": "GB",
+ "erail_id": "UK-5470",
+ "md_es": "md-es/UK/2017/UK 05.10.2017 R112018_180809_Egmanton.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2018",
+ "titulo": "Casi arrollamiento de un grupo de trabajadores en la vía por un tren de alta velocidad en el paso a nivel de Egmanton, Nottinghamshire",
+ "fecha_suceso": "2017-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nottinghamshire",
+  "pk": null,
+  "linea": "Línea Principal de la Costa Este (ECML), entre Newark North Gate y Retford",
+  "texto": "Unos 30 metros al noroeste del paso a nivel de Egmanton, en la vía Down Main; el paso a nivel está a 130 millas 29 cadenas de London Kings Cross"
+ },
+ "entidades": [
+  "Network Rail",
+  "VHRL",
+  "VTEC"
+ ],
+ "resumen": "El 5 de octubre de 2017, hacia las 11:22 h, un grupo de siete trabajadores contratados en la vía, dirigidos por una Persona Responsable (PiC) de Network Rail, evitó por poco ser arrollado por un tren de pasajeros de alta velocidad que circulaba a 125 mph (201 km/h) por la vía Down Main de la Línea Principal de la Costa Este, cerca del paso a nivel de Egmanton. El maquinista vio al grupo a lo lejos, hizo sonar la bocina sin obtener respuesta y aplicó el freno de emergencia unos cuatro segundos antes de alcanzarlos. Los trabajadores solo se percataron del tren unos tres segundos antes; uno gritó un aviso y los tres que estaban entre los raíles de rodadura se apartaron aproximadamente un segundo antes de que el tren los pasara. El tren se detuvo unas 0,75 millas (1,2 km) más adelante y nadie resultó herido, aunque todos los implicados quedaron conmocionados.",
+ "causa_directa": "Los trabajadores en la vía no se desplazaron a una posición de seguridad cuando se aproximaba el tren. El grupo trabajaba bajo un sistema de trabajo inseguro e informal establecido por la PiC, que usaba el aviso audible del TOWS como señal para que el vigía empezara a vigilar la llegada de trenes en lugar de retirar al equipo a una posición segura; el sistema falló cuando tanto el vigía como la PiC se distrajeron y olvidaron la advertencia del TOWS.",
+ "causas_sistemicas": "La formación, la recertificación y la gestión de Network Rail respecto al PiC no le habían inculcado una consideración adecuada de la seguridad ni de la importancia de cumplir las normas de seguridad. La naturaleza de la relación cliente/contratista sofocaba cualquier impugnación eficaz del sistema de trabajo inseguro, pues algunos trabajadores temían perder el empleo si cuestionaban a la PiC. Además, las instrucciones para el uso seguro del TOWS durante trabajos ruidosos no eran claras.",
+ "recomendaciones": [
+  "Network Rail: revisar los procesos de monitorización y gestión del liderazgo en seguridad del personal en roles de COSS, SWL o PIC (análisis basado en riesgo de competencias no técnicas, evaluación de la eficacia de la formación, herramientas de evaluación como retroalimentación de 360 grados y recertificaciones independientes de los responsables directos) e implementar las mejoras identificadas.",
+  "Network Rail: evaluar la eficacia de sus procesos cuando su personal actúa como COSS, SWL o PIC para equipos de contratistas y adoptar medidas que permitan una impugnación eficaz de sistemas de trabajo inseguros (personal con experiencia en gestión de contratistas, revisión previa por un COSS del contratista, miembro adicional de Network Rail con función de impugnación, reforzar la invitación a formular preguntas en la información de seguridad).",
+  "Network Rail: complementar las instrucciones de trabajo del TOWS con indicaciones claras sobre las protecciones necesarias al trabajar con herramientas ruidosas y/o en los extremos de un tramo equipado con TOWS, difundirlas al personal y contratistas e incluirlas en la formación, y comprobar su conocimiento en las evaluaciones de certificación y recertificación.",
+  "Punto de aprendizaje: todo el personal ferroviario, incluidos contratistas y personal de agencias, debe comprender sus informaciones de seguridad e impugnar cualquier sistema de trabajo que considere inseguro, incluido mediante el procedimiento Worksafe."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se trata de un casi accidente (near miss); ningún implicado resultó herido. Recomendación anterior relacionada: informe RAIB 07/2017, Recomendación 2 sobre competencias no técnicas del personal que dirige trabajos en la vía.",
+ "fecha": "2017-10-05",
+ "titulo_erail": "Accident to persons caused by RS in motion, 05-10-17, Egmanton, Nottinghamshire (United Kingdom)",
+ "ubicacion_erail": "Egmanton, Nottinghamshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

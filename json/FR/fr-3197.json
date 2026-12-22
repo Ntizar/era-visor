@@ -1,0 +1,40 @@
+{
+ "id": "fr-3197",
+ "pais": "FR",
+ "erail_id": "FR-3197",
+ "md_es": "md-es/FR/2013/FR 23.12.2013 Rapport_Drancy_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2013-013",
+ "titulo": "Descarrilamiento de un vagón de combustible nuclear usado en la clasificación de Le Bourget en Drancy (93)",
+ "fecha_suceso": "2013-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "clasificación de Le Bourget",
+  "provincia": "Seine-Saint-Denis (93)",
+  "pk": null,
+  "linea": null,
+  "texto": "Clasificación de Le Bourget, término municipal de Drancy, aguja 32 del haz de formación, maniobra entre vía 8 del haz de recepción y vía 32 del haz de formación"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 23 de diciembre de 2013 a las 16h02, un vagón especial de cuatro bogies cargado con combustible nuclear usado descarriló a baja velocidad (~20 km/h) durante una maniobra de clasificación en Le Bourget (Drancy, 93). El descarrilamiento se produjo al pasar por la punta de la aguja 32, donde la rueda guía del tercer bogie subió sobre el raíl. El evento fue clasificado en nivel cero de la escala INES y no se detectaron anomalías radiológicas ni daños en la carga.",
+ "causa_directa": "La subida sobre el raíl, en la punta de la aguja 32, de la rueda n.º 9 (rueda guía del tercer bogie) en la curva a derecha constituida por dicha aguja, probablemente por la conjunción excepcional de varios factores geométricos y de desgaste.",
+ "causas_sistemicas": "Conjunción excepcional de factores: trazado sinuoso con radios próximos al mínimo prescrito; punto singular en la punta de la aguja con ángulo de ataque de 1°; desgaste lateral de la aguja próximo al valor de alerta; ejes del vagón con perfil próximo a nuevo; vagón articulado cargado con centro de gravedad alto; geometría secante del enlace que induce ángulo de ataque no nulo.",
+ "recomendaciones": [
+  "Invitación a la dirección general de las infraestructuras, de los transportes y del mar y a la dirección general de la prevención de riesgos a poner en marcha las recomendaciones formuladas por la misión del Consejo general del medio ambiente sobre gestión de incidentes con materias peligrosas en clasificaciones, en particular no activar sistemáticamente el nivel de alerta más alto para todo descarrilamiento a baja velocidad cuando la integridad de la carga no está comprometida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-12-23",
+ "titulo_erail": "Train derailment, 23-12-13, Drancy - Le Bouget (France)",
+ "ubicacion_erail": "Drancy - Le Bouget",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

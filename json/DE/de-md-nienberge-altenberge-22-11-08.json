@@ -1,0 +1,38 @@
+{
+ "id": "de-md-nienberge-altenberge-22-11-08",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2008/Nienberge_-_Altenberge_22-11-08.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2008-11/032-3323",
+ "titulo": "Descarrilamiento de excavadora de doble vía entre Nienberge y Altenberge (Alemania)",
+ "fecha_suceso": "2008-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nienberge-Altenberge",
+  "provincia": null,
+  "pk": "12,2",
+  "linea": "Nevinghof – Gronau – Frontera estatal (Enschede, NL), línea nº 2014",
+  "texto": "Tramo libre entre el punto de parada Nienberge (Münster-Häger) y Altenberge, pk 12,2, terraplén a 3,5 m sobre el terreno adyacente"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Eisenbahnbau GmbH Lauterbach"
+ ],
+ "resumen": "El 22.11.2008 a las 03:54 h descarriló el tren de marcha en falso 92628, compuesto por una excavadora de doble vía y un vagón de material empujado, en el tramo entre Nienberge y Altenberge. La excavadora cayó por el talud del terraplén. Una persona falleció, otra resultó gravemente herida y una tercera con heridas leves. El daño material se estimó en unos 250.000 euros.",
+ "causa_directa": "Movimiento no intencionado del brazo de la excavadora durante el desplazamiento, provocando que el eje delantero se despegara de la vía y el vehículo volcara al apoyarse sobre el brazo y la garra en el vagón remolcado.",
+ "causas_sistemicas": "Se permitió al capataz subir a la cabina de la excavadora pese a que estaba autorizada solo para dos personas; la falta de espacio llevó al manejo accidental de la palanca de mando cruzada izquierda. No existía distinción operativa entre servicio de trabajo y viaje de traslado respecto a los movimientos permitidos de la superestructura.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

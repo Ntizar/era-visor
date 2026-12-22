@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b5-07r-report-130807",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B5-07R-report-130807.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2007R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Röykkä, Nurmijärvi el 13.8.2007",
+ "fecha_suceso": "2007-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nurmijärvi",
+  "pk": null,
+  "linea": "Hyvinkää–Hanko",
+  "texto": "Paso a nivel Korpi (Korven), en Röykkä, Nurmijärvi, carretera Leppälammentie"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Rautatievirasto",
+  "Ratahallintokeskus"
+ ],
+ "resumen": "El 13 de agosto de 2007 a las 15:15 se produjo un accidente en el paso a nivel de Korpi en Röykkä, Nurmijärvi, entre un turismo y un tren de mercancías que viajaba de Kirkniemi a Riihimäki. El turismo se detuvo en medio del cruce tras una avería del motor y no pudo arrancar de nuevo. El maquinista detectó el vehículo detenido, emitió señal acústica a 250 m e inició frenada de emergencia a 150 m, pero el tren impactó contra el turismo lanzándolo 18 metros. El pasajero falleció y el conductor resultó herido grave.",
+ "causa_directa": "El turismo sufrió una parada del motor en medio del paso a nivel y no volvió a arrancar, y el tren no logró detenerse a pesar de la frenada de emergencia.",
+ "causas_sistemicas": "Posible error de manipulación del conductor del vehículo que provocó la parada del motor. Avería técnica en el vehículo impidió el reinicio del motor. La embriaguez del pasajero mermando su capacidad de juicio influyó en la decisión del conductor de no abandonar el vehículo. El estado de pánico del conductor también influyó en dicha decisión. La vegetación crecida impedía mantener las visibilidades requeridas en el paso a nivel.",
+ "recomendaciones": [
+  "Equipar el paso a nivel Korpi con barreras semiautomáticas [B5/07R/S241] – destinatario: Banförvaltningscentralen (Administración Ferroviaria Finlandesa)",
+  "Dotar los pasos a nivel de señales claramente visibles en ambos sentidos de circulación con nombre, coordenadas y punto kilométrico [B1/00R/S143]",
+  "Desarrollar instrucciones para que desde el lugar del accidente se llame directamente al número general de emergencias además de notificar a la central de tráfico [B1/05R/S211]",
+  "Garantizar la compatibilidad de datos de localización ferroviarios con los sistemas de los centros de emergencia, instalando datos de punto kilométrico en dichos sistemas [B1/05R/S212]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

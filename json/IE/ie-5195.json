@@ -1,0 +1,42 @@
+{
+ "id": "ie-5195",
+ "pais": "IE",
+ "erail_id": "IE-5195",
+ "md_es": "md-es/IE/2014/IE-5195 - r2015002_car_strikes_train_at_xm250_8june2014r1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-002R1",
+ "titulo": "Colisión de un vehículo con un tren en el paso a nivel XM250, Knockaphunta, Condado de Mayo",
+ "fecha_suceso": "2014-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Mayo",
+  "pk": null,
+  "linea": "Dublín Heuston–Westport",
+  "texto": "Paso a nivel XM250 en Knockaphunta, cerca de Castlebar, Condado de Mayo"
+ },
+ "entidades": [
+  "IÉ (Irish Rail)"
+ ],
+ "resumen": "El 8 de junio de 2014, aproximadamente a las 18:42 h, un Toyota Auris colisionó contra el lateral de un tren de pasajeros procedente de la Estación de Heuston (Dublín) con destino a Westport (Mayo) en el paso a nivel de Knockaphunta (XM250), Condado de Mayo. El vehículo no se detuvo en el paso a nivel y entró en contacto con el tren mientras este lo atravesaba. El conductor fue trasladado al Hospital General de Mayo, Castlebar, sin heridas graves. Este es el tercer accidente en este paso a nivel donde un vehículo ha entrado en contacto con un tren.",
+ "causa_directa": "El vehículo no se detuvo en el Paso a Nivel y colisionó contra el costado del tren que pasaba. Las barreras estaban abiertas cuando el vehículo se aproximó, permitiendo que entrara en el paso a nivel sin detenerse.",
+ "causas_sistemicas": "Las numerosas acciones emprendidas por IÉ en respuesta a recomendaciones de seguridad previas (2009 y 2011) no han resuelto el problema de los usuarios de pasos a nivel que dejan las barreras abiertas. El paso a nivel era regularmente objeto de uso indebido por parte de usuarios locales. La adición y el propósito de la Nueva Línea de Parada en pasos a nivel de manejo manual por los usuarios no son evidentes para los conductores y pueden causar confusión.",
+ "recomendaciones": [
+  "IÉ debe mejorar el Paso a Nivel para garantizar que la operación del Paso a Nivel no dependa de ninguna acción directa por parte del usuario del paso a nivel.",
+  "IÉ debe llevar a cabo una revisión completa de los pasos a nivel de uso controlado por el usuario conocidos por su uso indebido en vías públicas y privadas y, o bien mejorar el paso a nivel, o bien introducir medidas para minimizar su uso indebido.",
+  "IÉ debe garantizar que, cuando exista una Línea de Decisión en un paso a nivel de uso controlado por el usuario, el propósito de esta Línea de Decisión sea comunicado a los usuarios del paso a nivel.",
+  "La RSC, la RSA y IÉ, en consulta con cualquier parte interesada pertinente, deben acordar una política común en relación con las instrucciones y advertencias relativas a los pasos a nivel de uso controlado por el usuario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-06-08",
+ "titulo_erail": "Level crossing accident, 08-06-14, Knockaphunta (Ireland)",
+ "ubicacion_erail": "Knockaphunta",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

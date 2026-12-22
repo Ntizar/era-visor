@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-300608-281008-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-300608-281008-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2008",
+ "titulo": "Arrollamiento de una persona por tren de mercancías en Miranda de Ebro (Burgos), línea 700 Casetas-Abando Indalecio Prieto",
+ "fecha_suceso": "2008-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Miranda de Ebro",
+  "provincia": "Burgos",
+  "pk": "146,950",
+  "linea": "700 Casetas-Intermodal Abando Indalecio Prieto",
+  "texto": "A la salida de la estación de Miranda de Ebro, a la altura de la aguja nº10 de la bifurcación hacia Bilbao, junto al muro de la empresa azucarera Ebro"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 30 de junio de 2008 a las 21:07, el tren de mercancías 60665 de Renfe Operadora arrolló a una persona en el PK 146,950 de la línea 700 Casetas-Intermodal Abando Indalecio Prieto, a la salida de la estación de Miranda de Ebro. La víctima, un varón de 33 años, falleció posteriormente en el Hospital Santiago Apóstol de Miranda de Ebro tras sufrir lesiones graves con piernas seccionadas. El maquinista advirtió la presencia de dos personas junto al muro, utilizó el silbato y aplicó el freno de urgencia, pero no logró evitar el arrollamiento.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por un lugar no autorizado para ello.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

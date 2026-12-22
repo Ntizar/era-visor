@@ -1,0 +1,44 @@
+{
+ "id": "at-2717",
+ "pais": "AT",
+ "erail_id": "AT-2717",
+ "md_es": "md-es/AT/2012/20130902_SUB_SCH_EUB_795.315_2012_22082012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.315-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento sobre freno de retención en una estación de clasificación en Austria el 22 de agosto de 2012",
+ "fecha_suceso": "2012-08-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "IM-Bf",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación (IM-Bf), instalación de desmontaje de ruedas (ASiB)"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur (IM)",
+  "Sicherheitsuntersuchungsstelle des Bundes (SUB)"
+ ],
+ "resumen": "El 22 de agosto de 2012 se produjo un descarrilamiento en la instalación de desmontaje de ruedas (ASiB) de la estación de clasificación IM-Bf, en Austria. Un eje de ruedas trepó sobre el freno de vía (freno de retención) debido a un nivel de frenado demasiado alto (adaptación de peso). También se identificó que una banda de rodadura sobrerodada de forma no conforme a la normativa pudo contribuir al descarrilamiento en al menos un caso.",
+ "causa_directa": "Un eje de ruedas que trepó en el freno de vía, provocado por un nivel de frenado demasiado alto (adaptación de peso inadecuada).",
+ "causas_sistemicas": "No existe modelo de cálculo definido para la solicitación de las ruedas por frenos de vía según EN 13979-1. No se dispone de informes periciales ni declaraciones §40 para el cálculo de la solicitación del eje de ruedas durante una deceleración mediante freno de vía actuando unilateralmente. La construcción de la instalación se realizó como proyecto exento de licencia (VgEV).",
+ "recomendaciones": [
+  "A-2013/050 (NSA): Comprobación de si es necesario elaborar un dictamen correspondiente sobre la solicitación de los ejes de ruedas por un freno de vía actuando unilateralmente.",
+  "A-2013/051 (NSA): Comprobación de si la EN 13103 es suficiente para el cálculo de la solicitación de los ejes de ruedas en un freno de vía actuando unilateralmente.",
+  "A-2013/052 (NSA): Comprobación de si la EN 13979-1 es suficiente para la solicitación de las ruedas por frenos de vía.",
+  "A-2013/053 (IM): Garantizar que los vagones con ejes de ruedas que presenten una banda de rodadura sobrerodada de forma no conforme a la normativa no sean tratados en la instalación de desmontaje de ruedas.",
+  "A-2013/054 (NSA): Comprobación de si el valor máximo admisible para sobrerodajes de 5 mm según EN 13103 punto 6.2.2.3 es admisible."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-08-22",
+ "titulo_erail": "Other event, 22/08/2012, Marshalling yard in Austria (Austria)",
+ "ubicacion_erail": "Marshalling yard in Austria",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

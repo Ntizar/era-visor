@@ -1,0 +1,46 @@
+{
+ "id": "se-md-rj2014-02-200912",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2012/RJ2014_02-200912.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2014:02",
+ "titulo": "Accidente de persona con locomotora Z70 en la playa de clasificación de Sundsvall, provincia de Västernorrland",
+ "fecha_suceso": "2012-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sundsvall C",
+  "provincia": "Västernorrland",
+  "pk": "346+519",
+  "linea": null,
+  "texto": "Estación de maniobras de Sundsvall, punto kilométrico 346+519, punto de cruce 430"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Trafikverket"
+ ],
+ "resumen": "Dos locomotoras Z70 acopladas en unidad múltiple realizaban maniobras desde la torre de maniobras de la estación de Sundsvall hacia la estación de viajeros/taller. Un inspector de maniobras se encontraba en un peldaño de acceso exterior de la locomotora líder cuando el primer eje descarriló en un punto de cruce. El violento movimiento de la locomotora lanzó al inspector, que quedó atrapado bajo la parte central y falleció. La causa fue la rotura por fatiga del eje 1 de la locomotora líder, no detectada previamente por ausencia de inspecciones de detección de fisuras.",
+ "causa_directa": "La rotura del eje 1 de la locomotora líder por fatiga y el subsiguiente descarrilamiento de la locomotora. La fractura había crecido debido a cargas de torsión y flexión rotativa sin ser detectada por falta de inspecciones de grietas.",
+ "causas_sistemicas": "Las grietas detectadas en ejes de Z70 desde 1994 no se consideraron desviaciones en el sistema de gestión de seguridad de Green Cargo ni por su contratista de mantenimiento, por lo que no se realizó evaluación de riesgos ni medidas preventivas. Los requisitos de diseño de los ejes podrían haberse establecido con resistencia insuficiente. No existía ningún requisito de inspección obligatoria de grietas en los ejes en los documentos de mantenimiento. Los sistemas técnicos de protección contra cargas peligrosas en los ejes carecían de comprobaciones funcionales reales. La Agencia Sueca de Transporte no logró detectar las deficiencias en el sistema de gestión de seguridad de Green Cargo durante su supervisión.",
+ "recomendaciones": [
+  "Se recomienda a la Agencia de Transportes que verifique cómo los operadores trabajan en las mejoras continuas en relación con las deficiencias en construcciones críticas para la seguridad del tráfico donde se han detectado desviaciones pero no subsanadas (RJ 2014:02 R1).",
+  "Se recomienda a la Agencia de Transportes que promueva que los propietarios/utilizadores de vehículos de tracción de tipo similar garanticen que los grupos y componentes críticos para la seguridad sean sometidos a inspecciones periódicas que permitan detectar deficiencias incipientes peligrosas para la seguridad del tráfico (RJ 2014:02 R2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.3863884,
+ "lng": 17.315347,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sundsvall C",
+ "estacion": "Sundsvall C"
+}

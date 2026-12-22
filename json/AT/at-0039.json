@@ -1,0 +1,46 @@
+{
+ "id": "at-0039",
+ "pais": "AT",
+ "erail_id": "AT-0039",
+ "md_es": "md-es/AT/2012/UB-Rosenbach-2012-03-02.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.292-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión entre el tren Z 4338 y un vehículo en el paso a nivel km 21,577 entre Rosenbach y Ledenitzen (Austria)",
+ "fecha_suceso": "2012-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Rosenbach",
+  "provincia": "Kärnten",
+  "pk": "21,577",
+  "linea": "Línea 22202 Villach Hbf – frontera estatal junto a Rosenbach (Jesenice – SI)",
+  "texto": "Paso a nivel (EK) en el pk 21,577, vía 1, entre las estaciones de Rosenbach y Ledenitzen, protegido con señales luminosas"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 2 de marzo de 2012 a las 11:47, el tren regional Z 4338 colisionó con un vehículo turismo en el paso a nivel del pk 21,577 entre las estaciones de Rosenbach y Ledenitzen, en la línea 22202 de ÖBB. El vehículo se aproximaba al paso a nivel procedente del sur e intentó cruzarlo pese a que la señal luminosa ordenaba alto con luz roja. El tren circulaba a unos 67 km/h respetando la velocidad admisible y activó una frenada de emergencia al detectar el vehículo, pero no pudo evitar el impacto. El conductor del vehículo falleció; los viajeros y el personal del tren resultaron ilesos.",
+ "causa_directa": "Incumplimiento de las disposiciones de la EKVO por parte del conductor del vehículo turismo, que transitió el paso a nivel pese a la señalización luminosa que ordenaba alto.",
+ "causas_sistemicas": "La sección de activación de la instalación de señales (EKSA) era 10 m más corta de lo necesario según la resolución de puesta en servicio de noviembre de 1998, aunque se consideró que no reducía la seguridad.",
+ "recomendaciones": [
+  "Comprobar si debe realizarse una evaluación de la EK, verificando en particular la acortación de la sección de activación en 10 m aprobada mediante resolución. Dirigida a: BMVIT."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-03-02",
+ "titulo_erail": "Level crossing accident, 02.03.2012, Level crossing km 21,577 between the station Rosenbach and the station Ledenitzen (Austria)",
+ "ubicacion_erail": "Level crossing km 21,577 between the station Rosenbach and the station Ledenitzen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5305523,
+ "lng": 14.0350293,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rosenbach",
+ "estacion": "Rosenbach"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "de-4729",
+ "pais": "DE",
+ "erail_id": "DE-4729",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht_Fahrzeugbrand,_Neuwied_18_09_2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-09/006-3323",
+ "titulo": "Incendio de vagón portaautomóviles del tren KT 51315 en la estación de Neuwied (Alemania)",
+ "fecha_suceso": "2014-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Neuwied",
+  "provincia": null,
+  "pk": "135,800",
+  "linea": "línea 2324",
+  "texto": "Estación de Neuwied, vía 071, sentido Koblenz-Lützel"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG"
+ ],
+ "resumen": "El 18 de septiembre de 2014, el tren KT 51315 (Gremberg – Mannheim Rbf) se detuvo en la estación de Neuwied debido a un incendio en el vagón portaautomóviles n.º 36 (23 87 436 228-9), cargado con 11 automóviles. El incendio fue provocado por frenos aplicados de forma fija en todos los ejes del vagón, generando chispas y calentamiento de las placas de suelo hasta alcanzar la temperatura de autoignición de los neumáticos de los automóviles transportados. El vagón portaautomóviles y once automóviles quedaron totalmente destruidos, además de daños en la catenaria de la estación. El daño total ascendió a unos 250.000 €. No hubo heridos ni fallecidos.",
+ "causa_directa": "Frenada fija en todos los frenos del vagón portaautomóviles que produjo emisión de chispas en los cuatro juegos de ruedas y calentamiento de las placas de suelo hasta alcanzar la temperatura de autoignición de los neumáticos de los automóviles, originando el incendio sobre los ejes 1 y 3 casi simultáneamente.",
+ "causas_sistemicas": "El estado de mantenimiento del vehículo, en particular del sistema de frenado, se calificó como insuficiente en el momento del suceso, a pesar de que la última revisión se había realizado solo dos meses antes (23.07.2014). Se detectaron presiones elevadas en los cilindros de freno y una incorrecta regulación del mecanismo de frenado durante la inspección técnica.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-09-18",
+ "titulo_erail": "Fire in RS, 18-09-14, Neuwied (Germany)",
+ "ubicacion_erail": "Neuwied",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4314033,
+ "lng": 7.473471,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Neuwied",
+ "estacion": "Neuwied"
+}

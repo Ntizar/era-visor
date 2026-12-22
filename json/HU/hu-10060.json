@@ -1,0 +1,43 @@
+{
+ "id": "hu-10060",
+ "pais": "HU",
+ "erail_id": "HU-10060",
+ "md_es": "md-es/HU/2021/HU-10060_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0533-5",
+ "titulo": "Paso de señal en posición de alto por tren de pasajeros en la estación de Püspökladány (señal K4)",
+ "fecha_suceso": "2021-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Püspökladány",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía IV de la estación de Püspökladány, a 22 m de la señal de salida individual K4"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 9 de junio de 2021, el tren de pasajeros n.º 6105 no se detuvo junto al andén habilitado en la estación de Püspökladány y superó en 22 metros la señal de salida individual K4 que indicaba «¡Alto!». El maquinista, distraído por vigilar en el retrovisor una puerta de acceso abierta de un vagón, dejó el conmutador de peldaños del regulador de marcha en la posición 16 durante la frenada, lo que provocó que la locomotora ejerciera tracción simultánea al frenado y aumentara la distancia de frenado.",
+ "causa_directa": "El maquinista no puso el conmutador de peldaños en la posición base durante el frenado del tren; al permanecer en la posición 16, la fuerza de tracción de la locomotora superó la fuerza de frenado, impidiendo la parada antes de la señal K4.",
+ "causas_sistemicas": "La locomotora no dispone de un presostato de tubería principal que impida la tracción cuando la presión es inadecuada, supervisada por el equipo EVM.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El OSB no emitió recomendaciones de seguridad, considerando que estos casos pueden evitarse mediante el cumplimiento de las normas y la atención exigible al personal. La Seguridad Ferroviaria Territorial de Debrecen propuso a MÁV-START Zrt. TSZVI Debrecen que se dieran a conocer las conclusiones durante las formaciones de maquinistas.",
+ "fecha": "2021-06-09",
+ "titulo_erail": "Spad, 09-06-2021, Püspökladány Station, Hungary",
+ "ubicacion_erail": "Püspökladány Station, Hungary (N:47.327632 o, E:21.125711o)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3279281,
+ "lng": 21.1285324,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Püspökladány",
+ "estacion": "Püspökladány"
+}

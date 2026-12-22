@@ -1,0 +1,43 @@
+{
+ "id": "hu-5846",
+ "pais": "HU",
+ "erail_id": "HU-5846",
+ "md_es": "md-es/HU/2018/HU-5846 - 2018-0844-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0844-5",
+ "titulo": "Paso de señal a peligro por el tren EC 272 en la estación Göd (Hungría)",
+ "fecha_suceso": "2018-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Göd",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Göd, entre las estaciones Göd y Vác, vía n.º 3, aguja n.º 7"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren rápido internacional EC 272 partió de la estación Göd con la señal de salida en posición «¡Alto!» sin autorización previa. El maquinista no observó la señal de salida antes de la partida porque tuvo que cerrar la puerta de la locomotora (avería de la cámara retrovisora) y su atención se desvió durante la aceleración. Pasó la aguja n.º 7 alcanzando una velocidad máxima de 66 km/h hasta detenerse a 95 metros después del indicador de salida. No hubo fallecidos ni heridos graves ni daños materiales.",
+ "causa_directa": "El maquinista no observó la señal de salida antes de la partida y durante la aproximación a la señal. Debido a la avería de la cámara de visión trasera, tuvo que observar la señal del jefe de tren de pie en la puerta, y durante la aceleración le desvió la atención el cerrar la puerta y volver a sentarse en el asiento. Además, el jefe de tren no observó la señal de salida y dio la autorización para la partida.",
+ "causas_sistemicas": "El anclaje al suelo de la señal de salida no era adecuado (oscilaba desprendiéndose varios centímetros del suelo por el viento), lo que plantea dudas sobre los procesos de mantenimiento. La comunicación crítica para la seguridad se realiza únicamente por teléfono móvil, lo que conlleva peligros por demora en situaciones de emergencia.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La KBSZ señala que estos casos pueden evitarse mediante el cumplimiento de las normas y la atención exigible a la tripulación, por lo que no emitió recomendación de seguridad. Suceso relacionable: 2013-394-5 (paso de indicador en la estación Városföld, 26/05/2013).",
+ "fecha": "2018-07-15",
+ "titulo_erail": "Spad, 15-07-18, Göd (Hungary)",
+ "ubicacion_erail": "Göd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6871003,
+ "lng": 19.1375383,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Göd",
+ "estacion": "Göd"
+}

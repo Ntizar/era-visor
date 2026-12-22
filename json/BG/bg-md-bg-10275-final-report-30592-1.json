@@ -1,0 +1,43 @@
+{
+ "id": "bg-md-bg-10275-final-report-30592-1",
+ "pais": "BG",
+ "erail_id": null,
+ "md_es": "md-es/BG/2022/BG-10275 - Final report 30592 - Страница 1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de cinco vagones del TDF n.º 30592 entre las estaciones de Yana y Kremikovtsi (Bulgaria)",
+ "fecha_suceso": "2022-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Yana",
+  "provincia": null,
+  "pk": "19+041",
+  "linea": "Iliantsi – Karlovo – Tulovo – Dabovo – Karnobat – Sindel – Ferry de Varna",
+  "texto": "Tramo recto interestacional entre las estaciones de Yana y Kremikovtsi, pk 19+041, vía única electrificada, en la zona de transición de vía soldada continua a vía con juntas sobre traviesas de madera"
+ },
+ "entidades": [
+  "SE NRIC",
+  "\"Rail Cargo Carrier - Bulgaria\" EOOD"
+ ],
+ "resumen": "El 26.07.2022 a las 17:01 h, el tren de mercancías TDF n.º 30592, operado por Rail Cargo Carrier-Bulgaria EOOD con 20 vagones cargados (1566 t), descarrilaron cinco vagones situados al final de la composición en el tramo interestacional Yana-Kremikovtsi, pk 19+041. El descarrilamiento fue provocado por la deformación horizontal y vertical de la vía bajo el paso del tren, causada por las elevadas tensiones térmicas en los carriles debidas a temperaturas ambientales de +35 °C, que provocaron el cierre completo de los huecos térmicos en la vía soldada continua montada sobre traviesas de madera. Unos 130 m de vía fueron destruidos y los vagones resultaron dañados. La explotación se interrumpió durante varios días.",
+ "causa_directa": "Las altas temperaturas diurnas (+35 °C) provocaron desplazamientos longitudinales de los carriles de la vía soldada continua y el cierre completo de los huecos térmicos, combinado con las fuerzas dinámicas del paso del tren, lo que causó la deformación lateral y vertical de la vía sobre traviesas de madera en la zona de transición a vía articulada, produciendo el descarrilamiento de cinco vagones.",
+ "causas_sistemicas": "Reparaciones retrasadas respecto a los plazos que no se llevaron a cabo conforme a las normas de mantenimiento y reparación de la vía, lo cual contribuyó al deterioro de su estado técnico. La ejecución de las reparaciones en la vía se ha retrasado conforme a los requisitos de la Instrucción para Activos Tangibles Fijos, parte del SMS de SE NRIC.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y \"Rail Cargo Carrier - Bulgaria\" EOOD deben dar a conocer al personal interesado el contenido del presente informe.",
+  "Recomendación 2: La Administración Ferroviaria EA debe analizar y evaluar el funcionamiento del Sistema de Gestión de la Seguridad de SE NRIC en lo relativo a la operación, mantenimiento y reparación de la vía férrea, así como las transiciones entre vía soldada continua y vía articulada.",
+  "Recomendación 3: SE NRIC debe restablecer el encalado de la vía soldada continua durante la temporada estival con el fin de limitar el aumento de temperatura en los carriles debido al calentamiento solar.",
+  "Recomendación 4: SE NRIC debe planificar y ejecutar reparaciones de la vía férrea en la sección interestación Kremikovtsi - Yana, garantizando la seguridad de la circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-07-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

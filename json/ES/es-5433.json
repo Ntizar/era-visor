@@ -1,0 +1,41 @@
+{
+ "id": "es-5433",
+ "pais": "ES",
+ "erail_id": "ES-5433",
+ "md_es": "md-es/ES/2017/ES 13.07.2017 191022-170713-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0030/2017",
+ "titulo": "Descarrilamiento de vagones del tren de mercancías 55850 por deformación de vía en Capçanes (Tarragona)",
+ "fecha_suceso": "2017-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Capçanes",
+  "provincia": "Tarragona",
+  "pk": "544+649",
+  "linea": "210 Miraflores – Tarragona",
+  "texto": "Plena vía, entre las estaciones de Els Guiamets y Marçá-Falset, una vez pasado el apeadero de Capçanes"
+ },
+ "entidades": [
+  "Renfe Mercancías",
+  "Adif"
+ ],
+ "resumen": "El 13 de julio de 2017 a las 17:43 h, el tren de mercancías 55850 de Renfe Mercancías, procedente de Samper con destino Tarragona Mercaderíes, descarrilla seis vagones (del 10º al 15º) en el p.k. 544+649 de la línea 210 Miraflores–Tarragona, tras pasar el apeadero de Capçanes. El maquinista percibe una deformación de la vía y realiza frenada máxima sin poder evitar el descarrilamiento. El tren queda fraccionado en dos partes. No se producen víctimas, pero sí daños materiales en infraestructura y material rodante.",
+ "causa_directa": "Fallo de la infraestructura por deformación de la vía, como consecuencia de la suma de factores: tensiones tras sustitución de carril un año antes (mayo-junio 2016), tensiones tras reposición de obra de fábrica (junio 2017), retirada de la LTV tres días antes del suceso, elevada temperatura el día anterior y falta de material en los hombros de la banqueta de balasto.",
+ "causas_sistemicas": "Causa subyacente: mal estado general de la infraestructura en el tramo Flix-Reus por mantenimiento deficiente, agravado por elevado tráfico de mercancías. Causa raíz: incumplimiento de los procedimientos del SGS de Adif, por falta de vigilancias a pie en la zona y no realización de auscultación geométrica.",
+ "recomendaciones": [
+  "30/2017-1 (destinatario AESF, implementador Adif): Se reitera la recomendación 10/2016-1: Dado el elevado tráfico de mercancías en el tramo unido a la accidentalidad que soporta, se debe reconsiderar una actuación de envergadura en la zona, tendente a la renovación de las características de la infraestructura (drenaje) y superestructura.",
+  "30/2017-2 (destinatario AESF, implementador Adif): Se reitera la recomendación 10/2016-2: Cumplimiento riguroso en la línea 210, y principalmente en el tramo Flix-Reus, de lo establecido en el SGS en lo referente a la periodicidad de las auscultaciones de vía y de las visitas de vigilancia a pie y en cabina, actuando en consecuencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-07-13",
+ "titulo_erail": "Train derailment, 13-07-17, Capçanes (Tarragona) (Spain)",
+ "ubicacion_erail": "Capçanes (Tarragona)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "at-686",
+ "pais": "AT",
+ "erail_id": "AT-686",
+ "md_es": "md-es/AT/2008/2008-10-18_Entgleisung_Z_54091_Pochlarn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías 54091 en la estación de Pöchlarn (Austria)",
+ "fecha_suceso": "2008-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pöchlarn",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 10102 / Tramo 13001",
+  "texto": "Zona de las agujas 54 y 55 (curva en S sin tramo recto intermedio suficiente), estación de Pöchlarn"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB Infrastruktur AG",
+  "ÖBB Rail Cargo Austria AG",
+  "ÖBB Produktion GmbH",
+  "MÁV Cargo ZRt."
+ ],
+ "resumen": "El tren de mercancías Z 54091, con una longitud de 709 m, descarriló al recorrer la curva en S formada por las agujas 54 y 55 en la estación de Pöchlarn. El descarrilamiento fue provocado por una sobrepasada de topes entre los vagones 15.º y 16.º, que generó una separación del tren por corte de la conducta principal de aire (HLL). La causa principal fueron las elevadas fuerzas longitudinales debidas al frenado brusco a ~25 km/h y a la disposición desfavorable de los vagones (vagones portacontenedores vacíos de dos ejes en el centro y vagones cargados empujando desde la cola). El tren respetaba la velocidad permitida y el estado de los vehículos se descartó como causa.",
+ "causa_directa": "Las elevadas fuerzas longitudinales debidas al frenado brusco del tren Z 54091 a una velocidad de ~25 km/h y la desfavorable disposición de los vagones (vagones portacontenedores de dos ejes vacíos en el centro del tren y vagones cargados empujando desde la cola) en una longitud de 709 m provocaron la sobrepasada de topes entre los vagones 15.º y 16.º y el posterior descarrilamiento al recorrer la curva en S (agujas 54 y 55).",
+ "causas_sistemicas": "La normativa ÖBB DV V3 no tiene en cuenta la influencia de la longitud en trenes de mercancías superiores a 500 m. Los pesos de freno según UIC 544-1 solo son válidos hasta 500 m; para trenes de más de 700 m no existe un valor reconocido internacionalmente para la reducción necesaria de los centésimos de freno. Además, el factor aplicado para vagones con freno tipo G (0,8 según ÖBB DB 610) difiere del recomendado por UIC 544-1 (0,75).",
+ "recomendaciones": [
+  "A 85/2010: Formación del personal del servicio de maniobras mediante tratamiento en la instrucción de servicio. Dirigida a: RU (ÖBB Rail Cargo Austria AG).",
+  "A 86/2010: Comprobación de si puede determinarse una medida de homogeneidad del freno en trenes de mercancías en relación con tipo de freno, carga, posición en el tren y otros parámetros. Dirigida a: Agencia de Seguridad Ferroviaria.",
+  "A 87/2010: Comprobación de si en posición de freno G con frenado mediante freno electrodinámico del tractor se cumplen las disposiciones de UIC 540. Dirigida a: Propietarios de material rodante.",
+  "A 88/2010: Comprobar si es necesario determinar la potencia de frenado y dirección en el material rodante serie 1016/1116 con modo de frenado G+E. Dirigida a: Propietario del vehículo.",
+  "A 89/2010: Examinar si se requiere base normativa para tener en cuenta el coeficiente de corrección κ al calcular centésimos de freno para trenes > 500 m. Dirigida a: IM (gestor de infraestructura).",
+  "A 90/2010: Comprobar si la base normativa para evaluación de vehículos en modo G debe usar el factor 0,75 de UIC 544-1 en lugar del 0,8 actual de ÖBB DB 610. Dirigida a: IM (gestor de infraestructura)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-10-18",
+ "titulo_erail": "Train derailment, 18/10/2008, ÖBB-Strecke 13001 von St. Pölten Hauptbahnhof nach Bahnhof Linz Kleinmünchen, Bahnhof Pöchlarn // ÖBB-Line 13001 from Station St. Pölten Hauptbahnhof to Station Linz Kleinmünchen, Station Pöchlarn (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 13001 von St. Pölten Hauptbahnhof nach Bahnhof Linz Kleinmünchen, Bahnhof Pöchlarn // ÖBB-Line 13001 from Station St. Pölten Hauptbahnhof to Station Linz Kleinmünchen, Station Pöchlarn",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2080312,
+ "lng": 15.2163388,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pöchlarn",
+ "estacion": "Pöchlarn"
+}

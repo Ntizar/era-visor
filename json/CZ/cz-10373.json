@@ -1,0 +1,43 @@
+{
+ "id": "cz-10373",
+ "pais": "CZ",
+ "erail_id": "CZ-10373",
+ "md_es": "md-es/CZ/2023/CZ-10373- Final_Report_Cesky_Tesin_CZ-10373.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-434/2023/DI",
+ "titulo": "Colisión del tren regional Os 12853 con un topador de riel y descarrilamiento en la estación de Český Těšín",
+ "fecha_suceso": "2023-02-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Český Těšín",
+  "provincia": null,
+  "pk": "319,112",
+  "linea": "Mosty u Jablunkova – Chotěbuz / Český Těšín – Frýdek-Místek",
+  "texto": "Vía de estación n.º 238, topador de riel, pk 319,112 (=137,921 de la vía regional Český Těšín – Frýdek-Místek), ámbito de la estación de Frýdek"
+ },
+ "entidades": [
+  "Správa železnic, organizace státu",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 12853 circuló más allá de la señal principal (de itinerario) Lc238 de la estación de Český Těšín, que indicaba «Alto», colisionando con el topador de riel al final de la vía de estación n.º 238 y descarrilando. El suceso ocurrió el 7 de febrero de 2023 a las 23:51 h. No hubo daños personales, pero el daño material ascendió a 4 267 500 Kč. La causa inmediata fue la forma incorrecta de conducción del maquinista, combinada con una determinación incorrecta de su posición durante la circulación por la vía de estación.",
+ "causa_directa": "No detención del tren Os 12853 ante la señal principal Lc238 que indicaba «Alto», debida a la forma incorrecta de conducción del maquinista ante la señal «Velocidad 40 km/h y repetición de la señal de aviso» indicada por la señal Lc236, situada a distancia de frenado insuficiente, en combinación con la determinación incorrecta del lugar en el que se encontraba el maquinista durante la circulación por la vía de estación n.º 238.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La DI no emitió recomendaciones de seguridad formales, pero advirtió al gestor de infraestructura sobre la conveniencia de simplificar las ayudas tecnológicas del horario de circulación para reducir errores operativos. Hallazgos complementarios: señalización «Maniobras prohibidas» mal ubicada al final de la vía 238; reglamento de servicio de la estación con posición incorrecta de la señal FL; maquinista sin familiarización acreditada con las condiciones de la línea Frýdek-Místek – Český Těšín pese a haberla confirmado.",
+ "fecha": "2023-02-07",
+ "titulo_erail": "Train collision with an obstacle, 7/2/2023,  Český Těšín station",
+ "ubicacion_erail": " Český Těšín station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7432821,
+ "lng": 18.6223631,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Český Těšín",
+ "estacion": "Český Těšín"
+}

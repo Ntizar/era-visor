@@ -1,0 +1,39 @@
+{
+ "id": "no-md-no-5871-2019-10-ensj-helsfyr",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2018/NO-5871 - 2019-10 Ensjø Helsfyr.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2019/10",
+ "titulo": "Incendio y explosión en vagón de soldadura con cilindros de gas en el túnel del metro entre Ensjø y Helsfyr, Oslo",
+ "fecha_suceso": "2018-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Ensjø / Helsfyr",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Metro de Oslo",
+  "texto": "Túnel del metro entre las estaciones de Ensjø y Helsfyr en Oslo"
+ },
+ "entidades": [
+  "Sporveien T-banen AS"
+ ],
+ "resumen": "En la madrugada del 17 de diciembre de 2018 se produjo un incendio y posterior explosión en un vagón de soldadura con cilindros de gas (acetileno, propano y oxígeno) en el túnel del metro entre las estaciones de Ensjø y Helsfyr en Oslo. El vagón quedó totalmente destruido por el incendio y la explosión de un cilindro de acetileno provocó daños en la infraestructura por calor y onda de presión. El equipo de tres personas evacuó el túnel al detectar el incendio y nadie resultó herido. El suceso ocurrió durante un período nocturno de mantenimiento sin pasajeros en las estaciones.",
+ "causa_directa": "El incendio probablemente se debió a un cortocircuito eléctrico en el grupo electrógeno diésel del vagón de soldadura. Los cilindros de gas estaban situados junto al grupo diésel, y tras unos 40 minutos de incendio un cilindro de acetileno estalló.",
+ "causas_sistemicas": "Las evaluaciones de riesgo realizadas por Sporveien T-banen AS no habían detectado los peligros de incendio y explosión derivados de la colocación de cilindros de gas cerca del grupo electrógeno diésel del vagón de soldadura. Los actores de la autoridad tampoco detectaron esta deficiencia en la evaluación del riesgo.",
+ "recomendaciones": [
+  "Sporveien T-banen AS: reforzar sus evaluaciones de riesgo en materia de seguridad contra incendios"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-12-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

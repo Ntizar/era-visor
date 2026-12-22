@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-zz-mohelka-po-prav-ch-aj-peme-210711",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Mohelka_po_úpravách+AJ_PEME-210711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2161/2011/DI",
+ "titulo": "Colisión del tren regional Os 5408 con árbol caído y posterior descarrilamiento entre Hodkovice nad Mohelkou y Rychnov u Jablonce nad Nisou",
+ "fecha_suceso": "2011-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "140,722",
+  "linea": "línea de vía única entre Hodkovice nad Mohelkou y Rychnov u Jablonce nad Nisou",
+  "texto": "pk 140,722, línea de vía única entre las estaciones de Hodkovice nad Mohelkou y Rychnov u Jablonce nad Nisou"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace (SŽDC)",
+  "ČD, a. s."
+ ],
+ "resumen": "El tren de pasajeros regional n.º 5408 colisionó con un árbol caído sobre la vía y, en consecuencia, descarriló el 21 de julio de 2011 a las 11:46, entre las estaciones de Hodkovice nad Mohelkou y Rychnov u Jablonce nad Nisou. El resultado fue un accidente grave con 6 heridos (5 pasajeros y 1 miembro del personal) y un coste total de 54 940 CZK. La causa directa fue la caída de un árbol que crecía en la zona de protección ferroviaria sobre la vía férrea.",
+ "causa_directa": "Arrancamiento y caída del árbol que crecía en la zona de protección de la vía sobre la vía de circulación como consecuencia de su sobrecarga por otros árboles derribados.",
+ "causas_sistemicas": "Enfoque no sistemático, no uniforme y poco incisivo en la evaluación y eliminación de las fuentes de peligro para la vía en su zona de protección, y la no adopción de medidas correspondientes para prevenir sucesos excepcionales similares. Falta de eliminación de la fuente de peligro (el árbol) en la zona de protección ferroviaria.",
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC: adoptar por sus propios medios la eliminación progresiva de las fuentes de peligro para la vía formadas por árboles cuya distancia de caída alcanza el perfil de paso de las vías en explotación, crecidos en terrenos de la zona de protección de la vía de los que sea titular del derecho de aprovechamiento.",
+  "Al gestor de la vía SŽDC: gestionar de forma sistemática la eliminación de estas fuentes de peligro con los demás propietarios de terrenos en la zona de protección de la vía, incluida la remisión de avisos en casos controvertidos a la Autoridad Ferroviaria.",
+  "A la Autoridad Ferroviaria en colaboración con el Ministerio de Transporte: iniciar la modificación de la normativa legal para dotar al gestor de la vía de la posibilidad de eliminar vegetación en la zona de protección de la vía sin permiso, de forma análoga a lo previsto en la zona de protección de los sistemas de electrificación y de gas.",
+  "A la Autoridad Ferroviaria en colaboración con el Ministerio de Transporte: adoptar medidas fundamentales para la eliminación de las fuentes de peligro para la vía formadas por árboles cuya distancia de caída alcanza el perfil de paso de las vías en explotación, crecidos en terrenos de la zona de protección de la vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "hr-md-hr-10302-kona-no-izvje-e",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2022/HR-10302 - Konačno izvješće.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/22-01/25",
+ "titulo": "Accidente grave, colisión de los trenes n.º 2506 y 41200, entre las estaciones de Okučani y Novska, el 09.09.2022",
+ "fecha_suceso": "2022-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Okučani – Novska",
+  "texto": "Entre las estaciones de Okučani y Novska, a 383 m detrás de la señal espacial 6322"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ Putnički prijevoz d.o.o.",
+  "ENNA Transporti d.o.o."
+ ],
+ "resumen": "El 9 de septiembre de 2022 se produjo un accidente grave por colisión entre el tren de pasajeros n.º 2506 y el tren de mercancías n.º 41200, detenido en la vía tras una avería técnica percibida, entre las estaciones de Okučani y Novska (Croacia). El tren de pasajeros superó las señales espaciales 6222 y 6322 con luz roja (señal de alto) y colisionó con el tren de mercancías parado. La investigación determinó múltiples factores relacionados con la intervención humana, la visibilidad reducida nocturna y lluviosa, la fatiga del maquinista al fin de turno, la sobrecarga de notificaciones y la percepción reducida del riesgo.",
+ "causa_directa": "La conducción del tren de pasajeros n.º 2506 no se realizó plenamente de acuerdo con las instrucciones por escrito: el tren pasó las señales espaciales 6222 y 6322 con luz roja (señal de ALTO) y colisionó 383 m detrás de la señal 6322 con el tren de mercancías detenido n.º 41200.",
+ "causas_sistemicas": "Visibilidad reducida por la noche y clima lluvioso; atención reducida del conductor al final del turno; sobrecarga de notificaciones e información emitida al maquinista (documento SE-1); fallo de las LC 60 y 61 como resultado del incendio del 30/08/2022 que generó documento SE-3 con notificaciones adicionales; percepción reducida del riesgo por parte del conductor; avería técnica del tren de mercancías que causó su detención en la vía; reinicio del sistema SS de protección APB inmediatamente antes del accidente.",
+ "recomendaciones": [
+  "AIN/06-SR-01/2023: Todos los vehículos ferroviarios de tracción que circulen en la red ferroviaria de Croacia deben estar equipados con dispositivos de registro digital de velocidad durante la primera modernización o reparación periódica, a más tardar el 01/07/2027. Destinatario: Agencia de Seguridad Ferroviaria.",
+  "AIN/06-SR-02/2023: Todos los vehículos ferroviarios de tracción de transporte de pasajeros deben estar equipados con dispositivos de grabación de vídeo durante la primera modernización o reparación periódica, a más tardar el 01/07/2027. Destinatario: Agencia de Seguridad Ferroviaria.",
+  "AIN/06-SR-03/2023: HŽPP debe incluir en la formación profesional de los maquinistas mayor atención sobre el peligro de pasar señales que prohíben la continuación de la marcha y la aplicación obligatoria de los reglamentos vigentes. Destinatario: HŽPP.",
+  "AIN/06-SR-04/2023: HŽPP debe revisar su sistema de gestión de seguridad en lo relativo a los procedimientos de trabajo de los maquinistas. Destinatario: HŽPP.",
+  "AIN/06-SR-05/2023: Las empresas ferroviarias en Croacia deben sincronizar mensualmente la hora de los dispositivos de grabación de vídeo y de registro digital de velocidad. Destinatario: operadores ferroviarios.",
+  "AIN/06-SR-06/2023: HŽI debe sincronizar mensualmente la hora en los dispositivos que registran datos. Destinatario: HŽI.",
+  "AIN/06-SR-07/2023: En todos los vehículos de tracción, en caso de circulación por orden al cruzar baliza, el equipo AS debe limitar la velocidad a Vmax=40 km/h y hasta la siguiente señal espacial a Vmax=30 km/h; plazo máximo de adaptación: 01/07/2025. Destinatario: Agencia de Seguridad Ferroviaria.",
+  "AIN/06-SR-08/2023: HŽI debe mejorar la supervisión de los dispositivos SS conforme al Reglamento de mantenimiento (HŽI-400) y las Instrucciones de procedimiento (HŽI-432). Destinatario: HŽI."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "pt-315",
+ "pais": "PT",
+ "erail_id": "PT-315",
+ "md_es": "md-es/PT/2007/RF_F2020_07_PT_315_25082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070805",
+ "titulo": "Colisión de tren con vehículo ligero en paso a nivel 370,183 (Linha do Algarve), cerca de Tavira, el 5 de agosto de 2007",
+ "fecha_suceso": "2007-08-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tavira",
+  "provincia": null,
+  "pk": "370,183",
+  "linea": "Linha do Algarve",
+  "texto": "Paso a nivel automatizado en el lugar de São Pedro, freguesia de São Tiago, concelho de Tavira, entre la estación de Tavira y el apeadero de Luz"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 5 de agosto de 2007 a las 12:16, el tren regional de pasajeros n.º 5714 con destino a Faro colisionó con un vehículo ligero en el paso a nivel automatizado del pk 370,183 de la Linha do Algarve, entre Tavira y Luz. El vehículo se aproximó sin reducir velocidad, evadió la semibarrera bajada y cruzó el paso a nivel. La colisión se produjo en la zona trasera del automóvil, que fue proyectado hacia el lado izquierdo respecto a la marcha del tren. El usuario del vehículo resultó herido leve y dos miembros de la tripulación sufrieron lesiones leves. La circulación quedó interrumpida hasta las 16:45.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el expediente con la publicación de este informe factual para memoria futura, sin realizar análisis ni conclusiones sobre causas, dado que no se configura como accidente grave, las lagunas del proceso existente y el tiempo transcurrido desde la ocurrencia. El informe original fue elaborado por el extinto INTF y posteriormente tramitado por el ex-GISAF.",
+ "fecha": "2007-08-05",
+ "titulo_erail": "Level crossing accident, 05/08/2007, Level crossing located close to a residential area (Portugal)",
+ "ubicacion_erail": "Level crossing located close to a residential area",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 37.1209822,
+ "lng": -7.6556783,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tavira",
+ "estacion": "Tavira"
+}

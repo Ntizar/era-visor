@@ -1,0 +1,42 @@
+{
+ "id": "lv-md-lv-10740-final-report-imanta-5-02-4-25-izmekl-anas-zi-ojums",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2025/lv-10740 - final report, imanta_5_02_4_25_izmeklēšanas ziņojums.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/4-25",
+ "titulo": "Accidente grave en el paso a nivel ferroviario n.º 910 en el tramo Zasulauks–Priedaine (Letonia)",
+ "fecha_suceso": "2025-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Imanta",
+  "provincia": null,
+  "pk": null,
+  "linea": "Zasulauks–Priedaine",
+  "texto": "Paso a nivel ferroviario n.º 910 junto al p.p. Imanta"
+ },
+ "entidades": [
+  "AS „Pasažieru vilciens”",
+  "Latvijas dzelzceļš"
+ ],
+ "resumen": "El 1 de octubre de 2025 a las 18:00 se produjo un accidente grave en el paso a nivel ferroviario n.º 910, junto al apeadero de Imanta, en el tramo Zasulauks–Priedaine. El suceso involucró a una persona que accedió a las vías fuera del paso de peatones previsto, rodeando el cierre de tipo laberinto. La investigación identificó deficiencias en la infraestructura del paso a nivel y en la seguridad para peatones y usuarios de medios de micromovilidad. Se emitieron recomendaciones dirigidas a Latvijas dzelzceļš sobre inspección unificada de pasos a nivel, videovigilancia y medidas de ingeniería de seguridad.",
+ "causa_directa": "Una persona accedió a las vías del tren fuera del punto de cruce de peatones previsto, rodeando el cierre de tipo laberinto instalado en el paso a nivel n.º 910.",
+ "causas_sistemicas": "La solución existente en el paso a nivel no limita la posibilidad de rodear el cierre de tipo laberinto y acceder a las vías fuera del punto de cruce previsto. No existía una lista de comprobación unificada para la inspección anual de los pasos a nivel ferroviarios que incluyera criterios de evaluación para la seguridad de peatones, ciclistas y usuarios de micromovilidad.",
+ "recomendaciones": [
+  "Recomendación 2026-2: Que AS \"Latvijas dzelzceļš\" elabore una lista de comprobación unificada para la inspección anual de los pasos a nivel ferroviarios, incluyendo criterios para evaluar el equipamiento y la infraestructura destinados a la seguridad de peatones, ciclistas y usuarios de medios de micromovilidad.",
+  "Recomendación 2026-3: Que AS \"Latvijas dzelzceļš\" evalúe la necesidad de instalar un sistema permanente de videovigilancia en el paso a nivel ferroviario de Imanta.",
+  "Recomendación 2026-4: Que AS \"Latvijas dzelzceļš\" ejecute las medidas de seguridad de ingeniería previstas en el proyecto en el paso a nivel ferroviario de Imanta, construyendo vallados en ambos accesos al paso a nivel para limitar la posibilidad de rodear el cierre de tipo laberinto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

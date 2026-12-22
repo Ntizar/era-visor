@@ -1,0 +1,39 @@
+{
+ "id": "de-6160",
+ "pais": "DE",
+ "erail_id": "DE-6160",
+ "md_es": "md-es/DE/2019/DE-6160 - 201_Leipzig-Engelsdorf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-12/006-3323",
+ "titulo": "Colisión entre tren de mercancías DGS 42722 y tren de cercanías S 37395 en la estación Leipzig-Engelsdorf",
+ "fecha_suceso": "2019-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Leipzig-Engelsdorf",
+  "provincia": null,
+  "pk": "1472",
+  "linea": "Leipzig-Wahren – Leipzig-Engelsdorf",
+  "texto": "Vía 11, aproximadamente en el km 14,72 de la estación Leipzig-Engelsdorf"
+ },
+ "entidades": [
+  "Captrain Deutschland CargoWest GmbH",
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 18.12.2019 a las 00:30 h, el tren de mercancías DGS 42722 (Captrain Deutschland CargoWest GmbH) y el tren de cercanías S 37395 (DB Regio AG) colisionaron en la vía 11 de la estación Leipzig-Engelsdorf. El tren de mercancías pasó la señal 206 que indicaba parada sin consentimiento del jefe de maniobras (Fdl) del puesto de mando B1, ya que la orden transmitida no era aún válida para el maquinista. Seis personas resultaron gravemente heridas y trece levemente. Los daños totales estimados ascendieron a 982.000 euros.",
+ "causa_directa": "El maquinista del tren DGS 42722 puso en marcha y pasó la señal 206 que indicaba parada sin el consentimiento del Fdl del distrito de puesto de mando B1, ya que la orden asociada no estaba completamente transmitida ni era válida para el Tf al momento de la puesta en marcha.",
+ "causas_sistemicas": "La repetición frecuente de órdenes de contenido idéntico debida a una avería prolongada del cambio 11 llevó al Fdl B1 a utilizar un procedimiento de orden modelo conforme a la Ril 408.0411, lo que generó confusión sobre la validez de la orden. La orden no fue transmitida con todos los datos requeridos (lugar, fecha, hora, tipo de transmisión, nombre del Fdl), por lo que no era válida para el maquinista cuando este inició la marcha.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 6,
+ "notas": "No se emitieron recomendaciones de seguridad. Inmediatamente después del suceso, el Tf fue retirado del servicio según declaraciones del jefe de explotación de Captrain Deutschland CargoWest GmbH.",
+ "fecha": "2019-12-18",
+ "titulo_erail": "Trains collision, 18/12/2019, Leipzig-Engelsdorf",
+ "ubicacion_erail": "Leipzig-Engelsdorf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

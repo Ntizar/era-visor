@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-010207-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-010207-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2007",
+ "titulo": "Arrollamiento de una persona en el paso entre andenes de la estación de Beasaín (Guipúzcoa)",
+ "fecha_suceso": "2007-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Beasaín",
+  "provincia": "Guipúzcoa",
+  "pk": "581+060",
+  "linea": "Línea 100 Madrid-Hendaya",
+  "texto": "Paso entarimado entre andenes de la estación de Beasaín, vía I, sentido de la kilometración"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren de viajeros de Larga Distancia nº 609 de Renfe, procedente de Madrid con destino Irún, arrolló mortalmente a una mujer de 40 años que cruzaba por el paso entre andenes enmaderado de la estación de Beasaín. La víctima se había apeado del tren de Cercanías 26860 procedente de Irún y, a pesar de existir un paso inferior a 68 metros del lugar del suceso, cruzó las vías por el paso a nivel entre andenes sin percatarse de la llegada del tren. El tren circulaba a 84 km/h, por debajo de la velocidad máxima autorizada de 85 km/h. No se produjeron daños materiales.",
+ "causa_directa": "La imprudencia de la víctima al cruzar las vías por el paso entre andenes sin percatarse de la llegada del tren 609, no haciendo uso del paso inferior existente a 68 metros del lugar del accidente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Reforzar la señalización existente mediante la instalación de señalización vertical en los accesos al paso entarimado, ya que estos pasos suponen un foco de peligro para los usuarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

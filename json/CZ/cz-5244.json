@@ -1,0 +1,46 @@
+{
+ "id": "cz-5244",
+ "pais": "CZ",
+ "erail_id": "CZ-5244",
+ "md_es": "md-es/CZ/2017/CZ 30.01.2017 20180406_DI_Olovnice_ID_CZ-5244.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-349/2017/DI",
+ "titulo": "Colisión del tren Os 20305 con un automóvil en el paso a nivel P2106 entre Kralupy nad Vltavou předměstí y Velvary",
+ "fecha_suceso": "2017-01-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou předměstí",
+  "provincia": null,
+  "pk": "5,525",
+  "linea": "Kralupy nad Vltavou předměstí – Velvary",
+  "texto": "Vía principal, paso a nivel P2106, entre la estación de Kralupy nad Vltavou předměstí y el puesto de tráfico D3 Velvary"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 30 de enero de 2017 a las 6:25 h, el tren regional de pasajeros Os 20305 colisionó con un automóvil en el paso a nivel P2106, situado en la vía principal entre las estaciones de Kralupy nad Vltavou předměstí y Velvary (pk 5,525). El conductor del automóvil entró en el paso a nivel no autorizado en el momento en que el tren se aproximaba, a pesar de que existían condiciones suficientes de visibilidad y el tren señalaba con sus luces. El resultado fue un fallecido (conductor del automóvil) y daños materiales por 295 000 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P2106 en el momento en que el tren Os 20305 se aproximaba al mismo.",
+ "causas_sistemicas": "No fueron detectadas por la Drážní inspekce. Se identificaron deficiencias complementarias no relevantes para las conclusiones causales: el modo de protección del paso a nivel no cumplía la normativa vigente, la ubicación de la cruz de aviso contradecía el art. 33 del reglamento SŽDC (ČD) S4/3, y la auditoría interna del operador no reveló una deficiencia sistémica en el cálculo del factor de tráfico.",
+ "recomendaciones": [
+  "A la Drážní úřad: exigir, en el marco de las negociaciones con el gestor de infraestructura sobre el aumento del nivel de protección del paso a nivel P2106, la instalación de un sistema de protección con barreras que reduzca la probabilidad de que un conductor entre en el paso a nivel cuando no responda a la señal de advertencia.",
+  "A la Drážní úřad: adoptar medidas propias para garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyecte, instale y apruebe un sistema de protección de paso a nivel luminoso complementado con barreras."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-01-30",
+ "titulo_erail": "Level crossing accident, 30-01-17, open line between Kralupy nad Vltavou predmestí station and Velvary operational control point (Czech Republic)",
+ "ubicacion_erail": "open line between Kralupy nad Vltavou predmestí station and Velvary operational control point",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2318679,
+ "lng": 14.2836152,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kralupy nad Vltavou předměstí",
+ "estacion": "Kralupy nad Vltavou předměstí"
+}

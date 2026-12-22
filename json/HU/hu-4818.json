@@ -1,0 +1,43 @@
+{
+ "id": "hu-4818",
+ "pais": "HU",
+ "erail_id": "HU-4818",
+ "md_es": "md-es/HU/2015/HU 03.07.2015 2015_0659_5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-659-5",
+ "titulo": "Circulación sobre vía ocupada en la estación de Uzsa – trenes n.º 19603 y 9616, Hungría",
+ "fecha_suceso": "2015-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Uzsa",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 26",
+  "texto": "Estación de Uzsa, vía I, sentido desde Sümeg"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 3 de julio de 2015, en la estación de Uzsa (línea 26, Hungría), el tren regional de pasajeros n.º 19603 entró en la vía I ocupada por el tren n.º 9616, en lugar de la vía II libre donde estaba previsto su cruce. El maquinista percibió que el cambio n.º 3 estaba mal posicionado y aplicó frenado de emergencia, deteniéndose a unos 230 metros de la composición ya estacionada. No se produjeron lesiones personales ni daños materiales. Como consecuencia del suceso hubo cancelaciones parciales y retrasos de hasta 91 minutos en otros trenes.",
+ "causa_directa": "Error humano durante la configuración de la ruta de vía: no se manipuló el botón de ruta del dispositivo identificador de llaves para la vía II, quedando configurada erróneamente la ruta hacia la vía I ocupada. Además se omitió la comunicación telefónica de la configuración de la ruta de vía, que habría permitido detectar el error.",
+ "causas_sistemicas": "Práctica incorrecta establecida localmente en la estación: omisión sistemática de la comunicación telefónica prescrita en el reglamento de manipulación del dispositivo de enclavamiento, lo que anuló una barrera de seguridad integrada en el flujo de trabajo. La estructura del aparato permitía maniobrar la señal sin dicha comunicación verbal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Vb decidió no emitir recomendación de seguridad formal, dado que el cumplimiento íntegro de las normas existentes habría prevenido el suceso. Llamó la atención sobre la importancia de las inspecciones periódicas para detectar y corregir malas prácticas locales.",
+ "fecha": "2015-07-03",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 03-07-15, Uzsa station (Hungary)",
+ "ubicacion_erail": "Uzsa station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9203022,
+ "lng": 17.3316351,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Uzsa",
+ "estacion": "Uzsa"
+}

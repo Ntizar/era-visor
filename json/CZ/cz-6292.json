@@ -1,0 +1,46 @@
+{
+ "id": "cz-6292",
+ "pais": "CZ",
+ "erail_id": "CZ-6292",
+ "md_es": "md-es/CZ/2020/CZ-6292-Investigation_report_Svetla_nad_Sazavou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1910/2020/DI",
+ "titulo": "Circulación no asegurada del tren R 988 en vía excluida desde la estación Světlá nad Sázavou hacia Leština u Světlé",
+ "fecha_suceso": "2020-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Světlá nad Sázavou",
+  "provincia": null,
+  "pk": "240,114",
+  "linea": "Havlíčkův Brod – Nymburk hl. n.",
+  "texto": "Estación de ferrocarril Světlá nad Sázavou, extremo del desvío n.º 26, vía principal de circulación 2 excluida"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de junio de 2020 a las 8:24 h, el tren de pasajeros de larga distancia R 988 (Brno hl. n.–Praha-Smíchov) circuló sin aseguramiento sobre la vía principal de circulación 2 que estaba excluida, al salir de la estación de Světlá nad Sázavou en dirección a Leština u Světlé. La ruta ferroviaria se estableció incorrectamente sobre dicha vía excluida por el jefe de estación. No hubo daños personales ni materiales. Se detectó que la señal portátil «Alto» no fue colocada para proteger la vía excluida.",
+ "causa_directa": "La colocación de la ruta de tren para el tren R 988 y su salida desde la estación Světlá nad Sázavou en dirección a la estación Leština u Světlé sobre la 2. vía de tráfico excluida.",
+ "causas_sistemicas": "No determinada por la Inspección Ferroviaria. Factores contribuyentes: ubicación incorrecta del dispositivo mecánico que impide la pulsación o tirón involuntario del botón en el pupitre de control del aparato de enclavamiento; distracción del jefe de estación por las peticiones del maquinista de un operador externo; ausencia de un medio técnico en el aparato de enclavamiento de tipo relé que impidiera el error humano.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario (NSA): iniciar con el gestor de infraestructura Správa železnic un debate profesional y análisis de posibilidades de modificar instalaciones de enclavamiento de estación o de línea (excepto tipo electrónico con sistema informático cerrado) durante interrupciones de vía, para impedir que el empleado de servicio con autorización de línea concedida para vía excluida pueda colocar señales autorizativas para la circulación de trenes en señales de salida.",
+  "Al Organismo Ferroviario (NSA): completar en los procedimientos tecnológicos de los gestores de infraestructura la obligación de proteger el punto excluido con la señal portátil «Alto» inmediatamente después del inicio de la ocupación de vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se registran 5 sucesos anteriores de naturaleza similar entre 2013 y junio de 2020 en vías ferroviarias checas. El gestor de infraestructura SŽ adoptó medidas internas tras el suceso, como privar al jefe de estación de su competencia hasta superar el examen D-07 y emitir hoja informativa. El operador ferroviario ČD no adoptó ninguna medida.",
+ "fecha": "2020-06-29",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 29-06-20, Svetlá nad Sázavou station (Czech Republic)",
+ "ubicacion_erail": "Svetlá nad Sázavou station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6703032,
+ "lng": 15.4178597,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Světlá nad Sázavou",
+ "estacion": "Světlá nad Sázavou"
+}

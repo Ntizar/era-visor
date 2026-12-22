@@ -1,0 +1,43 @@
+{
+ "id": "cz-6283",
+ "pais": "CZ",
+ "erail_id": "CZ-6283",
+ "md_es": "md-es/CZ/2020/CZ_6283-210113_Obrnice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1791/2020/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 6704 en la estación de Obrnice, República Checa",
+ "fecha_suceso": "2020-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Obrnice",
+  "provincia": null,
+  "pk": "117,939",
+  "linea": "Kralupy nad Vltavou – Obrnice",
+  "texto": "Vía férrea de categoría regional, aguja de enlace n.º 25a en el pk 117,939, estación de Obrnice"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Die Länderbahn CZ s. r. o."
+ ],
+ "resumen": "El 18 de junio de 2020 a las 8:05 h, el tren regional de pasajeros Os 6704 descarriló en la estación de Obrnice (República Checa) al cambiar la aguja de enlace n.º 25a bajo los vehículos del tren en marcha. La operadora de señalización St 2 anuló prematuramente el itinerario del tren sin comprobar que había llegado íntegro a la vía designada y accionó el desvío bajo el tren en circulación. No hubo daños personales; el daño material total ascendió a 138 701 Kč.",
+ "causa_directa": "Cambio no autorizado de la posición de la aguja de enlace n.º 25a bajo el tren Os 6704 en marcha, precedido por la no verificación de si el tren había llegado completo a la vía designada y la anulación prematura de la ruta de tren establecida para dicho tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-18",
+ "titulo_erail": "Train derailment, 18-06-20, Obrnice station (Czech Republic)",
+ "ubicacion_erail": "Obrnice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5043619,
+ "lng": 13.700526,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Obrnice",
+ "estacion": "Obrnice"
+}

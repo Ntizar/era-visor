@@ -1,0 +1,43 @@
+{
+ "id": "cz-5936",
+ "pais": "CZ",
+ "erail_id": "CZ-5936",
+ "md_es": "md-es/CZ/2019/CZ-5936_Brno_hl_n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-842/2019/DI",
+ "titulo": "Colisión entre trenes regionales Os 4708 y Os 4711 por circulación no autorizada más allá de la señal Lc4 en Brno hl. n.",
+ "fecha_suceso": "2019-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Brno hlavní nádraží",
+  "provincia": null,
+  "pk": "143,531",
+  "linea": null,
+  "texto": "Vía de estación n.º 4, señal principal de itinerario Lc4; lugar de colisión en vía 4, pk 143,570"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 5 de marzo de 2019, el tren regional de pasajeros Os 4708 superó la señal principal Lc4 con indicación «Alto» en la estación de Brno hl. n., colisionando con el tren regional de pasajeros Os 4711 que circulaba en sentido contrario por la misma vía. El maquinista del Os 4708 no percibió la señal prohibitiva, posiblemente influido por el deslumbramiento solar. La colisión se produjo a velocidades bajas (13 km/h el Os 4711 y 6 km/h el Os 4708). Se registraron 23 heridos y daños por 452 393 Kč.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de itinerario) Lc4 de la estación de ferrocarril Brno hl. n. por parte de la persona que conducía el vehículo ferroviario motriz del tren Os 4708.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante una intervención activa en el mando del tren la circulación no autorizada más allá de la señal principal que prohíbe su circulación. Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la vía por parte del maquinista.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La DI somete a consideración de la Oficina Ferroviaria la conveniencia de influir en los procedimientos antes de poner en marcha un tren con transporte de pasajeros desde el espacio de desembarco/embarque, hasta la implantación de ERTMS en el nudo de Brno prevista para 2023.",
+ "fecha": "2019-03-05",
+ "titulo_erail": "Trains collision, 05-03-19, Brno hlavní nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "Brno hlavní nádraÅ¾í station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1898123,
+ "lng": 16.610296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brno hlavní nádraží",
+ "estacion": "Brno hlavní nádraží"
+}

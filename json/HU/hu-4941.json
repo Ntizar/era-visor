@@ -1,0 +1,40 @@
+{
+ "id": "hu-4941",
+ "pais": "HU",
+ "erail_id": "HU-4941",
+ "md_es": "md-es/HU/2015/HU 10.11.2015 2015-1190-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1190-5",
+ "titulo": "Colisión entre dos tranvías en la intersección de Kossuth Lajos sugárút y Tisza Lajos körút, Szeged",
+ "fecha_suceso": "2015-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Szeged",
+  "pk": null,
+  "linea": null,
+  "texto": "Intersección del bulevar Tisza Lajos y el paseo Kossuth Lajos, Szeged; desvío 409"
+ },
+ "entidades": [
+  "Szegedi Közlekedési Kft.",
+  "KBSZ"
+ ],
+ "resumen": "El 10 de noviembre de 2015, en Szeged, en la intersección del bulevar Tisza Lajos y el paseo Kossuth Lajos, el tranvía de la línea 3 colisionó con el tranvía de la línea 4 que circulaba en sentido contrario. El conductor del tranvía 3 no observó la posición incorrecta del desvío 409 y su vehículo se desvió hacia la otra vía, chocando con el tranvía 4 pese a la frenada inmediata. Los conductores no eran conscientes de que estaba prohibido el tráfico simultáneo en ese punto. Los extremos de ambos vehículos quedaron destrozados; hubo 6 heridos leves y ningún fallecido ni herido grave.",
+ "causa_directa": "El conductor del tranvía de la línea 3 no observó la señalización del indicador de aguja ni comprobó la posición de la aguja de la vía, por lo que circuló sobre la aguja 409 mal posicionada para él, desviándose hacia el tranvía de la línea 4 que circulaba en sentido contrario.",
+ "causas_sistemicas": "Los conductores desconocían la prohibición de tráfico simultáneo en el lugar. El programa de semáforos incitaba a una conducción más rápida. La ubicación del receptor del dispositivo de cambio de aguja estaba demasiado cerca de la aguja. El sistema de instrucciones de la empresa era fragmentado y con normas laxas sobre su emisión y conocimiento. Existían normas no cumplibles con un acuerdo tácito entre conductores y supervisores para incumplirlas. La supervisión no exigía el cumplimiento efectivo de varias normas. El conductor de la línea 3 apenas había completado su formación práctica (9 días de circulación autónoma).",
+ "recomendaciones": [
+  "BA2015-1190-5-01: Se propone a la Sección Principal de Autoridad Ferroviaria del Ministerio de Desarrollo Nacional que revise el sistema de gestión de seguridad de la Compañía de Transporte de Szeged, para comprobar si se garantiza adecuadamente el conocimiento de las normas internas por los conductores, si puede acreditarse y si se controla el cumplimiento de las normas, y que adopte las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-10",
+ "titulo_erail": "Trains collision, 10-11-15, Szeged, Tisza Lajos krt. (Hungary)",
+ "ubicacion_erail": "Szeged, Tisza Lajos krt.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

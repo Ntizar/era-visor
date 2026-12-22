@@ -1,0 +1,42 @@
+{
+ "id": "bg-5150",
+ "pais": "BG",
+ "erail_id": "BG-5150",
+ "md_es": "md-es/BG/2016/BG 28.08.2016 Final Report_Train Derailment_BG-5150.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de siete vagones del tren de mercancías n.º 50505 en la estación de Petarch (Bulgaria) el 28.08.2016",
+ "fecha_suceso": "2016-08-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Petarch",
+  "provincia": null,
+  "pk": "21+256",
+  "linea": "Stanyantsi – Voluyak – Razmenna – Batanovtsi – Dupnitsa",
+  "texto": "Entre el desvío n.º 2 y el paso a nivel ferroviario, en tramo recto horizontal de la vía principal, pk 21+256"
+ },
+ "entidades": [
+  "BDZ Cargo Ltd.",
+  "NRIC",
+  "Central Térmica Bobov Dol Plc."
+ ],
+ "resumen": "El 28.08.2016 a las 16:10 h, el tren de mercancías n.º 50505 con 12 vagones cargados de carbón descarriló al pasar sin detención por la estación de Petarch. Siete vagones (del cuarto al décimo) descarrilaron tras que se desprendiera la abrazadera de los muelles de la caja de ejes del primer bogie del cuarto vagón, provocando el desequilibrio del bogie y el salto de una rueda sobre el carril. El tren se separó entre el tercer y cuarto vagón por la rotura de la barra de tracción del tercero. No hubo heridos, pero el material rodante, la infraestructura y la carga sufrieron daños materiales por un total de 233 581,75 BGN.",
+ "causa_directa": "Desprendimiento de la abrazadera de los muelles de la caja de ejes izquierda del segundo eje del primer bogie del cuarto vagón, lo que provocó la caída de los muelles, el desequilibrio del bogie y el salto de la rueda izquierda sobre el cabezal del carril, iniciando la cadena de descarrilamientos.",
+ "causas_sistemicas": "Defecto tecnológico o de material en la biela de tracción del tercer vagón con corrosión prolongada; posible deficiencia en las inspecciones técnicas de mantenimiento de vagones de mercancías.",
+ "recomendaciones": [
+  "La empresa ferroviaria «BDZ Cargo» Ltd. deberá reforzar el control sobre la correcta carga de los vagones en las zonas de carga de graneles.",
+  "Se deberá aumentar la calidad de las inspecciones de los vagones de mercancías realizadas por el personal técnico de «BDZ Cargo» Ltd. y del propietario de los vagones «Central Térmica Bobov Dol» Plc."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-08-28",
+ "titulo_erail": "Train derailment, 28-08-16, Petarch station (Bulgaria)",
+ "ubicacion_erail": "Petarch station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

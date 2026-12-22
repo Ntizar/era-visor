@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-zz-praha-vrsovice-181112",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Praha_Vrsovice-181112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6 - 4043/2012/DI",
+ "titulo": "Descarrilamiento del tren de composición Sv 29709 en la estación de Praha-Vršovice por rotura del corazón izquierdo de la aguja n.º 23",
+ "fecha_suceso": "2012-11-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha-Vršovice",
+  "provincia": null,
+  "pk": "182,907",
+  "linea": "vía nacional",
+  "texto": "aguja n.º 23, pk 182,907, vía nacional, estación de Praha-Vršovice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de noviembre de 2012 a las 14:58 h, el tren de composición Sv 29709 descarriló en la estación de Praha-Vršovice al romperse la lengüeta (corazón) izquierda de la aguja n.º 23. Descarrilaron una locomotora y dos vehículos remolcados. No hubo heridos y los daños totales ascendieron a 615 800 Kč. La causa inmediata fue la rotura del corazón izquierdo de la aguja, provocada por una grieta de fatiga desarrollada tras años de sobrecarga y un reparo por soldadura defectuoso.",
+ "causa_directa": "Rotura de la lengüeta izquierda del desvío n.º 23 en la estación de Praha-Vršovice, con desarrollo previo de una grieta de fatiga en la zona del flanco lateral de rodadura.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la infraestructura para la soldadura del corazón izquierdo de la aguja n.º 23 (diámetro de electrodo distinto del recomendado). No emisión del procedimiento tecnológico para el ensayo no destructivo de los reparos por soldadura exigido por TP-NAJ-01/00, lo que hizo ineficaces las inspecciones. Sobrecarga prolongada del corazón izquierdo fabricado y puesto en servicio en 1986.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s.o.: emitir inmediatamente los procedimientos tecnológicos que establezcan la realización de la inspección detallada de los reparos por soldadura realizados según TP-NAJ-01/00 mediante ultrasonidos, incluida su registro.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s.o.: continuar activamente en la búsqueda o desarrollo de un método de ensayo no destructivo accesible que permita detectar también defectos ocultos en los corazones de las agujas, y aplicar posteriormente el método más eficaz.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s.o.: en todos los corazones de las agujas que lleven más de 15 años en servicio, realizar siempre un ensayo no destructivo con sonda angular u otro dispositivo más eficaz para la detección de defectos ocultos.",
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s.o.: al adoptar medidas tras un suceso, evaluar siempre las deficiencias (riesgos) en el conjunto de la red ferroviaria gestionada, y no solo a nivel local.",
+  "A la Autoridad Ferroviaria checa: adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores también en los demás gestores de infraestructuras ferroviarias de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-11-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.064685,
+ "lng": 14.4468969,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Vršovice",
+ "estacion": "Praha-Vršovice"
+}

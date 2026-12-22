@@ -1,0 +1,43 @@
+{
+ "id": "cz-10290",
+ "pais": "CZ",
+ "erail_id": "CZ-10290",
+ "md_es": "md-es/CZ/2022/CZ-10290 - 230914_final_report_Cesky_Tesin_220820.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2795/2022/DI",
+ "titulo": "Colisión de la locomotora de empuje desenganchada con el tren Pn 55077 y su descarrilamiento en Český Těšín",
+ "fecha_suceso": "2022-08-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Český Těšín",
+  "provincia": null,
+  "pk": "318,559",
+  "linea": null,
+  "texto": "Vía férrea de categoría de ámbito nacional, distrito de la estación de mercancías, vía de estación n.º 103. El lugar del descarrilamiento fue la vía de estación n.º 103, pk 318,549."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace (gestor de la infraestructura)",
+  "LOKORAIL, a. s. (transportista del tren Pn 55077)"
+ ],
+ "resumen": "El 20 de agosto de 2022, a las 7:17 h, la locomotora de empuje asignada al tren de mercancías Pn 55077 no fue correctamente acoplada al tren antes de la salida desde la estación de Český Těšín. La locomotora de empuje quedó desenganchada y colisionó con el último vagón del tren, provocando el descarrilamiento de un eje. El maquinista de la locomotora de empuje, afectado por fatiga al final del turno nocturno, no acopló el tornillo de enganche ni conectó el freno automático de vacío continuo. No hubo daños personales; los daños materiales ascendieron a 1 419 253 CZK.",
+ "causa_directa": "No acoplamiento de la locomotora de empuje al tren Pn 55077, no conexión al freno automático de vacío continuo del tren y la permitencia de la circulación del tren con la locomotora de empuje desenganchada. Tampoco se verificó la correcta conexión e integridad de la tubería del freno mediante una prueba de freno sencilla en la locomotora de empuje.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-08-20",
+ "titulo_erail": "Trains collision, 20-08-22, Český Těšín station (Czech Republic) ",
+ "ubicacion_erail": "Český Těšín station, station track No. 103, km 318,559",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7432821,
+ "lng": 18.6223631,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Český Těšín",
+ "estacion": "Český Těšín"
+}

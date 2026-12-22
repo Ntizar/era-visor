@@ -1,0 +1,41 @@
+{
+ "id": "de-971",
+ "pais": "DE",
+ "erail_id": "DE-971",
+ "md_es": "md-es/DE/2010/Untersuchungsbericht-17082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2010-08/00047",
+ "titulo": "Colisión del ICE 9556 con un camión de recogida de residuos entre Neustadt (Weinstr.) y Lambrecht (Pfalz)",
+ "fecha_suceso": "2010-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Neustadt (Weinstr.)",
+  "provincia": null,
+  "pk": "71,828",
+  "linea": "Homburg (Saar) Hbf – Ludwigshafen (Rhein) Hbf (VzG 3280)",
+  "texto": "Entre las estaciones Neustadt (Weinstr.) y Lambrecht (Pfalz), km 71,828, vía nº 3280, en la calle Lambrechterstraße paralela a la línea férrea"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 17 de agosto de 2010 a las 10:06 h, el ICE 9556 (unidad motriz 4681, serie 406, Frankfurt–París) colisionó entre Neustadt (Weinstr.) y Lambrecht (Pfalz) con un camión de recogida de residuos que había salido de la carretera Lambrechterstraße por terreno húmedo y había caído por un talud de 2,5 m dentro del perfil de la vía. Los dos primeros coches descarrilaron. Resultaron ligeramente heridas 15 personas entre pasajeros, maquinista y personal de acompañamiento. El conductor del camión logró liberarse gravemente herido; la compañera que viajaba en el estribo saltó a tiempo.",
+ "causa_directa": "Un camión de recogida de residuos salió de la calzada de la calle Lambrechterstraße por el arcén no pavimentado y húmedo, resbaló por el talud y cayó al interior del perfil de la vía férrea, donde quedó inmovilizado. El tren lo impactó a unos 81 km/h.",
+ "causas_sistemicas": "La calle Lambrechterstraße, paralela a la línea férrea, carecía de dispositivos de protección pasiva pese a registrar incidentes previos (uno en 1989). La estrechez de la calzada (2,5 m sin banquetas fijas) y el tráfico pesado regular en ambas direcciones sin restricciones de peso o anchura agravaban el riesgo. Las directrices RPS para protección pasiva en carreteras no se aplicaron porque la línea ya estaba planificada antes de la DS 800 01 y no se exigieron medidas constructivas en el marco de la ampliación POS París–Francia Oriental–Suroeste de Alemania.",
+ "recomendaciones": [
+  "Prohibir o restringir el acceso a la calle Lambrechter a vehículos de peligro (destinatario: autoridades viales/gestor de infraestructura)",
+  "Instalar dispositivos de protección adaptados al tráfico en la calle Lambrechter (destinatario: authorities viales/gestor de infraestructura)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tras el suceso se cerró el acceso a la calle Lambrechter desde ambos lados y se instalaron vallas de protección.",
+ "fecha": "2010-08-17",
+ "titulo_erail": "Trains collision with an obstacle, 2010-08-17, Lambrecht (Pfalz)- Neustadt (Weinstraße); Strecke 3280; in km 71,6 (Germany)",
+ "ubicacion_erail": "Lambrecht (Pfalz)- Neustadt (Weinstraße); Strecke 3280; in km 71,6",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

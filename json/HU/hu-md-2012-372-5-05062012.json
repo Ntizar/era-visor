@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2012-372-5-05062012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_372_5_05062012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-372-5",
+ "titulo": "Descarrilamiento del tren locomotora n.º 21661 en la estación de Kőbánya-Teher (Hungría)",
+ "fecha_suceso": "2012-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kőbánya-Teher",
+  "provincia": null,
+  "pk": "73+98 – 74+32",
+  "linea": "Budapest (Nyugati)-Cegléd-Szolnok, línea n.º 100a",
+  "texto": "Aguja n.º 7 de la vía principal de paso izquierda de la estación de mercancías de Kőbánya-Teher, sentido desde Kőbánya-Kispest hacia vía n.º VII"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 5 de junio de 2012, el tren locomotora n.º 21661 descarriló con sus cuatro ejes al entrar en la vía n.º VII de la estación de Kőbánya-Teher, a causa del mal estado técnico del cambio n.º 7. El operario de cambios detectó que el cambio solo podía accionarse con dificultad y tras múltiples intentos, pero no se adoptaron medidas para su reparación. La punta de aguja no se cerró correctamente contra el riel de base, lo que provocó que la locomotora golpeara la punta de aguja y descarrilara. No hubo lesiones personales; los daños fueron menores en el vehículo y en la infraestructura (aguja y cimientos dañados).",
+ "causa_directa": "El cambio n.º 7 se encontraba en un estado técnico inadecuado: la acumulación de lubricante y suciedad en las piezas móviles impidió que la aguja móvil se ajustara correctamente contra el riel de base, pese a que la palanca de conmutación encajó por estiramiento anormal del cable de tracción.",
+ "causas_sistemicas": "El mantenimiento de los cambios no se realizó conforme a las disposiciones vigentes: no se limpiaron las superficies antes de aplicar lubricante, acumulando suciedad y lubricante viejo. A pesar de detectar la dificultad de accionamiento durante la prueba previa, no se adoptaron medidas correctivas ni se retiró el cambio de servicio.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Grupo de Investigación considera innecesaria la emisión de recomendaciones de seguridad, dado que incidentes similares pueden evitarse cumpliendo las normas aplicables.",
+ "fecha": "2012-06-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

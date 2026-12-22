@@ -1,0 +1,43 @@
+{
+ "id": "uk-115",
+ "pais": "GB",
+ "erail_id": "UK-115",
+ "md_es": "md-es/UK/2006/071023_R372007_Channel_Tunnel_21082006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "37/2007",
+ "titulo": "Incendio en el compartimento de carga de un camión en tren lanzadera HGV en el Túnel de la Mancha",
+ "fecha_suceso": "2006-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "3050",
+  "linea": "Túnel de la Mancha (Canal)",
+  "texto": "Túnel de Circulación Norte (RTN), PK 3050, a 20,5 km del portal del Reino Unido, sentido Francia"
+ },
+ "entidades": [
+  "Eurotunnel plc",
+  "AirSea Packing Group Ltd",
+  "International Consultants Targeting Security (ICTS)"
+ ],
+ "resumen": "El 21 de agosto de 2006 se declaró un incendio en el compartimento de carga de un camión en el penúltimo vagón del tren lanzadera de vehículos de gran tonelaje (HGV) Misión 7370, servicio de las 13:23 h desde el Reino Unido hacia Francia. El tren se detuvo de forma controlada en el PK 3050 y las 34 personas a bordo fueron evacuadas al túnel de servicio sin lesiones. El incendio fue extinguido por los servicios de emergencia británicos unas dos horas después. El vagón portador sufrió daños estructurales, se rompió el cable de contacto y el revestimiento del túnel resultó dañado en una zona de 10 m. La operación normal se reanudó completamente el 22 de agosto.",
+ "causa_directa": "La causa inmediata fue un incendio en el compartimento de carga de un camión en el penúltimo vagón de un tren lanzadera de vehículos de gran tonelaje (HGV). Un factor contribuyente fue la dificultad para detectar un incendio de brasas en el compartimento de carga de un camión.",
+ "causas_sistemicas": "Los procedimientos actuales no se refieren específicamente a la comprobación visual del techo y las puertas del compartimento de carga en busca de señales de humo que se escapa. El personal encargado de comprobar las lanzaderas HGV en salida tiene dificultades para observar el paso de los vagones más traseros. La posición del personal y la proximidad del portal del Reino Unido limitan el tiempo disponible para detener una lanzadera con incendio detectado en la parte trasera. Se identificaron varios errores menores en la gestión del incidente que no afectaron al resultado seguro pero deben corregirse.",
+ "recomendaciones": [
+  "Recomendaciones para abordar las cuestiones asociadas con la detección y la vigilancia en la terminal (destinatario: Eurotunnel)",
+  "Recomendaciones para abordar las cuestiones asociadas con la gestión de los incidentes (destinatario: Eurotunnel)",
+  "Recomendaciones para abordar otras cuestiones observadas durante la investigación"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-08-21",
+ "titulo_erail": "Fire in RS, 8/21/2006, a series of fire alarms alerted staff that there was a problem with Mission (train) 7370, the 13:24 hrs (CET) train from the UK Terminal through the tunnel to the French Terminal at Coquelles, near Calais. (United Kingdom)",
+ "ubicacion_erail": "a series of fire alarms alerted staff that there was a problem with Mission (train) 7370, the 13:24 hrs (CET) train from the UK Terminal through the tunnel to the French Terminal at Coquelles, near Calais.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

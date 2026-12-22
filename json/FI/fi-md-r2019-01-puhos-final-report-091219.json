@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-r2019-01-puhos-final-report-091219",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2019/R2019-01 Puhos -Final Report _091219.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2019-01",
+ "titulo": "Colisión de un tren de mercancías con una máquina de trabajo entre Puhos y Kesälahden el 9.12.2019",
+ "fecha_suceso": "2019-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "444+899",
+  "linea": "tramo de vía número 711 entre Kesälahden y Puhos",
+  "texto": "Tramo de vía número 711 entre Kesälahden y Puhos, pk 444+899, a 15 km al sur de la estación de Kitee"
+ },
+ "entidades": [
+  "Väylävirasto",
+  "Finrail Oy",
+  "VR-Yhtymä Oy",
+  "Sweco Oy"
+ ],
+ "resumen": "El 9 de diciembre de 2019 un tren de mercancías colisionó con una máquina de perforación utilizada para sondeos geotécnicos en el tramo de vía número 711 entre Kesälahden y Puhos. La máquina de trabajo se encontraba sobre la vía sin que el tren pudiera detectarla a tiempo, debido a deficiencias en la localización del lugar de trabajo y en el proceso de permiso de trabajo en vía (sistema RUMA). El responsable de trabajos ferroviarios cometió múltiples errores en la notificación y localización de los trabajos, actuando contra las instrucciones TURO.",
+ "causa_directa": "La máquina de perforación estaba situada sobre la vía en un punto no correctamente comunicado ni localizado, y el conductor del tren de mercancías no pudo detectar la máquina a tiempo para evitar la colisión.",
+ "causas_sistemicas": "Deficiencias en la precisión de la localización GPS en el sistema RUMA; falta de armonización entre bases cartográficas utilizadas por los distintos sistemas; insuficiente verificación de competencias en la formación para trabajos en vía; fallos del responsable de trabajos ferroviarios en la notificación y localización de los trabajos; problemas en la comunicación entre el regulador del tráfico y el responsable de trabajos en vía.",
+ "recomendaciones": [
+  "Mejorar la precisión de las instrucciones de posicionamiento GPS en el proceso de permiso de trabajo en vía",
+  "Regular el uso de marcas de posicionamiento y elementos de vía en la comunicación entre el regulador del tráfico y el responsable del trabajo en vía",
+  "Armonizar las bases cartográficas entre los distintos sistemas de información",
+  "Verificar las competencias en la formación para trabajos en vía"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-12-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-hu-03-09-2014-2014-864-5-zj-alairva-karcag-s-kunmadaras",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 03.09.2014 2014-864-5_zj_alairva_Karcag és Kunmadaras.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-864-5",
+ "titulo": "Colisión entre tren de pasajeros y tractor agrícola en paso a nivel entre las estaciones de Karcag y Kunmadaras (Hungría)",
+ "fecha_suceso": "2014-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "35",
+  "linea": "Karcag–Kunmadaras",
+  "texto": "Paso a nivel sin vigilancia situado en el PK 35, entre las estaciones de Karcag y Kunmadaras"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 36913, operado por MÁV-START Zrt., colisionó con el remolque de un tractor agrícola en un paso a nivel sin vigilancia entre las estaciones de Karcag y Kunmadaras. Como consecuencia del impacto, el coche motor descarriló y su cabina de conducción resultó dañada. El maquinista sufrió lesiones leves. El conductor del tractor agrícola no logró detener su vehículo antes del paso a nivel e intentó cruzar acelerando, pero el tren impactó contra el primer remolque.",
+ "causa_directa": "El conductor del tractor agrícola observó tarde el tren que se aproximaba, la frenada fue tardía y la gran masa del conjunto impidió detenerse antes del paso a nivel. Optó por acelerar para cruzarlo, pero el tren impactó contra el primer remolque. Se atribuye a un factor humano derivado del conductor del vehículo de carretera.",
+ "causas_sistemicas": "La fatiga del conductor del tractor agrícola pudo contribuir a la disminución de su atención: llevaba 10 horas trabajando el día del accidente, 14 horas el día anterior y 12 horas el día previo. Además, desde la dirección de llegada del vehículo de carretera, las señales de advertencia del paso a nivel no cumplían las prescripciones aplicables (cartel desgastado, señal faltante), aunque la CI consideró que estas deficiencias no guardan relación directa con el accidente dado el conocimiento del terreno del conductor.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

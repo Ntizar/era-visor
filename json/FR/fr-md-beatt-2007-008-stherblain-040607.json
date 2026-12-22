@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-beatt-2007-008-stherblain-040607",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/BEATT_2007-008_StHerblain-040607.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tranvía y un turismo en Saint-Herblain (Loira Atlántico), 4 de junio de 2007",
+ "fecha_suceso": "2007-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Loire-Atlantique (44)",
+  "pk": null,
+  "linea": null,
+  "texto": "Cruce entre la vía del tranvía y una vía pública en Saint-Herblain, cerca de la intersección con el bulevar de l'Europe"
+ },
+ "entidades": [
+  "Keolis Renouard"
+ ],
+ "resumen": "El 4 de junio de 2007 se produjo una colisión entre un tranvía de la red de Nantes y un turismo en Saint-Herblain (Loira Atlántico). El conductor del turismo no respetó la señal Stop en el cruce con la vía reservada al tranvía. El choque provocó el fallecimiento del conductor del turismo y varios heridos. El BEA-TT analizó las circunstancias del suceso, la visibilidad de la señalización y los factores de comportamiento del conductor del turismo.",
+ "causa_directa": "El conductor del turismo no respetó la señal Stop obligatoria situada en el cruce con la vía del tranvía, invadiendo la prioridad de paso del tranvía.",
+ "causas_sistemicas": "La señalización del cruce (visibilidad de la señal Stop y marcas viales) presentaba deficiencias que podían dificultar la percepción del conductor. La configuración del cruce no contaba con dispositivos de protección adicionales (barreras o semáforos) para reforzar la seguridad en la intersección entre la vía del tranvía y la vía pública.",
+ "recomendaciones": [
+  "Mejorar la visibilidad y señalización (señal Stop, marcas viales) en los cruces entre la vía del tranvía y la vía pública, dirigida al gestor de infraestructura",
+  "Evaluar la instalación de dispositivos de protección (semáforos o barreras) en los cruces con mayor riesgo, dirigida al gestor de infraestructura y operador",
+  "Reforzar las campañas de sensibilización sobre el respeto de la prioridad del tranvía en los cruces, dirigida a autoridades y operadores"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-06-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-6288",
+ "pais": "HU",
+ "erail_id": "HU-6288",
+ "md_es": "md-es/HU/2020/HU-6288_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0613-5",
+ "titulo": "Paso de señal VK en la estación de Uzsa: tren 9694 no se detuvo y desvió desvío dispuesto para otro tren",
+ "fecha_suceso": "2020-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Uzsa",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Uzsa, vía de entrada, paso junto a la señal de protección VK con indicación «¡Alto!», paso a nivel equipado con barrera luminosa SR1"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 27 de junio de 2020, el tren n.º 9694 no se detuvo en la señal de entrada de la estación de Uzsa pese a circular según horario. El tren pasó sin autorización junto a la señal de protección VK con indicación «¡Alto!» y desvió el desvío n.º 3 que estaba dispuesto incorrectamente para él (destinado al tren n.º 9605). A continuación atravesó el paso a nivel y fue detenido mediante señal manual del operador de desvíos del puesto de vigilancia n.º I. No hubo lesiones personales ni colisión con otro tren.",
+ "causa_directa": "Factores humanos relacionados con el maquinista (no activó el freno a tiempo, no observó la señal de cobertura VK ni echó en falta la autorización del agente de tráfico) y con el responsable de circulación (no recibió el tren junto a la vía ni emitió la señal «¡Despacio!»). Como causa directa adicional se determinó la práctica incorrecta establecida en la estación (omisión de la «ralentización» del tren antes de la señal de entrada).",
+ "causas_sistemicas": "Débil cultura de seguridad; prácticas incorrectas establecidas en la estación bien conocidas por el personal pero toleradas; inspecciones ineficaces para detectar y eliminar dichas prácticas, a pesar de que un suceso similar ya había ocurrido en 2015 (expediente 2015-0659-5); el coordinador de tráfico de la inspección provenía del propio puesto de agente de tráfico y conocía las prácticas incorrectas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-27",
+ "titulo_erail": "Spad, 27-06-20, Uzsa (Hungary)",
+ "ubicacion_erail": "Uzsa",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9203022,
+ "lng": 17.3316351,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Uzsa",
+ "estacion": "Uzsa"
+}

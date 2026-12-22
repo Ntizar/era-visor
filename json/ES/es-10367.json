@@ -1,0 +1,41 @@
+{
+ "id": "es-10367",
+ "pais": "ES",
+ "erail_id": "ES-10367",
+ "md_es": "md-es/ES/2022/ES-10367 - 20230624 2022107 IF ELS GUIAMETS.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "107/2022",
+ "titulo": "Colisión por alcance entre trenes el 13 de diciembre de 2022 entre las estaciones de Els Guiamets y Mora La Nova (Tarragona)",
+ "fecha_suceso": "2022-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tarragona",
+  "pk": "535,45",
+  "linea": "210 Miraflores – Sant Vicenç de Calders",
+  "texto": "Entre las estaciones de Els Guiamets y Mora La Nova, en el municipio de Tivissa, CV 5352, túnel de Darmós"
+ },
+ "entidades": [
+  "Renfe Mercancías",
+  "ADIF"
+ ],
+ "resumen": "El tren de mercancías 55311 quedó detenido en el circuito de vía 5352 con la locomotora y 5 vagones dentro del túnel de Darmós por una avería en el freno. El tren siguiente, 55203, rebasó sin parada la señal 5371 en indicación de parada (con cartelón P) y continuó con marcha a la vista en condiciones adversas de visibilidad (nocturnidad, niebla, curva en trinchera). Durante la marcha a la vista, el maquinista realizó una llamada al RC del CTC, lo que distrajo su atención. Al visualizar la cola del tren 55311 a 72 metros, aplicó freno máximo pero colisionó a unos 15 km/h. No hubo daños personales ni al medio ambiente.",
+ "causa_directa": "Fallo humano del maquinista del tren 55203, por no adecuar la velocidad del tren conforme con la visibilidad disponible en los momentos previos a la colisión, incumpliendo las normas sobre marcha a la vista establecidas en el LNM del Grupo Renfe y el RCF.",
+ "causas_sistemicas": "Los criterios actuales sobre el rebase de señales dotadas de letra P en la Red Ferroviaria de Interés General (RFIG).",
+ "recomendaciones": [
+  "107/2022-1: Promover el establecimiento de nuevos criterios para el rebase de señales en parada cuando están dotadas con «cartelón P». Destinatario: AESF.",
+  "107/2022-2: Promover que las empresas ferroviarias incrementen las acciones formativas y de vigilancia respecto a la realización de marchas especiales de conducción de modo que se garantice que el personal de conducción esté suficientemente entrenado y aplique el rigor y atención debidos cuando se realizan. Destinatario: AESF."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Con los datos del registrador del tren 55203 se constató que el régimen de frenado de la locomotora era P, cuando debería haber sido G según el documento de tren. A fecha del informe, la AESF ha publicado la ficha guía F-RCF-01/2023 sobre condiciones de marchas especiales.",
+ "fecha": "2022-12-13",
+ "titulo_erail": "Trains collision, 13/12/2022, Els Guiamets (Tarragona)",
+ "ubicacion_erail": "Els Guiamets (Tarragona)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

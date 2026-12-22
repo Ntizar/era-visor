@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-b9-2009r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B9-2009R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel sin protección de Lemettilä en Laukaa, Finlandia",
+ "fecha_suceso": "2009-12-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": "Jyväskylä–Aänekoski",
+  "texto": "Paso a nivel sin protección de Lemettilä, municipio de Laukaa"
+ },
+ "entidades": [],
+ "resumen": "El 16 de diciembre de 2009 a las 13:26 se produjo un accidente fatal en el paso a nivel sin protección de Lemettilä, en el municipio de Laukaa, Finlandia. Una furgoneta con dos ocupantes se cruzó por delante de un tren de mercancías que circulaba entre Jyväskylä y Aänekoski. El conductor y el pasajero fallecieron al instante. El daño al material rodante ascendió a 1.300 €.",
+ "causa_directa": "El conductor de la furgoneta accedió al paso a nivel sin observar aparentemente el tren que se aproximaba por la derecha.",
+ "causas_sistemicas": "La configuración del paso a nivel aparentaba ser segura al acercarse, lo que dificultaba la observación del tren. La carretera desciende antes del paso a nivel, existe un cruce de carreteras próximo y el sol brillaba directamente hacia la furgoneta.",
+ "recomendaciones": [
+  "Supresión del paso a nivel sin protección de Lemettilä.",
+  "Alternativamente, equipar el paso a nivel con una instalación de medio tornos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

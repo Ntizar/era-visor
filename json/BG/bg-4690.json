@@ -1,0 +1,46 @@
+{
+ "id": "bg-4690",
+ "pais": "BG",
+ "erail_id": "BG-4690",
+ "md_es": "md-es/BG/2014/BG 23.12.2014 FR_Derailment_BG_4690.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren de pasajeros n.º 30561 en la línea Šiauliai–Riga cerca de Ziaunija (Lituania), 23.12.2014",
+ "fecha_suceso": "2014-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ziaunija",
+  "provincia": null,
+  "pk": null,
+  "linea": "Šiauliai–Riga",
+  "texto": "Entre las estaciones Ziaunija y Radviliškis, vía n.º 11, sentido Riga"
+ },
+ "entidades": [
+  "AB «Litewska Akademia Nauk»",
+  "UAB Slėpenkerio Vaj Wedana EOOD",
+  "«LTG», Servicio de Pasajeros EOOD",
+  "«LTG», Carga EOOD",
+  "MTTTcipo"
+ ],
+ "resumen": "El 23 de diciembre de 2014, el tren de pasajeros n.º 30561 que circulaba de Rīdor Saļop a Riga descarriló a las 07:03 h entre las estaciones de Ziaunija y Radviliškis en la línea Šiauliai–Riga. La locomotora n.º 92034 descarriló primero a unos 80 m del punto kilométrico 20E, rompiendo la línea de contacto, y arrastró consigo a la locomotora auxiliar n.º 92027. El accidente obligó a suspender el tráfico durante más de 11 horas, con múltiples trenes cancelados y aplazados.",
+ "causa_directa": "La fractura del grupo de tren (bogie) de la locomotora n.º 92034, con rotura externa del eje y desviación no controlada, provocó el descarrilamiento. La inspección técnica posterior reveló defectos en los rodamientos y soportes del bogie.",
+ "causas_sistemicas": "Deficiencias en el mantenimiento de las locomotoras; uso de componentes no desizados (non-designated lejsine) en vías y rodadura; falta de controles adecuados en la detección temprana de fallos mecánicos; problemas en la supervisión del estado técnico de los trenes antes de su salida.",
+ "recomendaciones": [
+  "Mejorar el diseño y los controles de no-desviación en el equipo de rodadura y en el medio permanente de vía.",
+  "Que UAB Slėpenkerio Vaj Wedana EOOD organice y ejecute tareas de mantenimiento de las locomotoras conforme a las directrices vigentes.",
+  "La Autoridad de Administración Ejecutiva de Seguridad debe supervisar el cumplimiento de las directrices en la emisión de documentos de interpretación técnica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-23",
+ "titulo_erail": "Train derailment, 12/23/2014, Zimnitsa station (Bulgaria)",
+ "ubicacion_erail": "Zimnitsa station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

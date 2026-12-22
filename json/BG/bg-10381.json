@@ -1,0 +1,43 @@
+{
+ "id": "bg-10381",
+ "pais": "BG",
+ "erail_id": "BG-10381",
+ "md_es": "md-es/BG/2023/BG-10381 - Final report 40832 _NIB BG.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de dos vagones del tren IDFT n.º 40832 en la estación de Banya (Bulgaria) el 26.02.2023",
+ "fecha_suceso": "2023-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Banya",
+  "provincia": null,
+  "pk": "45+561",
+  "linea": "Filipovo - Karlovo",
+  "texto": "Estación de Banya, desvío n.º 82, a 289 m después del semáforo de entrada, en curva a la izquierda con radio R=350 m, segunda vía principal"
+ },
+ "entidades": [
+  "SE NRIC",
+  "\"DB Cargo Bulgaria\" EOOD"
+ ],
+ "resumen": "El 26.02.2023 a las 00:41 h, el tren internacional de mercancías IDFT n.º 40832, con 17 vagones cargados con contenedores de gran tonelaje (BTC), descarriló los dos últimos vagones al entrar en la estación de Banya sin detenerse. El vagón n.º 17 (n.º 43714378583-4) descarriló con sus cuatro bogies y arrastró al vagón n.º 16 (n.º 37804953012-4), que descarriló con ambos bogies del tercer eje. No hubo heridos. El tráfico entre Dolna Mahala y Banya quedó interrumpido desde las 00:41 h hasta las 13:15 h del 26.02.2023.",
+ "causa_directa": "La instalación de un muelle de hojas inadecuado en el vagón n.º 43714378583-4, lo que provocó diferencias inadmisible en la carga sobre los primeros dos bogies del vagón (ruedas izquierda/derecha). Se agravó por la carga de un BTC de mayor peso en esa plataforma.",
+ "causas_sistemicas": "Comunicación y coordinación insuficientes entre la entidad que realizó la reparación del muelle de hojas roto y la entidad encargada del mantenimiento del vagón; los Ferrocarriles Turcos no notificaron al propietario del vagón sobre la reparación. SE NRIC no disponía de un sistema integrado para controlar la carga en las ruedas y ejes del material rodante pasante entre las estaciones fronterizas de Kapikule y Svilengrad.",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y \"DB Cargo Bulgaria\" EOOD deben dar a conocer el contenido del informe al personal interesado.",
+  "Recomendación 2: \"DB Cargo Bulgaria\" EOOD debe aumentar la calidad y el control de las inspecciones técnicas al aceptar material rodante en las estaciones fronterizas.",
+  "Recomendación 3: SE NRIC debe construir un punto de control entre las estaciones fronterizas de Kapikule y Svilengrad con funcionalidades de medición de carga vertical rueda izquierda/derecha, detección de desviaciones en la forma de ruedas y marco de gálibo de carga."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-02-26",
+ "titulo_erail": "Train derailment, 26/2/2023, Banya station",
+ "ubicacion_erail": "Banya station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-180810-290311-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-180810-290311-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0047/2010",
+ "titulo": "Arrollamiento de vehículo en paso a nivel clase B entre Utrera y El Sorbito (Sevilla)",
+ "fecha_suceso": "2010-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Utrera",
+  "provincia": "Sevilla",
+  "pk": "8+579",
+  "linea": "422 Bif. Utrera a Fuente de Piedra",
+  "texto": "Paso a nivel clase B, P.K. 8+579, tramo Bif. Utrera – El Sorbito, término municipal de Utrera"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 18 de agosto de 2010, el tren de viajeros de media distancia 13926 de Renfe Operadora, procedente de Sevilla Santa Justa con destino Almería, arrolló a un vehículo de carretera (BMW) en el paso a nivel clase B situado en el P.K. 8+579 de la línea 422 Bifurcación Utrera a Fuente de Piedra, entre las estaciones de Utrera y El Sorbito (Sevilla). El conductor del vehículo, único ocupante, falleció. La señalización acústica y luminosa del paso a nivel estaba activada y funcionando correctamente en el momento del arrollamiento.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que irrumpe en el paso a nivel estando los dispositivos de protección (sonería e indicadores luminosos) activados, indicando la inminente llegada del tren 13926.",
+ "causas_sistemicas": "La señalización vertical del camino no se adapta en su totalidad a lo establecido en la Orden de 2 de agosto de 2001, careciendo de señales R.301 (velocidad máxima), P.15 (firme irregular) y R.305 (prohibido adelantar).",
+ "recomendaciones": [
+  "Completar la señalización vertical de los caminos que acceden al paso a nivel para adecuarlo a lo establecido en la Orden de 2 de agosto de 2001, relativa a la supresión y protección de pasos a nivel. Destinatario: Comunidad Autónoma de Andalucía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

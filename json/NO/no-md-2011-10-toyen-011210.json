@@ -1,0 +1,45 @@
+{
+ "id": "no-md-2011-10-toyen-011210",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2011-10_Toyen-011210.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/10",
+ "titulo": "Descarrilamiento de tren 503 en la estación de metro de Tøyen (Oslo) el 1 de diciembre de 2010",
+ "fecha_suceso": "2010-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tøyen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Metro de Oslo – confluencia entre líneas 5-6 y líneas 1-4 (Carl Berners plass / Ensjø)",
+  "texto": "Desvío en la confluencia desde Carl Berners plass y Ensjø, a unos 150 m del andén de las líneas 5-6, en el túnel común de Oslo centro. Aguja 265, dirección oeste."
+ },
+ "entidades": [
+  "Oslo T-banedrift AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 1 de diciembre de 2010 a las 05:57, el tren 503 de la línea 5 del metro de Oslo, con unos 200 pasajeros a bordo, descarriló los tres primeros vagones al pasar por un desvío en la estación de Tøyen. La causa fue la rotura de la lengua del cambio de aguja 265 debida a una grieta de fatiga que se había desarrollado en el pie del carril durante un período prolongado sin ser detectada. El tren circulaba a 25 km/h (velocidad máxima permitida 30 km/h) y recorrió unos 52 metros en estado de descarrilamiento. No hubo heridos, pero los daños materiales fueron considerables y el tráfico se interrumpió aproximadamente un día.",
+ "causa_directa": "Rotura de la lengua del cambio de aguja 265 provocada por una grieta de fatiga en el pie del carril que se desarrolló hasta un punto crítico. La grieta no fue detectada por los métodos rutinarios de inspección (ultrasonidos, inspección visual).",
+ "causas_sistemicas": "Los métodos de inspección rutinaria de desvíos (control ultrasónico e inspección visual) resultaron insuficientes para detectar la grieta de fatiga. Las superficies sucias y con óxido dificultan la detección visual de grietas. El control por ultrasonidos no es capaz de detectar fallos en el pie del raíl ni grietas en lengüetas de agujas. No se exige documentación del fabricante sobre pruebas y condiciones de las agujas en la entrega. El lavado anual de desvíos no se coordina con la revisión de desvíos.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2011/16 T dirigida a la Autoridad Ferroviaria Estatal (Jernbaneverket): asegurarse de que Oslo T-banedrift AS encuentre métodos y rutinas más adecuados para detectar tempranamente los defectos en los desvíos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-12-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9156025,
+ "lng": 10.7758679,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tøyen",
+ "estacion": "Tøyen"
+}

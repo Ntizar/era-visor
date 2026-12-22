@@ -1,0 +1,45 @@
+{
+ "id": "cz-10750",
+ "pais": "CZ",
+ "erail_id": "CZ-10750",
+ "md_es": "md-es/CZ/2025/cz-10750 - 261020_final_report_neratovice_251102.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1604/2025/DI",
+ "titulo": "Descarrilamiento del tren regional Os 9529 en la estación de Neratovice por cambio no autorizado de aguja bajo el tren",
+ "fecha_suceso": "2025-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Neratovice",
+  "provincia": null,
+  "pk": "34,492",
+  "linea": null,
+  "texto": "Estación de Neratovice, desvío n.º 26, pk 34,492, vía ferroviaria categoría nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 2 de noviembre de 2025 a las 12:33 h, el tren regional de pasajeros Os 9529 descarriló en el desvío n.º 26 de la estación de Neratovice. La causa fue el desplazamiento no autorizado del desvío n.º 26 bajo el tren en circulación, realizado por la operadora de señales St.2 de la estación, quien no verificó que el tren hubiera llegado completo a la vía designada y canceló prematuramente la ruta. El suceso no produjo daños personales pero generó daños materiales por 2 397 536 Kč.",
+ "causa_directa": "Cambio no autorizado de la aguja n.º 26 bajo el tren Os 9529 en marcha por la señalera St.2 de la estación de Neratovice, precedido por la no verificación de si el tren había llegado íntegro a la vía designada y la cancelación prematura de la ruta de tren, posibilitada por la ausencia de un dispositivo para la verificación del paso del tren tras la última aguja cambiada centralmente en el sistema de señalización de 2.ª categoría.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (NSA): garantizar que los gestores de infraestructura con enclavamientos de estaciones de categoría 1 y 2 con desvíos o apartaderos maniobrados centralmente, que no evalúan el control de paso del tren más allá del último desvío maniobrado centralmente, implementen medidas técnicas o administrativas para evaluar el paso del tren tras el último desvío o, donde no sea posible el movimiento simultáneo de varios trenes, medidas organizativas que informen al personal de la ausencia de medida técnica y la necesidad de aguardar a que el tren entrante libere el punto de invasión trasero antes de operar la instalación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-11-02",
+ "titulo_erail": "Train derailment, 02-11-25, Neratovice station (Czech Republic)",
+ "ubicacion_erail": "Neratovice station, the switch No. 26, km 34,492",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2627183,
+ "lng": 14.5174758,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Neratovice",
+ "estacion": "Neratovice"
+}

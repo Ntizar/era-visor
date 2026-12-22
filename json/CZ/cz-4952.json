@@ -1,0 +1,43 @@
+{
+ "id": "cz-4952",
+ "pais": "CZ",
+ "erail_id": "CZ-4952",
+ "md_es": "md-es/CZ/2015/CZ12.09.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2867/2015/DI",
+ "titulo": "Daño en la línea de contacto aéreo y en la locomotora del tren de mercancías Pn 66287 en la estación ferroviaria de Ústí nad Orlicí",
+ "fecha_suceso": "2015-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ústí nad Orlicí",
+  "provincia": null,
+  "pk": "257,800",
+  "linea": "vía ferroviaria de ámbito nacional",
+  "texto": "cabecera de la vía de estación n.º 1, punto de unión de la línea de contacto aéreo"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC, s. o.)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 12 de septiembre de 2015, a las 3:27 h, el tren de mercancías Pn 66287 circuló por el punto de unión entre la sección en trayecto y la sección en estación de la línea de contacto aéreo en la estación de Ústí nad Orlicí con el pantógrafo no descendido, provocando un cortocircuito que dañó la línea de contacto aéreo y la locomotora de tracción. El maquinista incumplió la señal fija «Descienda el pantógrafo» situada antes del lugar del suceso. No hubo lesionados. El daño total ascendió a 393 557 Kč.",
+ "causa_directa": "La circulación del vehículo de tracción eléctrico a la cabeza del tren Pn 66287 por el punto de sección entre la sección de vía y la sección de estación de la instalación de tracción sin la orden de descenso del pantógrafo.",
+ "causas_sistemicas": "El incumplimiento de la señal «Descienda el pantógrafo» emitida por una señal fija para el tráfico eléctrico situada antes del lugar del suceso por parte del maquinista. Además, nueve trenes circularon por el mismo punto con el pantógrafo no descendido entre el 1 y el 12 de septiembre de 2015, sometiendo el hilo de catenaria a una gran carga térmica fuera de las condiciones operativas habituales.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-09-12",
+ "titulo_erail": "Trains collision with an obstacle, 12-09-15, Ústí nad Orlicí station (Czech Republic)",
+ "ubicacion_erail": "Ústí nad Orlicí station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9713649,
+ "lng": 16.3779821,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ústí nad Orlicí",
+ "estacion": "Ústí nad Orlicí"
+}

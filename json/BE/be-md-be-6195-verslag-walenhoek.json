@@ -1,0 +1,40 @@
+{
+ "id": "be-md-be-6195-verslag-walenhoek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2020/BE-6195 - verslag walenhoek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento y colisión lateral entre dos trenes en Y Walenhoek (Bélgica)",
+ "fecha_suceso": "2020-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Amberes",
+  "pk": null,
+  "linea": "L10 / L11",
+  "texto": "Intersección de las líneas L10 y L11, punto kilométrico Y Walenhoek, tras salir del túnel Antigoon"
+ },
+ "entidades": [
+  "NMBS"
+ ],
+ "resumen": "El 6 de febrero de 2020, el tren LZ70080 rebasó el semáforo cerrado S-W.9 al salir del túnel Antigoon y descarriló en la intersección de las líneas L10 y L11, donde la locomotora impactó lateralmente contra el tren de mercancías E49826. Como consecuencia del impacto, descarrilaron 6 vagones del tren E49826 y las 2 locomotoras del tren LZ70080. El maquinista del tren LZ70080 resultó ligeramente herido. La infraestructura sufrió daños graves y las líneas 10 y 11 permanecieron cerradas durante varios días.",
+ "causa_directa": "La no detención del tren LZ70080 ante un semáforo cerrado (SPAD) en el semáforo S-W.9.",
+ "causas_sistemicas": "Factor del sistema 1: la empresa ferroviaria no identifica correctamente el peligro de deslumbramiento por el sol. Factor del sistema 2: la decisión de no equipar inmediatamente el semáforo S-W.9 con ETCS/TBL1+ durante la construcción de la nueva conexión ferroviaria se adoptó sin un análisis de riesgos previo con un método adecuado para el punto peligroso en cuestión.",
+ "recomendaciones": [
+  "Recomendación factor del sistema - 1: La DVIS debería velar por que los usuarios de la infraestructura sometan el peligro de deslumbramiento de un maquinista (por el sol) a un análisis de riesgos del que se desprenda que se han adoptado medidas adecuadas de control del riesgo.",
+  "Recomendación factor del sistema - 2: La DVIS debería velar por que el gestor de la infraestructura someta a un análisis de riesgos, con un método de evaluación de riesgos adecuado, las decisiones que tengan un impacto en la seguridad sobre el punto peligroso pertinente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-02-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

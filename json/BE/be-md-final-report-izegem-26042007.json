@@ -1,0 +1,49 @@
+{
+ "id": "be-md-final-report-izegem-26042007",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/Final report Izegem-26042007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes en la estación de Izegem el 26 de abril de 2007",
+ "fecha_suceso": "2007-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Izegem",
+  "provincia": null,
+  "pk": "43,875",
+  "linea": "línea ferroviaria 66, Brujas – Courtrai",
+  "texto": "PK 43.875, vía A (vía 2), dirección de circulación hacia Courtrai, estación de Izegem"
+ },
+ "entidades": [
+  "NMBS – Holding",
+  "Infrabel"
+ ],
+ "resumen": "El 26 de abril de 2007 a las 19h10, un tren de viajeros vacío (ER8991) colisionó por detrás contra un tren de viajeros cargado (E818) que acababa de salir de la estación de Izegem. La señal de entrada mostraba indicación verde al conductor del tren entrante, pese a que su recorrido no estaba libre. El segundo coche del tren ER8991 descarriló parcialmente sobre el andén. Se registraron 53 heridos leves y daños materiales estimados en más de 6 millones de EUR.",
+ "causa_directa": "La señal de entrada a la sección de vía mostró una indicación VERDE al conductor del tren ER8991 a pesar de que la sección no estaba libre, porque los circuitos de vía que debían detectar la presencia del tren E818 en la estación no estaban conectados a dicha señal tras la transformación recentralizada de las instalaciones.",
+ "causas_sistemicas": "El proyecto de transformación de las instalaciones de señalización no se llevó a cabo adecuadamente con arreglo a normas y procedimientos actualizados: se omitió prever las conexiones de circuitos de vía en el estudio inicial; no hubo separación de funciones entre estudio, ejecución y pruebas (una misma persona realizó todas las tareas); los planos no fueron aprobados formalmente; el programa de pruebas carecía de la prueba crucial de continuidad de detección de trenes aguas abajo de la señal A424; la presión temporal y la fatiga dificultaron la detección del defecto durante la puesta en servicio.",
+ "recomendaciones": [
+  "Describir de manera detallada todas las acciones necesarias para cada proyecto de infraestructura con incidencia directa en la seguridad, aplicarlos sistemáticamente independientemente de la envergadura, y garantizar la continuidad ante cambios de personal. Destinatario: Infrabel.",
+  "Asegurar una separación absoluta de funciones entre estudio, ejecución y prueba de instalaciones, y valorar la presencia del futuro usuario en las pruebas de seguridad. Destinatario: Infrabel.",
+  "Establecer reglas claras y estandarizadas para el control y aprobación del estudio y las obras, investigando si las listas de verificación son el instrumento óptimo. Destinatario: Infrabel.",
+  "Elaborar un método para evaluar de manera realista las dificultades previsibles antes de la puesta en servicio, para tenerlas en cuenta en la planificación. Destinatario: Infrabel.",
+  "Adoptar programas de prueba estandarizados y documentados que garanticen todas las comprobaciones necesarias, hacer obligatorio su cumplimiento sin acortarlos, e incluir un informe detallado de la puesta en servicio. Destinatario: Infrabel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9211098,
+ "lng": 3.2145318,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Izegem",
+ "estacion": "Izegem"
+}

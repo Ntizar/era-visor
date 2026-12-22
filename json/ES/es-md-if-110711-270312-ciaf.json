@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-110711-270312-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-110711-270312-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0043/2011",
+ "titulo": "Descarrilamiento de tren de mercancías en el túnel nº 6 «el Caracol» entre las estaciones de Canfranc y Jaca (Huesca)",
+ "fecha_suceso": "2011-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Huesca",
+  "pk": "11+758",
+  "linea": "204 Bif. Canfranc - Canfranc",
+  "texto": "Interior del túnel nº 6 «el Caracol», entre los apeaderos de Villanúa y Castiello, sentido Jaca–Canfranc, curva de radio 300 m con centro a la derecha"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 11 de julio de 2011 a las 11:53 h, el tren de mercancías 54583 de Renfe Operadora, compuesto por locomotora y 14 vagones cargados de maíz, descarrila a la altura del PK 11+758 en el interior del túnel nº 6 «el Caracol», en la línea 204 Bif. Canfranc–Canfranc entre Jaca y Canfranc (Huesca). El descarrilamiento se inicia en el primer bogie del 5º vagón y la composición recorre aproximadamente un kilómetro hasta detenerse, quedando toda ella fuera del túnel. Tres vagones quedan volcados y la composición se fracciona en dos partes separadas unos 50 metros. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Fallo de la infraestructura como consecuencia del mal estado general de todos los elementos que conforman la vía (traviesas, desgaste excesivo de carriles, deterioro en la clavazón y contaminación del balasto), dando lugar a valores fuera de tolerancia tanto de peraltes como de alabeos y sobreanchos y estrechamientos alternados en la vía.",
+ "causas_sistemicas": "Mantenimiento deficiente de la infraestructura en la zona del accidente, con antigüedad y deterioro notable de traviesas, clavazón y balasto contaminado.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

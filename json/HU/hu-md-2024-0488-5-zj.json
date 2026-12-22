@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2024-0488-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2024/2024-0488-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-0488-5",
+ "titulo": "Recepción de tren de pasajeros en vía ocupada por tren de mercancías en la estación de Kaposmérő (Vía III)",
+ "fecha_suceso": "2024-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kaposmérő",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Kaposmérő, vía III"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Pályaműködtetési Zrt."
+ ],
+ "resumen": "El 8 de mayo de 2024 a las 23:03, el tren de pasajeros 8251 fue recibido en la vía III de la estación de Kaposmérő, que estaba ocupada por el tren de mercancías 45991-2 sin aviso previo al maquinista. El agente de circulación estableció erróneamente la ruta por la vía III ocupada en lugar de la vía II libre. La instalación de enclavamiento no verifica la ocupación de las vías, y los dispositivos de apoyo a la memoria existentes no se utilizaron. El maquinista detuvo el tren a unos 100 metros del tren de mercancías gracias a la baja velocidad impuesta por la limitación en el sector de agujas de entrada, evitando una colisión.",
+ "causa_directa": "El responsable del servicio de tráfico ordenó erróneamente la establecimiento del tren en la vía III ocupada en lugar de la vía II libre, y el personal de tráfico no comprobó que la vía estuviera libre antes de establecerla. El sistema de enclavamiento no verifica la ocupación de las vías de recepción de trenes.",
+ "causas_sistemicas": "Los servicios del sistema de enclavamiento de la estación funcionan con un nivel de seguridad de la primera mitad del siglo XX, y la garantía de la seguridad se basa en gran medida en la actividad humana. Los dispositivos de apoyo a la memoria instalados no se utilizan para la vía III y su uso no está previsto en el reglamento de servicio.",
+ "recomendaciones": [
+  "BA2024-0488-5-01: El KBSZ propone la revisión y, si es necesario, la modificación de las normas y procedimientos relacionados con la operación de los sistemas de enclavamiento que no verifican la ocupación de las vías, desde la perspectiva de que la atención y la memoria del personal de tráfico reciban un apoyo más fiable en cuanto a la ocupación de las vías. Destinatario: ÉKM Vasúti Hatósági Főosztála. Responsable de la implementación: MÁV Pályaműködtetési Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3654936,
+ "lng": 17.6994925,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaposmérő",
+ "estacion": "Kaposmérő"
+}

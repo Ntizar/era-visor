@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-170909-270410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-170909-270410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0054/2009",
+ "titulo": "Descarrilamiento de tren de mercancías a la entrada de la estación de Zumárraga (Guipúzcoa)",
+ "fecha_suceso": "2009-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zumárraga",
+  "provincia": "Guipúzcoa",
+  "pk": "566+856",
+  "linea": "100 Madrid Chamartín - Hendaya",
+  "texto": "Vía 2, entre las señales de avanzada y de entrada de la estación de Zumárraga, lado Hendaya, tramo Tolosa-Zumárraga"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 17 de septiembre de 2009, a las 16:00 h, el tren de mercancías 93614 de Renfe Operadora, procedente de Hendaya con destino Vicálvaro, descarriló en el PK 566+856 de la vía 2, entre las señales de avanzada y entrada de la estación de Zumárraga. Descarrilaron tres vagones (undécimo, décimo y duodécimo lugar). No hubo víctimas ni heridos. Los daños en instalaciones ascendieron a 971.695,62 euros.",
+ "causa_directa": "El accidente tuvo su origen en el exceso de peralte (de hasta 62 mm fuera de tolerancia) y las variaciones del mismo en la zona de la vía donde se produce el descarrilamiento.",
+ "causas_sistemicas": "Existencia de problemas sistemáticos con los parámetros de la vía en la zona; en el entorno de Zumárraga se produjeron otros dos descarrilamientos por fallo de infraestructura en 2009. El último paso del tren auscultador en la zona fue el 25/03/2009.",
+ "recomendaciones": [
+  "Reforzar los planes de mantenimiento en aquellas zonas localizadas de infraestructura en las que existan problemas sistemáticos con los parámetros de la vía, y así conseguir que cumplan con las tolerancias establecidas. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

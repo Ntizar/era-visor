@@ -1,0 +1,38 @@
+{
+ "id": "de-md-de-10658-interim-statement-intermediate-report-level-crossin",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2025/de-10658 - interim statement intermediate report level crossing accident bf hamburg-harburg – hp hittfeld 11022025.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2025-02/002-3323",
+ "titulo": "Colisión en paso a nivel entre un ICE 613 y un semirremolque con traviesas entre Hamburgo-Harburg y Hittfeld",
+ "fecha_suceso": "2025-02-11",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Haltepunkt Hittfeld",
+  "provincia": null,
+  "pk": "340,39",
+  "linea": "2200",
+  "texto": "Paso a nivel (BÜ) pk 340,39 entre Bahnhof Hamburg-Harburg y Haltepunkt Hittfeld, carretera privada «Am Reller»"
+ },
+ "entidades": [
+  "DB InfraGO AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 11.02.2025 a las 14:06 h, el InterCityExpress 613 de Kiel Hauptbahnhof a München Hbf chocó en el paso a nivel pk 340,39 entre las estaciones de Hamburgo-Harburg y Hittfeld con un vehículo semirremolque cargado con traviesas. Una persona falleció, otra resultó gravemente herida y 23 más resultaron levemente heridas. Se produjeron daños materiales considerables en los vehículos implicados y en la infraestructura.",
+ "causa_directa": "El transporte por carretera de traviesas largas no pudo despejar con rapidez el paso a nivel pk 340,39 debido a las condiciones locales; una barrera semiautomática descendió sobre el vehículo que permaneció en la zona de cruce con la parte trasera del semirremolque y la carga sobresaliente.",
+ "causas_sistemicas": "Las condiciones locales del paso a nivel en la carretera privada «Am Reller» dificultan el despeje rápido de vehículos de gran tamaño. Se examinan las competencias y autorizaciones de las administraciones públicas en relación con el vehículo de carretera y la explotación de la carretera privada con paso a nivel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

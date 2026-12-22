@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-hu-10011-2021-0039-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2021/HU-10011 -2021-0039-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0039-5",
+ "titulo": "Descarrilamiento de tren de mercancías tras cruce en diamante nº 73 en Murakeresztúr, Hungría",
+ "fecha_suceso": "2021-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Murakeresztúr",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cruce en diamante con desvíos nº 73"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Ferrocarriles Estatales Húngaros"
+ ],
+ "resumen": "El 17 de enero de 2021, un tren de mercancías descarriló tras salir del cruce en diamante con desvíos nº 73 en Murakeresztúr. La locomotora entró en la Vía I pero los vagones entraron en la Vía II; dos vagones delanteros descarrilaron y un contenedor cayó del vagón delantero. La causa directa fue una avería del cruce en diamante: faltaban alambres de bloqueo que aseguraban el pasador de la conexión entre la lengüeta de aguja y la biela de mando, lo que permitió que ambas lengüetas quedaran prensadas contra el carril de guarda. Los alambres fueron presumiblemente retirados unos 3 meses antes para acceder a una regulación del desvío y no se sustituyeron.",
+ "causa_directa": "Ausencia de alambres de bloqueo del pasador que asegura la conexión entre la lengüeta de aguja y la biela de mando en el cruce en diamante nº 73, lo que permitió que el pasador se deslizara y ambas lengüetas de aguja quedaran prensadas estrechamente contra el carril de guarda desde la dirección de llegada del tren.",
+ "causas_sistemicas": "Existían bastantes desvíos inadecuadamente mantenidos a lo largo de toda la red ferroviaria en el momento del accidente. La organización de mantenimiento de vía no era capaz de realizar un mantenimiento adecuado debido a la escasez de recursos. El personal de mantenimiento no conocía exactamente los requisitos relativos a los desvíos y/o no estaba suficientemente motivado para realizar inspecciones exhaustivas.",
+ "recomendaciones": [
+  "BA2021-0039-5-01: Considerar una evaluación de riesgos relativa a las condiciones de mantenimiento de los desvíos permanentemente en posición cerrada y, en función de los resultados, modificar las normas relacionadas según sea necesario. Destinatario: División de Autoridad Ferroviaria, Ministerio de Innovación y Tecnología. Responsable de la implantación: MÁV Ferrocarriles Estatales Húngaros."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El lugar del accidente fue alterado sin autorización de los investigadores: la instalación de seguridad fue liberada. Se mantuvieron soluciones temporales de bloqueo de pasador en varios desvíos incluso después de la instalación definitiva.",
+ "fecha": "2021-01-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3638317,
+ "lng": 16.8766647,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Murakeresztúr",
+ "estacion": "Murakeresztúr"
+}

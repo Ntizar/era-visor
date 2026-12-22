@@ -1,0 +1,50 @@
+{
+ "id": "it-10270",
+ "pais": "IT",
+ "erail_id": "IT-10270",
+ "md_es": "md-es/IT/2022/IT-10270 -Relazione finale_Prenestina_03-06-2022_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10270",
+ "titulo": "Descarrilamiento del tren FR9311 de Trenitalia en la estación de Roma Prenestina, línea AC/AV Roma-Nápoles",
+ "fecha_suceso": "2022-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Roma Prenestina",
+  "provincia": null,
+  "pk": "4+808",
+  "linea": "AC/AV Roma-Nápoles",
+  "texto": "Punto de cruce 3A, pk 4+808, tras atravesar la estación de Roma Prenestina; el tren se detuvo en el interior del túnel Serenissima"
+ },
+ "entidades": [
+  "Trenitalia",
+  "Rete Ferroviaria Italiana (RFI)",
+  "ANSFISA"
+ ],
+ "resumen": "El 3 de junio de 2022, aproximadamente a las 14:00, el tren FR9311 de Trenitalia (compuesto por el ETR500-006, con 219 viajeros a bordo) se descarriló tras atravesar la estación de Roma Prenestina, en correspondencia con el punto de cruce 3A (pk 4+808), deteniéndose en el interior del túnel Serenissima de la línea AC/AV Roma-Nápoles. El descarrilamiento fue causado por el pandeo de un tramo de la caja de derivación del ramal de la comunicación 3A-3B durante el tránsito del tren sobre el trazado correcto, lo que provocó una solicitación anómala transmitida a la vía contigua. El pandeo fue consecuencia de la falta de regulación térmica de los tramos de vía que preceden y siguen al punto de cruce, combinada con la no aplicación de las medidas previstas por la normativa de referencia para vías pendientes de regulación.",
+ "causa_directa": "Pandeo de un tramo de la caja de derivación del ramal de la comunicación 3A-3B durante el tránsito del tren FR9311 sobre el trazado correcto, causado por la falta de regulación térmica de los tramos de vía que preceden y siguen al punto de cruce 3A, en combinación con la falta de aplicación de las medidas previstas por la normativa RFI TC AR IT AR 01 008 C para la constitución y control de la riel larga soldada (LRS).",
+ "causas_sistemicas": "Aplicación no realizada o incompleta de los procedimientos operativos de RFI relativos a la LRS; ausencia de registro en el sistema SIM InRete2000 del tramo de LRS afectado (entre pk 4+256 y pk 4+967); falta de acciones correctivas pese a defectos recurrentes detectados en inspecciones previas; fallo de los mecanismos de control alimentados por retroalimentaciones diagnósticas; control no realizado sobre el correcto desarrollo de las operaciones.",
+ "recomendaciones": [
+  "Recomendación IT-10270-1: A ANSFISA, instar a los gestores de infraestructuras a analizar y estudiar las situaciones en las que la singularidad de la configuración de la red pueda hacer atípicas las dinámicas derivadas de tensiones térmicas, verificando la adecuación de las modalidades operativas para la constitución y control de la vía en riel soldado de longitud continua.",
+  "Recomendación IT-10270-2: A ANSFISA, instar a los gestores de infraestructuras a identificar secciones de la red con configuraciones singulares a efectos de tensiones térmicas y definir acciones preventivas específicas para garantizar condiciones seguras de funcionamiento.",
+  "Recomendación IT-10270-3: A ANSFISA, instar a los gestores de infraestructuras a activar actividades de formación para el personal interesado en los procedimientos de constitución y control de la vía en riel soldado de longitud continua, con especial referencia a inscripciones y acciones ante no conformidades.",
+  "Recomendación IT-10270-4: A ANSFISA, instar a los gestores de infraestructuras a activar controles y definir acciones tras la detección de no conformidades, previniendo eventos potencialmente peligrosos con plazos máximos de intervención y medidas de mitigación para la gestión del transitorio.",
+  "Recomendación IT-10270-5: A ANSFISA, replantear estas recomendaciones en los ámbitos internacionales correspondientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-03",
+ "titulo_erail": "Train derailment, 3/6/2022, Rome (Prenestina)",
+ "ubicacion_erail": "Rome (Prenestina)",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.8978602,
+ "lng": 12.5460519,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roma Prenestina",
+ "estacion": "Roma Prenestina"
+}

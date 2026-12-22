@@ -1,0 +1,49 @@
+{
+ "id": "uk-5966",
+ "pais": "GB",
+ "erail_id": "UK-5966",
+ "md_es": "md-es/UK/2019/R152019_191128_Ashton-under-Lyne_12032019.md",
+ "modelo": "qwen4-max",
+ "expediente": "15/2019",
+ "titulo": "Lesión de un pasajero al caer del andén a la vía en la parada de tranvía de Ashton-under-Lyne (Manchester Metrolink)",
+ "fecha_suceso": "2019-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ashton-under-Lyne",
+  "provincia": "Greater Manchester",
+  "pk": null,
+  "linea": "East Manchester line",
+  "texto": "Parada terminal de tranvía de Ashton-under-Lyne, andén «B» (el más meridional de los dos), sistema Manchester Metrolink; a 17,4 km de un punto de referencia del centro de Manchester"
+ },
+ "entidades": [
+  "Keolis Amey Metrolink (KAM)",
+  "Transport for Greater Manchester (TfGM)",
+  "North West Ambulance Service (NWAS)"
+ ],
+ "resumen": "Sobre las 22:55 del martes 12 de marzo de 2019, un pasajero con movilidad deteriorada se apoyó en un tranvía detenido en la parada de Ashton-under-Lyne, en el sistema Manchester Metrolink. El conductor no advirtió que el pasajero estaba junto al vehículo y alejó el tranvía de la parada; al pasar el tranvía y dejar de sostenerle, el pasajero cayó del andén a la vía. Permaneció en la vía hasta que fue visto por el conductor del siguiente tranvía que llegó a Ashton-under-Lyne, quien solicitó los servicios de emergencia. El pasajero sufrió lesiones faciales que requirieron tratamiento hospitalario.",
+ "causa_directa": "El pasajero se había apoyado en el tranvía mientras este partía y, al pasar el vehículo junto a él y dejar de sostenerle, cayó del andén a la vía. El conductor no había observado que el pasajero se encontraba en proximidad al tranvía antes de alejarlo de la parada.",
+ "causas_sistemicas": "KAM no había proporcionado instrucciones a sus conductores sobre el uso de los monitores de CCTV de visión lateral cuando un tranvía sale de una parada (posible factor subyacente, ligado al libro de reglas y al sistema de gestión de la competencia de los conductores). KAM tampoco había dado orientación a su personal sobre las acciones apropiadas ante un pasajero afectado o con movilidad deteriorada. Como observaciones adicionales: la gestión posterior al accidente del conductor no cumplió los procedimientos de KAM, se hallaron sistemas de CCTV defectuosos en dos tranvías implicados esa noche y no existía protocolo de comunicaciones entre NWAS y KAM.",
+ "recomendaciones": [
+  "KAM: completar las instrucciones a los conductores sobre el uso correcto de los monitores de CCTV de visión lateral al partir de las paradas, para que sigan escaneando la interfaz andén-tranvía cuando el tranvía comienza a moverse, e incorporarlas al libro de reglas, la formación y la evaluación de conductores.",
+  "KAM: revisar las condiciones de iluminación en las paradas de tranvía que puedan dificultar ver pasajeros próximos al vehículo, especialmente de noche, e implementar las conclusiones en colaboración con TfGM para mejorar la visibilidad en la interfaz andén-tranvía (iluminación del andén y/o CCTV de los tranvías). Aplicable a otros operadores de ferrocarril ligero del Reino Unido.",
+  "KAM: realizar una revisión basada en el riesgo de las acciones que deben adoptar los conductores ante un pasajero afectado, considerando el bienestar del personal y del pasajero, y convertir sus resultados en orientación incorporada a la formación y evaluación. Aplicable a otros operadores de ferrocarril ligero del Reino Unido.",
+  "North West Ambulance Service y KAM: desarrollar y acordar conjuntamente protocolos de comunicación para que cada organización conozca las intenciones y acciones de la otra al gestionar incidentes que afecten a las operaciones de Metrolink, y difundirlos a todos los niveles pertinentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Reino Unido) publicado en noviembre de 2019. Incluye dos puntos de aprendizaje: dificultad de ver personas en la interfaz andén-tranvía por CCTV durante la operación nocturna (a considerar en evaluación de riesgos y formación), y necesidad de que el personal de protección de ingresos y atención al cliente sepa reaccionar ante emergencias a bordo. Se citan recomendaciones previas de la RAIB tras el incidente de Radford Road, Nottingham (15/12/2017) y un incidente similar en Newton Heath and Moston.",
+ "fecha": "2019-03-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12-03-19, Ashton-under-Lyne (United Kingdom)",
+ "ubicacion_erail": "Ashton-under-Lyne",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4912163,
+ "lng": -2.0937021,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ashton-under-Lyne",
+ "estacion": "Ashton-under-Lyne"
+}

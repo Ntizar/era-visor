@@ -1,0 +1,41 @@
+{
+ "id": "cz-406",
+ "pais": "CZ",
+ "erail_id": "CZ-406",
+ "md_es": "md-es/CZ/2007/Investigation_report-27112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-038/2007/DI",
+ "titulo": "Descarrilamiento de una locomotora del tren de mercancías Mn 80 203 en la estación de Bystřice nad Olší",
+ "fecha_suceso": "2007-11-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bystřice nad Olší",
+  "provincia": null,
+  "pk": "305,520",
+  "linea": "Mosty u Jablunkova st. hr. – Bohumín",
+  "texto": "Desvío n.º 15 de la estación de Bystřice nad Olší, pk 305,520, vía de estación n.º 4"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "ČD, a. s."
+ ],
+ "resumen": "El 27 de noviembre de 2007, el tren de mercancías Mn 80 203 descarriló una locomotora (serie 742.126-6) al circular por el desvío n.º 15 de la estación de Bystřice nad Olší. La causa fue la rotura de la mordaza de cierre del mecanismo del desvío, que impidió el correcto aseguramiento de la lengüeta derecha doblada contra el apoyo. El descarrilamiento no produjo fallecidos ni heridos, con un coste total de 1 443 720 CZK.",
+ "causa_directa": "La circulación de un vehículo ferroviario por una ruta en la que la lengüeta derecha doblada del punto de aguja n.º 15 no hacía contacto con el apoyo y la posición no estaba asegurada con el gancho de bloqueo, debido a la rotura de la mordaza de cierre del desvío.",
+ "causas_sistemicas": "No detección de la ruptura de la integridad de la mordaza de cierre durante las inspecciones periódicas; manipulación forzada durante el ajuste del cierre con martillo y palanca que inició la rotura; ausencia de un procedimiento tecnológico del operador de infraestructura para la inspección del estado y funcionamiento del enganche de cambio en agujas de 1.ª generación con aparato de cambio manual con muelle.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): crear un sistema de inspección de las obras de la vía y los enganches de gancho, en particular de los desvíos de 1.ª generación con enganche accionado por aparato de cambio manual con muelle, que permita comprobar el estado real de la mandíbula de cierre y del gancho de enganche, incluida la detección de posibles daños en la integridad.",
+  "Al gestor de la vía (SŽDC): adoptar medidas para evitar la manipulación forzada del enganche de gancho durante su montaje y ajuste."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-11-27",
+ "titulo_erail": "Train derailment, 27/11/2007, Station Bystrice nad Olsi, points No. 15 (Czech Republic)",
+ "ubicacion_erail": "Station Bystrice nad Olsi, points No. 15",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

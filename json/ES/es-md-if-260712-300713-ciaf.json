@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-260712-300713-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_260712__300713_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0053/2012",
+ "titulo": "Conato de colisión entre trenes 4141 y 21232 en la estación de Atocha-Cercanías (Madrid)",
+ "fecha_suceso": "2012-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Atocha-Cercanías",
+  "provincia": "Madrid",
+  "pk": null,
+  "linea": "900 Madrid – Chamartín / Madrid – Atocha Cercanías",
+  "texto": "Estación de Atocha-Cercanías, tramo Madrid Atocha-Cercanías / Madrid Chamartín, señal S1/4C (PK 0+033) y travesía T10b"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 26 de julio de 2012 a las 14:15 h, en la estación de Atocha-Cercanías (Madrid), el tren de larga distancia 4141 fue autorizado indebidamente a rebasar la señal de salida S1/4C mediante boletín de autorización de rebase entregado por la agente de circulación sin que el itinerario estuviera correctamente establecido ni contaba con autorización del jefe de circulación. El tren 4141 rebasó la señal, talonó la travesía T10b y se encaminó por vía II donde se encontraba detenido el tren de cercanías 21232 ante la señal E2-2, produciéndose un conato de colisión con ambos trenes enfrentados a unos 50 metros.",
+ "causa_directa": "Fallo humano de la agente de circulación al entregar indebidamente el boletín de autorización de rebase de la señal de salida S1/4C al tren 4141, sin estar el itinerario correctamente establecido y sin autorización del jefe de circulación.",
+ "causas_sistemicas": "Deficiencias en las comunicaciones por radioteléfonos portátiles entre la agente de circulación y el jefe de circulación, con interferencias por solapamiento de conversaciones. Avería recurrente en la junta aislante del circuito de vía A6 que impedía la apertura de señales de salida hacia el lado Recoletos, obligando a expedir autorizaciones de rebase.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

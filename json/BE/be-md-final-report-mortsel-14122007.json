@@ -1,0 +1,42 @@
+{
+ "id": "be-md-final-report-mortsel-14122007",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/Final report Mortsel-14122007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión mortal de un viajero que abandonó un tren en movimiento tras accionar la apertura de emergencia de una puerta en la línea 27 entre Antwerpen-Berchem y Stadion",
+ "fecha_suceso": "2007-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Amberes-Berchem",
+  "provincia": "Amberes",
+  "pk": "42.800",
+  "linea": "L 27",
+  "texto": "Vía A de la línea 27, a corta distancia de la entrada de la estación de Amberes-Berchem, PK 42.800–42.900, entre las estaciones de Amberes-Berchem y Mortsel"
+ },
+ "entidades": [
+  "NMBS Holding"
+ ],
+ "resumen": "El 14 de diciembre de 2007, un viajero del tren E2640 (conexión IR Amberes-Central–Lovaina) accionó el dispositivo de apertura de emergencia de la puerta nº 4 de un conjunto motor Break cuando el tren ya había salido de la estación de Berchem circulando a unos 30 km/h. La puerta se abrió espontáneamente y la persona descendió del tren en movimiento, cayendo entre las vías de la línea 27. Entre uno y dos minutos después, fue atropelado mortalmente por el tren E2890 (conexión Lovaina–Amberes) que circulaba por la vía contigua. La investigación determinó que no hubo defectos técnicos ni incumplimiento reglamentario, pero sí que es muy sencillo accionar la apertura de emergencia en un tren en movimiento.",
+ "causa_directa": "Un viajero accionó el dispositivo de apertura de emergencia de una puerta exterior del tren E2640 en plena vía y descendió del tren en movimiento; posteriormente fue atropellado por el tren E2890 que circulaba por la vía adyacente.",
+ "causas_sistemicas": "En los conjuntos motores tipo Break, al accionar la apertura de emergencia la puerta no solo se desbloquea sino que se abre espontáneamente sin necesidad de acción adicional, a diferencia de lo prescrito por el ARGSI. El dispositivo de apertura de emergencia carece de señalización específica sobre sus condiciones de uso. No existe un sistema de alarma inmediato para alertar al maquinista cuando una puerta se abre con el tren en movimiento.",
+ "recomendaciones": [
+  "Distinguir claramente el accionamiento del dispositivo de apertura de emergencia del mecanismo normal de apertura de puertas, e indicar expresivamente en qué circunstancias puede utilizarse la apertura de emergencia.",
+  "Que el accionamiento del dispositivo de apertura de emergencia solo desbloquee la puerta, requiriendo una intervención adicional para abrirla; adaptar los conjuntos motores «Break» a esta disposición durante su modernización.",
+  "Alertar inmediatamente al personal del tren (acompañante y maquinista) sobre irregularidades relativas a la apertura o cierre de puertas mediante un sistema de alarma adecuado, como una señal acústica.",
+  "Que la apertura de emergencia de las puertas vaya acompañada de un frenado de emergencia y que solo puedan abrirse las puertas del lado del andén cuando el tren esté detenido."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

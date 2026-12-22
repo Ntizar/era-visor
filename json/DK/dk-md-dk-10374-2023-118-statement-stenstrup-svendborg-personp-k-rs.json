@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10374-2023-118-statement-stenstrup-svendborg-personp-k-rs",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10374 - 2023-118 Statement Stenstrup-Svendborg personpåkørsel (06-02-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-118",
+ "titulo": "Atropello de persona en paso a nivel 89 de Stenstrup Syd, línea Odense–Svendborg (Dinamarca)",
+ "fecha_suceso": "2023-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Stenstrup Syd",
+  "provincia": null,
+  "pk": "36,9",
+  "linea": "Odense–Svendborg (TIB 21)",
+  "texto": "Paso a nivel 89 sobre Assensvej, inmediatamente al norte del andén de Stenstrup Syd, vía única"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El tren regional RE 2837 con destino a Svendborg atropelló mortalmente a una persona en el paso a nivel 89 de Stenstrup Syd. La persona atropellada se había bajado erróneamente del tren anterior en Stenstrup Syd y, debido a la niebla y al desconocimiento de la zona, intentó atajar hacia el andén cruzando la vía junto al paso a nivel con las barreras ya bajadas. El sistema de paso a nivel funcionó correctamente según las comprobaciones posteriores.",
+ "causa_directa": "La persona atropellada rodeó la barrera bajada y se adentró en la vía férrea para atajar hacia el andén de Stenstrup Syd, donde no hay acceso público, a pesar de que el paso a nivel estaba activado.",
+ "causas_sistemicas": "Escasa visibilidad por niebla; conocimiento limitado de la zona por parte de la persona atropellada, quien se bajó erróneamente del tren en Stenstrup Syd en lugar de Stenstrup Station. Se han registrado cinco incidentes previos de seguridad en este paso a nivel desde 2017.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no esperar recomendaciones de seguridad preventivas relevantes.",
+ "fecha": "2023-02-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.1203924,
+ "lng": 10.5150801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stenstrup Syd",
+ "estacion": "Stenstrup Syd"
+}

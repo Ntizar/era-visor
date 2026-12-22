@@ -1,0 +1,40 @@
+{
+ "id": "hr-md-hr-6311-kona-no-izvje-e-kupljenovo-cp-za-web-objavu",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-6311 - Konačno izvješće Kupljenovo ŽCP za Web objavu.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "AIN/06-FR-01",
+ "titulo": "Colisión de vehículo particular contra tren de mercancías en el paso a nivel «Kupljenovo», Croacia",
+ "fecha_suceso": "2020-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de Zagreb",
+  "pk": "010+383",
+  "linea": "Varaždin-Zagreb Glavni kolodvor (línea R201)",
+  "texto": "Paso a nivel (ŽCP) «Kupljenovo», activamente asegurado con luz, sonido y semibarrera"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ Cargo"
+ ],
+ "resumen": "El 22 de junio de 2020 a las 18:50 h, un vehículo particular colisionó contra el lateral del tren de mercancías n.º 29713 que circulaba por la línea Varaždin-Zagreb en el paso a nivel «Kupljenovo». El conductor del vehículo no se detuvo ante la señal luminosa de tráfico que indicaba la aproximación de un tren, a pesar de disponer de distancia suficiente para frenar. Además, el dispositivo de seguridad del paso a nivel se activó de forma intempestiva debido a la oxidación de la parte móvil del riel, reduciendo el tiempo de prealarma disponible para el conductor.",
+ "causa_directa": "El conductor del vehículo particular no respetó la señal de tráfico que anunciaba la llegada de un tren y no se detuvo. Contribuyó también el encendido intempestivo del dispositivo de seguridad del paso a nivel, causado probablemente por la oxidación de la parte rodante del riel.",
+ "causas_sistemicas": "El dispositivo automático de seguridad del paso a nivel (tipo KŽCP-DK-EM con sistema MS2000) no dispone de un medio para informar al maquinista sobre el estado del aseguramiento del paso a nivel antes de su cruce. La oxidación en la parte rodante del riel, posiblemente asociada a la reducción de intensidad del tráfico, provocó el encendido intempestivo del dispositivo.",
+ "recomendaciones": [
+  "AIN/06 SR 03/2021 – Al Gestor de la Infraestructura: desarrollar procedimientos adicionales sobre la fiabilidad del funcionamiento de los dispositivos de seguridad de señales en pasos a nivel de tipo KŽCP-DK-EM fabricados por Končar KET (equipados con sistema de encendido-apagado MS2000), en tramos con intensidad de tráfico reducida donde es posible la aparición de oxidación en la parte rodante de la vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

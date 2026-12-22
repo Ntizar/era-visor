@@ -1,0 +1,44 @@
+{
+ "id": "de-md-de-10206-final-report-bf-r-sselsheim-train-derailment-230202",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2022/DE-10206 final report Bf Rüsselsheim train derailment 230202022.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2022-02/008-3323",
+ "titulo": "Descarrilamiento del tren S 35968 en la aguja W74 de la estación de Rüsselsheim por liberación prematura de itinerario",
+ "fecha_suceso": "2022-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rüsselsheim",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Rüsselsheim, vía 1/27, aguja W74"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 23 de febrero de 2022, hacia las 21:45 h, el tren regional S 35968 en trayecto Hanau Hbf–Wiesbaden Hbf descarriló en la estación de Rüsselsheim sobre la aguja W74 con los dos últimos bogies. El descarrilamiento fue provocado por la liberación prematura del itinerario y la maniobra inoportuna de la aguja por parte del jefe de maniobras (Fdl), en un contexto de obras y averías previas en el dispositivo de liberación de vía que obligaron a circular con orden especial. Cinco viajeros resultaron levemente heridos y los daños materiales ascendieron a aproximadamente 4,3 millones de euros.",
+ "causa_directa": "Liberación prematura del itinerario en combinación con la maniobra inoportuna de la aguja W74 por parte del jefe de maniobras (Fdl). Otro factor causal fue la avería previa del sistema de liberación de vía en la vía 27, que hizo necesaria la circulación con orden especial y anuló las funciones de protección técnica del enclavamiento.",
+ "causas_sistemicas": "Ausencia de traba de palanca en el palanca de mando de la aguja W74, lo que permitió la maniobra inoportuna del desvío pese a la indicación de ocupación. Dotación de personal insuficiente en el ámbito de la supervisión (BezL B), impidiendo el ejercicio adecuado del instrumento SOB para evaluar cargas de trabajo. Alta vulnerabilidad a averías de la instalación Stw electromecánica por mantenimiento insuficiente, reduciendo el nivel de prestaciones orientado a la seguridad previsto en el Reglamento (UE) 2018/762.",
+ "recomendaciones": [
+  "A la autoridad de seguridad: se recomienda equipar al menos las agujas de las vías principales de los enclavamientos electromecánicos con una traba de palanca de aguja, para reducir los riesgos derivados de actuaciones humanas erróneas citados en el Reglamento (UE) 2018/762, Anexo II, punto 4.6.1 b)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-02-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.991701,
+ "lng": 8.4138251,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rüsselsheim",
+ "estacion": "Rüsselsheim"
+}

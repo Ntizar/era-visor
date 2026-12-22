@@ -1,0 +1,41 @@
+{
+ "id": "es-5175",
+ "pais": "ES",
+ "erail_id": "ES-5175",
+ "md_es": "md-es/ES/2016/ES 18.07.2016 171017-160718-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0036/2016",
+ "titulo": "Conato de colisión en la estación de Boñar (León) por rebase del límite de maniobras durante prueba de motor",
+ "fecha_suceso": "2016-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Boñar",
+  "provincia": "León",
+  "pk": null,
+  "linea": "790 La Asunción Universidad-Aranguren (Red de Ancho Métrico)",
+  "texto": "Estación de Boñar, lado de La Losilla, vía 2 a vía 1. Maniobra rebasó señal E2 en P.K. 30+642; tren detenido en P.K. 31+063."
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 18 de julio de 2016, en la estación de Boñar (León), se produjo un conato de colisión entre la maniobra UT 2903 y el tren de cercanías 71490, ambos de Renfe Viajeros. El jefe de maquinistas de la maniobra, mientras realizaba una prueba de rendimiento del motor, superó la velocidad máxima permitida para maniobras (10 km/h) alcanzando 46 km/h, rebasó el límite de maniobras de la estación e invadió el cantón donde estaba establecido bloqueo telefónico para el tren 71490. La UT 2903 quedó inmovilizada en plena vía por avería en el sistema de freno de urgencia. El maquinista del tren 71490 detuvo el tren a unos 370 metros de distancia. No hubo daños materiales ni heridos.",
+ "causa_directa": "Fallo humano del jefe de maquinistas de la maniobra UT 2903 por falta de atención en la conducción, pendiente de los parámetros del motor en los relojes del pupitre, lo que produjo el rebase indebido del límite de maniobras de la estación de Boñar por aplicación tardía del freno, ocupando el cantón con bloqueo telefónico establecido para el tren 71490.",
+ "causas_sistemicas": "La emisora del tren 71490 no funcionaba adecuadamente. El jefe de circulación de Boñar autorizó la maniobra sabiendo que se establecería bloqueo telefónico en dicha banda y conociendo al menos parcialmente las condiciones indebidas de la misma.",
+ "recomendaciones": [
+  "36/16-1: En los cursos de formación y reciclaje a maquinistas, insistir en la necesidad de cumplir con las limitaciones de velocidad establecidas para la realización de maniobras en estaciones. Destinatario: AESF. Implementador: Renfe Operadora.",
+  "36/16-2: En los cursos de formación y reciclaje de jefes de circulación, insistir en la necesidad de conocer con precisión las maniobras a realizar por el material móvil a su cargo y no permitir aquellas que puedan provocar situaciones no seguras. Destinatario: AESF. Implementador: Adif."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-07-18",
+ "titulo_erail": "Spad, 18-07-16, Shunting yard at Boñar station (León) (Spain)",
+ "ubicacion_erail": "Shunting yard at Boñar station (León)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

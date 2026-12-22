@@ -1,0 +1,47 @@
+{
+ "id": "hu-10217",
+ "pais": "HU",
+ "erail_id": "HU-10217",
+ "md_es": "md-es/HU/2022/HU-10217 - 2022-0381-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0381-5",
+ "titulo": "Colisión tren-pasajeros con furgoneta en paso a nivel entre Mindszent y Hódmezővásárhelyi Népkert, Hungría",
+ "fecha_suceso": "2022-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Mindszent - Hódmezővásárhely Népkert",
+  "provincia": "Csongrád-Csanád",
+  "pk": null,
+  "linea": "Tiszatenyő-Szentes-Hódmezővásárhely",
+  "texto": "Paso a nivel protegido con semáforo de aviso nº AS187, sección ferroviaria 187"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 5 de abril de 2022 a las 6:50, el tren de pasajeros nº 32610, formado por un tren motor de la Serie 117, colisionó con una furgoneta en el paso a nivel nº AS187 entre las estaciones de Mindszent y Hódmezővásárhely Népkert. El conductor del vehículo de carretera ignoró la luz roja intermitente del semáforo de aviso. Como resultado, el tren descarriló y volcó de lado; 5 personas murieron en el vehículo de carretera y hubo varios heridos tanto en el vehículo como a bordo del tren. La evacuación de los ocupantes del tren tardó más de 20 minutos debido a deficiencias de diseño del vehículo.",
+ "causa_directa": "El conductor del vehículo de carretera entró en el paso a nivel a pesar de la luz roja intermitente del sistema de semáforo de aviso en funcionamiento.",
+ "causas_sistemicas": "El diseño del vehículo ferroviario no permite la rápida evacuación/rescate de los pasajeros en caso de accidente. La posición desfavorable del sol dificultó la visibilidad de las luces de aviso. Piezas sin fijar en el compartimento de pasajeros (tapas del suelo con bordes afilados) pudieron agravar las lesiones.",
+ "recomendaciones": [
+  "BA2022-0381-5-01: A la Delegación del Gobierno del condado de Csongrád-Csanád que revise la construcción del paso a nivel de la sección 187 en la línea Tiszatenyő-Szentes-Hódmezővásárhely y garantice la visibilidad de la vía férrea según la legislación.",
+  "BA2022-0381-5-02: A la División de Autoridad Ferroviaria del Ministerio de Tecnología e Industria que revise los certificados técnicos de los vehículos motor Serie 117 (Bzmot) y modifique los necesarios para garantizar que no haya piezas sin fijar en el compartimento de pasajeros que puedan causar lesiones en caso de descarrilamiento.",
+  "BA2022-0381-5-03: A la División de Autoridad Ferroviaria del Ministerio de Tecnología e Industria que revise las homologaciones técnicas de los vehículos motor Serie 117 (Bzmot) y sus remolques y modifique los necesarios para garantizar salidas de emergencia adecuadas (puertas y ventanas utilizables como salidas de emergencia) y accesorios necesarios."
+ ],
+ "fallecidos": 5,
+ "heridos_graves": 5,
+ "notas": null,
+ "fecha": "2022-04-05",
+ "titulo_erail": "Level crossing accident, 5/4/2022, Mindszent",
+ "ubicacion_erail": "Mindszent",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5240268,
+ "lng": 20.194005,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mindszent",
+ "estacion": "Mindszent"
+}

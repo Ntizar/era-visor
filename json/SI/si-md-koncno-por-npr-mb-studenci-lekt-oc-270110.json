@@ -1,0 +1,48 @@
+{
+ "id": "si-md-koncno-por-npr-mb-studenci-lekt-oc-270110",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2010/Koncno_por_NPr_Mb_Studenci_lekt-OC-270110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012317",
+ "titulo": "Colisión del tren de locomotora n.º 96366 con un vehículo de pasajeros en el paso a nivel de Ljubljanska ulica, Maribor Studenci",
+ "fecha_suceso": "2010-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Maribor Studenci",
+  "provincia": null,
+  "pk": "0+819",
+  "linea": "Ptujska cesta–Maribor Studenci (línea Maribor–Prevalje)",
+  "texto": "Paso a nivel NPr-0.9 en Ljubljanska ulica, pk 0+819, protegido con semibarreras; el paso no estaba protegido en el momento del accidente"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "Sekcija za vleko Maribor"
+ ],
+ "resumen": "El 27 de enero de 2010 a las 20:45, el tren de locomotora n.º 96366 pasó por la señal de entrada US-C en peligro en la estación de Maribor Studenci y colisionó con un vehículo de pasajeros (Peugeot 307) en el paso a nivel de Ljubljanska ulica, pk 0+819. El paso a nivel no estaba protegido en el momento del suceso; las barreras no estaban bajadas. Tras la colisión, la locomotora empujó el vehículo 49 m antes de detenerse. El conductor del vehículo sufrió heridas leves. La causa directa fue un fallo en el freno de aire de la locomotora que impidió su detención ante la señal en «Alto».",
+ "causa_directa": "Fallo en el freno de aire del tren de locomotora, lo que resultó en un rendimiento de frenado inadecuado, impidiendo al maquinista controlar la velocidad entre la señal previa PS-C y la señal de entrada US-C en Maribor Studenci, ni detenerse de forma segura y oportuna ante la señal en «Alto».",
+ "causas_sistemicas": "Marcado irregular de la señal de entrada US-C (distancia de 668 m frente a los 700 m prescritos); ausencia de señal 25 («Marcado de señal previa») en la señal previa PS-C, lo cual resulta engañoso para los maquinistas; falta de instrucciones para el dispositivo de husillos de cadena de las barreras del paso a nivel; tramo no incluido en el registro EV-41 de información de vía para los maquinistas de la Sección de Tracción de Maribor; fallo previo detectado en el sistema de frenos que no motivó la retirada de la locomotora de servicio; junta tórica rota del distribuidor Öerlikon LST1 sin registro de reemplazo; bajas temperaturas (-12 °C) que redujeron el coeficiente de fricción y afectaron el rendimiento de frenado.",
+ "recomendaciones": [
+  "Garantizar la trazabilidad en el mantenimiento regular o extraordinario de vehículos de tracción, especialmente sistemas de frenos, perfiles de rodadura y dispositivos de seguridad, sobre la base de normativas internas detalladas para tipos individuales de vehículos.",
+  "La Sección de Tracción de Maribor (Sekcija za vleko Maribor) debe modificar el registro EV-41 de información de vía con la sección 30-34, la curva entre Tezno–Maribor Studenci, una línea ferroviaria regional sin dispositivo AS en la señal de entrada US-C.",
+  "La señal previa PS-C de Maribor Studenci debe estar marcada con la señal 25 según lo prescrito: «Marcaje de señal previa» situada a una distancia que sea hasta un 5% más corta que la distancia de frenado.",
+  "Deben elaborarse instrucciones, incluyendo una descripción detallada del dispositivo y cómo operarlo, para los dispositivos (husillos de cadena) utilizados por los guardias en pasos a nivel protegidos con semibarreras o barreras, para el descenso o ascenso manual de dichas barreras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5541994,
+ "lng": 15.634815,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Maribor Studenci",
+ "estacion": "Maribor Studenci"
+}

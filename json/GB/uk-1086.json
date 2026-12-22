@@ -1,0 +1,41 @@
+{
+ "id": "uk-1086",
+ "pais": "GB",
+ "erail_id": "UK-1086",
+ "md_es": "md-es/UK/2011/120215_R022012_Torworth_08012011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2012",
+ "titulo": "Conductor de máquina estabilizadora atropellado por un tren en el paso a nivel de Torworth, ECML",
+ "fecha_suceso": "2011-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "143 millas 374 yardas",
+  "linea": "East Coast Main Line (ECML)",
+  "texto": "Paso a nivel de Torworth, aproximadamente 12 m al norte del paso a nivel, vía principal de bajada, antes del inicio de los bucles de Ranskill"
+ },
+ "entidades": [
+  "Network Rail",
+  "ameyCOLAS",
+  "East Coast"
+ ],
+ "resumen": "El 8 de enero de 2011, aproximadamente a las 23:55 horas, el conductor de una máquina estabilizadora que caminaba hacia la misma en un emplazamiento de trabajos en la ECML fue golpeado por el tren de pasajeros 1D53 (London Kings Cross–Leeds) que circulaba a 100 mph. El conductor accedió al ferrocarril en contravención de las normas y asumió erróneamente que la vía estaba cerrada al tráfico normal. Sufrió lesiones leves pero estuvo incapacitado para trabajar durante 18 semanas. La investigación determinó que el conductor no disponía de la información necesaria para acceder de forma segura a su máquina.",
+ "causa_directa": "El conductor de la máquina estabilizadora accedió al ferrocarril en contravención de las normas y de su formación, y caminó por la vía principal de bajada asumiendo erróneamente que la línea estaba cerrada al tráfico normal, siendo alcanzado por el tren 1D53.",
+ "causas_sistemicas": "Las prácticas de la industria permitían que los conductores caminaran hacia los trenes en los emplazamientos de trabajos sin haber recibido previamente instrucciones de seguridad. Existían deficiencias en los arreglos organizativos para proporcionar información de seguridad al personal antes de acceder a los emplazamientos de trabajo.",
+ "recomendaciones": [
+  "Que Network Rail y sus contratistas revisen los procedimientos para proporcionar instrucciones de seguridad a las tripulaciones de tren al acceder a los emplazamientos de trabajos, incluyendo la validación de arreglos con proveedores de transporte, la preparación de material informativo, la consideración explícita de riesgos de acceso en la planificación de ingeniería, y la aclaración de reglas sobre caminar hacia trenes y máquinas sobre vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-01-08",
+ "titulo_erail": "Accident to persons caused by RS in motion, 08/01/2011, Torworth, Nottinghamshire (United Kingdom)",
+ "ubicacion_erail": "Torworth, Nottinghamshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

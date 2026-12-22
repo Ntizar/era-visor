@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-25-06-12",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2012/Untersuchungsbericht_25-06-12.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2012-06/168-3323",
+ "titulo": "Incendio de vehículo en tren regional RB 11958 entre Eilendorf y Aachen-Rothe Erde (Alemania)",
+ "fecha_suceso": "2012-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Eilendorf Hp",
+  "provincia": null,
+  "pk": "66,0",
+  "linea": null,
+  "texto": "Entre el punto de parada (Hp) Eilendorf y la estación Aachen-Rothe Erde, vía 2600, PK 66,0"
+ },
+ "entidades": [
+  "DB Regio NRW GmbH",
+  "DB Regio AG",
+  "Bombardier Transportation"
+ ],
+ "resumen": "El 25 de junio de 2012, durante la circulación del tren regional RB 11958 entre Stolberg(Rheinl.) Hbf y Aachen-Rothe Erde, se produjo un incendio en uno de los dos trenes de tracción térmica (VT 643) acoplados en doble tracción. El incendio obligó a detener el tren mediante frenado de emergencia entre el Hp Eilendorf y la estación Aachen-Rothe Erde. El VT 643 225-5 remolcado se quemó casi por completo, con daños materiales de aproximadamente 2.092.000 €. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Fallos de aislamiento en ambos trenes de tracción térmica: uno en el circuito positivo de alta corriente y otro en el circuito negativo. Al acoplar los vehículos, los fallos opuestos generaron una alta corriente de fuga que provocó sobrecarga de componentes y cables no dimensionados para ello, generando calor suficiente para iniciar el incendio.",
+ "causas_sistemicas": "No se identificó un error sistémico como causa del incendio. La concatenación de circunstancias extremadamente desfavorables —un fallo de aislamiento oculto o progresivo no detectado por la supervisión preventiva técnicamente asistida— junto con la operación en doble tracción de vehículos con fallos de aislamiento opuestos, fue el factor determinante.",
+ "recomendaciones": [
+  "M-1: Publicación inmediata de instrucciones para el centro de control y los conductores de las unidades de tracción sobre valores de aislamiento y medidas a adoptar (destinatario: DB Regio AG / operador). Emitida el 15.05.2013, válida desde 24.05.2013.",
+  "Los vehículos deben ser probados por el conductor en busca de errores de aislamiento dentro del servicio de cierre diario, documentando el resultado en el libro de entrega; informar al centro de control ante desviaciones (destinatario: conductores de unidades de tracción).",
+  "En caso de error de aislamiento documentado en el área positiva, el conductor debe rechazar una tracción múltiple anunciada (destinatario: conductores de unidades de tracción).",
+  "Los vehículos con errores de aislamiento detectados deben ser conducidos por el centro de control lo antes posible, máximo hasta la reparación planificada (destinatario: centro de control).",
+  "Los vehículos con errores de aislamiento no deben autorizarse para servicio de pasajeros tras inspección vinculada al mantenimiento; el fallo debe subsanarse en plazo establecido (destinatario: centro de control / mantenimiento).",
+  "M-3: Registrar y evaluar los vehículos afectados por errores de aislamiento y sus causas en la documentación de mantenimiento; verificar áreas con fallos frecuentes en todos los vehículos y optimizarlas constructivamente si es posible (destinatario: operador / empresa ferroviaria)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-20110603",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/20110603.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 610-2012-6",
+ "titulo": "Descarrilamiento de un tren Lint en Hørdum (Dinamarca) por desprendimiento del engranaje de cambio de sentido",
+ "fecha_suceso": "2011-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hørdum",
+  "provincia": null,
+  "pk": "52.087",
+  "linea": "Thisted–Struer",
+  "texto": "A menos de 2 km de la estación de Hørdum, tras el paso a nivel 160, pk 52.087 (cola del tren), sentido Thisted–Struer"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El 3 de junio de 2011, el tren 5568 (Lint 41 n.º 1015 de Arriva) que cubría la ruta Thisted–Struer descarriló a las 23:10 cerca de la estación de Hørdum. El engranaje de cambio de sentido de marcha (AVG) del bogie trasero se había aflojado y desprendido, golpeando el balasto entre los raíles durante unos 180 metros. Al pasar por el paso a nivel 160, el AVG arrancó fragmentos de hormigón que se introdujeron entre el raíl y la rueda, provocando el descarrilamiento de ambos ejes del bogie trasero. El tren recorrió unos 125 metros más antes de detenerse. No hubo heridos.",
+ "causa_directa": "El AVG se soltó del propio engranaje debido a que, en relación con la reparación, no se apretó de acuerdo con las normas de mantenimiento (falta de reapriete con el par de apriete correcto). El AVG desprendido golpeó las baldosas del paso a nivel 160 y los fragmentos de hormigón descarrilaron el bogie trasero.",
+ "causas_sistemicas": "Deficiencias en el proceso de control de calidad del subcontratista (UL) en el montaje del engranaje: tornillos sin apretar al par correcto pese a la introducción del uso de Loctite. Falta de verificación adecuada en la recepción de componentes reparados por parte de Arriva.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.8504984,
+ "lng": 8.4902463,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hørdum",
+ "estacion": "Hørdum"
+}

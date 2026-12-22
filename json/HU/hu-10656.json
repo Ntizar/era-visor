@@ -1,0 +1,47 @@
+{
+ "id": "hu-10656",
+ "pais": "HU",
+ "erail_id": "HU-10656",
+ "md_es": "md-es/HU/2025/hu-10656 - 2025-0073-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2025-0073-5",
+ "titulo": "Descarrilamiento de vagones de tren de mercancías en desvío n.º 411 de la estación Szeged-Rendező (Hungría)",
+ "fecha_suceso": "2025-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szeged-Rendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 411, salida de la vía I de la estación Szeged-Rendező"
+ },
+ "entidades": [
+  "MÁV Pályaműködtetési Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 25 de enero de 2025 a las 13:42, los vagones 13.º y 14.º del tren de mercancías n.º 40762-1 descarrilaron en el desvío n.º 411 al salir de la vía I de la estación Szeged-Rendező. El desvío fue conmutado mientras el tren circulaba, tras haber liberado prematuramente el itinerario de vía bloqueado el operador de desvíos y el encargado de circulación. Esto fue posibilitado por una avería del aparato de enclavamiento Siemens-Halske que no impidió la liberación anticipada del itinerario. Los vehículos descarrilados bloquearon las líneas ferroviarias n.º 140 y n.º 136 durante más de 3 días y la línea n.º 135 durante 4 días.",
+ "causa_directa": "El desvío n.º 411 fue conmutado mientras el tren circulaba, después de que el operador de desvíos y el encargado de circulación liberaran el itinerario de vía bloqueado mientras el tren aún circulaba. Una avería del aparato de enclavamiento permitió la liberación prematura del itinerario sin impedir la conmutación del desvío bajo el tren en marcha.",
+ "causas_sistemicas": "No existe un procedimiento elaborado para el caso de que la revisión principal del aparato de enclavamiento no se realice en plazo; el gestor de la red no garantizó la consonancia entre las tareas de revisión y la capacidad de inspección disponible; la aceptabilidad del riesgo de los aparatos de enclavamiento SH se basa en una determinación realizada hace 67 años (1958); la revisión principal prevista para 2023 no se realizó y la avería no se detectó previamente ni se corrigió.",
+ "recomendaciones": [
+  "BA2025-0073-5-01: Que la instrucción n.º TB.1 establezca las medidas y/o restricciones necesarias para el caso de que la revisión principal del aparato de enclavamiento no se realice en plazo. Destinatario: ÉKM Autoridad de Tráfico Ferroviario. Responsable de implantación: empresas ferroviarias que aplican la instrucción n.º TB.1.",
+  "BA2025-0073-5-02: Revisión y modificación de los aparatos de enclavamiento del sistema Siemens-Halske (y de los basados en él) y/o de su sistema de mantenimiento, para que la rotura del contacto del bloque liberador no pueda dar lugar a la desaparición de la protección mecánica que impide la liberación anticipada de la vía. Destinatario: ÉKM Autoridad de Tráfico Ferroviario. Responsable de implantación: empresas ferroviarias que mantienen en explotación aparatos de enclavamiento del sistema Siemens-Halske.",
+  "BA2025-0073-5-03: Revisión y análisis de los riesgos de los aparatos de enclavamiento del sistema Siemens-Halske (y de los basados en él), y adopción de las medidas necesarias de reducción del riesgo. Destinatario: ÉKM Autoridad de Tráfico Ferroviario. Responsable de implantación: empresas ferroviarias que mantienen en explotación aparatos de enclavamiento del sistema Siemens-Halske."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-01-25",
+ "titulo_erail": "Train derailment",
+ "ubicacion_erail": "Szeged",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2394352,
+ "lng": 20.1431162,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szeged",
+ "estacion": "Szeged"
+}

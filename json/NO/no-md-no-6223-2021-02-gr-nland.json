@@ -1,0 +1,47 @@
+{
+ "id": "no-md-no-6223-2021-02-gr-nland",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2020/NO-6223 - 2021-02 Grønland.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021/02",
+ "titulo": "Señalización defectuosa por fallo de relé de seguridad en la estación de metro de Grønland (Oslo)",
+ "fecha_suceso": "2020-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Grønland",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de metro de Grønland, Oslo. Señal principal T155."
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Statens havarikommisjon",
+  "Hitachi Rail STS"
+ ],
+ "resumen": "El 2 de marzo de 2020 a las 13:38 se produjo una avería de señalización en la estación de metro de Grønland. El relé de seguridad 155LO quedó bloqueado incorrectamente en posición activada, lo que provocó que la señal principal T155 quedara apagada mientras el ATP y el mando a distancia mostraban información errónea indicando vía libre. El suceso no tuvo consecuencias directas, pero un fallo similar podría haber provocado colisión trasera entre trenes a hasta 70 km/h.",
+ "causa_directa": "El relé PN-150BL (155LO) falló al estar sometido con el tiempo a una carga superior a la para la que fue diseñado, quedando bloqueado en posición activada e indicando falsamente vía libre a los demás sistemas.",
+ "causas_sistemicas": "En 2005, al sustituir todos los relés LO, Sporveien T-banen AS no comprobó que los nuevos relés soportaran la carga real. El régimen de mantenimiento del relé fue deficiente y no apto para detectar daños. No había correspondencia entre la señal principal, el ATP y la información al jefe de tráfico. Las barreras operativas ante señal apagada presentaron deficiencias, con dos trenes pasando señales apagadas antes de la detección.",
+ "recomendaciones": [
+  "Recomendación 2021/02T: A la Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) que haga seguimiento para que Sporveien T-banen AS cuente con un proceso que garantice que todos los componentes de la instalación de señalización soporten la carga a la que están sometidos.",
+  "Recomendación 2021/03T: A la Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) que solicite a Sporveien T-banen AS que garantice que el ATP y la información al jefe de tráfico reflejen la imagen de señal de las señales principales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-03-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9128099,
+ "lng": 10.7601473,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Grønland",
+ "estacion": "Grønland"
+}

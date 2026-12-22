@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-16-02-2018-zz-ostrava-t-ebovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 16.02.2018 ZZ Ostrava-TÅ™ebovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-569/2018/DI",
+ "titulo": "Colisión del tren regional de pasajeros Os 3420 con un automóvil en el paso a nivel P7724 en Ostrava-Třebovice",
+ "fecha_suceso": "2018-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ostrava-Třebovice",
+  "provincia": null,
+  "pk": "263,911",
+  "linea": "Ostrava-Svinov – Opava východ",
+  "texto": "Vía de estación en el extremo de Svinov, continuación de la vía de línea en dirección a Ostrava-Svinov, paso a nivel P7724"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 16 de febrero de 2018, el tren regional de pasajeros Os 3420 colisionó con un automóvil en el paso a nivel P7724 de la estación de Ostrava-Třebovice. La conductora del automóvil entró en el paso a nivel sin comportarse con especial precaución y sin comprobar si podía cruzarlo con seguridad, mientras el tren se aproximaba. El frente del tren impactó en el lado izquierdo del vehículo, arrastrándolo 210 m hasta la parada final. Se registró 1 fallecido y 1 herido, con daños totales de 1 643 200 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P7724 en el momento en que se aproximaba a él el tren Os 3420.",
+ "causas_sistemicas": "Conducta de la conductora del automóvil ante el paso a nivel, donde no se comportó con especial precaución y no comprobó si podía cruzar el paso a nivel con seguridad. Además, se detectó que la caja de luz del semáforo A1 había sido forzosamente girada por un tercero desconocido, lo que redujo la visibilidad de la señal luminosa para los usuarios de la carretera.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida propia encaminada a garantizar la ejecución de todas las recomendaciones de seguridad emitidas anteriormente por la Inspección Ferroviaria destinadas a elevar el nivel de seguridad o prevenir sucesos en pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe equipamiento de seguridad de paso a nivel con señales luminosas complementado con barreras.",
+  "A la Autoridad Ferroviaria: adoptar una medida que garantice la dotación del paso a nivel P7724, actualmente protegido con equipamiento luminoso, de barreras que reduzcan la probabilidad de que un conductor entre en el paso a nivel al no reaccionar a la señalización luminosa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-02-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8422238,
+ "lng": 18.1956843,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ostrava-Třebovice",
+ "estacion": "Ostrava-Třebovice"
+}

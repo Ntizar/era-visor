@@ -1,0 +1,47 @@
+{
+ "id": "be-md-final-report-chapelle-dieu-03032008",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/Final report Chapelle Dieu-03032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello de un peatón por un tren en el paso a nivel n.º 2 cerca del PANG de Chapelle-Dieu (línea 144)",
+ "fecha_suceso": "2008-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Chapelle Dieu",
+  "provincia": "Namur",
+  "pk": "1270",
+  "linea": "144 Gembloux – Jemeppe-sur-Sambre",
+  "texto": "Paso a nivel n.º 2, aguas arriba del PANG de Chapelle Dieu, vía A, dirección Jemeppe-sur-Sambre"
+ },
+ "entidades": [
+  "Infrabel",
+  "SNCB-HOLDING"
+ ],
+ "resumen": "El 3 de marzo de 2008 a las 17:03, el tren E8691 (automotor AM 722) que circulaba por la vía A de la línea 144 en dirección a Jemeppe-sur-Sambre atropelló a un peatón que cruzaba el paso a nivel n.º 2 en el PK 1270, cerca del PANG de Chapelle-Dieu. La víctima fue proyectada sobre la vía B y resultó gravemente herida. La señalización luminosa del paso a nivel no funcionaba correctamente porque las zonas de aviso a distancia habían sido canceladas prematuramente por un técnico sin seguir los procedimientos establecidos.",
+ "causa_directa": "La cancelación prematura de las zonas de aviso a distancia del paso a nivel n.º 2, realizada el 3 de marzo de 2008 sin inscribirse en el S427 correspondiente y sin aplicar las medidas previas de seguridad (banderas y petardos en la vía).",
+ "causas_sistemicas": "La intervención se realizó sin conocimiento de la jerarquía directa, sin instrucción formalizada ni procedimiento de control o aprobación de la ejecución. La distribución del ILT fue muy tardía. No existía ningún vínculo funcional entre las obras del 3 de marzo y las del 4 de marzo, por lo que no se elaboró un ILT que cubriera el conjunto de las obras.",
+ "recomendaciones": [
+  "Al gestor de infraestructura: que los procedimientos existentes se apliquen de manera rigurosa a fin de garantizar la seguridad durante las obras.",
+  "Al gestor de infraestructura: que toda intervención en las instalaciones de seguridad se realice de acuerdo con los principios elementales establecidos que forman la base de la seguridad para este tipo de intervenciones.",
+  "Al gestor de infraestructura: que el uso de sistemas materializados para la supresión temporal de las zonas de aviso se generalice en toda la red."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5578501,
+ "lng": 4.6986,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chapelle-Dieu",
+ "estacion": "Chapelle-Dieu"
+}

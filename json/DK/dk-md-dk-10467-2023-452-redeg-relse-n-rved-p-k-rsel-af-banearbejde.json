@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-dk-10467-2023-452-redeg-relse-n-rved-p-k-rsel-af-banearbejde",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10467 - 2023-452 Redegørelse Nærved-påkørsel af banearbejdere (d. 06-09-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-452",
+ "titulo": "Atropello casi de trabajadores ferroviarios por el tren 49094 en Vigerslev, Dinamarca",
+ "fecha_suceso": "2023-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vigerslev",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las vías 21 y 22 de la estación de Vigerslev, tramo curvo bajo puente (Gammel Køge Landevej)"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DB Cargo Scandinavia A/S",
+  "Aarsleff Rail"
+ ],
+ "resumen": "En la noche del 5 al 6 de septiembre de 2023, un equipo de trabajo de Aarsleff Rail realizaba la instalación de cajas de transformador para calefacción de agujas entre las vías 21 y 22 en Vigerslev. Se había solicitado un bloqueo de vía en la vía 22, pero también era necesario bloquear la vía 21, lo que se hizo mediante un bloqueo temporal no planificado. El jefe de estación levantó el bloqueo con muy poca antelación para permitir el paso del tren 49094, sin que el jefe de cuadrilla se asegurara de que los trabajadores estuvieran fuera de la zona de seguridad. El tren frenó de emergencia y pitó; los tres trabajadores en vía lograron apartarse antes de que el tren pasara sobre los cables tendidos.",
+ "causa_directa": "Los tres trabajadores en vía estaban trabajando cuando el tren llegó circulando porque el jefe de equipo SR levantó la ocupación de vía sin asegurarse de que el trabajo estuviera terminado ni de que los trabajadores estuvieran fuera de la distancia de seguridad y hubieran sido instruidos.",
+ "causas_sistemicas": "Planificación deficiente del trabajo: el Plan de Seguridad Ferroviaria no incluía la necesidad de bloqueo de vía en la vía 21 para la tarea específica. Uso de bloqueos temporales no planificados como sustituto de una planificación adecuada. Las normas vigentes no reflejaban las limitaciones comunicadas en SR-information EKSTRA de 2011. Falta de supervisión de Banedanmark en la aprobación del plan de seguridad. Turno doble extenso del jefe de estación (12h40min) pudo afectar al rendimiento.",
+ "recomendaciones": [
+  "DK-2024 R 5: La Dirección de Transporte (Trafikstyrelsen) debe asegurar que Banedanmark introduzca medidas que garanticen que las normas sobre interrupciones breves de vía contengan los factores limitantes comunicados en SR-information EKSTRA núm. 4 de diciembre de 2011, evitando que su uso conlleve peor planificación y garantizando la conciencia del personal sobre la importancia de operar conforme al sistema de gestión de seguridad.",
+  "DK-2024 R 6: La Dirección de Transporte (Trafikstyrelsen) debe asegurar que Banedanmark revise las normas y directrices para los planes de seguridad ferroviaria, incluida la verificación de dichos planes, de modo que funcionen como barreras eficaces frente a los peligros relevantes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-09-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

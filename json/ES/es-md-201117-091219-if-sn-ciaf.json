@@ -1,0 +1,42 @@
+{
+ "id": "es-md-201117-091219-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2019/201117-091219-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0063/2019",
+ "titulo": "Rebase indebido de señal de entrada E1 en indicación de parada por tren 25045 en la estación de Cornellá (Barcelona)",
+ "fecha_suceso": "2019-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Cornellá",
+  "provincia": "Barcelona",
+  "pk": "92+898",
+  "linea": "240 Sant Vicenç de Calders – L'Hospitalet de Llobregat",
+  "texto": "PK 92+898, señal de entrada E1, sentido L'Hospitalet de Llobregat a Cornellá"
+ },
+ "entidades": [
+  "RENFE Viajeros",
+  "ADIF"
+ ],
+ "resumen": "El 9 de diciembre de 2019 a las 16:35 h, el tren 25045 rebasó indebidamente la señal de entrada E1 de la estación de Cornellá en indicación de parada, con riesgo de colisión por alcance con el tren 95951 precedente que se encontraba detenido ante dicha señal. El maquinista del 25045 no mantuvo la marcha a la vista tras rebasar la señal avanzada E'1 y confundió la información recibida por la baliza previa de la señal E1 —destinada al tren precedente— como propia. Tras la activación del frenado de emergencia ASFA, rearmó el equipo sin reconocer el rebase y continuó la marcha hasta quedar estacionado en vía 2.",
+ "causa_directa": "Error del maquinista del tren 25045 en la correcta aplicación de las órdenes de las señales, dando lugar al rebase indebido de la señal de entrada E1 en indicación de parada.",
+ "causas_sistemicas": "El maquinista no mantuvo la marcha a la vista hasta la señal siguiente E1, actuando como si la indicación del ASFA de la baliza previa fuese equivalente a la indicación de la propia señal E1. No respetó la limitación de velocidad máxima de 40 km/h impuesta por la señal permisiva E'1. La información recibida en cabina por la baliza previa correspondía a la orden para el tren precedente (95951), lo que confundió al maquinista del 25045. Condiciones de visibilidad reducidas en el tramo previo a la señal E1 (túnel de 300 m, curva y talud) pudieron agravar la confusión.",
+ "recomendaciones": [
+  "Incidir entre el personal de conducción en la importancia de actuar reglamentariamente cuando la percepción de las señales pueda interpretarse como informaciones discordantes con el sistema ASFA, así como el correcto modo de proceder tras la activación del frenado de emergencia ASFA tras pasar por una señal que indique o pueda indicar parada. Destinatario: RENFE Viajeros (implementador final). AESF.",
+  "En los cursos de formación o reciclaje del personal de conducción, insistir en la importancia de adecuar la marcha a la vista hasta la señal siguiente independientemente de la indicación recibida por su baliza previa. Considerar prácticas en simuladores o situaciones reales simuladas con pruebas de evaluación. Destinatario: RENFE Viajeros (implementador final). AESF.",
+  "Estudiar la posibilidad de revisar el procedimiento de actuación frente a las señales FF7B (permisivas) cuando ordenan parada. Destinatario: AESF."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "ADIF transformó las señales avanzadas E'1 y E'3 de Cornellá de aspecto FF7B (permisivas) a FF7A (absolutas) el 04.08.2020, como resultado de la investigación del incidente 13/2018 con circunstancias similares. RENFE Viajeros aplicó medidas formativas y de seguimiento al maquinista implicado conforme a la Circular Operativa COP nº 1.",
+ "fecha": "2019-12-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

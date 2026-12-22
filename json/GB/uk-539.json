@@ -1,0 +1,46 @@
+{
+ "id": "uk-539",
+ "pais": "GB",
+ "erail_id": "UK-539",
+ "md_es": "md-es/UK/2007/080327_R072008_Kemble_15012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2008",
+ "titulo": "Descarrilamiento de un tren de pasajeros cerca de Kemble, Reino Unido, 15 de enero de 2007",
+ "fecha_suceso": "2007-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kemble",
+  "provincia": null,
+  "pk": "90 millas 28,5 cadenas",
+  "linea": "Swindon – Cheltenham Spa",
+  "texto": "Vía única al sur del túnel de Kemble, en una zanja con laderas pronunciadas y curva a la derecha, en pendiente ascendente de 1 en 300"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western"
+ ],
+ "resumen": "El 15 de enero de 2007 a las 22:14 h, el tren de pasajeros 2G93 (Swindon–Cheltenham Spa), operado por First Great Western con una unidad diésel de dos coches Class 158, circulaba a 51 mph cuando chocó contra bloques de hormigón caídos desde un muro colapsado tras un deslizamiento del desmonte al sur del túnel de Kemble. El bogie delantero descarriló y el tren se detuvo en la boca del túnel. No hubo heridos; la evacuación se completó a las 23:40 h y la línea permaneció cerrada hasta el 18 de enero.",
+ "causa_directa": "El impacto del vehículo delantero del tren 2G93 contra un gran número de bloques de hormigón que habían caído sobre la vía desde un muro colapsado adyacente al zanja de drenaje derecha, provocado por el fallo del desmonte.",
+ "causas_sistemicas": "Precipitaciones superiores a la media durante diciembre de 2006 y enero de 2007; deficiente drenaje de la pendiente del desmonte por ausencia de cuneta de cresta funcional; reclasificación del desmonte como «marginal» en 2004 desde «deficiente», lo que incrementó el intervalo de inspección de anual a cada 5 años; agujeros de drenaje del muro obstruidos que permitieron acumulación de presión hidráulica; clasificación del muro como «muro de contención» que impidió una evaluación correcta de su estado frente a la carga.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Identificar mediante el proceso de examen cualquier otro muro de la red con construcción similar al muro de bloques de Kemble que sea también un muro exento de apoyo situado frente a una pendiente natural. Considerar la estabilidad de dichos muros frente a cualquier carga probable, teniendo en cuenta la obstrucción de aliviaderos y otros problemas de drenaje. Iniciar las acciones correctivas que correspondan.",
+  "Recomendación 2 (destinatario: Network Rail): Realizar una revisión de la clasificación de los muros de su infraestructura para que el propósito de cada muro se identifique correctamente en los registros y se notifique a los inspectores de estructuras. Informar a los inspectores sobre cualquier cambio en la clasificación de las estructuras que deban examinar."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Este informe es parte de dos investigaciones paralelas emprendidas por la RAIB sobre descarrilamientos derivados de fallos de desmontes. Un informe posterior desarrollará las cuestiones relativas a las obras de tierra y la gestión general de obras de tierra en toda Network Rail.",
+ "fecha": "2007-01-15",
+ "titulo_erail": "Trains collision with an obstacle, 15/01/2007, South of Kemble tunnel (United Kingdom)",
+ "ubicacion_erail": "South of Kemble tunnel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6767954,
+ "lng": -2.0230749,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kemble",
+ "estacion": "Kemble"
+}

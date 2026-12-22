@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-25-01-2012-resume-remersdael-2012",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 25.01.2012 resume_Remersdael_2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de mercancías ocurrido en Remersdael el 25 de enero de 2012",
+ "fecha_suceso": "2012-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Remersdael",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 24 de Montzen",
+  "texto": "Vía B, a la salida del túnel de la Galoppe, aproximadamente 1,5 km aguas arriba del punto donde se detuvo el tren, en una curva leve"
+ },
+ "entidades": [
+  "SNCB Logistics"
+ ],
+ "resumen": "El 25 de enero de 2012, el tren de mercancías E 47544 de SNCB Logistics, compuesto por una locomotora eléctrica y 28 vagones con destino a Visé, circulaba por la vía B de la línea 24 de Montzen cuando descarriló el tercer vagón a la altura de Remersdael. El eje trasero del vagón descarriló hacia el interior de la curva, con riesgo de obstrucción de la vía A. La investigación técnica sobre los vagones no reveló elementos causantes del descarrilamiento, y las instalaciones de señalización funcionaron correctamente. Se constataron numerosas deformaciones longitudinales en la vía en la zona aguas arriba del lugar del descarrilamiento.",
+ "causa_directa": "Pérdida de contacto entre raíles y ruedas debido al levantamiento de las ruedas traseras del vagón 3, posible por las deformaciones longitudinales en forma de «olas» en la vía, combinado con nivelamiento transversal negativo en la curva, peso limitado del vagón, altura mínima del rodete (26 mm), tipo de suspensión de ejes simples y velocidad de 80 km/h. El fenómeno identificado es el «cyclic top».",
+ "causas_sistemicas": "La degradación rápida de la geometría de la vía fue constatada e informada durante varias inspecciones de rutina consecutivas, pero las deformaciones no fueron medidas ni verificadas con danzómetro. Los riesgos asociados al fenómeno de cyclic top no estaban identificados dentro del gestor de infraestructura. Las anomalías detectadas (nivel de calidad 2) no alcanzaban el umbral de intervención (nivel de calidad 3), por lo que no se programaron correcciones urgentes.",
+ "recomendaciones": [
+  "Gestor de infraestructura: mejor seguimiento de los análisis de los registros de la geometría de la vía",
+  "Gestor de infraestructura: seguimiento y trazabilidad con respecto a las acciones correctivas decididas tras las anomalías (2017)",
+  "Gestor de infraestructura: identificación de las zonas inestables y mejora de su seguimiento (2016-2017)",
+  "Gestor de infraestructura: examen del comportamiento de defectos singulares y presencia o ausencia de cyclic top (2016)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

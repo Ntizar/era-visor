@@ -1,0 +1,38 @@
+{
+ "id": "de-md-12-09-2015",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/12.09.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-09/007-3323",
+ "titulo": "Colisión entre tren DPN 29503 y turismo en paso a nivel de Monzingen, línea Bingen (Rh.) – Saarbrücken",
+ "fecha_suceso": "2015-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kirn Bad Sobernheim",
+  "provincia": null,
+  "pk": "43,119",
+  "linea": "Bingen (Rh.) – Saarbrücken (línea 3511)",
+  "texto": "Paso a nivel con protección técnica en el apeadero de Monzingen, pk 43,119, entre las estaciones de Kirn y Bad Sobernheim"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "vlexx GmbH"
+ ],
+ "resumen": "El 12.09.2015 a las 06:05 h, el tren regional DPN 29503 (Saarbrücken Hbf – Frankfurt (Main) Hbf) de la empresa vlexx GmbH colisionó con un turismo en el paso a nivel con protección técnica del pk 43,119, en el apeadero de Monzingen. El conductor del turismo rodeó las barreras semiautomáticas cerradas de la instalación de seguridad del paso a nivel (BÜSA). La colisión se produjo a 138 km/h, falleciendo 5 personas en el turismo, que quedó totalmente destruido. El maquinista percibió el peligro aproximadamente 162 m antes del paso a nivel, pero una parada antes del punto de colisión era técnicamente imposible.",
+ "causa_directa": "El conductor del turismo ignoró la señal luminosa en rojo y rodeó las barreras semiautomáticas cerradas de la BÜSA, adentrándose en la zona de peligro del paso a nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

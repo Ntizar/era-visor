@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-090810-250211-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-090810-250211-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0044/2010",
+ "titulo": "Arrollamiento de un vehículo agrícola en el paso a nivel clase A de Cabezón de la Sal (Cantabria)",
+ "fecha_suceso": "2010-08-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cantabria",
+  "pk": "489+795",
+  "linea": "1021 Oviedo – Santander",
+  "texto": "Paso a nivel nº 68, clase A, «La recta de Casar», entre las estaciones de Casar de Periedo y Virgen de la Peña, sentido Este-Oeste"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 9 de agosto de 2010 a las 17:00 h, el tren regular de viajeros 6502 de Feve arrolló a una motosegadora agrícola que invadió el gálibo de la vía en el paso a nivel clase A situado en el P.K. 489+795 de la línea 1021 Oviedo–Santander, en término municipal de Cabezón de la Sal (Cantabria). El conductor del vehículo agrícola falleció como resultado del arrollamiento. El maquinista activó el freno de emergencia y el silbato, pero no pudo evitar el impacto. La vía quedó interceptada hasta las 17:35 h.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo agrícola (motosegadora), que cruzó el paso a nivel cuando pasaba el tren 6502 sin percatarse de la llegada del mismo.",
+ "causas_sistemicas": "La señalización del camino es incompleta conforme a la Orden Ministerial de 2 de agosto de 2001; el pavimento del cruce está en mal estado; los carriles están descarnados y no hay contracarriles; la distancia de visibilidad real en dos cuadrantes (165 m y 195 m) es inferior a la distancia técnica requerida (237 m para 80 km/h).",
+ "recomendaciones": [
+  "Adaptar la señalización del camino del paso a nivel conforme a lo establecido en la Orden Ministerial de 2 de agosto de 2001. Destinatario: Ayuntamiento de Cabezón de la Sal (ref. 44/10-1)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

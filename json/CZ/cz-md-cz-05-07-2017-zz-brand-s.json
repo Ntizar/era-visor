@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-05-07-2017-zz-brand-s",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 05.07.2017 ZZ BrandÃ½s.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2332/2017/DI",
+ "titulo": "Circulación no autorizada del tren de mercancías Nex 60104 más allá de la señal de entrada 2L en la estación de Brandýs nad Orlicí",
+ "fecha_suceso": "2017-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Brandýs nad Orlicí",
+  "provincia": null,
+  "pk": "265,892",
+  "linea": "Česká Třebová – Praha-Libeň",
+  "texto": "Señal de entrada 2L y vía de estación 2a, pk 265,892"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 5 de julio de 2017, el tren de mercancías Nex 60104 no respetó la señal «Alto» de la señal principal de entrada 2L de la estación de Brandýs nad Orlicí, penetrando 30 m más allá de dicha señal hacia una vía ocupada por el tren de pasajeros Os 5010 que partía de la estación. El maquinista no logró detener el tren antes de la señal pese a aplicar el freno de acción rápida. La distancia entre ambos trenes en el momento del suceso era de 351 m, evitando así la colisión. No hubo lesiones personales ni daños materiales.",
+ "causa_directa": "No respetar la indicación «Alto» de la señal principal (de entrada) 2L de la estación de Brandýs nad Orlicí por parte del maquinista del tren Nex 60104.",
+ "causas_sistemicas": "Defecto del factor humano: el maquinista reaccionó inadecuadamente a parte de la comunicación radiofónica del jefe de estación de Choceň, condujo de forma que no garantizó la detención segura antes de la señal, y actuó de manera contraria a las señales emitidas por las señales variables y el repetidor del sistema de seguridad del tren.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0001873,
+ "lng": 16.2841226,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brandýs nad Orlicí",
+ "estacion": "Brandýs nad Orlicí"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-276",
+ "pais": "CZ",
+ "erail_id": "CZ-276",
+ "md_es": "md-es/CZ/2007/Investigation_report-17022007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-133/2007/DI",
+ "titulo": "Descarrilamiento del tren EC 107 en la derivación de Praha-Vítkov, República Checa",
+ "fecha_suceso": "2007-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha-Vítkov",
+  "provincia": null,
+  "pk": "2,466",
+  "linea": "525B Praha-Vysočany – Praha-Smíchov",
+  "texto": "Derivación n.º 2, vía n.º 2, entre las estaciones Praha hl. n. y Praha-Libeň"
+ },
+ "entidades": [
+  "ČD, a. s.",
+  "Správa železniční infrastruktury ČR (SDC Praga)"
+ ],
+ "resumen": "El 17 de febrero de 2007, el tren Eurocity n.º 107 descarriló al salir de la estación Praha hl. n. con dirección a Praha-Libeň. A una velocidad de 46 km/h, el locomotor descarriló sobre la punta de aguja rota del desvío n.º 2 en la Estación de Maniobras Praha-Vítkov, seguido de cinco vagones de viajeros. No hubo fallecidos ni heridos. La interrupción total de la circulación duró desde las 10:28 hasta las 19:30 horas. El daño material se valoró en 189 906 CZK.",
+ "causa_directa": "Fractura de la hoja del punto de aguja n.º 2 causada por una fisura de fatiga que partía del borde del talón, propagándose debido a un defecto de fabricación en el alma del riel, lo que provocó la rotura de la cabeza de la hoja.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La inspección defectoscópica realizada el 11.12.2006 no detectó ningún defecto en la derivación. El Instituto de Investigación Ferroviaria determinó que la fragilidad del material es la causa de fracturas inestables a partir de defectos prácticamente indetectables durante inspecciones habituales.",
+ "fecha": "2007-02-17",
+ "titulo_erail": "Train derailment, 17/02/2007, Praha-Vitkov station, switch No. 2 (Czech Republic)",
+ "ubicacion_erail": "Praha-Vitkov station, switch No. 2",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

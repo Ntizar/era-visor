@@ -1,0 +1,52 @@
+{
+ "id": "si-10892",
+ "pais": "SI",
+ "erail_id": "SI-10892",
+ "md_es": "md-es/SI/2021/si-10892 - final report, postaja dobova, 10. 1. 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-5/2021/11",
+ "titulo": "Descarrilamiento de locomotora RCC-Croatia durante maniobra de desplazamiento en el cambio nº 60 de la estación de Dobova, Eslovenia",
+ "fecha_suceso": "2021-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dobova",
+  "provincia": null,
+  "pk": "454.023,6",
+  "linea": null,
+  "texto": "Cambio nº 60 de la estación de Dobova, pk 454.023,6; maniobra desde vía nº 9 hacia vía nº 4"
+ },
+ "entidades": [
+  "RCC-Croatia, d.o.o.",
+  "RCC-Ljubljana, d.o.o.",
+  "SŽ-Infrastruktura, d.o.o.",
+  "Rail Cargo Carrier Croatia, d.o.o."
+ ],
+ "resumen": "El 10 de enero de 2021 a las 10:21, durante una maniobra de desplazamiento desde la vía nº 9 hacia la vía nº 4 en el cambio nº 60 de la estación de Dobova (Eslovenia), descarriló la locomotora eléctrica 91 81 1116 025-8 del operador RCC-Croatia, d.o.o., que era empujada por la locomotora 91 81 1293 001-4 del operador RCC-Ljubljana, d.o.o. El descarrilamiento se produjo por una «marcha en horquilla» del segundo eje del primer bogie al pasar el cambio en el momento de la conmutación de las agujas desde la posición desviada a la posición recta. Se dañaron ambas locomotoras y los cambios nº 60 y nº 57 de la estación.",
+ "causa_directa": "La causa directa fue la «marcha en horquilla» del segundo eje del primer bogie de la locomotora remolcada 91 81 1116 025-8, ya que el paso por el cambio nº 60 se realizó en el momento de la conmutación de las agujas desde la posición desviada (haz de vías nº 7 a nº 14) hacia la posición recta (vía nº 4).",
+ "causas_sistemicas": "Deficiente comunicación entre el personal del gestor de infraestructuras (agente/jefe de estación de Dobova) y el personal de los operadores (maquinistas). Visibilidad obstruida por nubosidad y nevada ligera. Cámara de vigilancia del lado «B» demasiado alejada de la zona de agujas, lo que podía inducir a error al agente de circulación. Falta de un plan de gestión de riesgos específico para las maniobras en la estación. Equipo de señalización sin registradores temporizados de rutas de maniobra.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura, d.o.o.: elaborar un plan de riesgos para la ejecución de maniobras en la estación de Dobova, incluyendo observación de rutas de maniobra y zonas con visibilidad obstruida.",
+  "A SŽ-Infrastruktura, d.o.o.: actualizar el sistema de vídeo instalando una cámara de grabación en el lado «B» de la estación para seguir la ejecución de maniobras en dirección al edificio de la estación.",
+  "A SŽ-Infrastruktura, d.o.o.: reubicar la cámara del lado «B» más cerca de la zona de cambios de vía para un seguimiento más riguroso de las maniobras.",
+  "A SŽ-Infrastruktura, d.o.o.: prescribir protocolos sobre la forma de notificar a los operadores OVKN con el horario de maniobras en la estación de Dobova.",
+  "A Rail Cargo Carrier Croatia, d.o.o.: elaborar un plan de gestión de riesgos durante maniobras en la estación de Dobova con locomotoras trasladadas bajo catenaria con tensión nominal específica.",
+  "A Rail Cargo Carrier Croatia, d.o.o.: instruir a los maquinistas durante la formación periódica regular sobre los riesgos durante las maniobras en la estación de Dobova."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-01-10",
+ "titulo_erail": "Train derailment, 10/1/2021, Dobova station, switch No. 60 (km 454.023,6)",
+ "ubicacion_erail": "Dobova station, switch No. 60 (km 454.023,6)",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8984648,
+ "lng": 15.6552707,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dobova",
+ "estacion": "Dobova"
+}

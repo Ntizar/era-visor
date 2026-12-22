@@ -1,0 +1,51 @@
+{
+ "id": "no-md-slependen-200405",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2005/Slependen-200405.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/02",
+ "titulo": "Dos sucesos graves por señal incorrecta en el bloque de señalización Slependen, estación de Sandvika, 20 de abril de 2005",
+ "fecha_suceso": "2005-04-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Sandvika",
+  "provincia": null,
+  "pk": null,
+  "linea": "Drammen–Oslo",
+  "texto": "Estación de Sandvika – Poste de bloqueo de Slependen, dirección Asker"
+ },
+ "entidades": [
+  "Flytoget AS",
+  "NSB AS",
+  "Jernbaneverket",
+  "Siemens"
+ ],
+ "resumen": "El 20 de abril de 2005 se produjeron dos sucesos graves entre las 0418 y las 0444 en el bloque de señalización de Slependen, cerca de la estación de Sandvika. Una señal de aproximación mostró una indicación incorrecta (verde en lugar de rojo), provocando que el tren expreso 13905 pasara la señal de bloqueo con luz roja y quedaran dos trenes en el mismo tramo de bloque. Minutos después, el tren 12207 pasó la misma señal incorrecta a 82 km/h, pero el conductor detectó las luces rojas del tren anterior y logró detenerse a unos 30 metros, evitando una colisión. La causa fue un error de programación en el software genérico del sistema SIMIS-C de Siemens.",
+ "causa_directa": "Error de programación en el software genérico del sistema de enclavamiento SIMIS-C que, combinado con cuatro condiciones de fallo simultáneas en un orden determinado, hizo que la señal de aproximación mostrara una indicación no restrictiva (incorrecta).",
+ "causas_sistemicas": "El proceso EN 50126 no se siguió íntegramente en la adaptación de SIMIS-C a la línea de Gardermobanen; no se realizaron identificaciones de peligros ni análisis necesarios en fases tempranas. Falta de visión de la documentación genérica del sistema. Dificultad para identificar qué documentos pasan del proyecto de construcción a la explotación. Validación basada excesivamente en pruebas sin enfoque analítico previo.",
+ "recomendaciones": [
+  "JB 2007/02: A Statens Jernbanetilsyn que valore recomendar a Jernbaneverket revisar su proceso RAMS conforme a EN 50126 en todas las etapas y fases de proyectos equivalentes.",
+  "JB 2007/03: A Statens Jernbanetilsyn que valore recomendar a Jernbaneverket centrarse especialmente en las interfaces, tanto a nivel de sistema como de explotación, en la implantación de nuevos sistemas de enclavamiento.",
+  "JB 2007/04: A Statens Jernbanetilsyn que valore recomendar a Jernbaneverket revisar el procedimiento de gestión de averías de señal comunicadas a la dirección de tráfico.",
+  "JB 2007/05: A Statens Jernbanetilsyn que valore recomendar a Jernbaneverket elaborar un método adecuado para almacenar la documentación genérica de los sistemas, incluida la documentación de seguridad.",
+  "JB 2007/06: A Statens Jernbanetilsyn que valore recomendar a Jernbaneverket prestar mayor atención en la transferencia de instalaciones de construcción a explotación para identificar la documentación base y seguir las condiciones de aplicación, especialmente las relacionadas con RAMS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-04-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.8925948,
+ "lng": 10.524522,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sandvika",
+ "estacion": "Sandvika"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-hr-19-02-2017-ki-karlovac-kona-no-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2017/HR 19.02.2017 KI Karlovac konaÄ_no web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-18-53",
+ "titulo": "Descarrilamiento de un vagón cisterna durante maniobras en la estación de Karlovac, 19 de febrero de 2017",
+ "fecha_suceso": "2017-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Karlovac",
+  "provincia": null,
+  "pk": "477+300",
+  "linea": "M202",
+  "texto": "Estación de Karlovac, PK 477+300, línea M202, octavo andén, punto de desvío n.º 38, durante maniobras"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "VTG Rail Europe GmbH"
+ ],
+ "resumen": "El 19 de febrero de 2017 a las 20:13 h, durante las maniobras de un conjunto compuesto por una locomotora de la serie 2132 y cuatro vagones de mercancías en la estación de Karlovac, descarriló un vagón cisterna (Zacns 37 80 7846 169-6) que transportaba mercancías peligrosas. El vagón continuó moviéndose unos 19 metros hasta detenerse en la posición PK 477+281. Se produjeron daños materiales en el segundo y tercer vagón del conjunto y en la infraestructura (raíles, traviesas y accesorios de vía). El vagón fue elevado en el lugar y enviado al taller de Zagreb RK.",
+ "causa_directa": "Descarrilamiento del vagón cisterna con el primer bogie debido a la inestabilidad de la vía.",
+ "causas_sistemicas": "El ancho de la vía en 19 traviesas del octavo andén antes del punto de descarrilamiento se encontraba fuera de los valores permitidos. El estado de la vía desde el séptimo andén a través del desvío 38 hacia el octavo andén presentaba áreas notablemente embarradas, indicando problemas con la plataforma de la vía. El gestor de la infraestructura no respetó los procedimientos establecidos en los Reglamentos 314 y 315 en lo relativo al mantenimiento de la superestructura e infraestructura de la línea ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no emitió recomendaciones de seguridad para este accidente. El gestor de la infraestructura realizó la reparación integral de los andenes 4, 5, 6 y 8 de la estación de Karlovac en 2017, y programó la reparación del andén 7 para 2018.",
+ "fecha": "2017-02-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.5001478,
+ "lng": 15.544916,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Karlovac",
+ "estacion": "Karlovac"
+}

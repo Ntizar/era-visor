@@ -1,0 +1,52 @@
+{
+ "id": "pl-md-b34-wloszczowa-290110",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2010/B34 Wloszczowa 290110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello de un empleado que limpiaba nieve en la estación Włoszczowa por el tren nº 29891",
+ "fecha_suceso": "2010-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Włoszczowa",
+  "provincia": null,
+  "pk": "47,775",
+  "linea": "Nr 61 Kielce — Fosowskie",
+  "texto": "Vía nº 1, paso a nivel para viajeros entre andén nº 1 y andén nº 2, pk 47,775"
+ },
+ "entidades": [
+  "Polskie Linie Kolejowe S.A.",
+  "PKP CARGO S.A.",
+  "Zakłady Usługowe „WSCHÓD” Sp. z o.o. Lublin",
+  "Świętokrzyski Zakład Spółki"
+ ],
+ "resumen": "El 29 de enero de 2010, a las 8:00, el tren de mercancías nº 29891 (relación Skarżysko Kam. — Łazy) atropelló a un empleado de la empresa ZU „WSCHÓD” Sp. z o.o. Lublin que realizaba la limpieza de nieve del paso para viajeros entre el andén nº 1 y el andén nº 2 en la estación Włoszczowa. La víctima no llevaba chaleco reflectante pese a haber sido equipada por el empleador, ni calzado industrial, y no contaba con reconocimientos médicos ni instrucción específica para condiciones invernales. El maquinista observó a la persona trabajando a distancia de 200-250 m, le advirtió con señal acústica e inició frenado brusco, pero no llegó a evitar el atropello. El fallecimiento fue constatado por el médico de urgencias a las 9:00.",
+ "causa_directa": "Atropello de un tren a una persona que trabajaba en el despeje de nieve del paso para viajeros sin la debida precaución y sin chaleco reflectante.",
+ "causas_sistemicas": "Registros imprecisos en el contrato entre IZ Kielce y ZU „WSCHÓD” respecto al modo y alcance de la formación en BHP y habilitación de trabajadores para el trabajo en periodo invernal; falta de supervisión por parte del contratante sobre el cumplimiento de las disposiciones del contrato; falta de definición del horario de trabajo y de la obligación de descanso; ZU „WSCHÓD” no participó en la elaboración del Reglamento de la campaña invierno; no se aplicaron plenamente las disposiciones de la Ordenanza nº 8/2009 de la Dirección de PKP PLK S.A.",
+ "recomendaciones": [
+  "IZ Kielce: celebrar anexo al contrato con ZU „WSCHÓD” exigiendo reconocimientos médicos válidos, formación BHP específica, chalecos reflectantes con nombre de la sociedad, comunicación con jefe de circulación y vigilancia mutua entre trabajadores en vías activas",
+  "Sección de Explotación Włoszczowa Płn: elaborar directrices sobre modo de actuación de trabajadores del contratista en limpieza y despeje de nieve de andenes y pasos para viajeros",
+  "Sección de Explotación Włoszczowa Płn: renovar cartel poco legible «Paso al andén Nr 2» y «Cuidado con el tren» y situarlo en lugar más visible",
+  "Dirección de ZU „WSCHÓD”: garantizar conocimiento y cumplimiento de las normas internas vigentes en PKP S.A. por los trabajadores",
+  "Precisar el contenido de los contratos conforme a la Ordenanza nº 8/2009 de la Dirección de PKP PLK S.A.",
+  "Patrullas de SOK: realizar controles a personas que ejecuten trabajos en favor de PKP en zonas de estaciones y recintos ferroviarios"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.8377903,
+ "lng": 20.0145481,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Włoszczowa",
+ "estacion": "Włoszczowa"
+}

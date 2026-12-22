@@ -1,0 +1,43 @@
+{
+ "id": "cz-281",
+ "pais": "CZ",
+ "erail_id": "CZ-281",
+ "md_es": "md-es/CZ/2006/Investigation_report-18062006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-155/2006/DI",
+ "titulo": "Colisión del tren de mercancías n.º 64922 con una locomotora estacionada en la vía muerta n.º 105b de la estación de Nymburk hl. n.",
+ "fecha_suceso": "2006-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Nymburk hlavní nádraží",
+  "provincia": null,
+  "pk": null,
+  "linea": "vía férrea de ámbito nacional",
+  "texto": "Vía muerta n.º 105b, estación ferroviaria de Nymburk hl. n."
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "DKV Praha"
+ ],
+ "resumen": "El 18 de junio de 2006 a las 02:13 h, el tren de mercancías n.º 64922 colisionó contra la locomotora VFT 130.021-9 que se encontraba detenida en la vía muerta n.º 105b de la estación de Nymburk hl. n. No hubo fallecidos ni heridos y el tráfico no se interrumpió. El daño total ascendió a 5 124 617 CZK. La causa inmediata fue la salida del tren sin cumplir las condiciones reglamentarias para la partida, por violación de los procedimientos tecnológicos por parte del personal de dispondencia.",
+ "causa_directa": "Salida del tren n.º 64922 sin cumplir las condiciones establecidas para la partida: no se estableció la vía de circulación, se autorizó la circulación de otro vehículo ferroviario que podría haber entrado en conflicto con dicha vía, y no se otorgó el consentimiento del guardagujas de estación al guardagujas de servicio exterior I para entregar la orden escrita de salida.",
+ "causas_sistemicas": "El administrador de la infraestructura no garantizó instrucciones breves y comprensibles en el servicio de tráfico; no estableció de manera vinculante cómo emitir la orden para la entrega de la orden escrita de salida de trenes, lo que provocó interpretaciones divergentes entre el guardagujas de estación y el guardagujas de servicio exterior. Se produjo una violación prolongada de los procedimientos tecnológicos para autorizar salidas desde vías de entrada, no detectada por los empleados encargados del control. El dispositivo de registro REDAT llevaba largo tiempo fuera de servicio sin que se reclamara su puesta en servicio.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad, ya que la aparición del incidente se debió a la violación de las disposiciones de las normas jurídicas y de las normas internas del explotador de la infraestructura.",
+ "fecha": "2006-06-18",
+ "titulo_erail": "Trains collision, 18/06/2006, Station: Nymburk hlavni nadrazi (Czech Republic)",
+ "ubicacion_erail": "Station: Nymburk hlavni nadrazi",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1932778,
+ "lng": 15.0461995,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nymburk hlavní nádraží",
+ "estacion": "Nymburk hlavní nádraží"
+}

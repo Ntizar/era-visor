@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c02-2011r-summary-240211",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2011/C02-2011R-Summary-240211.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del juego de ruedas del bogí de una locomotora en Kolppi, Finlandia",
+ "fecha_suceso": "2011-02-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolppi",
+  "provincia": "Pedersöre",
+  "pk": null,
+  "linea": "Kokkola–Pietarsaari",
+  "texto": "Tramo entre Kokkola y Pietarsaari, sentido Kokkola a Pietarsaari"
+ },
+ "entidades": [],
+ "resumen": "El 24 de febrero de 2011 a las 4:55 h, el bogí delantero de la segunda locomotora de un tren de mercancías que circulaba de Kokkola a Pietarsaari descarrilló en Kolppi (Pedersöre, Finlandia). El descarrilamiento fue provocado por un enganche automático SA3 caído en la vía, arrastrado desde otro tren de mercancías tras una división incorrecta del tren. Se dañaron la locomotora, una aguja y 163 traviesas, con un coste total de 132.000 euros y nueve horas de interrupción del tráfico.",
+ "causa_directa": "Un enganche automático SA3 se separó del vagón debido a un tornillo ausente y al hecho de que el tornillo hexagonal restante era demasiado corto y carecía de tuerca hexagonal, quedando sobre la vía y provocando el descarrilamiento del bogí de la locomotora.",
+ "causas_sistemicas": "Procedimientos incorrectos en la división del tren en dos partes; el maquinista creyó erróneamente que la cadena de la palanca de desenganche se rompería al partir el tren y que el enganche automático permanecería en su lugar; el regulador de tráfico confió en la valoración del maquinista sin verificar; la fijación mal asegurada pasó desapercibida y no se realizó el mantenimiento de los vagones conforme a las instrucciones correspondientes.",
+ "recomendaciones": [
+  "Sustituir todos los ganchos de tracción de los enganches automáticos SA3 sin soportes de tornillo por ganchos con soportes de tornillo.",
+  "Facilitar a los reguladores de tráfico instrucciones claras sobre cómo obtener asesoramiento inmediato en situaciones excepcionales, a fin de resolver los problemas de forma segura."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

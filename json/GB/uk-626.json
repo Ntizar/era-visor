@@ -1,0 +1,53 @@
+{
+ "id": "uk-626",
+ "pais": "GB",
+ "erail_id": "UK-626",
+ "md_es": "md-es/UK/2008/090827_R232009_Stevenage_07122008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23/2009",
+ "titulo": "Trabajador de vía atropellado por un tren durante trabajos de renovación de vía en Stevenage",
+ "fecha_suceso": "2008-12-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Stevenage",
+  "provincia": "Hertfordshire",
+  "pk": null,
+  "linea": "East Coast Main Line (Londres–Edimburgo)",
+  "texto": "A unas 1000 yardas al norte de la estación de Stevenage, a 28 millas de Londres, entre las líneas ascendente rápida y ascendente lenta"
+ },
+ "entidades": [
+  "Network Rail",
+  "Jarvis Rail",
+  "National Express East Coast",
+  "Infra Safety Services Labour Ltd",
+  "W&D McCulloch Rail"
+ ],
+ "resumen": "Durante unos trabajos de renovación de la línea ascendente rápida al norte de la estación de Stevenage, un trabajador de vía empleado por Infra Safety Services Labour Ltd entró en contacto con el tren 1A35 (Leeds–London King's Cross) que circulaba por la línea ascendente lenta. El trabajador se desplazó desde su posición de seguridad hacia un punto en el que pudo ser alcanzado por el tren, posiblemente debido a que los Trac Rail Transposers se habían detenido para el paso del tren y él no lo sabía. Sufrió contusiones graves en la espalda y daños en varias vértebras. La suspensión temporal del trabajo provocó un retraso de unas tres horas y media en la reapertura al tráfico.",
+ "causa_directa": "El trabajador de vía A se desplazó desde la posición de seguridad a un punto en el que pudo entrar en contacto con el tren.",
+ "causas_sistemicas": "No se proporcionó valla ni Vigilante del Lugar en el borde de la Zona Verde Separada pese a que el personal trabajaba a menos de 3 m de la vía ascendente lenta. La planificación no fue suficientemente detallada para identificar todos los peligros y Sistemas Seguros de Trabajo adecuados. No se comunicaron detalles del funcionamiento de los Trac Rail Transposers ni el requisito de un Vigilante del Lugar. Hubo insuficiente coordinación entre el Supervisor de Ingeniería y el COSS. El personal no recibió instrucción sobre el trabajo en proximidad de los Trac Rail Transposers. La iluminación quedó obstruida por el tren al pasar. Jarvis no solicitó un Vigilante del Emplazamiento ni indicó la falta de iluminación completa durante el paso de trenes.",
+ "recomendaciones": [
+  "Jarvis Rail debería mejorar sus sistemas de gestión de modo que los sistemas de trabajo que pretenden implementar los Controladores de Seguridad de Zona sean planificados previamente por una persona competente, indicando claramente el método de protección en las Hojas de Instrucción de Tarea y Formularios COSS.",
+  "Jarvis Rail debería mejorar sus evaluaciones de riesgo para incluir los Trac Rail Transposers y la inclusión de medidas de mitigación en los arreglos de trabajo documentados, e instruir a todo el personal relevante sobre los peligros identificados y la zona de exclusión.",
+  "Jarvis Rail debería mejorar sus sistemas de gestión para proporcionar comunicaciones claras en todos los emplazamientos de trabajo de modo que todos los Controladores de Seguridad de Zona sean informados del trabajo que se llevará a cabo, cuándo ocurrirá y las implicaciones para su sistema de trabajo.",
+  "Network Rail debería revisar las condiciones que permiten la instalación de vallas junto a vías abiertas al tráfico a la velocidad normal de la línea, a fin de facilitar su mayor dotación adyacente a los emplazamientos de trabajo.",
+  "Jarvis Rail, en consulta con Network Rail, debería investigar la provisión de iluminación que pueda instalarse con la suficiente estabilidad adyacente a vías abiertas al tráfico.",
+  "Network Rail, en consulta con los usuarios de los Trac Rail Transposers, debería revisar las condiciones de su funcionamiento cuando trabajen en la proximidad de vías abiertas al tráfico, con especial referencia al efecto de la zona de exclusión sobre el paso seguro de los trenes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2008-12-07",
+ "titulo_erail": "Accident to persons caused by RS in motion, 07/12/2008, North of Stevenage station, on East Coast Main line. (United Kingdom)",
+ "ubicacion_erail": "North of Stevenage station, on East Coast Main line.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9023559,
+ "lng": -0.2074474,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stevenage",
+ "estacion": "Stevenage"
+}

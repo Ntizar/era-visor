@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-20111107-ic4-togs-t-passeret-signal-i-stop-ved-marslev-danis",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/20111107_IC4_togsæt_passeret_signal_i_stop_ved_Marslev_danish version.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 611-2011-23",
+ "titulo": "Conjunto de trenes IC4 pasa una señal en stop en Marslev (Dinamarca)",
+ "fecha_suceso": "2011-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Marslev",
+  "provincia": null,
+  "pk": null,
+  "linea": "Copenhague–Jutlandia",
+  "texto": "Tras la estación de Ullerslev, paso de la señal AM 2153 en posición stop"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El 7 de noviembre de 2011 el tren rápido L 47, formado por un conjunto de trenes IC4 circulando en solitario, pasó la señal automática intermedia AM 2153 en Marslev en posición stop a 651 metros. El tren empleó unos 2800 metros para frenar desde 180 km/h hasta detenerse, parando a 374 metros de un tren de mercancías que circulaba por delante. Las investigaciones revelaron que el sistema de frenado del IC4 no funcionaba correctamente en condiciones de adherencia muy baja, provocando bloqueo de ruedas y falta de registro de la distancia recorrida.",
+ "causa_directa": "Las normas vigentes de homologación del sistema de frenado del IC4 no cubrían las condiciones de adherencia muy baja que pueden esperarse en la operación diaria, lo que provocó un bloqueo de las ruedas y una capacidad de frenado insuficiente al pasar la señal en stop.",
+ "causas_sistemicas": "Las normas internacionales y nacionales de homologación de sistemas de frenado no exigían documentar la funcionalidad global del sistema de frenado dentro del ámbito de aplicación completo del material, incluidas las condiciones de adherencia reducida. Se detectaron fallos físicos y de software (paramétricos) en el sistema de frenado y en la protección contra el deslizamiento de ruedas (WSP). La formación de maquinistas no abordaba suficientemente la conducción en condiciones de adherencia reducida.",
+ "recomendaciones": [
+  "European Rail Agency (ERA): garantizar que las normas internacionales vigentes para la homologación de los sistemas de frenado del material ferroviario sean revisadas, de modo que la funcionalidad global del sistema de frenado quede documentada dentro del ámbito de aplicación global del material, incluidas las condiciones de adherencia que deben poder esperarse en la operación diaria.",
+  "Trafikstyrelsen: garantizar que las normas nacionales vigentes para la homologación de los sistemas de frenado del material ferroviario sean revisadas, de modo que la funcionalidad global del sistema de frenado quede documentada dentro del ámbito de aplicación global del material, incluidas las condiciones de adherencia que deben poder esperarse en la operación diaria.",
+  "Trafikstyrelsen: garantizar que la capacidad de frenado del tipo de tren IC4 quede documentada dentro del ámbito de aplicación global del material, incluidas las condiciones de adherencia que deben poder esperarse en la operación diaria.",
+  "Trafikstyrelsen: garantizar que el tipo de tren IC4, también en circulación en condiciones de adherencia baja, registre datos correctos respecto del tramo realmente recorrido y de la velocidad real."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

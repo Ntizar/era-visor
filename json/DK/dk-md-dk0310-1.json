@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-dk0310-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2014/DK0310~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "619-2014-136",
+ "titulo": "Persona atropellada en el paso a nivel 30 Sorøvej, Ruds Vedby (Dinamarca)",
+ "fecha_suceso": "2014-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ruds Vedby",
+  "provincia": null,
+  "pk": "78",
+  "linea": "Regionstog Slagelse-Tølløse",
+  "texto": "Paso a nivel 30, Sorøvej (ruta 219), aprox. 600 m tras la salida de la estación de Ruds Vedby en dirección a Skellebjerg"
+ },
+ "entidades": [
+  "Regionstog"
+ ],
+ "resumen": "El tren 192049 (conjunto IC2 MF 1045) atropelló a un hombre en el paso a nivel 30 de Sorøvej, situado unos 600 metros después de la estación de Ruds Vedby en dirección a Skellebjerg. El maquinista vio al hombre caminar entre las barreras bajadas y aplicó la frenada de emergencia sin poder detener el tren. La persona fue alcanzada por la esquina delantera derecha del conjunto de tren y proyectada unos 20 metros. La velocidad estimada en el momento del atropellamiento era de 65-70 km/h sobre un tramo con límite de 120 km/h.",
+ "causa_directa": "Un peatón atravesó el paso a nivel pasando entre la barrera de acera del lado izquierdo y la barrera semibarrera del lado derecho, sin levantar la vista, pese a que el paso estaba protegido con luces intermitentes y barreras bajadas.",
+ "causas_sistemicas": "La instalación del paso a nivel presentaba una abertura innecesariamente grande entre la barrera semibarrera y la barrera de acera debido al ángulo utilizado. Además, el asfalto de la acera estaba ampliado en el mecanismo de accionamiento de la barrera, permitiendo a los peatones pasar sin obstáculos por detrás del mecanismo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar ulteriores investigaciones al no considerar que conducirían a recomendaciones preventivas ni pondrían de manifiesto circunstancias de relevancia significativa para la seguridad ferroviaria.",
+ "fecha": "2014-10-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.5398975,
+ "lng": 11.3751861,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ruds Vedby",
+ "estacion": "Ruds Vedby"
+}

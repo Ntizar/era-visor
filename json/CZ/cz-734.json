@@ -1,0 +1,45 @@
+{
+ "id": "cz-734",
+ "pais": "CZ",
+ "erail_id": "CZ-734",
+ "md_es": "md-es/CZ/2009/Investigation_report-24042009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1342/2009/DI",
+ "titulo": "Descarrilamiento de 4 vagones del tren de mercancías 1.nsl Pn 69911 en la estación ferroviaria de Čerčany (República Checa)",
+ "fecha_suceso": "2009-04-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Čerčany",
+  "provincia": null,
+  "pk": "144,478",
+  "linea": null,
+  "texto": "Estación de Čerčany, vía n.º 2a, pk 144,478"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "OKD Doprava, akciová společnost"
+ ],
+ "resumen": "El 24 de abril de 2009, a las 4:10, el tren de mercancías 1.nsl Pn 69911 descarriló 4 vagones cargados (serie Uas) en la vía n.º 2a de la estación de Čerčany, pk 144,478. El descarrilamiento se produjo al pasar por una curva a la izquierda, donde la carga desigual y unilateral respecto al eje longitudinal del vagón provocó el aligeramiento del lado derecho y la salida del aro de la cabeza del raíl. No hubo fallecidos ni heridos. El coste total fue de CZK 1 530 000 (EUR 58 000). La Inspección Ferroviaria checa consideró insuficientes las medidas adoptadas por el transportista.",
+ "causa_directa": "Carga desigual y unilateral respecto al eje longitudinal en un vagón de la serie Uas del tren 1.nsl Pn 69911, que provocó el aligeramiento del lado derecho del vagón en una curva a la izquierda, la salida del aro sobre la cabeza del raíl y el posterior descarrilamiento.",
+ "causas_sistemicas": "El procedimiento tecnológico del transportista para la inspección técnica inicial de los vagones de las series Ua y Uas permitía comprobar la colocación y aseguramiento de la carga únicamente desde el suelo, pero no especificaba ningún método para detectar la carga desigual. Además, el riesgo causado por la carga desequilibrada no fue reconocido en el sistema de gestión de seguridad del operador.",
+ "recomendaciones": [
+  "Dirigida a OKD Doprava, akciová společnost: Determinar mediante un procedimiento tecnológico adecuado el método de comprobación eficaz de la colocación de la carga realizada desde el suelo en los DV de las series Ua y Uas, de modo que no se permita la explotación de dichos DV con una carga cargada desigualmente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-04-24",
+ "titulo_erail": "Train derailment, 24/04/2009, Cercany station, km 144,478 (Czech Republic)",
+ "ubicacion_erail": "Cercany station, km 144,478",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8507288,
+ "lng": 14.7019209,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čerčany",
+ "estacion": "Čerčany"
+}

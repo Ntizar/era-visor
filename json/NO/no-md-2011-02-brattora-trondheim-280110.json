@@ -1,0 +1,41 @@
+{
+ "id": "no-md-2011-02-brattora-trondheim-280110",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2011-02-Brattora-Trondheim-280110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/02",
+ "titulo": "Descarrilamiento de vagones por pérdida del freno dinámico en maniobras del tren 5701 en Brattøra, Trondheim",
+ "fecha_suceso": "2010-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brattøra",
+  "provincia": "Trondheim",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 81 de la terminal de mercancías de Brattøra, área de maniobras"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket",
+  "Mantena AS"
+ ],
+ "resumen": "Durante una maniobra de clasificación del tren 5701 en la terminal de mercancías de Brattøra (Trondheim), el maquinista perdió el efecto de frenado dinámico del convertidor hidráulico y el freno de aire, tras lo cual el tren aceleró y chocó contra el tope de vía. El impacto fue tan fuerte que el tope se desprendió, cuatro vagones descarrilaron y atravesaron una valla, una carretera y una rotonda hasta impactar contra un almacén portuario. No hubo lesiones físicas, pero dos vagones sufrieron daños graves y el edificio del almacén resultó dañado.",
+ "causa_directa": "Una avería en la instalación eléctrica de la locomotora skd 226 provocó que el reabastecimiento de la presión de la línea principal quedara bloqueado cuando el conmutador hidráulico estaba conectado. La presión descendió gradualmente hasta que el presostato desconectó la tracción y el freno dinámico, haciendo imposible el control de la maniobra.",
+ "causas_sistemicas": "Una reparación mal ejecutada de una rotura de cable en la maneta de tracción, combinada con un pasador de sujeción mal ajustado, provocó un cortocircuito que dañó el conmutador de SIFA. La avería no fue detectada durante la puesta en servicio porque SIFA fue desconectado. No existía alarma acústica por baja presión en la tubería principal. CargoNet AS no había identificado este modo de fallo como problema de seguridad ni lo incluía explícitamente en el manual de usuario del tipo skd 226.",
+ "recomendaciones": [
+  "Que la Autoridad Ferroviaria Estatal (Statens jernbanetilsyn) informe a los propietarios y usuarios de locomotoras de maniobras de los tipos skd 226 y Z66 de esta posible avería, a fin de que puedan realizarse los cambios necesarios en los procedimientos y las modificaciones en las máquinas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

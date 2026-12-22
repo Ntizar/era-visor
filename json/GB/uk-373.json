@@ -1,0 +1,43 @@
+{
+ "id": "uk-373",
+ "pais": "GB",
+ "erail_id": "UK-373",
+ "md_es": "md-es/UK/2006/070607_R182007_Swan_08062006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2007",
+ "titulo": "Colisión entre un tranvía y un taxi en el cruce a nivel de New Swan Lane en el Midland Metro, 8 de junio de 2006",
+ "fecha_suceso": "2006-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "West Midlands",
+  "pk": null,
+  "linea": "Birmingham–Wolverhampton (Midland Metro)",
+  "texto": "Cruce a nivel de New Swan Lane, tramo fuera de calzada entre las paradas de Dudley Street y Black Lake, único paso a nivel de la red"
+ },
+ "entidades": [
+  "Travel Midland Metro (TMM)",
+  "Autoridad de Transporte de Pasajeros de West Midlands «Centro»",
+  "Travel West Midlands",
+  "Grupo National Express"
+ ],
+ "resumen": "Un tranvía del Midland Metro con destino a Wolverhampton colisionó con un taxi en el cruce a nivel de New Swan Lane aproximadamente a las 09:44 h del 8 de junio de 2006. El conductor del tranvía no se detuvo en la señal que mostraba aspecto de parada, esperando que cambiara a avance. El taxi fue empujado a través del cruce y chocó contra un camión estacionario. Los dos ocupantes del taxi fueron trasladados al hospital y dados de alta tras dos horas; los daños fueron menores.",
+ "causa_directa": "El maquinista del tranvía no se detuvo en la señal que mostraba un aspecto de parada, esperando que la señal cambiara a un aspecto de avance antes de que el tranvía alcanzara el paso a nivel, incumpliendo los principios de la Conducción Progresiva.",
+ "causas_sistemicas": "La percepción entre los conductores de que TMM desalentaba el uso del freno de emergencia, la falta de familiaridad con su rendimiento por mínima formación en su uso, y la instrucción sobre la posibilidad de causar lesiones a pasajeros y daños al tranvía contribuyeron a la decisión del conductor de no aplicar el freno de emergencia. La limitada experiencia del maquinista (dos meses) pudo haber contribuido.",
+ "recomendaciones": [
+  "TMM debería revisar el programa de formación de los conductores para garantizar el conocimiento del uso del freno de peligro, tanto en la formación inicial como en la de reciclaje, y considerar la necesidad de supervisión y asistencia específicas para conductores recién titulados.",
+  "TMM debería revisar los procedimientos de información y seguimiento del uso del freno de peligro para garantizar que no desincentiven su uso por parte de los conductores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-06-08",
+ "titulo_erail": "Level crossing accident, 08/06/2006, Swan Lane Level Crossing (United Kingdom)",
+ "ubicacion_erail": "Swan Lane Level Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

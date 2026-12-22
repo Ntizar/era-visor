@@ -1,0 +1,50 @@
+{
+ "id": "it-md-final-report-310312",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Final_report-310312.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/138/2012/9",
+ "titulo": "Descarrilamiento del tren de mercancías 57369 en la Estación de Policastro Bussentino, línea Battipaglia – Reggio Calabria",
+ "fecha_suceso": "2012-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Policastro Bussentino",
+  "provincia": null,
+  "pk": "96+041",
+  "linea": "Battipaglia – Reggio Calabria",
+  "texto": "Estación de Policastro Bussentino, vía II (vía impar), sentido legal trenes impares; punto del descarrilamiento en km 96+186, detención final en km 96+229"
+ },
+ "entidades": [
+  "Trenitalia Cargo",
+  "RFI (Rete Ferroviaria Italiana)",
+  "ANSF"
+ ],
+ "resumen": "El 31 de marzo de 2012, el tren de mercancías 57369, remolcado por la locomotora E-652 n.º 050 con 23 vagones, se descarriló durante la frenada de parada en la Estación de Policastro Bussentino. El descarrilamiento fue provocado por la rotura del cojinete (buje) del primer eje izquierdo del segundo vagón, originada por elevadas temperaturas y agarrotamiento del cojinete. Previamente, el sistema RTB había detectado una alarma selectiva absoluta a 100 °C en el PK 79+800 entre Centola y Celle di Bulgheria, pero el maquinista no pudo evaluar correctamente la temperatura porque el lugar de parada designado era inaccesible y no disponía de termómetro propio. No hubo daños a personas, solo interrupción de la circulación y daños materiales contenidos.",
+ "causa_directa": "Rotura termoplástica del fuselaje del cojinete n.º 1 izquierdo de la primera sala s.m.t. del segundo vagón, debida a las elevadas temperaturas desarrolladas en su interior y al agarrotamiento del cojinete, lo que hizo desaparecer el punto de apoyo del bastidor sobre el 15.º eje izquierdo, determinando el sormonto de la rueda y el descarrilamiento.",
+ "causas_sistemicas": "La causa indirecta fue el estado inaccesible del lugar de parada en la Estación de Celle di Bulgheria (zona escarpada, sin sendero peatonal, llena de maleza y con escasa visibilidad), que impidió la comprobación inmediata de la alarma y retrasó los controles unos 15 minutos. Además, el maquinista no disponía de instrumento de medición térmica para evaluar objetivamente la temperatura del cojinete. Se detectó también un exceso de peso real del vagón (3.629 kg más de lo declarado), que alteró ligeramente el porcentaje de frenado del convoy.",
+ "recomendaciones": [
+  "A ANSF: garantizar que las áreas identificadas por el Gestor de Infraestructura para la parada del tren en caso de alarma selectiva de bujes calientes sean adecuadamente idóneas, estableciendo requisitos mínimos como habitabilidad del lugar e iluminación suficiente.",
+  "A ANSF: promover formación del personal de conducción sobre modalidades de control de bujes calientes, modificar el formulario M40 RTB para incluir temperaturas detectadas por la instalación RTB, y dotar al personal de conducción de instrumentos de medición térmica adecuados.",
+  "A ANSF: garantizar que las Empresas Ferroviarias integren los procedimientos existentes (Disposición n.º 48/2001) definiendo inequívocamente los instrumentos técnicos disponibles y las temperaturas límite por tipo de material para excluir material del servicio.",
+  "A ANSF: promover disposiciones integrativas específicas para el personal encargado de la verificación de trenes de mercancías en la estación de origen, a fin de lograr mayor fiabilidad del peso real de la carga transportada.",
+  "A ANSF: promover la emanación de una disposición específica que regule las modalidades para realizar maniobras de un tren sin jefe de tren en estaciones sin personal gestionadas a distancia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.0765124,
+ "lng": 15.5285037,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Policastro Bussentino",
+ "estacion": "Policastro Bussentino"
+}

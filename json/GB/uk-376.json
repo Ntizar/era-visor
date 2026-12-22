@@ -1,0 +1,46 @@
+{
+ "id": "uk-376",
+ "pais": "GB",
+ "erail_id": "UK-376",
+ "md_es": "md-es/UK/2007/080424_R092008_Pomona_17012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09/2008",
+ "titulo": "Descarrilamiento de un tranvía en la curva de acceso a la estación de Pomona, Manchester Metrolink",
+ "fecha_suceso": "2007-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pomona",
+  "provincia": "Greater Manchester",
+  "pk": null,
+  "linea": "Eccles – Piccadilly (Manchester Metrolink)",
+  "texto": "Curva a izquierda de 90° con radio de 40 m sobre viaducto adyacente al Manchester Ship Canal, en el trayecto de entrada desde Eccles hacia la estación de Pomona"
+ },
+ "entidades": [
+  "Serco Metrolink",
+  "Greater Manchester Passenger Transport Executive (GMPTE)",
+  "Stagecoach Metrolink"
+ ],
+ "resumen": "El 17 de enero de 2007, el tranvía Metrolink n.º 1005 que realizaba el servicio Eccles–Piccadilly descarriló al aproximarse a la estación de Pomona mientras recorría una curva cerrada de radio 40 m a 10 km/h. La rueda delantera izquierda del primer bogie cayó en el hueco entre rieles debido a una anchura de vía excesiva y baja resistencia al desplazamiento lateral de los raíles. El eje recorrió 17 m separando los rieles hasta que la rueda derecha descarriló en una junta de dilatación. Había más de 120 pasajeros a bordo pero nadie resultó herido; la evacuación se vio dificultada por la ubicación del equipo de emergencia y el sistema de apertura de puertas.",
+ "causa_directa": "Anchura excesiva de la vía en la curva combinada con una baja resistencia al desplazamiento lateral de los raíles, lo que permitió que la rueda delantera izquierda cayera en el hueco entre rieles y que el eje separara los raíles hasta provocar un segundo descarrilamiento en la junta de dilatación.",
+ "causas_sistemicas": "Serco Metrolink no siguió sus procedimientos de inspección ni de mantenimiento de vía especificados en el Manual de Mantenimiento. Los acuerdos contractuales entre GMPTE y Serco pudieron no proporcionar un marco sólido para llevar a cabo reparaciones esenciales, generando falta de incentivo financiero. La falta de auditoría eficaz del departamento de vía fija y la ausencia de comprobaciones por parte de GMPTE sobre el cumplimiento del sistema de gestión de seguridad permitieron que las deficiencias pasaran desapercibidas.",
+ "recomendaciones": [
+  "GMPTE debe establecer procedimientos que le permitan revisar las auditorías realizadas por su contratista de explotación, a fin de asegurarse de que se cumple el régimen de auditoría interna y el sistema de gestión de seguridad de dicho contratista.",
+  "GMPTE debe revisar, y en caso de considerarlo necesario enmendar, sus disposiciones contractuales para la explotación de Metrolink, a fin de garantizar que las reparaciones esenciales no puedan aplazarse por motivos contractuales.",
+  "Stagecoach Metrolink debe revisar, y en caso necesario enmendar, su Sistema de Gestión de Seguridad de modo que exija la aprobación formal por parte de un responsable profesional de cualquier desviación de una norma crítica para la seguridad.",
+  "GMPTE, conjuntamente con Stagecoach Metrolink, debe investigar ubicaciones alternativas para el equipo de seguridad en los tranvías de Metrolink, de modo que sea más accesible cuando el tranvía está completamente lleno; si es razonablemente practicable, el equipo de emergencia debe ser reubicado.",
+  "GMPTE, conjuntamente con Stagecoach Metrolink, debe investigar, y si es razonablemente practicable implementar, cambios en el sistema de apertura de puertas para permitir al conductor abrir el juego de puertas delantero en cualquiera de los lados del tranvía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-01-17",
+ "titulo_erail": "Train derailment, 17/01/2007, Near Pomona Station, Manchester Metrolink (United Kingdom)",
+ "ubicacion_erail": "Near Pomona Station, Manchester Metrolink",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "hu-md-2009-00443-5-05092009",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2009/2009-00443-5-05092009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-0443-5",
+ "titulo": "Incidente ferroviario imprevisto por superación de señal en el apartado de vías de tráfico de Nagylapos (Hungría)",
+ "fecha_suceso": "2009-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Nagylapos",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal n.º 120",
+  "texto": "Apartado de vías de tráfico de Nagylapos, sección entre las estaciones de Mezőtúr y Gyoma"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 5 de septiembre de 2009 a las 09:23, el tren de viajeros de larga distancia IC 75-2 superó sin autorización la señal de entrada de tipo «Stop» con designación «B» en el apartadero de vías de tráfico de Nagylapos y entró en la vía ocupada por el tren n.º 7442. El empleado de tráfico detectó el incidente y detuvo el tren IC 75-2 mediante señalización de «Stop», parando a unos 150 metros del final del tren n.º 7442. Una tormenta previa había causado una avería en el equipo de bloqueo que impidió enviar la luz libre a la señal de entrada. El maquinista circulaba por primera vez por el tramo tras su reconstrucción y no desconectó el equipo EÉVB en el lugar adecuado.",
+ "causa_directa": "El tren IC 75-2 superó sin autorización la señal de entrada de tipo «Stop» ya que la unidad de control EÉVB no fue desconectada en el lugar adecuado conforme a la orden e instrucciones recibidas, lo que permitió que el tren circulara a alta velocidad superando señales de bloque y de entrada. La falta de conocimiento del trazado tras la reconstrucción y la avería del equipo de seguridad contribuyeron conjuntamente al incidente.",
+ "causas_sistemicas": "La normativa vigente sobre entrega de órdenes escritas en el apartadero de tráfico de Nagylapos era poco realista y prácticamente inaplicable. No existía un lugar designado para la desconexión del equipo EÉVB en la zona del apartadero. El sistema de conocimiento de línea no contemplaba adecuadamente los cambios significativos tras reconstrucciones. El concepto de apartadero de tráfico y sus normas asociadas no estaban suficientemente actualizados ante la nueva configuración funcional de estos puntos.",
+ "recomendaciones": [
+  "Al NKH (con colaboración de MÁV Zrt.): revisar las normas vigentes relativas al sistema de conocimiento de la línea del personal de los trenes, para que tras obras de reconstrucción que supriman puestos de servicio o reubiquen señales principales, el personal solo pueda prestar servicio tras tomar conocimiento de los cambios importantes.",
+  "Al NKH: realizar un examen exhaustivo de la normativa vigente sobre el conocimiento de la línea, incluida la definición de las categorías profesionales obligadas a adquirirlo, teniendo en cuenta la Directiva 2007/59/CE y el Decreto n.º 18/2010 del KHEM.",
+  "Al NKH (con colaboración de MÁV-TRAKCIÓ Zrt.): revisar las normas ferroviarias que regulan la desconexión del equipo EÉVB en situaciones extraordinarias, aclarando el lugar de desconexión en apartaderos de vías de tráfico y puestos de servicio similares.",
+  "Al NKH (con colaboración de MÁV Zrt.): revisar las reglas de emisión y entrega de órdenes escritas en el apartadero de tráfico de Nagylapos y lugares de servicio de configuración similar, buscando una solución razonable y aplicable.",
+  "Al NKH: replantear el concepto de apartadero de vías de tráfico y el sistema de normas y procedimientos relacionados con la gestión del tráfico en él, considerando la diversa función y configuración novedosa de los apartaderos en la red ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9771076,
+ "lng": 20.7449685,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nagylapos",
+ "estacion": "Nagylapos"
+}

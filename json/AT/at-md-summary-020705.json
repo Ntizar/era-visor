@@ -1,0 +1,42 @@
+{
+ "id": "at-md-summary-020705",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2005/Summary_020705.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes Z 3310 y Z 3313 en la línea 267 de ÖBB entre Mühlbach in Pinzgau y Bramberg",
+ "fecha_suceso": "2005-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bramberg",
+  "provincia": null,
+  "pk": "38,086",
+  "linea": "Línea 267 (Mühlbach in Pinzgau – Bramberg)",
+  "texto": "PK 38,086, inmediatamente después de una curva, con visibilidad limitada por la curva y vegetación fuera del gálibo"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 2 de julio de 2005 se produjo una colisión entre el tren Z 3310 (Zell am See–Krimml) y el Z 3313 (Krimml–Zell am See) en la línea 267 de ÖBB, cerca de Bramberg. El Z 3313 salió de Bramberg sin autorización ni permiso verificable, sin esperar al cruce programado con el Z 3310. La visibilidad estaba limitada por una curva y vegetación fuera del gálibo. Fallecieron un pasajero y el maquinista del Z 3310, y resultaron heridos 31 pasajeros y varios miembros del personal.",
+ "causa_directa": "El tren Z 3313 salió de la estación de Bramberg sin autorización y sin esperar al cruce programado con el Z 3310, sin que existiera ninguna orden ni permiso verificable para la salida.",
+ "causas_sistemicas": "Visibilidad limitada por la geometría de la línea (curva) y por vegetación fuera del gálibo a lo largo del terraplén ferroviario. Posibles deficiencias en el procedimiento operativo Zugleitbetrieb para controlar las salidas no autorizadas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-07-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2696893,
+ "lng": 12.3446062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bramberg",
+ "estacion": "Bramberg"
+}

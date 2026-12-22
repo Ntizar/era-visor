@@ -1,0 +1,51 @@
+{
+ "id": "uk-331",
+ "pais": "GB",
+ "erail_id": "UK-331",
+ "md_es": "md-es/UK/2005/060324_R042006_Phipps_21102005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "04/2006",
+ "titulo": "Descarrilamiento de tranvía en Phipps Bridge, Croydon Tramlink, 21 de octubre de 2005",
+ "fecha_suceso": "2005-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Phipps Bridge",
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Wimbledon–Croydon (línea 1)",
+  "texto": "Agujas PBR02G en el cruce de vía única a doble vía, aproximante a la parada de tranvía Phipps Bridge, cerca de Merton"
+ },
+ "entidades": [
+  "Tramtrack Croydon Ltd (TCL)",
+  "Tram Operations Ltd (TOL)",
+  "Transport for London",
+  "Bombardier Transportation Ltd",
+  "Mowlem plc"
+ ],
+ "resumen": "El tranvía 2530, unidad articulada de 3 secciones con unos 45 pasajeros, circulaba hacia el este por la línea Wimbledon–Croydon cuando se descarriló al pasar por las agujas PBR02G en Phipps Bridge. Las agujas estaban incorrectamente establecidas para la ruta de la derecha y, al pasar el tranvía, saltaron a la posición normal provocando el descarrilamiento del bogie delantero. El conductor no reaccionó ante la indicación anormal del indicador de posición de las agujas (PPI). No hubo heridos y los servicios se restablecieron el mismo día.",
+ "causa_directa": "El conductor del tranvía no reaccionó ante la visualización de la indicación de «agujas no correctamente establecidas» en el indicador cercano a las agujas PBR02G y no detuvo el tranvía antes de llegar a las agujas.",
+ "causas_sistemicas": "Fallo de las agujas para volver a su posición normal tras el paso del tranvía anterior; característica de diseño que permitió que saltaran bajo el tranvía; fallo del personal de la sala de control para alertar a los conductores sobre el funcionamiento defectuoso de las agujas; escasa visibilidad de la visualización del indicador de posición de las agujas cuando no están establecidas correctamente.",
+ "recomendaciones": [
+  "Evaluar y mejorar la visibilidad de la indicación «anormal» del indicador de posición de los puntos (PPI) mediante medios adecuados, como la visualización de una barra blanca horizontal cuando los puntos no están colocados correctamente.",
+  "El gestor de la infraestructura y el contratista de mantenimiento deben revisar el régimen de inspección y mantenimiento de los puntos en el puente de Phipps para garantizar que los riesgos asociados al uso de puntos de resorte en dirección de frente a velocidades de hasta 40 km/h se controlan adecuadamente; extender lecciones aprendidas al resto del sistema Tramlink.",
+  "El gestor de la infraestructura y la empresa operadora deben completar conjuntamente su revisión del número y naturaleza de las alarmas recibidas en la sala de control, clasificándolas por riesgo y eliminando información innecesaria presentada a los controladores.",
+  "La empresa operadora debe revisar los procedimientos de la sala de control, teniendo en cuenta la carga de trabajo de los controladores, con especial referencia a las instrucciones relativas a los puntos que no están colocados correctamente, para garantizar respuesta rápida y adecuada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-10-21",
+ "titulo_erail": "Train derailment, 21/10/2005, Phipps Bridge, Croydon (United Kingdom)",
+ "ubicacion_erail": "Phipps Bridge, Croydon",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4033515,
+ "lng": -0.1821142,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Phipps Bridge",
+ "estacion": "Phipps Bridge"
+}

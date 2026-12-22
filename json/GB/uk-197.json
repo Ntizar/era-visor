@@ -1,0 +1,53 @@
+{
+ "id": "uk-197",
+ "pais": "GB",
+ "erail_id": "UK-197",
+ "md_es": "md-es/UK/2006/070718_R252007_Trooperslane_23042006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "25/2007",
+ "titulo": "Descarrilamiento de un regulador de balasto en Trooperslane, cerca de Carrickfergus, Irlanda del Norte",
+ "fecha_suceso": "2006-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Trooperslane",
+  "provincia": "Irlanda del Norte",
+  "pk": null,
+  "linea": "Larne",
+  "texto": "Paso a nivel con barrera de control manual (MCB) de Trooperslane, situado inmediatamente antes de la estación de Trooperslane, vía descendente"
+ },
+ "entidades": [
+  "Northern Ireland Railways",
+  "Plasser & Theurer Export von Bahnbaummaschinen Gesellschaft mbH",
+  "Plasser Machinery Parts and Services Ltd"
+ ],
+ "resumen": "Un tren de mantenimiento de Northern Ireland Railways, compuesto por un apisonador Plasser & Theurer serie 08 que remolcaba un regulador de balasto Plasser & Theurer Tipo USP 3000, salió del depósito de York Road en Belfast con destino a Whitehead. Aproximadamente a las 09:17 h, mientras circulaba a 33 mph (54 km/h), el brazo de torsión del regulador de balasto, que se había desprendido parcialmente, golpeó los paneles del paso a nivel de Trooperslane provocando el descarrilamiento del regulador. El apisonador no descarriló pero sufrió daños importantes. No hubo lesiones graves, aunque el guardafrenos sufrió un shock y moretones.",
+ "causa_directa": "El brazo de torsión que levantó el regulador de balasto de la vía tras golpear el tablero del paso a nivel de Trooperslane. La omisión del pasador de seguridad (chaveta) del pasador de fijación del brazo de torsión superior es la única causa del descarrilamiento.",
+ "causas_sistemicas": "La falta de un proceso de comprobación de la seguridad del brazo de torsión; la falta de referencia cruzada al manual de operaciones de Plasser & Theurer dentro del proceso de Inspección de Mantenimiento de Vehículos (VMI) y la falta de un documento específico de VMI relativo al regulador de balasto 315; la instalación de dos pernos donde el brazo de torsión se une al bastidor frontal, donde un único fallo podría causar un resultado catastrófico.",
+ "recomendaciones": [
+  "Procedimientos de mantenimiento de NIR",
+  "Instalación de sistemas de sujeción en todos los vehículos operativos con un brazo de reacción de par de torsión del tipo del incidente",
+  "Emisión de documentos operativos",
+  "Formación y desarrollo del personal de ingeniería e infraestructura de NIR, en particular en métodos de comunicación",
+  "Remolque de maquinaria sobre vía",
+  "Instalación de sistemas de monitorización y registro a bordo en las máquinas sobre vía",
+  "Cuestiones relativas a las relaciones de NIR con el RAIB tras un incidente",
+  "Derechos de acceso de Plasser & Theurer a la base de datos de notificación de incidentes nacionales para garantizar que la información de seguridad se comunique de manera eficiente"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-04-23",
+ "titulo_erail": "Train derailment, 23/04/2006, Trooperslane Crossing, County Antrim, Northern Ireland (United Kingdom)",
+ "ubicacion_erail": "Trooperslane Crossing, County Antrim, Northern Ireland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.7102216,
+ "lng": -5.8491318,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trooperslane",
+ "estacion": "Trooperslane"
+}

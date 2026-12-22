@@ -1,0 +1,44 @@
+{
+ "id": "no-100",
+ "pais": "NO",
+ "erail_id": "NO-100",
+ "md_es": "md-es/NO/2006/Molykkja_St._Eidsvoll-Dombasbanen_31.10.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/13",
+ "titulo": "Pasajeros en la vía durante evacuación del tren 319; tren 45 los detectó en estación de Molykkja, Eidsvoll–Dombås",
+ "fecha_suceso": "2006-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Molykkja",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea de Dovre / Dombåsbane",
+  "texto": "Vía 2 de la estación de Molykkja, tramo Hamar–Ringebu"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 31 de octubre de 2006, fuertes nevadas en el sur-este de Noruega detuvieron el tráfico ferroviario entre Hamar y Ringebu por árboles caídos sobre la catenaria. El tren regional 319 quedó detenido en la vía 1 de la estación de Molykkja. Se permitió que los pasajeros salieran a fumar por la vía 2 y, posteriormente, se inició la evacuación hacia autobuses sin cortar la vía al tráfico. El tren 45 entró en la vía 2 con permiso de paso, y el maquinista tuvo que frenar de emergencia al detectar a los pasajeros en la vía, deteniéndose a unos 30 metros. Nadie resultó herido.",
+ "causa_directa": "La vía 2 de la estación de Molykkja no fue cortada al tráfico por el director de circulación antes de que los pasajeros salieran del tren 319 para fumar y durante la posterior evacuación.",
+ "causas_sistemicas": "Falta de radio R-com y teléfono móvil en el conjunto tipo 69, lo que impuso una carga excesiva al maquinista como único canal de comunicación. Flujo de información triangular inadecuado entre despachador de trenes, jefe de turno Drops y maquinista, generando malentendidos sobre si la vía estaba cortada. Reglamento de circulación de trenes insuficiente en cuanto a normas de subida/bajada fuera del andén cuando los viajeros deben cruzar vías. Ausencia de línea directa entre Drops y los demás centros de despacho de trenes del país.",
+ "recomendaciones": [
+  "JB 2007/26T: A la Inspección Ferroviaria del Estado que aconseje a NSB AS implantar procedimientos que garanticen que el responsable de a bordo disponga siempre de equipos de comunicación adecuados.",
+  "JB 2007/27T: A la Inspección Ferroviaria del Estado que aconseje a NSB AS establecer buenas rutinas que garanticen que siempre se utilicen las vías de comunicación correctas en la gestión de incidencias.",
+  "JB 2007/28T: A la Inspección Ferroviaria del Estado que aconseje a Ferrocarriles de Noruega, con todos los operadores ferroviarios, establecer una línea de comunicación adecuada y rápida entre los centros de despacho de trenes y los centros de operaciones de todos los operadores.",
+  "JB 2007/29T: A la Inspección Ferroviaria del Estado que aconseje a Ferrocarriles de Noruega o a los operadores de tráfico de pasajeros elaborar un listado de estaciones adecuadas para la evacuación de viajeros e incluirlo en el plan de emergencias de cada tramo.",
+  "JB 2007/30T: A la Inspección Ferroviaria del Estado que aconseje a NSB AS valorar si sería conveniente establecer un procedimiento propio e independiente de evacuación en el capítulo de procedimientos de emergencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-10-31",
+ "titulo_erail": "Other, 31/10/2006, Eidsvoll - Dombåsbanen, Molykkja station. (Norway)",
+ "ubicacion_erail": "Eidsvoll - Dombåsbanen, Molykkja station.",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

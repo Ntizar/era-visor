@@ -1,0 +1,43 @@
+{
+ "id": "cz-793",
+ "pais": "CZ",
+ "erail_id": "CZ-793",
+ "md_es": "md-es/CZ/2009/Investigation_report_Tonaso-03092009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2758/2009/DI",
+ "titulo": "Descarrilamiento de 2 vagones durante maniobras en la vía lateral Vlečka Tonaso a.s. entre Ústí nad Labem sever y Povrly",
+ "fecha_suceso": "2009-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ústí nad Labem sever",
+  "provincia": null,
+  "pk": "0,091",
+  "linea": "Vlečka Tonaso a.s. (enlazada en la vía de circulación n.º 2 mediante el desvío n.º 1 en el pk 522,245 entre las estaciones Ústí nad Labem sever y Povrly)",
+  "texto": "Vía lateral Vlečka Tonaso a.s., vía n.º 48a, carril derecho, a 40,8 m de la punta de la aguja del desvío n.º 45"
+ },
+ "entidades": [
+  "ESON, s. r. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 3 de septiembre de 2009 se produjo el descarrilamiento de dos vagones vacíos durante una maniobra en la vía lateral Vlečka Tonaso a.s., entre las estaciones Ústí nad Labem sever y Povrly. La causa inmediata fue que el desvío n.º 45 no estaba conmutado para la dirección de circulación prevista de la maniobra, sino en posición de desvío hacia la vía n.º 48a. Los empleados del transportista ČD Cargo implicados carecían de la cualificación profesional exigida por el gestor de la vía. El gestor de la vía lateral incumplió la obligación de garantizar la formación sistemática del personal del transportista.",
+ "causa_directa": "Iniciación de una maniobra a través de un desvío que no estaba dispuesto para la dirección de circulación prevista, sino para la dirección de desvío (error operativo en la posición del desvío).",
+ "causas_sistemicas": "Los empleados del transportista no tenían la cualificación profesional necesaria ni habían superado los exámenes profesionales prescritos por el gestor de la vía. El transportista no elaboró la Documentación Tecnológica de Explotación de la Vía-Apartadero exigida por el contrato. El gestor de la vía-apartadero incumplió la obligación de garantizar la formación sistemática del personal del transportista y su actividad de control fue ineficaz.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-03",
+ "titulo_erail": "Train derailment, 03/09/2009, Siding Vlecka Tonaso a. s. (between Ústi nad Labem sever and Povrly stations), km 0,091, track No. 48a (Czech Republic)",
+ "ubicacion_erail": "Siding Vlecka Tonaso a. s. (between Ústi nad Labem sever and Povrly stations), km 0,091, track No. 48a",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6642373,
+ "lng": 14.0813958,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ústí nad Labem sever",
+ "estacion": "Ústí nad Labem sever"
+}

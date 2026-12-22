@@ -1,0 +1,42 @@
+{
+ "id": "ie-4890",
+ "pais": "IE",
+ "erail_id": "IE-4890",
+ "md_es": "md-es/IE/2015/IE 12.09.2015 R2016002_Dangerous_Occurrence_Ballybrophy_Portlaoise_150912.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-002",
+ "titulo": "Suceso peligroso entre Ballybrophy y Portlaoise por paso de tren sin aviso al personal en vía adyacente",
+ "fecha_suceso": "2015-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Laois",
+  "pk": "54 millas (MP)",
+  "linea": "Dublín–Cork",
+  "texto": "Vías ascendente y descendente de Dublín a Cork, cerca del hito kilométrico 54 MP"
+ },
+ "entidades": [
+  "Balfour Beatty Rail Ireland (BBRI)",
+  "Iarnród Éireann (IÉ)",
+  "Commission for Railway Regulation (CRR)"
+ ],
+ "resumen": "El 12 de septiembre de 2015, un equipo conjunto de BBRI e IÉ realizaba trabajos de limpieza de balasto bajo una Ocupación T3 en las vías Dublín-Cork cerca del MP 54. El Boletín Semanal indicaba que la Ocupación T3 debía acortarse hasta las 05:20 h para dar paso al Trabajo en Vía Única (SLW), pero el personal en la zona no fue informado de los cambios horarios. A las 05:40 h, mientras el equipo intentaba reparar la limpiadora de balasto, pasó por la zona el Tren J207 de pasajeros vacío sin que se hubiera avisado al personal. Afortunadamente no hubo víctimas, pero existía potencial de peligro grave.",
+ "causa_directa": "El Supervisor de Ingeniería (ES2) informó a la Persona a Cargo de la Ocupación (PICOP) y al Agujero de Enclavamiento que la vía descendente estaba despejada para los trenes, sin informar a los empleados de limpieza de balasto sobre la introducción de los arreglos de SLW, lo que permitió el paso del Tren J207 junto a la zona de trabajo sin previo aviso al personal.",
+ "causas_sistemicas": "No existe una advertencia en el Formulario de Charla de Seguridad del Sitio para asegurar que todo el personal conozca el contenido del actual Boletín Semanal de IÉ. Además, la Hoja de Asignación de Recursos preparada por el Equipo de Planificación de Infraestructuras de IÉ no fue eficaz para garantizar que el personal programado se presentara al servicio, y hubo discrepancia entre el número de empleados asignados y los realmente presentes en el sitio.",
+ "recomendaciones": [
+  "IÉ-IM debería revisar el procedimiento de Instrucciones de Seguridad en Obra para asegurar que todo el personal haya tomado conocimiento de la información contenida en el Boletín Semanal pertinente.",
+  "IÉ-IM debería revisar el método de asignación y responsabilidad para los operarios generales detallados para las zonas de trabajo, para asegurar que haya personal suficiente en obra para realizar los deberes requeridos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-09-12",
+ "titulo_erail": "Operational event, 12-09-15, Ballybrophy - Portlaoise (Ireland)",
+ "ubicacion_erail": "Ballybrophy - Portlaoise",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

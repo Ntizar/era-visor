@@ -1,0 +1,48 @@
+{
+ "id": "cz-6320",
+ "pais": "CZ",
+ "erail_id": "CZ-6320",
+ "md_es": "md-es/CZ/2020/CZ-6320 - Final_report_Mstetice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2399/2020/DI",
+ "titulo": "Desplazamiento no controlado de 32 vagones desde vía privada KERACLAY Nehvizdy a estación Mstětice con descarrilamiento y colisiones",
+ "fecha_suceso": "2020-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mstětice",
+  "provincia": null,
+  "pk": "1,306 – inicio del desplazamiento; 0,105 – descarrilamiento; 0,070 – paso a nivel P3613",
+  "linea": "vía privada KERACLAY Nehvizdy – estación Mstětice",
+  "texto": "Vía privada KERACLAY Nehvizdy, pk 1,306 (inicio del desplazamiento), pk 0,105 (descarrilamiento sobre aguja VkS1), pk 0,070 (paso a nivel P3613 en estación Mstětice)"
+ },
+ "entidades": [
+  "DBV-ITL, s. r. o.",
+  "ČD Cargo, a. s.",
+  "Správa železnic, státní organizace"
+ ],
+ "resumen": "El 14 de agosto de 2020 se produjo el desplazamiento no controlado de un grupo de 32 vagones de carga estacionados en la vía privada KERACLAY Nehvizdy. Los vagones descendieron por la pendiente hasta la estación de ferrocarril de enlace Mstětice, donde los 7 primeros descarrilaron al pasar sobre la aguja de desvío VkS1 no plegada. Posteriormente, los vagones descarrilados colisionaron con un automóvil en el paso a nivel P3613, con el edificio de la caseta de señales St. 1 y con los postes de la catenaria n.º 11 y 11A. El suceso dejó una persona herida y daños materiales por 3 569 903 CZK.",
+ "causa_directa": "Insuficiente aseguramiento de los vehículos ferroviarios contra el desplazamiento no controlado.",
+ "causas_sistemicas": "No garantizar la seguridad mediante los procedimientos tecnológicos del gestor de la infraestructura DBV-ITL, s. r. o., al no garantizar el número establecido de porcentajes de frenado requeridos para la pendiente determinada de la vía. No tener en cuenta la reducción del efecto de frenado del freno de mano de los vehículos ferroviarios estacionados a largo plazo en los procedimientos tecnológicos uniformes del transportista ČD Cargo, a. s.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario (NSA): garantizar que se elimine de las normativas vigentes de los gestores de infraestructura el procedimiento de aseguramiento de los vehículos contra la marcha incontrolada mediante peso de frenado, o al menos reevaluar los porcentajes de frenado requeridos para los distintos intervalos de pendiente de la vía.",
+  "Al Organismo Ferroviario (NSA): garantizar que, en el caso de vagones estacionados a largo plazo, se compense mediante procedimientos tecnológicos uniformes de los transportistas la reducción demostrable del efecto de frenado.",
+  "Al Organismo Ferroviario (NSA): garantizar que el transportista disponga de información sobre si los vagones se ponen en servicio tras un estacionamiento a largo plazo, incluso si proceden de otro transportista extranjero, y en caso contrario tratarlos como estacionados a largo plazo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-08-14",
+ "titulo_erail": "Train derailment, 14-08-20, Keraclay Nehvizdy siding (Czech Republic) ",
+ "ubicacion_erail": "KERACLAY Nehvizdy siding",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1360055,
+ "lng": 14.6896115,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mstětice",
+ "estacion": "Mstětice"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-240712",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2012/Untersuchungsbericht-240712.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2012-09/00205",
+ "titulo": "Descarrilamiento del IC 2312 en la salida de la vía 10 de la estación central de Stuttgart Hbf (24.07 y 29.09.2012)",
+ "fecha_suceso": "2012-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stuttgart Hbf",
+  "provincia": null,
+  "pk": "0,600",
+  "linea": null,
+  "texto": "Vía 10, zona de agujas 211, 218, 227, 228, 230 y 212 durante la salida"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El IC 2312 descarriló el 24.07.2012 a las 11:38 h y nuevamente el 29.09.2012 a las 11:42 h al salir por la vía 10 de la estación central de Stuttgart. En ambos casos la composición constaba de 11 vagones con unidad motriz empujadora serie 101. El descarrilamiento afectó a la unidad motriz y a dos o más vagones, con daños considerables en la superestructura de la vía y las instalaciones de señalización. La causa principal fue la rotura de los platos de los topes de los vagones provocada por las fuerzas de compresión generadas al pasar por una curva en S con radios estrechos (190 m) y rectas intermedias muy cortas (6 m). Un tercer descarrilamiento de un tren de pruebas el 09.10.2012 permitió confirmar el mecanismo del suceso.",
+ "causa_directa": "Rotura de los platos de los topes de los vagones WRmz y Avmz por fuerzas de compresión excesivas generadas al circular por la curva en S con radios de 190 m y recta intermedia de solo 6 m entre las agujas, lo que provocó el sobrepaso de los topes y el descarrilamiento.",
+ "causas_sistemicas": "La geometría de la vía de salida desde la vía 10 presentaba desviaciones de los valores reglamentarios (radios pequeños, rectas intermedias cortas, agujas de cruce pronunciadas concentradas en una zona limitada), motivadas en particular por consideraciones económicas. Los topes de los vagones estaban construidos según la norma UIC 528 de 1968 y no se adaptaron a los nuevos requisitos derivados del procedimiento de explotación en servicio de empuje ni a las exigencias de la edición vigente (UIC 528 VE, 1991). Existían deficiencias en el mantenimiento y en la evaluación de resultados de inspección de la infraestructura.",
+ "recomendaciones": [
+  "Revisión y concreción de la norma Ril 800.0110 y Ril 800.0120 para regular más estrictamente los trazados fuera de los valores estándar y las especificaciones deseadas. Destinatario: DB Netz AG.",
+  "Investigaciones más exhaustivas sobre la verificación general de la idoneidad del tipo de tope en vagones de viajeros largos en maniobras de empuje, considerando las fuerzas de sujeción y todos los parámetros límite posibles. Si no se demuestra la idoneidad, no volver a utilizar este tipo de tope. Destinatario: EVU."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7852549,
+ "lng": 9.1836566,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stuttgart Hbf",
+ "estacion": "Stuttgart Hbf"
+}

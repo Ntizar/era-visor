@@ -1,0 +1,49 @@
+{
+ "id": "si-10875",
+ "pais": "SI",
+ "erail_id": "SI-10875",
+ "md_es": "md-es/SI/2018/si-10875 - final report, postaja kresnice, 14. 8. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-24/2018/3",
+ "titulo": "Descarrilamiento del tren internacional de pasajeros n.º 499 en el cambio R-1 de la estación de Kresnice, Eslovenia",
+ "fecha_suceso": "2018-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kresnice",
+  "provincia": null,
+  "pk": null,
+  "linea": "Jesenice — Dobova (frontera estatal)",
+  "texto": "Cambio R-1, salida desde vía n.º 3 hacia vía ciega n.º 103, lado «A» de la estación de Kresnice"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura, d.o.o.",
+  "SŽ-Potniški promet, d.o.o.",
+  "SŽ-Tovorni promet, d.o.o.",
+  "SŽ-VIT, d.o.o."
+ ],
+ "resumen": "El 14 de agosto de 2018 a las 7:20, el tren internacional de pasajeros n.º 499 (EuroNight Múnich–Zagreb) descarriló en el cambio R-1 de la estación de Kresnice, Eslovenia. El jefe de circulación de la estación configuró incorrectamente la mesa de enclavamiento ERSV al no anular la ruta de paso del tren anterior, lo que impidió establecer la ruta de salida correcta. En lugar de ello, autorizó la salida con la señal inservible sin proteger la ruta, y el tren entró por error en la vía ciega n.º 103, embistiendo el cambio R-1 en posición «En vía». El maquinista también tenía poca experiencia y no redujo suficientemente la velocidad ante condiciones visuales limitadas.",
+ "causa_directa": "Manejo incorrecto del equipo ERSV por parte del jefe de circulación de la estación de Kresnice, que no anuló la ruta de paso del tren n.º 5055 antes de configurar la ruta para el tren n.º 499, provocando que el sistema no permitiera la ruta de salida correcta y que el tren entrara en la vía ciega n.º 103.",
+ "causas_sistemicas": "Inexperiencia tanto del jefe de circulación (5 meses de antigüedad laboral) como del maquinista (1,5 meses). Deficiencias en el proceso de examen profesional práctico para trabajadores con tareas críticas para la seguridad, con evaluación subjetiva y falta de estandarización entre candidatos.",
+ "recomendaciones": [
+  "Para SŽ-Infrastruktura, d.o.o.: Elaborar un banco de preguntas y respuestas para la parte práctica del examen profesional para cada tipo de equipo de señalización y seguridad, para verificar de manera más eficaz los conocimientos del candidato.",
+  "Para SŽ-VIT d.o.o. (tracción para SŽ-Potniški promet y SŽ-Tovorni promet): Incluir en la formación profesional periódica regular temas sobre la dinámica de conducción del tren cuando el equipo de señalización está averiado y la visibilidad está limitada por condiciones meteorológicas y obstáculos junto a la vía.",
+  "Para transportistas y administradores: Prescribir mediante el SVU (sistema de gestión segura) procedimientos para identificar deficiencias de conocimiento en trabajadores con tareas críticas para la seguridad antes de su incorporación al proceso de trabajo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-08-14",
+ "titulo_erail": "Train derailment, 14/8/2018, Kresnice station, derailer R-1 on track No. 103 (km 541.608)",
+ "ubicacion_erail": "Kresnice station, derailer R-1 on track No. 103 (km 541.608)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1029254,
+ "lng": 14.7917711,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kresnice",
+ "estacion": "Kresnice"
+}

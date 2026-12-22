@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20140731-sub-sch-eub-795-344-2-7-2013",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20140731_SUB_SCH_EUB_795.344 2.7.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.344-IV/BAV/UUB/SCH/2013",
+ "titulo": "Descarrilamiento del tren Z 46695 en la estación de Bruck an der Leitha (Austria) el 2 de julio de 2013",
+ "fecha_suceso": "2013-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bruck an der Leitha",
+  "provincia": null,
+  "pk": "41,685",
+  "linea": null,
+  "texto": "Estación de Bruck an der Leitha, km 41,685, zona de la aguja 203 junto a pantalla acústica"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "El tren Z 46695 descarriló en la estación de Bruck an der Leitha el 2 de julio de 2013. Los primeros doce vagones del conjunto descarrilaron en el km 41,685 y el vagón 13 embistió por detrás al vagón 12. La causa fue un desplazamiento de la vía provocado por una ejecución no conforme a la normativa del lecho de balasto y un aumento de temperatura microclimático en el área de la pantalla acústica. El tren Z 2642 detectó el desplazamiento y lo comunicó al Fdl, pero la deficiente calidad de transmisión en la radio GSM-R impidió que el peligro fuera comprendido. Aun así, se autorizó el paso del Z 46695 sin restricciones.",
+ "causa_directa": "Una ejecución de trabajos de vía no conforme a la normativa provocó, junto con un aumento de temperatura microclimático causado por la pantalla acústica, un desplazamiento de la vía. Debido a la deficiente calidad de transmisión en la radio GSM-R, la comunicación del peligro no fue comprendida por el Fdl, y se autorizó la circulación del Z 46695 sin restricciones, en contra de las disposiciones del gestor de infraestructura.",
+ "causas_sistemicas": "Deficiente calidad de transmisión en la radio GSM-R; falta de comprensión/reconocimiento del peligro operativo por parte del Fdl pese a los intentos de contacto; incumplimiento de las disposiciones DV V3 §85 y de la instrucción sobre daños detectados en instalaciones de ÖBB Infrastruktur AG; posibles insuficiencias en la normativa operativa para alertar sobre peligros operativos inminentes.",
+ "recomendaciones": [
+  "A 2014/026: Comprobar si con una formulación prevista en la normativa, como por ejemplo «PELIGRO OPERATIVO», se alerta a todos los intervinientes sobre la situación. Dirigida a IM.",
+  "A 2014/027: Comprobar si, en la construcción de vías soldadas sin juntas en el área de pantallas acústicas, deben tenerse en cuenta las influencias térmicas de origen microclimático. Dirigida a IM.",
+  "A 2014/028: Comprobar si todas las instrucciones vigentes del IM deben incluirse en una normativa recopilada (p. ej., manual de instrucciones). Dirigida a IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-07-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0188811,
+ "lng": 16.7810454,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bruck an der Leitha",
+ "estacion": "Bruck an der Leitha"
+}

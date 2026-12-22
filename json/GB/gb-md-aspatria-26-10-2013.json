@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-aspatria-26-10-2013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/Aspatria 26 10 2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2014",
+ "titulo": "Intrusión de un vehículo comercial descontrolado en la vía en Aspatria, Cumbria",
+ "fecha_suceso": "2013-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Aspatria",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Workington–Carlisle (línea de Carlisle a Maryport y Workington)",
+  "texto": "Inmediatamente al este del puente 49 (túnel de Aspatria), punto 8 millas 40 cadenas de la vía doble Workington a Carlisle; el vehículo entró frente a la intersección B5299 Brayton Road / A596 Lawson Street, bloqueando la vía ascendente y quedando en contacto con la descendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Consejo del Condado de Cumbria",
+  "Connect CNDR Limited",
+  "Balfour Beatty Regional Civil Engineering Limited",
+  "Department for Transport",
+  "Office of Rail Regulation",
+  "RSSB"
+ ],
+ "resumen": "El sábado 26 de octubre de 2013 a las 10:01 horas, un vehículo comercial Nissan Cabstar sin conductor, estacionado cuesta arriba en la B5299 Brayton Road (Aspatria), se descontroló y rodó cuesta abajo. Cruzó la carretera principal A596 Lawson Street, rompió la valla perimetral de madera del ferrocarril y bajó por el lateral del corte hasta la vía, bloqueando la vía ascendente y quedando en contacto con la descendente. El tren de pasajeros de las 09:39 de Carlisle a Lancaster (2C42) se aproximaba, pero se detuvo a unos 2,4 km del lugar tras recibir una llamada de emergencia del Control de Ruta de Network Rail, avisado por la Policía de Cumbria. No hubo colisión ni daños en la infraestructura salvo la valla; el conductor del vehículo sufrió lesiones leves al caer mientras lo perseguía.",
+ "causa_directa": "El vehículo de carretera sin vigilancia se descontroló bajando por la B5299 Brayton Road hacia el ferrocarril, y ni el bordillo de la carretera ni la valla de madera del límite ferroviario frente a la intersección con la A596 Lawson Street impidieron que entrara en la infraestructura ferroviaria.",
+ "causas_sistemicas": "El proceso de clasificación de riesgos de la guía del DfT «Managing the accidental obstruction of the railway by road vehicles» (2003) no describe cómo evaluar el riesgo de un vehículo que pierde el control en una carretera secundaria con pendiente descendente hacia el ferrocarril, ni cómo combinar ese riesgo con el de intrusión desde la carretera principal para obtener una puntuación global; por ello el emplazamiento no había sido identificado ni mitigado.",
+ "recomendaciones": [
+  "Al Department for Transport, en coordinación con las autoridades de carreteras y los gestores de infraestructura ferroviaria: revisar y enmendar la guía de 2003 «Managing the accidental obstruction of the railway by road vehicles» para que el proceso de clasificación de riesgos tenga en cuenta los vehículos en carreteras secundarias, incluidos los sin vigilancia que descienden cuesta abajo hacia el ferrocarril, describiendo cómo derivar e integrar ese riesgo en la puntuación global.",
+  "A los gestores de infraestructura ferroviaria junto con las autoridades de carreteras: tras la Recomendación 1, aplicar la nueva guía mediante un plan con plazo para revisar las puntuaciones de riesgo de los emplazamientos con riesgo significativo procedente de carreteras secundarias (en especial vehículos que ruedan cuesta abajo hacia la vía) e implantar las medidas de mitigación adicionales justificadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Otras acciones comunicadas: Network Rail estaba diseñando una barrera de seguridad frente a la intersección B5299/A596, con financiación compartida con la autoridad de carreteras. El informe cita sucesos similares (Bingley, Healey Avenue, Totnes, Alresford, Clarkston, Church Brampton y North Rode) y recomendaciones previas de los informes RAIB 25/2012 y 33/2009.",
+ "fecha": "2013-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.7590867,
+ "lng": -3.3316516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aspatria",
+ "estacion": "Aspatria"
+}

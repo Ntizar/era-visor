@@ -1,0 +1,48 @@
+{
+ "id": "fr-md-rapport-maille-020212",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2012/Rapport_Maille-020212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2012-002",
+ "titulo": "Alcance de dos trenes de mercancías ocurrido el 1 de febrero de 2012 en Maillé (Indre-et-Loire)",
+ "fecha_suceso": "2012-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "alcance",
+ "ubicacion": {
+  "estacion": "Maillé",
+  "provincia": "Indre-et-Loire",
+  "pk": "275,392",
+  "linea": "Saint-Pierre-des-Corps–Poitiers",
+  "texto": "Vía 1, un poco antes de la estación de Maillé, entre las señales 57 y 2321"
+ },
+ "entidades": [
+  "SNCF",
+  "Colas Rail",
+  "Euro Cargo Rail",
+  "Réseau Ferré de France"
+ ],
+ "resumen": "El 1 de febrero de 2012, tras una rotura de raíl en el PK 280,300 de la línea Saint-Pierre-des-Corps a Poitiers que inmovilizó un TGV en la vía 1, dos trenes de mercancías quedaron detenidos esperando autorización para circular en sentido contrario por la vía 2. El tren de mercancías n.º 60429 de Euro Cargo Rail, que circulaba en marcha a la vista tras franquear la señal 57 con semáforo, chocó a 20 km/h contra el tren n.º 444701 de Colas Rail, detenido a unos 60 metros delante. No hubo heridos. El primer vagón del tren n.º 60429 se encajó bajo la locomotora, descarrilando e invadiendo la vía 2.",
+ "causa_directa": "Frenado tardío del conductor del tren n.º 60429 que circulaba en marcha a la vista; aunque activó el freno de emergencia, la distancia de unos sesenta metros era insuficiente para evitar la colisión.",
+ "causas_sistemicas": "Probable bajada de vigilancia del conductor; no se identificó ningún factor objetivo que explicara la falta de atención. Las comunicaciones de seguridad post-accidente se realizaron mayoritariamente por teléfono sin registro ni trazabilidad.",
+ "recomendaciones": [
+  "Recomendación R1 (RFF, SNCF): Garantizar el registro y la trazabilidad de las comunicaciones de seguridad de los reguladores y agentes de circulación a partir de sus teléfonos fijos de servicio.",
+  "Invitación a los explotadores ferroviarios de la red nacional: Recordar a sus conductores los requisitos de seguridad asociados a la circulación en marcha a la vista, en particular vigilancia y control de velocidad, a fin de poder detenerse antes de cualquier señal u obstáculo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.0535738,
+ "lng": 0.5830488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Maillé",
+ "estacion": "Maillé"
+}

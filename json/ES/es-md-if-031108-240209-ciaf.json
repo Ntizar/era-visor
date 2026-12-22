@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-031108-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-031108-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0057/2008",
+ "titulo": "Arrollamiento de una persona que cruzaba la vía en la estación de Cardedeu, línea Portbou Cerbere-Barcelona Sant Andreu Comtal",
+ "fecha_suceso": "2008-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Cardedeu",
+  "provincia": "Barcelona",
+  "pk": "143,105",
+  "linea": "270 Portbou Cerbere-Barcelona Sant Andreu Comtal",
+  "texto": "P.K. 143,105, a la altura del edificio de viajeros, trayecto Barcelona Sant Andreu Comtal a Sant Celoni"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 3 de noviembre de 2008 a las 20:29 horas, el tren de viajeros de cercanías 15818 de Renfe Operadora arrolló a una mujer de 62 años que cruzaba la vía en la estación de Cardedeu, sin estar autorizada para ello. La víctima falleció en el acto. El maquinista accionó el freno de emergencia y el silbato al percatarse de la presencia de la persona, pero no pudo evitar el impacto. El material rodante y la infraestructura funcionaron correctamente.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por el lugar por donde pasaba el tren, sin estar autorizado para ello.",
+ "causas_sistemicas": "Junto a las vías existe un aparcamiento para automóviles en el que no existe ninguna valla o muro que impida el acceso a las vías, facilitando que muchos usuarios accedan directamente a la estación cruzando las vías.",
+ "recomendaciones": [
+  "Se recomienda estudiar, por parte de la autoridad competente, la necesidad de vallar la zona del aparcamiento de la estación, para impedir el libre acceso a las vías desde el mismo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

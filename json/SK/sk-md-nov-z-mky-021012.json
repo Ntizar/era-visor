@@ -1,0 +1,47 @@
+{
+ "id": "sk-md-nov-z-mky-021012",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/Nové_Zámky-021012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "24751/2012-SŽDD/z.67541",
+ "titulo": "Rotura de la aguja en el desvío n.º 524 durante maniobras en la estación de Nové Zámky",
+ "fecha_suceso": "2012-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nové Zámky",
+  "provincia": null,
+  "pk": "143,983",
+  "linea": "Szob MÁV – Štúrovo – Bratislava estación principal",
+  "texto": "Desvío n.º 524 en el ámbito del haz de clasificación de la ŽST Nové Zámky, km 143,983"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "BRYNTIN RAIL"
+ ],
+ "resumen": "Durante unas maniobras arbitrarias con la unidad motriz HDV n.º 448 079 4 del operador BRYNTIN RAIL en la estación de Nové Zámky, el maquinista aceptó erróneamente la señal «Maniobra permitida» en la señal de entrada Se 412 y puso en movimiento la locomotora sin la debida autorización, provocando la rotura del gancho final de la cerradura mecánica del desvío n.º 524. El maquinista detuvo la unidad en el desvío n.º 519 pero abandonó el lugar del suceso sin someterse a la prueba de alcoholimetría ni esperar la autorización de los investigadores. Los daños materiales ascendieron a 50,00 € en equipos de infraestructura de ŽSR.",
+ "causa_directa": "El maquinista J. G., empleado de BRYNTIN RAIL, inició de forma arbitraria las maniobras sin la debida notificación ni autorización, aceptando erróneamente la señal «Maniobra permitida» en la señal Se 412, lo que provocó la rotura de la aguja del desvío n.º 524.",
+ "causas_sistemicas": "No se detectaron causas sistémicas relacionadas con conocimientos técnicos, procedimientos, mantenimiento ni con el marco legal y el sistema de gestión de seguridad.",
+ "recomendaciones": [
+  "Al transportista BRYNTIN RAIL: adoptar medidas respecto a los empleados e instruirles sobre la norma ŽSR Z 17 Accidentes e incidentes extraordinarios, artículo 146, relativo a la obligación de permanecer en el lugar del accidente hasta prestar declaración ante los investigadores.",
+  "Al transportista BRYNTIN RAIL: evaluar la posibilidad de imponer al maquinista J. G. una medida de prohibición de ejercer la actividad de maquinista durante dos años, conforme a la Ley n.º 514/2009 Coll., § 42, apartado (3).",
+  "Al transportista BRYNTIN RAIL: comunicar al MDVRR SR el cumplimiento de las tareas impuestas así como las medidas adoptadas, plazo hasta el 31.12.2012."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El maquinista J. G. abandonó el lugar del suceso sin someterse a la prueba de alcoholimetría ni esperar la autorización de los investigadores de ŽSR y de la PZ SR. El accidente es objeto de investigación por parte de la PZ SR, Sección de Policía Ferroviaria de Nové Zámky.",
+ "fecha": "2012-10-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9955497,
+ "lng": 18.1734243,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nové Zámky",
+ "estacion": "Nové Zámky"
+}

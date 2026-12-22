@@ -1,0 +1,41 @@
+{
+ "id": "cz-5431",
+ "pais": "CZ",
+ "erail_id": "CZ-5431",
+ "md_es": "md-es/CZ/2017/CZ 20.09.2017 ZZ Olomouc hl. n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3285/2017/DI",
+ "titulo": "Colisión del tren Os 3530 con un camión en el paso a nivel P7519 en la estación Olomouc hlavní nádraží",
+ "fecha_suceso": "2017-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Olomouc hl. n.",
+  "provincia": null,
+  "pk": "0,580",
+  "linea": "Opava východ – Olomouc hl. n.",
+  "texto": "Estación de viajeros Olomouc hl. n., ámbito Bělidla, prolongación de la vía de estación n.º 301, paso a nivel P7519"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 20 de septiembre de 2017 a las 4:49 h, el tren regional de pasajeros Os 3530 colisionó con un camión que entró indebidamente en el paso a nivel P7519 de la estación Olomouc hl. n., pese a que el dispositivo de seguridad del paso a nivel estaba emitiendo advertencia luminosa y acústica. El maquinista detectó al camión y accionó la bocina y el frenado de acción rápida, pero la distancia era insuficiente para detenerse; la colisión se produjo a 33 km/h. El resultado fue de 11 heridos y daños por 1 987 079 Kč. La causa inmediata fue la entrada no autorizada del camión en el paso a nivel ignorando la señalización de aviso.",
+ "causa_directa": "Entrada indebida del camión en el paso a nivel P7519 en el momento en que se aproximaba el tren Os 3530 y se emitía la señalización luminosa y acústica de aviso por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No se constató ninguna causa originada en el marco legal ni en el uso del sistema de garantía de la seguridad. Como causas fundamentales se señala la no atención del conductor del camión a la señalización luminosa y acústica de aviso y su falta de precaución antes del paso a nivel.",
+ "recomendaciones": [
+  "Al Drážní úřad: adoptar una medida encaminada a garantizar la realización de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyecte, instale y apruebe el dispositivo de seguridad luminoso complementado con barreras.",
+  "Al Drážní úřad: adoptar una medida que garantice la complementación del paso a nivel P7519, actualmente protegido con un dispositivo de seguridad luminoso, con barreras que reduzcan la probabilidad de que un conductor entre en el paso a nivel cuando no responda a la señalización luminosa en estado de aviso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-09-20",
+ "titulo_erail": "Level crossing accident, 20-09-17, open line between Bystrovany - Olomouc hl. n. stations (Czech Republic)",
+ "ubicacion_erail": "open line between Bystrovany - Olomouc hl. n. stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-raport-final-bystricka-14-01-2013",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2013/Raport_final_Bystricka 14 01 2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-134/2013/DI",
+ "titulo": "Pasajera arrastrada con las puertas del tren Os 3229 en la estación-parada de carga Bystřička (República Checa)",
+ "fecha_suceso": "2013-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bystřička",
+  "provincia": null,
+  "pk": "32,602",
+  "linea": null,
+  "texto": "1.ª vía de tráfico, estación-parada de carga Bystřička"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de enero de 2013, una pasajera fue atrapada por las puertas de acceso traseras derechas del último vehículo ferroviario del tren regional Os 3229 y arrastrada al poner el tren en marcha en la estación-parada de carga Bystřička. La maquinista puso en movimiento el tren sin comprobar visualmente que todas las puertas estuvieran correctamente cerradas. La pasajera resultó con lesión grave. El informe concluye que la causa fundamental fue un error involuntario del maquinista influido por el desconocimiento y la indiferencia, agravado por la ausencia de un dispositivo de seguridad que impidiera la puesta en marcha con las puertas abiertas.",
+ "causa_directa": "Puesta en marcha del tren Os 3229 en la estación-parada de carga Bystřička con una pasajera atrapada por las puertas de acceso traseras derechas del último vehículo ferroviario del tren.",
+ "causas_sistemicas": "Ausencia de un dispositivo (elemento de seguridad) que impidiera la puesta en marcha del tren cuando las puertas de acceso no están cerradas y el indicador de estado en la cabina señala apertura. Error no consciente del maquinista influenciado por desconocimiento e indiferencia.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: incorporar al sistema de niveles de mantenimiento inferiores de los DV de las series 460 y 063 una verificación periódica de la función de la señalización de cierre de las puertas de acceso mediante el atrapamiento de un obstáculo entre perfiles de goma.",
+  "A České dráhy, a. s.: establecer los parámetros límite del obstáculo atrapado entre perfiles de goma de las puertas de los DV de las series 460 y 063 que impidan el cierre correcto de las puertas.",
+  "A České dráhy, a. s.: completar el circuito de selección de marchas del HDV de la serie 460 con un dispositivo que impida la selección de marchas (puesta en marcha) al señalizar la apertura de las puertas de acceso.",
+  "A České dráhy, a. s.: hasta completar el circuito anterior, incorporar a los procedimientos tecnológicos uniformes la obligación del maquinista de comprobar visualmente a lo largo de la composición (no por retrovisores) el cierre de todas las puertas y la finalización segura del ascenso y descenso de pasajeros.",
+  "A la Autoridad Ferroviaria: adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores por todos los transportistas que utilicen DV de las series 460, 560 y 063."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.417188,
+ "lng": 17.958707,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bystřička",
+ "estacion": "Bystřička"
+}

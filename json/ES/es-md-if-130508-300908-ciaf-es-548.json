@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-130508-300908-ciaf-es-548",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-130508-300908-CIAF_ES-548.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0015/2008",
+ "titulo": "Arrollamiento de una persona en el paso entarimado del apeadero de Hernani Centro (Guipúzcoa)",
+ "fecha_suceso": "2008-05-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Hernani Centro",
+  "provincia": "Guipúzcoa",
+  "pk": "615,049",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Paso entarimado del apeadero de Hernani Centro, vía I, trayecto Andoaín–Hernani, curva a derecha en sentido de kilometración"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 13 de mayo de 2008 a las 16:35 h, el tren de viajeros de larga distancia 401 de Renfe Operadora arrolló a una joven que cruzaba por el paso entarimado del apeadero de Hernani Centro. La víctima, pasajera de otro tren del que se acababa de apear, cruzó sin mirar y con auriculares puestos, sin percatarse de la aproximación del tren. El maquinista hizo sonar el silbato y accionó la seta de urgencia al percatarse, pero no pudo evitar el arrollamiento. La joven falleció a las 18:30 h.",
+ "causa_directa": "El accidente tuvo su origen en el cruce de la víctima por el paso entarimado sin darse cuenta de que el tren 401 se aproximaba por la vía I.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Fomentar campañas de sensibilización ciudadana para el uso responsable de las instalaciones ferroviarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

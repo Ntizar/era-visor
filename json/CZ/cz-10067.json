@@ -1,0 +1,43 @@
+{
+ "id": "cz-10067",
+ "pais": "CZ",
+ "erail_id": "CZ-10067",
+ "md_es": "md-es/CZ/2021/CZ-10067 - Investigation_Report_Stramberk.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1656/2021/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 23121 por vía incorrectamente establecida en la estación de Štramberk",
+ "fecha_suceso": "2021-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Štramberk",
+  "provincia": null,
+  "pk": "19,771",
+  "linea": "Sedlnice – Veřovice",
+  "texto": "Vía ferroviaria categoría regional Sedlnice – Veřovice, estación de Štramberk, semáforo principal (de entrada) S, pk 20,346. Inicio de circulación en bifurcación en desvío n.º 18, pk 19,775; lugar del descarrilamiento en desvío n.º 18, pk 19,771."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de junio de 2021 a las 22:39 h, el tren regional de pasajeros Os 23121 accedió a la estación de Štramberk por una vía de tren incorrectamente establecida. El desvío n.º 18 no se encontraba en la posición correcta para dicha vía, lo que provocó una circulación en bifurcación y el posterior descarrilamiento del tren. No hubo daños personales; el daño material total ascendió a 32 681 Kč.",
+ "causa_directa": "Permiso de entrada del tren Os 23121 en la estación de Štramberk por una vía de tren incorrectamente establecida, al no encontrarse el desvío n.º 18 en la posición correcta como consecuencia de la no realización de las operaciones de tráfico y procedimientos de trabajo prescritos, consistente en no comprobar el correcto establecimiento del desvío n.º 18.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-14",
+ "titulo_erail": "Train derailment, 14-06-2021, Štramberk station,Czech Republic",
+ "ubicacion_erail": "Štramberk station, Switch No. 18, km 19,776",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5828496,
+ "lng": 18.1322888,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Štramberk",
+ "estacion": "Štramberk"
+}

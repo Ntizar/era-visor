@@ -1,0 +1,52 @@
+{
+ "id": "pl-md-pl-10736-raport-pkbwk-04-2026-wroc-aw-nadodrze-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2025/pl-10736 - raport_pkbwk_04_2026 wrocław nadodrze_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2026",
+ "titulo": "Colisión de maniobra SPRT con vigilante de seguridad en la estación de Wrocław Nadodrze, vía n.º 209, desvío n.º 205",
+ "fecha_suceso": "2025-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wrocław Nadodrze",
+  "provincia": null,
+  "pk": "161.089",
+  "linea": "línea ferroviaria n.º 143 Kalety – Wrocław Popowice WP2",
+  "texto": "vía n.º 209, desvío n.º 205, base SPRT (Tren de Rescate Técnico Especial), dentro del área gestionada por PKP PLK S.A., Planta de Línea Ferroviaria de Wrocław"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "Wolf Służba Ochrony Sp. z o.o."
+ ],
+ "resumen": "El 6 de octubre de 2025 a las 11:45 h, una maniobra de tren de rescate técnico especial (SPRT) colisionó con un vigilante de seguridad que se desplazaba entre los raíles de la vía n.º 209 en el desvío n.º 205 de la estación de Wrocław Nadodrze. El conductor de la draisina inició la maniobra sin señal del jefe de maniobra, quien ocupaba una posición incorrecta en la cabina de la draisina en lugar del primer vagón empujado. El conductor realizaba sus funciones bajo los efectos del alcohol y el vigilante no utilizaba equipos de protección individual ni seguía normas de desplazamiento seguro.",
+ "causa_directa": "Colisión de una maniobra de maniobra con un vigilante de seguridad que se desplazaba entre los raíles de la vía n.º 209 en el desvío n.º 205.",
+ "causas_sistemicas": "Empleo de persona en puesto relacionado con operación del tráfico ferroviario sin reconocimientos médicos requeridos; supervisión inadecuada del sistema de gestión de seguridad de PKP PLK S.A. en cuanto a organización de maniobras, empleados y vigencia de reconocimientos médicos; uso de disposiciones obsoletas de los Reglamentos Técnicos de la Estación Wrocław Nadodrze y del SPRT; supervisión inadecuada del proceso de certificación de empleados implicados en la operación de vehículos ferroviarios.",
+ "recomendaciones": [
+  "Revisar disposiciones de reglamentos técnicos de estación y normativas internas para designar rutas de acceso seguras a todos los lugares donde el personal realiza trabajos (destinatario: gestores de infraestructura autorizados, usuarios de vías privadas y gestores exentos).",
+  "Garantizar que los reglamentos técnicos de estación y demás reglamentos se mantengan actualizados y correspondan a la situación real (destinatario: gestores de infraestructura autorizados, usuarios de vías privadas y gestores exentos).",
+  "Reforzar la supervisión sobre las maniobras de maniobra, incluida la instrucción, posición correcta, uso de señales y seguimiento de ruta (destinatario: gestores de infraestructura autorizados, usuarios de vías privadas y gestores exentos).",
+  "Reforzar la supervisión del cumplimiento de la Instrucción Ik-3 en comprobaciones de sobriedad del personal, particularmente quienes operan vehículos ferroviarios (destinatario: PKP PLK S.A.).",
+  "Reforzar la supervisión del proceso de autorización del personal respecto a la vigencia de los reconocimientos médicos (destinatario: PKP PLK S.A.).",
+  "Reforzar la supervisión sobre contratistas para eliminar desplazamientos en vías en servicio por empleados sin autorizaciones, reconocimientos médicos y formación requeridos (destinatario: gestores de infraestructura autorizados, usuarios de vías privadas y gestores exentos).",
+  "Revisar el registro de riesgos y procedimientos del sistema de gestión de seguridad en cuanto a adecuación de medidas de control, actualización del registro y exactitud en la descripción del proceso de gestión de personal (destinatario: PKP PLK S.A.).",
+  "Recordar durante instrucciones periódicas las normas de notificación al Centro de Llamadas de Emergencia, frenado de control y normas de maniobras de maniobra (destinatario: PKP PLK S.A.)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-10-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1256579,
+ "lng": 17.0329905,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wrocław Nadodrze",
+ "estacion": "Wrocław Nadodrze"
+}

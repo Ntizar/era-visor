@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-130128-r022013-reading-west-28012012",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/130128_R022013_Reading_West_28012012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2013",
+ "titulo": "Descarrilamiento de un vagón de tren de mercancías en la Y de Reading West, cerca de Reading, 28 de enero de 2012",
+ "fecha_suceso": "2012-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Reading",
+  "provincia": null,
+  "pk": "35 millas 78 cadenas desde London Paddington",
+  "linea": "Great Western Main Line",
+  "texto": "Maniobra de enlace 3717 entre las líneas de reserva ascendente y principal ascendente, a unos 1,5 km al oeste de la estación de Reading"
+ },
+ "entidades": [
+  "Freightliner",
+  "Network Rail",
+  "Schaeffler Automotive",
+  "MacAndrews"
+ ],
+ "resumen": "El 28 de enero de 2012, el vagón 24 del tren de contenedores 4O02 descarriló al pasar por una maniobra de enlace en la Y de Reading West. El vagón transportaba un contenedor con 13 palés de componentes automotrices sin asegurar, que se habían desplazado lateralmente durante el transporte por carretera, generando carga desigual. Combinado con un defecto de torsión en la vía, este desplazamiento provocó que la carga sobre la rueda delantera derecha fuera insuficiente para impedir que el laberinto trepara sobre el cabezal del raíl. No hubo heridos, pero el estado del tren podría haber tenido consecuencias más graves de haber descarrilado en otro lugar.",
+ "causa_directa": "La carga sobre la rueda delantera derecha del vagón era insuficiente para impedir que su laberinto trepara sobre el cabezal del raíl, como resultado combinado del desplazamiento lateral de la carga no asegurada en el contenedor y del efecto del defecto de torsión en la maniobra de enlace.",
+ "causas_sistemicas": "Schaeffler Automotive no disponía de procesos para garantizar que los palés no se desplazaran durante el transporte por carretera. Las verificaciones y métodos de manipulación de Freightliner en la terminal de Lawley Street no detectaron la carga desplazada. Los procesos de inspección y mantenimiento de vías de Network Rail no habían identificado la existencia del defecto de torsión en la maniobra de enlace.",
+ "recomendaciones": [
+  "A la Autoridad Ejecutiva de Salud y Seguridad (HSE): hacer que las partes interesadas sean conscientes de la necesidad de estibar los contenedores de mercancías de acuerdo con las directrices publicadas, y obtener la certeza de que se está haciendo así.",
+  "A Freightliner: detectar contenedores de mercancías y vagones en situación de riesgo antes de que entren en servicio.",
+  "A Freightliner: detectar contenedores de mercancías y vagones en situación de riesgo antes de que entren en servicio.",
+  "A Network Rail: detectar defectos de geometría de vía después de los trabajos de mantenimiento mecanizado de la vía para reducir la probabilidad de que dichas anomalías pasen desapercibidas antes de que la línea se devuelva a la explotación.",
+  "A Network Rail: establecer directrices de buenas prácticas para los trabajos de mantenimiento mecanizado de la vía en zonas de agujas y cruceros que minimicen el riesgo de formación y permanencia de alabeos de la vía y otras anomalías de geometría en enlaces y tramos de vía similares."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4592903,
+ "lng": -0.9715095,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Reading",
+ "estacion": "Reading"
+}

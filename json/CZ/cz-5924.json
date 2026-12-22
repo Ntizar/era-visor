@@ -1,0 +1,43 @@
+{
+ "id": "cz-5924",
+ "pais": "CZ",
+ "erail_id": "CZ-5924",
+ "md_es": "md-es/CZ/2019/CZ-5924 - Martinice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-657/2019/DI",
+ "titulo": "Circulación no asegurada del tren regional de pasajeros Os 24948 sin conductor entre Velké Meziříčí y Křižanov",
+ "fecha_suceso": "2019-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Velké Meziříčí",
+  "provincia": null,
+  "pk": "28,196",
+  "linea": "Studenec – Křižanov",
+  "texto": "Vía férrea categoría regional entre las estaciones de ferrocarril Velké Meziříčí y Křižanov, km 28,196"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 24948 circuló sin conductor (circulación no asegurada) en sentido contrario al de la circulación original entre las estaciones de Velké Meziříčí y Křižanov. El suceso se originó cuando el maquinista intentó subsanar una avería en el freno acumulador del vehículo motor DV 841, pero manipuló incorrectamente las válvulas de aire del sistema de freno, desactivando ambos frenos de acumulador simultáneamente. Al purgar manualmente el bogie 2, el tren se puso en marcha cuesta abajo de vuelta hacia la estación de Velké Meziříčí. Una pasajera accionó el freno de emergencia, activando el freno electromagnético de riel que mantuvo la velocidad en torno a 20 km/h hasta la parada.",
+ "causa_directa": "Manipulación incorrecta de las válvulas de aire del sistema de freno durante la eliminación de la avería en el freno acumulador.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos por parte del conductor del tren Os 24948 durante la eliminación de la avería del freno acumulador.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-19",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 19-02-19, open line between Martinice u Velkého Mezirící railway stop and Velké Mezirící station (Czech Republic)",
+ "ubicacion_erail": "open line between Martinice u Velkého Mezirící railway stop and Velké Mezirící station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3458714,
+ "lng": 16.0218222,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Velké Meziříčí",
+ "estacion": "Velké Meziříčí"
+}

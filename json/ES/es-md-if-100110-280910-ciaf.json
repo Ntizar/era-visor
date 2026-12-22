@@ -1,0 +1,45 @@
+{
+ "id": "es-md-if-100110-280910-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-100110-280910-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0006/2010",
+ "titulo": "Descarrilamiento del tren de viajeros 112 en Majarabique (Sevilla) tras cambio de ancho en el cambiador",
+ "fecha_suceso": "2010-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sevilla Santa Justa",
+  "provincia": "Sevilla",
+  "pk": "568+250",
+  "linea": "400 Alcázar de San Juan – Cádiz",
+  "texto": "P.K. 568+250, a la altura de la Bif. de San Bernardo, tramo Bif. San Bernardo – Sevilla Santa Justa, poco antes de la entrada a la estación de Sevilla Santa Justa (lado Córdoba), municipio de Majarabique"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "TALGO"
+ ],
+ "resumen": "El 10 de enero de 2010 a las 19:49 h, el tren de viajeros 112 (TALGO Alvia serie 130) de Renfe Operadora, con origen en Madrid Puerta de Atocha y destino Cádiz, descarrila en el P.K. 568+250 de la línea 400, a la altura de la Bifurcación de San Bernardo, tras haber realizado el cambio de ancho en el cambiador de Majarabique. La rueda izquierda del primer eje del vehículo motriz de cola no quedó enclavada en el ancho correcto, provocando que el tren descarrilara e encarrilara intermitentemente durante 4,4 km hasta detenerse por accionamiento del freno de emergencia. El descarrilamiento interceptó las dos vías generales de entrada a Sevilla Santa Justa. Tres viajeros resultaron heridos leves.",
+ "causa_directa": "Fallo en el proceso de cambio de ancho, al no quedar la rueda izquierda del primer eje del vehículo motriz de cola en el ancho de vía requerido, posiblemente producido por la acumulación de nieve helada en el mecanismo de cambio de la rodadura del bogie afectado.",
+ "causas_sistemicas": "No actuación del sistema de detección de cerrojos caídos, ya fuera por avería o por estar desactivado. Además, los automotores de la serie 130 no disponen en cabina de un sistema de comprobación para verificar que las ruedas han quedado enclavadas en su ancho correspondiente tras el cambio, y el cumplimiento parcial del protocolo de nevadas de TALGO (inspección realizada en parte desde fuera del foso).",
+ "recomendaciones": [
+  "Estudiar y actualizar el procedimiento de paso por los cambiadores, incluyendo las últimas modificaciones realizadas, comprobando que estén definidas claramente las funciones de los operarios de la instalación y del personal de acompañamiento del tren en casos de circunstancias extraordinarias (por ejemplo existencia de nieve o hielo). Destinatario: Adif, Renfe Operadora.",
+  "Sistema de detección de cerrojos caídos permanentemente activado, con indicación de falta de energía. Se precintarán los interruptores de puesta en marcha y desconexión del sistema. Destinatario: Adif.",
+  "Duplicar el sistema de detección de cerrojo no enclavado, mejorando asimismo la protección de los microrruptores para evitar actuaciones esporádicas que activen este sistema y que no corresponden a incidencias reales. Destinatario: Adif.",
+  "Estudiar la posibilidad de montar un sistema de indicación al maquinista para que, en caso de que haya un problema en el proceso de cambio, proceda a detener el tren. Destinatario: Adif.",
+  "Estudiar la posibilidad de instalación de un sistema de aviso de no desplazamiento de la rueda, por rotura de conducto neumático de cristal o por pedal mecánico, transmitiendo un aviso de frenado al tren. Destinatario: Adif, Renfe Operadora."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

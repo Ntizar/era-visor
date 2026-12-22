@@ -1,0 +1,53 @@
+{
+ "id": "gb-md-winchfield-23-11-2013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/Winchfield 23 11 2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2014",
+ "titulo": "Desprendimiento de la biela derecha de la locomotora de vapor 'Tangmere' cerca de Winchfield (Hampshire)",
+ "fecha_suceso": "2013-11-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Winchfield",
+  "provincia": "Hampshire",
+  "pk": null,
+  "linea": "London (Waterloo)–Southampton y Weymouth (ruta Wessex de Network Rail), tramo Fleet–Winchfield",
+  "texto": "Línea de baja velocidad en sentido descendente (la más meridional de las cuatro vías) entre Fleet y Winchfield; el tren se detuvo cerca del piquetaje 39¼, a unas tres cuartos de milla (1,6 km) al este de Winchfield, sobre un terraplén de unos 9 m, en trazado recto"
+ },
+ "entidades": [
+  "West Coast Railway Company Ltd (WCRC)",
+  "Carnforth Railway Restoration and Engineering Services (CRRES)",
+  "Network Rail, ruta Wessex",
+  "Heritage Railway Association",
+  "Main Line Steam Locomotive Operators Association"
+ ],
+ "resumen": "Aproximadamente a las 18:50 horas del sábado 23 de noviembre de 2013, el tren charter 1Z94 (servicio de las 17:48 de London Waterloo a Weymouth), formado por diez coches remolcados por la locomotora de vapor clase 'West Country' nº 34067 'Tangmere' con una diésel clase 47 acoplada a la cola, circulaba a unos 40 mph (64 km/h) hacia Winchfield. La biela derecha de la locomotora se desprendió por su extremo delantero (extremo pequeño) y cayó sobre el raíl de conducción, provocando un cortocircuito y arqueo eléctrico. Al ver los destellos, el maquinista detuvo inmediatamente el tren a unas tres cuartos de milla (1,6 km) al este de la estación de Winchfield. No hubo heridos; solo daños menores en la vía (unos veinte soportes aislados del raíl de conducción sustituidos) y en el crucete derecho y el bulón de la locomotora. El tren fue empujado hasta Basingstoke por la locomotora diésel y los pasajeros continuaron su viaje en otros servicios; en circunstancias ligeramente distintas el suceso podría haber causado un descarrilamiento grave.",
+ "causa_directa": "El conjunto del extremo pequeño de la biela derecha se desmontó, permitiendo que un extremo de la biela cayera al suelo. Las razones exactas no pudieron establecerse con certeza porque algunos componentes (la tuerca y la chaveta/pasador de seguridad) no se localizaron tras el accidente; lo más probable es que la tuerca de sujeción del bulón se aflojara tras la rotura de la chaveta y un aflojamiento previo de la tuerca.",
+ "causas_sistemicas": "Posible modificación del diseño de algunos componentes durante la restauración de la locomotora años antes (tuerca sencilla en lugar de castellada y pasador en plano horizontal en vez de vertical) sin una consideración completa de sus efectos; deficiencias en el diseño y fabricación de la chaveta/pasador de seguridad (fabricado con barra de acero cortada con sierra, con concentración de tensiones en la raíz del corte); práctica generalizada de fabricar pasadores propios sin planos ni buena práctica de referencia; deficiencias en los acuerdos de mantenimiento y en el sistema de gestión de seguridad de WCRC, sin supervisión y vigilancia independientes de los trabajos. También se considera posible, aunque menos probable, la rotura de la tuerca por defecto intrínseco o fisuración por fatiga.",
+ "recomendaciones": [
+  "West Coast Railway Company: revisar los acuerdos de mantenimiento de las locomotoras de vapor utilizadas en la red nacional para que sean coherentes y conformes a su sistema de gestión de seguridad.",
+  "West Coast Railway Company: revisar la revisión del diseño del conjunto del extremo pequeño de la biela en el tipo de locomotora implicada (Bulleid pacific).",
+  "Heritage Railway Association y Main Line Steam Locomotive Operators Association: difundir orientación sobre el diseño y la fabricación de chavetas/pasadores de seguridad conforme a planos apropiados o buena práctica.",
+  "West Coast Railway Company: revisar y mejorar su sistema de gestión de seguridad para garantizar que los estándares de los trabajos de mantenimiento son adecuados, coherentes y están sujetos a supervisión y vigilancia independientes de quienes ejecutan el trabajo (párrafo 121a).",
+  "The Heritage Railway Association y la Main Line Steam Locomotive Operators Association: poner el informe en conocimiento de sus miembros e invitarles a evaluar exhaustivamente y realizar evaluación de riesgos de los cambios de diseño introducidos durante la restauración, revisión o mantenimiento, comprendiendo la función del diseño original, los riesgos añadidos y las medidas de mitigación (párrafo 119b).",
+  "Asesoramiento Urgente de Seguridad (17 de marzo de 2014) a propietarios y operadores de locomotoras de vapor: alertar sobre los riesgos de los métodos de fabricación e inspección de los pasadores de seguridad que fijan las tuercas del extremo pequeño y sobre la necesidad de evaluar los riesgos de los cambios de diseño introducidos en la restauración o revisión."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El texto facilitado está parcialmente omitido (páginas intermedias), por lo que algunas recomendaciones se reconstruyen a partir del resumen del informe. El RAIB emitió además un Asesoramiento Urgente de Seguridad el 17 de marzo de 2014 sobre el diseño detallado de los pasadores de seguridad. El servicio era el charter 'The Capital Christmas Express', comercializado por Railway Touring Company, que no participó en la operación.",
+ "fecha": "2013-11-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.284595,
+ "lng": -0.9079371,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Winchfield",
+ "estacion": "Winchfield"
+}

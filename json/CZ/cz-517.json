@@ -1,0 +1,43 @@
+{
+ "id": "cz-517",
+ "pais": "CZ",
+ "erail_id": "CZ-517",
+ "md_es": "md-es/CZ/2008/Investigation_report-02062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1790/2008/DI",
+ "titulo": "Niño atrapado entre las puertas de un tranvía y arrastrado 100,5 m en la parada Wolkerova de Olomouc",
+ "fecha_suceso": "2008-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Wolkerova",
+  "provincia": "Olomouc",
+  "pk": null,
+  "linea": "línea nº 6",
+  "texto": "Parada de tranvía Wolkerova, calle Wolkerova, Olomouc"
+ },
+ "entidades": [
+  "Dopravní podnik města Olomouce, a. s."
+ ],
+ "resumen": "El 2 de junio de 2008, a las 16:01:13 (hora local), un niño resultó herido grave cuando su pierna derecha quedó atrapada en las puertas de acceso y embarque de un tranvía tipo T3 (nº de serie 145) de la línea nº 6. El conductor puso en marcha el tranvía sin asegurarse de que todos los viajeros hubieran subido de forma segura, no detectando al niño atrapado. El tranvía arrastró al niño durante 100,5 metros antes de detenerse.",
+ "causa_directa": "Infracción del conductor del tranvía: no se aseguró de la situación a lo largo del tren tranviario antes de la salida de la parada y no detectó al viajero atrapado en las puertas de embarque, poniendo en marcha el vehículo con una puerta entreabierta (salida insegura).",
+ "causas_sistemicas": "Procedimientos aplicados incorrectamente. Deficiencia técnica: el dispositivo de bloqueo DBR no garantizaba el funcionamiento correcto cuando la distancia entre bordes de goma superaba 2-3 cm, permitiendo la puesta en marcha del tranvía con puertas entreabiertas. Falta de botones de freno de emergencia accesibles sobre todas las puertas interiores. Señal audible dudosa de la bocina que no obligó al conductor a detenerse.",
+ "recomendaciones": [
+  "Dirigida a todas las empresas ferroviarias que exploten tranvías modelo T3 con relé DBR: verificar y ajustar dentro de los procedimientos de mantenimiento si se indica «puerta abierta» tan pronto como la distancia entre dos puertas sea superior a 2 cm en la parte inferior.",
+  "Dirigida a todas las empresas ferroviarias que exploten tranvías modelo T3 con relé DBR: durante el mantenimiento periódico, ajustar las puertas para minimizar la posibilidad de que se abra la parte inferior mientras la parte superior permanece bloqueada en posición «puerta cerrada».",
+  "Dirigida a todas las empresas ferroviarias que exploten tranvías modelo T3: equipar todos los tranvías modelo T3 con botones de freno de emergencia colocados encima de todas las puertas de entrada interiores.",
+  "Dirigida a todas las empresas ferroviarias que exploten tranvías: estandarizar la forma y el etiquetado de los botones de freno de emergencia en todos los tipos de tranvías.",
+  "Dirigida a la Autoridad Nacional de Seguridad Ferroviaria de la República Checa (Drážní úřad): obligar a las empresas ferroviarias pertinentes a aceptar las recomendaciones 1 a 4 anteriores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "El explotador no comunicó de inmediato el accidente a la Inspección Ferroviaria, lo que dio lugar a un procedimiento sancionador (expediente 5-474/2008/DI) con resolución firme el 29.10.2008. El explotador ya había adoptado medidas correctivas antes del cierre de la investigación (ajuste del bloqueo de puertas a 2 cm, instalación de botones de freno de emergencia rojos visibles en todas las puertas, señalización adicional).",
+ "fecha": "2008-06-02",
+ "titulo_erail": "Accident to persons caused by RS in motion, 02/06/2008, Olomouc, tram stop \"Wolkerova\" and consequent tram track (Czech Republic)",
+ "ubicacion_erail": "Olomouc, tram stop \"Wolkerova\" and consequent tram track",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "rs-md-2018-12-21-on-lc-overtaking-7821-on-bus-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-12-21_on LC overtaking 7821 on bus_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-04/18",
+ "titulo": "Atropello de un autobús por el tren 7821 en paso a nivel de la estación de Međurovo, Niš (Serbia)",
+ "fecha_suceso": "2018-12-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Međurovo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Belgrado - Mladenovac - Lapovo - Niš - Preševo - Frontera estatal - (Tabanovce)",
+  "texto": "Paso a nivel protegido mediante señales de tráfico y zona de visibilidad necesaria, situado en la zona del bloque de aparatos 2 de la estación de Međurovo, asentamiento Donje Međurovo, ciudad de Niš"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Voz a.d."
+ ],
+ "resumen": "El 21 de diciembre de 2018 a las 07:30, el tren n.º 7821 atropelló un vehículo de carretera (autobús) en un paso a nivel protegido mediante señales de tráfico y con zona de visibilidad necesaria, situado en la zona del bloque de aparatos 2 de la estación de Međurovo, en la ruta troncal principal E 70/E 85 Belgrado–Preševo. El accidente fue clasificado como grave. Tras el suceso, IŽS a.d. sustituyó la superestructura de traviesas de madera por paneles de caucho e instaló un dispositivo electrónico con pulsador, señalización luminosa, barreras, videovigilancia e iluminación, poniendo en servicio el cruce mejorado el 4 de enero de 2019.",
+ "causa_directa": null,
+ "causas_sistemicas": "Inconsistencias en el Reglamento sobre la forma de cruce de la línea ferroviaria con la carretera («Boletín Oficial RS» 89/2016): metodología no explicada para calcular elementos de la zona de visibilidad (dpz y Spžv), contradicciones entre artículos 14, 15 y Anexo 6 sobre la posición del punto B, error en fórmula matemática (signo + en lugar de -). Colocación no conforme de la señal II-2 «Obligación de detenerse» detrás del cruce en lugar de delante. Ausencia de obligación reglamentaria de instalar semáforos en pasos a nivel según tipo de pavimento.",
+ "recomendaciones": [
+  "SR_24/19 – Al Ministerio de Construcción, Transporte e Infraestructura: definir la metodología para calcular los elementos de la zona de visibilidad necesaria (dpz y Spžv) del Anexo 9 del Reglamento sobre cruces ferroviarios.",
+  "SR_25/19 – Al Ministerio de Construcción, Transporte e Infraestructura: definir el procedimiento cuando existe visibilidad necesaria pero no es posible determinar la zona de visibilidad necesaria, considerando la instalación de la señal II-2 «Obligación de detenerse».",
+  "SR_26/19 – Al Ministerio de Construcción, Transporte e Infraestructura: corregir en el artículo 14 del Reglamento sobre cruces la expresión ta=..., cambiando el signo «+» delante de s por «-».",
+  "SR_27/19 – Al Ministerio de Construcción, Transporte e Infraestructura: armonizar la descripción de la posición del punto B en los artículos 14, 15 y anexo 6 del Reglamento sobre cruces.",
+  "SR_28/19 – Al Ministerio de Construcción, Transporte e Infraestructura: modificar el Reglamento de señalización de tráfico para permitir la instalación de la señal II-2 «Obligación de detenerse» delante del paso a nivel.",
+  "SR_29/19 – Al Ministerio de Construcción, Transporte e Infraestructura: armonizar el artículo 153, apartado 2, de la Ley de seguridad vial con el artículo 97, apartado 1, de la Ley de seguridad del tráfico ferroviario en cuanto a disposiciones más precisas para la instalación de semáforos.",
+  "SR_30/19 – A IŽS a.d.: llevar a cabo una evaluación de riesgos basada en criterios técnicos en todos los pasos a nivel, conjuntamente y no solo tras accidentes.",
+  "SR_31/19 – A IŽS a.d.: elaborar el documento «Programa de Pasos a Nivel» según la evaluación de riesgos realizada, para elevar el nivel de seguridad vial.",
+  "SR_32/19 – A Srbija Voz a.d.: impartir formación al personal de vehículos de tracción sobre la correcta aplicación del aspecto de la señal 67 «Atención», conforme al Reglamento de Señalización."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-12-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

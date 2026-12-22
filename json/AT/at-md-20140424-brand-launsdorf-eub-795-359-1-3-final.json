@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20140424-brand-launsdorf-eub-795-359-1-3-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2014/20140424_Brand_Launsdorf_EUB_795.359_1.3_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.359-IV/BAV/UUB/SCH/2014",
+ "titulo": "Incendio del SKl 99 81 9125 016-1 en el tren Z 54950 en la estación de Launsdorf-Hochosterwitz (Austria)",
+ "fecha_suceso": "2014-04-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Launsdorf-Hochosterwitz",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Launsdorf-Hochosterwitz, señal de salida AS «H1», tramo Bf Klagenfurt Ostbf – Bf St. Veit an der Glan – Bf Launsdorf-Hochosterwitz"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El tren de mercancías Z 54950, que circulaba de Villach Süd Gvbf a Linz Vbf Ost, transportaba entre otros vehículos una máquina distribuidora y niveladora de balasto (SKl 99 81 9125 016-1). Al pasar por el punto de control ZLCP «St. Georgen» se detectaron temperaturas elevadas en el eje 21 del tren (130 °C y 162 °C), por lo que se detuvo el tren en la estación de Launsdorf-Hochosterwitz. El conductor comprobó que el SKl ya estaba en llamas. La causa fue la pérdida del aseguramiento de una brocha de repuesto, que quedó arrastrándose contra el lecho de la vía y provocó un incendio.",
+ "causa_directa": "La pérdida del aseguramiento (perno de aseguramiento y chaveta de muelle) de una brocha de repuesto hizo que quedara encajada bajo el SKl. Al arrastrarse por el lecho de la vía, los revestimientos de plástico se calentaron hasta incendiarse.",
+ "causas_sistemicas": "No existe una regulación uniforme para el aseguramiento de Kl y SKl detenidos en las normas disponibles para la SUB. No hay coordinación entre el fabricante del vehículo y el operador (VK) respecto al aseguramiento de cepillas/brochas de repuesto.",
+ "recomendaciones": [
+  "A 2015/003: Garantizar que en los puntos de parada definidos según la matriz exista un acceso para los servicios de emergencia (bomberos). Destinatario: NSA, afecta a todos los IM.",
+  "A 2015/004: Comprobar si las fijaciones de las cepillas de repuesto pueden mejorarse, p. ej., mediante un perno de fijación con tuerca y candado. Destinatario: NSA, afecta al fabricante del vehículo.",
+  "A 2015/005: Comprobar si la marcación de Kl y SKl con las indicaciones «APARCADO PARA MANIOBRAS» y «PRESTAR ATENCIÓN A LOS FRENOS DE MANO» debe incorporarse a las normativas de los IM. Destinatario: NSA, afecta a todos los IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-04-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7688049,
+ "lng": 14.4554643,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Launsdorf-Hochosterwitz",
+ "estacion": "Launsdorf-Hochosterwitz"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "no-md-no-10236-2023-04-hagam-len",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2022/NO-10236 - 2023-04 Hagamælen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2023/04",
+ "titulo": "Colisión entre tren de pasajeros y tractor en el paso a nivel de Hagamælen, línea Dovre, 31 de mayo de 2022",
+ "fecha_suceso": "2022-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Støren",
+  "provincia": null,
+  "pk": null,
+  "linea": "Dovre",
+  "texto": "Paso a nivel de Hagamælen, al norte de la estación de Støren"
+ },
+ "entidades": [
+  "SJ Norge AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 31 de mayo de 2022 a las 06:45 se produjo una colisión entre un tractor con remolque y el tren de pasajeros 411 en el paso a nivel protegido con señales luminosas y acústicas de Hagamælen, al norte de la estación de Støren en la línea Dovre. El conductor del tractor falleció. La investigación no pudo determinar las causas contribuyentes que llevaron al tractor a encontrarse en el paso a nivel cuando llegó el tren, aunque el sistema de señalización funcionó con gran probabilidad según lo previsto. Se plantean cuatro hipótesis posibles: el conductor no oyó la señal, fue deslumbrado por el sol, miró la señal equivocada, o se produjo el fenómeno «looked but failed to see».",
+ "causa_directa": "El conductor de un tractor entró en el paso a nivel al mismo tiempo que llegaba un tren en dirección norte. No se pudo concluir por qué el conductor del tractor no se detuvo delante del paso a nivel.",
+ "causas_sistemicas": "Los usuarios de la vía pública tienen una responsabilidad significativa para cruzar los pasos a nivel de forma segura, probablemente mayor de lo que perciben. Existen múltiples razones por las que los usuarios cometen errores inadvertidos en estos pasos. La señal luminosa intermitente de parada en rojo no es respetada por los usuarios de la vía pública. Aproximadamente 30 pasos a nivel en Noruega tienen un tipo de protección similar (solo aviso luminoso y acústico sin barrera física).",
+ "recomendaciones": [
+  "Recomendación 2023/05T: La Autoridad Ferroviaria Noruega debe solicitar a Bane NOR SF que evalúe si es posible adoptar medidas que aumenten la atención de los usuarios de la carretera en los pasos a nivel equipados con luces intermitentes de parada en rojo y aviso acústico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-05-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.0515667,
+ "lng": 10.2849847,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Støren",
+ "estacion": "Støren"
+}

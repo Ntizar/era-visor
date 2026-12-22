@@ -1,0 +1,49 @@
+{
+ "id": "gb-md-080611-r132008-aylesbury-27082207",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/080611_R132008_Aylesbury_27082207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13/2008",
+ "titulo": "Dos trenes en la misma sección de vía simple entre Aylesbury y Claydon L&NE Junction",
+ "fecha_suceso": "2007-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Aylesbury",
+  "provincia": null,
+  "pk": null,
+  "linea": "Aylesbury – Claydon L&NE Junction (línea Oxford – Bletchley)",
+  "texto": "Vía simple entre Aylesbury y Claydon L&NE Junction, sistema de bloque por testigo eléctrico"
+ },
+ "entidades": [
+  "Chiltern Railway Company",
+  "English Welsh and Scottish Railway (EWS)",
+  "Network Rail"
+ ],
+ "resumen": "El 27 de agosto de 2007, un tren de pasajeros (1T80) entró en una sección de vía simple ya ocupada por la locomotora del tren de infraestructuras 6P27, que realizaba una maniobra de circunnavegación. El maniobrador del 6P27 devolvió el testigo de vía simple a la máquina antes de que la locomotora abandonara la vía simple, lo que permitió al señalero liberar el testigo para el tren 1T80. El maquinista del 1T80 vio la locomotora a unos 500 m y detuvo el tren a tiempo, evitando una colisión.",
+ "causa_directa": "El maniobrador devolvió el testigo de vía simple a la máquina de testigos mientras la locomotora seguía en la vía simple, permitiendo que se liberara un segundo testigo para otro tren.",
+ "causas_sistemicas": "El procedimiento de turnos de EWS en Acton no reconoció la falta de experiencia del maniobrador con el cuadro de tierra de Aylesbury North; la falta de reexamen de conocimientos sobre testigos en la evaluación resumida de EWS; el sistema de señalización no permitía liberar solo una máquina de testigos; deficientes comunicaciones críticas para la seguridad dirigidas por el señalero; falta de difusión de las conclusiones del incidente anterior (2 de mayo de 2007) a otros operadores; conflicto entre instrucciones locales de EWS, el Libro de Reglas y el apéndice de sección.",
+ "recomendaciones": [
+  "Todos los operadores ferroviarios de mercancías deben revisar sus instrucciones operativas para líneas simples con instrumentos de testigos intermedios para indicar claramente que el testigo no debe devolverse mientras cualquier parte del tren se encuentre en la línea simple.",
+  "EWS debe implantar procesos para que todos los maniobradores reciban instrucciones completas sobre el método de explotación de todos los emplazamientos en los que estén obligados a trabajar.",
+  "Rail Safety and Standards Board (RSSB) debe idear un medio para difundir a la industria las lecciones de seguridad derivadas de incidentes que no sean tan urgentes como para requerir un NIR.",
+  "Network Rail y los operadores que utilizan esta línea deben acordar quién está autorizado a recibir y entregar el testigo y actualizar el apéndice seccional y/o sus instrucciones operativas en consecuencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8134286,
+ "lng": -0.8143149,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aylesbury",
+ "estacion": "Aylesbury"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "uk-1350",
+ "pais": "GB",
+ "erail_id": "UK-1350",
+ "md_es": "md-es/UK/2012/121121_R242012_Bletchley_Junction_03022012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "24/2012",
+ "titulo": "Descarrilamiento de locomotora eléctrica a velocidad excesiva en Bletchley Junction, West Coast Main Line",
+ "fecha_suceso": "2012-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bletchley Junction",
+  "provincia": null,
+  "pk": "46 millas 43 cadenas desde el punto cero al norte de London Euston",
+  "linea": "West Coast Main Line",
+  "texto": "Vía divergente del cambio de aguja de Bletchley Junction, inmediatamente al sur de los andenes de la estación de Bletchley, desde la up slow line hacia la up fast line"
+ },
+ "entidades": [
+  "Virgin Trains",
+  "Network Rail",
+  "Freightliner Ltd"
+ ],
+ "resumen": "Una locomotora eléctrica clase 90 sin carga, propiedad de Freightliner y operada por Virgin Trains, descarriló al transitar la vía divergente de Bletchley Junction a las 02:27 del 3 de febrero de 2012. La locomotora circulaba a 65,5 mph (105,4 km/h) cuando el límite de velocidad para la vía divergente era de 15 mph (24 km/h). El maquinista redujo correctamente la velocidad ante señal roja, pero al cambiar la señal a verde con indicación «F» (ruta divergente), aplicó toda la potencia creyendo erróneamente que continuaba de frente. El maquinista sufrió lesiones menores y se causaron daños significativos en el bajo de la locomotora, la vía y la catenaria.",
+ "causa_directa": "El maquinista no observó y/o registró de inmediato lo que mostraba el indicador de ruta de la señal (indicación «F»), y aceleró la locomotora a velocidad excesiva en la creencia de que continuaba por la up slow line. Su creencia de que seguía de frente prevaleció sobre la indicación claramente visible.",
+ "causas_sistemicas": "La RAIB identificó que el proceso de formación y evaluación en conocimiento de rutas de Virgin Trains podía no ser suficiente para reforzar el conocimiento de manera práctica. También se señaló la falta de evaluación del riesgo de exceso de velocidad en bifurcaciones divergentes con control de aproximación, y la ambigüedad del Aviso Operativo Semanal como medio de comunicar información relevante para la seguridad a los maquinistas.",
+ "recomendaciones": [
+  "Virgin Trains debe revisar y enmendar su proceso de formación y evaluación en conocimiento de la ruta, considerando técnicas de refuerzo práctico como simulación en cabina o formación basada en vídeo, para controlar adecuadamente el riesgo de exceso de velocidad en bifurcaciones.",
+  "Network Rail, en colaboración con los operadores ferroviarios, debe evaluar el riesgo de exceso de velocidad en bifurcaciones de potencial alto riesgo con control de aproximación tras la señalización libre de la señal de bifurcación, y determinar si se requiere mitigación adicional.",
+  "Network Rail, en colaboración con las compañías operadoras de trenes, debe revisar y modificar el Aviso Operativo Semanal para identificar la información que los conductores necesitan para garantizar la seguridad y cómo presentarla de modo que pueda ser asimilada con facilidad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-02-03",
+ "titulo_erail": "Train derailment, 2012-02-03, Bletchley Junction (United Kingdom)",
+ "ubicacion_erail": "Bletchley Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

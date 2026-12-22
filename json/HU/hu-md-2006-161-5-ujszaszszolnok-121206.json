@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2006-161-5-ujszaszszolnok-121206",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/2006-161-5_UjszaszSzolnok-121206.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0161-5",
+ "titulo": "Colisión frontal entre trenes de pasajeros entre las estaciones de Szolnok y Újszász (Hungría)",
+ "fecha_suceso": "2006-12-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Szolnok",
+  "provincia": null,
+  "pk": "663+85",
+  "linea": "Budapest Keleti – Újszász – Szolnok",
+  "texto": "Vía izquierda, entre las estaciones de Szolnok y Újszász, pk 663+85"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 12 de diciembre de 2006 a las 22:28, el tren regional de pasajeros n.º 35731, que circulaba desde Szolnok hacia Jászapáti, impactó contra la parte trasera del tren de pasajeros n.º 3351, que estaba detenido ante la señal de entrada «N» en posición de parada entre las estaciones de Szolnok y Újszász. El maquinista del tren n.º 35731 superó la señal de línea n.º 669/a en posición de parada sin frenar a tiempo, colisionando a 42 km/h. La locomotora V43-1249 del tren n.º 3351 quedó fuera de servicio y el coche motor Bzmot 212 sufrió daños tan graves que se recomendó su baja. Hubo un herido grave y varios leves.",
+ "causa_directa": "El tren n.º 35731 superó la señal de línea n.º 669/a en posición de «Parada», por lo que el maquinista no observó ni respetó la indicación de parada, chocando contra la parte trasera del tren n.º 3351 detenido.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-12-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1792403,
+ "lng": 20.1753294,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szolnok",
+ "estacion": "Szolnok"
+}

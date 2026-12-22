@@ -1,0 +1,40 @@
+{
+ "id": "no-md-no-5868-2019-09-bj-r-neset",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2018/NO-5868 - 2019-09 Bjøråneset.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2019/09, Vei 2019/08",
+ "titulo": "Colisión en paso a nivel sin protección de Bjøråneset, Rørosbanen, con fallecimiento del conductor de camión",
+ "fecha_suceso": "2018-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Rørosbanen",
+  "texto": "Paso a nivel de Bjøråneset, entre Atna y Koppang (entre Koppang y Tynset), vía privada de uso público vinculada a Atnaveien"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "NSB AS"
+ ],
+ "resumen": "El 29 de noviembre de 2018, un conductor de camión falleció al colisionar con un tren de pasajeros (conjunto de automotores diésel tipo 92) en el paso a nivel sin protección de Bjøråneset, en la línea Rørosbanen. El paso a nivel, situado entre Atna y Koppang, era uno de tres pasos próximos sin protección; Bane NOR SF había planificado unificarlos en un paso inferior, pero las obras no habían comenzado. La visibilidad del tren para el conductor del camión era extremadamente limitada (unos 25 m en posición sentada e inclinado hacia adelante), mientras que el maquinista podía verlo a unos 340 m.",
+ "causa_directa": "El conductor del camión no pudo percibir la aproximación del tren debido a la visibilidad extremadamente reducida desde su posición de conducción, agravada por el ángulo crítico entre la carretera y la vía férrea. El camión se desplazaba a muy baja velocidad frente al paso a nivel, pareciendo detenido al maquinista.",
+ "causas_sistemicas": "El ángulo entre la carretera y la ferrocaril era crítico para la visibilidad. La normativa de Bane NOR SF sobre requisitos de visibilidad y vehículos de dimensionamiento no concede suficiente peso a la visibilidad desde vehículos de gran tamaño. La carretera de acceso al paso a nivel no era lo suficientemente ancha para permitir que un vehículo grande se posicionara perpendicularmente a la vía. Existían tres pasos a nivel sin protección a corta distancia, cuya unificación en un paso inferior estaba planificada pero no ejecutada.",
+ "recomendaciones": [
+  "Adoptar medidas en pasos a nivel sin protección donde los vehículos de gran tamaño tienen una posibilidad limitada de situarse perpendicularmente al paso a nivel"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "si-10881",
+ "pais": "SI",
+ "erail_id": "SI-10881",
+ "md_es": "md-es/SI/2019/si-10881 - final report - postaja hrastovlje, 25. 6. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-13/2019/9",
+ "titulo": "Descarrilamiento del tren de mercancías internacional n.º 47882 en la aguja n.º 1 de la estación de Hrastovlje, el 25.06.2019",
+ "fecha_suceso": "2019-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hrastovlje",
+  "provincia": null,
+  "pk": "13,989",
+  "linea": "Divača–Koper Tovorna",
+  "texto": "Aguja n.º 1 (desvío n.º 1) de la estación de Hrastovlje, sentido Divača, durante la salida de la vía n.º 2"
+ },
+ "entidades": [
+  "Slovenske železnice — Tovorni promet, d.o.o.",
+  "Adria Transport, d.o.o.",
+  "SŽ-Infrastruktura, d.o.o."
+ ],
+ "resumen": "El 25.06.2019 a las 14:40 h, el tren de mercancías internacional n.º 47882, operado por Slovenske železnice — Tovorni promet, d.o.o., descarriló al salir de la vía n.º 2 de la estación de Hrastovlje en dirección a Divača. La causa fue la circulación sobre la aguja derecha rota del desvío n.º 1, que se había fracturado previamente durante la entrada del tren n.º 47913 a las 11:42 h. Descarrilaron seis vagones cisterna (vagones 6 a 11), uno de los cuales perforó la pared del túnel Dol vertiendo 7611 l de queroseno al medio ambiente. El enganche entre los vagones 5 y 6 se rompió durante el descarrilamiento, provocando frenado forzoso y detención del tren en el túnel Dol.",
+ "causa_directa": "La circulación del tren n.º 47882 sobre la aguja derecha rota del desvío n.º 1 en posición de desvío, durante la salida de la vía n.º 2 de la estación de Hrastovlje en dirección a Divača.",
+ "causas_sistemicas": "Insuficiente rigidez de los soportes (travesas) de la aguja, que permitió un asentamiento excesivo y originó microfisuras hasta la fractura súbita. Falta de estabilidad del balasto y de la superestructura inferior en el desvío n.º 1. Supervisión inadecuada no adaptada a la antigüedad y carga creciente del desvío, pese a que se conocía su sobrecarga y deterioro progresivo.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽ-Infrastruktura, d.o.o.: elaborar una lista de desvíos según su exposición al riesgo y adaptar el ciclo de monitorización en función de la antigüedad y carga del desvío.",
+  "Al gestor de infraestructura SŽ-Infrastruktura, d.o.o.: adaptar el ciclo de mantenimiento del desvío a la antigüedad y carga, realizando con mayor frecuencia la regulación y cambio de piezas desgastadas (travesas, placas de deslizamiento, material de fijación, etc.).",
+  "Al gestor de infraestructura SŽ-Infrastruktura, d.o.o.: tratar el perímetro del túnel de modo que la superficie sea lisa, sin bordes afilados ni rocas salientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-25",
+ "titulo_erail": "Train derailment, 25/6/2019, Hrastovlje station, switch No. 1 (and Dol tunnel), line No. 62",
+ "ubicacion_erail": "Hrastovlje station, switch No. 1 (and Dol tunnel), line No. 62",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.5011319,
+ "lng": 13.9092453,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hrastovlje",
+ "estacion": "Hrastovlje"
+}

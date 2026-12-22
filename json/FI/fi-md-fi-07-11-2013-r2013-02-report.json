@@ -1,0 +1,53 @@
+{
+ "id": "fi-md-fi-07-11-2013-r2013-02-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2013/FI 07.11.2013 R2013_02_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2013-02",
+ "titulo": "Colisión de un tren de mercancías con una excavadora en el tramo Pännäinen–Kolppi (Finlandia) el 7.11.2013",
+ "fecha_suceso": "2013-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pännäinen",
+  "provincia": null,
+  "pk": "522+070",
+  "linea": "Pännäinen–Kolppi",
+  "texto": "Tramo entre Pännäinen y Kolppi, a 3,4 km de la estación de Pännäinen en dirección a Kolppi, señal P523"
+ },
+ "entidades": [
+  "VR Group",
+  "Trafi (Autoridad Finlandesa de Seguridad del Transporte)",
+  "Autoridad Ferroviaria de Finlandia (Liikennevirasto)",
+  "Ramboll CM Oy",
+  "Sundström Oy",
+  "Destia"
+ ],
+ "resumen": "El 7 de noviembre de 2013 a las 17:17, el tren de mercancías 5489 colisionó con una excavadora que realizaba trabajos en la vía en el tramo Pännäinen–Kolppi, donde se ejecutaban obras de superestructura y electrificación. El maquinista observó que la señal P523 cambió a «Alto» e inició una frenada de emergencia a 50 km/h, pero no pudo evitar la colisión. El conductor de la excavadora resultó levemente herido; el depósito de combustible de la primera locomotora fue perforado y se derramó combustible sobre la vía. La excavadora quedó dañada irreparablemente y el tráfico se interrumpió durante 3,5 horas.",
+ "causa_directa": "Transmisión incorrecta o poco clara del permiso de trabajos en la vía entre la persona responsable de los trabajos y el conductor de la excavadora. La falta de claridad fue causada por el permiso condicional «detrás del tren» otorgado por el control de tráfico y por la ausencia de contacto visual entre la persona responsable y la excavadora.",
+ "causas_sistemicas": "Prácticas de permisos de trabajo que agilizaban los trabajos pero generaban peligro. Ausencia de conductores de cortocircuito para asegurar la zona de trabajo. Sobrecarga de trabajo del control de tráfico y la persona responsable. Retraso en la contratación de los trabajos debido a falta de competencia del personal y problemas en la circulación de información, dirección y supervisión. Débil cultura de seguridad derivada de la licitación, externalización y subcontratación. Gestión y supervisión de la seguridad ineficaces por parte de la Autoridad Ferroviaria. Formación en seguridad insuficiente.",
+ "recomendaciones": [
+  "La Autoridad Ferroviaria establece requisitos mínimos más estrictos para la formación en seguridad de los trabajos en la vía.",
+  "La Autoridad Ferroviaria garantiza que la persona responsable de los trabajos en la vía se centre en la tarea de seguridad del tráfico y desarrolla mejores herramientas de trabajo para garantizar la seguridad.",
+  "La Autoridad Ferroviaria incluye en todos los contratos de trabajos en la vía consecuencias económicas detalladas para los contratistas por el cumplimiento o incumplimiento de las disposiciones de seguridad.",
+  "La Autoridad Ferroviaria garantiza que en el contrato se establezca un tiempo separado y suficiente para la planificación de los trabajos en la vía y la aclaración de responsabilidades antes del inicio de los trabajos.",
+  "La Autoridad Ferroviaria aumenta la supervisión práctica del cumplimiento de las disposiciones de seguridad de los trabajos en la vía asignando recursos suficientes.",
+  "La Autoridad Ferroviaria utiliza recursos suficientes para desarrollar un tratamiento cuidadoso, sistemático y rápido de las desviaciones de seguridad del tráfico ferroviario.",
+  "S312: Crear una base de datos única y común de accidentes y desviaciones relativas a los ferrocarriles en Finlandia.",
+  "S183: Modificar los métodos de maniobra para que no se concedan «permisos condicionales»; el permiso solo debe concederse cuando la maniobra sea realmente posible.",
+  "S119: Utilizar conductores de cortocircuito en las zonas de trabajo para garantizar la ocupación de la vía.",
+  "S173: Evitar el trabajo en pausas de trabajo temporalmente demasiado cortas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-180107-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-180107-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0003/2007",
+ "titulo": "Arrollamiento de un peatón en el paso a nivel de Sant Feliu de Llobregat (Barcelona), línea 240 Tarragona-Barcelona-Francia",
+ "fecha_suceso": "2007-01-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sant Feliu de Llobregat",
+  "provincia": "Barcelona",
+  "pk": "88,906",
+  "linea": "240 Tarragona-Barcelona-Francia",
+  "texto": "Paso a nivel peatonal de clase C en la intersección con el Paseo de Vilardaba, vía I, sentido Martorell–L'Hospitalet de Llobregat"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "Un varón resultó fallecido al ser arrollado por el tren de Cercanías nº 39212 de Renfe Operadora en el paso a nivel peatonal de clase C sito en el PK 88,906 de la línea 240 Tarragona-Barcelona-Francia, en Sant Feliu de Llobregat (Barcelona). El suceso ocurrió el 18 de enero de 2007 a las 00:50 h. La persona cruzó indebidamente las vías haciendo caso omiso a las señales luminosas peatonales que indicaban la prohibición de pasar y estando las barreras abatidas. El paso disponía además de un paso elevado a 10 metros del punto de cruce.",
+ "causa_directa": "La víctima cruzó indebidamente las vías del paso a nivel, haciendo caso omiso a la indicación de las señales luminosas peatonales que indicaban la prohibición de pasar, estando las barreras abatidas por el paso del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Se impulsen campañas de concienciación destinadas a la ciudadanía sobre el peligro que supone el no hacer uso de las correctas zonas de paso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "En el mismo paso a nivel se habían producido previamente los accidentes graves 0023/06 (20.05.2006) y 0037/06 (15.10.2006) con las mismas características. Se encuentra en fase de proyecto la supresión del paso a nivel mediante soterramiento de la línea.",
+ "fecha": "2007-01-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

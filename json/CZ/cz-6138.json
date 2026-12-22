@@ -1,0 +1,47 @@
+{
+ "id": "cz-6138",
+ "pais": "CZ",
+ "erail_id": "CZ-6138",
+ "md_es": "md-es/CZ/2019/CZ-6138 - 20200812_Lovosice_190820.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3033/2019/DI",
+ "titulo": "Circulación no asegurada de maniobra, colisión con puerta de nave y vehículo especial SUM 1000.1 CS, descarrilamiento en apartadero TSS Lovosice",
+ "fecha_suceso": "2019-08-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Lovosice",
+  "provincia": null,
+  "pk": "495,683",
+  "linea": "Lovosice – Děčín hlavní nádraží",
+  "texto": "Estación ferroviaria de Lovosice, desvío n.º 37, pk 495,683 (inicio circulación no asegurada); II.ª parte del apartadero TSS Lovosice, vía n.º 421a, nave Malá výtopna, pk 0,048 (colisión y descarrilamiento) y pk 0,112 (colisión del vehículo especial con puertas traseras)"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "Advanced World Transport, a. s.",
+  "Traťová strojní společnost, a. s."
+ ],
+ "resumen": "El 20 de agosto de 2019, una maniobra remolcada por la locomotora 704.519-8 circuló sin aseguramiento desde la estación de Lovosice hacia el apartadero TSS Lovosice. La maniobra colisionó con las puertas delanteras de la nave Malá výtopna y con el vehículo ferroviario especial SUM 1000.1 CS aparcado en su interior, descarrilando la locomotora motriz y provocando que el vehículo especial impactara contra las puertas traseras de la nave. El daño total se estimó en 88 217 660 Kč sin daños personales.",
+ "causa_directa": "La ruta de maniobras se estableció desde la vía n.º 5 de la estación de Lovosice al apartadero TSS Lovosice, es decir, a un lugar en la vía que el maquinista, como responsable de la maniobra, no había determinado al acordar la maniobra con el jefe de estación 2.",
+ "causas_sistemicas": "Desatención del jefe de estación 2 al operar el equipo de seguridad de la estación, estableciendo por error inconsciente la ruta hacia un lugar distinto al acordado. No comprobación del correcto establecimiento de la ruta. Ausencia de elementos de seguridad en el enclavamiento electrónico que impidieran establecer rutas hacia vías no determinadas sin confirmación obligatoria del operador.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar que los enclavamientos electrónicos de estación de 3.ª categoría exijan una secuencia de confirmación con el nombre o número de la vía donde se encuentra el extremo de la ruta de maniobra cuando este se sitúe en otra vía.",
+  "A la Autoridad Ferroviaria: garantizar que los procedimientos tecnológicos uniformes de los transportistas incluyan principios de seguridad para la operación del equipo de freno y areneado en condiciones meteorológicas o de adherencia desfavorables, asegurando la reducción de velocidad o detención segura mediante frenada anticipada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-20",
+ "titulo_erail": "Trains collision, 20-08-19, Lovosice station, TSS Lovosice siding (Czech Republic)",
+ "ubicacion_erail": "Lovosice station, TSS Lovosice siding",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5092571,
+ "lng": 14.0601314,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lovosice",
+ "estacion": "Lovosice"
+}

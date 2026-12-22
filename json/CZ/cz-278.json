@@ -1,0 +1,43 @@
+{
+ "id": "cz-278",
+ "pais": "CZ",
+ "erail_id": "CZ-278",
+ "md_es": "md-es/CZ/2007/Investigation_report-06032007-Hranice_na_Morave.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-020/2007-UI1",
+ "titulo": "Descarrilamiento de un vagón del tren de mercancías Pn 67113 en la estación Hranice na Moravě město",
+ "fecha_suceso": "2007-03-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hranice na Moravě město",
+  "provincia": null,
+  "pk": "4,175",
+  "linea": "Horní Lideč st. hr. – Hranice na Moravě",
+  "texto": "Desvío n.º 5, pk 4,174-4,175, zona de la aguja de cruz completa n.º 6ab, empalme entre aguja n.º 6ab y aguja n.º 5"
+ },
+ "entidades": [
+  "České dráhy a. s.",
+  "Správa železnic (gestor de infraestructura, implícito como explotador de la vía)"
+ ],
+ "resumen": "El 6 de marzo de 2007 a las 15:15, el tren de mercancías Pn 67113 descarriló un vehículo ferroviario remolcado (Zaes 35 54 7986 858-8, noveno en la composición) al circular por el desvío n.º 5 de la estación Hranice na Moravě město. El descarrilamiento se debió a deficiencias en la geometría de la vía (elevación dinámica y deformación fuera de tolerancia) en la zona de la aguja n.º 6ab, causadas por balasto embarrado. Las deficiencias habían sido detectadas en una inspección periódica de enero de 2007 pero no fueron reparadas adecuadamente antes del accidente. No hubo fallecidos ni heridos; el coste total fue de 463 403,15 CZK.",
+ "causa_directa": "La circulación de vehículos ferroviarios del tren Pn 67113 por una vía con deficiencias en la posición de altura relativa de los carriles (elevación dinámica PKD y deformación ZK fuera de los márgenes de tolerancia) en la aguja n.º 6ab, el empalme entre la aguja n.º 6ab y la aguja n.º 5 y la aguja curva n.º 5 de la estación Hranice na Moravě město.",
+ "causas_sistemicas": "El explotador de la vía no eliminó las deficiencias detectadas en la inspección periódica de enero de 2007. No adoptó medidas para garantizar un tráfico seguro tras detectar desviaciones operativas de PK excedentes de los límites operativos. No verificó la eficacia de las reparaciones mediante mediciones complementarias de la geometría de la vía. La inspección posterior (2 de marzo de 2007) se limitó a una inspección visual sin medición de la geometría de la vía.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-03-06",
+ "titulo_erail": "Train derailment, 06/03/2007, Station: Hranice na Morave mesto (Czech Republic)",
+ "ubicacion_erail": "Station: Hranice na Morave mesto",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5457955,
+ "lng": 17.7418977,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hranice na Moravě město",
+ "estacion": "Hranice na Moravě město"
+}

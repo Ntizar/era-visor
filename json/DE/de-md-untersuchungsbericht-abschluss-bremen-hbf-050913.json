@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-abschluss-bremen-hbf-050913",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_Abschluss-Bremen Hbf_050913.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2013-09/00021",
+ "titulo": "Descarrilamiento del tren de pasajeros DPN 81952 en la estación de Bremen Hbf por cambio prematuro de desvío",
+ "fecha_suceso": "2013-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bremen Hbf",
+  "provincia": null,
+  "pk": "240000",
+  "linea": null,
+  "texto": "Vía 10, desvío W11230, dirección Bremen-Oberneuland hacia Bremen Hbf"
+ },
+ "entidades": [
+  "Metronom Eisenbahngesellschaft mbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 5 de septiembre de 2013, el tren de pasajeros DPN 81952 (recorrido Rotenburg/Wümme – Bremen Hbf), operado por Metronom Eisenbahngesellschaft mbH, descarriló al entrar en la estación de Bremen Hbf. El descarrilamiento se produjo en el desvío W11230, que cambió de posición durante la circulación del tren tras un desbloqueo auxiliar de itinerario (FHA) activado prematuramente. La locomotora y el primer coche resultaron dañados, así como la superestructura y la tecnología de control y seguridad a lo largo de unos 100 metros. Los daños materiales totales se estimaron en aproximadamente 2,65 millones de euros.",
+ "causa_directa": "El desvío W11230 cambió de posición durante la circulación del tren porque el itinerario fue desbloqueado prematuramente mediante desbloqueo auxiliar de itinerario (FHA) y el desvío recibió orden de cambio debido a una posición preferente programada para la otra posición.",
+ "causas_sistemicas": "Uso habitual e indebido del desbloqueo auxiliar de itinerario (FHA) en la explotación normal durante al menos 8 años; concepto operativo deficiente que impedía la resolución automática del itinerario; tolerancia de las instancias de supervisión a esta práctica; pérdida de conciencia sobre el riesgo de las actuaciones auxiliares por su uso rutinario.",
+ "recomendaciones": [
+  "DB Netz AG: prohibir el uso de maniobras auxiliares sujetas a cómputo en la explotación normal, limitándolas a averías, obras o requisitos específicos de inspección (medida adoptada mediante escrito I.NPB 4 de 24.10.2013).",
+  "DB Netz AG: eliminar la necesidad de maniobras auxiliares sujetas a cómputo de forma planificada mediante medidas adecuadas en examen."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.0833147,
+ "lng": 8.8148343,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bremen Hbf",
+ "estacion": "Bremen Hbf"
+}

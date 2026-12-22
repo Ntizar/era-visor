@@ -1,0 +1,47 @@
+{
+ "id": "uk-1225",
+ "pais": "GB",
+ "erail_id": "UK-1225",
+ "md_es": "md-es/UK/2011/120530_R082012_Piccadilly_Gardens_05062011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2012",
+ "titulo": "Atropellamiento mortal de un peatón por tranvía en Piccadilly Gardens, Manchester, 5 de junio de 2011",
+ "fecha_suceso": "2011-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Piccadilly Gardens",
+  "provincia": "Manchester",
+  "pk": null,
+  "linea": "Bury–Piccadilly Gardens (Manchester Metrolink)",
+  "texto": "Parada de tranvía de Piccadilly Gardens, calle Parker, centro de Manchester. Zona compartida con peatones."
+ },
+ "entidades": [
+  "Transport for Greater Manchester (TfGM)",
+  "Stagecoach Metrolink",
+  "RATP Dev UK Ltd"
+ ],
+ "resumen": "A las 00:16 horas del 5 de junio de 2011, un tranvía T68 número 1002 de Manchester Metrolink atropelló e hirió mortalmente a un peatón en Piccadilly Gardens, Manchester. El peatón corría desde un paso cubierto y tropezó y cayó directamente delante del tranvía que se aproximaba a unos 9 mph (15 km/h). Aunque el conductor accionó los frenos, el tranvía no logró detenerse antes de que el peatón entrara en contacto con el protector antiproyección. La altura libre respecto al suelo y el ángulo de inclinación del protector inferior contribuyeron a agravar la gravedad de las consecuencias.",
+ "causa_directa": "El peatón tropezó y cayó inmediatamente delante del tranvía que se aproximaba. Corría desde el paso cubierto y no observó ni reaccionó al tranvía hasta que fue demasiado tarde para detenerse fuera de su alcance.",
+ "causas_sistemicas": "La altura libre respecto al suelo (115 mm) y el ángulo de inclinación del protector inferior del tranvía favorecieron que el peatón entrara en contacto con zonas corporales más vulnerables. La edad del peatón también agravó la gravedad de las consecuencias.",
+ "recomendaciones": [
+  "Los operadores de tranvías del Reino Unido deben trabajar juntos para mejorar la recopilación de datos sobre colisiones frontales de tranvías con peatones, incluyendo mayor detalle sobre el tipo y gravedad de lesiones y puntos probables de contacto con el tranvía.",
+  "Los operadores de tranvías del Reino Unido, en colaboración con UKTram y en consulta con los propietarios de tranvías, deben emprender investigaciones sobre el potencial de reducción de lesiones a peatones en colisiones frontales con tranvías, y si se demuestra apropiado, implementar cambios de diseño en tranvías existentes o nuevos diseños."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-06-05",
+ "titulo_erail": "Accident to persons caused by RS in motion, 05/06/2011, Piccadilly Gardens, in central Manchester (United Kingdom)",
+ "ubicacion_erail": "Piccadilly Gardens, in central Manchester",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4802768,
+ "lng": -2.236904,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Piccadilly Gardens",
+ "estacion": "Piccadilly Gardens"
+}

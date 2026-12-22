@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-recklinghausen-251108",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2008/Untersuchungsbericht_Recklinghausen_251108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2008-11/020-3323#001-045",
+ "titulo": "Colisión entre trenes en la estación de Recklinghausen Ost por fallo de detección de ocupación de vía",
+ "fecha_suceso": "2008-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Recklinghausen Ost",
+  "provincia": null,
+  "pk": "32,300",
+  "linea": null,
+  "texto": "Vía 34, estación de Recklinghausen Ost, delante de la señal W 104"
+ },
+ "entidades": [
+  "RBH Logistics GmbH",
+  "Railion Deutschland AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 25.11.2008 a las 01:50 h, en la estación de Recklinghausen Ost, el tren de mercancías CS 60401 colisionó con la locomotora 811 (BR G1206) de RBH Logistics que permanecía detenida en la vía 34. La locomotora había sido maniobrada hasta dicha vía y esperaba señal para continuar una maniobra de clasificación. El sistema de ocupación de vías basado en circuitos de vía no detectó la presencia de la locomotora detenida debido a una capa aislante formada por arena húmeda y grasa lubricante entre los raíles y las ruedas, lo que permitió al encargado de tráfico configurar la ruta del tren CS 60401 sobre la vía ocupada. La colisión se produjo a 79 km/h.",
+ "causa_directa": "El sistema de ocupación de vías mediante circuitos de vía no detectó la locomotora 811 detenida en la vía 34 debido a las altas resistencias eléctricas causadas por una película aislante compuesta por arena húmeda y grasa lubricante entre las superficies de rodadura de las ruedas y los raíles.",
+ "causas_sistemicas": "La acumulación de arena expulsada por el dispositivo de arenado de la locomotora durante un frenado a baja velocidad, combinada con humedad y grasa del lubricador de guías, creó una capa aislante que impidió la detección de ocupación del circuito de vía. No existía un procedimiento operativo que obligase al maquinista a informar al encargado de tráfico cuando se acciona el dispositivo de esparcimiento de arena en locomotoras circulando aisladas.",
+ "recomendaciones": [
+  "Dirigida a la autoridad de seguridad y autoridades de supervisión ferroviaria de los Länder: Examinar si los maquinistas que realizan maniobras de locomotora vacía con vehículos traccionados frenados por disco deben informar al encargado del tráfico ferroviario cuando se accionan los dispositivos de esparcimiento de arena o se activan automáticamente y el vehículo traccionado se ha detenido, para evitar indicaciones de vía libre erróneas de los circuitos de vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5989487,
+ "lng": 7.2265476,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Recklinghausen Ost",
+ "estacion": "Recklinghausen Ost"
+}

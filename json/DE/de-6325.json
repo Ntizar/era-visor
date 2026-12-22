@@ -1,0 +1,44 @@
+{
+ "id": "de-6325",
+ "pais": "DE",
+ "erail_id": "DE-6325",
+ "md_es": "md-es/DE/2020/DE-6325 - 001_Hausach_-_Haslach_extract in EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de vehículo y desplazamiento incontrolado entre las estaciones de Hausach y Haslach",
+ "fecha_suceso": "2020-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Hausach",
+  "provincia": null,
+  "pk": null,
+  "linea": "estación de Hausach – estación de Haslach",
+  "texto": "Vía entre las estaciones de Hausach y Haslach; el vehículo rodó cuesta abajo unos 22 km hasta la estación de Gengenbach"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 09/07/2020 a las 11:04, un coche de observación de catenaria (NbZ 19964) se detuvo en la vía entre Hausach y Haslach por un incendio originado en una fuga de aceite hidráulico. El vehículo en llamas se desplazó sin conductor cuesta abajo unos 22 km hasta que se detuvo mediante un descarrilamiento intencionado en Gengenbach. No hubo heridos. El vehículo sufrió pérdida total y hubo daños aislados en la infraestructura.",
+ "causa_directa": "Fuga de aceite hidráulico en el motor ventilador hidráulico 3 del sistema de refrigeración del motor de tracción 2, causada por una junta defectuosa, lo que provocó la ignición del aerosol junto al turbocompresor. La propagación del fuego dañó el sistema eléctrico y de frenos, causando el desplazamiento incontrolado del vehículo tras la parada automática de tren.",
+ "causas_sistemicas": "Ausencia de un sistema de alarma/detección temprana de incendios en el vehículo. Deficiencias en el diseño del sistema de freno: el freno de muelle no se activaba correctamente, el pulsador eléctrico dejó de funcionar, el armario de equipo de freno era inaccesible por el humo, y los frenos de emergencia dependían del mismo circuito de aire comprimido dañado. Falta de conciencia del personal sobre los efectos del fuego en el suministro eléctrico y el sistema de frenos. Este fue el segundo incendio con causa similar en vehículos de esta serie.",
+ "recomendaciones": [
+  "A la Autoridad nacional de seguridad: desarrollar medidas de minimización de riesgos para prevenir un transcurso incontrolado de los sucesos en vehículos de la serie 711.1, con especial atención al origen y detección de incendios y la optimización del sistema de freno."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-09",
+ "titulo_erail": "Fire in RS, 09-07-20, Hausach (Germany)",
+ "ubicacion_erail": "Bf Hausach – Bf Haslach",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2849133,
+ "lng": 8.181713,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hausach",
+ "estacion": "Hausach"
+}

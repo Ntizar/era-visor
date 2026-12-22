@@ -1,0 +1,46 @@
+{
+ "id": "cz-2051",
+ "pais": "CZ",
+ "erail_id": "CZ-2051",
+ "md_es": "md-es/CZ/2013/ZZ_Adamov_04022013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-356/2013/DI",
+ "titulo": "Entrada injustificada e involuntaria del tren EC 278 en vía ocupada por el tren Os 4012 en la estación de Adamov",
+ "fecha_suceso": "2013-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Adamov",
+  "provincia": null,
+  "pk": "170,350",
+  "linea": null,
+  "texto": "Estación ferroviaria Adamov, 2.ª vía traficable, señal de entrada a la est. Adamov, pk 170,350"
+ },
+ "entidades": [
+  "Administración de la Vía Ferroviaria de Transporte (SŽDC, s.o.)",
+  "Ferrocarriles Checos (ČD, a.s.)"
+ ],
+ "resumen": "El 4 de febrero de 2013, el tren regional Os 4012 entró en la estación de Adamov y ocupó la 2.ª vía. El jefe de estación no canceló la señal de llamada (PN) en la señal de entrada 2L tras la ocupación del circuito de vía KO 2Lk por el Os 4012, pese a que dicha ocupación estaba indicada en el monitor del enclavamiento. Como consecuencia, el tren expediciones EC 278 entró en la misma vía con la señal PN activa, deteniéndose a 35 m del final del tren Os 4012. No hubo lesionados ni daños materiales.",
+ "causa_directa": "No cancelación de la señal de llamada en la señal de entrada 2L tras la ocupación del circuito de vía KO 2Lk por el tren Os 4012, lo cual estaba indicado en el monitor del ZZ.",
+ "causas_sistemicas": "Evaluación errónea por parte del jefe de estación de la desviación del equipo de enclavamiento respecto al estado normal; permisión injustificada de la circulación de trenes junto a la señal de entrada con señal de llamada aunque no se trataba de avería del ZZ; no puesta del ZZ en estado plenamente operativo tras el reinicio del sistema.",
+ "recomendaciones": [
+  "Al operador de la infraestructura (SŽDC): garantizar mediante modificación del enclavamiento electrónico o procedimientos tecnológicos que la señal de llamada activada con orden «PN» finalice con la entrada del tren más allá de la señal, es decir, que con una sola orden «PN» circule exactamente un tren.",
+  "A la Autoridad Ferroviaria checa: adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-02-04",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 4.2.2013, Adamov station (Czech Republic)",
+ "ubicacion_erail": "Adamov station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2953127,
+ "lng": 16.6634687,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Adamov",
+ "estacion": "Adamov"
+}

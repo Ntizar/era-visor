@@ -1,0 +1,45 @@
+{
+ "id": "gb-md-uk-07-03-2015-wootton",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2015/UK 07.03.2015 wootton.md",
+ "modelo": "qwen4-max",
+ "expediente": "08/2016",
+ "titulo": "Paso de señal en peligro (SPAD) del tren chárter de vapor 1Z67 en la aproximación a Wootton Bassett Junction, Wiltshire",
+ "fecha_suceso": "2015-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Wootton Bassett Junction",
+  "provincia": "Wiltshire",
+  "pk": null,
+  "linea": null,
+  "texto": "Señal SN45, situada en la aproximación a Wootton Bassett Junction; el millaje se mide desde el datum cero de London Paddington"
+ },
+ "entidades": [
+  "West Coast Railway Company Ltd",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "El 7 de marzo de 2015, hacia las 17:25, el tren chárter de vapor 1Z67 (16:35 de Bristol Temple Meads a Southend), operado por West Coast Railways con la locomotora «Tangmere» y 13 coches, rebasó en situación de peligro la señal SN45 en la aproximación a Wootton Bassett Junction. La señal protegía el movimiento de un tren de pasajeros programado que ya había pasado la intersección, por lo que no hubo heridos, daños ni descarrilamientos. El maquinista no redujo la velocidad al no haber visto la señal precedente en precaución, distraído por la actividad en cabina y posiblemente por una carga de trabajo elevada. El TPWS no pudo frenar automáticamente el tren porque la tripulación lo había inutilizado al aislar el AWS para eludir una aplicación de frenos previa en una limitación de velocidad.",
+ "causa_directa": "El maquinista no redujo la velocidad en la aproximación a SN45 al no percibir la señal precedente en precaución, por distracción en cabina, y no pudo detener el tren a tiempo. Además, el TPWS estaba inutilizado porque la tripulación había aislado el AWS para eludir una aplicación automática de frenos anterior.",
+ "causas_sistemicas": "El aislamiento indebido del AWS se había convertido casi con certeza en práctica aceptada entre algunas tripulaciones de Tangmere, porque las advertencias del AWS no siempre eran evidentes (instalación deficiente del sistema) y por temor a retrasos; West Coast Railways no adoptó o no implementó eficazmente medidas para evitar el uso indebido de los aislamientos. Una limitación de velocidad vigente en la aproximación se basaba en información incorrecta y se implementó sin ajustarse a normas y estándares, con un cartel mal situado. West Coast Railways tenía una cultura de seguridad débil que afectaba al cumplimiento de normas e instrucciones por su personal.",
+ "recomendaciones": [
+  "A RSSB, en colaboración con los operadores de trenes de vapor y Network Rail: revisar los arreglos para evaluar, prevenir y mitigar los riesgos asociados a los movimientos de trenes de vapor.",
+  "A West Coast Railways: revisar su sistema de gestión de seguridad y su cultura de seguridad.",
+  "A West Coast Railways: implementar las mejores prácticas de la industria en la gestión del conocimiento de las rutas de operación por parte de los maquinistas.",
+  "A West Coast Railways: revisar los arreglos para el mantenimiento de los registradores de datos a bordo.",
+  "A Network Rail: revisar la forma en que se diseñan e implementan las limitaciones de velocidad de emergencia y temporales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB identificó un punto de aprendizaje: permitir que sistemas críticos para la seguridad como AWS y TPWS funcionen sin interferencia indebida es vital; eludirlos o aislarlos fuera de las normas puede tener consecuencias catastróficas.",
+ "fecha": "2015-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

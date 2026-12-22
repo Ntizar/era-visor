@@ -1,0 +1,49 @@
+{
+ "id": "hu-md-2009-148-5-szekesfehervar-14042009",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2009/2009-148-5_Szekesfehervar-14042009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-0148-5",
+ "titulo": "Incidente ferroviario inesperado por superación de señal en la estación de Székesfehérvár, Hungría",
+ "fecha_suceso": "2009-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Székesfehérvár",
+  "provincia": null,
+  "pk": "677+30",
+  "linea": null,
+  "texto": "Vía III de la estación de Székesfehérvár, dirección a Sárszentmihály, antes del punto de conmutación n.º 15"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 14 de abril de 2009, el tren n.º 246 partió de la vía III de la estación de Székesfehérvár autorizado por el revisor jefe de billetes (en lugar del empleado de tráfico), pasando junto al semáforo de salida V3 que se encontraba oscuro debido a la avería de la luz roja producida tres días antes. El tren fue detenido tras superar las señales de «¡Deténgase!» emitidas desde los centros de conmutación I y III. No hubo lesiones personales ni daños materiales. La avería del semáforo no se había reparado porque requería la desconexión de la catenaria, lo cual se había programado para el día siguiente.",
+ "causa_directa": "La puesta en marcha del tren fue autorizada por el revisor jefe de billetes en lugar del empleado de tráfico, y el maquinista puso en marcha el tren sin verificar el estado del semáforo de salida V3, que se encontraba apagado por la avería de la luz roja.",
+ "causas_sistemicas": "Deficiencias en la notificación y gestión de averías del equipo de seguridad; demora en la reparación del semáforo por la necesidad de desconectar la catenaria; falta de verificación del estado de la señal de salida antes de la autorización de puesta en marcha; ciclo de mantenimiento de bombillas insuficiente para garantizar la fiabilidad de las luces rojas.",
+ "recomendaciones": [
+  "BA2009-0148-5-01: Modificar la forma de autorizar a los maquinistas para la puesta en marcha en la estación de Székesfehérvár, restituyendo la autorización por parte del empleado de tráfico. Destinatario: MÁV Zrt.",
+  "BA2009-0148-5-02: Modificar la normativa sobre subsanación de defectos para actuar de inmediato ante señales de entrada o salida apagadas, excepto durante interrupciones del servicio. Destinatario: Dirección Principal de TEB del Departamento de Negocio Ferroviario de MÁV Zrt.",
+  "BA2009-0148-5-03: Mantener la normativa vigente sobre eliminación de averías de equipos de seguridad y eliminar la práctica contraria a la misma. Destinatario: MÁV Zrt.",
+  "BA2009-0148-5-04: Modificar el ciclo de sustitución periódica de bombillas de luces rojas de señales principales sin circuito de reserva, acortándolo de tres meses a 80 días. Destinatario: MÁV Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-04-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1830169,
+ "lng": 18.4249947,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Székesfehérvár",
+ "estacion": "Székesfehérvár"
+}

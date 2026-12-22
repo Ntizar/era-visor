@@ -1,0 +1,46 @@
+{
+ "id": "cz-10099",
+ "pais": "CZ",
+ "erail_id": "CZ-10099",
+ "md_es": "md-es/CZ/2021/CZ-10099 - FInal_report_Nemcice_nad_Hanou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2190/2021/DI",
+ "titulo": "Colisión del tren Lv 52489 con el tren Os 3821 en la estación de ferrocarril Němčice nad Hanou (República Checa)",
+ "fecha_suceso": "2021-07-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Němčice nad Hanou",
+  "provincia": null,
+  "pk": "66,876",
+  "linea": "Přerov – Holubice",
+  "texto": "Vía ferroviaria categoría nacional Přerov – Holubice, estación de ferrocarril Němčice nad Hanou, extremo de Kojetín, entre el señalizador y el extremo de la aguja n.º 1, pk 66,876. La circulación no autorizada tuvo lugar ante la señal principal (de salida) S1, pk 66,849."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Retrack Czech, s. r. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 31 de julio de 2021 a las 13:27 h, el tren de mercancías Lv 52489, operado por Retrack Czech, superó la señal «Alto» de la señal principal de salida S1 de la estación de Němčice nad Hanou tras no haber actuado conforme a la señal «Aviso» anterior (señal de entrada S). El tren Lv 52489 colisionó con el tren regional de pasajeros Os 3821, operado por České dráhy, que circulaba en sentido contrario. El suceso dejó 2 heridos y daños materiales valorados en 24 311 262 Kč.",
+ "causa_directa": "No detención del tren Lv 52489 ante la señal «Alto» emitida por la señal principal (de salida) S1 de la estación de ferrocarril Němčice nad Hanou, en relación con no atender a la instrucción expresada por la señal «Aviso» emitida por la señal anterior (señal principal de entrada S), por la persona que conducía el vehículo ferroviario de dicho tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): continuar verificando, no solo mediante el ejercicio de la supervisión estatal en materia de ferrocarriles sobre la actividad del transportista Retrack Czech, s. r. o. y de otros transportistas, si los procedimientos para garantizar el cumplimiento del sistema de garantía de la seguridad del transporte ferroviario implantado garantizan dicho cumplimiento y tienen en cuenta el tipo, el ámbito y la extensión de la explotación, y si son eficaces también en lo que respecta a la minimización del riesgo de superación de la velocidad máxima permitida durante la circulación del tren."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-31",
+ "titulo_erail": "Collision of the locomotive train No. 52489 with the regional passenger train No. 3821 at Němčice nad Hanou station",
+ "ubicacion_erail": "Němčice nad Hanou station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3449484,
+ "lng": 17.2165737,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Němčice nad Hanou",
+ "estacion": "Němčice nad Hanou"
+}

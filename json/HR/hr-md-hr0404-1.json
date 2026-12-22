@@ -1,0 +1,46 @@
+{
+ "id": "hr-md-hr0404-1",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2017/HR0404~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/17-02/28",
+ "titulo": "Lesiones a pasajera atrapada por la puerta de un vagón al descender en la estación de Križevci, Croacia",
+ "fecha_suceso": "2017-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Križevci",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Križevci, andén 3 y andén 2, tren número 201 con destino a Budapest"
+ },
+ "entidades": [
+  "HŽ putnički prijevoz d.o.o.",
+  "HŽ Infrastruktura d.o.o.",
+  "Održavanje vagona d.o.o."
+ ],
+ "resumen": "El 4 de abril de 2017, el tren número 201 con destino a Budapest llegó a la estación de Križevci. Al descender una pasajera del vagón de pasajeros 61 78 20-00 058-7, las puertas laterales no detectaron su presencia y la golpearon y atraparon en la zona de las extremidades inferiores, causándole lesiones. La automatización de protección contra el aplastamiento (sensor de haz de luz y manguera de protección) presentaba averías que impidieron la detección del cuerpo y la reapertura de la puerta.",
+ "causa_directa": "Atrapamiento de una pasajera por las puertas laterales al salir del vagón de pasajeros, debido a la avería del sensor de interrupción del haz de luz y de la manguera de protección contra el aplastamiento.",
+ "causas_sistemicas": "El plan de formación periódica del transportista ferroviario para los puestos NPV/PV no incluye ningún documento de formación relativo al funcionamiento y la prueba de las puertas de los vagones de pasajeros. Tampoco se define con detalle la frecuencia de comprobación de la funcionalidad de la manguera de protección contra el aplastamiento ni dentro de qué inspección debe sustituirse.",
+ "recomendaciones": [
+  "AIN/06 SR 3/2018: El propietario del vehículo debería completar el Plan de formación de los trabajadores implicados en la recepción/expedición de vagones, en lo relativo a la inspección de la funcionalidad de las puertas de los vagones de pasajeros en las estaciones de recepción/expedición. Destinatario: Agencia de Seguridad del Transporte Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-04-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0064951,
+ "lng": 16.5435476,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Križevci",
+ "estacion": "Križevci"
+}

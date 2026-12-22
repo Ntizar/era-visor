@@ -1,0 +1,49 @@
+{
+ "id": "uk-664",
+ "pais": "GB",
+ "erail_id": "UK-664",
+ "md_es": "md-es/UK/2009/091119_R302009_Dalston_30032009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "30/2009",
+ "titulo": "Atropellamiento de un trabajador de vía por un tren de pasajeros en Dalston Junction, norte de Londres",
+ "fecha_suceso": "2009-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Dalston Junction",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "North London Line",
+  "texto": "En Dalston Junction, en la North London Line, norte de Londres. Zona con cuatro vías al oeste del enlace y dos al este."
+ },
+ "entidades": [
+  "Network Rail",
+  "Carillion Rail",
+  "London Overground Rail Operations Ltd (LOROL)",
+  "SkyBlue Rail"
+ ],
+ "resumen": "Un tren de pasajeros de Richmond a Stratford que circulaba a unos 15 mph (25 km/h) atropelló a un trabajador ferroviario que actuaba como vigía de un grupo que realizaba una inspección de las zonas adyacentes a la vía en Dalston Junction. El trabajador fue golpeado en la cabeza y arrojado al suelo; fue trasladado al hospital pero no resultó herido gravemente. La investigación determinó que el trabajador no reaccionó a las advertencias del tren aproximándose, entre otros factores relacionados con el desconocimiento de la zona y la planificación del trabajo.",
+ "causa_directa": "El trabajador de vía no reaccionó a las advertencias emitidas por el tren que se aproximaba despejando la vía.",
+ "causas_sistemicas": "Desconocimiento de algunos trabajadores de la zona, en particular la falta de conocimiento de que la sección de cuatro vías terminaba en Dalston Junction. Planificación del trabajo para realizarse mientras circulaban trenes. Deficiencias en el sistema de gestión de la seguridad de Carillion. Ausencia de orientación clara en el Libro de Reglas sobre las funciones de vigía en proximidades de bifurcaciones.",
+ "recomendaciones": [
+  "Revisión de los procesos de Carillion para la gestión de la seguridad de los proyectos",
+  "Revisión de los arreglos para que las personas implicadas en la planificación y supervisión del trabajo en la vía se familiaricen con las zonas en las que van a trabajar",
+  "Revisión del sistema de gestión de la seguridad utilizado en el Proyecto de Infraestructura del Ferrocarril de Londres Norte"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-03-30",
+ "titulo_erail": "Accident to persons caused by RS in motion, 30/03/2009, Between Camden Road and Dalston Kingsland stations. (United Kingdom)",
+ "ubicacion_erail": "Between Camden Road and Dalston Kingsland stations.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5452841,
+ "lng": -0.074968,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dalston Junction",
+ "estacion": "Dalston Junction"
+}

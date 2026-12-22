@@ -1,0 +1,41 @@
+{
+ "id": "at-md-ub-2011-05-10-entgleisung-nosbb-wasserstelle-am-hengst-beila",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/UB_2011-05-10_Entgleisung_NOSBB_Wasserstelle_am_Hengst_Beilagen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.243-IV/BAV/UUB/SCH/2011",
+ "titulo": "Descarrilamiento de la unidad motriz 13 del tren «Salamander» en el punto de agua de Hengst (Austria)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hengst",
+  "provincia": "Baja Austria",
+  "pk": null,
+  "linea": null,
+  "texto": "Punto de agua en Hengst"
+ },
+ "entidades": [
+  "Bundesanstalt für Verkehr",
+  "BMVIT",
+  "UUB"
+ ],
+ "resumen": "Descarrilamiento de la unidad motriz 13 del tren «Salamander» en la marcha 4, ocurrido en el punto de agua de Hengst (Austria). El informe incluye anexos sobre las instrucciones de manejo para el cambio de aguja por radiocontrol, el funcionamiento de las señales de posición de aguja y los procedimientos ante averías o paso a través forzado. También se recogen dictámenes del gestor de infraestructura y de la autoridad reguladora, así como informes periciales y declaraciones juradas.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Adaptar las disposiciones del Anexo III relativas a la llevanza y conservación de la hoja de ruta del tren al apartado III, § 3, párr. 17, añadiendo la última frase (destinatario: IM/RU)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Documento parcial correspondiente a páginas 45-89 del informe original; contiene exclusivamente anexos técnicos, dictámenes y declaraciones juradas.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

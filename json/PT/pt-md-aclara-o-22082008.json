@@ -1,0 +1,44 @@
+{
+ "id": "pt-md-aclara-o-22082008",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2008/Aclaração-22082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03.09/08SET",
+ "titulo": "Descarrilamiento del tren 6202 en el PK 20,400 de la Línea del Tua (Portugal), 22-08-2008",
+ "fecha_suceso": "2008-08-22",
+ "tipo_informe": "relacion",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "20,400",
+  "linea": "Línea del Tua",
+  "texto": "PK 20,400, tramo con sucesivas desalineaciones previas al lugar del descarrilamiento"
+ },
+ "entidades": [
+  "REFER",
+  "CP",
+  "EMEF"
+ ],
+ "resumen": "El día 22-08-2008 descarriló el tren 6202 (automotor LRV 9503) en el PK 20,400 de la Línea del Tua, ancho métrico portugués. La investigación determinó que la causa fue la existencia de graves irregularidades geométricas en la vía —exceso de sobrealzamiento, alabeo de -27 mm y desalineación fuera de tolerancia— que provocaron una distribución anormal de esfuerzos y la descarga total de una rueda de guiado. El material rodante no presentaba defectos previos; el mantenimiento estaba al día. Se señala que este suceso está vinculado a un descarrilamiento anterior ocurrido el 06-06-2008 en la misma línea.",
+ "causa_directa": "Las sucesivas y alternadas desalineaciones existentes en la vía, en el tramo inmediatamente anterior al lugar del descarrilamiento, provocaron una distribución anormal de los esfuerzos del vehículo sobre la vía, constituyendo la causa de su descarrilamiento. El deficiente/ausente mantenimiento de los parámetros funcionales del sistema fue condición necesaria y suficiente para la ocurrencia del descarrilamiento.",
+ "causas_sistemicas": "La norma IT.VIA.018 utilizada para evaluar la vía métrica fue concebida según la norma europea EN 13848-5 para ancho 1435 mm, lo que implica mayor permisividad y reducción del margen de seguridad al aplicarse a ancho métrico sin norma específica. Los vehículos de tara ligera son más exigentes con el mantenimiento de la geometría de vía. La circulación en curva por debajo de la velocidad de equilibrio (inscripción forzada) potencia el efecto pernicioso de los incumplimientos geométricos.",
+ "recomendaciones": [
+  "Corregir de inmediato las irregularidades, restableciendo los valores normalizados de todos los parámetros de vía en el tramo en cuestión.",
+  "Antes de reabrir la vía a la explotación, realizar el levantamiento de las condiciones geométricas de vía en toda la línea y proceder a su rectificación donde corresponda.",
+  "Producir una norma para la vía métrica, equivalente a la IT.VIA.018, que constituirá el referente para este tipo de vía.",
+  "Los órganos de las empresas presentes, con responsabilidad directa en la interacción Material Rodante–Vía, deben establecer mecanismos de intercambio de conocimientos y divulgarlos a las organizaciones, en particular a los agentes en terreno."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Este documento es un despacho aclaratorio (no el informe principal) emitido por la Comisión de Investigación en respuesta a dudas suscitadas por la Secretaria de Estado de Transportes. El informe original de la Comisión fue producido el 17-09-2008. Se adjunta referencia a un informe de EMEF-MN sobre irregularidades de la vía en la Línea del Tua considerado preocupante.",
+ "fecha": "2008-08-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

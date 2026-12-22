@@ -1,0 +1,50 @@
+{
+ "id": "se-339",
+ "pais": "SE",
+ "erail_id": "SE-339",
+ "md_es": "md-es/SE/2007/Report-extract_07082007-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2009:01",
+ "titulo": "Casi colisión entre los trenes 90161 y 52517 en la Estación Central de Estocolmo por paso de señal en rojo",
+ "fecha_suceso": "2007-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Estación Central de Estocolmo",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía C1, sentido Hagalund, señales Cst 456 y Cst 566; punto de cruce en Norra Bantorget"
+ },
+ "entidades": [
+  "Junta Sueca de Investigación de Accidentes (SHK)",
+  "Agencia de Transporte Sueca",
+  "Administración Ferroviaria Sueca"
+ ],
+ "resumen": "El 7 de agosto de 2007 se produjo una casi colisión entre los trenes 90161 y 52517 en la Estación Central de Estocolmo. El tren 90161 pasó la señal Cst 566 que indicaba parada, adentrándose en la vía por la que circulaba el tren 52517. Ambos conductores se percataron del riesgo inminente y detuvieron los trenes a unos 22 metros de distancia. La causa principal fue la falta de experiencia del conductor en la vía C1, combinada con un entorno confuso y rico en información, y la ausencia de ATC en dicha vía.",
+ "causa_directa": "El tren 90161 pasó la señal avanzada baja principal Cst 566 que indicaba «parada».",
+ "causas_sistemicas": "El conductor no poseía conocimientos suficientemente buenos sobre las condiciones especiales vigentes en la Estación Central de Estocolmo. El entorno circundante era confuso y rico en información. La vía C1 no estaba equipada con ATC, por lo que el conductor no recibió supervisión de señales en cabina. No se prestó atención a la señal anticipada Cst 456, por lo que el conductor no estaba preparado para la señal de parada siguiente.",
+ "recomendaciones": [
+  "A la Administración Ferroviaria Sueca: acelerar las medidas para equipar las llamadas «islas ATC» con ATC (RJ 2005:01 R1).",
+  "A la Administración Ferroviaria Sueca: adoptar medidas para facilitar a los conductores la percepción de las diversas imágenes de señalización distintas en las señales avanzadas bajas principales (RJ 2005:01 R2).",
+  "Revisar las descripciones de línea en las guías de líneas de las empresas ferroviarias para hacerlas más fáciles de usar (RJ 2009:01 R1).",
+  "Introducir requisitos más claros respecto al conocimiento de la línea para estaciones complejas como la Estación Central de Estocolmo (RJ 2009:01 R2).",
+  "A la Administración Ferroviaria Sueca: revisar el diseño de los entornos de información para que se ajusten mejor a las necesidades humanas (RJ 2009:01 R3)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones anteriores presentadas en el informe RJ 2005:02 aún no habían dado lugar a ninguna medida o cambio importante.",
+ "fecha": "2007-08-07",
+ "titulo_erail": "Spad, 2007-08-07, Stockholm central (Sweden)",
+ "ubicacion_erail": "Stockholm central",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3298746,
+ "lng": 18.0575007,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stockholm Central",
+ "estacion": "Stockholm Central"
+}

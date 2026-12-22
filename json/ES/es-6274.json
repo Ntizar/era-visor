@@ -1,0 +1,46 @@
+{
+ "id": "es-6274",
+ "pais": "ES",
+ "erail_id": "ES-6274",
+ "md_es": "md-es/ES/2020/ES-6274 - 211125-200602-IF_CIAF (+ENG).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "34/2020",
+ "titulo": "Accidente ferroviario en La Hiniesta (Zamora) por colisión con vehículo caído desde paso superior y posterior descarrilamiento",
+ "fecha_suceso": "2020-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "La Hiniesta",
+  "provincia": "Zamora",
+  "pk": "10+251",
+  "linea": "822 Zamora – A Coruña",
+  "texto": "PK 10+251, tramo La Hiniesta-Andavías, bajo el paso superior sobre la estación de La Hiniesta en la carretera provincial ZA-P-1405"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "ADIF",
+  "Talgo"
+ ],
+ "resumen": "Un vehículo particular cayó desde el paso superior sobre la estación de La Hiniesta a la caja de la vía tras un accidente de tráfico en la carretera provincial ZA-P-1405. El tren Alvia 11553 de Renfe Viajeros, destino Madrid-Chamartín, arrolló al vehículo accidentado en el PK 10+251, provocando el descarrilamiento de la cabeza motriz que se desprendió del resto de la composición, volcando y chocando contra una topera de final de vía y un grupo de traviesas apiladas. Fallecieron el conductor del vehículo y el maquinista en formación; el maquinista supervisor resultó herido grave y seis viajeros leves. Se produjeron importantes daños materiales en infraestructura y material rodante.",
+ "causa_directa": "Accidente de tráfico con precipitación de un vehículo desde el paso superior a la caja de la vía, invadiendo el gálibo de libre paso del tren.",
+ "causas_sistemicas": "Deficiente mantenimiento e inspección del sistema de contención de vehículos del paso superior por parte del propietario de la carretera. Falta de conciencia sobre los peligros potenciales de un mantenimiento inadecuado de los sistemas de contención. Ausencia de detector de caída de objetos en pasos superiores sobre líneas convencionales de la Red Ferroviaria de Interés General. Insuficientes procedimientos para regular la inspección in situ de pasos superiores por parte del ADIF. Existencia de un desvío a la base de mantenimiento que actuó como raíl guía agravando las consecuencias del descarrilamiento.",
+ "recomendaciones": [
+  "34/2020-1: Fomentar el desarrollo de instrumentos legales adecuados para que los propietarios de pasos superiores sobre líneas ferroviarias realicen eficazmente sus trabajos de vigilancia y mantenimiento. Destinatario: MITMA.",
+  "34/2020-2: Desarrollar normativa adecuada para que los administradores de infraestructura supervisen el estado de todos los pasos superiores sobre las líneas que gestionan, incluidos sus sistemas de contención de vehículos, y comuniquen los resultados a las autoridades viales competentes. Destinatario: ADIF.",
+  "34/2020-3: Analizar la viabilidad de instalar detectores de caída de objetos en los pasos superiores sobre líneas ferroviarias convencionales no incluidas en el artículo 63.4 del RDSOIF cuando sus características puedan suponer una amenaza potencial especial. Destinatario: ADIF.",
+  "34/2020-4: Mejorar el sistema de contención de vehículos del paso superior de la carretera ZA-P-1405 sobre la línea 822 Zamora-A Coruña. Destinatario: Diputación de Zamora.",
+  "34/2020-5: Revisar el estado de los demás pasos superiores propiedad de la Diputación de Zamora con similitudes al de La Hiniesta en las líneas 820 y 822 (de Toro a Lubián) y sus procedimientos de mantenimiento, con atención especial a los sistemas de contención de vehículos. Destinatario: Diputación de Zamora.",
+  "34/2020-6: Comunicar a las autoridades competentes la necesidad de adoptar disposiciones legales para eliminar la incertidumbre sobre si un paso superior debe considerarse elemento de la infraestructura ferroviaria o no, y aclarar la relación entre pasos superiores e infraestructura ferroviaria. Destinatario: MITMA."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-06-02",
+ "titulo_erail": "Trains collision with an obstacle, 02-06-20, La Hiniesta (Spain)",
+ "ubicacion_erail": "La Hiniesta",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

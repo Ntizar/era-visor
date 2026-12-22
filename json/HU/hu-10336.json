@@ -1,0 +1,42 @@
+{
+ "id": "hu-10336",
+ "pais": "HU",
+ "erail_id": "HU-10336",
+ "md_es": "md-es/HU/2022/HU-10336 - 2022-1289-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-1289-5",
+ "titulo": "Descarrilamiento por desprendimiento de llanta de vagón de mercancías en Komárom-Rendező, Hungría",
+ "fecha_suceso": "2022-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Komárom-Rendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre los desvíos n.º 52-56 al entrar en la estación de Komárom-Rendező"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 19 de noviembre de 2022 a las 0:34, se desprendió el neumático de una rueda del undécimo vagón del tren de mercancías n.º 92759 procedente de Hegyeshalom. El agente de circulación de la estación de Ács detectó una anomalía y detuvo el tren en vía libre para su inspección. El maquinista no detectó anomalía durante la inspección inicial, pero tras reanudar la marcha observó el problema y solicitó apartar el tren en Komárom-Rendező. Durante la entrada en la estación, el vagón averiado descarriló entre los desvíos n.º 52-56 y volvió a encarrilarse.",
+ "causa_directa": "Se desprendió la llanta (banda de rodadura) de una de las ruedas del undécimo vagón de mercancías del tren. La causa exacta del aflojamiento de la banda de rodadura no pudo determinarse; entre las causas posibles se identificó un fallo de freno con liberación lenta del dispositivo.",
+ "causas_sistemicas": "El mecanismo de freno del vagón se liberó más lentamente de lo necesario como factor contribuyente. Se identificó riesgo por fatiga del inspector de vagones debido a horarios de trabajo extenuantes. No se determinaron factores causales o contribuyentes de carácter organizativo, directivo, social o normativo.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La señalización detectó la situación de emergencia y actuó rápida y correctamente para ordenar la inspección del tren, lo que contribuyó a evitar daños más graves. La empresa ferroviaria inspeccionó fuera de plazo todos sus vagones de mercancías de cuatro ejes de paredes altas afectados. Suceso similar anterior: Vámosgyörk (23/08/2019) y Ferencváros (27/01/2018), ambos por aflojamiento de banda de rodadura.",
+ "fecha": "2022-11-19",
+ "titulo_erail": "Train derailment, 19/11/2022, Komárom",
+ "ubicacion_erail": "Komárom",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7494475,
+ "lng": 18.1143781,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Komárom",
+ "estacion": "Komárom"
+}

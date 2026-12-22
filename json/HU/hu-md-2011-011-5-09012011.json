@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2011-011-5-09012011",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011_011_5_09012011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-011-5",
+ "titulo": "Colisión entre tren regional y vehículo en paso a nivel no protegido entre Kispest y Pestszentimre (Hungría)",
+ "fecha_suceso": "2011-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "135",
+  "linea": "línea ferroviaria n.º 142",
+  "texto": "Paso a nivel no protegido en el PK 135, entre las estaciones de Kispest y Pestszentimre, perfil 135+77"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 2935, que circulaba a unos 40 km/h entre las estaciones de Pestszentimre y Kispest, colisionó con un vehículo de motor en un paso a nivel no protegido situado en el PK 135. El conductor del vehículo giró bruscamente desde la calle Vasút hacia el paso a nivel sin asegurarse de que era seguro cruzar. El maquinista detectó el peligro a unos 50 m e inició frenado de emergencia, pero no pudo evitar la colisión. El conductor del vehículo falleció y un pasajero resultó herido grave.",
+ "causa_directa": "El conductor del automóvil que giró bruscamente desde la calle Vasút hacia el paso a nivel no se aseguró de la seguridad del cruce antes de entrar, por lo que la producción del accidente se atribuye directamente al factor humano relacionado con él.",
+ "causas_sistemicas": "La distancia de solo 5 m entre el carril derecho del paso a nivel y la línea de parada impedía que los vehículos pudieran abandonar el paso a nivel con seguridad cuando el tráfico era intenso. Las barreras luminosas estaban instaladas pero no puestas en servicio en el momento del accidente, debido a la falta de un plan de tecnología del tráfico elaborado por un diseñador especializado. La configuración geométrica del cruce presentaba un riesgo adicional para los usuarios del paso a nivel.",
+ "recomendaciones": [
+  "RA2011-011-5-01A: KBSZ recomienda a la Oficina Regional del Gobierno de la Ciudad de Budapest (Dirección de Tráfico) que obligue al gestor de la carretera a modificar el régimen de tráfico en el cruce a nivel no protegido del perfil 135+77, prohibiendo a los usuarios procedentes de la calle Vasút girar a la izquierda por la calle Nagykőrösi y atravesarla, permitiendo únicamente el giro a la derecha, hasta la puesta en servicio de las barreras y una nueva organización del tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

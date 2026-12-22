@@ -1,0 +1,42 @@
+{
+ "id": "no-md-no-18-01-2016-2018-02-temaunders-kelse-arbeid-i-og-ved-spor",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2016/NO 18.01.2016 2018-02 TemaundersÃ¸kelse arbeid i og ved spor.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/02",
+ "titulo": "Informe temático sobre incidentes en trabajos en y cercanía de vías en la red ferroviaria noruega",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "red ferroviaria nacional de Noruega",
+  "texto": null
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Comisión de Investigación de Accidentes de Transporte de Noruega (SHT)",
+  "Ruter As"
+ ],
+ "resumen": "Informe temático de la Comisión de Investigación de Accidentes de Transporte de Noruega sobre los incidentes relacionados con trabajos en y cercanía de vías. Se basa en una extensa encuesta entre Responsables Principales de Seguridad de la Obra (HSV) aprobados por Bane NOR SF. Se identifican problemas como el trabajo sin autorización, deficiencias lingüísticas entre HSV externos, conocimiento insuficiente de la línea y falta de correspondencia entre normativa y práctica.",
+ "causa_directa": null,
+ "causas_sistemicas": "Trabajo en y cercanía de vías sin autorización con relativa frecuencia; problemas lingüísticos que generan malentendidos con HSV externos; conocimiento insuficiente de la línea por parte de los HSV; desigualdad en el acceso a información del lugar de trabajo entre empleados de Bane NOR SF y empresas externas; falta de correspondencia entre normativa y práctica en el ámbito de la obra.",
+ "recomendaciones": [
+  "A Bane NOR SF: abordar las medidas frente al trabajo sin autorización en y cercanía de vías",
+  "A Bane NOR SF: mejorar el acceso a la información previa a un trabajo para los HSV"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

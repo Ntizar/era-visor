@@ -1,0 +1,49 @@
+{
+ "id": "uk-5707",
+ "pais": "GB",
+ "erail_id": "UK-5707",
+ "md_es": "md-es/UK/2018/UK 08.06.2018 R012019_190314_Bradford_Interchange.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2019",
+ "titulo": "Desvío de un vehículo carretero-ferroviario (MEWP) al incorporarlo a la vía en Bradford Interchange",
+ "fecha_suceso": "2018-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bradford Interchange",
+  "provincia": null,
+  "pk": null,
+  "linea": "London North Eastern (Network Rail)",
+  "texto": "RRAP de Britannia Street, al sur de la estación de Bradford Interchange, incorporación a la vía W; pendiente de 1 en 46; 40 millas 7 cadenas desde el cero de referencia de Manchester Victoria"
+ },
+ "entidades": [
+  "Network Rail",
+  "Amey CEFA",
+  "Readypower Rail Services Ltd",
+  "Allan J Hargreaves Plant Engineers Ltd"
+ ],
+ "resumen": "Aproximadamente a las 01:40 hrs del 8 de junio de 2018, una plataforma elevadora móvil de trabajo Genie Z60/34 (vehículo carretero-ferroviario de 17,5 toneladas propiedad de Readypower) se desvió mientras era incorporada a la vía en el RRAP de Britannia Street, al sur de Bradford Interchange. El vehículo descendió cuesta abajo unos 340 metros hasta detenerse cuando la vía se nivelaba en la estación, donde se realizaban trabajos de mantenimiento bajo posesión. El operador y el controlador de máquina corrieron junto al vehículo y avisaron a un trabajador que estaba en la vía, que pudo apartarse a tiempo. No hubo heridos ni daños en la infraestructura o el equipo, y no había trenes de pasajeros circulando en las cercanías.",
+ "causa_directa": "El vehículo se desvió porque sus ruedas de vía estaban incorrectamente desplegadas solo de forma parcial y porque el sistema de frenado directo de las ruedas de vía (DRWB) no había sido correctamente mantenido.",
+ "causas_sistemicas": "El operador de máquina no siguió el procedimiento estándar de la industria para la incorporación y retirada de la vía, práctica que repetía rutinariamente sin ser detectada por su empleador Readypower; los mecánicos no seguían las instrucciones del fabricante del equipo original y Readypower tampoco lo detectó. Como factor subyacente, el sistema de gestión de competencias de la industria para operadores de máquina se centra en la renovación de cualificaciones en lugar de demostrar la competencia continua. También se identificó un error en la instrucción de mantenimiento AJH077 (edición 7) de Hargreaves relativo al efecto de la válvula de anulación.",
+ "recomendaciones": [
+  "Network Rail: revisar las normas y directrices de gestión de la competencia de los operadores de máquinas que trabajan en su infraestructura, conforme a los códigos de práctica del grupo M&EE, abarcando formación inicial, sistemas de vigilancia del cumplimiento, experiencia continua con las máquinas, desarrollo continuo, reevaluación de conocimientos y respuesta a la participación en incidentes.",
+  "Readypower (aplicable también a otros operadores de maquinaria): revisar y mejorar las disposiciones para gestionar al personal dedicado a actividades críticas para la seguridad con vehículos carretera-ferrocarril (operadores, mantenimiento e inspección), incluyendo contratación, experiencia, desarrollo continuo y reevaluación de conocimientos, y establecer sistemas de vigilancia del cumplimiento de los procedimientos de operación, inspección y mantenimiento.",
+  "Readypower: revisar y mejorar los procesos para proporcionar instrucciones claras y precisas y formación al personal de mantenimiento e inspección sobre todas las variantes de vehículos, vinculando las listas de verificación de mantenimiento a las instrucciones del OEM e informando y formando al personal sobre sus revisiones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Existen recomendaciones previas relevantes del informe RAIB 09/2013 (suceso en Bradford Interchange del 25 de marzo de 2012), dirigidas a Quattro Plant Limited y Network Rail, consideradas implementadas por la ORR en agosto de 2014. Tras el suceso, Readypower, Network Rail y Hargreaves adoptaron diversas acciones (inmovilización de la flota Genie Z60, pruebas de par cada 3 meses, corrección de AJH077 edición 8 verificada por un Organismo de Aceptación de Maquinaria, formación y vigilancia de mecánicos).",
+ "fecha": "2018-06-08",
+ "titulo_erail": "Runaway, 08-06-18, Bradford Interchange (United Kingdom)",
+ "ubicacion_erail": "Bradford Interchange",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.790884,
+ "lng": -1.7494325,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bradford Interchange",
+ "estacion": "Bradford Interchange"
+}

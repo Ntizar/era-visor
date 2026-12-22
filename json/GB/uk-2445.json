@@ -1,0 +1,47 @@
+{
+ "id": "uk-2445",
+ "pais": "GB",
+ "erail_id": "UK-2445",
+ "md_es": "md-es/UK/2013/140512_R102014_Balnamore_31052013.md",
+ "modelo": "qwen4-max",
+ "expediente": "10/2014",
+ "titulo": "Casi colisión de un automóvil con un tren de obras en el paso a nivel de Balnamore, Ballymoney (Irlanda del Norte)",
+ "fecha_suceso": "2013-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ballymoney",
+  "provincia": "Irlanda del Norte",
+  "pk": null,
+  "linea": "Belfast–Londonderry/Derry",
+  "texto": "Paso a nivel automático de semibarreras (AHBC) de Balnamore, 55 millas 45 cadenas, carretera Taughey Road, entre las estaciones de Coleraine y Ballymoney"
+ },
+ "entidades": [
+  "Northern Ireland Railways",
+  "Iarnród Éireann"
+ ],
+ "resumen": "Aproximadamente a las 03:10 horas del 31 de mayo de 2013, el conductor de un automóvil tuvo que maniobrar para evitar chocar con un tren de obras que cruzaba el paso a nivel automático de semibarreras de Balnamore, en la línea de Belfast a Londonderry/Derry de Northern Ireland Railways. El automóvil impactó contra la valla metálica del paso a nivel, causando lesiones leves a sus dos ocupantes y daños al vehículo. El tren realizaba aplicaciones de herbicidas dentro de una ocupación absoluta T3, por lo que el paso a nivel se operaba manualmente en control local; sin embargo, las semibarreras no estaban descendidas y las señales de tráfico por carretera no funcionaban cuando el tren pasó, incumpliendo las normas de NIR. La tripulación del tren habló con el conductor y continuó trabajando sin comunicar el accidente, que fue notificado a NIR por el propio conductor más tarde ese día.",
+ "causa_directa": "El tren de obras cruzó el paso a nivel de Balnamore sin que las semibarreras estuvieran descendidas ni las señales de tráfico por carretera funcionando, tal como exigían las normas de NIR para su operación en control local, por lo que el conductor del automóvil no recibió advertencia suficiente para detenerse.",
+ "causas_sistemicas": "El equipo de aplicación de herbicidas incumplía habitualmente las normas de operación de pasos a nivel automáticos de semibarreras dentro de ocupaciones, probablemente por una baja percepción del riesgo y el deseo de completar el trabajo más rápido, influido además por las normas sobre control local de otros tipos de paso a nivel y por el método de trabajo usado en un proyecto reciente. Este incumplimiento no fue detectado ni corregido por las comprobaciones de seguridad de Northern Ireland Railways, y la falta de designación de personal competente adicional para operar los pasos a nivel dentro de la ocupación contribuyó al accidente.",
+ "recomendaciones": [
+  "Dirigida a Northern Ireland Railways (conjuntamente con Iarnród Éireann si es necesario): revisar los requisitos del NIR/IE Rule Book, del Apéndice del NIR Rule Book y de las Instrucciones Generales de los Señalistas relativos a actividades en pasos a nivel dentro de ocupaciones preplanificadas, comprobar que cubren todos los tipos de paso a nivel y mitigan adecuadamente los riesgos, e implementar los cambios con formación y briefing adecuados.",
+  "Dirigida a Northern Ireland Railways: revisar los procedimientos de trabajo utilizados por su departamento de vía para garantizar que cuenten con la correspondiente evaluación de riesgos conforme al sistema de gestión de seguridad de la división de infraestructura.",
+  "Dirigida a Northern Ireland Railways: implementar la reestructuración planificada del equipo de seguridad, calidad y medio ambiente de la división de infraestructura, dotándolo de recursos y herramientas para detectar incumplimientos normativos, junto con seguimiento continuo del rendimiento de los contratistas del marco de colaboración."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones se dirigen también al Department for Regional Development Northern Ireland a efectos del artículo 12(1) de las Railways (Accident Investigation and Reporting) Regulations 2005. Los dos ocupantes del automóvil sufrieron lesiones leves.",
+ "fecha": "2013-05-31",
+ "titulo_erail": "Level crossing near miss, 5/31/2013, Balnamore, Northern Ireland (United Kingdom)",
+ "ubicacion_erail": "Balnamore, Northern Ireland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.066495,
+ "lng": -6.5138808,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ballymoney",
+ "estacion": "Ballymoney"
+}

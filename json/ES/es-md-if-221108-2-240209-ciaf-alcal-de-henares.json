@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-221108-2-240209-ciaf-alcal-de-henares",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-221108-2-240209-CIAF- Alcalá de Henares.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0064/2008",
+ "titulo": "Arrollamiento de un joven por el tren de media distancia 17011 a la salida de la estación de Alcalá de Henares",
+ "fecha_suceso": "2008-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Alcalá de Henares",
+  "provincia": "Madrid",
+  "pk": "32,800",
+  "linea": "200 Madrid-Barcelona",
+  "texto": "Vía G1, a la salida de la estación de Alcalá de Henares, entre los cambios de salida y la señal E8, entre las vías G1 y G2. Trayecto Bifurcación Base Aérea – Alcalá de Henares."
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 22 de noviembre de 2008 a las 20:34 h, el tren de viajeros de media distancia 17011 de Renfe Operadora, compuesto por el automotor 470118, arrolló a un joven de 16 años que transitaba por la caja de la vía G1 a la salida de la estación de Alcalá de Henares, en el P.K. 32,800 de la línea 200 Madrid-Barcelona. La víctima falleció. El acceso al lugar se produjo por una rotura en el vallado existente al final de la calle Pedro del Campo. La zona es lugar habitual de botellón y reuniones de jóvenes.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por el lugar por donde pasaba el tren, sin estar autorizado para ello.",
+ "causas_sistemicas": "Existía una rotura en el cerramiento perimetral que permitía el acceso a la vía desde la calle Pedro del Campo. La zona era lugar habitual de botellón y reuniones de jóvenes.",
+ "recomendaciones": [
+  "Se recomienda a Adif la adopción de las medidas necesarias para el mantenimiento del vallado (destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

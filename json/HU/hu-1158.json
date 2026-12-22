@@ -1,0 +1,40 @@
+{
+ "id": "hu-1158",
+ "pais": "HU",
+ "erail_id": "HU-1158",
+ "md_es": "md-es/HU/2011/2011_128_5zj_21032011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-128-5",
+ "titulo": "Accidente ferroviario con lesiones graves durante maniobras en la red de vías propias de la Central Térmica de Mátra, Visonta",
+ "fecha_suceso": "2011-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Visonta",
+  "provincia": null,
+  "pk": null,
+  "linea": "red de vías de uso propio de ME Zrt.",
+  "texto": "Estación de clasificación de la red de vía propia de la Central Térmica de Mátra S.A., Visonta"
+ },
+ "entidades": [
+  "Central Térmica de Mátra S.A. (Mátrai Erőmű Zrt.)",
+  "Ferrocarriles Húngaros S.A. (MÁV Zrt.)"
+ ],
+ "resumen": "Durante unas maniobras de descomposición del tren n.º 50511 en la estación de clasificación de la red de vías propias de la Central Térmica de Mátra S.A. en Visonta, el pie del encargado de maniobras quedó atrapado bajo el último bogie del último vagón en movimiento, sufriendo graves lesiones con amputación. El incidente ocurrió cuando el encargado de maniobras intentó alejar la zapata de freno de un vagón dando una patada mientras la composición se desplazaba a unos 4-6 km/h. El Comité de Investigación atribuyó la ocurrencia del accidente a un factor humano del encargado de maniobras y formuló una recomendación de seguridad para actualizar la Instrucción de Servicio de Vías Industriales.",
+ "causa_directa": "El responsable de las maniobras intentó alejar la zapata de freno del vagón en movimiento de la rueda dando una patada; su pie resbaló del soporte que fija la zapata de freno y, al perder el equilibrio, su pierna derecha quedó atrapada bajo la rueda del vagón.",
+ "causas_sistemicas": "La Instrucción de servicio de las vías industriales vigente (aprobada en 1990) no incorporó los cambios de las normas aplicadas en la red ferroviaria nacional, por lo que los dos sistemas de instrucciones no están armonizados, generando riesgo de confusión para el personal.",
+ "recomendaciones": [
+  "Actualizar la Instrucción de Servicio de Vías Industriales para lograr la unificación, la interoperabilidad y la reducción de los riesgos de accidente. Destinatario: Autoridad Nacional de Transporte."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2011-03-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 21/03/2011, Line: 80, Visonta station (Hungary)",
+ "ubicacion_erail": "Line: 80, Visonta station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

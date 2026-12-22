@@ -1,0 +1,46 @@
+{
+ "id": "de-10279",
+ "pais": "DE",
+ "erail_id": "DE-10279",
+ "md_es": "md-es/DE/2022/DE-10279 Interim Statement V2 train derailment Bf Garmisch-Partenkirchen - Bf Farchant 030622.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2022-06/002-3323",
+ "titulo": "Descarrilamiento del tren de cercanías RB-D 59458 entre Garmisch-Partenkirchen y Farchant (Alemania)",
+ "fecha_suceso": "2022-06-03",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Garmisch-Partenkirchen",
+  "provincia": null,
+  "pk": "97,676",
+  "linea": "München Hbf – Mittenwald (frontera DB), línea 5504",
+  "texto": "Curva a la izquierda de radio 407 m a la altura de la localidad de Burgrain, entre las estaciones Garmisch-Partenkirchen y Farchant, vía única electrificada"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 3 de junio de 2022, el tren de cercanías RB-D 59458 descarriló con todos sus vehículos en una curva de radio 407 m cerca de Burgrain, entre las estaciones Garmisch-Partenkirchen y Farchant. El descarrilamiento fue provocado por un fallo estructural de traviesas de hormigón pretensado predeterioradas, que no pudieron soportar las fuerzas ejercidas sobre la superestructura. Los daños internos de las traviesas fueron causados por reacciones combinadas de álcali-sílice (AKR) y formación secundaria de ettringita (SEB). Los coches 2 y 3 volcaron y dos de los coches descarrilados resbalaron por la ladera hacia la carretera B 23.",
+ "causa_directa": "Las fuerzas ejercidas por la circulación del tren no pudieron ser absorbidas por traviesas de hormigón pretensado predeterioradas por AKR/SEB, lo que provocó un fallo estructural en la zona de los apoyos de riel, un desplazamiento de la traviesa hacia el exterior de la curva y una ampliación inadmisible de la anchura de vía.",
+ "causas_sistemicas": "Los daños internos de las traviesas no eran reconocibles mediante inspección visual según la Directriz 821.2018. Las traviesas se fabricaron antes de 2018, año en que se introdujo el Anexo G del DBS 918 143 con especificaciones reforzadas contra AKR/SEB. Faltan disposiciones para la trazabilidad oportuna y medidas para la producción posterior de traviesas posiblemente defectuosas.",
+ "recomendaciones": [
+  "02/2024 – Autoridad Nacional de Seguridad: desarrollar un procedimiento técnico para la comprobación exhaustiva del estado de las traviesas de hormigón pretensado de todos los fabricantes en el estado instalado.",
+  "03/2024 – Autoridad Nacional de Seguridad: garantizar una trazabilidad central de las traviesas de hormigón pretensado instaladas."
+ ],
+ "fallecidos": 5,
+ "heridos_graves": 16,
+ "notas": null,
+ "fecha": "2022-06-03",
+ "titulo_erail": "Train derailment, 3/6/2022, Garmisch-Partenkirchen - Farchant",
+ "ubicacion_erail": "Garmisch-Partenkirchen - Farchant",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4915407,
+ "lng": 11.0970176,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Garmisch-Partenkirchen",
+ "estacion": "Garmisch-Partenkirchen"
+}

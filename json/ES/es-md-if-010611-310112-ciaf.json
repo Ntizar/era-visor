@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-010611-310112-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-010611-310112-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0026/2011",
+ "titulo": "Escape de 8 plataformas portabobinas vacías en la estación de Trasona (Asturias), línea Ferrol–Gijón",
+ "fecha_suceso": "2011-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Trasona",
+  "provincia": "Asturias",
+  "pk": "27+510",
+  "linea": "11 Ferrol – Gijón, tramo 12 Aboño – Avilés",
+  "texto": "Vía 3A (vía de apartado) de la estación de Trasona, municipio de Corvera de Asturias (Parroquia de Trasona), trayecto Avilés apeadero – Regueral"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 1 de junio de 2011 a las 16:00 h, en la estación de Trasona (línea 11 Ferrol–Gijón), el tren de mercancías 9203 de Feve, compuesto por dos locomotoras y ocho plataformas portabobinas vacías, realizaba una maniobra de desacople en la vía 3A. Tras el corte de las locomotoras, las ocho plataformas se deslizaron por la pendiente de 10 milésimas existente en la vía, accedieron a la vía general (agujas dispuestas hacia ella) y recorrieron 1.380 metros a la deriva hasta detenerse cerca del apeadero de Llaranes. No hubo víctimas ni daños materiales. El incidente fue provocado por incumplimientos normativos del maquinista, el especialista de estaciones y la jefa de circulación.",
+ "causa_directa": "Incumplimiento normativo del personal ferroviario: el maquinista y el especialista de estaciones no realizaron correctamente el frenado del tren y el posterior corte del material, dando origen al deslizamiento; la jefa de circulación no modificó la posición de las agujas, permitiendo que el corte deslizado accediera a la vía general.",
+ "causas_sistemicas": "La vía 3A de Trasona tenía una pendiente de 10 milésimas no señalizada mediante indicadores de rasante (no preceptivos en la red de Feve). El especialista de estaciones desconocía la pendiente de la vía y no iba acompañado de un agente caracterizado. Existían deficiencias en los procedimientos de frenado y estacionamiento, así como falta de consignación específica para las maniobras en esta estación dadas sus características (pendientes elevadas, tráfico de mercancías y cercanías).",
+ "recomendaciones": [
+  "Insistir en el cumplimiento de la normativa a todo el personal implicado en la circulación de los trenes, en lo referente a la realización de operaciones de enganche y desenganche. (Destinatario: Feve)",
+  "Analizar la conveniencia de colocar, en la estación de Trasona y en otras estaciones de características similares, indicadores de rasante que señalicen la pendiente existente en la vía. (Destinatario: Feve)",
+  "Dadas las características de la estación de Trasona (elevadas pendientes, realización de maniobras para mercancías y fluido tráfico de cercanías), analizar la conveniencia de documentar mediante consigna la realización de maniobras en esta estación. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

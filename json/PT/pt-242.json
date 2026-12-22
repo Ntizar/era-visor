@@ -1,0 +1,38 @@
+{
+ "id": "pt-242",
+ "pais": "PT",
+ "erail_id": "PT-242",
+ "md_es": "md-es/PT/2007/RF_F2020_03_PT_242_21032007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070321",
+ "titulo": "Colisión de tren Alfa Pendular con camión inmovilizado en el paso a nivel 203,378 (Línea del Norte), en Pereira",
+ "fecha_suceso": "2007-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Apeadeiro de Pereira",
+  "provincia": null,
+  "pk": "203,378",
+  "linea": "Linha do Norte",
+  "texto": "Paso a nivel 203,378 junto al apeadero de Pereira, zona urbana de Pereira do Campo, municipio de Montemor-o-Velho"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 21 de marzo de 2007 a las 18:38, el tren rápido de pasajeros n.º 133 (Alfa Pendular) con destino a Porto-Campanhã colisionó con un camión pesado de mercancías que se encontraba inmovilizado parcialmente sobre el tablero del paso a nivel 203,378 de la Línea del Norte, junto al apeadero de Pereira. El camión había quedado parado tras una avería súbita en la transmisión, impidiendo su avance por medios propios. La guarda del paso a nivel activó las señales de protección y exhibió la señal portátil de parada desde el andén del apeadero, pero el cierre de los sinais ferroviários no fue eficaz porque el tren ya había superado el sinal de proteção. El maquinista aplicó el freno de emergencia al visualizar el obstáculo, a unos 252 m del paso a nivel, circulando a 84 km/h. Hubo 1 lesionados graves en el personal de conducción y 3 en pasajeros, además de 1 leve en el maquinista.",
+ "causa_directa": "Un camión pesado quedó inmovilizado parcialmente sobre el tablero del paso a nivel debido a una avería súbita en la transmisión, y el sistema de cierre de los sinais ferroviários de protección accionado por la guarda no fue eficaz porque el tren ya había superado el sinal de proteção en su dirección.",
+ "causas_sistemicas": "El paso a nivel estaba clasificado como tipo A y incluido en plan de supresión desde 2004. Existía señalización de prohibición de tránsito a vehículos pesados salvo en tráfico local, lo cual no era el caso de los camiones implicados. La distancia entre pasos a nivel colaterales era superior a 850 m.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "El GPIAAF cerró el expediente sin análisis de causas ni conclusiones, dado que el suceso no constituía accidente grave, existían lagunas en el expediente original del INTF, había transcurrido mucho tiempo y no se consideraban enseñanzas de seguridad extraíbles. El paso a nivel fue cerrado al tráfico rodado el 6 de julio de 2007 y el paso peatonal subsistente el 25 de octubre de 2010.",
+ "fecha": "2007-03-21",
+ "titulo_erail": "Level crossing accident, 21/03/2007, The accident ocurred in a level crossing located in a urban area (Portugal)",
+ "ubicacion_erail": "The accident ocurred in a level crossing located in a urban area",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

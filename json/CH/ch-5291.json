@@ -1,0 +1,43 @@
+{
+ "id": "ch-5291",
+ "pais": "CH",
+ "erail_id": "CH-5291",
+ "md_es": "md-es/CH/2017/CH 22.03.2017 2017032201_SB_Luzern.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017032201",
+ "titulo": "Descarrilamiento de un tren Eurocity ETR 610 en Lucerna (LU) el 22 de marzo de 2017",
+ "fecha_suceso": "2017-03-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Luzerna",
+  "provincia": "Lucerna (LU)",
+  "pk": null,
+  "linea": null,
+  "texto": "Cambio doble de cruce inclinado n.º 63, cerca del puente Langensandbrücke"
+ },
+ "entidades": [
+  "SBB AG, Transporte de Personas (SBB-P)",
+  "SBB AG, Infraestructura (SBB-I)",
+  "Trenitalia S.p.A",
+  "Alstom Ferroviaria Spa"
+ ],
+ "resumen": "El 22 de marzo de 2017 a las 13:57 horas, un tren Eurocity formado por un automotor multisisema ETR 610 002 de Trenitalia descarriló al pasar sobre un cambio doble de cruce inclinado n.º 63 en Lucerna. El descarrilamiento se produjo por la subida del reborde de rodadura por encima del canto superior de la lengüeta del cambio, favorecido por la interacción de múltiples factores técnicos. La investigación concluyó que no hubo incumplimiento de las prescripciones de mantenimiento ni de las reglas operativas vigentes.",
+ "causa_directa": "La subida del reborde de rodadura por encima del canto superior de la lengüeta del cambio en un cruce doble inclinado, provocada por la interacción de una abertura excesiva entre el riel de apoyo y la lengüeta del cambio, la falta de lubricación (coeficiente de fricción elevado μ=0,6), el desgaste del perfil de rueda y un defecto en la suspensión transversal del bogie que aumentó la fuerza lateral.",
+ "causas_sistemicas": "Las mediciones estáticas de la abertura qε no reflejan los valores dinámicos reales bajo carga operativa, lo que puede ocultar situaciones críticas de descarrilamiento. Las Especificaciones Técnicas de Interoperabilidad (ETI) solo tienen en cuenta de forma secundaria las geometrías de vía exigentes de la red ferroviaria suiza. La práctica actual de lubricación mediante el sistema de lubricación de la pestaña de rodadura de los vehículos no garantiza la lubricación suficiente en geometrías de vía críticas. El valor de fricción asumido en diseño (μ=0,4) se supera en condiciones secas sin lubricación.",
+ "recomendaciones": [
+  "Recomendación de seguridad n.º 139: La OFTV debería examinar medidas y especificaciones para la abertura entre el riel de apoyo y la lengüeta del cambio y garantizar que la dimensión de abertura qε bajo el tren en marcha quede limitada de tal modo que no conduzca a una situación crítica de descarrilamiento.",
+  "Recomendación de seguridad n.º 140: La OFV debería examinar medidas y directrices que garanticen que, en zonas con geometría de vía de alta exigencia dinámica, la lubricación del patín del carril esté asegurada en todo momento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-22",
+ "titulo_erail": "Train derailment, 22-03-17, Lucerne (Switzerland)",
+ "ubicacion_erail": "Lucerne",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ch-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hu-4455",
+ "pais": "HU",
+ "erail_id": "HU-4455",
+ "md_es": "md-es/HU/2014/HU 20.10.2014 2014-1089-5 zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1089-5",
+ "titulo": "Colisión entre tren de pasajeros y autobús en paso a nivel AS36 entre Tatabánya y Környe (Hungría)",
+ "fecha_suceso": "2014-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Komárom-Esztergom",
+  "pk": "36",
+  "linea": "Línea ferroviaria n.º 12",
+  "texto": "Paso a nivel AS36, término municipal de Tatabánya, entre las estaciones de Tatabánya y Környe"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 20 de octubre de 2014, el tren de pasajeros n.º 34447 que circulaba entre las estaciones de Környe y Tatabánya chocó con la parte trasera de un autobús articulado de línea urbana en el paso a nivel AS36. El autobús había salido del giratorio de autobuses situado junto al paso a nivel e interpretó erróneamente la ralentización de un autobús interurbano como una renuncia a su prioridad, ignorando la señal roja intermitente del semáforo de barrera. El tren impactó contra el autobús mientras este aún se encontraba sobre las vías; un pasajero falleció y 4 sufrieron lesiones graves.",
+ "causa_directa": "El conductor del autobús entró en el paso a nivel a pesar de la señal roja intermitente alternada del semáforo luminoso, interpretando la ralentización del autobús interurbano como una renuncia a su derecho de paso, y no pudo abandonar el paso a nivel antes de la llegada del tren.",
+ "causas_sistemicas": "El diseño del tráfico obliga a los conductores que salen del giratorio de autobuses a dividir su atención entre la cesión de paso en carretera y la señal luminosa del paso a nivel ferroviario simultáneamente. Además, el diseño del autobús oculta parcialmente las señales luminosas y el sol bajo daba de frente dificultando la observabilidad.",
+ "recomendaciones": [
+  "BA2014-1089-5-01: El KBSZ recomienda a la Alcaldía de la Ciudad de Tatabánya (gestora de la infraestructura viaria) que transforme el giratorio de autobuses de la Környei út y su régimen de tráfico para que los conductores no deban comprobar simultáneamente las condiciones seguras para cruzar la vía principal y el paso ferroviario."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2014-10-20",
+ "titulo_erail": "Level crossing accident, 20-10-14, Tatabánya - Környe (Hungary)",
+ "ubicacion_erail": "Tatabánya - Környe",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

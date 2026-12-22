@@ -1,0 +1,48 @@
+{
+ "id": "hu-3051",
+ "pais": "HU",
+ "erail_id": "HU-3051",
+ "md_es": "md-es/HU/2013/HU 02.12.2013 2013-1045-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-1045-5",
+ "titulo": "Circulación en sentido contrario de trenes entre las estaciones de Vác y Verőce (Hungría)",
+ "fecha_suceso": "2013-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vác",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea férrea principal 70",
+  "texto": "Entre las estaciones de Vác y Verőce, en el tramo con enclavamiento temporal ELEKTRA 2 instalado durante la reconstrucción de la estación de Vác"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "THALES"
+ ],
+ "resumen": "El 2 de diciembre de 2013, durante la reconstrucción de la estación de Vác, un agente de tráfico autorizó incorrectamente la salida del tren 2114 por un desvío en posición errónea debido a una ocupación aparente causada por vagones de obra. El tren se dirigió al carril izquierdo, donde ya circulaba el tren EC273 en sentido contrario. Ambos maquinistas percibieron la situación de peligro y detuvieron sus trenes, con una distancia final de 245 metros entre ellos. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El agente de tráfico no reconoció la causa de la ocupación aparente del desvío i5, interpretó incorrectamente la indicación del enclavamiento («calcetín») como itinerario establecido, inició una liberación forzada ineficaz y autorizó la salida del tren 2114 sin cerciorarse de la posición real de los desvíos. Además, el maquinista del tren 2114 no detuvo su tren al comprobar que los desvíos lo dirigían al carril incorrecto.",
+ "causas_sistemicas": "El agente de tráfico carecía de práctica suficiente en el manejo del nuevo enclavamiento ELEKTRA EBO 2. La formación fue reducida significativamente sin análisis de riesgos. No se restableció el servicio técnico de apoyo tras la instalación de los nuevos desvíos. La interfaz de usuario presentaba superposiciones de indicaciones con diferencias de píxeles que dificultaban la interpretación. El examen práctico fue en realidad teórico. La Orden escrita no era legible y no hubo tiempo para interpretarla. El teléfono móvil no funcionó por falta de cobertura. No se exigió la presencia del monitor prescrito.",
+ "recomendaciones": [
+  "A la entidad explotadora de la red de vías: en caso de instalación de un nuevo enclavamiento, incluso si se pone en servicio temporalmente, proporcionar al personal ya formado algunos servicios de adaptación en un puesto donde dicho enclavamiento lleve funcionando un tiempo considerable, con personal experimentado.",
+  "Llamar la atención sobre la necesidad de enviar las Instrucciones de Ejecución a los puestos de servicio con antelación suficiente para permitir la preparación del personal ejecutivo.",
+  "Se considera útil que la empresa ferroviaria de infraestructura cree una base de conocimientos con las experiencias de reconstrucciones finalizadas para apoyar la preparación de futuros trabajos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-12-02",
+ "titulo_erail": "Spad, 02-12-13, Vác (Hungary)",
+ "ubicacion_erail": "Vác",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7827191,
+ "lng": 19.1330097,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vác",
+ "estacion": "Vác"
+}

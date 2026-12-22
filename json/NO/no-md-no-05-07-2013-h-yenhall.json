@@ -1,0 +1,45 @@
+{
+ "id": "no-md-no-05-07-2013-h-yenhall",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2013/NO_05.07.2013_HÃ¸yenhall.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2014/04",
+ "titulo": "Caída a la vía y fallecimiento de un joven entre el andén y el tren en la estación de metro de Høyenhall, Oslo",
+ "fecha_suceso": "2013-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Høyenhall",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de metro de Høyenhall, en curva, donde la distancia entre el tren y el andén es mayor que en tramos rectos"
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Oslovognselskap AS"
+ ],
+ "resumen": "El 5 de julio de 2013, un joven de 17 años cayó a la vía entre el andén y el tren del metro en la estación de Høyenhall y falleció. El joven se había bajado del tren junto a un grupo, pero intentó contactar con conocidos que seguían a bordo; mientras corría hacia la ventana tropezó y cayó al hueco rectangular entre los vagones (de 60 cm x 40 cm) justo cuando el tren salía de la estación. El sistema de cámaras laterales del tren no funcionaba correctamente durante los primeros 30 metros de marcha, impidiendo que el maquinista detectase la caída. La estación se encuentra en una curva, lo que aumenta la distancia entre el tren y el andén.",
+ "causa_directa": "Una persona tropezó junto al tren en movimiento y cayó al hueco rectangular entre los vagones, que mide más de 60 cm x 60 cm y es lo bastante grande para que una persona adulta caiga a la vía.",
+ "causas_sistemicas": "El sistema de cámaras del lado del tren no funciona de forma óptima, perdiéndose la imagen durante los primeros 30 metros de salida. La normativa interna sobre la distancia entre tren y andén en curvas carece de requisitos numéricos concretos y es ambigua. Las barreras de seguridad del andén (línea amarilla y revestimiento táctil) son débiles y no impiden físicamente cruzarlas.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2014/06T: La Autoridad Ferroviaria Estatal debe dar seguimiento a que Sporveien T-banen AS valore medidas y barreras que puedan reducir la probabilidad de que personas caigan entre el andén y el tren."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9059128,
+ "lng": 10.8198288,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Høyenhall",
+ "estacion": "Høyenhall"
+}

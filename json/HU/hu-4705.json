@@ -1,0 +1,43 @@
+{
+ "id": "hu-4705",
+ "pais": "HU",
+ "erail_id": "HU-4705",
+ "md_es": "md-es/HU/2015/HU 19.01.2015 2015-0065-5_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0065-5",
+ "titulo": "Descarrilamiento de un tranvía en la estación terminal Lehel tér de Budapest, 19 de enero de 2015",
+ "fecha_suceso": "2015-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lehel tér",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 14 de tranvía",
+  "texto": "Estación terminal de tranvía Lehel tér, distrito XIII de Budapest, desvío K3001"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "BKK Zrt."
+ ],
+ "resumen": "En la estación terminal de tranvía Lehel tér de Budapest, un tranvía de la línea 14 (servicio 14/4) descarriló con 4 ejes al salir hacia las 17:12 del 19 de enero de 2015. El desvío K3001 presentaba una avería recurrente por defectos de fabricación y montaje que impedían que la aguja alcanzara la posición final correctamente. La avería había sido detectada previamente por conductores pero no se comunicó adecuadamente al servicio de mantenimiento ni se advirtió a los conductores del peligro. No hubo heridos; los daños materiales ascendieron a aproximadamente 200 000 forintos.",
+ "causa_directa": "El desvío K3001 no alcanzaba la posición terminal de la aguja debido a una diferencia de altura de 4-6 mm entre la varilla de tracción y el orificio, así como la deformación del carril de la púa. El conductor no comprobó la posición del desvío antes de la salida, contraviniendo lo prescrito.",
+ "causas_sistemicas": "La avería del desvío era recurrente pero no se reparó porque estaba en garantía y solo el contratista podía intervenir. El despachador de tráfico de la BKK no transmitió la primera notificación de la avería al mantenimiento de vías, contraviniendo las normas. No se llamó la atención de los conductores sobre el peligro derivado del estado averiado del desvío. La estructura organizativa impedía la comunicación directa entre BKV Zrt. (gestora de infraestructura) y sus propios conductores para asuntos críticos de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Vb no formuló recomendaciones de seguridad adicionales dado que las medidas correctoras ya estaban en marcha o se habían adoptado durante la investigación.",
+ "fecha": "2015-01-19",
+ "titulo_erail": "Train derailment, 19-01-15, Budapest, Lehel tér (Hungary)",
+ "ubicacion_erail": "Budapest, Lehel tér",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5176595,
+ "lng": 19.0602118,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lehel tér",
+ "estacion": "Lehel tér"
+}

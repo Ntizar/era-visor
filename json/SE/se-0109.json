@@ -1,0 +1,45 @@
+{
+ "id": "se-0109",
+ "pais": "SE",
+ "erail_id": "SE-0109",
+ "md_es": "md-es/SE/2012/SE 12.06.2012 RJ2014_01_Fagersta-Smedjebacken.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-35/12",
+ "titulo": "Incidente de atropello de personal que trabajaba en la vía en el tramo Fagersta C - Smedjebacken, Dalarna",
+ "fecha_suceso": "2012-06-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Dalarna",
+  "pk": "175+595",
+  "linea": "Fagersta C - Smedjebacken",
+  "texto": "Tramo Fagersta C - Smedjebacken, pk 175+595 en la medición de la distancia"
+ },
+ "entidades": [
+  "Svenska Tågkompaniet AB",
+  "Trafikverket",
+  "Infranord AB"
+ ],
+ "resumen": "El 12 de junio de 2012, un tren de viajeros (8005) de Svenska Tågkompaniet atropelló a personal que realizaba trabajos de protección tipo A para el cambio de junta de unión de riel en el tramo Fagersta C - Smedjebacken. La protección A se instaló y se otorgó permiso de inicio mientras un tren ya se encontraba en el tramo vigilado, porque la condición 'tras el tren' no se incluyó en la planificación. La línea de contacto no se desconectó cuando se detectó la situación peligrosa. No hubo lesiones personales ni daños materiales.",
+ "causa_directa": "La condición 'tras el tren' no se incluyó en la planificación de la protección A, lo que provocó que se instalara una protección A, se obtuviera el permiso de inicio y se iniciara mientras un tren, que no había pasado por el lugar de trabajo, se encontraba en el tramo vigilado.",
+ "causas_sistemicas": "No se llevó a cabo un razonamiento completo sobre la situación del tráfico en relación con la planificación de la intervención laboral. El maquinista tenía cualificación formal pero carecía de rutina real en el sistema M tras varios años en el sistema H. Las fases de práctica en la formación no están centralizadas y las necesidades especiales de formación práctica para la transición entre sistemas no se detectaron completamente. Existen diferentes opiniones sobre cuándo debe realizarse la planificación previa conforme al reglamento JTF. Los riesgos asociados a la verificación a través de Etam no se detectaron ni abordaron cuando se introdujo el sistema. La línea de contacto no se desconectó al detectar la situación peligrosa y los despachadores no utilizaron la parada de emergencia.",
+ "recomendaciones": [
+  "A Transportstyrelsen: revisar la necesidad de utilizar la regla de protección posterior al tren, tanto de forma general como como planificación directa cuando el tren ya se encuentre en el tramo vigilado (RJ 2014:01 R1).",
+  "A Transportstyrelsen: en el marco de su supervisión, revisar si y cómo la industria aplica las reglas sobre cuándo debe realizarse la planificación respectiva o la planificación directa, y si es necesario promover medidas adaptadas; investigar si las reglas son adecuadas (RJ 2014:01 R2).",
+  "A Transportstyrelsen: promover que todas las instituciones formativas compartan una visión común sobre el contenido del marco normativo y sobre cómo debe aplicarse, por ejemplo respecto a la 'posterior al tren' (RJ 2014:01 R3).",
+  "A Transportstyrelsen: en el marco de su supervisión, hacer seguimiento de que la nueva formación complementaria para despachadores que cambian del sistema H al sistema M incluya una revisión exhaustiva de los aspectos importantes para el trabajo en el sistema M (RJ 2014:01 R4).",
+  "A Transportstyrelsen y Arbetsmiljöverket en colaboración: investigar en qué medida los usuarios de las reglas sobre el plan de trabajo y la evaluación de riesgos perciben que las reglas son adecuadas y adoptar medidas pertinentes (RJ 2014:01 R5)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-06-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12-06-12, Open line between Smedjebacken and Fagersta C (Sweden)",
+ "ubicacion_erail": "Open line between Smedjebacken and Fagersta C",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

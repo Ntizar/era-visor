@@ -1,0 +1,48 @@
+{
+ "id": "uk-1026",
+ "pais": "GB",
+ "erail_id": "UK-1026",
+ "md_es": "md-es/UK/2010/111117_R182011_Stonegate_08112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2011",
+ "titulo": "Desbordamiento de estación en Stonegate, East Sussex – un tren no logró detenerse por falta de arena y bajas condiciones de adherencia",
+ "fecha_suceso": "2010-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Stonegate",
+  "provincia": "East Sussex",
+  "pk": "43 millas 66 cadenas",
+  "linea": "Tonbridge–Hastings",
+  "texto": "Vía descendente (sentido Hastings), a aproximadamente 9 millas al sureste de Tunbridge Wells"
+ },
+ "entidades": [
+  "Network Rail",
+  "London & South Eastern Railway Limited (Southeastern)",
+  "Eversholt Rail Group"
+ ],
+ "resumen": "El 8 de noviembre de 2010, el tren de pasajeros 1H08 (London Charing Cross–Hastings) no logró detenerse en la estación de Stonegate, en East Sussex. El tren, una unidad eléctrica clase 375 operada por Southeastern, pasó la estación a unos 80 km/h con el freno de emergencia aplicado y continuó durante 3,94 km más hasta detenerse. Las condiciones de adherencia eran muy malas debido a hojas caídas y lluvia, y se determinó que casi con certeza las tolvas de arena del tren estaban vacías, lo que impidió que el sistema de frenado depositara arena sobre el carril para mejorar la adherencia. Nadie resultó herido y no hubo daños.",
+ "causa_directa": "Es probable que el tren no se detuviera en la estación de Stonegate porque casi con certeza no había arena en las tolvas de arena del extremo delantero. Si hubiera habido arena, el sistema de frenado habría depositado arena sobre el carril, mejorando la adherencia disponible y permitiendo al tren detenerse en una distancia mucho menor.",
+ "causas_sistemicas": "Deficiencias en los procesos de reabastecimiento de arena entre revisiones rutinarias que no fueron identificadas ni corregidas por los sistemas de gestión de mantenimiento. Falta de mecanismos para impedir que trenes con trabajos de mantenimiento relacionados con la seguridad pendientes volvieran a entrar en servicio. Los arreglos de reabastecimiento de arena no contemplaban adecuadamente las tasas de consumo en condiciones adversas ni las demoras inherentes en la ejecución del reabastecimiento.",
+ "recomendaciones": [
+  "Recomendación 1: London & South Eastern Railway Ltd debe realizar una revisión de gestión para examinar por qué las deficiencias en los procesos de reabastecimiento de arena no habían sido identificadas y corregidas antes del suceso, e implementar cambios en los sistemas de gestión para detectar futuras deficiencias en actividades de mantenimiento relacionadas con la seguridad.",
+  "Recomendación 2: London & South Eastern Railway Ltd debe introducir sistemas de gestión para evitar que los trenes que requieren trabajos de mantenimiento relacionados con la seguridad vuelvan a entrar en servicio hasta que dichos trabajos hayan sido completados.",
+  "Recomendación 3: London & South Eastern Railway Ltd debe revisar los arreglos y procesos de reabastecimiento de arena de los trenes, de modo que sean compatibles con las tasas de consumo conocidas en el peor caso y tengan en cuenta cualquier demora inherente en la ejecución del reabastecimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-11-08",
+ "titulo_erail": "Other, 08/11/2010, Stonegate, East Sussex (United Kingdom)",
+ "ubicacion_erail": "Stonegate, East Sussex",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0201404,
+ "lng": 0.363387,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stonegate",
+ "estacion": "Stonegate"
+}

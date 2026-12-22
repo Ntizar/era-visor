@@ -1,0 +1,47 @@
+{
+ "id": "cz-6026",
+ "pais": "CZ",
+ "erail_id": "CZ-6026",
+ "md_es": "md-es/CZ/2019/CZ-6026 - 20200514_Horetice_190716.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2611/2019/DI",
+ "titulo": "Colisión del tren R 1083 con un automóvil en el paso a nivel P65 con descarrilamiento en la estación de Hořetice",
+ "fecha_suceso": "2019-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hořetice",
+  "provincia": null,
+  "pk": "108,978",
+  "linea": "Žatec – Chomutov",
+  "texto": "Paso a nivel P65 en el pk 108,978, vía férrea categoría nacional Žatec – Chomutov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "GW Train Regio a. s."
+ ],
+ "resumen": "El 16 de julio de 2019 a las 7:43 h, el tren de larga distancia R 1083 colisionó con un automóvil que accedió indebidamente al paso a nivel P65 en la estación de Hořetice (línea Žatec – Chomutov), cuando ya se estaba emitiendo la advertencia luminosa y sonora del dispositivo de seguridad. Como consecuencia del impacto en el flanco izquierdo, el tren descarriló y recorrió 381 m hasta detenerse. Se produjo una herida leve en la conductora del automóvil. El daño total ascendió a 10 441 020 CZK.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel en el momento en que circulaba el tren y se estaba emitiendo la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel por parte de la conductora del automóvil; actuación de la conductora del automóvil delante del paso a nivel sin la debida precaución.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar medida para garantizar que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyecte, instale y apruebe el dispositivo de seguridad luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: adoptar medida que garantice la dotación del paso a nivel P65 con barreras ópticas que reduzcan la probabilidad de acceso al paso a nivel cuando no se responda a la señalización luminosa de advertencia.",
+  "A la Alcaldía de Žatec, Departamento de Transporte y Gestión de Carreteras: completar la señal A 31a «Placa indicativa» con la señal A 30 «Paso a nivel sin barreras»."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-16",
+ "titulo_erail": "Level crossing accident, 16-07-19, Horetice station (Czech Republic)",
+ "ubicacion_erail": "Horetice station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3789112,
+ "lng": 13.5039557,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hořetice",
+ "estacion": "Hořetice"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "si-md-vnanje-gorice-lekt-oc-050909",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/Vnanje_Gorice-lekt-OC-050909.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012317",
+ "titulo": "Colisión del tren de mercancías n.º 42772 con un vehículo de turismos en el paso a nivel de Vnanje Gorice (Eslovenia)",
+ "fecha_suceso": "2009-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "575+460",
+  "linea": "Liubliana–Sežana",
+  "texto": "Paso a nivel NPr-4 Vnanje Gorice en Podpeška cesta, Vnanje Gorice, entre las estaciones de Brezovica y Preserje, protegido con semibarreras"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o."
+ ],
+ "resumen": "El 5 de septiembre de 2009 a las 02:40, el tren mixto de mercancías n.º 42772, que circulaba de Koper a Liubliana a 75 km/h, impactó contra el lateral derecho de un Renault Clio 1.2 en el paso a nivel de Vnanje Gorice (km 575+460) de la línea Liubliana–Sežana. El conductor del vehículo había detenido su coche frente al paso a nivel para dejar bajar a un pasajero, pero después sorteó la semibarrera bajada por el carril contrario y cruzó el paso a nivel justo cuando entraba el tren. La locomotora arrastró el vehículo 327,8 m antes de detenerse. El conductor resultó gravemente herido y falleció en el hospital al día siguiente.",
+ "causa_directa": "El comportamiento del conductor del vehículo de turismos, quien tras detener su vehículo delante del paso a nivel sorteó la semibarrera bajada accediendo al cruce por el carril opuesto, desobedeciendo las señales luminosas encendidas y las semibarreras bajadas que advertían inequívocamente de la aproximación del tren.",
+ "causas_sistemicas": "Las semibarreras en este tipo de pasos a nivel protegen solo la mitad de la calzada (el carril en sentido de marcha y no el carril contrario), lo que permite con frecuencia que los conductores las sorteen. Se ha observado que los conductores sortean semibarreras bajadas con relativa frecuencia, reflejo de una cultura de conducción temeraria posiblemente agravada por la fatiga y el ritmo de vida moderno.",
+ "recomendaciones": [
+  "Modificación gradual de la protección en pasos a nivel con semibarreras que solo cubren medio ancho de calzada, instalando semibarreras para ambos carriles desde ambas direcciones o barreras que abarquen todo el ancho de la calzada. Destinatario: Slovenske železnice, d.o.o."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "it-5330",
+ "pais": "IT",
+ "erail_id": "IT-5330",
+ "md_es": "md-es/IT/2017/IT 25.04.2017 Relazione-Bressanone-14.12.2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre medios de obra en la vía impar del tramo Fortezza-Bressanone de la línea Verona-Brennero",
+ "fecha_suceso": "2017-04-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "189+900",
+  "linea": "Verona-Brennero",
+  "texto": "Vía impar, tramo Fortezza-Bressanone, pk 189+900 aproximadamente, pendiente 22,5‰"
+ },
+ "entidades": [
+  "RFI S.p.A."
+ ],
+ "resumen": "El 25 de abril de 2017 se realizaban trabajos de renovación y saneamiento de la vía impar en el tramo Fortezza-Bressanone de la línea Verona-Brennero. Tras el desacoplamiento del tren saneador y el inicio del tren renovador, el maquinista detectó una capacidad de frenado insuficiente que no pudo controlar. A las 23:44 se produjo la colisión con una soldadora y una cargadora en el pk 189+900 aproximadamente. El suceso causó dos fallecidos y tres heridos leves.",
+ "causa_directa": "Acción frenante insuficiente del tren, debida al desgaste excesivo y posición anómala de los bloques de freno de algunos vagones, al aislamiento de cuatro vagones de la acción frenante, a la carga próxima al límite de los vagones y a la probable inadecuación del freno de la locomotora modificada con lastre adicional.",
+ "causas_sistemicas": "La prueba de frenos se realizó de manera inapropiada (solo prueba de continuidad limitada al tercer vagón), sin participación del agente de RFI y ejecutada por un empleado de la Empresa no habilitado. La falta de importancia atribuida a la prueba de frenos, la ejecución habitual de procedimientos incompletos, la ausencia de controles frecuentes nocturnos y la posible omisión total de pruebas en algunas ocasiones constituyeron causas indirectas. Los datos de masa de los vehículos utilizados para el cálculo del porcentaje de masa frenada eran a menudo inexactos.",
+ "recomendaciones": [
+  "A la Agencia Nacional para la Seguridad Ferroviaria y a la Dirección General de los sistemas de transporte del MIT: sensibilizar al personal encargado de la prueba de frenado de los medios de obra sobre la importancia de dicha prueba y verificar la correcta asimilación de los procedimientos. RFI S.p.A. deberá evaluar la conveniencia de incluir en el ICMO una referencia explícita a la IEFCA.",
+  "A la Agencia Nacional para la Seguridad Ferroviaria y a la Dirección General de los sistemas de transporte del MIT: sensibilizar al personal encargado de la verificación de los medios de obra sobre la importancia de los controles visuales sobre los vehículos, con especial referencia a los componentes de seguridad.",
+  "A la Agencia Nacional para la Seguridad Ferroviaria y a la Dirección General de los sistemas de transporte del MIT: verificar que las empresas ferroviarias que efectúan traslados de medios de obra apliquen puntualmente las normas de explotación pertinentes.",
+  "A la Agencia Nacional para la Seguridad Ferroviaria y a la Dirección General de los sistemas de transporte del MIT: determinar que las modificaciones de los medios de obra sean autorizadas previamente y registradas correctamente en los cuadernos y manuales de mantenimiento, incrementando los controles correspondientes."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-04-25",
+ "titulo_erail": "Other event, 25-04-17, Section between Bressanone and Fortezza (Italy)",
+ "ubicacion_erail": "Section between Bressanone and Fortezza",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

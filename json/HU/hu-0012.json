@@ -1,0 +1,43 @@
+{
+ "id": "hu-0012",
+ "pais": "HU",
+ "erail_id": "HU-0012",
+ "md_es": "md-es/HU/2014/HU 12.05.2014 2014_455_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-455-5",
+ "titulo": "Colisión de locomotora en maniobra con elemento de hormigón izado por grúa en estación de Keleti (Budapest)",
+ "fecha_suceso": "2014-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Keleti",
+  "provincia": "Budapest",
+  "pk": "10+80",
+  "linea": null,
+  "texto": "Vía n.º 80, tramo más allá del desvío n.º 300, recinto de la estación de Budapest Keleti"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "KÖZGÉP Zrt."
+ ],
+ "resumen": "El 12 de mayo de 2014, durante la rehabilitación del puente de los «cien pies» en la estación de Keleti de Budapest, una locomotora que realizaba una maniobra de retirada hasta la vía n.º 80 colisionó con un elemento de hormigón repartidor de carga de 4 toneladas que estaba siendo izado por grúa desde el puente. El operario que dirigía la carga con una cuerda tropezó y tiró de la cuerda, haciendo que la carga entrara en el gálibo de la vía. La locomotora sufrió daños menores en el escalón delantero izquierdo y el desbrozador de vía; no hubo heridos.",
+ "causa_directa": "Factores humanos: el trabajador que dirigía la carga con una cuerda tropezó y movió involuntariamente el elemento de hormigón hacia el gálibo de la vía en servicio, donde colisionó con la locomotora que realizaba maniobras.",
+ "causas_sistemicas": "La actividad de izado con grúa afectaba al gálibo de una vía en servicio pero no se había solicitado ni recibido cierre de vía específico para esa operación. Además, la posición del vigilante resultaba inadecuada: un tren que pasaba por la vía cercana ocultaba visualmente la zona de trabajo, impidiendo que el vigilante pudiera advertir a los trabajadores ni detener la actividad.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-11",
+ "titulo_erail": "Level crossing accident, 11-11-14, Bátaszék (Hungary)",
+ "ubicacion_erail": "Bátaszék",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2026126,
+ "lng": 18.7153728,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bátaszék",
+ "estacion": "Bátaszék"
+}

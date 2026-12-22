@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2024-0841-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2024/2024-0841-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-0841-5",
+ "titulo": "Colisión entre tren de mercancías y automóvil en paso a nivel AS 50 entre Pusztaszabolcs y Adony (Hungría)",
+ "fecha_suceso": "2024-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Pusztaszabolcs – Adony",
+  "texto": "Paso a nivel AS 50 equipado con barrera luminosa y semibarrera, entre las estaciones de Pusztaszabolcs y Adony"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungária Zrt."
+ ],
+ "resumen": "El 10 de agosto de 2024 a las 14:10, un tren de mercancías colisionó con el remolque de un automóvil en el paso a nivel AS 50 entre Pusztaszabolcs y Adony. El semáforo de paso a nivel había entrado en estado de avería por una rotura de soldadura en un cable, no emitiendo señal roja intermitente hacia la carretera, y las barras estaban en posición abierta. La KBSZ inició la investigación tras descubrir, durante la recopilación posterior de datos, que la barrera luminosa no emitía señal en el momento del suceso. El conductor del vehículo accedió al paso a nivel sin detenerse ni observar, contraviniendo las normas de tráfico por carretera.",
+ "causa_directa": "El conductor del vehículo condujo hacia el paso a nivel a pesar de que se aproximaba un vehículo ferroviario, contraviniendo las normas aplicables del tráfico por carretera. También contribuyó el fallo del semáforo de paso a nivel, que entró en estado de avería por rotura de soldadura de cable y no emitió señal roja intermitente hacia la carretera.",
+ "causas_sistemicas": "El sistema de mantenimiento de los enclavamientos no busca las causas de los fallos ocasionales y transitorios. El proceso de notificación transmitió que el semáforo funcionaba bien pese a la información incierta sobre su funcionamiento. No está instalada la función de extensión de rojo en el semáforo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Vb no considera justificada la emisión de recomendaciones de seguridad dado que durante la investigación el ÉKM VHF obligó a MÁV Zrt. a renovar las instrucciones de mantenimiento de enclavamientos y garantizar piezas de repuesto y plantilla adecuada hasta el 1 de enero de 2026. Las lecciones sobre formación en comunicación crítica para la seguridad fueron tratadas en el evento 2022-0345-5.",
+ "fecha": "2024-08-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

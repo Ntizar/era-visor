@@ -1,0 +1,45 @@
+{
+ "id": "hr-4970",
+ "pais": "HR",
+ "erail_id": "HR-4970",
+ "md_es": "md-es/HR/2015/HR 28.12.2015 Bjelovar 28 12 2015_za_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-83",
+ "titulo": "Accidente grave en el paso a nivel de Male Sredice, Bjelovar, con colisión entre tren y vehículo por carretera",
+ "fecha_suceso": "2015-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bjelovar",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "PPN (paso a nivel ferroviario-carretero) de Male Sredice, próximo a la estación de Bjelovar, vía en curva horizontal procedente de la estación"
+ },
+ "entidades": [
+  "HŽ - Hrvatske željeznice"
+ ],
+ "resumen": "El 28 de diciembre de 2015, un tren (tren 2310) no se detuvo en el paso a nivel de Male Sredice, cuyo equipo de protección estaba fuera de servicio por avería, colisionando con un vehículo motorizado de pasajeros que cruzaba el PPN. El maquinista no advirtió que el dispositivo de protección del PPN no funcionaba, en parte porque en la orden EPS 5 se anotó incorrectamente el número de tren y él no lo detectó. La niebla (visibilidad reducida a unos 180 m) y las construcciones junto al dominio público ferroviario obstruyeron la visibilidad desde la vía hacia el PPN.",
+ "causa_directa": "La no detención del tren delante del PPN cuyo equipo de seguridad del tráfico estaba fuera de servicio debido a una avería, y al mismo tiempo, un vehículo motorizado de pasajeros cruzó el PPN.",
+ "causas_sistemicas": "La conciencia situacional del maquinista se vio comprometida por la anotación incorrecta del número de tren en la orden EPS 5 y por el diseño de las señales de la estación de Bjelovar. La mala visibilidad debido a la niebla y a construcciones dentro del dominio público ferroviario. La forma de informar a los usuarios de carretera sobre el estado de funcionamiento del equipo de protección de los PPN era insuficiente: no se señalaba mediante señales de tráfico especiales cuando el dispositivo estaba fuera de servicio. El PPN se puso en servicio sin la autorización del órgano competente en materia de construcción y no se subsanaron las deficiencias detectadas por la comisión inspectiva previa a la puesta en servicio.",
+ "recomendaciones": [
+  "AIN/06-SR-1/2017: Al gestor de la infraestructura debería establecer en el SSG un procedimiento de evaluación de riesgos para determinar si los objetos dentro de la zona de infraestructura pueden influir en las consecuencias de algún suceso perjudicial, y elaborar propuestas de medidas para el tratamiento de dichos objetos.",
+  "AIN/06-SR-2/2017: Las empresas ferroviarias deberían, durante la formación periódica del personal de conducción, prestar mayor atención a los procedimientos prescritos para la recepción y comprensión del contenido de los documentos de seguridad del tráfico."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2015-12-28",
+ "titulo_erail": "Level crossing accident, 28-12-15, Bjelovar (Croatia)",
+ "ubicacion_erail": "Bjelovar",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8940761,
+ "lng": 16.8446969,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bjelovar",
+ "estacion": "Bjelovar"
+}

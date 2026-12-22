@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2013-0162-5-miskolctiszai-07-05-13",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/2013_0162_5_MiskolcTiszai_07-05-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-162-5",
+ "titulo": "Descarrilamientos repetidos de tranvías en la curva de acceso a la estación Tiszai de Miskolc, Hungría",
+ "fecha_suceso": "2013-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tiszai",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 2 de tranvías de Miskolc",
+  "texto": "Curva de acceso a la estación terminal Tiszai, desvío número 1, radio de curva R=27,7 m"
+ },
+ "entidades": [
+  "MVK Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "En la red de tranvías de Miskolc, en la curva de acceso a la estación terminal de Tiszai, el tranvía tipo SGPE1 número 186 descarriló repetidamente en el mismo lugar la noche del 25 de febrero de 2013 y también la mañana del 26. El suceso se repitió el 7 de mayo con el vehículo número 183 del mismo tipo. Se determinó que durante el descarrilamiento las ruedas se deformaron por el cambio de forma de los resortes de goma incorporados en ellas, estrechándose en la huella. La causa se relaciona con el estado técnico de la vía férrea en esa curva y con la sensibilidad del tipo de vehículo a este defecto. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "La geometría de la vía férrea en la curva del desvío número 1 de la estación Tiszai genera una fuerza desfavorable que deforma significativamente la estructura con suspensión de goma de las ruedas, provocando el estrechamiento de la huella y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "La red de tranvías de Miskolc no dispone de instrucción propia sobre prescripciones dimensionales de la vía férrea, utilizando la de Budapest sin competencia formal sobre su territorio. La construcción del vehículo SGPE1 con elementos de guiado lo hace más sensible a errores de geometría de la vía en comparación con otros tipos de vehículos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se produjeron tres descarrilamientos en total (25/02/2013, 26/02/2013 y 07/05/2013). La KBSZ no emite recomendación de seguridad dado que ya se prevén medidas correctivas: reconstrucción de la vía en la estación Tiszai y retirada del tipo SGPE1 del servicio.",
+ "fecha": "2013-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0987059,
+ "lng": 20.8109398,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Miskolc-Tiszai",
+ "estacion": "Miskolc-Tiszai"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "de-4955",
+ "pais": "DE",
+ "erail_id": "DE-4955",
+ "md_es": "md-es/DE/2015/Untersuchungsbericht-16.11.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-11/009-3323",
+ "titulo": "Colisión entre locomotora Rurtalbahn y tren ODEG ET 445 109 en la estación de clasificación Rbf Wustermark",
+ "fecha_suceso": "2015-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rbf Wustermark",
+  "provincia": null,
+  "pk": "2567",
+  "linea": null,
+  "texto": "Vía 58, desvío 220, durante maniobras"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Rurtalbahn CARGO GmbH",
+  "VIAS GmbH",
+  "ODEG (Ostdeutsche Eisenbahn GmbH)",
+  "Bernhardt Lokführerdienste",
+  "RAILPOOL"
+ ],
+ "resumen": "El 16 de noviembre de 2015, a las 17:01 h, en la estación de clasificación Rbf Wustermark, una locomotora TRAXX F 140 MS (9180 6186 423-0) operada por Rurtalbahn CARGO GmbH colisionó lateralmente con el tren de pasajeros ET 445 109 (DPN 79473) de ODEG en la vía 58. La locomotora descarriló con un eje y resultó dañada, así como varios coches del tren de pasajeros. El conductor de la locomotora realizó un cambio de cabina no autorizado y condujo en dirección equivocada, embistiendo por el flanco al tren que lo adelantaba.",
+ "causa_directa": "La circulación no autorizada de la maniobra más allá de la señal de salida F 58 que indicaba «Alto». El maquinista realizó previamente un cambio de cabina de mando en sentido contrario a la dirección prescrita hacia el destino de maniobra (vía 11), perdiendo probablemente la orientación en la estación.",
+ "causas_sistemicas": "El maquinista y el jefe de maniobras no repitieron las órdenes ni los partes, en contra de lo establecido en la Ril 481.0302, lo que dio lugar a un malentendido. Cuando el maquinista respondió «ya lo tengo» a la orden del jefe de maniobras, aún se encontraba detrás de la señal F 58; el jefe de maniobras no tenía motivo para suponer que se había producido un cambio de cabina.",
+ "recomendaciones": [
+  "Bernhardt Lokführerdienste: instrucción previa y directa sobre el terreno a los empleados en estaciones de mayor tamaño donde se produzca relevo de personal o cambio de locomotora.",
+  "Rurtalbahn CARGO GmbH: reforzar el conocimiento de las vías en las estaciones de origen y destino como parte del conocimiento de la línea; tratar el conocimiento de la línea y del lugar en la formación; hacer hincapié en la disciplina verbal en conversaciones por radioenlace y en el acuerdo de maniobra correcto.",
+  "Red de Ferrocarriles Europeos: armonización de la formación para maquinistas mediante grupo de trabajo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-16",
+ "titulo_erail": "Trains collision, 16-11-15, Wustermark Rbf (Germany)",
+ "ubicacion_erail": "Wustermark Rbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5461391,
+ "lng": 13.0058867,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wustermark Rbf",
+ "estacion": "Wustermark Rbf"
+}

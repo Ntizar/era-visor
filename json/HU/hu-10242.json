@@ -1,0 +1,42 @@
+{
+ "id": "hu-10242",
+ "pais": "HU",
+ "erail_id": "HU-10242",
+ "md_es": "md-es/HU/2022/HU-10242 - 2022-0629-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0629-5",
+ "titulo": "Incidente ferroviario por aproximación de trenes en Magyarbánhegyes - Hungría, 14 de junio de 2022",
+ "fecha_suceso": "2022-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Magyarbánhegyes",
+  "provincia": null,
+  "pk": null,
+  "linea": "Mezőhegyes - Békéscsaba",
+  "texto": "Estación de Magyarbánhegyes, tramo Medgyesegyháza - Magyarbánhegyes"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El tren de pasajeros nº 37011 salió sin autorización de la estación de Magyarbánhegyes y se encontró con el tren de pasajeros nº 37036, que había partido de Medgyesegyháza con autorización válida. El maquinista del tren 37011 no comprobó los datos de la Hoja de Datos del Tren y continuó más allá de la estación autorizada. El controlador MERÁFI detectó la irregularidad mediante el sistema EMIG y ordenó la parada de ambos trenes, evitando una colisión.",
+ "causa_directa": "El maquinista de la locomotora del tren nº 37011 abandonó la estación de Magyarbánhegyes sin una autorización válida, porque no comprobó el contenido real de los datos de la Hoja de Datos del Tren cuando recibió los documentos en la estación de salida.",
+ "causas_sistemicas": "Falta de comunicación del incidente por parte del personal, indicando falta de comprensión de la relación entre las investigaciones de accidentes y el nivel de seguridad operativa, y un bajo nivel de cultura de seguridad organizativa en las empresas ferroviarias implicadas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El IC no emitió recomendación de seguridad ya que las instrucciones de MÁV Zrt. fueron modificadas antes del cierre de la investigación. A partir del 1 de abril de 2023, el jefe de revisores ya no será considerado gestor de tráfico.",
+ "fecha": "2022-06-14",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 14/6/2022, Magyarbánhegyes",
+ "ubicacion_erail": "Magyarbánhegyes",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.4508948,
+ "lng": 20.9692997,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Magyarbánhegyes",
+ "estacion": "Magyarbánhegyes"
+}

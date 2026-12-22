@@ -1,0 +1,44 @@
+{
+ "id": "de-md-untersuchungsbericht-210911",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht-210911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2011-09/00149",
+ "titulo": "Colisión entre trenes de mercancías DGS 95443 y DGS 91117 en la estación de Bleicherode Ost (Alemania)",
+ "fecha_suceso": "2011-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bleicherode Ost",
+  "provincia": "Nordthüringen",
+  "pk": "115,502",
+  "linea": null,
+  "texto": "Vía 1, pk 115,502, dirección Wipperdorf hacia Sollstedt"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 21 de septiembre de 2011 a las 20:24 h se produjo una colisión (alcance) entre los trenes de mercancías DGS 91117 y DGS 95443 en la vía 1 de la estación de Bleicherode Ost. El tren DGS 91117 fue admitido en un tramo de vía que aún estaba ocupado por el tren DGS 95443 que salía de la estación, impactando contra él a unos 81 km/h. El maquinista del tren DGS 91117 resultó ligeramente herido y los daños materiales se estimaron en 7–8 millones de euros.",
+ "causa_directa": "La entrada del tren DGS 91117 en el tramo de vía ocupado aún por el tren DGS 95443 fue causada por actuaciones operativas erróneas del personal en los puestos de mando centralizado B 2 y W 1, que no comprobaron correctamente que la ruta estuviera libre antes de autorizar la entrada.",
+ "causas_sistemicas": "El jefe de estación B 2 se encontraba bajo los efectos del alcohol y no era apto para el servicio. Se detectaron deficiencias elementales en la aplicación segura del reglamento de comprobación de ruta que no fueron detectadas en las inspecciones habituales. La comprobación de ruta se realizaba exclusivamente mediante observación visual sin sistemas automáticos de detección de vía libre. Además, se produjo un segundo incidente similar el 22.09.2012 en la misma estación por comprobación defectuosa de ruta.",
+ "recomendaciones": [
+  "Evaluación de si debería preverse la instalación de sistemas automáticos de detección de vía libre en las vías principales continuas de las estaciones. (Destinatario: DB Netz AG)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4534154,
+ "lng": 10.6093071,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bleicherode Ost",
+ "estacion": "Bleicherode Ost"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "dk-10135",
+ "pais": "DK",
+ "erail_id": "DK-10135",
+ "md_es": "md-es/DK/2020/DK-10135 - 2020-267 Brabrandt 11-07-2020).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-267",
+ "titulo": "Atropello de persona en la vía cerca de Brabrand, Dinamarca, el 11 de julio de 2020",
+ "fecha_suceso": "2020-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Brabrand",
+  "provincia": null,
+  "pk": "114,3",
+  "linea": null,
+  "texto": "Cerca de la señal U este de Brabrand, pk 114,3, dirección a Århus"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren 51482 (IC3) circulaba a unos 150 km/h en dirección a Århus cuando atropelló a una persona que se encontraba en la vía cerca de la señal U este de Brabrand, pk 114,3. El maquinista observó a dos jóvenes corriendo por la vía tras girar en una curva y activó la frenada de emergencia, pero no pudo evitar el atropello. La persona falleció como consecuencia del impacto. Los dos jóvenes se encontraban en una zona ferroviaria no abierta al público.",
+ "causa_directa": "Una persona se encontraba en la vía, en una zona ferroviaria no abierta al público, y fue atropellada por un tren que circulaba a unos 150 km/h.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no conducir a recomendaciones preventivas ni revelar circunstancias relevantes para la seguridad ferroviaria.",
+ "fecha": "2020-07-11",
+ "titulo_erail": "Accident to persons caused by RS in motion, 11/07/2020, Brabrand, Denmark",
+ "ubicacion_erail": "Brabrand",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

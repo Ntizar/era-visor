@@ -1,0 +1,52 @@
+{
+ "id": "uk-5468",
+ "pais": "GB",
+ "erail_id": "UK-5468",
+ "md_es": "md-es/UK/2017/UK 15.08.2017 R192018_181119_Waterloo.md",
+ "modelo": "qwen4-max",
+ "expediente": "19/2018",
+ "titulo": "Colisión de un tren de pasajeros con un tren de obras detenido en la estación London Waterloo",
+ "fecha_suceso": "2017-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "London Waterloo",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Salida del andén 11 de London Waterloo; el tren fue desviado por las agujas 1524 hacia una línea adyacente ocupada por un tren de obras"
+ },
+ "entidades": [
+  "South West Trains",
+  "Network Rail",
+  "OSL Rail Ltd",
+  "Mott MacDonald Ltd",
+  "Wessex Capacity Alliance",
+  "RSSB",
+  "Institution of Railway Signal Engineers"
+ ],
+ "resumen": "Sobre las 05:42 hrs del 15 de agosto de 2017, el servicio de pasajeros de las 05:40 hrs de South West Trains de Waterloo a Guildford, compuesto por 10 coches, salía del andén 11 de London Waterloo cuando colisionó a unos 13 mph (21 km/h) con un tren de obras detenido en una línea adyacente. No se registraron heridos, pero ambos trenes sufrieron daños y los servicios ferroviarios quedaron gravemente interrumpidos hasta el mediodía del día siguiente. La colisión se debió a que las agujas 1524 estaban mal posicionadas y desviaron al tren de su ruta prevista, mientras el maquinista y el señalero recibían indicaciones de que estaban correctamente dispuestas. Ello fue consecuencia de un cableado no controlado añadido al sistema de señalización durante las pruebas de las modificaciones del proyecto de mejora de capacidad de Wessex, que permaneció instalado al devolver la línea al servicio.",
+ "causa_directa": "Un conjunto de agujas (1524) se encontraba en posición incorrecta y desvió al tren de pasajeros de su ruta prevista hacia la línea ocupada por el tren de obras, debido a una modificación no controlada del sistema de control de agujas que además daba indicaciones falsas de posición correcta al maquinista y al señalero.",
+ "causas_sistemicas": "El proceso de diseño del equipo de pruebas no previó que se realizaran alteraciones en el sistema de señalización después de dicho diseño; las acciones de un probador funcional fueron incompatibles con la competencia esperada, de modo que el cableado no controlado se añadió sin las salvaguardas exigidas por los estándares de pruebas de señalización de Network Rail y quedó instalado al reabrir la línea; no se implementó la decisión del proyecto de asegurar las agujas en la posición correcta, probablemente por una asignación ineficaz de responsabilidades. Como factor subyacente, los procesos de gestión de competencias de Network Rail y de algunos contratistas no cubrían todos los requisitos de los puestos del personal responsable del diseño, pruebas y puesta en servicio de las obras de señalización. Se observan paralelismos con el accidente de Clapham Junction de 1988, cuyas lecciones parecen estar desvaneciéndose de la memoria colectiva del sector.",
+ "recomendaciones": [
+  "Network Rail: reforzar las actitudes y la profundidad de comprensión de diseñadores, instaladores y probadores de señalización mediante formación sobre los procesos del sector y las lecciones de accidentes anteriores, mejora de la evaluación, desarrollo y seguimiento de habilidades no técnicas, y vigilancia e incentivación del cumplimiento de procesos y comportamientos seguros.",
+  "OSL Rail Ltd: mejorar los procesos de evaluación, desarrollo y seguimiento continuo del personal que realiza obras de señalización para garantizar comprensión, actitudes y habilidades no técnicas, incluidas la comunicación eficaz y la toma de decisiones segura en proyectos complejos.",
+  "Mott MacDonald Ltd: mejorar los procesos de evaluación, desarrollo y seguimiento continuo del personal que realiza obras de señalización para garantizar comprensión, actitudes y habilidades no técnicas, incluida la toma de decisiones segura en proyectos complejos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe identifica cuatro puntos de aprendizaje: seguir los procesos establecidos de diseño, instalación y pruebas de señalización (evitando procesos informales alternativos); valorar positivamente la evaluación de riesgos específica del emplazamiento que llevó a especificar el aseguramiento de las agujas; asignar claramente responsabilidades para implementar y verificar precauciones no estándar; y disponer de planos correctos y actualizados, claramente identificados, en salas de relés y ubicaciones similares al devolver la línea al servicio. Acciones ya adoptadas por RSSB (memoria corporativa) y OSL (formación en sensibilización conductual, responsables conductuales e instrucción al personal de diseño sobre interfaces y alcance).",
+ "fecha": "2017-08-15",
+ "titulo_erail": "Trains collision, 15-08-17, Waterloo (United Kingdom)",
+ "ubicacion_erail": "Waterloo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5028379,
+ "lng": -0.112801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "London Waterloo",
+ "estacion": "London Waterloo"
+}

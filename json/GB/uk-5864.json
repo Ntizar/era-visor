@@ -1,0 +1,51 @@
+{
+ "id": "uk-5864",
+ "pais": "GB",
+ "erail_id": "UK-5864",
+ "md_es": "md-es/UK/2018/UK 19.10.2018 R102019_190801_Sandy.md",
+ "modelo": "qwen4-max",
+ "expediente": "10/2019",
+ "titulo": "Exceso de velocidad sobre restricción de emergencia en Sandy South Junction, Bedfordshire",
+ "fecha_suceso": "2018-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Sandy",
+  "provincia": "Bedfordshire",
+  "pk": null,
+  "linea": "East Coast Main Line",
+  "texto": "Sandy South Junction, al sur de la estación de Sandy, agujas 1100A y su cruzamiento asociado, vía rápida up (sentido hacia Londres)"
+ },
+ "entidades": [
+  "London North Eastern Railway",
+  "Network Rail",
+  "RSSB",
+  "Rail Delivery Group"
+ ],
+ "resumen": "El 19 de octubre de 2018, sobre las 14:32 hrs, el servicio de pasajeros de London North Eastern Railway de 07:52 hrs de Aberdeen a London King's Cross pasó por un juego de agujas de desvío en Sandy South Junction, Bedfordshire, a unos 121 mph (195 km/h), cuando estaba vigente una restricción de velocidad de emergencia de 20 mph (32 km/h). La restricción se había impuesto a las 13:58 hrs del día anterior al detectarse una grieta de 85 mm en el cruzamiento asociado a las agujas. El maquinista se había sentido indispuesto durante el viaje y, mientras buscaba un medicamento en su bolso, se distrajo y no redujo la velocidad pese a las alertas auditivas y visuales recibidas. Además, no conocía la existencia de la restricción antes de iniciar el viaje, porque el centro de control de LNER no transmitió el aviso de Network Rail a sus maquinistas conforme a los procedimientos entonces vigentes. Nadie resultó herido y no hubo daños en el tren ni en la vía, pero el exceso de velocidad sobre vía defectuosa crea potencial de accidente grave.",
+ "causa_directa": "El maquinista, que se encontraba indispuesto y estaba alcanzando un medicamento de su bolso, se distrajo y no redujo la velocidad del tren en respuesta a las alertas auditivas y visuales del equipo de aviso asociado a la restricción de velocidad de emergencia.",
+ "causas_sistemicas": "El centro de control de LNER no transmitió a sus maquinistas el aviso de Network Rail sobre la restricción de velocidad de emergencia, conforme a los procedimientos vigentes desde el cambio del Libro de Reglas de junio de 2008, que eliminó el requisito de notificar a los maquinistas las restricciones de velocidad de emergencia tras la solicitud de una empresa de mercancías y un análisis de RSSB. El comité responsable concluyó que el equipo de aviso en vía era notificación suficiente, pero la información en que se basó esa conclusión no cubría todos los factores que debían considerarse, y la industria gestionó el cambio del Libro de Reglas de forma inconsistente. También se identificaron problemas de visibilidad y diseño del panel indicador de velocidad de emergencia y falta de orientación sobre cómo dividir la atención en cabina.",
+ "recomendaciones": [
+  "Compañías ferroviarias de operación de viajeros y de mercancías: revisar su práctica sobre la concienciación previa de los maquinistas respecto a las restricciones de velocidad de emergencia, basándose en una evaluación de riesgos adecuada, e implantar las acciones necesarias para minimizar la probabilidad de una respuesta incorrecta a las señales laterales.",
+  "Rail Delivery Group, en consulta con Network Rail: considerar y revisar las opciones para proporcionar de forma segura y adecuada avisos tempranos a los maquinistas sobre restricciones de velocidad de emergencia en la ruta por delante mediante las tecnologías disponibles.",
+  "Network Rail: emitir instrucciones claras sobre cuándo es permisible desplegar un panel indicador de velocidad de emergencia en miniatura y determinar si las monturas de las lámparas de dichos paneles son adecuadas para su propósito, considerando la dificultad de lograr una alineación óptima y la visibilidad tanto a pleno sol como en sombra.",
+  "LNER (aplicable también a otras compañías operadoras): revisar su política de conducción profesional y los arreglos de competencia asociados para dar a los maquinistas orientación basada en el riesgo sobre cómo y cuándo realizar tareas en cabina con el tren en movimiento, garantizando que puedan reducir la velocidad o detenerse si es necesario.",
+  "RSSB: liderar una revisión de cómo se gestionó la propuesta de eliminar del libro de normas el requisito de notificar a los maquinistas las restricciones de velocidad de emergencia, destacar las lecciones aprendidas, valorar si los procesos actuales de los comités de normas las abordan y mejorar la monitorización de los efectos de cambios significativos, así como la formación de quienes evalúan dichos cambios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se menciona un incidente previo similar el 25 de marzo de 2019 en Bushbury Junction, West Midlands, donde tres trenes superaron sustancialmente una restricción de emergencia de 5 mph (8 km/h) en 24 horas; los mensajes grabados por GSM-R se suspendieron tras un tercer exceso de velocidad. El informe incluye un Anexo C de Asesoramiento Urgente de Seguridad.",
+ "fecha": "2018-10-19",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 19-10-18, Sandy Hill Junction (United Kingdom)",
+ "ubicacion_erail": "Sandy Hill Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.1249106,
+ "lng": -0.2809477,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sandy",
+ "estacion": "Sandy"
+}

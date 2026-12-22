@@ -1,0 +1,47 @@
+{
+ "id": "uk-1151",
+ "pais": "GB",
+ "erail_id": "UK-1151",
+ "md_es": "md-es/UK/2011/120523_R072012_Kentish_Town_26052011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2012",
+ "titulo": "Tren varado entre St. Pancras y Kentish Town por pérdida de energía de tracción, 26 de mayo de 2011",
+ "fecha_suceso": "2011-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kentish Town",
+  "provincia": null,
+  "pk": null,
+  "linea": "Thameslink / Midland",
+  "texto": "Entre las estaciones de St. Pancras y Kentish Town, en las inmediaciones de Dock Junction North, dirección down (desde St. Pancras hacia Kentish Town). Seis coches delanteros en una estrecha zanja y dos coches traseros dentro de un túnel."
+ },
+ "entidades": [
+  "First Capital Connect",
+  "Network Rail"
+ ],
+ "resumen": "El tren 1W95, servicio de First Capital Connect de Brighton a Bedford, perdió la energía de tracción a las 18:26 hrs del 26 de mayo de 2011 y quedó varado entre las estaciones de St. Pancras y Kentish Town. Los pasajeros permanecieron casi tres horas atrapados en un tren muy cargado sin aire acondicionado ni aseos, abriendo puertas para mejorar la ventilación. La estrategia de rescate consistió en acoplar otro tren por delante y remolcarlo hasta Kentish Town, pero el tren de asistencia se retrasó y no se acopló hasta las 20:20 hrs. El maquinista anuló un sistema de seguridad para mover el tren, y este se desplazó con al menos dos puertas abiertas mientras algunos pasajeros descendían.",
+ "causa_directa": "Pérdida repetida de la energía de tracción (saltos del disyuntor en la estación de alimentación OHLE) que dejó el tren sin energía y varado en el túnel de Dock Junction North.",
+ "causas_sistemicas": "Las opciones alternativas para evacuar a los pasajeros habían sido descartadas o no se comunicaron a quienes elaboraban la estrategia de rescate. Hubo muy poca comunicación con los pasajeros porque el sistema de megafonía falló unos 45 minutos después de que el tren quedara varado. Incidentes anteriores de naturaleza similar habían sido investigados por First Capital Connect pero no se habían adoptado medidas sobre sus conclusiones.",
+ "recomendaciones": [
+  "Recomendación a First Capital Connect en relación con sus procesos de gestión de la preparación para emergencias.",
+  "Recomendación a Network Rail y a los operadores ferroviarios sobre el desarrollo de un conjunto de principios para hacer frente a los trenes varados.",
+  "Recomendación a Network Rail y a los operadores ferroviarios para que revisen sus procesos de realización de revisiones de incidentes, de modo que se capturen las lecciones de seguridad, se haga un seguimiento hasta su cierre y se compartan con otros interesados del sector."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-05-26",
+ "titulo_erail": "Other, 26/05/2011, The RAIB is investigating an incident which took place between London St Pancras International (Low Level) and Kentish Town stations, on 26 May 2011. (United Kingdom)",
+ "ubicacion_erail": "The RAIB is investigating an incident which took place between London St Pancras International (Low Level) and Kentish Town stations, on 26 May 2011.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5507723,
+ "lng": -0.1400357,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kentish Town",
+ "estacion": "Kentish Town"
+}

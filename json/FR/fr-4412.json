@@ -1,0 +1,49 @@
+{
+ "id": "fr-4412",
+ "pais": "FR",
+ "erail_id": "FR-4412",
+ "md_es": "md-es/FR/2013/FR 26.06.2013-Rapport_Lyon_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un bogie del TER n.º 17929 por rotura de eje en Lyon (69), 26 de junio de 2013",
+ "fecha_suceso": "2013-06-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lyon Part Dieu",
+  "provincia": "69",
+  "pk": null,
+  "linea": null,
+  "texto": "cerca de Lyon Part Dieu"
+ },
+ "entidades": [
+  "BEA-TT",
+  "SNCF"
+ ],
+ "resumen": "El 26 de junio de 2013, el tren regional TER n.º 17929 descarriló cerca de la estación de Lyon Part Dieu tras la rotura de un eje tipo 984 (n.º 8567) del automotor Z9509. La causa fue la propagación de una fisura de fatiga en la zona del radio de unión del asiento de montaje del disco de freno y el cuerpo del eje. El informe incluye peritajes metalográficos del eje roto que confirmaron tensiones residuales y defectos en la superficie y la unión.",
+ "causa_directa": "Rotura del eje tipo 984 n.º 8567 del automotor Z9509 por propagación de una fisura de fatiga en la zona del radio de unión del asiento de montaje del disco de freno y el cuerpo del eje.",
+ "causas_sistemicas": "La fisura de fatiga no fue detectada durante los exámenes visuales periódicos de mantenimiento de ejes. Las condiciones de iluminación y formación para la inspección de ejes bajo vehículo podían ser insuficientes.",
+ "recomendaciones": [
+  "A todos los Establecimientos: reforzar la vigilancia durante los exámenes visuales de ejes, buscando fisuras o roturas circunferenciales, conforme a VR1001 anexo 2 y 5.",
+  "A todos los Establecimientos: verificar desde el EMN la ausencia de fisura circunferencial en todos los ejes 984 de los trenes VU, VTU y Z2 en cualquier ocasión favorable.",
+  "A todos los Establecimientos: registrar los controles realizados y enviarlos a la STF gestora.",
+  "A los tecnicentros de mantenimiento: depositar los ejes de la lista del anexo 1 y enviarlos a Nevers o Tergnier para su tratamiento en plazo máximo de 1 mes.",
+  "A los tecnicentros industriales (Nevers/Tergnier): proceder al decapado, examen visual profundo, examen por magnetoescopia y trazabilidad de las zonas reparadas de los ejes recibidos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye dos mensajes urgentes SEF (MA25244/2013-12 y MA25244/2013-13) con medidas conservatorias sobre el parque de ejes tipo 984. Se realizó un peritaje metalográfico del eje roto (expediente AEF MES014038/DOC033138).",
+ "fecha": "2013-06-26",
+ "titulo_erail": "Train derailment, 26/06/2013, Lyon Guillotière (France)",
+ "ubicacion_erail": "Lyon Guillotière",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7605453,
+ "lng": 4.8601192,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lyon Part-Dieu",
+ "estacion": "Lyon Part-Dieu"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "uk-5781",
+ "pais": "GB",
+ "erail_id": "UK-5781",
+ "md_es": "md-es/UK/2018/UK 11.09.2018 R092019_190725_Saughton.md",
+ "modelo": "qwen4-max",
+ "expediente": "09/2019",
+ "titulo": "Colisión mortal entre un tranvía y un peatón cerca de la parada de tranvía de Saughton, Edimburgo",
+ "fecha_suceso": "2018-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Saughton",
+  "provincia": "Edimburgo",
+  "pk": null,
+  "linea": "Centro de Edimburgo–Aeropuerto de Edimburgo (Edinburgh Trams)",
+  "texto": "Paso para peatones fuera de la calzada, el más occidental de tres pasos entre las paradas de Balgreen (este) y Saughton (oeste), que conecta Stenhouse Drive al sur con Saughton Mains Street al norte; sentido hacia el aeropuerto de Edimburgo"
+ },
+ "entidades": [
+  "Edinburgh Trams Limited",
+  "Transport for Edinburgh",
+  "City of Edinburgh Council",
+  "Transport Initiatives Edinburgh Ltd (Tie Ltd)",
+  "Construcciones y Auxiliar de Ferrocarriles, SA (CAF)",
+  "Lothian Buses Limited",
+  "Light Rail Safety and Standards Board (LRSSB)",
+  "Office of Rail and Road (ORR)"
+ ],
+ "resumen": "A las 12:10 del martes 11 de septiembre de 2018, un peatón que cruzaba en dirección norte un paso para peatones cerca de la parada de tranvía de Saughton fue atropellado y resultó herido de muerte por el tranvía nº 260, que circulaba a 53 km/h desde el centro de Edimburgo hacia el aeropuerto. El peatón, conductor de autobús de Lothian Buses que acababa de terminar su turno matutino, no parecía ser consciente de la aproximación del tranvía y, desde el punto donde habría tenido vista clara, no estaba vigilando la llegada de tranvías. El conductor accionó repetidamente la campana de aviso, pero el sonido no fue suficientemente alto para que el peatón lo oyera y reaccionara a tiempo. La investigación constató que los dispositivos de aviso acústico de los tranvías no eran suficientemente audibles en muchas circunstancias operativas y que Edinburgh Trams carecía de un proceso de revisión periódica de los riesgos de sus pasos peatonales fuera de la calzada. Se formularon cuatro recomendaciones.",
+ "causa_directa": "El peatón cruzó las vías sin percatarse de la aproximación del tranvía, que circulaba a 53 km/h, y la advertencia acústica emitida por el conductor con la campana no fue lo bastante audible para que el peatón la percibiera y reaccionara a tiempo.",
+ "causas_sistemicas": "Los dispositivos de aviso acústico (campana y bocina) de los tranvías no alcanzaban niveles de presión sonora suficientes para superar el ruido de fondo y ofrecer una advertencia eficaz a las velocidades de línea y distancias de visibilidad existentes; Edinburgh Trams no disponía de un proceso para revisar periódicamente los riesgos de sus pasos peatonales fuera de la calzada ni medidas de control adecuadas (delimitación, orientación del peatón hacia la vía); deficiencias en la gestión y registro de los problemas de seguridad durante la verificación del proyecto del sistema de tranvías, sin cierre por personal con la experiencia técnica adecuada; posible fatiga del peatón derivada de sus horas y patrones de trabajo como conductor de autobús, que pudo afectar a su atención y tiempo de reacción; vegetación que limitaba la visibilidad de las vías al este del acceso peatonal.",
+ "recomendaciones": [
+  "Edinburgh Trams Limited: aumentar la audibilidad de las bocinas de aviso de los tranvías para que proporcionen una advertencia eficaz a los peatones, especialmente en pasos peatonales fuera de la calzada, claramente discernibles sobre el ruido de fondo y considerando distancias de visibilidad y velocidades de línea.",
+  "Edinburgh Trams Limited: desarrollar, documentar, impartir y formar en instrucciones sobre en qué situaciones deben los conductores utilizar la bocina como advertencia acústica.",
+  "Edinburgh Trams Limited: realizar evaluaciones de riesgo de todos los pasos peatonales fuera de la calzada e identificar medidas de control (mejor delimitación del paso, barreras o chicanes que orienten al peatón hacia los tranvías que se aproximan), considerando disposición, visibilidad, velocidad de línea, distancias de frenado y audibilidad de las bocinas.",
+  "Edinburgh Trams Limited: desarrollar e implementar un procedimiento para supervisar que las medidas de control identificadas sigan siendo válidas.",
+  "Light Rail Safety and Standards Board (LRSSB): desarrollar orientación sobre los dispositivos de advertencia acústica de tranvías actuales y futuros del Reino Unido, definiendo un proceso para establecer niveles de presión sonora y frecuencias adecuados según ruido de fondo, visibilidad, frenado y velocidades de línea.",
+  "Light Rail Safety and Standards Board (LRSSB): actualizar y mejorar la orientación sectorial sobre diseño, disposición y gestión de pasos peatonales fuera de la calzada contenida en 'Tramway Principles and Guidance' (enero de 2018), incorporando las lecciones de este y otros accidentes similares e incluyendo evaluaciones de riesgo rutinarias."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "La RAIB emitió un asesoramiento urgente de seguridad el 14 de febrero de 2019 sobre los niveles de presión sonora de la bocina. Edinburgh Trams modificó las bocinas de casi toda su flota, impuso restricciones temporales de velocidad a 40 km/h en siete pasos peatonales, retiró vegetación que limitaba la visibilidad y mejoró la delimitación de los pasos. Punto de aprendizaje: mantener registros sólidos de los problemas de seguridad durante la verificación de nuevos sistemas y cerrarlos con personal técnicamente competente.",
+ "fecha": "2018-09-11",
+ "titulo_erail": "Accident to persons caused by RS in motion, 11-09-18, Saughton (United Kingdom)",
+ "ubicacion_erail": "Saughton",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

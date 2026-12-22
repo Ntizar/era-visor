@@ -1,0 +1,43 @@
+{
+ "id": "hu-6164",
+ "pais": "HU",
+ "erail_id": "HU-6164",
+ "md_es": "md-es/HU/2019/HU-6164 - 2019-0984-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0984-5",
+ "titulo": "Descarrilamiento del tren 22629 por rotura de carril en desvío 19/a de la estación Budapest-Nyugati",
+ "fecha_suceso": "2019-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budapest-Nyugati",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío de enlace n.º 19/a, carril de punta izquierdo en el sentido de la marcha del extremo «a», acceso a vía XIII"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El tren de composición n.º 22629, al entrar en la vía 13 de la estación Budapest-Nyugati, descarriló con el segundo bogie del primer coche en el desvío 19/a debido a la rotura de un carril de punta por fatiga. El coche descarrilado siguió avanzando sobre el balasto hasta chocar contra el lateral. La rotura del carril fue consecuencia de un largo proceso de fatiga agravado por el débil apoyo de la vía, la ausencia de drenaje y la alta carga del desvío. Los ensayos no destructivos previstos para 2019 no se realizaron antes del accidente.",
+ "causa_directa": "Se rompió uno de los carriles de punta del desvío bajo el tren entrante, por lo que descarriló el segundo bogie del primer coche.",
+ "causas_sistemicas": "La vía férrea en la estación de Budapest-Nyugati se encuentra en un estado significativamente deteriorado y el sistema de mantenimiento de la vía no es capaz de reducir el proceso de obsolescencia. La ausencia de drenaje provoca encharcamiento e infierno del balasto, generando apoyo insuficiente a la vía. Los trabajadores de mantenimiento están sobrecargados y no pueden realizar las inspecciones por ultrasonidos ni corrientes de Foucault previstas, lo que impide detectar defectos como la fisura que causó la rotura.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-10",
+ "titulo_erail": "Train derailment, 10-09-19, Budapest-Nyugati (Hungary)",
+ "ubicacion_erail": "Budapest-Nyugati",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5111566,
+ "lng": 19.0589919,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Nyugati",
+ "estacion": "Budapest-Nyugati"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "pl-10680",
+ "pais": "PL",
+ "erail_id": "PL-10680",
+ "md_es": "md-es/PL/2025/pl-10680 - final report - raport nr pkbwk 08_2025_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 08/2025",
+ "titulo": "Colisión de tren con vehículo de reparto en paso a nivel de categoría A en la estación de Aleksandrów Kujawski",
+ "fecha_suceso": "2025-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Aleksandrów Kujawski",
+  "provincia": null,
+  "pk": "90,472",
+  "linea": "18 Kutno – Piła Główna",
+  "texto": "Vía 101, paso a nivel de categoría A en el km 90,472 de la línea ferroviaria n.º 18"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POLREGIO S.A."
+ ],
+ "resumen": "El 5 de mayo de 2025 a las 08:40 se produjo un grave accidente ferroviario en el paso a nivel de categoría A situado en la vía 101 del km 90,472 de la línea n.º 18 Kutno – Piła Główna, en la estación de Aleksandrów Kujawski. Un vehículo de reparto entró en el paso a nivel con las barreras levantadas y la señalización luminosa activa que prohibía el paso, colisionando con un tren de pasajeros (ROJ 55575). El guardabarreras había abierto las barreras tras finalizar unas maniobras, a pesar de haber recibido notificación de la entrada del tren.",
+ "causa_directa": "El trabajador encargado del paso a nivel abrió las barreras permitiendo el acceso de vehículos al paso a nivel pese a que se aproximaba un tren de pasajeros, y el conductor del vehículo de reparto entró en el paso a nivel con la señalización luminosa activada que prohibía el paso más allá de la señal vial S2.",
+ "causas_sistemicas": "No adopción por parte del gestor de infraestructura PKP PLK S.A. de las acciones indicadas en la recomendación punto 3a del Informe N.º PKBWK/01/2017 respecto a la falta de conexión del sistema semiautomático de protección del tráfico en el paso a nivel con el sistema de estación, riesgo ya incluido en el Registro de riesgos 5.11.31. inadecuada organización del puesto de trabajo del guardabarreras que impedía la correcta observación de los trenes desde la dirección de la estación Nieszawa Waganiec, sin radioteléfono ni dispositivo SWDP. Falta de señalización del cruce entre la vía de acceso y la vía pública.",
+ "recomendaciones": [
+  "Dirección de Carreteras Provinciales de Bydgoszcz: renovar la señalización horizontal de las líneas P-4 y P-14 de la vía de acceso al paso a nivel, junto con la línea P-4 en el tablero del paso a nivel.",
+  "Dirección de Carreteras Provinciales de Bydgoszcz: completar la señal F-6a existente en la salida de la calle Halinowo con la señal A-9.",
+  "Dirección de Carreteras Provinciales de Bydgoszcz: establecer la organización del tráfico de modo que la salida de la vía de acceso en dirección al paso a nivel no esté permitida.",
+  "PKP Polskie Linie Kolejowe S.A.: hasta la modernización de los dispositivos srk en la estación Aleksandrów Kujawski, realizar la conexión del sistema semiautomático de protección del tráfico en el paso a nivel con el sistema de estación, mediante la dependencia de las indicaciones de las señales emitidas en el semáforo de la posición de las barreras del paso a nivel.",
+  "PKP Polskie Linie Kolejowe S.A.: durante la inspección de los pasos a nivel de categoría A, comprobar la ergonomía de los puestos de los trabajadores que atienden los pasos a nivel y adoptar acciones pertinentes para minimizar el riesgo de ocurrencia de sucesos."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-05-05",
+ "titulo_erail": "Level crossing accident, 5/5/2025, station Aleksandrów Kujawski , km 90,472 line 18, track 101",
+ "ubicacion_erail": "station Aleksandrów Kujawski , km 90,472 line 18, track 101",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.8758646,
+ "lng": 18.6963912,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Aleksandrów Kujawski",
+ "estacion": "Aleksandrów Kujawski"
+}

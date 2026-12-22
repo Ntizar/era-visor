@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-230707-300108",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_230707_300108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "041/2007",
+ "titulo": "Arrollamiento de una persona en Bell-Lloc d'Urgell (Lleida), línea 220 Lleida-L'Hospitalet de Llobregat",
+ "fecha_suceso": "2007-07-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Bell-Lloc d´Urgell",
+  "provincia": "Lleida",
+  "pk": "196,070",
+  "linea": "Línea 220 Lleida-L´Hospitalet de Llobregat",
+  "texto": "Tramo recto de vía única entre dos pasos a nivel con semibarreras (pk 196,006 y 196,245), dentro del núcleo urbano de Bell-Lloc d'Urgell, flanqueado por setos"
+ },
+ "entidades": [
+  "Adif",
+  "INECO S.A."
+ ],
+ "resumen": "El 23 de julio de 2007, la vagoneta automóvil LE568 del equipo de línea de electrificación de Lleida (D.E. de Mantenimiento de Infraestructura de Adif) arrolló a una persona que cruzaba indebidamente la vía entre dos pasos a nivel en el núcleo urbano de Bell-Lloc d'Urgell. La víctima falleció como consecuencia del arrollamiento. El maquinista circulaba a velocidad inferior a la máxima permitida y realizó uso del freno de urgencia y del silbato al percatarse de la persona.",
+ "causa_directa": "La imprudencia de la víctima al cruzar la vía por un paso indebido, a través de una abertura en los setos que flanquean la vía, sin percatarse de la llegada del tren LE568.",
+ "causas_sistemicas": "Existencia de varios pasos viciosos a través de los setos que separan la vía del núcleo urbano, pese a la cercanía de dos pasos a nivel con semibarreras. Los setos dificultan la visibilidad lateral, propiciando invasiones de la vía difíciles de prever.",
+ "recomendaciones": [
+  "Supresión de los pasos viciosos mediante un vallado que delimite la zona urbana separándola de la vía"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

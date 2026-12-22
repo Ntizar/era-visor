@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2009-413-5-23082009",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2009/2009-413-5-23082009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-413-5",
+ "titulo": "Suceso ferroviario inesperado por choque de frente entre tren de mercancías 98658 y tren de viajeros 38421 entre Aba-Sárkeresztúr y Sárbogárd",
+ "fecha_suceso": "2009-08-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aba-Sárkeresztúr",
+  "provincia": null,
+  "pk": null,
+  "linea": "Székesfehérvár–Sárbogárd (línea n.º 45)",
+  "texto": "Vía principal de paso n.º 3 de la estación de Aba-Sárkeresztúr, en el trayecto Veszprém-Paks"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV-Trakció Zrt.",
+  "EUROCOM Zrt.",
+  "VPE Kft."
+ ],
+ "resumen": "El 23 de agosto de 2009 a las 21:18 h, el tren de mercancías n.º 98658 entró sin autorización previa en la vía principal de la estación de Aba-Sárkeresztúr, circulando en dirección contraria al tren de viajeros n.º 38421 que había salido de Sárbogárd con permiso de circulación. Ambos trenes se detuvieron tras ser instruidos por el controlador de tráfico, quedando a unos 3400 metros de distancia uno del otro, sin daños ni heridos. El maquinista del tren de mercancías no disponía del conocimiento de línea válido ni del horario de servicio correcto para la línea en cuestión.",
+ "causa_directa": "El maquinista del tren de mercancías n.º 98658, que debía detenerse en la estación de Aba-Sárkeresztúr según el horario, circuló sin autorización previa en dirección contraria al tren de viajeros n.º 38421. El maquinista no disponía del conocimiento de línea válido ni del horario de servicio correcto para la línea Székesfehérvár-Sárbogárd.",
+ "causas_sistemicas": "La construcción de la autopista M6 había aumentado el tráfico ferroviario en la estación de Aba-Sárkeresztúr, y la dotación con un solo empleado no estaba adaptada a esta situación. No había vigilante de locomotoras disponible cuando el maquinista se presentó al servicio. El sistema de entrega de los «Horarios a Conservar» a los maquinistas carecía de un procedimiento regulado y documentado.",
+ "recomendaciones": [
+  "BA2009-413-5-01: Se recomienda a MÁV-Trakció Zrt. que examine el sistema de entrega de los «Horarios a Conservar» a los maquinistas, su documentación, y que adopte las medidas necesarias para garantizar que los maquinistas dispongan con seguridad del horario del tren que transportan."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-08-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-6163",
+ "pais": "HU",
+ "erail_id": "HU-6163",
+ "md_es": "md-es/HU/2019/HU-6163 - 2019-0971-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0971-5",
+ "titulo": "Señal de paso sin autorización por fallo de frenos en tren de mercancías en Herceghalom (Hungría)",
+ "fecha_suceso": "2019-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Herceghalom",
+  "provincia": null,
+  "pk": "377+47",
+  "linea": null,
+  "texto": "Entre las estaciones de Bicske y Herceghalom, PK 377+47, pendiente determinante 7‰"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros S.A.",
+  "Rail Cargo Hungaria Zrt.",
+  "MMV Magyar Magánvasutak Zrt."
+ ],
+ "resumen": "El tren de mercancías n.º 47285 se detuvo entre las estaciones de Bicske y Herceghalom debido a una avería grave en el sistema de frenos del sexto coche, que provocó la desconexión de la tubería principal de aire y la pérdida del freno de la mayoría de los coches. El maquinista continuó la circulación con un grado de frenado reducido al 16% y a una velocidad excesiva (52 km/h), pasando la señal de entrada de la estación de Herceghalom sin autorización. Un agente de circulación detuvo manualmente el tren n.º 45288 que circulaba en sentido contrario, evitando una colisión con solo 140 m de distancia restante.",
+ "causa_directa": "Fallo drástico en el sistema de aire del sexto coche que redujo significativamente la eficacia de frenado del tren; el maquinista mantuvo una velocidad demasiado alta para el grado de frenado real y no determinó la velocidad máxima aplicable según las normas en caso de fallo de freno.",
+ "causas_sistemicas": "La atención del maquinista estuvo distraída por numerosas llamadas telefónicas durante la búsqueda de la avería. La avería drástica en el sistema de frenos ocurrió un mes después de la inspección principal, lo que indica una reparación mal realizada. La normativa sobre velocidad de maniobra con freno de aire parcial es ambigua y subjetiva.",
+ "recomendaciones": [
+  "Restringir la referencia general a las «maniobras realizadas con freno de aire» y hacer referencia a la velocidad de maniobra «únicamente con el frenado de la locomotora» para favorecer la aplicación con mentalidad de seguridad de las normas relativas a fallo de freno"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-06",
+ "titulo_erail": "Spad, 06-09-19, Herceghalom (Hungary)",
+ "ubicacion_erail": "Herceghalom",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.493681,
+ "lng": 18.7457929,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Herceghalom",
+ "estacion": "Herceghalom"
+}

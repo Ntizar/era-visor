@@ -1,0 +1,49 @@
+{
+ "id": "uk-399",
+ "pais": "GB",
+ "erail_id": "UK-399",
+ "md_es": "md-es/UK/2007/081028_R212008_Reading_29112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21/2008",
+ "titulo": "Accidente mortal a un trabajador de vía atropellado por un tren al este de la estación de Reading, 29 de noviembre de 2007",
+ "fecha_suceso": "2007-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Reading",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal de Great Western entre Londres Paddington y Reading",
+  "texto": "A 1000 m al este de la estación de Reading, en la línea de reserva de sentido ascendente (up relief), a 60 m al oeste de la señal R159, kilómetro 35 millas 24 cadenas"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western Trains"
+ ],
+ "resumen": "Un trabajador de vía de 62 años, que desempeñaba las funciones de trabajador de bloqueo de vía (BRM), fue atropellado y muerto por un tren de pasajeros vacío mientras caminaba por la vía al este de la estación de Reading. Se encontraba en el lugar para retirar la protección con detonadores tras una ocupación T3 de las líneas de reserva de sentido ascendente y descendente. El accidente ocurrió en la oscuridad y bajo la lluvia; se cree que el trabajador utilizaba un paraguas en lugar de la ropa impermeable proporcionada, lo que redujo su visibilidad tanto para él como para el conductor del tren.",
+ "causa_directa": "El BRM caminaba por el interior de la vía de la línea de reserva de sentido ascendente sin mirar hacia arriba con la suficiente frecuencia para asegurarse de que tenía aviso adecuado de la aproximación de trenes, y no pudo alcanzar una posición de seguridad a tiempo cuando se aproximó el tren.",
+ "causas_sistemicas": "La falta de orientación sobre cómo retirar la protección manteniendo un área segura de trabajo; la carga de trabajo excesiva del coordinador de ocupaciones que le impidió gestionar adecuadamente las cuestiones críticas de seguridad; la ausencia de sesiones de seguridad para aumentar la concienciación sobre seguridad en vía; la falta de visitas al emplazamiento por parte del responsable de línea; y la falta de un proceso sólido para supervisar la finalización de rondas e inspecciones de seguridad planificadas.",
+ "recomendaciones": [
+  "Prohibición del uso de paraguas por parte del personal cuando se encuentre en o cerca de la vía",
+  "Proporcionar orientación a los BRM sobre la secuencia para retirar la protección con detonadores y disposiciones de seguridad al levantar una ocupación, incluyendo información en el plan RIMINI",
+  "Network Rail debe examinar críticamente el proceso de gestión de ocupaciones para reducir la necesidad de que el personal se encuentre en la vía para tomar o devolver una ocupación",
+  "Network Rail debe introducir un enfoque estructurado para el seguimiento del cumplimiento del procedimiento NR/PRC/MTC/0117 «Inspecciones generales de seguridad planificadas», incorporando evaluación de la carga de trabajo",
+  "Network Rail debe marcar físicamente en la vía la ubicación de las señales de límite de ocupación en lugares donde se coloca habitualmente protección T3, o considerar señales semipermanentes"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-11-29",
+ "titulo_erail": "Accident to persons caused by RS in motion, 29/11/2007, Near Reading Station (United Kingdom)",
+ "ubicacion_erail": "Near Reading Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4592903,
+ "lng": -0.9715095,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Reading",
+ "estacion": "Reading"
+}

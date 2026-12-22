@@ -1,0 +1,42 @@
+{
+ "id": "at-md-20150506-795-365-zk-waldstein-eub-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2015/20150506_795.365_ZK_Waldstein_EUB_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.365-IV/BAV/UUB/SCH/2015",
+ "titulo": "Colisión entre Z 8762 y Z 8787 cerca de la Vstu Waldstein en la línea Peggau-Deutschfeistritz–Übelbach (Austria)",
+ "fecha_suceso": "2015-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Vstu Waldstein",
+  "provincia": "Estiria",
+  "pk": "5,6",
+  "linea": "Bf Peggau-Deutschfeistritz – Bf Übelbach",
+  "texto": "Línea de vía única entre el Bf Peggau-Deutschfeistritz y el Bf Übelbach, cerca de la Vstu Waldstein, pk 5,6"
+ },
+ "entidades": [
+  "Ferrocarriles Regionales de Estiria (StLB)"
+ ],
+ "resumen": "El 6 de mayo de 2015 a las 10:12 h se produjo una colisión entre los trenes Z 8762 y Z 8787 en la línea de vía única entre Peggau-Deutschfeistritz y Übelbach, cerca del punto de tráfico sin servicio Waldstein. El Z 8762 entró en un tramo de vía libre ocupado por el Z 8787 tras la Vstu Waldstein en dirección al Bf Peggau-Deutschfeistritz. Un maquinista y un pasajero fallecieron, dos pasajeros y un auxiliar de a bordo y un maquinista resultaron gravemente heridos, y tres pasajeros resultaron heridos leves. Los vehículos sufrieron graves daños; la infraestructura no sufrió daños.",
+ "causa_directa": "Entrada del Z 8762 en el tramo de vía libre ocupado por el Z 8787 tras el punto de tráfico Waldstein en dirección a la estación Peggau-Deutschfeistritz.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A 2016/002: Debe comprobarse si la aprobación de disposiciones que regulan el comportamiento de los empleados debería realizarse excepcionalmente por la máxima autoridad ferroviaria. Dirigida a NSA.",
+  "A 2016/003: Debe garantizarse que no se ordenen actividades que no guarden relación directa con la explotación; conforme al § 132 Abs 8 EisBBV se prohíbe a los empleados destinados en la circulación utilizar equipos de recepción y reproducción de sonido e imagen para fines distintos de los operativos durante la explotación. Dirigida a NSA.",
+  "A 2016/004: Debe garantizarse que las modificaciones o complementos a los reglamentos existentes para la explotación se actualicen y comuniquen adecuadamente. Dirigida a NSA.",
+  "A 2016/005: Debe garantizarse que se cumplan las disposiciones de la Melde-VO-Eisb 2006 en relación con la notificación conforme a reglamento de accidentes e incidencias a la SUB. Dirigida a NSA."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-05-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-10222",
+ "pais": "CZ",
+ "erail_id": "CZ-10222",
+ "md_es": "md-es/CZ/2022/CZ-10222 - 230317_final_report_Jihlava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1369/2022/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 8376 más allá de la señal L5 con señal de prohibición en la estación de Jihlava",
+ "fecha_suceso": "2022-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Jihlava",
+  "provincia": null,
+  "pk": "199,152",
+  "linea": null,
+  "texto": "Vía férrea, categoría nacional, estación de ferrocarril de Jihlava, señal principal (de salida) L5, pk 199,152"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 23 de abril de 2022 a las 22:39 h, el tren regional Os 8376 superó de forma no autorizada la señal principal de salida L5 de la estación de Jihlava, que mostraba señal de prohibición («Alto»). El tren forzó un desvío y entró en la vía establecida para el tren regional en sentido contrario Os 28305, poniéndolo en peligro. El maquinista del Os 8376 no detectó la señal «Alto» debido a un error inconsciente. No hubo daños personales ni materiales.",
+ "causa_directa": "Incumplimiento de la indicación «Alto» en la señal principal (de salida) L5 de la estación de Jihlava por parte del maquinista del tren Os 8376, causado por un error inconsciente: no detectó la señal al circular hacia ella.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Hallazgo complementario: el jefe de estación interno de Jihlava no utilizó la función «Parada general» para reducir las posibles consecuencias del suceso. El transportista ČD decidió debatir las causas y circunstancias del suceso en la próxima reunión mensual de inspectores de circulación.",
+ "fecha": "2022-04-23",
+ "titulo_erail": "Unauthorized movement, 23-04-22, Jihlava station (Czech Republic)  ",
+ "ubicacion_erail": "Jihlava station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4145045,
+ "lng": 15.5993887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jihlava",
+ "estacion": "Jihlava"
+}

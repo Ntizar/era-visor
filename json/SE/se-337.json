@@ -1,0 +1,45 @@
+{
+ "id": "se-337",
+ "pais": "SE",
+ "erail_id": "SE-337",
+ "md_es": "md-es/SE/2007/Report-extract_20072007-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2010:01",
+ "titulo": "Incendio en una máquina de alineación de vía SPR 3208B en la línea entre Bäckefors y Ed, Suecia",
+ "fecha_suceso": "2007-07-20",
+ "tipo_informe": "extracto",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Bäckefors",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea entre Bäckefors y Ed",
+  "texto": "rampa ascendente a cuatro kilómetros de Bäckefors; el tren de trabajo se detuvo en Tingvalla, aproximadamente dos kilómetros al norte de la estación de Bäckefors"
+ },
+ "entidades": [
+  "Banverket",
+  "Infranord",
+  "Transportstyrelsen"
+ ],
+ "resumen": "El 20 de julio de 2007 se produjo un incendio en una máquina de alineación de vía SPR 3208B durante el transporte como tren de trabajo entre Trollhättan y Kornsjö para su posterior traslado a Noruega. Se observó humo en una rampa ascendente a cuatro kilómetros de Bäckefors y posteriormente salieron llamas de la máquina. La avería fue notificada pero no se adoptaron medidas ni se registró en el libro de bitácora de ingeniería. La máquina fue destruida totalmente por el fuego.",
+ "causa_directa": "Una línea de combustible al motor no estaba correctamente instalada y estaba suelta. La unidad turbo cercana se calentó debido a un cilindro defectuoso en el motor, actuando como fuente de ignición, mientras los artículos almacenados en el espacio de ventilación adyacente funcionaron como combustible adicional.",
+ "causas_sistemicas": "Fallo eléctrico en una señal de alarma sonora activada constantemente que impidió avisar de la temperatura elevada del motor; el fallo no fue tratado en las inspecciones anuales. Ausencia de instalación de rociadores en la máquina. No existe un sistema de seguimiento para que las reparaciones y el mantenimiento sean examinados o revisados por los responsables de maquinaria dentro de Banverket. La tuerca de la línea de combustible no se apretó con el par requerido durante un cambio realizado semanas antes.",
+ "recomendaciones": [
+  "Revisar el requisito de certificación del personal para el mantenimiento y las reparaciones (destinatario: Transportstyrelsen)",
+  "Supervisar cómo Infranord garantiza que el seguimiento de la función y el diseño de las máquinas quede documentado durante reconstrucciones u otras modificaciones (destinatario: Transportstyrelsen)",
+  "Garantizar que Infranord supervise cómo debe salvaguardarse la función de la máquina durante sus propias reconstrucciones y ampliaciones de máquinas y al conectarlas a otras máquinas (destinatario: Transportstyrelsen)",
+  "Garantizar que Infranord especifique cómo debe mantenerse el historial de reparaciones para el seguimiento anual, la aprobación de máquinas y la inspección (destinatario: Transportstyrelsen)",
+  "Garantizar que Infranord revise el sistema de gestión de seguridad para fines de formación del personal y procedimientos para la transferencia de máquinas entre miembros del personal (destinatario: Transportstyrelsen)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-07-20",
+ "titulo_erail": "Fire in RS, 2007-07-20, Line: Skälebol-Kornsjö (Sweden)",
+ "ubicacion_erail": "Line: Skälebol-Kornsjö",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

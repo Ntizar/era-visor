@@ -1,0 +1,44 @@
+{
+ "id": "at-5168",
+ "pais": "AT",
+ "erail_id": "AT-5168",
+ "md_es": "md-es/AT/2016/AT 23.09.2016 20160923_ZK_Stierschweiffeldtunnel_EUB_1.0_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.373-IV/SUB/SCH/2016",
+ "titulo": "Colisión del tren Z 90 con una pieza de vehículo desprendida en el túnel de Stierschweiffeldt",
+ "fecha_suceso": "2016-09-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Austria",
+  "pk": null,
+  "linea": null,
+  "texto": "Túnel de Stierschweiffeldt"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "Federal Passenger Company (FPC)",
+  "PKP"
+ ],
+ "resumen": "El 23 de septiembre de 2016, durante la circulación del tren Z 90 por el túnel de Stierschweiffeldt en Austria, se produjo la colisión del tren con una puerta lateral de acceso desprendida de un coche cama procedente del tren Z 409. La puerta se había aflojado previamente debido a un mantenimiento insuficiente del sistema de retención y a una manipulación defectuosa durante los trabajos de instalación/modernización del sistema LAT. El personal de acompañamiento detectó la pérdida de la puerta y alertó, pero no se pudo evitar el desprendimiento antes de que el Z 90 alcanzara la zona afectada.",
+ "causa_directa": "La pérdida de la puerta lateral de acceso del coche cama fue causada por una manipulación defectuosa durante la instalación del sistema LAT y un ajuste insuficiente de las placas de compensación, lo que impidió que el Riegel der Absperrvorrichtung extendido se enganchara correctamente en el cierre de bloqueo.",
+ "causas_sistemicas": "Deficiencias en la formación del personal implicado en la manipulación de puertas; falta de coordinación en los acuerdos de confianza entre empresas ferroviarias para la verificación del estado de los vehículos; insuficiente supervisión de los procesos de mantenimiento y modernización de vehículos de terceros.",
+ "recomendaciones": [
+  "Formar a todos los empleados que trabajan en el tren, incluidos los empleados de las EVU de las que se tomó el tren, en materia de seguridad de puertas.",
+  "Establecer medidas técnicas correspondientes en la toma del tren si no es posible garantizar formaciones para las EVU vecinas.",
+  "Regular cómo tratar los «acuerdos de confianza» cuando estos no funcionen según las intenciones previstas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-09-23",
+ "titulo_erail": "Trains collision with an obstacle, 23-09-16, Tunnel Stierschweiffeld (Austria)",
+ "ubicacion_erail": "Tunnel Stierschweiffeld",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

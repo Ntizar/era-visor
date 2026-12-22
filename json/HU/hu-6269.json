@@ -1,0 +1,47 @@
+{
+ "id": "hu-6269",
+ "pais": "HU",
+ "erail_id": "HU-6269",
+ "md_es": "md-es/HU/2020/HU-6269 - 2020-0301-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0301-5",
+ "titulo": "Paso sin autorización de señal en posición Alto por tren de mercancías en la estación Isaszeg, Hungría",
+ "fecha_suceso": "2020-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Isaszeg",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía III de la estación Isaszeg, paso sin autorización de la señal de salida K3 en posición «Alto», detención a 200 m después de la señal"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El tren de mercancías n.º 55907, con destino Ferencváros y tripulado por un instructor y un aprendiz durante la formación de maquinistas, pasó sin autorización la señal de salida K3 en posición «Alto» en la estación Isaszeg el 21 de marzo de 2020 a las 0:10 h. Ninguno de los dos maquinistas observó la imagen de la señal de entrada que avisaba del «Alto» de la señal de salida, y reconocieron tarde dicha posición. El aprendiz basaba su conducción en las señales del sistema de control de trenes, cuya instalación era demasiado corta para advertir con antelación suficiente. El instructor no supervisó adecuadamente al aprendiz ni intervino a tiempo.",
+ "causa_directa": "Factores humanos de la tripulación: ninguno de los dos maquinistas observó la imagen de señalización de la señal de entrada que preavisaba el «Alto» de la señal de salida, y reconocieron tarde la posición «Alto». El instructor no supervisó adecuadamente la actividad del aprendiz ni intervino a tiempo en su conducción.",
+ "causas_sistemicas": "Deficiencia de la utilidad práctica del conocimiento de la línea (conocimiento solo administrativo, no técnico-seguridad, por reconstrucción de la línea); debilidades en la preparación de los instructores prácticos de ciencias ferroviarias; instalación inadecuada de la señalización de paso (extensión demasiado corta para informar al maquinista con antelación suficiente).",
+ "recomendaciones": [
+  "BA2020-0301-5-01 – Destinatario: Subdirección General de Autoridad Ferroviaria del ITM. Responsable de implantación: empresas ferroviarias contratistas. Exigir la implantación de procedimientos en el sistema de gestión de la seguridad de las empresas ferroviarias que identifiquen y gestionen las situaciones de conducción en las que los maquinistas no dispongan de conocimiento actualizado de la línea (p. ej., líneas en reconstrucción o poco transitadas), analicen su riesgo y apliquen procedimientos de reducción de riesgos.",
+  "BA2020-0301-5-02 – Destinatario y responsable de implantación: Instituto de Ciencias del Transporte, Centro de Formación y Metodología Ferroviaria (KTI VKMK). Estudiar la aplicabilidad de simuladores y realidad virtual para garantizar el conocimiento de la línea de los conductores y adoptar medidas, incluida la formulación de propuestas de modificación normativa, para el diseño e implantación del régimen de formación con simuladores en el sector ferroviario húngaro.",
+  "BA2020-0301-5-03 – Destinatario: Subdirección General de Autoridad Ferroviaria del ITM. Responsable de implantación: MÁV Zrt. Estudiar hasta qué longitud de configuración de la señalización es adecuada para facilitar la conducción segura y prescribir la aplicación de las normas relativas a vías sin señalización implantada en las vías férreas con una señalización de configuración demasiado corta."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-21",
+ "titulo_erail": "Spad, 21-03-20, Isaszeg (Hungary)",
+ "ubicacion_erail": "Isaszeg station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5378901,
+ "lng": 19.3886934,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Isaszeg",
+ "estacion": "Isaszeg"
+}

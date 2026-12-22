@@ -1,0 +1,43 @@
+{
+ "id": "no-10230",
+ "pais": "NO",
+ "erail_id": "NO-10230",
+ "md_es": "md-es/NO/2022/NO-10230 - 2023-02 Bolna stasjon.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2023/02",
+ "titulo": "Casi colisión lateral entre tren de mercancías y tren de pasajeros en la estación de Bolna, Nordlandsbanen",
+ "fecha_suceso": "2022-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bolna",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nordlandsbanen",
+  "texto": "Estación de Bolna, vía 1 y vía 2 (vía de cruce), sección con comunicación de trenes"
+ },
+ "entidades": [
+  "SJ Norge AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 11 de mayo de 2022 se produjo una situación que casi derivó en una colisión lateral entre el último vagón del tren de mercancías 5784 (sentido sur) y el tren de pasajeros 479 (sentido norte) durante un cruce en la estación de Bolna. El expedidor de tren no advirtió que el último vagón del tren de mercancías sobresalía en la zona de empalmes al conmutar los desvíos de la vía 2 a la vía 1. El maquinista del tren de pasajeros detectó la intrusión y accionó el freno de emergencia, evitando la colisión.",
+ "causa_directa": "El regulador de tráfico local (Txp) no advirtió que el último vagón del tren de mercancías sobresalía sobre el desvío al conmutar los desvíos de la vía 1 a la vía 2, ni realizó comprobación tras la conmutación.",
+ "causas_sistemicas": "Deficiencias en la planificación de la operación (no se verificó la longitud del tren de mercancías ni de la vía 2). El Txp se había graduado recientemente y atendía solo la estación de Bolna por primera vez. La formación local previa no abordó específicamente cómo gestionar cruces de trenes largos. No se utilizaron listas de comprobación. La seguridad en secciones sin control remoto depende exclusivamente de barreras operativas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Bane NOR ya había adoptado medidas tras el incidente (jornada de competencias para Txp, verificación de calidad del material formativo de la Escuela Ferroviaria Noruega, estudio sobre error humano y uso de listas de comprobación), por lo que la NSIA no formuló recomendaciones de seguridad.",
+ "fecha": "2022-05-11",
+ "titulo_erail": "Trains collision near miss, 11/05/2022, Bolna station",
+ "ubicacion_erail": "Bolna station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 66.4936803,
+ "lng": 15.2388213,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bolna",
+ "estacion": "Bolna"
+}

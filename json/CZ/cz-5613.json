@@ -1,0 +1,38 @@
+{
+ "id": "cz-5613",
+ "pais": "CZ",
+ "erail_id": "CZ-5613",
+ "md_es": "md-es/CZ/2018/CZ 28.02.2018 20181116_Radotin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-717/2018/DI",
+ "titulo": "Circulación no autorizada, colisión con travesaño de retención y descarrilamiento en la vía-ramal Českomoravský cement, závod Praha Radotín",
+ "fecha_suceso": "2018-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "0,066",
+  "linea": "ramal Českomoravský cement, závod Praha Radotín (km 10,204 de la vía nacional adyacente)",
+  "texto": "Señal Se42 en km 0,066 del ramal; travesaño de retención de la vía muerta en km 0,000 del ramal (km 10,270 de la vía nacional adyacente)"
+ },
+ "entidades": [
+  "Českomoravský cement, a.s.",
+  "SŽDC"
+ ],
+ "resumen": "El 28 de febrero de 2018, una unidad de maniobras empujada del operador Českomoravský cement, a.s. circuló más allá de la señal Se42 con señal prohibiendo la circulación, colisionó con el travesaño de retención y el topador de la vía muerta, y dos vagones de carga descarrilaron y cayeron al espacio del paso subterráneo peatonal. El suceso se produjo a las 8:33 h en la vía-ramal Českomoravský cement, závod Praha Radotín. Se registró una lesión personal y daños por un total de 952 278 CZK.",
+ "causa_directa": "No respetar la señal Prohibido maniobrar de la señal de enclavamiento Se42 por parte del jefe de maniobras de la unidad de maniobras empujada en cuestión.",
+ "causas_sistemicas": "Según los procedimientos tecnológicos establecidos por el gestor de la vía Českomoravský cement, a.s., el jefe de maniobras no observó correctamente la señal de la señal de clasificación Se42. No se detectaron causas sistémicas adicionales por la Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2018-02-28",
+ "titulo_erail": "Train derailment, 28-02-18, Praha-Radotín, Ceskomoravský cement, a.s. siding (Czech Republic)",
+ "ubicacion_erail": "Praha-Radotín, Ceskomoravský cement, a.s. siding",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

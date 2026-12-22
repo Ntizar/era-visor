@@ -1,0 +1,39 @@
+{
+ "id": "be-10031",
+ "pais": "BE",
+ "erail_id": "BE-10031",
+ "md_es": "md-es/BE/2021/BE-10031 - rapport germoir.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros en el PANG de Germoir (Ixelles) por objeto en la vía - 4 de marzo de 2021",
+ "fecha_suceso": "2021-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Germoir",
+  "provincia": "Región de Bruselas-Capital",
+  "pk": null,
+  "linea": null,
+  "texto": "PANG de Germoir, municipio de Ixelles"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel",
+  "Siemens S.A."
+ ],
+ "resumen": "El 4 de marzo de 2021, el tren de viajeros E3289 al llegar al PANG de Germoir (Ixelles) avistó un objeto metálico en la vía y activó el frenado de servicio máximo, pero no pudo evitar la colisión, descarrilando un eje. El objeto era la caja del enganche de socorro de una automotriz AM08 Desiro que había perdido el tren E2189 minutos antes al abrirse intempestivamente su cofre tras chocar contra el borde del andén. Los pasajeros evacuaron con seguridad ya que el tren había alcanzado el andén antes de descarrilar.",
+ "causa_directa": "La colisión del tren de viajeros E3289 con un conjunto de socorro (caja de enganche de emergencia de una automotriz AM08 Desiro) presente en la vía.",
+ "causas_sistemicas": "La apertura intempestiva del cofre de enganche situado en la parte trasera de la segunda automotriz AM08 Desiro del tren E2189, debida a un cierre/bloqueo insuficiente. Se habían registrado varios incidentes similares desde 2014 y las medidas adoptadas por la SNCB fueron reactivas. Las marcas de las cerraduras eran pequeñas y poco visibles, dificultando la inspección visual del conductor.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La OE considera que la SNCB ha establecido adecuadamente un proceso para elaborar y aplicar medidas de control del riesgo de apertura intempestiva del cofre, por lo que no formula recomendaciones. Desde agosto de 2021, el 100% de la flota AM08 Desiro está equipada con la seguridad adicional en la cerradura (TS A18M17).",
+ "fecha": "2021-03-04",
+ "titulo_erail": "Train derailment, 4/3/2021, Germoir Railway Station (Ixelles, Brussels)",
+ "ubicacion_erail": "Germoir Railway Station (Ixelles, Brussels)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

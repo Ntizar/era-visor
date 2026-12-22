@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-10143-intermediate-report-v2-train-derailment-bf-senftenb",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2021/de-10143 intermediate report_v2 train derailment bf senftenberg 20210908.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2021-09/003-3323",
+ "titulo": "Descarrilamiento del tren de cercanías RB 18344 en la estación de Senftenberg (Alemania)",
+ "fecha_suceso": "2021-09-08",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Senftenberg",
+  "provincia": null,
+  "pk": "4620",
+  "linea": null,
+  "texto": "Vía 4, desvío S 91, entrada a la estación de Senftenberg"
+ },
+ "entidades": [
+  "Oficina Federal de Investigación de Accidentes Ferroviarios (BEU)"
+ ],
+ "resumen": "El 08.09.2021 hacia las 07:43 h, el tren de cercanías RB 18344, en trayecto Halbe–Senftenberg, descarriló con la parte central de la unidad al entrar en la vía 4 de la estación de Senftenberg, en el desvío S 91. No hubo heridos ni fallecidos. Los daños materiales ascendieron a unos 753.000 euros.",
+ "causa_directa": "La ruta de itinerario se liberó antes de que el tren hubiera pasado el punto final de la ruta, contraviniendo la Directriz 408. A continuación se conmutó el desvío S 91, que todavía estaba ocupado por el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-09-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5270759,
+ "lng": 14.0037391,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Senftenberg - Zły Komorow",
+ "estacion": "Senftenberg - Zły Komorow"
+}

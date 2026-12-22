@@ -1,0 +1,46 @@
+{
+ "id": "be-md-be-17-12-2007-aed",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/BE 17.12.2007 AED.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente con víctima mortal en Ede (línea 89): joven cayó desde el exterior de un tren en marcha",
+ "fecha_suceso": "2007-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ede",
+  "provincia": null,
+  "pk": null,
+  "linea": "89 Denderleeuw – Burst",
+  "texto": "Aproximadamente 2.500 m aguas abajo de la parada de Ede, a la altura de la señal A94, sentido Zottegem"
+ },
+ "entidades": [
+  "NMBS Holding",
+  "Infrabel"
+ ],
+ "resumen": "El 17 de diciembre de 2007, un estudiante de dieciséis años perdió la vida tras caer desde el exterior del tren E2277 (compuesto por dos unidades motorizadas MS62) que realizaba la conexión Denderleeuw–Zottegem. La víctima, que había subido al andén 1 de la parada de Ede en el último momento, se agarró al exterior del tren en marcha, probablemente sobre el estribo de la puerta del furgón de equipajes sujetándose al asidero presente junto a dicha puerta. Durante un frenado a los 2.500 m de la parada para respetar una limitación de velocidad (de 113 a 100 km/h), las fuerzas de inercia y el frío le hicieron soltar el agarre y cayó contra los cimientos de un poste de catenaria eléctrica.",
+ "causa_directa": "La víctima saltó espontáneamente al estribo de un tren en marcha y logró agarrarse al exterior del convoy; durante un frenado a 2.500 m de la parada de Ede, las fuerzas de inercia y el efecto del frío hicieron imposible mantener el agarre, produciéndose su caída contra los cimientos de un poste de catenaria.",
+ "causas_sistemicas": "Presencia de un asidero junto a la puerta del furgón de equipajes que facilitaba el agarre no autorizado al exterior del tren. Influencia potencial de imágenes de trainsurfing circulantes en internet que pudieron motivar el comportamiento de la víctima.",
+ "recomendaciones": [
+  "Eliminar todo equipamiento innecesario o no imprescindible en los vehículos, incluyendo los asideros situados junto a las puertas de los coches de carga, para evitar su uso indebido.",
+  "Actuar activamente contra los fenómenos de trainsurfing, -stopping y -hopping, destinando medios necesarios, eventualmente represivos, para combatir estos comportamientos y su exaltación en ciertos sitios de internet."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9109246,
+ "lng": 3.9863339,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ede",
+ "estacion": "Ede"
+}

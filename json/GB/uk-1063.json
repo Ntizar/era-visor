@@ -1,0 +1,45 @@
+{
+ "id": "uk-1063",
+ "pais": "GB",
+ "erail_id": "UK-1063",
+ "md_es": "md-es/UK/2010/110929_R162011_Summit_Tunnel_28122010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "16/2011",
+ "titulo": "Descarrilamiento en el túnel Summit cerca de Todmorden, West Yorkshire, por choque contra hielo caído desde pozo de ventilación",
+ "fecha_suceso": "2010-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "West Yorkshire",
+  "pk": null,
+  "linea": "Manchester–Leeds vía Hebden Bridge",
+  "texto": "Túnel Summit, vía L&Y descendente, dirección Leeds, entre las estaciones de Littleborough y Walsden, bajo pozo de ventilación 10"
+ },
+ "entidades": [
+  "Network Rail",
+  "First TransPennine Express",
+  "Amey"
+ ],
+ "resumen": "Un tren de pasajeros de First TransPennine Express que viajaba de Manchester a Leeds descarriló a las 01:23 del 28 de diciembre de 2010 en el túnel Summit cuando chocó con una gran cantidad de hielo que había caído sobre la vía desde un pozo de ventilación. Todos los ejes del bogie delantero descarrilaron hacia la izquierda, provocando que la cabina delantera chocara contra la pared del túnel. Los 45 pasajeros y 2 miembros de la tripulación fueron evacuados sin heridos, aunque el maquinista quedó muy afectado. El hielo se formó por filtraciones de agua a través del revestimiento del pozo de ventilación que se congelaron durante un periodo de temperaturas bajo cero y cayeron sobre la vía tras un deshielo.",
+ "causa_directa": "El tren chocó con una gran cantidad de hielo que había caído sobre la vía desde un pozo de ventilación del túnel Summit, lo que provocó el descarrilamiento de todos los ejes del bogie delantero.",
+ "causas_sistemicas": "El riesgo de caída de hielo sobre la vía no se identificó antes de reanudar el servicio ferroviario tras más de 3 días sin circulación (periodo festivo de Navidad), permitiendo al tren entrar al túnel a velocidad máxima. El régimen de mantenimiento rutinario no identificó hielo excesivo en el túnel y no se realizaron inspecciones adicionales. Los procesos de gestión meteorológica de Network Rail no contemplaban los peligros de frío extremo y deshielo en estructuras.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Gestionar adecuadamente el agua en el túnel Summit para prevenir la formación de hielo.",
+  "Recomendación 2 (destinatario: Network Rail): Identificar aquellas estructuras que corren el riesgo de volverse inseguras por condiciones meteorológicas extremas y establecer procedimientos para comprobar que es seguro circular por ellas antes de reanudar el servicio ferroviario tras interrupciones prolongadas del tráfico.",
+  "Recomendación 3 (destinatario: Network Rail): Revisar e implementar cambios en los procesos de gestión meteorológica para tener en cuenta los peligros potenciales creados por eventos de frío extremo y las condiciones de deshielo posteriores.",
+  "Recomendación 4 (destinatario: Network Rail): Proporcionar formación e información al personal sobre la realización de inspecciones de estructuras propensas a hielo en condiciones de frío extremo, incluyendo la gestión de peligros para el personal.",
+  "Recomendación 5 (destinatario: Network Rail): Establecer procesos para la gestión y distribución de acciones de seguridad e información relacionada con la seguridad originadas en la función de gestión de activos de edificios y obras civiles, incluida la confirmación de recepción, comprensión y atención."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-12-28",
+ "titulo_erail": "Trains collision with an obstacle, 28/12/2010, Summit Tunnel, Calderdale (United Kingdom)",
+ "ubicacion_erail": "Summit Tunnel, Calderdale",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

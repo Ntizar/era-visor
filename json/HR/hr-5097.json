@@ -1,0 +1,38 @@
+{
+ "id": "hr-5097",
+ "pais": "HR",
+ "erail_id": "HR-5097",
+ "md_es": "md-es/HR/2016/HR 08.06.2016 KI Rogotin_2016_ KI web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-27",
+ "titulo": "Descarrilamiento del TMD 9103-272 por rotura de eje en la línea Rogotin–Opuzen (Croacia)",
+ "fecha_suceso": "2016-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rogotin",
+  "provincia": null,
+  "pk": "187+740",
+  "linea": "M304 DG-Metković-Ploče",
+  "texto": "Tramo Rogotin–Opuzen, pk 187+740, dirección hacia Opuzen"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "TŽV Gredelj"
+ ],
+ "resumen": "El 8 de junio de 2016, el TMD 9103-272 salió de la estación de Rogotin hacia el tramo Rogotin–Opuzen para realizar trabajos. A las 8:47 se produjo el descarrilamiento debido a la rotura del eje delantero por fatiga del material. El vehículo se desplazó unos 70 metros sin control hasta impactar contra un poste de la línea aérea de contacto. Cuatro trabajadores se encontraban a bordo y resultaron heridos.",
+ "causa_directa": "Rotura del eje del TMD debido a la fatiga del material.",
+ "causas_sistemicas": "El tipo de eje instalado estaba subdimensionado; el ensayo ultrasónico de ejes solo se realizaba durante las reparaciones periódicas SP y VP, no dentro de las inspecciones de control P1, P3, P6 y P12; el período prescrito entre dos procedimientos de ensayo ultrasónico de los ejes era excesivo.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "La AIN no emitió recomendaciones de seguridad dado que el propietario (HŽ Infrastruktura) ya adoptó medidas correctivas: constituyó una comisión que determinó que 17 ejes debían ser sustituidos y decidió incorporar la medición ultrasónica de ejes en la inspección P12.",
+ "fecha": "2016-06-08",
+ "titulo_erail": "Train derailment, 08-06-16, Rogotin (Croatia)",
+ "ubicacion_erail": "Rogotin",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

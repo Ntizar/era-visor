@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2017-08-03-train-decoupling-eng-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-08-03_Train decoupling eng_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-01/17",
+ "titulo": "Desacoplamiento del tren 8011 en la zona del enlace y parada Pančevački Most, Belgrado",
+ "fecha_suceso": "2017-08-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pančevački Most",
+  "provincia": null,
+  "pk": null,
+  "linea": "Belgrado Centro - Estación Principal de Pančevo - Vršac - Frontera estatal - (Stamora Moravita)",
+  "texto": "Zona del enlace y la parada Pančevački Most, ruta arterial principal E 66"
+ },
+ "entidades": [
+  "Srbija Voz a.d.",
+  "Infraestructura de Ferrocarriles Serbios"
+ ],
+ "resumen": "El 3 de agosto de 2017 a las 07:55 se produjo el desacoplamiento involuntario del tren n.º 8011 en la zona del enlace y la parada Pančevački Most, cerca de Belgrado, sobre la línea E 66 Belgrado Centro – Pančevo – Vršac – frontera con Rumanía. La causa inmediata fue el desgaste de la unión roscada entre la tuerca del conjunto de barra de tracción y la carcasa del acoplamiento rígido entre vehículos, que se desacopló durante la marcha. La investigación determinó que los plazos de mantenimiento no se respetaron y que la inspección de la unión roscada no se realizó correctamente ni fue debidamente controlada.",
+ "causa_directa": "Desgaste de la unión roscada entre la tuerca del conjunto de barra de tracción y la carcasa del acoplamiento rígido entre vehículos, debido a lo cual la unión roscada se desacopló durante la marcha.",
+ "causas_sistemicas": "Los plazos para las reparaciones periódicas especificados en la normativa vigente (Reglamento 241) no se respetaron. El ciclo de mantenimiento se amplió mediante ensayos sin justificación técnica adecuada, basándose en inspecciones superficiales y no en mediciones de dimensiones críticas. La lista de comprobación de la unión roscada no tenía un valor límite de medición especificado, por lo que no estaba claramente definido cuándo debía repararse o sustituirse. No se realizó ninguna evaluación de riesgos de seguridad por la extensión de los períodos entre reparaciones.",
+ "recomendaciones": [
+  "SR_01/18 «Srbija Voz» a.d.: Introducir cambios en la hoja de medición IB:594 244 sustituyendo «Límite de medición» por «Límite de medición d-D1» y definir e introducir el valor límite para una operación segura entre dos reparaciones periódicas.",
+  "SR_02/18 «Srbija Voz» a.d.: Considerar cambios estructurales en los acoplamientos entre vehículos durante las reparaciones periódicas de las UEM 412/416 para prever una transmisión alternativa de fuerza de respaldo en caso de separación de la conexión roscada, o aplicar otras medidas para reducir el riesgo.",
+  "SR_03/18 «Srbija Voz» a.d.: Alinear el punto 7 de las Instrucciones para la Reparación de Acoplamientos entre Vehículos (Instituto Kirilo Savic, 2004) con las Instrucciones de Trabajo para el Control y Recepción de Cuerpos de JŽ.",
+  "SR_04/18 «Srbija Voz» a.d.: Informar a los organismos de control y recepción sobre este caso y adoptar medidas para dedicar atención especial durante las reparaciones ordinarias al control de los trabajos realizados en componentes con impacto significativo en la seguridad.",
+  "SR_05/18 «Srbija Voz» a.d.: Armonizar las Instrucciones para el Mantenimiento de Vehículos de Tracción n.º 4/2016-16-4 con el Reglamento sobre el Mantenimiento del Material Móvil n.º 340-382-7/2015, o bien examinar minuciosamente los plazos de reparaciones ordinarias basándose en documentación técnica original y realizar evaluaciones de riesgos.",
+  "SR_06/18 «Srbija Voz» a.d.: Realizar una valoración de riesgos para el transporte de pasajeros en EMV serie 412/416 donde la ampliación de plazos para reparaciones ordinarias se realizó sin evaluación previa de riesgos.",
+  "SR_07/18 Dirección Ferroviaria: Examinar nuevamente el contenido del Expediente de Mantenimiento para el EMV 412/416 y adoptar medidas, ya que los cambios en las condiciones de mantenimiento del fabricante no se realizaron conforme al artículo 36 del Reglamento sobre el Mantenimiento del Material Móvil."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

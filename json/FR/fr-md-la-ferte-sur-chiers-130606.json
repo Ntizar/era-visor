@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-la-ferte-sur-chiers-130606",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2006/La Ferte sur Chiers-130606.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-006",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 72187 ocurrido el 13 de junio de 2006 en La Ferté sur Chiers (08)",
+ "fecha_suceso": "2006-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "190,200",
+  "linea": "eje Norte-Este",
+  "texto": "vía 1 en las inmediaciones del pk 190,200, sector Ardenas-Mosa"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 13 de junio de 2006, el tren de mercancías n.º 72187 (Dunkerque-Dieulouard) descarriló un vagón de mineral de hierro en la vía 1 cerca del pk 190,200, en La Ferté sur Chiers (departamento 08). El descarrilamiento se produjo por una combinación de la geometría de la vía y la interacción rueda-carril, posiblemente agravada por el engrase del carril. Se realizó un extenso peritaje del vagón implicado y de los vagones testigo, así como de la vía.",
+ "causa_directa": "La causa directa fue la interacción desfavorable entre la geometría de la vía (curvas con parámetros fuera de lo óptimo) y el estado del vagón (rueda descentrada), posiblemente agravada por el engrase del carril que redujo la adherencia rueda-carril.",
+ "causas_sistemicas": "Geometría de la vía no conforme a los valores óptimos para este tipo de tráfico; presencia de engrase en la vía del eje Norte-Este sin evaluación suficiente de sus efectos sobre la seguridad; insuficiente vigilancia automática en línea para detectar este tipo de riesgo.",
+ "recomendaciones": [
+  "Revisar la gestión del engrase de la vía en el eje Norte-Este y evaluar sus consecuencias sobre la seguridad ferroviaria",
+  "Mejorar la vigilancia automática en línea para la detección de riesgos de descarrilamiento",
+  "Adoptar medidas a nivel regional y nacional para limitar las consecuencias de descarrilamientos similares"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

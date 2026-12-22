@@ -1,0 +1,47 @@
+{
+ "id": "uk-5247",
+ "pais": "GB",
+ "erail_id": "UK-5247",
+ "md_es": "md-es/UK/2016/UK 29.12.2016 R152017_171030_Cardiff_East_Junction.md",
+ "modelo": "qwen4-max",
+ "expediente": "15/2017",
+ "titulo": "Grave irregularidad en Cardiff East Junction: tren detenido ante desvíos mal colocados tras obras de señalización",
+ "fecha_suceso": "2016-12-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Cardiff Central",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cardiff East Junction, lado este de la estación de Cardiff Central, desvíos 817A situados a unos tres metros del punto de detención del tren salido del andén 7"
+ },
+ "entidades": [
+  "Network Rail",
+  "Siemens UK"
+ ],
+ "resumen": "Durante las obras navideñas de renovación de la señalización del área de Cardiff (CASR), Network Rail puso en servicio el 29 de diciembre de 2016 una nueva disposición de vías y señales al este de la estación de Cardiff Central, transfiriendo el control al Wales Railway Operating Centre (WROC). A las 08:37, el maquinista del servicio 2T08 de las 08:36 de Cardiff Central a Treherbert observó, un minuto después de salir del andén 7, que los desvíos 817A estaban colocados para la ruta divergente y detuvo el tren a unos tres metros de ellos. De los ocho juegos de desvíos redundantes que debían asegurarse con grapa y candado, solo se aseguraron seis; los dos omitidos quedaron sin asegurar y sin detección por el sistema de señalización, y la línea se reabrió al tráfico sin que el equipo de pruebas detectara la omisión. Si el tren no se hubiera detenido, habría sido desviado a una línea abierta al tráfico en ambos sentidos, por la que otro tren pasó unos tres minutos después, y los contadores de ejes no habrían detectado de inmediato su presencia indebida. No hubo heridos ni daños y Network Rail aseguró rápidamente ambos juegos de desvíos.",
+ "causa_directa": "Los desvíos redundantes 817A no fueron asegurados (grapados y con candado) antes de la reapertura de la línea porque el equipo encargado de asegurar los desvíos no los identificó como necesarios, quedando sin asegurar, sin detección en el enclavamiento y dispuestos hacia la ruta divergente.",
+ "causas_sistemicas": "Nadie comprobó que todos los desvíos que debían asegurarse lo hubieran sido y los trenes de verificación de ruta fueron cancelados; existía una cultura de grupo cerrada entre los miembros veteranos del equipo del proyecto, con pensamiento insular sobre los métodos de trabajo y el riesgo operativo y dependencia de comunicaciones verbales y garantías; la gobernanza del proyecto no fue suficientemente exhaustiva y la gestión de la fatiga fue posiblemente ineficaz. Además, el señalero no disponía de información sobre la presencia de los desvíos redundantes en la disposición que controlaba.",
+ "recomendaciones": [
+  "Network Rail: revisar su proceso de aseguramiento de proyectos aplicado al esquema CASR, identificar las deficiencias de gestión y establecer procesos suficientes (gobernanza, aseguramiento de la calidad en todo el ciclo de vida, estructura organizativa, mantenimiento de registros y sistemas administrativos) que garanticen la entrega de un ferrocarril seguro en cada transferencia al servicio.",
+  "Network Rail: revisar el sistema de gestión documental utilizado en el proyecto CASR e incorporar las mejoras identificadas a los sistemas actuales y previstos para otros proyectos, de modo que los documentos puedan identificarse, recuperarse, rastrearse y actualizarse fácilmente.",
+  "Network Rail, en colaboración con sus contratistas: revisar la implementación de sus normas y procesos de gestión del riesgo de fatiga durante los grandes proyectos, para que todo el personal (directo o contratado) trabaje dentro de las normas y buenas prácticas y minimizar que la fatiga contribuya a errores u omisiones en la puesta en servicio de equipos críticos para la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Cuatro puntos de aprendizaje: comprobación y detalle del cableado y equipos redundantes en las copias de prueba (NR/L2/SIG/300014/A110 Ed. 4, cláusula 4.6.5); plan de señalización exacto para cada estado intermedio devuelto al servicio; optimizar cantidad y pertinencia de la información en las reuniones informativas de equipo; evaluar los tipos de averías que detecta el tren de comprobación de ruta y medidas alternativas si se cancela. Mitigaron las consecuencias la alerta del maquinista y una restricción temporal de velocidad de 15 mph (24 km/h). Recomendación previa relevante: informe RAIB 12/2015 (Watford), recomendación 3 a Siemens UK sobre gestión de la fatiga.",
+ "fecha": "2016-12-29",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 29-12-16, Cardiff Central (United Kingdom)",
+ "ubicacion_erail": "Cardiff Central",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4756405,
+ "lng": -3.1788597,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cardiff Central",
+ "estacion": "Cardiff Central"
+}

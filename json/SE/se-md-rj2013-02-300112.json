@@ -1,0 +1,43 @@
+{
+ "id": "se-md-rj2013-02-300112",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2012/RJ2013_02-300112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-06/12",
+ "titulo": "Incidente de colisión entre el tren 6225 y una maniobra en la estación de mercancías de Helsingborg, Escania",
+ "fecha_suceso": "2012-01-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Helsingborgs godsbangård",
+  "provincia": "Skåne",
+  "pk": null,
+  "linea": "Skånelän",
+  "texto": "Estación de mercancías de Helsingborg, vía 6, señal de maniobra enana 154"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Trafikverket"
+ ],
+ "resumen": "El 30 de enero de 2012 se produjo un incidente de colisión evitada entre el tren de mercancías 6225 y una maniobra compuesta por una única locomotora en la estación de mercancías de Helsingborg. La maniobra superó indebidamente la señal de maniobra enana 154 con indicación de «detención», y aproximadamente 30 segundos después entró en la vía 6 asignada al tren 6225. El vigilante de la maniobra y el maquinista del tren 6225 se detectaron mutuamente y detuvieron sus vehículos sin que llegara a producirse ninguna colisión.",
+ "causa_directa": "Se superó la señal de maniobra enana 154 con indicación de «parada» porque no se le prestó atención. Tampoco se prestó atención a la luz de parada subsiguiente.",
+ "causas_sistemicas": "La señal estaba situada a la derecha (lo cual no esperaba el maquinista), la placa complementaria era pequeña y poco clara y no cumplía las normas JvSFS 2008:7, el conocimiento local del maquinista era limitado, la visibilidad se veía limitada por el fuerte sol, ventanas sucias de la locomotora y un cajón de calefacción que obstruía parcialmente la visión. Trafikverket no realizaba actividad activa para reemplazar las antiguas placas con flecha y Transportstyrelsen no ejercía supervisión al respecto. No existía un plan de maniobras escrito para el movimiento.",
+ "recomendaciones": [
+  "A Transportstyrelsen: supervisar que los gestores de infraestructura y empresas ferroviarias realicen seguimiento de circulaciones indebidas más allá de señales situadas a la derecha de la vía (RJ 2013:02 R1).",
+  "A Transportstyrelsen: supervisar que los gestores de infraestructura revisen las señales de maniobra enanas situadas a la derecha para determinar si su ubicación sigue estando justificada (RJ 2013:02 R2).",
+  "A Transportstyrelsen: ejercer supervisión para que las empresas ferroviarias indiquen claramente en las instrucciones locales de las estaciones las señales con ubicación distinta (RJ 2013:02 R3).",
+  "A Transportstyrelsen: ejercer supervisión para que los gestores de infraestructura utilicen placas de flecha diseñadas conforme a la JvSFS 2008:7 (RJ 2013:02 R4)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-170506-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-170506-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0022/2006",
+ "titulo": "Arrollamiento de un joven en el apeadero de Lorca San Diego, línea Murcia Cargas-Águilas (Murcia)",
+ "fecha_suceso": "2006-05-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Lorca San Diego",
+  "provincia": "Murcia",
+  "pk": "0,385",
+  "linea": "Línea 322 Murcia Cargas-Águilas",
+  "texto": "Plena vía entre el apeadero de Lorca San Diego y la estación de Lorca Sutullena, casco urbano de Lorca, trazado recto en terraplén de 5 m"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 17 de mayo de 2006 a las 19:40, el tren de Cercanías nº24925 de Renfe arrolló a un joven de 17 años que cruzaba intempestivamente la vía en el pk 0,385 de la línea Murcia Cargas-Águilas, entre los apeaderos de Lorca San Diego y Lorca Sutullena, en pleno casco urbano de Lorca. El maquinista advirtió la presencia de personas junto a la vía, accionó el silbato y aplicó el freno de emergencia, pero no pudo evitar el arrollamiento. La víctima falleció. El tramo no dispone de cerramiento ni vallado, existiendo múltiples pasos irregulares sobre la vía.",
+ "causa_directa": "Imprudencia de la víctima, que transitaba por lugar no autorizado junto con otras personas y se introdujo en la vía cuando el tren estaba llegando a su altura, resultando inevitable el arrollamiento pese a que el maquinista actuó sobre el freno de emergencia y accionó el silbato.",
+ "causas_sistemicas": "Falta de vallado o cerramiento en el tramo urbano de la línea, lo que permite el acceso libre a las vías y la existencia de pasos irregulares. Considerado como causa coadyuvante por Adif y Renfe.",
+ "recomendaciones": [
+  "Proceder al vallado de la línea en sus tramos urbanos o periurbanos (destinatario: Administrador de Infraestructuras Ferroviarias - Adif).",
+  "Analizar la permeabilidad de la trama urbana en relación con el ferrocarril y adoptar medidas para mejorarla si fuera deficiente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-05-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

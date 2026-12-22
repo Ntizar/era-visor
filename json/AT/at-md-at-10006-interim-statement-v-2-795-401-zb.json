@@ -1,0 +1,42 @@
+{
+ "id": "at-md-at-10006-interim-statement-v-2-795-401-zb",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2020/AT-10006 - Interim statement v_2 795.401_ZB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-0.868.187",
+ "titulo": "Colisión del tren 2371 con un grupo de vagones desprendidos cerca de la parada de Kottingbrunn",
+ "fecha_suceso": "2020-12-05",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kottingbrunn",
+  "provincia": null,
+  "pk": "32,300",
+  "linea": "Breclav–Wiener Neustadt (Línea 10501)",
+  "texto": "Pk 32,300, cerca de la parada de Kottingbrunn, vía m22"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 5 de diciembre de 2020 a las 22:57 h, un grupo de vagones desprendido de la estación de Leobersdorf colisionó con el tren de pasajeros 2371, que se encontraba detenido y con freno aplicado en la vía m22 cerca de la parada de Kottingbrunn. El tren 2371 procedía de Breclav en dirección a Wiener Neustadt. Los daños materiales se cifraron en 95.000 € para reparaciones y limpieza; la infraestructura quedó intacta y no hubo heridos.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-12-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9500962,
+ "lng": 16.2270557,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kottingbrunn",
+ "estacion": "Kottingbrunn"
+}

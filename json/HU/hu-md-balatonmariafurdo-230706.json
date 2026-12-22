@@ -1,0 +1,48 @@
+{
+ "id": "hu-md-balatonmariafurdo-230706",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/balatonmariafurdo-230706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0040-5",
+ "titulo": "Descarrilamiento por superación de señal de detención en la estación de Balatonmáriafürdő (línea 30, Hungría)",
+ "fecha_suceso": "2006-07-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Balatonmáriafürdő",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal n.º 30 Budapest – Estación del Sur – Gyékényes",
+  "texto": "Estación de Balatonmáriafürdő, punto de cruce n.º 3"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Zrt."
+ ],
+ "resumen": "El 23 de julio de 2006, el tren de viajeros n.º 5209-2 partió de la estación de Balatonmáriafürdő a pesar de que la señal de salida V2 mostraba indicación de detención. El dispositivo automático de protección (EÉVB) activó el frenado de emergencia, pero el tren ya había entrado en la vía lateral y descarriló en el punto de cruce n.º 3, deteniéndose en el punto de cruce n.º 1. El tren n.º 5608-1 que entraba por otra vía se detuvo a unos 50 metros gracias al frenado rápido aplicado por su maquinista. No hubo lesiones personales ni daños en el material rodante; los daños en infraestructura ascendieron a 24.000 Ft.",
+ "causa_directa": "El revisor jefe del tren n.º 5209-2 despachó la salida del tren ignorando la señal «¡Deténgase!» de la señal de salida V2, sin verificar la indicación del semáforo. La causa se atribuye a factores humanos, favorecidos por la falta de formación adecuada en las instrucciones KÖFI y por la disminución de la atención del maquinista.",
+ "causas_sistemicas": "Falta de Instrucciones de Ejecución disponibles para el personal destinado al tramo KÖFI de la línea 30, formación incompleta del personal de tráfico, ausencia de radio apta para comunicación KÖFI en las locomotoras, destinación fragmentada de tripulaciones por diferentes jefaturas de servicio impidiendo trabajo conjunto eficaz, tiempo insuficiente para cambio de turno del maquinista debido a la rigidez del horario y retrasos, fatiga acumulada (6.º turno en 8 días con alta/baja nocturna), y temperatura extrema en cabina (38-40 °C) por falta de climatización adecuada.",
+ "recomendaciones": [
+  "BA2006-0040-5-01: A MÁV Zrt., adaptar el sistema de radio de locomotoras para garantizar una comunicación segura y fiable.",
+  "BA2006-0040-5-02: A la NKH, revisar si todos los empleados que participan en la explotación del tráfico en la línea 30 disponen de la certificación requerida por la Orden de Ejecución vigente.",
+  "BA2006-0040-5-03: A la NKH, examinar la posibilidad de que el empleado de tráfico presente en estaciones KÖFI participe en el despacho de trenes de manera similar al empleado de tráfico externo, contribuyendo a una salida segura.",
+  "BA2006-0040-5-04: A MÁV Zrt., durante la modernización de las locomotoras, resolver de modo que la temperatura exterior influya lo menos posible en el trabajo del maquinista."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7042141,
+ "lng": 17.3755539,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balatonmáriafürdő",
+ "estacion": "Balatonmáriafürdő"
+}

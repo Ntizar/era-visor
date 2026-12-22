@@ -1,0 +1,46 @@
+{
+ "id": "uk-535",
+ "pais": "GB",
+ "erail_id": "UK-535",
+ "md_es": "md-es/UK/2008/090917_R252009_St_29062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "25/2009",
+ "titulo": "Descarrilamiento de un tranvía Metrolink en St Peter's Square, Manchester",
+ "fecha_suceso": "2008-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "St Peter's Square",
+  "provincia": "Manchester",
+  "pk": null,
+  "linea": "Mosley Street hacia Piccadilly Gardens",
+  "texto": "Curva en reverse heading en Mosley Street, centro de la ciudad de Manchester, dirección a Piccadilly Gardens. Límite de velocidad 12 mph (20 km/h)."
+ },
+ "entidades": [
+  "Greater Manchester Passenger Transport Executive (GMPTE)",
+  "Stagecoach Metrolink (SML)",
+  "Office of Rail Regulation (ORR)"
+ ],
+ "resumen": "Un tranvía de Manchester Metrolink descarriló en St Peter's Square, Manchester, el 29 de junio de 2008 a las 23:10 horas. El bogie central de la unidad trasera (tranvía 1016) descarriló hacia el lado izquierdo justo después de abandonar la parada. El tranvía recorrió 90 metros, golpeó el bordillo y se detuvo parcialmente montado sobre la acera. Varios pasajeros sufrieron lesiones leves y se produjeron daños en mobiliario urbano, señalización y postes de catenaria.",
+ "causa_directa": "La falla del guardarraíl derecho permitió que la pestaña de la rueda delantera derecha trepara sobre la cara del guardarraíl roto. El guardarraíl falló debido al desgaste lateral en el riel izquierdo, que provocó que la parte posterior de las pestañas de las ruedas derechas entraran en contacto con el guardarraíl y lo desgastaran hasta que ya no podía soportar la fuerza ejercida sobre él. La vía estaba fuera de los límites de mantenimiento.",
+ "causas_sistemicas": "Ausencia de proceso, criterios y justificación asociados a las medidas provisionales adoptadas para abordar el mal estado de la vía del centro de la ciudad; no ejecución de las renovaciones del centro de la ciudad y mantenimiento insuficiente durante el periodo intermedio; tráfico permitido con la vía por encima de los límites de mantenimiento aceptables. Factores contribuyentes: omisión de los límites de mantenimiento de la vía del centro de la ciudad en el contrato entre GMPTE y SML, y la estructura organizativa y recursos de SML. Factores subyacentes: acuerdos contractuales anteriores entre GMPTE y Serco, el contrato GMPTE-SML, la estructura organizativa y recursos de GMPTE Metrolink, y los acuerdos de salud y seguridad de ambas entidades.",
+ "recomendaciones": [
+  "GMPTE debe trabajar con SML para establecer procesos que identifiquen, gestionen y rectifiquen cualquier tramo de vía operativa que deje de cumplir los estándares acordados, con planes con plazos definidos y medidas de mitigación adecuadas.",
+  "GMPTE debe revisar su estructura organizativa, políticas y procedimientos de Metrolink para confirmar que son suficientes para el ejercicio de sus responsabilidades bajo la Health and Safety at Work Act, incluyendo un responsable de seguridad identificado y recursos competentes suficientes.",
+  "SML debe revisar sus disposiciones para la gestión de la seguridad cuando los activos estén fuera de las tolerancias normales de mantenimiento, demostrando que las medidas intermedias son prácticas y lograrán la mitigación del riesgo requerida.",
+  "SML debe llevar a cabo una revisión para comprobar si su SMS es adecuado y suficiente para gestionar los riesgos de sus operaciones y realizar los cambios necesarios.",
+  "La ORR debe revisar sus procesos para cerciorarse de que existe orientación suficiente sobre las circunstancias en las que sus inspectores deben verificar la implementación y el cumplimiento de las presentaciones de los titulares de obligaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-06-29",
+ "titulo_erail": "Train derailment, 29/06/2008, St Peters Square, Manchester (United Kingdom)",
+ "ubicacion_erail": "St Peters Square, Manchester",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

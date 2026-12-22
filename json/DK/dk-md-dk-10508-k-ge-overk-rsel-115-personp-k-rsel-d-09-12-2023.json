@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10508-k-ge-overk-rsel-115-personp-k-rsel-d-09-12-2023",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/dk-10508 - køge overkørsel 115 personpåkørsel d. 09-12-2023.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-609",
+ "titulo": "Atropello mortal de persona en el paso a nivel 115 de la estación de Køge, Dinamarca, el 09-12-2023",
+ "fecha_suceso": "2023-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Køge",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 4 de Banedanmark",
+  "texto": "Paso a nivel 115, inmediatamente al sur de la estación de Køge"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren regional 2472 con destino a Copenhague H. desde Næstved atropelló mortalmente a una persona en el paso a nivel 115 de la estación de Køge. El paso a nivel estaba protegido automáticamente con barreras enteras y el maquinista advirtió la presencia de la persona justo antes del paso a nivel, frenando de inmediato y haciendo sonar el silbato, pero la persona no reaccionó. La instalación del paso a nivel fue revisada tras el accidente sin hallazgos relevantes. La persona fallecida se encontraba bajo los efectos del alcohol y probablemente llevaba auriculares.",
+ "causa_directa": "Una persona cruzó las vías ferroviarias por un paso a nivel con barreras bajadas y señales destellando en rojo, bajo los efectos del alcohol y posiblemente con auriculares, sin reaccionar al aviso del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión concluyó que investigaciones adicionales no conducirían a recomendaciones de seguridad preventivas ni revelaría circunstancias de relevancia significativa para la seguridad ferroviaria, optando por no realizar investigaciones adicionales conforme al artículo 83 de la ley ferroviaria.",
+ "fecha": "2023-12-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4579813,
+ "lng": 12.186418,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Køge",
+ "estacion": "Køge"
+}

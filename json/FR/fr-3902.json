@@ -1,0 +1,37 @@
+{
+ "id": "fr-3902",
+ "pais": "FR",
+ "erail_id": "FR-3902",
+ "md_es": "md-es/FR/2014/FR 17.07.2014 Rapport_Denguin_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión por alcance de dos trenes de viajeros en la estación de Denguin (línea de Burdeos a Bayona)",
+ "fecha_suceso": "2014-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Denguin",
+  "provincia": "Pirineos Atlánticos (64)",
+  "pk": "100,500",
+  "linea": "Burdeos–Bayona",
+  "texto": "Vía 1 de la estación de Denguin, pk 100,500 de la línea de Burdeos a Bayona"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 17 de julio de 2014 a las 18:05, un tren de viajeros Z 2N 9001 (servicio 56400, Bayona–Burdeos-Saint-Jean) circulando en sentido ascendente colisionó por alcance con un tren Z 2N 9002 (servicio 56401, Burdeos-Saint-Jean–Bayona) circulando en sentido descendente, en la vía 1 de la estación de Denguin. El accidente causó la muerte de un viajero y heridas a otros 30 viajeros, tres de ellos graves. Los trenes implicados eran composiciones de la serie Z 2N formadas por dos automotores eléctricos de dos pisos, en el marco de la circulación regional bajo contrato de programa entre el Estado y la SNCF.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "Gran parte del contenido del informe está ilegible o corrupto en el texto proporcionado, lo que impide extraer causas directas, factores sistémicos ni recomendaciones con detalle.",
+ "fecha": "2014-07-17",
+ "titulo_erail": "Trains collision, 17-07-14, Denguin (France)",
+ "ubicacion_erail": "Denguin",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

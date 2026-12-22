@@ -1,0 +1,48 @@
+{
+ "id": "es-md-191217-280717-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2017/191217-280717-if-sn_ciaf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0035/2017",
+ "titulo": "Colisión del tren 25502 de Rodalies contra topera en la estación de França (Barcelona)",
+ "fecha_suceso": "2017-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "França",
+  "provincia": "Barcelona",
+  "pk": null,
+  "linea": "R2 Sud: Sant Vicenç de Calders - Estació de França",
+  "texto": "Vía 11, final de la estación de França (Barcelona), colisión contra topera"
+ },
+ "entidades": [
+  "Renfe",
+  "Adif",
+  "Rodalies de Catalunya"
+ ],
+ "resumen": "El 28 de julio de 2017 a las 7:24, el tren 25502 de Rodalies de Catalunya (línea R2 Sud) colisionó contra la topera del final de la vía 11 de la estación de França (Barcelona). El tren, formado por dos unidades serie 465 'Civia' de Renfe, había partido de Sant Vicenç de Calders como servicio mínimo durante una huelga. La cabeza del tren quedó empotrada en la topera y el segundo bogie descarriló tras el impacto. Como consecuencia resultaron heridos el maquinista (de gravedad) y 59 viajeros (10 de ellos de gravedad).",
+ "causa_directa": "La causa directa fue la falta de aplicación del freno por parte del maquinista durante el movimiento de estacionamiento en la vía 11, presuntamente debido a que perdió la plena consciencia tras el arranque en la señal E4, posiblemente por un estado de somnolencia derivado de la falta de descanso la noche anterior.",
+ "causas_sistemicas": "Falta de descanso insuficiente del maquinista la noche anterior; deficiencias en la trazabilidad del proceso de asignación de maquinistas en situaciones de huelga; inadecuada percepción del riesgo por parte del maquinista al conducir sin descanso suficiente; el dispositivo de vigilancia (HM) no está diseñado para detectar estados de semiinconsciencia; topera con mecanismo hidráulico original no operativo ni adaptada al enganche del tren.",
+ "recomendaciones": [
+  "Insistir en la correcta aplicación de la normativa sobre velocidad prefijada mediante formación y reciclaje del personal de conducción (Destinatario: AESF; Implementador: RENFE Viajeros y resto de empresas ferroviarias)",
+  "Estudiar la viabilidad de limitaciones técnicas que imposibiliten el uso de velocidad prefijada a velocidades bajas (Destinatario: AESF; Implementador: RENFE Viajeros)",
+  "Formar y concienciar al personal de conducción sobre importancia del descanso, hábitos saludables y adecuada percepción del riesgo (Destinatario: AESF; Implementador: RENFE Viajeros)",
+  "Incluir en pruebas médicas periódicas tests o cuestionarios para detectar posibles trastornos de sueño en personal de conducción (Destinatario e Implementador: AESF)",
+  "Promover un análisis sobre dispositivos complementarios al HM que detecten situaciones de semiinconsciencia (Destinatario e Implementador: AESF)",
+  "Asegurar el correcto diseño, mantenimiento y funcionamiento de las toperas hidráulicas, especialmente en vías de gran tráfico de trenes de viajeros (Destinatario: AESF; Implementador: ADIF)",
+  "Instar al cumplimiento de recomendaciones del suceso 10/12 sobre toperas y estudiar distancias de deslizamiento entre punto de parada y toperas (Destinatario: AESF; Implementador: ADIF)",
+  "Mejorar los procedimientos para asegurar el correcto registro y trazabilidad del proceso de asignación de turnos de conducción en situaciones de huelga u otras anomalías del servicio (Destinatario: AESF; Implementador: RENFE Viajeros)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10449-interim-statement-2023-457-forel-big-redeg-relse-od",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10449 - Interim Statement -2023-457 Foreløbig redegørelse Odense - Nyborg hjulbrud (d. 09-09-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-457",
+ "titulo": "Rotura de rueda en un tren InterCity entre Odense y Nyborg el 09-09-2023",
+ "fecha_suceso": "2023-09-09",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nyborg",
+  "provincia": null,
+  "pk": null,
+  "linea": "Odense–Nyborg",
+  "texto": "Vía derecha entre Odense y Nyborg, sentido Copenhague"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El tren InterCity 70408 con destino a Copenhague experimentó fuertes sacudidas durante la frenada hacia Nyborg tras una alarma de humo en un vagón cerrado. En la inspección posterior se detectó una rueda rota en el eje 4 del lado derecho del MF 5046, que había perdido aproximadamente el 23% de su superficie de rodadura. El tren circuló al menos 15 km con la rueda averiada sin descarrilar. Nadie resultó herido y los daños se limitaron a la rueda, el bogie y la carrocería.",
+ "causa_directa": "La rotura de la rueda se produjo como consecuencia de una fatiga subsuperficial originada en el talón de la rueda alrededor de una inclusión situada a unos 15 mm bajo la superficie de rodadura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe provisional. La investigación relativa al mantenimiento de las ruedas y al proceso de certificación ECM no había concluido en el momento de la publicación.",
+ "fecha": "2023-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.3138856,
+ "lng": 10.8035012,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyborg",
+ "estacion": "Nyborg"
+}

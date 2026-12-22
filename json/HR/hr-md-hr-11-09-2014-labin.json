@@ -1,0 +1,40 @@
+{
+ "id": "hr-md-hr-11-09-2014-labin",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 11.09.2014 Labin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-58",
+ "titulo": "Descarrilamiento del tren 523 por derrumbe de rocas entre Labin Dalmatinski y Kaštel Stari, Croacia",
+ "fecha_suceso": "2014-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "301+294",
+  "linea": "M604 Oštarije – Split Predgrađe",
+  "texto": "Entre las estaciones Labin Dalmatinski y Kaštel Stari, pk 301+294, tramo M604"
+ },
+ "entidades": [
+  "HŽ Infraestructura",
+  "Hrvatske željeznice"
+ ],
+ "resumen": "El 11 de septiembre de 2014 a las 18:46 h, durante la circulación del tren rápido de pasajeros número 523 en la línea Zagreb Glavni kolodvor – Split, la locomotora descarriló al colisionar con un derrumbe de rocas y tierra en el pk 301+294, entre las estaciones Labin Dalmatinski y Kaštel Stari. El accidente causó daños materiales en la locomotora y en la vía, así como graves retrasos en el tráfico ferroviario. El maquinista y el ayudante sufrieron lesiones leves; ningún pasajero resultó herido.",
+ "causa_directa": "Colisión del tren con un derrumbe de rocas y tierra en el punto kilométrico 301+294.",
+ "causas_sistemicas": "El gestor de la infraestructura había reparado el talud tras un derrumbe previo, pero la reparación fue insuficiente debido a la inexistencia de una metodología desarrollada para la evaluación de taludes que determinara el orden temporal y la calidad de las reparaciones antes de que se produjeran desprendimientos. Además, un largo período lluvioso con abundantes precipitaciones contribuyó al derrumbe.",
+ "recomendaciones": [
+  "RS 7/15: El gestor de la infraestructura debería elaborar un sistema de valoración de los taludes del que se deduzca un orden objetivo de reparación de los distintos taludes, basado en el peligro que representan para la circulación del tráfico ferroviario. Destinatario: Agencia de Seguridad del Tráfico Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "ie-md-report-xn125-cappadine-310708",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2008/Report XN125 Cappadine-310708.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08073101",
+ "titulo": "Colisión entre un tren y un vehículo en el paso a nivel XN125, Cappadine, línea Ballybrophy-Killonan",
+ "fecha_suceso": "2008-07-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Tipperary",
+  "pk": null,
+  "linea": "Ballybrophy-Killonan",
+  "texto": "Paso a nivel XN125, townland de Cappadine, al noreste de Birdhill, a 39¼ millas de Ballybrophy"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "El 31 de julio de 2008, un tren de unidades múltiples diésel (DMU) del servicio Iarnród Éireann de las 16:45 desde Limerick a Ballybrophy colisionó con un coche Toyota Corolla detenido en el paso a nivel XN125, Cappadine. El conductor del coche se había detenido invadiendo el gálibo de la vía férrea, probablemente debido a la falta de señalización que indicara una posición segura de parada. El maquinista avistó el vehículo, accionó el freno de emergencia y activó la bocina, pero el tren golpeó el coche y recorrió unos 130 metros más antes de detenerse. No hubo heridos.",
+ "causa_directa": "El vehículo de carretera se detuvo en una posición que invadía el gálibo de la vía férrea.",
+ "causas_sistemicas": "Falta de señalización clara de una posición de parada segura libre de la vía para los usuarios de la carretera; ineficacia de los paneles de aviso acústico como mitigación de la distancia de visibilidad inadecuada; mal estado de la superficie del paso a nivel; ángulo y cambio de orientación de la carretera en el cruce; crecimiento excesivo de vegetación que reducía la visibilidad.",
+ "recomendaciones": [
+  "Iarnród Éireann debe evaluar los riesgos relacionados con el comportamiento de los usuarios de la carretera al identificar una posición de parada segura en los pasos a nivel gestionados por el usuario (User Worked LCs) e introducir medidas que permitan el uso seguro de este tipo de paso a nivel.",
+  "Iarnród Éireann debe realizar evaluaciones de riesgos en los pasos a nivel que no cumplan con las distancias de visibilidad especificadas en la directriz de la RSC e implementar medidas apropiadas para cumplir dicha directriz como mínimo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

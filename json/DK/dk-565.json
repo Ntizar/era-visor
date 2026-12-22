@@ -1,0 +1,46 @@
+{
+ "id": "dk-565",
+ "pais": "DK",
+ "erail_id": "DK-565",
+ "md_es": "md-es/DK/2007/DK 04.11.2007_Rg-afspor.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "610-000042",
+ "titulo": "Descarrilamiento del tren de pasajeros 1260 durante la salida de Ringsted, Dinamarca, el 04.11.2007",
+ "fecha_suceso": "2007-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ringsted",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ringsted–Copenhague",
+  "texto": "Desvío 05 entre las vías 2 y 4, en sentido de la marcha hacia Copenhague, vía 4, estación de Ringsted"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Trafikstyrelsen"
+ ],
+ "resumen": "El domingo 04.11.2007 a las 22:39 h, el coche motor Adns-e 518 del tren 1260 descarriló con los cuatro ejes durante la salida de Ringsted por el desvío 05, tras haberse detenido previamente por una avería de puerta. El jefe del centro de control (FC) puso las señales en «parada» para liberar la ruta y permitir la salida del tren 164 desde la vía 2. Tras la liberación de emergencia, las señales PU E2 y U volvieron a mostrar «paso libre», lo que junto con la información ATC sin cambios indujo al maquinista y al instructor a creer erróneamente que había señalización de salida válida para el tren 1260. El tren arrancó sin contactar con el director del FC y descarriló en el desvío cuyas agujas estaban fijadas para la vía 2. No hubo heridos.",
+ "causa_directa": "El arranque del tren 1260 sin el contacto acordado con el director del FC, basado en la aparente coincidencia entre la indicación de señales (PU E2 y U mostrando «paso libre») y la señal de cabina de mando (información ATC inalterada), lo que hizo presuponer erróneamente que había señalización de salida válida para el tren.",
+ "causas_sistemicas": "Deficiencia en la interacción entre el aparato de enclavamiento y el sistema ATC: un tren podía detenerse con la cabina de mando inmediatamente después de una señal sin que el aislamiento de vía posterior fuera ocupado; la señal siguiente era común para varias vías; la información ATC recibida no fue reiniciada tras la detención; y la estructura del sistema ATC puntual no permitía detectar adecuadamente estas situaciones de peligro.",
+ "recomendaciones": [
+  "Que Trafikstyrelsen promueva que Banedanmark analice más a fondo la interacción entre el aparato de enclavamiento y el ATC, identifique lugares donde podrían surgir situaciones de peligro equivalentes y evalúe qué medidas técnicas pueden adoptarse para hacer frente a los riesgos descubiertos.",
+  "Que Trafikstyrelsen promueva que Banedanmark, hasta que el análisis y las medidas derivadas se hayan llevado a cabo, modifique temporalmente la instrucción permanente de modo que la circulación basándose únicamente en la señal de cabina de mando no esté permitida en este tipo de situaciones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-11-04",
+ "titulo_erail": "Train derailment, 11/4/2007, Switch 05 in eastern end of Ringsted station, Zealand (Denmark)",
+ "ubicacion_erail": "Switch 05 in eastern end of Ringsted station, Zealand",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4378585,
+ "lng": 11.7861218,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ringsted",
+ "estacion": "Ringsted"
+}

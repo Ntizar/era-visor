@@ -1,0 +1,50 @@
+{
+ "id": "it-md-report-240911",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/Report-240911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "D.D. 44/DGIF del 26 de septiembre de 2011",
+ "titulo": "Rotura del tren Venice Simplon Orient Express 13468 entre Dolcè y Peri, tramo Verona–Trento, línea Verona–Brennero",
+ "fecha_suceso": "2011-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Peri",
+  "provincia": null,
+  "pk": "33+903",
+  "linea": "Verona – Brennero",
+  "texto": "Entre el Puesto de Comunicación de Dolcè y la estación de Peri, en el tramo Verona–Trento de la línea Verona–Brennero"
+ },
+ "entidades": [
+  "Venice Simplon Orient Express (VSOE)",
+  "Trenitalia",
+  "RFI",
+  "ANSF"
+ ],
+ "resumen": "El 24 de septiembre de 2011, el tren expreso 13468 Venice Simplon Orient Express, compuesto por 17 vagones remolcado por dos locomotoras E405 de Trenitalia, sufrió la rotura del enganche de tracción del penúltimo (16º) vagón durante una frenada provocada por la intervención del SCMT, en el PK 33+903 entre Dolcè y Peri. Las dos secciones del tren se detuvieron a unos 40 m una de la otra tras la frenada de emergencia. No hubo daños a personas ni a la infraestructura, solo daños menores al material rodante.",
+ "causa_directa": "La rotura del eje de tracción del decimosexto vagón como efecto de la propagación de una fisura preexistente que redujo la sección resistente útil hasta alcanzar el punto de rotura, bajo la acción de fuerzas longitudinales que, en ausencia de dicha fisura, no habrían causado ningún problema.",
+ "causas_sistemicas": "Causa indirecta: deterioro de las características del material del eje (aumento de dureza y fragilidad), muy probablemente provocado por un traumatismo en proximidad de la variación de sección en la base de la cabeza del enganche. Causa remota: martilleo continuo del eje sobre la aguja en la cabeza del larguero del bastidor del vagón. No se identificaron violaciones de normas específicas ni deficiencias en los procedimientos de mantenimiento.",
+ "recomendaciones": [
+  "Recomendación 1: Adopción de procedimientos a nivel europeo que favorezcan el empleo de componentes homogéneos en los órganos de seguridad para trenes en composición fija o grupos homogéneos, mediante adecuaciones del SGS de las Empresas Ferroviarias.",
+  "Recomendación 2: Realizar una investigación generalizada sobre la eventual existencia de disimilitud localizada de dureza en las barras de tracción de los enganches en circulación, y evaluar el posible riesgo de rotura por aumento de fragilidad.",
+  "Recomendación 3: Adoptar procedimientos para identificar los componentes clasificados como órganos de seguridad e instituir una ficha técnica con trazabilidad completa del mantenimiento de cada pieza.",
+  "Recomendación 4: Verificar mediante controles específicos en las Empresas Ferroviarias si existen otros vehículos circulando con sistemas de cierre de puertas no conformes respecto a la apertura desde el exterior."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.6583171,
+ "lng": 10.9002927,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Peri",
+ "estacion": "Peri"
+}

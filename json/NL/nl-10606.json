@@ -1,0 +1,39 @@
+{
+ "id": "nl-10606",
+ "pais": "NL",
+ "erail_id": "NL-10606",
+ "md_es": "md-es/NL/2024/nl-10606 - intergo rapport 'overweg hooge zwaluwe - expert beoordeling human factors'.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello en paso a nivel Zanddijk de Hooge Zwaluwe entre tren de mercancías y camión",
+ "fecha_suceso": "2024-08-28",
+ "tipo_informe": "relacion",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea férrea de mercancías de vía única entre Lage Zwaluwe y Oosterhout-Weststad",
+  "texto": "Paso a nivel Zanddijk (De Zanddijk), municipio de Made, sin protección activa, zona rural"
+ },
+ "entidades": [
+  "DB Cargo",
+  "Intergo B.V.",
+  "Consejo de Investigación de Seguridad (Onderzoeksraad voor Veiligheid)"
+ ],
+ "resumen": "El 28 de agosto de 2024 se produjo un atropello en el paso a nivel Zanddijk de Hooge Zwaluwe entre un tren de mercancías de DB Cargo y un camión. El maquinista del tren falleció y otro miembro del personal a bordo resultó herido; el conductor del camión salió ileso. El suceso ocurrió en un paso a nivel sin protección activa en una línea de mercancías de vía única con muy baja frecuencia de tráfico (2 trenes ida y vuelta por semana). El informe de Intergo analiza desde la perspectiva de los factores humanos la percepción de señales y la carga de trabajo del usuario de la vía que cruzaba el paso a nivel.",
+ "causa_directa": "La combinación de múltiples factores de percepción humana impidió que el conductor del camión percibiera el tren que se aproximaba: la baja frecuencia de trenes generó una expectativa errónea de ausencia de tráfico ferroviario, la vegetación obstruía la visibilidad hacia la derecha, los vagones color marrón óxido pasaban desapercibidos contra el fondo de setos, y la estrechez de la calzada junto a un vehículo en sentido contrario distrajo al conductor de la búsqueda de un tren.",
+ "causas_sistemicas": "El paso a nivel carece de protección activa (sin barreras ni señales acústicas/visuales activas). La baja frecuencia de trenes (2 por semana) genera una expectativa de línea abandonada que reduce la alerta del usuario. La configuración del lugar (estrechamiento de calzada, curva posterior con vegetación, señalización con una sola cruz de San Andrés) incrementa la carga de trabajo y la dificultad de percepción de señales. Fenómenos como la ceguera al cambio, la ceguera inatencional y la hipnosis de autopista pueden haber contribuido a la no detección del tren.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Informe de apoyo experto solicitado por el Consejo de Investigación de Seguridad (OVV) de los Países Bajos. No es un informe oficial de accidente sino un análisis de factores humanos centrado en la perspectiva del usuario de la vía (conductor del camión).",
+ "fecha": "2024-08-28",
+ "titulo_erail": "Level crossing accident, 28/8/2024, Hooge Zwaluwe",
+ "ubicacion_erail": "Hooge Zwaluwe",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/nl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "be-md-be-15-09-2010-arlon-nl",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2010/BE 15 09 2010 Arlon_NL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión lateral entre dos trenes de viajeros en la estación de Arlon (Bélgica) el 15 de septiembre de 2010",
+ "fecha_suceso": "2010-09-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aarlen",
+  "provincia": null,
+  "pk": "198208",
+  "linea": "Línea 162 (Luxemburg–Aarlen)",
+  "texto": "Estación de Aarlen, salidas de vías III y IV hacia Luxemburg reguladas por señales de parada simplificadas ey.III y ey.IV asociadas a la señal grande EY.96 en el pórtico"
+ },
+ "entidades": [
+  "NMBS",
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 15 de septiembre de 2010 se produjo una colisión lateral entre un tren de viajeros que entraba en la estación de Aarlen (E5888) y otro tren (E5937) que salía de la estación tras un cambio de extremo. El tren saliente partió sin autorización debido a una representación mental errónea del maquinista, influida por la visibilidad deficiente del semáforo simplificado ey.III y la luz del sol sobre las lámparas del AVG. El tren que salía recorrió 146 m antes de aplicar el freno de emergencia y terminó en el perfil libre de la vía adyacente, donde fue impactado lateralmente por el tren entrante a unos 36 km/h. No hubo víctimas mortales ni graves, pero 63 personas fueron atendidas en el puesto médico y 22 viajeros más el maquinista sufrieron contusiones. El tráfico ferroviario en la estación se interrumpió hasta el 16 de septiembre a las 16:39 h.",
+ "causa_directa": "Salida no autorizada del tren de viajeros debida a una representación mental errónea del maquinista, quien confundió la lámpara «puertas cerradas» encendida con la señalización de salida, posiblemente reforzada por la influencia del sol sobre las lámparas del anillo luminoso del AVG y la invisibilidad del semáforo simplificado ey.III desde el puesto de conducción.",
+ "causas_sistemicas": "El tiempo previsto para el cambio de extremo (6 min) era insuficiente cuando el tren llegaba con retraso; el semáforo simplificado ey.III estaba dañado (doblegado hacia atrás) y no se comunicó la colisión con el semáforo a los servicios técnicos; la visibilidad del semáforo EY.96 estaba alterada por cables aéreos; la configuración de señales (falta de espacio que impidió instalar señales grandes en cada vía) dificultaba la percepción correcta por parte del maquinista.",
+ "recomendaciones": [
+  "Infrabel: Reemplazar los semáforos simplificados ey.III y ey.IV por semáforos grandes equipados con sistema TBL1+ durante la transición al bloque 74 de Libramont (01.04.2013).",
+  "Infrabel: Elevar el semáforo ey.III hasta el límite del perfil libre y revisar el perfil de la vía para garantizar visibilidad óptima.",
+  "Infrabel: Reemplazar semáforos existentes por otros equipados con luces LED para mejorar la percepción por parte de los maquinistas.",
+  "SNCB: Ampliar en un minuto el tiempo para el cambio de dirección en la estación de Arlon.",
+  "SNCB: Recordar a los maquinistas que solo deben iniciar la marcha una vez completadas todas las operaciones de cambio de dirección.",
+  "SNCB: Proporcional recordatorios periódicos a los maquinistas sobre el riesgo de sobrepasar señales en estaciones de salida.",
+  "SNCB: Intensificar y controlar la supervisión de los maquinistas por parte del personal de vigilancia y de la línea jerárquica.",
+  "SNCB: Analizar cada caso de sobrepasamiento de señales para determinar causas y tomar medidas correctoras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

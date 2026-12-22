@@ -1,0 +1,47 @@
+{
+ "id": "cz-5671",
+ "pais": "CZ",
+ "erail_id": "CZ-5671",
+ "md_es": "md-es/CZ/2018/CZ 22.05.2018 20181221_DI_Kralupy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1822/2018/DI",
+ "titulo": "Colisión del tren regional Os 20323 con una motocicleta en el paso a nivel P2104 entre Velvary y Kralupy nad Vltavou předměstí",
+ "fecha_suceso": "2018-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou předměstí",
+  "provincia": null,
+  "pk": "4,217",
+  "linea": "Kralupy nad Vltavou předměstí – Velvary",
+  "texto": "Paso a nivel P2104 en la vía férrea de categoría regional entre el puesto de mando de tráfico D3 Velvary y la estación de Kralupy nad Vltavou předměstí, pk 4,217"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 22 de mayo de 2018 a las 17:56 h, el tren regional de pasajeros Os 20323 colisionó con una motocicleta en el paso a nivel P2104, situado entre el puesto de mando de tráfico D3 Velvary y la estación de Kralupy nad Vltavou předměstí. El conductor de la motocicleta entró indebidamente en el paso a nivel cuando el tren ya se encontraba en su espacio y se estaba emitiendo la advertencia lumínica y acústica del dispositivo de seguridad. La parte delantera del tren se detuvo a 61 m del paso a nivel, siendo técnicamente imposible frenar a tiempo. El conductor de la motocicleta falleció. El daño total ascendió a 648 208 Kč.",
+ "causa_directa": "Entrada no autorizada de la motocicleta en el paso a nivel P2104 en el momento en que en su espacio se encontraba el tren Os 20323 y se estaba emitiendo la advertencia lumínica y acústica por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia lumínica y acústica del dispositivo de seguridad del paso a nivel por parte del conductor de la motocicleta; actuación del conductor de la motocicleta antes del paso a nivel sin la debida precaución. No se detectaron causas sistémicas adicionales.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar medida para garantizar la ejecución de todas las recomendaciones de seguridad previas sobre pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe equipamiento luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: dotar el paso a nivel P2104, actualmente protegido solo con señalización luminosa, de barreras, y complementar la señal A 32a «Cruz de advertencia para paso a nivel de vía única» en ambos sentidos con fondo reflectante amarillo.",
+  "Al Ayuntamiento de Kralupy nad Vltavou (autoridad administrativa de carreteras de 2.ª clase): dotar de fondo reflectante amarillo las señales de tráfico verticales A 31a, A 30, A 31b y A 31c situadas antes del paso a nivel P2104 en ambos sentidos."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-05-22",
+ "titulo_erail": "Level crossing accident, 22-05-18, open line between Kralupy nad Vltavou predmestí and Olovnice railway stops (Czech Republic)",
+ "ubicacion_erail": "open line between Kralupy nad Vltavou predmestí and Olovnice railway stops",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2318679,
+ "lng": 14.2836152,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kralupy nad Vltavou předměstí",
+ "estacion": "Kralupy nad Vltavou předměstí"
+}

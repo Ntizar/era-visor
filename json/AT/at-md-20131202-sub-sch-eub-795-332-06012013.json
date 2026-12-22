@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20131202-sub-sch-eub-795-332-06012013",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20131202_SUB_SCH_EUB_795.332_06012013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.332-IV/BAV/UUB/SCH/2013",
+ "titulo": "Incendio de un tren de mercancías por sobrecalentamiento de rodamiento en Austria, 6 de enero de 2013",
+ "fecha_suceso": "2013-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Götzendorf",
+  "provincia": null,
+  "pk": null,
+  "linea": "11801",
+  "texto": "Entre las estaciones Gramatneusiedl y Götzendorf, línea 11801"
+ },
+ "entidades": [
+  "IM (Infrastruktur Manager)",
+  "RU (Railway Undertaking)"
+ ],
+ "resumen": "El 6 de enero de 2013 se produjo el incendio de un tren de mercancías (circulación Z 2) debido al sobrecalentamiento del rodamiento de bolas oscilante interior de un juego de ruedas en el área del bogie delantero de un vagón cisterna tipo Zas. El suceso fue detectado por el maquinista de un tren que circulaba en sentido contrario. La cisterna transportaba 57,3 t de mercancía RID UN 1202 (diésel). Gracias a la inmediata puesta en marcha de medidas operativas se evitaron daños de magnitud indeterminada, incluida una posible rotura del eje y descarrilamiento.",
+ "causa_directa": "El incendio de la cisterna fue desencadenado por el sobrecalentamiento del rodamiento de bolas oscilante interior de un juego de ruedas del vagón Zas.",
+ "causas_sistemicas": "No pudieron determinarse con exactitud las causas del sobrecalentamiento. No pueden descartarse medidas de solape insuficientes de los anillos interiores y/o fatiga/deterioro del material del rodamiento de bolas oscilante. La distancia entre dos instalaciones consecutivas de detección de sobrecalentamiento (ZLCP/HOA) era de unos 38,1 km, lo que impidió la detección temprana del sobrecalentamiento.",
+ "recomendaciones": [
+  "A-2013/079 – Dirigida a NSA e IM: Comprobar si la ubicación actual de los ZLCP para la detección de sobrecalentamientos, especialmente en líneas controladas por una BFZ, es suficiente.",
+  "A-2013/080 – Dirigida a NSA, IM, RU, VK, ECM: Comprobar si mediante detección acústica en los ZLCP se pueden detectar de forma prematura daños en los rodamientos RS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0257099,
+ "lng": 16.5863078,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Götzendorf an der Leitha",
+ "estacion": "Götzendorf an der Leitha"
+}

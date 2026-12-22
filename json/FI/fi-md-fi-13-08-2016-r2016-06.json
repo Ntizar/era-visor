@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-fi-13-08-2016-r2016-06",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 13.08.2016 R2016-06.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-06",
+ "titulo": "Colisión de un tren de mercancías con vagones estacionados en la estación de mercancías de Oulu el 13.8.2016",
+ "fecha_suceso": "2016-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Oulu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de mercancías de Oulu, patio de clasificación"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Finrail Oy",
+  "VR Transpoint"
+ ],
+ "resumen": "El 13 de agosto de 2016, un tren de mercancías (T5316) colisionó con vagones estacionados en la estación de mercancías de Oulu. El maquinista, tras recibir un itinerario establecido por el regulador de tráfico, entró en una vía ocupada sin verificar adecuadamente la libertad del itinerario. La colisión provocó daños materiales en el material rodante y la infraestructura. La investigación analizó las causas del accidente, los factores humanos implicados y las deficiencias en la gestión de la seguridad.",
+ "causa_directa": "El maquinista no verificó adecuadamente el estado de libertad del itinerario antes de entrar en la vía, lo que permitió que el tren se dirigiera hacia una vía ocupada por vagones estacionados, produciendo la colisión.",
+ "causas_sistemicas": "Deficiencias en la gestión de la seguridad: evaluación de riesgos insuficiente, supervisión interna inadecuada, falta de aprendizaje organizativo, comunicación deficiente de información entre operadores, instrucciones contradictorias o desactualizadas sobre control de tráfico, ausencia de contrato entre Finrail Oy y VR Transpoint para el trabajo de conmutador, y falta de claridad en responsabilidades entre distintos operadores en el patio de maniobras de Oulu.",
+ "recomendaciones": [
+  "Limitar la circulación de trenes en vías que no estén bajo el control técnico del operador de tráfico, transformando el paso por el patio de mercancías de Oulu a trabajos de maniobra.",
+  "Renovar las instrucciones de control del tráfico para eliminar contradicciones y referencias obsoletas.",
+  "Establecer la obligación de observación del maquinista en el tráfico de trenes, complementando el uso del dispositivo JKV.",
+  "Si se desea seguir asegurando el itinerario del tren en Oulu, construir una ruta bajo control del regulador de tráfico (vías 121 y 123 hasta vía 208 de Nokela), con desvíos de accionamiento eléctrico e indicación de libertad de vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 65.0113317,
+ "lng": 25.4843355,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oulu",
+ "estacion": "Oulu"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "it-5551",
+ "pais": "IT",
+ "erail_id": "IT-5551",
+ "md_es": "md-es/IT/2017/IT-5551-RELAZIONE INDAGINE PM Santomarco 05.10.18.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren regional 3742 en túnel Santomarco, línea Paola–Castiglione Cosentino (Italia)",
+ "fecha_suceso": "2017-12-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cosenza",
+  "pk": "5+710",
+  "linea": "Paola – Castiglione Cosentino",
+  "texto": "Túnel Santomarco, tramo P.M. Santomarco – Bivio Pantani, vía izquierda sentido de marcha"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI SpA"
+ ],
+ "resumen": "El 6 de diciembre de 2017, el tren regional 3742, con unos 120 pasajeros a bordo, descarriló dentro del túnel Santomarco aproximadamente en el pk 5+710, mientras circulaba entre Cosenza y Paola. La causa directa fue la rotura de la vía en el lado izquierdo del sentido de marcha. Se detectó una deterioro progresivo de la vía que no fue identificado ni gestionado eficazmente por las inspecciones ordinarias. Las causas indirectas se atribuyen a la ineficacia de las inspecciones en línea y a la gestión errónea de una notificación de anomalía emitida por un tren anterior.",
+ "causa_directa": "Rotura de la vía en el lado izquierdo del sentido de marcha dentro del túnel Santomarco, causada por un deterioro progresivo no detectado a tiempo.",
+ "causas_sistemicas": "Ineficacia de las inspecciones en línea y de las acciones derivadas de las mismas, que no permitieron detectar el inicio y la evolución del deterioro de la vía ni programar a tiempo las intervenciones correctivas. Gestión errónea de una notificación de anomalía por parte de un tren anterior. Deficiencias en la formación y seguimiento del personal de inspección de línea y en los procedimientos de escalado de anomalías críticas.",
+ "recomendaciones": [
+  "A la ANSF: verificar que los gestores de infraestructura implementen formación, mantenimiento de competencias y verificación para el personal de inspección de línea, con atención especial a la detección de defectos en vía y a controles extraordinarios por ultrasonidos en túneles con infiltraciones de agua.",
+  "A la ANSF: verificar que las empresas ferroviarias formen al personal de conducción en el cumplimiento del Reglamento para la Circulación Ferroviaria (art. 13.2).",
+  "A la ANSF: gestionar para que RFI SpA actualice los documentos de verbalización de inspecciones de vía para incluir indicaciones sobre deficiencias previas y su estado de resolución, y desarrolle una herramienta informática para analizar la evolución del estado de la vía.",
+  "A la ANSF: gestionar para que RFI SpA actualice sus procedimientos de control de mantenimiento, previendo la participación de niveles técnicos superiores y de las estructuras centrales responsables de intervenciones extraordinarias.",
+  "A la ANSF: gestionar para que RFI SpA actualice el Reglamento para la Circulación de Trenes y la IPCL para hacerlas coherentes con el Reglamento ANSF sobre comunicación de anomalías detectadas durante la marcha al regulador de circulación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-12-06",
+ "titulo_erail": "Train derailment, 06-12-17, Tunnel \"Santomarco\" (Italy)",
+ "ubicacion_erail": "Tunnel \"Santomarco\"",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

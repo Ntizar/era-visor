@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2016-1027-5-zj-alairva-17-09-16-ferencv-ros",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-1027-5_zj_alairva_17-09-16 - Ferencváros.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-1027-5",
+ "titulo": "Desbordamiento de velocidad y descarrilamiento de locomotora SIEMENS Vectron X4 en Ferencváros – Soroksári út (Budapest)",
+ "fecha_suceso": "2016-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Soroksári út",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío ciego III de la estación Soroksári út, Budapest; la locomotora recorrió unos 4,5 km desde el desvío VI de la estación Ferencváros"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Logistik und Transport GmbH"
+ ],
+ "resumen": "Una locomotora SIEMENS Vectron tipo X4, correctamente puesta fuera de servicio por el maquinista en el desvío ciego VI de la estación Ferencváros (Budapest), se descontroló debido a una fuga de aire causada por suciedad en la válvula de control. La presión de los cilindros de freno descendió a cero mientras que el freno de energía de resorte almacenada permaneció liberado, dejando la locomotora sin frenar en una vía con pendiente del 7‰. La locomotora recorrió unos 4,5 km hasta la estación Soroksári út, donde descarriló con sus cuatro ejes al final del desvío ciego III, impactando contra un terraplén y derribando la señal de entrada C. No hubo lesiones personales, pero la locomotora sufrió daños significativos y un mástil de señal cayó.",
+ "causa_directa": "La válvula de mando de la locomotora presentaba suciedad (una viruta no magnética de 2-3 mm posiblemente introducida durante la fabricación), lo que permitía la purga total de la presión de mando previa de la función redundante a través de la válvula de doble retención. Como consecuencia, los cilindros de freno se liberaron mientras el freno de energía de resorte almacenada permanecía liberado, quedando la locomotora sin frenar y descontrolándose en la vía con pendiente del 7‰.",
+ "causas_sistemicas": "La viruta metálica en la válvula de mando no era detectable antes del suceso ni autorevelable. El indicador exterior del freno RET (señal verde) no informaba inequívocamente al maquinista sobre si el vehículo estaba correctamente inmovilizado tras la puesta fuera de servicio. Los calzos de freno normalizados no podían detener la locomotora Vectron X4 debido a que la tubería de areado situada delante de las ruedas (a 70 mm sobre el riel) derribaba los calzos antes de alcanzarlas. Los listados de estaciones con pendiente superior al 2,5‰ en los Libros Auxiliares de Horarios eran contradictorios para la estación Ferencváros.",
+ "recomendaciones": [
+  "SIEMENS AG.: sustitución de todas las válvulas de retención doble tipo DRV7D-TSO por válvulas tipo DRV7-T en todas las locomotoras fabricadas (realizada hasta septiembre de 2017).",
+  "Se alertó a todos los operadores europeos de locomotoras SIEMENS Vectron tipo X4 mediante alerta de seguridad emitida a través de la Agencia Ferroviaria Europea (ERA).",
+  "Prestar mayor énfasis al funcionamiento de la configuración del sistema de freno con lógica distinta de la existente (modos de tracción sin motor, funcionamiento retardado tras control del freno RET, etc.) para locomotoras equipadas con sistemas de freno similares."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-09-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

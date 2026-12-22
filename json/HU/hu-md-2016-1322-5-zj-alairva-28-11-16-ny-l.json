@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2016-1322-5-zj-alairva-28-11-16-ny-l",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-1322-5_zj_alairva_28-11-16, Nyúl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-1322-5",
+ "titulo": "Colisión entre tren de mercancías y camión en paso a nivel no protegido entre Győrszabadhegy y Pannonhalma",
+ "fecha_suceso": "2016-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Győrszabadhegy",
+  "provincia": null,
+  "pk": "97",
+  "linea": "Győr – Veszprém",
+  "texto": "Paso a nivel no protegido técnicamente en el término municipal de Nyúl, calle Vasútsor, entre las estaciones de Győrszabadhegy y Pannonhalma"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "FLOYD Zrt."
+ ],
+ "resumen": "El 28 de noviembre de 2016, el tren de mercancías 93128, que circulaba desde Győrszabadhegy hacia Pannonhalma, colisionó en el paso a nivel no protegido técnicamente del pk 97 con un conjunto de vehículos formado por un tractor de semirremolque y un semirremolque cargado de grano. El camión no se detuvo ante la señal STOP ni se cercioró de la ausencia de trenes antes de cruzar. El jefe de maniobras de línea falleció tras ser trasladado al hospital; la locomotora y el segundo vagón descarrilaron parcialmente. No hubo fugas de sustancias peligrosas pese a transportarse 16 vagones cisterna con derivados del petróleo.",
+ "causa_directa": "El conductor del camión entró en el paso a nivel sin detenerse ante la señal «¡Alto! Ceda el paso obligatorio» y sin cerciorarse de si se aproximaba un vehículo ferroviario, no pudiendo abandonar el paso a nivel antes de la llegada del tren.",
+ "causas_sistemicas": "La señal preindicadora de advertencia del paso a nivel no estaba colocada en la carretera desde la dirección de la zona industrial. La visibilidad hacia la vía férrea estaba limitada por vegetación arbórea y arbustiva junto a la carretera.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-11-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631158,
+ "lng": 17.6480807,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Győrszabadhegy",
+ "estacion": "Győrszabadhegy"
+}

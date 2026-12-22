@@ -1,0 +1,47 @@
+{
+ "id": "hu-6022",
+ "pais": "HU",
+ "erail_id": "HU-6022",
+ "md_es": "md-es/HU/2019/HU-6022 - 2019-0575-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0575-5 y 2019-0840-5",
+ "titulo": "Descarrilamiento de tren del ferrocarril de cremallera (tranvía 60) en Budapest, Erdei iskola – Adonisz utca",
+ "fecha_suceso": "2019-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Erdei iskola",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "ferrocarril de cremallera Budapest (línea 60, tramo Erdei iskola – Adonisz utca)",
+  "texto": "Tramo entre las paradas Erdei iskola y Adonisz utca, Budapest"
+ },
+ "entidades": [
+  "BKV Zrt. (Budapesti Közlekedési Zrt.)",
+  "BKK Zrt. (Budapesti Közlekedési Központ Zrt.)"
+ ],
+ "resumen": "El 3 de junio de 2019 un tren del ferrocarril de cremallera que opera como tranvía 60 descarriló con un bogie en Budapest, en el tramo Erdei iskola – Adonisz utca. El descarrilamiento se repitió el 1 de agosto de 2019 con otro vehículo. La investigación determinó que la causa fue una combinación de torsión plana excesiva y asentamientos ciegos en la vía (especialmente en los bloques de hormigón de apoyo), junto con la alta sensibilidad del vehículo a estos defectos debido a su construcción de bogie y al estado de su suspensión.",
+ "causa_directa": "Existía en la vía una torsión plana y un asentamiento ciego que superaban el límite crítico, y el vehículo es sensible a la torsión plana debido a su construcción de bogie y a su estado actual de mantenimiento.",
+ "causas_sistemicas": "Falta de mantenimiento adecuado de la vía que permitió el desarrollo de torsión plana y asentamientos ciegos en los bloques de hormigón de apoyo; ausencia de procedimiento para detectar asentamientos ciegos; ajuste inadecuado y no uniforme de la suspensión de goma de los vehículos; dotación insuficiente de personal especializado en mantenimiento del ferrocarril de cremallera (desde hace unos 10 años no existe plantilla específica); construcción desfavorable de los bloques de hormigón de apoyo; adquisición de vehículos con bogies muy sensibles a la torsión plana.",
+ "recomendaciones": [
+  "BA2019-0575-5-01: Se recomienda a BKV Zrt. revisar y modificar las disposiciones de mantenimiento de vía aplicables al ferrocarril de tracción por rueda dentada, prestando especial atención a la relación entre bloques de hormigón de apoyo y superestructura, el valor límite de distorsión planar, y los métodos de inspección de la superestructura.",
+  "BA2019-0575-5-02: Se recomienda a BKV Zrt. garantizar en su sistema de mantenimiento de vía la disponibilidad, en número suficiente, de especialistas en ferrocarril de tracción por rueda dentada adecuadamente formados.",
+  "BA2019-0575-5-03: Se recomienda a BKV Zrt. establecer en el sistema de mantenimiento de vehículos la clasificación de los resortes de goma de modo que los resortes instalados sean adecuados y tengan rigidez similar."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Dos sucesos separados por dos meses (3 de junio y 1 de agosto de 2019) con idéntica causa. En otoño de 2019 se procedió a la reconstrucción de la vía en el lugar del descarrilamiento, incluyendo raíles nuevos, reemplazo parcial de traviesas (~50%) y creación de un espacio de aire de 20 mm entre la base del raíl y los bloques de hormigón de apoyo.",
+ "fecha": "2019-06-03",
+ "titulo_erail": "Train derailment, 03-06-19, Adonis u. (Hungary)",
+ "ubicacion_erail": "Adonis u.",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5073824,
+ "lng": 18.9946626,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Erdei iskola",
+ "estacion": "Erdei iskola"
+}

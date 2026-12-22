@@ -1,0 +1,42 @@
+{
+ "id": "no-md-no-02-09-2016-2017-04-guller-sen",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2016/NO 02.09.2016 2017-04 GullerÃ¥sen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/04",
+ "titulo": "Descarrilamiento de tren de metro en la estación de Gulleråsen, Holmenkollbanen, Oslo, 2 y 3 de septiembre de 2016",
+ "fecha_suceso": "2016-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gulleråsen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Holmenkollbanen",
+  "texto": "Estación de metro de Gulleråsen, dirección Frognerseteren"
+ },
+ "entidades": [
+  "Sporveien T-banen AS"
+ ],
+ "resumen": "El 2 y el 3 de septiembre de 2016, el tren de metro 108 descarriló a baja velocidad en la estación de Gulleråsen en Holmenkollbanen, en dirección a Frognerseteren. En ambos casos descarriló el segundo bogie desde la cola hacia la izquierda en el sentido de la marcha. No hubo lesiones personales, pero sí daños en la infraestructura y en los trenes. La investigación determinó que la causa fue la lubricación deficiente de los raíles debido a que la instalación central de relleno de lubricante para el laberinto de las ruedas había estado fuera de servicio durante un período prolongado en el taller de Ryen, y el equipo de agitación estaba fuera de servicio en Avløs.",
+ "causa_directa": "Raíles secos por falta de lubricación del laberinto de las ruedas: la instalación central de reabastecimiento de lubricante en el taller de Ryen estuvo fuera de servicio durante un período prolongado y el equipo de agitación estaba desconectado en Avløs, por lo que los trenes salieron de mantenimiento con sistemas de lubricación inoperativos o obstruidos.",
+ "causas_sistemicas": "La responsabilidad de la instalación central de reabastecimiento no estaba vinculada a ningún rol o función en la organización y no fue supervisada. El sistema de lubricación de la pestaña no estaba marcado como función crítica para la seguridad. Existía una interpretación diferente del procedimiento de control del sistema de lubricación entre el personal de mantenimiento. Tras el primer descarrilamiento, la observación de raíles secos no fue comunicada ni atendida antes de restablecer el tráfico normal. Sporveien T-banen AS no tenía instrucciones escritas para los controles previos al restablecimiento de la explotación normal tras un accidente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se formulan recomendaciones de seguridad porque Sporveien T-banen AS ya había adoptado medidas tras los accidentes: introdujo el marcado S del sistema de lubricación de la pestaña, nuevos procedimientos para restablecer la explotación normal y una lista de verificación que incluye el control de la lubricación de la pestaña.",
+ "fecha": "2016-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9557434,
+ "lng": 10.6970247,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gulleråsen",
+ "estacion": "Gulleråsen"
+}

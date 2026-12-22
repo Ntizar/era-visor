@@ -1,0 +1,49 @@
+{
+ "id": "es-10699",
+ "pais": "ES",
+ "erail_id": "ES-10699",
+ "md_es": "md-es/ES/2024/es-10699 - final report, 2024-111-1029-if_1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "111/2024",
+ "titulo": "Colisión de tren con obstáculo y descarrilamiento en Álora (Málaga) el 29 de octubre de 2024",
+ "fecha_suceso": "2024-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Málaga",
+  "pk": "124/573",
+  "linea": "030 Bifurcación Málaga A.V. – Málaga María Zambrano",
+  "texto": "PK 124/573, vía I, a la salida norte del túnel de Álora, término municipal de Álora"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Iryo",
+  "ADIF",
+  "ADIF AV"
+ ],
+ "resumen": "El 29 de octubre de 2024, el tren de alta velocidad 02123 de Renfe Viajeros, con 276 viajeros a bordo, circulaba a unos 200 km/h cuando colisionó con una acumulación de tierra y piedras sobre la vía en el PK 124/573 de la línea 030 Bifurcación Málaga A.V.–Málaga María Zambrano, a la salida norte del túnel de Álora. El impacto provocó el descarrilamiento del primer eje del primer bogie de la cabeza tractora. El tren recorrió 1.563 metros hasta detenerse, manteniéndose en posición vertical sin interceptar la vía contigua. La acumulación de materiales fue consecuencia del arrastre de tierra y piedras por precipitaciones extraordinarias registradas ese día. No se produjeron víctimas mortales ni heridos.",
+ "causa_directa": "Acumulación súbita de tierra y piedras en la caja de la vía en la salida norte del túnel de Álora, arrastrados como consecuencia de precipitaciones de intensidad extraordinaria.",
+ "causas_sistemicas": "Ausencia de criterios específicos en la «Ficha LAV 2 Deformación de vía» para la gestión y evaluación del riesgo asociado a deformaciones en la vía. Falta de difusión y coordinación operativa efectiva entre los agentes implicados de la «Ficha LAV 2 Deformación de vía», al no encontrarse integrada en el Plan de Contingencias de ADIF AV ni en los SGS de las empresas ferroviarias.",
+ "recomendaciones": [
+  "Reelaborar los procedimientos de comunicación de deformaciones de vía por parte del personal de conducción de las empresas ferroviarias al administrador de infraestructuras, definiendo las actuaciones a adoptar e incorporando criterios específicos para situaciones de lluvias intensas, fenómenos meteorológicos extraordinarios u otros, con el fin de minimizar los riesgos al máximo. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Revisar y actualizar el catálogo de puntos críticos con riesgo de inundación, incluyendo puntos singulares de alta escorrentía no considerados previamente. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Revisar el dimensionamiento y la configuración geométrica del sistema de drenaje de la cuenca en la boca norte del túnel de Álora, verificando su capacidad hidráulica y su comportamiento frente a caudales extraordinarios, especialmente en tramos con cambio de alineación. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Garantizar la inspección y limpieza periódica de cunetas y drenajes para mantener su capacidad hidráulica y prevenir acumulación de materiales. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Habilitar el acceso del personal de los Centros de Regulación de Circulación (CRC) a los sistemas de circuito cerrado de televisión (CCTV) de protección y seguridad, a fin de disponer de información visual en tiempo real sobre el estado de los elementos de infraestructura en situaciones de riesgo. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Estudiar la viabilidad de detectar desprendimientos u otros eventos similares mediante la monitorización de taludes por medios tecnológicos. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Estudiar la viabilidad de implantar sistemas automáticos de medición pluviométrica en tiempo real en puntos estratégicos de la red ferroviaria, especialmente en líneas de alta velocidad y en zonas previamente identificadas con riesgo geológico o hidrológico. (Destinatario: AESF; Implementador: ADIF y ADIF AV)",
+  "Analizar los sistemas de detección de caída de objetos existentes para identificar posibles zonas sin cobertura o puntos ciegos de detección y estudiar la adopción de medidas que permitan corregir dichas limitaciones. (Destinatario: AESF; Implementador: ADIF y ADIF AV)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-10-29",
+ "titulo_erail": "Train derailment, 29/10/2024, Álora (Málaga)",
+ "ubicacion_erail": "Álora (Málaga)",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

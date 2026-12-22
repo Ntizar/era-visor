@@ -1,0 +1,48 @@
+{
+ "id": "uk-123",
+ "pais": "GB",
+ "erail_id": "UK-123",
+ "md_es": "md-es/UK/2005/061211_R232006_Elsenham_03122005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23/2006",
+ "titulo": "Investigación sobre pasos peatonales en estaciones con referencia al accidente mortal en la estación de Elsenham (3/12/2005)",
+ "fecha_suceso": "2005-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Elsenham",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso peatonal de la estación de Elsenham"
+ },
+ "entidades": [
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "Informe general de la RAIB sobre los pasos peatonales en las estaciones del Reino Unido, iniciado tras un accidente mortal ocurrido en la estación de Elsenham el 3 de diciembre de 2005. Se analiza el número y distribución de los pasos peatonales en estaciones, las cuestiones de riesgo asociadas a estos cruces, las responsabilidades de usuarios y proveedores, y las cuestiones de diseño y gestión. Se formulan recomendaciones generales para la mejora de la seguridad en los pasos peatonales de estaciones y recomendaciones específicas para Elsenham.",
+ "causa_directa": null,
+ "causas_sistemicas": "Antes de 2003 no se distinguía entre pasos peatonales en estaciones y otros tipos de pasos de caminos a pie en la gestión de riesgos. Los niveles generales de riesgo individual son suficientemente elevados como para justificar evaluaciones detalladas por paso peatonal. No existen datos claros sobre la proporción de accidentes debidos a uso inadecuado deliberado frente a errores y descuidos.",
+ "recomendaciones": [
+  "Realizar evaluaciones de riesgo detalladas para cada paso peatonal en estaciones e identificar aquellos donde el riesgo para el usuario más expuesto sea inaceptable",
+  "Adoptar medidas inmediatas para reducir el riesgo a un nivel tolerable donde se determine que el riesgo individual es inaceptable",
+  "Desarrollar un programa a largo plazo para la mejora de los pasos peatonales en estaciones comenzando por aquellos con mayores riesgos",
+  "Formular recomendaciones específicas para la mejora de la seguridad en Elsenham"
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-12-03",
+ "titulo_erail": "Level crossing accident, 03/12/2005, Elsenham (United Kingdom)",
+ "ubicacion_erail": "Elsenham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9194703,
+ "lng": 0.2293889,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Elsenham",
+ "estacion": "Elsenham"
+}

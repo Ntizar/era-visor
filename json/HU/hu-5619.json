@@ -1,0 +1,45 @@
+{
+ "id": "hu-5619",
+ "pais": "HU",
+ "erail_id": "HU-5619",
+ "md_es": "md-es/HU/2018/HU 07.02.2018 2018-0139-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0139-5",
+ "titulo": "Colisión entre trenes de servicio en túnel entre las estaciones Blaha Lujza tér y Astoria (metro de Budapest)",
+ "fecha_suceso": "2018-02-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Blaha Lujza tér",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "línea de metro E–O",
+  "texto": "Entre las estaciones Blaha Lujza tér y Astoria, en túnel"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 7 de febrero de 2018 a las 01:59 se produjo una colisión entre dos trenes de servicio (tren 005 y otro tren) en el túnel de la línea de metro E-O entre las estaciones Blaha Lujza tér y Astoria en Budapest. El tren 005 superó significativamente la velocidad permitida, no se detuvo en la estación Blaha Lujza tér (su destino autorizado) y no había colocada la señal de «trabajadores trabajando en la vía». Los vehículos quedaron parcialmente inutilizables, sin fallecidos ni heridos graves.",
+ "causa_directa": "El tren 005 superó significativamente la velocidad permitida, no se detuvo en la estación Blaha Lujza tér indicada como destino del permiso de circulación, y en el momento del accidente no estaba colocada la señal de «trabajadores trabajando en la vía».",
+ "causas_sistemicas": "Los registradores de velocidad obligatorios llevaban tiempo sin funcionar por ausencia de discos de papel y el sistema de adquisición de materiales de la empresa no los proporcionaba. Los despachantes no se aseguraron del estado del trabajo en curso antes de emitir el permiso. La tripulación no comunicó el paso por las estaciones. El túnel y las estaciones tienen aspecto monótono y similar, lo que dificulta la orientación. No se comprobaba eficazmente la conducta del conductor. La señal de trabajadores era incómoda de usar y no había cantidad prescrita suficiente. El personal confiaba excesivamente en el cumplimiento de las normas. El sistema de gestión de seguridad no aplicaba eficazmente los controles de dirección en la práctica diaria.",
+ "recomendaciones": [
+  "BA2018-0139-5-01: Se recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que examine si el sistema de gestión de seguridad de BKV Zrt. incluye adecuadamente el sistema de controles de dirección y si este se materializa en la práctica y alcanza su objetivo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-07",
+ "titulo_erail": "Trains collision, 07-02-18, Blaha Lujza tér (Hungary)",
+ "ubicacion_erail": "Blaha Lujza tér",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4967125,
+ "lng": 19.0691136,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Blaha Lujza tér",
+ "estacion": "Blaha Lujza tér"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "es-10728",
+ "pais": "ES",
+ "erail_id": "ES-10728",
+ "md_es": "md-es/ES/2025/es-10728 - final report, 2025-41-0522-if.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "41/2025",
+ "titulo": "Incidente operacional en la estación de Cortes de Navarra (Navarra) el 22 de mayo de 2025",
+ "fecha_suceso": "2025-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Cortes de Navarra",
+  "provincia": "Navarra",
+  "pk": null,
+  "linea": null,
+  "texto": "Señal de salida S1/1, vía 1, aguja 6, estación de Cortes de Navarra"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "ADIF",
+  "AESF"
+ ],
+ "resumen": "El 22 de mayo de 2025, el tren de media distancia 18079 de Renfe Viajeros rebasó indebidamente la señal de salida S1/1 de la estación de Cortes de Navarra tras su parada comercial en la vía 1, talonando la aguja 6. La señal había sido cerrada intempestivamente por el RC del CRC de Miranda de Ebro para retener el tren y permitir el adelantamiento del tren 00801 por la vía 3, pero la comunicación se realizó erróneamente al maquinista del tren 18078. Tras el rebase, al no detectarse inicialmente el talonamiento, se autorizó al tren a retroceder, provocándose un encarrilamiento parcial erróneo hacia la vía 3.",
+ "causa_directa": "Modificación del itinerario del tren 18079 por parte del RC del CRC de Miranda de Ebro que conllevó el cierre de la señal S1/1, sin que el maquinista advirtiera el cambio de aspecto de la señal pasando de vía libre a parada. El error en la comunicación del cierre de señal al tren equivocado (18078 en lugar de 18079) impidió que el maquinista conociera la modificación.",
+ "causas_sistemicas": "Observancia no sistemática de las normas de comunicaciones entre el personal de conducción y los responsables de circulación. Cancelación automática del tren seleccionado por el RC en el monitor de llamadas del sistema Tren-Tierra al incorporarse una nueva circulación en su banda de regulación. Deficiencia en la formación de los maquinistas sobre talonamientos.",
+ "recomendaciones": [
+  "41/2025-1: Garantizar, mediante la vigilancia interna y supervisión de las comunicaciones entre el personal de conducción y el personal de circulación, el cumplimiento estricto en cualquier situación operacional de los protocolos de comunicación establecidos en los SGS del Administrador de Infraestructuras y las empresas ferroviarias. Destinatarios: AESF, EEFF y AAII.",
+  "41/2025-2: Incidir en los contenidos del plan de formación del personal de conducción y circulación sobre la identificación de situaciones de riesgo en casos de talonamiento de las agujas y/o retroceso en los aparatos de vía con riesgo de descarrilamiento. Destinatarios: EEFF y AAII.",
+  "41/2025-3: Analizar las características operativas del sistema Tren-Tierra en los puestos CTC durante los procesos de entrada y salida de trenes en la banda de regulación y, en su caso, adoptar medidas que eviten efectos no deseados sobre las selecciones de tren realizadas por los RC. Destinatarios: ADIF y ADIF AV.",
+  "41/2025-4: Mejorar la coordinación y las comunicaciones entre RC de puestos de CTC de bandas colaterales dentro de un propio CRC o de distintos CRC. Destinatarios: ADIF y ADIF AV."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-05-22",
+ "titulo_erail": "Operational event, 22/5/2025, Cortes de Navarra (Navarra)",
+ "ubicacion_erail": "Cortes de Navarra (Navarra)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

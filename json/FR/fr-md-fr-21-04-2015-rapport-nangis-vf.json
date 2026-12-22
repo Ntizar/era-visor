@@ -1,0 +1,46 @@
+{
+ "id": "fr-md-fr-21-04-2015-rapport-nangis-vf",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2015/FR 21.04.2015 Rapport_Nangis_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2015-006",
+ "titulo": "Colisión entre un tren de viajeros y un conjunto rodante rebajado en el paso a nivel n.º 41 de Nangis (77)",
+ "fecha_suceso": "2015-04-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nangis",
+  "provincia": "Seine-et-Marne",
+  "pk": null,
+  "linea": "Línea ferroviaria n.º 4 (Belfort–Paris-Est)",
+  "texto": "Paso a nivel n.º 41, carretera departamental n.º 419, Nangis"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 21 de abril de 2015 hacia las 8h40, el tren Intercités n.º 1646 que une Belfort con Paris-Est embistió en el paso a nivel n.º 41 de Nangis un convoy de transporte excepcional compuesto por un tractador y un semirremolque rebajado que transportaba material agrícola. El convoy había quedado bloqueado sobre el paso a nivel debido al perfil pronunciado en lomo de burro del mismo. La colisión ocasionó lesiones graves a tres personas y leves a otras 40, además de daños muy importantes al convoy rodante, al material y a la infraestructura ferroviaria.",
+ "causa_directa": "Bloqueo del convoy excepcional rebajado en el paso a nivel. El conductor no prestó suficiente atención al perfil del paso a nivel y su conjunto rodante quedó inmovilizado sobre él.",
+ "causas_sistemicas": "Comportamiento del conductor del convoy que no respetó las prohibiciones locales de circulación; ausencia de señalización del perfil en lomo de burro del paso a nivel; perfil pronunciado posiblemente agravado por obras recientes de apisonado del balasto y sustitución de traviesas; no uso de los teléfonos instalados en el paso a nivel; falta de dominio del conductor sobre el funcionamiento del semirremolque rebajado que remolcaba.",
+ "recomendaciones": [
+  "R1 (DSCR): Informar mejor a las empresas de transportes excepcionales y a sus conductores de la existencia de pasos a nivel que presentan dificultades de paso, señalándolos como puntos particulares en el mapa nacional de itinerarios de transporte excepcional y advirtiendo sistemáticamente a los gestores de las vías públicas afectados.",
+  "R2 (DGITM): Modificar la orden de 18 de marzo de 1991 para extender el uso de los teléfonos instalados en los pasos a nivel a la alerta en caso de urgencia de los agentes encargados de la circulación ferroviaria.",
+  "R3 (FNTR, TLF, OTRE, UNOSTRA): Llamar la atención de los transportistas ruteros sobre la necesidad de garantizar el buen dominio por parte de sus conductores de los nuevos materiales que utilizan."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El BEA-TT invita adicionalmente al gestor de la infraestructura ferroviaria a asegurarse de que se realice una verificación del perfil vial de los pasos a nivel que puedan presentar dificultades de paso para vehículos rebajados después de todos los trabajos que puedan agravar su perfil.",
+ "fecha": "2015-04-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.5614718,
+ "lng": 3.0126543,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nangis",
+ "estacion": "Nangis"
+}

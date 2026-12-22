@@ -1,0 +1,49 @@
+{
+ "id": "be-md-final-report-walcourt-25102008",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/Final report Walcourt-25102008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal a un agente de Infrabel del tren P 811 en la línea 132 Walcourt el 25/10/2008",
+ "fecha_suceso": "2008-10-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Walcourt",
+  "provincia": null,
+  "pk": "85,350",
+  "linea": "132 Charleroi – Couvin",
+  "texto": "PK 85,350, espacio intermedio entre vía A (en servicio, sentido Charleroi-Couvin) y vía B (fuera de servicio), lugar no iluminado"
+ },
+ "entidades": [
+  "Infrabel",
+  "SNCB-HOLDING"
+ ],
+ "resumen": "El sábado 25 de octubre de 2008 hacia las 20h10, en la línea 132 a la altura de Walcourt, un agente de Infrabel que era jefe de trabajo del tren de obras P 811 fue arrollado por el tren Z6169 que circulaba por la vía A en servicio. El horario de inicio de los trabajos se había adelantado de las 22h50 a las 20h15 tras una reunión matinal, sin que constara por escrito. La víctima saltó al espacio intermedio y quedó dentro del perfil de la vía A en el momento en que llegaba el tren, falleciendo en el acto.",
+ "causa_directa": "Presencia de la víctima en el espacio intermedio en el marco de trabajos iniciados prematuramente, antes de que se hubiera establecido el dispositivo de protección.",
+ "causas_sistemicas": "Factor humano: medidas de seguridad sujetas a autorizaciones particulares conocidas por la víctima pero no aplicadas. Factor organizativo: la decisión de adelantar el inicio de los trabajos se tomó oralmente esa mañana sin procedimiento escrito. Factor de planificación temporal: retraso acumulado por rotura de la cadena del carro portaejes la noche anterior, lo que motivó iniciar los trabajos antes para no comprometer la planificación global.",
+ "recomendaciones": [
+  "Todas las decisiones que modifiquen el desarrollo habitual de una obra deberían constituir el objeto de un procedimiento escrito que permita la trazabilidad.",
+  "Los procedimientos deberían explicarse claramente al inicio de la obra y cada vez que se produzcan modificaciones en la organización de la obra.",
+  "Recordatorio de las normas de seguridad.",
+  "Aplicación y recordatorio de los procedimientos.",
+  "Controles interno y externo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2595466,
+ "lng": 4.4361381,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Walcourt",
+ "estacion": "Walcourt"
+}

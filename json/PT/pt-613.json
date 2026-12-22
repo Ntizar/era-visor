@@ -1,0 +1,47 @@
+{
+ "id": "pt-613",
+ "pais": "PT",
+ "erail_id": "PT-613",
+ "md_es": "md-es/PT/2008/L Tua-06062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del LRV 9503 (tren 6200) en el Pk 2.171 de la Línea del Tua, Portugal",
+ "fecha_suceso": "2008-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "2.171",
+  "linea": "Linha do Tua",
+  "texto": "Pk 2.171, entre las estaciones de Santa Luzia y del Tua, vía única ancho métrico, sentido descendente, fila alta"
+ },
+ "entidades": [
+  "REFER",
+  "CP",
+  "EMEF"
+ ],
+ "resumen": "El 6 de junio de 2008 a las 11:40, el vehículo ferroviario LRV 9503 que realizaba el tren regional 6200 descarriló en el Pk 2.171 de la Línea del Tua, entre las estaciones de Santa Luzia y del Tua. El descarrilamiento se inició en una junta de carril de la fila alta, terminando el vehículo volcado sobre su lado izquierdo e inmovilizado en la plataforma de la vía. Un pasajero sufrió heridas leves y se registraron daños en el material rodante y en la vía. La circulación estuvo interrumpida desde las 11:40 hasta las 19:55 del día siguiente.",
+ "causa_directa": "La causa directa fue la acción producida en la rueda izquierda del vehículo (rueda de guía) por el conjunto de irregularidades de forma y geometría de la junta situada en el Pk 2.171, en particular una discontinuidad saliente existente en la cara de guía en el extremo del carril del lado Tua, potenciada por el exceso de disimulo de escalón a la salida de la curva.",
+ "causas_sistemicas": "Los vehículos LRV tienen tara más ligera que los restantes de la red nacional, siendo más exigentes con la vía y no permitiendo no conformidades como las verificadas. No existen tolerancias de conservación definidas para el desalineamiento y desnivelamiento de juntas, y los valores defectuosos son frecuentes en toda la red de vía estrecha con estas características, considerándose empíricamente admisibles.",
+ "recomendaciones": [
+  "Rectificar inmediatamente el trazado, con la reposición de los valores normalizados en todos los parámetros de vía, en el tramo afectado.",
+  "REFER y CP deben iniciar un estudio conjunto de los parámetros de exigencia de calidad a los que debe responder la vía, dando conocimiento a la autoridad nacional de seguridad ferroviaria (Instituto da Mobilidade e dos Transportes Terrestres)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2008-06-06",
+ "titulo_erail": "Train derailment, 06/06/2008, Curve line, localized 2171 from station of Tua (Portugal)",
+ "ubicacion_erail": "Curve line, localized 2171 from station of Tua",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.207371,
+ "lng": -7.4201174,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tua",
+ "estacion": "Tua"
+}

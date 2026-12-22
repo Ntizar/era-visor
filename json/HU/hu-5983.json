@@ -1,0 +1,46 @@
+{
+ "id": "hu-5983",
+ "pais": "HU",
+ "erail_id": "HU-5983",
+ "md_es": "md-es/HU/2019/HU-5983 - 2019-0488-5_ZJ_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0488-5",
+ "titulo": "Incendio en material rodante (automotora serie 426) entre Aszófő y Balatonakali-Dörgicse, Hungría",
+ "fecha_suceso": "2019-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Örvényes mh.",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre la estación de Tapolca y la parada de Örvényes"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro S.A.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 11 de mayo de 2019 se produjo un incendio en el coche motor trasero (serie 426, unidad 426 020) de un tren regional de viajeros (tren 9727) que circulaba entre Tapolca y la parada de Örvényes. El maquinista detectó humo por el retrovisor a unos 400 m de la parada, detuvo el tren y colaboró con el revisor en la evacuación de los pasajeros y la extinción del fuego usando 7 extintores. La causa fue la avería de la tubería de aceite de retorno de los inyectores del motor diésel, por la que el gasóleo escapó al exterior y se incendió al entrar en contacto con el sistema de escape caliente. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "La tubería de aceite de retorno de los inyectores sufrió una avería, fugando gasóleo al espacio del PowerPack; el gasóleo, al mezclarse con aire, fue arrastrado hacia el sistema de escape caliente y se incendió.",
+ "causas_sistemicas": "Ausencia de aislamiento y placa de protección térmica en el sistema de escape, lo que permitió que el gasóleo derramado alcanzara fácilmente el tubo de escape. Los coches motor DESIRO no disponen de detector ni alarma de incendio, lo que aumenta el riesgo de detección tardía.",
+ "recomendaciones": [
+  "Equipar los vehículos de la serie 426 con detector y alarma de incendio.",
+  "Equipar los tubos del sistema de escape con elementos de protección térmica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-05-11",
+ "titulo_erail": "Fire in RS, 11-05-19, Örvényes (Hungary)",
+ "ubicacion_erail": "Örvényes",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9124108,
+ "lng": 17.8181836,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Örvényes",
+ "estacion": "Örvényes"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-6133-kona-no-03122019",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2019/HR-6133-Konačno-03122019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-20-25",
+ "titulo": "Descarrilamiento del tren de pasajeros 2201 en la estación de Križevci, Croacia, 03.12.2019",
+ "fecha_suceso": "2019-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Križevci",
+  "provincia": null,
+  "pk": "034+820",
+  "linea": "M201 DG-Botovo-Dugo Selo (Zagreb GK – Koprivnica)",
+  "texto": "Tras el desvío número 1, en la parte de vía en construcción, sentido Dugo Selo – Križevci"
+ },
+ "entidades": [
+  "HŽ Putnički prijevoz d.o.o.",
+  "HŽI (Hrvatske željeznice – Infrastruktura)"
+ ],
+ "resumen": "El 3 de diciembre de 2019 a las 06:10 h, el tren de pasajeros n.º 2201 (conjunto motor eléctrico 6111 020) descarriló en la estación de Križevci, pk 034+820, tras pasar junto a la señal de entrada «A» en posición «Parada». El sistema de gestión del tráfico entre Gradec y Križevci estaba fuera de servicio por obras, por lo que se circulaba mediante Orden escrita SE-3 n.º 19. El maquinista activó indebidamente el botón «Conducción por orden», saltándose la baliza de la señal de entrada y superando la velocidad permitida de 30 km/h. El tren descendió a 50 km/h y descarriló tras 155,5 m de la señal. No hubo fallecidos ni heridos, pero sí daños materiales considerables.",
+ "causa_directa": "El maquinista no respetó las instrucciones de la Orden escrita SE-3 n.º 19: activó el botón «Conducción por orden» ante la señal de entrada «A» en posición «Parada», no detuvo el tren y superó la velocidad reglamentaria de 30 km/h, provocando el descarrilamiento tras el punto de aguja n.º 1.",
+ "causas_sistemicas": "Visibilidad reducida por la noche y la niebla; incumplimiento de las instrucciones escritas por parte del maquinista; el tren no se detuvo ante señal de entrada con indicación «Stop»; incumplimiento de la velocidad reglamentaria; deficiencias en el control de los procedimientos de trabajo del maquinista.",
+ "recomendaciones": [
+  "AIN/06-SR-2/2017 – A la Agencia de Seguridad del Tráfico Ferroviario: las empresas de transporte ferroviario deberían prestar mayor atención, durante la formación periódica del personal de conducción, a los procedimientos establecidos para la recepción y comprensión del contenido de los registros de seguridad del tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0064951,
+ "lng": 16.5435476,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Križevci",
+ "estacion": "Križevci"
+}

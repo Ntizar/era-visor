@@ -1,0 +1,40 @@
+{
+ "id": "dk-md-dke531-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DKE531~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-246",
+ "titulo": "Colisión entre un turismo y un tren regional en el paso a nivel 52 (Søndergade) de Hirtshals, Dinamarca",
+ "fecha_suceso": "2021-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Tornby-Hirtshals",
+  "texto": "Paso a nivel 52 (Søndergade) en Hirtshals, sentido sur-norte desde Hjørring hacia Hirtshals"
+ },
+ "entidades": [
+  "Nordjyske Jernbaner",
+  "Banedanmark"
+ ],
+ "resumen": "El 14-07-2021 a las 16:06, un turismo fue alcanzado por el tren regional 141951 en el paso a nivel 52 (Søndergade) en Hirtshals. El turismo fue golpeado en el lado izquierdo, empujado unos 10 metros y chocó contra un mecanismo de barrera junto al carril bici. El conductor resultó herido grave con riesgo vital. En el momento del siniestro, el paso a nivel estaba en proceso de reparación de averías, con las barreras y señales fuera de servicio. La instalación del paso a nivel no estaba activada con timbre, destello rojo ni barreras bajadas antes de la llegada del tren.",
+ "causa_directa": "El tren cruzó el paso a nivel no protegido sin detención previa. La instalación del paso a nivel no estaba activada con timbre, destello rojo ni barreras bajadas antes de la llegada del tren.",
+ "causas_sistemicas": "La combinación de la falta de información al maquinista de que el paso a nivel estaba en avería, el retraso del tren y el hecho de que el maquinista hubiera cruzado repetidamente señales de paso a nivel apagadas (no invalidadas) en otro tramo ETCS pudo haber influido en su percepción de la situación. Además, no se establecieron barreras complementarias de vigilancia pese al tráfico rodado relativamente intenso, y no existía un procedimiento fijo sobre el uso de herramientas auxiliares para informar a los trenes de pasos a nivel en avería.",
+ "recomendaciones": [
+  "Recomendación 1 (dirigida a Trafikstyrelsen/Autoridad de Transporte): Garantizar que Banedanmark realice una evaluación de riesgos sobre si la presencia de señales de paso a nivel antiguas no invalidadas en un tramo ETCS puede conllevar un peligro para la seguridad ferroviaria al circular en tramos con un sistema de señales más antiguo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-07-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

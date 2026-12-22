@@ -1,0 +1,51 @@
+{
+ "id": "se-md-rj2008-02-191007",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2008_02-191007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-17/07",
+ "titulo": "Incidente previo a colisión entre los trenes 67373 y 3743 en el tramo Stenungsund–Ytterby, el 19 de octubre de 2007",
+ "fecha_suceso": "2007-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Stenungsund",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bohusbanan (Línea de Bohus), tramo Stenungsund–Ytterby",
+  "texto": "Tramo sin bloqueo de línea (vía de aviso de tren / tambana) entre las estaciones de Stenungsund y Ytterby"
+ },
+ "entidades": [
+  "SJ AB",
+  "Green Cargo AB",
+  "Banverket",
+  "Järnvägsstyrelsen"
+ ],
+ "resumen": "El 19 de octubre de 2007 se produjo un incidente previo a colisión entre el tren de mercancías 67373 y el tren de pasajeros 3743 en el tramo sin bloqueo de línea entre Stenungsund y Ytterby. Durante unos trabajos de excavación se cortó un cable que impidió que las señales y pasos a nivel funcionaran con normalidad, lo que obligó a regular el tráfico manualmente mediante órdenes del agente de circulación. La causa directa fue que la agente de circulación de Stenungsund puso la señal de salida a «vía libre» para el tren 3743 sin haber recibido la confirmación de vía libre desde Ytterby, mientras el tren 67373 ya ocupaba el tramo. No hubo lesiones ni daños materiales.",
+ "causa_directa": "La agente de circulación (AC) de Stenungsund puso la señal de salida a «vía libre» para el tren 3743 sin haber recibido una notificación de vía libre para dicho tren y, simultáneamente, el tren 67373 estaba ocupando el tramo.",
+ "causas_sistemicas": "La Autoridad Ferroviaria Sueca (Järnvägsstyrelsen) no hizo seguimiento para verificar si Banverket había identificado e implementado barreras más eficaces en el sistema de notificación de trenes. No se han introducido nuevas barreras en tramos sin bloqueo de línea y las ampliaciones planificadas hacia el bloqueo remoto o ERTMS se han pospuesto sin evaluaciones ni análisis de riesgos documentados.",
+ "recomendaciones": [
+  "A Järnvägsstyrelsen: Que Banverket actúe para que el agente de circulación disponga de condiciones para obtener fácilmente números de teléfono correctos con el fin de contactar con los maquinistas (RJ 2008:2 R1).",
+  "A Järnvägsstyrelsen: Que Banverket actúe para que el sistema de seguimiento individual tenga en cuenta las variaciones que se producen en el servicio (RJ 2008:2 R2).",
+  "De las anteriores (RJ 2004:2): Que Banverket amplíe urgentemente el bloqueo de línea o los sistemas de seguridad basados en ERTMS en vías troncales con tráfico intenso (RJ 2004:2 R1).",
+  "De las anteriores (RJ 2004:2): Que Banverket identifique e implemente barreras más eficaces en el sistema de notificación de trenes (RJ 2004:2 R2).",
+  "De las anteriores (RJ 2004:2): Que Banverket cree sistemas de seguimiento eficaces para detectar deficiencias y desviaciones sistemáticas, por ejemplo, en materia de cumplimiento normativo y práctica local (RJ 2004:2 R6)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.0722356,
+ "lng": 11.8240469,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stenungsund",
+ "estacion": "Stenungsund"
+}

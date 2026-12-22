@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2011-608-5-05122011",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011_608_5_05122011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-608-5",
+ "titulo": "Descarrilamiento del último vagón de un tranvía en la derivación al taller de Ferencváros, Budapest",
+ "fecha_suceso": "2011-12-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ferencváros",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Rákóczi híd – Bécsi út (línea de tranvía n.º 1)",
+  "texto": "Punto de desvío n.º 1 de la derivación al taller de Ferencváros, ante el n.º 5 de la calle Könyves Kálmán krt., distrito IX de Budapest"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 5 de diciembre de 2011 a las 19:14, el último vagón (n.º 4220) del tranvía n.º 1 descarriló con ambos bogies y quedó transversal en el punto de desvío de acceso al taller de Ferencváros, bloqueando completamente el tráfico rodado en el bulevar Könyves Kálmán. El descarrilamiento se produjo tras una interrupción del suministro eléctrico de la red que eliminó técnicamente el bloqueo eléctrico de la aguja, permitiendo que una persona desconocida conmutara la aguja bajo el vehículo en circulación. No se produjeron lesiones personales. Los vagones 2 y 3 resultaron dañados.",
+ "causa_directa": "Una interrupción del suministro eléctrico de la red (9 segundos sin tensión) provocó que el dispositivo de bloqueo eléctrico «olvidara» la contabilización del pantógrafo del tren, haciendo la aguja conmutable. Una persona desconocida conmutó la aguja a la posición de derivación justo antes de que pasara el último vagón, causando su descarrilamiento.",
+ "causas_sistemicas": "Las cajas de control de las agujas estaban en estado de desgaste, con tapas abiertas o deformadas, accesibles para cualquier persona. La instrucción de manejo vigente no asignaba el manejo del dispositivo a personal concreto, y la práctica establecida de que los conductores conmutaran las agujas era contraria a la Instrucción de Tráfico n.º F. 2.",
+ "recomendaciones": [
+  "RA2011-608-5-01: A la Autoridad Nacional de Transporte (NKH): examinar los posibles riesgos de seguridad derivados de una interrupción del suministro eléctrico en la instalación actual de conmutadores de puntos y señales de protección de la derivación del taller de Ferencváros, y garantizar mediante su modificación la eliminación de dichos riesgos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4686682,
+ "lng": 19.0893332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ferencváros",
+ "estacion": "Ferencváros"
+}

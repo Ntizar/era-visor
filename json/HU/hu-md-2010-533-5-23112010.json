@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2010-533-5-23112010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-533-5-23112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-533-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil en paso a nivel AS 438 entre Tapolca y Lesencetomaj (Hungría)",
+ "fecha_suceso": "2010-11-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tapolca",
+  "provincia": "Veszprém",
+  "pk": null,
+  "linea": "Balatonszentgyörgy–Ukk",
+  "texto": "Paso a nivel protegido por semáforo AS 438, entre las estaciones de Tapolca y Lesencetomaj"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 23 de noviembre de 2010, el tren de pasajeros n.º 9626, remolcado por un motorcoche Bzmot 323, colisionó con un automóvil que se introdujo en el paso a nivel AS 438 entre las estaciones de Tapolca y Lesencetomaj a pesar de la señal luminosa roja de parada. El conductor del vehículo y su acompañante resultaron gravemente heridos. El semáforo funcionaba correctamente y el tren circulaba a la velocidad permitida (40 km/h). El vehículo quedó inservible y el motorcoche sufrió daños leves.",
+ "causa_directa": "Factor humano del conductor del vehículo, que entró en el paso a nivel sin respetar la señal luminosa roja intermitente. Su estado de salud previo (trastornos circulatorios cerebrales transitorios) y los fuertes dolores de cabeza previos al accidente pudieron haber contribuido a una distracción que provocó la entrada indebida en el cruce.",
+ "causas_sistemicas": "El triángulo de visibilidad desde la dirección de llegada del vehículo no estaba libre debido al entorno construido (valla), lo que genera un riesgo adicional si la barrera luminosa no fuera utilizable. La carretera presentaba mal estado (superficie de tierra y grava), lo que podía distraer más de lo habitual la atención del conductor. En el mismo paso a nivel se habían producido dos accidentes anteriores (2008 y 2009).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La autoridad de construcción del municipio de Tapolca ordenó hacer transparente la valla que obstruía la visibilidad y demolió una construcción sin permiso cerca del cruce.",
+ "fecha": "2010-11-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.8769912,
+ "lng": 17.4287883,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tapolca",
+ "estacion": "Tapolca"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "at-md-20131202-sub-sch-eub-795-347-09072013",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20131202_SUB_SCH_EUB_795.347_09072013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.347-IV/BAV/UUB/SCH/2013",
+ "titulo": "Casi colisión de un tren de pasajeros con un turismo en un paso a nivel (EK km 2,555) el 9 de julio de 2013",
+ "fecha_suceso": "2013-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "2,555",
+  "linea": "línea de enlace con tráfico de acceso limitado al público",
+  "texto": "Paso a nivel (EKSA) del pk 2,555, sentido de circulación 2"
+ },
+ "entidades": [
+  "IM (gestor de infraestructura)",
+  "RU (empresa de transporte ferroviario)"
+ ],
+ "resumen": "Un tren de pasajeros (P-Zug) que circulaba por una línea de enlace con tráfico de acceso limitado al público atravesó el paso a nivel del pk 2,555 sin que se hubiera activado la instalación de seguridad (EKSA). El maquinista no accionó el mando a distancia para proteger el paso a nivel y tampoco detuvo el tren ante el indicador «PASO A NIVEL NO PERMITIDO», produciéndose un casi colisión con un turismo. La EKSA era técnicamente apta y funcionaba correctamente; el incidente se debió a la omisión del conductor.",
+ "causa_directa": "Falta de aseguramiento del paso a nivel por parte del tren de pasajeros: el maquinista no activó la EKSA mediante radio ni detuvo el tren ante el indicador «PASO A NIVEL NO PERMITIDO».",
+ "causas_sistemicas": "El maquinista no reconoció la posición del indicador de paso a nivel. Existía falta de normativa sobre el mando a distancia de EKSA por parte de la tripulación del tren, utilizándose dispositivos y receptores diferentes en Austria. La visibilidad hacia el paso a nivel estaba parcialmente limitada por vegetación y vehículos aparcados, y faltaba la línea de detención en un sentido.",
+ "recomendaciones": [
+  "A-2013/076: Formación de los conductores de vehículo de tracción respecto a las condiciones de explotación particulares en líneas con explotación por tren-guía. Dirigida a: NSA / RU.",
+  "A-2013/077: Garantizar que las líneas de parada se completen o se repinten nuevamente. Dirigida a: NSA / IM.",
+  "A-2013/078: Comprobar si debe elaborarse un reglamento para el mando a distancia de EKSA por parte de la tripulación del tren. Dirigida a: NSA / Creador del reglamento de señales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-07-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

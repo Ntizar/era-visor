@@ -1,0 +1,48 @@
+{
+ "id": "de-6169",
+ "pais": "DE",
+ "erail_id": "DE-6169",
+ "md_es": "md-es/DE/2020/DE-6169-Horb.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-01/021-3323",
+ "titulo": "Descarrilamiento del IC 2382 en la aguja 65 de la estación de Horb (Alemania)",
+ "fecha_suceso": "2020-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Horb",
+  "provincia": null,
+  "pk": "80,95",
+  "linea": null,
+  "texto": "Entrada a la estación de Horb, aguja 65, PK 80,95"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Regio AG",
+  "DB Netz AG",
+  "RAB Regionalverkehr Alb-Bodensee GmbH"
+ ],
+ "resumen": "El 23.01.2020 hacia las 20:00 h, el Intercity IC 2382 (Konstanz–Stuttgart) descarriló en la entrada a la estación de Horb, en la aguja 65, con el segundo y tercer eje. El guardabarreras (Ww) emitió una confirmación de itinerario al Jefe de Explotación sin haber llevado previamente el interruptor de ruta a la posición auxiliar ni asegurado la ruta con aguja de bloqueo, por lo que los aparatos de vía no estaban bloqueados mecánicamente. Posteriormente el Ww cambió accidentalmente los aparatos de vía para el Rf procedente del RB 22251, haciendo que el IC entrara en dirección al Rf estacionado. El Ww intentó parar el tren mediante señal circular Sh 3, pero el maquinista no la percibió. No hubo heridos; daños materiales menores.",
+ "causa_directa": "Error de trabajo del guardabarreras (Ww): emitió la confirmación de itinerario sin llevar el interruptor de ruta a la posición auxiliar ni asegurar la ruta con aguja de bloqueo, dejando los aparatos de vía sin bloqueo mecánico frente a un cambio de itinerario. Esto permitió que el Ww cambiara accidentalmente los aparatos de vía mientras el IC 2382 se aproximaba.",
+ "causas_sistemicas": "La funcionalidad de llamada de emergencia GSM-R no estaba configurada en el dispositivo del Ww, impidiendo una comunicación directa e inmediata con el maquinista. La directriz sobre circulación a la vista (orden 12) aún no se había incorporado al reglamento operativo, pese a derivarse de la recomendación BEU 06/2018 tras el accidente de Bad Aibling.",
+ "recomendaciones": [
+  "Sustitución del puesto de mando electromecánico de la estación de Horb por un puesto de mando electrónico con sistema de liberación de vías de autoinformación (destinatario: DB Netz AG).",
+  "El Ww implicado ya no será empleado en el puesto de mando."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-23",
+ "titulo_erail": "Train derailment, 23-01-20, Horb (Germany)",
+ "ubicacion_erail": "Horb",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.441813,
+ "lng": 8.6889737,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Horb",
+ "estacion": "Horb"
+}

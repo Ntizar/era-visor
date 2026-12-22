@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-b1-2009r-report-110209",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B1_2009R_Report-110209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2009R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Teurastamo en Pori con dos fallecidos, 11.2.2009",
+ "fecha_suceso": "2009-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Mäntyluoto–Pori",
+  "texto": "Paso a nivel sin vigilancia de Teurastamo en la carretera Pikakyläntie, Pori"
+ },
+ "entidades": [
+  "VR Group"
+ ],
+ "resumen": "El 11 de febrero de 2009 a las 15:12 se produjo un accidente en el paso a nivel sin vigilancia de Teurastamo, situado en la línea Mäntyluoto–Pori y la carretera Pikakyläntie en Pori. Un automóvil cruzó el paso a nivel y una locomotora de mercancías lo impactó en el centro del lado derecho; el maquinista aplicó frenada de emergencia 29 metros antes de la colisión pero no alcanzó a reducir la velocidad. El automóvil quedó enganchado en el morro de la locomotora y fue arrastrado 223 metros. Los dos pasajeros murieron por lesiones craneales y el conductor resultó gravemente herido.",
+ "causa_directa": "El conductor del automóvil detectó el tren demasiado tarde y no llegó a detenerse ni a evitar el accidente por otros medios.",
+ "causas_sistemicas": "El paso a nivel era conocido por el conductor (reduciendo su precaución), carecía de dispositivos de aviso, no disponía de rampas de espera adecuadas y la pendiente de acceso era tan pronunciada que el conductor evitaba detenerse especialmente con pavimento resbaladizo. La visibilidad hacia la izquierda era peor que hacia la derecha, un terraplén sobre tubería de calefacción urbana reducía la visibilidad del tren, el conductor era bastante inexperto, y conducir por una carretera privada estrecha y con nieve absorbía su atención.",
+ "recomendaciones": [
+  "[S276] Suprimir el paso a nivel sin protección de Teurastamo en la carretera Pikakyläntie excavando zanjas a ambos lados de la vía y retirando la señalización. Si se conserva, repararlo conforme a instrucciones, equiparlo con barreras semiautomáticas y rebajar el terraplén sobre tuberías de calefacción urbana.",
+  "[S277] Desarrollar sistemas y equipos que faciliten la localización del lugar de un accidente: lista común de pasos a nivel para maquinista, regulador de tráfico y centro de emergencias; uso uniforme de datos de ubicación ferroviaria en todos los centros de emergencias; equipar locomotoras con GPS.",
+  "[S211] Desarrollar las instrucciones de alerta de emergencia para que desde el lugar del accidente se llame directamente al número de emergencias general además de notificar al control de tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

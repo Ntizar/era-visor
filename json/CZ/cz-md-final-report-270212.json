@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-final-report-270212",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/Final_report-270212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-802/2012/DI",
+ "titulo": "Colisión del tren Sv 8094 con un camión en el paso a nivel P1148 en la línea České Budějovice – Plzeň hl. n.",
+ "fecha_suceso": "2012-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Protivín",
+  "provincia": null,
+  "pk": "247,813",
+  "linea": "České Budějovice – Plzeň hl. n.",
+  "texto": "Paso a nivel activo P1148, tramo abierto entre la parada de Protivín y la estación de Protivín"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 27 de febrero de 2012, el tren Sv 8094 colisionó con un camión en el paso a nivel P1148 (pk 247,813) de la línea České Budějovice – Plzeň hl. n., entre las estaciones Číčenice y Protivín. El conductor del camión no respetó la señalización luminosa y sonora de advertencia del paso a nivel y accedió justo antes de la llegada del tren. El camión quedó encastrado entre los amortiguadores de la locomotora y empujado por delante del tren, incendiándose tanto el camión como la cabina del maquinista. El conductor del camión falleció y el maquinista resultó herido. Se dañaron la locomotora HDV 242.239-2, los TDV, la instalación de enclavamiento del paso a nivel, la catenaria y la barandilla del puente.",
+ "causa_directa": "El conductor del camión no respetó la señalización luminosa y sonora de advertencia de la instalación de enclavamiento del paso a nivel y accedió al paso a nivel justo antes de la llegada del tren.",
+ "causas_sistemicas": "Ninguna causa fundamental ni sistémica detectada. No obstante, se constata que este paso a nivel presentaba condiciones locales específicas de riesgo (terraplén con accesos en pendiente, intersección próxima) y acumulaba sucesos repetidos desde 1999, habiéndose recomendado previamente la instalación de barreras sin que se llevara a cabo.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura ferroviaria Správa železniční dopravní cesty, státní organizace: completar la instalación de enclavamiento del paso a nivel P1148 en el pk 247,813 de la línea České Budějovice – Plzeň hl. n. con elementos que complementen la alarma emitida y contribuyan a aumentar la seguridad, por ejemplo, con barreras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2124724,
+ "lng": 14.2119028,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Protivín",
+ "estacion": "Protivín"
+}

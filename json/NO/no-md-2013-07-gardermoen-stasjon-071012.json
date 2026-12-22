@@ -1,0 +1,47 @@
+{
+ "id": "no-md-2013-07-gardermoen-stasjon-071012",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2012/2013_07_Gardermoen_stasjon-071012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/07",
+ "titulo": "Explosión e incendio en tren aéreo Flytoget tipo 71 en la estación de Gardermoen (Gardermobanen), 7 de octubre de 2012",
+ "fecha_suceso": "2012-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Gardermoen",
+  "provincia": null,
+  "pk": "51,90",
+  "linea": "Gardermobanen",
+  "texto": "Estación de Gardermoen, pk 51,90, Gardermobanen"
+ },
+ "entidades": [
+  "Flytoget AS",
+  "Jernbaneverket",
+  "NSB AS",
+  "Narvesen AS"
+ ],
+ "resumen": "Durante la preparación del tren aéreo 3560 en la estación de Gardermoen, se produjo una fuerte explosión en el coche BMU cuando el maquinista intentó reconectar el interruptor de alta tensión tras varios fallos repetidos. La explosión fue causada por gas explosivo formado en el transformador principal debido a aceite contaminado con agua, tras un trabajo de mantenimiento reciente. El incendio posterior fue extinguido parcialmente por el sistema automático del tren, pero se reavivó y fue finalmente apagado por los bomberos. Los viajeros fueron evacuados sin que se registraran lesiones personales, aunque se detectaron deficiencias en los procedimientos de evacuación de la estación.",
+ "causa_directa": "El aceite de transformador estaba contaminado con agua, lo que provocó la formación de gas explosivo (pegá) en el transformador del coche BMU. El gas escapó a través de la ventilación y fue encendido por una chispa en un contactor de la sala alrededor del secador de aceite en el subchasis.",
+ "causas_sistemicas": "El bidón utilizado para almacenar el aceite extraído tenía un defecto en la tapa y fue almacenado incorrectamente, permitiendo la entrada de agua. Los planes de escape y evacuación de la estación de Gardermoen no correspondían a la situación actual y solo existía un plan elaborado por Flytoget AS. Las relaciones de propiedad y arrendamiento entre Jernbaneverket y las empresas ferroviarias no estaban claramente definidas para la gestión de emergencias en la estación.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2013/05T: Se recomienda a la Autoridad Ferroviaria Estatal que velere por que Jernbaneverket revise las cuestiones organizativas de seguridad en todas las estaciones que afecten a varios operadores, para aclarar las relaciones de propiedad y arrendamiento, así como garantizar que las rutinas de emergencia y evacuación sean funcionales y con una interfaz correcta entre Jernbaneverket como actor principal y el resto de empresas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1818854,
+ "lng": 11.0923543,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gardermoen tankterminal",
+ "estacion": "Gardermoen tankterminal"
+}

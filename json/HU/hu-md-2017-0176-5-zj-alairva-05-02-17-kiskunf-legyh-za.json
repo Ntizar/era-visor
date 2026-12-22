@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2017-0176-5-zj-alairva-05-02-17-kiskunf-legyh-za",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0176-5_zj_alairva 05-02-17, Kiskunfélegyháza.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0176-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil en paso a nivel sin vigilancia en Kiskunfélegyháza - Lakitelek (Hungría)",
+ "fecha_suceso": "2017-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "614",
+  "linea": "Kiskunfélegyháza - Szentes",
+  "texto": "Paso a nivel sin vigilancia en el término municipal de Kiskunfélegyháza, pk 614, vía con curva a la izquierda"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "Un tren regional de pasajeros (n.º 37226) con destino a Lakitelek desde Kiskunfélegyháza colisionó con un automóvil en un paso a nivel sin vigilancia en el término municipal de Kiskunfélegyháza. El conductor del automóvil, un menor de 17 años sin permiso de conducir, accedió al paso a nivel a gran velocidad sin reducir la marcha ni asegurarse de que el cruce fuera seguro. El tren impactó contra el lateral del vehículo a unos 38 km/h, provocando un incendio en el automóvil. Un pasajero del automóvil falleció y el conductor sufrió heridas graves; nadie resultó herido en el tren.",
+ "causa_directa": "El conductor del automóvil accedió al paso a nivel a gran velocidad, sin reducir la velocidad y sin la debida precaución, no percibiendo el tren que se aproximaba, contra el que chocó el tren de pasajeros.",
+ "causas_sistemicas": "El conductor del automóvil no disponía de permiso de conducir, por lo que carecía de los conocimientos y la experiencia adecuados sobre la conducta de tráfico a observar en los pasos a nivel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-02-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

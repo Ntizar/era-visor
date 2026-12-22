@@ -1,0 +1,43 @@
+{
+ "id": "cz-10208",
+ "pais": "CZ",
+ "erail_id": "CZ-10208",
+ "md_es": "md-es/CZ/2022/CZ-10208 - 221207_Final_report_Praha_Krc.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-970/2022/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 9013 en la estación de Praha-Krč",
+ "fecha_suceso": "2022-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha-Krč",
+  "provincia": null,
+  "pk": "5,550",
+  "linea": "Praha-Zahradní Město – desvío de Závodiště / Praha-Krč – Praha-Vršovice",
+  "texto": "Estación de Praha-Krč, extremo de Vršovice, aguja n.º 32, pk 5,550 (= pk 4,502 de la vía férrea Praha-Krč – Praha-Vršovice)"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 23 de marzo de 2022 a las 15:15 h, el tren regional de pasajeros Os 9013 descarriló en la estación de Praha-Krč, concretamente en la aguja n.º 32. El suceso fue precedido por la circulación no asegurada del tren, causada por una operación no autorizada de elementos del aparato de enclavamiento de la estación que provocó el cambio de posición de la aguja mientras estaba ocupada por los vehículos del tren en movimiento. No hubo daños personales, pero el daño material ascendió a 2 530 142 Kč.",
+ "causa_directa": "Operación no autorizada de elementos de la instalación de enclavamiento de la estación de Praha-Krč que tuvo como consecuencia el cambio de posición de la aguja n.º 32 en el momento en que estaba ocupada por los vehículos ferroviarios en movimiento del tren Os 9013, causada por un error involuntario de la persona cualificada profesionalmente que operaba dicha instalación, quien no utilizó las dependencias del enclavamiento para cerrar el itinerario de tren mediante la acción automática ni permitió la entrada del tren mediante la operación normal de la señal principal S.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-03-23",
+ "titulo_erail": "Train derailment, 23-03-22, Praha-Krč station (Czech Republic) ",
+ "ubicacion_erail": "Praha-Krč station, switch No. 32, km 5,542",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0343354,
+ "lng": 14.4465041,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Krč",
+ "estacion": "Praha-Krč"
+}

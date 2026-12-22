@@ -1,0 +1,40 @@
+{
+ "id": "no-5327",
+ "pais": "NO",
+ "erail_id": "NO-5327",
+ "md_es": "md-es/NO/2017/NO 14.04.2017 2018-03 Loenga.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/03",
+ "titulo": "Descarrilamiento de un vagón de tren de mercancías en la estación de Loenga, línea Hovedbanen (Noruega)",
+ "fecha_suceso": "2017-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Loenga",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hovedbanen",
+  "texto": "Vía 3 de la estación de Loenga, sentido Halsberg–Alnabru"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "GreenCargoAB"
+ ],
+ "resumen": "El 14 de abril de 2017 a las 04:15, el tren de mercancías 45930 descarriló con un vagón (el número 12) en la vía 3 de la estación de Loenga, en la línea Hovedbanen. El vagón recorrió unos 400 metros descarrilado antes de chocar contra un soporte de la catenaria y derribar la línea de contacto. Se registraron daños en traviesas, una aguja motorizada y el soporte de la catenaria; el vagón quedó tan dañado que no era rentable repararlo. La investigación detectó un defecto de vía (alabeo de 33,20 mm sobre base de 9 m) que superaba el límite de intervención de Bane NOR SF, y que fue conocido tras trabajos previos del proyecto Follobanen sin corregirse adecuadamente.",
+ "causa_directa": "La vía se abrió al tráfico con un alabeo que superaba el límite de intervención establecido por Bane NOR SF en su normativa técnica. El defecto de vía fue detectado durante los trabajos del proyecto Follobanen pero no se corrigió correctamente antes de reabrir la vía.",
+ "causas_sistemicas": "El proyecto responsable (Follobanen) detectó el defecto de vía, intentó corregirlo con apisonado manual dos veces, pero archivó el formulario de autorización de circulación sin dar seguimiento al defecto. Las condiciones del terreno en Loenga (predominantemente arcilla) dificultaban la estabilidad de la vía. No se repuso balasto durante los apisonados manuales. La falta de controles posteriores al segundo apisonado impidió detectar que el defecto persistía o se había agravado.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2018/06T: La Autoridad Ferroviaria Noruega debe solicitar a Bane NOR SF que revise y mejore los procedimientos de seguimiento tras la corrección de la vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-04-14",
+ "titulo_erail": "Train derailment, 14-04-17, Loenga station (Norway)",
+ "ubicacion_erail": "Loenga station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

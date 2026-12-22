@@ -1,0 +1,43 @@
+{
+ "id": "hu-4954",
+ "pais": "HU",
+ "erail_id": "HU-4954",
+ "md_es": "md-es/HU/2015/HU 24.11.2015 2015-1252-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1252-5",
+ "titulo": "Circulación en sentidos opuestos entre las estaciones de Kaposmérő y Kiskorpád (Hungría)",
+ "fecha_suceso": "2015-11-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kaposmérő - Kiskorpád",
+  "provincia": null,
+  "pk": "407",
+  "linea": null,
+  "texto": "Entre las estaciones de Kaposmérő y Kiskorpád, vía única, cerca del paso a nivel en el PK 407"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MMV Magyar Magánvasutak Zrt."
+ ],
+ "resumen": "El 24 de noviembre de 2015, los trenes 28258 (composición locomotora) y 28299 (vehículo TVG) circularon en sentidos opuestos entre las estaciones de Kaposmérő y Kiskorpád en vía única. El responsable de la circulación de Kaposmérő autorizó la salida del tren 28258 sin comprobar que el tren 28299 ya se encontraba en la vía. Ambos conductores percibieron visualmente al otro vehículo y aplicaron frenado de emergencia, deteniéndose a 197 metros de distancia. No hubo lesionados ni daños materiales, pero la línea estuvo excluida del servicio durante 180 minutos.",
+ "causa_directa": "El responsable de la circulación de la estación de Kaposmérő autorizó la salida del tren 28258 al tramo antes de la llegada del tren 28299 que ya se encontraba circulando en sentido contrario por la vía única.",
+ "causas_sistemicas": "Supresión de la obligación de testigos en el proceso de solicitud-concesión de autorización tras la instalación de grabación de audio, eliminando la función de control en tiempo real; configuración del aparato de enclavamiento sin solución técnica que excluyera la circulación en sentido contrario; distracción del responsable de la circulación por conversación con electricistas presentes en la oficina; formación práctica impartida por superiores durante el servicio que aumentó el estrés y redujo la concentración; llevanza inexacta de los diarios de Fejrovatos con datos incompletos o contradictorios.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El Vb no emitió recomendación de seguridad formal al considerar que el cumplimiento de las normas existentes habría prevenido el suceso. Propuso extraer lecciones aprendidas sobre revisión del régimen de formaciones prácticas y compartir experiencias con el personal de puestos de servicio. La Jefatura Principal de Nodo de Kaposvár restableció desde el 18/01/2016 la inclusión de testigos en las solicitudes de autorización entre Kaposmérő y Kiskorpád/Kaposvár. MÁV Zrt. formuló observaciones discrepantes sobre la interpretación normativa de la instrucción respecto a la necesidad del testigo.",
+ "fecha": "2015-11-24",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 24-11-15, Kaposméro (Hungary)",
+ "ubicacion_erail": "Kaposméro",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3654936,
+ "lng": 17.6994925,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaposmérő",
+ "estacion": "Kaposmérő"
+}

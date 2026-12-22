@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2017-1057-5-zj-alairva-21-08-17-b-kk-sd",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-1057-5_zj_alairva 21-08-17, Bükkösd.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1057-5",
+ "titulo": "Paso de señal en la estación de Bükkösd por fallo del sistema de freno de un tren de mercancías (Hungría)",
+ "fecha_suceso": "2017-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bükkösd",
+  "provincia": null,
+  "pk": "1955+97",
+  "linea": null,
+  "texto": "Estación de Bükkösd, a 3,4 km de la salida desde Bükkösd-Kőbanya; el tren pasó junto a la señal de salida en posición «¡Alto!» y cruzó un paso a nivel con barreras"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "AWT Rail Hungaria Zrt."
+ ],
+ "resumen": "El 21 de agosto de 2017 a las 16:55, en la estación de Bükkösd (Hungría), el tren de mercancías n.º 85345 pasó sin autorización la señal de entrada y posteriormente la señal de salida en posición «¡Alto!». El tren aceleró hasta 51 km/h tras la salida pero no pudo frenar adecuadamente porque el sistema de freno de aire de la composición no estaba conectado al de las locomotoras. La tripulación no había realizado la prueba de freno prescrita antes de la salida, lo que habría permitido detectar la avería. El tren se detuvo tras recorrer 3,4 km, pasando por un paso a nivel con barreras hacia una carretera.",
+ "causa_directa": "El sistema de freno de aire de la composición no estaba conectado al sistema de freno de las locomotoras (la válvula de cierre de la tubería principal entre la composición y las locomotoras no estaba abierta), por lo que la fuerza de frenado real fue solo aproximadamente el 15% de la disponible. La tripulación no detectó la avería al no haber realizado la prueba de freno prescrita.",
+ "causas_sistemicas": "La tripulación del tren no realizó la prueba de freno prescrita pese a disponer de más de 30 minutos entre la declaración de tren listo y la salida. La realización de trabajos similares de forma deficiente era habitual y aceptada en la empresa. En la empresa ferroviaria el nivel de cultura de seguridad es extremadamente bajo. Se habían producido ya dos sucesos extraordinarios de la misma naturaleza en un corto plazo en la misma compañía (caso Jákó–nagybajom de 2015).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1130733,
+ "lng": 17.9996804,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bükkösd",
+ "estacion": "Bükkösd"
+}

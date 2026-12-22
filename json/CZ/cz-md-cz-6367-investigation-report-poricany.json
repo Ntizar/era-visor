@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-6367-investigation-report-poricany",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2020/CZ-6367 - Investigation_report_Poricany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3329/2020/DI",
+ "titulo": "Colisión del tren regional Os 9318 con un camión en la estación de Poříčany (República Checa)",
+ "fecha_suceso": "2020-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poříčany",
+  "provincia": null,
+  "pk": "371,968",
+  "linea": null,
+  "texto": "Vía férrea de categoría de ámbito nacional, extremo de Český Brod, continuación de la vía de estación 0"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 6 de noviembre de 2020 a las 7:55 h, el tren regional Os 9318 colisionó con un camión que había invadido indebidamente el perfil de rodadura de la vía de estación 0 en Poříčany. El conductor del camión, tras salir de un puesto de trabajo equivocado, intentó girar el vehículo y la parte trasera del mismo acabó sobre el lecho de balasto de la vía por la que circulaba el tren. No hubo daños personales; el daño material total ascendió a 18 200 000 Kč.",
+ "causa_directa": "Entrada no autorizada del camión en el perfil de rodadura de la vía por la que circulaba el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Factor contribuyente: conocimiento insuficiente del conductor del camión sobre la organización de los trabajos en el marco de la intervención en la vía. La DI no emitió ninguna recomendación de seguridad.",
+ "fecha": "2020-11-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1111375,
+ "lng": 14.9221488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poříčany",
+ "estacion": "Poříčany"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "de-10197",
+ "pais": "DE",
+ "erail_id": "DE-10197",
+ "md_es": "md-es/DE/2022/DE-10197 - Interim Statement - 79_Zwischenbericht_Ebenhausen-Schaeftlarn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2022-02/003-3323",
+ "titulo": "Colisión de trenes en el Bf Ebenhausen-Schäftlarn (Alemania) el 14.02.2022",
+ "fecha_suceso": "2022-02-14",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Ebenhausen-Schäftlarn",
+  "provincia": null,
+  "pk": "17,76",
+  "linea": "Großhesselohe Isartalbahnhof – Wolfratshausen",
+  "texto": "Zona norte del Bf Ebenhausen-Schäftlarn, entre la aguja W1 y la señal de entrada Esig 1A, vía 1"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 14.02.2022 a las 16:35 h, el tren de pasajeros S 6785 colisionó con el tren de pasajeros S 6776, que se encontraba detenido en el km 17,76 a la salida del Bf Ebenhausen-Schäftlarn. El conductor del S 6785 había pasado indebidamente una señal de salida que indicaba alto, recibió un frenado obligatorio por PZB, lo liberó y reanudó la marcha sin informar al jefe de maniobras responsable. El paso del S 6785 junto a la señal provocó un cambio prematuro de indicación en la señal de entrada para el S 6776, que inició una frenada de emergencia pero no pudo evitar la colisión a unos 57 km/h.",
+ "causa_directa": "Error del conductor del tren S 6785: tras recibir un frenado obligatorio por PZB por pasar indebidamente la señal Asig 1P1 que indicaba alto, liberó el frenado y reanudó la marcha sin informar al jefe de maniobras (Fdl), incumpliendo la Directiva 408.2651.",
+ "causas_sistemicas": "Las normas para la ejecución de las medidas tras un frenado obligatorio de PZB (Directiva 408.2651) no se aplican de forma consecuente. No todos los conductores son plenamente conscientes de su tarea tras un frenado obligatorio. Existen potenciales de optimización en la verificación del correcto desempeño de las tareas por parte de las empresas. Eventos similares previos (Mannheim 2014, Hanau 2022) ilustran que las medidas centradas solo en la competencia individual son útiles pero insuficientes.",
+ "recomendaciones": [
+  "03/2022 – Autoridad Nacional de Seguridad / Empresas ferroviarias: Desarrollar o mejorar en el sistema de gestión de seguridad ferroviaria procesos que permitan verificar eficazmente el cumplimiento de las normas tras la activación de una frenada forzosa PZB, y derivar medidas de concienciación para los empleados.",
+  "04/2022 – Autoridad Nacional de Seguridad / Empresas ferroviarias: Ampliar la tecnología del vehículo de modo que, tras una frenada forzosa PZB, se conceda obligatoriamente al conductor un período adecuado para la reflexión y la actuación conforme a la Directiva 408.2651."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 10,
+ "notas": null,
+ "fecha": "2022-02-14",
+ "titulo_erail": "Trains collision, 14/2/2022, Ebenhausen-Schäftlarn",
+ "ubicacion_erail": "Ebenhausen-Schäftlarn",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9787472,
+ "lng": 11.4536717,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ebenhausen-Schäftlarn",
+ "estacion": "Ebenhausen-Schäftlarn"
+}

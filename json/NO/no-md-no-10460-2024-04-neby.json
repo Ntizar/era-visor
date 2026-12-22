@@ -1,0 +1,46 @@
+{
+ "id": "no-md-no-10460-2024-04-neby",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2023/no-10460 - 2024-04 åneby.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2024/04",
+ "titulo": "Descarrilamiento del tren 251 en la estación de Åneby, línea de Gjøvik, el 16 de octubre de 2023",
+ "fecha_suceso": "2023-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Åneby",
+  "provincia": null,
+  "pk": null,
+  "linea": "Gjøvikbanen",
+  "texto": "Aproximadamente 800 metros al sur de los andenes de la estación de Åneby, por delante de la aguja/desvío 1"
+ },
+ "entidades": [
+  "Vy Gjøvikbanen AS",
+  "Bane NOR SF",
+  "RIAS AS"
+ ],
+ "resumen": "El 16 de octubre de 2023 a las 20:57, el tren 251 de Vy Gjøvikbanen AS descarriló en la estación de Åneby, en la línea de Gjøvik, cuando se dirigía de Oslo S a Gjøvik. El desvío 1 había sido sustituido entre el 7 y el 9 de octubre, pero los trabajos no se habían finalizado y la vía estaba unida temporalmente con juntas de vía a la espera de la soldadura y la neutralización. El descarrilamiento se produjo cuando las juntas de vía temporales cedieron y los raíles se separaron al paso del tren.",
+ "causa_directa": "Las juntas de vía temporales instaladas en el desvío cedieron tras múltiples pasos de trenes, provocando que los raíles se separaran y el tren descarrilara. Las juntas estaban montadas con conectores de emergencia sin tuerca de seguridad ni pasador, y se utilizó un tipo incorrecto de junta de empalme.",
+ "causas_sistemicas": "Seguimiento deficiente de las juntas de vía temporales, sistemas débiles y falta de claridad en la distribución de responsabilidades. Competencia deficiente del personal en el lugar de los trabajos. El sistema de control y seguimiento es inadecuado y depende en exceso de las personas. La responsabilidad de verificar la ejecución profesional del montaje de la junta no estaba claramente asignada al personal de Bane NOR presente en la obra.",
+ "recomendaciones": [
+  "Recomendación Bane n.º 2024/05T: Se recomienda a la Autoridad Ferroviaria Estatal (Statens jernbanetilsyn) que solicite a Bane NOR SF que establezca procesos que dejen claras las relaciones de responsabilidad y garanticen el control y el seguimiento de las juntas de vía temporales en la vía en servicio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.0856335,
+ "lng": 10.8625726,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Åneby",
+ "estacion": "Åneby"
+}

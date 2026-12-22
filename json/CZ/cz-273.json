@@ -1,0 +1,47 @@
+{
+ "id": "cz-273",
+ "pais": "CZ",
+ "erail_id": "CZ-273",
+ "md_es": "md-es/CZ/2007/Investigation_report-07052007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-032/2007/DI",
+ "titulo": "Colisión del tren Lv 73880 con un camión estacionado y en llamas en paso a nivel entre Jablůnka y Valašské Meziříčí (línea 308)",
+ "fecha_suceso": "2007-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "33,243",
+  "linea": "Horní Lideč st. hr. – Hranice na Moravě (línea 308), tramo Jablůnka – Valašské Meziříčí",
+  "texto": "Paso a nivel activo en el pk 33,243 de la línea 308, entre las estaciones de Jablůnka y Valašské Meziříčí"
+ },
+ "entidades": [
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 7 de mayo de 2007 a las 00:11, la locomotora HDV 163.004-5 que circulaba sola como tren Lv 73880 colisionó con un camión de carretera estacionado y en llamas en el paso a nivel del pk 33,243 entre las estaciones de Jablůnka y Valašské Meziříčí. El maquinista no pudo frenar el tren con eficacia debido a que la llave de paso n.º 976/5 para la válvula auxiliar DAKO-LRV estaba cerrada, lo que impidió el uso correcto del freno de emergencia. La despachadora de la estación de Jablůnka no logró detener el tren a tiempo mediante el sistema TRS. El coste total fue de 181 403 CZK sin fallecidos ni heridos.",
+ "causa_directa": "Terceros: presencia de un camión en llamas estacionado en el paso a nivel, que el tren no pudo evitar tras no haber sido detenido a tiempo.",
+ "causas_sistemicas": "Procedimiento inadecuado que no cumple los requisitos de la legislación; organización deficiente del trabajo en la gestión de la comunicación externa; la despachadora no utilizó la orden «PARADA GENERAL» del sistema TRS de forma inmediata; limitaciones técnicas del sistema TRS de radio por islas que impedían la recepción de órdenes de parada cuando había una conexión activa; la llave de paso de la válvula auxiliar DAKO-LRV estaba cerrada, impidiendo el frenado de emergencia eficaz.",
+ "recomendaciones": [
+  "Dirigida a České dráhy, a. s.: equipar cada paso a nivel con una placa de identificación visible con número de identificación único y número de teléfono de emergencia, para evitar malentendidos al alertar a los servicios de emergencia o al gestor de infraestructura.",
+  "Dirigida a České dráhy, a. s.: implantar un sistema uniforme de señalización de los pasos a nivel desde la perspectiva de la infraestructura ferroviaria y topología viaria, identificable para titulares de infraestructura, transportistas, usuarios de la vía y componentes del IZS.",
+  "Dirigida a České dráhy, a. s.: realizar una modificación sistémica del TRS de manera que la orden «PARADA GENERAL» o «PARADA SELECTIVA» tenga máxima prioridad sobre cualquier conversación de radio de a bordo y se transmita automáticamente en toda la línea.",
+  "Dirigida a České dráhy, a. s.: hasta la modificación del TRS, tener en cuenta todas las características sistémicas y técnicas del sistema de islas del TRS en los procedimientos tecnológicos uniformes, minimizándolas para garantizar la detención exitosa del tren mediante la orden «PARADA GENERAL» o «PARADA SELECTIVA»."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-05-07",
+ "titulo_erail": "Level crossing accident, 07/05/2007, Level crossing near Jablunka station (km 33.243) (Czech Republic)",
+ "ubicacion_erail": "Level crossing near Jablunka station (km 33.243)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3766813,
+ "lng": 17.947382,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jablůnka",
+ "estacion": "Jablůnka"
+}

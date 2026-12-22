@@ -1,0 +1,52 @@
+{
+ "id": "uk-343",
+ "pais": "GB",
+ "erail_id": "UK-343",
+ "md_es": "md-es/UK/2005/060720_R112006_NewAddington_23112005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "11/2006",
+ "titulo": "Colisión entre tranvías en el tramo de vía única New Addington–King Henry's Drive, Croydon Tramlink",
+ "fecha_suceso": "2005-11-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "New Addington",
+  "provincia": "Croydon, Londres",
+  "pk": null,
+  "linea": "Croydon Tramlink – Línea 3 (Croydon–New Addington)",
+  "texto": "Tramo de vía única bidireccional de 100 m entre las paradas de King Henry's Drive y New Addington, tras rebasar la señal KHD02"
+ },
+ "entidades": [
+  "Tramtrack (Croydon) Ltd (TCL)",
+  "Tram Operations Ltd (TOL)",
+  "Transport for London",
+  "Bombardier Transportation Ltd",
+  "Mowlem plc"
+ ],
+ "resumen": "El 23 de noviembre de 2005, el tranvía 2538 rebasó la señal KHD02 en aspecto STOP y se detuvo invadiendo parcialmente la vía adyacente. Simultáneamente, el tranvía 2533 salió del terminal de New Addington hacia Croydon y colisionó con el tranvía 2538 a unos 1,5 m, alcanzando una velocidad máxima de 27 km/h. La colisión dañó significativamente los extremos delanteros de ambos tranvías y un lateral del tranvía 2533. No se reportaron lesiones inmediatas, pero posteriormente se comunicaron dos lesiones por latigazo cervical.",
+ "causa_directa": "El conductor del tranvía 2533 no reaccionó a tiempo ante el obstáculo causado por el tranvía 2538 que había rebasado la señal KHD02 en aspecto STOP.",
+ "causas_sistemicas": "El tranvía 2538 rebasó la señal KHD02 sin usar el freno de emergencia; la limitada distancia de sobrepaso entre la señal KHD02 y el punto de invasión; la ausencia de indicadores SPAS en el tramo de vía única entre King Henry's Drive y New Addington; y las condiciones de visibilidad reducidas por niebla espesa.",
+ "recomendaciones": [
+  "Recomendación 1: Tram Operations Ltd debe llevar a cabo un programa de reciclaje para todos sus conductores sobre la necesidad de utilizar el freno de emergencia en situaciones de emergencia, incluyendo formación y evaluaciones periódicas.",
+  "Recomendación 2: Tramtrack Croydon Ltd debe evaluar la posibilidad de desplazar la señal KHD02 a una posición a al menos 21 m del punto de invasión y, si es factible, llevar a cabo dicho traslado.",
+  "Recomendación 3: Tramtrack Croydon Ltd debe evaluar la instalación de indicadores SPAS en el tramo de King Henry's Drive a New Addington para hacerlo similar a las demás secciones de vía única.",
+  "Recomendación 4: La Oficina de Regulación del Ferrocarril (Inspectoría de Ferrocarriles de Su Majestad) debe considerar la revisión de la guía «Orientaciones sobre tranvías» Parte 2G para incluir distancias de sobrepaso adecuadas y sistemas de detección y advertencia en la fase de diseño.",
+  "Recomendación 5: Tram Operations Ltd debe llevar a cabo un programa para recordar a todos los conductores la importancia de utilizar las luces de advertencia de peligro en situaciones potencialmente peligrosas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-11-23",
+ "titulo_erail": "Trains collision, 23/11/2005, the single-line section between the New Addington terminus and King Henryâ€™s Drive tram stop (United Kingdom)",
+ "ubicacion_erail": "the single-line section between the New Addington terminus and King Henryâ€™s Drive tram stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3426259,
+ "lng": -0.0175057,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "New Addington",
+ "estacion": "New Addington"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "uk-177",
+ "pais": "GB",
+ "erail_id": "UK-177",
+ "md_es": "md-es/UK/2006/070621_R192007_High_29042006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2007",
+ "titulo": "Movimiento no autorizado de un tren en High Street Kensington, 29 de abril de 2006",
+ "fecha_suceso": "2006-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "High Street Kensington",
+  "provincia": null,
+  "pk": null,
+  "linea": "District Line",
+  "texto": "Entre Earls Court y High Street Kensington, señal ED171; movimiento en dirección incorrecta (WDM) para retroceder el tren tras establecimiento de vía incorrecta"
+ },
+ "entidades": [
+  "London Underground Ltd",
+  "Metronet SSL",
+  "Thales"
+ ],
+ "resumen": "El tren 73 de la línea District partió de Earls Court con unos 150 pasajeros hacia High Street Kensington. Al aproximarse a la estación, se detectó que se había establecido una vía incorrecta hacia la plataforma de paso en lugar de las plataformas terminales. Se autorizó un movimiento en dirección contraria (WDM) para retroceder el tren, pero este no se detuvo en el límite autorizado (señal ED171), superándola unos 140 m hasta que se descargó la corriente de tracción. El tren finalizó su recorrido con 67 minutos de retraso. No hubo fallecimientos ni daños materiales.",
+ "causa_directa": "La falta de localización e identificación correctas de la posición de la señal ED171 durante un movimiento en dirección contraria (WDM), con la consecuencia de que el tren no se detuvo en el límite autorizado del movimiento.",
+ "causas_sistemicas": "Supervisión gerencial inadecuada de las prácticas de explotación dentro de la sala de control de Earls Court y en la estación de High Street Kensington. Comprensión gerencial inadecuada del conocimiento esencial necesario para que el personal desempeñe sus funciones en el área Earls Court – High Street Kensington. Falta de comprensión sobre cómo asumirse las responsabilidades del WDM. Personal inadecuadamente formado. Mal funcionamiento del sistema de radio. Gestión globalmente inadecuada de la estación. Protocolos de comunicación deficientes. Manual de Referencia de Trabajo con orientación potencialmente engañosa sobre WDM.",
+ "recomendaciones": [
+  "LUL debería revisar las instrucciones para llevar a cabo los WDM para garantizar que no contengan requisitos susceptibles de interpretación errónea y que el formulario de WDM contenga información que recuerde al personal los procedimientos clave.",
+  "LUL debería revisar el proyecto Connect Radio para determinar la viabilidad de un programa de implementación acelerada e implementarlo si es razonablemente práctico.",
+  "LUL debería garantizar que todo el personal operativo vuelva a ser instruido sobre las acciones que deben adoptarse cuando se produce una avería en las comunicaciones críticas para la seguridad.",
+  "LUL debería revisar la necesidad de nombrar a un protector para los WDM cuando pueda llevarse a cabo el enclavamiento de la vía u otra protección adecuada, y modificar las normas de explotación según sea necesario.",
+  "LUL debería introducir procedimientos para que los incidentes graves de avería del equipo de radio o de enlaces de comunicación deficientes sean investigados en su totalidad, incluyendo la prueba funcional completa del equipo implicado.",
+  "LUL debería revisar la capacidad, las disciplinas y la dotación de la Sala de Control de Earls Court para el control de la línea District en tiempos de operaciones normales y alteradas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-04-29",
+ "titulo_erail": "Other, 29/04/2006, Kensington High Street (United Kingdom)",
+ "ubicacion_erail": "Kensington High Street",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5000989,
+ "lng": -0.192103,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "High Street Kensington",
+ "estacion": "High Street Kensington"
+}

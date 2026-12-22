@@ -1,0 +1,42 @@
+{
+ "id": "es-5347",
+ "pais": "ES",
+ "erail_id": "ES-5347",
+ "md_es": "md-es/ES/2017/ZS 12.05.2017 190125-170512-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0024/2017",
+ "titulo": "Descarrilamiento del AVE 0043 por rotura del corazón de punta móvil en el desvío 514 de Brazatortas (Ciudad Real)",
+ "fecha_suceso": "2017-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brazatortas",
+  "provincia": "Ciudad Real",
+  "pk": "225+965",
+  "linea": "010 Madrid Puerta de Atocha – Sevilla Santa Justa",
+  "texto": "PBA de Brazatortas, desvío 514, cruzamiento, PK 225+965"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 12 de mayo de 2017 a las 10:23 h, el tren AVE 0043 de Renfe Viajeros (Sevilla Santa Justa–Barcelona Sants) descarriló al pasar por el cruzamiento del desvío 514 del PBA de Brazatortas, en la línea de alta velocidad 010 Madrid–Sevilla. El descarrilamiento fue causado por la rotura del corazón de punta móvil del cruzamiento. El rodal nº 8 circuló descarrilado 3.489 metros hasta la detención. No hubo víctimas mortales ni heridos, pero se produjeron daños materiales en el tren y en la infraestructura de vía.",
+ "causa_directa": "Rotura de la punta móvil del corazón del cruzamiento del desvío 514 por fallo de la infraestructura, causada por una rotura transversal iniciada en la zona del patín donde microfisuras internas (debidas a procesos de fabricación) progresaron por mecanismos de fatiga ante la acumulación de tensiones de los esfuerzos soportados por la estructura conjunta (carril, sujeciones, traviesas, balasto y elementos móviles).",
+ "causas_sistemicas": "(i) Operaciones de mantenimiento inadecuadas para detectar defectos internos en los carriles de aparatos de vía, por falta de auscultación adecuada. (ii) No implantación por Adif desde 1992 de un programa de estudio, supervisión y seguimiento específico del estado y evolución de los aparatos de vía. (iii) No adopción de medidas adecuadas en los planes de mantenimiento tendentes a la detección y tratamiento de defectos internos en aparatos de vía. Causa raíz (i): falta de consistencia de los criterios de seguridad en procedimientos, normas técnicas y contratos para inspecciones y auscultaciones ultrasónicas de desvíos. Causa raíz (ii): posible fallo organizativo en las funciones y responsabilidades de vigilancia y control del mantenimiento de desvíos delegadas en contratación externa.",
+ "recomendaciones": [
+  "24/17-1 (destinatario: Adif, implementador: AESF): Establecer una metodología adecuada para conocer la evolución del estado interno de los carriles de los aparatos de vía y detectar preventivamente defectos internos, aplicarla en redes de alta velocidad y convencional, e incluirla en el SGS y pliegos de mantenimiento.",
+  "24/17-2 (destinatario: Adif, implementador: AESF): Estudiar desde el punto de vista técnico-científico la conveniencia de definir un ciclo de vida útil para los distintos elementos que componen los aparatos de vía, considerando la experiencia de otros países.",
+  "24/17-3 (destinatario: Adif, implementador: AESF): Realizar un estudio detallado de la evolución de los estados internos de los distintos elementos de los aparatos de vía en función de su uso, para anticipar medidas correctoras ante posibles fallos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-05-12",
+ "titulo_erail": "Train derailment, 12-05-17, Brazatortas (Spain)",
+ "ubicacion_erail": "Brazatortas",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "uk-5138",
+ "pais": "GB",
+ "erail_id": "UK-5138",
+ "md_es": "md-es/UK/2016/UK 07.06.2016 R032017_170216_Baildon.md",
+ "modelo": "qwen4-max",
+ "expediente": "03/2017",
+ "titulo": "Tres trenes pasaron sobre una vía socavada por inundación cerca de Baildon, Yorkshire Occidental",
+ "fecha_suceso": "2016-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Baildon",
+  "provincia": "Yorkshire Occidental",
+  "pk": null,
+  "linea": "Shipley–Guiseley (servicio Bradford Forster Square–Ilkley)",
+  "texto": "Vía única, aproximadamente 630 metros al suroeste de la estación de Baildon; la socavación estaba a 280 yardas (250 m) al sur de la zona inspeccionada como inundada"
+ },
+ "entidades": [
+  "Network Rail",
+  "Northern Rail",
+  "Servicio Local de Bomberos y Salvamento",
+  "Servicio de Bomberos y Rescate de Yorkshire Occidental (WYFRS)",
+  "Consejo Metropolitano del Distrito de Bradford"
+ ],
+ "resumen": "El 7 de junio de 2016, tras una lluvia intensa entre las 15:30 y las 16:00 hrs, las aguas de inundación socavaron el terraplén de una sección de vía única cerca de Baildon, dejando uno de los raíles sin soporte a lo largo de 3 a 4 metros. Un miembro del público avisó a los servicios de emergencia, que informaron a Network Rail poco antes de las 16:30 hrs, pero la gestión de las llamadas hizo que los equipos de respuesta se enviaran solo a buscar inundaciones y no daños en la vía. La inspección se realizó en un lugar distinto, a unos 250 metros al norte de la socavación, y la línea se reabrió a las 17:30 hrs a su velocidad normal de 50 mph (80 km/h). Entre las 16:29 y las 17:58 hrs tres trenes de pasajeros pasaron sobre la sección dañada; el maquinista del último vio la socavación y no pudo detenerse, pasando a 38 mph (62 km/h) y realizando después una llamada de emergencia al señalero. Ningún tren descarriló ni hubo heridos; la línea se reparó y reabrió el 9 de junio de 2016.",
+ "causa_directa": "La línea quedó abierta al tráfico después de que el agua de inundación hubiera arrastrado el balasto de soporte bajo uno de los raíles en una longitud de 3 a 4 metros. Network Rail no trató adecuadamente los informes de vía dañada procedentes del público a través de los servicios de emergencia.",
+ "causas_sistemicas": "Network Rail no adoptó ninguna medida correctiva sustantiva tras un desprendimiento de vía anterior en el mismo lugar en agosto de 2012. El sistema de drenaje bajo la vía no pudo evacuar el caudal de la inundación repentina, el agua se dirigió hacia el terraplén por un solo lado y la reparación del terraplén de 2012 no resistió el flujo. Los controladores no escucharon con atención los mensajes críticos de seguridad, no dirigieron a los respondedores a la ubicación correcta, estos desconocían la vulnerabilidad del terraplén a inundaciones y no se impidió el paso del tercer tren pese a estar la línea bloqueada. La competencia de los controladores en comunicaciones críticas para la seguridad no se gestionaba adecuadamente (posible factor subyacente).",
+ "recomendaciones": [
+  "Network Rail: establecer medidas para reducir el riesgo de un nuevo desprendimiento de vía en Baildon, incluyendo evaluar obstrucciones o restricciones permanentes del drenaje desde el colector GUE/5, instalar un sistema de captación de agua de inundación a pie de línea y completar las alertas meteorológicas que activen la respuesta ante lluvias intensas.",
+  "Network Rail: desarrollar e implementar un sistema que permita a los controladores traducir rápidamente información geográfica o de código postal facilitada por terceros en información de ubicación en la vía, para dirigir eficazmente a los respondedores.",
+  "Network Rail: revisar cómo responden los controladores a las llamadas de emergencia sobre la seguridad de la línea, asegurando el registro y transmisión precisa de la información, incluyendo contacto directo con el iniciador de la llamada y el método más adecuado para las llamadas de emergencia GSM-R a los maquinistas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Incidentes de casi accidente; ningún tren descarriló y nadie resultó herido, aunque el maquinista del tercer tren quedó muy afectado. Velocidad máxima de la línea: 50 mph (80 km/h); el tercer tren pasó a 38 mph (62 km/h). Se identificaron además tres lecciones aprendidas: dos para el personal y jefes de sala de control sobre comunicaciones críticas para la seguridad y otra para los titulares de obligaciones sobre la obligación de notificar incidentes a la RAIB.",
+ "fecha": "2016-06-07",
+ "titulo_erail": "Other, 07-06-16, Baildon (United Kingdom)",
+ "ubicacion_erail": "Baildon",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.8502503,
+ "lng": -1.7537519,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Baildon",
+ "estacion": "Baildon"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-10359",
+ "pais": "CZ",
+ "erail_id": "CZ-10359",
+ "md_es": "md-es/CZ/2023/CZ-10359 - Final_report_Mirovice_Cimelice_CZ-10359.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-207/2023/DI",
+ "titulo": "Colisión del tren regional Os 7947 con un camión en el paso a nivel P509 entre Čimelice y Mirovice, con descarrilamiento",
+ "fecha_suceso": "2023-01-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "41,179",
+  "linea": "Zdice – Protivín",
+  "texto": "Paso a nivel P509 entre las estaciones de ferrocarril Čimelice y Mirovice, vía férrea de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de enero de 2023, el tren regional Os 7947 colisionó con un camión (tractor con remolque) en el paso a nivel P509, situado en el km 41,179 entre las estaciones de Čimelice y Mirovice, en la línea Zdice–Protivín. Tras la colisión, el coche de mando descarrilló por el bogie delantero. El suceso dejó 6 heridos y daños materiales por un importe de 10 690 540 Kč.",
+ "causa_directa": "Atascamiento del camión en la zona de peligro del paso a nivel causado por la maniobra de marcha atrás del conductor del camión en una calzada resbaladiza.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-01-18",
+ "titulo_erail": "Level crossing accident, 18-01-23, open line between Mirovice and Čimelice stations (Czech Republic) ",
+ "ubicacion_erail": "open line between Mirovice and Čimelice stations, the level crossing No. P509, km 41,179.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5099053,
+ "lng": 14.0343711,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mirovice",
+ "estacion": "Mirovice"
+}

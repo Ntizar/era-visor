@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-080410-281210-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-080410-281210-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0020/2010",
+ "titulo": "Colisión y descarrilamiento en maniobra de acoplamiento en la terminal de contenedores de Silla (Valencia)",
+ "fecha_suceso": "2010-04-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Silla",
+  "provincia": "Valencia",
+  "pk": null,
+  "linea": "300 Madrid Chamartín – Valencia Estació del Nord",
+  "texto": "Terminal de contenedores de Silla, vía 17"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 8 de abril de 2010, a las 11:25 h, durante una maniobra de acoplamiento en la terminal de contenedores de Silla (Valencia), el tractor de maniobras 310051 empujaba un corte de 9 vagones plataforma hacia otro corte de 27 vagones estacionados en la vía 17. Se produjo la colisión a 14 km/h tras recorrer 168 metros sin comunicación con el maquinista desde el inicio del retroceso. El impacto provocó el descarrilamiento de dos vagones y la muerte de un agente de maniobras que se encontraba entre los topes del material estacionado.",
+ "causa_directa": "La colisión y posterior descarrilamiento se debieron a que los intervinientes directos no cumplieron los artículos 615 (puntos 4 y 8) y 605 (punto 3) del Reglamento General de Circulación durante la maniobra. El agente fallecido se situó en un lugar inadecuado (entre los topes) en el momento de la colisión, incumpliendo el POP/20 punto 7.",
+ "causas_sistemicas": "Falta de grabación de las conversaciones por radiotelefonía en el centro logístico de Silla. Visibilidad reducida del maquinista al conducir empujando en trazado curvo. Comunicación no continuada ni permanente entre agentes de maniobras y personal de conducción durante la aproximación.",
+ "recomendaciones": [
+  "20/10-1 (destinatario: Adif): Insistir mediante acciones formativas dirigidas tanto al personal de conducción como a los agentes de maniobras en el estricto cumplimiento de las normas recogidas en el R.G.C. y en el procedimiento operativo de prevención POP/20 de Adif."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-04-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

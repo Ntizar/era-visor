@@ -1,0 +1,43 @@
+{
+ "id": "sk-md-zlatovce-181012",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/Zlatovce-181012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "12462/2013-SŽDD/z.17860",
+ "titulo": "Descarrilamiento del tren Mn 86650 en la estación de Zlatovce (República Eslovaca), 18.10.2012",
+ "fecha_suceso": "2012-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "NŽST Zlatovce",
+  "provincia": null,
+  "pk": "122,464",
+  "linea": "Púchov – Bratislava hl. st.",
+  "texto": "Desvío n.º 1, km 122,464, línea n.º 125 Púchov – Bratislava hl. st."
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "ZSSK CARGO (Železničná spoločnosť CARGO Slovakia, a.s.)",
+  "ZSSK Slovensko a.s."
+ ],
+ "resumen": "El 18.10.2012 a las 13:40 h se produjo un accidente grave de categoría A 2 por descarrilamiento del tren de mercancías Mn 86650 en la NŽST Zlatovce, en el desvío n.º 1, km 122,464, línea Púchov – Bratislava hl. st. Un vagón cisterna descarriló con ambos bogies y se desganchó de la composición; el maquinista detectó la anomalía y frenó de emergencia. El daño total provisional estimado fue de 28.770,88 €. Se produjo una interrupción total del tráfico en el tramo Trenčín – Zlatovce durante varias horas, con retrasos en 27 trenes de pasajeros y 4 de mercancías.",
+ "causa_directa": "Descarrilamiento del vagón como consecuencia de la acción de circunstancias adversas (código 990): probablemente una descarga momentánea de la rueda derecha del primer eje y su elevación al pasar por una curva a la izquierda de radio pequeño, seguida del ascenso del pestañón sobre la banda de rodadura del carril y posterior descarrilamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Para ŽSR: adoptar medidas para que, dentro de la actividad ordinaria de inspección realizada en ŽSR, la inspección se centre en el seguimiento de la circulación de trenes por parte de los empleados que participan en la preparación y establecimiento de rutas de tren.",
+  "Para el operador ZSSK CARGO: adoptar medidas para que se realicen inspecciones sobre la corrección, integridad y detalle de las revisiones que se efectúan en los trenes de mercancías de salida y llegada.",
+  "Comunicar el cumplimiento de las tareas impuestas, así como las medidas adoptadas, al MDVRR SR antes del 1.5.2013."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

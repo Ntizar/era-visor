@@ -1,0 +1,46 @@
+{
+ "id": "pl-5879",
+ "pais": "PL",
+ "erail_id": "PL-5879",
+ "md_es": "md-es/PL/2018/PL-5879 - raport_nr_pkbwk_06_2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/06/2019",
+ "titulo": "Colisión entre tren APM y turismo Volkswagen Passat en paso a nivel de la línea 71 Ocice – Rzeszów Główny, km 63,130",
+ "fecha_suceso": "2018-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "63,130",
+  "linea": "71 Ocice – Rzeszów Główny",
+  "texto": "Paso a nivel ferroviario-vial cat. C en el tramo Głogów Małopolski – Rzeszów Główny, cruce con carretera municipal n.º 121507R"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Przewozy Regionalne Sp. z o. o."
+ ],
+ "resumen": "El 19 de diciembre de 2018 a las 14:33, el tren APM n.º 32432 con servicio Rzeszów Główny – Stalowa Wola Południe colisionó con un turismo Volkswagen Passat en el paso a nivel ferroviario-vial de categoría C situado en el km 63,130 de la línea 71 Ocice – Rzeszów Główny. El conductor del turismo entró en el paso a nivel directamente antes del tren aproximante, pese a que la señalización luminosa y sonora estaba activada correctamente. La visibilidad del tren se vio obstruida por una furgoneta Ford Transit que esperaba para girar a la calle Warszawska. El suceso fue catalogado como accidente grave de categoría A20.",
+ "causa_directa": "La entrada del conductor de un vehículo Volkswagen Passat en el paso a nivel ferroviario-carretero de categoría C directamente antes del tren APM n.º 32432 que se aproximaba, con la señalización luminosa y sonora (SSP) activada por el tren funcionando correctamente.",
+ "causas_sistemicas": "1. La puesta en servicio del paso a nivel a pesar de la no ejecución de la fase II del proyecto de reconstrucción, sin restricciones en el tráfico. 2. La no adopción por parte del gestor de la infraestructura de acciones correctoras y preventivas derivadas del sistema de gestión de la seguridad como consecuencia del accidente cat. B20 ocurrido el 04.05.2018. Las inspecciones internas del paso a nivel realizadas por los gestores de la infraestructura y de la carretera no detectaron amenazas a la seguridad.",
+ "recomendaciones": [
+  "El gestor de la carretera, en colaboración con el gestor de la infraestructura ferroviaria, emprenderá acciones conjuntas para realizar la fase II ampliada del proyecto de reconstrucción que prevé la eliminación del cruce viario.",
+  "El gestor de la carretera y el gestor de la infraestructura ferroviaria emprenderán acciones encaminadas a eliminar otras irregularidades constatadas durante el procedimiento.",
+  "El gestor de la infraestructura ferroviaria PKP Polskie Linie Kolejowe S.A. reforzará la supervisión del cumplimiento del procedimiento PD-05 (Acciones correctoras y preventivas), en particular la adopción de acciones adecuadas tras la ocurrencia de sucesos ferroviarios.",
+  "El gestor de la infraestructura ferroviaria PKP Polskie Linie Kolejowe S.A. incluirá en sus inspecciones de pasos a nivel la verificación de la organización del tráfico rodado en la vía de acceso al paso a nivel con la normativa vigente.",
+  "El operador Przewozy Regionalne Sp. z o. o. garantizará el funcionamiento fiable del sistema de cámaras frontales en los vehículos de tracción y aumentará el número de inspecciones de los registros.",
+  "Los operadores ferroviarios emprenderán acciones para que las situaciones peligrosas en pasos a nivel sean comunicadas de forma continua por las tripulaciones y transmitidas a los gestores de la infraestructura.",
+  "Los gestores de la infraestructura analizarán de forma continua las situaciones peligrosas y, en los casos justificados, emprenderán acciones preventivas adecuadas en colaboración con los gestores de carreteras."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-12-19",
+ "titulo_erail": "Level crossing accident, 19-12-18, Glogów Malopolski - Rzeszów (Poland)",
+ "ubicacion_erail": "Glogów Malopolski - Rzeszów",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "uk-666",
+ "pais": "GB",
+ "erail_id": "UK-666",
+ "md_es": "md-es/UK/2009/100322_R052010_Hanger Lane_27032009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2010",
+ "titulo": "Casi accidente por SPAD y autorización insegura en la intersección de Hanger Lane, Metro de Londres",
+ "fecha_suceso": "2009-03-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "intersección de Hanger Lane (convergencia líneas District y Piccadilly)",
+  "texto": "Intersección de Hanger Lane entre Ealing Broadway y Ealing Common, oeste de Londres. Señal WM1."
+ },
+ "entidades": [
+  "London Underground Limited (LUL)"
+ ],
+ "resumen": "El tren 103 de la línea District en dirección este pasó la señal WM1 en peligro a baja velocidad cerca de la intersección de Hanger Lane. El operador informó al encargado de señalización desde Earls Court, quien le dio autorización para cruzar la intersección. Antes de que el tren se moviera, un tren de la línea Piccadilly en dirección oeste (tren 316) cruzó la intersección en itinerario en conflicto, creando potencial de colisión. El encargado de señalización no detectó la presencia del tren 316 y no pudo contactar con el operador del tren 103.",
+ "causa_directa": "El encargado de señalización dio al tren 103 la autorización para proceder hacia la intersección de Hanger Lane antes de que fuera seguro hacerlo.",
+ "causas_sistemicas": "Factores causales: el operador del tren 103 pasó la señal WM1 en peligro; el encargado de señalización no detuvo todos los trenes para proteger la intersección antes de autorizar al tren 103; el encargado de señalización estaba tomando medicación recetada que posiblemente afectó su concentración. Factores contribuyentes: presión de tiempo, carga de trabajo excesivo (dos puestos de control), y arreglos de comunicación insuficientes entre las salas de control de Earls Court y Baker Street. Factores subyacentes: diseño de desvíos y circuitos de vía en la intersección; reglas fragmentadas para incidentes con señales pasadas en peligro; arreglos insuficientes para mantener habilidades del personal en operaciones degradadas.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: LUL): Formalizar directrices u otras salvaguardias para asistir a los señaleros cuando un tren pasa una señal que protege un enlace en situación de peligro.",
+  "Recomendación 2 (destinatario: LUL): Utilizar técnicas de simulación (incluidos simuladores) para permitir a los señaleros practicar su respuesta en condiciones de funcionamiento degradado, incluida la comunicación con operadores de tren.",
+  "Recomendación 3 (destinatario: LUL): Mejorar los arreglos de formación, ensayo y auditoría del uso de habilidades de comunicación críticas para la seguridad, particularmente entre usuarios ocasionales.",
+  "Recomendación 4 (destinatario: servicio médico asesor de LUL): Reemitir orientación a los gerentes para aclarar las categorías de personal a las que se aplican restricciones laborales por tipos específicos de medicación.",
+  "Recomendación 5 (destinatario: servicio médico asesor de LUL): Considerar si al personal con restricciones médicas de tiempo de trabajo se le debería permitir trabajar algo distinto del horario estándar.",
+  "Recomendación 6 (destinatario: LUL): Volver a informar a su personal sobre procedimientos para exigir que la persona(s) directamente implicada(s) prepare un informe posterior al incidente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-03-27",
+ "titulo_erail": "Spad, 27/03/2009, LUL Eastbound District Line (United Kingdom)",
+ "ubicacion_erail": "LUL Eastbound District Line",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

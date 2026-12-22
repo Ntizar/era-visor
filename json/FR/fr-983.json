@@ -1,0 +1,50 @@
+{
+ "id": "fr-983",
+ "pais": "FR",
+ "erail_id": "FR-983",
+ "md_es": "md-es/FR/2010/Final-report-29072010-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2010-012",
+ "titulo": "Descarrilamiento de un tren de carbón el 29 de julio de 2010 en Bully-Grenay (62)",
+ "fecha_suceso": "2010-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bully-Grenay",
+  "provincia": "Pas-de-Calais (62)",
+  "pk": null,
+  "linea": "Arras–Dunkerque",
+  "texto": "Primer desvío de la estación de Bully-Grenay"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF",
+  "LORMAFER",
+  "EDF Trading Logistics",
+  "DGITM"
+ ],
+ "resumen": "El 29 de julio de 2010, el tren de mercancías 88214 descarriló al entrar en la estación de Bully-Grenay. El descarrilamiento fue provocado por el bloqueo de los dos primeros juegos de ruedas del primer vagón debido a un mal funcionamiento del distribuidor de freno, causado probablemente por partículas de adhesivo procedentes de un exceso de compuesto de sellado dejado durante la última reparación. La anomalía no fue detectada por el personal ni por los detectores automáticos antes del descarrilamiento.",
+ "causa_directa": "Mal funcionamiento del distribuidor de freno del primer vagón que provocó el bloqueo de los dos primeros juegos de ruedas, el vaciado de su banda de rodadura por el roce con el raíl y el posterior descarrilamiento en el primer desvío de la estación de Bully-Grenay. El mal funcionamiento fue probablemente debida a partículas sólidas procedentes de un exceso de compuesto de sellado dejado durante la última reparación del distribuidor.",
+ "causas_sistemicas": "Deficiencia en la calidad de las reparaciones de los distribuidores de freno por parte del taller LORMAFER. Falta de eficacia del sistema de vigilancia y detección de anomalías de trenes en servicio para detectar bloqueos de ejes. Ausencia de obligación europea de cualificación de talleres que reparan componentes críticos para la seguridad.",
+ "recomendaciones": [
+  "R1 (LORMAFER): Indicar explícitamente en la documentación de reparación de los distribuidores de freno que es necesario evitar cualquier exceso de productos adhesivos o de sellado, y que cualquier exceso debe eliminarse antes de volver a montar el dispositivo. Distribuir estos documentos y asegurar la aplicación de esta instrucción.",
+  "R2 (DGITM): Contribuir, a nivel europeo, a la creación y la implantación de un sistema obligatorio de cualificación y seguimiento de los talleres que trabajan en distribuidores de freno y, más en general, en los conjuntos más críticos para la seguridad.",
+  "R3 (RFF): Realizar una encuesta en los principales ferrocarriles europeos sobre el contenido, la densidad y la calidad de los sistemas de vigilancia y detección de los trenes en servicio (excepto líneas de alta velocidad) y estudiar los sistemas innovadores que se proyectan o se encuentran en desarrollo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-07-29",
+ "titulo_erail": "Train derailment, 29/07/2010, Bully-Grenay station; track n°2 (France)",
+ "ubicacion_erail": "Bully-Grenay station; track n°2",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4486544,
+ "lng": 2.7333896,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bully - Grenay",
+ "estacion": "Bully - Grenay"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-21-09-2018-20190527-ceske-budejovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 21.09.2018 20190527_Ceske_Budejovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3351/2018/DI",
+ "titulo": "Colisión de maniobra con tren estacionado y descarrilamiento en la estación de České Budějovice",
+ "fecha_suceso": "2018-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "České Budějovice",
+  "provincia": null,
+  "pk": "213,369",
+  "linea": "České Velenice frontera estatal – České Budějovice",
+  "texto": "Vía de estación n.º 6, pk 213,369"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de septiembre de 2018 a las 21:34 h, un vehículo ferroviario de tracción que realizaba una maniobra independiente colisionó con material rodante estacionado en la vía de estación n.º 6 de České Budějovice, provocando el descarrilamiento de un vehículo. El maquinista no respetó las condiciones de circulación según visibilidad pese a tener visibilidad ilimitada del material estacionado a solo 95,5 m. Se registraron 3 heridos y daños por 1 272 570 Kč.",
+ "causa_directa": "El modo de conducción del maquinista, tras poner en marcha el vehículo de tracción, en el que no se cumplieron las condiciones de circulación según las condiciones de visibilidad.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del transportista para la conducción del vehículo ferroviario de tracción por parte del maquinista durante la maniobra. Deficiencias en la comunicación por radio (uso de expresiones locales y abreviaturas, comunicaciones no oficiales) y en los procedimientos de solicitud y autorización de la maniobra.",
+ "recomendaciones": [
+  "Advertencia a la Autoridad Ferroviaria, al gestor de la infraestructura SŽDC y al operador ferroviario ČD: en cualquier maniobra en estaciones, especialmente grandes y con tipos antiguos de SZZ, prestar especial atención al cumplimiento y control de las obligaciones de los distintos empleados, incluidas las reglas de comunicación por radio y los procedimientos de solicitud y autorización de maniobras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9744387,
+ "lng": 14.4886059,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "České Budějovice",
+ "estacion": "České Budějovice"
+}

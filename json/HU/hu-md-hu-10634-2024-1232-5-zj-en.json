@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-hu-10634-2024-1232-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2024/hu-10634 - 2024-1232-5_zj_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-1232-5",
+ "titulo": "Incidente ferroviario por aproximación de trenes en Martonvásár, Hungría, 7 de noviembre de 2024",
+ "fecha_suceso": "2024-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Martonvásár",
+  "provincia": null,
+  "pk": null,
+  "linea": "Tárnok - Martonvásár",
+  "texto": "Estación de Martonvásár, Vía IV"
+ },
+ "entidades": [
+  "MÁV Passenger Transport Ltd.",
+  "MÁV Pályaműködtetési Zrt."
+ ],
+ "resumen": "El 7 de noviembre de 2024 a las 10:10, el tren nº 3815 partió sin autorización de la estación de Martonvásár, pasó la señal de salida «K4» en situación de peligro y forzó dos agujas abiertas, entrando en la vía equivocada. En ese momento el tren nº 3542 se aproximaba en sentido contrario. El maquinista del tren nº 3815 activó el freno de servicio y, al pasar la señal de entrada «B», el sistema de control de tren activó el freno de emergencia, deteniendo el tren a 515 metros del tren contrario. El maquinista del tren nº 3542 también detuvo su tren al advertir la presencia de otro tren en la misma vía.",
+ "causa_directa": "Factor humano relacionado con el maquinista del tren nº 3815, quien carecía de conocimientos técnicos suficientes sobre ETCS y no mantuvo una conciencia situacional adecuada. Partió sin autorización y pasó la señal de salida en situación de peligro.",
+ "causas_sistemicas": "El sistema de formación no proporcionó al maquinista el nivel necesario de conocimientos de ETCS para utilizar el equipo con confianza. MÁV Passenger Transport Ltd. no ha desarrollado procedimientos para garantizar que el sistema de control de tren se seleccione de conformidad con la normativa.",
+ "recomendaciones": [
+  "BA2024-1232-5-01: Se recomienda al Departamento de Autoridad Ferroviaria del KBM (implantación: MÁV Pályaműködtetési Zrt.) la instalación de una solución técnica en las vías de recepción de estaciones equipadas para control de tren de 75 Hz, que garantice la entrada de señal incluso en caso de cambio de cabina de locomotora desde la dirección de circulación opuesta, sin necesidad de operar el equipo de seguridad, para que el sistema aplique el frenado de emergencia al pasar la señal de salida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3204969,
+ "lng": 18.7809621,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Martonvásár",
+ "estacion": "Martonvásár"
+}

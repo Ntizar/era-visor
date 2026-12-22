@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c2-08r-report-010308",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C2_08R_Report-010308.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C2/2008R",
+ "titulo": "Descarrilamiento de un vagón de ácido fosfórico en Ykspihlaja, Kokkola (Finlandia), el 1 de marzo de 2008",
+ "fecha_suceso": "2008-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ykspihlaja",
+  "provincia": "Kokkola",
+  "pk": null,
+  "linea": "vía industrial 044c",
+  "texto": "Vía industrial 044c en Ykspihlaja, Kokkola; colisión con desvío de seguridad (raiteensulku) situado sobre la vía"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "OnePoint Oy",
+  "Yara Suomi Oy"
+ ],
+ "resumen": "El 1 de marzo de 2008 a las 6:12 se produjo un accidente de maniobras en una vía industrial de Ykspihlaja, Kokkola. Una unidad de maniobras compuesta por una locomotora diésel Dv12 y 19 vagones cisterna de ácido fosfórico, empujados por la locomotora, embistió un desvío de seguridad situado sobre la vía. El bogie del primer vagón descarriló tras la colisión. No hubo daños personales ni daños medioambientales.",
+ "causa_directa": "La unidad de maniobras no logró detenerse antes del desvío de seguridad situado en la vía. La colisión se debió a un error de apreciación cometido por el jefe de maniobras y a una comunicación deficiente entre el jefe de maniobras y el maquinista.",
+ "causas_sistemicas": "Acumulación de nieve y hielo en los aparatos de freno de los vagones, originada porque el ácido fosfórico se carga a alta temperatura (+50 °C), lo que derrite la nieve y el agua se filtra hacia los frenos sin protección y se congela, debilitando la eficacia de la frenada.",
+ "recomendaciones": [
+  "[S250] Durante las maniobras, el maquinista debería ser informado claramente sobre obstáculos en la vía, como desvíos de seguridad.",
+  "Deben evitarse riesgos innecesarios al conducir hacia desvíos de seguridad u otros obstáculos en la vía; es mejor dejar distancia suficiente que intentar conducir casi hasta el contacto con un obstáculo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

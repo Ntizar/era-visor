@@ -1,0 +1,37 @@
+{
+ "id": "es-md-if-190112-271112-ciaf-asturias",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF-190112-271112-CIAF_ASTURIAS.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0006/2012",
+ "titulo": "Descarrilamiento de tren de mercancías 9561 de Feve en Parres (Asturias), PK 378+049, línea Oviedo–Santander",
+ "fecha_suceso": "2012-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Soto de Dueñas",
+  "provincia": "Asturias",
+  "pk": "378+049",
+  "linea": "21 Oviedo – Santander",
+  "texto": "PK 378+049, entre las estaciones de Soto de Dueñas y Arriondas, municipio de Parres, en curva con radio de 120 m"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 19 de enero de 2012 a las 07:03 h, el tren de mercancías 9561 de Feve, procedente de El Berrón con destino Santander, descarrilla en el PK 378+049 de la línea 21 Oviedo–Santander, entre las estaciones de Soto de Dueñas y Arriondas (Asturias). Descarrilan siete de los veinte vagones de la composición, produciéndose el fraccionamiento del convoy en tres partes. No se producen daños personales. El maquinista presentaba tasa de alcoholemia positiva y circulaba a 70 km/h por una curva con limitación permanente de velocidad a 40 km/h.",
+ "causa_directa": "Exceso de velocidad del tren al circular por una curva con limitación permanente de velocidad a 40 km/h, por incumplimiento de las órdenes dadas por las señales al personal de conducción.",
+ "causas_sistemicas": "Ingestión de bebidas alcohólicas por parte del maquinista (alcoholemia positiva), incumplimiento de la normativa de Feve y del Reglamento del Sector Ferroviario en materia de velocidad, atención a la vía y señales, y ajuste de la marcha al libro itinerario.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Considerando adecuadas las medidas adoptadas, no se establecen recomendaciones. El maquinista fue sancionado con 45 días de suspensión de empleo y sueldo e inhabilitación definitiva para servicios relacionados con circulaciones en línea.",
+ "fecha": "2012-01-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

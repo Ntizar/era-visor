@@ -1,0 +1,43 @@
+{
+ "id": "hu-10158",
+ "pais": "HU",
+ "erail_id": "HU-10158",
+ "md_es": "md-es/HU/2020/HU-10158 - 2020-0564-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0564-5",
+ "titulo": "Paso de señal de salida en posición «Alto» por fallo de freno tras liberación forzosa del dispositivo, Püspökladány (Hungría)",
+ "fecha_suceso": "2020-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Püspökladány",
+  "provincia": null,
+  "pk": "25+84",
+  "linea": null,
+  "texto": "Vía II de la estación de Püspökladány; el tren se detuvo finalmente en el pk 25+84 cerca de la parada Püspökladány-Vásártér"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Vasúti Személyszállító Zrt"
+ ],
+ "resumen": "El 14 de junio de 2020, el tren de pasajeros 6417 (Biharkeresztes–Püspökladány), compuesto por un coche motor serie 416, sufrió la avería de la válvula de freno electropneumática al deslizarse un cable con pinza de contacto, lo que provocó una frenada de emergencia antes de la señal de entrada a Püspökladány. El maquinista no identificó la avería, forzó la liberación del freno y puso en marcha el tren con presión de tubería principal a 0 bar. Al entrar en la estación, no pudo detener el tren mediante el freno automático ni el freno RET (accionado incorrectamente), pasando la señal de salida en posición «Alto» a unos 23 km/h. El regulador de tráfico desvió el tren hacia la línea 128 y cerró manualmente la barrera automática SR2. El tren se detuvo finalmente en el pk 25+84, cerca de la parada Püspökladány-Vásártér.",
+ "causa_directa": "El maquinista, sin evaluar adecuadamente la situación, forzó el desbloqueo del dispositivo de freno y puso su tren en marcha con la válvula de freno del freno automático inoperativa y con una presión en la línea principal de 0 bar.",
+ "causas_sistemicas": "Los conocimientos de tipo vigentes de los maquinistas y décadas de experiencia no reflejan necesariamente un manejo seguro de los vehículos; sus conocimientos no son en todos los casos de nivel competencial. No se realizó la gran reparación del tren en el plazo prescrito.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-14",
+ "titulo_erail": "SPAD, 14/6/2020, Püspökladány station",
+ "ubicacion_erail": "Püspökladány station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": "Not in original export from ERAIL (TBC)",
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3279281,
+ "lng": 21.1285324,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Püspökladány",
+ "estacion": "Püspökladány"
+}

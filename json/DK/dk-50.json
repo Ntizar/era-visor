@@ -1,0 +1,46 @@
+{
+ "id": "dk-50",
+ "pais": "DK",
+ "erail_id": "DK-50",
+ "md_es": "md-es/DK/2006/DK 27.02.2006 20060227_Pederstrup.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "610-000032",
+ "titulo": "Colisión entre un tren y un camión en el paso a nivel 39 de Pederstrup el 27 de febrero de 2006",
+ "fecha_suceso": "2006-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pederstrup",
+  "provincia": null,
+  "pk": "17,466",
+  "linea": "Odense–Svendborg (tramo Årslev–Ringe)",
+  "texto": "Paso a nivel n.º 39, municipio de Pederstrup, entre Årslev y Ringe"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El 27 de febrero de 2006, un camión alemán con remolque intentaba girar a la izquierda en Pederstrup cuando quedó atrapado en el paso a nivel n.º 39 al activarse las barreras, que cayeron sobre el techo del remolque. El tren 2840 de DSB, que circulaba a 97 km/h desde Årslev hacia Svendborg, no pudo detenerse a tiempo pese a la frenada de emergencia iniciada unos 180 m antes del paso a nivel, colisionando con el camión a unos 55 km/h. El MQ 4922 descarriló en el primer bogie y resultó gravemente dañado. Un pasajero resultó levemente herido.",
+ "causa_directa": "Un camión con remolque quedó atrapado en el paso a nivel al no poder completar el giro a la izquierda por la insuficiencia del espacio, y el tren chocó contra él tras una frenada de emergencia insuficiente para evitar la colisión.",
+ "causas_sistemicas": "No se había evaluado si la geometría de la entrada permitía el giro de este tipo de vehículos; el maquinista hablaba por teléfono móvil mientras debía observar señales, lo que pudo distraerle de la luz amarilla fija en la señal del paso a nivel al ver la indicación 'positiva' de la señal F; el paso a nivel no estaba conectado a un sistema de parada de trenes ATC; la Dirección de Carreteras no tuvo ocasión de evaluar la conexión carretera ni realizó evaluación de seguridad tras la actualización de velocidad del paso a nivel.",
+ "recomendaciones": [
+  "Que la Autoridad de Transporte (Trafikstyrelsen) analice si es defendible permitir el uso del teléfono móvil al tiempo que deban realizarse la observación de señales y/o otras funciones de conducción relacionadas con la seguridad, y que se adopten medidas correspondientes.",
+  "Que la Autoridad de Transporte (Trafikstyrelsen) analice las ventajas en materia de seguridad ferroviaria de incorporar generalmente los pasos a nivel en tramos con sistemas de detención de trenes a dichos sistemas, y que se adopten medidas correspondientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-02-27",
+ "titulo_erail": "Level crossing accident, 27-02-06, Pederstrup, overkørsel 39 (Denmark)",
+ "ubicacion_erail": "Pederstrup, overkørsel 39",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.2833897,
+ "lng": 10.4860425,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pederstrup",
+ "estacion": "Pederstrup"
+}

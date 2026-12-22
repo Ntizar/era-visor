@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-forelobig-redegorelse-30-01-2012-marslev-07-11-2011-enclosur",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/Forelobig_redegorelse_30_01_2012_Marslev_07_11_2011_enclosure 1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "611-2011-23",
+ "titulo": "Paso de señal en stop por tren IC4 (Lyntog 47) en Marslev, Dinamarca, el 7 de noviembre de 2011",
+ "fecha_suceso": "2011-11-07",
+ "tipo_informe": "interino",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Marslev",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nyborg–Odense",
+  "texto": "Entre las señales AM 2153 y AM 2173, dirección Nyborg–Odense. El tren pasó la señal AM 2173 en stop a ~131 km/h y se detuvo 651 m después de la señal."
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El tren IC4 Lyntog 47 (MG5627) pasó la señal AM 2173 en posición «stop» a unos 131 km/h en la estación de Marslev, Detuvose a 651 metros de la señal y a 374 metros detrás de un tren de mercancías (G9233) que estaba detenido ante la señal I. La deceleración fue anómala: el tren empleó unos 2800 metros para frenar desde 180 km/h, cuando lo normal es menos de 2000 metros. Se constató que raíles especialmente resbaladizos, el bloqueo de ruedas del sistema WSP, el freno magnético de raíl desconectado y la falta de datos válidos hacia el sistema ATC fueron las causas principales del incidente.",
+ "causa_directa": "Raíles especialmente resbaladizos combinados con la funcionalidad del sistema WSP (bloqueo total/parcial de ruedas), frenos MG desconectados y datos faltantes (velocidad real y distancia recorrida) hacia el sistema ATC provocaron que el tren no se detuviera antes de la señal AM 2173 en stop.",
+ "causas_sistemicas": "El sistema WSP del IC4 no puede garantizar la ausencia de bloqueo total/parcial de ruedas en condiciones de gran resbalamiento; el bloqueo de ruedas genera registro defectuoso de distancia y velocidad, impidiendo al ATC intervenir correctamente; no existe conexión serie entre el ordenador del tren y el ATC para informar de pérdida de capacidad de frenado; un error de traducción danés en la orden de precaución pudo contribuir a que el freno MG estuviera desconectado; discrepancia en el diámetro de rueda registrado entre la computadora de frenado y el sistema ATC.",
+ "recomendaciones": [
+  "A Trafikstyrelsen (Dirección de Transporte): tener en cuenta que el sistema WSP de los IC4 no garantiza la ausencia de bloqueo total o parcial de ruedas en condiciones especialmente resbaladizas al restablecer el IC4 en servicio.",
+  "A Trafikstyrelsen: tener en cuenta que el bloqueo total o parcial de ruedas produce registro deficiente de la distancia recorrida y velocidad real durante la frenada en condiciones resbaladizas.",
+  "A Trafikstyrelsen: tener en cuenta que la ausencia de datos hacia el ATC sobre distancia recorrida y velocidad real puede impedir que el sistema de seguridad intervenga como se espera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe preliminar versión actualizada (30.1.2012). Investigación en curso. Suceso similar previo el 4 de noviembre de 2011 en Høje Tåstrup con otro IC4 (MG 5643).",
+ "fecha": "2011-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

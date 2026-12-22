@@ -1,0 +1,42 @@
+{
+ "id": "cz-4934",
+ "pais": "CZ",
+ "erail_id": "CZ-4934",
+ "md_es": "md-es/CZ/2015/CZ 30.09.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3110/2015/DI",
+ "titulo": "Colisión de maniobra empujada con coche estacionado y descarrilamiento en apartadero Doly Bílina – úpravna uhlí Ledvice",
+ "fecha_suceso": "2015-09-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Doly Bílina – úpravna uhlí Ledvice",
+  "provincia": null,
+  "pk": "2,672",
+  "linea": "ramal de Ledvice",
+  "texto": "apartadero Doly Bílina – úpravna uhlí Ledvice, vía de servicio n.º 17, pk 2,672"
+ },
+ "entidades": [
+  "SD - Kolejová doprava, a.s."
+ ],
+ "resumen": "El 30 de septiembre de 2015 a las 0:55 h, una maniobra empujada colisionó con un coche de una composición estacionada en la vía de servicio n.º 17 del apartadero Doly Bílina – úpravna uhlí Ledvice (pk 2,672), provocando el descarrilamiento. El jefe de maniobras inició la maniobra sin comprobar si había objetos en la vía y no adaptó la velocidad a la visibilidad disponible. El suceso se clasificó como accidente grave con un fallecido (el jefe de maniobras) y daños materiales de 2 621 896 CZK.",
+ "causa_directa": "Inicio de la maniobra sin que el jefe de maniobras comprobara si en la ruta prevista había objetos en las vías, y no adaptación de la velocidad de circulación a la visibilidad del jefe de maniobras en la cabeza de la sección empujada, con la consiguiente no garantía de la seguridad de la maniobra.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos en la maniobra por parte del jefe de maniobras. Se constataron además incumplimientos normativos previos del gestor SD-KD: dispositivo RDST averiado durante 45 días sin registrarse la reparación, falta de incorporación de disposiciones legales en normativas internas, uso de expresiones no definidas («založíme») que podían inducir a error sobre el estado de la vía, y maquinista sin cuerda el reloj del velocímetro.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria checa no emitió recomendaciones de seguridad dado que el gestor SD-KD ya adoptó medidas correctoras tras el suceso (reducción de velocidades, instalación de telemetría, formación de empleados). El dispositivo RDST estaba averiado desde el 16 de agosto de 2015 por impacto de rayo y la reparación se encargó el 10 de septiembre de 2015, 45 días después.",
+ "fecha": "2015-09-30",
+ "titulo_erail": "Trains collision, 30-09-15, Svetec station; Doly Bílina siding (Czech Republic)",
+ "ubicacion_erail": "Svetec station; Doly Bílina siding",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5790201,
+ "lng": 13.7976363,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Světec",
+ "estacion": "Světec"
+}

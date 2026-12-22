@@ -1,0 +1,48 @@
+{
+ "id": "no-md-2010-02-nationaltheatret-070609",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-02 Nationaltheatret-070609.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/02",
+ "titulo": "Incendio en tren exprés 3744 en la estación Nationaltheatret (Oslo), Noruega, el 7 de junio de 2009",
+ "fecha_suceso": "2009-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Nationaltheatret",
+  "provincia": null,
+  "pk": null,
+  "linea": "Túnel de Oslo",
+  "texto": "Vía 1 de la estación Nationaltheatret, túnel de Oslo"
+ },
+ "entidades": [
+  "Flytoget AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El tren exprés número 3744 fue detenido en la estación Nationaltheatret debido a problemas con el sistema de señalización en el túnel de Oslo. Tras desalojar a los pasajeros y esperar unos 20 minutos, durante la maniobra de cambio de sentido se detectó un incendio en la parte superior de la columna de equipajes de uno de los vestíbulos del tren. El incendio se originó en un monitor situado bajo el conducto de ventilación, atravesó la pared de separación hacia el canal de ventilación y el humo se propagó rápidamente a las zonas de pasajeros a través del sistema de ventilación en solo unos 4 minutos. No hubo daños personales ni daños en la infraestructura.",
+ "causa_directa": "El incendio se inició en uno de los monitores situados en la parte superior de las columnas de equipajes de los vestíbulos del tren debido a una sobrecarga eléctrica, y atravesó la pared de separación hacia el conducto de ventilación del tren, intensificándose y propagando humo a las zonas de pasajeros a través del sistema HVAC.",
+ "causas_sistemicas": "El peligro de instalar monitores como posible fuente de incendio bajo el conducto de ventilación no fue identificado en los análisis de riesgo realizados durante las fases de diseño, construcción y aprobación del tren, por lo que no se estableció resistencia al fuego suficiente en la pared de separación. Los monitores y su suministro de energía no estaban clasificados como críticos en el sistema de gestión de seguridad de Flytoget AS, por lo que no se realizaron análisis de riesgo propios en la sustitución de los monitores en 2003 y 2008/09. La tasa de fallos algo elevada de los monitores e inversores tampoco fue priorizada para análisis exhaustivos antes del incendio.",
+ "recomendaciones": [
+  "JB 2010/02T: Que la Inspección Ferroviaria Estatal (Statens jernbanetilsyn) informe a las empresas ferroviarias sobre la deficiencia en la identificación de peligros related to fire sources under ventilation ducts, para que realicen ajustes pertinentes en su gestión de seguridad.",
+  "JB 2010/03T: Que la Inspección Ferroviaria Estatal ordene a las empresas ferroviarias evaluar si las directrices para el uso de teléfonos GSM-R deben mejorarse y si el personal debe recibir formación adicional para llamadas de emergencia en situaciones alternativas.",
+  "JB 2010/04T: Que la Inspección Ferroviaria Estatal ordene a Jernbaneverket evaluar si la ubicación de los detectores de incendio y/o la señalización en estaciones con planes propios de incendio debe mejorarse.",
+  "JB 2010/05T: Que la Inspección Ferroviaria Estatal ordene a las empresas ferroviarias evaluar si las visitas periódicas a estaciones con planes propios de alarma de incendio y evacuación deben ser obligatorias como parte de los requisitos de competencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9155792,
+ "lng": 10.7319265,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nationaltheatret",
+ "estacion": "Nationaltheatret"
+}

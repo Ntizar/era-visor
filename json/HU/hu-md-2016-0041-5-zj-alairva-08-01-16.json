@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2016-0041-5-zj-alairva-08-01-16",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0041-5_zj_alairva_08-01-16.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0041-5",
+ "titulo": "Descarrilamiento de tren de mercancías en el desvío n.º 553 de la clasificación de Ferencváros Keleti (Hungría)",
+ "fecha_suceso": "2016-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ferencváros (Desvío n.º 553 de la clasificación de Keleti)",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 553 de la clasificación de Ferencváros Keleti, cruce de la primera aguja"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El tren de mercancías n.º 90770 descarriló con 2 ejes en el desvío n.º 553 al salir de la clasificación de Ferencváros Keleti. La causa fue un calzo de fijación (tope de seguridad contra el arrastre) colocado bajo la rueda del coche 7 que no fue retirado antes de la salida. El maniobrador retiró prematuramente los topes existentes y, al acoplar los grupos de vagones, el clasificador colocó uno nuevo en posición inadecuada sin comunicarlo a nadie. El tope se atascó en la aguja n.º 553 durante la salida, provocando el descarrilamiento.",
+ "causa_directa": "Un calzo de fijación (tope de seguridad contra el arrastre) colocado bajo la rueda delantera izquierda del coche 7 no fue retirado antes de la salida del tren; al ponerlo en marcha, el tope se atascó en el cruce de la aguja n.º 553 y provocó el descarrilamiento del coche 7.",
+ "causas_sistemicas": "El maniobrador retiró prematuramente los topes de seguridad basándose en su rutina y en la creencia errónea de que ya los había retirado. El clasificador de vagones, con solo 6 meses de experiencia, colocó el tope en un lugar inadecuado y no comunicó su ubicación a nadie. No existe un dispositivo de señalización que permita percibir visualmente a distancia la aplicación de topes de seguridad bajo los vehículos, pese a que accidentes similares anteriores (Komárom 2006, Vámosgyörk 2009, Fényeslitke 2010, Debrecen 2011) motivaron recomendaciones al respecto que no fueron implementadas por MÁV Zrt.",
+ "recomendaciones": [
+  "Se considera necesaria la ejecución de la recomendación BA2006-048-5-01: introducir un dispositivo o señal que haga la aplicación del tocon de fijación claramente perceptible también a distancia (dirigida a MÁV Zrt.)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-01-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

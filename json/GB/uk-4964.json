@@ -1,0 +1,52 @@
+{
+ "id": "uk-4964",
+ "pais": "GB",
+ "erail_id": "UK-4964",
+ "md_es": "md-es/UK/2015/UK 07.11.2015 Knaresborough.md",
+ "modelo": "qwen4-max",
+ "expediente": "16/2016",
+ "titulo": "Descarrilamiento de un tren de pasajeros de Northern Rail en las agujas 3A a la entrada de la estación de Knaresborough",
+ "fecha_suceso": "2015-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Knaresborough",
+  "provincia": null,
+  "pk": null,
+  "linea": "York–Leeds vía Harrogate (tramo «Harrogate single» entre Cattal y Knaresborough)",
+  "texto": "Extremo «A» de las agujas 3 (agujas 3A), cruzamiento donde la línea simple Cattal–Knaresborough se convierte en doble vía, en la aproximación a la estación de Knaresborough; el tren circulaba de Cattal hacia Knaresborough por la «Harrogate single», protegido por la señal K10 situada a unos 205 m de la punta de las agujas"
+ },
+ "entidades": [
+  "Northern Rail",
+  "Network Rail",
+  "Rail Accident Investigation Branch (RAIB)",
+  "Office of Rail and Road (ORR)"
+ ],
+ "resumen": "A las 07:22 del 7 de noviembre de 2015, el servicio de pasajeros de Northern Rail de las 06:52 de York a Harrogate (tren 2C07, formado por dos unidades diésel clase 150 de 2 coches) descarriló en el extremo «A» de las agujas 3, en la aproximación a la estación de Knaresborough. Descarrilaron los cinco bogies delanteros y se produjeron daños en el tren y en la vía, sin heridos entre la tripulación ni los cinco pasajeros. El operador de señales del puesto de Knaresborough había autorizado al tren a rebasar la señal K10 en peligro sin comprobar el indicador de posición de las agujas, que se encontraban en condición insegura, e interpretó erróneamente que poder invertir la palanca de la señal significaba que la ruta estaba correctamente establecida. Quien operaba el puesto ese día era un gestor de operaciones móviles, cuyo cometido principal es responder a averías e incidentes y que opera puestos de señales con poca frecuencia. La línea se reabrió a las 12:58 del 8 de noviembre de 2015.",
+ "causa_directa": "El operador de señales autorizó al tren a pasar la señal K10 en peligro sin asegurarse de que las agujas 3A estuvieran correctamente ajustadas y bloqueadas: no comprobó el indicador de posición de agujas del puesto y creyó erróneamente que la posibilidad de invertir la palanca de la señal probaba que la ruta estaba establecida y era segura.",
+ "causas_sistemicas": "El operador de señales (un gestor de operaciones móviles que operaba puestos de señales con poca frecuencia) carecía de un conocimiento completo del funcionamiento del puesto de señales de Knaresborough, posiblemente por una formación inicial deficiente o por un mantenimiento insuficiente de sus conocimientos. Factor subyacente: la falta de solidez del sistema de gestión de competencias de Network Rail para los «no operadores de señales», es decir, personal cuya función principal no es operar puestos de señales pero que ocasionalmente debe hacerlo. También se destaca la importancia de investigar las averías repetidas de desvíos como posible indicio de una causa subyacente.",
+ "recomendaciones": [
+  "A Network Rail: revisar si los cambios introducidos recientemente en el manual de operaciones han conseguido que los no operadores de señales mantengan el nivel de conocimientos y experiencia requerido.",
+  "Punto de aprendizaje: en explotación degradada, cuando el enclavamiento está total o parcialmente ausente, los operadores de señalización deben asegurarse de que la vía esté correctamente establecida antes de autorizar el paso de un tren.",
+  "Punto de aprendizaje: ante un acontecimiento inesperado, los operadores de señalización deben detenerse y reflexionar antes de intentar recuperar la situación, ya que puede haber trampas en la acción aparentemente obvia.",
+  "Punto de aprendizaje: que sea posible invertir la palanca de una señal luminosa que no llega a liberarse nunca debe interpretarse como prueba de que todos los desvíos por delante están correctamente establecidos y bloqueados.",
+  "Punto de aprendizaje: el personal responsable del mantenimiento de la vía debe estar alerta e investigar las averías repetidas de desvíos, pues pueden ser precursoras de un suceso más grave.",
+  "Punto de aprendizaje para los conductores: al ser autorizados a pasar una señal en peligro, prepararse en la aproximación a los desvíos, respetar la velocidad máxima de 15 mph y comprobar, cuando sea posible, la posición de los desvíos (GE/RT8000/S5); en caso de emergencia, detener el tren por los medios más rápidos y comunicarlo al operador de señalización cuanto antes mediante el botón de Railway Emergency Call del GSM-R (GE/RT8000/TW1 y GE/RT8000/M1)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "En marzo de 2016 Network Rail reeditó el manual de operaciones para el personal encargado de operar equipos de señalización y en abril de 2016 inició una revisión integral de la gestión de competencias de sus operadores de señales; estas acciones evitaron recomendaciones adicionales. Las estaciones de Cattal, Knaresborough y Starbeck se sitúan respectivamente a 10 millas 17 cadenas, 16 millas 50 cadenas y 18 millas 27 cadenas de York. Parte del texto del informe (secuencia de eventos y análisis) no estaba disponible.",
+ "fecha": "2015-11-07",
+ "titulo_erail": "Train derailment, 07-11-15, Knaresborough (United Kingdom)",
+ "ubicacion_erail": "Knaresborough",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.0090258,
+ "lng": -1.4703169,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Knaresborough",
+ "estacion": "Knaresborough"
+}

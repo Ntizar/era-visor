@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-280413-200514-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_280413_200514_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0035/2013",
+ "titulo": "Colisión por alcance entre automotores 2901 y 2905 del tren 7601 entre los apeaderos de Otero y La Mata de la Riba (León)",
+ "fecha_suceso": "2013-04-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "León",
+  "pk": "26+700",
+  "linea": "790 RAM Aranguren – Asunción Universidad",
+  "texto": "Plena vía PK 26+700, entre los apeaderos de Otero y La Mata de la Riba, municipio de Vegaquemada, tramo Matallana – Balmaseda Empalme, pendiente del 20‰ en curva a derecha"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 28 de abril de 2013 a las 09:58 h, el tren de viajeros 7601 de Renfe Operadora, compuesto por los automotores 2905 (cabeza) y 2901 (cola), circulaba por la línea 790 de ancho métrico entre los apeaderos de Otero y La Mata de la Riba (León). El automotor 2901 presentaba fallos eléctricos que provocaron paradas de urgencia sucesivas. Tras desacoplar el 2901 para remolcarlo con freno, el maquinista no realizó correctamente las operaciones y puso en marcha solo el 2905, quedando el 2901 en deriva por la fuerte pendiente (20‰). El 2905 se detuvo por frenado de emergencia y el 2901 lo alcanzó por detrás, produciéndose la colisión. Se produjeron siete heridos leves.",
+ "causa_directa": "Fallo humano del maquinista que no realizó correctamente la secuencia de operaciones para realizar el remolcado del automotor 2901 con freno, conforme al Manual Básico de Maquinista.",
+ "causas_sistemicas": "No realizó la prueba de freno parcial, incumpliendo el artículo 4.04.05 del Anexo IX del Reglamento de Circulación de Trenes. No observó el tren durante la marcha en plena vía para ver si circulaba completo, incumpliendo el artículo 9.03.00 del Anexo IX del Reglamento de Circulación de Trenes. La declividad de la zona (20‰) favoreció la deriva y la colisión.",
+ "recomendaciones": [
+  "35/13-1 (destinatario: Renfe Operadora): En la formación y reciclaje del personal de conducción, realizar simulaciones de las operaciones con el material rodante en situaciones de incidentes o averías del mismo, comprobando que conocen las actuaciones previas a cualquier movimiento del material y que se aplican estrictamente las normas técnicas de material y circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-04-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

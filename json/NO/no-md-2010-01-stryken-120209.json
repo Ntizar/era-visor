@@ -1,0 +1,43 @@
+{
+ "id": "no-md-2010-01-stryken-120209",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-01 Stryken-120209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/01",
+ "titulo": "Accidente ferroviario grave en la estación de Stryken, línea de Gjøvik, por nieve y hielo en la vía",
+ "fecha_suceso": "2009-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stryken stasjon",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea de Gjøvik",
+  "texto": "Estación de Stryken, campo de vías B, vía 2"
+ },
+ "entidades": [
+  "NSB Gjøvikbanen AS",
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 12 de febrero de 2009, el tren de mercancías 5512 (324 m) entró en la vía 2 de la estación de Stryken para cruzar con el tren local 233. El tren de mercancías era 13 metros más largo que la vía 2, por lo que el último vagón quedó obstruyendo el campo de vías B. Debido a la nieve y el hielo en los raíles, este campo de vías se indicó como libre, se cambió el desvío y se puso la señal de salida en «vía libre» para el tren local 233. El maquinista del tren local detectó la obstrucción e informó al jefe de maniobras, quien puso la señal en parada y realizó una liberación de emergencia. No se produjeron daños ni heridos, pero la comisión decidió investigar el suceso.",
+ "causa_directa": "La nieve compacta en la junta entre las traviesas, el raíl, la tabla de madera y la pestaña de la rueda formó hielo duro capaz de soportar carga mecánica. La rueda fue elevada por encima de la cabeza del raíl y el impacto transmitió un componente de fuerza lateral, provocando el descarrilamiento.",
+ "causas_sistemicas": "La nieve húmeda y fundible fue prensada por el desbrozador de nieve en la abertura entre el raíl y la tabla de madera. El calor por radiación al mediodía fundió la nieve, y la pérdida de calor por radiación durante la tarde/noche congeló el agua en una estructura mecánicamente dura. La nieve no había sido desplazada por tráfico ni limpiada antes de la congelación. Además, el campo de vías ocupado no se detectó como ocupado debido a la nieve y el hielo en los raíles.",
+ "recomendaciones": [
+  "Que la Autoridad Ferroviaria de Noruega (Statens Jernbanetilsyn) ordene a Jernbaneverket que realice una evaluación sobre si las rutinas de notificación de la organización de explotación son suficientes para que el director de tráfico pueda determinar si debe mantenerse la circulación normal de trenes o si deben aplicarse restricciones.",
+  "Revisar las normas y la preparación invernal en cuanto a las rutinas de notificación al director de tráfico sobre las vías que no se han despejado de nieve para cerrarlas al cruce de trenes.",
+  "Remisión a recomendaciones anteriores: Informe JB 2008/02 (n.º 2008/05T), Informe JB 2009/10 (n.º 2009/20T), Informe JB 2008/05 (n.º 2008/12T)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-110713-251114-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_110713_251114_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0052/2013",
+ "titulo": "Conato de colisión por rebase indebido de señal en la estación de Lleida Pirineus (Lleida)",
+ "fecha_suceso": "2013-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Lleida Pirineus",
+  "provincia": "Lleida",
+  "pk": "183+728",
+  "linea": "200 Madrid Chamartín - Barcelona Estació de França",
+  "texto": "Señal S2/4A, vía 4, tramo Lleida Pirineus – Puigverd Artesa"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 11 de julio de 2013 a las 19:59 h, el tren de mercancías 80382 de Renfe Operadora rebasó indebidamente en 7 metros la señal S2/4A en indicación de parada al entrar a la vía 4 de la estación de Lleida Pirineus. Simultáneamente, el tren regional 15626 (Rodalíes) realizaba su salida desde la vía 6 y se encontraba circulando por los circuitos de las agujas 7 y 5, situadas a unos 500 metros del punto de detención del tren 80382 y en su misma trayectoria, produciéndose un conato de colisión. No se produjeron daños personales ni materiales.",
+ "causa_directa": "Rebase indebido del tren de mercancías 80382 de la señal S2/4A en indicación de parada, por incumplimiento de la orden dada por la señal al personal de conducción (Artículo 217 del RGC).",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-260609-221209-ciaf-aluche",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-260609-221209-CIAF_ALUCHE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0030/2009",
+ "titulo": "Colisión por retroceso indebido del tren de cercanías 27319 con el tren 27321 en la estación de Aluche (Madrid)",
+ "fecha_suceso": "2009-06-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aluche",
+  "provincia": "Madrid",
+  "pk": "7+612",
+  "linea": "L/920, Móstoles – El Soto Parla",
+  "texto": "Estación subterránea de Aluche, vía 2, tramo Cuatro Vientos - Madrid Atocha cercanías"
+ },
+ "entidades": [
+  "Renfe-Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de junio de 2009 a las 07:36, en la estación subterránea de Aluche (Madrid), el tren de viajeros de cercanías 27319, tras una parada sin apertura de puertas y la actuación del aparato de alarma por un viajero, retrocedió sin autorización colisionando con el tren de cercanías 27321 que se encontraba estacionado en vía 2. Como consecuencia se produjeron 61 heridos leves y daños materiales tanto en los trenes como en la infraestructura. El maquinista del tren 27319 desconectó por propia iniciativa el sistema LZB e inició el retroceso incumpliendo el Reglamento General de Circulación.",
+ "causa_directa": "Retroceso indebido por parte del tren 27319, realizado por el maquinista sin autorización, quien desconectó el sistema LZB por propia iniciativa e incumplió el artículo 475 del RGC y la Consigna C experimental nº 43.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Insistir en la aplicación de las medidas de gestión de seguridad existentes, destacando el aspecto formativo en el estricto cumplimiento de las normas establecidas en el Reglamento General de Circulación, la influencia de los procesos psicológicos en la conducción y la verificación de la aptitud del personal de conducción. (Destinatario: Renfe-Operadora)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "uk-263",
+ "pais": "GB",
+ "erail_id": "UK-263",
+ "md_es": "md-es/UK/2005/070108_R252006_Part2_Lewes_30112005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Informe 25 (Parte 2)/2006",
+ "titulo": "SPAD de señal LW9 en rojo por tren 2D45 en la estación de Lewes, casi colisión con tren 2F21",
+ "fecha_suceso": "2005-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Lewes",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Señal LW9, andén 3, estación de Lewes; el tren superó la señal unos 150 m y circuló por los puntos 75 y 77 hacia el cruce situado al este de la estación"
+ },
+ "entidades": [
+  "Southern Railway",
+  "Network Rail"
+ ],
+ "resumen": "El 30 de noviembre de 2005, el tren 2D45 (Brighton–Hastings) superó la señal LW9 en rojo en la estación de Lewes, aproximadamente 150 metros, circulando por los puntos 75 y 77. La señal estaba en rojo para proteger el movimiento del tren 2F21 (Lewes–Seaford), cuyo maquinista detuvo su tren a unos 30 metros del punto potencial de conflicto tras percibir la convergencia de trayectorias. El incidente fue un «casi accidente» evitado gracias a la vigilancia y acción rápida del maquinista del tren 2F21. No hubo heridos ni daños en el material rodante, aunque los puntos 75 y 77 resultaron dañados.",
+ "causa_directa": "Condiciones severas de baja adherencia (µ inferior a 0,02) durante unos 2.500 metros en la pendiente de Falmer, causadas por contaminación localizada del carril (vegetación e hidrocarburos) exacerbada por lluvia ligera, que impidieron que el tren 2D45 se detuviera antes de superar la señal LW9 en rojo.",
+ "causas_sistemicas": "El tratamiento del carril (lavado a chorro y Sandite) se había realizado unas ocho horas antes y a más de 800 metros del punto donde comenzó el problema de adherencia; el lapso temporal y la densidad de tráfico habrían limitado o anulado el beneficio del tratamiento. Se había identificado una debilidad en el sistema de arenado de la Clase 377 (máximo 10 segundos de arenado frente a los 60 segundos previstos), pero la unidad implicada no había sido modificada aún.",
+ "recomendaciones": [
+  "Network Rail debe mejorar la Cláusula 5.2 del Manual de Salud y Seguridad Ocupacional (NR/SP/OHS/00119) para incluir el requisito de pruebas de drogas y alcohol cuando las acciones u omisiones del personal pudieran haber contribuido a un accidente o incidente grave.",
+  "Network Rail, Sussex y Southern Railway deben revisar conjuntamente sus procedimientos de la Sala de Control sobre comunicación de detalles del incidente para garantizar que identifiquen correctamente la información clave, incluidos los detalles de todo el personal involucrado, y asegurar medidas adecuadas de bienestar del personal y seguridad ferroviaria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-11-30",
+ "titulo_erail": "Spad, 30/11/2005, Lewes (United Kingdom)",
+ "ubicacion_erail": "Lewes",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.8706363,
+ "lng": 0.0122963,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lewes",
+ "estacion": "Lewes"
+}

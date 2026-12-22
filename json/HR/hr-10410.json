@@ -1,0 +1,43 @@
+{
+ "id": "hr-10410",
+ "pais": "HR",
+ "erail_id": "HR-10410",
+ "md_es": "md-es/HR/2023/HR-10410 - Interim Statement 341-09_23-03_189_privremena_izjava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/5-17",
+ "titulo": "Colisión evitada entre los trenes n.º 2018 y 2011 entre las estaciones de Andrijevci-Garčin, Croacia",
+ "fecha_suceso": "2023-05-05",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Andrijevci",
+  "provincia": null,
+  "pk": "199+270 / 200+750",
+  "linea": "Novska-Tovarnik-frontera estatal (M104)",
+  "texto": "Tramo de vía Andrijevci - Garčin, pk 199+270 y pk 200+750, perteneciente a la estación de Andrijevci"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ putnički prijevoz d.o.o."
+ ],
+ "resumen": "El 5 de mayo de 2023 se evitó una colisión entre los trenes de pasajeros números 2018 y 2011 en la vía M104 entre las estaciones de Andrijevci y Garčin. El tren 2018 se detuvo en el pk 199+270 tras observar otro tren circulando hacia él por el mismo andén y recibir una llamada del despachador advirtiéndole que se detuviera; el tren 2011 se detuvo en el pk 200+750 cuando la señal 3201 cambió a 'Stop' y el maquinista observó el otro tren. A bordo había 127 pasajeros en total. No hubo heridos ni daños materiales. Durante el suceso se realizaban obras de regulación mecánica de agujas y adecuación del paso a nivel en la estación de Garčin.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Declaración preliminar. Se prevé la publicación del Informe Final durante junio de 2024. La investigación está en curso: se analizarán la secuencia de acontecimientos, factores, elementos del sistema de seguridad, formación, mantenimiento y SMS.",
+ "fecha": "2023-05-05",
+ "titulo_erail": "Trains collision near miss, 05-05-2023, between stations Andrijevci - Garčin (Croatia)",
+ "ubicacion_erail": "Between stations Andrijevci - Garčin, line M104",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.1907506,
+ "lng": 18.2928293,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Andrijevci",
+ "estacion": "Andrijevci"
+}

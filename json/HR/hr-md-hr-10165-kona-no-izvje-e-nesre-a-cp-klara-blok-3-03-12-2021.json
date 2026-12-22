@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-10165-kona-no-izvje-e-nesre-a-cp-klara-blok-3-03-12-2021",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2021/HR-10165 - Konačno izvješće nesreća ŽCP Klara blok 3 03.12.2021._.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-22-41",
+ "titulo": "Colisión del tren n.º 81973 con vehículos en el paso a nivel Zagreb Klara «Bloque 3», Croacia",
+ "fecha_suceso": "2021-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Zagreb Klara",
+  "provincia": null,
+  "pk": "0+910 (línea M404) / 418+744 (línea M502-1)",
+  "linea": "M404 Zagreb Klara - Delta Rasputnica / M502-1 Zagreb GK - Velika Gorica",
+  "texto": "Paso a nivel (LC) Klara «Blok 3», PK 0+910 de la vía M404 y PK 418+744 de la vía M502-1"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "IM"
+ ],
+ "resumen": "El 3 de diciembre de 2021, el tren n.º 81973 colisionó con dos vehículos de carretera en el paso a nivel Klara «Blok 3» en Zagreb Klara. El dispositivo de aseguramiento del paso a nivel se había desconectado mientras se configuraba la ruta para el tren, permitiendo que los semáforos indicaran vía libre cuando los topes medios del paso a nivel estaban elevados y vehículos de carretera cruzaban. Tras la inspección se determinó que el dispositivo podía funcionar de manera insegura cuando ambas vías (M404 y M502-1) estaban aseguradas simultáneamente.",
+ "causa_directa": "El dispositivo de aseguramiento del paso a nivel Klara «Blok 3» se desconectó durante la configuración de la ruta para el tren n.º 81973, lo que permitió que los vehículos de carretera cruzaran el paso a nivel con los topes medios elevados mientras el tren se aproximaba.",
+ "causas_sistemicas": "Defecto de diseño del dispositivo de aseguramiento del paso a nivel: podía funcionar de manera insegura en caso de vías de circulación de trenes aseguradas simultáneamente por ambas líneas (M404 y M502-1), lo que incluye las vías de entrada o salida configuradas simultáneamente en la estación de Zagreb Klara.",
+ "recomendaciones": [
+  "Al gestor de infraestructura (HŽ Infrastruktura d.o.o.): revisar su sistema de gestión de la seguridad para implementar medidas de gestión del riesgo cuando se produzcan cambios significativos en la parte de conmutación de los dispositivos de seguridad de señalización para la aseguración de pasos a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7557169,
+ "lng": 15.981376,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zagreb Klara",
+ "estacion": "Zagreb Klara"
+}

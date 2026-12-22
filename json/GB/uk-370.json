@@ -1,0 +1,48 @@
+{
+ "id": "uk-370",
+ "pais": "GB",
+ "erail_id": "UK-370",
+ "md_es": "md-es/UK/2006/070416_R082007_Long_Millgate_22032006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2007",
+ "titulo": "Descarrilamiento de tranvía Metrolink en Long Millgate, Manchester, 22 de marzo de 2006",
+ "fecha_suceso": "2006-03-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Victoria",
+  "provincia": "Gran Manchester",
+  "pk": null,
+  "linea": "Manchester-Bury (sistema Metrolink)",
+  "texto": "Long Millgate, cerca de la estación Victoria, en la transición de riel de pie plano a riel acanalado, en curva a derecha de ~170 m de radio"
+ },
+ "entidades": [
+  "Serco Metrolink",
+  "GMPTE (Greater Manchester Passenger Transport Executive)"
+ ],
+ "resumen": "El 22 de marzo de 2006, dos juegos de ruedas del tranvía 1011 del sistema Manchester Metrolink descarrilaron al entrar en la sección de circulación por vía pública en Long Millgate, cerca de la estación Victoria. El descarrilamiento se produjo en la transición entre riel de pie plano y riel acanalado, donde una sección reparada falló, permitiendo que las ruedas treparan por la cara interior del riel. No hubo heridos ni daños en el tranvía. La causa inmediata fue la rotura de la parte abocinada del riel acanalado en la soldadura de la transición.",
+ "causa_directa": "La falla de una sección reparada de la vía en la transición entre dos tipos de riel (pie plano y acanalado), lo que permitió que las ruedas subieran por la cara interior del riel acanalado y descarrilaran.",
+ "causas_sistemicas": "Falta de normas de construcción e inspección para vías acanaladas de transporte ligero; ausencia de estrategia de renovación definida basada en el estado de la vía; reparación de la transición sin proceso formal de control de cambios de diseño ni control de calidad; desgaste lateral del riel exterior en la curva; ubicación de la transición en una curva en lugar de un tramo recto; elección de riel endurecido que dificultaba reparaciones soldadas.",
+ "recomendaciones": [
+  "Recomendación 1: GMPTE debe garantizar que se desarrolle e implemente una norma para la vía de riel acanalado de Metrolink, incluidas tolerancias y límites para desgaste y anchura de vía, y orientación para el personal de inspección sobre niveles de intervención apropiados.",
+  "Recomendación 2: GMPTE debe garantizar que se evalúe el riesgo de las transiciones entre riel de pie plano y riel acanalado en curvas del sistema, y que se reubiquen en tramos rectos cuando sea razonablemente práctico.",
+  "Recomendación 3: El mantenedor de la infraestructura de Manchester Metrolink y GMPTE deben introducir conjuntamente un sistema para iniciar, planificar e implementar renovaciones de la vía.",
+  "Recomendación 4: GMPTE debe garantizar que se revisen los procedimientos de cambio de diseño de la infraestructura y de control de calidad del sistema Metrolink para asegurar el control adecuado de las alteraciones durante el mantenimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-03-22",
+ "titulo_erail": "Train derailment, 22/03/2006, Long Millgate, Manchester Victoria (United Kingdom)",
+ "ubicacion_erail": "Long Millgate, Manchester Victoria",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4963688,
+ "lng": -0.1431522,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Victoria",
+ "estacion": "Victoria"
+}

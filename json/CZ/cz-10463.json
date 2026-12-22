@@ -1,0 +1,37 @@
+{
+ "id": "cz-10463",
+ "pais": "CZ",
+ "erail_id": "CZ-10463",
+ "md_es": "md-es/CZ/2023/CZ-10463 - 240426_final_report_DP_Plzen_Karlovarska.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3591/2023/DI",
+ "titulo": "Colisión del tranvía de la línea 4 con un tranvía detenido de la línea 1 en Plzeň, detrás del cruce de Karlovarská y Bolevecká",
+ "fecha_suceso": "2023-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Plzeň",
+  "pk": null,
+  "linea": "Tranvía línea 4 / línea 1, tramo entre paradas Pod Záhorskem y Zoologická zahrada (sentido línea 4)",
+  "texto": "Vía n.º 2 de tranvía en término municipal de Plzeň, detrás del cruce de las calles Karlovarská y Bolevecká, tramo entre paradas Pod Záhorskem y Zoologická zahrada"
+ },
+ "entidades": [
+  "Plzeňské městské dopravní podniky, a. s."
+ ],
+ "resumen": "El 19 de octubre de 2023 a las 12:15, el tranvía de la línea 4, servicio 6, embistió la parte trasera de un tranvía detenido de la línea 1, servicio 7, en la vía n.º 2 del tramo entre las paradas Pod Záhorskem y Zoologická zahrada en Plzeň. El suceso dejó 19 heridos y daños materiales por 1 363 771 Kč. La causa inmediata fue el incumplimiento de las condiciones de circulación según visibilidad por parte del conductor del tranvía de la línea 4. No se detectaron factores contribuyentes ni causas sistémicas.",
+ "causa_directa": "Incumplimiento de las condiciones de circulación según las condiciones de visibilidad al circular los vehículos ferroviarios de la vía de tranvía a distancia mutua por parte del conductor del tranvía de la línea 4, servicio 6.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-10-19",
+ "titulo_erail": "Trains collision, 19-10-23, Plzeň, the area behind the crossroad of Karlovarská and Bolevecká streets (Czech Republic)",
+ "ubicacion_erail": "Plzeň, the area behind the crossroad of Karlovarská and Bolevecká\nstreets",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

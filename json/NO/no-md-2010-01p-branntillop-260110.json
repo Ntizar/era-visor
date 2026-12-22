@@ -1,0 +1,46 @@
+{
+ "id": "no-md-2010-01p-branntillop-260110",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2010-01P_Branntillop-260110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendios relacionados con colectores de corriente en trenes de metro MX 3000 del metro de Oslo",
+ "fecha_suceso": null,
+ "tipo_informe": "interino",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Brynseng",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Metro de Oslo",
+  "texto": "Tres incendios en túnel del tramo común y en línea al aire libre; estaciones mencionadas: Brynseng y Holmen"
+ },
+ "entidades": [
+  "Oslo T-banedrift AS",
+  "Oslo Vognselskap AS",
+  "Statens havarikommisjon for transport"
+ ],
+ "resumen": "Entre octubre de 2009 y enero de 2010 se produjeron tres incendios en trenes de metro del tipo MX-3000 en la red del metro de Oslo. Los incendios estaban relacionados con los colectores de corriente situados bajo las puertas de los vagones, donde los arcos eléctricos entre el patín deslizante y la placa aislante provocaban calentamiento local suficiente para fundir materiales y originar fuego. La investigación preliminar identificó partículas metálicas acumuladas en la superficie de las placas aislantes y una conductividad elevada del agua presente en la zona de los colectores. No existe un sistema que supervise el consumo inusual de electricidad por tren, por lo que la corriente no se corta automáticamente ante un posible foco de incendio.",
+ "causa_directa": "Arcos eléctricos sobre la placa aislante de los colectores de corriente que separan los polos + y –, generados por partículas metálicas acumuladas en la superficie rugosa del aislador y humedad con alta conductividad, provocaron calentamiento local y fusión del material, dando lugar a focos de incendio.",
+ "causas_sistemicas": "La solución técnica actual de los colectores de corriente y los raíles de alimentación permite arcos eléctricos. No existe supervisión automática del consumo eléctrico por tren ni corte automático de corriente ante anomalías. El contacto irregular entre patín de arrastre y raíl de alimentación genera arcos locales numerous. La acumulación de partículas metálicas y minerales en la superficie rugosa de las placas aislantes no puede eliminarse con limpieza simple. La humedad con alta conductividad (sales de carretera invernal, restos de lavado) contribuye a acelerar los arcos.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria Estatal: ordenar a Oslo T-banedrift AS que evalúe e implemente soluciones que impidan que los arcos eléctricos den lugar a la aparición de incendios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9093101,
+ "lng": 10.8119476,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brynseng",
+ "estacion": "Brynseng"
+}

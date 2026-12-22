@@ -1,0 +1,43 @@
+{
+ "id": "se-md-rj2011-01-shk-rapport-tillbud-med-rullande-vagnar-stavall-al",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2009/RJ2011_01_SHK_Rapport___Tillbud_med_rullande_vagnar_Östavall_Alby-020509.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-20/09",
+ "titulo": "Incidente con vagones que rodaron por la sección Östavall – Alby, condado de Gävle, el 2 de mayo de 2009",
+ "fecha_suceso": "2009-05-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Östavall",
+  "provincia": "Västernorrland",
+  "pk": "464",
+  "linea": "Línea Principal del Norte (Ljusdal–Ånge)",
+  "texto": "Terminal de madera en la zona de maniobras de Östavall; los vagones rodaron aproximadamente 4 km hasta detenerse en el km 467"
+ },
+ "entidades": [
+  "Hector Rail",
+  "GreenCargoAB",
+  "Banverket",
+  "SCA"
+ ],
+ "resumen": "El 2 de mayo de 2009, tras unas maniobras en la terminal de madera de Östavall, 29 vagones tipo Lnps fueron estacionados sin asegurarse contra la rodadura. Los vagones comenzaron a rodar por la vía lateral hacia la vía principal y continuaron unos 4 km por la línea hasta detenerse cerca del km 467. Una persona particular alertó al despachador de trenes. El incidente no causó daños materiales ni lesiones, pero podría haber provocado una colisión si hubiera habido un tren en la vía de subida.",
+ "causa_directa": "Los vagones no se aseguraron contra la rodadura cuando se estacionaron en la terminal de madera de Östavall.",
+ "causas_sistemicas": "Se había establecido una práctica habitual de no asegurar los vagones contra la rodadura y el sistema de gestión de seguridad de Hector Rail no detectó esta situación. Además, el punto de maniobra de seguridad no se encontraba en posición que protegiera la vía principal frente a movimientos desde la vía lateral, y faltaban normas claras sobre cómo disponer protecciones para vías de estacionamiento.",
+ "recomendaciones": [
+  "A Transportstyrelsen: estudiar la posibilidad de elaborar normas sobre cómo disponer protecciones para las vías de estacionamiento, de modo que impidan que los vehículos rueden hacia o cerca de las vías principales adyacentes, incluso cuando no esté reservada una ruta en la vía principal (RJ 2011:01 R1).",
+  "A Transportstyrelsen: en el marco de las inspecciones, examinar si los sistemas de gestión de la seguridad de los operadores son suficientes para detectar comportamientos que puedan entrañar riesgos para la seguridad del tráfico (RJ 2011:01 R2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-05-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

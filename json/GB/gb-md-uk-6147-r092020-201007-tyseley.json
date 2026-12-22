@@ -1,0 +1,48 @@
+{
+ "id": "gb-md-uk-6147-r092020-201007-tyseley",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2019/UK-6147 - R092020_201007_Tyseley.md",
+ "modelo": "qwen4-max",
+ "expediente": "09/2020",
+ "titulo": "Accidente mortal de un maquinista atrapado entre dos trenes durante una maniobra de enganche en el depósito de Tyseley, Birmingham",
+ "fecha_suceso": "2019-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Birmingham",
+  "pk": null,
+  "linea": null,
+  "texto": "Apartaderos de coches del depósito de mantenimiento de tracción de Tyseley, Birmingham, a unas 3 millas (4,8 km) al sureste del centro de la ciudad; zona entre dos trenes detenidos muy próximos"
+ },
+ "entidades": [
+  "West Midlands Trains",
+  "Tyseley Locomotive Works"
+ ],
+ "resumen": "Alrededor de las 20:00 horas del sábado 14 de diciembre de 2019, en el depósito de mantenimiento de tracción de Tyseley (Birmingham), un maquinista (Maquinista A) quedó atrapado entre dos trenes detenidos muy próximos y sufrió lesiones mortales. El maquinista había introducido un tren vacío en el depósito y, tras apagarlo, cruzó el patio sin utilizar una ruta segura, pasando por la separación de unos 540 mm entre los extremos de los pasillos de dos trenes. Mientras cruzaba, un segundo maquinista (Maquinista B) realizó una operación de enganche que movió uno de los trenes hacia el otro, sin ser consciente de la presencia de nadie cerca y sin dar aviso acústico, ya que las instrucciones locales no lo exigían. La investigación concluyó que West Midlands Trains no había evaluado adecuadamente los riesgos del personal que camina y trabaja en depósitos, que el depósito de Tyseley opera en o por encima de su capacidad nocturna y que sus procesos de garantía de seguridad no promovían prácticas de trabajo seguras.",
+ "causa_directa": "El maquinista quedó atrapado porque estaba pasando entre dos trenes muy próximos cuando uno de ellos se movió hacia el otro como parte de una operación de enganche; casi con toda seguridad no esperaba que los trenes se movieran mientras pasaba entre ellos.",
+ "causas_sistemicas": "West Midlands Trains no había considerado adecuadamente los riesgos a los que se enfrentan los maquinistas en los depósitos; el depósito de Tyseley operaba en o más allá de su capacidad por la noche, obstruyendo las rutas de circulación autorizadas; los procesos de garantía de la gestión de WMT no promovían prácticas de trabajo seguras ni identificaban sus causas, incluida la cultura organizativa; las instrucciones locales no exigían señal acústica antes del enganche; algunas empresas usaban el Módulo G1 del Libro de Reglas GE/RT 8000 como única base de la competencia en seguridad vial personal, insuficiente fuera de la red principal.",
+ "recomendaciones": [
+  "West Midlands Trains: identificar los peligros y evaluar eficazmente los riesgos para maquinistas y otras personas que se desplazan y trabajan en depósitos, patios y vías muertas de los que es responsable, estableciendo medidas de control adecuadas, aplicables también a personal de otras funciones y de otros titulares de obligaciones.",
+  "West Midlands Trains: desarrollar e implantar procesos para revisar las evaluaciones de riesgos siempre que se produzcan cambios significativos en las operaciones del depósito, como cambios de horario.",
+  "West Midlands Trains: revisar sus procesos de aseguramiento de la seguridad para identificar y comprender las razones de las prácticas de trabajo inseguras y abordar sus causas, incluidos los efectos de la cultura organizacional, y elaborar un proceso de aseguramiento actualizado.",
+  "Punto de aprendizaje: los titulares de obligaciones deben garantizar que el personal que se desplaza y trabaja en depósitos, patios, vías muertas y obras conozca el riesgo de cruzar entre o cerca del extremo de vehículos detenidos y que existan medidas de control (formación y procedimientos locales).",
+  "Punto de aprendizaje: el personal ferroviario debe recordar que los trenes o vehículos detenidos pueden moverse sin previo aviso y ocultar un tren que se aproxima por otra vía, aplicando su formación y los procedimientos locales.",
+  "Punto de aprendizaje: los titulares de obligaciones deben dar a conocer al personal las ubicaciones de las rutas de circulación autorizadas.",
+  "Punto de aprendizaje: evaluar la capacidad de los depósitos y vías muertas frente a las demandas operativas, revisando la evaluación ante cambios, para asegurar que las rutas de circulación autorizadas no queden habitualmente obstruidas.",
+  "Punto de aprendizaje: operadores y mantenedores deben disponer de mecanismos para que los resultados de pruebas de frenado y actividades de mantenimiento críticas para la seguridad sean examinados y comprendidos rutinariamente por personal competente, con las acciones de seguimiento necesarias.",
+  "Punto de aprendizaje: los titulares de obligaciones deben someter al personal implicado en accidentes a pruebas de detección de drogas o alcohol conforme a los procedimientos pertinentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB emitió el Asesoramiento Urgente de Seguridad 01/2020 (publicado el 3 de marzo de 2020) sobre el cruce entre o cerca del extremo de vehículos ferroviarios detenidos en depósitos, patios y vías muertas. Acciones ya adoptadas por WMT: revisión de competencias OPS33, exigencia del uso del cornetín antes del enganche, nuevos pasos peatonales iluminados en la zona del accidente y jornada de seguridad interfuncional el 6 de febrero de 2020.",
+ "fecha": "2019-12-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

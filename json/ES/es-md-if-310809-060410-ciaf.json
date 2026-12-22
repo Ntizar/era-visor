@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-310809-060410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-310809-060410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0047/2009",
+ "titulo": "Conato de colisión por rebase indebido de señal de entrada en la estación de San Cristóbal Industrial (Madrid)",
+ "fecha_suceso": "2009-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "San Cristóbal Industrial",
+  "provincia": "Madrid",
+  "pk": "10+200",
+  "linea": "300 Madrid Chamartín – Valencia Estación del Nord, tramo Villaverde Bajo – San Cristóbal Industrial",
+  "texto": "P.K. 10+200, vía 1 de la estación de San Cristóbal Industrial, sentido San Cristóbal de los Ángeles – San Cristóbal Industrial"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 31 de agosto de 2009 a las 18:14 h, el tren de viajeros de cercanías 20072 rebasó indebidamente la señal de entrada E2 de la estación de San Cristóbal Industrial, que indicaba parada, provocando un conato de colisión con el tren de mercancías 91038 que tenía itinerario establecido por la misma vía. El maquinista no respetó las señales de avanzada ni de entrada, aumentando la velocidad tras pasar la señal avanzada en anuncio de parada y superando la señal de entrada a 96 km/h. No hubo víctimas ni daños materiales. El sistema ASFA no activó el frenado de emergencia al paso por la baliza previa de la señal E2, lo que se señala como causa subyacente.",
+ "causa_directa": "Rebase indebido por el tren 20072 de la señal de entrada E2, que se encontraba ordenando parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción.",
+ "causas_sistemicas": "No activación por ASFA del freno de emergencia (L8) al paso por la baliza previa de la señal de entrada E2 a velocidad superior a 60 km/h, funcionando el sistema de forma anómala.",
+ "recomendaciones": [
+  "Insistir en la aplicación de las medidas de gestión de seguridad existentes destacando, en el aspecto formativo, el cumplimiento de las normas establecidas en el Reglamento General de Circulación, la influencia de los procesos psicológicos en la conducción y la verificación de la aptitud del personal de conducción. Destinatario: Renfe Operadora. Nº 47/09-1."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

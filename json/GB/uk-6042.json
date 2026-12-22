@@ -1,0 +1,50 @@
+{
+ "id": "uk-6042",
+ "pais": "GB",
+ "erail_id": "UK-6042",
+ "md_es": "md-es/UK/2019/R052020_200528_Edinburgh_01082019.md",
+ "modelo": "qwen4-max",
+ "expediente": "05/2020",
+ "titulo": "Pérdida del control de freno en un tren cama Lowlander en la aproximación a Edimburgo Waverley",
+ "fecha_suceso": "2019-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Edinburgh Waverley",
+  "provincia": null,
+  "pk": null,
+  "linea": "Carstairs–Edinburgh Waverley",
+  "texto": "Aproximación a Edimburgo desde Carstairs (29 millas / 46,6 km), vía doble electrificada; exceso de velocidad en Haymarket East Junction y parada final en el túnel de Calton South, unos 650 m más allá del punto de parada del andén 11 de Edinburgh Waverley. El origen del problema fue la estación de Carstairs."
+ },
+ "entidades": [
+  "Caledonian Sleeper",
+  "Serco Caledonian Sleepers Limited",
+  "GB Railfreight",
+  "RSSB",
+  "CAF",
+  "Office of Rail and Road"
+ ],
+ "resumen": "Aproximadamente a las 07:25 del 1 de agosto de 2019, el maquinista de la sección de Edimburgo del servicio de trenes cama Lowlander procedente de London Euston no pudo controlar la velocidad del tren en la aproximación a Edimburgo. El tren, formado por ocho coches Mark 5 remolcados por una locomotora Clase 92 acoplada en Carstairs, superó la velocidad máxima permitida en Haymarket East Junction y no habría podido detenerse antes de la intersección ante un movimiento conflictivo. Tampoco se detuvo en el punto previsto del andén 11 de Edinburgh Waverley, parándose unos 650 metros más allá, en el túnel de Calton South, después de que el jefe de tren accionara un dispositivo de emergencia de un coche. La causa fue que la llave de aislamiento de la tubería de freno (BPIC) del extremo delantero del primer coche estaba cerrada, por lo que solo funcionaban los frenos de la locomotora. No hubo heridos ni daños; tras obtener permiso del señalizador, el tren retrocedió hasta el andén para el descenso de pasajeros.",
+ "causa_directa": "La llave de aislamiento de la tubería de freno (BPIC) del extremo delantero del primer coche quedó cerrada, impidiendo que los frenos de los coches respondieran a las demandas del maquinista; solo los frenos de la locomotora eran efectivos e insuficientes para controlar el tren.",
+ "causas_sistemicas": "La válvula quedó cerrada durante las operaciones de enganche/desenganche en Carstairs al separar las secciones de Edimburgo y Glasgow, después de haberse completado la prueba de continuidad de freno obligatoria, por lo que el cierre pasó desapercibido. La redacción del libro de reglas no exigía claramente que dicha prueba fuera la última actividad tras el acoplamiento. La eficacia de los frenos (incluido el reostático) de la locomotora enmascaró la ausencia de frenos de los coches hasta la aproximación a Slateford, y la prueba de freno en marcha no reveló el defecto. La válvula BPIC de los coches Mark 5 no cumplía la norma más adecuada y era vulnerable a operación inadvertida; las mitigaciones de diseño no se trasladaron plenamente a los procedimientos operativos. GB Railfreight no pudo descargar los datos OTDR de la locomotora para un análisis detallado.",
+ "recomendaciones": [
+  "RSSB, en consulta con sus miembros: modificar la redacción de la sección 4.2 del módulo TW1 del Libro de Reglas (GERT8000-TW1 «Preparación y movimiento de trenes») para dejar claro que la prueba de continuidad de freno debe realizarse después de completar todas las actividades relacionadas con el acoplamiento.",
+  "Serco Caledonian Sleepers Limited, en colaboración con su autoridad de diseño: revisar el diseño de la llave de paso de aislamiento de la tubería de freno del material rodante cama Mark 5, en particular su vulnerabilidad a la operación inadvertida y no detectada por personas u objetos, e implementar medidas de mitigación si procede."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Seis puntos de aprendizaje sobre procedimientos de enganche/desenganche, incorporación de mitigaciones de riesgo a los procedimientos operativos, evaluación de riesgos de la prueba de freno en marcha, uso de la señal de «tren en dificultades», aplicación de normas al material rodante y acceso a los datos OTDR. Acciones ya adoptadas: alertas de seguridad internas y al sector (NIR 3350/224), revisión del procedimiento y del Manual de Operaciones Locales de Carstairs, inversión de la orientación de la manija del BPIC, revisión de su ventilación, comprobación visual del BPIC por el jefe de tren y acceso garantizado a radio.",
+ "fecha": "2019-08-01",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 01-08-19, Edinburgh Waverley (United Kingdom)",
+ "ubicacion_erail": "Edinburgh Waverley",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.9522588,
+ "lng": -3.1909071,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Edinburgh Waverley",
+ "estacion": "Edinburgh Waverley"
+}

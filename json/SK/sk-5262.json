@@ -1,0 +1,49 @@
+{
+ "id": "sk-5262",
+ "pais": "SK",
+ "erail_id": "SK-5262",
+ "md_es": "md-es/SK/2017/SK 07.01.2017 21_Poprad_Tatry.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07082/2017/SŽDD/8883",
+ "titulo": "Colisión tren Os 8306 ZSSK con vehículo en paso a nivel de la estación ŽST Poprad-Tatry, Eslovaquia",
+ "fecha_suceso": "2017-01-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "ŽST Poprad-Tatry",
+  "provincia": null,
+  "pk": "0,202",
+  "linea": "Plaveč – Poprad-Tatry (112A)",
+  "texto": "Paso a nivel ferroviario activo en el pk 0,202 dentro de la estación ŽST Poprad-Tatry, vía única, JIČ SP0262"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 07.01.2017 a las 09:16 h, en el paso a nivel ferroviario activo del pk 0,202 en la estación ŽST Poprad-Tatry, el tren de pasajeros Os 8306 de ZSSK colisionó con un vehículo particular Volkswagen Golf Sportsvan que ignoró la señalización luminosa y acústica del paso a nivel. El conductor del vehículo resultó herido grave y el VC quedó destruido; también hubo daños en la unidad múltiple del tren. Se produjo una interrupción total del tráfico entre Poprad-Tatry y Matejovce pri Poprade durante 89 minutos y retrasos de 103 minutos en dos trenes.",
+ "causa_directa": "El conductor del vehículo de carretera no respetó la señalización luminosa y acústica del PZZ e ingresó en el paso a nivel cuando el tren se aproximaba.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "La Oficina de Transporte (Dopravný úrad) examinará cómo avanzan ŽSR y ZSSK en la mejora de la comunicación entre maquinista y jefe de estación mediante teléfono móvil o radio, para reducir riesgos por comunicación insuficiente.",
+  "ŽSR examinará proyectos para aumentar la seguridad ferroviaria, como la conversión de pasos a nivel a cruces desnivelados, instalación de vigilancia por cámaras y posible cofinanciación UE.",
+  "ŽSR examinará el estado de los pasos a nivel y vías de acceso adyacentes y discutirá deficiencias con gestores de vías públicas.",
+  "La Oficina de Transporte (Dopravný úrad) examinará modificaciones normativas para limitar la creación de nuevos pasos a nivel y hacer más eficiente su supresión y sustitución por soluciones desniveladas.",
+  "Notificar el cumplimiento de las tareas impuestas al MDV SR antes del 31.5.2017."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2017-01-07",
+ "titulo_erail": "Level crossing accident, 07-01-17, Poprad-Tatry station (Slovak Republic)",
+ "ubicacion_erail": "Poprad-Tatry station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/sk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0600912,
+ "lng": 20.2949412,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poprad-Tatry",
+ "estacion": "Poprad-Tatry"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-0104",
+ "pais": "HU",
+ "erail_id": "HU-0104",
+ "md_es": "md-es/HU/2012/HU 05.07.2012 2012_443_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-443-5",
+ "titulo": "Colisión entre tren regional n.º 4320 y locomotora de reserva fuera del límite de seguridad en Budapest Déli pályaudvar",
+ "fecha_suceso": "2012-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Déli pályaudvar",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Budapest Déli pályaudvar, vía n.º Cs3 de salida, colisión con locomotora situada fuera del indicador de límite de seguridad de la vía n.º Cs1"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 5 de julio de 2012 a las 6:32, el tren regional de pasajeros n.º 4320 salió de la vía n.º Cs3 de la estación de Budapest Déli pályaudvar y colisionó con una locomotora de reserva situada fuera del indicador de límite de seguridad de la vía n.º Cs1. El tren se detuvo tras recorrer 67 metros desde el punto de impacto. La locomotora, tres vagones y el vehículo de tracción sufrieron daños de escasa entidad sin lesiones personales. La investigación atribuyó el suceso principalmente a un factor humano, agravado por la difícil visibilidad del itinerario de vías debido al entorno construido.",
+ "causa_directa": "Factor humano: el personal de estación no percibió que la locomotora de maniobras permanecía fuera del límite de seguridad de la vía Cs1 invadiendo la ruta del tren saliente, y el maquinista no la percibió o solo lo hizo demasiado tarde para evitar la colisión.",
+ "causas_sistemicas": "La visibilidad del sector de agujas de las vías Cs1-Cs3 es muy limitada debido al entorno construido, lo que dificulta el cumplimiento de la obligación de revisión de ruta. La configuración de los canales de radio impide que los jefes de maniobras escuchen las instrucciones de establecimiento de rutas de trenes, y la comunicación entre el personal implicado en la regulación del tráfico no fue suficientemente eficaz.",
+ "recomendaciones": [
+  "BA2012-443-5-01A: Al KBSZ propone a la NKH (Autoridad Nacional de Transporte) que verifique prioritariamente el cumplimiento de la obligación de revisión de ruta prevista en el punto 2.7.4 de la instrucción n.º F.2 y en la Instrucción de Ejecución de Estación en la estación Budapest-Déli pályaudvar, y adopte medidas técnicas (p. ej., instalación de cámaras) u organizativas para garantizar la visibilidad de la ruta."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-07-05",
+ "titulo_erail": "Trains collision, 7/5/2012, Budapest, Deli Railway Station (Hungary)",
+ "ubicacion_erail": "Budapest, Deli Railway Station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5005761,
+ "lng": 19.024583,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Déli pályaudvar",
+ "estacion": "Déli pályaudvar"
+}

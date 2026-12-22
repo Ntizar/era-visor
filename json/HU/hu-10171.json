@@ -1,0 +1,43 @@
+{
+ "id": "hu-10171",
+ "pais": "HU",
+ "erail_id": "HU-10171",
+ "md_es": "md-es/HU/2020/HU-10171_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0945-5",
+ "titulo": "Descarrilamiento de vagón contenedor vacío del tren 92980 en el desvío 16 de la estación de Sopron",
+ "fecha_suceso": "2020-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sopron",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 16, vía n.º 4 con indicación de señal, entrada a la estación de Sopron procedente de Fertőboz"
+ },
+ "entidades": [
+  "GYSEV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 26 de septiembre de 2020 a las 00:15, el vagón contenedor vacío n.º 5 del tren de mercancías n.º 92980 descarriló con dos ejes del bogie trasero en el desvío n.º 16 al entrar en la estación de Sopron. La causa directa fue la combinación de fuerzas longitudinales generadas por el frenado (acumulación de vehículos pesados sobre los ligeros) y la falta de lubricación en las piezas de enganche, que impidió el deslizamiento adecuado entre superficies y aumentó las fuerzas laterales en curva. La Instrucción Técnica E.12 vigente no exigía comprobar la lubricación ni la ausencia de mordeduras en los enganches durante las inspecciones de vagones.",
+ "causa_directa": "Las superficies de las piezas del vehículo implicado (cajas de enganche, tubos de enganche y platos de enganche) no estaban lubricadas, produciéndose rayaduras y mordeduras que impedían el deslizamiento entre sí. Al circular en curva, la transformación de fuerzas longitudinales en fuerzas laterales —agravada por la acumulación de vagones pesados sobre los ligeros durante el frenado— provocó el descarrilamiento.",
+ "causas_sistemicas": "La Instrucción Técnica de Servicio de Vagones E.12, vigente en la fecha del suceso, no prescribía que los empleados encargados de la inspección de vagones comprobaran la ausencia de mordeduras en las piezas de enganche ni su correcta lubricación. La comprobación y reposición de la lubricación de enganches solo se exigía en reparaciones principales o parciales, no en inspecciones técnicas ordinarias.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tras el accidente se elaboró la modificación n.º 3 de la Instrucción Técnica E.12 para incluir la verificación de la lubricación de enganches en las inspecciones de vagones, pero aún no había entrado en vigor a la fecha del informe por la pandemia de COVID-19.",
+ "fecha": "2020-09-26",
+ "titulo_erail": "Train derailment,  26/09/2020 at Sopron station",
+ "ubicacion_erail": "Sopron station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6776567,
+ "lng": 16.5869139,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sopron",
+ "estacion": "Sopron"
+}

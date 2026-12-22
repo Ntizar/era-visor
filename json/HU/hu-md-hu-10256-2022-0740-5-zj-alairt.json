@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-10256-2022-0740-5-zj-alairt",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2022/HU-10256 - 2022-0740-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0740-5",
+ "titulo": "Colisión entre tren de pasajeros y locomotora en maniobra en la estación de Balatonfüred",
+ "fecha_suceso": "2022-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Balatonfüred",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Sector de agujas del punto de partida de la estación de Balatonfüred, vía III"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 11 de julio de 2022, el tren de pasajeros n.º 19714 que entraba en la estación de Balatonfüred colisionó con la locomotora n.º 431-081 que realizaba una maniobra en el sector de agujas del punto de partida. El maquinista de la maniobra malinterpretó la instrucción del agente de circulación como autorización para iniciar la maniobra, y las barreras de paso a nivel ya estaban cerradas por la llegada del tren. Cinco pasajeros resultaron heridos leves. El maquinista del tren que entraba no respetó la limitación de velocidad vigente, lo que agravó la gravedad de las consecuencias.",
+ "causa_directa": "El conductor de la locomotora 431-081 inició un movimiento de maniobra sin autorización, tras malinterpretar la información recibida del agente de servicio de tráfico como notificación de autorización de maniobra. El agente de servicio de tráfico no comprobó si la información transmitida había sido comprendida correctamente y confirmó la repetición parcial del maquinista que omitía la restricción de maniobra.",
+ "causas_sistemicas": "La armonía entre los servicios de la tecnología de estación y del dispositivo de enclavamiento no era adecuada en relación con el volumen de circulación. El desarrollo de los servicios de tráfico del enclavamiento no se llevó a cabo en todos los lugares donde habría sido necesario, y las dependencias integradas no se establecieron de forma consistente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-07-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.956305,
+ "lng": 17.8829694,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balatonfüred",
+ "estacion": "Balatonfüred"
+}

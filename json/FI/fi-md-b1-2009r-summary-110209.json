@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b1-2009r-summary-110209",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B1-2009R-Summary-110209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente ferroviario fatal en el paso a nivel sin protección de Teurastamo, en Pori (Finlandia)",
+ "fecha_suceso": "2009-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Mäntyluoto-Pori",
+  "texto": "Paso a nivel sin protección de Teurastamo, en la carretera Pikakyläntie, Pori"
+ },
+ "entidades": [],
+ "resumen": "Un tren impactó contra un automóvil en el paso a nivel sin protección de Teurastamo, en la línea Mäntyluoto-Pori y la carretera Pikakyläntie, el 11 de febrero de 2009. El maquinista aplicó el freno de emergencia 29 metros antes de la colisión, pero no pudo reducir la velocidad suficiente. Dos pasajeros del automóvil sufrieron lesiones fatales y el conductor resultó gravemente herido. El automóvil quedó enganchado al frontal de la locomotora durante 223 metros.",
+ "causa_directa": "El conductor del automóvil detectó el tren demasiado tarde y no tuvo tiempo de detenerse o de evitar el accidente de cualquier otra manera.",
+ "causas_sistemicas": "El paso a nivel era conocido por el conductor, lo que disminuyó su precaución; no contaba con ningún dispositivo de alarma; no disponía de plataformas de espera adecuadas y la pendiente era tan pronunciada que los conductores intentaban evitar detenerse; la visibilidad hacia la izquierda era peor que hacia la derecha; un terraplén sobre una tubería de calefacción urbana reducía la visibilidad del tren; el conductor era bastante inexperto; circular por el estrecho camino privado con surcos helados ya ocupaba la atención del conductor.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel sin protección de Teurastamo en la carretera Pikakyläntie excavando zanjas a ambos lados de la vía y retirando la tabla de rodadura.",
+  "Si se mantiene el paso a nivel, repararlo según las instrucciones, dotarlo de instalación de aviso con barreras semiautomáticas y rebajar el terraplén sobre las tuberías de calefacción urbana.",
+  "Que los distintos operadores desarrollen sistemas e implementen dispositivos que faciliten la localización del paso a nivel (listas de ubicaciones específicas por sección, uso uniforme de datos de ubicación por los CER, dotación de GPS a las locomotoras).",
+  "Repite recomendación S211 del informe B1/2005R: desarrollar instrucciones para elaborar un aviso de emergencia que garantice que siempre que se necesite ayuda urgente del servicio de rescate se llame también al número de emergencias general desde el lugar del suceso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

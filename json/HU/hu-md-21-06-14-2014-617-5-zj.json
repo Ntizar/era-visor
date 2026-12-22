@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-21-06-14-2014-617-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/21-06-14 - 2014-617-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-617-5",
+ "titulo": "Colisión en paso a nivel entre tren de viajeros y tractor agrícola, descarrilamiento del automotor entre Búcsúszentlászló y Zalaszentmihály-Pacsa",
+ "fecha_suceso": "2014-06-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Zala",
+  "pk": "1609+96",
+  "linea": "Zalaegerszeg–Felsőrajk",
+  "texto": "Paso a nivel no protegido técnicamente situado en el PK 1609+96 entre las estaciones de Búcsúszentlászló y Zalaszentmihály-Pacsa"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 21 de junio de 2014 a las 08:05, el automotor 90 55 5429 295-3 del tren de viajeros 9872-1 colisionó con el segundo remolque de un tractor agrícola con dos remolques en un paso a nivel no protegido entre las estaciones de Búcsúszentlászló y Zalaszentmihály-Pacsa. El automotor arrastró el remolque bajo sí y descarriló con dos ejes, quedando inutilizado. El maquinista y un pasajero de 73 años sufrieron lesiones leves. La visibilidad al paso a nivel estaba severamente limitada por la vegetación (solo 120 m frente a los 500 m exigidos), lo que impidió un cruce seguro del conjunto de vehículos agrícola de 22 metros de longitud.",
+ "causa_directa": "El tractor agrícola entró en el paso a nivel cuando circulaba un tren y, antes de la llegada del tren, ya no pudo abandonarlo. Debido a la limitación de la visibilidad de la vía férrea y a las dimensiones del conjunto de vehículos, no existía posibilidad de cruce seguro.",
+ "causas_sistemicas": "La sección de mantenimiento de vía de MÁV Zrt. había constatado la limitación de los triángulos de visión, pero la poda de la vegetación se pospuso debido a la escasez de recursos humanos y a otros trabajos menos posponibles. El sistema de gestión de seguridad de MÁV Zrt. identificó la deficiencia pero no pudo resolverla a tiempo.",
+ "recomendaciones": [
+  "BA2014-617-5-01A: A la Inspección de Transporte de la Subdelegación del Gobierno de la Provincia de Zala, que examine la configuración del paso a nivel y, en caso necesario, obligue a los interesados a garantizar el estado establecido en la normativa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

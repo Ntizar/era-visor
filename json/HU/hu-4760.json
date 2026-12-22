@@ -1,0 +1,45 @@
+{
+ "id": "hu-4760",
+ "pais": "HU",
+ "erail_id": "HU-4760",
+ "md_es": "md-es/HU/2015/HU 05.04.2015 2015-0302-5_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0302-5",
+ "titulo": "Colisión de tren regional contra tope de vía en la estación Budapest-Keleti por adormilamiento del maquinista",
+ "fecha_suceso": "2015-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Budapest-Keleti",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 12 de la estación de Budapest-Keleti, extremo de la vía con tope de maniobra"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-START Vasúti Személyszállítási Zrt."
+ ],
+ "resumen": "El 5 de abril de 2015 a las 06:35, el tren regional de pasajeros n.º 3059 (tren automotor tipo Flirt) al entrar en la vía 12 de la estación de Budapest-Keleti colisionó a unos 12 km/h contra el tope de maniobra que cierra la vía. El maquinista no frenó para la parada, probablemente porque se había adormilado brevemente debido a la fatiga acumulada. Tres pasajeros resultaron levemente heridos y los daños materiales superaron los 50 millones de forintos. La investigación concluyó que el factor humano fue la causa directa y que la falta de una metodología nacional para gestionar la fatiga de los maquinistas fue un factor sistémico.",
+ "causa_directa": "El maquinista del tren n.º 3059 se durmió brevemente durante la entrada en la vía n.º 12 antes de detenerse, por lo que no frenó el tren contra el tope de maniobra.",
+ "causas_sistemicas": "En la práctica ferroviaria nacional húngara no existe una metodología que reconozca el riesgo derivado de la fatiga del maquinista y lo reduzca en caso necesario, por lo que el grado de riesgo no fue determinado ni gestionado. Además, con la aparición masiva de vehículos con cabeza de maniobra central (como los trenes tipo Flirt), no se adaptaron los topes de vía existentes, impidiendo que cumplieran su función de absorción de energía.",
+ "recomendaciones": [
+  "La CI propuso la emisión de una recomendación de seguridad para la investigación del diseño de los topes de vía, a fin de hacerlos compatibles con los nuevos vehículos con acoplamiento central sobresaliente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2015-04-05",
+ "titulo_erail": "Trains collision with an obstacle, 05-04-15, Budapest Keleti (Hungary)",
+ "ubicacion_erail": "Budapest Keleti",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.500412,
+ "lng": 19.08398,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Keleti",
+ "estacion": "Budapest-Keleti"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-b6-2008-netti-250908",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B6-2008-netti-250908.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B6/2008R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Iisalmi, Finlandia",
+ "fecha_suceso": "2008-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Iisalmi",
+  "provincia": null,
+  "pk": "552+359",
+  "linea": null,
+  "texto": "Paso a nivel de Suurisuo, protegido con barreras semiautomáticas, carretera Parkatintie"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Agencia Ferroviaria de Finlandia",
+  "Centro de Gestión Ferroviaria"
+ ],
+ "resumen": "El 25 de septiembre de 2008 a las 16:18, un automóvil Toyota Camry atravesó el paso a nivel de Suurisuo en Iisalmi sin detenerse, a pesar de que los dispositivos de aviso funcionaban correctamente. El vehículo quedó detenido sobre la vía tras golpear la barrera descendente, y fue alcanzado por el tren de pasajeros IC78 procedente de Kajaani con destino a Helsinki. Los dos ocupantes del automóvil fallecieron instantáneamente. Los daños al material rodante y la infraestructura ascendieron a 30 000 euros.",
+ "causa_directa": "El conductor del automóvil condujo hacia el paso a nivel sin detenerse. Aplicó los frenos solo después de que el coche hubiera pasado bajo la barrera descendente y fuera golpeado por ella, deteniéndose sobre la vía. Es probable que el conductor no advirtiera las señales de aviso del paso a nivel.",
+ "causas_sistemicas": "Factores contribuyentes posibles: sol brillante directo desde la parte delantera izquierda que dificultó la visibilidad, parabrisas desgastado, visión deteriorada (ojo izquierdo casi ciego), audición deteriorada del conductor y posible fatiga por resaca (nivel de alcohol 0,31 ‰).",
+ "recomendaciones": [
+  "[S256] En el paso a nivel de Suurisuo y en otros pasos a nivel similares donde se haya constatado el deslumbramiento solar, sustituir las bombillas incandescentes intermitentes rojas de las barreras y unidades luminosas por luces LED intermitentes o destellantes para mejorar la visibilidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-09-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.5602061,
+ "lng": 27.2010223,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Iisalmi",
+ "estacion": "Iisalmi"
+}

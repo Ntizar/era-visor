@@ -1,0 +1,46 @@
+{
+ "id": "dk-md-dk1302-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2012/DK1302~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619-2012-41",
+ "titulo": "Atropello mortal de un niño en paso a nivel de la estación de Tølløse, línea Nordvestbanen",
+ "fecha_suceso": "2012-02-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tølløse",
+  "provincia": null,
+  "pk": "54,7",
+  "linea": "Nordvestbanen",
+  "texto": "Paso sobre la vía 2 en el extremo norte de la estación de Tølløse, entre los andenes de la vía 1 y la vía 2"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren 1528, al entrar en la estación de Tølløse por la vía 2, atropelló y mató a un niño de 11 años que cruzaba en bicicleta por el paso a nivel del extremo norte de la estación. El sistema de aviso tenía un piloto fundido en la señal izquierda, y el relé de control de lámparas instalado era de tipo incorrecto, lo que permitía dar señal pese a la anomalía. El paso a nivel, aunque destinado solo a personas con movilidad reducida, se utilizaba como atajo público entre las dos partes de la localidad. El niño circulaba de espaldas al tren entrante, con capucha levantada, y giró delante del tren justo antes del paso.",
+ "causa_directa": "El niño cruzó en bicicleta por delante del tren en el paso a nivel a pesar de las advertencias lumínicas y sonoras del sistema de aviso. No puede descartarse que el piloto defectuoso de una de las señales del sistema de aviso haya contribuido a la secuencia de hechos.",
+ "causas_sistemicas": "El relé de control de lámparas instalado en Tølløse era de tipo incorrecto, permitiendo la señalización pese a pilotos fundidos en el sistema de aviso. Banedanmark no pudo determinar cuándo ni con qué control se montó el componente erróneo. El paso a nivel, diseñado para tránsito reducido, generaba un considerable tránsito público sin protección adecuada ni señalización informativa de la limitación.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Dirección de Transporte): Evaluar si la protección de los pasos a nivel que se utilizan generalmente para otro tránsito público distinto del acceso a y desde los trenes es suficiente con las medidas actuales.",
+  "Recomendación 2 (destinatario: Dirección de Transporte): Garantizar que Banedanmark tenga y aplique procedimientos para la sustitución y el control de componentes críticos para la seguridad en los sistemas de enclavamiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6119686,
+ "lng": 11.7732185,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tølløse",
+ "estacion": "Tølløse"
+}

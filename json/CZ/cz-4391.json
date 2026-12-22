@@ -1,0 +1,48 @@
+{
+ "id": "cz-4391",
+ "pais": "CZ",
+ "erail_id": "CZ-4391",
+ "md_es": "md-es/CZ/2014/CZ 11.11.2014 ZZ_Petrovice_u_K.___Odb._Zavada.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3588/2014/DI",
+ "titulo": "Colisión de vehículo ferroviario de tracción autónomo con tren de mercancías atascado Pn 47850 entre Petrovice u Karviné y Odbočka Závada",
+ "fecha_suceso": "2014-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Petrovice u Karviné",
+  "provincia": null,
+  "pk": "289,100",
+  "linea": "Petrovice u Karviné st. hr. – Dětmarovice",
+  "texto": "Vía de tráfico n.º 1, entre las estaciones Petrovice u Karviné y Odbočka Závada, pk 289,100"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizácia štátu (SŽDC)",
+  "Rail Cargo Austria Aktiengesellschaft",
+  "ČD Cargo, a. s.",
+  "Ostravská dopravní společnost, a. s."
+ ],
+ "resumen": "El 11 de noviembre de 2014, un vehículo ferroviario de tracción autónomo que realizaba una maniobra entre estaciones para recoger un tren de mercancías atascado (Pn 47850) colisionó con dicho tren en la vía n.º 1, pk 289,100, entre las estaciones Petrovice u Karviné y Odbočka Závada. El maquinista superó el punto kilométrico autorizado (km 289,200) indicado en la orden escrita, excedió la velocidad máxima permitida de 20 km/h y no adaptó la circulación a las condiciones de adherencia deterioradas. No hubo daños personales; el daño material total ascendió a 471 634 CZK.",
+ "causa_directa": "Circulación no autorizada de la maniobra entre estaciones más allá del punto kilométrico de la vía (km 289,200) para el que se había acordado y autorizado la maniobra mediante orden escrita del gestor de la vía.",
+ "causas_sistemicas": "No seguimiento de las señales no transmisibles (señales de estación con posición kilométrica) por parte del maquinista, y no evaluación de los datos indicados en relación con la instrucción inequívoca de la orden escrita. Deficiencias detectadas: el jefe de estación no incluyó en la orden escrita la instrucción de finalizar la circulación en el kilómetro de vía libre; el maquinista del tren atascado no comunicó de forma unívoca su posición kilométrica; RCA AG aceptó una orden escrita contraria a la normativa interna sin formular objeción; y el registrador de registro mecánico del HDV presentaba desviaciones de hasta -44,83% respecto al desplazamiento real.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC: reconsiderar el procedimiento tecnológico de circulación de maniobra entre estaciones para trenes atascados cuando la circulación se realiza en el sentido de la pendiente hacia el tren atascado, especialmente en relación con la velocidad máxima permitida en los últimos 1 000 m antes del lugar del atasco, reforzando los procedimientos para eliminar la aparición y consecuencias de sucesos similares. Si no se conoce el lugar exacto del atasco, aplicar el refuerzo desde la señal principal (de entrada) para el sentido de circulación opuesto.",
+  "Al Drážní úřad (Autoridad Nacional de Seguridad Ferroviaria Checa): adoptar una medida propia que garantice la ejecución de la recomendación anterior también en otros gestores de infraestructuras ferroviarias de categoría nacional y regional en la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-11",
+ "titulo_erail": "Trains collision, 11/11/2014, Petrovice u Karviné station - Odbocka Závada branch (Czech Republic)",
+ "ubicacion_erail": "Petrovice u Karviné station - Odbocka Závada branch",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8940171,
+ "lng": 18.5503211,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Petrovice u Karviné",
+ "estacion": "Petrovice u Karviné"
+}

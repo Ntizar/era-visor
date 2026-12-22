@@ -1,0 +1,40 @@
+{
+ "id": "no-md-bergensbanen-ensummary-231205",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2005/Bergensbanen-ENsummary-231205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/01",
+ "titulo": "Colisión de tren de mercancías con bloque de roca por desprendimiento en la Línea de Bergen, km 401 entre Bulken y Evanger",
+ "fecha_suceso": "2005-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "401",
+  "linea": "Línea de Bergen",
+  "texto": "Km 401,00 entre las estaciones de Bulken y Evanger, en curva a la izquierda, junto al río Vosso"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 23.12.2005 un desprendimiento de aproximadamente 200 m³ de roca cayó sobre la vía férrea en el km 401 de la Línea de Bergen, entre las estaciones de Bulken y Evanger. Segundos después, el tren de mercancías 5505 embistió un gran bloque de roca a unos 75 km/h mientras recorría una curva. La locomotora excavó un hoyo en la plataforma antes de volcar sobre su costado, y los 9 primeros vagones contenedor quedaron destruidos tras incrustarse entre sí. El maquinista sufrió lesiones leves. La zona del accidente carecía de sistema de alerta de desprendimientos en un tramo de 950 metros.",
+ "causa_directa": "Un desprendimiento de roca de unos 200 m³ desde una ladera a 130 metros de altura cayó sobre la vía férrea segundos antes del paso del tren 5505. El tren embistió un gran bloque de roca que quedó sobre la vía, provocando la destrucción de la locomotora y 9 vagones.",
+ "causas_sistemicas": "El tramo donde se produjo el desprendimiento (entre km 400,500 y km 401,450) no estaba equipado con sistema de alerta de desprendimientos. Los análisis previos de riesgo de desprendimientos pueden haber quedado obsoletos ante el cambio climático en Noruega, con inviernos más templados y mayor precipitación. Los drenajes y cauces existentes pueden resultar infradimensionados para evacuar la nueva climatología.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2007/01: Se recomienda a la Autoridad Ferroviaria Estatal (Statens Jernbanetilsyn) que valore recomendar a Jernbaneverk que lleve a cabo una revisión y actualización de los análisis de sección existentes, teniendo en cuenta el cambio climático y la posible insuficiencia de sistemas de drenaje y cauces."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

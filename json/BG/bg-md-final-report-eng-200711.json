@@ -1,0 +1,48 @@
+{
+ "id": "bg-md-final-report-eng-200711",
+ "pais": "BG",
+ "erail_id": null,
+ "md_es": "md-es/BG/2011/Final_report-ENG-200711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio de la locomotora eléctrica n.º 44-089.1 y dos vagones del tren n.º 2615 en el tramo PM Lesichery - Resen (Bulgaria)",
+ "fecha_suceso": "2011-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "271+150",
+  "linea": "Sofía–Varna",
+  "texto": "Tramo PM Lesichery - Resen, vía n.º 1, dirección Sofía-Varna, cerca del poste n.º 281 de la catenaria"
+ },
+ "entidades": [
+  "BDZ Passenger Transport (BDZ-PT) Ltd.",
+  "BDZ"
+ ],
+ "resumen": "El 20.07.2011, el tren rápido n.º 2615 (Sofía-Varna), remolcado por la locomotora eléctrica n.º 44-089.1 con cinco coches de viajeros, experimentó un incendio en la parte central inferior de la locomotora a las 17:20 h, cuando circulaba a 118 km/h en el tramo PM Lesichery - Resen. El maquinista detuvo el tren y la tripulación intentó extinguir el fuego con extintores portátiles y la instalación fija de polvo, sin éxito. El incendio se propagó a los dos primeros vagones, que quedaron calcinados junto con la locomotora. No hubo heridos ni fallecidos gracias a la evacuación organizada por la brigada de tren.",
+ "causa_directa": "La fuente más probable del incendio fue la capa acumulada de aceite-polvo en el motor eléctrico del ventilador de aire del lado izquierdo de la locomotora, encendido por chispas intensas procedentes del colector del motor eléctrico.",
+ "causas_sistemicas": "Engrasamiento y formación de revestimiento aceite-polvo en motores y conductos de ventilación; falta de protección térmica en conductos de aire para señalar sobrecalentamiento; imposibilidad de alcanzar el foco del incendio con los extintores disponibles; radiador de aceite y transformador principal situados cerca del foco; locomotora obsoleta con más de 34 años de servicio; llegada tardía de bomberos debido al colapso de un puente.",
+ "recomendaciones": [
+  "A BDZ-PT Ltd.: cambiar la instalación de extinción por otra más eficiente que permita extinguir focos en el armario de rectificadores y otras áreas de difícil acceso.",
+  "A BDZ-PT Ltd.: sustituir el actual agente extintor por un tipo más moderno para una lucha contra incendios más eficaz.",
+  "A BDZ-PT Ltd.: estudiar la posibilidad de colocar cartuchos pirotécnicos extintores adicionales para supresión oportuna y fiable de incendios.",
+  "A BDZ-PT Ltd.: sustituir los antiguos condensadores por nuevos tipos secos en las reparaciones previstas (LR, MR y CR).",
+  "A BDZ-PT Ltd.: mejorar la instalación de alarma contra incendios de las locomotoras eléctricas de la misma serie.",
+  "A BDZ-PT Ltd.: corregir oportunamente cualquier fuga o pérdida de aceite de los enlaces y agregados de la locomotora.",
+  "A BDZ-PT Ltd.: impartir instrucciones extraordinarias sobre seguridad contra incendios y emergencias a las dotaciones de tren.",
+  "A BDZ-PT Ltd.: estudiar la aplicación de cámaras termográficas para diagnóstico de procesos térmicos en las locomotoras a su entrada en el depósito.",
+  "A BDZ-PT Ltd.: informar por escrito a AMRAIU antes del 30.03.2012 sobre las medidas adoptadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

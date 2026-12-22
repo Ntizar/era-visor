@@ -1,0 +1,47 @@
+{
+ "id": "it-5977",
+ "pais": "IT",
+ "erail_id": "IT-5977",
+ "md_es": "md-es/IT/2018/IT-5977 - 2021.04.12 Rel._finale_Collisione_treno-mezzo_d'opera_del_07.12.2018.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de Mercitalia Rail y medio de obra en el túnel Pellegrino, tramo Firenze Campo Marte – Firenze Statuto",
+ "fecha_suceso": "2018-12-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Firenze Campo Marte",
+  "provincia": "Florencia",
+  "pk": "1+554",
+  "linea": "Firenze Rifredi – Attigliano",
+  "texto": "Túnel «Il Pellegrino o dei Cappuccini», vía par, tramo Firenze Campo Marte – Firenze Statuto"
+ },
+ "entidades": [
+  "Mercitalia Rail",
+  "CEMES Spa",
+  "RFI"
+ ],
+ "resumen": "En la noche del 6 al 7 de diciembre de 2018, durante trabajos de regulación en altura de la línea de contacto TE en el túnel «Il Pellegrino» (pk 1+554) del tramo Firenze Campo Marte – Firenze Statuto, se produjo la colisión entre el tren 64457 de Mercitalia Rail y un medio de obra de la empresa contratista CEMES. Los trabajos se realizaban con una Interrupción Programada de Horario que afectaba a una de las vías, pero existía riesgo de interferencia con la circulación en la vía adyacente. La causa directa fue un error humano por violación de los procedimientos de seguridad.",
+ "causa_directa": "Error humano derivado de una acción según la intención (violación) de los procedimientos de protección de las vías adyacentes durante los trabajos en el túnel.",
+ "causas_sistemicas": "Ineficacia de los procedimientos adoptados en aplicación de los artículos 4.32b y 22.2 del Reglamento para la Circulación Ferroviaria (Decreto ANSF 4/2012). No se delimitó físicamente el área de trabajo respecto a la vía adyacente ni se impidió la rotación de la plataforma del medio de obra que podía invadir el perfil libre de circulación. El POS de CEMES no contempló medidas adecuadas frente a este riesgo.",
+ "recomendaciones": [
+  "Recomendación n.º 1 a ANSFISA: que los gestores de infraestructura implementen la interrupción de la circulación en todas las vías adyacentes en intervenciones de mantenimiento en puntos singulares (túneles, viaductos), o verifiquen la eficacia de las medidas del art. 4.32b y 22.2 del RCF.",
+  "Recomendación n.º 2 a ANSFISA: que los gestores de infraestructura verifiquen la eficacia de los controles sobre contratistas, la presencia de personal cualificado, la cumplimentación correcta de formularios, la coherencia documental y la formación en protección de obras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 3,
+ "notas": null,
+ "fecha": "2018-12-07",
+ "titulo_erail": "Trains collision with an obstacle, 07-12-18, Firenze Statuto (Italy)",
+ "ubicacion_erail": "Firenze Statuto",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.7775989,
+ "lng": 11.2766652,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Firenze Campo di Marte",
+ "estacion": "Firenze Campo di Marte"
+}

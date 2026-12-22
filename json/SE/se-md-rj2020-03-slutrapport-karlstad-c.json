@@ -1,0 +1,47 @@
+{
+ "id": "se-md-rj2020-03-slutrapport-karlstad-c",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2019/RJ2020_03 Slutrapport - Karlstad C.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-22/19",
+ "titulo": "Incidente de colisión entre el tren 8923 y el tren 18922 en Karlstad C, provincia de Värmland, el 19 de agosto de 2019",
+ "fecha_suceso": "2019-08-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Karlstad C",
+  "provincia": "Värmland",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de tráfico de Karlstad C, zona del proyecto Pråmkanalen"
+ },
+ "entidades": [
+  "Trafikverket",
+  "SHK"
+ ],
+ "resumen": "El 19 de agosto de 2019, día de la apertura al tráfico de la nueva infraestructura sobre Pråmkanalen en Karlstad C, se produjo un incidente de colisión entre los trenes 8923 y 18922. La vía de vía 132 no estaba conectada al interlocking del punto de cruce 417a, lo que permitió que dicho punto se desbloqueara y cambiara delante del tren 8923 mientras este circulaba a 40 km/h hacia la vía 1A. El maquinista observó el punto en posición incorrecta y detuvo el tren antes del punto de cruce, evitando la colisión con el tren 18922. No hubo daños personales ni materiales.",
+ "causa_directa": "La vía de vía 132 no estaba conectada al interlocking del punto de cruce 417a. Cuando existía una ruta almacenada para el tren 18922 desde la vía 20 y el tren 8923 era más corto que la vía de vía individual 132, el punto de cruce se desbloqueó y cambió hacia la vía 20 delante del tren 8923.",
+ "causas_sistemicas": "La deficiencia en la interlocking se incluyó en la documentación de señales y no fue identificada durante la revisión de seguridad ni en la inspección de puesta en servicio. La falta de conjuntos de relés para las señales principales en el cuadro de conmutación 65 limitó el diseño. A nivel sistémico, el sistema de gestión de seguridad y los análisis de riesgos no captaron los riesgos combinados en la tecnología de señales, las normas de diseño, el conocimiento y la operación. Los diseñadores y revisores carecían de experiencia suficiente con instalaciones de relé preparadas para cuadros informáticos con principios modernos.",
+ "recomendaciones": [
+  "R1: Se recomienda a Trafikverket revisar si las bases para los análisis de riesgos antes de cambios en las instalaciones de señales deben ampliarse teniendo en cuenta condiciones especiales y cambios relativos a la tecnología de señales y las normas de diseño, así como deficiencias y experiencias de proyectos de señales anteriores, revisiones de seguridad y puesta en servicio.",
+  "R2: Se recomienda a Trafikverket revisar cómo la gestión de la seguridad proporciona apoyo para que las deficiencias individuales identificadas durante el diseño o la revisión de seguridad también se analicen desde una perspectiva de riesgo más amplia.",
+  "R3: Se recomienda a Trafikverket revisar cómo la formación y la información para los diseñadores, los revisores de seguridad y los inspectores de puesta en servicio pueden mejorarse basándose en experiencias anteriores y cambios en la tecnología y la normativa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-08-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3778693,
+ "lng": 13.5004702,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Karlstad C",
+ "estacion": "Karlstad C"
+}

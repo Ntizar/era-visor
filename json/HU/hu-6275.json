@@ -1,0 +1,45 @@
+{
+ "id": "hu-6275",
+ "pais": "HU",
+ "erail_id": "HU-6275",
+ "md_es": "md-es/HU/2020/HU-6275 - 2020-0515-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0515-5",
+ "titulo": "Descarrilamiento del vagón de guarda del tren 45290-1 en el desvío 33 de la estación de Hatvan (Hungría)",
+ "fecha_suceso": "2020-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 33 durante la entrada en la estación de Hatvan, sentido Párkány (Šturovo)"
+ },
+ "entidades": [
+  "CER Zrt.",
+  "MÁV Zrt."
+ ],
+ "resumen": "El 2 de junio de 2020, el primer vagón (vagón de guarda) del tren de mercancías n.º 45290-1, compuesto por un vagón de guarda y 23 vagones cisterna cargados, que circulaba desde Tiszaújváros hasta Párkány (Šturovo), descarriló con ambos ejes en el desvío n.º 33 durante su entrada en la estación de Hatvan. El vagón descarrilado derribó una señal de salida. No se produjeron lesiones personales ni se liberaron mercancías peligrosas al exterior. El caso se debió a una rápida disminución del ancho de vía en el lugar del descarrilamiento, siendo el vagón ligero de protección más sensible a este tipo de defecto.",
+ "causa_directa": "Rápida disminución del ancho de vía en el arco del desvío n.º 33, combinada con la mayor sensibilidad del vagón ligero situado en la parte delantera del tren a este tipo de anomalía de la vía.",
+ "causas_sistemicas": "En el operador de la red ferroviaria no se lleva a cabo la tarea de gestión de seguridad consistente en adoptar medidas correctoras inmediatas para prevenir la repetición de accidentes relacionados con riesgos de seguridad conocidos. La modificación normativa sobre vagones de guarda prevista para abril se aplazó hasta agosto por circunstancias externas. El sistema de supervisión de la vía no es adecuado para detectar la anomalía en cuestión, según ya se había determinado en sucesos similares anteriores sin que se adoptara ninguna medida.",
+ "recomendaciones": [
+  "BA2020-0515-5-01: Se recomienda la revisión del sistema de gestión de la seguridad y de su funcionamiento en MÁV Zrt., a fin de comprobar si garantiza adecuadamente la adopción de las medidas correctoras inmediatas que deben aplicarse sobre los riesgos puestos de manifiesto, y si la compañía opera su gestión de la seguridad en consecuencia. Destinatario: Sección Principal de Autoridad Ferroviaria del ITM. Responsable de la implantación: MÁV Zrt."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-02",
+ "titulo_erail": "Train derailment, 02-06-20, Hatvan (Hungary)",
+ "ubicacion_erail": "Hatvan",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

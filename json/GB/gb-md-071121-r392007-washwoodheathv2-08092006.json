@@ -1,0 +1,43 @@
+{
+ "id": "gb-md-071121-r392007-washwoodheathv2-08092006",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/071121_R392007_WashwoodHeathV2_08092006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "39/2007",
+ "titulo": "Descarrilamiento de un tren de mercancías en Washwood Heath, línea principal entre Birmingham y Derby",
+ "fecha_suceso": "2006-09-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Washwood Heath",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal entre Birmingham y Derby",
+  "texto": "Cruce SY274 entre la vía Down & Up Goods y la vía Up Main, extremo suroeste del patio de Washwood Heath, cerca del cuadro de maniobras No. 1"
+ },
+ "entidades": [
+  "English Welsh and Scottish Railway (EWS)",
+  "Network Rail"
+ ],
+ "resumen": "El tren de mercancías 4O26, operado por EWS con locomotora 66070 arrastrando 17 vagones plataforma, salió del patio de Washwood Heath hacia la línea de Mercancías de Bajada a las 15:48 h del 8 de septiembre de 2006. Al pasar por el cruce SY274 entre la vía Down & Up Goods y la vía Up Main, el bogie delantero del 13º vagón (tipo FAA, nº 609001) descarriló hacia la izquierda por ascenso del canto del riel. El bogie arrastrado causó daños en los puntos SY274A, SY273B y SY273A antes de volver a encajar en la vía. El daño fue limitado al vagón descarrilado.",
+ "causa_directa": "El borde de las ruedas del bogie delantero subió por la cara del gálibo del riel izquierdo mientras atravesaban una curva a la derecha (ascenso del canto).",
+ "causas_sistemicas": "El diseño y estado del conjunto de apoyos laterales del vagón FAA produjeron altos niveles de resistencia a la rotación del bogie y descarga de ruedas. El proceso de escrutinio del diseño no identificó correctamente los factores que influyen en el rendimiento dinámico del vagón FAA expuesto a torsión de la vía.",
+ "recomendaciones": [
+  "EWS debe completar su programa de instalación de apoyos laterales con suspensión UIC en los vagones FAA para subsanar las deficiencias conocidas del sistema existente.",
+  "EWS debe realizar pruebas con una muestra representativa de la flota de vagones FAA sin modificar para confirmar que los valores de resistencia a la rotación del bogie y rigidez torsional siguen siendo aceptables tras el desgaste de componentes.",
+  "Engineering Support Group Ltd., como Organismo de Certificación de Conformidad, debe revisar el proceso de escrutinio del diseño aplicado para certificar el tipo de vagón FAA y sus modificaciones posteriores.",
+  "Engineering Support Group Ltd. debe implementar cambios para que el escrutinio del diseño tenga en cuenta la degradación de componentes en servicio y notifique a la empresa ferroviaria cualquier requisito adicional de mantenimiento e inspección."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

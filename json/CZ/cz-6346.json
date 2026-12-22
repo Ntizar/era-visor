@@ -1,0 +1,43 @@
+{
+ "id": "cz-6346",
+ "pais": "CZ",
+ "erail_id": "CZ-6346",
+ "md_es": "md-es/CZ/2020/CZ-6346 - 240802_final_report_Uporiny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2893/2020/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 69071 en la estación de Úpořiny (República Checa)",
+ "fecha_suceso": "2020-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Úpořiny",
+  "provincia": null,
+  "pk": "13,764",
+  "linea": null,
+  "texto": "Vía férrea de categoría nacional, estación de ferrocarril de Úpořiny, extremo de la estación en dirección a Ohníč, continuación de la vía n.º 1, pk 13,764"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "SD – Kolejová doprava, a. s."
+ ],
+ "resumen": "El sábado 26 de septiembre de 2020 a las 8:35 h, el tren de mercancías Pn 69071 descarriló 5 vagones al pasar por la estación de Úpořiny, en el extremo de la estación en dirección a Ohníč. El suceso no produjo daños personales, pero ocasionó daños materiales por un total de 42 327 033 Kč. La causa inmediata fue la rotura del eje del tercer bogie del 13.º vagón durante la circulación del tren. No se identificó ningún factor contribuyente ni causa sistémica.",
+ "causa_directa": "Rotura del eje del tercer bogie del 13.º vehículo durante la circulación del tren Pn 69071.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-09-26",
+ "titulo_erail": "Train derailment, 26-09-20, Úporiny station (Czech Republic)",
+ "ubicacion_erail": "Úporiny station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6092524,
+ "lng": 13.8785093,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Úpořiny",
+ "estacion": "Úpořiny"
+}

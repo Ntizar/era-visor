@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk0601-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2015/DK0601~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 611-2015-222",
+ "titulo": "Persona atropellada por un tren en el paso a nivel 35, Havnegade, estación de Gråsten",
+ "fecha_suceso": "2015-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Gråsten",
+  "provincia": null,
+  "pk": "15,828",
+  "linea": "Tinglev-Sønderborg (línea 28)",
+  "texto": "Paso a nivel 35, Havnegade, sentido Sønderborg hacia Gråsten"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Una mujer fue atropellada y falleció al cruzar el paso a nivel 35 de Havnegade en la estación de Gråsten. El tren intercity IC 956 de DSB, que circulaba desde Sønderborg hacia Gråsten, detectó a la peatón justo antes del paso a nivel con las barreras bajadas y las señales activas. El maquinista aplicó frenado de emergencia pero el atropello fue inevitable; el tren se detuvo con el morro a 120 metros después del paso a nivel. Testigos indicaron que la mujer caminaba a gran velocidad, aparentemente mirando su teléfono móvil o algo similar.",
+ "causa_directa": "La peatón entró en el paso a nivel protegido (barreras bajadas, señales rojas parpadeantes) sin parecer haber observado las advertencias, posiblemente distraída mirando su teléfono móvil u otro dispositivo.",
+ "causas_sistemicas": "El paso a nivel carecía de barreras peatonales en la acera. La evaluación de seguridad de 2011 identificó esta deficiencia pero no se fijó plazo para la mejora, considerándose «no urgente». Banedanmark previó instalar barreras peatonales en el marco del Programa de Señalización de 2020.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar investigaciones adicionales al considerar que no conducirían a recomendaciones preventivas ni revelarían circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "fecha": "2015-01-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9190195,
+ "lng": 9.5939371,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gråsten",
+ "estacion": "Gråsten"
+}

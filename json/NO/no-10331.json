@@ -1,0 +1,46 @@
+{
+ "id": "no-10331",
+ "pais": "NO",
+ "erail_id": "NO-10331",
+ "md_es": "md-es/NO/2022/NO-10331 - 2024-01 Heskestad.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024/01",
+ "titulo": "Descarrilamiento de tren de mercancías tras embestir un deslizamiento de tierras en Heskestad, Sørlandsbanen",
+ "fecha_suceso": "2022-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Heskestad",
+  "provincia": null,
+  "pk": "492.17",
+  "linea": "Sørlandsbanen",
+  "texto": "Pk 492.17 en la línea Sørlandsbanen, cerca de Heskestad"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 4 de noviembre de 2022, un tren de mercancías de CargoNet AS embistió un deslizamiento de tierras provocado por las lluvias en Heskestad, en la Sørlandsbanen, y descarriló. El accidente causó grandes daños en el tren y en la vía, y provocó el cierre de la sección durante más de cinco días. El maquinista no resultó herido. Bane NOR SF había decidido activar el nivel amarillo de preparación ante el tiempo meteorológico, pero esto no fue puesto en marcha. No había sistemas de aviso automático en el lugar.",
+ "causa_directa": "Una gran roca contenida en la masa del deslizamiento de tierra fue la causa directa del descarrilamiento. El deslizamiento no fue detectado y el maquinista no tenía posibilidad alguna de evitar la colisión.",
+ "causas_sistemicas": "Las precipitaciones previas generaron condiciones propicias para el deslizamiento. Los procedimientos de respuesta meteorológica de nivel amarillo se habían decidido pero no se implementaron. Existía un desfase entre los procedimientos de preparación meteorológica y los presupuestos disponibles para su aplicación práctica. El método de cartografía de riesgo de deslizamientos de Bane NOR SF no identificaba todas las zonas de peligro para deslizamientos superficiales menores y poco profundos. No había infraestructura de aviso automático para este tipo de deslizamientos. Las grandes distancias entre estaciones meteorológicas generaban incertidumbre sobre las precipitaciones reales.",
+ "recomendaciones": [
+  "Recomendación 2024/01T: La Autoridad Ferroviaria Noruega debería solicitar a Bane NOR SF que evalúe y, en su caso, mejore la organización de la preparación meteorológica, dado que el guardia meteorológico acumula tareas simultáneas durante el empeoramiento de las condiciones.",
+  "Recomendación 2024/02T: La Autoridad Ferroviaria Noruega debería solicitar a Bane NOR SF que evalúe y, en su caso, mejore el método para cartografiar y supervisar áreas con riesgo de desprendimientos de tierra desencadenados por el agua, en una época de intensidad de precipitación en constante aumento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-11-04",
+ "titulo_erail": "Trains collision with an obstacle, 4/11/2022, near Heskestad station, on the Sørlandsbanen line (Norway)",
+ "ubicacion_erail": "Near Heskestad station, on the Sørlandsbanen line",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.4736325,
+ "lng": 6.3635556,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Heskestad",
+ "estacion": "Heskestad"
+}

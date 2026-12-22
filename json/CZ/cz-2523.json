@@ -1,0 +1,49 @@
+{
+ "id": "cz-2523",
+ "pais": "CZ",
+ "erail_id": "CZ-2523",
+ "md_es": "md-es/CZ/2013/ZZ_Pardubice_21072013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2215/2013/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 166283 por rotura de la aguja n.º 75 y colisión con infraestructura en Pardubice hl. n.",
+ "fecha_suceso": "2013-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pardubice hl. n.",
+  "provincia": null,
+  "pk": "306,065",
+  "linea": null,
+  "texto": "aguja n.º 75 en el sentido de la vía de estación n.º 15, pk 306,065"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "Viamont DSP, a. s."
+ ],
+ "resumen": "El 21 de julio de 2013 a las 2:32 h, el tren de mercancías Pn 166283 descarriló al entrar en la estación Pardubice hl. n. al pasar por la aguja n.º 75, cuyo corazón de aguja se fracturó progresivamente debido a defectos acumulados. Dos locomotoras y un vagón descarrilaron, y una de las locomotoras colisionó con el pilar metálico de una pasarela y un soporte de tracción. No hubo heridos; el daño material ascendió a 6 763 850 CZK. La causa inmediata fue el desarrollo progresivo de defectos en la lengüeta que condujo a su rotura.",
+ "causa_directa": "Desarrollo progresivo de defectos en la lengüeta de la aguja n.º 75 (grieta por fatiga en la zona del talón, desmoronamiento y descamación del material en la superficie de rodadura), que conllevó su rotura durante el paso del tren.",
+ "causas_sistemicas": "No detección de la grieta por fatiga en las inspecciones realizadas según los procedimientos del gestor de la vía. No detección de defectos superficiales en la zona de la superficie de rodadura de la lengüeta. Sobrecarga prolongada de una lengüeta del año de fabricación 1986 sin sustitución.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): realizar antes de abril de 2014 una inspección extraordinaria y exhaustiva de todas las lengüetas de las agujas, centrada en el desmoronamiento y descascarillado del material en las superficies de rodadura.",
+  "Al gestor de la vía (SŽDC): establecer medidas para garantizar inmediatamente la seguridad en caso de detección de los defectos mencionados.",
+  "Al gestor de la vía (SŽDC): seguir supervisando continuamente y prestar atención especial al estado técnico de las superficies de rodadura de las lengüetas.",
+  "Al gestor de la vía (SŽDC): comprobar y evaluar todos los métodos de ensayos no destructivos disponibles para detectar defectos ocultos en la zona del talón de la aguja, y aplicar el método más eficaz en sus inspecciones.",
+  "A la Autoridad Ferroviaria (NSA): adoptar medidas propias para aplicar las recomendaciones anteriores también a otros gestores de vías ferroviarias de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-07-21",
+ "titulo_erail": "Train derailment, 21.7.2013, Pardubice hlavni nadrazi station (Czech Republic)",
+ "ubicacion_erail": "Pardubice hlavni nadrazi station",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0317084,
+ "lng": 15.7560881,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pardubice hlavní nádraží",
+ "estacion": "Pardubice hlavní nádraží"
+}

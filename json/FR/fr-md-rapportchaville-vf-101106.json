@@ -1,0 +1,45 @@
+{
+ "id": "fr-md-rapportchaville-vf-101106",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2006/RapportChaville_VF-101106.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-015",
+ "titulo": "Accidente mortal en la estación de Chaville Rive Droite: viajero salta del tren en marcha tras accionar señal de alarma",
+ "fecha_suceso": "2006-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Chaville Rive Droite",
+  "provincia": null,
+  "pk": "18,6",
+  "linea": "París Saint-Lazare – Versalles Rive Droite (línea L)",
+  "texto": "Estación de Chaville Rive Droite, PK 18,6, sentido Versalles Rive Droite"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 10 de noviembre de 2006, un viajero del tren 133473, con destino a Versailles Rive Droite, saltó en marcha a 88 km/h en la estación de Chaville Rive Droite tras accionar la señal de alarma, resultando herido gravemente al caer sobre el andén y falleciendo posteriormente. El tren había sido modificado en su misión por el CRO para suprimir paradas regulares entre Saint-Cloud y Versailles Rive Droite, incluida la parada en Sèvres-Ville d'Avray donde debía bajar la víctima. La falta de información adecuada a los viajeros sobre la supresión de paradas contribuyó al pánico de la víctima.",
+ "causa_directa": "La tentativa de bajada en movimiento de la víctima, probablemente asustada por la supresión del servicio en su estación de destino.",
+ "causas_sistemicas": "Ausencia de dispositivo de bloqueo de las puertas en movimiento tras la activación de la señal de alarma en el material rodante Z-6400. Recurso de la SNCF a la supresión del servicio en algunas paradas, incluso después de la salida del tren de su estación de origen, en caso de situación perturbada. Fragilidad psicológica de la víctima y pasividad de los demás viajeros del vagón como factores humanos asociados.",
+ "recomendaciones": [
+  "R1 (SNCF): Estudiar, para el material rodante que deba someterse a una operación de mantenimiento importante en taller, las modificaciones que permitan subordinar la posibilidad de apertura manual de las puertas, tras la activación de un SAI, a un umbral de velocidad inferior a la velocidad más pequeña detectable; establecer un programa de implementación de estas modificaciones.",
+  "R2 (SNCF): Reanudar y precisar la normativa aplicable a las modificaciones del servicio, limitando estrictamente el recurso a la supresión de paradas regulares, en particular después de la salida del tren de su estación de origen."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8123397,
+ "lng": 2.1880637,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chaville Rive Droite",
+ "estacion": "Chaville Rive Droite"
+}

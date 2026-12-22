@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-zz-praha-bechovice-100213",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2013/ZZ_Praha_Bechovice-100213.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-422/2013/DI",
+ "titulo": "Colisión de una maniobra con vehículos ferroviarios estacionados en la estación de Praha-Běchovice",
+ "fecha_suceso": "2013-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha-Běchovice",
+  "provincia": null,
+  "pk": "1,872",
+  "linea": null,
+  "texto": "vía de ámbito nacional, vía de estación n.º 104 (SK n.º 104), pk 1,872"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 10 de febrero de 2013, durante una maniobra de retirada de un tren averiado en la estación de Praha-Běchovice, la unidad de maniobra compuesta por dos locomotoras colisionó con vagones vacíos estacionados en la vía de estación n.º 104, provocando el descarrilamiento. El encargado de las maniobras comunicó erróneamente al maquinista que la vía estaba libre, cuando en realidad estaba ocupada. No transmitió señales de distancia ni de advertencia en los tramos finales antes del punto de colisión. El suceso dejó 3 heridos leves y daños por 10 435 022,04 Kč.",
+ "causa_directa": "Incumplimiento de la condición de circulación según las condiciones de visibilidad por parte de la maniobra en la estación de Praha-Běchovice.",
+ "causas_sistemicas": "No se detectaron causas sistémicas derivadas del marco normativo o del sistema de garantía de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-02-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0822331,
+ "lng": 14.5979391,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Běchovice",
+ "estacion": "Praha-Běchovice"
+}

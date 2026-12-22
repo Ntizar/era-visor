@@ -1,0 +1,47 @@
+{
+ "id": "ee-md-raasiku-23-08-13-ee",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2013/Raasiku_23.08.13_EE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "EE-2658",
+ "titulo": "Colisión entre tren rápido Tallin-Tartu y turismo en el paso a nivel de Raasiku, condado de Harju, Estonia",
+ "fecha_suceso": "2013-08-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Raasiku",
+  "provincia": "Harju",
+  "pk": "134,582",
+  "linea": null,
+  "texto": "Paso a nivel activo de tres vías en la segunda vía principal, zona no urbana, coordenadas GPS 59° 21' 52.27'' N, 25° 11' 16.28'' E"
+ },
+ "entidades": [
+  "AS Eesti Raudtee",
+  "Edelaraudtee AS",
+  "Eesti Liinirongid AS"
+ ],
+ "resumen": "El 23 de agosto de 2013 a las 14:30 se produjo una colisión entre el tren rápido Tallin-Tartu n.º 0012 (tren diésel DR1B 3707/3708) y un turismo Nissan Micra en el paso a nivel activo de tres vías de la estación de Raasiku. El conductor del turismo, al salir de una curva pronunciada, no reaccionó ante los semáforos rojos intermitentes ni la señal acústica, y se interpuso delante de la locomotora, falleciendo en el lugar. El tráfico ferroviario se interrumpió durante más de 2 horas, acumulándose un retraso total de 23 horas y 45 minutos en 19 trenes.",
+ "causa_directa": "Error humano provocado por la falta de atención del conductor del turismo, quien no reaccionó adecuadamente a los dispositivos de regulación del tráfico situados antes del paso a nivel, incluidos los semáforos rojos intermitentes de prohibición y la señal acústica que los acompañaba.",
+ "causas_sistemicas": "La falta de atención del conductor se vio favorecida por la absorción parcial de la radiación luminosa de los semáforos debido a la intensa radiación solar incidente sobre luces de baja intensidad (no LED). La vegetación alta paralela a la vía reducía el campo visual del usuario de la carretera hacia la dirección de aproximación del tren.",
+ "recomendaciones": [
+  "A AS Eesti Raudtee: Considerar como prioridad máxima el reemplazo de las luces de los semáforos de paso a nivel de Raasiku por luces de semáforo LED.",
+  "A AS Eesti Raudtee: En el marco de la modernización del paso a nivel de Raasiku, buscar la posibilidad de equiparlo con barreras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-08-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3656047,
+ "lng": 25.1748516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Raasiku",
+ "estacion": "Raasiku"
+}

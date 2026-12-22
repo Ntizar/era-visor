@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-301209-290610-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-301209-290610-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0069/2009",
+ "titulo": "Descarrilamiento del tren LD 930 por colisión con roca desprendida en la estación de Fuenmayor (La Rioja)",
+ "fecha_suceso": "2009-12-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Fuenmayor",
+  "provincia": "La Rioja",
+  "pk": "92+020",
+  "linea": "700 Intermodal Abando Indalecio Prieto – Casetas",
+  "texto": "Tramo Logroño–Haro, a la entrada de la estación de Fuenmayor, en alineación en curva de radio 450 m, vía única electrificada"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 30 de diciembre de 2009 a las 03:08 h, el tren de viajeros de larga distancia 930 de Renfe Operadora, procedente de Gijón y destino Barcelona, colisionó con una roca de aproximadamente 1 m³ desprendida de la ladera derecha, situada en la caja de la vía en el P.K. 92+020, a la entrada de la estación de Fuenmayor. La malla metálica de protección existente en la coronación del muro no soportó el impacto de la roca, desprendida desde unos 25 metros de altura. Como consecuencia se produjo el descarrilamiento de la locomotora y los cuatro primeros coches. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Colisión del tren 930 con una roca de aproximadamente 1 metro cúbico procedente de un desprendimiento, situada en la caja de la vía. La malla metálica de protección no soportó el impacto por el volumen de la roca y la altura de desprendimiento (unos 25 metros).",
+ "causas_sistemicas": "Inestabilidad de taludes por precipitaciones; insuficiente ritmo de tratamiento de trincheras con riesgo por parte de Adif.",
+ "recomendaciones": [
+  "69/09-1 — A DGIF y Adif: que analicen la viabilidad de incrementar el ritmo de tratamiento de trincheras con riesgo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

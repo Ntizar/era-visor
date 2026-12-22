@@ -1,0 +1,46 @@
+{
+ "id": "cz-1075",
+ "pais": "CZ",
+ "erail_id": "CZ-1075",
+ "md_es": "md-es/CZ/2010/ZZ_Sazavka-04042010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1261/2010/DI",
+ "titulo": "Pasajera atrapada en las puertas y arrastrada por el tren Os 5910 en la parada de Sázavka (República Checa)",
+ "fecha_suceso": "2010-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Sázavka",
+  "provincia": null,
+  "pk": "247,828",
+  "linea": "línea n.º 324 Brno hlavní nádraží – Kutná Hora hlavní nádraží",
+  "texto": "Parada de Sázavka, andén junto a la 2.ª vía, entre las estaciones Světlá nad Sázavou y Leština u Světlé"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de abril de 2010, durante la salida del tren regional de pasajeros Os 5910 de la parada de Sázavka, una pasajera que bajaba del coche con un pie en el andén y el otro dentro para ayudar a sus hijos quedó aprisionada por el cierre repentino de la puerta. El tren se puso en marcha y la mujer fue arrastrada varios metros antes de liberarse. Presentó lesiones leves. El tiempo de permanencia del tren en la parada (24 s) fue inferior al prescrito (30 s), lo que resultó insuficiente para el desembarque de un grupo con niños pequeños.",
+ "causa_directa": "Cierre de las puertas de acceso del coche en el momento en que aún se estaba produciendo la bajada de pasajeros del tren en la parada.",
+ "causas_sistemicas": "Insuficiente atención a la seguridad de los pasajeros en los procedimientos tecnológicos para la formación y puesta en marcha del tren en vehículos con puertas de acceso que se cierran automáticamente sin aviso previo y sin señalización de su estado al maquinista. Las puertas carecían de dispositivo antiatrapamiento y de señalización óptica o acústica. El tiempo de permanencia prescrito era insuficiente para grupos con niños pequeños, y esta práctica de acortarlo era habitual.",
+ "recomendaciones": [
+  "Dirigida a České dráhy, a. s.: modificar el procedimiento tecnológico para la formación y puesta en marcha del tren en vehículos con cierre automático de puertas donde el maquinista no tiene control de su correcto cierre, de manera que el personal del tren pueda impedir el movimiento del tren si hay personas atrapadas o las puertas se reabren, o bien tener visión de la situación en el tren que parte.",
+  "Dirigida al Organismo Ferroviario (Drážní úřad): adoptar medidas propias para garantizar que esta recomendación se aplique también en otros transportistas que utilicen vehículos con cierre automático de puertas sin control por parte del maquinista."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-04-04",
+ "titulo_erail": "Accident to persons caused by RS in motion, 04/04/2010, Sazavka stop; double track, main line between Brno hl. n. and Kutna Hora hl. n. stations; km 247,828 (Czech Republic)",
+ "ubicacion_erail": "Sazavka stop; double track, main line between Brno hl. n. and Kutna Hora hl. n. stations; km 247,828",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7298211,
+ "lng": 15.3986359,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sázavka",
+ "estacion": "Sázavka"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-6050",
+ "pais": "HU",
+ "erail_id": "HU-6050",
+ "md_es": "md-es/HU/2019/HU-6050 - 2019-0911-5_Szazhalombatta.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0911-5",
+ "titulo": "Suceso ferroviario imprevisto por desbordamiento de velocidad de vehículo en Százhalombatta (vía V)",
+ "fecha_suceso": "2019-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Százhalombatta",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía V de la estación de Százhalombatta, Hungría"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros S.A.",
+  "MÁV Felépítménykarbantartó y Gépjavító Kft."
+ ],
+ "resumen": "El 18 de agosto de 2019, máquinas de trabajo estacionadas en la vía V de la estación de Százhalombatta se pusieron en marcha de forma incontrolada debido a que el freno de estacionamiento estaba inutilizable y no se habían colocado calzos de retención. Los vehículos recorrieron parte de la estación sin que nadie lo controlara inicialmente. El responsable del servicio de tráfico reconoció la situación de emergencia e intentó intervenir, logrando detener los vehículos. No hubo fallecidos ni heridos graves, pero circulaba un tren de pasajeros con riesgo de colisión.",
+ "causa_directa": "El freno de estacionamiento de la máquina de trabajo no estaba aplicado y estaba inutilizable; tampoco se aseguraron las máquinas de trabajo con calzos de retención.",
+ "causas_sistemicas": "Nivel bajo de cultura de seguridad en la compañía ferroviaria; sistema de inspección ferroviaria inadecuado para filtrar empleados con conocimientos insuficientes; circular con vehículo con defecto de freno sin comunicarlo al mantenimiento; defectos técnicos de máquinas de trabajo que no llegan al personal de mantenimiento; libro de itinerarios desactualizado tras reconstrucción de la estación.",
+ "recomendaciones": [
+  "BA2019-0911-5-01: La Organización de Seguridad del Tráfico recomienda a la Sección Principal de Autoridad Ferroviaria del ITM que examine la cumplimentación práctica y el funcionamiento de los procesos de mantenimiento definidos en el sistema de gestión de la seguridad de MÁV-FKG Kft. y adopte las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-18",
+ "titulo_erail": "Runaway, 18-08-19, Százhalombatta (Hungary)",
+ "ubicacion_erail": "Százhalombatta",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3225406,
+ "lng": 18.8989844,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Százhalombatta",
+ "estacion": "Százhalombatta"
+}

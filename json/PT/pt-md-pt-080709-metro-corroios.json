@@ -1,0 +1,51 @@
+{
+ "id": "pt-md-pt-080709-metro-corroios",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2009/PT_080709_Metro Corroios.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello de dos peatones por vehículo ferroviario MTS en Corroios (Baixa de Corroios), Portugal",
+ "fecha_suceso": "2009-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Casa do Povo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Corroios – Cacilhas",
+  "texto": "Tras la parada de Casa do Povo, en Baixa de Corroios, a unos 166 m del inicio de marcha, vía 2, sentido Corroios – Cacilhas"
+ },
+ "entidades": [
+  "Metro Transportes do Sul (MTS)",
+  "TST – Transportes Sul do Tejo",
+  "IMTT – Instituto da Mobilidade e dos Transportes Terrestres"
+ ],
+ "resumen": "El 8 de julio de 2009, el vehículo ferroviario C020 de Metro Transportes do Sul, circulando en sentido Corroios–Cacilhas, atropelló a dos peatones que cruzaban el canal metropolitano tras la parada de Casa do Povo. El impacto se produjo con el tren a 54 km/h y resultó un fallecido y un herido grave. La causa fue el cruce del espacio-canal por parte de los peatones sin tomar las medidas necesarias para hacerlo de forma segura. El lugar presenta condiciones de elevado riesgo por la coexistencia de parada de autobuses TST, vías rodoviarias y paso de peatones sobre el canal ferroviario sin señalización adecuada.",
+ "causa_directa": "Dos peatones de tercera edad cruzaron el espacio-canal ferroviario sin haber tomado las medidas necesarias para realizar el cruce de forma segura, siendo arrollados por el vehículo ferroviario C020.",
+ "causas_sistemicas": "Existencia de parada diferenciada entre transporte rodoviario y ferroviario sin estructuras mínimas de seguridad; falta de señalización vertical y horizontal en el lugar; vegetación (arbustos de 1,30-1,70 m) que limita la visibilidad; laguna en la regulación de señalización informativa para zonas urbanas con canales ferroviarios, vías rodoviarias y peatones.",
+ "recomendaciones": [
+  "Adoptar medidas estructurales que minimicen el conflicto entre medios de transporte y peatones en el lugar.",
+  "Crear condiciones de seguridad para la parada de autobuses en sentido Laranjeiro – Corroios.",
+  "Introducir señalética complementaria para obtener mayor concentración del peatón al cruzar vías ferroviarias y rodoviarias.",
+  "Regular la señalización informativa, vertical y horizontal en zonas urbanas con canales ferroviarios, vías rodoviarias y peatones.",
+  "Realizar un estudio sobre la problemática de seguridad en paradas de autobuses en zonas de tipología idéntica a la del accidente.",
+  "Mantener bajo control la altura de los arbustos en el lado oeste de la estructura ferroviaria para evitar limitaciones de visibilidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 38.6424871,
+ "lng": -9.1518024,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Casa do Povo",
+ "estacion": "Casa do Povo"
+}

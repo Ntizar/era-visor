@@ -1,0 +1,38 @@
+{
+ "id": "se-5174",
+ "pais": "SE",
+ "erail_id": "SE-5174",
+ "md_es": "md-es/SE/2016/SE 30.09.2016 RJ2017_04 Molkom.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-40/16",
+ "titulo": "Colisión entre un tren de maniobras con vehículo de asistencia y un tren detenido en el tramo Deje–Molkom, provincia de Värmland",
+ "fecha_suceso": "2016-09-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Värmland",
+  "pk": null,
+  "linea": "Deje–Molkom",
+  "texto": "Tramo Deje–Molkom, entre Daglösen y Kil, Suecia"
+ },
+ "entidades": [
+  "RushRail AB",
+  "Trafikverket"
+ ],
+ "resumen": "El 30 de septiembre de 2016, un tren de mercancías (tren 69316) se detuvo en una pendiente del tramo Deje–Molkom porque la locomotora asignada (serie 185 «Traxx») tenía tracción insuficiente para la composición del tren. Se envió un vehículo de asistencia compuesto por dos locomotoras Rc3 para remolcar el tren detenido. El vehículo de asistencia circulaba a 71 km/h cuando inició el frenado de emergencia y colisionó con el tren detenido a 59 km/h, sin haber adaptado la velocidad a las condiciones de visibilidad limitada.",
+ "causa_directa": "La velocidad del vehículo de asistencia no se adaptó a las circunstancias de la situación concreta; circulaba a 71 km/h cuando inició el frenado, superando el límite de 40 km/h y la exigencia de marcha con visibilidad completa.",
+ "causas_sistemicas": "El deseo del maquinista de finalizar el encargo lo antes posible, su limitada experiencia como conductor de vehículo de asistencia, la percepción errónea sobre la ausencia de obstáculos en la vía influenciada por información de ubicación intercambiada entre maquinistas, la falta de un sistema de gestión de seguridad adecuado en RushRail para controlar los riesgos de cambios de locomotora, y que las condiciones del viaje de bloqueo con vehículo de asistencia no se introdujeron en el sistema ATC.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2016-09-30",
+ "titulo_erail": "Trains collision, 30-09-16, Molkom - Deje (Sweden)",
+ "ubicacion_erail": "Molkom - Deje",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

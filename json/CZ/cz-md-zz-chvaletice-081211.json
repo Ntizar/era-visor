@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-zz-chvaletice-081211",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Chvaletice-081211.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3824/2011/DI",
+ "titulo": "Desplazamiento no controlado de dos DV con descarrilamiento sobre desvío Vk7 y colisión, vía muerta Vlečka ČEZ - elektrárna Chvaletice",
+ "fecha_suceso": "2011-12-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Vlečka ČEZ, a.s. - elektrárna Chvaletice",
+  "texto": "vía n.º 100b, sobre el desvío desplegado n.º Vk7, vía muerta Vlečka ČEZ, a.s. - elektrárna Chvaletice"
+ },
+ "entidades": [
+  "AWT, a. s.",
+  "ČEZ, a. s.",
+  "E S B, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "Durante la maniobra de DV vacíos desde el volcador rotativo hasta las vías 102 y 101 en la vía muerta Vlečka ČEZ, a.s. - elektrárna Chvaletice, dos vehículos ferroviarios se desplazaron sin control por inercia tras finalizar la tracción por cable. El primer DV adquirió velocidad excesiva debido al viento fuerte, superó los topes colocados para su detención, descendió por las vías 101b, 101a, 100a hasta la vía 100b, donde embistió el desvío Vk7 no rebajado y descarriló. Minutos después, un segundo DV siguió la misma ruta y colisionó con el primero descarrilado. No hubo heridos; el coste total fue de CZK 168.128.",
+ "causa_directa": "Velocidad del vehículo ferroviario superior a la que el equipo técnico elegido (topes en los raíles) fue capaz de eliminar.",
+ "causas_sistemicas": "Los procedimientos tecnológicos del gestor de infraestructura de la vía muerta no aseguraban suficientemente los DV frente al desplazamiento en caso de condiciones climáticas adversas. Además, no se supervisó la llegada del primer DV a las vías libres pese a las medidas adoptadas tras un suceso similar anterior (octubre 2011), y no se reaccionó a la advertencia meteorológica de viento fuerte emitida el día previo.",
+ "recomendaciones": [
+  "Dirigida al gestor de infraestructura AWT, a. s.: crear procedimientos tecnológicos para la vía muerta donde se utilice la maniobra por cable, que garanticen procedimientos suficientemente eficaces para la inmovilización de los DV frente a la salida.",
+  "Dirigida a la Autoridad Ferroviaria Checa: adoptar una medida propia obligando a la implementación de la recomendación anterior también para otros gestores de infraestructura y empresas ferroviarias en las vías privadas donde se utilice la maniobra por cable."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

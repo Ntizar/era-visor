@@ -1,0 +1,46 @@
+{
+ "id": "no-10174",
+ "pais": "NO",
+ "erail_id": "NO-10174",
+ "md_es": "md-es/NO/2021/NO-10174 - 2022-04 Straumsnes.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Bane 2022/04",
+ "titulo": "Descarrilamiento de un tren de mineral en la estación de Straumsnes de la línea de Ofoten el 9 de diciembre de 2021",
+ "fecha_suceso": "2021-12-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Straumsnes",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ofotbanen",
+  "texto": "Entre las estaciones de Straumsnes y Rombak, línea de Ofoten"
+ },
+ "entidades": [
+  "Railcare T AB",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 9 de diciembre de 2021 a las 03:15, el tren 42601 de Railcare T AB descarriló en la estación de Straumsnes en la línea de Ofoten. El descarrilamiento fue causado por un vagón de mineral con carga desequilibrada, ya que el mineral se había congelado en un lado del vagón durante una descarga defectuosa en Narvik. El sistema de detección de Bane NOR había registrado la carga desigual varios días antes, pero no estaba configurado para emitir alertas. El maquinista inspeccionó el tren sin detectar el vagón descarrilado debido a las difíciles condiciones meteorológicas y de terreno, por lo que el tren continuó seis kilómetros más hasta que se activó otro detector en Rombak.",
+ "causa_directa": "Un vagón de mineral con carga desequilibrada provocó la descarga del primer eje, lo que llevó a que la pestaña de la rueda trepara sobre el raíl y descarrilara. La carga desigual se debió a una descarga defectuosa en Narvik causada por clima frío y aplicación insuficiente de líquido deshielante.",
+ "causas_sistemicas": "No se había establecido ningún sistema de inspección visual del interior de las cajas de los vagones después de la descarga en Narvik. Los sistemas de detección de Bane NOR registraron la carga desigual pero no estaban configurados para alertar, por lo que el peligro permaneció desconocido tanto para el gestor de infraestructura como para la empresa ferroviaria.",
+ "recomendaciones": [
+  "Recomendación Bane 2022/03T: Se recomienda a la Autoridad Ferroviaria Noruega que solicite a Bane NOR SF que establezca sistemas que garanticen que las situaciones peligrosas detectadas por los sistemas de detección en la línea de Ofoten sean alertadas a la empresa ferroviaria correspondiente y a la dirección de tren.",
+  "Referencia a recomendación abierta 2021/14T: Se recomienda a la Autoridad Ferroviaria de Noruega que solicite a Bane NOR SF, en colaboración con los actores pertinentes, que examine la eficacia del sistema actual y las necesidades futuras de monitorización de fallos en el material rodante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-09",
+ "titulo_erail": "Train derailment, 9/12/2021, Straumsnes station",
+ "ubicacion_erail": "Straumsnes station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 68.4338338,
+ "lng": 17.6563516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Straumsnes",
+ "estacion": "Straumsnes"
+}

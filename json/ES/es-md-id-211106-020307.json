@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-211106-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-211106-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0050/2006",
+ "titulo": "Arrollamiento de vehículo en paso a nivel de clase A en la línea Lérida-Tarragona, término La Selva del Camp (Tarragona)",
+ "fecha_suceso": "2006-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tarragona",
+  "pk": "77,930",
+  "linea": "Lérida-Tarragona",
+  "texto": "Paso a nivel de clase A en el PK 77,930, trayecto Reus-Alcover, municipio de La Selva del Camp, vía única electrificada con bloqueo automático CTC"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE"
+ ],
+ "resumen": "El 21 de noviembre de 2006, el tren de mercancías TC569 (máquina aislada 250032) de RENFE, procedente de Tarragona Clasificación con destino Tamarite, arrolló un vehículo SEAT-Terra en el paso a nivel de clase A del PK 77,930 de la línea Lérida-Tarragona. El vehículo se había detenido sobre la vía tras cruzar el primer carril, invadiendo el gálibo. Los dos ocupantes del vehículo fallecieron en el acto. El maquinista circulaba a 100 km/h (inferior a los 140 km/h permitidos), dio aviso y frenó de emergencia, pero no pudo evitar el impacto.",
+ "causa_directa": "Invasión indebida del gálibo de la vía por el conductor del vehículo, que se detuvo sobre las vías tras cruzar el primer carril, quedando la parte delantera dentro del gálibo.",
+ "causas_sistemicas": "Defectuoso estado de conservación de la señalización vertical del camino (titularidad municipal), incumplimiento de las prescripciones de la Orden Ministerial de 02.08.2001 para pasos a nivel de clase A. Firme entablonado del paso a nivel en estado de mantenimiento defectuoso.",
+ "recomendaciones": [
+  "Comunicar al titular del camino (Ayuntamiento de la Selva del Camp) la adecuación de la señalización vertical conforme a la Orden Ministerial de 02.08.2001.",
+  "Proceder a la renovación del firme del paso a nivel (destinatario: ADIF, administrador de infraestructura)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

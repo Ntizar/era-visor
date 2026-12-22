@@ -1,0 +1,42 @@
+{
+ "id": "no-md-storekleven-vedl-1-210207",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2007/Storekleven-vedl-1-210207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren 62 tras colisión con avalancha de nieve cerca de Myrdal (Noruega)",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Myrdal",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tras salir de la estación de Myrdal en dirección a Bergen, el tren cae en pendiente fuera de la vía en un barranco"
+ },
+ "entidades": [
+  "Jernbaneverket"
+ ],
+ "resumen": "El tren n.º 62 salió de la estación de Myrdal a las 07:15 y, tras pasar por Hallingskeid y Raundalen, chocó contra una avalancha de nieve sobre la vía. La estación meteorológica de Myrdal estaba fuera de servicio y no había información de que la vía estuviera bloqueada. El maquinista no tenía visibilidad, resbaló debido a la nieve en la vía, tiró del freno de emergencia y se detuvo tras 6 segundos, pero las ruedas treparon sobre el raíl y el tren cayó por un barranco. Se plantean preguntas sobre si la avalancha de nivel 3 debió considerarse lo bastante grave como para cerrar la línea.",
+ "causa_directa": "El tren 62 colisionó con una avalancha de nieve compacta sobre la vía; la vía no estaba despejada antes de que el tren entrara en el tramo y no había información de que estuviera bloqueada.",
+ "causas_sistemicas": "La estación meteorológica de Myrdal estaba fuera de servicio. No se comunicó que la vía estaba bloqueada. La avalancha de nivel 3 no se consideró lo bastante grave como para cerrar la línea o hubo una clasificación errónea. Falta de visibilidad y condiciones meteorológicas adversas (ventisca, viento de temporal).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.7351714,
+ "lng": 7.1228288,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Myrdal",
+ "estacion": "Myrdal"
+}

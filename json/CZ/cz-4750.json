@@ -1,0 +1,49 @@
+{
+ "id": "cz-4750",
+ "pais": "CZ",
+ "erail_id": "CZ-4750",
+ "md_es": "md-es/CZ/2015/CZ 28.03.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-944/2015/DI",
+ "titulo": "Colisión del tren de mercancías Nex 148359 con el tren Pn 53668 entre Velké Žernoseky y Litoměřice dolní nádraží",
+ "fecha_suceso": "2015-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Velké Žernoseky",
+  "provincia": null,
+  "pk": "411,153",
+  "linea": null,
+  "texto": "Vía de circulación 1, pk 411,153, entre las estaciones de ferrocarril Velké Žernoseky y Litoměřice dolní nádraží"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 28 de marzo de 2015, el tren de mercancías Nex 148359 superó sin autorización la señal de salida S1 en posición «Alto» en la estación de Velké Žernoseky y se adentró en un tramo ocupado por el tren contrario Pn 53668, produciéndose una colisión posterior y descarrilamiento. El maquinista del tren Nex 148359 no detuvo el tren ante la señal prohibiendo la circulación. Se registró una lesión y daños totales de 24 488 311 Kč.",
+ "causa_directa": "Circulación no autorizada del tren Nex 148359 en el tramo entre estaciones entre la estación de Velké Žernoseky y la estación de Litoměřice dolní nádraží, que estaba ocupado por el tren contrario Pn 53668.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal prohibiendo la circulación (factor contribuyente). Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura por parte del maquinista del tren Nex 148359 al no detener el tren antes de la señal «Alto» de la señal de salida S1 (causa fundamental).",
+ "recomendaciones": [
+  "A Správa železniční dopravní cesty, s. o.: Modificar el procedimiento de activación de la orden «EMERGENCIA» en la central TOP1 para que sea lo más sencilla posible y ajustar el software para advertir al operador de errores de introducción mediante texto en pantalla.",
+  "A Správa železniční dopravní cesty, s. o.: Implantar en todo el territorio de la República Checa en el sistema GSM-R la función activa «Parada General» que permita detener un tren sin la colaboración del maquinista.",
+  "A ČD Cargo, a. s.: Especificar en la Directriz PERs-25-B-2012 las deficiencias en la actividad de las personas relacionadas con el estado de salud que pueden influir en la seguridad del tráfico ferroviario.",
+  "A ČD Cargo, a. s.: Dotar a las locomotoras explotadas en los sistemas GSM-R y TRS de equipamiento técnico y de software que permita su detención con independencia de la actividad del maquinista ante la activación de la función «Parada General».",
+  "A la Autoridad Ferroviaria (Drážní úřad): Adoptar una medida propia encaminada a la realización de las recomendaciones anteriores también en los demás gestores de infraestructura y transportistas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-03-28",
+ "titulo_erail": "Trains collision, 28-03-15, between stations Velké Å½ernoseky and Litomerice dolní nádraÅ¾í (Czech Republic)",
+ "ubicacion_erail": "between stations Velké Å½ernoseky and Litomerice dolní nádraÅ¾í",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.526161,
+ "lng": 14.0804675,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Velké Žernoseky",
+ "estacion": "Velké Žernoseky"
+}

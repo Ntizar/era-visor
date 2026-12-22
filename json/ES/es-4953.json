@@ -1,0 +1,42 @@
+{
+ "id": "es-4953",
+ "pais": "ES",
+ "erail_id": "ES-4953",
+ "md_es": "md-es/ES/2015/ES 22.10.2015 160927151022IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0052/2015",
+ "titulo": "Conato de colisión en estación de Río Huerva (Zaragoza) por rebase indebido de señal de salida S1/3",
+ "fecha_suceso": "2015-10-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Río Huerva",
+  "provincia": "Zaragoza",
+  "pk": "16+973",
+  "linea": "214 La Cartuja a CIM de Zaragoza",
+  "texto": "Estación (apartadero) de Río Huerva, PK 16+973, tramo Bif. Teruel – Cartuja – Ag. 23.3, vía única"
+ },
+ "entidades": [
+  "Continental Rail",
+  "Transfesa Rail"
+ ],
+ "resumen": "El 22 de octubre de 2015 a las 06:34, el tren de mercancías 99563 de Continental Rail rebasó indebidamente la señal de salida S1/3 en indicación de parada en la estación de Río Huerva (Zaragoza), produciéndose un conato de colisión con el tren BAR70 de Transfesa Rail que estaba detenido ante la señal de entrada E2. El tren 99563 quedó detenido 47 metros después de rebasar la señal, sin llegar a talonar la aguja 2. No hubo víctimas ni daños relevantes.",
+ "causa_directa": "Fallo humano del personal de conducción del tren de mercancías 99563, concretamente una falta de atención que dio lugar al rebase indebido de la señal de salida S1/3 en indicación de parada y al consecuente incumplimiento reglamentario.",
+ "causas_sistemicas": "Escasa experiencia del maquinista y no haber circulado con anterioridad por la vía de apartado de Río Huerva. Posible fatiga al llevar 10 horas 34 minutos de servicio (8h14min de conducción continuada). Ausencia en el SGS de Continental Rail de un procedimiento para verificar el cumplimiento de las jornadas de trabajo de los maquinistas y de la inclusión de las Recomendaciones Técnicas 7/2014 sobre control de tiempos máximos de conducción.",
+ "recomendaciones": [
+  "52/2015-1 (destinatario AESF, implementador Continental Rail): Que se elabore e incluya dentro del SGS de Continental Rail un procedimiento que establezca las medidas necesarias para verificar el cumplimiento de las jornadas de trabajo de los maquinistas en función de los servicios grafiados de trenes y, en caso de situación degradada, para reajustar los tiempos de conducción e impedir su incumplimiento.",
+  "52/2015-2 (destinatario AESF, implementador Continental Rail): Incorporar al SGS de Continental Rail las Recomendaciones Técnicas 7/2014 de la Dirección General de Ferrocarriles sobre procedimientos de control de los tiempos máximos de conducción.",
+  "52/2015-3 (destinatario AESF, implementador Continental Rail): Se reitera la recomendación de la CIAF 28/15-2: Que se elabore e incluya dentro del SGS de Continental Rail un procedimiento que establezca unos criterios generales para la suspensión, revocación y recuperación de las habilitaciones tras un fallo humano, en función de la gravedad de éste."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-22",
+ "titulo_erail": "Spad, 22-10-15, Rio Huerva siding (Zaragoza) (Spain)",
+ "ubicacion_erail": "Rio Huerva siding (Zaragoza)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

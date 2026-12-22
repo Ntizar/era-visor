@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-190112-271112-ciaf-el-clot-arag",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF-190112-271112-CIAF-El Clot-Aragó.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0007/2012",
+ "titulo": "Colisión por alcance entre tren de cercanías y material vacío Talgo en El Clot Aragó (Barcelona)",
+ "fecha_suceso": "2012-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "El Clot Aragó",
+  "provincia": "Barcelona",
+  "pk": "109+810",
+  "linea": "262 Barcelona Sagrera a Bifurcación Clot",
+  "texto": "Plena vía entre los apeaderos de El Clot Aragó y Bif. Glorias, interior de túnel con curva cerrada e iluminación artificial"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 19 de enero de 2012 a las 18:30 h, en el PK 109+810 de la línea 262 Barcelona Sagrera a Bifurcación Clot, se produjo una colisión por alcance entre el tren de viajeros de cercanías 25652 y el tren 37506 (material vacío Talgo), que estaba detenido ante la señal 1094 en indicación de parada. El tren 25652 había rebasado la señal permisiva 1100 en indicación de parada, realizó parada comercial en el apeadero de El Clot Aragó y, al reanudar la marcha, no cumplimentó la obligación de circular con marcha a la vista, alcanzando 39 km/h en un tramo de túnel con curva cerrada y visibilidad limitada. La colisión provocó el descarrilamiento del eje 13º del tren 37506 y heridas leves a 27 personas.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 25652, al no cumplimentarse la marcha a la vista reglamentariamente establecida tras rebasar una señal permisiva en indicación de parada.",
+ "causas_sistemicas": "La configuración del apeadero de El Clot Aragó entre una señal permisiva y otra absoluta (tras el cambio de BAD a BAB en junio de 2011) generaba condiciones propicias para este tipo de accidente. Las limitaciones de visibilidad del tramo (túnel estrecho, curva cerrada e iluminación artificial) dificultaban la detección del obstáculo. Se había producido ya un suceso similar en abril de 2011 en el mismo emplazamiento.",
+ "recomendaciones": [
+  "Analizar la viabilidad de prohibir el establecimiento de la velocidad prefijada cuando se circule con marcha a la vista. Destinatario: Renfe Operadora.",
+  "Analizar la viabilidad de que en aquellas señales avanzadas que tengan la condición de permisivas se cambien a absolutas en los casos con circunstancias similares a las de este suceso. Destinatario: Adif."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

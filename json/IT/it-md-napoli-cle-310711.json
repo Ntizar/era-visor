@@ -1,0 +1,48 @@
+{
+ "id": "it-md-napoli-cle-310711",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/NAPOLI_CLE-310711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un ETR485 Trenitalia en la estación Napoli Centrale al abordar el desvío n.º 78a",
+ "fecha_suceso": "2011-07-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Napoli Centrale",
+  "provincia": "Nápoles",
+  "pk": null,
+  "linea": null,
+  "texto": "Comunicación 78a/78b, paso por derivación en el desvío simple n.º 78a (tipo FS-UNI46.R150.tg0,12), patio de la estación de Nápoles Centrale"
+ },
+ "entidades": [
+  "TRENITALIA",
+  "Rete Ferroviaria Italiana"
+ ],
+ "resumen": "El 31 de julio de 2011, el material rodante vacío tipo Pendolino ETR485.036 de Trenitalia, tras someterse a operaciones de torneado de ruedas en la instalación de mantenimiento de Nápoles, salía hacia la estación Napoli Centrale para ser reenviado a Roma. Durante la maniobra de aproximación a approximately 23 km/h, el tren descarriló en el desvío n.º 78a con el segundo bogie del séptimo vagón y el primer bogie del octavo vagón. El descarrilamiento provocó la caída de la catenaria TE y la desalimentación eléctrica de las vías de la IX a la XXIV de la estación. No hubo heridos ni fallecidos; los daños se estimaron en unos 100.000 € para la infraestructura y 800.000 € para el material rodante.",
+ "causa_directa": "Estado no conforme de conservación de la geometría de la vía en proximidad del punto n.º 78a, concretamente en la zona posterior al equipo móvil señalada por una unión atornillada y remachada. La rototranslación del carril exterior redujo el ángulo de contacto rueda-riel e incrementó el ángulo de ataque, provocando el descarrilamiento.",
+ "causas_sistemicas": "El punto n.º 78a llevaba desde 2005 sin ser objeto de la última visita inspectiva de mantenimiento oficial. Se observaron signos generalizados de desgaste en traviesas, dispositivos de unión entre rieles y geometrías del riel en el patio de la estación, lo que indica deficiencias en el programa de mantenimiento de la infraestructura.",
+ "recomendaciones": [
+  "A ANSF: emprender acciones para que el Gestor de la Infraestructura corrija y mejore el mantenimiento de los aparatos de vía (puntos de aguja) en el patio de la estación afectada, centrándose en traviesas, geometrías del riel y dispositivos de unión entre rieles.",
+  "A ANSF: intensificar la verificación del estado de mantenimiento de los aparatos de vía en los patios de las estaciones de Rete Ferroviaria Italiana, centrándose en traviesas, geometrías del riel y dispositivos de unión entre rieles.",
+  "A ANSF: iniciar una campaña de estudio con los sujetos interesados sobre los efectos de los diferentes niveles de mecanizado en el torno de las superficies de rodadura de las ruedas en el análisis del comportamiento por fricción del contacto rueda-riel.",
+  "A los Gestores de la Infraestructura: preservar inmediatamente todas las evidencias en las zonas de infraestructura afectadas por accidentes o incidencias, relevando con medios adecuados los detalles con la máxima celeridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.8530238,
+ "lng": 14.2731399,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Napoli Centrale",
+ "estacion": "Napoli Centrale"
+}

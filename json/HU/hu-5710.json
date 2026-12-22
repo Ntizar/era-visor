@@ -1,0 +1,43 @@
+{
+ "id": "hu-5710",
+ "pais": "HU",
+ "erail_id": "HU-5710",
+ "md_es": "md-es/HU/2018/HU 08.07.2018 2018-0808-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0808-5",
+ "titulo": "Descarrilamiento de tranvía de cremallera al pasar señal en rojo en Erdei iskola (1.º desvío), Hungría",
+ "fecha_suceso": "2018-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Erdei iskola (1.º desvío)",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío 1 de Erdei iskola, tramo entre las estaciones Adonis u. y Erdei iskola, sentido descendente"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Közlekedésbiztonsági Szervezet (KBSZ)"
+ ],
+ "resumen": "El 8 de julio de 2018, un tranvía de cremallera (tren n.º 60) de Budapesti Közlekedési Zrt. salió de la estación Adonis u. pasando junto a una señal en posición ¡Alto!, ya que el itinerario no se había establecido correctamente en el aparato de enclavamiento. Al llegar al desvío 1 de Erdei iskola, este no alcanzó su enclavamiento final, provocando que los engranajes de tracción del coche motor subieran al carril y el vehículo descarrilara. El despachador de tráfico no percibió la señalización de anomalía del enclavamiento, por lo que no pudo intervenir. No hubo fallecidos ni heridos graves; los daños en vía y vehículo fueron menores.",
+ "causa_directa": "El desvío 1 de Erdei iskola no alcanzó su enclavamiento final al ser maniobrado; el maquinista salió de la estación Adonis u. junto a una señal en indicación ¡Alto!; y el despachador de tráfico no percibió la señalización de anomalía del enclavamiento del desvío, sin poder intervenir para neutralizar la situación.",
+ "causas_sistemicas": "El estado técnico del desvío 1 de Erdei iskola no es adecuado: los raíles no alcanzan su enclavamiento final incluso cuando el enclavamiento detecta un enclavamiento final correcto. Además, el equipo FUTÁR da la instrucción de partida incluso cuando no concurren las condiciones de tráfico para ello, lo que puede fomentar prácticas erróneas en los maquinistas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-08",
+ "titulo_erail": "Train derailment, 08-07-18, Erdei iskola (Hungary)",
+ "ubicacion_erail": "Erdei iskola",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5073824,
+ "lng": 18.9946626,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Erdei iskola",
+ "estacion": "Erdei iskola"
+}

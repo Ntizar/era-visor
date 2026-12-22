@@ -1,0 +1,46 @@
+{
+ "id": "fr-md-rapportvilleneuve-010307",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/RapportVilleneuve-010307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-002",
+ "titulo": "Atropellamiento mortal de una viajera al descender a la vía en la estación de Villeneuve-Triage (RER D, línea París)",
+ "fecha_suceso": "2007-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Villeneuve-Triage",
+  "provincia": null,
+  "pk": "12,667",
+  "linea": "París Gare de Lyon – Villeneuve-Saint-Georges (RER D / Transilien París Sureste)",
+  "texto": "Vía 2bis junto al andén 1, sentido hacia París"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 1 de marzo de 2007 sobre las 6h45, una viajera desciende indebidamente del andén 1 a la vía 2bis de la estación de Villeneuve-Triage, donde el tren 126520 con destino a París pasaba sin parada a 108 km/h. La mujer es atropellada y fallece en el acto, pese a que el maquinista activó el freno de emergencia. El accidente ocurre de noche y bajo lluvia. La estación dispone de un paso subterráneo para cruzar las vías, pero la señalización de prohibición de cruce estaba sucia o mal ubicada.",
+ "causa_directa": "Descenso indebido de la víctima a la vía por una causa no determinada, en el momento del paso del tren 126520 sin parada.",
+ "causas_sistemicas": "La señalización de prohibición de cruzar las vías era prácticamente ilegible por suciedad y estaba mal emplazada en varios puntos del recorrido natural de los viajeros. No había anuncios sonoros para advertir del paso de trenes sin parada. La señalización sobre la existencia del paso subterráneo era insuficiente, especialmente para viajeros ocasionales.",
+ "recomendaciones": [
+  "R1 (SNCF, RFF): Instalar un número suficiente de pancartas de «prohibición de cruzar las vías» o sistema equivalente, y mantenerlas limpias y legibles.",
+  "R2 (SNCF, RFF): Instalar en el recorrido natural de los viajeros de la estación de Villeneuve-Triage al menos una pancarta que indique la presencia de un paso subterráneo y la obligación de utilizarlo para acceder a los demás andenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.745169,
+ "lng": 2.4383672,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Villeneuve Triage",
+ "estacion": "Villeneuve Triage"
+}

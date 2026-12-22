@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-071006-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-071006-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0048/2006",
+ "titulo": "Arrollamiento de peatón en el apeadero de Sant Ildefons de Cornellá (Barcelona), línea 240, el 07.10.2006",
+ "fecha_suceso": "2006-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sant Ildefons de Cornellá",
+  "provincia": "Barcelona",
+  "pk": "93,900",
+  "linea": "240 Sant Vicenç de Calders-L´Hospitalet de Llobregat",
+  "texto": "Apeadero sin servicio comercial, PK 93,900, a la salida del túnel de Cornellá en recta, vía doble electrificada con bloqueo automático banalizado con CTC"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe"
+ ],
+ "resumen": "Un varón de 80 años resultó herido grave al ser arrollado por el tren de Cercanías nº 18304 de Renfe (UT 447103II, trayecto Martorell–Tarrasa) mientras cruzaba las vías a la altura del apeadero de Sant Ildefons de Cornellá, sin servicio comercial. El maquinista aplicó el freno de emergencia pero no pudo evitar el golpe; la persona cayó al subirse al andén y falleció días después en el hospital de Bellvitge. El accidente provocó la afectación de 12 trenes de Cercanías.",
+ "causa_directa": "Tránsito indebido sobre las vías generales del apeadero de Sant Ildefons por parte de la víctima, que no tuvo tiempo suficiente para librar el gálibo del tren al subir al andén, resultando golpeada.",
+ "causas_sistemicas": "El tramo se ubica fuera de núcleo urbano sin vallado continuo perimetral de línea, solo con vallado parcial en el entorno del antiguo apeadero. Existía un rebaje de andén que permitía el acceso a un paso entarimado suprimido, facilitando el cruce indebido como alternativa al paso superior existente en la zona. La escasa visibilidad nocturna (06:33 h) pudo contribuir.",
+ "recomendaciones": [
+  "Inhabilitar el rebaje de andén que daba acceso al paso entarimado suprimido (destinatario: ADIF)",
+  "Ejecutar el vallado perimetral en el entorno del apeadero que disuada de su uso como alternativa al paso superior existente (destinatario: ADIF)",
+  "Impulsar campañas de sensibilización a la ciudadanía en los medios de comunicación enfatizando la prohibición del tránsito y cruce indebido por las líneas de ferrocarril"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

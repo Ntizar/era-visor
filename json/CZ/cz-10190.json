@@ -1,0 +1,50 @@
+{
+ "id": "cz-10190",
+ "pais": "CZ",
+ "erail_id": "CZ-10190",
+ "md_es": "md-es/CZ/2022/cz-10190 - 240912_final_report_decin_prostr_zleb.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-451/2022/DI",
+ "titulo": "Circulación no asegurada del tren de mercancías Nex 45326 más allá de la señal L2 en estación Děčín-Prostřední Žleb",
+ "fecha_suceso": "2022-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Děčín-Prostřední Žleb",
+  "provincia": null,
+  "pk": "4,419",
+  "linea": "Děčín estación principal – Děčín frontera estatal",
+  "texto": "Señal de salida L2 en km 4,419, vía ferroviaria categoría nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "IDS CARGO, a.s.",
+  "DB Cargo Czechia s.r.o."
+ ],
+ "resumen": "El 10 de febrero de 2022, el tren de mercancías Nex 45326 circuló sin circulación asegurada más allá de la señal principal (de salida) L2 con señal «Vía libre» hacia un tramo de vía entre las señales de maniobras Se14 y Se15 que estaba ocupado por una maniobra de maniobras. La pérdida de la conmutación del circuito de vía 2bK se debió a una avería en el equipo de areneado del rodaje motriz de la maniobra, que despachó una cantidad excesiva de arena y arenó durante la frenada a velocidad inferior a 20 km/h. Además, el jefe de estación 2 SEVER estableció la ruta de tren a través de un tramo físicamente ocupado por la maniobra aún en curso. No hubo daños personales; el daño material fue de 5 000 Kč.",
+ "causa_directa": "Pérdida de la conmutación del circuito de vía 2bK debida a una avería en el equipo de areneado del rodaje motriz de la maniobra (cantidad excesiva de arena y areneado prohibido durante frenada a menos de 20 km/h), combinada con el establecimiento de la ruta de tren por el jefe de estación 2 SEVER a través de un tramo de vía físicamente ocupado por la maniobra de maniobras aún no finalizada.",
+ "causas_sistemicas": "No se ha detectado ninguna causa sistémica por parte de la Drážní inspekce. Como factores contribuyentes se señalan: la no comunicación de la hora de finalización de la maniobra en las vías de tráfico por el jefe de estación 2 SEVER, y la inexistencia de indicación de areneado en los rodajes motrices de la serie 770.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): solicitar a la Comisión Europea la notificación de un requisito nacional sobre indicación óptica y sonora que advierta del areado activado, y su incorporación al TSI, para locomotoras y vehículos de mando pertinentes (si duración >5 s o areneado durante frenada <20 km/h) y versión simplificada para todos los demás materiales rodantes.",
+  "A la Autoridad Ferroviaria: exigir en reparaciones de mayor alcance la verificación obligatoria del estado del tornillo de regulación y superficie de apoyo del dispositivo de areado de las locomotoras, o la introducción de recambio cíclico de estos componentes.",
+  "A la Autoridad Ferroviaria: considerar la introducción de una ayuda memorística para el área donde está permitido maniobrar en el ordenador de entrada del puesto de mando unificado, cancelada según el desarrollo de la maniobra o la notificación de liberación de vías.",
+  "A la Autoridad Ferroviaria: prohibir o imposibilitar la establección automática de itinerarios de tren durante maniobras en ámbitos donde se utilizan circuitos de vía, e incorporar esta obligación a las normativas internas de los gestores de infraestructura.",
+  "A la Autoridad Ferroviaria: garantizar la reintroducción lo antes posible de la obligación de notificación de finalización de la maniobra por parte del empleado que dirige la maniobra sin cuadrilla de maniobras, en la normativa interna SŽ D1."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-02-10",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 10-02-22, Děčín-Prostřední Žleb station (Czech Republic) ",
+ "ubicacion_erail": "Děčín-Prostřední Žleb station, signal device No. L2, km 4,419",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7937727,
+ "lng": 14.2306016,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Děčín-Prostřední Žleb",
+ "estacion": "Děčín-Prostřední Žleb"
+}

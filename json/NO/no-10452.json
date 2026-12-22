@@ -1,0 +1,48 @@
+{
+ "id": "no-10452",
+ "pais": "NO",
+ "erail_id": "NO-10452",
+ "md_es": "md-es/NO/2023/no-10452 - 2024-05 dunderland-bolna.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2024/05",
+ "titulo": "Accidente ferroviario grave en relación con trabajo en vía en la Nordlandsbanen, tramo Dunderland–Bolna",
+ "fecha_suceso": "2023-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Dunderland",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nordlandsbanen",
+  "texto": "Tramo entre las estaciones de Dunderland y Bolna"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "CargoNet AS",
+  "Spordrift AS",
+  "Totalprosjekt Namsskogan AS"
+ ],
+ "resumen": "El 11 de septiembre de 2023 a las 17:30, un equipo de trabajo de tres personas y una excavadora sobre raíles de 22 toneladas estuvieron a punto de ser atropellados por el tren de mercancías 5782 de CargoNet AS en la Nordlandsbanen. El tramo entre Dunderland y Bolna se había comunicado como disponible para los trenes mientras aún permanecía un equipo de trabajo en la vía. El jefe de seguridad vial (HSV) había asumido la responsabilidad de tres equipos de trabajo, incluido uno no previsto inicialmente, y al finalizar los trabajos comunicó la liberación del tramo sin revisar el registro donde figuraba el tercer equipo.",
+ "causa_directa": "Un jefe principal de vigilancia de seguridad del emplazamiento (PSSS/HSV) olvidó que un equipo de trabajo seguía en el tramo y comunicó al despachador de trenes que el tramo estaba libre, cuando la excavadora y dos personas aún se encontraban en la vía.",
+ "causas_sistemicas": "Coordinación inadecuada entre múltiples actores con escasa planificación previa; ausencia de barreras técnicas de apoyo para el HSV en tramos sin control automático de trenes; multiplicidad de partes interesadas que establecen requisitos contradictorios sin una responsabilidad integral asignada dentro de Bane NOR SF; sensación de urgencia y estrés que llevó a realizar la comunicación de liberación del tramo fuera del procedimiento normal.",
+ "recomendaciones": [
+  "Recomendación 2024/06T: La Autoridad Ferroviaria Estatal debe pedir a Bane NOR SF que estudie posibles barreras técnicas que refuercen la seguridad en el trabajo en vía, de modo que un olvido no dé lugar a que un tramo se declare libre para trenes cuando aún haya personal, equipamiento o vehículos en la vía.",
+  "Recomendación 2024/07T: La Autoridad Ferroviaria Estatal debe pedir a Bane NOR SF que establezca la responsabilidad general de proceso para el trabajo en y junto a la vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-09-11",
+ "titulo_erail": "Trains collision near miss, 11/9/2023, between Bolna and Dunderland on the Nordlandsbanen line",
+ "ubicacion_erail": "between Bolna and Dunderland on the Nordlandsbanen line",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 66.4460014,
+ "lng": 14.8381951,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dunderland",
+ "estacion": "Dunderland"
+}

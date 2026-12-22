@@ -1,0 +1,50 @@
+{
+ "id": "pl-md-raport-nr-pkbwk-04-2025-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2024/raport nr pkbwk 04 2025_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2025",
+ "titulo": "Descarrilamiento de vagones por rotura de eje del juego rodante en la estación Rudna Gwizdanów, línea 289",
+ "fecha_suceso": "2024-05-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rudna Gwizdanów",
+  "provincia": null,
+  "pk": "38,973",
+  "linea": "289 Legnica – Rudna Gwizdanów",
+  "texto": "Vía 1, desvío n.º 2, sentido de marcha del tren TME 664015"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POL-MIEDŹ TRANS Sp. z o.o.",
+  "TÜV Rheniland Polska Sp. z o.o.",
+  "P.W. „Inter-KomTrans” Sylwester Komisarek",
+  "„Tabor” Dębica Sp. z o.o."
+ ],
+ "resumen": "El 1 de mayo de 2024 a las 10:34, durante la entrada del tren de mercancías TME 664015 en la estación Rudna Gwizdanów, se produjo el descarrilamiento hacia la izquierda del vagón n.º 84 51 0835 092-5 debido a la rotura del segundo eje del juego rodante n.º 018808849 del primer bogie. El descarrilamiento dañó los desvíos n.º 501, 502, 503 y 506 de las vías n.º 1N y 3N, y provocó la rotura del tren entre los vagones 34 y 35 y entre los vagones 42 y 43. El eje en cuestión fue fabricado en 1979 y no se conocía su historial de explotación anterior a su adquisición como pieza de segunda mano.",
+ "causa_directa": "Rotura del segundo eje del juego rodante n.º 018808849 del primer bogie del vagón n.º 84 51 0835 092-5, provocando el descarrilamiento del vagón durante la entrada al tren en la estación Rudna Gwizdanów.",
+ "causas_sistemicas": "Superación del valor límite de concentración de azufre del acero del eje respecto a las normas vigentes; límite de plasticidad del acero demasiado bajo; presencia de corrosión en la superficie del eje en la zona de fractura; valor de rugosidad superficial por encima del admisible. La documentación de los ensayos no destructivos no permitía identificar qué partes del eje fueron ensayadas. Adquisición masiva de 360 ejes de segunda mano con historial desconocido, con un 35,5% de defectos detectados tras pocos años de servicio.",
+ "recomendaciones": [
+  "A las entidades responsables del mantenimiento de vagones de mercancías (ECM): actualizar la documentación del sistema de mantenimiento (DSU) en cuanto al modelo de acta de ensayo no destructivo para permitir la identificación de la zona del eje abarcada por el ensayo.",
+  "A las entidades responsables del mantenimiento de vagones de mercancías (ECM): introducir de forma inmediata la obligación de realizar ensayos no destructivos documentados y detallados de los ejes de juegos rodantes antes de su reincorporación a la explotación.",
+  "A las entidades responsables del mantenimiento de vagones de mercancías (ECM): identificar y realizar ensayos no destructivos documentados y detallados de todos los ejes de juegos rodantes de segunda mano puestos en circulación y/o explotación durante los últimos cinco años sin documentación de historial de explotación y mantenimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-05-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5290973,
+ "lng": 16.2809748,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rudna Gwizdanów",
+ "estacion": "Rudna Gwizdanów"
+}

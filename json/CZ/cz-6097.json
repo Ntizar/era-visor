@@ -1,0 +1,43 @@
+{
+ "id": "cz-6097",
+ "pais": "CZ",
+ "erail_id": "CZ-6097",
+ "md_es": "md-es/CZ/2019/CZ-6097_Omlenice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3655/2019/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 18809 en la estación de Omlenice (República Checa)",
+ "fecha_suceso": "2019-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Omlenice",
+  "provincia": null,
+  "pk": "79,550",
+  "linea": "Horní Dvořiště frontera estatal – České Budějovice",
+  "texto": "Estación de Omlenice, desvío n.º 1, pk 79,550"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 2 de octubre de 2019 a las 18:00 h, el tren regional de pasajeros Os 18809 descarriló en el desvío n.º 1 de la estación de Omlenice, en la línea Horní Dvořiště frontera estatal – České Budějovice. El descarrilamiento se produjo tras la conmutación del desvío n.º 1 bajo los vehículos ferroviarios en marcha del tren. No hubo heridos y el daño total ascendió a 89 381 Kč.",
+ "causa_directa": "Conmutación del desvío n.º 1 bajo los vehículos ferroviarios en marcha del tren Os 18809.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura (SŽDC) en la anulación y preparación de la vía de tren. El jefe de estación DOZ accionó el desvío n.º 1 sin ser consciente de que los circuitos de vía no estaban plenamente activados ni de que debía esperar la confirmación telefónica del inspector de desvíos. Además, no se designaron de forma acreditable los circuitos para la comprobación de libertad de vía de tren a las vigilantes de desvíos al inicio del turno, y no se utilizaron las formulaciones verbales obligatorias de instrucciones.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-10-02",
+ "titulo_erail": "Train derailment, 02-10-19, Omlenice station (Czech Republic)",
+ "ubicacion_erail": "Omlenice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7251811,
+ "lng": 14.447539,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Omlenice",
+ "estacion": "Omlenice"
+}

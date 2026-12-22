@@ -1,0 +1,51 @@
+{
+ "id": "rs-md-2020-07-25-on-lc-overtaking-45403-on-road-vehicle-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-07-25_on LC overtaking 45403 on road vehicle_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS - 02/20",
+ "titulo": "Atropello de vehículo por carretera por el tren 45403 en paso a nivel entre Štitar y Petlovača, Serbia",
+ "fecha_suceso": "2020-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Petlovača",
+  "provincia": null,
+  "pk": "20+647",
+  "linea": "Ruma – Šabac – Enlace Donja Borina – frontera estatal – (Zvornik Novi)",
+  "texto": "Paso a nivel protegido con señales de tráfico en la vía pública, situado entre el punto de cruce de Štitar y la estación de Petlovača, pk 20+647"
+ },
+ "entidades": [
+  "IŽS a.d. (Infraestructura de Ferrocarriles Serbios)",
+  "ŽS (Ferrocarriles de Serbia)",
+  "JP Putevi Srbije"
+ ],
+ "resumen": "El 25 de julio de 2020 a las 10:55, el tren n.º 45403 atropelló a un vehículo de pasajeros por carretera en un paso a nivel situado en la línea regional 211 (Ruma – Šabac – frontera con Bosnia), entre los puntos de cruce de Štitar y Petlovača, en el pk 20+647, municipio de Šabac. El paso a nivel no garantizaba la visibilidad necesaria debido a la vegetación abundante en la franja ferroviaria y a la existencia de instalaciones cercanas y una curva en la vía. La señal de tráfico II-2 «Obligación de parada» estaba mal colocada, lo que no cumplía la normativa vigente.",
+ "causa_directa": "La visibilidad necesaria en el paso a nivel no estaba garantizada debido a la vegetación abundante en la franja ferroviaria y a la presencia de instalaciones cercanas junto a una curva en la vía, impidiendo que el conductor del vehículo viera aproximarse el tren y que este pudiera detenerse a tiempo.",
+ "causas_sistemicas": "Deficiencias normativas en la Ley de Ferrocarriles y en los reglamentos sobre cruces a nivel respecto al mantenimiento de la zona de visibilidad; falta de claridad en las obligaciones del gestor de infraestructura y del gestor de carretera para mantener la visibilidad; metodología incompleta para calcular los elementos de la zona de visibilidad; señalización vial inadecuada en el paso a nivel; ausencia de evaluación de riesgos colectiva en los pasos a nivel.",
+ "recomendaciones": [
+  "SR_01/21 Al Ministerio de Construcción, Transporte e Infraestructura: armonizar el Art. 69 con el Art. 56 de la Ley de Ferrocarriles en cuanto a la obligación del gestor de infraestructura de mantener la zona de visibilidad en cruces a nivel.",
+  "SR_02/21 Al Ministerio de Construcción, Transporte e Infraestructura: definir claramente en la Ley de Ferrocarriles las obligaciones del gestor de infraestructura y del gestor de carretera en el mantenimiento de la zona de visibilidad.",
+  "SR_03/21 Al Ministerio de Construcción, Transporte e Infraestructura: definir en la Ley de Carreteras el mantenimiento y paisajismo de zonas verdes en la zona de visibilidad de cruces a nivel.",
+  "SR_04/21 Al Ministerio de Construcción, Transporte e Infraestructura: definir la metodología para calcular los elementos de la zona de visibilidad necesaria (dpz y Spžv) en el Reglamento sobre cruces a nivel.",
+  "SR_05/21 Al Ministerio de Construcción, Transporte e Infraestructura: definir el procedimiento cuando exista visibilidad necesaria pero no sea posible proporcionar la zona de visibilidad completa, considerando la instalación de señal II-2 «Obligación de detenerse».",
+  "SR_06/21 Al Ministerio de Construcción, Transporte e Infraestructura: corregir la fórmula del Art. 14 del Reglamento sobre cruces a nivel (cambiar signo + por - delante de s).",
+  "SR_07/21 Al Ministerio de Construcción, Transporte e Infraestructura: armonizar la descripción de la posición del punto B en los Arts. 14, 15 y Anexo 6 del Reglamento sobre cruces a nivel.",
+  "SR_08/21 Al Ministerio de Construcción, Transporte e Infraestructura: reformular el Art. 153, Apartado 2 de la Ley de Seguridad Vial para armonizarlo con el Art. 97 de la Ley de Seguridad del Tráfico Ferroviario en materia de instalación de semáforos.",
+  "SR_09/21 A IŽS a.d.: considerar un cambio en el nivel de protección del paso a nivel (introducción de señalización activa) u otra solución, dado que no se garantiza la visibilidad necesaria.",
+  "SR_10/21 A IŽS a.d.: realizar una evaluación de riesgos profesionalmente fundamentada para todos los cruces con carretera, colectivamente y según parámetros relevantes, independientemente de si han ocurrido accidentes.",
+  "SR_11/21 A IŽS a.d.: elaborar un «Programa para resolver los cruces con carretera» basado en la evaluación de riesgos, con el fin de elevar el nivel de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

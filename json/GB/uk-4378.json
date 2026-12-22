@@ -1,0 +1,49 @@
+{
+ "id": "uk-4378",
+ "pais": "GB",
+ "erail_id": "UK-4378",
+ "md_es": "md-es/UK/2014/UK 01.11.2014 Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2015",
+ "titulo": "Despacho de vagones «ironmen» y casi accidente en el paso a nivel de Raven, Garnant, Carmarthenshire",
+ "fecha_suceso": "2014-11-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Carmarthenshire",
+  "pk": null,
+  "linea": "Ramal de Garnant",
+  "texto": "Paso a nivel de Raven, en la línea del Ramal de Garnant (bifurcación de Pantyffynnon – mina de Gwaun-Cae-Gurwen); los ironmen se descontrolaron poco después del paso a nivel de GCG y recorrieron unas 5,4 millas (8,7 km) en pendiente descendente media de 1 en 40"
+ },
+ "entidades": [
+  "Network Rail",
+  "Permaquip",
+  "Torrent Trackside",
+  "RSSB",
+  "M&E Engineers Networking Group",
+  "Specialised Tools & Equipment Ltd (STEL)"
+ ],
+ "resumen": "Sobre las 21:45 h del sábado 1 de noviembre de 2014, un par de vagones de trabajo sobre raíles conocidos como ironmen, que transportaban un tramo de raíl de 16 metros dentro de una ocupación de ingeniería, se descontroló en la línea del Ramal de Garnant (Carmarthenshire). El conjunto perdió el control poco después del paso a nivel de Gwaun-Cae-Gurwen y recorrió unas 5,4 millas (8,7 km) en pendiente descendente hasta ser detenido por un responsable de Network Rail cerca del paso a nivel del Ramal de Garnant, alcanzando según la estimación de la RAIB hasta 19 mph (30 km/h) y atravesando cuatro pasos a nivel sobre carretera a 15–17 mph. Dos trabajadores de vía viajaron sobre los ironmen para avisar a gritos a sus compañeros que trabajaban en el paso a nivel de Raven, quienes se apartaron de la vía con el tiempo justo. Los dos trabajadores saltaron de los ironmen antes del paso a nivel y sufrieron lesiones leves; uno fue trasladado al hospital y dado de alta posteriormente.",
+ "causa_directa": "Los trabajadores de vía no pudieron controlar la velocidad de los ironmen en la pendiente descendente hacia el paso a nivel de Raven. El suceso se debió a una combinación de la planificación del trabajo, el control del trabajo, la velocidad a la que se desplazaban los ironmen y el rendimiento de los frenos.",
+ "causas_sistemicas": "Deficiencias en el diseño y las pruebas de frenos de los equipos propulsados manualmente: la holgura de cable habitual de Permaquip solo admite 0,2 mm de desgaste de zapata frente al límite de 2,2 mm, lo que reduce progresivamente el par de frenado hasta su pérdida total; las zapatas nuevas no asientan a ras sobre la banda de rodadura cónica (separación de unos 2 mm), acelerando el desgaste; reducciones del par producen aumentos desproporcionados de la distancia de parada. También deficiencias en la planificación de trabajos con material propulsado manualmente, en el cumplimiento del Libro de Reglas y en el mantenimiento periódico de frenos (prueba cada tres meses según CoP0018 y la guía MAN/M/O/105).",
+ "recomendaciones": [
+  "A Network Rail, en colaboración con RSSB y el M&E Engineers Networking Group: mejorar el diseño y las pruebas de los frenos de los equipos propulsados manualmente",
+  "A Network Rail: mejorar la planificación de trabajos utilizando equipos propulsados manualmente",
+  "A Network Rail: revisar los acuerdos para el cumplimiento de los requisitos del Libro de Reglas",
+  "A Network Rail: adoptar medidas para mitigar el riesgo de despacho (descontrol) de equipos propulsados manualmente",
+  "A Permaquip: mejorar el diseño y el mantenimiento del sistema de frenado de los ironmen",
+  "A Torrent Trackside: mejorar el mantenimiento de los sistemas de frenado instalados en equipos propulsados manualmente"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Rail Accident Investigation Branch), agosto de 2015. Se menciona una recomendación anterior de la RAIB relevante para esta investigación y acciones ya adoptadas o en curso comunicadas por la industria.",
+ "fecha": "2014-11-01",
+ "titulo_erail": "Runaway, 01-11-14, Raven Crossing (United Kingdom)",
+ "ubicacion_erail": "Raven Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

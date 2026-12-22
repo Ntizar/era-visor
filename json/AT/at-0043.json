@@ -1,0 +1,41 @@
+{
+ "id": "at-0043",
+ "pais": "AT",
+ "erail_id": "AT-0043",
+ "md_es": "md-es/AT/2012/UB-2012-02-03.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren 96596 con una motocicleta pequeña en el cruce ferroviario pk 41,469 (Ober Radlberg), Austria",
+ "fecha_suceso": "2012-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ober Radlberg",
+  "provincia": "Niederösterreich",
+  "pk": "41,469",
+  "linea": "11001 Tulln an der Donau – St. Pölten Hbf",
+  "texto": "Vía 1, cruce ferroviario (EK) pk 41,469 inmediatamente después de la parada Ober Radlberg, entre Bf Herzogenburg y Bf Viehofen"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "LTE Logistik‐ und Transport‐ GmbH"
+ ],
+ "resumen": "El 3 de febrero de 2012 a las 13:35, el tren Z 96596 colisionó con una motocicleta pequeña con remolque en el cruce ferroviario pk 41,469 de la línea 11001, tras la parada Ober Radlberg. El conductor de la motocicleta no reaccionó a la señal acústica del tren y rodeó la semibarrera ya cerrada. El conductor de la motocicleta resultó herido de gravedad. El tren circulaba dentro de los límites de velocidad prescritos y la instalación de seguridad del cruce funcionaba correctamente.",
+ "causa_directa": "Incumplimiento de las disposiciones de la EKVO por parte del conductor de la motocicleta ligera, que accedió al cruce ferroviario rodeando la semibarrera cerrada pese a la aproximación del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Comprobar si debe realizarse una evaluación de la EE — dirigida al Landeshauptmann de Baja Austria"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-02-03",
+ "titulo_erail": "Level crossing accident, 2012-02-03, Level crossing km 41,469 near the station Ober Radlberg (Austria)",
+ "ubicacion_erail": "Level crossing km 41,469 near the station Ober Radlberg",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

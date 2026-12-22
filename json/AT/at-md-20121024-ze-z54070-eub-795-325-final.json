@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20121024-ze-z54070-eub-795-325-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20121024_ZE_Z54070_EUB_795.325_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.325-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento del tren de mercancías Z 54070 por rotura de llanta cerca de la estación de Mixnitz-Bärenschützklamm",
+ "fecha_suceso": "2012-10-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mixnitz-Bärenschützklamm",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "cerca de la estación de Mixnitz-Bärenschützklamm"
+ },
+ "entidades": [
+  "ÖBB-Produktion GmbH",
+  "ÖBB - Technische Service GmbH"
+ ],
+ "resumen": "El 24 de octubre de 2012, el tren de mercancías Z 54070 descarrilló cerca de la estación de Mixnitz-Bärenschützklamm debido a la rotura del aro de rueda en el eje 4 R de la unidad remolcada Tfz 2068 054-2. La última mecanización de ruedas bajo suelo se había realizado el 4 de septiembre de 2012, reprofilando los cuatro ejes completos sin inspección visual adicional posterior. Aproximadamente dos meses después y tras un recorrido de unos 3000 km, se produjo la rotura del aro de rueda. El análisis metalúrgico no pudo determinar de forma inequívoca la causa exacta de la iniciación de la fisura.",
+ "causa_directa": "Rotura del aro de rueda en el eje 4 R de la unidad remolcada Tfz 2068 054-2. No se pudieron establecer indicios inequívocos sobre la iniciación de la fisura y la subsiguiente rotura por fatiga.",
+ "causas_sistemicas": "Es muy probable que una anomalía microestructural latente, tras el reprofilado del aro de rueda, quedara a menos de 5 mm de la superficie de rodadura, provocando la propagación de la fisura bajo tensiones locales. Durante los trabajos de mantenimiento no se llevó a cabo ninguna inspección visual adicional (ensayo VT) de las bandas de rodadura reprofiladas.",
+ "recomendaciones": [
+  "Sustituir la inspección visual (ensayo VT) de un eje montado con aros de rueda tras cada mecanización bajo suelo por un ensayo de partículas magnéticas (ensayo MT), y prescribirlo de forma vinculante en los planes de mantenimiento del ECM. Destinatario: NSA / ÖBB - Technische Service GmbH.",
+  "La empresa ferroviaria ÖBB - Produktion GmbH debe garantizar que las roturas de ruedas, así como las roturas de aros de rueda y las roturas de ejes, se comuniquen a la SUB conforme al MeldeVO-Eisb 2006. Destinatario: NSA / ÖBB - Produktion GmbH."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3319056,
+ "lng": 15.3599502,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mixnitz-Bärenschützklamm",
+ "estacion": "Mixnitz-Bärenschützklamm"
+}

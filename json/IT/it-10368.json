@@ -1,0 +1,45 @@
+{
+ "id": "it-10368",
+ "pais": "IT",
+ "erail_id": "IT-10368",
+ "md_es": "md-es/IT/2023/IT-10368 - Relazione finale_Pozzano_26-01-2023_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10368",
+ "titulo": "Descarrilamiento del tren n.º 1195 de EAV en la estación de Pozzano, en la línea Circumvesuviana Nápoles–Sorrento",
+ "fecha_suceso": "2023-01-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pozzano",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Circumvesuviana Nápoles–Sorrento",
+  "texto": "Estación de Pozzano, desvío n.º 1, tramo en túnel"
+ },
+ "entidades": [
+  "EAV (Ente Autónomo Volturno)",
+  "ANSF"
+ ],
+ "resumen": "El 26/01/2023 el tren n.º 1195 de EAV descarriló en la estación de Pozzano, en la línea Circumvesuviana Nápoles–Sorrento. El conductor y el jefe de tren incumplieron diversas disposiciones reglamentarias al intentar maniobrar en el desvío n.º 1 sin verificar previamente su estado, adoptando modalidades operativas no convencionales. El descarrilamiento se produjo al enclavar el desvío a velocidad superior a 5 km/h sin confirmar las condiciones de la vía. Se identificaron múltiples infracciones y errores por parte del personal de a bordo, así como factores contextuales como la falta de cobertura GSM-R en el túnel y la obsolescencia del material rodante.",
+ "causa_directa": "Incumplimiento del Reglamento para la Circulación de los Trenes por parte del personal de a bordo (conductor y jefe de tren), que actuó de manera errónea: omitió la verificación del estado del desvío n.º 1, enclavó el desvío a velocidad superior a 5 km/h y realizó una marcha atrás en línea tras el descarrilamiento del primer bogie.",
+ "causas_sistemicas": "Disposiciones reglamentarias no siempre claras y completas; ausencia de señal GSM-R para comunicaciones en el tramo en túnel donde se produjo el descarrilamiento; falta de percepción por parte del personal de los riesgos asociados al incumplimiento reglamentario; instrumentación de a bordo del ETR bastante obsoleta; entorno de trabajo inadecuado en túnel (poca iluminación, dificultad de transitabilidad); presión de viajeros que pudo inducir a acciones erróneas.",
+ "recomendaciones": [
+  "IT-10368-01: A la ANSF, garantizar que EAV establezca procedimientos con fiabilidad, trazabilidad y seguimiento adecuados en formación, adiestramiento y mantenimiento de competencias del personal de conducción y jefes de tren.",
+  "IT-10368-02: A la ANSF, garantizar que EAV adopte procedimientos eficaces para monitorizar el mantenimiento de obras de arte, garantizando transitabilidad e iluminación adecuadas en túneles.",
+  "IT-10368-03: A la ANSF, garantizar que EAV elabore un programa de adecuación tecnológica o sustitución del material rodante para incrementar estándares de seguridad.",
+  "IT-10368-04: A la ANSF, garantizar que EAV asegure en plazos breves la cobertura GSM-R en los túneles de las líneas vesuvianas.",
+  "IT-10368-05: A la ANSF, garantizar que EAV proceda a una reelaboración de sus reglamentos inspirada en principios de claridad, precisión, uniformidad, sencillez y exhaustividad.",
+  "IT-10368-06: A la ANSF, garantizar que EAV evalúe la posibilidad y viabilidad de dotar las líneas vesuvianas de SCMT para incrementar los estándares de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-01-26",
+ "titulo_erail": "Train derailment, 26/1/2023, Pozzano (Napoli)",
+ "ubicacion_erail": "Pozzano (Napoli)",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-070108-r252006-part-25112005",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2005/070108_R252006_Part_25112005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "25 (Parte 1)/2007",
+ "titulo": "SPAD de las señales WK338 y WK336 por el tren 1A12 en Esher, línea Waterloo–Weymouth, 25/11/2005",
+ "fecha_suceso": "2005-11-25",
+ "tipo_informe": "interino",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Esher",
+  "provincia": null,
+  "pk": null,
+  "linea": "Waterloo–Weymouth (línea principal suroeste)",
+  "texto": "Vía rápida ascendente entre Esher y el empalme de Hampton Court Junction, a 14 millas y 31 cadenas de London Waterloo"
+ },
+ "entidades": [
+  "Network Rail",
+  "South West Trains"
+ ],
+ "resumen": "El 25 de noviembre de 2005, el tren 1A12 (servicio SWT de Alton a Waterloo) superó con semáforo en rojo las señales WK338 y WK336 en la vía rápida ascendente entre Esher y Hampton Court Junction. El tren se detuvo bajo el viaducto de Hampton Court Junction tras superar la señal WK338 unos 1050 metros y la WK336 unos 200 metros, acercándose a menos de 200 m del tren 2F08. No hubo heridos ni daños. Los datos del equipo OTMR indicaron condiciones severas de baja adherencia durante unos 2500 metros, con niveles de µ probablemente inferiores a 0,03.",
+ "causa_directa": "Condiciones severas de baja adherencia entre rueda y riel (µ inferior a 0,03) que impidieron al tren 1A12 detenerse antes de superar las señales WK338 y WK336 en rojo, a pesar de que los sistemas de frenado, WSP y arenado funcionaron conforme a especificación.",
+ "causas_sistemicas": "La cabeza del riel en la vía rápida ascendente en Esher no estaba incluida en el programa de tratamiento de adherencia de otoño de Network Rail; esta ubicación no era un punto conocido de baja adherencia. La política profesional de conducción de SWT se basaba en la comprensión de las características de frenado y arenado del material rodante, pero un enfoque diferente del frenado en condiciones de baja adherencia habría reducido la distancia de frenado.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe revisar la adecuación de su sistema para la instrucción periódica de los teleoperadores de señalización sobre la Sección 15.2.2 de las instrucciones generales de señalización y los procedimientos para tratar a un maquinista tras un SPAD.",
+  "Recomendación 2: Network Rail y South West Trains deben revisar conjuntamente la adecuación de sus procedimientos de la Sala de Control para tratar trenes involucrados en incidentes graves de sobrepaso de señal, garantizando que se establezca explícitamente si hay alegaciones sobre el sistema de frenado antes de decidir si el tren puede permanecer en servicio.",
+  "Recomendación 3: South West Trains debe garantizar que se realice una prueba de frenos en las unidades Clase 444 y Clase 450 como condición previa para permitir que un tren prosiga tras cualquier SPAD o incidente en el que el rendimiento de frenado haya caído significativamente por debajo de las expectativas del maquinista."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Este informe es la Parte 1 de una investigación sobre la adherencia en otoño de 2005. Las Partes 2 y 3 abordan sendos SPAD en Lewes y las causas generales de los incidentes relacionados con la adherencia en dicho período.",
+ "fecha": "2005-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3801264,
+ "lng": -0.3533167,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "esher",
+ "estacion": "esher"
+}

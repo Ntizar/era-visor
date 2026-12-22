@@ -1,0 +1,38 @@
+{
+ "id": "pt-243",
+ "pais": "PT",
+ "erail_id": "PT-243",
+ "md_es": "md-es/PT/2007/RF_F2021_04_PT_243_PN_Oeste_2007mar28.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070328",
+ "titulo": "Colisión de tren interregional con turismo en paso a nivel 122,032 (Línea del Oeste), en Famalicão da Nazaré",
+ "fecha_suceso": "2007-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Apeadeiro de Famalicão da Nazaré",
+  "provincia": null,
+  "pk": "122,032",
+  "linea": "Linha do Oeste",
+  "texto": "Paso a nivel automatizado con semibarreras junto al apeadero de Famalicão da Nazaré, freguesia de Famalicão da Nazaré, concelho de Nazaré"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 28 de marzo de 2007, a las 16:50, el tren interregional de pasajeros n.º 803 (UDD 461), en servicio Caldas da Rainha–Coimbra, colisionó con un turismo que atravesó el paso a nivel automatizado con semibarreras del pk 122,032 de la Linha do Oeste, tras haber contornado la semibarreira de entrada ya bajada. El maquinista accionó el freno de emergencia a unos 50 m del paso a nivel circulando a 93 km/h. La colisión arrastró el vehículo hasta la plataforma del apeadero y provocó el descarrilamiento del primer bogie del tren, que recorrió unos 300 m hasta detenerse. Hubo un usuario del paso a nivel con lesiones leves y daños sustanciales en el vehículo delantero de la UDD 461 y en la infraestructura.",
+ "causa_directa": "Acción inapropiada y deliberada del conductor del vehículo rodoviario, que contornó la semibarreira de entrada ya bajada para cruzar el paso a nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el expediente con la publicación de este informe factual sin realizar análisis ni conclusiones sobre causas, dado que la investigación original del INTF no cumplía los requisitos legales y que no se extraían nuevos aprendizajes de seguridad relevantes.",
+ "fecha": "2007-03-28",
+ "titulo_erail": "Level crossing accident, 28/03/2007, Bad visibility froom the left side of the level crossing (house near the LC) (Portugal)",
+ "ubicacion_erail": "Bad visibility froom the left side of the level crossing (house near the LC)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

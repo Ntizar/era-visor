@@ -1,0 +1,46 @@
+{
+ "id": "uk-640",
+ "pais": "GB",
+ "erail_id": "UK-640",
+ "md_es": "md-es/UK/2008/091214_R332009_North_Rode_18122008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "33/2009",
+ "titulo": "Colisión y descarrilamiento de un tren de pasajeros en North Rode, entre Macclesfield y Congleton, 18 de diciembre de 2008",
+ "fecha_suceso": "2008-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "West Coast Main Line",
+  "texto": "North Rode, entre Macclesfield y Congleton, vía up (dirección sur), cerca de un paso a nivel de acceso para vehículos de mantenimiento"
+ },
+ "entidades": [
+  "Network Rail",
+  "Northern Rail",
+  "CrossCountry",
+  "UPS"
+ ],
+ "resumen": "El 18 de diciembre de 2008 a las 17:58 h, el tren de pasajeros 2K14 (Manchester Deansgate–Stoke-on-Trent) circulaba a 90 mph entre Macclesfield y Congleton cuando chocó con un coche Nissan Terrano que había rodado desde el aparcamiento de la base UPS hasta la vía. El impacto descarriló los cuatro primeros ejes del tren. Además, el tren 1M53 en dirección norte (Bristol Temple Meads–Manchester Piccadilly) chocó con restos del primer accidente y se detuvo tras aplicar el freno de emergencia. El maquinista del segundo tren resultó herido.",
+ "causa_directa": "El coche rodó hacia la vía mientras el tren se aproximaba.",
+ "causas_sistemicas": "UPS no identificó el riesgo de incursión de vehículos desde su aparcamiento al ferrocarril; Network Rail no consideró el riesgo de incursiones de vehículos desde tierras privadas adyacentes a su infraestructura. La evaluación de riesgos de UPS no contempló la posibilidad de que un vehículo atravesara la valla perimetral y alcanzara la vía.",
+ "recomendaciones": [
+  "Recomendación 1 – Network Rail debe informar a UPS de los procedimientos para notificarle inmediatamente que un vehículo por carretera entre en el ferrocarril desde el depósito.",
+  "Recomendación 2a – UPS debe evaluar el riesgo de intrusión de vehículos desde el depósito hacia el ferrocarril y colocar una barrera en el límite del ferrocarril que sea suficiente para impedir la intrusión de vehículos en la vía, u otras medidas igualmente eficaces.",
+  "Recomendación 2b – UPS debe establecer procedimientos de emergencia que exijan a su personal notificar a Network Rail inmediatamente que un vehículo por carretera entre en el ferrocarril.",
+  "Recomendación 3a – Network Rail debe establecer un método para evaluar su infraestructura e identificar los emplazamientos donde el riesgo de intrusión desde terrenos privados sea mayor.",
+  "Recomendación 3b – Network Rail debe coordinarse con los responsables de terrenos privados, la Health and Safety Executive y las autoridades locales para lograr la mejora de los emplazamientos identificados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-12-18",
+ "titulo_erail": "Trains collision with an obstacle, 18/12/2008, North Rode on West Coast Main Line between Congleton and Macclesfield. (United Kingdom)",
+ "ubicacion_erail": "North Rode on West Coast Main Line between Congleton and Macclesfield.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

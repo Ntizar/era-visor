@@ -1,0 +1,46 @@
+{
+ "id": "no-md-no-10128-2023-01-veg-rshei-002",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2021/NO-10128 - 2023-01 Vegårshei (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2023/01",
+ "titulo": "Incendio de una cubierta de nieve en Vegårshei, línea Sørlandsbanen, durante trabajos de esmerilado de raíles",
+ "fecha_suceso": "2021-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Vegårshei",
+  "provincia": null,
+  "pk": null,
+  "linea": "Sørlandsbanen",
+  "texto": "Cerca de la estación de Vegårshei, en la línea Sørlandsbanen"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Speno International SA",
+  "Grenland Rail AS"
+ ],
+ "resumen": "Durante trabajos de esmerilado de raíles realizados por Bane NOR SF cerca de la estación de Vegårshei el 26 de septiembre de 2021, una cubierta de nieve de madera de 50 metros se incendió y ardió hasta los cimientos. La línea Sørlandsbanen se cerró al tráfico durante un día y medio para reparaciones. El incendio fue probablemente causado por chispas o escoria incandescente del tren esmerilador, y no fue posible extinguirlo con la cisterna de agua del tren de emergencia. Las medidas de prevención de incendios exigidas por las instrucciones de Bane NOR SF no fueron cumplidas.",
+ "causa_directa": "El incendio fue probablemente causado por chispas o escoria incandescente procedente del tren rectificador/esmerilador de raíles que incendiaron la estructura de nieve de madera.",
+ "causas_sistemicas": "Las estructuras de nieve no fueron identificadas como objetos con riesgo de incendio durante la planificación del trabajo. No se realizó el riego preventivo exigido por las instrucciones para trabajos en caliente junto a estructuras de madera. La distribución de responsabilidades entre Bane NOR SF, Speno International SA y Grenland Rail AS era poco clara respecto a la ejecución de medidas de prevención de incendios. Los análisis de trabajo seguro (SJA) eran genéricos y no eficaces para detectar riesgo residual. El aprendizaje organizativo tras un incendio similar en 2018 en la Ofotbanen no llegó al público objetivo. Bane NOR SF no verifica sistemáticamente el cumplimiento de sus requisitos de prevención de incendios.",
+ "recomendaciones": [
+  "Recomendación 2023/01T: Se recomienda a la Autoridad Ferroviaria Noruega que solicite a Bane NOR SF que garantice que el proceso de difusión del aprendizaje tras sucesos y accidentes funcione de modo que pueda contribuir a evitar que los sucesos se repitan."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.7608576,
+ "lng": 8.8553573,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vegårshei",
+ "estacion": "Vegårshei"
+}

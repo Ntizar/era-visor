@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-final-jihlava-290711",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_Jihlava-290711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2228/2011/DI",
+ "titulo": "Descarrilamiento y realineamiento de locomotora de vapor inactiva 990.017-6 en la línea 322C tramo Okříšky–Jihlava",
+ "fecha_suceso": "2011-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Jihlava",
+  "provincia": null,
+  "pk": null,
+  "linea": "322C",
+  "texto": "entre las estaciones de ferrocarril Okříšky y Jihlava, con descarrilamiento adicional en la entrada de la estación de Jihlava"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 29 de julio de 2011, durante el transporte del tren n.º 1 nsl 62870 entre las estaciones de Okříšky y Jihlava, la locomotora de vapor inactiva 990.017-6 (310.922) sufrió descarrilamientos repetidos (4 veces) y realineamientos espontáneos (3 veces). La causa fue una avería técnica en el soporte derecho del resorte del eje S2, provocada por la pérdida de tornillos de fijación que liberaron el soporte de la suspensión. El movimiento inestable de la locomotora arrastró consigo el descarrilamiento de cuatro vehículos ferroviarios históricos en la entrada de la estación de Jihlava. No hubo fallecidos ni heridos; los daños ascendieron a 8 824 000 CZK.",
+ "causa_directa": "Avería técnica en el soporte derecho del resorte del eje S2 (primero en sentido de marcha) de la locomotora de vapor inactiva 990.017-6, causada por la pérdida de un tornillo de fijación y la posterior rotura del segundo tornillo (ya agrietado), lo que permitió la liberación del soporte de la suspensión y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Discrepancia entre los datos técnicos de la norma interna ČD D2/1 y los Certificados de Aptitud del material rodante histórico: al tren se le asignó una velocidad máxima de 40 km/h cuando la locomotora 990.017-6 tenía en su Certificado de Aptitud una velocidad máxima de 35 km/h. El tren circuló a 40 km/h, lo que pudo influir en las fuerzas sobre el resorte y contribuir a la avería.",
+ "recomendaciones": [
+  "Dirigida a České dráhy, a. s.: armonizar los datos de la norma ČD D2/1 Suplemento con datos técnicos a las Normas de Circulación (Tabla 1h Vehículos motrices históricos) con los datos técnicos básicos de los Certificados de Aptitud.",
+  "Dirigida a la Autoridad Nacional de Seguridad Ferroviaria Checa (Drážní úřad): adoptar una medida propia que garantice la implementación de la recomendación anterior y las medidas para el transporte seguro de locomotoras de vapor también en los demás transportistas de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4145045,
+ "lng": 15.5993887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jihlava",
+ "estacion": "Jihlava"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-c03-2009r-report-170909",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/C03_2009R_Report-170909.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C3/2009R",
+ "titulo": "Descarrilamiento de cinco vagones de un tren de mercancías en el lugar de tráfico de Kilpua, Finlandia",
+ "fecha_suceso": "2009-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kilpua",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oulu–Ylivieska",
+  "texto": "Extremo sur del lugar de tráfico de Kilpua, vía 3, sentido Oulu a Kokkola"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto",
+  "Liikenteen turvallisuusvirasto"
+ ],
+ "resumen": "El 17 de septiembre de 2009 a las 13:13, cinco vagones rusos cargados con pélets descarrilaron en la vía 3 del lugar de tráfico de Kilpua, en la línea Oulu–Ylivieska. El tren de mercancías 5418, compuesto por 45 vagones y dos locomotoras Sr1, viajaba de Oulu a Kokkola y tras un cruce partió de la vía lateral hacia la vía principal. El maquinista sintió un tirón violento, detuvo el tren y comprobó que cinco de los ocho últimos vagones habían descarrilado. El coste total fue de 112.000 euros.",
+ "causa_directa": "El tren pesado de pélets fue dirigido a una vía lateral (vía 3 de Kilpua) en mal estado, construida con traviesas de madera fijadas con clavos (K43), no apta para tráfico pesado con vagones rusos. El uso exclusivo del freno eléctrico al salir generó fuerzas longitudinales que, combinadas con los bogies rígidos de los vagones rusos, provocaron la deformación del raíl exterior en una curva y el descarrilamiento de las ruedas del lado interior.",
+ "causas_sistemicas": "Saturación de la capacidad de la línea que obligó al despachador a dirigir el tren pesado a la vía lateral. Estado deficiente de la vía 3 de Kilpua para tráfico pesado. Ejes centrales de los vagones rusos sin engrasar y oxidados, con pasadores de seguridad desgastados en forma ovalada. Recomendación S58 sobre lubricación de ejes de bogies de vagones rusos repetida desde informes anteriores (C4/1996R, C37/1997R, C4/2003R, C3/2005R, C4/2005R).",
+ "recomendaciones": [
+  "[S284] A la Sección Ferroviaria de la Agencia de Transporte de Finlandia: determinar el estado real de los apartaderos de las estaciones y establecer restricciones claras de circulación para las vías no adecuadas a vagones rusos pesados (peso por eje superior a 20 toneladas).",
+  "[S58] Garantizar el estado y la lubricación de los ejes de los bogies de los vagones rusos; lubricar siempre que se desmonte un bogie en Finlandia e informar a la parte rusa de los problemas causados por ejes rígidos.",
+  "A la Agencia de Transporte de Finlandia: intentar identificar un método para medir la rigidez de giro de los ejes de los bogies en los puntos de cruce fronteriza."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

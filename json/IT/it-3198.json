@@ -1,0 +1,46 @@
+{
+ "id": "it-3198",
+ "pais": "IT",
+ "erail_id": "IT-3198",
+ "md_es": "md-es/IT/2014/IT 17.01.2014 FINAL_REPORT.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "D.M. Prot. DGIT/DIV2/015/2014/7.1-9",
+ "titulo": "Descarrilamiento del tren Intercity IC660 de Trenitalia tras colisión con desprendimiento de tierras en la línea Génova-Ventimiglia, Andora",
+ "fecha_suceso": "2014-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Andora",
+  "provincia": null,
+  "pk": "95+200",
+  "linea": "Génova – Ventimiglia, tramo Andora – Cervo San Bartolomeo",
+  "texto": "PK 95+200, aproximadamente a un kilómetro de la Estación Ferroviaria de Andora (PK 94+177), línea electrificada de vía única"
+ },
+ "entidades": [
+  "Trenitalia",
+  "Rete Ferroviaria Italiana (RFI)"
+ ],
+ "resumen": "El 17 de enero de 2014, el tren Intercity IC660 de Trenitalia, con destino Ventimiglia desde Milán, descarriló a las 12:40 h en el tramo Andora–Cervo San Bartolomeo de la línea Génova-Ventimiglia, tras chocar frontalmente contra los escombros de un desprendimiento de tierras que había invadido la vía debido a adversas condiciones meteorológicas. El desprendimiento, estimado en unos 30.000 m³ de barro y piedras, ocupaba la vía con una longitud de unos 50 m y anchura de unos 80 m. El convoy, compuesto por la locomotora E444.022 y ocho vagones, recorrió unos 100 metros tras el descarrilamiento antes de detenerse al borde de un acantilado de unos 15 metros de altura.",
+ "causa_directa": "Desprendimiento de la colina que domina la vía ferroviaria en el PK 95+200, provocando la ocupación de la misma por un frente de escombros de gran magnitud (aproximadamente 30.000 m³ de barro y piedras) derivado de las adversas condiciones meteorológicas.",
+ "causas_sistemicas": "No se identificaron causas indirectas atribuibles a competencias, procedimientos o mantenimiento, ni causas raíz atribuibles al marco normativo o al sistema de gestión de la seguridad.",
+ "recomendaciones": [
+  "Dirigida al Gestor de Infraestructura (RFI): instaurar un estudio de toda la línea ferroviaria italiana, con especial atención a zonas objeto de movimientos de tierras en los últimos años, para crear una base de datos de zonas sujetas a mayor riesgo de desprendimientos y definir una línea operativa para activar obras de saneamiento y reducir la probabilidad de situaciones peligrosas.",
+  "Dirigida a la ANSF: esforzarse para que RFI SpA continúe el análisis orientado a verificar la efectiva correspondencia de la clasificación de los puntos singulares con el dato real, actualizando la casuística de eventos meteorológicos de intensidad particular; en los puntos identificados como de riesgo, adoptar medidas preventivas adecuadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2014-01-17",
+ "titulo_erail": "Trains collision with an obstacle, 1/17/2014, Line Genova - Ventimiglia, Andora - Cervo (Italy)",
+ "ubicacion_erail": "Line Genova - Ventimiglia, Andora - Cervo",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.9600479,
+ "lng": 8.138332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Andora",
+ "estacion": "Andora"
+}

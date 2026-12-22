@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-br-tigny-rapport-etape-vf-complet-12072013",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2013/Brétigny_Rapport_Etape_VF_complet_12072013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2013-009",
+ "titulo": "Descarrilamiento del tren Intercités n.º 3657 el 12 de julio de 2013 en Brétigny-sur-Orge (91)",
+ "fecha_suceso": "2013-07-12",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brétigny-sur-Orge",
+  "provincia": "Essonne (91)",
+  "pk": null,
+  "linea": null,
+  "texto": "Aparato de vía tipo aguja de enlace doble 6/7/8/9 en la estación de Brétigny-sur-Orge"
+ },
+ "entidades": [
+  "SNCF",
+  "SNCF INFRA"
+ ],
+ "resumen": "El 12 de julio de 2013, el tren Intercités n.º 3657 descarriló al pasar por una aguja de enlace doble (TJD 6/7/8/9) en la estación de Brétigny-sur-Orge. La causa directa fue la rotación de una escardilla debido a la avería progresiva de los pernos de fijación atornillada de la junta. El informe intermedio analiza las circunstancias del accidente, el mantenimiento de la aguja y los registros de geometría de la vía previos al suceso.",
+ "causa_directa": "Rotación de la escardilla de la junta del aparato de vía (aguja de enlace doble 6/7/8/9) provocada por la avería progresiva de los pernos de la fijación atornillada de la junta.",
+ "causas_sistemicas": "Deficiencias en el mantenimiento de los aparatos de vía sobre vías principales, limitaciones de la detección visual durante las rondas de vigilancia, y evolución rápida de los defectos en las uniones atornilladas no detectada a tiempo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-07-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.6068145,
+ "lng": 2.3019977,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brétigny-sur-Orge",
+ "estacion": "Brétigny-sur-Orge"
+}

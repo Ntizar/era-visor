@@ -1,0 +1,42 @@
+{
+ "id": "uk-120",
+ "pais": "GB",
+ "erail_id": "UK-120",
+ "md_es": "md-es/UK/2006/070905_R332007_Copmanthorpe_25092006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "33/2007",
+ "titulo": "Colisión mortal entre un tren Super Voyager y un vehículo en el antiguo paso a nivel de Moor Lane, Copmanthorpe",
+ "fecha_suceso": "2006-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "184 millas 27 cadenas desde London Kings Cross",
+  "linea": "York–Leeds",
+  "texto": "Antiguo paso a nivel de Moor Lane, al sur de York, línea de Leeds hacia el sur (down Leeds line)"
+ },
+ "entidades": [
+  "Virgin Trains",
+  "Network Rail",
+  "Bombardier"
+ ],
+ "resumen": "Un coche Vauxhall Astra atravesó la valla situada al final de Moor Lane, en el lugar del antiguo paso a nivel clausurado en 1982, y quedó detenido con sus ruedas delanteras en el cuarto carril de la vía. El tren Virgin Trains clase 221 Super Voyager, servicio de las 14:25 de Plymouth a Edimburgo, circulaba a 100 mph (161 km/h) cuando impactó contra el coche. El conductor del coche falleció. Tres bogies del tren descarrilaron tras la colisión, aunque el tren se mantuvo erguido y sin heridos entre los ocupantes.",
+ "causa_directa": "La entrada del vehículo a la vía férrea a través de una valla perimetral fue la causa inmediata de la colisión. No ha sido posible establecer por qué el vehículo continuó más allá del final del camino en Moor Lane hacia la vía férrea.",
+ "causas_sistemicas": "No es posible afirmar con certeza si la omisión por parte del Ayuntamiento de la Ciudad de York y de Network Rail de realizar una evaluación de riesgos de la incursión de vehículos en la vía férrea en Moor Lane contribuyó al accidente; la RAIB considera que pudo haber contribuido.",
+ "recomendaciones": [
+  "Recomendación 2: Network Rail debe asegurarse de que todos los callejones sin salida que conducen directamente a su vía férrea hayan sido evaluados de acuerdo con la orientación del DfT, y que sus procedimientos exijan dicha evaluación para cualquier cambio futuro en la infraestructura viaria inmediatamente adyacente a su límite.",
+  "Recomendación 3: Bombardier, en conjunción con HSBC, Voyager Leasing y Angel Trains, debe revisar la protección proporcionada a los componentes vulnerables en las zonas de equipos bajo el suelo de los trenes Clase 220, 221 y 222, y evaluar si se puede proporcionar una protección aún mejor contra el impacto de objetos que probablemente pasen bajo el tren."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-09-25",
+ "titulo_erail": "Trains collision with an obstacle, 25/09/2006, Copmanthorpe, approximately three miles south of York (United Kingdom)",
+ "ubicacion_erail": "Copmanthorpe, approximately three miles south of York",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

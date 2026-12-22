@@ -1,0 +1,52 @@
+{
+ "id": "gb-md-20-2014-gloucester-15-10-2013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/20_2014_Gloucester 15.10.2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "20/2014",
+ "titulo": "Descarrilamiento de un tren de mercancías cerca de Gloucester por defecto de vía cyclic top (15/10/2013)",
+ "fecha_suceso": "2013-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gloucester",
+  "provincia": null,
+  "pk": "118 millas y 46,64 cadenas",
+  "linea": "Newport vía Lydney (Lydney–Gloucester), Western Route",
+  "texto": "Vía principal ascendente entre Lydney y Gloucester, en 118 millas y 46,64 cadenas desde London Paddington, unas 4 millas (6,4 km) al suroeste de la estación de Gloucester; tramo recto en trinchera con pendiente ascendente de 1 en 370"
+ },
+ "entidades": [
+  "Direct Rail Services",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "Aproximadamente a las 20:15 horas del 15 de octubre de 2013, un tren de mercancías de contenedores operado por Direct Rail Services descarriló a unas 4 millas (6,4 km) al suroeste de la estación de Gloucester, en la línea desde Newport vía Lydney. Circulando a 69 mph (111 km/h), el eje trasero del último vagón descarriló sobre una vía con hundimientos regularmente espaciados en ambos raíles (cyclic top). El maquinista no advirtió el descarrilamiento y el tren continuó unas 4,1 millas (6,6 km) durante unos 5 minutos 30 segundos; en Gloucester West Junction ambos ejes del bogie trasero fueron arrancados y el contenedor vacío salió despedido. El señalizador de la caja de señales de Gloucester detectó daños en el sistema de señalización y detuvo el tren, que se paró al entrar en la estación al ver una señal en rojo y recibir una llamada de emergencia por radio. No hubo heridos, pero resultaron dañados el vagón trasero, cuatro millas de vía, cables de señalización, cuatro pasos a nivel y dos puentes, y la línea permaneció cerrada hasta el 19 de octubre.",
+ "causa_directa": "Un defecto de vía de tipo cyclic top (hundimientos regularmente espaciados en ambos raíles) provocó el descarrilamiento de un vagón susceptible a este tipo de defecto, especialmente al ir cargado con un contenedor vacío.",
+ "causas_sistemicas": "Los hundimientos se formaron por agua que fluía bajo la vía; el equipo local de mantenimiento de Network Rail identificó el defecto pero sus reparaciones fueron ineficaces y no se impuso la restricción de velocidad inmediata que exigía la gravedad del defecto (las restricciones impuestas repetidamente desde diciembre de 2011 se retiraban al completar cada reparación). La susceptibilidad del tipo de vagón a la descarga de carga en las ruedas ante estos hundimientos no se identificó en las pruebas ni en la aprobación para circular en la infraestructura de Network Rail. Además, el equipo local de mantenimiento tenía deficiencia de recursos de personal y la guía de diseño sobre distancia entre ejes de vagones de dos ejes podría aplicarse también a la distancia entre centros de bogies.",
+ "recomendaciones": [
+  "Network Rail: revisar el drenaje en la zona donde descarriló el tren",
+  "Network Rail: revisar los procesos para gestionar restricciones de velocidad de emergencia por defectos de vía de cyclic top",
+  "Network Rail: dotar al personal de mantenimiento de vías de un medio para medir el cyclic top tras completar las reparaciones",
+  "Network Rail: investigar cómo reparar eficazmente los defectos de cyclic top en vías con traviesas de acero",
+  "RSSB: revisar cómo se evalúa la respuesta de un vehículo al cyclic top",
+  "RSSB: modificar las guías sobre el diseño de vagones de mercancías",
+  "Direct Rail Services: mitigar la susceptibilidad de este tipo de vagón al cyclic top"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe menciona además recomendaciones anteriores del RAIB en implementación, acciones ya adoptadas y puntos de aprendizaje. Velocidad permitida en el tramo: 90 mph (145 km/h); velocidad máxima del tren: 75 mph (121 km/h). Reapertura con restricción de 30 mph (48 km/h).",
+ "fecha": "2013-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8655261,
+ "lng": -2.2382319,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gloucester",
+ "estacion": "Gloucester"
+}

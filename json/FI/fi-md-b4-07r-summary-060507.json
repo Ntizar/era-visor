@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-b4-07r-summary-060507",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B4-07R-Summary-060507.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel sin protección de Pohja en Kiuruvesi, Finlandia",
+ "fecha_suceso": "2007-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ylivieska–Iisalmi",
+  "texto": "Paso a nivel sin protección de Pohja, Kiuruvesi, carretera privada de Pohja"
+ },
+ "entidades": [
+  "Administración Ferroviaria Finlandesa"
+ ],
+ "resumen": "Un automóvil que circulaba por la carretera privada de Pohja cruzó sin detenerse el paso a nivel sin protección de Pohja, siendo impactado por un tren ligero que se dirigía de Ylivieska a Iisalmi. El conductor falleció y el pasajero del asiento delantero resultó gravemente herido. El coste total del accidente ascendió a 50.000 €. Las labores de rescate se retrasaron debido a una llamada de emergencia dirigida al centro equivocado.",
+ "causa_directa": "Falta de atención del conductor del automóvil, que no advirtió la presencia del tren. La observación se vio dificultada por las características del paso a nivel y posiblemente por el estado de salud del conductor.",
+ "causas_sistemicas": "El paso a nivel no cumple la normativa establecida en cuanto a visibilidad y ángulo de cruce. El conocimiento previo del paso a nivel probablemente redujo la atención del conductor. La llamada de alarma de emergencia fue dirigida al centro de respuesta equivocado, retrasando el rescate.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Pohja, ya que el paso superior más cercano se encuentra a solo 300 metros.",
+  "Que la Administración Ferroviaria Finlandesa analice pasos a nivel similares que no conllevan alto riesgo pero pueden suprimirse a coste reducido.",
+  "Mejorar las capacidades de llamada de emergencia del centro de control de tráfico.",
+  "Reiterar la recomendación anterior respecto a las llamadas de alarma de emergencia realizadas en el lugar del accidente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

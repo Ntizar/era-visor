@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2008-201-5-en-08052008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-201-5_EN-08052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-201-5",
+ "titulo": "Colisión entre tren de pasajeros y vehículo en paso a nivel entre Csorna y Rábatamási, en Farád (Hungría)",
+ "fecha_suceso": "2008-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Farád",
+  "provincia": null,
+  "pk": null,
+  "linea": "Csorna–Rábatamási",
+  "texto": "Paso a nivel entre las estaciones de Csorna y Rábatamási, en la parada de Farád"
+ },
+ "entidades": [],
+ "resumen": "El 8 de mayo de 2008 un tren de pasajeros colisionó con un vehículo en un paso a nivel situado entre las estaciones de Csorna y Rábatamási, en la parada de Farád. El paso a nivel estaba protegido con luces de advertencia que funcionaban con normalidad y eran claramente visibles desde la carretera. El conductor del vehículo ignoró la señal de Stop y circuló hacia el paso a nivel, falleciendo en el accidente.",
+ "causa_directa": "Factores humanos: el conductor del vehículo circuló hacia el paso a nivel a pesar de la señal de Stop.",
+ "causas_sistemicas": "No se garantizó el «triángulo de visibilidad» en el paso a nivel, lo que aumenta el peligro. El grado y la forma de protección del PN deberán revisarse teniendo en cuenta los aspectos de seguridad del transporte.",
+ "recomendaciones": [
+  "Revisar el grado y la forma de protección del paso a nivel teniendo en cuenta los aspectos de seguridad del transporte.",
+  "Proteger el paso a nivel mediante métodos/soluciones técnicas diferentes dado que no se garantizaba el triángulo de visibilidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La versión completa y oficial del informe final solo está disponible en húngaro.",
+ "fecha": "2008-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5960072,
+ "lng": 17.1959104,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Farád",
+ "estacion": "Farád"
+}

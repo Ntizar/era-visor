@@ -1,0 +1,43 @@
+{
+ "id": "uk-530",
+ "pais": "GB",
+ "erail_id": "UK-530",
+ "md_es": "md-es/UK/2008/Ffestiniog_03052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2009",
+ "titulo": "Descarrilamiento de un tren de pasajeros en Gysgfa, Ffestiniog Railway, 3 de mayo de 2008",
+ "fecha_suceso": "2008-05-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gales",
+  "pk": null,
+  "linea": "Porthmadog–Blaenau Ffestiniog (Ffestiniog Railway)",
+  "texto": "Curvas de Gysgfa, entre Rhiw Goch y Tan-y-Bwlch, a 5 millas (8 km) de la estación de Porthmadog Harbour, ancho de vía de 23½ pulgadas (597 mm), radio de curva 80 m"
+ },
+ "entidades": [
+  "Festiniog Railway Company"
+ ],
+ "resumen": "El 3 de mayo de 2008, los dos últimos vehículos del «tren victoriano» de la Ffestiniog Railway se descarrilaron mientras el tren recorría las curvas de Gysgfa entre Rhiw Goch y Tan-y-Bwlch. El descarrilamiento fue causado por la apertura de la anchura de vía debida a la rotura de ocho placas de base consecutivas que soportaban el raíl exterior de la curva. Había 34 pasajeros y tres miembros de la tripulación a bordo; uno de estos sufrió una lesión leve. La causa subyacente fue la falta de control de los procedimientos de inspección y mantenimiento de la vía.",
+ "causa_directa": "La separación de la vía (gauge spread) causada por la rotura de ocho placas de base consecutivas que soportaban el raíl exterior de la curva permitió que las ruedas de los coches con bogies cayeran entre los raíles.",
+ "causas_sistemicas": "La Festiniog Railway Company no había experimentado antes una rotura múltiple de este tipo de placas de base;存在 un diagnóstico erróneo del defecto detectado el 17 de marzo de 2008; no se medía la anchura de vía al diagnosticar defectos; no existía un proceso para retirar escombros de la vía antes de inspeccionar; el sistema de inspección no exigía reevaluar defectos pendientes de corrección; el diseño de la placa de base era propenso a la sobrecarga sobre traviesas degradadas; y la dirección no controlaba ni supervisaba el cumplimiento de los procedimientos de inspección y mantenimiento de la vía.",
+ "recomendaciones": [
+  "Que la Festiniog Railway Company establezca el número de placas de base defectuosas consecutivas que podrían suponer un riesgo inaceptable de descarrilamiento.",
+  "Que la Festiniog Railway Company desarrolle técnicas para detectar el deterioro de las placas de base con un margen de seguridad suficiente para prevenir un nivel inaceptable de riesgo de descarrilamiento.",
+  "Que la Festiniog Railway Company enmiende sus procedimientos e instrucciones de mantenimiento de la vía para que sean coherentes, implementen las técnicas de detección, incluyan la limpieza de escombros alrededor de las placas de base y exijan medir y registrar parámetros como la anchura de vía al investigar defectos.",
+  "Que la Festiniog Railway Company revise su sistema de inspección de vía y registro de defectos para que las acciones pendientes sean corregidas o reevaluadas y repriorizadas.",
+  "Que la Festiniog Railway Company implemente un procedimiento de control de cambios para las instrucciones permanentes que exija evaluar, abordar y controlar los riesgos derivados de cualquier modificación propuesta."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-05-03",
+ "titulo_erail": "Train derailment, 03/05/2008, Gysgfa, on Ffestiniog Railway, Gwynedd (United Kingdom)",
+ "ubicacion_erail": "Gysgfa, on Ffestiniog Railway, Gwynedd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

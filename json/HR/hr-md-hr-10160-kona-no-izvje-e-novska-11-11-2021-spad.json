@@ -1,0 +1,47 @@
+{
+ "id": "hr-md-hr-10160-kona-no-izvje-e-novska-11-11-2021-spad",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2021/HR-10160 - Konačno izvješće Novska 11.11.2021. spad.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-22-19",
+ "titulo": "Incidente: paso de un tren por señal que prohíbe la circulación posterior, estación de Novska, 11.11.2021",
+ "fecha_suceso": "2021-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Novska",
+  "provincia": null,
+  "pk": null,
+  "linea": "M103",
+  "texto": "Estación de Novska, tramo Lipovljani - Novska, punto de aguja «71-Novska»"
+ },
+ "entidades": [
+  "Transagent",
+  "HŽI"
+ ],
+ "resumen": "El 11 de noviembre de 2021, el tren de locomotoras n.º 89265 operado por Transagent superó una señal en posición de detención en la estación de Novska, cortando el punto de aguja n.º 71-Novska y provocando la activación del PDCS. El maquinista presentaba concentración de alcohol en el organismo y fatiga, además de incumplir todos los procesos de trabajo prescritos. Se cerró el tramo de vía M103 entre Novska y Lipovljani para la investigación y reparación del punto de aguja dañado.",
+ "causa_directa": "Percepción reducida del maquinista debida a la concentración de alcohol en el organismo y a la fatiga, sumada al incumplimiento de todos los procesos de trabajo prescritos y posiblemente a la experiencia laboral insuficiente del maquinista.",
+ "causas_sistemicas": "La empresa ferroviaria no contaba con medidas de seguridad suficientes dentro de su sistema de gestión de la seguridad para gestionar y reducir el riesgo causado por la percepción reducida del maquinista durante la ejecución de la tarea laboral (fatiga y consumo de alcohol).",
+ "recomendaciones": [
+  "AIN/06-SR-13/2022: La empresa ferroviaria Transagent debería incluir en las formaciones periódicas de los maquinistas una mayor atención respecto a la enseñanza de los procedimientos ante el paso del tren junto a una señal que prohíba la continuación de la marcha.",
+  "AIN/06-SR-14/2022: La empresa ferroviaria Transagent debería aumentar el número de controles aleatorios de las mediciones de la concentración de alcohol en el organismo del maquinista durante su trabajo.",
+  "AIN/06-SR-15/2022: La empresa ferroviaria Transagent debería revisar su sistema de gestión de la seguridad para implementar medidas de seguridad que gestionen el riesgo causado por la percepción reducida del maquinista durante las horas de trabajo debido a la fatiga o al consumo de alcohol."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3269453,
+ "lng": 16.9768574,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Novska",
+ "estacion": "Novska"
+}

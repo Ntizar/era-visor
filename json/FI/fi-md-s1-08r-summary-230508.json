@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-s1-08r-summary-230508",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/S1-08R-Summary-230508.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Estudio de seguridad sobre desviaciones de control de tráfico en Kouvola, Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kouvola",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lahti–Riihimäki; Kerava–Lahti",
+  "texto": "Estación de Järvelä (tramo Lahti–Riihimäki), bifurcación de Hakosilta y línea directa Kerava–Lahti"
+ },
+ "entidades": [
+  "VR Group Ltd"
+ ],
+ "resumen": "La Junta de Investigación de Accidentes de Finlandia inició un estudio de seguridad sobre desviaciones del control de tráfico observadas en el Control Centralizado de Tráfico de Kouvola. Se investigaron tres incidentes ocurridos entre abril y septiembre de 2008 en los tramos Lahti–Riihimäki y Kerava–Lahti, que involucraban fallos de software en la automatización de itinerarios y el sistema de seguridad. En todos los casos se detectaron errores de software, confirmados por los fabricantes. El proceso de gestión de desviaciones resultó inadecuado.",
+ "causa_directa": "Fallos de software en los sistemas de automatización de itinerarios y control de tráfico que provocaron asignaciones inesperadas de itinerarios y sustitución incorrecta de números de tren.",
+ "causas_sistemicas": "El proceso de gestión de desviaciones para el tratamiento de este tipo de incidencias era inadecuado. Los expertos que utilizaban los sistemas a diario no participaban en las especificaciones, inspecciones ni puesta en marcha de los mismos.",
+ "recomendaciones": [
+  "A las organizaciones responsables de la propiedad, uso y mantenimiento de los sistemas de control de tráfico y seguridad: mejorar y aclarar los procedimientos de gestión de desviaciones.",
+  "A los operadores y expertos: los expertos que utilizan los sistemas de control de tráfico a diario deberían participar en las especificaciones, inspecciones y actividades de puesta en marcha, así como en la administración del sistema durante todo su ciclo de vida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.865605,
+ "lng": 26.7049332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kouvola",
+ "estacion": "Kouvola"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "gb-md-uk-22-09-2014-hest",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2014/UK 22 09 2014 Hest.md",
+ "modelo": "qwen4-max",
+ "expediente": "08/2015",
+ "titulo": "Casi accidente con trabajadores en vía cerca de Hest Bank, Lancashire (West Coast Main Line)",
+ "fecha_suceso": "2014-09-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Lancashire",
+  "pk": null,
+  "linea": "West Coast Main Line (entre Carnforth y Lancaster), Referencia de Línea del Ingeniero CGJ7",
+  "texto": "Sección curva de la vía principal «up» a 2 millas 52 cadenas, 780 metros al sur del paso a nivel de Hest Bank, en un pequeño paso superior"
+ },
+ "entidades": [
+  "Network Rail",
+  "First TransPennine Express"
+ ],
+ "resumen": "La tarde del lunes 22 de septiembre de 2014, a las 14:24, nueve trabajadores en vía (ocho empleados de contrata y un COSS de Network Rail) que reparaban una avería en la vía principal «up» en un pequeño paso superior al sur del paso a nivel de Hest Bank estuvieron a punto de ser alcanzados por el tren de pasajeros 1M97 (12:12 de Edinburgh Waverley a Manchester Airport, operado por FTPE), que circulaba a 98 mph (158 km/h). La protección se basaba en un sistema de advertencia operado por vigía basado en radio (LOWS), que funcionaba con normalidad antes del incidente pero no emitió advertencia para ese tren. El COSS vio el tren cuando faltaban poco más de tres segundos y gritó una advertencia urgente; algunos trabajadores no pudieron alcanzar la posición segura designada y se apretaron contra el parapeto del puente, despejando el último la vía aproximadamente un segundo antes del paso del tren. No hubo lesiones físicas, pero el personal quedó conmocionado y el trabajo se detuvo durante el resto del turno.",
+ "causa_directa": "Un vigía no dio la advertencia de aproximación del tren, ya sea porque operó por error el interruptor equivocado de su transmisor de radio, o porque olvidó enviar la advertencia durante el período de demora previsto entre la visualización del tren y la operación de los interruptores.",
+ "causas_sistemicas": "El vigía estaba situado en una sección larga de vía recta con una distancia de visibilidad muy superior a la necesaria, lo que generaba una demora prolongada entre avistar el tren y accionar la advertencia; es probable que su vigilancia se hubiera degradado tras casi dos horas de trabajo continuo. Una recomendación previa de la RAIB destinada a mitigar este riesgo no se había implementado por errores administrativos en la gestión de recomendaciones de Network Rail. Además, la dependencia total de la acción de un solo vigía sin asistencia constituye un riesgo de fallo de punto único, y un elemento crítico para la seguridad de la circuitería del LOWS no estaba sometido a pruebas rutinarias.",
+ "recomendaciones": [
+  "Network Rail: reevaluar los límites de tiempo de trabajo y la duración de los descansos aplicables a los vigilantes, utilizando la investigación actual sobre factores humanos en actividades de vigilancia similares, y proporcionar instrucciones y orientación actualizadas al personal.",
+  "Network Rail: reevaluar la jerarquía del sistema seguro de trabajo teniendo en cuenta los incidentes relacionados con LOWS y el riesgo del uso de vigilantes sin asistencia; incluir los Sistemas de Aviso de Vía Semiautomáticos si las pruebas lo justifican y especificar cuándo deben usarse en lugar del LOWS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de la RAIB (Reino Unido) publicado en julio de 2015. Se reabrió la recomendación 2 del informe de Cheshunt Junction y Network Rail modificó en octubre de 2014 su proceso de gestión de recomendaciones. FTPE adoptó medidas sobre captura de datos OTDR, registro de la bocina en unidades clase 350/96 y formato de las grabaciones CCTV.",
+ "fecha": "2014-09-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

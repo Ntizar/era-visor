@@ -1,0 +1,47 @@
+{
+ "id": "hu-3024",
+ "pais": "HU",
+ "erail_id": "HU-3024",
+ "md_es": "md-es/HU/2013/04.11.2013 2013_938_5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-938-5",
+ "titulo": "Descarrilamiento de ocho vagones del tren de mercancías 65822-1 en la estación de Hatvan, Hungría",
+ "fecha_suceso": "2013-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 80",
+  "texto": "Estación de clasificación Hatvan-Rendező, desvío n.º 412, carril VII en dirección a la estación de Tura, saliendo al carril izquierdo"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungária Zrt.",
+  "MÁV-TRAKCIÓ",
+  "KBSZ"
+ ],
+ "resumen": "El 4 de noviembre de 2013 a las 2:02, ocho vagones plataforma del tren de mercancías n.º 65822-1 descarrilaron en el desvío n.º 412 de la estación de clasificación de Hatvan. El maquinista no percibió el descarrilamiento y continuó hasta Ferencváros, donde tras una inspección prosiguió a Dunaújváros. La vía férrea, envejecida y con dilatación elástica previa, no soportó la carga dinámica de los vehículos y se aplastó bajo ellos. Las inspecciones posteriores revelaron que todos los vagones descarrilados presentaban valores de carga por rueda muy superiores a los admisibles y dos presentaban desgaste peligroso de la pestaña de la rueda.",
+ "causa_directa": "La vía férrea envejecida, con elementos de unión y traviesas incapaces de garantizar la rigidez de marco necesaria, no soportó la fuerza dinámica de los vehículos en marcha y se hundió, provocando que las ruedas del lado derecho cayeran entre los cantos de los raíles. Esta situación se agravó por valores de carga por rueda significativamente superiores a los permitidos en varios de los vagones implicados.",
+ "causas_sistemicas": "La sección del jefe de vía tenía una plantilla insuficiente (solo 9 operarios para 58 km de línea y 106 km de vía), el jefe de vía titular se jubiló un mes antes del suceso sin sustituto nombrado, la red de vías no había sido medida bajo carga desde 2008, la planificación de renovaciones se ajustaba al crédito disponible y no a la necesidad técnica, y en junio de 2013 se había detectado que la estación de clasificación estaba en estado crítico sin que se establecieran limitaciones temporales de velocidad. Además, tras detectar chispas durante la salida del tren no se adoptó ninguna medida para detenerlo, y con conocimiento del descarrilamiento el tren continuó a 60 km/h.",
+ "recomendaciones": [
+  "BA2013-938-5-01A: La KBSZ propone a la Autoridad Nacional de Transporte (NKH) que ordene la inspección extraordinaria en taller de los vagones planos de las series secundarias 390, 391 y 393 propiedad de RailCargoHungaria Zrt., para verificar si se garantiza su circulación segura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-11-04",
+ "titulo_erail": "Train derailment, 11/4/2013, Hatvan (Hungary)",
+ "ubicacion_erail": "Hatvan",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

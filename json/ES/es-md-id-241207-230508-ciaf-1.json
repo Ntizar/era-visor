@@ -1,0 +1,38 @@
+{
+ "id": "es-md-id-241207-230508-ciaf-1",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-241207-230508-CIAF[1].md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "064/2007",
+ "titulo": "Arrollamiento de peatón por tren de cercanías entre Vallecas Industrial y El Pozo, línea 930 Madrid-San Fernando de Henares",
+ "fecha_suceso": "2007-12-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Pozo",
+  "provincia": "Madrid",
+  "pk": "5,200",
+  "linea": "930 Madrid-San Fernando de Henares",
+  "texto": "P.K. 5,200; cerca del apeadero de El Pozo, entre las estaciones de Vallecas Industrial y El Pozo, vía impar, sentido Vallecas Industrial-Madrid"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 24 de diciembre de 2007 a las 20:16, el tren de cercanías 21763 de Renfe Operadora, circulando por la vía impar entre Vallecas Industrial y El Pozo, arrolló a un joven de 22 años que caminaba junto a otro acompañante por la vía. El maquinista accionó el silbato y el freno de emergencia al percatarse de las personas en la vía, pero no pudo evitar el impacto. La víctima falleció en el acto; su acompañante resultó ileso. El material rodante y las instalaciones funcionaban correctamente.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito indebido de la víctima por la vía, en zona no autorizada para el público.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

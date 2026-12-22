@@ -1,0 +1,46 @@
+{
+ "id": "ie-md-derailment-limerick-030709",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2009/Derailment Limerick 030709.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2010/003",
+ "titulo": "Descarrilamiento de una máquina sobre vía en la Estación de Limerick Junction en la línea Dublín-Cork",
+ "fecha_suceso": "2009-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Limerick Junction",
+  "provincia": null,
+  "pk": "106 millas y 1716 yardas desde la Estación de Heuston",
+  "linea": "Dublín-Cork",
+  "texto": "Cambios n.º 27A, cruce desde la Vía Principal Descendente hacia los Apartaderos de Limerick Junction"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Lloyd Rail"
+ ],
+ "resumen": "El 3 de julio de 2009, un tren compuesto por dos Máquinas Sobre Vía (regulador de balasto 703 y máquina compactadora 743) circulaba desde una zona de trabajo hacia los apartaderos de Limerick Junction. La rueda izquierda delantera de la unidad 703 no siguió la ruta configurada en los aparatos de cambio n.º 27A, pasó por encima de la aguja izquierda y descarriló. Los cambios n.º 27A estaban en mal estado y habían superado su vida útil, pero permanecían en servicio debido a retrasos en el proyecto de re-señalización. Además, el perfil de las ruedas del OTM no cumplía las tolerancias exigidas y no se había medido tras dos descarrilamientos previos.",
+ "causa_directa": "El descarrilamiento de las ruedas como resultado de que estas tomaran rutas divergentes en la vía debido a la interfaz deficiente creada por el estado degradado del carril de aguja y el perfil de la rueda.",
+ "causas_sistemicas": "La falta de medición de los perfiles de las ruedas como parte del mantenimiento del OTM; la falta de medición de los perfiles de las ruedas tras descarrilamientos previos del OTM; los retrasos en el proyecto de renovación de la señalización de Limerick Junction que mantuvieron en servicio cambios de vía deteriorados con vida útil caducada.",
+ "recomendaciones": [
+  "Iarnród Éireann debería establecer un proceso formalizado para garantizar que los activos con vida útil caducada sean retirados del servicio; cuando esto no sea posible, se deberá realizar una evaluación de riesgos e implementar controles adecuados para gestionar los riesgos identificados.",
+  "Iarnród Éireann debería garantizar que el personal de mantenimiento de OTM esté formado y sea competente para examinar los ejes montados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5009499,
+ "lng": -8.1997738,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Limerick Junction",
+ "estacion": "Limerick Junction"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-130207-190707-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-130207-190707-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0010/2007",
+ "titulo": "Arrollamiento de una persona y ganado en la línea La Encina–Alicante, provincia de Alicante",
+ "fecha_suceso": "2007-02-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Alicante",
+  "pk": "394,075",
+  "linea": "La Encina–Alicante",
+  "texto": "Plena vía, a 1 km aprox. de la estación de Villena, junto a un paso superior que une la A-31 con la CV-809"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "El 13 de febrero de 2007 a las 18:40, el tren de Larga Distancia 1187 Altaria (Alicante–Madrid) atropelló a un varón de 69 años y varias cabezas de ganado que intentaban cruzar las vías en el p.k. 394,075 de la línea La Encina–Alicante, cerca de Villena. El lugar carecía de vallado y presentaba pasos viciosos en las proximidades. El maquinista accionó el freno de emergencia pero no pudo evitar el atropello; circulaba a 129 km/h, por debajo del máximo permitido. La víctima falleció. Se vieron afectados 6 trenes de Larga Distancia con un retraso acumulado de 582 minutos.",
+ "causa_directa": "Imprudencia de la víctima al cruzar la vía por punto no autorizado, invadiendo indebidamente la vía en el momento del paso del tren 1187.",
+ "causas_sistemicas": "Existencia de varios pasos viciosos en la zona sin vallado perimetral, lo que facilita la invasión indebida de la vía por peatones y ganados.",
+ "recomendaciones": [
+  "Dotar de vallado ambos márgenes de la vía en unos 400 m antes y después del paso superior situado en el lugar del accidente (destinatario: ADIF).",
+  "Realizar campañas de sensibilización para concienciar a la población sobre los peligros de cruzar y transitar por las vías férreas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

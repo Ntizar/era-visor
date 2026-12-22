@@ -1,0 +1,42 @@
+{
+ "id": "at-md-at-6004-interim-statement-795-398-zb-1-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2019/AT-6004 - Interim Statement - 795.398_ZB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0.416.859",
+ "titulo": "Descarrilamiento del tren de mercancías Z 54490 en la estación de Kirchberg in Tirol el 18 de junio de 2019",
+ "fecha_suceso": "2019-06-18",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kirchberg in Tirol",
+  "provincia": "Tirol",
+  "pk": null,
+  "linea": "ÖBB 10103 Salzburg Hbf (en Sb)=Wörgl Hbf (en W)",
+  "texto": "En la zona de agujas de la estación de Kirchberg in Tirol"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 18 de junio de 2019, hacia las 14:50, varios vagones del tren de mercancías 54490, procedente de Kitzbühel, descarrilaron en la estación de Kirchberg in Tirol, en la zona de agujas. Durante la descoplación del tren, la interrupción de la tubería principal de aire activó una frenada de emergencia hasta la detención total. No hubo heridos, pero se produjeron daños materiales significativos en infraestructura y material rodante, clasificándose como accidente grave según la UUG 2005.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe intermedio publicado el 9 de junio de 2022 por la Oficina Federal de Investigación de Seguridad de Austria. La investigación sigue en curso; aún no se han emitido recomendaciones de seguridad.",
+ "fecha": "2019-06-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4489297,
+ "lng": 12.3091216,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kirchberg in Tirol",
+ "estacion": "Kirchberg in Tirol"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c7-07r-summary-031107",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C7-07R-Summary-031107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un juego de ruedas de una locomotora durante maniobras en Vainikkala, Finlandia",
+ "fecha_suceso": "2007-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vainikkala",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación de Vainikkala, cambio de vía"
+ },
+ "entidades": [],
+ "resumen": "El 3 de noviembre de 2007 a las 12:59, un juego de ruedas de una locomotora descarriló en un cambio de vía de la estación de clasificación de Vainikkala (Finlandia) durante operaciones de maniobra. El operario pulsó dos veces el botón local del cambio de vía mientras la locomotora estaba sobre él, provocando que la lengüeta se retorciera y el dispositivo de bloqueo Railex se dañara. El primer juego de ruedas descarriló tras el primer cambio de posición; la segunda orden emitida antes de completar la primera hizo que las agujas giraran de vuelta, dirigiendo los juegos restantes por la vía correcta.",
+ "causa_directa": "El operario de maniobras pulsó el botón local del cambio de vía de inversión dos veces mientras la locomotora estaba sobre el cambio de vía, emitiendo la segunda orden antes de que la primera operación estuviera completa.",
+ "causas_sistemicas": "Los botones locales de inversión de cambio de vía no estaban ubicados cerca de los cambios de vía, lo que dificultaba al operario verificar visualmente el estado del cambio.",
+ "recomendaciones": [
+  "La Junta de Investigación de Accidentes de Finlandia recomienda que los botones locales de inversión de cambio de vía se ubiquen cerca de los cambios de vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.8634759,
+ "lng": 28.3049253,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vainikkala",
+ "estacion": "Vainikkala"
+}

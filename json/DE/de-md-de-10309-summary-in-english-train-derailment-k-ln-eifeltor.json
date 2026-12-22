@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-10309-summary-in-english-train-derailment-k-ln-eifeltor",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-10309 Summary in english Train derailment Köln Eifeltor.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías GS 60711 en la estación Köln Eifeltor (Alemania), 05/09/2020",
+ "fecha_suceso": "2020-09-05",
+ "tipo_informe": "extracto",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Köln Eifeltor",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oberhausen West – Andernach",
+  "texto": "Estación Köln Eifeltor, desvío 12, coche 23"
+ },
+ "entidades": [
+  "DB Cargo AG"
+ ],
+ "resumen": "El 05/09/2020 a las 01:25 h aproximadamente, el tren de mercancías GS 60711 descarriló al circular por la estación Köln Eifeltor con el coche 23 en el desvío 12, durante su trayecto desde Oberhausen West hasta Andernach. No hubo heridos ni víctimas mortales, pero se produjeron daños considerables en los coches afectados y en el sistema de vía y señalización, estimados en 1.140.000 euros. El descarrilamiento fue causado por un bogie del coche 23 con rango de movimiento restringido, posiblemente debido a un paso de corriente que fundió los componentes del pivote.",
+ "causa_directa": "Una alteración material de los componentes del pivote del bogie del coche 23, presumiblemente provocada por un paso de corriente con aportación masiva de calor localizada que provocó la fusión de dichos componentes, impidiendo la rotación del bogie.",
+ "causas_sistemicas": "Factores contribuyentes: la trazada de la línea (curvas y contracurvas admisible), los valores de tolerancia en la zona de la rana y contrarriel del desvío 12 dentro del rango negativo admisible, y las fuerzas provocadas por la parada automática de tren en la bobina de 500 Hz que actuaron sobre el bogie obstruido al cruzar el desvío 12.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La EFAI alemana no formuló recomendaciones de seguridad. DB Cargo AG clasificó el suceso como caso aislado sin patrones similares previos.",
+ "fecha": "2020-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9080423,
+ "lng": 6.9314899,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Köln Eifeltor",
+ "estacion": "Köln Eifeltor"
+}

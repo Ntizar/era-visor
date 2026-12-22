@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-chester-26-2014-20112013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/Chester_26_2014_20112013.md",
+ "modelo": "qwen4-max",
+ "expediente": "26/2014",
+ "titulo": "Colisión con el tope de vía del andén 1 en la estación de Chester del tren 1D84 London Euston–Chester",
+ "fecha_suceso": "2013-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Chester",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén 1 (andén en saco) de la estación de Chester, al final del andén, llegada desde la dirección de Crewe; longitud del andén 157 m desde el tope de vía hasta la parte superior de la rampa"
+ },
+ "entidades": [
+  "Virgin Trains",
+  "Network Rail",
+  "Arriva Trains Wales",
+  "Bombardier Transportation",
+  "Knorr-Bremse",
+  "RSSB"
+ ],
+ "resumen": "A las 12:12 horas del 20 de noviembre de 2013, el tren de pasajeros 1D84 de las 10:10 procedente de London Euston con destino a Chester, una unidad diésel de clase 221 'Super Voyager' número 221 105 operada por Virgin Trains con 107 pasajeros y 7 tripulantes, colisionó con el tope de vía al final del andén 1 de la estación de Chester. El impacto destruyó el tope de vía y el primer vehículo comenzó a invadir el andén, derribando una pantalla de cristal y dañando el andén; el frontal del tren resultó dañado y el primer bogie descarriló. Varios pasajeros cayeron pero no informaron de lesiones; un pasajero fue trasladado al hospital como precaución y dado de alta ese mismo día. El accidente se debió al deslizamiento del tren sobre raíles mojados contaminados con residuos de hojas y trazas de aceite lubricante; el tren carecía de arenado automático y el maquinista activó el arenado de emergencia demasiado tarde. El andén 1 permaneció cerrado hasta las 04:15 del 22 de noviembre para la recuperación del tren y la reparación del tope de vía.",
+ "causa_directa": "El tren se deslizó sobre raíles mojados contaminados con residuos de hojas y trazas de aceite lubricante, perdiendo adherencia durante la frenada. El tren no disponía de equipo de arenado automático y el maquinista no activó el arenado de emergencia hasta que estaba demasiado cerca de los topes para detenerse antes del impacto.",
+ "causas_sistemicas": "Los trenes de clase 220 y 221 no estaban equipados con arenado automático (o equivalente), a diferencia de casi todos los demás tipos de tren, y el análisis de la RAIB de los incidentes de baja adherencia del otoño de 2013 en la infraestructura de Network Rail mostró que eran, por intento de detención, los tipos con mayor probabilidad de sufrir incidentes de baja adherencia. Las instrucciones de operación de Virgin Trains para los maquinistas y el estándar GM/RT2461 sobre instalación de equipos de arenado resultaban insuficientes, al limitar el funcionamiento automático a la frenada de servicio completo y de emergencia. Además, los cambios en los patrones de tráfico obligan a reevaluar la adecuación de los topes de vía en andenes terminales, y faltaba aprovechamiento de los datos de los registradores a bordo para localizar condiciones de baja adherencia en la red.",
+ "recomendaciones": [
+  "A los operadores de trenes de clase 220 y 221: equipar sus trenes con un sistema que aplique arena automáticamente cuando se detecte deslizamiento de ruedas durante una frenada intensa (Virgin Trains ha comunicado su intención de instalarlo en su flota de clase 221).",
+  "A Virgin Trains: modificar sus instrucciones de operación para los maquinistas.",
+  "A la RSSB: proponer y promover una enmienda al Estándar de Grupo Ferroviario GM/RT2461 para extender el requisito de funcionamiento automático de los esparcidores ante deslizamiento de ruedas, desde la frenada de servicio completo y de emergencia a frenadas con ajustes inferiores (por ejemplo, el paso 2 en unidades con mandos de freno por pasos)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB identificó dos lecciones aprendidas: analizar los datos de los registradores a bordo para localizar condiciones de baja adherencia en la red, y que los gestores de infraestructura reevalúen la adecuación de los topes de vía en andenes terminales ante cambios en los patrones de tráfico.",
+ "fecha": "2013-11-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.196515,
+ "lng": -2.8787749,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chester",
+ "estacion": "Chester"
+}

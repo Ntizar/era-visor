@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-261108-310309-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-261108-310309-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0065/2008",
+ "titulo": "Arrollamiento de pastor y rebaño de ovejas en plena vía entre Ribaforada y Tudela de Navarra",
+ "fecha_suceso": "2008-11-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Navarra",
+  "pk": "70,200",
+  "linea": "700 Casetas-Intermodal Abando Indalecio Prieto",
+  "texto": "Plena vía, PK 70,200, entre las estaciones de Ribaforada y Tudela de Navarra, término municipal de Fontellas, tramo Cortes Navarra – Tudela Navarra, vía 1"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de noviembre de 2008 a las 15:21, el tren de viajeros de media distancia 18073 de Renfe Operadora arrolla a un pastor que custodiaba un rebaño de ovejas en plena vía, en el PK 70,200 entre Ribaforada y Tudela de Navarra. El pastor, de espaldas al tren, intentaba apartar el rebaño de la vía cuando el tren se aproximaba. También fueron arrolladas unas 100 ovejas. El maquinista hizo uso del silbato y del freno de emergencia sin poder evitar el arrollamiento.",
+ "causa_directa": "Invasión del galibo de la vía por el pastor, que intentaba apartar el rebaño de la vía cuando pasaba el tren 18073, encontrándose de espaldas al sentido de la marcha del tren.",
+ "causas_sistemicas": "La víctima estaba despistada en el momento en que el tren se aproximaba. El tramo no dispone de cerramiento perimetral.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "be-md-i32-lahuple-bijlage-29112007",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/I32 LaHuple bijlage-29112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Circular sobre sistema de protección radio sin cobertura para personal que trabaja en brigada (Bélgica)",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [],
+ "resumen": "Circular CIR 36 emitida por el Departamento de Infraestructura (Bruselas, 3-12-1991) que establece las directrices para la utilización de un sistema de protección radio adicional sin cobertura para brigadas de mantenimiento ferroviario. El sistema se ensayó con éxito en los antiguos grupos de Bruselas, Amberes, Lieja y Mons en 1986. Se describe el funcionamiento, equipamiento de guardas, comunicaciones por radio, anomalías y casos particulares de aplicación.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar prueba previa de buen funcionamiento de los aparatos de radio antes de poner en servicio el sistema",
+  "Garantizar visibilidad recíproca entre guardas vecinos; colocar al guarda a distancia en el lado exterior de la curva si es necesario",
+  "Prohibido colocar guardas a distancia en una obra de arte o en el talud",
+  "Prohibido utilizar este sistema durante la noche",
+  "Realizar control del buen funcionamiento de los aparatos de radio cada tres minutos (cada minuto en caso n.º 3)",
+  "Concertar previamente frecuencia distinta si otras redes de radio están en servicio en la zona"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

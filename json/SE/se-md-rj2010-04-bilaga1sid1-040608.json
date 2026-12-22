@@ -1,0 +1,39 @@
+{
+ "id": "se-md-rj2010-04-bilaga1sid1-040608",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2010_04_Bilaga1sid1-040608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidente por impacto en la rueda de locomotora 1348: aro montado con dimensiones no conformes y número de carga erróneo",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [],
+ "resumen": "Se produjo un incidente relacionado con el impacto en la rueda de una locomotora (número 1348). El análisis revela que las dimensiones del aro de rueda montado no coincidían con las especificaciones y que el aro llevaba un número de carga erróneo. La acería y el proveedor gestionaron incorrectamente el proceso de fabricación desde la producción de acero hasta el torneado final. El control de la rueda durante el mantenimiento periódico preventivo no detectó ningún daño.",
+ "causa_directa": "Las dimensiones del aro de rueda montado no coincidían con las especificaciones y el aro estaba marcado con un número de carga erróneo, lo que provocó un impacto en la rueda de la locomotora 1348.",
+ "causas_sistemicas": "Falta de instrucción clara para el apoyo a la conducción sobre las medidas a tomar ante el informe de impacto en la rueda. Ausencia de documentos directivos para los procedimientos de control de ruedas tras informes de avería. Deficiencias en la gestión del proceso de fabricación desde la producción de acero hasta el torneado final y en la entrega dentro del proveedor/acería. Los controles preventivos y ultrasónicos no detectaron el defecto.",
+ "recomendaciones": [
+  "Establecer instrucciones claras para el apoyo a la conducción sobre las medidas a tomar ante un informe de impacto en la rueda.",
+  "Desarrollar documentos directivos y procedimientos para el control de ruedas tras notificación de avería o impacto.",
+  "Mejorar los procedimientos de documentación y manejo en el proveedor/acería para garantizar la trazabilidad correcta de los aros de rueda."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

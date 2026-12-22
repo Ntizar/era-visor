@@ -1,0 +1,49 @@
+{
+ "id": "cz-10274",
+ "pais": "CZ",
+ "erail_id": "CZ-10274",
+ "md_es": "md-es/CZ/2022/CZ-10274 - 230802_final_report_Zlin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2523/2022/DI",
+ "titulo": "Colisión del tren regional Os 14269 con un automóvil en el paso a nivel P8232 entre Zlín-Malenovice y Zlín střed",
+ "fecha_suceso": "2022-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Zlín-Malenovice",
+  "provincia": null,
+  "pk": "6,557",
+  "linea": "Zlín střed – Otrokovice",
+  "texto": "Paso a nivel P8232, pk 6,557, entre las estaciones ferroviarias Zlín-Malenovice y Zlín střed"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 24 de julio de 2022 a las 17:31 h, el tren regional de pasajeros Os 14269 colisionó con un automóvil en el paso a nivel P8232 situado entre las estaciones Zlín-Malenovice y Zlín střed, con consiguiente descarrilamiento. El resultado fue un fallecido y daños totales de 2 315 301 CZK. La avería del equipo de señalización luminosa del cruce impidió la regulación del paso a nivel mediante señales luminosas, y el conductor del automóvil no detectó ni reaccionó a tiempo a la advertencia de limitada visibilidad del dispositivo de señalización.",
+ "causa_directa": "Avería del equipo de señalización luminosa del cruce, que impidió regular el paso a nivel P8232 mediante señales luminosas como elemento básico de seguridad, combinada con la actuación del conductor del automóvil, quien debido a la avería debía cumplir simultáneamente varias obligaciones para girar a la izquierda de forma segura y no detectó ni reaccionó a tiempo a la advertencia de limitada visibilidad del dispositivo de señalización y seguridad del paso a nivel.",
+ "causas_sistemicas": "Autorización del uso de la obra del paso a nivel P8232 en virtud de una excepción del Ministerio de Transportes y Comunicaciones de la República Checa a la norma ČSN 73 6380, que contiene una condición impracticable (que el equipo de señalización luminosa del cruce estará permanentemente en servicio sin luz amarilla intermitente) y no resuelve desde el punto de vista de la seguridad la transmisión de información sobre la avería al gestor de infraestructura para adoptar medidas de garantía de seguridad. Además, existía un método poco fiable de transmisión de información sobre la avería del equipo de señalización luminosa del cruce al empleado de la organización de servicio, sin prioridades para su eliminación.",
+ "recomendaciones": [
+  "Al Drážní úřad (Organismo Ferroviario): adoptar medidas eficaces para eliminar el riesgo de suceso en el paso a nivel P8232 cuando el equipo de señalización luminosa del cruce no funcione.",
+  "Al Drážní úřad (Organismo Ferroviario): realizar inspección en todos los pasos a nivel protegidos con señalización luminosa sin barreras adyacentes a cruces con dependencias eléctricas interconectadas, centrándose en parámetros de seguridad clave.",
+  "Al Ayuntamiento de la ciudad de Zlín: adoptar medidas internas para garantizar todos los medios técnicos disponibles para informar del estado del equipo de señalización luminosa de los cruces y permitir acceso remoto a la tecnología a la organización de servicio contratada.",
+  "Al Ayuntamiento de la ciudad de Zlín: realizar análisis de riesgos en los cruces adyacentes a pasos a nivel y establecer procedimientos para la eliminación rápida de averías del equipo de señalización luminosa.",
+  "Al Ayuntamiento de la ciudad de Zlín: establecer colaboración con la Jefatura Regional de Policía de Zlín, la Policía Municipal de Zlín y la Compañía de Transportes Zlín-Otrokovice para notificar sin demora las averías detectadas a la organización de servicio."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-07-24",
+ "titulo_erail": "Level crossing accident, 24/07/2022,Open line between Zlín střed and Zlín-Malenovice stations",
+ "ubicacion_erail": "open line between Zlín-Malenovice and Zlín střed stations, the level\ncrossing No. P8232, km 6,557",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2098118,
+ "lng": 17.5993422,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zlín-Malenovice",
+ "estacion": "Zlín-Malenovice"
+}

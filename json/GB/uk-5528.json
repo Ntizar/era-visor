@@ -1,0 +1,49 @@
+{
+ "id": "uk-5528",
+ "pais": "GB",
+ "erail_id": "UK-5528",
+ "md_es": "md-es/UK/2017/UK 07.11.2017 R162018_181009_Peckham_Rye.md",
+ "modelo": "qwen4-max",
+ "expediente": "16/2018",
+ "titulo": "Evacuación de pasajeros junto a vía con tercer raíl electrificado tras avería de tren cerca de Peckham Rye",
+ "fecha_suceso": "2017-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Peckham Rye",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Poco antes de llegar a la estación de Peckham Rye; los pasajeros descendieron por las escaleras verticales de la puerta derecha de la cabina y caminaron unos 30 metros por el lateral de la vía, muy cerca del tercer raíl electrificado"
+ },
+ "entidades": [
+  "Arriva Rail London",
+  "Govia Thameslink Railway",
+  "Network Rail",
+  "Bombardier"
+ ],
+ "resumen": "El 7 de noviembre de 2017 a las 18:46 h, un servicio de London Overground de Dalston Junction a Battersea Park operado por Arriva Rail London se detuvo poco antes de la estación de Peckham Rye por la aplicación de los frenos debida a un componente defectuoso que el maquinista no pudo liberar, con unos 450 pasajeros a bordo. Tras conversaciones por radio con el controlador de servicio, los técnicos de tren y el agente de maniobras, el maquinista comenzó a evacuar pasajeros por la puerta derecha de la cabina, con ayuda de personal de la estación, haciéndolos bajar junto al tercer raíl electrificado y caminar unos 30 metros hasta la estación. Unos 80 pasajeros ya habían descendido cuando un gerente de operaciones de Govia Thameslink Railway detectó la situación y ordenó detener la evacuación. Con nuevas indicaciones de los técnicos, el maquinista aisló varios sistemas de seguridad, liberó los frenos y llevó el tren a Peckham Rye hacia las 19:44 h, donde el resto de pasajeros desembarcó con normalidad. Nadie resultó herido.",
+ "causa_directa": "El maquinista inició el descenso de pasajeros a la vía sin que se hubiera cortado la corriente de tracción, siguiendo instrucciones del personal de la sala de control que había malinterpretado la ubicación real del tren varado.",
+ "causas_sistemicas": "Falta de entendimiento claro entre maquinista y agente de maniobras sobre las acciones necesarias para una evacuación segura; retraso que generó malestar en los pasajeros y contribuyó al estrés y sobrecarga de tareas del maquinista, afectando a su toma de decisiones; experiencia y habilidades insuficientes del maquinista; Network Rail no implementó eficazmente sus procedimientos para gestionar trenes varados; mando estratégico de ARL y personal de señalización de Network Rail inadequadamente preparados; normas y procedimientos de la industria sobre trenes varados con poca atención a la formación práctica; deficiencias en formación e información del personal y en la organización de la sala de control de ARL.",
+ "recomendaciones": [
+  "Arriva Rail London: revisar y mejorar la formación, procedimientos, entorno y equipamiento de la sala de control para que controladores y maquinistas gestionen eficazmente situaciones fuera de lo habitual con trenes varados, considerando simuladores y ejercicios de mesa.",
+  "Network Rail (ruta Sudeste), en consulta con las compañías ferroviarias: revisar la adecuación de las disposiciones locales para aplicar la política nacional de evacuación segura de pasajeros de trenes varados (comprensión común de la situación, control de incidentes, protección previa a la evacuación, apoyo al personal en el terreno y validación de procedimientos).",
+  "Network Rail (ruta Sudeste), en consulta con las compañías ferroviarias: establecer e implementar procesos para ejercitar y poner a prueba regularmente las disposiciones locales de gestión de incidentes con trenes varados, incluida la evacuación segura de pasajeros."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe se titula «Descarrilamiento de pasajeros sobre vía con tensión eléctrica cerca de la estación de Peckham Rye», aunque el cuerpo describe la avería y evacuación de un tren varado. Puntos de aprendizaje: aplicar todas las salvaguardias del manual de reglas antes de evacuar a la vía; que los señaleros usen competencias no técnicas y lideren las conversaciones con maquinistas de trenes varados; informar de inmediato al Control de Operaciones de Ruta de cualquier tren varado.",
+ "fecha": "2017-11-07",
+ "titulo_erail": "Other, 07-11-17, Peckham Rye (United Kingdom)",
+ "ubicacion_erail": "Peckham Rye",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4696905,
+ "lng": -0.0707197,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Peckham Rye",
+ "estacion": "Peckham Rye"
+}

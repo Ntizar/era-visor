@@ -1,0 +1,41 @@
+{
+ "id": "es-5191",
+ "pais": "ES",
+ "erail_id": "ES-5191",
+ "md_es": "md-es/ES/2016/ES 30.09.2016 180525-160930-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0043/2016",
+ "titulo": "Descarrilamiento del tren de viajeros 665 por rotura de carril en el túnel nº15 entre Busdongo y Pajares (Asturias)",
+ "fecha_suceso": "2016-09-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Asturias",
+  "pk": "59+505",
+  "linea": "130 Gijón Sanz Crespo-Venta de Baños",
+  "texto": "Plena vía, túnel nº15 (Canto del Estillero), trayecto entre las estaciones de Busdongo y Pajares"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 30 de septiembre de 2016 a las 21:26 h, el tren de viajeros de larga distancia 665 de Renfe Viajeros, procedente de Barcelona Sants con destino Gijón Sanz Crespo, descarriló en plena vía dentro del túnel nº15 (Canto del Estillero) entre Busdongo y Pajares, pk 59+505, debido a la rotura previa del carril izquierdo. El tren circuló descarrilado 197 metros hasta detenerse apoyándose sobre el hastial del túnel. No se produjeron víctimas mortales ni heridos, pero sí daños materiales en el automotor y en la infraestructura de la vía.",
+ "causa_directa": "Fallo de la infraestructura por rotura previa del carril izquierdo (según sentido de circulación del tren), causada por un defecto de fabricación del carril. Como factor coadyuvante, la corrosión por las condiciones de humedad dentro del túnel y el tráfico pesado generaron fenómenos de fatiga que progresaron hasta la rotura.",
+ "causas_sistemicas": "Las labores de vigilancia (a pie y en cabina) conforme al procedimiento SGSC-PO-24.00.08 no detectaron las anomalías del carril. La auscultación ultrasónica realizada conforme al procedimiento SGSC-PO-24.00.09 resultó ineficaz al no detectar la fisura longitudinal existente. Además, se observaron discrepancias entre los procedimientos operativos y las normas NAV en cuanto a periodicidad y criterios de vigilancia y auscultación.",
+ "recomendaciones": [
+  "43/16-1 (Destinatario: Adif): Adoptar medidas necesarias a nivel procedimental, técnico y de equipos, tanto humanos como materiales, para conocer al realizar las auscultaciones ultrasónicas de carril el estado interno de los mismos y detectar de manera eficaz los defectos que puedan desembocar en una rotura posterior del carril.",
+  "43/16-2 (Destinatario: Adif): Adecuar el contenido de los procedimientos operativos SGSC-PO-24.00.08 y SGSC-PO-24.00.09 y de las normas NAV N.A.V. 7-4-0.1 y N.A.V. 7-4-1.1, de manera que no se produzcan discrepancias entre unos y otras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-09-30",
+ "titulo_erail": "Train derailment, 30-09-16, Pajares (Asturias) (Spain)",
+ "ubicacion_erail": "Pajares (Asturias)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-3951",
+ "pais": "CZ",
+ "erail_id": "CZ-3951",
+ "md_es": "md-es/CZ/2014/CZ 26.07.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2256/2014/DI",
+ "titulo": "Colisión del tren Os 7901 con un automóvil en el paso a nivel P544, pk 80,206, estación Bratkovice",
+ "fecha_suceso": "2014-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bratkovice",
+  "provincia": null,
+  "pk": "80,206",
+  "linea": "Zdice – Protivín",
+  "texto": "Paso a nivel P544, pk 80,206, sentido hacia Jince"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 26 de julio de 2014 a las 7:52, el tren regional Os 7901 colisionó con un automóvil Hyundai I30 en el paso a nivel P544, pk 80,206, en la estación Bratkovice (línea Zdice–Protivín). El conductor del automóvil no respetó la advertencia acústica y luminosa (dos luces rojas intermitentes alternas) y entró en el paso a nivel cuando se aproximaba el tren. La colisión provocó la muerte de una pasajera del automóvil y el conductor falleció 48 días después a consecuencia de sus heridas. El daño total ascendió a 332 860 Kč.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel en el momento en que se aproximaba un tren y se emitía tanto la advertencia acústica como la advertencia luminosa mediante dos luces rojas intermitentes alternas de la señal del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "Sustitución del dispositivo de seguridad del paso a nivel mecánico con barreras por un dispositivo de seguridad sin barreras en el paso a nivel P544, en el marco de la racionalización del enclavamiento de la estación y del dispositivo de seguridad del paso a nivel en la estación Bratkovice. Incumplimiento por parte del conductor del automóvil de las disposiciones de la Ley n.º 361/2000 Sb. antes de entrar en el paso a nivel.",
+ "recomendaciones": [
+  "Al gestor de la vía Správa železniční dopravní cesty, s. o.: garantizar la máxima seguridad en los pasos a nivel existentes protegidos por dispositivos luminosos sin barreras, aumentando su nivel de protección mediante barreras; al diseñar nuevos pasos a nivel, establecer su protección con dicha advertencia mecánica.",
+  "Al Drážní úřad: adoptar medidas encaminadas a garantizar la realización de la recomendación de seguridad también en los demás gestores de vías férreas, regionales y vías de servicio de la República Checa.",
+  "Al Drážní úřad: no autorizar en sus decisiones el cambio de la protección de un paso a nivel mecánico con barreras por una protección con cruces de advertencia o por un dispositivo luminoso sin barreras, sino únicamente por un dispositivo luminoso complementado con barreras."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-07-26",
+ "titulo_erail": "Level crossing accident, 26-07-14, Open line between Jince and Bratkovice stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Jince and Bratkovice stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7384661,
+ "lng": 14.0031041,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bratkovice",
+ "estacion": "Bratkovice"
+}

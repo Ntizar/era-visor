@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-hu-10009-2021-0059-5-zj-en2020",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2021/HU-10009 - 2021-0059-5_zj_EN2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0059-5",
+ "titulo": "Colisión de tren de mercancías con máquina atornilladora de traviesas en el enlace de Kerta, Hungría",
+ "fecha_suceso": "2021-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Boba",
+  "provincia": null,
+  "pk": null,
+  "linea": "enlace de Kerta (conexión entre líneas 20 y 25)",
+  "texto": "Desvío n.º X1 del enlace de Kerta, dentro de la señal de límite de maniobras / señal de entrada YK3"
+ },
+ "entidades": [
+  "MÁV"
+ ],
+ "resumen": "El 25 de enero de 2021, el tren de mercancías n.º 42002-1 colisionó con una máquina atornilladora de traviesas que se encontraba sobresaliendo en el ancho de vía en el desvío n.º X1 del enlace de Kerta. Los operarios de vía no habían solicitado notificación de trains para el tramo enlace de Kerta – enlace de Jánosháza y no contaban con ningún vigía. No se informaron correctamente la ubicación real del trabajo ni al maquinista sobre la presencia de operarios en la vía delta. El incidente no provocó daños personales, pero la máquina y la unidad de tractor resultaron dañadas.",
+ "causa_directa": "La máquina atornilladora de traviesas estaba trabajando dentro del ancho de vía sin vigía asignado; los operarios no fueron notificados de la llegada del tren porque no se había solicitado dicha notificación y no se comunicó el trabajo dentro del límite de deriva al maquinista ni se colocó señal de precaución en la vía delta.",
+ "causas_sistemicas": "El lugar de trabajo fue designado de forma inexacta e inconsistente desde la ordenación del trabajo, transmitiéndose datos incorrectos sobre la ubicación real del área de trabajo, lo cual no se detectó hasta que se produjo el accidente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe es un extracto traducido del húngaro (puntos 1, 5 y 6). La IC no emitió recomendación de seguridad al considerar que el accidente podría haberse evitado observando las normas existentes.",
+ "fecha": "2021-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1829415,
+ "lng": 17.1911812,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Boba",
+ "estacion": "Boba"
+}

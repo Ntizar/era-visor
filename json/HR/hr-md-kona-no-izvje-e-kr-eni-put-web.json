@@ -1,0 +1,47 @@
+{
+ "id": "hr-md-kona-no-izvje-e-kr-eni-put-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2024/konačno izvješće krčeni put web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/5-20",
+ "titulo": "Incidente por protección tardía del paso a nivel ferroviario-carretero «Krčeni put» cerca de Sesvetski Kraljevec, Croacia",
+ "fecha_suceso": "2024-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sesvetski Kraljevec",
+  "provincia": null,
+  "pk": "439+470",
+  "linea": null,
+  "texto": "Paso a nivel «Krčeni put», pk 439+470 y pk 440+295, parada de Sesvetski Kraljevec"
+ },
+ "entidades": [
+  "HŽI (Hrvatske željeznice – Infrastruktura)",
+  "HŽ Transport"
+ ],
+ "resumen": "El 18 de julio de 2024 se produjo un incidente por protección tardía del paso a nivel ferroviario-carretero «Krčeni put». El despachador de trenes/guardia del paso a nivel activó tardíamente la protección, dejando el PN sin asegurar mientras se aproximaba un tren. El conductor del tren n.º 210 reaccionó rápidamente y evitó una colisión con un vehículo de carretera de mercancías que cruzaba el paso a nivel no asegurado. El error humano del trabajador fue influenciado por factores relacionados con la carga de trabajo, la presión temporal derivada de retrasos en el tráfico y la gestión simultánea de dos pasos a nivel con gran número de trenes y vehículos.",
+ "causa_directa": "Error personal del empleado ejecutivo del gestor de la infraestructura (despachador de trenes/guardia del PN), que actuó contra el artículo 237 del Reglamento de Tráfico HZI-2 y las Instrucciones para la gestión del dispositivo SS en la parada de Sesvetski Kraljevec, provocando una protección tardía del paso a nivel.",
+ "causas_sistemicas": "El despachador de trenes/guardia recibió 45 avisos previos de trenes antes del incidente. Cambiaba entre estaciones (Sesvete y Sesvetski Kraljevec) operando diferentes versiones de dispositivos de señalización según distintas instrucciones. La gestión de dos PNs con gran número de trenes y vehículos de carretera genera enorme responsabilidad y presión temporal. Los incidentes anteriores en este PN siempre se debieron a errores humanos del empleado ejecutivo. La solución técnica definitiva (barreras semiautomáticas) está clasificada solo en el 6.º lugar de prioridades del programa nacional.",
+ "recomendaciones": [
+  "AIN/06-SR-03/2025: Al Gestor de la Infraestructura (HŽI): automatizar la activación de los pasos a nivel «Krčeni put» y «Rade Končar» en un plazo de 18 meses para reducir los riesgos derivados de la intervención humana.",
+  "AIN/06-SR-04/2025: Al Gestor de la Infraestructura (HŽI): tras la automatización, valorar la posibilidad de iniciar el procedimiento de resolución de los PNs mencionados mediante desnivelación como solución permanente y segura.",
+  "AIN/06-SR-05/2025: Al Gestor de la Infraestructura (HŽI): prestar mayor atención a las consideraciones adicionales contenidas en sus informes de investigación ID-3 y acelerar el proceso de respuesta a fin de lograr mejora continua y aumentar la seguridad del tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-07-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8106606,
+ "lng": 16.1689581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sesvetski Kraljevec",
+ "estacion": "Sesvetski Kraljevec"
+}

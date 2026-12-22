@@ -1,0 +1,47 @@
+{
+ "id": "dk-md-dk1212-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2016/DK1212~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ2017 66",
+ "titulo": "Agente de estación (aprendiz) fallecido por descarrilamiento en maniobras en Høje Taastrup, Dinamarca",
+ "fecha_suceso": "2016-12-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Høje Taastrup",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 0 de la Estación de Høje Taastrup, desde vía 0 hacia el Terminal Intermodal de Høje Taastrup"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DB Cargo"
+ ],
+ "resumen": "Durante unas maniobras con el tren de mercancías G 9224 desde la vía 0 de la Estación de Høje Taastrup hacia el Terminal Intermodal, se descarriló el primer vagón del tren. El vagón se descarriló hacia la vía 1 y un aprendiz que se encontraba en formación para agente de estación, situado en cabeza del movimiento de maniobras, quedó bajo el vagón y falleció. El siniestro se debió a que el tren inició las maniobras sin la autorización requerida por el jefe de estación y sin que la zona hubiera sido puesta bajo servicio de estación.",
+ "causa_directa": "El tren 9224 inició las maniobras desde la vía 0 hacia el terminal intermodal sin que se hubiera concedido la autorización requerida por el jefe de estación y sin que la zona hubiera sido puesta bajo servicio de estación. El movimiento pasó una señal de «prohibido el paso sin detenerse» y embistió el desviador de desagüe [Sko 01] por el lado equivocado, provocando el descarrilamiento.",
+ "causas_sistemicas": "Falta de directrices claras sobre el ámbito de responsabilidad de los alumnos en formación respecto a si pueden realizar trabajos de seguridad de forma total o parcialmente sin supervisión. Deficiencias en la detección y corrección de prácticas potencialmente críticas para la seguridad a través de los sistemas de gestión de la seguridad. Falta de cumplimiento de las condiciones de la instrucción ATC para la reanudación de la circulación tras una frenada de emergencia ATC.",
+ "recomendaciones": [
+  "A la Dirección de Transporte, Construcción y Vivienda: garantizar que, para todos los alumnos de las formaciones en materia de seguridad ferroviaria, existan directrices sobre el ámbito de responsabilidad de los alumnos, es decir, si los alumnos pueden realizar trabajos de seguridad de forma total o parcialmente sin supervisión y, en caso afirmativo, bajo qué condiciones.",
+  "A la Dirección de Transporte, Construcción y Vivienda junto con Banedanmark: garantizar que las prácticas potencialmente críticas para la seguridad sean detectadas y corregidas a través de los sistemas de gestión de la seguridad.",
+  "A la Dirección de Transporte, Construcción y Vivienda junto con Banedanmark y los operadores pertinentes: garantizar que se cumplan las condiciones de la instrucción ATC para la reanudación de la circulación tras una frenada de emergencia ATC."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-12-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6486296,
+ "lng": 12.2688611,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Høje Taastrup",
+ "estacion": "Høje Taastrup"
+}

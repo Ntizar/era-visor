@@ -1,0 +1,46 @@
+{
+ "id": "no-md-no-6331-2021-07-fl",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2020/NO-6331 - 2021-07 Flå.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021/07",
+ "titulo": "Descarrilación del tren de mercancías 4842 por alabeo por calor en Flå, línea de Bergen (Noruega)",
+ "fecha_suceso": "2020-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Flå",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea de Bergen",
+  "texto": "Flå, en la línea de Bergen; zona conocida por altas temperaturas estivales con poca sombra"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Bane NOR SF",
+  "Baneservice AS"
+ ],
+ "resumen": "El 25 de junio de 2020 un tren de mercancías de Green Cargo AB descarriló al provocar un alabeo por calor en Flå, en la línea de Bergen. Las condiciones eran propicias: había habido temperaturas elevadas durante varios días y trabajos previos de limpieza de balasto habían debilitado la estabilidad lateral de la vía. Los trabajos formaban parte del proyecto «Limpieza de balasto 2018–2020», ejecutado por Baneservice AS con supervisión de Bane NOR SF. La investigación reveló que el reglamento técnico de Bane NOR SF sobre temperatura se interpretó de forma diferente a la prevista y que el régimen de control no fue suficiente para detectar esta desviación.",
+ "causa_directa": "Alabeo por calor en la vía provocado por la combinación de temperaturas elevadas durante varios días (temperatura del riel superior a 50 °C) y la reducción de la estabilidad lateral causada por los trabajos nocturnos de limpieza de balasto. El proyecto interpretó erróneamente el requisito de temperatura como aplicable solo durante la ejecución del trabajo nocturno, sin tener en cuenta la temperatura diurna prevista.",
+ "causas_sistemicas": "El reglamento técnico de Bane NOR SF sobre requisitos de temperatura no está especificado con suficiente claridad y se interpreta de forma diferente entre las partes implicadas. La competencia y los sistemas de monitorización de temperatura de Bane NOR SF no se transfirieron eficazmente al proyecto de limpieza de balasto. El régimen de control de Bane NOR SF sobre proveedores no fue suficiente para detectar que el riesgo de alabeo por calor no estaba debidamente atendido. No existe tradición ni requisito de evaluar la temperatura diurna prevista al aprobar tramos para tráfico tras trabajos en vía. Bane NOR SF no ha aprendido en grado suficiente de descarrilamientos anteriores relacionados con alabeo por calor.",
+ "recomendaciones": [
+  "Recomendación 2021/16T: Se recomienda a la Autoridad Ferroviaria de Noruega que pida a Bane NOR SF que aclare y garantice una correcta comprensión del requisito de temperatura en la normativa técnica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.4321488,
+ "lng": 9.4734287,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Flå",
+ "estacion": "Flå"
+}

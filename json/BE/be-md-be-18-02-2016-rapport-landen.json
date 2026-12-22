@@ -1,0 +1,45 @@
+{
+ "id": "be-md-be-18-02-2016-rapport-landen",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/BE 18.02.2016 rapport_Landen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Deriva de un tren de la SNCB (AM80) entre Landen y Tienen por soltado intempestivo de frenos",
+ "fecha_suceso": "2016-02-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "deriva",
+ "ubicacion": {
+  "estacion": "Landen",
+  "provincia": null,
+  "pk": null,
+  "linea": "36",
+  "texto": "A unos 800 m antes de la estación de Landen, sentido Tienen; el tren derivó unos 12 km hasta la estación de Tienen"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 18 de febrero de 2016, el tren de viajeros E15440 (composto por dos unidades motrices AM80) se detuvo a 400 m de la estación de Landen por una caída de presión en la CFA. El maquinista bajó a inspeccionar el tren, encontró una válvula de purga abierta y la cerró. Al bajar del tren para volver a su cabina, la presión en la CFA alcanzó el valor nominal, los frenos se soltaron y el tren comenzó a moverse por gravedad. El tren derivó unos 12 km hasta la estación de Tienen, donde fue detenido por el maquinista del tren E1518 que logró saltar a bordo. No hubo víctimas ni daños materiales.",
+ "causa_directa": "El aflojamiento de los frenos tras el restablecimiento de la presión nominal en la CFA, que se alcanza después de que el maquinista cierre la válvula de purga. Contribuyeron: el manipulador no estaba en posición de frenado, el freno de estacionamiento no estaba aplicado, la pendiente de la vía y la ausencia de sistema antideriva en las AM80.",
+ "causas_sistemicas": "Incumplimiento del procedimiento HLT por parte del maquinista al no inmovilizar el tren durante la inspección. Movimiento intempestivo de la palanca de la válvula de purga, modificación introducida en taller sin análisis previo de riesgos sobre el sistema de frenado, lo que incrementó el riesgo de apertura accidental de la válvula.",
+ "recomendaciones": [
+  "La SNCB debería evaluar sus procedimientos actuales para asegurarse de que las modificaciones, incluso menores, que afecten a los sistemas de seguridad (sistema de frenado, etc.) sean analizadas desde el punto de vista de los riesgos generados, antes de realizar el cambio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-02-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7479028,
+ "lng": 5.0797221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Landen",
+ "estacion": "Landen"
+}

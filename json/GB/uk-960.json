@@ -1,0 +1,46 @@
+{
+ "id": "uk-960",
+ "pais": "GB",
+ "erail_id": "UK-960",
+ "md_es": "md-es/UK/2010/110711_R102011_Raigmore_20072010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10/2011",
+ "titulo": "Desbocamiento y colisión de un vehículo carretera-ferrocarril cerca de Raigmore, Inverness",
+ "fecha_suceso": "2010-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Inverness",
+  "pk": "116 millas 69 cadenas",
+  "linea": "Inverness–Aberdeen",
+  "texto": "Línea descendente entre Aviemore e Inverness, sobre el puente de la línea Inverness-Aberdeen, cerca del RRAP de Drumrosach (granja Drumrosach), cerca de Raigmore"
+ },
+ "entidades": [
+  "Network Rail",
+  "Hydrex Equipment (UK) Ltd",
+  "Liebherr Group",
+  "Liebherr-Great Britain Ltd",
+  "Interfleet Technology"
+ ],
+ "resumen": "Un operador de máquina estaba colocando una excavadora carretera-ferrocarril (RRV) Liebherr A900C ZW tipo 1033 en la vía cerca del punto de acceso RRAP de Drumrosach, cerca de Inverness. La máquina comenzó a descender por una pendiente de 1 en 60 sin frenado y recorrió 1,41 km hasta colisionar con la parte trasera de un tren de mercancías detenido, a velocidad de 64-80 km/h. El operador fue expulsado de la cabina sufriendo lesiones graves. La excavadora descarriló por todas las ruedas y el eje delantero del vagón trasero del tren también descarriló.",
+ "causa_directa": "La excavadora se colocó en la vía en una condición sin frenado mientras se maniobraba sobre la línea descendente, probablemente debido a una combinación de errores del operador y una avería transitoria de punto único en el sistema de control de la máquina. El operador no pudo entonces frenar, descarrilar ni detener la excavadora cuando se desbocó.",
+ "causas_sistemicas": "Deficiencias en el diseño de la máquina que permitieron una condición sin frenado durante la entrada en vía; insuficiente formación de los operadores y controladores de máquina en la gestión de pendientes y recuperación de eventos de desbordamiento; inadecuados requisitos de seguridad especificados para este tipo de RRV.",
+ "recomendaciones": [
+  "Modificaciones en el diseño de la excavadora para prevenir condiciones sin frenado durante la entrada/salida de vía",
+  "Revisión de los requisitos de seguridad especificados para este tipo de máquina RRV",
+  "Revisión de la formación de las personas que controlan este tipo de máquina en el lugar de trabajo",
+  "Revisión de los procesos de gestión del ciclo de vida de las RRV en Network Rail"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2010-07-20",
+ "titulo_erail": "Trains collision, 20/07/2010, Raigmore, Inverness. (United Kingdom)",
+ "ubicacion_erail": "Raigmore, Inverness.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

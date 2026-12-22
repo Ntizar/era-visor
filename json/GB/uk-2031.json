@@ -1,0 +1,48 @@
+{
+ "id": "uk-2031",
+ "pais": "GB",
+ "erail_id": "UK-2031",
+ "md_es": "md-es/UK/2013/130925_R182013_South_Gosforth_08012013.md",
+ "modelo": "qwen4-max",
+ "expediente": "18/2013",
+ "titulo": "Incendio en un tren del Tyne and Wear Metro tras salir de la estación de South Gosforth",
+ "fecha_suceso": "2013-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "South Gosforth",
+  "provincia": "Tyne and Wear",
+  "pk": null,
+  "linea": "Línea Amarilla del Tyne and Wear Metro (South Gosforth–Longbenton)",
+  "texto": "Sección de vía aérea entre las estaciones de South Gosforth y Longbenton, sentido de salida por la línea hacia la Costa, poco después de Gosforth South Junction"
+ },
+ "entidades": [
+  "Nexus (Tyne and Wear Passenger Transport Executive)",
+  "DB Regio Tyne & Wear Ltd (DBTW)",
+  "Network Rail"
+ ],
+ "resumen": "Poco después de las 14:00 horas del 8 de enero de 2013, un tren de dos coches del Tyne and Wear Metro que cubría el trayecto South Shields–St James sufrió una avería eléctrica segundos después de salir de la estación de South Gosforth. El arqueo eléctrico severo en el equipamiento bajo el piso provocó un incendio bajo el coche trasero (4052) mientras el tren se detenía, y una gran cantidad de humo entró en la zona de pasajeros; poco después el hilo de contacto aéreo se cortó y cayó sobre el techo del coche trasero. Los 45 pasajeros del coche trasero accionaron las manijas de liberación de emergencia de las puertas y se autoevacuaron al lateral de la vía con ayuda del conductor, siendo escoltados a un lugar seguro por personal del Metro. Nadie resultó herido, pero se dañaron el equipamiento eléctrico y el cableado del coche trasero. El arco persistió unos 45 segundos porque la protección del suministro eléctrico no actuó antes; en un túnel las consecuencias podrían haber sido graves.",
+ "causa_directa": "Arqueo eléctrico tras una avería en el interior de la caja del interruptor de línea (área LB1) del coche 4052. El incendio se mantuvo porque el sistema de protección del suministro de energía eléctrica no actuó hasta unos 45 segundos después del inicio de la avería.",
+ "causas_sistemicas": "Ausencia de protección frente a corrientes de avería desarrolladas entre el pantógrafo y el módulo de monitorización de sobrecarga; corriente de avería insuficiente para activar la protección primaria de sobrecarga de la subestación de Benton Square o el relé de línea de punto medio; fallo del equipo de interdesconexión (inter-tripping) entre las subestaciones de South Gosforth y Benton Square. Nexus y DBTW no comprendían plenamente ni habían evaluado el riesgo de las averías de los interruptores de línea derivado del diseño de los esquemas de protección eléctrica, y Nexus tenía disposiciones inadecuadas de inspección y mantenimiento del sistema de interdesconexión.",
+ "recomendaciones": [
+  "Nexus, con el apoyo de DBTW: realizar una evaluación detallada del riesgo de averías en la unidad de interruptor de línea (mecanismos de fallo y frecuencia, efectos según la configuración y fiabilidad de las protecciones eléctricas existentes, y consecuencias potenciales de incendio en entornos de alto riesgo como túneles) e implantar acciones para reducir el riesgo.",
+  "DBTW, con el apoyo de Nexus: establecer el nivel máximo de fuerza necesario para que una amplia gama de pasajeros pueda accionar fácilmente las manijas de liberación de puertas de emergencia de la flota del Metro e implantar los procesos de inspección y mantenimiento necesarios, equilibrando facilidad de uso y riesgo de aperturas no deseadas.",
+  "Nexus: revisar los sistemas de comunicación por radio de la red Metro, fijar un nivel apropiado de fiabilidad/disponibilidad e implantar mejoras adecuadas en un plazo definido."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Nexus ya había instalado un nuevo sistema de interdesconexión entre subestaciones, con disposiciones de mantenimiento e inspección/pruebas semestrales, lo que evitó una recomendación adicional. Se registraron incidentes similares previos (entre ellos el de Monkseaton del 8 de diciembre de 2011). Las recomendaciones se dirigen también a la Office of Rail Regulation.",
+ "fecha": "2013-01-08",
+ "titulo_erail": "Fire in RS, 08/01/2013, South Gosforth (United Kingdom)",
+ "ubicacion_erail": "South Gosforth",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.0055346,
+ "lng": -1.6083939,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "South Gosforth",
+ "estacion": "South Gosforth"
+}

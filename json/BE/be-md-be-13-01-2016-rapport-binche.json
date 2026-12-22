@@ -1,0 +1,46 @@
+{
+ "id": "be-md-be-13-01-2016-rapport-binche",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/BE 13.01.2016 rapport_Binche.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de la SNCB en la estación de Binche el 13 de enero de 2016",
+ "fecha_suceso": "2016-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Binche",
+  "provincia": null,
+  "pk": null,
+  "linea": "108",
+  "texto": "Estación de Binche, vía II (802), a la altura del punto de cruce 03U"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 13 de enero de 2016 sobre las 20:53, el tren de viajeros ME3421 de la SNCB, circulando vacío desde La Louvière-Sud hacia Binche, impactó contra la parte trasera del tren E3440 durante la entrada en la estación de Binche. La colisión no causó víctimas mortales y los daños al material rodante fueron reducidos. El maquinista del ME3421 resultó contusionado. La causa fue la ubicación incorrecta de una junta aislada de un circuito de vía, que permitió trazar la ruta del segundo tren mientras el primero aún ocupaba el perfil de la vía adyacente.",
+ "causa_directa": "La colisión fue posible debido a la ubicación de una junta aislada de un circuito de vía que no se ajustaba a los requisitos de seguridad: el tren E3440 había liberado una parte de su ruta al superar dicha junta, pero aún ocupaba el perfil de la vía II adyacente. Al liberarse el CV, se autorizó el movimiento del tren ME3421 hacia la vía II, entrando en colisión con la parte trasera del E3440.",
+ "causas_sistemicas": "En 2011, las instalaciones de Binche pasaron a tecnología EBP/PLP con introducción del tránsito flexible. El paramétrado se realizó según un plano 1002 erróneo que no detectó la diferencia con la situación real del terreno respecto a la ubicación de la junta aislada. No existía ningún procedimiento de verificación formalizado para este cambio tecnológico ni para la ubicación de los puntos de liberación de rutas. La configuración se realizó basándose en la experiencia de la época sin procedimientos escritos formalizados, lo que impidió tener en cuenta los riesgos asociados al uso de la nueva tecnología.",
+ "recomendaciones": [
+  "Recomendación n.º 1: La OE recomienda al gestor de infraestructura (Infrabel) que velar por que sus procedimientos internos reflejen la experiencia adquirida y la formalización de los resultados de los análisis de riesgos en los documentos, de modo que permitan a cualquier persona validar cada etapa de los estudios, trabajos y pruebas realizados en el marco de modificaciones de las instalaciones de señalización.",
+  "Recomendación n.º 2: La OE recomienda al SSICF que garantice el seguimiento de la implantación del plan de acción global de mejoras puesto en marcha por Infrabel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4088012,
+ "lng": 4.1731355,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Binche",
+ "estacion": "Binche"
+}

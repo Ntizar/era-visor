@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-16-08-15-2015-0845-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/16-08-15 - 2015-0845-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0845-5",
+ "titulo": "Colisión de trenes entre las estaciones de Acsa-Erdőkürt y Nógrádkövesd, línea 78, Hungría",
+ "fecha_suceso": "2015-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Acsa-Erdőkürt",
+  "provincia": null,
+  "pk": "260",
+  "linea": "Línea ferroviaria n.º 78",
+  "texto": "Entre las estaciones de Acsa-Erdőkürt y Nógrádkövesd, PK 260, vía única"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 16 de agosto de 2015, el tren n.º 33512 partió de la estación de Acsa-Erdőkürt en dirección a Nógrádkövesd en contra de la autorización recibida en la orden escrita, y colisionó en el PK 260 con el tren n.º 33517 que llegaba en sentido contrario por la misma vía única. Los maquinistas se detectaron mutuamente a unos 200 m antes de la colisión e iniciaron frenado de emergencia, pero las velocidades en el momento del impacto eran de 23 km/h y 28 km/h. Dos automotores y un coche de acompañamiento descarrilaron resultando 27 heridos, cinco de ellos graves. El Vb atribuyó el suceso a factores humanos del personal del tren n.º 33512 y del agente de tráfico de Galgamácsa.",
+ "causa_directa": "El responsable del servicio de tráfico de Galgamácsa no leyó en voz alta el contenido de la orden escrita ni la entregó simultáneamente al maquinista y al revisor jefe; ambos firmaron sin conocer su contenido y partieron de Acsa-Erdőkürt habiendo un tren en sentido contrario en la vía única. Además, el revisor jefe no comunicó la hora prevista de salida al gestor de tráfico de Nógrádkövesd.",
+ "causas_sistemicas": "Ausencia de sistema de telecomunicaciones apto para comunicaciones de emergencia directas en la línea. Inexistencia de dispositivo de seguridad de exclusión de marcha en sentido contrario. Práctica incorrecta derivada del exceso de órdenes escritas que lleva a la tripulación a no prestar atención a su contenido. Verificaciones de gestión centradas en el personal y no en el proceso. Línea de comunicación sin grabación de voz. Cobertura móvil insuficiente en la zona. Similitud con accidente de 2005 en la misma línea sin mejora de infraestructura en casi diez años.",
+ "recomendaciones": [
+  "RS2015-0845-5-1: La KBSZ propone a la Sección Principal de Autoridad Ferroviaria del NFM que examine, en el sistema de gestión de la seguridad de MÁV Zrt., las normas relativas a los elementos formales y de contenido de la comunicación verbal entre el regulador de tráfico y la tripulación del tren, y que adopte las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-08-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8009698,
+ "lng": 19.386116,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Acsa-Erdőkürt",
+ "estacion": "Acsa-Erdőkürt"
+}

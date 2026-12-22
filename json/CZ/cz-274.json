@@ -1,0 +1,38 @@
+{
+ "id": "cz-274",
+ "pais": "CZ",
+ "erail_id": "CZ-274",
+ "md_es": "md-es/CZ/2006/Investigation_report-02122006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-166/2006 – UI 1",
+ "titulo": "Caída de rueda del eje con descarrilamiento del segundo vagón del tranvía línea 012/202 entre paradas J. Kotase y Hotelový dům Hlubina, Ostrava",
+ "fecha_suceso": "2006-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrava-Dubina",
+  "pk": null,
+  "linea": "Línea 12 (terminal Dubina – terminal Hlučínská)",
+  "texto": "Cuerpo independiente de la vía del tranvía de DP Ostrava, entre las paradas J. Kotase y Hotelový dům Hlubina, tras una intersección circular compleja, en el punto de transición de carriles con canalón a carriles de perfil S 49"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava a. s.",
+  "Inspección Ferroviaria (DI)"
+ ],
+ "resumen": "El 2 de diciembre de 2006 a las 18:47 h, durante la circulación del tranvía de la línea 12, servicio 202, de Dopravní podnik Ostrava a. s., se produjo la caída de la rueda izquierda del primer eje del bogie delantero del segundo vagón (MTV tipo T3 nº 785), provocando el descarrilamiento de dicho vagón entre las paradas J. Kotase y Hotelový dům Hlubina en Ostrava. No hubo heridos y el daño total ascendió a 26 680 CZK. La causa fue la rotura de las inserciones de goma del disco guía y las inserciones elásticas, que provocaron el aflojamiento y caída de la tuerca y la rueda completa.",
+ "causa_directa": "Caída de los conectores de fijación soldados de la tuerca del disco izquierdo del primer eje y su desenroscado espontáneo, provocando la caída de la rueda izquierda del primer eje del bogie delantero. Durante el desmontaje se detectó que las inserciones de goma tanto del disco guía como de las inserciones elásticas estaban desgarradas, lo que causó el aflojamiento total de la rueda.",
+ "causas_sistemicas": "El operador del transporte ferroviario no realizó tras el accidente previo del 25 de septiembre de 2006 (colisión con camión que provocó descarrilamiento) la inspección técnica fuera del intervalo temporal o kilométrico exigida por el § 64 apartado 3 del Decreto nº 173/1995 Coll., ni ensured la medición preventiva de los pares de ruedas para verificar si se habían superado los valores límite. El probable daño en las ruedas del primer bogie sufrido en aquel accidente previo no fue detectado ni reparado.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-12-02",
+ "titulo_erail": "Train derailment, 02/12/2006, Tramway line along Horni street, between J. Kotase and Hotelovy dum Hlubina stops (Czech Republic)",
+ "ubicacion_erail": "Tramway line along Horni street, between J. Kotase and Hotelovy dum Hlubina stops",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

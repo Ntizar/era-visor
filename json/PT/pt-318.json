@@ -1,0 +1,46 @@
+{
+ "id": "pt-318",
+ "pais": "PT",
+ "erail_id": "PT-318",
+ "md_es": "md-es/PT/2007/PT-318 - F_RF_202203_Colhida_LNorte_20070613.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070613",
+ "titulo": "Atropello mortal de un trabajador por el tren de mercancías n.º 77631 en el PK 218,192 de la Línea del Norte (Portugal)",
+ "fecha_suceso": "2007-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Coimbra-B",
+  "provincia": null,
+  "pk": "218,192",
+  "linea": "Linha do Norte",
+  "texto": "Entre Coimbra-B y Souselas, vía ascendente (VA) cerrada a circulación por trabajos de mantenimiento; el atropello se produjo en la vía descendente (VD), tramo no señalizado y sin CONVEL"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP Carga"
+ ],
+ "resumen": "El 13 de junio de 2007, el tren de mercancías n.º 77631 (locomotoras 1437 y 1408, nueve vagones cargados, 748,1 t) circulaba en contravía entre Coimbra-B y Souselas cuando atropelló mortalmente a un trabajador del gestor de infraestructura (REFER) perteneciente al Centro de Mantenimiento de Coímbra, que realizaba trabajos de mantenimiento de vía en la vía ascendente (VA) cerrada a la circulación. El trabajador, con categoría de encargado de vía y desempeñando la función de Dueño de la Obra, fue hallado entre los carris de la vía descendente (VD). La velocidad instantánea del tren en el momento del impacto era de 27 km/h. No se encontraron testigos ni la tripulación percibió anomalía alguna durante la marcha.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Para la realización de trabajos de ataque mecánico pesado, deben introducirse en las vías adyacentes a la vía en la que se desarrollan los trabajos limitaciones de velocidad máxima de circulación de 30 km/h (Comisión de Investigación del GI)",
+  "En trabajos de esta naturaleza debe implementarse un sistema automático para la notificación y aviso respecto a circulaciones que se aproximan, mediante transmisión por radio, con aviso colectivo luminoso y sonoro instalado en cada máquina en servicio y aviso individual del tipo chaleco vibratorio y/o señal sonora (Comisión de Investigación del GI)"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el expediente con la publicación de este informe factual sin análisis ni conclusiones sobre causas, dado el tiempo transcurrido desde el suceso (2007), las lagunas en la investigación original del extinto INTF, los cambios normativos producidos entretanto y la ausencia de lecciones de seguridad extraíbles. El proceso fue abierto inicialmente por el INTF y transitó al ex-GISAF en 2008, y finalmente al GPIAAF.",
+ "fecha": "2007-06-13",
+ "titulo_erail": "Accident to persons caused by RS in motion, 13/06/2007, Between\nCoimbra-B and Souselas  (Portugal)",
+ "ubicacion_erail": "between\nCoimbra-B and Souselas ",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.2247283,
+ "lng": -8.4404774,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Coimbra-B",
+ "estacion": "Coimbra-B"
+}

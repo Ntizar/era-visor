@@ -1,0 +1,45 @@
+{
+ "id": "cz-10028",
+ "pais": "CZ",
+ "erail_id": "CZ-10028",
+ "md_es": "md-es/CZ/2021/CZ-10028 - ZZ_Slatinany_-_Chrast_u_Chrudimi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-631/2021/DI",
+ "titulo": "Colisión del tren Sp 1455 con un automóvil en el paso a nivel P5332 entre Slatiňany y Chrast u Chrudimi",
+ "fecha_suceso": "2021-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "71,113",
+  "linea": "Havlíčkův Brod – Pardubice-Rosice nad Labem",
+  "texto": "Vía abierta entre las estaciones de Slatiňany y Chrast u Chrudimi, paso a nivel n.º P5332, km 71,113"
+ },
+ "entidades": [
+  "Správa železnic",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de marzo de 2021 a las 14:20 h, el tren de pasajeros de paso n.º 1455 colisionó con un automóvil en el paso a nivel n.º P5332, situado en la vía ferroviaria de ámbito nacional Havlíčkův Brod – Pardubice-Rosice nad Labem, entre las estaciones de Slatiňany y Chrast u Chrudimi. El suceso dejó 2 fallecidos y daños totales valorados en 1 752 473 CZK. La causa inmediata fue la entrada no autorizada del conductor del automóvil en el paso a nivel sin respetar la señalización luminosa y acústica. No se detectó ningún factor contribuyente ni causa sistémica.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel P5332 en el momento en que se aproximaba el tren Sp 1455, causada por la actuación del conductor del automóvil, que no respetó la alerta luminosa y acústica del dispositivo de seguridad del paso a nivel y no se comprobó si podía cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Oficina Ferroviaria (Autoridad Nacional de Seguridad): adoptar una medida que garantice la dotación del paso a nivel P5332, actualmente protegido con equipo de señalización luminoso, de barreras que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa en estado de alerta, incluso debido a la parada ferroviaria adyacente al paso a nivel, donde solo se detienen trenes de pasajeros."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-04",
+ "titulo_erail": "Collision of the regional passenger train No. 1455 with a car at the level crossing No. P5332 between Chrast u Chrudimi and Slatiňany stations",
+ "ubicacion_erail": "Open line between Slatiňany and Chrast u Chrudimi stations, the level\ncrossing No. P5332, km 71,113.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9189244,
+ "lng": 15.8251485,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Slatiňany",
+ "estacion": "Slatiňany"
+}

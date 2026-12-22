@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-6109-kona-no-izvje-e-pre-ec-19-10-2019",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2019/HR-6109-Konačno izvješće Prečec 19 10 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21-17",
+ "titulo": "Incidente de rotura de rueda monobloque en locomotora 1141-017 en Prečec, Croacia",
+ "fecha_suceso": "2019-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Prečec",
+  "provincia": null,
+  "pk": "074+755",
+  "linea": "M103 (Dugo Selo–Novska)",
+  "texto": "Aproximación a la señal de entrada de la estación de Prečec, vía M103, sentido Tovarnik"
+ },
+ "entidades": [
+  "HŽ Cargo",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 19 de octubre de 2019, el tren de mercancías 42811, compuesto por la locomotora 1141-017 y 25 vagones con destino a Tovarnik, circulaba por la vía M103 cuando al aproximarse a la estación de Prečec el maquinista percibió unos golpes bajo el chasis giratorio. Tras detener el tren e inspeccionar la locomotora, se detectó una fisura en la rueda monobloque derecha del primer eje del bogie A. El fabricante MG Valdunes determinó que la fractura fue causada por deformación térmica asociada a un defecto en el borde de la rueda, posiblemente relacionado con la posición de las pastillas de freno.",
+ "causa_directa": "Cambios térmicos en el material de la banda de la rueda que iniciaron la aparición de grietas en la superficie de rodadura, causados por el frenado de la locomotora.",
+ "causas_sistemicas": "Las locomotoras de la serie 1141, subserie 000, carecen de freno electrodinámico y su sistema de frenado convierte la energía cinética en energía térmica en el borde de la rueda. Además, estas locomotoras no son completamente adecuadas para la circulación por el área de Rijeka debido a sus características técnicas de frenado.",
+ "recomendaciones": [
+  "AIN/06-SR-2/2021: Al transportista ferroviario se le recomienda considerar, en la próxima gran reparación de las locomotoras de la serie 1141, subserie 000, la posibilidad de equiparlas con un freno electrodinámico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7597331,
+ "lng": 16.3505927,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Prečec stajalište",
+ "estacion": "Prečec stajalište"
+}

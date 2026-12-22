@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-210406-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-210406-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0018/2006",
+ "titulo": "Arrollamiento de un peatón en el apeadero de Grijota (Palencia), línea Venta de Baños–Gijón Cercanías",
+ "fecha_suceso": "2006-04-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "apeadero de Grijota",
+  "provincia": "Palencia",
+  "pk": "5,800",
+  "linea": "Línea 130 Venta de Baños–Gijón Cercanías",
+  "texto": "Vía par del apeadero de Grijota, PK 5,800, a unos 10 metros de un paso entre andenes para uso de viajeros. Trayecto Palencia-Becerril."
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE"
+ ],
+ "resumen": "El 21 de abril de 2006, el tren de Larga Distancia nº78 de RENFE (locomotora 269.603-7, origen Gijón Cercanías, destino Alicante) arrolló mortalmente a un varón de 67 años que cruzaba las vías entre los andenes del apeadero de Grijota, en el PK 5,800 de la Línea 130 Venta de Baños–Gijón Cercanías. La víctima intentó cruzar desde el andén secundario al principal y, al percatarse del tren, trató de subir al andén sin salir del gálibo. El maquinista circulaba a 155 km/h (velocidad máxima autorizada 160 km/h), hizo uso del silbato y detuvo el tren tras comprobar la posible arrollamiento. No hubo daños materiales.",
+ "causa_directa": "La víctima cruzó las vías por lugar no habilitado para el tránsito de personas, invadiendo el gálibo del tren en el momento de su llegada, desoyendo el aviso acústico del silbato del maquinista, lo que hizo inevitable el arrollamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Que la Dirección General de Ferrocarriles y el Administrador de Infraestructuras estudien la conveniencia de realizar un estudio pormenorizado en estaciones sin paso inferior de cruce de vías, elaborando un plan de actuaciones jerarquizado que pueda incluir: mejora de señalización pasiva, dotación de señales luminosas peatonales con accionamiento similar al de pasos a nivel, o sustitución por pasos superiores o inferiores."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-04-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-353",
+ "pais": "CZ",
+ "erail_id": "CZ-353",
+ "md_es": "md-es/CZ/2007/Investigation_report-20092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2-1523/2007/DI",
+ "titulo": "Colisión del tren de mercancías Nex 51422 con un obstáculo (punto de vía caído) entre Krasíkov y Rudoltice v Čechách",
+ "fecha_suceso": "2007-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Krasíkov",
+  "provincia": null,
+  "pk": "16,705",
+  "linea": "tramo entre las estaciones de Krasíkov y Rudoltice v Čechách",
+  "texto": "Vía principal n.º 2, pk 16,705, entre las estaciones de Krasíkov y Rudoltice v Čechách"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s.",
+  "DT Výhybkárna a strojírna, a. s."
+ ],
+ "resumen": "El 20 de septiembre de 2007 a las 4:43 h, el tren de mercancías Nex 51422 colisionó con un obstáculo en la vía n.º 2 entre las estaciones de Krasíkov y Rudoltice v Čechách, en el pk 16,705. El obstáculo era una parte central de un punto de vía que se había soltado del tercer vagón del tren Pn 61310, que circulaba por la vía adyacente en sentido contrario. La locomotiva del tren Nex 51422 descarriló por su primera pareja de ruedas tras arrastrar el obstáculo hasta el pk 16,300. No hubo fallecidos ni heridos; el coste total fue de 592 746 CZK.",
+ "causa_directa": "La caída de la carga (parte de un punto de vía) desde el tercer vagón del tren Pn 61310 sobre la vía n.º 2, provocada por la ausencia de 5 de los 14 cinturones de sujeción prescritos. Los 9 cinturones restantes se aflojaron progresivamente por las vibraciones y el desplazamiento de la carga, que terminó deslizándose hacia la vía adyacente.",
+ "causas_sistemicas": "El transportista no había establecido procedimientos tecnológicos específicos para asegurar el transporte repetido de agujas sobre durmientes de madera con medios de sujeción irrevocables, utilizando indebidamente las condiciones previstas para vías de circulación sobre durmientes de hormigón y de madera.",
+ "recomendaciones": [
+  "Dirigida a České dráhy, a. s. y ČD Cargo, a. s.: Emitir un procedimiento tecnológico vinculante – directiva de carga para el transporte de agujas sobre durmientes de madera utilizando medios de sujeción irrevocables.",
+  "Dirigida a České dráhy, a. s. y ČD Cargo, a. s.: Revaluar el método actual de aseguramiento del transporte de envíos especiales procedentes de DT Výhybkárna a strojírna, a. s., Prostějov, de modo que, hasta la emisión de la directiva vinculante, el transporte sea seguro en todas las circunstancias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-09-20",
+ "titulo_erail": "Trains collision with an obstacle, 20/09/2007, track No. 2, km 16.705 (Czech Republic)",
+ "ubicacion_erail": "track No. 2, km 16.705",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8494768,
+ "lng": 16.6934148,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krasíkov",
+ "estacion": "Krasíkov"
+}

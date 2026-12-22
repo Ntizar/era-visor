@@ -1,0 +1,44 @@
+{
+ "id": "uk-572",
+ "pais": "GB",
+ "erail_id": "UK-572",
+ "md_es": "md-es/UK/2008/Morden_Hall_13092008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2009",
+ "titulo": "Accidente mortal de ciclista atropellado por tranvía en paso a nivel peatonal de Morden Hall Park, Londres",
+ "fecha_suceso": "2008-09-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Wimbledon–West Croydon (London Tramlink)",
+  "texto": "Paso a nivel peatonal de Morden Hall Park (Deer Park Road), entre las paradas de tranvía de Morden Road y Phipps Bridge, a 405 m de Morden Road y 549 m de Phipps Bridge"
+ },
+ "entidades": [
+  "Transport for London (TfL)",
+  "Tramtrack Croydon Limited (TCL) / London Tramlink",
+  "Tram Operations Ltd (TOL)",
+  "Bombardier Transportation Ltd",
+  "Office of Rail Regulation (ORR)",
+  "National Trust"
+ ],
+ "resumen": "Un tranvía del sistema London Tramlink que viajaba de Wimbledon a New Addington colisionó con un ciclista en el paso a nivel peatonal de Morden Hall Park, entre las paradas de Morden Road y Phipps Bridge. El tranvía circulaba a unos 62 km/h cuando el ciclista cruzó de derecha a izquierda por delante del vehículo sin mirar. El ciclista, de 21 años, fue arrojado al suelo y falleció posteriormente como consecuencia de las lesiones sufridas.",
+ "causa_directa": "El ciclista cruzó la chicane y entró en el paso a nivel sin mirar el tranvía que se aproximaba.",
+ "causas_sistemicas": "La disposición del camino y el diseño de la chicane permitían a los usuarios acercarse a la vía de espaldas a los tranvías en dirección este. La planificación de los cambios en la disposición del camino no tuvo en cuenta el peligro para ciclistas. Los riesgos creados por la forma en que se utilizaban los pasos a nivel peatonales del sistema no habían sido evaluados por el gestor de infraestructura desde la apertura del tranvía. Como factor de base, la conversión de la línea ferroviaria en tranvía sustituyó pasarelas peatonales por pasos a nivel, creando un conflicto entre usuarios del camino y tranvías sin una evaluación de riesgos documentada.",
+ "recomendaciones": [
+  "Tramtrack Croydon Ltd (que opera como London Tramlink) debería, tras su evaluación de los riesgos en los pasos a nivel de senderos de su sistema, y cuando sea apropiado y viable hacerlo, modificar los pasos a nivel de modo que se influya en los usuarios para que miren a ambos lados antes de cruzar, y se fomente que los ciclistas reduzcan la velocidad lo suficiente (por medios tales como la instalación de barreras, señales y/o marcas viales), a fin de darles tiempo para percatarse de la aproximación de tranvías."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-09-13",
+ "titulo_erail": "Level crossing accident, 13/09/2008, Morden Hall footpath crossing, on the Croydon tramlink system. (United Kingdom)",
+ "ubicacion_erail": "Morden Hall footpath crossing, on the Croydon tramlink system.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

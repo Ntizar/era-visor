@@ -1,0 +1,47 @@
+{
+ "id": "at-682",
+ "pais": "AT",
+ "erail_id": "AT-682",
+ "md_es": "md-es/AT/2008/2008-10-31_Entgleisung_Z_45818_Gummern.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.117-II/BAV/UUB/SCH/2008",
+ "titulo": "Descarrilamiento del tren 45818 entre el ramal Gummern 2 y la estación de Gummern, línea 22201 (Austria)",
+ "fecha_suceso": "2008-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gummern",
+  "provincia": null,
+  "pk": null,
+  "linea": "22201",
+  "texto": "Entre el ramal Gummern 2 y la estación de Gummern"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 31 de octubre de 2008, el tren 45818 descarriló entre el ramal Gummern 2 y la estación de Gummern en la línea 22201. El descarrilamiento fue provocado por la rotura del muelle portante en el eje central del vagón portaautomóviles Laes559 n.º 2580 4293 763-5 (octavo coche). Las velocidades admisibles fueron respetadas y el personal de conducción actuó conforme a la normativa.",
+ "causa_directa": "La rotura del muelle portante en el eje central del vehículo 2580 4293 763-5 (octavo coche) provocó el descarrilamiento. La rotura fue causada por una sobrecarga adicional, probablemente de tipo impacto, no prevista en el cálculo del muelle, debida al contacto del vástago de la compuerta de paso con la parte superior del haz de muelles.",
+ "causas_sistemicas": "El asentamiento del vástago sobre el haz de muelles contradice las disposiciones del AVV Anexo 10 punto 2.5 y del AVV Anexo 9 Apéndice 1 punto 2.1.5, que exigen un juego mínimo de 15 mm. No existe excepción en el AVV para esta medida mínima. La difícil accesibilidad y visibilidad de la construcción del bogie central dificulta su inspección.",
+ "recomendaciones": [
+  "1/2010 – Dirigida a EVU: En vehículos tipo Laes559 cat. 4293 código país «80», durante la inspección técnica en servicio debe revisarse especialmente la rotura de la ballesta principal o marcas de contacto intensas en el haz de muelles del bogie central. Los vehículos con marcas de contacto intensas deben retirarse de servicio según AVV Anexo 9.",
+  "2/2010 – Dirigida a Propietario del vehículo / Cargador / Titular del vehículo: Garantizar que ningún turismo sea cargado directamente sobre la pasarela de paso superior, que los turismos se posicionen con suficiente distancia respecto a la misma, y que se respeten las cargas máximas permitidas por eje.",
+  "3/2010 – Dirigida a Propietario del vehículo: Garantizar que no se circule por vías con radio < 150 m en vehículos tipo Laes559 cat. 4293 código país «80».",
+  "4/2010 – Dirigida a Propietario del vehículo: Inspección anual en taller de los vehículos tipo Laes559 cat. 4293 código país «80», haciendo hincapié en rotura de ballesta principal, desgastes y fisuras en el haz de muelles del bogie del eje central, y daños en la estructura de la pasarela de paso superior/amortiguador/conexión de pernos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-10-31",
+ "titulo_erail": "Train derailment, 31/10/2008, Station Gummern, ÖBB Line 22201 (Austria)",
+ "ubicacion_erail": "Station Gummern, ÖBB Line 22201",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.655839,
+ "lng": 13.767279,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gummern",
+ "estacion": "Gummern"
+}

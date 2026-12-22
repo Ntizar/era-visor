@@ -1,0 +1,44 @@
+{
+ "id": "pl-6038",
+ "pais": "PL",
+ "erail_id": "PL-6038",
+ "md_es": "md-es/PL/2019/PL-6038 - RAPORT PKBWK. 04.2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/04/2020",
+ "titulo": "Colisión entre tren de pasajeros EIE 8306 y automóvil en paso a nivel del tramo Starzyny – Koniecpol, línea 64",
+ "fecha_suceso": "2019-08-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "34,751",
+  "linea": "n.º 64 Kozłów – Koniecpol",
+  "texto": "Paso a nivel ferroviario-rodado de categoría D, tramo Starzyny – Koniecpol, vía n.º 1, pk 34,751"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 2 de agosto de 2019 a las 19:42, un tren de pasajeros EIE 8306 con destino Kołobrzeg – Przemyśl Główny, traído por la locomotora EP09-002, embistió a un automóvil que atravesaba el paso a nivel ferroviario-rodado de categoría D situado en el pk 34,751 de la línea 64 Kozłów – Koniecpol. El conductor del automóvil no se detuvo ni respetó la señal B-20 «STOP» ni la señal G3, ignorando las señales acústicas del tren. La señalización del paso a nivel presentaba deficiencias: la señal B-20 estaba a altura no reglamentaria, faltaba la línea de detención P-12 y no había limitación de velocidad para los vehículos en la carretera.",
+ "causa_directa": "Entrada del automóvil en el paso a nivel ferroviario-rodado delante del tren de pasajeros EIE 8306, lo que provocó que el tren embistiera el vehículo rodante.",
+ "causas_sistemicas": "El Equipo de investigación no constató causas sistémicas. Se detectaron otras irregularidades sin influencia directa en el suceso: falta de registro de vídeo en la locomotora EP09-002, falta de actualización del diámetro de rueda en el registrador Hasler TELOC25, irregularidades en registros del Diario de Circulación R146 y del Diario telefónico R138, y falta de registros requeridos en la ficha del paso a nivel.",
+ "recomendaciones": [
+  "PKP PLK S.A. división de Kielce: evaluar el riesgo de explotación para considerar el cambio de categoría D del paso a nivel a una superior o la limitación de velocidad de los trenes (120 km/h), debido a las condiciones locales y petición de autoridades locales.",
+  "PKP Intercity S.A.: aplicar la orden del Presidente de la UTK sobre instalación de dispositivos de registro (cámaras digitales o grabadores de vídeo) en vehículos ferroviarios para que el registro de imagen y sonido sea continuo en todo el trayecto.",
+  "Dirección de Carreteras Provinciales de Włoszczowa: determinar la velocidad permitida para vehículos en la zona del paso a nivel, completar la señal horizontal P12 y ajustar la colocación de la señal B20 según requisitos, en acuerdo con el gestor de infraestructura.",
+  "PKP PLK S.A. división de Kielce: actualizar la Ficha del paso a nivel respecto a los registros conforme a las directrices ILK2d-5003-500/1/2018.",
+  "PKP PLK S.A. división de Kielce: nivelar los taludes a ambos lados del paso a nivel en el pk 34,751 de la línea 64 para mejorar los triángulos de visibilidad de 10 y 20 metros."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-02",
+ "titulo_erail": "Level crossing accident, 02-08-19, section Koniecpol - Satrzyny (Poland)",
+ "ubicacion_erail": "section Koniecpol - Satrzyny",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

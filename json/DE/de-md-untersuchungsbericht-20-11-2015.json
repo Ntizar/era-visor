@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-20-11-2015",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Untersuchungsbericht-20 11 2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-11/012-3323",
+ "titulo": "Colisión entre tren de mercancías y locomotora estacionada en la estación Emden Rbf (Alemania)",
+ "fecha_suceso": "2015-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Emden Rbf",
+  "provincia": null,
+  "pk": "0,783",
+  "linea": "Vía 144, sección de estación Emden Rbf",
+  "texto": "Vía 144 de la parte estación Emden Rbf, tramo km 0,766–0,783, zona curva tras la señal Ls144II"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG"
+ ],
+ "resumen": "El 20.11.2015 sobre las 13:44 h, el tren GA 52835 (DB Schenker Rail AG) en circulación desde Emden Hbf VW-Werk hacia Fallersleben colisionó con una locomotora 294 761 estacionada en la vía 144 de la estación Emden Rbf. El jefe de maniobras (Fdl) del turno de tarde no conocía la presencia de dicha locomotora, ya que se había estacionado durante el turno anterior sin que la información se transmitiera correctamente en la entrega/recepción del servicio. Al observar la vía ocupada en su panel, interpretó erróneamente la señalización como avería del sistema de liberación de vías, accionó la tecla AzGrT y autorizó la entrada del tren. El maquinista reconoció la locomotora a unos 100 m e inició frenado de emergencia, pero la velocidad de impacto fue de unos 30 km/h. No hubo heridos ni fallecidos; los daños materiales ascendieron a unos 64.585 euros.",
+ "causa_directa": "Preparación defectuosa de la vía de itinerario por parte del jefe de maniobras (Fdl), quien no comprobó la libre circulación de la vía de entrada 144 antes de autorizar la circulación del tren GA 52835.",
+ "causas_sistemicas": "Deficiencias en la entrega/recepción del turno de servicio: el Fdl entrante no recibió información sobre la locomotora estacionada en la vía 144 durante el turno anterior. La entrega/recepción no fue documentada en los documentos previstos. Tampoco se aclaró por qué el ayudante de Fdl, que sí debía conocer la ocupación de la vía, no evitó el error del Fdl al accionar la AzGrT.",
+ "recomendaciones": [
+  "DB Netz AG y DB Schenker Rail AG mantuvieron conversaciones técnicas didácticas con todos los Fdl y despachadores en el ámbito de Emden Rbf.",
+  "El Fdl causante recibió formación complementaria impartida por un formador práctico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-11-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3604719,
+ "lng": 7.2051683,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Emden Rbf",
+ "estacion": "Emden Rbf"
+}

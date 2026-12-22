@@ -1,0 +1,45 @@
+{
+ "id": "ie-md-2012r001-car-strike-at-lcxg173-140211",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2011/2012R001_Car_Strike_at_LCXG173-140211.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-R001",
+ "titulo": "Colisión entre tren de pasajeros y turismo en el paso a nivel de Morrough (XG173), condado de Galway, 14/02/2011",
+ "fecha_suceso": "2011-02-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Galway",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Morrough (XG173), vía privada con acceso desde vía pública, junto a Murrough House, bahía de Galway"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Comisión de Seguridad Ferroviaria (RSC)",
+  "Instituto de Tecnología de Galway-Mayo (GMIT)",
+  "Barna Waste Disposal & Recycling Company"
+ ],
+ "resumen": "Una tripulación de recogida de residuos abrió las barreras del paso a nivel de Morrough para cruzar y dejó las barreras abiertas. Un turismo Volkswagen Bora se aproximó al paso a nivel con las barreras abiertas, sin ser consciente de que era un cruce ferroviario, y entró en el mismo. El tren de pasajeros de las 09:30 procedente de Heuston con destino a Galway chocó contra el coche mientras el conductor intentaba retroceder. Los dos ocupantes del coche fueron tratados en el hospital local y dados de alta el mismo día.",
+ "causa_directa": "El vehículo se detuvo en el paso a nivel en una posición que invadía la trayectoria del tren que se aproximaba, y fue colisionado por el tren mientras intentaba retroceder para salir del paso a nivel.",
+ "causas_sistemicas": "Iarnród Éireann no cumplió su propia norma interna para la certificación de cambios en la infraestructura de la red; IÉ desarrolló de forma independiente el nuevo estilo de señalización sin consulta adecuada con la RSC u otras partes; la RSC adoptó un enfoque informal para la supervisión del diseño de señalización de IÉ. Además, no existían señales de advertencia en la aproximación al paso a nivel por tratarse de una vía privada, y la señalización existente no comunicaba eficazmente los peligros del cruce.",
+ "recomendaciones": [
+  "Iarnród Éireann debe revisar la idoneidad de la señalización en los cruces gestionados por usuarios en vías públicas y privadas, asegurando que se identifiquen y aborden las cuestiones relativas a los factores humanos.",
+  "Iarnród Éireann debe coordinarse con las autoridades locales donde los pasos a nivel de vías privadas son accesibles desde una vía pública para garantizar que exista una advertencia anticipada para los usuarios de la carretera.",
+  "Iarnród Éireann debe asegurar que adopte sus propias normas en relación con los cambios de diseño en cualquier PEIO que tenga el potencial de afectar a la seguridad.",
+  "La Comisión de Seguridad Ferroviaria debe asegurar que adopte un enfoque formal ante las presentaciones realizadas por IÉ en relación con los cambios de diseño en cualquier PEIO que tenga el potencial de afectar a la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

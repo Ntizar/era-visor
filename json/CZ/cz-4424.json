@@ -1,0 +1,41 @@
+{
+ "id": "cz-4424",
+ "pais": "CZ",
+ "erail_id": "CZ-4424",
+ "md_es": "md-es/CZ/2014/CZ 21.11.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3732/2014/DI",
+ "titulo": "Rotura del bulón de eje del vagón del tren de mercancías Pn 248253 y descarrilamiento en la estación Ostrava hl. n.",
+ "fecha_suceso": "2014-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ostrava hl. n.",
+  "provincia": "República Checa",
+  "pk": "267,049",
+  "linea": "Bohumín – Přerov",
+  "texto": "Vía principal n.º 2, ámbito de la estación de viajeros"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "PKP CARGO, S. A."
+ ],
+ "resumen": "El 21 de noviembre de 2014 a las 22:46 h, el tren de mercancías Pn 248253 circulaba por la vía principal n.º 2 de la estación Ostrava hl. n. cuando se produjo la rotura del bulón de eje del vagón 82 51 5967 133-7, provocando el descarrilamiento de dos vagones. El suceso causó daños materiales de 18 682 000 Kč sin daños personales. La causa inmediata fue una fractura por fatiga del eje iniciada por imperfecciones superficiales de pitting por corrosión. Se detectó que la composición química del material del eje presentaba un contenido elevado de azufre y fósforo que aceleró la propagación de la grieta.",
+ "causa_directa": "Fractura por fatiga del bulón de eje n.º 018-801833 del vagón 82 51 5967 133-7, iniciada por imperfecciones superficiales de naturaleza de pitting por corrosión.",
+ "causas_sistemicas": "No fueron detectadas por la Drážní inspekce. Como factor contribuyente se identificó la composición química inadecuada del material del eje (contenido elevado de azufre y fósforo) que aceleró la propagación de la fractura.",
+ "recomendaciones": [
+  "Al transportista PKP CARGO, S. A.: modificar el sistema de mantenimiento de los ejes (realización de controles no destructivos de integridad) fabricados en diciembre de 1979 en los Altos Hornos 1 Maja Gliwice con número de colada 56485, para garantizar que los vagones equipados con dichos ejes sean técnicamente idóneos durante todo su período de uso.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior, tanto en el ámbito de sus competencias frente a los transportistas (titulares de vagones) que utilicen vehículos con ejes de la citada colada en la República Checa, como en el ámbito de su actuación internacional como miembro de la red de autoridades nacionales de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-21",
+ "titulo_erail": "Train derailment, 21-11-14, Ostrava hl. n. (Czech Republic)",
+ "ubicacion_erail": "Ostrava hl. n.",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

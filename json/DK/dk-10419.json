@@ -1,0 +1,43 @@
+{
+ "id": "dk-10419",
+ "pais": "DK",
+ "erail_id": "DK-10419",
+ "md_es": "md-es/DK/2023/DK-10419 - Serious accident ID DK-10419 Eskilstrup Person struck by train (22-05-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-297",
+ "titulo": "Persona atropellada y fallecida por un tren cerca de Eskilstrup, Dinamarca",
+ "fecha_suceso": "2023-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Eskilstrup",
+  "provincia": null,
+  "pk": "137,4",
+  "linea": null,
+  "texto": "Aproximadamente 1,1 km después de la estación de Eskilstrup, en una curva de la vía principal"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El Tren 71235, que circulaba a unos 150 km/h, atropelló y mató a una persona aproximadamente 1,1 km después de la estación de Eskilstrup, en el pk 137,4. El atropello tuvo lugar en una curva, lo que impidió que el maquinista viera a la persona antes del impacto. Un tren anterior (Tren 4833) había contactado con el señalizador informando de una mujer en la vía; el señalizador llamó inmediatamente al Tren 71235, pero el accidente ya había ocurrido. La víctima era una pasajera que se había bajado sin billete válido en Eskilstrup.",
+ "causa_directa": "Una persona se encontraba en la vía principal en el pk 137,4, en una curva donde el maquinista no pudo verla a tiempo. El tren circulaba a aproximadamente 150 km/h.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La AIB decidió no continuar la investigación al considerar que ulteriores actuaciones no conducirían a la prevención de futuros accidentes ni al descubrimiento de circunstancias de seguridad significativas.",
+ "fecha": "2023-05-22",
+ "titulo_erail": "Accident to persons caused by RS in motion, 22/5/2023, Eskilstrup, 1 hsp. Km 137,40.",
+ "ubicacion_erail": "Eskilstrup, 1 hsp. Km 137,40.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.856068,
+ "lng": 11.8853384,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eskilstrup",
+ "estacion": "Eskilstrup"
+}

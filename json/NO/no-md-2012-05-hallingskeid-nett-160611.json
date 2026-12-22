@@ -1,0 +1,46 @@
+{
+ "id": "no-md-2012-05-hallingskeid-nett-160611",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/2012-05_Hallingskeid_nett-160611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/05",
+ "titulo": "Incendio en estructura de nieve (túnel de nieve) en la estación de Hallingskeid, tren expreso 62 Bergen–Oslo",
+ "fecha_suceso": "2011-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Hallingskeid",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bergen–Oslo",
+  "texto": "Estación de Hallingskeid, túnel de nieve este; el tren se detuvo a más de 100 m dentro del túnel de nieve este"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 16 de junio de 2011 a las 10:07, el tren expreso 62 de Bergen a Oslo entró en la estación de Hallingskeid donde la estructura de nieve del extremo este estaba en llamas. El maquinista aplicó el freno de emergencia y se procedió a la evacuación inmediata de los 257 pasajeros. No hubo lesiones personales, pero todo el tren (dos coches tipo 73, matrículas 7310 y 7313) y gran parte de la infraestructura fueron destruidos por el incendio. Transcurrieron unas 6 horas antes de que los bomberos pudieran transportar equipo pesado desde Voss.",
+ "causa_directa": "No se encontró una causa unívoca y directamente demostrable del incendio. Basándose en las investigaciones, la comisión considera que los trabajos en caliente fueron probablemente la causa desencadenante del incendio.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de Jernbaneverket para los trabajos en caliente en cuanto a requisitos de evaluación de riesgos y verificación posterior. Deficiencias significativas en la preparación de Jernbaneverket para transportar brigadas de incendios y equipos al lugar del accidente en zonas inaccesibles.",
+ "recomendaciones": [
+  "Jernbaneverket debe evaluar las medidas práctica y económicamente posibles para mejorar la protección contra incendios de las estructuras de nieve existentes.",
+  "La Dirección para la Protección Civil y la Preparación ante Emergencias debe asumir una mayor responsabilidad coordinadora para garantizar que la seguridad contra incendios y la preparación ante emergencias en lugares inaccesibles del ferrocarril cumplan las expectativas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.6680118,
+ "lng": 7.2523111,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hallingskeid",
+ "estacion": "Hallingskeid"
+}

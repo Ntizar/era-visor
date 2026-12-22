@@ -1,0 +1,45 @@
+{
+ "id": "pl-md-pl-10387-raport-nr-pkbwk-5-2023-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2023/PL-10387 - Raport nr PKBWK 5 2023_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 5/2023",
+ "titulo": "Embestimiento de un tren contra un tractor con remolque detenido en el paso a nivel de Chałupki – Krzyżanowice, línea 151",
+ "fecha_suceso": "2023-02-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "47,973",
+  "linea": "151 Kędzierzyn-Koźle – Chałupki",
+  "texto": "Tramo Chałupki – Krzyżanowice, vía nº 2, paso a nivel ferroviario de categoría B en pk 47,973"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Cargo S.A.",
+  "GDDKiA"
+ ],
+ "resumen": "El 20 de febrero de 2023 a las 18:11, un tren embistió la parte trasera de un tractor de semirremolque con remolque que transportaba madera de construcción, detenido en el paso a nivel ferroviario de categoría B en el pk 47,973 de la línea 151. El conductor del camión había ignorado la señal de prohibido el acceso de camiones y entró en el paso a nivel con las barreras levantadas. El turismo que circulaba delante se detuvo para ceder el paso a los peatones en el paso peatonal situado a 2,5 m de las barreras, lo que impidió la salida del tractor del paso a nivel. La barrera de salida cerró tras el tractor dejándolo atrapado, y el tren embistió la parte trasera del remolque. Una persona resultó levemente herida y el camión y el autobús de vía sufrieron daños graves.",
+ "causa_directa": "La imposibilidad de salida del tractor de semirremolque del paso a nivel causada por la detención de un turismo delante del paso peatonal, y posteriormente el cierre del tractor por la barrera de salida, lo que condujo al embestimiento del tren contra el remolque del tractor.",
+ "causas_sistemicas": "Organización inadecuada del tráfico peatonal en la zona del paso a nivel por la ubicación del paso peatonal a 2,5 m de las barreras; detención del turismo delante del paso para dar paso a peatones; imposibilidad de elevación manual por terceros de la media barrera de salida instalada como bloqueada; no ejecución de la recomendación nº 2) apartado 4.2 del Informe Anual de PKBWK de 2018 relativa a la retirada de las barreras de salida.",
+ "recomendaciones": [
+  "Al ministro competente en materia de transporte: determinar en las disposiciones de desarrollo del Código de la Edificación las condiciones de ubicación de pasos peatonales en zonas de pasos a nivel ferroviarios.",
+  "Al ministro competente en materia de transporte: introducir modificaciones en el Reglamento sobre condiciones técnicas de cruces de líneas ferroviarias con carreteras en lo relativo al encendido simultáneo de luces en todos los brazos de las barreras con el inicio de señales en semáforos de carretera.",
+  "A los gestores autorizados de infraestructura ferroviaria: inspeccionar los pasos a nivel en cuanto a la ubicación de pasos peatonales en sus inmediaciones directas y, en caso de detectar dichos pasos, trasladarlos fuera de la zona peligrosa conjuntamente con el gestor de la carretera.",
+  "A los gestores de infraestructura ferroviaria: ejecutar la recomendación nº 2) apartado 4.2 del Informe Anual de PKBWK de 2018, eliminando las barreras de salida en pasos a nivel de categoría B con soluciones de cuatro medias barreras, y procurar la separación de carriles mediante separadores.",
+  "A PKP PLK S.A. Establecimiento de Líneas Ferroviarias en Tarnowskie Góry: cambiar la ubicación de las cámaras en el paso a nivel para permitir la observación total del terreno incluidos los semáforos de carretera, y modificar el funcionamiento del semáforo acústico conforme a la DTR del sistema."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-02-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

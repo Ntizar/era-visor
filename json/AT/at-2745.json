@@ -1,0 +1,43 @@
+{
+ "id": "at-2745",
+ "pais": "AT",
+ "erail_id": "AT-2745",
+ "md_es": "md-es/AT/2012/EUB_2012_07_06_ZP_Z7013_PKW_Scheibbs_06072012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.310-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren regional 7013 con un turismo en el cruce ferroviario PK 25,694 entre Scheibbs y Purgstall (Austria)",
+ "fecha_suceso": "2012-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "25,694",
+  "linea": "15501",
+  "texto": "Cruce ferroviario (EK) km 25,694 de la línea 15501 entre Bf Scheibbs y Bf Purgstall, protegido con instalación de señales luminosas (LZA), en el paso a nivel sobre Punzenauweg/Rutesheimer Straße"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen",
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 6 de julio de 2012 el tren regional Z 7013, que circulaba de Bf Scheibbs a Bf Pöchlarn a unos 60 km/h, colisionó con un turismo en el cruce ferroviario km 25,694 de la línea 15501. El conductor del turismo ignoró la señal luminosa en rojo e intentó cruzar el paso a nivel antes de la llegada del tren. Se emitió la señal acústica de advertencia al tren y se inició una frenada de emergencia, pero no fue posible evitar la colisión. El turismo resultó totalmente destruido y el conductor gravemente herido; los viajeros y el personal del tren resultaron ilesos.",
+ "causa_directa": "Acción errónea humana del conductor del turismo, que no respetó las disposiciones del reglamento de cruces ferroviarios (EKVO) al cruzar el paso a nivel con la señal luminosa en rojo.",
+ "causas_sistemicas": "Faltan marcas viales en la dirección de marcha del turismo desde Rutesheimer Straße hacia el cruce. La regulación de prioridad en el cruce Rutesheimer Straße/Punzenauweg no fue modificada adecuadamente tras la instalación de la instalación de señales luminosas (LZA).",
+ "recomendaciones": [
+  "Promover que se instalen las marcas viales necesarias en la dirección de Rutesheimer Straße hacia el cruce (destinatario: IM ÖBB-Infrastruktur AG). Ref. A 2012/095.",
+  "Garantizar que las regulaciones de prioridad se ejecuten conforme a la resolución de 31 de agosto de 2007 para garantizar la liberación correcta del paso a nivel en el cruce Rutesheimer Straße/Punzenauweg (destinatario: Jefatura distrital de Scheibbs). Ref. A 2012/096."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2012-07-06",
+ "titulo_erail": "Level crossing accident, 06/07/2012, Between station Scheibbs and station Purgstall (Austria)",
+ "ubicacion_erail": "Between station Scheibbs and station Purgstall",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

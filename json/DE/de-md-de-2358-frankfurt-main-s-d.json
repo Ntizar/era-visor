@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-2358-frankfurt-main-s-d",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/DE-2358-Frankfurt (Main) Süd.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-05/056-3323",
+ "titulo": "Descarrilamiento del tren Lr 73543 en la estación Frankfurt (Main) Süd por fuerzas de compresión longitudinal",
+ "fecha_suceso": "2013-05-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Frankfurt (Main) Süd",
+  "provincia": null,
+  "pk": "0,28",
+  "linea": "Frankfurt (Main) Hbf – Gießen (número de línea 3600)",
+  "texto": "Vía 510, curva en S desde el punto de cruce 255 hacia la señal N 510, sentido desde Aschaffenburg hacia Frankfurt (Main) Hbf"
+ },
+ "entidades": [
+  "DB Regio AG"
+ ],
+ "resumen": "El 10 de mayo de 2013, aproximadamente a las 20:05 h, el tren vacío regional Lr 73543 de DB Regio AG, en camino desde Aschaffenburg hacia Frankfurt (Main) Hbf, descarriló sus terceros y cuartos vagones al entrar en la vía 510 de la estación Frankfurt (Main) Süd. El descarrilamiento se produjo durante un frenado de servicio a unos 35 km/h mientras los vagones transitaban una curva en S cerca del punto de cruce 255. No hubo heridos ni fallecidos, pero sí daños materiales en infraestructura y vehículos.",
+ "causa_directa": "Fuerzas de compresión longitudinal dinámicas en la composición del tren, en relación con la formación del tren (297 m, 563 t, con locomotora desprovista de equipo de tracción en posición central) y los procesos de frenado durante la circulación por la curva en S hacia la vía 510, superaron puntualmente las fuerzas de guiado de vía y favorecieron el descarrilamiento de un eje.",
+ "causas_sistemicas": "Se presume que factores individuales no cuantificables como el estado de acoplamiento de los vehículos, la lubricación de platos y casquillos de topes, y el estado de la rigidez de los resortes de los bogies pudieron influir negativamente en la relación de fuerzas y contribuir al suceso. La composición del tren (larga, con Tfz sin freno dinámico en modo P en posición central) y la geometría de la curva en S fueron factores condicionantes.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0995804,
+ "lng": 8.6870994,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frankfurt(Main) Süd",
+ "estacion": "Frankfurt(Main) Süd"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-4734",
+ "pais": "CZ",
+ "erail_id": "CZ-4734",
+ "md_es": "md-es/CZ/2015/CZ 27.02.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-635/2015/DI",
+ "titulo": "Arrastre de un pasajero atrapado por las puertas de acceso del tren Os 3237 en la parada de Černotín",
+ "fecha_suceso": "2015-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Černotín",
+  "provincia": null,
+  "pk": "7,850",
+  "linea": "Horní Lideč st. hr. – Hranice na Moravě",
+  "texto": "Parada Černotín, 1.ª vía de tráfico, pk 7,850"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 27 de febrero de 2015, el tren regional Os 3237 partió de la parada de Černotín con una pasajera atrapada en las puertas traseras del último coche, sujeta mediante una bolsa de viaje. El maquinista no detectó ni a la pasajera ni la señalización de puertas abiertas en el indicador de estado de la cabina. La unidad eléctrica serie 460 carecía de un dispositivo que impidiera la puesta en movimiento con las puertas abiertas. La pasajera resultó lesionada leve y los daños ascendieron a 5 400 Kč.",
+ "causa_directa": "Puesta en movimiento del tren Os 3237 en la parada de Černotín con un pasajero sujeto a través de una bolsa de viaje en el exterior de las puertas traseras del último vehículo ferroviario del tren.",
+ "causas_sistemicas": "No adopción por parte del transportista České dráhy, a. s. de una medida propia adecuada para la prevención de sucesos excepcionales similares, pese a la recomendación de seguridad emitida por la Drážní inspekce (n.º 738/2013/DI, de fecha 9.8.2013) que instaba a complementar el circuito de selección de grados de tracción de las unidades eléctricas serie 460 con un dispositivo que impidiera la puesta en movimiento ante la señalización de puertas abiertas.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: complementar el circuito de introducción de grados de tracción de las unidades eléctricas serie 460, respectivamente 560, con un dispositivo (circuito) que imposibilite la introducción de los grados de tracción (puesta en movimiento del tren detenido) ante la señalización por el indicador de estado de las puertas de acceso en la cabina de conducción de puertas de acceso abiertas.",
+  "A České dráhy, a. s.: hasta la realización de la recomendación anterior, intensificar la actividad de control centrada en los procedimientos de las personas que conducen vehículos ferroviarios de la serie 460, respectivamente 560, antes de la puesta en movimiento del tren desde el espacio destinado a la salida y entrada de pasajeros en las estaciones y paradas.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a garantizar la realización de la recomendación de seguridad anterior en todos los transportistas que utilicen unidades eléctricas de la serie 460, respectivamente 560, en la explotación del transporte ferroviario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-27",
+ "titulo_erail": "Accident to persons caused by RS in motion, 27-02-15, Cernotín (Czech Republic)",
+ "ubicacion_erail": "Cernotín",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5276682,
+ "lng": 17.7702413,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Černotín",
+ "estacion": "Černotín"
+}

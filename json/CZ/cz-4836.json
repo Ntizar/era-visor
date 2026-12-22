@@ -1,0 +1,48 @@
+{
+ "id": "cz-4836",
+ "pais": "CZ",
+ "erail_id": "CZ-4836",
+ "md_es": "md-es/CZ/2015/CZ 04.08.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2423/2015/DI",
+ "titulo": "Colisión del tren R 668 con el tren R 667 en la estación de Horažďovice předměstí (República Checa)",
+ "fecha_suceso": "2015-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Horažďovice předměstí",
+  "provincia": null,
+  "pk": "290,685",
+  "linea": null,
+  "texto": "Vía de ámbito nacional, extremo de Pačejov, aguja n.º 28X, pk 290,685"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de agosto de 2015 se produjo la colisión del tren de larga distancia R 668 con el tren R 667 detenido en la estación de Horažďovice předměstí, con descarrilamiento como consecuencia. El suceso fue provocado por la conmutación prematura de la aguja n.º 28X por el operador de señales mientras los vagones del tren R 668 aún se encontraban sobre ella, lo que hizo que la parte trasera del tren circulara por una vía distinta a la destinada. Como resultado resultaron 16 personas heridas leves y daños materiales por un total de 8 108 221 Kč.",
+ "causa_directa": "Conmutación de la aguja n.º 28X por el operador de señales de la Estación 2 en el momento en que sobre dicha aguja se encontraban los vagones del tren R 668, y la posterior circulación de la parte trasera del tren R 668 por una vía distinta de la destinada a la circulación de dicho tren.",
+ "causas_sistemicas": "No fueron detectadas por la Drážní inspekce causas sistémicas. Sin embargo, se identificaron causas fundamentales: no comprobación de la libre circulación de la ruta de tren por el jefe de estación; conmutación de las agujas sin instrucción inequívoca del jefe de estación; emisión de instrucciones ambiguas durante la comunicación entre jefe de estación y operador de señales.",
+ "recomendaciones": [
+  "A SŽDC, s. o.: verificar en las vías en explotación si el ZDD, y en particular los reglamentos de estación, establecen de manera inequívoca los ámbitos para la comprobación de la libertad de la vía del tren y el modo de comprobarla.",
+  "A SŽDC, s. o.: verificar en las vías en explotación si los datos sobre la línea y los procedimientos tecnológicos de explotación recogidos en el ZDD corresponden al estado actual y, en caso de deficiencias, adoptar medidas correctoras sin dilación.",
+  "A SŽDC, s. o.: realizar en las vías en explotación, en estaciones equipadas con enclavamiento electromecánico SZZ con aparatos de mando y de cambio de aguja, una verificación práctica de los conocimientos de los jefes de estación y de los empleados con el examen D-03.",
+  "Al Drážní úřad (Autoridad Ferroviaria): adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores también respecto de los demás gestores de infraestructura en la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 6,
+ "notas": null,
+ "fecha": "2015-08-04",
+ "titulo_erail": "Trains collision, 04-08-15, HoraÅ¾dovice predmestí station (Czech Republic)",
+ "ubicacion_erail": "HoraÅ¾dovice predmestí station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.331223,
+ "lng": 13.7392443,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Horažďovice předměstí",
+ "estacion": "Horažďovice předměstí"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "uk-425",
+ "pais": "GB",
+ "erail_id": "UK-425",
+ "md_es": "md-es/UK/2008/081223_R262008_Bishops_Stortford_20012008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "26/2008",
+ "titulo": "Casi accidente entre personal ferroviario y un tren entre Bishop's Stortford y Stansted Mountfitchet, Essex",
+ "fecha_suceso": "2008-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Essex",
+  "pk": null,
+  "linea": "London Liverpool Street – Stansted Airport – Cambridge",
+  "texto": "Aproximadamente a mitad de camino entre las estaciones de Bishop's Stortford y Stansted Mountfitchet, en la vía de bajada (línea de Cambridge), espacio entre vías de seis pies"
+ },
+ "entidades": [
+  "Network Rail",
+  "'one' Railway",
+  "London Eastern Railway (LER)",
+  "National Express East Anglia"
+ ],
+ "resumen": "El 20 de enero de 2008, el tren 1B78 (London Liverpool Street–Stansted Airport) embistió una paleta de madera colocada por vándalos sobre la vía, lo que dañó una válvula y provocó una aplicación automática de los frenos. El tren se detuvo entre las estaciones de Bishop's Stortford y Stansted Mountfitchet. Mientras dos mecánicos realizaban reparaciones bajo el tren, el conductor se encontraba de pie junto al tercer coche cuando el tren 2H43 pasó por la vía adyacente a 70 mph (112 km/h). El conductor tuvo que tenderse sobre el balasto para evitar ser alcanzado. No hubo heridos ni daños materiales.",
+ "causa_directa": "El conductor del tren 1B78 no había adoptado medidas para su propia protección antes de salir a la vía cuando el tren 2H43 pasó junto a él a 70 mph (112 km/h).",
+ "causas_sistemicas": "El conductor no informó al señalizador ni solicitó el bloqueo de la vía ascendente antes de salir de su cabina; el señalizador desconocía que el conductor estaba en el espacio entre vías; el conductor asumió que todos los trenes en la vía ascendente estaban siendo advertidos; los mecánicos no adoptaron medidas de protección según el Libro de Reglas; falta de experiencia del conductor en situaciones degradadas; estándar deficiente de comunicación entre conductor y señalizador; deficiencias en la gestión de competencia del mecánico como persona designada.",
+ "recomendaciones": [
+  "Mejoras en la calidad de las comunicaciones críticas para la seguridad en la zona de Anglia",
+  "Evaluación de la calidad de las comunicaciones entre conductores y señalizadores, y mejoras en las disposiciones aplicables cuando los conductores necesitan salir a la vía",
+  "Cambios en la forma en que se forma y gestiona al personal que debe adoptar medidas de protección mientras trabaja en trenes en vías en servicio",
+  "Revisión de los documentos utilizados en los puestos de señalización para registrar incidentes inusuales",
+  "Suministro de información al personal que trabaja en trenes averiados sobre los peligros existentes junto a la vía"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-01-20",
+ "titulo_erail": "Accident to persons caused by RS in motion, 20/01/2008, Near Bishop's Stortford (United Kingdom)",
+ "ubicacion_erail": "Near Bishop's Stortford",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8664266,
+ "lng": 0.1654013,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bishop's Stortford",
+ "estacion": "Bishop's Stortford"
+}

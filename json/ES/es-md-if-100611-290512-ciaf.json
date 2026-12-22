@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-100611-290512-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-100611-290512-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2011",
+ "titulo": "Arrollamiento de tubo metálico desviado de hinca dirigida en LAV Madrid-Sevilla, PK 11+100, túnel de Perales",
+ "fecha_suceso": "2011-06-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Madrid",
+  "pk": "11+100",
+  "linea": "Madrid-Puerta de Atocha a Sevilla-Santa Justa",
+  "texto": "PK 11+100, entrada túnel de Perales (lado Los Gavilanes), vía 1, sentido Madrid, trinchera"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora",
+  "Gas Natural Fenosa"
+ ],
+ "resumen": "El 10 de junio de 2011 a las 09:50, el tren de viajeros 2071 arrolló un tubo metálico de 100 mm de diámetro que había emergido superficialmente durante una hinca dirigida para el soterramiento de una línea eléctrica de Gas Natural Fenosa. El tubo se desvió de su trayectoria subterránea, atravesó ambas vías y rompió el carril exterior de la vía 1. Se produjeron daños en el material rodante (212.170,5 €) y en la infraestructura, sin víctimas mortales ni heridos. Las obras se estaban ejecutando fuera del horario nocturno exigido y sin informar a Adif del inicio de la hinca.",
+ "causa_directa": "Simultaneación de los trabajos de cruce subterráneo bajo la plataforma de la vía con la circulación de trenes, incumpliéndose las condiciones de seguridad estipuladas en la autorización de ejecución de dichos trabajos por parte de Gas Natural Fenosa.",
+ "causas_sistemicas": "Incumplimiento de las prescripciones particulares de la autorización de Adif: no se informó al administrador de infraestructuras del momento exacto del inicio de la hinca y los trabajos se realizaron en horario diurno con tensión en la catenaria y circulaciones activas, cuando debían ejecutarse en periodo nocturno sin tensión ni tráfico.",
+ "recomendaciones": [
+  "A Adif: En todas las autorizaciones de obras que contengan prescripciones particulares referentes a actuaciones que pudieran afectar a la segura circulación de los trenes, incluir un apartado que establezca claramente que dichas prescripciones sean tratadas en la reunión inicial de coordinación de seguridad y salud, leídas por los representantes de Adif y con constancia firmada en acta por todos los asistentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

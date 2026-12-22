@@ -1,0 +1,51 @@
+{
+ "id": "fr-md-rapportsdf-070309",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/RapportSdF-070309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2009-003",
+ "titulo": "Atropello de un grupo de personas por una composición del RER B cerca del Stade de France (93), Francia",
+ "fecha_suceso": "2009-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "La Plaine Stade de France",
+  "provincia": "Seine-Saint-Denis (93)",
+  "pk": null,
+  "linea": "RER B",
+  "texto": "Vía 1 bis, en las proximidades del puente ferroviario, cerca de la estación de La Plaine Stade de France, sentido Mitry-Claye"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 7 de marzo de 2009, hacia las 23h25, un grupo de 12 aficionados del LOSC que regresaban del partido Lille-Lyon en el Stade de France fue atropellado por una composición del RER B mientras caminaban por las vías férreas no abiertas al público, cerca de la estación de La Plaine Stade de France. Los espectadores intentaban volver a su autobús aparcado a unos 600 m del estadio, pero el itinerario previsto estaba cortado y se desorientaron, penetrando en las vías a través de un acceso de servicio al puente ferroviario. El balance fue de dos muertos, tres heridos graves y un herido leve.",
+ "causa_directa": "La penetración del grupo de aficionados en las vías férreas no abiertas al público, a través de un acceso de servicio al puente ferroviario cuya protección resultó insuficiente.",
+ "causas_sistemicas": "Cuatro factores causales: la desorientación de los aficionados al estar cortado el itinerario previsto; la presión del tiempo ligada a las restricciones horarias de salida de los autobuses; la protección insuficiente del acceso de servicio al puente ferroviario; y la ausencia de percepción del peligro ferroviario por parte de las personas implicadas.",
+ "recomendaciones": [
+  "R1 (Prefectura de Seine-Saint-Denis, Consorcio Stade de France): Establecer un dispositivo que permita a los espectadores localizar y memorizar fácilmente el lugar de estacionamiento de su autobús y encontrarlo sin dificultad tras la manifestación, aunque el itinerario normal esté bloqueado.",
+  "R2 (Prefectura de Seine-Saint-Denis, Consorcio Stade de France): Informar a los organizadores y transportistas de autobuses de la necesidad de prever al menos una hora entre el final previsto del evento y la hora límite de salida de los autobuses.",
+  "R3 (SNCF, RFF): Establecer organizaciones y especificaciones de cierres que garanticen que puertas y portones de acceso al dominio ferroviario sean disuasorios para terceros y accesibles para personas autorizadas.",
+  "R4 (SNCF): Recordar a los agentes de mantenimiento de la vía la importancia de verificar el buen estado de cercas y accesos durante las rondas, y precisar el servicio esperado de los agentes de la SUGE en este ámbito.",
+  "R5 (RFF): Revisar la política de implantación de carteles de prohibición de acceso y peligros asociados en puertas y portales de acceso a plataformas ferroviarias.",
+  "R6 (Prefectura de Policía, Prefectura de Seine-Saint-Denis, Consorcio Stade de France): Realizar un censo de instalaciones con riesgo potencial en las proximidades del Stade de France (radio ~2 km) y hacer verificar sus cerramientos antes de cada manifestación.",
+  "R7 (Dirección de la Protección Civil): Censar los estadios de muy gran afluencia e instar a las autoridades responsables a garantizar la seguridad de los itinerarios del público."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9182343,
+ "lng": 2.3624021,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "La Plaine Stade de France",
+ "estacion": "La Plaine Stade de France"
+}

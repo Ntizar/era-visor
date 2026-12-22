@@ -1,0 +1,43 @@
+{
+ "id": "no-md-no-23-01-2018-2018-10-h-ium-planovergang",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2018/NO 23.01.2018 2018-10 HÃ¸ium planovergang.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/10",
+ "titulo": "Colisión entre el tren 135 y una rastrilla de carretera en el paso a nivel de Høium, línea Østfoldbanen",
+ "fecha_suceso": "2018-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "½ ba km 8357",
+  "linea": "Østfoldbanen",
+  "texto": "Paso a nivel de Høium, Høyumvegen, entre carretera estatal 110 y carretera provincial 358"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "NSB AS",
+  "Norske tog AS",
+  "PON Equipment"
+ ],
+ "resumen": "El 23 de enero de 2018 a las 23:06 h, el tren 135 colisionó con una rastrilla de carretera que había sufrido una parada del motor mientras retiraba nieve y hielo en el paso a nivel de Høium. La rastrilla quedó detenida entre las barreras sin luces ni señalización de emergencia, lo que permitió que se mostrara señal de vía libre al tren. El conductor de la rastrilla intentó avisar del peligro pero no logró contactar con nadie antes de la llegada del tren. Cuatro viajeros resultaron levemente heridos y los daños fueron considerables tanto en el tren como en la infraestructura.",
+ "causa_directa": "La rastrilla de carretera sufrió una parada del motor en el paso a nivel y quedó completamente a oscuras (sin luces de señalización ni de emergencia). Su posición entre las barreras hizo que se mostrara señal de vía libre al tren, y el conductor no pudo contactar con nadie para advertir del peligro antes de la colisión.",
+ "causas_sistemicas": "Noruega no dispone de sistemas de detección de obstáculos en pasos a nivel. La mayoría de los pasos a nivel carecen de información de ubicación y de contacto para comunicar situaciones de peligro. El paso a nivel no estaba iluminado, lo que dificultó la visibilidad del conductor del tren.",
+ "recomendaciones": [
+  "Recomendar a Bane NOR SF que señalice todos los pasos a nivel con el número de emergencias y la indicación de ubicación (dirigida a Statens jernbanetilsyn / Autoridad Ferroviaria del Estado) — JB 2018/15T",
+  "Pedir a Bane NOR SF que valore barreras reforzadas en las instalaciones de seguridad vial en el trabajo de renovación del sistema de señalización (dirigida a Statens jernbanetilsyn / Autoridad Ferroviaria del Estado) — JB 2018/16T"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

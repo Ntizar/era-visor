@@ -1,0 +1,48 @@
+{
+ "id": "cz-10414",
+ "pais": "CZ",
+ "erail_id": "CZ-10414",
+ "md_es": "md-es/CZ/2023/CZ-10414 - 231128_final_report_Krasna_Lipa_Rumburk.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1837/2023/DI",
+ "titulo": "Colisión del tren Os 6660 con un automóvil en el paso a nivel P3277 entre las estaciones de Krásná Lípa y Rumburk",
+ "fecha_suceso": "2023-05-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "89,133",
+  "linea": "entre las estaciones de ferrocarril Krásná Lípa y Rumburk",
+  "texto": "vía férrea categoría nacional, paso a nivel P3277 en el pk 89,133"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 28 de mayo de 2023 a las 17:46 h, el tren regional de pasajeros Os 6660 colisionó con un automóvil en el paso a nivel P3277 entre las estaciones de Krásná Lípa y Rumburk (República Checa). La conductora del automóvil no respetó la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel y entró no autorizada cuando el tren se aproximaba. El suceso dejó 2 fallecidos y 1 herido, con daños materiales de 3 081 565 Kč.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel P3277 en el momento en que se aproximaba el tren Os 6660, causada por la conducta de la conductora del automóvil, que no respetó la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel y no se comprobó si podía cruzar el paso a nivel de forma segura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Drážní úřad (Oficina Ferroviaria): adoptar una medida que garantice la instalación de barreras en el paso a nivel P3277, actualmente protegido solo por señalización luminosa, para reducir la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa en estado de alerta.",
+  "Al Ayuntamiento de Rumburk (como autoridad administrativa de carreteras y gestor de la vía terrestre): garantizar revisión periódica (varias veces al año) y mantenimiento de la señalización vial vertical y del arbolado delante del paso a nivel P3277, de modo que la señalización sea bien visible, legible e inconfundible.",
+  "Al Ayuntamiento de Rumburk: garantizar que las señales verticales existentes A 31c «Tablero de señalización (80 m)» y A 30 «Paso a nivel sin barreras» se complementen con las señales A 31b «Tablero de señalización (160 m)» y A 31a «Tablero de señalización (240 m)» conforme a las condiciones técnicas TP 169 y TP 65.",
+  "Al Ministerio de Transporte: iniciar la modificación de la normativa para que la instalación de la señalización vertical A 31 «Tablero de señalización» junto con A 30 o A 29 sea obligatoria (excepto vías de servicio), admitiéndose excepción solo si se garantiza la visibilidad de la señal A 32 «Cruz de aviso para paso a nivel» al menos a 100 m fuera de localidad y 50 m dentro."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-05-28",
+ "titulo_erail": "Level crossing accident, 28-05-23, open line between Krásná Lípa and Rumburk stations (Czech Republic) ",
+ "ubicacion_erail": "open line between Krásná Lípa and Rumburk stations, the level crossing No. P3277, km 89,133",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9190242,
+ "lng": 14.5121583,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krásná Lípa",
+ "estacion": "Krásná Lípa"
+}

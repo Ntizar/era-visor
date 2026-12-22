@@ -1,0 +1,43 @@
+{
+ "id": "be-md-be-14-11-2008-rapport-diegem-fr",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/BE 14.11.2008 rapport_Diegem_fr.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de viajeros y un tren de obras en la línea 36, Diegem",
+ "fecha_suceso": "2008-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Diegem",
+  "provincia": null,
+  "pk": "7520",
+  "linea": "Línea 36 (Schaerbeek–Lovaina)",
+  "texto": "A la altura del punto de cruce 27AD, ramal de Diegem-Est, vía A de la línea 36, cerca de la señal RZ-D9"
+ },
+ "entidades": [
+  "Infrabel",
+  "TUC Rail"
+ ],
+ "resumen": "El 14 de noviembre de 2008 a las 5h37 se produjo la colisión entre el tren de viajeros E3754 y el tren de obras ES Z91921 en la línea 36, a la altura del punto de cruce 27AD en Diegem. El tren de obras circulaba en sentido contrario por la vía A, que estaba fuera de servicio para las obras nocturnas, y rebasó la señal RZ-D9. El maquinista del E3754 accionó el frenado de emergencia a 157 m del punto de cruce pero no logró evitar la colisión, produciéndose a unos 25 km/h. Siete personas resultaron ligeramente heridas.",
+ "causa_directa": "Fallo de comunicación entre el empleado de la permanencia y el responsable de la unidad motriz ES: ninguno informó al conductor del tren de obras sobre el nuevo perímetro de la vía puesta fuera de servicio, lo que provocó que el tren de obras entrara en zona cerrada al tráfico y rebasara la señal RZ-D9.",
+ "causas_sistemicas": "Delegación indebida de la tarea de notificar el perímetro modificado de la vía fuera de servicio. Error en las prescripciones vigentes para modificar el perímetro de una vía puesta fuera de servicio (conforme a circular de 17/09/1995, la vía debía ponerse primero de nuevo en servicio y luego fuera de servicio con el perímetro modificado). Supervisión fragmentada de las obras con responsables diferentes para cada tipo de trabajo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El accidente no cumple la definición de accidente grave. No hay víctimas mortales ni heridos graves; los daños materiales no son importantes. Este acta se redacta solo como memoria y archivo, ya que ningún miembro actual del organismo participó en la investigación original de 2008.",
+ "fecha": "2008-11-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.8900032,
+ "lng": 4.445673,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Diegem",
+ "estacion": "Diegem"
+}

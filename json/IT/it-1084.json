@@ -1,0 +1,48 @@
+{
+ "id": "it-1084",
+ "pais": "IT",
+ "erail_id": "IT-1084",
+ "md_es": "md-es/IT/2011/Relazione_incidente_ferroviario_linea_M_i_del_27_01_2011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Muerte de un técnico por arrastre de la cadena excavadora de una máquina saneadora en obras entre Policoro y Nova Siri",
+ "fecha_suceso": "2011-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Policoro",
+  "provincia": "Matera",
+  "pk": "67+300",
+  "linea": "Metaponto–Sibari",
+  "texto": "Tramo a simple vía entre Policoro y Nova Siri (tratta Policoro–Rocca Imperiale), pk 67+300, en obras de renovación y saneado de balasto"
+ },
+ "entidades": [
+  "R.F.I. S.p.A.",
+  "Francesco Ventura Costruzioni Ferroviarie S.R.L.",
+  "Fleet Ventura S.R.L."
+ ],
+ "resumen": "Durante unos trabajos nocturnos de renovación y saneado del balasto en la línea Metaponto–Sibari, entre Policoro y Nova Siri, un técnico eléctrico-electrónico de la empresa Fleet Ventura S.R.L. bajó de la cabina de la máquina saneadora Paganelli C 330 sin motivo aparente. Mientras caminaba sobre la balasta, cayó o perdió el equilibrio junto al canal de extracción de piedra, siendo arrastrado por la cadena excavadora en funcionamiento. El trabajador falleció instantáneamente; la cabeza quedó atrapada en el canal de elevación de la cadena mientras el resto del cuerpo fue proyectado sobre la balasta.",
+ "causa_directa": "Error humano del propio fallecido: bajó de la cabina sin motivos aparentes, cayó o perdió el equilibrio sobre la balasta y quedó atrapado por la cadena excavadora en movimiento, sin mantener la distancia de seguridad mínima de 1,5 m establecida en el P.S.C. de RFI.",
+ "causas_sistemicas": "La A.S.L. de Montalbano Jonico constató que la cadena extractora de la máquina no estaba provista de protecciones que impidieran el acceso a las zonas peligrosas. La máquina adquirida en 2010 por la misma empresa (Plasser & Theurer) tampoco incluía dichas medidas desde origen.",
+ "recomendaciones": [
+  "Al Gestor de infraestructura: recordar a los sujetos implicados en obras ferroviarias la necesidad de respetar la normativa de seguridad laboral, verificar la formación específica de los trabajadores sobre riesgos, incluir cláusulas contractuales específicas y realizar actividad inspectiva planificada y aleatoria.",
+  "A la ANSF (Agencia Nacional para la Seguridad Ferroviaria): verificar que la máquina operadora modificada como consecuencia de las disposiciones de la A.S.L. requiera al menos una nueva admisión técnica antes de circular por la red.",
+  "A la ANSF: disponer que el Gestor de infraestructura y las empresas ferroviarias informen a la Agencia cuando cualquier autoridad distinta imponga modificaciones a la infraestructura o material rodante, para verificar su compatibilidad con las normas de seguridad."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-01-27",
+ "titulo_erail": "Other, 27/01/2011, Route Policoro-Rocca Imperiale (line Metaponto-Sibari) (Italy)",
+ "ubicacion_erail": "Route Policoro-Rocca Imperiale (line Metaponto-Sibari)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.2072572,
+ "lng": 16.6888549,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Policoro-Tursi",
+ "estacion": "Policoro-Tursi"
+}

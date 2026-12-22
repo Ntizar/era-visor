@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2008-335-5-zj-02082008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-335-5_zj-02082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-0335-5",
+ "titulo": "Descarrilamiento del tren rápido 8203 entre las estaciones de Kurd y Szakály-Hőgyész (línea 40, Hungría)",
+ "fecha_suceso": "2008-08-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kurd / Szakály-Hőgyész",
+  "provincia": null,
+  "pk": "1360,00",
+  "linea": "Línea principal ferroviaria n.º 40 (Budapest – Pécs)",
+  "texto": "PK 1360,00, entre las estaciones de Kurd y Szakály-Hőgyész, en curva"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV START Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 2 de agosto de 2008 a las 14:31, el tren rápido n.º 8203 (Kaposvár–Budapest-Déli) descarriló en el PK 1360 entre las estaciones de Kurd y Szakály-Hőgyész. Cuatro coches descarrilaron, uno de ellos volcado sobre su lateral, y la vía sufrió daños graves en un tramo de aproximadamente 200 metros. El maquinista detectó visualmente un defecto en la vía a unos 80-100 m por delante y aplicó el freno de emergencia circulando a unos 100 km/h, pero no pudo detenerse a tiempo. Pocos minutos antes, un revisor de billetes del tren IC804 había percibido un tirón lateral anormal al pasar por el mismo punto. Una persona resultó herida grave y siete heridas leves.",
+ "causa_directa": "La confluencia de varios factores: el estado deficiente del firme ferroviario (subestructura saturada de agua por falta de drenaje), un defecto local en la superestructura de la vía, y la reacción del maquinista al aplicar el freno de emergencia al detectar la situación de peligro, lo que contribuyó al descarrilamiento de los vagones ya frenados sobre el tramo defectuoso.",
+ "causas_sistemicas": "Precipitaciones superiores a la media seguidas de período cálido; falta de drenaje del tramo curvo; trabajos insuficientes de cribado y alineación de vía continua soldada (longitud reducida por razones económicas); ausencia de control de liberación de tensiones y temperatura neutra real tras la alineación; director de obra sin titulación de ingeniero exigida; posible ineficacia de las inspecciones de vigilancia de la vía.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Vb no formuló recomendaciones de seguridad, considerando que incidentes similares pueden prevenirse cumpliendo las instrucciones vigentes existentes (normas de tecnología de explotación en vía continua soldada e inspecciones de vigilancia de la vía). Tras la restauración se redujo la velocidad autorizada de 120 km/h a 60 km/h en el tramo afectado. La falta de drenaje del tramo curvo sigue sin resolverse según la inspección post-restauración.",
+ "fecha": "2008-08-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

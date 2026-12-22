@@ -1,0 +1,46 @@
+{
+ "id": "cz-5234",
+ "pais": "CZ",
+ "erail_id": "CZ-5234",
+ "md_es": "md-es/CZ/2017/CZ 23.01.2017 20170120_DI_Vejprnice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-248/2017/DI",
+ "titulo": "Colisión del tren Os 7403 con un automóvil en el paso a nivel P599, distrito de la estación de ferrocarril de Vejprnice",
+ "fecha_suceso": "2017-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vejprnice",
+  "provincia": null,
+  "pk": "117,860",
+  "linea": "vía férrea de ámbito nacional",
+  "texto": "Paso a nivel P599 en el punto kilométrico 117,860, distrito de la estación de ferrocarril de Vejprnice, protegido por barrera lumínica PZZ sin barreras"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 20 de enero de 2017 a las 5:33 h, el tren regional Os 7403 colisionó con un automóvil Volkswagen Polo en el paso a nivel P599, en el distrito de la estación de Vejprnice. El paso a nivel estaba emitiendo alarma lumínica y sonora cuando el conductor del automóvil entró sin respetar las señales. El automóvil quedó encastrado bajo los topes de la locomotora y fue empujado 233 metros. Se produjeron tres fallecidos en el automóvil. El daño total se estimó en 197 797 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel en el momento en que se estaba emitiendo la advertencia luminosa (luces rojas intermitentes) y acústica del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "Al Drážní úřad (Órgano Ferroviario): adoptar una medida propia encaminada a garantizar la puesta en práctica de las recomendaciones de seguridad emitidas con anterioridad por la Inspección Ferroviaria para aumentar el nivel de protección de los pasos a nivel ferroviarios protegidos por dispositivos lumínicos sin barreras.",
+  "Al Drážní úřad (Órgano Ferroviario): iniciar con el gestor de la infraestructura negociaciones sobre el cambio del modo de protección del paso a nivel P599, incorporando barreras al dispositivo de seguridad, dado que ya se produjeron colisiones en 2013 y 2015."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-01-23",
+ "titulo_erail": "Level crossing accident, 23-01-17, open line between Vejprnice station and Tlucná railway stop (Czech Republic)",
+ "ubicacion_erail": "open line between Vejprnice station and Tlucná railway stop",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7298854,
+ "lng": 13.2846678,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vejprnice",
+ "estacion": "Vejprnice"
+}

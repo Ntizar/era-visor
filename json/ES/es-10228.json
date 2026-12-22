@@ -1,0 +1,42 @@
+{
+ "id": "es-10228",
+ "pais": "ES",
+ "erail_id": "ES-10228",
+ "md_es": "md-es/ES/2021/ES-10228 - 202171 0906 IF sn_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "71/2021",
+ "titulo": "Descarrilamiento del tren de Rodalíes 25542 en el desvío nº 4 de la estación de Prat de Llobregat (Barcelona)",
+ "fecha_suceso": "2021-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Prat de Llobregat",
+  "provincia": "Barcelona",
+  "pk": null,
+  "linea": "200 Madrid Chamartín-Clara Campoamor–Barcelona Estación de França",
+  "texto": "Desvío nº 4 (vía par) de la estación del Prat de Llobregat, municipio de Sant Boi de Llobregat"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Viajeros"
+ ],
+ "resumen": "El tren de Rodalíes 25542 descarriló en el desvío nº 4 de El Prat de Llobregat (vía par). Previamente el desvío había presentado problemas de comprobación y un equipo de mantenimiento había intervenido sin resolver plenamente la incidencia, comunicando erróneamente la posición normal del desvío. El Responsable de Circulación del CTC autorizó al maquinista a rebasar la señal 6668 que protegía el desvío, produciéndose el descarrilamiento al encontrarse el desvío a posición invertida. No hubo fallecidos ni heridos, pero sí daños materiales leves en infraestructura y material rodante, y el tráfico quedó interceptado afectando a numerosos trenes.",
+ "causa_directa": "El talonamiento del desvío nº 4, que se encontraba sin su comprobación. Se autorizó al maquinista del tren 25542 a rebasar la señal 6668, que protegía dicho desvío, y el tren circuló por vía directa mientras el desvío estaba posicionado a vía desviada.",
+ "causas_sistemicas": "Es una práctica habitual que en las incidencias de falta de comprobación de aparatos de vía se actúe sin formalizar la intervención y sólo para posicionar el aparato a una posición concreta. La terminología utilizada para concretar la orientación de la aguja 4 por parte de los agentes de IISS resulta confusa. Las comunicaciones entre el equipo de mantenimiento y el puesto de mando no se hicieron de forma reglamentaria. El sistema FAI activo en la señal 6668 impidió ejecutar las órdenes individuales del RC del CTC al desvío nº 4, y sus instrucciones no contemplan incompatibilidades con las órdenes manuales del operador.",
+ "recomendaciones": [
+  "71/2021-1: Insistir en los procesos de formación y reciclaje del personal de infraestructura y circulación, y a través de los canales de difusión y aprendizaje permanente, en la obligatoriedad de formalizar cualquier tipo de intervención de pruebas, verificaciones y actuaciones de mantenimiento correctivo que impliquen la comunicación de la posición de los aparatos de vía. (Destinatario: AESF; Implementador: ADIF)",
+  "71/2021-2: Elaboración de un protocolo en el que se denominen inequívocamente los aparatos de vía, su estado y posición en las comunicaciones entre los agentes de mantenimiento de infraestructura y los responsables de circulación, durante la realización de pruebas, verificaciones y actuaciones de mantenimiento correctivo. (Destinatario: AESF; Implementador: ADIF)",
+  "71/2021-3: Definir las prioridades e incompatibilidades entre los sistemas automáticos de ayuda a la operación, como el FAI, y las operaciones manuales del personal de circulación, con la finalidad de mejorar la operativa de todas aquellas actuaciones que, sin ser de seguridad, puedan tener repercusión sobre la misma. Ésto se debe hacer en los enclavamientos y/o CTC, o bien a través de las consignas específicas de las estaciones. (Destinatario: AESF; Implementador: ADIF)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-09-06",
+ "titulo_erail": "Train derailment, 6/9/2021, El Prat (Barcelona)",
+ "ubicacion_erail": "El Prat (Barcelona)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

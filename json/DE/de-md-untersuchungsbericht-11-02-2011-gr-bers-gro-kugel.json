@@ -1,0 +1,40 @@
+{
+ "id": "de-md-untersuchungsbericht-11-02-2011-gr-bers-gro-kugel",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht_11.02.2011, Gröbers - Großkugel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2011-02/00041",
+ "titulo": "Descarrilamiento de vagón del tren FIR 51380 en la línea 6403 Schkeuditz–Gröbers, Alemania",
+ "fecha_suceso": "2011-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gröbers Großkugel",
+  "provincia": null,
+  "pk": "100,000",
+  "linea": "6403 Schkeuditz – Gröbers",
+  "texto": "Vía doble, pk 100,000, tras pasar el punto de parada (Hp) de Großkugel, dirección a Gröbers"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fahrzeuginstandhaltung GmbH"
+ ],
+ "resumen": "El 11 de febrero de 2011, el penúltimo vagón (Lgs vacío) del tren de mercancías FIR 51380 descarriló a 91 km/h en la línea 6403 Schkeuditz–Gröbers, cerca del pk 100,000. El vagón se elevó sobre el canto del carril y salió de la vía, dañando los puntos de vía 20 y 21 y unas 250 traviesas en un tramo de aproximadamente 4.500 m. El tren se desacopló entre el último y el penúltimo vagón en el pk 95,800 y continuó unos 400 m hasta detenerse. No hubo heridos; los daños materiales se estimaron en 179.500 euros.",
+ "causa_directa": "Estado general deficiente de la alineación de la vía, claramente visible a simple vista, en el tramo comprendido entre el pk 100,1+00 y aproximadamente el pk 100,0+40. Los errores de alineación provocaron el balanceo (resonancia) de los vagones vacíos ligeros situados en el extremo final del tren, lo que condujo al descarrilamiento del penúltimo vagón Lgs.",
+ "causas_sistemicas": "Las mediciones previas de la vía mostraban una situación deteriorada con superaciones de valores SRlim y límites de ancho de vía desde al menos mayo de 2010, pero no se ejecutaron las medidas de mantenimiento obligatorias. La directriz Ril 821.2001 no contempla valores umbral para las desviaciones típicas de la señal global de la vía, lo que impide detectar la degradación progresiva del estado general del tramo. Las reparaciones necesarias se pospuso a la renovación prevista en el paquete de estímulo II (abril 2011). Además, la destrucción de dispositivos de conmutación de vía por el vagón descarrilado no fue detectada, lo que en una línea de doble vía podría provocar una colisión grave.",
+ "recomendaciones": [
+  "Revisar la directriz 821.2001 para que se establezcan valores SR 100, SRlim o límites de valor también para las desviaciones típicas de la señal global de la altura longitudinal, la altura relativa y la flecha — Destinatario: DB Netz AG"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

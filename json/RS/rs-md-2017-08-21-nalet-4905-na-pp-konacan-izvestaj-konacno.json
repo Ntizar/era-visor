@@ -1,0 +1,40 @@
+{
+ "id": "rs-md-2017-08-21-nalet-4905-na-pp-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-08-21_Nalet 4905 na PP_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-03/17",
+ "titulo": "Atropello de un vehículo turismo por el tren 4905 en el paso a nivel RVE 1 de Brestovac (Serbia)",
+ "fecha_suceso": "2017-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Brestovac",
+  "provincia": null,
+  "pk": "268+318",
+  "linea": "E 70/E 85: Belgrado - Mladenovac - Lapovo - Niš - Preševo - frontera estatal - (Tabanovce)",
+  "texto": "Paso a nivel RVE 1, zona del bloque de enclavamiento 2 de la estación TK desatendida de Brestovac, entre las estaciones de Doljevac y Pečenjevce"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Voz a.d."
+ ],
+ "resumen": "El 21.08.2017 a las 19:38, el tren n.º 4905 (locomotora 441-707 y dos vagones) impactó contra un vehículo turismo Ford Galaxy que había rodeado las semibarreras bajadas del paso a nivel RVE 1 en Brestovac. El vehículo saltó a la vía a unos diez metros por delante de la cabecera del tren. El accidente dejó una persona fallecida, dos heridos graves y dos heridos leves. El equipo del paso a nivel funcionaba correctamente en el momento del accidente.",
+ "causa_directa": "Un vehículo de carretera se encontraba sobre la vía inmediatamente antes de la llegada del tren, tras rodear las semibarreras que estaban bajadas, creando así una situación peligrosa que provocó el impacto.",
+ "causas_sistemicas": "Incumplimiento por parte del conductor del vehículo de carretera de las disposiciones de la Ley de Seguridad Vial. Comportamiento inadecuado frecuente de conductores al cruzar pasos a nivel.",
+ "recomendaciones": [
+  "A la Agencia de Seguridad del Tráfico de RS (RS_08/18): investigar detalladamente las distintas formas de comportamiento inadecuado de los conductores al cruzar pasos a nivel, las causas de dicho comportamiento y proponga medidas que contribuyan a elevar el nivel de seguridad"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

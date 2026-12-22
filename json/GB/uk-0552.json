@@ -1,0 +1,47 @@
+{
+ "id": "uk-0552",
+ "pais": "GB",
+ "erail_id": "UK-0552",
+ "md_es": "md-es/UK/2012/130926_R192013_Bayles_and_Wylies_28112012.md",
+ "modelo": "qwen4-max",
+ "expediente": "19/2013",
+ "titulo": "Arrollamiento mortal de una joven por un tranvía en el paso peatonal de Bayles y Wylies, Bestwood, Nottingham",
+ "fecha_suceso": "2012-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nottingham",
+  "pk": null,
+  "linea": "Station Street de Nottingham–Hucknall (tranvía); Nottingham–Worksop (Network Rail)",
+  "texto": "Paso peatonal público de Bayles y Wylies, Bestwood, entre las paradas de tranvía de Moor Bridge (sur) y Butlers Hill (norte); cruce alineado oeste-este sobre la vía única de tranvía y la línea paralela de Network Rail; la joven cruzaba de oeste a este"
+ },
+ "entidades": [
+  "Nottingham Trams Ltd (NTL)",
+  "Network Rail",
+  "Alstom Transport",
+  "Bombardier Transportation",
+  "Arrow (el Nottingham Tram Consortium)",
+  "Office of Rail Regulation"
+ ],
+ "resumen": "Sobre las 19:00 horas del 28 de noviembre de 2012, una niña de 13 años fue alcanzada y herida de muerte por un tranvía que circulaba en dirección norte a 70 km/h mientras cruzaba de oeste a este el paso peatonal de Bayles y Wylies, en Bestwood, Nottingham. La joven entró en el cruce por un chicane en su lado oeste caminando detrás de tres amigos y aparentemente no fue consciente de la aproximación del tranvía ni reaccionó al claxon, que sonó de forma continua salvo una interrupción de 0,3 segundos. Las imágenes de la cámara frontal indican que no miró hacia el tranvía tras entrar en el cruce, aunque no se pudo establecer de forma concluyente por qué no lo vio ni reaccionó. El paso estaba formado por dos cruces gestionados por separado, uno de la vía de tranvía operada por NTL y otro de la línea de Network Rail, con velocidad máxima de 80 km/h para los tranvías. Network Rail cerró el paso en febrero de 2013 mediante orden de cierre de emergencia a la espera de construir un paso elevado.",
+ "causa_directa": "La joven se movió hacia el paso y sobre la vía del tranvía mientras este se aproximaba a 70 km/h, aparentemente sin ser consciente de su presencia y sin responder al claxon; la RAIB no pudo determinar de forma concluyente por qué no vio ni reaccionó al tranvía.",
+ "causas_sistemicas": "Posible ineficacia del aviso audible: el sonido continuo del claxon podía no oírse o atribuirse a otro vehículo de la zona. Posible distracción de la joven y diseño del paso con un chicane débil y ausencia de delimitación clara del límite del cruce, que no inducía a buscar tranvías. Posible deslumbramiento por discapacidad producido por la luminaria instalada para iluminar el paso (derivada de una recomendación anterior), que pudo impedirle ver el tranvía si miró momentáneamente hacia ella. No puede descartarse que viera el tranvía y juzgara erróneamente que tenía tiempo de cruzar o que el tranvía se detendría o reduciría la velocidad. Antecedente de un accidente mortal en el mismo paso el 22 de noviembre de 2008 (informe 32/2009) y no instalación de luces de advertencia en miniatura por dificultades técnicas de interconexión con el sistema de tranvía.",
+ "recomendaciones": [
+  "Operadores de tranvías: revisar la viabilidad y conveniencia de emitir series de advertencias breves y urgentes de peligro u otra advertencia audible cuando haya una persona en la vía o cerca que no parezca responder a la aproximación de un tranvía, considerando factores humanos, y actualizar y comunicar las instrucciones a los conductores.",
+  "Operadores de tranvías: revisar la señalización del límite de los pasos peatonales sobre vías segregadas con velocidades relativamente altas, evaluando su eficacia para indicar la entrada en zona de mayor riesgo e inducir a buscar tranvías, teniendo en cuenta el proyecto T984 de RSSB, e implantar las mejoras viables.",
+  "Office of Rail Regulation: junto con el sector de tranvías del Reino Unido, revisar y modificar sus directrices sobre pasos peatonales cruzados por tranvías segregados a velocidades relativamente altas, incluyendo medios de señalar la zona de mayor riesgo y de inducir a los peatones a buscar tranvías.",
+  "Network Rail y operadores de tranvías: dar directrices a su personal y terceros sobre el mejor modo de iluminar los pasos peatonales, garantizando iluminación suficiente de la superficie y minimizando el deslumbramiento que afecte a la detección de trenes/tranvías, considerando los hallazgos del proyecto T984 de RSSB."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El cierre del paso por Network Rail en febrero de 2013, pendiente de un paso elevado ya planificado antes del accidente, obvió la necesidad de recomendaciones para mejorar el propio paso. Las pruebas post-accidente no detectaron defectos en frenos, velocímetro, claxon ni campana; el filamento roto del faro derecho se atribuyó al impacto y los faros estaban en luz larga.",
+ "fecha": "2012-11-28",
+ "titulo_erail": "Accident to persons caused by RS in motion, 28/11/2012, Bayles and Wylies (NET) Level Crossing (United Kingdom)",
+ "ubicacion_erail": "Bayles and Wylies (NET) Level Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

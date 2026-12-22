@@ -1,0 +1,39 @@
+{
+ "id": "be-md-be-21-09-2017-samenvatting-oostende",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2017/BE 21.09.2017 samenvatting Oostende.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello de una persona en las vías en Ostende",
+ "fecha_suceso": "2017-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Ostende",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 50A",
+  "texto": "Vía en servicio en Ostende, aguas abajo del semáforo K6-K.7, tras curva en S formada por agujas consecutivas"
+ },
+ "entidades": [],
+ "resumen": "El 21 de septiembre de 2017, dos empleados de una empresa contratista especializada en obras ferroviarias realizaban trabajos preparativos fuera del horario previsto sobre una vía en servicio en Ostende, sin que las medidas de protección estuvieran aplicables. El tren de viajeros E1807 (Ostende/Amberes-Central) salió del andén y el maquinista no pudo evitar el atropello de un ayudante de jefe de obra en formación que se encontraba agachado dentro de la zona de peligro de la vía. La víctima falleció en el acto.",
+ "causa_directa": "Realización de trabajos fuera del horario de trabajo previsto por parte del personal de la contratista en una vía en servicio, sin autorización previa y sin que las medidas de seguridad previstas estuvieran en vigor.",
+ "causas_sistemicas": "Subestimación por parte del jefe de obra del peligro derivado de no oír y ver a tiempo un tren entrante y del peligro de no ser visto a tiempo por el maquinista. Ilusión peligrosa de que la llegada de un tren puede percibirse con certeza y de que los maquinistas pueden detener su tren a tiempo. El procedimiento LMRA del subcontratista no es rastreable (sin confirmaciones por escrito). La formación y sensibilización no lograron concienciar adecuadamente a los trabajadores sobre el peligro de trabajar en la zona de riesgo de una vía en uso sin medidas de seguridad.",
+ "recomendaciones": [
+  "Al subcontratista: continuar sus esfuerzos para sensibilizar al personal sobre el peligro que suponen los trenes en movimiento y reflexionar sobre cómo garantizar la aplicación incondicional de los acuerdos de seguridad.",
+  "Al contratista: seguir sensibilizando al personal sobre la importancia de la LMRA y reflexionar sobre cómo garantizar la aplicación de la LMRA por parte del personal.",
+  "Al sector ferroviario y empresas constructoras: atención especial a la problemática de accidentes laborales con trabajadores en el entorno ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

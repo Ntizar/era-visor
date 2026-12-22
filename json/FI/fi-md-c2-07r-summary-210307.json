@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-c2-07r-summary-210307",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C2-07R-Summary-210307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón en la estación de Ylivieska, Finlandia",
+ "fecha_suceso": "2007-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ylivieska",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oulu–Ylivieska",
+  "texto": "Aguja norte de la estación de Ylivieska, mientras el tren cambiaba de la vía principal a la vía lateral"
+ },
+ "entidades": [
+  "Junta de Investigación de Accidentes de Finlandia"
+ ],
+ "resumen": "El 21 de marzo de 2007, un vagón de un tren de mercancías en ruta de Oulu a Ylivieska descarriló en la aguja norte de la estación de Ylivieska durante el cambio de vía. La lámina superior del muelle de ballesta del vagón se había roto y caído antes del descarrilamiento, además de romperse un rodamiento de rueda y producirse un aplastamiento de rueda. El bogie y el bastidor del vagón sufrieron daños graves, así como los enganches y elementos de amortiguación de varios vagones. El tráfico ferroviario quedó bloqueado durante horas y el coste total fue de 24.000 euros.",
+ "causa_directa": "El eje delantero del primer juego de ruedas, al carecer del muelle de ballesta, no guió en la aguja y el bogie no giró sino que intentó seguir recto, provocando el descarrilamiento. El muelle de ballesta se desprendió porque la lámina superior que mantenía unido el conjunto se había roto, probablemente por el aplastamiento de rueda y la fatiga de la lámina.",
+ "causas_sistemicas": "Deficiencias en las inspecciones estatutarias de trenes de mercancías; defectos observados no atendidos con la rapidez suficiente; posible falta de cualificación de los inspectores para identificar daños como los descritos.",
+ "recomendaciones": [
+  "Ejercer mayor cuidado en las inspecciones estatutarias de trenes de mercancías (destinatario: entidades inspectoras/operadoras)",
+  "Atender cualquier defecto observado con mayor rapidez de lo que ocurre actualmente",
+  "Garantizar que los inspectores estén cualificados para identificar daños como los descritos en el informe"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 64.0719538,
+ "lng": 24.5406515,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ylivieska",
+ "estacion": "Ylivieska"
+}

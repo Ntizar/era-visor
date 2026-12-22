@@ -1,0 +1,48 @@
+{
+ "id": "rs-md-annual-report-2017-eng",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/Annual Report 2017_eng.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Informe anual 2017 del CINS de Serbia sobre investigación de accidentes e incidentes ferroviarios",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Serbia",
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Kargo a.d.",
+  "MGSI",
+  "Dirección de Ferrocarriles de Serbia"
+ ],
+ "resumen": "Informe anual del Centro de Investigación de Accidentes en el Transporte (CINS) de la República de Serbia correspondiente a 2017. Presenta las investigaciones iniciadas y concluidas durante ese año en el sistema ferroviario serbio, incluyendo descarrilamientos, desacoplamiento de trenes y atropellos en pasos a nivel. Se detalla la investigación finalizada del descarrilamiento del tren n.º 62946, causado por el mal estado de la vía. Se emiten siete recomendaciones de seguridad dirigidas a la Dirección de Ferrocarriles, IŽS a.d., Srbija Kargo a.d. y al MGSI.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "SR_01/17: La Dirección definirá en el Reglamento sobre condiciones técnicas para el mantenimiento de la superestructura ferroviaria las condiciones límite que requieren acciones correctivas inmediatas o cierre de línea.",
+  "SR_02/17: La Dirección definirá en el Reglamento los criterios para los períodos de revisión intermedia en la superestructura de vía ferroviaria.",
+  "SR_03/17: IŽS a.d. deberá modificar la Instrucción 339 sobre Criterios Comunes para el Control del Estado de las Líneas Ferroviarias conforme a las normas SRPS EN 13848-1, -2 y -6.",
+  "SR_04/17: IŽS a.d. deberá prescribir que ante interrupciones en la medición con coche de inspección se realice control visual y medición alternativa en la zona afectada.",
+  "SR_05/17: IŽS a.d. deberá evaluar el riesgo del tráfico ferroviario en la ruta Patio de Maniobras de Belgrado «А» – Enlace «B» – Enlace «К» – Resnik, tramo entre enlaces «B» y «K».",
+  "SR_06/17: Srbija Kargo a.d. deberá impartir formación adicional al personal de tracción para comprobar el estado del tren tras disparo de protección de tracción.",
+  "SR_07/17: MGSI, Sector de Inspección, Grupo de asuntos de inspección del Ferrocarril, deberá realizar comprobación adicional del estado de la infraestructura en la ruta Patio de Maniobras de Belgrado «А» – Enlace «B» – Enlace «К» – Resnik."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe cubre múltiples sucesos investigados en 2017: desacoplamiento del tren n.º 8011, descarrilamiento del tren n.º 62946, atropello en paso a nivel por tren n.º 4905, descarrilamiento de composición de maniobras, y descarrilamientos de trenes n.º 56990 y n.º 53527. El único suceso con informe finalizado es el descarrilamiento del tren n.º 62946, cuyo daño material total fue de 543.991.865 RSD (~45.558 EUR). Hasta la fecha del informe no se habían recibido informes sobre medidas adoptadas por la Dirección ni por el MGSI.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

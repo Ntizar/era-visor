@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10295-2022-149-langgade-station-personp-k-rsel-07-04-2022",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10295 - 2022-149 Langgade Station personpåkørsel (07-04-2022).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-149",
+ "titulo": "Atropello de persona en las cercanías de la estación Langgade (Copenhague) el 07-04-2022",
+ "fecha_suceso": "2022-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Langgade",
+  "provincia": null,
+  "pk": null,
+  "linea": "Copenhague – Ballerup",
+  "texto": "Entre la estación de cercanías Langgade y la estación de cercanías Peter Bangsvej, dirección a Peter Bangsvej"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Una persona fue atropellada por el tren de cercanías 631234 poco después de salir de la estación Langgade en dirección a Peter Bangsvej, circulando a unos 45 km/h. La persona había bajado al terraplén ferroviario desde el andén de la estación y caminaba por la vía. El maquinista no llegó a ver qué era antes del impacto; tras detenerse comprobó que había atropellado a una mujer de edad avanzada. La persona falleció posteriormente en el hospital Rigshospitalet.",
+ "causa_directa": "Una persona se encontraba caminando por la vía ferroviaria entre las estaciones Langgade y Peter Bangsvej y fue alcanzada por un tren de cercanías.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar ulteriores investigaciones al no esperar recomendaciones de seguridad preventivas ni circunstancias de relevancia significativa para la seguridad ferroviaria.",
+ "fecha": "2022-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6674077,
+ "lng": 12.5041784,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Langgade",
+ "estacion": "Langgade"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-150612-290413-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_150612_290413_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0045/2012",
+ "titulo": "Conato de colisión por alcance entre trenes de mercancías 90602 y 82202 en la estación de Arévalo (Ávila)",
+ "fecha_suceso": "2012-06-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Arévalo",
+  "provincia": "Ávila",
+  "pk": "169+893",
+  "linea": "100 Madrid - Hendaya",
+  "texto": "Plena vía, entre las estaciones de Arévalo y Sanchidrián, lado Sanchidrián, tramo Ávila - Arévalo"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 15 de junio de 2012 a las 07:17, en la estación de Arévalo (línea 100 Madrid-Hendaya), se produjo un conato de colisión por alcance entre los trenes de mercancías 90602 y 82202, ambos de Renfe Operadora. El tren 90602 reanudó la marcha desde la vía 4 sin haber recibido la orden de marcha del jefe de circulación ni tener establecido itinerario de salida, accediendo al cantón Arévalo-Sanchidrián que estaba ocupado por el tren 82202 bajo bloqueo telefónico supletorio. El puesto de mando de Madrid detuvo el tren 90602 cuando se encontraba a 15.090 metros del tren 82202.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 90602, al reanudar la marcha sin haber recibido la orden de marcha («marche el tren»), incumpliendo el artículo 432 del RGC.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

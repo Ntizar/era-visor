@@ -1,0 +1,50 @@
+{
+ "id": "uk-5998",
+ "pais": "GB",
+ "erail_id": "UK-5998",
+ "md_es": "md-es/UK/2019/R062020_200803_Deansgate-Castlefield_17052019.md",
+ "modelo": "qwen4-max",
+ "expediente": "06/2020",
+ "titulo": "Paso de señal en parada y casi colisión entre tranvías en Deansgate-Castlefield, Manchester Metrolink",
+ "fecha_suceso": "2019-05-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Deansgate-Castlefield",
+  "provincia": "Manchester",
+  "pk": null,
+  "linea": "Manchester Metrolink (Cornbrook–St Peter’s Square)",
+  "texto": "Andén central de la parada de tranvía Deansgate-Castlefield; el tranvía rebasó la señal DCF06S en aspecto de parada y entró en el enlace donde convergen las vías del andén de entrada y del andén central hacia St Peter’s Square"
+ },
+ "entidades": [
+  "Keolis Amey Metrolink",
+  "Transport for Greater Manchester",
+  "Thales"
+ ],
+ "resumen": "El 17 de mayo de 2019, sobre las 17:19 horas, el tranvía 83 de Manchester Metrolink atravesó el andén central de la parada Deansgate-Castlefield sin efectuar su parada programada, saliendo a unos 14 km/h (9 mph) y rebasando una señal en aspecto de parada. Ello lo situó en conflicto con el tranvía 38, que se aproximaba al mismo enlace desde el andén de entrada bajo señal de vía libre como parte de una maniobra señalizada. El conductor del tranvía 38 advirtió la presencia del otro vehículo y logró detenerse a tiempo, evitando por poco la colisión. No hubo heridos ni daños en el equipamiento. La investigación determinó que el conductor del tranvía 83 sufrió una pérdida temporal de conciencia o de atención, y que el operador no había gestionado adecuadamente incidentes similares previos del mismo conductor.",
+ "causa_directa": "El conductor del tranvía 83 no se detuvo ni en el andén ni ante la señal en situación de parada debido a una pérdida temporal de conciencia, atribuida por la RAIB a un evento médico o a una pérdida de concentración en la tarea de conducción.",
+ "causas_sistemicas": "Keolis Amey Metrolink no abordó adecuadamente el historial de incidentes similares del conductor ni controló eficazmente los riesgos asociados a la pérdida de conciencia durante la conducción. El dispositivo de seguridad del conductor del tranvía no estaba diseñado para detectar ni mitigar dicha pérdida. Ni Thales, al evaluar los riesgos de la nueva disposición de la parada, ni Transport for Greater Manchester, al aprobarla para el servicio, reconocieron el peligro de incapacitación del conductor; KAM tampoco lo identificó en la evaluación de riesgos de la nueva disposición, aunque sí en una evaluación general de las tareas de conducción, sin implantar controles eficaces.",
+ "recomendaciones": [
+  "A Keolis Amey Metrolink: revisar, actualizar y volver a implantar su estrategia de gestión del riesgo de paso de señales en peligro o de parada, considerando sus causas (incluida la pérdida de atención), controles y tecnologías futuras, patrones de servicio e infraestructura, notificación de incidentes y cultura justa, comprensión del riesgo en toda la red, liderazgo y aseguramiento de la alta dirección, y revisión periódica.",
+  "A Keolis Amey Metrolink: revisar los criterios de aptitud médica de los conductores de tranvía para confirmar que controlan eficazmente el riesgo de la tarea de conducción, basándose en una evaluación de las actividades laborales, riesgos y controles disponibles y en la legislación, orientación y buenas prácticas de otras industrias; actualizar los requisitos y los arreglos de evaluación si es necesario.",
+  "A Keolis Amey Metrolink: revisar y mejorar el sistema de gestión del riesgo de fatiga del personal crítico para la seguridad para que cumpla la orientación y las mejores prácticas de la industria, basándose en la evaluación de actividades, riesgos y controles disponibles.",
+  "Recomendación anterior (Sandilands) referenciada: los operadores, propietarios y gestores de infraestructura de tranvías del Reino Unido deben realizar conjuntamente una revisión sistemática de los riesgos operativos y medidas de control asociados al diseño, mantenimiento y operación de los tranvías.",
+  "Recomendación anterior (Sandilands) referenciada: los operadores, propietarios y gestores de infraestructura de tranvías del Reino Unido deben investigar y evaluar juntos sistemas capaces de detectar de forma fiable el estado de atención del conductor e iniciar respuestas automáticas (alarma y/o frenado), incluyendo el uso de CCTV en cabina, y elaborar un plan de implantación con plazos si resultan eficaces."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No hubo heridos ni daños materiales. La ORR consideró las recomendaciones anteriores de Sandilands en estado «Implantación en curso», por lo que no se formularon recomendaciones adicionales sobre ellas. Acciones ya adoptadas: criterios médicos actualizados (febrero de 2020), suplementos a evaluaciones de riesgo de nuevas intersecciones, alerta de aseguramiento de seguridad de TfGM sobre incapacitación del conductor (febrero de 2020) y política de denuncias de irregularidades de KAM (junio de 2020).",
+ "fecha": "2019-05-17",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 17-05-19, Deansgate - Castlefield (United Kingdom)",
+ "ubicacion_erail": "Deansgate - Castlefield",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4747074,
+ "lng": -2.2503671,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Deansgate-Castlefield",
+ "estacion": "Deansgate-Castlefield"
+}

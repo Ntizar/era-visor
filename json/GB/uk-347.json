@@ -1,0 +1,49 @@
+{
+ "id": "uk-347",
+ "pais": "GB",
+ "erail_id": "UK-347",
+ "md_es": "md-es/UK/2006/071218_R442007_Waterloo_r_11092006 and 24102006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "44/2007",
+ "titulo": "Descarrilamientos en London Waterloo el 11 de septiembre y 24 de octubre de 2006 en juegos de puntos",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "London Waterloo",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de London Waterloo, andenes 1 a 19. Primer descarrilamiento en puntos 1565 (sentido sur, alejándose de Waterloo) y segundo en puntos 1507 (aproximación a Waterloo desde Dorking)."
+ },
+ "entidades": [
+  "Network Rail",
+  "RAIB"
+ ],
+ "resumen": "El 11 de septiembre de 2006 un tren vacío de dos unidades clase 455 descarriló en los puntos 1565 de London Waterloo al atravesar agujas con hojas defectuosas tras un mantenimiento no planificado. El 24 de octubre de 2006, otro tren de pasajeros similar descarriló en los puntos 1507, también tras mantenimiento reciente no planificado. Ambos descarrilamientos fueron debidos a perfiles de hoja de aguja defectuosos que permitían el ascenso de las pestañas de las ruedas. No hubo heridos y los daños fueron menores, aunque se afectaron los servicios durante varios días.",
+ "causa_directa": "El estado de las hojas de aguja dentro de cada juego de puntos presentaba riesgos de descarrilamiento conocidos por perfiles defectuosos que no habían sido identificados por el proceso de inspección rutinaria ni por las inspecciones detalladas posteriores a las actividades de mantenimiento.",
+ "causas_sistemicas": "Práctica de inspección visual inadecuada; fallo en la comunicación de información sobre el estado de los puntos; formularios de inspección ineficaces; falta de orientación sobre el alcance de inspecciones; acceso limitado a la vía en turno diurno; recursos insuficientes para inspecciones especiales; falta de formación del Gestor de Sección de Vía; falta de transferencia de registros sobre renovación de repuestos; comprensión inadecuada de normas de inspección por personal de Network Rail y contratistas; gestión inadecuada de subcontratistas; falta de apreciación de la necesidad de lubricar superficies rectificadas.",
+ "recomendaciones": [
+  "Aclaración de las normas y directrices de Network Rail relativas a las inspecciones de agujas",
+  "Formación del personal de inspección",
+  "Comunicación de la información derivada de las inspecciones",
+  "Mejora del acceso a la vía",
+  "Gestión de subcontratistas"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-09-11",
+ "titulo_erail": "Train derailment, 11/09/2006, Waterloo, South Sidings, London (United Kingdom)",
+ "ubicacion_erail": "Waterloo, South Sidings, London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5028379,
+ "lng": -0.112801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "London Waterloo",
+ "estacion": "London Waterloo"
+}

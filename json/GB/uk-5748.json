@@ -1,0 +1,48 @@
+{
+ "id": "uk-5748",
+ "pais": "GB",
+ "erail_id": "UK-5748",
+ "md_es": "md-es/UK/2018/UK 20.07.2018 R042019_190605_Peterborough.md",
+ "modelo": "qwen4-max",
+ "expediente": "04/2019",
+ "titulo": "Casi accidente entre un tren de pasajeros y un trabajador de vía (vigía) al sur de Peterborough",
+ "fecha_suceso": "2018-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Peterborough",
+  "provincia": null,
+  "pk": null,
+  "linea": "East Coast Main Line (ECML)",
+  "texto": "Justo al sur de la estación de Peterborough, en la vía rápida «up» (sentido sur hacia London King's Cross), a 76 millas 7 cadenas de London King's Cross; Ruta London North Eastern and East Midlands (LNE&EM)"
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "Hacia las 10:52 del 20 de julio de 2018, un trabajador de vía que actuaba como vigía del lugar para otro trabajador que realizaba una inspección evitó por poco ser alcanzado por un tren de pasajeros justo al sur de la estación de Peterborough. El tren circulaba por la vía rápida «up» a 102 mph (164 km/h) cuando el maquinista vio al vigía de pie en la misma vía; sonó de inmediato el aviso acústico y aplicó los frenos. El vigía se apartó unos 2,5 segundos antes de que el tren lo alcanzara. Nadie resultó herido, aunque el maquinista quedó conmocionado; tras una parada de emergencia informó al señalero y pudo continuar hacia London King's Cross.",
+ "causa_directa": "El vigía del lugar estaba distraído, no observaba adecuadamente a su vigía lejano ni buscaba trenes en aproximación, y había elegido situarse de pie en una vía libre sin necesidad. Además, el vigía lejano había abandonado su posición creyendo erróneamente que había sido relevado, ya que un vigía lejano visible pertenecía a otro equipo que vigilaba trenes en dirección opuesta.",
+ "causas_sistemicas": "La planificación del trabajo recurría por defecto al sistema de trabajo seguro menos preferido de la jerarquía del estándar de empresa de Network Rail (NR/L2/OHS/019) para proteger a quienes trabajan en o cerca de la vía. Las reglas vigentes de comunicación entre vigías eran impracticables, lo que llevaba a su incumplimiento y al uso de prácticas no oficiales y no controladas (señales de bandera). El Controlador de Seguridad del Lugar, que también realizaba la inspección, no monitorizaba las acciones inseguras del vigía por estar distraído con las tareas de trabajo.",
+ "recomendaciones": [
+  "Network Rail: promover una enmienda al Libro de Reglas (GE/RT8000) para exigir a COSS y SWL que sitúen por defecto a sus vigías de obra en una posición segura, salvo que no sea viable implementar el sistema de trabajo seguro.",
+  "Network Rail: investigar las prácticas habituales de comunicación mediante señales de bandera entre COSS/SWL, vigías de obra y vigías intermedios/distantes, comprender las razones y riesgos de los sistemas no oficiales, buscar mejoras (incluida tecnología), implantar en toda la red un sistema de comunicación mejorado con formación y enmiendas al libro de reglas, y establecer supervisión, auditoría y revisión eficaces.",
+  "Network Rail: proporcionar orientación y formación al personal con competencia de COSS/SWL sobre las acciones a adoptar cuando más de un grupo desee usar sistemas de trabajo seguro con vigías distantes/intermedios solapados en una misma ubicación.",
+  "Network Rail: ampliar la participación de todas las secciones de mantenimiento de la Ruta London North Eastern and East Midlands en el proyecto «Safe and Effective Working» para realizar el máximo de tareas de mantenimiento cíclico en ventanillas planificadas o con sistemas de protección de cierre de vía.",
+  "Network Rail: reducir el número de tareas de mantenimiento cíclico realizadas con advertencia de vigía mediante procesos de planificación mejorados que trasladen actividades preplanificadas a ventanillas planificadas o cierres de vía, e implantar disposiciones eficaces de supervisión, auditoría y revisión de dichos procesos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la Rail Accident Investigation Branch (RAIB), Department for Transport, junio de 2019. Se identificaron tres puntos de aprendizaje: uso temprano del aviso acústico del tren por los maquinistas como advertencia urgente; instrucción a los vigías sobre dónde situarse y cuál es su lugar seguro; y que el responsable de seguridad del grupo no se distraiga con las tareas hasta dejar de observar a todos los miembros. Network Rail comunicó acciones ya adoptadas (revisión de inspecciones de lubricadores, paquetes de trabajo seguro más específicos, posible persona adicional como COSS en el equipo de lubricación de Peterborough, avisos y sesiones informativas al personal de mantenimiento de Peterborough).",
+ "fecha": "2018-07-20",
+ "titulo_erail": "Accident to persons caused by RS in motion, 20-07-18, Peterborough (United Kingdom)",
+ "ubicacion_erail": "Peterborough",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5746038,
+ "lng": -0.2503162,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Peterborough",
+ "estacion": "Peterborough"
+}

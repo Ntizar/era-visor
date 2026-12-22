@@ -1,0 +1,44 @@
+{
+ "id": "ie-md-trend-investigation-possession-incidents-on-the-i-network-18",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2012/Trend_investigation_Possession_incidents_on_the_IÉ_network-18022012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2014-001",
+ "titulo": "Investigación de tendencias sobre incidentes de ocupación en la red de Iarnród Éireann (Irlanda)",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Irlanda",
+  "pk": null,
+  "linea": null,
+  "texto": "Red ferroviaria nacional de Iarnród Éireann"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "En 2012, Iarnród Éireann tuvo cuatro incidentes relacionados con ocupaciones en el espacio de una semana, lo que llevó a la RAIU a iniciar una investigación de tendencias. El alcance incluyó los cuatro incidentes y todos los demás incidentes de ocupación reportados relevantes entre enero de 2009 y enero de 2013. El análisis identificó problemas recurrentes en la planificación de ocupaciones, incluyendo prácticas inadecuadas de protección, ocupaciones consecutivas (Back-to-Back) no conformes al Libro de Reglas, y deficiencias en la comunicación de cambios tardíos.",
+ "causa_directa": "La planificación e implementación inadecuada de ocupaciones de vía, con prácticas informales que no cumplen las instrucciones prescritas en el Libro de Reglas de IÉ para la protección mediante señales de niebla y la falta de evaluación sitio por sitio de las disposiciones de protección.",
+ "causas_sistemicas": "No existe un procedimiento estandarizado sobre los requisitos y la frecuencia de las reuniones de planificación de ocupaciones ni del personal prescrito que debe participar. El procedimiento para cerrar las recomendaciones internas de IÉ no ha sido eficaz respecto a la planificación y las ocupaciones Back-to-Back.",
+ "recomendaciones": [
+  "IÉ (Gestor de Infraestructura) debe desarrollar un marco formal de reuniones de planificación de ocupaciones que sea coherente en toda la red de IÉ",
+  "IÉ (Gestor de Infraestructura) debe revisar la aplicación de las ocupaciones Back-to-Back e implementar acciones para eliminar cualquier práctica informal que no cumpla con el Libro de Reglas de IÉ",
+  "IÉ (Gestor de Infraestructura) debe establecer un procedimiento de planificación de ocupaciones que garantice que las disposiciones de protección se basen en el trabajo a entregar y sean verificadas por un miembro adecuado del personal y comunicadas formalmente a todo el personal relevante",
+  "IÉ (Gestor de Infraestructura) debe monitorear y revisar las entradas en la Sección 'Obras de ingeniería que requieren ocupaciones absolutas – Sección T Parte III' del Circular Semanal para garantizar que la información publicada sea precisa y creíble",
+  "IÉ (Gestor de Infraestructura) debe revisar el proceso actual para cambios tardíos en las ocupaciones para garantizar que los cambios sean verificados por un miembro adecuado del personal y comunicados formalmente a todo el personal relevante",
+  "IÉ (Gestor de Infraestructura) debe llevar a cabo una revisión de los incidentes de ocupación ocurridos durante los últimos cuatro años para garantizar que los informes se completen y que las recomendaciones se identifiquen y aborden"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

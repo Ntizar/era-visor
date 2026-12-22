@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-28-03-2017-2017-0374-5-zj-alairva-r-calm-s-duna-jv-ros",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/HU 28.03.2017 2017-0374-5_zj_alairva_Rácalmás - Dunaújváros.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0374-5",
+ "titulo": "Colisión con señal de entrada y descarrilamiento de tren de trabajo entre Dunaújváros y Rácalmás (Hungría)",
+ "fecha_suceso": "2017-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dunaújváros",
+  "provincia": null,
+  "pk": "258+00",
+  "linea": "Rácalmás – Dunaújváros",
+  "texto": "A la salida de la estación de Dunaújváros, dirección Rácalmás, en la zona de la señal de entrada «A». El tren se detuvo en el PK 258+00."
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 28 de marzo de 2017 a las 09:19, el tren de trabajo número 14449, remolcado por un vehículo tractor y compuesto por cuatro pequeños coches de transporte de raíles, salió de la estación de Dunaújváros con dirección a Rácalmás. El brazo de la grúa SD600 del tercer coche se encontraba en posición desplegada, sobresaliendo del perfil de carga autorizado, y colisionó con el poste de la señal de entrada «A» de la estación. Las fuerzas del impacto provocaron el descarrilamiento del tercer coche, que volcó en la zanja de drenaje. No hubo lesionados personales.",
+ "causa_directa": "La tripulación movió el tren con el brazo de la grúa transportadora de raíles en posición desplegada, a pesar de que la normativa prohibía expresamente circular con el mástil extendido. La pieza sobresaliente colisionó con el poste de la señal de entrada, causando el descarrilamiento del tercer coche.",
+ "causas_sistemicas": "La documentación técnica de la grúa SD600 con las normas de seguridad no forma parte del material de formación ni examen del personal de tráfico, por lo que el cumplimiento depende únicamente de la tripulación de la grúa. La costumbre tácita de realizar maniobras anteriores con el brazo extendido sin incidencias generó falsa sensación de seguridad. El poste de la señal de entrada presentaba una inclinación de aproximadamente 10° hacia la vía, con una distancia al eje que no se ajustaba a las prescripciones de la instrucción D.54, aumentando el riesgo de colisión; esta situación ya existía al menos desde 2014 según los datos de medición de gálibo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación consideró que el suceso habría sido evitable con el cumplimiento de las normativas vigentes y no emitió recomendación de seguridad.",
+ "fecha": "2017-03-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9606121,
+ "lng": 18.9141032,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dunaújváros",
+ "estacion": "Dunaújváros"
+}

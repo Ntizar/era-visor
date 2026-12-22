@@ -1,0 +1,37 @@
+{
+ "id": "cz-6117",
+ "pais": "CZ",
+ "erail_id": "CZ-6117",
+ "md_es": "md-es/CZ/2019/CZ-6117_DEZA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3003/2019/DI",
+ "titulo": "Movimiento no asegurado de una locomotora y colisión con vehículos estacionados en DEZA Valašské Meziříčí",
+ "fecha_suceso": "2019-08-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "DEZA Valašské Meziříčí",
+  "provincia": null,
+  "pk": "1,081",
+  "linea": null,
+  "texto": "Vía-ramal DEZA Valašské Meziříčí, vía n.º 305, pk 1,081; lugar de la colisión en vía n.º 107, pk 2,914"
+ },
+ "entidades": [
+  "DEZA, a. s."
+ ],
+ "resumen": "El 19 de agosto de 2019, durante un cambio de posición entre dos locomotoras (HDV 740.310-8 y HDV 740.324-9) en el apartadero DEZA Valašské Meziříčí, la locomotora 740.324-9 quedó en movimiento no asegurado y no controlado tras ser abandonada por el maquinista. La locomotora recorrió 1 832 m alcanzando hasta 38 km/h antes de colisionar a 31 km/h contra vehículos ferroviarios vacíos estacionados en la vía n.º 107. No hubo daños personales, pero el daño material ascendió a 4 330 000 CZK.",
+ "causa_directa": "Forma incorrecta de conducir antes de detener la locomotora 740.324-9 y durante su estacionamiento detrás del desvío D9: no se desacopló el 1.er grado de potencia ni se aseguró la locomotora contra el movimiento antes de abandonar la cabina del maquinista.",
+ "causas_sistemicas": "La locomotora fue conducida por una persona que no poseía certificado válido de aptitud para conducir vehículos ferroviarios ni licencia válida de maquinista, y que no estaba cualificada en el apartadero DEZA Valašské Meziříčí para conducir locomotoras de la serie 740 ni para desempeñar la actividad de conductor. El operador DEZA, a. s. no explotaba la vía conforme a las reglas de explotación y autorización administrativa.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-19",
+ "titulo_erail": "Trains collision, 19-08-19, DEZA ValaÅ¡ské Mezirící siding (Czech Republic)",
+ "ubicacion_erail": "DEZA ValaÅ¡ské Mezirící siding",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

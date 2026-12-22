@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-privremena-izjava-kr-eni-objava-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2024/privremena izjava krčeni_objava web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/5-12",
+ "titulo": "Incidente por protección tardía del paso a nivel «Krčeni put» entre Sesvete y Dugo Selo (Croacia)",
+ "fecha_suceso": "2024-07-18",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sesvetski Kraljevec",
+  "provincia": null,
+  "pk": "440+295",
+  "linea": "Zagreb Glavni kolodvor – Dugo Selo (M102)",
+  "texto": "Paso a nivel (ŽCP) «Krčeni put», tramo Sesvete – Dugo Selo, pk 440+295"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ putnički prijevoz d.o.o."
+ ],
+ "resumen": "El 18 de julio de 2024 a las 12:27 horas se produjo una protección tardía del paso a nivel (ŽCP) «Krčeni put», situado en el pk 440+295 de la línea M102 entre las estaciones de Sesvete y Dugo Selo, durante el paso del tren de viajeros número 210. El cruce a nivel está activamente asegurado y es manejado por el agente de tráfico/vigilante desde el apeadero de Sesvetski Kraljevec. No hubo fallecidos ni heridos, ni daños materiales en la infraestructura ni en los vehículos ferroviarios. La AIN abrió la investigación el 19 de agosto de 2024 al considerar comprometida la seguridad del sistema ferroviario.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-07-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8106606,
+ "lng": 16.1689581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sesvetski Kraljevec",
+ "estacion": "Sesvetski Kraljevec"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "lv-5920",
+ "pais": "LV",
+ "erail_id": "LV-5920",
+ "md_es": "md-es/LV/2019/DZ_tilts_08.02.2019._Nobeig._parskats_07.02.2020_LV.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/1-19",
+ "titulo": "Accidente con víctimas durante la circulación del material rodante en el puente ferroviario de Riga sobre el río Daugava",
+ "fecha_suceso": "2019-02-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Rīga Pasajieru",
+  "provincia": null,
+  "pk": null,
+  "linea": "Rīga Pasajieru – Torņakalns",
+  "texto": "Puente ferroviario de Riga sobre el río Daugava, vía IAC, sentido a la estación de pasajeros de Riga"
+ },
+ "entidades": [
+  "AS \"Pasažieru vilciens\"",
+  "SIA \"LDZ apsardze\"",
+  "AS \"Latvijas dzelzceļš\""
+ ],
+ "resumen": "El 8 de febrero de 2019, a las 7:09 h, un vigilante de puente de SIA \"LDZ apsardze\" resultó herido de muerte al ser atropellado por el tren de pasajeros n.º 6504M mientras cruzaba el puente ferroviario de Riga sobre el río Daugava. El vigilante se encontraba en el paso técnico del puente cuando el tren circulaba por la vía IAC en dirección a la estación de pasajeros de Riga. La investigación determinó que la iluminación deficiente del puente, con exceso de deslumbramiento y baja uniformidad, impidió al maquinista percibir al vigilante. Además, la instrucción de protección laboral de la empresa de vigilancia no contemplaba los riesgos de inspección simultánea del puente con trains circulando por ambas vías.",
+ "causa_directa": "La presencia del vigilante del puente en la proximidad inmediata de la vía en el paso técnico durante la marcha del tren eléctrico.",
+ "causas_sistemicas": "En la «Instrucción de protección laboral para el personal de seguridad» n.º 6 de SIA \"LDZ apsardze\" de 2011 no se reflejaba el comportamiento seguro de los vigilantes de puentes cuando circulan trenes por ambas vías. El deslumbramiento emitido por los elementos de iluminación del paso técnico del puente impedía al maquinista distinguir al vigilante.",
+ "recomendaciones": [
+  "Recomendación 2020-1 (destinatario: SIA \"LDZ apsardze\"): Realizar modificaciones pertinentes en la instrucción de protección laboral, describiendo detalladamente el comportamiento de los vigilantes en materia de seguridad mientras desempeñan sus funciones en el puente ferroviario.",
+  "Recomendación 2020-2 (destinatario: SIA \"LDZ apsardze\"): Estudiar la posibilidad de colocar elementos reflectantes adicionales en las zonas de brazos y piernas de la ropa de trabajo de los vigilantes, o utilizar otro tipo de ropa de trabajo con tecnología HI-VIS, para que los vigilantes sean claramente visibles desde la cabina del medio de tracción durante los patrullajes del puente en horas de oscuridad.",
+  "Recomendación 2020-3 (destinatario: Gestor de infraestructura ferroviaria): Modernizar la iluminación existente del paso técnico y de las vías en el puente ferroviario sobre el río Daugava, buscando una solución técnica tal que el conductor del medio de tracción no sea deslumbrado y pueda detectar oportunamente a las personas sobre el puente."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-02-08",
+ "titulo_erail": "Accident to persons caused by RS in motion, 08-02-19, Riga, Republic of Latvia (Latvia)",
+ "ubicacion_erail": "Riga, Republic of Latvia",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.9199998,
+ "lng": 24.2239201,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rīga-Preču",
+ "estacion": "Rīga-Preču"
+}

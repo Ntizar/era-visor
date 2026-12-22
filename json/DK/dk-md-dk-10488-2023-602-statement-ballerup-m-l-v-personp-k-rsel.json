@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10488-2023-602-statement-ballerup-m-l-v-personp-k-rsel",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10488 - 2023-602 Statement Ballerup-Måløv personpåkørsel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-602",
+ "titulo": "Atropello de persona entre Ballerup y Måløv (Dinamarca) el 02-12-2023",
+ "fecha_suceso": "2023-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Ballerup",
+  "provincia": null,
+  "pk": "18,8",
+  "linea": "línea de cercanías entre Ballerup y Måløv",
+  "texto": "Vía principal número 2, sentido Ballerup hacia Måløv, a unos 900 metros del andén de la Estación de Ballerup"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren de cercanías 635212 atropelló a una persona en el kilómetro 18,8 entre las estaciones de Ballerup y Måløv. La víctima, un hombre joven que había estado en una fiesta navideña y posteriormente en Christiania, se encontraba bajo los efectos de sustancias. Las imágenes de videovigilancia muestran que caminó hasta el extremo del andén de Ballerup y después desapareció por la vía. La persona falleció como consecuencia del atropello.",
+ "causa_directa": "La víctima, bajo los efectos de sustancias, se introdujo indebidamente en la vía entre Ballerup y Måløv, donde fue atropellada por un tren de cercanías.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no esperar que condujeran a recomendaciones de seguridad preventivas ni revelaran circunstancias de relevancia significativa para la seguridad ferroviaria (§ 83 de la Ley Ferroviaria).",
+ "fecha": "2023-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.7296702,
+ "lng": 12.3582252,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ballerup",
+ "estacion": "Ballerup"
+}

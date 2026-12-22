@@ -1,0 +1,41 @@
+{
+ "id": "it-md-relazione-incidente-rossano-241112",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Relazione_incidente_Rossano_241112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión tren/vehículo en paso a nivel privado km 155+849 de la línea Metaponto-Reggio Calabria (tramo Rossano Calabro-Mirto Crosia)",
+ "fecha_suceso": "2012-11-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Rossano Calabro",
+  "pk": "155+849",
+  "linea": "Metaponto–Reggio Calabria (tramo Rossano Calabro–Mirto Crosia)",
+  "texto": "Paso a nivel privado en el pk 155+849, localidad Toscano, junto a la S.S. 106"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "Rete Ferroviaria Italiana S.p.A."
+ ],
+ "resumen": "El 24.11.2012 a las 17:12 h, el tren regional 3753 (unidad motriz Aln 668 n.º 1077) impactó contra un vehículo Fiat Doblò que cruzaba un paso a nivel privado en el pk 155+849 de la línea Metaponto-Reggio Calabria. Los seis ocupantes del vehículo, jornaleros agrícolas de nacionalidad rumana, fallecieron todos en el lugar. El vehículo quedó completamente destrozado y la unidad motriz sufrió daños relevantes en el frontal y chasis. Se destaca que los rostri frontales de la unidad motriz evitaron que el tren remontara el vehículo y se descarrilara.",
+ "causa_directa": "La presencia del vehículo de motor sobre la vía férrea en el momento del tránsito del tren.",
+ "causas_sistemicas": "Ausencia de sistemas de protección adecuados en pasos a nivel privados por parte del gestor de infraestructura; ausencia de dispositivos de señalización óptica/acústica para alertar a conductores de vehículos del acercamiento del tren; presencia de vegetación sin podar a lo largo de la línea con reducción de visibilidad; condiciones precarias de visibilidad nocturna; enfoque exclusivamente administrativo de RFI en la gestión de pasos a nivel privados, delegando toda responsabilidad a los sujetos conveniados sin evaluación técnica de visibilidad ni velocidades.",
+ "recomendaciones": [
+  "Que la Agencia Nacional para la Seguridad Ferroviaria impulse al Gestor de infraestructura a verificar la titularidad efectiva de los sujetos conveniados para pasos a nivel privados, suprimiendo aquellos donde cese la interclusión de fincas o el interés del cruce.",
+  "Que la Agencia Nacional para la Seguridad Ferroviaria impulse al Gestor de infraestructura a evaluar el nivel de riesgo de los pasos a nivel privados restantes según visibilidad y velocidades, adoptando medidas de reducción del riesgo como limitación de velocidad o instalación de dispositivos ópticos/acústicos de señalización vial similares a los de pasos a nivel públicos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-11-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

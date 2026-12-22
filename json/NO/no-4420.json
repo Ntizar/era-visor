@@ -1,0 +1,40 @@
+{
+ "id": "no-4420",
+ "pais": "NO",
+ "erail_id": "NO-4420",
+ "md_es": "md-es/NO/2014/NO 11.11.2014 2015-08.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/08, Vei 2015/04",
+ "titulo": "Colisión entre tranvía y autobús en la cruzada Munkedamsveien / Cort Adelers gate en Oslo, 11 de noviembre de 2014",
+ "fecha_suceso": "2014-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Cruzada Munkedamsveien / Cort Adelers gate, Oslo"
+ },
+ "entidades": [
+  "Sporveien Trikken AS",
+  "Oslo Vognselskap AS",
+  "Norgesbuss AS",
+  "Nordea Finans Norge AS"
+ ],
+ "resumen": "Un autobús de línea 151 colisionó con un tranvía SL79 en la cruzada Munkedamsveien / Cort Adelers gate en Oslo. El conductor del autobús, con semáforo en rojo, decidió adelantar la línea de parada para ceder el paso a un vehículo de emergencia que se aproximaba por detrás con sirenas y luces azules activadas. Simultáneamente, el conductor del vehículo de emergencia había optado por incorporarse al carril contrario donde no había tráfico, lo cual el conductor del autobús no percibió. El tranvía tenía luz verde y colisionó con el lado izquierdo del autobús, descarrilando el primer vagón. El conductor del autobús y tres pasajeros resultaron gravemente heridos, y cinco pasajeros resultaron con heridas leves.",
+ "causa_directa": "El conductor del autobús pasó la línea de parada con semáforo en rojo para ceder el paso al vehículo de emergencia, entrando en la intersección frente al tranvía que tenía luz verde. El conductor del tranvía no percibió las luces azules ni las sirenas del vehículo de emergencia y no pudo evitar la colisión dada la corta distancia y las características de frenado del tranvía.",
+ "causas_sistemicas": "La complejidad y simultaneidad de una situación de tráfico con tres conductores (autobús, tranvía y vehículo de emergencia) que deben coordinar sus acciones bajo el mismo marco normativo pero con percepción y comprensión diferente. La presencia de un vehículo de emergencia desencadena acciones desviadas del comportamiento habitual en otros conductores. La diferencia sustancial en la capacidad de frenado entre tranvía y autobús (el tranvía necesita aproximadamente el doble de distancia de parada) no es siempre consciente para otros usuarios de la vía. Falta de formación específica sobre cómo comportarse ante vehículos de emergencia en el programa de Norgesbuss AS.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "La Comisión no formula recomendaciones de seguridad, pero señala que este caso ofrece base para aprendizaje valioso en programas de formación de conductores de vehículos de emergencia, autobús y tranvía, así como la necesidad de adaptar las evaluaciones de riesgo en entornos de tráfico exigentes que implican tanto tráfico ferroviario como carretero.",
+ "fecha": "2014-11-11",
+ "titulo_erail": "Trains collision with an obstacle, 11-11-14, Intersection between Munkedamsveien and Cort Adelers street in Oslo (Norway)",
+ "ubicacion_erail": "Intersection between Munkedamsveien and Cort Adelers street in Oslo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

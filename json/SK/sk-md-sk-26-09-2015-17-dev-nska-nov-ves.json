@@ -1,0 +1,48 @@
+{
+ "id": "sk-md-sk-26-09-2015-17-dev-nska-nov-ves",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2015/SK 26.09.2015 17_Devínska_Nová_Ves.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21229/2015/C360-SŽDD/66887",
+ "titulo": "Descarrilamiento del tren Pn 48501 PSŽ en la estación Devínska Nová Ves por sobrecalentamiento de rodamiento",
+ "fecha_suceso": "2015-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Devínska Nová Ves",
+  "provincia": null,
+  "pk": "41,695",
+  "linea": "126 A Bratislava estación central – Kúty",
+  "texto": "Vía de estación n.º 2, paso por el desvío n.º 5 en dirección a ŽST Bratislava-Lamač"
+ },
+ "entidades": [
+  "Prvá Slovenská železničná, a. s.",
+  "ŽSR – Ferrocarriles de la República Eslovaca",
+  "Železničná spoločnosť Slovensko, a. s.",
+  "Cargo Slovakia, a. s."
+ ],
+ "resumen": "El 26.09.2015 a las 15:57 h, el tren de mercancías Pn 48501 PSŽ descarriló un vagón al salir de la vía de estación n.º 2 de la estación Devínska Nová Ves. El descarrilamiento se debió al sobrecalentamiento del rodamiento y posterior torsión del eje del vagón 33 56 666 0018-4. Se produjo la rotura del tren tras el vagón n.º 21 y daños en varios vagones y en la infraestructura gestionada por ŽSR. La interrupción total de la circulación duró unas 13 horas, con un retraso acumulado de 2646 minutos en 443 trenes. Los daños ascendieron a 97 587,97 €.",
+ "causa_directa": "Sobrecalentamiento del rodamiento del vagón 33 56 666 0018-4 con posterior torsión del eje de la rueda doble, provocando el descarrilamiento del vagón. No fue posible determinar la causa raíz del sobrecalentamiento.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "ŽSR estudiará las posibilidades de instalar varios dispositivos indicadores que adviertan al empleado de circulación sobre el estado técnico deficiente del vehículo (rodamientos calientes, llantas calientes, ruedas planas, etc.), independientemente de la dirección de marcha del tren; asimismo, estudiará el seguimiento de la marcha del tren desde ambos lados.",
+  "Notificar el cumplimiento de las tareas asignadas y las medidas adoptadas al MDVRR SR antes del 31.12.2015."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.219028,
+ "lng": 16.9764291,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Devínska Nová Ves",
+ "estacion": "Devínska Nová Ves"
+}

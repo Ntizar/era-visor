@@ -1,0 +1,51 @@
+{
+ "id": "pt-md-pt-10-11-2014-ri2016-01-en-extended-summary",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2014/PT 10.11.2014 RI2016_01_EN_Extended_Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Inv_20141110",
+ "titulo": "Accidente con pasajero en Algueirão-Mem Martins, el 10/11/2014",
+ "fecha_suceso": "2014-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Algueirão-Mem Martins",
+  "provincia": null,
+  "pk": "23,1",
+  "linea": "Lisboa a Sintra",
+  "texto": "Apeadero de Algueirão-Mem Martins, km 23,1 desde Lisboa-Rossio, sentido Sintra"
+ },
+ "entidades": [
+  "IP – Infraestruturas de Portugal, SA",
+  "CP – Comboios de Portugal, EPE"
+ ],
+ "resumen": "El tren de cercanías 18807 se detuvo aproximadamente 30 metros antes del punto designado de parada en el apeadero de Algueirão-Mem Martins, dejando las últimas cuatro puertas fuera del andén. Un pasajero con discapacidad visual abrió la puerta y cayó a la cuneta desde una altura de 1,50 m, sufriendo lesiones menores y dificultades respiratorias. Durante las operaciones de rescate, el incidente fue clasificado erróneamente como caída al andén en lugar de caída a la vía, lo que impidió activar los procedimientos de emergencia y suspender la circulación, permitiendo el paso de un tren por la zona durante el rescate.",
+ "causa_directa": "La puerta no fue deshabilitada tras la parada parcial del tren fuera del andén, posiblemente por factores humanos del maquinista, permitiendo que un pasajero abriera la puerta en ubicación insegura y cayera a la cuneta.",
+ "causas_sistemicas": "El sistema de mando de puertas de las EMU serie 2300/2400 depende exclusivamente de la acción deliberada del maquinista para impedir la apertura insegura de puertas, sin salvaguardas integradas contra el fallo humano. CP no realizó evaluación de riesgos sobre este sistema ni monitorización eficaz de factores humanos del maquinista. Los procedimientos de emergencia son numerosos y ambiguos, la comunicación entre personal operativo y centros de control no es efectiva, y no hay formación práctica bajo estrés para intervenciones de emergencia.",
+ "recomendaciones": [
+  "2016/01: Al IMT asegurar que CP evalúe los riesgos para los pasajeros resultantes de la apertura de puertas automáticas en lugares inseguros e implemente medidas de mitigación.",
+  "2016/02: Al IMT asegurar que CP implemente un procedimiento operativo donde la habilitación del comando normal de puertas solo sea efectiva después de confirmar condiciones de seguridad.",
+  "2016/03: Al IMT evaluar si las recomendaciones 2016/01 y 2016/02 son relevantes para otras RUs que operan en la red ferroviaria nacional.",
+  "2016/04: Al IMT asegurar que CP establezca procedimientos para monitorizar eficazmente los factores humanos potencialmente capaces de afectar negativamente el rendimiento de los maquinistas.",
+  "2016/05: Al IMT asegurar que se evalúe y revise el marco de procedimientos operativos aplicable a emergencias para minimizar el riesgo de error.",
+  "2016/06: Al IMT asegurar que CP establezca protocolos de comunicación adecuados para situaciones de emergencia que garanticen comprensión y confirmación de acciones.",
+  "2016/07: Al IMT asegurar que CP establezca un programa de formación adecuado para el personal de emergencias, desarrollando competencias bajo estrés."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 38.7978927,
+ "lng": -9.3399843,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Algueirão-Mem Martins",
+ "estacion": "Algueirão-Mem Martins"
+}

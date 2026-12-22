@@ -1,0 +1,52 @@
+{
+ "id": "gb-md-070430-r112007-huntingdon2-15022006",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/070430_R112007_Huntingdon2_15022006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "11/2007",
+ "titulo": "Incidente de puerta de tren en la estación de Huntingdon: miembro del público atrapado en la puerta y arrastrado, 15/02/2006",
+ "fecha_suceso": "2006-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Huntingdon",
+  "provincia": null,
+  "pk": null,
+  "linea": "Londres (Kings Cross) – Peterborough – York",
+  "texto": "Andén dos de la estación de Huntingdon, a casi 59 millas (95 km) de Londres Kings Cross"
+ },
+ "entidades": [
+  "West Anglia and Great Northern Ltd.",
+  "First Capital Connect",
+  "Network Rail",
+  "RSSB"
+ ],
+ "resumen": "El 15 de febrero de 2006, un miembro del público que se despedía de un pasajero en el andén dos de la estación de Huntingdon quedó atrapado por el borde de su abrigo en la puerta delantera del tercer vehículo del tren 1P71 (servicio WAGN de las 15:44 h de Peterborough a Kings Cross). El tren partió con la persona aún atrapada y esta fue arrastrada a lo largo del andén antes de caer entre el tren y el borde del andén, sufriendo lesiones graves en el brazo y la mano izquierdos. El conductor no detectó a tiempo la situación a pesar de los monitores CCTV del sistema DOO. El tren continuó 2,5 km hasta detenerse en St Neots.",
+ "causa_directa": "El conductor del tren 1P71 arrancó desde el andén dos de la estación de Huntingdon con un miembro del público atrapado en una puerta.",
+ "causas_sistemicas": "Las acciones de la persona lesionada mientras la puerta se cerraron aumentaron la probabilidad de que su ropa quedara atrapada. El diseño del sello y las fuerzas de cierre de la puerta de la Clase 365 permitieron que la tela quedara atrapada sin posibilidad de extracción. El interbloqueo de la puerta permitió su activación con la tela atrapada. La posición de parada del tren redujo el contraste de imagen en los monitores DOO. Otra persona en el andén pudo haber oscurecido parcialmente la visión del conductor de la persona atrapada. El conductor no interpretó como inusual la presencia de una persona junto al lateral del tren.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: FCC): Revisar la formación del maquinista para aumentar el énfasis en la alineación correcta de la unidad con la posición de visualización óptima del conjunto de monitores DOO e identificar las acciones a tomar si se observa una persona en las inmediaciones del lateral del tren.",
+  "Recomendación 2 (destinatario: Network Rail): Asegurar que la especificación para sustitución y nuevos monitores CCTV requiera un contraste de imagen mejorado cuando se observen desde un ángulo, considerando la variación en el rendimiento de frenado del maquinista.",
+  "Recomendación 3 (destinatarios: HSBC y FCC): Revisar conjuntamente el diseño del sello de las puertas de la Clase 365 y el mecanismo de control para reducir las fuerzas de cierre y facilitar la extracción de objetos atrapados.",
+  "Recomendación 4 (destinatario: Network Rail): Revisar la posición de las cámaras CCTV asociadas al sistema DOO en la estación de Huntingdon para minimizar la obstrucción de la visión del maquinista de pasajeros en otras puertas.",
+  "Recomendación 5 (destinatario: RSSB): Revisar la Norma del Grupo Ferroviario GM/RT2473 en términos de la correlación entre la prueba de extracción de obstáculos, el diseño del sello y las fuerzas necesarias para extraer objetos atrapados.",
+  "Recomendación 6 (destinatario: FCC): Revisar y modificar si es necesario la señalización y los controles de salidas de emergencia en las puertas de la Clase 365 para garantizar la reacción óptima de los pasajeros en una emergencia, en consulta con ATOC."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3288086,
+ "lng": -0.1924714,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Huntingdon",
+ "estacion": "Huntingdon"
+}

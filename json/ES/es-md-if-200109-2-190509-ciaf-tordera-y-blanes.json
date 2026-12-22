@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-200109-2-190509-ciaf-tordera-y-blanes",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-200109-2-190509-CIAF_TORDERA Y BLANES.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0004/2009",
+ "titulo": "Arrollamiento de una persona en plena vía entre Tordera y Blanes (Barcelona)",
+ "fecha_suceso": "2009-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Tordera",
+  "provincia": "Barcelona",
+  "pk": "64,810",
+  "linea": "276 Barcelona Sagrera a Macanet-Massanes",
+  "texto": "Plena vía, entre Tordera y Blanes, tramo Blanes – Maçanet Massanes, PK 64,810"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 20 de enero de 2009 a las 13:46, el tren de cercanías 25630 de Renfe Operadora, procedente de Tordera con dirección a Blanes, arrolló en plena vía a un hombre de 80 años que intentaba cruzar la línea por un punto donde existió antiguamente un paso a nivel suprimido. El maquinista hizo uso del silbato y del freno de emergencia pero no pudo evitar el accidente. La víctima falleció en el acto. No se produjeron daños materiales.",
+ "causa_directa": "Invasión del galibo de la vía por la víctima cuando pasaba el tren 25630. La persona cruzaba por el lugar en el que hubo un paso a nivel ya suprimido, aunque todavía quedaban marcas de su señalización de carretera.",
+ "causas_sistemicas": "Existencia de restos de señalización de un antiguo paso a nivel suprimido que podían inducir a error a peatones. Vegetación densa en el punto de acceso a la vía que disminuía la visibilidad.",
+ "recomendaciones": [
+  "Retirada de todas las señales vinculadas al paso a nivel que ya fue suprimido. (Destinatario: DGF)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "uk-1209",
+ "pais": "GB",
+ "erail_id": "UK-1209",
+ "md_es": "md-es/UK/2011/120705_R132012_Warren_Street_11072011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13/2012",
+ "titulo": "Tren partió con las puertas abiertas en la estación Warren Street, Línea Victoria, Metro de Londres",
+ "fecha_suceso": "2011-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Warren Street",
+  "provincia": "Gran Londres",
+  "pk": null,
+  "linea": "Línea Victoria",
+  "texto": "Estación subterránea Warren Street, dirección norte (hacia Seven Sisters), túnel inmediatamente más allá del final del andén"
+ },
+ "entidades": [
+  "London Underground Limited (LUL)",
+  "Transport for London",
+  "Bombardier Transportation"
+ ],
+ "resumen": "Un tren de pasajeros de la Línea Victoria del Metro de Londres partió de la estación Warren Street con todas las puertas del salón abiertas en el lado del andén. El operador había desactivado previamente el enclavamiento de puertas del tren y no pudo restablecer el sistema de borde sensible activado desde la estación anterior (Oxford Circus). Cuando el tren alcanzó 8 km/h, un sistema de seguridad cerró automáticamente las puertas, pero ya había entrado en el túnel con el primer juego de puertas abiertas. No hubo heridos.",
+ "causa_directa": "El operador del tren omitió cerrar las puertas antes de partir tras haber desactivado el enclavamiento de puertas del tren. La modificación que permitía anular un sistema de borde sensible activado cambió el funcionamiento de una luz indicadora, lo que probablemente indujo a error al operador.",
+ "causas_sistemicas": "Deficiencias en el proceso de gestión del cambio de ingeniería de LUL al introducir la modificación de anulación del borde sensible; falta de evaluación adecuada de riesgos de diseño; deficiencias en la competencia del operador para responder a eventos fuera de lo ordinario; instrucciones insuficientes sobre cómo actuar ante activaciones del sistema de borde sensible.",
+ "recomendaciones": [
+  "Revisar las instrucciones sobre la acción que los operadores deben adoptar en caso de activación del sistema de borde sensible, incluyendo opciones disponibles, circunstancias para usar la anulación y adecuación de la información del TCMS. Destinatario: LUL.",
+  "Revisar por qué no se siguieron las buenas prácticas de gestión del cambio de ingeniería durante la modificación de anulación del borde sensible y por qué los controles no identificaron las deficiencias de diseño. Destinatario: LUL.",
+  "Revisar el sistema de gestión de competencias para identificar operadores incapaces de responder correctamente a eventos fuera de lo ordinario y eliminar deficiencias de competencia identificadas. Destinatario: LUL.",
+  "Revisar cómo y en qué circunstancias los operadores deberían solicitar asistencia operativa o técnica tras defectos en servicio, e implementar cambios necesarios. Destinatario: LUL."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-07-11",
+ "titulo_erail": "Accident to persons caused by RS in motion, 11/07/2011, Warren Street station (United Kingdom)",
+ "ubicacion_erail": "Warren Street station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5246057,
+ "lng": -0.1377493,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Warren Street",
+ "estacion": "Warren Street"
+}

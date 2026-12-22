@@ -1,0 +1,45 @@
+{
+ "id": "no-5464",
+ "pais": "NO",
+ "erail_id": "NO-5464",
+ "md_es": "md-es/NO/2017/NO 03.10.2017 2018-07 Thamshavnbanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/07",
+ "titulo": "Descarrilamiento de un tren de pasajeros en la estación de Svorkmo de la Thamshavnbanen, Noruega",
+ "fecha_suceso": "2017-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Svorkmo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Thamshavnbanen",
+  "texto": "A unos 300 metros de la salida de la estación de Svorkmo en dirección a Løkken, en una curva con pendiente"
+ },
+ "entidades": [
+  "Museene i Sør-Trøndelag AS (MiST), departamento Orkla Industrimuseum",
+  "Fundación Orkla Industrimuseum"
+ ],
+ "resumen": "El 3 de octubre de 2017, el tren de museo 344, compuesto por una locomotora de dos ejes y dos vagones de pasajeros con 32 pasajeros a bordo (incluidos 28 alumnos de escuela primaria), descarriló a unos 30 km/h en la estación de Svorkmo de la Thamshavnbanen. El descarrilamiento se debió a la expansión del ancho de vía causada por la mala calidad de las traviesas de madera de los años 1950, cuyos clavos no ofrecían suficiente sujeción para resistir las fuerzas laterales del material rodante en curva. En el momento del accidente quedaban pendientes de sustitución unas 8 500 traviesas en un tramo de 5,9 km. No se habían establecido criterios de aceptación ni límites de tolerancia para la inspección de objetos críticos para la seguridad.",
+ "causa_directa": "Expansión del ancho de vía en una curva con pendiente debido a que los clavos de raíl no tenían suficiente sujeción en las traviesas de madera antiguas para resistir las cargas laterales del locomotor de dos ejes, provocando que la locomotora y los vagones cayeran entre los raíles.",
+ "causas_sistemicas": "Las traviesas en el lugar del descarrilamiento no se habían sustituido pese a ser de baja calidad y antiguo fabricado (década de 1950). No existía un plan de explotación y mantenimiento documentado. No se habían establecido criterios de aceptación ni límites de tolerancia para la inspección de elementos marcados con S (objetos críticos para la seguridad), por lo que la aprobación o no dependía de la valoración discrecional del inspector.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2018/10T: La Autoridad Ferroviaria Noruega debe solicitar a Museene i Sør-Trøndelag AS que revise y mejore el procedimiento de inspección y mantenimiento de elementos marcados con S."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-10-03",
+ "titulo_erail": "Train derailment, 03-10-17, Svorkmo (Norway)",
+ "ubicacion_erail": "Svorkmo",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.1688973,
+ "lng": 9.7478408,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Svorkmo",
+ "estacion": "Svorkmo"
+}

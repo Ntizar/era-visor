@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c2-08r-datasummary-010308",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C2-08R-DataSummary-010308.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren de mercancías en vía industrial de Kemira Oy en Kokkola Ykspihlaja",
+ "fecha_suceso": "2008-03-01",
+ "tipo_informe": "otro",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kokkola Ykspihlaja",
+  "provincia": null,
+  "pk": null,
+  "linea": "vía industrial de Kemira Oy",
+  "texto": "Vía industrial de Kemira Oy, Kokkola Ykspihlaja"
+ },
+ "entidades": [
+  "Kemira Oy"
+ ],
+ "resumen": "El 1 de marzo de 2008 a las 6:12 se descarriló una unidad de maniobras compuesta por una locomotora diésel Dv12 y 19 vagones cisterna cargados con ácido fosfórico en la vía industrial de Kemira Oy en Kokkola Ykspihlaja. No hubo heridos ni fallecidos; los tres miembros de la tripulación resultaron ilesos. El material rodante no sufrió daños, aunque se sustituyeron los juegos de ruedas del bogie descarrilado. El aparato de enclavamiento de vía (derailer) resultó dañado.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

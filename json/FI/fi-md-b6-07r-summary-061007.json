@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-b6-07r-summary-061007",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/B6-07R-Summary-061007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre automóvil y tren Pendolino en paso a nivel de Perälä, Kempele, Finlandia",
+ "fecha_suceso": "2007-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrobothnia del Norte",
+  "pk": null,
+  "linea": "Oulu–Helsinki",
+  "texto": "Paso a nivel de Perälä, en Kempele, sobre Sohjanantie"
+ },
+ "entidades": [],
+ "resumen": "El 6 de octubre de 2007 un automóvil colisionó con el tren Pendolino 52 en ruta de Oulu a Helsinki en el paso a nivel de Perälä, en Kempele (Finlandia). El conductor del automóvil no se detuvo en la señal STOP y fue arrollado por el tren, que circulaba a 140 km/h. El automóvil quedó atrapado bajo la parte delantera del tren y fue arrastrado 592 metros hasta la parada. El conductor falleció; los pasajeros y tripulantes resultaron ilesos. Los daños totales ascendieron a 132.000 €.",
+ "causa_directa": "El conductor del automóvil entró en el paso a nivel sin detenerse, probablemente al no haber observado el tren que se aproximaba por la izquierda, posiblemente distraído por un giro equivocado y por buscar un lugar para dar la vuelta en un entorno desconocido.",
+ "causas_sistemicas": "Sohjanantie no estaba equipada con señales de advertencia adecuadas ni antes ni en el paso a nivel. La vegetación entre la carretera y la vía dificultaba la visibilidad tanto de la vía como del tren que circulaba paralelo a la carretera.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Perälä o sustituirlo por un enlace (destinatario: autoridades ferroviarias/infraestructuras)",
+  "Rediseñar la estructura inferior delantera del tren para impedir que los automóviles queden encajados debajo (medida preventiva contra descarrilamientos)",
+  "Equipar Sohjanantie con las señales de advertencia adecuadas (medida provisional)",
+  "Equipar el paso a nivel con pórticos (medida provisional)",
+  "Eliminar periódicamente la vegetación excesiva entre la carretera y la vía (medida provisional)",
+  "Equipar la locomotora con GPS y localización automática de teléfono móvil para mejorar la localización de accidentes (apoyo a propuesta del Centro de Respuesta a Emergencias del Norte de Ostrobothnia y Kainuu)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-10-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

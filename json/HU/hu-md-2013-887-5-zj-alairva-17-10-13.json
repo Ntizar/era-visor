@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2013-887-5-zj-alairva-17-10-13",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/2013-887-5-zj_alairva_17-10-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-0887-5",
+ "titulo": "Descarrilamiento de trenes en la estación Vörösmarty tér (línea M1 metro de Budapest)",
+ "fecha_suceso": "2013-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vörösmarty tér",
+  "provincia": null,
+  "pk": null,
+  "linea": "M1 (Millfav)",
+  "texto": "Estación terminal de la línea M1 de metro de Budapest, sector de agujas con desvíos n.º 1 y 2"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 17 de octubre de 2013 un tren sin pasajeros de la línea M1 descarriló al salir de la vía de maniobras hacia el andén de embarque en la estación terminal Vörösmarty tér de Budapest. En las dos semanas siguientes se produjeron dos descarrilamientos similares en el mismo sector de agujas (días 30 y 31 de octubre). La investigación atribuyó los tres descarrilamientos a la interacción desfavorable entre la vía y el material rodante, causada por la fricción excesiva entre ruedas recién torneadas y cantos de rodadura en curvas de radio muy reducido, agravada por la ineficacia del dispositivo de lubricación de pestaña en esa zona. No hubo heridos ni daños graves.",
+ "causa_directa": "La fricción desfavorable entre las ruedas recién torneadas (en fase de rodaje) y los cantos de rodadura al circular por curvas de pequeño radio aumentó hasta tal punto que las ruedas se agarraron a los cantos de rodadura y descarrilaron. El dispositivo de lubricación instalado en los vehículos no se hacía efectivo en la zona de agujas por su diseño.",
+ "causas_sistemicas": "La geometría del sector de agujas (radios de 50/25 m) generaba fuerzas de compresión elevadas entre rueda y raíl imposibles de modificar sin gran coste. La ausencia de lubricación en esa zona, combinada con el torneado reciente de ruedas que podía aumentar la rugosidad superficial, creó un escenario de riesgo recurrente.",
+ "recomendaciones": [
+  "BA2013-887-5-01A: El KBSZ propone a la Autoridad Nacional de Transporte la revisión de la actual tecnología de lubricación de raíles en la zona de agujas de Vörösmarty tér y su modificación si es necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Autoridad Nacional de Transporte no estuvo de acuerdo con la causa atribuida al descarrilamiento, pero la BKV Zrt. ejecutó la recomendación sustituyendo 8 apartadores e instalando un dispositivo de lubricación lateral en la zona de agujas. Tras la ejecución, los descarrilamientos no se repitieron.",
+ "fecha": "2013-10-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4966148,
+ "lng": 19.0501274,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vörösmarty tér",
+ "estacion": "Vörösmarty tér"
+}

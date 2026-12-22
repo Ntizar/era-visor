@@ -1,0 +1,38 @@
+{
+ "id": "cz-462",
+ "pais": "CZ",
+ "erail_id": "CZ-462",
+ "md_es": "md-es/CZ/2008/Investigation_report-14052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1513/2008/DI",
+ "titulo": "Colisión del tren de mercancías 60570 con un camión en paso a nivel entre Neratovice y Úžice (línea 532A)",
+ "fecha_suceso": "2008-05-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Neratovice – Úžice",
+  "provincia": null,
+  "pk": "11,006",
+  "linea": "532A Neratovice – Kralupy nad Vltavou",
+  "texto": "Paso a nivel activo sin barreras (PZZ categoría PZS 3 SBI) en vía única, pk 11,006, entre las estaciones de Neratovice y Úžice"
+ },
+ "entidades": [
+  "Ceske Drahy, a. s.",
+  "CD Cargo, a. s."
+ ],
+ "resumen": "El 14 de mayo de 2008 a las 20:29, el tren de mercancías Pn 1 nsl 60570 colisionó con un camión Scania P 380 con remolque cargado con mercancías peligrosas que entró indebidamente en el paso a nivel del pk 11,006 entre Neratovice y Úžice. El conductor del camión no reaccionó a la señal de advertencia del paso a nivel ni a la indicación sonora del maquinista. En la colisión, la locomotora y tres vagones descarrilaron y se produjo una fuga de unos 500 litros de gasóleo. No hubo fallecidos pero sí un herido grave (mecánico de locomotora). El daño total ascendió a 14 115 844 CZK.",
+ "causa_directa": "Falta de ceder el paso por parte del vehículo rodado al tráfico ferroviario en el paso a nivel en un momento en que estaba cerrado para los usuarios de la vía pública. El conductor del camión infringió la preferencia del tráfico ferroviario sobre el tráfico en vías públicas.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2008-05-14",
+ "titulo_erail": "Level crossing accident, 14/05/2008, Active level crossing (equipped with warning lights), km 11.006, between Neratovice and Uzice stations (Czech Republic)",
+ "ubicacion_erail": "Active level crossing (equipped with warning lights), km 11.006, between Neratovice and Uzice stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

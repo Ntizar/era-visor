@@ -1,0 +1,50 @@
+{
+ "id": "uk-0125",
+ "pais": "GB",
+ "erail_id": "UK-0125",
+ "md_es": "md-es/UK/2012/131003_R202013_Bulwell_06082012.md",
+ "modelo": "qwen4-max",
+ "expediente": "20/2013",
+ "titulo": "Atropello de un inspector fuera de vía por el tren 2W06 cerca de la estación de Bulwell, Nottingham",
+ "fecha_suceso": "2012-08-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Bulwell",
+  "provincia": "Nottingham",
+  "pk": null,
+  "linea": "Línea de Mansfield (up-down), parte de la línea Robin Hood de Network Rail",
+  "texto": "Unos 55 m más allá de Bulwell South Junction (128 millas 65 cadenas) y unos 140 m antes del extremo sur (Nottingham) de la plataforma de la estación de Bulwell (128 millas 76 cadenas); vía única con circulación en ambos sentidos más allá de la bifurcación"
+ },
+ "entidades": [
+  "Network Rail",
+  "East Midlands Trains",
+  "Nottingham Express Transit (NET)"
+ ],
+ "resumen": "A las 09:31 del 6 de agosto de 2012, el tren 2W06 (servicio 09:25 Nottingham–Worksop) atropelló e hirió gravemente a un inspector fuera de vía de Network Rail que realizaba una inspección a pie de la vegetación junto a la vía en la línea de Mansfield, cerca de la estación de Bulwell. El trabajador estaba de pie demasiado cerca de la vía y su conciencia situacional se había reducido al concentrarse en determinar su posición y en elementos de la inspección. Trabajaba en una línea abierta al tráfico con un sistema de trabajo seguro planificado previamente que resultó inadecuado para esa ubicación y tarea; con un sistema apropiado el accidente se habría evitado. No hubo daños en el tren ni en la infraestructura y la línea se reabrió al servicio normal a las 14:30 del mismo día.",
+ "causa_directa": "El inspector fuera de vía fue atropellado porque estaba de pie demasiado cerca de la vía, con una conciencia de su ubicación reducida por estar concentrado en determinar su posición y, posiblemente, en elementos de la inspección.",
+ "causas_sistemicas": "El sistema de trabajo seguro implementado era inadecuado para la ubicación y la tarea, y su forma de implementación impidió que el inspector detectara la inadecuación; la información de apoyo no destacaba eficazmente por qué era inadecuado. La planificadora que lo preparó no conocía la ubicación, la información de apoyo era poco clara o inviable de usar dada su carga de trabajo. Se había convertido en práctica habitual en la sección fuera de vía planificar e implementar el sistema menos protector para inspecciones de vegetación, debido a una gama limitada de sistemas disponibles y a un acuerdo informal contrario a las normas de Network Rail. Los altos directivos lo desconocían por recibir datos de monitorización de seguridad inexactos; la elevada carga de trabajo de los planificadores también fue un factor.",
+ "recomendaciones": [
+  "Network Rail: proporcionar al personal información sobre qué sistemas de trabajo se han considerado apropiados para determinadas ubicaciones",
+  "Network Rail: monitorizar qué tipos de sistema de trabajo se están utilizando",
+  "Network Rail: revisar los recursos disponibles en las secciones fuera de vía para planificar y aprobar sistemas de trabajo",
+  "Network Rail: revisar cómo se implementaron las medidas adoptadas previamente para mejorar la gestión de los sistemas de trabajo",
+  "Network Rail: proporcionar al personal información sobre los tiempos de aviso requeridos al trabajar de forma individual"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Lecciones aprendidas clave: cumplir la norma de Network Rail en la planificación, aprobación y verificación de los sistemas de trabajo; y tratar inicialmente como accidente todo incidente en que un tren atropelle algo al pasar junto a personas que trabajan en o cerca de la vía.",
+ "fecha": "2012-08-06",
+ "titulo_erail": "Accident to persons caused by RS in motion, 06/08/2012, Near Bulwell station, Nottingham (United Kingdom)",
+ "ubicacion_erail": "Near Bulwell station, Nottingham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.9990335,
+ "lng": -1.195625,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bulwell",
+ "estacion": "Bulwell"
+}

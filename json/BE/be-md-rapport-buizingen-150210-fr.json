@@ -1,0 +1,51 @@
+{
+ "id": "be-md-rapport-buizingen-150210-fr",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2010/rapport_Buizingen-150210-FR.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre los trenes E3678 y E1707 en Buizingen (Bélgica), 15 de febrero de 2010",
+ "fecha_suceso": "2010-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Buizingen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 96",
+  "texto": "Entre la estación de Hal y el PANG de Buizingen, vía A de la línea 96, cerca de la señal H-E.1 a 335 m de los andenes de Buizingen"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 15 de febrero de 2010 a las 8h28, los trenes de cercanías E3678 (Lovaina–Braine-le-Comte) y E1707 (Quiévrain–Liège/Bruselas-Mediocentro), explotados por SNCB, colisionaron casi frontalmente entre la estación de Hal y el PANG de Buizingen, en la línea 96. El tren E3678, tras parar en el andén del PANG de Buizingen, reanudó la marcha con aceleración máxima superando la señal H-E.1 que estaba en rojo, a unos 60 km/h. El maquinista se percató de la presencia del tren E1707 en su vía, activó el claxon y el freno de emergencia, pero la colisión fue inevitable.",
+ "causa_directa": "El tren E3678 superó la señal H-E.1, que permaneció en rojo durante toda la parada, la puesta en marcha y la aceleración del tren. El conductor no frenó al pasar la señal de advertencia C-D.1 en doble amarillo ni reaccionó ante la señal principal en rojo.",
+ "causas_sistemicas": "Subestimación del riesgo de franqueo de señales en la red belga. Ausencia de dispositivos de supervisión automática de velocidad capaces de impedir el paso de una señal cerrada en los trenes equipados solo con sistemas Gong-Sifflet/MEMOR. Deficiencias en el SGS: falta de análisis sistemático del riesgo asociado al franqueo de señales en la última década. Falta de lámpara de memorización en la cabina para señales rojas. Interfaz insuficiente entre los distintos actores presentes en la infraestructura.",
+ "recomendaciones": [
+  "Instalación de una lámpara de memorización en los vehículos equipados con el sistema Gong-Sifflet (SNCB)",
+  "Aceleración del programa de inversiones TBL1+ (SNCB)",
+  "Aceleración de las inversiones en ETCS (SNCB)",
+  "Modificación del material rodante equipado con el sistema Gong-Sifflet (Infrabel)",
+  "Proyecto de modificación del Fascículo RGPS (SNCB)",
+  "Prevención de los franqueos de señales mediante estrategias específicas (SNCB e Infrabel)",
+  "Análisis de riesgos sobre el caso de los pórticos, olvido del Doble Amarillo y señal servida a más de 300 m (Infrabel)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7513515,
+ "lng": 4.2583879,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Buizingen",
+ "estacion": "Buizingen"
+}

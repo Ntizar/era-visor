@@ -1,0 +1,48 @@
+{
+ "id": "de-md-de-6335-002-niederlahnstein-extract-in-en",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-6335 -002_Niederlahnstein_extract in EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de vagones cisterna DGS 49077 en la estación de Niederlahnstein (Alemania)",
+ "fecha_suceso": "2020-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Niederlahnstein",
+  "provincia": null,
+  "pk": null,
+  "linea": "enlace de vía única W 35 – W 18",
+  "texto": "Estación de Niederlahnstein, enlace de vía única entre agujas 35 y 18, sentido Róterdam–Basilea"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Deutsche Bahn"
+ ],
+ "resumen": "El 30/08/2020 a las ~18:35 h, el tren de vagones cisterna DGS 49077, cargado con diésel, descarriló en la estación de Niederlahnstein durante el trayecto de Róterdam a Basilea. La unidad de tracción y ocho vagones cisterna descarrilaron; seis volcaron y dos sufrieron perforaciones en la pared de la cisterna por impacto de los topes, provocando fugas de diésel y contaminación del suelo. El descarrilamiento se debió al sobrepaso de los topes entre la UT y el primer vagón, causado por una geometría de vía no conforme a las normas de DB combinada con la superación de la velocidad señalizada de 40 km/h hasta 62 km/h.",
+ "causa_directa": "Sobrepaso de los topes entre la unidad de tracción y el primer vagón cisterna, causado por la geometría de la vía no permitida según las normas de DB (radio r=150 m en lugar de r=190 m) en combinación con la superación de la velocidad señalizada de 40 km/h hasta 62 km/h, facilitada por las fuerzas compresivas longitudinales de la frenada y el estado degradado de la superestructura del enlace de vía única.",
+ "causas_sistemicas": "Instalación no autorizada de una curva con radio reducido sin procedimiento de aprobación interno ni necesidad topográfica; procedimientos de inspección inadecuados basados exclusivamente en evaluación visual que no detectaban desviaciones geométricas; estrategia de mantenimiento no ajustada a las características especiales de la trazada; entrada incorrecta de datos del tren en el equipo PZB impidiendo el frenado automático; deficientes procesos de supervisión del maquinista por parte de la empresa ferroviaria, externalizados a un proveedor sin controles adecuados; falta de comunicación de irregularidades del maquinista entre empresas ferroviarias; ausencia de un sistema normalizado de número de conductor para la identificación en el dispositivo PZB.",
+ "recomendaciones": [
+  "Recomendación 05/2022 (destinatario: Autoridad de seguridad / Empresa ferroviaria): Ajustar estrictamente las directrices de velocidad y prestar mayor atención a la correcta operación de los dispositivos de seguridad por parte del conductor durante la supervisión corporativa y oficial.",
+  "Recomendación 06/2022 (destinatario: Autoridad de seguridad / DB Netz AG): Examinar y, en caso necesario, mejorar el procedimiento de inspección de la superestructura en «otras vías principales» para gestionar los riesgos de mantenimiento conforme al Reglamento Delegado (UE) 2018/762 Anexo II punto 5.2.4.",
+  "Recomendación 07/2022 (destinatario: Autoridad de seguridad / Empresa ferroviaria): Plantear la introducción de un número de conductor estandarizado e individualmente asignado con el fin de mejorar/permitir la supervisión del personal por parte de las empresas ferroviarias y las autoridades de supervisión.",
+  "Recomendación 08/2022 (destinatario: Autoridad de seguridad / Propietario del vagón): Plantear la posibilidad de equipar los vagones cisterna con características de seguridad adicionales con el fin de limitar las pérdidas consecuentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-08-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3163608,
+ "lng": 7.5994894,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Niederlahnstein",
+ "estacion": "Niederlahnstein"
+}

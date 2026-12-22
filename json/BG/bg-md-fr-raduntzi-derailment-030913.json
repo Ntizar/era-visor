@@ -1,0 +1,45 @@
+{
+ "id": "bg-md-fr-raduntzi-derailment-030913",
+ "pais": "BG",
+ "erail_id": null,
+ "md_es": "md-es/BG/2013/FR_Raduntzi_Derailment-030913.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un coche del tren rápido internacional nº 465 en la estación de Raduntsi el 03.09.2013",
+ "fecha_suceso": "2013-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Raduntsi",
+  "provincia": null,
+  "pk": "212+292",
+  "linea": "Gorna Oryahovitsa – Dabovo (dirección Bucarest–Estambul)",
+  "texto": "3ª vía de entrada-salida de la estación de Raduntsi, cerca del aparato de cambio nº 3, pk 212+220 a 212+292"
+ },
+ "entidades": [
+  "BDZ – Servicios de Pasajeros EOOD",
+  "Compañía Nacional de Infraestructura Ferroviaria (NRIC)",
+  "Ferrocarriles turcos",
+  "Ferrocarriles rumanos"
+ ],
+ "resumen": "El 03.09.2013, el tren rápido internacional nº 465 (Bucarest–Estambul) descarriló el primer bogie del coche-cama nº 51 75 5040 012-4 al pasar en tránsito por la 3ª vía de la estación de Raduntsi a 25 km/h. El descarrilamiento se produjo al superar una junta no radial con hundimiento oculto bajo carga, justo antes del punto de sobreelevación del cambio nº 3. La lengüeta del cambio perforó el suelo del coche y penetró en los compartimentos n.º 8 y n.º 9, que estaban vacíos. Los pasajeros fueron trasladados al tercer coche y el tren continuó hacia Estambul con 86 minutos de retraso.",
+ "causa_directa": "La junta no radial con un quiebre bruscamente pronunciado en el carril derecho permitía una compactación desigual bajo carga; el hundimiento oculto de la junta apoyada antes del punto de sobreelevación superó los estándares aceptables, aumentando el ataque lateral de la primera pareja de ruedas (rueda derecha) 2,50 m después de la junta.",
+ "causas_sistemicas": "El peralte H=45 mm no cumplía los parámetros de la curva en el punto de sobreelevación; existían intervalos desiguales en el radio de la curva en planta y perfil 20 m antes y después del punto de sobreelevación; faltaba una base de datos actualizada sobre la posición geométrica de la vía 3 y los datos de inicio y fin de la transición del peralte; no se cumplieron los requisitos del Reglamento nº 58 art. 43 ni los arts. 31 y 32 del Reglamento de Explotación Técnica de la Infraestructura Ferroviaria; no había pasaporte técnico para el desvío nº 3.",
+ "recomendaciones": [
+  "El Director General de NRIC debe ordenar una inspección de la vía entre las estaciones de Gorna Oryahovitsa y Dabovo para verificar el encadenamiento y referenciación de la vía y corregirlos donde no correspondan a la situación real.",
+  "El Director General de NRIC debe ordenar un examen de la geometría de los trazados ferroviarios en planta y alzado en todas las vías de llegada y salida de zonas de estación por las que circulan trenes de pasajeros y mercancías, basándose en información del laboratorio de registro de vía.",
+  "El órgano de control de NRIC debe llevar a cabo un control continuo de los parámetros medidos por el personal de mantenimiento permanente de la vía en estado descargado para verificar su cumplimiento normativo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

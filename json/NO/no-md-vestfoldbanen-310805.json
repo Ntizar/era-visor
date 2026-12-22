@@ -1,0 +1,45 @@
+{
+ "id": "no-md-vestfoldbanen-310805",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2005/Vestfoldbanen-310805.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 11/2006",
+ "titulo": "Colisión entre el tren 873 y un camión en un paso a nivel privado en la línea de Vestfold entre Sem y Stokke",
+ "fecha_suceso": "2005-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "124,115",
+  "linea": "Línea de Vestfold (Vestfoldbanen)",
+  "texto": "Paso a nivel privado sin protección entre las estaciones de Sem y Stokke"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket",
+  "Containerservice AS"
+ ],
+ "resumen": "El 31 de agosto de 2005, el tren intercity 873 embistió a un camión Volvo FH12 con un contenedor cargado con unas 12 toneladas de grano que se había detenido en un paso a nivel privado sin protección entre las estaciones de Sem y Stokke. El camión no logró cruzar el paso a nivel porque las ruedas motrices patinaron sobre la cabeza del raíl y quedó partido en dos tras la colisión. Se produjo un incendio en la cabina de la locomotora y en la cabina del camión. El maquinista dio la señal 'Tren en aproximación' e inició frenada de emergencia, pero no pudo evitar la colisión. El responsable a bordo evacuó eficazmente el tren.",
+ "causa_directa": "El camión no logró entrar con las ruedas motrices en la traviesa central y continuar a través del paso a nivel. Las ruedas motrices quedaron patinando contra la cabeza del raíl porque el salto hasta la cabeza del raíl era demasiado alto o porque los pernos del tirante estabilizador del bogie mordían la cabeza del raíl y frenaban el avance.",
+ "causas_sistemicas": "El paso a nivel no estaba equipado con traviesas laterales conforme al reglamento técnico JD 530 cap. 12. Jernbaneverket no había llegado a ningún acuerdo con el propietario sobre restricciones de uso del paso a nivel. La señal 67B 'Señal de información para pasos a nivel' no estaba instalada en ninguna dirección. Los requisitos de visibilidad para pasos a nivel agrícolas poco utilizados estaban muy por debajo de lo necesario para vehículos grandes. En el área hay 6 pasos a nivel en un radio de 1 km que podrían haberse suprimido o renovado.",
+ "recomendaciones": [
+  "Recomendación JB n.º 9/2006: A Statens jernbanetilsyn que solicite a Jernbaneverket que se asegure de que mantiene todos los tipos de pasos a nivel en el estado descrito en la normativa técnica.",
+  "Recomendación JB n.º 10/2006: A Statens jernbanetilsyn que solicite a Jernbaneverket que valore formalizar un sistema que permita a los usuarios de pasos a nivel no asegurados contactar con Jernbaneverket para asegurarse de que es seguro cruzar.",
+  "Recomendación JB n.º 11/2006: A Statens jernbanetilsyn que solicite a Jernbaneverket que evalúe el estado y corrija las posibles desviaciones en la señalización de los pasos a nivel no asegurados, de modo que cumplan con el Reglamento de señales.",
+  "Recomendación JB n.º 12/2006: A Statens jernbanetilsyn que solicite a NSB AS que valore la necesidad de instalar iluminación de emergencia en la sala de máquinas y máscaras de escape o de respiración en la locomotora.",
+  "Recomendación JB n.º 13/2006: Al Ministerio de Transportes que tome la iniciativa de garantizar la financiación de la continuación del trabajo de fusión y cierre de pasos a nivel no asegurados y de la actualización de los pasos a nivel restantes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

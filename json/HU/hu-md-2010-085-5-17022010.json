@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2010-085-5-17022010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-085-5-17022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-085-5",
+ "titulo": "Colisión entre tren y automóvil en paso a nivel AS72 entre Kiskunfélegyháza y Galambos (Hungría)",
+ "fecha_suceso": "2010-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kővágóér",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 155",
+  "texto": "Paso a nivel AS72 protegido por semáforos, junto al apeadero de Kővágóér, entre las estaciones de Kiskunfélegyháza y Galambos"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 17 de febrero de 2010, el automotor del tren de viajeros de larga distancia n.º 7807-2 colisionó con un turismo en el paso a nivel AS72, situado junto al apeadero de Kővágóér. El vehículo había ignorado la señal luminosa roja intermitente del paso a nivel y giró bruscamente a la izquierda frente al tren. Los dos ocupantes del automóvil fallecieron en el lugar. El tren sufrió daños menores y la vía estuvo cerrada durante 1 hora y 40 minutos.",
+ "causa_directa": "El conductor del vehículo ignoró la barrera luminosa que mostraba una luz roja intermitente y se adentró en el paso a nivel, colisionando con el tren. La causa se atribuye a un factor humano relacionado con el conductor del vehículo.",
+ "causas_sistemicas": "La atención del conductor se embotó debido a los estímulos monótonos de circular con la vía férrea paralela durante kilómetros, y debió ejecutar repentinamente dos maniobras contradictorias y complejas. Las señales de advertencia utilizadas para este tipo de configuración tienen menor visibilidad y efecto de llamada de atención que las señales convencionales de paso a nivel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

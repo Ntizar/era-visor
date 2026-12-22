@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-190712-280513-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_190712_280513_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0051/2012",
+ "titulo": "Descarrilamiento del tren de mercancías CGX10 entre las estaciones de Villa del Río y Montoro (Córdoba)",
+ "fecha_suceso": "2012-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Córdoba",
+  "pk": "393+525",
+  "linea": "400 Alcázar de San Juan - Cádiz",
+  "texto": "PK 393+525, entre las estaciones de Villa del Río y Montoro, tramo Los Siles - Alcolea Aguja 431+900, municipio de Montoro"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 19 de julio de 2012 a las 00:07 h, el tren de mercancías CGX10 de Renfe Operadora, procedente de Vicálvaro-Puerto Seco con destino a Algeciras, descarrila un vagón portacontenedores en el PK 393+525 de la línea 400 Alcázar de San Juan – Cádiz, entre las estaciones de Villa del Río y Montoro (Córdoba). El descarrilamiento se debió a la rotura de la mangueta izquierda del primer eje del decimoctavo vagón por sobrecalentamiento de la caja de grasa. El tren circuló unos 3.300 metros descarrilado antes de detenerse. No se produjeron víctimas.",
+ "causa_directa": "Rotura de la mangueta izquierda del primer eje del decimoctavo vagón como consecuencia de un sobrecalentamiento de la caja de grasa, posiblemente facilitado por la falta del tapón de cierre que permitió la contaminación de la grasa y el deterioro progresivo de los rodamientos, junto con una gestión de la incidencia no del todo adecuada por el personal de circulación.",
+ "causas_sistemicas": "Circulación del tren fuera del canal asignado del tren tierra, lo que impidió la comunicación inmediata entre el CTC y el maquinista mediante radiotelefonía. El jefe de circulación no optó por utilizar la llamada general ni efectuó cierre de señales. La intervención previa en la caja de grasa (falta del tapón) no siguió el protocolo normativo que exigía la baja inmediata del eje.",
+ "recomendaciones": [
+  "51/12-1 (Renfe Operadora): Establecer una normativa específica de actuación en el caso de entrada a reparar un eje montado sin el tapón de cierre de la caja de grasa, especificando comprobaciones y mediciones en rodamientos y eje, junto con una ficha de inspección; podría incorporarse a la Norma Técnica de Mantenimiento de Ejes Montados.",
+  "51/12-2 (Renfe Operadora): Insistir al personal de conducción en los cursos de reciclaje sobre la conveniencia de verificar que la modalidad y canal del tren tierra con la que circula son los asignados.",
+  "51/12-3 (Dirección General de Ferrocarriles): Se reitera la recomendación nº 4 del expediente 63/2010: estudiar la conveniencia de realizar modificaciones en la normativa existente sobre la gestión de las alarmas que se producen en los equipos de detectores de ejes calientes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

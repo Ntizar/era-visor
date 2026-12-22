@@ -1,0 +1,46 @@
+{
+ "id": "uk-5967",
+ "pais": "GB",
+ "erail_id": "UK-5967",
+ "md_es": "md-es/UK/2019/R162019_191209_Mucking_13032019.md",
+ "modelo": "qwen4-max",
+ "expediente": "16/2019",
+ "titulo": "Casi accidente entre un tren de pasajeros y un camión en el paso a nivel Mucking AHB, Essex",
+ "fecha_suceso": "2019-03-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Essex",
+  "pk": null,
+  "linea": "London Fenchurch Street–Shoeburyness vía Tilbury",
+  "texto": "Paso a nivel de barrera automática parcial (AHB) de Mucking, en Mucking Wharf Road, entre East Tilbury y Stanford-le-Hope, a 26 millas 40 cadenas desde London Fenchurch Street vía Purfleet, en curva a la izquierda"
+ },
+ "entidades": [
+  "Network Rail",
+  "AmeyInabensa JV",
+  "Amey PLC",
+  "Inabensa SA",
+  "Euromix Concrete"
+ ],
+ "resumen": "El 13 de marzo de 2019, hacia las 11:58 hrs, el servicio de las 11:11 hrs de London Fenchurch Street a Southend Central (tren 2D26), que circulaba a 57 mph (92 km/h), cruzó el paso a nivel AHB de Mucking unos seis segundos después de que un camión de reparto de hormigón parcialmente cargado hubiera retrocedido para despejarlo. El conductor del camión, siguiendo las señales manuales de un señalero (banksman), entró en el paso a nivel para maniobrar hacia la entrada de un recinto de obras de Network Rail adyacente, después de que el paso se hubiera activado automáticamente por el tren que se aproximaba y las luces rojas de parada parpadearan. Una barrera descendió sobre el camión, que quedó inmovilizado unos ocho segundos hasta que un trabajador levantó manualmente la barrera y el vehículo retrocedió fuera del paso a nivel. No hubo daños ni lesiones, pero una colisión habría tenido consecuencias graves, agravadas por un enlace ferroviario situado inmediatamente después del paso a nivel.",
+ "causa_directa": "El camión estaba maniobrando en el paso a nivel cuando se aproximaba un tren; el conductor condujo hasta el paso a nivel, se detuvo y retrocedió sobre él pese a las luces rojas intermitentes de parada.",
+ "causas_sistemicas": "Gestión inadecuada de las actividades del emplazamiento por parte de AmeyInabensa JV y falta de reconocimiento del riesgo del paso a nivel por el personal del sitio. Los procesos de Network Rail y la supervisión de las obras no identificaron el peligro: el paquete de información previa a la construcción omitió toda referencia al paso a nivel de Mucking pese a las indicaciones de la plantilla local, no se trató en la reunión de inicio y el jefe de construcción visitaba los emplazamientos con poca frecuencia. Posiblemente influyó que las obras estuvieran tras una valla permanente, que al ser un proyecto propio de Network Rail no se aplicaran los controles de protección de activos exigidos a terceros, y que las obras no estuvieran en una carretera y quedaran fuera de la New Roads and Streetworks Act 1991.",
+ "recomendaciones": [
+  "Lección aprendida 1: los conductores de vehículos por carretera deben cumplir siempre el Código de Circulación en los pasos a nivel y obedecer las luces rojas intermitentes de parada, independientemente de las señales de los señalizadores u otras personas.",
+  "Lección aprendida 2: señalizadores, mariscales de tráfico y demás personal que controla movimientos de vehículos de construcción deben asegurar que las maniobras cerca de pasos a nivel no interfieran en su operación segura y, si existe riesgo, obtener orientación del personal de explotación ferroviaria.",
+  "Lección aprendida 3: la planificación del emplazamiento de construcción y las instrucciones para los movimientos de vehículos deben tener en cuenta los peligros de maniobrar cerca de pasos a nivel.",
+  "Lección aprendida 4: planificación eficaz, apoyo de la gestión y supervisión son esenciales en toda actividad de construcción en o cerca de la vía, incluidos trabajos de corta duración en emplazamientos pequeños o aislados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB no formuló recomendaciones al considerar suficientes las acciones ya adoptadas: AmeyInabensa JV revisó documentos del proyecto, estructura organizativa, accesos y gestión de competencias; Network Rail actualizó la norma NR/L2/OHS/0047 y emitió en mayo de 2019 la alerta de seguridad NRA19-07 (consultar al personal de explotación si los trabajos están a menos de 200 m de un paso a nivel). Se citan incidentes similares en Brooksby (4 de julio de 2013) y West Bank Hall (2 de mayo de 2019).",
+ "fecha": "2019-03-13",
+ "titulo_erail": "Level crossing near miss, 13-03-19, Mucking, Essex (United Kingdom)",
+ "ubicacion_erail": "Mucking, Essex",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

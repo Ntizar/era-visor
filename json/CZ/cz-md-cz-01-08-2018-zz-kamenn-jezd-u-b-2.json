@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-01-08-2018-zz-kamenn-jezd-u-b-2",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 01.08.2018 ZZ KamennÃ½ Ãšjezd u ÄŒB (2).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2720/2018/DI",
+ "titulo": "Colisión del tren Ex 1540 con un automóvil en el paso a nivel P5577 entre Kamenný Újezd u Českých Budějovic y Včelná",
+ "fecha_suceso": "2018-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kamenný Újezd u Českých Budějovic",
+  "provincia": null,
+  "pk": "108,734",
+  "linea": "Horní Dvořiště st. hr. – České Budějovice",
+  "texto": "Paso a nivel P5577 de vía única, protegido por señalización luminosa sin barreras, entre las estaciones de Kamenný Újezd u Českých Budějovic y Včelná"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 1 de agosto de 2018 a las 8:46 h, el tren expreso Ex 1540 colisionó con un automóvil Dacia Logan en el paso a nivel P5577, situado en el pk 108,734 entre las estaciones de Kamenný Újezd u Českých Budějovic y Včelná. El conductor del automóvil no respetó la advertencia luminosa y sonora del dispositivo de seguridad del paso a nivel y accedió indebidamente a la vía mientras se aproximaba el tren. El maquinista reaccionó advirtiendo con la bocina y aplicando frenado de acción rápida, pero dado la velocidad (84 km/h) y la distancia (~11 m), no pudo evitar la colisión. El conductor del automóvil falleció en el acto.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P5577 en el momento en que se aproximaba a él el tren Ex 1540 y se estaba emitiendo la advertencia luminosa y acústica por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No se detectaron causas sistémicas. Las causas fundamentales fueron la no atención de la advertencia luminosa y sonora del dispositivo de seguridad del paso a nivel por parte del conductor del automóvil y su falta de precaución al acercarse al paso a nivel.",
+ "recomendaciones": [
+  "La Inspección Ferroviaria no emite recomendación de seguridad propia para este suceso y se remite a la recomendación emitida en el informe final n.º de ref. 6-2528/2018/DI sobre el suceso del 16. 7. 2018 en el mismo paso a nivel P5577."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.891149,
+ "lng": 14.4489265,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kamenný Újezd u Českých Budějovic",
+ "estacion": "Kamenný Újezd u Českých Budějovic"
+}

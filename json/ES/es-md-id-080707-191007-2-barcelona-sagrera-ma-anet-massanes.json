@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-080707-191007-2-barcelona-sagrera-ma-anet-massanes",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_080707_191007-2_Barcelona-Sagrera_Maçanet-Massanes.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0040/2007",
+ "titulo": "Arrollamiento de una persona en la línea Barcelona-Sagrera a Maçanet-Massanes, en Arenys de Mar (Barcelona)",
+ "fecha_suceso": "2007-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Arenys de Mar",
+  "provincia": "Barcelona",
+  "pk": "37/325",
+  "linea": "Barcelona-Sagrera a Maçanet-Massanes",
+  "texto": "Plena vía, una vez rebasada la señal de entrada de la estación de Arenys de Mar, vía 1, tramo en recta sin vallado"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 8 de julio de 2007, el tren de Cercanías 25669 de Renfe, procedente de L'Hospitalet con destino Blanes, arrolló a una persona que resultó fallecida en el pk 37/325 de la línea Barcelona-Sagrera a Maçanet-Massanes, en las proximidades de la estación de Arenys de Mar. La víctima cruzó la vía por una zona no autorizada donde existe un paso vicioso muy utilizado para acceder a la playa. El maquinista detectó a la persona súbitamente y accionó el freno de emergencia, pero no pudo evitar el arrollamiento. La incidencia tuvo una duración de 119 minutos.",
+ "causa_directa": "Imprudencia de la víctima que cruzó la vía por una zona no autorizada, invadiendo el gálibo de la vía 1 cuando circulaba el tren de Cercanías nº 25669.",
+ "causas_sistemicas": "Ausencia de vallado en el tramo, lo que permite el paso no autorizado a las vías. Existe un paso vicioso muy utilizado de acceso a la playa que cruza las vías sin impedimento físico.",
+ "recomendaciones": [
+  "Proceder al vallado del tramo, impidiendo el paso a la playa por esa zona.",
+  "Intensificar el Plan de instalación de cerramientos de las líneas.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar o deambular por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

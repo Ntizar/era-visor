@@ -1,0 +1,42 @@
+{
+ "id": "cz-2711",
+ "pais": "CZ",
+ "erail_id": "CZ-2711",
+ "md_es": "md-es/CZ/2013/ZZ_Jaromerice_nad_Rokytnou_Kojetice_na_Morave-12092013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2753/2013/DI",
+ "titulo": "Colisión del tren Os 24808 con un tractor en el paso a nivel P3643 entre Jaroměřice nad Rokytnou y Kojetice na Moravě",
+ "fecha_suceso": "2013-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "148,648",
+  "linea": "vía nacional entre las estaciones de Jaroměřice nad Rokytnou y Kojetice na Moravě",
+  "texto": "Paso a nivel activo P3643 equipado con semáforos de aviso sin barreras, vía general, pk 148,648"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 12 de septiembre de 2013 a las 12:02 h, el tren regional de pasajeros Os 24808 colisionó con un tractor con remolque en el paso a nivel P3643, situado entre las estaciones de Jaroměřice nad Rokytnou y Kojetice na Moravě. El tractor entró en el paso a nivel ignorando la advertencia luminosa y sonora del PZZ, mientras el tren se aproximaba. Como consecuencia de la colisión, el primer eje del vehículo ferroviario descarriló. Se registró 1 fallecido y 1 herido, con daños totales de 721 000 Kč.",
+ "causa_directa": "Entrada del tractor con remolque en el paso a nivel en el momento en que se acercaba un tren, incumpliendo la señalización luminosa y acústica del PZZ.",
+ "causas_sistemicas": "No se detectaron causas sistémicas derivadas del marco normativo ni del sistema de garantía de seguridad. Como hallazgo complementario se constató que la distancia Dz para la visibilidad del señalizador desde el camino de campo no alcanzaba los valores exigidos por la norma ČSN 73 6380, aunque no fue relevante para las conclusiones sobre las causas.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura (Správa železniční dopravní cesty, s.o.): realizar en el plazo más breve posible una inspección de los pasos a nivel protegidos con señalización luminosa sin barreras, centrada en la visibilidad de las caras de los señaladores a la distancia Dz correspondiente desde todos los tipos de vías que confluyen en el paso a nivel.",
+  "Al gestor de la infraestructura (Správa železniční dopravní cesty, s.o.): adoptar sin demora las medidas necesarias para garantizar la seguridad en los pasos a nivel inspeccionados en caso de detectar deficiencias.",
+  "A la Autoridad Ferroviaria (NSA) de la República Checa: adoptar una medida propia encaminada a la realización de las recomendaciones anteriores también con los demás gestores de vías en la República Checa."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-09-12",
+ "titulo_erail": "Level crossing accident, 9/12/2013, open line between Jaromerice nad Rokytnou and Kojetice na Morave stations (Czech Republic)",
+ "ubicacion_erail": "open line between Jaromerice nad Rokytnou and Kojetice na Morave stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

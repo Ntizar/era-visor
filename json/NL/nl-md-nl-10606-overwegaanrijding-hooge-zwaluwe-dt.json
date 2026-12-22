@@ -1,0 +1,43 @@
+{
+ "id": "nl-md-nl-10606-overwegaanrijding-hooge-zwaluwe-dt",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2024/nl-10606 - overwegaanrijding hooge zwaluwe dt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías y camión en paso a nivel Zanddijk de Hooge Zwaluwe, Países Bajos",
+ "fecha_suceso": "2024-08-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brabante del Norte",
+  "pk": "8.2",
+  "linea": "Lage Zwaluwe – Oosterhout Weststad",
+  "texto": "Paso a nivel sin protección (NABO) en la Zanddijk en Hooge Zwaluwe, tramo de vía única de mercancías entre las instalaciones de clasificación Lage Zwaluwe y Oosterhout Weststad"
+ },
+ "entidades": [
+  "ProRail",
+  "DB Cargo Nederland"
+ ],
+ "resumen": "El 28 de agosto de 2024 un tren de mercancías colisionó contra un camión que sobresalía en el paso a nivel sin protección de Zanddijk en Hooge Zwaluwe. El maquinista perdió la vida y otro tripulante resultó herido; el conductor del camión no sufrió lesiones. La causa directa fue que el conductor del camión cruzó el paso a nivel sin percatarse de la aproximación del tren. El diseño del paso a nivel, la vegetación circundante y el bajo uso del tramo generaban la impresión de que no había tráfico ferroviario activo, lo que desincentivaba la expectativa de un tren.",
+ "causa_directa": "El conductor del camión cruzó el paso a nivel sin protección mientras se aproximaba un tren de mercancías. El maquinista tocó la bocina varias veces y redujo la velocidad, pero el conductor solo vio el tren cuando este ya estaba en el paso a nivel.",
+ "causas_sistemicas": "El diseño y entorno del paso a nivel (vegetación, estrechamiento de la carretera, curva en S) impedían la percepción de un tren acercándose. El bajo uso del tramo generaba expectativas erróneas en los usuarios de la vía. La empresa ferroviaria y el gestor de infraestructura no identificaron estos riesgos. Las líneas de visión en varios pasos a nivel del tramo no cumplían las normas por poda insuficiente y obstáculos. La instrucción sobre la posición del maquinista durante el paso por pasos a nivel sin protección no era clara. Los maquinistas no notificaban los riesgos identificados.",
+ "recomendaciones": [
+  "A ProRail: Tengan más en cuenta el comportamiento de los usuarios de la carretera en los pasos a nivel situados en secciones de vía con baja frecuencia de trenes en el Modelo Neerlandés de Riesgo de Pasos a Nivel (NORM).",
+  "A ProRail: Adopten medidas para proteger activamente los pasos a nivel fuera de la red de viajeros. Si las medidas existentes no son proporcionales, consideren formas alternativas de protección activa. Si resulta inviable, consideren suprimir el paso a nivel o la sección de vía.",
+  "Al Secretario de Estado de Infraestructura y Gestión del Agua: Fijen quién asume qué responsabilidad y costes por la seguridad en los pasos a nivel, también fuera de la red de viajeros.",
+  "A DB Cargo Nederland: Recaben activamente las notificaciones de los maquinistas en la Identificación y Evaluación de Riesgos (RIE). Identifiquen los riesgos específicos de secciones de vía con pasos a nivel sin protección y compartan estos riesgos y medidas con otras empresas ferroviarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-08-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

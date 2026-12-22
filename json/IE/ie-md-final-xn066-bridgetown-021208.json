@@ -1,0 +1,42 @@
+{
+ "id": "ie-md-final-xn066-bridgetown-021208",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2008/Final XN066 Bridgetown-021208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08120201",
+ "titulo": "Colisión de un tren con las barreras del paso a nivel XH066, Bridgetown, en la línea Limerick Junction – Rosslare Strand",
+ "fecha_suceso": "2008-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de Wexford",
+  "pk": null,
+  "linea": "Limerick Junction – Rosslare Strand",
+  "texto": "Paso a nivel XH066 junto a la aldea de Bridgetown, tramo Wellingtonbridge a Rosslare Strand, hito kilométrico de la milla 103"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "Comisión de Seguridad Ferroviaria (RSC)"
+ ],
+ "resumen": "El 2 de diciembre de 2008, un tren de mantenimiento de infraestructura de Iarnród Éireann impactó contra las barreras cerradas del paso a nivel XH066 en Bridgetown, deteniéndose unos 39,5 metros más allá. La tripulación informó que la señal distante mostraba aspecto OFF (vía libre), pero tras el accidente se comprobó que mostraba aspecto ON (parada). No se detectó ningún fallo en el equipo de señalización y no fue posible determinar concluyentemente qué aspecto mostraba la señal. El guardaagujas sufrió shock y las barreras quedaron destruidas.",
+ "causa_directa": "El tren impactó contra las barreras del paso a nivel XH066, que estaban cerradas atravesando la vía férrea, disponiendo de tiempo insuficiente para frenar hasta detenerse antes de las barreras.",
+ "causas_sistemicas": "Falta de un sistema eficaz de gestión de competencias del personal; carencia de formación y procedimientos adecuados para el personal responsable del equipo asociado al XH066 y sus señales distantes; el indicador no fue observado o fue leído erróneamente por el guardabarreras; no implementación de la formación sobre deficiencias de seguridad identificadas en un informe anterior de IÉ; instrucciones operativas deficientes sobre lectura de señales WRONG; falta de procedimientos de localización de averías.",
+ "recomendaciones": [
+  "Iarnród Éireann debería revisar la formación y la gestión de competencias de los guardabarreras y del personal de mantenimiento de señalización.",
+  "Iarnród Éireann debería revisar el diseño de los indicadores de señal para garantizar que su diseño fomente la interpretación correcta.",
+  "La Comisión de Seguridad Ferroviaria debería auditar los sistemas de gestión de formación y competencias de Iarnród Éireann para verificar su eficacia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

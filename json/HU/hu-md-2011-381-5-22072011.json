@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2011-381-5-22072011",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011_381_5_22072011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-381-5",
+ "titulo": "Incidente ferroviario imprevisto entre las estaciones de Abony y Szolnok – tren n.º 2529, 22 de julio de 2011",
+ "fecha_suceso": "2011-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hungría",
+  "pk": null,
+  "linea": "línea ferroviaria n.º 100, tramo Szolnok–Abony",
+  "texto": "Tramo entre estaciones de Szolnok y Abony, vía izquierda"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 22 de julio de 2011 a las 03:43 h, el tren de viajeros n.º 2529 se detuvo de forma extraordinaria en el tramo entre las estaciones de Szolnok y Abony al detectar otro tren (n.º 2573) en la misma vía, pese a que circulaba con una orden escrita que le indicaba régimen de bloqueo de estación. La causa fue la falta de invalidación de una orden por escrito obsoleta, debida a deficiencias de comunicación entre los agentes de tráfico de la estación de Szolnok. El agente de tráfico principal autorizó verbalmente la continuación de la marcha a ambos maquinistas, en contravención de las normas vigentes. No hubo lesionados ni daños materiales.",
+ "causa_directa": "La orden por escrito obsoleta relativa al régimen de circulación por estaciones, emitida para el tren n.º 2529, no fue invalidada, lo que provocó que dos trenes quedaran en un mismo tramo entre estaciones. La comunicación entre los agentes de tráfico de la estación de Szolnok no cumplió lo prescrito en las instrucciones.",
+ "causas_sistemicas": "Deficiencias en la comunicación entre los agentes de tráfico de la estación de Szolnok: uso de expresiones imprecisas («antigua» o «nueva»), identificación de trenes por número de vía en lugar de número de tren, y reparto inadecuado de responsabilidades en la notificación del cambio de régimen. El agente de tráfico principal resolvió la situación mediante instrucciones verbales en lugar del procedimiento regulado en las Instrucciones de Tráfico (parada de los trenes).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe concluye que dado que el cumplimiento de las normas vigentes permite evitar incidentes similares, no es necesario emitir recomendaciones de seguridad adicionales.",
+ "fecha": "2011-07-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

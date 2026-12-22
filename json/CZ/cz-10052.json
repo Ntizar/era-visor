@@ -1,0 +1,46 @@
+{
+ "id": "cz-10052",
+ "pais": "CZ",
+ "erail_id": "CZ-10052",
+ "md_es": "md-es/CZ/2021/CZ-10052 - Investigation_Report_Praha_Masarykovo_nadrazi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1240/2021/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 9608 más allá de señal con prohibición en la estación Praha Masarykovo nádraží",
+ "fecha_suceso": "2021-05-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Praha Masarykovo nádraží",
+  "provincia": null,
+  "pk": "410,378",
+  "linea": null,
+  "texto": "Sección Dvorana, señal principal (de vía) Sc7, pk 410,378"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 10 de mayo de 2021 a las 6:12 h, el tren regional de pasajeros Os 9608 se puso en marcha sin autorización desde la estación Praha Masarykovo nádraží, superando la señal principal Sc7 que indicaba parada. El maquinista no se aseguró visualmente del estado de la señal ni recibió despacho de salida. El tren entró en la vía establecida para el tren contrario Os 6903, produciéndose una situación de crisis por circulación en sentido opuesto. No hubo daños personales ni materiales.",
+ "causa_directa": "Incumplimiento de la señal «Alto» de la señal principal (de vía) Sc7 de la estación Praha Masarykovo nádraží por parte del conductor del tren Os 9608, causado por un descuido inconsciente y error del maquinista, que puso en marcha el tren sin haber sido despachado y sin asegurarse visualmente de que la señal permitía la circulación.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida que garantice que los gestores de infraestructuras ferroviarias de categoría nacional y regional creen e implanten, dentro de la formación periódica de las personas que gestionan el tráfico ferroviario, un sistema de formación práctica con situaciones de crisis simuladas que requieran reacción adecuada ante amenazas inminentes para la explotación segura del tráfico.",
+  "Conveniencia de instalar un dispositivo técnico de parada de emergencia de trenes activado automáticamente por circulación no autorizada más allá de las señales principales Sc1 a Sc7 en la estación Praha Masarykovo nádraží, hasta la implantación del ETCS."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Hallazgos complementarios: el despachador de línea 215 CDP Praha priorizó la circulación del tren Os 6903 sobre la salida del Os 9608 y no activó la orden «STOP VLAK» en GSM-R ante la situación de crisis. Los trenes Os 9608 y Os 6903 no estaban equipados con equipo de radio compatible con la función de parada automática por orden «STOP VLAK» en GSM-R.",
+ "fecha": "2021-05-10",
+ "titulo_erail": "Unauthorised train movement 10-05-21, Praha Masarykovo nádraží station, Czech Republic",
+ "ubicacion_erail": "Praha Masarykovo nádraží station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0876843,
+ "lng": 14.4342025,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha Masarykovo nádraží",
+ "estacion": "Praha Masarykovo nádraží"
+}

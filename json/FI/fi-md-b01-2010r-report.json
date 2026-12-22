@@ -1,0 +1,51 @@
+{
+ "id": "fi-md-b01-2010r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B01-2010R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2010R",
+ "titulo": "Colisión de vagones de pasajeros con un tope de vía y con la pared de un edificio de oficinas en la estación de Helsinki el 4.1.2010",
+ "fecha_suceso": "2010-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Helsinki",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ilmala–Helsinki",
+  "texto": "Vía de salida de la estación principal de ferrocarril de Helsinki; convoy de maniobras empujado desde el depósito de Ilmala (4,5 km)"
+ },
+ "entidades": [
+  "VR Group",
+  "VR-Yhtymä Oy",
+  "Avecra Oy",
+  "Agencia Finlandesa de Seguridad del Transporte",
+  "Agencia Finlandesa de Transporte"
+ ],
+ "resumen": "El 4 de enero de 2010 a las 8:28, cuatro vagones se desprendieron de un tren de pasajeros que era empujado por una locomotora desde el depósito de Ilmala hasta la estación de Helsinki. Los vagones chocaron contra un tope de vía a unos 35 km/h; el primer vagón de dos plantas se elevó sobre el tope destruido y el obstáculo de hormigón posterior, impactando contra la pared de un edificio de oficinas y hundirse parcialmente en su interior. Una persona resultó levemente herida y los daños materiales ascendieron a 825 000 euros. La causa fue el desenganche del eslabón de acoplamiento durante la maniobra de empuje, agravado por el frío, la acumulación de hielo y nieve entre los vagones y la escasa iluminación.",
+ "causa_directa": "El eslabón de acoplamiento se deslizó fuera del gancho de tracción durante el empuje, provocando que el tren se partiera y los frenos de aire automático se activaran al desprenderse la manguera de freno. El conductor de maniobras liberó los frenos sin percatarse de que el tren estaba partido.",
+ "causas_sistemicas": "El acoplamiento de tornillo no estaba apretado lo suficiente. La helada y la nieve acumulada entre los vagones y en los bogies (último deshielo nueve días antes), agravada por agua del desagüe del lavabo del vagón-restaurante, endurecieron el acoplamiento y dificultaron su detección. La escasa iluminación impidió ver el eslabón desprendido. No existían instrucciones claras sobre el apriete del acoplamiento ni sobre el uso del freno de mano durante la liberación de frenos. Tampoco había formación para el personal del vagón-restaurante en emergencias ni un plan de contingencia para el control de tráfico en situaciones excepcionales.",
+ "recomendaciones": [
+  "S296: Elaborar instrucciones inequívocas sobre el apriete del acoplamiento de tornillo para los distintos tipos de vagones (destinatario: VR Group, vía Agencia Finlandesa de Seguridad del Transporte).",
+  "S297: Elaborar instrucciones sobre el uso del freno de mano para garantizar que los vagones permanezcan inmóviles mientras se liberan los frenos «ordeñándolos» (destinatario: VR Group, vía Agencia Finlandesa de Seguridad del Transporte).",
+  "S298: Organizar formación también para el personal del vagón-restaurante en el uso de dispositivos importantes para la seguridad, como frenado de emergencia, freno de mano y apertura de puertas (destinatario: VR Group y Avecra Oy, vía Agencia Finlandesa de Seguridad del Transporte).",
+  "S299: Elaborar un plan de preparación para circunstancias excepcionales para el control de tráfico, incluyendo ambas direcciones Ilmala–Helsinki y Helsinki–Ilmala, comunicación con personas en los vagones e información al pasajero (destinatario: Agencia Finlandesa de Transporte)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1720965,
+ "lng": 24.9412486,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Helsinki",
+ "estacion": "Helsinki"
+}

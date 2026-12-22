@@ -1,0 +1,40 @@
+{
+ "id": "si-md-vnanje-gorice-raiway-accident-zadnja-100610",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2010/VNANJE GORICE_raiway_accident_zadnja-100610.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-30/2010/2",
+ "titulo": "Colisión del tren regional de pasajeros n.º 2615 con un vehículo ligero de mercancías en el paso a nivel de Vnanje Gorice",
+ "fecha_suceso": "2010-06-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vnanje Gorice",
+  "provincia": null,
+  "pk": "575+460",
+  "linea": "Ljubljana–Sežana (línea n.º 50, E-70)",
+  "texto": "Paso a nivel protegido por barreras semibajas en la carretera municipal Podpeška cesta entre las estaciones de Brezovica y Preserje"
+ },
+ "entidades": [
+  "SŽ – Infrastruktura d.o.o.",
+  "Slovenske železnice d.o.o."
+ ],
+ "resumen": "El 10 de junio de 2010 a las 18:45, el tren regional de pasajeros n.º 2615, que circulaba a 100 km/h desde Sežana hacia Ljubljana por la vía derecha, colisionó con un vehículo ligero de mercancías (Citroen Jumper) en el paso a nivel de Vnanje Gorice (PK 575+460). El conductor del vehículo rodeó la barrera semibaja bajada invadiendo el carril contrario y cruzó el paso a nivel justo cuando el tren entraba en él. El vehículo giró 180° sobre su eje y quedó perpendicular a la línea ferroviaria; el conductor falleció en el lugar. Se habían registrado incidentes similares previos en el mismo paso a nivel.",
+ "causa_directa": "La temeridad del conductor del vehículo ligero de mercancías, que se saltó la barrera semiautomática bajada invadiendo el carril contrario y accedió a la vía derecha en el momento en que el tren regional n.º 2615 entraba en el paso a nivel.",
+ "causas_sistemicas": "El tipo de protección del paso a nivel (barreras semibajas que solo protegen medio carril) permite a los usuarios de la carretera rodear fácilmente las barreras bajadas. La cultura de conducción en Eslovenia tiende a ignorar el riesgo. Las obras de reconstrucción vial cercanas generaban estrés y distracción en los conductores. Las señales de distancia al paso a nivel son inadecuadas (falta señal I-36 junto a la I-39). A pesar de un accidente similar en 2009, no se adoptaron medidas correctivas.",
+ "recomendaciones": [
+  "Modificación gradual de la protección en pasos a nivel con barreras semibajas que solo cubren medio carril, instalando barreras para ambos carriles o barreras completas que abarquen todo el ancho de la calzada. Destinatarios: SŽ – Infrastruktura d.o.o., Municipio de Brezovica, Ministerio de Infraestructura y Ordenación del Territorio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

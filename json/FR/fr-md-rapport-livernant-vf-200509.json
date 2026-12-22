@@ -1,0 +1,37 @@
+{
+ "id": "fr-md-rapport-livernant-vf-200509",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/Rapport_Livernant VF-200509.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren y la carga de un tren crucero en el túnel de Livernant en Charmant (Charente)",
+ "fecha_suceso": "2009-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Charente",
+  "pk": null,
+  "linea": null,
+  "texto": "Túnel de Livernant, Charmant (departamento 16)"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 20 de mayo de 2009 se produjo una colisión entre un tren y la carga de un tren crucero (train croiseur) en el túnel de Livernant, cerca de Charmant (Charente). El informe fue elaborado por el BEA-TT (Bureau d'enquêtes sur les Accidents de transport terrestre) y publicado en diciembre de 2010. El suceso involucró a dos formaciones ferroviarias en el interior de un túnel.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El texto del informe está severamente dañado por problemas de codificación OCR, lo que impide extraer detalles precisos sobre la causa directa, las causas sistémicas y las recomendaciones de seguridad.",
+ "fecha": "2009-05-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-5322",
+ "pais": "CZ",
+ "erail_id": "CZ-5322",
+ "md_es": "md-es/CZ/2017/CZ 09.04.2017 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1165/2017 DI",
+ "titulo": "Colisión de los trenes Pn 48378 y Lv 43398 entre las estaciones Děčín-Prostřední Žleb y Dolní Žleb",
+ "fecha_suceso": "2017-04-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Děčín-Prostřední Žleb / Dolní Žleb",
+  "provincia": null,
+  "pk": "8,833",
+  "linea": "línea ferroviaria de categoría nacional entre Děčín-Prostřední Žleb y Dolní Žleb",
+  "texto": "vía 2, pk 8,833, tramo fronterizo Děčín – Bad Schandau"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 9 de abril de 2017 a las 1:18 h se produjo la colisión del tren de mercancías Pn 48378 con el tren de locomotoras Lv 43398 en la vía 2 del pk 8,833 entre las estaciones Děčín-Prostřední Žleb y Dolní Žleb. El maquinista del tren Lv 43398 no condujo según las condiciones de visibilidad tras la señal principal AB 2-81 que indicaba «Alto», superando la velocidad máxima permitida de 30 km/h hasta en un 100 %. Una persona resultó herida leve y el daño total ascendió a 2 279 787 Kč.",
+ "causa_directa": "No conducción del tren Lv 43398 en condiciones de circulación según las condiciones de visibilidad tras la señal principal AB 2-81 que indicaba «Alto», y superación de la velocidad máxima permitida en 30 km/h.",
+ "causas_sistemicas": "El modo de conducción elegido por el maquinista del tren Lv 43398 no le permitía detener el tren antes de vehículos detenidos o circulando en la misma vía; la falta de concienciación del maquinista sobre la obligación de no superar los 30 km/h al circular en el tramo fronterizo Děčín – Bad Schandau cuando en el repetidor de señal no se enciende ninguna luz (o solo la luz azul). No se detectaron causas sistémicas adicionales.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-04-09",
+ "titulo_erail": "Trains collision, 09-04-17, open line between Decín-Prostrední Å½leb station and Dolní Å½leb railway stop (Czech Republic)",
+ "ubicacion_erail": "open line between Decín-Prostrední Å½leb station and Dolní Å½leb railway stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "cz-6161",
+ "pais": "CZ",
+ "erail_id": "CZ-6161",
+ "md_es": "md-es/CZ/2020/CZ-6161 - 20200720_Krasny_Jez.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-191/2020/DI",
+ "titulo": "Descarrilamiento del tren regional Os 7122 en el punto de control de tráfico D3 Krásný Jez (República Checa)",
+ "fecha_suceso": "2020-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Krásný Jez",
+  "provincia": null,
+  "pk": "37,485",
+  "linea": "Mariánské Lázně – Karlovy Vary",
+  "texto": "vía férrea categoría regional, punto de control de tráfico D3 Krásný Jez, aguja n.º 1sv, pk 37,485"
+ },
+ "entidades": [
+  "Správa železnic",
+  "GW Train Regio a.s."
+ ],
+ "resumen": "El 17 de enero de 2020 a las 5:47 h, el tren regional de pasajeros Os 7122, operado por GW Train Regio a.s., descarriló en el punto de control de tráfico D3 Krásný Jez, en la línea Mariánské Lázně – Karlovy Vary. El descarrilamiento se produjo al no respetar el maquinista la instrucción dada por la señal luminosa Sv1 antes de entrar en la aguja n.º 1sv. No hubo daños personales; el daño material ascendió a 838 915 CZK.",
+ "causa_directa": "El maquinista no respetó la instrucción del gestor de la vía dada por la señal luminosa Sv1 antes de entrar en la aguja n.º 1sv del punto de control de tráfico D3 Krásný Jez.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la vía: no observar la señal Sv1 y no detener el tren antes de la aguja n.º 1sv ni comprobar su correcta conmutación. Además, la pérdida de supervisión de la posición preferente del desvío solo se indicaba de forma óptica en el monitor JOP, sin aviso acústico ni ventana de mensajes de avería, lo que podía pasar desapercibida para el despachador director.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): en relación con la recomendación de seguridad n.º 720/2016/DI de 9.11.2016, adoptar medidas propias que, en colaboración con los gestores de vías regionales, garanticen la modificación del sistema electrónico de control y diagnóstico REMOTE 98 de modo que la pérdida de la posición preferente de la aguja con mecanismo de conmutación por resorte se indique no solo de forma óptica en la pantalla del monitor del puesto de operación unificado, sino también mediante la visualización de la ventana de mensajes de avería con su listado, y además de forma acústica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-17",
+ "titulo_erail": "Train derailment, 17-01-20, Krásný Jez operating control point (Czech Republic)",
+ "ubicacion_erail": "Krásný Jez operating control point",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1159184,
+ "lng": 12.8481439,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krásný Jez",
+ "estacion": "Krásný Jez"
+}

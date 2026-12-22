@@ -1,0 +1,44 @@
+{
+ "id": "se-md-rj2011-02-13032010",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2010/RJ2011_02-13032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-22/10",
+ "titulo": "Incidente de colisión entre el tren 9765 y el tren 92 en Skutskär södra, condado de Gävleborg, el 13 de marzo de 2010",
+ "fecha_suceso": "2010-03-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Skutskär södra",
+  "provincia": "Gävleborg",
+  "pk": "102+607 – 97+209",
+  "linea": "Gävle–Uppsala",
+  "texto": "Tramo Furuvik södra – Skutskär norra, paso del punto de aguja 22 de vía doble a vía única"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Banverket"
+ ],
+ "resumen": "El tren de mercancías 9765, compuesto por dos locomotoras diésel T44 y 22 vagones con madera, salió de Gävle con destino a Furuvik södra. Durante la prueba de retardo en Bomansberget, el maquinista detectó que el tren frenaba muy mal y la velocidad aumentaba en la bajada. El tren superó una señal en stop (Fvks 21) y arrancó el punto de aguja 22, saliendo a vía única. Solo tras unos 10 km el maquinista logró detener el tren, poco después de la señal de entrada a Skutskär norra. El tren 92 había pasado por la misma aguja unos 2 minutos antes, evitando así una colisión.",
+ "causa_directa": "La línea principal del freno estaba bloqueada entre las dos locomotoras, lo que impidió la capacidad de frenado adecuada del tren.",
+ "causas_sistemicas": "No estaba claro qué requisitos regían para la comprobación del freno al acoplar locomotoras. No había tiempo suficiente en el horario del maquinista para realizar la preparación completa de las locomotoras. Las normas de prueba de frenado carecían de procedimientos claros sobre cómo verificar que el maquinista podía maniobrar el freno desde el control que utilizaría durante la conducción.",
+ "recomendaciones": [
+  "A Transportstyrelsen: garantizar que el riesgo de fallos únicos en relación con la determinación de la capacidad de frenado de un tren se minimice, por ejemplo mediante listas de verificación (RJ 2007:02 R1).",
+  "A Transportstyrelsen: examinar si las normas de prueba de frenado pueden adaptarse para lograr mayor claridad y asegurar que garanticen que el maquinista pueda frenar los trenes (RJ 2011:02 R1).",
+  "A Transportstyrelsen: en su actividad de supervisión, verificar que las empresas ferroviarias dispongan de sistemas que garanticen tiempo de trabajo suficiente para realizar las tareas conforme a las disposiciones (RJ 2011:02 R2).",
+  "A Transportstyrelsen: realizar y documentar análisis de riesgo cuando proponga cambios en las disposiciones que puedan afectar a la seguridad del tráfico (RJ 2011:02 R3).",
+  "A Transportstyrelsen: investigar si los requisitos de protección de la vía del tren son suficientes para lograr una seguridad adecuada en el sistema ferroviario (RJ 2011:02 R4)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

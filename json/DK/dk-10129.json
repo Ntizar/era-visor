@@ -1,0 +1,45 @@
+{
+ "id": "dk-10129",
+ "pais": "DK",
+ "erail_id": "DK-10129",
+ "md_es": "md-es/DK/2016/DK-10129 - Lundby station (26.10.2016).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-2016-250",
+ "titulo": "Descarrilamiento del tren 6390 de DSB durante la salida de la estación de Lundby (Dinamarca)",
+ "fecha_suceso": "2016-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lundby",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cambio de aguja 04a en el extremo norte de la estación de Lundby, salida por vía 2 hacia la vía izquierda en dirección a Næstved"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El 26 de octubre de 2016 a las 01:12, el tren 6390 de DSB, formado por una unidad IC3 circulando en solitario, descarriló en el cambio de aguja 04a al salir de la estación de Lundby por la vía 2 hacia la vía izquierda en dirección a Næstved. Se descarrilaron ambos ejes del bogie delantero mientras los demás ejes permanecieron sobre la vía. El maquinista, recién recualificado para la línea de larga distancia, pasó la señal PU H2 que mostraba parada y continuó hacia el desvío en proceso de conmutación. No se produjeron daños personales.",
+ "causa_directa": "El tren 6390 pasó la señal PU H2 que mostraba señal «parada» y, pese a la frenada de emergencia del ATC, continuó hacia el desvío 04a, que se encontraba en proceso de conmutación cuando el bogie delantero alcanzó las puntas de las agujas, provocando el descarrilamiento.",
+ "causas_sistemicas": "El maquinista no había realizado prácticas suficientes en situaciones de irregularidad como la puesta fuera de servicio ni la circulación hacia y desde la vía izquierda; faltaban cuatro días de prácticas no compensados. El registro de formación del maquinista estaba cumplimentado de forma deficiente. El bloqueo de tiempo posterior configurado (~100 s) era inferior al previsto según las normas SODB (~80 s según norma pero 2 min según plan de enclavamiento), y no estaba diseñado para casos en que el maquinista no tenía intención de detenerse antes de PU H2. Los aislamientos de vía delante de las puntas de las agujas en sentido no parecen corresponder al requisito de SODB sección 2.5.",
+ "recomendaciones": [
+  "DK-2017 R 4 (destinatario: DSB): Garantizar que los planes de prácticas para la reconversión de maquinistas incluyan situaciones de circulación con irregularidades que puedan producirse en la operación diaria, en una medida que garantice que el maquinista se familiarice con estas situaciones. Garantizar que todas las situaciones de circulación del plan de prácticas sean realizadas y evaluadas por los instructores de conducción como base para la posterior aprobación del maquinista."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-26",
+ "titulo_erail": "Train derailment, 26/10/2016, Lundby, Denmark",
+ "ubicacion_erail": "Lundby",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.1102983,
+ "lng": 11.8694404,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lundby",
+ "estacion": "Lundby"
+}

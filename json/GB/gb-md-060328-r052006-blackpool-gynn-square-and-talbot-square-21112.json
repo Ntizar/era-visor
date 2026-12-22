@@ -1,0 +1,43 @@
+{
+ "id": "gb-md-060328-r052006-blackpool-gynn-square-and-talbot-square-21112",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2005/060328_R052006_Blackpool_. Gynn Square and Talbot Square_21112005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2006",
+ "titulo": "Incidentes de pérdida de control de tranvías en el sistema de tranvía de Blackpool, noviembre-diciembre 2005",
+ "fecha_suceso": "2005-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Gynn Square / Talbot Square",
+  "provincia": "Blackpool",
+  "pk": null,
+  "linea": "Fleetwood–Starr Gate (tranvía de Blackpool)",
+  "texto": "Tramo de vía única entre Gynn Square y Talbot Square durante obras de renovación de vía; pendientes de 1 en 30 y 1 en 100"
+ },
+ "entidades": [
+  "Blackpool Transport Services Ltd",
+  "Ayuntamiento de Blackpool"
+ ],
+ "resumen": "Tres incidentes independientes en los que tranvías del sistema de Blackpool se desplazaron sin control o no se detuvieron cuando debían hacerlo. Todos estaban asociados al método anormal de explotación con vía única entre Gynn Square y Talbot Square durante obras de renovación, que obligaba a los tranvías a cambiar de dirección dos veces en tramos con pendiente. En el primer incidente (21 nov) la palanca del controlador se desprendió y el freno de emergencia falló por congelación; en el segundo (3 dic) y tercero (10 dic) el eje del controlador se «volteó» inadvertidamente al retirar la palanca, liberando el freno de servicio sin que el conductor lo notara.",
+ "causa_directa": "Primer incidente: tapa suelta del controlador permitió que la palanca se separara del eje, y la válvula del freno de emergencia se congeló impidiendo la aplicación de los frenos. Segundo y tercer incidente: volteo inadvertido del eje del controlador al retirar la palanca, lo que liberaba el freno de servicio sin que el maquinista fuera consciente.",
+ "causas_sistemicas": "Falta de formación a algunos maquinistas para aplicar el freno de emergencia al cambiar de extremo; falta de inspección y mantenimiento de los controladores; diseño del mango del controlador y del extremo del eje que permitía el volteo inadvertido; ubicación de los puntos de inversión en tramos con pendiente; clima excepcionalmente frío para Blackpool.",
+ "recomendaciones": [
+  "Informar completamente a los maquinistas sobre los procedimientos correctos al cambiar de extremo (BTS)",
+  "Aislar las tuberías de aire de los tranvías Centenary y Jubilee para reducir el riesgo de congelación del sistema de frenos (BTS)",
+  "Diseñar e instalar una modificación de la tapa del extremo del controlador que impida que el eje gire mientras se retira la palanca (BTS)",
+  "Revisar los procedimientos de inspección y mantenimiento de los controladores, con inspección diaria y registro (BTS)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-11-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

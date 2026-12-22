@@ -1,0 +1,42 @@
+{
+ "id": "sk-5608",
+ "pais": "SK",
+ "erail_id": "SK-5608",
+ "md_es": "md-es/SK/2017/SK 19.12.2017 25_Sladkovicovo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10586/2018/SŽDD/13036",
+ "titulo": "Colisión del tren Os 4612 ZSSK con vehículo de carretera en paso a nivel entre ŽST Sládkovičovo y Senec (Eslovaquia)",
+ "fecha_suceso": "2017-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "NŽST Sládkovičovo – Senec",
+  "provincia": null,
+  "pk": "84,850",
+  "linea": "120 A Szob (HU) – Štúrovo – Bratislava estación central",
+  "texto": "Paso a nivel activo sin barreras en la vía principal n.º 2 (TK 2), tramo entre estaciones NŽST Sládkovičovo y Senec, JIČ SP1995"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a.s. (ZSSK)"
+ ],
+ "resumen": "El 19/12/2017 a las 08:29 h, el tren de pasajeros Os 4612 ZSSK circulaba a 120 km/h por la vía TK 2 entre las estaciones NŽST Sládkovičovo y Senec cuando colisionó con un camión Volvo FH con semirremolque Schwarzmüller que había cruzado indebidamente el paso a nivel activo del pk 84,850 pese a estar activa la señalización luminosa y acústica de advertencia. El maquinista falleció como consecuencia de las heridas sufridas. La circulación ferroviaria quedó interrumpida durante casi una hora y se produjeron retrasos en 29 trenes de pasajeros por un total de 1.049 minutos. Los daños ascendieron a 135.811,04 €.",
+ "causa_directa": "El conductor del vehículo de carretera no respetó la señalización luminosa y acústica del paso a nivel (dos luces rojas intermitentes alternas y advertencia sonora) e ingresó en el cruce transversal de la vía TK 2 en el momento en que se aproximaba el tren, infringiendo la Ley NR SR n.º 8/2009 Coll.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "La Oficina de Transporte (Dopravný úrad), como Autoridad Nacional de Seguridad, examinará la modificación normativa para limitar la creación de nuevos pasos a nivel a distinto nivel y agilizar su supresión y sustitución por soluciones a distinto nivel.",
+  "La Oficina de Transporte (Dopravný úrad), como Autoridad Nacional de Seguridad, evaluará el sistema de gestión de seguridad, los objetivos y la política de seguridad del gestor de infraestructura (ŽSR) y las medidas adoptadas para reducir el número de accidentes en pasos a nivel.",
+  "Notificar los hallazgos y las medidas adoptadas al MDV SR antes del 31.8.2018."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-12-19",
+ "titulo_erail": "Level crossing accident, 19-12-17, between stations Sládkovicovo and Senec (Slovak Republic)",
+ "ubicacion_erail": "between stations Sládkovicovo and Senec",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/sk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

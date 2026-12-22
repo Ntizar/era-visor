@@ -1,0 +1,40 @@
+{
+ "id": "no-5079",
+ "pais": "NO",
+ "erail_id": "NO-5079",
+ "md_es": "md-es/NO/2016/NO 29.04.2016 2017-01 Alnabru.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/01",
+ "titulo": "Colisión entre tren de maniobras y tren de mercancías en la estación de maniobras de Alnabru, Noruega",
+ "fecha_suceso": "2016-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de maniobras de Alnabru sur, desvío entre la vía R43 y la vía R44"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 29 de abril de 2016 a las 03:31 se produjo una colisión entre un tren de maniobras y un tren de mercancías procedente de Bergen en la estación de maniobras de Alnabru (Noruega). El tren de maniobras retrocedió demasiado al estacionar 18 vagones en la vía R44 e impactó contra el tren de mercancías que entraba simultáneamente en la vía contigua R43. La zona no está protegida con señalización, por lo que depende de barreras operativas definidas por Bane NOR SF. El jefe de estación no informó al personal de maniobras de la llegada del tren de mercancías, incumpliendo la práctica recomendada.",
+ "causa_directa": "El tren de maniobras retrocedió demasiado al estacionar vagones en la vía R44 e impactó contra el tren de mercancías que entraba en la vía contigua R43. El jefe de estación no informó al maquinista de la maniobra de la llegada del tren de mercancías, según la práctica recomendada vigente.",
+ "causas_sistemicas": "La zona no está protegida con señalización técnica, por lo que la seguridad depende exclusivamente de barreras operativas. La práctica recomendada de no admitir trenes y maniobras simultáneamente en el mismo grupo de vías no es una instrucción obligatoria sino una recomendación, lo que generó un riesgo sistémico. El cambio de turno del jefe de estación coincidió con el suceso.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2017/01T: Se recomienda a la Autoridad Ferroviaria Noruega que se asegure de que Bane NOR SF dispone de barreras suficientes contra colisiones en zonas que no cuentan con un sistema de señalización."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-04-29",
+ "titulo_erail": "Trains collision, 29-04-16, Alnabru terminal (Norway)",
+ "ubicacion_erail": "Alnabru terminal",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

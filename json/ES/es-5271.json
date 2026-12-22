@@ -1,0 +1,42 @@
+{
+ "id": "es-5271",
+ "pais": "ES",
+ "erail_id": "ES-5271",
+ "md_es": "md-es/ES/2017/ES 13.02.2017 180424-170213-IF-SN-CIAF .md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2017",
+ "titulo": "Arrollamiento de vehículo en paso a nivel clase A PK 90+594 en Santo Domingo-Caudilla (Toledo)",
+ "fecha_suceso": "2017-02-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Toledo",
+  "pk": "90+594",
+  "linea": "500 Bifurcación Planetario a Valencia de Alcántara",
+  "texto": "Paso a nivel clase A entre las estaciones de Erustes y Torrijos, término municipal de Santo Domingo-Caudilla"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif",
+  "Agencia Estatal de Seguridad Ferroviaria"
+ ],
+ "resumen": "El 13 de febrero de 2017 a las 22:10 h, el tren de viajeros de media distancia 17025 de Renfe Viajeros, procedente de Badajoz con destino Madrid Atocha, arrolló un vehículo de carretera que se encontraba detenido y sin luces en la zona central del paso a nivel clase A del PK 90+594. Se halló una persona fallecida fuera de la caja de la vía, presuntamente como consecuencia del accidente. El paso a nivel disponía de señalización de vía conforme a normativa, pero la señalización viaria del camino era deficiente e incumplía la Orden FOM de 2001.",
+ "causa_directa": "Invasión del gálibo de libre paso de la vía por parte de un vehículo de carretera que se encontraba detenido y sin luces en la zona central del paso a nivel cuando el tren se aproximaba, siendo arrollado.",
+ "causas_sistemicas": "El paso a nivel no disponía de toda la señalización fija vertical en el camino, incumpliendo el artículo 9.2 de la Orden FOM de 2 de agosto de 2001. Los ayuntamientos son generalmente titulares de dichos caminos y responsables de su señalización; la limitación de recursos económicos y la falta de sensibilidad sobre el riesgo hacen que el deterioro persista.",
+ "recomendaciones": [
+  "12/17-1: Adecuar la señalización del camino de acceso al paso a nivel existente en el PK 90+594 de la línea 500 Bifurcación Planetario a Valencia de Alcántara, a lo dispuesto en el artículo 9.2 de la Orden FOM de 2 de agosto de 2001. Destinatario: Ayuntamiento de Santo Domingo-Caudilla. Implementador: AESF.",
+  "12/17-2: Promover una actuación institucional que permita, mediante la participación de Diputaciones Provinciales, Comunidades Autónomas o bien la Administración Central, habilitar recursos para la mejora de los pasos a nivel de titularidad municipal en lo relativo al estado de los caminos de acceso a éstos y su conservación. Destinatario: AESF. Implementador: AESF."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-02-13",
+ "titulo_erail": "Level crossing accident, 13-02-17, Torrijos (Spain)",
+ "ubicacion_erail": "Torrijos",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

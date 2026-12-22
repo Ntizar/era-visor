@@ -1,0 +1,47 @@
+{
+ "id": "no-6035",
+ "pais": "NO",
+ "erail_id": "NO-6035",
+ "md_es": "md-es/NO/2019/NO-6035 - 2020-06 Berekvam.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2020/06",
+ "titulo": "Colisión entre los trenes 1859 y 1860 en la estación de Berekvam, Flåmsbana, 31 de julio de 2019",
+ "fecha_suceso": "2019-07-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Berekvam",
+  "provincia": null,
+  "pk": null,
+  "linea": "Flåmsbana",
+  "texto": "Estación de Berekvam, señal única de entrada, vía 1 y vía 2"
+ },
+ "entidades": [
+  "Vygruppen AS",
+  "Bane NOR SF",
+  "Norske Tog AS"
+ ],
+ "resumen": "El 31 de julio de 2019, el tren de pasajeros 1859 colisionó con el tren 1860, que ya se encontraba detenido en la vía 2 de la estación de Berekvam en la Flåmsbana. El despachador de trenes de Berekvam, al establecer la entrada para el tren 1859, desvió por error el desvío 1 hacia la vía 2 donde estaba parado el tren 1860, provocando la colisión. Cuatro pasajeros y un empleado resultaron con heridas leves. La estación dispone de señal única de entrada sin barreras técnicas en el sistema de enclavamiento que impidan este tipo de errores humanos.",
+ "causa_directa": "El despachador de trenes cometió un error al establecer el desvío 1 hacia la vía 2, donde ya se encontraba detenido el tren 1860, en lugar de dirigir el tren 1859 a la vía 1 como correspondía según el procedimiento normal de cruce.",
+ "causas_sistemicas": "No existen barreras técnicas en el sistema de enclavamiento de estaciones con señal única de entrada y mensajes de tren que puedan impedir este tipo de errores humanos. El despachador de trenes constituye una importante función de barrera pero es vulnerable a errores humanos, especialmente cuando ha transcurrido mucho tiempo desde que se realizó la tarea por última vez.",
+ "recomendaciones": [
+  "Dirigida a Bane NOR SF: Realizar una evaluación de riesgos de la práctica local en estaciones con señal única de entrada, con el objetivo de reducir la posibilidad de actuaciones erróneas humanas.",
+  "Dirigida a Bane NOR SF: En estaciones con potencial para accidentes similares, explorar las posibilidades de reducciones de velocidad que otorguen al maquinista más tiempo para actuar si se detecta un riesgo de colisión."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-31",
+ "titulo_erail": "Trains collision, 31-07-19, Berekvam station (Norway)",
+ "ubicacion_erail": "Berekvam station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.7881681,
+ "lng": 7.0958326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Berekvam",
+ "estacion": "Berekvam"
+}

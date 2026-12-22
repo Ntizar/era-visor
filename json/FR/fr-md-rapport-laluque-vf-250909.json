@@ -1,0 +1,50 @@
+{
+ "id": "fr-md-rapport-laluque-vf-250909",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2009/Rapport-Laluque_vf-250909.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2009-008",
+ "titulo": "Colisión entre un tren de mercancías y un camión en el paso a nivel n.º 77 de Laluque (Landes)",
+ "fecha_suceso": "2009-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Laluque",
+  "provincia": "Landes",
+  "pk": null,
+  "linea": "Burdeos – Irún",
+  "texto": "Paso a nivel n.º 77, en las proximidades de la estación de Laluque, en la base de obras (plataforma logística ferroviaria) adyacente a las vías principales"
+ },
+ "entidades": [
+  "Fret-SNCF",
+  "SNCF",
+  "Geodis",
+  "RFF",
+  "Eurovia Travaux Ferroviaires (ETF)",
+  "VFLI",
+  "Infrarail",
+  "EVEN Aquitaine"
+ ],
+ "resumen": "El 25 de septiembre de 2009 a las 12h46, el tren de Fret-SNCF n.º 56701 circulando en dirección a Bayona choca con un conjunto rodante cargado de traviesas de ferrocarril en el paso a nivel n.º 77 de la línea de Burdeos a Irun, cerca de Laluque. El camión maniobraba para acceder a la base de obras situada junto a las vías principales. El accidente no causó víctimas. Las instalaciones del paso a nivel y un soporte de catenaria resultaron dañados.",
+ "causa_directa": "La detención intempestiva del camión durante la maniobra efectuada en el paso a nivel, posiblemente debida a un error de conducción o a una avería técnica no determinada con precisión.",
+ "causas_sistemicas": "Infravaloración del riesgo de paso a nivel por parte del conductor del camión; ausencia de información a los conductores sobre las modalidades de acceso y circulación en el emplazamiento; falta de claridad, difusión y materialización de las normas de circulación vigentes en la base de trabajos; obstrucción indebidamente de la pista de circulación interna; señalización externa no implantada; ausencia de protocolo de seguridad claramente asignado para transportes con origen o destino en sitios ferroviarios; elección del transporte por carretera frente al ferroviario basada en criterios económicos sin considerar la seguridad.",
+ "recomendaciones": [
+  "R1 (DGITM): Velar por que los organismos profesionales de formación de conductores de vehículos pesados integren en sus programas las especificidades del paso a nivel y la necesidad de evitar toda situación o maniobra que pueda conllevar una detención, aunque sea momentánea, en el paso a nivel.",
+  "R2 (SNCF, Geodis): Poner en marcha una organización que garantice la elaboración de un protocolo de seguridad para todo transporte rodario con origen o destino en un emplazamiento ferroviario, eficaz incluso en caso de subcontratación.",
+  "R3 (SNCF): Precisar, en los documentos que organizan la coactividad en los emplazamientos ferroviarios, la entidad que debe asumir las misiones de empresa de acogida para la elaboración de los protocolos de seguridad.",
+  "R4 (SNCF, Geodis): En el marco del contrato plurianual de transportes rodarios de productos de la Actividad Infraestructura, acordar un modelo de protocolo de seguridad que incluya un recordatorio sistemático de las especificidades de los emplazamientos ferroviarios y de los pasos a nivel.",
+  "R5 (SNCF, RFF): Formalizar el proceso de puesta en explotación de los emplazamientos ferroviarios destinados a recibir entregas por transporte rodario, de forma que se garanticen las condiciones necesarias para la seguridad de las circulaciones rodarias desde la entrada en servicio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

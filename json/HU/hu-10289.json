@@ -1,0 +1,42 @@
+{
+ "id": "hu-10289",
+ "pais": "HU",
+ "erail_id": "HU-10289",
+ "md_es": "md-es/HU/2022/HU-10289 - 2022-0917-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0917-5",
+ "titulo": "Descarrilamiento de un vagón del tren de mercancías 48205 entre Nyékládháza y Miskolc-Rendező (Hungría)",
+ "fecha_suceso": "2022-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "1750+79",
+  "linea": "Nyékládháza – Miskolc-Rendező",
+  "texto": "Entre las estaciones de Nyékládháza y Miskolc-Rendező, pk 1750+79"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 25 de agosto de 2022 a las 3:40, el vagón 13 del tren de mercancías 48205 descarriló con un bogie entre las estaciones de Nyékládháza y Miskolc-Rendező. El maquinista no percibió el descarrilamiento y continuó la marcha, dañando la vía a lo largo de 5,5 km, así como dos semáforos de barrera y un dispositivo indicador de sobrecalentamiento de ejes. En el lugar del descarrilamiento había simultáneamente un defecto de alineación y un defecto de nivel en la vía, ya detectados previamente con limitación de velocidad establecida. El maquinista superó la velocidad permitida y bajo la carga dinámica excesiva el vagón descarriló.",
+ "causa_directa": "La presencia simultánea de un defecto de alineación y un defecto de nivel en la vía, combinada con la superación de la velocidad permitida por el maquinista, generó una carga dinámica excesiva que provocó el descarrilamiento del bogie.",
+ "causas_sistemicas": "Los métodos subjetivos de inspección de vía se ven influidos por múltiples factores; la evaluación conjunta de defectos geométricos solo se realiza periódicamente (2-3 mediciones al año con trenes de medición), dejando intervalos sin detección de la evolución de los defectos. Además, el maquinista no identificó que transportaba un tren parcialmente descarrilado, agravando las consecuencias.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La comisión de investigación (Vb) no emitió recomendación de seguridad, considerando que este tipo de sucesos pueden evitarse cumpliendo las normas de limitación de velocidad y atendiendo a las lecciones aprendidas sobre mayor factor de seguridad en mantenimiento de vía y realización atenta del trabajo del maquinista.",
+ "fecha": "2022-08-25",
+ "titulo_erail": "Train derailment, 25/8/2022, Nyékládháza",
+ "ubicacion_erail": "Nyékládháza",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9924946,
+ "lng": 20.840286,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyékládháza",
+ "estacion": "Nyékládháza"
+}

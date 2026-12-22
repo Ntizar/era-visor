@@ -1,0 +1,41 @@
+{
+ "id": "be-md-rapport-feluy-020911",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/rapport_Feluy-020911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón cisterna en el zoning de Feluy (Bélgica)",
+ "fecha_suceso": "2011-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Feluy",
+  "provincia": null,
+  "pk": null,
+  "linea": "ramal B de Feluy",
+  "texto": "Vía 11 del ramal B de la zonificación de Feluy"
+ },
+ "entidades": [
+  "SNCB Logistics S.A.",
+  "Infrabel"
+ ],
+ "resumen": "El 2 de septiembre de 2011 se descarriló un bogie del último vagón cisterna (número 338179294321) de una composición de 16 vagones en la vía 11 del ramal B de Feluy. El vagón transportaba hexeno, materia peligrosa sujeta al RID. El tope de la vía quedó hundido y desplazado unos 5 metros. La investigación determinó que el descarrilamiento fue consecuencia de un error de recuento: se depositaron 12 vagones en vez de 11, excediendo la capacidad de la vía y empujando el vagón sobrante contra el tope con un colchón de protección insuficiente.",
+ "causa_directa": "Error humano por parte del agente de maniobra: contó 12 vagones como 11 al depositarlos en movimiento empujado, excediendo la capacidad de la vía 11. El vagón sobrante fue empujado contra el tope, cuyo colchón de protección no cumplía las dimensiones reglamentarias (5 m de longitud sobre 20 cm de espesor), lo que provocó el hundimiento del tope y el descarrilamiento.",
+ "causas_sistemicas": "Desviación de los procedimientos establecidos por el operador para optimizar el tiempo de trabajo; falta de supervisión adecuada; colchón de protección del tope con dimensiones no conformes a la normativa; evaluación incorrecta del peligro potencial del descarrilamiento tras el accidente por la ausencia de personal de supervisión presente en el lugar y la comunicación no alarmista del operador.",
+ "recomendaciones": [
+  "La Autoridad de Seguridad debería velar por que SNCB Logistics implante, en el marco de sus procesos de control, una supervisión efectiva basada en los riesgos para todas las tareas realizadas por su personal.",
+  "La Autoridad de Seguridad debería asegurarse de que los análisis realizados por SNCB Logistics en el marco de una investigación tras un accidente estén estructurados a fin de servir de base para un informe de investigación, demostrando así el análisis sistémico y organizativo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

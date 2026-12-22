@@ -1,0 +1,53 @@
+{
+ "id": "pl-10030",
+ "pais": "PL",
+ "erail_id": "PL-10030",
+ "md_es": "md-es/PL/2021/PL-10030 - Raport_nr_PKBWK_02_2022.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 02/2022",
+ "titulo": "Colisión entre trenes LSS335064 y MPE38100 en la estación de Grodzisko Dolne, línea 68 Lublin - Przeworsk",
+ "fecha_suceso": "2021-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Grodzisko Dolne",
+  "provincia": null,
+  "pk": "163,654",
+  "linea": "68 Lublin Główny - Przeworsk",
+  "texto": "Estación de Grodzisko Dolne, vía 2 y vía 4, pk 163,654"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP INTERCITY S.A.",
+  "LOTOS Kolej Sp. z o. o."
+ ],
+ "resumen": "El 26 de febrero de 2021 a las 05:32, el tren de mercancías LSS335064 (locomotora 6Dg-140 del operador LOTOS Kolej) había sido detenido en la vía 4 de la estación de Grodzisko Dolne para dejar pasar un tren expreso. El maquinista identificó erróneamente la señal verde de salida del tren MPE38100 (de PKP Intercity) como propia y puso en marcha su tren sin autorización más allá de la señal D, entrando en el desvío n.º 6 e invadiendo el trayecto del tren MPE38100 que circulaba por la vía 2 a 99 km/h. El maquinista del MPE38100 aplicó frenado de emergencia pero la colisión se produjo a 60,77 km/h. La visibilidad reducida nocturna contribuyó al suceso.",
+ "causa_directa": "El maquinista de la locomotora 6Dg-140 identificó erróneamente las indicaciones de la señal de salida C junto a la vía 2 (señal verde para el tren MPE38100) como señal destinada a su tren, puso en marcha el tren sin autorización más allá de la señal D y entró en el desvío n.º 6 invadiendo el trayecto del tren MPE38100.",
+ "causas_sistemicas": "Visibilidad reducida nocturna (primeras horas de la mañana). Falta de continuidad en la información del responsable de circulación sobre la necesidad de dejar pasar otro tren expreso. Obstrucción de la visibilidad de la señal Sr1 nocturna por postes de la red de tracción. Anclaje inadecuado de mesas en coches de pasajeros sin compartimentos. No implementación por LOTOS Kolej de la orden sobre instalación de dispositivos de registro del campo de circulación. Incumplimiento de recomendación diagnóstica sobre sustitución de señales semáforo por luminosas en la estación. Estado de la disposición de vías e instalaciones SRK no conforme a documentación técnica.",
+ "recomendaciones": [
+  "Los gestores de infraestructura harán que los responsables de circulación informen de forma continuada a los conductores sobre los cambios en la organización de la circulación en la estación.",
+  "PKP PLK S.A. división de Líneas Ferroviarias de Rzeszów reubicará el poste de la red de tracción emplazamiento 163-44 para garantizar la visibilidad de la señal D en la estación Grodzisko Dolne.",
+  "Los gestores de infraestructura realizarán una comprobación extraordinaria de la visibilidad de las señales de tipo semáforo durante el día y la noche en estaciones con red de tracción en vías principales básicas y adicionales.",
+  "Los operadores ferroviarios adoptarán acciones para mejorar la seguridad de los pasajeros mediante el anclaje adecuado de las mesas en los coches de pasajeros sin compartimentos.",
+  "El gestor de infraestructura cumplirá la recomendación del acta de inspecciones diagnósticas (IZATA-I/3-22-068/2019): reparación de instalaciones SRK, sustitución de señales semáforo por luminosas e instalación de bloqueo Eap en los tramos adyacentes a Tryńcza-Leżajsk.",
+  "PKP PLK S.A. división de Líneas Ferroviarias de Rzeszów restablecerá el estado técnico de la infraestructura en la estación Grodzisko Dolne conforme a la documentación técnica existente para los recorridos a11 b2 y a23.",
+  "Los operadores ferroviarios y gestores de infraestructura introducirán regulaciones internas para limitar el uso de dispositivos multimedia no relacionados con la conducción que dificulten la recepción de señales acústicas y mensajes de voz.",
+  "LOTOS Kolej Sp. z o. o. implementará la orden del Presidente de la Oficina de Transporte Ferroviario n.º DBK-550/R03/KB/12 sobre la obligación de instalar dispositivos de registro del campo de circulación en los vehículos ferroviarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-02-26",
+ "titulo_erail": "Trains collission, Grodzisko Dolne, 26/02/21",
+ "ubicacion_erail": "station Grodzisko Dolne, km 163,654 line 68",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1700684,
+ "lng": 22.5087246,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Grodzisko Dolne",
+ "estacion": "Grodzisko Dolne"
+}

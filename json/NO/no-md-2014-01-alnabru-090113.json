@@ -1,0 +1,42 @@
+{
+ "id": "no-md-2014-01-alnabru-090113",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2013/2014_01_Alnabru-090113.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2014/01",
+ "titulo": "Colisión entre una maniobra y el material del tren 5509 en la estación de Alnabru el 9 de enero de 2013",
+ "fecha_suceso": "2013-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Terminal de mercancías de Alnabru, vía C31"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket",
+  "Statens jernbanetilsyn"
+ ],
+ "resumen": "Una maniobra con locomotora CargoNet (skd 226) colisionó con la locomotora El 14 del tren de mercancías 5509 en la vía C31 de la terminal de mercancías de Alnabru. La maniobra circulaba a velocidad excesiva sin aire comprimido conectado en los vagones, lo que resultó en una capacidad de frenado insuficiente para detenerse al comprobar que la vía estaba ocupada. No hubo heridos, pero la cabina de conducción de la locomotora del tren 5509 quedó totalmente destruida.",
+ "causa_directa": "La maniobra entró en la vía C31 a una velocidad excesiva en relación con la distancia de frenado disponible, sin aire comprimido conectado en ningún vagón de la composición, por lo que los frenos de la locomotora no proporcionaron capacidad de frenado suficiente para evitar la colisión con el tren 5509.",
+ "causas_sistemicas": "Los campos de vía en las vías C estaban desconectados desde hacía años. Existía una práctica diferente entre despachadores sobre cómo registrar información y estado, sin rutina para verificar si la vía estaba libre antes de establecer la ruta de maniobra. Los puestos de operación en el puesto de mando estaban en lugares diferentes, dificultando la visibilidad y el intercambio de información. Las operaciones de maniobra se realizaban según prácticas locales orientadas a la eficiencia y el cumplimiento del horario.",
+ "recomendaciones": [
+  "Recomendación JB 2014/01T: A Statens jernbanetilsyn (Autoridad Ferroviaria Estatal) que haga seguimiento de las empresas ferroviarias de Alnabru con vistas a revisar las rutinas de maniobra y garantizar que todas las actividades se realicen de acuerdo con la normativa, la instrucción de maniobras y las disposiciones locales especiales.",
+  "Recomendación JB 2014/02T: A Statens jernbanetilsyn (Autoridad Ferroviaria Estatal) que recomiende a Jernbaneverket (Administración Ferroviaria Nacional) que valore la modernización del aparato de enclavamiento de Alnabru para lograr operaciones de trabajo eficaces y adecuadas, intercambio de información, visión general y planificación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

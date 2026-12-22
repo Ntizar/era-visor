@@ -1,0 +1,51 @@
+{
+ "id": "fi-md-fi-07-11-2013-r2013-02-report-2",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2013/FI 07.11.2013 R2013_02_Report (2).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2013-02",
+ "titulo": "Colisión de un tren de mercancías con una excavadora en el tramo Pännäinen–Kolppi (Finlandia) el 7.11.2013",
+ "fecha_suceso": "2013-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pännäinen",
+  "provincia": null,
+  "pk": "522+070",
+  "linea": "Pännäinen–Kolppi",
+  "texto": "Tramo entre Pännäinen y Kolppi, a 3,4 km de la estación de Pännäinen en dirección a Kolppi, señal P523"
+ },
+ "entidades": [
+  "VR Group",
+  "Ramboll CM Oy",
+  "Sundström Oy",
+  "Destia"
+ ],
+ "resumen": "El 7 de noviembre de 2013 a las 17:17, el tren de mercancías 5489 colisionó con una excavadora que realizaba trabajos en vía en el tramo Pännäinen–Kolppi, donde se ejecutaban obras de superestructura y electrificación. El conductor de la excavadora resultó levemente herido; la excavadora quedó dañada de forma irreparable y el depósito de combustible de una de las locomotoras Dv12 perforado. La causa inmediata fue la transmisión incorrecta o poco clara del permiso de trabajos en vía «detrás del tren» entre la persona responsable y el conductor de la excavadora. Se detectaron además múltiples desviaciones y situaciones de peligro causadas por trabajos en vía no autorizados durante 2013.",
+ "causa_directa": "Transmisión incorrecta o poco clara del permiso de trabajos en vía en la conversación entre la persona responsable de los trabajos en vía y el conductor de la excavadora. La falta de claridad fue causada por el permiso condicional «detrás del tren» otorgado por el control de tráfico y por la ausencia de contacto visual entre la persona responsable y la excavadora.",
+ "causas_sistemicas": "Prácticas de permisos de trabajo que agilizaban los trabajos pero generaban peligros; sobrecarga de trabajo del control de tráfico y la persona responsable; retraso prolongado del contrato de obra debido a falta de competencia del personal y problemas de comunicación, dirección y supervisión; cultura de seguridad débil derivada de la licitación, externalización y subcontratación; formación insuficiente en seguridad para trabajos en vía; gestión y supervisión de la seguridad ineficaces por parte de la Autoridad Ferroviaria; ausencia de conductores de cortocircuito para asegurar la zona de trabajo.",
+ "recomendaciones": [
+  "La Autoridad Ferroviaria establece requisitos mínimos más estrictos para la formación en seguridad de los trabajos en vía.",
+  "La Autoridad Ferroviaria garantiza que la persona responsable de los trabajos en vía se centre en la tarea de seguridad del tráfico y desarrolla mejores herramientas de trabajo para dicha persona.",
+  "La Autoridad Ferroviaria incluye en todos los contratos de trabajos en vía consecuencias económicas detalladas para los contratistas por el cumplimiento o incumplimiento de las disposiciones de seguridad.",
+  "La Autoridad Ferroviaria garantiza que en el contrato se establezca un tiempo separado y suficiente para la planificación de los trabajos en vía y la aclaración de responsabilidades antes del inicio.",
+  "La Autoridad Ferroviaria aumenta la supervisión práctica del cumplimiento de las disposiciones de seguridad asignando recursos suficientes.",
+  "La Autoridad Ferroviaria utiliza recursos suficientes para desarrollar un tratamiento cuidadoso, sistemático y rápido de las desviaciones de seguridad del tráfico ferroviario.",
+  "S312: Crear una base de datos única y común de accidentes y desviaciones para todos los operadores del sistema ferroviario en Finlandia.",
+  "S183: Modificar las prácticas de maniobra para que no se concedan «permisos condicionales»; el permiso solo debe concederse cuando el movimiento sea realmente posible.",
+  "S119: Utilizar conductores de cortocircuito para garantizar la ocupación de la vía en zonas equipadas con circuito de raíl.",
+  "S173: Evitar el trabajo en interrupciones temporalmente demasiado cortas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

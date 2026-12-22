@@ -1,0 +1,45 @@
+{
+ "id": "uk-4291",
+ "pais": "GB",
+ "erail_id": "UK-4291",
+ "md_es": "md-es/UK/2014/UK 23.09.2014 Sutton.md",
+ "modelo": "qwen4-max",
+ "expediente": "07/2015",
+ "titulo": "Maquinista sufre descarga eléctrica grave por cable aéreo roto en tensión en Sutton Weaver, Cheshire",
+ "fecha_suceso": "2014-09-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Cheshire",
+  "pk": null,
+  "linea": "Down Liverpool (ramal de Liverpool desde Weaver Junction)",
+  "texto": "Sutton Weaver, línea Down Liverpool, aproximadamente 1 milla 700 yardas (2,2 km) más allá de Weaver Junction, en la aproximación a la señal HN103"
+ },
+ "entidades": [
+  "Virgin Trains",
+  "Network Rail",
+  "North West Ambulance Service (NWAS NHS Trust)",
+  "North West Fire Control (NW Fire Control Ltd)",
+  "RSSB"
+ ],
+ "resumen": "A las 19:04 del 23 de septiembre de 2014, el maquinista del tren 1F22 (17:07 de Londres Euston a Liverpool Lime Street), una unidad Clase 390 Pendolino de Virgin Trains, detuvo su tren en Sutton Weaver al observar cables de la línea aérea dañados. Tras hablar con el señalizador, abandonó la cabina para localizar el número de identificación del mástil de OLE más próximo y se acercó o entró en contacto con un cable auxiliar roto que colgaba a baja altura y seguía en tensión a 25 kV. Dos trenes anteriores habían contactado con ese cable haciendo saltar los interruptores, que los operadores de control eléctrico restablecieron según los procedimientos vigentes. El maquinista sufrió quemaduras graves en el lado derecho del cuerpo, costillas y clavícula rotas y una herida en la cabeza, permaneciendo hospitalizado diez semanas.",
+ "causa_directa": "El maquinista se acercó a, o entró en contacto con, un cable auxiliar de la línea aérea que se había roto, colgaba a baja altura y permanecía eléctricamente en tensión.",
+ "causas_sistemicas": "El cable auxiliar se rompió por fractura por fatiga de varios hilos, probablemente iniciada y progresada desde una zona de alta tensión asociada a la funda protectora (silla de dropper) que sujetaba el cable. Las inspecciones de OLE de Network Rail no incluían un examen detallado del estado de los hilos dentro de las fundas protectoras para detectar roturas o fatiga prematura. Además, el maquinista abandonó el tren sabiendo que la OLE estaba dañada y seguía en tensión, conforme a la formación recibida para localizar su posición y ayudar a restablecer el servicio; el riesgo no se limita al diseño de catenaria compuesta Mk 1.",
+ "recomendaciones": [
+  "Network Rail: revisar sus instrucciones de trabajo para que el personal de inspección sepa qué buscar, incluidos los precursores de daños por fatiga detectados en los exámenes metalúrgicos, y elaborar un plan para extender los exámenes detallados de los cables auxiliares próximos a y dentro de las fundas protectoras en toda la catenaria compuesta Mk 1, incorporando después ese examen a las inspecciones rutinarias.",
+  "RSSB: revisar el Módulo AC del Libro de Reglas (GE/RT8000/AC) y aclarar las acciones que debe tomar la tripulación del tren si se le requiere abandonar el tren cuando la OLE está en tensión y puede estar dañada.",
+  "Lección aprendida dirigida a las empresas operadoras de trenes: contactar con el señalizador por el medio más rápido posible e impartir formación periódica de actualización sobre el uso de la radio GSM-R en cabina para llamadas de emergencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Acciones ya adoptadas: inspecciones intrusivas y sustituciones de cable auxiliar y fundas por Network Rail entre Weaver Junction y Wavertree; plan de retirada de cables auxiliares en 28 millas de vía simple de la ruta LNW; aviso de Virgin Trains (24/09/2014) de permanecer en el tren si la OLE está dañada; recordatorio de Network Rail vía NIR-online (25/09/2014); instrucción a jefes de tren sobre la llamada de emergencia GSM-R.",
+ "fecha": "2014-09-23",
+ "titulo_erail": "Electric shock, 23-09-14, Sutton Weaver, Cheshire (United Kingdom)",
+ "ubicacion_erail": "Sutton Weaver, Cheshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

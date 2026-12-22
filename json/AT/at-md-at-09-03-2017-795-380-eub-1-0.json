@@ -1,0 +1,48 @@
+{
+ "id": "at-md-at-09-03-2017-795-380-eub-1-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2017/AT 09.03.2017 795.380_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.380-IV/SUB/SCH/2017",
+ "titulo": "Desprendimiento de un grupo de vagones en la estación de Bad Vöslau el 09 de marzo de 2017",
+ "fecha_suceso": "2017-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bad Vöslau",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Bad Vöslau, vía 307"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ČD Cargo, a.s.",
+  "Rail Cargo Austria AG",
+  "ÖBB Produktion GmbH"
+ ],
+ "resumen": "El 9 de marzo de 2017 se desprendió un grupo de vagones estacionados en la estación de Bad Vöslau (Austria). El tren de mercancías Z 49481, arrastrado por los vagones sueltos, fue detenido mediante frenado de emergencia inmediatamente antes de la señal de aviso R7. Los vagones pertenecían a ČD Cargo y llevaban aproximadamente 89 horas estacionados. En la inspección posterior se detectó una fuerte corrosión perfoliada en el soporte de fijación del mecanismo de tracción del freno de mano, lo que constituyó una merma significativa de la resistencia del componente.",
+ "causa_directa": "La inmovilización insuficiente del grupo de vagones estacionados en la estación de Bad Vöslau, agravada por la fuerte corrosión perfoliada del soporte de fijación del mecanismo de tracción del freno de mano, que redujo la fuerza de retención efectiva.",
+ "causas_sistemicas": "Corrosión perfoliada no detectada durante las revisiones periódicas; posible uso de piezas nuevas para encubrir corrosión existente; discrepancias en intervalos de revisión entre vehículos idénticos; limitaciones normativas en el aseguramiento de vehículos detenidos con freno de aire comprimido durante períodos prolongados.",
+ "recomendaciones": [
+  "Recomendaciones conforme al § 16 apartado 2 UUG 2005 (destinatario: autoridad de seguridad)",
+  "Recomendaciones conforme al § 16 apartado 1 UUG 2005 (destinatario: otros órganos o autoridades)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9695545,
+ "lng": 16.2238418,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bad Vöslau",
+ "estacion": "Bad Vöslau"
+}

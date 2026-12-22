@@ -1,0 +1,48 @@
+{
+ "id": "ie-md-ie-08-01-2014-summary-report-rs2016-r001",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2014/IE 08.01.2014 Summary Report RS2016-R001.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RS2016-R001",
+ "titulo": "Investigación sobre SPAD en la red de Iarnród Éireann, enero 2012 – junio 2015 (Irlanda)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Irlanda",
+  "pk": null,
+  "linea": "Red de IÉ",
+  "texto": "Diversas localizaciones de la red ferroviaria de Iarnród Éireann (Irlanda)"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "Balfour Beatty Rail Ireland (BBRI)",
+  "Comisión de Seguridad Ferroviaria (RSC)"
+ ],
+ "resumen": "La RAIU investigó los SPAD (paso de señales en peligro) ocurridos en la red de IÉ entre enero de 2012 y junio de 2015, revisando un total de cuarenta y cinco SPAD de Categoría A. El caso más relevante fue el SPAD en Millstreet el 8 de diciembre de 2013, donde dos trenes circularon en dirección opuesta por la misma sección de vía y se detuvieron a solo 175 metros de distancia. La investigación identificó tres tipos principales de eventos: SPAD durante operaciones normales, SPAD durante operaciones degradadas y SPAD SAS/SOY. Se determinaron factores contribuyentes como la falta de conciencia espacial, malas comunicaciones, distracciones por tableros de velocidad y deficiencias en la formación del personal.",
+ "causa_directa": "Los SPAD se debieron principalmente a la falta de conciencia espacial de los maquinistas, malas comunicaciones entre el personal operativo y distractores como la colocación inadecuada de tableros de velocidad cerca de las señales.",
+ "causas_sistemicas": "Falta de un programa de formación claro para Reguladores de Tráfico; escasez de directrices para la gestión de retrasos de trenes y conmutación de puntos de cruce; procedimientos deficientes para la colocación de tableros de velocidad; ausencia de registro de comunicaciones críticas para la seguridad en algunas ubicaciones; inconsistencias en el sistema interno de informes de eventos SPAD de IÉ; falta de revisión de interfaces entre el diferente personal operativo durante situaciones degradadas.",
+ "recomendaciones": [
+  "IÉ-IM debería identificar las señales de alto riesgo e introducir mecanismos para monitorizar la velocidad de aproximación a estas señales, para asegurar que los casi accidentes sean identificados y gestionados.",
+  "IÉ-IM debería revisar el Manual del Regulador de Tráfico con vistas a introducir directrices para los Reguladores de Tráfico en términos de la gestión de retrasos de trenes y la conmutación de puntos de cruce.",
+  "IÉ-IM debería revisar su formación y gestión de competencias para los Reguladores de Tráfico para que tengan el conjunto de habilidades adecuado en términos de identificación de riesgos potenciales asociados con la regulación de trenes.",
+  "IÉ-RU e IÉ-IM deberían llevar a cabo una revisión de las interfaces entre el diferente personal operativo (conductores, LCCOs, guardagujas y EOs) para gestionar adecuadamente las operaciones de tren durante situaciones degradadas, centrándose en las comunicaciones críticas para la seguridad.",
+  "IÉ-IM debe identificar todas las ubicaciones donde las comunicaciones críticas para la seguridad no se registran y desarrollar un programa de trabajos para la introducción del registro de comunicaciones críticas para la seguridad en dichas ubicaciones.",
+  "IÉ-IM debe revisar los procedimientos aplicables al agente de señalización, guarda de paso a nivel, LCCO y operadores de emergencia de pasos a nivel cuando se detecta una avería en un paso a nivel.",
+  "IÉ-IM debe revisar sus procedimientos para la colocación de tableros de velocidad e instruir al personal pertinente para que sea vigilante en la colocación de la señalización lateral respecto al potencial de ocultar señales o causar distracciones a los maquinistas.",
+  "IÉ-IM e IÉ-RU deben revisar el sistema actual de informes de eventos SPAD para que los informes sean consistentes y publicados dentro de un periodo de tiempo establecido."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

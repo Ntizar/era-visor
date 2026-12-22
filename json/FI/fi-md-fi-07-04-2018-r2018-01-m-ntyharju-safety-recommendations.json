@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-fi-07-04-2018-r2018-01-m-ntyharju-safety-recommendations",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2018/FI 07.04.2018 R2018-01 MÃ¤ntyharju - Safety recommendations.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Recomendaciones de seguridad del accidente ferroviario de Kinni en Finlandia (descarrilamiento de vagones RID)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kinni",
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Kinni, Finlandia"
+ },
+ "entidades": [
+  "VR Group",
+  "Agencia Finlandesa de Infraestructura de Transporte",
+  "Agencia Finlandesa de Seguridad del Transporte (Trafi)",
+  "Ministerio de Transporte y Comunicaciones",
+  "RZD"
+ ],
+ "resumen": "El informe corresponde a la sección de recomendaciones de seguridad derivadas del accidente ferroviario de Kinni en Finlandia, que involucró vagones RID (mercancías peligrosas) procedentes de Rusia. El descarrilamiento se produjo durante el almacenamiento temporal de vagones RID fuera de estaciones de clasificación designadas. Se identificaron deficiencias en la prevención de congestión del tráfico entre transportes RID, la gestión de riesgos del almacenamiento temporal, las directrices sobre tope de vagones y la coordinación entre autoridades durante la respuesta al accidente.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la identificación y gestión de riesgos relacionados con el tráfico ferroviario normal en los sistemas de gestión de seguridad; falta de información predictiva sobre congestión de tráfico RID; directrices sobre número de tope de vagones que no tenían en cuenta el peso ni la pendiente longitudinal; roles y responsabilidades poco claros entre operadores y gestores de infraestructura.",
+ "recomendaciones": [
+  "[2019-S1] Los operadores de tráfico ferroviario, la Agencia Finlandesa de Infraestructura de Transporte y las autoridades competentes deben desarrollar medios para prevenir la congestión del tráfico entre los transportes de mercancías peligrosas procedentes de Rusia, incluyendo información predictiva. Destinatario: Agencia Finlandesa de Transporte y Comunicaciones.",
+  "[2019-S2] Los operadores ferroviarios y los gestores de infraestructura deben realizar una evaluación de riesgos del almacenamiento temporal de vagones RID en ubicaciones distintas de las estaciones de clasificación RID designadas. Destinatario: Agencia Finlandesa de Transporte y Comunicaciones.",
+  "[2019-S3] Los operadores ferroviarios y la Agencia Finlandesa de Infraestructura de Transporte deben desarrollar la identificación y gestión de los riesgos relacionados con el tráfico ferroviario normal en sus sistemas de gestión de seguridad. Destinatario: Agencia Finlandesa de Transporte y Comunicaciones.",
+  "[2019-S4] La Agencia Finlandesa de Infraestructura de Transporte elaborará directrices sobre el mantenimiento de vagones estacionados en la red ferroviaria estatal finlandesa, teniendo en cuenta pendiente longitudinal, peso de vagones y capacidad real de retención de los tope. Destinatario: Agencia Finlandesa de Transporte y Comunicaciones.",
+  "[2019-S5] La Agencia Finlandesa de Infraestructura de Transporte informará a los interesados de su papel y responsabilidades, aclarando particularmente el papel del equipo de rescate de accidentes ferroviarios. Destinatario: Agencia Finlandesa de Transporte y Comunicaciones.",
+  "[2019-S6] Los servicios de rescate definen los principios que subyacen a la gestión remota y a la comunicación de la imagen situacional en el lugar del accidente, y elaboran directrices sobre la gestión remota. Destinatario: Ministerio del Interior.",
+  "[2018-S23] El Ministerio del Interior deberá garantizar que las autoridades públicas establezcan un mando de zona operativa (OAC) en el caso de tareas a largo plazo o excepcionales que impliquen a múltiples autoridades. Destinatario: Ministerio del Interior."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

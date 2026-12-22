@@ -1,0 +1,37 @@
+{
+ "id": "es-md-if-280909-230210-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-280909-230210-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0052/2009",
+ "titulo": "Arrollamiento de un automóvil en el paso a nivel clase B entre Los Nietos Viejos y El Estrecho (Murcia)",
+ "fecha_suceso": "2009-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Murcia",
+  "pk": "16+708",
+  "linea": "Cartagena – Los Nietos",
+  "texto": "Paso a nivel nº35, clase B, PK 16+708, denominado \"Los Limoneros\", tramo Los Nietos – El Estrecho, municipio de Cartagena"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 28 de septiembre de 2009 a las 13:35 h, el tren de viajeros de cercanías 91724 de FEVE, procedente de Los Nietos con destino Cartagena, arrolla a un automóvil que invade el paso a nivel clase B situado en el PK 16+708 de la línea Cartagena–Los Nietos. El paso a nivel tenía activadas las señales luminosas y acústicas indicando la llegada del tren. El maquinista actuó sobre la bocina y el freno de emergencia sin poder evitar el arrollamiento. Como resultado falleció una mujer ocupante del asiento delantero derecho y resultó herido grave el conductor.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que irrumpe en el paso a nivel cuando éste se encontraba con las señales luminosas y acústicas activadas, indicando la inminente llegada del tren 91724.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

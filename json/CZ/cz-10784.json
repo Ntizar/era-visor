@@ -1,0 +1,43 @@
+{
+ "id": "cz-10784",
+ "pais": "CZ",
+ "erail_id": "CZ-10784",
+ "md_es": "md-es/CZ/2026/cz-10784 - final_report_malsice_cz-10784.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-173/2026/DI",
+ "titulo": "Descarrilamiento del tren regional Os 28425 en el punto de control de tráfico D3 Malšice, República Checa",
+ "fecha_suceso": "2026-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "D3 Malšice",
+  "provincia": null,
+  "pk": "10,443",
+  "linea": null,
+  "texto": "vía ferroviaria de categoría regional, punto de control de tráfico D3 Malšice, aguja n.º 6sv con mecanismo de conmutación autorretornable"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 6 de febrero de 2026 a las 16:26 h, el tren regional de pasajeros Os 28425 operado por České dráhy descarriló al entrar en la aguja n.º 6sv con mecanismo de conmutación autorretornable en el punto de control de tráfico D3 Malšice. El maquinista no respetó la instrucción dada por la señal luminosa Sv6 antes de entrar en la aguja, no detuvo el tren frente a la misma y no comprobó su correcta conmutación. No hubo daños personales; el daño material total ascendió a 3 000 367 Kč.",
+ "causa_directa": "El maquinista del tren Os 28425 no respetó la instrucción del gestor de la infraestructura dada por la señal luminosa Sv6 antes de entrar en la aguja n.º 6sv en el punto de control de tráfico D3 Malšice, no detuvo el tren antes de la aguja y no comprobó su correcta conmutación.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria no detectó factores contribuyentes ni causas sistémicas y no emitió recomendaciones de seguridad. Správa železnic instaló progresivamente nuevas señales luminosas para desvíos con aparato de cambio de aguja de retorno automático que indican mediante luz roja intermitente si el desvío no está correctamente conmutado. České dráhy no adoptó ninguna medida hasta la fecha del informe final.",
+ "fecha": "2026-02-06",
+ "titulo_erail": "Derailment of the regional passenger train No. 28425 at Malšice operating control point",
+ "ubicacion_erail": "Malšice operating control point.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3602204,
+ "lng": 14.5859063,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Malšice",
+ "estacion": "Malšice"
+}

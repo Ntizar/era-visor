@@ -1,0 +1,43 @@
+{
+ "id": "uk-523",
+ "pais": "GB",
+ "erail_id": "UK-523",
+ "md_es": "md-es/UK/2008/Moor_Street_25032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2009",
+ "titulo": "Descarrilamiento de un tren de mercancías cerca de la estación de Moor Street, Birmingham, 25 de marzo de 2008",
+ "fecha_suceso": "2008-03-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Moor Street South",
+  "provincia": null,
+  "pk": null,
+  "linea": "Didcot and Chester line",
+  "texto": "Vía sencilla en la línea de mercancías de ida y vuelta, 24 m antes de los aparatos de vía 677, aproximación a la unión de Moor Street South, 1,7 km al sur de la estación de Birmingham Snow Hill"
+ },
+ "entidades": [
+  "English Welsh & Scottish Railway Ltd",
+  "Network Rail"
+ ],
+ "resumen": "El 25 de marzo de 2008 a las 06:37, el tren de mercancías 6M15 (locomotora clase 66 y 30 vagones vacíos SSA) descarriló a 15 mph en la línea de mercancías de ida y vuelta en la aproximación a la unión de Moor Street South, cerca de Birmingham. Los vagones 15 y 16 volcaron completamente y los vagones 14 y 17 descarrilaron parcialmente, causando daños significativos en los desvíos 677 y algunos daños en los desvíos 678B, el equipo de maniobra y la vía. El tráfico ferroviario se detuvo inicialmente en todas las líneas y la explotación normal se reanudó parcialmente a las 01:55 del 26 de marzo.",
+ "causa_directa": "La rueda delantera izquierda del vagón 16 (470152) trepó sobre la cabeza del raíl izquierdo 24 metros antes de los aparatos de vía 677, lo que provocó el descarrilamiento inicial y posterior vuelco de varios vagones.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-03-25",
+ "titulo_erail": "Train derailment, 25/03/2008, Near Moor Street station, Birmingham (United Kingdom)",
+ "ubicacion_erail": "Near Moor Street station, Birmingham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4789357,
+ "lng": -1.8919518,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Birmingham Moor Street",
+ "estacion": "Birmingham Moor Street"
+}

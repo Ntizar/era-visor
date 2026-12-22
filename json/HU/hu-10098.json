@@ -1,0 +1,42 @@
+{
+ "id": "hu-10098",
+ "pais": "HU",
+ "erail_id": "HU-10098",
+ "md_es": "md-es/HU/2021/HU-10098 - 2021-0752-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0752-5 (HU-10098)",
+ "titulo": "Descarrilamiento de vagones del tren 23613 en la estación de Nagykáta, Hungría",
+ "fecha_suceso": "2021-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nagykáta",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tramo de vía entre los desvíos nº 24 y 14, vía VIII, estación de Nagykáta"
+ },
+ "entidades": [],
+ "resumen": "El 28 de julio de 2021 a las 15:04, el tercer y cuarto vagón del tren nº 23613 descarrilaron en la estación de Nagykáta, con un total de seis ejes afectados; cuatro volvieron a la vía. La causa inmediata fue una serie de roturas de tornillos de traviesa que provocaron una ampliación de la anchura de vía, agravada por corrosión prolongada no detectada durante la inspección. El tren circulaba sin tracción a 16 km/h, lo que redujo las consecuencias. No hubo heridos ni se identificaron defectos del vehículo.",
+ "causa_directa": "La vía ferroviaria sufrió una ampliación de la anchura de vía debido a una serie de roturas de tornillos de traviesa debilitados por corrosión durante su vida útil, avería que no fue detectada ni corregida por la supervisión de vía.",
+ "causas_sistemicas": "Los procedimientos de supervisión de vía existentes no permiten detectar a tiempo la avería que condujo al accidente. Las medidas necesarias para la detección y gestión siguen en preparación, a pesar de que el TSB ya emitió una recomendación de seguridad sobre esta materia el 9 de enero de 2019.",
+ "recomendaciones": [
+  "Se llama la atención de la autoridad de transporte ferroviario sobre la posibilidad de comprobar el avance del plan del gestor de infraestructuras durante su auditoría anual de seguridad ferroviaria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-28",
+ "titulo_erail": "Train derailment, 28/7/2021, Nagykáta station",
+ "ubicacion_erail": "Nagykáta station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4109744,
+ "lng": 19.734901,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nagykáta",
+ "estacion": "Nagykáta"
+}

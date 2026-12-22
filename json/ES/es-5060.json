@@ -1,0 +1,42 @@
+{
+ "id": "es-5060",
+ "pais": "ES",
+ "erail_id": "ES-5060",
+ "md_es": "md-es/ES/2016/ES 16.03.2016 170720-160316-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0014/2016",
+ "titulo": "Conato de colisión por rebase de señal de salida en la estación de Torrejón de Ardoz (Madrid)",
+ "fecha_suceso": "2016-03-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Torrejón de Ardoz",
+  "provincia": "Madrid",
+  "pk": "22+554",
+  "linea": "200 Madrid Chamartín a Barcelona Estación de Francia",
+  "texto": "Señal de salida S1/3 (PK 22+554), tramo Alcalá de Henares-Torrejón de Ardoz, municipio de Torrejón de Ardoz"
+ },
+ "entidades": [
+  "Acciona Rail Services",
+  "Continental Rail",
+  "Adif"
+ ],
+ "resumen": "El 16 de marzo de 2016 a las 08:37, en la estación de Torrejón de Ardoz (línea 200 Madrid Chamartín–Barcelona), se produjo un conato de colisión entre el tren de mercancías CGX89 (Acciona Rail Services) y el tren CGX44 (Continental Rail). El tren CGX89 rebasó indebidamente la señal de salida S1/3 que se encontraba en indicación de parada, activándose el freno de emergencia del sistema ASFA. Las cabezas de ambos trenes quedaron enfrentadas a 412 metros de distancia. No hubo víctimas ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción del tren CGX89, concretamente una falta de atención que dio lugar al rebase indebido de la señal de salida S1/3 en indicación de parada y al consecuente incumplimiento reglamentario (artículo 217.1 del Reglamento General de Circulación).",
+ "causas_sistemicas": "Limitada experiencia del maquinista titular del tren CGX89 y posible fatiga derivada de una jornada laboral de 11 horas y 37 minutos en el momento del suceso (con 4 horas y 26 minutos de conducción efectiva). Además, el SGS de Acciona Rail Services no contemplaba criterios generales para la recuperación de títulos habilitantes suspendidos tras un fallo humano.",
+ "recomendaciones": [
+  "14/2016-1 (Destinatario: AESF, Implementador: Acciona Rail Services): Incluir en el SGS, mediante el procedimiento PROC 02-03 o uno nuevo, unos criterios generales para la recuperación de los títulos habilitantes suspendidos o revocados tras un fallo humano y en función de la gravedad de éste, teniéndose en cuenta la Recomendación Técnica 4/2016 de la AESF.",
+  "14/2016-2 (Destinatario: AESF, Implementador: AESF): Realizar una evaluación a la empresa ARS en lo referente al tratamiento que viene realizando a su personal de conducción tras sucesos que inciden en la seguridad de la circulación ferroviaria."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-03-16",
+ "titulo_erail": "Spad, 16-03-16, Torrejón de Ardoz siding (Madrid) (Spain)",
+ "ubicacion_erail": "Torrejón de Ardoz siding (Madrid)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

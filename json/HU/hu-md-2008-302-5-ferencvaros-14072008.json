@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2008-302-5-ferencvaros-14072008",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2008/2008-302-5_Ferencvaros-14072008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-302-5",
+ "titulo": "Atropellamiento de dos trabajadores de vía por locomotora en maniobra en la estación de Budapest-Ferencváros",
+ "fecha_suceso": "2008-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Budapest-Ferencváros",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío de cruce n.º 126, vía VI, estación de Budapest-Ferencváros"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 14 de julio de 2008 a las 21:15 h, en la estación de Budapest-Ferencváros, una locomotora V43,1298 que realizaba maniobras atropelló a dos trabajadores de vía que estaban reparando un empalme aislado en el desvío n.º 126. Los trabajadores habían obtenido autorización para realizar tareas en el punto de desvío tras detectarse una ocupación falsa, pero no se solicitó el cierre de la vía ni se protegió la zona de trabajo. La locomotora fue autorizada a circular hacia el desvío ocupado sin que se informara al maquinista de la presencia de los trabajadores. Uno de los trabajadores falleció en el acto y el otro resultó gravemente herido.",
+ "causa_directa": "Se autorizó la aproximación de la locomotora que realizaba maniobras hacia el desvío ocupado y alterado por los trabajadores de la vía, sin informar al maquinista de la presencia de los trabajadores ni solicitar el cierre de la vía para proteger la zona de trabajo.",
+ "causas_sistemicas": "La normativa vigente obliga al responsable del trabajo a reservar personalmente el trabajo en el libro de reservas del jefe de estación, lo cual es problemático en estaciones con gran tráfico. El sistema de protección de trabajadores depende de la memoria y atención del personal de tráfico, sin mecanismos mecánicos de exclusión de rutas hacia vías con trabajos. La colocación de señales de marcha lenta no cumplía las prescripciones vigentes ni era coherente con la indicación de velocidad.",
+ "recomendaciones": [
+  "BA-2008-302-5-01: Al NKH, exigir al gestor de infraestructura de estaciones de gran tráfico la implantación de un sistema para la autorización y reserva de trabajos de mantenimiento que no se pierda la información sobre los trabajos realizados en la vía.",
+  "BA-2008-302-5-02: Al NKH, exigir a los gestores de infraestructura la prescripción de procedimientos para excluir el establecimiento de vías hacia secciones donde se realizan trabajos, aprovechando los dispositivos de seguridad disponibles.",
+  "BA-2008-302-5-03: Al NKH, iniciar la revisión de las normas relativas a la colocación de señales de marcha lenta y hacer cumplir su correcto cumplimiento durante las inspecciones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-10237",
+ "pais": "CZ",
+ "erail_id": "CZ-10237",
+ "md_es": "md-es/CZ/2022/CZ-10237 - Final_report_Otrokovice_CZ-10237.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1935/2022/DI",
+ "titulo": "Daño en línea de contacto por tren Nex 53742 en estación Otrokovice con incendio posterior en equipos de infraestructura",
+ "fecha_suceso": "2022-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Otrokovice",
+  "provincia": null,
+  "pk": "154,109",
+  "linea": "Přerov – Břeclav",
+  "texto": "Estación de Otrokovice, cabecera de Přerov, división mecánica/eléctrica ÚO 411. Daños posteriores en estaciones Otrokovice y Tlumačov y tramo de vía Otrokovice – Tlumačov"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "PKP CARGO INTERNATIONAL a. s."
+ ],
+ "resumen": "El 7 de junio de 2022, el tren de mercancías Nex 53742 circuló con el pantógrafo levantado en un punto donde era obligatorio circular con el pantógrafo bajado, provocando un daño en la línea de contacto al entrar en la estación de Otrokovice. El incidente derivó en un incendio en equipos de infraestructura ferroviaria en las estaciones de Otrokovice y Tlumačov y en el tramo de vía correspondiente. No hubo daños personales. El daño total ascendió a 45 635 222 Kč.",
+ "causa_directa": "Circulación de la locomotora del tren Nex 53742 con el pantógrafo levantado en un punto de circulación obligatoria con el pantógrafo bajado, causada por el incumplimiento del dispositivo de señalización portátil para operación eléctrica que indicaba la señal «Baje el pantógrafo». La causa del incendio posterior fue la no activación de los interruptores rápidos en la estación de tracción de Nedakonice, influenciada por un valor de ajuste demasiado alto.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Oficina del Gobierno de la República Checa: modificar el Reglamento gubernamental n.º 589/2006 Sb. para unificar las condiciones de jornada laboral y descanso entre empleados del transporte ferroviario nacional e internacional, eliminando la distinción basada en fatiga.",
+  "A la Autoridad Ferroviaria (Drážní úřad): garantizar mediante herramientas adecuadas la minimización de casos en que se ordene el descenso de pantógrafos mediante señales portátiles, especialmente durante obras, utilizando medidas administrativas y técnicas como la inserción temporal de seccionadores en la línea de contacto.",
+  "A la Autoridad Ferroviaria (Drážní úřad): verificar y aplicar las posibilidades disponibles del ETCS para la transmisión de información sobre señales para explotación eléctrica desde la vía a la parte móvil del ETCS y su procesamiento y utilización.",
+  "Advertencia general: conveniencia de no utilizar los mástiles de señales para la colocación horizontal de composiciones de cortacircuitos, sino otros elementos de infraestructura o lugares alternativos que minimicen el riesgo de penetración de tensión a circuitos de enclavamiento."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-07",
+ "titulo_erail": "Other, 07/06/2022, Otrokovice station",
+ "ubicacion_erail": "Otrokovice station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2025088,
+ "lng": 17.531271,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Otrokovice",
+ "estacion": "Otrokovice"
+}

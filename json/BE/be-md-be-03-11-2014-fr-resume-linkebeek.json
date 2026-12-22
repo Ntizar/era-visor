@@ -1,0 +1,50 @@
+{
+ "id": "be-md-be-03-11-2014-fr-resume-linkebeek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2014/BE 03.11.2014 FR Resume_Linkebeek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de obras y la parte trasera de un tren de viajeros en Linkebeek (Bélgica)",
+ "fecha_suceso": "2014-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Linkebeek",
+  "provincia": null,
+  "pk": null,
+  "linea": "L.124",
+  "texto": "Entre las estaciones de Holleken y Linkebeek, en bajada hacia Linkebeek"
+ },
+ "entidades": [
+  "SICF/SSICF"
+ ],
+ "resumen": "El 3 de noviembre de 2014, un tren de viajeros que circulaba de Braine-l'Alleud a Aalst se detuvo en la estación de Linkebeek tras pasar la señal de parada abierta. Un tren de obras con una sola locomotora, procedente de Monceau, descendía hacia Linkebeek cuando el maquinista activó el freno de emergencia al superar la señal restrictiva. A pesar del frenado de emergencia, la locomotora superó la señal cerrada (roja) y colisionó con la parte trasera del tren de viajeros. Veinte pasajeros fueron evacuados a hospitales con contusiones y heridas superficiales, abandonando el mismo día.",
+ "causa_directa": "Frenada tardía de la locomotora debida a la adherencia muy reducida entre sus ruedas y los raíles, causada esencialmente por la presencia de hojas secas en las vías combinadas con ligeras precipitaciones, lo que provocó que la locomotora se deslizara más allá de la señal cerrada.",
+ "causas_sistemicas": "Identificación incompleta de los riesgos asociados a problemas de adherencia durante el frenado en bajada. Falta de limpieza de las vías en la pendiente, permitiendo acumulación de suciedad. Falta de comunicación de los maquinistas sobre problemas de adherencia previos al gestor de infraestructura. Identificación tardía de la gravedad de los problemas de adherencia en días anteriores. Ausencia de sistema ABS en la locomotora y no utilización del sistema de arenado.",
+ "recomendaciones": [
+  "Al SSICF: velar por que el gestor de infraestructura gestione la vegetación a lo largo de las vías para evitar problemas de adherencia por caída de hojas.",
+  "Al SSICF: velar por que el gestor de infraestructura elabore directrices trazables para la limpieza de las vías y implemente un sistema que permita medir y analizar la calidad de la limpieza.",
+  "Al SSICF: velar por que el gestor de infraestructura mejore la eficacia del sistema de previsión del estado resbaladizo de las vías.",
+  "Al SSICF: velar por que las empresas ferroviarias comuniquen sin demora al gestor de infraestructura información urgente sobre problemas de adherencia.",
+  "Al SSICF: velar por que el gestor de infraestructura dé instrucciones a sus servicios para responder a tiempo a los problemas de adherencia y que empresas ferroviarias y gestor cooperen para un intercambio eficaz de información.",
+  "Al SSICF: velar por que el gestor de infraestructura y las empresas ferroviarias identifiquen conjuntamente todos los riesgos asociados a problemas de adherencia y definan objetivos concretos para su gestión.",
+  "Al SSICF: velar por que las empresas ferroviarias evalúen el buen funcionamiento del sistema de engrase del rodete y que gestor e empresas identifiquen los riesgos asociados al engrase del rodete."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7734259,
+ "lng": 4.3397887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Linkebeek",
+ "estacion": "Linkebeek"
+}

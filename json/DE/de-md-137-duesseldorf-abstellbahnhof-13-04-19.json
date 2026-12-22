@@ -1,0 +1,40 @@
+{
+ "id": "de-md-137-duesseldorf-abstellbahnhof-13-04-19",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2019/137_Duesseldorf_Abstellbahnhof_13-04-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-04/005-3323",
+ "titulo": "Colisión entre trenes RE-D 5106 y DLr 92365 en la estación Düsseldorf Abstellbahnhof (Alemania)",
+ "fecha_suceso": "2019-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "DüsseldorfAbstellbahnhof",
+  "provincia": null,
+  "pk": "11",
+  "linea": "2414",
+  "texto": "Vía 17, aguja 17, sentido hacia Düsseldorf Hbf"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Abellio Rail NRW GmbH",
+  "DB Regio Mitte",
+  "Chemins de Fer Luxembourgeois"
+ ],
+ "resumen": "El 13.04.2019 hacia las 13:23 h, el tren vacío RE-D 5106, durante la salida de la estación Düsseldorf Abstellbahnhof en dirección a Düsseldorf Hbf, colisionó lateralmente con el tren DLr 92365 que salía simultáneamente por la vía 19. El conductor del RE-D 5106 puso el tren en movimiento sin autorización del jefe de maniobras, ignoró la señal de bloqueo semafórica Hs17ூ que indicaba detención y aceleró hasta unos 40 km/h. A pesar de la frenada de emergencia activada ante la señal, el tren no logró detenerse a tiempo e impactó en el segundo vagón del DLr 92365 en la aguja 17. No hubo heridos; los daños materiales se cifraron en unos 530.000 euros.",
+ "causa_directa": "El conductor del tren RE-D 5106 puso el tren en movimiento para la salida sin la autorización del jefe de maniobras (Fdl), infringiendo la normativa de servicio de circulación Ril 408.0331, y pasó de largo la señal de bloqueo semafórica Hs17ூ que indicaba detención.",
+ "causas_sistemicas": "No se pudo aclarar por qué el Tf actuó sin autorización. La dotación de la infraestructura de línea PZB en configuración PZB 90 con imanes de vía de 500 Hz habría podido reducir las consecuencias o incluso evitar el accidente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-04-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

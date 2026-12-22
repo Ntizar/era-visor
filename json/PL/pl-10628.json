@@ -1,0 +1,46 @@
+{
+ "id": "pl-10628",
+ "pais": "PL",
+ "erail_id": "PL-10628",
+ "md_es": "md-es/PL/2024/pl-10628 - raport nr pkbwk 06 2025 -podpisany.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 06/2025",
+ "titulo": "Colisión entre tren de pasajeros MPS 15102 y automóvil en paso a nivel del tramo Spychowo - Pisz, línea 219 Olsztyn Główny – Ełk",
+ "fecha_suceso": "2024-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "76,274",
+  "linea": "219 Olsztyn Główny – Ełk",
+  "texto": "Paso a nivel de categoría D en el pk 76,274, tramo Spychowo - Pisz, vía n.º 1"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 3 de noviembre de 2024 a las 16:30, un automóvil no detuvo su marcha ante la señal B-20 'stop' instalada en un paso a nivel de categoría D en el pk 76,274 de la línea 219 Olsztyn Główny – Ełk, y colisionó con el tren de pasajeros MPS 15102 que se aproximaba. El conductor del vehículo ignoró tanto la señal de stop como la señal acústica Rp 1 'Atención' emitida por el maquinista. El gestor de la infraestructura PKP PLK S.A. cumplió correctamente sus obligaciones de mantenimiento, al igual que el transportista PKP Intercity S.A. En la memoria de la cámara de vigilancia del tren no se encontraron grabaciones del desarrollo del accidente.",
+ "causa_directa": "La entrada de un automóvil en el paso a nivel de categoría D directamente ante el tren de pasajeros MPS 15102 que se aproximaba, sin detenerse pese a la señal B-20 'stop'. Factores contribuyentes: la no detención del vehículo antes del paso a nivel y la falta de especial precaución del conductor al acercarse y cruzarlo.",
+ "causas_sistemicas": "Falta de una señal de advertencia A-7 'ceda el paso' con placa T-1 que indique la distancia al paso a nivel, lo que impediría a los conductores ajustar la velocidad con antelación. Ausencia de limitación de velocidad previa al paso a nivel para alertar a los conductores. La cámara de vigilancia del tren no registró el desarrollo del accidente, posiblemente por obstrucción o mal posicionamiento.",
+ "recomendaciones": [
+  "A PKP Intercity S.A.: verificar los sistemas de grabación de imagen del campo de visión delantera instalados en los vehículos ferroviarios con tracción en servicio, en cuanto a la corrección y continuidad de la grabación de imagen.",
+  "A PKP Intercity S.A.: garantizar que el campo de visión de la cámara no esté obstruido en ningún rango por elementos estructurales del vehículo y que abarque todo el campo de visión delantera; en caso de obstrucciones o distorsiones, corregir la posición de la cámara o modificar el modo de montaje."
+ ],
+ "fallecidos": 5,
+ "heridos_graves": 0,
+ "notas": "En la memoria de la cámara de vigilancia (dashcam) de la locomotora SU160-009 se constató la ausencia de grabaciones del desarrollo del accidente durante la preservación realizada por PKP Intercity S.A. Tras el accidente, la Dirección Provincial de Carreteras de Pisz renovó las líneas horizontales P-12 poco visibles e introdujo señales B-33 con limitación de velocidad a 60 km/h y 30 km/h antes del paso a nivel.",
+ "fecha": "2024-11-03",
+ "titulo_erail": "Level crossing accident, 3/11/2024, section Spychowo - Pisz, km 76,274 line 219, track 1",
+ "ubicacion_erail": "section Spychowo - Pisz, km 76,274 line 219, track 1",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.5909702,
+ "lng": 21.3542998,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Spychowo",
+ "estacion": "Spychowo"
+}

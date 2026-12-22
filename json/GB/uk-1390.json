@@ -1,0 +1,52 @@
+{
+ "id": "uk-1390",
+ "pais": "GB",
+ "erail_id": "UK-1390",
+ "md_es": "md-es/UK/2012/130724_R092013_Bradford_ Interchange_25032012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09/2013",
+ "titulo": "Colisión de un vehículo carretera-ferrocarril con un tope de maniobra en la estación de Bradford Interchange",
+ "fecha_suceso": "2012-03-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bradford Interchange",
+  "provincia": null,
+  "pk": "40 millas 27 cadenas desde Manchester Victoria",
+  "linea": "London North Eastern",
+  "texto": "Vía 1 de la estación de Bradford Interchange, pendiente de 380 metros hacia los topes de maniobra"
+ },
+ "entidades": [
+  "Network Rail",
+  "Keltbray Rail Limited",
+  "Quattro Plant Limited",
+  "Interfleet Technology Limited (Interfleet VAB)",
+  "RSSB"
+ ],
+ "resumen": "Un dumper carretera-ferrocarril se descontroló mientras era retirado de la vía cerca de la estación de Bradford Interchange y descendió 380 metros por una pendiente hasta colisionar con los topes de maniobra de la vía 1. El operador sufrió lesiones leves al saltar del vehículo en movimiento. La investigación determinó que el dumper no estaba en estado de frenado completo cuando se retiraba de la vía, debido a una combinación de error del operador, una irregularidad en el cableado del circuito de control y un diseño deficiente del mismo.",
+ "causa_directa": "El dumper no se encontraba en un estado de frenado completo cuando se retiraba de la vía, causada por una combinación de error del operador, una irregularidad en el cableado de un circuito de control y el diseño subyacente del circuito que impedía recuperar la situación una vez iniciado el descontrol.",
+ "causas_sistemicas": "Deficiencias en la gestión de la competencia del personal de Quattro Plant, falta de documentación suficiente para mantenimiento e inspección de sistemas críticos de seguridad en RRV, insuficiente nivel de garantía en modificaciones de vehículos carretera-ferrocarril, deficientes procesos de auditoría de proveedores de Network Rail, y diseño del circuito de control de frenado que no permitía recuperación ante descontrol.",
+ "recomendaciones": [
+  "Recomendación 1: A Quattro Plant Limited – mejorar el nivel de garantía de seguridad al realizar modificaciones en vehículos carretera-ferrocarril (RRV).",
+  "Recomendación 2: A Quattro Plant Limited – revisar y mejorar los sistemas existentes para la gestión del personal dedicado al mantenimiento, inspección y operación de RRV, incluyendo formación, controles de anulación de sistemas críticos, documentación de trabajo y monitorización.",
+  "Recomendación 3: A Network Rail – revisar la idoneidad de las medidas existentes para prevenir desbordamientos de RRV sin freno directo sobre rueda de riel e implementar mejoras necesarias, priorizando la prevención y considerando medios de recuperación del control.",
+  "Recomendación 4: A Network Rail – revisar los procesos de auditoría de los sistemas de gestión de seguridad de ingeniería y la competencia del personal técnico sobre proveedores de material ferroviario, mejorando el enfoque en la gestión de la seguridad y calidad de productos finales.",
+  "Recomendación 5: A Network Rail – informar a todos los proveedores de RRV sobre el alcance del proceso de aceptación de ingeniería y aclarar hasta qué punto es apropiado confiar en la aprobación de 'primera de clase' para modificaciones de RRV."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-03-25",
+ "titulo_erail": "Trains collision with an obstacle, 2012-03-25, Bradford Interchange (United Kingdom)",
+ "ubicacion_erail": "Bradford Interchange",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.790884,
+ "lng": -1.7494325,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bradford Interchange",
+ "estacion": "Bradford Interchange"
+}

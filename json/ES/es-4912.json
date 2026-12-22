@@ -1,0 +1,42 @@
+{
+ "id": "es-4912",
+ "pais": "ES",
+ "erail_id": "ES-4912",
+ "md_es": "md-es/ES/2015/ES 05.10.2015 170627-151005-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0046/2015",
+ "titulo": "Colisión de locomotora con vagón estacionado durante maniobra de inversión en la estación de Tardienta (Huesca)",
+ "fecha_suceso": "2015-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Tardienta",
+  "provincia": "Huesca",
+  "pk": "52+950",
+  "linea": "200 Madrid Chamartín a Barcelona Estación de Francia",
+  "texto": "Vía 4 de la estación de Tardienta, tramo Bifurcación Canfranc – Tardienta - Sariñena"
+ },
+ "entidades": [
+  "CONTINENTAL RAIL",
+  "ADIF"
+ ],
+ "resumen": "El tren de mercancías BAR11/52, operado por Continental Rail, entra en la estación de Tardienta para invertir el sentido de circulación. Tras desengancher la locomotora del tren y realizar la maniobra de inversión, en el último movimiento la locomotora colisiona con el vagón de cola del material remolcado estacionado en vía 4. Se producen daños de consideración en la locomotora y de menor cuantía en el último vagón. Resultan heridos leves el maquinista y el agente de maniobras.",
+ "causa_directa": "Fallo humano del personal de conducción al ejecutar la maniobra de inversión de la locomotora y no realizar una correcta aplicación del freno, probablemente por mala percepción del riesgo (falta de atención o exceso de confianza) al conducir desde la cabina contraria al sentido de la marcha, incumpliendo lo establecido en el Reglamento General de Circulación y en la Carta Circular de Reglamentación Nº 8 de ADIF.",
+ "causas_sistemicas": "Causas coadyuvantes: realización de la maniobra a velocidad superior a la establecida en el RGC (28 km/h frente al máximo de 20 km/h) y escasa experiencia del maquinista en la línea y con el material (maquinista desde enero de 2015). Deficiencias en la notificación del suceso al puesto de mando, que recibe informaciones incompletas y dilatadas. Ausencia en el SGS de Continental Rail de un procedimiento específico para suspensión, revocación y recuperación de habilitaciones tras un fallo humano.",
+ "recomendaciones": [
+  "46/2015-1: En las acciones de formación y reciclaje al personal de conducción incidir en la obligación de conducir, siempre que sea posible, en la cabina de cabeza cuando se realizan maniobras, con el fin de conseguir una mayor percepción de la operación. Destinatario: Continental Rail. Implementador: AESF.",
+  "46/2015-2: En las acciones de formación y reciclaje al personal de conducción incidir en la importancia de transmitir al responsable de circulación la información de un suceso por los cauces normativamente establecidos y en el menor tiempo posible. Destinatario: Continental Rail. Implementador: AESF.",
+  "46/2015-3: Que se elabore e incluya dentro del Sistema de Gestión de la Seguridad de Continental Rail un procedimiento que establezca unos criterios generales para la suspensión, revocación y recuperación de las habilitaciones tras un fallo humano, en función de la gravedad de éste, con el fin de conseguir un tratamiento uniforme en el proceso de reciclaje para la incorporación del trabajador a su puesto de trabajo tras una incidencia de este tipo. Destinatario: Continental Rail. Implementador: AESF."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-10-05",
+ "titulo_erail": "Trains collision, 05-10-15, Tardienta station (Huesca) (Spain)",
+ "ubicacion_erail": "Tardienta station (Huesca)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

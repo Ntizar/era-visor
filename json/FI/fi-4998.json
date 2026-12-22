@@ -1,0 +1,53 @@
+{
+ "id": "fi-4998",
+ "pais": "FI",
+ "erail_id": "FI-4998",
+ "md_es": "md-es/FI/2016/FI 03.02.2016 R2016-01.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-01",
+ "titulo": "Colisión de un tren con una persona que trabajaba en la vía en Uimaharju",
+ "fecha_suceso": "2016-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Uimaharju",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "VR Track Oy",
+  "Empower Oy",
+  "Finrail Oy",
+  "VR-yhtymä Oy",
+  "Suomen GPS-mittaus Oy",
+  "Keypro Oy",
+  "Cinia Cloud Oy"
+ ],
+ "resumen": "Un trabajador que realizaba tareas de toma de muestras de cable en la vía fue atropellado por un tren en Uimaharju el 3 de febrero de 2016. El trabajo se estaba ejecutando sin licencia de trabajo ferroviario adecuada ni procedimiento de protección de trabajador activo. La cadena de subcontratación y las disposiciones de seguridad presentaban deficiencias en la planificación, la comunicación y el cumplimiento normativo.",
+ "causa_directa": "El trabajador realizaba tareas de toma de muestras de cable en la vía sin licencia de trabajo ferroviario válida ni procedimiento de trabajador de protección aplicable, lo que impidió que el tren pudiera detenerse a tiempo para evitar la colisión.",
+ "causas_sistemicas": "Deficiencias en la cadena de subcontratación y en la preparación de los trabajos: falta de planificación suficiente y de clarificación de responsabilidades entre los actores implicados. Insuficiente formación en seguridad de trabajos ferroviarios. Falta de supervisión práctica del cumplimiento de las normativas de seguridad. Procesos deficientes en la solicitud de exposición de cables y en la gestión de la información sobre la ubicación real de los mismos.",
+ "recomendaciones": [
+  "[2016-S28] A la Agencia de Seguridad del Transporte: desarrollar una directriz y formulario de solicitud específicos para la exposición de cables, incluyendo la posibilidad de realizar la solicitud sin notificación previa (JETI) cuando sea necesario.",
+  "[R2013-02/S342] A la Agencia de Seguridad del Transporte: establecer requisitos mínimos más estrictos para la formación en seguridad de trabajos ferroviarios; la formación debería ser más activadora y motivadora.",
+  "[R2013-02/S345] A la Agencia de Seguridad del Transporte: garantizar que en el contrato de contratación se establezca un tiempo específico y suficiente para la planificación de los trabajos ferroviarios y la clarificación de responsabilidades antes del inicio de los trabajos.",
+  "[R2013-02/S346] A la Agencia de Seguridad del Transporte: aumentar la supervisión práctica del cumplimiento de las normativas de seguridad de los trabajos ferroviarios asignando recursos suficientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2016-02-03",
+ "titulo_erail": "Accident to persons caused by RS in motion, 03-02-16, Uimaharju station (Finland)",
+ "ubicacion_erail": "Uimaharju station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.9125066,
+ "lng": 30.24148,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Uimaharju",
+ "estacion": "Uimaharju"
+}

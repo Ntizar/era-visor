@@ -1,0 +1,40 @@
+{
+ "id": "uk-731",
+ "pais": "GB",
+ "erail_id": "UK-731",
+ "md_es": "md-es/UK/2009/100325_R062010_Cummersdale_01062009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2010",
+ "titulo": "Descarrilamiento de un tren de pasajeros por pandeo de vía cerca de Cummersdale, Cumbria",
+ "fecha_suceso": "2009-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Cummersdale",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Maryport y Carlisle (línea de la Costa de Cumbria)",
+  "texto": "Línea «down» entre Dalston y Cummersdale, a aproximadamente 4 km de Carlisle, en 25 millas 01 cadenas"
+ },
+ "entidades": [
+  "Northern Rail",
+  "Network Rail"
+ ],
+ "resumen": "El 1 de junio de 2009, el tren de pasajeros 2C31 (Whitehaven–Carlisle) descarriló al superar un severo pandeo de vía en la línea «down» entre Dalston y Cummersdale. El conductor del tren precedente había informado de un golpe grave en la vía, y se solicitó al conductor del 2C31 que inspeccionara visualmente la vía. Al detectar el pandeo a unos 200 metros, aplicó el freno de emergencia pero no pudo detenerse a tiempo; el bogie delantero descarriló y recorrió unos 25 metros. No hubo heridos entre los 15 pasajeros y dos miembros de tripulación.",
+ "causa_directa": "Pandeo de vía inducido por temperatura en un tramo con raíl de cabeza de toro sobre traviesas de madera con juntas apretadas y grampas Panlock, que perdió su integridad lateral bajo condiciones de calor (temperatura máxima de 25,5 °C).",
+ "causas_sistemicas": "La gestión del mantenimiento de la vía no previno adecuadamente la acumulación de tensiones térmicas en el tramo con raíl de cabeza de toro empalmado sobre traviesas de madera con grampas Panlock. La inspección y el mantenimiento de la vía no identificaron las juntas apretadas como factor de riesgo de pandeo. Los procedimientos para responder a informes de defectos de vía no contemplaban suficientemente el riesgo de pandeo inducido por calor.",
+ "recomendaciones": [
+  "Recomendaciones dirigidas a Network Rail para abordar los factores causales y contribuyentes relacionados con la identificación y prevención del pandeo de vía inducido por temperatura, la gestión de juntas apretadas y los procedimientos de respuesta ante informes de defectos de vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-06-01",
+ "titulo_erail": "Train derailment, 01/06/2009, Cummersdale, Cumbria (United Kingdom)",
+ "ubicacion_erail": "Cummersdale, Cumbria",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

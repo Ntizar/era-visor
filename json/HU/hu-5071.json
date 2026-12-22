@@ -1,0 +1,42 @@
+{
+ "id": "hu-5071",
+ "pais": "HU",
+ "erail_id": "HU-5071",
+ "md_es": "md-es/HU/2016/HU 31.03.2016 2016-0363-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0363-5",
+ "titulo": "Descarrilamiento de tranvía en la bajada del túnel antes de la parada Fővám tér en Budapest",
+ "fecha_suceso": "2016-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Fővám tér",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Bajada del túnel situado antes de la parada Fővám tér, Budapest"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt."
+ ],
+ "resumen": "Un tranvía procedente de Boráros tér descarriló con cinco ejes en la bajada del túnel situado antes de la parada Fővám tér en Budapest. El descarrilamiento se debió a la rotura previa de los tornillos de fijación de los anclajes de raíl, lo que permitió que la vía se abriera bajo el vehículo y las ruedas cayeran entre los cantos de los raíles. No hubo fallecidos ni heridos graves; los daños fueron insignificantes y el servicio se interrumpió durante 240 minutos.",
+ "causa_directa": "Los tornillos de fijación de los sistemas de sujeción de raíl estaban rotos previamente, por lo que la vía se abrió bajo el vehículo y las ruedas cayeron entre los cantos de los raíles.",
+ "causas_sistemicas": "La rotura de los tornillos pudo verse favorecida por la construcción del sistema de sujeción de raíl (par de flexión significativo en la base de los tornillos), los efectos dinámicos de un defecto de alineación situado antes del lugar del suceso, la corrosión galvánica causada por la corriente de retorno de tracción, el desgaste asimétrico de las ruedas del vehículo, el cambio de estructura de la vía (de cubierta a abierta) y las diferencias térmicas entre raíles y hormigón tras un calentamiento brusco.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El operador ya había detectado el defecto de la vía antes del descarrilamiento e implementó una limitación de velocidad a 15 km/h y planificó la reparación. La KBSZ decidió no emitir recomendación de seguridad dado que las medidas adoptadas por el operador minimizaron eficazmente el riesgo.",
+ "fecha": "2016-03-31",
+ "titulo_erail": "Train derailment, 31-03-16, Budapest, Fovám tér (Hungary)",
+ "ubicacion_erail": "Budapest, Fovám tér",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4862608,
+ "lng": 19.0578005,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fővám tér",
+ "estacion": "Fővám tér"
+}

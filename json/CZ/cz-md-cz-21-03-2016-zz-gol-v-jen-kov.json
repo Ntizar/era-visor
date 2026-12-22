@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-cz-21-03-2016-zz-gol-v-jen-kov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2016/CZ 21.03.2016 ZZ GolÄÅ¯v JenÃ­kov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-924/2016/DI",
+ "titulo": "Colisión de una maniobra entre empresas ferroviarias en vía excluida con un automóvil en el paso a nivel P3706, Golčův Jeníkov město",
+ "fecha_suceso": "2016-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Golčův Jeníkov město",
+  "provincia": null,
+  "pk": "264,230",
+  "linea": "324 (Brno hl. n. - Kutná Hora hl. n.)",
+  "texto": "Paso a nivel P3706, 1.ª vía de tráfico (vía excluida), entre las estaciones Golčův Jeníkov y Vlkaneč"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "LOKOTRANS SERVIS, s. r. o.",
+  "OHL ŽS, a. s."
+ ],
+ "resumen": "El 21 de marzo de 2016, una maniobra de maniobras entre empresas ferroviarias operada por LOKOTRANS SERVIS colisionó con un automóvil en el paso a nivel P3706 en la parada ferroviaria Golčův Jeníkov město, en la línea 324. La maniobra circulaba por una vía excluida cuando entró en el paso a nivel superando significativamente la velocidad autorizada y sin detenerse en el punto indicado en la orden «V». El conductor del automóvil no cedió el paso al tren. El maquinista se encontraba bajo los efectos del alcohol. El resultado fue de 2 fallecidos (conductor y pasajero del automóvil) y daños de 100 000 CZK.",
+ "causa_directa": "Entrada de un vehículo de carretera en el paso a nivel en el momento en que se aproximaban vehículos ferroviarios, combinada con la circulación no autorizada de la maniobra más allá del punto de detención indicado en la orden «V» y la posterior circulación por el paso a nivel P3706 con una superación significativa de la velocidad permitida.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria como causa sistémica. Sin embargo, se detectaron deficiencias graves en la organización del trabajo del ZPŘS en relación con la expedición y cumplimentación de órdenes escritas para maquinistas en vías excluidas, así como una interpretación no uniforme de los procedimientos tecnológicos.",
+ "recomendaciones": [
+  "A Správa železniční dopravní cesty: ordenar una formación extraordinaria finalizada con examen «Examen profesional para empleados de conducción de tren» para todos los trabajadores en dicha posición que actúen en actividad de vía excluida, incluidos contratados externos y subcontratistas, a más tardar el 30. 6. 2017.",
+  "A la Autoridad Ferroviaria Checa: adoptar medida propia que garantice la aplicación de la recomendación anterior también en los demás gestores de infraestructura de la República Checa.",
+  "Al Ministerio de Transportes: cuando la instalación de seguridad de paso a nivel esté parcialmente desconectada en líneas de varias vías, informar siempre a los usuarios de la vía mediante señalización de tráfico (p. ej., señal A22 «otro peligro») del riesgo aumentado y las obras en el paso a nivel.",
+  "Al Ministerio de Transportes: realizar controles aleatorios en servicio a conductores de vehículos ferroviarios centrados en consumo de alcohol o sustancias estupefacientes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-03-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8213177,
+ "lng": 15.4717717,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Golčův Jeníkov město",
+ "estacion": "Golčův Jeníkov město"
+}

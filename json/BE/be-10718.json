@@ -1,0 +1,39 @@
+{
+ "id": "be-10718",
+ "pais": "BE",
+ "erail_id": "BE-10718",
+ "md_es": "md-es/BE/2025/be-10718 - samenvatting verrebroek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un camión con un tren de mercancías en el paso a nivel 1321 de Verrebroek",
+ "fecha_suceso": "2025-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Antwerpen-Noord Bundel B3 – Antwerpen W.H.-B. Krommenhoek",
+  "texto": "Paso a nivel 1321 de la Schoorhavenweg en Verrebroek, sin barreras, con señalización activa luminosa y acústica"
+ },
+ "entidades": [
+  "Railtraxx",
+  "Bleiras Logistics",
+  "Infrabel"
+ ],
+ "resumen": "El 29 de julio de 2025, un tren de mercancías Z60225 de Railtraxx colisionó con un camión de Bleiras Logistics en el paso a nivel 1321 de la Schoorhavenweg en Verrebroek. El camión se encontraba dentro del perfil de espacio libre de la vía durante el paso del tren, que circulaba a 35,8 km/h. Como consecuencia del impacto, el tren descarriló y se detiene a pocos metros. La colisión provocó daños considerables en la infraestructura y el material rodante, pero no hubo heridos.",
+ "causa_directa": "El camión se encontraba dentro del perfil de espacio libre de la vía férrea durante el paso del tren, infringiendo la normativa que prohíbe invadir un paso a nivel cuando la señalización está activa.",
+ "causas_sistemicas": "Falta de uniformidad en los dispositivos de seguridad adicionales de los pasos a nivel en zonas portuarias, diseño de la infraestructura viaria próxima a los pasos a nivel con eficacia variable, ausencia de disposiciones sobre visibilidad de pasos a nivel, y reparto de competencias y responsabilidades entre distintos actores tanto en el lado ferroviario como en el viario.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El OOIS no formula recomendaciones de seguridad dado que Infrabel ya ha instalado una cámara de detección de obstáculos en el paso a nivel 1321 y está desarrollando un modelo de riesgo para pasos a nivel en zonas portuarias.",
+ "fecha": "2025-07-29",
+ "titulo_erail": "Level crossing accident, 29/7/2025, Verrebroek",
+ "ubicacion_erail": "Verrebroek",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

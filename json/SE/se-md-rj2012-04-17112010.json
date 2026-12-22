@@ -1,0 +1,42 @@
+{
+ "id": "se-md-rj2012-04-17112010",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2010/RJ2012_04-17112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-66/10",
+ "titulo": "Incidente de atropello de personal que trabajaba en la vía en la terminal de Skavstaby, condado de Estocolmo",
+ "fecha_suceso": "2010-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Skavstaby",
+  "provincia": "Estocolmo",
+  "pk": null,
+  "linea": "Tramo entre Upplands Väsby y Rosersberg",
+  "texto": "Terminal de Skavstaby, km 27+100–28.095, punto de cruce"
+ },
+ "entidades": [
+  "SJAB",
+  "Trafikverket",
+  "Infranord",
+  "Transportstyrelsen"
+ ],
+ "resumen": "El 17 de noviembre de 2010 se produjo un incidente de atropello de dos trabajadores de vía en la plataforma de Skavstaby. Dos trabajadores montaban defensas contra la nieve en un punto de cruce bajo protección de tipo A cuando un tren de viajeros (tren 87) se acercó por la vía en la que trabajaban. El maquinista emitió la señal acústica y los trabajadores salieron de la vía justo antes de que el tren pasara. La causa directa fue que se pudo mostrar la señal de circulación al no estar cortocircuitado el circuito de vía, ya que no se utilizaron dispositivos de contacto para la protección de tipo A.",
+ "causa_directa": "Se pudo mostrar la señal de circulación al tren porque el circuito de vía no estaba en cortocircuito, ya que no se instalaron los dispositivos de contacto para la protección de tipo A.",
+ "causas_sistemicas": "Infranord no planificó el trabajo conforme a los procedimientos BVF 923 de planificación de SoS. El trabajo se planificó como protección de tipo A planificada directamente pese a ser conocido de antemano. Trafikverket ni Infranord conocían la práctica de no usar dispositivos de contacto dentro de zona de protección tipo D. El sistema de gestión de seguridad de Trafikverket no detectó las desviaciones del contratista. La supervisión de Transportstyrelsen no detectó las deficiencias en el cumplimiento de normas y procedimientos para trabajos en el entorno de la vía.",
+ "recomendaciones": [
+  "Se recomienda a Transportstyrelsen que analice y evalúe los métodos de supervisión aplicados con el fin de aumentar la capacidad de detectar desviaciones que el sistema de supervisión sistemática no ha logrado detectar, por ejemplo que el gestor de infraestructura no cumple los requisitos relativos al trabajo en el entorno de la vía, BV-FS 2000:3 sobre requisitos de competencia para personas que realizan trabajos en servicios de seguridad y BV-FS 2000:4 sobre reconocimientos médicos antes de la reanudación del servicio (RJ2012:04 R1)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

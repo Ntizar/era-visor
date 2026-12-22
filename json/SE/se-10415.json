@@ -1,0 +1,47 @@
+{
+ "id": "se-10415",
+ "pais": "SE",
+ "erail_id": "SE-10415",
+ "md_es": "md-es/SE/2023/SE-10415 - SHK 2024_ 08 Slutrapport - Arlanda Express.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-7/23",
+ "titulo": "Descarrilamiento de un tren de viajeros (Arlanda Express) en la zona operativa de Blackvretens, Suecia",
+ "fecha_suceso": "2023-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Blackvretens",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea Arlanda (Stockholm C–Aeropuerto de Arlanda)",
+  "texto": "Punto de maniobras de Blackvretens, paso por el punto de vía 106 a 178 km/h"
+ },
+ "entidades": [
+  "A-Train AB",
+  "Trafikverket",
+  "Vossloh Switch Systems AB",
+  "SOS Alarm Sverige AB"
+ ],
+ "resumen": "El 27 de mayo de 2023, el tren 7900 de Arlanda Express, con 67 pasajeros a bordo y circulando a 178 km/h desde Stockholm C hacia el aeropuerto de Arlanda, descarriló al pasar por el punto de vía 106 en Blackvretens. Se rompió una unión soldada en la placa de conexión del accionamiento de la punta móvil de cruce del punto de vía 106, provocando que la punta se desplazara de su posición bajo el tren y que los vagones del segundo al cuarto descarrilaran. Los vagones descarrilados recorrieron unos 900 metros antes de detenerse. Un pasajero sufrió lesiones graves y los daños en infraestructura y material rodante fueron considerables.",
+ "causa_directa": "La punta móvil de cruce del punto de vía 106 se desplazó de su posición cuando la unión soldada de la placa de conexión del accionamiento se rompió como consecuencia de una fractura residual por fatiga, originada en defectos de fusión de las soldaduras a tope.",
+ "causas_sistemicas": "La placa de conexión del accionamiento no estaba diseñada para las cargas dinámicas y las condiciones existentes en el punto de vía 106. Las normas y procedimientos de inspección de seguridad y mantenimiento no estaban diseñados para identificar y subsanar deficiencias en las uniones soldadas de la placa de conexión del accionamiento. La verificación del trabajo de soldadura se limitaba a inspección visual y prueba por penetrantes, sin ensayos volumétricos que pudieran detectar defectos internos o en la raíz de la soldadura.",
+ "recomendaciones": [
+  "Se recomienda a A-Train AB que vigile el desgaste, las necesidades de mantenimiento y otros indicadores pertinentes del nuevo punto de vía para identificar de manera proactiva posibles deficiencias y garantizar el funcionamiento seguro del tráfico; en caso de dudas, debería contactar con el fabricante para evaluar mejoras en instrucciones y procedimientos. (SHK 2024:08 R1)",
+  "Se recomienda a Vossloh Switch Systems AB que investigue si las uniones soldadas de las placas de conexión de accionamiento de nueva fabricación deben dimensionarse para las cargas dinámicas con el fin de minimizar el riesgo de grietas de fatiga y roturas. (SHK 2024:08 R2)",
+  "Se recomienda a Vossloh Switch Systems AB que realice un seguimiento de las normas y los procedimientos para garantizar que los trabajos de soldadura cumplan los requisitos y las normas. (SHK 2024:08 R3)",
+  "Se recomienda a Trafikverket que realice ensayos volumétricos de las placas de conexión de accionamiento con el fin de garantizar que las uniones soldadas cumplen los requisitos establecidos y detectar posibles defectos ocultos en las soldaduras portantes. (SHK 2024:08 R4)",
+  "Se recomienda a Trafikverket que reexamine la documentación normativa con el fin de garantizar que las uniones soldadas de las placas de conexión de accionamiento de las puntas móviles de cruce de la infraestructura se inspeccionen en la medida necesaria para minimizar los riesgos de grietas de fatiga y roturas. (SHK 2024:08 R5)",
+  "Se recomienda a Trafikverket que, en consulta con SOS Alarm Sverige AB, elabore una forma de poder localizar rápidamente un accidente ferroviario, centrándose en que Trafikverket pueda elaborar y transmitir una posición a la que SOS Alarm y los recursos de rescate puedan hacer referencia. (SHK 2024:08 R6)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-05-27",
+ "titulo_erail": "Train derailment, 27/5/2023, Blackvreten",
+ "ubicacion_erail": "Blackvreten",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

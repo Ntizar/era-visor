@@ -437,6 +437,7 @@
     .reports-table th,.reports-table td{padding:.55rem .45rem;font-size:.82rem}
     .kpi-row{grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr))}
 }
+.md-legible p{margin:.35rem 0;line-height:1.55}.md-legible h4{margin:.8rem 0 .3rem;font-size:.95rem}.md-legible ul{margin:.3rem 0 .3rem 1.2rem}
 </style>
 </head>
 <body>
@@ -476,6 +477,11 @@
             <button class="drawer-close" id="drawerClose" aria-label="Cerrar filtros">✕</button>
         </div>
         <h3>Filtros</h3>
+        <label>Ámbito</label>
+        <select id="filterAmbito">
+            <option value="es">España · CIAF (auditado)</option>
+            <option value="eu">Europa · eRAIL (29 países)</option>
+        </select>
         <label>País</label>
         <select id="filterPais"><option value="">Todos</option></select>
 
@@ -751,7 +757,7 @@
 
 <script>
 /* bump para refrescar cache de la DB en cada despliegue */
-const VERSION_DATOS = "2026-09-28-1";
+const VERSION_DATOS = "2026-12-22-2";
 const TIPOS_ES = {
     "descarrilamiento": "Descarrilamiento", "arrollamiento": "Arrollamiento", "colision": "Colisión",
     "paso_a_nivel": "Paso a nivel", "incendio": "Incendio", "fallos_senal": "Fallo de señalización", "otro": "Otro"
@@ -804,6 +810,7 @@ function categoriaDe(tipo) {
 function etiquetaTipo(tipo) { return TIPOS_ES[tipo] || SUBTIPO_ES[tipo] || tipo; }
 /* titulo siempre como IF con su codigo: 'IF 41/2025' (con titulo descriptivo de apoyo) */
 function tituloIF(reg) {
+    if (reg.origen === 'erail') return reg.titulo || reg.id;
     const exp = (reg.expediente || '').trim();
     if (exp && /\d/.test(exp)) return `IF ${exp.replace(/^0+/, '').replace(/^N[oº]\s*/i, '')}`;
     const m = /^IF\s*(\d+\/\d{4})/i.exec(reg.titulo || '');
@@ -881,6 +888,9 @@ function initMapa() {
     capasBase.ignOrto = L.tileLayer('https://www.ign.es/wmts/ign-base?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNBaseOrto&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}&FORMAT=image/jpeg', {
         maxZoom: 19, attribution: '© IGN — Instituto Geográfico Nacional (CC BY 4.0)'
     });
+    capasBase.osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19, attribution: '© Colaboradores de OpenStreetMap'
+    });
     // Capas ADIF (WMS) — red ferroviaria española con trazado real
     // El WMS oficial de ADIF responde 403 desde hace poco; la red se dibuja
     // con la malla de PKs del propio repo (mismo trazado, sin depender de
@@ -891,7 +901,8 @@ function initMapa() {
     L.control.layers({
         'IGN gris (oficial)': capasBase.ignGris,
         'IGN topográfico': capasBase.ignTopo,
-        'IGN ortofoto': capasBase.ignOrto
+        'IGN ortofoto': capasBase.ignOrto,
+        'OpenStreetMap (toda Europa)': capasBase.osm
     }, { 'Vías ADIF': capasBase.vias }, { collapsed: true }).addTo(mapa);
     cluster = L.markerClusterGroup();
     mapa.addLayer(cluster);
@@ -917,10 +928,10 @@ function pintarMapa() {
                 fillColor: colorPunto(r), fillOpacity: 0.85
             }).bindPopup(`<div class="popup-content">
                 <h4>${tituloIF(r)}</h4>
-                <p><span class="detail-label">${r.fecha || ''} · ${r.pais}</span></p>
+                <p><span class="detail-label">${r.fecha || ''} · ${etiquetaPais(r)}</span></p>
                 <p>${r.estacion || r.ubicacion_nombre || ''}</p>
                 ${r.geo_veredicto === 'mal' ? '<p style="color:#dc2626;font-size:0.75rem;margin:0.3rem 0 0">⚠ Ubicación no verificada (a ' + (r.geo_dist_m || '?') + ' m de la vía)</p>' : ''}
-                ${r.geo_veredicto === 'duda' ? '<p style="color:#b45309;font-size:0.75rem;margin:0.3rem 0 0">? Ubicación dudosa</p>' : ''}
+                ${r.geo_veredicto === 'duda' ? '<p style="color:#b45309;font-size:0.75rem;margin:0.3rem 0 0">' + (r.origen === 'erail' ? '? Punto por nombre del lugar (' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo) + ')' : '? Ubicación dudosa') + '</p>' : ''}
                 <span class="popup-link" onclick='verDetalle("${r.id}")'>Ver ficha completa</span>
             </div>`).addTo(cluster);
         }
@@ -961,7 +972,7 @@ function aplicaFiltros() {
         if (red && r.tipo_red !== red) return false;
     if (entidad && !(r.entidades || []).includes(entidad)) return false;
         if (expl && r.explotacion !== expl) return false;
-        const texto = `${r.titulo} ${r.estacion || ''} ${r.provincia || ''} ${r.ubicacion_nombre || ''} ${(r.precursores || []).join(' ')}`.toLowerCase();
+        const texto = `${r.titulo} ${r.titulo_original || ''} ${r.estacion || ''} ${r.provincia || ''} ${r.ubicacion_nombre || ''} ${r.ubicacion_original || ''} ${(r.precursores || []).join(' ')}`.toLowerCase();
         if (q && !texto.includes(q)) return false;
         if (q2 && !texto.includes(q2)) return false;
         return true;
@@ -1055,7 +1066,7 @@ function pintaDashboard() {
     const pp = Object.entries(porPais).sort((a, b) => b[1] - a[1]).slice(0, 12);
     if (window.chartPais) window.chartPais.destroy();
     window.chartPais = new Chart(document.getElementById('chPais'), {
-        type: 'bar', data: { labels: pp.map(x => x[0]), datasets: [{ data: pp.map(x => x[1]), backgroundColor: TONOS[3] }] },
+        type: 'bar', data: { labels: pp.map(x => NOMBRE_PAIS[x[0]] || x[0]), datasets: [{ data: pp.map(x => x[1]), backgroundColor: TONOS[3] }] },
         options: { indexAxis: 'y', plugins: { legend: { display: false } } }
     });
 
@@ -1264,10 +1275,10 @@ function pintaTabla() {
             : r.heridos_graves > 0 ? '<span class="badge badge-grave">' + r.heridos_graves + '</span>'
             : '<span class="badge badge-sin">0</span>';
         const geoMal = r.geo_veredicto === 'mal' ? '<span class="geo-warn" title="' + (r.geo_motivo || 'mal geolocalizado') + '">⚠ ubicación</span>'
-            : r.geo_veredicto === 'duda' ? '<span class="geo-warn duda" title="' + (r.geo_motivo || 'ubicación dudosa') + '">? ubicación</span>' : '';
-        const geo = r.geo_veredicto === 'mal' ? `<span class="geo-warn" title="${r.geo_motivo || 'mal geolocalizado'} (${r.metodo_geo || ''})">✕</span>`
-            : r.geo_veredicto === 'duda' ? `<span class="geo-warn duda" title="${r.geo_motivo || 'ubicación dudosa'}">?</span>`
-            : (r.lat && r.lng) ? `<span class="geo-ok" title="${r.metodo_geo || 'verificado contra la red ADIF'}">✓</span>` : '<span title="sin coordenadas">—</span>';
+            : r.geo_veredicto === 'duda' ? '<span class="geo-warn duda" title="' + (r.geo_motivo || 'ubicación dudosa') + ' · ' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || '') + '">? ubicación</span>' : '';
+        const geo = r.geo_veredicto === 'mal' ? `<span class="geo-warn" title="${r.geo_motivo || 'mal geolocalizado'} (${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''})">✕</span>`
+            : r.geo_veredicto === 'duda' ? `<span class="geo-warn duda" title="${r.geo_motivo || 'ubicación dudosa'} · ${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''}">?</span>`
+            : (r.lat && r.lng) ? `<span class="geo-ok" title="${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'verificado contra la red'}">✓</span>` : '<span title="sin coordenadas">—</span>';
         const rec = r.n_recomendaciones > 0 ? `<span class="badge badge-rec">${r.n_recomendaciones}</span>` : '<span style="color:var(--texto-suave)">—</span>';
         tr.innerHTML = `<td data-etiqueta="Clave">${r.clave || '—'}</td>
             <td data-etiqueta="Fecha">${r.fecha || '—'}</td>
@@ -1293,6 +1304,14 @@ const cacheDetalle = new Map();
 async function verDetalle(id) {
     const r = TODO.find(x => x.id === id);
     if (!r) return;
+    if (r.origen === 'erail') {
+        // registro eRAIL: el texto está en erail-detalle.json (ya en memoria) y el informe
+        // completo en castellano, si existe, en md-es/<PAIS>/<AÑO>/<fichero>.md
+        const d = ERAIL_DET && ERAIL_DET[r.id];
+        pintarFicha({...r, ...(d || {})}, r, null);
+        cargarMdEs(r);
+        return;
+    }
     // 3ª petición: el registro completo, SOLO cuando se abre su ficha.
     let full = cacheDetalle.get(id) || r;
     cargarClima().then(climaDB => {
@@ -1314,12 +1333,57 @@ async function verDetalle(id) {
     });
 }
 
+/* Markdown plano → HTML (títulos, negritas, listas, párrafos). Para el informe en castellano. */
+function mdLegible(md) {
+    const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const cuerpo = md.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '');
+    const lineas = cuerpo.split(/\r?\n/);
+    let html = '', enLista = false;
+    const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|\W)\*(.+?)\*/g, '$1<i>$2</i>');
+    for (const l of lineas) {
+        const h = /^(#{1,4})\s+(.*)$/.exec(l);
+        if (h) { if (enLista) { html += '</ul>'; enLista = false; } html += `<h4>${inline(h[2])}</h4>`; continue; }
+        if (/^\s*[-*]\s+/.test(l)) { if (!enLista) { html += '<ul>'; enLista = true; } html += `<li>${inline(l.replace(/^\s*[-*]\s+/, ''))}</li>`; continue; }
+        if (/^\s*\d+[.)]\s+/.test(l)) { if (!enLista) { html += '<ul>'; enLista = true; } html += `<li>${inline(l.replace(/^\s*\d+[.)]\s+/, ''))}</li>`; continue; }
+        if (/^\s*\|/.test(l)) continue;  // tablas: se omiten en la lectura rápida
+        if (!l.trim()) { if (enLista) { html += '</ul>'; enLista = false; } continue; }
+        html += `<p>${inline(l)}</p>`;
+    }
+    if (enLista) html += '</ul>';
+    return html;
+}
+
+/* Informe completo en castellano dentro de la ficha (solo registros eRAIL con md-es vinculado). */
+let mdCache = new Map();
+async function cargarMdEs(r) {
+    const cuerpo = document.getElementById('dpBody');
+    if (!cuerpo || !r.md_es) return;
+    let caja = document.getElementById('dpMdEs');
+    if (!caja) { caja = document.createElement('div'); caja.id = 'dpMdEs'; cuerpo.appendChild(caja); }
+    const url = '../' + r.md_es.split('/').map(encodeURIComponent).join('/') + '?v=' + VERSION_DATOS;
+    caja.innerHTML = `<div class="detail-section"><h3>Informe en castellano</h3><div class="detail-resumen" style="font-size:0.85rem">Cargando el informe…</div></div>`;
+    try {
+        if (!mdCache.has(r.md_es)) {
+            const resp = await fetch(url);
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            mdCache.set(r.md_es, await resp.text());
+        }
+        const md = mdCache.get(r.md_es);
+        const recorte = md.length > 9000;
+        caja.innerHTML = `<div class="detail-section"><h3>Informe en castellano <span style="font-weight:400;font-size:0.8rem">(traducción del informe original · ${md.length.toLocaleString('es-ES')} caracteres)</span></h3>
+            <div class="detail-resumen md-legible" style="max-height:420px;overflow:auto">${mdLegible(recorte ? md.slice(0, 9000) : md)}${recorte ? '<p style="color:var(--texto-suave)">…</p>' : ''}</div>
+            <div style="margin-top:0.5rem"><a class="detail-link-btn" href="${url}" target="_blank">Ver el informe completo (Markdown)</a></div></div>`;
+    } catch (e) {
+        caja.innerHTML = `<div class="detail-section"><div class="detail-resumen" style="font-size:0.85rem">No se pudo cargar el informe en castellano. <a href="${url}" target="_blank">Abrir aparte</a></div></div>`;
+    }
+}
+
 function pintarFicha(full, r, climaDia) {
     r = r || full;
     const er = full.erail || {};
     document.getElementById('dpTitulo').textContent = tituloIF(full.titulo ? {...full, titulo: full.titulo} : r);
-    document.getElementById('dpSubtitulo').textContent = full.titulo || r.titulo || '';
-    document.getElementById('dpId').textContent = `${full.expediente || r.expediente || r.id} · ${r.pais} · ${r.fecha || full.fecha_suceso || ''}`;
+    document.getElementById('dpSubtitulo').textContent = (full.origen === 'erail' && full.titulo_original && full.titulo_original !== full.titulo) ? full.titulo_original : (full.titulo || r.titulo || '');
+    document.getElementById('dpId').textContent = `${full.expediente || r.expediente || r.id} · ${etiquetaPais(r)} · ${r.fecha || full.fecha_suceso || ''}`;
     const info = (l, v) => v ? `<div class="detail-info-item"><div class="di-label">${l}</div><div class="di-value">${v}</div></div>` : '';
     const seccion = (t, c) => c ? `<div class="detail-section"><h3>${t}</h3>${c}</div>` : '';
     const erCausa = er['Direct cause description (including causal and contributing factors, excluding those of systemic nature)'];
@@ -1348,7 +1412,8 @@ function pintarFicha(full, r, climaDia) {
         : Array.isArray(consRaw) ? `<ul class="detail-list">${consRaw.map(c => `<li>${c}</li>`).join('')}</ul>`
         : `<div class="detail-info-grid">${Object.entries(consRaw).filter(([, v]) => v && typeof v !== 'object').map(([k, v]) => info(pretty(k), v)).join('')}</div>`);
     document.getElementById('dpBody').innerHTML = `
-        ${full.geo_veredicto === 'mal' || full.geo_veredicto === 'duda' ? `<div class="geo-aviso ${full.geo_veredicto === 'mal' ? 'mal' : ''}"><span>${full.geo_veredicto === 'mal' ? '⚠' : '?'}</span><span><b>Ubicación ${full.geo_veredicto === 'mal' ? 'no verificada' : 'dudosa'}.</b> ${full.geo_motivo || ('La coordenada marcada está a ' + (full.geo_dist_m || '?') + ' m de la vía ADIF más cercana.')} Puede que el punto en el mapa no refleje el lugar real del suceso.</span></div>` : ''}
+        ${full.geo_veredicto === 'mal' || full.geo_veredicto === 'duda' ? `<div class="geo-aviso ${full.geo_veredicto === 'mal' ? 'mal' : ''}"><span>${full.geo_veredicto === 'mal' ? '⚠' : '?'}</span><span><b>Ubicación ${full.geo_veredicto === 'mal' ? 'no verificada' : 'dudosa'}.</b> ${full.origen === 'erail' ? 'Punto situado por el nombre del lugar (' + (METODO_GEO_ES[full.metodo_geo] || full.metodo_geo || 'sin coordenadas') + '), no contrastado con el informe ni con la red del país.' : (full.geo_motivo || ('La coordenada marcada está a ' + (full.geo_dist_m || '?') + ' m de la vía ADIF más cercana.'))} Puede que el punto en el mapa no refleje el lugar real del suceso.</span></div>` : ''}
+        ${full.origen === 'erail' ? `<div class="detail-section"><div class="detail-resumen" style="font-size:0.85rem">Fuente: ${full.url_fuente ? `<a href="${full.url_fuente}" target="_blank">eRAIL · ${full.pais_nombre || ''}</a>` : `ERA · informe en castellano (md-es) · ${full.pais_nombre || ''}`} · Agencia Ferroviaria de la Unión Europea${full.id ? ' · ' + full.id : ''}</div></div>` : ''}
         ${full.resumen ? seccion('Resumen', `<div class="detail-resumen">${full.resumen}</div>`) : ''}
         <div class="detail-section"><h3>Datos del suceso</h3><div class="detail-info-grid">
             ${info('Clave', full.clave || (full.expediente ? 'IF ' + full.expediente : ''))}
@@ -1372,9 +1437,15 @@ function pintarFicha(full, r, climaDia) {
             ${info('Entidades', (full.entidades || []).join(' · '))}
             ${info('Coordenadas', full.lat && full.lng ? `${(+full.lat).toFixed(5)}, ${(+full.lng).toFixed(5)}` : '')}
             ${info('Método geográfico', full.metodo_geo)}
-            ${info('Verificación geo', full.geo_veredicto === 'bien' ? 'Verificado contra la red ADIF' : (full.geo_veredicto === 'sin_coords' ? 'Sin coordenadas' : full.geo_veredicto))}
-            ${info('ID eRAIL', full.erail_id)}
+            ${info('Verificación geo', full.geo_veredicto === 'bien' ? 'Verificado contra la red ADIF' : (full.geo_veredicto === 'sin_coords' ? 'Sin coordenadas' : (full.origen === 'erail' ? 'Geocodificado por el nombre del lugar, no auditado' : full.geo_veredicto)))}
+            ${info('ID eRAIL', full.erail_id || (full.origen === 'erail' ? full.id : ''))}
+            ${info('País', full.pais_nombre)}
+            ${info('Órgano investigador', full.organo_investigador)}
+            ${info('Estado de la investigación', full.estado_investigacion)}
+            ${full.costes_eur != null ? info('Coste material estimado', Number(full.costes_eur).toLocaleString('es-ES') + ' €') : ''}
         </div></div>
+        ${full.danos ? seccion('Daños', `<div class="detail-resumen">${full.danos}</div>`) : ''} 
+        ${full.informe_es && full.informe_es.resumen ? seccion('Resumen del informe', `<div class="detail-resumen">${full.informe_es.resumen}</div>${full.informe_es.expediente ? `<div class="detail-resumen" style="font-size:0.85rem">Expediente: ${full.informe_es.expediente}</div>` : ''}`) : ''}
         ${trenes ? seccion('Trenes implicados', trenes) : ''}
         ${(full.v3 && (full.v3.hechos || full.hechos)) ? seccion('Hechos', `<div class="detail-resumen">${full.hechos || (full.v3 || {}).hechos}</div>`)
             : (full.descripcion || full.resumen && full.descripcion !== full.resumen) ? seccion('Descripción', `<div class="detail-resumen">${full.descripcion || ''}</div>`) : ''}
@@ -1407,7 +1478,7 @@ function pintarFicha(full, r, climaDia) {
         ${chips(factores) ? seccion('Factores humanos', chips(factores)) : ''}
         ${chips(mitig) ? seccion('Mitigaciones', chips(mitig)) : ''}
         ${chips(meteo) ? seccion('Meteorología', chips(meteo)) : ''}
-        ${(climaDia && climaDia.dia) ? (() => {
+        ${(climaDia && climaDia.dia && full.origen !== 'erail') ? (() => {
             const d = climaDia.dia, h = climaDia.hora;
             const est = WMO_ES[d.wmo] || ['—', '·'];
             const f = (v, nd) => (v === null || v === undefined) ? '—'
@@ -1425,7 +1496,7 @@ function pintarFicha(full, r, climaDia) {
         ${consH ? seccion('Consecuencias', consH) : ''}
         ${tags ? seccion('Conceptos', `<div class="detail-tags">${tags}</div>`) : ''}
         <div class="detail-section">
-            ${full.url_pdf || r.url_pdf ? `<a class="detail-link-btn" href="${full.url_pdf || r.url_pdf}" target="_blank">📄 Informe original (PDF)</a>` : '<span class="detail-empty">Sin PDF vinculado</span>'}
+            ${full.url_pdf || r.url_pdf ? `<a class="detail-link-btn" href="${full.url_pdf || r.url_pdf}" target="_blank">📄 Informe original (PDF)</a>` : (full.origen === 'erail' ? `<a class="detail-link-btn" href="${full.url_fuente}" target="_blank">📄 Informes del país en eRAIL</a>` : '<span class="detail-empty">Sin PDF vinculado</span>')}
             ${full.clave ? `<div class="detail-id" style="margin-top:.5rem">${full.clave} · ${full.id}${full.fecha_consulta ? ' · consulta ' + full.fecha_consulta : ''}</div>` : `<div class="detail-id" style="margin-top:.5rem">${full.id}</div>`}
         </div>`;
     document.getElementById('detailOverlay').style.display = 'block';
@@ -1452,6 +1523,7 @@ function exportarExcel() {
 
 /* ===== RESET ===== */
 function resetFilters() {
+    if (AMBITO !== 'es') { cambiaAmbito('es'); return; }
     document.getElementById('filterPais').value = '';
     document.getElementById('filterType').value = '';
     document.getElementById('filterVictimas').checked = false;
@@ -1533,66 +1605,153 @@ async function cargar() {
         return;
     }
     TODO = Array.isArray(idx) ? idx : [];
-    const paises = [...new Set(TODO.map(r => r.pais))];
-    // filtros
+    IDX_ES = TODO;
+    configuraFiltros();
+    document.getElementById('filterAmbito').onchange = e => cambiaAmbito(e.target.value);
+    aplicaFiltros();
+    document.getElementById('loadingOverlay').classList.add('hidden');
+}
+
+/* ===== ÁMBITO: España (CIAF, auditado) / Europa (eRAIL) =====
+   Los registros eRAIL vienen de data/db/erail.json (índice ligero) y
+   erail-detalle.json (texto, solo al abrir la ficha). España mantiene sus 351
+   registros auditados; el resto de países son los 4.139 del Excel oficial de ERA. */
+let IDX_ES = [], ERAIL = null, ERAIL_DET = null, AMBITO = 'es', AMIN = 0, AMAX = 0, filtrosOk = false;
+const NOMBRE_PAIS = {AT:'Austria',BE:'Bélgica',BG:'Bulgaria',CH:'Suiza',CZ:'Chequia',DE:'Alemania',DK:'Dinamarca',EE:'Estonia',EL:'Grecia',ES:'España',FI:'Finlandia',FR:'Francia',GB:'Reino Unido',HR:'Croacia',HU:'Hungría',IE:'Irlanda',IT:'Italia',LT:'Lituania',LU:'Luxemburgo',LV:'Letonia',NL:'Países Bajos',NO:'Noruega',PL:'Polonia',PT:'Portugal',RO:'Rumanía',RS:'Serbia',SE:'Suecia',SI:'Eslovenia',SK:'Eslovaquia',XT:'Túnel del Canal'};
+const METODO_GEO_ES = {sin_geo:'sin coordenadas', estacion_osm:'estación (OpenStreetMap)', poblacion_osm:'población (OpenStreetMap)',
+    estacion_osm_texto:'estación (OpenStreetMap)', poblacion_osm_texto:'población (OpenStreetMap)', linea_entre:'punto medio entre dos lugares de la línea',
+    via_pk:'sobre la vía (pk)', estacion_ign:'estación (IGN)', via_pk_ign:'sobre la vía (pk + IGN)'};
+function etiquetaPais(r) { return AMBITO === 'eu' ? (NOMBRE_PAIS[r.pais] || r.pais) : r.pais; }
+
+async function cargarErail() {
+    if (ERAIL) return;
+    const [idx, det] = await Promise.all([
+        fetch('../data/db/erail.json?v=' + VERSION_DATOS).then(r => r.json()),
+        fetch('../data/db/erail-detalle.json?v=' + VERSION_DATOS).then(r => r.json())
+    ]);
+    ERAIL = idx.registros || idx;
+    ERAIL_DET = det;
+    // España conserva sus registros auditados; el resto son eRAIL
+    const resto = ERAIL.filter(r => r.pais !== 'ES').map(r => ({...r, origen: 'erail'}));
+    const esAud = IDX_ES.map(r => ({...r, origen: 'es'}));
+    const esSin = ERAIL.filter(r => r.pais === 'ES' && !r.visor_id).map(r => ({...r, origen: 'erail'}));
+    ERAIL_EU = resto.concat(esAud, esSin);
+}
+let ERAIL_EU = null;
+
+async function cambiaAmbito(v) {
+    AMBITO = v;
+    document.getElementById('filterAmbito').value = v;
+    // capa base: IGN solo cubre España; para toda Europa, OpenStreetMap
+    if (v === 'eu' && !mapa.hasLayer(capasBase.osm)) { mapa.removeLayer(capasBase.ignGris); capasBase.osm.addTo(mapa); }
+    if (v === 'es' && mapa.hasLayer(capasBase.osm)) { mapa.removeLayer(capasBase.osm); capasBase.ignGris.addTo(mapa); }
+    const ov = document.getElementById('loadingOverlay');
+    if (v === 'eu') {
+        ov.classList.remove('hidden');
+        try { await cargarErail(); } catch (e) {
+            ov.innerHTML = '<div style="text-align:center"><p>No se pudo cargar la base eRAIL europea.</p><button class="btn-excel" onclick="location.reload()">Reintentar</button></div>';
+            return;
+        }
+        ov.classList.add('hidden');
+        TODO = ERAIL_EU;
+    } else {
+        TODO = IDX_ES;
+    }
+    resetFiltrosSinPintar();
+    configuraFiltros();
+    aplicaFiltros();
+}
+
+/* Rellena los selectores de filtro según TODO (países, tipos, años, entidades). */
+function configuraFiltros() {
     const selP = document.getElementById('filterPais');
-    for (const p of paises) selP.insertAdjacentHTML('beforeend', `<option>${p}</option>`);
-    const tipos = [...new Set(TODO.map(r => categoriaDe(r.tipo)))].sort();
+    selP.innerHTML = '<option value="">Todos</option>';
+    if (AMBITO === 'eu') {
+        const cuenta = {};
+        for (const r of TODO) cuenta[r.pais] = (cuenta[r.pais] || 0) + 1;
+        for (const p of Object.keys(cuenta).sort((a, b) => cuenta[b] - cuenta[a]))
+            selP.insertAdjacentHTML('beforeend', `<option value="${p}">${NOMBRE_PAIS[p] || p} (${cuenta[p]})</option>`);
+    } else {
+        for (const p of [...new Set(TODO.map(r => r.pais))]) selP.insertAdjacentHTML('beforeend', `<option>${p}</option>`);
+    }
     const selT = document.getElementById('filterType');
-    for (const t of tipos) selT.insertAdjacentHTML('beforeend', `<option value="${t}">${CATEGORIAS[t]}</option>`);
-    // años: doble tirador + SELECTS (en móvil elegir el año de un toque es mucho
-    // mejor que arrastrar 20 años a ciegas sobre una barra de 14px)
+    selT.innerHTML = '<option value="">Todos</option>';
+    for (const t of [...new Set(TODO.map(r => categoriaDe(r.tipo)))].sort()) selT.insertAdjacentHTML('beforeend', `<option value="${t}">${CATEGORIAS[t]}</option>`);
     const anios = TODO.map(r => +(r.fecha || '').slice(0, 4)).filter(Boolean);
-    const amin = Math.min(...anios), amax = Math.max(...anios);
+    AMIN = Math.min(...anios); AMAX = Math.max(...anios);
     const rMin = document.getElementById('yearMin'), rMax = document.getElementById('yearMax');
     const sMin = document.getElementById('yearMinVal'), sMax = document.getElementById('yearMaxVal');
-    const fill = document.getElementById('yearFill');
-    [rMin, rMax].forEach(el => { el.min = amin; el.max = amax; });
-    rMin.value = amin; rMax.value = amax;
-    for (let a = amin; a <= amax; a++) {
+    rMin.min = rMax.min = AMIN; rMin.max = rMax.max = AMAX;
+    rMin.value = AMIN; rMax.value = AMAX;
+    sMin.innerHTML = ''; sMax.innerHTML = '';
+    for (let a = AMIN; a <= AMAX; a++) {
         sMin.insertAdjacentHTML('beforeend', `<option value="${a}">${a}</option>`);
         sMax.insertAdjacentHTML('beforeend', `<option value="${a}">${a}</option>`);
     }
-    sMin.value = amin; sMax.value = amax;
-    document.getElementById('yearLabel').textContent = amin + '–' + amax;
-    function pintaFill() {
-        const lo = Math.min(+rMin.value, +rMax.value), hi = Math.max(+rMin.value, +rMax.value);
-        const span = amax - amin || 1;
-        fill.style.left = ((lo - amin) / span * 100) + '%';
-        fill.style.right = ((amax - hi) / span * 100) + '%';
-        sMin.value = lo; sMax.value = hi;
-        document.getElementById('yearLabel').textContent = (lo <= amin && hi >= amax) ? 'todos' : (lo + '–' + hi);
-    }
-    [rMin, rMax].forEach(el => el.oninput = () => { pintaFill(); aplicaFiltros(); });
-    // selects: año exacto de un toque; no se puede dejar un rango al revés
-    sMin.onchange = () => { rMin.value = sMin.value; if (+rMin.value > +rMax.value) rMax.value = rMin.value; pintaFill(); aplicaFiltros(); };
-    sMax.onchange = () => { rMax.value = sMax.value; if (+rMax.value < +rMin.value) rMin.value = rMax.value; pintaFill(); aplicaFiltros(); };
-    document.getElementById('yearTodo').onclick = () => { rMin.value = amin; rMax.value = amax; pintaFill(); aplicaFiltros(); };
-    ['filterPais', 'filterType', 'filterVictimas', 'filterInforme', 'filterGeo', 'filterIndice', 'filterEntidad', 'filterSubsistema', 'filterATP', 'filterRed', 'filterExplot'].forEach(id =>
-        document.getElementById(id).onchange = aplicaFiltros);
-    document.getElementById('filterSearch').oninput = aplicaFiltros;
-    document.getElementById('tableSearch').oninput = aplicaFiltros;
-    // selects v2
-    const selSubs = document.getElementById('filterSubsistema');
-    const selATP = document.getElementById('filterATP');
-    const selRed = document.getElementById('filterRed');
-    const selExpl = document.getElementById('filterExplot');
+    sMin.value = AMIN; sMax.value = AMAX;
+    pintaFill();
+    const selSubs = document.getElementById('filterSubsistema'), selATP = document.getElementById('filterATP');
+    const selRed = document.getElementById('filterRed'), selExpl = document.getElementById('filterExplot'), selEnt = document.getElementById('filterEntidad');
+    selSubs.innerHTML = selATP.innerHTML = selRed.innerHTML = selExpl.innerHTML = '<option value="">Todos</option>';
+    selEnt.innerHTML = '<option value="">Todas</option>';
     const uniq = arr => [...new Set(arr.filter(Boolean))].sort();
     for (const v of uniq(TODO.map(r => r.subsistema))) selSubs.insertAdjacentHTML('beforeend', `<option>${v}</option>`);
     for (const v of uniq(TODO.map(r => r.sistema_proteccion))) selATP.insertAdjacentHTML('beforeend', `<option>${v}</option>`);
-    const selEnt = document.getElementById('filterEntidad');
-    for (const v of uniq(TODO.flatMap(r => r.entidades || [])).sort()) selEnt.insertAdjacentHTML('beforeend', `<option>${v}</option>`);
+    for (const v of uniq(TODO.flatMap(r => r.entidades || []))) selEnt.insertAdjacentHTML('beforeend', `<option>${v}</option>`);
     for (const v of uniq(TODO.map(r => r.tipo_red))) selRed.insertAdjacentHTML('beforeend', `<option>${v}</option>`);
     for (const v of uniq(TODO.map(r => r.explotacion))) selExpl.insertAdjacentHTML('beforeend', `<option>${v}</option>`);
-    [selSubs, selATP, selRed, selExpl].forEach(el => el.onchange = aplicaFiltros);
-    // orden por columnas
-    document.querySelectorAll('#tablaInformes th[data-k]').forEach(th => th.onclick = () => {
-        const k = th.dataset.k;
-        if (ordenTabla.k === k) ordenTabla.asc = !ordenTabla.asc; else ordenTabla = { k, asc: false };
-        pintaTabla();
-    });
-    aplicaFiltros();
-    document.getElementById('loadingOverlay').classList.add('hidden');
+    if (!filtrosOk) {
+        filtrosOk = true;
+        const rMin = document.getElementById('yearMin'), rMax = document.getElementById('yearMax');
+        const sMin = document.getElementById('yearMinVal'), sMax = document.getElementById('yearMaxVal');
+        [rMin, rMax].forEach(el => el.oninput = () => { pintaFill(); aplicaFiltros(); });
+        sMin.onchange = () => { rMin.value = sMin.value; if (+rMin.value > +rMax.value) rMax.value = rMin.value; pintaFill(); aplicaFiltros(); };
+        sMax.onchange = () => { rMax.value = sMax.value; if (+rMax.value < +rMin.value) rMin.value = rMax.value; pintaFill(); aplicaFiltros(); };
+        document.getElementById('yearTodo').onclick = () => { rMin.value = AMIN; rMax.value = AMAX; pintaFill(); aplicaFiltros(); };
+        ['filterPais', 'filterType', 'filterVictimas', 'filterInforme', 'filterGeo', 'filterIndice', 'filterEntidad', 'filterSubsistema', 'filterATP', 'filterRed', 'filterExplot'].forEach(id =>
+            document.getElementById(id).onchange = aplicaFiltros);
+        document.getElementById('filterSearch').oninput = aplicaFiltros;
+        document.getElementById('tableSearch').oninput = aplicaFiltros;
+        document.querySelectorAll('#tablaInformes th[data-k]').forEach(th => th.onclick = () => {
+            const k = th.dataset.k;
+            if (ordenTabla.k === k) ordenTabla.asc = !ordenTabla.asc; else ordenTabla = { k, asc: false };
+            pintaTabla();
+        });
+    }
+}
+
+function pintaFill() {
+    const rMin = document.getElementById('yearMin'), rMax = document.getElementById('yearMax');
+    const fill = document.getElementById('yearFill');
+    const lo = Math.min(+rMin.value, +rMax.value), hi = Math.max(+rMin.value, +rMax.value);
+    const span = (AMAX - AMIN) || 1;
+    fill.style.left = ((lo - AMIN) / span * 100) + '%';
+    fill.style.right = ((AMAX - hi) / span * 100) + '%';
+    document.getElementById('yearMinVal').value = lo;
+    document.getElementById('yearMaxVal').value = hi;
+    document.getElementById('yearLabel').textContent = (lo <= AMIN && hi >= AMAX) ? 'todos' : (lo + '–' + hi);
+}
+
+/* Deja los filtros en «todo» sin repintar (lo hace quien llama). */
+function resetFiltrosSinPintar() {
+    document.getElementById('filterPais').value = '';
+    document.getElementById('filterType').value = '';
+    document.getElementById('filterVictimas').checked = false;
+    document.getElementById('filterInforme').checked = false;
+    document.getElementById('filterGeo').value = '';
+    document.getElementById('filterIndice').value = '';
+    document.getElementById('filterSearch').value = '';
+    document.getElementById('tableSearch').value = '';
+    document.getElementById('filterSubsistema').value = '';
+    document.getElementById('filterATP').value = '';
+    document.getElementById('filterEntidad').value = '';
+    document.getElementById('filterRed').value = '';
+    document.getElementById('filterExplot').value = '';
+    const rMin = document.getElementById('yearMin'), rMax = document.getElementById('yearMax');
+    rMin.value = AMIN; rMax.value = AMAX;
+    document.getElementById('yearFill').style.left = '0%';
+    document.getElementById('yearFill').style.right = '0%';
+    document.getElementById('yearLabel').textContent = 'todos';
 }
 
 /* ===== TABS ===== */

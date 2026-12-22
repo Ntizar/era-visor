@@ -1,0 +1,49 @@
+{
+ "id": "fr-md-fr-18-12-2013-rapport-m-rens-vf",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2013/FR 18.12.2013 Rapport_Mérens_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2013-012",
+ "titulo": "Deriva del TER n.º 871479 en la rampa de Mérens-les-Vals (Ariège) tras pérdida de adherencia, 18/12/2013",
+ "fecha_suceso": "2013-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Mérens-les-Vals",
+  "provincia": "Ariège (09)",
+  "pk": "128,700",
+  "linea": "Toulouse–Latour-de-Carol",
+  "texto": "Rampa entre Ax-les-Thermes y Mérens-les-Vals, vía única, PK 128,700 donde el tren se detuvo; deriva hasta PK 128,320"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Mobilités",
+  "Infrapôle Midi-Pyrénées"
+ ],
+ "resumen": "El 18 de diciembre de 2013, el TER n.º 871479, compuesto por dos automotores de gran capacidad (AGC), patinó al salir de la estación de Ax-les-Thermes con destino a Latour-de-Carol y se detuvo en la rampa hacia Mérens-les-Vals en el PK 128,700. Tras dos intentos fallidos de rearranque, el tren comenzó a retroceder; el conductor activó el frenado de emergencia pero el tren derivó 380 m hasta detenerse en el PK 128,320, alcanzando 18 km/h. No hubo víctimas ni daños materiales. El incidente fue causado por la pérdida de adherencia sobre raíles contaminados con hojas descompuestas y humedecidos por nieve.",
+ "causa_directa": "Pérdida de adherencia, primero en tracción y después en frenado, de las ruedas motrices del tren sobre raíles contaminados por hojas en estado de descomposición y humedecidos por la nieve caída varios días antes, en una fuerte rampa.",
+ "causas_sistemicas": "Ausencia de un dispositivo organizado de limpieza preventiva o correctiva de los rieles en la sección de vía única afectada pese a señalizaciones recurrentes de los conductores; ausencia de medidas adoptadas por los agentes de gestión de circulación tras tres trenes auxiliados el día anterior por patinajes en la misma vía; falta de fiabilidad y trazabilidad del llenado de las tolvas de arena de los AGC en la estación de servicio de Toulouse; rendimiento insuficiente de los sistemas de frenado de los AGC cuando la adherencia está degradada.",
+ "recomendaciones": [
+  "R1 (SNCF Réseau): Actualizar el documento de aplicación regional INFP MPY 01074 relativo a la prevención de patinajes, bloqueos y descarrilamientos, e inscribir la sección Ax-les-Thermes–Latour-de-Carol entre las que presentan adherencia degradada repetitiva que requiere medidas preventivas y correctivas adecuadas.",
+  "R2 (SNCF Réseau): Precisar en los manuales de procedimientos destinados a los agentes de gestión de circulaciones ferroviarias las medidas a adoptar en caso de patinajes importantes, especialmente cuando son repetitivos y no se limitan a un lugar concreto.",
+  "R3 (SNCF Mobilités): Implantar en la estación de servicio de Toulouse una organización y control que garanticen que cada vez que un tren AGC pase por ella, el llenado de sus areneras se realice efectivamente.",
+  "R4 (SNCF Mobilités): Mejorar las prestaciones de frenado de los AGC en baja adherencia reduciendo el umbral de velocidad para el contacto de los patines del freno electromagnético con los raíles y organizando una comprobación sistemática del funcionamiento y llenado de las areneras en cada paso por la estación de servicio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-12-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 42.6594883,
+ "lng": 1.8371278,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mérens-les-Vals",
+ "estacion": "Mérens-les-Vals"
+}

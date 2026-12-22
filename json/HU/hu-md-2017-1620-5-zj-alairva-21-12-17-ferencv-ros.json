@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2017-1620-5-zj-alairva-21-12-17-ferencv-ros",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-1620-5_zj_alairva 21-12-17, Ferencváros.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1620-5",
+ "titulo": "Descarrilamientos de trenes de carga en Kelebia y Ferencváros (Hungría), diciembre de 2017",
+ "fecha_suceso": "2017-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kelebia",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Kelebia, Hungría; segundo suceso en Ferencváros el 21/12/2017"
+ },
+ "entidades": [
+  "MÁV Zrt. (Magyar Államvasutak Zrt.)",
+  "RailCargoHungariaZrt.",
+  "GYSEV CARGO Zrt."
+ ],
+ "resumen": "El 14 de diciembre de 2017 descarrilaron varios coches de un tren de carga (nº 40873) en la estación de Kelebia, Hungría, operado por RailCargoHungariaZrt. El 21 de diciembre de 2017 se produjo otro descarrilamiento de un tren de carga (nº 98909) operado por GySEV Cargo Zrt. en la estación de Ferencváros. En ambos casos los maquinistas aplicaron una frenada intensa durante la entrada en curva. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "En Kelebia confluyeron tres factores: coches ligeros situados en medio del tren, frenada intensa aplicada por el maquinista durante la entrada en curva, y una disminución rápida de la anchura de vía en el lugar del descarrilamiento que superaba el valor límite de intervención inmediata.",
+ "causas_sistemicas": "Las normas vigentes de medición de desvíos no permiten detectar errores de anchura de vía de forma fiable; los enganches excesivamente rígidos en los coches contribuyeron al descarrilamiento; los cambiadores de tipo de tren estaban ajustados de forma diferente a lo prescrito, agravando las fuerzas longitudinales desfavorables.",
+ "recomendaciones": [
+  "BA2017-1620-5-01: Se recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que exija una tecnología de medición continua de la anchura de vía en desvíos, al igual que en tramos rectos, como parte de los permisos de seguridad ferroviaria de los operadores de red."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-12-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1948037,
+ "lng": 19.6102549,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kelebia",
+ "estacion": "Kelebia"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-6112",
+ "pais": "CZ",
+ "erail_id": "CZ-6112",
+ "md_es": "md-es/CZ/2019/CZ-6112-Investigation_report_Praha-Malesice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4113/2019/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 59701 en la estación de Praha-Malešice, República Checa",
+ "fecha_suceso": "2019-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha-Malešice",
+  "provincia": null,
+  "pk": "3,936",
+  "linea": "Praha-Běchovice – Praha-Malešice",
+  "texto": "Vía férrea de categoría de ámbito nacional Praha-Běchovice – Praha-Malešice, estación de Praha-Malešice, aguja n.º 10ab, pk 3,936"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 3 de noviembre de 2019 a las 16:02 h, el tren de mercancías Pn 59701 descarriló nueve vagones al pasar por la aguja n.º 10ab en la estación de Praha-Malešice. La causa fue la rotura repentina de la lengüeta de la aguja, con al menos 40 años de antigüedad, que había sufrido una fractura por fatiga iniciada por fosas de corrosión. No hubo daños personales, pero el daño material ascendió a 11 210 750 CZK.",
+ "causa_directa": "Rotura repentina de la lengüeta de la aguja n.º 10ab en el momento en que era recorrida por el tren Pn 59701, debida a una fractura por cleavage transcristalina propagada desde una grieta de fatiga iniciada por fosas de corrosión en la zona del borde superior del pie de la vía de lengüeta.",
+ "causas_sistemicas": "Antigüedad de la lengüeta (al menos 40 años) con endurecimiento total del material por carga cíclica térmica; carga cíclica a largo plazo por intenso tráfico ferroviario; imposibilidad de detectar la grieta de fatiga mediante las inspecciones realizadas conforme a los procedimientos del gestor de la vía.",
+ "recomendaciones": [
+  "Al Drážní úřad (Autoridad Ferroviaria): evaluar sistemáticamente todos los métodos de ensayo no destructivo disponibles para detectar defectos ocultos en la zona del pie de la vía de lengüeta y aplicar el método o métodos más eficaces en el sistema de control.",
+  "Al Drážní úřad: hasta encontrar una solución tecnológica adecuada para la detección de grietas ocultas, adoptar medidas que impidan la ruptura de la sección portante de las lengüetas sometidas a carga cíclica prolongada, p. ej. mediante recambio cíclico de lengüetas en plazos derivados de un análisis pertinente.",
+  "Al Drážní úřad: realizar una inspección extraordinaria del estado y apriete de los tornillos de las juntas cortas en las lengüetas de las agujas y garantizar su control permanente y regular también en el futuro."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-03",
+ "titulo_erail": "Train derailment, 03-11-19, Praha-MaleÅ¡ice station (Czech Republic)",
+ "ubicacion_erail": "Praha-MaleÅ¡ice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0812075,
+ "lng": 14.5151798,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Malešice",
+ "estacion": "Praha-Malešice"
+}

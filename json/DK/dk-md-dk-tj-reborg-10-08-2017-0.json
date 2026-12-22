@@ -1,0 +1,47 @@
+{
+ "id": "dk-md-dk-tj-reborg-10-08-2017-0",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2017/DK-Tjæreborg - 10.08.2017_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ2017 132",
+ "titulo": "Atropello mortal de un niño en el paso entre andenes de la estación de Tjæreborg, Dinamarca",
+ "fecha_suceso": "2017-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tjæreborg",
+  "provincia": null,
+  "pk": "47,4",
+  "linea": "Línea 29 Esbjerg–Bramming–Lunderskov",
+  "texto": "Paso entre andenes sobre la vía 1 hacia el andén junto a la vía 2"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB",
+  "Arriva"
+ ],
+ "resumen": "El 10 de agosto de 2017, un niño de 15 años fue atropellado y falleció al cruzar el paso entre andenes de la estación de Tjæreborg. El joven corría desde el aparcabicis hacia la vía 2 para tomar un tren regional (Arriva Lint) cuando fue arrollado por un tren IC4 de DSB que atravesaba la estación sin parar por la vía 1 a 100 km/h. El sistema de aviso estaba activo pero el joven pareció ignorar las advertencias. Se identificó una inconsistencia en la señalización del sistema de aviso que podría inducir a los pasajeros a error.",
+ "causa_directa": "El joven corrió por el paso entre andenes, probablemente con la atención puesta en alcanzar el tren de la vía 2, pasando por alto o ignorando las advertencias del sistema de aviso y sin llegar a ver el tren con destino a Esbjerg que circulaba sin parar.",
+ "causas_sistemicas": "La inconsistencia entre la señalización luminosa «Cuidado» (carácter de advertencia) y la luz roja (que indica prohibición como en semáforos de peatones), junto con la encendida temprana de la luz roja en señales orientadas a pasajeros, puede hacer que estos consideren que pueden valorar por sí mismos si cruzar pese a la advertencia. Además, ni las propuestas del «Grupo de Precisión» ni el paso subterráneo recientemente construido cerca de la estación fueron tratados en el sistema de gestión de seguridad de Banedanmark antes del accidente.",
+ "recomendaciones": [
+  "DK-2018 R 4: La Dirección de Transporte, Construcción y Vivienda (Trafik-, Bygge- og Boligstyrelsen) debe garantizar la evaluación del sistema de gestión de seguridad de Banedanmark, en cuanto a si y cómo gestiona nueva información relevante para la seguridad que no sea directamente resultado de un accidente o incidente.",
+  "DK-2018 R 5: La Dirección de Transporte, Construcción y Vivienda debe garantizar la realización de una evaluación de riesgos para valorar si el momento de activación de los sistemas de advertencia debería depender de la velocidad de los trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4665959,
+ "lng": 8.5793752,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tjæreborg",
+ "estacion": "Tjæreborg"
+}

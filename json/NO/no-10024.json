@@ -1,0 +1,41 @@
+{
+ "id": "no-10024",
+ "pais": "NO",
+ "erail_id": "NO-10024",
+ "md_es": "md-es/NO/2021/NO-10024 - 2022-02 Jevnaker (3).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2022/02",
+ "titulo": "Colisión entre una máquina vía-carretera y un Robel 25 en el paso a nivel de Øvre Vang, línea Roa-Hønefoss",
+ "fecha_suceso": "2021-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Roa-Hønefoss",
+  "texto": "Paso a nivel de Øvre Vang, entre las estaciones de Jevnaker y Grindvoll"
+ },
+ "entidades": [
+  "Spordrift AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 9 de febrero de 2021 se produjo una colisión entre una máquina vía-carretera y un Robel 25 detenido en el paso a nivel de Øvre Vang, entre Jevnaker y Grindvoll, en la línea Roa-Hønefoss. El conductor de la máquina vía-carretera resultó levemente herido y hubo daños materiales en ambas máquinas; el Robel 25 descarriló. La causa fue que la máquina vía-carretera se operó de tal manera que los frenos quedaron inutilizados, debido a la identificación deficiente de las necesidades de competencia y formación por parte de Spordrift AS y Bane NOR SF.",
+ "causa_directa": "La máquina vía-carretera se operó de tal manera que sus sistemas de seguridad (frenos) quedaron inutilizados. El operador no tenía conocimiento suficiente del funcionamiento de la máquina ni de sus sistemas de seguridad, y no se había impartido la formación necesaria.",
+ "causas_sistemicas": "El sistema de gestión de competencias de Spordrift AS no identificó la necesidad de formación para el uso de máquinas vía-carretera. Bane NOR no cartografió la necesidad de competencias y formación para el uso seguro de dichas máquinas. La normativa sobre uso de máquinas vía-carretera no es lo suficientemente detallada. El certificado ISO 9001:2015 de Spordrift AS se emitió antes de que su sistema de gestión fuera eficaz, revelando una brecha entre las expectativas del sector y lo que ofrecen los organismos de certificación.",
+ "recomendaciones": [
+  "Recomendación 2022/01T: Se recomienda a la Autoridad Ferroviaria Noruega que solicite a Bane NOR SF que dé seguimiento a que los proveedores dispongan de sistemas adecuados para identificar las necesidades de competencias y proporcionar la formación adecuada, a fin de garantizar el cumplimiento de la política de seguridad de Bane NOR SF.",
+  "Recomendación 2022/02T: Se recomienda a Norwegian Accreditation que evalúe si sus procedimientos para conceder la acreditación a los organismos de certificación en este sector son suficientes para alcanzar el propósito de una certificación ISO."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-02-09",
+ "titulo_erail": "Trains collision, 9/2/2021, Øvre Vang level crossing",
+ "ubicacion_erail": "Øvre Vang level crossing",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

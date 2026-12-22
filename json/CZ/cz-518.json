@@ -1,0 +1,42 @@
+{
+ "id": "cz-518",
+ "pais": "CZ",
+ "erail_id": "CZ-518",
+ "md_es": "md-es/CZ/2008/Investigation_report-06062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1843/2008/DI",
+ "titulo": "Descarrilamiento del tren regional Os 9407 en la estación de Čelákovice, punto de cruce n.º 22 (línea 524A)",
+ "fecha_suceso": "2008-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Čelákovice",
+  "provincia": null,
+  "pk": "8,713",
+  "linea": "524A Lysá nad Labem – Praha-Vysočany",
+  "texto": "Estación de Čelákovice, punto de cruce n.º 22, pk 8,713"
+ },
+ "entidades": [
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 6 de junio de 2008 a las 07:33, el tren regional de pasajeros Os 9407 descarriló al entrar en la estación de Čelákovice. La aguja n.º 22 no estaba correctamente colocada para la vía asignada al tren y fue conmutada bajo un coche motor intercalado en marcha, provocando el descarrilamiento. El señalista del puesto de maniobra St 2 comunicó la posición y libertad de la vía sin haber verificado la correcta posición de las agujas. No hubo fallecidos ni heridos; el coste total fue de 4 227 500 CZK.",
+ "causa_directa": "Posición incorrecta de la aguja n.º 22 en la vía para el tren Os 9407 y su cambio bajo el coche motor intercalado en marcha, incluido en dicho tren como segundo vehículo ferroviario.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos para la explotación de la vía y de las reglas para la maniobra de agujas y del dispositivo de seguridad del explotador de la vía. El señalista del puesto de maniobra St 2 comunicó la posición y libertad de la vía sin comprobar la correcta posición de las agujas n.º 22 y 20a, permitiendo la entrada del tren sobre la aguja mal colocada.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-06-06",
+ "titulo_erail": "Train derailment, 06/06/2008, Celakovice station, switch No. 22 (Czech Republic)",
+ "ubicacion_erail": "Celakovice station, switch No. 22",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1582123,
+ "lng": 14.7545098,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Čelákovice",
+ "estacion": "Čelákovice"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "si-md-smartno-an-final-120209",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/SMARTNO_AN_FINAL-120209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-8/2009/12",
+ "titulo": "Colisión del tren de viajeros n.º 3508 con un vehículo de mercancías por carretera en paso a nivel entre Šmartno ob Paki y Šoštanj (Eslovenia)",
+ "fecha_suceso": "2009-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Šmartno ob Paki",
+  "provincia": null,
+  "pk": "24+267",
+  "linea": "Celje – Velenje",
+  "texto": "Paso a nivel no protegido de la carretera local n.º 97950 con la línea ferroviaria de vía única Celje – Velenje, situado entre las estaciones de Šmartno ob Paki y Šoštanj, pk 24+267"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "Ministerio de Transporte de la República de Eslovenia",
+  "Agencija za železniški promet RS"
+ ],
+ "resumen": "El 12 de febrero de 2009 a las 13:23:30, el tren local de viajeros n.º 3508, que circulaba desde Šmartno ob Paki hacia Velenje a 59 km/h, colisionó con un vehículo de mercancías por carretera (VW Caddy 1.4) en un paso a nivel no protegido de la carretera local n.º 97950, pk 24+267 de la línea Celje – Velenje. El conductor del vehículo accedió al paso a nivel sin detenerse pese a la señal STOP, y el tren lo embistió por el lateral derecho, empujándolo 137 metros. El conductor del vehículo falleció en el lugar del accidente.",
+ "causa_directa": "La causa directa fue la inobservancia del derecho de paso de los trenes frente a los vehículos de carretera en los pasos a nivel sin protección señalizados con señales de tráfico, conforme al artículo 50 de la Ley de Seguridad Vial. El conductor del vehículo de carga por carretera invadió el paso a nivel sin detenerse ante la señal STOP.",
+ "causas_sistemicas": "El conductor del vehículo calculó erróneamente la distancia y velocidad del tren que se aproximaba acelerando tras salir de la estación de Šmartno ob Paki. Además, es probable que el conductor no percibiera el tren porque estaba mirando hacia la derecha y el tren se integraba visualmente con los edificios circundantes. El paso a nivel carecía de sistemas de protección adicionales (barreras, semibarreras o señales luminosas).",
+ "recomendaciones": [
+  "Instalar señales de tráfico I-37 (aproximación a cruce con línea ferroviaria sin barreras) a distancias de 240, 160 y 80 metros antes del paso a nivel, para mejorar la visibilidad y alerta de los conductores.",
+  "Instalar resaltos viales inmediatamente antes del paso a nivel, indicando a los conductores que deben proceder con precaución."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se produjo un accidente similar en este mismo paso a nivel el 28 de septiembre de 2005, cuando el tren n.º 52322 colisionó con un vehículo de carga por carretera sin heridos ni víctimas mortales.",
+ "fecha": "2009-02-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3280441,
+ "lng": 15.0375717,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Šmartno ob Paki",
+ "estacion": "Šmartno ob Paki"
+}

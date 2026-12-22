@@ -1,0 +1,41 @@
+{
+ "id": "es-4198",
+ "pais": "ES",
+ "erail_id": "ES-4198",
+ "md_es": "md-es/ES/2014/ES 11.08.2014 151022-140811-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0042/2014",
+ "titulo": "Parada de emergencia del tren LD 4087 en el apartadero de Pancorbo (Burgos) por operarios trabajando en la aguja 5 sin protección",
+ "fecha_suceso": "2014-08-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pancorbo",
+  "provincia": "Burgos",
+  "pk": "437+301",
+  "linea": "100 Madrid Chamartín - Hendaya",
+  "texto": "Apartadero de Pancorbo, lado Madrid, aguja nº 5, PK 437+301, tramo Briviesca - Pancorbo"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 11 de agosto de 2014 a las 11:06 h, durante trabajos programados en el apartadero de Pancorbo (línea 100 Madrid Chamartín–Hendaya), el tren de larga distancia 4087 de Renfe Viajeros debió realizar una parada de emergencia al entrada del apartadero, lado Madrid. Un equipo de trabajo se encontraba realizando operaciones de montaje en la aguja 5 sin haber colocado elementos de cortocircuitado ni señales portátiles de parada. El encargado de trabajos devolvió la vía 1 al CTC sin tener en cuenta que aún había operarios trabajando en la aguja 5, considerando que dichos operarios no estaban bajo su responsabilidad. No se produjeron daños personales ni materiales.",
+ "causa_directa": "Fallo humano del encargado de los trabajos, al devolver al CTC la vía 1 del apartadero de Pancorbo cuando aún continuaban trabajando operarios en la aguja 5, por considerar que dichos operarios no estaban bajo su responsabilidad y que el trabajo no afectaba a la vía 1, desconociendo el alcance del punto 223 del acta semanal de trabajos. Como factor coadyuvante, el equipo de trabajo de la aguja nº 5 tampoco colocó los útiles de cortocircuitado ni las señales portátiles de parada, incumpliendo el artículo 343 del RGC.",
+ "causas_sistemicas": "La consigna ATO nº 38 – CTO nº 63 describe de forma poco detallada el alcance de los trabajos, especialmente su localización. El punto 223 del acta semanal de trabajos hace una descripción muy general sin indicar exactamente la ubicación de los mismos, y la modalidad de trabajo contemplada (EC) implicaría la no afección a la zona de agujas, contradiciéndose con los trabajos realmente realizados. Adif dispone de una guía de referencia para confección de actas semanales pero no se cumplimentó de forma adecuada.",
+ "recomendaciones": [
+  "42/14-1 (Destinatario: AESF, Implementador: Adif): Realizar una campaña de control específica para comprobar la correcta cumplimentación de las actas semanales de trabajo en el área operativa (gerencia) del ámbito de Pancorbo (Burgos).",
+  "42/14-2 (Destinatario: AESF, Implementador: Adif): Realizar una campaña de control específica para comprobar el adecuado conocimiento de la normativa a aplicar por parte de los encargados de trabajo en el área operativa (gerencia) del ámbito de Pancorbo (Burgos)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-08-11",
+ "titulo_erail": "Other event, 11-08-14, Pancorbo station (Burgos) (Spain)",
+ "ubicacion_erail": "Pancorbo station (Burgos)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

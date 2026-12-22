@@ -1,0 +1,44 @@
+{
+ "id": "rs-md-2021-02-03-mala-krsna-usmrcen-radnik-konacan-izvestaj",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2021/2021-02-03_Mala Krsna_Usmrcen radnik_Konacan_izvestaj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-01/21",
+ "titulo": "Atropello de un trabajador ferroviario por una composición de maniobras en la estación de Mala Krsna, Serbia",
+ "fecha_suceso": "2021-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Mala Krsna",
+  "provincia": "Municipio de Smederevo",
+  "pk": "69+357",
+  "linea": "Belgrado Centro - Rakovica - Jajinci - Mala Krsna - Velika Plana (línea troncal principal n.º 103)",
+  "texto": "Segunda vía de la estación de Mala Krsna, PK 69+357"
+ },
+ "entidades": [
+  "«IŽS» a.d.",
+  "«Srbija Kargo» a.d."
+ ],
+ "resumen": "El 3 de febrero de 2021 a las 08:29, un trabajador auxiliar de «IŽS» a.d. fue atropelado y falleció al ser alcanzado por una composición de maniobras remolcada (locomotora 441-510 y seis vagones serie Ea) de «Srbija Kargo» a.d. en la segunda vía de la estación de Mala Krsna. El trabajador se desplazaba por el interior de la vía para limpiar carriles contrarios en el paso a nivel, justo antes de la llegada de la composición. La velocidad de la composición superaba el límite permitido (16 km/h frente a 10 km/h), no había personal en posición de observación adecuada a la cabeza de la composición, y el auxiliar no llevaba equipo reflectante. Las condiciones de niebla redujeron la visibilidad.",
+ "causa_directa": "El trabajador auxiliar de «IŽS» a.d. se encontraba en la segunda vía de la estación de Mala Krsna en el momento de la llegada de la composición de maniobras, en contravención del artículo 16, apartado 1, puntos 1 y 18 del Reglamento sobre medidas especiales de protección en el trabajo en el tráfico ferroviario.",
+ "causas_sistemicas": "La composición de maniobras remolcada circulaba sin maquinista ni guarda de maniobras a la cabeza, dificultando la vigilancia del itinerario. El operador de maniobras no estaba en posición desde la que pudiera observar todo el recorrido. La velocidad excedía el máximo permitido en zona de estación. El trabajador no llevaba chaleco reflectante ni mono con cinta fluorescente. La niebla redujo la visibilidad para todos los participantes.",
+ "recomendaciones": [
+  "SR_01/22: «IŽS» a.d., realizar formación extraordinaria del personal de estación en materia de desplazamiento correcto y peligro derivado de vehículos ferroviarios en movimiento.",
+  "SR_02/22: «IŽS» a.d., realizar formación extraordinaria del personal de estación respecto al uso de equipos de protección.",
+  "SR_03/22: «IŽS» a.d., realizar formación extraordinaria de la unidad de maniobras en correcta ejecución de trabajos de maniobra, con énfasis en la posición del guarda de maniobras y del operador de maniobras.",
+  "SR_04/22: «IŽS» a.d., realizar formación extraordinaria del personal (operadores de maniobras) respecto a la emisión de órdenes para la constitución de rutas de operaciones de maniobra.",
+  "SR_05/22: «Srbija Kargo» a.d., realizar formación extraordinaria del personal de los vehículos de tracción respecto a la ocupación de la cabina de conducción."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-02-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

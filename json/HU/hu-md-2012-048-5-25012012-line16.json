@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2012-048-5-25012012-line16",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_048_5_25012012_Line16.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-048-5",
+ "titulo": "Colisión entre tren de pasajeros y automóvil en paso a nivel AS 498 entre Szil-Sopronnémeti y Csorna (Hungría)",
+ "fecha_suceso": "2012-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Szil-Sopronnémeti",
+  "provincia": "Győr-Moson-Sopron",
+  "pk": null,
+  "linea": "Línea principal n.º 16 Hegyeshalom – Porpác",
+  "texto": "Paso a nivel AS 498 protegido con semáforos entre las estaciones de Szil-Sopronnémeti y Csorna, vía única"
+ },
+ "entidades": [
+  "GYSEV Zrt.",
+  "MÁV Zrt."
+ ],
+ "resumen": "El 25 de enero de 2012 a las 13:35 h, el tren de pasajeros n.º 39825 colisionó con un automóvil Suzuki Swift que invadió el paso a nivel AS 498 a pesar de la señal roja intermitente del semáforo. El automóvil fue empujado por el coche motor durante 146 m hasta el PK 500+32. Dos ocupantes del automóvil fallecieron en el acto y otro resultó herido grave; el cuarto ocupante sufrió heridas leves. El semáforo funcionaba correctamente y el tren circulaba a velocidad permitida (~75 km/h).",
+ "causa_directa": "El conductor del vehículo de pasajeros entró en el paso a nivel a pesar de la señal prohibida del semáforo, sin frenar, lo que constituyó un factor humano directo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se produjo un incidente similar en el mismo paso a nivel AS 498 el 25 de enero de 2009 (expediente 2009-037-5), con idénticas características. La autoridad ordenó sustituir señales de velocidad por una de 50 km/h y recomendar a GYSEV Zrt. la sustitución de ópticas tradicionales por LED en el paso a nivel, previsto para 2014.",
+ "fecha": "2012-01-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5334101,
+ "lng": 17.209668,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szil-Sopronnémeti",
+ "estacion": "Szil-Sopronnémeti"
+}

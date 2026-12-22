@@ -1,0 +1,46 @@
+{
+ "id": "uk-4906",
+ "pais": "GB",
+ "erail_id": "UK-4906",
+ "md_es": "md-es/UK/2015/UK 17.09.2015 Kings_Cross.md",
+ "modelo": "qwen4-max",
+ "expediente": "15/2016",
+ "titulo": "Colisión con los topes de la vía 11 en la estación de King’s Cross, Londres",
+ "fecha_suceso": "2015-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "King’s Cross",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": null,
+  "texto": "Topes de la vía 11 (sección suburbana), estación terminal de King’s Cross, Londres; servicio 2C43 Cambridge–King’s Cross"
+ },
+ "entidades": [
+  "Govia Thameslink Railway",
+  "Network Rail"
+ ],
+ "resumen": "A las 12:18 hrs del 17 de septiembre de 2015, el servicio de las 10:55 hrs de Govia Thameslink Railway desde Cambridge colisionó con los topes de la vía 11 de la estación de King’s Cross, Londres, circulando a unos 7,5 mph (12 km/h). El tren, una unidad múltiple eléctrica clase 317 de cuatro coches con unos 109 pasajeros, era conducido por un maquinista en prácticas bajo la supervisión de un instructor. El tren entró en la vía a velocidad normal pero no se aplicaron los frenos antes del impacto, ya que el alumno seleccionó la palanca de control equivocada cuando el instructor le indicó frenar. Catorce pasajeros refirieron lesiones; dos fueron trasladados al hospital y dados de alta el mismo día, y algunos resultaron alcanzados por elementos interiores desprendidos del techo. Se produjeron daños menores en el tren y en los topes.",
+ "causa_directa": "El maquinista en prácticas no aplicó el freno a tiempo para detener el tren antes de golpear los topes; al indicarle el instructor que frenara, seleccionó la palanca de control incorrecta.",
+ "causas_sistemicas": "El régimen de GTR para formar a sus instructores de conducción se centraba en su competencia técnica como maquinistas en lugar de en sus habilidades docentes; la competencia del instructor en el cargo no había sido evaluada ni supervisada adecuadamente. Además, el instructor permitió al alumno conducir en la aproximación a los topes y no supervisó suficientemente sus acciones; el alumno, en fase temprana de formación, carecía de competencia instintiva en la selección de controles y pudo distraerse al ver a una persona en la vía.",
+ "recomendaciones": [
+  "Govia Thameslink Railway: revisar las disposiciones para la gestión de maquinistas en formación para minimizar riesgos por inexperiencia (etapa de formación en que se permite conducir en tramos de mayor riesgo como la aproximación a topes, cantidad y tipo de formación/experiencia para respuestas rápidas, y medidas para mejorar la familiaridad con los controles, p. ej. simuladores o práctica en vías de maniobras), y establecer un programa de implantación de las mejoras identificadas. Aplicable también a otras empresas operadoras.",
+  "Govia Thameslink Railway: revisar la selección, formación y gestión de los instructores de conducción conforme a RSSB RS/100 y ORR RSP1, incluyendo criterios de selección, formación en métodos de enseñanza, supervisión y tutoría y habilidades no técnicas, y evaluación de su capacidad docente (incluida la evaluación desde el asiento de conducción), actualizando los arreglos de gestión. Aplicable también a otras empresas operadoras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Observación no causal: los registros de Network Rail mostraron inspecciones incorrectas de los topes de la vía 11 en varias ocasiones (identificados erróneamente como «construidos sobre raíl» en lugar de fricción deslizante), sin evidencia de pérdida de eficacia. Acciones ya adoptadas: GTR emitió directrices de vigilancia aumentada a sus instructores y Network Rail dispuso la reinstrucción del personal inspector de topes.",
+ "fecha": "2015-09-17",
+ "titulo_erail": "Trains collision with an obstacle, 17-09-15, London King's Cross Station (United Kingdom)",
+ "ubicacion_erail": "London King's Cross Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5311615,
+ "lng": -0.1235571,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "London King's Cross",
+ "estacion": "London King's Cross"
+}

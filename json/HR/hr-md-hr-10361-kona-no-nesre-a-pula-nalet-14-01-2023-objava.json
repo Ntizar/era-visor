@@ -1,0 +1,48 @@
+{
+ "id": "hr-md-hr-10361-kona-no-nesre-a-pula-nalet-14-01-2023-objava",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2023/HR-10361 -Konačno nesreća Pula nalet 14.01.2023. objava_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-19",
+ "titulo": "Autoarranque del tren 4717 en la estación de Pula (línea R101) tras avería en el freno, colisión con furgoneta y paso a nivel sin asegurar",
+ "fecha_suceso": "2023-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pula",
+  "provincia": null,
+  "pk": "120+197 – 122+339",
+  "linea": "R101",
+  "texto": "Desde PK 114+600 (detención por avería de frenos) hasta señal de entrada A de la estación de Pula (PK 120+197), colisión con furgoneta en PK 122+300, continuación por vía industrial Uljanik hasta PK 000+186"
+ },
+ "entidades": [
+  "HŽPP d.o.o.",
+  "HŽI",
+  "TSŽV d.o.o."
+ ],
+ "resumen": "El tren diésel 4717 se detuvo en el PK 114+600 debido a una avería en el sistema de suministro de aire comprimido para los frenos. El maquinista activó el freno de mano y solicitó un tren de socorro. Aproximadamente una hora después, el tren se puso en marcha sin control (autoarranque), alcanzando una velocidad máxima de 85,07 km/h al pasar la señal de entrada de la estación de Pula que indicaba «ALTO». El tren atravesó múltiples desvíos, colisionó con una furgoneta estacionada ilegalmente en el PK 122+300, continuó por la vía industrial Uljanik cruzando dos descarriladores bloqueados y un paso a nivel sin asegurar, deteniéndose finalmente en el PK 000+186.",
+ "causa_directa": "Avería en el sistema de suministro de aire comprimido para los frenos que provocó la aplicación del freno de mano como medida correctiva; el freno de mano no retuvo eficazmente el tren en pendiente, produciéndose un autoarranque con aceleración progresiva hasta alcanzar 85 km/h.",
+ "causas_sistemicas": "El freno de mano del tren diésel serie 7122 tiene una construcción en la que la indicación de freno aplicado aparece tras solo 2 giros de la maneta, mientras que el frenado completo requiere aproximadamente 8,5 giros, lo que puede inducir a error al maquinista. Las Instrucciones de trabajo tecnológicas para el mantenimiento del tren serie 7122 FIAT KALMAR no incluyen un procedimiento de verificación de la funcionalidad del freno de mano.",
+ "recomendaciones": [
+  "AIN/06-SR-13/2023: La empresa ferroviaria implicada debería prescribir que, mientras no se elaboren procedimientos de verificación del freno de mano, en situaciones de retención prolongada de un tren diésel serie 7122 se coloquen además cuñas de seguridad manuales, independientemente de la pendiente.",
+  "AIN/06-SR-14/2023: La empresa ferroviaria implicada, en cooperación con el mantenedor de vehículos autorizado, debería elaborar los procedimientos de verificación de la funcionalidad del freno de mano en el tren diésel serie 7122.",
+  "AIN/06-SR-15/2023: La empresa ferroviaria implicada debería proporcionar formación adicional al personal de la locomotora sobre el uso y el funcionamiento del freno de mano en el tren diésel serie 7122."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.8797641,
+ "lng": 13.8471062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pula",
+ "estacion": "Pula"
+}

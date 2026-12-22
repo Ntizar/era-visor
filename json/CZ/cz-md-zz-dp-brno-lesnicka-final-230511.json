@@ -1,0 +1,37 @@
+{
+ "id": "cz-md-zz-dp-brno-lesnicka-final-230511",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_DP_Brno_Lesnicka_final-230511.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1508/2011/DI",
+ "titulo": "Colisión entre tranvía y trolebús en la intersección de las calles Lesnická – Drobného en Brno",
+ "fecha_suceso": "2011-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brno",
+  "pk": null,
+  "linea": null,
+  "texto": "Intersección de cuatro ramas Drobného – Lesnická – Provazníkova – Třída Generála Píky, ciudad de Brno"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s."
+ ],
+ "resumen": "El 23 de mayo de 2011 a las 19:17 h, un tranvía tipo T6A5 colisionó con un trolebús tipo 14 Tr en la intersección regulada por semáforo de las calles Lesnická y Drobného en Brno. El conductor del trolebús accedió a la intersección con la señal en rojo, superando la velocidad máxima permitida de 30 km/h en unos 15 km/h. Tras la colisión, el tranvía descarriló y el trolebús fue lanzado contra el mástil del semáforo, dejando todo el sistema de señalización inoperativo.",
+ "causa_directa": "El conductor del trolebús no respetó la señal «Alto» roja del semáforo destinado a la circulación del trolebús, accediendo a la intersección con la señal encendida en rojo.",
+ "causas_sistemicas": "Factor contribuyente: superación de la velocidad máxima permitida del trolebús (30 km/h) en el punto de cruce de la catenaria en unos 15 km/h. No se constató ninguna causa sistémica fundamental ni derivada del marco normativo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

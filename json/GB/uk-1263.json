@@ -1,0 +1,48 @@
+{
+ "id": "uk-1263",
+ "pais": "GB",
+ "erail_id": "UK-1263",
+ "md_es": "md-es/UK/2011/121220_R282012_Ufton_04092011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "28/2012",
+ "titulo": "Casi accidente en el paso a nivel automático de barrera media de Ufton, Berkshire, con barreras elevadas y luces rojas sin destellar",
+ "fecha_suceso": "2011-09-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Berkshire",
+  "pk": "43 millas 39 cadenas desde London Paddington",
+  "linea": "Berks & Hants (Reading–Westbury)",
+  "texto": "Paso a nivel de Ufton Lane, entre Aldermaston y Theale, suroeste de Reading. Vía down Westbury."
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western",
+  "AmeyColas",
+  "McGinley Support Services"
+ ],
+ "resumen": "El 4 de septiembre de 2011, el tren de las 11:13 de London Paddington a Bedwyn cruzó el paso a nivel de Ufton a 61 mph (98 km/h) mientras las barreras estaban elevadas y las luces rojas no destellaban. Un coche que se aproximaba por Ufton Lane tuvo que detenerse bruscamente para evitar una colisión. El paso estaba bajo control local de un vigilante, pero el operador de señales del TVSC no bajó las barreras ni comunicó al maquinista la necesidad de reducir la velocidad. El incidente no produjo lesiones ni daños, pero existía un claro potencial de colisión.",
+ "causa_directa": "Un operador de señales del Thames Valley Signalling Centre no llevó a cabo las reglas que le exigían hablar con el vigilante del paso y con el maquinista para bajar las barreras y aproximar el tren al paso a baja velocidad.",
+ "causas_sistemicas": "Despiste del operador de señales, sobrecarga de trabajo por las actividades asociadas a los trabajos de ingeniería y la reanudación de servicios tras su finalización. Posibles deficiencias en la presentación de información en las pantallas de visualización (VDU) del puesto de trabajo. La consideración inadecuada de la carga de trabajo de los operadores de señales asociada a los trabajos de ingeniería se considera causa subyacente probable.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe revisar la presentación de información en las VDU del TVSC para garantizar indicaciones conspicuas sobre el estado de los pasos a nivel bajo control local (párrafo 156).",
+  "Recomendación 2: Network Rail debe introducir una interfaz destinada a recordar a los operadores de señales que adopten las precauciones adecuadas cuando los pasos automáticos están siendo controlados por vigilantes.",
+  "Recomendación 3: Network Rail debe revisar las indicaciones de control local mostradas respecto de los pasos a nivel con barreras semiautomáticas en las VDU del TVSC para identificar inconsistencias con la especificación de control e indicación del IECC y corregirlas si tienen potencial de efecto adverso significativo en la seguridad.",
+  "Recomendación 4: Network Rail debe examinar e implementar formas de mantener la carga de trabajo de los operadores de señalización dentro de niveles razonables durante ocupaciones de vía para trabajos de ingeniería, evitando situaciones de sobrecarga.",
+  "Recomendación 5: Network Rail debe modificar las normas y especificaciones para que futuras instalaciones de IECC incluyan un sistema que registre íntegramente las acciones del operador de señalización, con función de reproducción siempre que sea práctico.",
+  "Recomendación 6: Network Rail debe revisar los requisitos relativos al número de banderas o luces rojas colocadas a cada lado de un paso a nivel bajo control local y garantizar que la formación, instrucciones y normas sean correctas, claras y coherentes.",
+  "Recomendación 7: Network Rail debe volver a informar al personal de que las lámparas/banderas rojas de los agentes de paso a nivel nunca deben retirarse cuando los pasos estén bajo control local y las barreras estén levantadas o abiertas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-09-04",
+ "titulo_erail": "Other, 2011-09-04, Ufton level crossing, Berkshire (automatic half barrier level crossing) (United Kingdom)",
+ "ubicacion_erail": "Ufton level crossing, Berkshire (automatic half barrier level crossing)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

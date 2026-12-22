@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-6018-erno-ice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2019/CZ-6018 Černožice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2587/2019/DI",
+ "titulo": "Colisión del tren Sp 1793 con un automóvil en el paso a nivel P5223 entre las estaciones Jaroměř y Smiřice",
+ "fecha_suceso": "2019-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Jaroměř",
+  "provincia": "Hradec Králové",
+  "pk": "35,068",
+  "linea": "Hradec Králové estación principal – Jaroměř",
+  "texto": "Paso a nivel P5223 de vía única entre las estaciones Jaroměř y Smiřice, protegido por semáforo de paso a nivel sin barreras"
+ },
+ "entidades": [
+  "Administración de la Vía Ferroviaria de Transporte (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de julio de 2019 a las 14:52 h, el tren regional Sp 1793 colisionó con un automóvil Škoda Fabia en el paso a nivel P5223 entre las estaciones Jaroměř y Smiřice. El automóvil entró en el paso a nivel pese a que se estaba emitiendo la alerta luminosa y sonora del dispositivo de seguridad. La conductora y tres acompañantes fallecieron en el acto. El automóvil quedó encastrado en el frontal de la locomotora y fue empujado 299 m hasta el punto de detención del tren.",
+ "causa_directa": "Entrada no autorizada de un automóvil en el paso a nivel P5223 en el momento en que se aproximaba a él el tren Sp 1793 y se estaba emitiendo la alerta luminosa y sonora por parte de la instalación de seguridad del paso a nivel.",
+ "causas_sistemicas": "No se detectó ninguna causa sistémica derivada del marco legal ni del uso del sistema de garantía de la seguridad. Las causas fundamentales fueron el incumplimiento de la alerta luminosa y sonora por parte de la conductora del automóvil y su falta de precaución al acercarse al paso a nivel.",
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-07-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3417647,
+ "lng": 15.9100995,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jaroměř",
+ "estacion": "Jaroměř"
+}

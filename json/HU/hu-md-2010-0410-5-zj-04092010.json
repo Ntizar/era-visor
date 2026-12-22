@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2010-0410-5-zj-04092010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-0410-5_zj-04092010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-0410-5",
+ "titulo": "Superación de señal roja y paso incorrecto por aguja en estación de Ikrény, tren regional n.º 9912",
+ "fecha_suceso": "2010-09-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ikrény",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria n.º 8 Győr – Sopron – Frontera de Sopron",
+  "texto": "Vía n.º 1 de la estación de Ikrény, aguja n.º 1"
+ },
+ "entidades": [
+  "GySEV Zrt."
+ ],
+ "resumen": "El 4 de septiembre de 2010, el tren regional de viajeros n.º 9912 superó la señal de salida con indicación de parada (luz roja) en la estación de Ikrény y pasó incorrectamente por la aguja n.º 1 que se encontraba en posición invertida. El maquinista había iniciado el frenado para la parada reglamentaria, pero el regulador de marcha permaneció en posición de tracción, generando fuerza de tracción simultánea al frenado. El dispositivo EÉVB intervino tras la superación de la señal y detuvo el tren mediante frenado de emergencia. No hubo lesiones personales; solo daños ligeros en la aguja.",
+ "causa_directa": "El regulador de marcha de la locomotora permaneció en una posición de marcha al iniciarse el frenado, por lo que el vehículo traccionador ejerció fuerza de tracción simultáneamente con la activación del dispositivo de frenado, impidiendo la detención antes de la señal de parada V1.",
+ "causas_sistemicas": "Los dispositivos EÉVB instalados en los vehículos traccionadores húngaros no son capaces de imponer automáticamente la detención ante una señal de detención obligatoria, solo intervienen tras la superación de la señal. La configuración actual del dispositivo de seguridad de la estación no alerta a los usuarios de la vía pública ante situaciones de peligro similares en el paso a nivel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6576539,
+ "lng": 17.5233326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ikrény",
+ "estacion": "Ikrény"
+}

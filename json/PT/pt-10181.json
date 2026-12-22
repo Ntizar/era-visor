@@ -1,0 +1,46 @@
+{
+ "id": "pt-10181",
+ "pais": "PT",
+ "erail_id": "PT-10181",
+ "md_es": "md-es/PT/2021/PT-10181 - RI_2022_02_Inv_PN_LAlentejo_v1.0_pub.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2022/02",
+ "titulo": "Colisión mortal en un paso a nivel privado al PK 128,209 de la Línea del Alentejo, el 22-12-2021",
+ "fecha_suceso": "2021-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "128,209",
+  "linea": "Línea del Alentejo",
+  "texto": "Paso a nivel particular (privado) al PK 128,209 de la Linha do Alentejo"
+ },
+ "entidades": [
+  "Infraestruturas de Portugal, S.A.",
+  "GPIAAF",
+  "IMT"
+ ],
+ "resumen": "El 22 de diciembre de 2021 se produjo una colisión mortal entre un tren y un vehículo en un paso a nivel privado (particular) situado en el PK 128,209 de la Línea del Alentejo. El paso a nivel presentaba irregularidades en su sistema de protección que incumplían el Reglamento de Pasos a Nivel (RPN), situación que perduraba desde hacía al menos diez años sin ser detectada ni corregida. La investigación identificó deficiencias en el Sistema de Gestión de Seguridad del gestor de infraestructura para detectar y subsanar estas irregularidades.",
+ "causa_directa": "Irregularidades en el sistema de protección del paso a nivel particular que no cumplían los requisitos del RPN, junto con el incumplimiento de las obligaciones de prudencia por parte del conductor del vehículo.",
+ "causas_sistemicas": "Interpretación errónea por parte del gestor de infraestructura del artículo 25.º del RPN; falta de robustez del SGS para identificar y corregir condiciones irregulares en PNs particulares durante al menos diez años; ausencia de análisis de riesgo del PN; anomalía en la ficha de caracterización del PN sin detección oportuna.",
+ "recomendaciones": [
+  "Recomendación n.º 2022/05: Verificación y adecuación de las condiciones de los PNs particulares respecto al RPN, dirigida a Infraestruturas de Portugal."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-22",
+ "titulo_erail": "Level crossing accident, 22/12/2021, (Linha do Alentejo), near Alcáçovas",
+ "ubicacion_erail": "Level crossing 128,209 (Linha do Alentejo), near Alcáçovas",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 38.4069111,
+ "lng": -8.0955205,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Alcáçovas",
+ "estacion": "Alcáçovas"
+}

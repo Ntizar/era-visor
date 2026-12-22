@@ -1,0 +1,45 @@
+{
+ "id": "dk-md-2019-0-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2019/2019-0~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019 2 -",
+ "titulo": "Colisión del tren de alta velocidad L 210 con semirremolque desprendido de un tren de mercancías en el puente del Gran Báltico (Dinamarca)",
+ "fecha_suceso": "2019-01-02",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Dinamarca",
+  "pk": "127,5",
+  "linea": "Sprogø-Nyborg",
+  "texto": "Puente del Gran Báltico (Ponte Oeste), vía sur, entre km 121,3 y km 127,9"
+ },
+ "entidades": [
+  "DSB",
+  "DBCargoScandinavia",
+  "Banedanmark",
+  "A/S Storebæltsforbindelsen"
+ ],
+ "resumen": "El 2 de enero de 2019 a las 7:30, el tren de alta velocidad L 210 (DSB, Aarhus–Copenhague) colisionó con un semirremolque vacío desprendido del tren de mercancías G 9233 (DB Cargo Scandinavia) en el puente del Gran Báltico, en el pk 127,5. El semirremolque se desprendió del vagón con nicho (tipo Sdggmrs) probablemente debido a la combinación de un mecanismo de bloqueo defectuoso del soporte y fuertes condiciones de viento (ráfagas de hasta 21,6 m/s). La colisión causó 8 fallecidos y 16 heridos, con daños considerables en ambos trenes.",
+ "causa_directa": "El perno rey del semirremolque no estaba fijado en el soporte del vagón con nicho, posiblemente debido a un mecanismo de bloqueo defectuoso que no permitía retraer completamente las manijas. Las fuertes ráfagas de viento (≥21,8 m/s según cálculos preliminares) pudieron volcar el semirremolque fuera del vagón.",
+ "causas_sistemicas": "Mecanismos de bloqueo de soportes de vagones con nicho (Sdggmrs) defectuosos o desgastados que no bloquean eficazmente el perno rey del semirremolque; falta de verificación adicional tras la carga; posibles deficiencias en el diseño, mantenimiento y procedimientos de carga de estos vagones.",
+ "recomendaciones": [
+  "TBST emitió advertencia a todos los operadores de mercancías en Dinamarca sobre el riesgo de que los semirremolques no estén asegurados/bloqueados en vagones de hueco (05.01.2019)",
+  "TBST prohibió el uso de semirremolques cargados en vagones de hueco en toda la red ferroviaria danesa (08.01.2019)",
+  "TBST impuso nuevas condiciones de velocidad para transporte de mercancías en el Puente del Gran Báltico según condiciones de viento: límite 80 km/h con viento fuerte sostenido (15 m/s), prohibición con temporal (20 m/s) y tormenta (25 m/s)",
+  "Comisión de Investigación emitió Safety Alert (Urgent Safety Warning) a través de ERA a las comisiones de investigación europeas (09.01.2019, renovada el 25.01.2019)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe preliminar publicado el 14.03.2019. La investigación continúa y se emitirá un informe final con conclusiones y recomendaciones de seguridad.",
+ "fecha": "2019-01-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "cz-md-zz-karizek-310811",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Karizek-310811.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2580/2011/DI",
+ "titulo": "Colisión del tren de pasajeros Os 7800 con el tren de mercancías Pn 64710 entre las estaciones Zbiroh y Kařízek (República Checa)",
+ "fecha_suceso": "2011-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "70,880",
+  "linea": "Beroun – Plzeň",
+  "texto": "Tramo abierto entre las estaciones Zbiroh y Kařízek, vía n.º 2, pk 70,880"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 7800 chocó contra la parte trasera del tren de mercancías Pn 64710 que se detenía ante la señal de entrada 2L de la estación Kařízek en posición «Alto». El último vagón del tren de mercancías descarriló y se produjeron daños en la locomotora del tren de pasajeros y en los vagones del tren de mercancías, incluida la carga transportada. El maquinista del tren de pasajeros no respetó la señal «Alto» de la señal de bloqueo AB 2-699, pasando la señal a una velocidad de 94 km/h. No hubo fallecidos ni heridos; la interrupción del tráfico duró 17 horas y 6 minutos con un coste total de 4 206 987 CZK.",
+ "causa_directa": "No respeto de la indicación «Alto» en la señal de bloqueo AB 2-699 por parte del tren Os 7800, es decir, no detención ante esta señal y no cumplimiento de las condiciones para circular según visibilidad.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del gestor del transporte ferroviario por parte del maquinista del tren Os 7800.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

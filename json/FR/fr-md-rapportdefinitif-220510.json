@@ -1,0 +1,47 @@
+{
+ "id": "fr-md-rapportdefinitif-220510",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2010/RapportDefinitif-220510.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de vagones de materias peligrosas en Neufchâteau (Vosgos), 22 de mayo de 2010",
+ "fecha_suceso": "2010-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Neufchâteau",
+  "provincia": "Vosgos (88)",
+  "pk": null,
+  "linea": "Évaux-les-Bains–Langres",
+  "texto": "Estación de Neufchâteau, ramal de Langres"
+ },
+ "entidades": [
+  "RFF"
+ ],
+ "resumen": "El 22 de mayo de 2010, un tren de mercancías que transportaba materiales peligrosas descarriló al llegar a la estación de Neufchâteau. El descarrilamiento provocó un incendio y la liberación de sustancias peligrosas. La investigación determinó que el exceso de velocidad al entrar en la curva fue la causa directa del suceso.",
+ "causa_directa": "Exceso de velocidad en la entrada de la curva hacia la estación de Neufchâteau, lo que provocó el descarrilamiento de los vagones.",
+ "causas_sistemicas": "Falta de conocimiento por parte del conductor de las características de la línea y de la señalización; ausencia de dispositivos automáticos de protección contra el exceso de velocidad (AVP) en esta línea; insuficiente formación y seguimiento del conductor.",
+ "recomendaciones": [
+  "A RFF: instalar un dispositivo automático de protección contra el exceso de velocidad (AVP) tipo KVB en la línea Évaux-les-Bains–Langres, o implantar medidas equivalentes de regulación de velocidad en la entrada de Neufchâteau.",
+  "A RFF: mejorar la señalización en la aproximación a la estación de Neufchâteau para indicar mejor la necesidad de reducir la velocidad.",
+  "Alstom / operador: garantizar que los conductores conozcan las características y limitaciones de velocidad de las líneas por las que circulan.",
+  "A RFF: revisar y mantener el estado de la vía y sus parámetros geométricos en la zona de la curva de acceso a Neufchâteau."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-05-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.3582182,
+ "lng": 5.6903773,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Neufchâteau",
+ "estacion": "Neufchâteau"
+}

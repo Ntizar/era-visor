@@ -1,0 +1,42 @@
+{
+ "id": "de-5526",
+ "pais": "DE",
+ "erail_id": "DE-5526",
+ "md_es": "md-es/DE/2017/DE-5526 - 199_Weissenberg_-_Meerbusch-Osterath.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-12/005-3323",
+ "titulo": "Colisión de dos trenes de mercancías entre Weißenberg (Abzw) y Meerbusch-Osterath, línea 2610",
+ "fecha_suceso": "2017-12-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Meerbusch-Osterath",
+  "provincia": null,
+  "pk": "41,93",
+  "linea": "2610",
+  "texto": "Entre Abzw Weißenberg y Meerbusch-Osterath, pk 41,93, a la vista de la señal Esig A de Meerbusch-Osterath"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 5 de diciembre de 2017 a las 19:27 se produjo una colisión entre dos trenes de mercancías en la línea 2610, entre los apeaderos Weißenberg (Abzw) y Meerbusch-Osterath. La causa principal fue que la Fdl de Meerbusch-Osterath sobrescribió indebidamente un número de fallo en la ZN con el número del tren 48714, haciendo desaparecer de la ZN la circulación del tren 95307. Esto llevó a que ambos Fdl creyeran erróneamente que había una avería técnica en la instalación LST y que la vía estaba libre. La Fdl de Weißenberg permitió finalmente la circulación del tren DPN 32547 mediante señal de sustitución más allá del Sbk 201 sin haber ordenado previamente al Tf que recorriera el tramo a la vista, lo que provocó la colisión con el tren 48714 detenido ante la señal Esig A.",
+ "causa_directa": "La Fdl de Meerbusch-Osterath sobrescribió indebidamente el número de fallo en la ZN con el número del tren 48714, eliminando la circulación del tren 95307 de la ZN. Esto generó la falsa apariencia de que solo había un tren en el tramo. La Fdl de Weißenberg permitió la circulación del tren 32547 más allá del Sbk 201 con señal de sustitución sin haber ordenado previamente al conductor que recorriera el tramo a la vista conforme a la Ril 408.0622.",
+ "causas_sistemicas": "Conciencia deficiente de la situación operativa por parte de ambos Fdl; errores en la manipulación de los aparatos de enclavamiento; inseguridad en la aplicación consecuente del reglamento de explotación; mala estimación de la situación operativa; ubicación del monitor de la ZN orientada en sentido contrario a la mesa de mando del Fdl, lo que dificultó su lectura; falta de verificación cruzada entre ambos Fdl para aclarar las inconsistencias en los registros de la ZN.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": "No se emitieron recomendaciones de seguridad de conformidad con el § 6 EUV y el art. 26.2 de la Directiva (UE) 2016/798. DB Netz AG adoptó medidas posteriores mediante BM 2017-065 y BM 2018-037.",
+ "fecha": "2017-12-05",
+ "titulo_erail": "Trains collision, 5/12/2017, Weißenberg (Abzw) – Meerbusch‐Osterath",
+ "ubicacion_erail": "Weißenberg (Abzw) – Meerbusch‐Osterath",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2692336,
+ "lng": 6.6257413,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Meerbusch-Osterath",
+ "estacion": "Meerbusch-Osterath"
+}

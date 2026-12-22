@@ -1,0 +1,39 @@
+{
+ "id": "cz-md-cz-11-09-2014-labin",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2014/CZ 11.09.2014 Labin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/14-02/32",
+ "titulo": "Descarrilamiento del tren 523 por desprendimiento de rocas entre Labin Dalmatinski y Kaštel Stari (Croacia)",
+ "fecha_suceso": "2014-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "301+294",
+  "linea": "M604 Oštarije – Split Predgrađe",
+  "texto": "Tramo entre las estaciones Labin Dalmatinski y Kaštel Stari, corte 133/L, pk 301+294"
+ },
+ "entidades": [
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 11 de septiembre de 2014 a las 18:46 h, durante la circulación del tren rápido de pasajeros número 523 en el trayecto Zagreb Glavni kolodvor – Split, la locomotora descarriló al impactar contra un desprendimiento de rocas y tierra en el pk 301+294, entre las estaciones Labin Dalmatinski y Kaštel Stari. El maquinista y el ayudante sufrieron lesiones leves; ningún pasajero resultó herido. La vía quedó cerrada al tráfico y se produjeron daños materiales en la locomotora y en la infraestructura. La gravedad se vio reducida porque la velocidad estaba limitada a 40 km/h en lugar de los 60 km/h habituales.",
+ "causa_directa": "Impacto del tren contra un desprendimiento de rocas y tierra en el pk 301+294.",
+ "causas_sistemicas": "Período prolongado de lluvias intensas en la zona del desprendimiento. Ausencia de una metodología elaborada de evaluación de taludes que determinara el orden y la calidad de la rehabilitación; la rehabilitación previa del talud resultó insuficiente.",
+ "recomendaciones": [
+  "RS 7/15: El gestor de la infraestructura debería elaborar un sistema de evaluación de taludes del que se determinara un orden objetivo de rehabilitación de los distintos taludes en función del peligro que representan para la circulación ferroviaria. Destinatario: Agencia de Seguridad del Tráfico Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

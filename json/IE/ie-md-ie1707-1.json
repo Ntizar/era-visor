@@ -1,0 +1,45 @@
+{
+ "id": "ie-md-ie1707-1",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2018/IE1707~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-R002",
+ "titulo": "Colisión de un ICR contra un tope de vía en el Depósito de Mantenimiento de Trenes de Laois, 17 de julio de 2018",
+ "fecha_suceso": "2018-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Depósito de Mantenimiento de Trenes de Laois (LTCD)",
+  "provincia": "Laois",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 14 del patio del LTCD, tras el Desvío 6"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)"
+ ],
+ "resumen": "El 17 de julio de 2018, una unidad InterCity Railcar (ICR 16) fue conducida dentro del Depósito de Mantenimiento de Trenes de Laois sin ningún freno operativo. Los frenos de los cuatro coches estaban aislados y el interruptor automático GWCB disparado impedía que la MMI mostrara dicha condición. Tras varios intentos fallidos de frenado, el ICR 16 impactó contra el tope de vía en la Vía 14 a aproximadamente 14 km/h.",
+ "causa_directa": "El ICR 16 fue conducido sin ningún freno operativo en el tren. Los frenos en los cuatro coches estaban aislados y el interruptor automático GWCB en posición disparada impidió que la MMI indicara el aislamiento de frenos en los coches A.",
+ "causas_sistemicas": "Los procesos formales e informales para el uso de tablillas «No Mover», el etiquetado de vehículos defectuosos y la comunicación de los estados de los trenes no fueron suficientes para notificar al personal del LTCD los problemas con el ICR 16. El conjunto de documentación del LTCD no hacía referencia a las Instrucciones de Asistencia en la Tracción de ICR. Las pruebas de frenos podían dar lecturas correctas sin que hubiera frenos operativos. No se cumplieron las Instrucciones de Asistencia de Remolque del ICR para el movimiento anterior del vehículo.",
+ "recomendaciones": [
+  "Recomendación 2019002-01: IÉ-RU CME debe revisar su SSOW & OI del Depósito de Trenes de Portlaoise y documentos asociados relacionados con la identificación, comunicación y prevención del movimiento de vehículos defectuosos.",
+  "Recomendación 2019002-02: IÉ-RU CME debe revisar el conjunto de documentos del LTCD sobre gestión de trenes en movimiento para asegurar coherencia y referencia adecuada a documentación de apoyo existente.",
+  "Recomendación 2019002-03: IÉ-RU CME debe revisar la formación y competencia de Conductores de CME y Maniobristas Limitados, asegurando que el estacionamiento y movimiento de vehículos se aborden adecuadamente.",
+  "Recomendación 2019002-04: IÉ-RU CME debe ampliar los requisitos de las instrucciones de preparación de vehículos ferroviarios para garantizar que, tras las pruebas, pueda establecerse plenamente el estado de los frenos, incluyendo verificación de interruptores automáticos y aislamientos de freno.",
+  "Recomendación 2019002-05: IÉ-RU CME debería re-instruir al personal sobre el procedimiento correcto para descender de un tren en movimiento.",
+  "Recomendación 2019002-06: IÉ-RU CME debería desarrollar un procedimiento formal para el examen de los vehículos antes de mover un tren que haya quedado desatendido sin entrega directa.",
+  "Recomendación 2019002-07: IÉ-RU CME debería determinar quién tiene las responsabilidades globales del movimiento de trenes dentro de los límites del LTCD y explicar claramente estas responsabilidades en el Curso de Formación de CME y en el SSOW & OI."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

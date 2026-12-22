@@ -1,0 +1,49 @@
+{
+ "id": "uk-324",
+ "pais": "GB",
+ "erail_id": "UK-324",
+ "md_es": "md-es/UK/2007/080731_R162008_Duddeston_10082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "16/2008",
+ "titulo": "Descarrilamiento de dos vagones portacontenedores en Duddeston Junction, Birmingham, 10 de agosto de 2007",
+ "fecha_suceso": "2007-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Duddeston Junction",
+  "provincia": "Birmingham",
+  "pk": null,
+  "linea": null,
+  "texto": "Aparatos de vía 715B, parte de Duddeston Junction, justo fuera del Lawley Street Terminal de Freightliner"
+ },
+ "entidades": [
+  "Freightliner Group Limited",
+  "Network Rail",
+  "Greenbrier",
+  "Porterbrook Leasing"
+ ],
+ "resumen": "El 10 de agosto de 2007, alrededor de las 02:20 h, dos vagones (séptimo y octavo) del tren de mercancías 4O84 descarrilaron en los aparatos de vía 715B de Duddeston Junction, justo fuera del Terminal de Lawley Street de Freightliner. El tren viajaba desde Lawley Street hacia la isla de Grain a menos de 15 mph (24 km/h). Todos los ejes de ambos vagones salieron de la vía y un contenedor cayó sobre una vía adyacente. Nadie resultó herido; se requirió la reparación o sustitución de unos 200 m de vía.",
+ "causa_directa": "El ascenso del labio del riel derecho del eje delantero del vagón 640 262 sobre el riel de cierre derecho de los desvíos 715B como resultado de la interacción entre una combinación de torsiones de la vía no detectada y el vagón cargado de forma desigual.",
+ "causas_sistemicas": "Network Rail desplegó recursos de mantenimiento de la vía de manera que la experiencia pasada indicaba la máxima reducción del riesgo, pero el método de inspección no era capaz de detectar la torsión dinámica desarrollada. Existía una falta de comprensión en varios niveles de Freightliner en cuanto al contenido, uso e interpretación del estándar de carga MIE 0767. La distribución desigual de la carga no fue detectada ni corregida antes de la partida del tren.",
+ "recomendaciones": [
+  "Desarrollar sistemas de detección automática de vagones de contenedores cargados desigualmente en longitudinal (destinatario: Freightliner)",
+  "Mejorar la comprensión y aplicación de los estándares de carga por parte del personal de carga (destinatario: Freightliner)",
+  "Mejorar la presentación documental de las configuraciones de carga permitidas para vagones de contenedores, modificando MIE 0767 (destinatario: Freightliner)",
+  "El Grupo de Conformidad de Vehículos de Network Rail debería establecer procedimientos para considerar el rango completo de cargas y distribuciones al evaluar resistencia al descarrilamiento durante la aprobación de vagones (destinatario: Network Rail VCG)",
+  "Freightliner debería definir sin ambigüedades a fabricantes y organismos de aprobación el rango completo de cargas y distribuciones esperadas al adquirir vagones (destinatario: Freightliner)",
+  "Freightliner debería hacer reevaluar el rendimiento de descarga de ruedas del vagón FEA-B considerando el rango completo de condiciones de carga permitidas (destinatario: Freightliner)",
+  "Freightliner debería actuar en consecuencia y cerrar el NIR 2084 (destinatario: Freightliner)",
+  "Network Rail debería enmendar la sección 11.4.2 de NR/SP/TRK/001 para aclarar el régimen de zonas no cubiertas por vehículos de medición operadas a menos de 20 mph (destinatario: Network Rail)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-08-10",
+ "titulo_erail": "Train derailment, 10/08/2007, Lawley Street in Birmingham (United Kingdom)",
+ "ubicacion_erail": "Lawley Street in Birmingham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

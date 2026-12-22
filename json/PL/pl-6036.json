@@ -1,0 +1,51 @@
+{
+ "id": "pl-6036",
+ "pais": "PL",
+ "erail_id": "PL-6036",
+ "md_es": "md-es/PL/2019/PL-6036 - Raport 5 2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/5/2020",
+ "titulo": "Incidente ferroviario categoría C41 en estación Złocieniec por despacho de tren a vía errónea, línea 210 Chojnice – Runowo Pomorskie",
+ "fecha_suceso": "2019-07-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Złocieniec",
+  "provincia": null,
+  "pk": "114,131",
+  "linea": "línea ferroviaria n.º 210 Chojnice – Runowo Pomorskie",
+  "texto": "Estación de Złocieniec, vía n.º 2, pk 114,131, tramo Złocieniec – Jankowo Pomorskie"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A."
+ ],
+ "resumen": "El 30 de julio de 2019 a las 16:53 se produjo un incidente ferroviario de categoría C41 en la estación de Złocieniec, en la línea 210 Chojnice – Runowo Pomorskie. El tren APM 88247 fue despachado desde la estación hacia la vía de tráfico nº 2 en lugar de la vía nº 1 del tramo Złocieniec – Jankowo Pomorskie, circulando contra la autorización recibida. La causa directa fue el despacho del tren por una vía incorrecta, originado por la preparación errónea del itinerario por parte del operador de la estación de enclavamiento y la falta de verificación por el jefe de circulación.",
+ "causa_directa": "El despacho desde la estación Złocieniec del tren APM 88247 a la vía de tráfico nº 2 en lugar de a la vía de tráfico nº 1 del tramo Złocieniec – Jankowo Pomorskie.",
+ "causas_sistemicas": "Inconsistencia en la Instrucción Ir-1: el § 64 apartado 2 impone obligaciones al jefe de tren en materia de seguridad de la circulación, pero el § 58 apartado 2 no establece la forma de transmitir el contenido de las órdenes escritas mediante los dispositivos de radioenlace ferroviario al jefe de tren.",
+ "recomendaciones": [
+  "Los gestores de infraestructura ferroviaria verificarán en 3 meses los dispositivos mecánicos modernizados con señalización luminosa respecto al cumplimiento del § 47 apart. 7 de la Instrucción Ie-4, corrigiendo anomalías detectadas.",
+  "PKP PLK S.A. garantizará el cumplimiento del § 47 apart. 7 de la Instrucción Ie-4 en modernizaciones realizadas y futuras de dispositivos mecánicos.",
+  "PKP PLK S.A. incluirá en sus controles internos las cuestiones relativas a reglamentos temporales de circulación durante obras de inversión, en cuanto a la garantía de la seguridad ferroviaria.",
+  "Los gestores de infraestructura ampliarán la obligación de precintar los botones dPo del bloqueo lineal automático de relés semiautomático, independientemente del funcionamiento del contador.",
+  "PKP PLK S.A. modificará la Instrucción Ir-1 (§ 28) añadiendo normas sobre maniobra del bloqueo inicial por el encargado de cambio solo por orden del responsable de circulación durante la anunciación telefónica de trenes.",
+  "Gestores de infraestructura y operadores ferroviarios realizarán sincronización regular con el tiempo real de los tiempos internos en registradores de llamadas, sistemas informáticos y otros dispositivos de registro.",
+  "PKP PLK S.A. modificará la Instrucción Ir-1 relativa a órdenes escritas mediante dispositivos de comunicación al jefe de tren que no se encuentre en la cabina del maquinista.",
+  "PKP PLK S.A. modificará la Instrucción Ir-1 (§ 58 apart. 4 punto 2) añadiendo la indicación del número de la vía de tramo a la que sale el tren en la casilla 4 «Otros» de la orden escrita «S»."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-30",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 30-07-19, section Zlocieniec - Jankowo Pomorskie (Poland)",
+ "ubicacion_erail": "section Zlocieniec - Jankowo Pomorskie",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.5278737,
+ "lng": 16.0187029,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Złocieniec",
+ "estacion": "Złocieniec"
+}

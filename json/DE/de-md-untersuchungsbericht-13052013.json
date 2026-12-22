@@ -1,0 +1,38 @@
+{
+ "id": "de-md-untersuchungsbericht-13052013",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_13052013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-05/061-3323",
+ "titulo": "Descarrilamiento del tren LPF 178 al salir de la estación central de Berlín por cancelación prematura de vía de acceso",
+ "fecha_suceso": "2013-05-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Berlín Hauptbahnhof",
+  "provincia": null,
+  "pk": "1400",
+  "linea": null,
+  "texto": "Vía 5, punto de aguja 51W102, sentido salida de la estación"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 13 de mayo de 2013, el tren LPF 178 (operado por DB Fernverkehr AG) descarriló a las 11:30 h al salir de la estación central de Berlín. El descarrilamiento se produjo al atravesar el punto de aguja 51W102 mientras este cambiaba de posición tras la cancelación prematura de la vía de acceso por parte del responsable de tráfico local (özF). La locomotora y dos vagones descarrilaron con todos sus bogies, y un tercer vagón con el bogie delantero. El conductor resultó herido leve (shock); los daños materiales ascendieron a aproximadamente 1.135.000 euros.",
+ "causa_directa": "El responsable de tráfico local (özF) canceló la vía libre entre las señales 51ZU5 y 51P28 antes de que el LPF 178 hubiera superado el punto final de la vía libre en el punto de cruce 51W101, provocando que el punto de aguja 51W102 cambiara de posición mientras el tren lo atravesaba.",
+ "causas_sistemicas": "El özF utilizó la lupa BL2 en lugar de la BL1, que no mostraba el punto final de composición del tren, lo que le impidió visualizar correctamente la posición del LPF 178. Además, la vía de acceso no estaba fijada (indicador FÜM parpadeante), lo que permitió cancelar manualmente esa sección sin necesidad de tecla auxiliar. Se concluye que fue un error de manejo individual, no un fallo sistémico.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

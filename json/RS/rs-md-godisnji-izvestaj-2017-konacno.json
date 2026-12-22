@@ -1,0 +1,49 @@
+{
+ "id": "rs-md-godisnji-izvestaj-2017-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/Godisnji Izvestaj 2017_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Informe anual 2017 del CIAS de Serbia sobre investigaciones de accidentes e incidentes ferroviarios",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Serbia",
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Infraestructura Ferroviaria de Serbia (IŽS) a.d.",
+  "Dirección de Ferrocarriles de Serbia",
+  "Ministerio de Construcción, Transporte e Infraestructura (MGSI)",
+  "Centro de Investigación de Accidentes en el Transporte (CIAS)",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "Informe anual 2017 del CIAS de Serbia que recopila las investigaciones iniciadas y finalizadas en ese año en el ámbito del transporte ferroviario. Se describen siete investigaciones iniciadas (descarrilamientos, colisiones en paso a nivel, rotura de tren) y un informe finalizado correspondiente al descarrilamiento del tren n.º 62946 el 16.08.2017 entre las Bifurcaciones «B» y «K» en la línea Belgrado clasificación «A» – Resnik. El informe detalla las causas del accidente, las recomendaciones de seguridad emitidas y el estado de las medidas adoptadas por las entidades implicadas.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "RS_01/17: La Dirección de Ferrocarriles debe definir en el Reglamento vigente sobre condiciones técnicas y mantenimiento del sobreelevado los estados límite de los elementos del sobreelevado y subrasante que requieren eliminación inmediata o cierre de la vía al tráfico.",
+  "RS_02/17: La Dirección de Ferrocarriles debe definir en el Reglamento vigente los criterios para los períodos en los que deben realizarse reparaciones medias en el sobreelevado de las vías.",
+  "БП_03/17: IŽS a.d. debe modificar y complementar la Instrucción 339 sobre criterios únicos para el control del estado de las vías en la red JŽ, en consonancia con las disposiciones de 1989 y los estándares SRPS EN 13848.",
+  "БП_04/17: IŽS a.d. debe regular internamente que ante cualquier interrupción en la continuidad de la medición con carros medidores se realice obligatoriamente una inspección del estado del superestructura en la zona afectada.",
+  "БП_05/17: IŽS a.d. debe realizar una evaluación de riesgos del tráfico en la línea principal Belgrado clasificación «A» – Rasputnica «B» – Rasputnica «K» – Resnik, dado el mantenimiento inadecuado de la vía, traviesos y material de fijación.",
+  "БП_06/17: Srbija Kargo a.d. debe impartir formación extraordinaria al personal de tracción para que, tras el disparo de protección, verifique visualmente desde la cabina el estado del tren y eventuales deslizamientos.",
+  "БП_07/17: MGSI, Sector de inspección, Grupo de asuntos de inspección ferroviaria, debe realizar una inspección extraordinaria del estado de la infraestructura ferroviaria en la línea Belgrado Ranžirna «A» – Rasputnica «B» – Rasputnica «K» – Resnik."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

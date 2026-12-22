@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2018-1309-5-zj-alairt-25-10-18-orosh-za",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-1309-5_zj_alairt 25-10-18, Orosháza.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-1309-5",
+ "titulo": "Colisión entre tren de pasajeros y turismo en el paso a nivel AS 1301 entre Székkutas y Orosháza (Hungría)",
+ "fecha_suceso": "2018-10-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Hódmezővásárhely–Békéscsaba",
+  "texto": "Paso a nivel AS 1301 entre las estaciones de Székkutas y Orosháza, protegido por semáforo de barrera y barrera semiautomática"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren de pasajeros n.º 7706, que circulaba según horario entre Hódmezővásárhely y Békéscsaba, colisionó con un turismo en el paso a nivel AS 1301 situado entre las estaciones de Székkutas y Orosháza. El conductor del turismo, afectado por el deslumbramiento del sol ponente, no percibió la señalización del paso a nivel ni al tren que se aproximaba, y atravesó la barrera cerrada. Los cuatro ocupantes del turismo fallecieron en el lugar. El coche motor resultó dañado en medida menor en su extremo.",
+ "causa_directa": "El conductor del turismo, deslumbrado por el sol ponente que se encontraba exactamente en el horizonte en su dirección de marcha, no percibió la señal luminosa intermitente roja ni la posición cerrada de la barrera, y entró en el paso a nivel rodeando la barra bajada.",
+ "causas_sistemicas": "El efecto de deslumbramiento solar no se produjo de forma repentina sino que existía desde antes de la aproximación al paso a nivel, lo que daba tiempo suficiente al conductor para adaptar su velocidad y ser consciente de las condiciones de tráfico. La señalización del paso a nivel era visible y funcionaba correctamente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-10-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

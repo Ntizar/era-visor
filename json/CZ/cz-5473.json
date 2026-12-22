@@ -1,0 +1,37 @@
+{
+ "id": "cz-5473",
+ "pais": "CZ",
+ "erail_id": "CZ-5473",
+ "md_es": "md-es/CZ/2017/CZ 27.10.2017 ZZ DPO.odt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3836/2017/DI",
+ "titulo": "Colisión de un tranvía de la línea 915011 con un tranvía detenido de la línea 915004 en Ostrava, entre las paradas Třebovická y Zahrádky",
+ "fecha_suceso": "2017-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrava",
+  "pk": null,
+  "linea": "Línea n.º 03 «Ostrava – Poruba»",
+  "texto": "Vía n.º 2, entre las paradas Ostrava, Třebovice, Třebovická y Ostrava, Svinov, Zahrádky, sentido bucle Vřesinská – 17. listopadu – Opavská – 28. října – Nám. Republiky"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s."
+ ],
+ "resumen": "El 27 de octubre de 2017 a las 5:16 h, un tranvía de la línea n.º 11 (servicio 105) colisionó con un tranvía detenido de la línea n.º 4 (servicio 104) en la vía n.º 2 de la línea n.º 03 «Ostrava – Poruba», entre las paradas Třebovická y Zahrádky. El tranvía posterior impactó al detenido a una velocidad de 28,9 km/h, a solo 14,3 m de distancia, cuando el conductor del tranvía detenido ya había frenado tras otro tranvía parado. El resultado fue de 14 heridos (pasajeros) y daños por 3 002 513 Kč.",
+ "causa_directa": "No detención del tranvía de la línea n.º 915011, servicio 105, ante el tranvía detenido de la línea n.º 915004, servicio 104.",
+ "causas_sistemicas": "El conductor del tranvía de la línea n.º 11, servicio 105, no condujo a distancia mutua según las condiciones de visibilidad respecto del tranvía anterior, y no se dedicó plenamente a la conducción por motivos no determinados ni especificables. La Inspección Ferroviaria no constató causa sistémica derivada del marco legal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-10-27",
+ "titulo_erail": "Trains collision, 27-10-17, tram track between Trebovická and Zahrádky tram stops in Ostrava (Czech Republic)",
+ "ubicacion_erail": "tram track between Trebovická and Zahrádky tram stops in Ostrava",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

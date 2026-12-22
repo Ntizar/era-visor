@@ -1,0 +1,37 @@
+{
+ "id": "cz-md-zz-konecna-verze-vitkovice-290911",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_konecna_verze_Vitkovice-290911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2900/2011/DI",
+ "titulo": "Colisión de locomotora de maniobras con puerta cerrada del taller en apartadero VÍTKOVICE Doprava, a. s.",
+ "fecha_suceso": "2011-09-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "VÍTKOVICE Doprava, a. s.",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Apartadero VÍTKOVICE Doprava, a. s., vía n.º D11, zona del taller (LD)"
+ },
+ "entidades": [
+  "VÍTKOVICE Doprava, a. s."
+ ],
+ "resumen": "Una locomotora de maniobras HDV 729.617-1, conducida a distancia por el maquinista en modo DO con equipo DOL 850, superó las señales fijas de maniobra «Maniobra prohibida» colocadas en las puertas cerradas del taller (nave LD) y colisionó contra ellas a 4,2 km/h. El HDV rompió las puertas y entró parcialmente en la nave sin descarrilar. Como consecuencia de la colisión, el maquinista sufrió lesiones graves con resultado de muerte. El suceso se clasificó como accidente grave según la legislación nacional checa.",
+ "causa_directa": "El maquinista no respetó ni detuvo el HDV delante de las señales fijas de maniobra con la indicación «Maniobra prohibida» colocadas en las puertas cerradas de la nave LD en la vía n.º D11.",
+ "causas_sistemicas": "Error inconsciente o secuencia de errores inconscientes del factor humano (maquinista), derivados de la falta de atención, falta de concentración o indisposición sanitaria momentánea. Se constató además un defecto en el algoritmo del software del equipo DOL 850 que impedía el desfrenado progresivo del freno de aplicación directa, no detectado por el operador ni por el maquinista.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

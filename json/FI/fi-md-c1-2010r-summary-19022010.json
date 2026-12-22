@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-c1-2010r-summary-19022010",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/C1_2010R_Summary_19022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Vuelco de cinco vagones tanque durante maniobras en la terminal de descarga de Neste Oil Oyj en Kilpilahti",
+ "fecha_suceso": "2010-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kilpilahti",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 204 de la terminal de descarga de Neste Oil Oyj en Kilpilahti, Finlandia"
+ },
+ "entidades": [
+  "Neste Oil Oyj"
+ ],
+ "resumen": "El 19 de febrero de 2010, cinco vagones tanque empujados por una unidad de maniobra chocaron contra un tope de barrera de riel en la vía 204 de la terminal de descarga de Neste Oil Oyj en Kilpilahti, Finlandia. El primer vagón de barrera cayó por el terraplén golpeando una tubería de gas, y los tres vagones rusos con gasolina industrial se descarrilaron. Ni la tubería ni los vagones sufrieron fugas, pero los vagones con gasolina industrial tuvieron que vaciarse antes de iniciar los trabajos de despeje.",
+ "causa_directa": "Omisión por parte del jefe de maniobras de escoltar los vagones durante todo el trayecto de empuje (3 km), confiando indebidamente en que había espacio suficiente en la vía.",
+ "causas_sistemicas": "El jefe de maniobras estaba en su tercer turno de noche consecutivo y muy cansado; era su primer turno como jefe de maniobras independiente en Kilpilahti; no había recibido formación suficiente para actuar como jefe de maniobras en la terminal de descarga; las condiciones térmicas adversas (calor al desenganchar frenos y frío durante el largo trayecto de empuje) influyeron en su desempeño.",
+ "recomendaciones": [
+  "Que las filas largas y pesadas de vagones deban ser remolcadas (no empujadas) hacia la terminal de descarga en Kilpilahti.",
+  "Que la orientación laboral se lleve a cabo de modo que la persona en formación acompañe a la unidad de maniobra como miembro adicional de la tripulación, para familiarizarse con las funciones de jefe de maniobras.",
+  "Que se facilite un plan de orientación y una tarjeta de formación de orientación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "bg-10064",
+ "pais": "BG",
+ "erail_id": "BG-10064",
+ "md_es": "md-es/BG/2020/BG-10064-Final report 44094 20.04.21.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora eléctrica n.º 44094 del tren rápido n.º 3621 entre las estaciones de Chernograd y Aytos (Bulgaria)",
+ "fecha_suceso": "2020-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "254+200",
+  "linea": "Chernograd–Aytos",
+  "texto": "Vía n.º 1, entre las estaciones de Chernograd y Aytos, en dirección Sofía-Burgas"
+ },
+ "entidades": [
+  "BDZ PS Ltd.",
+  "SE NRIC"
+ ],
+ "resumen": "El 28/09/2020, el tren rápido n.º 3621, operado por BDZ Passenger Services con la locomotora eléctrica n.º 44094, circulaba entre las estaciones de Chernograd y Aytos cuando la tripulación percibió olor a humo en el compartimento motor. El maquinista detuvo el tren a las 13:07 h e intentó activar el sistema de extinción de incendios, que no funcionó; los extintores portátiles tampoco fueron efectivos debido al denso humo. Se evacuaron a los 35 pasajeros hacia el último vagón y llegó un camión de bomberos a las 13:30 h. No hubo heridos ni daños a la infraestructura, pero la locomotora quedó destruida.",
+ "causa_directa": "Explosión de los condensadores de los grupos R-C de la primera unidad rectificadora 220 que alimenta el motor del compresor 234, provocada por el aumento de temperatura debida a una refrigeración deficiente y la reducción de tensión en la catenaria, lo que incrementó las corrientes y la carga térmica hasta que los condensadores reventaron e incendiaron el armario rectificador.",
+ "causas_sistemicas": "Refrigeración deficiente de los ventiladores de la unidad rectificadora (factor subjetivo del maquinista al desconectar la ventilación y posible manipulación del relé Y3). Bajos valores de tensión media en la catenaria registrados antes y en el momento de la ignición, fuera de norma, que agravaron el calentamiento.",
+ "recomendaciones": [
+  "Recomendación 1 – Destinatario: BDZ PS Ltd. Revisar el esquema de control de los ventiladores en la locomotora para excluir la interferencia del factor subjetivo (maquinista), observando los requisitos del Reglamento LS 0103/01.01.1979 §13 y del Reglamento PLS 127/05 §13.",
+  "Recomendación 2 – Destinatario: BDZ PS Ltd. Restringir el acceso para la acción forzada del relé electrónico de control de tensión de los ventiladores Y3 mediante sellado obligatorio y controles periódicos programados de su aptitud y funcionalidad.",
+  "Recomendación 3 – Destinatario: SE NRIC Realizar inspecciones de las instalaciones y dispositivos de alimentación eléctrica de tracción para detectar y eliminar fallos que conduzcan a baja tensión de suministro en la catenaria durante el movimiento de trenes en el tramo Zimnitsa–Aytos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-09-28",
+ "titulo_erail": "Fire in RS, 28-09-2020, between the stations Chernograd - Aytos, Bulgaria",
+ "ubicacion_erail": "between the stations Chernograd - Aytos on track № 1 at km 254 +200",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

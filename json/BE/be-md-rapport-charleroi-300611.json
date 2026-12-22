@@ -1,0 +1,42 @@
+{
+ "id": "be-md-rapport-charleroi-300611",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/rapport_Charleroi-300611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Cuasi colisión frontal entre trenes de pasajeros en la estación de Charleroi por sobrepasada de señal de parada",
+ "fecha_suceso": "2011-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Charleroi",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Salida del Taller de Charleroi, señal IY-H.20, andén VII, dirección a Binche"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El tren ME3916 sale de los talleres de Charleroi en maniobra reducida (petit mouvement). A la altura de la señal de salida IY-H.20 se encuentra un cocodrilo de prueba no acoplado a la señal que provoca un error de interpretación por parte del maquinista, quien continúa en maniobra normal sin respetar la señalización de maniobra reducida y sobrepasa la pequeña señal de parada GY-H.20 cerrada. Al acercarse al andén VII ve el tren de viajeros E3836 en la misma vía y aplica frenado de emergencia, deteniéndose a unos cincuenta metros. Se evitó la colisión frontal, pero el tren había superado el punto peligroso en 337 metros.",
+ "causa_directa": "El maquinista sobrepasó la pequeña señal de parada GY-H.20 cerrada debido a un error de interpretación provocado por un cocodrilo de prueba instalado junto a la señal de salida IY-H.20, que encendió la lámpara MEMOR induciendo una representación mental errónea de circulación en gran movimiento con señalización doble amarilla.",
+ "causas_sistemicas": "Ergonomía inadecuada de la cabina de conducción: no existe ningún sistema para advertir al maquinista del régimen de pequeño movimiento ni del cruce de una señal de parada pequeña cerrada. Las señales de parada pequeñas no están equipadas con TBL1+, por lo que no se activó el frenado automático. Ausencia de controles y de recuperación de la situación. Los informes de investigación internos de Infrabel y SNCB no incluyen análisis sistémico y organizativo de las barreras de seguridad.",
+ "recomendaciones": [
+  "Recomendación 1: Adoptar medidas de atenuación del riesgo de sobrepasada de señales de parada pequeñas en maniobras de pequeño movimiento (dotación de sistemas de advertencia en cabina y/o equipar señales de parada pequeñas con TBL1+). Destinatario: actores interesados / SSICF.",
+  "Recomendación 2: La Autoridad de Seguridad debería asegurarse de que el gestor de infraestructura y la empresa ferroviaria estructuran los informes de investigación para que aparezca el análisis sistémico y organizativo. Destinatario: SSICF.",
+  "Recomendación 3: La Autoridad de Seguridad debería asegurarse de que el gestor de infraestructura y la empresa ferroviaria tienen y ponen en práctica un procedimiento de decisión para la apertura de una investigación a fondo de cuasiaccidentes. Destinatario: SSICF."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se produjeron otros dos incidentes del mismo tipo entre 2009 y 2012. El incidente no responde a la definición de accidente grave según el artículo 44 de la ley del 19 de diciembre de 2006. Infrabel desplazó y duplicó el cocodrilo de prueba. SNCB solicitó la modificación de ubicación del cocodrilo y prevé contratar cuatro investigadores adicionales.",
+ "fecha": "2011-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "dk-md-20090919-soderup",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2009/20090919_Soderup.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "610-000047",
+ "titulo": "Atropello de un camión en paso a nivel 105 (Bukkerupvej) por el tren 2500 entre Tølløse y Hvalsø",
+ "fecha_suceso": "2009-09-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tølløse",
+  "provincia": null,
+  "pk": null,
+  "linea": "Tølløse–Hvalsø",
+  "texto": "Paso a nivel 105, Bukkerupvej, entre Tølløse y Hvalsø"
+ },
+ "entidades": [
+  "Banedanmark"
+ ],
+ "resumen": "El sábado 19.09.2009 a las 06:53, el tren 2500 atropelló un camión que se encontraba detenido en el paso a nivel 105 (Bukkerupvej), entre Tølløse y Hvalsø. El tren circulaba a unos 101 km/h cuando el personal de la locomotora observó el camión y se inició una frenada de emergencia. La cabina del camión fue alcanzada, se incendió y el primer vagón quedó brevemente envuelto en llamas. Ambos ejes del bogie delantero se descarrilaron a unos 70 m del paso a nivel y el tren se detuvo con el extremo delantero a unos 200 m. La barrera, la señal de aviso y la instalación del paso a nivel fueron destruidas.",
+ "causa_directa": "El camión fue frenado demasiado tarde y atravesó una de las barreras para detenerse a continuación en el propio paso a nivel. No fue posible determinar qué factores condujeron a la detención demasiado tardía del camión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6119686,
+ "lng": 11.7732185,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tølløse",
+ "estacion": "Tølløse"
+}

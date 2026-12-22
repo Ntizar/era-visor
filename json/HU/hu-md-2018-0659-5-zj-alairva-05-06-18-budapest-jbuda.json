@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2018-0659-5-zj-alairva-05-06-18-budapest-jbuda",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-0659-5_zj_alairva 05-06-18, Budapest, Újbuda.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0659-5",
+ "titulo": "Descarrilamiento de tranvía Combino en el desvío K 1032 de la estación terminal de Újbuda-központ (Budapest)",
+ "fecha_suceso": "2018-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Újbuda-központ",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "4",
+  "texto": "Desvío K 1032 sz., salida de la estación terminal de tranvía Újbuda-központ"
+ },
+ "entidades": [
+  "BKV Zrt. (Budapesti Közlekedési Zrt.)",
+  "KBSZ"
+ ],
+ "resumen": "El 5 de junio de 2018 a las 15:27, un tranvía tipo Combino (nº 2033) de la línea 4 salió de la estación terminal de Újbuda-központ y descarriló en el desvío K 1032. La causa fue la rotura por fatiga del trinquete corto del mecanismo del desvío durante el paso del vehículo, lo que provocó la pérdida de fijación del raíl de la aguja y el descarrilamiento del tercer bogie. No hubo lesiones personales ni daños materiales graves, pero se produjo una importante perturbación del tráfico.",
+ "causa_directa": "La rotura repentina por fatiga del trinquete corto del desvío K 1032 sz. durante el paso del tranvía provocó la pérdida de fijación del raíl de la aguja, que se abrió bajo vibraciones permitiendo que el tercer bogie avanzara en dirección recta y descarrilara.",
+ "causas_sistemicas": "Los métodos de inspección visual no son adecuados para detectar la rotura por fatiga interna del trinquete; no existe prescripción tecnológica para la inspección del trinquete más allá de la revisión visual; la sustitución periódica tampoco puede basarse en una vida útil estándar dada la gran variabilidad del desgaste.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-06-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4728946,
+ "lng": 19.0459836,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Újbuda-központ",
+ "estacion": "Újbuda-központ"
+}

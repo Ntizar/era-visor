@@ -1,0 +1,43 @@
+{
+ "id": "dk-1310",
+ "pais": "DK",
+ "erail_id": "DK-1310",
+ "md_es": "md-es/DK/2011/DK 07.11.2011 20111107_IC4_train_set_passed_signal_at_danger_at_Marslev_a (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 611-2011-23",
+ "titulo": "Conjunto de tren IC4 pasó una señal en peligro en Marslev (Dinamarca)",
+ "fecha_suceso": "2011-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Marslev",
+  "provincia": null,
+  "pk": null,
+  "linea": "Copenhague Central – Jutlandia",
+  "texto": "Aproximadamente 651 m después de la estación de Marslev, tras pasar la estación de Ullerslev"
+ },
+ "entidades": [
+  "DSB",
+  "RailNetDenmark (Banedanmark)"
+ ],
+ "resumen": "El 7 de noviembre de 2011, el tren L 47, un conjunto IC4 operado en solitario con destino a Jutlandia, pasó una señal AM en peligro en Marslev. El tren empleó aproximadamente 2.800 metros para frenar desde 180 km/h hasta detenerse, parando a 374 metros detrás del tren de mercancías que precedía. Las investigaciones revelaron que el sistema de frenado no funcionaba correctamente en condiciones de adherencia reducida: las ruedas se bloqueaban y la distancia recorrida no se registraba adecuadamente. Se encontraron varias averías físicas y de software en el sistema de frenado y en el sistema WSP.",
+ "causa_directa": "Las vías resbaladizas provocaron una adherencia muy reducida entre rueda y raíl, lo que causó el bloqueo de las ruedas durante el frenado y una distancia de frenado excesivamente larga, impidiendo que el tren se detuviera antes de la señal en peligro.",
+ "causas_sistemicas": "Las normas aplicables para la aprobación de sistemas de frenado no cubrían todas las condiciones previsibles en la operación diaria, incluidas las condiciones de adherencia muy reducida. El sistema WSP no era capaz de identificar la velocidad real ni evitar el bloqueo de las ruedas en esas condiciones. El tren no podía registrar correctamente la distancia recorrida ni la velocidad real. Se encontraron averías físicas y de software en el sistema de frenado. La formación de maquinistas no abordaba suficientemente la conducción en condiciones de raíles resbaladizos.",
+ "recomendaciones": [
+  "La Agencia Ferroviaria Europea (ERA) debe garantizar que las normas internacionales para la aprobación de sistemas de frenado se revisen de modo que la funcionalidad acumulada del sistema de frenado se documente en todas las aplicaciones del material rodante, incluidas las condiciones de adherencia probables en la operación diaria.",
+  "La Autoridad de Transporte de Dinamarca (Trafikstyrelsen) debe garantizar que las normas nacionales para la aprobación de sistemas de frenado se revisen de modo que la funcionalidad acumulada se documente en todas las aplicaciones y condiciones de operación y adherencia probables en la operación diaria.",
+  "La Autoridad de Transporte de Dinamarca debe garantizar que la potencia de frenado se documente en todas las aplicaciones del material rodante, incluidas las condiciones de adherencia que puedan preverse en la operación diaria.",
+  "La Autoridad de Transporte de Dinamarca debe garantizar que el tipo de tren IC4 registre datos correctos respecto a la distancia realmente recorrida y la velocidad real, también en condiciones de adherencia reducida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-11-07",
+ "titulo_erail": "Spad, 07-11-11, Open line near Marslev, Funen (Denmark)",
+ "ubicacion_erail": "Open line near Marslev, Funen",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

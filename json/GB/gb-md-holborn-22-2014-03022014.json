@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-holborn-22-2014-03022014",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2014/Holborn_22_2014_03022014.md",
+ "modelo": "qwen4-max",
+ "expediente": "22/2014",
+ "titulo": "Pasajera arrastrada unos diez metros por un tren en la estación de Holborn (Londres) al quedar su bufanda atrapada en las puertas",
+ "fecha_suceso": "2014-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Holborn",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Piccadilly",
+  "texto": "Andén en dirección oeste de la línea Piccadilly, frente al acceso más cercano a la parte trasera de los trenes; primer juego de puertas dobles del cuarto vehículo desde la cabeza del tren 237"
+ },
+ "entidades": [
+  "London Underground Limited (LUL)",
+  "Rail Accident Investigation Branch (RAIB)",
+  "Office of Rail Regulation"
+ ],
+ "resumen": "Sobre las 19:00 horas del 3 de febrero de 2014, en el andén en dirección oeste de la línea Piccadilly de la estación de Holborn (centro de Londres), una pasajera llegó al andén justo cuando se cerraban las puertas del tren 237 y se detuvo al advertirlo; el extremo de la bufanda que llevaba al cuello quedó atrapado entre las hojas de la puerta. El SATS había dado ya la señal con la vara para iniciar el cierre y, cinco segundos después de completarse éste, el operador del tren puso el tren en marcha sin percatarse del atrapamiento, arrastrando a la pasajera unos diez metros por el andén. El asistente de estación (SATS) saltó hacia ella y la agarró, la pasajera cayó al suelo y la bufanda se desenrolló de su cuello, siendo llevada al túnel por el tren. La pasajera sufrió lesiones en el cuello y la espalda y fue trasladada al hospital; el tren continuó en servicio hasta Gloucester Road, donde fue retirado. La investigación concluyó que la fuerza necesaria para liberar la bufanda probablemente era inferior al máximo de la norma de LUL, pero difícil de ejercer por una persona sorprendida y arrastrada.",
+ "causa_directa": "La bufanda de la pasajera quedó atrapada en las puertas del tren que se cerraban y el operador del tren, sin percibirlo, puso el tren en marcha, arrastrándola a lo largo del andén.",
+ "causas_sistemicas": "El papel del SATS está vinculado a la salida segura de los trenes, pero el equipo y los procedimientos asociados no le permiten intervenir eficazmente en una emergencia para detener el tren; el sistema de detección de obstrucciones de las puertas no detecta objetos finos como una bufanda y permite la tracción; el operador del tren no puede ver el andén una vez el tren ha comenzado a moverse; la pasajera estaba junto a las puertas durante el cierre y no pudo retirar la bufanda antes ni después de iniciarse la marcha.",
+ "recomendaciones": [
+  "London Underground Ltd: dotar al personal que actúa como Station Assistant (Train Services) (SATS) de un medio eficaz para alertar al operador del tren de una situación peligrosa surgida tras dar la señal de inicio del cierre de puertas y antes de que el tren se ponga en marcha, considerando que agitar ambas manos puede no ser suficientemente visible en un andén concurrido.",
+  "London Underground Ltd: revisar cómo se describe el papel del SATS en el Rule Book 8 y otros documentos de la empresa, para enfatizar adecuadamente su deber de responder rápidamente a sucesos peligrosos durante el proceso de salida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Acción ya adoptada comunicada por LUL: su equipo de Aprendizaje Operativo de Red modificó los cursos de formación del personal que trabaja en el borde del andén para concienciar sobre cómo señalar rápidamente al operador del tren que no inicie la marcha ante emergencias. Antecedente mortal similar en el mismo andén el 21 de octubre de 1997 (niño de nueve años arrastrado por un cordón de anorak atrapado).",
+ "fecha": "2014-02-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5176447,
+ "lng": -0.1193216,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holborn",
+ "estacion": "Holborn"
+}

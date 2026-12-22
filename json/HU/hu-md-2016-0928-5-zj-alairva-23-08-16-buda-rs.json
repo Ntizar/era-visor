@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2016-0928-5-zj-alairva-23-08-16-buda-rs",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0928-5_zj_alairva_23-08-16 - Budaörs.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0928-5",
+ "titulo": "Suceso ferroviario imprevisto en la estación de Budaörs: unidad de maniobras cortó itinerario de tren de mercancías",
+ "fecha_suceso": "2016-08-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Budaörs",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Budaörs, vía X, corte del desvío n.º 13/a sobre el itinerario de entrada del tren de mercancías 44327 a la vía V"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "En la estación de Budaörs, una unidad de maniobras se puso en marcha sin autorización desde la vía X, avanzando empujada, y cortó el desvío n.º 13/a invadiendo el itinerario de entrada del tren de mercancías n.º 44327. El maquinista del tren de mercancías frenó de emergencia al detectar la composición empujada en su ruta. Ambas formaciones se detuvieron a unos 200 metros de distancia. No hubo lesiones personales ni daños en material rodante, pero el desvío 13/a sufrió daños menores y se produjeron retrasos significativos en el tráfico (13 trenes de pasajeros con 156 minutos de retraso). La causa fue atribuida a un factor humano del jefe de maniobras, que malinterpretó una conversación con el agente de tráfico.",
+ "causa_directa": "El jefe de maniobras dio permiso al maquinista para iniciar el empuje sin haber recibido una autorización inequívoca del agente de tráfico, y detectó tarde la posición incorrecta del desvío n.º 13 durante el empuje.",
+ "causas_sistemicas": "El personal de maniobras no realizó la prueba de freno prescrita antes de iniciar la maniobra; si se hubiera realizado, el suceso probablemente no habría ocurrido. La ausencia de dispositivos de seguridad que informen al personal de maniobras sobre el establecimiento y cierre del itinerario de retroceso contribuyó al riesgo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-08-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.447547,
+ "lng": 18.9649545,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budaörs",
+ "estacion": "Budaörs"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "cz-4731",
+ "pais": "CZ",
+ "erail_id": "CZ-4731",
+ "md_es": "md-es/CZ/2014/CZ 16.11.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3641/2014/DI",
+ "titulo": "Daño en la catenaria causado por el pantógrafo del tren R 803 en la estación de Hrušovany u Brna",
+ "fecha_suceso": "2014-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Hrušovany u Brna",
+  "provincia": null,
+  "pk": "125,150",
+  "linea": "Lanžhot st. hranice – Brno hl. n.",
+  "texto": "Vía nacional, estación de ferrocarril Hrušovany u Brna, vía de estación n.º 1, pk 125,150"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizácia štátna (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 16 de noviembre de 2014, a las 6:48 h, el pantógrafo del vehículo diésel-eléctrico (HDV) CZ ČD 91 54 7 362 023-4 que traccionaba el tren regional R 803 sufrió un daño súbito e indeterminado al llegar a la estación de Hrušovany u Brna. El pantógrafo dañado invadió el perfil de circulación de la vía adyacente y embistió contra el pantógrafo de una locomotora que realizaba una maniobra, causando daños materiales por un total de 310 075 Kč. No hubo fallecidos ni heridos.",
+ "causa_directa": "Daño no especificado con mayor precisión y de aparición repentina en el pantógrafo del HDV CZ ČD 91 54 7 362 023-4.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "Al transportista České dráhy, a. s.: instalar en todos los vehículos motrices eléctricos un interruptor final de carrera en el colector para confirmar la posición inferior bloqueada, y equipar progresivamente con técnicas que permitan al maquinista controlar el movimiento del colector (p. ej., cámaras con registro y transmisión).",
+  "Al transportista České dráhy, a. s.: ampliar en los vehículos motrices con coches de mando el registro del velocímetro electrónico para grabar la respuesta del vehículo motriz a las órdenes de control de colectores dadas mediante el conmutador S125 desde el coche de mando.",
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s. o.: elaborar esquemas y realizar formaciones especializadas basadas en experiencias de otros sucesos extraordinarios centradas en la resolución de situaciones de crisis.",
+  "A la Autoridad Ferroviaria: adoptar medidas para garantizar que las recomendaciones del punto 1) se apliquen también a otros transportistas ferroviarios en la República Checa que utilicen vehículos motrices eléctricos.",
+  "A la Autoridad Ferroviaria: adoptar medidas para garantizar que las recomendaciones del punto 2) se apliquen también a otros gestores de vía y transportistas en las vías férreas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-16",
+ "titulo_erail": "Trains collision with an obstacle, 16-11-14, HruÅ¡ovany u Brna station (Czech Republic)",
+ "ubicacion_erail": "HruÅ¡ovany u Brna station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0344633,
+ "lng": 16.5912944,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hrušovany u Brna",
+ "estacion": "Hrušovany u Brna"
+}

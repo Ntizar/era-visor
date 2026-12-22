@@ -1,0 +1,43 @@
+{
+ "id": "cz-4778",
+ "pais": "CZ",
+ "erail_id": "CZ-4778",
+ "md_es": "md-es/CZ/2015/CZ 04.05.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1364/2015/DI",
+ "titulo": "Colisión del tren Os 13659 con tope de vía muerta n.º 105 en la estación de Hanušovice con descarrilamiento de locomotora",
+ "fecha_suceso": "2015-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hanušovice",
+  "provincia": null,
+  "pk": "71,908",
+  "linea": "Hanušovice – Dolní Lipka – Lichkov",
+  "texto": "vía de estación muerta n.º 105 (KSK n.º 105), pk 71,908 (1,806)"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 13659 colisionó con el tope de vía muerta de tierra de la vía de estación n.º 105 en la estación de Hanušovice, provocando el descarrilamiento de la locomotora 95 54 5 810 049-7 por un eje. El suceso ocurrió el 4 de mayo de 2015 a las 8:56 h. No hubo daños a personas; los daños materiales ascendieron a 46 443 Kč. La causa inmediata fue la autorización de entrada del tren sin que la ruta estuviera correctamente establecida.",
+ "causa_directa": "Permiso de entrada del tren Os 13659 en la estación de Hanušovice sin que se hubiera establecido correctamente la ruta (de tren) para dicho tren.",
+ "causas_sistemicas": "No comprobación de la correcta conmutación del par de agujas n.º 1 y 2 en la ruta antes de que el semáforo principal (de entrada) ML autorizara la entrada del tren Os 13659 en la estación de Hanušovice. Deficiencias del gestor de la vía SŽDC en la notificación y registro de averías del aparato de enclavamiento, así como en los procedimientos de comunicación telefónica para la preparación de la vía de circulación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-04",
+ "titulo_erail": "Trains collision with an obstacle, 04-05-15, HanuÅ¡ovice station (Czech Republic)",
+ "ubicacion_erail": "HanuÅ¡ovice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0719273,
+ "lng": 16.9294599,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hanušovice",
+ "estacion": "Hanušovice"
+}

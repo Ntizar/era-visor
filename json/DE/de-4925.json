@@ -1,0 +1,43 @@
+{
+ "id": "de-4925",
+ "pais": "DE",
+ "erail_id": "DE-4925",
+ "md_es": "md-es/DE/2015/Untersuchungsbericht_09.10.2015, Offenburg - Gengenbach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-10/006-3323",
+ "titulo": "Acoplamiento en tope del IRE 4270 tras descarrilamiento en la unión de agujas W802/W801, estación de Gengenbach",
+ "fecha_suceso": "2015-10-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gengenbach",
+  "provincia": null,
+  "pk": "8,550",
+  "linea": "Offenburg – Singen (línea 4250)",
+  "texto": "Unión de agujas W802/W801, sentido Offenburg, a unos 118 km/h con velocidad admisible de 60 km/h"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Regio GmbH"
+ ],
+ "resumen": "El 09.10.2015 a las 12:10 h, el tren IRE 4270 que circulaba de Konstanz a Karlsruhe salió de la estación de Gengenbach (línea 4250) tras una parada no programada para recoger viajeros. El maquinista no percibió correctamente la señal Hp 2 y el indicador Zs 6, acelerando hasta unos 130 km/h y atravesando la unión de agujas W802/W801 a unos 118 km/h cuando la velocidad admisible era de 60 km/h. El cambio repentino de aceleración lateral provocó una sacudida que causó la sobrecompresión entre el segundo coche y el coche de mando, con acoplamiento en tope. Siete viajeros resultaron levemente heridos y la línea Offenburg–Gengenbach estuvo cerrada casi cuatro horas.",
+ "causa_directa": "Insuficiente observación de las señales por parte del maquinista, quien no captó a tiempo la indicación de la señal P 801 (Hp 2) ni el indicador de cambio de vía Zs 6, entrando en la unión de agujas W802/W801 con una velocidad muy excesiva (118 km/h frente a los 60 km/h admisibles).",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Medida adoptada: el maquinista no volvió a ser destinado tras el suceso hasta completar con éxito la formación complementaria.",
+ "fecha": "2015-10-09",
+ "titulo_erail": "Train derailment, 09-10-15, Gengenbach (Germany)",
+ "ubicacion_erail": "Gengenbach",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.4045788,
+ "lng": 8.0101727,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gengenbach",
+ "estacion": "Gengenbach"
+}

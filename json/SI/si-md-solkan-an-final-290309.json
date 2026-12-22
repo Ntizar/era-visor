@@ -1,0 +1,42 @@
+{
+ "id": "si-md-solkan-an-final-290309",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/SOLKAN_AN_FINAL-290309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-12/2009/9",
+ "titulo": "Colisión del tren regional de pasajeros n.º 600 con un vehículo en el paso a nivel PN-87,4, Solkan 1, entre Nova Gorica y Anhovo",
+ "fecha_suceso": "2009-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "87+362",
+  "linea": "Jesenice-Sežana",
+  "texto": "Paso a nivel LC-Solkan 1, pk 87+362, entre las estaciones de Nova Gorica y Anhovo, protegido por señales luminosas de tráfico viario"
+ },
+ "entidades": [
+  "Slovenske železnice d.o.o."
+ ],
+ "resumen": "El 29 de marzo de 2009 a las 05:30, el tren regional de pasajeros n.º 600, que circulaba desde Nova Gorica hacia Jesenice, colisionó con un turismo BMW en el paso a nivel LC-Solkan 1 (pk 87+362). El conductor y el otro ocupante del vehículo fallecieron instantáneamente. La unidad motriz diésel 813-104 descarriló tras la colisión. El paso a nivel estaba protegido por señales luminosas de tráfico vial que funcionaban correctamente.",
+ "causa_directa": "El incumplimiento de la norma de prioridad de paso fue la causa directa de la colisión. El conductor del vehículo no detuvo su coche pese a estar advertido por señales luminosas y acústicas del paso a nivel.",
+ "causas_sistemicas": "La conducción bajo fuerte influencia del alcohol (1,41 g/kg como valor mínimo en sangre) deterioró significativamente las facultades físicas y mentales del conductor. Las condiciones meteorológicas (lluvia intensa, humedad alta) y la visibilidad reducida por la oscuridad nocturna contribuyeron al error de juicio del conductor. Un anterior accidente similar había ocurrido en este mismo paso a nivel el 6 de junio de 2002 sin que se adoptaran medidas preventivas.",
+ "recomendaciones": [
+  "No es necesario elevar el nivel de protección del paso a nivel LC-Solkan 1, dado el volumen de tráfico ferroviario y vial; la protección existente permite cruzar con seguridad si se cumple la normativa.",
+  "Slovenske železnice d.o.o. debe elaborar dos Instrucciones sobre la operación y manejo de los dispositivos de protección de los pasos a nivel LC-Solkan 1 y 2, que formarán parte de las Normas de Estación de las estaciones de Anhovo y Nova Gorica, incluyendo esquemas del paso a nivel.",
+  "Corregir los títulos de los puestos de trabajo del personal de gestión del tráfico en las Instrucciones de Operación para los dispositivos de señalización y seguridad de la estación de Nova Gorica en la línea Jesenice-Sežana (SVTK Pivka – 70120.34 de 5 de mayo de 2005).",
+  "Modificar el artículo 57 de las Normas sobre señales y equipamiento de tráfico en vías públicas (Uradni list RS n.º 56/2000) para incluir una descripción del parpadeo de las señales luminosas en los pasos a nivel (frecuencia de 60 destellos/minuto) y de la señal acústica de advertencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

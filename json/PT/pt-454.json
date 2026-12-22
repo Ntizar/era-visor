@@ -1,0 +1,43 @@
+{
+ "id": "pt-454",
+ "pais": "PT",
+ "erail_id": "PT-454",
+ "md_es": "md-es/PT/2008/L Douro-13042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros n.º 877 y turismo detenido en paso a nivel de la Línea del Duero, entre Vila Meã y Louriçal",
+ "fecha_suceso": "2008-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vila Meã",
+  "provincia": "municipio de Penafiel",
+  "pk": "52,560",
+  "linea": "Línea del Duero",
+  "texto": "Paso a Nivel de Tipo D, P.K. 52,560, entre las estaciones de Vila Meã y Louriçal, lugar de Rio, parroquia de Castelões, municipio de Penafiel, sentido Porto-Campanhã – Pocinho"
+ },
+ "entidades": [
+  "REFER",
+  "CP (Comboios de Portugal)"
+ ],
+ "resumen": "El 13 de abril de 2008, a las 18H11, el tren interregional n.º 877, formado por la Unidad Motriz 614, colisionó con un turismo ligero de pasajeros que se encontraba detenido sobre el paso a nivel de Tipo D sito en el P.K. 52,560 de la Línea del Duero. El impacto fue inevitable pese a la frenada máxima aplicada por el maquinista. El automóvil fue proyectado fuera de la vía y resultó destruida, falleciendo una mujer, presunta conductora. No hubo heridos entre pasajeros ni tripulación del tren. La circulación ferroviaria quedó interrumpida entre las 18H11 y las 21H00.",
+ "causa_directa": "El turismo ligero de pasajeros se encontraba detenido sobre el paso a nivel cuando el tren se le aproximó, haciendo inevitable la colisión a pesar de los esfuerzos del maquinista.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-13",
+ "titulo_erail": "Level crossing accident, 13/04/2008, Linha do Douro - LC Type D - PK 52,560 (Portugal)",
+ "ubicacion_erail": "Linha do Douro - LC Type D - PK 52,560",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.2460742,
+ "lng": -8.1848443,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vila Meã",
+ "estacion": "Vila Meã"
+}

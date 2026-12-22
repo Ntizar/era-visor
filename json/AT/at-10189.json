@@ -1,0 +1,42 @@
+{
+ "id": "at-10189",
+ "pais": "AT",
+ "erail_id": "AT-10189",
+ "md_es": "md-es/AT/2021/AT-10189 - 795.400_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0.928.102",
+ "titulo": "Descarrilamiento del tren Z 91005 en la estación de clasificación de St. Valentin el 30 de octubre de 2020",
+ "fecha_suceso": "2020-10-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "St. Valentin",
+  "provincia": null,
+  "pk": null,
+  "linea": "vía 10102",
+  "texto": "Estación de clasificación de St. Valentin"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El tren de mercancías Z 91005 descarriló en la estación de clasificación de St. Valentin el 30 de octubre de 2020. El descarrilamiento provocó la caída de un mástil de catenaria y la rotura de la línea aérea de contacto. Se produjeron daños materiales en la infraestructura y en varios vagones de mercancías.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-11-26",
+ "titulo_erail": "Level crossing accident, Line, Level crossing km 20,280 between Bf Hofstetten-Grünau and Bf Weinburg",
+ "ubicacion_erail": "Level crossing km 20,280 between Bf Hofstetten-Grünau and Bf Weinburg",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1789148,
+ "lng": 14.5219995,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "St. Valentin",
+ "estacion": "St. Valentin"
+}

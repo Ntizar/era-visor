@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-020209-221209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-020209-221209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0010/2009",
+ "titulo": "Colisión lateral entre trenes de media distancia y mercancías en el túnel de Osina entre Zegama Otzaurte y Brinkola",
+ "fecha_suceso": "2009-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Guipúzcoa",
+  "pk": "551+790",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Interior del túnel nº 13 (Osina), tramo Altsasua – Brinkola, entre las estaciones de Zegama Otzaurte y Brinkola, curva hacia la izquierda"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 2 de febrero de 2009 a las 19:49 h, los trenes de media distancia 16005 (Vitoria–Irún) y de mercancías 57656 (Lezo Rentería–Grisen), ambos de Renfe Operadora, colisionaron lateralmente en el interior del túnel de Osina (PK 551+790), entre las estaciones de Zegama Otzaurte y Brinkola, en Guipúzcoa. Como resultado de la colisión se rompieron siete lunas y dos espejos retrovisores del tren de viajeros, resultando una pasajera herida leve por cristales. Las mediciones posteriores de vía constataron que el peralte y la entrecalle estaban fuera de tolerancia en el punto del accidente.",
+ "causa_directa": "La colisión lateral tuvo su origen como consecuencia del defecto de la vía por peralte y entrecalle, con valores fuera de tolerancia en el PK 551+790 del túnel de Osina.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar una campaña de mantenimiento en infraestructuras de características similares al lugar donde se produjo el accidente. (Destinatario: Adif)",
+  "Establecer un plan de comprobación y mantenimiento periódico para las infraestructuras de características similares a las del lugar donde se produjo el accidente. (Destinatario: Adif)",
+  "Estudiar la sustitución de vía sobre balasto por vía en placa en estas zonas conflictivas. (Destinatario: DGIF)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

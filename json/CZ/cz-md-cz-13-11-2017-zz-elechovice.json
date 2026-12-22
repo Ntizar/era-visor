@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-cz-13-11-2017-zz-elechovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 13.11.2017 ZZ Å½elechovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4111/2017/DI",
+ "titulo": "Colisión del tren Os 14212 con un camión en el paso a nivel P8251 entre Lípa nad Dřevnicí y Želechovice nad Dřevnicí",
+ "fecha_suceso": "2017-11-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lípa nad Dřevnicí",
+  "provincia": null,
+  "pk": "17,427",
+  "linea": "Vizovice – Otrokovice",
+  "texto": "Paso a nivel P8251 entre la estación de ferrocarril Lípa nad Dřevnicí y la parada de ferrocarril Želechovice nad Dřevnicí"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de noviembre de 2017 a las 7:34 h, el tren regional de pasajeros Os 14212 colisionó con un camión en el paso a nivel ferroviario P8251, situado entre las estaciones de Lípa nad Dřevnicí y Želechovice nad Dřevnicí en la línea Vizovice – Otrokovice. El camión entró en el paso a nivel cuando se aproximaba el tren, a pesar de que este era visible y audible. El suceso dejó 6 heridos y daños por un total de 635 300 Kč.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P8251 en el momento en que se aproximaba el tren Os 14212.",
+ "causas_sistemicas": "El conductor del camión no procedió con especial precaución ante el paso a nivel y no se aseguró de que podía cruzarlo de forma segura. La señalización del paso a nivel estaba protegida únicamente con una cruz de advertencia, sin elementos de contraste ni realce, lo que podía dificultar su detección.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente para aumentar el nivel de protección de los pasos a nivel y prevenir sucesos ferroviarios.",
+  "A la Autoridad Ferroviaria: garantizar que en las reconstrucciones y modernizaciones de líneas se sustituyan los pasos a nivel por cruces a distinto nivel o se supriman por completo, garantizando rutas alternativas adecuadas.",
+  "A la Autoridad Ferroviaria: emprender todos los pasos necesarios para la supresión del paso a nivel P8251 en la próxima reconstrucción o modernización de la línea, o su sustitución por un paso peatonal con ruta alternativa adecuada.",
+  "A la Autoridad Ferroviaria: realzar la señalización del paso a nivel P8251 con fondo fluorescente amarillo-verde retroreflectante y colocar la cruz de San Andrés también en el borde izquierdo de la carretera desde la dirección de la carretera nacional n.º 49.",
+  "Al Ayuntamiento de la ciudad de Zlín: realzar la señalización del paso a nivel P8251 con fondo fluorescente amarillo-verde retroreflectante y colocar la señal también en el borde izquierdo de la carretera desde la dirección de la carretera nacional n.º 49."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-11-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2159543,
+ "lng": 17.7700137,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lípa nad Dřevnicí",
+ "estacion": "Lípa nad Dřevnicí"
+}

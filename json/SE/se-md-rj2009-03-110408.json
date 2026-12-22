@@ -1,0 +1,45 @@
+{
+ "id": "se-md-rj2009-03-110408",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2009_03-110408.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-16/08",
+ "titulo": "Incidente de colisión a nivel entre camión con remolque y tren de pasajeros 3763 en Skäggstorp, tramo Stora Höga-Kode",
+ "fecha_suceso": "2008-04-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Östergötland",
+  "pk": "34.095",
+  "linea": "Stora Höga–Kode",
+  "texto": "Cruce a nivel de Skäggstorp, pk 34.095, tramo Stora Höga-Kode"
+ },
+ "entidades": [
+  "Mikael Jonssons Åkeri i Kungälv AB",
+  "Västtrafik AB",
+  "Banverket",
+  "Vägverket",
+  "SJ AB"
+ ],
+ "resumen": "Un camión con remolque bajo transportando una excavadora quedó atrapado en el paso a nivel de Skäggstorp entre las barreras debido a la baja altura libre del remolque, que se enganchó en el perfil de la coronación de la carretera. El sistema de señales emitió la indicación de «movimiento permitido» al tren de pasajeros 3763 pese a que había un obstáculo en la vía. El maquinista percibió el obstáculo a unos 700 m, aplicó el freno de emergencia y detuvo el tren a 50 m del camión, evitando la colisión.",
+ "causa_directa": "El remolque del camión, debido a su baja altura libre, se enganchó en el perfil de la coronación de la carretera sin poder liberarse, quedando detenido entre las barreras. Como causa contribuyente, el conductor del tren recibió la indicación de «movimiento permitido» en la señal de cruce a pesar de que había obstáculos en el paso a nivel.",
+ "causas_sistemicas": "Falta de cooperación eficaz entre las distintas autoridades competentes (municipio, Vägverket, Banverket) en materia de infraestructura de pasos a nivel. Ausencia de información sobre restricciones del paso a nivel para conductores de vehículos pesados. La reconstrucción del terraplén en 1995 pudo haber afectado al perfil de la coronación de la carretera. No existía detección de obstáculos en el cruce.",
+ "recomendaciones": [
+  "A Transportstyrelsen: promover que el gestor de la infraestructura fomente un mayor uso de sistemas de detección de obstáculos en los pasos a nivel (RJ 2009:03 R1).",
+  "A Transportstyrelsen: en colaboración con el gestor de la infraestructura y el responsable del mantenimiento de las carreteras, promover el desarrollo de normas y métodos de trabajo comunes y la cooperación entre el municipio y otros interesados para evaluar el entorno de tráfico en los pasos a nivel de forma continua y ante cambios (RJ 2009:03 R2).",
+  "A Transportstyrelsen: facilitar que la información sobre los pasos a nivel con dificultades especiales esté disponible de manera sencilla para la planificación de distintos transportes por carretera (RJ 2009:03 R3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-04-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

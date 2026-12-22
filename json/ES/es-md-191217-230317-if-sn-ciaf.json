@@ -1,0 +1,42 @@
+{
+ "id": "es-md-191217-230317-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2017/191217-230317-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0020/2017",
+ "titulo": "Rebase indebido de señal con posibilidad de colisión en la estación de Madrid Chamartín",
+ "fecha_suceso": "2017-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Madrid Chamartín",
+  "provincia": "Madrid",
+  "pk": "0+000",
+  "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
+  "texto": "Estación de Madrid Chamartín, vía 10, entre señal S1/10A y señal S1/10, a 47 m de la travesía T72"
+ },
+ "entidades": [
+  "RENFE VIAJEROS",
+  "ADIF"
+ ],
+ "resumen": "El 23 de marzo de 2017 a las 10:59 h, el tren de cercanías 31116 de RENFE VIAJEROS, procedente de Villalba de Guadarrama con destino Aeropuerto Barajas T4, rebasó indebidamente la señal de salida S1/10 en indicación de parada en la estación de Madrid Chamartín. El sistema ASFA activó el frenado de emergencia, deteniendo el tren a 31 m de la señal y a 47 m de la travesía T72, punto donde simultáneamente circulaba el tren 91963 con itinerario intersectante. No hubo víctimas ni daños materiales. Se evitó una posible colisión entre ambos trenes de viajeros.",
+ "causa_directa": "Rebase indebido con posibilidad de colisión de la señal de salida S1/10 en indicación de parada por déficit de atención del maquinista (falta de percepción del riesgo), incumpliendo los artículos 2.1.2.7 y 2.1.2.5 del Reglamento de Circulación Ferroviaria.",
+ "causas_sistemicas": "Uso inapropiado de la velocidad prefijada por el maquinista del tren 31116 en un itinerario de salida y aproximándose a señal en indicación de parada, incumpliendo el Libro de Normas del Maquinista, Tomo 1, Procedimiento 4. Además, el enclavamiento permitía itinerarios sin incompatibilidades por deslizamiento hacia la travesía T72, y no se disponía de un procedimiento definido para la elaboración de las Consignas A dentro del SGS de ADIF.",
+ "recomendaciones": [
+  "20/2017-1 (destinatario: AESF / implementador: RENFE): Insistir en los cursos de formación o reciclaje al personal de conducción en la importancia de adecuar la marcha a lo reglamentariamente prescrito y mantener la atención a las órdenes e indicaciones de la señalización en vía.",
+  "20/2017-2 (destinatario: AESF / implementador: ADIF): Estudiar la generación de incompatibilidades entre itinerarios por deslizamiento en salidas hacia la travesía T72, teniendo en cuenta las limitaciones de velocidad establecidas.",
+  "20/2017-3 (destinatario: AESF / implementador: ADIF): Establecer dentro del SGS de ADIF los procedimientos generales y específicos necesarios que definan los procesos, alcance y nivel de detalle en la elaboración de las Consignas que regulan la operatividad (Consignas A) en base al análisis de riesgo previamente realizado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-03-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

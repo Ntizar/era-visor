@@ -1,0 +1,43 @@
+{
+ "id": "cz-981",
+ "pais": "CZ",
+ "erail_id": "CZ-981",
+ "md_es": "md-es/CZ/2010/Final-Report-Fosfa-13082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2621/2010/DI",
+ "titulo": "Colisión de maniobra ferroviaria con tractor con remolque en paso a nivel del apartadero de FOSFA, a. s.",
+ "fecha_suceso": "2010-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "FOSFA, a. s.",
+  "provincia": null,
+  "pk": "0,588",
+  "linea": "vía férrea–ramal (apartadero industrial)",
+  "texto": "Paso a nivel pasivo «E» en el pk 0,588 del apartadero de FOSFA, a. s., doble vía"
+ },
+ "entidades": [
+  "FOSFA, a. s.",
+  "Advanced World Transport a. s."
+ ],
+ "resumen": "El 13 de agosto de 2010, una maniobra ferroviaria (locomotora HDV 703.564-5 más un vagón Uacs) colisionó con un tractor con remolque cisterna en el paso a nivel pasivo «E» del apartadero de FOSFA, a. s. El conductor del camión no respetó la señal de tráfico B02 «Prohibido el paso de todo tipo de vehículos» y entró al paso a nivel en sentido prohibido. La maniobra frenó pero no pudo evitar el impacto contra la parte trasera derecha del remolque cisterna. No hubo heridos ni fugas de sustancias peligrosas; los daños ascendieron a 401 000 CZK.",
+ "causa_directa": "La forma en que el tractor con remolque y la maniobra se aproximaron simultáneamente al paso a nivel. Factor contribuyente: el conductor del camión no respetó la señal de tráfico B02 «Prohibido el paso de todos los vehículos».",
+ "causas_sistemicas": "Discrepancia entre la velocidad en vía y las condiciones de visibilidad del paso a nivel desde el punto de vista de la garantía de la seguridad del tráfico ferroviario y vial (incumplimiento de la norma ČSN 73 6380). Distancias de cruces de San Andrés insuficientes (3,3 m y 3,6 m frente a mínimo exigido de 4 m), visibilidad de la cruz de aviso limitada por otra señal de tráfico, y diseño gráfico de señal IP25a no conforme a la norma.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad. El propietario de la vía industrial adoptó medidas correctivas antes del cierre del informe (octubre-noviembre 2010): regularización de distancias de cruces de aviso, reubicación de señal de tráfico que obstruía visibilidad, corrección del diseño de señal IP25a e instalación de señal P6 «¡Deténgase, ceda el paso!».",
+ "fecha": "2010-08-13",
+ "titulo_erail": "Level crossing accident, 13/08/2010, Siding: FOSFA, a. s. (station Bori les), main line Breclav - Znojmo. Passive level crossing in km 0.588 (double track level crossing) (Czech Republic)",
+ "ubicacion_erail": "Siding: FOSFA, a. s. (station Bori les), main line Breclav - Znojmo. Passive level crossing in km 0.588 (double track level crossing)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7379331,
+ "lng": 16.8672157,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Boří les",
+ "estacion": "Boří les"
+}

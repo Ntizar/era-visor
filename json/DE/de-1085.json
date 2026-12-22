@@ -1,0 +1,44 @@
+{
+ "id": "de-1085",
+ "pais": "DE",
+ "erail_id": "DE-1085",
+ "md_es": "md-es/DE/2011/Investigation_report_2011-01-29_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre trenes de mercancías y pasajeros en el cruce de Hordorf, línea Magdeburgo–Halberstadt",
+ "fecha_suceso": "2011-01-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hordorf",
+  "provincia": null,
+  "pk": "42,702",
+  "linea": "Magdeburgo – Halberstadt (línea n.º 6404)",
+  "texto": "Cruce de Hordorf, unión de vía doble a vía única, PK 42,702"
+ },
+ "entidades": [
+  "Verkehrsbetriebe Peine-Salzgitter (VPS)",
+  "Veolia Verkehr Sachsen-Anhalt GmbH",
+  "Harz-Elbe-Express (HEX)",
+  "DB Netz AG",
+  "Eisenbahn-Unfalluntersuchungsstelle des Bundes (EUB)"
+ ],
+ "resumen": "El 29 de enero de 2011 a las 22:28 se produjo una colisión frontal entre el tren de mercancías DGS 69192 (operado por VPS) y el tren de pasajeros DPN 80876 (operado por Veolia Verkehr Sachsen-Anhalt GmbH / Harz-Elbe-Express) en el cruce de Hordorf, PK 42,702 de la línea Magdeburgo–Halberstadt. El tren de mercancías superó señales en rojo sin autorización y entró en un tramo ocupado, colisionando con el tren de pasajeros que se aproximaba desde la dirección opuesta en vía única. El tren de pasajeros descarriló por completo y quedó detenido junto a la vía gravemente dañado.",
+ "causa_directa": "El maquinista del tren de mercancías DGS 69192 rebasó las señales de aproximación (aspecto Vb «esperar parada») y de bloqueo (aspecto Hp0 «parada») sin autorización, entrando en un tramo ocupado y colisionando con el tren de pasajeros. Se concluye que la causa fue un error humano, no identificándose ningún otro indicio creíble de causas alternativas.",
+ "causas_sistemicas": "La línea no disponía de un sistema de control automático del tren basado en la vía y en el tren que pudiera haber prevenido el rebasamiento de señales en rojo. En Alemania se rebasan de media 33 señales en rojo sin autorización cada mes. La falta de tecnología de protección contra el SPAD (señal pasada en rojo) en líneas sin control automático del tren constituye un factor sistémico de riesgo.",
+ "recomendaciones": [
+  "Actualización de todas las líneas con control automático del tren mediante el cual un tren que rebasa una señal en rojo sin autorización pueda detenerse automáticamente. Además, en las líneas principales puede impedirse automáticamente la aproximación a una señal en rojo sin autorización. (Destinatario: Gestores de la infraestructura)",
+  "Hasta que los tramos de línea se actualicen con control automático del tren, deben adoptarse medidas adicionales para reducir la probabilidad de ocurrencia y/o la extensión de las consecuencias del rebasamiento de señales en rojo sin autorización, adaptadas a las circunstancias individuales. (Destinatario: Gestores de la infraestructura y/o empresas ferroviarias)"
+ ],
+ "fallecidos": 10,
+ "heridos_graves": 8,
+ "notas": null,
+ "fecha": "2011-01-29",
+ "titulo_erail": "Trains collision, 29-01-11, Überleitstelle Hordorf; Strecke: Magdeburg - Halberstadt; Str. Nr. 6404 (Germany)",
+ "ubicacion_erail": "Überleitstelle Hordorf; Strecke: Magdeburg - Halberstadt; Str. Nr. 6404",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

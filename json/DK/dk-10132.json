@@ -1,0 +1,46 @@
+{
+ "id": "dk-10132",
+ "pais": "DK",
+ "erail_id": "DK-10132",
+ "md_es": "md-es/DK/2017/DK-10132 - Bred (28.07.2017)_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ2017 132",
+ "titulo": "Persona alcanzada por un tren en el paso entre andenes de la estación de Bred, Dinamarca",
+ "fecha_suceso": "2017-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bred T",
+  "provincia": null,
+  "pk": "181,1",
+  "linea": "tramo entre Tommerup y Årup (sentido Fredericia-Copenhague)",
+  "texto": "Paso entre andenes sobre la vía 1, tramo en vía libre a doble vía"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El 28.07.2017 a las 00:20, un joven de 17 años fue alcanzado por el tren IC4 1680 de DSB en el paso entre andenes de la estación de Bred. El joven había bajado del tren 2785 procedente de Odense junto con tres compañeros y, al cruzar la vía 1 por el paso entre andenes, quedó rezagado y vaciló. A pesar de que el sistema de aviso se activó con luz roja, sonido y mensaje «No cruce la vía, viene un tren», el joven no logró ponerse a salvo y falleció atropellado.",
+ "causa_directa": "El joven salió al paso entre andenes ignorando o pasando por alto las advertencias del sistema de aviso y, a continuación, vaciló tanto antes de retroceder que no llegó a ponerse completamente a salvo.",
+ "causas_sistemicas": "Inconsistencia en la señalización del sistema de aviso: los mensajes sonoros tienen carácter de advertencia mientras que la luz roja indica prohibición, lo que puede dar lugar a que los pasajeros perciban que pueden valorar por sí mismos si es razonable cruzar. La normativa SODB ya indicaba desde 1995 que no deben establecerse nuevos pasos entre andenes donde la velocidad supera 140 km/h, pero este paso no fue protegido mejor ni suprimido pese a la alta velocidad permitida en la línea.",
+ "recomendaciones": [
+  "DK-2018 R 3: Se recomienda a Trafik-, Bygge- og Boligstyrelsen promover la evaluación de la seguridad en todos los pasos a nivel de andén orientados al público de Dinamarca, en continuidad del informe de Banedanmark de 31.05.2018.",
+  "DK-2018 R 3b: Se recomienda a Trafik-, Bygge- og Boligstyrelsen promover la evaluación de si las medidas de protección actuales en los pasos a nivel de andén son suficientes y acordes con los tiempos en relación con el patrón de uso y el comportamiento de los pasajeros actuales, y en comparación con las mejoras de seguridad introducidas en los pasos a nivel ferroviarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2018-02-05",
+ "titulo_erail": "Train derailment, 10/02/2017, Ruds Vedby, Denmark",
+ "ubicacion_erail": "Valby Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6637187,
+ "lng": 12.5135906,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Valby",
+ "estacion": "Valby"
+}

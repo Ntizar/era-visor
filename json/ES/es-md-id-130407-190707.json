@@ -1,0 +1,38 @@
+{
+ "id": "es-md-id-130407-190707",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_130407_190707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0024/2007",
+ "titulo": "Arrollamiento de una persona en el apeadero de El Tejar, línea Madrid-Chamartín-Hendaya, provincia de Madrid",
+ "fecha_suceso": "2007-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Tejar",
+  "provincia": "Madrid",
+  "pk": "18,200",
+  "linea": "Línea 100 Madrid-Chamartín-Hendaya",
+  "texto": "Apeadero de El Tejar, vía II, entre las estaciones de Pinar de Las Rozas y Pitis, tramo en curva, B.A.B. con C.T.C."
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 13 de abril de 2007 a las 07:33, el tren de Cercanías 17106 (Renfe), procedente de El Escorial con destino Madrid Atocha, arrolló a una persona que se encontraba tendida sobre la vía II en el apeadero de El Tejar, PK 18/200 de la línea Madrid-Chamartín-Hendaya. La víctima falleció como consecuencia del arrollamiento. El maquinista observó el cuerpo al pasar sin parada por el apeadero y efectuó frenado de urgencia. La circulación en vía II entre Pinar de Las Rozas y Pitis quedó interrumpida hasta las 10:58 horas.",
+ "causa_directa": "La víctima invadió el gálibo de la vía y se encontraba tendida sobre ella desconociéndose el motivo de dicha conducta. Según Renfe, encontrarse dentro del gálibo de vía desconociendo las causas por las que se encontraba allí.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La víctima era viajero del tren de media distancia 7120, que había pasado por Villalba de Guadarrama a las 7:00. Entre el tren 7120 y el 17106 no circuló ningún otro tren. No se produjeron daños materiales. No se estima ninguna recomendación dado el carácter especial del caso.",
+ "fecha": "2007-04-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

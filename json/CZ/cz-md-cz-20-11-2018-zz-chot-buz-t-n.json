@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-20-11-2018-zz-chot-buz-t-n",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 20.11.2018 ZZ ChotÄ›buz - ÄŒ. TÄ›Å¡Ã­n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4278/2018/DI",
+ "titulo": "Colisión del tren Nex 49745 con la cola del tren Nex 49735 entre Chotěbuz y Český Těšín (República Checa)",
+ "fecha_suceso": "2018-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Chotěbuz",
+  "provincia": null,
+  "pk": "320,914",
+  "linea": "Mosty u Jablunkova – Chotěbuz",
+  "texto": "Vía principal n.º 1, tramo entre desviación de Chotěbuz (Kocobędz) y estación ferroviaria de Český Těšín (Czeski Cieszyn), señal principal 1-3218 pk 321,783; lugar de colisión en pk 320,914"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 20 de noviembre de 2018, el tren de mercancías Nex 49745 superó sin detenerse la señal principal 1-3218 que indicaba «Alto» en el tramo entre la desviación de Chotěbuz y la estación de Český Těšín, colisionando con la cola del tren Nex 49735. El maquinista del Nex 49745 no respetó la señal por un error inconsciente, creyendo erróneamente que debía circular por la vía principal n.º 1 en ese tramo. No hubo daños personales; los daños materiales ascendieron a 395 450 CZK.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de bloqueo automático) 1-3218 de la vía principal n.º 1 por parte del conductor del tren Nex 49745.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante intervención activa la circulación más allá de una señal prohibitiva ante un fallo del conductor. Error inconsciente del maquinista del Nex 49745, que creía que debía circular por la vía n.º 1 en el tramo Louky nad Olší – Český Těšín, aunque la orden escrita recibida no contenía dicha instrucción.",
+ "recomendaciones": [
+  "La Inspección Ferroviaria propone a la Oficina Ferroviaria que reexamine las posibilidades, beneficios y riesgos de sustituir las señales rectangulares de fin de trayecto por luces de fin de trayecto activas, y reevalúe su parecer negativo sobre la implantación de la marca de fin de tren exclusivamente mediante señal activa «Fin de tren» compuesta por dos luces rojas en el extremo del tren."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7815638,
+ "lng": 18.5980996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chotěbuz",
+ "estacion": "Chotěbuz"
+}

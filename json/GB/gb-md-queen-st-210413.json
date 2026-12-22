@@ -1,0 +1,52 @@
+{
+ "id": "gb-md-queen-st-210413",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/Queen_St-210413.md",
+ "modelo": "qwen4-max",
+ "expediente": "15/2014",
+ "titulo": "Desvío de un vehículo vía-carretera y colisión con andamios en el túnel de Queen Street High Level, Glasgow",
+ "fecha_suceso": "2013-04-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Glasgow Queen Street",
+  "provincia": "Glasgow (Escocia)",
+  "pk": null,
+  "linea": "Glasgow Queen Street a Edimburgo vía Falkirk",
+  "texto": "RRAP de Keppochill Road, 1 milla 06 cadenas, vía descendente; desvío hacia el túnel de Queen Street High Level (entre 0 m 60 ch y 0 m 15 ch), detención en el andén 5 de Glasgow Queen Street"
+ },
+ "entidades": [
+  "Network Rail",
+  "TXM Plant Ltd",
+  "Amalgamated Construction Ltd (AMCO Rail)",
+  "CK Contracts Ltd",
+  "Trac Engineering Ltd (Trac Rail)",
+  "Rexquote Ltd"
+ ],
+ "resumen": "Hacia las 03:00 del 21 de abril de 2013, una plataforma elevadora móvil convertida en vehículo vía-carretera (RRV) se desvió mientras era puesta en vía en el RRAP de Keppochill Road, al norte del túnel de Queen Street High Level de Glasgow, en un tramo en pendiente descendente. El vehículo recorrió el túnel sin control y golpeó dos andamios usados para el mantenimiento de las paredes, arrojando al suelo a un trabajador que sufrió lesiones graves en el hombro; estuvo a punto de alcanzar a otros dos operarios. Tras unos 1,8 km, el RRV se detuvo en el andén 5 de la estación de Glasgow Queen Street, a unos 20 metros del tope de vía. Los andamios quedaron destruidos y el operador del RRV sufrió lesiones leves al caer mientras corría junto al vehículo.",
+ "causa_directa": "El operador puso accidentalmente el RRV en la condición de transición de la puesta en vía en ambos extremos a la vez, en la que los frenos de las ruedas de carretera eran ineficaces, y el equipo de control le fue arrancado de la mano antes de poder detener el vehículo. El freno de retención sobre las ruedas ferroviarias resultó insuficiente para impedir el desvío por deficiencias de diseño, pruebas de fábrica y especificación del mantenimiento.",
+ "causas_sistemicas": "Falta de un sistema eficaz de aseguramiento de la calidad en Rexquote; deficiencias en el diseño y en las pruebas de fábrica del freno de retención y en la especificación de las actividades de mantenimiento; el proceso de aprobación de vehículos de la industria ferroviaria no revisó el freno de retención porque las Normas de la Industria Ferroviaria no exigían su provisión, dejando fuera aspectos relevantes del rendimiento del vehículo.",
+ "recomendaciones": [
+  "Rexquote debe implantar un sistema eficaz de aseguramiento de la calidad.",
+  "Network Rail debe ampliar el alcance de las auditorías de seguridad aplicadas a las organizaciones que suministran maquinaria ferroviaria para su infraestructura, respaldando una actividad ya propuesta.",
+  "Network Rail, en colaboración con el M&EE Networking Group, debe revisar y mejorar los requisitos y la orientación para las pruebas de los frenos de estacionamiento de los RRV (márgenes de seguridad, degradación previsible, condiciones ambientales, repetibilidad y realización por proveedores, usuarios y mantenedores).",
+  "Recomendación relativa a la provisión de iluminación en los RRV."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB identifica además un punto de aprendizaje: el proceso de aprobación de vehículos ferroviarios no cubre todos los aspectos del rendimiento de dichos vehículos. Distancias medidas desde los topes de vía de Glasgow Queen Street.",
+ "fecha": "2013-04-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.8625587,
+ "lng": -4.2511172,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Glasgow Queen Street",
+ "estacion": "Glasgow Queen Street"
+}

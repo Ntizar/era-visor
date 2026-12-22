@@ -1,0 +1,45 @@
+{
+ "id": "no-6100",
+ "pais": "NO",
+ "erail_id": "NO-6100",
+ "md_es": "md-es/NO/2019/NO-6100 - 2020-08 Bryn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Bane 2020/08",
+ "titulo": "Descarrilamiento de una locomotora en la estación de Bryn, Línea Principal, 25 de septiembre de 2019",
+ "fecha_suceso": "2019-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bryn",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Principal",
+  "texto": "Estación de Bryn, en curva a la izquierda y en pendiente, cerca de un grupo de desvíos"
+ },
+ "entidades": [
+  "Grenland Rail AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 25 de septiembre de 2019, el tren 8350, compuesto por dos locomotoras (SKD 229 como principal y V4 140 acoplada), circulaba desde Sundland en Drammen hacia Hamar para mantenimiento. Al pasar por la estación de Bryn a unos 65 km/h, la locomotora trasera descarriló debido a un defecto de altura en la vía conocido por Bane NOR SF pero no reparado porque el contratista consideró que la calidad del balasto era demasiado mala para compactar. El eje trasero descarriló primero y recorrió unos 300–350 metros hasta que el tren se detuvo con todos los ejes descarrilados tras impactar contra un grupo de desvíos.",
+ "causa_directa": "Un defecto de altura en la vía en una curva a la izquierda, combinado con una desviación de eje entre raíles, fue determinante para que el tren descarrilara. El desgaste en la cabeza del raíl y las características de marcha del material (bastidor rígido y distancia corta entre ejes) pueden haber contribuido en distinto grado.",
+ "causas_sistemicas": "El defecto de vía no había sido tratado como crítico para la seguridad pese a ser conocido por Bane NOR SF. La calidad del balasto era tan baja (clase K4 en sección en servicio) que impedía la compactación para corregir el defecto. Los raíles y traviesas llevaban sin reemplazarse desde 1976. La sal y el escurrimiento de un puente carretero cercano podían contribuir al deterioro de traviesas y asentamientos.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2020/09T: La Autoridad Ferroviaria Noruega debe solicitar a Bane NOR SF que garantice que el régimen de mantenimiento aborde varios defectos de vía concurrentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-25",
+ "titulo_erail": "Train derailment, 25-09-19, Bryn station (Norway)",
+ "ubicacion_erail": "Bryn station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9083893,
+ "lng": 10.8194377,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bryn",
+ "estacion": "Bryn"
+}

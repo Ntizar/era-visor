@@ -1,0 +1,44 @@
+{
+ "id": "hr-5089",
+ "pais": "HR",
+ "erail_id": "HR-5089",
+ "md_es": "md-es/HR/2016/HR 12.05.2016 KI Vinkovci_2016_KI_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-51",
+ "titulo": "Incidente en el PSC «Slavija» por fallo del dispositivo de señalización y seguridad, Vinkovci, 12 de mayo de 2016",
+ "fecha_suceso": "2016-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vinkovci",
+  "provincia": null,
+  "pk": "000+846",
+  "linea": "L208 Vinkovci – Osijek",
+  "texto": "Paso a nivel (PC) «Slavija», pk 000+846 de la línea L208, sentido Osijek–Vinkovci"
+ },
+ "entidades": [
+  "ŽCP"
+ ],
+ "resumen": "El 12 de mayo de 2016, el tren n.º 2611 que circulaba desde Osijek hacia el depósito de Vinkovci atravesó el paso a nivel «Slavija» con el dispositivo de protección no asegurado (no activado). El encargado de tráfico intentó bajar manualmente las barreras semiautomáticas pero el dispositivo señaló avería. El equipo fue revisado y temporalmente restaurado, pero volvió a fallar al día siguiente, declarándose defectuoso hasta el 16 de mayo, cuando se sustituyó una tapa dañada del cable principal que permitía la entrada de agua causando cortocircuitos.",
+ "causa_directa": "Fallo del divisor de cable de los contactos de conexión K2/K12 y de los contactos de desactivación K4/14, donde la entrada y retención de agua producía cortocircuitos en los circuitos eléctricos, impidiendo el correcto funcionamiento del equipo de seguridad del PC Slavija.",
+ "causas_sistemicas": "Deterioro de la cabeza del cable del divisor de contactos; cantidad de precipitaciones superior a la media desde inicio de año; insuficiencia en los métodos de formación y enseñanza de los trabajadores ejecutivos sobre procedimientos ante peligros relacionados con el no encendido de dispositivos SS; el dispositivo se dejó en servicio sin supervisión ni determinación previa de la causa de la avería.",
+ "recomendaciones": [
+  "AIN/06 SR 3/2017: Al gestor de la infraestructura — prestar más atención durante la enseñanza y formación de los trabajadores ejecutivos a los procedimientos prescritos en casos de peligro relacionados con el no encendido de los dispositivos SS."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-05-12",
+ "titulo_erail": "Infrastructure events, 12-05-16, Vinkovci Station (Croatia)",
+ "ubicacion_erail": "Vinkovci Station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3002058,
+ "lng": 18.8026595,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vinkovci",
+ "estacion": "Vinkovci"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-230507-140907",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_230507_140907.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "033/2007",
+ "titulo": "Arrollamiento mortal de peatón en pk 30+000 de la línea San Vicent de Calders – L'Hospitalet de Llobregat (Barcelona)",
+ "fecha_suceso": "2007-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Barcelona",
+  "pk": "30+000",
+  "linea": "San Vicent de Calders – L'Hospitalet de Llobregat",
+  "texto": "Plena vía, recta, trayecto El Vendrell–L'Alborch, pk 30+000"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "Una locomotora aislada TG552 (250001) procedente de Tarragona con destino Barcelona Morrot arrolló mortalmente a una persona que caminaba por el margen de la vía en el pk 30+000 de la línea San Vicent de Calders – L'Hospitalet de Llobregat. El suceso ocurrió de noche, con buenas condiciones meteorológicas y de visibilidad. La persona arrollada iba de espaldas al tren, hablando por teléfono móvil e invadiendo el gálibo. No se produjeron daños materiales. Se generaron retrasos acumulados de 30 minutos en cercanías y 265 minutos en mercancías.",
+ "causa_directa": "Imprudencia de la víctima al circular por los márgenes de la vía, de noche, de espaldas a la circulación, hablando por teléfono móvil e invadiendo el gálibo del tren.",
+ "causas_sistemicas": "Los márgenes de la vía en el punto kilométrico donde ocurrieron los hechos carecen de vallas que impidan el acceso a las vías.",
+ "recomendaciones": [
+  "Estudiar la necesidad de ejecutar un vallado de la vía en la zona del arrollamiento.",
+  "Sensibilizar a la ciudadanía sobre los peligros que supone acceder a las instalaciones ferroviarias por puntos no autorizados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

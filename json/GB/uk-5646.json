@@ -1,0 +1,52 @@
+{
+ "id": "uk-5646",
+ "pais": "GB",
+ "erail_id": "UK-5646",
+ "md_es": "md-es/UK/2018/UK 11.03.2018 R202018_181218_South_Hampstead.md",
+ "modelo": "qwen4-max",
+ "expediente": "20/2018",
+ "titulo": "Casi arrollamiento de trabajadores de vía y carros junto a la estación de South Hampstead, Londres",
+ "fecha_suceso": "2018-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "South Hampstead",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "West Coast Main Line (WCML)",
+  "texto": "Línea rápida ascendente, a unas 2 millas 38 cadenas (4 km) de London Euston, directamente adyacente a la estación de South Hampstead; punto de acceso en Loudoun Road"
+ },
+ "entidades": [
+  "Network Rail",
+  "Network Rail LNW Works Delivery (Signals)",
+  "M. J. Quinn Integrated Services Limited",
+  "Premier People Recruitment Limited"
+ ],
+ "resumen": "Alrededor de las 00:35 horas del 11 de marzo de 2018, un grupo de unos 22 trabajadores de vía estuvo a punto de ser arrollado por un tren de pasajeros mientras colocaba carros en la vía junto a la estación de South Hampstead, en el norte de Londres. El tren circulaba a 49 mph (79 km/h) hacia London Euston cuando el maquinista vio al grupo, hizo sonar el silbato y frenó, deteniéndose dentro del túnel de Primrose Hill. Otros tres miembros del grupo, situados unos 100 metros al oeste, vieron el tren antes y gritaron un aviso, lo que permitió retirar los carros y apartarse unos dos segundos antes del paso del tren. Un trabajador sufrió una lesión leve en la pierna y fue trasladado al hospital como precaución, y muchos quedaron conmocionados. El incidente se produjo porque los carros se colocaron en una línea aún abierta al tráfico en lugar de en la línea adyacente bloqueada prevista.",
+ "causa_directa": "Los trabajadores colocaron los carros en la línea rápida ascendente, que seguía abierta al tráfico de trenes, en lugar de en la línea adyacente prevista que estaba bloqueada; la persona encargada de la seguridad creía que las líneas rápidas abiertas eran las líneas lentas bloqueadas.",
+ "causas_sistemicas": "Las medidas de seguridad establecidas no eran eficaces: el grupo de trabajo carecía de una «Persona a Cargo» (PiC) designada con los conocimientos y competencia necesarios para gestionar todos los riesgos, incluido el peligro de los trenes en circulación; se empleaban prácticas de trabajo no oficiales; deficiencias en la aplicación y comprensión de la norma NR/L2/OHS/019 Edición 9 y en la gestión del cambio desde la edición 8; información de ubicación insuficiente en los paquetes de trabajo seguro y falta de señalización identificativa de las líneas en el punto de acceso.",
+ "recomendaciones": [
+  "Network Rail: revisar la norma NR/L2/OHS/019 edición 9 para aclarar el rol de «Persona a Cargo» (PiC): asignación de un PiC por grupo independiente que permanezca durante todo el trabajo, participación del mismo PiC en planificación y ejecución, y designación en la planificación de quien delegue funciones de COSS; proporcionar orientación y comunicar los cambios a contratistas y personal.",
+  "Network Rail: verificar que todo el personal que desempeña el rol de Responsable de Gestión conoce plenamente sus responsabilidades en la aprobación de paquetes de trabajo seguro y subsanar las faltas de comprensión.",
+  "Network Rail: revisar y mejorar la calidad de la información de ubicación de los paquetes de trabajo seguro (diagramas detallados de vía, mapas locales, fotografías a nivel del suelo y aéreas), con enfoque basado en el riesgo.",
+  "Network Rail: incluir el punto de acceso junto a la estación de South Hampstead en el Directorio Nacional de Peligros y proporcionar señalización que identifique claramente cada línea de circulación.",
+  "Network Rail: realizar una auditoría detallada de la implantación de NR/L2/OHS/019 Edición 9 en toda la red y su cadena de suministro, y adoptar acciones para corregir los problemas detectados.",
+  "Network Rail: revisar cómo se gestionó el cambio de NR/L2/OHS/019 de la edición 8 a la edición 9 para identificar mejoras en la gestión del cambio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Punto de aprendizaje: los encargados de la seguridad en el lugar deben estar abiertos a las objeciones de su equipo y comprobar la información crítica para la seguridad cuando se les cuestione. Se produjo una lesión leve; el informe es del RAIB (Reino Unido), diciembre de 2018.",
+ "fecha": "2018-03-11",
+ "titulo_erail": "Accident to persons caused by RS in motion, 11-03-18, Primrose Hill (United Kingdom)",
+ "ubicacion_erail": "Primrose Hill",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5412737,
+ "lng": -0.1797603,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "South Hampstead",
+ "estacion": "South Hampstead"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "it-md-relazione-indagine-roma-firenze-070611",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/Relazione_indagine_Roma-Firenze-070611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Impacto del tren 9452 contra una excavadora caída sobre la vía en la línea Roma-Florencia, túnel Fasciano",
+ "fecha_suceso": "2011-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "163+200",
+  "linea": "DD Roma Firenze",
+  "texto": "Km 163+200 binario par, en proximidad de la imbocación sur de la galleria Fasciano"
+ },
+ "entidades": [
+  "RFI (Rete Ferroviaria Italiana)",
+  "Trenitalia"
+ ],
+ "resumen": "El 07/06/2011, el tren 9452 compuesto por un ETR 485 036 circulaba por la vía par de la línea Roma-Florencia cuando impactó contra el techo de la cabina de una miniexcavadora Komatsu PC50MR que había caído desde el terraplén adyacente sobre la vía, obstruyendo el perfil. La excavadora cayó al invadir el dominio ferroviario tras una posible avería en las palancas de mando o un error del operador. El maquinista aplicó el frenado de emergencia y, tras una inspección visual, reanudó la marcha sin solicitar socorro. La empresa subcontratista retiró la máquina antes de la llegada de la Policía Ferroviaria y de RFI, alterando la escena.",
+ "causa_directa": "Caída de la retroexcavadora desde el terraplén sobre la vía par, probablemente debida a una avería en las palancas de mando o a un comportamiento incorrecto del operador de la máquina.",
+ "causas_sistemicas": "Carencia reglamentaria: el personal de la subcontratista no estaba dotado de la formación y habilitaciones necesarias para ejecutar maniobras de emergencia; ausencia de un sistema automático de parada de emergencia para empresas contratistas próximas a la línea; falta de presencia efectiva del coordinador para la ejecución de los trabajos; el maquinista reanudó la marcha tras el impacto sin evaluación técnica independiente; la escena fue alterada por la propia empresa antes de la llegada de la autoridad competente.",
+ "recomendaciones": [
+  "A RFI y ANSF: verificar que el personal de empresas contratistas y subcontratistas esté dotado de la formación y habilitaciones necesarias para ejecutar maniobras de emergencia.",
+  "A RFI y ANSF: estudiar e implantar un sistema automático tipo «botón de emergencia» con dispositivo de comunicación móvil habilitado solo para llamadas de emergencia, destinado a empresas que trabajan en proximidad de la línea.",
+  "A RFI y ANSF: implementar un procedimiento para garantizar eficazmente la presencia del coordinador para la ejecución de las obras en los lugares de trabajo, conforme al artículo 92 del Decreto Legislativo 81/2008.",
+  "A Trenitalia y ANSF: elaborar un procedimiento en el SGS para que personal técnico con preparación profesional adecuada evalúe las condiciones del material rodante implicado en incidentes de explotación, evitando que la decisión de reanudar la marcha quede solo en manos del personal de conducción."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

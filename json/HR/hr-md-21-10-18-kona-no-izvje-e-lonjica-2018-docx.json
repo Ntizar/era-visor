@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-21-10-18-kona-no-izvje-e-lonjica-2018-docx",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2018/21-10-18 Konačno izvješće Lonjica 2018. docx.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-20-22",
+ "titulo": "Descarrilamiento del tren de pasajeros 783 en el tramo de vía Dugo Selo – Vrbovec el 21.10.2018",
+ "fecha_suceso": "2018-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "453+797",
+  "linea": "Dugo Selo – Vrbovec (M201)",
+  "texto": "Vía M201, tramo Dugo Selo – Vrbovec, pk 453+797, sentido hacia Vrbovec"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "DIV grupa d.o.o."
+ ],
+ "resumen": "El 21 de octubre de 2018 a las 07:24 h se produjo el descarrilamiento del tren de pasajeros número 783 en la línea M201, tramo Dugo Selo – Vrbovec, en el pk 453+797. El tren descarriló tras colisionar con un raíl dejado cruzando la vía por el contratista de obras DIV grupa d.o.o. tras la descarga de vías durante unas obras de renovación. El tren se detuvo en el pk 454+000. El maquinista sufrió heridas leves y se produjeron daños materiales considerables en la infraestructura y los vehículos.",
+ "causa_directa": "Descarrilamiento del tren debido a la colisión con una vía que el contratista de obras dejó tras la descarga de vías durante las obras, sin retirarla de la calzada.",
+ "causas_sistemicas": "Condiciones meteorológicas adversas (niebla y lluvia); incumplimiento de la normativa legal; procedimientos de trabajo insuficientemente detallados en la documentación del contratista; vía no garantizada libre antes del despacho del tren; organización inadecuada del trabajo; incumplimiento del Plan de Ejecución de las Obras y del Plan de Trabajo Detallado del día del accidente.",
+ "recomendaciones": [
+  "AIN/06 SR8/2020 – A la Agencia de Seguridad del Transporte Ferroviario: cuando los dispositivos de señalización APB estén averiados y no se pueda determinar la causa, el gestor de infraestructura debería establecer que el primer tren circule a Vmax 30 km/h y los subsiguientes a Vmax 100 km/h en el tramo entre estaciones.",
+  "AIN/06 SR9/2020 – A DIV Grupa d.o.o.: durante la ejecución de obras en líneas ferroviarias, deberían desarrollar detalladamente los procedimientos en los Planes de Ejecución de Obras, destacando que tras cada finalización de obras y cierre de la vía esta debe ser inspeccionada para asegurar que no existen restos de materiales en la vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-10-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "be-md-summary-wetteren-04-05-2013",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2013/summary_Wetteren 04.05.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de mercancías entre Schellebelle y Wetteren (Bélgica) - 4 de mayo de 2013",
+ "fecha_suceso": "2013-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre Schellebelle y Wetteren, en zona de obras a unos 77 m de la señal FX-W.6"
+ },
+ "entidades": [
+  "SNCB/NMBS Logistics",
+  "DB Schenker Rail Nederland"
+ ],
+ "resumen": "El tren de mercancías Z44601, que realizaba un servicio transfronterizo desde Kijfhoek (Países Bajos) hasta Terneuzen, descarriló el 4 de mayo de 2013 sobre las 01:58 entre Schellebelle y Wetteren. El maquinista, posiblemente fatigado, no frenó al pasar la señal de advertencia verde-amarilla parpadeante RX-W.6 y atravesó las agujas a 84 km/h en lugar de 40 km/h, provocando el descarrilamiento de los primeros 7 vagones. Al menos tres vagones cisterna con acrilnitrilo fueron perforados, liberando sustancias tóxicas e inflamables que se incendiaron. Se encontró una persona fallecida en su vivienda, aunque la causa exacta sigue bajo investigación judicial.",
+ "causa_directa": "El vuelco de los tres primeros vagones al pasar por las agujas a 84 km/h (velocidad no adaptada), combinado con dos curvas pequeñas sucesivas en S (radio ±215 m, diseñadas para 40 km/h), el alto centro de gravedad de los vagones cargados y el freno de emergencia iniciado.",
+ "causas_sistemicas": "Alto nivel de fatiga del maquinista evaluado en los dos días anteriores al accidente; monotonía de la tarea tras 9 señales verdes consecutivas durante unos 7 minutos; posible perturbación visual por luces de proyectores de las obras; insuficiencia del sistema Memor como mecanismo de recuperación ante falta de atención; ausencia de un sistema de control tipo ETCS que habría detenido el tren a tiempo; normativa europea que no obliga a implementar sistemas de gestión del riesgo de fatiga; legislación belga poco clara sobre definiciones de empresa auxiliar y subcontratista.",
+ "recomendaciones": [
+  "Reevaluar los eventos que podrían perturbar el comportamiento de los maquinistas de tren (preventiva)",
+  "Introducir un sistema de gestión de riesgos de fatiga eficaz (preventiva)",
+  "Medidas de recuperación en caso de falta de atención de los maquinistas de tren (primera recomendación)",
+  "Medidas de recuperación en caso de falta de atención de los maquinistas de tren (segunda recomendación)",
+  "Compartir las lecciones aprendidas en respuesta a accidentes graves entre empresas ferroviarias y gestor de infraestructura con todas las partes implicadas",
+  "Mejorar la seguridad de los servicios de emergencia mediante mejora de la comunicación y mayor concienciación sobre riesgos asociados a mercancías RID",
+  "Mejorar la seguridad de representantes de empresas ferroviarias y gestor de infraestructura en el lugar del incidente mediante mejora de la comunicación y concienciación sobre mercancías RID"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

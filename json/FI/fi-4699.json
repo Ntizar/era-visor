@@ -1,0 +1,43 @@
+{
+ "id": "fi-4699",
+ "pais": "FI",
+ "erail_id": "FI-4699",
+ "md_es": "md-es/FI/2015/FI 07.01.2015 R2015-S1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-S1",
+ "titulo": "Investigación temática sobre itinerarios incorrectos en el tráfico ferroviario en Finlandia, 2015",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Liikennevirasto",
+  "VR-Yhtymä Oy",
+  "Finrail Oy",
+  "Trafi (Agencia de Seguridad del Transporte)",
+  "Agencia de Transporte"
+ ],
+ "resumen": "El Centro de Investigación de Accidentes de Finlandia inició en enero de 2015 una investigación temática sobre los errores de aseguramiento de itinerarios (itinerarios incorrectos) ocurridos en el tráfico ferroviario finlandés durante 2015. Se investigaron 13 casos individuales seleccionados según criterios de gravedad, perturbación causada, lugar y tipo de suceso, además de revisarse todos los itinerarios incorrectos registrados ese año a partir de datos de la Agencia de Transporte, Finrail y VR. El informe analiza factores como el uso de funciones de automatización, la comunicación entre reguladores de tráfico y maquinistas, la notificación de desviaciones, los cambios en sistemas y normativas, la interfaz de usuario y las condiciones de trabajo de los directores de tráfico.",
+ "causa_directa": null,
+ "causas_sistemicas": "Factores identificados: evolución de los sistemas de regulación de tráfico y sus funciones de automatización; deficiencias en la formación, inducción e instrucciones de los directores de tráfico; problemas de comunicación entre reguladores y maquinistas y entre reguladores; falta de un sistema uniforme de notificación y clasificación de desviaciones; cambios en sistemas y normativas con plazos de entrada en servicio demasiado cortos; falta de claridad en los roles del titular de infraestructura y del prestador de servicios; condiciones de trabajo y carga de los reguladores de tráfico.",
+ "recomendaciones": [
+  "La Agencia de Seguridad del Transporte debe crear un sistema uniforme para la notificación y clasificación de desviaciones que abarque a todos los operadores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Publicación S 1/2016, ISBN 978-951-836-473-6 (PDF). Informe basado en 13 casos individuales investigados y revisión de todos los itinerarios incorrectos de 2015. Dictámenes recibidos del Ministerio de Transporte y Comunicaciones, Trafi, Agencia de Transporte, Finrail Oy y VR-Yhtymä Oy.",
+ "fecha": "2015-01-07",
+ "titulo_erail": "Operational event, 07-01-15, Finland (Finland)",
+ "ubicacion_erail": "Finland",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "hu-6352",
+ "pais": "HU",
+ "erail_id": "HU-6352",
+ "md_es": "md-es/HU/2020/HU-6352 - 2020-0987-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0987-5",
+ "titulo": "Colisión entre trenes de mercancías por rebasamiento de señal en Ferencváros – Kelenföld (Hungría)",
+ "fecha_suceso": "2020-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ferencváros - Kelenföld",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "A pocos metros después del bloqueo de vía n.º 83a en posición «¡Alto!»"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "METRANS Danubia Kft."
+ ],
+ "resumen": "El tren de mercancías n.º 42000-1, a una velocidad de 28 km/h, rebasó el bloqueo de vía n.º 83a en posición «¡Alto!» y colisionó con el tren de mercancías n.º 47141 que se encontraba detenido en el bloqueo anterior. Como consecuencia de la colisión, los dos últimos vagones gemelos del tren situado delante descarrilaron. No hubo lesiones personales. La investigación determinó que un mensaje de error aparecido en la cabina tras la desconexión del interruptor principal distrajo al maquinista, retrasando la detección de la señal y del tren parado.",
+ "causa_directa": "La actividad del maquinista, que gestionó mal una situación de atención dividida provocada por un mensaje de error en la pantalla de la locomotora, lo que le impidió accionar el freno a tiempo al no observar la señal en posición «¡Alto!» ni el tren situado delante.",
+ "causas_sistemicas": "La aparición recurrente del mensaje de error y su formulación compleja e inadecuada contribuyeron al suceso. El equipo de control de trenes instalado en la línea no proporciona protección ante este tipo de error de conducción. La aplicación de intervalos cortos aumenta el riesgo de colisión derivado del paso de señal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-10-07",
+ "titulo_erail": "Trains collision, 07-10-20, Kelenföld - Ferencváros (Hungary)",
+ "ubicacion_erail": "Kelenföld - Ferencváros",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

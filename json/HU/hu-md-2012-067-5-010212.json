@@ -1,0 +1,37 @@
+{
+ "id": "hu-md-2012-067-5-010212",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012-067-5-010212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-067-5",
+ "titulo": "Descarrilamiento de un tranvía de la línea 3 en Budapest, Nagykőrösi út, por cambio involuntario de aguja bajo el vehículo",
+ "fecha_suceso": "2012-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 3 (BKV Zrt., Budapest)",
+  "texto": "Intersección de Nagykőrösi út, primera derivación desde la dirección de Határ út"
+ },
+ "entidades": [
+  "BKV Zrt."
+ ],
+ "resumen": "El 1 de febrero de 2012 a las 05:45 h, dos tranvías de BKV Zrt. que salían del depósito circulaban consecutivamente por la línea 3 y 52 hacia la intersección de Nagykőrösi út en Budapest. El robo previo del cable de alimentación provocó una demora en la puesta en servicio, lo que obligó a circular con mayor frecuencia de lo habitual. El conductor del segundo tranvía (n.º 1576) no detectó el mecanismo de la aguja del cambio de vía debido a la oscuridad nocturna y a que la luz indicadora no funcionaba, provocándose un cambio involuntario de la aguja bajo el primer tranvía (n.º 1570), que descarriló con sus terceros y cuartos bogies. No hubo heridos.",
+ "causa_directa": "El dispositivo que excluía el cambio de vía bajo el vehículo no era operativo y el maquinista del vehículo perseguidor no percibió el mecanismo de accionamiento manual del punto de cambio, sin tomar las medidas necesarias para evitar el cambio de aguja, produciéndose el descarrilamiento del tranvía que le precedía.",
+ "causas_sistemicas": "La luz azul indicadora del mecanismo de accionamiento manual no funcionaba; la señalización del punto de cambio tampoco funcionaba; el maquinista no tenía experiencia diaria en esa línea; la oscuridad nocturna dificultó la localización del mecanismo; el robo de cables la noche anterior provocó una acumulación de tranvías en servicio con menor distancia entre ellos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

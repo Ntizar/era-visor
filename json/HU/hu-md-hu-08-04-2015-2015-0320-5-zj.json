@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-hu-08-04-2015-2015-0320-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/HU 08.04.2015 2015_0320_5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0320-5",
+ "titulo": "Descarrilamiento de vagones de tren de mercancías en la estación de Nógrádszakál (Hungría)",
+ "fecha_suceso": "2015-04-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nógrádszakál",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria n.º 78 Balassagyarmat-Ipolytarnóc / Nógrádszakál-Nagykürtös (SK)",
+  "texto": "Estación de Nógrádszakál, vía lateral 1, sector de agujas del lado par del puesto de servicio"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "ŽSSK CARGO a.s.",
+  "PSŽ a.s.",
+  "VPE Kft."
+ ],
+ "resumen": "El 8 de abril de 2015 a las 07:36, los dos últimos vagones del tren de mercancías n.º 83331 descarrilaron al entrar en la estación de Nógrádszakál (línea 78, Hungría). El vagón vacío Habbins n.º 31 56 277 2073-5 quedó atravesado tras desviarse a la vía II mientras sus bogies circulaban por vías distintas. El descarrilamiento dañó la tubería principal de freno y bloqueó ambas vías de la estación, cerrando el tráfico entre Balassagyarmat e Ipolytarnóc hasta el 11 de abril. No hubo lesiones personales.",
+ "causa_directa": "La aguja n.º 1 del puesto de servicio fue cambiada bajo las ruedas del tren en marcha, antes de que el operador recibiera la orden al respecto, provocando que los bogies del penúltimo vagón circularan por vías distintas y posterior descarrilamiento.",
+ "causas_sistemicas": "Las disposiciones de la Instrucción de Ejecución para el tráfico internacional en la línea compartida MÁV Zrt–ZSR Malé Straciny/Nógrádszakál están parcialmente obsoletas y no se han actualizado, generando prácticas locales consolidadas contrarias a las normas vigentes. La supervisión del tráfico no se ejerció con la debida diligencia, tolerando desvíos de las instrucciones (entrada en dirección de desvío en lugar de directa, detención fuera del lugar prescrito, accionamiento de agujas sin autorización).",
+ "recomendaciones": [
+  "BA2015-0320-5-01: La KBSZ propone a la Autoridad Nacional de Transporte que examine la conformidad de la Instrucción de Ejecución para la realización del tráfico en la línea ferroviaria de uso compartido (peage) MÁV Zrt–ZSR Malé Straciny/Nógrádszakál–Ipolytarnóc/Lucenec con la Instrucción de Tráfico n.º F.2 vigente en Hungría, y que inste a la MÁV Zrt a actualizar la instrucción de ejecución."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-04-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1779177,
+ "lng": 19.5217842,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nógrádszakál",
+ "estacion": "Nógrádszakál"
+}

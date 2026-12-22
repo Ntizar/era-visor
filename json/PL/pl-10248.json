@@ -1,0 +1,42 @@
+{
+ "id": "pl-10248",
+ "pais": "PL",
+ "erail_id": "PL-10248",
+ "md_es": "md-es/PL/2022/PL-10248 - Raport PKBWK_2_2023_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 02/2023",
+ "titulo": "Colisión entre tren ROM 88628/9 y tren de vía Rob.1 en el puesto de enlace Regalica, línea 351 (Polonia)",
+ "fecha_suceso": "2022-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Regalica",
+  "provincia": null,
+  "pk": "204,079",
+  "linea": "Poznań Główny POD – Szczecin Główny nº 351",
+  "texto": "Puesto de enlace Regalica, desvío n.º 3, pk 204,079, ámbito del gestor de infraestructura PKP PLK S.A. Sección de Líneas Ferroviarias de Szczecin"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "POLREGIO Spółka Akcyjna"
+ ],
+ "resumen": "El 20 de junio de 2022 a las 12:55, durante la circulación del tren ROM 88628/9 (POLREGIO S.A.) con origen y destino Szczecin Główny–Kołobrzeg por la línea 351 desde la estación de Szczecin Port Centralny SPA hacia el puesto de enlace Szczecin Zdroje, se produjo una colisión con el tren de vía Rob.1 detenido en el desvío n.º 1 en el ámbito del desvío n.º 3 del puesto de enlace Regalica. La señal de autorización para el paso del tren se mostró con un itinerario mal preparado, sin itinerario de protección y sin garantía del ámbito del desvío. La posibilidad de mostrar la señal se debió a la exclusión de las dependencias de la aguja n.º 1, procedente de la fase anterior de los trabajos.",
+ "causa_directa": "La señal de autorización para el paso del tren se mostró con un itinerario mal preparado (falta de itinerario de protección y no garantía del ámbito), posibilitado por la exclusión de las dependencias de la aguja n.º 1, que procedía de la fase anterior de los trabajos.",
+ "causas_sistemicas": "Atenuación de las disposiciones internas del gestor de infraestructura respecto a las estipulaciones de la normativa nacional, lo que condujo a no realizar la autorización tras los cambios técnicos. El gestor de infraestructura introdujo en sus disposiciones internas y en el Sistema de Gestión de la Seguridad requisitos atenuados en materia de autorización respecto a lo establecido en el reglamento del Ministro de Infraestructura de 11 de enero de 2021. También se constató falta de conformidad entre las descripciones de los itinerarios en el Reglamento técnico y la tabla de dependencias y el esquema.",
+ "recomendaciones": [
+  "El gestor de infraestructura PKP PLK S.A. garantizará la supervisión de la calidad de la realización del proceso de inversión en la Sociedad y del proceso de diagnóstico.",
+  "El gestor de infraestructura PKP PLK S.A. reforzará el sistema de supervisión de la formación y autorización del personal en relación con los cambios organizativos o técnicos que influyan en la forma de realizar sus actividades.",
+  "El gestor de infraestructura PKP PLK S.A. adaptará las disposiciones internas a las estipulaciones del reglamento del Ministro de Infraestructura de 11 de enero de 2021 sobre el personal empleado en puestos directamente relacionados con la conducción y la seguridad del tráfico ferroviario, así como con la conducción de determinados tipos de vehículos ferroviarios (Dz.U. z 2021 r. poz. 101) en materia de autorización."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-20",
+ "titulo_erail": "Trains collision, 20/6/2022, station Regalica, km 204,079 line 351 at 12:55",
+ "ubicacion_erail": "station Regalica, km 204,079 line 351 at 12:55",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

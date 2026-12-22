@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-rapportmontauban-260408",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/RapportMontauban-260408.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Desviación del tren de mercancías VEOLIA 467 473 en Montauban (82)",
+ "fecha_suceso": "2008-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tarn y Garona (82)",
+  "pk": null,
+  "linea": null,
+  "texto": "Montauban"
+ },
+ "entidades": [
+  "VEOLIA Cargo France"
+ ],
+ "resumen": "El 26 de abril de 2008 se produjo la desviación del tren de mercancías VEOLIA 467 473 en Montauban (82). El BEA-TT abrió una investigación técnica el mismo día del suceso. El informe final, publicado en enero de 2009, analiza las circunstancias del descarrilamiento y formula recomendaciones dirigidas a VEOLIA Cargo France para reforzar la gestión de seguridad, los procedimientos operativos y los sistemas de vigilancia sobre las competencias del personal.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la gestión de la seguridad (CGS), en los procedimientos operativos y en los sistemas de formación y vigilancia de competencias del personal de conducción y explotación de VEOLIA Cargo France.",
+ "recomendaciones": [
+  "Reforzar la organización y puesta en marcha de la gestión de la seguridad (CGS) en el EF VEOLIA Cargo France",
+  "Establecer planes de vigilancia por oficio que permitan controlar al menos una vez al año la ejecución de cada procedimiento u operación de seguridad para cada operario",
+  "Garantizar la formación continua mínima anual del personal habilitado para funciones de Conducción y Sol",
+  "Realizar controles periódicos de competencias: para conductores cada ciclo de 3 años con evaluaciones parciales; para agentes SOL al menos 2 veces al año",
+  "Registrar las observaciones de control en el expediente individual de seguimiento de seguridad de cada agente"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

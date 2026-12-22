@@ -1,0 +1,44 @@
+{
+ "id": "es-md-id-250407-171207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_250407_171207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "025/2007",
+ "titulo": "Arrollamiento de vehículo en paso a nivel del pk 66,722 de la línea Redondela-Santiago entre Catoira y Puentecesures (Pontevedra)",
+ "fecha_suceso": "2007-04-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pontevedra",
+  "pk": "66,722",
+  "linea": "824 Redondela-Santiago de Compostela",
+  "texto": "Paso a nivel Clase C no enclavado entre las estaciones de Catoira y Pontecesures, protegido con semibarreras automáticas"
+ },
+ "entidades": [
+  "Renfe-Operadora",
+  "Adif"
+ ],
+ "resumen": "El tren de Media Distancia nº 2424 (Vigo–A Coruña San Cristobal), formado por tres unidades automotor diesel, arrolló a un vehículo Renault Laguna en el paso a nivel clase C del pk 66,722 de la línea 824 Redondela-Santiago de Compostela. El automóvil fue arrastrado 438 metros y los tres ocupantes fallecieron. El accidente se produjo porque las semibarreras se levantaron antes de que el tren alcanzara el paso a nivel, debido a una avería intermitente en las instalaciones del PN y al incumplimiento reglamentario del maquinista, quien no redujo la velocidad ante la señal apagada.",
+ "causa_directa": "La falta de adecuación de la circulación del tren con las indicaciones de la señalización del paso a nivel: la señal de protección estaba apagada y el maquinista debió poner el tren en condiciones de parar sin rebasarlo hasta adoptar medidas de seguridad suficientes, conforme al Art. 220.3 del RGC. Concurre además una avería intermitente en las instalaciones del paso a nivel.",
+ "causas_sistemicas": "El sistema de protección del paso a nivel no responde a los requisitos funcionales del Capítulo 8 del Manual de Circulación, permitiendo que las semibarreras se levantasen antes de que el tren pasara por el PN. Las Especificaciones Técnicas del Paso a Nivel permiten que las semibarreras se encuentren levantadas aún con presencia de un tren en la proximidad. La señalización de carretera es incompleta y no conforme a la OM de 2 de agosto de 2001. Se registraron varias incidencias previas en el PN calificadas como desprotegido durante los primeros meses de 2007.",
+ "recomendaciones": [
+  "Fomentar una campaña destinada al personal de conducción de reciclaje y formación sobre el Reglamento General de Circulación y del Manual de Circulación, recordando el riguroso cumplimiento de éste.",
+  "Recordar al personal de conducción la obligatoriedad de informar de cualquier fallo que observen en las instalaciones o en el funcionamiento del sistema.",
+  "Revisar y modificar la Descripción Técnica Semibarreras Automáticas (SBA) unificada de RENFE y adaptar el Manual de Circulación en su capítulo 8 en cuanto a la interrelación del procedimiento de sucesión de trenes y del procedimiento de apertura automática por tiempo de cierre excesivo.",
+  "Revisar la fiabilidad de las instalaciones similares a la vista de las incidencias registradas en los últimos meses en esta instalación, investigando si estas incidencias se repiten en otros puntos de la red ferroviaria.",
+  "Una vez finalicen las pruebas de desarrollo y se valide el equipo ASFA Digital, homologarlo por el órgano ferroviario competente, siendo de obligatoria instalación en material nuevo e incorporándolo en el material existente en el menor plazo posible."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

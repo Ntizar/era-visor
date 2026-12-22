@@ -1,0 +1,49 @@
+{
+ "id": "hu-md-hu-07-10-2015-2015-1067-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/HU 07.10.2015 2015_1067_5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1067-5",
+ "titulo": "Colisiones en paso a nivel AS270 entre Sopron y la frontera húngara con turismos (trenes 7726 y 7737)",
+ "fecha_suceso": "2015-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sopron",
+  "provincia": null,
+  "pk": "268+50",
+  "linea": "Sopron – Nagymarton (Mattersburg) – Wiener-Neustadt (Línea 15)",
+  "texto": "Paso a nivel AS270 protegido por barrera luminosa, entre las estaciones de Sopron y Lépesfalva-Somfalva (Loipersdorf-Schattendorf), Hungría"
+ },
+ "entidades": [
+  "GySEV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 7 de octubre de 2015 el tren regional n.º 7726 colisionó con un turismo en el paso a nivel AS270 entre Sopron y la frontera húngara, falleciendo el conductor del vehículo; el coche motor descarriló con un eje. El 30 de noviembre de 2015 el tren n.º 7737 colisionó con otro turismo en el mismo paso a nivel, resultando fallecido un pasajero y leve herido el conductor. En ambos casos los conductores de los turismos atravesaron el paso a nivel pese a que la señalización luminosa indicaba prohibición de paso. Los maquinistas detectaron la situación de peligro e intentaron evitar la colisión aplicando frenado de emergencia, pero no pudieron impedirlo.",
+ "causa_directa": "Los conductores de los vehículos iniciaron el paso por el paso a nivel a pesar de que la señalización luminosa indicaba señal de prohibición, cuya señal era perceptible desde una distancia adecuada. Los vehículos entraron en el gálibo ferroviario y no pudieron abandonarlo hasta la llegada del tren.",
+ "causas_sistemicas": "Aumento significativo del tráfico sobre la carretera entre Ágfalva y Somfalva tras su inauguración en 2011, lo que generó mayor uso del paso a nivel. La señalización del cruce podría haber sido insuficiente para algunos usuarios, aunque cumplía la normativa vigente.",
+ "recomendaciones": [
+  "Municipio: recorte de berma, poda de ramas y examen/tala de seto para mejorar visibilidad en el acceso al paso a nivel",
+  "Municipio: traslado de señales de aviso de paso a nivel y repetición de señales de dos y un carril en el lado izquierdo de la carretera",
+  "GySEV Zrt.: colocar señal «Inicio de paso a nivel» en el lado izquierdo",
+  "GySEV Zrt.: pintar marcas viales «línea que indica el lugar de detención» y «Lugar especialmente peligroso»",
+  "Policía: examinar posibilidades de colocación de fotografías disuasorias y realizar controles de tráfico en el paso a nivel"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe conjunto de dos sucesos (7/10/2015 y 30/11/2015). Registrados en ERA como HU-4898 y HU-4960. La KBSZ decidió investigar conjuntamente ambos sucesos tras el segundo evento.",
+ "fecha": "2015-10-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6776567,
+ "lng": 16.5869139,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sopron",
+ "estacion": "Sopron"
+}

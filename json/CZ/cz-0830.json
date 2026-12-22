@@ -1,0 +1,48 @@
+{
+ "id": "cz-0830",
+ "pais": "CZ",
+ "erail_id": "CZ-0830",
+ "md_es": "md-es/CZ/2013/Raport_final_Mirosov 05_02_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-373/2013/DI",
+ "titulo": "Colisión del tren de mercancías Vleč 87892 con el tren Os 27823 en la estación ferroviaria de Mirošov (República Checa)",
+ "fecha_suceso": "2013-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mirošov",
+  "provincia": null,
+  "pk": "7,810",
+  "linea": null,
+  "texto": "Estación ferroviaria de Mirošov, 1.ª vía de estación, desvío n.º 10, pk 7,810"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 5 de febrero de 2013 a las 11:12 h se produjo la colisión lateral del tren de mercancías Vleč 87892 con la parte trasera del tren regional de pasajeros Os 27823 en la 1.ª vía de la estación de Mirošov, en el desvío n.º 10. El jefe de estación no comprobó la disponibilidad del itinerario para el tren de mercancías y lo expidió igualmente. La supervisora de desvíos cambió la posición del desvío n.º 10 aunque estaba ocupado por los vehículos del tren Os 27823. No hubo heridos; los daños materiales ascendieron a 154 280 Kč.",
+ "causa_directa": "No comprobación de la disponibilidad del itinerario ferroviario para el tren Vleč 87892 por parte del jefe de estación y posterior expedición del tren; cambio de posición del desvío n.º 10 por la supervisora de desvíos para la circulación del tren Vleč 87892, aunque el desvío estaba ocupado por los vehículos del tren Os 27823.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos en la normativa interna del gestor de la vía en la preparación del itinerario. Redacción no unívoca del art. 516 de la normativa interna del gestor de la vía SŽDC (ČD) D2. Configuración constructiva de la locomotora serie 742 que limita la visión del maquinista al circular con morro largo por delante.",
+ "recomendaciones": [
+  "Al gestor de la vía Správa železniční dopravní cesty, s.o.: modificar el texto del art. n.º 3033 del reglamento interno Reglamento de Circulación y Señalización SŽDC D1 para establecer de forma inequívoca la obligación del maquinista de liberar el tope trasero si es posible.",
+  "Al transportista ČD Cargo, a.s.: establecer mediante reglamento interno la obligación del resto del personal de servicio del tren de vigilar durante la salida y circulación si la vía está libre y no se emiten señales manuales, cuando el tren sea traccionado por locomotoras con visión limitada (series 742, 770, 771).",
+  "A la Autoridad Ferroviaria checa: adoptar medidas propias para extender las recomendaciones anteriores al resto de gestores de infraestructura y transportistas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-02-05",
+ "titulo_erail": "Trains collision, 05/02/2013, Mirosov station (Czech Republic)",
+ "ubicacion_erail": "Mirosov station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7002531,
+ "lng": 13.6662691,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mirošov",
+ "estacion": "Mirošov"
+}

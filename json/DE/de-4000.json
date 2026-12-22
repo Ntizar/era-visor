@@ -1,0 +1,43 @@
+{
+ "id": "de-4000",
+ "pais": "DE",
+ "erail_id": "DE-4000",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht-10.07.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-07/005-3323",
+ "titulo": "Descarrilamiento de tren de mercancías EK 52102 en la aguja 631 de la estación de Köln-Kalk Nord",
+ "fecha_suceso": "2014-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Köln-Kalk Nord",
+  "provincia": null,
+  "pk": "0,92",
+  "linea": "línea 2666",
+  "texto": "Aguja 631, vía 3, sentido desde Gremberg hacia Köln-Kalk Nord"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail Deutschland AG"
+ ],
+ "resumen": "El 10/07/2014 a las 01:02 h, el tren de mercancías EK 52102 (DB Schenker Rail Deutschland AG), procedente de Gremberg con destino a Köln-Kalk Nord, descarriló al pasar por la aguja 631 de la estación de Köln-Kalk Nord. El segundo coche descarriló con ambos ejes del bogie trasero y el tercer coche con el primer eje del primer bogie. La aguja estaba averiada y el jefe de maniobras (Fdl) permitió la entrada del tren mediante señal sustitutiva Zs 1 sin haber adoptado medidas de seguridad locales para asegurar la aguja. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Actuación incorrecta del jefe de maniobras (Fdl), que permitió que el tren entrara en la aguja 631 averiada por la punta poco después de registrar la avería, sin conocer la naturaleza ni la extensión de la misma y sin adoptar medidas de seguridad locales para fijar la aguja.",
+ "causas_sistemicas": "Los intentos del Fdl de eliminar la avería cambiando fusibles no fueron conformes a la normativa; el tiempo de espera corto del tren (6 min 29 s) no fue suficiente para realizar las comprobaciones reglamentarias; no se procedió al cierre manual HV 73 Sp con dispositivo de bloqueo que habría garantizado la posición correcta de la aguja.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Según DB Netz AG, el Fdl afectado recibió formación complementaria específica y se le emplea temporalmente exclusivamente como guardador de desvíos.",
+ "fecha": "2014-07-10",
+ "titulo_erail": "Train derailment, 10-07-14, Köln-Kalk Nord (Germany)",
+ "ubicacion_erail": "Köln-Kalk Nord",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.944354,
+ "lng": 7.0157078,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Köln-Kalk Nord",
+ "estacion": "Köln-Kalk Nord"
+}

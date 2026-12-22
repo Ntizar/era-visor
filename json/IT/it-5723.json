@@ -1,0 +1,49 @@
+{
+ "id": "it-5723",
+ "pais": "IT",
+ "erail_id": "IT-5723",
+ "md_es": "md-es/IT/2018/Relazione Indagine Svio Portomaggiore 02-07-2018 FINALE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren Mercitalia Rail n.º 63887 en la línea Ferrara–Portomaggiore",
+ "fecha_suceso": "2018-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Montesanto",
+  "provincia": "Ferrara",
+  "pk": null,
+  "linea": "Ferrara–Portomaggiore",
+  "texto": "Estación de Montesanto (Ferrara); el convoy descarrila parcialmente en la estación y continúa hasta Portomaggiore donde descarrilan otros 5 vagones tras pasar una serie de desvíos"
+ },
+ "entidades": [
+  "Mercitalia Rail SpA",
+  "Rete Ferroviaria Italiana SpA"
+ ],
+ "resumen": "El 2 de julio de 2018 a las 05:49, el cuarto eje del segundo semicarril del primer vagón del tren Mercitalia Rail n.º 63887 descarriló en la Estación de Montesanto (Ferrara). El convoy continuó su marcha por todo el tramo entre esta localidad y la Estación de Portomaggiore, donde tras pasar una serie de desvíos descarrilaron otros 5 vagones. El tren procedía de Tarvisio Bosco Verde (Udine). La causa directa se relacionó con problemas hidrogeológicos y de estancación del agua en la balasta que comprometieron la capacidad de soporte vertical de la vía.",
+ "causa_directa": "La degradación de las características estructurales y geométricas del trazado ferroviario derivada de la estancación y filtraciones de agua en el interior de la balasta y por debajo de la vía férrea, que comprometió la capacidad de soporte vertical durante el tránsito del material rodante.",
+ "causas_sistemicas": "Falta de dispositivos generalizados para el control del fenómeno de estancación del agua en los estándares de verificación del estado funcional de la vía; insuficiente atención al drenaje correcto del agua desde la balasta como activo de mantenimiento; posibles deficiencias en los plazos de activación de soluciones de mantenimiento tras detección de no conformidades en inspecciones en línea; falta de seguimiento del avance de notas de la ANSF sobre medidas adoptadas en eventos similares.",
+ "recomendaciones": [
+  "Recomendación 1 – A la ANSF: considerar la oportunidad de que los gestores de infraestructura emprendan actividades de estudio e investigación para mejorar las modalidades y dispositivos de evaluación del nivel de contaminación hidrogeológica del trazado ferroviario, útiles para reforzar la vigilancia en territorios identificados en su base de datos de riesgo.",
+  "Recomendación 2 – A la ANSF: esforzarse para que los gestores de infraestructura identifiquen y verifiquen periódicamente los territorios con mayor riesgo hidrogeológico análogo al tramo del descarrilamiento y pongan en marcha acciones de mitigación de los fenómenos de degradación de las características estructurales y geométricas del trazado.",
+  "Recomendación 3 – A la ANSF: verificar que los gestores de infraestructura tengan en marcha actividades adecuadas de formación, auditoría e inspección sobre su personal, con especial referencia al conocimiento de instrucciones y procedimientos en caso de detección de no conformidades durante inspecciones en línea y a plazos congruentes para la activación de soluciones de mantenimiento.",
+  "Recomendación 4 – A la ANSF: verificar que las empresas ferroviarias pongan en marcha actividades adecuadas de formación, mantenimiento de competencias y verificación de la correcta ejecución de tareas para el personal de conducción, llamando la atención sobre procedimientos en caso de comportamiento no coherente del material rodante respecto a las condiciones de marcha preestablecidas por causas no inmediatamente evidenciables por la instrumentación a bordo.",
+  "Recomendación 5 – A la ANSF: monitorizar las experimentaciones sobre Dispositivos de Detección de Descarrilamiento (DDD) aún en curso y, en caso de resultados positivos, evaluar junto con DiGIFeMa la oportunidad de proponer de nuevo su adopción en vehículos ferroviarios en ámbitos internacionales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-02",
+ "titulo_erail": "Train derailment, 02-07-18, Portomaggiore (Italy)",
+ "ubicacion_erail": "Portomaggiore",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.6968307,
+ "lng": 11.799931,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Portomaggiore",
+ "estacion": "Portomaggiore"
+}

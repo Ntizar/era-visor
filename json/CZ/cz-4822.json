@@ -1,0 +1,47 @@
+{
+ "id": "cz-4822",
+ "pais": "CZ",
+ "erail_id": "CZ-4822",
+ "md_es": "md-es/CZ/2015/CZ 14.07.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2213/2015/DI",
+ "titulo": "Circulación no autorizada del tren de pasajeros Os 8616 más allá de la señal Lc3, colisión con tope de vía y descarrilamiento en Praha Masarykovo nádraží",
+ "fecha_suceso": "2015-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha Masarykovo nádraží",
+  "provincia": null,
+  "pk": "409,883",
+  "linea": null,
+  "texto": "3.ª vía de estación, señal Lc3, km 409,883"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de julio de 2015, el tren regional de pasajeros Os 8616 no se detuvo antes de la señal principal Lc3 con indicación «Alto» (Stůj), superó la señal, colisionó contra el tope de vía en la 3.ª vía de estación de Praha Masarykovo nádraží, descarriló y penetró en el espacio para pasajeros. El maquinista no inició el frenado manual pese a que el monitor indicaba la desactivación del frenado de destino (CB) del sistema AVV. Se registraron 3 heridos leves y daños por 82 313 083 Kč.",
+ "causa_directa": "No detención del tren Os 8616 antes de la señal Lc3 con la indicación «Alto» (Stůj). El maquinista no utilizó sus conocimientos sobre las condiciones de la vía ni vigiló el monitor operativo que indicaba la desactivación del frenado de destino y la necesidad de frenado manual.",
+ "causas_sistemicas": "Infravaloración de la importancia del sistema AVV para aumentar la seguridad del transporte ferroviario: el transportista no había establecido la obligación de utilizar el modo de frenado de destino en líneas y HDV equipados con dicho sistema al momento del suceso.",
+ "recomendaciones": [
+  "Al transportista České dráhy, a. s.: garantizar el uso obligatorio del sistema AVV incluida la función CB en todos los HDV equipados en líneas con puntos de información del sistema, y seguir ampliando este equipamiento en todas las series de HDV pertinentes.",
+  "Al transportista České dráhy, a. s.: garantizar mediante la actualización del software de mando del sistema CRV&AVV una señalización acústica uniforme que advierta al conductor de la desactivación del frenado de destino.",
+  "A la Drážní úřad (Oficina Ferroviaria): adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores en los demás transportistas que se consideren pertinentes, como organismo nacional de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-07-14",
+ "titulo_erail": "Trains collision with an obstacle, 14-07-15, Praha Masarykovo nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "Praha Masarykovo nádraÅ¾í station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0876843,
+ "lng": 14.4342025,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha Masarykovo nádraží",
+ "estacion": "Praha Masarykovo nádraží"
+}

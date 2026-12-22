@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-dk2602-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2013/DK2602~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619-2013-94",
+ "titulo": "Turismo circula por delante de un tren en el paso a nivel 59 de Dronningmølle (Dinamarca)",
+ "fecha_suceso": "2013-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Firhøj–Dronningmølle",
+  "texto": "Paso a nivel 59, Rødkildevej, zona urbana, sentido Firhøj hacia Dronningmølle"
+ },
+ "entidades": [
+  "Lokalbanen",
+  "Banedanmark"
+ ],
+ "resumen": "El tren de pasajeros 180077, que circulaba desde Firhøj hacia Dronningmølle a 75 km/h, embistió a un turismo que atravesó el paso a nivel 59 (Rødkildevej) con las barreras bajadas y luces intermitentes activadas. El vehículo fue empujado por delante del tren, impactó contra instalaciones del paso a nivel y terminó en el campo a unos 40 metros del paso a nivel. El conductor resultó herido leve. El maquinista aplicó la frenada de emergencia, deteniéndose el tren a unos 200 metros después del paso a nivel.",
+ "causa_directa": "El conductor del turismo cruzó el paso a nivel por delante del tren pese a tener las barreras bajadas y las luces intermitentes en funcionamiento. El conductor declaró que tenía el sol a la vista y le costaba ver, sin recordar haber visto ni las barreras ni las señales.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación concluyó que ulteriores investigaciones no conducirían a recomendaciones preventivas ni pondrían de manifiesto circunstancias de relevancia significativa para la seguridad ferroviaria, decidiendo no realizar ulteriores investigaciones conforme a la Ley de Ferrocarriles § 21q.",
+ "fecha": "2013-02-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

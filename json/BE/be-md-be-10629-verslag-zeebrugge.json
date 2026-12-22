@@ -1,0 +1,45 @@
+{
+ "id": "be-md-be-10629-verslag-zeebrugge",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2024/be-10629 - verslag zeebrugge.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Desvío de un tren a una vía ocupada en el grupo Pelikaan de Zeebrugge",
+ "fecha_suceso": "2024-08-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Zeebrugge",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Grupo Pelikaan, vía 869, Zeebrugge"
+ },
+ "entidades": [
+  "Infrabel",
+  "NMBS",
+  "Crossrail Benelux NV",
+  "Lineas",
+  "Medway Belgium",
+  "DVIS"
+ ],
+ "resumen": "El 20 de agosto de 2024, el tren de mercancías E47576 llegó al grupo Pelikaan en Zeebrugge y fue asignado a la vía 869, que estaba ocupada por varios vagones estacionados. El maquinista detectó la ocupación y frenó, evitando una colisión; el tren se detuvo a cinco metros de los vagones. No hubo víctimas ni daños materiales. El tráfico hacia y desde el grupo Pelikaan quedó interrumpido hasta aproximadamente las 15:30 horas. La investigación también abordó los procesos subyacentes del principio VRG (Responsable de Maniobras) en general.",
+ "causa_directa": "Asignación de una vía ocupada a un tren de mercancías basándose en información incorrecta sobre el estado de las vías. Al finalizar la responsabilidad VRG, el usuario de la infraestructura declaró la vía como libre cuando en realidad estaba ocupada.",
+ "causas_sistemicas": "Ausencia de medios técnicos de detección en los conjuntos VRG, lo que impide al gestor de la infraestructura verificar la ocupación real de las vías. Integración deficiente del principio VRG en el sistema de gestión de seguridad de las empresas ferroviarias afectadas (análisis de riesgos, supervisión). Ausencia de identificación y control conjuntos de los riesgos relacionados con las tareas en la gestión de la función VRG, sin análisis de riesgos explícito durante la introducción del VRG en el paquete Pelikaan.",
+ "recomendaciones": [
+  "El OOIS recomienda a la DVIS que vele por que el gestor de la infraestructura evalúe si es necesario adoptar medidas transitorias antes de la eliminación progresiva del proceso VRG en los grupos afectados, a fin de garantizar una ocupación segura y verificable de la vía.",
+  "El OOIS recomienda a la DVIS que vele por que las empresas ferroviarias anclen de forma estructural el principio VRG en sus sistemas de gestión de la seguridad y que, al realizar los análisis, tengan en cuenta los factores humanos y organizativos, en particular cuando las tareas VRG se combinen con tareas críticas para la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-08-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

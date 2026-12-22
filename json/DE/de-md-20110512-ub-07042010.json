@@ -1,0 +1,44 @@
+{
+ "id": "de-md-20110512-ub-07042010",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2010/20110512_UB-07042010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de dos vagones en la estación de Gelsenkirchen-Horst Nord por cambio intempestivo de aguja bajo el tren",
+ "fecha_suceso": "2010-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gelsenkirchen-Horst Nord",
+  "provincia": null,
+  "pk": "7,27",
+  "linea": "VzG 2246, Gelsenkirchen Hugo Abzw – Oberhausen-Osterfeld Süd",
+  "texto": "Vía 2, área de la aguja de entrada 62, pk 7,27"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 07.04.2010, aproximadamente a las 19:10 h, los dos últimos vagones del tren 223422 descarrilaron al entrar en la vía 2 de la estación de Gelsenkirchen-Horst Nord. El penúltimo vagón, cargado con acetona, se volcó y se produjeron fugas de aproximadamente 75 kg de mercancía peligrosa. El descarrilamiento fue causado por el cambio de posición de la aguja 62 bajo el penúltimo vagón, realizado por el guardagujas del puesto de maniobras Hnw. La señal de entrada F estaba averiada desde el 08.01.2010, lo que obligó a circular mediante órdenes escritas sin manejo de la señal principal.",
+ "causa_directa": "El descarrilamiento fue causado por el cambio intempestivo de la aguja 62 de la posición derecha a la izquierda bajo el penúltimo vagón del tren, realizado por el guardagujas del puesto de maniobras Hnw sin observar las disposiciones de la Directiva 408.01-09 para circulaciones sin manejo de la señal principal.",
+ "causas_sistemicas": "Las disposiciones pertinentes de la Directiva 408.01-09 para la realización de circulaciones de trenes sin manejo de la señal principal no fueron observadas ni por el guardagujas Hnw ni, con gran probabilidad, por el encargado de tráfico Hnf. Además, la avería de la señal de entrada F persistió durante tres meses (desde el 08.01.2010), lo cual contradecía las instrucciones internas de alta prioridad para subsanar este tipo de averías. La notificación de la avería se perdió entre la gran cantidad de averías debidas a condiciones meteorológicas extremas.",
+ "recomendaciones": [
+  "A DB Netz AG (área de Ejecución de la Producción PD de Duisburg): prestar mayor atención a la duración de las averías en instalaciones relevantes para la seguridad y notificar por escrito la subsanación de las averías si procede."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.540153,
+ "lng": 7.0140302,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gelsenkirchen-Horst Nord",
+ "estacion": "Gelsenkirchen-Horst Nord"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "bg-md-bg-10523-final-report-46660-eng",
+ "pais": "BG",
+ "erail_id": null,
+ "md_es": "md-es/BG/2024/bg-10523 - final report_46660_eng стр.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren IDFT n.º 46660 entre las estaciones de Lyubenovo y Radnevo (Bulgaria) el 03/02/2024",
+ "fecha_suceso": "2024-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Radnevo",
+  "provincia": null,
+  "pk": "28+197",
+  "linea": "Simeonovgrad – Nova Zagora",
+  "texto": "Curva de transición en el tramo entre la estación de paso Lyubenovo y la estación de Radnevo, pk 28+197, km 83 de desviación"
+ },
+ "entidades": [
+  "SE NRIC",
+  "«DB Cargo Bulgaria» EOOD"
+ ],
+ "resumen": "El 03/02/2024 a las 10:17 h, al entrar el tren internacional de mercancías IDFT n.º 46660 (32 vagones, 898 t) en la segunda vía de la estación de Radnevo, los dos últimos vagones descarrilaron en una curva de transición entre Lyubenovo y Radnevo. El vagón n.º 31 descarriló y arrastró al vagón n.º 32, que se inclinó sobre el andén frente al edificio de la estación. Se produjeron daños materiales en la vía, los aparatos de cambio y el equipo de señalización, sin heridos. El tráfico en el tramo Simeonovgrad – Nova Zagora quedó interrumpido hasta el 04/02/2024.",
+ "causa_directa": "Combinación de oscilaciones forzadas verticales del vagón (cabeceo) causadas por huellas desgastadas de la vía, con desplazamiento horizontal del segundo eje del penúltimo vagón hacia el carril interior debido a una fuerza transversal antes de salir de la curva de transición, agravado por el bajo peso bruto del vagón vacío y las características de su suspensión parabólica bilineal.",
+ "causas_sistemicas": "Deformaciones verticales de los raíles en juntas que excedían los requisitos de la clase «C»; discrepancias entre instrucciones internas de SE NRIC sobre parámetros admisibles de desviación a distintas velocidades; deficiencias en la calidad e informes del servicio de Seguridad del Transporte (RITS).",
+ "recomendaciones": [
+  "Recomendación 1: SE NRIC y «DB Cargo Bulgaria» EOOD deben dar a conocer al personal interesado el contenido del informe.",
+  "Recomendación 2: «DB Cargo Bulgaria» EOOD debe aumentar la calidad y el control en las inspecciones técnicas al aceptar material rodante en estaciones fronterizas.",
+  "Recomendación 3: SE NRIC debe analizar datos del organismo acreditado «TINSA» Ltd. medidos con Laboratorio EM-120 y adoptar medidas para eliminar deformaciones verticales de raíles en juntas que excedan los requisitos de clase «C» para velocidades ≤ 60 km/h.",
+  "Recomendación 4: SE NRIC debe armonizar diferencias en parámetros de desviaciones admisibles entre la Instrucción de construcción/mantenimiento de superestructura y la Instrucción temporal de evaluación con EM-120.",
+  "Recomendación 5: SE NRIC debe aumentar el control sobre el servicio de Seguridad del Transporte (Inspector Jefe RITS) en la calidad de informes y cumplimentación precisa de protocolos según el Reglamento n.º 59."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-02-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

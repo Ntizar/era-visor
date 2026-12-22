@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-100310-261010-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-100310-261010-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0016/2010",
+ "titulo": "Conato de colisión en la estación de Logroño por rebase indebido de señal de salida S1/4 (tren 933)",
+ "fecha_suceso": "2010-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "conato_colision",
+ "ubicacion": {
+  "estacion": "Logroño",
+  "provincia": "La Rioja",
+  "pk": "76+396",
+  "linea": "700 Casetas - Intermodal Abando Indalecio Prieto",
+  "texto": "Señal de salida S1/4, vía 4, tramo Logroño - Haro, municipio de Logroño"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 10 de marzo de 2010 a las 01:58 h, en la estación de Logroño (lado Bilbao), se produjo un conato de colisión entre el tren de larga distancia 933 y el tren de mercancías 54654, ambos de Renfe Operadora. El tren 933, tras una parada comercial en la vía 4, rebasó indebidamente la señal de salida S1/4 que estaba en indicación de parada (rojo). El rebase provocó el cierre intempestivo de la señal de entrada E2 para el tren de mercancías 54654, que se detuvo a tiempo. No hubo víctimas ni daños materiales, pero los dos trenes sufrieron un retraso total de 133 minutos.",
+ "causa_directa": "Rebase indebido por el tren 933 de la señal S1/4 de la estación de Logroño, que estaba en indicación de parada (rojo), por incumplimiento de las órdenes dadas por las señales al personal del tren.",
+ "causas_sistemicas": "El agente de acompañamiento indicó operaciones terminadas al maquinista cuando la señal indicadora de salida estaba en blanco intermitente (señal de salida en parada), incumpliendo el Artículo 313.3 del RGC. El maquinista, al mirar por el espejo retrovisor, no verificó visualmente el estado de la señal antes de iniciar la marcha, fiándose erróneamente de que estaba en verde.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

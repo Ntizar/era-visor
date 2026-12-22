@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b2-09r-report-250309",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B2_09R_Report-250309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B2/2009R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte entre furgoneta y tren de mercancías en Nurmijärvi (Hyvämäki)",
+ "fecha_suceso": "2009-03-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel sin vigilancia de Hyvämäki, zona de Herunen, Nurmijärvi"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 25 de marzo de 2009 se produjo un accidente en el paso a nivel sin vigilancia de Hyvämäki, en Nurmijärvi, entre una furgoneta y un tren de mercancías. El conductor de la furgoneta falleció; los ocupantes del tren salieron ilesos. La causa directa fue que el conductor de la furgoneta no se detuvo en la señal STOP y probablemente no vio el tren que se aproximaba por la derecha, posiblemente debido al deslumbramiento solar, la falta de visibilidad hacia la derecha desde la cabina y la distracción del conductor.",
+ "causa_directa": "El conductor de la furgoneta entró en el paso a nivel sin detenerse en la señal STOP. Es probable que no llegara a ver el tren de mercancías que se aproximaba por la derecha, posiblemente por el deslumbramiento del sol, la dificultad de observación causada por el tabique divisorio y la ausencia de ventanas en la zona de carga, y la concentración del conductor en algo distinto de cruzar de forma segura.",
+ "causas_sistemicas": "El paso a nivel de Hyvämäki no cumple la normativa técnica (RATO) en cuanto a visibilidad, plataformas de espera y distancias de enlace vial. La señal identificativa T-306A no es suficientemente visible ni reconocida por los usuarios de la carretera. Existieron dificultades para localizar el paso a nivel tras el accidente, lo que retardó la respuesta de emergencias.",
+ "recomendaciones": [
+  "[S279] Rehabilitar las plataformas de espera del paso a nivel de Hyvämäki y trasladar los enlaces viales a una distancia suficiente. Dotar el paso a nivel de una instalación de aviso con barreras semiautomáticas. Destinatario: Agencia de Transporte de Finlandia (agilizar planificación).",
+  "[S143 – reiterada de B1/2000R] Los pasos a nivel deberían equiparse con señales claramente visibles en ambos sentidos de circulación indicando al menos el nombre del paso a nivel y su ubicación en coordenadas y punto kilométrico. El nombre debería ser visible también desde la locomotora. Instalación mediante colaboración entre municipios y la Agencia de Transporte de Finlandia.",
+  "Elaborar un listado de pasos a nivel por tramos de vía, a disposición del maquinista, regulador de tráfico y centro de emergencias, con ubicación exacta y nombre del paso a nivel.",
+  "La Administración del Centro de Respuesta a Emergencias debería asegurar que la información de localización de la red ferroviaria se utilice de forma uniforme en todos los centros de emergencia.",
+  "[Dictamen] VR Group debería equipar todos los trenes con dispositivos GPS adecuados para transmitir coordenadas precisas al centro de emergencias sin demora.",
+  "[Dictamen – reiterada] Garantizar una conexión telefónica móvil directa desde los lugares de accidente hasta el centro de emergencias correspondiente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

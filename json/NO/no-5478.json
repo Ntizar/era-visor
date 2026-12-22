@@ -1,0 +1,48 @@
+{
+ "id": "no-5478",
+ "pais": "NO",
+ "erail_id": "NO-5478",
+ "md_es": "md-es/NO/2017/NO 26.10.2017 2018-08 Trondheim sentralstasjon.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/08",
+ "titulo": "Descarrilamiento del primer vagón del tren 8702 de CargoNet AS en la estación central de Trondheim por calzo de freno pasado por alto",
+ "fecha_suceso": "2017-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Trondheim",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Puente Skansen, cambio de aguja antes del puente, vía 14, estación central de Trondheim"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF",
+  "Norsk Togteknikk AS",
+  "Forsvaret"
+ ],
+ "resumen": "El 26 de octubre de 2017, el primer vagón del tren de mercancías 8702 de CargoNet AS descarriló en un cambio de aguja en la estación central de Trondheim. Un calzo de freno colocado bajo la rueda izquierda del primer vagón durante el estacionamiento fue pasado por alto por el maquinista durante la comprobación de seguridad y prueba de frenos. Al ponerse en movimiento el tren, el calzo resbaló sobre los raíles hasta el primer cruce, donde se atascó y provocó el descarrilamiento. El vagón volcó de lado y perdió la carga (un vagón blindado), que cayó a la vía contigua, además de causar daños considerables en la infraestructura.",
+ "causa_directa": "Un calzo de freno colocado bajo la rueda del primer vagón fue pasado por alto durante la comprobación de seguridad y prueba de frenos. Al arrancar el tren, el calzo se deslizó hasta un cruce de vías donde se enclavó y descarriló el vagón tras unos 300 metros de marcha.",
+ "causas_sistemicas": "La oscuridad y la lluvia dificultaron la detección del calzo, cuyo color rojo estaba desgastado y con óxido, haciéndolo difícil de distinguir del entorno. Una valla junto al vagón limitaba la posibilidad de caminar a lo largo del lateral para inspeccionar las ruedas. Las auditorías internas de CargoNet revelaron casos en los que el procedimiento de comprobación de seguridad no se cumplía íntegramente, saltándose pasos para ahorrar tiempo. No existen barreras automáticas que detecten si se pasan por alto puntos de control durante estas comprobaciones.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2018/11T: Solicitar a Bane NOR SF que, en consulta con las empresas ferroviarias, evalúe medidas que reduzcan el peligro de que los bloques de freno colocados sean pasados por alto.",
+  "Recomendación JB n.º 2018/12T: Solicitar a CargoNet AS que garantice que el procedimiento de comprobación de seguridad y prueba funcional de los frenos se ejecute correctamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-10-26",
+ "titulo_erail": "Train derailment, 26-10-17, Trondheim station (Norway)",
+ "ubicacion_erail": "Trondheim station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.4365032,
+ "lng": 10.3980694,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trondheim",
+ "estacion": "Trondheim"
+}

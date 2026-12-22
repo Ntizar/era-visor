@@ -1,0 +1,48 @@
+{
+ "id": "fr-0227",
+ "pais": "FR",
+ "erail_id": "FR-0227",
+ "md_es": "md-es/FR/2012/Rapport_Lachapelle_Auzac_VF_04072012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2012-010",
+ "titulo": "Choque de un tren de viajeros contra un vehículo de trabajo en catenarias (LOR'AXE) en Lachapelle-Auzac (46)",
+ "fecha_suceso": "2012-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Souillac",
+  "provincia": "Lot (46)",
+  "pk": "528,495",
+  "linea": "París-Austerlitz a Toulouse",
+  "texto": "PK 528,495 de la vía 2, 8,5 km después de la estación de Souillac en dirección a Brive-la-Gaillarde"
+ },
+ "entidades": [
+  "SNCF",
+  "SNCF Infra",
+  "RFF"
+ ],
+ "resumen": "El 4 de julio de 2012 a las 8h43, el tren de viajeros Intercités n.º 3620 de la SNCF chocó contra un vehículo de trabajo en catenarias de tipo LOR'AXE que cruzaba la vía 2 para alcanzar una obra de mantenimiento en la vía 1 cerrada a la circulación. El jefe de obra había instalado una señal de parada manual y un dispositivo de maniobras sin recurrir al procedimiento de aseguramiento de obra previsto por las instrucciones operativas de la SNCF. El conductor del tren circulaba a 110 km/h por la vía 2 cuando avistó la señal y realizó una frenada de emergencia; el tren impactó al LOR'AXE a 30 km/h y este se encastró bajo la locomotora. No hubo heridos graves, solo un agente de la obra con una esguince de rodilla.",
+ "causa_directa": "La decisión del jefe de obra de hacer cruzar la vía 2 por el LOR'AXE sin haberse asegurado de la ausencia de trenes en esa vía que no estarían en condiciones de detenerse antes del obstáculo constituido por el vehículo.",
+ "causas_sistemicas": "Cuatro factores determinantes: la ausencia de puesta en marcha de un procedimiento de aseguramiento de la obra; la incorporación del LOR'AXE a la vía sin esperar el plazo requerido tras la instalación del dispositivo de maniobras; la mala calidad de la comunicación telefónica entre el jefe de obra y el agente de circulación de Souillac, que llevó a una interpretación errónea de la situación del tráfico; y la falta de control e improvisación en el cruce de vías por el LOR'AXE, realizado sin las cuñas previstas para franquear los raíles.",
+ "recomendaciones": [
+  "R1 (SNCF): Examinar las condiciones que permitirían facilitar, con total seguridad, la utilización del procedimiento de garantía de equipo durante los trabajos imprevistos con un bajo impacto sobre las circulaciones ferroviarias.",
+  "R2 (SNCF Infra): Recordar a los agentes encargados de los trabajos en las vías férreas la exigencia esencial del estricto cumplimiento de las medidas de cierre y protección que garantizan la ausencia de trenes que no estén en condiciones de detenerse antes de las obras.",
+  "R3 (RFF, SNCF): Garantizar el registro de todas las comunicaciones relacionadas con la explotación realizadas desde los teléfonos de servicio de los agentes de circulación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El BEA-TT invita adicionalmente a la SNCF a realizar un retorno de experiencia sobre la utilización de los nuevos vehículos de mantenimiento de catenarias de tipo LOR'AXE y sobre las condiciones de formación de sus conductores.",
+ "fecha": "2012-07-04",
+ "titulo_erail": "Trains collision with an obstacle, 04/07/2012, Lachapelle-Auzac (France)",
+ "ubicacion_erail": "Lachapelle-Auzac",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.9022157,
+ "lng": 1.4666492,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Souillac",
+ "estacion": "Souillac"
+}

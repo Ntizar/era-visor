@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-260412-290113-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_260412_290113_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0030/2012",
+ "titulo": "Conato de colisión por rebase de señal S1/3 en la estación de Río Huerva (Zaragoza)",
+ "fecha_suceso": "2012-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Río Huerva",
+  "provincia": "Zaragoza",
+  "pk": "16+973",
+  "linea": "214 La Cartuja a CIM de Zaragoza",
+  "texto": "Estación (apartadero) de Río Huerva, PK 16+973, tramo Bif. Teruel – Cartuja – Ag. 23.3, vía única, sentido Barcelona"
+ },
+ "entidades": [
+  "Logitren Ferroviaria S.A.",
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de abril de 2012 a las 23:58 h, el tren de mercancías 99561 de Logitren rebasó indebidamente la señal de salida S1/3 en indicación de parada en la estación de Río Huerva (Zaragoza), produciéndose un conato de colisión con el tren 91182 de Renfe Operadora que estaba detenido ante la señal E2. El maquinista no se apercibió a tiempo de la indicación de la señal S1/3 y aplicó el freno de emergencia cuando ya se encontraba a solo 25 m de la señal, sin conseguir evitar el rebase. El tren quedó detenido 18 m después de la señal, sin llegar a talonar el cambio de acceso a vía general. No hubo víctimas ni daños materiales.",
+ "causa_directa": "Rebase indebido por el tren de mercancías 99561 de la señal de salida S1/3, en indicación de parada, por incumplimiento de la orden dada por la señal al personal de conducción.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

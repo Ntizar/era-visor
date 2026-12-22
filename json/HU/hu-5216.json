@@ -1,0 +1,38 @@
+{
+ "id": "hu-5216",
+ "pais": "HU",
+ "erail_id": "HU-5216",
+ "md_es": "md-es/HU/2017/HU-5216_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0004-5",
+ "titulo": "Colisión entre dos trenes durante maniobra de empuje entre las estaciones Ceglédbercel-Cserő y Cegléd",
+ "fecha_suceso": "2017-01-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ceglédbercel-Cserő - Cegléd",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones Ceglédbercel-Cserő y Cegléd"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 2 de enero de 2017, a las 18:55, se produjo una colisión entre dos trenes (el IC616 y el tren regional 2846) entre las estaciones Ceglédbercel-Cserő y Cegléd en Hungría. La causa fue una maniobra no regulada de empuje de un tren varado por otro tren, realizada sin las condiciones de seguridad adecuadas. Los maquinistas conmutaron los equipos de control de tren al modo maniobra, desactivando la protección automática contra señales. El resultado fue la colisión con 2 heridos graves y 0 fallecidos.",
+ "causa_directa": "El maquinista del tren que remolcaba (IC616) no permaneció en su vehículo tras finalizar el empuje, y los dos trenes no estaban acoplados entre sí, produciéndose la colisión.",
+ "causas_sistemicas": "La práctica habitual de empujar trenes con otros trenes sin regulación específica; MÁV Zrt. no desarrolló normas para este tipo de asistencia; el sistema normativo no contenía reglas por situación sino que exigía recopilar reglas de múltiples fuentes; falta de cultura de seguridad: personas conscientes del peligro no alertaron a los implicados; ausencia de comunicación continua entre maquinistas; equipos de control de tren mal configurados.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2017-01-02",
+ "titulo_erail": "Trains collision, 02-01-17, Between Cegledbercel-Csero and Cegléd stations (Hungary)",
+ "ubicacion_erail": "Between Cegledbercel-Csero and Cegléd stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": "Covers also 03-17-21 accident TBC",
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

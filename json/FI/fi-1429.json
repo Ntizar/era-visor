@@ -1,0 +1,51 @@
+{
+ "id": "fi-1429",
+ "pais": "FI",
+ "erail_id": "FI-1429",
+ "md_es": "md-es/FI/2012/FI 22.05.2012 R2012_02_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2012-02",
+ "titulo": "Descarrilamiento de vagones de transporte de desvíos en las playas de vías de Riihimäki y Kouvola, Finlandia",
+ "fecha_suceso": "2012-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Riihimäki",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Extremo sur de la playa de vías de la estación de Riihimäki; segundo suceso en la playa de vías de mercancías de Kouvola"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Track Oy",
+  "Liikennevirasto",
+  "Liikenteen turvallisuusvirasto"
+ ],
+ "resumen": "El 22 de mayo de 2012, un vagón de transporte de desvíos (16.º de un tren de mercancías con 33 vagones) descarriló en los desvíos de la playa de vías de Riihimäki a 26 km/h, cayendo con su carga sobre la vía adyacente y provocando daños significativos que interrumpieron el tráfico durante un día. Un mes después, el 28 de junio de 2012, otro vagón similar descarriló en la playa de vías de Kouvola a 14 km/h. En ambos casos la causa principal fue una carga desequilibrada con una relación de peso por eje de 1:1,96, lo que generó gran fricción entre el bastidor del vagón y los cojinetes laterales, dificultando el giro de los bogies en curvas y desvíos.",
+ "causa_directa": "Carga desequilibrada con relación de peso por eje de 1:1,96 que generó fricción significativa entre el bastidor y los cojinetes laterales, dificultando el giro de los bogies en desvíos. Los defectos de la vía (grieta en el raíl en Riihimäki, desgases excesivos y asentamientos en Kouvola) contribuyeron a que la pestaña de la rueda subiera sobre el raíl.",
+ "causas_sistemicas": "Las instrucciones de carga del vagón de transporte de desvíos no eran unívocas ni precisas. La evaluación de riesgos del sistema de gestión de la seguridad no incluía todas las actividades establecidas existentes. El sistema de monitorización del estado de los desvíos no garantizaba la reparación o sustitución de todos los desvíos en mal estado. No existían instrucciones claras de actuación ante el incumplimiento de los valores límite y límites agudos de los desvíos. Los centros de pivote de los bogies estaban secos y oxidados por mantenimiento insuficiente.",
+ "recomendaciones": [
+  "Modificar el vagón de transporte de desvíos para que la relación de peso por eje cumpla las instrucciones generales de carga (máximo 1,25:1). Destinatario: VR Track Oy.",
+  "Completar la redacción de las instrucciones de carga del vagón de transporte de desvíos para que sean unívocas y precisas. Destinatario: VR Track Oy.",
+  "La evaluación de riesgos del sistema de gestión de la seguridad debería incluir también las actividades establecidas existentes. Destinatario: VR Track Oy.",
+  "En el sistema de monitorización del estado de los desvíos, los desvíos en mal estado deberían repararse o sustituirse para cumplir los valores de medida establecidos. Destinatario: Liikennevirasto.",
+  "Deberían existir instrucciones de actuación unívocas en materia de mantenimiento y restricciones de circulación para el incumplimiento de los valores límite y límites agudos de los desvíos. Destinatario: Liikennevirasto."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Dos accidentes análogos ocurridos con un mes de diferencia. Sin víctimas. El accidente de Riihimäki causó una perturbación significativa del tráfico durante un día; las vías volvieron al uso normal tras nueve días.",
+ "fecha": "2012-05-22",
+ "titulo_erail": "Train derailment, 22-05-12, Riihimäki marshalling yard on 22 May 2012 and Kouvola marshalling yard on 28 June 2012 (Finland)",
+ "ubicacion_erail": "Riihimäki marshalling yard on 22 May 2012 and Kouvola marshalling yard on 28 June 2012",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.7353461,
+ "lng": 24.781958,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Riihimäki",
+ "estacion": "Riihimäki"
+}

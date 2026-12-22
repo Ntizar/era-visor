@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-hr-12-01-2015-kupinec-kona-no",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 12.01.2015 Kupinec_Konačno_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-52",
+ "titulo": "Colisión entre tren rápido y vehículo de mercancías en el paso a nivel de Kupinec, Croacia",
+ "fecha_suceso": "2015-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Rijeka - Osijek",
+  "texto": "Paso a nivel ferroviario-carretero (ŽCP) de Kupinec, vía local L31148 Pavučnjak, término municipal de Samobor, tramo de vía M202 entre Zdenčina y Horvati"
+ },
+ "entidades": [
+  "HŽ (gestor de infraestructura ferroviaria)",
+  "Municipio de Samobor",
+  "Komunalac d.o.o. Samobor"
+ ],
+ "resumen": "El 12 de enero de 2015, un vehículo motorizado de mercancías circulaba por la vía local entre Pavučnjak y Kupinec cuando, al aproximarse al paso a nivel de Kupinec, observó las señales luminosas y acústicas de aviso de llegada de tren. El conductor frenó de emergencia pero el vehículo se detuvo sobre el paso a nivel debido a la resbaladidad del firme y quedó bloqueado con la parte delantera en la vía. A las 9:52, el tren rápido número 703 impactó contra el vehículo. La evacuación de pasajeros y personal técnico se realizó sin dificultades.",
+ "causa_directa": "La salida del vehículo motor de mercancías por el paso a nivel (ŽCP) inmediatamente antes de la llegada del tren a dicho punto.",
+ "causas_sistemicas": "El municipio de Samobor y la empresa municipal Komunalac Samobor no cuentan con sistemas de gestión de la seguridad desarrollados. No existe un marco regulatorio que exija a las administraciones locales y empresas municipales desarrollar un sistema de gestión de la seguridad.",
+ "recomendaciones": [
+  "RS 6/15 – Al municipio de Samobor: los servicios responsables del mantenimiento de la vía pública deberían mantener la vegetación junto a la vía cerca del paso a nivel de Kupinec de manera que las señales de tráfico sean visibles para los participantes en el tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-01-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

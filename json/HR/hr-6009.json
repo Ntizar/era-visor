@@ -1,0 +1,47 @@
+{
+ "id": "hr-6009",
+ "pais": "HR",
+ "erail_id": "HR-6009",
+ "md_es": "md-es/HR/2019/HR-6009-KI Novoselec lom osovine.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-20-22",
+ "titulo": "Descarrilamiento del tren 61153 por rotura del eje de un vagón de mercancías serie Tadds en la línea M103 junto a Novoselec",
+ "fecha_suceso": "2019-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Novoselec",
+  "provincia": null,
+  "pk": "055+780",
+  "linea": "M103",
+  "texto": "PK 055+780 km, línea M103, cerca de la estación de Novoselec; el tren se detuvo en el PK 056+480 km"
+ },
+ "entidades": [
+  "HŽ",
+  "RPV Slavonski Brod",
+  "OV Održavanje vagona d.o.o.",
+  "ASŽ"
+ ],
+ "resumen": "El 18 de junio de 2019, el tren de mercancías 61153, compuesto por veinticuatro vagones cargados con urea, circulaba por la línea M103 cuando en el PK 055+780 km se descarriló el segundo vagón detrás de la locomotora (número 31 78 0818 129-9, serie Tadds) debido a la rotura del eje del primer bogie. El tren continuó hasta ŽCP Križ donde la rueda descarrilada impactó contra la guía y rompió el resto del eje. El maquinista percibió irregularidades y aplicó el freno de emergencia, deteniéndose el tren en el PK 056+480 km. No hubo heridos ni vuelco de vagones, pero sí daños materiales en la infraestructura y los vehículos.",
+ "causa_directa": "La rotura del eje del vagón de mercancías serie Tadds número 31 78 0818 129-9 por fatiga del material, que provocó el descarrilamiento del primer bogie del vagón.",
+ "causas_sistemicas": "Antigüedad del eje (más de cuarenta años), rotura parcial previa del eje no detectada durante las inspecciones técnicas periódicas, inaccesibilidad de la zona de rotura durante la inspección técnica, instalación de ejes con antigüedad superior a cuarenta años sin prueba ultrasónica adecuada, y limitaciones del sistema de inspección para detectar fisuras por fatiga (no generan calor).",
+ "recomendaciones": [
+  "AIN/06 SR 13/2020: A los talleres autorizados para el mantenimiento de vehículos ferroviarios en Croacia se les recomienda que, cuando se instalen ejes con antigüedad superior a cuarenta años, realicen una prueba ultrasónica al menos por parte de dos personas capacitadas para ese tipo de prueba. Destinatario: Agencia de Seguridad del Tráfico Ferroviario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-18",
+ "titulo_erail": "Broken wheels or axles, 18-06-19, Novoselec (Croatia)",
+ "ubicacion_erail": "Novoselec",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.6492241,
+ "lng": 16.5299599,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Novoselec",
+ "estacion": "Novoselec"
+}

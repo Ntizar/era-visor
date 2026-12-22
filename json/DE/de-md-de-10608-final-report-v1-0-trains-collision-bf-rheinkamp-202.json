@@ -1,0 +1,43 @@
+{
+ "id": "de-md-de-10608-final-report-v1-0-trains-collision-bf-rheinkamp-202",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2024/de-10608 final report v1.0 trains collision bf rheinkamp 20240924.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2024-09/008-3323",
+ "titulo": "Colisión entre tren de pasajeros DPN-G 75332 y locomotora estacionada en la aguja 41 del Bf Rheinkamp",
+ "fecha_suceso": "2024-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Rheinkamp",
+  "provincia": null,
+  "pk": null,
+  "linea": "Moers – Xanten",
+  "texto": "Aguja 41, número de línea 2330"
+ },
+ "entidades": [
+  "DB InfraGO AG",
+  "Rail Cargo Carrier - Deutschland GmbH"
+ ],
+ "resumen": "El 24.09.2024 hacia las 07:15 h, el tren de pasajeros DPN-G 75332 en trayecto Duisburg Hbf–Xanten colisionó en el Bf Rheinkamp, en la aguja 41, con una locomotora (Tfz 1116 153) que no se encontraba libre de signos límite tras una maniobra previa. Cuatro personas resultaron heridas graves y doce leves, con daños materiales estimados en 834.500 €. La investigación determinó dos factores causales: el conductor no estacionó la locomotora de forma libre de señales de límite, y el jefe de maniobras (Fdl) omitió comprobar correctamente el itinerario antes de autorizar la entrada del tren.",
+ "causa_directa": "Omisión de la comprobación de la posición libre de señal de límite de la locomotora estacionada por parte del conductor [F1], combinada con la omisión de la comprobación de vía por parte del Fdl al establecer la ruta de entrada para el DPN-G 75332 [F2].",
+ "causas_sistemicas": "La estación carecía de instalaciones técnicas automáticas de liberación de vía, dependiendo exclusivamente de la observación visual humana para la comprobación de itinerarios. Déficit de supervisión del personal del puesto de mando. La recomendación de seguridad EUB Nr. 01/2018 sobre equipar estaciones con instalaciones automáticas de liberación de vía no se había aplicado en el Bf Rheinkamp.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emitieron recomendaciones de seguridad nuevas. Se señala que la recomendación EUB Nr. 01/2018 sigue vigente. En el segundo semestre de 2026 se pondrá en servicio un puesto de mando electrónico en la línea Moers–Xanten que eliminará el riesgo de errores por comprobación visual de itinerario.",
+ "fecha": "2024-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5034589,
+ "lng": 6.6245779,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rheinkamp",
+ "estacion": "Rheinkamp"
+}

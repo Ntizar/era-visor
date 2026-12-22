@@ -1,0 +1,50 @@
+{
+ "id": "uk-534",
+ "pais": "GB",
+ "erail_id": "UK-534",
+ "md_es": "md-es/UK/2008/090618_R152009_ActonWest_24062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2009",
+ "titulo": "Colisión entre un tren de pasajeros y dos máquinas de rectificado montadas sobre raíles en Acton West",
+ "fecha_suceso": "2008-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Acton West Junction",
+  "provincia": null,
+  "pk": null,
+  "linea": "Great Western Main Line (Paddington–Bristol)",
+  "texto": "Vía de subida de alivio (up relief) al este de los cambios de vía en Acton West Junction, cerca del punto de acceso 4m 70c"
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "Alrededor de las 01:00 horas del 24 de junio de 2008, tres miembros de un equipo de rectificado se encontraban junto a dos máquinas de rectificado montadas sobre raíles en la vía de subida de alivio al este de los cambios de vía en Acton West Junction, esperando permiso para desplazarlas hacia Ealing Broadway. El tren 2P01, servicio de las 00:15 desde Reading a London Paddington, circuló por la vía principal de subida a través de los cambios hacia la vía de subida de alivio y embistió las máquinas. Nadie resultó herido, pero el tren sufrió daños en el equipo de frenado y un agujero en el depósito de combustible del primer coche. Los 25 pasajeros fueron evacuados de forma segura.",
+ "causa_directa": "Las máquinas de rectificado montadas sobre raíles se situaron en la vía de subida de alivio en Acton West, en un tramo de ferrocarril que estaba abierto a la circulación de trenes.",
+ "causas_sistemicas": "Desconocimiento por parte del COSS del área de Acton West; desconocimiento del área por quien preparó el expediente COSS; formato inadecuado del formulario RT9909; ausencia de diagrama de disposición de vías en el punto de acceso; arreglos de gestión del Departamento de Servicios del Área de Reading deficientes; falta de verificación de expedientes COSS por personal con conocimiento del área; incumplimiento de la norma NR/PRC/MTC/PL0056 en la reunión informativa del PICOP no detectado por auditorías; carga de trabajo excesiva del Supervisor de Ingeniería.",
+ "recomendaciones": [
+  "Que las personas implicadas en la preparación y ejecución de trabajos de ingeniería in situ tengan un conocimiento geográfico adecuado del lugar donde se vayan a realizar los trabajos.",
+  "Mejoras en los arreglos para la preparación del material utilizado para promover la seguridad del personal que trabaja en la vía, y en el contenido de dicho material.",
+  "Agilizar la provisión de información sobre la disposición de la vía en los puntos de acceso.",
+  "Network Rail debe investigar en qué medida las reuniones informativas del PICOP cumplen los requisitos de NR/L2/MTC/PL0056 a nivel nacional y considerar el desarrollo de formularios estándar.",
+  "Network Rail debe revisar sus arreglos de auditoría aplicados a la planificación de ocupaciones para establecer cómo fue posible que la reunión informativa del PICOP en Paddington incumpliera los requisitos durante un período prolongado.",
+  "Network Rail debe emitir orientación a las rutas sobre cómo lograr un equilibrio equitativo del trabajo entre el personal crítico para la seguridad dentro de las ocupaciones.",
+  "Network Rail debe realizar una revisión de los arreglos dentro de la ruta Western para garantizar que los empleados que realizan evaluaciones en vía estén siendo supervisados correctamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-06-24",
+ "titulo_erail": "Trains collision with an obstacle, 24/06/2008, Ealing Broadway station, West London (United Kingdom)",
+ "ubicacion_erail": "Ealing Broadway station, West London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5149803,
+ "lng": -0.3004067,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ealing Broadway",
+ "estacion": "Ealing Broadway"
+}

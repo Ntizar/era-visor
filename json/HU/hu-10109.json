@@ -1,0 +1,43 @@
+{
+ "id": "hu-10109",
+ "pais": "HU",
+ "erail_id": "HU-10109",
+ "md_es": "md-es/HU/2021/HU-10109_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0849-5",
+ "titulo": "Colisión entre tren y turismo en el paso a nivel AS46 entre las estaciones de Tócóvölgy y Hajdúböszörmény (Hungría)",
+ "fecha_suceso": "2021-08-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tócóvölgy",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel asegurado con semáforo de barrera complementado con barrera semiautomática, referencia AS46, entre las estaciones de Tócóvölgy y Hajdúböszörmény, término municipal de Debrecen"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 20 de agosto de 2021, a las 16:35, el tren n.º 36613 colisionó con un turismo en el paso a nivel AS46 entre las estaciones de Tócóvölgy y Hajdúböszörmény. Las dos personas que viajaban en el turismo fallecieron. Los dispositivos de señalización del paso a nivel funcionaron correctamente, emitiendo la señal de prohibición 39 segundos antes de la llegada del tren. El conductor del turismo, circulando con exceso de velocidad, intentó esquivar la barrera semiautomática cerrada adentrándose en el paso a nivel por el centro de la calzada, donde colisionó con el tren.",
+ "causa_directa": "El conductor del turismo, a pesar de la señal de prohibición del semáforo de barrera, eludió la barrera semiautomática y entró en el paso a nivel, circulando con exceso de velocidad durante la aproximación.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-08-20",
+ "titulo_erail": "Level crossing accident, 20/08/202, Tócóvölgy (AS46)",
+ "ubicacion_erail": "Tócóvölgy - Hajdúböszörmény (AS46)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5293857,
+ "lng": 21.5884323,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tócóvölgy",
+ "estacion": "Tócóvölgy"
+}

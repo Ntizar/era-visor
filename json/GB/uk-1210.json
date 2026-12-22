@@ -1,0 +1,53 @@
+{
+ "id": "uk-1210",
+ "pais": "GB",
+ "erail_id": "UK-1210",
+ "md_es": "md-es/UK/2011/120809_R172012_Althorpe_Park_18072011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2012",
+ "titulo": "Panel metálico desprendido de contenedor de tren de mercancías golpea máquina estabilizadora cerca de Althorpe Park, Northamptonshire",
+ "fecha_suceso": "2011-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Long Buckby",
+  "provincia": "Northamptonshire",
+  "pk": "73½",
+  "linea": "Línea Principal de la Costa Oeste (Rugby–Northampton)",
+  "texto": "Cerca del hito kilométrico 73½, a unas dos millas al este de la estación de Long Buckby (75 millas 37 cadenas), en la línea de Northampton ascendente"
+ },
+ "entidades": [
+  "Broadcrown",
+  "LV Shipping",
+  "Maersk Line",
+  "Freightliner",
+  "Roadways Container Logistics",
+  "Colas Rail",
+  "Network Rail"
+ ],
+ "resumen": "El 18 de julio de 2011, un panel metálico parcialmente desprendido de un tren de contenedores (4L68) golpeó la cabina de una máquina estabilizadora de vía (6J02) que circulaba por la línea adyacente cerca de Althorpe Park, Northamptonshire. Los paneles procedían de dos contenedores de mercancías modificados equipados con unidades de generación de energía, y habían sido instalados como medida temporal para evitar la entrada de agua durante el trayecto marítimo. No hubo heridos, pero existía potencial de consecuencias más graves. La causa fue el aflojamiento de los tornillos que sujetaban los paneles durante el transporte ferroviario.",
+ "causa_directa": "Los tornillos que sujetaban los paneles metálicos a los contenedores se aflojaron durante el transporte por ferrocarril, debido a una pérdida de la fuerza de sujeción en la unión atornillada causada por las propiedades mecánicas de una junta de espuma instalada entre los componentes.",
+ "causas_sistemicas": "Ni el Convenio Internacional sobre Contenedores Seguros (CSC) ni el fabricante requerían una evaluación estructural de la unión atornillada de los accesorios exteriores. Las salvaguardias operativas para evitar el transporte de contenedores inadecuados dependían únicamente de exámenes visuales, incapaces de identificar defectos estructurales ocultos. El esquema regulatorio CSC excluía cualquier requisito de evaluar los accesorios de los contenedores frente a criterios de carga externos previsibles.",
+ "recomendaciones": [
+  "La Health and Safety Executive debería emitir un boletín de seguridad para hacer consciente a fabricantes y usuarios de contenedores de carga convertidos de la necesidad de evaluar la adecuación de uniones atornilladas de accesorios exteriores al diseñar, modificar o reparar contenedores, y pedir a los organismos de aprobación que difundan esta información.",
+  "La Health and Safety Executive debería solicitar a la Organización Marítima Internacional que emita un informe de seguridad a todos los organismos autorizados para aprobar contenedores, indicándoles la necesidad de considerar la integridad de todos los accesorios exteriores y sus fijaciones frente a todas las cargas previsibles en servicio.",
+  "La Health and Safety Executive debería solicitar que la International Maritime Organization revise los informes internacionales sobre desprendimiento estructural de contenedores y evalúe el riesgo; si procede, actualizar la Convención Internacional sobre Contenedores Seguros para incluir requisitos sobre integridad de accesorios exteriores.",
+  "Freightliner debería revisar sus procedimientos operativos y condiciones de aceptación de contenedores de carga para confirmar que las disposiciones existentes garantizan una integridad estructural suficiente, sin depender solo de inspecciones visuales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-07-18",
+ "titulo_erail": "Trains collision with an obstacle, 18/07/2011, Near Althorpe Park, Northamptonshire (United Kingdom)",
+ "ubicacion_erail": "Near Althorpe Park, Northamptonshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2941445,
+ "lng": -1.0852284,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Long Buckby",
+ "estacion": "Long Buckby"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "sk-md-final-report-zilina-190712",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/Final_report-Zilina-190712.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "20345/2012-SŽDD/z.51271",
+ "titulo": "Accidente grave con fallecimiento de inspector de vía durante maniobras en la estación de Žilina (Eslovaquia)",
+ "fecha_suceso": "2012-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Žilina",
+  "provincia": null,
+  "pk": "337,214",
+  "linea": null,
+  "texto": "Estación de Žilina, sector St. 4, aguja n.º 93, pk 337,214"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Cargo Slovakia, a.s."
+ ],
+ "resumen": "Durante la realización de maniobras por parte de la 2.ª dotación de maniobras de ZSSK CARGO en la estación de Žilina, el inspector de vía – patrullero Emil Urbaník, empleado de ŽSR, falleció como consecuencia de ser atropellado por el movimiento de un vehículo ferroviario. El cuerpo fue hallado delante del desvío n.º 93 en el pk 337,214. Ninguno de los participantes en la maniobra vio al inspector en la zona de vías. La causa del accidente no pudo determinarse debido a la ausencia de testigos presenciales directos.",
+ "causa_directa": "La causa del accidente grave no ha podido ser determinada debido a que no hubo testigos presenciales directos en el momento del suceso.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar instrucción extraordinaria sobre el reglamento ŽSR Bz1 dirigida a empleados de ŽSR y Cargo Slovakia a.s. que acceden a las vías, en las partes que afectan a la circulación segura en las vías.",
+  "Equipar a los inspectores de línea – vigilantes con radios para comunicarse con el jefe de circulación o el jefe de maniobras durante maniobras en estaciones de clasificación.",
+  "Al realizar inspección de vías, presentarse en cada puesto dentro cuyo ámbito se realiza la ronda.",
+  "Notificar el cumplimiento de las tareas asignadas y medidas adoptadas al MDVRR SR."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El proceso penal fue archivado por la Fiscalía de Žilina al no cumplirse los elementos del tipo penal de homicidio. Se detectó que en el lugar del desvío n.º 93 no se cumple el espacio libre escalonado y de manipulación. Como medida adoptada se realizó la tala de árboles para mejorar la visibilidad.",
+ "fecha": "2012-07-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

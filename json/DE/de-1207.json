@@ -1,0 +1,45 @@
+{
+ "id": "de-1207",
+ "pais": "DE",
+ "erail_id": "DE-1207",
+ "md_es": "md-es/DE/2011/Untersuchungsbericht 26072011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2011-07/00178",
+ "titulo": "Incendio de locomotora BR 114 en tren regional RE 18150 en la estación de Berlín Ostbahnhof",
+ "fecha_suceso": "2011-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Berlin Ostbahnhof",
+  "provincia": null,
+  "pk": "0,100",
+  "linea": "Berlín Hbf - Guben (frontera DB)",
+  "texto": "Estación de Berlín Ostbahnhof, vía 207, tramo 6153 Berlín Hbf - Guben"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Regio AG"
+ ],
+ "resumen": "El 26 de julio de 2011, durante la circulación del tren regional RE 18150 Frankfurt (Oder) – Brandenburg Hbf, la locomotora BR 114 número 9180 6 114 009-4, situada al final del tren, se incendió en la estación de Berlín Ostbahnhof. El incendio afectó a la cabina de conducción 1 y al vagón de dos pisos acoplado delante. El conductor realizó una inspección e intentó la extinción con un extintor hasta la llegada del cuerpo de bomberos de Berlín. Se evacuó a los viajeros y no hubo heridos, pero los daños materiales ascendieron a aproximadamente 436.000 €.",
+ "causa_directa": "Contactos defectuosos o mala conexión de las terminales de cable a las barras colectrices de aluminio del punto de conexión del motor de tracción 1, lo que provocó un aumento de la resistencia de transición, erosión por chispas y sobrecalentamiento, originando el incendio.",
+ "causas_sistemicas": "Múltiples factores contribuyentes: oxidación del aluminio por reacción electroquímica con cables de cobre, uso inadecuado de grasa de cobre no conductora, diferentes pares de apriete, falta de contacto en toda la superficie entre punta de cable y barra colectriz, sección transversal insuficiente del terminal de conexión, microfisuras en la soldadura del terminal, suciedad por polvo de frenos, daños o ausencia de manguitos termorretráctiles, diferencias en presiones de prensado y posibles defectos de fabricación en terminales de cable.",
+ "recomendaciones": [
+  "Verificar si deberían preverse medidas para aumentar la seguridad contra incendios en las barras colectores y los puntos de conexión de los motores de tracción (en particular, el punto de conexión del motor de tracción 1 y 4) de las unidades motrices de las series BR 112, 114 y 143 de diseño similar, con el fin de evitar resistencias de transición excesivamente altas y una distribución desigual de la corriente. — Destinatario: Titular"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-07-26",
+ "titulo_erail": "Fire in RS, 7/26/2011, Bahnhof Berlin-Ostbahnhof, Gleis 207 (Germany)",
+ "ubicacion_erail": "Bahnhof Berlin-Ostbahnhof, Gleis 207",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5103817,
+ "lng": 13.4349112,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Berlin Ostbahnhof",
+ "estacion": "Berlin Ostbahnhof"
+}

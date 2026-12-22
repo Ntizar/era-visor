@@ -1,0 +1,46 @@
+{
+ "id": "no-10398",
+ "pais": "NO",
+ "erail_id": "NO-10398",
+ "md_es": "md-es/NO/2023/NO-10398 - 2024-03 Bybanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2024/03",
+ "titulo": "Colisión con el tope de fondo en Fyllingsdalen terminal (Bergen) el 28 de marzo de 2023",
+ "fecha_suceso": "2023-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Fyllingsdalen terminal",
+  "provincia": "Bergen",
+  "pk": null,
+  "linea": "Línea 2 de Bybanen",
+  "texto": "Terminal de Fyllingsdalen, Bergen"
+ },
+ "entidades": [
+  "Tide Buss og Bane AS",
+  "Bybanen AS",
+  "Bybanen Utbygging"
+ ],
+ "resumen": "El 28 de marzo de 2023 a las 11:48, el coche de tranvía 228 colisionó a 16 km/h contra el tope de fondo de la terminal de Fyllingsdalen en Bergen. El vehículo no se detuvo en el punto de parada previsto en el andén y continuó más allá del corto solape entre andén y tope de fondo. Siete pasajeros resultaron heridos y el coche sufrió graves daños. La investigación no logró determinar la causa de que el vehículo no se detuviera donde se preveía, y las inspecciones técnicas no revelaron defectos en el coche.",
+ "causa_directa": "El vehículo de tranvía no se detuvo en el andén según lo previsto; continuó más allá del corto solape entre andén y tope de fondo y lo impactó a 16 km/h. No se pudo determinar la causa técnica de que el coche no se detuviera donde estaba previsto.",
+ "causas_sistemicas": "El diseño del tope de fondo era una estructura de hormigón muy robusta que anulaba las funciones de absorción de impactos del coche, contribuyendo a mayores daños. Los procesos de análisis de riesgo se centraron en un escenario de accidente mayor (caída al terreno inferior) sin evaluar adecuadamente los peligros más probables de menor gravedad. Se detectó un problema de seguridad sistémico en Tide Buss og Bane AS relacionado con la discrepancia entre el alcance del temario de formación de conductores y el tiempo disponible para la misma.",
+ "recomendaciones": [
+  "Recomendación 2024/04T: La Autoridad Ferroviaria Noruega debe solicitar a Tide Buss og Bane AS que evalúe el sistema de formación y, si es necesario, realice cambios para garantizar que los futuros alumnos alcancen los objetivos de aprendizaje establecidos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-03-28",
+ "titulo_erail": "Trains collision with an obstacle, 28/3/2023, Fyllingsdalen terminal (Norway)",
+ "ubicacion_erail": "Fyllingsdalen terminal",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.3485789,
+ "lng": 5.2895815,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fyllingsdalen terminal",
+ "estacion": "Fyllingsdalen terminal"
+}

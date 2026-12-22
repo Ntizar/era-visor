@@ -1,0 +1,43 @@
+{
+ "id": "sk-md-a3-dnv-260506",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2006/A3 DNV-260506.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "97/2006/O440/11",
+ "titulo": "Colisión de tren Pn N45845 con vehículo VAZ 2101 en paso a nivel pk 6,773 entre Drienovská Nová Ves y Ličartovce (Eslovaquia)",
+ "fecha_suceso": "2006-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Drienovská Nová Ves",
+  "provincia": null,
+  "pk": "6,773",
+  "linea": "Kysak – Plaveč",
+  "texto": "Paso a nivel protegido en el pk 6,773 entre la estación Drienovská Nová Ves y el punto de bifurcación VÝH Ličartovce, línea Kysak–Plaveč, cruce con carretera nacional n.º 68"
+ },
+ "entidades": [
+  "ŽSR",
+  "ZSSK Cargo a. s."
+ ],
+ "resumen": "El 26 de mayo de 2006 a las 02:20 h, el tren Pn N45845 (remolcado por locomotora HDV 131 081-2/082-0) colisionó con un vehículo motorizado de carretera VAZ 2101 en el paso a nivel del pk 6,773 entre las estaciones Drienovská Nová Ves y Ličartovce. El conductor del vehículo, tras ver bajar las barreras, aceleró e intentó rodearlas, invadiendo el paso a nivel justo delante del tren. A pesar del uso del freno de emergencia y el silbato por parte del maquinista, la colisión fue inevitable. El vehículo quedó atrapado bajo el lado derecho de la locomotora hasta el pk 6,420. Se produjeron cinco fallecidos en el vehículo de carretera y destrucción total del mismo.",
+ "causa_directa": "El conductor del vehículo de carretera VAZ 2101 incumplió la Ley 315/96 Z.z. y la Ley 164/96 Z.z. § 75 apartado 26 (P1 art. 2), acelerando e intentando rodear las barreras bajadas del paso a nivel, invadiendo la vía justo delante del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El sistema de protección del paso a nivel (PZZ) funcionaba correctamente y no fue causa del incidente. No se adoptan medidas preventivas al no haberse identificado fallos en empleados ni instalaciones de ŽSR ni del transportista ZSSK. La investigación penal continúa a cargo del ŽP Odbor Prešov y el OR PZ SR, ODI Prešov.",
+ "fecha": "2006-05-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9114818,
+ "lng": 21.2452436,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Drienovská Nová Ves",
+ "estacion": "Drienovská Nová Ves"
+}

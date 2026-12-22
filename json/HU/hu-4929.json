@@ -1,0 +1,45 @@
+{
+ "id": "hu-4929",
+ "pais": "HU",
+ "erail_id": "HU-4929",
+ "md_es": "md-es/HU/2015/HU 01.11.2015 2015-1160-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1160-5",
+ "titulo": "Descarrilamiento de un tranvía de cremallera en la parada de Orgonás (Budapest) por desprendimiento del desbrozador de vía",
+ "fecha_suceso": "2015-11-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Orgonás",
+  "provincia": null,
+  "pk": null,
+  "linea": "Széchenyi-hegy – Városmajor",
+  "texto": "Parada de Orgonás, tras abandonar el desvío n.º 1 de la derivación de tráfico, en bajada desde Széchenyi-hegy hacia Városmajor"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 1 de noviembre de 2015 a las 22:18, el tranvía eléctrico de cremallera n.º 60 que circulaba en bajada desde Széchenyi-hegy hacia Városmajor descarriló con ambos ejes del primer bogie en la aguja de maniobra de Orgonás, tras el desprendimiento del raíl de deshielo (desbrozador de vía). La causa directa fue la rotura del anclaje del desbrozador de vía, si bien se vio agravada por el extremo desgaste del raíl dentado y las vibraciones dañinas que provocan la rápida destrucción de la estructura del vehículo. El mantenimiento de la vía no lograba seguir el ritmo del desgaste de los dientes de la rueda, y no había piezas de repuesto disponibles para su sustitución.",
+ "causa_directa": "Desprendimiento del desbrozador de vía (raíl de deshielo) por rotura del anclaje del soporte izquierdo (soldadura fatigada), lo que provocó que el primer bogie del vehículo abandonara la vía al subir sobre la pieza desprendida.",
+ "causas_sistemicas": "El raíl dentado está extremadamente desgastado desde 1973, generando vibraciones e impactos dañinos que aceleran la destrucción de la estructura del vehículo y el aflojamiento regular del desbrozador de vía. Las inversiones en mantenimiento se redujeron precisamente cuando la vía envejecida requería intervenciones reforzadas: las inspecciones semanales se hacían solo 1 vez en lugar de 3, y se suprimió el equipo permanente de trabajo entre 2000 y 2008. La sustitución frecuente de piñones de tracción resta recursos a otras medidas de seguridad.",
+ "recomendaciones": [
+  "BA2015-1160-5-01: La KBSZ recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Desarrollo Nacional que examine el sistema de mantenimiento de vía operativo de la red de vía, en qué medida es apto para detectar y corregir los defectos de vía que superan los límites dimensionales (con especial atención también al perfil del piñón), y que adopte las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-01",
+ "titulo_erail": "Train derailment, 01-11-15, Orgonás (Hungary)",
+ "ubicacion_erail": "Orgonás",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.506705,
+ "lng": 19.0025355,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Orgonás",
+ "estacion": "Orgonás"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "cz-10417",
+ "pais": "CZ",
+ "erail_id": "CZ-10417",
+ "md_es": "md-es/CZ/2023/CZ-10417 - 231217_final_report_Bystrice_pod_Hostynem_Holesov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1945/2023/DI",
+ "titulo": "Colisión del tren Os 3902 con un camión y descarrilamiento en el paso a nivel P7263 entre Bystřice pod Hostýnem y Holešov",
+ "fecha_suceso": "2023-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bystřice pod Hostýnem",
+  "provincia": null,
+  "pk": "26,819",
+  "linea": "Valašské Meziříčí – Kojetín",
+  "texto": "Paso a nivel P7263, km 26,819, tramo entre las estaciones de Bystřice pod Hostýnem y Holešov"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 5 de junio de 2023 a las 7:13 h, el tren regional de pasajeros Os 3902 colisionó con un camión en el paso a nivel n.º P7263, situado en la línea Valašské Meziříčí – Kojetín entre las estaciones de Bystřice pod Hostýnem y Holešov. La colisión provocó el descarrilamiento del vehículo ferroviario de conducción por ambos bogies. Se registraron 10 heridos y daños materiales por un importe total de 4 900 742 CZK (cifra no definitiva). La causa inmediata fue la entrada no autorizada del camión en el paso a nivel sin que el conductor se asegurara de que podía cruzarlo de forma segura.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P7263 en el momento en que se aproximaba el tren Os 3902, causada por la conducta del conductor del camión, que no se comprobó si podía cruzar el paso a nivel de forma segura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Drážní úřad (Autoridad Ferroviaria): adoptar una medida que garantice el cambio del modo de protección del paso a nivel P7263 mediante un dispositivo de protección luminoso complementado con barreras, debido a un momento de tráfico superior a 10 000.",
+  "Al Drážní úřad (Autoridad Ferroviaria): adoptar una medida que garantice sin demora la mejora de la percepción de la señalización vertical de tráfico por parte de los usuarios de la vía pública, complementando las señales A 32a «Cruz de advertencia para paso a nivel de vía única» con un fondo amarillo-verde fluorescente retroreflectante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-06-05",
+ "titulo_erail": "Level crossing accident, 05-06-23, open line between Bystřice pod Hostýnem and Holešov stations (Czech Republic)",
+ "ubicacion_erail": "open line between Bystřice pod Hostýnem and Holešov stations, the level crossing No. P7263, km 26,819.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3930742,
+ "lng": 17.6656422,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bystřice pod Hostýnem",
+ "estacion": "Bystřice pod Hostýnem"
+}

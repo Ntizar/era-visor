@@ -1,0 +1,47 @@
+{
+ "id": "cz-10014",
+ "pais": "CZ",
+ "erail_id": "CZ-10014",
+ "md_es": "md-es/CZ/2021/CZ-10014 - 220419_Final_report_Kladno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-312/2021/DI",
+ "titulo": "Descarrilamiento del tren de pasajeros Os 9803 en la estación de Kladno por rotura del labio del desvío n.º 32",
+ "fecha_suceso": "2021-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kladno",
+  "provincia": null,
+  "pk": "27,740",
+  "linea": null,
+  "texto": "Vía férrea categoría estatal, estación de Kladno, aguja n.º 32, pk 27,740"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 1 de febrero de 2021 a las 23:04 h, el tren regional de pasajeros Os 9803 descarriló dos bogies de su locomotora al pasar sobre la rotura del labio del desvío n.º 32 en la estación de Kladno. La rotura fue provocada por la fractura de la sección portante del labio mediante un mecanismo de fractura transcristalina propagada desde grietas parciales por fatiga en el talón y el alma del labio. No hubo daños personales; el daño material total ascendió a 58 376 Kč.",
+ "causa_directa": "Paso del tren Os 9803 por una rotura de la lengüeta del desvío n.º 32 provocada por la ruptura de su sección portante por el mecanismo de fractura por fisuración transcristalina propagada desde los frentes de fisuras parciales por fatiga en el talón y en el alma de la lengüeta.",
+ "causas_sistemicas": "La Inspección Ferroviaria no detectó ninguna causa sistémica. Factores contribuyentes: antigüedad del labio (45 años) con carga cíclica a largo plazo por tráfico intenso; valor muy bajo de tenacidad a la entalla del material del raíl que aumenta la probabilidad de fractura frágil especialmente a temperaturas reducidas; imposibilidad de detectar la fisura por fatiga mediante las inspecciones realizadas según los procedimientos del gestor de infraestructura.",
+ "recomendaciones": [
+  "Adopción de una medida para garantizar a los gestores de infraestructura ferroviaria la verificación sistemática o evaluación de todos los métodos de defectoscopia disponibles para detectar defectos ocultos en la zona del talón del labio del raíl y la aplicación del método más eficaz en el sistema de inspección.",
+  "En caso de ausencia de solución tecnológica adecuada para detección de defectos ocultos, adoptar una medida que impida la rotura de la sección portante de labios sometidos a largo plazo a carga cíclica, por ejemplo mediante recambio cíclico de labios en plazos derivados de un análisis pertinente.",
+  "Realización de una inspección extraordinaria del estado y apriete de los tornillos de las juntas cortas en los labios de los desvíos y garantía de su inspección permanente y regular también en el futuro."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La DI no emitió recomendación de seguridad propia, remitiéndose a la emitida con anterioridad por el suceso del 3 de marzo de 2021 en la estación de Náměšť nad Oslavou (rotura de labio de desvío). El gestor SŽ adoptó medidas internas incluyendo la publicación de la norma SŽ PO-11/2021-GŘ sobre recambio cíclico de labios de desvíos.",
+ "fecha": "2021-02-01",
+ "titulo_erail": "Train derailment, 01-02-21, Kladno (Czech Republic)",
+ "ubicacion_erail": "Kladno station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1277192,
+ "lng": 14.113749,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kladno",
+ "estacion": "Kladno"
+}

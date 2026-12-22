@@ -1,0 +1,43 @@
+{
+ "id": "bg-10799",
+ "pais": "BG",
+ "erail_id": "BG-10799",
+ "md_es": "md-es/BG/2026/bg-10799 - final_report_tsareva_livada_tryavna_eng.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión con masa rocosa y descarrilamiento de la locomotora del tren rápido n.º 4631 entre Tsareva Livada y Tryavna",
+ "fecha_suceso": "2026-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Tsareva Livada",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Ferroviaria Principal No. 4 (tramo Tsareva Livada – Tryavna)",
+  "texto": "Tramo entre las estaciones de Tsareva Livada y Tryavna, sobre la Línea Ferroviaria Principal No. 4"
+ },
+ "entidades": [
+  "BDZh-Patnicheski prevazi EOOD",
+  "DP NKZhI",
+  "НКЖИ"
+ ],
+ "resumen": "El 4 de abril de 2026, una masa rocosa se deslizó y cayó sobre la vía férrea en el tramo Tsareva Livada – Tryavna (Línea Ferroviaria Principal No. 4). La locomotora n.º 91520044191-2 del tren rápido n.º 4631 colisionó con dicha masa rocosa, provocando su descarrilamiento. El gestor de infraestructura no había adoptado medidas adecuadas para prevenir el deslizamiento recurrente de masas de roca y tierra en dicho tramo. El tráfico ferroviario se restableció a las 18:11 h del 5 de abril de 2026.",
+ "causa_directa": "Una masa rocosa se deslizó y cayó sobre la vía férrea, siendo impactada por la locomotora del tren n.º 4631, lo que provocó el descarrilamiento.",
+ "causas_sistemicas": "El gestor de infraestructura (DP NKZhI) no había adoptado medidas para garantizar la seguridad de la circulación mediante la eliminación de irregularidades detectadas en obras de fábrica, especialmente en tramos con peligro de deslizamientos e inundaciones. Se constató un control deficiente por parte del personal directivo y operativo, así como de los órganos de seguridad. Los procedimientos de seguridad no se actualizaban ni en relación con incidentes recientes. No se había elaborado una evaluación del riesgo relacionada con las obras de fábrica construidas cerca de la vía férrea (muros de contención, puentes, túneles, etc.).",
+ "recomendaciones": [
+  "Recomendación 1: La Empresa Estatal Compañía Nacional de Infraestructura Ferroviaria (NRIC) y BDŽ – Passenger Services EOOD deben familiarizar a su personal pertinente con el contenido del informe.",
+  "Recomendación 2: La NRIC debe implementar, por fases, las prescripciones derivadas de las inspecciones realizadas a lo largo de la vía, los puntos débiles y las estructuras de ingeniería civil de conformidad con el artículo 393 de las Normas de Explotación Técnica (RTO).",
+  "Recomendación 3: La NRIC debe realizar inspecciones, análisis y evaluaciones de riesgos de todas las estructuras de ingeniería civil que pongan en peligro la seguridad, y adoptar las medidas necesarias para hacerlas seguras para el tráfico."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2026-04-04",
+ "titulo_erail": "Derailment of regional train No 4631 due to fallen rock masses on the railway",
+ "ubicacion_erail": "Between stations Tsarevna livada and Tryavna",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

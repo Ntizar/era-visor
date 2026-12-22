@@ -1,0 +1,44 @@
+{
+ "id": "ie-md-ie3101-1",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2017/IE3101~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-002",
+ "titulo": "Casi accidente en el paso a nivel de Knockcroghery XM065, Condado de Roscommon, con coche atrapado entre barreras",
+ "fecha_suceso": "2017-01-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Roscommon",
+  "pk": null,
+  "linea": "Westport–Heuston (tramo Athlone)",
+  "texto": "Paso a nivel XM065, con CCTV, luces y barreras completas"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "RAIU"
+ ],
+ "resumen": "El Tren A805 de pasajeros (Westport–Heuston) activó la iniciación del paso a nivel XM065. Un coche (Coche 1) no se detuvo a tiempo y quedó parcialmente dentro de los límites del paso a nivel, obstruido por las barreras, señales rojas intermitentes y una farola, lo que impidió que el Operador de Control del Paso a Nivel (LCCO) lo viera. El LCCO, al ver despejado el segundo coche, cerró las barreras completamente, dejando al Coche 1 atrapado dentro de los límites del paso a nivel cuando el tren pasó. No hubo colisión, pero el suceso constituyó un casi accidente grave.",
+ "causa_directa": "El LCCO despejó el paso a nivel mientras el Coche 1 estaba dentro de los límites del paso a nivel, sin haberlo detectado debido a la obstrucción visual causada por las barreras, señales rojas intermitentes y una farola.",
+ "causas_sistemicas": "No existía un proceso adecuado de evaluación de riesgos para la ubicación de las cámaras CCTV del paso a nivel; no había formación ni documentación adecuada sobre habilidades no técnicas para asistir a los LCCOs; las cámaras estaban mal ubicadas, generando vistas obstruidas en los monitores del LCCO; las Instrucciones del Centro de Control de Pasos a Nivel eran difíciles de leer y más técnicas que operativas.",
+ "recomendaciones": [
+  "El Departamento SET debe revisar la posición de la cámara en el paso a nivel XM065 y en otros pasos a nivel con CCTV similares para garantizar vistas óptimas y sin obstrucciones para los LCCOs.",
+  "El Departamento SET debe desarrollar un proceso formalizado de evaluación de riesgos para la ubicación de las cámaras CCTV y las obras de diseño asociadas.",
+  "IÉ IM debe identificar los pasos a nivel con CCTV que tengan vistas obstruidas y emitir instrucciones provisionales a los LCCOs para elevar completamente las barreras cuando exista posibilidad de obstrucción.",
+  "IÉ IM debe revisar la formación en factores humanos y habilidades no técnicas para los LCCOs e introducir formación adicional donde proceda; IÉ RU debe finalizar el Manual de Apoyo Profesional para Operadores de Control de Pasos a Nivel.",
+  "IÉ IM debe revisar y actualizar las Instrucciones del LCCC para hacerlas más fáciles de usar para los LCCOs."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-01-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

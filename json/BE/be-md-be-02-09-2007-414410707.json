@@ -1,0 +1,52 @@
+{
+ "id": "be-md-be-02-09-2007-414410707",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2007/BE 02.09.2007 414410707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de dos vagones del tren de mercancías E47896 entre Ottignies y Genval (Bélgica)",
+ "fecha_suceso": "2007-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Genval",
+  "provincia": null,
+  "pk": "entre BK 29.080 (TJS 78) y BK 22.566",
+  "linea": "L161 (Bruselas–Namur)",
+  "texto": "Vía B sentido Bruselas, tramo entre Ottignies y Genval; origen en aparato de vía TJS nº 78 de Ottignies, parada en BK 22.566 a la entrada de Genval"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel",
+  "SNCF Fret"
+ ],
+ "resumen": "El 2 de septiembre de 2007, el tren de mercancías E47896 con 44 vagones tolva vacíos procedentes de Creutzwald (Francia) con destino a Amberes Zandvliet descarriló entre Ottignies y Genval por la línea 161. El descarrilamiento se originó en el aparato de vía TJS nº 78 de Ottignies, donde la llanta derecha de la rueda del primer eje del 4º vagón se desprendió, provocando un sobrepaso del ancho de vía. El vagón arrastró los ejes descarrilados durante 6,5 km dañando gravemente la vía hasta que, en el desvío 4AC de Genval, levantó el último bogie del 3º vagón, provocando su descarrilamiento y la parada del tren. No hubo consecuencias humanas, pero se produjeron daños importantes en la infraestructura (9944 traviesas dañadas, señalización averiada) y supresiones y retrasos de numerosos trenes.",
+ "causa_directa": "Desprendimiento de la llanta de la rueda derecha del primer eje del 4º vagón, provocando un sobrepaso del ancho de vía y el descarrilamiento en el aparato de vía TJS nº 78 de Ottignies. La pérdida de ajuste de la llanta fue causada por la disminución de su espesor (tan solo 34 mm) por desgaste, combinada con los esfuerzos de frenado y calentamientos que redujeron las tensiones de ajuste.",
+ "causas_sistemicas": "La inspección técnica del tren realizada antes de la salida de Creutzwald no detectó la llanta ya aflojada, lo que cuestiona la eficacia del código de anomalías del apéndice 1 del anexo 9 del CUU en la práctica diaria. Un segundo descarrilamiento ocurrido cuatro meses después en Houyet (tren E48816) confirma la incertidumbre sobre la eficacia de dichas inspecciones. Se constata que el riesgo de descarrilamiento por llantas sueltas sigue siendo significativo pese a la evolución favorable del parque hacia ruedas monobloque.",
+ "recomendaciones": [
+  "Acelerar al máximo la evolución natural hacia el abandono de las ruedas con banda de rodadura, o incluso prohibir en un plazo razonable su utilización en todo el conjunto de la red ferroviaria comunitaria. Destinatario: todas las empresas ferroviarias.",
+  "Tomar medidas de prevención complementarias para reducir los riesgos presentados por el mantenimiento de la utilización de ruedas con banda.",
+  "Reevaluar el valor del espesor mínimo de la banda de rueda en lo concerniente a los vagones no SS.",
+  "Desarrollar un seguimiento específico de los ejes montados con cajas (EMB) para asegurar la trazabilidad detallada de las operaciones de mantenimiento y controles durante su vida útil. Destinatario: cada empresa ferroviaria.",
+  "Estudiar e implementar un sistema adecuado de marcado de los ejes equipados con ruedas con banda de rodadura.",
+  "Revisar los procedimientos de inspección técnica antes de la salida de los trenes para asegurarse de su correcta ejecución, eficacia y aplicabilidad de las modalidades previstas por la reglamentación vigente (CUU).",
+  "Considerar si la frecuencia entre inspecciones sucesivas debería tener en cuenta la distancia recorrida por el material, en particular para las ruedas con banda."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe incluye también el descarrilamiento del tren E48816 ocurrido el 29 de enero de 2008 en Houyet (L154, tramo Beauraing–Dinant), causado por un vagón mal descargado (descarga parcial por un solo lado) que no fue detectado en la inspección previa. Peritaje externo realizado por SNCB-HOLDING.",
+ "fecha": "2007-09-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7255244,
+ "lng": 4.5151179,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Genval",
+ "estacion": "Genval"
+}

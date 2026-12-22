@@ -1,0 +1,40 @@
+{
+ "id": "dk-md-dk-10465-2023-422-redeg-relse-aarhus-letbane-personp-k-rsel-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10465 - 2023-422 Redegørelse Aarhus Letbane Personpåkørsel (17-08-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-422",
+ "titulo": "Atropello de ciclista en paso de Tueager, Aarhus Letbane (Línea 2), Dinamarca",
+ "fecha_suceso": "2023-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "209,1",
+  "linea": "Aarhus Letbane Línea 2 (L2)",
+  "texto": "Paso para peatones y ciclistas con barreras deslizantes en Tueager, entre las paradas Aarhus Universitetshospital (Auh) y Gl. Skejby (Ske), sentido hacia Gl. Skejby"
+ },
+ "entidades": [
+  "Aarhus Letbane (AAL)",
+  "Keolis"
+ ],
+ "resumen": "El 17-08-2023 un ciclista en bicicleta eléctrica fue atropellado por un tranvía de la Línea Ligera de Aarhus en un paso con barreras deslizantes en Tueager, entre las paradas Auh y Ske. El ciclista salió delante del tren que circulaba a unos 67 km/h y resultó gravemente herido, con secuelas permanentes. La causa principal fue la falta de atención del ciclista al cruzar la vía. Se identificaron factores contribuyentes como la visibilidad limitada por un edificio próximo, la configuración física de las barreras deslizantes, el uso de auriculares y la posible mayor velocidad de la bicicleta eléctrica.",
+ "causa_directa": "La falta de atención del ciclista hacia el tranvía al cruzar la vía del tranvía.",
+ "causas_sistemicas": "La construcción física de las barreras deslizantes obligaba al ciclista a circular de espaldas a la dirección del tráfico ferroviario más cercano, lo que podía hacer que solo percibiera un tren inminente justo antes de cruzar. Un edificio obstruía parcialmente la visibilidad tanto para ciclistas como para el maquinista. La pasarela estaba sobrerrepresentada en estadísticas de accidentes y sucesos de AAL. No se habían tomado decisiones sobre mejoras concretas de seguridad en la pasarela pese a los múltiples sucesos registrados.",
+ "recomendaciones": [
+  "DK-2024 R 4: La Trafikstyrelsen debe garantizar que Aarhus Letbane realice una evaluación de riesgos sobre si las condiciones de seguridad para los ciclistas procedentes de Tueager son suficientes en relación con el uso concreto de la pasarela."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-08-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

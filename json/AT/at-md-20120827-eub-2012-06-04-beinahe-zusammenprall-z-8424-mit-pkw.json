@@ -1,0 +1,41 @@
+{
+ "id": "at-md-20120827-eub-2012-06-04-beinahe-zusammenprall-z-8424-mit-pkw",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20120827_EUB_2012_06_04_Beinahe_Zusammenprall_Z_8424_mit_PKW_GKB_1_04062012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.301-IV/BAV/UUB/SCH/2012",
+ "titulo": "Casi colisión entre el tren 8424 y un grupo escolar en paso a nivel pk 7,415, tramo Graz Hbf – Köflach",
+ "fecha_suceso": "2012-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Estiria",
+  "pk": "7,415",
+  "linea": "GKB 1 Graz Hbf – Estación de Köflach",
+  "texto": "Paso a nivel pk 7,415, vía única no electrificada, entre las estaciones de Premstätten-Tobelbad y Graz Straßgang, núcleo urbano de Seiersberg, carretera provincial L 313 Feldkirchner Straße"
+ },
+ "entidades": [
+  "Graz-Köflacher Bahn und Busbetrieb GmbH"
+ ],
+ "resumen": "El 4 de junio de 2012 a las 11:45, el tren regional Z 8424 que circulaba desde Köflach hacia Graz Hbf casi colisionó con un grupo escolar bajo supervisión docente en el paso a nivel pk 7,415. El grupo escolar cruzó el paso a nivel pese a la señal luminosa en rojo y a las señales de atención del tren. El maquinista aplicó un frenado de emergencia y detuvo la composición justo después del paso a nivel. No hubo heridos ni daños materiales.",
+ "causa_directa": "Incumplimiento de las disposiciones de la EKVO por parte del grupo escolar, que cruzó y no desalojó el paso a nivel pese a la orden de ALTO del semáforo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Garantizar que el docente responsable reciba instrucciones de seguridad sobre el comportamiento en pasos a nivel, especialmente en excursiones relevantes, y que dichos contenidos se transmitan también a los alumnos bajo su supervisión. (Dirigida a BMUKK)",
+  "Revisión del paso a nivel desde el lado ferroviario y desde el lado viario, incluyendo condiciones de tráfico existentes, posibles parámetros modificados y ubicación de instalaciones técnicas y señales de tráfico o semáforos. (Dirigida al Landeshauptmann von der Steiermark)",
+  "Comprobar si la instalación de una señal acústica de peligro en la EK (p. ej., campana) puede suponer una mejora de la seguridad. (Dirigida al IM)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "se-md-se-10025-rj2022-02-slutrapport-h-ggvik",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2021/SE-10025 - RJ2022_02-Slutrapport-Häggvik.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2022:02",
+ "titulo": "Descarrilamiento de un tren de mercancías en el tramo Kummelby–Häggvik, provincia de Estocolmo, el 11 de febrero de 2021",
+ "fecha_suceso": "2021-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Häggvik",
+  "provincia": "Estocolmo",
+  "pk": "12+719",
+  "linea": "Kummelby–Häggvik",
+  "texto": "Vía N2, entre las paradas de tráfico Kummelby y Häggvik, pk 12+719 en la medición longitudinal"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Transportstyrelsen",
+  "Sperry Rail International Limited",
+  "Infranord Mätenheten",
+  "Omexom",
+  "D-Rail AB"
+ ],
+ "resumen": "El 11 de febrero de 2021, un tren de mercancías cargado con vehículos de pasajeros descarriló entre las paradas de tráfico Kummelby y Häggvik, en la provincia de Estocolmo. El tren, compuesto por una locomotora y 19 vagones, descarriló con cuatro vagones en la parte trasera, que se salieron de la vía durante 2,6 kilómetros hasta detenerse junto a la plataforma de la estación de trenes suburbanos de Häggvik. No se produjeron lesiones personales, pero sí daños considerables en el material rodante y en la infraestructura. El descarrilamiento fue causado por la rotura del riel debida a fatiga, no detectada en el sistema de mantenimiento preventivo.",
+ "causa_directa": "La rotura del riel causada por fatiga: un desgaste superficial del riel que, tras un largo período de carga, se propagó hasta convertirse en una grieta vertical y provocó la fractura del riel.",
+ "causas_sistemicas": "La formación de grietas no había sido identificada ni atendida dentro del sistema de mantenimiento preventivo del gestor de la infraestructura (Trafikverket). El procesamiento preventivo previsto en 2019 no se llevó a cabo. La inspección ultrasónica 11 meses antes no mostró deficiencias por encima del umbral de notificación en el lugar de la rotura. Hubo problemas en la localización uniforme de defectos y en la comunicación entre los distintos actores del proceso de detección y subsanación de averías.",
+ "recomendaciones": [
+  "Se recomienda a Trafikverket que continúe su trabajo de desarrollo para poder identificar la formación de grietas en el riel en una fase temprana. (RJ 2022:02 R1)",
+  "Se recomienda a Trafikverket que desde una perspectiva global revise cómo pueden mejorarse los sistemas actuales para prevenir que la fatiga superficial conduzca a la rotura del riel, incluyendo la evaluación de intervalos de ensayos no destructivos, el seguimiento de cómo se localizan, notifican y marcan las deficiencias, y el análisis de consecuencias de desviarse de los intervalos establecidos. (RJ 2022:02 R2)",
+  "Se recomienda a Transportstyrelsen que en el marco de su supervisión supervise las medidas que Trafikverket adopta en relación con las recomendaciones RJ 2022:02 R1 y RJ 2022:02 R2. (RJ 2022:02 R3)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-02-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.4437915,
+ "lng": 17.9328751,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Häggvik",
+ "estacion": "Häggvik"
+}

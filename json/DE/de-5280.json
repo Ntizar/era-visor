@@ -1,0 +1,38 @@
+{
+ "id": "de-5280",
+ "pais": "DE",
+ "erail_id": "DE-5280",
+ "md_es": "md-es/DE/2017/DE-5280.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-02/005-3323",
+ "titulo": "Colisión con tope de vía y descarrilamiento del tren LPFT-T 78730 en la estación Frankfurt/M-Griesheim",
+ "fecha_suceso": "2017-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Frankfurt/M -Griesheim",
+  "provincia": null,
+  "pk": "35,324",
+  "linea": "Est. Frankfurt/M-Niederrad – Est. Frankfurt/M-Griesheim",
+  "texto": "Vía 207 (vía muerta), señal de entrada A237, sentido desde Frankfurt/M Hbf"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 17 de febrero de 2017 sobre las 01:39 h, el tren LPFT-T 78730 (tráfico de mercancías, sin carga) colisionó con el tope de vía al entrar en la vía 207 de la estación Frankfurt/M-Griesheim. El tren descarriló con tres ejes y se detuvo en el andén. No hubo heridos, pero se produjeron daños materiales considerables en el material rodante y en la infraestructura, así como dificultades en la explotación ferroviaria.",
+ "causa_directa": "Actuación incorrecta del maquinista, que no desempeñó sus funciones durante la marcha con la diligencia debida. No inició oportunamente la frenada antes del final de vía, superando la velocidad máxima admisible de 30 km/h en hasta 9 km/h y colisionando con el tope de vía a unos 31 km/h.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-02-17",
+ "titulo_erail": "Trains collision with an obstacle, 17-02-17, Frankfurt/M-Griesheim (Germany)",
+ "ubicacion_erail": "Frankfurt/M-Griesheim",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

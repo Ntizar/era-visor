@@ -1,0 +1,41 @@
+{
+ "id": "dk-md-dk-19-06-2018-2018-333-bil-ramt-tog-i-overk-rsel-163-ved-sig",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2018/DK 19.06.2018 2018-333 Bil ramt tog i overkÃ¸rsel 163 ved Sig (19.06.2018).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-333",
+ "titulo": "Tren de Arriva golpeó una minibús en el paso a nivel 163 en Sig, Dinamarca",
+ "fecha_suceso": "2018-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sig T",
+  "provincia": null,
+  "pk": "82,455",
+  "linea": "Esbjerg-Struer (línea 31 de Banedanmark)",
+  "texto": "Paso a nivel 163 entre Sig T y la estación de Tistrup, km 82,455"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva",
+  "Sydtrafik/Flextrafik"
+ ],
+ "resumen": "El 19 de junio de 2018, un tren de Arriva que circulaba a unos 85 km/h golpeó una minibús con dos personas que se interpuso delante del tren en el paso a nivel 163, sin protección automática, situado entre Sig T y Tistrup. El conductor y el pasajero del vehículo fallecieron como consecuencia de la colisión. El vehículo regresaba para recoger los objetos olvidados por el pasajero en la estación de Sig. Las barreras manuales del paso a nivel estaban abiertas, situación habitual según testigos y usuarios locales.",
+ "causa_directa": "El conductor del minibús no se informó – o no en grado suficiente – sobre la llegada de trenes antes de cruzar la vía. No puede descartarse que la prisa por recoger la maleta y el billete olvidados del pasajero haya contribuido a la insuficiente atención del conductor.",
+ "causas_sistemicas": "Las barreras manuales del paso a nivel rara vez estaban cerradas porque su operación era engorrosa (5 cruces de vía por cada paso) y los usuarios locales no las cerraban tras su paso. La señalización complementaria (placa UA 72 «Mire a ver si hay trenes») podía ser insuficiente. La supresión/mejora de los pasos a nivel 162 y 163 estaba retrasada por su vinculación al Programa de Señalización, cuyo despliegue tenía importantes demoras.",
+ "recomendaciones": [
+  "Los planes de supresión o mejora de seguridad de los pasos a nivel deberían evaluarse e implementarse con independencia de los retrasos en el Programa de Señalización, a fin de lograr lo antes posible la mejora de seguridad prevista."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-06-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

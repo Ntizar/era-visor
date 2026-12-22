@@ -1,0 +1,43 @@
+{
+ "id": "cz-258",
+ "pais": "CZ",
+ "erail_id": "CZ-258",
+ "md_es": "md-es/CZ/2007/Investigation_report-20062007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-27/2007/DI",
+ "titulo": "Colisión del tren de viajeros Os 18544 con un conjunto de maniobras en la estación de Černý Kříž",
+ "fecha_suceso": "2007-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Černý Kříž",
+  "provincia": null,
+  "pk": null,
+  "linea": "Volary – České Budějovice",
+  "texto": "Estación de Černý Kříž, vía n.º 1"
+ },
+ "entidades": [
+  "ČD, a. s.",
+  "DKV České Budějovice"
+ ],
+ "resumen": "El 20 de junio de 2007 a las 8:40, en la estación de Černý Kříž en la línea Volary – České Budějovice, el tren de viajeros Os 18544 colisionó con un tramo de maniobras. Tras la llegada del tren y la separación del conjunto, la primera parte continuó hacia Nové Údolí mientras la segunda parte se desplazó como maniobra hacia la vía n.º 3. El tren Os 18544 se detuvo inesperadamente tras recorrer unos 30 metros, y el grupo de maniobras, que había iniciado las maniobras sin el consentimiento del despachador de tráfico y antes de superar la señal de diamante, chocó contra el tren detenido. Resultaron 24 heridos (4 graves y 20 leves) y daños materiales de 24 585 CZK.",
+ "causa_directa": "Inicio de las maniobras inmediatamente después de la salida del tren Os 18544, que aún no había superado la señal de diamante, y sin el consentimiento del despachador de tráfico, infringiendo los procedimientos tecnológicos del titular de la infraestructura.",
+ "causas_sistemicas": "Incumplimiento del Decreto n.º 173/1995 Coll. y de los procedimientos tecnológicos establecidos por el titular de la infraestructura (normas ČD D2, ČD D3 y PND3). Además, se constató que los procedimientos tecnológicos internos no se correspondían con las condiciones reales y no podían cumplirse en el plazo establecido.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2007-06-20",
+ "titulo_erail": "Trains collision, 20/06/2007, Station: Cerny Kriz (Czech Republic)",
+ "ubicacion_erail": "Station: Cerny Kriz",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8606661,
+ "lng": 13.8607311,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Černý Kříž",
+ "estacion": "Černý Kříž"
+}

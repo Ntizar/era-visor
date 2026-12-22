@@ -1,0 +1,46 @@
+{
+ "id": "se-md-shk-2025-01-slutrapport-vassijaure-2",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2024/shk 2025_01 slutrapport - vassijaure 2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-4/24",
+ "titulo": "Descarrilamiento de tren de mercancías 9915 en la plataforma operativa de Vassijaure, línea Malmbanan",
+ "fecha_suceso": "2024-02-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vassijaure",
+  "provincia": "Norrbotten",
+  "pk": "1536+040–1536+075",
+  "linea": "Malmbanan (Narvik–Kiruna)",
+  "texto": "Plataforma operativa de Vassijaure, dentro del refugio contra nieve 14, sentido hacia el interior del lado sueco desde Riksgränsen"
+ },
+ "entidades": [
+  "Trafikverket",
+  "LKAB Malmtrafik AB"
+ ],
+ "resumen": "El 24 de febrero de 2024, un tren de mercancías 9915 compuesto por dos locomotoras y 62 vagones vacíos de mineral descarriló en la plataforma de explotación de Vassijaure en la línea Malmbanan. El tren debió detenerse casi una hora fuera de Vassijaure debido a trabajos en curso, y el maquinista detuvo el tren bajo dos refugios contra nieve. Un agujero en la pared del refugio contra nieve 14 permitió que la nieve arrastrada por el viento se compactara bajo los vagones. Al reanudar la marcha, la nieve compactada levantó ruedas y vagones de los raíles, provocando el descarrilamiento de los vagones 9 a 11 en curva, que rodaron 1,2 km antes de agravarse el descarrilamiento con más vagones.",
+ "causa_directa": "Los ejes de las ruedas con baja carga por eje fueron levantados por la nieve compactada y las fuerzas laterales provocaron que los bordes de las ruedas subieran por el riel y descarrilaran.",
+ "causas_sistemicas": "El viento fuerte combinado con diferencias de temperatura entre aire y suelo formó montículos de nieve dura y compactada en la vía. El agujero en la pared del refugio contra nieve 14 facilitó la entrada de nieve a la vía pero no fue detectado en inspecciones ni subsanado. La larga detención del tren permitió mayor acumulación de nieve bajo los vagones. Las normas operativas y procedimientos no gestionaban los riesgos asociados con la formación de nieve endurecida bajo vagones estacionarios con baja carga por eje.",
+ "recomendaciones": [
+  "Se recomienda a Trafikverket que revise las normas y los procedimientos para la construcción y el mantenimiento de las galerías antinieve con el fin de proteger la vía contra las ventiscas de nieve y la formación de nieve endurecida (SHK 2025:01 R1).",
+  "Se recomienda a Trafikverket que, en colaboración con las empresas ferroviarias afectadas que explotan la línea Malmbanan, continúe el trabajo de evaluación sobre cómo pueden desarrollarse y coordinarse los procedimientos con el fin de reducir el riesgo de descarrilamiento de trenes con baja carga por eje en relación con las ventiscas de nieve y la formación de nieve endurecida (SHK 2025:01 R2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-02-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 68.4293906,
+ "lng": 18.2595792,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vassijaure",
+ "estacion": "Vassijaure"
+}

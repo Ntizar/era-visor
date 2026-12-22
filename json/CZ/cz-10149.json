@@ -1,0 +1,42 @@
+{
+ "id": "cz-10149",
+ "pais": "CZ",
+ "erail_id": "CZ-10149",
+ "md_es": "md-es/CZ/2021/CZ-10149 - 220613_Final_report_Cesky_Tesin_Albrechtice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3275/2021/DI",
+ "titulo": "Colisión de locomotora en maniobra entre puntos de explotación con tren atascado Pn 62054 entre Český Těšín y Albrechtice u Českého Těšína",
+ "fecha_suceso": "2021-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "6,758",
+  "linea": "Český Těšín – Albrechtice u Českého Těšína",
+  "texto": "vía de tráfico n.º 2 entre las estaciones de Český Těšín y Albrechtice u Českého Těšína, pk 6,758, vía ferroviaria de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 31 de octubre de 2021 a las 2:35 h, una maniobra entre puntos de explotación n.º 858011 colisionó con el tren de mercancías atascado Pn 62054 en la vía n.º 2 entre las estaciones de Český Těšín y Albrechtice u Českého Těšína, en el pk 6,758. El maquinista de la maniobra no utilizó el dispositivo de areneado para evitar el derrape de las ruedas al frenar en un tramo con adherencia reducida por hojas acumuladas y humedad atmosférica. No hubo daños personales; los daños materiales ascendieron a 513 310 Kč.",
+ "causa_directa": "No detención de la maniobra entre puntos de explotación n.º 858011 ante la locomotora detenida del tren atascado Pn 62054 como consecuencia de la no utilización del equipo de areneado por la persona que conducía la locomotora para evitar el derrape de las ruedas al frenar en un punto con coeficiente de adherencia reducido y conjurar el peligro inminente de colisión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Drážní úřad (organismo nacional de seguridad): garantizar que hasta la puesta en marcha de formación en simuladores se notifique demostrablemente a los maquinistas sobre el inicio del período con adherencia reducida por hojas y humedad, recordando la forma correcta de circular al frenar (tecnología de manejo del equipo de freno y de areneado) en condiciones de coeficiente de adherencia reducido.",
+  "Al Drážní úřad: hasta la realización de la recomendación anterior, exigir a los operadores que utilizan simuladores que las formaciones incluyan simulación de circulaciones en pendiente (descenso) para trenes atascados en condiciones de coeficiente de adherencia reducido.",
+  "Al Drážní úřad, en colaboración con el Ministerio de Transportes: crear un marco jurídico y sistema que amplíe el alcance y contenido de conocimientos, aptitudes y procedimientos necesarios para acreditar la competencia profesional especializada para la conducción de vehículos ferroviarios en vías de categoría nacional y regional, incluyendo la verificación práctica en simulador de situaciones raras como la frenada con adherencia reducida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-10-31",
+ "titulo_erail": "Trains collision, 31/10/2011, Open line between Albrechtice u Českého Těšína and Český Těšín stations",
+ "ubicacion_erail": "Open line between Albrechtice u Českého Těšína and Český Těšín stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

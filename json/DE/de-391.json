@@ -1,0 +1,39 @@
+{
+ "id": "de-391",
+ "pais": "DE",
+ "erail_id": "DE-391",
+ "md_es": "md-es/DE/2007/Untersuchungsbericht-24072007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de trenes seguida de descarrilamiento entre Múnich Lochhausen y Olching (24.07.2007)",
+ "fecha_suceso": "2007-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Múnich Lochhausen - Olching",
+  "provincia": null,
+  "pk": "13+300",
+  "linea": "VzG 5503: Múnich - Augsburgo",
+  "texto": "Entre las estaciones de Múnich Lochhausen y Olching, pk 13,3, línea principal Múnich Pasing – Olching"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG",
+  "DB Fahrzeuginstandhaltung GmbH"
+ ],
+ "resumen": "El 24 de julio de 2007, el tren IC 2298 (Salzburgo–Fráncfort del Meno) circulaba a unos 200 km/h entre las estaciones de Múnich Lochhausen y Olching cuando impactó contra un tramo de vía antigua que había caído sobre la vía desde un almacén próximo. El coche piloto descarriló con todos sus ejes y el tren se detuvo en el pk 14,400. Resultaron heridas 9 personas (1 conductor y 8 viajeros, lesiones leves). Los daños materiales ascendieron a 2.560.000 euros.",
+ "causa_directa": "Durante la manipulación de tramos de vía antigua con una grúa, un tramo de vía se soltó del gancho (de 5 piezas) y penetró en el perfil de la vía por la que circulaba el IC 2298. El contratista no cumplió las «Condiciones contractuales complementarias de DB AG para la prevención de accidentes en zonas ferroviarias».",
+ "causas_sistemicas": "El contratista no contactó con la autoridad responsable del tráfico ferroviario (BzS), no dispuso protección ni señalización del lugar de trabajo frente al tráfico ferroviario ni del tráfico frente al peligro del trabajo, no se estableció personal de supervisión de seguridad ni vigilantes de señalización, y el comitente (DB Fahrzeuginstandhaltung GmbH) tampoco verificó el cumplimiento de las condiciones contractuales de prevención de accidentes por parte del contratista.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 9,
+ "notas": null,
+ "fecha": "2007-07-24",
+ "titulo_erail": "Trains collision with an obstacle, 24/07/2007, Strecke: München - Augsburg zwischen München Lochhausen und Gröbenzell (Germany)",
+ "ubicacion_erail": "Strecke: München - Augsburg zwischen München Lochhausen und Gröbenzell",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

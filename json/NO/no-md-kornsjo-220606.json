@@ -1,0 +1,46 @@
+{
+ "id": "no-md-kornsjo-220606",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Kornsjo-220606.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2007/05",
+ "titulo": "Incendio en la sala de máquinas del locomotor EL16.2216 entre Kornsjø y Halden, línea Østfoldbanen (Noruega)",
+ "fecha_suceso": "2006-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Kornsjø",
+  "provincia": null,
+  "pk": null,
+  "linea": "Østfoldbanen",
+  "texto": "Entre la señal principal de entrada intermedia A y la señal de preaviso A de la estación de Kornsjø, dirección a Halden"
+ },
+ "entidades": [
+  "CargoNet",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 22 de junio de 2006 a las 18:05 se produjo un incendio en la sala de máquinas del locomotor EL16.2216 durante la circulación del tren de mercancías 41982 desde Göteborg hacia Oslo, entre las estaciones de Kornsjø y Halden. El maquinista detectó humo saliendo de la torre de ventilación S1 tras un fallo repetido del sistema de corriente auxiliar, detuvo el tren y evacuó. La ubicación remota dificultó enormemente la intervención de los bomberos; tardaron unas 6 horas hasta que el incendio fue extinguido, aunque la extinción en sí solo llevó 10 minutos una vez desplegado el equipo adecuado. El locomotor quedó destruido y se produjo un vertido de aceite de transformador al medio ambiente.",
+ "causa_directa": "Probable cortocircuito en los condensadores rellenos de aceite del armario del convertidor de fuerza auxiliar, provocado por un montaje inadecuado (montaje horizontal) y una refrigeración insuficiente, lo que originó un incendio en el interior del armario.",
+ "causas_sistemicas": "Retirada previa de un ventilador de ventilación de la sala de máquinas por problemas con la nieve en invierno, lo que elevó la temperatura en períodos cálidos. Fugas de aceite del sistema de refrigeración de los rectificadores de tracción que contribuyeron a propagar el incendio. Acumulación de polvo y restos de grasa sin limpieza periódica en los armarios de convertidores. Montaje horizontal desfavorable de condensadores de electrolito húmedo.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2007/11T – Destinatario: Inspección Ferroviaria del Estado. Asegurarse de que CargoNet evalúe el método de montaje de los condensadores del circuito de corriente auxiliar, así como garantice una mejor ventilación y limpieza en los armarios de convertidores de las locomotoras EL16.",
+  "Recomendación JB n.º 2007/12T – Destinatario: Inspección Ferroviaria del Estado. Asegurarse de que CargoNet subsane las condiciones que provocan derrames de aceite en el suelo de la sala de máquinas de las locomotoras EL16."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe simplificado con alcance limitado. Se coordinó con la investigación del incendio del locomotor EL16.2207 (Vartofta, Suecia, 14.07.2006). El incendio del EL16.2210 (Bekkelaget, 16.05.2006) se tratará en informe separado (JB 2007/06).",
+ "fecha": "2006-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.9413009,
+ "lng": 11.6591935,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kornsjø",
+ "estacion": "Kornsjø"
+}

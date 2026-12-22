@@ -1,0 +1,48 @@
+{
+ "id": "be-md-be-15-11-2009-rapport-jemelle-nl",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2009/BE 15.11.2009 rapport_Jemelle_NL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Fallecimiento de un maniobrador durante el desacople de conjuntos motores en la estación de Jemelle",
+ "fecha_suceso": "2009-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Jemelle",
+  "provincia": null,
+  "pk": null,
+  "linea": "Liers–Jemelle",
+  "texto": "Vía VII de la estación de Jemelle"
+ },
+ "entidades": [
+  "NMBS",
+  "INFRABEL"
+ ],
+ "resumen": "El 15 de noviembre de 2009, al llegar el tren E5570 (Liers–Jemelle) a la vía VII de la estación de Jemelle, se procedió a desacoplar los dos conjuntos motores que lo componían. El jefe de estación adjunto del turno nocturno decidió cambiar el lugar del desacople de la vía VII a la vía III y comunicó verbalmente esta modificación al maniobrador, pero no logró contactarle por radio. El maniobrador comenzó a realizar el desacople en la vía VII sin la presencia del maquinista ni del jefe de estación adjunto. Cuando el tren se desplazó de la vía VII a la vía III, atropelló al maniobrador que se encontraba sobre los raíles, causando su fallecimiento.",
+ "causa_directa": "El maniobrador inició el desacoplamiento de las unidades motorizadas en la vía VII sin la presencia del maquinista ni del jefe de estación adjunto en el lugar del desacoplamiento, tras un cambio verbal de instrucciones que no fue confirmado con contacto visual. Esta forma de trabajo no ofreció ninguna barrera de seguridad.",
+ "causas_sistemicas": "La comunicación verbal del cambio de lugar del desacople carecía de un procedimiento reforzado de supervisión que garantizara la comprensión mutua y el contacto visual entre los distintos operadores implicados. Las radios portátiles fallaron en la comunicación con el maniobrador. La normativa sobre la presencia del jefe de estación en el andén durante acoples/desacoples utilizaba el término «presencia» en lugar de «supervisión», lo que podía interpretarse de forma laxa.",
+ "recomendaciones": [
+  "Imponer a todos los maniobradores que participen en el desacoplamiento de dos unidades múltiples un acuerdo verbal previo con el maquinista; en ausencia del maquinista, está estrictamente prohibido iniciar operaciones de desacoplamiento (destinatario: NMBS).",
+  "Cambiar el término «presencia» por «supervisión» en la Guía de Explotación respecto al papel del jefe de subestación en el andén durante maniobras de acoplamiento/desacoplamiento (destinatario: NMBS).",
+  "Revisar y reforzar el procedimiento de supervisión del jefe de estación adjunto cuando se produzca un cambio de maniobra mediante comunicación verbal; exigir permiso previo, comprensión mutua y contacto visual entre los operadores implicados (destinatario: NMBS).",
+  "Limitar al mínimo el número de actividades de desacoplamiento de material rodante equipado con acoplamiento Henricot mientras no desaparezca este tipo de acoplamiento (destinatario: NMBS)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1599751,
+ "lng": 5.2671586,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rochefort-Jemelle",
+ "estacion": "Rochefort-Jemelle"
+}

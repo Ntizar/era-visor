@@ -1,0 +1,41 @@
+{
+ "id": "pt-4771",
+ "pais": "PT",
+ "erail_id": "PT-4771",
+ "md_es": "md-es/PT/2015/PT 17.04.2015 RI_F2018_01_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F2018/01",
+ "titulo": "Paso de dos trenes por el PN 106,201 de la Línea del Oeste con las barreras abiertas (Portugal), 2015 y 2016",
+ "fecha_suceso": "2015-04-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "106,201",
+  "linea": "Línea del Oeste",
+  "texto": "PN 106,201 (paso a nivel guardado) de la Línea del Oeste, Portugal"
+ },
+ "entidades": [
+  "Infraestruturas de Portugal, S.A.",
+  "CP – Comboios de Portugal, E.P.E.",
+  "IMT"
+ ],
+ "resumen": "El 17-04-2015 y el 27-01-2016 dos trenes de pasajeros atravesaron el paso a nivel guardado PN 106,201 de la Línea del Oeste con las barreras abiertas, sin que el guarda hubiera cerrado las mismas. El GPIAAF investigó ambos incidentes como sucesos de seguridad con potencial de accidente grave. Se identificó un riesgo de fallo humano en el accionamiento de pasos a nivel manuales en tramos de bloqueo telefónico tras el aviso por la estación colateral.",
+ "causa_directa": "Fallo humano del guarda al no cerrar las barreras del paso a nivel guardado antes del paso del tren.",
+ "causas_sistemicas": "Riesgo de fallo humano no evaluado ni mitigado en PNs manuales en tramos de bloqueo telefónico; normativa (RPN) desfasada respecto a los principios actuales de gestión de seguridad ferroviaria para esta tipología de PN.",
+ "recomendaciones": [
+  "N.º 2018/02: Se recomienda al IMT que, en plazo por él considerado aceptable, el Gestor de la Infraestructura Ferroviaria implemente procedimientos o sistema técnico adecuados a garantizar que el riesgo de que los PNs guardados no estén con las barreras cerradas al paso de los trenes sea tan reducido como razonablemente posible, teniendo en consideración, entre otros aspectos que sean relevantes, estudios de fiabilidad y desempeño humano y las características de explotación asociadas a cada PN guardado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Segundo incidente del mismo tipo ocurrido el 27-01-2016. La Comisión de Trabajadores de CP expresó preocupación por la reiteración de recomendaciones y por el retraso en la publicación del informe.",
+ "fecha": "2015-04-17",
+ "titulo_erail": "Level crossing near miss, 17-04-15, Level crossing 106,202 - Oeste (Portugal)",
+ "ubicacion_erail": "Level crossing 106,202 - Oeste",
+ "n_recomendaciones_erail": 16,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

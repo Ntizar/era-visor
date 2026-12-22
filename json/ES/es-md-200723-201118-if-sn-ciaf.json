@@ -1,0 +1,44 @@
+{
+ "id": "es-md-200723-201118-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2018/200723-201118-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0046/2018",
+ "titulo": "Descarrilamiento del tren de cercanías 25000 por desmoronamiento de muro en la línea 220, entre Vacarisses y Vacarisses-Torreblanca (Barcelona)",
+ "fecha_suceso": "2018-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vacarisses",
+  "provincia": "Barcelona",
+  "pk": "321+017",
+  "linea": "Línea 220 de Lleida Pirineus a L'Hospitalet de Llobregat",
+  "texto": "Vía 2, entre las estaciones de Vacarisses (p.k. 319+611) y Vacarisses-Torreblanca (p.k. 322+300), en trinchera bajo paso superior de la carretera autonómica C-58"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif",
+  "Agencia Estatal de Seguridad Ferroviaria (AESF)"
+ ],
+ "resumen": "El 20 de noviembre de 2018 a las 06:15, el tren de cercanías 25000 de Rodalies de Cataluña, operado por Renfe Viajeros, colisionó con rocas procedentes del desmoronamiento parcial de un muro de mampostería careada que protegía el talud izquierdo de una trinchera en la línea 220, entre las estaciones de Vacarisses y Vacarisses-Torreblanca. La colisión provocó el descarrilamiento de los cuatro primeros vehículos del tren. Como consecuencia se produjo un fallecido, 6 heridos graves y 46 heridos leves, además de daños materiales en infraestructura y material rodante.",
+ "causa_directa": "La colisión con obstáculos (rocas) se produjo por fallo de la infraestructura, al desmoronarse parcialmente un muro de revestimiento de mampostería careada que protegía de la erosión el talud izquierdo de una trinchera. Las rocas invadieron la totalidad del gálibo de la vía 1 y parcialmente el de la vía 2 por la que circulaba el tren. Como factores coadyuvantes se considers el desbordamiento de aguas de escorrentía de la carretera C-58 sobre el talud y el trasdós del muro, y la probable meteorización superficial del mortero de unión de los mampuestos.",
+ "causas_sistemicas": "Causas raíces: no aplicación de la Ley del Sector Ferroviario respecto a la autorización de obras, mantenimiento, control, vigilancia e inspección del terreno adyacente a la vía férrea de la carretera C-58 y su cruce con el ferrocarril; insuficiencia de la ficha II Actuaciones frente a temporales de lluvia del Manual de Prevención y Gestión de Incidencias de Adif ante discrepancias de predicciones meteorológicas; inadecuación de los procedimientos del SGSC de Adif relativos a la inspección y mantenimiento de la infraestructura, dada la falta de respuesta ante hechos constatados como la introducción de agua en el trasdós del muro. Causa subyacente: vertido insuficiente del drenaje de la carretera C-58 al sistema de drenaje ferroviario, produciendo inundación de la vía.",
+ "recomendaciones": [
+  "46/2018-1: Revisar la ficha II Actuaciones frente a temporales de lluvia del Manual de Prevención y Gestión de Incidencias (anexo II al Plan de Contingencias) dadas las discrepancias de las predicciones con otras fuentes de datos meteorológicos y su inadecuación ante el hecho acontecido, y los procedimientos del SGS de Adif relativos a la inspección y mantenimiento de la infraestructura. Destinatario: AESF. Implementador: ADIF.",
+  "46/2018-2: Revisar la aplicación de la ley del Sector Ferroviario respecto a la autorización de obras, mantenimiento, control, vigilancia e inspección del terreno adyacente a la vía férrea (zona de dominio público ferroviario y zona de protección) de la carretera C-58, su cruce con el ferrocarril y su infraestructura. Destinatario: AESF. Implementador: ADIF.",
+  "46/2018-3: Identificación de los muros de similares características que tengan agentes externos (otras infraestructuras o vertidos de aguas) que puedan llegar a comprometer su estabilidad. Destinatario: AESF. Implementador: ADIF.",
+  "46/2018-4: Trasladar a la CCAA de la carretera C-58 la obligatoriedad de adecuar y mejorar su sistema de drenaje de forma que no se vierta agua de escorrentía a la infraestructura ferroviaria. Destinatario: AESF. Implementador: ADIF."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-11-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

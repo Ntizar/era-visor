@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2006-020-5-v-s-rosnam-ny-280606",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/2006-020-5-Vásárosnamény-280606.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "VFO/324/1/2008",
+ "titulo": "Colisión entre tren de viajeros y camión en paso a nivel SR1 de la estación de Vásárosnamény (Hungría)",
+ "fecha_suceso": "2006-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vásárosnamény",
+  "provincia": null,
+  "pk": "545+60",
+  "linea": "línea ferroviaria n.º 111",
+  "texto": "Paso a nivel protegido por semáforos SR1, situado tras el semáforo de entrada de la estación de Vásárosnamény, kilómetro 545+60"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 28 de junio de 2006 a las 12:18, el tren de viajeros n.º 6345, remolcado por la locomotora M40-910, colisionó con un tractor de semirremolque y su remolque en el paso a nivel SR1 de la estación de Vásárosnamény. El camión se adentró en las vías a pesar de que el semáforo mostraba señal de prohibición. El maquinista aplicó el freno de emergencia a 41 km/h pero no pudo evitar la colisión; la locomotora descarriló con dos ejes. No hubo heridos, aunque el conductor del vehículo fue trasladado al hospital para revisión. Se produjeron daños materiales valorados en 11 408 eFt en total.",
+ "causa_directa": "El conductor del tractor articulado ignoró la señal de prohibición del semáforo SR1 y se adentró en el paso a nivel, colisionando con el tren de viajeros n.º 6345.",
+ "causas_sistemicas": "La carretera y la vía férrea discurren paralelas durante unos 80 m y la carretera cruza la vía con una curva de radio pequeño, lo que impedía al conductor del camión ver el tren que se aproximaba. Las señales de advertencia del paso a nivel estaban desgastadas y ocultas por vegetación, reduciendo su visibilidad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1265592,
+ "lng": 22.3057275,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vásárosnamény",
+ "estacion": "Vásárosnamény"
+}

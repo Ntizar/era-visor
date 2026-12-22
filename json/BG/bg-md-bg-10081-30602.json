@@ -1,0 +1,42 @@
+{
+ "id": "bg-md-bg-10081-30602",
+ "pais": "BG",
+ "erail_id": null,
+ "md_es": "md-es/BG/2021/BG-10081 - Оконч. доклад 30602.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de la locomotora n.º 46041 del tren directo de mercancías n.º 30602 al entrar en la estación de Stolnik",
+ "fecha_suceso": "2021-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stolnik",
+  "provincia": null,
+  "pk": "31+776",
+  "linea": null,
+  "texto": "Cambio n.º 11, tercera vía de recepción-expedición, parte del aparato de agujas (lengüeta), dirección de marcha hacia Iliyantsi"
+ },
+ "entidades": [
+  "BDZ-Cargo Ltd.",
+  "SE NRIC"
+ ],
+ "resumen": "El 15 de enero de 2021, el tren directo de mercancías n.º 30602, remolcado por la locomotora eléctrica n.º 46041, descarriló al pasar por el cambio n.º 11 de la estación de Stolnik sin detenerse. El descarrilamiento se produjo en la lengüeta de desvío derecha del cambio, donde存在 una muesca de 400 mm de longitud y hasta 9 mm de profundidad que excedía los valores admisibles. La rueda del primer eje subió sobre el carril derecho de apoyo y provocó el descarrilamiento. Los daños materiales fueron leves tanto en la locomotora como en la vía.",
+ "causa_directa": "Defecto de funcionamiento de la lengüeta de desvío derecha del cambio n.º 11: presencia de una muesca inadmisible (400 mm de longitud, profundidad máxima de 9 mm) en la zona de la punta de la lengüeta, que redujo el agarre del reborde de la rueda y provocó que este subiera sobre el carril derecho de apoyo, causando el descarrilamiento del primer eje de la locomotora n.º 46041.",
+ "causas_sistemicas": "La muesca excedía los parámetros admisibles establecidos en el art. 49, apartado 6, del Reglamento n.º 58 y en el punto 7.4 de la Instrucción para el mantenimiento corriente de la vía férrea y las agujas, lo que indica deficiencias en los controles de mantenimiento e inspección de las agujas en la estación de Stolnik.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: SE NRIC): Reforzar el control de las comisiones encargadas de realizar las auditorías mensuales y semestrales de los cambios de aguja ferroviarios en las estaciones.",
+  "Recomendación 2 (destinatario: SE NRIC): Poner el cambio de aguja n.º 11 de la estación de Stolnik conforme a los Requisitos Técnicos para la Infraestructura Ferroviaria (NRIC TSI) y a la Instrucción para la construcción y mantenimiento de la vía férrea y los cambios de aguja, sin violar el Art. 49, párrafo 6, punto 2 de la Ordenanza n.º 58/2.08.2006.",
+  "Recomendación 3 (destinatario: BDZ Cargo Ltd.): Ajustar periódicamente (equilibrar) el sistema de suspensión de las locomotoras, con el fin de igualar la carga vertical en las ruedas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

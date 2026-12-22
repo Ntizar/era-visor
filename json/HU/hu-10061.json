@@ -1,0 +1,43 @@
+{
+ "id": "hu-10061",
+ "pais": "HU",
+ "erail_id": "HU-10061",
+ "md_es": "md-es/HU/2021/HU-10061_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0287-5",
+ "titulo": "Descarrilamiento de tren de composición en la estación de Budapest-Nyugati por cambio prematuro de desvío",
+ "fecha_suceso": "2021-03-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budapest-Nyugati",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío señalizado 2/a, entrada a la estación desde la vía «Cegléd bal», junto a la señal de entrada señalizada «M»"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 25 de marzo de 2021, el tren de composición núm. 20627 descarriló al entrar en la estación de Budapest-Nyugati. El tren entró en la estación por una vía no cerrada tras recibir permiso verbal junto a la señal de entrada que indicaba «¡Alto!». Como la vía no estaba cerrada, el aparato de enclavamiento no mantuvo los desvíos correspondientes y un operador de desvíos cambió el desvío 2/a sin cerciorarse de que el tren hubiera pasado completamente por él, provocando que el segundo bogie fuera desviado y descarrilara.",
+ "causa_directa": "El operador de desvíos cambió el desvío señalizado 2/a sin haberse cerciorado de que el tren hubiera pasado completamente por el desvío en cuestión.",
+ "causas_sistemicas": "Escasez de operadores de desvíos en la estación agravada por bajas por la pandemia de COVID-19. Uno de los operadores tenía solo dos meses y medio de experiencia y el otro prestaba su noveno servicio en once días. La densa programación laboral y la práctica incorrecta consolidada como rutina de hacer entrar trenes por vías no cerradas contribuyeron al suceso.",
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-25",
+ "titulo_erail": "Train derailment, 25-03-2021, Budapest-Nyugati Station, Hungary",
+ "ubicacion_erail": "Budapest-Nyugati Station, Hungary (N:47.519478 o, E:19.076520o)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5111566,
+ "lng": 19.0589919,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Nyugati",
+ "estacion": "Budapest-Nyugati"
+}

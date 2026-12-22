@@ -1,0 +1,43 @@
+{
+ "id": "cz-10761",
+ "pais": "CZ",
+ "erail_id": "CZ-10761",
+ "md_es": "md-es/CZ/2025/cz-10761 - 261002_final_report_zliv_251120.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1684/2025/DI",
+ "titulo": "Colisión del tren R 658 con el tren Os 8053 en sentido contrario en la estación de Zliv (República Checa)",
+ "fecha_suceso": "2025-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Zliv",
+  "provincia": null,
+  "pk": "229,040",
+  "linea": null,
+  "texto": "Vía férrea de categoría nacional, vía de estación n.º 1, semáforo principal (de itinerario) Lc1, pk 228,911. Lugar de la colisión en la cabecera central, desvío n.º 16, pk 229,040."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 20 de noviembre de 2025 a las 6:16 h, el tren de larga distancia R 658 superó sin autorización el semáforo principal (de itinerario) Lc1 de la estación de Zliv con señal «Alto», penetrando en el itinerario establecido para el tren regional en sentido contrario Os 8053, produciéndose la colisión de ambos trenes. El suceso dejó 37 heridos y daños materiales por un total de 85 156 639 Kč. La causa inmediata fue el incumplimiento de la señal «Alto» por parte del maquinista del tren R 658. No se detectó ningún factor contribuyente ni causa sistémica.",
+ "causa_directa": "Incumplimiento de la señal «Alto» del semáforo de itinerario Lc1 de la estación de Zliv por parte de la persona que conducía el vehículo ferroviario de tracción del tren R 658.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": null,
+ "fecha": "2025-11-20",
+ "titulo_erail": "Trains collision, 20-11-25, Zliv station (Czech Republic)",
+ "ubicacion_erail": "Zliv station, the station track No. 1, the main (route) signal device Lc1,\nkm 228,911. Place of the collision was at the middle station head on\nthe switch No. 16, km 229,040.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0655832,
+ "lng": 14.3616504,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zliv",
+ "estacion": "Zliv"
+}

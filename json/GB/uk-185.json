@@ -1,0 +1,51 @@
+{
+ "id": "uk-185",
+ "pais": "GB",
+ "erail_id": "UK-185",
+ "md_es": "md-es/UK/2006/070123_R022007_Cricklewood_31012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2007",
+ "titulo": "Descarrilamiento de un tren de mercancías en la Curva de Cricklewood, norte de Londres, 31 de enero de 2006",
+ "fecha_suceso": "2006-01-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Curva de Cricklewood (entre empalme de Cricklewood y empalme de Dudding Hill)",
+  "texto": "Curva de Cricklewood, terraplén, Territorio London North Eastern, entre el empalme de Cricklewood y el empalme de Dudding Hill"
+ },
+ "entidades": [
+  "Network Rail",
+  "EWS",
+  "AMCO Rail"
+ ],
+ "resumen": "El 31 de enero de 2006 a las 02:25 h, un tren de mercancías operado por EWS que circulaba desde St. Pancras hacia el depósito de Acton descarriló dos vagones (uno cargado con áridos y otro vacío) en la Curva de Cricklewood, norte de Londres. Los vagones volcaron y se deslizaron cuesta abajo por el terraplén hasta ser detenidos por los enganches. El descarrilamiento ocurrió junto al lugar donde se estaban ejecutando obras de reparación del terraplén contratadas por Network Rail MP&I a AMCO Rail. No hubo heridos; los habitantes de viviendas cercanas fueron evacuados como medida de precaución.",
+ "causa_directa": "El descarrilamiento fue causado por una torsión severa de la vía provocada por el movimiento del terraplén en el lugar de las obras de reparación del terraplén.",
+ "causas_sistemicas": "El movimiento del terraplén se había producido durante varios años y no fue detectado adecuadamente: el personal de mantenimiento de la vía no apreció la gravedad del movimiento y no realizó obras correctoras; el contratista monitorizaba la peraltación pero no la torsión de la vía. La evaluación de riesgos del diseñador no fue considerada en su totalidad por el personal de Network Rail implicado en la planificación. El control técnico del trabajo por parte del equipo de obras menores de MP&I fue deficiente, la información sobre el estado del terraplén no se comunicó claramente a AMCO, los documentos de procesos de negocio carecían de coherencia y plazos claros, y no existía una persona competente con conocimiento global de todas las etapas del proyecto.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail LNET MP&I debería revisar sus sistemas para la aplicación del Reglamento CDM a las obras menores, a fin de garantizar que la información sobre el estado del activo se transmita al contratista de manera clara, precisa y en formato adecuado.",
+  "Recomendación 2: Network Rail LNET MP&I y el ingeniero civil del territorio Network Rail LNE deberían revisar sus procedimientos internos para garantizar la división de responsabilidades sobre la monitorización de la vía, la comunicación interna entre ingenieros y gestores de proyecto, y la comunicación externa con ingenieros de vía.",
+  "Recomendación 3: Network Rail debería revisar NR/SP/TRK/001 para proporcionar orientación sobre las medidas apropiadas al detectar una peralte excesiva, con plazos de actuación.",
+  "Recomendación 4: Network Rail debería revisar el manual de inspección de vías asociado a la instrucción de trabajo NR/WI/TRK/001 para hacer referencia a los límites de desviación de peralte en NR/SP/TRK/001.",
+  "Recomendación 5: Network Rail MP&I debería mejorar el control técnico de las obras realizadas por el equipo de obras menores para garantizar que la información sobre riesgos del diseñador y el conocimiento interno sobre el estado del activo se tengan debidamente en cuenta.",
+  "Recomendación 6: Network Rail debería garantizar que en todas las etapas de un proyecto haya una persona competente adecuada para supervisarlo, y que si cambia se realice un traspaso de responsabilidades adecuado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-31",
+ "titulo_erail": "Train derailment, 31/01/2006, Cricklewood (United Kingdom)",
+ "ubicacion_erail": "Cricklewood",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5589577,
+ "lng": -0.2130942,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cricklewood",
+ "estacion": "Cricklewood"
+}

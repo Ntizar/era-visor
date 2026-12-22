@@ -1,0 +1,44 @@
+{
+ "id": "fi-164",
+ "pais": "FI",
+ "erail_id": "FI-164",
+ "md_es": "md-es/FI/2007/FI 06.05.2007 B4_2007R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B4/2007R",
+ "titulo": "Accidente con resultado de muerte en paso a nivel no vigilado de Pohja, Kiuruvesi (Finlandia)",
+ "fecha_suceso": "2007-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ylivieska–Iisalmi",
+  "texto": "Paso a nivel no vigilado de Pohja, Kiuruvesi, camino privado de Pohja"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Vía Férrea",
+  "Autoridad Ferroviaria (Ratahallintokeskus)"
+ ],
+ "resumen": "El 6 de mayo de 2007 a las 15:33 un automóvil que circulaba por un camino privado en Pohja (Kiuruvesi) embistió sin detenerse un autobús de vía férrea (tren regional 494) que viajaba de Ylivieska a Iisalmi en el paso a nivel no vigilado de Pohja. El conductor del automóvil falleció y el pasajero del asiento delantero resultó gravemente herido. Los daños materiales ascendieron a unos 50 000 €. Las operaciones de rescate se retrasaron porque la alerta del regulador de tráfico se dirigió al centro de emergencias equivocado.",
+ "causa_directa": "El conductor del automóvil no detectó el tren al aproximarse al paso a nivel sin detenerse. El ángulo de cruce y la corta visibilidad dificultaron la observación; la familiaridad con el paso a nivel redujo probablemente la atención del conductor.",
+ "causas_sistemicas": "El paso a nivel no cumple las instrucciones técnicas ferroviarias en cuanto a visibilidad y ángulo de cruce. La activación de las operaciones de rescate se retrasó porque la alerta del regulador de tráfico se dirigió al centro de emergencias equivocado y hubo dificultades para localizar el lugar del accidente.",
+ "recomendaciones": [
+  "[S234] Cerrar el paso a nivel de Pohja y construir una conexión sustitutiva a través del puente de Hilapparannantie.",
+  "[S235] Que el Centro de Gestión de la Vía Férrea identifique de forma sistemática pasos a nivel eliminables con costes mínimos (cercanía a puentes o rutas alternativas más seguras) y los elimine aunque su volumen de tráfico y nivel de riesgo sean bajos.",
+  "[S236] Que los reguladores de tráfico estén en disposición de emitir una alerta al centro de emergencias cuya área corresponda a la ubicación del lugar del accidente.",
+  "[S211] Desarrollar las instrucciones de alertas de emergencia para que, además de la notificación a la regulación del tráfico, se llame directamente al número de emergencias general desde el lugar del accidente."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2007-05-06",
+ "titulo_erail": "Level crossing accident, 06-05-07, Kiuruvesi, Ylivieskas - Iisalmi section of line. (Finland)",
+ "ubicacion_erail": "Kiuruvesi, Ylivieskas - Iisalmi section of line.",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

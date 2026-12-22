@@ -1,0 +1,48 @@
+{
+ "id": "hr-md-hr-10674-final-report-kona-no-izvje-e-lupoglav-19-03-2025-we",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2025/hr-10674 - final report konačno izvješće lupoglav 19.03.2025. web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-22",
+ "titulo": "Accidente - incendio en el tren número 4706 en la estación Lupoglav en la línea R101, el 19.03.2025",
+ "fecha_suceso": "2025-03-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Lupoglav",
+  "provincia": null,
+  "pk": null,
+  "linea": "R101",
+  "texto": "Estación de Lupoglav, línea R101"
+ },
+ "entidades": [
+  "HŽPP d.o.o.",
+  "TSŽV"
+ ],
+ "resumen": "El 19 de marzo de 2025 se produjo un incendio en el tren de pasajeros número 4706, un tren diésel múltiple de la serie 7122 (vehículo 95 78 7122 033-2), en la estación de Lupoglav en la línea R101. El incendio se originó en el compartimento del motor de tracción, posiblemente asociado al sistema de escape del motor diésel. Tras el accidente, el tren fue remolcado al taller autorizado TSŽV en Varaždin. Se detectaron múltiples incidencias técnicas previas en el vehículo durante los meses anteriores a la fecha del suceso.",
+ "causa_directa": "Incendio en el compartimento del motor de tracción del tren diésel múltiple serie 7122, posiblemente relacionado con el sistema de escape del motor diésel.",
+ "causas_sistemicas": "Las instrucciones de mantenimiento para las series 7121 y 7122 no incluyen una descripción detallada ni la periodicidad de inspección del sistema de escape completo de los motores diésel. Los vehículos podían carecer de extintores adicionales y de aparatos automáticos de extinción de incendios de tipo tubular en el compartimento del motor. El riesgo de incendio no estaba adecuadamente evaluado en el sistema de mantenimiento de vehículos ferroviarios.",
+ "recomendaciones": [
+  "AIN/06-SR-01/2026: Actualizar las «Instrucciones para el mantenimiento de vehículos de tracción propiedad de HŽPP d.o.o.» para las series 7122 y 7121, incluyendo descripción detallada y periodicidad de inspección del sistema de escape completo de los motores diésel «A» y «B». Destinatario: ferrocarril implicado.",
+  "AIN/06-SR-02/2026: Revisar en plazo de 3 meses todos los vehículos de las series 7121 y 7122 para asegurar que están equipados con dos extintores de incendios adicionales; si algún vehículo carece de ellos, equiparlo de inmediato. Destinatario: ferrocarril implicado, en colaboración con el gestor de mantenimiento autorizado del vehículo.",
+  "AIN/06-SR-03/2026: Revisar en plazo de 3 meses todos los vehículos de las series 7121 y 7122 para comprobar si están equipados con un aparato automático de extinción de incendios de tipo tubular en el compartimento del motor y, en caso de no estarlo, instalarlos en un plazo de 12 meses. En la serie 7122, en 12 meses, instalarlo también en el armario por el que pasa el sistema de escape del motor. Destinatario: ferrocarril implicado, en colaboración con el gestor de mantenimiento autorizado del vehículo.",
+  "AIN/06-SR-04/2026: Evaluar e incluir el riesgo de incendio según las causas determinadas en el Anexo 2 (Lista y categorización de riesgos derivados del sistema de mantenimiento de vehículos ferroviarios, parte C: mantenimiento de trenes diésel y eléctricos) y establecer medidas de mitigación necesarias. Destinatario: ferrocarril implicado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-03-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3555019,
+ "lng": 14.1054614,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lupoglav",
+ "estacion": "Lupoglav"
+}

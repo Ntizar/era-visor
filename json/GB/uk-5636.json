@@ -1,0 +1,51 @@
+{
+ "id": "uk-5636",
+ "pais": "GB",
+ "erail_id": "UK-5636",
+ "md_es": "md-es/UK/2018/UK 21.02.2018 R132018_180828_Pelaw.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2018",
+ "titulo": "Casi accidente con trabajadores en vía en la yacida de Pelaw North, Metro de Tyne and Wear",
+ "fecha_suceso": "2018-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pelaw",
+  "provincia": "Tyne and Wear",
+  "pk": null,
+  "linea": "Metro de Tyne and Wear (línea hacia South Shields)",
+  "texto": "Yacida de Pelaw North, entre las estaciones de Pelaw y Hebburn, aproximadamente a 11 km del punto de referencia de South Gosforth; línea «de entrada» (inbound) hacia South Shields"
+ },
+ "entidades": [
+  "Nexus",
+  "Nexus Rail",
+  "North East Metro Operations Ltd (NEMOL)",
+  "Network Rail"
+ ],
+ "resumen": "Alrededor de las 10:46 h del 21 de febrero de 2018, dos trabajadores en vía que atendían una avería de circuito de vía evitaron por poco ser alcanzados por un tren del Metro de Tyne and Wear que circulaba a unos 65 km/h en la yacida de Pelaw North. Los trabajadores no eran conscientes de la aproximación del tren porque otro tren que pasaba por la línea adyacente bloqueaba la visión del vigía, y lograron apartarse unos dos segundos antes de que el tren pasara por ellos. El maquinista aplicó el freno de emergencia al verlos en la trayectoria del tren, pero lo liberó cuando se apartaron y el tren continuó su viaje. Ninguno de los trabajadores resultó herido.",
+ "causa_directa": "Los trabajadores en vía no eran conscientes de la aproximación del tren en la línea en la que se encontraban, ya que un segundo tren en la línea adyacente bloqueó la visión del vigía, y este no proporcionó advertencia cuando la visibilidad quedó obstruida, incumpliendo el libro de reglas.",
+ "causas_sistemicas": "El sistema de trabajo establecido por los trabajadores no tenía en cuenta el bloqueo de la visión del vigía por otro tren, pese a ser un acontecimiento habitual en la yacida de Pelaw North; los procedimientos de Nexus Rail no contribuían a crear un sistema de trabajo seguro y eficaz; el método de estimar distancias de visibilidad contando estructuras de electrificación aérea podía sobreestimarla en vía curva; el proceso de gestión del personal con medicación prescrita no se ajustaba a los procedimientos documentados; y hubo un retraso de dos semanas en la notificación del incidente al RAIB, perdiéndose parte de las pruebas.",
+ "recomendaciones": [
+  "Nexus Rail debe identificar mediante evaluación de riesgos los emplazamientos del Tyne and Wear Metro donde se requieran varios vigilantes para un sistema de trabajo seguro y poner esa información a disposición de los controladores de emplazamientos de trabajo y en su directorio de peligros.",
+  "Nexus Rail debe facilitar a su personal móvil, incluidos los equipos de localización de averías, acceso remoto al directorio de peligros para establecer sistemas de trabajo seguros y alertarles sobre peligros de visibilidad.",
+  "Nexus Rail debe mejorar la documentación para las evaluaciones de riesgo in situ (incluida la necesidad de vigilantes adicionales) e impartir formación mejorada a sus controladores de emplazamientos de trabajo sobre identificación, evaluación y mitigación de riesgos, evaluación correcta de distancias de visibilidad en vía curva y ejemplos como Pelaw North Junction.",
+  "Nexus Rail debe establecer un proceso de tutoría y apoyo al personal crítico para la seguridad recién cualificado en vía (vigilantes y WSC) hasta que adquiera experiencia suficiente para tomar decisiones seguras.",
+  "Nexus Rail debe decidir y regularizar su proceso de gestión de consultas del personal bajo medicación con receta, incluida la evaluación de los consejos de su proveedor de salud laboral, y comunicarlo a mandos intermedios y supervisores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB identificó además tres puntos de aprendizaje: recordar a los trabajadores la regla TH1 (Regla 10.7) de situarse en lugar seguro cuando pasa un tren por otra línea; recordar a los vigilantes revisar continuamente la visibilidad y advertir si se pierde; y recordar a los organismos de la industria evaluar con prontitud los casi accidentes para asegurar pruebas perecederas y notificar oportunamente al RAIB y al ORR. Acciones ya comunicadas por Nexus Rail: formularios WSC específicos por emplazamiento y programa de mejora de competencias no técnicas.",
+ "fecha": "2018-02-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 21-02-18, Pelaw Chord (United Kingdom)",
+ "ubicacion_erail": "Pelaw Chord",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9525537,
+ "lng": -1.5434003,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pelaw",
+ "estacion": "Pelaw"
+}

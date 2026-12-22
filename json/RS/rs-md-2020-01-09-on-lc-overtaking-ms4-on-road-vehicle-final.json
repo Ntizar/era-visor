@@ -1,0 +1,51 @@
+{
+ "id": "rs-md-2020-01-09-on-lc-overtaking-ms4-on-road-vehicle-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-01-09_ on LC overtaking MS4 on road vehicle_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-01/20",
+ "titulo": "Atropello de vehículo por carretera por composición de maniobras MS-4 en paso a nivel de la vía industrial de la Refinería Pančevo",
+ "fecha_suceso": "2020-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pančevo",
+  "pk": "2+231",
+  "linea": "vía industrial de la Refinería de Petróleo Pančevo (kilometraje propio)",
+  "texto": "Paso a nivel protegido con dispositivo automático, pk 2+231 de la vía industrial, asentamiento urbano Stara Misa, ciudad de Pančevo"
+ },
+ "entidades": [
+  "«Srbija Kargo» a.d.",
+  "«NIS» a.d. Novi Sad",
+  "JP «Putevi Srbije»",
+  "IŽS a.d."
+ ],
+ "resumen": "El 09.01.2020 a las 02:35, la composición de maniobras MS-4 de «Srbija Kargo» atropelló un vehículo de pasajeros por carretera en el paso a nivel situado en el pk 2+231 de la vía industrial de la Refinería de Petróleo Pančevo («NIS» a.d.), en el asentamiento urbano Stara Misa. El paso a nivel estaba protegido por un dispositivo automático que presentaba un mal funcionamiento, y el guarda no había asegurado correctamente el tráfico. La investigación identificó deficiencias normativas y de formación del personal implicado.",
+ "causa_directa": "El dispositivo automático del paso a nivel presentaba un mal funcionamiento y el guarda del paso a nivel no aseguró correctamente el tráfico en el cruce, lo que permitió que un vehículo de carretera cruzara sin ser detectado por la composición de maniobras MS-4.",
+ "causas_sistemicas": "Disposiciones normativas incompletas e inconsistentes entre el Reglamento sobre cruces ferroviarios y los reglamentos de tráfico ferroviario; falta de formación del personal del Patio de Clasificación de NIS sobre los procedimientos de aseguramiento del paso a nivel; terminología normativa inadecuada (uso de «tren» y «personal de tren» cuando solo operan composiciones de maniobras); ausencia de acuerdo formal entre NIS y Putevi Srbije para regular las relaciones en el paso a nivel; señalización vial no armonizada con la normativa vigente.",
+ "recomendaciones": [
+  "SR_01/20 – A la Dirección General de Ferrocarriles: NIS debe armonizar el apartado 2.3.13.1.2. de la Ley sobre la vía industrial con el apartado 5.1.1. de la Instrucción para la operación de dispositivos automáticos del paso a nivel en cuanto al modo de asegurar el tráfico.",
+  "SR_02/20 – A la Dirección General de Ferrocarriles: NIS debe formar al personal del Patio de Clasificación sobre el cumplimiento del procedimiento del apartado 5.1.2. de la Instrucción y notificar a IŽS (estación de Pančevo Varoš) sobre el mal funcionamiento del paso a nivel.",
+  "SR_03/20 – A la Dirección General de Ferrocarriles: NIS debe formar al personal respecto al cumplimiento de las disposiciones sobre aspectos manuales de señales dadas por el guarda del paso a nivel.",
+  "SR_04/20 – A la Dirección General de Ferrocarriles: NIS debe establecer cooperación con JP «Putevi Srbije» y celebrar un Acuerdo sobre las relaciones en el paso a nivel conforme a los Artículos 67 y 70 de la Ley de Ferrocarriles.",
+  "SR_05/20 – A la Dirección General de Ferrocarriles: NIS debe corregir la Ley sobre la vía industrial y la Instrucción para armonizar la terminología «tren»/«personal de tren» con «composición de maniobras»/«personal de maniobras».",
+  "SR_06/20 – A «Srbija Kargo» a.d.: debe formar al personal de vehículos de tracción sobre el procedimiento frente al paso a nivel equipado con señales de control.",
+  "SR_07/20 – A «Srbija Kargo» a.d.: debe formar a maquinistas y jefes de tren sobre el procedimiento al entrar en la estación si el paso a nivel tiene dispositivo defectuoso.",
+  "SR_08/20 – Al Ministerio de Construcción, Transporte e Infraestructura: JP «Putevi Srbije» debe cooperar con NIS y celebrar un acuerdo sobre las relaciones en el paso a nivel.",
+  "SR_09/20 – Al Ministerio de Construcción, Transporte e Infraestructura: JP «Putevi Srbije» debe armonizar la señalización vial del paso a nivel con la normativa vigente.",
+  "SR_10/20 – Al Ministerio de Construcción, Transporte e Infraestructura: armonizar el artículo 35 del Reglamento sobre cruces ferroviarios con el Reglamento de Circulación y la Instrucción de Maniobras n.º 42 en cuanto a las señales manuales del agente ferroviario en el paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

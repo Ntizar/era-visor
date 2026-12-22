@@ -1,0 +1,46 @@
+{
+ "id": "cz-5588",
+ "pais": "CZ",
+ "erail_id": "CZ-5588",
+ "md_es": "md-es/CZ/2018/CZ 03.02.2018 ZZ_Melnik.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-403/2018/DI",
+ "titulo": "Colisión tras circulación no asegurada de maniobra con locomotora aparcada en la estación de Mělník (República Checa)",
+ "fecha_suceso": "2018-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mělník",
+  "provincia": null,
+  "pk": "372,189",
+  "linea": "Lysá nad Labem – Ústí nad Labem západ",
+  "texto": "Estación de Mělník, límite del distrito de maniobras n.º 2 (punta de la aguja de desvío n.º 26 en el pk 372,189); lugar de la colisión: vía de estación n.º 12, pk 372,132"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a.s."
+ ],
+ "resumen": "El 3 de febrero de 2018, una maniobra de la reserva Z 2 circuló sin aseguramiento hacia el distrito de maniobras n.º 2 de la estación de Mělník y colisionó con una locomotora aparcada en la vía de estación n.º 12. El maquinista de la reserva Z 2 arrancó sin instrucción del jefe de maniobras y no detuvo la maniobra antes de la aguja de desvío n.º 26. Se produjeron 3 heridos y daños por un total de 3 416 620 Kč.",
+ "causa_directa": "No detención de la maniobra de maniobras de la reserva Z 2 antes del final de la ruta de maniobras, es decir, antes de las puntas de la aguja de desvío n.º 26.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos para la maniobra y la comunicación radiofónica establecidos en la normativa interna del gestor de la infraestructura SŽDC por parte de los empleados del ferrocarril ČD Cargo. La Inspección Ferroviaria no detectó esta deficiencia sistémica.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: centrarse en el cumplimiento de las normas establecidas al organizar y realizar maniobras, incluida la comunicación radio entre los empleados participantes, y en la actividad de control de los gestores de la infraestructura y de los transportistas referente a este ámbito.",
+  "A la Autoridad Ferroviaria: garantizar el aumento de la actividad de control relativa al cumplimiento de las normas establecidas al organizar y realizar maniobras, incluida la comunicación radio, por parte de los gestores de la infraestructura y de los transportistas participantes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-03",
+ "titulo_erail": "Trains collision, 03-02-18, Melník station (Czech Republic)",
+ "ubicacion_erail": "Melník station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3530018,
+ "lng": 14.4924015,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mělník",
+ "estacion": "Mělník"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "pt-md-pt-240-relat-rio-sumario-ferro-pt-240-rf202303",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2006/PT-240 - Relatório_Sumario_ferro_PT_240_RF202303.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060906",
+ "titulo": "Fallo de la caja de eje de un vagón en tren de mercancías cerca de la estación de Vale de Figueira (Línea del Norte)",
+ "fecha_suceso": "2006-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vale de Figueira",
+  "provincia": null,
+  "pk": "87,428",
+  "linea": "Linha do Norte",
+  "texto": "Pk 87,428, vía A, a media distancia entre las estaciones de Vale de Figueira y Mato de Miranda, sentido Sur-Norte"
+ },
+ "entidades": [
+  "CP Carga",
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "Tejo Energia, S.A.",
+  "Metalsines, S.A."
+ ],
+ "resumen": "El tren de mercancías n.º 66951, que transportaba carbón desde Poceirão hacia Central do Pego, presentaba una rueda incandescente detectada por el agente de circulación en la estación de Santarém. El tren fue detenido en el pk 87,428 entre las estaciones de Vale de Figueira y Mato de Miranda, donde se constató la gripagem de los rodamientos de la caja de eje n.º 6 del vagón 83 94 933 0 037-1. Se suspendió la circulación en la vía A y se activaron los procedimientos de rescate, remolcando el vagón averiado hasta la estación de Mato de Miranda. La circulación se normalizó a las 15:35, con dos trenes suprimidos y 152 penalizados con un total de 6075 minutos de retraso.",
+ "causa_directa": "La causa única fue la falha del rodamiento de la caja de eje n.º 6 del rodado 5/6 del vagón, que provocó desgaste en el moente del eje y daños significativos en la caja de eje.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A Tejo-Energia, S.A.: Promover la supervisión efectiva de la calidad de los servicios realizados y los materiales aplicados por Metalsines, y revisar la adecuación de las operaciones de mantenimiento en componentes relevantes para la seguridad circulatoria, en particular los componentes de los conjuntos de rueda.",
+  "A Tejo-Energia, S.A.: Estudiar si es conveniente integrar en otras visitas/intervenciones la sustitución del lubricante y la verificación del rodamiento de la caja de eje.",
+  "A CP, E.P.: Que la tripulación y demás actores implicados en el seguimiento del tráfico realicen una evaluación correcta de la situación, cumpliendo estrictamente los procedimientos establecidos en la normativa de seguridad, particularmente los planes de emergencia.",
+  "A CP, E.P.: Promover acciones de formación y simulacros para la tripulación y demás agentes de seguimiento del tráfico sobre los procedimientos a adoptar en situaciones de emergencia.",
+  "A REFER E.P.: Promover acciones de formación y simulacros para el personal interviniente en la resolución de perturbaciones de la circulación, en particular para situaciones análogas, a fin de mejorar procesos y prácticas e identificar eventuales acciones correctivas en los Planes de Emergencia.",
+  "A REFER E.P.: Proceder a la instalación en la vía férrea de equipos de detección de cajas de eje y de ruedas calientes en los lugares más adecuados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Dos miembros de la tripulación sufrieron lesiones leves. Coste de los daños materiales: 10 784 €. El GPIAAF cerró el proceso sin investigación completa debido al tiempo transcurrido, la falta de medios y la ausencia de nuevos aprendizajes de seguridad. No existen actualmente en funcionamiento equipos de detección de cajas y ruedas calientes en la red ferroviaria nacional portuguesa.",
+ "fecha": "2006-09-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.3137346,
+ "lng": -8.6299996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vale de Figueira",
+ "estacion": "Vale de Figueira"
+}

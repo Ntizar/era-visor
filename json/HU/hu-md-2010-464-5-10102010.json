@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2010-464-5-10102010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-464-5-10102010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-464-5",
+ "titulo": "Colisión frontal de dos trenes de pasajeros en la estación de Hártókút, Ferrocarril Forestal de Királyréti (Hungría)",
+ "fecha_suceso": "2010-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hártókút",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 317 (Ferrocarril Forestal de Királyréti)",
+  "texto": "Curva con visibilidad limitada (~60 m) tras la estación de Hártókút, donde colisionaron los trenes n.º 6310 y n.º 6307"
+ },
+ "entidades": [
+  "Börzsöny2020 Kft",
+  "KBSZ"
+ ],
+ "resumen": "El 10 de octubre de 2010, dos trenes de pasajeros del Ferrocarril Forestal de Királyréti colisionaron frontalmente en una curva con visibilidad reducida tras la estación de Hártókút. El tren n.º 6310, que había llegado antes a la estación, no esperó el cruce previsto con el tren n.º 6307 y continuó su marcha, produciéndose la colisión. Dos viajeros resultaron gravemente heridos y uno ligeramente herido; tres vehículos descarrilaron y se dañaron los enganches y frontales de las unidades tractoras.",
+ "causa_directa": "Olvido del encuentro de trenes por parta la tripulación del tren n.º 6310 (maquinista y jefe de tren), que no esperaron el cruce previsto en la estación de Hártókút y continuaron circulando, colisionando con el tren n.º 6307 en una curva con visibilidad limitada.",
+ "causas_sistemicas": "Ausencia de procedimientos de gestión del tráfico aplicados en la explotación ferroviaria; falta de condiciones necesarias para el trabajo reglamentario (p. ej., teléfonos); persistencia de un incidente similar ya detectado en 2009 sin corrección; inspecciones oficiales centradas en documentación y permisos, sin verificar los procesos operativos reales; pintura de los vehículos recently cambiada a color camuflante (gris verdoso) que dificultaba la detección visual; defecto en la disposición de los interruptores de control de tracción del motorcoche que dificultaba la respuesta rápida en emergencia; ausencia de diario de tráfico contraviniendo las normas.",
+ "recomendaciones": [
+  "RA2010-0464-5-01: Se recomienda a la NKH que, en su programa de inspección para este tipo de compañías ferroviarias, ponga el énfasis principalmente en el cumplimiento de las normas de ejecución existentes y en la garantía de las condiciones necesarias para ello, en lugar de centrarse solo en la existencia de permisos y documentación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8505742,
+ "lng": 19.0202694,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hártókút",
+ "estacion": "Hártókút"
+}

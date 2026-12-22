@@ -1,0 +1,43 @@
+{
+ "id": "uk-4703",
+ "pais": "GB",
+ "erail_id": "UK-4703",
+ "md_es": "md-es/UK/2014/UK 28.12.2014 Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "20/2015",
+ "titulo": "Sucesos inseguros con trabajadores de vía en Heathrow Tunnel Junction, obra del paso superior de Stockley (Heathrow)",
+ "fecha_suceso": "2014-12-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Heathrow Tunnel Junction",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea secundaria del Aeropuerto de Heathrow",
+  "texto": "Obra de construcción del paso superior de Stockley (Stockley Flyover), cerca del Aeropuerto de Heathrow, sobre la línea principal de Great Western; vías Down Airport y Up Airport"
+ },
+ "entidades": [
+  "Network Rail",
+  "Carillion"
+ ],
+ "resumen": "El 27 y el 28 de diciembre de 2014, trabajadores de vía corrieron un grave riesgo de ser atropellados por trenes en la obra del paso superior de Stockley, en la línea secundaria del Aeropuerto de Heathrow, dentro del proyecto Crossrail (oeste) de Network Rail. El 27 de diciembre, hacia las 15:00 hrs, 14 trabajadores caminaron por la vía Down Airport abierta al tráfico creyendo erróneamente que los servicios estaban suspendidos, y tuvieron que apartarse cuando un tren desde Heathrow hacia Londres utilizó la vía. Al día siguiente, sobre las 10:05 hrs, dos trabajadores colocaban un carrito manual en la vía Up Airport cuando el servicio Heathrow Express de las 09:48 hrs desde Heathrow hacia London Paddington salió de un túnel a 45 mph (72 km/h); se apartaron segundos antes de que el tren arrollara el carrito, sin lesionados y solo con daños menores. La investigación constató que la desviación del sistema de seguridad en obra prescrito se había convertido en práctica habitual sin ser detectada por los procesos de supervisión.",
+ "causa_directa": "El 27 de diciembre, el supervisor de ingeniería empleó un sistema de control inadecuado y permitió reanudar la circulación mientras su documentación podía hacer creer al personal que los servicios seguían suspendidos, y el COSS dirigió al grupo a caminar por una vía que su documentación indicaba abierta. El 28 de diciembre, los trabajadores y su COSS creían que la vía estaba cerrada por estar acostumbrados a trabajar de forma desviada del sistema de seguridad en obra mandatado.",
+ "causas_sistemicas": "Los procesos de supervisión en obra no detectaron que la desviación del sistema de seguridad en obra prescrito se hubiera convertido en práctica habitual; faltaba observación directa suficiente de las actividades y consulta a los grupos de trabajo. Las instrucciones formalizadas no se complementaron con señalización en obra que informara de qué vías estaban abiertas, y el uso de múltiples formularios RT3199 para controlar el acceso de numerosos COSS generaba problemas prácticos al supervisor de ingeniería.",
+ "recomendaciones": [
+  "Network Rail: revisar e implementar mejoras en los arreglos de supervisión de la seguridad ferroviaria en grandes obras de construcción no separadas de la vía por barrera permanente, garantizando observación directa suficiente de las actividades y consulta a los grupos de trabajo, además de la auditoría documental.",
+  "Network Rail: revisar e implementar mejoras en los acuerdos de supervisión de los supervisores de ingeniería/líderes de trabajo seguro que gestionan frentes de trabajo, para detectar y corregir acciones no ajustadas al libro de normas antes de que se vuelvan habituales.",
+  "Network Rail, en coordinación con los Contratistas Principales: identificar e implantar acuerdos mejorados de comunicación de los límites de trabajo seguro a todos los trabajadores en grandes emplazamientos de construcción, incluida señalización que destaque las vías reabiertas recientemente.",
+  "Network Rail: revisar si el uso de múltiples formularios RT3199 debe sustituirse por un proceso alternativo evaluado en función del riesgo para el control de frentes de trabajo con múltiples vías y varios grupos, e introducirlo si se justifica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe cubre dos sucesos consecutivos (27 y 28 de diciembre de 2014). Incluye tres puntos de aprendizaje sobre cumplimiento de requisitos de seguridad y consulta de anomalías en la documentación dirigidos a supervisores de ingeniería y COSS, y otros dos sobre actualización del libro de reglas y redacción exhaustiva pero concisa de la documentación de seguridad.",
+ "fecha": "2014-12-28",
+ "titulo_erail": "Accident to persons caused by RS in motion, 28-12-14, Heathrow Airport Tunnel at Stockley (United Kingdom)",
+ "ubicacion_erail": "Heathrow Airport Tunnel at Stockley",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

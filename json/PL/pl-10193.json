@@ -1,0 +1,49 @@
+{
+ "id": "pl-10193",
+ "pais": "PL",
+ "erail_id": "PL-10193",
+ "md_es": "md-es/PL/2022/PL-10193 - Raport 07 2022_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 07/2022",
+ "titulo": "Colisión entre tren y autobús en paso a nivel cat. B en el tramo Warlubie – Laskowice Pomorskie, línea 131",
+ "fecha_suceso": "2022-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "437,386",
+  "linea": "nº 131 Chorzów Batory – Tczew",
+  "texto": "Tramo Warlubie – Laskowice Pomorskie, vía nº 2, paso a nivel ferroviario-carretera de categoría B en el km 437,386"
+ },
+ "entidades": [
+  "PKP PLK S.A. Establecimiento de Líneas Ferroviarias de Bydgoszcz",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 3 de febrero de 2022 a las 06:14, un autobús por carretera cruzó indebidamente un paso a nivel ferroviario-carretera de categoría B en la línea 131, en el tramo Warlubie – Laskowice Pomorskie, a pesar de que los semáforos de carretera mostraban dos luces rojas intermitentes alternas. El vehículo quedó detenido entre las semibarrieras y fue embistido por un tren, sufriendo daños graves. El conductor del autobús no logró abandonar el vehículo ni salir del paso a nivel antes del impacto.",
+ "causa_directa": "El conductor del vehículo por carretera no respetó las señales luminosas (dos luces rojas intermitentes alternas) y entró en el paso a nivel, quedando atrapado entre las semibarrieras cuando estas se cerraron, siendo embistido posteriormente por el tren.",
+ "causas_sistemicas": "Factores ambientales contribuyentes: el vallado de hormigón y el semáforo S-4 encajonado redujeron la anchura de la salida a 2 metros; un árbol situado a 11 metros del canto de la vía en línea recta con el paso a nivel; el giro brusco a la izquierda de la carretera justo después del paso a nivel. Estos factores pudieron provocar estrés en el conductor y llevarle a no adoptar acciones inmediatas para abandonar el vehículo. Se identificó además un incumplimiento del procedimiento SMS-PR-03 de Gestión del cambio en la evaluación de la significación del cambio de categoría del paso a nivel de cat. A a B.",
+ "recomendaciones": [
+  "A PKP PLK Establecimiento de Líneas Ferroviarias en Bydgoszcz: reevaluar la significación del cambio teniendo en cuenta las condiciones locales en relación con la ejecución de las recomendaciones posteriores al accidente.",
+  "A PKP PLK Establecimiento de Líneas Ferroviarias en Bydgoszcz: ejecutar las determinaciones de la Nota de la reunión del Equipo de evaluación de la significación del cambio conforme al procedimiento SMS-PR-03 «Gestión del cambio» para los pasos a nivel reconstruidos de cat. A a B en la línea 131 (km 344,021; 437,386; 440,762), en particular los monitores TVU en la sala de mando de despacho de la estación Warlubie.",
+  "Al gestor de la carretera: elaborar un nuevo proyecto de organización del tráfico en la zona del paso a nivel, considerando las condiciones topográficas, de manera que la prioridad de cruce la tengan los vehículos desde la dirección de Bąkowski Młyn.",
+  "A los gestores de la infraestructura: durante campañas sociales sobre seguridad en pasos a nivel, hacer hincapié en la formación de comportamientos correctos si un vehículo queda entre barreras, incluyendo la necesidad de salir inmediatamente del vehículo o abandonarlo si ha sufrido daños.",
+  "A los gestores de la infraestructura autorizados: en caso de cambio de categoría, reconstrucción o construcción de un nuevo paso a nivel, introducir la obligación de evaluación de la significación del cambio teniendo en cuenta las condiciones locales existentes."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-02-03",
+ "titulo_erail": "Level crossing accident, 3/2/2022, plain line section Warlubie - Laskowice Pomorskie, km 437,386 line 131 at 6:14",
+ "ubicacion_erail": "line section Warlubie - Laskowice Pomorskie, km 437,386 line 131 at 6:14",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.5890777,
+ "lng": 18.6231618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Warlubie",
+ "estacion": "Warlubie"
+}

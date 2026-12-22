@@ -1,0 +1,45 @@
+{
+ "id": "rs-md-2018-04-13-overtaking-cem-7-on-the-worker-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-04-13_Overtaking CEM-7 on the worker_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-02/18",
+ "titulo": "Atropello de un trabajador por la locomotora CEM-7 en el depósito de la estación de Obrenovac, Serbia",
+ "fecha_suceso": "2018-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Obrenovac",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "TENT Obrenovac, zona del depósito, vía 10d"
+ },
+ "entidades": [
+  "JP \"EPS\" sucursal TENT de Obrenovac",
+  "\"Inter-Mehanika\" d.o.o. de Skorenovac"
+ ],
+ "resumen": "El 13 de abril de 2018 a las 13:30, un trabajador de «Inter-Mehanika» d.o.o. de Skorenovac fue atropelado y falleció tras ser impactado por la locomotora CEM-7 propiedad de JP «EPS», sucursal TENT de Obrenovac, mientras se encontraba en la vía 10d del depósito en la estación de Obrenovac. El maquinista puso en marcha la locomotora sin que el maniobrista hubiera dado la señal «Adelante» ni hubiera advertido con la sirena. Los trabajadores no fueron notificados sobre la maniobra prevista porque no se había designado coordinador de la ejecución de los trabajos.",
+ "causa_directa": "El trabajador estaba en la vía 10d inmediatamente antes de la llegada de la locomotora CEM-7, lo que provocó la situación peligrosa para la ocurrencia del accidente.",
+ "causas_sistemicas": "Falta de notificación de la maniobra a los trabajadores; inexistencia del coordinador para la ejecución de los trabajos; ruido permanente de la locomotora que impidió oír las advertencias; incumplimiento del procedimiento de señalización por el maquinista (sin sirena ni indicación «Adelante»); exceso de velocidad durante la maniobra; falta de vigilancia de la inspección de trabajo en los dos años anteriores.",
+ "recomendaciones": [
+  "SR_08/19 – JP «EPS» sucursal TENT de Obrenovac: modificar el procedimiento QP.0.14.05 ed. 11 para incluir descripción detallada de peligros y daños en tráfico ferroviario al introducir empleados de contratistas, o crear procedimiento especial.",
+  "SR_09/19 – JP «EPS» sucursal TENT de Obrenovac: alinear el procedimiento QP.0.14.05 ed. 11 Anexo 1 con el Artículo 6 del Reglamento sobre Salud y Seguridad en obras temporales o móviles para nombrar al coordinador de ejecución de trabajos.",
+  "SR_10/19 – JP «EPS» sucursal TENT de Obrenovac: impartir formación adicional de alta calidad al personal que participa en maniobras para garantizar correcta aplicación de normativa ferroviaria.",
+  "SR_11/19 – «Inter-Mehanika» d.o.o. de Skorenovac: incluir en el Formulario 6 la formación y verificación de seguridad laboral para trabajos en emplazamientos de otros empleadores con movimientos de maniobra en las proximidades.",
+  "SR_12/19 – Ministerio de Trabajo, Empleo, Asuntos de Veteranos y Asuntos Sociales de RS (Inspección de Trabajo): realizar inspección adicional sobre cumplimiento del Art. 9 del Reglamento sobre Seguridad y Salud en obras temporales o móviles.",
+  "SR_13/19 – Ministerio de Trabajo, Empleo, Asuntos de Veteranos y Asuntos Sociales de RS (Inspección de Trabajo): tras comunicación de futuros trabajos por parte del promotor, llevar a cabo inspección para reducir accidentes similares."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-04-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

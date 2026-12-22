@@ -1,0 +1,46 @@
+{
+ "id": "hu-4500",
+ "pais": "HU",
+ "erail_id": "HU-4500",
+ "md_es": "md-es/HU/2014/HU 23.02.2014 2014-186-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-186-5",
+ "titulo": "Descarrilamiento de locomotora del tren de mercancías 90556 en la estación de Hatvan (Hungría)",
+ "fecha_suceso": "2014-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria 80",
+  "texto": "Tramo de vía situado entre los desvíos n.º 453 y n.º 14, en salida de la estación de clasificación de Hatvan"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "ÖBB"
+ ],
+ "resumen": "El 23 de febrero de 2014, a las 22:11, la locomotora 91 81 1116 009-2 (flota ÖBB) que remolcaba el tren de mercancías n.º 90556 descarriló con dos ejes al salir de la estación de clasificación de Hatvan por la línea 80. El tren había partido de Budapest-Ferencváros con destino a Miskolc. No hubo lesiones personales ni daños graves; la vía férrea resultó dañada. La causa principal fue la incapacidad de la vía envejecida para soportar la carga dinámica del vehículo, agravada por un ancho de vía excesivo y una velocidad ligeramente superior a la limitada.",
+ "causa_directa": "La vía férrea envejecida no fue capaz de soportar la fuerza ejercida sobre ella por el vehículo en marcha; los elementos de sujeción y las traviesas no garantizaron la rigidez de marco necesaria. Bajo la carga dinámica, la vía se hundió y las ruedas del lado izquierdo cayeron entre los raíles.",
+ "causas_sistemicas": "El tramo de vía presentaba mediciones de ancho de vía que superaban el límite de suspensión del servicio pero no fue excluido de la circulación. La velocidad del tren excedía en 5 km/h la limitación impuesta por el estado de la vía. La carga por eje de la locomotora (21,5 t) superaba la permitida para la vía (21 t), aunque la normativa vigente lo autorizaba. Las Tablas Técnicas II no detallan con suficiente precisión los datos de carga por eje de los distintos tramos de vía.",
+ "recomendaciones": [
+  "BA2014-186-5-01: Se propone a la Autoridad Nacional de Transporte (NKH) que, en el sistema de gestión de seguridad de las empresas ferroviarias titularas de la infraestructura, examine si las normas aplicables garantizan el registro de los datos de carga por eje de la red con suficiente detalle y ajustados al estado actual, y el uso de dichos datos en el diseño de circulaciones y gestión del tráfico."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-02-23",
+ "titulo_erail": "Train derailment, 23-02-14, Hatvan (Hungary)",
+ "ubicacion_erail": "Hatvan",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

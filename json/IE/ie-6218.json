@@ -1,0 +1,43 @@
+{
+ "id": "ie-6218",
+ "pais": "IE",
+ "erail_id": "IE-6218",
+ "md_es": "md-es/IE/2020/IE-6218-200111 Collision RRME Rosslare.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-R004",
+ "titulo": "Colisión entre tren de pasajeros de Iarnród Éireann y equipo de mantenimiento sobre raíles en Rosslare, Wexford",
+ "fecha_suceso": "2020-01-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rosslare Strand a Rosslare Europort",
+  "provincia": "Wexford",
+  "pk": "112.880 millas",
+  "linea": "Rosslare Line",
+  "texto": "Paso a nivel adyacente al recinto de Hayesland, entre HK 112 a 880 yardas y HK 112 a 1320 yardas"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "IÉ-IM (Gestor de Infraestructura de Iarnród Éireann)"
+ ],
+ "resumen": "El 11 de enero de 2020, durante trabajos de instalación de tableros de marcadores de distancia de visibilidad en un paso a nivel cerca de Rosslare, un equipo de mantenimiento sobre raíles (RMME) quedó abandonado sobre la vía tras una Posesión T3. El APWI olvidó retirar el RMME mientras conversaba con un soldador, y el PICOP/ES devolvió la posesión sin comprobar físicamente que la línea estuviera despejada. El tren de pasajeros A602 (Connolly–Rosslare Europort) colisionó con el RMME a las 10:52 hrs; el conductor aplicó los frenos de emergencia pero no pudo evitar la colisión. El tren continuó su viaje con veintiséis minutos de retraso tras la retirada del RMME.",
+ "causa_directa": "El APWI utilizó el RMME sin autorización del PICOP/ES, no retiró el RMME de la vía tras los trabajos, informó incorrectamente al PICOP/ES de que la línea estaba despejada, y el PICOP/ES no garantizó que la línea estuviera segura antes de devolver la posesión.",
+ "causas_sistemicas": "Existe una dependencia excesiva del Manual del Capataz y de las Charlas de Seguridad en Obra para abordar todos los trabajos que puedan realizar los trabajadores de vía permanente. Además, el Libro de Normas de IÉ no clasifica claramente los RMME, vagonetas manuales, LME ni maquinaria pequeña.",
+ "recomendaciones": [
+  "202004-01 – IÉ-IM debe clasificar y definir los RMMEs, carretillas manuales, LMEs y otra maquinaria o equipo comúnmente utilizado en el ferrocarril y garantizar procedimientos de seguridad adecuados para su uso, evaluando la necesidad de formación y competencia asociadas.",
+  "202004-02 – IÉ-IM CCE debe implementar sistemas de gestión del cambio para asegurar que los RMMEs, carretillas manuales, LMEs, etc., no sean modificados para otros usos sin previa validación en materia de seguridad.",
+  "202004-03 – IÉ-IM debe actualizar sus Instrucciones de Trabajo de Cuadrilla Móvil (Manual del Capataz, I-PWY-1490) para incluir todas las actividades rutinarias de mantenimiento ligero y establecer sistemas de evaluación dinámica de riesgos para actividades no rutinarias.",
+  "202004-04 – IÉ-IM debe definir claramente el papel del PWI/APWI y actualizar la documentación pertinente en consecuencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-11",
+ "titulo_erail": "Trains collision with an obstacle, 11-01-20, between Rosslare and Wexford (Ireland)",
+ "ubicacion_erail": "between Rosslare and Wexford",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

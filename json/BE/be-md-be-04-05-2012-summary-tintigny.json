@@ -1,0 +1,40 @@
+{
+ "id": "be-md-be-04-05-2012-summary-tintigny",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 04.05.2012 Summary_Tintigny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de dos trenes de mercancías en el túnel de Lahage, cerca de Tintigny, Bélgica",
+ "fecha_suceso": "2012-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Meix-devant-Virton",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 165",
+  "texto": "Túnel de Lahage, entre Meix-devant-Virton y St-Vincent-Bellefontaine, vía B, sentido Antwerpen"
+ },
+ "entidades": [],
+ "resumen": "El 4 de mayo de 2012, dos trenes de mercancías colisionaron en el túnel de Lahage en la línea 165, cerca de Tintigny. El primer tren (EE36282) quedó detenido en una pendiente del 15% por problemas de adherencia y dificultades técnicas. El segundo tren (EE44883) cruzó una señal en rojo a la vista, sin saber que había un tren detenido en el tramo, y chocó contra la parte trasera del primero al salir del túnel. El impacto provocó el descarrilamiento del último eje del vagón de cola y daños en cisternas con acrilato de metilo, liberando gases tóxicos.",
+ "causa_directa": "El maquinista del segundo tren (EE44883) cruzó la señal de parada en rojo a la vista sin conocer que el primer tren estaba detenido en el tramo, y no pudo detener el tren a tiempo al salir del túnel curvo de Lahage.",
+ "causas_sistemicas": "Fallo del principio de mando de espaciado entre trenes: tras cruzar la última señal separadora no existía ningún elemento tecnológico para detener automáticamente el tren. La central de señales no comunicó al segundo maquinista las condiciones del tramo ocupado. La comunicación GSM-R se estableció solo con el primer tren, no con el segundo. La visibilidad insuficiente en la curva del túnel de Lahage impidió ver el obstáculo con antelación suficiente. El riesgo de colisión por cruce de señal en rojo a la vista fue subestimado.",
+ "recomendaciones": [
+  "Adoptar medidas concretas para compensar el riesgo de colisión cuando se circula a la vista tras cruzar una señal de paso permitido en rojo",
+  "Garantizar que las señales proporcionen espaciado entre trenes para evitar el alcance",
+  "Prever contacto entre la centralita de señales y el maquinista para informarle de las condiciones en la sección ocupada que está entrando",
+  "Dotar a los trenes de tecnología de asistencia similar a la de vehículos de carretera (frenado automático ante obstáculos)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

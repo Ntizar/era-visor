@@ -1,0 +1,42 @@
+{
+ "id": "hr-md-hr-11-11-2014-kona-no",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 11.11.2014 Konačno_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/14-01/33",
+ "titulo": "Rotura de red de contacto por brazo de estabilizador de grúa en tren de mercancías en la línea M202 entre Horvati y Zdenčina",
+ "fecha_suceso": "2014-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "444+800 a 445+500",
+  "linea": "M202 (Zagreb Glavni kolodvor - Rijeka)",
+  "texto": "Tramo abierto entre las estaciones de Horvati y Zdenčina, lugar Mavračići, daños desde el poste n.º 47 (PK 444+800) hasta el poste n.º 60 (PK 445+500)"
+ },
+ "entidades": [
+  "HŽ Cargo",
+  "HŽ Infrastrukture",
+  "HŽ PP",
+  "Ferrocarriles Croatas"
+ ],
+ "resumen": "El 11 de noviembre de 2014, durante la circulación del tren de mercancías n.º 61103 en la línea M202 entre las estaciones de Horvati y Zdenčina, se produjo la rotura de la red de contacto y daños en dispositivos de señalización y seguridad. La causa fue la extracción del brazo izquierdo del estabilizador de una grúa transportada en un vagón, que no estaba asegurado con un pasador y superó el perfil de carga al cambiar el sentido de marcha del tren en Zagreb RK. Se dañaron seis vagones, señales espaciales y tramos de la red de contacto. No hubo heridos.",
+ "causa_directa": "La extracción del brazo del estabilizador de la grúa durante la circulación del tren, el cual no estaba asegurado mediante el perno que lo mantenía fijado al cuerpo de la grúa.",
+ "causas_sistemicas": "El operador ferroviario no disponía en su sistema de gestión de la seguridad de un procedimiento para solicitar al expedidor la confirmación de que la carga o sus partes estaban adecuadamente embaladas y seguras para el transporte. El gestor de infraestructura no había establecido un sistema de protección física y técnica del espacio abierto en la estación Zagreb RK ni en otras estaciones intermedias donde el tren permaneció estacionado durante 76 horas.",
+ "recomendaciones": [
+  "RS 5/15: Los transportistas ferroviarios que se dediquen al transporte de mercancías deberían solicitar al expedidor la confirmación/demostración de que la carga o las piezas de la carga están adecuadamente embaladas y, como tales, son seguras para el transporte. Destinatario: Agencia de Seguridad del Tráfico Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

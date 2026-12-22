@@ -1,0 +1,43 @@
+{
+ "id": "hu-10256",
+ "pais": "HU",
+ "erail_id": "HU-10256",
+ "md_es": "md-es/HU/2022/HU-10256 - 2022-0740-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0740-5",
+ "titulo": "Colisión entre tren de pasajeros nº 19714 y locomotora nº 431-081 en la estación de Balatonfüred",
+ "fecha_suceso": "2022-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Balatonfüred",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Zona de enclavamiento del lado de arriba, Desvío 2, estación de Balatonfüred"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 11 de julio de 2022 a las 13:35, el tren de pasajeros nº 19714 que entraba en la estación de Balatonfüred colisionó con la locomotora nº 431-081 que realizaba maniobras en la zona de enclavamiento del lado de arriba. La locomotora retrocedió sin autorización al malinterpretar una comunicación por radio del regulador de tráfico. Cinco pasajeros resultaron levemente heridos. El comité atribuyó la causa directamente a fallos de comunicación entre el maquinista y el regulador de tráfico.",
+ "causa_directa": "El maquinista de la locomotora nº 431-081 inició una maniobra de retroceso sin autorización debido a una ruptura de comunicación con el regulador de tráfico: el maquinista malinterpretó la información recibida como autorización para realizar la maniobra, y el regulador no comprobó si el aviso había sido comprendido correctamente.",
+ "causas_sistemicas": "La falta de coherencia entre la tecnología de la estación y los servicios prestados por los equipos de seguridad en relación con el volumen de tráfico se identificó como factor de riesgo no directamente relacionado con la ocurrencia del incidente pero que aumenta el riesgo. El desarrollo de los servicios de tráfico para los equipos de señalización no se implementó siempre donde debería haberse hecho, o las dependencias incorporadas no se diseñaron de manera coherente.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El CI no consideró justificada la emisión de recomendaciones de seguridad dado que tales sucesos pueden evitarse siguiendo las normas vigentes sobre avisos de autorización y comunicación en redes de radio. MÁV Zrt. adoptó medidas correctivas incluyendo la instalación de cámaras de supervisión en las zonas de enclavamiento de la estación de Balatonfüred.",
+ "fecha": "2022-07-11",
+ "titulo_erail": "Trains collision, 11/07/2022, Balatonfüred station",
+ "ubicacion_erail": "Balatonfüred",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.956305,
+ "lng": 17.8829694,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balatonfüred",
+ "estacion": "Balatonfüred"
+}

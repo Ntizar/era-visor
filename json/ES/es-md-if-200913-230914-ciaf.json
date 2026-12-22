@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-200913-230914-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_200913_230914_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0064/2013",
+ "titulo": "Colisión por alcance y descarrilamiento en la estación de Barcelona Sants (Barcelona)",
+ "fecha_suceso": "2013-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Barcelona Sants",
+  "provincia": "Barcelona",
+  "pk": "678+098",
+  "linea": "220 Lleida Pirineus – L'Hospitalet de Llobregat",
+  "texto": "Vía 7, señal E9 (PK 678+098), tramo Bif. Vilanova–Barcelona Sants–L'Hospitalet de Llobregat"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 20 de septiembre de 2013 a las 10:04 h, en la estación de Barcelona Sants, el tren de cercanías 25706 pasó la señal E9 con indicación de rebase autorizado a 28 km/h con velocidad prefijada, sin percibir el tren 28132 estacionado en la vía 7 realizando parada comercial. El maquinista se distrajo consultando el libro horario y, al percatarse del obstáculo, accionó el freno de urgencia pero no logró evitar la colisión por alcance. Como consecuencia descarriló el bogie de cabeza del tren 25706 y resultaron 24 heridos leves.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 25706 por falta de atención en la conducción, incumpliendo el artículo 218.1 del RGC (circular con marcha de maniobras ante un rebase autorizado) y el artículo 141.2 del RGC (disposición de detención ante cualquier obstáculo circulando con marcha de maniobras).",
+ "causas_sistemicas": "Incumplimiento reglamentario del personal de conducción al circular con velocidad prefijada, incumpliendo el Aviso SC nº 37 de la DSC de Renfe Operadora que prescribe conducción manual en circunstancias de marcha a la vista.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

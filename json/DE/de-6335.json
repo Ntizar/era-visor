@@ -1,0 +1,47 @@
+{
+ "id": "de-6335",
+ "pais": "DE",
+ "erail_id": "DE-6335",
+ "md_es": "md-es/DE/2020/DE-6335 - 20200830 Niederlahnstein Zugentgleisung.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-08/011-3323",
+ "titulo": "Descarrilamiento de tren con vagones cisterna en Niederlahnstein (Alemania)",
+ "fecha_suceso": "2020-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Niederlahnstein",
+  "provincia": null,
+  "pk": "9945/1241",
+  "linea": "3710/3507",
+  "texto": "Aguja 18, tramo entre aguja 35 y aguja 18"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 30 de agosto de 2020, un tren de mercancías compuesto por una locomotora y varios vagones cisterna descarriló en la aguja 18 de Niederlahnstein a causa del exceso de velocidad. El maquinista no respetó las velocidades máximas permitidas ni configuró correctamente el dispositivo PZB. Dos tanques cisterna fueron perforados por los topes, derramando combustible diésel y contaminando el terreno. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El maquinista no cumplió las prescripciones de velocidad y no configuró correctamente el dispositivo de a bordo PZB, lo que provocó el descarrilamiento en la aguja 18.",
+ "causas_sistemicas": "Deficiencias en el sistema de gestión de seguridad (SMS) del EVU: supervisión insuficiente del maquinista externo, falta de verificación propia de cualificación, ausencia de procesos adecuados para control de riesgos con personal contratado. Deficiencias del EIU en la inspección de la superestructura en vías principales de otro tipo. Falta de intercambio de información sobre anomalías del maquinista entre distintos EVU.",
+ "recomendaciones": [
+  "05/2022 – Al EVU/Autoridad de seguridad: poner el estricto cumplimiento de las prescripciones de velocidad y la correcta manipulación de los dispositivos de seguridad por parte de los conductores en el foco reforzado de la supervisión empresarial y de la autoridad.",
+  "06/2022 – A DB Netz AG/Autoridad de seguridad: revisar y mejorar los procedimientos de inspección de la superestructura en «vías principales de otro tipo» conforme al Reglamento Delegado (UE) 2018/762 Anexo II punto 5.2.4.",
+  "07/2022 – Al EVU/Autoridad de seguridad: revisar la introducción de un número de conductor de vehículos de tracción uniforme e individualmente asignado para mejorar la supervisión del personal.",
+  "08/2022 – Al propietario de vehículos/Autoridad de seguridad: revisar el equipamiento de los vagones cisterna de productos petrolíferos con elementos de seguridad adicionales para limitar los daños consecuentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-08-30",
+ "titulo_erail": "Train derailment, 30-08-20, Niederlahnstein (Germany)",
+ "ubicacion_erail": "Niederlahnstein",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3163608,
+ "lng": 7.5994894,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Niederlahnstein",
+ "estacion": "Niederlahnstein"
+}

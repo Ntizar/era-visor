@@ -1,0 +1,40 @@
+{
+ "id": "no-md-no-6032-2020-04-bj-rstad-1",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2019/NO-6032 - 2020-04 Bjørstad (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2020/04",
+ "titulo": "Descarrilamiento del tren de mercancías 5790 en Bjørnstad PK 303,3 entre Majavatn y Namsskogan, línea Nordlandsbanen",
+ "fecha_suceso": "2019-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bjørnstad",
+  "provincia": null,
+  "pk": "303,3",
+  "linea": "Nordlandsbanen",
+  "texto": "PK 303,3 entre Majavatn y Namsskogan, sentido Bodø–Trondheim"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 25 de julio de 2019 a las 17:40, siete vagones del tren de mercancías 5790 de CargoNet AS descarrilaron en el PK 303,3 entre Majavatn y Namsskogan en la línea Nordlandsbanen. El descarrilamiento se debió a un pandeo térmico (solslyng) relacionado con trabajos anteriores de mantenimiento en la vía. Dos vagones se volcaron en la ladera y un vagón junto con un contenedor cayeron al río Namsen. El contenedor contenía mercancías peligrosas (botellas de gas), aunque salvo el amoníaco los gases eran no tóxicos.",
+ "causa_directa": "Pandeo térmico de la vía provocado por una temperatura neutra del raíl reducida debido a que el ajuste de la vía en curva cerrada (radio inferior a 400 m, sin VUL) se realizó el 24 de septiembre de 2018 a +4 °C, cuando la normativa exige al menos +10 °C. Las obras previas de drenaje en el tramo contribuyeron a debilitar la estabilidad lateral de la vía.",
+ "causas_sistemicas": "La Comisión ha investigado previamente cuatro descarrilamientos relacionados con pandeo térmico entre 2006 y 2015, con factores comunes como temperatura neutra incorrecta y falta de control de la posición de la vía. A pesar de las medidas adoptadas por Bane NOR tras esas investigaciones (mejora de competencias, endurecimiento de procedimientos de control, mejor gestión del mantenimiento), el problema persiste. No se conoce el detalle de la implementación ni el efecto real de dichas medidas.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2020/05T: Se recomienda a la Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) que ordene a Bane NOR SF revisar y evaluar las medidas adoptadas anteriormente para identificar áreas de mejora."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

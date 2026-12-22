@@ -1,0 +1,46 @@
+{
+ "id": "hr-md-hr-10001-kona-no-izvje-e-lipovljani-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-10001 - KONAČNO IZVJEŠĆE Lipovljani web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/20-03/402",
+ "titulo": "Puesta en marcha involuntaria del tren de mercancías 41991 y colisión evitada en la estación de Lipovljani",
+ "fecha_suceso": "2020-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lipovljani",
+  "provincia": null,
+  "pk": "009+140",
+  "linea": "M103",
+  "texto": "Estación de Lipovljani, línea M103, PK 009+140, dirección Novska"
+ },
+ "entidades": [
+  "Train Hungary (RU)",
+  "HŽ Infrastruktura (HŽI)"
+ ],
+ "resumen": "El 15 de noviembre de 2020 a las 07:41, en la estación de Lipovljani (línea M103, PK 009+140), el tren de mercancías n.º 41991, detenido para el relevo del personal de conducción, se puso en marcha espontáneamente tras descender el maquinista. El tren recorrió 22 m pasando los desvíos n.º 3 y n.º 1 en dirección a Novska, donde fue detenido por el personal antes de colisionar con el tren n.º 89280 que se aproximaba. No hubo heridos ni daños materiales. La causa fue la inmovilización incorrecta del tren durante el relevo.",
+ "causa_directa": "Autodesplazamiento del tren n.º 41991 debido a la garantía incorrecta del tren durante la detención en la estación para el relevo del personal de conducción.",
+ "causas_sistemicas": "El maquinista que entregaba el turno no siguió íntegramente las instrucciones de trabajo prescritas para asegurar el tren contra el arranque automático; posible fatiga del maquinista; posible insuficiente experiencia laboral del maquinista (aprobó exámenes el 27 de mayo de 2020, incidente el 15 de noviembre de 2020).",
+ "recomendaciones": [
+  "AIN/06-SR-05/2021: El transportista ferroviario (TH) debería revisar y actualizar su sistema de gestión de la seguridad, especificando el procedimiento de aseguramiento correcto del tren contra el autodesplazamiento mediante especificaciones sobre la posición de la palanca de freno, para eliminar el impacto negativo del factor error humano.",
+  "AIN/06-SR-06/2021: El transportista ferroviario (TH) debería evaluar los riesgos del peligro de «aseguramiento inadecuado del tren», especialmente para conductores con examen de formación reciente, y eliminarlo mediante medidas adicionales para reducir el riesgo de error humano."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3867765,
+ "lng": 16.8824282,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lipovljani",
+ "estacion": "Lipovljani"
+}

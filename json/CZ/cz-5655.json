@@ -1,0 +1,38 @@
+{
+ "id": "cz-5655",
+ "pais": "CZ",
+ "erail_id": "CZ-5655",
+ "md_es": "md-es/CZ/2018/CZ 23.04.2018 ZZ Rejkovice - Jince.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1434/2018/DI",
+ "titulo": "Colisión del tren regional Os 7908 con un automóvil en el paso a nivel P552 entre Lochovice y Jince, con descarrilamiento",
+ "fecha_suceso": "2018-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "87,595",
+  "linea": "Zdice – Protivín",
+  "texto": "Paso a nivel P552 entre las estaciones ferroviarias de Lochovice y Jince"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 23 de abril de 2018, el tren regional de pasajeros Os 7908 colisionó con un turismo detenido en el paso a nivel P552, en el pk 87,595 de la línea Zdice–Protivín, entre las estaciones de Lochovice y Jince. El conductor del automóvil había accedido al paso a nivel desde una vía paralela y su rueda delantera izquierda quedó atascada entre los carriles fuera de la calzada. El maquinista detectó el vehículo a unos 190 m, advirtió con la bocina e activó el frenado de acción rápida, pero no pudo evitar la colisión. El tren descarriló tras la colisión y continuó unos 50 m descarrilado. Se produjo una lesión grave en el conductor del automóvil.",
+ "causa_directa": "Permanencia del automóvil en la zona de peligro del paso a nivel P552 en el momento de la circulación del tren Os 7908.",
+ "causas_sistemicas": "Imposibilidad de abandonar la zona de peligro del paso a nivel por haber quedado atascada la rueda delantera izquierda del automóvil entre los carriles de vía fuera de la calzada del paso a nivel. No se detectó causa sistémica adicional.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2018-04-23",
+ "titulo_erail": "Level crossing accident, 23-04-18, level crossing No. P552 between Lochovice and Jince stations (Czech Republic)",
+ "ubicacion_erail": "level crossing No. P552 between Lochovice and Jince stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

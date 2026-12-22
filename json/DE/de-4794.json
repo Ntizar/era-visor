@@ -1,0 +1,45 @@
+{
+ "id": "de-4794",
+ "pais": "DE",
+ "erail_id": "DE-4794",
+ "md_es": "md-es/DE/2015/DE-4794.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-05/012-3323",
+ "titulo": "Descarrilamiento del tren de mercancías EZ 51904 por daño en rodamiento en la estación de Einsiedlerhof (Alemania)",
+ "fecha_suceso": "2015-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Einsiedlerhof",
+  "provincia": null,
+  "pk": "36,680",
+  "linea": "3280",
+  "texto": "Vía 14 501, a la altura del Zsig 14S1, sentido Mannheim Rbf a Saarbrücken Rbf"
+ },
+ "entidades": [
+  "DB Schenker Rail Deutschland AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 16.05.2015 hacia las 09:16 h, el tren de mercancías EZ 51904 descarriló en la estación de Einsiedlerhof (km 36,680) debido al fallo del rodamiento del eje del vagón 13.º (Hbbins 2180 2469 010-7), provocado por un anillo interior flojo que generó fricción y calor hasta el cizallamiento del cuello del eje. El sistema de detección de ruedas calientes (HOA) detectó el sobrecalentamiento, pero el jefe de maniobras transmitió erróneamente el eje 58 como eje 48 al maquinista, quien inspeccionó el vagón equivocado. Como consecuencia del descarrilamiento, el vagón 13.º volcó de lado y el vagón 14.º quedó inclinado, con daños considerables en la superestructura de la vía.",
+ "causa_directa": "Daño en el rodamiento del eje de rodadura (RS 368 476+79) del vagón de mercancías 2180 2469 010-7, muy probablemente atribuible a un anillo interior trasero flojo que originó fricción, elevación de temperatura, bloqueo del rodamiento y cizallamiento del cuello del eje.",
+ "causas_sistemicas": "Error de transmisión del número de eje por parte del jefe de maniobras (Fdl) del ESTW Neustadt West, que comunicó erróneamente el eje 48 en lugar del eje 58 al maquinista. El Fdl no disponía de lista de vagones para verificar la correspondencia. Se señala que las posibilidades de intervención del personal de explotación para mantener la circulación ferroviaria incrementan el riesgo de errores de transmisión y de conteo de ejes.",
+ "recomendaciones": [
+  "Perseguir una segunda inspección del tren completo siempre que, a pesar de la alarma de la HOA, no se detecte ningún defecto, como medida de minimización del riesgo sin restringir considerablemente el proceso de explotación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-16",
+ "titulo_erail": "Train derailment, 16-05-15, Einsiedlerhof (Germany)",
+ "ubicacion_erail": "Einsiedlerhof",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4309712,
+ "lng": 7.662004,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Einsiedlerhof",
+ "estacion": "Einsiedlerhof"
+}

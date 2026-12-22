@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-270811-240712-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-270811-240712-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0040/2011",
+ "titulo": "Descarrilamiento del tren de cercanías 28480 por rebase de señal en la estación de Granollers - Centre (Barcelona)",
+ "fecha_suceso": "2011-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Granollers - Centre",
+  "provincia": "Barcelona",
+  "pk": "134+932",
+  "linea": "270 Bifurcación Sagrera - Cerbere",
+  "texto": "Vía 7, señal de salida S2/7-9, sentido hacia Barcelona, tramo Montornès Butano – Granollers Centre"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 27 de agosto de 2011 a las 21:27 h, el tren de viajeros de cercanías 28480 de Renfe Operadora, estacionado en vía 7 de la estación de Granollers - Centre con la señal de salida S2/7-9 en parada, inicia la marcha confundiendo el maquinista la señal de salida S2/5 (en verde, correspondiente a vía 5) con la de su propia vía. El tren rebasa la señal S2/7-9 en rojo, arrolla el calce descarrilador C-23 y descarrilan los dos bogies del primer coche. El auxiliar de circulación había comunicado erróneamente al jefe del CTC que el tren estaba en vía 5, y la vía 7 carecía de circuito de vía, impidiendo al CTC verificar su ocupación.",
+ "causa_directa": "Rebase indebido por el tren de viajeros 28480 de la señal de salida S2/7-9, que ordenaba parada, por incumplimiento de las órdenes dadas por la señal al personal de conducción. El maquinista confundió la señal de salida S2/5 (en verde) con la de su vía.",
+ "causas_sistemicas": "La vía 7 se utilizaba como vía de rotación de trenes de cercanías pero no tenía tratamiento de vía de circulación ni circuito de vía, lo que impedía al CTC verificar su ocupación en el videográfico. La señal de vía 7 carecía de baliza previa. El auxiliar de circulación comunicó erróneamente al jefe del CTC que el tren estaba en vía 5 cuando realmente estaba en vía 7.",
+ "recomendaciones": [
+  "R40/11-1 (destinatario: Adif): Analizar la viabilidad de incluir en el enclavamiento de la estación de Granollers – Centre la vía 7 y los itinerarios desde ésta y hacia ella con el tratamiento de vía de circulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

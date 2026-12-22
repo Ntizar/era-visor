@@ -1,0 +1,43 @@
+{
+ "id": "gb-md-110815-r152011-shap-summit-17082010",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2010/110815_R152011_Shap_Summit_17082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2011",
+ "titulo": "Marcha atrás incontrolada de un tren de mercancías entre Shap y Tebay, Cumbria (Reino Unido)",
+ "fecha_suceso": "2010-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Tebay",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Línea Principal de la Costa Oeste (West Coast Main Line)",
+  "texto": "Entre Tebay y la Cima de Shap, vía principal «down» en dirección norte, a 3,5 km desde Tebay"
+ },
+ "entidades": [
+  "DB Schenker",
+  "Network Rail"
+ ],
+ "resumen": "Un tren de mercancías 4S25 operado por DB Schenker circulaba cuesta arriba por la Línea Principal de la Costa Oeste entre Tebay y la Cima de Shap cuando se detuvo a las 02:04 hrs del 17 de agosto de 2010. El tren retrocedió durante cinco minutos hasta alcanzar una velocidad máxima de 82 km/h, recorriendo 3,5 km, hasta que el maquinista frenó. No hubo lesiones ni daños, pero la parte trasera del tren habría pasado por un desvío hacia las vías muertas de Tebay a velocidad excesiva si el maquinista no hubiera frenado. La investigación determinó que el maquinista probablemente estaba fatigado por realizar el primero de una serie de turnos nocturnos consecutivos.",
+ "causa_directa": "El maquinista no demandó suficiente potencia para que el tren subiera la pendiente y después no aplicó los frenos para evitar que retrocediera.",
+ "causas_sistemicas": "El maquinista no estaba suficientemente alerta porque probablemente estaba fatigado; su trayecto era monótono, en un entorno oscuro y cómodo, con poco que atrajera su atención. Las puntuaciones predichas por el Índice de Fatiga y Riesgo y la naturaleza de la orientación del sector sobre modelos matemáticos infravaloraban la probabilidad de que personas en su primer turno nocturno experimentaran altos niveles de fatiga.",
+ "recomendaciones": [
+  "DB Schenker debe identificar los turnos en los que sus maquinistas experimentan altos niveles de fatiga, mejorarlos, evaluar las opiniones de los maquinistas y compartir conclusiones con la Office of Rail Regulation.",
+  "La Office of Rail Regulation debe proporcionar orientación actualizada sobre turnos que causan altos niveles de fatiga, incluyendo formas de mejorarlos y consejos sobre limitaciones de los modelos matemáticos.",
+  "La Office of Rail Regulation debe organizar un programa para analizar y comparar los modelos matemáticos existentes para predecir la fatiga e informar al sector sobre su precisión.",
+  "RSSB debe implantar medidas para mejorar la calidad y cantidad de datos disponibles sobre accidentes e incidentes ferroviarios relacionados con la fatiga."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

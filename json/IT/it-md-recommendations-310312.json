@@ -1,0 +1,48 @@
+{
+ "id": "it-md-recommendations-310312",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Recommendations-310312.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/113/2013/7.1-9/Uscita",
+ "titulo": "Descarrilamiento del segundo carro de cabeza del tren de mercancías 57369 en la estación de Policastro Bussentino",
+ "fecha_suceso": "2012-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Policastro Bussentino",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Policastro Bussentino"
+ },
+ "entidades": [
+  "Trenitalia"
+ ],
+ "resumen": "El 31 de marzo de 2012 se produjo el descarrilamiento del segundo carro de cabeza del tren de mercancías 57369 operado por Trenitalia en la estación de Policastro Bussentino (Italia). La Dirección General de Investigaciones Ferroviarias del Ministerio de Infraestructuras y Transportes emitió una relación final de investigación mediante el Decreto Dirigenziale n.22 de 8 de agosto de 2012. El informe incluye recomendaciones de seguridad dirigidas a la Agencia Nacional de Seguridad Ferroviaria relacionadas con alarmas de calentamiento de casetes, controles térmicos, procedimientos de revisión de cargas y maniobras sin jefe de tren.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en las áreas designadas para la detención del convoy en caso de alarma selectiva de calentamiento de casetes; falta de objetividad en la evaluación del estado térmico de los casetes durante los controles; insuficiente fiabilidad en la verificación del peso real de la carga transportada en trenes de mercancías; posibles deficiencias en las disposiciones sobre maniobras sin jefe de tren en estaciones no tripuladas gestionadas en telemando.",
+ "recomendaciones": [
+  "A la ANSF: promover que el Gestor de Infraestructura adecue dimensionalmente las áreas designadas para la detención del convoy en caso de alarma selectiva de calentamiento de casetes, estableciendo requisitos mínimos incluyendo accesibilidad y visibilidad suficientes.",
+  "A la ANSF: promover iniciativas del Gestor de Infraestructura y Empresas Ferroviarias para que la evaluación del estado térmico de los casetes sea lo más objetiva posible: continuidad en la formación del personal, modificación del formulario M40 RTB para incluir temperaturas detectadas, y dotación de instrumentos de medición térmica al personal de conducción.",
+  "A la ANSF: sensibilizar a las Empresas Ferroviarias para que integren las procedimientos existentes con los instrumentos técnicos disponibles y las temperaturas límite por tipo de material para la exclusión del servicio.",
+  "A la ANSF: promover acciones específicas para verificar los convoyes de mercancías y conseguir un mayor nivel de fiabilidad del peso real de la carga transportada, en relación con la carga máxima por eje.",
+  "A la ANSF: recordar el cumplimiento de las disposiciones sobre maniobras de trenes sin jefe de tren en estaciones no tripuladas gestionadas en telemando, como la retrocesión, valorando posibles mejoras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.0765124,
+ "lng": 15.5285037,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Policastro Bussentino",
+ "estacion": "Policastro Bussentino"
+}

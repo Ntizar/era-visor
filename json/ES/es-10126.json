@@ -1,0 +1,41 @@
+{
+ "id": "es-10126",
+ "pais": "ES",
+ "erail_id": "ES-10126",
+ "md_es": "md-es/ES/2021/ES-10126 - 220429-210702-if_ciaf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "59/2021",
+ "titulo": "Arrollamiento de un automóvil en el paso a nivel de Novelda (Alicante), ocurrido el 2 de julio de 2021",
+ "fecha_suceso": "2021-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Novelda-Aspe",
+  "provincia": "Alicante",
+  "pk": "424+690",
+  "linea": "330 (La Encina – Alacant Terminal)",
+  "texto": "Paso a nivel tipo A3 a la salida de la estación de Novelda-Aspe, sentido norte"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 2 de julio de 2021, a las 17:15, un tren Intercity Barcelona-Lorca de Renfe Viajeros arrolló a un automóvil en el paso a nivel de Novelda (PK 424+690, línea 330), a la salida de la estación de Novelda-Aspe. Los cuatro ocupantes del automóvil fallecieron. El coche provenía de una calle paralela a la vía que se incorporaba a la calle principal justo antes del paso a nivel, con un ángulo muy pronunciado. Todos los sistemas de protección del paso funcionaron correctamente y las semibarreras estaban bajadas, pero el coche atravesó el hueco dejado por la semibarrera e invadió el paso.",
+ "causa_directa": "Fallo humano del conductor del automóvil, que habría pasado por alto las últimas señales antes del paso a nivel y la semibarrera bajada, entrando en el paso en el momento en que llegó el tren sin poderse evitar el choque.",
+ "causas_sistemicas": "La particular disposición en planta de la intersección (incorporación de una calle secundaria justo antes del paso con ángulo muy pronunciado) puede distorsionar la eficacia de las medidas de señalización y protección. Se desvela la problemática general de pasos a nivel cuyos trazados viarios incluyen intersecciones, giros e incorporaciones que complican el acceso seguro de los vehículos de carretera.",
+ "recomendaciones": [
+  "59/21-1 (destinatario: AESF y Ayuntamiento de Novelda; implementadores: Adif y Ayuntamiento de Novelda): Estudiar medidas de refuerzo de la seguridad de este paso a nivel ante las dificultades detectadas, incluyendo la posibilidad de acelerar su proceso de supresión.",
+  "59/21-2 (destinatario: AESF; implementadores: AESF y Adif): Acelerar o potenciar el cumplimiento del artículo 52.6 del RDSOIF, impulsando estudios y actuaciones concertadas con las diferentes administraciones implicadas para identificar y mejorar la seguridad de aquellos pasos a nivel en los que la presencia de intersecciones con otras carreteras y vías pueda predisponer a accidentes similares."
+ ],
+ "fallecidos": 4,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-02",
+ "titulo_erail": "Level crossing accident, 2/7/2021, Novelda",
+ "ubicacion_erail": "Novelda",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

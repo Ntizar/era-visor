@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-r2012-s1-report-01012012",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2012/R2012_S1_Report_01012012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2012-S1",
+ "titulo": "Investigación temática sobre los accidentes en pasos a nivel ocurridos en Finlandia en 2012",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Diferentes pasos a nivel de Finlandia"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto (Agencia de Transporte)",
+  "Traficom (Autoridad Finlandesa de Seguridad del Tráfico)"
+ ],
+ "resumen": "En 2012 se produjeron 51 accidentes en pasos a nivel en Finlandia, un 30% por encima de la media de los cinco años anteriores. Todos los accidentes con lesiones graves ocurrieron en tráfico ferroviario de trenes a alta velocidad (80–140 km/h), con seis fallecidos y seis heridos graves. Más de un tercio de los accidentes se produjo en tráfico de maniobras, principalmente en zonas portuarias e industriales. Un tercio de los accidentes en pasos a nivel sin dispositivos de aviso ocurrió en pasos con señal STOP, y en la mitad de estos el conductor no respetó la obligación de detenerse. En 2012 se suprimieron 114 pasos a nivel permanentes, pero al final de ese año aún había 3 581 pasos a nivel, el 78% sin dispositivos de aviso.",
+ "causa_directa": "En pasos a nivel sin señal STOP, el 75% de los accidentes fue causado por observación o evaluación insuficiente de la situación por parte del conductor del vehículo; el 20% por velocidad excesiva y deslizamiento sobre la vía. En pasos con señal STOP, la mitad de los accidentes se debió al incumplimiento de la obligación de detenerse.",
+ "causas_sistemicas": "La normativa vigente no define de manera inequívoca el uso de la señal STOP en los pasos a nivel. No existe una partida presupuestaria específica para la supresión y aseguramiento de pasos a nivel. El 78% de los pasos a nivel en Finlandia carece de dispositivos de aviso. No hay una estrategia única de pasos a nivel vigente.",
+ "recomendaciones": [
+  "Se recomienda a la Autoridad Finlandesa de Seguridad del Tráfico (Traficom) que facilite la implantación de dispositivos de aviso de bajo coste y que se asegure de que la Autoridad de Tráfico continúe la investigación sobre su idoneidad y proceda a implantarlos (nueva recomendación).",
+  "S309: Debería elaborarse una nueva estrategia para mejorar la seguridad en los pasos a nivel y, sobre la base de la misma, redactarse un plan concreto que incluya disposiciones de financiación (reiterada).",
+  "S315: Deberían elaborarse instrucciones claras sobre los límites de velocidad del tráfico rodado y el uso de la señal STOP en los pasos a nivel (reiterada)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

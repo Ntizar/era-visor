@@ -1,0 +1,46 @@
+{
+ "id": "it-4712",
+ "pais": "IT",
+ "erail_id": "IT-4712",
+ "md_es": "md-es/IT/2014/IT 17.12.2014 FINAL_REPORT.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos grupos de vagones plataforma cargados del tren de mercancías 51332 en Pallanzeno (Villadossola–Pieve Vergonte)",
+ "fecha_suceso": "2014-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pallanzeno",
+  "provincia": null,
+  "pk": null,
+  "linea": "Domodossola – Novara",
+  "texto": "Empalme Raccordo Duferdofin, entre las estaciones de Villadossola y Pieve Vergonte, punto de cruce n.º 201"
+ },
+ "entidades": [
+  "Trenitalia",
+  "Rete Ferroviaria Italiana"
+ ],
+ "resumen": "El 17 de diciembre de 2014, durante las maniobras para el envío de los trenes compuestos al Raccordo Duferdofin en la localidad de Pallanzeno, un grupo de 6 vagones plataforma cargados estacionados en la vía 3 de la estación de Villadossola se pusieron en marcha por gravedad debido a la pendiente del 8,58‰. Los vagones recorrieron el desvío de salida, entraron en la línea principal con pendiente del 15‰, ganaron velocidad y chocaron violentamente contra una columna de 10 vagones ya estacionada en la vía 1 del Empalme. Los primeros 4 vagones en fuga se encajaron entre sí, resultando gravemente dañados, y parte de la carga (perfiles de acero) se dispersó ocupando la vía.",
+ "causa_directa": "Movimiento espontáneo, imprevisto e indebido del grupo de 6 vagones plataforma cargados estacionados en la vía 3 de Villadossola, causado por la falta de inmovilización adecuada del grupo tras el desacoplamiento.",
+ "causas_sistemicas": "Ejecución errónea o superficial por parte del agente TPT encargado del desacoplamiento: no accionó correctamente la llave de cabecera de la conducción general para descargar el freno continuo; colocó incorrectamente la cuña de detención que cayó durante el movimiento; no apretó el freno de mano del vagón dotado de él. No se identificaron causas raíz atribuibles al marco normativo ni al sistema de gestión de la seguridad.",
+ "recomendaciones": [
+  "A la ANSF: que las Empresas Ferroviarias mejoren la instrucción y formación del Personal de Maniobra sobre los contenidos normativos, previendo verificaciones de comprensión tras actualizaciones normativas y verificaciones periódicas de mantenimiento de competencias.",
+  "A la ANSF: que las Empresas Ferroviarias definan mediante Disposiciones de Explotación específicas las modalidades de estacionamiento correcto y eficaz de vehículos en espera, teniendo en cuenta características de línea y vehículos, duración prevista y condiciones de explotación, para evitar riesgo de movimientos indebidos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-17",
+ "titulo_erail": "Trains collision, 12/17/2014, Villadossola (Italy)",
+ "ubicacion_erail": "Villadossola",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0435909,
+ "lng": 8.2605699,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pallanzeno",
+ "estacion": "Pallanzeno"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2016-1112-5-zj-alairva-07-10-16-kapuv-r",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-1112-5_zj_alairva_07-10-16, Kapuvár.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-1112-5",
+ "titulo": "Atropellamiento de pasajeros por locomotora en maniobra en la estación de Kapuvár (Hungría)",
+ "fecha_suceso": "2016-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Kapuvár",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal n.º 8 Győr – Sopron",
+  "texto": "Estación de Kapuvár, vía II, durante maniobra de desenganche tras cierre de vías entre Kapuvár y Sopron"
+ },
+ "entidades": [
+  "Ferrocarril Győr-Sopron-Ebenfurti Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "En la estación de Kapuvár, con motivo de un cierre de vías planificado entre Kapuvár y Sopron, los pasajeros debían transbordar a autobuses sustitutos. El tren n.º 942 se detuvo en una posición no designada, bloqueando el paso peatonal cercano al edificio de la estación. Tres pasajeros bajaron del lado opuesto al edificio y cruzaron las vías por delante de la locomotora que se estaba desenganchando, en un lugar no señalizado y dentro del punto ciego del maquinista. La locomotora se puso en marcha y atropelló a dos de ellos, falleciendo en el acto; el tercero sufrió lesiones leves.",
+ "causa_directa": "Los pasajeros cruzaron las vías directamente por delante de la locomotora en su punto ciego, sin utilizar el paso peatonal designado. El maquinista puso en marcha la locomotora sin el consentimiento del jefe de maniobras y sin que hubiera personas cerca despejadas, emitiendo la señal sonora solo en el momento del arranque.",
+ "causas_sistemicas": "Los trabajadores implicados no conocían las normas aplicables. La instrucción de ejecución sobre la gestión del cierre de vía no detallaba las tareas de protección de los pasajeros. El sistema de información al pasajero carecía de elementos visuales y acústicos para situaciones excepcionales. El sistema de gestión de seguridad de la empresa ferroviaria no detectó a tiempo la práctica incorrecta repetida durante el cierre de vías.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5819518,
+ "lng": 17.0478296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kapuvár",
+ "estacion": "Kapuvár"
+}

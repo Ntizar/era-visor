@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-280411-271211-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-280411-271211-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0041/2011",
+ "titulo": "Colisión por alcance entre trenes de cercanías en el apeadero de El Clot-Aragó (Barcelona)",
+ "fecha_suceso": "2011-04-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "El Clot-Aragó",
+  "provincia": "Barcelona",
+  "pk": "110+000",
+  "linea": "262 Barcelona Sagrera – Bifurcación Clot",
+  "texto": "Interior de túnel en curva pronunciada a la derecha, entre las señales 1095 y 1103, sentido impar"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 28 de abril de 2011 a las 09:49, en el PK 110+000 de la línea 262 Barcelona Sagrera – Bifurcación Clot, en el apeadero de El Clot-Aragó, se produjo una colisión por alcance entre el tren de viajeros de cercanías 28913 y el tren 37507 (material vacío del tren 00476), ambos de Renfe Operadora. El tren 28913 rebasó la señal permisiva 1095 que se encontraba en indicación de parada y ocupó un circuito de vía ya ocupado por el tren 37507, detenido ante la señal 1103. Cuando el tren 37507 reinició la marcha a 10 km/h tras cambiar la señal 1103 a anuncio de parada, fue alcanzado por el tren 28913 a 21 km/h, produciéndose el descarrilamiento parcial del segundo bogie del coche de cabeza y del primer bogie del coche intermedio del tren 28913. Se produjeron dieciocho heridos leves.",
+ "causa_directa": "Incumplimiento de las órdenes dadas por las señales al personal de conducción, al no cumplimentarse reglamentariamente la marcha a la vista tras rebasar la señal permisiva 1095 en indicación de parada.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

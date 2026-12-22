@@ -1,0 +1,42 @@
+{
+ "id": "at-md-at-6217-interim-statement-zb-2022-0-417-143-floridsdorf-1-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2019/AT-6217 - Interim Statement - ZB_2022-0.417.143_Floridsdorf_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0.417.143",
+ "titulo": "Colisión del tren de cercanías Z 24646 con una maniobra en la estación de Floridsdorf el 01/07/2019",
+ "fecha_suceso": "2019-07-01",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Floridsdorf",
+  "provincia": null,
+  "pk": null,
+  "linea": "ÖBB 11201 Floridsdorf (in f)=frontera estatal junto a Retz - (Satov)",
+  "texto": "Estación de Floridsdorf, colisión lateral entre tren de cercanías y maniobra que circulaba en sentido contrario"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 1 de julio de 2019 a las 16:42, el tren de cercanías Z 24646, procedente de Mödling, colisionó lateralmente con una maniobra de maniobras que circulaba en sentido contrario en la estación de Floridsdorf. Cuatro personas resultaron levemente heridas y se produjeron daños en vehículos e infraestructura. Dada la cuantía de los daños materiales, el suceso fue clasificado como accidente grave según el § 5 apartado 3 de la UUG 2005, iniciándose una investigación de seguridad.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe intermedio publicado en 2022 por la Oficina Federal de Investigación de Seguridad (SUB) de Austria. La composición del tren Z 24646 estaba formada por dos unidades doble de cercanías 4020.268 y 4020.319 con 1 maquinista. La maniobra constaba de locomotora 1116.122, 5 coches de doble piso y 1 maquinista.",
+ "fecha": "2019-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2572693,
+ "lng": 16.3995396,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Floridsdorf",
+ "estacion": "Floridsdorf"
+}

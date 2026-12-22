@@ -1,0 +1,40 @@
+{
+ "id": "rs-md-2017-08-21-serious-accident-at-level-crossing-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-08-21_Serious accident at level crossing_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-03/17",
+ "titulo": "Atropello de un vehículo de carretera por el tren n.º 4905 en el paso a nivel PBE 1 de Brestovac, Serbia",
+ "fecha_suceso": "2017-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Brestovac",
+  "provincia": null,
+  "pk": "268+318",
+  "linea": "E70/E85 Belgrado-Mladenovac-Lapovo-Niš-Preševo-frontera estatal-Tabanovce",
+  "texto": "Paso a nivel PBE 1, zona del bloque de desvíos de la estación TK sin dotación de Brestovac, entre la señal de entrada desde Preševo y la primera aguja de entrada"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Voz a.d."
+ ],
+ "resumen": "El 21 de agosto de 2017 a las 19:38, el tren n.º 4905 (locomotora 441-707 y dos vagones) atropelló a un vehículo de pasajeros Ford Galaxy en el paso a nivel PBE 1 de Brestovac, situado en la ruta arterial E70/E85. El conductor del vehículo rodeó las semibarreras que estaban bajadas y se deslizó sobre las vías frente al tren. Falleció una persona, dos resultaron heridas graves y dos leves. Los dispositivos del paso a nivel funcionaban correctamente en el momento del accidente.",
+ "causa_directa": "El conductor del vehículo de carretera rodeó las semibarreras que estaban bajadas y entró en la vía justo antes de la llegada del tren, creando una situación peligrosa que provocó el atropello.",
+ "causas_sistemicas": "Incumplimiento por parte del conductor del vehículo de carretera de la Ley de Seguridad Vial en Carreteras de la República de Serbia. Se observa que la fractura de husillos de semibarreras por usuarios de la vía es un problema recurrente en este paso a nivel (4 casos registrados entre octubre de 2016 y agosto de 2017).",
+ "recomendaciones": [
+  "SR_08/18 – Agencia de Seguridad Vial RS: investigar en detalle diversas formas de comportamiento inadecuado de conductores al cruzar vías férreas, sus causas, y sugerir medidas para elevar el nivel de seguridad"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

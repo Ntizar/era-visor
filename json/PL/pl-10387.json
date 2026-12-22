@@ -1,0 +1,51 @@
+{
+ "id": "pl-10387",
+ "pais": "PL",
+ "erail_id": "PL-10387",
+ "md_es": "md-es/PL/2023/PL-10387 - Raport nr PKBWK 5 2023_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 5/2023",
+ "titulo": "Colisión entre tren de PKP Cargo y ambulancia atrapada en paso a nivel de Cat. B en Chałupki – Krzyżanowice, línea 151",
+ "fecha_suceso": "2023-02-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "47.973",
+  "linea": "151 Kędzierzyn-Koźle – Chałupki",
+  "texto": "Tramo Chałupki – Krzyżanowice, vía n.º 2, paso a nivel de categoría B en el km 47.973"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Cargo S.A.",
+  "GDDKiA"
+ ],
+ "resumen": "El 20 de febrero de 2023 a las 18:11 h, un tren operado por PKP Cargo S.A. embistió una ambulancia detenida en el paso a nivel de categoría B situado en el km 47.973 de la línea 151. El conductor de la ambulancia había rebasado un turismo detenido ante la barrera de entrada cerrada y entró en el paso a nivel, pero la barrera de salida se bajó impidiéndole salir. El conductor orientó la ambulancia con su frontal hacia la dirección del tren. Dos personas fallecieron en el acto y el conductor de la ambulancia fue trasladado al hospital. El vehículo quedó destruido y la locomotora y los vagones resultaron dañados.",
+ "causa_directa": "La imposibilidad de un tracto de carretera con semirremolque (ambulancia) de salir del paso a nivel de Cat. B debido a que un turismo se detuvo delante de un paso peatonal, lo que provocó que la ambulancia quedara encerrada por la barrera de salida, siendo embestida por un tren.",
+ "causas_sistemicas": "Organización inadecuada del tráfico peatonal en la zona del paso a nivel (paso peatonal a 2,5 m de las barreras), dificultad para el paso fluido de vehículos por el paso a nivel, imposibilidad de levantar manualmente la barrera de salida (instalada como cerrable), y falta de aplicación de la recomendación n.º 2 del Punto 4.2 del Informe Anual 2018 de la PKBWK relativa al desmontaje de las barreras de salida.",
+ "recomendaciones": [
+  "Al Ministro competente en materia de transporte: establecer condiciones de ubicación de pasos peatonales en los pasos a nivel en las disposiciones de aplicación de la Ley de Construcción.",
+  "Al Ministro competente en materia de transporte: modificar el Reglamento sobre condiciones técnicas de cruces ferroviarios para activar luces en todos los brazos de las barreras simultáneamente con las señales de carretera.",
+  "A gestores de infraestructura ferroviaria autorizados y operadores: inspeccionar pasos a nivel respecto a ubicación de pasos peatonales en sus inmediaciones y actuar junto con el gestor de carretera para trasladarlos fuera de la zona de peligro.",
+  "A gestores de infraestructura ferroviaria: aplicar la recomendación n.º 2 del Punto 4.2 del Informe Anual 2018 de la PKBWK, eliminando barreras de salida en sistemas de cuatro semibarreras en pasos a nivel de Cat. B, e instalar separadores en calzadas de un solo sentido.",
+  "A la Planta de Línea Ferroviaria de PKP PLK S.A. en Tarnowskie Góry: cambiar posición de cámaras para monitorizar todo el paso a nivel junto con señales de carretera.",
+  "A la Planta de Línea Ferroviaria de PKP PLK S.A. en Tarnowskie Góry: corregir funcionamiento de señal acústica según DTR."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-02-20",
+ "titulo_erail": "Level crossing accident, 20/2/2023, section Krzyżanowice - Chałupki, km 47,973 line 151",
+ "ubicacion_erail": "section Krzyżanowice - Chałupki, km 47,973 line 151",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9894595,
+ "lng": 18.2756931,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krzyżanowice",
+ "estacion": "Krzyżanowice"
+}

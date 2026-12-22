@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2018-1211-5-05-10-18-zd",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-1211-5_05-10-18_Ózd.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-1211-5",
+ "titulo": "Lesión personal causada por un vehículo en movimiento entre las estaciones de Center y Ózd (Ózd alsó mh.), Hungría",
+ "fecha_suceso": "2018-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ózd alsó mh.",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones de Center y Ózd, parada de Ózd-alsó"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 5 de octubre de 2018, un pasajero que bajaba del tren regional número 5421 en la parada de Ózd-alsó fue arrastrado unos 13,5 metros cuando la puerta se cerró sobre él y su mochila. La señal acústica de aviso de cierre de puerta no funcionaba, por lo que el pasajero no recibió ninguna advertencia antes de que la puerta se cerrara. La tripulación del tren no percibió el accidente y solo se enteró al llegar a la estación de Miskolc–Gömöri, retrasando el aviso a servicios de emergencia unos 23 minutos. El falleció como consecuencia de shock traumático y hemorrágico agudo.",
+ "causa_directa": "La puerta del vehículo se cerró sobre el cuerpo del pasajero que bajaba y su mochila, arrastrándolo unos 13,5 m. La tripulación no percibió el accidente, retrasando el aviso a los servicios de emergencia unos 23 minutos.",
+ "causas_sistemicas": "La señal acústica de aviso de cierre de la puerta no funcionaba. Los interruptores de fin de carrera no podían detectar la correa fina de la mochila. La parada de Ózd-alsó carecía de iluminación, incumpliendo la norma MÁVSZ 2950-3:1999. El proceso de sustitución de interruptores de fin de carrera por sensores inductivos iniciado en 2013 no se había completado ni en el vehículo afectado tras 6 años.",
+ "recomendaciones": [
+  "BA2018-1211-5-01: Se recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que examine el sistema de mantenimiento de los automotores y remolques de la serie 95 55 0117 de MÁV START Zrt., para garantizar que los vehículos solo participen en el tráfico con dispositivos de seguridad del transporte en buen estado de funcionamiento.",
+  "BA2018-1211-5-02: Se recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que examine la existencia y necesidad de iluminación de la zona en las paradas y, donde no la haya, adopte las medidas necesarias.",
+  "Se considera necesario ejecutar íntegramente la Recomendación de Seguridad emitida en 2013 con número BA2013-667-5-01 para lograr que en todos los vehículos de las series Bz y Bzx el cierre de la puerta se detecte de forma fiable y se señalice al conductor."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-10-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

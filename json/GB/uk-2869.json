@@ -1,0 +1,50 @@
+{
+ "id": "uk-2869",
+ "pais": "GB",
+ "erail_id": "UK-2869",
+ "md_es": "md-es/UK/2013/140814_R172014_Southend_28082013.md",
+ "modelo": "qwen4-max",
+ "expediente": "17/2014",
+ "titulo": "Silla de ruedas cae a la vía en Southend Central y cochecito de bebé en Whyteleafe por andenes inclinados hacia la vía",
+ "fecha_suceso": "2013-08-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Southend Central",
+  "provincia": null,
+  "pk": null,
+  "linea": "Shoeburyness–London Fenchurch Street",
+  "texto": "Andén 3 de Southend Central (andén isla/lateral con pendiente de 1 en 40 hacia la vía); segundo suceso en el andén 1 (sentido Londres) de Whyteleafe, cerca de Caterham en Surrey"
+ },
+ "entidades": [
+  "Network Rail",
+  "Asociación de Empresas Operadoras de Trenes",
+  "First ScotRail",
+  "Merseyrail"
+ ],
+ "resumen": "El 28 de agosto de 2013, en el andén 3 de Southend Central, una usuaria de silla de ruedas esperaba el tren 2B53 (18:05 de Shoeburyness a London Fenchurch Street) cuando su cuidadora, distraída y sin haber aplicado el freno de estacionamiento, no advirtió que la silla rodaba unos 2,6 metros hasta caer a la vía; la ocupante sufrió fractura de cadera y shock, siendo recuperada antes de la llegada del tren. El 18 de septiembre de 2013, en el andén 1 de Whyteleafe, una madre que compraba un billete en la máquina del andén no aplicó el freno del cochecito, que rodó y cayó a la vía junto al tercer raíl electrificado mientras se aproximaba el tren 2G40 de Caterham a London Bridge; el bebé sufrió cortes leves y hematomas. La investigación determinó que ambos andenes conservaban la pendiente original de 1 en 40 (2,5 %) descendiendo hacia la vía para el drenaje, sin señalización ni advertencia alguna para los usuarios. En el momento de su construcción no existía requisito de que los andenes inclinaran alejándose del ferrocarril. La industria había atribuido incidentes anteriores similares únicamente a errores de las personas, sin reconocer el papel de la inclinación de los andenes.",
+ "causa_directa": "Las sillas de ruedas/cochecitos rodaron cuesta abajo por andenes con pendiente descendente hacia la vía porque los frenos de estacionamiento no estaban aplicados y quienes los manejaban se distrajeron sin percibir el inicio del movimiento.",
+ "causas_sistemicas": "Los andenes fueron construidos con pendiente de 1 en 40 hacia la vía para drenaje, sin que existiera entonces ningún requisito de inclinarlos alejándose del ferrocarril; no había nada que alertara a los usuarios de la inclinación; la industria registró los incidentes previos como simples errores humanos y no reconoció el papel causal de la pendiente de los andenes; deficiencias en los procesos de gestión del riesgo de rodamiento desde andenes y falta de orientación al respecto.",
+ "recomendaciones": [
+  "A Network Rail y a los operadores de trenes (Operadores de Instalaciones de Estación): mejorar sus procesos para gestionar el riesgo de que sillas de ruedas o cochecitos de bebé rueden fuera de los andenes.",
+  "A Network Rail: realizar trabajos para mejorar la comprensión por parte de la industria del papel de la inclinación de los andenes en incidentes y accidentes y de los métodos para gestionar el riesgo.",
+  "A Network Rail: mejorar la información sobre accidentes e incidentes en los que la inclinación de los andenes pudo haber sido un factor causal.",
+  "A la Asociación de Empresas Operadoras de Trenes: proporcionar orientación sobre métodos para gestionar el riesgo de que sillas de ruedas o cochecitos de bebé rueden fuera de los andenes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Informe conjunto de dos sucesos (Southend Central, 28/08/2013 y Whyteleafe, 18/09/2013). Punto de aprendizaje para la industria sobre la importancia de disponer de un medio para que el personal de estación contacte con los señaleros en caso de emergencia. El anexo F recoge ensayos PAMELA que muestran que una silla de ruedas sin frenar gira y rueda cuesta abajo con pendientes de 1:28 (3,5 %) o mayores.",
+ "fecha": "2013-08-28",
+ "titulo_erail": "Other event, 8/28/2013, Southend Central and Whyteleafe (United Kingdom)",
+ "ubicacion_erail": "Southend Central and Whyteleafe",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5369155,
+ "lng": 0.7083787,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Southend Central",
+ "estacion": "Southend Central"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-10396",
+ "pais": "CZ",
+ "erail_id": "CZ-10396",
+ "md_es": "md-es/CZ/2023/CZ-10396 - Final_report_Vlastec_II_CZ-10396.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1035/2023/DI",
+ "titulo": "Circulación no autorizada (SPAD) del tren Sp 2070 más allá de la señal principal L1 con señal de prohibición en la estación de Vlastec",
+ "fecha_suceso": "2023-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vlastec",
+  "provincia": null,
+  "pk": "45,220",
+  "linea": null,
+  "texto": "Estación de Vlastec, vía de estación n.º 1, señal principal (de salida) L1, km 45,220"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 28 de marzo de 2023 a las 15:56 h, el tren regional de pasajeros Sp 2070 superó de forma no autorizada la señal principal (de salida) L1 de la estación de Vlastec con indicación «Alto», entrando en la vía de tren establecida para la circulación del tren Sp 2071 en sentido contrario. El suceso no produjo daños personales pero ocasionó un daño material de 12 431 Kč. La causa inmediata fue el no respeto de la señal «Alto» por parte del maquinista del tren Sp 2070. No se identificaron factores contribuyentes ni causas sistémicas.",
+ "causa_directa": "No respeto de la indicación «Alto» de la señal principal (de salida) L1 de la estación ferroviaria de Vlastec por parte del maquinista del tren Sp 2070.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La señalización acústica exterior situada en el límite de aproximación a la estación de Vlastec en el sentido hacia Záhoří no se activó automáticamente debido a su avería. Se constató exceso de velocidad máxima permitida por el maquinista del Sp 2070. Tras el suceso, SŽ sustituyó la activación acústica exterior por la función STOP TRS automática en la estación de Vlastec (13/04/2023). ČD trasladó al maquinista a otro tipo de trabajo.",
+ "fecha": "2023-03-28",
+ "titulo_erail": "SPAD, 28/3/2023, Vlastec station",
+ "ubicacion_erail": "Vlastec station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3692222,
+ "lng": 14.2232877,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vlastec",
+ "estacion": "Vlastec"
+}

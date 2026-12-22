@@ -1,0 +1,43 @@
+{
+ "id": "at-md-ub-2012-02-21-entgleisung-z-363-arlberg",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/UB_2012_02_21_Entgleisung_Z_363_Arlberg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.288-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento del tren RailJet 363 por rotura de raíl entre las estaciones de Braz y Hintergasse, línea del Arlberg",
+ "fecha_suceso": "2012-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Braz",
+  "provincia": "Vorarlberg",
+  "pk": "127,780",
+  "linea": "Línea 10105 (línea del Arlberg)",
+  "texto": "Vía 1, entre la estación de Braz y la estación de Hintergasse, curva a la derecha en sentido de circulación del Z 363"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 21 de febrero de 2012, el tren RailJet 363 (Zúrich–Viena) con unos 150 viajeros descarriló a 67 km/h al pasar por una curva en el pk 127,780 de la línea del Arlberg, entre las estaciones de Braz y Hintergasse. Descarrilaron cuatro coches (el coche de mando y tres coches intermedios). La causa fue la rotura de la cabeza del raíl exterior en una unión con junta, provocada por tensiones de tracción debidas a bajas temperaturas y microfisuras preexistentes. No hubo heridos ni fallecidos. Los daños materiales se cifraron en 620 000 € y la línea permaneció interrumpida hasta el 23 de febrero.",
+ "causa_directa": "Rotura del raíl en el carril exterior de una curva en la zona de una unión con junta en el pk 127,780. La rotura de la cámara de la junta, causada por tensiones de tracción elevadas debido a bajas temperaturas combinadas con microfisuras en la perforación del raíl, provocó la separación de la cabeza del raíl y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Microfisuras preexistentes en la perforación del raíl no detectadas durante la inspección rutinaria; presencia de uniones con junta en una curva expuesta a tensiones térmicas significativas.",
+ "recomendaciones": [
+  "Garantizar que todas las líneas con uniones con junta y parámetros de trazado similares sean inspeccionadas en busca de fisuras en los sistemas de fijación de juntas. Dirigida a: IM.",
+  "Verificar si también en curvas de vía estrechas, mediante un uso ampliado de vías soldadas continuas, pueden evitarse las uniones con junta. Dirigida a: IM.",
+  "Verificar si mediante el uso de sistemas de fijación de raíles estabilizadores de vuelco puede mejorarse el estado de tensión en los raíles. Dirigida a: IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

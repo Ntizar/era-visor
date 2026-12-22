@@ -1,0 +1,43 @@
+{
+ "id": "es-4197",
+ "pais": "ES",
+ "erail_id": "ES-4197",
+ "md_es": "md-es/ES/2014/ES 06.08.2014 150922-140806-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0041/2014",
+ "titulo": "Incendio en locomotora 252 del tren 922 en plena vía entre Ballobar y Peñalba (Huesca)",
+ "fecha_suceso": "2014-08-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Huesca",
+  "pk": "390+500",
+  "linea": "050 Madrid – Puerta de Atocha a Límite Adif TP-Ferro",
+  "texto": "Plena vía en el trayecto Ballobar – Peñalba, tramo Valfarta – Vallmanya, municipio de Ballobar"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Renfe Operadora",
+  "Adif",
+  "ALSTOM"
+ ],
+ "resumen": "El 6 de agosto de 2014 a las 22:05 h, el tren 922 de larga distancia de Renfe Viajeros (Barcelona Sants–Vigo), tractado por una locomotora 252, se detuvo en plena vía en el PK 390+500 entre Ballobar y Peñalba (Huesca) por una avería. El maquinista detectó un incendio en la sala de máquinas de la locomotora que no pudo sofocar con extintores. Se evacuaron los viajeros a los coches de cola y se movilizaron bomberos y servicios de emergencia. El fuego quedó sofocado a las 02:05 h del día siguiente. No hubo daños personales pero sí cuantiosos daños materiales en la locomotora y la infraestructura.",
+ "causa_directa": "Fallo del material rodante: sobrecalentamiento en uno de los conectores del conmutador del sistema Q1 de la locomotora, generándose arcos eléctricos como consecuencia de un defecto en el apriete de dicho conector. Como factor coadyuvante, los detectores de incendio instalados en la locomotora estaban en una posición que no permitió detectar el inicio del incendio.",
+ "causas_sistemicas": "En ninguna intervención de mantenimiento se comprueba el estado de apriete de los conectores del conmutador del sistema Q1 ni se realizan controles visuales para verificar fugas de aceite en la zona del conexionado del transformador principal.",
+ "recomendaciones": [
+  "41/14-1 (destinatario: AESF, implementador: Renfe Operadora): Reconsiderar el plan de mantenimiento de las locomotoras 252 Alta Velocidad incorporando la verificación del estado del apriete de los conectores del conmutador del sistema Q1 y una inspección visual para verificar la ausencia de fugas de aceite en la zona del conexionado del transformador principal.",
+  "41/14-2 (destinatario: AESF, implementador: Renfe Operadora): Mejorar el sistema de detección de incendio instalado en estas locomotoras para que sea capaz de detectar el inicio de incendios de similar naturaleza."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-08-06",
+ "titulo_erail": "Fire in RS, 06-08-14, Between Ballobar and Valfarta stations (Huesca) (Spain)",
+ "ubicacion_erail": "Between Ballobar and Valfarta stations (Huesca)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-4885",
+ "pais": "CZ",
+ "erail_id": "CZ-4885",
+ "md_es": "md-es/CZ/2015/CZ 14.09.2015 ZZ-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2885/2015/DI",
+ "titulo": "Descarrilamiento de bogies modelo 53 con haces de campos de vía en tren Pn 164203 entre Vlkaneč y Golčův Jeníkov",
+ "fecha_suceso": "2015-09-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "259,992",
+  "linea": "línea 324 Brno hl. n. – Kutná Hora hl. n.",
+  "texto": "pk 259,992 entre las estaciones de ferrocarril Vlkaneč y Golčův Jeníkov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 14 de septiembre de 2015, a las 8:20 h, el tren de mercancías Pn 164203 descarriló en el pk 259,992 de la línea 324 entre las estaciones Vlkaneč y Golčův Jeníkov. Se descarrilaron los haces 4.º y 5.º de campos de vía cargados sobre bogies modelo 53, produciéndose la rotura del tren entre el 3.er y el 4.º haz. Dos bogies (n.os 8535 y 6029) quedaron totalmente destruidos. No hubo heridos y el daño total ascendió a 83 000 Kč.",
+ "causa_directa": "Defecto técnico no especificado con más detalle en los bogies modelo 53. En la inspección pericial se confirmó una fractura antigua (grieta no detectada) en uno de los bogies y un hueco entre soldaduras, defectos no detectados durante la revisión ordinaria de febrero de 2015.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC, en colaboración con el transportista ČD Cargo: reconsiderar el sistema actual de transporte de paquetes de traviesas en bogies mod. 53, especialmente en relación con el peso, la distancia de transporte y las condiciones de transporte, para minimizar los riesgos de origen de suceso excepcional.",
+  "Al gestor de la vía SŽDC, en colaboración con el transportista ČD Cargo: establecer en los procedimientos tecnológicos para el transporte de paquetes de traviesas en bogies mod. 53 la prohibición de cruzarse y encontrarse con trenes de mercancías circulando por la vía adyacente.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a la realización de las recomendaciones anteriores también para el resto de gestores de vías férreas y transportistas en la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-09-14",
+ "titulo_erail": "Train derailment, 14-09-15, Golcuv Jeníkov (Czech Republic)",
+ "ubicacion_erail": "Golcuv Jeníkov",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8366687,
+ "lng": 15.4680346,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Golčův Jeníkov",
+ "estacion": "Golčův Jeníkov"
+}

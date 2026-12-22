@@ -1,0 +1,46 @@
+{
+ "id": "no-md-bekkelaget-rapport-080506",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Bekkelaget-Rapport-080506.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/06",
+ "titulo": "Incendio en la sala de máquinas del locomotor EL16.2210 en la estación de Bekkelaget, línea Østfoldbanen",
+ "fecha_suceso": "2006-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Bekkelaget",
+  "provincia": null,
+  "pk": null,
+  "linea": "Østfoldbanen",
+  "texto": "Estación de Bekkelaget, delante de la señal principal de entrada A"
+ },
+ "entidades": [
+  "CargoNet",
+  "NSB"
+ ],
+ "resumen": "El 16 de mayo de 2006 a las 04:45 se produjo un incendio en la sala de máquinas del locomotor EL16.2210 que traccionaba el tren de mercancías 4957 desde Alnabru hasta Sarpsborg. El maquinista detectó humo denso saliendo por las ventilaciones y abandonó el locomotor. Los bomberos encontraron llamas en la parte superior del transformador principal. La extinción finalizó a las 06:30 y el locomotor fue trasladado al taller de Grorud. No hubo lesiones personales.",
+ "causa_directa": "Probable cortocircuito en los cables de alta tensión junto al transformador principal como consecuencia de un aislamiento degradado por la acción del aceite derramado del sistema de refrigeración del inversor de tracción y/o desgaste mecánico. También no se descarta que el incendio se iniciara por chispas o sobrecalentamiento en un borne de conexión suelto.",
+ "causas_sistemicas": "Las fugas de aceite del sistema de refrigeración del inversor de tracción eran un problema conocido en los locomotores EL16, y soluciones ya implementadas con éxito en los locomotores RC4 (modificación de mangueras, cables con aislamiento más resistente y arandelas de expansión) no se habían aplicado. Además, los locomotores EL16 carecían de detectores de incendio o de humo en la sala de máquinas, impidiendo una alerta temprana al maquinista.",
+ "recomendaciones": [
+  "JB n.º 2007/13T: Se recomienda a la Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) que velere por que CargoNet AS realice mejoras de prevención de incendios en la instalación eléctrica de sus locomotores EL16.",
+  "JB n.º 2007/12T: Se recomienda a la Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) que velere por que CargoNet se asegure de que se subsanen las condiciones que provocan derrames de aceite en el suelo de la sala de máquinas de los locomotores EL16."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.8776541,
+ "lng": 10.7764792,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bekkelaget",
+ "estacion": "Bekkelaget"
+}

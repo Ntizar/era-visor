@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-17-12-2014-2014-1361-5-zj-budapest-k-nyves-k-lm-n",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 17.12.2014 2014_1361_5_zj_Budapest, Könyves Kálmán.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1361-5",
+ "titulo": "Descarrilamiento de tranvía en el desvío de salida del depósito de Ferencváros, Budapest",
+ "fecha_suceso": "2014-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ferencváros",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Avenida Könyves Kálmán körút, desvío de salida del depósito de tranvías de Ferencváros"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 17 de diciembre de 2014 a las 9:09, un tranvía (matrícula 1333) que remolcaba otro tranvía inoperativo (matrícula 1432, con pantógrafo bajado) descarriló con dos ejes en el desvío de salida del depósito de tranvías de Ferencváros, Budapest. Un conductor fuera de servicio accionó el botón de cambio de agujas instalado en la parada de la estación de Ferencváros sin cerciorarse de que el desvío estaba libre, provocando el cambio de aguja bajo el vehículo remolcado. El descarrilamiento bloqueó por completo el tráfico de la avenida Könyves Kálmán. No hubo lesiones personales ni daños graves en el material rodante.",
+ "causa_directa": "Combinación de factor humano y causa técnica: un conductor fuera de servicio pulsó el botón de cambio de aguja antes de que pasara el último bogie del convoy, y el dispositivo no era capaz de detectar la ocupación de la aguja cuando por ella circulaba un vehículo con pantógrafo bajado.",
+ "causas_sistemicas": "La configuración del sistema de detección de ocupación no contemplaba vehículos con pantógrafo bajado. Además, existía una práctica habitual no autorizada de cambios de aguja 'con intención de ayudar' por parte de personas familiarizadas con la explotación del tranvía, y la normativa sobre maniobra de desvíos no estaba armonizada con la práctica establecida en la empresa.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El dispositivo de cambio de aguja fue sustituido tras el suceso por uno más moderno con detección de ocupación real (entregado el 20 de marzo de 2015). El Vb no propone recomendación de seguridad dado que la transformación técnica completa ya previene sucesos similares. Suceso anterior similar ocurrió el 5 de diciembre de 2011 en el mismo lugar.",
+ "fecha": "2014-12-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4686682,
+ "lng": 19.0893332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ferencváros",
+ "estacion": "Ferencváros"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "dk-357",
+ "pais": "DK",
+ "erail_id": "DK-357",
+ "md_es": "md-es/DK/2006/DK 14.09.2006 20060914_lyntog.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "611-000103",
+ "titulo": "Puertas de un tren rápido abiertas por la fuerza entre Langeskov y Odense, Dinamarca",
+ "fecha_suceso": "2006-09-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Odense",
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo entre Langeskov y Odense",
+  "texto": "Tramo entre Langeskov y la estación de Odense, dirección hacia Århus"
+ },
+ "entidades": [
+  "DSB"
+ ],
+ "resumen": "El 14 de septiembre de 2006, las puertas del tren rápido 63 se abrieron por la fuerza en el primer tren de la composición MF 5033 al pasar un tren de mercancías (38510) en sentido contrario entre Langeskov y Odense. El maquinista activó el freno de emergencia y detuvo el tren. Tras asegurar las puertas, el tren continuó a máx. 35 km/h hasta Odense, donde fue desacoplado para su investigación. Se constató que el perno de bloqueo de la hoja de puerta no estaba engranado en el trinquete de seguridad, con rebabas y polvo acumulados.",
+ "causa_directa": "La hoja de puerta abierta por la force en MFB 5233 no estaba asegurada en el trinquete de seguridad inferior, probablemente debido a rebabas y residuos/polvo que impedían el correcto engranaje del perno de bloqueo. Al pasar el tren de mercancías se generaron condiciones de viento/presión que abrieron la puerta no asegurada.",
+ "causas_sistemicas": "El mantenimiento, los ajustes y las reparaciones del sistema de puertas no han sido suficientemente garantizados en cuanto a calidad para prevenir el incidente. De 8 hojas de puerta inspeccionadas en las composiciones MF 5033 y MF 5233, 6 no estaban correctamente aseguradas.",
+ "recomendaciones": [
+  "La Autoridad de Transporte (Trafikstyrelsen) adopte medidas para que los operadores ferroviarios que utilicen vagones y trenes de composiciones de distintos tipos revisen y evalúen el nivel de seguridad de las funciones de las puertas, el aseguramiento y los sistemas de supervisión.",
+  "La Autoridad de Transporte (Trafikstyrelsen) deberá evaluar la necesidad de requisitos generales de aseguramiento para evitar que los trenes circulen con las puertas abiertas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-09-14",
+ "titulo_erail": "Other, 9/14/2006, Open line between Nyborg and Odense (Denmark)",
+ "ubicacion_erail": "Open line between Nyborg and Odense",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4018379,
+ "lng": 10.3861989,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Odense",
+ "estacion": "Odense"
+}

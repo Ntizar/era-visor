@@ -1,0 +1,42 @@
+{
+ "id": "fr-5914",
+ "pais": "FR",
+ "erail_id": "FR-5914",
+ "md_es": "md-es/FR/2018/FR 03.04.2018 Rapport_BEATT_2018_05 - Coulogne.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2018-05",
+ "titulo": "Colisión entre una locomotora y un vehículo ligero en el paso a nivel n.º 82 de Coulogne (62)",
+ "fecha_suceso": "2018-04-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pas-de-Calais (62)",
+  "pk": null,
+  "linea": "Lille–Les Fontinettes vía Saint-Omer (línea n.º 295 000)",
+  "texto": "Paso a nivel n.º 82 sobre la carretera departamental RD247E1 (rue du Calvaire), municipio de Coulogne"
+ },
+ "entidades": [
+  "SNCF",
+  "BEA-TT"
+ ],
+ "resumen": "El 3 de abril de 2018 hacia las 15:55, una locomotora que enlazaba Calais con Lille embistió un Citroën C3 en el paso a nivel n.º 82 de Coulogne. La colisión, producida a unos 75 km/h, ocasionó la muerte de los dos ocupantes del vehículo. El conductor de la locomotora resultó levemente herido. En el momento del suceso se estaban realizando obras de saneamiento en las inmediaciones del paso a nivel, con un alternativo regulado por semáforos.",
+ "causa_directa": "Incumplimiento de las luces rojas intermitentes del paso a nivel y elusión de la semibarrera bajada por la conductora del vehículo ligero en el momento de la llegada de la locomotora.",
+ "causas_sistemicas": "Los testimonios recogidos y las investigaciones no permitieron determinar los factores que pudieron influir en la maniobra de la conductora. Se subraya la necesidad de concertación previa entre gestores de vías carretera y ferroviaria en caso de obras próximas a pasos a nivel.",
+ "recomendaciones": [
+  "El BEA-TT no emite recomendaciones preventivas vinculadas a este accidente.",
+  "Se subraya la necesidad de concertación previa entre gestores de vías rodadas y ferroviarias en caso de obras próximas a un paso a nivel.",
+  "Se recuerdan las recomendaciones de la nota de información del SETRA titulada «Las obras viales próximas a los pasos a nivel»."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-04-03",
+ "titulo_erail": "Level crossing accident, 03-04-18, Coulogne (France)",
+ "ubicacion_erail": "Coulogne",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

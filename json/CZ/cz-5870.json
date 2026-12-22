@@ -1,0 +1,43 @@
+{
+ "id": "cz-5870",
+ "pais": "CZ",
+ "erail_id": "CZ-5870",
+ "md_es": "md-es/CZ/2018/CZ-5870-Investigation_Report_Nymburk_hl_n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4650/2018/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 62228 por circulación no asegurada a vía excluida en estación Nymburk hlavní nádraží",
+ "fecha_suceso": "2018-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nymburk hlavní nádraží",
+  "provincia": null,
+  "pk": "1,380",
+  "linea": "Kolín – Nymburk hlavní nádraží",
+  "texto": "Ámbito de la estación de clasificación, señal de entrada 2BL, pk 1,380"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 14 de diciembre de 2018 a las 5:05 h, el tren de mercancías Pn 62228 accedió a la señal de llamada hacia la vía excluida 300 de la estación Nymburk hlavní nádraží debido a que la ruta fue establecida incorrectamente por el jefe de estación. Se produjeron el descarrilamiento de la locomotora y de un vagón. No hubo daños personales; el daño total ascendió a 5 380 950 Kč.",
+ "causa_directa": "Entrada del tren en la señal de llamada por una ruta de tren incorrectamente establecida hacia la vía excluida.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la vía en la preparación de la ruta de tren, en particular por una insuficiente comprobación del correcto establecimiento de la ruta. Múltiples infracciones de registro de averías, controles deficientes de instalaciones de seguridad y falta de verificación de precintos en cordón.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-12-14",
+ "titulo_erail": "Train derailment, 14-12-18, Nymburk hl.n. (Czech Republic)",
+ "ubicacion_erail": "Nymburk hl.n.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1932778,
+ "lng": 15.0461995,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nymburk hlavní nádraží",
+ "estacion": "Nymburk hlavní nádraží"
+}

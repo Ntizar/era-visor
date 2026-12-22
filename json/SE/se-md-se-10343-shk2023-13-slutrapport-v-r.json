@@ -1,0 +1,39 @@
+{
+ "id": "se-md-se-10343-shk2023-13-slutrapport-v-r",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2022/SE-10343 - SHK2023_13-Slutrapport-Värö.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "SHK 2023:13",
+ "titulo": "Colisión entre camión y maniobra de vagones en paso a nivel no vigilado en Södra, Värö, Halland (Suecia)",
+ "fecha_suceso": "2022-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Värö",
+  "provincia": "Halland",
+  "pk": null,
+  "linea": "Infraestructura ferroviaria interna de Södra en Värö",
+  "texto": "Paso a nivel no vigilado dentro de la infraestructura ferroviaria de Södra en Värö, al norte de Varberg"
+ },
+ "entidades": [
+  "Södra",
+  "Green Cargo AB",
+  "Hector Rail AB"
+ ],
+ "resumen": "Un camión cargado de troncos circulaba por un paso a nivel no vigilado de la industria Södra en Värö cuando colisionó con un conjunto de maniobras con vagones de mercancías. El conjunto de maniobras impactó lateralmente contra el camión, que volcó. El maquinista, que viajaba en el estribo del primer vagón, falleció como consecuencia de sus heridas. A nivel sistémico, Södra no gestionó los riesgos del paso a nivel pese a que se habían notificado un accidente anterior y varios incidentes.",
+ "causa_directa": "El conductor del camión circuló con el camión por las vías con la convicción de que no se acercaba ningún conjunto de maniobras. El sol bajo cegó al conductor y dificultó la identificación de la maniobra contra el fondo.",
+ "causas_sistemicas": "Södra, como gestor de la infraestructura, no gestionó los riesgos que surgieron cuando el paso a nivel no vigilado comenzó a ser utilizado por un gran número de vehículos pesados. Se notificaron un accidente anterior y varios incidentes, pero no se gestionaron de acuerdo con el sistema de gestión de la seguridad ferroviaria de Södra. Hubo deficiencias en la coordinación entre actores, en el flujo de información entre áreas de negocio y en la designación de responsables de la coordinación de la actividad ferroviaria. Tampoco Hector Rail AB adoptó medidas reductoras de riesgo basándose en los incidentes notificados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-11-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

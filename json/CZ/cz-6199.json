@@ -1,0 +1,40 @@
+{
+ "id": "cz-6199",
+ "pais": "CZ",
+ "erail_id": "CZ-6199",
+ "md_es": "md-es/CZ/2020/CZ-6199_Slibovice_Berunice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-628/2020/DI",
+ "titulo": "Colisión del tren regional Os 15655 con un camión en el paso a nivel P4571 entre Městec Králové y Chlumec nad Cidlinou con descarrilamiento",
+ "fecha_suceso": "2020-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "9,040",
+  "linea": "Chlumec nad Cidlinou – Desvío Obora",
+  "texto": "Vía ferroviaria categoría regional, entre las estaciones de Městec Králové y Chlumec nad Cidlinou, paso a nivel P4571 en el pk 9,040"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de febrero de 2020 a las 15:11 h, el tren regional de pasajeros Os 15655 colisionó con un camión (tractor con remolque) en el paso a nivel P4571 entre las estaciones de Městec Králové y Chlumec nad Cidlinou, produciéndose un descarrilamiento posterior. El camión entró no autorizado en el paso a nivel cuando el tren se aproximaba, a pesar de que el conductor se había detenido brevemente antes del paso. La colisión se produjo a una velocidad de 50 km/h y resultaron 6 personas heridas, con daños totales de 3 171 617 Kč.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P4571 en el momento en que se aproximaba a él el tren Os 15655.",
+ "causas_sistemicas": "No fue detectada por la Drážní inspekce ninguna causa sistémica derivada del marco jurídico o del uso del sistema de garantía de la seguridad. La causa fundamental fue la actuación imprudente del conductor del camión ante el paso a nivel, quien no detuvo el vehículo en un lugar con visibilidad adecuada ni comprobó si podía cruzar con seguridad.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida propia encaminada a garantizar la realización de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria destinadas a elevar el nivel de seguridad o prevenir sucesos en pasos a nivel, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel, incluido el paso a nivel P4571, solo se proyecte, instale y apruebe dispositivo de seguridad de paso a nivel luminoso complementado con barreras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-02-21",
+ "titulo_erail": "Level crossing accident, 21-02-20, open line between Mestec Králové and Chlumec nad Cidlinou stations (Czech Republic)",
+ "ubicacion_erail": "open line between Mestec Králové and Chlumec nad Cidlinou stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

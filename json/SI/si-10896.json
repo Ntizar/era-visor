@@ -1,0 +1,52 @@
+{
+ "id": "si-10896",
+ "pais": "SI",
+ "erail_id": "SI-10896",
+ "md_es": "md-es/SI/2023/si-10896 - final report, postaja zidani most, 7. 1. 2023_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-5/2023/11",
+ "titulo": "Caída de elementos puente y vuelco del transformador desde vagón especial de 32 ejes en estación Zidani Most",
+ "fecha_suceso": "2023-01-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Zidani Most",
+  "provincia": null,
+  "pk": "501.952",
+  "linea": null,
+  "texto": "Estación de Zidani Most, zona de la aguja nº 14 (desvío nº 14), PK 501.952, lado derecho junto al talud del río Sava"
+ },
+ "entidades": [
+  "SŽ - Tovorni promet, d.o.o.",
+  "SŽ - Infrastruktura, d.o.o.",
+  "Felbermayr Transport und Hebetechnik GmbH & Co KG"
+ ],
+ "resumen": "El 07.01.2023 a las 01:30 h, durante el paso del tren de mercancías internacional nº 47488 por la estación de Zidani Most, la estructura portante especial del vagón Uaai nº 83 81 997 2322-5 con un transformador eléctrico de 290 t se deslizó desde los bogies de apoyo en la zona del desvío nº 14. El transformador volcó sobre su costado derecho en dirección de marcha y quedó apoyado sobre la estructura de piedra del talud del río Sava. Se dañaron el desvío nº 14, la señal K-31, postes de catenaria y otros elementos de infraestructura.",
+ "causa_directa": "Pérdida de estabilidad del centro de gravedad debida al sobrepaso del máximo desplazamiento lateral permitido de la estructura portante en forma de pico con el transformador incorporado, lo que provocó que los elementos puente de conexión con rodillos en los lados exteriores comenzaran a inclinarse en la curva y las medias articulaciones saltaran fuera de su alojamiento en los bogies de apoyo.",
+ "causas_sistemicas": "Condiciones de transporte deficientes respecto a los desplazamientos verticales y horizontales máximos de la estructura portante de la carga durante la circulación del vagón especial en zonas de infraestructura exigentes a lo largo de toda la ruta de transporte, entre otras la zona del desvío nº 14 de la estación de Zidani Most.",
+ "recomendaciones": [
+  "A SŽ - Infrastruktura, d.o.o.: Determinar la ruta de circulación por las zonas de estaciones para futuros transportes del transformador con vagón especial de 32 ejes serie Uaai en la estación de Zidani Most.",
+  "A SŽ - Infrastruktura, d.o.o.: Antes de cada transporte del transformador, especificar mediante la orden de transporte los desplazamientos vertical y horizontal máximos permitidos de la estructura portante junto a objetos de infraestructura adyacentes a la vía.",
+  "A SŽ - Tovorni promet, d.o.o.: Elaborar un plan de zonas con riesgo aumentado para el transporte de cargas excepcionales de grandes masas con vagones especiales multieje para toda la ruta de transporte.",
+  "A SŽ - Tovorni promet, d.o.o.: Instruir a todo el personal participante en el transporte sobre los riesgos a lo largo de toda la ruta antes de la realización prevista del transporte.",
+  "A Felbermayr Transport und Hebetechnik GmbH & Co KG: Instruir a todo el personal participante sobre el plan de zonas con riesgo aumentado antes del transporte.",
+  "A Felbermayr Transport und Hebetechnik GmbH & Co KG: Prescribir mediante la orden de transporte los desplazamientos vertical y horizontal máximos permitidos de la carga junto a objetos de infraestructura.",
+  "A Felbermayr Transport und Hebetechnik GmbH & Co KG: Garantizar la grabación de las conversaciones del jefe del grupo operativo con los operadores mediante teléfonos GSM-R."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2023-01-07",
+ "titulo_erail": "Other, 7/1/2023, Zidani Most station, switch No. 14 (km 501.952)",
+ "ubicacion_erail": "Zidani Most station, switch No. 14 (km 501.952)",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0854297,
+ "lng": 15.1702445,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zidani Most",
+ "estacion": "Zidani Most"
+}

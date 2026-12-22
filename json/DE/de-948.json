@@ -1,0 +1,44 @@
+{
+ "id": "de-948",
+ "pais": "DE",
+ "erail_id": "DE-948",
+ "md_es": "md-es/DE/2010/Untersuchungsbericht Endfassung-10072010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Fallo de aire acondicionado en ICE 846/856 Berlín-Colonia con viajeros afectados por calor extremo",
+ "fecha_suceso": "2010-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bielefeld Hbf Pbf",
+  "provincia": null,
+  "pk": null,
+  "linea": "VzG 1700",
+  "texto": "Estación central de Bielefeld (Bielefeld Hbf), vía de apeo (Pbf), vía 4. Tren finalizado su viaje en esta estación tras fallos de aire acondicionado en el trayecto Hannover–Bielefeld."
+ },
+ "entidades": [
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 10 de julio de 2010, durante el trayecto del ICE 846/856 desde Berlín hasta Colonia, se produjeron averías en los sistemas de aire acondicionado de varios vagones debido a temperaturas exteriores de hasta 38 °C. En la estación de Hannover subieron viajeros procedentes de dos trenes cancelados, alcanzando una ocupación del 200 %. La combinación de altas temperaturas, avería del aire acondicionado y falta de suministro de aire fresco provocó una acumulación de calor extrema en el interior de los vagones. 27 viajeros sufrieron trastornos circulatorios y colapsos, y 9 fueron ingresados en hospitales. El tren finalizó su viaje de forma no prevista en Bielefeld Hbf.",
+ "causa_directa": "La sobrecarga de los sistemas de aire acondicionado por altas temperaturas exteriores, combinada con el apagado manual del suministro de aire fresco y la recirculación del aire para intentar reiniciar el sistema, y su posterior encendido innecesario, provocó la acumulación de calor en los vagones.",
+ "causas_sistemicas": "El tren se encontraba completamente saturado en Hannover debido a dos trenes adicionales cancelados previamente en la estación. La falta de restablecimiento de los interruptores automáticos disparados (LSS) tras el intento de reinicio manual agravó la situación. Las instrucciones operativas existentes no contemplaban adecuadamente la gestión de estas situaciones de sobrecalentamiento.",
+ "recomendaciones": [
+  "A la empresa ferroviaria (EVU): Cambio técnico del equipo de aire acondicionado de manera que, en caso de un reinicio necesario o de un defecto de la parte de calefacción o refrigeración, se mantenga el suministro de aire fresco y la recirculación del aire en el vagón."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-07-10",
+ "titulo_erail": "Other, 2010-07-10, Bahnhof Bielefeld; Strecke Hannover - Hamm; (Germany)",
+ "ubicacion_erail": "Bahnhof Bielefeld; Strecke Hannover - Hamm;",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.0293323,
+ "lng": 8.5327135,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bielefeld Hauptbahnhof",
+ "estacion": "Bielefeld Hauptbahnhof"
+}

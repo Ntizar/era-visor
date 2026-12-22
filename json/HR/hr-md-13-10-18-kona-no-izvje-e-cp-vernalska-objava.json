@@ -1,0 +1,46 @@
+{
+ "id": "hr-md-13-10-18-kona-no-izvje-e-cp-vernalska-objava",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2018/13.10.18 Konačno izvješće ŽCP Vernalska objava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-20-26",
+ "titulo": "Colisión entre tren y vehículo particular en el paso a nivel Vernalska, línea R101 Pula–Vodnjan (Croacia)",
+ "fecha_suceso": "2018-10-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pula",
+  "pk": "118+861",
+  "linea": "R101, tramo Pula – Vodnjan",
+  "texto": "Paso a nivel Vernalska (PAN/PCT Vernalska), protegido de forma pasiva, sentido Pula"
+ },
+ "entidades": [
+  "HŽ",
+  "Cesta d.o.o. de Pula"
+ ],
+ "resumen": "El 13 de octubre de 2018 un vehículo particular atravesó el paso a nivel Vernalska justo antes de la llegada del tren de pasajeros número 4708, produciéndose una colisión. El conductor del vehículo patinó debido al estado de la calzada, que estaba cubierta de material suelto fino en el tramo bajo jurisdicción del municipio de Vodnjan. La visibilidad se vio reducida por la posición del sol y la vegetación. El paso a nivel carecía de señalización horizontal de tráfico y de señales verticales reglamentarias.",
+ "causa_directa": "El paso de un vehículo de pasajeros por el paso a nivel Vernalska justo antes de la llegada del tren de pasajeros número 4708 al mismo.",
+ "causas_sistemicas": "Patillaje del vehículo en el PAN debida al mal estado de la calzada (material suelto fino); visibilidad reducida por la posición del sol; inexistencia de señalización horizontal de tráfico en la calzada; protección pasiva del PAN; falta de revisión regular del triángulo de visibilidad por parte de los municipios de Pula y Vodnjan; configuración del terreno (corte).",
+ "recomendaciones": [
+  "AIN/06 SR 1/2020: La Ciudad de Pula debería completar y renovar la señalización de tráfico en el PCT Vernalska de conformidad con lo prescrito.",
+  "AIN/06 SR 2/2020: La Ciudad de Pula debería realizar en el PCT Vernalska, fuera de la franja ferroviaria, una supervisión y mantenimiento ordinarios de la vegetación para mantener el triángulo de visibilidad.",
+  "AIN/06 SR 3/2020: La Ciudad de Pula debe iniciar las acciones necesarias en relación con la vía de acceso entre las viviendas alrededor del DV Maslačak y el PCT Šijana, con el fin de suprimir el PCT Vernalska.",
+  "AIN/06 SR 4/2020: El Municipio de Vodnjan debería completar y renovar la señalización de tráfico en el PPN Vernalska de conformidad con lo prescrito.",
+  "AIN/06 SR 5/2020: El Municipio de Vodnjan debería realizar en el PPN Vernalska, fuera de la zona de dominio de la vía, un control y mantenimiento regulares de la vegetación para mantener el triángulo de visibilidad.",
+  "AIN/06 SR 6/2020: El Municipio de Vodnjan debería adoptar medidas adicionales en el acceso a la calzada del PPN Vernalska en relación con el drenaje de aguas pluviales y materiales esparcidos.",
+  "AIN/06 SR 7/2020: El gestor de infraestructura debe volver a solicitar al Municipio de Pula la conformidad para la supresión del PPN Vernalska en el PK 118+861 en la línea R101."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-10-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

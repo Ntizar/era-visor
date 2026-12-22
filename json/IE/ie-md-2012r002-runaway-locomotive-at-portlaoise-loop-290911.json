@@ -1,0 +1,47 @@
+{
+ "id": "ie-md-2012r002-runaway-locomotive-at-portlaoise-loop-290911",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2011/2012R002_Runaway_locomotive_at_Portlaoise_Loop-290911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2012-002",
+ "titulo": "Locomotora descontrolada en la vía de apartadero de Portlaoise, Irlanda, 29 de septiembre de 2011",
+ "fecha_suceso": "2011-09-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Portlaoise",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desde el Depósito Ferroviario de Portlaoise hasta la antigua plataforma Bay Platform en la Estación de Portlaoise"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "Una locomotora Clase 071 quedó desatendida en una pendiente durante una maniobra en el Depósito Ferroviario de Portlaoise. El maquinista no había aplicado correctamente los frenos al cambiar de cabina, y una fuga de aire en el sistema de frenado provocó la liberación gradual de los frenos. La locomotora recorrió unos 306 metros, pasó una señal en peligro, atravesó un conjunto de agujas y golpeó el tope de final de vía en la antigua plataforma Bay Platform de la Estación de Portlaoise. No hubo heridos ni daños significativos.",
+ "causa_directa": "La liberación gradual de los frenos de la locomotora desatendida en una pendiente, causada por una fuga de aire en parte del sistema de frenado combinada con el incumplimiento por parte del maquinista de las instrucciones para desocupar y ocupar cabinas de las locomotoras.",
+ "causas_sistemicas": "No existía un sistema de control de calidad para la actualización de los procedimientos de prueba, lo que resultó en la omisión de la prueba de fugas de freno. El Manual de Maquinistas de IÉ para locomotoras clase 071 no había sido comunicado formalmente a los maquinistas en su introducción en 2005. No existía un sistema para garantizar que los maquinistas fueran evaluados rutinariamente en relación con el cambio de extremos de cabina.",
+ "recomendaciones": [
+  "IÉ debe revisar sus VMIs (Instrucciones de Mantenimiento de Vehículos) para locomotoras para garantizar que existen pruebas de frenado adecuadas a intervalos apropiados.",
+  "IÉ debe adoptar un sistema de control de calidad para la introducción de nuevos procedimientos de mantenimiento de locomotoras.",
+  "IÉ debe revisar su sistema para la introducción de nuevos manuales de maquinistas, para garantizar que los maquinistas estén plenamente formados y evaluados en todos los aspectos de dichos manuales.",
+  "IÉ debe revisar su sistema de gestión de competencias para los maquinistas para garantizar que todas las tareas de conducción sean evaluadas periódicamente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.0370118,
+ "lng": -7.3013145,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Portlaoise",
+ "estacion": "Portlaoise"
+}

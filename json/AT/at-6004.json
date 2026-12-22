@@ -1,0 +1,43 @@
+{
+ "id": "at-6004",
+ "pais": "AT",
+ "erail_id": "AT-6004",
+ "md_es": "md-es/AT/2019/AT-6004 - Final report - 795.398_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMK-2024-0.306.720",
+ "titulo": "Descarrilamiento del tren Z 54490 en Kirchberg in Tirol (Austria) el 18 de junio de 2019",
+ "fecha_suceso": "2019-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kirchberg in Tirol",
+  "provincia": "Tirol",
+  "pk": null,
+  "linea": "Kitzbühel – Kirchberg in Tirol",
+  "texto": null
+ },
+ "entidades": [
+  "ÖBB (Ferrocarriles Federales Austríacos)",
+  "SUB (Oficina Federal de Investigación de Accidentes)"
+ ],
+ "resumen": "El 18 de junio de 2019 se produjo el descarrilamiento del tren Z 54490 en las cercanías de la estación de Kirchberg in Tirol, en la línea Kitzbühel – Kirchberg in Tirol (Austria). El suceso ocurrió tras unos días de temperaturas extremadamente altas que provocaron desplazamientos de vía. Se activó el sistema de emergencia ferroviaria (REM) y acudieron bomberos y servicios de rescate. La investigación identificó causas relacionadas con la exposición de vías a altas temperaturas y factores humanos.",
+ "causa_directa": "Desplazamiento de la vía debido a temperatures extremadamente altas durante los días previos al suceso, combinado con factores relacionados con la operación del tren.",
+ "causas_sistemicas": "Factores relacionados con la gestión de riesgos por altas temperaturas en la superestructura de la vía, la insuficiente consideración de las condiciones meteorológicas extremas en los procedimientos operativos, y deficiencias en los mecanismos de retroalimentación y control (gestión de riesgos y SMS).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-18",
+ "titulo_erail": "Train derailment, 18-06-19, Bf Kirchberg in Tirol (Austria)",
+ "ubicacion_erail": "Bf Kirchberg in Tirol",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4489297,
+ "lng": 12.3091216,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kirchberg in Tirol",
+ "estacion": "Kirchberg in Tirol"
+}

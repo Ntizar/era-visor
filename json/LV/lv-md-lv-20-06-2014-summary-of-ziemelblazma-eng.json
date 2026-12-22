@@ -1,0 +1,43 @@
+{
+ "id": "lv-md-lv-20-06-2014-summary-of-ziemelblazma-eng",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2014/LV 20.06.2014 Summary_of_Ziemelblazma_eng.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de vagones del tren de mercancías n.º 2134 en la estación de Mangalu (Letonia), 20/06/2014",
+ "fecha_suceso": "2014-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mangalu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Infraestructura ferroviaria de uso privado adosada al haz Ziemelblazma de la estación de Mangalu, sobre el cambio n.º 6"
+ },
+ "entidades": [
+  "«Statoil Fuel & Retail Latvia» Ltd.",
+  "«Neste Latvija» Ltd.",
+  "«LDZ CARGO» Ltd.",
+  "«Latvian railway»"
+ ],
+ "resumen": "El 20 de junio de 2014, alrededor de las 22:35 h, el tren de mercancías n.º 2134 descarriló siete cisternas al pasar sobre el cambio n.º 6 en la infraestructura ferroviaria privada adosada al haz Ziemelblazma de la estación de Mangalu. Cuatro cisternas volcaron y de dos de ellas se derramó gasóleo, vertiendo un total de 54,575 toneladas de mercancías peligrosas al medio ambiente. El tráfico en las vías n.º 1, 2, 3 y los cambios n.º 6 y 10 estuvo interrumpido durante 63 días. La investigación determinó que el cerrojo estándar de la aguja derecha no se había instalado correctamente en el cambio n.º 6.",
+ "causa_directa": "El movimiento hacia el interior de la vía de la aguja derecha del cambio n.º 6 se produjo debido al levantamiento del cerrojo de la aguja derecha mientras el tren de mercancías transitaba por el cambio.",
+ "causas_sistemicas": "No se instaló el cerrojo estándar de la aguja derecha en el cambio n.º 6 y, en el momento de la comprobación del cambio, no se reconoció que la construcción del cerrojo no garantizaba una fijación segura de la aguja y presentaba diferencias respecto a los planos. En los requisitos del gestor de la infraestructura no se incluía la fijación adicional de los cerrojos de los cambios.",
+ "recomendaciones": [
+  "Recomendación 2015-1: El gestor de la infraestructura debe realizar cambios en sus propios requisitos e incluir una norma de fijación de los cerrojos de los cambios mediante candados u otro dispositivo que garantice la fijación de los cerrojos según los cambios utilizados para la ruta de los trenes entrantes.",
+  "Recomendación 2015-2: La empresa estatal «Latvian railways» debe actualizar la documentación de mantenimiento de las vías férreas, especificando la tecnología de comprobación y detección de defectos para el mecanismo de accionamiento de los cambios y los componentes de los cambios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-06-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

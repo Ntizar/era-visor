@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-hr-10082-kona-no-izvje-e-17-06-2021",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2021/HR-10082 - Konačno izvješće 17 06 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-22-27",
+ "titulo": "Accidente grave en el paso a nivel ferroviario-carretero «Stancija Grgur», Croacia, 17.06.2021",
+ "fecha_suceso": "2021-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Stancija Grgur",
+  "provincia": null,
+  "pk": null,
+  "linea": "R101",
+  "texto": "Paso a nivel ferroviario-carretero «Stancija Grgur» en la línea R101, sentido Buzet-Pula"
+ },
+ "entidades": [
+  "HŽI",
+  "HŽ Putnički prijevoz"
+ ],
+ "resumen": "Un vehículo de carretera particular no se detuvo ante el paso a nivel «Stancija Grgur» y fue impactado por el tren de viajeros número 1272, falleciendo el conductor del vehículo. La investigación identificó como factores influyentes la configuración del terreno y la vegetación en la zona del paso a nivel, que limitaban la visibilidad, así como la falta de detención del conductor del vehículo. También se constató el incumplimiento de los procesos de trabajo prescritos por parte del piloto de acompañamiento y del maquinista, aunque la velocidad ligeramente superior a la prescrita del tren no influyó en el resultado.",
+ "causa_directa": "Falta de detención del conductor de un vehículo de carretera particular ante el paso a nivel «Stancija Grgur», combinada con la configuración del terreno y la vegetación que limitaban la visibilidad del paso a nivel.",
+ "causas_sistemicas": "Incumplimiento de los procesos de trabajo prescritos del maquinista (velocidad de circulación ligeramente superior a la prescrita) y del piloto de acompañamiento (no advirtió al maquinista sobre la velocidad prescrita). El triángulo de visibilidad insuficiente para el sentido contrario no influyó en el resultado.",
+ "recomendaciones": [
+  "AIN/06-SR-11/2022: La empresa ferroviaria implicada debería garantizar en todo momento al piloto de acompañamiento una visión despejada de la velocidad actual del tren cuando los trenes circulen con presencia de piloto de acompañamiento.",
+  "AIN/06-SR-12/2022: La Agencia de Seguridad Ferroviaria debería prestar mayor atención, al emitir las Autorizaciones de uso de determinadas locomotoras o trenes, a las series de vehículos equipadas con un asiento para el piloto de acompañamiento, para que este tenga una visión despejada de la velocidad actual del tren, teniendo en cuenta la posición de asiento prevista durante la conducción en la cabina de mando."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-06-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-privremena-izjava-ozbiljna-nesre-a-buzin",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2024/privremena izjava-ozbiljna nesreća buzin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/24-01/04",
+ "titulo": "Atropellamiento mortal de un ciclista en el paso a nivel de Buzin, entre Zagreb Klara y Velika Gorica (Croacia)",
+ "fecha_suceso": "2024-09-30",
+ "tipo_informe": "interino",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Buzin",
+  "provincia": null,
+  "pk": "416+242",
+  "linea": "M502-1 (Sisak Caprag – Zagreb Glavni kolodvor)",
+  "texto": "Paso a nivel de Buzin, vía M502-1, pk 416+242, entre las estaciones de Zagreb Klara y Velika Gorica"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "HŽ Putnički prijevoz d.o.o."
+ ],
+ "resumen": "El 30 de septiembre de 2024, a las 08:41 h, el tren de pasajeros n.º 5104 que circulaba por la línea M502-1 entre Sisak Caprag y Zagreb Glavni kolodvor atropelló mortalmente a un ciclista en el paso a nivel de Buzin (pk 416+242). El ciclista, menor de edad, cruzó sin bajarse de la bicicleta ni comprobar si se acercaba algún tren la barrera de protección del cruce paralelo. Llevaba una capucha que le limitaba considerablemente el campo visual, por lo que no vio el tren que se aproximaba desde la parada de Buzin. La visibilidad del tren desde el paso a nivel no estaba limitada por factores ambientales.",
+ "causa_directa": "El ciclista cruzó la barrera de protección del cruce paralelo sin bajarse de la bicicleta ni comprobar si se acercaba un tren, con una capucha que le limitaba considerablemente el campo visual, impidiéndole ver el tren que se aproximaba.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Declaración preliminar publicada el 30 de septiembre de 2025. Informe final previsto para finales del cuarto trimestre de 2025. Investigación en curso por la AIN de Croacia.",
+ "fecha": "2024-09-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7432188,
+ "lng": 15.9986992,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Buzin",
+ "estacion": "Buzin"
+}

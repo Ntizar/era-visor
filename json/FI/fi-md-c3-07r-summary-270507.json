@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-c3-07r-summary-270507",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C3-07R-Summary-270507.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidente por paso de señal en alto en la plataforma ferroviaria de Tampere, Finlandia",
+ "fecha_suceso": "2007-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Tampere",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Tampere, extremo sur de la plataforma ferroviaria de pasajeros"
+ },
+ "entidades": [
+  "Junta de Investigación de Accidentes"
+ ],
+ "resumen": "El 27 de mayo de 2007 a las 18:00, una unidad de maniobras pasó sin autorización una señal de maniobras en posición de alto en el extremo sur de la estación de Tampere. Simultáneamente, un tren de pasajeros llegaba a la estación con una ruta establecida. El maquinista advirtió que la señal había cambiado a «alto» y logró detener el tren antes de alcanzar los vagones de la unidad de maniobras.",
+ "causa_directa": "El jefe de maniobras no advirtió que la señal de maniobras estaba en posición de alto. Las locomotoras estacionadas en la vía adyacente y sus luces de cola habían desenfocado la visión del jefe de maniobras al aproximarse a la aguja.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "La Junta subraya que la formación y las directrices deben hacer hincapié en la importancia de facilitar información adicional pertinente durante los trabajos de maniobra."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.498237,
+ "lng": 23.7738581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tampere",
+ "estacion": "Tampere"
+}

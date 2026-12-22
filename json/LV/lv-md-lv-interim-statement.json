@@ -1,0 +1,40 @@
+{
+ "id": "lv-md-lv-interim-statement",
+ "pais": "LV",
+ "erail_id": null,
+ "md_es": "md-es/LV/2024/lv_interim statement.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/1-24",
+ "titulo": "Descarrilamiento incontrolado de una composición de vagones desde el montículo de clasificación en Letonia",
+ "fecha_suceso": "2024-02-24",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "estación de clasificación",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Haz \"B\" de la estación de clasificación, vía de clasificación n.º 1, desvío n.º 302. Coordenadas GPS aprox. 56.917859, 24.188335"
+ },
+ "entidades": [
+  "SIA \"LDZ CARGO\""
+ ],
+ "resumen": "Una composición de 32 vagones liberada desde el montículo de clasificación alcanzó una velocidad de ~13,68 km/h, casi tres veces superior al límite de acoplamiento de 5 km/h. La composición chocó contra un grupo de 17 vagones estacionados en la vía de clasificación n.º 1, provocando el movimiento incontrolado conjunto de 49 vagones hacia el desvío n.º 302. Los intentos de frenado con zapatas adicionales fallaron porque se engancharon en el cruzamiento del desvío. Dos vagones descarrilaron y el grupo continuó rodando unos 180 metros hasta colisionar con el tren n.º 1064M de SIA \"LDZ CARGO\", descarrilando cinco vagones más y dañando infraestructura ferroviaria.",
+ "causa_directa": "La composición rodó desde la tercera posición de frenado a una velocidad significativamente superior a la permitida (~13,68 km/h frente a 5 km/h admisibles). La transición prematura al modo \"post-braking\" (frenado posterior) con solo un 28% de fuerza de frenado fue la causa directa de la velocidad excesiva.",
+ "causas_sistemicas": "Activación prematura del modo \"post-braking\" en el retardador de la posición de frenado n.º 3 con fuerza de frenado insuficiente (28%). Posible fallo en los algoritmos MSR32 del sistema de control del montículo. Las zapatas de freno adicionales se engancharon en el cruzamiento del desvío, impidiendo detener los vagones.",
+ "recomendaciones": [
+  "Realizar investigación adicional y análisis detallado de los algoritmos MSR32 para determinar las causas de la activación prematura del modo \"post-braking\" y la aplicación insuficiente de la fuerza de frenado.",
+  "Establecer restricciones de uso del montículo de la estación de clasificación hasta que se aclaren todas las circunstancias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-02-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

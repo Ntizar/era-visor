@@ -1,0 +1,40 @@
+{
+ "id": "es-4823",
+ "pais": "ES",
+ "erail_id": "ES-4823",
+ "md_es": "md-es/ES/2015/ES 10.05.2015 161129150510IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0030/2015",
+ "titulo": "Rebase de señal de salida y conato de colisión en la estación de Barcelona Sants (Barcelona)",
+ "fecha_suceso": "2015-05-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Barcelona Sants",
+  "provincia": "Barcelona",
+  "pk": "621+052",
+  "linea": "050 Madrid Puerta de Atocha a Límite Adif TP-Ferro",
+  "texto": "Señal de salida S BSN M3, vía 3, tramo Barcelona Sants–Bif. Can Tunis"
+ },
+ "entidades": [
+  "RENFE Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 10 de mayo de 2015 a las 22:23 h, el tren 39766 (material vacío) de RENFE Viajeros rebasó indebidamente la señal de salida S BSN M3 en indicación de parada en la estación de Barcelona Sants. El maquinista confundió la señal de salida de la vía 4 con la de la vía 3, al encontrarse ambas alineadas desde la cabina de conducción. Se activó el frenado automático por ERTMS y se produjo un conato de colisión con el tren 00537 que realizaba su entrada en la vía 1. No hubo heridos ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 39766 al confundir la señal de salida de la vía 3 con la de la vía 4, dando lugar al rebase indebido de la señal S BSN M3 en indicación de parada. Como factor coadyuvante, la posición de las señales de salida de las vías 3 y 4 al final del andén podía inducir a confusión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "30/15-1 – Destinatario: Agencia Estatal de Seguridad Ferroviaria (implementador: Adif). Analizar, como solución definitiva, la viabilidad de reubicar la(s) señal(es) de salida S BSN M3 (y B BSN M4) de la estación de Barcelona-Sants en otro lugar en el que se reduzca el riesgo de confusión por parte del personal de conducción."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-05-10",
+ "titulo_erail": "Spad, 10-05-15, Barcelona Sants station (Barcelona) (Spain)",
+ "ubicacion_erail": "Barcelona Sants station (Barcelona)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

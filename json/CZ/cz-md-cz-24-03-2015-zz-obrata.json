@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-cz-24-03-2015-zz-obrata",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2015/CZ 24.03.2015 ZZ_Obrataň.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-887/2015/DI",
+ "titulo": "Colisión del tren Os 18422 con el semirremolque de un camión en el paso a nivel P6382 entre Obrataň y Chýnov",
+ "fecha_suceso": "2015-03-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Obrataň",
+  "provincia": null,
+  "pk": "47,208",
+  "linea": "Obrataň – Chýnov",
+  "texto": "Paso a nivel P6382 entre las estaciones ferroviarias Obrataň y Chýnov, vía general, pk 47,208"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Správa železniční dopravní cesty, s. o."
+ ],
+ "resumen": "El 24 de marzo de 2015 a las 6:59 h, el tren regional de pasajeros Os 18422 colisionó con el semirremolque de un camión (NA) en el paso a nivel P6382 entre las estaciones Obrataň y Chýnov, provocando el descarrilamiento del tren. El conductor del camión no respetó la señalización luminosa de aviso del paso a nivel y superó la velocidad máxima permitida en el espacio anterior y en el propio paso a nivel. Se produjeron 12 heridos y daños totales por 7 878 862 Kč.",
+ "causa_directa": "Entrada de un vehículo en un paso a nivel en el momento en que se acercaba a él un tren e incumplimiento de la señalización luminosa de aviso por parte del conductor del camión.",
+ "causas_sistemicas": "Actuación del conductor del camión antes del paso a nivel: desatención a la señalización de tráfico, no actuó con especial precaución y no se aseguró de que podía cruzar el paso a nivel de forma segura; no dar prioridad al transporte ferroviario en el cruce a nivel de la vía pública con el ferrocarril. No se detectaron causas sistémicas.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s. o.: elevar el nivel de protección de los pasos a nivel mediante la instalación de señalización luminosa complementada con barreras completas en reconstrucciones y modernizaciones de líneas y pasos a nivel.",
+  "Al Drážní úřad: adoptar una medida propia encaminada a garantizar la realización de la recomendación de seguridad para el gestor de la infraestructura también en los demás gestores de infraestructuras ferroviarias de la República Checa.",
+  "Al Ministerio de Transportes de la República Checa: incorporar la recomendación de seguridad anteriormente mencionada para el gestor de la infraestructura en la Ley núm. 266/1994 Sb., de ferrocarriles, en su redacción vigente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-03-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4289295,
+ "lng": 14.9534616,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Obrataň",
+ "estacion": "Obrataň"
+}

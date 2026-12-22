@@ -1,0 +1,47 @@
+{
+ "id": "es-5925",
+ "pais": "ES",
+ "erail_id": "ES-5925",
+ "md_es": "md-es/ES/2019/ES-5925 - 210624-190208-if-sn_ciaf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "12/2019",
+ "titulo": "Colisión frontal entre trenes 15624 y 25056 en el antiguo apeadero de Castellgalí (Barcelona), 8 de febrero de 2019",
+ "fecha_suceso": "2019-02-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Castellgalí",
+  "provincia": "Barcelona",
+  "pk": null,
+  "linea": "Lleida-Pirineus-L'Hospitalet de Llobregat (línea 220)",
+  "texto": "Antiguo apeadero de Castellgalí, línea 220 Lleida-Pirineus-L'Hospitalet de Llobregat"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 8 de febrero de 2019 se produjo una colisión frontal entre el tren de Media Distancia 15624 (Renfe Viajeros, Lleida–Barcelona) y el tren 25056 en el antiguo apeadero de Castellgalí, en la línea 220 Lleida-Pirineus-L'Hospitalet de Llobregat. El tren 15624 fue desviado a la vía nº 1 de la estación de Manresa, que carecía de señal de salida, y continuó su marcha en dirección contraria a la normal sin la autorización reglamentaria ni la protección del sistema de bloqueo de vía. El maquinista no detuvo el tren ni contactó con el CTC pese a las señales de alarma, y la reguladora del CTC no identificó correctamente la ocupación anómala de la vía causada por el tren en sentido inverso.",
+ "causa_directa": "El tren 15624 fue encaminado a la vía nº 1 de la estación de Manresa (sin señal de salida hacia Barcelona) y circuló en dirección contraria a la normal sin autorización reglamentaria ni protección del sistema de bloqueo automático, colisionando frontalmente con el tren 25056.",
+ "causas_sistemicas": "Práctica habitual en Manresa de despachar trenes desde vías sin señal de salida sin verificar correctamente la ruta de salida; falta de formación y supervisión suficiente del personal regulador y del maquinista en procedimientos de circulación en dirección opuesta; ausencia de procedimientos formales para compartir información entre operadores de tráfico (CTC y regulador local); deficiencias en la interfaz del CTC para gestionar números de tren duplicados y ocupaciones falsas de circuito de vía; inconsistencies en la codificación de circuitos de vía entre las Normas Particulares de Estación y el CTC.",
+ "recomendaciones": [
+  "Reforzar la formación práctica de los reguladores de estaciones sobre el uso correcto de los paneles de mando local (destinatario: ADIF, impulsado por AESF).",
+  "Reforzar la formación práctica de los reguladores sobre el procedimiento normativo para expedir trenes desde vías sin señal de salida y en condiciones anormales, conforme a la Recomendación Técnica RT 2/2019 de AESF (destinatario: ADIF, impulsado por AESF).",
+  "Insistir en la importancia de cumplir los protocolos de intercambio de información (normas NAR 3/16 y 6/18 del SGS de Adif) al impartir programas de formación y reciclaje a reguladores y despachadores (destinatario: ADIF, impulsado por AESF).",
+  "Considerar la revisión de la norma NAR 6/18 para detallar los protocolos, relaciones y criterios de actuación sobre el intercambio de información entre operadores de tráfico (destinatario: ADIF, impulsado por AESF).",
+  "Reforzar los programas de formación del personal de conducción sobre los procedimientos normativos en situaciones excepcionales, como movimientos en dirección opuesta o expedición de trenes desde vías sin señal de salida, tanto teórica como prácticamente (destinatario: Renfe Viajeros y otros RU, impulsado por AESF).",
+  "Considerar la mejora de la estación de Manresa instalando una señal de salida en todas sus vías de paso, y comprobar si esta situación se da en otras instalaciones (destinatario: ADIF, impulsado por AESF).",
+  "Reforzar las actividades de vigilancia y auditoría en estaciones para detectar y corregir el incumplimiento de los procedimientos sobre expedición de trenes desde vías sin señal de salida, y reforzar la supervisión del personal de conducción respecto al cumplimiento de las normas sobre expedición desde vías sin señal de salida y movimientos en dirección opuesta (destinatario: ADIF y RU, impulsado por AESF).",
+  "Implementar procedimientos para operadores de tráfico ante incidencias como números de tren ausentes, ocupaciones falsas de vía y duplicación de números, y considerar la mejora de la interfaz del CTC con advertencias específicas para estas situaciones (destinatario: ADIF, impulsado por AESF)."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 19,
+ "notas": null,
+ "fecha": "2019-02-08",
+ "titulo_erail": "Trains collision, 08-02-19, Castellgalí (Spain)",
+ "ubicacion_erail": "Castellgalí",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

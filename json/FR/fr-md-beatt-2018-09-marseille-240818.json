@@ -1,0 +1,45 @@
+{
+ "id": "fr-md-beatt-2018-09-marseille-240818",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2018/BEATT_2018-09 - Marseille_240818.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2018-09",
+ "titulo": "Descarrilamiento de un TGV el 24 de agosto de 2018 en la estación de Marseille Saint-Charles por rotura de riel en desvío",
+ "fecha_suceso": "2018-08-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Marseille Saint-Charles",
+  "provincia": "Bouches-du-Rhône (13)",
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío simple 312a del haz de entrada de estación, curva exterior de la vía desviada"
+ },
+ "entidades": [
+  "SNCF Mobilités",
+  "SNCF Réseau"
+ ],
+ "resumen": "El TGV 6145 procedente de París llega a la estación de Marseille Saint-Charles. Mientras circula a 28 km/h, las siete últimas remolcadoras y la última motriz descarrilan tras la rotura de un riel del desvío 312a. El tren recorre 155 metros antes de detenerse, causando daños importantes en la infraestructura. Ningún viajero resulta herido y la evacuación se realiza sin dificultad. Cuatro vías de la estación permanecen inutilizables durante varios días.",
+ "causa_directa": "Rotura del riel situado en el hilo exterior de la vía desviada de la aguja 312a durante el paso del TGV 6145. La rotura se debió a la combinación de una elevada solicitación por curva de radio bajo, movilidad lateral del riel por juego en las zapatas y fluencia del metal, y una fisuración por fatiga desarrollada a partir de una lesión de una operación de calzo antigua.",
+ "causas_sistemicas": "Los indicios de desgaste y degradación (zapatas, contrarriel enfrentado, lesiones del riel, apriete de tirafondos) no habían sido identificados como críticos durante las operaciones de vigilancia y mantenimiento. Las prescripciones del gestor de infraestructura no enunciaban explícitamente estos indicios como riesgo. El modelo de aguja «tangente 0,13 corto» es sensible a la agresividad de los TGV con bogies de gran distancia entre ejes.",
+ "recomendaciones": [
+  "R1 (destinatario: SNCF Réseau): Estudiar, para los desvíos simples de radio bajo recorridos por circulaciones con bogies de gran distancia entre ejes (TGV, NAT…), un refuerzo del sistema de fijación del riel exterior de la vía desviada, y, en su defecto o a la espera de su puesta en obra, reforzar las operaciones de mantenimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.3034366,
+ "lng": 5.3825274,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Marseille Saint-Charles",
+ "estacion": "Marseille Saint-Charles"
+}

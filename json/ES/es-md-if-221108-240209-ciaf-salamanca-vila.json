@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-221108-240209-ciaf-salamanca-vila",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-221108-240209-CIAF_Salamanca – Ávila.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0063/2008",
+ "titulo": "Arrollamiento de motorista en motocicleta por tren de media distancia 18918 entre Salamanca y Babilafuente",
+ "fecha_suceso": "2008-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Salamanca",
+  "pk": "104,857",
+  "linea": "122 Salamanca – Ávila",
+  "texto": "PK 104,857, trayecto Peñaranda de Bracamonte – Salamanca, entre las estaciones de Babilafuente y Salamanca, vía única"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 22 de noviembre de 2008 a las 15:00 h, el tren de viajeros de media distancia 18918 de Renfe Operadora arrolló a un motorista que circulaba en motocicleta por la caja de la vía en el PK 104,857 de la línea 122 Salamanca–Ávila, entre Salamanca y Babilafuente. El maquinista hizo uso repetido del silbato y accionó el freno de emergencia, pero no pudo evitar el arrollamiento. La víctima, un hombre de 26 años, fue trasladada al hospital donde falleció. El tren circulaba a 118 km/h, por debajo del límite de 130 km/h vigente en el tramo.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima (que circulaba en motocicleta por la caja de la vía) por el lugar por donde pasaba el tren, sin estar autorizado para ello.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

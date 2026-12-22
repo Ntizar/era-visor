@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-180406-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-180406-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0017/2006",
+ "titulo": "Arrollamiento de peatón en la línea 300 Madrid Atocha-Valencia Nord, entre San Cristóbal de Los Ángeles y San Cristóbal Industrial",
+ "fecha_suceso": "2006-04-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Cristóbal Industrial",
+  "provincia": "Madrid",
+  "pk": "9,600",
+  "linea": "Línea 300 Madrid Atocha-Valencia Nord",
+  "texto": "Plena vía a 130 m de la señal E2 de entrada a la estación de San Cristóbal Industrial, tramo de cuádruple vía protegido por vallado perimetral, con paso peatonal elevado próximo"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 18 de abril de 2006, el tren de Grandes Líneas nº 270 de Renfe (locomotora 269.602, Madrid-Almería) arrolló mortalmente a un varón de 49 años que transitaba por las vías en el pk 9,600 de la línea 300 Madrid-Valencia Nord, a 130 metros de la señal de entrada E2 de la estación de San Cristóbal Industrial. El maquinista detectó a la persona caminando por vía contigua e hizo uso del freno de urgencia, siendo imposible evitar el arrollamiento. El tren circulaba a 105 km/h, por debajo de los 110 km/h permitidos, y el control de alcoholemia del maquinista fue negativo.",
+ "causa_directa": "Tránsito indebido de la víctima sobre las vías ferroviarias en una zona donde el cruce está prohibido, siendo alcanzada por el tren nº 270.",
+ "causas_sistemicas": "Existencia de roturas en el vallado perimetral que impide el acceso a las vías, pese a encontrarse en buenas condiciones generales de mantenimiento.",
+ "recomendaciones": [
+  "Al Administrador de la infraestructura (Adif): mantener el cerramiento perimetral existente en las debidas condiciones, dada la elevada intensidad de tráfico ferroviario de la línea."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-04-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

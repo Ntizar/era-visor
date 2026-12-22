@@ -1,0 +1,43 @@
+{
+ "id": "it-2066",
+ "pais": "IT",
+ "erail_id": "IT-2066",
+ "md_es": "md-es/IT/2013/Relazione_d'inchiesta_sull'incidente_di_Chiuro_del_18_02_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "D.M. PROT. DGIT/DIV2/68/2013/7.1-9",
+ "titulo": "Colisión frontal entre tren regional TreNord y camión articulado que invadió la vía en Chiuro (Sondrio–Tirano)",
+ "fecha_suceso": "2013-02-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Chiuro",
+  "provincia": null,
+  "pk": "10+200",
+  "linea": "Lecco – Tirano, tramo Sondrio – Tirano",
+  "texto": "PK 10+200, a unos 500 m de la Estación Ferroviaria de Chiuro (PK 9+709), entre las estaciones de Chiuro y San Giacomo di Teglio, línea de vía única electrificada"
+ },
+ "entidades": [
+  "TreNord",
+  "RFI"
+ ],
+ "resumen": "El 18 de febrero de 2013, el Tren Regional de pasajeros 5194 de TreNord, procedente de Sondrio con destino a Tirano, colisionó frontalmente a las 06:54 con un camión articulado que había invadido la vía férrea tras sufrir un accidente de tráfico en la carretera paralela S.S. 38 dello Stelvio. El camión, al tratar de evitar una colisión en cadena entre varios vehículos, atravesó la barrera de protección y quedó atrapado en la vía. El maquinista aplicó el freno de emergencia al percatarse del obstáculo, pero la colisión fue inevitable. El tren circulaba a 72 km/h, sin exceder el límite de 75 km/h.",
+ "causa_directa": "La maniobra del camión articulado, que tras desprender las protecciones invadió la vía férrea quedando atrapado en ella, hasta la llegada del Tren Regional que no pudo evitar el choque incluso utilizando el sistema de frenado de emergencia.",
+ "causas_sistemicas": "No se identificaron causas indirectas atribuibles a competencias o mantenimiento del personal, ni causas raíz atribuibles al marco normativo o al sistema de gestión de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-02-18",
+ "titulo_erail": "Trains collision with an obstacle, 18/02/2013, Chiuro (Italy)",
+ "ubicacion_erail": "Chiuro",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1646262,
+ "lng": 9.99249,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chiuro",
+ "estacion": "Chiuro"
+}

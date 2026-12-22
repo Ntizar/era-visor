@@ -1,0 +1,43 @@
+{
+ "id": "de-md-untersuchungsbericht-15-05-2014",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht 15 05 2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-05/007-3323",
+ "titulo": "Colisión entre tren Regionalbahn y turismo en paso a nivel no protegido pk 10,590 línea Bad Münstereifel – Euskirchen",
+ "fecha_suceso": "2014-05-15",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "10,590",
+  "linea": "Bad Münstereifel – Euskirchen (VzG 2634)",
+  "texto": "Paso a nivel no protegido técnicamente (Ü+P) pk 10,590, calle Kalkarer Weg, sentido Bad Münstereifel"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 15 de mayo de 2014 a las 17:04 h, el tren Regionalbahn RB 11671 de DB Regio AG circulaba por la línea Bad Münstereifel – Euskirchen cuando colisionó con un turismo en un paso a nivel no protegido técnicamente en el pk 10,590. La conductora del turismo no detuvo el vehículo ni percibió la aproximación del tren, cruzando el paso a nivel sin detenerse antes de la cruz de San Andrés. El maquinista inició una frenada de emergencia a unos 95 m del paso a nivel pero la colisión fue inevitable. La conductora resultó gravemente herida y el maquinista sufrió un shock.",
+ "causa_directa": "Incumplimiento de la Ordenanza sobre el tráfico en carretera (StVO) §§ 19 «Pasos a nivel» y § 41 «Señales reglamentarias» por parte de la conductora del turismo accidentado, quien no se detuvo ni percibió el tren que se aproximaba.",
+ "causas_sistemicas": "Causa secundaria: valoración ya no oportuna del paso a nivel y su entorno directo, con aparición de nuevas carreteras, edificios residenciales y comerciales que han aumentado el flujo de tráfico desde la calificación original como «camino de campo». Vegetación densa en los cuatro campos de visibilidad que limita la visibilidad del tren. Falta de recuentos de tráfico tras los sucesos previos de 2001 y 2010.",
+ "recomendaciones": [
+  "Solicitud al municipio de Bad Münstereifel para la instalación de una protección técnica en el paso a nivel.",
+  "Restringir el paso en el Kalkarer Weg señalizando con signo de tráfico 266 StVO la limitación a vehículos de hasta 12 m de longitud.",
+  "Renovar la señalización indicativa antes del paso a nivel en dirección desde la B 51 (signos 151 y 274 StVO), girando ligeramente su ubicación para mejorar la visibilidad desde la dirección de circulación B 51 Bad Münstereifel.",
+  "Podar la vegetación en ambos sentidos antes del paso a nivel para garantizar la relación visual hasta la señal acústica de silbato, incluyendo el arbolado de la B 51."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-05-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hr-md-05-05-19-kona-no-izvje-e-krljevo-objava",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2019/05-05-19 Konačno izvješće Škrljevo objava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/19-03/83",
+ "titulo": "Caída de dos contenedores del tren 62006 al pasar por la estación de Škrljevo, Croacia, el 5 de mayo de 2019",
+ "fecha_suceso": "2019-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Škrljevo",
+  "provincia": "Primorje-Gorski Kotar",
+  "pk": "640+632",
+  "linea": "Zagreb-Rijeka M202",
+  "texto": "pk 640+632, primera vía de estacionamiento, sentido Rijeka"
+ },
+ "entidades": [
+  "HŽ (Hrvatske željeznice)",
+  "Agencija za istraživanje nesigura u zračnom, pomorskom i željezničkom prometu (AIN)"
+ ],
+ "resumen": "El 5 de mayo de 2019, durante el paso del tren de mercancías 62006 por la estación de Škrljevo a las 15:38 horas, cayeron dos contenedores vacíos de 40' desde los vagones plataforma de la serie Rgs (penúltimo y último). Los contenedores se apoyaron contra el poste número 23 de la red de contacto en la primera vía de estacionamiento. El incidente fue detectado a las 15:55 por el maquinista del tren 89957. En el momento del paso del tren, las ráfagas de viento registradas por el anemómetro alcanzaban unos 95 km/h, superando el valor crítico de 90 km/h.",
+ "causa_directa": "Caída de los contenedores desde los vagones de la serie Rgs debido a ráfagas de viento más intensas que el valor crítico de 90 km/h.",
+ "causas_sistemicas": "Situación geográfica de la estación de Škrljevo expuesta a vientos tramontana y bura; ubicación inadecuada del anemómetro; cambios en la vegetación y forma del terreno por encima de las vías debidos a la cantera de Škrljevo sin instalación de un dispositivo adicional de medición del viento; falta de respuesta oportuna del controlador de tráfico ante los valores de viento registrados; valores de masa de contenedores vacíos de 40' en la Instrucción HŽI-451 inferiores a los valores estándar reales.",
+ "recomendaciones": [
+  "AIN/06 SR 10/2020: El gestor de la infraestructura debería instalar un dispositivo adicional para medir la velocidad del viento, de acuerdo con los cambios ocurridos en el entorno procedentes del norte por encima de la estación de Škrljevo.",
+  "AIN/06 SR 11/2020: El gestor de la infraestructura debería completar la Instrucción HŽI-451, tras llevar a cabo un análisis adicional de las condiciones para el transporte de contenedores vacíos de tipo High Cube, en relación con los valores de masa bruta de los contenedores."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-05-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3245462,
+ "lng": 14.5390069,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Škrljevo",
+ "estacion": "Škrljevo"
+}

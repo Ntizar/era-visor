@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-fi-06-02-2015-r2015-01-kokem-ki-6-2-2015-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2015/FI 06.02.2015 R2015-01 KokemÃ¤ki 6.2.2015 - Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-01",
+ "titulo": "Colisión entre tren de pasajeros y tractor con remolque articulado en paso a nivel de Kokemäki, Finlandia",
+ "fecha_suceso": "2015-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kokemäki",
+  "provincia": null,
+  "pk": "285+145",
+  "linea": "Kokemäki–Pori (tramo de línea n.º 344)",
+  "texto": "Paso a nivel de Isotalo (Isotalon tasoristeys) en carretera privada, sin señales de aviso, en punto donde dos vías divergen"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Agencia de Transporte (Liikennevirasto)"
+ ],
+ "resumen": "El 6 de febrero de 2015 un tren de pasajeros (composición 461, locomotora Sr1 y 3 coches) colisionó con un tractor con remolque articulado (Volvo A25D) en el paso a nivel sin señales de aviso de Isotalo en Kokemäki, sobre la línea Kokemäki–Pori. El conductor del tractor transportaba material para mover una excavadora por la vía cuando el tren, que se aproximaba por la izquierda, chocó contra la caja del remolque. El tractor de 21 toneladas se partió en dos y el morro del locomotor sufrió graves daños; los costes de reparación ascendieron a unos 700 000 €. El maquinista y el conductor del remolque resultaron gravemente heridos. El tráfico ferroviario se interrumpió durante 7 horas.",
+ "causa_directa": "El conductor del tractor con remolque articulado no detectó el tren de pasajeros que se aproximaba por la izquierda. El maquinista, tras detectar el tractor, supuso que este se detendría y no prestó más atención al vehículo.",
+ "causas_sistemicas": "Deslumbramiento del sol bajo desde la dirección del tren; ubicación de los pasos a nivel en una carretera privada en el punto de divergencia de dos vías; coloración del morro del tren que apenas lo hacía distinguible; tráfico relativamente escaso en el tramo (18 trenes/día); cruce de la vía mientras se preparaba la tarea laboral; percepción del paso a nivel retrasada por la atención desplazada al siguiente paso a nivel.",
+ "recomendaciones": [
+  "[2015-S23] La Agencia Finlandesa de Transporte debe redactar directrices fácilmente disponibles para el uso intensivo en tiempo, no relacionado con el trabajo en vía, de pasos a nivel u otros trabajos similares que conlleven riesgo de colisión.",
+  "[2015-S24] La Ley de Tráfico por Carretera debe estipular que quienes operan tractores y máquinas de trabajo deben llevar puesto el cinturón de seguridad cuando circulen en tráfico general.",
+  "[2015-S25] Deben introducirse directrices escritas sobre cómo reaccionar ante una colisión inminente en la formación de los conductores de tren, específicas para cada tipo de unidad de tren y locomotora.",
+  "[S318] Debería mejorarse la visibilidad de los frentes de las locomotoras y de las unidades de tren.",
+  "[S309] Debería elaborarse una nueva estrategia para mejorar la seguridad de los pasos a nivel y, sobre la base de esta, un plan concreto con acuerdos de financiación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-02-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.2541995,
+ "lng": 22.3033505,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kokemäki",
+ "estacion": "Kokemäki"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "at-5497",
+ "pais": "AT",
+ "erail_id": "AT-5497",
+ "md_es": "md-es/AT/2017/AT 17.03.2017 795.385_EUB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.385-IV/SUB/SCH/2017",
+ "titulo": "Insuficiente protección en el PK 253,832 entre Thalheim-Pöls y Unzmarkt el 17 de marzo de 2017",
+ "fecha_suceso": "2017-03-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Thalheim-Pöls",
+  "provincia": null,
+  "pk": "253,832",
+  "linea": null,
+  "texto": "PK 253,832 entre la estación de Thalheim-Pöls y la estación de Unzmarkt"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "El 17 de marzo de 2017 se produjo un suceso en el cruce ferroviario (EK) del PK 253,832 entre las estaciones de Thalheim-Pöls y Unzmarkt, debido a una protección insuficiente del paso a nivel. La protección del cruce ferroviario no se activó de forma oportuna ni completa para el tren Z 532, lo que generó un conflicto con otro tren (46773). El operador del paso a nivel activó la protección demasiado tarde.",
+ "causa_directa": "Protección no oportuna y completa del cruce ferroviario PK 253,832 para el paso del tren Z 532; el operador activó la protección demasiado tarde.",
+ "causas_sistemicas": "Comportamiento humano erróneo como factor causal. Deficiencias en la formación periódica de los trabajadores sobre comunicación correcta con el órgano de control operativo, registro correcto de preaviso y operación de conmutadores locales. Falta de actualización de la formación tras el suceso. Posibles deficiencias en el sistema de gestión de la seguridad del operador de infraestructura.",
+ "recomendaciones": [
+  "Examinar con qué periodicidad son instruidas las personas trabajadoras de ÖBB-Infrastruktur AG sobre la comunicación correcta con el órgano de control operativo, el registro correcto de un registro de notificación previa y la operación de conmutadores locales en instalaciones de protección de cruce ferroviario.",
+  "Examinar el procedimiento seguido por la dirección de operaciones tras el accidente y el procedimiento establecido prescrito en casos similares, así como las disposiciones al respecto del sistema de gestión de la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-17",
+ "titulo_erail": "Other event, 17-03-17, Thalheim Pöls (Austria)",
+ "ubicacion_erail": "Thalheim Pöls",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1966494,
+ "lng": 14.5892831,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Thalheim-Pöls",
+ "estacion": "Thalheim-Pöls"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-354",
+ "pais": "CZ",
+ "erail_id": "CZ-354",
+ "md_es": "md-es/CZ/2007/Investigation_report-21092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2-1529/2007/DI",
+ "titulo": "Colisión de un tren de mercancías Rn 52241 con un automóvil en un paso a nivel entre Moravské Budějovice y Jaroměřice nad Rokytnou",
+ "fecha_suceso": "2007-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Moravské Budějovice",
+  "provincia": null,
+  "pk": "140,285",
+  "linea": "Jaroměřice nad Rokytnou – Moravské Budějovice",
+  "texto": "Paso a nivel pasivo protegido con cruces de San Andrés y señal P6, pk 140,285, entre las estaciones de Jaroměřice nad Rokytnou y Moravské Budějovice"
+ },
+ "entidades": [
+  "České dráhy, a.s.",
+  "RCP Brno",
+  "RIBŽD Brno"
+ ],
+ "resumen": "El 21 de septiembre de 2007 a las 11:10, el tren de mercancías Rn 52241 colisionó con un automóvil particular Škoda Octavia en un paso a nivel pasivo en el pk 140,285 entre las estaciones de Jaroměřice nad Rokytnou y Moravské Budějovice. El conductor del automóvil entró en el paso a nivel cuando el tren se aproximaba, a pesar de que el maquinista accionó el freno de emergencia. El tren empujó el automóvil 270 m sobre la vía. Fallecieron en el acto el conductor y el acompañante del automóvil.",
+ "causa_directa": "Violación por parte del conductor del automóvil del artículo 28, apartado 1, de la ley n.º 361/2000 Coll., al entrar en el paso a nivel en un momento en que se aproximaba el tren Rn 52241 sin asegurarse de que podía cruzarlo de forma segura.",
+ "causas_sistemicas": "No se identificaron causas fundamentales ni sistémicas como causa directa del incidente. Sin embargo, la Inspección Ferroviaria detectó deficiencias complementarias: contradicción entre el reglamento interno ČD S 4/3 y la norma ČSN 73 6380 (que permite reducir a la mitad las condiciones de visibilidad exigidas), condiciones de visibilidad insuficientes en el paso a nivel (147 m frente a los 430 m exigidos), colocación incorrecta del poste de advertencia «Tocar la bocina», y ausencia de documentación de proyecto verificada del paso a nivel.",
+ "recomendaciones": [
+  "Dirigida al administrador de infraestructura České dráhy, a.s.: Alinear de inmediato el reglamento interno ČD S 4/3 con la norma ČSN 73 6380 – Pasos a nivel y cruces.",
+  "Dirigida al administrador de infraestructura České dráhy, a.s.: Verificar las condiciones de visibilidad reales en todos los pasos a nivel donde se ha aplicado la reducción a la mitad de visibilidad según ČD S 4/3 y ponerlos en conformidad con la norma ČSN 73 6380."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-09-21",
+ "titulo_erail": "Level crossing accident, 21/09/2007, Level crossing between Jaromerice nad Rokytnou and Moravske Budejovice stations, km 140.285, level crossing without signalling (traffic sign only) (Czech Republic)",
+ "ubicacion_erail": "Level crossing between Jaromerice nad Rokytnou and Moravske Budejovice stations, km 140.285, level crossing without signalling (traffic sign only)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0576476,
+ "lng": 15.8094945,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Moravské Budějovice",
+ "estacion": "Moravské Budějovice"
+}

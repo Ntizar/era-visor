@@ -1,0 +1,39 @@
+{
+ "id": "de-md-142-wanne-eickel-gbf-13-08-19",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2019/142_Wanne-Eickel_Gbf_13-08-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-08/005-3323",
+ "titulo": "Colisión entre tren de cercanías DPN-G 89399 y último vagón del tren de mercancías GS 60762 en Wanne-Eickel Gbf",
+ "fecha_suceso": "2019-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wanne-Eickel Gbf",
+  "provincia": null,
+  "pk": "24,1",
+  "linea": null,
+  "texto": "Vía 302, desvío (aguja) 641, al salir de Wanne-Eickel Hbf en dirección a Bochum Hbf"
+ },
+ "entidades": [
+  "Abellio Rail NRW GmbH",
+  "DB Cargo AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 13.08.2019 hacia las 17:10 h, el tren de cercanías DPN-G 89399 de Abellio Rail NRW GmbH colisionó al circular por el desvío 641 con el último vagón del tren de mercancías GS 60762 de DB Cargo AG en la estación Wanne-Eickel Gbf. El tren de mercancías GS 60762, con una longitud real de 516 m, se había detenido en la vía 4 este (longitud útil de 510 m), dejando prácticamente todo el último vagón sobre la aguja 641. La jefa de circulación liberó la ruta del GS 60762 mediante la tecla auxiliar FHT sin comprobar visualmente que la vía estaba libre, y estableció la ruta de salida del DPN-G 89399, provocando la colisión. No hubo fallecidos ni heridos graves; un auxiliar resultó herido leve y los daños materiales ascendieron a unos 310.900 euros.",
+ "causa_directa": "La jefa de circulación (Fdl-in) autorizó la circulación del tren DPN-G 89399 sin comprobar previamente si la vía y los elementos de vía estaban libres de vehículos, y conmutó la aguja 641 mientras esta aún estaba ocupada por el último vagón del tren GS 60762.",
+ "causas_sistemicas": "El tren GS 60762 fue planificado en horario con una longitud solicitada de 570 m, superior a la longitud útil de 510 m de la vía 4 este, lo que provocaba que ocupara sistemáticamente elementos de vía y obligara a disolver rutas de forma auxiliar (mediante FHT). El uso recurrente de la tecla auxiliar FHT en lugar de la tecla normal MT, posiblemente debido a averías no comunicadas, reduce el nivel de seguridad. Los dos documentos disponibles en el puesto de mando respecto a las longitudes útiles de las vías no asistían suficientemente a la Fdl-in para decidir si la vía era adecuada.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

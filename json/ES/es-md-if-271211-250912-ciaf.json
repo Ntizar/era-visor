@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-271211-250912-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-271211-250912-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0063/2011",
+ "titulo": "Descarrilamiento de tren de viajeros 533 en el cambiador de ancho de Zaragoza Delicias (Zaragoza)",
+ "fecha_suceso": "2011-12-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zaragoza Delicias",
+  "provincia": "Zaragoza",
+  "pk": null,
+  "linea": "060 Bifurcación Cambiador de Zaragoza Delicias a Intercambiador de Zaragoza Delicias",
+  "texto": "Cambiador de ancho de Zaragoza Delicias, tramo CIM-Aguja km 337,1 a Cambiador Zaragoza Delicias"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 27 de diciembre de 2011 a las 11:38 h, el tren de viajeros de larga distancia 533 de Renfe Operadora, con origen en Irún y destino Barcelona Sants, descarriló al pasar por el cambiador de ancho de Zaragoza Delicias. El maquinista detuvo el tren al observar en la pantalla de la cabina que no se había abierto el cerrojo de una rueda. Se comprobó que la rueda derecha del segundo eje del primer bogie del segundo coche había descarrilado porque el mecanismo de bloqueo/desbloqueo del cambio de ancho estaba suelto, con los tornillos desenroscados. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "El descarrilamiento se produjo por fallo en el sistema de cambio de ancho de la rueda derecha del segundo eje del primer bogie del segundo coche, debido a que el mecanismo del sistema de bloqueo/desbloqueo se encontraba suelto, porque los tornillos que sujetan el citado mecanismo se habían desenroscado, desapareciendo uno de ellos y estando el otro fuera de su alojamiento.",
+ "causas_sistemicas": "Los tornillos de sujeción del mecanismo de bloqueo/desbloqueo podían aflojarse y desenroscarse, deformando las chapas tope de seguridad existentes. Previamente, en enero de 2011, ya se había producido un suceso similar en el mismo cambiador, tras lo cual se dispuso una chapa tope de seguridad, pero esta medida resultó insuficiente para evitar el afloje de los tornillos.",
+ "recomendaciones": [
+  "63/11-1: Establecer una especial vigilancia del mecanismo del bloqueo/desbloqueo del cambio de ancho de los ejes BRAVA hasta que se efectúe la modificación prevista de su sujeción (soldadura). Destinatario: Renfe Operadora."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-12-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

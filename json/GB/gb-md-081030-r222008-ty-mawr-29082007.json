@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-081030-r222008-ty-mawr-29082007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/081030_R222008_Ty_Mawr_29082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "22/2008",
+ "titulo": "Exceso de velocidad de un tren al atravesar una restricción de velocidad de emergencia en el paso a nivel de Ty Mawr Farm",
+ "fecha_suceso": "2007-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Shrewsbury–Machynlleth",
+  "texto": "Paso a nivel de uso propio de Ty Mawr Farm (UWC), vía única entre Newtown y Caersws, cerca de los hitos kilométricos 50½ y 51"
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales",
+  "Rail Safety & Standards Board"
+ ],
+ "resumen": "El 29 de agosto de 2007 se impuso una restricción de velocidad de emergencia (ESR) de 20 mph entre Newtown y Caersws en la línea de Shrewsbury a Machynlleth debido a dos defectos en un tramo de raíl. El señalizador de Machynlleth comunicó la ESR al maquinista del tren 1G71 cuando este se encontraba a unas diez millas de distancia, en Talerddig. El tren se aproximó al punto de la restricción a 75 mph y el maquinista redujo la velocidad solo hasta 58 mph al atravesarla, muy por encima del límite de 20 mph. No hubo heridos ni daños.",
+ "causa_directa": "El maquinista olvidó reducir la velocidad del tren 1G71 para la ESR de 20 mph en Ty Mawr.",
+ "causas_sistemicas": "Falta de un medio eficaz en la cabina para recordar al maquinista la ESR; falta de equipo de aviso en la aproximación al emplazamiento de la ESR; carácter informal del método para registrar detalles de la ESR; características de la traza entre Talerddig y Caersws con número elevado de pasos a nivel y cambios frecuentes de restricciones permanentes de velocidad; indisponibilidad de equipo de aviso de ESR en las inmediaciones del suceso; ausencia de recordatorios verbales adicionales al maquinista tras abandonar Talerddig.",
+ "recomendaciones": [
+  "RSSB: desarrollar e implementar un método formal para dictar y registrar la comunicación entre señaleros y conductores sobre peligros que requieran reducción de velocidad sin advertencia física previa.",
+  "Network Rail: volver a instruir sobre los requisitos de interpretación de ESR de 20 mph en el Estándar NR/SP/TRK/001 y auditar las ESR cuya duración excedió dos horas sin instalación de equipo de emergencia.",
+  "Network Rail: revisar el conjunto de restricciones de velocidad y tiempos de trenes entre Talerddig y Caersws para mejorar la conducibilidad de la ruta y reducir el potencial de distracción.",
+  "Network Rail: revisar la disponibilidad de equipos de aviso para ESR en zonas remotas de la red, incluyendo su ubicación en vehículos de personal de mantenimiento.",
+  "Network Rail: identificar otras partes de la red donde la longitud de los tramos de señalización genere un período significativo entre el aviso de una ESR y su encuentro, e incluir recordatorios adicionales en los Apéndices Seccionales correspondientes.",
+  "Network Rail: modificar el procedimiento NR/PRC/MTC/MG0110 para enumerar claramente la información que el señalero debe recibir al imponer una ESR e identificar quién es responsable de cada elemento.",
+  "Association of Train Operating Companies: desarrollar orientación sobre pruebas de drogas y alcohol 'por causa' para lograr mayor consistencia entre empresas operadoras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

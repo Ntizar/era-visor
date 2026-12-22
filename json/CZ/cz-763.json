@@ -1,0 +1,47 @@
+{
+ "id": "cz-763",
+ "pais": "CZ",
+ "erail_id": "CZ-763",
+ "md_es": "md-es/CZ/2009/Final_Report_Lipova_01092009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2742/2009/DI",
+ "titulo": "Colisión de una maniobra (PMD) con el tren regional Os 3613 detenido en el pk 24,886 entre Horní Lipová y Ostružná",
+ "fecha_suceso": "2009-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Horní Lipová",
+  "provincia": null,
+  "pk": "24,886",
+  "linea": "Mikulovice st. hr. – Hanušovice",
+  "texto": "Línea única al aire libre entre las estaciones Horní Lipová y Ostružná, pk 24,886"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 1 de septiembre de 2009, un vehículo motriz auxiliar circulando como PMD (maniobra entre estaciones, tren Os 3612) colisionó con el tren regional de pasajeros Os 3613 que se encontraba detenido y averiado en el pk 24,886, esperando ser remolcado. La maniobra había sido autorizada hasta el pk 24,900 mediante orden escrita V PMD n.º 506864, pero el maquinista continuó más allá de ese punto sin autorización, alcanzando una velocidad de 28,7 km/h en el momento de la colisión. El suceso causó 11 lesiones leves a pasajeros y un coste total de CZK 1.681.956,50.",
+ "causa_directa": "Circulación no autorizada del PMD más allá del kilómetro autorizado para su circulación (pk 24,900), establecido por la instrucción del gestor de la infraestructura en la orden V PMD n.º 506864. El transportista no garantizó la explotación del transporte ferroviario según las reglas de explotación al no detener el vehículo en el pk 24,900.",
+ "causas_sistemicas": "Factor contribuyente: priorización de la información oral facilitada por el maquinista del PMD sobre la posición aproximada del tren atascado Os 3613, por encima de la instrucción clara de la orden escrita V PMD. Deficiencia normativa: los procedimientos tecnológicos del gestor de la infraestructura no contemplan una instrucción sobre cómo proceder cuando es necesario mover vehículos más allá del kilómetro autorizado en la orden V PMD.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC, s. o.: complementar en los procedimientos tecnológicos internos el procedimiento e instrucción para el caso de movimiento adicional del vehículo ferroviario más allá del punto kilométrico permitido del PMD indicado en la instrucción del gestor de la infraestructura.",
+  "Al gestor de infraestructura SŽDC, s. o., y al transportista ČD, a. s.: incorporar en los procedimientos tecnológicos internos una instrucción que prohíba el transporte de pasajeros durante los desplazamientos en modo PMD para remolcar un tren detenido.",
+  "A la Autoridad Ferroviaria Checa (Drážní úřad): adoptar una medida propia que garantice la aplicación de las recomendaciones anteriores también en otros gestores de infraestructura y transportistas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-01",
+ "titulo_erail": "Trains collision, 01/09/2009, Open line between Horni Lipova and Lipova Lazne stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Horni Lipova and Lipova Lazne stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2245734,
+ "lng": 17.0833882,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Horní Lipová",
+ "estacion": "Horní Lipová"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-030307-190707-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-030307-190707-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0019/2007",
+ "titulo": "Arrollamiento de dos personas entre las señales Avanzada y de Entrada de la estación de Viella (Asturias)",
+ "fecha_suceso": "2007-03-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Viella",
+  "provincia": "Asturias",
+  "pk": "7,755",
+  "linea": "Tudela Veguín-Lugo de Llanera",
+  "texto": "Plena vía, entre las señales Avanzada 88 y de Entrada 2S de la estación de Viella, lado Lugo de Llanera, debajo del puente de la autovía Oviedo-Santander (A64) km 8+450"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE Operadora"
+ ],
+ "resumen": "El tren de mercancías nº 58272, remolcado por la locomotora 251026 con 13 vagones, arrolló a dos personas que caminaban junto a la vía en el pk 7,755 de la línea Tudela Veguín-Lugo de Llanera, entre las señales Avanzada y de Entrada de la estación de Viella. Una mujer falleció en el acto y un hombre resultó herido leve. El maquinista advirtió acústicamente y aplicó el freno de emergencia, pero no pudo evitar el arrollamiento. Las víctimas habían estacionado su coche entre dos puentes próximos a la vía y caminaban hacia la estación.",
+ "causa_directa": "Imprudencia de las víctimas por caminar por la vía, lugar no autorizado para el tránsito de peatones, e invadir el gálibo del tren de Mercancías 58272 en el momento de su llegada, siendo inevitable el arrollamiento pese a la actuación del maquinista.",
+ "causas_sistemicas": "Ausencia aparente de cerramiento entre la Carretera Comarcal SI-3 y la línea férrea en las cercanías de la estación de Viella, lo que facilita el acceso indebido de personas a la vía en zona semiurbana.",
+ "recomendaciones": [
+  "Realizar un estudio que analice los distintos itinerarios de personas hacia la estación de Viella así como la necesidad de reponer el cerramiento (aparentemente inexistente) entre la Carretera Comarcal SI-3 y la línea férrea en las cercanías de la estación.",
+  "Impulsar campañas de sensibilización a la ciudadanía en los medios de comunicación, enfatizando la prohibición del tránsito y cruce indebido por las líneas de ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

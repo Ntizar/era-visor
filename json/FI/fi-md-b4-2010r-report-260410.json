@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-b4-2010r-report-260410",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B4_2010R_Report-260410.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B4/2010R",
+ "titulo": "Descarrilamiento de un tren de cercanías en la estación de Helsinki el 26 de abril de 2010",
+ "fecha_suceso": "2010-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Helsinki",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 6 de la estación de Helsinki, en un desvío (cambio de aguja) de la playa de vías"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto"
+ ],
+ "resumen": "El 26 de abril de 2010 a las 17:10, un tren de cercanías de tres unidades descarriló en la estación de Helsinki al aproximarse a la vía 6. Un desvío situado bajo el tren fue cambiado mediante órdenes de emergencia emitidas desde la mesa del aparato de enclavamiento por un regulador de tráfico que seleccionó un desvío distinto al previsto. La tercera unidad del tren descarriló y chocó contra el pilar de soporte de la catenaria, provocando un amplio corte de suministro eléctrico en la playa de vías. No hubo daños personales, pero la unidad y los equipos de vía resultaron dañados.",
+ "causa_directa": "El desvío se cambió bajo el tren tras la emisión de órdenes de emergencia desde la mesa de control del puesto de señalización. El regulador de tráfico emitió las órdenes en un desvío distinto al que era la intención.",
+ "causas_sistemicas": "Las averías en tramos de vía aislados eran habituales en la playa de vías de Helsinki, lo que obligaba a utilizar itinerarios de maniobra con posibilidad de órdenes de emergencia como práctica casi diaria, reduciendo el nivel de seguridad. El regulador de tráfico era bastante inexperto en su puesto de trabajo. Los procedimientos excepcionales se habían convertido en práctica habitual sin que las distintas partes implicadas (gestor de infraestructura, contratista de mantenimiento, reguladores) fueran plenamente conscientes del riesgo para la seguridad.",
+ "recomendaciones": [
+  "[S286] Al gestor de infraestructura (Liikennevirasto): supervisar sistemáticamente y, cuando sea necesario, mejorar las técnicas de supervisión de la disponibilidad de vía y el mantenimiento de manera que no se deteriore innecesariamente el nivel de seguridad.",
+  "[S287] A Liikennevirasto y VR-Yhtymä Oy: en la planificación de la rotación de tareas del regulador de tráfico, procurar que los puestos exigentes sean conocidos mediante formación y turnos suficientemente frecuentes; en la formación sobre identificación y control de perturbaciones, prestar atención a prácticas que no comprometan la seguridad.",
+  "Mejorar el intercambio de información entre las distintas partes responsables del tráfico ferroviario para evitar que los procedimientos excepcionales se conviertan en práctica establecida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-04-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1720965,
+ "lng": 24.9412486,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Helsinki",
+ "estacion": "Helsinki"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hr-5578",
+ "pais": "HR",
+ "erail_id": "HR-5578",
+ "md_es": "md-es/HR/2018/HR 08.01.2018 KI Zagreb Zapadni strujni udar za objavu.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-19 - 16",
+ "titulo": "Grave accidente ferroviario, electrocución en la estación de Zagreb Zapadni, el 08 de enero de 2018",
+ "fecha_suceso": "2018-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Zagreb Zapadni",
+  "provincia": null,
+  "pk": null,
+  "linea": "M101 (Dobova) - DG - Savski Marof - Zagreb GK",
+  "texto": "Vía 5 del sector de viajeros de la estación de Zagreb Zapadni"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Rail Cargo Hungaria Zrt"
+ ],
+ "resumen": "El 8 de enero de 2018 a las 18:40 h, una persona menor de edad de sexo masculino accedió no autoritariamente al recinto de la estación de Zagreb Zapadni, sector de viajeros, y escaló al techo de un vagón de mercancías de la serie Tagps (identificación 31 55 0655 526-9) que formaba parte del tren de mercancías n.º 45991 descompuesto en la vía 5. La persona falleció electrocutada por contacto con la red de contacto de 25 kV. No hubo daños materiales en los vehículos ni en la infraestructura.",
+ "causa_directa": "La escalada de una persona menor de edad de sexo masculino al techo de un vagón de mercancías bajo el cual se encontraba la red de contacto, lo que provocó una electrocución.",
+ "causas_sistemicas": "Desplazamiento no autorizado por las instalaciones de la estación; visibilidad reducida debido a la oscuridad y las nubes; tamaño y configuración de las instalaciones de la estación de Zagreb Zapadni; daños en la valla de hormigón en la zona sur de las instalaciones de la estación, lo que permitía una entrada ilegal.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-08",
+ "titulo_erail": "Electric shock, 08-01-18, Zagreb Zapadni Station (Croatia)",
+ "ubicacion_erail": "Zagreb Zapadni Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.8091127,
+ "lng": 15.9542259,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zagreb Zapadni kolodvor",
+ "estacion": "Zagreb Zapadni kolodvor"
+}

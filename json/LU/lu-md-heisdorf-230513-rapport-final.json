@@ -1,0 +1,43 @@
+{
+ "id": "lu-md-heisdorf-230513-rapport-final",
+ "pais": "LU",
+ "erail_id": null,
+ "md_es": "md-es/LU/2013/Heisdorf_230513_rapport_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal de un peatón atropellado por tren regional en el cruce a nivel PN 18 de Heisdorf (Luxemburgo)",
+ "fecha_suceso": "2013-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Heisdorf",
+  "provincia": null,
+  "pk": "25.414",
+  "linea": "Luxemburgo–Ettelbrück",
+  "texto": "Cruce a nivel n.º 18 (PN 18) situado aguas arriba del punto de parada (PA) de Heisdorf, sentido Ettelbrück"
+ },
+ "entidades": [
+  "CFL (Sociedad Nacional de los Ferrocarriles Luxemburgueses)",
+  "AET (Administración de Investigaciones Técnicas)"
+ ],
+ "resumen": "El 23 de mayo de 2013 hacia las 11h57, el tren regional n.º 3611 que une Luxemburgo con Diekirch atropella mortalmente a un peatón de 56 años en el cruce a nivel n.º 18, situado aguas arriba del punto de parada de Heisdorf. La víctima se adentró ilegalmente en la zona del paso a nivel pasando por debajo de las barreras semibarreras cuando estas estaban bajadas y las luces rojas encendidas. El maquinista avistó a la víctima a unos 200 m del paso a nivel, accionó la señal acústica y activó el frenado de emergencia, pero no pudo evitar el impacto. La investigación demostró que todos los sistemas de seguridad del cruce a nivel funcionaban correctamente.",
+ "causa_directa": "El incumplimiento voluntario de las normas de cruce del paso a nivel por parte de la víctima, que se adentró ilegalmente en la vía pasando por debajo de las barreras semibarreras cuando estas estaban bajadas.",
+ "causas_sistemicas": "La visibilidad reducida en el PN 18 debido a una curva a la izquierda situada aguas arriba limita el tiempo de reacción ante un suceso imprevisto. Se señala también la importancia de campañas de prevención sobre las normas de cruce de pasos a nivel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Un segundo peatón falleció en circunstancias similares el 12 de agosto de 2013 en el mismo paso a nivel (PN 18).",
+ "fecha": "2013-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6751756,
+ "lng": 6.1394298,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Heisdorf",
+ "estacion": "Heisdorf"
+}

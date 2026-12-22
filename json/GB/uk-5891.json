@@ -1,0 +1,47 @@
+{
+ "id": "uk-5891",
+ "pais": "GB",
+ "erail_id": "UK-5891",
+ "md_es": "md-es/UK/2018/R142019_191016_Twerton_01122018.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2019",
+ "titulo": "Accidente mortal de una pasajera que asomaba la cabeza por una ventana abatible al golpear una rama, cerca de Twerton (Bath)",
+ "fecha_suceso": "2018-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Bath",
+  "pk": null,
+  "linea": "London Paddington–Bristol vía Bath",
+  "texto": "Unas 108 millas y 36 cadenas desde London Paddington, en la línea hacia Bristol vía Bath, cerca de Twerton (suburbio de Bath); tren circulando por la vía principal «down»"
+ },
+ "entidades": [
+  "Great Western Railway",
+  "First Greater Western Limited",
+  "FirstGroup plc",
+  "Network Rail",
+  "RSSB",
+  "Office of Rail and Road"
+ ],
+ "resumen": "Aproximadamente a las 22:04 horas del 1 de diciembre de 2018, una pasajera que asomaba la cabeza por la ventana abatible de un tren en movimiento sufrió lesiones mortales al entrar su cabeza en contacto con la rama de un árbol junto a la vía, cerca de Twerton, un suburbio de Bath. El tren era un High Speed Train (HST) con coches Mk3 de Great Western Railway que cubría el servicio de London Paddington a Exeter St David's y circulaba por la vía principal «down» a unos 120 km/h (75 mph). Los coches Mk3 disponen de ventanas abatibles para que los pasajeros puedan accionar los picaportes de las puertas exteriores en las estaciones, pero nada impide abrirlas y asomarse fuera de las estaciones salvo señales de advertencia. La RAIB formuló cuatro recomendaciones e identificó dos puntos de aprendizaje.",
+ "causa_directa": "La pasajera asomó la cabeza por la ventana abatible del coche cuando el tren estaba en movimiento y las ramas de un árbol junto a la vía estaban próximas al tren, produciéndose el impacto.",
+ "causas_sistemicas": "Posible factor subyacente: el proceso de evaluación de riesgos de Great Western Railway no había identificado históricamente el riesgo de lesiones a pasajeros o personal por asomarse por las ventanas de trenes en movimiento, por lo que no se habían implantado medidas de mitigación adecuadas; además, el diseño de los coches Mk3 solo contaba con señales de advertencia, sin impedimento físico, y la orientación de RSSB sobre señales de emergencia y seguridad no reflejaba adecuadamente el nivel de riesgo.",
+ "recomendaciones": [
+  "A los operadores de trenes de pasajeros de línea principal, incluidos los charter, que utilicen material con ventanas abatibles: revisar sus evaluaciones de riesgos e implantar medidas de mitigación adicionales para minimizar la probabilidad de que los pasajeros se asomen por las ventanas lejos de las estaciones.",
+  "A los operadores de ferrocarriles patrimoniales con material por el que los pasajeros puedan asomarse: revisar sus evaluaciones de riesgos e implantar medidas de mitigación adicionales para alcanzar un nivel de seguridad aceptable.",
+  "A Great Western Railway: revisar su proceso de identificación de peligros para entender por qué antes de 2017 no identificó ni evaluó el riesgo de que los pasajeros se asomen por ventanas abatibles, y adoptar acciones para minimizar que se pasen por alto otros peligros.",
+  "A RSSB: revisar y actualizar su orientación sobre el diseño de señales de emergencia y seguridad, en consulta con los operadores, para que sean acordes con el riesgo gestionado, considerando específicamente las señales en y alrededor de las puertas exteriores con ventanas abatibles."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Puntos de aprendizaje: valor de las inspecciones periódicas de árboles según los estándares de Network Rail, y valor de procedimientos bien difundidos para gestionar emergencias médicas a bordo y facilitar el acceso rápido de los servicios de emergencia. GWR ya había iniciado la sustitución/modificación de sus HST para eliminar las ventanas abatibles (previsto para enero de 2020) y adoptó señalización mejorada, anuncios y formación del personal; Network Rail reforzó la formación en gestión de vegetación del depósito de Queen Anne Road (Bristol) y dividió su ámbito en tres porciones para inspección a pie cada 36 meses.",
+ "fecha": "2018-12-01",
+ "titulo_erail": "Accident to persons caused by RS in motion, 01-12-18, Twerton (United Kingdom)",
+ "ubicacion_erail": "Twerton",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

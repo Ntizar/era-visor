@@ -1,0 +1,47 @@
+{
+ "id": "es-md-id-210806-131106-plg-003",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-210806-131106-PLG (003).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0030/2006",
+ "titulo": "Descarrilamiento de los 6 coches del tren LD 280 en la estación de Villada por exceso de velocidad al pasar el escape 2/4",
+ "fecha_suceso": "2006-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Villada",
+  "provincia": "Palencia",
+  "pk": "46/200",
+  "linea": "Venta de Baños - Gijón (Línea 130, tramo Paredes de Nava – Sahagún)",
+  "texto": "PK 46/200, salida del escape de entrada lado Sahagún de la estación de Villada, paso de vía general 2 a vía general 1 por el escape 2/4"
+ },
+ "entidades": [
+  "Renfe",
+  "Adif"
+ ],
+ "resumen": "El tren de Larga Distancia nº 280 de Renfe, remolcado por la locomotora 269.414-9 con 6 vehículos y 426 viajeros, realizaba el recorrido La Coruña/Vigo–Irún/Hendaya cuando descarrilaron los 6 coches al pasar por el escape 2/4 de la estación de Villada a una velocidad de entre 125 y 122 km/h, cuando la señal avanzada indicaba anuncio de precaución y la velocidad máxima debida era 30 km/h. El descarrilamiento provocó el arrollamiento de postes de electrificación, la señal de salida S1/1 y los pilares del paso superior de carretera, quedando interceptadas varias vías de la estación.",
+ "causa_directa": "Exceso de velocidad al pasar por el escape 2/4 de la estación de Villada: el tren circuló a 125-122 km/h cuando debía hacerlo a 30 km/h según la indicación de la señal avanzada 480 (anuncio de precaución) y lo dispuesto en los artículos 211 y 221 del Reglamento General de Circulación.",
+ "causas_sistemicas": "Incumplimiento reglamentario por parte del maquinista: no inició la reducción de velocidad desde la baliza previa ni respetó el límite de 30 km/h en las agujas tras la señal de anuncio de precaución. Se señala la necesidad de reforzar la percepción visual de la orden de reducir velocidad en bloqueo banalizado y de adaptar la formación del personal a la creciente complejidad de los sistemas de señalización.",
+ "recomendaciones": [
+  "Implantar en la reglamentación y en los enclavamientos que la señal inmediatamente anterior al aparato de vía muestre también una indicación de paso por vía desviada o reducción de velocidad, hasta abarcar toda la red ferroviaria de interés general.",
+  "Estudiar transitoriamente que en líneas banalizadas los trenes sean recibidos en la estación con itinerario de entrada por vía desviada, para que las señales anteriores muestren anuncio de precaución y de parada.",
+  "Analizar la mejora de percepción mediante diferencias visuales (símbolos, colores distintos en mástil u orla) en señales avanzadas, de entrada, de bifurcaciones y escapes en vía banalizada.",
+  "Sustituir en el RGC la denominación «anuncio de precaución» por «anuncio de paso por vía desviada» o «anuncio de reducción de velocidad».",
+  "Proponer mejoras en la señalización luminosa lateral con uso extensivo de pantallas luminosas de indicaciones variables gráficas y alfanuméricas.",
+  "Homologar el equipo ASFA digital y establecer su obligatoriedad en material de nueva matriculación y plazos de implantación en material existente.",
+  "Proseguir la adaptación de los sistemas de formación inicial, continua y de reciclaje del personal ferroviario, incluyendo programas con simuladores, formación en artículos 211 y 221 del RGC y en Cartas Circulares de Reglamentación.",
+  "Evaluar incrementar la frecuencia de supervisión de los registros de velocidad y eventos del material motor, así como de los acompañamientos del personal de conducción y regulación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-08-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

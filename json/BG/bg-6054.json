@@ -1,0 +1,44 @@
+{
+ "id": "bg-6054",
+ "pais": "BG",
+ "erail_id": "BG-6054",
+ "md_es": "md-es/BG/2019/FR_Fire in RS_11.08.2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en la locomotora eléctrica n.º 43310 del tren de mercancías n.º 40772 entre Belovo y Kostenets (Bulgaria)",
+ "fecha_suceso": "2019-08-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "78,200",
+  "linea": "Septemvri–Kostenets",
+  "texto": "Tramo entre las estaciones de Belovo y Kostenets, vía n.º 2, PK 78,200, dirección hacia Kostenets"
+ },
+ "entidades": [
+  "BDZ \"FT\" EOOD",
+  "RINC",
+  "EA \"Administración Ferroviaria\""
+ ],
+ "resumen": "El 11 de agosto de 2019, el tren internacional de mercancías n.º 40772, compuesto por 27 vagones y servido por tres locomotoras eléctricas, circulaba desde Septemvri hacia Kostenets cuando se activó la protección máxima del tercer motor de tracción de la locomotora de empuje n.º 43310, indicando un incendio circular. El maquinista percibió humo negro espeso en la sala de máquinas y detuvo el tren de emergencia en el PK 78,200. El incendio fue extinguido a las 19:53 h por los servicios de FS&PP. La investigación determinó que la causa fue un cortocircuito en el ventilador de refrigeración de la unidad rectificadora del segundo grupo de tracción, agravado por deficiencias en las reparaciones previas.",
+ "causa_directa": "Cortocircuito transitorio en el motor-ventilador (233) que enfría la unidad rectificadora del segundo grupo de tracción (022), provocando aumento de temperatura, explosión de condensadores R-C e ignición del electrolito. Paralelamente, cortocircuito en la bobina de la bomba de aceite 238 causó falta de circulación de refrigeración en el transformador de tracción, sobrecalentando el rectificador auxiliar 220.",
+ "causas_sistemicas": "Calidad reducida de las reparaciones debido al incumplimiento de las tecnologías de reparación reglamentadas. Funcionamiento prolongado de la locomotora con temperatura elevada en los grupos de tracción sin que se detectase ni corrigiese la anomalía.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: BDZ \"FT\" EOOD): Cumplir estrictamente el procedimiento prescrito establecido en la Orden n.º 01-01-191/29 de junio de 2017 al realizar inspecciones técnicas y reparaciones de locomotoras diésel y eléctricas, para prevenir condiciones propicias para incendios.",
+  "Recomendación 2 (destinatario: BDZ \"FT\" EOOD): Rellenar información real y precisa en los documentos contables tras completar las reparaciones por necesidad (RN).",
+  "Recomendación 3 (destinatario: BDZ \"FT\" EOOD): Dotar al personal de locomotoras de máscaras de protección contra incendios que permitan acceder al foco del incendio y extinguirlo con extintores portátiles manuales en caso de incendios en la sala de máquinas.",
+  "Recomendación 4 (destinatario: BDZ \"FT\" EOOD): Llevar a cabo inspecciones de sus propias locomotoras de conformidad con los requisitos del Art. 192, apdo. 1, punto c) de la Ordenanza n.º 58/2 de junio de 2006 sobre estaciones de radio aptas para conexión tren-despachador."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-11",
+ "titulo_erail": "Fire in RS, 11-08-19, Belovo â€“ Kostenets railway section (Bulgaria)",
+ "ubicacion_erail": "Belovo â€“ Kostenets railway section",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

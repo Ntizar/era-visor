@@ -1,0 +1,45 @@
+{
+ "id": "cz-10473",
+ "pais": "CZ",
+ "erail_id": "CZ-10473",
+ "md_es": "md-es/CZ/2023/cz-10473 - final_report_pelhrimov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3874/2023/DI",
+ "titulo": "Colisión del tren regional Os 18404 con un camión en el paso a nivel P6353, con posterior descarrilamiento en Pelhřimov",
+ "fecha_suceso": "2023-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Pelhřimov",
+  "provincia": null,
+  "pk": "18,441",
+  "linea": null,
+  "texto": "Paso a nivel P6353, pk 18,441, vía ferroviaria categoría regional, estación de Pelhřimov"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 9 de noviembre de 2023 a las 8:16 h, el tren regional de pasajeros Os 18404 colisionó con un camión con semirremolque de plataforma tandem en el paso a nivel P6353, pk 18,441, cerca de la estación de Pelhřimov (República Checa). Tras la colisión se produjo el descarrilamiento del tren. No hubo daños personales; el daño total ascendió a 4 197 840 Kč.",
+ "causa_directa": "Entrada del camión en el paso a nivel P6353 en un momento en que la situación al otro lado del paso no le permitía cruzarlo con seguridad y continuar su marcha.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Drážní úřad (Oficina de Ferrocarriles): promover una reunión entre la Oficina de Ferrocarriles, el Ayuntamiento de Pelhřimov, la Dirección de Carreteras y Autopistas (Ředitelství silnic a dálnic, s. p.) y Správa železnic para eliminar el riesgo derivado de la configuración del paso a nivel P6353 y la intersección de carretera adyacente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Hallazgos complementarios: exceso de velocidad máxima permitida del tren Os 18404 por parte de ČD; uso de locomotora HDV sin equipamiento técnico para parada automática en red GSM-R; defecto en la ubicación de señalización de tráfico en la carretera I/34 (señales A31c con placa E7b y A29 situadas a unos 62 m antes del paso a nivel en la calle Nádražní).",
+ "fecha": "2023-11-09",
+ "titulo_erail": "Level crossing accident, 09-11-23, Pelhřimov station (Czech Republic)",
+ "ubicacion_erail": "Pelhřimov station, the level crossing No. P6353, km 18,441",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4194557,
+ "lng": 15.2223741,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pelhřimov",
+ "estacion": "Pelhřimov"
+}

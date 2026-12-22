@@ -1,0 +1,44 @@
+{
+ "id": "cz-md-cz-09-09-2014-zz-dpo-mob-jih",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2014/CZ 09.09.2014 ZZ_DPO_ÚMOb_Jih.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2729/2014/DI",
+ "titulo": "Pasajero atrapado en las puertas de un tranvía línea 17 y arrastrado en la parada ÚMOb Jih, Ostrava",
+ "fecha_suceso": "2014-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "ÚMOb Jih",
+  "provincia": "Ostrava",
+  "pk": null,
+  "linea": "línea n.º 17",
+  "texto": "Vía de tranvía, parada ÚMOb Jih, calle Horní, ciudad de Ostrava"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s."
+ ],
+ "resumen": "Un pasajero resultó gravemente lesionado tras quedar atrapado por las hojas de las puertas delanteras de un tranvía de la línea n.º 17, servicio 206 (tipo T6A5), con una parte de su mochila, cuando el conductor puso el vehículo en movimiento en la parada ÚMOb Jih en Ostrava. El tranvía arrastró al pasajero unos 60 m hasta que se activó el freno de emergencia. La persona perjudicada presentaba un nivel de alcohol de 1,56 ‰ y no había atendido la señal acústica y óptica «No salga – No suba» emitida antes del cierre de las puertas.",
+ "causa_directa": "Puesta en movimiento del tranvía de la línea n.º 17, servicio 206, por parte de un empleado del transportista con un pasajero atrapado por las hojas de las puertas delanteras del vehículo ferroviario conducido, con una parte de su equipaje (mochila).",
+ "causas_sistemicas": "Comprobación inadecuada por parte del empleado del transportista de la situación a lo largo del tranvía antes de la salida de la parada ÚMOb Jih, y no detección de la persona atrapada en las puertas delanteras. Factores contribuyentes: incumplimiento por el pasajero de la señal «No salga – No suba» y de la prohibición de circular con la mochila a la espalda en el espacio de acceso; influencia de bebidas alcohólicas (1,56 ‰) con descenso de funciones mentales y capacidad de reacción.",
+ "recomendaciones": [
+  "Dirigida a la Drážní úřad (Autoridad Ferroviaria Checa): adoptar medida propia para que todos los operadores de tranvías de la República Checa (excepto Dopravní podnik Ostrava, a. s., que ya lo ha implementado) eleven sus vehículos ferroviarios, vagones de tranvía motor y remolque de todos los tipos con un dispositivo técnico que garantice un mínimo de 3 segundos de duración de la alerta acústica y óptica («No salga – No suba») antes de que las puertas comiencen a cerrarse."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7931108,
+ "lng": 18.2504601,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "ÚMOb Jih",
+ "estacion": "ÚMOb Jih"
+}

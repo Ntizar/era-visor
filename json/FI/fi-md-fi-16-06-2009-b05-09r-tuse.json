@@ -1,0 +1,50 @@
+{
+ "id": "fi-md-fi-16-06-2009-b05-09r-tuse",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/FI 16.06.2009 B05_09R_tuse.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2009R",
+ "titulo": "Descarrilamiento de diez vagones de un tren de mercancías en Toijala, Finlandia, el 16 de junio de 2009",
+ "fecha_suceso": "2009-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Toijala",
+  "provincia": null,
+  "pk": null,
+  "linea": "Turku–Tampere",
+  "texto": "Aguja V004 en la estación de Toijala, tren en ruta de Turku a Tampere"
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "VR Track Oy",
+  "Centro de Gestión de la Vía"
+ ],
+ "resumen": "Diez vagones (los números 17 a 26) de un tren de mercancías de 30 vagones descarrilaron en Toijala el 16 de junio de 2009 a las 20:51, con cinco vagones volcados. El tren circulaba a 70 km/h cuando se produjo la conmutación del desvío bajo el tren. Se dañaron dispositivos de seguridad, vía y dispositivos eléctricos ferroviarios, interrumpiéndose las comunicaciones en el área. La interrupción total del tráfico duró 5 h 20 min y el tráfico normal se restableció 15 días después. Se cancelaron 134 trenes de pasajeros y más de 100 de mercancías, con daños superiores a dos millones de euros.",
+ "causa_directa": "La conmutación de un desvío bajo el tren provocó el descarrilamiento. La vibración mecánica causada por los ejes del tren logró abrir el bloqueo del desvío averiado, combinándose con un ajuste excéntrico del conmutador y un contacto del desvío que permitía una tolerancia mayor de movimiento de la lengüeta cerrada respecto al valor de referencia.",
+ "causas_sistemicas": "El ajuste excéntrico del bloqueo Railex reducía la fuerza de retención de la lengüeta a casi cero. Los contactos de vigilancia estaban mal ajustados, permitiendo un movimiento de aproximadamente 15 mm en la lengüeta cerrada cuando el valor de referencia es inferior a 9 mm. La abertura de la lengüeta era superior a la normal (aproximadamente 75 mm), generando fuerzas que podían desplazar la lengüeta hacia la posición cerrada y desprendarla del carril de soporte. Se evidencia la necesidad de mejorar la formación del personal que manipula los dispositivos.",
+ "recomendaciones": [
+  "Revisar y ajustar los conmutadores y los contactos de control de la lengüeta del desvío según los valores de referencia.",
+  "Investigar la apertura del bloqueo mecánico del desvío y las anomalías en el control de la posición del desvío en condiciones normales.",
+  "Establecer una documentación completa sobre la instalación, la inspección y el mantenimiento del desvío y de sus piezas.",
+  "El gestor de la infraestructura debe establecer un plan de actuación para accidentes para tener control sobre la situación en su totalidad.",
+  "Definir formas de colaboración y distribución de tareas y responsabilidades tanto a nivel nacional como local para atender situaciones excepcionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.1706098,
+ "lng": 23.8609068,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Toijala",
+ "estacion": "Toijala"
+}

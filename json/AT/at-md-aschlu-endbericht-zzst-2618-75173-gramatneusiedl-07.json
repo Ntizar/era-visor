@@ -1,0 +1,51 @@
+{
+ "id": "at-md-aschlu-endbericht-zzst-2618-75173-gramatneusiedl-07",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2005/Aschlu_Endbericht-Zzst_2618-75173_Gramatneusiedl_07.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 788 953/0011 II/VSB/2005",
+ "titulo": "Colisión entre los trenes de pasajeros Z 2618 y mercancías Z 75173 en la estación de Gramatneusiedl (Austria)",
+ "fecha_suceso": "2005-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Gramatneusiedl",
+  "provincia": "Baja Austria",
+  "pk": "18,641",
+  "linea": "ÖBB 118 (Viena Südbahnhof – Nickelsdorf/Hegyeshalom)",
+  "texto": "Ámbito de las agujas 6 y 7 de la estación Bf Gramatneusiedl, distrito de Wien Umgebung"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Traktion GmbH",
+  "ROeEE (Raab-Oedenburg-Ebenfurter Eisenbahn AG)"
+ ],
+ "resumen": "El 26 de julio de 2005 a las 11:28 se produjo una colisión lateral en el pk 18,641 de la estación de Gramatneusiedl entre el tren de pasajeros exprés Z 2618 y el tren de mercancías Z 75173. El Z 2618 fue despachado sin autorización de salida (señal AS en posición de parada), aceleró hasta 107 km/h y no detectó la señal de parada del repetidor SN asociado a la AS. La azafata de tren emitió la señal «Salida» basándose en la lámpara indicadora de autorización, lo que llevó al maquinista a asumir erróneamente que la señal estaba en vía libre. Varios coches de ambos trenes descarrilaron y volcaron, con graves daños materiales e interrupción del tráfico durante varios días.",
+ "causa_directa": "El tren Z 2618 partió sin autorización de salida (AS en posición de parada). La azafata de tren emitió la orden de salida basándose en la lámpara indicadora de autorización, y el maquinista asumió que la señal estaba liberada. Durante la aproximación a la AS no se percibió la indicación de parada del repetidor SN, iniciándose la frenada de emergencia demasiado tarde desde una velocidad excesiva (107 km/h).",
+ "causas_sistemicas": "El afán de la tripulación del Z 2618 por reducir el retraso y lograr una marcha conforme al horario. La lámpara indicadora de autorización no está diseñada como fail-safe ni su función es supervisada. La ausencia de exclusión de ruta automática para las rutas establecidas en el programa de circulación. Falta de un sistema consolidado de gestión de seguridad en el momento del suceso.",
+ "recomendaciones": [
+  "Revisión del procedimiento operativo «Despacho» (normas, flujos de proceso, competencias o responsabilidades, lámpara de mensaje de conformidad).",
+  "Revisión de la necesidad de equipos PZB adicionales (imán de 500 Hz o complemento del SN con imán de 1000 Hz o SN adicional con imán PZB de 1000 Hz después del final del andén).",
+  "Otras recomendaciones dependen del resultado de la comisión especial establecida para mejorar el nivel de seguridad en la operación ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-07-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.036295,
+ "lng": 16.4883328,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gramatneusiedl",
+ "estacion": "Gramatneusiedl"
+}

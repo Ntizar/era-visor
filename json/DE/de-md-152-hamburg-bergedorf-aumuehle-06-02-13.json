@@ -1,0 +1,39 @@
+{
+ "id": "de-md-152-hamburg-bergedorf-aumuehle-06-02-13",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/152_Hamburg-Bergedorf_-_Aumuehle_06-02-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-02/028-3323",
+ "titulo": "Colisión del IC 2182 con un vagón de mano en vía no bloqueada entre Hamburg-Bergedorf y Aumühle",
+ "fecha_suceso": "2013-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hamburg-Bergedorf -Aumühle",
+  "provincia": null,
+  "pk": "266,8",
+  "linea": "VzG 6100 Berlín-Spandau Ost – Hamburgo-Altona",
+  "texto": "Entre las estaciones Hamburg-Bergedorf y Aumühle, pk 266,8, vía de circulación Hamburgo-Bergedorf – Aumühle (no bloqueada)"
+ },
+ "entidades": [
+  "DB AG",
+  "DB Fahrwegdienste",
+  "Dreyer Service GmbH"
+ ],
+ "resumen": "El 06.02.2013, a las 09:56 h, el tren IC 2182 (Hamburgo Hbf – Stralsund Hbf) colisionó entre Hamburg-Bergedorf y Aumühle con un vagón de mano cargado de herramientas que había sido introducido en una vía no bloqueada. El supervisor de obra permitió la introducción del vagón en la vía Hamburgo-Bergedorf – Aumühle, que no estaba bloqueada, posiblemente por confusión con la vía bloqueada Aumühle – Hamburgo-Bergedorf. Una persona resultó herida de muerte al ser golpeada por una herramienta proyectada. La locomotora y la infraestructura sufrieron daños; el vagón quedó destruido.",
+ "causa_directa": "Error de trabajo del supervisor de obra, que permitió introducir un vagón de mano en una vía no bloqueada (vía de sentido Hamburgo-Bergedorf – Aumühle), probablemente por confusión con la vía adyacente bloqueada.",
+ "causas_sistemicas": "Deficiencias en la planificación de seguridad: plan de seguridad incompleto y sin croquis de situación; prescripciones de la BzS firmadas el mismo día o después del inicio de los trabajos (contra Ril 132.0118); determinación errónea de la distancia de aproximación por la supervisión de seguridad (usó 160 km/h en vez de 190 km/h); comunicación deficiente entre supervisor de obra y supervisión de seguridad sobre qué vía estaba bloqueada; distribución poco clara de responsabilidades; pantallas acústicas que dificultaban la orientación y visibilidad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se emitieron recomendaciones de seguridad. DB Fahrwegdienste adoptó medidas inmediatas (Sofortmaßnahme Fahrzeugtechnik 01-2013) restringiendo el uso de equipos no autopropulsados a vías bloqueadas. El responsable de la BzS fue temporalmente relevado y reentrenado.",
+ "fecha": "2013-02-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

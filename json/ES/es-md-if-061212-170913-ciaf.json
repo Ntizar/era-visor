@@ -1,0 +1,43 @@
+{
+ "id": "es-md-if-061212-170913-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_061212_170913_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0074/2012",
+ "titulo": "Escape a la deriva de una UTE Feve estacionada en la estación de Laviana (Asturias)",
+ "fecha_suceso": "2012-12-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Laviana",
+  "provincia": "Asturias",
+  "pk": "49+700",
+  "linea": "61 Gijón - Laviana",
+  "texto": "Estación de Laviana, vía 1, sentido Gijón. La composición derivó por vía general más de 12,8 km hasta el PK 36+915 entre Sama y La Felguera."
+ },
+ "entidades": [
+  "Feve",
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 6 de diciembre de 2012 a las 02:35 h, una UTE 3532-6532 de Feve que pernoctaba estacionada en la vía 1 de la estación de Laviana escapó a la deriva en sentido Gijón. La composición circuló sin control durante 12,8 km por un trazado de vía única con pendientes alternadas hasta detenerse en un tramo horizontal entre Sama y La Felguera. El suceso se debió al fallo simultáneo del freno neumático (pérdida de presión por estanqueidad defectuosa) y del freno de estacionamiento (gran fuga de fluido hidráulico e inutilización del mecanismo). No hubo víctimas ni daños materiales.",
+ "causa_directa": "Fallo del material por la ineficacia de los sistemas de freno, tanto del neumático como del de estacionamiento. El freno de estacionamiento de la RC 6532 presentaba una gran fuga de fluido hidráulico y no realizaba acción de apriete, mientras que el freno neumático perdía presión por defectuosa estanqueidad del sistema de aire comprimido.",
+ "causas_sistemicas": "Inconsistencia en la ejecución del plan de mantenimiento: 9 días después de una revisión R1 donde no se detectaron anomalías en frenos, se emitió orden de trabajo por freno de estacionamiento inútil; reparado éste, volvió a fallar 25 días después. Además, se había superado en 1.555 km el plazo para la siguiente revisión R2. El procedimiento de estacionamiento no exigía aplicar el freno de estacionamiento en ambos vehículos.",
+ "recomendaciones": [
+  "R74/12-1 (destinatario: Renfe Operadora – SAM): Estudio del funcionamiento del sistema de freno de estacionamiento de esta serie de vehículos y de otras series con sistema similar. Evaluación de su modificación y del cambio de la consistencia de mantenimiento.",
+  "R74/12-2 (destinatario: Renfe Operadora – SAM): Realizar una auditoría sobre el cumplimiento de los ciclos de mantenimiento de los vehículos adscritos a los Servicios de Ancho Métrico (SAM).",
+  "R74/12-3 (destinatario: Adif – RAM): Disponer las medidas necesarias para garantizar la seguridad ante el riesgo de deriva de material móvil en estaciones con características similares a las de Laviana (inicio o fin de recorrido y/o pendiente en la zona de estacionamiento en sentido hacia la vía general)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-12-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

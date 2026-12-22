@@ -1,0 +1,43 @@
+{
+ "id": "cz-1215",
+ "pais": "CZ",
+ "erail_id": "CZ-1215",
+ "md_es": "md-es/CZ/2010/Final_Lovosice-20102010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3469/2010/DI",
+ "titulo": "Colisión del tren EC 175 con dos empleados de Viamont DSP entre las estaciones de Prackovice nad Labem y Lovosice",
+ "fecha_suceso": "2010-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "496,093",
+  "linea": "línea 527A Praha Bubeneč – Děčín hl. n.",
+  "texto": "Tramo en vía abierta entre las estaciones de Prackovice nad Labem y Lovosice, vía n.º 1 (doble vía), km 496,093"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD, a. s.",
+  "Viamont DSP, a. s."
+ ],
+ "resumen": "El 20 de octubre de 2010, dos trabajadores de mantenimiento de la empresa Viamont DSP, a. s., fueron arrollados y fallecieron por el tren Eurocity n.º 175 entre las estaciones de Prackovice nad Labem y Lovosice. Los trabajadores accedieron indebidamente al perfil de paso de la vía n.º 1 en explotación, cuando debían permanecer en la vía n.º 2 tras el paso del tren rápido n.º 612. La causa directa fue la entrada no autorizada en la vía activa, y la causa fundamental el incumplimiento de los procedimientos tecnológicos de seguridad. Se detectaron deficiencias en la coordinación y comunicación entre el gestor de infraestructura, el contratista y el personal de tráfico.",
+ "causa_directa": "Entrada no autorizada de dos empleados de la empresa Viamont DSP, a. s., en el perfil de paso de la 1.ª vía de servicio en explotación en el momento en que por dicha vía circulaba el tren EC 175.",
+ "causas_sistemicas": "No distinción entre la actividad del contratista en obra excluida de circulación y la actividad en vía en explotación, sin establecimiento de medidas necesarias de control. Falta de coordinación entre los empleados del gestor de infraestructura responsables de relaciones contractuales y los empleados de tráfico que participan en la garantía de seguridad de los contratistas. Incumplimiento de los procedimientos tecnológicos del gestor de infraestructura para la garantía de seguridad de los empleados que trabajan en la plataforma vial en explotación.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC: garantizar adecuadamente, especialmente entre el personal operativo, la información sobre la diferencia entre actividades de contratistas en vía excluida sin explotación y en vía de circulación explotada, incluidas las medidas derivadas.",
+  "Al gestor de infraestructura SŽDC: garantizar la información oportuna del personal de tráfico sobre la fecha de realización de actividades de contratistas durante la explotación de la vía, incluida la orientación en su competencia profesional y la transmisión de instrucciones.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medida propia para garantizar la realización de las recomendaciones anteriores también en el resto de explotadores de vías ferroviarias de la República Checa."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-10-20",
+ "titulo_erail": "Accident to persons caused by RS in motion, 20/10/2010, Open line between Prackovice nad Labem and Lovosice stations, track No. 1 (it is a double track; Praha Bubenec â€“ Decín hl. n. main line). (Czech Republic)",
+ "ubicacion_erail": "Open line between Prackovice nad Labem and Lovosice stations, track No. 1",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

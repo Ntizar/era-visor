@@ -1,0 +1,53 @@
+{
+ "id": "gb-md-20100304-r032010-west-india-quay-10032009",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2009/20100304_R032010_West_India_Quay_10032009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2010",
+ "titulo": "Descarrilamiento de un tren del Docklands Light Railway cerca de la estación de West India Quay, Londres, 10 de marzo de 2009",
+ "fecha_suceso": "2009-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "West India Quay",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Docklands Light Railway (DLR)",
+  "texto": "Intersección de North Quay, justo al norte de la estación de West India Quay, agujas 1125"
+ },
+ "entidades": [
+  "Docklands Light Railway Ltd",
+  "Serco Docklands"
+ ],
+ "resumen": "El servicio DLR de las 09:50 de Bank a Lewisham (tren LEW109) se descarriló con ambos ejes del bogie delantero al circular por un cambio de agujas en la intersección de North Quay, justo al norte de la estación de West India Quay. El tren había sufrido una aplicación automática del freno de emergencia debida a una avería en la señalización y estaba siendo conducido por un agente de servicio al pasajero en modo de maniobra de emergencia. El tren circulaba a unos 10 km/h cuando descarriló en las agujas 1125. No hubo heridos entre los 80 pasajeros ni entre el agente de servicio al pasajero.",
+ "causa_directa": "El tren circuló por las agujas en dirección de enclavamiento (trailing) cuando las agujas no estaban correctamente dispuestas para este movimiento, y se descarriló.",
+ "causas_sistemicas": "Sistemas inadecuados para supervisar y revisar el rendimiento de seguridad y para supervisar el cumplimiento de normas y procedimientos; ausencia de sistemas de gestión de Serco Docklands que pudieran identificar sistemáticamente indicadores de seguridad de procesos; Docklands Light Railway Ltd y Serco Docklands no disponían de sistemas adecuados para asegurarse de que los cambios en la infraestructura estaban siendo debidamente controlados. Además: baja frecuencia de mantenimiento de los indicadores de posición de agujas, falta de procedimiento formal para comunicar indicadores sin iluminar, deficiente gestión de alarmas, y discrepancia entre el material de formación y el procedimiento de maniobra de emergencia.",
+ "recomendaciones": [
+  "A Docklands Light Railway Ltd: criterios para la ubicación de los indicadores de posición de agujas y la revisión de su visibilidad y mejoras posteriores",
+  "A Docklands Light Railway Ltd: gestión de los sistemas de alarma en el centro de gestión del sistema (SMC)",
+  "A Docklands Light Railway Ltd: sustitución de todos los indicadores de posición de agujas por otros más visibles cuando están iluminados",
+  "A Docklands Light Railway Ltd: control adecuado de los cambios en el diseño y las operaciones del ferrocarril",
+  "A Serco Docklands: notificación por parte del personal de los indicadores de posición de agujas sin iluminar",
+  "A Serco Docklands: supervisión de determinado personal para evaluar los niveles de cumplimiento",
+  "A Serco Docklands: formación relacionada con las operaciones en modo de maniobra de emergencia",
+  "A Serco Docklands: sistemas de gestión de la seguridad operativa",
+  "A Serco Docklands: identificación de indicadores de seguridad de procesos"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5067417,
+ "lng": -0.0204833,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "West India Quay",
+ "estacion": "West India Quay"
+}

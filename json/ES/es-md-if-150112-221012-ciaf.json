@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-150112-221012-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF-150112-221012-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0005/2012",
+ "titulo": "Descarrilamiento del tren especial de mercancías EB904 en la estación de Trubia (Asturias)",
+ "fecha_suceso": "2012-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Trubia",
+  "provincia": "Asturias",
+  "pk": "298+108",
+  "linea": "12 San Esteban de Pravia – Collanzo",
+  "texto": "PK 298+108, a la salida de la estación de Trubia (lado Collanzo), dos metros después de la aguja A4 y once metros antes del paso a nivel clase C «La Química», sentido Fuso"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 15 de enero de 2012 a las 08:12 h, el tren especial de mercancías EB904 de Feve, procedente de Aboño con destino la central térmica de Soto de Ribera, descarriló el segundo bogie del cuarto vagón a la salida de la estación de Trubia, en el PK 298+108 de la línea 12 San Esteban de Pravia – Collanzo. El tren circulaba a 30 km/h cuando descarriló, recorriendo 90 metros hasta detenerse. No se produjeron daños personales. La circulación quedó interrumpida entre Trubia y Fuso durante más de seis horas.",
+ "causa_directa": "Fallo técnico de la infraestructura al existir en la zona donde descarrila el tren una alineación y nivelación de vía deficientes, así como baches considerables y contaminación del balasto.",
+ "causas_sistemicas": "En la última auscultación de vía realizada dos meses y medio antes del accidente ya se detectaron valores de flechas y peraltes fuera de tolerancia en la zona inmediata al punto de descarrilamiento, sin que se realizaran labores de mantenimiento correctivo en dicho periodo.",
+ "recomendaciones": [
+  "Restablecer en el tramo donde se ha producido el accidente los valores de los parámetros geométricos de vía acordes a los de la norma NFI vía 001 para conseguir una circulación segura de los trenes. (Destinatario: Feve)",
+  "Analizar la viabilidad de proceder al saneo y mejora de la superestructura de la vía en la zona del descarrilamiento, con el fin de evitar deformaciones prematuras. (Destinatario: Feve)",
+  "Cuando se realicen labores de auscultación de vía y se detecten zonas con valores de parámetros fuera de tolerancia, siendo ésta significativa, actuar de una forma inmediata sobre dichas zonas del trazado realizando labores de mantenimiento. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

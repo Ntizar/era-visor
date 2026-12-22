@@ -1,0 +1,37 @@
+{
+ "id": "cz-611",
+ "pais": "CZ",
+ "erail_id": "CZ-611",
+ "md_es": "md-es/CZ/2007/Investigation_report-25012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-003/2007/DI",
+ "titulo": "Colisión de vagones de maniobras con un camión en paso a nivel del pk 0,683 de la vía secundaria Pivovar RADEGAST",
+ "fecha_suceso": "2007-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Dobrá u FM",
+  "provincia": null,
+  "pk": "0,683",
+  "linea": "vía secundaria Pivovar RADEGAST",
+  "texto": "Paso a nivel en el pk 0,683 de la vía n.º 1 (vía de unión) procedente de la estación de señalización Dobrá u FM"
+ },
+ "entidades": [
+  "ČD, a. s. - DKV Ostrava"
+ ],
+ "resumen": "El 25 de enero de 2007, una composición de maniobras empujada chocó con un camión de carga en el paso a nivel situado en el pk 0,683 de la vía secundaria Pivovar RADEGAST. El maquinista excedió la velocidad máxima permitida de 15 km/h hasta en 13,6 km/h. El conductor del camión mostró violencia durante el incidente. Se registró un herido de la tripulación del tren y un coste total de 1.083.684 CZK.",
+ "causa_directa": "Violencia del conductor del camión (terceras personas) combinada con error operativo de la tripulación del tren, que excedió la velocidad máxima permitida de 15 km/h durante la maniobra empujada.",
+ "causas_sistemicas": "No existían procedimientos para las maniobras a través de pasos a nivel. La vía no contaba con señal de aviso «Tocar la bocina» antes del paso a nivel. No se garantizaba la visibilidad ininterrumpida de la vía para los conductores de vehículos de carretera. La disposición del paso a nivel de varias vías no cumplía las normas técnicas vigentes.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria checa no emitió recomendaciones de seguridad. El explotador y el transportista adoptaron diversas medidas correctivas: instalación de señales «Tocar la bocina», modificación de la disposición del paso a nivel, reducción temporal de velocidad a 10 km/h, y emisión de la modificación n.º 3 del Reglamento de Explotación regulando las maniobras a través de pasos a nivel.",
+ "fecha": "2007-01-25",
+ "titulo_erail": "Level crossing accident, 25/01/2007, Passive level crossing on \"Pivovar RADEGAST\" siding, km 0.683 (Czech Republic)",
+ "ubicacion_erail": "Passive level crossing on \"Pivovar RADEGAST\" siding, km 0.683",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

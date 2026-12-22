@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-b05-09r-tuse-16062009",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B05_09R_tuse_16062009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2009R",
+ "titulo": "Descarrilamiento de diez vagones de un tren de mercancías en Toijala, Finlandia",
+ "fecha_suceso": "2009-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Toijala",
+  "provincia": null,
+  "pk": null,
+  "linea": "Turku–Tampere",
+  "texto": "Aguja V004 en la estación de clasificación de Toijala"
+ },
+ "entidades": [
+  "VR",
+  "Ratahallintokeskus"
+ ],
+ "resumen": "Diez vagones (los vagones 17–26) de un tren de mercancías de 30 vagones descarrilaron en Toijala el 16 de junio de 2009 a las 20:51 mientras circulaba a 70 km/h desde Turku hacia Tampere. Cinco vagones volcaron y se dañaron instalaciones de seguridad, vía y equipos ferroviarios eléctricos. El corte total del tráfico duró 5 h 20 min y se cancelaron 134 trenes de pasajeros y más de 100 de mercancías en toda Finlandia. Los daños directos superaron los dos millones de euros.",
+ "causa_directa": "La conmutación de una aguja bajo el tren provocó el descarrilamiento. La vibración mecánica causada por el eje del tren logró abrir el bloqueo del desvío averiado, cuya aguja estaba ajustada de forma excéntrica y cuyo contacto permitía movimiento de la lengüeta cerrada por encima del valor de consigna.",
+ "causas_sistemicas": "Ajuste incorrecto y excéntrico del accionador de aguja Railex; contacto de vigilancia mal ajustado que no detectó la apertura de la lengüeta; falta de documentación continua sobre instalación, inspección y mantenimiento de agujas y sus componentes; insuficiente formación de los instaladores que manipulan los dispositivos.",
+ "recomendaciones": [
+  "Los ajustes de los accionadores de aguja y del contacto del desvío situado en su posición deberían inspeccionarse y ajustarse de acuerdo con los valores de consigna.",
+  "Deberían investigarse la apertura del bloqueo mecánico del desvío y las averías de vigilancia del desvío en condiciones normales.",
+  "Debería elaborarse documentación continua sobre la instalación, la inspección y el mantenimiento del desvío y de sus componentes.",
+  "El gestor de la infraestructura debe elaborar un plan de actuación para accidentes destinado a controlar la situación general.",
+  "Para la gestión de situaciones de emergencia deberían definirse las formas de cooperación, así como la distribución de tareas y responsabilidades, tanto a nivel nacional como local."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.1706098,
+ "lng": 23.8609068,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Toijala",
+ "estacion": "Toijala"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk0807-2",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2009/DK0807~2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619-2011-12",
+ "titulo": "Desarrollo de fuego y humo en conjuntos de tren IC3 (DSB) entre julio de 2009 y diciembre de 2013",
+ "fecha_suceso": "2009-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Ringsted",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Dinamarca; suceso inicial cerca de Kværkeby, tren desviado a Ringsted"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "Entre el 8 de julio de 2009 y el 31 de diciembre de 2013 se registraron 90 notificaciones de sucesos de humo y fuego en los 96 conjuntos de tren IC3 diésel de DSB. Los principales causantes fueron averías del turbocompresor y fugas en los sistemas de aceite (lubricante, diésel o hidráulico), produciéndose principalmente en el subchasis/bajo el suelo de pasajeros. El sistema de detección de humo no siempre lograba detectar el humo o incendio incipiente. En varios casos se evacuaron cientos de pasajeros y algunos fueron trasladados al hospital por observación por intoxicación con humo.",
+ "causa_directa": "Avería del turbocompresor y fugas en los sistemas de aceite (lubricante, diésel o hidráulico) que provocaban ignición del aceite sobre superficies calientes del motor, generando humo e incendio en el subchasis.",
+ "causas_sistemicas": "El sistema de detección de humo no siempre detectaba eficazmente el humo o incendio incipiente. La normativa de detección de humo tenía lagunas en materia de homologación y requisitos operativos. El mantenimiento del sistema de detección de humo presentaba deficiencias. El análisis de riesgo original de la remotorización no reflejaba adecuadamente la frecuencia real de sucesos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4378585,
+ "lng": 11.7861218,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ringsted",
+ "estacion": "Ringsted"
+}

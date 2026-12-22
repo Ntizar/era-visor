@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10362-2022-35-statement-carlsberg-t-personp-k-rsel-14-01-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10362 - 2022-35 Statement Carlsberg T personpåkørsel (14-01-2022).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-35",
+ "titulo": "Atropello de persona en la Estación de Carlsberg (Dinamarca) el 14-01-2022",
+ "fecha_suceso": "2022-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Carlsberg",
+  "provincia": null,
+  "pk": "2,7",
+  "linea": null,
+  "texto": "En torno al km 2,7, poco antes de la estación de trenes de cercanías de Carlsberg, extremo oeste del andén, zona ferroviaria no abierta al público"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Una persona fue atropellada y falleció en las vías de la Estación de Carlsberg. La víctima, aparentemente perseguida por otras dos personas, accedió a la zona ferroviaria por las escaleras mecánicas hasta el balasto junto a las vías. Los maquinistas de los trenes regionales 2366 y 2589 oyeron un golpe fuerte pero no observaron nada en la vía; el tren posterior 4391 constató la persona atropellada en el extremo oeste de la estación. Las tres personas estaban bajo los efectos del alcohol y/o sustancias estupefacientes.",
+ "causa_directa": "No ha sido posible aclarar concretamente qué ocurrió en la vía fuera del alcance de las cámaras antes del atropello. La visibilidad limitada en la oscuridad, la circulación por el balasto y el estado de la persona atropellada pueden haber sido causa contribuyente.",
+ "causas_sistemicas": "Acceso no autorizado a zona ferroviaria no abierta al público; estado de la persona afectada (alcohol y/o sustancias estupefacientes); visibilidad limitada en la oscuridad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar ulteriores investigaciones al no esperar que condujeran a recomendaciones de seguridad preventivas ni pondrían de manifiesto circunstancias de importancia esencial para la seguridad ferroviaria.",
+ "fecha": "2022-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6634508,
+ "lng": 12.5361547,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Carlsberg",
+ "estacion": "Carlsberg"
+}

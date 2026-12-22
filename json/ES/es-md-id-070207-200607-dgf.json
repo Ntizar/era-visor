@@ -1,0 +1,45 @@
+{
+ "id": "es-md-id-070207-200607-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-070207-200607-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0009/2007",
+ "titulo": "Arrollamiento mortal de una persona entre los apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial (Madrid)",
+ "fecha_suceso": "2007-02-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Cristóbal Industrial",
+  "provincia": "Madrid",
+  "pk": "9,670",
+  "linea": "300 Madrid Atocha-Valencia Nord",
+  "texto": "Plena vía, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, vía G3, sentido sur"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El tren de viajeros Altaria nº 77 de Renfe Operadora, procedente de Alicante con destino Santander, arrolló a un varón de 33 años que intentaba cruzar las vías por lugar no autorizado en las proximidades del poblado chabolista de El Salobral. El suceso ocurrió a las 15:26 h, a la salida de la estación de San Cristóbal Industrial, cuando el tren circulaba a 60 km/h. La víctima falleció. Se constata una reiteración de arrollamientos en esta zona, con cuatro accidentes previos solo en 2006.",
+ "causa_directa": "Imprudencia de la víctima al transitar e invadir las vías por lugar no autorizado, cruzando de izquierda a derecha cerca del PK 9+700.",
+ "causas_sistemicas": "Existencia de paso vicioso o irregular utilizado repetidamente por personas del poblado chabolista de El Salobral para acceder a las vías; cerramiento perimetral derrumbado en varios puntos; falta de vigilancia en el apeadero de San Cristóbal de los Ángeles; reiteración de arrollamientos en la zona (cuatro en 2006) sin que se hubieran adoptado medidas suficientes.",
+ "recomendaciones": [
+  "Instaurar vigilancia en el apeadero de San Cristóbal de los Ángeles, al igual que se hizo en la estación de San Cristóbal Industrial.",
+  "Reparar el cerramiento actual y realizar una campaña de exhaustivo seguimiento del estado de conservación de dicho vallado, agilizando los trámites para construir un nuevo cerramiento de mayor consistencia.",
+  "Intentar coordinar junto con el Ayuntamiento de Madrid algún tipo de transporte o actuación para estas personas, que impida que deambulen por las vías.",
+  "Adif: acción de vigilancia en el apeadero de San Cristóbal de los Ángeles y el trayecto hasta la pasarela peatonal mientras se repone el cerramiento.",
+  "Adif: creación de un paso inferior no repulsivo a la vista y amable al tránsito.",
+  "Adif: creación de un servicio lanzadera de transporte gratuito que comunique esta zona."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

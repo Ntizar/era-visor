@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-31-12-2013-2013-1141-5",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/HU 31 12 2013 2013_1141_5.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-1141-5",
+ "titulo": "Incendio en coche de viajeros del tren 72-1 por sobrecalentamiento del sistema de calefacción, estación de Murony (Hungría)",
+ "fecha_suceso": "2013-12-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Murony",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea ferroviaria 120",
+  "texto": "Entre las estaciones de Békéscsaba y Murony; el tren fue detenido en la vía n.º 2 de la estación de Murony"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 31 de diciembre de 2013, a las 16:25, se originó un incendio en el coche 51 55 2080 028-2 (cuarto coche) del tren 72-1 entre las estaciones de Békéscsaba y Murony. El revisor principal no pudo extinguir el fuego con extintor y este se extendió a todo el coche. El tren fue detenido en la vía 2 de Murony a las 16:30 y se evacuaron los 86 pasajeros. El parque de bomberos de Békéscsaba sofocó el incendio definitivamente a las 20:16. El coche quedó dañado de forma irreparable y 13 trenes sufrieron retrasos por un total de 876 minutos.",
+ "causa_directa": "Sobrecalentamiento del sistema de calefacción del coche de viajeros que provocó la incandesción e ignición de la suciedad lanuda acumulada en los conductos; la corriente de aire transportó la materia incandescente al salón de pasajeros donde originó el incendio. El dispositivo de protección (termostato de aleación fusible) detectó el sobrecalentamiento pero no fue capaz de interrumpir el circuito de calefacción debido a una avería previa en su mecanismo de disparo.",
+ "causas_sistemicas": "Los dispositivos de seguridad del sistema de calefacción probablemente no se encontraban en estado adecuado para intervenir eficazmente ante una avería. La regulación de temperatura no era adecuada: el desconector térmico se activó a 175 °C pero no logró desconectar el circuito. Los asientos con estructura de madera calentada directamente por el aire caliente facilitaron la propagación del incendio al entrar en contacto con material fácilmente inflamable.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Vb no emitió recomendación de seguridad dado que MÁV-START Zrt. ya había adoptado medidas correctivas tras el suceso (modificación estructural de conductos, reducción del valor de limitación de temperatura de 95 °C a 70 °C, sustitución del contacto del termostato de seguridad y limpieza de conductos durante mantenimiento K4). No se pudo descartar con total certeza un incendio intencionado, pero no se halló prueba alguna que lo respaldara.",
+ "fecha": "2013-12-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7569862,
+ "lng": 21.0381363,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Murony",
+ "estacion": "Murony"
+}

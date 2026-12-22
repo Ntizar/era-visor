@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-final-report-150706",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/Final report-150706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0033-5",
+ "titulo": "Colisión entre tren de viajeros y automóvil en el paso a nivel AS380 entre Csajág y Balatonkenese",
+ "fecha_suceso": "2006-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Veszprém",
+  "pk": "380+29",
+  "linea": "n.º 29 Székesfehérvár – Tapolca",
+  "texto": "Paso a nivel luminoso n.º AS380, entre las estaciones de Csajág y Balatonkenese, carretera principal n.º 71"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 15 de julio de 2006, la locomotora M41-2311 que remolcaba el tren de viajeros n.º 1972 colisionó con un automóvil particular Ford Fiesta en el paso a nivel luminoso AS380, protegido con semáforos que indicaban señal de prohibición para la vía pública. El vehículo de carretera ignoró la señal de prohibición y entró en el paso a nivel, siendo empujado por delante durante 209,9 metros. Una pasajera del automóvil falleció en el lugar y el conductor sufrió heridas graves. Se produjo un incendio tras la colisión, extinguido por el maquinista y la policía. Este era el cuarto accidente similar en dicho paso a nivel, siempre por vehículos que ignoraban la señal de prohibición.",
+ "causa_directa": "El incumplimiento de las disposiciones del Código de Tráfico (KRESZ) por parte del conductor del vehículo de motor, que ignoró la señal de prohibición de las barreras luminosas AS380 y entró en el paso a nivel.",
+ "causas_sistemicas": "El diseño del paso a nivel AS380 presenta deficiencias desde el punto de vista de la ingeniería de tráfico: los mástiles de señalización están situados a solo 2,5 m del borde de la carretera, sin espacio suficiente para detenerse sin obstruir el tráfico; existen pasos a nivel alternativos más seguros (SR2 a 500 m y AS373 a 700 m) con carriles de giro adecuados.",
+ "recomendaciones": [
+  "RA2006-0033-5-01: Se recomienda a la Autoridad Nacional de Transporte (NKH) que, con la participación de los organismos afectados, revise el diseño del paso a nivel de la carretera AS380, examinando la conveniencia de mantenerlo o prescribir otros dispositivos de ingeniería de tráfico que aumenten la seguridad, considerando los pasos a nivel más seguros SR2 y AS373 cercanos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

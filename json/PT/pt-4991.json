@@ -1,0 +1,46 @@
+{
+ "id": "pt-4991",
+ "pais": "PT",
+ "erail_id": "PT-4991",
+ "md_es": "md-es/PT/2016/PT 20.01.2016 RI_2018_03_Inv_20160120_SPAD_Areeiro_v02.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F2018/03",
+ "titulo": "Paso indebido de señal en la estación de Roma-Areeiro, por vehículo de servicio, el 20-01-2016",
+ "fecha_suceso": "2016-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Roma-Areeiro",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Roma-Areeiro"
+ },
+ "entidades": [
+  "Infraestruturas de Portugal, S.A.",
+  "IMT – Instituto da Mobilidade e dos Transportes, I.P."
+ ],
+ "resumen": "El 20 de enero de 2016, un vehículo motorizado especial (VME), concretamente un vehículo de conservación de la catenaria (VCC), realizó un paso indebido de señal (SPAD) en la estación de Roma-Areeiro. El VCC no estaba equipado con el sistema CONVEL y contaba únicamente con un agente de apoyo en la cabina como medida de mitigación. La incidencia fue investigada por el GPIAAF para identificar causas y emitir recomendaciones orientadas a la mejora de la seguridad ferroviaria.",
+ "causa_directa": null,
+ "causas_sistemicas": "Los agentes de apoyo asignados a los VME eran requeridos o esperados para desempeñar funciones adicionales a su función reglamentaria, desviándolos de la única función que debían cumplir. Las reglas de expedición de los VME no se aplicaban de modo uniforme por los profesionales de los CCO.",
+ "recomendaciones": [
+  "Recomendación c2: Establecer un procedimiento que garantice el cumplimiento de las reglas reglamentarias por parte de los agentes de apoyo, evitando que desempeñen funciones ajenas a las previstas reglamentariamente.",
+  "Recomendación c3: Uniformizar la aplicación de las reglas de expedición de los VME entre los profesionales de los CCO, en plazo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-01-20",
+ "titulo_erail": "Spad, 20-01-16, Roma-Areeiro station (Portugal)",
+ "ubicacion_erail": "Roma-Areeiro station",
+ "n_recomendaciones_erail": 16,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 38.74577,
+ "lng": -9.135516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roma-Areeiro",
+ "estacion": "Roma-Areeiro"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "at-md-20130813-ze-wien-zvbf-eub-795-348-1-0-final",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20130813_ZE_Wien_Zvbf_EUB_795.348_1.0_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.348-IV/BAV/UUB/SCH/2013",
+ "titulo": "Descarrilamiento del tren de mercancías Z 57709 en la estación de Viena de clasificación central el 13 de agosto de 2013",
+ "fecha_suceso": "2013-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wien Zvbf",
+  "provincia": "Viena",
+  "pk": "4,911",
+  "linea": "13101",
+  "texto": "Estación de Viena de clasificación central, vía 230, aguja 181 en el pk 4,911"
+ },
+ "entidades": [
+  "ÖBB Infra AG",
+  "ÖBB"
+ ],
+ "resumen": "El 13 de agosto de 2013 a las 21:33 h, el tren de mercancías Z 57709 descarriló en la estación de Viena de clasificación central (Wien Zvbf), línea 13101, vía 230, en el ámbito de la aguja 181. Se descarrilaron seis vagones de mercancías (vagones 3 a 8), con vuelco de los vagones 4 y 5 sobre un muro de contención y encaje de varios vagones entre sí. No hubo personas heridas ni fugas de mercancía peligrosa. La causa fue una ampliación inadmisible de la anchura de vía provocada por la falta de unión de fuerza entre los raíles y las traviesas en la aguja 181, posiblemente favorecida por una distancia entre mazas de ruedas fuera de tolerancia del eje delantero del vagón 3.",
+ "causa_directa": "Por la falta de unión de fuerza de la traviesa intermedia con los travesaños de la aguja 181 se produjo un ensanche de vía inadmisible (+40 mm). Descarriló el primer bogí del vagón 3, posiblemente favorecido por una distancia interior de las ruedas fuera de tolerancia.",
+ "causas_sistemicas": "Tornillos de traviesa tipo SS 76 rotos que no podían garantizar la posición correcta de la traviesa intermedia bajo carga. Defectos detectados en inspecciones previas de las agujas 181 y 182 clasificados como «LF» (largo plazo) sin información sobre medidas derivadas. Antecedente: descarrilamiento similar el 26 de abril de 2012 en otra vía y aguja de la misma estación por causa idéntica (unión de fuerza deficiente entre rieles y travesaños).",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-08-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.145621,
+ "lng": 16.4290385,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Zvbf",
+ "estacion": "Wien Zvbf"
+}

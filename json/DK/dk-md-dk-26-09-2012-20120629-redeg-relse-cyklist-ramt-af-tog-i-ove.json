@@ -1,0 +1,40 @@
+{
+ "id": "dk-md-dk-26-09-2012-20120629-redeg-relse-cyklist-ramt-af-tog-i-ove",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2012/DK 26.09.2012 20120629 - RedegÃ¸relse-Cyklist ramt af tog i overkÃ¸rsel 10.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611-2012-77",
+ "titulo": "Ciclista atropellado por un tren en el paso a nivel 10 de Århus Havn, Dinamarca",
+ "fecha_suceso": "2012-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "1,6",
+  "linea": "36 Århus-Grenå (Grenåbanen)",
+  "texto": "Paso a nivel 10 de Århus Havn, entre la parada de Skolebakken y Østba-netorvet"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren 4713 (conjunto IC3) desde Århus H hacia Østbanetorvet atropelló en el paso a nivel 10 de Århus Havn a un ciclista que falleció posteriormente. El ciclista, que circulaba por el carril bici de Kystvejen, se había desplazado hacia la derecha para girar a la izquierda hacia Nørreport, situándose en la zona del paso a nivel con las barreras bajadas. La señalización y el diseño del lugar podían inducir a los ciclistas a esperar demasiado cerca de la vía, sin protección contra la entrada al paso a nivel desde ese lado.",
+ "causa_directa": "La distancia de seguridad no estaba marcada y la señalización en el diseño del paso a nivel podía llevar a los ciclistas que giran a la izquierda demasiado cerca de los trenes, sin que existieran advertencias o barreras suficientes para impedirlo.",
+ "causas_sistemicas": "Falta de marcaje de la distancia de seguridad (1,75 m). Señalización engañosa: campo marcado y símbolo de bicicleta interpretables como zona de espera válida junto a la vía. Ausencia de protección física contra la entrada al paso a nivel desde el lado del carril bici. Existencia previa de incidentes similares en el mismo paso a nivel (2010 y 2012) sin medidas correctivas previas.",
+ "recomendaciones": [
+  "Que la Autoridad de Transporte (Trafikstyrelsen) promueva la modificación de las condiciones de seguridad en y cerca del paso a nivel de modo que los ciclistas no puedan acercarse inadvertidamente a la vía más allá de la distancia de seguridad normal de 1,75 metros."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

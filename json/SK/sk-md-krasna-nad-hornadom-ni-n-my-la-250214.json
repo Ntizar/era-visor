@@ -1,0 +1,42 @@
+{
+ "id": "sk-md-krasna-nad-hornadom-ni-n-my-la-250214",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2014/Krasna_nad_Hornadom___Nižná_Myšla_250214.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "12557/2014/C360-SŽDD/21650",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 57121 en el tramo Krásna nad Hornádom – Nižná Myšľa (Eslovaquia)",
+ "fecha_suceso": "2014-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Krásna nad Hornádom – Nižná Myšľa",
+  "provincia": null,
+  "pk": "86,464",
+  "linea": "Čop (UA) – Čierna nad Tisou – Košice (101 A)",
+  "texto": "Primera vía principal (1.TK), tramo entre estaciones Krásna nad Hornádom – Nižná Myšľa, km 86,464, al final de curva a derecha donde comienza la transición"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Prvá Slovenská železničná (PSŽ), a.s."
+ ],
+ "resumen": "El 25 de febrero de 2014 a las 06:03 h, durante la circulación del tren de mercancías Pn 57121 del operador PSŽ por la primera vía principal en el tramo entre las estaciones Krásna nad Hornádom y Nižná Myšľa, se produjo el descarrilamiento del vagón n.º 33 56 665 0 160-6 (tercero desde la cabecera). El vagón descarriló al ascender el bordillo de la rueda izquierda sobre la cabeza del riel en una curva a derecha, recorriendo 1412 m descarrilado hasta impactar contra la punta de la lengüeta del desvío n.º 14 en NŽST Nižná Myšľa, provocando el descarrilamiento de un total de 5 vehículos. La interrupción total del tráfico duró hasta el 26 de febrero de 2014, con retrasos acumulados de 1621 minutos en 46 trenes de pasajeros. El daño material total provisional fue de 178 459,23 €. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Descarrilamiento del vagón n.º 33 56 665 0 160-6 debido al estado técnico deficiente de la superestructura de vía (valores deficientes de la inclinación mutua de las bandas de rodadura de los rieles, deformación transversal de la vía, alabeo en la curva) y al estado técnico deficiente del vagón (capacidad de giro limitada del bogie por agarrotamiento del pivote de giro, muelles interiores rotos, amortiguador con tolerancias inadmisibles), que actuaron conjuntamente provocando el ascenso del bordillo de la rueda sobre la cabeza del riel en una curva a derecha.",
+ "causas_sistemicas": "Deficiencias en el mantenimiento de la infraestructura. Se detectaron infracciones de empleados de ŽSR (OR Košice, SMSÚ ŽTS TO Košice): no respeto de normas de tiempo durante apisonado de traviesas y no detección de deficiencias durante inspección a pie de línea (sujeciones de riel aflojadas).",
+ "recomendaciones": [
+  "Que ŽSR realice en el lugar del accidente viajes de control para medir los hundimientos GPK y la pendiente del terraplén",
+  "Que PSŽ realice controles aleatorios del estado de los vagones de la serie Fafs y de la revisión técnica inicial antes de la salida de la estación de origen del tren",
+  "Notificar el cumplimiento de las tareas asignadas y las medidas adoptadas al MDVRR SR antes del 1.7.2014"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La culpa recae conjuntamente en el estado técnico deficiente de la superestructura de vía (empleados de ŽSR, OR Košice, SMSÚ ŽTS TO Košice) y en el estado técnico del vagón del operador PSŽ. No se demostró la culpabilidad individual de empleados del operador PSŽ. El accidente grave es objeto de investigación por parte de la PZ SR Košice.",
+ "fecha": "2014-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

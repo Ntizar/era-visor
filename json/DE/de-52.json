@@ -1,0 +1,46 @@
+{
+ "id": "de-52",
+ "pais": "DE",
+ "erail_id": "DE-52",
+ "md_es": "md-es/DE/2006/Untersuchungsbericht-15032006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías tras descarrilamiento parcial en Gremberg – Köln Kalk Nord",
+ "fecha_suceso": "2006-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Köln Kalk Nord",
+  "provincia": null,
+  "pk": "64,900",
+  "linea": "Mühlheim (Ruhr)-Speldorf – Niederlahnstein",
+  "texto": "Tramo Gremberg – Köln Kalk Nord, vía nº 2324"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Railion Deutschland AG"
+ ],
+ "resumen": "El 15 de marzo de 2006, el tren de mercancías 51245 colisionó a 34 km/h con el tren de mercancías 50216 que acababa de ponerse en marcha en la vía entre Gremberg y Köln Kalk Nord. Como consecuencia se descarrilaron 11 vagones del tren 51245, algunos en posición inclinada. Dos vagones cisterna estuvieron implicados sin salida de sustancias peligrosas. La causa principal fue una desviación del circuito base en la centralita Gnf combinada con hielo en el electroimán de acoplamiento de la señal, lo que permitió que la señal de salida indicara marcha indebidamente.",
+ "causa_directa": "Desviación del circuito base en la centralita Gnf de Gremberg, combinada con la acción del hielo en el electroimán de acoplamiento de la señal de salida G, que permitió que la señal entrara ilegalmente en posición de marcha. Además, el Fdl no realizó el prebloqueo para el tren 50216 y no detectó que la palanca de vía no estaba completamente en posición ni que el bloqueo de repetición seguía vigente.",
+ "causas_sistemicas": "Desviaciones en el esquema de cableado local de las centralitas tipo E 43 respecto al circuito básico original, originadas por cambios técnicos realizados a principios de los años cincuenta. El electroimán de acoplamiento no está supervisado para detectar su desenganche. Se identificaron 16 centralitas adicionales del mismo tipo con el mismo defecto.",
+ "recomendaciones": [
+  "Verificar todas las centralitas del tipo E 43 para determinar si durante el periodo de operación se realizaron cambios técnicos que hayan conducido a una modificación del procedimiento normal descrito en el punto 3.4.1.2.",
+  "Realizar las medidas adecuadas (p. ej., retirada del cambio técnico) en las centralitas donde se den las condiciones descritas en el punto 1."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-03-15",
+ "titulo_erail": "Trains collision, 15-03-06, line: Gremberg - Köln-Kalk-Nord (Germany)",
+ "ubicacion_erail": "line: Gremberg - Köln-Kalk-Nord",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.944354,
+ "lng": 7.0157078,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Köln-Kalk Nord",
+ "estacion": "Köln-Kalk Nord"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "uk-844",
+ "pais": "GB",
+ "erail_id": "UK-844",
+ "md_es": "md-es/UK/2010/110228_R042011_Moreton_on_Lugg_16012010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "04/2011",
+ "titulo": "Colisión entre tren de pasajeros y dos automóviles en el paso a nivel de Moreton-on-Lugg, cerca de Hereford",
+ "fecha_suceso": "2010-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Herefordshire",
+  "pk": null,
+  "linea": "Severn Bridge Junction (Shrewsbury) – Maindee West Junction (Newport)",
+  "texto": "Paso a nivel de Moreton-on-Lugg, vía principal de bajada (hacia Newport), 46 millas 65 cadenas, entre Leominster y Hereford"
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales"
+ ],
+ "resumen": "El 16 de enero de 2010, el tren 1V75 (Manchester Piccadilly–Milford Haven) colisionó con dos automóviles en el paso a nivel de Moreton-on-Lugg, cerca de Hereford. La pasajera del asiento delantero de uno de los coches falleció y el conductor resultó herido grave. El operador de señales levantó las barreras por error mientras el tren se aproximaba, creyendo que el tren ya había cruzado el paso a nivel, pues estaba distraído por una llamada telefónica. No existía ninguna salvaguarda en el sistema de señalización que impidiera esta acción.",
+ "causa_directa": "El operador de señales levantó las barreras por error cuando el tren se aproximaba al paso a nivel y estaba demasiado cerca para poder detenerse antes de alcanzarlo. Estaba distraído por una llamada telefónica absorbente que interrumpió su supervisión del paso del tren, lo que le hizo creer erróneamente que el tren ya había cruzado el paso.",
+ "causas_sistemicas": "No existía ninguna salvaguarda en el sistema de señalización que impidiera que el operador de señales abriera las barreras cuando un tren se aproximaba. No había ningún plan para instalar dicha salvaguarda ni ningún requisito del sector para considerar formalmente los beneficios de seguridad de la misma.",
+ "recomendaciones": [
+  "A Network Rail: evaluar la necesidad de medidas de seguridad adicionales basadas en ingeniería en pasos a nivel como Moreton-on-Lugg",
+  "A Network Rail: mejorar los procesos de gestión del riesgo en los pasos a nivel",
+  "A Network Rail: determinar cuándo debe adaptar los elementos de señalización a las normas de seguridad más recientes"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2010-01-16",
+ "titulo_erail": "Level crossing accident, 16/01/2010, Level Crossing at Moreton-on-Lugg, between Shrewsbury and Hereford, Heredfordshire. (United Kingdom)",
+ "ubicacion_erail": "Level Crossing at Moreton-on-Lugg, between Shrewsbury and Hereford, Heredfordshire.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

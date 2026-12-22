@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk1701-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2018/DK1701~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 2018-54",
+ "titulo": "Atropello de un peatón que atravesó las barreras bajadas en el paso a nivel 361 de Holstebro, Dinamarca",
+ "fecha_suceso": "2018-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Holstebro",
+  "provincia": null,
+  "pk": null,
+  "linea": "Struer–Holstebro",
+  "texto": "Paso a nivel 361 (Hjalmar Sørensens Vej/Stationsvej) en el extremo norte de la estación de Holstebro"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "Un hombre de mediana edad fue atropellado y fallecido por el tren AR 5208 procedente de Struer en el paso a nivel 361 de Holstebro. El peatón pasó por debajo de las barreras que estaban bajadas para el cruce del tren, aparentemente al ver el tren demasiado tarde. El maquinista aplicó frenado de emergencia pero no pudo evitar el atropello; la velocidad del tren era de 63 km/h. Banedanmark verificó la instalación del paso a nivel sin encontrar fallos, y testigos confirmaron que las barreras y señales luminosas funcionaban correctamente.",
+ "causa_directa": "El peatón atravesó las barreras bajadas del paso a nivel e intrusionó en la vía, aparentemente al ver el tren demasiado tarde.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales conforme a la Ley de Ferrocarriles § 83, al considerar que no se derivarían recomendaciones preventivas ni circunstancias relevantes para la seguridad ferroviaria.",
+ "fecha": "2018-01-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.3653549,
+ "lng": 8.6203119,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holstebro",
+ "estacion": "Holstebro"
+}

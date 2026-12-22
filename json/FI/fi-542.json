@@ -1,0 +1,47 @@
+{
+ "id": "fi-542",
+ "pais": "FI",
+ "erail_id": "FI-542",
+ "md_es": "md-es/FI/2008/FI 26.08.2008 B5_08R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2008R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Suonenjoki (Konttila), Finlandia, 26.8.2008",
+ "fecha_suceso": "2008-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Pieksämäki–Suonenjoki",
+  "texto": "Paso a nivel sin vigilancia de Konttila, Haapakoski, Suonenjoki, carretera privada Konttila–Rantala"
+ },
+ "entidades": [
+  "VR Group",
+  "VR-Yhtymä Oy",
+  "Oy VR-Rata Ab",
+  "Agencia Ferroviaria de Finlandia",
+  "Administración Ferroviaria de Finlandia (Ratahallintokeskus)",
+  "Ministerio de Transportes y Comunicaciones"
+ ],
+ "resumen": "El 26 de agosto de 2008 a las 10:43, una unidad de trabajo ferroviario que se desplazaba de Pieksämäki a Suonenjoki colisionó con un automóvil en el paso a nivel sin vigilancia de Konttila, en Suonenjoki. El conductor del automóvil falleció; el turismo quedó dañado de forma irreparable y la máquina de mantenimiento de vía sufrió daños menores. La causa directa fue que el conductor no se detuvo en el paso a nivel y probablemente no percibió la unidad ferroviaria que se aproximaba por la izquierda. La falta de plataforma de espera, la pendiente pronunciada y la visibilidad limitada dificultaron la percepción del tren.",
+ "causa_directa": "El conductor del automóvil entró en el paso a nivel sin detenerse y, con toda probabilidad, no llegó a percibir la unidad de trabajo ferroviario que se aproximaba por la izquierda. La ausencia de plataforma de espera, la pendiente ascendente pronunciada y la visión limitada dificultaron la percepción simultánea del tren y el manejo del vehículo.",
+ "causas_sistemicas": "La carretera carecía de plataforma de espera adecuada y presentaba una pendiente pronunciada antes del paso a nivel. La visibilidad no cumplía la normativa vigente. El paso a nivel no estaba equipado con señal de advertencia. Los titulares de la carretera privada desconocían sus obligaciones de mantenimiento en las inmediaciones del paso a nivel, y la Administración Ferroviaria no les había informado al respecto.",
+ "recomendaciones": [
+  "S257: Mejorar las líneas de visión del paso a nivel, rehabilitar las plataformas de espera conforme a la normativa e instalar la señal de advertencia 171. Si no es posible, eliminar el paso a nivel o equiparlo con barrera semiautomática.",
+  "S258: La Administración Ferroviaria de Finlandia debe informar a los responsables del mantenimiento de carreteras sobre su obligación de construir y mantener los tramos de carretera que conducen a los pasos a nivel, así como comunicar cambios en la vía y deficiencias detectadas en inspecciones.",
+  "S258: La Administración Ferroviaria de Finlandia y el Ministerio de Transporte y Comunicaciones deberían iniciar una campaña nacional sobre las obligaciones de los responsables del mantenimiento de carreteras respecto a los pasos a nivel.",
+  "S211 (reiterada de B1/2005R): Desarrollar las instrucciones de aviso de emergencia para garantizar que, cuando se necesite ayuda urgente de rescate, se llame directamente al número general de emergencias desde el lugar del accidente, además de notificar al centro de control de tráfico."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-08-26",
+ "titulo_erail": "Level crossing accident, 26-08-08, Suonenjoki, Haapakoski, Konttila level crossing, unprotected, Pieksämäki - Kuopio section of line. (Finland)",
+ "ubicacion_erail": "Suonenjoki, Haapakoski, Konttila level crossing, unprotected, Pieksämäki - Kuopio section of line.",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

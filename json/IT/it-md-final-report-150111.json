@@ -1,0 +1,43 @@
+{
+ "id": "it-md-final-report-150111",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/Final_report-150111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías 57369 en Villa San Giovanni, línea Rosarno-Reggio Calabria",
+ "fecha_suceso": "2011-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Villa San Giovanni",
+  "provincia": "Reggio Calabria",
+  "pk": null,
+  "linea": "Rosarno-Reggio Calabria",
+  "texto": "Desvío centralizado inglés doble n.º 217b/218 de la estación de Villa San Giovanni, tránsito desde vía III hacia el conjunto de vías de Bolano"
+ },
+ "entidades": [
+  "Trenitalia Cargo",
+  "R.F.I.",
+  "ANSF"
+ ],
+ "resumen": "El 15 de enero de 2011 a las 01:30, el tren de mercancías 57369 de Trenitalia Cargo descarriló al pasar por el desvío centralizado inglés doble 217b/218 en la estación de Villa San Giovanni, línea Rosarno-Reggio Calabria. Se descarrilaron la locomotora E655 176 y el primer vagón, provocando daños en la infraestructura, la caída de la línea de contacto y el bloqueo de la circulación ferroviaria. El descarrilamiento fue causado por el mal estado de mantenimiento del punto de cruce, con hundimiento de los apoyos del contragato que permitió el sobrepaso de una rueda sobre la aguja.",
+ "causa_directa": "Deficiente estado de mantenimiento del punto de cruce 217b/218 y fallo de los apoyos del contragolpe, que determinaron el sobrepaso del canto de la primera rueda izquierda de la locomotora sobre la punta de la aguja, favorecido por una desalineación elevada que facilitó el ascenso de la rueda.",
+ "causas_sistemicas": "Comportamiento incorrecto del Jefe de Sección de Obras, que no programó las intervenciones de mantenimiento necesarias ni utilizó recursos suficientes en las inspecciones, haciendo uso indebido de Órdenes de Trabajo referidas a otros objetos. El Responsable del sector de diagnóstico de Reggio Calabria nunca programó ni ejecutó las mediciones previstas de parámetros geométricos de la vía. También se constató incumplimiento del Jefe de Zona IS en la verificación y medición periódica de los puntos de cruce.",
+ "recomendaciones": [
+  "Se recomienda a A.N.S.F. promover iniciativas por parte del Gestor de Infraestructura para adaptar el Sistema de Gestión de la Seguridad en lo relativo a las actividades de los Jefe de Sección de Obras y Jefe de Zona IS.",
+  "Se recomienda al Gestor de Infraestructura identificar procedimientos que garanticen intervenciones resolutivas ante discrepancias técnicas, anomalías o criticidades detectadas en la infraestructura.",
+  "Se recomienda al Gestor de Infraestructura identificar e proteger inmediatamente las zonas afectadas por accidentes o incidentes para permitir mediciones precisas y puntualísimas con la máxima celeridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

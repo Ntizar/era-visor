@@ -1,0 +1,42 @@
+{
+ "id": "de-md-133-willroth-montabaur-12-10-18",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2018/133_Willroth_-_Montabaur_12-10-18.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-10/005-3323",
+ "titulo": "Incendio de vehículo ICE 3 en transformador principal cerca del puesto de enlace Willroth-Montabaur",
+ "fecha_suceso": "2018-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Puesto de enlace Willroth -Montabaur",
+  "provincia": null,
+  "pk": "62,0",
+  "linea": "2690",
+  "texto": "PK 62,0, línea 2690, próximo al puesto de enlace Willroth-Montabaur"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "EIBO öF Colonia-Reno-Main (KRM) Norte"
+ ],
+ "resumen": "El 12 de octubre de 2018, el tren ICE 511 (unidad BR 403, ICE 3) experimentó un incendio en el coche 93 80 5403 626-5, originado por un cortocircuito en el transformador principal Tz 326. La causa primaria fue la rotura por fatiga de una barra de tracción, lo que permitió movimientos relativos que dañaron el aislamiento entre espiras y provocaron un cortocircuito intermitente. El consiguiente aumento de presión en el depósito del transformador rompió la buje de paso de resina de fundición del pararrayos, permitiendo la salida de aceite al exterior que se incendió.",
+ "causa_directa": "La rotura por fatiga de una barra de tracción (Ø 24 mm) en el transformador principal permitió movimientos relativos que dañaron el aislamiento entre espiras, produciendo un cortocircuito intermitente. El aumento repentino de presión de gas rompió la buje de paso de resina de fundición del pararrayos, dejando escapar aceite del transformador que se incendiò en la zona del pararrayos.",
+ "causas_sistemicas": "Las roscas de las barras de tracción con Ø 24 mm no se laminaron según plano sino que se cortaron, careciendo del endurecimiento por trabajo en frío inhibitorio de grietas. El concepto de protección contra incendios del ICE 3 no contemplaba escenarios de incendio en la zona bajo el piso ni dispositivos de detección de incendios en el área del transformador principal. La posición del pararrayos montado lateralmente al depósito del transformador (diferente a otras series ICE donde está en el techo) constituyó una fuente potencial de peligro adicional. La fragilidad del material de la buje de paso (resina de fundición) contribuyó a la pérdida de estanqueidad.",
+ "recomendaciones": [
+  "Sustituir la buje de paso de resina de fundida por un material más resistente — Destinatario: DB Fernverkehr AG",
+  "Revisar el lugar de instalación del pararrayos (actualmente bajo el piso en el transformador principal) y modificarlo en consecuencia — Destinatario: DB Fernverkehr AG",
+  "Ampliar el concepto de protección contra incendios del ICE 3 con posibles escenarios de incendio en la zona bajo el piso — Destinatario: DB Fernverkehr AG"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

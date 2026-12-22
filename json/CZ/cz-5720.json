@@ -1,0 +1,38 @@
+{
+ "id": "cz-5720",
+ "pais": "CZ",
+ "erail_id": "CZ-5720",
+ "md_es": "md-es/CZ/2018/CZ 26.07.2018 ZZ_Brno_hl._n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2647/2018/DI",
+ "titulo": "Daño en la salud del maquinista del tren Ex 476 por descarga eléctrica en el enchufe de calefacción en la estación Brno hl. n.",
+ "fecha_suceso": "2018-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Brno hl. n.",
+  "provincia": null,
+  "pk": "143,500",
+  "linea": "Lanžhot frontera estatal – Brno hl. n.",
+  "texto": "Estación ferroviaria Brno hl. n., vía de estación n.º 3"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 26 de julio de 2018 a las 2:36 h, el maquinista del tren expreso Ex 476 sufrió una descarga eléctrica al manipular el enchufe de calefacción del tren de la HDV 380.013-3 que se encontraba en modo «aparcamiento activo». El maquinista introdujo deliberadamente la mano izquierda en el interior del enchufe, provocando un cortocircuito entre el rosetón de contacto interno y la carcasa exterior puesta a tierra. Como resultado, sufrió quemaduras en dos dedos de la mano izquierda. El peritaje desmintió la declaración del maquinista sobre una supuesta pérdida de equilibrio, confirmando mediante imágenes de cámara de seguridad que la acción fue deliberada.",
+ "causa_directa": "Manipulación no autorizada del enchufe de calefacción del tren de la HDV 380.013-3 en modo «aparcamiento activo» por parte del maquinista del tren Ex 476.",
+ "causas_sistemicas": "Negligencia del maquinista al inspeccionar el vehículo ferroviario de tracción al incorporarse al tren Ex 476. Se detectó además una infracción del Reglamento de explotación por parte del maquinista saliente, que no entregó las llaves de la HDV en la oficina del jefe de taller.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2018-07-26",
+ "titulo_erail": "Accident to persons caused by RS in motion, 26-07-18, Brno hlavní nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "Brno hlavní nádraÅ¾í station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

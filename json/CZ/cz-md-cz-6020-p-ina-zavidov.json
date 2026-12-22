@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-6020-p-ina-zavidov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2019/CZ-6020 Příčina - Zavidov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2578/2019/DI",
+ "titulo": "Colisión del tren regional Os 17750 con una furgoneta y descarrilamiento en el paso a nivel P1735 entre Lubná y Zavidov",
+ "fecha_suceso": "2019-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "8,544",
+  "linea": "Rakovník – Mladotice",
+  "texto": "vía férrea categoría regional, entre los puntos de tráfico D3 Lubná y Zavidov, paso a nivel P1735 en el pk 8,544"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de julio de 2019 a las 15:14 h, el tren regional de pasajeros Os 17750 colisionó con una furgoneta en el paso a nivel P1735 entre los puntos de tráfico D3 Lubná y Zavidov, en la línea Rakovník – Mladotice (pk 8,544). Como consecuencia de la colisión, el tren descarriló. El resultado fue 1 fallecido y 7 heridos, con daños totales estimados en 5 200 000 CZK. La causa inmediata fue la entrada no autorizada de la furgoneta en el paso a nivel mientras se emitía la advertencia lumínica y acústica del dispositivo de seguridad.",
+ "causa_directa": "Entrada no autorizada de la furgoneta en el paso a nivel P1735 en el momento en que se aproximaba el tren Os 17750 y se estaba emitiendo la advertencia lumínica y acústica por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia lumínica y acústica del dispositivo de seguridad del paso a nivel por parte del conductor de la furgoneta; actuación del conductor de la furgoneta ante el paso a nivel sin la debida cautela. No se detectó ninguna causa sistémica derivada del marco jurídico o del sistema de garantía de la seguridad.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar medida para garantizar la ejecución de todas las recomendaciones de seguridad previas de la Inspección Ferroviaria, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyecte, instale y apruebe el dispositivo de seguridad lumínico complementado con barreras.",
+  "A la Autoridad Ferroviaria: adoptar medida para dotar al paso a nivel P1735 de barreras que reduzcan la probabilidad de que el conductor acceda al paso a nivel cuando no responda a la señalización luminosa de alerta.",
+  "Al Ayuntamiento de Rakovník (autoridad administrativa de carreteras de clase II): dotar de fondo retroreflectante amarillo-verde las señales verticales de tráfico A 31a, A 30, A 31b y A 31c situadas antes del paso a nivel P1735 en ambos sentidos, para resaltarlas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-07-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

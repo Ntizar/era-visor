@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-120506-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-120506-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0020/2006",
+ "titulo": "Arrollamiento de peatón en paso a nivel del PK 494,403 de la línea Santander-Palencia en Renedo (Cantabria)",
+ "fecha_suceso": "2006-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Renedo",
+  "provincia": "Cantabria",
+  "pk": "494,403",
+  "linea": "160 Santander-Palencia",
+  "texto": "Paso a nivel de clase C sito en P.K. 494,403, intersección con carretera CA 321 de Renedo a Puente Arce, municipio de Piélagos, vía única electrificada"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE"
+ ],
+ "resumen": "El 12 de mayo de 2006, el tren de Grandes Líneas nº 61 de RENFE (locomotora 252.029) arrolló mortalmente a un varón que cruzaba indebidamente el paso a nivel de clase C del PK 494,403 de la línea Santander-Palencia, en término municipal de Piélagos (Cantabria). La víctima ignoró las señales luminosas peatonales de prohibición de paso y las barreras abatidas. El companion de la víctima había cruzado ya el paso y esperaba al otro lado. El tren circulaba a 92 km/h, por debajo de los 100 km/h permitidos, y el maquinista superó el control de alcoholemia con resultado negativo.",
+ "causa_directa": "La víctima se dispuso a cruzar las vías haciendo caso omiso de la indicación de las señales luminosas peatonales que indicaban la prohibición de pasar, estando las barreras abatidas por el paso del tren 61.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A ADIF: acelerar los trámites para la redacción del proyecto y las obras de supresión de ambos pasos a nivel (PK 494,174 y PK 494,620) en el municipio de Piélagos, concentrándolos en uno solo, dado que el segundo se encuentra dentro del Convenio de supresión de pasos a nivel con el Gobierno de Cantabria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-05-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

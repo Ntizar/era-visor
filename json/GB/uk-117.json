@@ -1,0 +1,49 @@
+{
+ "id": "uk-117",
+ "pais": "GB",
+ "erail_id": "UK-117",
+ "md_es": "md-es/UK/2006/070703_R222007_BronwyddArms_19072006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "22/2007",
+ "titulo": "Accidente mortal de un guardafrenos atrapado entre vagones en la estación de Bronwydd Arms, Ferrocarril de Gwili",
+ "fecha_suceso": "2006-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bronwydd Arms",
+  "provincia": "Carmarthen",
+  "pk": null,
+  "linea": "Gwili Railway (Carmarthen–Aberystwyth)",
+  "texto": "Estación de Bronwydd Arms, a unas 2 millas al norte de Carmarthen, línea patrimonial de vía única"
+ },
+ "entidades": [
+  "Gwili Railway Company Ltd"
+ ],
+ "resumen": "Un guardafrenos voluntario del Ferrocarril de Gwili quedó atrapado entre dos vagones mientras se realizaba una maniobra de enganche en la estación de Bronwydd Arms el 19 de julio de 2006. El maquinista movió un vagón para engancharlo a otros estacionados debido a una mala interpretación de las señales manuales entre el maquinista y el fogonero que actuaba como maniobrador. Al mismo tiempo, el guardafrenos se introdujo entre los vagones creyendo que los vehículos no se moverían. Las lesiones fueron tan graves que falleció en el hospital ese mismo día.",
+ "causa_directa": "Mala interpretación de las señales manuales de maniobras entre el maquinista y el fogonero de servicio, lo que provocó que el maquinista moviera un vagón para engancharlo; al mismo tiempo, el guardafrenos se introdujo entre los vagones creyendo que los vehículos no se moverían.",
+ "causas_sistemicas": "Falta de supervisión operativa el día del accidente; el fogonero asumió funciones de maniobrador sin informar positivamente al guardafrenos; el fogonero asignado no se presentó y se llamó a un sustituto; costumbre de voluntarios realizando múltiples tareas sin entendimiento claro de sus límites; deficiencias en la organización de gestión de seguridad y su aplicación en el ferrocarril.",
+ "recomendaciones": [
+  "Identificación positiva del maniobrador",
+  "Transferencia de la responsabilidad de las maniobras durante las maniobras",
+  "Supervisión en tiempo real de las operaciones",
+  "Revisión de las normas vigentes en el Ferrocarril de Gwili",
+  "Revisión de los estándares médicos en los Ferrocarriles Patrimoniales",
+  "Mejora de los procesos de gestión y administrativos relacionados con los estándares operativos en el Ferrocarril de Gwili"
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-07-19",
+ "titulo_erail": "Accident to persons caused by RS in motion, 19/07/2006, Bronwydd Arms Station (United Kingdom)",
+ "ubicacion_erail": "Bronwydd Arms Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8921567,
+ "lng": -4.3007353,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bronwydd Arms",
+ "estacion": "Bronwydd Arms"
+}

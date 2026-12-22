@@ -1,0 +1,40 @@
+{
+ "id": "es-5023",
+ "pais": "ES",
+ "erail_id": "ES-5023",
+ "md_es": "md-es/ES/2016/ES 25.01.2016 170331-160125-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0004/2016",
+ "titulo": "Conato de colisión por alcance en la estación de Elx Parc (Alicante) por rebase indebido de señales en parada",
+ "fecha_suceso": "2016-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Elx Parc",
+  "provincia": "Alicante",
+  "pk": "20+094",
+  "linea": "336 El Reguerón – Alacant Terminal",
+  "texto": "Señal E1 (PK 20+094) y señal R1 (PK 20+346), tramo S. Isidro-Albater – Sant Gabriel, vía única, sentido Alicante"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Viajeros",
+  "Acciona",
+  "Ferrovial"
+ ],
+ "resumen": "El 25 de enero de 2016 a las 23:29 h, en la estación de Elx Parc (Alicante), el tren de mantenimiento de infraestructura EM485, formado por una perfiladora y una bateadora, rebasó indebidamente la señal de entrada E1 y la de retroceso R1, ambas en indicación de parada, produciéndose un conato de colisión por alcance con el tren de viajeros 10171 de Renfe Viajeros que estaba estacionado en la vía 1. No se produjeron víctimas ni daños materiales. El incidente se debió a un fallo humano del personal de conducción del tren EM485, concretamente a una falta de atención.",
+ "causa_directa": "Fallo humano del personal de conducción del tren EM485 por falta de atención, dando lugar al rebase indebido de la señal de entrada E1 y de la de retroceso R1, que se encontraban ambas en indicación de parada, y al consecuente incumplimiento reglamentario.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-01-25",
+ "titulo_erail": "Spad, 25-01-16, Els-Park station (Elchje) (Spain)",
+ "ubicacion_erail": "Els-Park station (Elchje)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

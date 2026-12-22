@@ -1,0 +1,45 @@
+{
+ "id": "uk-1211",
+ "pais": "GB",
+ "erail_id": "UK-1211",
+ "md_es": "md-es/UK/2011/120830_R182012_Princes_St_Gardens_27072011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2012",
+ "titulo": "Descarrilamiento de un tren de pasajeros vacío en los desvíos 167B, Princes Street Gardens, Edimburgo",
+ "fecha_suceso": "2011-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Edimburgo Waverley",
+  "provincia": null,
+  "pk": "0 millas 792 yardas (punto de referencia en la estación de Edimburgo Waverley)",
+  "linea": null,
+  "texto": "Desvíos 167B entre los túneles de Haymarket y Mound, zona de Princes Street Gardens, en aproximación a la estación de Edimburgo Waverley, vía Y"
+ },
+ "entidades": [
+  "Network Rail",
+  "First ScotRail",
+  "Porterbrook Leasing Company"
+ ],
+ "resumen": "El 27 de julio de 2011, un tren de pasajeros vacío (tren 5P37) que realizaba el servicio de material rodante desde Cowdenbeath a Edimburgo Waverley descarriló al transitar por los desvíos 167B a unos 30 km/h. El bogie delantero del tercer coche descarriló y circuló descarrilado durante aproximadamente 110 metros. El maquinista y el revisor resultaron ilesos. La investigación determinó que la primera rueda que descarriló trepó sobre el carril de aguja móvil izquierdo, posiblemente debido a un ángulo inadecuado del carril de aguja favorecido por un aumento de la fricción.",
+ "causa_directa": "El ángulo del carril de aguja izquierdo, posiblemente favorecido por un aumento de la fricción, permitió que la rueda trepara sobre el carril de aguja sin ser guiada correctamente hacia la ruta correcta.",
+ "causas_sistemicas": "La práctica local de mantener los desvíos dentro de los límites de seguridad y la falta de orientación sobre cuándo un carril de aguja es irreparable por rectificado fueron factores subyacentes. La evaluación previa de la reparación, que podría haber identificado la idoneidad del carril de aguja para la reparación por rectificado, no se llevó a cabo. Tres días antes del accidente se había identificado que el carril de aguja izquierdo tenía el potencial de causar un descarrilamiento, pero permaneció en servicio tras una inspección posterior.",
+ "recomendaciones": [
+  "A Network Rail: provisión de límites de intervención de mantenimiento en los desvíos",
+  "A Network Rail: revisar la norma correspondiente para garantizar que aborda todos los posibles mecanismos de descarrilamiento en los desvíos y aclarar sus requisitos",
+  "A Network Rail: desarrollo de un método más preciso para medir el ángulo de los carriles de aguja",
+  "A Network Rail: mayor uso de lubricación automática en los desvíos vulnerables al desgaste",
+  "A Network Rail: revisar y abordar la recurrencia de factores en este accidente que fueron identificados previamente por el RAIB en investigaciones de descarrilamientos similares"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-07-27",
+ "titulo_erail": "Train derailment, 27/07/2011, Princes Street Gardens, Edinburgh (United Kingdom)",
+ "ubicacion_erail": "Princes Street Gardens, Edinburgh",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

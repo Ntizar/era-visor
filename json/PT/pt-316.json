@@ -1,0 +1,43 @@
+{
+ "id": "pt-316",
+ "pais": "PT",
+ "erail_id": "PT-316",
+ "md_es": "md-es/PT/2007/RF_F2020_08_PT_316_18082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070818",
+ "titulo": "Colisión de tren con vehículo ligero en paso a nivel 347,716 (Linha do Algarve), cerca de Olhão, el 18 de agosto de 2007",
+ "fecha_suceso": "2007-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Olhão",
+  "provincia": null,
+  "pk": "347,716",
+  "linea": "Linha do Algarve",
+  "texto": "Paso a nivel pasivo en el Pk 347,716 entre la estación de Olhão y el apeadero de Bom João, lugar de Torrejão, parroquia de Pechão, municipio de Olhão"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 18 de agosto de 2007 a las 14:13, el tren regional de pasajeros n.º 5718 con destino Faro colisionó con un vehículo ligero en el paso a nivel pasivo del Pk 347,716 de la Linha do Algarve, cerca de Olhão. El vehículo se acercó al paso a nivel sin detenerse ante la señal STOP y entró en él poco antes de que el tren lo alcanzara. La colisión se produjo en la zona lateral izquierda del automóvil, que fue proyectado hacia el lado izquierdo respecto al sentido de marcha del tren. El tren recorrió unos 350 m tras la colisión hasta detenerse. Se registraron dos heridos leves en la tripulación y daños materiales en el vehículo.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El proceso fue abierto por el INTF; GPIAAF cerró el expediente con informe factual sin análisis de causas debido a lagunas del proceso original, el tiempo transcurrido y la no configuración como accidente grave. El paso a nivel ha sido reclasificado actualmente como tipo C con aviso luminoso y acústico automático y barreras semicerradas.",
+ "fecha": "2007-08-18",
+ "titulo_erail": "Level crossing accident, 18/08/2007, Level crossing with good visibility located close to residential area (Portugal)",
+ "ubicacion_erail": "Level crossing with good visibility located close to residential area",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 37.0303304,
+ "lng": -7.8399534,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Olhão",
+ "estacion": "Olhão"
+}

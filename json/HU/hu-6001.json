@@ -1,0 +1,43 @@
+{
+ "id": "hu-6001",
+ "pais": "HU",
+ "erail_id": "HU-6001",
+ "md_es": "md-es/HU/2019/HU-6001 - 2019-0637-5_Gyorszabadhegy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0637-5",
+ "titulo": "Atropellamiento de trabajador ferroviario por tren regional en la estación de Győrszabadhegy (Hungría)",
+ "fecha_suceso": "2019-06-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Győrszabadhegy",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Sector de agujas de fondo de la estación de Győrszabadhegy (3 agujas)"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "Dos trabajadores de instalaciones de enclavamiento realizaban trabajos de taladrado de carriles aislantes invadiendo el gálibo de una vía en servicio en la estación de Győrszabadhegy, sin corte de vía. El maquinista del tren regional 9292 no percibió a los trabajadores en el momento oportuno y los atropelló, hiriendo gravemente a uno de ellos. Los trabajadores no eran conscientes del tren que se aproximaba y el vigilante designado también estaba realizando tareas efectivas, dejando la función de vigilancia sin cubrir adecuadamente.",
+ "causa_directa": "Los trabajadores no tenían conocimiento del tren que se aproximaba y el obligado a la vigilancia no lo percibió; el maquinista no percibió en el momento oportuno a los trabajadores en vía.",
+ "causas_sistemicas": "Las normas no exigen notificar al maquinista sobre este tipo de trabajos ni cubrir el área con señal. Los carriles no fueron taladrados previamente en fábrica. El trabajo no se programó en franjas horarias libres entre trenes. La plantilla insuficiente impidió asignar tres personas al trabajo. Las medidas de protección desproporcionadas respecto al riesgo tienden a ser omitidas por el personal.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2019-06-17",
+ "titulo_erail": "Accident to persons caused by RS in motion, 17-06-19, Gyorszabadhegy (Hungary)",
+ "ubicacion_erail": "Gyorszabadhegy",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631158,
+ "lng": 17.6480807,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Győrszabadhegy",
+ "estacion": "Győrszabadhegy"
+}

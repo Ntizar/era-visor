@@ -1,0 +1,48 @@
+{
+ "id": "gb-md-2010-08-18-r142010-wigan-north-western-25082009",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2009/2010-08-18-R142010-Wigan_North_Western_25082009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "14/2010",
+ "titulo": "Descarrilamiento de un vagón portcontenedores en la estación de Wigan North Western, Reino Unido",
+ "fecha_suceso": "2009-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wigan North Western",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ruta London and North Western",
+  "texto": "Lazo de subida al norte de la estación de Wigan North Western, curva a izquierda hacia el andén 1, en transición entre raíl UIC60 y BS113A"
+ },
+ "entidades": [
+  "DB Schenker",
+  "Network Rail"
+ ],
+ "resumen": "El 25 de agosto de 2009, el tren de contenedores 4M67, que viajaba de Mossend (Glasgow) a Mánchester y Birmingham, descarriló al aproximarse a la estación de Wigan North Western. El bogie delantero del vagón portcontenedores vacío n.º 610117 descarriló a baja velocidad (12 km/h) mientras atravesaba una curva cerrada hacia el andén 1. Nadie resultó herido y los daños fueron leves. La vía estuvo cerrada durante 24 horas para las reparaciones.",
+ "causa_directa": "El borde de la rueda delantera derecha del bogie delantero del vagón 610117 trepó sobre el raíl derecho en el punto donde la sección cambiaba de UIC60 a BS113A.",
+ "causas_sistemicas": "La vía se había instalado con un radio mínimo de 140 metros sin colocar un raíl de guarda; el vagón tenía una torsión en su bastidor no compensada correctamente; el proceso de inspección de vía de Network Rail no identificó que la alineación y los componentes no se ajustaban al diseño; el plan de mantenimiento de DB Schenker no especificaba cómo corregir la torsión del bastidor en vagones FCA.",
+ "recomendaciones": [
+  "DB Schenker debe establecer un sistema para evaluar y mitigar el riesgo derivado de bastidores torsionados en vagones de contenedores, incluyendo la actualización del procedimiento EI WF/81 para reflejar los tipos de vagón aplicables y aclarar dónde deben colocarse las calzas.",
+  "Network Rail debe comprobar, sobre una base de riesgo, otros lugares donde WCRM S&C Alliance haya instalado vía para verificar que ha sido diseñada e instalada correctamente, e implementar acciones correctivas donde sea necesario.",
+  "Network Rail debe actualizar sus procesos de gestión de vía para incluir comprobaciones de que los componentes de fijación de raíl son del tipo correcto para la combinación particular de raíl y traviesa.",
+  "Network Rail debe actualizar su proceso de gestión de la información de registro de vía para gestionar la variación de la anchura de vía y emitir orientación al personal sobre las acciones mínimas a tomar en cada nivel de alarma."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-08-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.5429736,
+ "lng": -2.632054,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wigan North Western",
+ "estacion": "Wigan North Western"
+}

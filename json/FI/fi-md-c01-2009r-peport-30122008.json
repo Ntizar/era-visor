@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c01-2009r-peport-30122008",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C01_2009R_Peport_30122008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C1/2009R",
+ "titulo": "Defecto de seguridad detectado en la supervisión del tráfico de trenes el 30.12.2008 en Korvensuo, línea Kerava–Lahti",
+ "fecha_suceso": "2008-12-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Korvensuo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kerava–Lahti",
+  "texto": "Korvensuo–Haarajoki, tramo de línea Kerava–Hakosilta"
+ },
+ "entidades": [
+  "Thales"
+ ],
+ "resumen": "El 30 de diciembre de 2008 se detectó un problema de seguridad en Korvensuo (Finlandia). Los maquinistas informaron que recibían información restrictiva del equipo de control de tráfico del tren (JKV/ATP): el semáforo de aproximación mostraba indicación de espera-parada, aunque la baliza del semáforo anterior había transmitido información previa de que podía circular a la máxima velocidad permitida. La causa fue la instalación de una versión obsoleta de tarjeta en el módulo IM del aparato de enclavamiento de Haarajoki, correspondiente a la transmisión de datos entre los aparatos de enclavamiento de Haarajoki y Korvensuo. Se impuso temporalmente una limitación de 80 km/h y se sustituyó la tarjeta el 5 de enero de 2009.",
+ "causa_directa": "Se instaló una versión antigua de tarjeta en el módulo IM (ordenador del aparato de enclavamiento) de la transmisión de datos entre los aparatos de enclavamiento de Haarajoki y Korvensuo, porque la versión del programa no se verificó antes de instalar la tarjeta.",
+ "causas_sistemicas": "El equipo de verificación no estaba disponible debido al traslado de la oficina. La versión de la tarjeta tampoco estaba marcada con suficiente claridad, lo que facilitó la instalación de la tarjeta equivocada.",
+ "recomendaciones": [
+  "Que las verificaciones de las obras de modificación y reparación de los aparatos de enclavamiento y su documentación se realicen bajo supervisión.",
+  "Que se haga hincapié en la importancia de las verificaciones en la formación del personal de mantenimiento de los aparatos de enclavamiento.",
+  "Que la actualidad de los componentes debería marcarse con precisión.",
+  "Que se verifique el conocimiento del personal sobre las distintas versiones en relación con las actuaciones de mantenimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-12-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "de-md-129-basel-bad-rbf-18-12-16",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2016/129_Basel_Bad_Rbf_18-12-16.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-12/006-3323",
+ "titulo": "Colisión del tren DGS 43615 con vagón cisterna estacionado en la aguja W 104 de la estación de clasificación Basel Bad Rbf",
+ "fecha_suceso": "2016-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Basel Bad Rbf",
+  "provincia": null,
+  "pk": "1,6",
+  "linea": null,
+  "texto": "Entrada a la vía A 53, aguja W 104, sector Stw 6, estación de clasificación de Basilea Bad"
+ },
+ "entidades": [
+  "SBB Cargo Deutschland AG",
+  "DB Cargo AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 18.12.2016 a las 14:03 h, el tren de viajeros DGS 43615 (Freiburg Gbf – Novara) colisionó en la entrada a la vía A 53 de la estación de clasificación de Basel Bad Rbf con un vagón cisterna del tren EZ 45023 que había estacionado el día anterior y cuyo último vagón no se encontraba libre de límites de maniobra sobre la aguja W 104. Cinco personas resultaron heridas leves en el coche de viajeros del DGS 43615. Se produjo daño material menor en los vehículos y las vías A 1–A 13 y A 53–A 54 estuvieron cerradas durante más de tres horas.",
+ "causa_directa": "La causa fue la insuficiente comprobación y aseguramiento de la ruta por parte del jefe de servicio de maniobras (Fdl) en la casa de señales Stw 6. El Fdl no detectó que el último vagón del EZ 45023 seguía situado sobre la aguja W 104 sin estar libre de límites de maniobra, y la comprobación de la vía para la entrada del DGS 43615 se realizó de forma incompleta.",
+ "causas_sistemicas": "Las disposiciones del libro de estaciones sobre la comprobación de vía indirecta permanente no correspondían plenamente a la Ril 408.0231. Los paneles de ocupación de vías se utilizaban como sustituto inadecuado de la colocación de topes auxiliares prescrita. La visibilidad limitada por otro tren estacionado y condiciones meteorológicas adversas dificultó la detección visual. No se encontró supervisión ni corrección por parte de responsables sobre estas prácticas.",
+ "recomendaciones": [
+  "El Fdl implicado no ha vuelto a ser empleado como Fdl en Stw hasta nuevo aviso.",
+  "Se impartió formación especial sobre «Comprobación de la vía» al Fdl afectado.",
+  "El tema «Introducción de la comprobación de la vía indirecta» se abordará en los controles operativos.",
+  "Las casas de señales Stw 6 y Stw 7 fueron sustituidas por el Centro de Mando Electrónico de Basel Bad Rbf (en servicio desde 18.08.2018), eliminando la necesidad de comprobación visual de vías."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-12-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

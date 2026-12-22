@@ -1,0 +1,40 @@
+{
+ "id": "de-4093",
+ "pais": "DE",
+ "erail_id": "DE-4093",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht-02.09.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-09/002-3323",
+ "titulo": "Colisión entre tren de bloqueo y tractor agrícola en paso a nivel sin protección técnica de Kirchhain",
+ "fecha_suceso": "2014-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Schweinsberg Anst Kirchhain",
+  "provincia": null,
+  "pk": "18,103",
+  "linea": "Kirchhain – Nieder Ofleiden (línea 3950)",
+  "texto": "Paso a nivel sin protección técnica en el pk 18,103 de la línea 3950, sentido Kirchhain – Nieder Ofleiden"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB AG"
+ ],
+ "resumen": "Un tren de bloqueo (locomotora 261 079-8) que realizaba el recorrido Kirchhain – Nieder Ofleiden colisionó con un tractor agrícola con remolque en el paso a nivel sin protección técnica del pk 18,103. El conductor del tractor no percibió las señales acústicas emitidas por el tren ni respetó la prioridad ferroviaria indicada por las cruces de San Andrés. El conductor del tractor resultó levemente herido y fue trasladado al hospital. La línea permaneció cerrada desde las 11:04 hasta las 14:18 h para las intervenciones de rescate.",
+ "causa_directa": "El conductor de la máquina agrícola no hizo caso de varias señales de silbato de la maniobradora ni de la cruz de San Andrés que aseguraba el paso a nivel, y al acercarse tampoco advirtió el tren de bloqueo que se aproximaba.",
+ "causas_sistemicas": "La protección mediante señales acústicas (§ 11 abs. 7 EBO, disposiciones de 1967) es cuestionada científicamente: la atenuación geométrica del sonido, el aislamiento acústico de las máquinas agrícolas modernas y los ruidos del propio motor pueden impedir la percepción de las señales. La emisión de silbato depende del conductor del tren y no existe seguridad de señalización sobre su lugar y duración exactos. Además, el volumen real de tráfico en el paso a nivel era superior al registrado en el recuento de tráfico de 2012, lo que evidencia la necesidad de directrices obligatorias para recuentos de tráfico tras choques.",
+ "recomendaciones": [
+  "Revisar las directrices para la realización de recuentos de tráfico en pasos a nivel y formular directrices obligatorias basadas en el tiempo y el motivo (producción de un choque). Destinatario: gestor de infraestructura / autoridad competente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-09-02",
+ "titulo_erail": "Level crossing accident, 02-09-14, Schweinsberg Anst - Kirchhain (Germany)",
+ "ubicacion_erail": "Schweinsberg Anst - Kirchhain",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

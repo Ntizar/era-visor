@@ -1,0 +1,47 @@
+{
+ "id": "cz-6005",
+ "pais": "CZ",
+ "erail_id": "CZ-6005",
+ "md_es": "md-es/CZ/2019/CZ-6005_Vysoke Myto.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2441/2019/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 15048 en el puesto de mando de tráfico D3 Vysoké Mýto",
+ "fecha_suceso": "2019-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "D3 Vysoké Mýto",
+  "provincia": null,
+  "pk": "7,4945",
+  "linea": "Choceň – Litomyšl",
+  "texto": "Vía férrea categoría regional Choceň – Litomyšl, desvío n.º 1 del puesto de mando de tráfico D3 Vysoké Mýto, pk 7,489 (punto del descarrilamiento en pk 7,4945)"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 28 de junio de 2019 a las 12:51 h, el tren regional de pasajeros Os 15048 circuló sin circulación asegurada y descarrilló en el desvío n.º 1 del puesto de mando de tráfico D3 Vysoké Mýto, en la línea Choceň – Litomyšl. El conductor en formación no respetó la indicación de la señal luminosa del desvío con enclavamiento autorretornante Sv1, que no indicaba la señal «Circulación asegurada», y continuó la marcha por el desvío. El conductor supervisor toleró este método de circulación basado en la premisa errónea de que la señal indicaría «Circulación asegurada». No se produjeron daños personales; el daño total ascendió a 454 361 CZK.",
+ "causa_directa": "No respetar la indicación del gestor de la vía dada por la señal luminosa del desvío con mecanismo de restablecimiento automático Sv1 del puesto de mando de tráfico D3 Vysoké Mýto, la cual no indicaba la señal «Circulación asegurada».",
+ "causas_sistemicas": "La causa fundamental fue la no detención del tren Os 15048 antes del desvío n.º 1 y la no comprobación de su correcta conmutación. Se detectaron deficiencias del gestor de infraestructura SŽDC en el mantenimiento del desvío n.º 1 (separación de lengüeta fuera de límites, falta de mediciones de resistencia de conmutación en 12 meses, explotación del UTZ sin certificado de aptitud vigente). También se constató que el transportista ČD no intervino activamente el conductor supervisor ante la situación de amenaza inminente.",
+ "recomendaciones": [
+  "Al Organismo Ferroviario (Drážní úřad): garantizar que en los desvíos con enclavamiento autorretornante en vías con gestión simplificada del transporte ferroviario, la señal activa «Circulación asegurada» se complemente con una señal activa que prohíba la circulación cuando el desvío no esté correctamente conmutado en la posición de prioridad.",
+  "Al Organismo Ferroviario (Drážní úřad): modificar (ampliar) el método existente de adquisición de conocimientos básicos para maquinistas, incluyendo formación obligatoria en resolución de situaciones de emergencia práctica antes del inicio de la formación práctica de conducción al mando de un tren.",
+  "Al Organismo Ferroviario (Drážní úřad): trasladar la válvula del freno de emergencia en la cabina de los vehículos ferroviarios series 814 y 914 desde el lado derecho de la consola de mando, o instalar una válvula duplicada accesible para la segunda persona en la cabina."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-28",
+ "titulo_erail": "Train derailment, 28-06-19, Vysoké Mýto operating control point (Czech Republic)",
+ "ubicacion_erail": "Vysoké Mýto operating control point",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9555904,
+ "lng": 16.1469854,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vysoké Mýto",
+ "estacion": "Vysoké Mýto"
+}

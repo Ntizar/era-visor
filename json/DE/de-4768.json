@@ -1,0 +1,38 @@
+{
+ "id": "de-4768",
+ "pais": "DE",
+ "erail_id": "DE-4768",
+ "md_es": "md-es/DE/2015/Untersuchungsbericht-15.04.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-04/004-3323",
+ "titulo": "Colisión en Karlsruhe Gbf entre tren de mercancías y grupo de vagones desprendido por falta de aseguramiento",
+ "fecha_suceso": "2015-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Karlsruhe Gbf",
+  "provincia": null,
+  "pk": "0,780",
+  "linea": "Línea de circunvalación de mercancías de Karlsruhe",
+  "texto": "Vía 104, cambio de aguja 41W809, km 0,780"
+ },
+ "entidades": [
+  "SBB Cargo GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 15 de abril de 2015 a las 18:34 h, el tren de mercancías DGS 43014 de SBB Cargo, al entrar en la vía 104 de la estación Karlsruhe Gbf, colisionó con un grupo de seis vagones (cinco cargados y un cisterna vacío con mercancías peligrosas) que se había desprendido de la vía 103. Los vagones se habían estacionado previamente sin acoplar entre sí y sin freno de estacionamiento aplicado, solo con freno de aire. La colisión dañó gravemente el vagón cisterna vacío y los cuatro últimos vagones del tren, pero no hubo descarrilamiento ni fuga de sustancias peligrosas.",
+ "causa_directa": "Infracción de la VDV Schrift 757 Parte B en relación con la Ril 408.0811 apart. 2 y ss., al no acoplarse los vehículos antes de moverlos conjuntamente. Además, se infringió la Ril 408.0821 sección 4 (1), ya que el jefe de maniobras se encontraba sobre la locomotora empujando y no pudo observar constantemente el itinerario.",
+ "causas_sistemicas": "El jefe de maniobras del turno temprano L1 estacionó los vagones solo 'en aire' (freno de aire) sin aplicar freno de estacionamiento, infringiendo la Ril 915.0107 Módulo 8 (5), asumiendo erróneamente que los vagones serían movidos inmediatamente tras el relevo de turno. El jefe de maniobras del turno tardío L2 no acopló los grupos de vagones antes de la maniobra de empuje y no se posicionó correctamente para garantizar la observación continua del itinerario.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El jefe de maniobras del turno tardío L2 fue retirado de servicio tras el suceso hasta completar una formación complementaria.",
+ "fecha": "2015-04-15",
+ "titulo_erail": "Trains collision, 15-04-15, Karlsruhe Gbf (Germany)",
+ "ubicacion_erail": "Karlsruhe Gbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

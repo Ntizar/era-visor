@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-131208-210409-ciaf-es-672",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-131208-210409-CIAF_ES-672.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0072/2008",
+ "titulo": "Arrollamiento de peatón en plena vía entre las estaciones de Vitoria y Alegría de Álava (Álava)",
+ "fecha_suceso": "2008-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Álava",
+  "pk": "494,315",
+  "linea": "100 Hendaya - Madrid",
+  "texto": "Plena vía, vía I, tramo recto entre las estaciones de Vitoria y Alegría de Álava, término municipal de Vitoria"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 13 de diciembre de 2008 a las 09:45, el tren de mercancías 93161 de Renfe Operadora, procedente de Vitoria en dirección Irún, arrolló mortalmente a un varón de 58 años que caminaba por el margen izquierdo de la vía, de espaldas al sentido de la marcha del tren y portando un paraguas. La víctima intentó cruzar la vía cuando el tren se aproximaba. El maquinista hizo uso del silbato y del freno de emergencia pero no pudo evitar el arrollamiento. El lugar está vallado y cuenta con pasarela peatonal y paso inferior carretero próximos.",
+ "causa_directa": "Invasión del gálibo por la víctima que caminaba por el margen izquierdo de la vía e intentó cruzarla cuando pasaba el tren 93161.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-12-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "be-md-be-28-01-2011-resume-pepinster",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/BE 28.01.2011 resume_Pepinster.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de viajeros en Pepinster (Bélgica) el 28 de enero de 2011",
+ "fecha_suceso": "2011-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pepinster",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 37",
+  "texto": "entre Olne y Pepinster, tramo con formaciones de puntos de aguja en S; tren E507 en vía B (vía contraria desviado por obras)"
+ },
+ "entidades": [
+  "SNCB"
+ ],
+ "resumen": "El tren de viajeros E507 (Ostende–Eupen), compuesto por 12 coches empujado por una locomotora tipo 13, circulaba por la vía B entre Olne y Pepinster como desvío temporal por obras. Al pasar los puntos de aguja en formación de S, el maquinista aceleró superando la limitación de 40 km/h (velocidad estimada de 42 km/h), lo que generó fuerzas laterales suficientes para provocar el levantamiento de ruedas y el descarrilamiento. El primer descarrilamiento afectó a los coches 10 y 11, con enganche defectuoso entre ellos. El coche 11 salió del perfil de la vía A y colisionó violentamente con el tren automotor E5280 detenido en la vía B, desacoplando el enganche entre coches 10 y 11 y activando un frenado de emergencia.",
+ "causa_directa": "La aceleración del tren durante el paso por los puntos de aguja en curva creó importantes fuerzas laterales que provocaron el levantamiento de las ruedas, pérdida de guiado y descarrilamiento. La velocidad era superior a la limitada (42 km/h en lugar de 40 km/h).",
+ "causas_sistemicas": "Enganche entre coches 10 y 11 no ajustado correctamente (demasiado estrecho por delante e insuficiente por detrás), lo que aumentó el riesgo de rotura de enganche. Amortiguadores antibalanceo del coche 10 montados incorrectamente. Doble normativa UIC/SNCB sobre anillos de separación sin control de presencia. Limitada formación sobre gestión de la aceleración tras panel de velocidad de referencia. Sistema de registro a bordo con margen de error en medición de velocidad. Ausencia de barreras de recuperación para que el conductor detecte un descarrilamiento.",
+ "recomendaciones": [
+  "Adoptar medidas para paliar los riesgos de descarrilamiento durante una aceleración en curva (puntos de aguja en unión)",
+  "Verificar la presencia y uniformidad de las instrucciones de montaje de amortiguadores antibalanceo mediante organismo independiente o sistema de calidad interno, según Especificaciones Técnicas de Interoperabilidad",
+  "Controlar los hábitos de los conductores en relación con las aceleraciones y reanudación de velocidad en función del panel de velocidad de referencia"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5680523,
+ "lng": 5.8066979,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pepinster",
+ "estacion": "Pepinster"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-2147",
+ "pais": "CZ",
+ "erail_id": "CZ-2147",
+ "md_es": "md-es/CZ/2013/ZZ_Odry-31032013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-955/2013/DI",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 13310 en la salida de la estación de Odry (República Checa)",
+ "fecha_suceso": "2013-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Odry",
+  "provincia": null,
+  "pk": "10,415",
+  "linea": "Suchdol nad Odrou – Budišov nad Budišovkou (línea 306C)",
+  "texto": "Estación de Odry, aguja n.º 7sv equipada con mecanismo de retorno automático, pk 10,415"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o. (SŽDC)",
+  "České dráhy, a. s. (ČD)"
+ ],
+ "resumen": "El 31 de marzo de 2013, el tren regional de pasajeros Os 13310 descarriló a 39 km/h al salir de la estación de Odry (línea 306C), concretamente en la aguja n.º 7sv equipada con mecanismo de retorno automático. La causa inmediata fue la no conmutación de la aguja a la posición terminal del sentido no preferente durante la circulación del tren. Un obstáculo de nieve y hielo entre la lengua desviada y el riel de apoyo impidió el correcto cambio de aguja. Las condiciones meteorológicas adversas (nieve con viento racheado) contribuyeron al suceso. No hubo daños personales; los daños materiales se estimaron en 65 495 Kč.",
+ "causa_directa": "No conmutación de la aguja n.º 7sv equipada con mecanismo de retorno automático a la posición terminal del sentido no preferente mediante la circulación del material rodante del tren Os 13310.",
+ "causas_sistemicas": "Ausencia de procedimientos que garanticen la eliminación de obstáculos (nieve, hielo, escarcha) del espacio entre la lengua desviada del sentido no preferente y el riel de apoyo de la aguja equipada con mecanismo de retorno automático, para garantizar el correcto funcionamiento del cambio de aguja durante la circulación del material rodante por la punta en sentido no preferente.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC: verificar la eficacia de los procedimientos para agujas ya equipadas con mecanismo de retorno automático, o completar los procedimientos para que siempre antes de la circulación en sentido no preferente se eliminen todos los obstáculos (nieve, hielo, escarcha) del espacio entre la lengua desviada y el riel de apoyo, garantizando el correcto funcionamiento de las partes móviles, su mando y aseguramiento en posiciones finales.",
+  "Al gestor de infraestructura SŽDC: antes de equipar otras agujas con mecanismo de retorno automático, implantar procedimientos que garanticen la eliminación de obstáculos y el correcto funcionamiento del cambio de dichas agujas en sentido no preferente.",
+  "A la Autoridad Ferroviaria checa: adoptar medidas propias para que estas recomendaciones se apliquen también en los demás gestores de infraestructura de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-03-31",
+ "titulo_erail": "Train derailment, 31.3.2013, Odry station (Czech Republic)",
+ "ubicacion_erail": "Odry station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6697525,
+ "lng": 17.8335676,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Odry",
+ "estacion": "Odry"
+}

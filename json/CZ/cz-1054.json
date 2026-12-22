@@ -1,0 +1,51 @@
+{
+ "id": "cz-1054",
+ "pais": "CZ",
+ "erail_id": "CZ-1054",
+ "md_es": "md-es/CZ/2010/Final-Report-Kamenne-Zehrovice-20122010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4360/2010/DI",
+ "titulo": "Colisión del tren regional Os 19702 con un elemento de maniobra detenido en la estación de Kamenné Žehrovice",
+ "fecha_suceso": "2010-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kamenné Žehrovice",
+  "provincia": null,
+  "pk": "33,855",
+  "linea": "Praha-Bubny – Rakovník",
+  "texto": "Estación de Kamenné Žehrovice, vía de estación n.º 1, pk 33,855"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros n.º 19702 se aproximaba a la estación de Kamenné Žehrovice y colisionó con un elemento de maniobra detenido en la vía de estación n.º 1. El suceso ocurrió el 20 de diciembre de 2010 a las 8:56 (hora local). Como consecuencia se registraron 1 lesión grave y 13 lesiones leves (pasajeros y personal del tren de pasajeros). El coste total fue de 3 930 520 CZK. La causa directa fue la autorización indebida de la entrada del tren en una vía de estación ocupada por el personal de estación.",
+ "causa_directa": "Operaciones (infracción del personal de estación): autorización de la entrada del tren regional de pasajeros en una vía de estación ocupada por un elemento de maniobra detenido.",
+ "causas_sistemicas": "Factor humano: actuaciones erróneas por parte del personal de estación, el maquinista del tren de pasajeros y los maquinistas de los elementos de maniobra que no observaron los procedimientos tecnológicos.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: Modificar el acceso a la cabina del maquinista y a la primera fila de asientos del coche clase 914 para garantizar salida libre del maquinista y seguridad del primer pasajero.",
+  "A České dráhy, a. s.: Modificar el diseño del tabique acristalado entre la zona de piso bajo y el compartimento trasero de pasajeros del coche clase 914 para evitar la destrucción del cristal causada por el impacto del techo.",
+  "A České dráhy, a. s.: Mejorar el montaje de las cubiertas de los bastidores de los asientos en clases 814 y 914 para evitar lesiones causadas por cubiertas desprendidas.",
+  "A České dráhy, a. s.: Realizar un estudio de viabilidad sobre el diseño del interior del vehículo (posición y diseño de asientos y mesas) en clases 814 y 914 y considerar la aplicación de resultados.",
+  "A Drážní úřad: Valorar si el diseño de los vehículos de las clases 814, 914 y 014 se ajusta a los requisitos de seguridad de la legislación nacional (art. 43 apdo. 1 Ley n.º 266/1994 Coll.), especialmente en lo relativo a seguridad de pasajeros y personal.",
+  "A Drážní úřad: Valorar la adopción de medidas conforme al art. 44 apdo. 2 de la Ley n.º 266/1994 Coll. en relación con el estado actual de los vehículos mencionados."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2010-12-20",
+ "titulo_erail": "Trains collision, 20/12/2010, Station Kamenne Zehrovice, track No. 1, km 33.855 (Czech Republic)",
+ "ubicacion_erail": "Station Kamenne Zehrovice, track No. 1, km 33.855",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.140245,
+ "lng": 14.0381907,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kamenné Žehrovice",
+ "estacion": "Kamenné Žehrovice"
+}

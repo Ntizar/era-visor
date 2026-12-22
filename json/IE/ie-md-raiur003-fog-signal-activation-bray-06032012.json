@@ -1,0 +1,48 @@
+{
+ "id": "ie-md-raiur003-fog-signal-activation-bray-06032012",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2012/RAIUR003_Fog_Signal_Activation_Bray-06032012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2013-003",
+ "titulo": "Explosión de señales antiniebla en la cabina de conducción del DART en Bray, 6 de marzo de 2012",
+ "fecha_suceso": "2012-03-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bray",
+  "provincia": null,
+  "pk": null,
+  "linea": "DART (Greystones–Malahide)",
+  "texto": "Vía 2, Estación de Ferrocarril de Bray"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Lacroix",
+  "Alsetex"
+ ],
+ "resumen": "El 6 de marzo de 2012, durante un cambio de conductor en la estación de Bray, once de las doce señales antiniebla ferroviarias que el conductor llevaba en su bolsa explotaron dentro de la cabina de conducción de un tren DART. El conductor sufrió lesiones en la mano y pérdida temporal de audición. La investigación determinó que el proveedor había sustituido las señales antiniebla Lacroix solicitadas por unas de diseño Alsetex menos robustas, sin notificar el cambio a Iarnród Éireann.",
+ "causa_directa": "No se pudo establecer la causa inmediata exacta de la explosión, pero es probable que el movimiento de las señales de niebla dentro del tubo de transporte al caer la bolsa al suelo provocara una activación inicial dentro del tubo, resultando en la explosión de todas las señales de niebla diseñadas por Alsetex.",
+ "causas_sistemicas": "Las señales Alsetex suministradas no eran tan robustas como las Lacroix solicitadas; Iarnród Éireann no advirtió la diferencia; el tubo de almacenamiento permitía impactos entre señales; no existía evaluación de riesgos para almacenamiento y transporte fuera de los almacenes centrales; no había formación para el personal en manipulación de señales antiniebla; los almacenes no tenían proceso de verificación de piezas recibidas.",
+ "recomendaciones": [
+  "IÉ debe garantizar que sus procesos de adquisición y control de calidad verifiquen que las mercancías recibidas son de la especificación correcta respecto a las pedidas.",
+  "IÉ debe introducir procedimientos y estándares adecuados para la emisión, almacenamiento y transporte seguros de señales de niebla.",
+  "Los conductores de IÉ deben recibir formación adecuada en la manipulación segura de señales de niebla."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.2044148,
+ "lng": -6.1005613,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bray Daly",
+ "estacion": "Bray Daly"
+}

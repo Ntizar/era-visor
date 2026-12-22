@@ -1,0 +1,39 @@
+{
+ "id": "pt-6124",
+ "pais": "PT",
+ "erail_id": "PT-6124",
+ "md_es": "md-es/PT/2019/PT-6124 - RI_2022_01_Veiculos_sem_freio_pub.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2022/01",
+ "titulo": "Circulación del tren n.º 89840 con vagones a la cola sin freno automático, el 26-07-2019 (Portugal)",
+ "fecha_suceso": "2019-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Medway – Operador Ferroviário de Mercadorias, S.A.",
+  "Infraestruturas de Portugal, S.A.",
+  "Takargo – Transporte de Mercadorias, S.A."
+ ],
+ "resumen": "El 26 de julio de 2019, el tren de mercancías n.º 89840 circuló con varios vagones tipo Fas situados a la cola del tren que carecían de freno automático. El incidente fue detectado y el tren fue resguardado e inmovilizado. La investigación identificó factores relacionados con la rotura de la conducción de freno, deficientes procedimientos de comprobación del frenado y factores humanos en la composición del tren.",
+ "causa_directa": "Vagones sin freno automático fueron incluidos a la cola del tren por una deficiencia en los procedimientos de verificación del sistema de frenado antes de la salida.",
+ "causas_sistemicas": "Factores humanos en la inspección y composición del tren; insuficiencias en los procedimientos de comprobación del frenado; deficiencias en el sistema de gestión de la seguridad de la empresa operadora.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-26",
+ "titulo_erail": "Railway vehicle movement event, 26/7/2019, Marinhais",
+ "ubicacion_erail": "Marinhais",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

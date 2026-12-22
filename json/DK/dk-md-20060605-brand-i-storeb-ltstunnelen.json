@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-20060605-brand-i-storeb-ltstunnelen",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2006/20060605_Brand_i_Storebæltstunnelen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619-000029",
+ "titulo": "Incendio en un vehículo de trabajo (trolle 403) en el túnel del Gran Belt, Dinamarca",
+ "fecha_suceso": "2006-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Dinamarca",
+  "pk": "115,6",
+  "linea": "Copenhague–Odense (túnel del Gran Belt)",
+  "texto": "Tubo norte del túnel del Gran Belt, pk 115,6; la avería del motor se originó aprox. 800 m antes (pk 114,6)"
+ },
+ "entidades": [
+  "Banedanmark Entreprise",
+  "Banedanmark"
+ ],
+ "resumen": "El 5 de junio de 2006, Banedanmark Entreprise realizaba un transporte de tres vehículos de trabajo y siete vagones desde Copenhague hacia Odense para situar material de mantenimiento de vías. A las 21:24 se produjo un incendio en el vehículo de trabajo trasero (trolle 403) mientras descendía por el tubo norte del túnel del Gran Belt. El incendio se originó como consecuencia de una avería del motor (rotura de bielas de pistón por sobrecarga), que ocurrió unos 800 m antes del punto de detención. La tripulación evacuó al tubo sur del túnel y aguardó ayuda. Los tres empleados fueron ingresados en el hospital por intoxicación por humo.",
+ "causa_directa": "Avería del motor de la trolley 403 causada por sobrecarga repentina que rompió los pernos de las bielas de pistón; las piezas del motor abandonaron el motor en marcha y el incendio se originó como consecuencia de dicha avería mecánica.",
+ "causas_sistemicas": "Deficiencias en la planificación y preparación del transporte, falta de formación adecuada del personal, insuficiente supervisión y autocontrol en la gestión de la seguridad, y problemas en la administración y mantenimiento del material rodante.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Durante el incendio también se prendieron 1,2 toneladas de Thermite (polvo de soldadura), lo que obligó a la tripulación a abandonar el intento de extinción.",
+ "fecha": "2006-06-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

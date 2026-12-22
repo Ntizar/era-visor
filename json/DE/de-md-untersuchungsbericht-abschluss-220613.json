@@ -1,0 +1,39 @@
+{
+ "id": "de-md-untersuchungsbericht-abschluss-220613",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_Abschluss-220613.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2013-06/00138",
+ "titulo": "Colisión entre tren regional RB 23156 y camión en paso a nivel pk 47,010 cerca de Saßmannshausen (Alemania)",
+ "fecha_suceso": "2013-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bad Laasphe Erndtebrück",
+  "provincia": null,
+  "pk": "47,010",
+  "linea": "Kreuztal – Cölbe (línea 2870)",
+  "texto": "Paso a nivel con protección técnica (BÜSA tipo BUESS 2000-Bli-ÜS) donde la carretera federal 62 cruza la línea férrea, poco antes de la localidad de Saßmannshausen, sentido Marburg a Erndtebrück"
+ },
+ "entidades": [
+  "DB RegioNetz Verkehrs GmbH (Kurhessenbahn)",
+  "DB RegioNetz Infrastruktur GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 22 de junio de 2013, el tren regional RB 23156 de DB RegioNetz Verkehrs GmbH (Kurhessenbahn), en trayecto Marburg–Erndtebrück, colisionó con un camión en el paso a nivel del pk 47,010 sobre la línea 2870 Kreuztal–Cölbe. El camión cruzó el paso a nivel pese a tener activadas las luces intermitentes rojas. El maquinista detectó al camión prácticamente en el último momento e inició una frenada de emergencia, pero no pudo evitar la colisión. La parte delantera del tren descarriló con dos bogies. Se produjo un fallecido, un herido grave y unos 30 heridos leves, con daños materiales estimados en 600.000 euros.",
+ "causa_directa": "El conductor del camión circuló por el paso a nivel a pesar de que los intermitentes estaban encendidos, causando la colisión con el tren regional RB 23156.",
+ "causas_sistemicas": "Los árboles y arbustos situados junto a la vía impedían la visibilidad del camión para el maquinista hasta instantes antes de la colisión, reduciendo el tiempo de reacción. No se identificaron fallos en la instalación de seguridad del paso a nivel ni en las actuaciones del conductor del tren.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Las obras de desviación de la carretera federal 62 están en curso para eliminar los dos pasos a nivel en Saßmannshausen y construir uno nuevo en el pk 47,094 con protección BUESS 2000 LzH/F.",
+ "fecha": "2013-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

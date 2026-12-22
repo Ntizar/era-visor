@@ -1,0 +1,48 @@
+{
+ "id": "uk-369",
+ "pais": "GB",
+ "erail_id": "UK-369",
+ "md_es": "md-es/UK/2005/271005_R012006_StaniforthRoad_27102005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2006",
+ "titulo": "Colisión entre tranvía y peatón en paso a nivel de Staniforth Road, Sheffield, 27 de octubre de 2005",
+ "fecha_suceso": "2005-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Sheffield",
+  "pk": null,
+  "linea": "Supertram de South Yorkshire – línea hacia Meadowhall",
+  "texto": "Paso para peatones y ciclistas al suroeste de la intersección de Staniforth Road/Woodbourn Road, cerca de la parada de tranvía de Woodbourn Road"
+ },
+ "entidades": [
+  "Stagecoach Supertram",
+  "Autoridad de Transporte de Pasajeros de South Yorkshire",
+  "HMRI"
+ ],
+ "resumen": "El tranvía 112, operado por Stagecoach Supertram y con unos 20 pasajeros, circulaba en dirección a Meadowhall cuando impactó contra un peatón en el paso para peatones y ciclistas adyacente a la intersección de Staniforth Road/Woodbourn Road en Sheffield. El peatón cruzó directamente al paso justo delante del tranvía que se acercaba, siendo proyectado hacia la intersección. No hubo heridos a bordo del tranvía. La valla de parapeto entre la acera y la vía del tranvía obstruía parcialmente la visibilidad del conductor hacia los peatones.",
+ "causa_directa": "El peatón cruzó directamente al paso justo delante del tranvía que se acercaba.",
+ "causas_sistemicas": "El diseño y la ubicación de la valla de parapeto que separa las aceras y vías para ciclistas de la vía del tranvía en el tramo previo al paso a nivel podían haber sido un factor contribuyente, al obstruir la visibilidad del conductor hacia los peatones e impedir una advertencia sonora temprana.",
+ "recomendaciones": [
+  "Stagecoach Supertram debería sustituir la valla por un diseño que proporcione mejor visibilidad del conductor hacia los peatones en el paso a nivel, introducir señales acústicas obligatorias u otras medidas adecuadas; hasta entonces mantener el uso provisional de señales acústicas obligatorias.",
+  "Stagecoach Supertram debería examinar los riesgos en otros pasos a nivel donde la visibilidad del conductor respecto al último tramo de aproximación del peatón está restringida, mejorar las líneas de visión, introducir señales acústicas obligatorias u otras medidas adecuadas.",
+  "HMRI debería modificar los Principios y Orientaciones de Seguridad Ferroviaria (RSPG), Parte 2, Sección G, para garantizar que el diseño de pasos a nivel para peatones contemple también la visibilidad insuficiente por parte de los conductores de tranvías de los peatones que se acercan."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-10-27",
+ "titulo_erail": "Accident to persons caused by RS in motion, 27/10/2005, Trafford Park, Manchester (United Kingdom)",
+ "ubicacion_erail": "Trafford Park, Manchester",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4547767,
+ "lng": -2.3116958,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trafford Park",
+ "estacion": "Trafford Park"
+}

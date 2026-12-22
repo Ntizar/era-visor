@@ -1,0 +1,45 @@
+{
+ "id": "nl-md-report-through-red-in-amsterdam-210504",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2004/report_through_red_in_amsterdam-210504.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal en Ámsterdam Central tras paso de señal roja (STS) – 21 de mayo de 2004",
+ "fecha_suceso": "2004-05-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ámsterdam Central",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Central de Ámsterdam; colisión frontal entre un tren doble piso vacío y un Intercity procedente de Utrecht tras pasar el tren vacío una señal roja (STS)"
+ },
+ "entidades": [
+  "ProRail",
+  "Ministerio de Transportes, Obras Públicas y Gestión del Agua",
+  "Inspección de Transporte y Gestión del Agua",
+  "Ferrocarriles Neerlandeses"
+ ],
+ "resumen": "El 21 de mayo de 2004 se produjo una grave colisión frontal en la Estación Central de Ámsterdam entre un tren doble piso vacío y un tren Intercity procedente de Utrecht. El tren doble piso vacío había pasado una señal roja (paso STS), lo que provocó la colisión con 19 heridos y daños masivos en la infraestructura. La estación fue evacuada y sacada de servicio, interrumpiendo gran parte del tráfico de tranvías de la ciudad. Este informe analiza las causas sistémicas del aumento del número de pasos STS en los Países Bajos y evalúa las responsabilidades de las partes implicadas.",
+ "causa_directa": "Un tren doble piso vacío pasó una señal roja (STS – Stop Signal Passed at Danger) y colisionó frontalmente con un Intercity entrante en la Estación Central de Ámsterdam.",
+ "causas_sistemicas": "Deficiencias estructurales del sistema ATB de Primera Generación, obsoleto desde hace años; aumento severo del número de pasos STS (de ~150 a ~300/año); incremento del tráfico ferroviario sin una red de seguridad técnica adecuada; falta de implementación del ATB Nueva Generación; presiones sobre puntualidad que desincentivan medidas restrictivas; insuficiente eficacia de la orientación e inspección ministerial sobre ProRail y operadores.",
+ "recomendaciones": [
+  "Se recomienda al Ministerio de Transportes, Obras Públicas y Gestión del Agua que trabaje en un plan integral para abordar el problema STS, incluyendo evaluación crítica del progreso y resultados, y trabajando en un sistema ATB europeo renovado a largo plazo con control continuo y automático de velocidad.",
+  "Se recomienda al Ministerio que elabore un plan concreto con calendario para la implementación del control automático continuo de velocidad.",
+  "Se recomienda a ProRail y a los operadores que asuman su responsabilidad en materia de seguridad demostrando operaciones ALARP, trabajando creativamente en la resolución de problemas sin excluir medidas drásticas (p. ej. reducir frecuencias), y comunicando claramente con el Ministerio.",
+  "Se recomienda al Ministerio que mejore la eficacia de la orientación e inspección de ProRail y operadores: objetivos de seguridad claros y obligatorios, base explícita de concesiones y certificados de seguridad, evaluación del certificado de seguridad, y modificación de la medición de puntualidad para considerar solo la hora de llegada."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2004-05-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-090508-300908-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-090508-300908-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0013/2008",
+ "titulo": "Arrollamiento de un vehículo en paso a nivel tipo A del P.K. 214,220 de la línea Madrid-Barcelona entre Ariza y Alhama de Aragón",
+ "fecha_suceso": "2008-05-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Zaragoza",
+  "pk": "214,220",
+  "linea": "200 Madrid-Barcelona",
+  "texto": "Paso a nivel tipo A en el trayecto Ariza – Alhama de Aragón, sentido ascendente de la kilometración"
+ },
+ "entidades": [
+  "Renfe Operadora-Mercancías",
+  "Adif"
+ ],
+ "resumen": "El 9 de mayo de 2008 a las 22:40 h, el tren de mercancías VK194, operado por Renfe Operadora-Mercancías con la locomotora aislada 289102, arrolló a un vehículo Nissan Pick-Up que invadió intempestivamente el paso a nivel tipo A situado en el P.K. 214,220 de la línea 200 Madrid-Barcelona. El vehículo fue arrastrado unos 724 metros hasta detenerse junto al tren. Los dos ocupantes del vehículo murieron. Las condiciones de noche y lluvia intensa redujeron significativamente la visibilidad.",
+ "causa_directa": "El accidente tuvo su origen en el cruce del vehículo por el paso a nivel en el momento que el tren se aproximaba, sin que sus ocupantes se percataran de su presencia.",
+ "causas_sistemicas": "La señalización del paso a nivel hacia la carretera carecía de toda la señalización reglamentaria por el lado por donde accedió el vehículo (solo se conservaba una antigua marca con vigencia prescrita). La noche y la lluvia intensa propiciaron que la visibilidad y la percepción auditiva tanto del maquinista como de los ocupantes del vehículo fuera muy reducida.",
+ "recomendaciones": [
+  "Trasladar al ayuntamiento del municipio la necesidad de dotar al paso a nivel de la señalización de carretera pertinente, según lo establecido en la Disposición adicional sexta de la Orden de 2 de agosto de 2001."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

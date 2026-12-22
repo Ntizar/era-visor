@@ -1,0 +1,50 @@
+{
+ "id": "rs-md-2018-08-01-sudar-2990-i-70922-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-08-01_Sudar_2990 i 70922_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-03/18",
+ "titulo": "Colisión de los trenes 2990 y 70922 entre las estaciones Klejne y Ripanj Túnel, Belgrado",
+ "fecha_suceso": "2018-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Klejne / Ripanj Túnel",
+  "provincia": "Ciudad de Belgrado, municipio de Voždovac, localidad de Ripanj",
+  "pk": null,
+  "linea": "E70/E85: Belgrado - Mladenovac - Lapovo - Niš - Preševo - frontera estatal - (Tabanovce)",
+  "texto": "Línea abierta entre los puestos de servicio de Klejne y Ripanj Túnel"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Voz a.d.",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "El 01.08.2018 a las 05:35 se produjo la colisión de los trenes consecutivos 2990 y 70922 en la línea principal E70/E85 entre los puestos de servicio de Klejne y Ripanj Túnel, en el término municipal de Ripanj (Belgrado). El tren 2990, conducido por Srbija Voz, colisionó con el tren 70922, propiedad de Srbija Kargo, que se encontraba detenido en el tramo tras haber sobrepasado una señal espaciosa que prohibía continuar la marcha. La investigación determinó que el maquinista del tren 2990 atravesó señales espaciosas prohibitivas en condiciones de fallo técnico en los equipos de señalización y seguridad (SS), posiblemente por reacción rutinaria al uso repetitivo de la tecla «marcha por orden».",
+ "causa_directa": "El maquinista del tren 2990 atravesó señales espaciosas que prohibían continuar la marcha, influido por factores técnicos (fallo en los equipos SS que generaba órdenes mediante RDV) y psicológicos (reacción rutinaria y mecánica ante acciones repetitivas). El tren 70922 había sobrepasado el límite aislado tras una señal espacial prohibitiva.",
+ "causas_sistemicas": "No se realizaron todas las mediciones periódicas necesarias en los equipos SS prescritas reglamentariamente. Se observó un mayor número de fallos técnicos en equipos SS exteriores con largos periodos de duración sin restablecimiento. No existen datos fiables sobre verificación periódica de direccionalidad y visibilidad de señales luminosas. La señal espacial E51 no cumplía la distancia mínima de visibilidad prescrita. El Reglamento sobre mantenimiento de equipos SS no define tiempo máximo permitido de duración de averías ni asigna el seguimiento del estado operativo a los trabajadores de mantenimiento. El Reglamento sobre condiciones técnicas para equipos SS no define parámetros eléctricos para balizas de vía.",
+ "recomendaciones": [
+  "BP_14/19 – A la Dirección de Ferrocarriles: definir en el Reglamento sobre condiciones técnicas para equipos SS los parámetros eléctricos que describan el estado técnico de las balizas de vía.",
+  "BP_15/19 – A la Dirección de Ferrocarriles: definir en el Reglamento sobre mantenimiento de equipos SS el tiempo máximo permitido de duración de averías o fallos en equipos SS, tras el cual sea necesario adoptar medidas especiales para restablecer su estado proyectado.",
+  "BP_16/19 – A la Dirección de Ferrocarriles: definir en el Reglamento sobre mantenimiento de equipos SS que el seguimiento del estado de los equipos SS lo realicen también los trabajadores que mantienen dichos equipos, además de los que operan los equipos.",
+  "BP_17/19 – A IŽS a.d.: realizar la adquisición e instalación de dispositivos automáticos de parada de vía faltantes o desconectados en el tramo Resnik–Velika Plana, y evaluar la posibilidad de instalar balizas de vía en demás señales de salida fuera de vías principales.",
+  "БП_18/19 – A IŽS a.d.: realizar periódicamente la verificación y mantenimiento continuo de la distancia reglamentaria de visibilidad de las señales luminosas.",
+  "БП_19/19 – A IŽS a.d.: cuando se produzca una interrupción en el funcionamiento de los dispositivos ТК por condiciones meteorológicas adversas u otra causa, notificar por separado a los jefes de estación cuyas señales se consideran inutilizables.",
+  "БП_20/19 – A IŽS a.d.: constituir un Equipo para la evaluación de elementos del factor humano en accidentes e incidentes, con identificación de riesgos y estructuración de medidas preventivas.",
+  "БП_21/19 – A Србија Воз a.d.: impartir formación extraordinaria de calidad a los maquinistas para actuar correctamente durante la regulación del tráfico en condiciones de perturbaciones en dispositivos SS y medios de comunicación.",
+  "БП_22/19 – A Србија Воз a.d.: constituir un Equipo para la evaluación de elementos del factor humano en accidentes e incidentes.",
+  "БП_23/19 – A Србија Карго a.d.: constituir un Equipo para la evaluación de elementos del factor humano en accidentes e incidentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

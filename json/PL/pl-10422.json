@@ -1,0 +1,43 @@
+{
+ "id": "pl-10422",
+ "pais": "PL",
+ "erail_id": "PL-10422",
+ "md_es": "md-es/PL/2022/PL-10422 - Interim statement No PKBWK 01_T1_ 2024_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/T1/2024",
+ "titulo": "Descarrilamiento de locomotora EU07-1529 en el cambio 140 de la estación de Poznań Główny por desplazamiento involuntario del cambio",
+ "fecha_suceso": "2022-04-12",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Poznań Główny",
+  "provincia": null,
+  "pk": "-0,184",
+  "linea": "351 Poznań Główny – Szczecin Główny",
+  "texto": "Cambio n.º 140 en la vía n.º 51, km -0,184, estación de Poznań Główny"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El tren THE 575001 de PKP CARGO S.A., compuesto por las locomotoras EU07-1529 y SM42-1290, circulaba a unos 32 km/h por la vía 51 en la estación de Poznań Główny cuando el regulador de tráfico introdujo una orden especial (ZW) en el sistema srk para liberar temporalmente parte del recorrido y establecer una maniobra desde Tm60 hasta M55. Como resultado, el cambio 140 se desplazó a la posición menos (−) bajo la primera locomotora EU07-1529 mientras esta lo atravesaba, provocando una doble circulación y el descarrilamiento del primer bogie y del primer eje del segundo bogie. La segunda locomotora no se descarriló. El cambio 140 y la locomotora EU07-1529 resultaron dañados.",
+ "causa_directa": "Introducción en el sistema de la orden de establecer el itinerario de maniobra desde la vía 51 hasta la vía 55, a pesar de la circulación del tren THE 575001 por la vía 51, lo que condujo al desplazamiento del cambio 140 a una posición menos (−) bajo la locomotora EU07-1529.",
+ "causas_sistemicas": "Problemas identificados en la organización del tráfico de trenes en la estación de Poznań Główny, la aplicación y ejecución de las normas de circulación de trenes conforme a la normativa, así como el diseño del equipamiento srk, en particular la aplicación de la orden especial ZW (liberación temporal de parte del recorrido).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-04-12",
+ "titulo_erail": "Train derailment, 12/4/2022, station Poznań Główny , track 51, turnout 140",
+ "ubicacion_erail": "station Poznań Główny , track 51, turnout 140",
+ "n_recomendaciones_erail": 9,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4016269,
+ "lng": 16.9115788,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poznań Główny",
+ "estacion": "Poznań Główny"
+}

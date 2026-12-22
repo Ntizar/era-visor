@@ -1,0 +1,48 @@
+{
+ "id": "pl-md-pl-10075-raport-nr-pkbwk-05-2022-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2021/PL-10075 - raport_nr_PKBWK_05_2022_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 05/2022",
+ "titulo": "Colisión entre tren y turismo en paso a nivel de la línea 25 Łódź Kaliska – Dębica, estación Kochanówka Pustków",
+ "fecha_suceso": "2021-06-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kochanówka Pustków",
+  "provincia": null,
+  "pk": "313,328",
+  "linea": "línea ferroviaria n.º 25 Łódź Kaliska – Dębica",
+  "texto": "vía n.º 1, paso a nivel ferroviario-carretero de categoría C en el pk 313,328"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP PLK S.A. Sección de Líneas Ferroviarias de Rzeszów"
+ ],
+ "resumen": "El 15 de junio de 2021 a las 10:05 un vehículo turismo cruzó el paso a nivel de categoría C situado en el pk 313,328 de la línea 25, sin respetar las señales de stop ni detenerse pese a la aproximación del tren ZNS 339009, colisionando con el mismo. Los dispositivos SSP del paso no estaban puestos en servicio y los semáforos tenían las lentes cubiertas con película negra y no estaban orientados correctamente, lo que pudo inducir a error al conductor. El maquinista emitió repetidamente señal acústica de atención sin收到 respuesta del conductor del turismo.",
+ "causa_directa": "La entrada de un vehículo rodado en un paso a nivel de categoría C con dispositivos SSP no puestos en servicio, directamente ante el tren ZNS 339009 que se aproximaba. El conductor no se atuvo a las señales G1-a, G1-b, G1-c y a la señal B-20 «stop» y circulaba a velocidad considerable sin detenerse.",
+ "causas_sistemicas": "Falta de regulaciones legales sobre la obligación de orientar perpendicularmente a la línea ferroviaria y de cubrir las cámaras de los semáforos de tráfico antes del paso cuando estuvieran instalados pero no puestos en servicio. Cobertura de las lentes de los semáforos con película negra y orientación incorrecta, lo que podía provocar una interpretación errónea del conductor.",
+ "recomendaciones": [
+  "Los gestores de infraestructura ferroviaria incorporarán en sus normas internas la obligación de orientar y cubrir los semáforos de tráfico del paso de manera que las cámaras no sean visibles para los usuarios del paso cuando estén instalados pero no puestos en servicio.",
+  "Los gestores de infraestructura ferroviaria adoptarán mecanismos de control eficaz sobre la correcta realización de las inspecciones diagnósticas de los pasos a nivel.",
+  "Los titulares de vehículos especiales implantarán las recomendaciones no ejecutadas de Informes PKBWK anteriores (n.º 3 del Informe PKBWK/05/2018 y n.º 4 del Informe PKBWK/03/2020) relativas a equipar vehículos auxiliares con registradores a bordo y elementos reflectantes de visibilidad lateral.",
+  "El gestor de la carretera garantizará la limitación de velocidad admisible de 50 km/h en la carretera n.º 1283R en los accesos al paso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-06-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1113301,
+ "lng": 21.4923801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kochanówka Pustków",
+ "estacion": "Kochanówka Pustków"
+}

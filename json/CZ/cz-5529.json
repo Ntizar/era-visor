@@ -1,0 +1,47 @@
+{
+ "id": "cz-5529",
+ "pais": "CZ",
+ "erail_id": "CZ-5529",
+ "md_es": "md-es/CZ/2017/CZ 04.12.2017 ZZ Bylnice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4428/2017/DI",
+ "titulo": "Colisión y descarrilamiento del tren regional Os 23213 tras saltarse señal de prohibición en la estación de Bylnice",
+ "fecha_suceso": "2017-12-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bylnice",
+  "provincia": null,
+  "pk": "157,364",
+  "linea": "Staré Město u Uherského Hradiště – Vlárský průsmyk-frontera estatal",
+  "texto": "Señal de entrada BS (pk 156,874), lugar de colisión en pk 157,364, vía n.º 8, área del desvío V12"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 23213 superó indebidamente la señal de entrada BS con señal «Alto» en la estación de Bylnice. La circulación no autorizada colisionó con una composición maniobrada que se desplazaba empujada en el mismo sentido, provocando el levantamiento del segundo eje de un coche motor y el descarrilamiento del tren. El maquinista no reaccionó a la señal «Parada general» transmitida por radio porque no había reajustado la radio de a bordo según la señal fija para operación por radio. Se registraron 3 heridos y daños por 2 970 000 Kč.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de entrada) BS hacia la estación ferroviaria de Bylnice por parte del maquinista del tren Os 23213.",
+ "causas_sistemicas": "Conducción de la locomotora del tren Os 23213 de manera que no garantizó la detención segura antes del punto señalizado; no actuación del maquinista conforme a las señales observadas de los dispositivos de seguridad de la estación y la señal fija para operación por radio; realización de una maniobra no finalizada en plazo que fue priorizada respecto a la circulación del tren pese a no ser urgente, en contradicción con los procedimientos tecnológicos del gestor de la vía.",
+ "recomendaciones": [
+  "Advertencia a la Autoridad Ferroviaria y al gestor de la vía SŽDC sobre discrepancias en estructura y redacción de los procedimientos tecnológicos (norma SŽDC D1) relativos a maniobras respecto a la circulación de trenes en estaciones, que pueden dar lugar a interpretaciones no unívocas.",
+  "Estructurar las reglas de maniobras respecto a la circulación de trenes en procedimientos lógicos que prioricen la seguridad sobre la puntualidad, eliminando riesgos y evitando interpretaciones diversas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2017-12-04",
+ "titulo_erail": "Trains collision, 04-12-17, Bylnice station (Czech Republic)",
+ "ubicacion_erail": "Bylnice station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.067632,
+ "lng": 18.0140801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bylnice",
+ "estacion": "Bylnice"
+}

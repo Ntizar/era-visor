@@ -1,0 +1,40 @@
+{
+ "id": "uk-5760",
+ "pais": "GB",
+ "erail_id": "UK-5760",
+ "md_es": "md-es/UK/2018/UK 17.08.2018 R112019_190815_Bagillt.md",
+ "modelo": "qwen4-max",
+ "expediente": "11/2019",
+ "titulo": "Irregularidad operativa grave en el paso a nivel de uso particular de Bagillt, Flintshire, con vehículo anormalmente pesado",
+ "fecha_suceso": "2018-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Flintshire",
+  "pk": null,
+  "linea": "Chester–Holyhead",
+  "texto": "Paso a nivel de uso particular con teléfonos (UWC-T) de Bagillt, unas 2 millas (3,2 km) al noroeste de Flint, en la vía doble Chester–Holyhead, a 193 millas 52 cadenas de Londres (Euston); carretera privada que enlaza la A548 con un patio de recambios de automóviles"
+ },
+ "entidades": [
+  "Network Rail",
+  "Bagillt Car Spares"
+ ],
+ "resumen": "Hacia las 11:57 del 17 de agosto de 2018, el tren de pasajeros 1D34 (servicio 09:53 de Manchester Piccadilly a Holyhead) pasó por el paso a nivel de uso particular con teléfonos de Bagillt, cerca de Flint, poco después de que lo hubiera cruzado un vehículo rodante de 60,5 toneladas. Las señales no se habían puesto en rojo para proteger el cruce antes de conceder el permiso, y el tren circulaba a unos 75 mph (121 km/h), llegando probablemente un minuto después del vehículo. El asistente del conductor, que volvía caminando por el paso para cerrar las barreras, se alarmó al ver el tren y salió corriendo del paso. El usuario había obtenido permiso telefónico del operador de señales del centro de operaciones ferroviarias de Gales (WROC), pero no informó de que el vehículo era grande y el señalero no preguntó por su tamaño ni detuvo los trenes.",
+ "causa_directa": "El operador de señales concedió permiso para cruzar sin poner las señales en rojo para detener los trenes que se aproximaban, como exige el Libro de Reglas cuando un vehículo grande necesita cruzar; el usuario no comunicó que el vehículo era grande y el señalero no hizo preguntas para determinar su tamaño.",
+ "causas_sistemicas": "Los procesos de Network Rail para gestionar el riesgo en pasos a nivel de uso particular con teléfonos no ofrecían un criterio coherente y consistente para decidir cuándo un vehículo debe considerarse «grande», ni una interfaz eficaz entre señaleros, usuarios del paso y el personal responsable de la relación con usuarios e inspección de pasos a nivel. El señalero desconocía que la mayoría de los usuarios de este paso empleaban vehículos de mercancías pesadas, aunque algunos empleados de Network Rail lo sabían, y Network Rail ignoraba que un vehículo excepcionalmente pesado sujeto a requisitos especiales usaba el paso regularmente. Se observaron además deficiencias en la información facilitada a los señaleros y mala aplicación de los protocolos de comunicación críticos para la seguridad en material de formación.",
+ "recomendaciones": [
+  "Network Rail (con asistencia de RSSB si es necesario): revisar cómo gestiona el riesgo de movimientos de vehículos grandes, bajos y/o de movimiento lento por pasos a nivel de uso particular con teléfonos (UWC-T), considerando la información a recopilar sobre disposición del paso y tipos/frecuencia de vehículos, su comunicación a los señaleros, qué vehículos requieren protección por señal, cómo obtienen los señaleros detalles suficientes del vehículo y tiempo de cruce, y la información e instrucciones a los usuarios; con las conclusiones elaborar un plan coordinado y con plazos para mejoras en estándares, Libro de Reglas, formación y orientación a señaleros e información a usuarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye cinco puntos de aprendizaje y dos observaciones adicionales; respalda la implementación de recomendaciones previas de la RAIB (informes 04/2017 y 12/2018).",
+ "fecha": "2018-08-17",
+ "titulo_erail": "Level crossing near miss, 17-08-18, Bagillt UWC (United Kingdom)",
+ "ubicacion_erail": "Bagillt UWC",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

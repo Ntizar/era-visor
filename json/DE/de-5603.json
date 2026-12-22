@@ -1,0 +1,46 @@
+{
+ "id": "de-5603",
+ "pais": "DE",
+ "erail_id": "DE-5603",
+ "md_es": "md-es/DE/2018/DE-5603.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-02/004-3323",
+ "titulo": "Descarrilamiento de vagón de mercancías en la estación de Duisburg-Wedau (Alemania)",
+ "fecha_suceso": "2018-02-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Duisburg-Wedau",
+  "provincia": null,
+  "pk": "7,922",
+  "linea": "Neuss Gbf – Gremberg Gn",
+  "texto": "Vía 24, aproximadamente en el km 7,922, justo antes de la señal de salida Asig N 24, sentido hacia Gremberg"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Cargo AG"
+ ],
+ "resumen": "El 13 de febrero de 2018, durante el paso del tren de mercancías EZ 68115 por la vía 24 de la estación de Duisburg-Wedau, descarriló el último vagón con ambos ejes. El vagón recorrió varios kilómetros en estado descarrilado hasta detenerse cerca del km 12,25, causando daños considerables en la superestructura a lo largo de unos 4 km y daños en un turismo en el paso a nivel. No hubo daños personales. La causa fue la resonancia producida por errores periódicos de posición de vía en altura longitudinal.",
+ "causa_directa": "Errores periódicos y casi en fase de la posición de la vía en la altura longitudinal que excitaron al vagón a vibrar; cuando la frecuencia de excitación coincidió con la frecuencia propia de elevación del vehículo, las fuerzas verticales por resonancia hicieron que una rueda se descargara y el eje descarrilara.",
+ "causas_sistemicas": "Mantenimiento poco consecuente de los defectos de vía; ampliación injustificada del intervalo de inspección ordinaria de 6 a 12 meses pese a la conocida deficiente alineación de la vía y al informe geotécnico de 13.03.2017 que señalaba la elevada sensibilidad a las heladas del tramo; déficits en el mantenimiento de la subestructura y el drenaje; falta de inspecciones especiales ante puntos débiles conocidos; la inspección de vía realizada el 30.01.2004 no detectó los errores de posición de la vía.",
+ "recomendaciones": [
+  "Reducir los intervalos de inspección a cuatro semanas hasta la reconstrucción de la vía (destinatario: DB Netz AG)",
+  "Realizar inspecciones diarias en caso de episodios de lluvia intensa y prolongada (destinatario: DB Netz AG)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-13",
+ "titulo_erail": "Train derailment, 13-02-18, Duisburg-Wedau (Germany)",
+ "ubicacion_erail": "Duisburg-Wedau",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3991091,
+ "lng": 6.803632,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Duisburg-Wedau Pbf",
+ "estacion": "Duisburg-Wedau Pbf"
+}

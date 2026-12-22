@@ -1,0 +1,51 @@
+{
+ "id": "se-6266",
+ "pais": "SE",
+ "erail_id": "SE-6266",
+ "md_es": "md-es/SE/2020/SE-6266-RJ2021_01-Slutrapport-Hofors.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-12/20",
+ "titulo": "Colisión entre el tren 8179 y un camión con remolque en un paso a nivel entre Granstanda y Hofors, Gävleborg",
+ "fecha_suceso": "2020-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gävleborg",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Fäbodbäcksvägen entre Granstanda y Hofors, vía privada"
+ },
+ "entidades": [
+  "Trafikverket",
+  "SJ AB",
+  "Banverket"
+ ],
+ "resumen": "Un camión con remolque que transportaba una trituradora de 65,5 toneladas quedó atascado en un paso a nivel de vía privada entre Granstanda y Hofors debido a una cresta de vía cubierta de hielo. El tren 8179 colisionó con el conjunto del camión a unos 103 km/h, tras un frenado de emergencia iniciado aproximadamente 7 segundos antes del impacto. El perfil desfavorable de la vía, las condiciones invernales y la falta de preparación del paso a nivel para el transporte especial fueron factores determinantes.",
+ "causa_directa": "El conjunto de camión quedó detenido en el centro del paso a nivel porque el chasis del remolque se atascó en una cresta de vía cubierta de hielo, y fue posteriormente impactado por el tren. Las condiciones reinantes en el paso a nivel (perfil desfavorable combinado con nieve y hielo) no eran plenamente conocidas en el momento del cruce.",
+ "causas_sistemicas": "Las medidas decididas por Banverket para corregir el perfil de la vía identificado como riesgo nunca se llevaron a cabo tras la reorganización y la creación de Trafikverket, que carecía de sistematicidad en el seguimiento de medidas pendientes. La alternativa de protección vial utilizada tiene posibilidades limitadas para detectar un vehículo atascado y permitir que el tren se detenga a tiempo. Existían diferentes opiniones sobre qué parte debía realizar el mantenimiento invernal de la zona del paso a nivel en vía privada.",
+ "recomendaciones": [
+  "A Transportstyrelsen: examinar cómo Trafikverket gestiona el riesgo de que deficiencias de seguridad vial identificadas y con medidas decididas no se ejecuten (R1).",
+  "A Transportstyrelsen: examinar cómo Trafikverket aborda el riesgo que suponen los vehículos especiales para la explotación ferroviaria en los pasos a nivel (R2).",
+  "A Transportstyrelsen: examinar cómo Trafikverket realiza el seguimiento del trabajo para equipar más pasos a nivel con detección de obstáculos (R3).",
+  "A Trafikverket: investigar si existen otras medidas de seguridad vial decididas antes de su creación pero no ejecutadas o no seguidas (R4).",
+  "A Trafikverket: revisar con los mantenedores de vías privadas cómo se realiza el mantenimiento invernal en pasos a nivel en vías privadas, aclarando responsabilidades y comunicación de preparaciones especiales (R5).",
+  "A Trafikverket: realizar una revisión completa del enfoque para medir, identificar, analizar y evaluar el riesgo de cumbres de carretera peligrosas en los pasos a nivel (R6)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-05",
+ "titulo_erail": "Level crossing accident, 05-03-20, Hofors (Sweden)",
+ "ubicacion_erail": "Hofors",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.5694118,
+ "lng": 16.2671753,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hofors",
+ "estacion": "Hofors"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-10296",
+ "pais": "HU",
+ "erail_id": "HU-10296",
+ "md_es": "md-es/HU/2022/HU-10296 - 2022-0940-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0940-5",
+ "titulo": "Descarrilamiento de un coche de mercancías entre las estaciones de Karcag y Püspökladány (Hungría)",
+ "fecha_suceso": "2022-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "1674+36",
+  "linea": "línea n.º 100",
+  "texto": "entre las estaciones de Karcag y Püspökladány, vía derecha, pk 1674+36"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Prvá Slovenská Železničná a.s."
+ ],
+ "resumen": "El 30 de agosto de 2022, a las 15:05 h, el primer bogie del coche n.º 22 del tren de mercancías n.º 45499-2 descarriló en la línea n.º 100 entre Karcag y Püspökladány, en el pk 1674+36, circulando a 80 km/h por la vía derecha. El tren se detuvo en el pk 1689+17, dañando significativamente unos 1,2 km de vía. No hubo lesiones personales. La investigación determinó que concurrieron un defecto técnico del coche (botón del amortiguador de fricción soldado) y un defecto simultáneo de alineación y nivel en la vía.",
+ "causa_directa": "La causa fue la combinación de dos factores: el botón del amortiguador de fricción de una rueda del coche estaba previamente soldado a la placa de fricción del guiabujías, eliminando la amortiguación de dicha rueda, y en el lugar del suceso existía simultáneamente un defecto de alineación y un defecto de nivel en la vía. El efecto dinámico conjunto aumentó el riesgo de descarrilamiento y el vehículo perdió su capacidad de adaptación al defecto.",
+ "causas_sistemicas": "El sistema de supervisión de vía del operador de la red evalúa los defectos mayormente de forma individual; los procedimientos que evalúan la aparición conjunta de defectos son poco frecuentes o subjetivos en relación con la rapidez de formación de los defectos. La evaluación estática de los defectos de la vía es insuficiente para reconocer su peligro real en algunos casos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La comisión de investigación no emitió recomendación de seguridad al no poder determinarse las circunstancias exactas de origen del defecto técnico del vagón. PSŽ formuló observaciones divergentes solicitando la emisión de una recomendación de seguridad y cuestionando parte de las conclusiones del informe.",
+ "fecha": "2022-08-30",
+ "titulo_erail": "Train derailment, 30/8/2022, Karcag",
+ "ubicacion_erail": "Karcag ",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3036743,
+ "lng": 20.9298823,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Karcag",
+ "estacion": "Karcag"
+}

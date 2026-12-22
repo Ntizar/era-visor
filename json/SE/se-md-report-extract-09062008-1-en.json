@@ -1,0 +1,41 @@
+{
+ "id": "se-md-report-extract-09062008-1-en",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/Report-extract_09062008-1-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2009:04",
+ "titulo": "Casi accidente por paso de señal de acceso en stop en Bryngenäs, Suecia, con arado de balasto y tren de cercanías",
+ "fecha_suceso": "2008-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Bryngenäs",
+  "provincia": null,
+  "pk": null,
+  "linea": "Mölndal–Herrljunga vía Gotemburgo",
+  "texto": "Señal de acceso Bryngenäs 22, aproximación al apartadero"
+ },
+ "entidades": [
+  "SHK",
+  "Agencia Sueca de Transportes"
+ ],
+ "resumen": "Un arado de balasto transportado como tren de trabajo desde Mölndal hasta Herrljunga vía Gotemburgo pasó la señal de acceso Bryngenäs 22 que mostraba detención, adentrándose en una vía de apartadero. En ese mismo momento, un tren de cercanías que circulaba desde Alingsås hacia Gotemburgo entró en la estación por la misma vía. El conductor del tren vio el vehículo acercándose y logró detenerse a tiempo, evitándose una colisión. El arado no estaba equipado con ATC (sistema de protección del tren).",
+ "causa_directa": "El tren de trabajo para transporte pasó la señal de acceso Bryngenäs 22 que mostraba «stop» sin permiso, porque no se detectó a tiempo la señal de aproximación ni la señal de acceso.",
+ "causas_sistemicas": "El vehículo no estaba equipado con ATC (sistema de protección del tren), lo que permitió que el tren de trabajo pasara la señal de acceso sin ser detenido automáticamente.",
+ "recomendaciones": [
+  "Introducir con carácter urgente un requisito para el uso de sistemas de protección del tren en los vehículos que circulen por infraestructuras equipadas con estos sistemas (destinatario: Agencia Sueca de Transportes) (RJ 2009:04 R1)",
+  "Mejorar las rutinas para la emisión de permisos y la supervisión, de modo que se puedan detectar cualquier falta de disposiciones esenciales para la seguridad del tráfico (destinatario: Agencia Sueca de Transportes) (RJ 2009:04 R2)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

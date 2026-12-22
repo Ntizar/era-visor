@@ -1,0 +1,43 @@
+{
+ "id": "hu-5993",
+ "pais": "HU",
+ "erail_id": "HU-5993",
+ "md_es": "md-es/HU/2018/HU 24.08.2018 2018-1019-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-1019-5",
+ "titulo": "Paso de señal en la estación Dömsöd por un tren de pasajeros (Hungría)",
+ "fecha_suceso": "2018-08-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Dömsöd",
+  "provincia": null,
+  "pk": "440+00",
+  "linea": null,
+  "texto": "Estación de Dömsöd, vía principal de paso III, punto kilométrico 440+00"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro S.A.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 24 de agosto de 2018, el tren de pasajeros n.º 343-2 (7927) atravesó la señal de entrada con indicación «Alto» en la estación de Dömsöd, Hungría. El maquinista no observó la luz amarilla de preaviso de la señal de entrada y continuó circulando sin detenerse, pasando la señal en rojo. La situación se vio agravada por un encuentro triple de trenes que generó una conciencia situacional engañosa en el maquinista. El tren se detuvo tras la infracción de la señal, a unos 485 m más adelante, sin consecuencias graves para las personas.",
+ "causa_directa": "El maquinista no observó la imagen de indicación amarilla de la señal de entrada, por lo que no se preparó adecuadamente para la parada.",
+ "causas_sistemicas": "La organización del tráfico ferroviario y la elección de las vías de recepción resultaron engañosas. El maquinista se aproximó al tramo de vía a recorrer lentamente con un estilo de conducción que causa gran desviación de la atención. El personal de dirección de tráfico no informa a los maquinistas sobre situaciones de tráfico complejas y distintas de la operación normal (encuentro triple de trenes). El dispositivo EÉVB empleado no es adecuado para detener el tren antes de la señal con indicación «¡Alto!».",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-08-24",
+ "titulo_erail": "Spad, 24-08-18, Dömsöd (Hungary)",
+ "ubicacion_erail": "Dömsöd",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1104658,
+ "lng": 19.0797618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dömsöd",
+ "estacion": "Dömsöd"
+}

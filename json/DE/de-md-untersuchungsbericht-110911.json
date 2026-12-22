@@ -1,0 +1,41 @@
+{
+ "id": "de-md-untersuchungsbericht-110911",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht-110911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2011-09/059-3323#007-001",
+ "titulo": "Colisión del IC 2313 con corriente de lodo entre Werlau y St. Goar en la línea del Rin izquierdo (Colonia–Bingen)",
+ "fecha_suceso": "2011-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Werlau St Goar",
+  "provincia": null,
+  "pk": "123,664",
+  "linea": "2630 Colonia – Bingen",
+  "texto": "Entre las estaciones de Werlau y St. Goar, pk 123,664, paso inferior bajo la vía obstruido por lodo y gravilla"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 11 de septiembre de 2011, el tren IC 2313 (Hamburgo-Altona – Stuttgart Hbf) colisionó con una corriente de lodo y gravilla en la línea 2630 Colonia–Bingen, entre las estaciones de Werlau y St. Goar, en el pk 123,664. Tras lluvias torrenciales, aproximadamente 80 a 100 m³ de lodo y gravilla descendieron por un cauce natural en la ladera y se acumularon en la entrada de un paso inferior, inundando las vías. La locomotora líder (serie 101), el coche piloto y tres coches más descarrilaron con todos sus ejes. El maquinista resultó gravemente herido y 10 viajeros y 4 empleados resultaron heridos leves.",
+ "causa_directa": "Tras lluvias torrenciales, aproximadamente 80 a 100 m³ de masas de lodo y gravilla descendieron por una canaleta natural situada en la ladera y se acumularon en la entrada de un paso inferior junto a la vía en el km 123,664, inundando las vías. El IC 2313 colisionó con estas masas y descarriló.",
+ "causas_sistemicas": "Las precipitaciones intensas saturaron el suelo agrícola, favoreciendo el escurrimiento y el lavado de las fracciones finas del suelo. La gran cantidad de agua lavó el cauce del talud hasta la roca madre, provocando la rotura de las laderas laterales del cauce y la exposición o daño de las raíces. El talud había sido inspeccionado desde 2005 por varios especialistas y clasificado como inofensivo. Además, la avería del sistema de radio de trenes retrasó la clausura de la vía adyacente (14 minutos después del incidente). No existía un procedimiento claro de notificación para personal de tren sin conductor operativo ni teléfono de línea en caso de avería del sistema de radio.",
+ "recomendaciones": [
+  "A DB Netz AG: En una evaluación de riesgos, deberían estimarse las probabilidades de ocurrencia y las cantidades de precipitaciones futuras esperadas (lluvias torrenciales desencadenantes del incidente). A continuación, deberían someterse a revisión los cauces y las instalaciones de drenaje, junto con sus respectivas cuencas de captación, con el objetivo de identificar y aplicar las medidas de protección adicionales necesarias.",
+  "A DB Netz AG: Implementación de una «otra conexión telefónica» conforme a la Ril 408.0581 para la emisión de una orden de parada de emergencia por parte del personal de tren en líneas sin teléfono de línea."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "de-5712",
+ "pais": "DE",
+ "erail_id": "DE-5712",
+ "md_es": "md-es/DE/2018/DE-5712 - Schwaigen - Landau an der Isar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-07/004-3323",
+ "titulo": "Colisión entre tren RE 4062 y pequeño transportador en paso a nivel km 43,149 entre Schwaige y Landau a der Isar",
+ "fecha_suceso": "2018-07-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Schwaige – Landau a der Isar",
+  "provincia": null,
+  "pk": "43,149",
+  "linea": "5634",
+  "texto": "Cruce de nivel (BÜ) en el km 43,149, entre las estaciones Schwaige y Landau a der Isar"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 09.07.2018 a las 09:48 h, el tren de pasajeros RE 4062, en su trayecto de Múnich Hbf a Passau Hbf, colisionó en el cruce de nivel del km 43,149 con un pequeño transportador que circulaba con las señales de tráfico apagadas y la barrera semicircular abierta. El conductor del transportador murió y dos personas resultaron heridas leves. La causa fue la circulación del tren sin la seguridad técnica establecida del paso a nivel, ya que se estaban realizando trabajos de mantenimiento en la instalación de seguridad del cruce (BÜSA). Se detectaron graves deficiencias en la comunicación y documentación entre los implicados.",
+ "causa_directa": "Ejecución del trayecto de tren 4062 sin la seguridad técnica establecida del paso a nivel en el km 43,149. El Fdl Schwaige interpretó erróneamente una comunicación telefónica con la especialista LST n.º 1 como autorización para la circulación, cuando solo se refería a la disponibilidad funcional del paso a nivel.",
+ "causas_sistemicas": "Deficiencias considerables en la comunicación y documentación recíproca entre los implicados. Las conversaciones operativamente relevantes se llevaron a través de red de telefonía móvil pública en lugar de GSM-R, por lo que no fueron grabadas. Falta de documentación por parte de las especialistas LST. La formulación utilizada por el Fdl Schwaige ('funktionsbereit') no correspondía a las exigencias operativas para la autorización de un trayecto. El procedimiento de encomienda de trabajo mediante MEG no preveía la designación formal de un responsable de los trabajos.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-09",
+ "titulo_erail": "Level crossing accident, 09-07-18, Bf Schwaigen â€“ Bf Landau (Isar) (Germany)",
+ "ubicacion_erail": "Bf Schwaigen â€“ Bf Landau (Isar)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

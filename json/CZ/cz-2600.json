@@ -1,0 +1,49 @@
+{
+ "id": "cz-2600",
+ "pais": "CZ",
+ "erail_id": "CZ-2600",
+ "md_es": "md-es/CZ/2013/ZZ_Varnsdorf_Rybniste-07082013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2422/2013/DI",
+ "titulo": "Colisión del tren Os 20912 con un vehículo en el paso a nivel P 3467 entre las estaciones Varnsdorf y Rybniště (República Checa)",
+ "fecha_suceso": "2013-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Varnsdorf",
+  "provincia": null,
+  "pk": "7,527",
+  "linea": "Varnsdorf – Rybniště",
+  "texto": "vía de tramo entre est. Varnsdorf y est. Rybniště, paso a nivel P 3467 protegido con cruces de advertencia"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "Vogtlandbahn-GmbH",
+  "Česká pošta"
+ ],
+ "resumen": "El 7 de agosto de 2013, el tren regional Os 20912 colisionó con un vehículo motorizado por carretera propiedad de Česká pošta en el paso a nivel P 3467, protegido únicamente con cruces de advertencia, entre las estaciones Varnsdorf y Rybniště. La conductora del vehículo accedió al paso a nivel cuando se aproximaba un tren, debido a que la vegetación obstruía las condiciones de visibilidad. No hubo heridos y los daños totales ascendieron a 20 000 CZK.",
+ "causa_directa": "Entrada del vehículo motorizado por carretera en el paso a nivel en el momento en que se aproximaba un tren, combinada con la falta de visibilidad libre hacia la vía en el campo visual de la conductora del vehículo, causada por vegetación obstruante.",
+ "causas_sistemicas": "Actividad de control insuficiente del gestor de la vía sobre la calidad de las inspecciones realizadas en el paso a nivel P 3467. Incumplimiento de los procedimientos tecnológicos del gestor de la vía en la garantía de las condiciones de visibilidad en dicho paso a nivel.",
+ "recomendaciones": [
+  "Al gestor de la vía Správa železniční dopravní cesty: verificar las condiciones reales de visibilidad en todos los pasos a nivel protegidos únicamente con señales de cruce conforme a la ČSN 73 6380 Z1 y, en caso de incumplimiento, modificar sin demora las condiciones de visibilidad para garantizar la explotación segura del transporte ferroviario y de la circulación vial.",
+  "Al gestor de la vía Správa železniční dopravní cesty: adoptar medidas para mejorar el sistema de control interno de modo que las inspecciones de pasos a nivel se realicen correctamente, se verifiquen las condiciones de visibilidad y se subsanen las deficiencias detectadas.",
+  "Al transportista Vogtlandbahn-GmbH: equipar todas las locomotoras aún no equipadas con un dispositivo que registre la emisión de la señal acústica de aviso, dado que la imposibilidad de acreditar esta actividad puede perjudicar a alguna de las partes implicadas en sucesos similares.",
+  "A la Autoridad Ferroviaria (Organismo Ferroviario): adoptar medidas encaminadas a extender las recomendaciones anteriores a los demás gestores de vías y transportistas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-07",
+ "titulo_erail": "Level crossing accident, 07/08/2013, Open line between Varnsdorf and Rybniste stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Varnsdorf and Rybniste stations",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.9031972,
+ "lng": 14.6386338,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Varnsdorf",
+ "estacion": "Varnsdorf"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-23-12-2017-zz-t-ebovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 23.12.2017 ZZ TÅ™ebovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4766/2017/DI",
+ "titulo": "Arrastre del pasajero atrapado por la puerta del tren R 891 durante la salida de la estación Česká Třebová",
+ "fecha_suceso": "2017-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Česká Třebová",
+  "provincia": null,
+  "pk": "0,177",
+  "linea": "309A Přerov – Česká Třebová",
+  "texto": "Estación Česká Třebová, entre las vías de estación 12 y 14, km 0,177. Final del suceso en el tramo entre Třebovice v Čechách y Rudoltice v Čechách, vía de tramo 1, km 11,380."
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "Un pasajero intentó subir al tren R 891 cuando este ya estaba en movimiento desde la estación Česká Třebová. Quedó atrapado por la puerta del coche Bdpee 231 y fue arrastrado durante aproximadamente 11 km hasta el tramo entre Třebovice v Čechách y Rudoltice v Čechách. El resultado fue un fallecido. El vehículo y sus puertas funcionaban correctamente según las pruebas realizadas.",
+ "causa_directa": "Intento de subida del pasajero a un vehículo ferroviario en movimiento, desde un lugar no accesible al público.",
+ "causas_sistemicas": "Consumo de alcohol por parte del pasajero antes del inicio de su conducta de riesgo. Conducta de riesgo del pasajero consistente en su comportamiento durante la parada y la salida del tren R 891. No se detectaron causas sistémicas en el sistema de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-12-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8969937,
+ "lng": 16.446617,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Česká Třebová",
+ "estacion": "Česká Třebová"
+}

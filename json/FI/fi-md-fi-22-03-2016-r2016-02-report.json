@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-fi-22-03-2016-r2016-02-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 22.03.2016 R2016-02 - Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-02",
+ "titulo": "Colisión de un vagón con una bobina de acero en ramales y descarrilamiento en Matkaneva el 23.3.2016",
+ "fecha_suceso": "2016-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Matkaneva",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cerca de la estación de Matkaneva; los vagones se detuvieron y quedaron en la estación de Härmä"
+ },
+ "entidades": [
+  "SSAB Europe Oy",
+  "VR-Yhtymä Oy",
+  "VR Transpoint",
+  "Liikennevirasto",
+  "Finrail Oy"
+ ],
+ "resumen": "El 23 de marzo de 2016, durante el transporte del tren de mercancías 55002 procedente de la fábrica de acero SSAB en Raahe, una bobina de acero laminado en frío cayó de su vagón cisterna al aflojarse y romperse los anillos de ojo que mantenían unido el fajo de carretes. La bobina colisionó con la locomotora 3045 provocando su descarrilamiento cerca de la estación de Matkaneva. La investigación analizó el proceso de atadura de las bobinas en la fábrica, la carga en los vagones y las características de circulación del material rodante.",
+ "causa_directa": "El aflojamiento y rotura de los anillos de ojo que mantenían unido el fajo de carretes de flejes permitió la inclinación y caída de una bobina de acero durante el transporte, que colisionó con la locomotora causando el descarrilamiento.",
+ "causas_sistemicas": "Deficiencias en la determinación y verificación numérica de la atadura de los fajos de carretes; falta de recopilación y gestión de desviaciones relacionadas con la atadura, el manejo en almacén y el transporte; ausencia de colaboración entre SSAB y VR en la evaluación de riesgos del transporte ferroviario de bobinas; distribución subóptima de la carga en los vagones que generaba aceleraciones laterales cercanas al límite normativo.",
+ "recomendaciones": [
+  "[2017-S3] SSAB determine y verifique numéricamente la atadura que mantiene unido el fajo de carretes de flejes, teniendo en cuenta las solicitaciones causadas por el manejo en la fábrica y las aceleraciones laterales en el transporte ferroviario.",
+  "[2017-S4] VR determine las mejores ubicaciones de los carretes en los vagones para mejorar las características de circulación del vagón cargado y tenga en cuenta los resultados en la instrucción de carga.",
+  "[2017-S5] SSAB recopile información sobre las desviaciones relacionadas con la atadura, el manejo en almacén y el transporte, y las gestione, en colaboración con el operador del tráfico ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-03-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

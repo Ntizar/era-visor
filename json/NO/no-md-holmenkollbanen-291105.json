@@ -1,0 +1,45 @@
+{
+ "id": "no-md-holmenkollbanen-291105",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2005/Holmenkollbanen-291105.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/07",
+ "titulo": "Incendio en tren de metro tras arranque de pantógrafos y catenaria entre Slemdal y Ris, Holmenkollbanen (Oslo)",
+ "fecha_suceso": "2005-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Slemdal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Holmenkollbanen",
+  "texto": "Entre las estaciones Slemdal y Ris, tramo Majorstuen – Frognerseteren"
+ },
+ "entidades": [
+  "Oslo T-banedrift AS"
+ ],
+ "resumen": "El 29 de noviembre de 2005 a las 09:28, los pantógrafos de dos trenes de metro que circulaban en direcciones opuestas fueron arrancados en la línea Holmenkollbanen entre Slemdal y Ris. El hilo de contacto cayó sobre el techo del tren 101 provocando un cortocircuito e incendio. La corriente no fue cortada hasta que el personal eléctrico accionó manualmente el interruptor. Ningún pasajero resultó herido; ambos trenes sufrieron daños graves en material rodante e instalación de catenaria.",
+ "causa_directa": "No está claro si la rotura del grafito del colector de corriente o la interacción entre el sistema de catenaria y el colector de corriente provocaron el arranque de la catenaria y el posterior incendio. Se observaron marcas de desgaste notables en el colector de corriente del tren 103 y fragmentos de grafito con fracturas antiguas y recientes.",
+ "causas_sistemicas": "La instalación de catenaria (construida en 1928) no está compensada por peso ni puesta a tierra, lo que la hace vulnerable a variaciones de temperatura. Las protecciones de sobrecorriente no habían sido medidas ni calibradas adecuadamente. El director de tráfico no recibió formación específica para operar los interruptores de catenaria. En emergencias se limitan las zonas de corte para no interrumpir el servicio, dejando partes bajo tensión.",
+ "recomendaciones": [
+  "JB 2007/14T: A las autoridades de supervisión que ordenen a Oslo T-banedrift evaluar si los requisitos de competencia actuales de los reguladores de tráfico son suficientes para realizar un corte de corriente controlado de forma segura.",
+  "JB 2007/15T: A las autoridades de supervisión que insten a Oslo T-banedrift a implantar procedimientos de control y calibración de los distintos protectores de la instalación de línea de contacto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-11-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9509017,
+ "lng": 10.6943596,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Slemdal",
+ "estacion": "Slemdal"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "be-md-be-21-09-2017-verslag-oostende",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2017/BE 21.09.2017 verslag Oostende.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de una persona con las vías en la estación de Ostende el 21 de septiembre de 2017",
+ "fecha_suceso": "2017-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ostende",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 50A",
+  "texto": "Estación de Ostende, aguas abajo de las agujas tras la curva en S desde vía VI hacia la vía A de la Línea 50A, bajo el puente de la carretera Slijkensesteenweg"
+ },
+ "entidades": [
+  "Infrabel",
+  "NMBS",
+  "JV Strukton-Taveirne"
+ ],
+ "resumen": "El 21 de septiembre de 2017 sobre las 7h00, dos empleados de una empresa contratista especializada en obras ferroviarias realizaban trabajos preparativos junto a una vía en servicio en la estación de Ostende, fuera del horario laboral previsto y sin que las medidas de protección estuvieran aplicables. El tren de viajeros E1807 (Ostende/Amberes-Central) salió de la vía VI y, al descender de una curva en S formada por agujas, el maquinista observó a una persona agachada dentro de la zona de peligro de la vía. Pese a aplicar los frenos, no pudo evitar la colisión; la víctima, un ayudante de jefe de obra en formación, falleció en el acto.",
+ "causa_directa": "Realización, fuera del horario de trabajo previsto, de trabajos por parte del personal de la contratista en una vía en servicio, sin autorización previa y sin que las medidas de seguridad previstas estuvieran en vigor.",
+ "causas_sistemicas": "Subestimación por parte del jefe de obra del peligro derivado de no oír y ver a tiempo un tren entrante y de no ser visto a tiempo por el maquinista. La sensibilización recibida (folleto de acogida, formación, reuniones toolbox) no fue suficiente para concienciar a los trabajadores. El procedimiento LMRA del subcontratista no preveía confirmaciones escritas, por lo que no era rastreable, y una ejecución correcta habría impedido realizar los trabajos.",
+ "recomendaciones": [
+  "Al subcontratista: continuar sin cesar los esfuerzos por sensibilizar a su personal sobre el peligro que suponen los trenes en movimiento y reflexionar sobre cómo asegurar la aplicación incondicional de los acuerdos de seguridad por parte de su personal.",
+  "Al contratista: seguir sensibilizando a su personal sobre la importancia de la LMRA y reflexionar sobre cómo garantizar la aplicación de la LMRA por parte de su personal."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

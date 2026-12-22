@@ -1,0 +1,48 @@
+{
+ "id": "uk-4843",
+ "pais": "GB",
+ "erail_id": "UK-4843",
+ "md_es": "md-es/UK/2015/UK 03.06.2015 Angerstein.md",
+ "modelo": "qwen4-max",
+ "expediente": "10/2016",
+ "titulo": "Descarrilamiento de un tren de mercancías vacío en Angerstein Junction, cerca de Charlton (sureste de Londres)",
+ "fecha_suceso": "2015-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Charlton",
+  "provincia": "Londres (sureste de Londres), Reino Unido",
+  "pk": null,
+  "linea": "North Kent (Blackheath–Charlton)",
+  "texto": "Aproximadamente 50 metros antes de la unión de la línea procedente de las vías de apartadero de Angerstein Wharf con las líneas de North Kent, dentro de las agujas de guarda curvas 851A; Angerstein Junction está en el punto 8 millas 46 cadenas desde London Charing Cross"
+ },
+ "entidades": [
+  "VTG Rail UK",
+  "Network Rail",
+  "Aggregate Industries"
+ ],
+ "resumen": "Hacia las 12:10 del miércoles 3 de junio de 2015, un vagón de un tren de mercancías vacío descarriló en la aproximación a Angerstein Junction, cerca de Charlton, en el sureste de Londres, cuando el tren salía de las vías de apartadero de Angerstein Wharf para incorporarse a las líneas de North Kent. El tren continuó a través de la unión y descarrilaron dos vagones más, deteniéndose unos 160 metros después del descarrilamiento inicial, con los tres vagones obstruyendo parcialmente la línea opuesta abierta al tráfico. No se vieron implicados otros trenes y nadie resultó herido, pero se produjeron daños significativos en la infraestructura ferroviaria. Los vagones descarrilaron porque la rueda delantera derecha de uno de ellos soportaba una carga insuficiente para evitar que trepara y saltara por encima del raíl exterior en un tramo curvo de vía.",
+ "causa_directa": "Carga insuficiente sobre la rueda delantera derecha de uno de los vagones, que permitió el ascenso de pestaña y el salto sobre el raíl exterior en curva. Dicha descarga se debió a la combinación de una suspensión bloqueada en una posición, un bastidor de bogie retorcido y una torsión prevista en la vía.",
+ "causas_sistemicas": "Deficiencias en los procesos de mantenimiento de vagones de VTG Rail UK y falta de comprensión en el sector de los mecanismos y velocidades de desgaste de las superficies de fricción de la suspensión de los bogies Y25 que pueden conducir al bloqueo de la suspensión; configuración de la infraestructura en Angerstein Junction (agujas de parada 851A, disposición del riel de contraguía, perfiles de velocidad y frenado, señalización) que contribuye al riesgo de descarrilamiento; escaso aprovechamiento de los datos disponibles de carga de ruedas (Wheelchex/Gotcha) para detectar vagones defectuosos o con cargas desiguales.",
+ "recomendaciones": [
+  "A VTG Rail UK: mejorar sus procesos de mantenimiento de vagones.",
+  "A VTG Rail UK: contactar con otras entidades responsables del mantenimiento de vagones de mercancías para revisar y, si procede, modificar los regímenes de inspección y mantenimiento de vagones con bogies Y25, garantizando que las frecuencias de inspección y/o sustitución de las superficies de fricción sean compatibles con las velocidades de desgaste previsibles, comprendiendo los mecanismos y velocidades de desgaste y los límites que conducen al bloqueo de la suspensión.",
+  "A Network Rail: revisar y, si procede, modificar la configuración de la infraestructura entre Angerstein Junction y las vías muertas de Angerstein Wharf para reducir su contribución al riesgo de descarrilamiento en las inmediaciones de las agujas de parada 851A, considerando tipos de vagones y cargas, disposición del riel de contraguía, perfiles de velocidad y frenado, ubicación y funcionamiento de la señalización y ubicación de las agujas de parada o medidas alternativas de mitigación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye un punto de aprendizaje que refuerza una recomendación anterior sobre el uso de los datos de carga de ruedas disponibles para identificar vagones con defectos o cargas desiguales que circulan por la infraestructura de Network Rail. Se produjo un descarrilamiento similar en la misma ubicación el 2 de abril de 2014. Velocidad autorizada de salida de los apartaderos: 15 mph (24 km/h).",
+ "fecha": "2015-06-03",
+ "titulo_erail": "Train derailment, 03-06-15, Angerstein Junction (United Kingdom)",
+ "ubicacion_erail": "Angerstein Junction",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4868675,
+ "lng": 0.0314121,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Charlton",
+ "estacion": "Charlton"
+}

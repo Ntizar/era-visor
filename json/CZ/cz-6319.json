@@ -1,0 +1,43 @@
+{
+ "id": "cz-6319",
+ "pais": "CZ",
+ "erail_id": "CZ-6319",
+ "md_es": "md-es/CZ/2020/CZ_6319-210212_Tisnov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2384/2020/DI",
+ "titulo": "Descarrilamiento de dos vehículos remolcados del tren R 975 al entrar en la estación de Tišnov (República Checa)",
+ "fecha_suceso": "2020-08-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tišnov",
+  "provincia": null,
+  "pk": "30,515",
+  "linea": "Brno-Židenice – Havlíčkův Brod",
+  "texto": "Vía ferroviaria de categoría de ámbito nacional, aguja n.º 33, pk 30,515"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de agosto de 2020, a las 9:14 h, dos vehículos ferroviarios remolcados situados al final del tren de larga distancia R 975 descarrilaron al entrar en la estación de Tišnov (República Checa). El descarrilamiento se produjo en la aguja n.º 33, que cambió de posición mientras estaba ocupada por los vehículos en movimiento. No hubo daños personales; el daño material total ascendió a 5 870 984 Kč.",
+ "causa_directa": "Operación no autorizada de elementos del enclavamiento de estación de Tišnov que provocó el cambio de la aguja n.º 33 cuando estaba ocupada por los vehículos ferroviarios en movimiento del tren R 975, causada por un error involuntario de la persona cualificada que operaba dicho equipamiento.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad durante la realización de la intervención en los circuitos de vía del enclavamiento de estación de Tišnov, que habrían impedido el cambio de la aguja bajo los vehículos en movimiento ante un error del operador. La DI no detectó causa sistémica adicional.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-08-13",
+ "titulo_erail": "Train derailment, 13-08-20, TiÅ¡nov station (Czech Republic)",
+ "ubicacion_erail": "TiÅ¡nov station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3470823,
+ "lng": 16.4183182,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tišnov",
+ "estacion": "Tišnov"
+}

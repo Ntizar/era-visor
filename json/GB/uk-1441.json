@@ -1,0 +1,39 @@
+{
+ "id": "uk-1441",
+ "pais": "GB",
+ "erail_id": "UK-1441",
+ "md_es": "md-es/UK/2012/121018_R232012_Grosmont_21052012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23/2012",
+ "titulo": "Accidente mortal a un guardafrenos voluntario en la estación de Grosmont, North Yorkshire Moors Railway",
+ "fecha_suceso": "2012-05-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Grosmont",
+  "provincia": "North Yorkshire",
+  "pk": null,
+  "linea": "North Yorkshire Moors Railway",
+  "texto": "Estación de Grosmont, vía del andén n.º 4, durante maniobra de desacoplamiento"
+ },
+ "entidades": [
+  "North Yorkshire Moors Railway"
+ ],
+ "resumen": "Un guardafrenos voluntario resultó herido mortalmente tras quedar atrapado entre dos coches en la estación de Grosmont durante una maniobra de desacoplamiento. La locomotora de vapor S15 n.º 825 estaba retirando un coche Mark 1 cuando cambió inesperadamente de sentido y empujó el coche hacia los restantes. El guardafrenos se había situado entre los vehículos para completar las tareas post-desacoplamiento y fue aplastado.",
+ "causa_directa": "El inversor de tornillo de la locomotora no estaba bloqueado con el trinquete mecánico y se movió bajo el peso de las varillas de radio de la distribuidora de vapor, cambiando la posición de marcha atrás a marcha adelante completa. Esto provocó que la locomotora cambiara de sentido e empujara el coche contra los demás.",
+ "causas_sistemicas": "El guardafrenos se situó entre los vehículos sin motivo para creer que la locomotora cambiaría de sentido. Las disposiciones de gestión de seguridad del NYMR relativas a maniobras, formación y evaluación del personal no reflejaban las mejores prácticas ni aseguraban una comprensión adecuada de los peligros inherentes a las maniobras.",
+ "recomendaciones": [
+  "Al North Yorkshire Moors Railway: revisar sus disposiciones de gestión de seguridad en relación con las maniobras, incluyendo reglas, método de formación, método de evaluación (práctica y escrita) y sistema de comprobaciones de gestión."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-05-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 2012-05-21, Grosmont station (United Kingdom)",
+ "ubicacion_erail": "Grosmont station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

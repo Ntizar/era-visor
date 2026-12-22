@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-270213-291013-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_270213_291013_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0016/2013",
+ "titulo": "Escape de castillete autopropulsado y colisión con tren de trabajos entre Pitis y Pinar de las Rozas (Madrid)",
+ "fecha_suceso": "2013-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pitis",
+  "provincia": "Madrid",
+  "pk": "15+600",
+  "linea": "100 Hendaya – Madrid Chamartín",
+  "texto": "Plena vía, tramo Pitis - El Tejar, vía 1, entre las estaciones de Pitis y Pinar de las Rozas"
+ },
+ "entidades": [
+  "Adif",
+  "Elecnor",
+  "Guinovart-Ferrovial"
+ ],
+ "resumen": "El 27 de febrero de 2013 a las 04:10 h, en la línea 100 Hendaya–Madrid Chamartín entre las estaciones de Pitis y Pinar de las Rozas, un castillete autopropulsado de electrificación se soltó de la plataforma arrastrada por la dresina del tren T3. Por efecto de la fuerte pendiente (16,80‰) el castillete recorrió unos 3.400 metros a la deriva hasta chocar con el tren T1 de trabajos de sustitución de carril, descarrilando éste. Se produjeron cuatro heridos leves.",
+ "causa_directa": "Fallo humano por incorrecto enganche del castillete a la plataforma arrastrada por la dresina y no conexión adecuada de las mangueras del freno de emergencia, impidiendo la actuación del frenado.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Recomendación 16/13-1 (destinatario: Adif): El encargado de trabajos de Adif deberá cerciorarse y requerir que, entre el personal de la contrata que realiza trabajos de mantenimiento, haya un responsable de verificar las correctas operaciones con el material móvil que permita una circulación segura."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

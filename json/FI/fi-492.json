@@ -1,0 +1,50 @@
+{
+ "id": "fi-492",
+ "pais": "FI",
+ "erail_id": "FI-492",
+ "md_es": "md-es/FI/2007/FI 21.11.2007 B7_07R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B7/2007R",
+ "titulo": "Accidente en paso a nivel sin vigilancia con resultado de muerte en Heikinpellontie, Lahti",
+ "fecha_suceso": "2007-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Päijät-Häme",
+  "pk": null,
+  "linea": "Lahti–Heinola",
+  "texto": "Paso a nivel sin vigilancia de Heikinpellontie, Lahti"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy (VR Group)",
+  "Banförvaltningscentralen (Administración Ferroviaria Finlandesa)",
+  "Rautatievirasto (Agencia Ferroviaria Finlandesa)",
+  "Järnvägsverket"
+ ],
+ "resumen": "El 21 de noviembre de 2007 a las 12:55 se produjo un accidente mortal en el paso a nivel sin vigilancia de Heikinpellontie en Lahti. Un automóvil Volkswagen Golf no se detuvo y se incorporó a la vía por delante del tren de mercancías 2873, tractado por una locomotora Dv12, en trayecto de Lahti a Heinola. El conductor único del vehículo falleció instantariamente; el automóvil quedó destruido y la parte frontal de la locomotora sufrió daños menores. Las operaciones de rescate se retrasaron porque el control de tráfico llamó al centro de emergencias equivocado y hubo dificultades para localizar el lugar exacto.",
+ "causa_directa": "El conductor del automóvil no detectó el tren al aproximarse al paso a nivel. Su atención pudo verse mermada por el conocimiento habitual del paso a nivel y por la percepción de que el tráfico ferroviario era escaso.",
+ "causas_sistemicas": "El paso a nivel no cumple los criterios de visibilidad establecidos en las instrucciones relativas a pasos a nivel, aunque sí cumple los de campo visual y ángulo de cruce. Varios pasos a nivel del tramo Lahti–Heinola presentan deficiencias de visibilidad. Los retrasos en el rescate se debieron a la llamada al centro de emergencias equivocado y a la incompatibilidad de los datos de localización entre el control de tráfico y los centros de emergencia.",
+ "recomendaciones": [
+  "S243: Adelantar las acciones de mejora de seguridad en los pasos a nivel del tramo Lahti–Heinola antes de las inversiones de renovación programadas (sustitución de pasos a nivel, mejoras de líneas de visión, plataformas de espera y ajuste del ángulo de cruce). Destinatarios: Administración Ferroviaria Finlandesa, ciudades de Lahti y Heinola, municipio de Nastola, consejos locales de mantenimiento vial y Administración de Carreteras Finlandesa.",
+  "S244: Reducir el límite de velocidad en la proximidad de los pasos a nivel con mala línea de visión en el tramo Lahti–Heinola, en la medida razonablemente posible (se sugiere 50 km/h).",
+  "S211 (reiterada): Garantizar que siempre que se necesite ayuda urgente del servicio de rescate se llame también al número de emergencia general desde el lugar del suceso, además de notificar al control de tráfico.",
+  "S212 (reiterada): Garantizar la conformidad de los datos de localización utilizados por el ferrocarril con el sistema de datos de las Agencias de Respuesta de Emergencia, p. ej., instalando los datos de punto kilométrico en sus sistemas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-11-21",
+ "titulo_erail": "Level crossing accident, 21-11-07, Lahti, Heikinpellontie / Unprotected Heikinpellontie level crossing, Lahti - Heinola section of line. (Finland)",
+ "ubicacion_erail": "Lahti, Heikinpellontie / Unprotected Heikinpellontie level crossing, Lahti - Heinola section of line.",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.9761238,
+ "lng": 25.660245,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lahti",
+ "estacion": "Lahti"
+}

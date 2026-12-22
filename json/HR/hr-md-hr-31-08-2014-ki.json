@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-hr-31-08-2014-ki",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 31.08.2014 KI.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/14-02/28",
+ "titulo": "Descarrilamiento de vagones de mercancías en la estación de Rijeka, Croacia, 31 de agosto de 2014",
+ "fecha_suceso": "2014-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rijeka",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Rijeka, zona de mercancías, agujas número 140 y 141, desde el puerto hacia la zona de mercancías"
+ },
+ "entidades": [
+  "HŽ Cargo d.o.o.",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 31 de agosto de 2014 a las 14:40, una locomotora de maniobras arrastraba 18 vagones vacíos desde el puerto hasta la zona de mercancías de la estación de Rijeka. El convoy pasó primero por la aguja número 140 en dirección a Ložione y, al regresar empujado por la misma aguja, los vagones número 4 y 5 descarrilaron. La trayectoria a través de la aguja 140 no estaba asegurada correctamente y la aguja se desplazó durante el paso del convoy. Los operarios de maniobra no comprobaron la posición de la aguja antes de cruzarla.",
+ "causa_directa": "La no aseguración del recorrido de circulación de tal manera que la aguja número 140 no estaba suficientemente fijada, lo que provocó un desplazamiento de la aguja durante el paso del tren de maniobras y el consiguiente descarrilamiento de los vagones número 4 y 5.",
+ "causas_sistemicas": "Hierba alta alrededor de la vía y de la aguja número 140, que pudo reducir la visibilidad de la aguja y del mango de manejo. Insuficiente supervisión del mantenimiento ordinario de la infraestructura (corte de hierba, limpieza de residuos). Ausencia de candado para asegurar el cierre de la aguja número 140.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Entre 2009 y agosto de 2014 se registraron veinte descarrilamientos en el ámbito de la estación de Rijeka. El puesto de trabajo del conmutador del bloque III fue suprimido temporalmente en mayo de 2014. AIN no formula recomendaciones de seguridad para este accidente.",
+ "fecha": "2014-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3299658,
+ "lng": 14.4302486,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rijeka",
+ "estacion": "Rijeka"
+}

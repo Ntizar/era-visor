@@ -1,0 +1,40 @@
+{
+ "id": "no-md-2011-09-mx-3000-260110",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2011-09 MX-3000 - 260110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/09",
+ "titulo": "Informe temático sobre incendios en colectores de corriente en trenes de metro tipo MX-3000 en Oslo",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Red de Oslo T-bane",
+  "texto": "Siete lugares distintos de la red de Oslo T-banedrift; túnel del tramo común entre Tøyen y Grønland, estación Manglerud, estación Østhorn y otras líneas"
+ },
+ "entidades": [
+  "Kollektivtransportproduksjon AS",
+  "Oslo T-banedrift AS",
+  "Oslo Vognselskap AS (OVS)",
+  "Siemens"
+ ],
+ "resumen": "Entre octubre de 2009 y octubre de 2010 se produjeron siete incendios originados en los colectores de corriente de trenes de metro tipo Siemens MX-3000 en la red del metro de Oslo. Dos de los incendios ocurrieron en el túnel del tramo común y los restantes en estaciones o líneas al aire libre. La comisión de investigación realizó análisis técnicos, ensayos de laboratorio y reuniones con las partes implicadas para determinar las causas. Se identificó que depósitos de partículas ferrosas, sal de carretera y jabón sobre el material aislante lo volvían conductor, provocando arcos eléctricos e incendios.",
+ "causa_directa": "Depósitos compuestos por partículas ferrosas, sal de carretera y jabón sobre el material aislante del colector de corriente provocaron que la superficie se volviera conductora de electricidad, generando arcos eléctricos que originaron los incendios.",
+ "causas_sistemicas": "Deficiencias en el diseño y construcción de los colectores de corriente del MX-3000; falta de limpieza interior adecuada de los vagones; fallos en los aisladores de suspensión posiblemente causados por penetración de agua y dilatación térmica diferencial; insuficiente seguimiento del mantenimiento de los colectores de corriente; acumulación de nieve alrededor de los carriles de alimentación.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

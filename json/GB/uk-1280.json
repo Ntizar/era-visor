@@ -1,0 +1,52 @@
+{
+ "id": "uk-1280",
+ "pais": "GB",
+ "erail_id": "UK-1280",
+ "md_es": "md-es/UK/2011/120712_R142012_Haslemere_10092011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "14/2012",
+ "titulo": "Incidente con un vagón de mantenimiento vía desbocado cerca de Haslemere, Surrey, 10 de septiembre de 2011",
+ "fecha_suceso": "2011-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Línea principal de Portsmouth (entre Witley y Haslemere)",
+  "texto": "Línea Down Main entre las estaciones de Witley y Haslemere, en el tramo conocido como Witley Bank (pendiente de 1 en 80). El vagón se soltó cerca del punto de acceso 'Damson Cottage' (41 millas 23 cadenas) y recorrió unos 2,9 millas hasta detenerse cerca del hito kilométrico 39."
+ },
+ "entidades": [
+  "Network Rail",
+  "Torrent Trackside",
+  "Wolfe Designs",
+  "Norlec Sheet Metal"
+ ],
+ "resumen": "Un vagón de mano tipo Wolfe Designs 'trakrat' LT1000P, utilizado por una cuadrilla de mantenimiento de vía durante una posesión de ingeniería nocturna, circuló sin conductor cuesta abajo durante 2,9 millas (4,6 km) en la línea Down Main cerca de Haslemere. El operador no sabía que se encontraba en una larga pendiente descendente cuando soltó el vagón, y los frenos no se activaron automáticamente debido a que el mecanismo de freno probablemente se bloqueó con los frenos en posición «desactivada». El vagón alcanzó una velocidad máxima estimada de 10,5 mph (16,8 km/h) y pasó junto a una cuadrilla que acababa de finalizar trabajos de rectificado de raíl antes de detenerse en una pendiente ascendente. No hubo víctimas.",
+ "causa_directa": "El mecanismo de freno del vagón se bloqueó con los frenos en posición «desactivada» debido a una combinación de factores, incluida la curvatura progresiva de las bielas de empuje alrededor del árbol de levas causada por operadores que aplicaron fuerza excesiva en la dirección equivocada, lo que permitió que la biela superior rozara y se bloqueara contra el bastidor impidiendo la aplicación de los frenos.",
+ "causas_sistemicas": "Deficiencias en el diseño del mecanismo de freno, en la evaluación de riesgos, en los procesos de aceptación de productos y en el mantenimiento posterior del vagón. Falta de competencia y formación adecuada de los operadores de vagones. Ausencia de registros de uso de los vagones. Deficiencias en la comunicación de cambios al personal sobre el Libro de Reglas.",
+ "recomendaciones": [
+  "A Network Rail: mejorar la formación y competencia de los operadores de vagones de mantenimiento de vía.",
+  "A Network Rail: revisar el proceso de aceptación de productos.",
+  "A Network Rail: revisar las acciones adoptadas desde el incidente.",
+  "A Network Rail: proporcionar medios alternativos de comunicación en zonas con mala recepción de telefonía móvil.",
+  "A Network Rail: revisar el proceso de seguimiento de las recomendaciones del RAIB formuladas a otros operadores.",
+  "A Torrent Trackside: mejorar la competencia del personal en el mantenimiento de equipos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Lección aprendida identificada por el RAIB: los responsables de la obligación deben disponer de procesos eficaces para asegurar que su personal sea informado de los cambios en el Libro de Reglas que sean relevantes para el trabajo que realizan.",
+ "fecha": "2011-09-10",
+ "titulo_erail": "Other, 10/09/2011, Haslemere (United Kingdom)",
+ "ubicacion_erail": "Haslemere",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.0887894,
+ "lng": -0.7194911,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Haslemere",
+ "estacion": "Haslemere"
+}

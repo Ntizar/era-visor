@@ -1,0 +1,43 @@
+{
+ "id": "cz-5113",
+ "pais": "CZ",
+ "erail_id": "CZ-5113",
+ "md_es": "md-es/CZ/2016/CZ 25.06.2016 ZZ Brno hl. n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2036/2016/DI",
+ "titulo": "Colisión y descarrilamiento por circulación no autorizada más allá de señal de maniobras en la estación Brno hl. n.",
+ "fecha_suceso": "2016-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Brno hlavní nádraží",
+  "provincia": null,
+  "pk": "143,096",
+  "linea": null,
+  "texto": "vía de estación n.º 4a, señal de enclavamiento Se69, pk 143,096"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 25 de junio de 2016, una maniobra de maniobras superó sin autorización la señal de enclavamiento Se69 que indicaba «Maniobra prohibida» en la estación Brno hlavní nádraží. Tras pasar la señal, colisionó frontalmente con una locomotora de maniobras autónoma que circulaba en sentido contrario por la vía 4a. El impacto provocó el descarrilamiento del vehículo de maniobras de tracción y una deformación direccional de la vía entre las agujas 148 y 155. Se produjo una lesión leve en el maquinista del HDV de la formación. El daño total ascendió a 7 319 094 Kč.",
+ "causa_directa": "No detención del tramo de maniobra remolcado antes de la señal «Maniobra prohibida» de la señal de enclavamiento Se69.",
+ "causas_sistemicas": "Error del maquinista del HDV de la formación, que al conducir desde el vehículo ferroviario de cabeza no reaccionó con suficiente antelación a los hechos importantes constatados durante la observación de la vía y de las señales. No se constataron causas en el sistema de seguridad ni factores contribuyentes adicionales.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El transportista České dráhy, a. s. emitió como medida interna la instrucción de hacer constar de forma demostrable a todos los maquinistas y controladores de DKV Brno el desarrollo, las causas y las consecuencias del suceso. Se constató además un incumplimiento de la velocidad máxima permitida (30 km/h) durante la maniobra por parte del maquinista.",
+ "fecha": "2016-06-25",
+ "titulo_erail": "Trains collision, 25-06-16, Brno hl. n. station (Czech Republic)",
+ "ubicacion_erail": "Brno hl. n. station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1898123,
+ "lng": 16.610296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brno hlavní nádraží",
+ "estacion": "Brno hlavní nádraží"
+}

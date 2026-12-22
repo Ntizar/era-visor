@@ -1,0 +1,51 @@
+{
+ "id": "uk-5498",
+ "pais": "GB",
+ "erail_id": "UK-5498",
+ "md_es": "md-es/UK/2017/UK 23.10.2017 R122018_180823_Frognal_Farm.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2018",
+ "titulo": "Colisión de un tren de pasajeros con una furgoneta de reparto en el paso a nivel privado Frognal Farm, cerca de Teynham (Kent)",
+ "fecha_suceso": "2017-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Teynham",
+  "provincia": "Kent",
+  "pk": null,
+  "linea": "línea principal de Londres a Ramsgate",
+  "texto": "Paso a nivel de uso particular con teléfonos (UWCT) Frognal Farm, justo al oeste de la estación de Teynham, a 47 millas 37 cadenas medido desde London Victoria vía Herne Hill, en un desvío de Lower Road"
+ },
+ "entidades": [
+  "Network Rail",
+  "Department for Transport",
+  "Office of Rail and Road"
+ ],
+ "resumen": "El 23 de octubre de 2017, sobre las 15:02 horas, el tren de pasajeros 1L32 colisionó con una furgoneta de reparto de paquetes en el paso a nivel de uso particular Frognal Farm, cerca de Teynham (Kent), circulando a unos 89 mph (143 km/h). El conductor de la furgoneta, que entregaba un paquete en una propiedad al otro lado del paso y no estaba familiarizado con este tipo de pasos, no reparó en el teléfono obligatorio para pedir permiso al señalero y pulsó el botón de accionamiento eléctrico de las barreras (POGO); al abrirse estas, creyó que era seguro cruzar. El tren no descarriló y nadie a bordo resultó herido, pero sufrió daños en el cono de morro, cables de retorno de tierra, tapas de eje y carrocería del segundo vagón; la furgoneta quedó gravemente dañada y su conductor sufrió cortes graves y dos fracturas en el omóplato derecho. El maquinista aplicó el freno de emergencia y el tren se detuvo unos 600 metros más allá del paso. La RAIB emitió además un consejo de seguridad urgente (03/2017) sobre la señalización confusa en los pasos privados equipados con POGO.",
+ "causa_directa": "El conductor de la furgoneta cruzó el paso sin obtener permiso del señalero por teléfono, tras pulsar el botón de apertura eléctrica de las barreras e interpretar erróneamente que su apertura indicaba que era seguro cruzar.",
+ "causas_sistemicas": "La señalización del paso era confusa y engañosa y no destacaba la obligación de usar el teléfono antes de cruzar; las señales subsidiarias eran incoherentes con la señal principal; la normativa de señalización de pasos privados (Private Crossings (Signs & Barriers) Regulations 1996) es anterior a los equipos POGO y no contempla esta tecnología; la apertura de las barreras no está inhibida por la aproximación de trenes; y el sistema por el que los usuarios autorizados deben informar a los visitantes sobre el uso seguro de los pasos privados es irrazonable en las circunstancias actuales. Network Rail tampoco mantenía datos válidos y actualizados sobre los usuarios habituales del paso.",
+ "recomendaciones": [
+  "A Network Rail, el Department for Transport y la Office of Rail and Road: mejorar la señalización en los pasos a nivel privados y revisar el concepto de usuarios autorizados.",
+  "Al Department for Transport y a la Office of Rail and Road: modificar la legislación que regula la señalización en los pasos a nivel privados.",
+  "A Network Rail: mejorar la seguridad de los pasos privados equipados con equipos de apertura de barreras de accionamiento eléctrico (POGO), haciendo que el proceso de confirmación de que es seguro cruzar sea simple, intuitivo y lo más a prueba de fallos posible, guiando al usuario a contactar con el señalero cuando sea necesario.",
+  "A Network Rail: revisar la forma de recopilar, registrar y mantener datos sobre personas y organizaciones que utilizan regularmente pasos a nivel privados, para comunicar eficazmente información de seguridad y cambios en el paso.",
+  "Consejo de seguridad urgente 03/2017 a Network Rail: revisar urgentemente el diseño y la redacción de las señales de advertencia e instrucciones en los pasos a nivel de uso particular con equipos POGO.",
+  "Punto de aprendizaje: importancia de cortar de inmediato la corriente de tracción tras accidentes e incidentes en líneas electrificadas para minimizar el riesgo de lesiones."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "El informe contiene discrepancias entre el cuerpo del texto (tren 1L32, servicio 14:59 de Faversham a St Pancras, 89 mph/143 km/h, 15:02 h) y el anexo D del consejo de seguridad urgente (tren 1L32, servicio 14:20 de Ramsgate a St Pancras, 85 mph/137 km/h, 15:03 h). El paso Frognal Farm dispone de equipo POGO desde marzo de 2017.",
+ "fecha": "2017-10-23",
+ "titulo_erail": "Level crossing accident, 23-10-17, Frognal Farm User Worked Crossing, Teynham, Kent (United Kingdom)",
+ "ubicacion_erail": "Frognal Farm User Worked Crossing, Teynham, Kent",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3336038,
+ "lng": 0.8070514,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Teynham",
+ "estacion": "Teynham"
+}

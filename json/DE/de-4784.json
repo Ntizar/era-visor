@@ -1,0 +1,43 @@
+{
+ "id": "de-4784",
+ "pais": "DE",
+ "erail_id": "DE-4784",
+ "md_es": "md-es/DE/2015/DE-4784-Neustadt_Aisch_-_Bad_Windsheim.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-03/008-3323",
+ "titulo": "Colisión entre tren regional RB 58690 y turismo en paso a nivel no protegido de Ipsheim, línea Neustadt (Aisch) – Bad Windsheim",
+ "fecha_suceso": "2015-03-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ipsheim",
+  "provincia": null,
+  "pk": "9,290",
+  "linea": "Neustadt (Aisch) – Bad Windsheim",
+  "texto": "Paso a nivel no protegido técnicamente en el km 9,290 de la línea 5914, entre las paradas Dottenheim e Ipsheim, dentro de la localidad de Ipsheim"
+ },
+ "entidades": [
+  "DB Regio AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 07.03.2015 hacia las 21:52 h, el tren regional RB 58690 que cubría la ruta Neustadt (Aisch) – Bad Windsheim colisionó con un turismo en el paso a nivel no protegido técnicamente de Ipsheim, en el km 9,290. El conductor del turismo entró en el paso a nivel procedente de la izquierda incumpliendo la señalización vial. Tres personas en el turismo resultaron heridas leves, con daños materiales estimados en 22.500 euros.",
+ "causa_directa": "El conductor del turismo incumplió la señalización del tráfico rodado (§ 19 StVO «Pasos a nivel» y § 41 «Señales reglamentarias») y entró en el paso a nivel procedente de la izquierda.",
+ "causas_sistemicas": "La generosa construcción de la carretera sugería a los conductores una velocidad superior a la permitida de 10 km/h; solo 3 de 3.290 vehículos medidos cruzaban a menos de 15 km/h. Se habían producido once accidentes en este paso a nivel en 19 años, cuatro en los siete meses previos al suceso, lo que indica que la mayoría de los conductores no eran conscientes de los peligros del paso a nivel o se daban cuenta demasiado tarde.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se instaló una señalización de advertencia adicional para usuarios de la carretera NEA 35 tras el suceso. Se prevé equipar el paso a nivel con seguridad técnica para 2024. El 22.04.2019 se produjo otra colisión con un turismo en este mismo paso a nivel.",
+ "fecha": "2015-03-07",
+ "titulo_erail": "Level crossing accident, 07/03/2015, Neustadt (Aisch) - Bad Windsheim (Germany)",
+ "ubicacion_erail": "Neustadt (Aisch) - Bad Windsheim",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5256989,
+ "lng": 10.4861046,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ipsheim",
+ "estacion": "Ipsheim"
+}

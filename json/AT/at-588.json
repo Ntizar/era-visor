@@ -1,0 +1,47 @@
+{
+ "id": "at-588",
+ "pais": "AT",
+ "erail_id": "AT-588",
+ "md_es": "md-es/AT/2006/Scheibbs_08.01.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795 004/II/VSB/2005",
+ "titulo": "Descarrilamiento del tren regional 7079 en la estación de Scheibbs, línea ÖBB 155 (Austria)",
+ "fecha_suceso": "2006-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Scheibbs",
+  "provincia": null,
+  "pk": "27,164",
+  "linea": "Pöchlarn–Kienberg-Gaming (línea ÖBB 155)",
+  "texto": "Km 27,164, curva a izquierda con pendiente descendente del 3‰, Bf Scheibbs, sentido Kienberg-Gaming a Pöchlarn"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB-Personenverkehr AG (ÖBB-PV)",
+  "ÖBB Infrastruktur Betrieb AG"
+ ],
+ "resumen": "El tren regional 7079 (automotor VT 5047.039) circulaba desde Kienberg-Gaming hacia Pöchlarn cuando al aproximarse a la estación de Scheibbs el maquinista observó que la señal de control de desvíos del desvío de entrada 53 estaba apagada. Redujo la velocidad de 40 km/h a unos 10-12 km/h y verificó visualmente la posición del desvío desde la cabina, convencido de que estaba correctamente ajustado. Al pasar por el desvío sin detenerse, el bogie delantero descarriló y el tren se detuvo unos 10 m después de la punta del desvío. Los siete viajeros y el maquinista no resultaron heridos. El tráfico se interrumpió hasta el 9 de enero de 2006.",
+ "causa_directa": "No se cumplieron las disposiciones del § 14 apartado 2 de la ÖBB DV V 5: el maquinista no se detuvo ante la primera aguja de retorno automático con señal de control apagada, sino que recorrió el desvío a paso de hombre tras una verificación visual insuficiente.",
+ "causas_sistemicas": "La verificación visual del buen contacto entre lengua de aguja y contraaguja realizada desde la cabina fue engañosa: un trozo de madera atrapado impedía que la aguja alcanzara su posición final pese a parecer correctamente ajustada. Las disposiciones vigentes no especificaban con claridad cómo debe llevarse a cabo dicha verificación visual (tipo, alcance y ubicación).",
+ "recomendaciones": [
+  "Revisión de las disposiciones del § 14 apartado 2 de la ÖBB DV V 5 en cuanto a su aplicabilidad práctica, prestando especial atención a cómo debe llevarse a cabo la verificación visual del buen contacto de la lengua de aguja contra la contraaguja por parte del maquinista (tipo, alcance y ubicación de la verificación).",
+  "Elaboración de una lista de comprobación con los parámetros necesarios para la verificación, que debe entregarse al maquinista junto con la documentación requerida para la marcha."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-08",
+ "titulo_erail": "Train derailment, 08/01/2006, Strecke 155 von Pöchlarn nach Kiernburg-Gaming, Bf Scheibbs, km 27,164 (Austria)",
+ "ubicacion_erail": "Strecke 155 von Pöchlarn nach Kiernburg-Gaming, Bf Scheibbs, km 27,164",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.004942,
+ "lng": 15.164436,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Scheibbs",
+ "estacion": "Scheibbs"
+}

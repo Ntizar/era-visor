@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-240608-281108-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-240608-281108-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0026/2008",
+ "titulo": "Arrollamiento de dos personas en la vía en el P.K. 26,100 de la línea Barcelona Sagrera–Maçanet-Massanes",
+ "fecha_suceso": "2008-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Barcelona",
+  "pk": "26,100",
+  "linea": "276 Barcelona Sagrera a Maçanet-Massanes",
+  "texto": "P.K. 26,100, inicio del viaducto sobre la Riera d'Argentona, trayecto Vilassar de Mar–Mataró, Vía I (lado mar)"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 24 de junio de 2008 a las 13:36, el tren de viajeros de corta distancia 25981 arrolla a dos personas que caminaban por el margen de la Vía I en el P.K. 26,100 de la línea 276 Barcelona Sagrera–Maçanet-Massanes, en el inicio del viaducto sobre la Riera d'Argentona. Una de las víctimas resulta muerta y la otra herida de gravedad. En la zona existe un centro comercial y se han detectado numerosos pasos viciosos en el vallado que facilitan el acceso de peatones a la vía.",
+ "causa_directa": "Presencia de las víctimas en la vía en el momento en que pasaba el tren de corta distancia.",
+ "causas_sistemicas": "Existencia de múltiples pasos viciosos en el vallado ferroviario que permiten el acceso de peatones a la vía. Ausencia de un paso alternativo sobre la Riera de Argentona, lo que obliga a los viandantes a utilizar el puente ferroviario como único cruce entre los municipios de Cabrera de Mar y Mataró.",
+ "recomendaciones": [
+  "Reparación de las discontinuidades en el vallado que permiten el paso de personas del lado montaña al lado mar en el trayecto de Vilassar hasta Mataró, en especial en la zona del puente sobre la Riera de Argentona.",
+  "Que los organismos de los municipios de Cabrera de Mar y Mataró estudien la posibilidad de construir una pasarela peatonal sobre la Riera de Argentona, que evite la utilización del puente ferroviario para el tránsito peatonal."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

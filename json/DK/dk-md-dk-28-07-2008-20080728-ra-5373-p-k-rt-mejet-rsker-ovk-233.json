@@ -1,0 +1,46 @@
+{
+ "id": "dk-md-dk-28-07-2008-20080728-ra-5373-p-k-rt-mejet-rsker-ovk-233",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2008/DK 28.07.2008 20080728_ RA 5373 pÃ¥kÃ¸rt_mejetÃ¦rsker_ovk_233.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "610-000043",
+ "titulo": "El tren RA 5373 atropella una cosechadora en el paso a nivel 233 entre Kibæk y Borris (Dinamarca)",
+ "fecha_suceso": "2008-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Borris",
+  "provincia": null,
+  "pk": "100,6",
+  "linea": null,
+  "texto": "Paso a nivel 233 (ovk 233) en Kirkevej, vía libre a 400 m al este de la señal de entrada a Borris, entre Kibæk y Borris, sentido Kibæk–Borris"
+ },
+ "entidades": [
+  "Arriva",
+  "Banedanmark"
+ ],
+ "resumen": "El 28 de julio de 2008 sobre las 18:40, el tren regional RA 5373 de Arriva, que circulaba a 101 km/h entre Kibæk y Borris, atropelló una cosechadora Claas Lexion 600 en el paso a nivel 233 protegido con señales luminosas. La cosechadora fue lanzada por el impacto hacia un campo donde cayó sobre su techo y se incendió. El conductor del cosechadora falleció, el maquinista resultó gravemente herido y tres pasajeros sufrieron heridas leves. La instalación del paso a nivel funcionó correctamente según los registros RMS 2000 y testigos.",
+ "causa_directa": "El conductor de la cosechadora no observó el destello rojo de las señales viales del paso a nivel y salió al mismo mientras el tren se encontraba a unos 36 m, sin posibilidad de evitar la colisión. Probablemente no vio las señales debido a la posición elevada de conducción de la cosechadora (ojos a 3,55 m) combinada con la baja altura de las señales viales (máx. 2,40 m), o a la distracción del conductor posiblemente por uso del teléfono móvil, o a una combinación de ambas circunstancias.",
+ "causas_sistemicas": "La vegetación de arbustos y árboles al este del paso a nivel impedía ver el tren aproximándose hasta justo antes de la línea de detención. El paso a nivel carecía de barreras, lo que reduce la atención del conductor. La señalización vial estaba instalada a una altura insuficiente para vehículos con posición de conducción elevada como cosechadoras. No existía alumbrado público en el tramo.",
+ "recomendaciones": [
+  "Trafikstyrelsen junto con Vejdirektoratet: evaluar la prudencia de la circulación por ferrocarriles de vehículos altos de circulación lenta y la posibilidad de mejorar la visibilidad de las señales viales en pasos a nivel para vehículos con posición de conducción elevada.",
+  "Trafikstyrelsen en colaboración con Vejdirektoratet: evaluar el ritmo de desarrollo de pasos a nivel sin vigilancia a pasos a nivel vigilados, o eventualmente su supresión, incluida la evaluación de las normas para el equipamiento de las líneas con instalaciones de pasos a nivel sin vigilancia o vigilados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.958409,
+ "lng": 8.6443452,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Borris",
+ "estacion": "Borris"
+}

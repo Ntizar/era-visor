@@ -1,0 +1,51 @@
+{
+ "id": "uk-1407",
+ "pais": "GB",
+ "erail_id": "UK-1407",
+ "md_es": "md-es/UK/2012/121203_R262012_Jarrow_12042012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "26/2012",
+ "titulo": "Persona atrapada en una puerta de tren y arrastrada en la estación de Jarrow, Tyne and Wear Metro",
+ "fecha_suceso": "2012-04-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Jarrow",
+  "provincia": "Tyne and Wear",
+  "pk": null,
+  "linea": "Tyne and Wear Metro",
+  "texto": "Andén 2, sentido Newcastle Central, puerta 7"
+ },
+ "entidades": [
+  "Nexus (Tyne and Wear Passenger Transport Executive)",
+  "DB Regio Tyne and Wear",
+  "RAIB"
+ ],
+ "resumen": "El 12 de abril de 2012, un pasajero quedó atrapado en una puerta del tren en la estación de Jarrow tras colocar su brazo en el recorrido de la puerta que se cerraba. El sistema de detección de obstrucciones no funcionó debido a una avería en el juego de puertas, permitiendo al maquinista liberar los frenos y poner el tren en marcha con el pasajero arrastrado. Un pasajero dentro del tren activó la liberación de emergencia de la puerta, lo que permitió al pasajero liberarse. Las pruebas de CCTV sugieren que no sufrió lesiones significativas.",
+ "causa_directa": "Una condición de avería en el juego de puertas implicado desactivó el sistema de detección de obstrucciones e impidió la reapertura de la puerta, permitiendo además al maquinista liberar los frenos y aplicar potencia de tracción con el brazo del pasajero aún atrapado.",
+ "causas_sistemicas": "El maquinista no realizó una comprobación final del andén tras el cierre de las puertas y no notó al pasajero atrapado. La visibilidad de la interfaz andén/tren desde la cabina era limitada. Existían obstrucciones deliberadas repetidas de puertas por parte de pasajeros sin consecuencias previas investigadas. La fiabilidad de los circuitos de control de puertas era insuficiente.",
+ "recomendaciones": [
+  "DB Regio Tyne and Wear: desarrollar una estrategia continua a largo plazo para reducir la frecuencia de obstrucción de puertas por parte de los pasajeros e implementarla.",
+  "DB Regio Tyne and Wear: introducir un sistema de seguimiento de la frecuencia de obstrucciones de puertas en su red para comprobar la eficacia de las medidas implementadas.",
+  "DB Regio Tyne and Wear: identificar e implementar mejoras en la fiabilidad de los sistemas de detección de obstrucción de puertas y de enclavamiento de tracción, incluyendo diseño del circuito, protección contra entrada de microinterruptores, método de limpieza y procedimientos de sustitución.",
+  "DB Regio Tyne and Wear: revisar la visibilidad de los pasajeros atrapados desde las cabinas de conducción en todas las estaciones, incluyendo iluminación, sombras, color de ropa y pintura de trenes, e implementar mejoras como realineación de espejos y monitores CCTV adicionales.",
+  "DB Regio Tyne and Wear: cambiar el método de prueba utilizado para comprobar las fuerzas de extracción de obstáculos de las puertas para que se alinee con la BS EN 14752:2005.",
+  "RSSB: aclarar la sección B6.3b de la Railway Group Standard GM/RT2473 relativa a la fuerza de extracción de obstáculos con respecto a la geometría, material del obstáculo de prueba y dirección de tracción."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-04-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12/04/2012, Jarrow station (United Kingdom)",
+ "ubicacion_erail": "Jarrow station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9794432,
+ "lng": -1.493205,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jarrow",
+ "estacion": "Jarrow"
+}

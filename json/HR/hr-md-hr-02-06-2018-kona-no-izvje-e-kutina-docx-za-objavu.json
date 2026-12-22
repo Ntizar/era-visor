@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-hr-02-06-2018-kona-no-izvje-e-kutina-docx-za-objavu",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2018/HR 02.06.2018 KonaÄ_no izvjeÅ¡Ä‡e Kutina docx - za objavu.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-19-18",
+ "titulo": "Salida no autorizada del tren 69327 de la estación de Kutina, Croacia",
+ "fecha_suceso": "2018-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kutina TP",
+  "provincia": null,
+  "pk": "024+767",
+  "linea": "M103",
+  "texto": "Vía 6 de la estación de Kutina TP, sentido Banova Jaruga; corte de aguja 9T"
+ },
+ "entidades": [
+  "HŽ Cargo d.o.o.",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 2 de junio de 2018 a las 13:56 h, el tren de locomotoras número 69327 partió sin autorización desde la vía 6 de la estación de Kutina TP, cortando la aguja 9T. El maquinista del tren 81201, que se encontraba en la vía 9 con señal de salida establecida, observó la partida no autorizada y detuvo su propia puesta en marcha. El tren 69327 activó el frenado de emergencia al pasar por encima de la baliza de 1000 Hz sin atender el botón de vigilancia del dispositivo auto-stop, y fue detenido finalmente en la estación de Banova Jaruga a las 14:04 h. No hubo daños materiales en los vehículos ferroviarios, pero sí un daño en la aguja 9T.",
+ "causa_directa": "La salida no autorizada del tren de locomotoras número 69327 de la estación de Kutina TP, con actuaciones del maquinista no conformes a los procedimientos de trabajo prescritos.",
+ "causas_sistemicas": "Sonidos en la cabina debidos a los ventiladores de la locomotora; ruido de las plantas de Petrokemija d.d. que afectaba la inteligibilidad del sistema de megafonía; visibilidad reducida de las zonas alrededor de las agujas por vegetación tratada químicamente sin limpieza física adicional; señal de salida grupal CT 6-9 compartida para vías 6-9; plan de instrucción periódica de maquinistas con escasa atención a especificidades comerciales de determinadas estaciones o tramos.",
+ "recomendaciones": [
+  "AIN/06 SR 1/2019 – Al gestor de infraestructura: durante la modernización del dispositivo de señalización y seguridad de la estación de Kutina TP, suprimir la señal de salida grupal CT 6-9 y establecer señales luminosas individuales para las vías de salida 6, 7, 8 y 9.",
+  "AIN/06 SR 2/2019 – Al transportista implicado: dentro del Plan y programa de instrucción periódica de los maquinistas, prestar mayor atención a los contenidos relacionados con las especificidades comerciales dentro del proceso tecnológico de trabajo en determinadas estaciones o tramos de vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-06-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

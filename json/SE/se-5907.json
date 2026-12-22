@@ -1,0 +1,50 @@
+{
+ "id": "se-5907",
+ "pais": "SE",
+ "erail_id": "SE-5907",
+ "md_es": "md-es/SE/2018/SE 03.01.2018 RJ 2019_01 Slutrapport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-01/18",
+ "titulo": "Descarrilamiento con maniobra de cambio en Bastuträsk, condado de Västerbotten, el 3 de enero de 2018",
+ "fecha_suceso": "2018-01-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bastuträsk",
+  "provincia": "Västerbotten",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Bastuträsk, punto de cruce (cambio) n.º 12"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Trafikverket",
+  "Infranord AB",
+  "SOS Alarm AB"
+ ],
+ "resumen": "El 3 de enero de 2018 a las 06:42 h, durante una maniobra de cambio en la estación de Bastuträsk, un vagón descarriló en el punto de aguja n.º 12. El maquinista perdió el agarre del tirante de apoyo, cayó del peldaño y quedó bajo la vagoneta, resultando herido. El punto de aguja estaba congelado y cubierto de nieve, sin haber sido despejado durante los días anteriores pese a las abundantes nevadas. La limpieza de nieve no se había realizado de manera coherente por parte del contratista Infranord AB.",
+ "causa_directa": "El descarrilamiento fue causado por el bloqueo y la congelación de la pieza de cruce y la pieza intermedia del punto de aguja n.º 12, lo que provocó que el primer eje de las ruedas de la vagoneta vacía se levantara hasta que las aletas superaron el riel y el eje se desplazó lateralmente hasta descarrilar.",
+ "causas_sistemicas": "La nieve y el hielo en el punto de aguja se debieron a que no fue despejado durante varios días de abundantes nevadas y a que ya podía quedar nieve y hielo tras la última limpieza. El contratista consideraba que no podía dar abasto a despejar todas las agujas y además tenía otras tareas de reparación de averías. Faltaba una planificación sistemática del desahucio de nieve y una dirección de trabajo clara durante el período.",
+ "recomendaciones": [
+  "Green Cargo AB: sustituir progresivamente los vagones para madera por un nuevo tipo de vagón de cuatro ejes; establecer normas para tirantes de apoyo más seguros y mayor fricción en los peldaños; realizar acciones formativas sobre riesgos asociados al transporte en unidades móviles; aclarar procedimientos para recoger el teléfono de emergencia en otros lugares distintos de Skellefteå cuando se trabaje en Bastuträsk.",
+  "Trafikverket: intensificar el diálogo con Infranord para subsanar deficiencias en el desahucio de nieve; iniciar reuniones semanales («reuniones sobre la nieve») con Infranord y empresas ferroviarias para evaluar situación nivológica y previsiones meteorológicas.",
+  "SOS Alarm AB: elaborar mayor apoyo para la activación del helicóptero de ambulancia, con recordatorio para valorar su activación ante traumatismos graves, incluso si la ambulancia terrestre parece llegar más rápido.",
+  "Servicio de ambulancias (Falck Ambulans en Västerbotten): solicitar siempre el servicio de rescate en caso de accidentes en condiciones desfavorables."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-03",
+ "titulo_erail": "Accident to persons caused by RS in motion, 03-01-18, Bastuträsk (Sweden)",
+ "ubicacion_erail": "Bastuträsk",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 64.7898187,
+ "lng": 20.0412633,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bastuträsk",
+ "estacion": "Bastuträsk"
+}

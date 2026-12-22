@@ -1,0 +1,47 @@
+{
+ "id": "no-md-2013-01-domb-s-stasjon-eng-130112",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2012/2013_01_Dombås_stasjon_eng_130112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013/01",
+ "titulo": "Descarrilamiento del tren de mercancías 5701 en la estación de Dombås (Noruega), 13 de enero de 2012",
+ "fecha_suceso": "2012-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dombås",
+  "provincia": null,
+  "pk": null,
+  "linea": "Dovre–Dombås",
+  "texto": "Desvío número 3 de la Estación de Dombås, a las 22:44"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bombardier",
+  "Administración Nacional de Ferrocarriles de Noruega",
+  "Autoridad Ferroviaria de Noruega"
+ ],
+ "resumen": "El tren de mercancías 5701 de CargoNet AS descarriló en el desvío número 3 de la estación de Dombås el 13 de enero de 2012 a las 22:44. La locomotora número 2 (TRAXX F 140 AC 2, matrícula 119-003) y cinco vagones descarrilaron tras romperse el tirante de reacción y la zapata de emergencia del motor del bogie 1, lo que provocó que el motor cayera hacia la vía. La avería no fue detectada durante las paradas previas en Dovre, donde el maquinista intentó localizar el problema sin éxito. No hubo heridos, pero se produjeron daños materiales en la locomotora, los vagones y la infraestructura.",
+ "causa_directa": "La rotura del tirante de reacción (biela de par) del motor del bogie 1 de la locomotora 119-003, seguida del fallo posterior del soporte de emergencia, permitió que el motor cayera hacia la vía y provocara el descarrilamiento.",
+ "causas_sistemicas": "El fabricante Bombardier no había especificado un programa de inspección y mantenimiento suficiente para detectar que el soporte de emergencia estaba en uso como última barrera de seguridad. Se supuso erróneamente que un maquinista podría oír o notar que el motor estaba apoyado por el soporte de emergencia. No existen normas ni reglamentos que especifiquen cómo diseñar e inspeccionar soportes de emergencia. Los maquinistas no tenían formación e instrucciones suficientes para detectar este tipo de avería. La serie TRAXX parecía expuesta a vibraciones adversas en Noruega que podían propiciar la formación de grietas y su propagación por fatiga.",
+ "recomendaciones": [
+  "Recomendación RW n.º 2013/01T: La AIBN recomienda que la Autoridad Ferroviaria Noruega dé seguimiento a que CargoNet AS sea capaz de documentar que se cumplen los requisitos de la legislación ferroviaria en lo que respecta a soportes y soportes de emergencia de los motores, basándose en cargas reales, incluidas mediciones de potencia en vía realizadas en Noruega."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.0681767,
+ "lng": 9.1257266,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dombås",
+ "estacion": "Dombås"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-dehylov-final-171011",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Dehylov_final-171011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3111/2011/DI",
+ "titulo": "Colisión de parte rota del cardán de transmisión de la locomotora serie 843 con la vía entre Ostrava-Třebovice y Děhylov, con fuga e incendio",
+ "fecha_suceso": "2011-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "265,960",
+  "linea": "Ostrava-Svinov – Opava východ",
+  "texto": "Vía abierta entre las estaciones de Ostrava-Třebovice y Děhylov, pk 265,960, cerca del paso a nivel STRAIL en pk 266,178"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "ČD, a. s."
+ ],
+ "resumen": "Durante la circulación del tren de pasajeros Os 3442 entre Ostrava-Třebovice y Děhylov, se rompió el cardán de los accesorios de tracción de la locomotora HDV 843.021-7. La parte trasera suelta del cardán, al carecer de abrazaderas de seguridad, sobresalió del perfil del vehículo e impactó contra una traviesa de hormigón armado, arrancando la caja de cambios y provocando la rotura de depósitos de combustible. El combustible derramado se incendió al entrar en contacto con el tubo de escape caliente, produciendo una catástrofe ecológica en la reserva natural Děhylovský potok – Štěpán. El coste total fue de 11 607 808 CZK.",
+ "causa_directa": "Rotura del cuerpo del tubo del cardán de los accesorios auxiliares del motor de combustión «A» de la locomotora HDV 843.021-7, originada por grietas de fatiga causadas por soldaduras puntuales en la fijación de los contrapesos que alteraron térmicamente la calidad y plasticidad del material.",
+ "causas_sistemicas": "Fijación de los contrapesos al cuerpo del tubo del cardán mediante un método (soldadura puntual) que afectó térmicamente a la calidad y plasticidad del material. Ausencia de abrazaderas de seguridad o jaula protectora para impedir la destrucción no deseada del entorno del eje, incluida la salida fuera de la envolvente del HDV en caso de avería. La normativa técnica TP MSV 74/95 no regulaba el método de fijación de los contrapesos, quedando a criterio del fabricante (ML Tuning, spol. s r. o.). La ausencia de protección con abrazaderas o jaulas se extiende también a la serie HDV 842.",
+ "recomendaciones": [
+  "Dirigida a ČD, a. s.: reforzar los equilibrados de los árboles de transmisión de las vías ferroviarias en uso de manera que no afecte térmicamente a la calidad y plasticidad del material del árbol.",
+  "Dirigida a ČD, a. s.: proteger los árboles de transmisión y cardánicos mediante abrazaderas de seguridad o jaulas, de modo que ninguna parte suelta en rotación descontrolada sobrepase el perfil del vehículo ni ponga en peligro la seguridad de personas, construcciones e instalaciones, ni amenace al medio ambiente.",
+  "Dirigida a ČD, a. s.: hasta que se protejan los árboles con abrazaderas o jaulas, incluir en el mantenimiento periódico la verificación del cuerpo del tubo de los árboles cardánicos y de transmisión, realizando una verificación preventiva única en todas las locomotoras consideradas en el plazo más breve posible.",
+  "Dirigida a la Autoridad Ferroviaria (Drážní úřad): adoptar medidas propias para garantizar la aplicación de las recomendaciones anteriores también en otros operadores de transporte ferroviario que utilicen los vehículos considerados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hr-md-hr-31-08-2014-ki-1",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 31.08.2014 KI-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-15-42",
+ "titulo": "Descarrilamiento de vagones de mercancías en maniobras en la estación de Rijeka, Croacia",
+ "fecha_suceso": "2014-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rijeka",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Rijeka, zona de mercancías, paso por aguja número 140 durante maniobras desde el puerto hacia la zona de mercancías"
+ },
+ "entidades": [
+  "HŽ Cargo d.o.o.",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 31 de agosto de 2014, a las 14:40, una locomotora de maniobras remolcaba 18 vagones vacíos desde el puerto hacia la zona de mercancías de la estación de Rijeka. El tren de maniobras cruzó la aguja número 140 sin que el recorrido estuviera asegurado y sin verificar la posición correcta de dicha aguja. Al pasar empujado por la aguja número 140, los vagones número 4 y 5 descarrilaron. La aguja no disponía de candado para asegurar su cierre y la vía estaba invadida de hierba alta.",
+ "causa_directa": "La no aseguración del recorrido de circulación de tal manera que la aguja número 140 no estaba suficientemente fijada, lo que provocó un desplazamiento de la aguja durante el paso del tren de maniobras y el consiguiente descarrilamiento de los vagones número 4 y 5.",
+ "causas_sistemicas": "Hierba alta alrededor de la vía y de la aguja número 140, que pudo reducir la visibilidad del propio agujero y del mango de manejo. Insuficiente supervisión del mantenimiento periódico de la infraestructura (corte de hierba, limpieza de basura, etc.). Supresión temporal del puesto de conmutadorista del bloque III sin control adecuado de las consecuencias sobre el mantenimiento de las agujas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "En el período comprendido entre enero de 2009 y agosto de 2014 se registraron veinte descarrilamientos en el ámbito de la estación de Rijeka. Ni el transportista ferroviario ni el gestor de infraestructura adoptaron medidas especiales tras este accidente.",
+ "fecha": "2014-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.3299658,
+ "lng": 14.4302486,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rijeka",
+ "estacion": "Rijeka"
+}

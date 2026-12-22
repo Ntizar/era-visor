@@ -1,0 +1,40 @@
+{
+ "id": "de-md-bad-friedrichshall-hbf-06-08-19",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2019/Bad_Friedrichshall_Hbf_06-08-19.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-08/003-3323",
+ "titulo": "Descarrilamiento de un tren de cercanías DPN-L 85890 en la estación Bad Friedrichshall Hbf por defecto en aguja 116",
+ "fecha_suceso": "2019-08-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "BadFriedrichshallHbf",
+  "provincia": null,
+  "pk": "58,0",
+  "linea": null,
+  "texto": "Aguja 116, estación Bad Friedrichshall Hbf"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "AVG (Albtal-Verkehrs-Gesellschaft mbH)"
+ ],
+ "resumen": "El 6 de agosto de 2019 a las 23:13 h, un tren de cercanías ligero (DPN-L) 85890 descarriló al salir de la estación Bad Friedrichshall Hbf. El descarrilamiento fue provocado por una aguja 116 que no se encontraba correctamente posicionada ni asegurada, a pesar de que existía una avería detectada previamente. El jefe de maniobras (Fdl) y el jefe de mantenimiento de señalización (Werkmeister LST) no gestionaron adecuadamente la avería de la aguja, lo que permitió que el itinerario se presentara como correcto cuando en realidad la instalación exterior tenía una posición defectuosa.",
+ "causa_directa": "La aguja 116 no estaba en la posición correcta ni asegurada tras una conducción errónea del tren, y la avería no fue registrada ni comunicada adecuadamente por el Werkmeister LST, permitiendo que el Fdl activara la señal de salida asumiendo indebidamente que el itinerario era seguro.",
+ "causas_sistemicas": "Deficiencias en la supervisión del personal de mantenimiento (Werkmeister LST) por parte de DB Netz AG, conforme al Reglamento (UE) 1169/2010. La empresa no pudo acreditar una supervisión periódica orientada al personal de la ejecución del trabajo del Werkmeister LST. Además, el Fdl infringió gravemente el compendio normativo al no comprobar la posición exterior de la aguja ni asegurarla manualmente con cierre manual, pese a disponer del indicador de avería y señal acústica correspondiente.",
+ "recomendaciones": [
+  "Se recomienda realizar la supervisión de los Werkmeister LST durante la ejecución de su trabajo conforme a los requisitos del Anexo II, punto 6.1. del Reglamento (UE) 2018/762 sobre la concesión de licencias de seguridad, de forma orientada a las personas. Destinatario: Empresa de infraestructura ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-08-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

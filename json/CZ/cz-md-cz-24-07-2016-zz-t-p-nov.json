@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-24-07-2016-zz-t-p-nov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2016/CZ 24.07.2016 ZZ Å tÄ›pÃ¡nov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2354/2016/DI",
+ "titulo": "Caída de una pasajera menor de edad por las puertas de un tren R 884 entre Olomouc hl. n. y Štěpánov",
+ "fecha_suceso": "2016-07-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Olomouc hl. n.",
+  "provincia": null,
+  "pk": "81,600",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "Vía de circulación n.º 2, entre las estaciones de ferrocarril Olomouc hl. n. y Štěpánov, pk 81,600"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 24 de julio de 2016, durante la circulación del tren de larga distancia R 884 entre las estaciones Olomouc hl. n. y Štěpánov, una pasajera menor de edad cayó por las puertas de acceso traseras derechas del vehículo ferroviario remolcado 51 54 82-40 377-8. Las puertas no estaban completamente cerradas (entreabiertas) y se abrieron espontáneamente durante la marcha cuando el tren alcanzó 19 km/h. La menor de edad sufrió lesiones incompatibles con la vida.",
+ "causa_directa": "Apertura espontánea de las puertas de acceso traseras derechas del vehículo ferroviario remolcado 51 54 82-40 377-8 durante la circulación del tren.",
+ "causas_sistemicas": "Circulación del tren con las puertas de acceso traseras derechas cerradas de forma incompleta (entreabiertas), que incluso tras la activación del dispositivo automático funcional de bloqueo de las puertas no quedaron protegidas contra la apertura espontánea. Se creó una situación que permitió el no cierre/cierre incompleto de las puertas antes de la activación del dispositivo automático funcional de bloqueo.",
+ "recomendaciones": [
+  "Al transportista České dráhy, a. s.: Modificar los procedimientos tecnológicos uniformes para que el personal del tren utilice preferentemente siempre el dispositivo de cierre centralizado de puertas antes de la comprobación de cierre y emisión de señal «Listo para la salida».",
+  "Al transportista České dráhy, a. s.: Formar a los empleados – miembros de las tripulaciones del tren – en el uso del dispositivo de cierre centralizado de puertas con todas sus funcionalidades.",
+  "Al transportista České dráhy, a. s.: Dotar, reconstruir o modificar el dispositivo de cierre centralizado en vehículos tipo Y (UIC 567-1/YB70) para que, tras su uso, no sea posible manipular las puertas desde el interior hasta la salida del tren.",
+  "Al transportista České dráhy, a. s.: Dotar los vehículos tipo Y de un dispositivo técnico que detecte y señalice las puertas no cerradas/completamente cerradas, con advertencia óptica y acústica para pasajeros.",
+  "Al transportista České dráhy, a. s.: Hasta aplicar las recomendaciones anteriores, modificar los procedimientos de salida para que la tripulación pueda identificar inequívocamente el estado de las puertas y comprobar el cierre tras la salida del tren desde el interior de los vehículos.",
+  "A la Autoridad Ferroviaria: Adoptar medida propia para aplicar estas recomendaciones también en demás transportistas con vehículos de construcción de puertas similar, o bien como organismo nacional de seguridad en actividades internacionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

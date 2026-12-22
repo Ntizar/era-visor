@@ -1,0 +1,47 @@
+{
+ "id": "no-md-sjoa-st-dovrebanen-150806",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2006/Sjoa St Dovrebanen-150806.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2008/02",
+ "titulo": "Señal previa L/N con indicación incorrecta en la estación de Sjoa, línea Dovrebanen (Noruega)",
+ "fecha_suceso": "2006-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Sjoa",
+  "provincia": null,
+  "pk": null,
+  "linea": "Dovrebanen",
+  "texto": "Estación de Sjoa, señal principal de entrada A y señal previa L/N"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket",
+  "Baneservice"
+ ],
+ "resumen": "El 15 de agosto de 2006 se produjeron dos sucesos graves en la estación de Sjoa (línea Dovrebanen) debido a que la señal previa L/N mostraba una indicación de señal incorrecta. En el primer suceso, el tren de pasajeros 45 recibió una indicación más restrictiva de la esperada al atravesar la estación. En el segundo suceso, el tren de pasajeros 47 encontró la señal principal de salida N en «Alto» (rojo) tras haber recibido señal «Circular», logrando detener el tren antes de sobrepasarla. La causa fue un cortocircuito entre conductores en una funda de empalme del cable entre los armarios AS I y AS A, originado por humedad y defectos en el empalme realizado en 2002.",
+ "causa_directa": "Cortocircuito entre conductores en una funda de empalme de cable (tipo EEBE 37 x 1,5 mm²) entre los armarios de aparatos AS I y AS A, provocado por la introducción de humedad combinada con poca distancia entre conexiones de bornes, lo que causó formación de herrumbre y arqueo, generando una conexión cruzada entre conductores que hacía que la señal previa L/N mostrara una indicación incorrecta.",
+ "causas_sistemicas": "Deficiencias en los trabajos de empalme del cable realizados en 2002: el cable no se desenrolló alineado para el empalme, provocando cruces de conductores; porosidad y burbujas de aire en la resina de relleno de poliuretano de la funda de empalme; falta de inspección adecuada de la calidad del empalme. Además, malentendido en la comunicación entre maquinista y regulador de tráfico sobre qué señal fallaba, y uso continuado del enclavamiento tras notificar la avería sin haber identificado ni delimitado el fallo.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2008/04T: A la autoridad de supervisión que inste a Jernbaneverket y a los operadores ferroviarios a velar por que la comunicación entre el maquinista y el regulador de tráfico se realice siempre de manera estandarizada, unívoca y correcta.",
+  "Recomendación JB n.º 2008/05T: A la autoridad de supervisión que inste a Jernbaneverket a establecer procedimientos más detallados para evitar que los enclavamientos se utilicen para establecer itinerarios ferroviarios cuando se haya notificado una indicación incorrecta de la señal y la avería no se haya identificado y delimitado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-08-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.6823847,
+ "lng": 9.541729,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sjoa",
+ "estacion": "Sjoa"
+}

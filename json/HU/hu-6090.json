@@ -1,0 +1,43 @@
+{
+ "id": "hu-6090",
+ "pais": "HU",
+ "erail_id": "HU-6090",
+ "md_es": "md-es/HU/2019/HU-6090-Final-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-1000-5",
+ "titulo": "Paso de señal en posición «Alto» por tren regional de pasajeros en la estación de Pécel (Hungría)",
+ "fecha_suceso": "2019-09-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Pécel",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Pécel, señal de entrada del punto inicial de la estación, sentido Budapest-Keleti a Pécel"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro S.A.",
+  "MÁV-Start S.A."
+ ],
+ "resumen": "El 13 de septiembre de 2019 a las 06:43 h, el tren regional de pasajeros n.º 3220 (Budapest-Keleti – Pécel) rebasó la señal de entrada de la estación de Pécel en posición «¡Alto!» a una velocidad de 28 km/h. El maquinista, al final de un largo servicio nocturno, creyó ver una luz amarilla cuando en realidad era roja, y no detuvo el tren. La situación fue detectada por el agente de circulación que situó la señal de salida en «¡Alto!», y el maquinista del tren n.º 3089 percibió el cambio y detuvo su tren, evitando consecuencias más graves. No hubo daños ni heridos.",
+ "causa_directa": "El maquinista no comprobó de forma que excluyera toda duda la señalización de la señal de entrada.",
+ "causas_sistemicas": "La fatiga acumulada al final de un largo servicio nocturno (12.ª hora de trabajo) afectó negativamente a la concentración del maquinista. La manipulación del pantógrafo tras pasar la sección aislada distrajo su atención de la observación de la señal. El sol rasante le daba directamente a la cara dificultando la visibilidad. La alternancia frecuente de turnos diurnos y nocturnos resulta agotadora y reduce el rendimiento.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-13",
+ "titulo_erail": "Spad, 13-09-19, Pécel (Hungary)",
+ "ubicacion_erail": "Pécel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4938532,
+ "lng": 19.3365221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pécel",
+ "estacion": "Pécel"
+}

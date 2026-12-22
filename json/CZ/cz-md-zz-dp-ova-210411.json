@@ -1,0 +1,41 @@
+{
+ "id": "cz-md-zz-dp-ova-210411",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_DP_Ova-210411.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1137/2011/DI",
+ "titulo": "Fallecimiento de un pasajero por atrapamiento en la puerta durante la salida del tranvía línea 17 desde la parada Tylova en Ostrava",
+ "fecha_suceso": "2011-04-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Tylova",
+  "provincia": "Ciudad de Ostrava",
+  "pk": null,
+  "linea": "línea n.º 17",
+  "texto": "Parada Tylova, Ciudad de Ostrava"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s."
+ ],
+ "resumen": "El 21 de abril de 2011, durante la salida del tranvía tipo T6A5-CS de la línea 17, servicio 102, desde la parada Tylova en Ostrava, una pasajera quedó atrapada por el brazo entre las puertas mientras desembarcaba. El conductor puso el tranvía en movimiento sin comprobar mediante los retrovisores que no hubiera nadie atrapado. La persona fue arrastrada unos 26,5 m hasta que otro pasajero activó el freno de emergencia. Como consecuencia, sufrió contusiones graves y la amputación de una extremidad superior y una inferior, falleciendo como resultado.",
+ "causa_directa": "Cierre de las puertas durante el desembarco de pasajeros en la parada y puesta en movimiento del tranvía con un pasajero atrapado entre las hojas de la puerta delantera del vehículo motor dirigido.",
+ "causas_sistemicas": "Factor humano: paso incorrecto del conductor antes de la salida (procedimientos de seguridad inadecuados). No se garantiza técnicamente en los tranvías T6A5-CS un tiempo mínimo de 3 segundos de advertencia sonora y visual antes del cierre de las puertas; depende únicamente del conductor. El dispositivo de registro no registra el momento de emisión de la señal «No baje – no suba», imposibilitando la verificación del cumplimiento del plazo.",
+ "recomendaciones": [
+  "Dirigida a Dopravní podnik Ostrava, a. s.: equipar todo el material rodante de tranvía con un dispositivo técnico que garantice un tiempo mínimo de 3 segundos de alerta acústica y óptica («No baje – no suba») antes del cierre de las puertas.",
+  "Dirigida a Dopravní podnik Ostrava, a. s.: establecer procedimientos tecnológicos uniformes que garanticen una verificación eficaz de la seguridad operativa, definiendo alcance, frecuencia, responsabilidades y documentación de las comprobaciones.",
+  "Dirigida a la Autoridad Ferroviaria Checa (Drážní úřad): adoptar medida propia para garantizar la implementación de la recomendación 1 también en otros transportistas de tranvía de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

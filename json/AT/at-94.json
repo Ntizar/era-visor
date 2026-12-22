@@ -1,0 +1,42 @@
+{
+ "id": "at-94",
+ "pais": "AT",
+ "erail_id": "AT-94",
+ "md_es": "md-es/AT/2006/Linz_Vbf_Ost-Reihungsgruppe_11.11.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795 046 II/BAV/UUB/SCH/2006",
+ "titulo": "Descarrilamiento del tren de mercancías 92517 en el patio de clasificación este de Linz (Austria)",
+ "fecha_suceso": "2006-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Linz Vbf Ost-Reihungsgruppe",
+  "provincia": null,
+  "pk": "183,750",
+  "linea": "20801, bifurcación Asten - St. Florian 1 hacia Linz Hbf",
+  "texto": "Vía 954/1a, zona del desvío 202, cuatro curvas consecutivas con radio de 190 m y tramos rectos intermedios de 6 m"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Traktion GmbH",
+  "Rail Cargo Austria AG"
+ ],
+ "resumen": "El 11 de noviembre de 2006, durante la salida autorizada por señales del tren de mercancías Z 92517 desde el patio de clasificación este de Linz por la vía 954/1a a través del desvío 202, se produjo una frenada forzosa PZB en la señal intermedia anticipada «t 391» a 32 km/h, sin confirmación previa mediante la tecla de vigilancia. Como consecuencia de la frenada, descarrilaron cinco vagones vacíos en una zona de cuatro curvas consecutivas de radio 190 m. El maquinista detectó el descarrilamiento tras bajarse del tren e informar al Centro de control.",
+ "causa_directa": "La distribución de cargas del tren provocó fuerzas longitudinales de compresión elevadas durante la frenada forzosa PZB, agravadas por la geometría de la vía (cuatro curvas consecutivas de radio 190 m con tramos rectos de 6 m entre ellas) y la baja carga por eje de los vagones descarrilados (6 t/eje). El maquinista accionó la tecla de vigilancia demasiado tarde ante la influencia del imán de 1000 Hz.",
+ "causas_sistemicas": "Práctica recurrente de no confirmación con la tecla de vigilancia ante la influencia del imán de 1000 Hz en señales de aviso, documentada en múltiples informes previos. La geometría de la vía con curvas sucesivas de pequeño radio favorece el descarrilamiento bajo fuerzas de compresión.",
+ "recomendaciones": [
+  "Sensibilización de los maquinistas de todas las empresas ferroviarias que operan en Austria sobre la temática de la no confirmación mediante la tecla de vigilancia.",
+  "Otra recomendación queda sin efecto por la entrada en vigor de nuevas disposiciones del § 27 ÖBB DV V 3 sobre posición de freno según tipo de tren y peso del conjunto de vagones (10/12/2006)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-11-11",
+ "titulo_erail": "Train derailment, 11/11/2006, Bf Linz Verschiebebahnhof, Gleis 954 (Austria)",
+ "ubicacion_erail": "Bf Linz Verschiebebahnhof, Gleis 954",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

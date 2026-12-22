@@ -1,0 +1,45 @@
+{
+ "id": "hu-5724",
+ "pais": "HU",
+ "erail_id": "HU-5724",
+ "md_es": "md-es/HU/2018/HU 06.07.2018 2018-0800-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0800-5",
+ "titulo": "Colisión del tren Intercity 682-1 con cuchara de excavador en paso a nivel temporal en construcción en Gödöllő",
+ "fecha_suceso": "2018-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Gödöllő",
+  "provincia": null,
+  "pk": "352+89",
+  "linea": null,
+  "texto": "Extremo inicial de la estación de Gödöllő, vía principal de paso izquierda, en un paso a nivel temporal en construcción"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 6 de julio de 2018 a las 10:10, el tren Intercity número 682-1 que salía de la estación de Gödöllő chocó con la cuchara del excavador de una maquinaria que estaba realizando una carga en un paso a nivel temporal en construcción. El maquinista percibió la máquina de trabajo y accionó el frenado y la señal acústica, pero el tren, que circulaba a velocidad superior a la permitida (53 km/h), impactó contra la máquina. No hubo heridos. Los daños materiales ascendieron a aproximadamente 350 000 Ft, principalmente en el bastidor principal de la locomotora.",
+ "causa_directa": "La máquina de trabajo giró hacia el perfil de carga de la vía ante el tren que se aproximaba, y el tren circulaba a una velocidad superior a la permitida.",
+ "causas_sistemicas": "El operador de la red de vías férreas no realizaba una supervisión eficaz de los trabajadores en la zona de trabajo ferroviaria. Además, el emplazamiento de la máquina de trabajo estaba próximo a la vía en servicio, no había vigilante supervisando el trabajo, el jefe de obra no advirtió eficazmente al operador de la máquina del tren que se aproximaba, y la zona de trabajo no estaba señalizada.",
+ "recomendaciones": [
+  "Se mantiene la recomendación de seguridad BA2016-0699-5-02 emitida anteriormente, dirigida a evitar la invasión del perfil de carga por parte de maquinaria de trabajo"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-07-06",
+ "titulo_erail": "Trains collision with an obstacle, 06-07-18, Gödöllo (Hungary)",
+ "ubicacion_erail": "Gödöllo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5925365,
+ "lng": 19.3585805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gödöllő",
+ "estacion": "Gödöllő"
+}

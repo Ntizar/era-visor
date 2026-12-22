@@ -1,0 +1,43 @@
+{
+ "id": "pt-76",
+ "pais": "PT",
+ "erail_id": "PT-76",
+ "md_es": "md-es/PT/2006/RF_F2021_01_PT_76_PN_Oeste_2006mar18.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060318",
+ "titulo": "Colisión de tren regional con automóvil en el paso a nivel 164,079 (Linha do Oeste), cerca de Regueira de Pontes",
+ "fecha_suceso": "2006-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Apeadeiro de Regueira de Pontes",
+  "provincia": "Leiria",
+  "pk": "164,079",
+  "linea": "Linha do Oeste",
+  "texto": "Paso a nivel automatizado con semibarreras entre el apeadero de Regueira de Pontes y la estación de Leiria"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 18 de marzo de 2006 a las 17:20, el tren regional de pasajeros n.º 6472, que circulaba a 104 km/h entre Figueira da Foz y Mira-Sintra - Meleças, colisionó con un automóvil ligero de pasajeros en el paso a nivel automatizado del pk 164,079 de la Linha do Oeste. El conductor del vehículo rodeó la semibarrera bajada, que indicaba prohibición de cruce. El tren arrastró el vehículo unos 450 metros hasta inmovilizarse. Se registraron dos lesiones leves en la tripulación y daños sustanciales en el vehículo delantero de la UDD 459 y destrucción total del automóvil.",
+ "causa_directa": "Acción inapropiada y deliberada del conductor del vehículo por carretera, que cruzó el paso a nivel habiendo rodeado la semibarrera bajada que indicaba la prohibición absoluta de cruce.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el expediente mediante informe factual sin análisis ni conclusiones sobre causas, dado que la incidencia no configuraba accidente grave según el Decreto-Ley n.º 393/2007, la investigación original fue realizada por el INTF (no independiente), habían transcurrido muchos años y no se esperaban nuevos aprendizajes relevantes. El PN fue reclasificado como tipo A en 2006.",
+ "fecha": "2006-03-18",
+ "titulo_erail": "Level crossing accident, 18/03/2006, Level crossing is located in the suburb area of Leiria, with a few houses nearby and long distance low visibility for LC users. However when approaching the LC after surpassing the houses, railtrack visibility is good for LC users as it is viewed in a lon (Portugal)",
+ "ubicacion_erail": "Level crossing is located in the suburb area of Leiria, with a few houses nearby and long distance low visibility for LC users. However when approaching the LC after surpassing the houses, railtrack visibility is good for LC users as it is viewed in a lon",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.7566,
+ "lng": -8.8280107,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leiria",
+ "estacion": "Leiria"
+}

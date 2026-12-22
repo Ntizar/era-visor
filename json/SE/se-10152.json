@@ -1,0 +1,42 @@
+{
+ "id": "se-10152",
+ "pais": "SE",
+ "erail_id": "SE-10152",
+ "md_es": "md-es/SE/2021/SE-10152 - Interim Statement -SRJ 2022_03 Statusrapport Malmbanan.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-18/21",
+ "titulo": "Descarrilamiento del tren de mercancías 9942 en el tramo Sikträsk-Linaälv, Ferrocarril de Malm, Norrbotten",
+ "fecha_suceso": "2021-11-07",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Norrbotten",
+  "pk": "1332+322 a 1332+474",
+  "linea": "Malmbanan (línea 113)",
+  "texto": "Tramo Sikträsk–Linaälv, vía única"
+ },
+ "entidades": [
+  "LKAB Malmtrafik AB",
+  "Trafikverket",
+  "Sperry Rail International Limited",
+  "Infranord Mätenheten",
+  "Infranord AB",
+  "BDX Företagen AB"
+ ],
+ "resumen": "El 7 de noviembre de 2021 a las 06:13, un tren de mercancías 9942 cargado con mineral de hierro enriquecido (MAF) descarriló entre las instalaciones de explotación Sikträsk y Linaälv en la línea Malmbanan. El tren, compuesto por dos locomotoras IORE y 68 vagones FANOO, descarriló con 40 vagones a una velocidad de 54 km/h. No hubo lesiones personales, pero los daños en el material rodante y en la infraestructura fueron considerables, y el mineral de hierro se dispersó por el lugar.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "En una sección de riel recuperada del lugar se detectó formación de grietas; se ha realizado un examen material más detallado. La investigación sigue en curso.",
+ "fecha": "2021-11-07",
+ "titulo_erail": "Train derailment, 7/11/2021, Open line between Sikträsk and Linaälv stations on Malmbanan in the north of Sweden",
+ "ubicacion_erail": "Open line between Sikträsk and Linaälv stations on Malmbanan in the north of Sweden",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

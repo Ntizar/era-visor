@@ -1,0 +1,50 @@
+{
+ "id": "at-md-stadlau-31-08-2006",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2006/Stadlau_31.08.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795 035/II/BAV/UUB/SCH/2006",
+ "titulo": "Descarrilamiento del tren de mercancías Z 68146 entre las estaciones Süßenbrunn y Stadlau (Austria)",
+ "fecha_suceso": "2006-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stadlau",
+  "provincia": null,
+  "pk": "13,015",
+  "linea": "Línea 11601 (Wien Südbf – Laa an der Thaya)",
+  "texto": "Km 13,015, vía 2, entre la estación Süßenbrunn y la estación Stadlau, antes de la señal de entrada de Stadlau en dirección de marcha"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Rail Cargo Austria AG",
+  "ÖBB-Traktion GmbH"
+ ],
+ "resumen": "El 31 de agosto de 2006, el tren de mercancías Z 68146 (locomotora 1116-012-4, 15 vehículos) circulaba a unos 90 km/h por la vía 2 de la línea 11601 hacia la estación Stadlau cuando descarriló el vehículo vacío nº 8 (Hbbills 2181 2471 160-5) en el km 13,015. El vagón fue arrastrado descarrilado, cruzó los carriles en el corazón del cambio 189 y chocó contra el vehículo nº 9, rompiendo la llave de corte de aire. El frenado de emergencia detuvo el tren en el km 12,100. La vía resultó gravemente dañada en aproximadamente 1000 m.",
+ "causa_directa": "El estado de la superestructura de vía se clasificó como causal del accidente: se superó el umbral de intervención para la altura longitudinal y el umbral de intervención de la torsión, generando flechas verticales con sobrelevaciones y depresiones que provocaron, en combinación con la carga por eje del vehículo de 8,35 t, un balanceo y posterior descarrilamiento del vagón 2181 2471 160-5.",
+ "causas_sistemicas": "Las medidas de mantenimiento de la infraestructura se regulaban exclusivamente mediante directivas operativas ÖBB DV y disposiciones complementarias (ZOV), sin un plan de mantenimiento integral. Se constató que la accesibilidad a las normas internas de ÖBB del ámbito de técnica de infraestructura no estaba plenamente garantizada en el personal de ÖBB-Infrastruktur Betrieb AG tras la división de ÖBB en varias sociedades. Además, el equipo registrador de la locomotora no funcionó correctamente por falta de formateo previo de la tarjeta flash ATA, lo que impidió la recuperación de datos relevantes.",
+ "recomendaciones": [
+  "ÖBB-Infrastruktur-Betrieb AG: recorrer a pie el tramo de vía en cuestión además de la inspección con tren de medición; realizar pasadas cada dos meses de todas las vías categoría «a» por parte del jefe de sección, prestando especial atención a la necesidad de renovación del subrasante según condiciones geológicas.",
+  "ÖBB-Infrastruktur Betrieb AG / ÖBB-Infrastruktur Bau AG: poner a disposición de los empleados de ÖBB-Infrastruktur Betrieb AG las disposiciones normativas vigentes para la técnica de infraestructura de forma sencilla y accesible.",
+  "Información sostenible a los socios de servicio/empleados sobre el formato requerido de la tarjeta flash ATA (formato MessMa-MC).",
+  "Revisión periódica de las locomotoras con tarjetas de memoria MessMa para verificar la funcionalidad de la grabación de datos en un corte representativo.",
+  "Prescribir obligatoriamente los requisitos funcionales del equipo registrador de la locomotora como condición previa para la operación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2197134,
+ "lng": 16.4496137,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stadlau",
+ "estacion": "Stadlau"
+}

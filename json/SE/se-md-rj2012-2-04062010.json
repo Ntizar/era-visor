@@ -1,0 +1,42 @@
+{
+ "id": "se-md-rj2012-2-04062010",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2010/RJ2012_2-04062010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-32/10",
+ "titulo": "Accidente con trabajador de vía atropellado en la zona de explotación de Karlberg, condado de Estocolmo",
+ "fecha_suceso": "2010-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Estocolmo",
+  "pk": "4+100",
+  "linea": null,
+  "texto": "Zona de maniobras de Karlberg, pk 4+100 en medición longitudinal"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Stockholmståg KB",
+  "Baneservice AS Noruega"
+ ],
+ "resumen": "El 4 de junio de 2010 se produjo un accidente en la zona de maniobras de Karlberg (Estocolmo) en el que un electricista que trabajaba en la vía fue atropellado por el tren de viajeros 2742 y falleció. El equipo de trabajo no había realizado una planificación específica de protección y seguridad para las tareas previstas. El técnico 1 no llevaba ropa de alta visibilidad en la parte superior del cuerpo, lo que impidió que el conductor detectara su presencia a tiempo.",
+ "causa_directa": "Se realizaron trabajos en una vía en servicio en un lugar y bajo circunstancias en las que dichos trabajos no debían llevarse a cabo. Además, el técnico 1 no llevaba ropa de visibilidad en el torso superior, lo que implicaba que el conductor del tren no lo detectó a tiempo para poder advertir la llegada del tren.",
+ "causas_sistemicas": "El sistema de gestión de seguridad de Trafikverket no había logrado detectar las deficiencias según la Planificación de Protección y Seguridad que debía realizarse de acuerdo con BVF 923, ni que las personas contratadas por Trafikverket no habían tomado conocimiento de la información local según los requisitos de BVF 1920. Tampoco el sistema de gestión de Baneservice logró detectar deficiencias en la planificación de los trabajos.",
+ "recomendaciones": [
+  "A la Agencia Sueca de Medio Ambiente Laboral: junto con la Agencia Sueca de Transporte, tome las medidas necesarias para asegurar que los trabajos en vía se realicen con un nivel de seguridad suficiente (RJ 2011:03 R5).",
+  "A la Agencia Sueca de Medio Ambiente Laboral: mediante su supervisión, verifique que los sistemas de trabajo sistemático en materia de medio ambiente laboral de las empresas capten las desviaciones en la actividad (RJ 2011:03 R6)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

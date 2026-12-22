@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2016-0898-5-zj-alairva-14-08-16-ujszasz",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0898-5 ZJ_alairva_14-08-16 - Ujszasz.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-898-5",
+ "titulo": "Descarrilamiento del tren 5736 en la estación de Újszász por defecto en el cambio n.º 6, Hungría",
+ "fecha_suceso": "2016-08-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Újszász",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hatvan–Szolnok",
+  "texto": "Cambio n.º 6, dirección de desvío, vía IV de la estación de Újszász"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren de pasajeros 5736, formado por una unidad automotriz FLIRT 415 021, descarriló al entrar en la estación de Újszász cuando circulaba entre Hatvan y Szolnok. El descarrilamiento se produjo en el cambio n.º 6, establecido en dirección de desvío, donde el cierre de la aguja no alcanzó su posición final dejando una holgura entre la aguja y el riel de la barandilla. La rueda izquierda del primer eje subió al hueco, lo que agravó la apertura de la aguja y provocó el descarrilamiento de las ruedas derechas del primer y segundo eje. No hubo lesiones personales; los daños afectaron a la vía y a la unidad automotriz.",
+ "causa_directa": "Al establecer la aguja para el tren, el cierre de la aguja de la vía desviada no alcanzó su posición final, quedando una holgura entre la aguja y el riel de la barandilla. El canto de la aguja faltaba en unos 600 mm, lo que permitió que la rueda izquierda del primer eje subiera al hueco, agravándose la apertura de la aguja y produciéndose el descarrilamiento.",
+ "causas_sistemicas": "La aguja n.º 6 no disponía de traba (cerrojo) en la dirección desviada pese a exigirlo la normativa para pares de trineos de maniobra de más de 250 m. Se había omitido la revisión principal del aparato de enclavamiento durante mucho tiempo, acumulando componentes desgastados que aumentaban el riesgo de funcionamiento incorrecto. La práctica establecida en la estación de manejo y registro de cierres de papel que sustituían a los cierres de plomo degradó la cultura de seguridad. Además, existía una avería conocida pero no reparada desde hacía varios años en la señalización de funciones de seguridad del aparato de enclavamiento.",
+ "recomendaciones": [
+  "Prescribir una inspección exhaustiva de los cambios después del mantenimiento de la vía",
+  "Revisar el ciclo de revisión de los aparatos de enclavamiento y la gestión de los riesgos derivados de su incumplimiento",
+  "Regular el uso y registro de los cierres de plomo y cierres de papel aplicados en los aparatos de enclavamiento, con marcado mediante identificador único"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-08-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2861209,
+ "lng": 20.0664929,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Újszász",
+ "estacion": "Újszász"
+}

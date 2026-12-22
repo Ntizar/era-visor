@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-081009-230210-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-081009-230210-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0055/2009",
+ "titulo": "Arrollamiento de peatón en paso a nivel clase C entre Monforte de Lemos y Canabal (Lugo)",
+ "fecha_suceso": "2009-10-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Monforte de Lemos",
+  "provincia": "Lugo",
+  "pk": "0+851",
+  "linea": "810 Vigo – Monforte de Lemos",
+  "texto": "Paso a nivel clase C en intersección con la carretera de A Gudiña a Lalín, municipio de Monforte de Lemos, entre las estaciones de Canabal y Monforte de Lemos, tramo Monforte de Lemos - Orense"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 8 de octubre de 2009 a las 18:30 h, el tren de mercancías 50284 de Renfe Operadora, procedente de Vigo-Guixar con destino León Clasificación, arrolló a un hombre de 83 años que cruzaba por uno de los pasos peatonales del paso a nivel clase C del P.K. 0+851 de la línea Vigo-Monforte de Lemos. El paso tenía las semibarreras bajadas y las señales luminosas y acústicas activas alertando de la llegada del tren. La víctima cruzó imprudentemente sin atender la señalización ni el silbato del maquinista. No se produjeron daños materiales en el material rodante ni en la infraestructura.",
+ "causa_directa": "La actuación de la víctima que cruzó por el paso a nivel estando la señalización alertando de la llegada del tren 50284, con las semibarreras bajadas y señales luminosas y acústicas activas.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

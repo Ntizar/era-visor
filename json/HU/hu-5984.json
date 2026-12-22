@@ -1,0 +1,43 @@
+{
+ "id": "hu-5984",
+ "pais": "HU",
+ "erail_id": "HU-5984",
+ "md_es": "md-es/HU/2018/HU-5984 - 2018-0123-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0123-5",
+ "titulo": "Descarrilamiento de tranvía línea 50 al salir de la estación Határ út en Budapest",
+ "fecha_suceso": "2018-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Határ út",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "50",
+  "texto": "Salida de la estación terminal Határ út, desvío n.º K 3901"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 4 de febrero de 2018 a las 7:15, un tranvía de la línea 50 (matrícula 1592) descarriló con el bogie BM al salir de la estación terminal Határ út en Budapest. El descarrilamiento se produjo en el desvío n.º K 3901, donde el estado deteriorado de la vía provocó que la aguja se abriera bajo el vehículo durante el paso. El tranvía sufrió daños materiales pero no hubo lesiones personales.",
+ "causa_directa": "La apertura de la aguja del desvío K 3901 bajo el tranvía en circulación debido al deteriorado estado del desvío: el tornillo que unía la aguja curva con el riel de contraguía estaba flojo y su cabeza no se había asentado en la placa base, impidiendo el ajuste completo de la aguja al riel de contraguía.",
+ "causas_sistemicas": "Deficiencias detectadas en inspecciones previas (julio 2017) que recomendaban sustituir traviesas y agujas del desvío, pero que no fueron corregidas antes del accidente. La corrosión entre las marchas del tornillo impidió su apriete correcto.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-04",
+ "titulo_erail": "Train derailment, 04-02-18, Budapest, Határ út vá. (Hungary)",
+ "ubicacion_erail": "Budapest, Határ út vá.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4656575,
+ "lng": 19.126615,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Határ út",
+ "estacion": "Határ út"
+}

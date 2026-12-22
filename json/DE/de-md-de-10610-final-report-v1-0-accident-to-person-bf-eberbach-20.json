@@ -1,0 +1,44 @@
+{
+ "id": "de-md-de-10610-final-report-v1-0-accident-to-person-bf-eberbach-20",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2024/de-10610 final report v1.0 accident to person bf eberbach 20240723.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2024-07/013-3323",
+ "titulo": "Atropellamiento de un niño en bicicleta en el paso a nivel (RÜ) de la estación de Eberbach por el tren EZ 51978",
+ "fecha_suceso": "2024-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bf Eberbach",
+  "provincia": null,
+  "pk": "2110",
+  "linea": null,
+  "texto": "Vía 3, paso para peatones (RÜ) a nivel protegido por barrera de paso eléctrica"
+ },
+ "entidades": [
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 22.07.2024 a las 20:14 h, el tren EZ 51978 al pasar por la vía 3 en la estación de Eberbach atropelló a un niño en bicicleta que había entrado en la zona de peligro del paso a nivel (RÜ). El niño resultó herido de gravedad; la madre que le acompañaba y el maquinista resultaron levemente heridos por shock. La investigación determinó que el diseño del RÜ con barrera entre las vías no protegía suficientemente a los viajeros de actuaciones erróneas, y que el gestor de infraestructura no había evaluado los riesgos de esta instalación antigua al amparo de la protección del patrimonio existente.",
+ "causa_directa": "El niño entró en la zona de peligro del RÜ durante la realización de una circulación de tren [F1]. La configuración de la instalación antigua no era adecuada para evitar de forma sistemática y segura las actuaciones erróneas de los viajeros [F2].",
+ "causas_sistemicas": "Conciencia y percepción del peligro por parte del usuario [S1]. Legalidad de la medida de protección del patrimonio interno de la empresa [S2a] y protección del patrimonio interno de la empresa [S2b]: el EIU había determinado sin plazo de vigencia que las normas desarrolladas (Ril 816) no eran aplicables a instalaciones antiguas como el RÜ de Eberbach, sin realizar evaluación de riesgos alguna para dicha instalación.",
+ "recomendaciones": [
+  "Autoridad de seguridad: Se recomienda reevaluar los riesgos de los RÜ existentes, al menos aquellos con separaciones de este tipo, de conformidad con el Reglamento (UE) 2018/762, Anexo II, punto 3.1.1.1, y en su caso desarrollar medidas de seguridad (Núm. 12/2025, destinatario: EIU)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-07-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.465931,
+ "lng": 8.9839621,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eberbach",
+ "estacion": "Eberbach"
+}

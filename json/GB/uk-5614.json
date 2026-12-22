@@ -1,0 +1,48 @@
+{
+ "id": "uk-5614",
+ "pais": "GB",
+ "erail_id": "UK-5614",
+ "md_es": "md-es/UK/2017/R172019_191219_Cambrian_Coast_line_20102017.md",
+ "modelo": "qwen4-max",
+ "expediente": "17/2019",
+ "titulo": "Pérdida de datos críticos de señalización (restricciones temporales de velocidad) en la línea de la Costa de Cambria",
+ "fecha_suceso": "2017-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gwynedd",
+  "pk": null,
+  "linea": "línea de la Costa de Cambria",
+  "texto": "Líneas de Cambria, norte de Gales, controladas desde el centro de control de Machynlleth; aproximaciones a siete pasos a nivel con restricción temporal de velocidad"
+ },
+ "entidades": [
+  "Network Rail",
+  "Ansaldo STS",
+  "Hitachi STS",
+  "Lloyd's Register Rail",
+  "Ricardo Rail/Ricardo Certification",
+  "RSSB"
+ ],
+ "resumen": "En la mañana del 20 de octubre de 2017 cuatro trenes circularon por la línea de la Costa de Cambria (Gwynedd) sin que el sistema de señalización ERTMS les transmitiera los datos de las restricciones temporales de velocidad. Un maquinista informó de una avería en la información de su pantalla de cabina y, al investigar, el personal de señalización del centro de control de Machynlleth descubrió que las restricciones no se estaban enviando a varios trenes. No hubo accidente, pero un tren se aproximó a un paso a nivel a 80 km/h (50 mph) cuando la restricción temporal era de 30 km/h (19 mph), necesaria para dar tiempo de aviso suficiente a los usuarios del paso a nivel. Los datos no se cargaron durante un reinicio automático del ordenador de señalización la noche anterior, mientras la pantalla de los operadores mostraba incorrectamente que las restricciones estaban cargadas.",
+ "causa_directa": "La corrupción de datos en la base de datos SQL de un servidor GEST detuvo el hilo de Operación, dejando al servidor en «modo de emisión»; tras la conmutación automática de la RBC del 19 de octubre de 2017 no se recargaron las restricciones temporales de velocidad en la RBC, mientras la terminal GEST seguía mostrando que estaban cargadas.",
+ "causas_sistemicas": "El producto de software incluía un punto único de fallo que afectaba tanto a la función de carga de datos como a la pantalla de verificación de los operadores, y la documentación de diseño de Ansaldo STS no definía claramente un método adecuado para asegurar que los datos mostrados eran correctos. La justificación de seguridad se presentó en un formato no estándar basado en la documentación de otro proyecto aún en desarrollo, cuyos cambios posteriores atenuaron involuntariamente ese punto único de fallo. Network Rail y el Evaluador de Seguridad Independiente (Lloyd's Register Rail) no detectaron la falta de definición en los documentos de diseño ni conocían los cambios del otro proyecto. La documentación de mantenimiento no ofrecía orientación para diagnosticar este fallo y parte de los datos se eliminaron durante la recuperación del incidente.",
+ "recomendaciones": [
+  "Network Rail, con la ayuda de la industria ferroviaria en su conjunto: mejorar el proceso de aseguramiento de la seguridad para sistemas de software de alta integridad.",
+  "Network Rail, con la ayuda de la industria ferroviaria: mejorar el aprendizaje en materia de seguridad a partir de los fallos de dichos sistemas de software.",
+  "Network Rail: desarrollar un proceso para recopilar los datos necesarios para comprender los fallos de estos sistemas.",
+  "Hitachi STS (antes Ansaldo STS): revisar sus procesos de aseguramiento de la seguridad a la luz de los aprendizajes de esta investigación.",
+  "Hitachi STS (antes Ansaldo STS): proporcionar una solución técnica para las líneas de Cambria que evite que los operadores de señalización tengan que verificar las restricciones de velocidad cargadas automáticamente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Puntos de aprendizaje: comunicación por los maquinistas de inconsistencias en la información recibida; necesidad de que los Evaluadores de Seguridad Independientes comprendan el alcance de las comprobaciones de otros organismos y apliquen vigilancia adicional en procesos no estándar; importancia del rol de cliente al adquirir software de alta integridad; consecución del nivel de seguridad especificado al implementar restricciones temporales de velocidad en ERTMS. Las líneas de Cambria operan con ERTMS piloto desde 2011.",
+ "fecha": "2017-10-20",
+ "titulo_erail": "Wrong-side signalling failure, 20-10-17, Harlech - Pwllheli Cambrian Line (United Kingdom)",
+ "ubicacion_erail": "Harlech - Pwllheli Cambrian Line",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

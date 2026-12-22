@@ -1,0 +1,44 @@
+{
+ "id": "gb-md-080424-r102008-xl202-02082007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/080424_R102008_XL202_02082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10/2008",
+ "titulo": "Colisión entre un tractor y un tren en el paso a nivel XL202 cerca de Limavady Junction, Irlanda del Norte",
+ "fecha_suceso": "2007-08-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Limavady Junction",
+  "provincia": "Irlanda del Norte",
+  "pk": null,
+  "linea": "Londonderry (tramo Coleraine–Londonderry)",
+  "texto": "Paso a nivel XL202, aproximadamente 700 m al suroeste de la estación en desuso de Limavady Junction, vía única"
+ },
+ "entidades": [
+  "Northern Ireland Railways (NIR)"
+ ],
+ "resumen": "El 2 de agosto de 2007, el tren B413 de pasajeros operado por NIR, servicio de las 15:05 de Londonderry a Belfast Great Victoria Street, colisionó con un tractor en el paso a nivel XL202, cerca de Limavady Junction. El conductor del tractor fue expulsado de su cabina y falleció; el conductor del tren sufrió shock y fue trasladado al hospital. Los 65 pasajeros y el revisor no resultaron heridos y el tren no descarriló.",
+ "causa_directa": "El conductor del tractor hizo entrar su vehículo en el paso a nivel XL202 mientras el tren B413 se aproximaba. El factor causal fue que el conductor del tractor no vio el tren aproximarse.",
+ "causas_sistemicas": "Posible pérdida momentánea de concentración del conductor del tractor por preocupación en otros asuntos. La posición del sol y la naturaleza oblicua del paso a nivel combinada con la posición del pilar de soporte del techo del tractor obstaculizaron la visión del conductor hacia la vía férrea.",
+ "recomendaciones": [
+  "Recomendación 1 (NIR): Reemitir el folleto 'The Safe Use of User Worked Crossings' para mejorar la sección sobre actividades agrícolas especiales e incluir información más clara sobre cuándo solicitar asistencia, con quién contactar y con cuánta antelación.",
+  "Recomendación 2 (NIR): Revisar la evaluación de riesgos del paso a nivel XL202 para asegurar que refleje con mayor exactitud el uso del paso a nivel.",
+  "Recomendación 3 (NIR): Revisar el modelo de evaluación de riesgos de pasos a nivel para mejorar la precisión del modelo reclasificando tipos de usuarios, dando mayor importancia al uso máximo del paso y reconsiderando cómo se tratan los movimientos de animales.",
+  "Recomendación 4 (NIR): Trabajar con el propietario del terreno adyacente al paso a nivel XL202 para establecer un sistema de trabajo seguro para el cruce de ganado.",
+  "Recomendación 5 (NIR): Trabajar con DRDNI para añadir una plantilla a las Private Crossings (Signs and Barriers) Regulations (Northern Ireland) 2007 apropiada para las circunstancias del paso a nivel XL202.",
+  "Recomendación 6 (NIR): Revisar el diseño de las escaleras de evacuación para determinar si podría adoptarse un diseño alternativo que incorpore barandillas para proporcionar un medio más robusto para que los pasajeros bajen del tren a la vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-08-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

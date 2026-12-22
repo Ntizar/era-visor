@@ -1,0 +1,42 @@
+{
+ "id": "hu-4799",
+ "pais": "HU",
+ "erail_id": "HU-4799",
+ "md_es": "md-es/HU/2015/HU 01.06.2015 2015_0527_5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0527-5",
+ "titulo": "Colisión con tope del tren de pasajeros n.º 2329 en la estación de Budapest-Nyugati por fallo de válvula de frenado D12",
+ "fecha_suceso": "2015-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Budapest-Nyugati pályaudvar",
+  "provincia": null,
+  "pk": null,
+  "linea": "Vác – Budapest-Nyugati",
+  "texto": "Vía V de la estación Budapest-Nyugati, choque contra el tope al final de la vía"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El tren regional de pasajeros n.º 2329, que circulaba entre Vác y Budapest-Nyugati, chocó contra el tope de la vía V de la estación Budapest-Nyugati el 1 de junio de 2015. Al entrar en la estación a unos 20 km/h, el maquinista colocó la palanca de freno en posición de freno de servicio, pero la presión de la tubería principal aumentó en lugar de disminuir debido a un defecto en la válvula de frenado D12 n.º 696, por lo que el efecto de frenado no se desarrolló hasta que aplicó el freno de emergencia. La corta distancia disponible impidió detener el tren antes del impacto contra el tope. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "En la válvula de frenado D12 n.º 696, en posición de freno de servicio, la presión de la línea principal se elevó por encima de 5 bar en lugar de disminuir, provocando un efecto de frenado tardío y un aumento crítico de la distancia de frenado. Durante el mantenimiento, la funda de mando y el tornillo de bloqueo se ensamblaron con valores próximos a los límites dimensionales extremos permitidos, lo que permitió que bajo la presión vertical de la palanca de frenado la funda de mando basculara y abriera la válvula de carga rápida.",
+ "causas_sistemicas": "La tecnología de montaje y reparación D2, utilizada también para las válvulas D12, no contenía límites dimensionales ni procedimientos de inspección que eliminaran el problema detectado. No existía una instrucción tecnológica específica para la válvula D12 que contemplara la revisión de la inclinación de la funda de mando como dimensión independiente. Las instrucciones de inspección en banco de pruebas no preveían esta comprobación, por lo que el defecto no fue detectado previamente.",
+ "recomendaciones": [
+  "BA2015-0527-5-01A: El KBSZ recomienda a MÁV-START Zrt. que inspeccione de forma extraordinaria todos los vehículos equipados con válvulas de frenado tipo D para detectar este defecto, en posición de marcha y en al menos dos posiciones de frenado.",
+  "Recomendación adicional prevista a la Autoridad Nacional de Transporte (Nemzeti Közlekedési Hatóság) para que obligue a MÁV-START Zrt. a elaborar la tecnología de reparación y montaje ausente de las válvulas D12, incluyendo la revisión de cotas dimensionales, la determinación de la inclinación admisible del manguito de mando y la medición de la inclinación real en posición de freno de servicio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-06-01",
+ "titulo_erail": "Trains collision with an obstacle, 01-06-15, Budapest Nyugati pályaudvar (Hungary)",
+ "ubicacion_erail": "Budapest Nyugati pályaudvar",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

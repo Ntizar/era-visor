@@ -1,0 +1,53 @@
+{
+ "id": "be-998",
+ "pais": "BE",
+ "erail_id": "BE-998",
+ "md_es": "md-es/BE/2010/BE 15.09.2010 Arlon_FR.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión lateral entre dos trenes de viajeros en la estación de Arlon el 15 de septiembre de 2010",
+ "fecha_suceso": "2010-09-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Arlon",
+  "provincia": null,
+  "pk": "198208",
+  "linea": "162",
+  "texto": "Estación de Arlon, vía III (salida) y vía IV (entrada), dirección Luxemburgo"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 15 de septiembre de 2010 se produjo una colisión lateral entre el tren de viajeros E5937 que salía de la estación de Arlon y el tren E5888 que entraba a la misma estación. La colisión fue consecuencia de una salida no autorizada del tren saliente, provocada por una representación mental errónea del conductor, quien confundió la información luminosa del IOT con la señal de salida autorizada. El tren que salía descendió por la vía adyacente a aproximadamente 36 km/h, produciéndose un enganche inevitable con el tren entrante. No se registraron fallecimientos ni heridos graves; 22 viajeros y un conductor resultaron contusionados.",
+ "causa_directa": "Salida no autorizada del tren de viajeros E5937 debida a una representación mental errónea del conductor: la lámpara de puerta encendida, la influencia del sol sobre las lámparas del IOT y la no visibilidad de la señal de parada simplificada ey.III desde la cabina confortaron una interpretación errónea de que la salida estaba autorizada.",
+ "causas_sistemicas": "La señal de parada simplificada ey.III había sido impactada antes del accidente, desviando su haz luminoso hacia la catenaria sin que ello fuera notificado a los servicios técnicos. La visibilidad del IOT estaba perturbada por el sol en posición baja. La señal principal EY.96 tenía visibilidad comprometida por cables aéreos hasta 50 metros antes. El tiempo previsto para el cambio de frente (6 minutos) era inferior al tiempo real necesario (~5 min 20 s según simulación SNCB), generando presión sobre los operadores. La configuración con señales de parada simplificadas a ras de suelo dificultaba la percepción visual del conductor.",
+ "recomendaciones": [
+  "Infrabel: sustituir las señales de parada simplificadas a ras de suelo de las vías III y IV por nuevas señales con orientación óptima restablecida",
+  "Infrabel: elevar la señal ey.III hasta el límite del perfil de carga y revisar el perfil de la vía para no comprometer la visibilidad",
+  "Infrabel: sustituir los IOT convencionales por IOT de LED más eficaces para mejorar la percepción",
+  "Infrabel: sustituir las señales de parada simplificadas ey.III y ey.IV por dos grandes señales de parada equipadas con sistema TBL1+",
+  "SNCB: aumentar en un minuto el tiempo para realizar el cambio de frente en la estación de Arlon",
+  "SNCB: recordar a los maquinistas que no deben arrancar hasta que se hayan finalizado las maniobras de cambio de frente",
+  "SNCB: realizar recordatorios periódicos a los maquinistas sobre el riesgo de rebasar señales en la estación de origen",
+  "SNCB: intensificar los acompañamientos y controles de los maquinistas por parte del personal de mando y de la línea jerárquica",
+  "SNCB: analizar cada rebasamiento de señal para determinar causas y tomar medidas correctoras adecuadas"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-09-15",
+ "titulo_erail": "Trains collision, 15-09-10, Arlon (Belgium)",
+ "ubicacion_erail": "Arlon",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.680169,
+ "lng": 5.8094284,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Arlon",
+ "estacion": "Arlon"
+}

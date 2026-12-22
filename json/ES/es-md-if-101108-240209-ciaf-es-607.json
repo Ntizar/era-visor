@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-101108-240209-ciaf-es-607",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-101108-240209-CIAF_ES-607.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0061/2008",
+ "titulo": "Arrollamiento de peatón en paso a nivel clase C entre Monforte de Lemos y Canabal, línea Vigo-Monforte de Lemos",
+ "fecha_suceso": "2008-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Monforte de Lemos",
+  "provincia": "Lugo",
+  "pk": "2,455",
+  "linea": "810 Vigo - Monforte de Lemos",
+  "texto": "Paso a nivel clase C en el P.K. 2,455, entre las estaciones de Monforte de Lemos y Canabal, en la población de Monforte de Lemos, carretera de Monforte a Neiras"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Diputación de Lugo"
+ ],
+ "resumen": "El 10 de noviembre de 2008, a las 9:30, el tren de viajeros de media distancia 12604 de Renfe Operadora arrolló a un hombre de 83 años que cruzaba la vía por el paso a nivel clase C del P.K. 2,455, entre Monforte de Lemos y Canabal, con las semibarreras bajadas. El maquinista utilizó el silbato repetidamente y accionó el freno de emergencia, pero no pudo evitar el impacto. La víctima falleció en el acto. Las instalaciones de seguridad del paso a nivel funcionaron correctamente y el tren circulaba por debajo de la velocidad máxima permitida.",
+ "causa_directa": "El accidente tuvo su origen en el cruce de la víctima por el paso a nivel cuando éste se encontraba con las barreras bajadas.",
+ "causas_sistemicas": "El paso a nivel carecía del resto de la señalización fija establecida en la Orden de 2 de agosto de 2001 en materia de supresión y protección de pasos a nivel; la propiedad del camino correspondía a la Diputación de Lugo.",
+ "recomendaciones": [
+  "Se recomienda a la Dirección General de Ferrocarriles que comunique a la Diputación de Lugo la responsabilidad de adecuar las señales fijas de carretera a lo establecido en la Orden de 2 de agosto de 2001, en materia de supresión y protección de pasos a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

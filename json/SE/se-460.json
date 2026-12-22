@@ -1,0 +1,43 @@
+{
+ "id": "se-460",
+ "pais": "SE",
+ "erail_id": "SE-460",
+ "md_es": "md-es/SE/2008/Report-extract_11042008-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2009:03",
+ "titulo": "Incidente entre camión con remolque y tren de viajeros en paso a nivel de Skäggstorp, Suecia",
+ "fecha_suceso": "2008-04-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Skäggstorp",
+  "provincia": null,
+  "pk": null,
+  "linea": "Stora Höga–Kode",
+  "texto": "Paso a nivel en Skäggstorp, entre Stora Höga y Kode, carretera 574"
+ },
+ "entidades": [
+  "Administración de Carreteras de Suecia",
+  "Administración de Ferrocarriles de Suecia",
+  "Agencia de Transportes de Suecia"
+ ],
+ "resumen": "El 11 de abril de 2008 un camión con remolque quedó inmovilizado en el paso a nivel de Skäggstorp debido a la baja altura libre del remolque, que se atascó entre las barreras. El tren de viajeros 3763, que circulaba a unos 110 km/h desde Uddevalla hacia Gotemburgo, recibió señal de movimiento permitido pese a la presencia del obstáculo. El conductor aplicó el freno de emergencia y el tren se detuvo a unos 50 m del camión. El dispositivo de seguridad de la señal funcionó según lo previsto, pero la señal permitió el paso del tren con el obstáculo presente.",
+ "causa_directa": "El remolque del camión, con su baja altura libre, se atascó en el paso a nivel y no pudo liberarse, quedando inmovilizado entre las barreras. Una causa contribuyente fue que el conductor del tren obtuvo «movimiento permitido» en la señal de la intersección a pesar de que había un obstáculo en el paso a nivel.",
+ "causas_sistemicas": "Falta de cooperación efectiva entre las autoridades competentes (municipio, Administración de Carreteras y Administración de Ferrocarriles) en relación con la infraestructura en torno a los pasos a nivel. La reconstrucción del terraplén en 1995 pudo haber afectado al perfil de la carretera. El aumento del tráfico de vehículos más pesados con altura libre inferior a la prevista en el diseño original, sin que nadie asuma la responsabilidad global de coordinar las cuestiones de infraestructura en los pasos a nivel.",
+ "recomendaciones": [
+  "A la Agencia de Transportes de Suecia: adoptar medidas para garantizar que los gestores de la infraestructura avancen hacia un mayor uso de los sistemas de detección de obstáculos en los pasos a nivel (RJ 2009:03 R1).",
+  "A la Agencia de Transportes de Suecia: junto con los gestores de la infraestructura y las autoridades de mantenimiento de las carreteras, adoptar medidas para desarrollar normas y métodos de trabajo comunes y mejorar la cooperación entre el municipio y otras partes interesadas, de modo que el entorno del tráfico en los pasos a nivel se evalúe de forma continua y en el momento real de las modificaciones (RJ 2009:03 R2).",
+  "A la Agencia de Transportes de Suecia: establecer disposiciones para que la información sobre los pasos a nivel con características problemáticas especiales esté fácilmente disponible para la planificación de diversos transportes por carretera (RJ 2009:03 R3)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-11",
+ "titulo_erail": "Other, 2008-04-11, Single track on the line between Göteborg and Uddevalla (Sweden)",
+ "ubicacion_erail": "Single track on the line between Göteborg and Uddevalla",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

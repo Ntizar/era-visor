@@ -1,0 +1,43 @@
+{
+ "id": "hu-6259",
+ "pais": "HU",
+ "erail_id": "HU-6259",
+ "md_es": "md-es/HU/2020/HU-6259_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0409-5",
+ "titulo": "Descarrilamiento de un tranvía en la estación terminal de Lehel tér, Budapest, por cambio de aguja bajo vehículo",
+ "fecha_suceso": "2020-04-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lehel tér",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 14 de tranvías",
+  "texto": "Estación terminal de tranvías de doble vía de Lehel tér, desvío K3004 (aguja 1), junto a la señal principal «A»"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "BKK Zrt."
+ ],
+ "resumen": "El 27 de abril de 2020, un tranvía de la línea 14 accedió a la estación terminal de Lehel tér cuando el aparato de señalización se encontraba reactivándose tras una avería. El operador de tabulador inició un cambio automático de aguja mientras había un vehículo en el desvío, provocando que el primer bogie del tranvía circulara recto y el segundo en dirección de desvío. El vehículo giró en cruz y chocó con la barandilla situada fuera del gálibo, considerándose el suceso un descarrilamiento. No hubo lesiones personales pero sí daños materiales y perturbación del tráfico de tranvías.",
+ "causa_directa": "El operador de tabulador inició un cambio de desvío automático en el aparato de señales mientras había un vehículo en el desvío, y el conductor no estableció contacto con el operador de tabulador para coordinar el procedimiento a seguir, cambiando el desvío sin autorización.",
+ "causas_sistemicas": "Diseño del sistema de detección de vehículos en la estación terminal que no permite la detección directa y continua de ocupación de los tramos de vía y desvíos controlados a distancia. Múltiples factores humanos indicativos de un bajo nivel de cultura de seguridad organizativa, lo que conlleva un mayor riesgo de seguridad en condiciones operativas y de tráfico desfavorables.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-04-27",
+ "titulo_erail": "Other event, 27-04-20, Budapest, Lehel tér vá. (Hungary)",
+ "ubicacion_erail": "Budapest, Lehel tér vá.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5176595,
+ "lng": 19.0602118,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lehel tér",
+ "estacion": "Lehel tér"
+}

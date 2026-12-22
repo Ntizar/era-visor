@@ -1,0 +1,47 @@
+{
+ "id": "cz-5353",
+ "pais": "CZ",
+ "erail_id": "CZ-5353",
+ "md_es": "md-es/CZ/2017/CZ 12.06.2017 20181011_Cesky_Brod.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2011/2017/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 8610 en la estación ferroviaria de Český Brod",
+ "fecha_suceso": "2017-06-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Český Brod",
+  "provincia": null,
+  "pk": "377,134",
+  "linea": "Česká Třebová – Praha Libeň",
+  "texto": "Señal de salida L5, vía de circulación"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s.",
+  "LEO Express, a. s."
+ ],
+ "resumen": "El 12 de junio de 2017, el tren regional Os 8610 salió de la estación Český Brod con señal de llamada hacia una vía de circulación que ya estaba ocupada por el tren Ex 1359. El jefe de estación estableció incorrectamente la ruta del tren desde la 5.ª vía de estación hasta la 1.ª vía de circulación, pese a las advertencias del sistema de enclavamiento sobre la posición incorrecta de los desvíos n.º 40 y n.º 42. El jefe de estación introdujo la secuencia de confirmación «asdf» que permitió encender la señal de llamada en el semáforo L5. No hubo fallecidos ni heridos ni daños materiales.",
+ "causa_directa": "Salida del tren Os 8610 hacia la señal de llamada tras la incorrecta colocación por parte del jefe de estación de la ruta de tren hacia la 1.ª vía de circulación, donde ya se encontraba el tren Ex 1359.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura al establecer la ruta de tren. El uso de una página de riesgo unificada y de la secuencia de confirmación «asdf» para la Señal de Llamada sin ningún aviso adicional sobre la gravedad de la situación. El maquinista no fue informado por orden con la información sobre qué vía debía salir. No se cancelaron los bloqueos de emergencia de los desvíos n.º 40 y n.º 42.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: diferenciar por color o resaltar en el monitor con relieve de la vía las circunstancias o elementos que no están bajo el control del sistema de señalización, de conformidad con la información de la página de riesgos, cuando al introducir la secuencia de confirmación no se cumpla la orden de maniobra.",
+  "A la Autoridad Ferroviaria: al elaborar la Orden de corte de tráfico para cortes de varios días, realizar modificaciones técnicas y administrativas que minimicen la obligación del personal de maniobra de realizar circulaciones en Señal de llamada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-06-12",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 12-06-17, Ceský Brod station (Czech Republic)",
+ "ubicacion_erail": "Ceský Brod station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0766405,
+ "lng": 14.8665252,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Český Brod",
+ "estacion": "Český Brod"
+}

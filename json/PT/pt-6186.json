@@ -1,0 +1,46 @@
+{
+ "id": "pt-6186",
+ "pais": "PT",
+ "erail_id": "PT-6186",
+ "md_es": "md-es/PT/2020/PT-6186 - F_RI2021_03_Inv_Colhida Coimbra_pub.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2021/03",
+ "titulo": "Atropello mortal de un pasajero apeado del tren IC 723, en la estación de Coimbra-B, el 23-01-2020",
+ "fecha_suceso": "2020-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Coimbra-B",
+  "provincia": null,
+  "pk": null,
+  "linea": "Linha do Norte",
+  "texto": "Estación de Coimbra-B"
+ },
+ "entidades": [
+  "GPIAAF",
+  "CP",
+  "IMT"
+ ],
+ "resumen": "Un pasajero fue atropelado mortalmente tras apearse del tren Intercity 723 en la estación de Coimbra-B (Linha do Norte) el 23 de enero de 2020. El suceso está relacionado con el desembarque de pasajeros con el tren en marcha o fuera de la plataforma, una problemática recurrente identificada por el GPIAAF en múltiples incidentes previos en diversas estaciones de la red ferroviaria portuguesa. La investigación se centró en las condiciones de seguridad en el embarque y desembarque, particularmente en coches con sistema de bloqueo de puertas por ciclo de cierre de velocidad.",
+ "causa_directa": null,
+ "causas_sistemicas": "El sistema de bloqueo de puertas por ciclo de cierre de velocidad permite la apertura manual de puertas a velocidades inferiores a 10 km/h, incluyendo puertas que dan acceso a zonas no autorizadas, lo que posibilita el embarque y desembarque con los trenes en movimiento. Los procedimientos de aviso a los pasajeros no son eficaces para controlar este riesgo.",
+ "recomendaciones": [
+  "Recomendación N.º 2020/09 (dirigida a CP): debe procurar, en el plazo de 6 meses, presentar al IMT una propuesta de modificación y programa de ejecución con plazo inferior a 1 año que tienda a eliminar este tipo de incidencias en los coches con el referido sistema de puertas de acceso al exterior."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-23",
+ "titulo_erail": "Accident to persons caused by RS in motion, 23-01-20, Coimbra-B (Portugal)",
+ "ubicacion_erail": "Coimbra-B",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.2247283,
+ "lng": -8.4404774,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Coimbra-B",
+ "estacion": "Coimbra-B"
+}

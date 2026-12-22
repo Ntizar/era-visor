@@ -1,0 +1,47 @@
+{
+ "id": "cz-825",
+ "pais": "CZ",
+ "erail_id": "CZ-825",
+ "md_es": "md-es/CZ/2009/Investigation_report_16052009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1573/2009/DI",
+ "titulo": "Descarrilamiento de vagones por movimiento incontrolado y colisión con locomotora en la estación de Česká Třebová",
+ "fecha_suceso": "2009-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Česká Třebová",
+  "provincia": null,
+  "pk": null,
+  "linea": "501B Svitavy – Česká Třebová",
+  "texto": "Vía n.º 233 del grupo de vías direccionales de la estación de Česká Třebová; colisión en vía muerta n.º T 408"
+ },
+ "entidades": [
+  "ČD Cargo, a. s.",
+  "ODOS, a. s.",
+  "Správa železniční dopravní cesty, s. o.",
+  "Železničná spoločnosť Cargo Slovakia, a. s."
+ ],
+ "resumen": "El 16 de mayo de 2009, un grupo de 5 vagones Shimms se descontroló en la vía n.º 233 de la estación de Česká Třebová durante maniobras. Los vagones recorrieron toda la estación y colisionaron con una locomotora estacionada en la vía muerta n.º T 408, descarrilando tanto los vagones como la locomotora. La causa fue el fallo del freno manual del primer vagón, cuya transmisión por cable había sido reparada incorrectamente. Los topes de seguridad instalados en el extremo inferior del patio no lograron detener los vagones debido a su masa y la distancia recorrida. El coste total fue de 3 684 000 CZK, sin fallecidos ni heridos.",
+ "causa_directa": "Avería del freno manual del vagón de carga Shimms n.º 31 56 477 0256-4: tras la reparación de la transmisión por cable del freno manual, el ojo del cable se extrajo de la abrazadera de tornillo insuficientemente apretada, desconectándose la transmisión y dejando el freno manual inoperativo.",
+ "causas_sistemicas": "Incumplimiento de la documentación técnica del vagón durante la reparación de la transmisión por cable del freno manual realizada por Železničná spoločnosť Cargo Slovakia, a. s., ÚaO ŽKV Košice. Además, la normativa local del transportista ČD Cargo contenía disposiciones ambiguas y contradictorias, y el dispositivo de tope utilizado no garantizaba protección segura contra el desplazamiento de vehículos en pendiente.",
+ "recomendaciones": [
+  "A ČD Cargo, a. s.: adoptar medidas eficaces para que la protección contra el descarrilamiento de los vehículos del grupo de vías de la estación de Česká Třebová esté garantizada también en el caso de que el peso del grupo de vagones y su distancia de los topes de seguridad no garanticen la eficacia de dichos topes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-05-16",
+ "titulo_erail": "Trains collision, 16/05/2009, Ceska Trebova station, marshalling yard, track No. 233 (Czech Republic)",
+ "ubicacion_erail": "Ceska Trebova station, marshalling yard, track No. 233",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8969937,
+ "lng": 16.446617,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Česká Třebová",
+ "estacion": "Česká Třebová"
+}

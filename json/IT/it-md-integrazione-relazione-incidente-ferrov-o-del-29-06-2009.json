@@ -1,0 +1,37 @@
+{
+ "id": "it-md-integrazione-relazione-incidente-ferrov-o-del-29-06-2009",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2009/Integrazione_relazione_incidente_ferrov_o_del_29_06_2009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento con corte de vagón cisterna por impacto contra poste n.º 24 en zona de desvío 13B (Italia)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Zona de desvío 13B, contrariel derecho adyacente al desvío, cerca del poste n.º 24"
+ },
+ "entidades": [
+  "FS"
+ ],
+ "resumen": "Suceso ferroviario en el que un vagón cisterna sufrió un corte (rasgadura) durante su trayecto tras un descarrilamiento. El informe analiza mecánicamente la cinemática del tren y evalúa múltiples hipótesis sobre qué elemento de la infraestructura provocó el corte de la cisterna. Se estudian los impactos posibles contra el contrariel derecho del desvío 13B, la curva en forma de pata de liebre y el poste n.º 24. La reconstrucción 3D concluye que el agente perforante más probable fue el poste n.º 24, excluyéndose la implicación del contrariel derecho del desvío 13B en el rasgado de la cisterna.",
+ "causa_directa": "El corte de la cisterna fue causado probablemente por el impacto contra el poste n.º 24, que al girar en su posición estática final actuó sobre la cisterna a lo largo de la trayectoria de la rasgadura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe elaborado por la Dirección General de Investigaciones Ferroviarias del Ministerio de Infraestructuras y Transportes de Italia. Contiene extenso análisis cinemático y geométrico con 11 hipótesis de reconstrucción 3D.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

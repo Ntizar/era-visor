@@ -1,0 +1,45 @@
+{
+ "id": "be-md-be-18-02-2016-verslag-landen",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/BE 18.02.2016 verslag_Landen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Fuga de un tren de NMBS entre Landen y Tienen el 18 de febrero de 2016",
+ "fecha_suceso": "2016-02-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Landen",
+  "provincia": null,
+  "pk": null,
+  "linea": "36",
+  "texto": "A unos 800 metros de la estación de Landen, en pendiente hacia Tienen; el tren se desplazó unos 12 km hasta la estación de Tienen"
+ },
+ "entidades": [
+  "NMBS",
+  "Infrabel"
+ ],
+ "resumen": "El 18 de febrero de 2016, el tren de viajeros E15440 (dos conjuntos motores AM80) se detuvo a 400 m de la estación de Landen por una pérdida de presión en la tubería del freno automático (LAR) causada por la apertura accidental de una válvula de purga. El maquinista bajó a las vías para inspeccionar el tren y cerró la válvula abierta, pero al bajar del segundo conjunto motor para volver a su cabina, los frenos se soltaron al alcanzar la presión nominal y el tren comenzó a moverse por gravedad sin conductor. El tren se fugó unos 12 km hasta la estación de Tienen, donde un maquinista del tren E1518 logró subir a bordo y activar el freno de emergencia. No hubo víctimas ni daños materiales.",
+ "causa_directa": "La liberación de los frenos una vez que se alcanzó la presión nominal en la tubería del freno automático (LAR) tras que el maquinista volviera a cerrar la válvula de aire comprimido, combinada con la falta de freno de estacionamiento, el controlador en posición neutra y la pendiente de la vía.",
+ "causas_sistemicas": "Incumplimiento del procedimiento HLT por parte del maquinista al no aplicar el freno de estacionamiento durante la inspección. Modificación no analizada en el material rodante: sustitución del tapón de purga original por una palanca/llave instalada en el taller sin evaluación de riesgos sobre el sistema de frenado. Los conjuntos motores AM80 no están equipados con sistema de protección contra la salida involuntaria.",
+ "recomendaciones": [
+  "La NMBS debería evaluar sus procedimientos para garantizar que las modificaciones aparentemente insignificantes que pueden influir en los sistemas de seguridad (sistema de frenado, etc.) se sometan a un análisis de los riesgos generados antes de llevarse a cabo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-02-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7479028,
+ "lng": 5.0797221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Landen",
+ "estacion": "Landen"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "at-md-ub-2012-03-20-ek-zp-z-199-mit-pkw-in-tribuswinkel",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/UB_2012_03_20_EK_ZP_Z_199_mit_PKW_in_Tribuswinkel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.295-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión entre tren 199 y turismo en cruce ferroviario en Tribuswinkel (WLB) el 20 de marzo de 2012",
+ "fecha_suceso": "2012-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tribuswinkel-Josefsthal",
+  "provincia": "Baja Austria",
+  "pk": "23,350",
+  "linea": "Viena Oper – Baden Josefsplatz",
+  "texto": "Paso a nivel pk 23,350 con la carretera estatal 4012 «Josefsthalerstraße», entre Traiskirchen Lokalbahn y Tribuswinkel-Josefsthal, vía 2, sentido hacia Baden Josefsplatz"
+ },
+ "entidades": [
+  "Sociedad Anónima de los Ferrocarriles Locales de Viena"
+ ],
+ "resumen": "El 20 de marzo de 2012 a las 20:51, el tren regional Z 199 de la WLB colisionó con un turismo en el paso a nivel del pk 23,350 antes de la parada Tribuswinkel-Josefsthal. El turismo ignoró la señalización luminosa que ordenaba la detención (luz roja) y cruzó el paso a nivel, siendo alcanzado lateralmente por el tren, arrastrado unos 15 m y colisionando con un mástil de la catenaria. El conductor del turismo resultó gravemente herido y el Tfzf levemente herido; los viajeros del tren quedaron ilesos.",
+ "causa_directa": "El conductor del turismo no cumplió las disposiciones del reglamento de cruces ferroviarios (EKVO) al transitar el paso a nivel pese a la señalización luminosa que ordenaba la detención.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.0078657,
+ "lng": 16.2696845,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tribuswinkel-Josefsthal",
+ "estacion": "Tribuswinkel-Josefsthal"
+}

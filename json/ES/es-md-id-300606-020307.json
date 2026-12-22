@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-300606-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-300606-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0028/2006",
+ "titulo": "Arrollamiento de dos personas al cruzar indebidamente las vías en la estación de Venta de Baños (Palencia)",
+ "fecha_suceso": "2006-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Venta de Baños",
+  "provincia": "Palencia",
+  "pk": "285,330",
+  "linea": "Madrid-Hendaya",
+  "texto": "Paso entre andenes de la estación de Venta de Baños, vía II, sentido kilometración"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 30 de junio de 2006 a las 02:43, el tren de viajeros Larga Distancia nº 312 (tipo 140) de Renfe atravesó sin parada la estación de Venta de Baños por vía II. Dos viajeros del tren 12204, que se habían apeado en vía 3, cruzaban indebidamente las vías por el paso entarimado entre andenes, ignorando los avisos del vigilante de seguridad. El maquinista advirtió con el silbato y aplicó el freno de urgencia, pero no pudo evitar el arrollamiento de ambas personas, que fallecieron.",
+ "causa_directa": "Uso indebido por parte de las víctimas del paso entarimado entre andenes, cruzando las vías omitiendo los avisos del vigilante de seguridad e ignorando la posibilidad de atravesar por el paso inferior existente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar las vías del ferrocarril.",
+  "Iniciar actuaciones destinadas a reducir el peligro potencial de los pasos entarimados, fomentando su supresión y disponiendo pasos inferiores y superiores alternativos; en caso de no suprimirse, señalizarlos convenientemente mediante señales fijas o señalización ligada al enclavamiento de la estación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

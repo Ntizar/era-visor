@@ -1,0 +1,50 @@
+{
+ "id": "fr-md-fr-6149-rapport-la-milesse-vf-all-g",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2019/FR-6149 - Rapport_La-Milesse_VF-allégé.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2020-01",
+ "titulo": "Velocidad excesiva de un TGV en La Milesse (72) por error de parametrización ETCS, 22 de diciembre de 2019",
+ "fecha_suceso": "2019-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "La Milesse",
+  "provincia": "Sarthe (72)",
+  "pk": null,
+  "linea": "LGV Bretagne-Pays de la Loire",
+  "texto": "Paso a nivel 7201-7202 en La Milesse, variante de Le Mans"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Voyageurs",
+  "HITACHI Rail STS",
+  "CERTIFER",
+  "EPSF",
+  "ERE",
+  "CLERE"
+ ],
+ "resumen": "El 22 de diciembre de 2019, el TGV 8055 circuló a velocidad excesiva en el paso a nivel 7201-7202 de La Milesse (LGV Bretagne-Pays de la Loire). El sistema ETCS nivel 2 mostró en el DMI una velocidad máxima autorizada de 170 km/h en lugar de los 100 km/h reales del desvío. El error se debió a una triple falla en la producción del RBC 1: error de parametrización, verificación defectuosa y ausencia de validación de los perfiles de velocidad.",
+ "causa_directa": "Visualización en el DMI de una velocidad máxima autorizada de 170 km/h en lugar de 100 km/h, originada por tres errores en la producción del RBC 1: error de parametrización, error de verificación duplicado y falta de validación de los perfiles de velocidad durante las pruebas de plataforma.",
+ "causas_sistemicas": "Falta de explotación formalizada de precursores (errores similares detectados en estaciones de maniobras 71 y 80 no se corrigieron en la 72). Deficiencias en la metodología de verificación y validación según normas CENELEC. Particularidades de la LGV BPL (desvíos con tangente 1/21ª para trenes de mercancías, coexistencia de ETCS nivel 1 y 2) no fueron objeto de análisis de riesgos específico ni de ensayos dinámicos a velocidad comercial. Calidad insuficiente de los informes de ensayos dinámicos.",
+ "recomendaciones": [
+  "R1 – HITACHI Rail STS: Revisar los procesos de producción «señalización ETCS» para asegurar que un error de verificación no se propague en el resto del proceso de producción.",
+  "R2 – HITACHI Rail STS: Estudiar la implementación de algoritmos de métodos formales en el marco de la prueba de seguridad funcional de los sistemas de señalización.",
+  "R3 – HITACHI Rail STS: Formalizar un proceso de explotación de los precursores durante las operaciones de verificación y validación para buscar y tratar sus causas profundas.",
+  "R4 – CERTIFER: Revisar la metodología de la evaluación relativa a la «validación del sistema» según las normas CENELEC 50126 y siguientes para garantizar la validez de la evaluación.",
+  "ERE: Verificar en cabina de conducción bajo ETCS nivel 2 la velocidad objetivo de los pasos a nivel 7106-7107, 7201-7202 y 8027-8028 en continuidad de la LGV; bajo ETCS nivel 1 la velocidad objetivo de un tren dirigido hacia la LGV desde el bypass de Le Mans.",
+  "Jefes de obra de pruebas ferroviarias: Prestar especial atención a la elaboración de los informes de pruebas en línea."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-12-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

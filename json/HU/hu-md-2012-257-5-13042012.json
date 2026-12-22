@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2012-257-5-13042012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_257_5_13042012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-257-5",
+ "titulo": "Colisión tren-automóvil en paso a nivel no protegido de la estación de paso de Kőszegfalva, Hungría",
+ "fecha_suceso": "2012-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kőszegfalva",
+  "provincia": "Vas",
+  "pk": "26+47",
+  "linea": "n.º 18",
+  "texto": "Paso a nivel no protegido señalizado con STOP y Cruz de San Andrés, línea n.º 18, pk 26+47, entre Szombathely y Kőszeg"
+ },
+ "entidades": [
+  "GySEV Zrt.",
+  "MÁV Zrt."
+ ],
+ "resumen": "El 13 de abril de 2012, el tren regional de pasajeros n.º 39924 que circulaba desde Szombathely hacia Kőszeg colisionó con un automóvil en el paso a nivel no protegido de la estación de paso de Kőszegfalva (pk 26+47, línea n.º 18). El conductor del automóvil ignoró las señales de STOP y Cruz de San Andrés y se adentró en las vías sin detenerse. Tres ocupantes del vehículo fallecieron, tres resultaron gravemente heridos y una persona sufrió heridas leves. El tren no superaba la velocidad permitida y el triángulo de visibilidad estaba libre; el maquinista activó la bocina antes de la colisión pero ya no pudo evitarla.",
+ "causa_directa": "Factor humano del conductor del vehículo: ignoró las señales de parada obligatoria (STOP) y de inicio del paso a nivel ferroviario (Cruz de San Andrés), cruzando las vías sin detenerse pese a que el tren era claramente visible y el triángulo de visibilidad estaba libre.",
+ "causas_sistemicas": "El paso a nivel no estaba protegido con barreras luminosas y su configuración no cumplía las normativas vigentes. La instalación de las señales de paso a nivel no cumplía con las normativas. La ubicación del andén de la parada obligaba a los pasajeros a cruzar la vía férrea mediante un paso a nivel con bajo nivel de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tras el accidente, la autoridad competente dictó resolución firme ordenando la transformación del paso a nivel en paso para peatones y bicicletas, cerrándolo al tráfico de vehículos. A fecha de cierre del informe (diciembre de 2013), el paso a nivel seguía siendo transitable para el tráfico de carretera.",
+ "fecha": "2012-04-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3618359,
+ "lng": 16.5674327,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kőszegfalva",
+ "estacion": "Kőszegfalva"
+}

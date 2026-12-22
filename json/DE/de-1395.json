@@ -1,0 +1,41 @@
+{
+ "id": "de-1395",
+ "pais": "DE",
+ "erail_id": "DE-1395",
+ "md_es": "md-es/DE/2012/Untersuchungsbericht_Abschluss_13042012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2012-04/00061",
+ "titulo": "Colisión entre Regionalbahn 15640 y vehículo de dos vías tras error de vía entre Üst Mühlheim Ost y Hanau Hbf",
+ "fecha_suceso": "2012-04-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Üst Mühlheim Ost",
+  "provincia": null,
+  "pk": "18,420",
+  "linea": "Göttingen – Frankfurt/M (VZG 3600)",
+  "texto": "Vía de larga distancia entre Üst Mühlheim Ost y Hanau Hbf, pk 18,420, dirección a Hanau"
+ },
+ "entidades": [
+  "Deutsche Bahn AG",
+  "DB Netz AG",
+  "Strukton Rail GmbH"
+ ],
+ "resumen": "El Regionalbahn 15640 (Frankfurt/M Hbf – Wächtersbach) colisionó con un vehículo de dos vías que había sido enlazado erróneamente en la vía de línea no cerrada entre Üst Mühlheim Ost y Hanau Hbf. El tren empujó el vehículo unos 405 m hasta el pk 18,825. El coche piloto del RB 15640 y el vehículo de dos vías descarrilaron. El maquinista del RB 15640, el conductor del vehículo de dos vías y el Zf/RbBau sufrieron heridas mortales, y 14 viajeros resultaron heridos leves.",
+ "causa_directa": "Un error de vía del Zf/RbBau del vehículo de dos vías provocó que este fuera enlazado en la vía de línea no cerrada Üst Mühlheim Ost – Hanau Hbf en lugar de la vía cerrada Hanau Hbf – Üst Mühlheim Ost. El RB 15640, que circulaba por dicha vía de línea, colisionó sin frenar con el vehículo de dos vías en el pk 18,420.",
+ "causas_sistemicas": "Falta de conocimiento de vía del Zf/RbBau conforme a la Directriz VDV 755; ausencia de directrices uniformes para los planos de situación en las Directrices Locales; imagen ampliada del ESTW sin indicaciones kilométricas que permitiera identificar técnicamente el punto de circulación por vía única; inexistencia de instrucciones locales específicas para el punto de entrada/salida de vía de vehículos bidireccionales; la representación esquemática del Anexo 1 de la Betra F 514146 12 mostraba exclusivamente la línea 3600, insuficiente como ayuda de orientación; Strukton Rail GmbH no emitió la confirmación por escrito exigida por las ZVB-DB; transferencia impropia de funciones del acompañante de maniobras al conductor de tren (AZF).",
+ "recomendaciones": [
+  "Especificación de las normas para el enganche y desenganche de vehículos bidireccionales en vía libre, en particular la instrucción local de las personas responsables. (Destinatarios: EIU y EVU)"
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-04-13",
+ "titulo_erail": "Trains collision, 4/13/2012, Mühlheim (Main) - Hanau (Germany)",
+ "ubicacion_erail": "Mühlheim (Main) - Hanau",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "de-4877",
+ "pais": "DE",
+ "erail_id": "DE-4877",
+ "md_es": "md-es/DE/2015/DE-4877 - FR_Ravensburg_-_Friedrichshafen_Stadt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-08/004-3323",
+ "titulo": "Colisión entre tren DPN 87581 y semirremolque en paso a nivel de Kehlen, línea BOB cerca de Ravensburg",
+ "fecha_suceso": "2015-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ravensburg–Friedrichshafen Stadt",
+  "provincia": null,
+  "pk": "190,97",
+  "linea": "4500",
+  "texto": "Paso a nivel (BÜ) en el km 190,97 de la línea principal de vía doble no electrificada, sentido Ulm Hbf a Friedrichshafen Stadt, cerca de la parada Hp Kehlen"
+ },
+ "entidades": [
+  "Bodensee-Oberschwaben-Bahn (BOB)",
+  "DB Netz AG"
+ ],
+ "resumen": "El 04.08.2015 a las 15:37 h, el tren DPN 87581 de BOB colisionó con un camión articulado (semirremolque) que quedó embutido en el paso a nivel de Kehlen, km 190,97 de la línea 4500. El semirremolque apoyó su canto inferior de bastidor en la loma del firme antes del paso a nivel, impidiendo que el vehículo despejara el área ferroviaria. El maquinista inició una frenada de emergencia 130 m antes del paso a nivel, pero la colisión se produjo a unos 6 km/h. Un viajero resultó levemente herido y los daños materiales fueron menores.",
+ "causa_directa": "El semirremolque del camión articulado quedó embutido con su canto de bastidor en la loma del firme situada fuera del área del paso a nivel, lo que impidió que el vehículo despejara la zona ferroviaria. La configuración constructiva de la loma permitía esta situación para determinados vehículos autorizados según la StVZO.",
+ "causas_sistemicas": "Tanto las normas de construcción ferroviarias como las de tráfico rodado carecían de especificaciones sobre la configuración de radios de curvatura de las lomas en pasos a nivel. La StVZO no establecía dimensiones mínimas de distancia al suelo entre ejes para vehículos largos, lo que podía dar lugar a situaciones de peligro en pasos a nivel con crestas pronunciadas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad. Como medidas inmediatas se fresó la cresta del paso a nivel y se prohibió el paso a vehículos con remolque. DB Netz AG introdujo disposiciones sobre radios mínimos para crestas de calzada en pasos a nivel.",
+ "fecha": "2015-08-04",
+ "titulo_erail": "Level crossing accident, 4/8/2015, Ravensburg – Friedrichshafen Stadt",
+ "ubicacion_erail": "Ravensburg - Friedrichshafen Stadt",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

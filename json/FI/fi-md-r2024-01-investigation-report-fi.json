@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-r2024-01-investigation-report-fi",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2024/r2024-01 investigation report fi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2024-01",
+ "titulo": "Accidente en paso a nivel que causó la muerte del jefe de maniobras en el lugar de carga de madera en bruto de Kurkimäki",
+ "fecha_suceso": "2024-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kurkimäki",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Lugar de carga de madera en bruto de Kurkimäki, paso a nivel"
+ },
+ "entidades": [
+  "VR-Yhtymä Oyj",
+  "Väylävirasto",
+  "Fintraffic Raide Oy",
+  "Fenniarail Oy",
+  "Metsä Group",
+  "Savon ammattiopisto (Sakky)"
+ ],
+ "resumen": "El 6 de febrero de 2024 se produjo un accidente en el paso a nivel del lugar de carga de madera en bruto de Kurkimäki (Finlandia), en el que colisionó una unidad de maniobras con un camión de madera, falleciendo el jefe de maniobras. El suceso tuvo lugar en un entorno donde operan simultáneamente varios agentes sin procedimientos de cooperación ni métodos de comunicación acordados. La investigación analizó las maniobras de vagones, la práctica de carga con camión y la actuación del conductor al llegar al paso a nivel. Se identificaron deficiencias en el diseño de las zonas de carga, la falta de requisitos de seguridad para los pasos a nivel y la ausencia de un agente responsable de la coordinación integral.",
+ "causa_directa": "Colisión entre la unidad de maniobras y un camión de madera en el paso a nivel del lugar de carga de Kurkimäki, en un contexto de falta de comunicación entre los distintos agentes que operan simultáneamente en la zona.",
+ "causas_sistemicas": "Ausencia de un mecanismo de comunicación acordado entre los agentes que operan en las zonas de carga de madera en bruto; inexistencia de un agente responsable de la coordinación y la seguridad integral; los pasos a nivel de las zonas de carga carecen de requisitos de seguridad específicos y no se les aplican los criterios de la red viaria general; el diseño de las zonas prioriza la maximización de madera sobre la seguridad; obstáculos visuales y estrechez no identificados plenamente como factores de riesgo; disposición inadecuada de montones de nieve acumulada por el desbroce.",
+ "recomendaciones": [
+  "[2024-S38] Väylävirasto, como propietario de las zonas, asume la responsabilidad del desarrollo de la seguridad integral de las zonas de carga de madera en bruto, en particular de la armonización de las prácticas laborales de los agentes y de la definición de las prácticas de comunicación.",
+  "[2024-S39] Väylävirasto actualiza la directriz de diseño de las zonas de carga de madera en bruto de modo que se procure diseñar las zonas sin pasos a nivel. Si es necesario situar pasos a nivel en la zona, se definen para ellos requisitos de seguridad independientes de la clasificación de la zona."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-02-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

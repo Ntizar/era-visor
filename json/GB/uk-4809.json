@@ -1,0 +1,49 @@
+{
+ "id": "uk-4809",
+ "pais": "GB",
+ "erail_id": "UK-4809",
+ "md_es": "md-es/UK/2015/UK 12.05.2015 Market.md",
+ "modelo": "qwen4-max",
+ "expediente": "06/2016",
+ "titulo": "Colisión de tranvía con peatón cerca de la parada de Market Street, Manchester",
+ "fecha_suceso": "2015-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Market Street",
+  "provincia": "Gran Manchester",
+  "pk": null,
+  "linea": "Metrolink (Bury–Etihad Campus vía Market Street y Piccadilly Gardens)",
+  "texto": "Unos 25 metros al sureste de la parada de tranvía de Market Street, en el centro de Manchester; zona peatonal de vía de tranvía intraviaria integrada, sentido Piccadilly"
+ },
+ "entidades": [
+  "Metrolink RATP Dev Ltd",
+  "Transport for Greater Manchester",
+  "UK Tram"
+ ],
+ "resumen": "Aproximadamente a las 11:13 horas del martes 12 de mayo de 2015, un tranvía que circulaba de Bury a Etihad Campus chocó con un peatón adulto poco después de salir de la parada de tranvía de Market Street, en el centro de Manchester. El peatón acababa de bajar de ese mismo tranvía y caminaba por la vía hacia Piccadilly, sin apartarse del paso del tranvía. La colisión se produjo a unos 25 metros al sureste de la parada, circulando el tranvía a 9,3 mph (15 km/h) por una zona peatonal clasificada como vía intraviaria integrada. El peatón sufrió heridas graves y nadie más resultó herido; los servicios de tranvía se suspendieron unos 45 minutos.",
+ "causa_directa": "El peatón no se apartó del paso del tranvía y el conductor no aplicó los frenos del tranvía a tiempo para evitar atropellarlo.",
+ "causas_sistemicas": "Deficiencias en la evaluación del riesgo de la operación de tranvías en la zona peatonal compartida con peatones en las inmediaciones de Piccadilly Gardens (la evaluación RA_OPS_0078 sobre la explotación de tranvías por la parada de Market Street estaba incompleta), y ausencia de una previsión explícita de este tipo de evaluación de riesgo en la guía de diseño y operación de tranvías urbanos. También se señala la atención insuficiente al personal implicado en un accidente y la falta de revisiones/evaluaciones periódicas de los conductores por un responsable directo.",
+ "recomendaciones": [
+  "A Metrolink RATP Dev Ltd: mejorar la atención al personal implicado en un accidente.",
+  "A Metrolink RATP Dev Ltd junto con Transport for Greater Manchester: revisar la evaluación del riesgo derivado de la operación de tranvías en toda la zona peatonal en las inmediaciones de Piccadilly Gardens.",
+  "A UK Tram: prever explícitamente la evaluación del riesgo en zonas donde tranvías y peatones/ciclistas comparten el mismo espacio en su guía para el diseño y la operación de tranvías urbanos.",
+  "Punto de aprendizaje: importancia de las revisiones y/o evaluaciones periódicas de los conductores de tranvía realizadas por un responsable directo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe publicado en abril de 2016 por la RAIB (Rail Accident Investigation Branch).",
+ "fecha": "2015-05-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12-05-15, Market Street (United Kingdom)",
+ "ubicacion_erail": "Market Street",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.4819132,
+ "lng": -2.2389248,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Market Street",
+ "estacion": "Market Street"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-642",
+ "pais": "CZ",
+ "erail_id": "CZ-642",
+ "md_es": "md-es/CZ/2009/Final report_Paskov_16022009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-538/2009/DI",
+ "titulo": "Colisión de los trenes regionales Os 3101 y Os 3116 entre las estaciones de Vratimov y Paskov (República Checa)",
+ "fecha_suceso": "2009-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Paskov",
+  "provincia": null,
+  "pk": "13,459",
+  "linea": "Ostrava hl. n. – Valašské Meziříčí",
+  "texto": "línea libre entre las estaciones de Vratimov y Paskov, pk 13,459; señal de salida S1 de la estación de Paskov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a.s."
+ ],
+ "resumen": "El 16 de febrero de 2009 a las 9:02 (hora local), el tren regional de viajeros Os 3101 pasó la señal «Alto» de la señal de salida S1 de la estación de Paskov y colisionó con el tren regional de viajeros Os 3116 que circulaba en sentido contrario por el bloque ocupado. El maquinista del Os 3101 no respetó la señal en rojo y continuó acelerando en lugar de detenerse antes de la señal. El accidente dejó 57 heridos y un coste total de CZK 14 073 507,61.",
+ "causa_directa": "Inobservancia de la señal «Alto» de la señal de salida S1 de la estación de Paskov por parte del maquinista del tren Os 3101, con la consiguiente circulación no autorizada del tren en el bloque ocupado por el tren Os 3116 en sentido contrario.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidan la circulación no autorizada del tren más allá de una señal principal en indicación restrictiva. No adopción de medidas adecuadas para prevenir sucesos similares recurrentes: entre enero de 2005 y la fecha del accidente se registraron 18 sucesos ferroviarios similares causados por error o fallo del maquinista al no observar señales «Alto».",
+ "recomendaciones": [
+  "Dirigida a SŽDC, s.o.: acelerar los trabajos de implantación del ETCS tanto en las líneas principales como en las líneas regionales.",
+  "Dirigida a ČD, a.s.: acelerar la instalación de la parte móvil del ETCS en los vehículos ferroviarios para permitir el uso pleno de toda la funcionalidad del ETCS cuando la infraestructura esté preparada.",
+  "Dirigida a ČD, a.s.: mejorar los procedimientos tecnológicos uniformes de formación y salida del tren en las estaciones donde se permite la formación de trenes con pasajeros detenidos en la zona de embarque/desembarque mediante señal principal, a fin de evitar que el tren pase la señal en peligro.",
+  "Dirigida a la Oficina Ferroviaria (Drážní úřad): adoptar una medida propia que garantice la realización de la recomendación anterior."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-02-16",
+ "titulo_erail": "Trains collision, 16/02/2009, Open main line between Paskov and Vratimov stations. Single track line. (Czech Republic)",
+ "ubicacion_erail": "Open main line between Paskov and Vratimov stations. Single track line.",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7357463,
+ "lng": 18.3031629,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Paskov",
+ "estacion": "Paskov"
+}

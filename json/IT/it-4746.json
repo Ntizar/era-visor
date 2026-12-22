@@ -1,0 +1,52 @@
+{
+ "id": "it-4746",
+ "pais": "IT",
+ "erail_id": "IT-4746",
+ "md_es": "md-es/IT/2014/IT 01.07.2014 RELAZIONE-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Investigación sobre atropellos de personas en el ámbito ferroviario italiano (estaciones y sus dependencias), 2014-2015",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Ámbito ferroviario italiano; se mencionan específicamente la estación de Torre del Lago, el tramo Pisa–Torre del Lago Puccini, pasos a nivel en Montecatini Terme y la estación de Manarola"
+ },
+ "entidades": [
+  "RFI S.p.A.",
+  "POLFER",
+  "ANSF"
+ ],
+ "resumen": "Informe de investigación sobre 306 eventos incidentales con resultados graves o mortales por atropello de personas ocurridos entre el 01.01.2014 y el 31.03.2015 en Italia, principalmente en el ámbito de estaciones o sus dependencias. La Comisión analizó los acontecimientos clasificándolos en accidente o suicidio, para después estudiar en detalle los clasificados como accidente. Se identificaron como causas directas las infracciones de las normas de comportamiento por parte de los usuarios ferroviarios, y como factores sistémicos el acceso no autorizado a la propiedad ferroviaria, el cruce indebido de vías, la presencia de asentamientos junto a la línea, el uso de teléfonos móviles y dispositivos electrónicos, la sobrepoblación en andenes y la pérdida de percepción del riesgo.",
+ "causa_directa": "Infracción de una o más normas de comportamiento por parte de los usuarios de las ferrovías, claramente definidas en el DPR n.º 753 de 11.07.1980 y en el Nuevo Código de la Carretera (artículo 147 del D.Lgs. n.º 285 de 30.04.1992).",
+ "causas_sistemicas": "Acceso no autorizado a la propiedad ferroviaria; cruce indebido de vías; presencia de asentamientos humanos junto a la línea férrea (viviendas, campos nómadas, centros deportivos, centros de acogida para solicitantes de asilo); personas sin domicilio fijo bajo efectos de alcohol o estupefacientes; distracción por uso de teléfono móvil y dispositivos electrónicos; insuficiente marco normativo sancionador; falta de medidas preventivas infraestructurales en zonas de alto riesgo; sobrepoblación en andenes de estaciones.",
+ "recomendaciones": [
+  "Rec. 1: Revisión del marco normativo (DPR 753/1980) para extender la facultad de imponer sanciones a más operadores y elevar los importes de las sanciones administrativas proporcionándolas a la gravedad de la infracción.",
+  "Rec. 2: A la ANSF y Dirección General MIT: involucrar a todos los tipos de usuario en actividades de educación para la seguridad, aplicar principios de ciencias del comportamiento y dar relevancia a la pérdida de percepción del riesgo por uso de móviles y auriculares.",
+  "Rec. 3: A la ANSF y Dirección General MIT: que los Gestores realicen mapeo de zonas con alta probabilidad de atropello, instalen videovigilancia, mejoren vallas y barreras antiinvasión, eliminen edificios abandonados en áreas ferroviarias, experimenten franjas luminosas en línea amarilla de andén y barreras físicas para impedir cruce de vías.",
+  "Rec. 4: A la ANSF y Dirección General MIT: involucrar a sujetos institucionales y no institucionales en el control de asentamientos próximos a la red ferroviaria potencialmente de riesgo.",
+  "Rec. 5: A la ANSF: que RFI actúe con intervenciones específicas, también infraestructurales, para impedir el acceso al tramo Torre del Lago–Pisa y el cruce de vías en la estación de Torre del Lago.",
+  "Rec. 6: A la ANSF y Dirección General MIT: análisis y mapeo de cruces a nivel con alta probabilidad de atropello, modificación de barreras para impedir paso de peatones bajo barras bajadas y eliminación de aberturas laterales.",
+  "Rec. 7: A la ANSF: que RFI modifique los pasos a nivel en el municipio de Montecatini Terme dotando las barreras de dispositivos antipaso bajo barras y eliminando aberturas laterales.",
+  "Rec. 8: A la ANSF y Dirección General MIT: análisis de criticidades por sobrepoblación de andenes, coordinación con Administraciones Locales para regular afluencia y evaluar supresión de paradas en situaciones de sobrepoblación.",
+  "Rec. 9: A la ANSF: coordinación con Administración Local para regular afluencia y acceso a andén en la Estación de Manarola.",
+  "Rec. 10: A la ANSF y Dirección General MIT: prescribir a las Empresas Ferroviarias el equipamiento con cámaras frontales a bordo del material rodante.",
+  "Rec. 11: A la ANSF y Dirección General MIT: gestionar a nivel comunitario la incorporación de cámaras frontales a bordo en las ETI.",
+  "Rec. 12: A la ANSF y Dirección General MIT: que las Empresas Ferroviarias notifiquen a los Gestores toda presencia indebida en áreas ferroviarias para actualizar el mapa de zonas con elevada probabilidad de atropello."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe estadístico global sobre 306 eventos analizados. El periodo original era 01.07.2014–31.12.2014, ampliado a 01.01.2014–31.03.2015 para obtener un número estadísticamente relevante de accidentes.",
+ "fecha": "2014-07-01",
+ "titulo_erail": "Accident to persons caused by RS in motion, 01-07-14, various (Italy)",
+ "ubicacion_erail": "various",
+ "n_recomendaciones_erail": 24,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "si-md-si-10889-final-report-postaja-diva-a-31-3-2020",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2020/si-10889 - final report, postaja divača, 31. 3. 2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-18/2020/13",
+ "titulo": "Rotura de rueda en vagón del tren de mercancías n.º 53202 en la vía n.º 6 de la estación de Divača, 31.03.2020",
+ "fecha_suceso": "2020-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Divača",
+  "provincia": null,
+  "pk": "669,565",
+  "linea": "Ljubljana–Divača (línea n.º 50)",
+  "texto": "Vía n.º 6 de la estación de Divača, PK 669,565, durante maniobra de cambio de maquinista"
+ },
+ "entidades": [
+  "SŽ - Tovorni promet, d.o.o.",
+  "SŽ - Infrastruktura, d.o.o.",
+  "SŽ - VIT, d.o.o."
+ ],
+ "resumen": "El 31.03.2020 a las 03:22 h, durante el cambio de maquinista en la estación de Divača, el maquinista saliente observó chispas bajo las ruedas del vagón n.º 17 del tren de mercancías n.º 53202 y exigió la parada inmediata. Tras la inspección se determinó que el primer eje del segundo bogie del vagón Eanos n.º 31 81 537 5060-5 estaba bloqueado y que la rueda izquierda había sufrido una fractura por fatiga del material debida a sobrecalentamiento previo. El vagón fue separado del tren antes de continuar hacia Koper Tovorna, evitando un posible descarrilamiento grave.",
+ "causa_directa": "La rotura de la rueda izquierda del primer eje del segundo bogie del vagón n.º 31 81 537 5060-5 fue causada por fatiga del material debida al sobrecalentamiento del monobloque, consecuencia del bloqueo del sistema de frenos ocurrido durante la explotación anterior.",
+ "causas_sistemicas": "El vagón no fue retirado del servicio pese a las señales evidentes de sobrecalentamiento térmico en la rueda (pintura quemada). Los procedimientos de información sobre defectos detectados en el material rodante entre empresas de transporte, mantenimiento e infraestructura no estaban coordinados. No existía un sistema de monitorización adecuado para el seguimiento y control del riesgo de cada componente individual.",
+ "recomendaciones": [
+  "A SŽ - Tovorni promet, d.o.o.: Actualizar el sistema de detección de sobrecarga térmica de los elementos de rodadura del material rodante en explotación.",
+  "A SŽ - Tovorni promet, d.o.o.: Prescribir procedimientos de actuación para los vagones en los que se haya detectado sobrecarga térmica de los elementos de rodadura del material rodante durante la explotación.",
+  "A SŽ - Infrastruktura, d.o.o.: Prescribir procedimientos de actuación para los vagones en los que se haya detectado sobrecarga térmica de los elementos de rodadura del material rodante durante la explotación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.6813513,
+ "lng": 13.9654776,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Divača",
+ "estacion": "Divača"
+}

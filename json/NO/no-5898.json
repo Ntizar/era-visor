@@ -1,0 +1,47 @@
+{
+ "id": "no-5898",
+ "pais": "NO",
+ "erail_id": "NO-5898",
+ "md_es": "md-es/NO/2019/NO-5898 - 2020-01 Roa.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2020/01",
+ "titulo": "Paso de una locomotora suelta por la señal de entrada en alto en la estación de Roa (Noruega), 16 de enero de 2019",
+ "fecha_suceso": "2019-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Roa",
+  "provincia": null,
+  "pk": null,
+  "linea": "Roa-Hønefossbanen",
+  "texto": "Entrada en la estación de Roa en la Roa-Hønefossbanen, señal principal de entrada D672"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF",
+  "RailCareGroupAB",
+  "Mantena AS"
+ ],
+ "resumen": "El 16 de enero de 2019, el conductor de una locomotora diésel-eléctrica suelta (T68.901) experimentó una falta de fuerza de frenado al descender hacia la estación de Roa, un tramo con fuerte pendiente bajo condiciones nevadas. La locomotora pasó la señal principal de entrada D672 en situación de parada a unos 75 km/h y recorrió casi 2 km hasta detenerse justo antes de la señal de salida M674. El freno de nieve de la locomotora estaba configurado con una pausa de 5,5 minutos entre activaciones, mucho menos frecuente que lo indicado en el manual de tipo, lo que permitió la acumulación de hielo entre las pastillas y los discos de freno.",
+ "causa_directa": "El freno de nieve de la locomotora estaba configurado para activarse con demasiada poca frecuencia (pausa de 5,5 minutos), lo que junto con las condiciones nevadas y la falta de uso del frenado manual permitió la formación gradual de una capa de hielo entre las pastillas de freno y los discos, provocando fricción mínima al iniciar el frenado.",
+ "causas_sistemicas": "CargoNet no comprobaba rutinariamente la configuración del material arrendado respecto al manual de tipo. Los maquinistas pueden confiar excesivamente en la función de freno de nieve y omitir frenadas de prueba. No existía un procedimiento integrado en el sistema de gestión de seguridad para verificar la configuración detallada del material alquilado al ponerlo en servicio.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria Noruega: velar por que todos los operadores ferroviarios garanticen que los vehículos equipados con freno de nieve dispongan de ajustes adecuados, adaptados a las actividades del operador."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-01-16",
+ "titulo_erail": "Runaway, 16-01-19, Roa station (Norway)",
+ "ubicacion_erail": "Roa station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2834671,
+ "lng": 10.6205613,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roa",
+ "estacion": "Roa"
+}

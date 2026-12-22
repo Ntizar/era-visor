@@ -1,0 +1,44 @@
+{
+ "id": "cz-md-zz-vlastejovice-ledec-nad-sazavou-260812",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Vlastejovice_Ledec_nad_Sazavou-260812.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2983/2012/DI",
+ "titulo": "Colisión del tren regional Os 9205 con la copa arrancada de un árbol caído entre las estaciones Vlastějovice y Ledeč nad Sázavou",
+ "fecha_suceso": "2012-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "27,645",
+  "linea": "entre las estaciones Vlastějovice y Ledeč nad Sázavou",
+  "texto": "PK 27,645 de la vía férrea regional, entre las estaciones Vlastějovice y Ledeč nad Sázavou"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 26 de agosto de 2012, el tren regional de pasajeros n.º 9205 colisionó con la copa arrancada de un árbol que cayó sobre la vía en el PK 27,645 entre las estaciones Vlastějovice y Ledeč nad Sázavou. El árbol crecía en la franja de protección de la infraestructura y su copa alcanzaba el perfil de paso de la vía. No hubo fallecidos ni heridos, con un coste total estimado de 60 000 CZK. La investigación determinó que no se había eliminado la fuente de peligro (el árbol) en la zona de protección de la vía.",
+ "causa_directa": "Desprendimiento y posterior caída de la copa de un árbol, que crecía en la franja de protección de la infraestructura, sobre el espacio de la vía de circulación.",
+ "causas_sistemicas": "No detección y no eliminación de la fuente de riesgo para la infraestructura en su franja de protección (el árbol). Evaluación no sistemática y no uniforme de las fuentes de riesgo por parte del gestor de infraestructura SŽDC, sin adopción de medidas preventivas adecuadas pese a incidencias previas similares en el mismo tramo.",
+ "recomendaciones": [
+  "A SŽDC: Asegurar mediante medida propia la eliminación de las fuentes de riesgo constituidas por árboles cuya distancia de alcance invade el perfil de paso de las vías en explotación, que crecen en terrenos de la franja de protección de la infraestructura.",
+  "A SŽDC: Actuar diligentemente para la eliminación de estas fuentes de riesgo con todos los propietarios de terrenos de la franja de protección, incluida la remisión de avisos en casos controvertidos a la Autoridad Ferroviaria.",
+  "A la Autoridad Ferroviaria (en colaboración con el Ministerio de Transportes): Iniciar la modificación de las normas jurídicas para dotar al gestor de infraestructura de la posibilidad de eliminar vegetación en la franja de protección sin licencia, de forma análoga a la franja de protección de sistemas de electrificación y gas.",
+  "A la Autoridad Ferroviaria: Adoptar medidas fundamentales para la eliminación de las fuentes de riesgo constituidas por árboles en la franja de protección de la infraestructura.",
+  "A la Autoridad Ferroviaria: Adoptar medida propia encaminada a garantizar la ejecución de las recomendaciones también en el resto de gestores de infraestructuras ferroviarias regionales en la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-08-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

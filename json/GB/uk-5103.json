@@ -1,0 +1,51 @@
+{
+ "id": "uk-5103",
+ "pais": "GB",
+ "erail_id": "UK-5103",
+ "md_es": "md-es/UK/2016/UK 07.04.2016 R012017_170119_Twyford.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2017",
+ "titulo": "Silla de ruedas ocupada en contacto con un tren de mercancías en paso en la estación de Twyford",
+ "fecha_suceso": "2016-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Twyford",
+  "provincia": "Berkshire",
+  "pk": null,
+  "linea": "London Paddington–Reading",
+  "texto": "Andén 4 (vía secundaria), a 31 millas y 22 yardas de London Paddington; el andén está inclinado hacia la vía aproximadamente un grado (1,7%)"
+ },
+ "entidades": [
+  "Great Western Railway",
+  "Network Rail",
+  "RSSB",
+  "Rail Delivery Group"
+ ],
+ "resumen": "Alrededor de las 10:52 horas del 7 de abril de 2016, una adolescente discapacitada sentada en una silla de ruedas esperaba con su madre en el andén 4 de la estación de Twyford (Berkshire) su tren hacia Londres. La silla estaba inmóvil detrás de la línea amarilla, con los frenos activados y las ruedas paralelas a la vía. Al pasar por el andén el tren de mercancías 7A09 sin parar, el flujo de aire generado, combinado con el viento ambiental, desplazó la silla hacia el tren, que entró en contacto de refilón con ella en tres vagones distintos. El último contacto empujó la silla fuera del borde del andén, deteniéndose unos 15 metros más adelante. La adolescente sufrió una lesión menor en el pie y la silla y algunos objetos personales resultaron dañados.",
+ "causa_directa": "El flujo de aire del tren de mercancías en paso, combinado con el viento ambiental, generó una fuerza aerodinámica capaz de vencer los frenos de la silla de ruedas y desplazarla hacia el tren.",
+ "causas_sistemicas": "La madre desconocía el peligro que suponían las estelas de los trenes de mercancías para una silla de ruedas y no adoptó precauciones adicionales a los frenos. La norma del Grupo Ferroviario GI/RT7016 solo exigía evaluaciones de riesgos aerodinámicos en andenes por encima de un umbral de velocidad de trenes de mercancías superior al aplicable en Twyford, y faltaba claridad sobre las medidas concretas que deben adoptar operadores de estaciones y usuarios de sillas de ruedas. Las advertencias de trenes en paso eran inconsistentes en contenido y momento de emisión, con riesgo de distracción y desensibilización por avisos innecesarios de otros andenes. El andén 4 presentaba una pendiente hacia la vía de aproximadamente 1,7%, contraria a la práctica de inclinar los andenes alejándose del borde.",
+ "recomendaciones": [
+  "Rail Delivery Group, en consulta con grupos de pasajeros incluidos los de personas con discapacidad: informar al público de forma anticipada y en tiempo real de que los trenes en paso, especialmente de mercancías, pueden generar estelas capaces de desplazar sillas de ruedas y carritos de bebé incluso con los frenos puestos, y de la necesidad de aplicar los frenos al máximo y sujetarlos firmemente.",
+  "RSSB, en consulta con la industria ferroviaria: investigar e identificar medidas de mitigación que puedan aplicar los operadores de estaciones para informar a los usuarios sobre cómo evitar que sillas de ruedas y carritos de bebé sean desplazados por trenes en paso a gran velocidad, y emitir una guía específica junto con la norma revisada de evaluación de riesgos.",
+  "RSSB, en consulta con la industria ferroviaria: revisar la velocidad mínima de paso de trenes de mercancías que exige evaluaciones de riesgos aerodinámicos en estaciones, con referencia al proyecto T248 y a esta investigación, y actualizar la norma del Grupo Ferroviario correspondiente.",
+  "Great Western Railway: completar el proyecto de evaluaciones de riesgos aerodinámicos en todos los andenes de estaciones de los que es responsable e implantar las medidas de mitigación y advertencia que procedan.",
+  "Great Western Railway, en colaboración con Network Rail: revisar la forma de advertir a los usuarios de la aproximación de trenes en paso para que los avisos sean oportunos y eficaces, abordando las distracciones y la desensibilización por advertencias innecesarias de otros andenes, e implantar las mejoras viables identificadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Punto de aprendizaje para el público: los trenes que pasan por los andenes, en especial los de mercancías, pueden generar estelas suficientemente fuertes para desplazar sillas de ruedas o carritos de bebé incluso con los frenos puestos, sobre todo si su eficacia se ha deteriorado; conviene situarse lejos del borde y sujetarlos. Acciones ya en curso: GWR ha iniciado evaluaciones de riesgos aerodinámicos en sus andenes y la RSSB ha iniciado la enmienda de GI/RT7016 para exigirlas cuando pasen trenes de mercancías a 45 mph (72 km/h) o más.",
+ "fecha": "2016-04-07",
+ "titulo_erail": "Accident to persons caused by RS in motion, 07-04-16, Twyford station (United Kingdom)",
+ "ubicacion_erail": "Twyford station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4751112,
+ "lng": -0.8637008,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Twyford",
+ "estacion": "Twyford"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-c4-06r-report-151206",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2006/C4-06R-Report-151206.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C4/2006R",
+ "titulo": "Colisión entre una unidad de maniobras y un camión en un paso a nivel sin vigilancia en el puerto de Sörnäinen, Helsinki",
+ "fecha_suceso": "2006-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel sin vigilancia situado frente a las puertas del puerto de Sörnäinen, Helsinki"
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "VR-Cargo",
+  "Puerto de Helsinki"
+ ],
+ "resumen": "El 15 de diciembre de 2006 a las 8:43 se produjo una colisión entre una unidad de maniobras (locomotora diésel Dr14 con cuatro vagones) y un camión Scania 530 en un paso a nivel sin vigilancia frente a las puertas del puerto de Sörnäinen en Helsinki. El jefe de maniobras, que se encontraba sobre la rejilla entre los topes del último vagón, resultó gravemente herido al quedar atrapado entre el vagón y la cabina del camión. El conductor del camión no advirtió a tiempo la aproximación de la unidad de maniobras, que se desplazaba empujando los vagones a baja velocidad.",
+ "causa_directa": "El conductor del camión no comprobó con la suficiente diligencia el paso a nivel. La ubicación de la unidad de maniobras en el lado derecho del conductor y el hecho de que el puerto de Sörnäinen no fuera un lugar conocido para él pudieron influir en la causación del accidente.",
+ "causas_sistemicas": "El conductor del camión sustituía temporalmente al conductor habitual de la ruta de reparto del puerto de Sörnäinen y no conocía la zona. La posición del jefe de maniobras sobre la escalera de rejilla (mayor altura que las escaleras angulares) dificultó su evacuación en caso de colisión, conforme a las instrucciones generales de VR.",
+ "recomendaciones": [
+  "Señala que debería aclararse la necesidad del paso a nivel situado frente a las puertas del puerto de Sörnäinen y si podría sustituirse por el paso a nivel situado más al norte."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

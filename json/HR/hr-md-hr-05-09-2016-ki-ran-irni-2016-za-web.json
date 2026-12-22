@@ -1,0 +1,40 @@
+{
+ "id": "hr-md-hr-05-09-2016-ki-ran-irni-2016-za-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2016/HR 05.09.2016 KI RanÅ¾irni_2016_za_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-17-55",
+ "titulo": "Colisión de dos vehículos de maniobras (TMD) en la vía «Z» de la estación de clasificación de Zagreb Ranžirni",
+ "fecha_suceso": "2016-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Zagreb Ranžirni",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía «Z» de la estación de clasificación de Zagreb Ranžirni, vía industrial que conecta el taller con las vías de la estación"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Pružne građevine d.o.o."
+ ],
+ "resumen": "El 5 de septiembre de 2016 se produjo la colisión de dos vehículos de maniobras diésel (TMD) de la serie 9111 y 9103 que circulaban en direcciones opuestas por la vía «Z» de la estación de clasificación de Zagreb Ranžirni. El TMD 9103-203 no pudo detenerse a tiempo debido al derrape de las ruedas en una vía mojada y cubierta de hierba, sin contar con protección antideslizante ni arenadoras. La visibilidad estaba reducida por vegetación no mantenida y escombros de construcción acumulados junto a la vía. El tráfico en esta vía se regulaba únicamente visualmente, sin verificación del estado de ocupación desde los puestos de control.",
+ "causa_directa": "La imposibilidad de detener el TMD de la serie 9103-203 debido al derrape de las ruedas durante el frenado en una vía mojada y resbaladiza por hierba, sin equipar el vehículo con protección antideslizante ni arenadoras.",
+ "causas_sistemicas": "Reducción de la visibilidad por vegetación y material de construcción depositado sin mantenimiento ni análisis de riesgo; ausencia de un sistema desarrollado de regulación del tráfico en la vía «Z»; tráfico regulado solo visualmente sin verificación de ocupación de la vía desde los puestos de control; falta de calendario y plan de mantenimiento del entorno de la vía por parte del Administrador de la infraestructura.",
+ "recomendaciones": [
+  "AIN/06 SR 7/2017: El Administrador de la infraestructura debería desarrollar un procedimiento de gestión del tráfico de vehículos ferroviarios para la circulación por la vía «Z» de la estación de Zagreb Ranžirni."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

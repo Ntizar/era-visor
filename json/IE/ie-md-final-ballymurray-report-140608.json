@@ -1,0 +1,40 @@
+{
+ "id": "ie-md-final-ballymurray-report-140608",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2008/Final_Ballymurray_Report-140608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08061401",
+ "titulo": "Casi accidente en el paso a nivel de Ballymurray entre Athlone y Westport con barreras levantadas al pasar un tren",
+ "fecha_suceso": "2008-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Manulla Junction–Dublín (entre Athlone y Westport)",
+  "texto": "Paso a nivel de Ballymurray, XM 075, con Barreras Automáticas de Media Altura (AHB)"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "El 14 de junio de 2008, una DMU vacía J851 que viajaba desde Manulla Junction hacia Dublín atravesó las barreras levantadas del paso a nivel de Ballymurray. El incidente ocurrió durante trabajos de mantenimiento rutinario en las AHB, donde la comunicación deficiente entre el señalero y el agente de circulación provocó que las barreras se levantaran para el tráfico rodado justo cuando se aproximaba el tren. Un coche cruzó el paso a nivel segundos antes de que pasara el tren y otro coche se detuvo al acercarse mientras el tren pasaba.",
+ "causa_directa": "Las barreras estaban levantadas para el tráfico rodado mientras se realizaban trabajos de mantenimiento, al aproximarse un tren.",
+ "causas_sistemicas": "Falta de un proceso formal de mantenimiento para las AHB que incluyera el proceso de comunicaciones y cuándo era seguro comenzar los trabajos; falta de un sistema de auditoría de competencias para los procedimientos de comunicación; la familiaridad del personal que trabajaba junto regularmente condujo a un enfoque informal de las comunicaciones.",
+ "recomendaciones": [
+  "Iarnród Éireann debe garantizar que todo el personal crítico para la seguridad haya realizado formación en comunicaciones críticas para la seguridad y que sus sistemas de gestión continua de la competencia supervisen específicamente la calidad de las comunicaciones críticas para la seguridad.",
+  "Iarnród Éireann debe establecer métodos de trabajo seguros para el mantenimiento de los AHB; estos métodos deben incluir evaluaciones de riesgos para cualquier peligro identificado en el mantenimiento de los AHB."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

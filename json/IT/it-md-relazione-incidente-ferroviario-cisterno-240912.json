@@ -1,0 +1,53 @@
+{
+ "id": "it-md-relazione-incidente-ferroviario-cisterno-240912",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Relazione_incidente_ferroviario_Cisterno-240912.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropellamiento de un semirremolque atrapado entre barreras en el paso a nivel km 710+403 de Cisternino (línea Bari–Lecce)",
+ "fecha_suceso": "2012-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Cisternino",
+  "provincia": null,
+  "pk": "710+403",
+  "linea": "Bari C.le–Lecce",
+  "texto": "P.L. km 710+403 del tramo Fasano-Ostuni, vía impar, en correspondencia con la Carretera Provincial 7"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "Red Ferroviaria Italiana S.p.A."
+ ],
+ "resumen": "El 24 de septiembre de 2012, el tren ETR 485 «Freccia Argento» ES AV 9351 de Trenitalia atropelló a un semirremolque que había quedado atrapado entre las barreras regularmente cerradas del paso a nivel km 710+403 en Cisternino. El conductor del vehículo pesado había bajado de la cabina antes del impacto y resultó ileso. El fallecimiento del maquinista y la lesión de 20 pasajeros constituyeron las consecuencias humanas del suceso, además de graves daños al material rodante y a la infraestructura.",
+ "causa_directa": "Error cometido por el conductor del semirremolque al realizar la maniobra de aproximación y cruce del paso a nivel sin completarla en los tiempos previstos por el sistema, quedando atrapado entre las barreras cerradas.",
+ "causas_sistemicas": "Concausas: problemas de visibilidad del maquinista por la morfología del trazado (curvas y andén) y la elevada distancia entre barreras (~24 m). Causa indirecta: no adopción de un dispositivo de visualización TV pese a cumplirse las condiciones previstas en la normativa. Causa raíz: falta de previsión de un procedimiento para emergencias de vehículos atrapados entre barreras, tanto por el Gestor de Infraestructura como por el Código de la Carretera.",
+ "recomendaciones": [
+  "Recomendación n.º 3 – ANSF: que el Gestor de la Infraestructura instale señalización y/o cartelería adecuada e eficaz dentro del paso a nivel, visible también desde el puesto de conducción, para usuarios atrapados entre barreras.",
+  "Recomendación n.º 4 – Dirección General de Motorización del MIT: proponer modificaciones del Código de la Carretera para destacar explícitamente que el conductor atrapado entre barreras debe accionar la caída manual de las mismas, e incluir estos conocimientos en la formación de conductores.",
+  "Recomendación n.º 5 – ANSF: que el Gestor de la Infraestructura incremente la difusión de dispositivos para verificar la libertad del cruce, con plan prioritario para pasos a nivel críticos.",
+  "Recomendación n.º 6 – ANSF: que el Gestor de la Infraestructura instale paneles informativos en los pasos a nivel con datos identificativos y número telefónico de emergencia.",
+  "Recomendación n.º 7 – Dirección General de Seguridad Vial del MIT: proponer modificaciones normativas para permitir sistemas de detección automática de infracciones viales en pasos a nivel.",
+  "Recomendación n.º 8 – ANSF: que el Gestor de la Infraestructura monitorice los tiempos de cierre efectivos de los pasos a nivel y los contenga dentro de un valor máximo seguro.",
+  "Recomendación n.º 9 – ANSF: que el Gestor de la Infraestructura adopte una morfología de barreras disuasoria para el paso de peatones y ciclistas por debajo cuando estén bajadas.",
+  "Recomendación a – ANSF: garantizar un tiempo de preaviso adecuado (mínimo 5 s para vehículos ligeros, 7 s para pesados, incrementable según longitud y condiciones del PL).",
+  "Recomendación b – ANSF: que las intervenciones de supresión de pasos a nivel sean consideradas estratégicas y prioritarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.8165512,
+ "lng": 17.4569784,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Cisternino",
+ "estacion": "Cisternino"
+}

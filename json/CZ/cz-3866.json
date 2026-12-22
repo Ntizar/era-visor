@@ -1,0 +1,47 @@
+{
+ "id": "cz-3866",
+ "pais": "CZ",
+ "erail_id": "CZ-3866",
+ "md_es": "md-es/CZ/2014/CZ 13.03.2014 ZZ_Decin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-717/2014/DI",
+ "titulo": "Colisión del tren de mercancías Nex 48397 con el último vagón del tren detenido Nex 48325 entre Děčín-Prostřední Žleb y Děčín hl. n.",
+ "fecha_suceso": "2014-03-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Děčín-Prostřední Žleb",
+  "provincia": null,
+  "pk": "1,971",
+  "linea": "línea nacional entre Děčín-Prostřední Žleb y Děčín hlavní nádraží",
+  "texto": "1.ª vía de tráfico, pk 1,971, junto a la señal de sección AB 1-26"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "LTE Logistik a Transport Czechia s. r. o.",
+  "Advanced World Transport, a. s."
+ ],
+ "resumen": "El 13 de marzo de 2014, el tren de mercancías Nex 48397 (locomotora circulando en solitario) colisionó con el último vehículo del tren de mercancías Nex 48325 que se encontraba detenido ante la señal de entrada a la estación Děčín hl. n. El maquinista del tren Nex 48397 atravesó la señal de sección AB 1-26 con señal «Alto» sin detenerse, posiblemente debido a un deslumbramiento solar. Tras la colisión, el maquinista intentó frenar pero solo utilizó el freno EDB, que no funcionó correctamente, sin activar los demás sistemas de frenado disponibles. No hubo heridos; los daños materiales ascendieron a 6 834 824 Kč.",
+ "causa_directa": "Circulación no autorizada del tren Nex 48397 más allá de la señal de bloqueo automático de sección AB 1-26 con señal «Alto», sin detenerse previamente como exigía el reglamento para vías equipadas con bloqueo automático.",
+ "causas_sistemicas": "Insuficiente preparación del maquinista del ferrocarril LTE para reaccionar de forma inmediata ante la avería del dispositivo de frenado utilizado (EDB), mediante la activación de otro dispositivo de frenado de la locomotora. Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la vía para la circulación en un tramo equipado con bloqueo automático.",
+ "recomendaciones": [
+  "Al ferrocarril titular LTE Logistik a Transport Czechia s. r. o.: centrar el sistema de preparación de los maquinistas y su formación periódica de modo que sean capaces de reaccionar de forma correcta e inmediata ante situaciones extraordinarias, especialmente en casos de avería de alguna parte del sistema de frenado de las locomotoras.",
+  "A la autoridad ferroviaria: adoptar una medida propia encaminada a garantizar la puesta en práctica de la recomendación anterior también por parte de los demás ferrocarriles titulares que explotan el transporte ferroviario en el territorio de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-03-13",
+ "titulo_erail": "Trains collision, 13-03-14, Open line between Decin - Prostredni Zleb and Decin hlavni nadrazi stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Decin - Prostredni Zleb and Decin hlavni nadrazi stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7937727,
+ "lng": 14.2306016,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Děčín-Prostřední Žleb",
+ "estacion": "Děčín-Prostřední Žleb"
+}

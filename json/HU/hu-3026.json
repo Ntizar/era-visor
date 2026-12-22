@@ -1,0 +1,39 @@
+{
+ "id": "hu-3026",
+ "pais": "HU",
+ "erail_id": "HU-3026",
+ "md_es": "md-es/HU/2013/HU 21.08.2013 2013-685-5 Zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-685-5",
+ "titulo": "Descarrilamiento de vagones cargados durante maniobras en la estación de clasificación de Eperjeske, Hungría",
+ "fecha_suceso": "2013-08-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eperjeske Átrakó",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de clasificación Eperjeske Rendező, vía de intercambio con grúa n.º XIX, tras la aguja n.º 305"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El 21 de agosto de 2013, durante una maniobra en la estación de clasificación de Eperjeske Átrakó (Hungría), siete vagones cargados de chatarra de acero descarrilaron en la vía n.º XIX, con un total de 24 ejes descarrilados. La vía quedó dañada en una longitud de 96 metros. No hubo lesiones personales. El descarrilamiento se debió al deterioro prematuro de las traviesas de madera instaladas durante una renovación posterior a un accidente anterior en 2008.",
+ "causa_directa": "La inadecuada estabilidad de las traviesas de madera, que no garantizaba la rigidez del bastidor de la vía, provocando la ampliación de la huella y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Las traviesas de madera sufrieron un deterioro acelerado por un procedimiento de saturación inadecuado que no destruyó la infección fúngica preexistente. La aplicación del procedimiento de saturación inadecuado no fue detectada durante la cualificación y el control de calidad, y surgieron dudas sobre la autenticidad de la documentación elaborada al respecto. Quienes desempeñaban la supervisión de la vía no lo detectaron o lo detectaron tarde.",
+ "recomendaciones": [
+  "Se llama la atención sobre la importancia de la recepción con control de calidad de las traviesas de madera a instalar"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-21",
+ "titulo_erail": "Other event, 21-08-13, Eperjeske station (Hungary)",
+ "ubicacion_erail": "Eperjeske station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

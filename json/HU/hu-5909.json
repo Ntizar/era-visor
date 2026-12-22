@@ -1,0 +1,40 @@
+{
+ "id": "hu-5909",
+ "pais": "HU",
+ "erail_id": "HU-5909",
+ "md_es": "md-es/HU/2018/HU-5909 - 2018-0068-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0068-5, 2018-1588-5, 2019-0170-5",
+ "titulo": "Descarrilamiento de tranvías en el cruce de Bp. XX. Török F. u. - Nagysándor József u. (BKV)",
+ "fecha_suceso": "2018-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "52",
+  "texto": "Cruce de Bp. XX. Török Flóris u. - Nagysándor József u., red de tranvías de BKV"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "BKV"
+ ],
+ "resumen": "El 21 de enero de 2018, el 23 de diciembre de 2018 y el 16 de febrero de 2019 se produjeron tres descarrilamientos consecutivos de tranvías en el mismo cruce del barrio XX de Budapest (Török Flóris utca - Nagysándor József utca), línea 52 de la red de tranvías de BKV. En los tres casos el desvío no conmutó correctamente y quedó en posición intermedia, aunque la señal de cambio indicaba posición de desvío. El primer eje del tranvía circuló sobre ambos rieles guía, pero bajo la acción de las vibraciones la aguja curva se ajustó al riel guía y el segundo eje descendió por el desvío, descarrilando. No hubo fallecidos ni heridos graves gracias a la baja velocidad de circulación.",
+ "causa_directa": "El desvío permaneció en posición media (intermedia) debido a que el muelle de tracción del mecanismo de bielas estaba precargado con una fuerza inadecuada, impidiendo el aseguramiento del travesaño móvil. El maquinista no percibió la posición intermedia porque la señal de cambio mostraba una imagen engañosa de posición de desvío.",
+ "causas_sistemicas": "La señal de cambio proporciona una imagen de señalización que indica posición final incluso cuando el desvío está en posición media, lo que resulta engañoso para el maquinista. La instrucción de circulación no ofrece reglas coherentes sobre la fiabilidad de las imágenes de las señales de cambio. Los maquinistas solo notifican una pequeña parte de las anomalías experimentadas, y pese a las continuas notificaciones de averías en el mecanismo de electroimán obsoleto no se adoptó una solución definitiva.",
+ "recomendaciones": [
+  "Revisar la coherencia entre las soluciones técnicas y las normas de señalización aplicadas en las señales de desvío de la red de tranvías de BKV, y adoptar medidas para que las normas se ajusten a las capacidades técnicas de los equipos disponibles. Destinatario: Budapesti Közlekedési Zrt."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Los tres sucesos ocurrieron en el mismo desvío con idéntico desarrollo. El mecanismo de desvío utilizado es de tipo electroimán, obsoleto, y BKV gestiona aún 19 desvíos con este sistema, parcialmente sustituidos por mecanismos modernos. Se relacionan con sucesos previos de julio y octubre de 2017 en el mismo desvío (expedientes 2017-0850-5 y 2017-1388-5).",
+ "fecha": "2018-01-21",
+ "titulo_erail": "Train derailment, 21-01-18, Budapest, Török Flóris u. (Hungary)",
+ "ubicacion_erail": "Budapest, Török Flóris u.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

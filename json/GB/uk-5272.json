@@ -1,0 +1,49 @@
+{
+ "id": "uk-5272",
+ "pais": "GB",
+ "erail_id": "UK-5272",
+ "md_es": "md-es/UK/2017/UK 06.02.2017 R122017_170921_Bank.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2017",
+ "titulo": "Atrapamiento de abrigo en puerta de tren y arrastre al partir en la estación Bank del Docklands Light Railway",
+ "fecha_suceso": "2017-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bank",
+  "provincia": "City of London",
+  "pk": null,
+  "linea": "Docklands Light Railway",
+  "texto": "Andén 9 de la estación Bank, extremo occidental de la red DLR; puerta delantera (hojas B1 y B2) del coche 109; el abrigo fue arrastrado hasta el túnel entre Bank y Shadwell"
+ },
+ "entidades": [
+  "Keolis Amey Docklands",
+  "Docklands Light Railway Limited",
+  "Transport for London",
+  "London Underground Limited"
+ ],
+ "resumen": "Alrededor de las 21:30 horas del 6 de febrero de 2017, una pasajera se acercó a un tren del DLR detenido en el andén 9 de la estación Bank cuando las puertas se cerraron, atrapando el cordón de su abrigo entre las hojas de la puerta delantera. El sistema de detección de obstáculos no detectó el objeto por ser demasiado fino y el Passenger Service Agent, que despachaba el tren desde el puesto de conducción de emergencia apoyándose en CCTV, no vio la puerta afectada porque el monitor no la mostraba. La pasajera no pudo liberar el abrigo ni activar la alarma a tiempo; logró quitárselo parcialmente antes de que el tren partiera y le arrancara la prenda, que fue arrastrada hasta el túnel hacia Shadwell. No resultó herida, aunque quedó consternada, y el abrigo fue recuperado posteriormente por personal ferroviario.",
+ "causa_directa": "El tren partió con el abrigo de la pasajera atrapado en una puerta cerrada: el cordón quedó atrapado y no fue detectado por el sistema de control de puertas, y el PSA desconocía el atrapamiento porque el monitor de CCTV que utilizaba desde el EDP no mostraba la puerta delantera.",
+ "causas_sistemicas": "El diseño de los perfiles de goma de canto de las puertas exigía una fuerza de extracción relativamente alta, impidiendo a la pasajera liberar el abrigo o activar la alarma a tiempo. Además, los procesos de KAD para detectar, mitigar y rectificar defectos del sistema de CCTV de observación de andén no eran robustos.",
+ "recomendaciones": [
+  "Keolis Amey Docklands, en colaboración con Docklands Light Railway Ltd: medir las fuerzas necesarias para extraer objetos finos y flexibles atrapados en las puertas de la flota actual, investigar la modificación del diseño de las gomas de canto para reducir dichas fuerzas conforme a buenas prácticas del sector y, donde sea viable, sustituirlas para alcanzar el nivel objetivo.",
+  "Docklands Light Railway Ltd.: garantizar que la especificación de los próximos trenes nuevos considere adecuadamente la minimización de la fuerza necesaria para retirar objetos atrapados en las puertas, con atención especial al riesgo de enredo de objetos finos y flexibles en las gomas de canto.",
+  "Keolis Amey Docklands: revisar la integridad de sus procesos de detección y rectificación de defectos del equipo de observación de andén (espejos, monitores, CCTV), incluyendo formación y notificación de defectos, registro y atención oportuna, mitigación de riesgos mientras se corrigen defectos críticos y verificación de la corrección; e implementar un procedimiento documentado para subsanar las deficiencias detectadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Punto de aprendizaje repetido: el personal de despacho debe saber que los sistemas de detección de obstáculos no siempre detectan objetos pequeños y realizar una comprobación visual final antes de autorizar la salida. Acciones ya comunicadas: KAD instruyó a los PSA a usar solo los DCP para cerrar puertas en Bank y reorientó correctamente la cámara de CCTV del andén 9. Recomendación previa relevante: informe RAIB 04/2016 (Clapham South, 12 de marzo de 2015).",
+ "fecha": "2017-02-06",
+ "titulo_erail": "Accident to persons caused by RS in motion, 06-02-17, Bank Station (DLR) London (United Kingdom)",
+ "ubicacion_erail": "Bank Station (DLR) London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5131048,
+ "lng": -0.0893749,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bank",
+ "estacion": "Bank"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2017-0857-5-zj-alairva-06-07-17-balatonkenese",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0857-5_ZJ_alairva 06-07-17, Balatonkenese.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0857-5",
+ "titulo": "Incendio en material rodante (locomotora 418) del tren de viajeros 1972 en Balatonkenese, Hungría",
+ "fecha_suceso": "2017-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Balatonkenese",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest-Déli–Tapolca",
+  "texto": "Estación de Balatonkenese, tras la señal de salida, a unos 28 m del semáforo"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 6 de julio de 2017, la locomotora matrícula 92 55 0418 327-6 que remolcaba el tren de viajeros número 1972 entre Budapest-Déli y Tapolca se incendió en la estación de Balatonkenese. El incendio se originó en el espacio entre el motor diésel y el grupo refrigerador, afectando a cables, componentes de plástico y goma, el aparato de calefacción WEBASTO Thermo y otros elementos. El maquinista detuvo el tren, apagó el motor y comenzó la extinción con extintores, pero sin éxito; los bomberos apagaron el incendio sobre las 11:00. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "La causa exacta del origen del incendio permaneció desconocida, pero es probable que un material combustible aspirado al compartimento de máquinas debido a una falta de estanqueidad, o algún combustible entrado por avería repentina (p. ej., refrigerante de etilenglicol), fuera encendido por el sistema de escape caliente.",
+ "causas_sistemicas": "Durante la modernización de la locomotora no se eliminaron los huecos entre el piso y el tren hidráulico, permitiendo la entrada de material extraño al compartimento de máquinas. Además, la instalación del depósito diario de combustible para el grupo electrógeno y el calentador WEBASTO Thermo aumentó el riesgo de incendio.",
+ "recomendaciones": [
+  "Hacer que el compartimento de máquinas de los vehículos de la serie 418 esté cerrado por abajo.",
+  "Eliminar el depósito diario de combustible del grupo electrógeno y del calentador WEBASTO Thermo, y realizar el suministro de diésel de otra manera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-07-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.0324031,
+ "lng": 18.1059692,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balatonkenese",
+ "estacion": "Balatonkenese"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "be-md-be-15-11-2009-rapport-jemelle-fr",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2009/BE 15.11.2009 rapport_Jemelle_FR.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Fallecimiento de un agente de clasificación durante una operación de desacople de trenes en la estación de Jemelle",
+ "fecha_suceso": "2009-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Jemelle",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía VII de la estación de Jemelle, durante maniobra de desacople entre dos unidades múltiples del tren E5570"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 15 de noviembre de 2009, en la estación de Jemelle, un agente de clasificación falleció durante una operación de desacople de dos unidades múltiples del tren E5570 (Liers–Jemelle). El subjefe de estación del turno 22-6 había modificado verbalmente el lugar del desacople de la vía VII a la vía III, pero no logró contactar al agente por radio y le comunicó el cambio cara a cara en el aparcamiento. El agente, sin embargo, inició el desacople en la vía VII sin la presencia del conductor ni del subjefe de estación. El convoy arrancó desde la vía VII hacia la vía III y arrolló al agente, provocando su fallecimiento.",
+ "causa_directa": "El agente de clasificación emprendió el desacoplamiento en la vía VII sin la presencia del subjefe de estación ni del conductor, y fue arrollado por el convoy al arrancar la maniobra. Esta forma de trabajar no prevé ninguna barrera de seguridad.",
+ "causas_sistemicas": "La modificación del lugar del desacople se comunicó únicamente de forma verbal, sin confirmación cruzada con todos los implicados. La comunicación entre varios operadores con roles distintos carecía de un procedimiento reforzado de acuerdo previo, buena comprensión y contacto visual obligatorio. La denominación «presencia» del subjefe de estación en el andén era ambigua y no garantizaba una vigilancia efectiva.",
+ "recomendaciones": [
+  "SNCB: Imponer un acuerdo verbal previo con el conductor a todos los agentes de clasificación que intervienen en el desacoplamiento de dos unidades múltiples.",
+  "SNCB: Prohibir estrictamente iniciar las operaciones de desacoplamiento en ausencia del conductor.",
+  "SNCB: Modificar la denominación «presencia» por «vigilancia» respecto al subjefe de estación en el andén durante acoplamientos y desacoples.",
+  "SNCB: Recordar el procedimiento a todos los gerentes de región y asesores de prevención para su transmisión a los agentes afectados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1599751,
+ "lng": 5.2671586,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rochefort-Jemelle",
+ "estacion": "Rochefort-Jemelle"
+}

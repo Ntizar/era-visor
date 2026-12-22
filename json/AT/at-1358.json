@@ -1,0 +1,45 @@
+{
+ "id": "at-1358",
+ "pais": "AT",
+ "erail_id": "AT-1358",
+ "md_es": "md-es/AT/2012/02.02.2012_Zugtrennung_u.Ladegutverlust_Z54599_u.Kollision_Z661_Hallw.-E.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.286-IV/BAV/UUB/SCH/2012",
+ "titulo": "Separación de tren Z 54599, pérdida de mercancías y colisión del Z 661 entre Seekirchen am Wallersee y Hallwang-Elixhausen",
+ "fecha_suceso": "2012-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hallwang-Elixhausen",
+  "provincia": null,
+  "pk": "303,300",
+  "linea": "Línea 10102",
+  "texto": "Entre la estación de Seekirchen am Wallersee y la estación de Hallwang-Elixhausen, km 303,300"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El tren de mercancías Z 54599 sufrió una separación en un vagón portavehículos doble articulado (25 80 436 7 762-8) debido a la ausencia de los pasadores de seguridad en el acoplamiento interno del 13.º vehículo. Como consecuencia, un turismo (PKW) cayó desde el nivel superior de carga sobre la vía 1. El tren Z 661, que circulaba por la vía contigua, colisionó con dicho turismo. La separación y la pérdida de carga no pudieron detectarse hasta después de la colisión, dado que las condiciones meteorológicas (oscuridad absoluta, nieve) dificultaron la inspección.",
+ "causa_directa": "Sujeción incorrecta del bulón del acoplador: durante el último desmontaje o cambio del acoplador, los pasadores de seguridad no se instalaron correctamente o el punto de soldadura para asegurarlos fue ejecutado incorrectamente.",
+ "causas_sistemicas": "Procedimiento inusual de soldar los pasadores tras doblarlos, lo que posiblemente causa reducción de la sección transversal y no corresponde al estado de la técnica (EN ISO 1234). Posible defecto de serie en la sujeción de los bulones mediante pasadores durante el cambio del acoplador.",
+ "recomendaciones": [
+  "Comprobar si, ante sucesos con consecuencias indeterminadas hasta su aclaración por parte de personal in situ, deben cerrarse todas las circulaciones en las vías adyacentes. Dirigida a: IM NSA",
+  "Comprobar si es conveniente o admisible una sujeción adicional del pasador de seguridad mediante un punto de soldadura. Dirigida a: VK ECM"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-02-02",
+ "titulo_erail": "Trains collision with an obstacle, 2012-02-02, Between station Seekirchen am Wallersee and station Hallwang-Elixhausen (Austria)",
+ "ubicacion_erail": "Between station Seekirchen am Wallersee and station Hallwang-Elixhausen",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8578523,
+ "lng": 13.0916443,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hallwang-Elixhausen",
+ "estacion": "Hallwang-Elixhausen"
+}

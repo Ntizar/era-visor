@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-20111107-ic4-train-set-passed-signal-at-danger-at-marslev",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/20111107_IC4_train_set_passed_signal_at_danger_at_Marslev.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 611-2011-23",
+ "titulo": "Conjunto de tren IC4 pasó una señal en peligro en Marslev, Dinamarca",
+ "fecha_suceso": "2011-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Marslev",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aproximadamente 651 metros después de la estación de Marslev, tras pasar la señal AM 2133"
+ },
+ "entidades": [
+  "DSB",
+  "RailNetDenmark (Banedanmark)"
+ ],
+ "resumen": "El 7 de noviembre de 2011, el tren L 47, un conjunto de tren IC4 operado en solitario, pasó una señal AM en peligro en Marslev. El tren empleó aproximadamente 2.800 metros para frenar desde 180 km/h hasta detenerse, parando a 374 metros del tren de mercancías que precedía. Las investigaciones revelaron que el sistema de frenado WSP no era capaz de identificar correctamente la velocidad real ni evitar el bloqueo de las ruedas en condiciones de baja adherencia, y que el tren no registraba correctamente la distancia recorrida. Se encontraron varias averías físicas y de software en el sistema de frenado.",
+ "causa_directa": "Las vías resbaladizas (baja adherencia) provocaron el bloqueo de las ruedas durante el frenado, impidiendo que el tren se detuviera dentro de la distancia prevista. El sistema WSP no era capaz de identificar la velocidad real del tren en condiciones de baja adherencia, lo que originó el bloqueo de ruedas y la incapacidad de registrar correctamente la distancia recorrida.",
+ "causas_sistemicas": "Las normas aplicables para la aprobación de sistemas de frenado no cubrían todas las condiciones previsibles en la operación diaria con adherencia muy baja. La funcionalidad acumulada del sistema de frenado no estaba documentada bajo todas las condiciones de operación. El sistema WSP presentaba fallos de software al no poder devolver la velocidad de referencia a la velocidad real en condiciones de baja adherencia. La formación de maquinistas no incluía suficientemente la conducción en condiciones resbaladizas.",
+ "recomendaciones": [
+  "La Agencia Ferroviaria Europea (ERA) debe garantizar que las normas internacionales para la aprobación de sistemas de frenado se revisen de modo que la funcionalidad acumulada del sistema de frenado se documente en todas las aplicaciones, incluidas las condiciones de adherencia previsibles en la operación diaria.",
+  "La Autoridad de Transporte de Dinamarca (Trafikstyrelsen) debe garantizar que las normas nacionales para la aprobación de sistemas de frenado se revisen de modo que la funcionalidad acumulada se documente en todas las aplicaciones y condiciones de operación y adherencia previsibles.",
+  "La Autoridad de Transporte de Dinamarca debe garantizar que la potencia de frenado se documente en todas las aplicaciones del material rodante, incluidas las condiciones de adherencia previsibles en la operación diaria.",
+  "La Autoridad de Transporte de Dinamarca debe garantizar que el tipo de tren IC4 registre datos correctos sobre la distancia realmente recorrida y la velocidad real, también en condiciones de baja adherencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

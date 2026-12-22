@@ -1,0 +1,37 @@
+{
+ "id": "hu-472",
+ "pais": "HU",
+ "erail_id": "HU-472",
+ "md_es": "md-es/HU/2008/2008-014-5_EN-10012008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2008-014-5",
+ "titulo": "Atropellamiento de dos trabajadores que retiraban matorrales entre las estaciones de Hejıkeresztúr y Nyékládháza",
+ "fecha_suceso": "2008-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo entre las estaciones de Hejıkeresztúr y Nyékládháza",
+  "texto": "Terraplén ferroviario, zona de despeje de la vía, en el tramo entre Hejıkeresztúr y Nyékládháza"
+ },
+ "entidades": [
+  "MÁV (inferido por formato húngaro del informe)"
+ ],
+ "resumen": "El 10 de enero de 2008, un tren regional n.º 35012 atropelló a dos hombres que trabajaban retirando matorrales junto a la vía férrea entre las estaciones de Hejıkeresztúr y Nyékládháza. Los trabajadores se habían subido al terraplén para afilar sus motosierras, situándose en la zona de despeje de la vía. La densa niebla redujo la visibilidad a menos de 200 metros y el ruido impidió oír la aproximación del tren. Ambos trabajadores fallecieron en el lugar.",
+ "causa_directa": "Dos trabajadores se situaron en la zona de despeje de la vía para afilar sus motosierras, sin ser vistos ni oídos por el maquinista debido a la densa niebla (visibilidad inferior a 200 m) y al ruido ambiente.",
+ "causas_sistemicas": "No se facilitó ningún documento de seguridad al personal no ferroviario que realizaba trabajos en la línea, ni se impartió formación en seguridad laboral. No hubo vigilancia ni custodia durante los trabajos. La infraestructura concedió múltiples permisos similares para el mismo tramo sin medidas de protección adicionales.",
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": "La versión completa y oficial del informe final solo está disponible en húngaro.",
+ "fecha": "2008-01-10",
+ "titulo_erail": "Accident to persons caused by RS in motion, 10/01/2008, Line 89: Between Hejokeresztur and Nyekladhaza stations (Hungary)",
+ "ubicacion_erail": "Line 89: Between Hejokeresztur and Nyekladhaza stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "at-2325",
+ "pais": "AT",
+ "erail_id": "AT-2325",
+ "md_es": "md-es/AT/2012/20131126_SUB_SCH_EUB_795.319_2012_22092012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.319-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento de un tren de mercancías en una estación de Austria el 22 de septiembre de 2012",
+ "fecha_suceso": "2012-09-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Austria",
+  "pk": "38,340",
+  "linea": null,
+  "texto": "Estación del IM (gestor de infraestructura austriaco), zona de la aguja 51, pk 38,340, vía 5"
+ },
+ "entidades": [
+  "IM (Infrastrukturmanager)"
+ ],
+ "resumen": "Un tren de mercancías descarrilló al pasar por la zona de la aguja 51 en una estación del gestor de infraestructura austriaco (IM). El vagón 17, de clase «Sggrs» (vagón articulado de contenedores), fue el primero en descarrilar, arrastrando también a otros vagones a lo largo de varias agujas. El informe concluye que no se pudo determinar una causa inequívoca, sino que la interacción de varios factores como la geometría de la vía, la torsión admisible, el estado de carga del vagón y la descarga de rueda resultante, así como el estado de lubricación del canto, fue determinante para el descarrilamiento.",
+ "causa_directa": "No pudo determinarse una causa inequívoca. La interacción de varios factores como la geometría de la vía, la torsión admisible y el estado de carga del vagón y la descarga de rueda resultante, así como el estado de lubricación del canto, fue determinante para el descarrilamiento.",
+ "causas_sistemicas": "Los reglamentos para el cálculo de frenado no contemplan la longitud del tren (>500 m sin factor de corrección kappa). Posibles deficiencias en la relación de masas bogies 1:3 en vagones articulados y en la libertad de movimiento exigida conforme a UIC 472. Lubricación insuficiente del canto del raíl.",
+ "recomendaciones": [
+  "A-2013/068: Verificación de si mediante la reducción de las sobreelevaciones y la reducción asociada de la velocidad máxima permitida en la vía 1 se reduce el peligro de descarrilamiento de vagones de mercancías de la clase correspondiente en un estado de carga desfavorable. (NSA, IM)",
+  "A-2013/069: Garantizar un estado de lubricación suficiente del canto. (NSA, IM)",
+  "A-2013/070: Precisión del catálogo de requisitos para locomotoras y vehículos de tracción para la autorización en la red del IM en relación con las lubricaciones de la pestaña de rueda en el sentido de la EN 15427. (IM)",
+  "A-2013/071: Verificación de si ante la ausencia de la libertad de movimiento exigida conforme a la UIC 472, el movimiento relativo de balanceo (eje Z) de las dos partes del vehículo es suficiente mediante la rigidez a torsión ct* definida conforme a la UIC 530-2. (NSA)",
+  "A-2013/072: Verificación de la autorización «Sggrs», debiendo garantizarse que las dos partes del vehículo cumplan las disposiciones de seguridad frente al descarrilamiento. (NSA)",
+  "A-2013/073: Verificación de si la relación de masas en servicio de los bogies de 1:3 conforme al punto 3.3 de la tarifa de carga para vagones articulados es admisible en todos los casos de carga. (NSA, RU)",
+  "A-2013/074: Verificación de si mediante una nueva ubicación del punto kilométrico 38,273 se podría lograr una mejora del trazado de la línea. (NSA, IM)",
+  "A-2013/075: Garantizar que el coeficiente de corrección kappa se aplique en la determinación de los centésimas de frenado para trenes de mercancías con longitudes >500 m. (IM, RU)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-09-22",
+ "titulo_erail": "Train derailment, 22/09/2012, Station Neulengbach (Austria)",
+ "ubicacion_erail": "Station Neulengbach",
+ "n_recomendaciones_erail": 16,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1994762,
+ "lng": 15.8927825,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Neulengbach",
+ "estacion": "Neulengbach"
+}

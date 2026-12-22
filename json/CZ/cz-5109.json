@@ -1,0 +1,49 @@
+{
+ "id": "cz-5109",
+ "pais": "CZ",
+ "erail_id": "CZ-5109",
+ "md_es": "md-es/CZ/2016/CZ 10.07.2016 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2182/2016/DI",
+ "titulo": "Colisión del tren Os 17016 con el tren Os 17007 en el punto de control de tráfico Rotava, República Checa",
+ "fecha_suceso": "2016-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rotava",
+  "provincia": null,
+  "pk": "18,095",
+  "linea": "Sokolov – Kraslice st. hr.",
+  "texto": "Punto de control de tráfico Rotava, extremo de Kraslice, pk 18,095 (lugar de colisión); circulación no autorizada más allá de la señal «Lugar de parada» en pk 17,829"
+ },
+ "entidades": [
+  "PDV RAILWAY a.s.",
+  "GW Train Regio a.s."
+ ],
+ "resumen": "El 10 de julio de 2016, el tren regional Os 17016 superó de forma no autorizada la señal «Lugar de parada» en el punto de control de tráfico Rotava y colisionó con el tren regional Os 17007 que circulaba en sentido contrario. El maquinista del tren Os 17016 no comunicó su llegada al jefe de circulación ni esperó la llegada del tren Op 17007 antes de continuar la marcha. La colisión dejó 5 heridos y daños materiales por un total de 3 109 340 Kč.",
+ "causa_directa": "No esperar a la llegada del tren Os 17007 y salir del punto de control de tráfico Rotava sin el consentimiento de la persona que dirige el tráfico ferroviario (jefe de circulación).",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura para la dirección del tráfico ferroviario por parte del maquinista del tren Os 17016: tras la llegada al punto de control de tráfico Rotava, no comunicó la llegada al jefe de circulación, no esperó la llegada del tren Os 17007 y no solicitó el consentimiento para la continuación de la marcha.",
+ "recomendaciones": [
+  "Al propietario de la vía (República Checa, en derecho de gestión de Správa železniční dopravní cesty): instalar dispositivos técnicos de enclavamiento que excluyan la posibilidad de fallo humano en la conducción de vehículos ferroviarios durante la modernización de las vías.",
+  "Al gestor de la infraestructura PDV RAILWAY a.s.: modificar el dispositivo de enclavamiento REMOTE 98 para que la pérdida de supervisión de un desvío equipado con aparato de cambio de agujas autorretornable se indique inmediatamente de forma acústica, no solo visualmente en la pantalla del monitor JOP.",
+  "Al operador ferroviario GW Train Regio a.s.: procurar que en puntos de control de tráfico con control simplificado todos los trenes tengan parada obligatoria (no parada «a señal») y que los datos horarios para pasajeros coincidan con los del TJŘ.",
+  "Al operador ferroviario GW Train Regio a.s.: proporcionar máxima colaboración a los gestores de infraestructuras en la implantación y explotación de dispositivos técnicos que excluyan el fallo humano en la conducción de vehículos ferroviarios.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medida propia para extender las recomendaciones anteriores a todos los demás gestores de infraestructuras y operadores ferroviarios de la República Checa, o implementar la Recomendación de seguridad n.º 6-294/2011/DI del 5 de septiembre de 2011."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-07-10",
+ "titulo_erail": "Trains collision, 10-07-16, Rotava station (Czech Republic)",
+ "ubicacion_erail": "Rotava station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2870403,
+ "lng": 12.5354499,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rotava",
+ "estacion": "Rotava"
+}

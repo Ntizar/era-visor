@@ -1,0 +1,45 @@
+{
+ "id": "fr-md-fr-6222-rapport-ingenheim-vfall-g",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2020/FR-6222 - Rapport Ingenheim_VFallégé.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2020-03",
+ "titulo": "Descarrilamiento de un TGV por deslizamiento de talud en la LGV Est Europea en Ingenheim (Bajo Rin)",
+ "fecha_suceso": "2020-03-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Bajo Rin",
+  "pk": "390,860",
+  "linea": "LGV Est Europea (París–Estrasburgo)",
+  "texto": "Desmonte DB 537 de Lupflenmatt, término municipal de Duntzenheim/Ingenheim, vía 2 sentido Strasbourg→Paris"
+ },
+ "entidades": [
+  "SNCF Voyageurs",
+  "SNCF Réseau"
+ ],
+ "resumen": "El 5 de marzo de 2020 a las 7h32, el TGV 2350 procedente de Colmar con destino a París circulaba a 284 km/h por la línea de alta velocidad Est Europea cuando colisionó con un montículo de tierra que cubría la vía, originado por el deslizamiento de un talud de desmonte adyacente minutos antes. El tren descarriló y recorrió 1 635 metros hasta detenerse, con daños considerables en la locomotora de cabeza y los tres primeros remolques. Hubo un herido grave (el conductor) y 21 heridos leves entre las 307 personas a bordo.",
+ "causa_directa": "La colisión del TGV con el depósito de material sobre la vía proveniente del deslizamiento del talud adyacente. El deslizamiento se debió a la inestabilidad del talud causada por la baja resistencia de las arcillas del Domériense, cuya resistencia había sido sobreestimada en la justificación de estabilidad del diseño.",
+ "causas_sistemicas": "Debilidad de los reconocimientos de suelos en la determinación de parámetros geomecánicos para la justificación de estabilidad; no verificación de la elección de estos parámetros pese a varios colapsos durante las obras de movimiento de tierras; no detección de estas insuficiencias por parte de los actores implicados en el proyecto, ninguno de los cuales desempeñó el papel de bucle de compensación que su intervención hubiera permitido.",
+ "recomendaciones": [
+  "Finalización de la puesta en seguridad del talud y de los taludes que presentan el mismo riesgo en la LGV Est Europea (destinatario: SNCF Réseau)",
+  "Prescripciones relativas a las campañas geotécnicas de reconocimiento de las obras en tierra de las líneas nuevas",
+  "Mejora de las prácticas de justificación de la estabilidad de las obras en tierra por parte de los proyectistas",
+  "Mejora de los métodos de vigilancia de los desmontes",
+  "Mejora de las reglas de vigilancia de las obras de drenaje",
+  "Refuerzo de la robustez de la alerta radio"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-03-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

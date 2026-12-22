@@ -1,0 +1,43 @@
+{
+ "id": "it-md-potenza-08-08-08-senza-nomi",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2008/Potenza 08.08.08 SENZA nomi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de tren sin control en ramal industrial Ferriere Nord - Gruppo Pittini en Potenza",
+ "fecha_suceso": "2008-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Potenza C.le",
+  "provincia": "Potenza",
+  "pk": null,
+  "linea": "Raccordo Nucleo Industriale (ramal ferroviario interior planta Ferriere Nord)",
+  "texto": "Ramal «Nucleo Industriale» dentro el establecimiento industrial Ferriere Nord, sentido entrada a planta, vía dorsal (1884,26 m), pendiente 26‰"
+ },
+ "entidades": [
+  "RFI",
+  "Trenitalia - División Cargo",
+  "Ferriere Nord - Gruppo Pittini"
+ ],
+ "resumen": "El 08/08/2008 aproximadamente a las 9:15, un tren de mercancías compuesto por la locomotora 225 5045 y diez vagones cargados de chatarra de hierro circuló indebidamente por todo el ramal industrial «Nucleo Industriale» dentro del establecimiento Ferriere Nord en Potenza, tras ser abandonado por el único maniobrador presente. El convoy impactó contra dos vagones vacíos empujados por una locomotora tipo «Greco» propiedad de Ferriere Nord, provocando la muerte del maquinista-conductor de esta empresa y heridas a otras tres personas. La locomotora de Trenitalia quedó completamente destruida y cinco vagones sufrieron daños gravísimos, algunos de los cuales se alzaron contra el edificio de oficinas destruyendo numerosos automóviles.",
+ "causa_directa": "El agente Cc (segundo manipulador) realizó de forma irresponsable la maniobra de traslado de los diez vagones restantes al ramal industrial sin la presencia del primer maniobrador, sin verificar el enrutamiento del punto de cambio 202 y sin efectuar la prueba de frenado obligatoria. El tren, con una masa bruta de 649 t muy superior al límite permitido, descendió por la rampa de pendiente pronunciada sin control y colisionó con otros vagones.",
+ "causas_sistemicas": "Múltiples violaciones de las normas de explotación por parte del personal de Trenitalia y RFI: ausencia del primer maniobrador, no realización de la prueba de frenado, exceso de masa remolcada respecto a lo permitido por las tablas PGOS, llave 19 permanentemente insertada en el bloqueo del punto de cambio 202 en vez de ser custodiada por el jefe de estación, prácticas consolidadas erróneas, falta de actualización de las Normas de Explotación del raccord, contrato de conexión a la red caducado desde 2002 sin renovación, y ausencia de vigilancia por parte de las Direcciones Compartimentales de RFI Movimiento e Infraestructuras conforme a la disposición nº 36/2007.",
+ "recomendaciones": [
+  "Dotar el punto de cambio 202 de un control eléctrico específico comandado desde el panel ACEI para garantizar redundancia de seguridad en la posición del punto de cambio.",
+  "Disponer una actividad de vigilancia más puntual por parte de las estructuras competentes de RFI y Trenitalia para evitar la consolidación de comportamientos erróneos por parte del personal de movimiento y maniobra (Disposición nº 36 de RFI).",
+  "El Ayuntamiento de Potenza, como ente propietario de la carretera, deberá poner en práctica todas las precauciones necesarias para la puesta en seguridad de los dos cruces a nivel (Viale del Basento y vía 5 Vito)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

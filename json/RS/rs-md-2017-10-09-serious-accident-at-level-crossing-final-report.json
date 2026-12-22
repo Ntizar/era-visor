@@ -1,0 +1,45 @@
+{
+ "id": "rs-md-2017-10-09-serious-accident-at-level-crossing-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-10-09_Serious accident at level crossing_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-05/17",
+ "titulo": "Atropellamiento del tren 4905 por un vehículo en paso a nivel entre Grdelica y Predejane, Serbia",
+ "fecha_suceso": "2017-10-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Grdelica",
+  "provincia": null,
+  "pk": "304+430",
+  "linea": "Belgrado - Mladenovac - Lapovo - Niš - Preševo (ruta arterial E70/E85)",
+  "texto": "Paso a nivel con señalización pasiva en vía libre entre las estaciones de Grdelica y Predejane"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija voz a.d."
+ ],
+ "resumen": "El 9 de octubre de 2017 a las 20:26 h, el tren n.º 4905 atropelló a un vehículo de carretera en un paso a nivel con señalización pasiva situado en la vía libre entre las estaciones de Grdelica y Predejane, sobre la ruta E70/E85. El conductor del vehículo no respetó la señal de obligación de detenerse y cruzó la vía justo delante del tren. Falleció una persona y otra resultó gravemente herida, ambas en el vehículo de carretera. La calzada estaba seca, la visibilidad era buena y el cielo despejado.",
+ "causa_directa": "El vehículo por carretera invadió la vía justo antes de la llegada del tren, sin respetar la señal II-2 de obligación de detenerse, creando una situación peligrosa que provocó el accidente.",
+ "causas_sistemicas": "La zona de visibilidad necesaria prescrita no estaba asegurada debido a instalaciones de construcción existentes. No se pudo determinar con fiabilidad si el maquinista dio la indicación acústica 67 «Atención» según el reglamento, ya que el registrador de velocidad no registra el uso de la sirena y existen contradicciones en los testimonios. El incumplimiento de esta indicación podría haber contribuido al accidente.",
+ "recomendaciones": [
+  "SR_09/18 – Al Ministerio de Construcción, Transporte e Infraestructura: ajustar el Reglamento sobre cruce de línea ferroviaria y carretera para adecuarse a las prestaciones reales de los vehículos y al estado real de la infraestructura; revisar la velocidad de cálculo de 4 km/h y corregir errores en la fórmula de visibilidad.",
+  "SR_10/18 – A IŽS a.d.: dado que no es posible garantizar la visibilidad necesaria en todos los cruces por instalaciones de construcción, considerar la introducción de señalización activa o resolver el problema de otro modo.",
+  "SR_11/18 – A IŽS a.d.: realizar evaluaciones de riesgos basadas en expertos para todos los pasos a nivel, independientemente de si han ocurrido accidentes en ellos.",
+  "SR_12/18 – A IŽS a.d.: durante la investigación de accidentes en cruces, los comités deben prestar más atención a la recopilación de datos relevantes para establecer todas las posibles causas.",
+  "SR_13/18 – A IŽS a.d.: elaborar un «Programa para la resolución de los pasos a nivel» basado en la evaluación de riesgos finalizada.",
+  "SR_14/18 – A Srbija voz a.d.: durante la investigación de accidentes en cruces, los comités deben prestar más atención a la recopilación de datos relevantes para establecer todas las posibles causas y aplicar medidas adecuadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-10-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

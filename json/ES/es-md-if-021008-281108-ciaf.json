@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-021008-281108-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-021008-281108-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0046/2008",
+ "titulo": "Arrollamiento de una persona en el viaducto sobre el río Esla, línea 31 León-Bilbao, cerca de Cistierna (León)",
+ "fecha_suceso": "2008-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Cistierna",
+  "provincia": "León",
+  "pk": "53,725",
+  "linea": "31 León-Bilbao (tramo Matallana-Balmaseda)",
+  "texto": "Viaducto de sillería sobre el río Esla, entre Cistierna y el Apeadero de Yugueros, tramo recto y horizontal con entrada y salida en curva a la izquierda"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 2 de octubre de 2008 a las 18:12 h, el tren de viajeros de cercanías 7606 de FEVE arrolló a una mujer de 80 años que caminaba por la caja de la vía en el viaducto sobre el río Esla, en el PK 53,725 de la línea 31 León-Bilbao. El maquinista hizo uso repetido del silbato y del freno neumático pero no pudo evitar el arrollamiento, falleciendo la víctima en el acto. El lugar presentaba signos de uso habitual del viaducto por vecinos para cruzar de una margen a otra del río.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por un lugar no autorizado para ello.",
+ "causas_sistemicas": "Uso habitual del viaducto por personas ajenas a la actividad ferroviaria para cruzar de una margen a otra del río, al ser el camino más corto entre las finas y la población de Cistierna. Falta de señalización adecuada y de infraestructura alternativa de cruce.",
+ "recomendaciones": [
+  "Medida provisional: repintado del cartel existente de prohibido el paso y colocación de otros tres carteles más, uno en cada margen de la vía y en los puntos de acceso al viaducto.",
+  "Medida definitiva: estudio, por parte de la administración competente, de la posibilidad de construcción de una pasarela peatonal que una ambas márgenes del río, evitando el uso del puente ferroviario por personas ajenas al ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

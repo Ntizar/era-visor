@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-220209-140709-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-220209-140709-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2009",
+ "titulo": "Arrollamiento de una persona en la vía entre las estaciones de Chapela y Vigo (Pontevedra)",
+ "fecha_suceso": "2009-02-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pontevedra",
+  "pk": "175,050",
+  "linea": "810 Vigo – Monforte de Lemos",
+  "texto": "PK 175,050, tramo Chapela Aguja - Vigo, vía única, zona semiurbana"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 22 de febrero de 2009 a las 17:29 h, el tren de media distancia 12703 de Renfe Operadora, procedente de Chapela con destino Vigo, arrolló a un hombre de 47 años que se encontraba en la caja de la vía intentando coger un objeto. El maquinista, a unos 50 metros, hizo uso del silbato y del freno de emergencia, pero no pudo evitar el arrollamiento a aproximadamente 80 km/h. El accidente ocurrió en el PK 175,050, entre las estaciones de Chapela y Vigo, en provincia de Pontevedra.",
+ "causa_directa": "Invasión de la vía por parte de la víctima, que se encontraba en la caja de la vía intentando coger algún objeto cuando pasó el tren 12703.",
+ "causas_sistemicas": "En el PK 175,700 no hay vallado alguno, lo que permite un fácil acceso a los lugareños, que aunque disponen de una pasarela peatonal pueden cruzar la vía libremente.",
+ "recomendaciones": [
+  "Se recomienda estudiar la conveniencia de vallar la zona cercana al accidente. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

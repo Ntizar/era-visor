@@ -1,0 +1,49 @@
+{
+ "id": "ee-md-manniku-24-06-07",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2007/Manniku.24.06.07.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de viajeros Rapla-Tallin y turismo Alfa Romeo en el paso a nivel de Männiku (Estonia)",
+ "fecha_suceso": "2007-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Liiva",
+  "provincia": "condado de Harju",
+  "pk": "14,599",
+  "linea": "entre las estaciones de Liiva y Kiisa",
+  "texto": "Paso a nivel no regulado automáticamente de Männiku, pk 14,599"
+ },
+ "entidades": [
+  "Edelaraudtee AS",
+  "Edelaraudtee Infrastruktuuri AS",
+  "Edelaraudtee Veeremi OÜ"
+ ],
+ "resumen": "El 24 de junio de 2007 a las 20:30 se produjo la colisión entre el tren de viajeros Rapla-Tallin y un turismo Alfa Romeo en el paso a nivel no regulado de Männiku (pk 14,599), entre las estaciones de Liiva y Kiisa. El conductor del automóvil no se aseguró de la aproximación del tren y se interpuso en su trayectoria; el tren de 125 m se detuvo a unos 200 m del otro lado del paso a nivel. El acompañante falleció en el acto y el conductor murió ese mismo día en el hospital. La tripulación del tren condujo conforme a lo prescrito y no tuvo posibilidad de evitar la colisión.",
+ "causa_directa": "La falta de atención del conductor del automóvil como usuario del paso a nivel, que circuló sin asegurarse de la aproximación del tren y se interpuso en la trayectoria del tren. El error humano se debió a una atención insuficiente a la señal de advertencia 121 «Ferrocarril de vía única» situada antes del paso a nivel.",
+ "causas_sistemicas": "El paso a nivel tiene visibilidad limitada pero no está dotado de la señal de prioridad 222 «Deténgase y ceda el paso», lo que impide informar al usuario de la visibilidad reducida. La intensidad del tráfico por carretera solo se ha determinado mediante estimaciones, sin mediciones reales por parte del titular de la carretera, desconociéndose la necesidad real de equipar el paso a nivel con medios de regulación del tráfico conforme a las normas.",
+ "recomendaciones": [
+  "Al titular de la carretera (Bosque de Anija): instalar en el paso a nivel de Männiku las señales de prioridad 222 «Deténgase y ceda el paso».",
+  "Al Bosque de Anija: organizar en los pasos a nivel bajo su jurisdicción la determinación del volumen de tráfico por carretera según la metodología de la Agencia de Carreteras.",
+  "A Edelaraudtee AS: elaborar una posición para organizar el tráfico a través de un único paso a nivel seleccionado racionalmente y cerrar permanentemente los demás pasos a nivel poco utilizados en las inmediaciones.",
+  "A Edelaraudtee AS: corregir los datos del pasaporte del paso a nivel de Männiku con datos actualizados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3874998,
+ "lng": 24.7230461,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liiva",
+ "estacion": "Liiva"
+}

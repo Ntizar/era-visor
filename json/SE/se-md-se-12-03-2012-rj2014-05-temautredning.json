@@ -1,0 +1,45 @@
+{
+ "id": "se-md-se-12-03-2012-rj2014-05-temautredning",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2012/SE 12 03 2012 RJ2014_05_Temautredning.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-67/12",
+ "titulo": "Investigación temática sobre seguridad en el trabajo en el entorno de las vías (Suecia)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Trafikverket",
+  "Transportstyrelsen",
+  "Banverket"
+ ],
+ "resumen": "La SHK (Comisión Estatal Sueca de Investigación de Accidentes) inició una investigación temática tras constatar que el número de incidentes similares notificados durante 2012 indicaba deficiencias sistemáticas en la seguridad del trabajo en el entorno de las vías. El detonante fue un accidente en Hestra (Jönköping) el 11 de noviembre de 2012, colisión entre un tren de mercancías y una excavadora sobre raíles. Se analizaron 91 incidentes ocurridos durante trabajos en vía en 2012, así como los procesos de planificación, evaluación de riesgos, protección, información local y supervisión por parte de Trafikverket y la Autoridad de Transporte.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias sistemáticas en la planificación y evaluación de riesgos, la protección en los trabajos en vía, la documentación de información local, la supervisión de contratistas y subcontratistas, y la gestión de desviaciones por parte de Trafikverket.",
+ "recomendaciones": [
+  "Se recomienda a Trafikverket mejorar la planificación y evaluación de riesgos en los trabajos en el entorno de la vía.",
+  "Se recomienda a Trafikverket reforzar la inspección y el control de contratistas y subcontratistas.",
+  "Se recomienda a Trafikverket asegurar una correcta documentación de la información local según BVF 1920.",
+  "Se recomienda a Transportstyrelsen examinar la auditoría, la gestión de desviaciones y la gestión de riesgos de Trafikverket para detectar deficiencias en dirección y planificación de proyectos (RJ 2012:03 R1).",
+  "Se recomienda a Transportstyrelsen analizar y evaluar sus métodos de inspección para detectar desviaciones no detectadas, como incumplimiento de requisitos de competencia y reconocimientos médicos (RJ 2012:04 R1)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe temático de la SHK (Statens haverikommission), ISSN 1400-5735, publicado el 20-11-2014. Referencia RJ 2014:05.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "be-md-be-01-10-2013-verslag-remersdaal-2013",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2013/BE 01.10.2013 verslag_Remersdaal_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías en Remersdaal (Bélgica), 1 de octubre de 2013",
+ "fecha_suceso": "2013-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Remersdaal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 24",
+  "texto": "Vía B de la línea 24, cerca de la estación de Remersdaal, semáforo B335"
+ },
+ "entidades": [
+  "Infrabel",
+  "CROSSRAIL",
+  "NMBS Logistics"
+ ],
+ "resumen": "El 1 de octubre de 2013, un segundo tren de mercancías (Z65292) colisionó por la cola contra el primer tren de mercancías (E47540) que estaba detenido ante un semáforo cerrado cerca de Remersdaal. El maquinista del segundo tren había rebasado el semáforo B335 en posición cerrada (permisivo) circulando a la vista durante la noche. En el momento en que el semáforo ante el que estaba detenido el primer tren pasó a verde y este puso en movimiento, el segundo tren lo impactó. No hubo víctimas mortales, pero sí daños considerables en el material rodante.",
+ "causa_directa": "El adelantamiento del primer tren por parte del segundo y el frenado tardío del segundo tren tras rebasar el semáforo permisible cerrado B335 a la vista durante la noche.",
+ "causas_sistemicas": "Insuficiente concienciación del personal de tierra sobre la importancia de la transmisión de información: las incompatibilidades entre los semáforos de cierre y ciertos tipos de vagones eran conocidas por el personal de campo pero no se comunicaron a la dirección de NMBS Logistics. Además, el riesgo de colisión por adelantamiento debido al rebasamiento a la vista de un semáforo permisible cerrado no está suficientemente cubierto por sistemas técnicos de protección (TBL1+ y ETCS niveles 1 y 2 no ofrecen apoyo tecnológico al maquinista que circula a la vista).",
+ "recomendaciones": [
+  "La Autoridad de Seguridad debería velar por que los actores del sector ferroviario reflexionen profundamente sobre los riesgos de colisión derivados del adelantamiento de un tren por otro, para determinar los elementos organizativos, técnicos u operativos implicados y las medidas de control y mitigación que deben adoptarse.",
+  "La Autoridad de Seguridad debe velar por que la empresa ferroviaria adopte las medidas necesarias para hacer frente al riesgo identificado de fallo de la batería del semáforo de cierre instalado en la furgoneta de cola, y verificar la necesidad de ampliar esta recomendación a otras empresas ferroviarias.",
+  "La Autoridad de Seguridad debe investigar la necesidad de ampliar estas medidas a todo el sector ferroviario respecto a las incompatibilidades detectadas entre semáforos de cierre y soportes de determinados tipos de vagones.",
+  "La Autoridad de Seguridad debe velar por que la empresa ferroviaria NMBS-Logistics adopte las medidas necesarias para sensibilizar al personal sobre la importancia del flujo de información hacia la conducción y hacer aplicar los procedimientos descritos en su VBS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

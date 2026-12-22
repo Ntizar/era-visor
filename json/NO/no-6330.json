@@ -1,0 +1,40 @@
+{
+ "id": "no-6330",
+ "pais": "NO",
+ "erail_id": "NO-6330",
+ "md_es": "md-es/NO/2020/NO-6330 - 2021-06 Hjellum.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021/06",
+ "titulo": "Descarrilamiento de una locomotora V4 entre Løten y Hamar, línea Rørosbanen (Noruega), 23 de junio de 2020",
+ "fecha_suceso": "2020-06-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Rørosbanen",
+  "texto": "En Hjellum, entre Hamar y Løten"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Grenland Rail AS"
+ ],
+ "resumen": "El 23 de junio de 2020, un eje de una locomotora diésel del tipo V4 descarriló en Hjellum, entre Hamar y Løten, en la línea Rørosbanen. La locomotora circulaba como unidad suelta desde Elverum hacia Sundland en Drammen. El descarrilamiento se debió a un defecto de vía consistente en un desfase de altura y una torcedura, combinado con las características de rodadura desfavorables de la locomotora a velocidad máxima. Fue el segundo descarrilamiento con este tipo de locomotora en menos de dos años.",
+ "causa_directa": "Un defecto de vía consistente en un desfase de altura y una torcedura, en combinación con las características de rodadura de la locomotora V4 a velocidad máxima, provocó que un eje fuera levantado del carril.",
+ "causas_sistemicas": "Las características de rodadura desfavorables del tipo de locomotora (bastidor rígido, distancia corta entre ejes) no fueron tenidas en cuenta para su uso en circulación normal a velocidad máxima. El mismo defecto de vía reaparecía año tras año en el mismo lugar, indicando que las reparaciones no ofrecían una solución duradera. El registrador de a bordo estaba averiado, impidiendo obtener datos fiables sobre velocidad y otros parámetros.",
+ "recomendaciones": [
+  "Recomendación 2021/15T: Se recomienda a la Autoridad Ferroviaria Estatal (Noruega) que solicite a Grenland Rail AS que realice una evaluación de riesgos del uso de la locomotora V4 en cuanto a su tolerancia a los defectos de altura y a la vía desviada por el viento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-06-23",
+ "titulo_erail": "Train derailment, 23-06-20, Hjellum Rørosbanen (Norway)",
+ "ubicacion_erail": "Hjellum Rørosbanen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

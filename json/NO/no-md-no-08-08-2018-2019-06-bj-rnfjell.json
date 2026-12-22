@@ -1,0 +1,47 @@
+{
+ "id": "no-md-no-08-08-2018-2019-06-bj-rnfjell",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2018/NO 08.08.2018 2019-06 BjÃ¸rnfjell.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2019/06",
+ "titulo": "Incendio en una galería de nieve cerca de la estación de Bjørnfjell en la línea Ofotbanen, Noruega",
+ "fecha_suceso": "2018-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Bjørnfjell",
+  "provincia": null,
+  "pk": null,
+  "linea": "Ofotbanen",
+  "texto": "Galería de nieve en el tramo Bjørnfjell–Narvik"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Taraldsvik Maskin AS",
+  "LKAB"
+ ],
+ "resumen": "El 8 de agosto de 2018, una galería de nieve cercana a la estación de Bjørnfjell en la línea Ofotbanen se incendió hasta los cimientos. Un equipo de trabajo de Taraldsvik Maskin AS había realizado trabajos de mantenimiento y soldadura en el interior de la galería como parte de un proyecto de mantenimiento encargado por Bane NOR SF. No se adoptaron medidas de protección contra incendios adicionales ni se mantuvo una guardia contra incendios tras los últimos trabajos en caliente, tal y como exigía Bane NOR SF. El incendio fue detectado cuando un tren de mineral de LKAB pasó por la zona y el conductor percibió olor a humo.",
+ "causa_directa": "La causa más probable del incendio fueron los trabajos en caliente (soldadura) realizados en la galería de nieve. El principio de incendio no se detectó a tiempo debido a la falta de vigilancia contra incendios tras los últimos trabajos en caliente.",
+ "causas_sistemicas": "El riesgo de incendio en la galería de nieve de madera no había sido gestionado adecuadamente en la preparación del trabajo. El análisis de trabajo seguro (SJA) del contratista no incluía los trabajos en caliente en la galería de nieve. Bane NOR SF tuvo un seguimiento deficiente del cumplimiento por parte del contratista de los requisitos de protección contra incendios. El uso de análisis de trabajo seguro en el proyecto se vio condicionado por el trabajo rutinario y no funcionó según lo previsto.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2019/04T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Bane NOR SF que evalúe si los requisitos de seguridad contra incendios para los trabajos en caliente son eficaces, adecuados y verificables en los trabajos realizados por proveedores.",
+  "Recomendación JB n.º 2019/05T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Bane NOR SF que adopte medidas con el fin de aumentar la calidad del trabajo dedicado a los análisis de trabajo seguro de sus proveedores."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 68.4322887,
+ "lng": 18.0711464,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bjørnfjell",
+ "estacion": "Bjørnfjell"
+}

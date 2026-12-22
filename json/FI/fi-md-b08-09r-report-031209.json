@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-b08-09r-report-031209",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B08-09R-Report_031209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B8/2009R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en Seinäjoki (Teppo), Finlandia",
+ "fecha_suceso": "2009-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Etelä-Pohjanmaa",
+  "pk": null,
+  "linea": "Seinäjoki–Oulu",
+  "texto": "Paso a nivel de Teppo (Tepontie), vigilado, equipado con barreras semiautomáticas, en la zona residencial de Teppo, Seinäjoki"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 3 de diciembre de 2009 a las 4:05, un tren de pasajeros (número 274, locomotora eléctrica Sr1 y 16 vagones) en trayecto desde Kemijärvi hasta Helsinki colisionó con un automóvil Opel Vectra detenido entre las barreras del paso a nivel de Teppo en Seinäjoki. El conductor del automóvil, bajo los efectos del alcohol, había detenido el vehículo en el paso a nivel con intención suicida. El conductor falleció de forma inmediata; el automóvil quedó destrozado y el morro de la locomotora sufrió daños menores. El tren no descarriló.",
+ "causa_directa": "El tren embistió al automóvil que se encontraba detenido en el paso a nivel. El conductor había detenido el coche en el paso a nivel con intención suicida.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El paso a nivel fue cerrado al tráfico el 20 de junio de 2010 y tiene previsto construirse en su lugar un paso inferior como parte del proyecto de mejora del tramo Seinäjoki–Oulu.",
+ "fecha": "2009-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "gb-md-butterswood-25-06-2013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/Butterswood 25 06 2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2014",
+ "titulo": "Casi accidente entre tren de pasajeros y automóvil en el paso a nivel de Butterswood, North Lincolnshire",
+ "fecha_suceso": "2013-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "North Lincolnshire",
+  "pk": null,
+  "linea": "Ulceby Junction–Barton-on-Humber",
+  "texto": "Paso a nivel de Butterswood, vía «down» (hacia Barton-on-Humber), a unas 3 millas (4,8 km) de Ulceby y 6,5 millas (10,5 km) de Barton-on-Humber"
+ },
+ "entidades": [
+  "Network Rail",
+  "Northern Rail",
+  "First TransPennine Express",
+  "Northern Powergrid"
+ ],
+ "resumen": "Alrededor de las 07:35 h del 25 de junio de 2013, el tren de pasajeros 2F83 (servicio de las 07:00 h de Cleethorpes a Barton-on-Humber, un vehículo diésel clase 153) estuvo implicado en un casi accidente con un automóvil en el paso a nivel de Butterswood. El tren atravesó el paso a nivel con las barreras levantadas y las señales de tráfico rodado («wig-wags») apagadas, es decir, abierto al tráfico rodado, sin que se produjeran lesiones ni daños. El paso a nivel, del tipo ABCL (barreras automáticas monitorizado localmente), no funcionaba porque se había interrumpido el suministro eléctrico a su equipamiento, probablemente unas nueve horas antes, avería desconocida por todo el personal ferroviario. El conductor esperaba que el paso a nivel funcionara normalmente y no centró su atención en el indicador de paso a nivel (luz roja intermitente) hasta que ya era demasiado tarde para detener el tren.",
+ "causa_directa": "El conductor tenía la expectativa de que el paso a nivel funcionaría normalmente con la aproximación del tren y no centró su atención en la luz intermitente del indicador en el punto en que debía confirmar el correcto funcionamiento del paso a nivel, por lo que no advirtió a tiempo que seguía abierto al tráfico rodado.",
+ "causas_sistemicas": "El paso a nivel había perdido el suministro eléctrico (avería probablemente ocurrida nueve horas antes y desconocida por el personal ferroviario); no estaba protegido con equipamiento del sistema automático de aviso (AWS) pese a ser obligatorio según las normas; los arreglos de mantenimiento no garantizaban un funcionamiento fiable del equipamiento (incluidos sistemas UPS/baterías y protecciones eléctricas paralelas); el mal estado de los activos no se registraba formalmente en inspecciones, perdiéndose la detección de fallos repetidos; el material de instrucciones de First TransPennine Express no explicaba claramente el papel del conductor ante averías en este tipo de pasos a nivel; las investigaciones internas de la industria no involucraron a personal con la experiencia técnica necesaria.",
+ "recomendaciones": [
+  "Network Rail, en consulta con RSSB: revisar los factores humanos y técnicos de las indicaciones de los indicadores de paso a nivel para conductores en pasos a nivel ABCL y evaluar medios alternativos (auditivos y visuales) para indicar que el paso a nivel no ha funcionado, con un plan de mejoras basado en el riesgo.",
+  "Network Rail: revisar todos los tipos de pasos a nivel ABCL y mejorar la fiabilidad de sus suministros de energía, incluidos sistemas de protección paralelos (puestas a tierra múltiples y RCD), planes de mantenimiento y sustitución de baterías UPS y conocimiento de la antigüedad y vida útil de los UPS.",
+  "Network Rail: evaluar la viabilidad de la monitorización remota del estado del suministro eléctrico y de subsistemas clave en todos los pasos a nivel localmente monitorizados, para actuar rápidamente ante fallos (avisar a los conductores y enviar personal técnico).",
+  "First TransPennine Express (aplicable también a otros operadores): revisar y mejorar las técnicas de información y el material de directrices para conductores sobre el papel del conductor en pasos a nivel ABCL, la descripción de su funcionamiento, la práctica de gestión de fallos no anunciados (simulador o ejercicios de percepción de peligros en vídeo), material de presentación basado en el riesgo y la acción a tomar ante una luz roja intermitente al pasar la señal de restricción de velocidad especial."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El RAIB identificó además cuatro puntos de aprendizaje: provisión de AWS donde es obligatorio según las normas, registro del estado de los activos durante las inspecciones, almacenamiento y control de la antigüedad de baterías de repuesto, e implicación de personas con experiencia técnica relevante en las investigaciones de la industria.",
+ "fecha": "2013-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

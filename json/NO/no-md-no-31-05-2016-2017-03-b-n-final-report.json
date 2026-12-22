@@ -1,0 +1,46 @@
+{
+ "id": "no-md-no-31-05-2016-2017-03-b-n-final-report",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2016/NO 31.05.2016 2017-03 BÃ¸n Final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/03",
+ "titulo": "Descarrilamiento de tren de mercancías al norte de la estación de Bøn en la línea Hovedbanen (Noruega)",
+ "fecha_suceso": "2016-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bøn",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hovedbanen",
+  "texto": "Justo al norte de la estación de Bøn, en una curva de la línea principal"
+ },
+ "entidades": [
+  "Green Cargo AB",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 31 de mayo de 2016, el tren de mercancías 5242 de Green Cargo AB descarriló debido a un alabeo térmico de la vía justo al norte de la estación de Bøn en la línea Hovedbanen. Los cuatro vagones traseros descarrilaron total o parcialmente, con graves daños tanto en el material rodante como en la infraestructura. La sección estuvo cerrada para reparaciones durante cuatro semanas. El suceso se produjo el primer día caluroso de 2016, lo que contribuyó al pandeo de la vía soldada continuamente.",
+ "causa_directa": "Alabeo térmico (pandeo) de la vía en una curva, agravado por tensiones de presión no controladas en el raíl soldado continuamente y un defecto de vía desarrollado con el tiempo que no fue corregido.",
+ "causas_sistemicas": "Bane NOR no tenía un control suficiente de las tensiones de presión en la vía. No se corrigieron los defectos de vía registrados en mediciones anteriores a tiempo. La evaluación de riesgos previa a los trabajos de instalación del canal de cables no contempló la antigüedad de la infraestructura, la curvatura, la falta de fijación permanente de la vía, la mayor insolación por eliminación de vegetación ni el debilitamiento de la estabilidad lateral. El panorama de riesgo global del tramo no era suficientemente conocido y gestionado en relación con los trabajos realizados el año anterior.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2017/03T: Se recomienda a la Autoridad Ferroviaria Noruega que solicite a Bane NOR SF que revise y mejore los mecanismos de control destinados a garantizar que las correcciones de vía se lleven a cabo y se documenten.",
+  "Recomendación JB n.º 2017/04T: Se recomienda a la Autoridad Ferroviaria Noruega que solicite a Bane NOR SF que refuerce el proceso para lograr una comprensión compartida del riesgo en la interfaz entre el trabajo basado en proyectos y la explotación diaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-05-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2922959,
+ "lng": 11.2126249,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bøn",
+ "estacion": "Bøn"
+}

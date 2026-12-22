@@ -1,0 +1,37 @@
+{
+ "id": "hu-md-hu-6352-2020-0987-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6352- 2020-0987-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0987-5",
+ "titulo": "Colisión entre trenes de mercancías por rebasamiento de señal de bloqueo en Ferencváros - Kelenföld (Hungría)",
+ "fecha_suceso": "2020-10-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ferencváros - Kelenföld",
+  "texto": "Rebasamiento de la señal de bloqueo 83a, a unos metros detrás de la señal"
+ },
+ "entidades": [
+  "METRANS Danubia Kft."
+ ],
+ "resumen": "El tren de mercancías nº 42000-1 rebasó la señal de bloqueo 83a en situación de peligro a 28 km/h y colisionó con el tren de mercancías nº 47141 que se encontraba delante. Los dos coches articulados traseros del tren delantero descarrilaron como consecuencia del impacto. No hubo heridos. La causa principal fue que el maquinista del tren 42000-1 gestionó inadecuadamente un mensaje de error que apareció en la pantalla de la locomotora, lo que le distrajo y le impidió ver la señal en peligro y al tren detenido.",
+ "causa_directa": "El maquinista no aplicó el freno en el momento oportuno porque no revisó la señal a la que se aproximaba, ya que estaba ocupado gestionando un mensaje de error que había aparecido en la pantalla cuando debería haber estado preparado para detener el tren.",
+ "causas_sistemicas": "El sistema de control de tren i9n utilizado no es adecuado para evitar casos similares. El uso de bloques cortos aumenta el riesgo de colisión en los casos de rebasamiento de señal. El mensaje de error era frecuente, de lenguaje complicado y podía requerir reiniciar la locomotora, generando estrés en el maquinista.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El CI no encontró motivos para emitir recomendaciones de seguridad. METRANS Danubia Kft. proporcionó formación extraordinaria al conductor y formación interna a todos los maquinistas sobre priorización de tareas durante el servicio.",
+ "fecha": "2020-10-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

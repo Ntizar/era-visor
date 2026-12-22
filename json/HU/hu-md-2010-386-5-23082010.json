@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2010-386-5-23082010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-386-5-23082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-386-5",
+ "titulo": "Colisión entre tren n.º 6203 y carruaje de caballos en paso a nivel AS 2382, Apafa–Hajdúhadház",
+ "fecha_suceso": "2010-08-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "2382",
+  "linea": "línea n.º 100",
+  "texto": "Paso a nivel AS 2382 entre las estaciones de Apafa y Hajdúhadház, vía doble, trazado recto"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 23 de agosto de 2010, el tren regional de viajeros n.º 6203 colisionó con un carruaje tirado por caballos en el paso a nivel AS 2382, entre las estaciones de Apafa y Hajdúhadház. El conductor del carruaje y su acompañante fallecieron en el acto, al igual que los dos caballos. El maquinista percibió el carruaje a unos 180-200 m del paso a nivel y activó el freno de emergencia, pero no pudo evitar la colisión. La locomotora quedó fuera de servicio y el carruaje quedó destruido.",
+ "causa_directa": "El conductor del carruaje no tuvo en cuenta las luces rojas intermitentes del semáforo del paso a nivel y entró igualmente en el mismo, a pesar de que la señal era visible desde 85 metros de distancia.",
+ "causas_sistemicas": "El conductor del carruaje se encontraba en el límite entre una intoxicación alcohólica leve y moderada, lo que disminuyó considerablemente su atención y vigilancia. El edificio de explotación situado junto al paso a nivel dificulta o imposibilita la detección del tren que se aproxima durante un tramo de la aproximación, aunque no afecta a la visibilidad de la señal del semáforo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

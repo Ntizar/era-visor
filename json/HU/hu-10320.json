@@ -1,0 +1,39 @@
+{
+ "id": "hu-10320",
+ "pais": "HU",
+ "erail_id": "HU-10320",
+ "md_es": "md-es/HU/2022/HU-10320 - 2022-1151-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-1151-5",
+ "titulo": "Colisión y descarrilamiento de tren de pasajeros en paso a nivel sin protección entre Galgamácsa y Aszód",
+ "fecha_suceso": "2022-10-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Aszód - Galgamácsa",
+  "texto": "Paso a nivel sin protección en la Sección 57 entre las estaciones de Galgamácsa y Aszód"
+ },
+ "entidades": [
+  "MÁV (inferido por referencia a IC y trenes húngaros)"
+ ],
+ "resumen": "El 14 de octubre de 2022, el tren de pasajeros nº 35517 que viajaba de Balassagyarmat a Aszód colisionó con un tractor con semirremolque que transportaba estiércol de ganado en un paso a nivel sin protección entre Galgamácsa y Aszód. La colisión provocó que el tren automotor descarrilara con dos ejes y luego volviera a la vía con un eje. La causa directa fue que el conductor del vehículo entró en la línea ferroviaria sin detenerse ni comprobar la aproximación del tren.",
+ "causa_directa": "El conductor del vehículo por carretera entró en la línea ferroviaria sin detenerse, sin escanear previamente la aproximación del tren.",
+ "causas_sistemicas": "El servicio de mantenimiento de vía no pudo garantizar plenamente que los triángulos de visibilidad reducida se mantuvieran despejados; el tren automotor serie 0117 es propenso a descarrilar en caso de colisión con vehículo por carretera; la posibilidad de escapar del vehículo ferroviario está limitada; limitación de plantilla para tareas de mantenimiento distintas de averías.",
+ "recomendaciones": [
+  "El IC confirma la Recomendación de Seguridad nº BA2022-0381-5-03 relativa a las salidas de emergencia, emitida el 4 de octubre de 2022."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 5,
+ "notas": "El IC no emite nueva recomendación de seguridad para este incidente. Tras el suceso, el gestor de infraestructura despejó los triángulos de visibilidad del paso a nivel. Se señala que un componente del abridor de puertas instalado durante reparaciones es aún menos seguro que el original.",
+ "fecha": "2022-10-14",
+ "titulo_erail": "Level crossing accident, 14/10/2022, Iklad (Hungary)",
+ "ubicacion_erail": "Iklad",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

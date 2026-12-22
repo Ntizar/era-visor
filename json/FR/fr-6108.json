@@ -1,0 +1,44 @@
+{
+ "id": "fr-6108",
+ "pais": "FR",
+ "erail_id": "FR-6108",
+ "md_es": "md-es/FR/2019/FR-6108 - Rapport_BEATT_2019_14 - Boulzicourt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2019-14",
+ "titulo": "Colisión entre un tren exprés regional y un conjunto rodante rebajado en el paso a nivel n.º 70 de Boulzicourt (08)",
+ "fecha_suceso": "2019-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ardennes (08)",
+  "pk": null,
+  "linea": "Charleville-Mézières–Reims",
+  "texto": "Paso a nivel n.º 70 en el municipio de Boulzicourt, equipado con señalización automática luminosa y sonora con dos semibarreras (SAL 2)"
+ },
+ "entidades": [
+  "SNCF Voyageurs",
+  "SNCF Réseau",
+  "EPSF"
+ ],
+ "resumen": "El 16 de octubre de 2019, el Tren Exprés Regional n.º 840 808 procedente de Charleville-Mézières chocó contra un conjunto rodante rebajado detenido en el paso a nivel n.º 70 de Boulzicourt. El TER circulaba a 120 km/h y descarriló sin volcar; 11 ocupantes resultaron levemente heridos, al igual que el conductor del convoy excepcional. La causa directa fue la detención del convoy rebajado en el paso a nivel por su conductor para bajar de la cabina y maniobrar los sistemas hidráulicos del semirremolque.",
+ "causa_directa": "Detención del convoy excepcional rebajado en el paso a nivel por parte de su conductor, que bajó de su cabina para maniobrar los sistemas hidráulicos del semirremolque con el fin de aumentar la distancia al suelo del convoy.",
+ "causas_sistemicas": "El conductor del convoy excepcional y el del vehículo piloto no prepararon, ni solicitaron autorización, ni reconocieron, ni siguieron un itinerario adaptado para un convoy con tales características. El conductor no aumentó aguas arriba del PN la distancia al suelo al máximo de sus capacidades. La organización, preparación y realización del transporte excepcional fueron deficientes por falta de herramientas adaptadas y de cumplimiento de las normas del Código de la Circulación. El conductor del vehículo piloto era de nacionalidad alemana, ajeno al idioma y procedimientos franceses.",
+ "recomendaciones": [
+  "R1 – Dirigida a la delegación de seguridad vial (DSR): actualizar las coordenadas de los gestores a avisar antes del paso del convoy; mostrar únicamente las prescripciones generales y particulares asociadas a cada sección visualizada; realizar una calculadora de itinerarios adaptada a los convoyes excepcionales que identifique los puntos singulares a atravesar, en particular los pasos a nivel.",
+  "Invitación a los gestores de infraestructuras viarias y de obras: transmitir a la DSR los datos de contacto actualizados a los que deben remitirse los transportistas de convoyes excepcionales, priorizando datos genéricos como direcciones de correo electrónico de unidad.",
+  "Invitación a la dirección general de infraestructuras, transportes y mar, en coordinación con la DSR: presentar a las organizaciones profesionales del transporte por carretera y organismos de formación el retorno de experiencia de este accidente, en particular el uso del teléfono de alerta en caso de emergencia en el paso a nivel.",
+  "R2 – Dirigida a SNCF-Voyageurs (SNCF-V): estudiar la viabilidad de implantar, a bordo de los trenes AGC, un sistema autónomo en energía y automático que active y emita una alerta destinada al centro operacional de gestión de la circulación (COGC) cuando un tren sufra un choque, a fin de adaptar las circulaciones de los trenes circundantes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-10-16",
+ "titulo_erail": "Level crossing accident, 16/10/2019, Boulzicourt",
+ "ubicacion_erail": "Boulzicourt",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

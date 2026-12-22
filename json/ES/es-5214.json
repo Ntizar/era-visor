@@ -1,0 +1,40 @@
+{
+ "id": "es-5214",
+ "pais": "ES",
+ "erail_id": "ES-5214",
+ "md_es": "md-es/ES/2016/ES 04.11.2016 180322161104IFSN_CIAF_CHESTE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0056/2016",
+ "titulo": "Incendio en coche de cola del tren de cercanías 24443 por pérdida de gasóleo en la estación de Cheste (Valencia)",
+ "fecha_suceso": "2016-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Cheste",
+  "provincia": "Valencia",
+  "pk": null,
+  "linea": "310 Aranjuez a Valencia – La Font de Sant Lluís",
+  "texto": "Entre las señales R2 y E2 de la estación de Cheste, tramo Valencia Sant Isidre - Buñol"
+ },
+ "entidades": [
+  "Renfe Viajeros"
+ ],
+ "resumen": "El 4 de noviembre de 2016 a las 20:45 h, el tren de cercanías 24443 de Renfe Viajeros, procedente de Valencia Nord con destino Buñol, se detiene entre las señales R2 y E2 de la estación de Cheste tras detectar el maquinista un incendio en el coche de cola. El maquinista intentó sofocar el fuego con los extintores de dotación sin conseguirlo; un vecino logró apagarlo parcialmente con su propio extintor, pero se reactivó. Los nueve viajeros bajaron del tren y se dirigieron a pie a la estación sin resultar heridos. El incendio fue extinguido definitivamente por los bomberos a las 22:06 h.",
+ "causa_directa": "Fallo técnico del material rodante: la presunta causa inicial fue la pérdida de un tornillo de sujeción de una brida que fijaba un tubo de alimentación, lo que provocó la pérdida de gasóleo en el motor M2 del coche 502, originando el incendio.",
+ "causas_sistemicas": "Existencia de múltiples sucesos repetitivos relacionados con incendios y pérdidas de gasóleo en material de la serie 592, principalmente en la zona de Levante, sin que se hubieran adoptado medidas totalmente eficaces. Además, no se comunicó al centro de gestión ni a la empresa de mantenimiento la anomalía (pérdida de gasóleo) detectada por un maquinista el día anterior, incumpliéndose el procedimiento RV-SGS-PE-SPG-14.",
+ "recomendaciones": [
+  "56/16-1: Insistir en la formación de maquinistas en la necesidad de comunicar al centro de gestión correspondiente cualquier anomalía detectada en el material, en cumplimiento del procedimiento RV-SGS-PE-SPG-14. Destinatario: Renfe Viajeros.",
+  "56/16-2: Profundizar en el análisis de las anomalías que provocan pérdidas de combustible en este tipo de material rodante (592) con el fin de adoptar medidas adicionales (a las ya tomadas en 2012) que minimicen su número. Destinatario: Renfe Viajeros."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-11-04",
+ "titulo_erail": "Fire in RS, 04-11-16, Cheste station (Valencia) (Spain)",
+ "ubicacion_erail": "Cheste station (Valencia)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

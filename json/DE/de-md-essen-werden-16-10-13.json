@@ -1,0 +1,43 @@
+{
+ "id": "de-md-essen-werden-16-10-13",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Essen-Werden_16-10-13.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-10/121-3323",
+ "titulo": "Colisión entre tren S-Bahn y tren de bloqueo durante obras en Essen-Werden",
+ "fecha_suceso": "2013-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Essen-Werden",
+  "provincia": null,
+  "pk": "24,85",
+  "linea": "tramo Essen-Stadtwald–Essen-Werden",
+  "texto": "Agujero 832, aguja de desvío 833/832, andén 1 de Essen-Werden"
+ },
+ "entidades": [
+  "Loco Logistik & Consulting AG",
+  "DB Regio AG"
+ ],
+ "resumen": "El 16.10.2013 sobre las 00:10 h, el tren S-Bahn 31648 colisionó con el tren de bloqueo (Sperrfahrt) 91976 que se encontraba parado en la aguja 832 de Essen-Werden. El suceso ocurrió durante unas obras de construcción entre Essen-Stadtwald y Essen-Werden, donde la vía principal había sido cerrada y los trenes de trabajo circulaban mediante órdenes de bloqueo. El conductor del tren de bloqueo no respetó la señal de límite de la aguja 832 y continuó más allá de lo autorizado.",
+ "causa_directa": "El tren de bloqueo 91976 no se detuvo antes de la señal de límite de la aguja 832, quedando obstruido en el punto de cruce por donde transitaba el tren S-Bahn 31648. La oscuridad y la curva larga hacia la derecha dificultaron la visibilidad de la aguja para el conductor.",
+ "causas_sistemicas": "Deficiencias en la planificación de las obras de construcción (no se bloqueó la vía más allá de la aguja 832 ni se instaló señal de parada de guardia). Múltiples errores de comunicación entre el jefe de tráfico y los conductores. Falta de claridad sobre la diferencia entre trenes de bloqueo y trenes de conducción en vía de construcción. Instrucciones verbales incompletas o contradictorias. El puesto de protección contra descarrilamientos (Flapo) no impidió la continuación del viaje pese a haber notificado al Fdl.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3862577,
+ "lng": 6.9976889,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Essen-Werden",
+ "estacion": "Essen-Werden"
+}

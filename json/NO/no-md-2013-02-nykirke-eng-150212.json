@@ -1,0 +1,42 @@
+{
+ "id": "no-md-2013-02-nykirke-eng-150212",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2012/2013_02_Nykirke_eng-150212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/02",
+ "titulo": "Descarrilamiento del tren 12926 cerca de la estación de Nykirke, línea de Vestfold, el 15 de febrero de 2012",
+ "fecha_suceso": "2012-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nykirke",
+  "provincia": null,
+  "pk": "92.14",
+  "linea": "Línea de Vestfold",
+  "texto": "Entre las estaciones de Skoppum y Holmestrand, PK 92.14, dirección norte"
+ },
+ "entidades": [
+  "NSB AS",
+  "Stadler Bussnang AG",
+  "Stadler Rail AG",
+  "Mitron"
+ ],
+ "resumen": "El 15 de febrero de 2012 a las 10:30, el tren 12926 (unidad múltiple NSB Tipo 74) descarriló cerca de la estación de Nykirke en la línea de Vestfold, con dirección norte. El tren formaba parte del proceso de rodaje y entrega al operador NSB AS desde el fabricante Stadler Bussnang AG. Una persona resultó gravemente herida y otras tres sufrieron lesiones leves. Los cinco vagones quedaron completamente destruidos. La causa inmediata fue que el tren circulaba a exceso de velocidad al pasar un tramo con restricción de 130 a 70 km/h.",
+ "causa_directa": "El tren circulaba a demasiada velocidad en el tramo de vía en cuestión. El maquinista había pasado por alto un aviso de reducción de velocidad de 130 a 70 km/h e inició la frenada demasiado tarde.",
+ "causas_sistemicas": "La mayor parte de la red ferroviaria noruega no está equipada con ningún tipo de control de velocidad capaz de impedir que un tren supere la velocidad de la línea. Las nuevas Normas de Conductores de Tren introdujeron nuevos requisitos de seguimiento y control de los conocimientos del personal sobre la línea, pero aún no se habían implantado plenamente. La reestructuración de NSB AS en 2011 no se había implantado en las entidades operativas de la organización.",
+ "recomendaciones": [
+  "A la NNNRA: estudiar la posibilidad de introducir barreras suficientes para prevenir accidentes por exceso de velocidad, en ausencia de Control Automático Total de Trenes (FATC), identificando los lugares donde una reducción rápida de velocidad pueda representar un peligro e implantando barreras para prevenir tales accidentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

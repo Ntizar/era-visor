@@ -1,0 +1,47 @@
+{
+ "id": "de-md-untersuchungsbericht-20150504-eilenburg",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Untersuchungsbericht 20150504 Eilenburg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-05/002-3323",
+ "titulo": "Descarrilamiento del vagón 11 del DGS 95495 en el desvío 114 de la estación de Eilenburg por desprendimiento de aro de rueda",
+ "fecha_suceso": "2015-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eilenburg",
+  "provincia": null,
+  "pk": "19,900",
+  "linea": "VzG 6825 (de y hacia Lüptitz)",
+  "texto": "Desvío 114, corazón de la aguja, vía 3, conexión de línea hacia Lüptitz"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Eisenbahn-Bau- und Betriebsgesellschaft Pressnitztalbahn mbH (PRESS)"
+ ],
+ "resumen": "Durante la circulación del tren de mercancías DGS 95495 desde la estación de Eilenburg hacia la conexión de línea de las Sächsische Quarzporphyr-Werke GmbH en Lüptitz, descarriló el eje trasero del vagón 11 en el desvío 114. La causa fue el desprendimiento de un aro de rueda debido a un abombamiento favorecido por el bajo espesor del aro y la solicitación térmica de los frenados. Se produjeron daños materiales en la superestructura y la tecnología de mando y seguridad a lo largo de unos 300 m, con un coste aproximado de 94.000 euros. No hubo personas heridas.",
+ "causa_directa": "Dos bandas de rueda flojas en el eje trasero del vagón 11. Un aro se había deslizado del cuerpo de la rueda debido a un abombamiento favorecido por el bajo espesor del aro (próximo al límite de desgaste) y la menor resistencia del material, impidiendo que se mantuviera la medida de vía.",
+ "causas_sistemicas": "El espesor del aro estaba próximo al límite de desgaste y el material del rin presentaba menor resistencia. La prueba no destructiva de espesores de aros por ultrasonido solo se realizaba a los 6 años de revisión, sin inspecciones intermedias específicas. La documentación de los talleres no reflejaba la calidad del control del límite de desgaste del espesor del aro. El perito señala la necesidad de regular el AVV respecto al código de avería para ruedas con sobrecarga térmica, la obligación de desmontar juegos de ruedas ante indicios de sobrecarga térmica y el aumento de la medida mínima de espesor del aro.",
+ "recomendaciones": [
+  "Designación de un código de avería para ruedas con neumático con sobrecarga térmica (destinatario: regulador del AVV)",
+  "En vagones con ruedas con neumático donde se detecten sobrecargas térmicas del aro o marcas de control no claramente apreciables, deben desmontarse los juegos de ruedas y examinarse completamente conforme a criterios de evaluación ampliados, incluida prueba por ultrasonido (destinatario: regulador del AVV)",
+  "Aumento de la medida mínima para el espesor del aro (destinatario: regulador del AVV)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-05-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4518015,
+ "lng": 12.6368329,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Eilenburg",
+ "estacion": "Eilenburg"
+}

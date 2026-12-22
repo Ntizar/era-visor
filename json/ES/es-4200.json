@@ -1,0 +1,40 @@
+{
+ "id": "es-4200",
+ "pais": "ES",
+ "erail_id": "ES-4200",
+ "md_es": "md-es/ES/2014/ES 02.09.2014 -140902-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0051/2014",
+ "titulo": "Descarrilamiento de tren de mercancías entre Unquera (Cantabria) y Colombres (Asturias) por defectos en geometría de vía",
+ "fecha_suceso": "2014-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Unquera",
+  "provincia": "Asturias",
+  "pk": "451+557",
+  "linea": "RAM 770 Santander – Oviedo",
+  "texto": "Plena vía, PK 451+557, entre la estación de Unquera (Cantabria) y el apeadero de Colombres (Asturias), municipio de Ribadedeva, sentido Oviedo–Unquera"
+ },
+ "entidades": [
+  "Renfe Mercancías",
+  "Adif"
+ ],
+ "resumen": "El 2 de septiembre de 2014 a las 21:11 h, el tren de mercancías 9656 de Renfe Mercancías, procedente de Santander con destino El Berrón, descarriló en el PK 451+557 de la línea RAM 770 Santander–Oviedo. Descarrilaron los dos bogies traseros de ambas locomotoras por remonte del carril, recorriendo el tren 107 metros descarrilado hasta detenerse en el PK 451+450. No hubo víctimas mortales ni heridos. La zona contaba con una limitación temporal de velocidad a 30 km/h por deformación de la vía e inestabilidad de plataforma.",
+ "causa_directa": "El accidente se produjo por la existencia de defectos en la geometría de la vía, concretamente alabeos, ocasionados por un drenaje insuficiente de la plataforma.",
+ "causas_sistemicas": "En la zona del accidente estaba establecida una LTV a 30 km/h por deformación de la vía por inestabilidad de la plataforma. Las labores de mantenimiento no fueron suficientes para restablecer las condiciones adecuadas de circulación que llevase a la supresión de la LTV.",
+ "recomendaciones": [
+  "51/14-1: Destinatario AESF, implementador Adif (RAM). Impulsar la ejecución del proyecto «Segunda intervención en refuerzo de asentamientos Colombres» con el objeto de restablecer las condiciones normales de circulación. Mientras tanto se deberá mantener la pertinente LTV y las visitas de inspección al tramo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-09-02",
+ "titulo_erail": "Train derailment, 02-09-14, Between Unquera and Colombres stations (Cantabria) (Spain)",
+ "ubicacion_erail": "Between Unquera and Colombres stations (Cantabria)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

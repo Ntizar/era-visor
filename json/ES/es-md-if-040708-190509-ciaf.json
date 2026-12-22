@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-040708-190509-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-040708-190509-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0040/2008",
+ "titulo": "Conato de colisión entre tren de cercanías y tren de mercancías en la entrada sur de la estación de Sant Celoni",
+ "fecha_suceso": "2008-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sant Celoni",
+  "provincia": "Barcelona",
+  "pk": "156,9",
+  "linea": "270 Portbou Cerbere-Barcelona Sant Andreu Comtal",
+  "texto": "P.K. 156,9 a la entrada sur (lado Barcelona) de la estación de Sant Celoni, tramo Granollers Centre-Sant Celoni"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 4 de julio de 2008 a las 21:59, el tren de cercanías 25461 procedente de Llinars del Vallés accedió al cantón donde se encontraba detenido el tren de mercancías 91361, produciéndose un conato de colisión en la entrada sur de la estación de Sant Celoni. En ese momento se estaban realizando trabajos de sustitución del enclavamiento eléctrico de la estación por uno electrónico y del BAD con CTC por BAB con CTC entre Sant Celoni y Riells i Viabrea-Breda. La señal de avanzada presentaba indicación de anuncio de parada (amarillo) cuando el circuito de vía que protegía estaba ocupado por el tren detenido, debido a una manipulación errónea durante los trabajos.",
+ "causa_directa": "Incumplimiento de lo establecido en la Consigna ATO nº 91-CTO nº 92, punto 2.3, párrafo 11, relativo al levante eléctrico de los nuevos circuitos de vía y la modificación de señales afectadas mientras no estén reajustados eléctricamente, lo que posibilitó que la señal de avanzada mostrase anuncio de parada con el circuito de vía ocupado.",
+ "causas_sistemicas": "Falta de coordinación entre los distintos departamentos y personas implicadas en la ejecución de los trabajos y los responsables del mantenimiento de la circulación. La consigna reguladora no especificaba claramente quién era el único interlocutor con el Jefe de Circulación ni cómo se aseguraba la coordinación. No se encontraba ninguna persona de Adif supervisando el trabajo en la cabina del enclavamiento en el momento del incidente.",
+ "recomendaciones": [
+  "40/08-1 (Adif): Las consignas para trabajos de gran envergadura en instalaciones de seguridad deben especificar claramente quién es la única persona responsable de las comunicaciones con el Jefe de Circulación, estableciendo la forma de informarle sobre las instalaciones afectadas y las limitaciones en la explotación.",
+  "40/08-2 (Adif): Estos trabajos deben programarse en bandas de mantenimiento o contemplarse la supresión total del tráfico en el trayecto afectado; si no es posible, debe establecerse el Bloqueo Telefónico para garantizar un único tren en el trayecto.",
+  "40/08-3 (Adif): Los distintos departamentos participantes deben elaborar un protocolo común de actuación que garantice la perfecta coordinación de las actividades y la cadena de transmisión de órdenes entre el interlocutor responsable de la comunicación con el Jefe de Circulación y los equipos de trabajo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

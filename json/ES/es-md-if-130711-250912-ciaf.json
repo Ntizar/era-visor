@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-130711-250912-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-130711-250912-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0044/2011",
+ "titulo": "Descarrilamiento de tren de mercancías entre las estaciones de Teruel y Caparrates (Teruel)",
+ "fecha_suceso": "2011-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Caparrates",
+  "provincia": "Teruel",
+  "pk": "137+810",
+  "linea": "610 Sagunto – Bif. Teruel",
+  "texto": "Plena vía entre las estaciones de Teruel y Caparrates, tramo en curva a la izquierda de 300 m de radio y rampa de 21,5 milésimas, sentido Caparrates"
+ },
+ "entidades": [
+  "Logitren",
+  "Adif",
+  "Ben Trade Cables Ibérica S.A.",
+  "JCV Intercontainer"
+ ],
+ "resumen": "El 13 de julio de 2011 a las 21:45, el tren de mercancías 97845 de Logitren, con una locomotora 335 y 28 plataformas cargadas con contenedores, descarriló en el PK 137+810 de la línea 610 Sagunto–Bif. Teruel, entre las estaciones de Teruel y Caparrates. El descarrilamiento se inició en la rueda derecha del primer eje del 9º vagón, que circuló descarrilado durante 3,29 km hasta impactar contra el cruzamiento de la aguja A2 de la estación de Caparrates, provocando la rotura del cambio y el descarrilamiento de los vagones 7º, 8º, 9º y 10º. No se produjeron daños personales.",
+ "causa_directa": "Confluencia de hechos que ocasionaron el remonte y posterior descarrilamiento de la rueda derecha del primer eje del vagón 9º: mal estado de la vía con fuertes alabeos y baches, indicios de inadecuada estiba de la carga, y condiciones desfavorables del trazado (curva de 300 m de radio y rampa de 21,5 milésimas).",
+ "causas_sistemicas": "Estado deficiente de la vía con alabeos y baches que motivaba limitación temporal de velocidad a 30 km/h. Estiba del contenedor no conforme a la norma técnica de BTC Ibérica, con falta de calces y distribución no uniforme de la carga.",
+ "recomendaciones": [
+  "Ben Trade Cables Ibérica S.A.: Cumplir estrictamente la «Instrucción Técnica de Carga de Contenedores» elaborada por la propia Ben Trade Ibérica S.A."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

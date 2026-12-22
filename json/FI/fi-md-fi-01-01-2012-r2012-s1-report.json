@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-fi-01-01-2012-r2012-s1-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2012/FI 01.01.2012 R2012_S1_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2012-S1",
+ "titulo": "Investigación temática sobre los accidentes en pasos a nivel ocurridos en Finlandia en 2012",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Diversos pasos a nivel de Finlandia"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto (Agencia de Transporte)",
+  "Traficom"
+ ],
+ "resumen": "En 2012 se produjeron 51 accidentes en pasos a nivel en Finlandia, un 30% por encima de la media de los cinco años anteriores. Seis personas murieron y seis resultaron gravemente heridas. Todos los accidentes con lesiones graves ocurrieron en tráfico ferroviario de alta velocidad (80–140 km/h). Más de un tercio de los accidentes se produjo durante maniobras en zonas portuarias e industriales. Un quinto de los accidentes fue colisión lateral de vehículo de motor con vehículo ferroviario, causada principalmente por deslizamiento sobre superficie resbaladiza.",
+ "causa_directa": "En pasos a nivel sin dispositivos de aviso y sin señal STOP, el 75% de los accidentes fue causado por observación o evaluación insuficiente de la situación por parte del conductor del vehículo, y el 20% por velocidad excesiva y consiguiente deslizamiento sobre la vía. En pasos a nivel con señal STOP, la mitad de los accidentes se debió al incumplimiento de la obligación de detenerse.",
+ "causas_sistemicas": "La normativa vigente no define de forma unívoca el uso de la señal STOP en los pasos a nivel. No existe una partida presupuestaria específica para la eliminación y protección de pasos a nivel. El 78% de los 3 581 pasos a nivel existentes carecía de dispositivos de aviso. No hay una estrategia única y vigente de pasos a nivel.",
+ "recomendaciones": [
+  "Se recomienda a la Autoridad de Seguridad del Transporte que facilite la implantación de dispositivos de aviso de bajo coste y que asegure que la Autoridad de Transporte continúe con su investigación sobre la idoneidad de dichos dispositivos y proceda a implantarlos (nueva recomendación).",
+  "S309: Debería elaborarse una nueva estrategia para mejorar la seguridad en los pasos a nivel y, sobre la base de dicha estrategia, redactarse un plan concreto que incluya disposiciones de financiación (reiterada).",
+  "S315: Deberían elaborarse instrucciones claras sobre los límites de velocidad del tráfico rodado y el uso de la señal STOP en los pasos a nivel (reiterada)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

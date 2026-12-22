@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-fi-21-09-2017-r2017-02-safety-recommendations",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 21.09.2017 R2017-02 SAFETY RECOMMENDATIONS.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Recomendaciones de seguridad del informe finlandés sobre maniobras ferroviarias con control de radio",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Agencia Finlandesa de Seguridad del Transporte (Trafi)",
+  "Autoridad de Investigación de Seguridad de Finlandia",
+  "Centro de Respuesta a Emergencias"
+ ],
+ "resumen": "El texto corresponde al capítulo de recomendaciones de seguridad de un informe de la Autoridad de Investigación de Seguridad de Finlandia. Se abordan diversas deficiencias en la formación de jefes de maniobras, la supervisión de competencias, las herramientas didácticas, los procedimientos de cambio de vía en estaciones de clasificación, el retardo del sistema de control de radio para el frenado de emergencia, la falta de supervisión de los sistemas de gestión de seguridad, el desconocimiento de las rutas de servicio de emergencia y la ausencia de numeración de vías en estaciones de clasificación.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la supervisión de la orientación laboral y verificación de competencias de aprendices; falta de formación en simuladores para equipos de radio; ausencia de instrucciones escritas para cambios de vía en estaciones de clasificación; retardo del sistema de control de radio sin botón de parada de emergencia dedicado; falta de cultura de reporte de casi accidentes por temor a sanciones; sistemas de gestión de seguridad sin supervisión práctica; rutas de emergencia desconocidas por el centro de respuesta; vías sin numeración visible en estaciones de clasificación.",
+ "recomendaciones": [
+  "[2018-S14] A la Agencia Finlandesa de Seguridad del Transporte: asegurarse de que los métodos de verificación de competencias son suficientes y se comunican correctamente al aprobar sistemas de gestión de seguridad.",
+  "[2018-S15] A los centros de formación del sector ferroviario: incluir la formación en simulador en el programa de formación para jefes de maniobras, permitiendo practicar con diferentes tipos de equipos de comunicación por radio.",
+  "[2018-S16] A la Agencia Finlandesa de Transporte: elaborar instrucciones escritas para los cambios de vía en estaciones de clasificación y asegurar que los operadores actúen de acuerdo con ellas.",
+  "[2018-S17] A la Agencia Finlandesa de Seguridad del Transporte (Trafi): exigir que las unidades de control de radio utilizadas para maniobras dispongan de un botón de parada de emergencia separado y sin retardo.",
+  "[2018-S18] A la Agencia Finlandesa de Seguridad del Transporte: comenzar la supervisión de la implementación práctica de los sistemas de gestión de seguridad, entrevistando a empleados seleccionados al azar.",
+  "[2018-S19] Al Centro de Respuesta a Emergencias: añadir a su sistema las rutas de servicio de emergencia numeradas para las estaciones de clasificación e instruir a los oficiales de guardia para localizar accidentes principalmente a través de dichas rutas.",
+  "[C10/2003R/S194] A la Agencia Finlandesa de Transporte: equipar las vías de las estaciones de clasificación con placas de número (recomendación abierta con estado 'No se va a implementar')."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

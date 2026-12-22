@@ -1,0 +1,41 @@
+{
+ "id": "de-6237",
+ "pais": "DE",
+ "erail_id": "DE-6237",
+ "md_es": "md-es/DE/2020/DE-6237 - 164_Muellheim_Baden_-_Schliengen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-04/003-3323",
+ "titulo": "Colisión de tren con elemento del puente SÜ Fischerpfad caído sobre la vía, Müllheim (Baden) – Schliengen",
+ "fecha_suceso": "2020-04-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Müllheim (Baden) – Schliengen",
+  "provincia": null,
+  "pk": "240,15",
+  "linea": "Rheintalstrecke (línea 4000)",
+  "texto": "PK 240,15, bajo el paso superior antiguo SÜ Fischerpfad"
+ },
+ "entidades": [
+  "DB",
+  "Betra",
+  "SBB Cargo Deutschland GmbH"
+ ],
+ "resumen": "El 2 de abril de 2020, durante la noche, un tren de mercancías DGS 43635 colisionó a 78 km/h contra un elemento del puente de la antigua paso superior (SÜ) Fischerpfad que cayó sobre la vía ferroviaria. La caída fue provocada por la falla del anclaje de tacos de la protección contra vuelco, originada por errores en la planificación y ejecución de las obras de desmontaje del puente. El maquinista inició la frenada relativamente tarde, concentrado en la avería de la catenaria y las alertas del vehículo. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "La caída de un elemento del puente de la antigua SÜ Fischerpfad sobre la vía ferroviaria durante la aproximación del DGS 43635, provocada por la falla del anclaje de tacos de la protección contra vuelco debida a una sobrecarga causada por errores en la planificación y ejecución de la obra.",
+ "causas_sistemicas": "Errores en la fase de planificación y ejecución de la obra que generaron una sobrecarga considerable del anclaje de tacos de la protección contra vuelco. Los procesos de inspección, control y supervisión implementados no fueron suficientes para detectar los errores de obra. La documentación de los diarios de obra por parte de los supervisores BÜB fue incompleta. Se mantuvo la explotación ferroviaria sin restricciones entre las fases críticas de obra y el izado de los elementos del puente, cuando podría haberse reducido el riesgo mediante cierres de vía o una secuencia temporal más ajustada.",
+ "recomendaciones": [
+  "Recomendación 3/2021: Para minimizar el riesgo de influencias críticas para la seguridad derivadas de las medidas de demolición y desmantelamiento de pasarelas viales sobre la realización de una explotación ferroviaria segura, se recomienda crear las condiciones técnicas y de planificación para una separación de la explotación ferroviaria de las medidas constructivas. Destinatario: Empresa de infraestructura ferroviaria."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2020-04-02",
+ "titulo_erail": "Trains collision with an obstacle, 02-04-20, Müllheim (Baden) - Schliengen (Germany)",
+ "ubicacion_erail": "Müllheim (Baden) - Schliengen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

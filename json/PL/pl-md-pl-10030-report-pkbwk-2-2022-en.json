@@ -1,0 +1,53 @@
+{
+ "id": "pl-md-pl-10030-report-pkbwk-2-2022-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2021/PL-10030 - Report PKBWK_ 2 2022_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 02/2022",
+ "titulo": "Colisión entre trenes en la estación de Grodzisko Dolne, línea 68 Lublin–Przeworsk (Polonia), 26/02/2021",
+ "fecha_suceso": "2021-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Grodzisko Dolne",
+  "provincia": null,
+  "pk": "163.654",
+  "linea": "68 Lublin Główny - Przeworsk",
+  "texto": "Estación de Grodzisko Dolne, vía n.º 2, pk 163.654"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP INTERCITY S.A.",
+  "LOTOS Kolej Sp. z o. o."
+ ],
+ "resumen": "El 26 de febrero de 2021 a las 05:32 horas se produjo una colisión entre dos trenes en la estación de Grodzisko Dolne, en la línea ferroviaria n.º 68 Lublin Główny - Przeworsk. El tren LSS335064, operado por la locomotora 6Dg-140, fue puesto en marcha desde la vía 4 sin permiso, atravesó el semáforo D y entró en el cruzamiento del desvío n.º 6, invadiendo la ruta del tren MPE38100 que circulaba por la vía 2 a 99 km/h. A pesar de la aplicación de los frenos de emergencia, el tren MPE38100 colisionó con la parte trasera de la locomotora 6Dg-140, que se desplazaba a 21,32 km/h en el momento del impacto.",
+ "causa_directa": "El conductor del tren LSS335064 puso el tren en marcha sin permiso, no observó las indicaciones del semáforo D2 pasado ni la posición de las agujas del cruzamiento n.º 6, e invadió la ruta del tren MPE38100 provocando la colisión.",
+ "causas_sistemicas": "El agente de circulación no informó adecuadamente al conductor sobre la necesidad de dejar pasar un tren rápido adicional; falta de visibilidad ininterrumpida del semáforo Sr1 nocturno desde el semáforo D2 debido a obstrucción por postes de la línea aérea de contacto; horas de madrugada y visibilidad reducida durante la noche.",
+ "recomendaciones": [
+  "Los gestores de infraestructura garantizarán que los despachantes informen constantemente a los conductores sobre los cambios en la organización de la circulación de la estación.",
+  "Para garantizar la visibilidad del semáforo D en la estación de Grodzisko Dolne, PKP PLK S.A., Departamento Ferroviario de Rzeszów desplazará los postes de la línea de tracción aérea 163-44 situados en el ámbito del círculo de maniobras GD1.",
+  "Los gestores de infraestructura realizarán comprobaciones excepcionales de la visibilidad de los semáforos de forma, de día y de noche, en estaciones con líneas de tracción aérea.",
+  "Las empresas ferroviarias adoptarán medidas para mejorar la seguridad de los pasajeros mediante la adecuada fijación de las mesas en los coches de pasajeros sin compartimentos.",
+  "El gestor de infraestructura ejecutará la renovación de los dispositivos de control de circulación, sustitución de semáforos de forma por luminosos e instalación de EAP en las rutas adyacentes a Tryńcza-Leżajsk.",
+  "PKP PLK S.A., Departamento Ferroviario de Rzeszów restablecerá el estado técnico de la infraestructura en la estación de Grodzisko Dolne conforme a la documentación técnica existente.",
+  "Las empresas ferroviarias y gestores de infraestructura introducirán normas internas para restringir el uso de dispositivos multimedia ajenos a la circulación por parte de tripulaciones y personal de puestos de circulación.",
+  "LOTOS Kolej Sp. z o. o. ejecutará la orden del Presidente de UTK n.º DBK-550/R03/KB/12 sobre instalación de dispositivos de registro de campo previo en vehículos ferroviarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-02-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1700684,
+ "lng": 22.5087246,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Grodzisko Dolne",
+ "estacion": "Grodzisko Dolne"
+}

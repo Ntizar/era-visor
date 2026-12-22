@@ -1,0 +1,53 @@
+{
+ "id": "gb-md-130902-r142013-knockmore-28062012",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/130902_R142013_Knockmore_28062012.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2013",
+ "titulo": "Tren pasa sobre un terraplén socavado por inundación cerca de Knockmore, línea secundaria de Antrim (Irlanda del Norte)",
+ "fecha_suceso": "2012-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lisburn",
+  "provincia": "Irlanda del Norte",
+  "pk": null,
+  "linea": "línea secundaria de Antrim (Antrim–Lisburn)",
+  "texto": "Vía única entre Antrim y Lisburn, a unos 0 millas 29 cadenas (580 metros) de un datum situado justo antes del inicio de la curva de Knockmore, unos 80 metros del aliviadero «underbridge 11.001» (UB1) sobre el arroyo Brokerstown"
+ },
+ "entidades": [
+  "Northern Ireland Railways (NIR)",
+  "Northern Ireland Transport Holding Company (NITHCo)",
+  "The Rivers Agency",
+  "Department of Agriculture and Rural Development (DARD)",
+  "Coca Cola Hellenic Bottling Company, Northern Ireland (CCHBC)"
+ ],
+ "resumen": "Alrededor de las 07:06 horas del 28 de junio de 2012, el tren B454, servicio de las 06:45 de Belfast Great Victoria Street a Portrush operado por NIR, circulaba por la línea secundaria de Antrim poco después de salir de Lisburn cuando encontró una sección de unos 10 metros de terraplén socavado, con los raíles colgando sin soporte. Un piloto que estaba en la cabina advirtió al maquinista, quien aplicó el freno de emergencia, pero no pudo detener el tren antes de que el bogie delantero pasara sobre los raíles sin soporte; el vehículo delantero se detuvo con un bogie a cada lado del socavamiento. El tren no descarriló ni sufrió daños y, tras unos 12 minutos de comunicaciones entre la tripulación, el control, los señaleros y los responsables, el maquinista hizo marcha atrás hasta un lugar seguro. No hubo heridos entre el personal ni los pasajeros, y el tren fue reenviado a Portrush vía Lisburn y Belfast con unos 30 minutos de retraso.",
+ "causa_directa": "Fuertes lluvias nocturnas generaron caudales que el sistema de aliviaderos en y aguas abajo del socavamiento no pudo evacuar, provocando inundaciones localizadas y diferenciales de nivel de agua que el terraplén no resistió, con la consiguiente socavación bajo la vía. El tren fue enviado a la línea sin precauciones adicionales pese a las lluvias y el maquinista no pudo ver el socavamiento a tiempo para detenerse antes.",
+ "causas_sistemicas": "No existía ninguna relación o coordinación entre Northern Ireland Railways y la Agencia de Ríos respecto al potencial de inundación por lluvias intensas en el lugar del suceso, y el procedimiento de preparación meteorológica de la NIR no incluía un plan para hacer frente a inundaciones o fuertes lluvias.",
+ "recomendaciones": [
+  "NIR, con asistencia de la Rivers Agency: completar la revisión de obras de tierra y estructuras respecto al riesgo de inundación, evaluando la capacidad hidráulica de las tuberías pertinentes, e identificar y priorizar los lugares que requieran medidas de mitigación y sus niveles de activación.",
+  "NIR, con asistencia de la Rivers Agency: desarrollar e implementar un procedimiento formalizado de coordinación para ser informado de desarrollos o cambios en los cursos de agua que aumenten el riesgo de inundación de su infraestructura.",
+  "NIR: desarrollar los procedimientos de condiciones meteorológicas adversas (recopilación y difusión de datos meteorológicos, niveles de activación y acciones de mitigación con responsable designado, identificación y monitorización de ubicaciones de riesgo, comprobaciones de seguridad antes de reabrir a velocidad de línea y medidas especiales para líneas de uso poco frecuente como la línea secundaria de Antrim).",
+  "NIR: mejorar las comunicaciones críticas para la seguridad (comprobar la aplicación del libro de reglas en la notificación inicial de sucesos, revisar la calidad de las comunicaciones y reciclar al personal, revisar la monitorización y el cumplimiento de buenas prácticas, y comprobar rutinariamente el funcionamiento del equipo de grabación de voz).",
+  "NIR: establecer un proceso de seguimiento y control continuado de la vegetación/malas hierbas en la línea secundaria de Antrim, con medidas para mitigar el riesgo de tratamientos omitidos o ineficaces que comprometan las inspecciones de vía, y comunicarlo al personal relevante.",
+  "NIR: mejorar los procedimientos de respuesta a incidentes e investigación de accidentes (comprobación del estado y debriefing del personal implicado, procedimiento integrado de investigación con funciones claras, supervisión competente de la alta dirección y formación del personal)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe indica expresamente que no hubo heridos. La ubicación se da en unidades imperiales (0 millas 29 cadenas, equivalentes a 580 metros desde un datum próximo a la curva de Knockmore), no como punto kilométrico.",
+ "fecha": "2012-06-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.5140264,
+ "lng": -6.045501,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lisburn",
+ "estacion": "Lisburn"
+}

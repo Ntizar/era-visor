@@ -1,0 +1,52 @@
+{
+ "id": "fi-md-s1-2005r-report-study",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/S1-2005R-Report-study.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "S 1/2005 R",
+ "titulo": "Estudio de seguridad sobre accidentes en pasos a nivel en Finlandia (siete accidentes, 2005–2006)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Múltiples pasos a nivel: Kälviä, Kouvola, Tornio, Närpiö, Raahe, Alavus y Ylistaro"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Ratahallintokeskus"
+ ],
+ "resumen": "En diciembre de 2005 el Centro finlandés de investigación de accidentes inició, a petición de VR-Yhtymä Oy, un estudio de seguridad sobre accidentes en pasos a nivel. Se investigaron siete nuevos accidentes entre noviembre de 2005 y junio de 2006 en pasos a nivel sin vigilancia, con señalización luminosa/acústica o con barreras semiautomáticas, en los que vehículos de carretera colisionaron con trenes. En total fallecieron tres personas y resultaron heridas cinco. La causa directa en todos los casos fue que el vehículo entró en el paso a nivel sin detenerse. El informe también analiza estadísticas nacionales e internacionales de accidentes en pasos a nivel.",
+ "causa_directa": "En todos los casos el conductor del vehículo introdujo el coche en el paso a nivel sin detenerse, generalmente por errores de percepción o atención dividida.",
+ "causas_sistemicas": "Velocidad máxima de la carretera demasiado alta antes del paso a nivel, pendiente hacia la vía, ángulo de cruce desfavorable, visibilidad insuficiente, oscuridad y lluvia, deslumbramiento solar y calzada resbaladiza. Errores de percepción del conductor (58%) y de anticipación/evaluación (28%). Desconocimiento previo del cruce y prisa del conductor como factores de fondo.",
+ "recomendaciones": [
+  "Convertir la detención obligatoria en patrón de comportamiento en pasos a nivel sin vigilancia donde la visibilidad solo se alcanza a 8 m de la vía [S213]",
+  "Modificar los requisitos de visibilidad para contemplar la posibilidad de cruzar sin detenerse cuando la visibilidad sea suficiente [S214]",
+  "Mejorar la visibilidad del tren y del paso a nivel mediante luces no estáticas, reflectores laterales, pórticos u obstáculos [S215]",
+  "Reducir el límite de velocidad de la carretera antes del paso a nivel como máximo a 50 km/h [S216]",
+  "Rehabilitar los carriles de espera de los pasos a nivel en mal estado conforme a los requisitos del RAMO [S217]",
+  "Elaborar instrucciones de mantenimiento para los pasos a nivel [S218]",
+  "Dar al gestor de la vía y a la autoridad de seguridad la posibilidad de restringir el tráfico de vehículos en los pasos a nivel [S219]",
+  "Realizar un estudio sobre el uso del silbato de los trenes en pasos a nivel y decidir sobre su uso [S220]",
+  "Incluir la evitación de pasos a nivel como criterio en la planificación de rutas de empresas de transporte y conductores particulares [S221]",
+  "Tener en cuenta la seguridad en cruces ferroviarios en la planificación urbanística y evitar nuevos pasos a nivel [S222]",
+  "Equipar los pasos a nivel con señales claramente visibles con nombre, coordenadas y puntos kilométricos [S143, repetición]",
+  "Desarrollar instrucciones para llamar directamente al número de emergencias desde el lugar del accidente [S211, repetición]",
+  "Garantizar la compatibilidad de la información de puntos kilométricos con el sistema de información del centro de emergencias [S212, repetición]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

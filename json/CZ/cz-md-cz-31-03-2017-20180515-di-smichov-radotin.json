@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-31-03-2017-20180515-di-smichov-radotin",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 31.03.2017 20180515_DI_Smichov_Radotin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1061/2017/DI",
+ "titulo": "Daño en la línea de contacto de tracción y en el pantógrafo del tren regional Os 9958 entre Praha-Smíchov y Praha-Radotín",
+ "fecha_suceso": "2017-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Praha-Smíchov – Praha-Radotín",
+  "provincia": null,
+  "pk": "3,278",
+  "linea": "Praha-Smíchov – Beroun",
+  "texto": "2.ª vía de trazado, pk 3,278, vía ferroviaria de categoría de ámbito nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 31 de marzo de 2017 a las 17:37 h, el tren regional de pasajeros Os 9958 colisionó con una línea de contacto de tracción dañada entre las estaciones Praha-Smíchov y Praha-Radotín. La causa fue la rotura de un aislador de soporte que provocó la caída de la línea de contacto. El tren sufrió daños en el colector de corriente (pantógrafo). No hubo heridos; los daños materiales ascendieron a 259 160 Kč.",
+ "causa_directa": "Circulación del tren Os 9958 por un punto con la línea de contacto de tracción dañada, causada por la rotura del aislador de soporte DIP tipo ojo-cazoleta en la consola inclinada L2 del soporte de tracción n.º 44.",
+ "causas_sistemicas": "El aislador superaba ampliamente su vida útil prevista (aproximadamente 44 años frente a 30-35 años estimados), no existía ninguna norma o disposición interna que estableciera la vida útil de los aisladores ni ordenara su sustitución cíclica. Tampoco se realizaban inspecciones visuales detalladas periódicas. Además, el gestor de infraestructura no realizó la inspección y prueba fuera del intervalo de tiempo tras sucesos anteriores con influencia en la aptitud para el servicio.",
+ "recomendaciones": [
+  "Al Drážní úřad (Oficina de Ferrocarriles): completar el sistema de gestión de seguridad de los operadores de vías con la determinación de la vida útil de los distintos tipos de aisladores y la obligación de sustitución cíclica según dicha vida útil.",
+  "Al Drážní úřad (Oficina de Ferrocarriles): adoptar medidas que garanticen que los operadores realicen inspecciones y pruebas del equipamiento técnico especificado (UTZ/SFE) fuera del intervalo de tiempo tras un suceso excepcional con incidencia en la aptitud para el servicio y la seguridad.",
+  "Al Ministerio de Transportes: modificar la normativa jurídica correspondiente que garantice un plazo concreto y delimitado en el tiempo para la realización de la inspección y prueba fuera del intervalo de tiempo tras un suceso excepcional.",
+  "Al Ministerio de Transportes: modificar la normativa jurídica correspondiente que garantice la obligación del operador de realizar revisiones del UTZ/SFE fuera del intervalo de tiempo tras un suceso excepcional, incluida la fijación del plazo máximo para su realización."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

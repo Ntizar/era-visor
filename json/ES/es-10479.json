@@ -1,0 +1,45 @@
+{
+ "id": "es-10479",
+ "pais": "ES",
+ "erail_id": "ES-10479",
+ "md_es": "md-es/ES/2023/ES-10479 - Final Report - 2023-43-0518-IF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "43/2023",
+ "titulo": "Fallo de señalización en Les Borges del Camp (Tarragona), ocurrido el 18 de mayo de 2023",
+ "fecha_suceso": "2023-05-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Les Borges del Camp",
+  "provincia": "Tarragona",
+  "pk": "567+603",
+  "linea": "Tramo Reus-Mora (entre Les Borges del Camp y Riudecanyes-Botarell)",
+  "texto": "Aproximación a la estación de Les Borges del Camp, itinerario dispuesto a vía 1, a la altura de la señal E1 de entrada"
+ },
+ "entidades": [
+  "RENFE Mercancías",
+  "ADIF",
+  "Alstom"
+ ],
+ "resumen": "El 18/05/2023 a las 19:00 h, el tren 55115 de RENFE Mercancías se aproximaba a la estación de Les Borges del Camp cuando el maquinista accionó el freno de emergencia al apreciar que la secuencia de señales no era la correcta, sin suficiente distancia de frenado entre la señal E1 de entrada y la señal de salida S1/1. El origen del fallo se remonta a una puesta en servicio realizada el 27/02/2023 en el marco del proyecto «Centralización de Bloqueos Reus-Mora», cuya nueva versión de software contenía un error en la secuencia de señales para los itinerarios de entrada por vía principal a varias estaciones del tramo. No se produjeron víctimas ni heridos.",
+ "causa_directa": "La nueva versión de software instalada el 27/02/2023 en el marco de la Centralización de Bloqueos Reus-Mora presentaba un fallo en la secuencia de señales para los itinerarios de entrada por vía principal a las estaciones del tramo, lo que provocó una señalización incorrecta al tren 55115.",
+ "causas_sistemicas": "Se desarrolló el software partiendo de hipótesis erróneas sobre el alcance de la actuación y no se hizo seguimiento ni verificación de dichas hipótesis. No se incluyó en la campaña de pruebas del tecnólogo la prueba necesaria para detectar el error. Existió falta de definición de la frontera del proyecto y de concreción de las pruebas necesarias tanto por parte de Alstom como de ADIF.",
+ "recomendaciones": [
+  "43/2023-1 (destinatario: AESF, implementador: ALSTOM): Implementar mecanismos que aseguren la disponibilidad de datos de explotación antes de la generación del software y, en caso de partir de hipótesis, diseñar métodos que realicen el seguimiento y validación de estas.",
+  "43/2023-2 (destinatario: AESF, implementador: ALSTOM): Establecer procedimientos de doble comprobación por parte del equipo de Safety sobre las campañas de pruebas diseñadas por V&V, especialmente sobre los errores detectados, para confirmar su gestión y solución.",
+  "43/2023-3 (destinatario: AESF, implementador: ALSTOM): Incluir en los procedimientos de Alstom mecanismos específicos que analicen las fronteras existentes y las nuevas que se creen, así como su alcance, y en su caso las pruebas necesarias para su correcta implementación.",
+  "43/2023-4 (destinatario: AESF, implementador: ADIF): Incluir en el SGS de ADIF mecanismos específicos que analicen las fronteras existentes y las nuevas que se creen, así como su alcance, y en su caso las pruebas necesarias para su correcta implementación.",
+  "43/2023-5 (destinatario: AESF, implementador: ADIF): Desarrollar herramientas tecnológicas que permitan mayor agilidad en el registro y realización de las pruebas detalladas en la IT-205-002-001 «Realización de pruebas en Fábrica», así como la mejora de dichos protocolos para garantizar un cumplimiento riguroso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-05-18",
+ "titulo_erail": "Wrong-side signaling failure, 18/5/2023, Les Borges del Camp (Tarragona)",
+ "ubicacion_erail": "Les Borges del Camp (Tarragona)",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

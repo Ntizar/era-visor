@@ -1,0 +1,47 @@
+{
+ "id": "de-md-unfallbericht-040710",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2010/Unfallbericht-040710.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60-60uu2010-07/018",
+ "titulo": "Descarrilamiento de 5 vagones del tren CS 49906 en la estación central de Augsburg por bamboleo de carga cisterna y defectos en bogie",
+ "fecha_suceso": "2010-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Augsburg Hbf",
+  "provincia": null,
+  "pk": "0,68",
+  "linea": null,
+  "texto": "Estación central de Augsburg, vía 570, área de la aguja 559 transitada a alta velocidad"
+ },
+ "entidades": [
+  "Deutsche Bahn AG",
+  "DB Netz AG",
+  "DB Schenker Rail Deutschland AG",
+  "Ermewa SAS"
+ ],
+ "resumen": "El 04.07.2010 sobre las 01:29 h, el tren de mercancías CS 49906 descarriló en la estación central de Augsburg. Los vagones 10 a 14 descarrilaron hacia la derecha en el área de la aguja 559, con separación entre el noveno y décimo vagón. El primer vagón descarrilado era un vagón cisterna cargado al 47% con polvo de mármol. No hubo heridos ni fallecidos. Los daños materiales se estimaron en aproximadamente 1.165.000 euros.",
+ "causa_directa": "El bamboleo del polvo de mármol (carga al 47%) en curvas en S consecutivas provocó cargas y descargas alternantes críticas de las ruedas, generando coeficientes de descarrilamiento elevados en la aguja 559. Además, soldaduras defectuosas en el bogie con grietas de fatiga preexistentes actuaron como factor contribuyente considerable.",
+ "causas_sistemicas": "Soldaduras defectuosas no detectadas durante la última revisión del bogie en el taller. La combinación desfavorable de frecuencia de bamboleo, longitud de curva y velocidad circulada favoreció el descarrilamiento.",
+ "recomendaciones": [
+  "DB Schenker Rail Deutschland AG comunicó que la mercancía NHM 27174100 (polvo de mármol/lodos) ya no se transportaría en vagones cisterna con capacidad superior a 45 m³."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.3469801,
+ "lng": 10.8909823,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Augsburg Hbf (Bbf Süd)",
+ "estacion": "Augsburg Hbf (Bbf Süd)"
+}

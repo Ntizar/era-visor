@@ -1,0 +1,42 @@
+{
+ "id": "cz-355",
+ "pais": "CZ",
+ "erail_id": "CZ-355",
+ "md_es": "md-es/CZ/2007/Investigation_report-10092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-41/2007/DI",
+ "titulo": "Tren de viajeros Os 9009 entró en un bloque espacial ocupado por el tren Os 19010 entre Praha-Modřany y Praha-Braník",
+ "fecha_suceso": "2007-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Praha-Modřany",
+  "provincia": null,
+  "pk": null,
+  "linea": "523A Čerčany – Praha-Vršovice",
+  "texto": "Tramo entre las estaciones de Praha-Modřany y Praha-Braník"
+ },
+ "entidades": [
+  "ČD, a. s."
+ ],
+ "resumen": "El 10 de septiembre de 2007 a las 14:36, el tren de viajeros Os 9009 fue autorizado a entrar en un bloque de vía ya ocupado por el tren Os 19010 entre las estaciones de Praha-Modřany y Praha-Braník. El jefe de estación de Praha-Modřany utilizó ayudas no autorizadas para fijar los botones de señales de llamada, abandonó su puesto sin verificar la posición real del tren Os 19010, y posteriormente anuló su recepción y salida prevista, autorizando la entrada del tren Os 9009 en el bloque ocupado. El conductor del Os 9009 frenó de emergencia y el tren se detuvo a 22 metros del Os 19010, evitando una colisión por una coincidencia de circunstancias.",
+ "causa_directa": "La autorización de la circulación del tren de viajeros Os 9009 desde la estación de Praha-Braník hacia un bloque espacial ocupado por el tren de viajeros Os 19010, debida a la infracción de la normativa jurídica por parte del jefe de estación de Praha-Modřany.",
+ "causas_sistemicas": "Los procedimientos tecnológicos establecidos en la estación de Praha-Modřany impedían al empleado que dirigía el tráfico ferroviario observar la circulación de los trenes durante el paso y la salida. Falta de control eficaz por parte del administrador de la infraestructura, que no detectó el uso de ayudas no autorizadas para fijar los botones pese a que las huellas eran claramente visibles. Riesgo no gestionado desde el accidente del dispositivo de seguridad en la estación tras las inundaciones de 2002, con un nivel de seguridad mínimo durante más de 5 años.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-09-10",
+ "titulo_erail": "Other, 10/09/2007, Praha-Branik station (Czech Republic)",
+ "ubicacion_erail": "Praha-Branik station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9975398,
+ "lng": 14.404257,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Modřany",
+ "estacion": "Praha-Modřany"
+}

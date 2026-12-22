@@ -1,0 +1,42 @@
+{
+ "id": "es-md-190628-120817-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2017/190628-120817-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0038/2017",
+ "titulo": "Incidente por fallo de enclavamiento: aguja orientada a vía desviada en estación de Puebla de Sanabria (Zamora)",
+ "fecha_suceso": "2017-08-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Puebla de Sanabria",
+  "provincia": "Zamora",
+  "pk": "106+871",
+  "linea": "822 Zamora - A Coruña",
+  "texto": "Estación en mando local, entrada por señales avanzada E'1 y de entrada E1, aguja 17 orientada indebidamente a vía desviada; tren detenido en vía 5 a la altura del edificio de viajeros"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE VIAJEROS"
+ ],
+ "resumen": "El 12 de agosto de 2017, el tren de viajeros 154 de RENFE VIAJEROS (Madrid Chamartín–Ferrol) entró en la estación de Puebla de Sanabria con las señales en vía libre, pero se encontró la aguja 17 orientada a vía desviada en lugar de a vía general. El maquinista activó el frenado de emergencia deteniendo el tren en vía 5. El fallo se debió a una avería previa en el suministro eléctrico de la estación que obligó al accionamiento manual de las agujas 17 y 19; tras restablecerse la energía, los diodos de protección del relé de comprobación de la aguja 17 presentaban un doble fallo (uno abierto y otro en cortocircuito), haciendo que el cuadro de mando local y el CTC indicaran incorrectamente la posición correcta de la aguja.",
+ "causa_directa": "Mal funcionamiento de las instalaciones de seguridad de la estación de Puebla de Sanabria: fallo de los diodos de protección de la bobina del relé de comprobación a normal de la aguja 17, producido tras el arranque de la instalación una vez reparada una avería en el suministro de energía eléctrica que obligó al accionamiento manual de la aguja.",
+ "causas_sistemicas": "Factores coadyuvantes: los técnicos de mantenimiento no comprobaron eléctricamente las agujas ni verificaron la concordancia campo-cuadro de mando local antes de dar de alta la instalación; el responsable de circulación incumplió el Manual de Operación 2299-MO. Factores subyacentes: el Manual de Operación no contemplaba la verificación de concordancia entre campo y representations videográficas tras accionamiento manual; no se realizó análisis de modo de fallo en la modificación del enclavamiento; trabajos de modificación de 2008 no supervisados técnicamente de forma adecuada. Causa raíz: deficiencias en el diseño de los circuitos de mando y comprobación de la aguja 17 durante la modificación tecnológica de 2008, ejecutada sin conforme a procedimiento.",
+ "recomendaciones": [
+  "38/2017-1 (destinatario AESF, implementador ADIF): Asegurarse de que las modificaciones del diseño original de cualquier enclavamiento eléctrico se realicen según procedimiento específico y se evalúe el riesgo con asesor independiente.",
+  "38/2017-2 (destinatario AESF, implementador ADIF): Tras cualquier suceso o avería en un enclavamiento por mal comportamiento en contra de la seguridad, adoptar medidas complementarias provisionales para mitigar el riesgo hasta la modificación o sustitución del enclavamiento.",
+  "38/2017-3 (destinatario AESF, implementador ADIF): En el SGS relativo al mantenimiento de enclavamientos eléctricos, desarrollar reglas que contemplen la verificación del correcto funcionamiento eléctrico y la comprobación de concordancia entre posición real de las agujas en campo y cuadro de mando local/CTC antes de dar de alta la instalación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

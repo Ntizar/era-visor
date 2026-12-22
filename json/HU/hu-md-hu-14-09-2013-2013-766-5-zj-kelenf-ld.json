@@ -1,0 +1,44 @@
+{
+ "id": "hu-md-hu-14-09-2013-2013-766-5-zj-kelenf-ld",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/HU 14.09.2013 2013-766-5 Zj_Kelenföld.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-766-5",
+ "titulo": "Paso de señal en rojo y corte de aguja por tren n.º 4542 en la estación de Kelenföld (Hungría)",
+ "fecha_suceso": "2013-09-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kelenföld",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kelenföld–Háros",
+  "texto": "Estación de Kelenföld, vía V, segunda señal de salida «V6», sentido hacia Háros"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 14 de septiembre de 2013, el tren de pasajeros n.º 4542 salió de la vía V de la estación de Kelenföld superando la señal de salida «V6» que mostraba indicación de prohibido continuar. El tren cortó la mitad «a» del desvío de enlace n.º 19, mal situado para él, y continuó hacia la vía izquierda en sentido contrario, encontrándose con el tren n.º 819 que se aproximaba desde Háros. Ambos trenes se detuvieron a unos 130 metros el uno del otro al percibir el peligro. El suceso fue atribuible a un factor humano: el maquinista superó la velocidad autorizada, pasó la señal en rojo y no detectó el desvío mal situado.",
+ "causa_directa": "El maquinista del tren n.º 4542 superó ampliamente la velocidad autorizada, pasó la señal de salida «V6» que mostraba indicación de prohibido continuar, no detectó el desvío mal situado, lo cortó y, sin la orden escrita necesaria, continuó circulando hacia la vía izquierda en sentido contrario.",
+ "causas_sistemicas": "No se produjo la reducción de capacidad de la vía en la medida que justificaba la situación de tráfico vigente. La organización inadecuada del tráfico en la estación de Kelenföld provocó que casi simultáneamente y de forma no permitida se emitieran órdenes en tres señales (dos de salida y una de entrada). La ilegibilidad de la letra manuscrita de la orden escrita dificultó la comprensión. El detector de sección artificialmente apuntalado impidió la detección correcta de ocupación.",
+ "recomendaciones": [
+  "BA2013-766-5-01: Se recomienda a la Sociedad de Distribución de Capacidad de Vía Ferroviaria (Vasúti Pályakapacitás-Elosztó Kft.) que elabore una regulación que obligue a las compañías ferroviarias a cooperar y adoptar medidas para la gestión del tráfico en situaciones excepcionales.",
+  "BA2013-766-5-02: Se recomienda a la Autoridad Nacional de Transporte (Nemzeti Közlekedési Hatóság) que, en la modificación de la Instrucción de Tráfico F.2., contemple que en itinerarios con varias señales de salida no puede aplicarse el punto 3.1.1.3.2 del Decreto GKM 103/2003 cuando la primera señal no autoriza el paso.",
+  "BA2013-766-5-03: Se recomienda a la Autoridad Nacional de Transporte que regule los riesgos de la realización simultánea de movimientos que se ponen en peligro mutuamente en itinerarios de entrada y salida.",
+  "BA2013-766-5-04: Se recomienda a la Autoridad Nacional de Transporte que verifique cómo se aplica la regulación sobre distancias de frenado dentro del Sistema de Gestión de la Seguridad.",
+  "BA2013-766-5-05: Se recomienda a la Autoridad Nacional de Transporte que verifique en la estación de Kelenföld la aplicación de la normativa sobre autorización mediante señal previa y señal de salida de tren, y obligue al operador de la red a adoptar las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

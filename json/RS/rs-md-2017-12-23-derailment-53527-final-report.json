@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2017-12-23-derailment-53527-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-12-23_Derailment_53527_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-07/17",
+ "titulo": "Descarrilamiento del tren 53527 con carga de ácido acético en la estación Novi Bečej (Serbia)",
+ "fecha_suceso": "2017-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Novi Bečej",
+  "provincia": null,
+  "pk": "122+250",
+  "linea": "Pančevo Main Station - Zrenjanin - Kikinda - (Jimbolia)",
+  "texto": "Zona de la estación Novi Bečej, entre la señal de entrada y el primer desvío de entrada"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "MSK a.d. Kikinda"
+ ],
+ "resumen": "El 23.12.2017 a las 13:15, el tren n.º 53527 descarriló en el pk 122+250 de la línea regional Pančevo Main Station - Zrenjanin - Kikinda - (Jimbolia), en la zona de la estación Novi Bečej. Ocho vagones de la serie Za cargados con ácido acético descarrilaron; cuatro volcaron sobre su costado y en tres de ellos se produjo una fuga de ácido acético. La causa directa fue el estado insatisfactorio de la vía, con accesorios de fijación ausentes o sueltos, traviesas podridas y agrietadas, y parámetros geométricos que superaban el límite máximo de explotación.",
+ "causa_directa": "Estado insatisfactorio de la vía en el tramo del accidente: ausencia y holgura de los accesorios de fijación y conexión, series de traviesas podridas y agrietadas, combinadas con ensanchamiento de la anchía de vía (41 mm), desnivel transversal (-27 mm) y torsión (36 mm), superando el límite máximo de explotación.",
+ "causas_sistemicas": "Mantenimiento de la vía por debajo del mínimo técnicamente aceptable. Práctica prolongada de circular con trenes sobrecargados que exceden la carga diseñada para la vía. La Instrucción 339 no define explícitamente los límites de explotación para traviesas y sistemas de fijación que requieran cierre inmediato de la vía. Se suprimió la disposición de actuar preventivamente antes de alcanzar los límites de explotación.",
+ "recomendaciones": [
+  "SR_27/18 – Dirección General de Ferrocarriles: definir en el Reglamento aplicable las condiciones límite de los elementos de la infraestructura de la vía que requieran eliminación urgente o cierre al tráfico.",
+  "SR_28/18 – IŽS a.d.: modificar la Instrucción 339 conforme a las disposiciones de la edición de 1989 y actualizar los parámetros de los coches de inspección de vía según normas SRPS EN 13848.",
+  "SR_29/18 – IŽS a.d.: realizar evaluación del riesgo del tráfico de trenes en la línea Pančevo–Zrenjanin–Kikinda–(Jimbolia) y adoptar medidas para reducir el riesgo a un nivel aceptable; evaluar recursos mínimos necesarios para el mantenimiento de la vía.",
+  "SR_30/18 – IŽS a.d.: revisar los procedimientos y criterios para la aprobación del tráfico de trenes sobrecargados, limitándolo a ocasiones individuales extremas y raras.",
+  "SR_31/18 – Ministerio de Construcción, Transporte e Infraestructura, Grupo de Inspección Ferroviaria: llevar a cabo una comprobación extraordinaria de la infraestructura ferroviaria en la línea Pančevo–Zrenjanin–Kikinda–(Jimbolia).",
+  "SR_32/18 – MSK a.d. Kikinda: prestar atención adicional al procedimiento de cierre de las aberturas de llenado de los vagones cisterna para ácido acético y realizar formación adicional del personal.",
+  "SR_33/18 – MSK a.d. Kikinda: definir mediante instrucción el procedimiento para cerrar la abertura de llenado de los vagones cisterna, incluyendo el apriete de los pernos en las tapas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-12-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

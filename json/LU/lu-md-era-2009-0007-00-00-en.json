@@ -1,0 +1,43 @@
+{
+ "id": "lu-md-era-2009-0007-00-00-en",
+ "pais": "LU",
+ "erail_id": null,
+ "md_es": "md-es/LU/2006/ERA-2009-0007-00-00-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-013",
+ "titulo": "Colisión de trenes en la frontera franco-luxemburguesa en Zoufftgen (Mosela) el 11 de octubre de 2006",
+ "fecha_suceso": "2006-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bettembourg",
+  "provincia": "Mosela",
+  "pk": null,
+  "linea": "Thionville – Bettembourg",
+  "texto": "Frontera franco-luxemburguesa en Zoufftgen (Mosela), vía 1 sentido Bettembourg-Thionville"
+ },
+ "entidades": [
+  "CFL",
+  "SNCF/RFF"
+ ],
+ "resumen": "El 11 de octubre de 2006 se produjo una colisión entre dos trenes en la frontera franco-luxemburguesa en Zoufftgen (Mosela). Un tren de mercancías de CFL (RET 837617) fue autorizado a atravesar un punto de cruce manual (MFS) en posición de detención mediante una Orden Escrita A1, tras no poder establecerse la ruta correctamente desde el CCP de Bettembourg. El tren circuló por la vía equivocada y colisionó con otro tren en la zona de Zoufftgen. La investigación conjunta BEA-TT/EEAI-AET analizó los factores humanos, organizativos y técnicos que contribuyeron al accidente.",
+ "causa_directa": "Un tren de mercancías de CFL circuló por vía incorrecta tras recibir una Orden Escrita A1 que le autorizaba a atravesar señales en posición de detención, y colisionó con otro tren en la zona de Zoufftgen.",
+ "causas_sistemicas": "Deficiencias en la comunicación entre los distintos puestos de control (CCP de Bettembourg y CCRP de Thionville), problemas en el sistema de radio tren-tierra, fallos en la verificación de rutas, insuficiencias en la formación y experiencia del personal, y deficiencias en los procedimientos de explotación fronteriza conjuntos entre CFL y RFF.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5160743,
+ "lng": 6.1013625,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bettembourg",
+ "estacion": "Bettembourg"
+}

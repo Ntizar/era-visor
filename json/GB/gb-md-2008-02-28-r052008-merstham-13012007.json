@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-2008-02-28-r052008-merstham-13012007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/2008-02-28_R052008_Merstham_13012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2008",
+ "titulo": "Descarrilamiento en Hooley Cutting, cerca de Merstham, Surrey, 13 de enero de 2007",
+ "fecha_suceso": "2007-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Redhill (línea ascendente)",
+  "texto": "Aproximadamente 100 m al norte del túnel de Merstham, en el corte de Hooley, línea lenta ascendente de Redhill"
+ },
+ "entidades": [
+  "Network Rail",
+  "Southern"
+ ],
+ "resumen": "El tren de las 10:59 de Bognor Regis a London Victoria (servicio 1C23), compuesto por ocho coches de EMU clase 377 operados por Southern, circulaba a 83 mph (132 km/h) al salir del túnel de Merstham cuando el maquinista observó escombros procedentes de un desprendimiento de tierra en la vía. El tren impactó contra los escombros a unos 70 mph (112 km/h), provocando el descarrilamiento del primer bogie hacia el lado de la cuneta. El tren permaneció erguido y se detuvo tras recorrer otros 320 m. Los 413 pasajeros no resultaron heridos físicamente, pero fueron evacuados por empinadas escaleras de acceso desde el fondo del corte.",
+ "causa_directa": "Obstrucción en la vía formada por traviesas desplazadas de un muro de postes rey, desplazadas por la caída de una bola de raíces de 6 toneladas desde el lado del corte.",
+ "causas_sistemicas": "Falta de comprensión de los riesgos presentados por bolas de raíces retenidas y la geología compleja de los cortes; decisión de dejar bolas de raíces in situ tras la tala de árboles; falta de orientación en las normas de Network Rail respecto a las bolas de raíces; retraso en las inspecciones de obras de tierra heredado por Network Rail; ausencia de un sistema de aviso de caída de rocas.",
+ "recomendaciones": [
+  "Network Rail debe actualizar su orientación sobre la gestión de cepas de raíces y tocones (párrafo 127a).",
+  "Network Rail debe inspeccionar o evaluar todos los cortes con profundidad tal que cepas de raíces o tocones en caída puedan suponer un riesgo para la infraestructura de explotación; las cepas de alto riesgo deben retirarse o estabilizarse dentro de un plazo definido (párrafos 127b y 127c).",
+  "Network Rail debe elaborar una lista de activos de ingeniería civil susceptibles a condiciones meteorológicas severas o deterioro rápido, y planes para mitigar sus efectos (párrafos 128a y 128b).",
+  "Network Rail debe implantar periódicamente un proceso de evaluación del corte de Hooley en cuanto al riesgo de raíces y tocones restantes, incluyendo la estabilidad del corte en la cresta (párrafo 129a).",
+  "Network Rail debe evaluar la viabilidad de instalar un sistema de aviso del desplazamiento de material o colapso del muro de pilotes en el corte de Hooley e implantarlo si es razonablemente practicable (párrafos 128c y 131).",
+  "Network Rail debe emitir tarjetas de orientación «Inspecciones Especiales en Condiciones Meteorológicas Adversas» a todo el personal de inspección de vía, ampliando su alcance a movimientos de tierra (párrafo 130b).",
+  "Network Rail, en colaboración con Southern, debe garantizar que las ubicaciones de acceso a partes pertinentes de la red se mantengan en salas de control, estaciones de enclavamiento y estaciones con personal (párrafo 130c).",
+  "Network Rail, en colaboración con Southern, debe revisar las estrategias de evacuación desde cortes profundos, terraplenes altos y otras zonas difíciles de toda la red, considerando la practicidad de evacuar pasajeros mediante un tren en la vía adyacente (párrafo 130d)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

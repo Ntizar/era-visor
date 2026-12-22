@@ -1,0 +1,46 @@
+{
+ "id": "cz-269",
+ "pais": "CZ",
+ "erail_id": "CZ-269",
+ "md_es": "md-es/CZ/2007/Investigation_report-04072007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-28/2007/ÚI 4",
+ "titulo": "Colisión del tren rápido R 648 con un camión en paso a nivel de la estación de Veselí nad Lužnicí",
+ "fecha_suceso": "2007-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Veselí nad Lužnicí",
+  "provincia": null,
+  "pk": "56,245",
+  "linea": "České Budějovice – Benešov u Prahy",
+  "texto": "Paso a nivel activo en vía única, protegido por instalación luminosa sin barreras, pk 56,245"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "SŽDC, s. o.",
+  "GRENA, a. s."
+ ],
+ "resumen": "El 4 de julio de 2007 a las 18:44, el tren rápido R 648 colisionó con un camión en un paso a nivel sin barreras en el pk 56,245 de la estación de Veselí nad Lužnicí, en la línea České Budějovice – Benešov u Prahy. El conductor del camión ignoró las señales luminosas y acústicas del dispositivo de protección del paso a nivel e entró indebidamente en la sección. El incidente dejó 2 heridos (conductor del camión grave, mecánico de locomotora leve) y daños por 2.491.265 CZK. Este paso a nivel presentaba un historial de siete incidentes similares en los cinco años anteriores.",
+ "causa_directa": "Entrada no autorizada del conductor del camión en el paso a nivel, violando las señales luminosas (dos luces rojas intermitentes alternadas) y acústicas del dispositivo de protección, pese a que el tren tenía prioridad legal sobre el tráfico vial.",
+ "causas_sistemicas": "Ubicación del paso a nivel junto a la puerta de la empresa GRENA, a. s., que genera alta intensidad de tráfico vial; conductores que ignoran progresivamente las advertencias del PZZ luminoso sin barreras y forman colas deteniéndose en la sección de paso; ausencia de barreras físicas como barrera psicológica disuasoria; falta de medidas fundamentales adoptadas por el propietario de la vía, el operador y el órgano de seguridad a pesar de recomendaciones previas desde 2003.",
+ "recomendaciones": [
+  "Al órgano de seguridad (Drážní úřad), al propietario de la vía (SŽDC, s. o.) y al operador de la vía y transporte ferroviario (ČD, a. s.): instalar barreras en el paso a nivel o acelerar la construcción de un cruce a distinto nivel entre la vía férrea y la carretera."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2007-07-04",
+ "titulo_erail": "Level crossing accident, 04/07/2007, Level crossing with warning lights; km 56.245 between Veseli nad Luznici and Sobeslav stations (Czech Republic)",
+ "ubicacion_erail": "Level crossing with warning lights; km 56.245 between Veseli nad Luznici and Sobeslav stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1938428,
+ "lng": 14.716708,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Veselí nad Lužnicí",
+ "estacion": "Veselí nad Lužnicí"
+}

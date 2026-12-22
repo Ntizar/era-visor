@@ -1,0 +1,52 @@
+{
+ "id": "uk-3736",
+ "pais": "GB",
+ "erail_id": "UK-3736",
+ "md_es": "md-es/UK/2014/UK 25.05.2014 Paddington.md",
+ "modelo": "qwen4-max",
+ "expediente": "03/2015",
+ "titulo": "Descarrilamiento de un tren de pasajeros vacío de Heathrow Express en el andén 3 de la estación de London Paddington",
+ "fecha_suceso": "2014-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "London Paddington",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén 3 de la estación de London Paddington, a unos 153 metros de los topes, en una transición de salida de curva a derecha (radio ~500 m) hacia vía recta; velocidad del tren entre 12 y 14 mph"
+ },
+ "entidades": [
+  "Heathrow Express",
+  "Siemens",
+  "Network Rail",
+  "First Great Western"
+ ],
+ "resumen": "Alrededor de las 05:20 horas del domingo 25 de mayo de 2014, el tercer vehículo (TOS2, nº 72435) del tren vacío 5T08 de Heathrow Express, una composición clase 360/2 de cinco coches (unidad 360205) procedente de Old Oak Common, descarriló al aproximarse al andén 3 de la estación de London Paddington. Las cuatro ruedas del bogie delantero descendieron por el lado izquierdo, hacia el hueco central, en una zona con un defecto de torsión de vía que según los estándares de Network Rail exigía reparación en 36 horas. El vehículo circuló descarrilado unos 100 metros, dañando componentes de la vía; solo viajaba el maquinista, que no resultó herido, y el andén 3 permaneció cerrado el resto del día. La causa fue una configuración incorrecta de los bogies, con los tirantes de la barra estabilizadora antivuelco ajustados con longitudes desiguales (diferencia de unos 50 mm), lo que dejaba las ruedas izquierdas parcialmente descargadas incluso en reposo. El defecto de vía había sido detectado repetidamente durante al menos tres años sin que se subsanara.",
+ "causa_directa": "Los bogies del tercer vehículo estaban configurados incorrectamente, con los tirantes de la barra estabilizadora antivuelco de longitudes desiguales, lo que provocaba una descarga parcial de las ruedas izquierdas del bogie delantero incluso en reposo. El defecto de torsión de vía junto al andén 3 agravó esa descarga y contribuyó al descarrilamiento.",
+ "causas_sistemicas": "Aplicación repetida por los técnicos de Siemens de un procedimiento de ajuste de alturas de rodadura tras el rectificado de neumáticos o sustitución de bogies (UOP001) que no instruía claramente cómo ajustar el estabilizador antivuelco; las comprobaciones del procedimiento no monitorizaban parámetros que revelaran un desequilibrio de carga de ruedas. Falta de transferencia efectiva de información de diseño sobre la función e importancia de los estabilizadores antivuelco entre Siemens Alemania (diseño) y Siemens Reino Unido (mantenimiento). En Network Rail, el defecto de vía detectado repetidamente durante al menos tres años no fue subsanado porque no se siguieron los procesos necesarios, y el proceso de garantía no detectó el incumplimiento del estándar obligatorio.",
+ "recomendaciones": [
+  "A Siemens: revisar el procedimiento utilizado para establecer las alturas de rodadura de los vehículos, incluyendo el ajuste correcto de los estabilizadores antivuelco y las comprobaciones asociadas.",
+  "A Siemens: actualizar los materiales de formación y las evaluaciones de competencia para recoger la función de los estabilizadores antivuelco, su método de ajuste y los riesgos asociados a una configuración incorrecta.",
+  "A Siemens: revisar otros procedimientos de mantenimiento que puedan verse afectados por la configuración de los estabilizadores antivuelco.",
+  "A Siemens: revisar la eficacia de los procesos desarrollados recientemente para la transferencia de información de diseño a los procedimientos de mantenimiento.",
+  "A Network Rail: revisar sus disposiciones de supervisión y autoaseguramiento para identificar las deficiencias que hicieron pasar desapercibidos los incumplimientos de un estándar obligatorio.",
+  "Asesoramiento de seguridad urgente (18/06/2014) a propietarios, operadores y mantenedores de trenes Siemens Desiro y de trenes con diseño de bogie similar: recopilar información sobre la longitud de los tirantes de la barra antivuelco en cada bogie y su comparación entre lados; medir la distancia Z1 entre bastidor de eje y marco de bogie en todas las esquinas; confirmar si las barras antivuelco están bajo carga; y establecer medidas para garantizar el ajuste correcto de los tirantes y evitar cargas desiguales de ruedas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe incluye como anexo C el asesoramiento de seguridad urgente nº 723/01 emitido el 18/06/2014. Los ensayos posteriores mostraron cargas de rueda de ~3.000 kg (izquierda) frente a ~5.500 kg (derecha) en el bogie delantero del vehículo descarrilado, e inversas en el bogie trasero; otro vehículo de la unidad también presentaba barras antivuelco bajo carga.",
+ "fecha": "2014-05-25",
+ "titulo_erail": "Train derailment, 5/25/2014, Paddington (United Kingdom)",
+ "ubicacion_erail": "Paddington",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5165815,
+ "lng": -0.17724,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "London Paddington",
+ "estacion": "London Paddington"
+}

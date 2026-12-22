@@ -1,0 +1,45 @@
+{
+ "id": "cz-5300",
+ "pais": "CZ",
+ "erail_id": "CZ-5300",
+ "md_es": "md-es/CZ/2017/CZ 17.03.2017 20190315_ZZ_Teplice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-904/2017/DI",
+ "titulo": "Colisión del tren regional de pasajeros Os 16117 con un autobús en el paso a nivel P2096 entre las estaciones de Řetenice y Úpořiny",
+ "fecha_suceso": "2017-03-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Úpořiny",
+  "provincia": null,
+  "pk": "3,438",
+  "linea": "Lovosice – Řetenice",
+  "texto": "Vía férrea categoría regional Lovosice – Řetenice, entre las estaciones de Řetenice y Úpořiny, vía de tráfico, paso a nivel P2096 en el pk 3,438"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 17 de marzo de 2017 a las 18:45 h, el tren regional de pasajeros Os 16117 colisionó con un autobús en el paso a nivel P2096 entre las estaciones de Řetenice y Úpořiny, en la línea Lovosice – Řetenice (pk 3,438). El maquinista no cumplió el modo de conducción prescrito con precaución reforzada ante el paso a nivel, y el conductor del autobús entró indebidamente en el paso a nivel cuando un tren se aproximaba. No hubo daños personales; el daño total ascendió a 224 300 Kč.",
+ "causa_directa": "Incumplimiento por parte del maquinista del tren Os 16117 del modo de circulación prescrito con precaución aumentada antes y en el ámbito del paso a nivel ferroviario, e incumplimiento del modo de circulación prescrito y entrada no autorizada del conductor del autobús en el paso a nivel en el momento en que un tren se aproximaba.",
+ "causas_sistemicas": "No observación por parte del gestor de la infraestructura ferroviaria de las señales emitidas al maquinista del tren Os 16117 al conducir el vehículo ferroviario de tracción. Actuación del conductor del autobús ante el paso a nivel sin convencerse suficientemente de si podía cruzarlo de forma segura.",
+ "recomendaciones": [
+  "Al Ministerio de Transportes de la República Checa: ampliar la concienciación pública sobre el significado de la «señal de advertencia» del dispositivo de enclavamiento del paso a nivel"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-17",
+ "titulo_erail": "Level crossing accident, 17-03-17, open line between Teplice zámecká zahrada and Prosetice railway stops, level crossing P2096 (Czech Republic)",
+ "ubicacion_erail": "open line between Teplice zámecká zahrada and Prosetice railway stops, level crossing P2096",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6092524,
+ "lng": 13.8785093,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Úpořiny",
+ "estacion": "Úpořiny"
+}

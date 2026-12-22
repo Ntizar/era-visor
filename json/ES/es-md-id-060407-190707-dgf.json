@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-060407-190707-dgf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID-060407-190707-DGF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23/2007",
+ "titulo": "Arrollamiento de un viajero al intentar subir a un tren en marcha en la estación de Villalba de Guadarrama (Madrid)",
+ "fecha_suceso": "2007-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Villalba de Guadarrama",
+  "provincia": "Madrid",
+  "pk": "37,893",
+  "linea": "100 Madrid-Hendaya",
+  "texto": "Andén de la vía 10, topera, a las 20:53"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "Un varón de 54 años falleció tras ser arrollado en la estación de Villalba de Guadarrama mientras intentaba subir a un tren de Cercanías en marcha. El tren 21162 de Renfe había iniciado su salida de la topera de vía 10 cuando la víctima, que corría en paralelo al tren, cayó atrapada entre el andén y el vehículo. El maquinista detuvo la circulación tras recorrer 21 metros. La muerte se certificó a las 22:00 h tras los intentos de reanimación.",
+ "causa_directa": "Imprudencia de la víctima al correr en paralelo al tren e intentar abrir la puerta una vez iniciada la marcha, cayendo atrapado entre el andén y el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar campañas de sensibilización para evitar que viajeros intenten subir o bajar de un tren en marcha."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

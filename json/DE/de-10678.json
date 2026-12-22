@@ -1,0 +1,38 @@
+{
+ "id": "de-10678",
+ "pais": "DE",
+ "erail_id": "DE-10678",
+ "md_es": "md-es/DE/2025/de-10678 - interim statement intermediate report train derailment mainz hbf 23042025.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2025-04/005-3323",
+ "titulo": "Descarrilamiento del tren DGS 42525 en la aguja W132 de la estación Mainz Hbf (Alemania)",
+ "fecha_suceso": "2025-04-23",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mainz Hbf",
+  "provincia": null,
+  "pk": "W132",
+  "linea": null,
+  "texto": "Aguja W132, conexión de agujas en forma de s, poco después de una sección de pendiente en el tramo de entrada"
+ },
+ "entidades": [
+  "DB InfraGO AG",
+  "LTE Netherlands B.V."
+ ],
+ "resumen": "El 23 de abril de 2025, hacia las 08:54 h, el tren DGS 42525 de la empresa LTE Netherlands B.V. descarriló al atravesar la estación Mainz Hbf. El descarrilamiento se produjo en la aguja W132 con el segundo bogie del primer coche. No hubo heridos ni fallecidos, pero sí daños materiales en la infraestructura y en los vehículos.",
+ "causa_directa": "Combinación de discos de amortiguación insuficientemente lubricados y pulidos en el punto de enganche entre el primer y segundo coche, acoplamiento corto del enganche de tornillo, exceso de velocidad por parte del conductor al atravesar la estación, y el paso por una conexión de agujas en forma de s tras una sección de pendiente.",
+ "causas_sistemicas": "Falta de mantenimiento/lubricación de los discos de amortiguación del punto de enganche; acoplamiento corto del enganche de tornillo; exceso de velocidad del conductor en la estación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe intermedio publicado conforme al §5 apartado 5 del Reglamento de investigación de accidentes ferroviarios (EUV). La investigación se encuentra en la fase 4 – Análisis de los hechos. En la infraestructura no se detectaron deficiencias.",
+ "fecha": "2025-04-23",
+ "titulo_erail": "Train derailment, 23/4/2025, Mainz Hbf",
+ "ubicacion_erail": "Mainz Hbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-200109-190509-ciaf-la-florida",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-200109-190509-CIAF-LA FLORIDA.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0003/2009",
+ "titulo": "Rebase de señal de salida por tren de cercanías 5412 en la estación de La Florida (Asturias)",
+ "fecha_suceso": "2009-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "La Florida",
+  "provincia": "Asturias",
+  "pk": "15,057",
+  "linea": "61 Gijón - Laviana",
+  "texto": "A la salida de la estación de La Florida, trayecto El Berrón - Gijón, vía única general"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 20 de enero de 2009 a las 12:08 h, el tren de cercanías 5412 de FEVE, procedente del Berrón con destino Gijón, rebasó la señal de salida S1/3 de la estación de La Florida que indicaba parada (rojo). Al llegar a la baliza ASFA asociada a dicha señal se activó el freno de emergencia, deteniendo el tren tras talonar y rebasar con el primer bogie la aguja protegida por la señal. El tren de mercancías TR901 se detuvo en la señal avanzada E'2, evitando una colisión. Se produjo el talonamiento de la aguja 4 y retrasos de entre 5 y 20 minutos en seis trenes.",
+ "causa_directa": "El maquinista del tren 5412 rebasó la señal de salida S1/3 de la estación de La Florida que presentaba indicación de parada (rojo), incumpliendo lo estipulado en el Reglamento de Circulación de Trenes y Reglamento de Señales de FEVE.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Revisar los programas de reciclaje del personal de conducción, de manera que se haga especial énfasis en las actitudes y comportamientos que son fuentes de riesgos. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

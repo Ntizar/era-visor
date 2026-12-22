@@ -1,0 +1,45 @@
+{
+ "id": "no-5278",
+ "pais": "NO",
+ "erail_id": "NO-5278",
+ "md_es": "md-es/NO/2017/NO 11.03.2017 2017-08 Dallerud.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2017/08",
+ "titulo": "Colisión entre un tren y una excavadora sobre rieles en Dallerud, en la línea Dovrebanen, el 11 de marzo de 2017",
+ "fecha_suceso": "2017-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Lillehammer",
+  "provincia": null,
+  "pk": null,
+  "linea": "Dovrebanen",
+  "texto": "Dallerud, al sur de la estación de Lillehammer"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Veidekke AS"
+ ],
+ "resumen": "El sábado 11 de marzo de 2017 a las 05:27, el tren 304 colisionó con una excavadora sobre rieles que se encontraba en la vía en Dallerud, al sur de Lillehammer, en la línea Dovrebanen. Un malentendido entre el supervisor principal de seguridad del emplazamiento (HSV) y el supervisor local de seguridad (LSV), que conducía la excavadora, provocó que esta entrara erróneamente en la vía. El maquinista aplicó el freno de emergencia pero no fue posible detenerse a tiempo. Veidekke AS realizaba limpieza de zanjas por encargo de Bane NOR SF, trabajando de noche con seis breves disponibilidades entre circulaciones ordinarias de trenes.",
+ "causa_directa": "Un malentendido entre el HSV y el LSV hizo que la información de que antes de la siguiente disponibilidad debía pasar un tren no fuera captada por el LSV, lo que provocó que la excavadora entrara erróneamente en la vía.",
+ "causas_sistemicas": "La forma de trabajo con disponibilidades repetidas generaba grandes variaciones en el nivel de actividad, afectando la vigilancia y aumentando el riesgo de errores. La combinación de trabajo nocturno durante varias noches con sueño diurno insuficiente pudo producir acumulación de privación de sueño. La comunicación entre HSV y LSV no seguía el estándar de comunicación establecido para reducir malentendidos orales. El LSV no utilizó los imanes de contacto como exigía la normativa, y la confirmación verbal de su colocación tampoco se produjo.",
+ "recomendaciones": [
+  "Recomendación JB nº 2017/08T: Se recomienda a la Autoridad Ferroviaria Estatal que solicite a Bane NOR SF que evalúe los riesgos de la autorización/disponibilidad como forma de trabajo, a fin de aumentar la seguridad en los trabajos que conllevan una gran variación en el nivel de actividad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-03-11",
+ "titulo_erail": "Trains collision with an obstacle, 11-03-17, Dallerud (Norway)",
+ "ubicacion_erail": "Dallerud",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.1142507,
+ "lng": 10.4612694,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lillehammer",
+ "estacion": "Lillehammer"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-070607-191007",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_070607_191007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0036/2007",
+ "titulo": "Arrollamiento de peatón en la Línea 600 Valencia Nord – San Vicente Calders, entre Vila-Real y Burriana (Castellón)",
+ "fecha_suceso": "2007-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Castellón",
+  "pk": "61/700",
+  "linea": "Línea 600 Valencia Nord – San Vicente Calders",
+  "texto": "Plena vía, entre las estaciones de Vila-Real y Burriana, vía impar, tramo recto con buena visibilidad"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren de Larga Distancia 697 de Renfe, procedente de Barcelona Sants con destino a Málaga, arrolló a un peatón en el PK 61/700 de la Línea 600 Valencia Nord – San Vicente Calders, entre las estaciones de Vila-Real y Burriana. La víctima intentaba cruzar las vías junto a otro acompañante, pero no se percató de la llegada del tren en dirección Valencia. El maquinista accionó el silbato y el freno de emergencia, circulando a velocidad inferior a la máxima permitida (140 km/h). La persona fue evacuada al Hospital de la Plana de Vila-Real donde falleció horas después.",
+ "causa_directa": "Imprudencia de la víctima que cruzó las vías de forma indebida sin percatarse de la llegada del tren, invadiendo el gálibo de la vía.",
+ "causas_sistemicas": "Existencia de gran número de pasos viciosos en la zona; tramo no vallado aunque próximo a núcleo urbano y zona transitada.",
+ "recomendaciones": [
+  "Instalación de vallado en toda la zona, con independencia de la existencia de cerramiento en las parcelas.",
+  "Intensificar el Plan de instalación de cerramientos de las líneas.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar o deambular por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-06-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

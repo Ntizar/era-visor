@@ -1,0 +1,39 @@
+{
+ "id": "fi-md-fi-25-02-2008-b1-08r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/FI 25.02.2008 B1-08R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel de Kauramaa en Laukaa, Finlandia, entre tractor y tren de mercancías",
+ "fecha_suceso": "2008-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Laukaa",
+  "pk": null,
+  "linea": "Jyväskylä–Suolahti",
+  "texto": "Paso a nivel sin protección de Kauramaa, en Laukaa"
+ },
+ "entidades": [],
+ "resumen": "El 25 de febrero de 2008 a las 9:53 h, un tractor que regresaba de trabajos de arado por una carretera agrícola cruzó el paso a nivel sin protección de Kauramaa en Laukaa sin detenerse, colisionando con un tren de mercancías en ruta desde Jyväskylä hasta Suolahti. El conductor, única persona a bordo del tractor, falleció debido a sus heridas en el hospital más tarde ese mismo día. Los daños materiales al tractor y al material rodante ascendieron a unos 30.000 €. El paso a nivel no cumplía los requisitos de seguridad en cuanto a plataforma de espera y visibilidad.",
+ "causa_directa": "El conductor del tractor no observó el tren que se aproximaba y entró en el paso a nivel sin detenerse.",
+ "causas_sistemicas": "El paso a nivel no cumplía los requisitos de seguridad en lo que respecta a la plataforma de espera (demasiado corta) y a la visibilidad. La visibilidad del conductor pudo verse afectada por el sol que le daba de frente. La carretera agrícola estaba destinada únicamente al uso agrícola y no al tráfico de paso.",
+ "recomendaciones": [
+  "Eliminación del paso a nivel de Kauramaa; dos rutas más seguras en las proximidades de la vía dan acceso a los campos agrícolas.",
+  "Utilizar teléfonos móviles en la localización de accidentes o revisar la viabilidad de equipar todos los trenes con equipos de posicionamiento GPS para garantizar un reenvío rápido y preciso de la información de ubicación al centro de respuesta a emergencias (propuesta del Departamento de Rescate del Ministerio del Interior).",
+  "Los tractores utilizados en el tráfico por carretera deberían equiparse no solo con cabinas de seguridad, sino también con cinturones de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

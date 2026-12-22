@@ -1,0 +1,43 @@
+{
+ "id": "no-md-no-6196-2021-03-temarapport-str-mgjennomgang",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2020/NO-6196 - 2021-03 Temarapport strømgjennomgang.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021/03",
+ "titulo": "Informe temático sobre accidentes con paso de corriente en el periodo 2017–2019 (Noruega)",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Varias localizaciones en Noruega: Hallingskeid (línea de Bergen), norte de Lillestrøm (línea Hovedbanen), estación de Ski"
+ },
+ "entidades": [
+  "Bane NOR",
+  "Statens havarikommisjon"
+ ],
+ "resumen": "Informe temático de la Autoridad Noruega de Investigación de Accidentes sobre cuatro accidentes graves y más de 400 incidentes registrados en Synergi Life entre 2017 y 2019 relacionados con trabajos en o cerca de la catenaria ferroviaria. Los incidentes incluyeron contactos con la catenaria bajo tensión que causaron heridas graves a trabajadores. La investigación identificó debilidades en la planificación de los trabajos, la documentación actualizada de las instalaciones, la gestión de desviaciones comunicadas y la identificación de necesidades de competencia del personal.",
+ "causa_directa": null,
+ "causas_sistemicas": "Errores basados en normas o conocimientos (incumplimiento de procedimientos, manejo incorrecto de equipos); olvidos y despistes; deficiencias en los procesos formalizados de planificación de trabajos; documentación de instalaciones no actualizada; debilidades en la identificación de roles implicados y sus necesidades de formación y competencia; marco normativo superpuesto gestionado por varios ministerios sin interfaces claramente definidas; seguimiento insuficiente de incidentes no deseados y aprendizaje sistémico débil.",
+ "recomendaciones": [
+  "Recomendación dirigida a Bane NOR sobre el proceso de planificación de los trabajos",
+  "Recomendación dirigida a Bane NOR sobre la gestión de las desviaciones comunicadas",
+  "Recomendación dirigida a Bane NOR sobre la identificación de las necesidades de competencia",
+  "Recomendación dirigida a Bane NOR sobre la actualización de la documentación de las instalaciones"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

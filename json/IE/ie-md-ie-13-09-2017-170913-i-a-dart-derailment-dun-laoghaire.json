@@ -1,0 +1,45 @@
+{
+ "id": "ie-md-ie-13-09-2017-170913-i-a-dart-derailment-dun-laoghaire",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2017/IE 13.09.2017 170913_IÃ‰_A_DART_derailment_Dun_Laoghaire.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2018-001",
+ "titulo": "Descarrilamiento del servicio de pasajeros DART en el Aparato de Cambio DL115, Dun Laoghaire, 13 de septiembre de 2017",
+ "fecha_suceso": "2017-09-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dun Laoghaire",
+  "provincia": null,
+  "pk": null,
+  "linea": "Howth–Bray (DART)",
+  "texto": "Aparato de Cambio DL115, aproximadamente a 109 m de la Plataforma 2 de Dun Laoghaire"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)"
+ ],
+ "resumen": "El 13 de septiembre de 2017, el Tren E222 del servicio DART con destino Howth–Bray sufrió un descarrilamiento del bogie delantero al cruzar el Aparato de Cambio DL115 en Dun Laoghaire. El aparato de cambio había perdido detección de aguja y fue asegurado manualmente por un Operador de Aparatos de Cambio que no cumplió íntegramente las instrucciones del Libro de Normas de IÉ, dejando un hueco entre la punta de la lengua y el carril fijo. El Jefe de Circulación de Enclavamiento concedió permiso para pasar la Señal DL31 en peligro sin alcanzar una comprensión clara de la situación real. Aproximadamente sesenta y setenta pasajeros evacuaron de forma improvisada e incontrolada antes de que IÉ organizara una evacuación controlada.",
+ "causa_directa": "El paso del Tren E222 sobre el Aparato de Cambio DL115 averiado, que había sido asegurado incorrectamente por el Operador de Aparatos de Cambio al dejar un hueco entre los carriles fijos y las lenguas.",
+ "causas_sistemicas": "Deficiencias en los registros de formación, evaluación continua y desempeño de los operadores de aparatos de cambio; derogación que extendió el período de evaluación de seis a doce meses impidiendo la reevaluación del operador; la norma IM-SMS-027 fue redactada sin seguir los principios de la norma IM-SMS-014, autorizando una derogación sin evaluación de riesgos ni involucrar a todas las partes interesadas.",
+ "recomendaciones": [
+  "Al Gestor de Infraestructura (IM) de IÉ: realizar revisión completa de la norma IMO-SMS-031 y documentación asociada para identificar deficiencias en formación, evaluación continua y registro de desempeño.",
+  "Al IM y a la Empresa Ferroviaria (RU) de IÉ: evaluar la formación, evaluación y supervisión actuales de las Comunicaciones Críticas para la Seguridad conforme al Libro de Normas y normas IMO-SMS-033 y OPS-SMS-8.1.",
+  "A la RU de IÉ: revisar documentos sobre grandes interrupciones del servicio y emergencias, abordar deficiencias en gestión de pasajeros y evacuaciones improvisadas, y explicar dichos documentos al personal pertinente.",
+  "Al IM de IÉ: actualizar secciones pertinentes del Apéndice General y otra documentación para especificar dónde debe colocarse la pinza de aguja.",
+  "A IÉ: acordar e implementar redacción coherente en Libro de Normas, Apéndice General, material de formación e instrucciones orales sobre las instrucciones del operador de desvíos, destacando la importancia del orden de las tareas.",
+  "Al IM de IÉ: revisar requisitos de planos y especificaciones para calzos de desvío y garantizar que solo se dispongan calzos fabricados conforme a lo requerido.",
+  "A la RU de IÉ: informar al personal sobre los requisitos del Libro de Normas (Sección M 3.1.2) respecto a la colocación de un TCOD cuando no sea necesaria la protección mediante detonadores de emergencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

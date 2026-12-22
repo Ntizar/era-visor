@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2015-0674-5-zj-alairva-07-07-15",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/2015_0674_5_zj_alairva_07-07-15.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0674-5",
+ "titulo": "Descarrilamiento de un tren de mercancías en la estación de Kecskemét (Hungría) por calzo de fijación no retirado",
+ "fecha_suceso": "2015-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kecskemét",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía n.º X de la estación de Kecskemét, desvío n.º 28, sentido de salida hacia Kiskunlacháza"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV-START Vasúti Személyszállító Zártkörűen Működő Részvénytársaság"
+ ],
+ "resumen": "El 7 de julio de 2015 a las 02:10, el tren de mercancías n.º 73729 descarriló en el desvío n.º 28 de la estación de Kecskemét al salir de la vía n.º X con una velocidad de aproximadamente 10 km/h. Los dos primeros vagones descarrilaron tras arrastrar un calzo de fijación (topes de retención) colocado bajo la rueda del segundo vagón y atascado en el cruce del desvío. El calzo no fue detectado ni retirado antes de la salida por el maniobrador ni por el inspector de vagones. No hubo heridos ni fallecidos; los daños en vehículos e infraestructura fueron insignificantes.",
+ "causa_directa": "Un calzo de fijación (tope de retención) colocado en un lugar no prescrito bajo la rueda del segundo vagón no fue retirado antes de la salida del tren. Durante el deslizamiento, el calzo quedó atascado en el cruce del desvío n.º 28, provocando el levantamiento y descarrilamiento de los dos primeros vehículos.",
+ "causas_sistemicas": "La pintura de los calzos de fijación estaba desgastada y oxidada, lo que dificultaba su detección visual, especialmente en condiciones de iluminación deficiente. El maniobrador presumió erróneamente que el inspector de vagones había retirado el calzo, sin buscarlo activamente ni preguntar. Las costumbres establecidas en el puesto de servicio generaron ambigüedad en los ámbitos de responsabilidad. La normativa de inspección técnica de coches no incluye expresamente la obligación de comprobar objetos ajenos que impidan la rodadura de las ruedas. MÁV Zrt. no consideró necesaria la mejora de la visibilidad de los calzos pese a accidentes similares anteriores.",
+ "recomendaciones": [
+  "Se considera necesaria la ejecución de la recomendación de seguridad emitida durante la investigación del suceso BA2006-048-5-01, relativa a la mejora de la detectabilidad de los dispositivos de protección contra el arrastre (calzos de fijación). Destinatario: Autoridad Nacional de Transporte y empresas afectadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-07-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9138548,
+ "lng": 19.7008031,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kecskemét",
+ "estacion": "Kecskemét"
+}

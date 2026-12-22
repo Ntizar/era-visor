@@ -1,0 +1,38 @@
+{
+ "id": "uk-182",
+ "pais": "GB",
+ "erail_id": "UK-182",
+ "md_es": "md-es/UK/2006/060108_R062006_ScateMoor_08012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2006",
+ "titulo": "Lesión grave a un ciclista en el paso a nivel de camino para caballos de Scate Moor, cerca de York",
+ "fecha_suceso": "2006-01-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Yorkshire del Norte, Inglaterra",
+  "pk": null,
+  "linea": "York–Harrogate",
+  "texto": "Paso a nivel de camino para caballos de Scate Moor, 16 km al oeste de York, entre las estaciones de Cattal y Knaresborough"
+ },
+ "entidades": [
+  "Northern Rail",
+  "Network Rail"
+ ],
+ "resumen": "Un ciclista sufrió la amputación de una pierna cuando el tren 2C13 (servicio York–Leeds vía Harrogate) pasó por el paso a nivel de camino para caballos de Scate Moor, cerca de York. El ciclista era el único testigo y no pudo recordar el periodo crítico entre llegar al paso a nivel y el impacto. No se encontraron deficiencias en la infraestructura, el tren, la conducción ni la señalización que pudieran haber contribuido al accidente.",
+ "causa_directa": "El ciclista se encontraba en el paso a nivel en el momento en que el tren 2C13 circulaba por él. No es posible determinar con certeza la causa raíz; o bien perdió el conocimiento antes del paso del tren, o bien llegó al paso a nivel sin detenerse, no miró ni escuchó, y cayó resbalando o retrocediendo.",
+ "causas_sistemicas": "Factores contribuyentes posibles: ligera disminución de la agudeza visual del ciclista (no llevaba gafas ni lentes de contacto), falta de luz (oscuro, clima adverso), y zapatillas de ciclismo con barro en las suelas que podrían haber aumentado la posibilidad de resbalar.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2006-01-08",
+ "titulo_erail": "Level crossing accident, 08/01/2006, Scate Moor footpath level crossing between Whixley and Cattal Station (United Kingdom)",
+ "ubicacion_erail": "Scate Moor footpath level crossing between Whixley and Cattal Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

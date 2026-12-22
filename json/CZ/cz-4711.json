@@ -1,0 +1,49 @@
+{
+ "id": "cz-4711",
+ "pais": "CZ",
+ "erail_id": "CZ-4711",
+ "md_es": "md-es/CZ/2015/CZ 11.01.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-114/2015/DI",
+ "titulo": "Colisión del tren regional Os 14905 con dos árboles caídos sobre la vía entre las estaciones Rožná y Nedvědice (República Checa)",
+ "fecha_suceso": "2015-01-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rožná",
+  "provincia": null,
+  "pk": "76,100",
+  "linea": "325A Žďár nad Sázavou – Tišnov",
+  "texto": "Vía férrea regional, pk 76,100, entre las estaciones Rožná y Nedvědice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organizace státu (SŽDC)",
+  "České dráhy, a. s.",
+  "Lesy České republiky, s. p."
+ ],
+ "resumen": "El 11 de enero de 2015 a las 6:55 h, el tren de pasajeros regional Os 14905 colisionó con dos árboles que se arrancaron y cayeron sobre la vía en servicio en el pk 76,100 de la línea 325A, entre las estaciones Rožná y Nedvědice. Los árboles, situados en la zona de protección de la vía, presentaban pudrición interna. El suceso dejó un herido y daños materiales estimados en 500 000 CZK. La investigación determinó que los árboles no fueron detectados ni eliminados durante las inspecciones periódicas de la línea por parte del gestor de infraestructuras.",
+ "causa_directa": "Arrancamiento y posterior caída de dos árboles, crecidos en la zona de protección de la vía, sobre la vía en servicio. Factor contribuyente: pudrición interna de ambos árboles.",
+ "causas_sistemicas": "Valoración no sistemática e inconsistente de las fuentes de peligro para la vía en su zona de protección y no adopción de medidas correspondientes por parte del gestor de la vía. Inexistencia de un sistema de formación y verificación de conocimientos de los trabajadores encargados de la inspección de líneas en materia de valoración del estado sanitario de la vegetación en la zona de protección de la vía, así como inexistencia de un sistema de dichas inspecciones.",
+ "recomendaciones": [
+  "Al gestor de la vía (Správa železniční dopravní cesty): crear un sistema que garantice el estricto cumplimiento de las reglas y procedimientos para la identificación de la vegetación en la zona de protección de la vía que constituya una fuente de peligro por su altura, edad, estabilidad reducida y estado sanitario.",
+  "Al gestor de la vía (Správa železniční dopravní cesty): especificar e implantar en sus procedimientos tecnológicos los requisitos básicos de competencia profesional de las personas encargadas de la inspección de las vías para la identificación de la vegetación peligrosa.",
+  "Al gestor de la vía (Správa železniční dopravní cesty): implantar un sistema de formación y verificación periódica de conocimientos de las personas encargadas de inspección de vías y de quienes realicen podas y talas de vegetación, de modo que cumplan los requisitos de competencia profesional al menos a nivel básico.",
+  "Al Drážní úřad (Autoridad Ferroviaria Checa): adoptar una medida propia encaminada a extender las recomendaciones anteriores a todos los demás gestores de vías férreas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-01-11",
+ "titulo_erail": "Trains collision with an obstacle, 11-01-15, open line between Rozna - Nedvedice stations (Czech Republic)",
+ "ubicacion_erail": "open line between Rozna - Nedvedice stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4727884,
+ "lng": 16.2453624,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rožná",
+ "estacion": "Rožná"
+}

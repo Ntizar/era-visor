@@ -1,0 +1,40 @@
+{
+ "id": "es-md-es-if-260913-281014-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/ES IF_260913_281014_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0066/2013",
+ "titulo": "Conato de colisión por rebase indebido de señal E1 en el puesto de bloqueo de Río Duero (Valladolid)",
+ "fecha_suceso": "2013-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Río Duero",
+  "provincia": "Valladolid",
+  "pk": "167+867",
+  "linea": "AV 080 Madrid Chamartín – Valladolid Campo Grande",
+  "texto": "Señal de entrada E1 del puesto de bloqueo de Río Duero, tramo bifurcación Cambiador Valdestillas – Valladolid Campo Grande"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de septiembre de 2013 a las 09:19, en el puesto de bloqueo de Río Duero (Valladolid), se produjo un conato de colisión entre los trenes de viajeros 4083 (Madrid–Santander) y 4076 (Vitoria–Madrid), ambos de Renfe Operadora. El tren 4083 rebasó indebidamente la señal de entrada E1 que indicaba parada, tras una falta de atención del maquinista que no frenó a tiempo desde la baliza previa de la señal avanzada. Ambos trenes quedaron enfrentados a una distancia de 959 metros sin producirse contacto ni daños personales.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 4083, concretamente una falta de atención en la conducción que provocó el incumplimiento de las órdenes dadas por las señales y el rebase indebido de la señal E1 que indicaba parada.",
+ "causas_sistemicas": "La transición del sistema ERTMS al ASFA analógico (STM EBICAB) permite velocidades elevadas hasta cerca de la señal de entrada, lo que podría agravar las consecuencias de una falta de atención del maquinista. Se detectó además un incidente similar en el mismo lugar en 2010 (expediente 39/2010).",
+ "recomendaciones": [
+  "Analizar la viabilidad de introducir modificaciones en el material 130 para que sea posible la transición del ERTMS a ASFA Digital sin necesidad de efectuarla a tren parado, extendiendo en su caso al resto de material con esta problemática. Destinatario: Renfe Operadora."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

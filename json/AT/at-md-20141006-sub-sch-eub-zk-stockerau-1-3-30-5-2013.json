@@ -1,0 +1,50 @@
+{
+ "id": "at-md-20141006-sub-sch-eub-zk-stockerau-1-3-30-5-2013",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20141006_SUB_SCH_EUB_ZK_Stockerau_1.3 30.5.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.340-IV/BAV/UUB/SCH/2013",
+ "titulo": "Colisión de un tren de pasajeros con una grúa sobre raíles en la estación de Stockerau el 30 de mayo de 2013",
+ "fecha_suceso": "2013-05-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Stockerau",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Stockerau"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG"
+ ],
+ "resumen": "Un tren de pasajeros (Z 21632) colisionó con una grúa sobre raíles estacionada en la zona de peligro de las vías en la estación de Stockerau, el 30 de mayo de 2013. El accidente se produjo durante unas obras de construcción en la vía, donde las medidas de aseguramiento no se establecieron ni aplicaron correctamente. Hubo personas heridas y daños materiales en la infraestructura y en los vehículos.",
+ "causa_directa": "Las normativas vigentes del gestor de infraestructura (DV V3, ÖBB 40 y DB 601.02) se contradicen parcialmente. Datos imprecisos en las disposiciones de ejecución relativas a las obras de construcción (Betra). Comunicación no conforme a la normativa dentro de la obra y con los órganos responsables de la conducción de la explotación, en relación con la no adopción de las medidas de protección necesarias.",
+ "causas_sistemicas": "Contradicciones entre normativas vigentes del IM para medidas de seguridad en obras. Falta de jerarquía inequívoca de las medidas de aseguramiento. Errores de planificación y simplificación insuficiente de documentos y funciones en la ejecución de obras. Instrucciones de seguridad inadecuadas o incompletas antes del inicio de los trabajos.",
+ "recomendaciones": [
+  "A-2014/037 – Al IM: Garantizar mediante disposiciones vinculantes y supervisión exhaustiva que las medidas de aseguramiento para obras en la zona de peligro de las vías se establezcan y apliquen conforme a la ley, respetando la jerarquía inequívoca de medidas de protección.",
+  "A-2014/038 – Al IM: Adoptar medidas organizativas para simplificar y unificar los documentos necesarios para la preparación y ejecución de obras de construcción, evitando errores de planificación y puesta en práctica.",
+  "A-2014/039 – Al IM: Simplificar y unificar las funciones y tareas necesarias en la ejecución de obras en la zona de peligro de las vías, garantizando que todas las funciones exigidas por la normativa estén cubiertas y revisando las funciones adicionales.",
+  "A-2014/040 – Al IM: Definir de forma clara las medidas necesarias antes del inicio de las obras de construcción y asegurar su cumplimiento sin omisiones (p. ej. instrucción sobre peligros del tráfico ferroviario).",
+  "A-2014/041 – Al IM: No iniciar las obras hasta que todas las medidas preparatorias necesarias se hayan completado de forma fiable (instrucción de trabajadores, prueba auditiva, aprobación coordinada para el inicio).",
+  "A-2014/042 – Al bmvit: Adoptar medidas estructurales generales más amplias para la seguridad en obras de construcción en la zona de peligro de las vías, incluyendo revisión de reglamentaciones contradictorias, reconsideración de funciones de coordinación y reducción de interfaces.",
+  "A-2014/043 – Al IM: Garantizar que en la elaboración del Betra todas las actividades relevantes y las medidas derivadas se incorporen adecuadamente y se describan de forma clara e inequívoca."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.3822983,
+ "lng": 16.213402,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stockerau",
+ "estacion": "Stockerau"
+}

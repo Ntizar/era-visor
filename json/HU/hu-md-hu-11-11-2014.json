@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-hu-11-11-2014",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 11.11.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1189-5",
+ "titulo": "Colisión entre tren regional y camión con remolque en paso a nivel AS515 entre Bátaszék y Hidas-Bonyhád",
+ "fecha_suceso": "2014-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hungría",
+  "pk": null,
+  "linea": "Baja – Máza-Szászvár",
+  "texto": "Paso a nivel AS515 entre las estaciones de Bátaszék y Hidas-Bonyhád"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 11 de noviembre de 2014, el tren regional n.º 38715, compuesto por un automotor de la serie 54-29, colisionó en el paso a nivel AS515 entre las estaciones de Bátaszék y Hidas-Bonyhád con un conjunto de vehículos (camión y remolque cargado de maíz) que cruzaba el paso a nivel a pesar de la señalización roja del semáforo luminoso. El maquinista falleció por las lesiones graves sufridas como consecuencia del aplastamiento de la cabina de conducción; el revisor jefe sufrió lesiones leves. El automotor descarriló con el primer eje y sufrió daños graves, y el remolque del camión volcó derramando su carga.",
+ "causa_directa": "El conductor del camión atravesó el paso a nivel a pesar de la señal roja intermitente del semáforo luminoso, probablemente deslumbrado por la radiación solar reflejada en el espejo retrovisor, sin haber detectado la señal luminosa ni al tren que se aproximaba.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación no considera necesaria la emisión de recomendaciones de seguridad. Se menciona un suceso similar anterior ocurrido el 22 de abril de 2013 en Sárosd (expediente 2013-309-5).",
+ "fecha": "2014-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

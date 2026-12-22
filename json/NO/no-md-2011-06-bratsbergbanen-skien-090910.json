@@ -1,0 +1,40 @@
+{
+ "id": "no-md-2011-06-bratsbergbanen-skien-090910",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2011-06-Bratsbergbanen-Skien-090910.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/06",
+ "titulo": "Incendio en tren Y1-1300 de NSB AS en Valeseter, Bratsbergbanen, entre Valebø y Skien",
+ "fecha_suceso": "2010-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "159",
+  "linea": "Bratsbergbanen",
+  "texto": "Valeseter, entre Valebø y Nisterud (Utsikten), tramo Notodden–Skien"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 9 de septiembre de 2010, el tren 2573 (automotor Y1-1300) que circulaba desde Notodden hacia Skien experimentó una pérdida de tracción y parada del motor A. Al detenerse el maquinista en Utsikten (pk 159) observó humo y llamas alrededor del motor, procediendo a evacuar a los 19 pasajeros. El incendio se originó por una fuga de aceite en la manguera del turbocompresor que salpicó sobre superficies calientes del motor. No hubo lesiones personales, pero los daños materiales fueron considerables.",
+ "causa_directa": "Fuga de aceite en la tubería de aceite del turbocompresor, provocada por una construcción desafortunada en la conducción y fijación de la manguera combinada con un programa de inspección deficiente. El aceite entró en contacto con el turbocompresor y el colector de escape a temperatura suficiente para su ignición.",
+ "causas_sistemicas": "Riesgo de incendio no identificado ni gestionado en la gestión de seguridad de NSB AS para el tipo Y1; esquema de mantenimiento sin actividades dirigidas a detectar desgaste que pueda provocar fugas; ausencia de sistema de detección y extinción automática de incendios en las salas de motor; separación insuficiente entre sala de motor y sección de pasajeros; dotación de un solo persona que retrasa la detección; experiencia de incidente anterior (JB 2/2003) no utilizada en la gestión de seguridad; falta de plan específico de intervención para incendios en trenes.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2011/11T: Se recomienda al Statens jernbanetilsyn que ordene a NSB AS revisar y evaluar la construcción del tipo de tren Y1, el programa de mantenimiento y las normas de tripulación, así como realizar las modificaciones necesarias para garantizar que se cumplen los requisitos de seguridad frente al riesgo de incendio por fuga de aceite en la sala de motor."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

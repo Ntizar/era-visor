@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20121016-eub-2012-05-29-ze-z68272-klein-schwechat",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20121016_EUB_2012_05_29_ZE_Z68272_Klein_Schwechat.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.300-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento en maniobra y preparación defectuosa del tren 68272 en la estación de Klein Schwechat (Austria)",
+ "fecha_suceso": "2012-05-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Klein Schwechat",
+  "provincia": null,
+  "pk": "18,398",
+  "linea": "12401",
+  "texto": "Estación de Klein Schwechat, vía 309 (tramo de la vía 9), zona del guardacanto del desvío 12"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El 29 de mayo de 2012, durante la formación del tren Z 68272 en la estación de Klein Schwechat, se detuvo un grupo de vagones cargado con 319 t mediante zapato de freno, superando los límites permitidos según la normativa DV V3 § 19. Las vibraciones generadas por el uso inadecuado del zapato de freno provocaron el descarrilamiento de un eje que no fue detectado por el personal de maniobras ni por el servicio técnico de material móvil. En la salida del tren, como consecuencia de ese descarrilamiento previo, el segundo eje del bogie del noveno vagón descarriló al recorrer un desvío, dañando la HLL y activando una frenada de emergencia.",
+ "causa_directa": "Descarrilamiento de un eje ocurrido durante las maniobras de formación del tren al detener un grupo de vagones con masa excesiva (319 t) mediante zapato de freno, contraviniendo la normativa DV V3 § 19. Las vibraciones producidas por el modo de uso de los zapatos de freno condujeron al descarrilamiento del eje, que no fue detectado posteriormente.",
+ "causas_sistemicas": "La geometría de la vía presentaba resaltes de soldadura (Spritzstoß) cuya influencia en las vibraciones no fue investigada. IS2-T1 no define plazos para la subsanación de defectos de vía ni medidas operativas preventivas (como prohibir el frenado con zapato de freno en zonas con resaltes). El descarrilamiento previo no fue detectado por el jefe de maniobras, el coordinador de maniobras ni el jefe de material móvil. La lista de composición presentaba orden incorrecto de vagones.",
+ "recomendaciones": [
+  "Revisar si las disposiciones para el uso y mantenimiento de zapatos de freno (ZSB 14) deben adaptarse a los conocimientos técnicos actuales. Dirigida a: BMVIT.",
+  "Revisar si en IS2-T1 deben establecerse plazos para la subsanación de defectos de vía y definir medidas operativas necesarias hasta la subsanación, como prohibir el frenado con zapato de freno en zonas con resaltes de soldadura. Dirigida a: IM.",
+  "Incluir el tratamiento del incidente en la instrucción de servicio para personal de maniobras. Dirigida a: IM.",
+  "Revisar si las disposiciones relativas al uso de zapatos de freno de una sola cara en la ZSB 14 siguen siendo relevantes. Dirigida a: IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "lat": 48.1442396,
+ "lng": 16.4691374,
+ "metodo_geo": "poblacion_osm",
+ "geo_nota": "Klein-Schwechat"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-10623-final-report-v1-0-train-derailment-ludwigshafen-ogg",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2024/de-10623 final report v1.0 train derailment ludwigshafen-oggersheim 20241031.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2024-10/016-3323",
+ "titulo": "Descarrilamiento del EZK 55240 en la aguja W7 de la estación de Ludwigshafen-Oggersheim por avería de agujas",
+ "fecha_suceso": "2024-10-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ludwigshafen-Oggersheim",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 2, aguja W7, estación de Ludwigshafen-Oggersheim"
+ },
+ "entidades": [
+  "DB (gestor de infraestructura / EIU)"
+ ],
+ "resumen": "El 31.10.2024 a las 22:48 h, el tren EZK 55240 descarriló en la aguja W7 de la estación de Ludwigshafen-Oggersheim. Un tercero había colocado objetos en las partes móviles de las agujas W7 y W9, impidiendo que alcanzaran la posición final requerida. La jefa de maniobras (Fdl-in) detectó las averías pero omitió comprobar la posición correcta de las agujas en la instalación exterior y autorizó la entrada del tren mediante una orden escrita, a pesar de que no se cumplían las condiciones necesarias para la circulación.",
+ "causa_directa": "Un tercero colocó objetos en las partes móviles de las agujas W7 y W9, impidiendo su correcto posicionamiento. La Fdl-in no comprobó la posición correcta de las agujas en la instalación exterior y autorizó la entrada del EZK 55240 sin que se cumplieran las condiciones necesarias para la circulación.",
+ "causas_sistemicas": "Errores individuales situacionales en la aplicación de los procedimientos de explotación por parte de la Fdl-in; deficiencias en la gestión de competencias conforme a la recomendación BEU n.º 04/2025.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La BEU no emite recomendaciones de seguridad propias; remite a la recomendación n.º 04/2025 sobre mejora de la gestión de competencias publicada en el informe sobre la colisión entre Bf Meinersen y Hp Leiferde. Tras el suceso, la Fdl-in fue retirada del servicio y reciclada, pero no superó la evaluación de idoneidad.",
+ "fecha": "2024-10-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4931776,
+ "lng": 8.3817422,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ludwigshafen-Oggersheim",
+ "estacion": "Ludwigshafen-Oggersheim"
+}

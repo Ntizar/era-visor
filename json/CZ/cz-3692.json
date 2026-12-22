@@ -1,0 +1,48 @@
+{
+ "id": "cz-3692",
+ "pais": "CZ",
+ "erail_id": "CZ-3692",
+ "md_es": "md-es/CZ/2014/CZ 23.04.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1160/2014/DI",
+ "titulo": "Colisión del tren de mercancías Pn 66301 con un autobús en el paso a nivel P2724 de la estación de Všetaty",
+ "fecha_suceso": "2014-04-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Všetaty",
+  "provincia": null,
+  "pk": "361,191",
+  "linea": null,
+  "texto": "vía de estación n.º 2, paso a nivel P2724"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC)",
+  "ČD Cargo, a. s.",
+  "ČSAD Střední Čechy, a. s."
+ ],
+ "resumen": "El 23 de abril de 2014 a las 11:07 h, el tren de mercancías Pn 66301 colisionó con la parte trasera de un autobús que había quedado detenido entre los pasos a nivel P2675 y P2724 en la estación de Všetaty. El autobús, de más de 6,5 m de longitud, no había logrado cruzar completamente el paso a nivel P2724 antes de su cierre, quedando su parte trasera dentro de la zona de peligro. No hubo heridos; los daños materiales ascendieron a 328 000 CZK. La investigación reveló deficiencias en la señalización y el control previo de estos pasos a nivel.",
+ "causa_directa": "La invasión de la parte trasera del autobús detenido ante el sinalizador del paso a nivel cerrado P2675 en la zona de peligro del paso a nivel P2724 en el momento de su cierre y del paso del tren por el paso a nivel.",
+ "causas_sistemicas": "Actividad de control ineficaz (insuficiente) en las inspecciones de los pasos a nivel P2724 y P2675, al no haberse detectado las fuentes de peligro para la vía ni el estado inadecuado de la vía terrestre adyacente, ni la señalización de tráfico insuficiente. Aprobación y ejecución del proyecto de reconstrucción de la señalización sin evaluación profesional de su repercusión en la circulación segura de vehículos largos entre los pasos a nivel ni en la seguridad de la explotación ferroviaria.",
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC: comprobar si en la vía explotada existen otros pasos a nivel ferroviarios entre los cuales la distancia en la vía terrestre adyacente sea insuficiente y los conductores no sean advertidos mediante señalización de tráfico de la longitud máxima admisible del vehículo.",
+  "Al gestor de la vía SŽDC: en caso de que existan otros pasos a nivel similares, adoptar sin dilación las medidas que garanticen la seguridad del transporte ferroviario y por carretera en dichos pasos a nivel.",
+  "Al Drážní úřad (Ferrocarril de la República Checa): adopción de una medida propia encaminada a garantizar la ejecución de la recomendación anterior también por parte de los demás gestores de vías en la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-04-23",
+ "titulo_erail": "Level crossing accident, 23-04-14, Vsetaty station (Czech Republic)",
+ "ubicacion_erail": "Vsetaty station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2822189,
+ "lng": 14.5849699,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Všetaty",
+ "estacion": "Všetaty"
+}

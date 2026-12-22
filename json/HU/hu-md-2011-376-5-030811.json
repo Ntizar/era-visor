@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2011-376-5-030811",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-376-5-030811.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-376-5",
+ "titulo": "Atropellamiento de dos ciclistas en paso a nivel AS1449 entre Balatonlelle felső y Balatonboglár, Hungría",
+ "fecha_suceso": "2011-08-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Balatonlelle felső",
+  "provincia": "Somogy",
+  "pk": "1449+75",
+  "linea": "línea principal nacional n.º 30 Budapest – Murakeresztúr",
+  "texto": "Paso a nivel de la carretera AS1449 entre las estaciones de Balatonlelle felső y Balatonboglár, en el área urbana del municipio de Balatonlelle"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 3 de agosto de 2011 a las 11:42, el tren expreso nacional n.º 852 atropelló a dos ciclistas en el cruce a nivel de la carretera AS1449 entre las estaciones de Balatonlelle felső y Balatonboglár. Los ciclistas, un hombre y una mujer mayores, entraron en el paso a nivel sorteando la barrera semiautomática que estaba cerrada, pese a la señal luminosa de prohibición. La mujer cayó sobre la vía y el hombre bajó de su bicicleta para ayudarla; ambos fallecieron en el lugar. El maquinista detectó la presencia de los ciclistas, emitió la señal acústica de atención y aplicó el freno de emergencia, pero no pudo evitar el atropello.",
+ "causa_directa": "Los ciclistas atravesaron el paso a nivel a pesar de la señal luminosa de prohibición y con la barrera semiautomática en posición horizontal cerrada. La mujer cayó sobre la vía y el hombre intentó ayudarla sin poder abandonar el perfil de vía antes de la llegada del tren.",
+ "causas_sistemicas": "La configuración del paso a nivel, el tráfico intenso y el régimen de tráfico establecido en la intersección debido a las vías de acceso desde múltiples direcciones conllevan un riesgo de accidente. La falta de un paso adecuado para ciclistas junto al cambio de lado del carril bici respecto a la vía férrea favorece situaciones de riesgo. Las señales de tráfico giradas y los vehículos estacionados frente a la barrera luminosa reducen la visibilidad y seguridad.",
+ "recomendaciones": [
+  "Recomendación de seguridad emitida a las organizaciones afectadas para aumentar la seguridad del tráfico en el entorno del paso a nivel"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.7947331,
+ "lng": 17.7201725,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Balatonlelle felső",
+ "estacion": "Balatonlelle felső"
+}

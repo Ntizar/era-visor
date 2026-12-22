@@ -1,0 +1,38 @@
+{
+ "id": "cz-5552",
+ "pais": "CZ",
+ "erail_id": "CZ-5552",
+ "md_es": "md-es/CZ/2017/CZ 15.12.2017 ZZ Praha hl. n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4620/2017/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 25907 más allá de la señal «Fin de la ruta del tren» y colisión con tope de maniobras en Praha hl. n.",
+ "fecha_suceso": "2017-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha hl. n.",
+  "provincia": null,
+  "pk": "185,714",
+  "linea": "Praha-Vysočany – Praha hl. n. – Praha-Smíchov",
+  "texto": "Estación Praha hl. n., extremo sur, vía de estación n.º 13a, señal con la indicación «Fin de la ruta del tren» en el pk 185,714"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 15 de diciembre de 2017, el tren regional Os 25907 circuló más allá de la señal principal Lc13a con indicación «Alto» en la estación Praha hl. n., sin respetar dicha señal. El tren continuó por la vía de estación n.º 13a hasta colisionar con el tope de maniobras (topador), produciéndose un rebote posterior de la composición. La contaminación de las superficies rodantes de los raíles (arena y sustancias petrolíferas) provocó la pérdida de adherencia y el bloqueo de las ruedas durante la frenada final, aumentando la velocidad de impacto. El maquinista no garantizó una frenada oportuna que detuviera el tren antes de la señal o del topador.",
+ "causa_directa": "No respetar la indicación «Alto» de la señal principal (de ruta) Lc13a en la estación Praha hl. n. por parte del maquinista del tren Os 25907 y la circulación no autorizada más allá de la señal con la indicación «Fin de la ruta del tren».",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante intervención activa la circulación no autorizada del tren más allá de la señal que prohíbe la circulación. Incumplimiento de los procedimientos tecnológicos del gestor de la vía y del transportista por parte del maquinista, quien no garantizó una tecnología de conducción adecuada a las condiciones locales de adherencia reducida, dada su corta experiencia profesional.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El transportista ČD emitió tras el suceso una hoja informativa para todos los maquinistas, jefes de maniobras y maniobristas de DKV Praha (plazo: 31 de marzo de 2018). Se detectó que la señal «Fin de trayecto de tren» en la vía 13a estaba expresada mediante una señal no transmisible «Námezník» en lugar de «Koncovník». Daños totales: 6 500 Kč. 2 heridos leves.",
+ "fecha": "2017-12-15",
+ "titulo_erail": "Trains collision with an obstacle, 15-12-17, Praha hlavní nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "Praha hlavní nádraÅ¾í station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "uk-3517",
+ "pais": "GB",
+ "erail_id": "UK-3517",
+ "md_es": "md-es/UK/2014/UK 20.03.2014 Greenford.md",
+ "modelo": "qwen4-max",
+ "expediente": "29/2014",
+ "titulo": "Entrada no autorizada de un tren en vía simple tras pasar dos señales en peligro cerca de Greenford (Londres)",
+ "fecha_suceso": "2014-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Greenford",
+  "provincia": "Middlesex",
+  "pk": null,
+  "linea": "Old Oak Common West Junction–Northolt Junction (South Ruislip)",
+  "texto": "Bifurcación triangular de Greenford; señales GE55 y GE50 en peligro; tramo de vía simple entre Greenford y South Ruislip, ocupado por un tren de mercancías"
+ },
+ "entidades": [
+  "Network Rail (Western Route)",
+  "Chiltern Railways Company Ltd"
+ ],
+ "resumen": "El 20 de marzo de 2014, hacia las 11:55 h, el tren de pasajeros 2M30 de las 11:36 h de London Paddington a West Ruislip, operado por Chiltern Railways, pasó dos señales consecutivas en peligro (GE55 y GE50) cerca de Greenford, al oeste de Londres. Un tren de mercancías seguía ocupando la vía simple entre Greenford y South Ruislip, por lo que el operador de señales de Greenford mantenía la señal de la bifurcación en peligro. El tren, que circulaba a unos 32 km/h, entró en el tramo de vía simple y recorrió aproximadamente 1,6 km hasta que fue detenido tras recibir un mensaje de radio de emergencia enviado desde la estación de señales de Marylebone. El TPWS no intervino porque el equipo embarcado se había autoaislado durante la preparación del tren en Paddington, y el operador de señales de Greenford no intentó la llamada de emergencia GSM-R porque su terminal le indicaba que el tren ya no estaba en su área. Nadie resultó herido.",
+ "causa_directa": "El maquinista del tren de pasajeros no reaccionó a las dos señales en peligro, por razones que no pudieron determinarse con certeza; posiblemente interpretó que tenía vía libre a través de Greenford a partir del aspecto de la señal anterior.",
+ "causas_sistemicas": "El equipo TPWS embarcado se había autoaislado en la preparación del tren y el maquinista condujo pese a la luz intermitente de aviso en cabina; la configuración del sistema GSM-R (modo LDA/ELDA y la inclusión de la casilla de describer 0067 en Marylebone South) hacía desaparecer el tren de la terminal de Greenford poco después de pasar la estación de señales, disuadiendo al operador de intentar la llamada de emergencia; las normas de diseño de GSM-R no contemplaron la necesidad de contactar con un tren que hubiera rebasado la última señal del área; deficiencias en los procesos de gestión de maquinistas de la empresa y en la formación de los operadores de señales en el uso del GSM-R.",
+ "recomendaciones": [
+  "A Chiltern Railways: revisar los procesos de gestión de maquinistas de la empresa.",
+  "A Network Rail: revisar la configuración del sistema de radio GSM-R en cuanto a su efecto sobre la capacidad de los operadores de señales para contactar directamente con los trenes dentro de sus áreas de control.",
+  "A Network Rail: mejorar la formación impartida a los operadores de señales en el uso del sistema GSM-R."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Lecciones aprendidas identificadas: para los operadores de señales, sobre el uso de la liberación retardada de señales para advertir a los maquinistas del estado de la vía por delante; para las empresas operadoras de trenes, sobre la actualización del equipo TPWS embarcado. Tras el suceso, Network Rail modificó la configuración GSM-R eliminando la casilla 0067 de la configuración ELDA de Marylebone South.",
+ "fecha": "2014-03-20",
+ "titulo_erail": "Spad, 20-03-14, Greenford, Greater London (United Kingdom)",
+ "ubicacion_erail": "Greenford, Greater London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5421177,
+ "lng": -0.3447996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Greenford",
+ "estacion": "Greenford"
+}

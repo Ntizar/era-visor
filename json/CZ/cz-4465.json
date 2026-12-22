@@ -1,0 +1,46 @@
+{
+ "id": "cz-4465",
+ "pais": "CZ",
+ "erail_id": "CZ-4465",
+ "md_es": "md-es/CZ/2014/CZ 28.11.2014 ZZ_Bohumin_WEB.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3817/2014/DI",
+ "titulo": "Descarrilamiento de un vehículo ferroviario remolcado del tren Pn 49792 en la estación ferroviaria Bohumín",
+ "fecha_suceso": "2014-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bohumín – THÚ",
+  "provincia": "República Checa",
+  "pk": "276,529",
+  "linea": null,
+  "texto": "Vía de tráfico n.º 27, curva izquierda de radio 225 m sin peralte ni transiciones, pk 276,529"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Advanced World Transport, a. s."
+ ],
+ "resumen": "El 28 de noviembre de 2014, a las 8:20 h, el tren de mercancías Pn 49792 descarriló un vagón (TDV 88 54 9200 064-5, acoplado como 8.º tras la locomotora) al pasar por la vía de tráfico n.º 27 en la estación ferroviaria Bohumín – THÚ, en una curva de radio 225 m sin peralte ni transiciones. El descarrilamiento se debió a la pérdida de rigidez estructural de la vía causada por traviesas de madera podridas y tornillos R1 corroídos que no garantizaban la sujeción adecuada del carril. No hubo lesiones personales; el daño material ascendió a 470 600 Kč.",
+ "causa_directa": "No garantía de la rigidez estructural requerida de la vía de tráfico n.º 27, provocando ensanchamiento y cambio de la anchura de vía en el punto del suceso.",
+ "causas_sistemicas": "Creación del sistema de garantía de la seguridad mediante normas adoptadas de otro gestor de infraestructura con organización completamente distinta, sin armonizar los elementos del SMS propio con los adoptados. Uso de soportes de carril de madera podridos y desgastados, y tornillos R1 con corrosión en roscas dañadas. Permiso a largo plazo para circular por curva de radio 225 m sin peralte a velocidad superior a la admisible para vehículos convencionales.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura České dráhy, a. s.: armonizar los elementos del sistema de garantía de la seguridad de la explotación ferroviaria de ámbito nacional con los procedimientos tecnológicos uniformes y la responsabilidad de directivos y empleados contenidos en las normas utilizadas (adoptadas).",
+  "A la Drážní úřad (Autoridad Ferroviaria): adoptar medidas propias para garantizar la aplicación de la recomendación anterior también en otros gestores de infraestructura de la República Checa, o medidas en el proceso de emisión o modificación del certificado de seguridad desde el punto de vista de la integridad y corrección del sistema de garantía de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-28",
+ "titulo_erail": "Train derailment, 28-11-14, Bohumín station (Czech Republic)",
+ "ubicacion_erail": "Bohumín station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9007686,
+ "lng": 18.3595735,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bohumín",
+ "estacion": "Bohumín"
+}

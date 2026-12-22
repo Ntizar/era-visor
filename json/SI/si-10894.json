@@ -1,0 +1,46 @@
+{
+ "id": "si-10894",
+ "pais": "SI",
+ "erail_id": "SI-10894",
+ "md_es": "md-es/SI/2021/si-10894 - final report, med postajama sevnica in blanca, 29. 3. 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-8/2021/5",
+ "titulo": "Colisión del tren regional de viajeros n.º 2807 contra un peatón mayor entre las estaciones de Sevnica y Blanca, PK 484.218",
+ "fecha_suceso": "2021-03-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sevnica",
+  "provincia": null,
+  "pk": "484,218",
+  "linea": "Zidani Most — Dobova (línea n.º 10)",
+  "texto": "Vía izquierda entre las estaciones de Sevnica y Blanca, PK 484.218, zona periurbana del municipio de Sevnica"
+ },
+ "entidades": [
+  "SŽ-Potniški promet, d.o.o.",
+  "SŽ-Infrastruktura, d.o.o."
+ ],
+ "resumen": "El 29.03.2021 a las 09:32 h, el tren regional de viajeros n.º 2807, operado por SŽ-Potniški promet, atropelló a un ciudadano mayor de 72 años que cruzaba la vía en un lugar no habilitado entre las estaciones de Sevnica y Blanca, en el PK 484.218. El peatón paseaba con un perro atado con correa; el perro tiraba con fuerza y arrastró al hombre delante del tren. El maquinista detectó la presencia del peatón, activó la señal acústica y el freno de emergencia, pero la distancia era insuficiente para evitar la colisión. El ciudadano falleció en el lugar del accidente.",
+ "causa_directa": "Una desafortunada combinación de circunstancias durante el paseo con perro: el perro tiraba con tal fuerza del ciudadano que apenas podía seguirlo; al percibir el tren, el perro tiró aún más fuerte y arrastró al paseante delante del tren, ya que este no soltó la correa.",
+ "causas_sistemicas": "La zona es muy transitada por peatones que cruzan la vía como atajo hacia un sendero recreativo al otro lado del río Sava. No existe una infraestructura adecuada (paso peatonal o pantalla acústica) que facilite el cruce seguro en esta zona periurbana. La frecuencia de cruces ilegales indica una deficiencia en la oferta de alternativas seguras de paso.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura, d.o.o.: estudiar la posibilidad de construir una pantalla acústica que impida el cruce de la vía en esta zona.",
+  "A SŽ-Infrastruktura, d.o.o.: acondicionar hasta el paso inferior construido bajo la vía en el PK 494.340, con el consentimiento de los propietarios de parcelas colindantes, un sendero peatonal en el lado derecho de la vía, y un paso peatonal a través del paso inferior hasta el sendero recreativo entre el río Sava y la orilla izquierda de la vía."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-03-29",
+ "titulo_erail": "Accident to persons caused by RS in motion, 29/3/2021, between Sevnica and Blanca stations, left track of line No. 10, km 484.218",
+ "ubicacion_erail": "between Sevnica and Blanca stations, left track of line No. 10, km 484.218",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0094,
+ "lng": 15.3011794,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sevnica",
+ "estacion": "Sevnica"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "uk-302",
+ "pais": "GB",
+ "erail_id": "UK-302",
+ "md_es": "md-es/UK/2007/070703_R212007_Seaton_Tramway_18032007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21/2007",
+ "titulo": "Descarrilamiento de un tranvía en las agujas de entrada a la estación de Seaton, Seaton Tramway",
+ "fecha_suceso": "2007-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Seaton",
+  "provincia": "Devon",
+  "pk": null,
+  "linea": "Seaton–Colyton",
+  "texto": "Agujas de entrada a la estación de Seaton (terminal sur), sentido norte desde Colyton"
+ },
+ "entidades": [
+  "Seaton and District Electric Tramway (Seaton Tramway)",
+  "RAIB"
+ ],
+ "resumen": "El 18 de marzo de 2007 a las 12:55 h, el tranvía n.º 10 del Seaton Tramway, que cubría el servicio de las 12:31 h desde Colyton con diez pasajeros, descarriló al aproximarse a la estación de Seaton. El bogie delantero abrió las agujas y descarriló todas sus ruedas; el trasero tomó correctamente la ruta. No hubo heridos. La causa inmediata fue la aguja izquierda ligeramente abierta, posiblemente por la colocación deliberada de un objeto entre el eje de cambio y el carril de guarda por personas desconocidas (vandalismo).",
+ "causa_directa": "La aguja izquierda de los desvíos se encontraba ligeramente abierta, lo que pudo haber sido causado por la colocación de un objeto entre la aguja y el carril de guarda por personas desconocidas.",
+ "causas_sistemicas": "Falta de indicación visual para el maquinista sobre la posición de la aguja al aproximarse a la estación de Seaton. Diseño de la palanca con contrapeso que permite a personas no autorizadas abrir parcialmente las agujas y colocar objetos entre la aguja y los carriles. Ausencia de requisito para que el conductor verifique las agujas tras pasarlas. Falta de comunicación oportuna del descarrilamiento al RAIB y de preservación de pruebas.",
+ "recomendaciones": [
+  "El Seaton Tramway debería sustituir la palanca con contrapeso en la entrada de la estación de Seaton por una palanca de desvío que pueda ser bloqueada cuando no esté en uso, a fin de impedir que se utilice para mover los desvíos sin autorización.",
+  "El Seaton Tramway debería implementar, en la medida en que sea razonablemente practicable, indicadores visuales que muestren a los maquinistas si los desvíos con muelle y contrapeso utilizados por tranvías que transportan pasajeros están correctamente dispuestos para la vía normal."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-03-18",
+ "titulo_erail": "Other, 18/03/2007, Seaton Station (United Kingdom)",
+ "ubicacion_erail": "Seaton Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

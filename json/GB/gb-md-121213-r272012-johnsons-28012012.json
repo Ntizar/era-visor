@@ -1,0 +1,48 @@
+{
+ "id": "gb-md-121213-r272012-johnsons-28012012",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/121213_R272012_Johnsons_28012012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "27/2012",
+ "titulo": "Atropellamiento mortal de un peatón en el paso para peatones de Johnson, cerca de Bishop's Stortford, Hertfordshire",
+ "fecha_suceso": "2012-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bishop's Stortford",
+  "provincia": "Hertfordshire",
+  "pk": null,
+  "linea": "Londres Liverpool Street – Cambridge vía Bishop's Stortford (línea Down Cambridge)",
+  "texto": "Paso para peatones de Johnson (Cannons Close), a 31 millas 00 cadenas de London Liverpool Street, a 0,4 millas al norte de la estación de Bishop's Stortford"
+ },
+ "entidades": [
+  "Network Rail",
+  "National Express East Anglia",
+  "Abellio Transport Holdings (Greater Anglia)"
+ ],
+ "resumen": "Un tren atropelló y causó la muerte a un peatón que cruzaba el paso para peatones de Johnson en Bishop's Stortford, Hertfordshire, el 28 de enero de 2012. El peatón comenzó a cruzar mientras se aproximaba un tren, a pesar de las advertencias proporcionadas por luces de parada en miniatura (MSLs) y una alarma audible. La investigación determinó que diversas propuestas previas para cerrar el paso no se habían traducido en acciones, y que Network Rail no había desarrollado una propuesta para instalar un paso elevado tras un análisis de 2007 que demostraba que los beneficios superarían los costes. El paso fue cerrado definitivamente el 1 de agosto de 2012.",
+ "causa_directa": "El peatón decidió cruzar el paso a nivel mientras se aproximaba un tren, ignorando las advertencias de las luces de parada en miniatura (luz roja encendida) y la alarma audible.",
+ "causas_sistemicas": "Las propuestas de diversos organismos para cerrar el paso para peatones de Johnson antes de 2007 no se habían traducido en acciones. Network Rail no había desarrollado una propuesta para instalar un paso elevado que sustituyera el paso, tras un análisis realizado en 2007 que había demostrado que los beneficios superarían los costes. Existía un historial prolongado de incidentes y casi colisiones en este paso, con al menos cuatro fatalidades anteriores registradas desde 1992.",
+ "recomendaciones": [
+  "A Network Rail: investigar formas de realizar mejoras rentables en la visibilidad de las indicaciones de las luces de parada en miniatura (una de ellas requiere consulta con RSSB).",
+  "A Network Rail: explorar posibles mejoras en la visibilidad de los trenes que se aproximan en pasos a nivel equipados con luces de parada en miniatura.",
+  "A Network Rail: revisar las opciones que se habían identificado previamente para reducir el riesgo en los pasos a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8664266,
+ "lng": 0.1654013,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bishop's Stortford",
+ "estacion": "Bishop's Stortford"
+}

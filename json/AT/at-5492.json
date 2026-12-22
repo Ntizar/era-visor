@@ -1,0 +1,43 @@
+{
+ "id": "at-5492",
+ "pais": "AT",
+ "erail_id": "AT-5492",
+ "md_es": "md-es/AT/2017/AT-5492 - 795.383_UB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0.849.403",
+ "titulo": "Descarrilamiento en la estación de operaciones de Schwechat debido a un tope de freno bloqueado",
+ "fecha_suceso": "2017-04-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Schwechat",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de operaciones Schwechat, aguja 203"
+ },
+ "entidades": [
+  "ÖBB (Ferrocarriles Federales Austríacos)",
+  "IB (Operador de infraestructura)"
+ ],
+ "resumen": "El 18 de abril de 2017 se produjo un descarrilamiento en la estación de operaciones de Schwechat (Austria). El suceso fue causado por un tope de freno bloqueado en el corazón de la aguja 203, que provocó marcas de desgaste y daños en los vagones implicados en la maniobra. La investigación identificó fallos en el procedimiento operativo y en la gestión de maniobras como factores contribuyentes.",
+ "causa_directa": "Tope de freno bloqueado en el corazón de la aguja 203 de la estación de Schwechat, que generó una zapatilla de freno enganchada con marcas de desgaste en la cabeza del riel, provocando el descarrilamiento de los vagones.",
+ "causas_sistemicas": "Deficiencias en el procedimiento de maniobras y en la toma de decisiones del personal jefe de maniobras; errores de comunicación en la liberación de vías de maniobras entre los distintos puntos de la estación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-04-18",
+ "titulo_erail": "Train derailment, 18-04-17, Betriebsstelle Schwechat (Austria)",
+ "ubicacion_erail": "Betriebsstelle Schwechat",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1436991,
+ "lng": 16.4814189,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schwechat",
+ "estacion": "Schwechat"
+}

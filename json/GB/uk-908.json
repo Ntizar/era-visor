@@ -1,0 +1,49 @@
+{
+ "id": "uk-908",
+ "pais": "GB",
+ "erail_id": "UK-908",
+ "md_es": "md-es/UK/2010/110321_R052011_Earls_Court_12052010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2011",
+ "titulo": "Descarrilamiento de un tren de obras entre las estaciones de Gloucester Road y Earl's Court en el Metro de Londres",
+ "fecha_suceso": "2010-05-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gloucester Road / Earl's Court",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Línea Piccadilly del Metro de Londres",
+  "texto": "Tramo en túnel entre las estaciones de Gloucester Road y Earl's Court, dirección oeste, a 397 m del muro cabecero de Gloucester Road, curva a izquierda de 305 m de radio"
+ },
+ "entidades": [
+  "London Underground (LU)",
+  "Tube Lines",
+  "Transport for London (TfL)"
+ ],
+ "resumen": "El 12 de mayo de 2010, el primer juego de ruedas de una locomotora que arrastraba un tren de obras descarriló mientras circulaba en dirección oeste entre las estaciones de Gloucester Road y Earl's Court de la Línea Piccadilly del Metro de Londres. El tren recorrió aproximadamente 78 metros con el primer juego de ruedas descarrilado y se detuvo a 230 metros de la estación de Earl's Court. La locomotora y la infraestructura resultaron dañadas y el maquinista sufrió trauma. La línea permaneció cerrada hasta el día siguiente para realizar reparaciones.",
+ "causa_directa": "La vía no fue capaz de mantener la anchura de vía dentro de los límites seguros al paso del tren, provocando el descarrilamiento del primer juego de ruedas de la locomotora.",
+ "causas_sistemicas": "Combinación de factores: no identificación y clasificación errónea de defectos de vía; falta de acción ante anchura de vía dinámica excesiva identificada previamente en el lugar del descarrilamiento; personal insuficiente para el mantenimiento de la vía; y enfoque del equipo de la Línea Piccadilly de Tube Lines centrado principalmente en defectos de seguridad sin identificar riesgos derivados de grupos combinados de defectos menos graves.",
+ "recomendaciones": [
+  "London Underground debe garantizar que los resultados de las inspecciones de activos, como el tren de inspección de activos, se presenten de forma clara, con procedimientos que indiquen cómo se planifican, priorizan y ejecutan las acciones correctivas (párrafo 148b).",
+  "London Underground, en consulta con Tube Lines, debe revisar la norma 1-159 «Track-dimension and tolerances» para facilitar a patrulladores e inspectores la identificación y registro de cuestiones de interés (párrafo 151a).",
+  "Tube Lines debe revisar y modificar sus evaluaciones de riesgo de rutas de patrullaje e inspección teniendo en cuenta factores humanos, para garantizar tiempo suficiente para actividades exhaustivas (párrafo 149a).",
+  "Tube Lines debe revisar sus procesos de gestión de formación y competencia para patrulladores e inspectores, estableciendo un programa de formación integral y un ciclo regular de evaluaciones rigurosas (párrafo 149b).",
+  "Tube Lines debe modificar sus procesos para supervisar y evaluar activamente las vacantes críticas para la seguridad dentro de su organización de mantenimiento de activos (párrafo 151d).",
+  "Tube Lines debe mejorar sus procesos de aseguramiento para garantizar un sistema sólido de actividades de aseguramiento centrado en la calidad de los patrullajes e inspecciones de vía (párrafos 150a y 151d).",
+  "London Underground debe mejorar sus procesos de aseguramiento para que los problemas identificados durante la auditoría y vigilancia del mantenimiento de vía de Tube Lines sean supervisados activamente y atendidos de manera oportuna (párrafo 150a).",
+  "London Underground, en colaboración con sus mantenedores de vía, debe revisar la norma 1-159 para proporcionar orientación sobre la evaluación del riesgo de fallos ML cuando existan múltiples fallos en la misma ubicación (párrafo 151b).",
+  "Tube Lines debe revisar las tecnologías actuales e implantar aquellas que puedan asistir a los patrulladores e inspectores, incluyendo dispositivos informáticos portátiles y equipos de registro de geometría desplazables (párrafo 148a)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-05-12",
+ "titulo_erail": "Train derailment, 12/05/2010, Between Gloucester Road and Earls Court on the London Underground (United Kingdom)",
+ "ubicacion_erail": "Between Gloucester Road and Earls Court on the London Underground",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

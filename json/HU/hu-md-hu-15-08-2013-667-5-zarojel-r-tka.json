@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-hu-15-08-2013-667-5-zarojel-r-tka",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/HU 15.08.2013_667_5_zarojel_Rátka.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-667-5",
+ "titulo": "Pasajera atrapada por la puerta de un tren Bz en el punto de parada de Rátka al arrancar el tren n.º 35234",
+ "fecha_suceso": "2013-08-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Rátka",
+  "provincia": null,
+  "pk": null,
+  "linea": "Szerencs–Abaújszántó",
+  "texto": "Punto de parada de Rátka, en curva; andén de 40 m"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 15 de agosto de 2013, una pasajera de 76 años bajó del tren regional n.º 35234 con destino a Abaújszántó desde Szerencs en el punto de parada de Rátka y volvió a extender la mano hacia el tren para recoger su equipaje. El maquinista cerró la puerta a distancia y el tren se puso en marcha con el brazo de la pasajera atrapado. La mujer cayó entre el andén y los vehículos, sufriendo heridas leves en la pierna y en el brazo derecho. Otro maquinista que se encontraba en el último coche motor detuvo el tren ante los gritos de los testigos.",
+ "causa_directa": "La geometría de la parada (en curva) impidió que el revisor y el maquinista percibieran que la pasajera seguía extendiendo la mano hacia el tren. El sistema de señalización de fin de carrera de la puerta no indicó el cierre sobre la pasajera, o bien el maquinista —dada la normalización de la anomalía— no lo interpretó correctamente.",
+ "causas_sistemicas": "Los finales de carrera instalados en las puertas son constructivamente inadecuados para una verificación fiable del estado cerrado, generando señalización sistemáticamente falsa. Se eliminó sin sustitución alguna la función de bloqueo de tracción que impediría la puesta en marcha si hay un problema de cierre de puerta. Existe una normalización del funcionamiento defectuoso por parte del personal, que acepta la señalización errónea como parte del funcionamiento habitual. No existe un sistema de formación uniforme para la tripulación respecto a la manipulación de los vehículos. La longitud del tren supera la del andén en la parada.",
+ "recomendaciones": [
+  "BA2013-667-5-01: La Organización de Seguridad Ferroviaria recomienda a la Autoridad Nacional de Transporte que examine la construcción y la fiabilidad de la verificación del fin de carrera de las puertas de los trenes Bz y, si es necesario, exija la realización de modificaciones, para que sea detectable si alguien queda atrapado por el cierre de la puerta."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-08-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2143694,
+ "lng": 21.2301441,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rátka",
+ "estacion": "Rátka"
+}

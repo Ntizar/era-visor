@@ -1,0 +1,47 @@
+{
+ "id": "uk-5647",
+ "pais": "GB",
+ "erail_id": "UK-5647",
+ "md_es": "md-es/UK/2018/UK 15.03.2018 R182018_181112_Ramsbottom.md",
+ "modelo": "qwen4-max",
+ "expediente": "18/2018",
+ "titulo": "Carro de vía sin frenos desbocado y descarrilado contra barrera de paso a nivel en Ramsbottom, East Lancashire Railway",
+ "fecha_suceso": "2018-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ramsbottom",
+  "provincia": "Lancashire",
+  "pk": null,
+  "linea": "East Lancashire Railway (tramo Ramsbottom–Rawtenstall)",
+  "texto": "Paso a nivel de Ramsbottom (Bridge Street), extremo norte de las circulaciones Up y Down; el carro se desbocó desde el punto de acceso del cruce de Great Eaves Road, 28 cadenas (560 m) al norte, en pendiente descendente hacia el sur de 1:140"
+ },
+ "entidades": [
+  "East Lancashire Railway Company",
+  "East Lancashire Railway Trust"
+ ],
+ "resumen": "El 15 de marzo de 2018, sobre las 11:15 horas, un grupo de trabajadores de vía utilizaba un carro de plataforma de propulsión manual sin frenos, cargado con unas 0,5 toneladas de balasto, al norte de la estación de Ramsbottom en la East Lancashire Railway. El carro se desbocó alejándose de los dos trabajadores que lo empujaban, descendiendo la pendiente hacia Ramsbottom sin que pudieran alcanzarlo. Chocó contra las barreras de madera del paso a nivel de Ramsbottom, cerradas porque la carretera estaba abierta al tráfico rodado; una barrera fue forzada y su mecanismo dañado, el carro descarriló y parte del balasto se derramó sobre la carretera. No hubo heridos.",
+ "causa_directa": "Se desplegó un carro cargado sin frenos en una pendiente, sin introducir ninguna medida de mitigación o salvaguarda contra su desbocamiento.",
+ "causas_sistemicas": "El carro sin frenos estaba disponible porque había sido donado y el Sistema de Gestión de la Seguridad de ELR solo contemplaba las compras como vía de adquisición de equipo; ELR carecía de procedimientos, controles, especificaciones, reglas y restricciones para el uso de carros, así como de requisitos de competencia y formación de operadores, y no se realizó evaluación de riesgos ni briefing ese día. Los sistemas de gestión del departamento de Vía Permanente eran inadecuados y, probablemente, ELR no auditaba el cumplimiento de su propio SGSS por falta de recursos.",
+ "recomendaciones": [
+  "Heritage Railway Association: emitir guía clara a sus miembros prohibiendo el uso de carros sin frenado a prueba de fallos en líneas en servicio y restringiéndolo a trabajos en patio o taller sobre vía llana, salvo que esté respaldado por una evaluación de riesgos sólida y procedimientos de operación adecuados.",
+  "East Lancashire Railway (departamento de Vía Permanente): desarrollar e implementar procedimientos locales conforme al SGSS, incluyendo evaluación de riesgos de las actividades, gestión y control de la adquisición (incluidas donaciones), mantenimiento y operación del equipo, gestión de la competencia del personal y planificación de los trabajos.",
+  "East Lancashire Railway: implementar un proceso de auditorías regulares y exhaustivas capaz de detectar incumplimientos del Sistema de Gestión de la Seguridad e identificar las acciones correctoras necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "ELR retiró todos sus carros de propulsión manual y los sustituyó por un carro nuevo con frenos de estándar industrial, formó al personal en su uso y en las pruebas de frenado previas, así como en el rol de «Persona a Cargo del Trabajo», y contrató un consultor de seguridad para revisar el SGSS. Observaciones: ausencia de sistema de notificación de averías, de inventario y etiquetado del equipo, de registros de mantenimiento, incumplimiento del registro de trabajadores críticos para la seguridad y no realización de pruebas de drogas y alcohol tras el incidente.",
+ "fecha": "2018-03-15",
+ "titulo_erail": "Runaway, 15-03-18, Ramsbottom (United Kingdom)",
+ "ubicacion_erail": "Ramsbottom",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.6473535,
+ "lng": -2.3146606,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ramsbottom",
+ "estacion": "Ramsbottom"
+}

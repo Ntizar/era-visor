@@ -1,0 +1,45 @@
+{
+ "id": "it-md-relazione-finale-indagine-pl-casabianca",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2020/relazione finale indagine PL Casabianca.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-6242",
+ "titulo": "Evitación de colisión entre tren 7210 y vehículo atrapado en paso a nivel del PK 15+977, línea Ciampino – Velletri",
+ "fecha_suceso": "2019-05-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Casabianca",
+  "provincia": null,
+  "pk": "15+977",
+  "linea": "Ciampino – Velletri",
+  "texto": "Paso a nivel PK 15+977 en la intersección con la SP127 via dei Laghi"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "RFI SpA"
+ ],
+ "resumen": "El 24/05/2019, el conductor del tren regional 7210 de Trenitalia, procedente de Velletri con destino a Roma Termini, detectó un automóvil atrapado dentro de la zona de refugio del paso a nivel PK 15+977 de la línea Ciampino – Velletri. El vehículo estaba apoyado contra las barreras cerradas sin comprometer la seguridad de la circulación, y el itinerario estaba dispuesto regularmente en vía libre. El tren logró pasar sin problemas y no se produjeron daños a personas ni a cosas.",
+ "causa_directa": "Incumplimiento de las prescripciones del Código de la Circulación y de su Reglamento de ejecución y aplicación por parte del conductor del vehículo de carretera, que quedó atrapado entre las barreras del paso a nivel.",
+ "causas_sistemicas": "Falta de aplicación del procedimiento de emergencia indicado por la señalización instalada por RFI SpA en el interior del paso a nivel. Deficiencias en la señalización vertical y horizontal de aproximación al PL: ausencia del panel distanciométrico fig. 11/c en ambos sentidos de la SP127 y falta total de señalización en viale di Marino, carretera paralela al trazado ferroviario conectada con la SP127 a pocas decenas de metros del PL.",
+ "recomendaciones": [
+  "Recomendación n.º IT-6242-01 dirigida a la Agencia Nacional para la Seguridad Ferroviaria (ANSF): instar a los gestores de la infraestructura a definir las condiciones de obstáculo no interferente (como vehículo de carretera) dentro de las barreras de los pasos a nivel e identificar las acciones mitigativas necesarias para permitir el tránsito de vehículos ferroviarios con riesgo aceptable cuando haya obstáculos dentro de las barreras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-05-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.7884509,
+ "lng": 12.6042252,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Casabianca",
+ "estacion": "Casabianca"
+}

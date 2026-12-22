@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-160710-290311-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-160710-290311-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0039/2010",
+ "titulo": "Conato de colisión por rebase indebido de señal E1 en la dependencia Río Duero (Valladolid)",
+ "fecha_suceso": "2010-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Río Duero",
+  "provincia": "Valladolid",
+  "pk": "167+867",
+  "linea": "AV 80 Madrid Chamartín – Valladolid Campo Grande",
+  "texto": "Señal de entrada E1, dependencia Río Duero, tramo Bifurcación Cambiador Valdestillas – Valladolid Campo Grande, municipio de Valladolid"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 16 de julio de 2010, a las 15:41 h, en la dependencia Río Duero (Valladolid), el tren de viajeros de larga distancia 4141, procedente de Madrid Chamartín con destino Valladolid Campo Grande, rebasó indebidamente la señal de entrada E1 en indicación de parada. El maquinista no reconoció la indicación L1 en la baliza previa de la señal avanzada E´1, provocando un frenado de urgencia; tras rearmar, volvió a provocar otro frenado al pasar la baliza de E1 a 130 km/h, rebasando la señal y generando un conato de colisión con el tren 8168, que ya ocupaba el circuito contiguo. Posteriormente, el maquinista retrocedió sin autorización. No hubo víctimas ni daños materiales.",
+ "causa_directa": "El incidente tuvo su origen en el rebase indebido, por el tren 4141, de la señal de entrada E1 en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

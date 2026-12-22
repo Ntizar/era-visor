@@ -1,0 +1,38 @@
+{
+ "id": "cz-10246",
+ "pais": "CZ",
+ "erail_id": "CZ-10246",
+ "md_es": "md-es/CZ/2022/CZ-10246 - 230626_final_report_Pardubice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2214/2022/DI",
+ "titulo": "Lesión de un empleado por electrocución en la cesta de trabajo de una grúa ferroviaria en la estación Pardubice hl. n.",
+ "fecha_suceso": "2022-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pardubice hl. n.",
+  "provincia": null,
+  "pk": "304,966",
+  "linea": "Česká Třebová – Praha-Libeň",
+  "texto": "Vía de enlace entre el desvío n.º 12 y el n.º 20, extremo de Kostěnice"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Elektrizace železnic Praha a. s."
+ ],
+ "resumen": "El 27 de junio de 2022, un empleado de una entidad externa (Elektrizace železnic Praha a. s.) sufrió una lesión por electrocución mientras se encontraba en la cesta de trabajo de una grúa ferroviaria sobre raíles bajo la parte de la línea de contacto bajo tensión. El suceso ocurrió en la estación Pardubice hl. n., en la vía de enlace entre los desvíos n.º 12 y n.º 20, km 304,966, durante una maniobra de transporte. Los trabajos se iniciaron cuando el puesto de trabajo no estaba eléctricamente asegurado, incumpliendo las condiciones de seguridad y protección de la salud del trabajador.",
+ "causa_directa": "Inicio de los trabajos de un sujeto jurídico externo en un momento en que el puesto de trabajo no estaba eléctricamente asegurado y el incumplimiento de las condiciones para garantizar la seguridad y la protección de la salud del empleado en la cesta de trabajo de la grúa ferroviaria bajo la parte del sistema de catenaria bajo tensión.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Daño total: 13 788 Kč. La DI no emitió ninguna recomendación de seguridad ni detectó factores contribuyentes ni causas sistémicas. Hallazgo complementario: la autorización de maniobra concedida al jefe de estación por SŽ no contenía toda la información prescrita.",
+ "fecha": "2022-06-27",
+ "titulo_erail": "Electric shock, 27-06-22, Pardubice hl. n. station (Czech Republic) ",
+ "ubicacion_erail": "Pardubice hl. n. station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

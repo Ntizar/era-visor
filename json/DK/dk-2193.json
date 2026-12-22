@@ -1,0 +1,40 @@
+{
+ "id": "dk-2193",
+ "pais": "DK",
+ "erail_id": "DK-2193",
+ "md_es": "md-es/DK/2012/DK 29.11.2012 610-2012-8_Vogne i godstog afsporet Farris-Sommersted 29-11-2012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ610-2012-8",
+ "titulo": "Descarrilamiento de vagones de tren de mercancías en la aguja 101 de la estación de Farris, Dinamarca",
+ "fecha_suceso": "2012-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Farris",
+  "provincia": null,
+  "pk": null,
+  "linea": "Vamdrup-Padborg",
+  "texto": "Aguja del sur (aguja 101) de la estación de Farris, vía 2, sentido hacia Sommersted"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Hector Rail AB"
+ ],
+ "resumen": "El tren de mercancías HG 45685 (Hector Rail) descarriló tres ejes (vagones 14, 16 y 17) al pasar por el crucero de vías de la aguja 101 durante la salida de la vía 2 de la estación de Farris hacia Sommersted, a unos 50 km/h. El tren continuó su marcha sin que se detectaran los descarrilamientos, dañando las traviesas y el cableado de la vía. A unos 5 km de Farris, una rueda descarrilada dañó un cable provocando una caída a rojo en la señal de entrada a Sommersted, lo que activó el frenado de emergencia por ATC. El tramo Vamdrup-Padborg quedó cerrado a todo el tráfico durante dos semanas.",
+ "causa_directa": "Pernos rotos, sueltos o faltantes en el crucero de vías de la aguja 101, junto con el estado de mantenimiento deficiente de la aguja, provocaron que las ruedas se encajaran entre los raíles de aleta antes o en la punta de corazón y treparan sobre el raíl lateral, causando el descarrilamiento.",
+ "causas_sistemicas": "Las inspecciones y el mantenimiento de la aguja 101 no fueron suficientes para detectar las deficiencias del crucero de vías. Se utilizó un tipo de perno TH (suministros de 1987 y 1989) con falta de tenacidad al impacto y sin la resistencia necesaria. Las normas estándar de Banedanmark para sustitución de pernos no eran suficientemente estrictas.",
+ "recomendaciones": [
+  "(DK-2015 R3) Adoptar medidas para asegurar el uso de pernos TH u otros pernos que cumplan los requisitos de resistencia, y garantizar que las inspecciones y el mantenimiento se lleven a cabo de manera que la función segura de las agujas no se vea comprometida. Destinatario: Banedanmark. Recomendación considerada cumplida."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-11-29",
+ "titulo_erail": "Train derailment, 29-11-12, Farris (Denmark)",
+ "ubicacion_erail": "Farris",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

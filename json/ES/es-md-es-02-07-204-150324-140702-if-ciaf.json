@@ -1,0 +1,40 @@
+{
+ "id": "es-md-es-02-07-204-150324-140702-if-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2014/ES 02.07.204 150324-140702-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0034/2014",
+ "titulo": "Deformación de la vía por insuficiencia del drenaje tras lluvias torrenciales entre Chinchilla y Bonete (Albacete)",
+ "fecha_suceso": "2014-07-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Albacete",
+  "pk": "368+925",
+  "linea": "042 Bif. Albacete a Alicante",
+  "texto": "Plena vía, vía I, PK 368+925 entre Chinchilla AV y Bonete, tramo Chinchilla AV – Bonete"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif Alta Velocidad"
+ ],
+ "resumen": "El 2 de julio de 2014, tras lluvias torrenciales localizadas en la zona, el tren AVE 4100 sufre una emergencia por ASFA al pasar por una vía inundada en el PK 369+000. El CRC ordena al tren 5172 que circulara con marcha a la vista por la zona. Al aproximarse al PK 368+925 a unos 3 km/h por la vía I, la cabeza tractora se inclina al deformarse la vía, provocando la detención del tren y la inclinación de la motriz hasta un ángulo de 70º respecto al plano horizontal. No hubo víctimas, pero sí daños materiales.",
+ "causa_directa": "Fallo de la infraestructura: deformación de la vía al paso del tren debido a la insuficiencia del sistema de drenaje para recoger, evacuar y restituir la escorrentía de las lluvias torrenciales, produciéndose la acumulación y corrientes de agua capaces de arrastrar el balasto de la vía I.",
+ "causas_sistemicas": "El PK 368+925 no estaba identificado como punto de riesgo en el Plan de Contingencias de Adif frente a temporales de lluvia. Las estaciones meteorológicas de AEMET más cercanas (Almansa y Chinchilla) registraron precipitaciones casi nulas, por lo que no se activó alerta meteorológica ni el plan de contingencias. El sistema de drenaje superficial existente resultó insuficiente para la escorrentía generada por lluvias extremadamente localizadas e imprevistas.",
+ "recomendaciones": [
+  "Establecer un plan de vigilancia hasta la finalización de la totalidad de las obras del «Proyecto de Emergencia de obras de refuerzo de la infraestructura de drenaje y restitución de la superestructura ferroviaria entre los PP.KK. 367+200 y 370+100 de la línea Bifurcación Albacete-Alicante». Destinatario: Adif Alta Velocidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-07-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

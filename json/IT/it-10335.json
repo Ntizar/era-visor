@@ -1,0 +1,49 @@
+{
+ "id": "it-10335",
+ "pais": "IT",
+ "erail_id": "IT-10335",
+ "md_es": "md-es/IT/2022/IT-10335 - Relazione finale_Pompei_07-11-2022_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10335",
+ "titulo": "Descarrilamiento del tren 4132 de EAV junto a la estación de Pompei Santuario, línea Nápoles–Torre Annunziata–Poggiomarino, el 07/11/2022",
+ "fecha_suceso": "2022-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pompei Santuario",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nápoles – Torre Annunziata – Poggiomarino",
+  "texto": "Junto a la estación de Pompei Santuario, desvío n.º 4 en configuración normal"
+ },
+ "entidades": [
+  "EAV (Ente Autonomo Volturno)",
+  "ANSF (Agencia Nacional para la Seguridad de los Ferrocarriles y de las Infraestructuras Viales y Autopistas)"
+ ],
+ "resumen": "El 7 de noviembre de 2022, el tren 4132 de la empresa ferroviaria EAV descarriló junto a la estación de Pompei Santuario en la línea Nápoles–Torre Annunziata–Poggiomarino. El incidente ocurrió en régimen de circulación degradada debido a la avería del CdB 2, lo que obligó al Dirigente Local (DL) de la estación a modificar manualmente la configuración del desvío 4. El DL cambió el desvío sin comprobar físicamente que el tren hubiera liberado el circuito de vía, incumpliendo la normativa vigente. La causa directa fue la violación reglamentaria por parte del DL, agravada por la falta de mantenimiento preventivo del ACEI y de los circuitos de vía desde agosto de 2022.",
+ "causa_directa": "El DL de la estación de Pompei Santuario modificó la configuración del desvío 4 de derivación a normal sin comprobar previamente en presencia que el tren 4132 hubiera liberado su correspondiente circuito de inmovilización, incumpliendo el art. 4 punto 10 del Reglamento para la circulación de trenes con Dirigente Único y el cap. 6 de las Instrucciones para el funcionamiento de los Aparatos Centrales Eléctricos.",
+ "causas_sistemicas": "Falta de realización del mantenimiento preventivo mensual del ACEI y de los circuitos de vía posterior al 13/08/2022; incompletitud y obsolescencia de las disposiciones reglamentarias de referencia (anteriores a más de una década); gestión inadecuada de los horarios de trabajo del DL (más de 8 horas, unas 4 en modalidad degradada); espacio de trabajo del DL abierto a terceros con posible distracción; falta de percepción de los riesgos asociados a las no observancias reglamentarias; presión de los viajeros en la estación.",
+ "recomendaciones": [
+  "A la ANSF: supervisar que los gestores de infraestructuras respeten y evalúen la eficacia de los planes de mantenimiento preventivo, en relación con la antigüedad de los equipos.",
+  "A la ANSF: verificar y reevaluar los horarios de trabajo o remodelar el servicio ante las cargas de trabajo derivadas de la circulación en régimen degradado por averías.",
+  "A la ANSF: instar a IF y GI EAV a reelaborar sus reglamentos con criterios de claridad, precisión, uniformidad, simplicidad y completitud, especialmente sobre procedimientos en régimen degradado.",
+  "A la ANSF: valorar solicitar a IF y GI EAV un provvedimento interno que refuerce la importancia del cumplimiento reglamentario, acompañado de formación adecuada a los operadores.",
+  "A la ANSF: instar a GI EAV a adoptar medidas para inhibir el acceso de terceros no autorizados al entorno de trabajo del Dirigente Local."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-11-07",
+ "titulo_erail": "Train derailment, 7/11/2022, Pompei (Napoli)",
+ "ubicacion_erail": "Pompei (Napoli)",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.75124,
+ "lng": 14.5016512,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pompei Santuario",
+ "estacion": "Pompei Santuario"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-fi-08-07-2016-r2016-03-finalreport",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 08.07.2016 R2016-03 - FinalReport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-03",
+ "titulo": "Colisión de vagones cisterna con el tope de vía en maniobras de clasificación en Kotka Mussalo (Finlandia)",
+ "fecha_suceso": "2016-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kotka Mussalo",
+  "provincia": "Kymenlaakso",
+  "pk": null,
+  "linea": null,
+  "texto": "Playa de clasificación del puerto de Kotka Mussalo"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Transpoint",
+  "HaminaKotka Satama Oy",
+  "Oiltanking Sonmarin Oy"
+ ],
+ "resumen": "El 8 de julio de 2016, durante maniobras de clasificación en la playa de clasificación del puerto de Kotka Mussalo (Finlandia), una serie de vagones cisterna colisionó con el tope de vía. El accidente ocurrió en una instalación portuaria gestionada por HaminaKotka Satama Oy, con operaciones de VR Transpoint (VR-Yhtymä Oy). La colisión generó daños materiales y perturbaciones del tráfico. Se activaron los procedimientos de emergencia y participó el Servicio de Bomberos de Kymenlaakso.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la gestión de la seguridad: falta de supervisión y seguimiento de las maniobras de clasificación, evaluación de riesgos insuficiente, aprendizaje organizativo limitado. Topes de vía antiguos con capacidad de detención escasa para vagones cisterna de mercancías peligrosas. Longitudes de vías no uniformes en estaciones de clasificación. Falta de cumplimiento del plan de emergencia local por parte de las empresas ferroviarias que operan en zonas portuarias compartidas.",
+ "recomendaciones": [
+  "[2017-S7] Los titulares de la red ferroviaria se aseguren de que la longitud de las vías de las estaciones de clasificación sea uniforme; en zonas solo de clasificación debería utilizarse la longitud de uso.",
+  "[2017-S8] Las empresas ferroviarias cumplan el plan de emergencia local en los puertos y otras zonas en las que operan también otras empresas.",
+  "[2017-S9] Los titulares de la red ferroviaria renueven los topes de vía en las vías en las que se realizan maniobras de clasificación relacionadas con el transporte de mercancías peligrosas.",
+  "La Autoridad de Transporte debería poner a disposición de los demás titulares de la red ferroviaria su conocimiento adquirido sobre los topes de vía para apoyar los trabajos de renovación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "hu-4847",
+ "pais": "HU",
+ "erail_id": "HU-4847",
+ "md_es": "md-es/HU/2015/HU 11.08.2015 2015-813-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-813-5; 2015-822-5",
+ "titulo": "Sucesos ferroviarios imprevistos por paso de señal en rojo en Kápolnásnyék y Nagykanizsa (Hungría)",
+ "fecha_suceso": "2015-08-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kápolnásnyék / Nagykanizsa",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Kápolnásnyék (tramo Gárdony–Kőbánya-Kispest) y estación de Nagykanizsa"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "RCH Zrt.",
+  "VPE Kft"
+ ],
+ "resumen": "El 9 de agosto de 2015, el tren regional de pasajeros n.º 3543 superó sin autorización la señal de salida individual K3 en posición «¡Alto!» en la estación de Kápolnásnyék, pasando por encima del desvío n.º 8 incorrectamente dispuesto y deteniéndose en la vía asignada a otro tren. El 11 de agosto de 2015, el tren de mercancías n.º 94880 superó la señal de salida individual «P» en posición «¡Alto!» en la estación de Nagykanizsa, pasando por encima del desvío n.º 43 y entrando en la vía de salida cerrada para un tren de pasajeros. En ambos casos no hubo lesiones personales ni se puso directamente en peligro la circulación segura de otros trenes, pero se generaron retrasos acumulados de 611 y 317 minutos respectivamente.",
+ "causa_directa": "Error humano: los maquinistas de los trenes n.º 3543 y n.º 94880 partieron de la estación ignorando la señalización prohibitiva de la señal de salida individual correspondiente, sin haber recibido autorización para pasar junto a ella.",
+ "causas_sistemicas": "Olvido del preaviso de señal en alto debido a interrupciones en la cadena de actividad (subida/bajada de pasajeros, entrega de orden por escrito); recepción en vía principal de paso lo que reforzó la expectativa de continuación; comunicación de seguridad crítica incompleta por parte del personal de tráfico, que no informó a los maquinistas sobre el motivo y duración prevista de la permanencia en estación pese a disponer de canales de comunicación; en el caso de Nagykanizsa, discrepancia entre el horario publicado y la práctica real de parada obligatoria para entrega de la Hoja de Circulación Lenta Diaria.",
+ "recomendaciones": [
+  "Llamar la atención de los interesados sobre la necesidad de desarrollar la competencia de comunicación crítica para la seguridad del personal afectado e implantar una práctica de transmisión de información complementaria relacionada con la realización de la circulación, a fin de reducir la probabilidad de casos similares."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-08-11",
+ "titulo_erail": "Spad, 11-08-15, Nagykanizsa station (Hungary)",
+ "ubicacion_erail": "Nagykanizsa station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.4406939,
+ "lng": 16.9869609,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nagykanizsa",
+ "estacion": "Nagykanizsa"
+}

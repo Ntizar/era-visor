@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-110310-261010-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-110310-261010-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0017/2010",
+ "titulo": "Arrollamiento de un automóvil en el paso a nivel clase A de Villaquilambre (León) por invasión del gálibo de la vía",
+ "fecha_suceso": "2010-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "León",
+  "pk": "5+037",
+  "linea": "31 León – Bilbao",
+  "texto": "Paso a nivel nº 009, clase A, P.K. 5+037, denominado «El Ejido», entre los apeaderos de La Raya y Villaquilambre, tramo León - Matallana"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 11 de marzo de 2010, a las 09:15 h, el tren de viajeros de cercanías 7403 de FEVE, procedente de León con destino San Feliz, arrolló a un automóvil que invadió el paso a nivel clase A situado en el P.K. 5+037 de la línea 31 León–Bilbao. El maquinista accionó repetidamente la bocina y el freno de emergencia, pero no pudo evitar el arrollamiento. Falleció la conductora del vehículo, única ocupante. Se detectaron deficiencias en la señalización de carretera del paso a nivel y en las condiciones de visibilidad respecto a la normativa aplicable.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que cruza el paso a nivel sin detenerse cuando pasaba el tren 7403.",
+ "causas_sistemicas": "La señalización de carretera del paso a nivel es incompleta y no se ajusta a la Orden Ministerial de 2 de agosto de 2001. La marca transversal continua indicadora del punto de detención (M-4.1) no se encuentra a la distancia reglamentaria. Las distancias de visibilidad reales son inferiores a las técnicas correspondientes a la velocidad del tramo (80 km/h). El tipo de protección del paso a nivel (clase A) no corresponde al establecido según la velocidad del tramo, el momento de circulación y las visibilidades reales.",
+ "recomendaciones": [
+  "Adaptar la señalización de carretera del P.N. conforme a la Orden Ministerial de 2 de Agosto de 2001, prestando especial atención a la marca transversal continua indicadora del punto de detención del vehículo (M-4.1). Destinatario: Ayuntamiento de Villaquilambre (17/10-1).",
+  "Adaptar las condiciones de P.N. a lo establecido en la Orden Ministerial de 2 de Agosto de 2001: bien cambiando el tipo de protección de A a B, bien modificando las distancias de visibilidad real acordes a la velocidad establecida en el tramo, o reduciendo la velocidad del tramo adecuándola a las características del P.N. Destinatario: FEVE (17/10-2)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

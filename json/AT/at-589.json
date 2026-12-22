@@ -1,0 +1,47 @@
+{
+ "id": "at-589",
+ "pais": "AT",
+ "erail_id": "AT-589",
+ "md_es": "md-es/AT/2006/Aegy_am_Neuwald_03.01.2006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT 795 002 II/VSB/2006",
+ "titulo": "Descarrilamiento del tren regional 6704 en la estación St. Aegyd am Neuwalde (Austria), 3 de enero de 2006",
+ "fecha_suceso": "2006-01-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "St. Aegyd am Neuwalde",
+  "provincia": null,
+  "pk": "28,225",
+  "linea": "Línea 151 Markt St. Aegyd am Neuwalde - Traisen",
+  "texto": "Bf St. Aegyd am Neuwalde, aguja 53 (aguja de retorno automático), PK 28,225"
+ },
+ "entidades": [
+  "ÖBB-PV AG",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Traktion GmbH"
+ ],
+ "resumen": "El tren regional 6704, compuesto por un automotor VT 5047.004 y un vehículo de empuje posterior 2070.012, descarriló al pasar sobre la aguja 53 de retorno automático en la estación St. Aegyd am Neuwalde a 33 km/h. El maquinista observó que la señal de supervisión de aguja WÜ 53 estaba apagada, pero debido a la gran acumulación de nieve (110 cm) decidió no detenerse ante la aguja para verificar el ajuste correcto de las lengüetas. El descarrilamiento afectó a todos los ejes del automotor y del vehículo de empuje posterior. No hubo heridos; la aguja sufrió daños graves parciales y la estación quedó cerrada temporalmente.",
+ "causa_directa": "No se cumplieron las disposiciones del § 14 Abs. 2 de la ÖBB DV V5 (Operación de trenes bajo mando centralizado): el tren no se detuvo ante la primera aguja de retorno automático, no se verificó el correcto ajuste de las lengüetas contra el carril de contrapunta y se pasó la aguja a velocidad superior a la de maniobra.",
+ "causas_sistemicas": "Las severas condiciones meteorológicas con 110 cm de acumulación de nieve generaron presión operativa para evitar detenciones involuntarias del tren, lo que influyó en la decisión del maquinista de no detenerse ante la aguja. Las disposiciones del reglamento DV V5 podrían resultar insuficientes en cuanto a su aplicabilidad práctica para guiar al maquinista en la inspección visual del ajuste de las lengüetas.",
+ "recomendaciones": [
+  "Revisar las disposiciones del § 14 Abs. 2 de la ÖBB DV V5 (Operación de trenes bajo mando centralizado) en cuanto a su aplicabilidad práctica, abordando cómo debe realizar el conductor la inspección visual del correcto ajuste de las lengüetas contra el carril de contrapunta (tipo, alcance y ubicación de la inspección). Destinatario: ÖBB.",
+  "Elaborar una lista de comprobación con los parámetros necesarios para la inspección, que debe entregarse al conductor junto con la documentación requerida para la marcha. Destinatario: ÖBB."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-03",
+ "titulo_erail": "Train derailment, 03/01/2006, Strecke 151, Markt St. Aegyd am Neuwalde - Traisen, Bf. St. Aegyd am Neuwalde, km 28,225, Weiche 53 (Austria)",
+ "ubicacion_erail": "Strecke 151, Markt St. Aegyd am Neuwalde - Traisen, Bf. St. Aegyd am Neuwalde, km 28,225, Weiche 53",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8543557,
+ "lng": 15.5740744,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "St. Aegyd am Neuwalde",
+ "estacion": "St. Aegyd am Neuwalde"
+}

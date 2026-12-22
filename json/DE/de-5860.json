@@ -1,0 +1,39 @@
+{
+ "id": "de-5860",
+ "pais": "DE",
+ "erail_id": "DE-5860",
+ "md_es": "md-es/DE/2018/DE-5860 - UB_Bitburg-Erdorf_-_Kyllburg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2018-06/002-3323",
+ "titulo": "Descarrilamiento del tren RB-G 11301 por colisión con avenida de lodo en portal sur del túnel de Wilsecker, línea 2631",
+ "fecha_suceso": "2018-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Bitburg-Erdorf – Bf Kyllburg",
+  "provincia": "Renania del Norte-Westfalia",
+  "pk": "128,267",
+  "linea": "2631",
+  "texto": "Portal sur del túnel de Wilsecker, pk 128,267, sentido Bitburg-Erdorf"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 01.06.2018 hacia las 05:13 h, el tren RB-G 11301 descarriló en la línea 2631 entre las estaciones Kyllburg y Bitburg-Erdorf tras la colisión con una avenida de lodo en el portal sur del túnel de Wilsecker en el pk 128,267. El descarrilamiento afectó a los cuatro primeros ejes del automotor de combustión (VT), que sufrió daños importantes. No hubo personas heridas. El suceso fue provocado por lluvias torrenciales que arrastraron tierra y cantos rodados sobre la vía.",
+ "causa_directa": "Una avenida torrencial de lodo, tierra y cantos rodados, generada por precipitaciones extremas (hasta 18,7 l/m² en 10 minutos), depositó material sobre la vía en el portal sur del túnel de Wilsecker, provocando la colisión y posterior descarrilamiento del tren RB-G 11301.",
+ "causas_sistemicas": "Las disposiciones operativas sobre circunstancias peligrosas (Ril 408.0541 sección 2) no fueron aplicadas por el jefe de maniobras de Kyllburg. La parada nocturna de servicio impidió detectar la situación meteorológica extrema. Los parámetros de identificación de tramos amenazados por avenidas torrenciales eran insuficientes y no incluían esta ubicación. Existía cierto umbral de inhibición en los Fdl para aplicar medidas restrictivas ante circunstancias peligrosas según la Ril 408.",
+ "recomendaciones": [
+  "Recomendación 1/2022 (destinatario: EIU): Identificar instalaciones de infraestructura críticas desde el punto de vista topográfico y desarrollar, conforme al Reglamento Delegado (UE) 2018/762, Anexo II, punto 3.1, medidas de seguridad que contribuyan a la gestión de riesgos en eventos meteorológicos adversos como lluvias torrenciales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-01",
+ "titulo_erail": "Trains collision with an obstacle, 01-06-18, Bitburg-Erdorf - Kyllburg (Germany)",
+ "ubicacion_erail": "Bf Bitburg‐Erdorf – Bf Kyllburg",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

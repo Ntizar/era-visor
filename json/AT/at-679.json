@@ -1,0 +1,48 @@
+{
+ "id": "at-679",
+ "pais": "AT",
+ "erail_id": "AT-679",
+ "md_es": "md-es/AT/2008/2008-10-22_Entgleisung_Z47321_Wien_Zvbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.112-II/BAV/UUB/SCH/2008",
+ "titulo": "Descarrilamiento del tren 47321 en la estación de clasificación central de Viena (Wien Zvbf), línea 13301",
+ "fecha_suceso": "2008-10-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bf Wien Zvbf",
+  "provincia": null,
+  "pk": "2,220",
+  "linea": "Línea 13301 (Oberlaa – Wien Zvbf)",
+  "texto": "Vía 007, curva a derecha de radio 226 m con pendiente determinante del 12‰, zona de velocidad reducida (km 2,000–2,300)"
+ },
+ "entidades": [
+  "ÖBB Infrastruktur Betrieb AG",
+  "LTE – Logistik- und Transport GmbH"
+ ],
+ "resumen": "El tren de mercancías Z 47321, operado por LTE – Logistik- und Transport GmbH, descarriló el 13.º vagón (wagon Fals cargado con hierro fino) al entrar en la estación Bf Wien Zvbf desde la vía 007 de la línea 13301. El descarrilamiento ocurrió en una curva a derecha de radio reducido (226 m) con pendiente significativa, con ambos bogies desplazados hacia la izquierda en dirección de marcha. Se produjo una sobrepresión y separación del conducto principal de aire entre los vagones 13.º y 14.º, seguida de un frenado de emergencia. No hubo personas heridas; la superestructura de vía resultó gravemente dañada y la línea 13301 entre Oberlaa y Wien Zvbf quedó cerrada.",
+ "causa_directa": "El descarrilamiento se produjo por la interacción de varias circunstancias: carga unilateral de los vagones hacia la derecha en dirección de marcha, uso exclusivo del freno dinámico (AFB) que provocó empuje hacia arriba de los vagones y sobrepaso de topes, y la combinación de pendiente pronunciada (12‰) con curva de radio reducido (226 m) y sobrelevación dimensionada para 60 km/h circulando a 30 km/h, lo que generó mayor transferencia de carga hacia el lado interior de la curva y descarga de ruedas en el exterior.",
+ "causas_sistemicas": "Cinco vagones no cumplían las especificaciones del AVV Anexo 9 Código 7.1.2 ni las directrices de carga UIC. Los topes de los vagones implicados presentaban lubricación deficiente. El imán PZB de 1000 Hz previsto para supervisar la velocidad en la zona de velocidad reducida no estaba instalado en la infraestructura exterior pese a que la zona se había establecido el 20.04.2008. Se constató desgaste del carril interior de la curva en la zona de la junta aislante.",
+ "recomendaciones": [
+  "Controles más frecuentes y exhaustivos de la carga, especialmente en el caso de graneles. Destinatario: RU",
+  "Comprobar si el uso de la AFB resulta adecuado en todas las situaciones (pendientes pronunciadas, radios de curva reducidos, conexiones de desvíos en contra, desvíos con radios reducidos en la rama desviada). Destinatario: RU, IM, BMVIT",
+  "Comprobación por muestreo de que las instalaciones de los tramos de velocidad reducida en las vías exteriores cumplen las especificaciones de la La. Destinatario: IM",
+  "Comprobación por muestreo de la lubricación de las cabezas de amortiguador y de los émbolos/camisas. Destinatario: RU"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-10-22",
+ "titulo_erail": "Train derailment, 22/10/2008, Wien Zentralverschiebebahnhof (Austria)",
+ "ubicacion_erail": "Wien Zentralverschiebebahnhof",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.145621,
+ "lng": 16.4290385,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Zvbf",
+ "estacion": "Wien Zvbf"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ie-md-ie2303-1",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2013/IE2303~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2014-002",
+ "titulo": "Irregularidad operativa durante la Circulación en Vía Única entre Dundalk y Newry, 23 de marzo de 2013",
+ "fecha_suceso": "2013-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Newry",
+  "provincia": null,
+  "pk": null,
+  "linea": "Dundalk–Newry",
+  "texto": "Sección SLW entre Dundalk y Newry, a ~800 m de la Estación de Newry"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "Northern Ireland Railways (NIR)"
+ ],
+ "resumen": "El 23 de marzo de 2013, tras unas fuertes nevadas que obligaron a establecer Circulación en Vía Única (SLW) con Piloto entre Dundalk y Newry, el Tren A122 Dublín–Belfast entró en una sección SLW sin un Piloto a bordo. El Agente de Enclavamiento de IÉ siguió indebidamente las instrucciones de un Piloto sin experiencia práctica, autorizando la entrada del tren en la sección SLW detrás del tren vacío de regreso. El tren fue detenido por un Agente de Enclavamiento de NIR aproximadamente a 800 m de la estación de Newry al tratarse de un movimiento no autorizado.",
+ "causa_directa": "El Tren A122 entró en una sección SLW sin un Piloto porque se le dio vía para la ruta. El Agente de Enclavamiento de IÉ no siguió los procedimientos del Libro de Normas al configurar la ruta permitiendo que el tren avanzara hacia una sección SLW sin Piloto, tras la solicitud del propio Piloto.",
+ "causas_sistemicas": "La formación y competencia para la SLW tanto en NIR como en IÉ es teórica y basada en aulas, lo que ha llevado a una falta de comprensión práctica al enfrentarse a los procedimientos de SLW, especialmente ante cambios en la circulación planificada. Además, el equipamiento de señalización bidireccional transfronteriza no ha sido puesto en servicio, obligando a utilizar el proceso de SLW, y las comunicaciones entre los Agentes de Circulación y el Piloto se vieron afectadas por el uso de teléfonos móviles con poca cobertura en zona fronteriza.",
+ "recomendaciones": [
+  "IÉ/NIR deberían revisar la infraestructura de señalización transfronteriza con vistas a poner en servicio la señalización bidireccional.",
+  "IÉ/NIR deberían revisar cada uno su formación, evaluación y gestión de competencias de los agentes de circulación y pilotos en relación con la SLW con Piloto para asegurar que tienen confianza en el desempeño de sus respectivas funciones durante la SLW y están familiarizados con las rutas cubiertas.",
+  "IÉ/NIR deberían revisar cada uno los procedimientos actuales de comunicación con respecto al equipo de comunicación actualizado disponible ahora."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-03-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.1891651,
+ "lng": -6.3630568,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Newry",
+ "estacion": "Newry"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "lv-10740",
+ "pais": "LV",
+ "erail_id": "LV-10740",
+ "md_es": "md-es/LV/2025/lv-10740 - summary_imanta_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/4-25",
+ "titulo": "Accidente grave en paso a nivel n.º 910 cerca del apeadero de Imanta, tramo Zasulauks–Priedaine, Letonia",
+ "fecha_suceso": "2025-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Imanta",
+  "provincia": null,
+  "pk": null,
+  "linea": "Zasulauks–Priedaine",
+  "texto": "Paso a nivel protegido n.º 910, próximo al apeadero de Imanta, camino peatonal de Zolitūdes iela"
+ },
+ "entidades": [
+  "Latvijas dzelzceļš (LDZ)",
+  "Sadažīnā sabiedrība \"Pasažieru vilciens\""
+ ],
+ "resumen": "El 1 de octubre de 2025 a las 18:00, dos menores de edad que cruzaban el paso a nivel n.º 910 en un patinete eléctrico fueron arrolladas por el tren de pasajeros n.º 6432M y fallecieron. El paso a nivel estaba cerrado con barreras automáticas y señalización luminosa y acústica activa, y una guardabarrera advirtió con silbato, pero las víctimas no reaccionaron. El maquinista aplicó el freno de emergencia a 75 km/h, pero no pudo evitar la colisión. La investigación identificó como causa directa el cruce del paso a nivel con la señalización prohibiéndolo, y como factores contribuyentes la falta de medidas físicas de control de acceso, la visibilidad limitada del tren y la ausencia de control efectivo de edad en el servicio de alquiler de patinetes.",
+ "causa_directa": "Las personas heridas entraron en la zona de peligro del paso a nivel y lo cruzaron mientras la señalización luminosa y acústica prohibía el cruce y el tren de pasajeros n.º 6432M se aproximaba al paso a nivel.",
+ "causas_sistemicas": "La legislación vigente no establecía requisitos específicos para el equipamiento mínimo de seguridad de los pasos peatonales ferroviarios en función de la velocidad del tren, la visibilidad del tren y la intensidad del tráfico peatonal.",
+ "recomendaciones": [
+  "Recomendación 2026-2: Latvijas dzelzceļš debe desarrollar una lista de verificación uniforme para inspecciones anuales de pasos a nivel, incluyendo criterios para evaluar el equipo e infraestructura destinados a la seguridad de peatones, ciclistas y usuarios de micromovilidad.",
+  "Recomendación 2026-3: Latvijas dzelzceļš debe evaluar la necesidad de instalar un sistema permanente de videovigilancia en el paso a nivel ferroviario de Imanta para obtener información objetiva sobre el paso a nivel y la zona adyacente.",
+  "Recomendación 2026-4: Latvijas dzelzceļš debe implementar las medidas de seguridad de ingeniería previstas en el proyecto en el paso a nivel de Imanta, mediante la construcción de cercas en ambos accesos para restringir el acceso fuera del paso peatonal designado."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": "Tras el accidente, el mismo conductor del tren n.º 6432M estuvo implicado en un segundo atropello ese mismo día en el tramo Sloka–Ķemeri. La Empresa Ferroviaria acordó con el Sindicato Ferroviario modificaciones al Convenio Colectivo para garantizar sustitución obligatoria de tripulación tras atropellamientos, descanso de tres días y asistencia psicológica. Se mejoró el procedimiento interno mediante Orden n.º 34-2026 de JSC Pasažieru vilciens.",
+ "fecha": "2025-10-01",
+ "titulo_erail": "Accident to persons caused by RS in motion, 1/10/2025, Zasulauks – Priedaine railway section, railway crossing No. 910",
+ "ubicacion_erail": "Zasulauks – Priedaine railway section, railway crossing No. 910",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

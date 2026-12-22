@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-08-11-2015-zz-d-sy",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2015/CZ 08.11.2015 ZZ DÅ™Ã­sy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3621/2015/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Nex 359511 por rotura de carril en la estación ferroviaria Dřísy (República Checa)",
+ "fecha_suceso": "2015-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dřísy",
+  "provincia": null,
+  "pk": "354,315",
+  "linea": null,
+  "texto": "1.ª vía de estación, carril derecho, pk 354,315"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "UNIPETROL DOPRAVA, s. r. o."
+ ],
+ "resumen": "El 8 de noviembre de 2015 a las 21:53 h, el tren de mercancías Nex 359511 descarriló en la 1.ª vía de la estación Dřísy (pk 354,315) como consecuencia de la rotura de la cabeza del carril bajo el tren en circulación. El descarrilamiento afectó al séptimo vehículo desde la cabeza del tren, que se reenganchó, y posteriormente a los vehículos 18.º, 21.º, 22.º, 23.º y 24.º, dividiéndose el tren en cuatro partes. No hubo heridos, pero el daño total ascendió a 9 620 000 Kč. La causa inmediata fue un defecto de carril desarrollado en el punto de la rotura.",
+ "causa_directa": "Rotura de la cabeza del carril bajo el tren en circulación Nex 359511, causada por un defecto de carril desarrollado en el pk 354,315 del carril derecho de la 1.ª vía de estación.",
+ "causas_sistemicas": "Estado técnico deficiente de ambos carriles de la 1.ª vía de estación en servicio en Dřísy debido a la notable presencia de defectos de carril. Incumplimiento de los procedimientos tecnológicos del gestor de la vía y no realización de la reparación definitiva del defecto. Actividad de control e inspección ineficaz del gestor de la vía, con eliminación insuficiente de los defectos detectados sin desmontaje en la vía en servicio.",
+ "recomendaciones": [
+  "Al gestor de la vía SŽDC: revalorizar o modificar su actual sistema de control interno de modo que garantice plenamente el cumplimiento de los procedimientos tecnológicos para la garantía, registro y eliminación de anomalías de los carriles, y que las deficiencias en todos los niveles de dirección se detecten a tiempo y se adopten medidas eficaces para su corrección.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a garantizar la realización de las recomendaciones anteriores también en los demás gestores de ferrocarriles de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-11-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2427472,
+ "lng": 14.634419,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dřísy",
+ "estacion": "Dřísy"
+}

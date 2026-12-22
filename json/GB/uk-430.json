@@ -1,0 +1,46 @@
+{
+ "id": "uk-430",
+ "pais": "GB",
+ "erail_id": "UK-430",
+ "md_es": "md-es/UK/2008/080717_R152008_Wansford_16022008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2008",
+ "titulo": "Un niño cayó de un tren en el Nene Valley Railway entre Wansford y Peterborough",
+ "fecha_suceso": "2008-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Peterborough (NVR) – Yarwell",
+  "texto": "Entre las estaciones de Wansford y Peterborough (NVR), tramo entre Orton Mere y Peterborough"
+ },
+ "entidades": [
+  "Nene Valley Railway",
+  "RAIB",
+  "Office of Rail Regulation"
+ ],
+ "resumen": "El 16 de febrero de 2008, un niño de dos años cayó del vestíbulo de un coche del tren con retraso de las 11:20 hrs de Wansford a Peterborough en el Nene Valley Railway. El tren circulaba a unos 32 km/h cuando la puerta del vestíbulo delantero del coche DSB 1478 se abrió y el niño cayó a la vía. El niño sufrió heridas en la cabeza y hematomas, pero fue dado de alta el mismo día. La puerta pudo abrirse porque los pomos interiores requerían una fuerza muy pequeña para girar, insuficiente para impedir que un niño pequeño la abriera.",
+ "causa_directa": "El niño de dos años pudo abrir fácilmente la puerta del vestíbulo del coche DSB 1478 porque los pomos interiores de las cerraduras requerían una fuerza muy reducida para ser girados (aproximadamente 32-34 N), lo que permitió que un niño pequeño desbloqueara y abriera la puerta mientras el tren estaba en movimiento.",
+ "causas_sistemicas": "Los pomos de las puertas de los coches ex-DSB eran mucho más fáciles de girar que los de otros coches del ferrocarril (una cuarta parte de la fuerza media requerida). La NVR no tenía ningún aviso de advertencia en las puertas ni anuncios de seguridad para alertar sobre la facilidad con la que podían abrirse. El diseño de las puertas no cumplía las mejores prácticas establecidas en la orientación del RSPG de la Office of Rail Regulation.",
+ "recomendaciones": [
+  "El NVR debería investigar e implementar urgentemente medidas para reducir el riesgo de que las personas puedan abrir accidentalmente las puertas de sus coches ex-DSB y de cualquier otro coche del ferrocarril que emplee manijas de puerta interiores, incluyendo modificar las manijas para hacerlas menos fáciles de abrir accidentalmente y proporcionar información de advertencia clara a los pasajeros."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-02-16",
+ "titulo_erail": "Accident to persons caused by RS in motion, 16/02/2008, Wansford, Cambridgeshire (United Kingdom)",
+ "ubicacion_erail": "Wansford, Cambridgeshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5681509,
+ "lng": -0.3898649,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wansford (NVR)",
+ "estacion": "Wansford (NVR)"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-zz-drevosklad-adamov-240112",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Drevosklad_Adamov-240112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-284/2012/DI",
+ "titulo": "Colisión de una maniobra de empuje con una máquina manipuladora en la vía secundaria Mendelova univerzita v Brně, Dřevosklad Adamov",
+ "fecha_suceso": "2012-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mendelova univerzita v Brně",
+  "provincia": null,
+  "pk": "0,130",
+  "linea": "vía secundaria Dřevosklad Adamov",
+  "texto": "Vía secundaria (vía privada) Mendelova univerzita v Brně, Dřevosklad Adamov, pk 0,130"
+ },
+ "entidades": [
+  "ČD Cargo, a. s.",
+  "Mendelova univerzita v Brně"
+ ],
+ "resumen": "El 24 de enero de 2012, durante una maniobra de empuje en la vía privada Dřevosklad Adamov, el primer material rodante colisionó con un vehículo terrestre (cargadora VOLVO). El conductor de la máquina de trabajo resultó gravemente lesionado al chocar contra él mientras se desplazaba por el perímetro de la vía. La maniobra se realizaba fuera del horario acordado y sin cumplir las normas para operaciones extraordinarias en la vía privada.",
+ "causa_directa": "Entrada de una cargadora VOLVO en el perímetro de la vía privada, poniendo en peligro la vía, el tráfico ferroviario y la salud de los empleados y propiedades del explotador de la vía y del transportista.",
+ "causas_sistemicas": "Explotación del tráfico ferroviario en la vía privada por parte del transportista ČD Cargo fuera del horario acordado, sin cumplir las reglas para la explotación excepcional de la vía privada. El propietario de la vía no resolvió a largo plazo esta práctica reiterada (14 circulaciones ilegales desde inicio de 2012). Deficiencias en la metodología de control interno y en la documentación TDPV sobre organización del transporte en vías privadas.",
+ "recomendaciones": [
+  "A ČD Cargo, a. s. y gestor de infraestructura: excluir del TDPV las normas relativas a la organización segura del transporte ferroviario de los capítulos de tráfico y explotación e incluirlas en el capítulo 3 de Organización del transporte ferroviario; completar y modificar el TDPV para que sea inequívoco y comprensible.",
+  "A ČD Cargo, a. s.: elaborar una información escrita conforme al § 101 apartado (3) del Código del Trabajo n.º 262/2006 Sb., basada en la evaluación de riesgos de la explotación de Dřevosklad Adamov, e incorporarla en el TDPV.",
+  "A Mendelova univerzita v Brně (propietario de la vía privada): elaborar una información escrita conforme al § 101 apartado (3) del Código del Trabajo n.º 262/2006 Sb., basada en la evaluación de riesgos de la explotación de la vía y del transporte por ČD Cargo, e incorporarla en su normativa local."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-01-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

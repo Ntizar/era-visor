@@ -1,0 +1,48 @@
+{
+ "id": "cz-5632",
+ "pais": "CZ",
+ "erail_id": "CZ-5632",
+ "md_es": "md-es/CZ/2018/CZ 26.03.2018 ZZ Rudoltice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1064/2018/DI",
+ "titulo": "Colisión del tren Ex 1007 con un empleado de empresa externa en la vía n.º 1 de la estación de Rudoltice v Čechách",
+ "fecha_suceso": "2018-03-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Rudoltice v Čechách",
+  "provincia": null,
+  "pk": "14,167",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "Vía de estación n.º 1, pk 14,167, junto al poste de línea de contacto n.º 35"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "RegioJet, a. s.",
+  "Chládek & Tintěra Pardubice, a. s."
+ ],
+ "resumen": "El 26 de marzo de 2018, el tren de larga distancia Ex 1007 colisionó con un trabajador externo de la empresa Chládek & Tintěra Pardubice que realizaba trabajos de mantenimiento en la vía n.º 1 de la estación de Rudoltice v Čechách. La intervención se dio por finalizada antes de que los trabajos de colocación en el carril del mástil de la línea de contacto n.º 35 hubieran concluido, y sin garantizar la seguridad del puesto de trabajo. Se consignó una hora falsa de finalización de los trabajos en la orden «B» y en el Registro de instrucción n.º 1. El suceso resultó en un fallecido.",
+ "causa_directa": "La realización de trabajos, sin cuya finalización no podía darse por terminada la intervención, en el espacio de la vía en servicio tras la finalización de la intervención sin garantizar la seguridad del puesto de trabajo.",
+ "causas_sistemicas": "Consignación de una hora falsa de finalización de los trabajos de la constructora en la orden «B» y en el Registro de instrucción n.º 1; finalización de la intervención sin la transmisión acreditada de información de seguridad entre el responsable de los trabajos y el representante responsable del solicitante de la intervención; no garantía de la seguridad del empleado que trabajaba de forma individual en la infraestructura ferroviaria; procedimiento ambiguo en la obligación de transmisión acreditada de información sobre la finalización de las intervenciones, inconsistente con el sistema de garantía de seguridad del gestor de la infraestructura.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar que el gestor de la infraestructura (Správa železniční dopravní cesty, s. o.) y demás gestores completen en los procedimientos tecnológicos reglas unívocas y claras para la transmisión acreditada de información relacionada con la finalización de las intervenciones entre el responsable de los trabajos y el representante responsable del solicitante de la intervención.",
+  "A la Autoridad Ferroviaria: crear modelos uniformes para documentar y transmitir la información de seguridad, determinar el plazo de archivo y establecer los elementos de la transmisión acreditada de información sobre la finalización de las intervenciones entre el representante organizativo de la constructora, el responsable de los trabajos y el representante responsable del solicitante, así como entre el empleado encargado del control de la secuencia y el representante responsable del solicitante.",
+  "A la Autoridad Ferroviaria: establecer en los contratos con las constructoras las condiciones para la realización de inspecciones por parte del solicitante (gestor de la infraestructura) en el ámbito de prevención de riesgos laborales y normativa pertinente, realizarlas de forma aleatoria, documentarlas adecuadamente, evaluarlas de inmediato y adoptar medidas eficaces."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-03-26",
+ "titulo_erail": "Accident to persons caused by RS in motion, 26-03-18, Rudoltice v Cechách station (Czech Republic)",
+ "ubicacion_erail": "Rudoltice v Cechách station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8926651,
+ "lng": 16.5720621,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rudoltice v Čechách",
+ "estacion": "Rudoltice v Čechách"
+}

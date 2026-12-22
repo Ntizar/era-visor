@@ -1,0 +1,45 @@
+{
+ "id": "at-md-20161129-795-375-zk-wien-h-tteldorf-eub-final-1-0-elak",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2016/20161129_795.375_ZK_Wien_Hütteldorf_EUB_Final_1.0_ELAK.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.375-IV/SUB/SCH/2016",
+ "titulo": "Colisión del Z 25055 con vagones desprendidos en la estación de Wien Hütteldorf el 29 de noviembre de 2016",
+ "fecha_suceso": "2016-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Wien Hütteldorf",
+  "provincia": "Viena",
+  "pk": "0,600",
+  "linea": null,
+  "texto": "Estación de Viena Hütteldorf, vía 217, pk 0,600"
+ },
+ "entidades": [
+  "ÖBB (Ferrocarriles Federales Austríacos)"
+ ],
+ "resumen": "El 29 de noviembre de 2016, durante trabajos de maniobras en la estación de Wien Hütteldorf, un grupo de vagones del tren Z 72099 se desplazó por gravedad por una vía con pendiente descendente tras ser empujados por la locomotora de maniobras sin acoplarse correctamente. Los vagones recorrieron aproximadamente desde la vía 217 hasta el pk 0,600, donde colisionaron con el tren Z 25055 estacionado. El tacón de frenado bloqueable empleado no logró detener los vagones de forma controlada.",
+ "causa_directa": "Desplazamiento por gravedad de un grupo de vagones no acoplados durante trabajos de maniobras en un tramo con pendiente descendente, agravado por la idoneidad no acreditada del tacón de frenado bloqueable utilizado para el aseguramiento de los vehículos.",
+ "causas_sistemicas": "La construcción del tacón de frenado bloqueable empleado no corresponde al diseño verificado «Forma 2» y su idoneidad no ha sido acreditada. Las normativas del IB no prescriben de forma obligatoria la observación de vagones no acoplados durante o después del empujón en vías con pendiente superior a 2,5‰.",
+ "recomendaciones": [
+  "A-2019/003: Debe examinarse si el diseño del «tacón de frenado bloqueable» cumple los requisitos de seguridad para su utilización en las instalaciones de los operadores de infraestructura; verificar o tipificar el dispositivo y redefinir su uso en función del resultado.",
+  "A-2019/004: Debe garantizarse que en maniobras en vías con pendiente superior a 2,5‰ los vagones no acoplados se detengan de forma controlada; prescribir obligatoriamente una observación en las normativas del IB (p. ej. DV V3 (30.01)) e incluir instrucciones de procedimiento para actuar ante un desplazamiento por gravedad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-11-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1973277,
+ "lng": 16.2612741,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wien Hütteldorf",
+ "estacion": "Wien Hütteldorf"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10487-2023-603-statement-personp-k-rsel-mellem-nordhavnen",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/dk-10487 - 2023-603 statement personpåkørsel mellem nordhavnen og svanemøllen personpåkørsel (03-12-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-603",
+ "titulo": "Atropello de persona entre Nordhavnen y Svanemøllen (Copenhague) el 03-12-2023",
+ "fecha_suceso": "2023-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Svanemøllen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Østerport – Hellerup",
+  "texto": "Tramo entre Nordhavnen y Svanemøllen, a unos 250 m del andén de Svanemøllen, lugar sin acceso público"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "Un hombre joven subió ebrio a un tren de cercanías en Nørreport y bajó en Svanemøllen. Caminaba tambaleándose por la vía entre Svanemøllen y Nordhavnen, donde fue atropellado primero por el tren de cercanías 635115 en dirección norte y posteriormente por el tren 636216 en dirección sur, que lo alcanzó mientras yacía sobre las vías. La persona falleció como consecuencia de los dos atropellos. La Comisión decidió no ampliar la investigación al no considerar que se derivarían recomendaciones de seguridad preventivas.",
+ "causa_directa": "Una persona intoxicada alcohol caminó inseguramente por la vía entre Nordhavnen y Svanemøllen y fue alcanzada por un tren de cercanías; posterior segundo atropello por otro tren resultó mortal.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión concluyó que investigaciones adicionales no conducirían a recomendaciones de seguridad de carácter preventivo y decidió no realizar investigaciones adicionales (§83 Ley Ferroviaria). En el tramo Østerport–Hellerup se registraron 10 atropellos de persona, 32 casi atropellos y 225 incidentes de circulación no autorizada entre 2019 y 2023.",
+ "fecha": "2023-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.7155174,
+ "lng": 12.5788041,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Svanemøllen",
+ "estacion": "Svanemøllen"
+}

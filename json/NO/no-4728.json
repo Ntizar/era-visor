@@ -1,0 +1,40 @@
+{
+ "id": "no-4728",
+ "pais": "NO",
+ "erail_id": "NO-4728",
+ "md_es": "md-es/NO/2015/NO-4728 - 09.02.2015 2016-02.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/02",
+ "titulo": "Descarrilamiento del tren de mercancías 5502 en Grytå, línea de Bergen, por ventisca de nieve, 9 de febrero de 2015",
+ "fecha_suceso": "2015-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Grytå",
+  "provincia": null,
+  "pk": "285,28",
+  "linea": "Línea de Bergen",
+  "texto": "Entre las estaciones de Tunga y Haugastøl, en un corte donde se acumuló ventisca de nieve, sobre el puente de Grytå"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 9 de febrero de 2015 hacia las 08:20, la locomotora del tren de mercancías 5502, operado por CargoNet AS con destino Alnabru desde Bergen, descarriló en Grytå (pk 285,28) entre las estaciones de Tunga y Haugastøl en la línea de Bergen. El tren entró en un corte donde se había acumulado una ventisca de nieve y la locomotora descarriló con tres ejes hacia la derecha. La locomotora se detuvo en el puente de Grytå y los trabajos de rescate fueron exigentes, cerrándose el tramo durante unas 60 horas. Se determinó que la nieve se acumuló bajo la parte frontal de la locomotora al no ser el diseño de la pala adecuado para arrojar la nieve lateralmente.",
+ "causa_directa": "La nieve fue empujada hacia delante por la geometría modificada de la pala y el frontal de la locomotora, acumulándose bajo la parte frontal hasta hacerse tan compacta que provocó descarga de carga axial, afectó a la adherencia de las ruedas e hizo que los laberos comenzaran a trepar, junto con presión lateral de nieve en el lado izquierdo, lo que provocó el descarrilamiento.",
+ "causas_sistemicas": "El Reglamento de Material Rodante no define ni describe qué características debe tener la pala de nieve más allá de pruebas invernales sin restricciones. Los requisitos de la TSI LOC & PAS sobre espacio libre de enganche limitaron el ángulo y volumen de la pala. El conocimiento noruego sobre diseño y funcionamiento de palas de nieve no se trasladó a requisitos nacionales ni se promovió como directrices de explotación invernal. La evaluación de riesgo previa a la introducción del nuevo tipo de locomotora Vectron no detectó las debilidades en la posición y diseño de la pala.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2016/01T: Se recomienda al Organismo Ferroviario Estatal (Norwegian Railway Authority) que se asegure de que las empresas ferroviarias dispongan de procedimientos y sean conscientes de su obligación de evaluar riesgos, e implementen barreras adecuadas al introducir nuevo material en las operaciones invernales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-09",
+ "titulo_erail": "Train derailment, 09-02-15, Grytå bridge, between Haugastøl and Tunga station on the Bergen line (Norway)",
+ "ubicacion_erail": "Grytå bridge, between Haugastøl and Tunga station on the Bergen line",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

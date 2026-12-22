@@ -1,0 +1,38 @@
+{
+ "id": "pt-222",
+ "pais": "PT",
+ "erail_id": "PT-222",
+ "md_es": "md-es/PT/2006/RF_F2021_05_PT_222_PN_Norte_2006ago10.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060810",
+ "titulo": "Colisión de tren con turismo en el paso a nivel 323,850 (Linha do Norte) en Miramar, 10 de agosto de 2006",
+ "fecha_suceso": "2006-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Apeadeiro de Miramar",
+  "provincia": "Vila Nova de Gaia",
+  "pk": "323,850",
+  "linea": "Linha do Norte",
+  "texto": "Paso a nivel automatizado con semibarreras en el pk 323,850 de la Linha do Norte, junto al apeadero de Miramar, freguesía de Arcozelo, municipio de Vila Nova de Gaia"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 10 de agosto de 2006, a las 20:35, el tren InterCity n.º 524 con destino Lisboa-Santa Apolónia colisionó con un turismo detenido sobre el paso a nivel automatizado 323,850 de la Linha do Norte, en Miramar. El maquinista avistó el vehículo a unos 100 metros del paso a nivel y accionó la frenada de emergencia, pero la colisión se produjo a velocidad cercana a 125 km/h. El turismo fue destruido y la locomotora 5604 sufrió daños sustanciales. Se registraron tres lesiones leves en la tripulación del tren. La circulación ferroviaria quedó interrumpida hasta las 22:52.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el proceso sin realizar análisis ni conclusiones sobre causas, dado que no es accidente grave, por el tiempo transcurrido y la ausencia de nuevos aprendizajes relevantes. El gestor de infraestructura implantó medidas reforzadas: pintura yellow-box en el pavimento y sustitución de semibarreras por barreras completas con monitorización visual remota.",
+ "fecha": "2006-08-10",
+ "titulo_erail": "Level crossing accident, 10/08/2006, Level crossing with good visibility conditions (Portugal)",
+ "ubicacion_erail": "Level crossing with good visibility conditions",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "no-1361",
+ "pais": "NO",
+ "erail_id": "NO-1361",
+ "md_es": "md-es/NO/2012/14.02.2012 Voss.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/09",
+ "titulo": "Colisión con vagón de mercancías sin control en la estación de Voss, línea de Bergen, 14 de febrero de 2012",
+ "fecha_suceso": "2012-02-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Voss",
+  "provincia": null,
+  "pk": "385,220",
+  "linea": "Línea de Bergen",
+  "texto": "Estación de Voss, vía 1. El vagón rodó desde la vía 18 (pk aprox. 384,960) unos 260 m hasta el pk 385,220."
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "NSB AS"
+ ],
+ "resumen": "El 14 de febrero de 2012, un vagón de mercancías abierto tipo 335 de Jernbaneverket, estacionado en la vía 18 junto al cocherón de la estación de Voss, se puso en movimiento sin control y recorrió unos 260 m hasta colisionar con el tren de pasajeros 1813 detenido en la vía 1. El freno de estacionamiento del vagón no había funcionado, posiblemente debido a que el hielo se compactó entre las ruedas y las zapatas de freno y se derritió por el ascenso de temperatura. No hubo lesiones personales ni daños graves. El suceso fue detectado cuando el jefe de estación no pudo establecer la señal de salida porque el vagón daba ocupación en el campo de desvío 13.",
+ "causa_directa": "El vagón 335 no estaba correctamente asegurado: los frenos estaban sueltos y el freno de estacionamiento no funcionó, probablemente porque hielo y nieve se compactaron entre las ruedas y las zapatas de freno y se derritieron por el cambio de temperatura, dando una falsa sensación de que el freno estaba accionado.",
+ "causas_sistemicas": "No existían barreras físicas ni funcionales (tope de vía, cierre automático) que impidieran el material sin control desde las vías del cocherón hacia la vía del tren. Un análisis de riesgo interno de junio de 2010 ya había identificado este peligro, pero las medidas propuestas nunca se implementaron. El procedimiento para disponer manualmente el desvío 5 en la posición correcta tampoco se elaboró. Las mejoras planificadas se aplazaron a la espera de la reforma integral de la estación. La organización no dio seguimiento adecuado a los resultados de los análisis de riesgos ni aplicó el proceso de gestión de desviaciones.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2012/09T: La Autoridad Ferroviaria Estatal debe ordenar a Jernbaneverket verificar que no existen lugares en la red ferroviaria noruega donde el material estacionado pueda ponerse en marcha debido a barreras deficientes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-02-14",
+ "titulo_erail": "Trains collision, 14/02/2012, Voss station at Bergensbanen (Norway)",
+ "ubicacion_erail": "Voss station at Bergensbanen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.6291815,
+ "lng": 6.4103514,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Voss",
+ "estacion": "Voss"
+}

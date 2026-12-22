@@ -1,0 +1,48 @@
+{
+ "id": "uk-1127",
+ "pais": "GB",
+ "erail_id": "UK-1127",
+ "md_es": "md-es/UK/2011/111215_R202011_Lydney_23032011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "20/2011",
+ "titulo": "Tren que pasó por el paso a nivel de Lydney con las barreras levantadas, Gloucestershire (Reino Unido)",
+ "fecha_suceso": "2011-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lydney",
+  "provincia": "Gloucestershire",
+  "pk": null,
+  "linea": "línea principal entre Gloucester y Newport (sur de Gales – Birmingham)",
+  "texto": "Paso a nivel de barreras de control manual (MCB) de Lydney, borde meridional de Lydney, vía descendente hacia Newport"
+ },
+ "entidades": [
+  "Network Rail",
+  "CrossCountry Trains"
+ ],
+ "resumen": "El 23 de marzo de 2011, el tren 1M68 (Cardiff–Nottingham) pasó por el paso a nivel de barreras de Lydney mientras las barreras estaban en posición levantada. El guardabarreras había estado operando manualmente las barreras durante los 90 minutos anteriores debido a un defecto en el equipo de control de los motores. Justo antes del suceso, levantó manualmente ambas barreras para permitir el paso rodante, sin informar al operador de señales de Newport de que las señales de protección debían mantenerse en situación de peligro. El anunciador de aproximación de trenes no emitió la advertencia habitual al guardabarreras. El suceso no causó lesiones ni daños.",
+ "causa_directa": "El guardabarreras levantó manualmente las barreras justo antes de la llegada del tren sin informar a los operadores de señales de Newport, que podrían haber mantenido las señales de protección en situación de peligro. El anunciador de aproximación de trenes no emitió la advertencia habitual.",
+ "causas_sistemicas": "Las instrucciones de la cabina eran inconsistentes o incompletas respecto al procedimiento correcto cuando se operan las barreras manualmente. No existía un medio claro para que el guardabarreras verificara el estado de las señales de protección. La formación y evaluación continua de competencias del personal presentaba deficiencias. Los estándares de pasos a nivel permitían que las señales de protección mostraran vía libre con las barreras levantadas.",
+ "recomendaciones": [
+  "A Network Rail: revisar la adecuación de las instrucciones de las cabinas para los guardabarreras.",
+  "A Network Rail: revisar la formación impartida a los guardabarreras y operadores de señales.",
+  "A Network Rail: mejorar el proceso de evaluación continua de competencias del personal.",
+  "A Network Rail: modificar los estándares para pasos a nivel nuevos y mejorados de modo que las señales de protección muestren siempre indicación de parada cuando las barreras estén levantadas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-03-23",
+ "titulo_erail": "Other, 23/03/2011, Lydney station, Gloucestershire (United Kingdom)",
+ "ubicacion_erail": "Lydney station, Gloucestershire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.7142815,
+ "lng": -2.5304821,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lydney",
+ "estacion": "Lydney"
+}

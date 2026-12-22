@@ -1,0 +1,47 @@
+{
+ "id": "pt-md-pt-239-relat-rio-sumario-ferro-pt-239-rf202301",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2006/PT-239 - Relatório_Sumario_ferro_PT_239_RF202301.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20061113",
+ "titulo": "Descarrilamiento de un vagón del tren de mercancías 51330 en la estación de Oliveira do Bairro (Linha do Norte)",
+ "fecha_suceso": "2006-11-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oliveira do Bairro",
+  "provincia": null,
+  "pk": "252,990",
+  "linea": "Linha do Norte",
+  "texto": "Aparatos de cambio de vía (diagonal de concordancia 2I/2II) de la estación de Oliveira do Bairro, vía descendente"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP Carga, S.A.",
+  "Transfesa, S.A."
+ ],
+ "resumen": "El 13 de noviembre de 2006, el tren de mercancías n.º 51330, con origen en Gaia y destino en Alcântara-Terra, experimentó la desintegración de la caja de rodamientos n.º 1 del vagón 24 71 330 0103-9 aproximadamente 8 km antes de la estación de Oliveira do Bairro. El vagón continuó su marcha dañado hasta que, al atravesar los aparatos de cambio de vía de la estación, descarriló totalmente por la pérdida de guiado. Se produjeron daños significativos en el vagón, en dos vagones colaterales, en el AMV 2I y destrucción de equipos de señalización a lo largo de 8 km. Hubo dos lesionados leves y se cancelaron o retrasaron 99 trenes con un acumulado de 1955 minutos de retraso.",
+ "causa_directa": "El agarrotamiento del cojinete interno provocó un sobrecalentamiento intenso que causó la rotura del hombro del eje motriz y la fractura de la caja de rodamientos del vagón. La pérdida de guiado derivada del desequilibrio en la suspensión llevó al descarrilamiento al pasar por los aparatos de cambio de vía.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Implementación de nuevas soluciones tecnológicas para la detección de cajas/rodados calientes: uso de equipos portátiles de medición de temperatura por parte de los operadores de material rodante e instalación de detectores fijos de temperatura en la infraestructura ferroviaria.",
+  "Incrementar el profesionalismo y responsabilidad en la movilización del personal de servicio y de la grúa Gy21."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El GPIAAF decidió cerrar el expediente sin realizar investigación independiente ni presentar conclusiones sobre causas, dado que no constituía un accidente grave según la legislación portuguesa, las lagunas del expediente, el tiempo transcurrido y la ausencia de nuevos aprendizajes de seguridad. El informe fue elaborado solo con los hechos disponibles y las medidas adoptadas por la comisión de investigación de las empresas implicadas.",
+ "fecha": "2006-11-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.5100837,
+ "lng": -8.4988661,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oliveira do Bairro",
+ "estacion": "Oliveira do Bairro"
+}

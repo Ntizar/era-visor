@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2012-412-5-24062012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_412_5_24062012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-412-5",
+ "titulo": "Colisión entre tren regional de pasajeros y automóvil en paso a nivel entre Mezőfalva y Rétszilas (Hungría)",
+ "fecha_suceso": "2012-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "156+98",
+  "linea": "Línea n.º 43",
+  "texto": "Paso a nivel protegido por semáforo AS156, entre las estaciones de Mezőfalva y Rétszilas, carretera n.º 6223 procedente de Sárbogárd, municipio de Alap"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 24 de junio de 2012 a las 18:13 horas, el tren regional de pasajeros n.º 34716, que circulaba a unos 50-55 km/h, colisionó con un automóvil particular en el cruce a nivel protegido por el semáforo AS156, situado entre las estaciones de Mezőfalva y Rétszilas en la línea n.º 43. El conductor del automóvil y su pasajero fallecieron en el lugar; ninguna persona del tren resultó herida. El motor del tren quedó inutilizado como consecuencia de la colisión. La vía férrea se liberó a las 02:17 horas del día siguiente.",
+ "causa_directa": "El conductor del automóvil particular no inició el cruce con la debida precaución, no tuvo en cuenta la señal de prohibición del semáforo de paso a nivel y no pudo completar el cruce antes de la llegada del tren, lo que provocó la colisión.",
+ "causas_sistemicas": "En el momento del suceso no se garantizaban los triángulos de visibilidad reducidos debido a la vegetación. La señal de limitación de velocidad instalada antes del cruce no estaba colocada conforme a la normativa vigente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

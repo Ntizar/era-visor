@@ -1,0 +1,46 @@
+{
+ "id": "no-md-2010-09-fjellhamar-221209",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-09-Fjellhamar-221209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/09",
+ "titulo": "Fallo de rodamiento de eje en tren de mercancías 8264 entre Fjellhamar y Haneborg, Noruega",
+ "fecha_suceso": "2009-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Fjellhamar",
+  "provincia": null,
+  "pk": "16,42",
+  "linea": "Línea Principal",
+  "texto": "Justo después de pasar la parada de Fjellhamar, entre la terminal de madera de Sørli (Línea de Dovre pk 110,21) y Fjellhamar"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 22 de diciembre de 2009 se produjo un sobrecalentamiento en un rodamiento de eje del tren de mercancías nº 8264 de CargoNet AS que circulaba desde la terminal de madera de Sørli con destino a Sarpsborg. La caja de eje y el muelle se desprendieron y el muñón de eje erosionó hasta la mitad el larguero lateral del vagón. La situación fue detectada por un tren en sentido contrario que notificó al despachador de tráfico sobre la carga descentrada. El suceso no causó lesiones personales.",
+ "causa_directa": "Un freno bloqueado mediante rebabas en las bandas de rodadura de las ruedas produjo impactos suficientes para que un rodamiento de eje antiguo con jaula de bolas de latón sufriera un fallo, derivando en sobrecalentamiento y pérdida del cajón de rodamiento.",
+ "causas_sistemicas": "Las posibilidades de detectar daños en ruedas y rodamientos en trenes de mercancías en circulación son limitadas y se han reducido con el tiempo debido a la disminución del número de estaciones con personal, sin que se haya compensado con métodos de detección alternativos. Existe una gran discrepancia en la evaluación del potencial de daños entre CargoNet AS y Jernbaneverket, lo que puede hacer que el uso de detectores a lo largo de la vía o en los trenes no reciba la prioridad adecuada en la gestión de la seguridad.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2010/15T: La Autoridad Ferroviaria de Noruega (Statens jernbanetilsyn) debería imponer a las empresas ferroviarias la obligación de evaluar la conveniencia de acelerar la retirada de servicio de los rodamientos de eje de tipo antiguo que aún se encuentran en circulación.",
+  "Recomendación JB n.º 2010/16T: La Autoridad Ferroviaria de Noruega (Statens jernbanetilsyn) debería imponer a Jernbaneverket y a las empresas ferroviarias la obligación de examinar la cuestión de los daños en ruedas y rodamientos, y armonizar las evaluaciones del potencial de daños y de la frecuencia, de modo que el eventual uso de detectores a lo largo de la vía o en los trenes pueda recibir una priorización adecuada en la gestión de la seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9406436,
+ "lng": 10.9818283,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fjellhamar",
+ "estacion": "Fjellhamar"
+}

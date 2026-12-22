@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-c4-07r-summary-030707",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C4-07R-Summary-030707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de ocho vagones de un tren de mercancías entre Saarijärvi y Äänekoski, Finlandia",
+ "fecha_suceso": "2007-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Saarijärvi–Äänekoski",
+  "texto": "Curva entre Saarijärvi y Äänekoski, punto posiblemente más débil de la vía tras trabajos de apoyo completados"
+ },
+ "entidades": [],
+ "resumen": "El 3 de julio de 2007 a las 16:01 horas, ocho vagones de un tren de mercancías que transportaba madera se descarrilaron entre Saarijärvi y Äänekoski, Finlandia. Cuatro vagones sufrieron daños graves y cuatro daños menores, además de dañarse unos 170 metros de vía. El accidente fue causado por el mal estado de la vía combinado con la velocidad excesiva del tren. El raíl exterior de una curva se desplazó al pasar el primer vagón descarrilado, aumentando la distancia entre raíles y provocando que las ruedas cayeran entre ellos.",
+ "causa_directa": "Mal estado de la vía y velocidad excesiva del tren teniendo en cuenta el estado de la vía. Los trabajos de apoyo recientes y el pequeño reposicionamiento y movimiento lateral de los raíles redujeron la estabilidad de la vía, provocando el desplazamiento del raíl exterior en una curva.",
+ "causas_sistemicas": "Trabajos de apoyo de la vía recién completados que redujeron la estabilidad; posible necesidad de sustitución de fijaciones de espiga por fijaciones con tornillo, raíles más pesados y grava del lecho por balasto.",
+ "recomendaciones": [
+  "Investigar los tramos de vía que se encuentren en mal estado.",
+  "Establecer un límite de velocidad de 20 km/h para los tramos en mal estado para trenes con peso por eje de 16-20 toneladas hasta completar las reparaciones necesarias.",
+  "Repetición de recomendación S181 (tras accidente similar en Huutokoski, 31/05/2002): reparar la vía de inmediato y sustituir traviesas defectuosas antiguas por nuevas.",
+  "Debatir y considerar la sustitución de fijación de espiga por fijación con tornillo, sustitución de raíles por otros más pesados y sustitución de la grava del lecho ferroviario por balasto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

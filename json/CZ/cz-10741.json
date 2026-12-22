@@ -1,0 +1,43 @@
+{
+ "id": "cz-10741",
+ "pais": "CZ",
+ "erail_id": "CZ-10741",
+ "md_es": "md-es/CZ/2025/cz-10741 - final_report_marianske_lazne_cz-10741.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-1464/2025/DI",
+ "titulo": "Fuga de material rodante estacionado en Mariánské Lázně y colisión con otro grupo en Planá u Mariánských Lázní",
+ "fecha_suceso": "2025-10-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Planá u Mariánských Lázní",
+  "provincia": null,
+  "pk": "412,835",
+  "linea": null,
+  "texto": "Vía de maniobras n.º 13 en la estación de ferrocarril Planá u Mariánských Lázní; inicio de la fuga en estación Mariánské Lázně, vía n.º 5, pk 424,804"
+ },
+ "entidades": [
+  "Správa železnic",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 14 de octubre de 2025, a las 12:40 h, un grupo de material rodante estacionado en la vía n.º 5 de la estación de Mariánské Lázně se puso en marcha sin aseguramiento (fuga) y recorrió aproximadamente 12 km hasta la estación de Planá u Mariánských Lázní, donde colisionó con otro grupo de material rodante estacionado en la vía de maniobras n.º 13. El suceso no produjo daños personales pero ocasionó daños materiales por 387 726 CZK. La causa inmediata fue la falta de aseguramiento del material rodante contra el movimiento espontáneo durante una maniobra realizada por el jefe de maniobras.",
+ "causa_directa": "No aseguramiento del vehículo ferroviario desenganchado contra el movimiento espontáneo durante la realización de la maniobra por parte del jefe de maniobras.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-10-14",
+ "titulo_erail": "Unsecured movement (runaway) of the detached rolling stock from Mariánské\nLázně station and its consequent collision with group of rolling stocks at Planá\nu Mariánských Lázní station",
+ "ubicacion_erail": "Mariánské Lázně",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8611416,
+ "lng": 12.730299,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Planá u Mariánských Lázní",
+ "estacion": "Planá u Mariánských Lázní"
+}

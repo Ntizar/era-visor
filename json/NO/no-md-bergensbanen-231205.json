@@ -1,0 +1,40 @@
+{
+ "id": "no-md-bergensbanen-231205",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2005/Bergensbanen-231205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/01",
+ "titulo": "Colisión de tren de mercancías con bloque de roca por desprendimiento en la línea de Bergen, pk 401",
+ "fecha_suceso": "2005-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "401",
+  "linea": "Bergensbanen",
+  "texto": "Pk 401 entre las estaciones de Bulken y Evanger, en curva junto al río Vosso"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 23.12.2005 a las 03:14 el tren de mercancías 5505, operado por CargoNet AS con una locomotora El.14 2175, embistió un gran bloque de roca desprendido de la ladera en el pk 401 de la línea de Bergen, entre Bulken y Evanger. La locomotora excavó un hoyo en la plataforma, giró 180° y quedó de lado; los 9 primeros vagones quedaron destruidos. El maquinista sufrió lesiones leves. El tramo donde ocurrió el desprendimiento carecía de sistema de aviso de desprendimientos (brecha de 950 m entre dos sistemas).",
+ "causa_directa": "Desprendimiento de rocas desde una ladera a 130 m de altura sobre la vía, probablemente causado por rotura por heladas, que depositó 2-3 grandes bloques en la línea ferroviaria justo antes del paso del tren.",
+ "causas_sistemicas": "El tramo del suceso carecía de sistema de aviso de desprendimientos (950 m sin cobertura entre dos sistemas existentes). Los análisis de riesgo de desprendimientos y la protección de tramos ferroviarios pueden haber quedado obsoletos ante el cambio climático en Noruega, con inviernos más suaves pero mayor precipitación y períodos de clima más extremo. Los sistemas de drenaje y cauces existentes pueden resultar infradimensionados.",
+ "recomendaciones": [
+  "Recomendación JB núm. 2006/01: Se recomienda a la Inspección Ferroviaria Estatal (Statens Jernbanetilsyn) que valore recomendar a Jernbaneverket que lleve a cabo una revisión y actualización de los análisis de tramo existentes, considerando el cambio climático y la posible insuficiencia de sistemas de drenaje."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

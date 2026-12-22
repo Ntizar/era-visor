@@ -1,0 +1,38 @@
+{
+ "id": "de-4808",
+ "pais": "DE",
+ "erail_id": "DE-4808",
+ "md_es": "md-es/DE/2015/DE-4808 - FR_Mannheim_Hbf_-_Ludwigshafen_Hbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-06/017-3323",
+ "titulo": "Descarrilamiento de vagón cisterna del tren de mercancías DGS 44676 en Mannheim, Alemania",
+ "fecha_suceso": "2015-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mannheim Hbf",
+  "provincia": null,
+  "pk": "107,128",
+  "linea": "3401 (Mannheim Hbf – Ludwigshafen (Rhein) Hbf)",
+  "texto": "Rampa hacia el puente Konrad-Adenauer-Brücke, aún en la estación de Mannheim Hbf, curva a izquierda con radio R=300 m"
+ },
+ "entidades": [
+  "SBB Cargo Deutschland GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 30 de junio de 2015, el vagón situado en la posición 24 de un tren de mercancías de 30 vagones cisterna (DGS 44676) de SBB Cargo Deutschland GmbH descarriló durante la marcha por la rampa al puente Konrad-Adenauer-Brücke entre Mannheim Hbf y Ludwigshafen. El primer bogie descarriló hacia la derecha al pasar por una curva con errores combinados de posición de vía en altura longitudinal, dirección y torsión que superaban los valores de liberación según la Ril 824. No hubo heridos, pero se produjeron daños materiales considerables en la infraestructura y la vía permaneció cerrada varias semanas.",
+ "causa_directa": "La interacción entre la rigidez torsional del vagón Zags y los cambios repentinos de los parámetros de la vía (altura longitudinal, dirección y torsión) en la zona del descarrilamiento provocó la pérdida de guiado del primer bogie, que no pudo absorber las variaciones de la superestructura.",
+ "causas_sistemicas": "Las alteraciones de la posición de la vía en el tramo no se corrigieron de forma sostenible pese a las repetidas medidas de mantenimiento. La señal global de posición de vía presentaba anomalías desde hacía tiempo, y los defectos individuales se subsanaban dentro de plazos pero sin resolver el problema de fondo. Además, existían estrías anormales en la cabeza del raíl que generaban vibraciones y aflojamiento progresivo de las fijaciones.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad. DB Netz AG instaló raíles con cabeza templada tras el suceso. La BEU emitió previamente la recomendación de seguridad 3/2017 sobre errores combinados de posición de vía, lo que derivó en la comunicación técnica TM 1-2017-10135 de DB Netz AG, incorporada posteriormente a la Ril 821.2001.",
+ "fecha": "2015-06-30",
+ "titulo_erail": "Train derailment, 30/06/2015, Mannheim Hbf - Ludwigshafen (Rhein) Hbf (Germany)",
+ "ubicacion_erail": "Mannheim Hbf - Ludwigshafen (Rhein) Hbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "de-5223",
+ "pais": "DE",
+ "erail_id": "DE-5223",
+ "md_es": "md-es/DE/2016/DE-5223.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-12/006-3323",
+ "titulo": "Colisión entre tren DGS 43615 y vagón cisterna del EZ 45023 en la estación de clasificación Basel Bad Rbf",
+ "fecha_suceso": "2016-12-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Basel Bad Rbf",
+  "provincia": null,
+  "pk": "1,6",
+  "linea": null,
+  "texto": "Vía A 53, aguja W 104, sector Stw 6"
+ },
+ "entidades": [
+  "SBB Cargo Deutschland AG",
+  "DB Cargo AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 18.12.2016 a las 14:03 h, el tren DGS 43615 (Freiburg Gbf – Novara) colisionó al entrar en la vía A 53 de la estación de clasificación Basel Bad Rbf con un vagón cisterna del tren EZ 45023 que había estacionado el día anterior y cuyo último vagón no se encontraba libre de límites de maniobra en la aguja W 104. Cinco personas resultaron levemente heridas y hubo daños materiales menores. La causa fue la insuficiente comprobación y aseguramiento del itinerario por parte del jefe de servicio de maniobras (Fdl) en el Stw 6.",
+ "causa_directa": "La causa de la colisión fue la ejecución errónea dos veces de la comprobación de la vía por observación visual: tanto cuando el EZ 45023 estacionó parcialmente fuera de la vía A 1 el día anterior, como cuando se autorizó la entrada del DGS 43615 sin detectar que el último vagón del EZ 45023 seguía ocupando la aguja W 104.",
+ "causas_sistemicas": "Las disposiciones poco claras sobre la comprobación indirecta permanente de la ruta en el libro de estaciones, que no se ajustaban íntegramente a la Ril 408.0231, pudieron favorecer el suceso. El tablero de ocupación de vías se utilizó como sustituto inadecuado de los topes auxiliares prescritos para vías de entrada ocupadas. No se colocaron señales de bloqueo auxiliares ni se designó personal para la comprobación de liberación de límites tras la entrada parcial del EZ 45023.",
+ "recomendaciones": [
+  "El Fdl implicado no volverá a ser empleado como Fdl en Stw hasta nuevo aviso y recibirá formación especial sobre «Comprobación de la vía».",
+  "El tema «Introducción de la comprobación de la vía indirecta» será tratado en los controles operativos.",
+  "Los Stw 6 y Stw 7 fueron sustituidos por el Centro de Mando Electrónico de Basel Bad Rbf (en servicio desde 18.08.2018), eliminando la necesidad de comprobación visual de la vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-12-18",
+ "titulo_erail": "Trains collision, 18-12-16, Basel Bad Rbf (Germany)",
+ "ubicacion_erail": "Basel Bad Rbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

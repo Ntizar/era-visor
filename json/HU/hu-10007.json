@@ -1,0 +1,44 @@
+{
+ "id": "hu-10007",
+ "pais": "HU",
+ "erail_id": "HU-10007",
+ "md_es": "md-es/HU/2021/HU-10007 - 2020-0304-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0304-5",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Püspökladány, Hungría",
+ "fecha_suceso": "2020-03-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Püspökladány",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Zona de maniobras (desvío) de la estación de Püspökladány, vía de salida"
+ },
+ "entidades": [
+  "MÁV Zrt."
+ ],
+ "resumen": "El tren de mercancías nº 47481-2, con locomotora y 5 vagones desde Miskolc-Rendező hasta Dej (Rumanía), descarriló en la zona de maniobras de la estación de Püspökladány durante la salida. La causa directa fue la fractura de un raíl originada probablemente en una grieta superficial anterior no detectada. Además, el maquinista excedió el límite de velocidad especificado para la vía de salida en un 75%. El método de examen por corrientes de Foucault capaz de detectar dichas grietas no se utilizaba en el desvío afectado.",
+ "causa_directa": "Fractura del raíl debida a grietas superficiales formadas durante su desgaste en contacto con el laberinto de la rueda, agravada por que el maquinista excedió el límite de velocidad en un 75% en la situación dada.",
+ "causas_sistemicas": "El método de examen por corrientes de Foucault que podría detectar defectos de vía como el que condujo al accidente no se utiliza en desvíos clasificados en el grupo B, donde ocurrió el suceso.",
+ "recomendaciones": [
+  "BA2020-0304-5-01: Se recomienda a la División de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología de Hungría que considere realizar una evaluación de riesgos para averiguar si resulta razonable extender las pruebas de grietas superficiales a desvíos de clase inferior o a un grupo determinado sobre la base de las circunstancias de explotación (frecuencia de uso, cargas, tiempo de servicio desde la instalación, etc.), y modificar el sistema de supervisión de la vía en consecuencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-03-22",
+ "titulo_erail": "Train derailment, Püspökladány",
+ "ubicacion_erail": "Püspökladány",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3279281,
+ "lng": 21.1285324,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Püspökladány",
+ "estacion": "Püspökladány"
+}

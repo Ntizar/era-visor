@@ -1,0 +1,43 @@
+{
+ "id": "se-md-se-07-06-2016-rj2017-02-v-ster-s",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2016/SE 07.06.2016 RJ2017_02 VÃ¤sterÃ¥s.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-24/16",
+ "titulo": "Propuesta de colisión entre un tren y una maniobra en Västerås, provincia de Västmanland, el 7 de junio de 2016",
+ "fecha_suceso": "2016-06-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Västerås",
+  "provincia": "Västmanland",
+  "pk": null,
+  "linea": null,
+  "texto": "Terminal de Västerås, dos vías en servicio"
+ },
+ "entidades": [
+  "SJ AB",
+  "Trafikverket"
+ ],
+ "resumen": "Una maniobra de vehículos del tren 768 cruzó una señal auxiliar de maniobras (señal 138) que mostraba indicación «Alto» y salió a la vía de circulación del tren entrante 2169 con viajeros a bordo en la terminal de Västerås. Ambos trenes se frenaron hasta detenerse, quedando a aproximadamente 1,6 m de distancia entre las partes delanteras. El tren entrante mantenía unos 60-70 km/h cuando se detectó el peligro. No hubo fallecimientos ni daños materiales significativos.",
+ "causa_directa": "La maniobra con los vehículos del tren 768 no se detuvo en la señal 138 debido a que la señal no fue percibida por el maquinista; como resultado, la maniobra entró en la vía de tren del tren entrante 2169.",
+ "causas_sistemicas": "El ATC en modo de maniobra no está activo para la supervisión del cruce de señales, por lo que no existe barrera técnica adicional si el maquinista no reacciona ante una señal de parada. La señal auxiliar Vå 138 está instalada a una altura poco habitual (~150 cm). La práctica operativa habitual consiste en realizar movimientos de cambio de vía sin protección ATC activa, mezclando este tipo de movimientos con viajes de tren en la zona de explotación, sin que se haya realizado ninguna evaluación de riesgos específica al respecto.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-06-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.6074115,
+ "lng": 16.5522946,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Västerås Central",
+ "estacion": "Västerås Central"
+}

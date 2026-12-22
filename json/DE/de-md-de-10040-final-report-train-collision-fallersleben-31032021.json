@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-10040-final-report-train-collision-fallersleben-31032021",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2021/DE-10040 final report train collision Fallersleben 31032021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2021-03/006-3323",
+ "titulo": "Colisión entre tren de mercancías EZK 53810 y maniobra en la estación Bf Fallersleben (Alemania)",
+ "fecha_suceso": "2021-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Fallersleben",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 303/363, aguja 352, señal Ls 363 R"
+ },
+ "entidades": [
+  "DB Cargo AG"
+ ],
+ "resumen": "El 31.03.2021 hacia las 18:00 h, el tren de mercancías EZK 53810, procedente de la estación de clasificación de Braunschweig, colisionó con una maniobra en la estación Bf Fallersleben. El conductor de la maniobra de maniobras pasó indebidamente la señal de bloqueo luminoso Ls 363 R en indicación de parada, sin autorización del jefe de maniobras, y se lanzó sobre la vía del tren entrante. Se descarrilaron varios vehículos ferroviarios y los daños ascendieron a 3.655.000 euros. Una persona resultó levemente herida.",
+ "causa_directa": "Paso indebido del conductor de tren (Tf) de la maniobra de maniobras por el señal de bloqueo luminoso (Ls) 363 R en indicación de parada, lo que provocó la colisión con el tren de mercancías entrante EZK 53810.",
+ "causas_sistemicas": "Las condiciones de iluminación (fuerte radiación solar con cielo despejado) posiblemente favorecieron una interpretación errónea de la indicación de la señal. Además, el Tf no emitió la llamada de emergencia GSM-R ni la orden de parada de emergencia tras reconocer su error, lo que impidió reducir la magnitud de los daños mediante una frenada de emergencia automática del tren entrante.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-03-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4234993,
+ "lng": 10.7174392,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fallersleben",
+ "estacion": "Fallersleben"
+}

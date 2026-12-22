@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-cz-19-02-2015-zz-paskov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2015/CZ 19 02 2015 ZZ_Paskov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-543/2015/DI",
+ "titulo": "Descarrilamiento de 21 vehículos de mercancías por circulación no controlada de maniobra en vía privada de Paskov, República Checa",
+ "fecha_suceso": "2015-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Paskov",
+  "provincia": null,
+  "pk": "9,431",
+  "linea": "Red de vías privadas OKD, Doprava, a. s., Vía privada Paskov",
+  "texto": "Enlace entre el ámbito de Staříč y la vía de enlace n.º 90 del ámbito principal de la estación de vías privadas de Paskov, pk 9,431"
+ },
+ "entidades": [
+  "Advanced World Transport, a. s.",
+  "OKD, Doprava, a. s."
+ ],
+ "resumen": "El 19 de febrero de 2015, una maniobra de formación desde el ámbito de Staříč hacia la vía de enlace n.º 90 del ámbito principal de la estación de vías privadas de Paskov circuló sin control, descarrilándose 21 vehículos ferroviarios de mercancías remolcados. La causa inmediata fue que la maniobra no se detuvo en el ámbito Staříč y no se realizó la prueba de freno antes de circular hacia el circuito principal. La causa fundamental fue la falta de conexión de la tubería del freno automático de aire continuo entre la locomotora y el primer vehículo remolcado, así como la no detección de dicha falta por parte del maquinista. No hubo daños personales; el daño material ascendió a 21 734 806 Kč.",
+ "causa_directa": "No finalización (no detención) de la circulación de la maniobra en el ámbito Staříč y no realización de la prueba de freno antes de su circulación desde el ámbito Staříč hacia la vía de enlace n.º 90 del ámbito principal de la estación de vías privadas de Paskov.",
+ "causas_sistemicas": "No interconexión de la tubería del freno automático de aire continuo entre la locomotora y el primer vehículo remolcado (no apertura de la llave de acoplamiento); no detección de la no interconexión debido a la no observación de los valores de presión de aire en los manómetros de la locomotora. Deficiencias en el mantenimiento de la infraestructura: mediciones GPK fuera de plazo, agujas con desviaciones operativas detectadas pero no corregidas, y manipulación indebida de la locomotora tras el suceso antes de la llegada de los servicios autorizados.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura y operador ferroviario Advanced World Transport, a. s.: establecer mediante procedimientos tecnológicos uniformes la responsabilidad de directivos y empleados en cuanto al control del cumplimiento de las normas de explotación del transporte ferroviario, incluidos procedimientos y frecuencia de controles.",
+  "Al gestor de la infraestructura y operador ferroviario Advanced World Transport, a. s.: establecer la responsabilidad del maquinista de comprobar visualmente la correcta conexión de la locomotora con el primer vehículo de la maniobra frenado con freno automático de aire continuo, salvo cuando el propio maquinista realice dicha conexión.",
+  "A la Drážní úřad (Autoridad Ferroviaria): adoptar medida propia para garantizar la aplicación de las recomendaciones anteriores también en otros operadores ferroviarios en vías privadas de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-02-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7357463,
+ "lng": 18.3031629,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Paskov",
+ "estacion": "Paskov"
+}

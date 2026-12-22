@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-r2016-01-2",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/R2016-01-2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2010-01",
+ "titulo": "Colisión de un tren con una persona trabajando en la vía en Uimaharju el 3 de febrero de 2016",
+ "fecha_suceso": "2016-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Uimaharju",
+  "provincia": null,
+  "pk": null,
+  "linea": "Nurmes–Joensuu",
+  "texto": "Estación de clasificación de Uimaharju"
+ },
+ "entidades": [
+  "Agencia de Transporte de Finlandia"
+ ],
+ "resumen": "El 3 de febrero de 2016 a las 8:09, un tren regional en ruta desde Nurmes hasta Joensuu atropelló a una persona que estaba marcando cables en la estación de clasificación de Uimaharju. La persona resultó gravemente herida. El trabajo de marcación de cables se había iniciado sin permiso de trabajos en vía y sin medidas de protección adecuadas. El marcador no percibió la aproximación del tren debido a que su atención estaba centrada en el detector de cables y a las condiciones meteorológicas adversas.",
+ "causa_directa": "Uno de los marcadores de cables no se percató del tren que se aproximaba y se acercó demasiado a los raíles. Su atención estaba centrada en el detector de cables, y las condiciones meteorológicas y el silencio del tren dificultaron su detección. El maquinista no tuvo posibilidad de evitar la colisión.",
+ "causas_sistemicas": "La marcación de cables no se considera un trabajo en vía propiamente dicho y a menudo se lleva a cabo sin medidas de protección. La información sobre la intención de marcar los cables con permiso de trabajos en vía no se transmitió a los marcadores. El formulario de marcación de cables no se cumplimentó correctamente en la fase de solicitud ni posteriormente. Los mapas disponibles no permiten evaluar la necesidad de desplazarse dentro de la zona de peligro. La empresa encargada no prestó atención a las prácticas defectuosas y la alta dirección tampoco las abordó. La distancia entre organizaciones y los numerosos eslabones de la cadena contractual difuminaron responsabilidades y debilitaron el flujo de información.",
+ "recomendaciones": [
+  "A la Agencia de Transporte de Finlandia: renovar las instrucciones sobre la marcación de cables y adaptar el formulario de solicitud de marcación de cables de modo que el comprador deba comentar las medidas de protección a utilizar en el trabajo.",
+  "A la Agencia de Transporte de Finlandia: comprobar si las instrucciones podrían modificarse de manera que también se pudiera solicitar un permiso de trabajos en vía para la marcación de cables sin una notificación previa (JETI), si fuera necesario.",
+  "A la Agencia de Transporte de Finlandia: determinar requisitos mínimos más estrictos para la formación en seguridad de los trabajos en vía. [R2013-02/S342]",
+  "A la Agencia de Transporte de Finlandia: garantizar que los contratos incluyan un plazo separado y suficiente para la planificación de los trabajos en vía y la aclaración de las responsabilidades antes de que se inicien los trabajos en vía. [R2013-02/S345]",
+  "A la Agencia de Transporte de Finlandia: incrementar la supervisión en campo de las normas de seguridad de los trabajos en vía asignando los recursos adecuados para dicho trabajo. [R2013-02/S346]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-02-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.9125066,
+ "lng": 30.24148,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Uimaharju",
+ "estacion": "Uimaharju"
+}

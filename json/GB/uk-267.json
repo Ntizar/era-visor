@@ -1,0 +1,48 @@
+{
+ "id": "uk-267",
+ "pais": "GB",
+ "erail_id": "UK-267",
+ "md_es": "md-es/UK/2007/080131_R022008_KEB_10052007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "02/2008",
+ "titulo": "Descarrilación de un tren de mercancías en el puente King Edward, Newcastle, 10 de mayo de 2007",
+ "fecha_suceso": "2007-05-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Newcastle",
+  "provincia": null,
+  "pk": null,
+  "linea": "East Coast Main Line",
+  "texto": "King Edward Bridge South Junction, a 1,1 km al sur de la estación de Newcastle, en la cruceta entre la up main line (aparatos de vía 2375A) y la up Carlisle line (aparatos de vía 2375B)"
+ },
+ "entidades": [
+  "English Welsh and Scottish Railways (EWS)",
+  "Network Rail"
+ ],
+ "resumen": "El 10 de mayo de 2007 a las 06:40, el tren de carbón vacío 6S22 (Drax–Thornton), compuesto por una locomotora clase 66 y 39 vagones hopper vacíos, descarriló al pasar por King Edward Bridge South Junction en la aproximación a la estación de Newcastle. El tren cruzó el puente King Edward en estado de descarrilamiento parcial antes de detenerse tras una aplicación automática del freno. No hubo fallecidos ni heridos, pero se produjeron considerables daños en la vía, señalización e infraestructuras, provocando interrupciones en los servicios ferroviarios durante varios días.",
+ "causa_directa": "El laberinto de la rueda delantera izquierda del vagón 352421 montó sobre el raíl izquierdo inmediatamente después de la junta aislada entre los desvíos 2375A y 2375B.",
+ "causas_sistemicas": "Existía una torsión de la vía en el enlace de desvío equivalente a 1 en 164; el bastidor del vagón presentaba una torsión superior a 30 mm; había un apuntalamiento compensatorio que empeoró la torsión efectiva en 10 mm. Network Rail monitorizaba el enlace con frecuencia insuficiente, la geometría de diseño estaba impracticablemente cerca de los límites de mantenimiento, BR/EWS no monitorizaban vehículos para detectar torsión del bastidor desde 1992, y Network Rail no utilizaba los datos de Wheelchex para identificar vehículos desequilibrados lateralmente. La causa subyacente fue que BR no trasladó el requisito de comprobar la torsión del bastidor al régimen de mantenimiento revisado.",
+ "recomendaciones": [
+  "Se debe evaluar la torsión del bastidor como componente del mantenimiento de vagones de dos ejes, mediante pesaje de ruedas o comprobaciones dimensionales aumentadas.",
+  "Network Rail debe investigar la capacidad de los datos de Wheelchex para identificar cargas laterales de ruedas desequilibradas y, si es viable, instaurar un sistema de aviso para minimizar el riesgo para la red.",
+  "Network Rail debe revisar y enmendar el diseño y el mantenimiento de la disposición del enlace de la vía principal ascendente con la vía ascendente hacia Carlisle en King Edward Bridge South Junction, o implementar medidas para garantizar que no quede fuera de especificación dentro del intervalo de monitorización.",
+  "Network Rail debe incluir orientación en NR/SP/TRK/001 Sección 11.4.2 para garantizar que se tenga en cuenta la frecuencia y metodología de monitorización de la geometría en aquellos lugares donde la geometría dinámica del carril probablemente se deteriore y supere el límite de mantenimiento sin ser detectada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-05-10",
+ "titulo_erail": "Train derailment, 10/05/2007, Southern approach to King Edward's bridge, Newcastle upon Tyne (United Kingdom)",
+ "ubicacion_erail": "Southern approach to King Edward's bridge, Newcastle upon Tyne",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9683364,
+ "lng": -1.616046,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Newcastle",
+ "estacion": "Newcastle"
+}

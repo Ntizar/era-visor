@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-fr-5989-rapport-pavilly-vf-all-g",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2019/FR-5989 - Rapport-Pavilly_VF-allégé.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2019-05",
+ "titulo": "Colisión entre un tren exprés regional y un vehículo ligero en el paso a nivel n.º 48 de Pavilly (Senia Marítima)",
+ "fecha_suceso": "2019-04-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Seine-Maritime",
+  "pk": null,
+  "linea": "París-Saint-Lazare–Le Havre",
+  "texto": "Paso a nivel n.º 48 del término municipal de Pavilly, carretera departamental n.º 143A"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 11 de abril de 2019 a las 21:15, el tren exprés regional (TER) n.º 3133 procedente de París con destino a Le Havre impactó contra un vehículo ligero en el paso a nivel n.º 48 de Pavilly. El tren circulaba a 122 km/h y no descarriló. De los 152 ocupantes del tren, uno resultó levemente herido; la conductora (50 años) y la pasajera (17 años) del vehículo ligero resultaron gravemente heridas. El BEA-TT privilegia el escenario de una entrada del VL en el PN en el momento de su activación y de su cruce a muy baja velocidad, sin que la conductora percibiera probablemente el tintineo de la campana.",
+ "causa_directa": "Entrada del vehículo ligero en el paso a nivel en el momento de su activación, cruzándolo a muy baja velocidad. La conductora no reaccionó al tintineo de la campana y se detuvo ante las semibarreras del lado de Pavilly.",
+ "causas_sistemicas": "Ausencia de percepción de la señal sonora por parte del conductor del vehículo ligero. Posible falta de información sobre la velocidad necesaria para cruzar el PN antes del descenso de las barreras. Implantación inadecuada del damero en el suelo aguas arriba del cruce, sin autorización de experimentación específica.",
+ "recomendaciones": [
+  "Al consejo departamental de la Seine-Maritime: iniciar un procedimiento de experimentación ad hoc asociado a la implantación de dameros pintados en el suelo aguas arriba de las vías férreas en el PN de Pavilly.",
+  "A SNCF Réseau: reforzar en una próxima campaña nacional de sensibilización sobre seguridad en pasos a nivel la información sobre la necesidad de no detenerse en las vías, no adentrarse cuando la circulación delante está detenida, y cruzar el PN a velocidad suficiente para terminar antes del descenso de las barreras.",
+  "Se recuerda la recomendación previa del accidente de Millas relativa a la recepción de la señal sonora a bordo de los vehículos; SNCF Réseau no emite nueva recomendación dado que ya se realizan estudios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El BEA-TT subraya la implantación de nueva señalización indicativa de que las barreras son rompibles en los PN tipo SAL4, realizada tras este accidente. Las semibarreras no estaban equipadas con dicha señalización el día del suceso, lo cual estaba permitido por la normativa vigente entonces.",
+ "fecha": "2019-04-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

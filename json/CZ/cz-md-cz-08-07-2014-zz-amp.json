@@ -1,0 +1,51 @@
+{
+ "id": "cz-md-cz-08-07-2014-zz-amp",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2014/CZ 08.07.2014 ZZ_&amp.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2072/2014/DI",
+ "titulo": "Colisión de los trenes de mercancías Pn 148231 y Pn 63710 con posterior descarrilamiento en el tramo Česká Třebová – Desv. Parník",
+ "fecha_suceso": "2014-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Česká Třebová",
+  "provincia": null,
+  "pk": "247,830",
+  "linea": "501F, tramo Česká Třebová sal. gr. – Desv. Parník",
+  "texto": "4.ª vía de tráfico, señal LV en el pk 247,390, lugar de la colisión en el pk 247,830"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "Advanced World Transport, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 8 de julio de 2014 a las 4:00 h, el tren de mercancías Pn 148231 colisionó con el tren de mercancías Pn 63710, que se encontraba parado, tras pasar el maquinista del Pn 148231 la señal principal de entrada LV del desvío Parník en posición «Alto». El tren Pn 148231 descendió posteriormente por la vía tras la colisión, sufriendo un descarrilamiento. No hubo heridos, pero el daño total ascendió a 4 209 147 Kč. La causa inmediata fue el no respeto de la indicación «Alto» por parte del maquinista del Pn 148231, quien además superaba la velocidad máxima permitida.",
+ "causa_directa": "No respeto de la indicación «Alto» de la señal principal de entrada LV del desvío Parník por la persona que conduce el vehículo ferroviario del tren Pn 148231. Factor contribuyente: superación de la velocidad máxima permitida inmediatamente antes del lugar del suceso.",
+ "causas_sistemicas": "Conocimiento insuficiente de las condiciones de la línea por parte del maquinista del tren Pn 148231, lo que generó la expectativa de que la señal LV se encontraba en una ubicación distinta a la real, conduciendo al paso no autorizado de la señal. No se detectaron causas sistémicas adicionales derivadas del marco normativo o del sistema de seguridad.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC: evaluar las distancias y el modo de colocación de las señales principales en la red ferroviaria SŽDC y determinar la distancia horizontal máxima desde el eje de la vía y la distancia vertical sobre la cabeza del riel.",
+  "Al gestor de infraestructura SŽDC: en caso de colocar una señal principal en un lugar distinto al determinado, garantizar la información al maquinista mediante señalización de esta situación.",
+  "Al gestor de infraestructura SŽDC: en caso de instalación de nuevas señales principales o reconstrucciones de existentes, colocarlas conforme a las distancias recientemente determinadas.",
+  "Al transportista Advanced World Transport, a. s.: archivar durante al menos dos años los documentos originales de los desplazamientos de empleados realizados para adquirir conocimiento de la línea, para su posible rastreabilidad en revisiones retrospectivas o acreditación de competencia profesional.",
+  "Al Ministerio de Transporte de la República Checa: incluir las recomendaciones anteriores en la normativa legal correspondiente, precisando las condiciones para la colocación de señales principales y los requisitos mínimos de conocimiento de la línea por los maquinistas, incluido el sistema de administración y archivo.",
+  "A la Autoridad Ferroviaria (NSA): adoptar una medida propia que garantice la realización de las recomendaciones anteriores también en los demás gestores de infraestructura y empresas ferroviarias de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8969937,
+ "lng": 16.446617,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Česká Třebová",
+ "estacion": "Česká Třebová"
+}

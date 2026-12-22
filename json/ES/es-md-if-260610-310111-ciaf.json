@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-260610-310111-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-260610-310111-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0031/2010",
+ "titulo": "Accidente ferroviario en la estación de Vitoria-Gasteiz: caída al andén y arrollamiento de viajeros por salida prematura del tren 407",
+ "fecha_suceso": "2010-06-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vitoria - Gasteiz",
+  "provincia": "Álava",
+  "pk": "492+400",
+  "linea": "100 Madrid Chamartín – Hendaya",
+  "texto": "Estación de Vitoria-Gasteiz, vía 1, andén, tramo Jundiz-Vitoria Gasteiz, sentido Hendaya"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 26 de junio de 2010 a las 00:28 h, el tren de viajeros de larga distancia 407 (tren-hotel ELIPSOS), procedente de Madrid y destino París, se estaciona en la vía 1 de la estación de Vitoria-Gasteiz para parada comercial. La agente de acompañamiento, situada en el coche nº 4, comunica al maquinista operaciones terminadas sin haber finalizado la subida de viajeros en el coche nº 25, situado a unos 260 metros. El tren inicia la marcha con la señal de salida en vía libre, produciéndose la caída al andén de una persona que arrolla a otras que debían subir al tren. El jefe de circulación cierra la señal de salida y el tren se detiene tras recorrer 135 metros. Cinco personas resultaron heridas leves.",
+ "causa_directa": "La agente de acompañamiento dio la indicación de operaciones terminadas al maquinista sin haber finalizado la bajada y subida de viajeros, incumpliendo el artículo 313 del Reglamento General de Circulación y el procedimiento interno Tren-hotel ELIPSOS.",
+ "causas_sistemicas": "La composición de doble formación (418 m de longitud) dificultó la visibilidad de toda la composición desde el punto donde la agente de acompañamiento comunicó operaciones terminadas. Existía un procedimiento específico (Tren-hotel ELIPSOS) que exigía verificar que todos los viajeros habían accedido al tren antes de comunicar operaciones terminadas, pero no se cumplió.",
+ "recomendaciones": [
+  "Insistir en el estricto cumplimiento, por parte de los agentes de acompañamiento a bordo del tren, del procedimiento «Tren-hotel ELIPSOS. Procedimiento de actuación en el sistema de comunicación interno del tren, cierre de puertas exteriores y comunicación de las operaciones terminadas.» — Destinatario: Renfe Operadora (Recomendación 31/10-1)",
+  "Insistir en el cumplimiento, por los agentes de acompañamiento, del artículo 313 del Reglamento General de Circulación. — Destinatario: Renfe Operadora (Recomendación 31/10-2)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-06-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

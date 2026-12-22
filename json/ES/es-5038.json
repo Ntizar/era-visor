@@ -1,0 +1,41 @@
+{
+ "id": "es-5038",
+ "pais": "ES",
+ "erail_id": "ES-5038",
+ "md_es": "md-es/ES/2016/ES 23.01.2016 170919-160123-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0010/2016",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Ascó (Tarragona) por fallo de infraestructura",
+ "fecha_suceso": "2016-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ascó",
+  "provincia": "Tarragona",
+  "pk": "518+063",
+  "linea": "210 Miraflores – Tarragona",
+  "texto": "Pk 518+063, a la altura de la señal de salida S1/1, sentido Flix, vía 1 (general)"
+ },
+ "entidades": [
+  "TRANSFESA RAIL",
+  "ADIF"
+ ],
+ "resumen": "El 23 de enero de 2016 a las 12:17 h, el tren de mercancías nº 97535 de TRANSFESA RAIL, procedente de Costantí con destino La Salud (Sevilla), descarriló seis vagones (lugares 17 a 22) a la salida de la estación de Ascó (Tarragona), circulando a 48 km/h por vía 1. El tren quedó detenido y fraccionado en dos partes separadas 120 m tras recorrer unos 280 m desde la aplicación del freno. No hubo víctimas mortales ni heridos, pero sí daños considerables en material remolcado e infraestructura. La circulación se interrumpió entre Flix y Ascó hasta el 28 de enero de 2016.",
+ "causa_directa": "El descarrilamiento se produjo por fallo de la infraestructura en la zona del accidente, en concreto por la existencia de variaciones de peralte significativas (alabeo) fuera de tolerancia. Como causa coadyuvante se apunta el considerable tráfico de mercancías de gran tonelaje que soporta la línea.",
+ "causas_sistemicas": "Desconsolidación del asiento de las traviesas debido a un deficiente sistema de drenaje. Incumplimiento del SGS en lo relativo a la periodicidad de auscultación de vía (procedimiento SGSC-PO-24.00.09) y de visitas de vigilancia a pie y en cabina (procedimiento SGSC-PO-24.00.08), sin realizarse durante los 13 meses previos al suceso.",
+ "recomendaciones": [
+  "Recomendación 10/2016-1 (destinatario: AESF, implementador: ADIF): Dado el elevado tráfico de mercancías en el tramo unido a la accidentalidad que soporta, se debe reconsiderar una actuación de envergadura en la zona, tendente a la renovación de las características de la infraestructura (drenaje) y superestructura que permitan la circulación segura.",
+  "Recomendación 10/2016-2 (destinatario: AESF, implementador: ADIF): Cumplimiento riguroso en la línea 210, y principalmente en el tramo Flix-Reus, de lo establecido en el SGS en lo referente a la periodicidad de las auscultaciones de vía y de las visitas de vigilancia a pie y en cabina, actuando en consecuencia, y al menos hasta que no se proceda a una actuación de envergadura para la mejora del tramo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-01-23",
+ "titulo_erail": "Train derailment, 23-01-16, Ascó station (Tarragona) (Spain)",
+ "ubicacion_erail": "Ascó station (Tarragona)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

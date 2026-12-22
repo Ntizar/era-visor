@@ -1,0 +1,37 @@
+{
+ "id": "cz-6192",
+ "pais": "CZ",
+ "erail_id": "CZ-6192",
+ "md_es": "md-es/CZ/2020/CZ-6192-Investigation_report_Brno_Krizova.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-568/2020/DI",
+ "titulo": "Colisión del tranvía de la línea n.º 6 con el tranvía de la línea n.º 2 con posterior descarrilamiento en Brno",
+ "fecha_suceso": "2020-02-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brno",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía de tranvía, ciudad estatutaria de Brno, calle Křížová, antes del cruce con las calles Václavská y Křídlovická"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s."
+ ],
+ "resumen": "El 17 de febrero de 2020 a las 8:25 h, en la vía de tranvía de DPMB en la calle Křížová de Brno, el tranvía de la línea n.º 6 chocó contra la parte trasera del tranvía de la línea n.º 2, que estaba detenido esperando la señal verde del semáforo delante de la intersección con las calles Václavská y Křídlovická. Se produjeron heridas en 14 personas (el conductor del tranvía n.º 6 y 13 pasajeros) y daños materiales por un importe total de 1 750 000 Kč. El conductor del tranvía n.º 6 no se detuvo pese a tener visibilidad del tranvía detenido.",
+ "causa_directa": "No detención del tranvía de la línea n.º 6 delante del tranvía detenido de la línea n.º 2. Factor contribuyente: evaluación incorrecta o no evaluación de una indisposición de salud repentina del conductor del tranvía n.º 6 y no adopción de medidas para garantizar la seguridad.",
+ "causas_sistemicas": "Conducción del tranvía de la línea n.º 6 según las condiciones de circulación a la vista de manera que no garantizó la explotación segura del transporte ferroviario durante la situación de tráfico surgida en el espacio delante del límite del cruce. No se detectaron causas sistémicas adicionales por la Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-02-17",
+ "titulo_erail": "Trains collision, 17-02-20, Brno, KríÅ¾ová street (Czech Republic)",
+ "ubicacion_erail": "Brno, KríÅ¾ová street",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

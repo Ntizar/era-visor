@@ -1,0 +1,51 @@
+{
+ "id": "cz-479",
+ "pais": "CZ",
+ "erail_id": "CZ-479",
+ "md_es": "md-es/CZ/2008/Investigation_report-19052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1565/2008/DI",
+ "titulo": "Colisión de la locomotora Lv 72461 con el tren de viajeros Os 5011 en la estación de Moravany (República Checa)",
+ "fecha_suceso": "2008-05-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Moravany",
+  "provincia": null,
+  "pk": null,
+  "linea": "Česká Třebová – Praha-Libeň",
+  "texto": "Estación de Moravany, vía n.º 1"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Správa železniční dopravní cesty, s. o."
+ ],
+ "resumen": "Una locomotora circulando sola (tren n.º 72461) fue autorizada a entrar en la estación de Moravany con señal verde, a pesar de que la vía estaba ocupada por el tren de viajeros Os 5011 que partía de dicha estación. La causa fue la pérdida del contacto del circuito de vía 1K debido a la arenización producida por la locomotora 163 039-1, lo que hizo creer al sistema ESA 11 que la vía estaba libre. La locomotora impactó contra el vagón trasero del tren de viajeros, provocando un fallecido y cuatro heridos leves.",
+ "causa_directa": "Pérdida de contacto del circuito de vía 1K entre el tren Os 5011 y el circuito de vía por incompatibilidad de arenización del vehículo 163 039-1, seguida de una reacción inadecuada del sistema ESA 11 que aceptó automáticamente la nueva información de vía libre sin considerar su contradicción lógica con la información previa.",
+ "causas_sistemicas": "Incompatibilidad no regulada entre vehículos ferroviarios motores con arenadores y circuitos de vía según la norma ČSN 34 2613; lógica interna del sistema ESA 11 que no procesa de forma segura el cambio de estado de ocupación tras reactivación del circuito de vía; autorización para explotar vehículos no compatibles con los circuitos de vía sin medidas de seguridad adecuadas; falta de documentación técnica disponible para la investigación.",
+ "recomendaciones": [
+  "A todos los operadores de dispositivos ESA 11: modificarlos para que la información sobre liberación de vía se procese teniendo en cuenta la información previa de ocupación de manera segura.",
+  "A la Oficina Ferroviaria (Autoridad Nacional de Seguridad): exigir la modificación descrita en todos los dispositivos ESA 11 y de tipos derivados, tanto en servicio como nuevos.",
+  "Al operador de infraestructura Správa železniční dopravní cesty, s. o.: equipar las líneas principales modernizadas con un sistema de parada de emergencia a distancia de trenes.",
+  "A los operadores de vehículos de tracción de la serie 163 y afines: modificar la señalización del arenado para que indique el estado real (arenado en curso), independientemente de si es solicitado o espontáneo.",
+  "A la Oficina Ferroviaria: exigir que los nuevos vehículos de tracción equipados con arenador tengan señalización del arenado conforme a lo recomendado.",
+  "A los operadores de vehículos de la serie 163 y afines: incluir en los procedimientos de mantenimiento la operación de desmontaje, inspección y mantenimiento de las válvulas en cascada de los arenadores.",
+  "A la Oficina Ferroviaria: archivar la documentación de componentes, dispositivos y conjuntos aprobados para estar disponible en investigaciones de incidentes y otros fines."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-05-19",
+ "titulo_erail": "Trains collision, 19/05/2008, Moravany station, track No. 1 (Czech Republic)",
+ "ubicacion_erail": "Moravany station, track No. 1",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0022638,
+ "lng": 15.946244,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Moravany",
+ "estacion": "Moravany"
+}

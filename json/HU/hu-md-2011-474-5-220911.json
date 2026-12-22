@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2011-474-5-220911",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-474-5-220911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-474-5",
+ "titulo": "Descarrilamiento de un vagón de mercancías en la estación de Szolnok (línea 100, Hungría)",
+ "fecha_suceso": "2011-09-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szolnok",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 100 (Budapest Nyugati pu. – Cegléd – Szolnok – Debrecen – Nyíregyháza – Záhony oh.)",
+  "texto": "Desvío de cruce n.º 22, vía V, sentido a la estación de Abony"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Train Hungary Kft."
+ ],
+ "resumen": "El 22 de septiembre de 2011 a las 5:00 h, el tren de mercancías n.º 45214-1 descarriló su octavo vagón cargado de maíz al salir de la estación de Szolnok por la vía V hacia Abony. El vagón de cuatro ejes (matrícula 33 53 933 2157-5) descarriló en el desvío de cruce n.º 22, dañando los desvíos n.º 22 y n.º 14 y la vía férrea a lo largo de unos 200 metros. No hubo lesiones personales ni fallecidos. El comité de investigación determinó que la causa fue la concurrencia de varios factores: carga diagonal excesiva del bogie trasero del vagón, un saco de lodo en el cruce n.º II y falta de lubricación del pivote y guías laterales del vagón.",
+ "causa_directa": "Concurrencia simultánea de dos factores principales: la diferencia de carga entre ruedas diagonales del bogie trasero del vagón superior al valor permitido (>10% para V≤100 km/h) y la presencia de un saco de lodo unilateral en el cruce n.º II entre los desvíos n.º 34 y n.º 22, que intensificó el efecto de balanceo y provocó la descarga del lado derecho del bogie, causando el descarrilamiento.",
+ "causas_sistemicas": "Falta de lubricación del perno de la corona (kingpin) y de las guías laterales del vagón, que aumentó la fuerza de guiado necesaria en curva. Desgaste anormal del plato giratorio desde la última revisión general (octubre 2008). Defecto local de la vía (saco de lodo) no detectado durante la inspección del desvío realizada el 14 de septiembre de 2011.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1792403,
+ "lng": 20.1753294,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szolnok",
+ "estacion": "Szolnok"
+}

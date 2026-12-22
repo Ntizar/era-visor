@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2020-12-02-na-pp-nalet-6431-na-automobil-konacan-izvestaj-ko",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-12-02_na PP nalet 6431 na automobil_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-04/20",
+ "titulo": "Colisión entre tren n.º 6431 y vehículo de turismo en paso a nivel averiado en Bajmok, Serbia",
+ "fecha_suceso": "2020-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bajmok",
+  "provincia": null,
+  "pk": "102+890",
+  "linea": "Subotica – Bogojеvo – frontera estatal – Erdut (línea principal 110)",
+  "texto": "Paso a nivel protegido con semibarreras automáticas con señales luminosas, situado en el área del asentamiento de Bajmok, tramo entre estaciones Bajmok – Aleksa Šantić"
+ },
+ "entidades": [
+  "Srbija Voz a.d.",
+  "IJŠ a.d. (Infraestructura Ferroviaria de Serbia)"
+ ],
+ "resumen": "El 02.12.2020 a las 08:15, el tren n.º 6431 (operador Srbija Voz a.d.) impactó contra un vehículo de turismo por carretera en un paso a nivel protegido con semibarreras automáticas situado en el km 102+890, en el asentamiento de Bajmok. El dispositivo del paso a nivel estaba averiado desde el día anterior (01.12.2020 a las 17:50), impidiendo el cierre correcto de las barreras. El conductor del vehículo de turismo atravesó el paso a nivel con las barreras abiertas y entró en el gálibo de la vía inmediatamente antes de la llegada del tren. El maquinista no detuvo el tren delante del paso a nivel averiado ni emitió la señal de aviso 67 «Atención» durante la aproximación.",
+ "causa_directa": "El dispositivo del paso a nivel estaba averiado, lo que impidió el cierre de las semibarreras. Un vehículo de turismo cruzó el paso a nivel con las barreras abiertas y entró en el gálibo de la vía justo antes de la llegada del tren n.º 6431. El maquinista no detuvo el tren conforme al artículo 63, apartado 5, del Reglamento de Tráfico, ni emitió la señal 67 «Atención» al aproximarse al paso a nivel averiado.",
+ "causas_sistemicas": "Escasez de personal en la sección de la OJ para SS de Subotica (trabajaba solo un mecánico en turno de noche cuando estaban previstos dos). Avería notificada pero no reparada debido a otras incidencias simultáneas. Documentación técnica y software de diagnóstico del dispositivo PZZ-EA con traducciones incorrectas al serbio y códigos de eventos no armonizados. Registro deficiente de causas de averías (se indicaba «Reiniciado» sin realizar reinicio real). Falta de armonización normativa en la definición del límite del gálibo libre/zona peligrosa.",
+ "recomendaciones": [
+  "BP_26/21 a IJŠ a.d.: Revisar la documentación técnica y el software de diagnóstico del dispositivo PZZ-EA, corrigiendo la traducción al serbio con términos técnicos precisos.",
+  "BP_27/21 a IJŠ a.d.: Analizar continuamente en la formación regular el uso de herramientas de diagnóstico electrónico para determinar con precisión la causa de averías en pasos a nivel electrónicos e inscribirla en los registros correspondientes.",
+  "BP_28/21 a IJŠ a.d.: Evaluar la adecuación del número de ejecutores en actividad electrotécnica (mantenimiento SS) en toda la red para reducir el tiempo de acceso a la eliminación de averías conforme al Reglamento sobre mantenimiento de dispositivos SS.",
+  "BP_29/21 a IJŠ a.d.: Llevar a cabo las actividades para obtener la licencia de uso del paso a nivel situado en el km 102+890 conforme al artículo 158 de la Ley de Planificación y Construcción.",
+  "BP_30/21 a Srbija Voz a.d.: Impartir formación extraordinaria al personal de tracción sobre el procedimiento ante un paso a nivel equipado con señales de control conforme al art. 143, apdo. 2, del Reglamento sobre tipos de señales y al art. 61 pt. 12 y art. 63 pt. 5 del Reglamento de Tráfico.",
+  "BP_31/21 a Srbija Voz a.d.: Impartir formación extraordinaria al personal de tracción sobre la aplicación correcta de la señal de aviso 67 «Atención» conforme al art. 160 del Reglamento sobre tipos de señales.",
+  "BP_32/21 al Ministerio de Construcción, Transporte e Infraestructura: Armonizar la definición del límite de la zona peligrosa del paso a nivel entre el Reglamento sobre cruce línea/carretera y el Reglamento sobre condiciones técnicas para dispositivos SS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-12-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

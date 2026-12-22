@@ -1,0 +1,40 @@
+{
+ "id": "no-4740",
+ "pais": "NO",
+ "erail_id": "NO-4740",
+ "md_es": "md-es/NO/2015/NO 10.03.2015 2016-03 Aker.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/03",
+ "titulo": "Colisión entre tren de pasajeros y brazo de grúa-vagón en la estación de Aker, Oslo (Noruega), 10 de marzo de 2015",
+ "fecha_suceso": "2015-03-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aker",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de cruce de Aker, Oslo. Tren de trabajo desde Lillestrøm hasta Sandesund en Sarpsborg; tren de pasajeros desde Spikkestad hacia Lillestrøm."
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 10 de marzo de 2015, el tren de pasajeros 7224 chocó con el brazo de una grúa-vagón acoplada a un tren de trabajo (LM-2) en la estación de Aker, Oslo. El brazo de la grúa giró hacia la vía contraria durante el transporte y golpeó el tren de pasajeros. Los dos dispositivos de sujeción para el transporte (bloqueo hidráulico y soporte de retención) fallaron. Nadie resultó herido, pero bajo circunstancias ligeramente diferentes el suceso podría haber provocado un accidente grave.",
+ "causa_directa": "El bloqueo hidráulico de la grúa falló y el soporte de retención no impidió el movimiento ascendente del brazo de la grúa, permitiendo que oscilara fuera de posición y golpeara el tren de pasajeros. Es probable que los defectos de altura en la vía contribuyeran al movimiento vertical del brazo.",
+ "causas_sistemicas": "El soporte de retención solo estaba diseñado para impedir movimiento lateral y descendente, no ascendente. Este escenario no fue evaluado ni por el proveedor ni por Jernbaneverket en la puesta en servicio del vagón grúa. La falta de protección contra movimientos ascendentes permitió que el brazo girara lateralmente ante las irregularidades de la vía. La visibilidad limitada desde la cabina hacia atrás dificultó la detección del movimiento del brazo durante el trayecto. Existían más de 100 vehículos y vagones con grúas en la red que podrían presentar el mismo riesgo si no están suficientemente asegurados.",
+ "recomendaciones": [
+  "Recomendación JB 2016/02T: Se recomienda a la Autoridad Ferroviaria Estatal que verifique que Jernbaneverket dispone de barreras suficientes contra el movimiento de dispositivos como grúas y similares durante el transporte, para todo el material que posee o alquila."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-03-10",
+ "titulo_erail": "Trains collision, 10-03-15, Alna and Nyland station on the Hovedbanen line (Norway)",
+ "ubicacion_erail": "Alna and Nyland station on the Hovedbanen line",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

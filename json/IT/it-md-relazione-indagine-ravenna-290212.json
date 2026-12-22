@@ -1,0 +1,48 @@
+{
+ "id": "it-md-relazione-indagine-ravenna-290212",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Relazione_Indagine_Ravenna-290212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren regional Ravenna-Rimini y vehículo de turismo en el paso a nivel del PK 73+423, línea Ferrara–Rimini",
+ "fecha_suceso": "2012-02-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ravenna",
+  "provincia": null,
+  "pk": "73+423",
+  "linea": "Ferrara – Rimini (tramo Ravenna – Classe)",
+  "texto": "Paso a Nivel Automático (PLA) en el PK 73+423 de la línea Ferrara–Rimini, tramo Ravenna–Classe"
+ },
+ "entidades": [
+  "Trenitalia",
+  "IF",
+  "RFI"
+ ],
+ "resumen": "El 29 de febrero de 2012, a las 22:00 h, el tren regional de pasajeros 11611 Ravenna-Rimini colisionó contra un vehículo Peugeot 207 que ocupaba indebidamente la vía férrea entre las semibarreras cerradas del paso a nivel automático del PK 73+423. El conductor del vehículo falleció y dos pasajeros resultaron heridos graves. El tren no descarriló y se detuvo 294 m después del punto de impacto, con daños estimados en 135.000 €. La circulación se interrumpió hasta las 04:25 h del 1 de marzo de 2012.",
+ "causa_directa": "Ocupación indebida de la vía férrea por parte del conductor del vehículo Peugeot 207, quien intentó cruzar el paso a nivel con las semibarreras cerradas regularmente ejecutando una maniobra de zigzag entre las semibarreras, circulando además en sentido contrario y sin percatarse de la aproximación del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Gestor de la Infraestructura: evaluar la conveniencia de sustituir el PL de semibarreras por uno de barreras completas (con 4 barreras), dado que presentan menor número de accidentes y muertos por PL; extender dicha evaluación a los demás PL de semibarreras aún en servicio.",
+  "Al Gestor de la Infraestructura: evaluar la conveniencia de adoptar sistemas para la detección automática de infracciones en el PL (y las correspondientes señales de advertencia), basados en tecnologías ya difundidas como las de detección de infracciones a semáforos en rojo, o bien otros sistemas de videovigilancia eficaces para la detección de infracciones en el PL.",
+  "A la policía ferroviaria: colaborar con el personal encargado de la explotación, custodia y mantenimiento de las ferrovías en las actividades de comprobación de infracciones a las normas vigentes y de aplicación de las sanciones previstas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.4192204,
+ "lng": 12.2082161,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ravenna",
+ "estacion": "Ravenna"
+}

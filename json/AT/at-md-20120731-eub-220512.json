@@ -1,0 +1,44 @@
+{
+ "id": "at-md-20120731-eub-220512",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20120731-EUB-220512.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.299-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren Z 2796 con un turismo en el paso a nivel del pk 80,036 entre Edlitz-Grimmenstein y Aspang (Austria)",
+ "fecha_suceso": "2012-05-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "80,036",
+  "linea": "Línea 16701",
+  "texto": "Paso a nivel en el pk 80,036 entre la estación de Edlitz-Grimmenstein y la estación de Aspang, protegido por señales luminosas (LZA)"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen",
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 22 de mayo de 2012, el tren regional Z 2796, que circulaba desde Aspang hacia Edlitz-Grimmenstein a 118 km/h, colisionó con un turismo que cruzó ilegalmente el paso a nivel del pk 80,036 pese a la luz roja. El turismo fue embestido y catapultado unos 80 m hasta el centro técnico de una empresa local; su conductor falleció. El personal del tren y los 45 viajeros resultaron ilesos. La línea permaneció interrumpida hasta las 08:48, con servicio sustitutivo por carretera.",
+ "causa_directa": "Incumplimiento por parte del conductor del turismo de las disposiciones del Reglamento de Pasos a Nivel (EKVO) relativas al comportamiento de los usuarios de la vía pública al cruzar un paso a nivel protegido por señales luminosas (LZA), ignorando la luz roja.",
+ "causas_sistemicas": "Las marcas viales existentes en el paso a nivel eran insuficientemente visibles según la inspección ocular de la SUB. Se constató además una recurrencia de accidentes en este paso a nivel (cuatro incidentes entre 2007 y 2012).",
+ "recomendaciones": [
+  "Comprobación de si debe realizarse una evaluación del paso a nivel – dirigida al Landeshauptmann de Baja Austria (121/A 2012/059)",
+  "Garantizar que se renueven las marcas viales requeridas – dirigida al IM ÖBB-Infrastruktur AG (122/A 2012/060)",
+  "Garantizar que todos los vehículos incluidos en los trenes tengan un registro válido en el Registro Austriaco de Vehículos Ferroviarios – dirigida al VK (123/A 2012/061)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

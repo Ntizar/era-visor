@@ -1,0 +1,50 @@
+{
+ "id": "rs-md-2018-08-01-collision-of-trains-2990-and-70922-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-08-01_Collision of trains 2990 and 70922_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-03/18",
+ "titulo": "Colisión de los trenes n.º 2990 y 70922 en la vía abierta entre las estaciones Klenje y Ripanj Tunel, Belgrado",
+ "fecha_suceso": "2018-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Klenje",
+  "provincia": "Ciudad de Belgrado, municipio Voždovac, asentamiento Ripanj",
+  "pk": null,
+  "linea": "Belgrado - Mladenovac - Lapovo - Niš - Preševo - frontera estatal (ruta arterial E70/E85)",
+  "texto": "Vía abierta entre las posiciones oficiales Klenje y Ripanj Tunel"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Voz a.d.",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "El 1 de agosto de 2018 a las 05:35 se produjo la colisión de los trenes consecutivos n.º 2990 y 70922 en la ruta arterial E70/E85 entre las estaciones Klenje y Ripanj Tunel, cerca de Belgrado. El maquinista del tren n.º 2990 rebasó una señal de bloqueo automático que prohibía continuar la marcha tras no poder establecer comunicación con el Despachador TK. La investigación determinó que factores técnicos (defectos en los dispositivos de señalización de seguridad) y psicológicos (actuación rutinaria y mecánica del maquinista) contribuyeron al accidente. Se constataron además deficiencias normativas y de mantenimiento en los dispositivos SS.",
+ "causa_directa": "El maquinista del tren n.º 2990, al no poder establecer comunicación con el Despachador TK, rebasó una señal de bloqueo automático que prohíbe continuar la marcha, influido por factores técnicos (defectos en los dispositivos SS que generaban gran cantidad de instrucciones) y psicológicos (actuación rutinaria, mecánica y reactiva).",
+ "causas_sistemicas": "No se realizaron todas las mediciones periódicas necesarias en los dispositivos SS prescritas reglamentariamente. Numerosos defectos técnicos en los dispositivos SS externos persistieron durante largo tiempo sin ser corregidos. El Reglamento sobre mantenimiento de dispositivos SS no define el tiempo máximo permisible de incidencia o defecto. No existe distancia mínima de visibilidad prescrita para la señal de bloqueo automático E 51. El seguimiento del estado de los dispositivos SS no es realizado por los trabajadores de mantenimiento sino solo por los operadores. El Reglamento sobre Requisitos Técnicos para Dispositivos SS no define parámetros eléctricos para balises de vía.",
+ "recomendaciones": [
+  "SR_14/19 – A la Dirección General de Ferrocarriles: definir en el Reglamento sobre Requisitos Técnicos para Dispositivos SS los parámetros eléctricos que describan el estado técnico de los balises de vía.",
+  "SR_15/19 – A la Dirección General de Ferrocarriles: definir la duración máxima permitida de una interferencia o defecto en los dispositivos SS tras la cual sea necesario adoptar medidas especiales para devolverlos a su estado de diseño.",
+  "SR_16/19 – A la Dirección General de Ferrocarriles: definir que el seguimiento del estado de los dispositivos SS sea realizado también por los trabajadores que mantienen dichos dispositivos, no solo por los operadores.",
+  "SR_17/19 – A IŽS a.d.: realizar la adquisición e instalación de los dispositivos autostop de vía faltantes en el tramo Resnik - Velika Plana y estudiar la posibilidad de instalar balises de vía en otras señales de salida.",
+  "SR_18/19 – A IŽS a.d.: comprobar regularmente y mantener continuamente la distancia de visibilidad prescrita de las señales luminosas.",
+  "SR_19/19 – A IŽS a.d.: cuando ocurra una interrupción en el funcionamiento del dispositivo TK, disponer estaciones mediante los jefes de circulación cuyas señales se consideren inutilizables.",
+  "SR_20/19 – A IŽS a.d.: constituir un Equipo de Evaluación del Factor Humano para casos accidentales e incidentales con el fin de elaborar Modelos de Elementos Críticos y reducir el impacto sobre la aparición de nuevos accidentes.",
+  "SR_21/19 – A Srbija Voz a.d.: impartir formación adicional de calidad a los maquinistas para gestionar adecuadamente la regulación del tráfico en casos de interferencias en los dispositivos SS y en los medios de comunicación.",
+  "SR_22/19 – A Srbija Voz a.d.: constituir un Equipo de Evaluación del Factor Humano para casos accidentales e incidentales con el fin de elaborar Modelos de Elementos Críticos.",
+  "SR_23/19 – A Srbija Kargo a.d.: constituir un Equipo de Evaluación del Factor Humano para casos accidentales e incidentales con el fin de elaborar Modelos de Elementos Críticos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-08-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

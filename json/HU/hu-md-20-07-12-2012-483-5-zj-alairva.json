@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-20-07-12-2012-483-5-zj-alairva",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/20-07-12 - 2012-483-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-483-5",
+ "titulo": "Incidente ferroviario imprevisto por superación de señal en la estación de Tárnok, Hungría",
+ "fecha_suceso": "2012-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Tárnok",
+  "provincia": null,
+  "pk": "14+50",
+  "linea": "Budapest-Déli – Székesfehérvár (tramo Érd-elágazás – Tárnok)",
+  "texto": "Señal de entrada «F» de la estación de Tárnok, pk 14+50; el tren se detuvo sobre la aguja n.º I/14 tras superar la señal"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de viajeros n.º 4560, que circulaba entre Budapest-Déli y Székesfehérvár, superó sin autorización la señal de entrada «F» en posición «¡Deténgase!» de la estación de Tárnok. El maquinista interpretó erróneamente la situación de tráfico basándose en las órdenes escritas recibidas, y el revisor jefe a cargo no advirtió a tiempo. El tren se detuvo tras haber desgastado la aguja n.º I/14, causando daños leves. No hubo lesiones personales ni daños en los vehículos.",
+ "causa_directa": "El conductor del tren hizo caso omiso de la indicación de la señal de entrada «F» de la estación de Tárnok, y el revisor de abonos interpretó erróneamente la situación de tráfico, comprendiendo con retraso el papel de dicha señal.",
+ "causas_sistemicas": "Visibilidad inadecuada de la señal de entrada «F» (solo ~200 m frente a los 400 m prescritos). Información errónea sobre limitación de velocidad comunicada desde Budapest-Déli. La orden escrita entregada en Érd-elágazás inducía a error sobre el estado del paso a nivel AS15. Las normas de tráfico solo obligan a informar mediante orden escrita durante 14 días, sin garantizar actualización posterior si los cambios no se recogen en documentos básicos del conocimiento de la línea. El dispositivo de seguridad temporal de Tárnok no proporcionaba protección adecuada contra colisión lateral.",
+ "recomendaciones": [
+  "BA2012-483-5-01A: La Autoridad Nacional de Transporte debe obligar al gestor de infraestructura a eliminar de inmediato la deficiencia de protección lateral en el equipo de señalización temporal de la estación de Tárnok; hasta la modificación, MÁV Zrt. debe garantizar mediante la organización del tráfico que se puedan evitar casos similares en circulación a distancia de estación.",
+  "BA2012-483-5-02: El Comité de Investigación del KBSZ recomienda modificar la Instrucción de Tráfico n.º F.2., que limita la obligación de informar al personal de tren sobre cambios en vías y señalización a solo 14 días, independientemente de si dicha información se ha incorporado a los documentos básicos del conocimiento de la línea."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3652962,
+ "lng": 18.8735221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tárnok",
+ "estacion": "Tárnok"
+}

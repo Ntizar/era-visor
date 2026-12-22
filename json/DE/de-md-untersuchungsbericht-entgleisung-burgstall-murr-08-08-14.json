@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-entgleisung-burgstall-murr-08-08-14",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/Untersuchungsbericht_Entgleisung_Burgstall_Murr_08-08-14.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-08/005-3323",
+ "titulo": "Descarrilamiento del último vagón del tren de mercancías EZ 51298 en la estación de Burgstall/Murr",
+ "fecha_suceso": "2014-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Burgstall/Murr",
+  "provincia": null,
+  "pk": "4,866",
+  "linea": "4931",
+  "texto": "Vía 1, pk 4,866, aproximadamente a una velocidad de 79 km/h"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail Deutschland AG"
+ ],
+ "resumen": "El 08.08.2014 a las 00:18 h, el último vagón (Hbbill 305) del tren de mercancías EZ 51298 descarriló en la vía 1 de la estación de Burgstall/Murr, en el pk 4,866 de la línea 4931, a unos 79 km/h. El vagón fue arrastrado hasta la detención del tren en el pk 7,650 antes de la señal de entrada Kirchberg. La causa principal se atribuyó a errores cíclicos de altura longitudinal en la superestructura de la vía, provocados por un drenaje profundo defectuoso que generaba zonas de lodo en la subestructura.",
+ "causa_directa": "Errores cíclicos de altura longitudinal sucesivos en ambos raíles de la vía, originados por un drenaje de agua no funcional en la zona, que generaron zonas de lodo en la subestructura y redujeron la estabilidad de la alineación de la vía. A unos 80 km/h, la frecuencia de excitación se acercó a la frecuencia propia del vehículo Hbbill 305, produciendo un despegue del último vagón cuyo canto de rueda ascendió sobre la cabeza del riel, causando el descarrilamiento en la curva posterior.",
+ "causas_sistemicas": "Daños en el drenaje profundo causados por medidas constructivas previas (cimentaciones y uso de maquinaria pesada). Falta de verificación de la funcionalidad del drenaje tras su instalación. Supervisión de obra deficiente que no detectó los daños al drenaje. Inspecciones y mantenimiento de la superestructura centrados exclusivamente en esta, sin considerar el estado del drenaje ni de la subestructura. Reparaciones repetidas de la superestructura sin eliminar la causa raíz (drenaje defectuoso), lo que resultó en reparaciones no sostenibles. Recomendaciones de informes geotécnicos previos (2003-2004) no implementadas.",
+ "recomendaciones": [
+  "Recomendaciones de seguridad n.º 2/2017 y n.º 3/2017, ya emitidas en el marco de la investigación del descarrilamiento entre Kaub y Lorch (Rhein) el 09.06.2013, para mejorar la seguridad ferroviaria.",
+  "Indicaciones relativas a la Comunicación Técnica TM1-2017-10135 I.NPF, referenciadas en el informe de investigación sobre el descarrilamiento entre Kayhauserfeld y Oldenburg Hbf el 29.06.2013 (Ref.: 60uu2013-06/200-3323)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-08-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9283901,
+ "lng": 9.3694273,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Burgstall (Murr)",
+ "estacion": "Burgstall (Murr)"
+}

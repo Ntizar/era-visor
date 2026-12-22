@@ -1,0 +1,49 @@
+{
+ "id": "hr-md-hr-10116-kona-no-izvje-e-11-08-2021",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2021/HR-10116 - Konačno izvješće 11 08 2021.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-22-38",
+ "titulo": "Colisión del tren 41990 contra la cola del tren 45902 entre las estaciones de Križevci y Lepavina, Croacia",
+ "fecha_suceso": "2021-08-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Križevci",
+  "provincia": null,
+  "pk": "484+850",
+  "linea": null,
+  "texto": "Entre las estaciones de Križevci y Lepavina, sección espacial número 14, PK 484+850"
+ },
+ "entidades": [
+  "ENNA",
+  "HŽ Infrastruktura (IM)"
+ ],
+ "resumen": "El 11 de agosto de 2021, el tren número 41990 colisionó con la cola del tren detenido número 45902 entre las estaciones de Križevci y Lepavina. El tren 45902 se había detenido en el PK 484+850 debido a una avería momentánea de la locomotora. El maquinista del tren 41990 superó la señal espacial número 142 que mostraba indicación «Parada», tras comunicarse con el agente de tráfico de Lepavina mediante un teléfono móvil oficial en lugar del sistema de comunicación prescrito. La colisión ocurrió a las 04:40 horas.",
+ "causa_directa": "El maquinista del tren 41990 superó la señal espacial número 142 con indicación «Parada» (Stop), circulando a velocidad limitada (máx. 30 km/h) sin protección de señales de control de velocidad, tras obtener autorización verbal no verificable por parte del agente de tráfico de Lepavina a través de un método de comunicación no prescrito (teléfono móvil).",
+ "causas_sistemicas": "Práctica habitual de los maquinistas de comunicarse con los agentes de tráfico desde redes móviles en lugar de utilizar los métodos de comunicación prescritos. Las mediciones de calidad de señal del transmisor de radio no se realizaban conforme al Manual. Existían contradicciones en las declaraciones de los implicados sobre el contenido de la conversación telefónica.",
+ "recomendaciones": [
+  "AIN/06-SR-06/2022: ENNA debería incluir en formaciones periódicas de maquinistas el procedimiento de detención del tren en vía cuando los medios de comunicación con estaciones vecinas o despachador central no estén disponibles.",
+  "AIN/06-SR-07/2022: ENNA debería prestar mayor atención en formaciones periódicas de maquinistas a la enseñanza de procedimientos de comunicación probada en tráfico ferroviario, tanto teórica como prácticamente.",
+  "AIN/06-SR-08/2022: ENNA debería reevaluar el riesgo de que un tren supere una señal con indicación «Stop» y eliminarlo mediante medidas adicionales.",
+  "AIN/06-SR-09/2022: El Gestor de la Infraestructura debería realizar regularmente las mediciones de la red de despacho por radio según plazos prescritos y llevar registros adecuados.",
+  "AIN/06-SR-10/2022: El Gestor de la Infraestructura debería informar a todas las empresas ferroviarias de que la comunicación mediante dispositivos móviles fuera del sistema cerrado oficial no constituye un método de comunicación probada prescrito."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-08-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0064951,
+ "lng": 16.5435476,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Križevci",
+ "estacion": "Križevci"
+}

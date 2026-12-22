@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c1-06r-summary-100306",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2006/C1-06R-Summary-100306.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de una locomotora y dos vagones en la estación de clasificación de Luumäki, Finlandia",
+ "fecha_suceso": "2006-03-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Luumäki",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío del extremo este de la estación de clasificación de Luumäki"
+ },
+ "entidades": [],
+ "resumen": "El 20 de marzo de 2006 a las 21:41, dos vagones y el bogie trasero de una locomotora descarrilaron en un desvío del extremo este de la estación de clasificación de Luumäki, Finlandia. El suceso no causó lesiones personales pero dañó dos aparatos de cambio del desvío, las varillas de tracción y provocó el desprendimiento de piezas de fijación del raíl. La cadena de acontecimientos se inició con la fusión del fusible de calefacción del cruzamiento con aguja móvil, lo que impidió una calefacción adecuada. El operador de mando remoto y el maquinista no fueron capaces de actuar adecuadamente en esta situación excepcional.",
+ "causa_directa": "La fusión del fusible de calefacción del cruzamiento con aguja móvil impidió una calefacción adecuada, por lo que al operarse lateralmente el cruzamiento no alcanzó la posición de detección. La imposibilidad del operador de mando remoto y del maquinista de actuar de manera adecuada en una situación excepcional de este tipo fue la causa directa del descarrilamiento.",
+ "causas_sistemicas": "Falta de familiaridad del operador de mando remoto y del maquinista con los desvíos de alta velocidad con agujas móviles de Luumäki. Deficiencia en la formación de orientación para despachadores sobre datos detallados de las estaciones bajo su responsabilidad.",
+ "recomendaciones": [
+  "La Junta de Investigación de Accidentes de Finlandia reitera su recomendación previa: que la formación de orientación diseñada para los despachadores incluya datos detallados sobre todas las estaciones dentro de su respectiva responsabilidad, a fin de permitirles garantizar la seguridad de la explotación del tráfico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-03-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

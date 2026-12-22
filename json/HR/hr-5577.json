@@ -1,0 +1,37 @@
+{
+ "id": "hr-5577",
+ "pais": "HR",
+ "erail_id": "HR-5577",
+ "md_es": "md-es/HR/2017/HR-5577 - decision to close the investigation.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-18-38",
+ "titulo": "Descarrilamiento de tren de mercancías 44501 entre las estaciones de Ludina y Kutina (Croacia)",
+ "fecha_suceso": "2017-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ludina–Kutina",
+  "texto": "Vía abierta entre las estaciones de Ludina y Kutina"
+ },
+ "entidades": [
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 25 de noviembre de 2017 a las 07:22 horas se produjo el descarrilamiento del tren de mercancías número 44501 en la vía abierta entre las estaciones de Ludina y Kutina. El gestor de infraestructura HŽ Infrastruktura notificó el suceso. La Agencia croata decidió cerrar la investigación al considerar que todas las partes implicadas habían adoptado medidas adecuadas para prevenir futuros accidentes.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de cierre de investigación de seguridad; no se detalla causa directa ni recomendaciones específicas.",
+ "fecha": "2017-11-25",
+ "titulo_erail": "Other event, 25-11-17, Moslavacka Gracanica (Croatia)",
+ "ubicacion_erail": "Moslavacka Gracanica",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

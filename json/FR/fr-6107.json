@@ -1,0 +1,48 @@
+{
+ "id": "fr-6107",
+ "pais": "FR",
+ "erail_id": "FR-6107",
+ "md_es": "md-es/FR/2019/FR-6107 - Rapport_BEATT_2019_11 - Roissy-en-Brie.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2019-11",
+ "titulo": "Colisión entre un tren Transilien y un vehículo ligero en el paso a nivel n.º 8 de Roissy-en-Brie (77)",
+ "fecha_suceso": "2019-09-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Seine-et-Marne",
+  "pk": null,
+  "linea": "Línea ferroviaria n.º 001000 de París a Mulhouse",
+  "texto": "Paso a nivel n.º 8, municipio de Roissy-en-Brie (77), equipado con señalización automática luminosa y sonora con cuatro semibarreras"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF"
+ ],
+ "resumen": "El 15 de septiembre de 2019 a las 23:06, el tren Transilien n.º 117 589 procedente de París-Gare de l'Est con destino a Provins atropelló un vehículo ligero que no se detuvo en el paso a nivel n.º 8 de Roissy-en-Brie pese a las luces rojas intermitentes activadas desde hacía varios segundos. El vehículo ligero quedó inmovilizado sobre las vías durante casi 45 segundos mientras las barreras bajadas eran rompibles. Los cuatro ocupantes del vehículo ligero pudieron evacuar justo antes del impacto sin resultar heridos; 9 pasajeros del tren resultaron levemente heridos. El tren circulaba a 100 km/h y no descarriló.",
+ "causa_directa": "La no detención del vehículo ligero en el paso a nivel a pesar de las luces rojas intermitentes activadas desde hacía varios segundos y la inmovilización del vehículo sobre las vías férreas durante casi 45 segundos mientras las barreras bajadas eran rompibles.",
+ "causas_sistemicas": "La atención de la conductora del vehículo ligero, poco experimentada con permiso provisional, pudo estar centrada en el seguimiento del vehículo anterior y en las indicaciones de navegación del pasajero. La obtención de información para el usuario que se aproxima al PN es compleja: numerosos accesos, geometría de aproximación complicada, visibilidad limitada de los semáforos rojos intermitentes desde avenidas secundarias, estacionamiento en las vías de acceso, señalización de peligro deteriorada y paneles publicitarios de gran tamaño en la proximidad del PN que inducen distracciones visuales.",
+ "recomendaciones": [
+  "R1 – Al ayuntamiento de Roissy-en-Brie, en coordinación con el CD77 y SNCF Réseau: Modificar el plan de circulación y la configuración geométrica de la intersección vial para hacer imposible el cruce del PN por usuarios que lleguen desde la avenida Gounod y el acceso a dicha avenida por usuarios que hayan cruzado el PN.",
+  "R2 – A SNCF Réseau en coordinación con el CD77: Mejorar la visibilidad de la señalización de posición activada desde la puesta en marcha del paso a nivel.",
+  "R3 – Al ayuntamiento de Roissy-en-Brie: Prohibir el estacionamiento en las vías viales que conducen al paso a nivel en los 30 metros anteriores a la llegada a dicho PN, a fin de mejorar la visibilidad de las luces intermitentes del paso a nivel.",
+  "R4 – Al ayuntamiento de Roissy-en-Brie: Hacer proceder al desmontaje de los paneles publicitarios de gran tamaño situados en la inmediata proximidad del PN en la RD 21 y que inducen distracciones visuales perjudiciales para la visibilidad y la legibilidad del PN."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Invitación no formal al ayuntamiento de Roissy-en-Brie: reemplazar la placa de peligro A7 que anuncia el PN en la avenida Mozart, dada su antigüedad e incapacidad para transmitir el mensaje de peligro en condiciones de visibilidad reducida.",
+ "fecha": "2019-09-15",
+ "titulo_erail": "Level crossing accident, 15-09-19, Roissy-en-Brie (France)",
+ "ubicacion_erail": "Roissy-en-Brie",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7956748,
+ "lng": 2.6503965,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roissy-en-Brie",
+ "estacion": "Roissy-en-Brie"
+}

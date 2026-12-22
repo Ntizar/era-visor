@@ -1,0 +1,51 @@
+{
+ "id": "be-md-zusammenfassung-melsele",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2016/Zusammenfassung melsele.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Choque de un tren de viajeros SNCB contra una excavadora de doble vía en Melsele",
+ "fecha_suceso": "2016-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Melsele",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea L.59",
+  "texto": "Zona entre Melsele-Rooster y Zwijndrecht-Wijksporen, a la altura de la señal FX-C.12, cerca del paso a nivel 9"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "Durante trabajos de renovación de raíles en la línea L.59 entre Y-Melsele y Y-Fort Zwijndrecht, el jefe de maniobras aplicó un método de seguridad distinto al previsto (método 3 en lugar del método 2), sin comunicarlo adecuadamente. El conductor de una excavadora de doble vía giró el brazo hacia la vía A mientras el tren IC E727 se aproximaba por la parte trasera. El maquinista accionó una frenada de emergencia pero no pudo evitar el impacto contra el brazo de la excavadora. La sacudida provocó el descarrilamiento de la excavadora y el vuelco de un raíl, atrapando el pie de un trabajador con lesiones graves y permanentes.",
+ "causa_directa": "El jefe de maniobras aplicó un método de seguridad distinto al previsto (método 3 no previsto en lugar del método 2 S_460) sin iniciarlo eficazmente ni comunicarlo a las partes implicadas, lo que permitió que la excavadora de doble vía operara en condiciones inseguras cuando el tren se aproximaba.",
+ "causas_sistemicas": "Comunicación deficiente entre el bloqueo y el terreno y entre las distintas partes; falta de procedimientos detallados para la selección, difusión y aplicación de métodos de seguridad en condiciones dinámicas; ausencia de análisis de riesgos por parte del contratista; falta de control del plan de seguridad y salud del empresario; infracción rutinaria en el uso de formularios y normas de liberación de vías; poca atención en las formaciones a los peligros de cambios en las condiciones de explotación.",
+ "recomendaciones": [
+  "Recomendación 1: El operador de infraestructura debe velar por que, en la ejecución de trabajos, siempre se aplique activamente un método de seguridad.",
+  "Recomendación 2: El gestor de la infraestructura y la empresa contratista deben velar por que la comunicación entre las distintas partes implicadas sea exhaustiva y clara, ya sea en el inicio o en la finalización de un método de seguridad o en el paso de un método de seguridad a otro.",
+  "Recomendación 3: El gestor de la infraestructura y la empresa contratista deben velar por que se cumplan estrictamente las normas para la «liberación de las vías» y las instrucciones relativas al uso de los formularios.",
+  "Recomendación 4: El gestor de la infraestructura debe garantizar que existan procedimientos completos para el inicio y la finalización de los métodos de seguridad y el paso de un método de seguridad a otro.",
+  "Recomendación 5: La empresa contratista debe velar por que se realice un análisis de riesgos (incluidas las medidas de acompañamiento) para la aplicación de las medidas de seguridad que prescribe el gestor de la infraestructura.",
+  "Recomendación 6: El titular de la infraestructura y el empresario deben garantizar que el empresario incluya en su plan de seguridad y salud un análisis de riesgos de los métodos de seguridad previstos.",
+  "Recomendación 7: El empresario y el titular de la infraestructura deben velar por que las formaciones aborden los peligros y riesgos asociados a la modificación de las condiciones de explotación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2108218,
+ "lng": 4.2880062,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Melsele",
+ "estacion": "Melsele"
+}

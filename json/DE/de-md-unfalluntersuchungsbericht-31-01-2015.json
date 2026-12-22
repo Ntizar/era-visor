@@ -1,0 +1,43 @@
+{
+ "id": "de-md-unfalluntersuchungsbericht-31-01-2015",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2015/Unfalluntersuchungsbericht 31 01 2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-01/011-3323",
+ "titulo": "Arrollamiento de un viajero al embarcar en la estación de Feucht (S-Bahn Núremberg)",
+ "fecha_suceso": "2015-01-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Feucht",
+  "provincia": null,
+  "pk": "88,0",
+  "linea": "Nürnberg–Altdorf (b. Nürnberg)",
+  "texto": "Estación de Feucht, vía 4, andén"
+ },
+ "entidades": [
+  "DB Regio AG, Región Baviera (S-Bahn)",
+  "DB Netz AG"
+ ],
+ "resumen": "El 31.01.2015 a las 19:41 h, el tren S 39661 de DB Regio AG con destino Altdorf, en la estación de Feucht vía 4, arrancó con una persona de sexo masculino atrapada en la puerta exterior del penúltimo coche. La persona quedó entre el borde del andén y el tren y fue arrollada, falleciendo en el lugar. El viajero había intentado subir durante el proceso de cierre de puertas y sus dedos quedaron atrapados en la puerta, lo que impidió su detección por el dispositivo de cierre.",
+ "causa_directa": "El viajero intentó subir al tren durante el proceso de cierre de puertas y quedó atrapado con la mano o los dedos en la puerta. El conductor no detectó a la persona atrapada durante la comprobación visual previa a la salida, ya que la puerta afectada se encontraba a unos 70 m de su posición de observación.",
+ "causas_sistemicas": "El dispositivo de puertas no detecta objetos pequeños de hasta 3 cm (como dedos). La directriz Ril 494.0252 no regula explícitamente cómo debe cumplirse la comprobación visual de la preparación para la salida. La gran longitud del tren (≈115 m) y la distancia a la posición del Tf dificultan la inspección visual completa.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Medida adoptada: en las inspecciones de vigilancia conforme a la Ril 408.1111, el procedimiento de expedición SAT vuelve a ser explicado por los inspectores de transporte de DB Regio Bayern y se documenta en los protocolos correspondientes.",
+ "fecha": "2015-01-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3821495,
+ "lng": 11.2039434,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Feucht",
+ "estacion": "Feucht"
+}

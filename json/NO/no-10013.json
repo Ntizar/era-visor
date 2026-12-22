@@ -1,0 +1,38 @@
+{
+ "id": "no-10013",
+ "pais": "NO",
+ "erail_id": "NO-10013",
+ "md_es": "md-es/NO/2021/NO-10013 - 2022-01 Krysset Parkveien og Welhavens gate (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2022/01",
+ "titulo": "Descarrilamiento de un tranvía SL95 en la intersección Parkveien/Welhavens gate en Oslo el 22 de enero de 2021",
+ "fecha_suceso": "2021-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Ekebergbanen",
+  "texto": "Intersección entre Parkveien y Welhavens gate, Oslo"
+ },
+ "entidades": [
+  "Sporveien Trikken AS",
+  "Sporveien"
+ ],
+ "resumen": "El 22 de enero de 2021 a las 07:30, un tranvía SL95 de Sporveien Trikken AS descarriló con el segundo bogie al salir de Parkveien e incorporarse a Welhavens gate en Oslo. El descarrilamiento fue posible porque la vía estaba desgastada más allá de los límites de intervención. La investigación reveló que Sporveien Trikken no priorizó ni asignó recursos suficientes al mantenimiento y seguimiento de la vía, debido a la gran carga de proyectos en curso como la adaptación para los nuevos tranvías SL18.",
+ "causa_directa": "La vía estaba desgastada fuera de los límites de intervención y de parada, lo que provocó el descarrilamiento del segundo bogie del tranvía.",
+ "causas_sistemicas": "Sporveien Trikken no priorizó ni asignó recursos suficientes al mantenimiento y seguimiento de la vía. Los proyectos de renovación de infraestructura y adaptación al SL18 absorbieron los recursos disponibles, relegando las tareas diarias de mantenimiento. Las vías de información internas no funcionaron adecuadamente para que la dirección tuviera una comprensión correcta del estado de la infraestructura. Existía una cultura organizacional de que «el tranvía tiene que circular», lo que dificultaba comunicar hallazgos sobre defectos de vía. Una auditoría interna de otoño de 2020 detectó varias no conformidades que no fueron cerradas por falta de recursos.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Comisión no formula recomendaciones de seguridad porque Sporveien Trikken AS ya ha identificado e iniciado por sí misma las medidas correctoras.",
+ "fecha": "2021-01-22",
+ "titulo_erail": "Report on derailment on the corner of Parkveien and Welhavens gate in Oslo on 22 January 2021",
+ "ubicacion_erail": "Oslo, on the corner of Parkveien and Welhavens gate",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

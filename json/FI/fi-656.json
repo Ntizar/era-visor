@@ -1,0 +1,42 @@
+{
+ "id": "fi-656",
+ "pais": "FI",
+ "erail_id": "FI-656",
+ "md_es": "md-es/FI/2009/FI 11.02.2009 B1_2009R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2009R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Teurastamo en Pori (Finlandia), con resultado de dos muertos y un herido grave",
+ "fecha_suceso": "2009-02-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Satakunta",
+  "pk": null,
+  "linea": "Mäntyluoto–Pori",
+  "texto": "Paso a nivel sin vigilancia de Teurastamo, en la carretera Pikakyläntie, Björneborg (Pori)"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Banförvaltningscentralen (Administración Ferroviaria de Finlandia)"
+ ],
+ "resumen": "El 11 de febrero de 2009 a las 15:12, un tren de mercancías chocó contra un automóvil en el paso a nivel sin vigilancia de Teurastamo, en la carretera Pikakyläntie sobre la línea Mäntyluoto–Pori, en Pori. El maquinista realizó una frenada de emergencia 29 metros antes de la colisión, pero no tuvo tiempo de reducir la velocidad suficiente. El automóvil quedó enganchado en la parte delantera del tren y fue arrastrado 223 metros. Los dos pasajeros del automóvil fallecieron por lesiones craneales y el conductor resultó gravemente herido.",
+ "causa_directa": "El conductor del automóvil detectó el tren demasiado tarde y no tuvo tiempo de detenerse o de evitar el accidente de otro modo.",
+ "causas_sistemicas": "El paso a nivel era conocido por el conductor, lo que reduce la precaución; carecía de dispositivos de aviso; no tenía plataformas de espera adecuadas y la pendiente de acceso era pronunciada; la visibilidad hacia la izquierda era peor que hacia la derecha; un terraplén sobre tubería de calefacción urbana reducía la visibilidad del tren; el conductor era inexperto y el día era festivo relacionado con los estudios; la conducción en camino privado estrecho y con bancos de nieve ocupaba la atención del conductor.",
+ "recomendaciones": [
+  "S276: Eliminar el paso a nivel sin vigilancia de Teurastamo en la carretera Pikakyläntie. Si se conserva, acondicionarlo según instrucciones, dotarlo de barrera semiautomática y rebajar el terraplén sobre la tubería de calefacción urbana.",
+  "S277: Desarrollar sistemas y dispositivos que faciliten la localización del lugar del accidente: lista común de pasos a nivel para maquinista, regulador de tráfico y centro de emergencias; uso uniforme de datos de localización ferroviaria en todos los ERC; equipar trenes con GPS.",
+  "S211 (reiterada de B1/2005R): Desarrollar las instrucciones de alerta para que, desde el lugar del accidente, se llame directamente al número de emergencias general además de notificar al control de tráfico cuando se necesite asistencia urgente."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2009-02-11",
+ "titulo_erail": "Level crossing accident, 11-02-09, Pori, Kyläsaari, Teurastamo level crossing, unprotected (Finland)",
+ "ubicacion_erail": "Pori, Kyläsaari, Teurastamo level crossing, unprotected",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

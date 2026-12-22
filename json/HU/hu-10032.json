@@ -1,0 +1,45 @@
+{
+ "id": "hu-10032",
+ "pais": "HU",
+ "erail_id": "HU-10032",
+ "md_es": "md-es/HU/2021/HU-10032_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0132-5",
+ "titulo": "Suceso ferroviario imprevisto por señal de paso prohibido en Pécel, Hungría, 14 de febrero de 2021",
+ "fecha_suceso": "2021-02-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Pécel",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aproximación a la estación de Pécel"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MMV Magyar Magánvasút Zrt."
+ ],
+ "resumen": "El 14 de febrero de 2021, el tren n.º 14523, traccionado por una locomotora de la serie 240, se aproximaba a la estación de Pécel cuando el maquinista no pudo detenerlo con frenada de servicio ni auxiliar. La locomotora desarrolló un efecto de freno insuficiente y pasó la señal de entrada en posición «¡Alto!», constituyendo un suceso ferroviario imprevisto por señal de paso prohibido. El aparato de freno funcionó defectuosamente de forma única y no reproducible, sin que pudiera determinarse la causa exacta. Se considera probable que las condiciones climáticas invernales contribuyeron al desarrollo de la dificultad de frenado.",
+ "causa_directa": "Debido al funcionamiento defectuoso del aparato de freno, que se produjo una sola vez, no es reproducible y no puede determinarse con mayor precisión, no se desarrolló un efecto de freno adecuado en la locomotora durante la frenada.",
+ "causas_sistemicas": "Dado que la causa exacta del efecto de freno débil era indeterminable, no se pudieron identificar factores de nivel sistémico. Se observa que la locomotora fue explotada incorrectamente, con una velocidad máxima permitida que no correspondía a su estado de frenado real, y en la cabina no estaba rotulada la velocidad limitada derivada del diseño del aparato de freno.",
+ "recomendaciones": [
+  "BA2021-0132-5-01: El KBSZ propone al Departamento Principal de Autoridad Ferroviaria del ITM que examine si, durante su circulación en Hungría, el aparato de freno de las locomotoras de la serie 240 cumple los requisitos establecidos en la normativa, así como en la autorización de tipo o de puesta en servicio, para reducir el riesgo de ocurrencia de accidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-02-14",
+ "titulo_erail": "Signal passed at danger (SPAD), Pécel, 14/02/21",
+ "ubicacion_erail": "Pécel (47.493546, 19.338512)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4938532,
+ "lng": 19.3365221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pécel",
+ "estacion": "Pécel"
+}

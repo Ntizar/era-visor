@@ -1,0 +1,45 @@
+{
+ "id": "se-md-rj-2016-01-p-lsebo",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2015/RJ 2016_01 Pölsebo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-40/15",
+ "titulo": "Atropello de un operario en la zona de maniobras de Pölsebo, Gotemburgo, el 5 de septiembre de 2015",
+ "fecha_suceso": "2015-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pölsebo",
+  "provincia": "Västra Götaland",
+  "pk": null,
+  "linea": "Terminal de tráfico de Gotemburgo",
+  "texto": "Zona de maniobras de Pölsebo, terminal de tráfico de Gotemburgo, puente Älvsborgsbron"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Strukton Rail AB",
+  "Green Cargo AB",
+  "Aktiebolaget Rallarna i Göteborg",
+  "Agnes Maskin AB",
+  "Nibo Track Welding Team AB",
+  "Infra Tech Consulting AB"
+ ],
+ "resumen": "Un operario de máquina fue atropellado y fallecido en la zona de maniobras de Pölsebo, en la terminal de tráfico de Gotemburgo, cuando el tren 79012 se aproximó. El suceso ocurrió después de que se hubiera finalizado anticipadamente la protección A (cierre al tráfico) para los trabajos de cambio de traviesas. El operario regresó a la zona por sus propios medios para colaborar en las labores de limpieza y preparación para el día siguiente, actividades para las cuales no se habían adoptado medidas de seguridad específicas.",
+ "causa_directa": "No ha sido posible determinar la causa exacta del atropello. Se considera probable que el operario inspeccionara la vía durante su desplazamiento, en un entorno ruidoso que pudo dificultar oír la aproximación del tren, y tras la finalización anticipada de la protección A lo que cambió las condiciones de vía cerrada a vía en servicio.",
+ "causas_sistemicas": "No se adoptaron medidas de seguridad especiales para las labores posteriores junto a la vía. No es evidente según la normativa vigente que deban adoptarse tales medidas, y falta un seguimiento sistemático de cómo se interpretan y aplican las normas. Existen diferentes interpretaciones de la zona de vía y la 'distancia segura' entre Trafikverket y los contratistas. No existe un sistema claro para retroalimentar experiencias derivadas de la aplicación práctica de las normas. La formación inicial no está suficientemente controlada por Trafikverket.",
+ "recomendaciones": [
+  "A Transportstyrelsen: garantizar que Trafikverket y otros gestores de infraestructura affected realicen una revisión de sus sistemas de gestión de la seguridad, centrada en la claridad de las normas, la eficacia de la formación, el seguimiento de la aplicación real de las normas, la retroalimentación sistemática de experiencias, la perspectiva global en la planificación de la protección y la asignación clara de responsabilidades de seguridad en el lugar de trabajo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

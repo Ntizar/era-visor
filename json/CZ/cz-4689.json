@@ -1,0 +1,47 @@
+{
+ "id": "cz-4689",
+ "pais": "CZ",
+ "erail_id": "CZ-4689",
+ "md_es": "md-es/CZ/2014/CZ 30.12.2014 ZZ-2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4252/2014/DI",
+ "titulo": "Colisión del tren Os 9329 con el tren R 983 en la estación ferroviaria de Poříčany (República Checa)",
+ "fecha_suceso": "2014-12-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poříčany",
+  "provincia": null,
+  "pk": "370,510",
+  "linea": null,
+  "texto": "Vía de ámbito nacional, estación ferroviaria de Poříčany, vía de estación 1, señal de salida S1 km 370,559, lugar de la colisión: aguja n.º 14, km 370,510"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 30 de diciembre de 2014, el tren regional de pasajeros Os 9329 superó la señal de salida S1 con indicación «Alto» en la estación de Poříčany, entrando en la vía establecida para el tren de larga distancia R 983. Se produjo la colisión de ambos trenes y el consiguiente descarrilamiento. El suceso fue causado por un fallo del factor humano del maquinista del tren Os 9329, quien no respetó la señal prohibitiva ni las instrucciones del jefe de estación. No hubo daños personales; el daño material total ascendió a 6 680 000 Kč.",
+ "causa_directa": "No respeto de la indicación «Alto» de la señal principal (de salida) S1 en la estación de Poříčany por parte del maquinista del tren Os 9329.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad en la estación de Poříčany que impidieran la circulación no autorizada más allá de la señal con indicación prohibitiva ante un fallo del maquinista. Incumplimiento de los procedimientos tecnológicos del transportista y del gestor de infraestructura para la maniobra y la salida del tren por parte del maquinista.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura Správa železniční dopravní cesty, s.o.: reevaluar los procedimientos tecnológicos y condiciones para la expedición de trenes (especialmente con transporte de pasajeros) mediante señal principal autorizante, garantizando un procedimiento unívoco mediante medidas técnicas u organizativas sin posibilidad de eludir.",
+  "Al transportista České dráhy, a.s.: garantizar la instalación lo antes posible del software actualizado del sistema AVV, modificado por el fabricante tras el suceso, en todas las locomotoras consideradas.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a garantizar la realización de las recomendaciones de seguridad anteriores en su actividad como organismo nacional de seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-30",
+ "titulo_erail": "Trains collision, 30-12-14, Poricany station (Czech Republic)",
+ "ubicacion_erail": "Poricany station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1111375,
+ "lng": 14.9221488,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Poříčany",
+ "estacion": "Poříčany"
+}

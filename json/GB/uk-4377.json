@@ -1,0 +1,51 @@
+{
+ "id": "uk-4377",
+ "pais": "GB",
+ "erail_id": "UK-4377",
+ "md_es": "md-es/UK/2014/UK 26.10.2014 Watford.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2015",
+ "titulo": "Tren de pasajeros golpeado y dañado por la puerta abierta de un armario de equipos en el túnel de Watford",
+ "fecha_suceso": "2014-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Watford Junction",
+  "provincia": null,
+  "pk": null,
+  "linea": "West Coast Main Line",
+  "texto": "Túnel de Watford (tubo de vías rápidas), vía rápida de subida en sentido sur; portal sur a 18 millas 38 cadenas de Londres Euston"
+ },
+ "entidades": [
+  "Network Rail",
+  "Siemens UK Ltd",
+  "Henry Williams Ltd"
+ ],
+ "resumen": "Alrededor de las 07:19 hrs del domingo 26 de octubre de 2014, el tren 2K00, servicio de pasajeros de las 06:42 hrs de Milton Keynes Central a Euston y primer tren del día en sentido sur por la vía rápida de subida, circulaba a 88 mph (141 km/h) por el túnel de Watford cuando golpeó una puerta abierta de un armario de localización junto a la vía. La puerta se desprendió de sus bisagras, golpeó el lateral del tren y dañó gravemente una puerta del cuarto coche, lo que hizo que el circuito de seguridad detectara el cierre incorrecto y aplicara automáticamente los frenos; el tren se detuvo más allá del extremo sur del túnel, cerca de Watford Junction. Los pasajeros de ese coche fueron salpicados por vidrio procedente de la puerta dañada, aunque nadie reportó lesiones. La investigación determinó que la puerta se abrió por las fuerzas aerodinámicas al paso del tren, probablemente porque había quedado cerrada pero sin asegurar tras los trabajos nocturnos en los equipos del armario, instalado recientemente dentro del proyecto de reseñalización de la zona de Watford.",
+ "causa_directa": "La puerta del armario de localización se abrió bajo las fuerzas aerodinámicas generadas al pasar el tren, probablemente porque había quedado cerrada pero sin asegurar durante los trabajos realizados esa noche en los equipos del armario, y fue golpeada por el tren.",
+ "causas_sistemicas": "Iluminación deficiente del área de trabajo; métodos empleados en los trabajos nocturnos; ausencia de asignación de responsabilidad para comprobar que las puertas de los armarios quedaran cerradas y aseguradas; posible fatiga del personal implicado, con Siemens sin haber implementado por completo su política de gestión de la fatiga. Además, no se identificó el riesgo de invasión de la calibre por una puerta abierta al seleccionar el diseño y ubicación del armario en el túnel de Watford, y las evaluaciones de riesgos previas del periodo de aceptación de producto no estaban disponibles ni para el equipo del proyecto ni para el fabricante Henry Williams Ltd.",
+ "recomendaciones": [
+  "Network Rail: prescribir en sus normas de empresa un requisito de diseño de armarios que elimine por diseño el riesgo de que una puerta abierta invada la calibre en áreas de espacio libre limitado y, cuando no sea viable, que alerte al personal de una puerta sin asegurar.",
+  "Network Rail: hacer explícitos los procesos de devolución de emplazamientos de trabajo, implementando un medio para que la persona designada (Supervisor de Ingeniería o Líder de Trabajo Seguro) confirme al PICOP que el ferrocarril está seguro y despejado para el paso de trenes cuando no esté presente en el emplazamiento.",
+  "Siemens UK Ltd: encargar una revisión independiente de la implementación de los aspectos de su sistema de gestión de seguridad relativos al bienestar del personal crítico para la seguridad en proyectos de infraestructura, incluida la gestión de la fatiga, y subsanar las deficiencias encontradas.",
+  "Network Rail: establecer una política y orientación sobre la gestión del riesgo del equipamiento junto a la vía que pueda invadir la calibre, considerando específicamente su ubicación en áreas de espacio libre limitado y el uso de refugios en túneles.",
+  "Henry Williams Ltd, en conjunción con Network Rail cuando sea necesario: revisar su gama actual de productos ferroviarios para garantizar que dispone de todos los detalles de certificación asociada a cada elemento y subsanar las deficiencias encontradas.",
+  "Network Rail: mejorar, en consulta con sus proveedores, sus sistemas de aceptación de productos para que toda la información relevante (como las evaluaciones de riesgos) sea accesible a los usuarios potenciales, considerando una funcionalidad que permita incorporar información sobre aplicaciones propias útil para futuros usuarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB identificó además dos puntos de aprendizaje: la adecuación de la iluminación del área de trabajo y el acuerdo claro sobre quién es responsable de cerrar y asegurar las puertas de los armarios; y el recordatorio de que el personal de proyectos debe implementar los procesos existentes de evaluación de riesgos y aceptación de producto.",
+ "fecha": "2014-10-26",
+ "titulo_erail": "Trains collision with an obstacle, 26-10-14, Watford Tunnels (United Kingdom)",
+ "ubicacion_erail": "Watford Tunnels",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6639058,
+ "lng": -0.3962618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Watford Junction",
+ "estacion": "Watford Junction"
+}

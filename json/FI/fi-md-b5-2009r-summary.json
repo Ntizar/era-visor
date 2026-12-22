@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-b5-2009r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B5-2009R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de diez vagones de un tren de mercancías en Toijala, Finlandia",
+ "fecha_suceso": "2009-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Toijala",
+  "provincia": null,
+  "pk": null,
+  "linea": "Turku–Tampere",
+  "texto": "Estación de clasificación de Toijala, tren en ruta de Turku a Tampere"
+ },
+ "entidades": [
+  "VR"
+ ],
+ "resumen": "Diez vagones (vagones 17.º–26.º de un total de 30) de un tren de mercancías descarrilaron en Toijala el 16 de junio de 2009 a las 20:51, con una velocidad de 70 km/h. Cinco vagones se volcaron, dañando la vía, equipos de seguridad y equipos ferroviarios eléctricos. El tráfico se interrumpió totalmente durante 5 horas y 20 minutos; se cancelaron 134 trenes de pasajeros y más de 100 de mercancías. Los daños directos superaron los 2 millones de €. La reanudación de operaciones normales tardó 15 días.",
+ "causa_directa": "El descarrilamiento fue causado por el giro de un desvío por debajo del tren. La combinación de la geometría de la vía, los ajustes del desvío, las propiedades oscilatorias del desvío y el material rodante provocó que el bloqueo del desvío se desbloqueara al pasar el tren por encima.",
+ "causas_sistemicas": "El dispositivo de bloqueo Railex había sido ajustado excéntricamente y los contactores del desvío permitían que el eje de aguja cerrado se moviese por encima del valor de referencia. Las insuficientes operaciones de despeje y limpieza generaron problemas posteriores de olor y plagas.",
+ "recomendaciones": [
+  "Los ajustes de los dispositivos de bloqueo y de los contactores del desvío situados junto a ellos deben inspeccionarse regularmente y ajustarse según los valores de referencia.",
+  "Debería investigarse cómo se desbloquea el bloqueo mecánico del desvío en circunstancias normales, así como las alteraciones del control en los desvíos de aguja.",
+  "La instalación, las inspecciones y el mantenimiento de los desvíos y sus componentes deben documentarse de forma continua.",
+  "Para mantener el control de la situación general, el gestor de la infraestructura debe elaborar un plan de actuación para accidentes.",
+  "Para afrontar eficazmente las situaciones excepcionales, las formas de cooperación y la distribución de deberes y responsabilidades deben definirse claramente tanto a nivel nacional como local."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.1706098,
+ "lng": 23.8609068,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Toijala",
+ "estacion": "Toijala"
+}

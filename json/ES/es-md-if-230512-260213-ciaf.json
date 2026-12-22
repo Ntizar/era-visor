@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-230512-260213-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_230512_260213_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0040/2012",
+ "titulo": "Incidente ferroviario en la estación de Tocón-Montefrío (Granada) por incumplimiento de señal de avanzada",
+ "fecha_suceso": "2012-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Tocón-Montefrío",
+  "provincia": "Granada",
+  "pk": "88+612",
+  "linea": "426 Granada a Fuente de Piedra",
+  "texto": "Estación de Tocón-Montefrío, tramo Granada a Loja-San Francisco, vía única no electrificada, sentido Granada. Talonamiento de aguja de salida número 1."
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 23 de mayo de 2012 a las 21:20 h, el tren de media distancia 13946 entró a excesiva velocidad en la estación de Tocón-Montefrío (Granada) tras incumplir la señal de avanzada E´2 en anuncio de precaución. El maquinista percibió erróneamente la señal como vía libre y mantuvo los 142 km/h hasta que aplicó freno de urgencia al ver la señal de entrada en parada. El tren pasó la aguja de entrada a 99 km/h (máximo 50 km/h para desvío tipo C) y talonó con el primer bogie la aguja de salida número 1, deteniéndose sin rebasar la señal de salida S2/SM2. No se produjeron víctimas.",
+ "causa_directa": "Incumplimiento por parte del personal de conducción de la orden dada por la señal de avanzada de la estación de Tocón-Montefrío, en indicación de anuncio de precaución, sin reducir la velocidad para efectuar el paso por la aguja de entrada sin exceder los 30 km/h.",
+ "causas_sistemicas": "Las señales mecánicas de la estación no disponen de balizas ASFA, lo que puede contribuir a la dificultad de percepción correcta de las indicaciones por parte del maquinista.",
+ "recomendaciones": [
+  "Analizar la viabilidad de dotar a las señales mecánicas de dicha estación de balizas ASFA con el fin de paliar riesgos en la circulación. Ver, en tal caso, la aplicación de esta medida a otras dependencias similares. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

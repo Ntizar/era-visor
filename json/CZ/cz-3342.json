@@ -1,0 +1,43 @@
+{
+ "id": "cz-3342",
+ "pais": "CZ",
+ "erail_id": "CZ-3342",
+ "md_es": "md-es/CZ/2013/ZZ_Vsetin-20122013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4067/2013/DI",
+ "titulo": "Arrastre de un empleado entre vehículos de una maniobra y colisión en la vía lateral Vlečka DKV Olomouc, PP Vsetín",
+ "fecha_suceso": "2013-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vsetín",
+  "provincia": null,
+  "pk": "37,427",
+  "linea": "308 Horní Lideč st. hr. – Hranice na Moravě",
+  "texto": "Estación ferroviaria de Vsetín, vía de estación n.º 15a, pk 37,427; vía lateral Vlečka DKV Olomouc, PP Vsetín, vía lateral n.º 17b, pk 37,582"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 20 de diciembre de 2013, en la estación ferroviaria de Vsetín, un jefe de cuadrilla de maniobras accedió indebidamente entre los vehículos ferroviarios de una maniobra de maniobras para desengancharlos, sin orden emitida ni conocimiento del maquinista. La maniobra se puso en movimiento arrastrando al empleado, quien fue golpeado y arrastrado hasta la vía lateral Vlečka DKV Olomouc, PP Vsetín, donde colisionó con el vehículo ferroviario. El jefe de maniobras resultó herido grave y presentaba 1,87 ‰ de alcohol en sangre. El maquinista superó la velocidad máxima permitida de 5 km/h durante la maniobra.",
+ "causa_directa": "Entrada indebida del jefe de cuadrilla de maniobras entre los vehículos ferroviarios de la maniobra, con el fin de desengancharlos y realizar la maniobra, sin orden emitida y sin conocimiento de la persona que dirigía la maniobra.",
+ "causas_sistemicas": "Puesta en movimiento de la maniobra sin que el jefe de cuadrilla informara al maquinista de que el responsable de tráfico había dado su consentimiento para la maniobra. El transportista no garantizó que el jefe de maniobras cumpliera las normas de seguridad y salud laboral ni evitara acceder al lugar de trabajo bajo los efectos del alcohol. El maquinista superó la velocidad máxima permitida de la maniobra (5 km/h). No se detectaron causas sistémicas adicionales por parte de la Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2013-12-20",
+ "titulo_erail": "Accident to persons caused by RS in motion, 20/12/2013, Vsetin station (Czech Republic)",
+ "ubicacion_erail": "Vsetin station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.334941,
+ "lng": 17.9943487,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vsetín",
+ "estacion": "Vsetín"
+}

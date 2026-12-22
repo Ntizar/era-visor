@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-c5-05r-report-150705",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C5-05R-Report-150705.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 5/2005 R",
+ "titulo": "Descarrilamiento de dos vagones de un tren de mercancías en la playa de vías de Kontiomäki (Finlandia)",
+ "fecha_suceso": "2005-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kontiomäki",
+  "provincia": "Paltamo",
+  "pk": null,
+  "linea": null,
+  "texto": "Playa de vías de Kontiomäki, extremo sur, vía lateral entre los puntos V049 y V054"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Red Ferroviaria (RHK)"
+ ],
+ "resumen": "El 15 de julio de 2005, un tren de mercancías (nº 4121) procedente de Kajaani entró en la playa de vías de Kontiomäki a 20 km/h por la vía 16. Al llegar al extremo sur, el tren circuló por una vía temporal de obra con varias curvas consecutivas (curva en S) entre los puntos V049 y V054, donde se descarrilaron los dos primeros vagones, del tipo Bov/Bovz, que transportaban elementos de desvíos y tenían gran longitud. El tren se detuvo unos 50 metros más adelante tras romperse la manguera de frenos. Los daños fueron de escasa entidad: se dañaron los sistemas hidráulicos de los vagones y sus bogies tuvieron que ser desguazados, además de daños en un punto y en la vía durante unos 20 metros.",
+ "causa_directa": "La interacción entre la vía temporal de obra con curva en S entre los puntos V049 y V054 y los vagones de gran longitud (Bov/Bovz) provocó el descarrilamiento. Factores contribuyentes: posición de los vagones al inicio del tren (elevada fuerza de compresión longitudinal durante el frenado eléctrico), distribución desigual del peso de los vagones y elevada elasticidad de la estructura de la vía.",
+ "causas_sistemicas": "Deficiencias en la planificación previa de las obras de vía que obligaron a adoptar soluciones provisionales no conformes con la buena práctica de construcción de vías. Falta de cooperación interactiva entre gestor del tráfico, diseñador y contratista. Disposiciones de RAMO sobre curvas en S posiblemente desactualizadas. Ausencia de restricciones de circulación específicas para este tipo de material rodante en la vía provisional.",
+ "recomendaciones": [
+  "Al gestor de infraestructura RHK: exigir mayor cooperación e interacción entre gestor del tráfico, diseñador y contratista en la planificación de obras.",
+  "A contratistas de obras ferroviarias: valorar la aplicación de limitaciones de velocidad, peso o restricciones de material rodante cuando se adopten soluciones provisionales que no cumplan la buena práctica de construcción de vías.",
+  "Al gestor de infraestructura: valorar la actualización de las disposiciones de RAMO en lo relativo a curvas en S, dado que se basan en información antigua.",
+  "Al operador: considerar la instalación de contrapesos ajustables en vagones Bov/Bovz para mejorar la distribución del peso y bajar el centro de gravedad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Centro de Investigación de Accidentes de Finlandia no formuló recomendaciones formales dado que los riesgos eran muy bajos. La vía provisional con curva en S fue eliminada en verano de 2005. Las obras de modificación de la playa de vías de Kontiomäki estaban previstas completarse en 2007.",
+ "fecha": "2005-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 64.3382641,
+ "lng": 28.1143371,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kontiomäki",
+ "estacion": "Kontiomäki"
+}

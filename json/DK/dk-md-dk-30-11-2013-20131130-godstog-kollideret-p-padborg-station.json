@@ -1,0 +1,47 @@
+{
+ "id": "dk-md-dk-30-11-2013-20131130-godstog-kollideret-p-padborg-station",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2013/DK 30.11.2013 20131130_Godstog_kollideret_pÃ¥_Padborg_station.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ610-2013-13",
+ "titulo": "Colisión de dos trenes de mercancías en la estación de Padborg (Dinamarca)",
+ "fecha_suceso": "2013-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Padborg",
+  "provincia": null,
+  "pk": "109,7",
+  "linea": "Fredericia-Padborg",
+  "texto": "Extremo sur de la estación de Padborg, desvío 24b, tramo 26 Fredericia-Padborg"
+ },
+ "entidades": [
+  "Banedanmark",
+  "TX Logistik (TXL)",
+  "DB Schenker"
+ ],
+ "resumen": "El 30 de noviembre de 2013 a las 19:42, el tren de mercancías TG 40569 (TX Logistik) se puso en movimiento no intencionado en la vía 2 de la estación de Padborg y colisionó con el tren GD 44788 (DB Schenker) que entraba en la vía 4. El locomotor del TG 40569 fue empujado lateralmente y descarriló, y varios vagones del GD 44788 sufrieron daños y uno descarriló. El maquinista del TG 40569 resultó levemente herido. Los daños totales se estimaron en unos 16 millones de DKK.",
+ "causa_directa": "El tren TG 40569 se puso en movimiento sin intervención del maquinista porque no estaba frenado de forma suficiente mientras esperaba la autorización de salida, dada la pendiente existente en la estación de Padborg.",
+ "causas_sistemicas": "El locomotor del TG 40569 no estaba equipado con un sistema de seguridad compatible con el ATC fijo de la estación de Padborg; la estación tampoco contaba con un sistema de control de tren fijo aprovechable por los sistemas móviles de los trenes. No existía un intercambio formalizado de información relevante para la seguridad entre empresas ferroviarias y el gestor de infraestructura, incluida la información sobre pendientes locales. No se exigía a los trenes el equipamiento con sistemas de control de tren móvil compatibles con la infraestructura fija de la estación.",
+ "recomendaciones": [
+  "[DK-2014 R4] La Autoridad de Transporte (Trafikstyrelsen) evalúe la necesidad de un sistema de control de tren operativo con cobertura de estación, donde exista plena interacción entre sistemas fijos y móviles, de modo que en la estación de Padborg se alcance el mismo nivel de seguridad que en el resto de estaciones de línea larga con sistema de control de tren fijo.",
+  "[DK-2014 R5] La Autoridad de Transporte (Trafikstyrelsen) evalúe la necesidad de una estructura para garantizar el intercambio formalizado de información relevante para la seguridad —incluida la información sobre circunstancias locales como la pendiente en la estación— entre las empresas ferroviarias entre sí y con el gestor de infraestructura."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-11-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.8235559,
+ "lng": 9.3589629,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Padborg",
+ "estacion": "Padborg"
+}

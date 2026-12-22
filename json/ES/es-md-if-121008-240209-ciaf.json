@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-121008-240209-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-121008-240209-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0048/2008",
+ "titulo": "Arrollamiento de peatón en la playa de vías de la estación de Pravia durante maniobras del tren LL-902 de Feve",
+ "fecha_suceso": "2008-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Pravia",
+  "provincia": "Asturias",
+  "pk": "0,287",
+  "linea": "11 Ferrol-Gijón",
+  "texto": "Playa de vías, vía 3, tramo recto entre desvíos A2 y A8, trayecto Pravia-Avilés"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 12 de octubre de 2008, el tren de mercancías LL-902 de Feve realizaba maniobras de formación en la playa de vías de la estación de Pravia cuando arrolló a un hombre de 40 años que caminaba por la caja de la vía 3. El maquinista no percibió la presencia de la víctima hasta escuchar un golpe seco en la parte inferior de una de las locomotoras. La víctima trabajaba en los servicios de limpieza del Ayuntamiento de Pravia y cruzaba habitualmente las vías por un paso vicioso no autorizado.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima, ocupando la vía sin estar autorizado para ello.",
+ "causas_sistemicas": "Existencia de un paso vicioso habitual utilizado por lugareños para cruzar las vías, ausencia de alternativa segura de cruce (el paso superior cercano carece de accesos fáciles desde ambas márgenes), y falta de medidas de protección perimetral en la zona.",
+ "recomendaciones": [
+  "Estudiar, por parte de la autoridad competente, la pertinencia de vallar perimetralmente la zona.",
+  "Valorar la idoneidad de colocar carteles de advertencia de peligro de cruzar las vías.",
+  "Estudiar, por parte de la autoridad competente, la pertinencia de construir un paso a distinto nivel para cruzar de un lado a otro de la población."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

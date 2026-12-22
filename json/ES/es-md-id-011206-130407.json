@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-011206-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-011206-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0054/2006",
+ "titulo": "Arrollamiento de dos personas entre las estaciones de Fuencarral Fuentegrande y Pitis (Madrid)",
+ "fecha_suceso": "2006-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Pitis",
+  "provincia": "Madrid",
+  "pk": "11,907",
+  "linea": "Hortaleza Bifurcación-Pitis",
+  "texto": "Plena vía, tramo Fuencarral Fuentegrande-Pitis, a 493 m del eje del edificio de viajeros de la estación de Pitis"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 1 de diciembre de 2006 a las 18:45, el tren de mercancías nº 57021 de Renfe arrolló a dos personas que transitaban indebidamente por las vías entre las estaciones de Fuencarral Fuentegrande y Pitis, en el pk 11,907 de la línea Hortaleza Bifurcación-Pitis. Una de las víctimas falleció en el acto y la otra resultó herida grave. El tren circulaba a 59 km/h,速度 inferior a la máxima permitida de 80 km/h, y requirió 398 metros de distancia de frenado desde la aplicación del freno de urgencia.",
+ "causa_directa": "Tránsito indebido sobre las vías de ferrocarril por parte de las víctimas, que cruzaban por lugar inadecuado sin utilizar los pasos inferiores disponibles.",
+ "causas_sistemicas": "El tramo no dispone de cerramiento o vallado al discurre por zona rural. En la zona existe un poblado de infraviviendas entre la autopista M-40 y el ferrocarril, y se han identificado varios puntos críticos donde suelen producirse tránsito indebido por las vías.",
+ "recomendaciones": [
+  "ADIF: Estudiar la viabilidad de crear una pasarela peatonal como solución transitoria que salve la carretera de enlace de la autopista M-40 con la avenida Ventisquero de la Condesa y conecte con el camino existente al poblado.",
+  "RENFE: Vallar la vía dado el elevado número de arrollamientos en esta estación; señalizar con paneles informativos el peligro de cruzar la vía e intensificar las labores de vigilancia en este punto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-12-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

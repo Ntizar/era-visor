@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-c02-06r-report-010606",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2006/C02-06R-Report-010606.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C2/2006R",
+ "titulo": "Tren de mercancías choca con tope de vía y descarrilla en Karjaa (Finlandia) el 1 de junio de 2006",
+ "fecha_suceso": "2006-06-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Karjaa",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hanko–Hyvinkää",
+  "texto": "A unos 1,5 km en dirección a Helsinki desde la estación de Karjaa, extremo oriental de la playa de vías, donde se separan las vías en dirección a Helsinki y Hyvinkää. Vía única no electrificada, clase C1."
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "Un tren de mercancías 3046 chocó contra un tope de vía situado al final de una vía de seguridad en Karjaa, Finlandia, el 1 de junio de 2006 a las 10:46. La locomotora descarriló como consecuencia del choque, resultando dañados los bogies, el despejador de obstáculos, el acoplador SA3, mangueras de acoplamiento, barandillas y cajas de conexión, así como el propio tope de vía. El maquinista pasó una señal en posición de parada creyendo erróneamente que tenía autorización para ello, debido a una comunicación deficiente con el operador de mando remoto.",
+ "causa_directa": "El maquinista del tren 3046 pasó la señal P154 en posición de parada sin autorización. Una comunicación deficiente entre el maquinista y el operador remoto contribuyó esencialmente: tras informar el maquinista de una avería de baliza, el operador continuó la misma conversación y concedió a otro tren (3041) la autorización para pasar la señal E159 en rojo, lo que hizo creer al maquinista del 3046 que la autorización era para su tren.",
+ "causas_sistemicas": "Comunicación deficiente entre el operador remoto y el maquinista: el operador emitió la notificación Jt para el tren 3041 como continuación lógica de la conversación con el maquinista del 3046, sin llamar previamente al tren 3041 ni utilizar designaciones formales. El maquinista no repitió para qué tren se concedía la autorización ni advirtió por el número del indicador que la autorización era para E159 y no para P154.",
+ "recomendaciones": [
+  "Se recuerda la importancia de la comunicación formal conforme a la Reglamentación de Seguridad Ferroviaria (Jt): deben utilizarse las designaciones de las unidades y los mandatos y órdenes emitidos deben ser repetidos por el receptor."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-06-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

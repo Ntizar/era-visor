@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2018-0009-5-zj-alairva-06-01-18-szentl-rinc",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-0009-5_zj_alairva 06-01-18, Szentlőrinc.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0009-5",
+ "titulo": "Evento ferroviario inesperado en la estación de Szentlőrinc: tren de mercancías cortó un desvío tras establecimiento erróneo de vía",
+ "fecha_suceso": "2018-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Szentlőrinc",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Szentlőrinc, vía n.º VI a vía n.º VII, Hungría"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "RailCargoHungaria Zrt."
+ ],
+ "resumen": "El 6 de enero de 2018, en la estación de Szentlőrinc, el tren de mercancías n.º 85829 (25 vagones vacíos, 679 t) fue autorizado a salir desde una vía incorrecta (vía VII en lugar de vía VI). El regulador de circulación designó erróneamente la ruta de salida y los agujaseros establecieron los desvíos sin cuestionar la orden. El maquinista percibió la posición incorrecta del desvío n.º 14 e inició un frenado de emergencia, pero el bogie delantero de la locomotora cortó el desvío. No hubo fallecidos ni heridos graves, ni daños materiales significativos.",
+ "causa_directa": "El regulador de circulación y los agujaseros no advirtieron la situación de vías distinta de la habitual; se aceptó sin duda el itinerario señalado erróneamente, y la instrucción de la habilitación entre el regulador de circulación exterior y el regulador de circulación no fue precisa.",
+ "causas_sistemicas": "La desviación inesperada respecto a la estabilidad de la tecnología de la estación (salida del tren desde una vía distinta de la habitual) desempeñó un papel significativo. El aparato de enclavamiento de la estación no es adecuado para la visualización de la ocupación de vías.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0331108,
+ "lng": 17.9907595,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szentlőrinc",
+ "estacion": "Szentlőrinc"
+}

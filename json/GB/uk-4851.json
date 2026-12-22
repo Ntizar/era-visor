@@ -1,0 +1,51 @@
+{
+ "id": "uk-4851",
+ "pais": "GB",
+ "erail_id": "UK-4851",
+ "md_es": "md-es/UK/2015/UK 01.08.2015 Inv-2.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2016",
+ "titulo": "Colisión de un tren de mercancías con otro detenido cerca de Logan, East Ayrshire (Escocia)",
+ "fecha_suceso": "2015-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "New Cumnock",
+  "provincia": "East Ayrshire",
+  "pk": "52 millas 140 yardas",
+  "linea": "Glasgow South Western (Carlisle–Glasgow vía Dumfries), tramo New Cumnock–Auchinleck",
+  "texto": "Vía principal de bajada entre New Cumnock y Auchinleck, milla 52 y 140 yardas (referencia cero en la antigua estación de Glasgow Bridge Street), unas 3 millas (4,8 km) al norte de New Cumnock, dentro de una posesión y área de trabajo; curva a la derecha de unos 790 m de radio"
+ },
+ "entidades": [
+  "Network Rail",
+  "Rail Accident Investigation Branch (RAIB)",
+  "Office of Rail and Road",
+  "RSSB"
+ ],
+ "resumen": "El 1 de agosto de 2015, sobre las 11:04 h, el tren de mercancías 6K07 entró en una posesión y área de trabajo en New Cumnock, autorizado por el personal de ingeniería a recorrer unas 3 millas (4,8 km) hasta el inicio de un sitio de renovación de vía cerca de Logan y detenerse detrás del tren 6K06, que esperaba para entrar en dicho sitio. Sobre las 11:11 h, el tren 6K07 colisionó con la parte trasera del tren detenido a 28 mph (45 km/h). No hubo heridos, pero descarrilaron la locomotora y siete vagones del tren en movimiento y once vagones del tren detenido, con daños importantes en el material rodante y daños sustanciales en la vía de ambas líneas; un vagón quedó atravesando una carretera secundaria.",
+ "causa_directa": "El tren en movimiento circulaba demasiado rápido para poder detenerse antes de alcanzar la parte trasera del tren detenido cuando su maquinista lo avistó por primera vez. El movimiento no se realizó a la velocidad predeterminada de 5 mph (8 km/h) ni «a precaución», como exigen las normas ferroviarias, y el maquinista creía que el tren detenido estaba más lejos de lo que realmente estaba.",
+ "causas_sistemicas": "Factor subyacente: los maquinistas frecuentemente no cumplen las normas que obligan a realizar los movimientos dentro de un área de trabajo a no más de 5 mph (8 km/h) o «a precaución». Además, no se alcanzó una comprensión clara del punto donde debía detenerse el tren 6K07 y los trenes operaban en un área de trabajo mucho más extensa que el sitio real de renovación de vía; problemas ya identificados en investigaciones anteriores (Badminton, Leigh-on-Sea, Arley, Kitchen Hill) cuyas recomendaciones seguían sin implementarse íntegramente.",
+ "recomendaciones": [
+  "A las empresas operadoras de mercancías: supervisar a los maquinistas cuando conducen trenes en posesiones y áreas de trabajo.",
+  "A las empresas operadoras de mercancías: implantar a corto plazo un método de registro formal de la información transmitida a los maquinistas sobre los movimientos de tren en posesiones y áreas de trabajo.",
+  "A las empresas operadoras de mercancías: implantar a largo plazo un método de registro formal de la información transmitida a los maquinistas sobre los movimientos de tren en posesiones y áreas de trabajo.",
+  "A las empresas operadoras de mercancías: investigar las prácticas de conducción de trenes de mercancías en posesiones y áreas de trabajo durante largas distancias a 5 mph (8 km/h) u otras velocidades lentas y adoptar medidas para corregir los problemas identificados.",
+  "Consejo urgente de seguridad (6 de agosto de 2015) a Network Rail y a las empresas operadoras de mercancías: revisar con urgencia la adecuación de los procedimientos vigentes para controlar el movimiento de trenes dentro de emplazamientos de trabajo y ocupaciones, e implementar de forma oportuna las recomendaciones 1 y 2 del informe RAIB 12/2013 (Arley), en particular las partes 1b y 2ai."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La industria ferroviaria denominó la localización «Logan», aunque la localidad de ese nombre está a unas 2,5 millas (3,5 km); la RAIB mantuvo esa referencia por coherencia. Puntos de aprendizaje: proporcionar a los maquinistas toda la información necesaria para movimientos seguros en posesiones y áreas de trabajo; informarles antes de iniciar el servicio sobre cómo y cuándo serán relevados; y que el personal de ingeniería dé instrucciones cara a cara cuando sea seguro y viable. Informe publicado en julio de 2016.",
+ "fecha": "2015-08-01",
+ "titulo_erail": "Trains collision, 01-08-15, Logan, East Ayreshire, Scotland (United Kingdom)",
+ "ubicacion_erail": "Logan, East Ayreshire, Scotland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4022358,
+ "lng": -4.1833546,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "New Cumnock",
+ "estacion": "New Cumnock"
+}

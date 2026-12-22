@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-10-10-2014-samenvatting-schaerbeek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2014/BE 10.10.2014 samenvatting_Schaerbeek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión frontal entre dos trenes de NMBS en Schaarbeek el 10 de octubre de 2014",
+ "fecha_suceso": "2014-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Schaarbeek",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 25 / línea 27",
+  "texto": "Vía B de la línea 25, desvío a vía B de la línea 27 por obras en conexión Norte-Sur; punto de cruce 33L"
+ },
+ "entidades": [
+  "NMBS",
+  "Infrabel"
+ ],
+ "resumen": "El 10/10/2014, el tren de viajeros E3340 (Essen–Bruselas-Sur) superó un semáforo cerrado (doble amarillo) a 116 km/h en la zona de Schaarbeek. El tren circulaba desviado a la vía B de la línea 27 debido a obras planificadas en la conexión Norte-Sur. El equipo TBL1+ activó el freno de emergencia automático al detectar velocidad excesiva (118 km/h), pero el tren no logró detenerse antes del semáforo cerrado T-M.8 y el punto de cruce 33L. El incidente no cumple con la definición de accidente grave ni de accidente según la normativa.",
+ "causa_directa": "El maquinista del tren E3340 observó el semáforo restrictivo (doble amarillo) pero mantuvo la tracción sin frenar, superando posteriormente el semáforo cerrado a alta velocidad (116 km/h). A pesar de la activación automática del freno de emergencia por el sistema TBL1+, la distancia de frenado disponible (300 m) no fue suficiente para detener el tren antes del semáforo.",
+ "causas_sistemicas": "Limitaciones conocidas del sistema TBL1+: no excluye la posibilidad de alcanzar el punto peligroso, la distancia de 300 m entre balizamiento y semáforo no está adaptada a la distancia de frenado de los trenes de mercancías, no todos los semáforos están equipados con TBL1+, y TBL1+ no es obligatorio. La fatiga del maquinista como factor humano relevante, agravada por organizaciones de turnos atípicas que interfieren con el reloj biológico. Problemas de comunicación en la gestión de la evacuación de pasajeros tras el incidente. Ausencia de un sistema de gestión del riesgo de fatiga en las empresas ferroviarias.",
+ "recomendaciones": [
+  "Implantar un sistema para alentar a los empleados de la empresa ferroviaria y del gestor de infraestructura a informar sobre comportamientos temerarios e imprudentes dentro de su propia empresa.",
+  "Que la Autoridad de Seguridad supervise: los intercambios entre el gestor de infraestructura y las empresas ferroviarias permitan una mejor coordinación de la implantación del ETCS; los intercambios se basen en análisis de seguridad y estudios de riesgo; en ausencia de determinadas investigaciones, estas se lleven a cabo.",
+  "Que el Organismo de Investigación, a través del sistema de gestión de la seguridad de las empresas ferroviarias, imponga una gestión continua de los riesgos de seguridad provocados por la fatiga de los maquinistas de tren, en particular mediante una gestión multidimensional de los horarios de trabajo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-10-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.878395,
+ "lng": 4.3784579,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schaerbeek - Schaarbeek",
+ "estacion": "Schaerbeek - Schaarbeek"
+}

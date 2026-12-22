@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-26-08-2016-611-2016-247-personp-k-rsel-p-v-rl-se-station-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2016/DK 26.08.2016 611-2016-247 PersonpÃ¥kÃ¸rsel pÃ¥ VÃ¦rlÃ¸se station (26.08.2016).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 611-2016-247",
+ "titulo": "Atropello de un pasajero por un tren en la estación de Værløse",
+ "fecha_suceso": "2016-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Værløse",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén de la estación de Værløse (Værløse T), sentido de salida del tren 50145"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El 26 de agosto de 2016, aproximadamente a las 15:37, un joven pasajero bajó del tren 50145 en la estación de Værløse con su bicicleta. Inmediatamente después de la salida del tren, el pasajero cayó en el andén y fue golpeado por el tren en circulación, sufriendo lesiones graves en la cabeza y una pierna que le causaron la muerte. Los testigos describieron al pasajero como confundido o mareado antes de caer. No ha sido posible determinar la causa exacta de la caída, y no existe informe de autopsia.",
+ "causa_directa": "No ha sido posible determinar por qué el pasajero cayó en el andén; no existe informe de autopsia que pudiera contribuir a explicar la caída.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes decidió no realizar investigaciones adicionales al considerar que no conducirían a recomendaciones preventivas ni pondrían de manifiesto circunstancias de importancia significativa para la seguridad ferroviaria (Ley de ferrocarriles § 83). La policía considera el accidente una caída.",
+ "fecha": "2016-08-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.7824512,
+ "lng": 12.3719152,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Værløse",
+ "estacion": "Værløse"
+}

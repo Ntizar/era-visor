@@ -1,0 +1,51 @@
+{
+ "id": "cz-520",
+ "pais": "CZ",
+ "erail_id": "CZ-520",
+ "md_es": "md-es/CZ/2008/DI_Studenka_Report-08082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2566/2008/DI",
+ "titulo": "Colisión del tren EC 108 con obstáculo (estructura caída de puente) en la estación de Studénka, República Checa",
+ "fecha_suceso": "2008-08-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Studénka",
+  "provincia": "Moravia y Silesia",
+  "pk": "243,576",
+  "linea": "Bohumín – Přerov",
+  "texto": "Estación de Studénka, vía n.º 101, sector de la estación de mercancías, pk 243,576"
+ },
+ "entidades": [
+  "Správa železnicni dopravni cesty, státní organizace (SŽDC)",
+  "České dráhy, a. s.",
+  "Tratova strojni spolecnost, a. s.",
+  "Kraj de Moravia y Silesia"
+ ],
+ "resumen": "El 8 de agosto de 2008 a las 10:30:27 (hora local), el tren Eurocity n.º 108 Comenius colisionó con un obstáculo en la vía n.º 101 de la estación de Studénka, consistente en la estructura derrumbada del puente de carretera n.º 464-014 sobre la línea. La colisión provocó el descarrilamiento de la locomotora y 7 vagones, que chocaron además con un tren de mercancías detenido. El suceso dejó 7 fallecidos y 88 heridos, con un coste total de 62.458.840,11 CZK. La causa directa fue la alteración del gálibo de las vías por la caída de la estructura del puente justo antes de la llegada del tren.",
+ "causa_directa": "Alteración de la sección de paso de las vías n.º 101 a 105b en el sector de la estación de mercancías de Studénka debido a la aparición repentina de un obstáculo en la vía: la estructura derrumbada del puente viario n.º 464-014, sin respetarse las condiciones para la realización de la obra indicadas en la decisión de autorización emitida por el Ayuntamiento de Bílovec.",
+ "causas_sistemicas": "No se establecieron condiciones eficaces que eliminen los riesgos de seguridad derivados de las influencias mutuas entre las actividades constructivas de la reconstrucción del puente y las vías y el transporte ferroviario en explotación, en el marco de las actuaciones previas a la emisión de la decisión de autorización de la obra.",
+ "recomendaciones": [
+  "Dirigida a Drazni urad (autoridad nacional de seguridad): garantizar que durante el procedimiento de construcción se realice el análisis de las influencias de las actividades de construcción sobre la vía explotada y el transporte ferroviario, y viceversa.",
+  "Dirigida a Drazni urad: vincular la segunda emisión del consentimiento para la construcción al establecimiento de condiciones eficaces que eliminen los riesgos derivados del análisis anterior.",
+  "Dirigida a Drazni urad: condicionar la ejecución de obras con mayor nivel de riesgo a la presencia de un inspector autorizado con comunicación telefónica directa con la persona que dirige el tráfico ferroviario para solicitar la parada inmediata del tráfico en caso de peligro inminente.",
+  "Dirigida a Drazni urad: adoptar una medida propia para garantizar la realización de la recomendación dirigida a SŽDC también para otros gestores de infraestructura en la República Checa.",
+  "Dirigida a SŽDC, s.o.: al establecer la comunicación telefónica directa desde el lugar de la obra con la persona que dirige el tráfico ferroviario, garantizar que dicha persona tenga el dispositivo de comunicación a su alcance de forma permanente y que pueda adoptar inmediatamente medidas adecuadas para garantizar la explotación segura del tráfico ferroviario."
+ ],
+ "fallecidos": 7,
+ "heridos_graves": 88,
+ "notas": null,
+ "fecha": "2008-08-08",
+ "titulo_erail": "Trains collision with an obstacle, 08/08/2008, Studenka station, track No. 101, km 243,576 (Czech Republic)",
+ "ubicacion_erail": "Studenka station, track No. 101, km 243,576",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7075635,
+ "lng": 18.066607,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Studénka",
+ "estacion": "Studénka"
+}

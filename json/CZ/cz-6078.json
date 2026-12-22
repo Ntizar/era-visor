@@ -1,0 +1,42 @@
+{
+ "id": "cz-6078",
+ "pais": "CZ",
+ "erail_id": "CZ-6078",
+ "md_es": "md-es/CZ/2019/CZ-6078_DP_Olomouc.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3215/2019/DI",
+ "titulo": "Circulación incontrolada de tranvía línea 2 y colisión con camión estacionado en la calle 1. máje de Olomouc",
+ "fecha_suceso": "2019-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "parada U Dómu",
+  "provincia": "Olomouc",
+  "pk": "4,648",
+  "linea": "línea n.º 2 (dirección Neředín)",
+  "texto": "Vía de tranvía en término municipal de Olomouc, tramo por vía pública de la calle 1. máje, parada U Dómu. Inicio de circulación no asegurada en pk 4,6389; lugar de colisión en pk 4,607."
+ },
+ "entidades": [
+  "Dopravní podnik města Olomouce, a. s.",
+  "Drážní inspekce",
+  "Krnovské opravny a strojírny, s. r. o."
+ ],
+ "resumen": "El 25 de agosto de 2019 a las 5:50 h, un tranvía de la línea n.º 2, servicio 1, operado por DPMO, a. s., experimentó una circulación no asegurada (espontánea) y posteriormente incontrolada en el sentido de la pendiente de la vía en la calle 1. máje de Olomouc. El vehículo colisionó con un camión Iveco Daily estacionado indebidamente en la calzada, causando un daño total de 1 300 Kč sin fallecidos ni heridos. La causa principal fue el fallo del freno de disco mecánico-electrohidráulico tipo EVO combinado con la desactivación errónea del freno de emergencia (frenos de riel) por parte del conductor.",
+ "causa_directa": "No funcionamiento del freno de disco mecánico-electrohidráulico tipo EVO (cuya causa técnica no pudo determinarse inequívocamente) y desactivación del freno de emergencia (frenos de riel) mediante el conmutador «INTERRUPTOR DE MANDO» por el conductor, que erróneamente creía que al desactivar el mando el vehículo quedaría asegurado contra el movimiento.",
+ "causas_sistemicas": "Ausencia de un procedimiento para asegurar el material rodante detenido contra el movimiento (movimiento espontáneo en dirección de la pendiente) tras el fallo previo del freno de disco mecánico-electrohidráulico. Además, DPMO no explotó la infraestructura ni el transporte según las reglas vigentes, no notificó sin demora el suceso a la Inspección Ferroviaria y realizó cambios irreversibles en el lugar del suceso y en el propio vehículo antes de recibir el consentimiento de la DI.",
+ "recomendaciones": [
+  "A la Drážní úřad (Autoridad Ferroviaria Checa): modificar la conexión de los disyuntores FA11 y FA13 y del mando de los frenos electromagnéticos de riel en todos los tranvías tipo EVO (EVO 1 y EVO 2) con conexión según condiciones técnicas vigentes desde 10/05/2017, de modo que los frenos de riel puedan activarse también con el mando apagado (con baterías encendidas).",
+  "A la Drážní úřad (Autoridad Ferroviaria Checa): equipar todos los tranvías tipo EVO (EVO 1 y EVO 2) con medios mecánicos de aseguramiento contra el movimiento, p. ej. cuñas de bloqueo, para el caso de que el freno de disco mecánico-electrohidráulico no produzca efecto de frenado suficiente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-08-25",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 25-08-19, Olomouc, 1. máje street (Czech Republic)",
+ "ubicacion_erail": "Olomouc, 1. máje street",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

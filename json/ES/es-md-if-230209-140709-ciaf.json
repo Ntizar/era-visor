@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-230209-140709-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-230209-140709-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0013/2009",
+ "titulo": "Descarrilamiento del tren de viajeros 6500 de Feve entre el apeadero de Ozanes y la estación de Soto Dueñas (Asturias)",
+ "fecha_suceso": "2009-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Soto Dueñas",
+  "provincia": "Asturias",
+  "pk": "378,130",
+  "linea": "21 Oviedo Santander",
+  "texto": "Plena vía, en curva hacia la izquierda (radio 120 m), entre el apeadero de Ozanes y la estación de Soto Dueñas, sentido Arriondas–Soto Dueñas, tramo trayecto Arriondas – Soto Dueñas"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 23 de febrero de 2009 a las 12:30 h, el tren de viajeros 6500 de Feve, procedente de Santander con destino Oviedo, descarrila al P.K. 378,130, situado entre el apeadero de Ozanes y la estación de Soto Dueñas, en la línea 21 Oviedo Santander. El tren entró en una curva con limitación permanente de velocidad a 40 km/h a una velocidad de 77,56 km/h, produciéndose el descarrilamiento. Resultaron 14 heridos (13 viajeros y 1 agente comercial), sin víctimas mortales. La circulación se interrumpió desde las 12:30 hasta las 17:35 h.",
+ "causa_directa": "El maquinista del tren 6500 tomó la curva a una velocidad superior a la permitida (77,56 km/h frente al límite de 40 km/h), lo que produjo el descarrilamiento del tren.",
+ "causas_sistemicas": "La distracción del maquinista por problemas de nitidez en la pantalla de conducción debidos al reflejo solar, lo que le dificultó reconocer una alarma y le apartó momentáneamente la atención de la conducción, impidiendo reducir la velocidad a tiempo para la curva.",
+ "recomendaciones": [
+  "Revisar los programas de reciclaje del personal de conducción, de manera que se haga especial énfasis en las actitudes y comportamientos que son fuentes de riesgos. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-02-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "uk-190",
+ "pais": "GB",
+ "erail_id": "UK-190",
+ "md_es": "md-es/UK/2006/070130_R032007_Haymarket_14012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2007",
+ "titulo": "Movimiento no autorizado de un tren y posterior descarrilamiento en Haymarket, Edimburgo",
+ "fecha_suceso": "2006-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Haymarket",
+  "provincia": "Edimburgo",
+  "pk": null,
+  "linea": "Línea entre Haymarket East Junction y Curriehill (Midcalder)",
+  "texto": "Empalme Haymarket East Junction, a unos 300 m al oeste de la estación de Haymarket. Tren de balasto desviado a la línea sur de Edimburgo-Glasgow de sentido descendente tras cruzar puntos diamante."
+ },
+ "entidades": [
+  "Network Rail",
+  "English Welsh & Scottish Railway (EWS)",
+  "Scotweld Employment Services Ltd"
+ ],
+ "resumen": "Durante trabajos de ingeniería en la línea entre el cruce Haymarket East Junction y Curriehill, un tren cargado con balasto gastado abandonó la posesión sin autorización del telegrafista y circuló por una línea abierta al tráfico. Al llegar al empalme Haymarket East Junction se desvió hacia una vía por la que se aproximaba un tren de pasajeros, deteniéndose en la estación de Haymarket. Un segundo tren de viajeros fue detenido gracias a la actuación del telegrafista. Posteriormente, durante las pruebas de frenos para retirar el tren, un vagón descarriló sobre unas agujas dañadas. No hubo heridos ni daños en el tren.",
+ "causa_directa": "El maquinista del tren de balasto abandonó la posesión sin obtener la autorización del telegrafista. El descarrilamiento posterior se produjo porque un montador realizó una prueba de frenos mientras el tren estaba detenido sobre unas agujas dañadas durante el primer incidente.",
+ "causas_sistemicas": "Deficiente nivel de comunicación entre telegrafista, maquinista, PICOP y asistente del PICOP; normas complejas del módulo T3 del Libro de Reglas sobre protección de posesiones; personal que no comprendió o aplicó correctamente los requisitos del módulo T3; cambio tardío en los límites de la posesión; maquinista que no aplicó correctamente el módulo T11; no se detuvieron los trenes en la línea abierta antes de autorizar el movimiento; confusión sobre el papel del asistente del PICOP; problemas de formación y evaluación de competencia; planificación que no identificó la necesidad de procedimientos especiales de protección.",
+ "recomendaciones": [
+  "RSSB, en colaboración con los miembros del Grupo Ferroviario, debería llevar a cabo una revisión urgente de los módulos T3 y T11 del Libro de Normas para proporcionar claridad en los requisitos de protección de las posesiones, incluyendo definición más clara de responsabilidades, énfasis en colocar la protección en el enfoque de la última señal e insistencia en distancia mínima de separación.",
+  "Network Rail debería revisar los componentes adecuados de su sistema de gestión de la competencia para garantizar que los PICOP y los telegrafistas comprendan plenamente los módulos T3 y T11 del Libro de Normas.",
+  "Network Rail debería revisar las disposiciones de planificación de las posesiones para garantizar que existe un proceso que compruebe que la ubicación y el tipo de protección cumplen los requisitos del Libro de Normas, y que siempre que sea posible la extensión de la posesión permita colocar la protección con detonadores en el enfoque de la señal que protege cualquier punto o cruce más allá de la posesión."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-14",
+ "titulo_erail": "Train derailment, 14/01/2006, Haymarket, Edinburgh (United Kingdom)",
+ "ubicacion_erail": "Haymarket, Edinburgh",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "lat": 55.9459752,
+ "lng": -3.2171336,
+ "metodo_geo": "poblacion_osm",
+ "geo_nota": "Haymarket"
+}

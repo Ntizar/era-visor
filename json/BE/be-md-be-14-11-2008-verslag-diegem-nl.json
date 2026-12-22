@@ -1,0 +1,43 @@
+{
+ "id": "be-md-be-14-11-2008-verslag-diegem-nl",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2008/BE 14.11.2008 verslag_Diegem_nl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de pasajeros y un tren de obras en Diegem, línea 36, Bélgica",
+ "fecha_suceso": "2008-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Diegem",
+  "provincia": null,
+  "pk": "7520",
+  "linea": "L.36 Schaerbeek–Lovaina",
+  "texto": "Aguja 27AD, bifurcación Diegem Este, vía A de la línea 36"
+ },
+ "entidades": [
+  "Infrabel",
+  "TUC-Rail"
+ ],
+ "resumen": "El 14 de noviembre de 2008 se produjo una colisión entre el tren de obras ES Z91921 y el tren de pasajeros E3754 en la aguja 27AD de la bifurcación Diegem Este, en la línea 36 que conecta Schaerbeek con Lovaina. El tren de obras circulaba en sentido contrario por la vía A tras superar la señal RZ-D.9, habiéndose modificado incorrectamente la delimitación de la puesta fuera de servicio durante los trabajos nocturnos planificados. El conductor del E3754 aplicó el freno de emergencia a 157 m de la aguja pero no pudo evitar la colisión, que se produjo a unos 25 km/h. Resultaron ligeramente heridas 3 personas del tren de pasajeros y 4 empleados de Infrabel del tren de obras.",
+ "causa_directa": "El agente de servicio permanente emitió incorrectamente la orden al responsable de la locomotora ES sobre la delimitación modificada de la vía puesta fuera de servicio, y ningún miembro transmitió la nueva delimitación al conductor del tren de obras, que circuló en sentido contrario por una vía que debía estar cerrada al tráfico normal.",
+ "causas_sistemicas": "Problema de comunicación entre el agente de servicio permanente y el responsable de la locomotora ES. Error grave contra las prescripciones al modificar las delimitaciones de la vía puesta fuera de servicio sin restablecerla previamente (según circular de 17/09/1995, la vía debe volver a ponerse en servicio antes de reconfigurar las delimitaciones). Fallo en la investigación del envío del tren 1504 tras informarse al bloque de que no debían enviarse trenes por la vía A.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.8900032,
+ "lng": 4.445673,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Diegem",
+ "estacion": "Diegem"
+}

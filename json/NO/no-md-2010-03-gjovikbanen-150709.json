@@ -1,0 +1,41 @@
+{
+ "id": "no-md-2010-03-gjovikbanen-150709",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-03 Gjovikbanen-150709.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/03",
+ "titulo": "Colisión en paso a nivel de Viken en la línea de Gjøvik, atropello mortal, tren 210",
+ "fecha_suceso": "2009-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "122,480",
+  "linea": "Línea de Gjøvik",
+  "texto": "Paso peatonal de Viken, km 122,480, entre Gjøvik y Raufoss, señal previa a la señal principal de entrada A de la estación de Gjøvik"
+ },
+ "entidades": [
+  "NSB Gjøvikbanen AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 15 de julio de 2009 a las 09:40, una persona fue atropellada y falleció en el paso peatonal a nivel de Viken, en el km 122,480 de la línea de Gjøvik. El tren de pasajeros 210 circulaba a 70 km/h cuando la persona comenzó a cruzar la vía sin atender al tren, pese a las señales acústicas y la aplicación del freno de emergencia por parte de la maquinista. El paso a nivel presentaba un elevado número de incidentes registrados (15 en el periodo de explotación). La investigación se centró en cómo la planificación urbanística municipal no había captado el aumento progresivo del tráfico peatonal en torno a este paso a nivel.",
+ "causa_directa": "Una persona caminó hacia la vía y cruzó el paso a nivel sin prestar atención al tren que se aproximaba, a pesar de las señales acústicas emitidas por la maquinista y la aplicación del freno de emergencia.",
+ "causas_sistemicas": "Los planes de ordenación del territorio municipales no capturaron la visión global de los cambios en el tráfico peatonal en las zonas adyacentes a la vía. No existían sistemas formalizados para detectar y registrar el aumento del volumen de tráfico en pasos a nivel como consecuencia del desarrollo urbano. Jernbaneverket carecía de mecanismos para recibir información sobre los cambios de uso del suelo en las proximidades de la trazada ferroviaria. Los análisis ROS municipales dependían de competencias técnicas insuficientes.",
+ "recomendaciones": [
+  "Recomendación JB nº 2010/06T: Al Ministerio de Transportes, que se asegure de que las autoridades responsables revisen y formalicen las herramientas de análisis de los municipios con miras a hacerlas complementarias y suficientes para detectar el cuadro de riesgo global de los cambios propuestos en el entorno del ferrocarril.",
+  "Recomendación carretera nº 2007/22T (repetida): Al Ministerio de Medio Ambiente, que evalúe los criterios de validez de un plan de regulación de modo que se garantice la seguridad en el uso de los terrenos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10568-2024-326-statement-aarhus-personp-k-rsel-22-06-2024",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2024/dk-10568 - 2024-326 statement aarhus personpåkørsel (22-06-2024).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-326",
+ "titulo": "Atropello mortal de peatón por tranvía de Aarhus Letbane en Nørrebrogade, Aarhus",
+ "fecha_suceso": "2024-06-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Nørreport",
+  "provincia": null,
+  "pk": "204,5",
+  "linea": "Aarhus Letbane",
+  "texto": "Nørrebrogade dirección norte, frente a Kirkegårdsvej, a unos 200 m después de la parada Nørreport. Trazado propio en paralelo entre los cuatro carriles de circulación."
+ },
+ "entidades": [
+  "Aarhus Letbane",
+  "Keolis"
+ ],
+ "resumen": "Un hombre de edad avanzada fue atropelado y falleció al cruzar Nørrebrogade en Aarhus frente al tranvía de la línea ligera Aarhus Letbane. La persona caminaba lentamente, ligeramente encorvada y con las manos a la espalda, sin reaccionar al claxon del tranvía ni al del autobús urbano que circulaba en paralelo. El conductor activó el freno de emergencia cuando el atropello ya era inevitable; el tranvía se detuvo 4 segundos y 25 metros después. La Comisión decidió no ampliar la investigación al no considerar que se derivarían recomendaciones de seguridad preventivas.",
+ "causa_directa": "Un peatón cruzó la calzada de Nørrebrogade y entró en la zona de espacio libre del trazado del tranvía sin reaccionar al claxon, siendo alcanzado por el lateral derecho del frontal del vehículo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación de Accidentes cerró la investigación conforme al §83 de la Ley Ferroviaria danesa, sin formular recomendaciones de seguridad.",
+ "fecha": "2024-06-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6838484,
+ "lng": 12.5727632,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nørreport",
+ "estacion": "Nørreport"
+}

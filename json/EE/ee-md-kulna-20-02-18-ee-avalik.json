@@ -1,0 +1,49 @@
+{
+ "id": "ee-md-kulna-20-02-18-ee-avalik",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2018/Kulna 20.02.18 EE avalik.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R200218",
+ "titulo": "Colisión camión-tren de pasajeros en el paso a nivel pasivo de Kulna, condado de Harju, Estonia",
+ "fecha_suceso": "2018-02-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kulna",
+  "provincia": "Harju",
+  "pk": "73,208",
+  "linea": "Riisipere – Tallin",
+  "texto": "Paso a nivel rural pasivo no automatizado entre las estaciones de Keila y Vasalemma, pk 73,208. Coordenadas GPS: 59°17'8,7'' N, 24°21'9,7'' E"
+ },
+ "entidades": [
+  "AS Eesti Raudtee",
+  "AS Eesti Liinirongid (Elron)"
+ ],
+ "resumen": "Un camión Scania con semirremolque Kraker cargado con musgo colisionó con el tren de pasajeros n.º 0522 en el paso a nivel pasivo de Kulna el 20 de febrero de 2018 a las 08:29. El conductor del camión, en estado de embriaguez confirmado médicamente, no percibió la aproximación del tren por centrarse en las condiciones de la calzada tras el tratamiento antideslizante. La colisión provocó el descarrilamiento de los tres vagones del tren eléctrico Stadler Flirt. El tráfico ferroviario se detuvo durante 52 horas y 36 minutos, cancelándose 54 trenes.",
+ "causa_directa": "Error humano del conductor del vehículo, que en estado de embriaguez confirmado médicamente se centró en las condiciones invernales de la vía y no pudo cambiar a tiempo su atención hacia el tren que se aproximaba, colisionando con él.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Administración de Carreteras: instalar junto con la señal de advertencia adicional 125 «Cruce ferroviario a la vista», en el mismo poste, la señal de advertencia 112 «Cruce ferroviario sin barrera».",
+  "A la Administración de Carreteras: instalar en el cruce ferroviario de Kulna, al salir del camino forestal, la señal de tráfico de restricción de velocidad obligatoria.",
+  "A la Autoridad de Supervisión Técnica: elaborar propuestas dirigidas al Ministerio de Economía y Comunicaciones para elevar el estatus de la comisión de supervisión de los cruces ferroviarios mediante el aumento de sus competencias y funciones.",
+  "A la Autoridad de Supervisión Técnica: recomendar a AS Eesti Raudtee que incluya en su lista de prioridades la instalación de señalización luminosa automática para el cruce ferroviario de Kulna.",
+  "A la Autoridad de Supervisión Técnica: instruir a AS Eesti Raudtee para que revise los principios de gestión documental, a fin de garantizar la armonización del contenido de los distintos sistemas de datos en un plazo razonable."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-02-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.2862046,
+ "lng": 24.3542084,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kulna",
+ "estacion": "Kulna"
+}

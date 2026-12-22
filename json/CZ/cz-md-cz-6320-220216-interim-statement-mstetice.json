@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-6320-220216-interim-statement-mstetice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2020/CZ-6320 - 220216_Interim_statement_Mstetice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Salida de vía y descarrilamiento de composición en vía privada Keraclay Nehvizdy, colisión con automóvil y edificio en estación Mstětice",
+ "fecha_suceso": "2020-08-14",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mstětice",
+  "provincia": null,
+  "pk": "1,306",
+  "linea": "Keraclay Nehvizdy (vía privada)",
+  "texto": "Vía privada Keraclay Nehvizdy, pk 1,306, a las 9:02 h; los vehículos descendieron hacia la estación de enlace Mstětice, donde impactaron en paso a nivel P3613, edificio de señalización St. 1 y poste de línea de contacto"
+ },
+ "entidades": [
+  "Inspección Ferroviaria (Drážní inspekce)"
+ ],
+ "resumen": "El 14 de agosto de 2020 a las 9:02 h, una composición de 32 vehículos ferroviarios estacionados previamente en la vía privada Keraclay Nehvizdy salió de forma descontrolada de dicha vía. Siete vehículos descarrilaron a través de un desvío de seguridad, tras lo cual la composición colisionó con un automóvil en el paso a nivel abierto P3613, con el edificio de la señalización St. 1 y con un poste de la línea de contacto en la estación Mstětice. La Inspección Ferroviaria checa está investigando las causas del suceso.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "ID del suceso: CZ-6320. Se ha elaborado un borrador del informe de investigación.",
+ "fecha": "2020-08-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1360055,
+ "lng": 14.6896115,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mstětice",
+ "estacion": "Mstětice"
+}

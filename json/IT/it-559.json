@@ -1,0 +1,46 @@
+{
+ "id": "it-559",
+ "pais": "IT",
+ "erail_id": "IT-559",
+ "md_es": "md-es/IT/2008/Recommendations-EN-01092008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Recomendaciones sobre protección de patios de vías ferroviarios tras accidente del 01/09/2008",
+ "fecha_suceso": "2008-09-01",
+ "tipo_informe": "relacion",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "IPC"
+ ],
+ "resumen": "Extracto de un informe de investigación de un accidente ocurrido el 01/09/2008, centrado en las recomendaciones relativas a la protección de los patios de vías ferroviarios. Se propone la adopción general del sistema de conmutación de vías activado simultáneamente con intervalos de tiempo. También se abordan medidas adicionales de seguridad para casos en que se mantenga la liberación de vías mediante señalización, como el número mínimo y máximo de agentes, el tiempo de seguridad, sistemas de advertencia automática y la formación del personal.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Iniciar y llevar a término un proceso de modificación de las normas relativas a la protección de los patios de vías ferroviarios, adoptando el sistema de conmutación de vías activado simultáneamente con los intervalos de tiempo.",
+  "Examinar las obras que se realizan en la estación, contemplando hoy la ausencia de despachador de trenes en muchas estaciones (cuestión que la IPC debería abordar).",
+  "Determinar el número mínimo de personas que deben encargarse exclusivamente de la protección del patio de vías; un único agente podría resultar insuficiente incluso con buena visibilidad cuando los trenes circulan en ambos sentidos.",
+  "Establecer el número máximo de personas empleadas en labores de protección; más allá de cierto número no debería activarse el esquema de protección mediante señalización, para evitar complicaciones y errores humanos.",
+  "Determinar el tiempo de seguridad, incluyendo la discrecionalidad en el empleo del espacio de seguridad y el valor del tiempo total mínimo de seguridad.",
+  "Evaluar la posibilidad de disponer de sistemas y equipos de advertencia automática para proteger el patio de vías.",
+  "Evaluar la eficacia de los cursos de formación del personal.",
+  "Evaluar la posibilidad de planificar las zonas de incidencia y el trabajo de los equipos de trabajo, obligando a los trenes a reducir la velocidad en dichas líneas."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": "Traducción facilitada a título informativo por el Centro de Traducción de los Organismos de la Unión Europea. La única versión válida es la original facilitada por el NIB.",
+ "fecha": "2008-09-01",
+ "titulo_erail": "Accident to persons caused by RS in motion, 01/09/2008, Motta S. Anastasia station of Palermo-Catania line (Italy)",
+ "ubicacion_erail": "Motta S. Anastasia station of Palermo-Catania line",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

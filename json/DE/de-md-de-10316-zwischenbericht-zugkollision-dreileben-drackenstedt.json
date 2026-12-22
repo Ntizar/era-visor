@@ -1,0 +1,42 @@
+{
+ "id": "de-md-de-10316-zwischenbericht-zugkollision-dreileben-drackenstedt",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/de-10316 zwischenbericht_zugkollision_dreileben-drackenstedt v4.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-10/009-3323",
+ "titulo": "Colisión de tren con tope de vía en la estación Bf Dreileben-Drackenstedt (Alemania)",
+ "fecha_suceso": "2020-10-16",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Dreileben-Drackenstedt",
+  "provincia": null,
+  "pk": "161,93",
+  "linea": null,
+  "texto": "Vía 4, señal de entrada 41F, señal de aproximación 41Vf"
+ },
+ "entidades": [
+  "BEU (Oficina Federal de Investigación de Accidentes Ferroviarios)"
+ ],
+ "resumen": "El 16 de octubre de 2020, el tren DbZ 79653 en trayecto desde Salzgitter hasta Blankenburg (Harz) colisionó con un tope de vía en la estación Dreileben-Drackenstedt. El maquinista inició una frenada de servicio al ver la señal «Espere señal de paso» en la señal de aproximación 41Vf, pero constató una acción de frenado insuficiente. Pasó indebidamente la señal de entrada 41F que indicaba parada y, a pesar de activar la frenada forzada, no logró detenerse, chocando contra el tope de vía y descarrilando. Una persona resultó gravemente herida y se produjeron daños materiales considerables.",
+ "causa_directa": "Avería de frenado: acción de frenado insuficiente impidió detener el tren antes del tope de vía. El maquinista pasó indebidamente la señal de entrada 41F que indicaba parada.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Investigación en fase 3 (Determinación de los hechos). La causa de la avería de frenado aún no ha concluido.",
+ "fecha": "2020-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.1438877,
+ "lng": 11.3415576,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dreileben-Drackenstedt",
+ "estacion": "Dreileben-Drackenstedt"
+}

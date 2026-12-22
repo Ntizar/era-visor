@@ -1,0 +1,43 @@
+{
+ "id": "pt-228",
+ "pais": "PT",
+ "erail_id": "PT-228",
+ "md_es": "md-es/PT/2006/RF_F2020_02_PT_228_15122006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20061215",
+ "titulo": "Colisión de tren con vehículo ligero en el paso a nivel 175,976 de la Línea do Oeste, cerca de Monte Redondo",
+ "fecha_suceso": "2006-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Monte Redondo",
+  "provincia": "Leiria",
+  "pk": "175,976",
+  "linea": "Linha do Oeste",
+  "texto": "Paso a nivel automatizado en el lugar de Lezíria, parroquia de Monte Redondo, municipio de Leiria, entre el apeadero de Monte Redondo y la estación de Monte Real"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 15 de diciembre de 2006 a las 12:02, el tren regional de pasajeros n.º 6454 (UDD 465) con destino Caldas da Rainha colisionó con un vehículo ligero que cruzó el paso a nivel automatizado del Pk 175,976 de la Línea do Oeste. El automóvil había evitado la semibarrera bajada circulando por la calzada contraria y, tras una ligera frenada, inició el cruce. La circulación se interrumpió hasta las 14:55. Hubo un usuario del paso a nivel con lesiones leves y daños en la parte frontal del tren y destrucción del vehículo.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El proceso fue abierto por el extinto INTF. GPIAAF decidió cerrar el expediente sin análisis de causas ni conclusiones, dado que no constituía accidente grave, las lagunas del expediente original, el tiempo transcurrido y la ausencia de enseñanzas de seguridad identificables.",
+ "fecha": "2006-12-15",
+ "titulo_erail": "Level crossing accident, 15/12/2006, Level crossing located in a urban area (Portugal)",
+ "ubicacion_erail": "Level crossing located in a urban area",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.9003244,
+ "lng": -8.8343779,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Monte Redondo",
+ "estacion": "Monte Redondo"
+}

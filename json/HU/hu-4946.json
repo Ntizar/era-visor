@@ -1,0 +1,45 @@
+{
+ "id": "hu-4946",
+ "pais": "HU",
+ "erail_id": "HU-4946",
+ "md_es": "md-es/HU/2015/HU 19.11.2015 2015-1234-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1234-5",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de maniobras de Hatvan (Vía V)",
+ "fecha_suceso": "2015-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hatvan – Szolnok",
+  "texto": "Estación de maniobras de Hatvan, vía V, aguja n.º 451"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "TrainHungary Kft."
+ ],
+ "resumen": "Un tren de mercancías (n.º 53769) cargado con piedra triturada descarriló varios coches durante la entrada a la vía V de la estación de maniobras de Hatvan, donde se encontraba previsto su examen. El descarrilamiento se produjo en la aguja n.º 451; el bogie del último coche dañó la aguja 448 y el tren se detuvo automáticamente por rotura del hilo de mando. La vía quedó intransitable temporalmente. No hubo heridos ni fallecidos.",
+ "causa_directa": "El estado deteriorado de las traviesas en el lugar del descarrilamiento impedía mantener el ancho de vía, combinado con un desgaste asimétrico de los juegos de ruedas del vagón que descarriló primero, dentro de los límites de medida pero más desgastados de lo habitual.",
+ "causas_sistemicas": "Estado obsoleto y deteriorado de la vía ferroviaria (traviesas instaladas en 1957 y 1974-75); carga asimétrica de los coches de mercancías cerca del límite normativo; ausencia de normativa sobre la asimetría admisible de los juegos de ruedas de los coches de mercancías; desgaste asimétrico no detectado por falta de valores límite prescritos.",
+ "recomendaciones": [
+  "BA2015-1234-5-01: El KBSZ propone a la Sección Principal de Vehículos, Transporte por Carretera y Ferrocarril del Ministerio de Desarrollo Nacional que examine si existen normativas adecuadas sobre el desgaste asimétrico de los juegos de ruedas, así como si las mismas se aplican adecuadamente en el sistema de gestión de seguridad de las empresas ferroviarias, y que adopte las medidas que considere necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-19",
+ "titulo_erail": "Train derailment, 19-11-15, Hatvan-Rendezo (Hungary)",
+ "ubicacion_erail": "Hatvan-Rendezo",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

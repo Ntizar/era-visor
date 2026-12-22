@@ -1,0 +1,49 @@
+{
+ "id": "uk-524",
+ "pais": "GB",
+ "erail_id": "UK-524",
+ "md_es": "md-es/UK/2008/090330_R092009_Tackley_31032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "09/2009",
+ "titulo": "Accidente mortal en el paso a nivel de la estación de Tackley, Oxfordshire, 31 de marzo de 2008",
+ "fecha_suceso": "2008-03-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tackley",
+  "provincia": "Oxfordshire",
+  "pk": "72 millas 50 cadenas",
+  "linea": "Didcot a Chester (línea Oxford–Banbury)",
+  "texto": "Paso a nivel de Tackley, situado a 35 metros al sur de la estación de Tackley, entre Oxford y Heyford. Tren 9O18 circulaba por la vía de subida."
+ },
+ "entidades": [
+  "Network Rail",
+  "CrossCountry Trains Ltd",
+  "First Great Western Ltd"
+ ],
+ "resumen": "El 31 de marzo de 2008, aproximadamente a las 15:16 horas, el tren 9O18 de CrossCountry (Dundee a Bournemouth) atropelló y causó la muerte de una peatona de 82 años en el paso a nivel de la estación de Tackley, en Oxfordshire. La fallecida era residente local y utilizaba el paso para acceder al andén de subida de la estación. El tren circulaba con unos nueve minutos de retraso y a 90 mph (145 km/h). No hubo daños en el tren ni en la infraestructura.",
+ "causa_directa": "La peatona se adentró en el paso a nivel y en el trayecto de un tren que se aproximaba.",
+ "causas_sistemicas": "La persona fallecida pudo confundir un tren de paso con retraso con el servicio de paradas que pretendía coger, o no ser consciente del tren que se aproximaba hasta después de haberse decidido a cruzar. La visibilidad restringida desde el lado de bajada del paso a nivel estaba causada por una valla de palizadas mal situada. El uso de un punto de decisión dentro de la puerta de acceso no reflejaba el comportamiento real de los usuarios y permitió que el paso superara sus evaluaciones sin detectar la necesidad de mejorar la visibilidad. Las autoridades locales rechazaron propuestas de sustituir el paso a nivel cuando era rentable actuar, impidiendo la adopción de medidas razonablemente practicables.",
+ "recomendaciones": [
+  "A The Office of Rail Regulation: revisar métodos de evaluación de tiempos de aviso en pasos a nivel, incluyendo la identificación permanente de distancias de visibilidad requeridas para verificar positivamente la visibilidad desde cada punto de decisión (párrafo 141). Destinatario: Network Rail.",
+  "A Network Rail: considerar proporcionar una solución permanente a la visibilidad restringida desde el lado de bajada del paso de Tackley, perfilando el terraplén al suroeste del paso y retirando el material sobrante (párrafo 142). Destinatario: Network Rail.",
+  "Recomendaciones sobre control de vallas en pasos a nivel.",
+  "Recomendaciones sobre señalización de puntos de decisión y distancias de visibilidad requeridas en pasos a nivel."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-03-31",
+ "titulo_erail": "Level crossing accident, 31/03/2008, Level Crossing accident at Tackley station, Oxfordshire (United Kingdom)",
+ "ubicacion_erail": "Level Crossing accident at Tackley station, Oxfordshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8814639,
+ "lng": -1.2975385,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tackley",
+ "estacion": "Tackley"
+}

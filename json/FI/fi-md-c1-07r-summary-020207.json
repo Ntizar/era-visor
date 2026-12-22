@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-c1-07r-summary-020207",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C1-07R-Summary-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente durante maniobras en el patín ferroviario de Joensuu, Finlandia, con fallecimiento de un jefe de cuadrilla",
+ "fecha_suceso": "2007-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Joensuu",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Patín ferroviario de Joensuu"
+ },
+ "entidades": [
+  "VR Cargo Joensuu"
+ ],
+ "resumen": "Un accidente con resultado mortal se produjo en el patín ferroviario de Joensuu (Finlandia) el 2 de febrero de 2007 a las 9:01 h. Un jefe de cuadrilla de maniobras, empleado de VR Cargo Joensuu, murió al instante tras ser arrollado por la rueda de un vagón de mercancías. La maniobra consistía en acoplar un vagón de contenedores nacional con dispositivo de tracción de aguja de tornillo a un vagón ruso con enganche automático. El jefe de cuadrilla intervino para acercar los ganchos, cayó boca abajo sobre la vía y fue arrollado.",
+ "causa_directa": "Las investigaciones no determinaron la causa directa de la caída del jefe de cuadrilla, pero probablemente fue el resultado de un resbalón o de un empujón del vagón de maniobras.",
+ "causas_sistemicas": "Falta de instrucciones de trabajo seguro que prohíban situarse entre vagones en movimiento; deficientes condiciones de adherencia del calzado de trabajo en patín; respuesta de emergencia inadecuada al tipo de accidente; dificultad para realizar la llamada de emergencia directamente desde el lugar del accidente.",
+ "recomendaciones": [
+  "Completar las instrucciones de trabajo seguro en un patín ferroviario para prohibir a los empleados situarse entre vagones en movimiento en todas las situaciones.",
+  "Mejorar la adherencia del calzado utilizado en el trabajo en patín.",
+  "Que el centro de emergencias utilice una respuesta de emergencia que corresponda al tipo de accidente, enviando un número suficiente de unidades adecuadas rápidamente al lugar.",
+  "Realizar la llamada de emergencia directamente desde el lugar del accidente (reiteración de recomendación del informe B1/2005R)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-02-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.6000931,
+ "lng": 29.7770726,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Joensuu",
+ "estacion": "Joensuu"
+}

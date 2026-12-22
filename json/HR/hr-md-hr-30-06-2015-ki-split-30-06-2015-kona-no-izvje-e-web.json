@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-30-06-2015-ki-split-30-06-2015-kona-no-izvje-e-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 30.06.2015 KI Split 30 06 2015 konaÄ_no-izvjeÅ¡Ä‡e-web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-100",
+ "titulo": "Accidente grave en la estación de Split Predgrađe: caída mortal de un trabajador de maniobras desde vagón MDDlm",
+ "fecha_suceso": "2015-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Split Predgrađe",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oštarije - Split (M604)",
+  "texto": "Cuarto vía, durante maniobra empujada con curva horizontal en forma de S"
+ },
+ "entidades": [
+  "HŽ Putnički prijevoz d.o.o.",
+  "HŽ Cargo d.o.o."
+ ],
+ "resumen": "El 30 de junio de 2015 a las 07:55, en la estación de Split Predgrađe, durante una maniobra empujada compuesta por una locomotora serie 2044-028 y vagones MDDlm, falleció un trabajador de maniobras al caer desde el vagón en movimiento. El operario se encontraba en el lado exterior de una curva horizontal en forma de S, donde perdió el contacto visual con el maquinista. La causa directa fue la caída del responsable de maniobras desde los vagones MDDlm en movimiento, delante del bogie delantero.",
+ "causa_directa": "Caída del director/responsable de maniobras desde el vagón de la serie MDDlm en movimiento, situado delante del bogie delantero.",
+ "causas_sistemicas": "El trabajador se encontraba en el lado exterior de la curva horizontal; la construcción de los vagones MDDlm carece de escaleras y barandillas adecuadas para maniobras; la maniobra no fue realizada por una unidad de maniobras conforme a las normas; el programa de formación no incluye especificidades de los vagones MDDlm; la empresa no dispone de tecnología de maniobras específica para distintas series de vagones.",
+ "recomendaciones": [
+  "AIN 06 SR 11/2016: Los proveedores de servicios de maniobra deberían elaborar el proceso de maniobra para las distintas series de vagones, y deberían familiarizar a todos los trabajadores de maniobras con el mismo. Destinatario: Agencia de Seguridad del Tráfico Ferroviario (ASŽ)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.5220496,
+ "lng": 16.4557535,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Split Predgrađe",
+ "estacion": "Split Predgrađe"
+}

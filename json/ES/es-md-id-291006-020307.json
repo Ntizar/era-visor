@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-291006-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-291006-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0043/2006",
+ "titulo": "Arrollamiento de un cazador que invadió la vía entre Agres y Cocentaina (línea Xátiva-Alcoy, Alicante)",
+ "fecha_suceso": "2006-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Alicante",
+  "pk": "54,100",
+  "linea": "Xátiva-Alcoy",
+  "texto": "Plena vía, a la salida de una curva, término municipal de Muro de Alcoy, entre las estaciones de Agres y Cocentaina"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 29 de octubre de 2006, el tren de Media Distancia nº 4416 de Renfe arrolló a un varón de 59 años que vestía indumentaria de cazador e había invadido la vía para retirar a su perro. El hecho ocurrió en el pk 54,100 de la línea Xátiva-Alcoy, a la salida de una curva, con escasa visibilidad tanto para la víctima como para el maquinista. La circulación quedó interrumpida 82 minutos, acumulando un retraso de 286 minutos en cuatro trenes de Media Distancia.",
+ "causa_directa": "Imprudencia de la víctima, que fue arrollada por el tren nº 4416 cuando se encontraba dentro de la caja de la vía tras invadirla imprudentemente ante la proximidad del tren para retirar a su perro.",
+ "causas_sistemicas": "Falta de vallado que impida o al menos obstaculice el acceso a la vía (considerada causa coadyuvante por Renfe). Zona rural frecuentada por cazadores con viviendas aisladas y densa vegetación en ambos márgenes, con escasa visibilidad a la salida de curva.",
+ "recomendaciones": [
+  "Fomentar campañas de concienciación destinadas a la población sobre el peligro que supone el tránsito indebido y por lugares no autorizados dentro de las líneas de ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

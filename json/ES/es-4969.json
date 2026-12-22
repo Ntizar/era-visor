@@ -1,0 +1,43 @@
+{
+ "id": "es-4969",
+ "pais": "ES",
+ "erail_id": "ES-4969",
+ "md_es": "md-es/ES/2015/ES 20.11.2015 170131-151120-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0058/2015",
+ "titulo": "Descarrilamiento de tren de mercancías entre las estaciones de Palencia y Monzón de Campos (Palencia)",
+ "fecha_suceso": "2015-11-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Monzón de Campos",
+  "provincia": "Palencia",
+  "pk": "305+197",
+  "linea": "160 Santander a Palencia",
+  "texto": "Entre las estaciones de Palencia y Monzón de Campos, PK 305+197, tramo Palencia-Osorno, municipio de Monzón de Campos"
+ },
+ "entidades": [
+  "Renfe Mercancías",
+  "SEMAT",
+  "Transfesa",
+  "CIAF"
+ ],
+ "resumen": "El 20 de noviembre de 2015 a las 20:21 h, el tren de mercancías 82697, compuesto por una locomotora de Renfe Mercancías y 28 vagones Leks propiedad de SEMAT, descarriló entre las estaciones de Palencia y Monzón de Campos. El descarrilamiento se originó por la pérdida de la caja de grasa de la rueda derecha del segundo eje del vagón 24º, que se desprendió en el PK 303+340 tras un posible agarrotamiento del rodamiento. El vagón recorrió 4.401 metros descarrilado antes de que el tren se detuviera en el PK 310+043. No se produjeron víctimas, pero sí daños materiales.",
+ "causa_directa": "Fallo técnico del material móvil: aumento de temperatura en la caja de grasa por posible agarrotamiento del rodamiento de la rueda derecha del segundo eje del vagón 24º, que desgastó la mangueta hasta su rotura y provocó el desprendimiento de la caja de grasa fundida con la parte fraccionada de la mangueta.",
+ "causas_sistemicas": "Retrasos en el desarrollo e implantación de la nueva caja de grasa que sustituya a las actuales dispuestas en los ejes tipo 66 de los vagones Leks. De los 155 vagones Leks del parque de Transfesa, solo 42 habían sido equipados con ejes 65 adaptados; los 113 restantes estaban pendientes de sustitución, con retrasos sobre los plazos previstos.",
+ "recomendaciones": [
+  "58/15-1 (Destinatario: Agencia Estatal de Seguridad Ferroviaria): Requerir a Transfesa que presente un nuevo plan de homologación y montaje de las nuevas cajas de grasa de los ejes tipo 66 de los vagones Leks, asegurando el cumplimiento del mismo.",
+  "58/15-2 (Destinatario: TRANSFESA): Hasta la implantación del nuevo plan referenciado en la recomendación 58/15-1, intensificar el mantenimiento de las cajas de grasa de los ejes 66 de los vagones Leks mediante un plan de mantenimiento complementario, a fin de asegurar su correcto funcionamiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-11-20",
+ "titulo_erail": "Train derailment, 20-11-15, Palencia and Monzón de Campos stations (Palencia) (Spain)",
+ "ubicacion_erail": "Palencia and Monzón de Campos stations (Palencia)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

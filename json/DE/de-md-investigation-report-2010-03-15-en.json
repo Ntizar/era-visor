@@ -1,0 +1,43 @@
+{
+ "id": "de-md-investigation-report-2010-03-15-en",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2010/Investigation_report_2010-03-15_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Stuttgart-Untertürkheim, línea Untertürkheim-Kornwestheim",
+ "fecha_suceso": "2010-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stuttgart-Untertürkheim",
+  "provincia": null,
+  "pk": null,
+  "linea": "Untertürkheim-Kornwestheim (línea n.º 4720)",
+  "texto": "Cerca del punto de aguja n.º 391, circulando por la vía 361 hacia la vía 278, dirección Kornwestheim"
+ },
+ "entidades": [
+  "Deutsche Bahn Gleisbau GmbH (DBG)",
+  "Deutsche Bahn Systemtechnik"
+ ],
+ "resumen": "El 15 de marzo de 2010, aproximadamente a las 20:50, el tren de mercancías CFN 63051 con doble tracción descarriló cerca del punto de aguja n.º 391 en la estación de Stuttgart-Untertürkheim. La segunda locomotora se desacopló y quedó ladeada sobre el balasto; la primera locomotora y tres vagones cisterna descarrilaron y rodaron hacia la vía 284. El primer vagón cisterna volcó y fue empujado por un tren posterior, quedando atascado contra un poste de celosía. Se derramaron entre 300 y 400 litros de fueloil al terreno y unos 250 metros de vía resultaron dañados o destruidos.",
+ "causa_directa": "Labores deficientes de balasto y alineación realizadas durante la noche del 14 al 15 de marzo de 2010 como parte de la renovación de la vía permanente. Se creó una cantonación de 40 mm no prevista en la curva entre los puntos de aguja n.º 391 y n.º 394, generando una torsión de aproximadamente 8,2 ‰ que superó el valor límite permitido (153 % frente al límite del 130 %).",
+ "causas_sistemicas": "Uso de una máquina de balasto para vía recta en lugar de una máquina de balasto para puntos de aguja y cruces, lo que obligó a detener el trabajo antes del talón del desvío n.º 391. No se tomaron lecturas hasta al menos 20 m más allá del final del trabajo de alineación como exigía el Módulo 824, por lo que no se detectó la superación del valor límite de torsión. Inconsistencias entre la planificación del uso de máquinas y la ejecución real. Ausencia de supervisor de obras ferroviarias formado como ingeniero. Falta de solicitud de autorización de puesta en servicio ante las autoridades de seguridad pese a tratarse de una renovación integral.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7797594,
+ "lng": 9.2505618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stuttgart-Untertürkheim",
+ "estacion": "Stuttgart-Untertürkheim"
+}

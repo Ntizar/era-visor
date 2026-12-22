@@ -1,0 +1,46 @@
+{
+ "id": "fi-md-c3-07r-report-270507",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2007/C3-07R-Report-270507.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C3/2007 R",
+ "titulo": "Situación de peligro por paso de señal en posición de alto en la estación de clasificación de Tampere, Finlandia",
+ "fecha_suceso": "2007-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Tampere",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Extremo sur de la dársena de pasajeros de Tampere, en la aguja V026"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Rautatievirasto",
+  "Ratahallintokeskus"
+ ],
+ "resumen": "El 27 de mayo de 2007 a las 18:00, una unidad de maniobras (locomotora y cuatro vagones de pasajeros) pasó sin autorización una señal de maniobra en posición de «alto» en el extremo sur de la estación de clasificación de pasajeros de Tampere. Simultáneamente se aproximaba un tren de pasajeros al que se había establecido una vía de acceso. El maquinista del tren observó el cambio de la señal a «alto» y logró detener el tren antes de los vagones situados en la aguja. No hubo daños materiales ni víctimas.",
+ "causa_directa": "El jefe de maniobras no observó la señal de vía que estaba en posición de «alto». Las locomotoras estacionadas en la vía adyacente y sus luces de cola distrajeron la visión del jefe de maniobras mientras la unidad de maniobras se aproximaba a la señal.",
+ "causas_sistemicas": "Los pasos de señales en posición de «alto» durante maniobras constituyen una causa significativa de situaciones de peligro en la red ferroviaria. Errores de percepción como deslumbramiento, distracción o atención hacia un señalizador equivocado representan aproximadamente el 30% de todos los casos. La falta de información adicional durante las maniobras contribuye a estos errores.",
+ "recomendaciones": [
+  "En la formación y las instrucciones debería destacarse la importancia de proporcionar información adicional pertinente durante las maniobras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "VR emitió tras el suceso un boletín de seguridad ferroviaria sobre la concesión del permiso de maniobras y la información adicional. El Centro de Investigación de Accidentes no formuló nuevas recomendaciones de seguridad.",
+ "fecha": "2007-05-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.498237,
+ "lng": 23.7738581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tampere",
+ "estacion": "Tampere"
+}

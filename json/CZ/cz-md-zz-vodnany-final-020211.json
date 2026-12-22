@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-zz-vodnany-final-020211",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/ZZ_Vodnany_final-020211.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-294/2011/DI",
+ "titulo": "Colisión de los trenes Os 18003 y Mn 88850 entre las estaciones Číčenice y Vodňany en la línea regional Číčenice – Volary",
+ "fecha_suceso": "2011-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Vodňany",
+  "provincia": null,
+  "pk": "4,048",
+  "linea": "Číčenice – Volary",
+  "texto": "vía libre entre las estaciones Bavorov y Vodňany, pk 4,048, línea regional con control centralizado de tráfico"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren regional de viajeros n.º 18003 partió de la estación Vodňany sin autorización para la salida y colisionó con el tren de mercancías n.º Mn 88850 en la vía libre cerca de la estación Vodňany. El tren regional de viajeros descarriló como consecuencia de la colisión. Se registró 1 fallecido (viajero), 7 heridos graves y 8 heridos leves. El coste total se estimó en 6.820.615 CZK.",
+ "causa_directa": "Infracciones del maquinista del tren de viajeros y del encargado de circulación en sus operaciones.",
+ "causas_sistemicas": "Actuaciones erróneas del maquinista y del encargado de circulación que no observaron los procedimientos teleológicos. Sistema de seguridad defectuoso que permitió el error humano. Recomendación previa de instalar dispositivo técnico anti-error humano en la línea Číčenice – Volary emitida tras accidentes anteriores similares, pero no implementada hasta la fecha.",
+ "recomendaciones": [
+  "Al gestor de infraestructura (SŽDC) y operadores (ČD, ČD Cargo): instalar instalación técnica de seguridad que elimine la posible falla del factor humano en líneas con gestión simplificada del transporte ferroviario, preferentemente en la línea Číčenice – Volary, para evitar salidas no autorizadas de trenes.",
+  "Al gestor de infraestructura y operadores: modificar los procedimientos tecnológicos para garantizar mecanismos de control que eliminen la actuación rutinaria de los empleados de explotación.",
+  "Al operador ČD, a. s. (con fabricante Pars nova, a. s.): modificar el diseño interior de vehículos serie 814/914 Regionova para mejorar la seguridad del maquinista y pasajeros en caso de accidente similar (acceso a cabina, tabique acristalado, cubiertas de asientos, disposición de asientos y mesas).",
+  "A la Oficina Ferroviaria (Drážní úřad): adoptar medida propia para garantizar la realización de las recomendaciones anteriores en demás gestores e transportistas; evaluar si los vehículos serie 814, 914, 014 cumplen los requisitos de seguridad del art. 43 ley 266/1994 Sb.; valorar medidas conforme al art. 44 apartado 2 de dicha ley."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1451243,
+ "lng": 14.1800109,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vodňany",
+ "estacion": "Vodňany"
+}

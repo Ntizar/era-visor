@@ -1,0 +1,49 @@
+{
+ "id": "uk-2496",
+ "pais": "GB",
+ "erail_id": "UK-2496",
+ "md_es": "md-es/UK/2013/140918_R192014_Newcastle 05.06.2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "19/2014",
+ "titulo": "Pasajera atrapada en una puerta y arrastrada por un tren que partía del andén 10 de Newcastle Central",
+ "fecha_suceso": "2013-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Newcastle Central",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén 10 (andén terminal curvo, radio de unos 170 m), servicio 1P59 de las 17:02 de Newcastle a Manchester Airport"
+ },
+ "entidades": [
+  "First TransPennine Express",
+  "Siemens Rail Systems",
+  "Interfleet Technology Limited",
+  "Health & Safety Executive (Her Majesty's Railway Inspectorate (HMRI))",
+  "Office of Rail Regulation (ORR)",
+  "RSSB"
+ ],
+ "resumen": "A las 17:02 del miércoles 5 de junio de 2013, una pasajera no pudo retirar su muñeca, que quedó atrapada en una puerta exterior de un tren Clase 185 que partía del andén 10 de la estación de Newcastle Central. El tren se puso en movimiento y la mujer tuvo que correr a su lado para no ser derribada, alcanzando unos 5 mph (8 km/h) y recorriendo unos 20 metros antes de detenerse. Los frenos se aplicaron bien automáticamente tras accionar un pasajero la manilla de liberación de emergencia de la puerta, bien por respuesta del maquinista a una señal de emergencia del revisor, que viajaba en la cabina trasera y reaccionó a los gritos desde el andén. La pasajera sufrió daños graves en los tejidos blandos de la muñeca (contusiones) y quedó muy alterada; el desenlace podría haber sido más grave si el tren no se hubiera detenido.",
+ "causa_directa": "El revisor no realizó la comprobación de seguridad previa a la expedición antes de indicar al maquinista que el tren podía partir, con la muñeca de la pasajera atrapada en una puerta cerrada y bloqueada. Al detectarse las puertas como cerradas y bloqueadas, el tren pudo ponerse en movimiento.",
+ "causas_sistemicas": "El andén 10 es curvo, lo que hace que la expedición segura dependa especialmente del cumplimiento del procedimiento y de las comprobaciones de seguridad. Las puertas, aunque conformes con la norma aplicable, podían atrapar una muñeca y bloquearse sin que el sistema de detección de obstrucciones lo detectara. En 2004, los responsables del diseño y de la aprobación para el servicio conocían este peligro, pero el riesgo no se documentó ni evaluó formalmente. La evaluación de riesgos realizada por el operador en 2010, tras informes de pasajeros atrapados, calificó el riesgo como tolerable pero no lo registró de forma que pudiera ser monitorizado y reevaluado, ni por él ni por operadores de trenes similares.",
+ "recomendaciones": [
+  "Operadores de trenes Siemens UK Desiro con bordes sensibles eléctricos: reevaluar el riesgo de lesiones y muertes por atrapamiento y arrastre a la luz de los fallos identificados, considerando datos históricos, incidentes previos, precursores, comportamiento de los pasajeros y tasas estimadas de error humano en la expedición, y adoptar medidas para reducirlo.",
+  "Siemens: rediseñar las puertas usadas en la Clase 185 y unidades similares para futuros vehículos suministrados al Reino Unido, reduciendo la probabilidad de atrapamiento no detectado por el sistema de control de puertas (rediseño de bordes sensibles u otros medios).",
+  "Siemens: revisar y mejorar sus procesos de diseño para identificar, registrar y evaluar plenamente los peligros, con participación del operador o de personal con experiencia operativa; evaluar los peligros detectados tras el diseño, informar al operador/mantenedor del riesgo residual y mantenerse al tanto de los problemas surgidos en servicio.",
+  "First TransPennine Express: seguir revisando y mejorando sus procesos de gestión de seguridad con un sistema de identificación y registro de peligros, evaluación de riesgos y gestión de medidas de control, incluyendo los derivados del diseño original y de cambios operativos, con programa de plazos y seguimiento de la implantación (incluidas las medidas de las evaluaciones de riesgo de estaciones). Aplicable también a otras operadoras.",
+  "RSSB: recomendar al BSI que el Preámbulo Nacional del Reino Unido de la próxima versión BS EN de la EN 14752 advierta de la posibilidad de atrapamiento incluso en puertas correctamente ajustadas que superen las pruebas de obstrucción, y que en la votación formal solicite revisar los requisitos de prueba de obstrucción, citando este informe o el consejo urgente de seguridad 665/02 emitido a la ERA el 24 de octubre de 2013.",
+  "RSSB: identificar los datos adicionales que deben recogerse en el SMIS sobre incidentes de personas atrapadas por las puertas fuera del tren que luego se pone en movimiento, con o sin heridos, para supervisar estos eventos y fundamentar decisiones de reducción del riesgo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Rail Accident Investigation Branch, Department for Transport), publicado en septiembre de 2014. Se formularon seis recomendaciones; algunas cuestiones quedaron cubiertas por acciones ya adoptadas o en curso comunicadas por la industria.",
+ "fecha": "2013-06-05",
+ "titulo_erail": "Accident to persons caused by RS in motion, 6/5/2013, Newcastle Central station (United Kingdom)",
+ "ubicacion_erail": "Newcastle Central station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

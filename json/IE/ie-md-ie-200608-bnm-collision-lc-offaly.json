@@ -1,0 +1,44 @@
+{
+ "id": "ie-md-ie-200608-bnm-collision-lc-offaly",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2020/IE-200608 BnM Collision LC Offaly.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-R002",
+ "titulo": "Colisión entre un vagón plataforma de Bord na Móna y las barreras del paso a nivel de Kilcolgan, Offaly",
+ "fecha_suceso": "2020-06-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kilcolgan",
+  "provincia": "Offaly",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel de Kilcolgan, carretera local L70075, aproximadamente 2 km desde la Zona de Trabajo 610A de BnM en Lemonaghan"
+ },
+ "entidades": [
+  "Bord na Móna"
+ ],
+ "resumen": "Un vagón plataforma de Bord na Móna, tras ser reencarrilado sin quedar asegurado, rodó libremente unos 2 km hasta el paso a nivel de Kilcolgan. Al pasar sobre los aparatos de descarrilamiento (que estaban en posición cerrada, posiblemente por intrusos), no se descarriló y colisionó con ambas barreras del paso a nivel, atravesando la carretera local L70075 antes de detenerse a unos 50 m del paso a nivel.",
+ "causa_directa": "Los aparatos de descarrilamiento estaban en posición cerrada, lo que permitió que el vagón plataforma continuara hacia las barreras. Además, no se realizaron comprobaciones para garantizar que el vagón no pudiera rodar libremente antes de la reencarriladura, ni fue asegurado tras la misma.",
+ "causas_sistemicas": "La formación para la reencarriladura no incluye evaluaciones de competencia ni evaluaciones continuas para asegurar el cumplimiento de los procedimientos. El registro de riesgos no fue actualizado en diez años para incluir los riesgos asociados con la interferencia de miembros del público con los aparatos de descarrilamiento, resultando en ausencia de medidas de mitigación.",
+ "recomendaciones": [
+  "202102-01 – BnM debe identificar los emplazamientos donde los puntos de descarrilamiento son vulnerables a movimientos no autorizados y proporcionar un medio para asegurar los puntos de descarrilamiento en dichos emplazamientos.",
+  "202102-02 – BnM debe revisar y actualizar su Procedimiento para el reencarrilamiento de vagones/material rodante para garantizar instrucciones claras sobre verificación visual de cadenas de elevación, reencarrilado y aseguramiento seguro del material reencarrilado.",
+  "202102-03 – BnM debe desarrollar un programa de formación, evaluación y evaluación continua relacionado con los Procedimientos para el reencarrilamiento de vagones/material rodante.",
+  "202102-04 – BnM debe revisar su Registro de Riesgos de pasos a nivel, actualizándolo para captar todos los riesgos razonablemente previsibles, y considerar añadir un requisito en su Documento de Expediente de Seguridad Ferroviaria que exija Talleres de Gestión de Riesgos regularizados.",
+  "202102-05 – El Departamento de Ingeniería de BnM debe llevar a cabo la evaluación técnica sobre la eficacia de los puntos de descarrilamiento identificada en el informe de investigación interna de BnM sobre la colisión entre una locomotora de BnM y las barreras de Endrim Gates el 21 de septiembre de 2017.",
+  "202102-06 – BnM debe actualizar su Especificación para Pasos a Nivel para incluir los requisitos del Manual de Señales de Tráfico del Departamento de Transporte y actualizar la señalización en las aproximaciones a todos los pasos a nivel de BnM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-06-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

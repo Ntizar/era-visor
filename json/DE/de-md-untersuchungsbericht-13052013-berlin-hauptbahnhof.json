@@ -1,0 +1,38 @@
+{
+ "id": "de-md-untersuchungsbericht-13052013-berlin-hauptbahnhof",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_13052013_Berlin Hauptbahnhof.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-05/061-3323",
+ "titulo": "Descarrilamiento del tren LPF 178 a la salida de la estación de Berlín Hauptbahnhof por disolución prematura de vía de acceso",
+ "fecha_suceso": "2013-05-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Berlín Hauptbahnhof",
+  "provincia": null,
+  "pk": "1400",
+  "linea": null,
+  "texto": "Vía 5, punto de aguja 51W102, a la salida de la estación de Berlín Hbf"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El tren LPF 178 (DB Fernverkehr AG) descarriló el 13 de mayo de 2013 sobre las 11:30 h al salir de la estación de Berlín Hauptbahnhof. El vehículo motor y dos vagones descarrilaron con todos los bogies, y el tercer vagón con el bogie delantero. La causa fue la disolución prematura de una vía de acceso durante el cambio del punto de aguja 51W102, provocando que el tren circulara en doble vía. El conductor resultó ligeramente herido (shock). Los daños materiales ascendieron a aproximadamente 1.135.000 euros.",
+ "causa_directa": "El despachador de tráfico local (özF) canceló la vía libre entre las señales 51ZU5 y 51P28 antes de que el LPF 178 hubiera superado el punto final de la vía libre en el cruce 51W101, lo que provocó el cambio del punto de aguja 51W102 mientras el tren ya circulaba sobre él.",
+ "causas_sistemicas": "La lupa BL2 no mostraba la posición final del tren, lo que pudo inducir al özF a error sobre la ubicación real del LPF 178. La vía libre no estaba fijada (indicador FÜM parpadeante), lo que permitía la cancelación manual sin tecla auxiliar. Se trató de un error de manejo individual del özF; no se detectó un fallo sistémico.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

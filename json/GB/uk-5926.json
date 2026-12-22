@@ -1,0 +1,44 @@
+{
+ "id": "uk-5926",
+ "pais": "GB",
+ "erail_id": "UK-5926",
+ "md_es": "md-es/UK/2019/R132019_191010_Tibberton_06022019.md",
+ "modelo": "qwen4-max",
+ "expediente": "13/2019",
+ "titulo": "Atropello mortal de un peatón en el paso a nivel peatonal No. 8 de Tibberton (Worcestershire) con niebla",
+ "fecha_suceso": "2019-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Worcestershire",
+  "pk": null,
+  "linea": "Bromsgrove–Cheltenham Spa vía Dunhampstead",
+  "texto": "Paso a nivel peatonal pasivo No. 8 de Tibberton, aldea de Tibberton, a 63 millas y 54 cadenas desde London Road Junction, Derby; dos vías, velocidad máxima 100 mph (161 km/h); tren 1V05 en dirección down hacia Cheltenham Spa/Bristol"
+ },
+ "entidades": [
+  "Network Rail",
+  "CrossCountry"
+ ],
+ "resumen": "A las 09:58 del 6 de febrero de 2019, el tren de pasajeros 1V05 (servicio 08:09 Nottingham–Cardiff Central) atropelló y causó la muerte de un peatón en el paso a nivel peatonal pasivo No. 8 de Tibberton, Worcestershire, en condiciones de niebla. Poco antes había cruzado el paso en sentido contrario el tren 1M29 (07:01 Paignton–Manchester Piccadilly). Al ser un paso pasivo, la seguridad dependía de que el usuario viera y oyera los trenes, pero la niebla reducía la visibilidad y el tren tampoco era audible hasta estar a tres o cuatro segundos del paso. El peatón inició la travesía sin tiempo suficiente para alcanzar una posición segura. La investigación concluyó que los riesgos derivados de la niebla no se habían mitigado adecuadamente en ese paso ni se gestionaban a nivel nacional.",
+ "causa_directa": "El peatón, ajeno al tren que se aproximaba, comenzó a cruzar la vía cuando no había tiempo suficiente para llegar a una posición segura en el otro lado. Debido a la niebla, el tren no era visible hasta estar a tres o cuatro segundos del paso, y tampoco podía oírse con mayor antelación.",
+ "causas_sistemicas": "Network Rail no gestionaba activamente el riesgo asociado a la niebla en sus pasos a nivel pasivos y no había realizado una evaluación nacional de ese riesgo; la niebla no estaba codificada en los algoritmos del modelo ALCRM ni siquiera tras su actualización trienal. Además, se había eliminado el compromiso con plazo de equipar todos los pasos pasivos con sistemas de aviso automáticos. Como observaciones no causales: la superficie instalada en 2012 no cumplía la norma NR/L2/SIG/30015 y el tiempo de travesía calculado en la evaluación narrativa de riesgos no seguía las directrices de Network Rail y del ORR.",
+ "recomendaciones": [
+  "A Network Rail: analizar y evaluar el riesgo de que la niebla afecte al uso seguro de los pasos a nivel pasivos donde los usuarios dependen por completo de la visión de los trenes, considerando la variación regional y local de la probabilidad de niebla, su impacto en la visibilidad y la eficacia de las mitigaciones existentes.",
+  "A Network Rail: desarrollar e implementar una estrategia que mitigue los efectos de la niebla, incluyendo orientación para identificar los pasos con riesgo de niebla razonablemente previsible, una gama de medidas de mitigación (posiblemente con el Rail Delivery Group), una metodología de priorización por riesgo y un plan con plazo para su implantación.",
+  "Lección aprendida 1 – a diseñadores y gestores de pasos a nivel: conforme a NR/L2/SIG/30015, las superficies deben estar al nivel de la cabeza del raíl, sin obstáculos de tropiezo ni huecos superiores a 10 mm y construidas de un solo tipo cuando la disposición de la vía lo permita.",
+  "Lección aprendida 2 – a gestores de pasos a nivel: la velocidad de cruce de 1,2 m/s de Railway Safety Publication 7 solo puede usarse si la superficie está al nivel o cerca del nivel del raíl, y el tiempo de cruce debe aumentarse para incluir la subida y bajada entre el balasto y la plataforma del paso.",
+  "Lección aprendida 3 – a los maquinistas: según la sección 39.6 del Libro de Reglas GE/RT8000-TW1, están obligados a detener inmediatamente el tren al recibir una llamada de emergencia ferroviaria GSM-R."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El maquinista del tren 1M29 solo redujo la velocidad a unas 35 mph (56 km/h) tras la llamada de emergencia ferroviaria, sin detener el tren; no influyó en el desenlace. Tras el accidente, Network Rail realizó una evaluación reactiva (8 de febrero de 2019): la puntuación ALCRM se mantuvo en C-6 con un riesgo de 0,000265 FWI/año y un censo de 9 días elevó el uso medio a 5 usuarios/día frente a 1-2 estimados. Se priorizó la instalación de una superficie continua en el periodo de control 6 (2019-2024). Antecedente similar: informe RAIB 13/2006 sobre el paso Barratt's Lane No. 1, también con niebla como factor causal principal.",
+ "fecha": "2019-02-06",
+ "titulo_erail": "Level crossing accident, 06-02-19, Tibberton No:8 Footpath Crossing (United Kingdom)",
+ "ubicacion_erail": "Tibberton No:8 Footpath Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

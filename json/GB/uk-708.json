@@ -1,0 +1,47 @@
+{
+ "id": "uk-708",
+ "pais": "GB",
+ "erail_id": "UK-708",
+ "md_es": "md-es/UK/2009/100512_R082010_Bedwyn_06052009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2010",
+ "titulo": "Accidente mortal en el paso a nivel de Fairfield, Bedwyn, Wiltshire, 6 de mayo de 2009",
+ "fecha_suceso": "2009-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Wiltshire",
+  "pk": null,
+  "linea": "Londres (Paddington) – oeste de Inglaterra",
+  "texto": "Paso a nivel de senda peatonal de Fairfield, vía doble entre las estaciones de Hungerford y Bedwyn, punto kilométrico 64 millas 67 cadenas desde Paddington"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western"
+ ],
+ "resumen": "El 6 de mayo de 2009, aproximadamente a las 17:30, el tren 2K74 (servicio Newbury–Bedwyn) atropelló a un peatón en el paso a nivel de senda peatonal de Fairfield, cerca de Little Bedwyn, Wiltshire. La víctima, que cruzaba con dos perros desde el lado noroeste de la vía, resultó herida de muerte. El maquinista aplicó el freno de emergencia al ver a la persona, pero el tren, que circulaba a unos 70 mph, la impactó menos de cinco segundos después de entrar en su campo de visión.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Revisar el funcionamiento del Modelo de Riesgo de Todos los Pasos a Nivel (ALCRM) con respecto a los tiempos de visibilidad en los pasos a nivel peatonales, para establecer si la sensibilidad del modelo a las variaciones en la visibilidad puede mejorarse, y modificarlo si es razonablemente practicable.",
+  "Recomendación 2 (destinatario: Network Rail): Revisar la forma en que gestiona el riesgo para los usuarios en los pasos a nivel peatonales, señalando a los evaluadores cuando la visibilidad está por debajo del estándar establecido y proporcionando orientación clara sobre la acción a tomar.",
+  "Recomendación 3 (destinatario: Network Rail): Proporcionar orientación a los evaluadores de riesgos sobre las circunstancias en las que probablemente haya valor de seguridad en proporcionar marcado adicional del punto de decisión final en los pasos a nivel peatonales y de vías pecuarias, y la mejor manera de hacerlo."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-05-06",
+ "titulo_erail": "Level crossing accident, 06/05/2009, Fairfield Level Crossing, Bedwyn, Wiltshire (United Kingdom)",
+ "ubicacion_erail": "Fairfield Level Crossing, Bedwyn, Wiltshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.379473,
+ "lng": -1.5988913,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bedwyn",
+ "estacion": "Bedwyn"
+}

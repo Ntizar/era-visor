@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-fi-07-04-2018-r2018-01-m-ntyharju-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2018/FI 07.04.2018 R2018-01 MÃ¤ntyharju - Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2018-01",
+ "titulo": "Descarrilamiento de vagones cisterna con fuga de MTBE en la estación de Kinni, Mäntyharju (Finlandia)",
+ "fecha_suceso": "2018-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kinni",
+  "provincia": "Mäntyharju",
+  "pk": null,
+  "linea": "vía Savo",
+  "texto": "Estación de Kinni, vía Savo, cerca de Kouvola, Finlandia"
+ },
+ "entidades": [
+  "VR Transpoint",
+  "Agencia de Transporte de Finlandia",
+  "VR Group",
+  "Centro ELY"
+ ],
+ "resumen": "Cincuenta vagones cisterna con MTBE almacenados temporalmente en la estación de Kinni comenzaron a moverse por sí mismos el 7 de abril de 2018 debido al aumento de temperatura y la pendiente de la vía. Los vagones recorrieron 145 metros hasta colisionar con un tope de maniobras, descarrilando los dos primeros y provocando una fuga de 35.000 kg de éter metílico terc-butilo. Los servicios de rescate respondieron con recursos insuficientes y sin información previa sobre la naturaleza del cargamento, lo que retrasó la respuesta adecuada. El accidente causó daños medioambientales significativos cuyo coste total asciende a varios millones de euros.",
+ "causa_directa": "El número de topes de detención era insuficiente dada la pendiente longitudinal de la vía y el peso de los vagones. El aumento significativo de la temperatura redujo la resistencia a la rodadura y el agua de deshielo debilitó la capacidad de retención de los topes de detención.",
+ "causas_sistemicas": "La congestión del tráfico de mercancías peligrosas RID procedentes de Rusia obligó a buscar ubicaciones de almacenamiento no designadas. La Agencia de Transporte de Finlandia seleccionó las ubicaciones sin tener en cuenta los requisitos para vagones RID ni la pendiente longitudinal. Los empleados encargados del control diario no tenían formación RID ni responsabilidad de verificar que los vagones permanecieran inmóviles. No existían directrices claras sobre cómo mantener vagones inmóviles en la red ferroviaria. La falta de claridad en la obligación de notificar impidió transmitir información previa a los servicios de rescate.",
+ "recomendaciones": [
+  "A Traficom: desarrollar medios para prevenir la congestión del tráfico entre transportes de mercancías peligrosas procedentes de Rusia, en particular la adquisición y uso de información predictiva.",
+  "Operadores ferroviarios y gestores de infraestructura: realizar evaluación de riesgos del almacenamiento temporal de vagones RID fuera de estaciones designadas, observando la diligencia exigida por la legislación RID.",
+  "Operadores ferroviarios y Traficom: desarrollar la identificación y gestión de riesgos relacionados con tráfico ferroviario normal en sus sistemas de gestión de seguridad.",
+  "Traficom: elaborar directrices sobre el mantenimiento de vagones inmóviles en la red ferroviaria estatal finlandesa.",
+  "Traficom: informar a las partes interesadas de su papel y responsabilidades.",
+  "Ministerio del Interior: los servicios de rescate definirán principios de gestión remota y comunicación de imagen situacional, y elaborarán directrices sobre gestión remota.",
+  "Ministerio del Interior: garantizar que se establezca un mando de zona operativa (OAC) por parte de las autoridades públicas en tareas multiautoridad de larga duración o excepcionales (repetición de recomendación 2018-S23)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-04-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

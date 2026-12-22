@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-zz-opatovice-280712",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Opatovice-280712.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2706/2012/DI",
+ "titulo": "Colisión del tren de mercancías n.º 66395 con una motocicleta en el paso a nivel km 2,431 de la vía lateral Vlečka Elektrárna Opatovice",
+ "fecha_suceso": "2012-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "2,431",
+  "linea": "Vlečka Elektrárna Opatovice, a. s.",
+  "texto": "Paso a nivel pasivo n.º P 10405 (protegido por cruces de advertencia), vía lateral Vlečka Elektrárna Opatovice, a. s."
+ },
+ "entidades": [
+  "Elektrárny Opatovice (GI)",
+  "ČD Cargo, a. s. (FE)"
+ ],
+ "resumen": "El 28 de julio de 2012 a las 5:34, el tren de mercancías n.º 66395 colisionó con una motocicleta ligera en el paso a nivel pasivo n.º P 10405, situado en el km 2,431 de la vía lateral Vlečka Elektrárna Opatovice, a. s. El conductor de la motocicleta falleció. Se determinó que la causa directa fue la infracción del conductor de la motocicleta al no actuar con precaución ante el paso a nivel, si bien se detectaron factores contribuyentes como el mal estado del paso a nivel con visibilidad insuficiente y vegetación invadiendo el campo de visión.",
+ "causa_directa": "Comportamiento del conductor de la motocicleta ligera, que no actuó con especial precaución ante el paso a nivel ferroviario, infringiendo el § 28 apartado (1) de la Ley n.º 361/2000 Sb.",
+ "causas_sistemicas": "Incumplimiento de las normas de circulación en las vías públicas por parte del conductor de la motocicleta ligera; procedimiento incorrecto del operador ferroviario (GI) en las revisiones del paso a nivel y en el mantenimiento de las longitudes de visibilidad Lr y Dz, incumpliendo el § 26 apartado (2) del Decreto n.º 177/1995 Sb.",
+ "recomendaciones": [
+  "Al operador ferroviario – del ramal Elektrárna Opatovice, a. s.: verificar las condiciones de visibilidad reales en todos los pasos a nivel ferroviarios protegidos únicamente con cruces de advertencia y ponerlos en consonancia con la norma ČSN 73 6380, parte 7.4.",
+  "Al transportista ČD Cargo, a. s.: equipar con un dispositivo que registre la emisión de la señal acústica de aviso (señal Pozor) todos los vehículos ferroviarios de tracción que aún no estén equipados con él.",
+  "Al Drážní úřad: adoptar una medida propia encaminada a garantizar la realización de las recomendaciones de seguridad anteriores por parte de todos los operadores ferroviarios y transportistas en la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-6360",
+ "pais": "HU",
+ "erail_id": "HU-6360",
+ "md_es": "md-es/HU/2020/HU-6360 - 2020-1058-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-1058-5",
+ "titulo": "Entrada de tren en vía ocupada por fallo de detección en la instalación de enclavamiento, Budapest-Keleti",
+ "fecha_suceso": "2020-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Budapest-Keleti",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía IV, estación de Budapest-Keleti"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 23 de octubre de 2020 a las 13:03, el tren de pasajeros n.º 545 entró en la vía IV de la estación de Budapest-Keleti con señal autorizando la continuación de la marcha (dos amarillas), aunque la vía estaba ocupada por una locomotora situada delante del tope de maniobra. La instalación de enclavamiento indicaba falsamente que la vía estaba libre porque el detector de ocupación de la sección de aislamiento al final de la vía había sido desconectado eléctricamente (puenteado). El maquinista detuvo el tren intencionadamente cerca de la locomotora para evitar la colisión. La situación era idéntica en las vías V-VI de la estación.",
+ "causa_directa": "El detector de ocupación de la vía de aislamiento corta situada al final de la vía IV estaba desconectado eléctricamente (puenteado), lo que provocaba que la instalación de enclavamiento indicara falsamente que la vía estaba libre.",
+ "causas_sistemicas": "La unidad organizativa encargada del mantenimiento de la instalación de enclavamiento no funciona de acuerdo con su estructura diseñada, y el suministro de material para el mantenimiento tampoco funciona con fluidez. No fue posible determinar la hora ni las circunstancias exactas de la colocación del puente.",
+ "recomendaciones": [
+  "BA2020-1058-5-01: Revisión de la adecuación y el funcionamiento de la estructura organizativa encargada del mantenimiento de la instalación de enclavamiento, a fin de restablecer el funcionamiento ordenado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-10-23",
+ "titulo_erail": "Wrong-side signaling failure, 23/10/2020, Budapest-Keleti",
+ "ubicacion_erail": "Budapest - Keleti pályaudvar",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.500412,
+ "lng": 19.08398,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Keleti",
+ "estacion": "Budapest-Keleti"
+}

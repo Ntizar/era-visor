@@ -1,0 +1,48 @@
+{
+ "id": "si-10886",
+ "pais": "SI",
+ "erail_id": "SI-10886",
+ "md_es": "md-es/SI/2019/si-10886 - final report, postaja breg, 6. 11. 2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-32/2019/12",
+ "titulo": "Descarrilamiento del tren de mercancías internacional n.º 40851 en la unión de desvíos de los cambios n.º 8 y 9 de la estación de Breg",
+ "fecha_suceso": "2019-11-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Breg",
+  "provincia": null,
+  "pk": "494,664",
+  "linea": "Breg–Zidani Most",
+  "texto": "Unión de desvíos de los cambios n.º 8 y 9, vía n.º 2 de la estación de Breg, PK 494.664"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura d.o.o.",
+  "Slovenske železnice",
+  "Primol Rail, transportes en tráfico ferroviario de mercancías, d.o.o."
+ ],
+ "resumen": "El 06.11.2019 a las 00:58 h, el segundo eje del primer bogie del vagón n.º 16 (Sggmrs n.º 37 80 495 2537-1) del tren de mercancías internacional n.º 40851 descarriló en la unión de desvíos de los cambios n.º 8 y 9 de la estación de Breg, al salir de la vía n.º 2 hacia una vía izquierda incorrecta ordenada por la avería de un aislador de catenaria. El tren continuó con un eje descarrilado hasta detenerse en la estación de Zidani Most, en el PK 501.417, causando daños significativos en la infraestructura y en el propio vagón.",
+ "causa_directa": "La deformación de la geometría horizontal a lo largo de toda la longitud de la vía de enlace, consecuencia de la compresión del enlace de agujas debido al cruce de las agujas n.º 8 y 9 desde direcciones opuestas, provocó el ascenso de la rueda izquierda sobre la cabeza del carril izquierdo.",
+ "causas_sistemicas": "Mal estado y desgaste de los carriles de la vía de conexión, con más de 55 años de antigüedad y presencia de muesca lateral en la parte superior de la cabeza del carril. El riesgo de la infraestructura inadecuada no se puso suficientemente de manifiesto pese a que ya se había determinado tiempo atrás que la unión de agujas se estrechaba. Los intervalos de control de infraestructura no se adaptaban al aumento de riesgo por envejecimiento de los componentes.",
+ "recomendaciones": [
+  "A SŽ-Infrastruktura d.o.o.: realizar trabajos de mantenimiento de inversión en la vía de conexión de las agujas n.º 8 y 9 de la estación de Breg.",
+  "A SŽ-Infrastruktura d.o.o.: elaborar una lista de zonas críticas para la seguridad de la infraestructura ferroviaria pública donde exista riesgo de descarrilamiento, con evaluación del riesgo y programa de monitorización y ciclo de mantenimiento de inversión.",
+  "Al remitente del envío: cumplir las disposiciones de las directrices de estiba de la carga en contenedores intercambiables; la carga en los contenedores del vagón descarrilado no estaba adecuadamente asegurada contra movimientos longitudinales y transversales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-06",
+ "titulo_erail": "Train derailment, 6/11/2019, Breg station, crossover of switches No. 8 and 9 (km 494.664) – damage up to Zidani Most station",
+ "ubicacion_erail": "Breg station, crossover of switches No. 8 and 9 (km 494.664) – damage up to Zidani Most station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.0416367,
+ "lng": 15.2357868,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Breg",
+ "estacion": "Breg"
+}

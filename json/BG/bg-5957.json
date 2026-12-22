@@ -1,0 +1,45 @@
+{
+ "id": "bg-5957",
+ "pais": "BG",
+ "erail_id": "BG-5957",
+ "md_es": "md-es/BG/2019/BG 09.04.2019 Fire in RS_09.04.2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio en locomotora eléctrica n.º 46221.8 del tren rápido n.º 8602 entre las estaciones de Svoboda y Chirpan (Bulgaria)",
+ "fecha_suceso": "2019-04-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Svoboda",
+  "provincia": null,
+  "pk": "69+480",
+  "linea": "Plovdiv - Stara Zagora - Karnobat - Burgas (octava línea principal ferroviaria)",
+  "texto": "Tramo Svoboda - Chirpan, pk 69+480, sección de vía única"
+ },
+ "entidades": [
+  "BDZ «Transporte de Pasajeros» EAD",
+  "BDZ Konchar JSC",
+  "EA «Administración Ferroviaria»"
+ ],
+ "resumen": "El 9 de abril de 2019, el tren rápido n.º 8602 entre Burgas y Sofía, atendido por la locomotora eléctrica n.º 46221.8, experimentó un ruido extraño al entrar en la estación de Svoboda. Tras reanudar la marcha, la brigada percibió olor a aislamiento quemado y humo en la sala de máquinas; el tren se detuvo en el pk 69+480 en el tramo Svoboda-Chirpan. Se confirmó un incendio en la unidad compresora de la locomotora, que fue extinguido por bomberos. No hubo heridos ni daños a la infraestructura.",
+ "causa_directa": "Aflojamiento y desplazamiento de la turbina de refrigeración desde el eje del motor principal del compresor, provocando fricción acero-acero contra la pared de la cámara de salida de aire. Las chispas generadas ignieron el polvo engrasado acumulado sobre el aislamiento acústico inflamable de las paredes interiores de las cámaras del compresor, lo que propagó el fuego al aislamiento del cable de alimentación.",
+ "causas_sistemicas": "El buje de la turbina no cubría totalmente el eje del motor eléctrico (entre un cuarto y un tercio del eje quedaba expuesto), lo que contribuyó a la desestabilización del buje. El uso de aislamiento acústico inflamable en el interior de las cámaras del compresor facilitó la propagación del incendio. La ausencia de sensor térmico en la cámara de refrigeración impidió la detección temprana.",
+ "recomendaciones": [
+  "Recomendación n.º 1: Dar a conocer el contenido del informe al personal en servicio (brigadas de locomotoras y transporte). Destinatario: BDZ «Transporte de Pasajeros» EAD.",
+  "Recomendación n.º 2: Para las locomotoras renovadas en «BDZ Konchar» JSC, durante la reparación periódica mayor (RPM) de la unidad compresora, sustituir el separador de aceite, el filtro de aceite, el filtro de aire y las correas. Destinatario: BDZ «Transporte de Pasajeros» EAD.",
+  "Recomendación n.º 3: Sustituir el aislamiento acústico inflamable instalado en el interior de las paredes del conjunto compresor por material no combustible en las locomotoras renovadas en «BDZ Konchar» JSC. Destinatario: BDZ «Transporte de Pasajeros» EAD.",
+  "Recomendación n.º 4: Instalar un sensor térmico en la cámara de refrigeración del compresor y conectarlo al sistema de alarma contra incendios de la locomotora. Destinatario: BDZ «Transporte de Pasajeros» EAD."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-04-09",
+ "titulo_erail": "Fire in RS, 09-04-19, Rail section Svoboda - Chirpan (Bulgaria)",
+ "ubicacion_erail": "Rail section Svoboda - Chirpan",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

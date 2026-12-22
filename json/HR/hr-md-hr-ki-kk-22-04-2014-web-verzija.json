@@ -1,0 +1,38 @@
+{
+ "id": "hr-md-hr-ki-kk-22-04-2014-web-verzija",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR KI_KK_22_04_2014_web_verzija.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-15-27",
+ "titulo": "Descarrilamiento de tren para fines especiales por colisión con desprendimiento de rocas en la línea Knin-Zadar",
+ "fecha_suceso": "2014-04-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Oćestovo",
+  "provincia": null,
+  "pk": "5+700",
+  "linea": "M606 Zadar-Knin",
+  "texto": "Parada de Oćestovo, entre las estaciones de Kistanje y Knin, dirección Kistanje hacia Knin"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o.",
+  "Pružne Građevine d.o.o."
+ ],
+ "resumen": "El 22 de abril de 2014, aproximadamente a las 15:00 h, un tren para fines especiales que transitaba por la línea M606 Zadar-Knin en dirección Kistanje-Knin chocó contra una roca desprendida en la parada de Oćestovo (pk 5+700), descarrilando dos de los cuatro vehículos. La roca se desprendió desde una altura de unos 100 m y cayó sobre la vía tras intensas precipitaciones en las 39 horas anteriores. No hubo fallecidos ni heridos, pero sí daños materiales considerables en los vehículos y en la vía.",
+ "causa_directa": "Colisión del vehículo de vía con una pared de roca desprendida sobre la vía, lo que provocó el descarrilamiento de dos vehículos de vía.",
+ "causas_sistemicas": "Abundantes precipitaciones (20-40 l/m² en 39 horas) en el lugar del desprendimiento el día anterior al accidente, y mala visibilidad a la distancia en la parada de Oćestovo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-04-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "gb-md-uk-28-02-2017-r172017-171130-liverpool",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2017/UK 28.02.2017 R172017_171130_Liverpool.md",
+ "modelo": "qwen4-max",
+ "expediente": "17/2017",
+ "titulo": "Derrumbe parcial de un muro sobre vías en servicio en la trinchera de Lime Street, Liverpool",
+ "fecha_suceso": "2017-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Liverpool Lime Street",
+  "provincia": "Liverpool",
+  "pk": null,
+  "linea": "Liverpool Lime Street–Edge Hill",
+  "texto": "Trinchera de Lime Street, lado norte, a 0,8 millas (1,3 km) al este de Liverpool Lime Street, entre Smithdown Lane y Mason Street; cuatro vías (ascendente/descendente lenta y rápida)"
+ },
+ "entidades": [
+  "Network Rail",
+  "Ayuntamiento de Liverpool"
+ ],
+ "resumen": "El 28 de febrero de 2017, hacia las 17:38 hrs, se derrumbó parte de un muro situado en la coronación de la trinchera de Lime Street, unos 20 metros por encima de las cuatro vías en servicio entre Liverpool Lime Street y Edge Hill. Unas 170 toneladas de mampostería y escombros cayeron sobre las vías en al menos dos derrumbes, el último a las 18:02 hrs. Ningún tren fue alcanzado y no hubo heridos, pero se derribaron los cables aéreos de contacto, todas las vías quedaron bloqueadas y dos trenes próximos tuvieron que ser evacuados. Las vías permanecieron cerradas hasta el 8 de marzo de 2017 mientras se reparaban el muro, la catenaria y la vía. La investigación determinó que un terraplén de tierra construido por el arrendatario del terreno adyacente sobrecargó el muro y que Network Rail no detectó ni la sobrecarga ni la invasión de su propiedad.",
+ "causa_directa": "El muro se derrumbó porque no pudo soportar las cargas de la sobrecarga adicional generada por el terraplén de tierra construido contra él. Las lluvias intensas pudieron haber contribuido a desencadenar el derrumbe.",
+ "causas_sistemicas": "Network Rail carecía de un proceso adecuado de priorización de riesgos para orientar el alcance y la profundidad de los exámenes de estructuras del muro de contención, pese a su alta consecuencia potencial para la seguridad. El proceso de examen no exigía registrar de forma consistente información suficiente para monitorizar cambios en el riesgo (incluida la sobrecarga y los cambios de uso del suelo), existía falta de claridad entre examinadores y revisores sobre los requisitos de los exámenes y sobre qué debía declararse como «no examinado», y un examinador no había sido formado en la norma aplicable. Tampoco se proporcionaba a los inspectores información sobre los límites de la propiedad ferroviaria.",
+ "recomendaciones": [
+  "Recomendación 1 (Network Rail): revisar sus activos de muros e identificar aquellos con consecuencia de seguridad potencialmente alta en caso de fallo (descarrilamiento o caída de grandes cantidades de escombros sobre trenes), señalándolos claramente en su base de datos de activos.",
+  "Recomendación 2 (Network Rail): revisar los procedimientos de inspección y evaluación de los muros de alta consecuencia, incluyendo el nivel de detalle e imágenes recopiladas, comprobaciones adicionales desde la cima de las trincheras y el lado no ferroviario, verificación de cambios de uso del suelo y sobrecargas, uso de datos de código abierto e imágenes aéreas para comparar informes, y suministro de información sobre los límites ferroviarios a los inspectores; e implementar las mejoras identificadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Lección aprendida: las autoridades locales de planificación están obligadas a notificar al gestor de infraestructura los desarrollos propuestos a menos de 10 metros de la propiedad ferroviaria (Town and Country Planning Orders de Inglaterra 2015 y Escocia 2013); el Ayuntamiento de Liverpool consultó a Network Rail en 2004 sin obligación legal entonces. Network Rail desarrolla el proyecto CSAMS y un sistema de priorización de riesgo de muros de contención, aún no en uso por retrasos de software.",
+ "fecha": "2017-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.408047,
+ "lng": -2.977798,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Liverpool Lime Street",
+ "estacion": "Liverpool Lime Street"
+}

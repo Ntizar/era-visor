@@ -1,0 +1,38 @@
+{
+ "id": "be-md-be-25-11-2015-rapport-pittem",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2015/BE 25.11.2015 rapport_Pittem.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un autobús De Lijn con un tren SNCB en un paso a nivel en Pittem",
+ "fecha_suceso": "2015-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "L.73",
+  "texto": "Pittem, cruce de Meulebekestraat – Spoorweglaan, paso a nivel 25 - L.73, AP 34673"
+ },
+ "entidades": [
+  "De Lijn",
+  "SNCB"
+ ],
+ "resumen": "El 25 de noviembre de 2015, un autobús articulado de la empresa De Lijn queda inmovilizado en el paso a nivel 25 de Pittem tras girar erróneamente hacia dicha vía y quedar atrapado contra la señalización del paso a nivel. El conductor de un tren IC de viajeros de la SNCB (Landen – La Panne) avista el autobús a la salida de una curva y activa el freno de emergencia, pero no logra evitar la colisión. El autobús queda partido en dos y su conductor fallece en el lugar. Los tres primeros coches del tren descarrilan y se producen daños materiales en la vía, la catenaria y el puesto de señalización.",
+ "causa_directa": "La presencia de un autobús inmovilizado en un paso a nivel en el momento del paso del tren. Debido a una evaluación errónea de la situación, el autobús se introduce girando en el paso a nivel antes de la señalización de llegada del tren y queda bloqueado por la señalización del paso a nivel.",
+ "causas_sistemicas": "Factores contribuyentes: configuración de las carreteras y del paso a nivel (ángulo de 135° combinado con la estrechez de la carretera) y configuración del autobús articulado. Causa indirecta 1: falta de comunicación entre el conductor del autobús y el Centro de Control. Causa indirecta 2: incumplimiento por parte del conductor del autobús de la ruta prevista. Causa subyacente 1: conciencia insuficiente de los riesgos al desviarse de la ruta prevista. Causa subyacente 2: conciencia insuficiente de los riesgos inherentes a los pasos a nivel.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Organismo de investigación no formula recomendaciones cuando las partes implicadas ya han adoptado medidas. De Lijn ha redactado un plan de acción que se someterá al consejo de administración. Las conclusiones se incluirán en la investigación general en curso sobre accidentes en pasos a nivel.",
+ "fecha": "2015-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

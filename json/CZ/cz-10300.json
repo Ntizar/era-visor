@@ -1,0 +1,49 @@
+{
+ "id": "cz-10300",
+ "pais": "CZ",
+ "erail_id": "CZ-10300",
+ "md_es": "md-es/CZ/2022/CZ-10300 - Final_report_Hostejn_CZ-10300.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3125/2022/DI",
+ "titulo": "Circulación no asegurada del tren Ex 512 contra el tren Os 3775 en la estación ferroviaria de Hoštejn",
+ "fecha_suceso": "2022-09-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Hoštejn",
+  "provincia": null,
+  "pk": "31,257",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "Señal de salida L2 en el km 31,257, estación ferroviaria de Hoštejn, hacia la estación ferroviaria de Krasíkov"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, akciová společnost"
+ ],
+ "resumen": "El 15 de septiembre de 2022 a las 8:39 h, el tren de larga distancia Ex 512 circuló por una ruta de tren de emergencia establecida incorrectamente desde la 2.ª vía de estación de Hoštejn hacia la 1.ª vía de trayecto hacia Krasíkov, vía que estaba ocupada por el tren regional Os 3775 en sentido contrario. La circulación no asegurada fue autorizada mediante la señal de aproximación tras una ruta de tren de emergencia mal configurada. No se produjeron daños personales, con un daño total de 9 097 Kč.",
+ "causa_directa": "Autorización de la circulación del tren Ex 512 mediante la señal de aproximación tras una ruta de tren de emergencia establecida incorrectamente desde la 2.ª vía de estación de Hoštejn en dirección a la 1.ª vía de trayecto hacia Krasíkov, ocupada por el tren en sentido contrario Os 3775.",
+ "causas_sistemicas": "No supresión de los bloqueos de emergencia de los desvíos n.º 15 y 16 en la estación ferroviaria de Hoštejn, establecidos en dirección de desvío tras la circulación anterior de trenes. La Inspección Ferroviaria no detectó causa sistémica.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (NSA): Garantizar en los aparatos de enclavamiento controlados mediante puesto de operación unificado la imposibilidad de establecer una ruta de tren de emergencia introducida por el empleado operativo e informar sobre las condiciones que impiden su establecimiento, en casos de circulación por vía distinta o circulación en sentido contrario.",
+  "A la Autoridad Ferroviaria (NSA): Garantizar simultáneamente la imposibilidad de establecer una ruta de tren en una vía sobre la que esté establecida una ruta de tren de emergencia en sentido contrario o una ruta de maniobras de emergencia.",
+  "A la Autoridad Ferroviaria (NSA): Hasta la realización de la primera recomendación, considerar la configuración de la prioridad de visualización en el ordenador de entrada del puesto de servicio unificado para alertar al empleado de otra manera sobre elementos marcados con etiquetas de advertencia o de ocupación de vía.",
+  "Al gestor de infraestructura Správa železnic: Modificar la redacción del artículo 404 de la norma interna SŽ D1 para imponer al jefe de estación la obligación de comunicar el inicio de la ocupación de vía también a los empleados del servicio de tráfico afectados.",
+  "Al gestor de infraestructura Správa železnic: Adoptar una medida que impida el uso no autorizado de las tarjetas de identificación personal de los empleados por personas distintas de sus titulares."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-09-15",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 15/09/2022, at Hoštejn station",
+ "ubicacion_erail": "Hoštejn station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8729573,
+ "lng": 16.7739939,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hoštejn",
+ "estacion": "Hoštejn"
+}

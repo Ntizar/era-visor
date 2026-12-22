@@ -1,0 +1,41 @@
+{
+ "id": "hu-3101",
+ "pais": "HU",
+ "erail_id": "HU-3101",
+ "md_es": "md-es/HU/2013/HU 23.12.2013_1118_5_zarojel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-1118-5",
+ "titulo": "Colisión de tren internacional de pasajeros con vehículo atascado en paso a nivel AS 1458 entre Győr y Öttevény (Hungría)",
+ "fecha_suceso": "2013-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Győr-Öttevény",
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo entre las estaciones Győr y Öttevény",
+  "texto": "Paso a nivel AS 1458, tramo entre las estaciones Győr-Öttevény, Hungría"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 23 de diciembre de 2013, un vehículo que se dirigía desde Győr hacia Szombathely quedó atascado en el paso a nivel AS 1458 situado entre las estaciones Győr-Öttevény. El conductor notificó a la policía, pero debido a la imprecisión en la identificación del lugar y a malentendidos, la parada de circulación se ordenó en otra línea ferroviaria cercana. El tren internacional de pasajeros n.º 165 (Zúrich–Budapest) colisionó con el vehículo atascado, que se incendió y propagó el fuego a la locomotora. La extinción del incendio se retrasó porque la puesta fuera de tensión de la catenaria tardó 103 minutos, resultando la locomotora gravemente dañada e irreparable.",
+ "causa_directa": "Un vehículo quedó atascado en el paso a nivel AS 1458 y la policía, al no poder identificar correctamente la ubicación, detuvo el tráfico en otra línea ferroviaria distinta, permitiendo que el tren n.º 165 colisionara con el vehículo.",
+ "causas_sistemicas": "No existe un modo fiable de identificar inequívocamente los pasos a nivel para solicitar ayuda. El procedimiento de puesta a tierra de la catenaria es excesivamente lento (75 min según norma), los presentes en el lugar (bomberos, maquinista) no están autorizados ni equipados para realizarla, y la gestión del tráfico durante la emergencia fue deficiente.",
+ "recomendaciones": [
+  "BA2013-1118-5-01: Al ministro responsable del transporte – exigir en la normativa de señales en carretera que los pasos a nivel exhiban su identificación y el modo de solicitar ayuda, para actuar con rapidez y en el lugar adecuado ante obstáculos.",
+  "BA2013-1118-5-02: A la Autoridad Nacional de Transporte – examinar en el sistema de gestión de seguridad del operador de la red el procedimiento de puesta a tierra de emergencia de la catenaria (personas autorizadas, dotación de equipos, normas) y adoptar medidas para acelerar sustancialmente el proceso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-12-23",
+ "titulo_erail": "Level crossing accident, 23/12/2013, Gyor és Öttevény (Hungary)",
+ "ubicacion_erail": "Gyor és Öttevény",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

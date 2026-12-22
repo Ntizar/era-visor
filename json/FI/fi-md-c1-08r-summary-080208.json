@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c1-08r-summary-080208",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C1-08R-Summary-080208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de cinco vagones de maniobras en el patíón ferroviario de Heikkilä en Turku, Finlandia",
+ "fecha_suceso": "2008-02-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Heikkilä",
+  "provincia": "Turku",
+  "pk": null,
+  "linea": null,
+  "texto": "Patíón ferroviario de Heikkilä en Turku, vía en curva sujeta con clavos"
+ },
+ "entidades": [],
+ "resumen": "El 8 de febrero de 2008 a las 9:53 h, tres vagones cisterna rusos y dos vagones cerrados rusos se descarrilaron durante maniobras en el patíón ferroviario de Heikkilä en Turku, Finlandia. La vía resultó dañada en un tramo de unos 70 metros. El descarrilamiento se produjo al ceder la vía bajo el peso de los pesados vagones cisterna.",
+ "causa_directa": "La vía, que estaba en mal estado y sujeta con clavos de vía, cedió bajo el peso de los pesados vagones cisterna. Además, los ejes de pivote de los vagones, secos y sin lubricar, ejercieron una presión adicional sobre la curva de la vía.",
+ "causas_sistemicas": "Mal estado de la vía y falta de mantenimiento adecuado en vías secundarias utilizadas para transporte de mercancías peligrosas. Falta de lubricación de los ejes de pivote de los vagones.",
+ "recomendaciones": [
+  "Establecer un límite de velocidad de 20 km/h para los vagones que transporten mercancías peligrosas en vías secundarias sujetas con clavos (Junta de Investigación de Accidentes de Finlandia)",
+  "Prestar especial atención en la monitorización del estado de la vía y del patíón ferroviario, así como en los trabajos de sujeción de raíles, a las rutas y vías utilizadas para el transporte de mercancías peligrosas (Junta de Investigación de Accidentes de Finlandia)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

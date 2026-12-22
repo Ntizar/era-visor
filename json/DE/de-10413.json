@@ -1,0 +1,42 @@
+{
+ "id": "de-10413",
+ "pais": "DE",
+ "erail_id": "DE-10413",
+ "md_es": "md-es/DE/2022/DE-10413- Interim Statemet -Zwischenbericht_Zugkollision_Bf_Meinersen_-_Hp_Leiferde_(b_Gifhorn) V1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2022-11/002-3323",
+ "titulo": "Colisión de trenes de mercancías entre Bf Meinersen y Hp Leiferde (b Gifhorn) el 17/11/2022",
+ "fecha_suceso": "2022-11-17",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bf Meinersen–Hp Leiferde (b Gifhorn)",
+  "provincia": null,
+  "pk": "208,92",
+  "linea": "6107",
+  "texto": "Entre la estación de Meinersen y la parada de Leiferde (b Gifhorn), delante del bloque LZB 86"
+ },
+ "entidades": [
+  "BEU"
+ ],
+ "resumen": "El 17/11/2022 a las 03:26 h, el tren de mercancías DGS 42593, en circulación desde Antwerpen-Noord (Bélgica) hasta Köthen Mitte, colisionó con el tren de mercancías DGS 90977 que se encontraba detenido delante del bloque LZB 86, entre la estación de Meinersen y la parada de Leiferde. En la colisión resultó una persona levemente herida y se produjeron daños materiales considerables en la infraestructura y en los vehículos implicados. La investigación se centrará en los procedimientos operativos del maquinista del tren DGS 42593.",
+ "causa_directa": null,
+ "causas_sistemicas": "Al maquinista del tren de mercancías se le concedió, tras una interrupción de la transmisión LZB, la autorización para continuar la marcha como tren guiado por señalización mediante una orden escrita. La aplicación y ejecución de las disposiciones operativas relativas a la comprobación de liberación individual forman parte de las investigaciones en curso.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-11-17",
+ "titulo_erail": "Trains collision, 17/11/2022, Hp. Leiferde",
+ "ubicacion_erail": "Hp. Leiferde",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4564281,
+ "lng": 10.4279164,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leiferde",
+ "estacion": "Leiferde"
+}

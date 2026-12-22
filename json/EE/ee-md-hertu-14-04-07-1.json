@@ -1,0 +1,41 @@
+{
+ "id": "ee-md-hertu-14-04-07-1",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2007/Hertu.14.04.07[1].md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros Pärnu-Tallinn y turismo BMW en el paso a nivel de Hertu (Estonia)",
+ "fecha_suceso": "2007-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "condado de Rapla",
+  "pk": "58,163",
+  "linea": "Pärnu – Tallin",
+  "texto": "Paso a nivel de Hertu sin regulación automática, entre las estaciones de Lelle y Rapla, km 1,077 de la carretera Hertu – Põrsaku"
+ },
+ "entidades": [
+  "Edelaraudtee AS",
+  "Edelaraudtee Veeremi OÜ",
+  "Edelaraudtee Infrastruktuuri AS"
+ ],
+ "resumen": "El 14 de abril de 2007 a las 18:08, en el paso a nivel de Hertu (no regulado automáticamente), entre las estaciones de Lelle y Rapla, se produjo una colisión entre el tren de pasajeros n.º 0232 Pärnu-Tallinn y un turismo BMW 525. El conductor del turismo falleció y su acompañante sufrió heridas leves. El vagón motor del tren diésel sufrió daños; ni el maquinista ni los pasajeros resultaron heridos. La causa fue un error humano del conductor del automóvil, que no se aseguró de la aproximación del tren ni se detuvo antes de las vías.",
+ "causa_directa": "La negligencia del conductor del automóvil BMW causó el accidente: no miró hacia la izquierda para comprobar si se aproximaba un tren de pasajeros y no detuvo el vehículo en el lugar previsto junto a la vía para dejar pasar el tren.",
+ "causas_sistemicas": "La concentración del conductor en el sol que le daba de frente y en el niño sentado a la derecha en la parte trasera no favoreció la atención al tren que se aproximaba por la izquierda. La posición baja del conductor pudo verse condicionada por la hierba relativamente alta de la pradera sin mantener junto al paso a nivel.",
+ "recomendaciones": [
+  "A Edelaraudtee AS: informar a los miembros de la comisión sobre el accidente ocurrido en el paso a nivel de Hertu para la revisión correspondiente a la primavera-verano del próximo año. La comisión deberá revisar y emitir un juicio sobre la visibilidad desde la dirección de aproximación del tren de la pradera situada en las inmediaciones del paso a nivel, dada la altura reducida del automóvil, y, si fuera necesario, dirigirse al propietario de la pradera para su mantenimiento adecuado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

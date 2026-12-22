@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2017-08-16-final-report-derailment-16-august-2017-eng-final",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-08-16_Final report derailment 16 August 2017_ENG_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-02/17",
+ "titulo": "Descarrilamiento del tren 62946 en la línea Belgrado (Enlace B – Enlace K) por mal estado de la vía",
+ "fecha_suceso": "2017-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Belgrado",
+  "pk": null,
+  "linea": "Patio de clasificación de Belgrado \"A\" - Enlace \"B\" - Enlace \"K\" - Resnik",
+  "texto": "Entre los enlaces \"B\" y \"K\", ruta arterial principal"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "El 16 de agosto de 2017 a las 15:30 h, el tren n.º 62946 descarriló en la ruta arterial principal Patio de clasificación de Belgrado «A» – Enlace «B» – Enlace «K» – Resnik, entre los enlaces «B» y «K». La causa inmediata fue el estado insatisfactorio de la línea ferroviaria: fijaciones y herrajes ausentes o sueltos, traviesas podridas y agrietadas (con más de 50 años de antigüedad) en al menos 7 traviesas consecutivas, combinado con un ensanchamiento ocasional de la vía superior al límite operativo de +35 mm. Esto provocó la apertura de los carriles bajo carga y la caída de la rueda delantera izquierda del quinto vagón. Tras el accidente se sustituyó completamente la superestructura entre los km 4+120 y 6+145, reabriendo la línea el 11 de octubre de 2017.",
+ "causa_directa": "Estado insatisfactorio de la línea ferroviaria: fijaciones y herrajes ausentes y sueltos, traviesas podridas y agrietadas en al menos 7 traviesas, combinadas con un ensanchamiento ocasional de la vía por encima del máximo operativo de +35 mm, lo que provocó la apertura de los carriles bajo carga y la caída de la rueda delantera izquierda del quinto vagón. El espesor del reborde de la rueda derecha guía estaba en el mínimo permitido (22 mm).",
+ "causas_sistemicas": "El mantenimiento de la línea se encontraba por debajo del mínimo técnico aceptable. Las Directrices 339 (2001/2004) introdujeron la «reducción de velocidad» como medida alternativa ante estado insatisfactorio, eliminando la obligación de actuar antes de alcanzar los límites operativos. Ni el Reglamento sobre Condiciones Técnicas ni las Directrices 339 definen explícitamente los límites operativos para traviesas y fijaciones que requieran medidas correctivas inmediatas o cierre de la vía.",
+ "recomendaciones": [
+  "SR_01/17 – A la Dirección de Ferrocarriles: definir en el Reglamento existente sobre condiciones técnicas para el mantenimiento de la superestructura las condiciones límite que requieran acciones correctivas inmediatas o cierre de la línea.",
+  "SR_02/17 – A la Dirección de Ferrocarriles: definir en el Reglamento existente los criterios para los períodos de revisiones intermedias generales en la superestructura de la vía.",
+  "SR_03/17 – A IŽS a.d.: modificar las Directrices 339 conforme a las Directrices de 1989 y a las Normas SRPS EN 13848-1, -2, -6 para futuros vagones de medición.",
+  "SR_04/17 – A IŽS a.d.: prescribir que, si durante la medición con vagón se produce una interrupción en la continuidad, el control de parámetros de la superestructura se realice necesariamente en el lugar de la perturbación.",
+  "SR_05/17 – A IŽS a.d.: evaluar el riesgo del tráfico de trenes en la ruta Patio de maniobras de Belgrado «A» – Enlace «B» – Enlace «K» – Resnik, dado el mantenimiento inadecuado y el estado de las vías.",
+  "SR_06/17 – A Srbija Kargo a.d.: impartir formación excepcional a conductores y personal para el caso de disparo de la protección de tracción, incluyendo comprobación visual del estado del tren desde la locomotora.",
+  "SR_07/17 – Al Ministerio de Construcción, Transporte e Infraestructura: realizar una comprobación excepcional del estado de la infraestructura en la ruta Patio de maniobras de Belgrado «A» – Enlace «B» – Enlace «K» – Resnik y adoptar medidas si es necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

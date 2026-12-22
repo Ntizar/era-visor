@@ -1,0 +1,37 @@
+{
+ "id": "cz-6092",
+ "pais": "CZ",
+ "erail_id": "CZ-6092",
+ "md_es": "md-es/CZ/2019/CZ-6092 - Investigation_Report_Baterie_Orechovka.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3398/2019/DI",
+ "titulo": "Descarrilamiento en marcha del tranvía de la línea n.º 1 entre las paradas Baterie y Ořechovka en Praga",
+ "fecha_suceso": "2019-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Praga",
+  "pk": null,
+  "linea": "Línea n.º 1 de tranvía, tramo entre paradas Baterie y Ořechovka",
+  "texto": "Vía de tranvía, ciudad de Praga, distrito municipal de Praga 6, calle Střešovická, tramo entre paradas Baterie – Ořechovka"
+ },
+ "entidades": [
+  "Dopravní podnik hlavního města Prahy, akciová společnost"
+ ],
+ "resumen": "El 17 de septiembre de 2019 a las 8:12 h, el tranvía de la línea n.º 1 (orden 1), tipo Škoda 15T, sufrió un descarrilamiento en marcha entre las paradas Baterie y Ořechovka en la calle Střešovická de Praga. El descarrilamiento se originó por la avería técnica de una rueda del tranvía —desprendimiento del aro— causada por una mezcla inadecuada de los segmentos de caucho de la suspensión de la rueda compuesta. No hubo heridos, pero los daños ascendieron a 806 417 Kč. La Inspección Ferroviaria checa no emitió recomendaciones de seguridad dado que el operador DPP ya había adoptado medidas preventivas.",
+ "causa_directa": "Avería técnica de la rueda del tranvía – desprendimiento del aro (aflojamiento de la banda).",
+ "causas_sistemicas": "Mezcla inadecuada (no duradera) de los segmentos de caucho de la suspensión de la rueda compuesta del tranvía. Los procedimientos internos del operador DPP no estaban claramente implementados ni actualizados para este tipo de avería en el momento del suceso.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-17",
+ "titulo_erail": "Train derailment, 17-09-19, Praha, open tram line between Baterie and Orechovka tram stop (Czech Republic)",
+ "ubicacion_erail": "Praha, open tram line between Baterie and Orechovka tram stop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

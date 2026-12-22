@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-311206-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-311206-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0059/2006",
+ "titulo": "Arrollamiento de peatón en el paso entre andenes del apeadero de Hostalric (Barcelona)",
+ "fecha_suceso": "2006-12-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Hostalric",
+  "provincia": "Barcelona",
+  "pk": "171,039",
+  "linea": "270 Barcelona-Portbou",
+  "texto": "Paso enmaderado entre andenes del apeadero de Hostalric, vía par, traza recta"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren de Larga Distancia nº 462 de Renfe, procedente de Portbou con destino Cartagena, arrolló mortalmente a un varón de 81 años que cruzaba por el paso enmaderado entre andenes del apeadero de Hostalric. El tren circulaba a 121 km/h sin parada prescrita en el apeadero. La víctima no se percató de la llegada del tren pese a las advertencias acústicas del maquinista. No se produjeron daños materiales ni en instalaciones ni en material móvil.",
+ "causa_directa": "Imprudencia de la víctima al cruzar indebidamente la vía por el paso enmaderado del apeadero sin percatarse de la presencia del tren 462 que circulaba sin parada prescrita.",
+ "causas_sistemicas": "El apeadero carecía de paso inferior peatonal, lo que constituía un foco de peligro para los usuarios que cruzaban entre andenes.",
+ "recomendaciones": [
+  "Instalación de cartelones informativos en los andenes del apeadero de Hostalric.",
+  "Instalación de señalización vertical en los accesos al paso entarimado del apeadero de Hostalric."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-12-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

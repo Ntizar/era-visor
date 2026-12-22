@@ -1,0 +1,39 @@
+{
+ "id": "hr-md-hr-19-03-2015-kona-no",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 19.03.2015 Konačno_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-35",
+ "titulo": "Colisión de un DMV contra un árbol caído sobre la vía en la línea M301 entre las estaciones de Čeminac y Beli Manastir",
+ "fecha_suceso": "2015-03-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Čeminci",
+  "provincia": null,
+  "pk": "24+400",
+  "linea": "M301",
+  "texto": "Bosque de Haljevo, entre las estaciones de Čeminci (PK 17+264) y Beli Manastir (PK 27+260), PK 24+400"
+ },
+ "entidades": [
+  "HŽI Istok",
+  "Hrvatske Šume (Bosques de Croacia)",
+  "Repartición Forestal de Darda"
+ ],
+ "resumen": "El 19 de marzo de 2015, durante trabajos de tala de árboles junto a la vía M301 en el bosque de Haljevo, dos árboles fueron derribados sobre la vía tras apoyarse uno sobre otros y ceder sus raíces por el suelo empapado. A las 18:35, el tren de pasajeros DM n.º 6214 colisionó con la copa del árbol caído en el PK 24+400, sufriendo daños considerables en la parte frontal. Ningún pasajero ni miembro del personal resultó herido. Al intentar trasladar el vehículo dañado a la estación de Beli Manastir, el DMV descarriló al chocar el bogie delantero con el arado dañado.",
+ "causa_directa": "Impacto del tren contra un árbol que había caído sobre la vía, provocado por la inestabilidad de los árboles tras un período prolongado de precipitaciones que empapó el suelo y las raíces.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos prescritos definidos en el Reglamento sobre protección en el trabajo en el sector forestal (NN 10/86). Densa vegetación forestal junto a la vía. Evaluación errónea por parte de los trabajadores sobre la estabilidad del árbol talado que se apoyaba en otros dos árboles. Ausencia del jefe de turno del sector forestal durante la tala de los últimos cinco árboles.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-03-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

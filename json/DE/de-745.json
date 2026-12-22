@@ -1,0 +1,47 @@
+{
+ "id": "de-745",
+ "pais": "DE",
+ "erail_id": "DE-745",
+ "md_es": "md-es/DE/2009/Untersuchungsbericht 17072009_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2009-07/012-3323",
+ "titulo": "Descarrilamiento de vagón cisterna por fallo de cojinete en la línea Rheine–Löhne (Westf.) cerca de Bruchmühlen",
+ "fecha_suceso": "2009-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bruchmühlen",
+  "provincia": null,
+  "pk": "101,700",
+  "linea": "VzG 2992 Rheine - Löhne (Westf.)",
+  "texto": "Entre las estaciones de Bf Bruchmühlen y Bf Bünde, pk 101,700"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG",
+  "GATX Rail Germany GmbH"
+ ],
+ "resumen": "El 17 de julio de 2009 a las 00:20 h se descarriló un vagón cisterna cargado con mercancías peligrosas (UN 1202) del tren CS 61084 en la línea VzG 2992 Rheine-Löhne entre las estaciones de Bruchmühlen y Bünde. El vagón Zas 33 80 7957 300-6, propiedad de GATX Rail Germany GmbH, descarriló con el bogie delantero tras la rotura del eje de rueda causada por un cojinete sobrecalentado en el eje 1R. No hubo víctimas personales ni salida de sustancias peligrosas, pero se produjeron daños considerables en la superestructura de la vía y un cruce ferroviario, con un importe aproximado de 720.000 €.",
+ "causa_directa": "Fallo del cojinete del eje de rueda 1R del bogie delantero del vagón cisterna, provocando un sobrecalentamiento que derivó en la fusión y cizallamiento de la pata del eje de rueda, lo que causó el descarrilamiento del bogie.",
+ "causas_sistemicas": "Posible degradación de la grasa lubricante utilizada (blandura anómala y contenidos elevados de hierro, cobre y zinc tras solo 1.100 km). Jaulas de cojinete de latón más propensas a fallos por vibraciones y aflojamiento de remaches. Remaches de latón asentados en agujeros holgados que favorecían la inestabilidad del cojinete. No se pudo determinar si el defecto fue detectado o no durante inspecciones previas.",
+ "recomendaciones": [
+  "Sustitución de las jaulas de latón remachadas por jaulas de los cojinetes de plástico (destinatario: propietario/explotador del vehículo)",
+  "Verificación de si la instalación de detectores de descarrilamiento y/o sensores para la detección de cojinetes sobrecalentados puede contribuir a un aumento medible de la seguridad frente a descarrilamientos"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-07-17",
+ "titulo_erail": "Train derailment, 17-07-09, Strecke: Bruchmühlen - Bünde (Germany)",
+ "ubicacion_erail": "Strecke: Bruchmühlen - Bünde",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.2043743,
+ "lng": 8.4490573,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bruchmühlen",
+ "estacion": "Bruchmühlen"
+}

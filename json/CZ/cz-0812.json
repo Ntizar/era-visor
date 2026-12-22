@@ -1,0 +1,42 @@
+{
+ "id": "cz-0812",
+ "pais": "CZ",
+ "erail_id": "CZ-0812",
+ "md_es": "md-es/CZ/2012/ZZ_Prelouc_14122012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4419/2012/DI",
+ "titulo": "Colisión del tren Os 8662 con un automóvil en el paso a nivel P4907 entre Přelouč y Řečany nad Labem, con descarrilamiento",
+ "fecha_suceso": "2012-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "320,829",
+  "linea": "línea nacional entre Přelouč y Řečany nad Labem",
+  "texto": "2.ª vía de tráfico, paso a nivel P4907 en el km 320,829"
+ },
+ "entidades": [
+  "SŽDC, s. o.",
+  "ČD, a. s."
+ ],
+ "resumen": "El 14 de diciembre de 2012 a las 20:57 h, el tren regional de pasajeros Os 8662 colisionó con un automóvil en el paso a nivel P4907, situado en la vía nacional entre las estaciones Přelouč y Řečany nad Labem. El automóvil se había atascado en el espacio del paso a nivel tras deslizarse la rueda delantera derecha al hueco del relleno de paneles del borde de la calzada, que no disponía de la anchura libre requerida. Como consecuencia de la colisión, el primer eje del primer bogie del tren descarrilló. No hubo heridos; el daño total ascendió a 9 139 569 Kč.",
+ "causa_directa": "Atascamiento del automóvil en el espacio del paso a nivel, tras el previo deslizamiento de la rueda delantera derecha en el hueco del relleno de panel que forma el borde de la calzada del paso a nivel, que no dispone de los parámetros requeridos de anchura libre.",
+ "causas_sistemicas": "La explotación del paso a nivel con una calzada en una ejecución que no corresponde al requisito de anchura libre conforme al § 37 apart. 2 de la Ley n.º 13/1997 Sb., poniendo en peligro la seguridad de los usuarios de la circulación en la vía pública. Factores contribuyentes: la hora nocturna y la capa de nieve arrastrada por el viento, que distorsionaban la muy mala visibilidad desde el vehículo hacia la calzada del paso a nivel.",
+ "recomendaciones": [
+  "Al gestor de la vía (SŽDC): verificar en todos los pasos a nivel reconstruidos durante la vigencia del § 37 apart. 2 de la Ley n.º 13/1997 Sb. si garantizan una anchura libre de al menos 5 m; poner en conformidad los que tengan anchura insuficiente; comprobar y armonizar la clasificación de las vías de paso a nivel en los datos de SŽDC con los datos municipales.",
+  "Al Órgano Ferroviario (autoridad de seguridad checa): adoptar medidas para extender las recomendaciones anteriores a los demás gestores de vías de la República Checa.",
+  "Al Organismo de Normalización Técnica, Metrología y Ensayos del Estado: complementar el capítulo 5.1.2 de la norma ČSN 73 6380 sobre pasos a nivel con reglas que establezcan un margen de seguridad (arcén reforzado) más allá de la anchura libre del paso a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-12-14",
+ "titulo_erail": "Level crossing accident, 14.12.2012, open line between Prelouc station and Lhota pod Prelouci stop (Czech Republic)",
+ "ubicacion_erail": "open line between Prelouc station and Lhota pod Prelouci stop",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

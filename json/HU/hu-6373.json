@@ -1,0 +1,46 @@
+{
+ "id": "hu-6373",
+ "pais": "HU",
+ "erail_id": "HU-6373",
+ "md_es": "md-es/HU/2020/HU-6373 - 2020-1144-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-1144-5",
+ "titulo": "Descarrilamiento del tren n.º 4015 entre las estaciones de Békásmegyer y Budakalász (línea HÉV de Budapest)",
+ "fecha_suceso": "2020-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Budakalász",
+  "provincia": null,
+  "pk": null,
+  "linea": "BHÉV (HÉV de Budapest)",
+  "texto": "Vía izquierda entre las estaciones de Békásmegyer y Budakalász, tramo de vía entre los desvíos n.º 12-6"
+ },
+ "entidades": [
+  "MÁV-HÉV Zrt.",
+  "BKV Zrt."
+ ],
+ "resumen": "El 14 de noviembre de 2020, durante trabajos en vía cerrada en la vía izquierda entre las estaciones de Békásmegyer y Budakalász, los trenes impares salían de Budakalász hacia la vía derecha por la conexión de desvíos n.º 12-6. El tercer coche del tren n.º 4015, que salió a las 12:52, descarriló en el tramo de vía situado entre los dos desvíos. La causa principal fue una deformación plana de la cabeza del riel superior al límite dimensional, originada por trabajos de mantenimiento previos que no se detectaron porque la medición de control posterior no se extendió al tramo afectado. No hubo lesiones personales.",
+ "causa_directa": "Deformación plana de la cabeza del riel por encima del límite dimensional en el punto del descarrilamiento, agravada por el cambio previo de traviesas en agujas unidas a la vía, sin que se detectara ni corrigiera porque la medición de comprobación posterior a los trabajos no se extendió al tramo de vía unido afectado.",
+ "causas_sistemicas": "Las normas de mantenimiento de vía no exigen la comprobación de la geometría de la vía en los casos en que esta no se haya desmontado pero su geometría haya cambiado como efecto secundario de reparaciones adyacentes. Además, la instrucción de supervisión de vía prescribe frecuencias de medición insuficientes para las vías de tramo abierto y las uniones de vías transitadas por trenes.",
+ "recomendaciones": [
+  "BA2020-1144-5-01 (destinatario: MÁV-HÉV Zrt.): Revisar las disposiciones sobre la frecuencia de las mediciones de vía en las normas de supervisión de vía aplicables a la red ferroviaria de MÁV-HÉV, a fin de garantizar la inspección de las vías transitadas por trenes con la frecuencia adecuada; teniendo en cuenta también la definición de los conceptos relativos a las vías.",
+  "BA2020-1144-5-02 (destinatario: MÁV-HÉV Zrt.): Modificar las normas y prácticas de supervisión de vía aplicables a la red ferroviaria de MÁV-HÉV, de modo que las mediciones de comprobación posteriores a las reparaciones de vía se extiendan, con una longitud adecuada, también a aquellos tramos de vía no incluidos en el trabajo pero unidos a los mismos, cuya geometría pueda haber sido modificada por la intervención."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-11-14",
+ "titulo_erail": "Train derailment, 14-11-20, Budakalász (Hungary)",
+ "ubicacion_erail": "Railway station Nasice",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6161355,
+ "lng": 19.0549536,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budakalász",
+ "estacion": "Budakalász"
+}

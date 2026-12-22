@@ -1,0 +1,47 @@
+{
+ "id": "se-261",
+ "pais": "SE",
+ "erail_id": "SE-261",
+ "md_es": "md-es/SE/2005/Report-extract_28022005-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2007:2",
+ "titulo": "Colisión con tope de vía y descarrilamiento de tren de mercancías con cloro en la estación de Ledsgård (Suecia)",
+ "fecha_suceso": "2005-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ledsgård",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 1 (apartadero), límite de la estación de Ledsgård, sentido con pendiente descendente del 9‰"
+ },
+ "entidades": [
+  "SHK (Junta Sueca de Investigación de Accidentes)",
+  "Agencia Ferroviaria Sueca",
+  "Agencia Sueca de Servicios de Rescate"
+ ],
+ "resumen": "El 28 de febrero de 2005, el tren de mercancías 5525, compuesto por una locomotora eléctrica y 12 vagones cargados con cloro, no pudo detenerse en la señal intermedia 33 de la estación de Ledsgård. La causa principal fue que los dispositivos de cambio vacío/cargado de los vagones estaban en posición «VACÍO» en lugar de «CARGADO», lo que redujo gravemente la capacidad real de frenado. A ello se sumó la falta de codificación de la pendiente en las instrucciones del ATC, que retrasó la activación de los frenos automáticos. El tren pasó la señal a 43 km/h y golpeó los topes de vía a 39 km/h, descarrilando la locomotora y varios vagones. No hubo fuga de cloro, pero los vagones dañados debieron vaciarse antes de las operaciones de rescate.",
+ "causa_directa": "La capacidad real de frenado del tren estaba gravemente reducida porque todos los dispositivos de cambio vacío/cargado estaban en la posición incorrecta (VACÍO en lugar de CARGADO), lo que impidió que el tren se detuviera antes de la señal de parada en la vía 1 de Ledsgård.",
+ "causas_sistemicas": "Falta de comprobación de la posición de la palanca VACÍO/CARGADO durante los preparativos en Bohus. Pendiente no codificada en las instrucciones del ATC. Topes de vía mal diseñados. Formación y rutinas inadecuadas para el personal de seguridad. Sistema rudimentario de seguimiento de funciones. Ausencia de barreras que impidan la salida de un tren sin verificación de la relación de frenado. El sistema de frenadas de prueba no es suficiente para detectar desviaciones respecto a la relación teórica de frenado.",
+ "recomendaciones": [
+  "A la Agencia Ferroviaria Sueca: tomar medidas para minimizar el riesgo de fallos individuales relacionados con el establecimiento de la capacidad de frenado, por ejemplo mediante listas de verificación o una entrada separada que indique que se ha comprobado la posición de la palanca de ajuste (RJ 2007:2 R1).",
+  "A la Agencia Ferroviaria Sueca: introducir requisitos para el seguimiento posterior del personal de seguridad, tanto poco después de la formación básica o cambios laborales como regularmente durante su período de servicio (RJ 2007:2 R2).",
+  "A la Agencia Ferroviaria Sueca: tomar medidas para garantizar que la planificación y el seguimiento del trabajo realizado por los operadores mejore (RJ 2007:2 R3).",
+  "A la Agencia Ferroviaria Sueca: tomar medidas para garantizar que los gestores de infraestructura tengan procedimientos en sus directrices de seguridad que minimicen el riesgo de deficiencias en la planificación (RJ 2007:2 R4).",
+  "A la Agencia Ferroviaria Sueca: considerar si existe la necesidad de desarrollar un conjunto de principios y normas integrales para vías de seguridad centrados en cómo debe realizarse el frenado seguro de los vehículos (RJ 2007:2 R5).",
+  "A la Agencia Sueca de Servicios de Rescate: desarrollar un Sistema Integrado de Apoyo a la Decisión para la protección contra accidentes (RIB) y modelos de cálculo detallados para la exposición a productos químicos (RJ 2007:2 R6).",
+  "A la Agencia Sueca de Servicios de Rescate: encontrar una forma adecuada de informar a los servicios de rescate municipales sobre la responsabilidad de los operadores tanto por las medidas de reparación de daños como por los costes concomitantes durante una operación de rescate (RJ 2007:2 R7)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2005-02-28",
+ "titulo_erail": "Train derailment, 2005-02-28, Ledsgård station south of Gothenburg (Sweden)",
+ "ubicacion_erail": "Ledsgård station south of Gothenburg",
+ "n_recomendaciones_erail": 14,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

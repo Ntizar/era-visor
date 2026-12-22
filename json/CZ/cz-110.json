@@ -1,0 +1,43 @@
+{
+ "id": "cz-110",
+ "pais": "CZ",
+ "erail_id": "CZ-110",
+ "md_es": "md-es/CZ/2006/Investigation_report-17102006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-143/2006/DI",
+ "titulo": "Descarrilamiento de seis vagones del tren de mercancías Nex 47338 en la estación Děčín východ (República Checa)",
+ "fecha_suceso": "2006-10-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Děčín východ",
+  "provincia": null,
+  "pk": "455,939",
+  "linea": "503 Ústí nad Labem-Střekov – Děčín hl. n.",
+  "texto": "Punto de cruce n.º 3 (aguja n.º 3), vía de circulación n.º 2 a vía de estación n.º 28"
+ },
+ "entidades": [
+  "ČD, a. s.",
+  "Správa železniční dopravní cesty (SDC)"
+ ],
+ "resumen": "El 17 de octubre de 2006 a las 01:43 h, el tren de mercancías Nex 47338, compuesto por una locomotora y dieciocho vagones, descarriló seis vagones cargados (series Laaes y Laaeks) situados en la cola del tren al pasar por la aguja n.º 3 del punto de cruce en la estación Děčín východ, a una velocidad de 40 km/h. El daño total ascendió a 13 376 617 CZK sin heridos ni fallecidos. La causa fue la rotura súbita de la aguja recta izquierda del punto de cruce debido a una fisura de fatiga con un defecto de fabricación en el acero.",
+ "causa_directa": "Rotura súbita de la aguja recta izquierda del punto de cruce n.º 3 causada por una fisura de fatiga que partía del borde del talón de la aguja, influida por un defecto de fabricación (incumplimiento del límite inferior de resistencia para el acero 95 ČSD-Vk).",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-10-17",
+ "titulo_erail": "Train derailment, 17/10/2006, Station: Decin-vychod (Czech Republic)",
+ "ubicacion_erail": "Station: Decin-vychod",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7751307,
+ "lng": 14.2232933,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Děčín východ",
+ "estacion": "Děčín východ"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "se-md-se-10152-shk2023-04-ursp-rning-malmbanan",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2021/SE-10152 - SHK2023_04 Urspårning Malmbanan.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-18/21",
+ "titulo": "Descarrilamiento de tren de mercancías en la línea Malmbanan entre Sikträsk y Linaälv, provincia de Norrbotten",
+ "fecha_suceso": "2021-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Norrbotten",
+  "pk": "1332+395–400",
+  "linea": "Malmbanan",
+  "texto": "Tramo entre las paradas de tráfico Sikträsk y Linaälv, kilómetro 1332+395–400"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Sperry Rail"
+ ],
+ "resumen": "El 7 de noviembre de 2021 descarriló un tren de mercancías cargado con mineral de hierro entre las paradas de tráfico Sikträsk y Linaälv en la línea Malmbanan, provincia de Norrbotten. El tren, compuesto por dos locomotoras y 68 vagones, descarriló con 40 vagones. No se produjeron lesiones personales, pero sí daños considerables en los vehículos ferroviarios y en la infraestructura. El descarrilamiento fue causado por una grieta de fatiga en el riel que provocó su rotura. La formación de la grieta no había sido identificada en el sistema de mantenimiento preventivo del administrador de la infraestructura.",
+ "causa_directa": "Una grieta de fatiga en el riel, iniciada a partir de una inclusión interna de aproximadamente 1 mm producida durante la fabricación del acero, provocó la rotura del riel y el consiguiente descarrilamiento. La grieta no fue detectada por los controles preventivos con tren ultrasónico ni por los controles manuales posteriores.",
+ "causas_sistemicas": "La grieta de fatiga no fue identificada en el sistema de mantenimiento preventivo de Trafikverket. El tren ultrasónico indicó la posible grieta en abril y agosto de 2021, pero el control manual posterior no la detectó y el procedimiento estándar no previó una segunda revisión al no observarse crecimiento entre mediciones. Se desconoce qué factores contribuyeron a la tensión de tracción elevada necesaria para el crecimiento de la grieta.",
+ "recomendaciones": [
+  "Se recomienda a Trafikverket que investigue qué se requeriría para identificar mejor las grietas transversales de origen interno, incluyendo la necesidad de desarrollar equipamiento técnico y el apoyo durante la ejecución del control. (SHK 2023:04 R1)",
+  "Se recomienda a Trafikverket que evalúe si deben ampliarse los controles manuales por ultrasonido tras las indicaciones de las mediciones con trenes de ultrasonido, por ejemplo, si deben realizarse controles adicionales cuando una grieta transversal indicada no se identifique durante el primer control. (SHK 2023:04 R2)",
+  "Se recomienda a Trafikverket que examine más detenidamente qué factores pueden contribuir a una tensión de tracción elevada en los rieles y cómo pueden identificarse dichos factores. (SHK 2023:04 R3)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

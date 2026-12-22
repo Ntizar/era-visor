@@ -1,0 +1,45 @@
+{
+ "id": "hu-6165",
+ "pais": "HU",
+ "erail_id": "HU-6165",
+ "md_es": "md-es/HU/2019/HU-6165_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-1245-5",
+ "titulo": "Descarrilamiento de un tren de mercancías en la estación de Nyírbátor (Hungría) por conmutación de aguja bajo el tren",
+ "fecha_suceso": "2019-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nyírbátor",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Nyírbátor, Hungría"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro S.A.",
+  "MMV Ferrocarriles Privados Húngaros S.A."
+ ],
+ "resumen": "El 11 de noviembre de 2019 a las 09:25, un tren de mercancías (número 44297) descarriló en la estación de Nyírbátor, Hungría. El descarrilamiento se produjo porque el operador de desvío inició la maniobra del aparato de enclavamiento antes de que el tren hubiera entrado completamente en la estación, y debido a una avería no autorevelable en el contacto del aparato de enclavamiento (rotura de contacto), el receptor de señal del carril de aislamiento cambió incorrectamente permitiendo liberar el campo de bloqueo y conmutar el desvío bajo el tren en marcha. Se derribó la señal K3, se dañaron dos agujas y un vagón de mercancías sufrió daños en el bogie. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El operador de desvío no esperó a que el tren hubiera entrado completamente, sino que inició prematuramente la maniobra del aparato de enclavamiento; además, una avería del aparato de enclavamiento (rotura de contacto no autorevelable) no impidió la maniobra irregular, permitiendo la conmutación del desvío bajo el tren en marcha.",
+ "causas_sistemicas": "El Reglamento de Manejo del aparato de enclavamiento no contiene la descripción de la avería técnica que condujo al accidente, su riesgo ni el procedimiento a seguir en estos casos. El aparato de enclavamiento, de construcción de aproximadamente 100 años, tiene una alta posibilidad de error y omisión humanos. El personal no era claramente consciente de los peligros conocidos desde hace tiempo de esta avería, y un caso similar ya había sido investigado previamente por el KBSZ sin que se incorporaran las lecciones en los materiales de formación.",
+ "recomendaciones": [
+  "BA 2019-1245-5-01: Se recomienda a MÁV Zrt. que complete el Reglamento de Manejo de los aparatos de enclavamiento del sistema Siemens-Halske con la descripción de la avería técnica que condujo al accidente, su riesgo, su reconocimiento y el procedimiento a seguir en estos casos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-11",
+ "titulo_erail": "Train derailment, 11-11-19, Nyírbátor (Hungary)",
+ "ubicacion_erail": "Nyírbátor",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8424615,
+ "lng": 22.131109,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyírbátor",
+ "estacion": "Nyírbátor"
+}

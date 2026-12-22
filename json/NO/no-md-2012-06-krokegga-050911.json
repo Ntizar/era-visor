@@ -1,0 +1,46 @@
+{
+ "id": "no-md-2012-06-krokegga-050911",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/2012-06_Krokegga-050911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/06",
+ "titulo": "Descarrilamiento del tren 2378 en Krokegga, Opphus, Rørosbanen (Noruega), 5 de septiembre de 2011",
+ "fecha_suceso": "2011-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Opphus",
+  "provincia": null,
+  "pk": "217,045",
+  "linea": "Rørosbanen",
+  "texto": "Pk 217,045 entre las estaciones Opphus y Rasta, sentido de norte a sur"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El lunes 5 de septiembre de 2011, a las 06:41, el tren 2378, un conjunto de automotores diésel tipo 93 Agenda de NSB AS que cubría la ruta Røros–Hamar, entró en una zona de socavamiento y descarriló en el pk 217,045 al norte de la estación Opphus, en la Rørosbanen. Fuertes lluvias previas habían provocado el arrastre de la subestructura de la vía en un tramo de unos 15 metros. El tren saltó unos 9 metros antes de descarrilar y recorrió otros 160 metros hasta detenerse. Diez personas resultaron heridas, entre ellas el conductor y el responsable a bordo.",
+ "causa_directa": "El socavamiento de la subestructura de la vía durante la noche entre el 4 y el 5 de septiembre, causado por un aporte de agua desde un sumidero obstruido bajo la carretera provincial 606 que llenó el volumen detrás del relleno y provocó la rotura de la presa de relleno.",
+ "causas_sistemicas": "Limitaciones del sistema de previsión y los procedimientos de vigilancia para fenómenos meteorológicos extremos, desconocidas por varios implicados. La vigilancia de tramos remotos y poco transitados no puede basarse solo en observaciones del maquinista y en el sistema de previsión, sino que requiere inspecciones activas. La introducción de la «alerta verde» generaba la expectativa errónea de que se habían puesto en marcha medidas operativas adicionales cuando no era así. Deficiencias en las previsiones meteorológicas y falta de cobertura radar en la zona contribuyeron a la decisión de no realizar inspección adicional.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2012/07 T: A la Autoridad Ferroviaria Estatal que ordene a Jernbaneverket garantizar que la «Instrucción para medidas en situaciones meteorológicas desfavorables» (STY-601614) sea adecuada para todos los tipos de tramos ferroviarios, independientemente de la densidad de trenes y la ubicación geográfica.",
+  "Recomendación JB n.º 2012/08 T: A la Autoridad Ferroviaria Estatal que ordene a Jernbaneverket mejorar la herramienta meteorológica existente y hacerla más adecuada como herramienta de apoyo para la puesta en marcha de medidas en condiciones meteorológicas desfavorables."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.3317524,
+ "lng": 11.2606781,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Opphus",
+ "estacion": "Opphus"
+}

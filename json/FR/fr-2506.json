@@ -1,0 +1,43 @@
+{
+ "id": "fr-2506",
+ "pais": "FR",
+ "erail_id": "FR-2506",
+ "md_es": "md-es/FR/2013/FR 12.07.2013 Rapport_Bretigny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren Intercités n° 3657 el 12 de julio de 2013 en Brétigny-sur-Orge (91)",
+ "fecha_suceso": "2013-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Brétigny-sur-Orge",
+  "provincia": "Essonne (91)",
+  "pk": "31+193",
+  "linea": null,
+  "texto": "Zona de la TJD 6/7/8/9 y puentes-rieles cerca del PK 31+193, Brétigny-sur-Orge"
+ },
+ "entidades": [
+  "SNCF",
+  "SNCF INFRA"
+ ],
+ "resumen": "El 12 de julio de 2013 se produjo el descarrilamiento del tren Intercités n° 3657 en las inmediaciones de Brétigny-sur-Orge (departamento de Essonne). El informe de investigación técnica fue emitido por la Oficina de Investigación de Accidentes de Transporte Terrestre (BEA-TT) del Ministerio de Ecología francés en septiembre de 2015. El suceso está relacionado con un aparato de vía tipo desvío (TJD 6/7/8/9) en la zona del PK 31+193. El informe incluye análisis detallados de registros Mauzin de geometría de vía previos al accidente.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 7,
+ "heridos_graves": 11,
+ "notas": "Gran parte del texto del informe es ilegible o está codificado incorrectamente en el documento proporcionado. La información extraída proviene de los fragmentos legibles, principalmente portada y anexos técnicos sobre registros Mauzin.",
+ "fecha": "2013-07-12",
+ "titulo_erail": "Train derailment, 12-07-13, Bretigny (France)",
+ "ubicacion_erail": "Bretigny",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.6068145,
+ "lng": 2.3019977,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Brétigny-sur-Orge",
+ "estacion": "Brétigny-sur-Orge"
+}

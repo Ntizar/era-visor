@@ -1,0 +1,52 @@
+{
+ "id": "uk-2718",
+ "pais": "GB",
+ "erail_id": "UK-2718",
+ "md_es": "md-es/UK/2013/Holland-Park-station-25082013.md",
+ "modelo": "qwen4-max",
+ "expediente": "16/2014",
+ "titulo": "Evacuación no controlada de un tren del Metro de Londres en la estación de Holland Park",
+ "fecha_suceso": "2013-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Holland Park",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Central Line",
+  "texto": "Tren en dirección oeste saliendo de la estación de Holland Park; parte del coche de cabeza en el túnel y el resto del tren en el andén 2 (dirección oeste, hacia Shepherd's Bush)"
+ },
+ "entidades": [
+  "London Underground Limited",
+  "Rail Accident Investigation Branch",
+  "London Fire Brigade",
+  "British Rail Engineering (1988) Limited"
+ ],
+ "resumen": "El 25 de agosto de 2013, sobre las 18:35, un tren de la Central Line en dirección oeste que salía de la estación de Holland Park se detuvo por la activación de una alarma de emergencia de pasajeros al entrar humo y olor a quemado en el tren. El tren quedó con parte del coche de cabeza en el túnel y el resto en el andén, con las puertas cerradas con llave; ante la escasa respuesta percibida del operador y la ausencia de personal visible en el andén, unos 13 pasajeros, incluidos niños, se autoevacuaron trepando por las barreras de los huecos entre coches. Un miembro del personal de estación abrió un juego de puertas a los tres minutos y poco después el operador abrió todas las puertas del tramo en andén; unas 800 personas fueron evacuadas de la estación por una escalera en espiral, completándose a las 18:52. El origen del humo fue una avería eléctrica («flash-over») en un motor de tracción; el olor ya se había notificado en la estación anterior, Notting Hill Gate, pero el tren no fue retenido en Holland Park para su investigación. No se registraron lesiones, aunque varios pasajeros declararon gran angustia y temor por su seguridad.",
+ "causa_directa": "Los pasajeros, creyendo que corrían peligro al permanecer en el tren, se autoevacuaron trepando por los huecos entre coches o forzando una puerta.",
+ "causas_sistemicas": "Falta de formación y experiencia del operador de tren para gestionar múltiples activaciones de alarmas de emergencia de pasajeros; interfaz ergonómica deficiente entre el operador y el sistema de alarma; ausencia de anuncios informativos y de gestión oportuna de las puertas; falta de personal visible en el andén respondiendo a la situación; procedimientos de los controladores de línea que no permitieron retener el tren para investigar el olor a quemado ni asegurar continuidad en el relevo de turnos; posibilidad de trepar por las barreras interiores entre coches; escasa apreciación inicial de la gravedad del suceso por personal sénior, con pérdida de pruebas y retraso en la investigación interna.",
+ "recomendaciones": [
+  "Recomendación 1 a London Underground Limited: realizar una evaluación ergonómica de la interfaz del operador con el sistema de alarma de emergencia de pasajeros del material rodante 1992 (intercomunicador, compatibilidad controles-pantalla) y presentar la información crítica de forma que apoye la toma de decisiones, aplicando los resultados a otro material rodante.",
+  "Recomendación 2 a London Underground Limited: revisar normas, procedimientos y formación para gestionar emergencias en el material 1992 con múltiples alarmas de emergencia activadas y/o con solo parte del tren en estación, prestando atención a anuncios oportunos y gestión segura de puertas.",
+  "Recomendación 3 a London Underground Limited: establecer procedimientos que obliguen a los operadores de tren a llevar su radio portátil al salir de la cabina para volver al tren, manteniendo comunicación con el controlador de línea.",
+  "Recomendación 4 a London Underground Limited: revisar y mejorar el procedimiento de los controladores de línea para tratar informes de fallos en trenes, especialmente humo o combustión, y establecer un protocolo de relevo de turno que evite pérdida de tiempo y continuidad.",
+  "Recomendación 5 a London Underground Limited: revisar competencias y formación del personal de estación, operadores de tren y controladores de línea para responder de forma rápida, coordinada y coherente a incidentes en trenes detenidos en andenes.",
+  "Recomendación 6 a London Underground Limited: diseñar un programa con plazos definidos para reforzar los procedimientos de notificación e investigación de incidentes sin lesiones pero potencialmente graves, incluyendo debriefing temprano del personal y retirada del servicio de trenes para inspección y pruebas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Acciones ya comunicadas por LUL: cambio del algoritmo de riesgo de arco eléctrico en motores y modificaciones del motor y de los sistemas de control; revisión de la planificación de eventos especiales y dotación de personal en Holland Park para el Carnaval de 2014; revisión de la evaluación de riesgos de las barreras interiores entre coches. El servicio en dirección oeste se suspendió 19 minutos y la estación reabrió a las 19:19.",
+ "fecha": "2013-08-25",
+ "titulo_erail": "Fire in RS, 8/25/2013, Holland Park station (United Kingdom)",
+ "ubicacion_erail": "Holland Park station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5072495,
+ "lng": -0.2055399,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Holland Park",
+ "estacion": "Holland Park"
+}

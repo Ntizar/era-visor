@@ -1,0 +1,44 @@
+{
+ "id": "de-md-de-6204-investigation-report-trains-collision-near-miss-grie",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-6204 investigation report trains collision near miss Griesen Obb.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-01/018-3323",
+ "titulo": "Aproximación de dos trenes en vía única sin protección técnica cerca de la estación Griesen (Oberbay), línea 5452",
+ "fecha_suceso": "2020-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bf Griesen (Oberbay)",
+  "provincia": null,
+  "pk": "13,6",
+  "linea": "5452",
+  "texto": "Salida de la estación Griesen (Oberbay) en el pk 13,6 de la línea 5452, tramo fronterizo entre Alemania y Austria"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 22.01.2020, el tren regional RB 5522 (Garmisch-Partenkirchen–Reutte in Tirol) se detuvo mediante frenada de emergencia a unos 20 m del tren RB 5523 (Reutte in Tirol–München Hbf), que estaba detenido en la señal de entrada F de Griesen (Oberbay). El suceso se debió a un procedimiento de comunicación de trenes no conforme a la normativa entre los dos jefes de maniobras (Fdl Griesen y Fdl Reutte in Tirol), lo que permitió autorizar la circulación de dos trenes en sentido contrario en el mismo tramo de vía única. No hubo heridos ni daños materiales.",
+ "causa_directa": "Un procedimiento de comunicación de trenes realizado de forma no conforme a la normativa condujo a conceder a dos trenes la autorización para circular en sentido contrario sobre el mismo tramo de vía única, sin protección técnica contra la circulación en cola y en sentido contrario.",
+ "causas_sistemicas": "Las directrices de comunicación entre Fdl no fueron observadas; las conversaciones estuvieron fuertemente marcadas por dialectos regionales y omisión de formulaciones establecidas. La tecnología de enclavamiento no era adecuada para compensar errores humanos derivados de la comunicación deficiente. Los criterios de la Ril 413.0506 para la evaluación de riesgos en líneas de vía única sin protección técnica contra la circulación en cola y en sentido contrario pueden considerarse insuficientes. Se carecía de dotación técnica para impedir la entrada en un tramo ocupado.",
+ "recomendaciones": [
+  "05/2020 – Las líneas sin protección técnica contra la circulación en cola y en sentido contrario deberían someterse a una evaluación de seguridad adicional. Con base en los resultados, deberían adoptarse medidas adecuadas para excluir la entrada no intencionada de un tren en un tramo de línea ya ocupado por otro tren. Destinatario: Empresas de infraestructura ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-01-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4781927,
+ "lng": 10.946117,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Griesen (Oberbay)",
+ "estacion": "Griesen (Oberbay)"
+}

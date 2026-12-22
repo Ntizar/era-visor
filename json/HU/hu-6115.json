@@ -1,0 +1,43 @@
+{
+ "id": "hu-6115",
+ "pais": "HU",
+ "erail_id": "HU-6115",
+ "md_es": "md-es/HU/2019/HU-6115_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0765-5",
+ "titulo": "Paso de señal a indicación prohibida en Esztergom-Kertváros, línea Budapest Nyugati–Esztergom",
+ "fecha_suceso": "2019-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Esztergom-Kertváros",
+  "provincia": null,
+  "pk": null,
+  "linea": "Budapest Nyugati–Esztergom",
+  "texto": "Salida de la vía 1 de la estación Esztergom-Kertváros, dirección bifurcación de Tokodi"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El tren regional de pasajeros 2095 partió de la estación Esztergom-Kertváros con el semáforo de salida en posición «¡Alto!», tanto el maquinista como el jefe de revisores no observaron la señal. El tren recorrió 489 m hasta detenerse ante el semáforo principal de la bifurcación de Tokodi, mientras que el tren 2204 en sentido contrario se detenía también en señal prohibida a 376 m de distancia. El maquinista del tren 2095, sin recibir instrucción clara del regulador KÖFI y tras intentos fallidos de comunicación, decidió regresar sin autorización hacia la estación. Gracias a la intervención del regulador, que cerró manualmente la barrera SR2, no se produjo colisión ni daños personales.",
+ "causa_directa": "El maquinista no observó la indicación del semáforo de salida y pasó junto al semáforo en posición «¡Alto!»; el jefe de revisores autorizó la salida sin haber observado el semáforo; posteriormente el maquinista partió de regreso sin autorización.",
+ "causas_sistemicas": "En la línea no se instaló ningún sistema de influencia sobre el tren durante la renovación; la comunicación solo se realizaba mediante teléfono móvil inadecuado para comunicaciones críticas de seguridad; el sistema de formación del personal no incluye los contenidos correctos de comunicación crítica para la seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Identificador ERAIL: HU-6115-1. No se emitió ninguna recomendación de seguridad por considerar que los procesos están bien regulados normativamente. No se conoce ninguna medida adoptada por las empresas ferroviarias.",
+ "fecha": "2019-07-13",
+ "titulo_erail": "Spad, 13-07-19, Esztergom - Kertváros (Hungary)",
+ "ubicacion_erail": "Esztergom - Kertváros",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.742792,
+ "lng": 18.7171775,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Esztergom-Kertváros",
+ "estacion": "Esztergom-Kertváros"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "hr-5198",
+ "pais": "HR",
+ "erail_id": "HR-5198",
+ "md_es": "md-es/HR/2016/HR 05.10.2016 KI Danica_za_web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-18-113",
+ "titulo": "Incidentes en el Centro de Control de Tráfico (ŽCP) de Danica por interferencias electromagnéticas, octubre de 2016",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Danica",
+  "provincia": null,
+  "pk": null,
+  "linea": "M201",
+  "texto": "Paso a nivel n.º 28, línea M201"
+ },
+ "entidades": [
+  "HŽ Infrastruktura (HŽI)",
+  "AJAE"
+ ],
+ "resumen": "En octubre de 2016 se produjeron varios incidentes en el paso a nivel n.º 28 de Danica, donde las barreras del dispositivo de protección no bajaron al paso de los trenes. La causa fue la presencia de interferencias electromagnéticas inducidas en los cables de señalización y seguridad, generadas por la influencia de instalaciones fijas y móviles de tracción eléctrica sobre cables no blindados tendidos junto a la vía. El conjunto TDR14 resultó sensible a dichas interferencias, impidiendo el correcto funcionamiento de los sensores de detección de tren. Los incidentes fueron notificados al AIN de forma posterior por ciudadanos.",
+ "causa_directa": "Interferencias inducidas en el cable de señalización del dispositivo de protección del tráfico, debido a la influencia electromagnética de la tracción sobre los cables de SS tendidos junto a la vía, provocando que las barreras no bajaran al paso de los trenes en el paso a nivel n.º 28.",
+ "causas_sistemicas": "Durante el proyecto de reconstrucción del paso a nivel no se realizó un análisis de riesgo de la sustitución del equipo ni del impacto de la tracción sobre los cables de SS. Las pruebas realizadas en un tramo experimental no correspondían completamente a las condiciones reales en la línea M201. Tras la aparición del primer incidente no se determinó su causa. La organización del servicio de mantenimiento estaba descentralizada. En las instrucciones del fabricante no se indicaba que las interferencias electromagnéticas inducidas podían afectar a la fiabilidad del equipo. El personal operativo del gestor de infraestructura no había recibido formación para la utilización de los sensores de rueda y detectores objeto de estudio.",
+ "recomendaciones": [
+  "AIN/06 SR 8/2017 (al ministerio competente en materia de transporte): Ampliar en el Reglamento sobre las condiciones técnicas para el sistema de infraestructura ferroviaria de gestión del tráfico y de seguridad de la señalización (NN 97/15), art. 10.1, la disposición relativa al seguimiento del trabajo a los centros de control del tráfico (ŽCP) implementados como dispositivos automáticos.",
+  "AIN/06 SR 9/2017 (al ministerio competente en materia de transporte): Definir en el Reglamento sobre las condiciones técnicas para el sistema de infraestructura ferroviaria de gestión del tráfico y de seguridad de la señalización (NN 97/15), art. 10.3, cuáles son las medidas adicionales que el gestor de la infraestructura está obligado a introducir.",
+  "AIN/06 SR 10/2017 (al gestor de la infraestructura): Adoptar medidas para eliminar de forma fiable las interferencias inducidas que puedan afectar al funcionamiento del equipo de señalización y seguridad existente, con énfasis en medidas pasivas más fiables y económicamente ventajosas a largo plazo.",
+  "AIN/06 SR 11/2017 (al fabricante del equipo): Indicar en las instrucciones que, en condiciones de elevada contaminación electromagnética o de influencia de instalaciones de tracción eléctrica con tensiones inducidas excesivas en cables no blindados, el conjunto TDR14 sin protección adecuada puede ser sensible a las interferencias electromagnéticas inducidas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-05",
+ "titulo_erail": "Level crossing near miss, 05-10-16, Å½eljeznicko-cestovni prijelaz broj 28 (Danica), Koprivnica. (Croatia)",
+ "ubicacion_erail": "Å½eljeznicko-cestovni prijelaz broj 28 (Danica), Koprivnica.",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1654001,
+ "lng": 16.8168887,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Koprivnica",
+ "estacion": "Koprivnica"
+}

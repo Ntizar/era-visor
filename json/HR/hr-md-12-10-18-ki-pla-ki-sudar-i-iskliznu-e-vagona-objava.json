@@ -1,0 +1,42 @@
+{
+ "id": "hr-md-12-10-18-ki-pla-ki-sudar-i-iskliznu-e-vagona-objava",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2018/12.10.18 KI Plaški sudar i iskliznuće vagona - objava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-20-35",
+ "titulo": "Descarrilamiento del tren de mercancías número 61153 en la estación de Plaški, el 12 de octubre de 2018",
+ "fecha_suceso": "2018-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Plaški",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Plaški, punto de vía número 2, durante el cruce de los trenes 61100 y 61153"
+ },
+ "entidades": [
+  "HŽ Infrastruktura d.o.o."
+ ],
+ "resumen": "El 12 de octubre de 2018 a las 6:51 horas, durante el cruce de los trenes de mercancías 61100 y 61153 en la estación de Plaški, se produjo el descarrilamiento del último vagón del tren 61153 al cruzar el punto de vía número 2. El conmutador de bloques I cambió prematuramente la posición del punto número 2 mientras el último vagón pasaba entre sus bogies, provocando que el segundo bogie continuara por la vía 4.ª y chocara contra la locomotora detenida del tren 61100, volcando el vagón y derramando la carga de urea. No hubo víctimas mortales; se produjeron daños materiales menores en la carga y mayores en la infraestructura y los vehículos.",
+ "causa_directa": "El cambio prematuro del punto de vía número 2 mientras el último vagón del tren 61153 pasaba entre dos bogies, provocando el descarrilamiento del vagón con el eje trasero fuera de la vía.",
+ "causas_sistemicas": "Condiciones meteorológicas adversas (niebla densa y oscuridad nocturna con visibilidad reducida); incumplimiento de los procesos de trabajo reglamentarios por parte del conmutador del bloque I, del despachador de trenes de servicio y del despachador de trenes; deficiencies en el intercambio de información entre los distintos operadores; cierre al tráfico de la vía 2.ª (vía de paso principal) de la estación de Plaški.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no formula recomendaciones de seguridad adicionales. El gestor de infraestructura ha realizado todas las actuaciones necesarias para la reapertura al tráfico de la segunda vía de la estación de Plaški y ha elaborado el proyecto de garantía de los puntos de vías mediante equipos de conmutación desde la oficina de tráfico en el marco del proyecto «Lika».",
+ "fecha": "2018-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.0783176,
+ "lng": 15.3680836,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Plaški",
+ "estacion": "Plaški"
+}

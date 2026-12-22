@@ -1,0 +1,40 @@
+{
+ "id": "si-md-lasko-an-final-150409",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/LASKO_AN-FINAL-150409.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012317",
+ "titulo": "Jefe de obras ferroviarias atropellado por tren de mercancías entre las estaciones de Laško y Rimske Toplice en Eslovenia",
+ "fecha_suceso": "2009-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "514+930",
+  "linea": "Zidani Most–Celje",
+  "texto": "Vía izquierda entre las estaciones de Rimske Toplice y Laško, dirección a Maribor, cerca del paso a nivel LC-3 (Marija Gradec) pk 514+973"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "Holding Slovenske železnice, d.o.o."
+ ],
+ "resumen": "El 15 de abril de 2009, un jefe de obras ferroviarias fue atropellado y falleció por el tren de mercancías n.º 52102 en la vía izquierda entre las estaciones de Rimske Toplice y Laško, en el pk 514+930. El jefe de obras se desplazaba a pie por la vía entre dos frentes de trabajo (paso a nivel LC-2 y LC-3), habiendo cruzado a la vía izquierda para dejar pasar al tren de pasajeros n.º 2933. A pesar de que el maquinista emitió la señal de «¡Atención!» desde el pk 514+065, el trabajador no reaccionó y fue arrollado. Se presume que estaba absorto en inspección de la vía y creía erróneamente que el tren venía por la vía contigua.",
+ "causa_directa": "El jefe de obras ferroviarias caminaba por la vía izquierda sin prestar atención al tren que se aproximaba por la misma vía, probablemente convencido de que el tren circulaba por la vía contigua. No reaccionó a la señal acústica de «¡Atención!» emitida por el maquinista.",
+ "causas_sistemicas": "Exceso de confianza derivado de los años de experiencia laboral; falta de normativa específica de seguridad y salud para trabajadores que realizan mantenimiento en vías con trenes en circulación; ausencia de sistemas operativos de seguridad para grupos de trabajo en vías abiertas; condiciones topográficas del terreno (corte, colina, edificios residenciales) que atenúan el sonido del tren y dificultan caminar junto a la vía; dificultad para apartarse de la vía por el terreno ascendente bajo el balasto y el conducto de drenaje.",
+ "recomendaciones": [
+  "A Slovenske železnice: elaborar una normativa especial de seguridad y salud para los trabajadores, con descripciones detalladas de los procedimientos de protección y los medios de seguridad utilizados durante trabajos de mantenimiento mientras circulan trenes"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-04-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

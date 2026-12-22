@@ -1,0 +1,48 @@
+{
+ "id": "hr-md-hr-10672-final-report-kona-no-izvje-e-incident-izbjegnut-sud",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2025/hr-10672 - final report konačno izvješće - incident izbjegnut sudar lekenik - greda 19.3.2025. web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/4-27",
+ "titulo": "Colisión evitada entre los trenes 61015 y 5104 en la estación de Lekenik, línea M502-2, el 19.03.2025",
+ "fecha_suceso": "2025-03-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Lekenik",
+  "provincia": null,
+  "pk": null,
+  "linea": "M502-2",
+  "texto": "Estación de Lekenik, línea M502-2"
+ },
+ "entidades": [
+  "HŽ CARGO",
+  "HŽ Infrastruktura d.o.o."
+ ],
+ "resumen": "El 19 de marzo de 2025 se produjo un incidente de colisión casi inevitable entre los trenes 61015 y 5104 en la estación de Lekenik, en la línea M502-2. El suceso se debió a la ausencia de prueba de frenado tras un cambio de maquinista, la falta de uso del formulario SE-4 para la transferencia del tren, y una comunicación deficiente entre el operador del tren y el maquinista. El tren entró en una sección desenergizada o vía ocupada sin confirmar la aptitud técnica ni la preparación para la sección. La investigación concluyó que el sistema de protección no funcionó correctamente.",
+ "causa_directa": "Ausencia de prueba de frenado tras el cambio de maquinista, no uso del formulario SE-4 para la transferencia del tren, y comunicación deficiente entre el operador del tren y el maquinista, lo que provocó la entrada del tren en una sección desenergizada o vía ocupada sin confirmación de aptitud técnica.",
+ "causas_sistemicas": "Deficiencias en la formación y enseñanza de los maquinistas sobre el uso adecuado de los frenos de aire automáticos y los procedimientos de frenado. Falta de supervisión durante las pruebas de frenado. Ausencia de evaluación de riesgos respecto al peligro de realización incorrecta u omisión de la prueba de frenado prescrita. Deficiencias en la formación de los operadores de trenes sobre la importancia de llevar la documentación prescrita y su intercambio con los maquinistas.",
+ "recomendaciones": [
+  "AIN/06-SR-5/2026: HŽ CARGO debería, durante la enseñanza y formación de los maquinistas, prestar mayor atención al uso adecuado de los frenos de aire automáticos, procedimientos de frenado, protección contra autodesplazamiento, realización de pruebas de frenado y la importancia de llevar la documentación prescrita, su intercambio y co-firma con los operadores de trenes durante la entrega de los trenes.",
+  "AIN/06-SR-6/2026: HŽ CARGO debería asegurar que, al realizar pruebas de frenado, haya otro trabajador ejecutivo profesionalmente formado además del maquinista, para garantizar que las pruebas se realicen de manera adecuada/prescrita.",
+  "AIN/06-SR-7/2026: HŽ CARGO debería evaluar los riesgos creados por el peligro 'realización incorrecta u omisión de la prueba de frenado prescrita' y tomar medidas eficaces para controlar los peligros.",
+  "AIN/06-SR-8/2026: HŽ Infrastruktura d.o.o. debería, durante la formación de los operadores de trenes, hacer hincapié en la importancia de llevar los registros prescritos, su intercambio y co-firma con los maquinistas durante la entrega de los trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-03-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.5844073,
+ "lng": 16.2188424,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lekenik",
+ "estacion": "Lekenik"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "rs-md-2017-09-17-derailment-arbel-final-report",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-09-17_Derailment_Arbel_final report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ŽS-04/17",
+ "titulo": "Descarrilamiento de una composición de maniobras empujada entre el enlace K1 y la estación Rakovica (Belgrado)",
+ "fecha_suceso": "2017-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rakovica",
+  "provincia": null,
+  "pk": null,
+  "linea": "E70/E85: (Belgrado) - Rakovica - Jajinci - Mala Krsna - Velika Plana",
+  "texto": "Entre el enlace «K1» y la estación Rakovica, vía libre"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Serbian Railways a.d.",
+  "Serbia Kargo a.d.",
+  "JP „ЕPS“ sucursal ТЕNТ"
+ ],
+ "resumen": "El 17 de septiembre de 2017 a las 08:45 se descarriló una composición de maniobras empujada en la ruta troncal principal E70/E85 entre el enlace K1 y la estación Rakovica (Belgrado). El tren transportaba vagones vacíos tipo Arbel serie Faboo procedentes del taller de TENT. La torsión de la vía por encima del límite estipulado, combinada con parámetros desfavorables del diseño del vagón y la operación de empuje (supresión), provocó el trepado de la rueda sobre el carril y el descarrilamiento. Cabe señalar que ya se había producido un primer descarrilamiento el día anterior, 16 de septiembre de 2017.",
+ "causa_directa": "La combinación de torsión de la vía por encima del límite estipulado, parámetros desfavorables del diseño del vagón tipo Arbel serie Faboo esenciales para la seguridad del movimiento sobre vía deformada, y la supresión (empuje) de la composición de vagones vacíos a baja velocidad generaron las condiciones que provocaron el trepado de la rueda sobre el carril y el descarrilamiento.",
+ "causas_sistemicas": "La especificación técnica de reparación mayor de los vagones Faboo no contemplaba una comprobación suficientemente detallada del dispositivo de tracción y amortiguación entre las partes permanentemente conectadas del vagón, lo que aumentaba la posibilidad de descarrilamiento. Al maquinista no se le facilitaron las condiciones especiales de seguridad que incluían la prohibición del empuje, y se le asignó la tarea operativa de entregar mediante empuje la composición de maniobras, constituyendo una grave deficiencia en el procedimiento de seguridad. Además, IŽS no había adoptado medidas urgentes para eliminar defectos tipo «C» detectados en mediciones de la vía.",
+ "recomendaciones": [
+  "SR_15/18 – Dirección Ferroviaria: verificar las licencias de uso del vagón tipo Arbel serie Faboo e incluir condiciones especiales de uso indicando que solo pueden transportarse como envío especial con prohibición de empuje.",
+  "SR_16/18 – Dirección Ferroviaria: actuar estrictamente conforme al Art. 22 de la Ley sobre Interoperabilidad del Sistema Ferroviario al emitir licencias de uso de nuevos vehículos fabricados bajo licencia de tipo ya emitida.",
+  "SR_17/18 – Dirección Ferroviaria: llevar a cabo una revisión del certificado de seguridad para la gestión de infraestructura de IŽS a.d. por no haber tomado medidas para eliminar defectos tipo «C» en la vía.",
+  "SR_18/18 – Dirección General de Ferrocarriles: revisar el Reglamento sobre condiciones técnicas y mantenimiento de la superestructura e incluir límites de parámetros geométricos del estado de la vía, incluido el alabeo (twist), según normas SRPS EN 13848-5 y SRPS EN 13848-6.",
+  "SR_19/18 – Ministerio de Construcción, Transporte e Infraestructura, Grupo de Inspección Ferroviaria: realizar comprobación extraordinaria de la infraestructura ferroviaria en la ruta E70/E85 entre el enlace K1 y la estación Rakovica.",
+  "SR_20/18 – IŽS a.d.: examinar las razones por las que no se adoptaron medidas para la eliminación urgente de defectos tipo «C» y desarrollar coordinación entre sectores para seguir y analizar estos casos.",
+  "SR_21/18 – JP „ЕPS“ sucursal ТЕNТ: exigir en futuras adquisiciones de nuevos vehículos que el proveedor entregue vehículos conformes con la normativa técnica vigente.",
+  "SR_22/18 – JP „ЕPS“ sucursal ТЕNТ: revisar y completar las instrucciones de mantenimiento para los dispositivos de tracción y amortiguación entre dos partes del vagón Arbel serie Fabo, añadiendo listas de medición y control adecuadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-09-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

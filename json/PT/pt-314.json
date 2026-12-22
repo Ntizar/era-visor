@@ -1,0 +1,43 @@
+{
+ "id": "pt-314",
+ "pais": "PT",
+ "erail_id": "PT-314",
+ "md_es": "md-es/PT/2007/RF_F2020_06_PT_314_02062007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20070602",
+ "titulo": "Colisión de tren con vehículo ligero en paso a nivel 59,270 (Línea del Duero), cerca de Marco de Canaveses",
+ "fecha_suceso": "2007-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Marco de Canaveses",
+  "provincia": null,
+  "pk": "59,270",
+  "linea": "Linha do Douro",
+  "texto": "Paso a nivel automatizado en el Pk 59,270 entre las estaciones de Livração y Marco de Canaveses, lugar de Passal, parroquia de Fornos, municipio de Marco de Canaveses"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 2 de junio de 2007 a las 15:31, el tren regional de pasajeros n.º 4109 con destino a Régua colisionó con un vehículo ligero que entró en el paso a nivel automatizado del Pk 59,270 de la Linha do Douro, entre Livração y Marco de Canaveses. El tren circulaba a 60 km/h cuando el conductor aplicó el freno máximo y activó la bocina unos 50 m antes del paso a nivel, pero la colisión se produjo igualmente a esa velocidad. La UTD quedó inmovilizada a unos 130 m del PN. Se registraron dos lesiones leves en la tripulación y una lesión leve en el usuario del paso a nivel. El paso a nivel fue eliminado el 14 de octubre de 2007.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "El GPIAAF decidió cerrar el expediente mediante informe factual sin análisis ni conclusiones sobre causas, dado que el suceso no constituía accidente grave, el tiempo transcurrido, la alteración de circunstancias y la imposibilidad de extraer lecciones de seguridad. El informe original del INTF no cumplía requisitos legales ni buenas prácticas. Metodología acordada con la Agencia Ferroviaria Europea.",
+ "fecha": "2007-06-02",
+ "titulo_erail": "Level crossing accident, 02/06/2007, Level crossing located in a area with a high number of vehicles crossing (Portugal)",
+ "ubicacion_erail": "Level crossing located in a area with a high number of vehicles crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.1809573,
+ "lng": -8.136835,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Marco de Canaveses",
+ "estacion": "Marco de Canaveses"
+}

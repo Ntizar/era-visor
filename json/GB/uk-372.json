@@ -1,0 +1,48 @@
+{
+ "id": "uk-372",
+ "pais": "GB",
+ "erail_id": "UK-372",
+ "md_es": "md-es/UK/2006/070529_R152007_Starr_30052006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "15/2007",
+ "titulo": "Descarrilamiento del tranvía prototipo 611 en la curva del desvío de Starr Gate, Blackpool",
+ "fecha_suceso": "2006-05-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Starr Gate",
+  "provincia": "Blackpool",
+  "pk": null,
+  "linea": "Tranvía de Blackpool (Starr Gate–Fleetwood)",
+  "texto": "Curva del desvío en Starr Gate, extremo sur del recorrido del tranvía de Blackpool. Radio nominal de 25 m. Sección reservada exclusivamente para tranvías."
+ },
+ "entidades": [
+  "Blackpool Transport Services (BTS)",
+  "Ayuntamiento de Blackpool (BBC)",
+  "Tram Power",
+  "Cuerpo de Inspectores de Ferrocarriles (HMRI)"
+ ],
+ "resumen": "El 30 de mayo de 2006, el tranvía prototipo 611, propiedad de Tram Power y que realizaba pruebas de circulación en el tranvía de Blackpool, descarriló a baja velocidad (~8 km/h) al pasar por la curva del desvío en Starr Gate. El descarrilamiento involucró únicamente las ruedas de rotación independiente bajo el módulo de articulación central, que descendieron hacia el centro de la curva. No hubo heridos ni daños importantes. La causa inmediata fue el contacto de la punta de la pestaña de la rueda con una zona desgastada del riel interior, provocando su ascenso por la cabeza del riel.",
+ "causa_directa": "La punta de la pestaña del rodillo bajo el módulo de articulación central, en la curva de radio interior, entró en contacto con una parte desgastada del riel (desgaste lateral en la cara de ancho de vía), promoviendo su ascenso a la cabeza del riel.",
+ "causas_sistemicas": "Los riesgos de descarrilamiento asociados con la operación de un tranvía con un nuevo tipo de tren rodante sobre el tipo de riel desgastado y la vía curva del desvío no fueron identificados previamente ni mitigados. No se realizó ningún estudio dinámico detallado del tranvía 611 ni evaluación independiente del diseño. La norma de mantenimiento de la vía emitida por BBC no establecía límites cuantitativos ni orientación sobre cuándo el desgaste lateral del riel requería corrección.",
+ "recomendaciones": [
+  "BTS, en asociación con Tram Power y BBC, debería realizar una evaluación del comportamiento operativo y de descarrilamiento del tranvía 611 para identificar medidas de mitigación necesarias para su operación segura en el Tranvía de Blackpool, considerando la influencia combinada del diseño del tranvía, los parámetros de operación y el diseño y mantenimiento de la vía.",
+  "BBC debería tomar medidas para controlar el patrón de desgaste en la cara de ancho de vía del riel en todo el Tranvía de Blackpool, incluyendo la definición de límites cuantitativos y orientación para la gestión del desgaste lateral del riel en los procedimientos y documentación pertinentes de mantenimiento de la vía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-05-30",
+ "titulo_erail": "Train derailment, 30/05/2006, Starr Gate Loop (United Kingdom)",
+ "ubicacion_erail": "Starr Gate Loop",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.7779479,
+ "lng": -3.0560539,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Starr Gate",
+ "estacion": "Starr Gate"
+}

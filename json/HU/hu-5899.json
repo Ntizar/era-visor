@@ -1,0 +1,47 @@
+{
+ "id": "hu-5899",
+ "pais": "HU",
+ "erail_id": "HU-5899",
+ "md_es": "md-es/HU/2019/HU-5899 - 2019-0003-5_Sarvar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0003-5",
+ "titulo": "Colisión con objeto (andamio de trabajo) en la estación de Sárvár vía III, Hungría",
+ "fecha_suceso": "2019-01-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Sárvár",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Sárvár, vía III"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV-FKG Kft."
+ ],
+ "resumen": "El 4 de enero de 2019 a las 01:27, el tren 29047 operado por MÁV-Start Zrt. colisionó con un andamio de trabajo situado en la vía III de la estación de Sárvár. Los trabajadores no habían sido detectados a tiempo por el maquinista y resultó un herido grave. El suceso se debió a una confusión sobre el corte de vía: el agente de circulación y el regulador creían que solo estaba prohibido el tráfico de locomotoras eléctricas, cuando en realidad había un corte de vía completo. La instrucción de utilización de la capacidad de explotación de la vía era ambiguamente redactada, lo que contribuyó al malentendido.",
+ "causa_directa": "El maquinista no tenía conocimiento del corte de vía en la vía III y colisionó con el andamio de trabajo colocado en esa vía. Los trabajadores tampoco detectaron a tiempo el tren que se aproximaba.",
+ "causas_sistemicas": "La Instrucción de utilización de la demanda de capacidad de explotación de la vía para cortes de vía y desenergización utilizaba un término circunlocutorio inadecuado para el uso diario, lo que generó interpretaciones erróneas. Las normas de señalización no podían utilizarse de forma unívoca en trabajos subcontratados. No existía enlace radioeléctrico entre el agente de circulación y el jefe de trabajos pese a estar prescrito. El agente de circulación no estableció contacto directo con los trabajadores antes de la circulación.",
+ "recomendaciones": [
+  "BA2019-0003-5-01: La Organización de Seguridad Ferroviaria recomienda a MÁV Zrt. que revise el contenido, la estructura y el aspecto de las instrucciones emitidas regularmente (p. ej. la Instrucción de utilización de la capacidad de necesidad de la explotación de la infraestructura, Vía en obras y Desenergización) y las modifique según sea necesario, de modo que sirvan mejor a los destinatarios para una correcta comprensión y aplicación.",
+  "BA2019-0003-5-02: La Organización de Seguridad Ferroviaria recomienda a la ITM Sección Principal de Autoridad Ferroviaria que, en la revisión anual del sistema de gestión de la seguridad de MÁV Zrt., examine cómo se tienen en cuenta las experiencias derivadas de los accidentes en el sistema de instrucciones internas, prestando especial atención también a la materialización de la recomendación de seguridad 2019-0003-5-01."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2019-01-04",
+ "titulo_erail": "Trains collision with an obstacle, 04-01-19, Sárvár (Hungary)",
+ "ubicacion_erail": "Sárvár",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2589682,
+ "lng": 16.929516,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sárvár",
+ "estacion": "Sárvár"
+}

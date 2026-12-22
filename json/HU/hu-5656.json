@@ -1,0 +1,42 @@
+{
+ "id": "hu-5656",
+ "pais": "HU",
+ "erail_id": "HU-5656",
+ "md_es": "md-es/HU/2018/HU 10.04.2018 2018-0424-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0424-5",
+ "titulo": "Descarrilamiento de un tren regional de pasajeros en la estación Szépjuhászné (Hungría)",
+ "fecha_suceso": "2018-04-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Szépjuhászné",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cambio de aguja en la entrada a la estación Szépjuhászné, sentido de llegada"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros S.A."
+ ],
+ "resumen": "El 10 de abril de 2018, el último bogie del último vagón del tren regional de pasajeros número 30235 descarriló al entrar en la estación Szépjuhászné (línea de ancho estrecha). El descarrilamiento se produjo en un cambio de aguja con defectos de vía: asentamiento unilateral con bolsa de agua y diferencia de altura entre hilos de raíl que superaba significativamente el valor límite. No se encontró ningún defecto en el vehículo que pudiera explicar el suceso. Se estableció una limitación temporal de velocidad de 5 km/h en el desvío afectado.",
+ "causa_directa": "La Vb no identificó ninguna causa única que por sí sola justificara el descarrilamiento, pero contribuyeron el defecto de nivel del terreno (asentamiento unilateral con bolsa de agua) y el fragmento desprendido del carril de aguja.",
+ "causas_sistemicas": "Ausencia de normativa vigente con límites de medida de mantenimiento adecuados para vías de ancho estrecho; obsolescencia de la instrucción D.56 (1961); la compañía ferroviaria carecía del reglamento de explotación prescrito por la normativa; falta de retroalimentación interna y capacidad de aprendizaje organizativo en la gestión de seguridad; la autoridad de tráfico ferroviario no impulsaba la renovación de las normas ni respondía a los requerimientos de la comisión de investigación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Vb no emitió recomendación de seguridad formal, pero llamó la atención sobre el cumplimiento de la obligación normativa de renovar las normas de supervisión y mantenimiento de vía de ancho estrecho. El desvío afectado fue sustituido en el año siguiente al accidente.",
+ "fecha": "2018-04-10",
+ "titulo_erail": "Train derailment, 10-04-18, Szépjuhászné (Hungary)",
+ "ubicacion_erail": "Szépjuhászné",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5284007,
+ "lng": 18.9552207,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szépjuhászné",
+ "estacion": "Szépjuhászné"
+}

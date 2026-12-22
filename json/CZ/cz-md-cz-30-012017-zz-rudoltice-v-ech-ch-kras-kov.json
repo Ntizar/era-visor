@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-cz-30-012017-zz-rudoltice-v-ech-ch-kras-kov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 30.012017 ZZ Rudoltice v ÄŒechÃ¡ch - KrasÃ­kov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-357/2017/DI",
+ "titulo": "Colisión del tren Ex 1007 con un camión atascado en el paso a nivel P6519 entre Rudoltice v Čechách y Krasíkov",
+ "fecha_suceso": "2017-01-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Rudoltice v Čechách",
+  "provincia": null,
+  "pk": "18,809",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "Paso a nivel P6519 con barreras, vía 1, entre las estaciones de ferrocarril Rudoltice v Čechách y Krasíkov"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "RegioJet, a. s."
+ ],
+ "resumen": "El 30 de enero de 2017, el tren expreso Ex 1007 colisionó con un camión que se había atascado en el gálibo de la vía 1 en el paso a nivel P6519, situado entre las estaciones de Rudoltice v Čechách y Krasíkov en la línea Přerov – Česká Třebová. El camión quedó atrapado tras acceder al paso a nivel cuando las condiciones de tráfico terrestre no garantizaban un cruce seguro, agravadas por nieve y hielo en la calzada previa. El estado constructivo del paso a nivel, con una anchura libre insuficiente conforme a la normativa, fue un factor contribuyente determinante. El resultado fue un herido y daños por 3 825 092 Kč.",
+ "causa_directa": "Atascamiento del camión en el gálibo de la vía 1 en el paso a nivel P6519 durante la circulación del tren Ex 1007.",
+ "causas_sistemicas": "La capa de nieve arrastrada y helada y el hielo en la vía pública antes del paso a nivel; el estado constructivo-técnico del paso a nivel P6519, que no cumplía el requisito de anchura libre según el § 37 apart. 2 de la Ley n.º 13/1997 Sb.; comportamiento del conductor del camión al no evaluar correctamente el estado del paso a nivel antes de acceder; acceso al paso a nivel cuando la situación del tráfico no garantizaba un cruce seguro; deficiencias en la norma ČSN 73 6380 sobre pasos a nivel.",
+ "recomendaciones": [
+  "Al Drážní úřad (Oficina de Ferrocarriles): verificar que todos los pasos a nivel reconstruidos durante la vigencia del § 37 apart. 2 de la Ley n.º 13/1997 Sb. garanticen una anchura libre mínima de 5 m; poner en conformidad inmediata el paso a nivel P6519 y los demás con anchura insuficiente; colocar señalización horizontal V4 Línea guía o adoptar otras medidas de seguridad en dichos pasos a nivel.",
+  "Al Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (Oficina de Normalización Técnica, Metrología y Ensayos del Estado): modificar la norma ČSN 73 6380 para armonizarla con las normas ČSN 73 6101 y ČSN 73 6110; incorporar la obligación de delimitar carriles mediante señalización horizontal; establecer reserva de seguridad respecto al borde de la estructura del paso a nivel; definir la relación entre la anchura del paso a nivel y la vía adyacente; regular la prioridad de vehículos que se cruzan; lograr una anchura libre mínima de 6 m o mantener la de 5 m con señalización de advertencia.",
+  "Al Ministerio de Transportes de la República Checa: ampliar la concienciación pública sobre la ubicación, finalidad y forma de uso de los números de identificación única de los pasos a nivel ferroviarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-01-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8926651,
+ "lng": 16.5720621,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rudoltice v Čechách",
+ "estacion": "Rudoltice v Čechách"
+}

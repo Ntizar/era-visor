@@ -1,0 +1,49 @@
+{
+ "id": "ie-6262",
+ "pais": "IE",
+ "erail_id": "IE-6262",
+ "md_es": "md-es/IE/2020/IE-6262-200429 LC Collision XM240.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-R001",
+ "titulo": "Colisión entre un turismo y un tren en el paso a nivel de Kilnageer (XM240), Mayo, 29 de abril de 2020",
+ "fecha_suceso": "2020-04-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Condado de Mayo",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel XM240 de Kilnageer, aproximadamente a 6 km de Castlebar, dirección ascendente hacia Dublín"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "Iarnród Éireann – Gestor de Infraestructuras (IÉ-IM)",
+  "Iarnród Éireann – Empresa Ferroviaria (IÉ-RU)"
+ ],
+ "resumen": "El Tren A809 (servicio de pasajeros de las 13:10 desde Westport a Dublín) se aproximaba al paso a nivel XM240 de Kilnageer cuando un turismo atravesó el LC con las barreras abiertas (dejadas abiertas por un usuario anterior). El conductor del tren aplicó un frenado de servicio completo al ver el turismo, pero no pudo detenerse a tiempo y lo golpeó. Los factores causales fueron que el conductor del turismo no se detuvo para buscar trenes y que la bocina del tren no fue eficaz para advertirle. Se identificó además un alto nivel de uso indebido continuado del paso a nivel.",
+ "causa_directa": "El conductor del turismo no se detuvo para buscar trenes al aproximarse al LC XM240, como requieren las Reglas de Circulación Vial de la RSA, en parte porque las barreras estaban abiertas. El sonido de la bocina del tren no fue eficaz para advertir al conductor del turismo de la aproximación del tren.",
+ "causas_sistemicas": "La RAIU no identificó ningún factor sistémico asociado con este accidente. Como factor contribuyente se señaló el alto nivel de uso indebido y abuso en el LC XM240, donde las barreras se dejan continuamente abiertas pese a las leyes vigentes.",
+ "recomendaciones": [
+  "202101-01 – La RSA debería actualizar las «Reglas de Circulación Vial» para incluir orientación sobre el DSS.",
+  "202101-02 – El Gestor de Infraestructuras de Iarnród Éireann (IÉ-IM) debería actualizar el folleto «El USO SEGURO de Pasos a Nivel Ferroviarios Desatendidos» para incluir orientación sobre el DSS.",
+  "202101-03 – La Empresa Ferroviaria de Iarnród Éireann (IÉ-RU) debería establecer sistemas para garantizar que las bocinas de los trenes ICR cumplan con las normas actuales de niveles de presión sonora.",
+  "202101-04 – La Comisión de Regulación Ferroviaria (CRR) debería revisar y actualizar la Sección 5, Pasos a Nivel, de sus Directrices para el Diseño de la Infraestructura y el Material Rodante Ferroviario, para asegurar que se incluya orientación/referencia sobre el DSS."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-04-29",
+ "titulo_erail": "Level crossing accident, 29-04-20, Castlebar (Ireland)",
+ "ubicacion_erail": "Castlebar",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.8473852,
+ "lng": -9.2881409,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Castlebar",
+ "estacion": "Castlebar"
+}

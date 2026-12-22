@@ -1,0 +1,47 @@
+{
+ "id": "sk-md-final-report-spisska-nova-ves-010410",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2010/Final_report-Spisska_Nova_Ves-010410.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23490/2011-SŽDD/z. 66704",
+ "titulo": "Colisión de locomotora en maniobra contra tren Os 7809 en la estación de Spišská Nová Ves (Eslovaquia)",
+ "fecha_suceso": "2010-04-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Spišská Nová Ves",
+  "provincia": null,
+  "pk": "173,273",
+  "linea": "105A Košice – Kraľovany",
+  "texto": "Estación de Spišská Nová Ves, vía n.º 1, pk 173,273"
+ },
+ "entidades": [
+  "ŽSR",
+  "ZSSK Cargo",
+  "ZSSK"
+ ],
+ "resumen": "El 01.04.2010 a las 11:34 h, una locomotora aislada HV 131 052-3/051-5 que realizaba maniobras en la estación de Spišská Nová Ves colisionó contra el extremo trasero del tren de viajeros Os 7809 detenido en la vía n.º 1. En el impacto se hundió la cabina del maquinista de la locomotora y la parte extrema del último coche de viajeros; además, las locomotoras situadas en cabeza del tren se desprendieron. Fallecieron 3 personas, hubo 1 herido grave, 11 pasajeros y 2 empleados heridos leves, y se dañaron 3 locomotoras y 7 coches. El accidente causó retrasos de 107 minutos en 25 trenes de viajeros.",
+ "causa_directa": "Exceso de velocidad durante las maniobras por parte del maquinista de la locomotora implicada, infringiendo el reglamento ŽSR Ž1 art. 545. Además, el cambio del sistema de seguridad MIREL VZ1 del modo «maniobra» al modo «circulación» fue realizado por una persona no identificada.",
+ "causas_sistemicas": "Superación del número máximo de personas permitidas en la cabina del maquinista (infracción del reglamento V 2 ZSSK Cargo, art. 3, cap. 1, párr. 28). Ausencia de dispositivo técnico para registrar órdenes verbales de maniobra en la estación.",
+ "recomendaciones": [
+  "Para ZSSK Cargo: adoptar medidas para controlar el cumplimiento de las velocidades establecidas durante la circulación y maniobras, así como el límite del número de personas presentes en la cabina del maquinista y su autorización para permanecer allí.",
+  "Para ŽSR: adoptar medidas para registrar mediante equipos técnicos las órdenes verbales emitidas para maniobras o circulación de trenes, conforme al § 15 apartado 5 del decreto n.º 351/2010 Z. z."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-04-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.950369,
+ "lng": 20.5614797,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Spišská Nová Ves",
+ "estacion": "Spišská Nová Ves"
+}

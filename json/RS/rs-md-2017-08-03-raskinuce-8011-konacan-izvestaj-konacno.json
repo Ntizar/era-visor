@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2017-08-03-raskinuce-8011-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-08-03_Raskinuce 8011_Konacan_izvestaj_Konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-01/17",
+ "titulo": "Rotura del tren 8011 por separación de unión roscada del enganche intercoche en la estación de Pančevački Most (Belgrado)",
+ "fecha_suceso": "2017-08-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pančevački Most",
+  "provincia": null,
+  "pk": null,
+  "linea": "E 66: Belgrado Centro - Estación principal de Pančevo - Vršac - Frontera estatal - (Stamora Moravita)",
+  "texto": "Zona del nudo y la estación de Pančevački Most, Belgrado"
+ },
+ "entidades": [
+  "Srbija Voz a.d.",
+  "IŽS (Infraestructura Ferroviaria de Serbia)"
+ ],
+ "resumen": "El 3 de agosto de 2017 a las 07:55 se produjo la rotura del tren 8011 (EMV serie 412/416) en la zona del nudo y la estación de Pančevački Most, cerca de Belgrado. La causa fue el desgaste de la unión roscada entre la tuerca del conjunto de la barra de tracción y la carcasa del enganche intercoche corto, que se separó durante la marcha. La investigación determinó que los plazos entre reparaciones ordinarias fueron prolongados progresivamente mediante decisiones internas sin fundamento técnico válido, basándose solo en inspecciones visuales y no en mediciones de dimensiones críticas. El ciclo de mantenimiento original prescrito por el fabricante nunca fue aplicado correctamente.",
+ "causa_directa": "Desgaste de la unión roscada entre la tuerca del conjunto de la barra de tracción y la carcasa del enganche intercoche corto, debido a lo cual la unión roscada se separó durante la marcha.",
+ "causas_sistemicas": "Los plazos entre reparaciones ordinarias establecidos por el Reglamento 241 (450.000 km o máximo cinco años) fueron prolongados mediante decisiones internas hasta 1.000.000 km o 15 años, sin evaluación técnica válida ni valoración de riesgos. Las prórrogas se basaron en inspecciones visuales en lugar de mediciones de dimensiones críticas. La lista de comprobación para la unión roscada no especificaba una medida límite clara. No se realizó ningún análisis de reparaciones extraordinarias ni trabajos adicionales. El ciclo de mantenimiento original del fabricante nunca fue aplicado.",
+ "recomendaciones": [
+  "RS_01/18 – Srbija Voz a.d.: Modificar la hoja de medidas IB:594 244 sustituyendo «Granična mera» por «Granična mera d-D1» e incluir el valor límite para explotación segura entre reparaciones ordinarias.",
+  "RS_02/18 – Srbija Voz a.d.: Considerar modificaciones constructivas en el enganche intercoche durante reparaciones ordinarias de EMV 412/416 para garantizar transmisión alternativa de reserva de fuerza ante separación de la unión roscada.",
+  "RS_03/18 – Srbija Voz a.d.: Armonizar el punto 7 de las Instrucciones para reparación del enganche intercoche (Instituto Kirilo Savić, 2004) con las Instrucciones de trabajo de los órganos de control y recepción de la JŽ.",
+  "RS_04/18 – Srbija Voz a.d.: Informar a los órganos de control y recepción sobre este caso y adoptar medidas para prestar especial atención en controles de reparaciones ordinarias a componentes con influencia significativa en la seguridad.",
+  "RS_05/18 – Srbija Voz a.d.: Armonizar las Instrucciones de mantenimiento de vehículos de tracción n.º 4/2016-16-4 con el Reglamento sobre mantenimiento de vehículos ferroviarios n.º 340-382-7/2015; revisar plazos de reparaciones ordinarias partiendo de documentación técnica original.",
+  "RS_06/18 – Srbija Voz a.d.: Realizar valoración de riesgos del transporte de pasajeros en EMV 412/416 donde la prórroga del plazo de reparación ordinaria se realizó sin evaluación previa de riesgos.",
+  "RS_07/18 – Dirección Ferroviaria: Revisar el contenido del Expediente de mantenimiento de EMV 412/416 y adoptar medidas dado que los cambios en condiciones de mantenimiento del fabricante no se realizaron conforme al artículo 36 del Reglamento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

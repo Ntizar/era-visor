@@ -1,0 +1,40 @@
+{
+ "id": "es-5059",
+ "pais": "ES",
+ "erail_id": "ES-5059",
+ "md_es": "md-es/ES/2016/ES 15.03.2016 170720-160315-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0012/2016",
+ "titulo": "Arrollamiento de obstáculo y descarrilamiento del tren 11161 en plena vía en Mont-Roig del Camp (Tarragona)",
+ "fecha_suceso": "2016-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Mont-Roig del Camp",
+  "provincia": "Tarragona",
+  "pk": "247+490",
+  "linea": "600 Valencia Nord – Sant Vicenç de Calders",
+  "texto": "Plena vía entre las estaciones de Mont-Roig del Camp y L'Hospitalet de L'Infant, p.k. 247+490, en curva hacia la izquierda discurre en trinchera por ambos lados"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 15 de marzo de 2016 a las 17:19 h, el tren de viajeros Euromed 11161 de Renfe Viajeros, procedente de Barcelona y con destino Alicante, colisionó con un obstáculo formado por tierras y una gran piedra desprendidas del desmoronamiento parcial de la trinchera adyacente a la vía en el p.k. 247+490 de la línea 600. Como consecuencia del impacto, el tren descarriló del primer eje del primer bogie y circuló descarrilado 826 metros hasta detenerse. No hubo víctimas mortales ni heridos graves, aunque tres pasajeros fueron atendidos por lipotimia y ansiedad. Los daños materiales afectaron al frontal de la motriz y a la infraestructura de la vía.",
+ "causa_directa": "Fallo de la infraestructura al producirse el desmoronamiento parcial de la trinchera, ocasionando la ocupación de la caja de la vía por tierras y especialmente una roca de grandes dimensiones que provocó el descarrilamiento del tren por arrollamiento de obstáculo.",
+ "causas_sistemicas": "Episodios de fuertes lluvias los días anteriores como factor coadyuvante. La trinchera no se encontraba catalogada como punto de riesgo según el Manual de Prevención y Gestión de Incidencias ni incluida en el Plan de Trincheras. El tramo donde ocurrió el desmoronamiento no estaba protegido con gunitado. En las labores de vigilancia y mantenimiento no se pudo advertir la situación del estado de la trinchera.",
+ "recomendaciones": [
+  "Recomendación 12/16-1 (destinatario: Agencia Estatal de Seguridad Ferroviaria - AESF; implementador: Adif): Analizar la posibilidad de estabilizar toda la trinchera mediante la aplicación del sistema que se considere adecuado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-03-15",
+ "titulo_erail": "Trains collision with an obstacle, 15-03-16, Between Mont-roig del Camp and Hospitalet de Lâ€™Infant stations (Tarragona) (Spain)",
+ "ubicacion_erail": "Between Mont-roig del Camp and Hospitalet de Lâ€™Infant stations (Tarragona)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

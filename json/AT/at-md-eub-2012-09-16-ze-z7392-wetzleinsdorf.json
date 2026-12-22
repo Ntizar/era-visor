@@ -1,0 +1,48 @@
+{
+ "id": "at-md-eub-2012-09-16-ze-z7392-wetzleinsdorf",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_2012_09_16_ZE_Z7392_Wetzleinsdorf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.318-IV/BAV/UUB/SCH/2012",
+ "titulo": "Descarrilamiento del tren 7392 entre las estaciones de Wetzleinsdorf y Ernstbrunn, pk 22,910 (Austria)",
+ "fecha_suceso": "2012-09-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "22,910",
+  "linea": null,
+  "texto": "Entre la Estación de Wetzleinsdorf y la Estación de Ernstbrunn, pk 22,910"
+ },
+ "entidades": [
+  "ÖBB"
+ ],
+ "resumen": "El 16 de septiembre de 2012 descarriló la locomotora 93 81 0093 142-8 del tren Z 7392 entre las estaciones de Wetzleinsdorf y Ernstbrunn, en el pk 22,910. El descarrilamiento se produjo en una curva con gran sobreelevación (100-120 mm) y radio pequeño, a baja velocidad de circulación. La combinación de descarga de rueda exterior por la gran sobreelevación, entrada en Spießgang, junta soldada defectuosamente trabajada y falta de lubricación del canto rodante provocaron que la rueda trepara sobre la junta soldada y descarrilara.",
+ "causa_directa": "El descarrilamiento fue provocado por la conjunción de: baja carga de la rueda exterior de la curva, entrada en Spießgang debido a la baja velocidad y parámetros de trazado desfavorables (pequeño radio y gran sobreelevación), junta soldada defectuosamente trabajada y lubricación inexistente del canto rodante o del laberinto.",
+ "causas_sistemicas": "En el trazado no se tuvieron en cuenta conocimientos más recientes como la limitación de la sobreelevación admisible (ORE B55/RP 8). La supresión de los trenes de mercancías regulares entre Würnitz-Hetzmannsdorf y Ernstbrunn desde diciembre de 2011 impidió la lubricación suficiente del canto rodante. No existía instalación fija de lubricación del canto rodante en la zona de la curva. Defectos de alineación y sobreelevación no fueron corregidos pese a ser detectados.",
+ "recomendaciones": [
+  "Garantizar que la limitación de la sobreelevación admisible en curvas de vía en la EisbBBV se realice de forma análoga al reglamento suizo y a la EN 13803-1 (basada en ORE B55/RP 8). [BMVIT]",
+  "Para las líneas existentes, la sobreelevación en curvas de vía debería adaptarse, en el marco de obras, a las disposiciones de la EN 13803-1 (basada en ORE B55/RP 8). [IM]",
+  "Garantizar que en los reglamentos del IM la sobreelevación en curvas de vía con radios pequeños se limite de acuerdo con las disposiciones de la EN 13803-1 (basada en ORE B55/RP 8). [IM]",
+  "Garantizar que la transición de raíles con un desgaste lateral bajo a un desgaste lateral alto en la soldadura de empalme se establezca en un reglamento. [IM]",
+  "Garantizar que en curvas de vía con un radio de curva r < 175 m se instalen rieles guía cuando no existan instalaciones fijas de engrase de la cara lateral del riel. [IM]",
+  "Comprobar si, ante determinadas características de trazado, en una combinación de errores de posición de vía debe producirse una limitación de los valores límite admisibles. [IM]",
+  "Garantizar que las desviaciones dimensionales respecto de los perfiles de riel admisibles se hagan constar en las listas de defectos. [IM]",
+  "Comprobar si los valores límite para la ampliación de la vía en curvas de transición y la forma de la transición deben regularse. [IM]",
+  "Garantizar que las indicaciones de la lista de vagones correspondan a la composición real de vagones. [RU]",
+  "Garantizar que el Tfz lleve las direcciones y señales necesarias para la explotación, el mantenimiento y la protección de los trabajadores. [VK]"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

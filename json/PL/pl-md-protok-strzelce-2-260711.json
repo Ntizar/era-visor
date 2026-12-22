@@ -1,0 +1,43 @@
+{
+ "id": "pl-md-protok-strzelce-2-260711",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2011/Protokół_Strzelce_2-260711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Desprendimiento de siete vagones en el punto de descarga Eurovia hacia la estación Strzelce Krajeńskie Wschód",
+ "fecha_suceso": "2011-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Strzelce Krajeńskie Wschód",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea n.º 426",
+  "texto": "Punto de descarga Eurovia (Fábrica de Mezclas Bituminosas), vía lateral «EUROVIA», hasta el km 3,100; los vagones descendieron por pendiente de hasta el 16% y entraron en la estación por la vía 21"
+ },
+ "entidades": [
+  "DB Schenker Rail Polska",
+  "SKW",
+  "PKBWK",
+  "Eurovia"
+ ],
+ "resumen": "El 25 de julio de 2011 una composición de cinco vagones fue dejada sin supervisión en el punto de descarga Eurovia durante la noche, tras acordar con el responsable de circulación de SKW y la despachadora de DB Schenker Rail Polska. El 26 de julio a las 22:10, personas no autorizadas separaron unilateralmente los vagones de la locomotora y desfrenaron los frenos con calzos, provocando que los vagones descendieran por una pendiente del 16% e entraran en la estación Strzelce Krajeńskie Wschód por la vía 21. El primer vagón destruyó el tope de parada, atropelló a una joven de 18 años que falleció al día siguiente, y penetró en un edificio residencial contiguo al edificio de estación, matando a dos ocupantes. Seis vagones descarrilaron o se acumularon causando graves daños estructurales en el edificio de estación y viviendas adyacentes.",
+ "causa_directa": "El deslizamiento de los vagones y su entrada en el edificio residencial-estación de la estación Strzelce Krajeńskie Wschód.",
+ "causas_sistemicas": "Ausencia en la Decisión de localización de la Fábrica de Mezclas Bituminosas de la construcción de la rampa de descarga. Falta de definición clara de requisitos para topes de parada en vías sin conexión. Casos esporádicos de composiciones dejadas sin supervisión. Ausencia de definición clara del período diurno/crepuscular. Personal del puesto SKW-1 no verificaba la inclusión de vagón con cabina/freno de mano en las composiciones. Construcción de edificios auxiliares entre el edificio de estación y el tope de parada.",
+ "recomendaciones": [
+  "El Presidente de PKBWK estudiará la posibilidad de emitir recomendación a gestores de infraestructura ferroviaria para verificar los lugares designados para carga/descarga en líneas con tráfico suspendido, organizándolos como estaciones de carga o apartaderos conforme a WTB-E10 §§ 71-72 y Reglamento del Ministro de Transporte §§ 104-109.",
+  "La descarga de mercancías en las líneas debe organizarse como puntos de carga en régimen de apartaderos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Causa primaria: separación unilateral del tren (vagones de la locomotora) por personas no autorizadas y arrastre no permitido. Causas indirectas: desfrenado de vagones por personal no autorizado mediante calzos; formación incorrecta del tren sin masa de frenado requerida ni vagón con cabina/freno de emergencia; inicio de descarga sin participación de tripulación; ubicación del punto de descarga en pendiente; composición dejada sin supervisión. Categoría del suceso: A-08.",
+ "fecha": "2011-07-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

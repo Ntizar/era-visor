@@ -1,0 +1,38 @@
+{
+ "id": "cz-439",
+ "pais": "CZ",
+ "erail_id": "CZ-439",
+ "md_es": "md-es/CZ/2008/Investigation_report-09012008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-83/2008/DI",
+ "titulo": "Colisión de locomotoras durante maniobras en la estación de Nymburk hlavní nádraží, vía nº 26",
+ "fecha_suceso": "2008-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Nymburk hl. n.",
+  "provincia": null,
+  "pk": "322,398",
+  "linea": "502A Kutná Hora – Lysá nad Labem",
+  "texto": "Vía nº 26, pk 322,398, recinto de la estación de Nymburk"
+ },
+ "entidades": [
+  "Ceske Drahy, a. s.",
+  "CD Cargo, a. s."
+ ],
+ "resumen": "El 9 de enero de 2008, una locomotora de maniobras (HDV ČD) circulaba en solitario por la vía nº 26 de la estación de Nymburk y colisionó con otra locomotora (HDV Cargo) que estaba detenida en dicha vía. El impacto desplazó la HDV Cargo 22 metros y ambas locomotoras quedaron dañadas, produciéndose fugas de combustible (370 litros en total). Los dos maquinistas sufrieron heridas leves. La causa fue la combinación de incumplimientos procedimentales por parte del personal de estación, señalistas y maquinista durante las operaciones de maniobra.",
+ "causa_directa": "Incumplimiento de las condiciones de circulación según visibilidad al no detenerse el HDV ČD antes del HDV Cargo detenido en la vía; incumplimiento de los procedimientos internos de maniobra al no respetarse las instrucciones del despachador para dos fases de maniobra simultáneas en un mismo circuito; emisión de una instrucción que ponía en peligro la seguridad al otorgarse consentimiento para maniobra hacia una vía donde aún no se había cancelado la ruta de otro HDV.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-01-09",
+ "titulo_erail": "Trains collision, 09/01/2008, Nymburk hl. n. station, track No. 26 (Czech Republic)",
+ "ubicacion_erail": "Nymburk hl. n. station, track No. 26",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

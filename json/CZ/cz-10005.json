@@ -1,0 +1,40 @@
+{
+ "id": "cz-10005",
+ "pais": "CZ",
+ "erail_id": "CZ-10005",
+ "md_es": "md-es/CZ/2021/CZ-10005 - 210630_Dp_Ostrava_CZ_10005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-120/2021/DI",
+ "titulo": "Colisión del tranvía de la línea 8, servicio 103, con el tranvía detenido de la misma línea en Ostrava, entre las paradas Elektra y Karolina",
+ "fecha_suceso": "2021-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ostrava",
+  "pk": null,
+  "linea": "Línea n.º 8 (tranvía)",
+  "texto": "Vía tranviaria de Dopravní podnik Ostrava, a. s., calle Nádražní antes del cruce con la calle 28. října, tramo entre las paradas Elektra y Karolina"
+ },
+ "entidades": [
+  "Dopravní podnik Ostrava, a. s.",
+  "Drážní inspekce"
+ ],
+ "resumen": "El 15 de enero de 2021 a las 6:21 h, el tranvía de la línea n.º 8, servicio 103, colisionó con el tranvía detenido de la misma línea, servicio 116, en la calle Nádražní de Ostrava, antes del cruce con la calle 28. října, entre las paradas Elektra y Karolina. El resultado fue de 11 personas heridas y daños por un importe total de 20 292 337 Kč. La causa inmediata fue el incumplimiento de las condiciones de circulación según las condiciones de visibilidad por parte del conductor del servicio 103 al circular a distancia mutua. Como factor contribuyente se detectó la fatiga del conductor y su falta de atención a la conducción.",
+ "causa_directa": "Incumplimiento de las condiciones de circulación según las condiciones de visibilidad por parte de la persona que conduce el vehículo ferroviario de la línea n.º 8, servicio 103, al circular los vehículos ferroviarios de la vía tranviaria a una distancia mutua. Factor contribuyente: falta de atención a la conducción del tranvía por parte del conductor del servicio 103, influenciada por su fatiga.",
+ "causas_sistemicas": "No se ha detectado ninguna causa sistémica por parte de Drážní inspekce.",
+ "recomendaciones": [
+  "Al órgano administrativo ferroviario (Magistrát města Ostravy / Ayuntamiento de la ciudad de Ostrava): adoptar las medidas correspondientes para que el transportista Dopravní podnik Ostrava, a. s., al planificar la jornada laboral de las personas que conducen vehículos ferroviarios, no aplique lo dispuesto en el § 17 apartado 2 del Decreto gubernamental n.º 589/2006 Sb., con el que se puede acortar el descanso ininterrumpido entre dos turnos por debajo del límite de 11 h establecido por la Ley n.º 262/2006 Sb., Estatuto de los Trabajadores, respectivamente el § 17 apartado 1 del Decreto gubernamental n.º 589/2006 Sb., en su totalidad, pero en la mayor medida reducida posible."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-01-15",
+ "titulo_erail": "Trains collision, 15-01-21, Ostrava, crossroad Nádražní x 28. října ",
+ "ubicacion_erail": "Ostrava, crossroad Nádražní x 28. října",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

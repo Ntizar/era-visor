@@ -1,0 +1,49 @@
+{
+ "id": "at-md-at-5233-795-378-ub-1-0-optimized",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2017/AT-5233-795.378_UB_1.0_Optimized.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0.110.589",
+ "titulo": "Lesión de personas por vehículos ferroviarios en la estación de Kirchstetten el 12 de enero y 3 de marzo de 2017",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kirchstetten",
+  "provincia": "Niederösterreich",
+  "pk": null,
+  "linea": "10101",
+  "texto": "Estación de Kirchstetten, vía principal / dirección 1"
+ },
+ "entidades": [
+  "ÖBB (Ferrocarriles Federales Austriacos)",
+  "SUB (Oficina Federal de Investigación de Accidentes Ferroviarios)"
+ ],
+ "resumen": "Dos personas resultaron lesionadas al ser golpeadas por vehículos ferroviarios en la estación de Kirchstetten. El suceso 1 ocurrió el 12 de enero de 2017 y el suceso 2 el 3 de marzo de 2017. En ambos casos, las víctimas accedieron a los andenes tras la parada del tren y fueron alcanzadas por otros vehículos que circulaban por la estación. La investigación identificó deficiencias en la información y advertencia a los usuarios sobre el acceso a los andenes.",
+ "causa_directa": "Personas lesionadas accedieron a la zona de andenes tras la parada del tren y fueron golpeadas por vehículos ferroviarios en circulación, sin contar con suficiente información ni advertencia sobre el riesgo.",
+ "causas_sistemicas": "Deficiencias en la señalización e información al usuario en la estación de Kirchstetten; falta de anuncios adicionales por megafonía para advertir del peligro de acceso a la vía tras la parada del tren; normativa interna insuficiente respecto al acceso a andenes.",
+ "recomendaciones": [
+  "Reevaluación del reglamento interno (IB) tras el suceso 1",
+  "Formación por necesidad «Supervisión de los pasos a nivel en la estación Kirchstetten» (destinatario: IB)",
+  "Incorporar aviso «Acceso a los andenes tras la parada del tren» en el reglamento interno (destinatario: IB)",
+  "Anuncios adicionales por megafonía para advertir a los usuarios (destinatario: IB)",
+  "Gestión de clientes en la estación Kirchstetten (destinatario: IB)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.190246,
+ "lng": 15.8216213,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kirchstetten",
+ "estacion": "Kirchstetten"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2018-0068-5-zj-alairva-23-12-18-budapest-t-r-k-fl-ris",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-0068-5_zj_alairva_23-12-18, Budapest, Török Flóris.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0068-5, 2018-1588-5, 2019-0170-5",
+ "titulo": "Descarrilamiento de tranvías en el cruce de Török F. u. - Nagysándor József u., Budapest (línea 52)",
+ "fecha_suceso": "2018-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "52",
+  "texto": "Cruce de Bp. XX. Török Flóris u. - Nagysándor József u."
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "Közlekedésbiztonsági Szervezet"
+ ],
+ "resumen": "El 21 de enero de 2018, el 23 de diciembre de 2018 y el 16 de febrero de 2019 se produjeron tres descarrilamientos consecutivos de tranvías de la línea 52 en el mismo cruce de Budapest (Török Flóris u. - Nagysándor József u.). En los tres casos el desvío permaneció en posición intermedia debido a un muelle de tracción del mecanismo de bielas con fuerza inadecuada, impidiendo el bloqueo correcto del travesaño móvil. El señal de cambio indicaba posición de desvío aunque el desvío no estaba en posición final, lo que indujo a error a los maquinistas. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El desvío permaneció en posición media por un muelle de tracción del mecanismo de bielas precargado con fuerza inadecuada, y el maquinista no percibió dicha posición intermedia porque el señal de cambio mostraba una imagen engañosa de posición de desvío.",
+ "causas_sistemicas": "Los maquinistas solo comunican una pequeña parte de las anomalías experimentadas. La instrucción no proporciona reglas utilizables y coherentes en relación con los señales de cambio y la fiabilidad de sus imágenes de señalización. A pesar de las continuas comunicaciones de anomalías y el defecto operativo conocido del equipamiento obsoleto, no se llegó a una solución definitiva.",
+ "recomendaciones": [
+  "A Budapesti Közlekedési Zrt.: reexaminar la coherencia entre las soluciones técnicas y las normas de señalización aplicadas en los señales de aguja de la red de tranvías de BKV, y adoptar las medidas necesarias para que las normas se ajusten a las capacidades técnicas de los equipos disponibles."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tres sucesos investigados conjuntamente: 2018-0068-5 (21/01/2018), 2018-1588-5 (23/12/2018) y 2019-0170-5 (16/02/2019). Identificadores ERAIL: HU-5909, HU-5929, HU-5986. Sucesos anteriores relacionados en la misma aguja: 2017-0850-5 y 2017-1388-5 (julio y octubre de 2017).",
+ "fecha": "2018-01-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2006-027-5-rakospalotafot-050706",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/2006-027-5_RakospalotaFot-050706.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0027-5",
+ "titulo": "Descarrilamiento de tren regional de pasajeros entre Rákospalota-Újpest y Fót (línea 71, Hungría)",
+ "fecha_suceso": "2006-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rákospalota-Újpest",
+  "provincia": null,
+  "pk": "12+32",
+  "linea": "Línea principal nacional n.º 71",
+  "texto": "Tramo abierto entre las estaciones de Rákospalota-Újpest y Fót, en un paso a nivel en obras de reconstrucción, curva a la izquierda R=300 m"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Cargo Zrt.",
+  "MÁV-Gépészet Zrt."
+ ],
+ "resumen": "El 5 de julio de 2006, el coche piloto Bmxt-002 del tren regional de pasajeros n.º 2424 descarriló con sus cuatro ejes a 20 km/h en el pk 12+32, entre las estaciones de Rákospalota-Újpest y Fót, en un paso a nivel sometido a obras de reconstrucción. La vía provisionalmente reabierta presentaba una distorsión plana de 30 mm (superando el límite de 25 mm para categoría D) y un radio de curva efectivo de ~110 m en lugar de los 300 m proyectados, lo que hacía inevitable el descarrilamiento. El defecto se fue formando gradualmente durante el día como consecuencia de la carga del tráfico y la expansión térmica del riel sin juntas. La línea permaneció cerrada 18 horas y 20 minutos.",
+ "causa_directa": "No se respetaron las prescripciones tecnológicas establecidas durante la reconstrucción del paso a nivel y, tras la interrupción temporal de los trabajos, el tramo de vía se puso en servicio para la circulación de trenes sin garantizar la estabilidad de la vía ni su rigidez transversal.",
+ "causas_sistemicas": "La temperatura del riel aumentó al menos 20 °C respecto a la del momento del amarrado matutino (+20 °C → +40 °C), generando fuerzas de compresión no contrarrestadas por falta de sección de ventilación, apoyos laterales y balasto suficiente. No se creó la sección de ventilación requerida ni se instalaron dispositivos anti-desplazamiento. Los durmientes estaban completamente libres y había escaso balasto entre rieles, permitiendo el movimiento lateral y vertical de la vía bajo la fuerza centrífuga del tren.",
+ "recomendaciones": [
+  "RA 27.1 – A MÁV Zrt.: Garantizar que durante renovaciones de superestructura sin juntas en condiciones meteorológicas críticas, el tráfico no se reinicie hasta asegurar la estabilidad del tramo renovado, su resistencia transversal y longitudinal adecuada, y la restauración temporal o definitiva del balasto."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5660521,
+ "lng": 19.1124453,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákospalota-Újpest",
+ "estacion": "Rákospalota-Újpest"
+}

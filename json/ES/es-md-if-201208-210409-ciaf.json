@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-201208-210409-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-201208-210409-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0074/2008",
+ "titulo": "Arrollamiento mortal de un peatón en paso a nivel clase C de la estación de Salou por tren de mercancías 80454",
+ "fecha_suceso": "2008-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Salou",
+  "provincia": "Tarragona",
+  "pk": "263,208",
+  "linea": "600 Valencia Nord - Sant Vicent de Calders",
+  "texto": "Paso a nivel clase C, P.K. 263,208, tramo Cambrils-Salou, sentido norte (Barcelona)"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 20 de diciembre de 2008 a las 05:21, el tren de mercancías 80454 de Renfe Operadora arrolló mortalmente a un hombre de 30 años que cruzaba el paso a nivel clase C del P.K. 263,208 en la estación de Salou con las barreras bajadas y señales acústicas y luminosas activas. El maquinista advirtió a dos personas que corrían para cruzar antes del tren, pero no pudo evitar el atropello pese a accionar el freno de emergencia. El tren circulaba a 77 km/h, por debajo de los 100 km/h permitidos. No se produjeron daños materiales.",
+ "causa_directa": "La víctima cruzó el paso a nivel sorteando las barreras bajadas en el momento en que el tren 80454 circulaba por él, intentando pasar antes de la llegada del tren.",
+ "causas_sistemicas": "En el mismo paso a nivel y en la estación de Salou se han producido al menos cinco accidentes mortales desde 2005, todos ellos por atropello de peatones que cruzan cuando las protecciones están activas. Durante la inspección se observó que los peatones seguían cruzando aun cuando el paso a nivel estaba protegido.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-12-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

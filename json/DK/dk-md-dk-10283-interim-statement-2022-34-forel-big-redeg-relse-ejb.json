@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10283-interim-statement-2022-34-forel-big-redeg-relse-ejb",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2022/DK-10283 - Interim Statement - 2022-34 Foreløbig redegørelse Ejby hjulbrud.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-34",
+ "titulo": "Rotura de rueda en un vagón de mercancías en Ejby (Dinamarca) el 13-01-2022",
+ "fecha_suceso": "2022-01-13",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ejby",
+  "provincia": null,
+  "pk": "195,8",
+  "linea": null,
+  "texto": "Vía derecha entre Kauslunde y Ejby, pk 195,8"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Hectorrail"
+ ],
+ "resumen": "El tren de mercancías 42702, procedente de Krefeld (Alemania) con destino a Katrineholm (Suecia), experimentó una rotura de rueda en un vagón mientras realizaba un paso a través de la vía 1 de Ejby. Las señales de salida cambiaron a indicación de parada debido a una avería técnica, lo que provocó una frenada de emergencia. Los trabajadores de vía observaron que el primer vagón tras la locomotiva saltaba violentamente. La inspección reveló que faltaba aproximadamente el 40% de la superficie de rodadura de una rueda. Nadie resultó herido y los daños se limitaron al vagón afectado.",
+ "causa_directa": "La rueda dañada perdió aproximadamente el 40% de su circunferencia/superficie de rodadura a una velocidad de 99 km/h. El juego de ruedas había sido montado el 14-06-2019 y el vagón fue reformado de pastillas de freno de hierro fundido a pastillas de freno compuestas el 20-07-2020.",
+ "causas_sistemicas": "El vagón había sido mantenido hasta el suceso por dos subcontratistas del propietario del vagón en Suecia y Alemania. Se están investigando los regímenes de mantenimiento y los sistemas de gestión de seguridad de las empresas implicadas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe preliminar publicado en enero de 2023. La investigación sigue en curso; se esperan respuestas de empresas extranjeras sobre régimen de mantenimiento y sistemas de gestión de seguridad. No se han encontrado las piezas de rueda perdidas.",
+ "fecha": "2022-01-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4287742,
+ "lng": 9.9301046,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ejby",
+ "estacion": "Ejby"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "hu-3032",
+ "pais": "HU",
+ "erail_id": "HU-3032",
+ "md_es": "md-es/HU/2013/HU-3032_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-980-5",
+ "titulo": "Paso de señal en rojo y encuentro de trenes en sentido contrario entre las estaciones de Mád y Tállya (Hungría)",
+ "fecha_suceso": "2013-11-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Mád",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones de Mád y Tállya, red ferroviaria nacional húngara"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "Vasúti Pályakapacitás-elosztó Kft."
+ ],
+ "resumen": "El 18 de noviembre de 2013, el tren de mercancías n.º 62579-2 atravesó la estación de Mád sin detenerse, a pesar de que se le había notificado una parada extraordinaria por motivos de circulación. El tren salió de la estación a unos 20-22 km/h sin frenar, provocando un encuentro en sentido contrario con el tren regional de pasajeros n.º 35235, que circulaba conforme al horario. El agente de tráfico ordenó telefónicamente la detención inmediata de ambos trenes, logrando pararlos a una distancia de 2300 m. No hubo heridos ni daños materiales.",
+ "causa_directa": "El maquinista del tren de mercancías n.º 62579-2 no detectó la falta de autorización de entrada ni la parada extraordinaria notificada, y atravesó la estación de Mád sin detenerse, generando un encuentro de trenes en sentido contrario.",
+ "causas_sistemicas": "La Instrucción de Tráfico F.2 no prescribe señales activas para detener trenes cuando la tripulación ha sido notificada previamente de una parada extraordinaria, lo que reduce los elementos de seguridad pasivos. Además, los horarios inmediatos entregados a la tripulación contienen datos críticos para la seguridad (tiempos de recorrido, dirección de entrada) que no reflejan la situación real, siendo formalmente idénticos a los horarios ordinarios y susceptibles de inducir a error.",
+ "recomendaciones": [
+  "BA2013-980-5-1: La KBSZ recomienda a la Autoridad Nacional de Transporte que examine, en el sistema de gestión de la seguridad de MÁV Zrt., si las normas relativas a la detención de los trenes que circulan según el horario ofrecen una respuesta adecuada a todos los riesgos, y que adopte las medidas necesarias.",
+  "BA2013-980-5-2: La KBSZ recomienda a la Autoridad Nacional de Transporte que examine, en el sistema de gestión de la seguridad de MÁV Zrt., el riesgo derivado del formato del servicio horario de los trenes que circulan según el horario inmediato, similar al del servicio horario editado, y que adopte las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-11-18",
+ "titulo_erail": "Spad, 18/11/2013, Between Mad and Tallya stations (Hungary)",
+ "ubicacion_erail": "Between Mad and Tallya stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1899122,
+ "lng": 21.2686378,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mád",
+ "estacion": "Mád"
+}

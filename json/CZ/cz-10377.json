@@ -1,0 +1,47 @@
+{
+ "id": "cz-10377",
+ "pais": "CZ",
+ "erail_id": "CZ-10377",
+ "md_es": "md-es/CZ/2023/CZ-10377 - Final_report_Chlumcany_u_Dobran.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-538/2023/DI",
+ "titulo": "Colisión de maniobra empujada con obstáculo (palets con baldosas) en vía-lateral LASSELSBERGER Chlumčany u Dobřan",
+ "fecha_suceso": "2023-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Chlumčany u Dobřan",
+  "provincia": null,
+  "pk": "0,621",
+  "linea": null,
+  "texto": "Vía n.º 4 de la vía-lateral LASSELSBERGER Chlumčany u Dobřan, pk 0,621, enlazada con la vía de ámbito nacional en la estación ferroviaria Chlumčany u Dobřan"
+ },
+ "entidades": [
+  "LASSELSBERGER, s.r.o.",
+  "Správa železnic, státní organizace",
+  "Dr. ZENKL s.r.o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 16 de febrero de 2023 a las 7:08 h, una maniobra de maniobras empujada colisionó con un obstáculo (euro palets con baldosas) almacenados en el perfil de paso de la vía n.º 4 de la vía-lateral LASSELSBERGER Chlumčany u Dobřan. El jefe de maniobras, que viajaba en la cabeza de la maniobra, resultó lesionado gravemente. El daño total ascendió a 614 057 CZK. La causa inmediata fue la vulneración del perfil de paso por material almacenado y la no detección del obstáculo antes de iniciar la maniobra.",
+ "causa_directa": "Vulneración del perfil de paso establecido de la vía-lateral en servicio por material almacenado y posterior no detección de la amenaza persistente para la explotación segura de la vía y del transporte ferroviario; no detección del obstáculo en el perfil de paso de la vía en servicio antes de dar la instrucción para poner en movimiento la maniobra de maniobras.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): en el marco de su actividad como autoridad nacional de seguridad, la adopción de medidas que garanticen, en los operadores de infraestructura y los transportistas, la conformidad y la viabilidad de los procedimientos tecnológicos establecidos en la interacción mutua en la interfaz común en la explotación de vías-laterales, con especial atención a su compatibilidad mutua."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2023-02-16",
+ "titulo_erail": "Trains collision with an obstacle, 16/02/2023, Chlumčany u Dobřan station – LASSELSBERGER Chlumčany u Dobřan siding",
+ "ubicacion_erail": "Chlumčany u Dobřan station – LASSELSBERGER Chlumčany u Dobřan siding",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6228717,
+ "lng": 13.2920683,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chlumčany u Dobřan",
+ "estacion": "Chlumčany u Dobřan"
+}

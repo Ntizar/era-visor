@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-15-02-2018-zz-horn-po-ernice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 15.02.2018 ZZ HornÃ­ PoÄernice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-547/2018/DI",
+ "titulo": "Circulación no asegurada de los trenes Os 5815 y Os 5810 en la est. Praha-Horní Počernice",
+ "fecha_suceso": "2018-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Praha-Horní Počernice",
+  "provincia": null,
+  "pk": "21,335",
+  "linea": "Lysá nad Labem – Praha Vysočany",
+  "texto": "Semáforo de entrada S, pk 21,335, categoría estatal"
+ },
+ "entidades": [
+  "Administración de la Infraestructura Ferroviaria de Tráfico (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 15 de febrero de 2018 a las 9:11 h, los trenes regionales de pasajeros Os 5815 y Os 5810 circularon enfrentados en la estación Praha-Horní Počernice. El tren entrante Os 5815 accedió a una vía distinta de la asignada, en sentido contrario al tren saliente Os 5810. Los maquinistas detectaron la situación y aplicaron frenado de acción rápida, deteniéndose ambos trenes antes de la colisión. No hubo lesionados ni daños materiales.",
+ "causa_directa": "Circulación del tren Os 5815 que entró por una vía distinta de la que le estaba asignada, en sentido contrario al tren Os 5810 que partía simultáneamente.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura en la preparación de la ruta de tren: manejo incorrecto del aparato de enclavamiento, falta de detección de la posición incorrecta de las rutas indicada por el aparato de enclavamiento, y confirmación verbal de la posición correcta de las rutas por la operadora de señales de St. 2 a pesar de que los desvíos no estaban correctamente conmutados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad. La operadora de estación St. 2 se negó a colaborar con la DI, lo que impidió investigar posibles influencias en su actuación. Se detectó una deficiencia en la aguja n.º 21 (separación de 178 mm, fuera de rango normativo), sin influencia causal en el suceso.",
+ "fecha": "2018-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1165761,
+ "lng": 14.611991,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Horní Počernice",
+ "estacion": "Praha-Horní Počernice"
+}

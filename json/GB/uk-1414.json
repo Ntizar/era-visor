@@ -1,0 +1,41 @@
+{
+ "id": "uk-1414",
+ "pais": "GB",
+ "erail_id": "UK-1414",
+ "md_es": "md-es/UK/2012/130114_R012013_Kings_Mill_02052012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2013",
+ "titulo": "Accidente mortal de un ciclista atropellado por un tren en el paso a nivel Kings Mill No.1, Mansfield",
+ "fecha_suceso": "2012-05-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Nottinghamshire",
+  "pk": null,
+  "linea": "Sutton-in-Ashfield–Mansfield",
+  "texto": "Paso a nivel Kings Mill No.1, Kings Mill Lane, entre Sutton-in-Ashfield y Mansfield, vía descendente (sentido Nottingham-Mansfield), a 139 millas 2 cadenas de Londres (St Pancras)"
+ },
+ "entidades": [
+  "Network Rail",
+  "East Midlands Trains",
+  "Consejo del Condado de Nottinghamshire"
+ ],
+ "resumen": "El 2 de mayo de 2012, un ciclista que utilizaba el paso a nivel para peatones y vías de caballería de Kings Mill, cerca de Mansfield, fue atropellado y falleció al ser impactado por el tren de pasajeros 2H19 (servicio Nottingham-Mansfield Woodhouse) que circulaba a unos 90 km/h. El ciclista cruzó la vía sin percatarse de la aproximación del tren, probablemente porque no miró después de pasar la puerta del paso a nivel y llevaba auriculares, lo que le impidió oír las advertencias acústicas del tren.",
+ "causa_directa": "El ciclista entró en el camino del tren sin ser consciente de la aproximación del mismo, probablemente porque no había mirado en dirección al tren tras pasar la puerta del paso a nivel y llevaba auriculares que le impidieron oír las advertencias sonoras de la bocina del tren.",
+ "causas_sistemicas": "El ciclista usaba habitualmente el paso a nivel para desplazarse al trabajo en bicicleta. La configuración del paso a nivel (plataforma no alineada perpendicularmente a la vía) podía aumentar el tiempo de cruce. La promoción local de rutas de uso múltiple (Timberland Trail) a través del paso a nivel pudo haber incrementado el número y tipo de usuarios vulnerables sin una evaluación adecuada del riesgo.",
+ "recomendaciones": [
+  "La Health & Safety Executive y la Office of Rail Regulation deben llamar la atención de las autoridades locales sobre la necesidad de considerar los efectos y el posible riesgo asociados a desarrollos como la promoción de sendas de uso múltiple que aumenten el número y tipo de usuarios de pasos a nivel, con especial referencia a grupos vulnerables."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-05-02",
+ "titulo_erail": "Level crossing accident, 2012-05-02, Kings Mill No1 Bridleway Crossing (United Kingdom)",
+ "ubicacion_erail": "Kings Mill No1 Bridleway Crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

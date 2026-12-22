@@ -1,0 +1,43 @@
+{
+ "id": "de-md-untersuchungsbericht-15032010",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2010/Untersuchungsbericht-15032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren de mercancías CFN 63051 en la estación Stuttgart-Untertürkheim",
+ "fecha_suceso": "2010-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Stuttgart-Untertürkheim",
+  "provincia": null,
+  "pk": "2,320",
+  "linea": "4720, Untertürkheim-Kornwestheim",
+  "texto": "Área del punto de cruce 391 (IBW54-300-1:9-li), entrada desde vía 361 hacia vía 278"
+ },
+ "entidades": [
+  "Deutsche Bahn Gleisbau GmbH (DBG)",
+  "EUB"
+ ],
+ "resumen": "El tren de mercancías CFN 63051, con doble tracción y 20 vagones cisterna, descarriló alrededor de las 20:50 h al entrar en la estación de Stuttgart-Untertürkheim. La segunda unidad motriz desacopló y se detuvo inclinada sobre el balasto; la primera unidad motriz y tres vagones cisterna descarrilaron hacia la vía 284, volcando el primer vagón cisterna contra un poste de celosía de la catenaria. Se produjeron fugas de 300 a 400 litros de aceite térmico. El maquinista resultó ligeramente herido y se dañaron aproximadamente 250 m de vías y puntos de cruce.",
+ "causa_directa": "Trabajos de cribado y alineación realizados de forma defectuosa durante las obras nocturnas del 14 al 15 de marzo de 2010 en la superestructura. Se creó una rampa pronunciada con una torsión de aproximadamente 8,2 ‰ en el área del punto de cruce 391, superando el límite permitido en un 153%.",
+ "causas_sistemicas": "Contradicciones entre la planificación del proceso constructivo y la ejecución real (uso de GSM en lugar de WSM). No se realizó la toma de datos de medición exigida hasta 20 m más allá del final de las operaciones de la GSM, por lo que no se detectaron las superaciones de valores límite. Se emitió un aviso de liberación sin cumplir los requisitos. No se solicitó permiso de puesta en servicio pese a la intención de aumentar la velocidad más de un 10%. Se empleó un supervisor especializado inadecuado en lugar de un supervisor de obra ferroviaria con formación de ingeniero.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7797594,
+ "lng": 9.2505618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Stuttgart-Untertürkheim",
+ "estacion": "Stuttgart-Untertürkheim"
+}

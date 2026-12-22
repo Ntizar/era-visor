@@ -1,0 +1,38 @@
+{
+ "id": "el-10539",
+ "pais": "EL",
+ "erail_id": "EL-10539",
+ "md_es": "md-es/EL/2024/zevgolatio 17-1-2024_era id el-10539 (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RL02-2025",
+ "titulo": "Atropello de un peatón por el tren 1327 en Zevgolatio, Corintia, el 17 de enero de 2024",
+ "fecha_suceso": "2024-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Corintia",
+  "pk": "118+400",
+  "linea": "SKA – Kiato",
+  "texto": "PK 118+400 de la línea SKA–Kiato, entre las EEFF de Kiato (PK 123+100) y Zevgolatio (PK 110+700), sentido Kiato hacia El Pireo, punto sin paso a nivel para peatones ni vehículos"
+ },
+ "entidades": [
+  "Hellenic Train",
+  "OSE (Organismos Sidirodromon Ellados A.E.)"
+ ],
+ "resumen": "El 17 de enero de 2024, a las 18:05 h, el tren 1327 de Hellenic Train (composition Desiro HA/A 460.11-215), que realizaba el servicio Kiato–El Pireo, atropelló mortalmente a un peatón en el PK 118+400 de la línea SKA–Kiato, en Zevgolatio, Corintia. El peatón accedió al contorno de la vía e intentó cruzarla perpendicularmente en un punto donde no existía paso a nivel. La conductora percibió al peatón unos 150 m antes y activó el freno de emergencia y el silbato, pero no fue posible detener el tren a tiempo. La tripulación actuó conforme al reglamento de circulación y no se detectaron averías en el material rodante ni en la infraestructura.",
+ "causa_directa": "Un peatón accedió irregularmente al contorno de la vía en el PK 118+400 e intentó cruzar perpendicularmente la línea ferroviaria en un punto sin paso a nivel, tras vulnerar el cerramiento que parece haber sido dañado puntualmente por terceros (probablemente residentes de un asentamiento romaní cercano).",
+ "causas_sistemicas": "Existencia de un asentamiento improvisado romaní junto a la vía con frecuentes incidentes de vandalismo contra el vallado y lanzamientos de piedras contra los trenes en la zona de Zevgolatio. OSE ha aprobado un presupuesto de 4,125 millones de euros (2026-2027) para construir muros de hormigón en zonas seleccionadas de Tebas, Thriasio y Zevgolatio como medida correctiva.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "No se formulan recomendaciones de seguridad dado que la causa es un factor ajeno al sistema ferroviario y OSE ya ha iniciado actuaciones para resolver el problema del vandalismo del cerramiento.",
+ "fecha": "2024-01-17",
+ "titulo_erail": "Trespasser hit by train near  Zevgolatio Station, 17/01/2024",
+ "ubicacion_erail": "Near Zevgolatio St. (at KM 118+400 of Athens -Kiato line)) ",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/el-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

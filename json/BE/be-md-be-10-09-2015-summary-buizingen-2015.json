@@ -1,0 +1,49 @@
+{
+ "id": "be-md-be-10-09-2015-summary-buizingen-2015",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2015/BE 10.09.2015 summary_Buizingen_2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de pasajeros de SNCB/NMBS por exceso de velocidad en los puntos de aguja de Buizingen",
+ "fecha_suceso": "2015-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Buizingen",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 96 (Schaerbeek–Geraardsbergen)",
+  "texto": "Puntos de aguja 11BD-11AD, sección del crucero de Buizingen, sentido Schaerbeek a Geraardsbergen"
+ },
+ "entidades": [
+  "SNCB/NMBS",
+  "Infrabel",
+  "EBP"
+ ],
+ "resumen": "El 10 de septiembre de 2015, el tren de pasajeros E8574 de SNCB/NMBS entre Schaerbeek y Geraardsbergen descarriló al entrar en los puntos de aguja 11BD-11AD en Buizingen con una velocidad de aproximadamente 120 km/h en lugar de los 50 km/h requeridos. El maquinista, con poca experiencia, no interpretó correctamente la señal C-D.1 que indicaba una gran reducción de velocidad y cambio de vía. El primer bogie del primer coche descarriló y el tren se detuvo en la plataforma de Buizingen. 39 pasajeros sufrieron contusiones leves. La investigación concluyó que la causa principal fue una mala apreciación de la señal debida a la inexperiencia del maquinista, la carga de trabajo y la falta de atención tras un largo periodo vacacional.",
+ "causa_directa": "Mala apreciación de la apariencia de la señal de advertencia por parte del maquinista, quien tenía poca experiencia, debido a una carga de trabajo intensa no adaptada a la situación y reforzada por una falta momentánea de atención.",
+ "causas_sistemicas": "La combinación del aspecto de la señal y la placa triangular con el número «5» no es de decodificación intuitiva. El maquinista regresaba de unas vacaciones de casi 8 semanas sin reentrenamiento ni acompañante. La cultura organizacional desalienta solicitar acompañamiento tras ausencias prolongadas. SNCB/NMBS carece de estadísticas suficientes sobre excesos de velocidad vinculados a señales GYH. El sistema TBL1+ no garantiza supervisión continua de velocidad y no había ETCS implantado en esta sección.",
+ "recomendaciones": [
+  "Recomendación 1: La NSA debe asegurarse de que la empresa ferroviaria, en cooperación con los centros de formación, refuerce en los maquinistas formados los posibles errores rutinarios y las trampas vinculadas a la rutina en situaciones operativas raramente encontradas.",
+  "Recomendación 2: Las empresas ferroviarias deben establecer normas de buena práctica en relación con la gestión de las licencias y el regreso de las mismas.",
+  "Recomendación 3: Las empresas ferroviarias deben llevar a cabo un muestreo suficiente de las cintas de velocidad para garantizar una gestión eficiente de los riesgos de exceso de velocidad, y elaborar estadísticas que permitan cotejar los datos en relación con factores explicativos potenciales.",
+  "Recomendación 4: El gestor de infraestructura debe revisar su gestión de riesgos actual para determinar si nuevos elementos relacionados con el accidente analizado no requieren una adaptación de dicha gestión de riesgos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-09-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7513515,
+ "lng": 4.2583879,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Buizingen",
+ "estacion": "Buizingen"
+}

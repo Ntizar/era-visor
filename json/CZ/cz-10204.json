@@ -1,0 +1,46 @@
+{
+ "id": "cz-10204",
+ "pais": "CZ",
+ "erail_id": "CZ-10204",
+ "md_es": "md-es/CZ/2022/CZ-10204 - Final_report_Obrnice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-921/2022/DI",
+ "titulo": "Descarrilamiento de material rodante durante maniobras y colisión con tope de vía en la estación de Obrnice",
+ "fecha_suceso": "2022-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Obrnice",
+  "provincia": null,
+  "pk": "232,985",
+  "linea": null,
+  "texto": "Vía férrea de categoría nacional, superficie de maniobras entre los desvíos n.º 214 y n.º 216, pk 232,985. Punto de colisión con material rodante estacionado en pk 233,182, vía n.º 102."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ORLEN Unipetrol Doprava s.r.o."
+ ],
+ "resumen": "El 18 de marzo de 2022 a las 16:10 h, durante una maniobra empujada en la estación de Obrnice (República Checa), el primer material rodante descarriló al arrancar en una curva a izquierda. Se produjo la caída del jefe de maniobras desde la estribera y su colisión con el material rodante. El conjunto de maniobras colisionó posteriormente con un vehículo estacionado, que también descarriló y chocó contra el tope de vía. El suceso dejó un fallecido y daños materiales por 445 046 Kč.",
+ "causa_directa": "Pérdida de la fuerza vertical de rueda de la rueda derecha del eje delantero del primer material rodante empujado y la consiguiente subida a la cabeza del raíl.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Drážní úřad (autoridad nacional de seguridad): garantizar que el gestor de infraestructura Správa železnic repare, complemente y precise la parte del reglamento interno «Zajišťování diagnostiky železničního svršku a spodku měřicími prostředky s kontinuálním záznamem» para el cálculo de la señal sintética «Zborcení koleje syntetické».",
+  "Al Drážní úřad (autoridad nacional de seguridad): garantizar que el transportista ORLEN Unipetrol Doprava s.r.o., en colaboración con M+L LOGISTIK, s.r.o. y el remitente ORLEN Unipetrol RPA s.r.o., complemente el reglamento interno del remitente RPA «Pracovní postup č. 1B» con los procedimientos tecnológicos de la Directiva de Carga UIC, parte 3.3 «Rozložení nákladu», sobre distribución de carga en contenedor para evitar distribución desigual y superación de valores límite, incluida representación gráfica."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-03-18",
+ "titulo_erail": "Train derailment, 18-03-22, Obrnice station (Czech Republic) ",
+ "ubicacion_erail": "Obrnice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5043619,
+ "lng": 13.700526,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Obrnice",
+ "estacion": "Obrnice"
+}

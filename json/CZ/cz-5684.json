@@ -1,0 +1,46 @@
+{
+ "id": "cz-5684",
+ "pais": "CZ",
+ "erail_id": "CZ-5684",
+ "md_es": "md-es/CZ/2018/CZ 04.06.2018 20181221_DI_Chrast.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2021/2018/DI",
+ "titulo": "Colisión del tren Os 17803 con un automóvil en el paso a nivel P448 entre Stupno y Chrást u Plzně",
+ "fecha_suceso": "2018-06-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Chrást u Plzně",
+  "provincia": null,
+  "pk": "10,504",
+  "linea": "Chrást u Plzně – Radnice",
+  "texto": "Paso a nivel P448, vía única, entre la estación de enlace D3 Stupno y la estación ferroviaria de Chrást u Plzně"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de junio de 2018 a las 8:31 h, el tren regional Os 17803 colisionó con un automóvil Ford Focus en el paso a nivel P448, protegido por semáforos luminosos sin barreras, entre las estaciones de Stupno y Chrást u Plzně. El conductor del automóvil no respetó la advertencia luminosa y sonora del dispositivo de seguridad del paso a nivel y entró en el PAF mientras se aproximaba el tren. El automóvil fue arrastrado 118 m hasta la detención del tren, encajado en el morro delantero derecho de la locomotora. El conductor del automóvil falleció; no hubo heridos en el tren. El daño total se estimó en 258 000 Kč.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P448 en el momento en que se aproximaba el tren Os 17803 y se estaba emitiendo la advertencia luminosa y sonora por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto por parte del conductor del automóvil de la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel; actuación del conductor del automóvil antes del paso a nivel sin especial precaución.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar medida para garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria destinadas a elevar el nivel de seguridad o prevenir sucesos en pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe instalación luminosa complementada con barreras.",
+  "A la Autoridad Ferroviaria: adoptar medida que garantice la dotación del paso a nivel P448, actualmente protegido por instalación luminosa, de barreras que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa de alerta."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-04",
+ "titulo_erail": "Level crossing accident, 04-06-18, active level crossing No. P448 between Chrást u Plzne station and Stupno control point (Czech Republic)",
+ "ubicacion_erail": "active level crossing No. P448 between Chrást u Plzne station and Stupno control point",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7855035,
+ "lng": 13.4974837,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Chrást u Plzně",
+ "estacion": "Chrást u Plzně"
+}

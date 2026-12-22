@@ -1,0 +1,50 @@
+{
+ "id": "uk-866",
+ "pais": "GB",
+ "erail_id": "UK-866",
+ "md_es": "md-es/UK/2010/120130_R012012_East_Langton_20022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2012",
+ "titulo": "Descarrilamiento de un tren de pasajeros Meridian cerca de East Langton, Leicestershire, Midland Main Line",
+ "fecha_suceso": "2010-02-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Leicestershire",
+  "pk": null,
+  "linea": "Midland Main Line",
+  "texto": "Vía principal descendente entre Market Harborough y Leicester, cerca de East Langton, punto kilométrico 84 m 60 ch desde London St Pancras"
+ },
+ "entidades": [
+  "East Midlands Trains",
+  "Network Rail",
+  "Bombardier Transportation",
+  "HSBC Rail (UK) Limited",
+  "European Rail Finance Holdings Limited",
+  "Eversholt Rail Group",
+  "Voith Turbo",
+  "The Timken Company",
+  "Lucchini Group"
+ ],
+ "resumen": "El 20 de febrero de 2010, un tren de pasajeros Meridian de siete coches operado por East Midlands Trains descarriló mientras circulaba a 94 mph (151 km/h) en la Midland Main Line cerca de East Langton. El descarrilamiento fue provocado por la fractura del eje motriz trasero del bogie delantero del cuarto vehículo, causada por el bloqueo de un rodamiento de salida de la caja de cambios de transmisión final. El tren recorrió aproximadamente 3,2 km descarrilado antes de detenerse, sin heridos pero con daños significativos en la infraestructura y pérdida de combustible diésel.",
+ "causa_directa": "La fractura completa del eje motriz trasero del bogie delantero del cuarto vehículo, causada por el bloqueo del rodamiento de salida del lado del engranaje de la transmisión final, lo que generó calor por fricción suficiente para debilitar el eje hasta su fallo.",
+ "causas_sistemicas": "Ajuste flojo entre el rodamiento de salida del lado del engranaje y el eje; posibles deficiencias en el diseño y los procedimientos de revisión (overhaul) de las cajas de cambios de transmisión final; régimen de muestreo de aceite inadecuado para la flota Meridian; falta de detección de sobrecalentamiento de rodamientos de salida; insuficiente formación práctica en gestión de alarmas para maquinistas y tripulación.",
+ "recomendaciones": [
+  "Revisión del diseño y de los procedimientos de overhaul de las cajas de cambios de transmisión final en los Meridian y otro material rodante",
+  "Consideración de la detección de rodamientos de salida sobrecalentados para mitigar el riesgo derivado de un fallo de los rodamientos de salida",
+  "Revisión del régimen de muestreo de aceite utilizado para la flota Meridian",
+  "Dotación de formación práctica para los maquinistas y la tripulación del tren en la gestión de alarmas basada en simulación"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-02-20",
+ "titulo_erail": "Train derailment, 20/02/2010, East Langton, near Market Harborough, Leicestershire (United Kingdom)",
+ "ubicacion_erail": "East Langton, near Market Harborough, Leicestershire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

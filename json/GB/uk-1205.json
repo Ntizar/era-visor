@@ -1,0 +1,51 @@
+{
+ "id": "uk-1205",
+ "pais": "GB",
+ "erail_id": "UK-1205",
+ "md_es": "md-es/UK/2011/120627_R112012_Llanbadarn_19062011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "11/2012",
+ "titulo": "Incidente en el paso a nivel automático de barreras de Llanbadarn, cerca de Aberystwyth, 19 de junio de 2011",
+ "fecha_suceso": "2011-06-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Llanbadarn",
+  "provincia": "Gales",
+  "pk": null,
+  "linea": "Shrewsbury–Aberystwyth (línea principal Cambrian)",
+  "texto": "Paso a nivel automático de barreras monitorizado localmente (ABCL) de Llanbadarn, donde los ferrocarriles cruzan la carretera A4120, aproximadamente 1 milla al este de Aberystwyth. Punto kilométrico: 128.222 metros (94 millas y 56 cadenas). Dirección up."
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales Ltd",
+  "The Vale of Rheidol Railway Ltd",
+  "Rail Safety and Standards Board"
+ ],
+ "resumen": "Un tren de pasajeros (servicio 2J50, Aberystwyth a Machynlleth) entró en el paso a nivel de Llanbadarn con las barreras levantadas y se detuvo con la parte delantera a unos 31 metros más allá del paso. No había vehículos ni peatones en el paso en ese momento, por lo que no hubo lesiones, pero existía potencial de colisión. El maquinista no advirtió que el indicador próximo al paso estaba parpadeando en rojo hasta que fue demasiado tarde para detener el tren.",
+ "causa_directa": "El maquinista del tren no advirtió que el indicador próximo al paso estaba parpadeando en rojo hasta que ya era demasiado tarde para detener el tren antes de que alcanzara el paso.",
+ "causas_sistemicas": "La carga de trabajo del maquinista (necesidad de observar una pantalla en la cabina al tiempo que también debería estar observando un indicador lateral), el diseño del equipamiento asociado al funcionamiento del paso a nivel, la reconfiguración del sistema de señalización a bordo del tren antes de que pudiera salir de Aberystwyth, y que el sistema de señalización ERTMS actualmente en uso en las líneas de Shrewsbury a Aberystwyth y Pwllheli no se interconecta con los pasos a nivel automáticos de estas rutas.",
+ "recomendaciones": [
+  "Desarrollo de soluciones técnicas para mitigar el riesgo de que los trenes crucen pasos automáticos que no hayan funcionado correctamente (destinatario: Network Rail)",
+  "Cambios en el equipamiento de funcionamiento del paso de Llanbadarn (destinatario: Network Rail)",
+  "Revisión de los procesos utilizados por los operadores ferroviarios para solicitar permiso para desviarse de las normas publicadas (destinatario: Arriva Trains Wales)",
+  "Revisión de los requisitos operativos de los maquinistas cuando los trenes salen de Aberystwyth (destinatario: Arriva Trains Wales)",
+  "Mejora de la forma en que los maquinistas interactúan con las pantallas de información de la señalización en cabina utilizadas en las líneas Cambrian (destinatario: Rail Safety and Standards Board)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-06-19",
+ "titulo_erail": "Other, 19/06/2011, Llanbadarn, near Aberystwyth, Dyfed, on the railway between Aberystwyth and Machynlleth (United Kingdom)",
+ "ubicacion_erail": "Llanbadarn, near Aberystwyth, Dyfed, on the railway between Aberystwyth and Machynlleth",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4059929,
+ "lng": -4.0618245,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Llanbadarn",
+ "estacion": "Llanbadarn"
+}

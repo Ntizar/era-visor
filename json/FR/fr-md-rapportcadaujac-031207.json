@@ -1,0 +1,39 @@
+{
+ "id": "fr-md-rapportcadaujac-031207",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/RapportCadaujac-031207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-018",
+ "titulo": "Colisión entre un vehículo particular y un TER en el paso a nivel n.º 10 de Cadaujac (Gironda)",
+ "fecha_suceso": "2007-12-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gironda",
+  "pk": null,
+  "linea": "Sète - Burdeos",
+  "texto": "Paso a nivel n.º 10, cruce con la calle Truchon en Cadaujac"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 3 de diciembre de 2007 a las 09h10, un vehículo ligero Hyundai con tres personas a bordo penetró en el paso a nivel n.º 10 de Cadaujac cuando las barreras estaban cerradas. El TER que circulaba a 120 km/h impactó contra el vehículo, proyectándolo y provocando la muerte de las tres ocupantes, que fueron expulsadas del coche por no llevar cinturón de seguridad. El análisis no permitió determinar con certeza las razones del comportamiento del vehículo ni de la conductora.",
+ "causa_directa": "Entrada del vehículo en el paso a nivel cuando las barreras semibarreras estaban cerradas.",
+ "causas_sistemicas": "Conjunción de factores: posible pérdida de control del vehículo por neumáticos muy desgastados, pavimento mojado, posible incumplimiento de la señal de stop o fallo mecánico del sistema de frenado. La conductora no llevaba cinturón de seguridad, lo que facilitó la expulsión de las víctimas.",
+ "recomendaciones": [
+  "Recordar a los conductores, en el marco de la comunicación sobre seguridad vial, que los pasos a nivel constituyen puntos críticos en sus itinerarios y que su cruce no tolera ningún error de conducción ni incidente mecánico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-12-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

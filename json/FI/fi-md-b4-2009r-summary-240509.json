@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-b4-2009r-summary-240509",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B4-2009R-Summary-240509.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en paso a nivel sin protección de Köykäntie en Eurajoki, Finlandia",
+ "fecha_suceso": "2009-05-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Rauma–Tampere",
+  "texto": "Paso a nivel sin protección de Köykäntie, Eurajoki"
+ },
+ "entidades": [],
+ "resumen": "El 24 de mayo de 2009 a las 14:28 se produjo un accidente fatal en el paso a nivel sin protección de Köykäntie en Eurajoki, Finlandia. Un automóvil accedió al paso a nivel por delante de un tren de mercancías que se dirigía de Rauma a Tampere. El conductor, única persona en el vehículo, falleció a causa de sus heridas. Los daños en el equipo de vía ascendieron a unos 5.000 €. El accidente se debió probablemente a que el conductor no advirtió que el automóvil con caja de cambios automática comenzó a avanzar lentamente.",
+ "causa_directa": "El conductor no observó que el automóvil, equipado con caja de cambios automática, comenzó a avanzar lentamente mientras él se extendía hacia el asiento delantero derecho o el espacio para las piernas, posiblemente buscando algo en una bolsa o recogiendo una que se había caído del asiento tras frenar.",
+ "causas_sistemicas": "Existencia de un paso a nivel sin protección; falta de revisión periódica del estado de los pasos a nivel sin protección por parte de los municipios; ausencia de cooperación entre municipios y Agencia de Transporte de Finlandia para identificar pasos a nivel peligrosos.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Köykäntie (destinatario: gestor de infraestructura).",
+  "Como alternativa, equipar el paso a nivel de Köykäntie con una instalación de señalización con barreras semiautomáticas.",
+  "Los municipios con tráfico ferroviario deberían revisar periódicamente el estado de los pasos a nivel sin protección en su jurisdicción y orientar el tráfico por rutas más seguras.",
+  "Los municipios y la Agencia de Transporte de Finlandia deberían cooperar mutuamente para identificar qué pasos a nivel son peligrosos y eliminarlos con poco esfuerzo y bajo coste."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-05-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

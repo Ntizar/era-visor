@@ -1,0 +1,43 @@
+{
+ "id": "ee-md-suigu-03-06-08-1",
+ "pais": "EE",
+ "erail_id": null,
+ "md_es": "md-es/EE/2008/Suigu.03.06.08[1].md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros y automóvil en el paso a nivel de Suigu (Estonia), con un fallecido",
+ "fecha_suceso": "2008-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Suigu",
+  "provincia": "Pärnu",
+  "pk": "120,006",
+  "linea": "Pärnu – Tallinn",
+  "texto": "Paso a nivel de Suigu sin equipamiento automático, en el tramo entre las estaciones de Pärnu y Tootsi, sobre la carretera Are–Tori km 13,425, municipio de Tori"
+ },
+ "entidades": [
+  "Edelaraudtee AS",
+  "Edelaraudtee Infrastruktuuri AS"
+ ],
+ "resumen": "El 3 de junio de 2008 a las 17:34, el tren de pasajeros n.º 0238 (Pärnu–Tallinn) colisionó con un automóvil Toyota Corolla en el paso a nivel de Suigu, sin equipamiento automático, en el tramo entre las estaciones de Pärnu y Tootsi. El conductor del automóvil no se detuvo ante la señal de prioridad 222 «Alto y ceda el paso» y fue impactado por el lado izquierdo, falleciendo en el acto. El vagón motriz DR1BJ-2718 sufrió daños graves, impidiendo la continuación del viaje; los viajeros fueron trasladados en autobús. El tren permaneció detenido 2 horas y 2 minutos, provocando 29 minutos de demora para un tren en sentido contrario.",
+ "causa_directa": "El conductor del automóvil no respetó la señal de prioridad 222 «Alto y ceda el paso» ni las condiciones de circulación viales, continuando hacia las vías sin detenerse. La causa inmediata fue un error humano por superficialidad en la evaluación de la situación de peligro.",
+ "causas_sistemicas": "Visibilidad limitada de la tripulación del tren hacia el paso a nivel. Un camión forestal cruzó justo antes que el automóvil, bloqueando temporalmente la visibilidad del conductor y enmascarando potentially la bocina del tren. La escasa frecuencia de trenes (6 diarios) pudo afectar negativamente a la percepción del riesgo por parte del conductor. El periodo de descanso entre turnos de la tripulación (4 h 55 min) no cumplía las 11 horas exigidas por la Ley del tiempo de trabajo y descanso. Las traviesas del paso a nivel no estaban siempre firmemente fijadas.",
+ "recomendaciones": [
+  "A Edelaraudtee AS: Revisar los acuerdos y regulaciones internas sobre tiempo de trabajo y descanso de las tripulaciones y compararlas con la Ley del tiempo de trabajo y descanso; precisar las regulaciones internas.",
+  "A Edelaraudtee AS: Revisar el estado de la cubierta del paso a nivel de Suigu y garantizar la fijación rígida de las traviesas de madera.",
+  "A la Autoridad de Supervisión Técnica: Revisar la Guía de construcción, mantenimiento y uso de pasos a nivel y planificar su modificación para hacerla más flexible, añadiendo equipamiento adicional a señales de pasos a nivel no automatizados cuando la visibilidad del maquinista sea inferior a 1000 m y se hayan producido accidentes anteriormente.",
+  "A la Inspección del Norte de la Inspección de Trabajo: Solicitar verificación del cumplimiento de la Ley del tiempo de trabajo y descanso por parte de las tripulaciones de la división de material rodante de Edelaraudtee AS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

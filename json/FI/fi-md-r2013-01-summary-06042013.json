@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-r2013-01-summary-06042013",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2013/R2013_01_Summary_06042013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de 13 vagones de un tren de mercancías en la estación de Vammala, Finlandia",
+ "fecha_suceso": "2013-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vammala",
+  "provincia": "Sastamala",
+  "pk": null,
+  "linea": "Tampere–Rauma",
+  "texto": "Desvío V003 de la estación de Vammala"
+ },
+ "entidades": [
+  "Agencia Finlandesa de Seguridad del Transporte (Trafi)"
+ ],
+ "resumen": "El 6 de abril de 2013 a las 3:22 h, el tren de mercancías 3703 en ruta de Tampere a Rauma descarriló en el desvío V003 de la estación de Vammala. Trece vagones descarrilaron, dos vagones cisterna rusos se volcaron y el tren se partió en dos. El extremo delantero continuó moviéndose 314 metros tras romperse la tubería de freno. No hubo lesiones personales. Los costes totales ascendieron a 940.000 €.",
+ "causa_directa": "El desvío giró por debajo del tren: la vibración de la aguja abierta provocada por el material rodante ruso desbloqueó el enclavamiento, permitiendo que la aguja cerrada se abriera y las ruedas cayeran entre la aguja y el raíl de guarda.",
+ "causas_sistemicas": "Ajuste excéntrico del dispositivo de enclavamiento Railex con un hueco 10 mm demasiado pequeño entre aguja y raíl de guarda. Mayores holguras de rueda del material rodante ruso respecto al finlandés. Notificaciones repetidas de paso por la espalda ignoradas durante al menos doce meses. Datos de registro del sistema de seguridad no analizados. Falta de formación en mantenimiento de desvíos, instrucciones actualizadas insuficientes, control de calidad insuficiente y documentación de mantenimiento incompleta.",
+ "recomendaciones": [
+  "Que la Agencia Finlandesa de Transporte establezca un sistema y metodología para el análisis de registros de errores de los sistemas de seguridad, a fin de detectar defectos repetidos que pongan en peligro la seguridad.",
+  "Que la Agencia Finlandesa de Transporte establezca un sistema para registrar la razón y justificación del uso de una orden crítica, demostrando que no queda ningún defecto real en el sistema.",
+  "Que la Agencia Finlandesa de Transporte convierta los aparatos de maniobra eléctricos de los desvíos transponibles YV60-300-1:9 utilizados en vías principales, para evitar que la vibración del material rodante desbloquee el enclavamiento.",
+  "Que la Agencia Finlandesa de Transporte, como gestor de infraestructura, elabore un programa de formación en mantenimiento de desvíos claramente definido y establezca un sistema de seguimiento continuo de competencias del personal de mantenimiento y ajuste de desvíos.",
+  "Repetición de la recomendación anterior S293: la instalación, inspecciones y mantenimiento de desvíos y sus componentes deberían documentarse de forma continua."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-04-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.3495195,
+ "lng": 22.8876644,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vammala",
+ "estacion": "Vammala"
+}

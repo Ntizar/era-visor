@@ -1,0 +1,53 @@
+{
+ "id": "sk-md-sk-03-11-2015-19-v-h-petrovce-michalovce",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2015/SK 03.11.2015 19_Výh._Petrovce_Michalovce.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07819/2016/C360-SŽDD/03450",
+ "titulo": "Colisión entre tren 442 y vehículo de carretera atrapado en paso a nivel entre Petrovce nad Laborcom y Michalovce",
+ "fecha_suceso": "2015-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Michalovce",
+  "provincia": null,
+  "pk": "43,951",
+  "linea": "103A Łupków PL – Medzilaborce – Michaľany",
+  "texto": "Paso a nivel ferroviario activo (JIČ SP1345) en el tramo entre la parada Výh. Petrovce nad Laborcom y la NŽST Michalovce"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s. (ZSSK)"
+ ],
+ "resumen": "El 3 de noviembre de 2015 a las 20:04 h, el tren R 442 de ZSSK colisionó con un conjunto de tractor y semirremolque (NS) que había quedado atrapado en el paso a nivel ferroviario del pk 43,951, entre Výh. Petrovce nad Laborcom y NŽST Michalovce. El conductor del NS intentó cruzar con una cosechadora cargada pero la parte inferior del semirremolque se enganchó en la calzada del paso a nivel, quedando detenido. Las barreras del paso a nivel no pudieron bajar completamente por la obstrucción. La colisión provocó la muerte del maquinista, el descarrilamiento del vehículo motor y daños en tres coches, además de daños en la infraestructura y el sistema de seguridad del paso a nivel.",
+ "causa_directa": "El usuario del paso a nivel no se cercioró suficientemente de si podía cruzar de forma segura y, tras quedar el vehículo atrapado en la vía, no lo retiró de la misma.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "ŽSR: Evaluar mejora de la señalización de pasos a nivel, haciendo el número de identificación más reconocible (tamaño, nombre de estación, ubicación de etiqueta).",
+  "ŽSR: Incluir números de teléfono de contacto para el personal de tren en la documentación accesible al aparato de despacho y jefes de circulación.",
+  "ŽSR: Ampliar la radiofización de las líneas ferroviarias para mejorar la comunicación inmediata con el personal de tren.",
+  "ŽSR: Difundir información al público sobre el procedimiento correcto para notificar obstáculos en la vía.",
+  "ŽSR: Modificar el procedimiento de notificación de obstáculos desde el Sistema Integrado de Rescate (tel. 112) y organizar ejercicios conjuntos con Policía y Rescate.",
+  "ŽSR: Realizar entrenamientos periódicos para despachadores sobre resolución de situaciones con obstáculos en la vía.",
+  "ZSSK: Realizar entrenamientos periódicos para despachadores sobre resolución de situaciones con obstáculos en la vía.",
+  "ZSSK: Establecer indicación de llamadas urgentes entrantes o línea roja especial para el despachador regional.",
+  "ZSSK: Ampliar la radiofización de sus vehículos motores en coordinación con ŽSR."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-11-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7507458,
+ "lng": 21.898584,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Michalovce",
+ "estacion": "Michalovce"
+}

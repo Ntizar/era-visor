@@ -1,0 +1,47 @@
+{
+ "id": "fi-4744",
+ "pais": "FI",
+ "erail_id": "FI-4744",
+ "md_es": "md-es/FI/2015/FI 12.03.2015 R2015-02.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-02",
+ "titulo": "Situación de peligro en Oulunkylä (Finlandia) por riesgo de colisión entre dos trenes Sm4 el 12.3.2015",
+ "fecha_suceso": "2015-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pukinmäki",
+  "provincia": null,
+  "pk": "8",
+  "linea": "Helsinki–Riihimäki",
+  "texto": "Sección de línea n.º 112, km 8, tras la señal E581"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Finrail Oy"
+ ],
+ "resumen": "El 12 de marzo de 2015 a las 13:19 se produjo una situación de peligro en la estación de Pukinmäki al verse dos trenes de cercanías Sm4 en el mismo bloque de vía. El tren H se detuvo debido a una avería del dispositivo de seguridad en la sección neutral tras la señal E581, y el maquinista dejó que el tren retrocediera por gravedad para salir de dicha sección, entrando así en el bloque de vía del tren Z que le seguía. No se causaron daños ni víctimas, pero los trenes sufrieron retrasos de 24 y 15 minutos respectivamente.",
+ "causa_directa": "El maquinista hizo retroceder el tren H por gravedad hasta el mismo bloque de vía en el que se encontraba el tren Z.",
+ "causas_sistemicas": "Avería del pedal del dispositivo de seguridad notificada en varias ocasiones pero no reparada; comunicación imprecisa e insuficiente durante la situación de avería; escasa experiencia y formación insuficiente del maquinista; apoyo técnico no fácilmente disponible.",
+ "recomendaciones": [
+  "Al responsable del mantenimiento del material rodante: asegurar e instruir mejor sobre la reparación de las averías de los dispositivos de seguridad del material rodante.",
+  "Al operador: trasladar el apoyo técnico de los trenes de cercanías Sm al Centro de Operaciones de VR.",
+  "Al responsable de la formación: prestar mucha más atención a la resolución de situaciones problemáticas en la formación de los maquinistas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-03-12",
+ "titulo_erail": "Trains collision near miss, 12-03-15, Oulunkylä, Helsinki Riihimäki section of line (Finland)",
+ "ubicacion_erail": "Oulunkylä, Helsinki Riihimäki section of line",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2422336,
+ "lng": 24.9938201,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pukinmäki",
+ "estacion": "Pukinmäki"
+}

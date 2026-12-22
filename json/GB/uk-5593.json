@@ -1,0 +1,41 @@
+{
+ "id": "uk-5593",
+ "pais": "GB",
+ "erail_id": "UK-5593",
+ "md_es": "md-es/UK/2018/R082018_180719_Stainforth_Road_11012018.md",
+ "modelo": "qwen4-max",
+ "expediente": "08/2018",
+ "titulo": "Colisión de un automóvil con un tren de mercancías detenido en el paso a nivel de Stainforth Road, cerca de Doncaster",
+ "fecha_suceso": "2018-01-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "South Yorkshire",
+  "pk": null,
+  "linea": "Líneas Up y Down Skellow (entre las bifurcaciones de Stainforth y Applehurst)",
+  "texto": "Paso a nivel automático de semibarreras (AHB) de Stainforth Road, donde Stainforth Road cruza las líneas Up y Down Skellow, cerca de Doncaster; zona rural sin iluminación ambiental"
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "Alrededor de las 05:50 horas del 11 de enero de 2018, un automóvil colisionó con el vagón más trasero de un tren de mercancías detenido en el paso a nivel automático de semibarreras de Stainforth Road, cerca de Doncaster. El equipo de aviso del paso no estaba funcionando y las semibarreras estaban levantadas cuando el automóvil entró en el paso, porque los circuitos de control habían permitido reabrirlo al tráfico rodado mientras el tren seguía ocupándolo. El tren se había detenido por la activación de los frenos por el dispositivo de vigilancia de la locomotora, al no responder el conductor a la alarma sonora, probablemente por el elevado ruido ambiental en la cabina. El conductor del automóvil no vio el vagón a tiempo para evitar el choque, ya que el tren estaba sin iluminar y sin elementos reflectantes y no había luz ambiental. El conductor sufrió arañazos y contusiones, su vehículo quedó siniestrado y el vagón sufrió daños menores.",
+ "causa_directa": "El diseño de los circuitos de control del paso a nivel permitió que este se reabriera al tráfico rodado mientras el tren aún lo ocupaba, por lo que el conductor del automóvil no fue alertado de la presencia del tren; además, no vio el vagón a tiempo debido a la falta de iluminación del tren, la ausencia de elementos reflectantes y la inexistencia de luz ambiental.",
+ "causas_sistemicas": "Los circuitos de control databan de la instalación original de 1974 (diseño «Mark I») y nunca se modificaron para incorporar características posteriores que demuestren que el tren ha despejado el paso antes de reabrirlo, ya que dicha modificación retrospectiva no estaba prescrita por las normas y orientaciones pertinentes. El proceso de evaluación de riesgos de pasos a nivel de Network Rail no identificó ni abordó el riesgo de mantener en servicio el diseño original sin las mejoras de seguridad posteriores, y el paso no se había renovado porque se consideró que aún tenía vida útil restante (sustitución prevista para 2021). Una recomendación anterior de la RAIB sobre este tipo de riesgo no había sido implementada eficazmente.",
+ "recomendaciones": [
+  "Network Rail: revisar las respuestas al Aviso de Inspección Especial 180 para identificar los pasos a nivel que pueden estar abiertos al tráfico rodado mientras están ocupados por un tren, evaluar los riesgos asociados e identificar medidas de mitigación adecuadas.",
+  "Network Rail: elaborar un plan con plazos para mejorar los pasos a nivel afectados, priorizando los de mayor riesgo.",
+  "Network Rail: revisar sus estándares de diseño de pasos a nivel para que los nuevos diseños monitorizados de forma remota no permitan un reinicio temporizado salvo que todos los circuitos de vía de entrada estén libres y se haya comprobado que el tren ha pasado completamente sobre el paso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El paso a nivel AHB de Stainforth Road, instalado en 1974 (diseño Mark I), carecía de circuito de vía de isla. Network Rail emitió el Aviso de Inspección Especial 180 el 12 de marzo de 2018 y planea sustituir el paso por uno de tipo MCB-OD con puesta en servicio prevista en noviembre de 2021.",
+ "fecha": "2018-01-11",
+ "titulo_erail": "Level crossing accident, 11-01-18, Stainforth Road AHB level crossing (United Kingdom)",
+ "ubicacion_erail": "Stainforth Road AHB level crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

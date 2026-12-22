@@ -1,0 +1,47 @@
+{
+ "id": "se-10694",
+ "pais": "SE",
+ "erail_id": "SE-10694",
+ "md_es": "md-es/SE/2025/se-10694 - final report, shk 2026_06e tram accident in gothenburg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-9/25",
+ "titulo": "Descarrilamiento y colisión de tranvía contra edificio de restaurante en Avenyn, Gotemburgo",
+ "fecha_suceso": "2025-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vasaplatsen",
+  "provincia": "Västra Götaland",
+  "pk": null,
+  "linea": null,
+  "texto": "Intersección de Vasagatan y Avenyn, Gotemburgo. El tranvía salió de la parada de Vasaplatsen y descarriló en la curva a la izquierda hacia Avenyn."
+ },
+ "entidades": [
+  "Göteborgs Spårvägar"
+ ],
+ "resumen": "Un tranvía M31 de Göteborgs Spårvägar salió de la parada de Vasaplatsen en Gotemburgo con toda la potencia de aceleración. El conductor sufrió una grave alteración de la conciencia tras la salida, pero el dispositivo de seguridad del conductor permaneció activado y el controlador maestro se mantuvo en posición de potencia. El tranvía alcanzó los 60 km/h, descarriló en la curva hacia Avenyn y colisionó con el edificio de un restaurante. Ocho personas resultaron heridas, tres de gravedad.",
+ "causa_directa": "El tranvía circulaba a velocidad excesiva por una curva, lo que provocó el descarrilamiento. La velocidad excesiva se debió a que el controlador principal permaneció en posición de potencia y el dispositivo de seguridad del conductor permaneció activado, a pesar de que el conductor había sufrido una grave alteración de la conciencia.",
+ "causas_sistemicas": "Göteborgs Spårvägar no había abordado adecuadamente el riesgo de que las funciones de seguridad del tranvía no logren detener el vehículo si el conductor sufriera repentinamente una alteración de la conciencia. No existen sistemas técnicos para monitorizar la vigilancia del conductor ni sistemas de supervisión de velocidad capaces de intervenir ante exceso de velocidad. Deficiencias en el proceso de aprobación de vehículos y en la gestión del caso médico posterior al accidente.",
+ "recomendaciones": [
+  "A la Agencia de Transportes de Suecia: realizar una supervisión específica de cómo los operadores de tranvía y los gestores de la infraestructura gestionan los riesgos superpuestos en las operaciones de tranvía, con especial atención a la exceso de velocidad y la monitorización de la alerta del conductor (SHK 2026:06 R1).",
+  "A la Agencia de Transportes de Suecia: revisar cómo puede desarrollarse el proceso de aprobación, con especial consideración a la interacción humano-máquina y a la experiencia obtenida de incidentes pasados, con el objetivo de mejorar la seguridad de las operaciones de tranvía en Suecia (SHK 2026:06 R2).",
+  "A la Administración de Medio Urbano del Ayuntamiento de Gotemburgo: realizar una revisión de cómo pueden integrarse los sistemas de monitorización de la velocidad con los sistemas de monitorización del conductor (SHK 2026:06 R3).",
+  "A la Región de Västra Götaland: examinar la gestión del caso del accidente y adoptar las medidas necesarias para garantizar que la futura gestión de los conductores en circunstancias similares sea adecuada (SHK 2026:06 R4)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 3,
+ "notas": null,
+ "fecha": "2025-06-20",
+ "titulo_erail": "Tram derailment",
+ "ubicacion_erail": "Central Gothenburg, in the juncition of Avenyn and Vasagatan. ",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 57.6989459,
+ "lng": 11.97005,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vasaplatsen",
+ "estacion": "Vasaplatsen"
+}

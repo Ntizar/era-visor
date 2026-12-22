@@ -1,0 +1,41 @@
+{
+ "id": "hu-5476",
+ "pais": "HU",
+ "erail_id": "HU-5476",
+ "md_es": "md-es/HU/2017/HU 29.10.2017 2017-1393-5_zj_Cece - Vajta.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1393-5",
+ "titulo": "Evento ferroviario imprevisto por circulación en sentidos opuestos entre Cece y Vajta (Hungría)",
+ "fecha_suceso": "2017-10-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Cece / Vajta",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Tramo entre las estaciones de Cece y Vajta, sur de Transdanubia, Hungría"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 29 de octubre de 2017, durante un día de clima tormentoso con retrasos significativos en el sur de Transdanubia, se produjo un evento ferroviario imprevisto por circulación en sentidos opuestos entre los trenes 838 y 8303 en el tramo Cece–Vajta. La estación de Vajta hizo salir el tren 8303 hacia Cece cuando el tren 838 ya se dirigía a ella, y ambas estaciones intercambiaron comunicados de tráfico múltiples veces de forma susceptible de malentendido. No hubo fallecidos ni heridos graves ni daños materiales. El sistema de protección contra circulación en sentido contrario no funcionó, presumiblemente debido al mal tiempo.",
+ "causa_directa": "La estación de Vajta hizo salir el tren 8303 con dirección a Cece cuando el tren 838 ya se encontraba en camino hacia ella; además, Cece y Vajta intercambiaron comunicados de tráfico múltiples veces de forma susceptible de malentendido.",
+ "causas_sistemicas": "La protección contra circulación en sentido contrario entre estaciones no funcionó (presumiblemente por mal tiempo); el horario del tren 838 se modificó sin informar a las estaciones; la dirección no apoyó a las estaciones en el cambio de cruce de trenes; práctica generalizada de no utilizar correctamente el texto reglamentario en los avisos; diseño de catenaria vulnerable a vientos tormentosos; falta de reducción de carga de tráfico ante disminuciones de capacidad; ausencia de formación en comunicación crítica para la seguridad y conocimientos no técnicos.",
+ "recomendaciones": [
+  "BA2017-1393-5-01: Se recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que, con la participación de las compañías ferroviarias afectadas y de las organizaciones de formación y examinación, revise los programas de formación prestando especial atención a los conocimientos no profesionales (comunicación, toma de decisiones, trabajo en equipo, etc.).",
+  "BA2015-0845-5-1 (anterior, mantenida): Se recomienda a la Sección Principal de Autoridad Ferroviaria del ITM que examine en el sistema de gestión de seguridad de MÁV Zrt. las normas relativas a los elementos formales y de contenido de la comunicación verbal entre el regulador de tráfico y el personal del tren, y que adopte las medidas necesarias."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-10-29",
+ "titulo_erail": "Train derailment, 29-10-17, Budapest, Új köztemeto vá. (Hungary)",
+ "ubicacion_erail": "Budapest, Új köztemeto vá.",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

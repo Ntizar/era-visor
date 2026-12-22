@@ -1,0 +1,42 @@
+{
+ "id": "fr-md-fr-15-10-2013-rapport-saint-r-my-vf",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2013/FR 15.10.2013 Rapport_Saint-Rémy_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2013-010",
+ "titulo": "Colisión entre un TGV y un conjunto rodado portacoches en el paso a nivel n° 128 de Saint-Rémy-de-Sillé (Sarthe)",
+ "fecha_suceso": "2013-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Sarthe",
+  "pk": null,
+  "linea": "Le Mans–Rennes",
+  "texto": "Paso a nivel n° 128, comuna de Saint-Rémy-de-Sillé, carretera comunal n° 3"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "BEA-TT"
+ ],
+ "resumen": "El 15 de octubre de 2013 hacia las 20h21, un TGV que circulaba por la línea de Le Mans a Rennes en dirección a Saint-Brieuc embistió en el paso a nivel n° 128 de Saint-Rémy-de-Sillé un conjunto rodado portacoches compuesto por un tractor y un semirremolque rebajado que transportaba dos máquinas agrícolas. El semirremolque se había quedado atascado en el badén que presenta la vía rodada en ese punto, lo que provocó la colisión. El frente de la locomotora del TGV se elevó durante el impacto y el tren descarriló, deteniéndose a 500 metros del paso a nivel. El accidente ocasionó lesiones leves a dos personas: el conductor del tren y uno de sus pasajeros.",
+ "causa_directa": "La inmovilización en la plataforma ferroviaria del conjunto rodante, cuyo semirremolque rebajado quedó atascado en el badén que presenta la carretera en dicho punto.",
+ "causas_sistemicas": "Preparación insuficiente del desplazamiento por parte del conductor del conjunto rodante; infravaloración de las restricciones inherentes a la escasa altura libre del semirremolque y de los riesgos relacionados con el paso por pasos a nivel; dificultad para los vehículos pesados de cruzar la aglomeración de Sillé-le-Guillaume; ausencia de preseñalización en las intersecciones aguas arriba del paso a nivel del peligro del badén para vehículos rebajados.",
+ "recomendaciones": [
+  "Recomendación R1 (Comuna de Saint-Rémy-de-Sillé, SNCF Réseau): Impedir, por cualquier medio adecuado, el acceso de los vehículos rebajados a la carretera comunal n° 3 o modificar el perfil en longitudinal de dicha carretera inmediatamente al norte del paso a nivel n° 128 para que estos vehículos puedan pasar sin quedarse atascados.",
+  "Llamamiento a transportistas y conductores rodoviarios sobre la importancia de una preparación rigurosa de los desplazamientos que identifique itinerarios adaptados a las características de sus vehículos (sin recomendación formal).",
+  "Llamamiento a transportistas y conductores rodoviarios sobre las precauciones que deben adoptar cuando utilizan vehículos rebajados, en particular durante el paso por pasos a nivel (sin recomendación formal)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "pl-md-pl-10106-report-pkbwk-4-2022-pl",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2021/PL-10106 - Report PKBWK 4 2022 - PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/04/2022",
+ "titulo": "Colisión entre tren y vehículo terrestre en paso a nivel ferroviario-carretero en el tramo Szczecin Gumieńce – Tantow, línea 409",
+ "fecha_suceso": "2021-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "7,585",
+  "linea": "409 Szczecin Gumieńce – Frontera del Estado (Tantow)",
+  "texto": "Paso a nivel ferroviario-carretero categoría C en el pk 7,585, vía n.º 1, tramo Szczecin Gumieńce – Tantow"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "DB Regio AG"
+ ],
+ "resumen": "El 29 de julio de 2021 a las 06:15, un vehículo terrestre cruzó el paso a nivel ferroviario-carretero de categoría C situado en el pk 7,585 de la línea 409 Szczecin Gumieńce – Frontera del Estado (Tantow) ignorando las señales de los semáforos (dos luces rojas intermitentes alternas), colisionando con un tren que se aproximaba. El material rodante y la infraestructura, incluido el sistema automático de paso, se encontraban en buen estado técnico. Se determinó que factores ambientales como la configuración vial en la zona del paso a nivel, la escasa visibilidad, el deslumbramiento solar y la falta de cuidado del conductor fueron los factores causales del suceso.",
+ "causa_directa": "El conductor del vehículo terrestre no cumplió las señales emitidas por los semáforos de carretera (dos luces rojas intermitentes alternas) y entró en el paso a nivel directamente ante el tren que se aproximaba, a pesar de que las condiciones permitían detenerse antes del paso a nivel.",
+ "causas_sistemicas": "Factores ambientales contribuyentes: la unión de la vía de acceso a la cantera con la carretera provincial directamente antes del paso a nivel (13 m del raíl exterior); la diferencia de niveles que genera una rampa pronunciada en la zona del paso a nivel; la escasa visibilidad de la carretera provincial para los vehículos que se incorporan desde la vía de acceso a la cantera (árboles y arbustos); y el deslumbramiento solar matutino. Además, este paso a nivel había registrado tres accidentes previos entre 2010 y 2020 sin que se adoptaran medidas de mejora suficientes.",
+ "recomendaciones": [
+  "Al Alcalde del Municipio de Kołbaskowo: implantar acciones encaminadas a la eliminación de la unión actual de la carretera provincial n.º 3492Z con el acceso a la cantera mediante la construcción de una carretera conforme al proyecto P-872/2017.",
+  "Al gestor de la carretera provincial: hasta la eliminación de la unión actual, elaborar e implantar una nueva organización del tráfico en la zona de los accesos al cruce ferroviario-carretero que garantice la mejora de la seguridad del tráfico.",
+  "Al gestor de la infraestructura PKP PLK S.A.: adoptar acciones encaminadas a elevar la categoría del paso a nivel ferroviario-carretero en el km 7,585.",
+  "A los gestores de infraestructura: implantar mecanismos que garanticen la ejecución de las conclusiones y recomendaciones de las revisiones diagnósticas en los pasos a nivel ferroviario-carreteros."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "En el mismo paso a nivel se produjeron tres accidentes previos entre 2010 y 2020, uno de ellos con fallecido (conductor del vehículo terrestre, 05.12.2018). El Presidente de la PKBWK emitió el 25.01.2022 una recomendación adicional para limitar la velocidad permanente a 60 km/h antes del paso a nivel.",
+ "fecha": "2021-07-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

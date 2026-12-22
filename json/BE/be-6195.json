@@ -1,0 +1,45 @@
+{
+ "id": "be-6195",
+ "pais": "BE",
+ "erail_id": "BE-6195",
+ "md_es": "md-es/BE/2020/BE-6195 - summary-walenhoek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento y colisión lateral entre dos trenes en Y Walenhoek (Bélgica)",
+ "fecha_suceso": "2020-02-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Y Walenhoek",
+  "provincia": null,
+  "pk": null,
+  "linea": "intersección de las líneas L10 y L11",
+  "texto": "Intersección de las líneas 10 y 11, a la salida del túnel Antigoon, dirección Antwerpen Rechteroever"
+ },
+ "entidades": [
+  "DRSI"
+ ],
+ "resumen": "El 6 de febrero de 2020, el tren LZ70080 descarrila al superar la señal cerrada S-W.9 a la salida del túnel Antigoon, en la intersección de las líneas L10 y L11 en Y Walenhoek. La locomotora 7722 colisiona lateralmente con el tren de mercancías E49826, provocando el descarrilamiento de 6 vagones de este último, uno de los cuales se vuelca en el terraplén derramando residuos sobre la vía. Las dos locomotoras del tren LZ70080 también descarrilan, sufriendo daños graves la cabina del conductor y fugas en el depósito de diésel. El maquinista del LZ70080 sufre una lesión menor en la mano. Las líneas 10 y 11 quedan bloqueadas durante varios días por las obras de reparación.",
+ "causa_directa": "La causa directa del descarrilamiento fue la falta de detención del tren LZ70080 ante una señal cerrada (SPAD). Factores indirectos: distracción por falta de aplicación de las normas SARES tras obtener una señal restrictiva, falta de uso de viseras y/o gafas de sol a tiempo, y ausencia de un sistema de parada en la última señal situada detrás de la intersección de la L10 con la L11.",
+ "causas_sistemicas": "Factor sistémico 1: la empresa ferroviaria no identifica correctamente el peligro de deslumbramiento solar. Factor sistémico 2: la decisión de no equipar inmediatamente la señal S-W.9 con ETCS/TBL1+ durante la construcción de la nueva conexión ferroviaria se adopta sin un análisis de riesgos previo con un método de evaluación adecuado para el punto peligroso afectado.",
+ "recomendaciones": [
+  "La DRSI debe garantizar que los usuarios de la infraestructura sometan el peligro de deslumbramiento del maquinista del tren (debido al sol) a un análisis de riesgos que demuestre que se han adoptado las medidas adecuadas de gestión del riesgo.",
+  "La DRSI debe garantizar que el gestor de la infraestructura someta a un análisis de riesgos previo las decisiones que tengan impacto en la seguridad, incluidos los puntos peligrosos afectados por un proyecto."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-06",
+ "titulo_erail": "Train derailment, 06-02-20, Walenhoek (Belgium)",
+ "ubicacion_erail": "Walenhoek",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3098921,
+ "lng": 4.3415317,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Y.Walenhoek",
+ "estacion": "Y.Walenhoek"
+}

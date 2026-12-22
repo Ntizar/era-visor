@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-c2-2009r-summary-090309",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/C2-2009R-Summary-090309.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de seis vagones de un tren de mercancías en la estación de ferrocarril de Lahti, Finlandia",
+ "fecha_suceso": "2009-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lahti",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de ferrocarril de Lahti, en un desvío con cruce de aguja de rama"
+ },
+ "entidades": [
+  "Junta de Investigación de Accidentes de Finlandia"
+ ],
+ "resumen": "El 9 de marzo de 2009 a las 20:42, seis vagones de un tren de mercancías de 33 vagones descarrilaron en la estación de Lahti, Finlandia, cuando el tren había partido con destino a Kouvola. El vagón 19.º se descarriló en el cruce de aguja de rama, arrastrando a los cinco vagones siguientes fuera de los raíles. El descarrilamiento provocó la caída de un pórtico de señales y cables de contacto, gravemente alterando el tráfico en las vías principales de Lahti. El coste total del accidente fue de 278 000 EUR.",
+ "causa_directa": "El ascenso de los flancos de rueda del primer vagón descarrilado por encima del hielo acumulado en el canal de flanco entre la aguja de rama y el riel de guarda, provocado por el cruce completamente congelado y los trozos de hielo y nieve que giraron el bogie delantero del vagón.",
+ "causas_sistemicas": "Presencia de acumulaciones de hielo y nieve en el cruce de aguja sin una limpieza invernal adecuada; probable origen de los trozos de hielo en la superficie interior del tope de amortiguación de la locomotora de un tren anterior.",
+ "recomendaciones": [
+  "Que se especifiquen las instrucciones de trabajo para la limpieza de desvíos relacionada con el mantenimiento invernal, prestando especial atención a la eliminación de hielo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.9761238,
+ "lng": 25.660245,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lahti",
+ "estacion": "Lahti"
+}

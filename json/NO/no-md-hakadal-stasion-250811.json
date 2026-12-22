@@ -1,0 +1,45 @@
+{
+ "id": "no-md-hakadal-stasion-250811",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/Hakadal_stasion-250811.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/01",
+ "titulo": "Indicación errónea de señal de vía del tren en estación de Hakadal, línea de Gjøvik, tren 252, agosto 2011",
+ "fecha_suceso": "2011-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Hakadal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea de Gjøvik (Oslo S – Roa)",
+  "texto": "Estación de Hakadal, andén de la vía 1, dirección sureste, sentido Jaren–Oslo"
+ },
+ "entidades": [
+  "NSB Gjøvikbanen AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 25 de agosto de 2011 a las 1603, el tren 252 de NSB Gjøvikbanen AS llegó a la estación de Hakadal. La tripulación percibió que la señal de vía del tren para la señal principal de salida M mostraba «vía libre» (dos luces verdes) y realizó el procedimiento de salida ordinario. Cuando el maquinista pudo ver la señal principal de salida, esta mostraba «parada», por lo que aplicó el freno de emergencia. El tren abandonó la estación tras la llegada del tren cruzante 281 sin que la tripulación notificara la desviación al jefe de circulación. La central de regulación de tráfico no impuso restricciones ni realizó pruebas hasta el día siguiente.",
+ "causa_directa": "Posible luz solar o reflejo sobre la lente de la señal de vía del tren 1M, agravado por un parasol defectuoso, que dio la impresión de que la señal estaba encendida en verde cuando en realidad estaba apagada. No se puede descartar esta causa ya que no se detectó ningún error en la instalación de enclavamiento ni en el cableado.",
+ "causas_sistemicas": "El personal del tren no notificó al regulador de tráfico la desviación observada, incumpliendo las Reglas de Tráfico para la red de Jernbaneverket. La central de regulación de tráfico no impuso restricciones a la circulación ni realizó pruebas funcionales del sistema de enclavamiento hasta el día siguiente, también en incumplimiento de las normas vigentes. Las señales de vía del tren carecen de lentes claras protectoras frente a los rayos solares, a diferencia de las señales principales y de repetición.",
+ "recomendaciones": [
+  "JB n.º 2012/01T: Se recomienda a la Autoridad Ferroviaria Estatal que ordene a Jernbaneverket y a las empresas de transporte que revisen cómo se mantiene la comprensión y el cumplimiento de las Reglas de Tráfico para la red de Jernbaneverket y de los procedimientos internos, cómo se gestionan las desviaciones y cómo se recogen las experiencias de la gestión de desviaciones con miras a integrarlas en la transmisión de conocimientos interna de la empresa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.1174726,
+ "lng": 10.829088,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hakadal",
+ "estacion": "Hakadal"
+}

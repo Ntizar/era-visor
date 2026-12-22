@@ -1,0 +1,43 @@
+{
+ "id": "de-5230",
+ "pais": "DE",
+ "erail_id": "DE-5230",
+ "md_es": "md-es/DE/2017/DE-5230 - UB_Mellenbach-Glasbach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-01/003-3323",
+ "titulo": "Descarrilamiento del tren de pasajeros RB 29870 en la aguja W 2 de la estación Mellenbach-Glasbach (Alemania)",
+ "fecha_suceso": "2017-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mellenbach-Glasbach",
+  "provincia": null,
+  "pk": "16,6",
+  "linea": "Rothenbach – Katzhütte (VzG 6690)",
+  "texto": "Aguja W 2 de la estación Mellenbach-Glasbach, vía 1, sentido Katzhütte–Roßenbach"
+ },
+ "entidades": [
+  "DB RegioNetz Verkehrs GmbH Oberweißbacher Berg- und Schwarzatalbahn (OBS)",
+  "DB RegioNetz Infrastruktur GmbH"
+ ],
+ "resumen": "El 6 de enero de 2017, hacia las 06:38 h, el tren de pasajeros RB 29870 de la empresa OBS descarriló al entrar en la estación Mellenbach-Glasbach transitando la aguja de resorte W 2 desde la punta. El primer bogie descarriló porque la aguja no había retornado a su posición final, probablemente debido a que el fluido hidráulico del dispositivo de realineación se volvió muy viscoso por las bajas temperaturas (aproximadamente -14 °C). No hubo heridos ni muertos; los daños materiales ascendieron a 11.569 euros.",
+ "causa_directa": "La aguja de resorte W 2 no había retornado completamente a su posición final cuando el tren RB 29870 la transitó desde la punta, causándose el descarrilamiento del primer bogie. Se atribuye a la alta viscosidad del fluido hidráulico del dispositivo de realineación por bajas temperaturas (-14 °C), combinada con fuerzas de realineación ya situadas en el límite inferior del rango de tolerancia.",
+ "causas_sistemicas": "Las fuerzas de realineación del dispositivo de realineación FEW estaban, por diseño, en la parte inferior del rango de tolerancia y no se aprovechaban completamente en la aguja W 2. La aguja no estaba integrada en la lógica de seguridad de un aparato de enclavamiento ni supervisada por personal de enclavamiento. La señalización de transitabilidad dependía de un único contacto sin protección redundante, lo que impedía verificar si la indicación de la señal Ne 13 era correcta.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se formularon recomendaciones de seguridad. El operador de infraestructura adoptó como medida inmediata la verificación periódica (cada dos meses) de los tiempos de retorno de las cuatro agujas de resorte instaladas en el ámbito de la OBS.",
+ "fecha": "2017-01-06",
+ "titulo_erail": "Train derailment, 6/1/2017, Mellenbach‐Glasbach",
+ "ubicacion_erail": "Mellenbach-Glasbach",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.6034511,
+ "lng": 11.1105655,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mellenbach-Glasbach",
+ "estacion": "Mellenbach-Glasbach"
+}

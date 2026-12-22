@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-210612-260313-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2012/IF_210612_260313_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0050/2012",
+ "titulo": "Descarrilamiento de tren de viajeros 601 en el cambiador de ancho de Plasencia de Jalón (Zaragoza)",
+ "fecha_suceso": "2012-06-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Cambiador de Plasencia de Jalón",
+  "provincia": "Zaragoza",
+  "pk": "276+705",
+  "linea": "52 Cambiador de Plasencia de Jalón – Bifurcación Cambiador de Plasencia de Jalón",
+  "texto": "Cambiador de ancho de Plasencia de Jalón, PK 276+705, sentido Madrid-Pamplona"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 21 de junio de 2012, a las 8:51, el tren de viajeros de larga distancia 601 de Renfe Operadora, con origen en Madrid-Puerta de Atocha y destino Pamplona, descarriló al efectuar el cambio de ancho de UIC a ibérico en el cambiador de Plasencia de Jalón. Descarriló la rueda izquierda del octavo eje (segundo bogie del segundo coche), al no funcionar adecuadamente el mecanismo de enclavamiento del cambio de ancho por falta de engrase. No hubo daños personales.",
+ "causa_directa": "Fallo en el sistema de cambio de ancho de ejes en la rueda izquierda del octavo eje de la composición, debido a que el mecanismo de enclavamiento del cambio de ancho de la rueda no funcionó adecuadamente como consecuencia de falta de engrase.",
+ "causas_sistemicas": "La operación de engrase de los pitones de enclavamiento realizada en la última visita V1 (junio 2012) no fue efectiva; el descarrilamiento se produjo unos 20.100 km después de dicha revisión. Se detectó desgaste en los pitones de guiado y arrastre de material en la cabeza de los pitones de enclavamiento.",
+ "recomendaciones": [
+  "Definir en las instrucciones de mantenimiento cómo se debe realizar la operación de engrase de los pitones de enclavamiento a fin de que sea efectiva. Para garantizar la operación por parte del mantenedor se formará a los operarios que la van a realizar y se efectuarán comprobaciones aleatorias de su adecuada ejecución. (Destinatario: Renfe Operadora, rec. 50/12-1)",
+  "Solicitar al tecnólogo el estudio de la aplicación de otros tipos de materiales al pitón y al casquillo que disminuyan el desgaste y las necesidades de engrase. (Destinatario: Renfe Operadora, rec. 50/12-2)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-06-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

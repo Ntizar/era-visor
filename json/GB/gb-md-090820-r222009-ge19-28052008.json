@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-090820-r222009-ge19-28052008",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2008/090820_R222009_GE19_28052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "22/2009",
+ "titulo": "Colisión con escombros procedentes del puente GE19 cerca de London Liverpool Street, 28 de mayo de 2008",
+ "fecha_suceso": "2008-05-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Liverpool Street",
+  "provincia": null,
+  "pk": null,
+  "linea": "East London line",
+  "texto": "Bajo el puente GE19 (LTN1/19) en construcción, cerca de la estación de Liverpool Street, Londres"
+ },
+ "entidades": [
+  "Network Rail",
+  "National Express East Anglia",
+  "Balfour Beatty-Carillion",
+  "Fairfield Mabey",
+  "London Underground Limited",
+  "Rail for London"
+ ],
+ "resumen": "El tren 1K12, que circulaba de London Liverpool Street a Southend Victoria, colisionó con escombros de hormigón caídos del puente recién construido GE19 tras el fallo de los soportes temporales en el estribo este. La caída provocó una sacudida que desprendió cinco tablones de encofrado permanente sobre la vía. Aunque no hubo heridos y los daños fueron menores, la preocupación por la estabilidad del puente llevó a detener todos los trenes de la zona, atrapando nueve trenes bajo o cerca del puente. Aproximadamente 700 pasajeros tuvieron que evacuar caminando por la vía hasta Bethnal Green y 350 hasta Liverpool Street. La estación permaneció cerrada unas 14 horas.",
+ "causa_directa": "Caída de tablones de hormigón desde la losa parcialmente terminada del puente GE19 sobre la vía inferior, provocada por un movimiento repentino de la losa debido al fallo de los apoyos temporales del estribo este.",
+ "causas_sistemicas": "Planificación inadecuada y falta de aportación de diseño en el reposicionamiento de la losa; modificación no autorizada del apoyo temporal con superficie deslizante adicional en pendiente; decisión de sustituir unión positiva entre tablones Omnia por mortero de cemento; falta de detalle en la declaración de métodos y plan de trabajo; proceso de identificación de peligros insuficiente; delegación de responsabilidad de comprobaciones de obras temporales sin visibilidad adecuada; falta de experiencia relevante en el equipo de obra; ausencia de comprobaciones posteriores a la obra.",
+ "recomendaciones": [
+  "A Network Rail: orientación sobre los criterios a considerar antes de aprobar obras de construcción",
+  "A Network Rail: mejora de procedimientos operativos",
+  "A Network Rail: modificaciones al Plan Nacional de Emergencias",
+  "A Network Rail: mejorar la formación en gestión de incidentes impartida al personal de explotación para reflejar los requisitos de la Recomendación 4",
+  "A London Underground Limited, Rail for London, Heritage Rail Association, Light Rail Engineering Group y Northern Ireland Railways: proporcionar orientación a su ferrocarril o sector",
+  "Al Health and Safety Executive (HSE): llamar la atención del SCOSS sobre las cuestiones relativas al uso seguro del PTFE en la construcción",
+  "Al Health and Safety Executive (HSE): contactar con empresas involucradas en el movimiento de grandes cargas con PTFE para comprobar que disponen de orientación y procedimientos adecuados",
+  "A National Express East Anglia: revisar sus procedimientos relativos al nombramiento de un TOLO u otro representante del emplazamiento en respuesta a incidentes ferroviarios graves que involucren a pasajeros"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

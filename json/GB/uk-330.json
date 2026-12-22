@@ -1,0 +1,49 @@
+{
+ "id": "uk-330",
+ "pais": "GB",
+ "erail_id": "UK-330",
+ "md_es": "md-es/UK/2007/080110_R012008_Willington_01082007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2008",
+ "titulo": "Colisión entre tren de mercancías y tren de pasajeros por puntal desprendido cerca de Burton on Trent",
+ "fecha_suceso": "2007-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Burton on Trent",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "A 1,5 millas (2,4 km) al norte de la estación de Burton on Trent, donde los trenes pasaban en direcciones opuestas por vías adyacentes"
+ },
+ "entidades": [
+  "English, Welsh and Scottish Railway (EWS)",
+  "Central Trains",
+  "Network Rail"
+ ],
+ "resumen": "El 1 de agosto de 2007, un puntal fracturado transportado en un vagón de mercancías del tren EWS 6E79 se desplazó a posición horizontal y golpeó el tren de pasajeros DMU 1G46 de Central Trains cuando ambos trenes pasaban en direcciones opuestas en vía adyacente al norte de Burton on Trent. El puntal impactó la cabina, puertas, ventanas y flanco del DMU, causando daños materiales pero sin heridos. El vagón había sido cargado con palanquines de acero desde Scunthorpe y, tras la descarga, el puntal dañado no fue detectado ni reemplazado antes del despacho.",
+ "causa_directa": "Un puntal fracturado que se desplazó hacia una posición horizontal mientras el tren de mercancías pasaba junto al DMU circulando en sentido contrario en la vía adyacente.",
+ "causas_sistemicas": "La sección de caja del puntal, previamente fracturada a lo largo de tres de sus cuatro lados, cedió en su lado restante. El puntal fracturado no fue detectado ni reemplazado antes del despacho. El manual de EWS no exigía la inspección de puntales por parte de los responsables de carga/descarga ni de los preparadores de trenes. El manual no definía el tipo de daño que exigiría el reemplazo de un puntal. El puntal tenía una altura significativamente superior a la de su carga asociada.",
+ "recomendaciones": [
+  "Recomendación 1: EWS debe implantar un sistema que le permita asegurarse de que los montantes dañados son detectados y sustituidos por sus inspectores de carga.",
+  "Recomendación 2: EWS debe revisar su manual y procedimientos para exigir la detección y sustitución de montantes dañados por parte de los responsables de carga y descarga de vagones y por los preparadores de trenes antes de cada expedición.",
+  "Recomendación 3: EWS debe revisar su manual y procedimientos de modo que definan el tipo de daño que exigiría la sustitución de un montante, utilizando criterios de apto/no apto, diagramas o fotografías.",
+  "Recomendación 4: EWS debe evaluar la practicidad de utilizar montantes de altura similar a la de las cargas asociadas y, si resulta viable, revisar en consecuencia su manual, procedimientos y especificaciones de los montantes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-08-01",
+ "titulo_erail": "Trains collision, 01/08/2007, Willington, Burton on Trent (United Kingdom)",
+ "ubicacion_erail": "Willington, Burton on Trent",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.8056746,
+ "lng": -1.6425413,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Burton-on-Trent",
+ "estacion": "Burton-on-Trent"
+}

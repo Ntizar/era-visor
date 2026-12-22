@@ -1,0 +1,45 @@
+{
+ "id": "cz-10102",
+ "pais": "CZ",
+ "erail_id": "CZ-10102",
+ "md_es": "md-es/CZ/2021/CZ-10102 - 221220_final_report_Kralupy_nad_Vltavou.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2217/2021/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Pn 62310 en la estación de Kralupy nad Vltavou (República Checa)",
+ "fecha_suceso": "2021-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou",
+  "provincia": null,
+  "pk": "435,660",
+  "linea": "Výh. Praha-Bubeneč – Děčín hl. n.",
+  "texto": "Estación de Kralupy nad Vltavou, desvío n.º 101, pk 435,660"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 4 de agosto de 2021, a las 4:59 h, el tren de mercancías Pn 62310 descarriló 3 vehículos ferroviarios al pasar por el desvío n.º 101 de la estación de Kralupy nad Vltavou. La lengüeta derecha del desvío se encontraba en un estado técnico deficiente tras un rectificado inadecuado realizado por el contratista, lo que permitió que la rueda de un vagón con carga distribuida de forma desigual trepara hasta su cresta. El suceso no produjo daños personales pero ocasionó daños materiales por 2 215 647 Kč.",
+ "causa_directa": "Paso del tren Pn 62310 por el desvío n.º 101 cuya lengüeta derecha se encontraba en estado técnico no satisfactorio, permitiendo que la rueda de un vehículo mal cargado ascendiera hasta su cresta, combinado con la pérdida de la fuerza vertical de la rueda derecha del primer eje del bogie delantero del vagón CZ-ČDC 31 54 5968 948-7 como consecuencia de la carga distribuida de manera desigual.",
+ "causas_sistemicas": "Ausencia de un procedimiento tecnológico claro y sencillo que resumiera un procedimiento claro y requisitos unívocos sobre los parámetros de medición y recepción de la lengüeta tras el establecimiento de un nuevo inicio de lengüeta. Factores contribuyentes: reavivado de la lengüeta realizado de manera inadecuada por el contratista y no detección por parte del gestor de la vía del estado no satisfactorio de la lengüeta del desvío n.º 101.",
+ "recomendaciones": [
+  "Al Drážní úřad: adoptar medidas para garantizar que el gestor de la infraestructura Správa železnic, státní organizace, y demás gestores de vías pertinentes creen procedimientos tecnológicos uniformes, inequívocos e inteligibles para la realización de controles, medición y recepción de las lengüetas de los desvíos tras su ajuste (creación de un nuevo inicio de lengüeta), y los unifiquen en un único documento vinculante."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-08-04",
+ "titulo_erail": "Train derailment, 04-08-21, Kralupy nad Vltavou station (Czech Republic) ",
+ "ubicacion_erail": " Kralupy nad Vltavou station, switch No. 101, km 435,660",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2384726,
+ "lng": 14.3149742,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kralupy nad Vltavou",
+ "estacion": "Kralupy nad Vltavou"
+}

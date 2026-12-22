@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-01-12-2014-zz-pa-amp",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2014/CZ 01.12.2014 ZZ_Pa&amp.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3858/2014/DI",
+ "titulo": "Descarrilamiento de un vagón del tren de mercancías Pn 67891 entre las estaciones de Pačejov y Horažďovice předměstí",
+ "fecha_suceso": "2014-12-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "292,845",
+  "linea": "entre las estaciones de Pačejov y Horažďovice předměstí, vía de circulación 1",
+  "texto": "vía nacional, vía de circulación 1, pk 292,845, tramo en línea abierta entre las estaciones de Pačejov y Horažďovice předměstí"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 1 de diciembre de 2014, el quincuavo vagón del tren de mercancías Pn 67891 descarriló debido al gripado del rodamiento interior del eje delantero del bogie «a», con la consiguiente torsión del bulón del eje y destrucción de la caja de rodamientos. El suceso tuvo lugar en la vía de circulación 1, pk 292,845, entre las estaciones de Pačejov y Horažďovice předměstí. No hubo heridos y el daño total ascendió a 12 184 150 CZK. Se clasificó como accidente grave.",
+ "causa_directa": "Avería técnica en el vagón n.º 81 54 6681 916-7 de la serie Falls: gripado del rodamiento interno del eje delantero del bogie «a», con posterior torsión del bulón del eje y destrucción de la caja de rodamientos.",
+ "causas_sistemicas": "Lubricación insuficiente del rodamiento interior (PLC 410-13) del eje delantero del bogie «a» del vagón de la serie Falls. Inoperatividad del indicador de eje caliente situado en el pk 322,497 de la línea České Budějovice – Plzeň hl. n. desde junio de 2009. Los jefes de estación de Pačejov y Horažďovice předměstí no notificaron la avería al maquinista ni adoptaron medidas para detener el tren pese a disponer del sistema TRS. Cambio en el sistema de reparaciones programadas de ČD Cargo vigente desde 1/1/2014 que aumentó los recorridos kilométricos entre revisiones y redujo la frecuencia del mantenimiento.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC, s. o.: acelerar la instalación de nuevos dispositivos de diagnóstico de averías en material rodante en circulación conforme a la Directriz n.º 36, priorizando su ubicación en líneas equipadas con DOZ.",
+  "Al gestor de la infraestructura SŽDC, s. o.: modificar los artículos n.º 3773 y 3774 de la normativa interna SŽDC D1 para establecer de forma inequívoca los procedimientos tecnológicos del personal ante una avería peligrosa detectada en un tren.",
+  "Al transportista ČD Cargo, a. s.: someter a revisión todos los vagones equipados con cajas de rodamientos tipo 59V con recorrido superior a 130.000 km desde la última revisión, incluyendo desmontaje, verificación, lubricación y engrase nuevo.",
+  "Al transportista ČD Cargo, a. s.: implantar en su sistema de gestión de la seguridad un sistema de evaluación del estado de los rodamientos según vida útil prevista y un registro rastreable de intervenciones.",
+  "Al transportista ČD Cargo, a. s.: revisar el sistema de reparaciones programadas vigente desde 1/1/2014 para no prolongar los recorridos kilométricos en relación con el sistema de gestión de la seguridad adoptado.",
+  "A la Autoridad Ferroviaria Checa (Drážní úřad): adoptar medidas propias para forzar la implementación de las recomendaciones anteriores en todos los demás gestores de infraestructura y operadores ferroviarios de la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-12-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

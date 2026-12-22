@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-200513-140714-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_200513_140714_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0048/2013",
+ "titulo": "Descarrilamiento de vagón cisterna del tren de mercancías 83036 entre Torremejía y Almendralejo (Badajoz)",
+ "fecha_suceso": "2013-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Badajoz",
+  "pk": "25+564",
+  "linea": "516 Mérida – Los Rosales",
+  "texto": "PK 25+564 entre Torremejía y Almendralejo, tramo Mérida - Zafra, municipio de Almendralejo"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Transfesa"
+ ],
+ "resumen": "El 20 de mayo de 2013 a las 11:47 h, el tren de mercancías 83036, con dos locomotoras de Renfe Operadora y 12 vagones cisterna propiedad de Transfesa, descarriló cuatro ruedas del bogie delantero del tercer vagón en el PK 25+564 de la línea 516 Mérida – Los Rosales, entre Torremejía y Almendralejo (Badajoz). El tren recorrió 585 m con el vagón descarrilado hasta detenerse. No hubo víctimas. La circulación quedó interrumpida entre Mérida y Zafra durante más de 10 horas, afectando a 7 trenes.",
+ "causa_directa": "La hipótesis más probable es la existencia de defectos de nivelación, peralte y alabeo en las proximidades (a unos 15-20 m) del punto de descarrilamiento, detectados por el tren auscultador el 20/02/2013 con prioridad de actuación preferente (ZUT), sin que constara su reparación.",
+ "causas_sistemicas": "Defectos de vía catalogados como de tratamiento urgente (ZUT) en peralte y alabeo no fueron reparados ni gestionados adecuadamente antes del accidente.",
+ "recomendaciones": [
+  "Adif: Establecer procedimientos que aseguren la adopción de medidas de corrección de los defectos del estado de la vía detectados y catalogados como de tratamiento urgente. Hasta tanto, adoptar las medidas necesarias para evitar riesgos en las circulaciones. (48/13-1)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-05-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

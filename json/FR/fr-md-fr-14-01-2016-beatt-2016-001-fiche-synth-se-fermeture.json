@@ -1,0 +1,37 @@
+{
+ "id": "fr-md-fr-14-01-2016-beatt-2016-001-fiche-synth-se-fermeture",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2016/FR 14.01.2016 BEATT-2016-001_Fiche-synthèse-fermeture.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías y camión en el paso a nivel n.º 49 de Beuveille (Meurthe-et-Moselle)",
+ "fecha_suceso": "2016-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Meurthe-et-Moselle",
+  "pk": null,
+  "linea": "Longuyon–Hayange",
+  "texto": "Paso a nivel n.º 49, carretera departamental n.º 18, Beuveille"
+ },
+ "entidades": [
+  "BEA-TT"
+ ],
+ "resumen": "El 14 de enero de 2016, hacia las 4h00, un camión que circulaba por la carretera departamental n.º 18 impactó contra un tren de mercancías en el paso a nivel n.º 49 de Beuveille. El camión llegó al paso a nivel a 84 km/h tras una curva en bajada; su conductor frenó de emergencia al ver las barreras cerradas, pero el vehículo resbaló sobre calzada helada e invadió la vía. El tren de mercancías, a 77 km/h, impactó contra el camión, descarrilando 21 vagones y destruyendo el conjunto rodante. Los dos conductores resultaron levemente heridos.",
+ "causa_directa": "El conductor del camión perdió el control del vehículo al resbalar sobre los últimos 50 metros de calzada helados al frenar de emergencia ante las barreras cerradas, invadiendo la vía férrea justo en el momento de la llegada del tren.",
+ "causas_sistemicas": "La calzada no había sido tratada (desnieve/sal) pese a ser invierno con temperaturas negativas y calzada helada en los últimos 50 m antes del paso a nivel. La carretera llega al paso a nivel tras una curva en bajada, lo que limitaba la visibilidad y la capacidad de frenado.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se detectó ninguna anomalía en infraestructuras ferroviarias o viales, ni en los vehículos ni en sus conductores. El informe concluye que las circunstancias del accidente no ponen de manifiesto factores susceptibles de dar lugar a recomendaciones preventivas.",
+ "fecha": "2016-01-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

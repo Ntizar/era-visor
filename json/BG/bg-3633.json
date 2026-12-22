@@ -1,0 +1,41 @@
+{
+ "id": "bg-3633",
+ "pais": "BG",
+ "erail_id": "BG-3633",
+ "md_es": "md-es/BG/2014/FR_LC_07.05.2014_en_1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren de pasajeros n.º 10113 con un camión en el paso a nivel del pk 101+227 entre Belovo y Septemvri (Bulgaria)",
+ "fecha_suceso": "2014-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Belovo",
+  "provincia": null,
+  "pk": "101+227",
+  "linea": "sección entre las estaciones de Belovo y Septemvri",
+  "texto": "Paso a nivel equipado con SASPN, vía n.º 1, sentido Sofía–Plovdiv, tramo recto con pendiente del 3,2‰ hacia Septemvri"
+ },
+ "entidades": [
+  "BDZ – Passenger Service Ltd.",
+  "SE NRIC Compañía Nacional de Infraestructura Ferroviaria"
+ ],
+ "resumen": "El 07.05.2014 a las 16:35 h, el tren de pasajeros n.º 10113 (UME n.º 30029.3/30030.1), que circulaba en dirección Sofía–Plovdiv, colisionó con un camión Scania con semirremolque Fliegl en el paso a nivel situado en el pk 101+227 entre las estaciones de Belovo y Septemvri. El camión cruzó ilegalmente el paso a nivel pese a que el sistema automático de señalización estaba activado correctamente y el vigilante de la fábrica adyacente advirtió verbalmente a su conductor. Como resultado del impacto, el camión fue arrastrado unos 50 metros y la UME descarriló con ambos ejes del bogie delantero. La carga del camión (ejes metálicos) se dispersó, hirieron a cinco pasajeros y al conductor del camión; uno de los pasajeros falleció posteriormente en el hospital. La circulación en el tramo quedó interrumpida desde las 16:35 h hasta las 05:25 h del día siguiente.",
+ "causa_directa": "Cruce ilegal de un vehículo motorizado (camión Scania) sobre el paso a nivel en el pk 101+227 con la señalización automática activada correctamente, indicando el paso inminente del tren. El conductor no detuvo su vehículo ante el semáforo repetidor con luz amarilla intermitente y la señalización sonora activa, y cruzó bajo su propio riesgo sin haberse convencido de que el paso era seguro.",
+ "causas_sistemicas": "Faltaban señales de tráfico en el paso a nivel: la señal A 35 (Baliza) desde el lado de la carretera principal y la señal Б 2 (¡Alto! Ceda el paso) desde el lado de Septemvri. El portal de salida de la empresa «Wagon-repair plant 99» PLC estaba situado a menos de 10 m del paso a nivel, paralelo a la vía férrea, lo que constituía una configuración de riesgo añadida.",
+ "recomendaciones": [
+  "Se emitió una recomendación de seguridad a las partes implicadas para su implementación, mediante informe aprobado n.º 14 – 001130/17.06.2014 y carta n.º 10-22-772/24.06.2014 del Ministro de Transporte. Los organismos responsables deben notificar por escrito a AMRAIUD las acciones emprendidas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-05-07",
+ "titulo_erail": "Level crossing accident, 5/7/2014, Septemvri railway station (Bulgaria)",
+ "ubicacion_erail": "Septemvri railway station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

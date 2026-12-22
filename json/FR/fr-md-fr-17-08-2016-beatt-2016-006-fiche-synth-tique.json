@@ -1,0 +1,42 @@
+{
+ "id": "fr-md-fr-17-08-2016-beatt-2016-006-fiche-synth-tique",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2016/FR 17.08.2016 BEATT-2016-006_Fiche_Synthétique.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un TER y un árbol caído en la vía en Saint-Aunès (Hérault), cerca de Montpellier",
+ "fecha_suceso": "2016-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Saint-Aunès",
+  "provincia": "Hérault",
+  "pk": null,
+  "linea": "Cerbère–Avignon",
+  "texto": "Proximidades de Montpellier, en Saint-Aunès"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 17 de agosto de 2016 hacia las 15h22, el TER n.º 876 418 que circulaba entre Cerbère y Avignon con 219 pasajeros colisionó contra un árbol caído sobre las vías en Saint-Aunès, cerca de Montpellier. El árbol centenario, debilitado por pudrición interna, se rompió bajo el efecto de una fuerte ráfaga de viento durante un violento temporal y cayó sobre la vía. El conductor, que había reducido la velocidad a 95 km/h por las condiciones meteorológicas adversas, activó el frenado de emergencia pero el choque se produjo a 93 km/h. El accidente causó diez heridos, dos de ellos graves, con daños materiales importantes en infraestructura y material rodante. El tren no descarriló.",
+ "causa_directa": "Un árbol centenario situado en propiedad privada próxima a la vía, debilitado por pudrición interna, se rompió bajo el efecto de una fuerte ráfaga de viento (70-75 km/h) y cayó sobre las vías férreas justo cuando llegaba el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se detectó ninguna anomalía en el comportamiento del conductor, las infraestructuras ferroviarias ni el material rodante. Las circunstancias del suceso no ponen de manifiesto factores susceptibles de dar lugar a recomendaciones preventivas.",
+ "fecha": "2016-08-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.6354367,
+ "lng": 3.9628893,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Saint-Aunès",
+ "estacion": "Saint-Aunès"
+}

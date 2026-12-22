@@ -1,0 +1,43 @@
+{
+ "id": "at-6217",
+ "pais": "AT",
+ "erail_id": "AT-6217",
+ "md_es": "md-es/AT/2019/AT-6217 - 190701_Kollision_Bf_Floridsdorf_795399_EUB (8)_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-0.128.102",
+ "titulo": "Colisión del tren Z 24646 con una maniobra en la estación de Floridsdorf el 1 de julio de 2019",
+ "fecha_suceso": "2019-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Floridsdorf",
+  "provincia": "Viena",
+  "pk": null,
+  "linea": null,
+  "texto": "Aguja 203 y 202, estación de Floridsdorf (Viena)"
+ },
+ "entidades": [
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Infrastruktur AG"
+ ],
+ "resumen": "El 1 de julio de 2019, el tren regional Z 24646 colisionó con una maniobra estacionada en la estación de Floridsdorf (Viena), en las agujas 203 y 202. La colisión provocó daños materiales en los vehículos implicados. El informe investiga las causas del suceso, incluyendo factores humanos y organizativos relacionados con los tiempos de atención para la manipulación de trenes y los procedimientos de relevo del maquinista.",
+ "causa_directa": null,
+ "causas_sistemicas": "Los tiempos mínimos de atención para la manipulación de trenes resultaban insuficientes; los relevos del maquinista (Tfzf) no podían realizarse en menos de 2 minutos según observaciones posteriores, lo que indicaba deficiencias en la planificación operativa y los procedimientos internos del operador.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-01",
+ "titulo_erail": "Train collision at Floridsdorf train station on July 01, 2019",
+ "ubicacion_erail": "Floridsdorf train station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2572693,
+ "lng": 16.3995396,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Floridsdorf",
+ "estacion": "Floridsdorf"
+}

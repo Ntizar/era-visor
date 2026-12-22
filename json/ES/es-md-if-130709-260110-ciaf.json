@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-130709-260110-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-130709-260110-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0036/2009",
+ "titulo": "Arrollamiento de un camión articulado con remolque en paso a nivel particular en Jaca (Huesca)",
+ "fecha_suceso": "2009-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Huesca",
+  "pk": "99+367",
+  "linea": "204 Bifurcación Huesca Cambiador - Canfranc, tramo Jaca - Ayerbe",
+  "texto": "Paso a nivel particular en el trayecto entre Jaca y Sabiñánigo, municipio de Jaca"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 13 de julio de 2009 a las 18:44, el tren de viajeros de media distancia 15653, procedente de Canfranc con destino Zaragoza Delicias, arrolló a un camión articulado con remolque que invadió indebidamente el paso a nivel particular situado en el P.K. 99+367, entre Jaca y Sabiñánigo. El camión no respetó la señal STOP del camino y accedió al paso a nivel cuando el tren ya se aproximaba. Como consecuencia de la colisión resultaron heridos leves el conductor del camión y una pasajera del tren. La circulación quedó suspendida durante unas seis horas.",
+ "causa_directa": "Ocupación indebida del gálibo de la vía por parte del vehículo de carretera, que irrumpe en el paso a nivel incumpliendo la señalización de stop del camino, en el momento en que pasaba el tren 15653.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

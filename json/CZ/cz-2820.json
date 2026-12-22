@@ -1,0 +1,48 @@
+{
+ "id": "cz-2820",
+ "pais": "CZ",
+ "erail_id": "CZ-2820",
+ "md_es": "md-es/CZ/2013/ZZ_Prerov 02.10.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2997/2013/DI",
+ "titulo": "Descarrilamiento de locomotriz y vagón durante maniobras tras finalización del tren Rn 50230 en la estación de Přerov",
+ "fecha_suceso": "2013-10-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Přerov",
+  "provincia": null,
+  "pk": "182,629",
+  "linea": "Bohumín – Přerov – Břeclav",
+  "texto": "Ámbito de la estación de Přerov, extremo norte, aguja n.º 208, pk 182,629"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 2 de octubre de 2013, a las 9:57 h, durante una maniobra de clasificación en la estación de Přerov tras la finalización del viaje del tren de mercancías Rn 50230, descarrilaron la locomotriz HDV 363.058-9 y el vagón Eas-u 31 54 5947 571-3 al pasar por la aguja n.º 208. La causa fue la fractura de la lengüeta derecha curva del desvío en el punto de forja de transición del perfil de la lengüeta al perfil del raíl. El examen metalográfico reveló propiedades mecánicas inadecuadas del material, con extrema fragilidad y bajo nivel de tenacidad al entallado. No hubo heridos; el daño total ascendió a 2 637 789 CZK.",
+ "causa_directa": "Fractura de la lengüeta derecha curva de la rama de desvío del desvío n.º 208 de la estación de Přerov en el lugar de la forja de transición del perfil de la lengüeta al perfil del raíl.",
+ "causas_sistemicas": "Propiedades mecánicas inadecuadas de la lengüeta derecha curva causadas por una tecnología incorrecta de forja de transición del perfil de la lengüeta al perfil del raíl, o bien por la ausencia o ejecución imperfecta del tratamiento térmico posterior en el proceso de fabricación. La inspección ultrasónica periódica no pudo detectar estas deficiencias porque no constituían defectos internos del material.",
+ "recomendaciones": [
+  "A Správa železniční dopravní cesty, s. o.: crear e implantar un sistema de archivo de los resultados de la verificación de conformidad de las propiedades del material de raíles, lengüetas y vírgenes de desvíos adquiridos a proveedores externos.",
+  "A Správa železniční dopravní cesty, s. o.: en las inspecciones periódicas de desvíos, prestar atención especial a las lengüetas de primera generación fabricadas hasta 2005, en particular en el lugar de la forja de transición del perfil de la lengüeta al perfil del raíl.",
+  "A Správa železniční dopravní cesty, s. o.: al adoptar medidas tras un suceso extraordinario, evaluar siempre las deficiencias y riesgos de forma integral en toda la red ferroviaria gestionada, no solo a nivel local.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar una medida propia encaminada a garantizar la ejecución de las recomendaciones anteriores también en los demás gestores de infraestructuras ferroviarias de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-10-02",
+ "titulo_erail": "Train derailment, 02/10/2013, Prerov station (Czech Republic)",
+ "ubicacion_erail": "Prerov station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4470511,
+ "lng": 17.444805,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Přerov",
+ "estacion": "Přerov"
+}

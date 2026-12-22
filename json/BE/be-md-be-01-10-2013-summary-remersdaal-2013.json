@@ -1,0 +1,40 @@
+{
+ "id": "be-md-be-01-10-2013-summary-remersdaal-2013",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2013/BE 01.10.2013 summary_Remersdaal_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre 2 trenes de mercancías en Remersdaal (Bélgica), 1 de octubre de 2013",
+ "fecha_suceso": "2013-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Remersdaal",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 24",
+  "texto": "Vía B de la línea 24, justo antes de la estación de Remersdaal, señal B335"
+ },
+ "entidades": [],
+ "resumen": "El 1 de octubre de 2013, dos trenes de mercancías colisionaron por alcance en la vía B de la línea 24, cerca de Remersdaal. El primer tren (E47540) se detuvo ante una señal en servicio; el segundo tren (Z65292) superó a la vista una señal en peligro de carácter permisivo y, tras superar la señal, esta cambió a verde, lo que indujo a error al maquinista. El segundo tren impactó contra la parte trasera del primero. No hubo heridos, pero sí daños importantes en infraestructura y material rodante.",
+ "causa_directa": "El maquinista del segundo tren desarrolló una imagen mental incorrecta al ver la señal cambiar a verde (no destinada a su tren) durante la circulación a la vista, lo que le hizo aplicar el freno de emergencia demasiado tarde, provocando la colisión.",
+ "causas_sistemicas": "La normativa no prevé contacto entre el maquinista y el puesto de mando de señales al superar una señal en peligro permisiva. Los sistemas TBL1+ y ETCS niveles 1 y 2 no prestan asistencia tecnológica para gestionar la circulación a la vista. Se detectaron problemas de compatibilidad entre luces traseras y soportes en ciertos vagones que podrían impedir su funcionamiento. La luz trasera del primer tren no fue probada inmediatamente al ser retenida por la policía.",
+ "recomendaciones": [
+  "Reflexión sobre los riesgos de colisión derivados del alcance de un tren por otro, identificando medidas de control y recuperación a nivel organizativo, técnico u operativo (destinatario: actores del sector ferroviario)",
+  "Adoptar medidas para mitigar los riesgos identificados de fallo de la batería de la lámpara",
+  "Adoptar medidas para corregir la inadecuación de las luces traseras y los soportes de las luces en los vagones",
+  "Adoptar medidas necesarias para sensibilizar al personal sobre la transmisión de información y la aplicación de los procedimientos descritos en el SMS"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

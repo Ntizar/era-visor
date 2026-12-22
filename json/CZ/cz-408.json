@@ -1,0 +1,46 @@
+{
+ "id": "cz-408",
+ "pais": "CZ",
+ "erail_id": "CZ-408",
+ "md_es": "md-es/CZ/2007/Investigation_report-06122007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-039/2007-DI",
+ "titulo": "Descarrilamiento del vagón del tren de pasajeros Os 3425 en la estación de Ostrava-Kunčice",
+ "fecha_suceso": "2007-12-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ostrava-Kunčice",
+  "provincia": null,
+  "pk": null,
+  "linea": "Český Těšín – Polanka nad Odrou (desvío)",
+  "texto": "Estación de Ostrava-Kunčice, desvío n.º 89"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Inspección Ferroviaria (The Rail Safety Inspection Office)"
+ ],
+ "resumen": "El 6 de diciembre de 2007, durante la circulación del tren de pasajeros Os 3425, se descarriló el vehículo ferroviario remolcado 063.321-4 en el desvío n.º 89 de la estación de Ostrava-Kunčice. La causa fue la rotura de la cabeza de la parte inferior del soporte delantero izquierdo del portador de la suspensión secundaria del bogie delantero del vagón. El operador no garantizó la explotación segura al utilizar un vehículo con sobrepaso del límite de desgaste admisible y con grietas en una parte importante del mismo. No hubo fallecidos ni heridos; el coste total fue de 1 460 000 CZK.",
+ "causa_directa": "Rotura de la cabeza de la parte inferior del soporte delantero izquierdo del portador de la suspensión secundaria del bogie delantero del vehículo ferroviario 063.321-4 durante la circulación del tren Os 3425.",
+ "causas_sistemicas": "Planificación y organización inadecuadas del mantenimiento: aplazamiento de la revisión periódica del EMJ 460.013-6/014-4 y control insuficiente del estado técnico real mediante inspección visual que no permitía evaluar el grado de desgaste y daño (grietas) en los soportes del portador de la suspensión secundaria. Falta de creación de un sistema de mantenimiento específico para los vehículos serie 460 que garantizara su explotación en un estado técnico correspondiente a la aptitud aprobada.",
+ "recomendaciones": [
+  "A České dráhy, a. s.: crear un sistema de mantenimiento de los vehículos ferroviarios serie 460 que permita verificar el estado técnico real del vehículo ferroviario, garantizando su explotación segura.",
+  "A la Autoridad Ferroviaria: adoptar medidas propias que impidan a todos los transportistas explotar vehículos ferroviarios sin haber verificado previamente el estado técnico real, de manera que corresponda a la capacidad aprobada del vehículo ferroviario."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-12-06",
+ "titulo_erail": "Train derailment, 06/12/2007, Station Ostrava-Kuncice, points No. 89 (Czech Republic)",
+ "ubicacion_erail": "Station Ostrava-Kuncice, points No. 89",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7906031,
+ "lng": 18.2915212,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ostrava-Kunčice",
+ "estacion": "Ostrava-Kunčice"
+}

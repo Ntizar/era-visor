@@ -1,0 +1,42 @@
+{
+ "id": "fr-463",
+ "pais": "FR",
+ "erail_id": "FR-463",
+ "md_es": "md-es/FR/2008/Report_extract-26042008-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Avería de frenos del tren de mercancías nº 467473 en la estación de Montauban (Tarn-et-Garonne), 26 de abril de 2008",
+ "fecha_suceso": "2008-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Montauban",
+  "provincia": "Tarn-et-Garonne",
+  "pk": null,
+  "linea": "Brive–Toulouse / Agen-Toulouse",
+  "texto": "Parada de emergencia en la estación de Montauban, a la salida de la bifurcación de las líneas Brive–Toulouse y Agen–Toulouse"
+ },
+ "entidades": [
+  "Veolia Cargo France"
+ ],
+ "resumen": "El sábado 26 de abril de 2008, el tren de mercancías nº 467473, operado por Veolia Cargo France y que viajaba de Bordeaux Bassens a Boussens, efectuó una parada de emergencia en la estación de Montauban tras no poder detenerse ante la señal que protege la bifurcación de las líneas Brive–Toulouse y Agen–Toulouse. La distancia recorrida entre la aplicación de los frenos de emergencia y la detención fue de unos 3.300 metros. No hubo víctimas ni daños materiales gracias a la rápida reacción del agente de maniobras y la ausencia de tráfico en la zona. La causa directa fue que el tren se despachó con la capacidad de frenado de todos los vagones neutralizada, debido a dos errores humanos en la preparación.",
+ "causa_directa": "El tren nº 467473 se despachó cuando la capacidad de frenado de todo el conjunto de vagones estaba neutralizada: la línea general de frenos fue aislada tras la prueba de frenos para preparar las locomotoras y no se volvió a conectar antes de la partida, y no se realizó ninguna prueba de continuidad en las tuberías de freno.",
+ "causas_sistemicas": "Dos factores organizativos contribuyeron a los errores: procedimientos de trabajo para la formación de trenes imprecisos que no favorecen la coherencia operativa, y una supervisión jerárquica y contractual insuficiente que impide detectar rápidamente desviaciones en la aplicación de las normas de seguridad.",
+ "recomendaciones": [
+  "R1 (Veolia): Especificar en las hojas de servicio de locomotoras que la preparación rutinaria de las unidades de tracción debe realizarse antes de la maniobra de vagones y la formación del tren de mercancías.",
+  "R2 (Veolia): Garantizar que la persona responsable de formar el tren verifique la exactitud de la declaración de formación del tren que figura en la carta de porte.",
+  "R3 (Veolia): Reforzar la supervisión jerárquica de la compañía ferroviaria y su supervisión en el marco de las relaciones contractuales con los operadores responsables de la formación y conducción de trenes.",
+  "R4 (Veolia): Realizar sistemáticamente una prueba de frenos lo más cerca posible del lugar de partida para cada tren que inicie su viaje."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-26",
+ "titulo_erail": "Other, 26/04/2008, Near Montauban on the line section Bordeaux - Toulouse. (France)",
+ "ubicacion_erail": "Near Montauban on the line section Bordeaux - Toulouse.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

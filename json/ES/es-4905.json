@@ -1,0 +1,41 @@
+{
+ "id": "es-4905",
+ "pais": "ES",
+ "erail_id": "ES-4905",
+ "md_es": "md-es/ES/2015/ES 02.09.2015 170530-150902-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0043/2015",
+ "titulo": "Arrollamiento de barra de carril por tren de mercancías en Noain (Navarra), con arrastre durante 15 km hasta Pamplona",
+ "fecha_suceso": "2015-09-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Navarra",
+  "pk": "165+409",
+  "linea": "710, de Altsasu a Castejón de Ebro",
+  "texto": "Plena vía, entre Biurrún-Campanas y Noaín, municipio de Noain"
+ },
+ "entidades": [
+  "RENFE MERCANCÍAS",
+  "ADIF",
+  "AESF"
+ ],
+ "resumen": "El 2 de septiembre de 2015 a las 04:48 h, el tren 93565 de Renfe Mercancías, con origen en Grisén y destino Lezo-Rentería, al pasar por el pk 165+409 de la línea 710 arrolló una barra de carril de 180 m que se encontraba acopiada junto a la vía desde mayo de 2015. El extremo de la barra había invadido el gálibo de la vía, posiblemente por manipulación indebida o acto mal intencionado, sin estar sus extremos asegurados. La barra penetró bajo el primer vagón hasta 15 m y fue arrastrada por el tren durante unos 15 km hasta la estación de Pamplona, causando daños en infraestructura y material rodante. No hubo víctimas mortales ni heridos.",
+ "causa_directa": "Arrollamiento de una barra de carril de 180 m cuyo extremo de cola se desplazó invadiendo el gálibo de vía, no encontrándose sus extremos convenientemente asegurados. Se desconoce la causa exacta de dicha invasión, estimándose como probable una manipulación indebida o acto mal intencionado.",
+ "causas_sistemicas": "Factores coadyuvantes: temperaturas anormalmente altas en julio y agosto seguidas de un descenso drástico de temperatura el día anterior; posición de la barra en el hilo alto que pudo favorecer su deslizamiento hacia el carril debido a las lluvias; vibraciones producidas por el paso de circulaciones.",
+ "recomendaciones": [
+  "43/15-1: Cuando se prevea que una barra de carril acopiada junto a una vía en servicio va a estar en esta situación durante un periodo considerable de tiempo hasta su utilización, se procederá a la fijación de sus extremos de forma conveniente. Destinatario: ADIF. Implementador: AESF."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-09-02",
+ "titulo_erail": "Trains collision with an obstacle, 02-09-15, Between Biurrun and Noain stations (Navarra) (Spain)",
+ "ubicacion_erail": "Between Biurrun and Noain stations (Navarra)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

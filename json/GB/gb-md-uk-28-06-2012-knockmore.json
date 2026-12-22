@@ -1,0 +1,53 @@
+{
+ "id": "gb-md-uk-28-06-2012-knockmore",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/UK 28.06.2012 Knockmore.md",
+ "modelo": "qwen4-max",
+ "expediente": "14/2013",
+ "titulo": "Tren sobre un terraplén socavado por inundación cerca de Knockmore, línea secundaria de Antrim (Irlanda del Norte)",
+ "fecha_suceso": "2012-06-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lisburn",
+  "provincia": "Irlanda del Norte",
+  "pk": null,
+  "linea": "línea secundaria de Antrim (Antrim–Lisburn)",
+  "texto": "Vía única entre Antrim y Lisburn, a unas 0 millas 29 cadenas (580 m) de un punto de referencia justo antes del inicio de la curva de Knockmore y a unos 80 m del aliviadero «paso inferior 11.001» (UB1), junto a la planta de embotellado CCHBC"
+ },
+ "entidades": [
+  "Northern Ireland Railways (NIR)",
+  "Northern Ireland Transport Holding Company (NITHCo)",
+  "The Rivers Agency",
+  "Department of Agriculture and Rural Development (DARD)",
+  "Coca Cola Hellenic Bottling Company, Northern Ireland (CCHBC)"
+ ],
+ "resumen": "Alrededor de las 07:06 del 28 de junio de 2012, el tren B454, servicio de las 06:45 de Belfast Great Victoria Street a Portrush operado por NIR, circulaba por la línea secundaria de Antrim poco después de salir de Lisburn cuando encontró un tramo de terraplén socavado de unos 10 metros con los raíles colgando sin soporte. Un piloto que estaba en la cabina advirtió al maquinista, quien aplicó el freno de emergencia, pero el bogie delantero alcanzó la zona sin soporte; el vehículo delantero se detuvo con un bogie a cada lado del socavamiento. El tren no descarriló ni sufrió daños y, tras unos 12 minutos de comunicaciones entre tripulación, oficina de maniobras, señaleros y responsables, fue retirado marcha atrás hasta un lugar seguro y reenviado a Portrush vía Lisburn y Belfast con unos 30 minutos de retraso. No hubo heridos entre el personal ni los pasajeros. Las fuertes lluvias nocturnas superaron la capacidad del sistema de aliviaderos del arroyo de Brokerstown, generando inundaciones localizadas y niveles diferenciales de agua que el terraplén no pudo resistir.",
+ "causa_directa": "El socavamiento del terraplén por inundación localizada: el sistema de aliviaderos en el punto del fallo y aguas abajo no pudo evacuar los caudales generados por las fuertes lluvias nocturnas, y el terraplén no resistió los niveles diferenciales de agua acumulados a ambos lados, dejando unos 10 m de raíles sin soporte por los que pasó el bogie delantero del tren.",
+ "causas_sistemicas": "El tren fue enviado a la línea secundaria de Antrim sin precauciones adicionales pese a las fuertes lluvias, y el maquinista no pudo ver el socavamiento a tiempo para detenerse antes. Factores subyacentes: ausencia de contacto entre Northern Ireland Railways y la Rivers Agency sobre el potencial de inundación por lluvias intensas en ese lugar, y un procedimiento de preparación meteorológica de NIR que no incluía un plan para hacer frente a inundaciones o lluvias intensas.",
+ "recomendaciones": [
+  "NIR, con asistencia de la Rivers Agency: completar la revisión de obras de tierra y estructuras respecto al riesgo de inundación, evaluar la capacidad hidráulica de las tuberías pertinentes e identificar y priorizar los lugares que requieran medidas de mitigación (monitorización reforzada, restricciones de velocidad) y sus niveles de activación.",
+  "NIR, con asistencia de la Rivers Agency: desarrollar e implementar un procedimiento formalizado de coordinación con la Rivers Agency para ser informado de desarrollos o cambios en los cursos de agua que aumenten el riesgo de inundación de su infraestructura.",
+  "NIR: desarrollar los procedimientos de condiciones meteorológicas adversas (recopilación y difusión de datos meteorológicos, niveles de activación y medidas de mitigación con responsable designado, identificación y monitorización de lugares de riesgo, comprobaciones de seguridad antes de reabrir la línea a velocidad plena y medidas especiales para líneas de uso poco frecuente como la línea secundaria de Antrim).",
+  "NIR: mejorar las comunicaciones críticas para la seguridad (comprobar la aplicación del libro de reglas en la notificación inicial de incidentes, revisar la calidad real de las comunicaciones entre personal de tren, señaleros y controladores, reciclar al personal, revisar la monitorización de buenas prácticas y comprobar rutinariamente el funcionamiento del equipo de grabación de voz).",
+  "NIR: establecer un proceso de seguimiento y control continuado de las malas hierbas en la línea de Antrim, mitigando el riesgo de tratamientos omitidos o ineficaces que impidan las inspecciones de vía, y comunicarlo al personal relevante.",
+  "NIR: mejorar los procedimientos de respuesta a incidentes e investigación de accidentes (comprobación del estado y debriefing del personal implicado, procedimiento integrado de investigación con funciones claras, supervisión competente de la alta dirección y preservación oportuna de pruebas, implantación y formación)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La RAIB formula cinco recomendaciones dirigidas a NIR; conforme al artículo 12(1) de las Reglamentaciones de Ferrocarriles (Investigación y Notificación de Accidentes) de 2005 se dirigen también al Department for Regional Development Northern Ireland y a la Rivers Agency del DARD (esta última solo para la Recomendación 1). El informe recoge acciones ya adoptadas o en curso de NIR: evaluación de más de 150 puentes sobre cursos de agua (incluido UB1), exploración con el Met Office de previsiones específicas por emplazamiento, revisión de los sistemas de gestión de incidentes y revisión de la monitorización de comunicaciones por voz críticas para la seguridad.",
+ "fecha": "2012-06-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.5140264,
+ "lng": -6.045501,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lisburn",
+ "estacion": "Lisburn"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "ie-md-wicklow2010r006-161109",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2009/Wicklow2010R006-161109.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-R006",
+ "titulo": "Descarrilamiento de un tren vacío por colisión con escombros de deslizamiento de tierra fuera de Wicklow",
+ "fecha_suceso": "2009-11-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Wicklow",
+  "provincia": null,
+  "pk": null,
+  "linea": "Connolly–Arklow",
+  "texto": "Fuera de la Estación de Wicklow, en un desmonte (corte) entre Connolly y Arklow"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "Comisión de Seguridad Ferroviaria"
+ ],
+ "resumen": "El 16 de noviembre de 2009, aproximadamente a las 06:20 h, un tren vacío que viajaba desde Connolly hasta Arklow descarriló al colisionar con una obstrucción causada por un deslizamiento de tierra en un desmonte situado fuera de la estación de Wicklow. El deslizamiento fue provocado por la deposición de suelo en la cresta del corte por parte de un propietario de terrenos adyacente, combinada con el bloqueo de la cuneta de drenaje, la presencia de lentes de arena en el corte y las fuertes lluvias de noviembre que saturaron el terreno. La inspección del desmonte resultó insuficiente: la vegetación densa impidió detectar signos tempranos del fallo, no se realizó ninguna inspección estructural porque el corte no figuraba en la lista de estructuras, y el propietario del terreno desconocía la obligación de comunicar sus obras a Iarnród Éireann.",
+ "causa_directa": "Colisión del tren con escombros procedentes de un deslizamiento de tierra en un desmonte, causado por la deposición de suelo en la cresta del corte por un propietario de terrenos, agravada por el bloqueo de la cuneta de drenaje, la presencia de lentes de arena y las fuertes lluvias que saturaron el campo adyacente.",
+ "causas_sistemicas": "La vegetación densa impidió al vigilante de vía identificar defectos tempranos; el estándar de patrullas de vía no contemplaba señales como el agua cayendo por el puente peatonal ni permitía detectar trabajos en terrenos elevados adyacentes; el corte no estaba incluido en la lista de estructuras del Ingeniero Asistente de División, por lo que no se sometió a inspecciones estructurales; la norma de inspecciones estructurales solo exigía inspecciones visuales sin evaluación geotécnica; el propietario del terreno desconocía la Guía sobre Obras de Terceros de IÉ ni la guía de la RSC, que no fueron difundidas adecuadamente.",
+ "recomendaciones": [
+  "Iarnród Éireann debe revisar sus procesos de gestión de la vegetación para garantizar que la vegetación que cubre estructuras sustanciales de movimiento de tierras se mantenga adecuadamente para facilitar su seguimiento e inspección por capataces de patrulla y otro personal.",
+  "Iarnród Éireann debe revisar la eficacia de sus normas sobre inspecciones de movimientos de tierras durante periodos de lluvia intensa, asegurando que sean realizadas por personal debidamente formado.",
+  "Iarnród Éireann debe revisar su Norma de Patrullaje de Vía I-PWY-1307 para identificar cualquier actividad de terceros dentro y fuera de los límites ferroviarios que pueda afectar a la seguridad, y desarrollar un proceso alternativo si procede.",
+  "Iarnród Éireann debe revisar su lista de estructuras para incluir todos los movimientos de tierras y adoptar un programa de inspección conforme a la Norma I-STR-6510.",
+  "Iarnród Éireann y la Comisión de Seguridad Ferroviaria deben revisar su proceso de emisión de documentos de orientación para asegurar que los terceros afectados sean informados de su existencia.",
+  "Iarnród Éireann debe revisar la eficacia de su Norma de Inspecciones Estructurales I-STR-6510, considerando inspecciones más exhaustivas en desmontes para establecer topografía y propiedades geotécnicas e identificar desmontes vulnerables."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-11-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.9881548,
+ "lng": -6.0525889,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Wicklow",
+ "estacion": "Wicklow"
+}

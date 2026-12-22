@@ -1,0 +1,44 @@
+{
+ "id": "es-md-if-111110-280611-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-111110-280611-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0063/2010",
+ "titulo": "Descarrilamiento del tren de mercancías COX26 entre las estaciones de Algemesí y Benifaió (Valencia)",
+ "fecha_suceso": "2010-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Benifaió",
+  "provincia": "Valencia",
+  "pk": "89+850",
+  "linea": "300 Madrid Chamartín – Valencia Estació del Nord",
+  "texto": "PK 89+850, tramo Xátiva - Silla, entre las estaciones de Algemesí y Benifaió, municipio de Benifaió"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 11 de noviembre de 2010 a las 01:35 h, el tren de mercancías COX26 de Renfe Operadora, procedente de Vicálvaro P.Seco con destino Silla, descarrila el undécimo vagón (eje nº 28) en el PK 89+850 entre Algemesí y Benifaió. El origen fue la pérdida de la caja de grasa izquierda del eje nº 27 por fallo mecánico del rodamiento, lo que provocó la basculación del bastidor y el descarrilamiento. La caja de grasa quedó sobre la vía impar y fue arrollada posteriormente por el tren de mercancías peligrosas 82501, dañando su locomotora. No se produjeron heridos.",
+ "causa_directa": "Fallo técnico del material rodante: el descarrilamiento de la rueda derecha del eje nº 28 fue causado por la pérdida de contacto con el carril debido a la basculación del bastidor del vagón undécimo, consecuencia de la pérdida de la caja de grasa izquierda del eje nº 27, causada por fallo mecánico de algún elemento del rodamiento.",
+ "causas_sistemicas": "El plan de mantenimiento sólo prevé operaciones relativas a las cajas de grasa en intervenciones tipo RS y R, sin detección del fallo en la última inspección. Se incumplió el artículo 104.2 del RGC al no advertir al resto de circulaciones del riesgo de la caja de grasa en vía. Existe una posible contradicción entre los artículos 266 y 267 del RGC sobre la parada inmediata o en estación más próxima. No se realizaron pruebas de alcoholemia y drogas al maquinista ni al regulador.",
+ "recomendaciones": [
+  "Estudiar la posibilidad de introducir automatismos en los equipos de detección de ejes calientes para el control de variaciones de temperaturas de riesgo, estableciendo cadenas correlacionadas e informatizadas en tiempo real para el seguimiento entre detectores consecutivos de una misma línea. (Destinatario: Adif)",
+  "Realizar un estudio de consistencia de las NTM's y MMC's que recogen el mantenimiento de las cajas de grasa y rodamientos, modificándolas si procede. (Destinatario: Renfe Operadora)",
+  "Realizar auditorías de verificación de cumplimiento de las NTM's que afectan a la revisión de cajas de grasa y rodamientos 800.302.01 y 800.302.00. (Destinatario: Renfe Operadora)",
+  "Estudiar la conveniencia de realizar modificaciones en la normativa existente sobre la gestión de las alarmas que se producen en los equipos de detectores de ejes calientes. (Destinatario: Dirección General de Infraestructuras Ferroviarias - DGIF)",
+  "Insistir en la necesidad de realizar pruebas de alcoholemia y drogadicción a todo el personal implicado en el accidente. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

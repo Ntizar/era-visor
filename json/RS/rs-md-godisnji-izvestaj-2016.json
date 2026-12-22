@@ -1,0 +1,39 @@
+{
+ "id": "rs-md-godisnji-izvestaj-2016",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2016/Godisnji Izvestaj 2016.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Informe anual 2016 del Centro de Investigación de Accidentes en el Transporte de Serbia (ferroviario)",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Centro de Investigación de Accidentes en el Transporte",
+  "Ministerio de Construcción, Transporte e Infraestructura",
+  "Dirección de Ferrocarriles"
+ ],
+ "resumen": "Informe anual correspondiente a 2016 elaborado por el Sector de Investigación de Accidentes en el Transporte Ferroviario y Cooperación Internacional del Centro de Investigación de Accidentes en el Transporte de la República de Serbia. El informe describe la base legal, organización, funciones y procedimiento de investigación del Centro. Dado que el Sector comenzó a funcionar el 26.06.2017, no se inició ninguna investigación ni se emitió ninguna recomendación de seguridad durante 2016.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Este documento no corresponde a un accidente concreto sino al informe institucional anual del organismo investigador serbio.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

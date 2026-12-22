@@ -1,0 +1,43 @@
+{
+ "id": "cz-5164",
+ "pais": "CZ",
+ "erail_id": "CZ-5164",
+ "md_es": "md-es/CZ/2016/CZ 13.09.2016 20160913_DI_Vnorovy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2907/2016/DI",
+ "titulo": "Colisión del tren regional Os 2710 con un tractor en el paso a nivel P8139 entre Strážnice y Veselí nad Moravou",
+ "fecha_suceso": "2016-09-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "4,982",
+  "linea": "vía férrea regional entre las estaciones de Strážnice y Veselí nad Moravou",
+  "texto": "Paso a nivel P8139, p. k. 4,982, vía férrea regional entre las estaciones de Strážnice y Veselí nad Moravou"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de septiembre de 2016, el tren regional de pasajeros Os 2710 colisionó con un tractor con remolque en el paso a nivel P8139, situado en el p. k. 4,982 de la vía férrea regional entre las estaciones de Strážnice y Veselí nad Moravou. El tractor entró en el paso a nivel cuando se estaban emitiendo advertencias sonoras y luminosas (dos luces rojas intermitentes) indicando la aproximación de un tren. La colisión provocó el descarrilamiento de varios vehículos del tren. El resultado fue 1 fallecido (conductor del tractor), 9 heridos y daños por 13 690 000 Kč.",
+ "causa_directa": "Entrada no autorizada del tractor en el paso a nivel en el momento en que se aproximaba un tren y se estaba emitiendo una advertencia sonora y luminosa mediante dos luces rojas intermitentes alternativas de la señal del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No se detectaron causas sistémicas por la Drážní inspekce. Se señala como causa fundamental el incumplimiento de la señal de advertencia del paso a nivel por parte del conductor del tractor y la falta de precaución al acercarse al paso a nivel.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC, s. o.: complementar el paso a nivel P8139, actualmente protegido solo con dispositivo luminoso, con barreras para reducir la probabilidad de que conductores entren en el paso a nivel ignorando la señalización luminosa.",
+  "Al gestor de la infraestructura SŽDC, s. o.: continuar aumentando el nivel de protección de los pasos a nivel en reconstrucciones y modernizaciones, instalando dispositivos luminosos complementados con barreras completas; en vías bidireccionales, barreras de medio brazo con cierre progresivo (secuencial).",
+  "Al Ministerio de Transporte de la República Checa: incorporar la recomendación de seguridad para el gestor de la infraestructura en la Ley núm. 266/1994 Sb., de ferrocarriles, en su versión vigente.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medidas propias para garantizar la realización de las recomendaciones anteriores también en los demás gestores de infraestructura ferroviaria de la República Checa, o tramitar solicitudes de cambio de protección de pasos a nivel."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-09-13",
+ "titulo_erail": "Level crossing accident, 13-09-16, active level crossing No. P8139 between StráÅ¾nice and Vnorovy (Czech Republic)",
+ "ubicacion_erail": "active level crossing No. P8139 between StráÅ¾nice and Vnorovy",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

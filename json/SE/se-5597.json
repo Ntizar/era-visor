@@ -1,0 +1,42 @@
+{
+ "id": "se-5597",
+ "pais": "SE",
+ "erail_id": "SE-5597",
+ "md_es": "md-es/SE/2018/SE 01.02.2018 RJ 2018_01 Slutrapport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-05/18",
+ "titulo": "Colisión entre un tren de mercancías y un camión con remolque de madera en el paso a nivel de Hökmora, provincia de Västmanland",
+ "fecha_suceso": "2018-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hökmora",
+  "provincia": "Västmanland",
+  "pk": null,
+  "linea": null,
+  "texto": "Cruce a nivel en la zona de explotación de Hökmora, carretera provincial 759"
+ },
+ "entidades": [
+  "Trafikverket",
+  "Green Cargo AB",
+  "Leif Löfgrens Åkeri AB",
+  "Westan AB"
+ ],
+ "resumen": "Un camión con remolque de madera, conducido por un alumno en periodo de formación, perdió el control al tomar un cruce a tres vías helado cerca del paso a nivel de Hökmora y quedó atascado en las vías. Un tren de mercancías que circulaba a unos 110 km/h colisionó con el camión a aproximadamente 90 km/h. El sistema de protección del cruce a nivel (barrera parcial) tenía posibilidades limitadas para detectar el vehículo obstaculizado y permitir que el tren se detuviera a tiempo.",
+ "causa_directa": "El estado extremadamente resbaladizo de la calzada en combinación con las condiciones desfavorables de la vía en el lugar (pendiente transversal en la curva, configuración abrupta de la curva y pendiente ascendente subsiguiente) provocó la pérdida de control del camión y su inmovilización sobre las vías.",
+ "causas_sistemicas": "La alternativa de protección seleccionada para el cruce a nivel (instalación con barrera parcial) tenía posibilidades limitadas para detectar el vehículo en el cruce y permitir que el tren se detuviera a tiempo. Las condiciones desfavorables de la vía combinadas con dicha alternativa de protección constituyen una limitación sistémica subyacente que no pudo gestionar adecuadamente el conflicto entre los dos vehículos. Además, faltaban procesos en la empresa de transporte para transmitir información sobre rutas preferentes a los conductores sin terminal de cabina.",
+ "recomendaciones": [
+  "Se recomienda a Leif Löfgrens Åkeri AB que garantice, de manera adecuada, que los empleados de la empresa reciban información sobre la ruta preferente actual para una misión, independientemente de si los conductores tienen acceso a una terminal de cabina o no."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2018-02-01",
+ "titulo_erail": "Level crossing accident, 01-02-18, Hökmora (Sweden)",
+ "ubicacion_erail": "Hökmora",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-10141",
+ "pais": "CZ",
+ "erail_id": "CZ-10141",
+ "md_es": "md-es/CZ/2021/CZ-10141 - Investigation_report_Plzen_Jizni_predmesti.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3199/2021/DI",
+ "titulo": "Descarrilamiento por circulación no autorizada tras la señal Se508 en la estación de Plzeň hlavní nádraží, distrito Jižní Předměstí",
+ "fecha_suceso": "2021-10-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Plzeň hlavní nádraží, distrito Jižní Předměstí",
+  "provincia": null,
+  "pk": "350,052",
+  "linea": null,
+  "texto": "Señal de maniobras Se508 en el pk 350,133; lugar del descarrilamiento en el pk 350,052 (agujas n.º 508)"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 25 de octubre de 2021, a las 9:39 h, una maniobra de maniobras operada por České dráhy puso en movimiento sin la autorización de maniobra concedida y atravesó indebidamente la señal de maniobras Se508 que indicaba «Prohibido el paso» en la estación de Plzeň hlavní nádraží, distrito Jižní Předměstí. Como consecuencia, el tercer bogie descarriló en el pk 350,052. No hubo daños personales, pero los daños materiales ascendieron a 11 167 500 Kč.",
+ "causa_directa": "El maquinista de la maniobra de maniobras no respetó la señal «Prohibido el paso» de la señal de maniobras Se508 de la estación de Plzeň hlavní nádraží, distrito Jižní Předměstí.",
+ "causas_sistemicas": "No se detectó ninguna causa sistémica. Factores contribuyentes: puesta en movimiento no autorizada de la maniobra sin la autorización de maniobra concedida e iluminación indebida de la señal «Maniobra permitida» en la señal Sc511 sin concesión previa de la autorización de maniobra.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-10-25",
+ "titulo_erail": "Train derailment, 25/10/2021, Plzeň hl n station, Czech Republic",
+ "ubicacion_erail": "Plzeň hlavní nádraží, district Jižní Předměstí station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.743329,
+ "lng": 13.3882551,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Plzeň hlavní nádraží",
+ "estacion": "Plzeň hlavní nádraží"
+}

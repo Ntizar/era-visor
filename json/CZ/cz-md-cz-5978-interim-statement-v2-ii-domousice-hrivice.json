@@ -1,0 +1,37 @@
+{
+ "id": "cz-md-cz-5978-interim-statement-v2-ii-domousice-hrivice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2019/CZ-5978_ Interim_statement_v2_II_Domousice - Hrivice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-5978",
+ "titulo": "Descarrilamiento de 4 vehículos del tren de mercancías Služ 54500 entre Domoušice y Hřivice (Rep. Checa)",
+ "fecha_suceso": "2019-05-17",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "27,917",
+  "linea": "categoría regional entre las estaciones Domoušice y Hřivice",
+  "texto": "vía abierta entre las estaciones de ferrocarril Domoušice y Hřivice, km 27,917"
+ },
+ "entidades": [
+  "Inspección Ferroviaria de la Rep. Checa"
+ ],
+ "resumen": "El 17 de mayo de 2019 a las 20:29 h se produjo el descarrilamiento de 4 vehículos ferroviarios del tren de mercancías Služ 54500 en la vía ferroviaria de categoría regional entre las estaciones de Domoušice y Hřivice, en el km 27,917 (Rep. Checa). La Inspección Ferroviaria ha realizado una amplia serie de actividades investigadoras, incluyendo inspección del lugar, medición de parámetros de la superestructura, análisis del velocímetro de registro mecánico, declaraciones de empleados y análisis de documentación tanto del gestor de infraestructura como del operador ferroviario.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso actual de la investigación; se encuentra en fase de preparación del borrador del informe final.",
+ "fecha": "2019-05-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

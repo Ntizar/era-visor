@@ -1,0 +1,40 @@
+{
+ "id": "dk-md-dk-10261-2021-234-redeg-relse-k-benhavn-h-afsporing-spor-7-0",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10261 - 2021-234 Redegørelse København H afsporing spor 7 (07-07-2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-234",
+ "titulo": "Descarrilamiento del tren regional 4889 en la Estación Central de Copenhague (København H), vía 7, el 07-07-2021",
+ "fecha_suceso": "2021-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "København H",
+  "provincia": null,
+  "pk": "0,137 – 0,147",
+  "linea": null,
+  "texto": "Vía 7 de København H, tramo entre los desvíos 441 y 442b"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren regional 4889, compuesto por un conjunto IC3 MF5063 operado por DSB, se descarriló al entrar en la vía 7 de København H con dos bogies traseros. Nadie resultó herido y los daños ascendieron a unos 3.400.000 DKK en material e infraestructura. El descarrilamiento se debió a la mala calidad de la vía: los dormientes estaban tan deteriorados alrededor de los sistemas de fijación del raíl que no se pudo mantener un ancho de vía correcto bajo carga. La falta de circulaciones del tren de medición y de inspecciones visuales suficientes impidió detectar y corregir el deterioro progresivo.",
+ "causa_directa": "Los dormientes quedaron tan desintegrados alrededor de los sistemas de fijación del raíl que no se pudo mantener el ancho de vía correcto bajo la carga del tren 4889; los raíles fueron empujados hacia fuera y el tren se descarriló.",
+ "causas_sistemicas": "El sistema de gestión de seguridad de Banedanmark no garantizó un control eficaz de la planificación y ejecución de las circulaciones del tren de medición, las inspecciones visuales en servicio y las inspecciones de estado. Se observó una coordinación insuficiente entre los departamentos/sistemas que gestionan la utilización de la vía, el corte de vía y la planificación de las circulaciones del tren de medición. Un error clase máx registrado el 05-08-2020 no se transmitió ni se actuó. Las inspecciones visuales de estado eran insuficientes y no se documentaron hallazgos ni acciones.",
+ "recomendaciones": [
+  "DK-2022 R 5 (destinatario: Autoridad de Tráfico/Trafikstyrelsen): Asegurar que Banedanmark, a través de su sistema de gestión de seguridad, garantice la planificación y ejecución, así como el seguimiento, de los trabajos de norma y de estado de conformidad con las reglas de seguridad. El sistema de gestión de seguridad debe garantizar que las posibles desviaciones se sometan a evaluación de riesgos y se traten de conformidad con los requisitos legales vigentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-07-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

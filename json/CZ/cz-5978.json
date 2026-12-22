@@ -1,0 +1,43 @@
+{
+ "id": "cz-5978",
+ "pais": "CZ",
+ "erail_id": "CZ-5978",
+ "md_es": "md-es/CZ/2019/CZ-5978 - Final_report_Hrivice_CZ-5978.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1873/2019/DI",
+ "titulo": "Descarrilamiento del tren de servicio Služ 54500 entre las estaciones Domoušice y Hřivice (República Checa)",
+ "fecha_suceso": "2019-05-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hřivice",
+  "provincia": null,
+  "pk": "27,917",
+  "linea": "Louny – Rakovník",
+  "texto": "Vía férrea de categoría regional Louny – Rakovník, entre las estaciones de ferrocarril Domoušice y Hřivice, vía de tráfico, pk 27,917. El descarrilamiento adicional de otros tres coches ocurrió en el extremo de Domoušice de la estación Hřivice, cerca del pk 36,0."
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "Traťová strojní společnost, a.s. (TSS)"
+ ],
+ "resumen": "El 17 de mayo de 2019 a las 20:30 h, el tren de servicio Služ 54500 descarriló un coche (el 17.º) entre las estaciones Domoušice y Hřivice, en el pk 27,917 de la línea Louny – Rakovník. Tras el descarrilamiento inicial, se produjeron el descarrilamiento de otros tres coches y la rotura de la composición en la estación de Hřivice. No hubo daños personales; el daño material total ascendió a 4 516 630 CZK.",
+ "causa_directa": "Pérdida de la fuerza vertical de rueda del primer bogie del coche 17 (vagón Ua418 CZ-TSSC 83 54 9200 794-2) de la composición del tren de servicio Služ 54500. No fue posible determinar de forma fehaciente el origen de dicha pérdida de fuerza vertical de rueda debido a la imposibilidad de verificar el estado técnico general del vagón y sus presiones de rueda en el momento del descarrilamiento.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria debido a la imposibilidad de acreditar el estado técnico del vagón y evaluar su relación con los parámetros geométricos de la vía en el punto del descarrilamiento.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se detectaron deficiencias administrativas en el gestor de infraestructura (valores de sobreelevación no conformes con el estado registrado) y en el transportista TSS (dimensiones medidas que no correspondían a la documentación, correcciones no justificadas en hojas de inspección técnica, medición de magnitudes desde lado pintado que afectaba a la precisión, y exceso de velocidad de 1–5 km/h). El gestor de infraestructura ejecutó posteriormente la reparación del tramo Domoušice – Hřivice.",
+ "fecha": "2019-05-17",
+ "titulo_erail": "Train derailment, 17-05-19, open line between DomouÅ¡ice and Hrivice stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Domoušice and Hřivice stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2855292,
+ "lng": 13.7252171,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hřivice",
+ "estacion": "Hřivice"
+}

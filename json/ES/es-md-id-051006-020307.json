@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-051006-020307",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-051006-020307.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0035/2006",
+ "titulo": "Arrollamiento de una persona al cruzar las vías por el paso entre andenes en la estación de El Vendrell (Tarragona)",
+ "fecha_suceso": "2006-10-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Vendrell",
+  "provincia": "Tarragona",
+  "pk": "28,570",
+  "linea": "Barcelona Sants-Sant Vicent de Calders",
+  "texto": "Paso entarimado entre andenes situado en el extremo del andén principal dirección Sant Vicent de Calders, vía 1"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "Una persona fue arrollada y falleció al cruzar las vías por el paso entarimado entre andenes de la estación de El Vendrell, donde el tren de mercancías nº 54883 de Renfe circulaba a 95 km/h. El maquinista advirtió a la víctima con señales acústicas e hizo uso del freno de emergencia, pero no pudo evitar el arrollamiento. La estación dispone de un paso inferior peatonal para el acceso a los andenes, pero la víctima utilizó indebidamente el paso entre andenes. Se produjeron retrasos acumulados de 60 minutos con 4 trenes afectados.",
+ "causa_directa": "La víctima se dispuso a cruzar las vías por lugar no autorizado (paso entarimado entre andenes en lugar de usar el paso inferior), haciendo caso omiso de la señalización acústica del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar una campaña, en estaciones que dispongan de paso inferior y entre andenes, de señalización mediante cartelones que indiquen la prohibición de cruzar las vías a personal ajeno y del peligro que supone la no utilización del paso inferior."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

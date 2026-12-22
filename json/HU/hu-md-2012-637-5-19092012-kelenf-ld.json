@@ -1,0 +1,41 @@
+{
+ "id": "hu-md-2012-637-5-19092012-kelenf-ld",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_637_5-19092012_Kelenföld.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-637-5",
+ "titulo": "Pasajero cae bajo tren IC 922 en movimiento al saltar del coche en la estación de Kelenföld",
+ "fecha_suceso": "2012-09-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kelenföld",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "andén XV, vía XV, estación de Kelenföld"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "GySEV Zrt."
+ ],
+ "resumen": "El 19 de septiembre de 2012, un pasajero de 41 años que acompañaba a su madre de edad avanzada subió al tren IC 922 con destino a Sopron y Szombathely en la estación de Kelenföld. Al percibir la salida del tren, salió corriendo por el salón y saltó del coche en movimiento, cayendo entre el andén y el coche y quedando bajo las ruedas, donde falleció. La causa principal fue la conducta del hombre, pero también contribuyó un defecto técnico en la puerta del coche (el bloqueo de seguridad no funcionaba) y que la tripulación no gestionó adecuadamente la avería conocida de cierre centralizado de la puerta.",
+ "causa_directa": "El hombre que acompañaba al pasajero abandonó intencionadamente el tren en movimiento y cayó bajo las ruedas al perder el equilibrio. Contribuyó un defecto técnico del coche que impedía el funcionamiento del bloqueo de seguridad de la puerta.",
+ "causas_sistemicas": "El personal de convoy no recibe formación sobre los dispositivos de seguridad de todos los tipos de coches en los que trabaja. El revisor jefe reconoció el defecto de la puerta antes de la salida pero no adoptó la medida prescrita (cerrar la puerta manualmente) ni desconocía dicha disposición. El sistema de formación no garantiza que el personal de convoy conozca los coches en los que presta servicio. Los formadores carecen de conocimientos sobre los tipos de coches del personal que forman.",
+ "recomendaciones": [
+  "BA2012-637-5-01: Se propone al ministro responsable del transporte que incorpore en la legislación que el personal de convoy esté obligado a recibir formación en conocimientos de tipos en un sistema adecuadamente definido, y que solo pueda prestar servicio en los coches que correspondan a su cualificación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

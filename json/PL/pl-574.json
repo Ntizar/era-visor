@@ -1,0 +1,42 @@
+{
+ "id": "pl-574",
+ "pais": "PL",
+ "erail_id": "PL-574",
+ "md_es": "md-es/PL/2008/Ligota-20102008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren de mercancías en apeadero Otwock Wielki cerca de Varsovia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Otwock Wielki",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Apeadero Otwock Wielki, cerca de Varsovia"
+ },
+ "entidades": [
+  "PKP"
+ ],
+ "resumen": "Descarrilamiento de un tren de mercancías en el apeadero de Otwock Wielki, cerca de Varsovia. El informe describe las circunstancias del suceso, la composición del tren y los daños materiales. Se analizan los factores contribuyentes al descarrilamiento, incluyendo aspectos relacionados con la infraestructura y el procedimiento operativo.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "El texto del informe está severamente degradado por OCR, lo que dificulta la extracción precisa de múltiples campos.",
+ "fecha": "2008-10-20",
+ "titulo_erail": "Trains collision, 20/10/2008, Line No 139 station: Katowice Ligota km. 6,089 track No 2 (Poland)",
+ "ubicacion_erail": "Line No 139 station: Katowice Ligota km. 6,089 track No 2",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2260127,
+ "lng": 18.978114,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Katowice Ligota",
+ "estacion": "Katowice Ligota"
+}

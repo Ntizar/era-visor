@@ -1,0 +1,43 @@
+{
+ "id": "de-5345",
+ "pais": "DE",
+ "erail_id": "DE-5345",
+ "md_es": "md-es/DE/2017/DE-5345.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-05/017-3323",
+ "titulo": "Colisión entre camión y tren RE-D 4412 en paso a nivel km 36,244 entre Neustadt am Rübenberge y Hagen (Han)",
+ "fecha_suceso": "2017-05-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Neustadt am Rübenberge – Hagen (Han)",
+  "provincia": null,
+  "pk": "36,244",
+  "linea": "1740",
+  "texto": "Paso a nivel (BÜ) en el punto de parada Eilvese, línea 1740, protegido por puesto de paso a nivel (BÜP) con herramienta técnica TH BÜP"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 15 de mayo de 2017, hacia las 10:46 h, un camión fue alcanzado por el tren regional exprés RE-D 4412 en el paso a nivel del km 36,244 de la línea 1740, entre las estaciones Neustadt am Rübenberge y Hagen (Han). En el momento del suceso, la protección técnica permanente (EBÜT) estaba desactivada por trabajos de construcción, y el paso a nivel estaba asegurado por un puesto de paso a nivel (BÜP) con la ayuda de la herramienta técnica TH BÜP. El conductor del camión falleció y el maquinista junto a 14 viajeros resultaron heridos leves. Los daños materiales se estimaron en unos 800.000 € y se produjeron importantes trastornos en la explotación ferroviaria.",
+ "causa_directa": "Retirada extemporánea de la protección del puesto con la herramienta técnica TH BÜP, lo que dejó el paso a nivel sin señalización activa cuando el tren RE-D 4412 se aproximaba.",
+ "causas_sistemicas": "La BEU señala que el número de sucesos en los que los pasos a nivel no fueron protegidos o no lo fueron a tiempo por errores de los guardias (BÜP) sigue siendo muy alto (unos 80 casos entre 2015 y 2017). Factores como la distracción, la falta de concentración, el uso de teléfonos móviles privados, la ausencia de puestos de trabajo adecuados para los BÜP y la complejidad del procedimiento de autodeterminación del momento de aseguramiento contribuyen a estos errores. También se detectaron fallos en la notificación de los jefes de maniobras vecinos.",
+ "recomendaciones": [
+  "7/2018 (DB Netz AG): Impulsar con rapidez el desarrollo e implantación de soluciones técnicas como el NWS (sistema de advertencia posterior) para minimizar los riesgos derivados del error humano en el aseguramiento de pasos a nivel por parte de BÜP.",
+  "8/2018 (DB Netz AG): Utilizar de forma más restrictiva el procedimiento de autodeterminación del momento de aseguramiento por parte del BÜP, o sustituirlo por plazos horarios claros.",
+  "9/2018 (DB Netz AG): Abordar y supervisar de forma sistemática la observancia de la regla 456.0020 apartado 4 (3) en la instrucción y conversaciones de aprendizaje en el puesto de trabajo de los BÜP.",
+  "10/2018 (DB Netz AG): Concienciar sobre la observancia de los textos prescritos en comunicaciones y órdenes, y comprobar periódicamente mediante evaluación de conversaciones GSM-R grabadas.",
+  "11/2018 (DB Netz AG): Definir requisitos mínimos para el diseño de los puestos de trabajo de los BÜP ajustados a su tarea, e implementar al menos esos requisitos mínimos; controlar dichos puestos de forma exhaustiva."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-05-15",
+ "titulo_erail": "Level crossing accident, 15-05-17, Neustadt a Rübenberge - Hagen (Han) (Germany)",
+ "ubicacion_erail": "Neustadt a Rübenberge - Hagen (Han)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

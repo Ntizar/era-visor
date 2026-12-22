@@ -1,0 +1,44 @@
+{
+ "id": "de-md-de-10206-investigation-excerpts-bf-r-sselsheim-train-derailm",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2022/DE-10206 investigation excerpts Bf Rüsselsheim train derailment 230202022.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren S 35968 en la estación de Rüsselsheim el 23/02/2022",
+ "fecha_suceso": "2022-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rüsselsheim",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hanau–Wiesbaden",
+  "texto": "Estación de Rüsselsheim, agujas W 74, vía 27"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 23/02/2022 a las 21:45 h, el tren S 35968 en trayecto Hanau–Wiesbaden descarriló en la estación de Rüsselsheim con los dos últimos bogies. El descarrilamiento fue provocado por la liberación prematura de la itinerancia auxiliar y la maniobra de las agujas 74 en momento inadecuado mientras el tren aún ocupaba la vía. Cinco pasajeros sufrieron lesiones leves y los daños materiales ascendieron a aproximadamente 4,3 millones de EUR.",
+ "causa_directa": "Liberación prematura de la itinerancia auxiliar en combinación con la maniobra de las agujas 74 por parte del operador de señalización en el momento inadecuado, mientras el tren S 35968 seguía ocupando la vía. La avería previa del sistema de señalización de vía libre en la vía 27, que obligó a circular bajo orden especial, también se identificó como causa directa.",
+ "causas_sistemicas": "Ausencia de un enclavamiento de palanca (aparato de maniobra) en las agujas 74; insuficiencia de personal de supervisión; elevada carga de trabajo del operador de señalización por obras de construcción y averías simultáneas; mantenimiento inadecuado del sistema de enclavamiento electromecánico con alta frecuencia de averías; falta de comprobación detallada de la viabilidad de la carga de trabajo mediante la herramienta 'SOB'.",
+ "recomendaciones": [
+  "A la Autoridad de seguridad: para reducir los riesgos derivados del error humano en los sistemas de enclavamiento electromecánicos, se recomienda que, como mínimo, las agujas de las vías principales estén equipadas con un enclavamiento de aparato de maniobra."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-02-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.991701,
+ "lng": 8.4138251,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rüsselsheim",
+ "estacion": "Rüsselsheim"
+}

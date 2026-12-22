@@ -1,0 +1,38 @@
+{
+ "id": "hu-3412",
+ "pais": "HU",
+ "erail_id": "HU-3412",
+ "md_es": "md-es/HU/2014/HU 27.02.2014 2014-204-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0204-5",
+ "titulo": "Descarrilamiento de un tranvía en Budapest, Fiumei út (línea 24)",
+ "fecha_suceso": "2014-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 24 de tranvía",
+  "texto": "Intersección de Fiumei út – Salgótarjáni út, Budapest VIII, antes del desvío número K3609, dirección a la estación de Keleti"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El tranvía 1415 de la línea 24, que circulaba a unos 10 km/h en dirección a la estación de Keleti, descarriló con 2 ejes (bogie trasero) en la intersección de Fiumei út – Salgótarjáni út en Budapest. El conductor percibió un tirón anormal y detuvo el vehículo. No se produjeron lesiones personales; los daños en el vehículo y la vía fueron de menor cuantía. La investigación atribuyó el suceso al estado obsoleto de la superficie de la vía, concretamente a una baldosa de adoquín aflojada que rodó bajo el bogie y lo levantó.",
+ "causa_directa": "Una baldosa de adoquín previamente aflojada en el pavimento de la vía giró de su posición por efecto de las vibraciones del tranvía, rodó bajo el cuarto bogie y lo levantó, provocando el descarrilamiento del vehículo.",
+ "causas_sistemicas": "Estado deteriorado y obsoleto de la superestructura de la vía (raíles Phoenix con revestimiento de adoquines), con falta de adoquines en varios puntos y vegetación. El sistema de mantenimiento prioriza solo las anomalías críticas para la seguridad, dejando sin reparar otras que aceleran el envejecimiento de la vía. Los recursos financieros y humanos disponibles no siempre permiten renovar integralmente la red de vías de tranvía.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El suceso fue registrado en la base de datos de ERA con el número HU-4032. La BKV Zrt. sustituyó la superficie de la vía en el lugar del suceso en octubre de 2015.",
+ "fecha": "2014-02-27",
+ "titulo_erail": "Train derailment, 27-02-14, Budapest, Fiumei u. (Hungary)",
+ "ubicacion_erail": "Budapest, Fiumei u.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

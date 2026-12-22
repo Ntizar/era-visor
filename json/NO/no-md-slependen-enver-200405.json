@@ -1,0 +1,50 @@
+{
+ "id": "no-md-slependen-enver-200405",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2005/Slependen-ENver-200405.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2007/02",
+ "titulo": "Dos incidentes graves por señalización del lado equivocado en Sandvika/Slependen, línea de Drammen, 20 abril 2005",
+ "fecha_suceso": "2005-04-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Sandvika",
+  "provincia": null,
+  "pk": null,
+  "linea": "Drammen–Oslo",
+  "texto": "Señal de aproximación en el mástil de la señal principal de salida N 4323 de la estación de Sandvika, dirección Asker, hacia la señal de bloque A 357 de la estación de bloque de señal de Slependen"
+ },
+ "entidades": [
+  "Flytoget AS",
+  "NSB AS",
+  "Siemens"
+ ],
+ "resumen": "El 20 de abril de 2005 se produjeron dos incidentes graves entre las 0418 y las 0444 debido a un fallo del sistema de enclavamiento SIMIS-C de Siemens que provocó señalización del lado equivocado. En el primer incidente, el tren expreso de aeropuerto 13905 pasó la señal de aproximación con aspecto de «previsión de paso» pero encontró la señal de bloque A 357 de Slependen en «parada», sin lograr detenerse a tiempo y ocupando dos tramos de bloque. En el segundo incidente, el tren 12207 recibió también señal incorrecta y solo se detuvo a unos 30 metros del tren precedente gracias a la reacción rápida del maquinista. El error era propio del software genérico del sistema de enclavamiento y requería una secuencia específica de cuatro condiciones para activarse.",
+ "causa_directa": "Error de programación en el software genérico del sistema de enclavamiento SIMIS-C de Siemens que, al cumplirse cuatro condiciones en secuencia específica, hacía que la señal de aproximación mostrara un aspecto no restrictivo (paso) cuando la señal de bloque indicaba parada.",
+ "causas_sistemicas": "El proceso EN 50126 no se siguió íntegramente en la adaptación de SIMIS-C para Gardermobanen; la identificación y análisis de peligros no se realizó en fases anteriores. La validación del sistema genérico no se repitió para la implantación en Sandvika basándose en su aprobación previa. Deficiente visión general de la documentación técnica y dificultad para identificar documentos transferidos del proyecto de desarrollo a la explotación.",
+ "recomendaciones": [
+  "JB nº 2007/02: A la Inspección Ferroviaria de Noruega (Statens Jernbanetilsyn) que evalúe recomendar a NSB revisar su proceso RAMS conforme a EN 50126 para todos los elementos y fases de proyectos equivalentes.",
+  "JB nº 2007/03: A la Inspección Ferroviaria de Noruega que evalúe recomendar a NSB centrarse particularmente en las interfaces al implantar nuevos sistemas de seguridad.",
+  "JB nº 2007/04: A la Inspección Ferroviaria Nacional que evalúe recomendar a NSB revisar los procedimientos para el manejo de informes de averías de señalización que llegan a los reguladores de tráfico.",
+  "JB nº 2007/05: A la Inspección Ferroviaria Nacional que evalúe recomendar a NSB elaborar un método apropiado para almacenar la documentación del sistema genérico, incluida la documentación de seguridad.",
+  "JB nº 2007/06: A la Inspección Ferroviaria Nacional que evalúe recomendar a NSB centrarse más en identificar la documentación base para operar y mantener sistemas traspasados de desarrollo a explotación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-04-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.8925948,
+ "lng": 10.524522,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sandvika",
+ "estacion": "Sandvika"
+}

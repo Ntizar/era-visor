@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-investigation-report-10112008",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2008/Investigation_report-10112008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3715/2008/DI",
+ "titulo": "Colisión del tren de viajeros Os 5307 con un tren de maniobras entre las estaciones de Hlinsko v Čechách y Ždírec nad Doubravou",
+ "fecha_suceso": "2008-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ždírec nad Doubravou",
+  "provincia": null,
+  "pk": null,
+  "linea": "Hlinsko v Čechách – Ždírec nad Doubravou",
+  "texto": "Vía libre entre las estaciones de Hlinsko v Čechách y Ždírec nad Doubravou, cerca de la señal de entrada «S» de la estación de Ždírec nad Doubravou"
+ },
+ "entidades": [
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s.",
+  "SŽDC"
+ ],
+ "resumen": "El 10 de noviembre de 2008, un tren de mercancías que realizaba operaciones de maniobra en la estación de Ždírec nad Doubravou sobrepasó el límite de la estación y se situó parcialmente más allá de la señal de entrada. El tren regional de viajeros n.º 5307, que se acercaba a la estación, colisionó con el tren de mercancías de maniobras en vía libre. Los trenes no descarrilaron. Hubo 4 heridos graves y 7 heridos leves entre los pasajeros. El coste total fue de 2 785 101 CZK.",
+ "causa_directa": "Infracción del maquinista al circular el grupo de maniobras fuera del ámbito de la estación sin que se organizara como maniobra entre vías de circulación, y organización incorrecta del tráfico ferroviario por parte del personal de la estación al realizar la maniobra más allá de la señal sin autorización de vía para el tramo adyacente y sin detener la maniobra interferente.",
+ "causas_sistemicas": "Factor humano: no respeto de la señal de entrada «S» por parte del maquinista y no cumplimiento de las normas de explotación ferroviaria establecidas en los procedimientos tecnológicos del administrador de la infraestructura (SŽDC D2).",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria, fabricantes y operadores de vagones de mando serie 914 y similares: modificar la construcción del tabique entre el espacio de piso bajo y el compartimento de viajeros para que la resistencia al impacto de los paneles de vidrio no sea inferior a la de los demás cristales, estructuras y equipamientos del vehículo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.7000629,
+ "lng": 15.8044146,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ždírec nad Doubravou",
+ "estacion": "Ždírec nad Doubravou"
+}

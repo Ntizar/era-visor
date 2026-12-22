@@ -1,0 +1,40 @@
+{
+ "id": "ie-10404",
+ "pais": "IE",
+ "erail_id": "IE-10404",
+ "md_es": "md-es/IE/2023/IE-10404 - 230222 Broken Rail Emly.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-R002",
+ "titulo": "Rotura de carril cerca de Emly, condado de Tipperary, durante trabajos de soldadura termita en línea Dublín-Cork",
+ "fecha_suceso": "2023-02-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Emly",
+  "provincia": "Condado de Tipperary",
+  "pk": null,
+  "linea": "Dublín–Cork",
+  "texto": "Tramo de vía cerca del paso a nivel (LC) de Emly, vías ascendente y descendente"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "IÉ-IM (Infraestructura de Iarnród Éireann)",
+  "Thermit Welding (GB) Ltd",
+  "Serco Rail Technical Services"
+ ],
+ "resumen": "Durante una Posesión T3 en las vías ascendente y descendente de la línea principal Dublín-Cork, se realizaban trabajos de tensado y soldadura de rieles con el proceso termita SoW-5 cerca del paso a nivel de Emly. Se produjo la rotura de un carril tras la soldadura aluminotérmica. El incidente obligó a imponer restricciones de velocidad de emergencia. La investigación analizó el mecanismo de fallo de la soldadura y las acciones del personal durante los trabajos de soldadura termita.",
+ "causa_directa": "Rotura de una soldadura termita SoW-5 causada por movimiento del carril antes de que la soldadura fraguara (rotura en caliente), posiblemente asociada a la aplicación inadecuada de presión de mantenimiento sobre los tensores de carril.",
+ "causas_sistemicas": "Factores relacionados con la competencia del personal en los procedimientos de tensionado de carril, la gestión de la presión de mantenimiento durante la soldadura termita y el cumplimiento de los procedimientos técnicos establecidos en las normas CCE-TMS-422 y CCE-TMS-323.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-02-22",
+ "titulo_erail": "Broken Rail (Thermit weld) near Emly LC, 22/2/2023",
+ "ubicacion_erail": "Emly LC",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

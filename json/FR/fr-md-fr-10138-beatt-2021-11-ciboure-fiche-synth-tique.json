@@ -1,0 +1,38 @@
+{
+ "id": "fr-md-fr-10138-beatt-2021-11-ciboure-fiche-synth-tique",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2021/FR-10138 - BEATT-2021-11_Ciboure_Fiche_Synthétique.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropellamiento de cuatro migrantes sobre las vías en Ciboure (Pirineos Atlánticos) por tren regional 866460",
+ "fecha_suceso": "2021-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pirineos Atlánticos",
+  "pk": null,
+  "linea": null,
+  "texto": "Municipio de Ciboure, vía férrea"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "EPSF"
+ ],
+ "resumen": "El 12 de octubre de 2021 a las 4h57, el Tren Expreso Regional 866460, procedente de Hendaye con destino a Burdeos, atropelló a cuatro personas que se encontraban dormidas sobre las vías en el municipio de Ciboure. Las víctimas eran migrantes argelinos; tres fallecieron y una resultó gravemente herida. La investigación no detectó anomalías en la infraestructura, el tren ni el maquinista. El BEA-TT concluyó que la causa principal fue la intrusión en el dominio ferroviario y que no procede emitir nuevas recomendaciones.",
+ "causa_directa": "Intrusión de personas en el dominio ferroviario; las víctimas se encontraban dormidas sobre las vías.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El BEA-TT considera que las circunstancias del accidente no revelan ningún factor susceptible de dar lugar a una recomendación preventiva nueva y pertinente. La ficha se elabora a los fines de clausura de la investigación.",
+ "fecha": "2021-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

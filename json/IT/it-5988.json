@@ -1,0 +1,50 @@
+{
+ "id": "it-5988",
+ "pais": "IT",
+ "erail_id": "IT-5988",
+ "md_es": "md-es/IT/2019/RELAZIONE-2020.02.24_Finale-inverigo-28-03-2019.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes regionales (n. 1665 y n. 1670) de Trenord cerca de la estación de Inverigo, línea Milano Nord Cadorna–Canzo Asso",
+ "fecha_suceso": "2019-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Inverigo",
+  "provincia": null,
+  "pk": null,
+  "linea": "Milano Nord Cadorna – Canzo Asso, tramo Inverigo-Merone",
+  "texto": "En las inmediaciones de la estación de Inverigo, tramo Inverigo-Merone"
+ },
+ "entidades": [
+  "TRENORD S.p.A.",
+  "FERROVIENORD S.p.A."
+ ],
+ "resumen": "El 28 de marzo de 2019 se produjo una colisión entre dos trenes regionales de Trenord (tren R 1665 y tren R 1670) en las inmediaciones de la estación de Inverigo, en el tramo Inverigo-Merone de la línea Milano Nord Cadorna–Canzo Asso. El tren R 1665, conducido por un agente de conducción en fase de formación (aprendiz) bajo la supervisión de un tutor, colisionó con el tren R 1670. Tras el impacto, los viajeros abrieron las puertas de los vagones y bajaron a la vía de forma descontrolada, dificultando una evacuación ordenada. La gestión de la emergencia presento deficiencias en la aplicación de los procedimientos establecidos.",
+ "causa_directa": "La colisión se debió a que el tren R 1665 no respetó la señal de salida protegida, adhiriéndose a un comportamiento erróneo del personal de a bordo en la interpretación de los reglamentos e instrucciones sobre la salida de trenes desde estaciones protegidas por señal.",
+ "causas_sistemicas": "Existían diferencias y desalineamientos entre los reglamentos e instrucciones de Trenord y FerrovieNord respecto a los procedimientos de salida de trenes desde estaciones protegidas por señal. El proceso formativo del agente de conducción en formación carecía de criterios suficientemente detallados para la identificación del personal tutor y la asignación de responsabilidades. Las actividades de gestión de emergencias y evacuación no se aplicaron plenamente según los procedimientos previstos.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: ANSF): Verificar que las empresas ferroviarias hayan previsto disposiciones detalladas en el proceso formativo del personal de conducción y escolta, incluyendo criterios para identificar al personal tutor, funciones específicas y documento de evaluación de las actividades del alumno.",
+  "Recomendación 2 (destinatario: ANSF): Evaluar la conveniencia de actualizar los criterios para garantizar un nivel adecuado de fiabilidad y trazabilidad de los procesos de formación, mantenimiento de habilitaciones y certificación del personal relacionado con la seguridad de la circulación.",
+  "Recomendación 3 (destinatario: ANSF): Gestionar que IF Trenord S.r.l. y GI FerrovieNord S.p.A. verifiquen si sus reglamentos e instrucciones presentan diferencias o desalineamientos respecto a los procedimientos de salida de trenes desde estaciones protegidas por señal, y unifiquen los textos reglamentarios.",
+  "Recomendación 4 (destinatario: ANSF): Valorar la conveniencia de que en líneas de vía única sin sistema automático de protección del tren la comprobación de la luz de las señales de salida se realice con redundancia adecuada.",
+  "Recomendación 5 (destinatario: ANSF): Verificar que las empresas ferroviarias supervisen los incidentes de conducción con la frecuencia adecuada mediante control de la ZTE/ZVE y comprobando la eficacia constante de los equipos tecnológicos.",
+  "Recomendación 6 (destinatario: ANSF): Solicitar a gestores de infraestructura y empresas ferroviarias la verificación de la eficacia de las actividades de formación, auditoría e inspección sobre procedimientos de emergencia, así como de las iniciativas de comunicación dirigidas a informar a los pasajeros sobre conductas correctas en caso de emergencia."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-28",
+ "titulo_erail": "Trains collision, 28-03-19, Inverigo, line Milano Nord Cadorna - Canzo Asso (Italy)",
+ "ubicacion_erail": "Inverigo, line Milano Nord Cadorna - Canzo Asso",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.7403261,
+ "lng": 9.2244271,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Inverigo",
+ "estacion": "Inverigo"
+}

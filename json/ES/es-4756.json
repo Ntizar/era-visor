@@ -1,0 +1,47 @@
+{
+ "id": "es-4756",
+ "pais": "ES",
+ "erail_id": "ES-4756",
+ "md_es": "md-es/ES/2015/ES 18.03.2015 160531150318IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0015/2015",
+ "titulo": "Locomotora a la deriva en estación de Aboño (Asturias) que descarrila al arrollar topera en Veriña",
+ "fecha_suceso": "2015-03-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Aboño",
+  "provincia": "Asturias",
+  "pk": null,
+  "linea": "Línea 150 Aboño a Serín",
+  "texto": "Vía 13 de la estación de Aboño, dependencia de la Autoridad Portuaria de Gijón; la locomotora recorre unos 1.200 m hasta arrollar la topera de la vía mango, prolongación de la vía 7, de la estación de Veriña (Adif)"
+ },
+ "entidades": [
+  "UTE APG Rail (Continental Rail y Logirail)",
+  "Autoridad Portuaria de Gijón",
+  "Adif",
+  "Puertos del Estado"
+ ],
+ "resumen": "El 18 de marzo de 2015, una locomotora de maniobras U19B05 propiedad de la UTE APG Rail inicia una marcha involuntaria sin personal en cabina desde la vía 13 de la estación de Aboño, dependencia de la Autoridad Portuaria de Gijón. El responsable de circulación abandona la cabina sin asegurar la inmovilización de la locomotora y, posiblemente, acciona involuntariamente un punto de tracción. La locomotora recorre unos 1.200 metros a velocidad media estimada de 22 km/h hasta arrollar la topera de la vía mango de la estación de Veriña (Adif), descarrilando todos sus bogies. No se produjeron víctimas ni heridos, pero sí daños materiales.",
+ "causa_directa": "Fallo humano del operador de vehículos de maniobras (que es también responsable de circulación del turno de tarde) que pone en marcha la locomotora y abandona la cabina de conducción sin tomar las medidas de seguridad necesarias para evitar el movimiento incontrolado, incumpliendo el artículo 607 apartado 3 del RGC.",
+ "causas_sistemicas": "Dispositivo de hombre muerto inutilizado e inadecuado funcionamiento del freno de estacionamiento como causas coadyuvantes. Plan de mantenimiento de la locomotora no cumplido adecuadamente (plazos entre revisiones superados). La Autoridad Portuaria de Gijón no dispone del Sistema de Gestión de la Seguridad conforme a la disposición adicional tercera del RD 810/2007. Ausencia de dispositivo en infraestructura que impida el acceso no autorizado desde Aboño a la red de Adif. Responsable de circulación sin documento de autorización de la autoridad portuaria.",
+ "recomendaciones": [
+  "15/15-1: Que la AESF requiera a la APG que elabore un Sistema de Gestión de la Seguridad, según la disposición adicional tercera del RD 810/2007.",
+  "15/15-2: Analizar la viabilidad de implantar medidas que impidan que movimientos no controlados de material rodante (deriva) procedentes del Puerto de Gijón lleguen al punto de conexión física con las instalaciones de Adif.",
+  "15/15-3: Controlar el cumplimiento del plan de mantenimiento del material rodante que circule por las instalaciones de la APG.",
+  "15/15-4: Habilitar conforme al Convenio Adif-APG a los responsables de circulación que actúan en la conexión del puerto con la RFIG administrada por Adif.",
+  "15/15-5: Asegurar el cumplimiento de los ciclos de las intervenciones de mantenimiento del material móvil de su propiedad (destinatario: UTE APG Rail).",
+  "15/15-6: Verificar periódicamente por personal responsable de las empresas de la UTE APG Rail la no anulación del dispositivo 'Hombre Muerto' en el material móvil de su propiedad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-03-18",
+ "titulo_erail": "Runaway, 18-03-15, Veriña station (Asturias) (Spain)",
+ "ubicacion_erail": "Veriña station (Asturias)",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

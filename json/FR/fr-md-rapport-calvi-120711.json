@@ -1,0 +1,44 @@
+{
+ "id": "fr-md-rapport-calvi-120711",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2011/rapport_Calvi-120711.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2011-009",
+ "titulo": "Choque de un tren de viajeros contra un tope en la estación de Calvi (Córcega, Francia)",
+ "fecha_suceso": "2011-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Calvi",
+  "provincia": "Haute-Corse, Córcega",
+  "pk": null,
+  "linea": "L'Île-Rousse – Calvi",
+  "texto": "Vía 3/C de la estación de Calvi, extremo de la vía junto al tope de maniobras"
+ },
+ "entidades": [
+  "SAEML Chemins de Fer de la Corse (CFC)",
+  "SNCF",
+  "Collectivité Territoriale de Corse (CTC)"
+ ],
+ "resumen": "El 12 de julio de 2011 a las 17h55, el tren n.º 317 procedente de L'Île-Rousse, compuesto por un automotor X97055 y un remolque XR9705 con más de 120 pasajeros, choca a 5 km/h contra el tope del extremo de la vía 3/C en la estación de Calvi. El accidente causó una lesión leve a un pasajero proyectado hacia delante durante el choque. Tras examinar el tren y probar los frenos, el conductor regresó a L'Île-Rousse sin que el accidente hubiera sido comunicado previamente a la dirección de los CFC.",
+ "causa_directa": "Insuficiente maestría, a la entrada del tren en la estación de Calvi, de su velocidad y de su frenado por parte del maquinista, cuya atención estaba perturbada por niños corriendo a lo largo del andén, entonces lleno de viajeros.",
+ "causas_sistemicas": "Las condiciones de formación y empleo del maquinista, que realizaba por primera vez servicios en línea de transporte de viajeros sin ser acompañado por un colega experimentado; la inadecuación de las instalaciones de viajeros de la estación de Calvi, cuyo andén de la vía 3/C es demasiado corto para situar correctamente un tren completo y demasiado estrecho para acoger la afluencia estival; carencias e imprecisiones en la documentación operativa de los CFC no detectadas por los controles internos ni externos; dificultades conocidas sobre la longitud insuficiente del andén de la vía 3/C sin obras correctoras iniciadas pese a un accidente similar anterior en octubre de 2008.",
+ "recomendaciones": [
+  "R1 (SAEML CFC): Mejorar las condiciones de formación y de empleo de los maquinistas teniendo en cuenta las especificidades que presenta la explotación de la red en cuestión, especialmente en período de afluencia estival.",
+  "R2 (CTC, SAEML CFC, municipio de Calvi): Organizar los recorridos de los peatones entre las playas, el puerto y la ciudad de Calvi a fin de canalizar sus flujos hacia cruces de la vía férrea identificados y acondicionados. Cercar, en la medida de lo posible, el terreno ferroviario entre el paso a nivel n.º 26A y los andenes de la estación.",
+  "R3 (CTC, SAEML CFC): Mejorar las condiciones de recorrido y de estancia de los viajeros en la estación de Calvi mediante un dimensionamiento adecuado de los andenes y de los espacios de acceso teniendo en cuenta el período de afluencia estival.",
+  "R4 (CTC): Solicitar al explotador de los ferrocarriles de Córcega que elabore un balance de la gestión de la seguridad en esta red, centrado especialmente en el estado de los documentos operativos y en la efectividad de su aplicación, e invitarle a establecer un plan de mejora de las condiciones de seguridad adaptado a sus particularidades."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

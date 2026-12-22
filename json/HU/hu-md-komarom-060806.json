@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-komarom-060806",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/Komarom-060806.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0048-5",
+ "titulo": "Descarrilamiento de dos vagones de mercancías en el punto de desvío 428 de la estación de clasificación de Komárom",
+ "fecha_suceso": "2006-08-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Komárom",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal n.º 1 Budapest – Hegyeshalom",
+  "texto": "Punto de desvío n.º 428 de la estación de clasificación de Komárom, zona de cruce del desvío, vía XVI"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "BRKS a.s."
+ ],
+ "resumen": "El 6 de agosto de 2006 a las 05:55, al expedir el tren de mercancías n.º 45552 desde la vía XVI de la estación de clasificación de Komárom, descarrilaron el primer y segundo vagón en la zona de cruce del desvío n.º 428. La causa fue una cuña de freno utilizada como dispositivo antirrolamiento que se había olvidado bajo la primera rueda del primer vagón. No se produjeron lesiones personales ni daños medioambientales significativos. El descarrilamiento bloqueó las vías XVI–XXII de la estación de clasificación, impidiendo el tráfico.",
+ "causa_directa": "Durante el enganche de las unidades y la inspección del tren no se detectó que aún permanecía bajo el vagón la cuña de freno utilizada para evitar el rodamiento involuntario, por lo que nadie retiró el dispositivo, el cual quedó bajo el primer bogie del primer vagón de mercancías del tren n.º 45552.",
+ "causas_sistemicas": "La pintura de las cuñas de inmovilización se desgasta y ensucia extremadamente rápido durante el uso, lo que dificulta su detección visual. Además, existía una discrepancia entre el punto 26 de las Instrucciones de Ejecución Estacional de la estación de Komárom (que prescribe el uso de cuñas de freno) y los puntos 5.1. y 5.2. del capítulo 5 de la Instrucción de Tráfico n.º F.2 (que permite cuñas de geometría diferente). Por razones de ahorro de personal, no había servicio de tráfico externo en el puesto de vigilancia n.º X, sobrecargando al personal del puesto n.º VIII.",
+ "recomendaciones": [
+  "RA2006-048-5_01: KBSZ recomienda a MÁV Zrt. la introducción de un dispositivo o señalización que permita identificar de forma clara y visible a distancia la aplicación de la cuña de inmovilización en el vagón correspondiente.",
+  "BA2006-0048-5-02: Se recomienda la revisión del punto 26 de la Instrucción de Ejecución Estacional de la estación de Komárom."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-08-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7494475,
+ "lng": 18.1143781,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Komárom",
+ "estacion": "Komárom"
+}

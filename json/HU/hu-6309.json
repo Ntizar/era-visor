@@ -1,0 +1,43 @@
+{
+ "id": "hu-6309",
+ "pais": "HU",
+ "erail_id": "HU-6309",
+ "md_es": "md-es/HU/2020/HU-6309_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0708-5",
+ "titulo": "Señal de alto no respetada y encuentro en sentido contrario en la estación Budapest-Nyugati",
+ "fecha_suceso": "2020-07-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Budapest-Nyugati",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación Budapest-Nyugati, señal de entrada «G», desvío n.º 4/b, vía 6"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-START Vasúti Személyszállító Zrt."
+ ],
+ "resumen": "El 23 de julio de 2020, el tren de composición n.º 22425, procedente de Vác, tras esperar aproximadamente 8,5 minutos detenido ante la señal de entrada «G» de Budapest-Nyugati en posición «¡Alto!», puso en marcha sin autorización después de que pasara el tren n.º 2036 por la vía contigua. El tren cruzó la señal en alto, pasó por encima del desvío n.º 4/b y entró en el itinerario del tren n.º 2346 que salía de la estación, produciéndose un encuentro en sentido contrario. Ambos conductores lograron detener sus trenes con una distancia final de 288 metros entre ellos. No se produjeron lesiones personales.",
+ "causa_directa": "El maquinista del tren n.º 22425, tras el paso del tren n.º 2036 en sentido contrario, salió sin autorización sin observar el semáforo «G» (o tras no haberlo observado con la debida diligencia).",
+ "causas_sistemicas": "El control automático de tren basado en señales de circuito de vía a 75 Hz no es apto para evitar encuentros frontales en caso de implantación parcial; en el lugar del suceso no está implantada la emisión de señal a 75 Hz, por lo que el control de tren no funciona. Además, el personal del centro de control n.º II no detectó la salida no autorizada del tren ni adoptó medidas para suspender los movimientos en la vía.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-23",
+ "titulo_erail": "Spad, 23-07-20, Budapest-Nyugati pu. (Hungary)",
+ "ubicacion_erail": "Budapest-Nyugati pu.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5111566,
+ "lng": 19.0589919,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Nyugati",
+ "estacion": "Budapest-Nyugati"
+}

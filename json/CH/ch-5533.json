@@ -1,0 +1,47 @@
+{
+ "id": "ch-5533",
+ "pais": "CH",
+ "erail_id": "CH-5533",
+ "md_es": "md-es/CH/2017/CH 29.11.2017 2017112902_SB_Basel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017112902",
+ "titulo": "Descarrilamiento de un tren ICE en la estación de Basilea SBB (Suiza), 29 de noviembre de 2017",
+ "fecha_suceso": "2017-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Basel SBB",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Cruce doble inclinado n.º 317, entrada a la estación de Basilea SBB"
+ },
+ "entidades": [
+  "SBB AG, Transporte de pasajeros (SBB-P)",
+  "SBB AG, Infraestructura (SBB-I)",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 29 de noviembre de 2017 a las 16:59 horas, tres coches intermedios del tren unitario ICE 187 (operado por DB Fernverkehr AG) se descarrilaron durante la entrada en la estación de Basilea SBB. El descarrilamiento se produjo al pasar sobre el cruce doble cruzado inclinado n.º 317. No hubo personas heridas, pero los daños materiales en la infraestructura y en los vehículos fueron considerables.",
+ "causa_directa": "La gran holgura producida por el vuelco del carril fijo en la zona de las agujas del cambio doble cruzado inclinado 317 provocó que la primera rueda izquierda del coche 9 subiera sobre la parte superior de la aguja aproximadamente 50 cm después de la punta, perdiera la guía de trayectoria y descarrilara tras dos metros.",
+ "causas_sistemicas": "El estado de lubricación insuficiente de los bordes de rodadura y de las agujas del cambio puede contribuir significativamente al riesgo de descarrilamiento. El trazado de la red ferroviaria de ancho estándar es técnicamente muy exigente debido a los radios de curva estrechos. Las nuevas lengüetas se instalan en estado bruto sin una primera lubricación manual.",
+ "recomendaciones": [
+  "Recomendación de seguridad n.º 140 (emitida previamente al BAV): El BAV debería examinar medidas y directrices que garanticen que, en zonas con geometría de vía dinámica exigente, esté asegurada en todo momento la lubricación del ala del carril.",
+  "Aviso de seguridad n.º 21 (destinatario: gestores de infraestructura): Tras la instalación de una nueva lengüeta, se debe aplicar manualmente una primera carga de lubricante sobre la lengüeta hasta que los flanches de las ruedas hayan transferido una película de grasa suficientemente grande."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-29",
+ "titulo_erail": "Train derailment, 29-11-17, Basel (Switzerland)",
+ "ubicacion_erail": "Basel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ch-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.546476,
+ "lng": 7.5889108,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Basel SBB",
+ "estacion": "Basel SBB"
+}

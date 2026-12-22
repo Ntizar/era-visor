@@ -1,0 +1,43 @@
+{
+ "id": "pt-md-pt-10-11-2014-ri2016-01-queda",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2014/PT 10.11.2014 RI2016_01_Queda.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Inv_20141110",
+ "titulo": "Caída de un pasajero a la vía en el apeadero de Algueirão-Mem Martins, el 10/11/2014",
+ "fecha_suceso": "2014-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Algueirão-Mem Martins",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Apeadero de Algueirão-Mem Martins"
+ },
+ "entidades": [
+  "CP - Comboios de Portugal, EPE",
+  "REFER - Rede Ferroviária Nacional"
+ ],
+ "resumen": "El 10 de noviembre de 2014, un pasajero cayó a la vía en el apeadero de Algueirão-Mem Martins. El suceso está relacionado con la apertura de puertas y una parada del tren fuera de la plataforma. La investigación identificó factores relacionados con el sistema de mando de puertas y la interacción hombre/máquina/organización. Se activaron operaciones de auxilio tras la caída.",
+ "causa_directa": null,
+ "causas_sistemicas": "Factores relacionados con el sistema de mando de puertas, la interacción hombre/máquina/organización y la parada del tren fuera de la plataforma.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-11-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 38.7978927,
+ "lng": -9.3399843,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Algueirão-Mem Martins",
+ "estacion": "Algueirão-Mem Martins"
+}

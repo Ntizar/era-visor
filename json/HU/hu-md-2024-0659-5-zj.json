@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2024-0659-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2024/2024-0659-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-0659-5",
+ "titulo": "Descarrilamiento del tren 25738-1 en la aguja n.º 1 de la estación de Ludas (Hungría), 24 de junio de 2024",
+ "fecha_suceso": "2024-06-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ludas",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aguja n.º 1, vía principal de paso II izquierda, estación de Ludas"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 24 de junio de 2024 a las 21:05, el tren n.º 25738-1, compuesto por 5 vehículos con autorización de circulación individual (2 coches motor y 3 coches secundarios) con destino a Szolnok para su renovación, descarriló en la aguja n.º 1 de la estación de Ludas y el tren se partió. Descarrilaron con un eje el coche motor clasificado como 2.º coche, con dos ejes el 3.er coche secundario y con un eje el 4.º coche secundario. Los vehículos descarrilados derribaron el señal de salida «V1» y dañaron la vía férrea a lo largo de unos 350 metros. Como consecuencia, 13 trenes se retrasaron un total de 56 minutos.",
+ "causa_directa": "Al coche motor que originó el descarrilamiento le faltaba el soporte de par original, sustituido por una solución provisional que se desprendió durante la circulación. El reductor de eje giró y, atascándose en una parte intermedia de la derivación, elevó el vehículo provocando el descarrilamiento.",
+ "causas_sistemicas": "El sistema de suministro de materiales de mantenimiento no proporcionó las piezas necesarias, obligando al personal de mantenimiento a recurrir a soluciones sustitutorias impropias. Además, la autorización de circulación del vehículo se emitió conforme a las instrucciones vigentes pero presentaba deficiencias en la seguridad de circulación, ya que la norma general no exigía verificar el estado del soporte de par motor.",
+ "recomendaciones": [
+  "BA2024-0659-5-01: El KBSZ recomienda la revisión del sistema de suministro de piezas de repuesto de MÁV Személyszállítási Zrt. desde el punto de vista de que sea capaz de garantizar la disponibilidad de las piezas necesarias en el momento oportuno. Destinatario: ÉKM Sección Principal de Autoridad Ferroviaria. Responsable de la implementación: MÁV Személyszállítási Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-06-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7240063,
+ "lng": 20.0955978,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ludas",
+ "estacion": "Ludas"
+}

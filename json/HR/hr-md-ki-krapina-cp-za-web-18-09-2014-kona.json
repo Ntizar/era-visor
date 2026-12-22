@@ -1,0 +1,50 @@
+{
+ "id": "hr-md-ki-krapina-cp-za-web-18-09-2014-kona",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/KI_Krapina_ŽCP_za_web____18_09_2014_kona&.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-15-57",
+ "titulo": "Colisión de un tren de mercancías con un vehículo en el cruce ferroviario-carretero de Krapina, Croacia",
+ "fecha_suceso": "2014-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Krapina",
+  "provincia": "condado de Krapina-Zagorje",
+  "pk": null,
+  "linea": "Krapina - Celje",
+  "texto": "Paso a nivel ferroviario-carretero (ŽCP) en el cruce de las calles Bregovita e Ivan Rendić (D206)"
+ },
+ "entidades": [
+  "HŽ Infrastruktura",
+  "HŽ Putnički prijevoz",
+  "Hrvatske ceste d.o.o.",
+  "Saponia"
+ ],
+ "resumen": "Un vehículo motorizado de mercancías de la empresa Saponia cruzó el paso a nivel ferroviario-carretero (ŽCP) de Krapina cuando el dispositivo de señalización indicaba el paso de un tren, colisionando con el tren de pasajeros número 3123 procedente de Đurmanec. El impacto giró el vehículo 90° hacia la izquierda y derramó sustancias peligrosas (ácidos y álcalis) sobre la calzada. El conductor del vehículo fue desplazado varios metros. El tren se detuvo inmediatamente después del ŽCP y fue remolcado hasta la estación de Krapina.",
+ "causa_directa": "El paso de un vehículo de mercancías por carretera a través del paso a nivel ferroviario-carretero durante la actividad del dispositivo de señalización que prohibía el paso de vehículos por el ŽCP.",
+ "causas_sistemicas": "Señalización luminosa de tráfico confusa y complicada en el ŽCP; configuración específica del terreno y de la carretera que pudo distraer la atención del conductor del vehículo de la señalización luminosa; mala visibilidad del ŽCP para el maquinista del tren procedente de Đurmanec; el agente de tráfico ferroviario no puede ver el estado del tráfico rodado en el ŽCP desde la oficina de tráfico.",
+ "recomendaciones": [
+  "SP1/14: Hrvatske Ceste d.o.o. debería desplazar la señal de tráfico que informa sobre la aproximación a un cruce, para que los usuarios del ŽCP puedan ver también el dispositivo de seguridad y señalización.",
+  "SP2/14: HŽ Infrastruktura d.o.o. y Hrvatske Ceste d.o.o. deberían reprogramar y coordinar los dispositivos de señalización luminosa para que, al activarse la señal de paso del tren, se encienda una luz amarilla intermitente.",
+  "SP3/14: Hrvatske Ceste d.o.o. y la Sección de Tráfico e Infraestructura Comunal del condado de Krapina-Zagorje deberían determinar la longitud máxima de vehículos que pueden pasar por el cruce y definir rutas alternativas para vehículos de más de 14 m.",
+  "SP1/15: HŽ Infrastruktura d.o.o. debería instalar en el ŽCP un dispositivo automático de cierre del tráfico por carretera (barreras semiautomáticas)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.1595046,
+ "lng": 15.872071,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krapina",
+ "estacion": "Krapina"
+}

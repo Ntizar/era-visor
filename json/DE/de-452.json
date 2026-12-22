@@ -1,0 +1,44 @@
+{
+ "id": "de-452",
+ "pais": "DE",
+ "erail_id": "DE-452",
+ "md_es": "md-es/DE/2008/Untersuchungsbericht Landrueckentunnel_26042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de tren seguida de descarrilamiento en el túnel de Landrücken el 26.04.2008",
+ "fecha_suceso": "2008-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "251,325",
+  "linea": null,
+  "texto": "Portal norte del túnel de Landrücken, pk 251,325"
+ },
+ "entidades": [
+  "Deutsche Bahn AG",
+  "Eisenbahn-Bundesamt"
+ ],
+ "resumen": "El ICE 885, en viaje desde Hamburgo hasta Múnich, chocó a 210 km/h contra un rebaño de ovejas (20–30 animales) en el portal norte del túnel de Landrücken, pk 251,325. El vehículo líder descarriló y chocó contra la hoja de aguja del desvío 602 adyacente. De los 148 ocupantes, 21 resultaron gravemente heridos y 17 con heridas leves. Los daños materiales ascendieron a aproximadamente 10.320.000 €.",
+ "causa_directa": "El impacto contra un rebaño de ovejas provocó el descarrilamiento del cabezal motor del ICE 885. Las posibles causas incluyen la acción directa de las ovejas sobre el cabezal motor (9–13 ovejas bastarían para provocar una descarga completa de las ruedas), piezas dañadas atascadas entre cadáveres y vía, o una combinación de ambas.",
+ "causas_sistemicas": "Las ovejas pudieron acceder a la zona de vía por ausencia de valla perimetral o vallado parcial en la línea. Se detectaron deficiencias constructivas y organizativas en el concepto de seguridad del túnel (puertas de evacuación no accesibles desde el exterior, defectos en esclusas contra incendios). La gestión de emergencias presentó contradicciones en la solicitud e intervención de trenes de rescate. La señalización de vías de evacuación y martillos de emergencia era insuficiente tras el fallo del alumbrado.",
+ "recomendaciones": [
+  "Examinar si puede prescindirse de la valla de protección de la vía o tramos de vía, o si otras medidas pueden evitar acontecimientos análogos, para aumentar la seguridad contra descarrilamientos en tráfico de alta velocidad.",
+  "Examen y optimización de la visibilidad de las vías de evacuación y del equipo de emergencia en los vagones.",
+  "Revisión de la norma Ril 123 en lo relativo al módulo 123.150 de rescate por terceros, estableciendo una delimitación clara de competencias del gestor de emergencias / centro de mando de emergencias / mando de intervención.",
+  "Examen del reglamento operativo en lo relativo a la conducta del personal de explotación en caso de colisión con ganado.",
+  "Nuevas instrucciones y formación periódica del personal de rescate competente sobre instalaciones y dispositivos técnicos de seguridad, así como planificación y realización de ejercicios de rescate en túneles."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-26",
+ "titulo_erail": "Trains collision with an obstacle, 26/04/2008, Strecke: Hannover - Würzburg; Landrückentunnel; südlich von Fulda Itinerary: Hanover - Würzburg; ,Landrückentunnel, south of Fulda (Germany)",
+ "ubicacion_erail": "Strecke: Hannover - Würzburg; Landrückentunnel; südlich von Fulda Itinerary: Hanover - Würzburg; ,Landrückentunnel, south of Fulda",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

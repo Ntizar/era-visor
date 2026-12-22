@@ -1,0 +1,42 @@
+{
+ "id": "gb-md-shrewsbury-25-2014-16012014",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2014/Shrewsbury_25_2014_16012014.md",
+ "modelo": "qwen4-max",
+ "expediente": "25/2014",
+ "titulo": "Colisión de un tren de pasajeros con un carrito de soldador en el paso a nivel de Bridgeway, cerca de Shrewsbury",
+ "fecha_suceso": "2014-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "28 millas 35 cadenas",
+  "linea": "Crewe–Shrewsbury",
+  "texto": "Paso a nivel trabajado por el usuario de Bridgeway (UWC), pk 28 millas 35 cadenas desde Crewe South Junction, unas cuatro millas (6,4 km) al noreste de Shrewsbury; vía principal ascendente (sentido hacia Shrewsbury)"
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva Trains Wales"
+ ],
+ "resumen": "Alrededor de las 23:58 h del 16 de enero de 2014, el tren de pasajeros 1J76 (servicio de las 22:36 h de Manchester Piccadilly a Shrewsbury, unidad diésel clase 175 de tres coches) chocó a unos 85 mph (137 km/h) con un carrito de soldador colocado sobre la vía en el paso a nivel trabajado por el usuario de Bridgeway. Un trabajador de vía que estaba cargando herramientas en el carrito saltó a un lado segundos antes del impacto y sufrió lesiones leves; el maquinista, el revisor y el único pasajero resultaron ilesos. El tren sufrió daños importantes en la parte delantera y en el equipo del subchasis, incluido el depósito de combustible, que se rompió, y el carrito quedó destruido; el tren se detuvo en menos de 0,5 millas (0,8 km). El carrito se había colocado en una vía no bloqueada porque el COSS había bloqueado la vía opuesta siguiendo el consejo del soldador, inducido a error por la documentación de los arreglos de seguridad del trabajo. El grupo de tres trabajadores fue trasladado de vuelta al depósito de Shrewsbury unas cuatro horas después del accidente.",
+ "causa_directa": "El carrito de soldador fue colocado sobre una vía que no había sido bloqueada para la circulación normal de trenes; el COSS había bloqueado la vía opuesta por consejo del soldador, quien fue inducido a error por la presentación de la información en la documentación del sistema seguro de trabajo (SSOWP).",
+ "causas_sistemicas": "El soldador advirtió después que el trabajo se realizaba en la vía no bloqueada pero colocó igualmente el carrito suponiendo que no circularían trenes por los trabajos de ingeniería en otra zona; el COSS no supervisaba directamente a los trabajadores. Decisiones previas de planificación y dotación de personal, la ausencia de información relevante sobre la ubicación del trabajo en la documentación, deficiencias en la gestión de la competencia (Assessment in The Line) en la Unidad de Entrega de Mantenimiento de Shrewsbury —incluida la situación del COSS en cesión y tras una baja prolongada— y la falta de comprensión del esquema de señalización bidireccional contribuyeron a una toma de decisiones deficiente. También fueron deficientes los arreglos de bienestar de los trabajadores tras el accidente.",
+ "recomendaciones": [
+  "Network Rail: en su proyecto de planificación y ejecución de trabajo seguro, revisar los arreglos y la redacción de los nuevos paquetes de permisos para bloqueos de vías paralelas, de modo que la documentación SSOWP sea simple y clara sobre en qué vía se trabajará y que las designaciones de bloqueo «de trabajo» y «paralelo» se verifiquen durante su elaboración.",
+  "Network Rail: revisar las prácticas y procesos de planificación de trabajos en la Unidad de Mantenimiento de Shrewsbury y optimizar la distribución de información a planificadores y trabajadores de vía (carga de trabajo y recursos, información disponible para elaborar y verificar el SSOWP, prácticas locales sobre bloqueos de líneas paralelas y designación de líneas «en servicio»), y determinar si estas cuestiones afectan a otras unidades de mantenimiento.",
+  "Network Rail: como parte de la revisión de Assessment in The Line, aclarar los acuerdos de gestión del personal cedido respecto a la responsabilidad sobre competencias y conocimientos, y revisar los criterios de formación de actualización tras ausencias prolongadas, especialmente cuando hayan cambiado patrones de trabajo, prácticas o infraestructura."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Las velocidades y ubicaciones se expresan en unidades imperiales según la práctica ferroviaria británica; las millas se miden desde Crewe South Junction. La línea fue reseñalizada en octubre de 2013 con señales bidireccionales y contadores de ejes, controladas desde el puesto Shrewsbury North del Centro de Operaciones Ferroviarias de Gales en Cardiff. La RAIB identificó además tres lecciones aprendidas.",
+ "fecha": "2014-01-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

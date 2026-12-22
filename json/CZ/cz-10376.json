@@ -1,0 +1,41 @@
+{
+ "id": "cz-10376",
+ "pais": "CZ",
+ "erail_id": "CZ-10376",
+ "md_es": "md-es/CZ/2023/cz-10376 - final_report_cervenka_stepanov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-500/2023/DI",
+ "titulo": "Colisión del tren R 895 con un árbol arrancado sobre la vía entre las estaciones de Štěpánov y Červenka (República Checa)",
+ "fecha_suceso": "2023-02-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "69,426",
+  "linea": "tramo entre las estaciones de Štěpánov y Červenka",
+  "texto": "vía de circulación n.º 1, pk 69,426, entre las estaciones de Štěpánov y Červenka"
+ },
+ "entidades": [
+  "Správa železnic",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de febrero de 2023 a las 19:22 h, el tren de pasajeros de larga distancia R 895 colisionó con un árbol adulto arrancado que cae sobre ambas vías de circulación en el pk 69,426 entre las estaciones de Štěpánov y Červenka. El árbol, con pudrición interna no detectable visualmente, crecía en la franja de protección de la vía y su copa asimétrica dirigía la caída hacia la vía. No hubo daños personales; el daño material ascendió a 768 074 CZK.",
+ "causa_directa": "Alteración de la sección pasante de ambas vías por un obstáculo – un árbol arrancado con pudrición interna no detectable mediante inspección visual, con copa asimétrica y carga unilateral dirigida sobre la vía, combinado con la no detección, evaluación ni eliminación de la arboleda en la franja de protección de la vía como fuente de amenaza.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Ministerio de Agricultura de la República Checa: asegurar la modificación de la Ley forestal (Ley núm. 289/1995 Sb.) para incluir los bosques situados en la franja de protección del ferrocarril en la categoría «bosques de especial destinación», permitiendo solo el cultivo de especies arbóreas que no invadan la sección libre de la vía.",
+  "Al Ministerio de Transporte de la República Checa y a la Autoridad Ferroviaria: entablar negociaciones con el Ministerio de Agricultura y demás órganos de administración forestal para que, hasta la aplicación de la recomendación anterior, incluyan por iniciativa propia las masas forestales en la franja de protección ferroviaria en la categoría «bosques de especial destinación»."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-02-13",
+ "titulo_erail": "Trains collision with an obstacle, 13-02-23, open line between Červenka and Štěpánov stations (Czech Republic) ",
+ "ubicacion_erail": "open line between between Štěpánov and Červenka stations",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

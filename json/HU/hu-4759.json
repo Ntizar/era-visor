@@ -1,0 +1,45 @@
+{
+ "id": "hu-4759",
+ "pais": "HU",
+ "erail_id": "HU-4759",
+ "md_es": "md-es/HU/2015/HU 07.04.2015 2015-0315-5_zarojel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0315-5",
+ "titulo": "Descarrilamiento de tren en la estación de Jánoshegy (Ferrocarril Infantil Széchenyi-hegy, Hungría)",
+ "fecha_suceso": "2015-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Jánoshegy",
+  "provincia": null,
+  "pk": "48-47",
+  "linea": "Hűvösvölgy–Széchenyihegy (Ferrocarril Infantil Széchenyi-hegy, vía estrecha)",
+  "texto": "junto a la señal de entrada al lado del punto final de la estación de Jánoshegy, entre los PK 48-47, sección mixta en el lado occidental de János-hegy"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 7 de abril de 2015, la locomotora Mk45.2002 de un tren regional de pasajeros con destino a Széchenyihegy desde Hűvösvölgy descarriló junto a la señal de entrada de la estación de Jánoshegy, en el Ferrocarril Infantil Széchenyi-hegy de MÁV Zrt. Tras el descarrilamiento, la locomotora avanzó unos 25 metros y se inclinó aproximadamente 45 grados hacia la ladera de la montaña. No hubo heridos graves ni fallecidos; los daños fueron leves. La línea estuvo excluida de circulación durante 24 horas y 9 minutos, cancelándose 22 trenes.",
+ "causa_directa": "La carga sobre la rueda crítica de la locomotora era inferior a la esperada, combinada con un error de dirección del encaje que provocó un ángulo de ataque grande y una gran necesidad de fuerza de guiado, junto con una fricción elevada entre raíl y pestaña de rodadura con superficies fuertemente ásperas.",
+ "causas_sistemicas": "El mantenimiento de la vía férrea se basa en normas obsoletas (instrucción D.56., creada hace 54 años), incompletas y excesivamente estrictas, con una organización de mantenimiento compleja y recursos limitados. La lubricación de raíles y pestañas de rodadura no está resuelta desde la modernización de los vehículos. En radios de curva pequeños está instalado un sistema de raíl pesado (48 kg/m), lo que aumenta el riesgo de errores de dirección.",
+ "recomendaciones": [
+  "BA2015-0315-5-01: La KBSZ propone a la Autoridad Nacional de Transporte que, ante el operador de la red ferroviaria, inicie la renovación de la instrucción D.56., incluyendo límites de medida permisivos justificados y proporcionales a los riesgos de seguridad, para que la supervisión de la vía pase a estar regulada de forma ejecutable con condiciones técnicas objetivas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-04-07",
+ "titulo_erail": "Train derailment, 07-04-15, Jánoshegy (Hungary)",
+ "ubicacion_erail": "Jánoshegy",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5148926,
+ "lng": 18.9508991,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jánoshegy",
+ "estacion": "Jánoshegy"
+}

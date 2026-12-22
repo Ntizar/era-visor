@@ -1,0 +1,44 @@
+{
+ "id": "cz-320",
+ "pais": "CZ",
+ "erail_id": "CZ-320",
+ "md_es": "md-es/CZ/2007/CZ-320 - Investigation_report-01092007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-33/2007/ÚI4",
+ "titulo": "Colisión de los trenes de viajeros Os 18003 y Os 18032 en vía libre entre Vodňany y Bavorov, línea Číčenice – Volary",
+ "fecha_suceso": "2007-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bavorov",
+  "provincia": null,
+  "pk": "9,915",
+  "linea": "Číčenice – Volary",
+  "texto": "vía libre entre las estaciones de Bavorov y Vodňany, pk 9,915"
+ },
+ "entidades": [
+  "ČD, a. s."
+ ],
+ "resumen": "El 1 de septiembre de 2007 a las 08:10 se produjo la colisión del tren de viajeros Os 18003 con el tren Os 18032 en vía libre entre las estaciones de Bavorov y Vodňany, en la línea regional Číčenice – Volary (pk 9,915). El maquinista del tren Os 18003 salió de la estación de cruce de Bavorov sin comunicar su llegada al despachador de tráfico ni obtener su consentimiento, infringiendo el reglamento de circulación. Como resultado hubo 13 heridos (7 graves) y un coste material de 137 145 CZK.",
+ "causa_directa": "Salida no autorizada del tren Os 18003 desde la estación de cruce de Bavorov sin el consentimiento del despachador de tráfico que dirigía el servicio, infringiendo lo dispuesto en el apartado 4 del artículo 19 del decreto n.º 173/1995 Coll.",
+ "causas_sistemicas": "Incumplimiento del decreto n.º 1995 por parte del maquinista. La línea presentaba un sistema de gestión simplificada del tráfico sin dispositivos técnicos que impidieran la salida no autorizada de trenes, habiéndose producido ya un accidente similar en 2004 con la misma causa.",
+ "recomendaciones": [
+  "A los propietarios de infraestructura, gestores de infraestructura y operadores de transporte ferroviario: instalar dispositivos técnicos de señalización en las líneas con gestión simplificada del tráfico (artículo 19 del decreto n.º 173/1995 Sb.), preferentemente en la línea Číčenice – Volary, que eliminen la posible falla del factor humano y eviten salidas no autorizadas de trenes sin consentimiento del despachador director."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 7,
+ "notas": null,
+ "fecha": "2007-09-01",
+ "titulo_erail": "Trains collision, 01/09/2007, Single track of regional line between stations Bavorov and Vodnany (km 9.915) (Czech Republic)",
+ "ubicacion_erail": "Single track of regional line between stations Bavorov and Vodnany (km 9.915)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1264045,
+ "lng": 14.0839422,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bavorov",
+ "estacion": "Bavorov"
+}

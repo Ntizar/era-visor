@@ -1,0 +1,37 @@
+{
+ "id": "cz-5703",
+ "pais": "CZ",
+ "erail_id": "CZ-5703",
+ "md_es": "md-es/CZ/2018/CZ 29.06.2018 20190213_DPP_Karlovo_nam.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2367/2018/DI",
+ "titulo": "Colisión del tranvía de la línea n.º 16 con el tranvía de la línea n.º 22 entre las paradas de Štěpánská y Karlovo náměstí en Praga",
+ "fecha_suceso": "2018-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Praga",
+  "pk": null,
+  "linea": "tramo entre paradas Štěpánská – Karlovo náměstí",
+  "texto": "Vía de tranvía en la calle Ječná, delante de la intersección de la calle Ječná con la plaza Karlovo náměstí, distrito municipal de Praga 2, sentido desde la plaza I. P. Pavlova"
+ },
+ "entidades": [
+  "Dopravní podnik hlavního města Prahy"
+ ],
+ "resumen": "El 29 de junio de 2018 a las 12:39 h se produjo la colisión de dos trenes de tranvía en la vía del gestor DPP, antes de la intersección de la calle Ječná y la plaza Karlovo náměstí en Praga. El segundo tren de tranvía (línea n.º 22) embistió al primero (línea n.º 16), que estaba detenido ante el semáforo de señalización zonal, a una velocidad de aproximadamente 26 km/h. Resultaron 25 heridos y daños por un importe total de 44 000 000 Kč. No se detectó avería técnica en ninguno de los vehículos.",
+ "causa_directa": "No adaptación de la conducción a las condiciones de visibilidad, al peso, a las propiedades de conducción y de frenado del tranvía por parte del conductor del tranvía de la línea n.º 16, orden 20.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del transportista para la circulación entre dos trenes que circulan uno detrás de otro, o también para la circulación tras vehículos no ferroviarios.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-29",
+ "titulo_erail": "Trains collision, 29-06-18, Praha, between Å tepánská and Karlovo námestí tram stops (Czech Republic)",
+ "ubicacion_erail": "Praha, between Å tepánská and Karlovo námestí tram stops",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

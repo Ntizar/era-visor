@@ -1,0 +1,49 @@
+{
+ "id": "pl-10106",
+ "pais": "PL",
+ "erail_id": "PL-10106",
+ "md_es": "md-es/PL/2021/PL-10106 - Report PKBWK 4 2022 - EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2022",
+ "titulo": "Colisión tren-vehículo en paso a nivel de cat. C pk 7.585 línea 409 Szczecin Gumieńce – Tantow, Polonia",
+ "fecha_suceso": "2021-07-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Szczecin",
+  "pk": "7.585",
+  "linea": "409 Szczecin Gumieńce – Frontera Estatal (Tantow)",
+  "texto": "Vía n.º 1, paso a nivel de categoría C en el pk 7.585, área del gestor de infraestructura PKP PLK S.A., Zakład Linii Kolejowych en Szczecin"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "DB Regio AG",
+  "POLREGIO Sp zoo"
+ ],
+ "resumen": "El 29 de julio de 2021 a las 06:15, un vehículo de carretera embistió por un tren en el paso a nivel de categoría C situado en el pk 7.585 de la línea 409 Szczecin Gumieńce – Frontera Estatal (Tantow). El conductor del vehículo, al salir de una carretera de cantera que se incorporaba a la carretera distrital inmediatamente delante del paso a nivel, no detuvo el vehículo pese a las señales de los semáforos (dos luces rojas intermitentes alternas) y entró en el paso a nivel directamente delante del tren entrante. El material rodante y la infraestructura ferroviaria estaban técnicamente en buen estado y no contribuyeron al accidente.",
+ "causa_directa": "El comportamiento del conductor del vehículo de carretera al entrar en el paso a nivel directamente delante del tren entrante, ignorando las señales de los semáforos (dos luces rojas intermitentes alternas), fue considerado factor causal del suceso.",
+ "causas_sistemicas": "Condiciones ambientales significativas: incorporación de la carretera de la cantera a la carretera distrital a solo 13 m del raíl más externo; desnivel pronunciado entre ambas carreteras; escasa visibilidad por vegetación; deslumbramiento solar matinal. Además, tres accidentes previos en este mismo paso a nivel entre 2010 y 2020 indicaban su carácter especialmente peligroso.",
+ "recomendaciones": [
+  "Alcalde del municipio de Kołbaskowo: implementar medidas para eliminar la conexión actual entre la carretera distrital n.º 3492Z y el acceso a la cantera mediante construcción de nueva carretera (proyecto P-872/2017).",
+  "Administrador de la carretera distrital: hasta eliminar la conexión actual, elaborar e introducir nueva organización del tráfico en el área del acceso al paso a nivel que garantice mejora de la seguridad vial.",
+  "Gestor de infraestructura PKP PLK S.A.: emprender acciones destinadas a aumentar la categoría de este paso a nivel en el pk 7.585 para mejorar la seguridad.",
+  "Gestores de infraestructura: adoptar medidas para establecer mecanismos de implementación de conclusiones y recomendaciones de comprobaciones diagnósticas en pasos a nivel ferroviarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-29",
+ "titulo_erail": "Level crossing accident, 29/7/2021, plain line section Szczecin Gumieńce - Tantow(Country Border), km 7,585 line 409 at 6:15",
+ "ubicacion_erail": "plain line section Szczecin Gumieńce - Tantow(Country Border), km 7,585 line 409",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3980503,
+ "lng": 14.4976133,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szczecin Gumieńce",
+ "estacion": "Szczecin Gumieńce"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "pl-10093",
+ "pais": "PL",
+ "erail_id": "PL-10093",
+ "md_es": "md-es/PL/2020/PL-10093 - Raport_PKBWK_03_2022_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 03/2022",
+ "titulo": "Desprendimiento de vagón de soldadora de rieles y atropello de vehículo vía-carretera en línea 285, tramo Świdnica Kraszowice – Jedlina Zdrój",
+ "fecha_suceso": "2020-04-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "60,885",
+  "linea": "285 Wrocław Główny – Świdnica Przedmieście",
+  "texto": "Tramo Świdnica Kraszowice – Jedlina Zdrój, vía nº 1, pendiente de aproximadamente 11‰"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "DOLKOM Sp. z o.o.",
+  "Dromosttor Polska Spółka z ograniczoną odpowiedzialnością Sp.k."
+ ],
+ "resumen": "El 30 de abril de 2020 a las 11:50, en el pk 60,885 de la línea 285, se produjo el desprendimiento del vagón técnico-económico con la soldadora de rieles estacionado en una pendiente de 11‰ sin freno automático aplicado, que colisionó con un vehículo mixto vía-carretera tipo ATLAS que se encontraba en la misma vía, atropellándolo. Los trabajos de soldadura de rieles se realizaban simultáneamente por dos trenes de trabajo en la misma vía sin coordinación ni comunicación mutua entre contratista y subcontratista. Se detectaron múltiples irregularidades, incluyendo consumo de alcohol por parte de un operador durante el horario laboral y discrepancias en las fichas de registro de trabajadores.",
+ "causa_directa": "El desprendimiento del conjunto (vagón técnico-económico con la soldadora de rieles) estacionado sin freno automático en una pendiente de 11‰, que colisionó con el vehículo mixto vía-carretera tipo ATLAS presente en la misma vía.",
+ "causas_sistemicas": "Falta de coordinación entre contratista y subcontratista para trabajos simultáneos en la misma vía; ausencia de comunicación radiofónica entre equipos pese a disponer de dispositivos; plantilla incompleta del equipo de operadores; incumplimiento de las disposiciones del DTR de la soldadora PRSM-4; falta de prueba de freno previa al inicio de los trabajos; dirección de soldadura que dejó la composición sin freno automático en el lado de la pendiente; supervisión inadecuada de la disciplina laboral; consumo de alcohol por un operador durante el horario laboral; discrepancias en fichas de registro de trabajadores.",
+ "recomendaciones": [
+  "Operadores de vehículos especiales: implantar recomendación nº 4 del Informe PKBWK/03/2020 sobre equipamiento con registrador a bordo de parámetros de circulación y adoptarán acciones para equipar dichos vehículos con registradores de imagen del campo de visión y trabajo.",
+  "Gestores de infraestructura autorizados: elaborar normas para la realización de trabajos en pendiente con vehículos especiales autopropulsados formando composición con otros vehículos sin tracción, con mecanismos de supervisión obligatorios.",
+  "Empresas de reparación y mantenimiento en infraestructura ferroviaria: implementar sistema de control de disciplina laboral, cumplimiento de normas e instrucciones, conducción, realización de trabajos y estado psicofísico de los trabajadores.",
+  "Gestores de infraestructura: los que no dispongan de normas sobre trabajos de máquinas en la misma vía simultáneamente elaborarán normas de comunicación mutua; los que ya dispongan de ellas realizarán cursos formativos recordatorios.",
+  "Gestores de infraestructura autorizados: al elaborar especificaciones de licitación tendrán en cuenta recomendaciones sobre equipamiento de máquinas de soldadura con registradores de parámetros y de imagen, y equipamiento de trabajadores con dispositivos de radiocomunicación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-04-30",
+ "titulo_erail": "Runaway, 30/4/2020, plain line section Świdnica Kraszewicze - Jedlina Zdrój, Poland",
+ "ubicacion_erail": "plain line section Świdnica Kraszewicze - Jedlina Zdrój",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "hu-6132",
+ "pais": "HU",
+ "erail_id": "HU-6132",
+ "md_es": "md-es/HU/2019/HU-6132_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-1330-5",
+ "titulo": "Paso de señal por efecto de frenado insuficiente en tren de mercancías en la estación de Szerencs (Hungría)",
+ "fecha_suceso": "2019-11-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Szerencs",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Señal de salida «V4» de la estación de Szerencs, sentido de marcha hacia vía sin salida. El tren se detuvo 193 m después de la señal."
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MVÁ Kft."
+ ],
+ "resumen": "El 28 de noviembre de 2019, el tren de mercancías n.º 48403-2 salió de la estación de clasificación de Miskolc-Rendező con un efecto de frenado real de solo el 6 % (en lugar del 92 % indicado en la hoja de carga), ya que solo la locomotora y el primer vagón estaban conectados al sistema de frenado. Al aproximarse a la estación de Szerencs, el maquinista detectó la insuficiencia del frenado pero no aplicó inmediatamente la frenada rápida, perdiendo distancia valiosa. El tren pasó las señales de entrada y de salida «V4» (que indicaba «Alto») y se detuvo 193 m más allá. No hubo fallecidos ni heridos graves; gracias a la configuración de la red de vías, el tren quedó en una vía sin salida.",
+ "causa_directa": "En el conjunto del tren, solo la locomotora y el primer vagón estaban conectados al frenado, por lo que el efecto de frenado fue inadecuado (solo el 6 % de la masa total).",
+ "causas_sistemicas": "El revisor de vagones no realizó la prueba de freno conforme a las prescripciones y no percibió que de los 43 vagones solo uno frenaba. El maquinista no percibió la represurización anormalmente rápida del sistema de freno durante el acoplamiento y la prueba de freno. Tras la salida, no realizó una prueba de freno en línea. Cuando detectó la insuficiencia del frenado, no elevó inmediatamente a frenada rápida.",
+ "recomendaciones": [
+  "Que tanto el maquinista como el revisor de vagones sean conscientes de que la prueba de freno no debe realizarse de forma superficial o por rutina, prestando atención a señales visibles y audibles anormales.",
+  "Que el revisor de vagones realice la prueba de frenos con especial atención cuando sepa que hay vagones con partes mecánicas de freno con mayor dificultad (p. ej. por sal transportada anteriormente).",
+  "Que el maquinista avise al revisor de vagones si el proceso de aplicación o liberación del freno se produce en una fracción del tiempo habitual.",
+  "Que se realice la prueba de freno en línea tras la salida para constatar definitivamente la insuficiente acción de frenado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-28",
+ "titulo_erail": "Spad, 28-11-19, Szerencs (Hungary)",
+ "ubicacion_erail": "Szerencs",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1557551,
+ "lng": 21.2147285,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szerencs",
+ "estacion": "Szerencs"
+}

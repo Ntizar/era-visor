@@ -1,0 +1,45 @@
+{
+ "id": "gb-md-140402-r082014-landslips-28062012",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2012/140402_R082014_Landslips_28062012.md",
+ "modelo": "qwen4-max",
+ "expediente": "08/2014",
+ "titulo": "Investigación de clase sobre seis desprendimientos de tierra en la infraestructura de Network Rail (junio 2012–febrero 2013)",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Seis emplazamientos: Loch Treig (cerca de Tulloch, línea de las Tierras Altas Occidentales entre Corrour y Tulloch), Falls of Cruachan (línea a Oban), Rosyth (cerca de Edimburgo), St Bees (Cumbria), Bargoed (Gales del Sur) y Hatfield Colliery (Yorkshire del Sur). En Loch Treig el descarrilamiento se produjo en la milla 75 y 55 eslabones, medida desde Craigendoran Junction."
+ },
+ "entidades": [
+  "Network Rail",
+  "RAIB",
+  "Office of Rail Regulation"
+ ],
+ "resumen": "La RAIB realizó una investigación de clase a raíz de seis desprendimientos de tierra que afectaron a la infraestructura de Network Rail entre junio de 2012 y febrero de 2013, en Loch Treig, Falls of Cruachan, Rosyth, St Bees, Bargoed y Hatfield Colliery. El suceso inicial fue el descarrilamiento, el 28 de junio de 2012 hacia las 19:05, de una locomotora clase 66 y cinco vagones del tren de mercancías 6S45 (North Blyth–Fort William) al chocar con los escombros de un desprendimiento junto a Loch Treig; no hubo heridos, pero tres vagones volcaron y la locomotora descendió parte de la pendiente hacia el lago. Los desprendimientos se debieron a lluvias intensas, drenaje ausente o ineficaz y actividades realizadas o no realizadas en terrenos colindantes, y en varios casos los trenes circulaban sin precauciones especiales pese a existir un riesgo significativo. La investigación detectó deficiencias en la gestión del riesgo procedente de la tierra colindante, en el uso de la información de los exámenes de obras de tierra y en la respuesta a condiciones meteorológicas adversas. Durante la investigación Network Rail introdujo un nuevo proceso que considera la saturación del terreno y las posibles consecuencias de un desprendimiento.",
+ "causa_directa": "Los desprendimientos fueron provocados por precipitaciones relativamente intensas combinadas con drenaje ausente o ineficaz y con actividades realizadas, o no realizadas, en la tierra colindante al ferrocarril. En Loch Treig, el desprendimiento se originó unos 35 metros cuesta arriba del límite del ferrocarril por acumulación de agua en una zona de valle poco profundo encharcada que inestabilizó el suelo.",
+ "causas_sistemicas": "Muchas obras de tierra de Network Rail se construyeron con pendientes más pronunciadas que las admisibles con criterios modernos y el programa de mejora continua no alcanzará esos criterios en un futuro previsible. Información clave aportada por el personal que examina las obras de tierra no se tiene en cuenta en las evaluaciones (especialmente en taludes clasificados como marginales o utilizables por los algoritmos SSHI y RSHI); falta claridad sobre quién debe realizar comprobaciones visuales de los riesgos en terrenos colindantes entre exámenes con intervalos de hasta diez años; el proceso de recopilación de información sobre la tierra colindante es difícil de aplicar y normalmente no se sigue. El proceso de gestión del riesgo por meteorología adversa se basaba solo en previsiones de lluvia intensa y en la probabilidad de fallo, sin considerar la saturación del terreno ni las consecuencias.",
+ "recomendaciones": [
+  "Network Rail: mejorar la gestión del riesgo de obras de tierra y drenaje procedente de la tierra colindante, obteniendo información de otras fuentes cuando los inspectores no puedan acceder, aprovechando la tecnología disponible para evaluar zonas con riesgo o movimientos del terreno, estableciendo un proceso sólido para identificar y responder a actividades en terrenos colindantes entre exámenes rutinarios y usando monitorización de precipitaciones en tiempo real para alertar de lluvias intensas no previstas.",
+  "Network Rail: revisar y mejorar sus procesos para dar la consideración debida a toda la información de seguridad aportada por inspectores e ingenieros de obras de tierra, incluida la relativa a taludes categorizados como marginales o utilizables por los algoritmos SSHI y RSHI.",
+  "Network Rail: implantar un proceso de recopilación y uso en tiempo real de información sobre lluvias o inundaciones muy inusuales, considerando centros de control de servicios de emergencia, otras organizaciones de transporte, informes del personal ferroviario y pluviómetros/sensores meteorológicos en tiempo real, según los distintos niveles de riesgo.",
+  "Network Rail: completar el desarrollo del sistema modificado de gestión de obras de tierra en tiempo adverso, actualizar normas y documentación formal e incluir un proceso de actualización rápida del registro «en riesgo» cuando aparezcan riesgos significativos.",
+  "Network Rail: formalizar el proceso para aplicar mitigación adicional cuando lluvias muy extremas hagan insuficiente la mitigación habitual de una alerta roja en obras de tierra del registro «en riesgo» o exista probabilidad significativa de desprendimientos en ubicaciones no incluidas en dicho registro."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de investigación de clase (no de un único accidente) publicado en abril de 2014; abarca seis sucesos con fechas distintas: 28/06/2012 (Loch Treig), 18/07/2012 (Falls of Cruachan y Rosyth), 30/08/2012 (St Bees), 30/01/2013 (Bargoed) y 11/02/2013 (Hatfield Colliery). Las recomendaciones se dirigen también a la Office of Rail Regulation a efectos del artículo 12 de las Railways (Accident Investigation and Reporting) Regulations 2005.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

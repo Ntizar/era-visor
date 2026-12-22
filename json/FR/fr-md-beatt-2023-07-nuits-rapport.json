@@ -1,0 +1,53 @@
+{
+ "id": "fr-md-beatt-2023-07-nuits-rapport",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2023/beatt_2023_07_nuits_rapport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2023-07",
+ "titulo": "Puesta en peligro de viajeros y servicios de socorro por avería del tren OSLO n.º 5 765 en Nuits (Yonne)",
+ "fecha_suceso": "2023-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nuits–sous-Ravières",
+  "provincia": "Yonne",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 1, a 1 000 m aguas arriba de la estación de Nuits–sous-Ravières, comuna de Nuits (89)"
+ },
+ "entidades": [
+  "OSLO",
+  "SNCF Réseau",
+  "SNCF Voyageurs"
+ ],
+ "resumen": "El 25 de junio de 2023 un tren de viajeros de la empresa ferroviaria OSLO procedente de París con destino a Lyon se detuvo por avería en la locomotora a 1 000 m de la estación de Nuits–sous-Ravières. La falta de climatización provocó temperaturas superiores a 40 °C a bordo, lo que generó malestar entre los 700 viajeros; hasta 400 bajaron y algunos requirieron atención médica. Bomberos y gendarmería intervinieron en zonas de influencia ferroviaria sin medidas de protección establecidas. La reanudación de circulaciones en vía 2 permitió el paso de tres trenes, poniendo en peligro los servicios de socorro y la evacuación en curso.",
+ "causa_directa": "Falta de rigor en el cumplimiento de las reglas definidas por la mayoría de los actores que gestionaron la situación de emergencia del tren en plena vía, tanto a distancia como en el terreno.",
+ "causas_sistemicas": "Fragilidad del diseño de la EF OSLO y su estrategia de gestión de emergencias; ilegitimidad de la intervención del personal de guardia TER BFC; incumplimiento de las reglas de gestión de crisis y compromisos de SNCF R y V; comportamientos individuales de gestores de crisis territoriales; marginación de agentes de circulación y regulador; documentación parcialmente adaptada; incumplimiento de la primera regla que salva del grupo SNCF; incumplimiento de las reglas de intervención en medio ferroviario por los servicios de socorro.",
+ "recomendaciones": [
+  "Revisar el diseño y la estrategia de gestión de situaciones de emergencia de la EF OSLO",
+  "Regularizar la intervención del personal de guardia TER BFC en emergencias de EF OSLO",
+  "Garantizar el cumplimiento de las reglas de gestión de crisis y los compromisos de SNCF R y SNCF V por niveles territoriales y nacionales",
+  "Corregir los comportamientos individuales de los gestores de crisis territoriales",
+  "Incorporar a los agentes de circulación y al regulador en el tratamiento de sucesos",
+  "Adaptar la documentación para tratar este tipo de sucesos",
+  "Asegurar el cumplimiento de la primera regla que salva del grupo SNCF",
+  "Imponer el respeto de las reglas de intervención en medio ferroviario por los servicios de socorro"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se detectaron además puntos de fragilidad relativos al certificado de seguridad único de la EF OSLO, la misión «RO» de las EF, la organización del socorro y competencias de guardias EIC SNCF R, la ergonomía del documento DC 1503, los conocimientos de los intervinientes SNCF R/V/OSLO y la presencia del alcalde en zonas de influencia ferroviaria, dando lugar a invitaciones adicionales.",
+ "fecha": "2023-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.729326,
+ "lng": 4.2116895,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nuits sous Ravières",
+ "estacion": "Nuits sous Ravières"
+}

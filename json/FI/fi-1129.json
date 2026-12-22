@@ -1,0 +1,47 @@
+{
+ "id": "fi-1129",
+ "pais": "FI",
+ "erail_id": "FI-1129",
+ "md_es": "md-es/FI/2011/FI 02.02.2011 C01_2011R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C1/2011R",
+ "titulo": "Colisión de trenes de mercancías en Nurmes el 2.2.2011",
+ "fecha_suceso": "2011-02-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Nurmes",
+  "provincia": null,
+  "pk": null,
+  "linea": "Joensuu–Kontiomäki",
+  "texto": "A dos kilómetros de la estación de Nurmes en dirección a Lieksa"
+ },
+ "entidades": [
+  "Liikennevirasto",
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 2 de febrero de 2011 a las 11:55, dos trenes de mercancías colisionaron a dos kilómetros de la estación de Nurmes en dirección a Lieksa. El tren de mercancías 4713 se detuvo en la señal de entrada de Nurmes debido a una avería de aislamiento en la vía. El regulador de tráfico, creyendo erróneamente que el tren ya había llegado a la estación, utilizó órdenes de emergencia para liberar la ruta y habilitó la salida del tren 4720, que colisionó con el tren detenido en la misma vía.",
+ "causa_directa": "La anulación de los enclavamientos relacionados con la seguridad del aparato de enclavamiento permitió que dos trenes fueran conducidos a la misma vía.",
+ "causas_sistemicas": "La avería de aislamiento, la frecuencia de uso de órdenes críticas (comandos de emergencia), la localización inadecuada del tren y la comunicación insuficiente entre el regulador de tráfico y el maquinista contribuyeron al accidente. El regulador aparentemente ya había situado mentalmente el tren 4713 en la estación y no comprendió que aún se encontraba en la señal de entrada.",
+ "recomendaciones": [
+  "[S304] Al personal de regulación del tráfico se le debe impartir formación y ejercicios periódicos, centrándose especialmente en identificar los peligros relacionados con las situaciones de interferencia y en utilizar procedimientos de seguridad predefinidos. Destinatario: Liikennevirasto (vía Autoridad de Seguridad del Transporte).",
+  "[S305] En la gestión de la seguridad debe prestarse especial atención a la exactitud de la comunicación, a la forma prescrita y a la precisión de la localización de los trenes. Destinatarios: Liikennevirasto y VR-Yhtymä Oy (vía Autoridad de Seguridad del Transporte).",
+  "[S306] En todas las secciones de conteo de ejes, la condición para la puesta a cero de emergencia debería ser que, desde algún punto de conteo de ejes relacionado con la sección de vía en cuestión, se hayan contado por última vez ejes hacia el exterior. Destinatario: Liikennevirasto (vía Autoridad de Seguridad del Transporte)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-02-02",
+ "titulo_erail": "Trains collision, 02-02-11, Nurmes, Joensuu - Kontiomäki section of line (Finland)",
+ "ubicacion_erail": "Nurmes, Joensuu - Kontiomäki section of line",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.5410403,
+ "lng": 29.1374208,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nurmes",
+ "estacion": "Nurmes"
+}

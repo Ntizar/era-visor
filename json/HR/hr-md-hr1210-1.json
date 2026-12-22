@@ -1,0 +1,38 @@
+{
+ "id": "hr-md-hr1210-1",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2017/HR1210~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-18-49",
+ "titulo": "Descarrilamiento de vagones de mercancías destinados a la baja durante maniobras en la estación de clasificación de Zagreb",
+ "fecha_suceso": "2017-10-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Zagreb Ranžirni",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía S-52, punto de aguda 340, estación de clasificación de Zagreb"
+ },
+ "entidades": [
+  "HŽ Cargo d.o.o.",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 12 de octubre de 2017, durante unas maniobras en la estación de clasificación de Zagreb (Zagreb Ranžirni), un tren de maniobras compuesto por una locomotora y seis vagones de mercancías vacíos descarriló el vagón n.º 41 78 9003 048-5 de la serie Uckk-z destinado a la baja, en la vía S-52 y en el punto de aguda 340. El sexto vagón se desacopló y continuó moviéndose libremente unos 90 metros más allá del vagón descarrilado. No hubo víctimas mortales ni daños materiales significativos en los vehículos, aunque sí daños menores en la infraestructura.",
+ "causa_directa": "Descarrilamiento del quinto vagón de dos ejes en la dirección de empuje del tren de maniobras, sobre una sección de la vía S-52 con durmiente podrido y desgaste visible del riel izquierdo.",
+ "causas_sistemicas": "Desgaste de las piezas de la infraestructura de la vía S-52; velocidad de circulación del tren de maniobras; señalización TV-1 incompletamente emitida en los vagones con avería; realización incorrecta del procedimiento de enganche de los vagones; intercambio deficiente de información entre el despachador de trenes y la unidad de maniobras; no contratación del servicio del trabajador TPV antes de realizar la maniobra; ausencia de plan de mantenimiento de la vía de la estación de Zagreb Ranžirni.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no emitió recomendaciones de seguridad para esta siniestralidad. HŽ Infrastruktura publicó durante la investigación el Reglamento de Circulación HŽI-2 con procesos mejorados para maniobras.",
+ "fecha": "2017-10-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

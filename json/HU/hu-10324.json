@@ -1,0 +1,45 @@
+{
+ "id": "hu-10324",
+ "pais": "HU",
+ "erail_id": "HU-10324",
+ "md_es": "md-es/HU/2022/HU-10324 - 2022-1184-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-1184-5",
+ "titulo": "Descarrilamiento de la locomotora del tren n.º 14879 en Kaposvár, Hungría",
+ "fecha_suceso": "2022-10-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kaposvár",
+  "provincia": null,
+  "pk": "297+98",
+  "linea": null,
+  "texto": "Perfil 297+98, vía en servicio, primer eje en el sentido de la marcha, saliendo de la estación de Kaposvár"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Train Hungary Magánvasút Kft."
+ ],
+ "resumen": "El 21 de octubre de 2022 a las 2:57, la locomotora del tren n.º 14879 que salía de la estación de Kaposvár descarriló en el perfil 297+98, con el primer eje en el sentido de la marcha. El descarrilamiento se produjo al pasar la locomotora sobre una deformación plana de la vía que superaba el límite de retirada del servicio. No hubo lesiones personales. La investigación determinó que existía un defecto de subestructura en el lugar del accidente que desde hacía tiempo causaba el fracaso sistemático de las intervenciones de corrección de geometría de vía.",
+ "causa_directa": "En el lugar del accidente había en la vía una deformación plana que superaba el límite de medida de retirada del servicio, sobre la que al pasar la locomotora se produjo el descarrilamiento.",
+ "causas_sistemicas": "El operador de la red ferroviaria (MÁV Zrt.) no dispone de un concepto para la eliminación de casi 500 km de vía con defectos de infraestructura inferior a escala nacional; la reparación de la subestructura solo se realiza de forma casuística, lo que a nivel de red no permite la eliminación a largo plazo de los defectos. Además, la carga por eje de la locomotora implicada no era adecuada y la locomotora no debería haber circulado.",
+ "recomendaciones": [
+  "BA2022-1184-5-01: El KBSZ propone que la MÁV Zrt. elabore y implemente un concepto ejecutable para la eliminación de los defectos de subestructura en su red. Destinatario: ÉKM Vasúti Hatósági Főosztály. Responsable de la implementación: MÁV Zrt."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-10-21",
+ "titulo_erail": "Train derailment at Kaposvár station on 21/10/2022",
+ "ubicacion_erail": "Kaposvár",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3526761,
+ "lng": 17.7948926,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaposvár",
+ "estacion": "Kaposvár"
+}

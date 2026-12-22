@@ -1,0 +1,43 @@
+{
+ "id": "de-4698",
+ "pais": "DE",
+ "erail_id": "DE-4698",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht-02.12.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-12/002-3323",
+ "titulo": "Descarrilamiento de tres vagones del tren DGS 99659 en la aguja 56 de la estación de Borna (b Leipzig)",
+ "fecha_suceso": "2014-12-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Borna (b Leipzig)",
+  "provincia": null,
+  "pk": "7830",
+  "linea": null,
+  "texto": "Vía 1, entrada en la señal Zs 1, aguja 56"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Heavy Haul Power International GmbH"
+ ],
+ "resumen": "El 2 de diciembre de 2014 a las 19:43 h descarrilaron tres vagones del tren de mercancías DGS 99659 al entrar en la señal Zs 1 de la estación de Borna (b Leipzig). El jefe de maniobras, debido a una avería en el puesto de mando electromecánico que impidió accionar la ruta R1, tuvo que hacer entrar al tren bajo señal Zs 1. Durante la preparación de la salida de un tren de pasajeros situado en la vía 2, conmutó accidentalmente la aguja 56 en lugar de la 55, situando la aguja bajo los últimos vagones del tren ya en marcha. Los daños materiales ascendieron a unos 410.000 euros y el maquinista resultó levemente herido.",
+ "causa_directa": "El jefe de maniobras conmutó accidentalmente la aguja 56 en lugar de la aguja 55 mientras el tren DGS 99659 aún la recorría, provocando el descarrilamiento de los tres últimos vagones sobre la aguja conmutada bajo el vehículo.",
+ "causas_sistemicas": "La avería en el puesto de mando electromecánico obligó a actuar bajo señal Zs 1 sin bloqueo previo de la aguja 56. Se omitió el montaje de una tope auxiliar en el desvío 56, que habría impedido la conmutación accidental de la aguja bajo el tren. La señal Zs 1 fue accionada sin cumplir todas las condiciones previas necesarias.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2014-12-02",
+ "titulo_erail": "Level crossing accident, 02-12-14, Witten - Witten Annen Nord (Germany)",
+ "ubicacion_erail": "Witten - Witten Annen Nord",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1179769,
+ "lng": 12.4862191,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Borna (b Leipzig)",
+ "estacion": "Borna (b Leipzig)"
+}

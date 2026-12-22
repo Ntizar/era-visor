@@ -1,0 +1,47 @@
+{
+ "id": "cz-2492",
+ "pais": "CZ",
+ "erail_id": "CZ-2492",
+ "md_es": "md-es/CZ/2013/ZZ_Opava_zapad_Skrochovice_13072013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2141/2013/DI",
+ "titulo": "Colisión del tren Os 3561 con un camión en el paso a nivel P 7770 entre las estaciones Opava západ y Skrochovice",
+ "fecha_suceso": "2013-07-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Opava západ",
+  "provincia": null,
+  "pk": "110,525",
+  "linea": "Ostrava Svinov – Krnov",
+  "texto": "Vía de tráfico entre las estaciones ferroviarias Opava západ y Skrochovice, paso a nivel P 7770 en el pk 110,525"
+ },
+ "entidades": [
+  "Administración de la Vía Ferroviaria de Transporte (SŽDC, s. o.)",
+  "Ferrocarriles Checos (ČD, a. s.)"
+ ],
+ "resumen": "El 13 de julio de 2013 a las 5:56 h, el tren regional de pasajeros Os 3561 colisionó con un camión (tractor SCANIA R420 LA4x2 y semirremolque cisterna FELDBINDER 63.3 KIP) que había entrado indebidamente en el paso a nivel P 7770, situado entre las estaciones Opava západ y Skrochovice en la línea Ostrava Svinov – Krnov. Tras la colisión, la locomotora descarriló en todos sus ejes. El resultado fue de 6 heridos y daños materiales por un total de 3 623 683 Kč.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P 7770 en el momento en que se aproximaba a él el tren Os 3561, incumpliendo la advertencia del dispositivo de seguridad luminoso mediante dos luces rojas intermitentes alternas y el sonido intermitente de la campana.",
+ "causas_sistemicas": "No fueron detectadas por la Inspección Ferroviaria causas derivadas del marco normativo y del uso del sistema de seguridad. Se señala como deficiencia complementaria la no adopción por parte del gestor SŽDC de medidas propias para prevenir colisiones en pasos a nivel, pese a recomendaciones de seguridad previas.",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC, s. o.: aumentar el nivel de protección de los pasos a nivel luminosos sin barreras, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyecte e instale equipo de protección luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria (DÚ): adoptar una medida propia encaminada a garantizar la realización de la recomendación anterior también para el resto de gestores de infraestructura en la República Checa.",
+  "Al Ministerio de Transportes: adoptar sin demora las medidas necesarias para que las recomendaciones de seguridad n.º 877/2012/DI y la presente sean debidamente tenidas en cuenta y realizadas por la Autoridad Ferroviaria, excluyendo la posible doble interpretación del art. 25 apartado 2 de la Directiva 2004/49/CE en la legislación nacional."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-07-13",
+ "titulo_erail": "Level crossing accident, 13.7.2013, open line between Opava zapad - Skrochovice stations (Czech Republic)",
+ "ubicacion_erail": "open line between Opava zapad - Skrochovice stations",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9388079,
+ "lng": 17.8882326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Opava západ",
+ "estacion": "Opava západ"
+}

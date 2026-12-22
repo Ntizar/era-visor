@@ -1,0 +1,43 @@
+{
+ "id": "si-md-si-10870-final-report-med-postajama-polj-ane-in-slovenska-bi",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2018/si-10870 - final report, med postajama poljčane in slovenska bistrica, 23. 3. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-7/2018/7",
+ "titulo": "Colisión evitada entre trenes de mercancías 93785 y 45790 en vía única entre Poljčane y Slovenska Bistrica, Eslovenia",
+ "fecha_suceso": "2018-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poljčane / Slovenska Bistrica",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea principal n.º 30 Zidani Most - Šentilj d.m.",
+  "texto": "Tramo entre las estaciones de Poljčane y Slovenska Bistrica, vía derecha durante cierre de la vía izquierda por obras de renovación"
+ },
+ "entidades": [
+  "SŽ-Infrastruktura d.o.o.",
+  "SŽ-Tovorni promet d.o.o.",
+  "Rail Cargo Carrier Ljubljana",
+  "SŽ-VIT d.o.o."
+ ],
+ "resumen": "Durante el cierre de la vía izquierda entre las estaciones de Poljčane y Slovenska Bistrica, dos trenes de mercancías fueron despachados desde estaciones opuestas por la misma vía derecha con solo un minuto de diferencia: el tren 45790 desde Poljčane a las 13:32 y el tren 93785 desde Slovenska Bistrica a las 13:33. La colisión fue evitada gracias a la intervención del vigilante del grupo de trabajo, que advirtió al jefe de circulación de Slovenska Bistrica, y posterior orden del regulador de detener ambos trenes. El incidente se debió al incumplimiento de los protocolos de circulación en vía única por parte de los jefes de estación y a la falta de protección técnica para impedir salidas simultáneas en direcciones opuestas.",
+ "causa_directa": "Incumplimiento de los protocolos establecidos para la circulación de trenes por una línea de vía única por parte de los jefes de estación (agentes de circulación) de Poljčane y Slovenska Bistrica, que despacharon dos trenes en direcciones opuestas por la misma vía con un desfase de un minuto.",
+ "causas_sistemicas": "Organización de la gestión del tráfico por vía única sin protección técnica que impidiera la salida simultánea de trenes en direcciones opuestas. Órdenes deficientes del despachador de trenes de Maribor sobre cruces de trenes. Falta de experiencia del jefe de estación de Slovenska Bistrica. Fonogramas deficientes que no contenían números de tren ni estaciones, generando confusión.",
+ "recomendaciones": [
+  "Formar específicamente, antes de la implantación del cierre, a los trabajadores que participan en la gestión del tráfico en líneas de doble vía durante el periodo de cierre de una vía, sobre los protocolos reglamentarios de circulación de trenes entre estaciones con tráfico en vía única. Destinatario: SŽ-Infrastruktura d.o.o.",
+  "Mejorar el dispositivo de seguridad durante el tiempo que esté implantado el tráfico en vía única, de modo que exija una autorización direccional para la circulación de los trenes. Destinatario: SŽ-Infrastruktura d.o.o."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-03-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

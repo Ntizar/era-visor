@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2010-604-5-22122010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-604-5-22122010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-604-5",
+ "titulo": "Colisión entre tren de pasajeros n.º 782 y automóvil en paso a nivel AS 423 entre Kiskunhalas-Harkakötöny (Hungría)",
+ "fecha_suceso": "2010-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kiskunhalas-Harkakötöny",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel AS 423 protegido por semáforo, situado entre las estaciones de Kiskunhalas-Harkakötöny"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 22 de diciembre de 2010, el tren de pasajeros n.º 782 que viajaba de Baja a Kecskemét colisionó con un automóvil de matrícula italiana que entró en el paso a nivel AS 423, protegido por semáforo, situado entre las estaciones de Kiskunhalas-Harkakötöny, a pesar de la señal de parada del semáforo. El conductor del automóvil perdió la vida en el lugar. El coche motor sufrió daños leves y el vehículo de carretera quedó inutilizado. El paso a nivel funcionaba correctamente y el tren circulaba a la velocidad permitida.",
+ "causa_directa": "Factor humano del conductor del automóvil, quien ignoró la señal de parada del semáforo del paso a nivel y entró en la vía férrea.",
+ "causas_sistemicas": "Las señales de tráfico vial en la vía que atraviesa el paso a nivel estaban incompletas (faltaban dos señales de preaviso). El permiso médico de conducción del conductor del vehículo había caducado.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-12-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

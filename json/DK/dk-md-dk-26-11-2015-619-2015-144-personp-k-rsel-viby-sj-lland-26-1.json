@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-dk-26-11-2015-619-2015-144-personp-k-rsel-viby-sj-lland-26-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2015/DK 26.11.2015 619-2015-144 PersonpÃ¥kÃ¸rsel Viby SjÃ¦lland (26.11.2015).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619 2015 144",
+ "titulo": "Atropello mortal de persona que cruzaba las vías en la estación de Viby Sjælland, Dinamarca",
+ "fecha_suceso": "2015-11-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Viby",
+  "provincia": null,
+  "pk": "42,5",
+  "linea": "Roskilde–Ringsted",
+  "texto": "Tramo 1, pk 42,5 entre Roskilde y Ringsted, vía 1 en sentido a Roskilde (København H), paso a través de la estación"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El tren IC 56876 atropelló mortalmente a una persona que intentaba cruzar las vías en la estación de Viby. La persona, tras el paso del tren de mercancías GX 67972 desviado a la vía 2, se encontraba en la zona entre andenes y corrió a través de la vía 1 sin percatarse del tren que se aproximaba. El maquinista aplicó frenado de emergencia y sonó el silbato, pero la velocidad estimada en el momento del atropello era de 140 km/h. No está permitido cruzar las vías a nivel en la estación de Viby.",
+ "causa_directa": "Una persona cruzó ilegalmente la vía 1 de la estación de Viby sin percatarse del tren IC 56876 que se aproximaba, a pesar de existir señales de prohibición de cruce y un túnel de andén disponible para el paso subterráneo.",
+ "causas_sistemicas": "El acceso a la escalera del túnel de andén desde el andén de la vía 2 no está señalizado de forma especialmente clara, y las bajadas quedan enmascaradas por el seto antirruido instalado a lo largo del andén, lo que puede dificultar que los peatones encuentren el paso subterráneo disponible.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar ulteriores investigaciones al no conducirán a recomendaciones preventivas ni poner de manifiesto circunstancias de relevancia significativa para la seguridad ferroviaria.",
+ "fecha": "2015-11-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

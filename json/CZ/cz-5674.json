@@ -1,0 +1,46 @@
+{
+ "id": "cz-5674",
+ "pais": "CZ",
+ "erail_id": "CZ-5674",
+ "md_es": "md-es/CZ/2018/CZ 23.05.2018 20181116_Nova_Ves.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1839/2018/DI",
+ "titulo": "Colisión del tren regional Os 8709 con un camión en el paso a nivel P5588 de la estación Nová Ves nad Lužnicí",
+ "fecha_suceso": "2018-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Nová Ves nad Lužnicí",
+  "provincia": null,
+  "pk": "6,882",
+  "linea": "České Velenice – Veselí nad Lužnicí",
+  "texto": "Paso a nivel P5588, pk 6,882, ámbito de la estación de ferrocarril Nová Ves nad Lužnicí"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 23 de mayo de 2018, el tren regional de pasajeros Os 8709 colisionó con un camión (conjunto de circulación formado por tractor de semirremolques con semirremolque) en el paso a nivel P5588, situado en el pk 6,882 de la línea České Velenice – Veselí nad Lužnicí, en el ámbito de la estación de Nová Ves nad Lužnicí. El camión entró indebidamente en el paso a nivel pese a que el dispositivo de seguridad estaba emitiendo la advertencia lumínica y acústica, y el tren se aproximaba. El resultado fue una lesión y daños totales por 4 813 960 CZK.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P5588 en el momento en que se aproximaba el tren Os 8709 y se estaba emitiendo la advertencia lumínica y acústica por parte del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia lumínica y acústica del dispositivo de seguridad del paso a nivel por parte del conductor del camión; actuación del conductor del camión ante el paso a nivel sin la debida precaución. No se detectaron causas sistémicas adicionales.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida encaminada a garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria, de modo que en reconstrucciones y modernizaciones de líneas y pasos a nivel solo se proyectaran, instalaran y aprobaran dispositivos de seguridad luminosos complementados con barreras.",
+  "A la Autoridad Ferroviaria: adoptar una medida que garantice la dotación del paso a nivel P5588, actualmente protegido con dispositivo de seguridad luminoso, de barreras que reduzcan la probabilidad de que el conductor entre en el paso a nivel cuando no responda a la señalización luminosa del paso a nivel."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-05-23",
+ "titulo_erail": "Train derailment, 23-05-18, open line between Panský operating control point and MikuláÅ¡ovice dolní nádraÅ¾í station (Czech Republic)",
+ "ubicacion_erail": "open line between Panský operating control point and MikuláÅ¡ovice dolní nádraÅ¾í station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8118766,
+ "lng": 14.9228467,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nová Ves nad Lužnicí",
+ "estacion": "Nová Ves nad Lužnicí"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "uk-779",
+ "pais": "GB",
+ "erail_id": "UK-779",
+ "md_es": "md-es/UK/2009/100816_R132010_Great_Orme_15092009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13/2010",
+ "titulo": "Colisión de dos tranvías en el apartadero de la sección superior del Great Orme Tramway, Llandudno",
+ "fecha_suceso": "2009-09-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Conwy",
+  "pk": null,
+  "linea": "Great Orme Tramway – sección superior (Halfway–Summit)",
+  "texto": "Apartadero de la sección superior del Great Orme Tramway, entre las estaciones Halfway y Summit, Llandudno"
+ },
+ "entidades": [
+  "Great Orme Tramway",
+  "Consejo Municipal del Condado de Conwy"
+ ],
+ "resumen": "El 15 de septiembre de 2009, dos tranvías que circulaban en direcciones opuestas colisionaron en el apartadero de la sección superior del Great Orme Tramway. El tranvía 6 en ascenso tenía su bogie delantero correctamente dirigido a la vía norte, pero el bogie trasero fue desviado incorrectamente a la vía sur por el movimiento de las agujas inferiores bajo el vehículo, colocándose en la trayectoria del tranvía 7 en descenso. A pesar de la activación de los sistemas de frenado, los tranvías colisionaron. Una persona sufrió heridas leves.",
+ "causa_directa": "El movimiento de las agujas inferiores bajo el tranvía 6 dirigió su parte trasera hacia la trayectoria del tranvía 7, provocando la colisión.",
+ "causas_sistemicas": "La fuerza de retención del volante había sido reducida por desgaste y degradación de las agujas; las agujas carecían de bloqueo de agujas de avance; no existían procedimientos implantados para medir rutinariamente el estado de las agujas ni realizar acciones correctoras. Factores subyacentes: falta de evaluación de riesgos exhaustiva de las agujas y falta de auditorías competentes por parte del tranvía y del Council.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Consejo de Condado de Distrito de Conwy): Realizar una evaluación técnica competente de las agujas y los cruces del Great Orme Tramway, incluyendo análisis de modos de fallo y sus efectos, documentar los riesgos identificados e incorporar medidas de control (comprobaciones, mediciones, inspecciones, límites de geometría) en el sistema de gestión de seguridad.",
+  "Recomendación 2 (destinatario: Consejo de Condado de Distrito de Conwy): Asegurarse de que se realicen auditorías exhaustivas y competentes para identificar deficiencias asociadas con la operación y el mantenimiento del Tranvía, incluyendo comprobaciones del estado del equipo y supervisión de actividades laborales críticas para la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-15",
+ "titulo_erail": "Trains collision, 15/09/2009, Great Orme Tramway, Conway (United Kingdom)",
+ "ubicacion_erail": "Great Orme Tramway, Conway",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3935254,
+ "lng": -3.0230881,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Conway Park",
+ "estacion": "Conway Park"
+}

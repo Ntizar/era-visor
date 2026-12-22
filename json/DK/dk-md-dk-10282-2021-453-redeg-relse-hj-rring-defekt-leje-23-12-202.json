@@ -1,0 +1,45 @@
+{
+ "id": "dk-md-dk-10282-2021-453-redeg-relse-hj-rring-defekt-leje-23-12-202",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2021/DK-10282 - 2021-453 Redegørelse Hjørring defekt leje (23-12-2021).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-453",
+ "titulo": "Incendio por cojinete de eje defectuoso en tren Desiro en la estación de Hjørring, Dinamarca",
+ "fecha_suceso": "2021-12-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Hjørring",
+  "provincia": null,
+  "pk": null,
+  "linea": "Aalborg–Skagen",
+  "texto": "Vía 2, junto al andén, durante la permanencia del tren"
+ },
+ "entidades": [
+  "Nordjyske Jernbaner (NJ)",
+  "Banedanmark"
+ ],
+ "resumen": "Durante la parada del tren NP 1917 en la estación de Hjørring, un pasajero observó humo procedente del bogie delantero del último coche (DM506). El maquinista constató un pequeño incendio que extinguió con los medios del tren. Las investigaciones revelaron que el incendio fue causado por un fallo del cojinete de eje, probablemente debida a un aumento de la holgura axial y/o daños por cuerpos extraños tras una modificación técnica no documentada adecuadamente en los tornillos de la tapa de presión.",
+ "causa_directa": "El cojinete de eje probablemente falló como consecuencia de un aumento de la holgura axial y/o de daños causados por cuerpos extraños en el cojinete, derivado de un apriete insuficiente de los tornillos de la tapa de presión tras una modificación técnica no evaluada correctamente.",
+ "causas_sistemicas": "Manual de mantenimiento inadecuado para el trabajo realizado (no actualizado tras la modificación técnica de los tornillos); apriete insuficiente por falta de cálculos del par de apriete con el nuevo tipo de tornillo; instrucciones de mantenimiento en alemán que podían no ser comprensibles para el personal; ausencia de evaluación de significancia conforme al Reglamento (UE) nº 402/2013; falta de supervisión de modificaciones técnicas dentro del sistema de gestión de seguridad.",
+ "recomendaciones": [
+  "DK-2022 R 10: La Comisión de Investigación de Accidentes recomienda que la Autoridad de Transporte (Trafikstyrelsen) asegure que Nordjyske Jernbaner gestione las modificaciones de carácter técnico, operativo u organizativo a través de su sistema de gestión de la seguridad (SLS) y de conformidad con la legislación vigente, incluida la gestión de las modificaciones de los pernos de la tapa de presión en los trenes Desiro."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2021-12-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 57.4563721,
+ "lng": 9.9856433,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hjørring",
+ "estacion": "Hjørring"
+}

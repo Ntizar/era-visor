@@ -1,0 +1,45 @@
+{
+ "id": "cz-5480",
+ "pais": "CZ",
+ "erail_id": "CZ-5480",
+ "md_es": "md-es/CZ/2017/CZ 02.11.2017 20181031_Kostomlaty.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3980/2017/DI",
+ "titulo": "Colisión del tren Pn 53973 con el tren Pn 66021 y descarrilamiento en tramo de bloque automático antes de la señal 1S estación Kostomlaty nad Labem",
+ "fecha_suceso": "2017-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kostomlaty nad Labem",
+  "provincia": null,
+  "pk": "330,570",
+  "linea": "Nymburk hl. n. – Ústí nad Labem západ, tramo entre estaciones Kostomlaty nad Labem – Lysá nad Labem",
+  "texto": "Vía férrea de categoría de ámbito nacional, último tramo de vía del bloque automático antes de la señal de entrada 1S estación de Kostomlaty nad Labem"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 2 de noviembre de 2017 a las 23:55 h, el tren de mercancías Pn 53973 colisionó con el final del tren de mercancías Pn 66021 en un tramo de vía ocupado del bloqueo automático entre las estaciones Kostomlaty nad Labem y Lysá nad Labem, pk 330,570. Como consecuencia de la colisión se produjo el descarrilamiento de un vagón del tren Pn 66021. No hubo fallecidos ni heridos, con un daño total de 1 742 509 Kč. El maquinista del tren Pn 53973 no detuvo su tren al circular según condiciones de visibilidad por un tramo ocupado.",
+ "causa_directa": "No detención del tren Pn 53973 antes del final del tren Pn 66021 al circular según condiciones de visibilidad en un tramo de vía ocupado del bloqueo automático.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del transportista para circular según las condiciones de visibilidad por parte del maquinista del tren Pn 53973. Factor contribuyente: no actuación del maquinista del tren Pn 53973 de acuerdo con el repetidor de señales. Causa en el sistema de seguridad: no fue detectada por la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "Advertencia sobre el riesgo del uso de placas señaléticas rectangulares de final de tren con superficie reflectante de pintura (serie ČD 2003) por su desgaste rápido y reflectividad reducida; se propone al Drážní úřad que verifique la posibilidad de sustituir dichas placas por luces de final activas para aumentar la seguridad activa y prevenir colisiones por alcance."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-02",
+ "titulo_erail": "Trains collision, 02-11-17, Open line between Kostomlaty nad Labem and Lysá nad Labem stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Kostomlaty nad Labem and Lysá nad Labem stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1858903,
+ "lng": 14.9619222,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kostomlaty nad Labem",
+ "estacion": "Kostomlaty nad Labem"
+}

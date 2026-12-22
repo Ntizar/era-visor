@@ -1,0 +1,48 @@
+{
+ "id": "fr-5596",
+ "pais": "FR",
+ "erail_id": "FR-5596",
+ "md_es": "md-es/FR/2018/FR 14.01.2018 BEATT-2018-001 - Auxerre.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2018-01",
+ "titulo": "Colisión entre un TER y un vehículo ligero en el paso a nivel n.º 19 de Auxerre (Yonne)",
+ "fecha_suceso": "2018-01-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Auxerre Saint-Gervais",
+  "provincia": "Yonne",
+  "pk": null,
+  "linea": "Auxerre–Laroche-Migennes",
+  "texto": "Paso a nivel n.º 19 de la RN 77, cruce del caserío de Jonches, término municipal de Auxerre"
+ },
+ "entidades": [
+  "BEA-TT",
+  "SNCF"
+ ],
+ "resumen": "El 14 de enero de 2018 hacia las 17h34, un vehículo ligero que circulaba por la RN 77 se detuvo entre las semibarreras del paso a nivel n.º 19 de la línea de Auxerre a Laroche-Migennes. Durante la llegada de un TER procedente de la estación de Auxerre Saint-Gervais, el vehículo arrancó bruscamente marcha adelante y fue embestido por el tren. Los dos ocupantes del vehículo ligero fallecieron. Ninguno de los 54 pasajeros ni el revisor del TER resultó herido.",
+ "causa_directa": "Arranque súbito del vehículo ligero en marcha adelante durante la llegada del tren, cuando el vehículo estaba previamente detenido entre la vía férrea y la semibarrera sin invadir el gálibo de paso del tren.",
+ "causas_sistemicas": "La conversación telefónica mantenida por la conductora pudo perturbar su percepción de los eventos y su toma de decisiones. La visibilidad reducida sobre la vía férrea desde el espacio donde estaba detenido el vehículo contribuyó al accidente.",
+ "recomendaciones": [
+  "Invitación a la Delegación para la Seguridad Vial: reforzar acciones de comunicación sobre los peligros del uso del teléfono al volante, subrayando que el uso de dispositivo manos libres no reduce significativamente los riesgos.",
+  "Recomendación R1 dirigida a la Dirección General de Energía y Clima (DGEC): fomentar la publicación rápida del reglamento europeo que prevé el equipamiento de vehículos de turismo y utilitarios ligeros con registrador de datos de eventos.",
+  "Recomendación R1 (DGEC): promover ante instancias europeas la recopilación de parámetros de funcionamiento no solo de sistemas de seguridad sino también de otros equipos útiles para reconstruir accidentes.",
+  "Recomendación R1 (DGEC): promover ante instancias europeas la extensión a camiones pesados y vehículos de transporte público de la obligación de equipamiento con registrador de datos de eventos."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-01-14",
+ "titulo_erail": "Level crossing accident, 14-01-18, Auxerre (France)",
+ "ubicacion_erail": "Auxerre",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7976069,
+ "lng": 3.5855623,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Auxerre Saint-Gervais",
+ "estacion": "Auxerre Saint-Gervais"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "pl-md-pl-10193-report-07-2022-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2022/PL-10193 - Report 07 2022_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 07/2022",
+ "titulo": "Colisión entre tren y autobús en paso a nivel de cat. B en el km 437,386, tramo Warlubie - Laskowice Pomorskie",
+ "fecha_suceso": "2022-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Warlubie",
+  "provincia": null,
+  "pk": "437,386",
+  "linea": "131 Chorzów Batory - Tczew",
+  "texto": "Vía n.º 2, paso a nivel de categoría B en el km 437,386, tramo Warlubie - Laskowice Pomorskie"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 3 de febrero de 2022 a las 06:14 un autobús colisionó con un tren en el paso a nivel de categoría B situado en el km 437,386 de la línea 131, en el tramo Warlubie - Laskowice Pomorskie. El conductor del autobús no respetó las señales luminosas rojas intermitentes alternas y entró en el paso a nivel con las semibarreras cerrándose, quedando atrapado entre ellas al impactar el tren. El vehículo resultó gravemente dañado junto con elementos de la infraestructura. Se identificaron factores ambientales como la visibilidad reducida por una valla de hormigón, un árbol y una curva pronunciada que pudieron provocar estrés en el conductor.",
+ "causa_directa": "El conductor del vehículo terrestre incumplió las normas de tráfico al atravesar el paso a nivel ignorando dos luces rojas intermitentes alternas en las señales de tráfico, a pesar de que las semibarreras se estaban cerrando.",
+ "causas_sistemicas": "Factores ambientales contribuyentes: la valla de hormigón y una señal S-4 empotrada limitaban la anchura de salida a 2 metros; un árbol crecido a 11 metros delante del paso a nivel; curva pronunciada de la carretera inmediatamente después del paso a nivel. Estos factores pudieron provocar estrés en el conductor y llevarle a no abandonar el vehículo. También se detectó un incumplimiento del Procedimiento SMS-PR-03 de Gestión del Cambio en la evaluación de la significación del cambio técnico al reconstruir el paso a nivel de categoría A a B.",
+ "recomendaciones": [
+  "PKP PLK Departamento de Líneas Ferroviarias en Bydgoszcz reevaluará la significación del cambio considerando las condiciones locales en relación con la implementación de las recomendaciones posteriores al accidente.",
+  "PKP PLK Departamento de Líneas Ferroviarias en Bydgoszcz implementará las conclusiones incluidas en la Nota de la reunión del Equipo para la evaluación de la significación del cambio según el procedimiento SMS-PR-03 para la reconstrucción de pasos a nivel de cat. A a B en la línea 131 (km 344,021; 437,386; 440,762), en particular respecto a los monitores TVU en el panel de control de la estación de Warlubie.",
+  "El gestor vial elaborará un nuevo proyecto de organización del tráfico en el área del paso a nivel considerando las condiciones topográficas, de modo que los vehículos procedentes de la dirección de la aldea de Bąkowski Młyn tendrán prioridad para cruzar el paso a nivel.",
+  "Los gestores de infraestructura autorizados enfatizarán en campañas públicas la formación de comportamiento correcto cuando un vehículo terrestre se encuentre entre las barreras, incluyendo la necesidad de salir inmediatamente del vehículo o abandonarlo cuando esté dañado en el paso a nivel.",
+  "Los gestores de infraestructura autorizados harán obligatoria la evaluación de la significación del cambio en caso de cambio de categoría, reconstrucción o construcción de un nuevo paso a nivel o paso peatonal, teniendo en cuenta las condiciones locales existentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-02-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.5890777,
+ "lng": 18.6231618,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Warlubie",
+ "estacion": "Warlubie"
+}

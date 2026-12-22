@@ -1,0 +1,47 @@
+{
+ "id": "no-5945",
+ "pais": "NO",
+ "erail_id": "NO-5945",
+ "md_es": "md-es/NO/2019/NO-5945 - 2020-02 Filipstad.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2020/02",
+ "titulo": "Accidente personal con descarga eléctrica en patios de formación de trenes de Filipstad, Oslo (Noruega)",
+ "fecha_suceso": "2019-02-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Filipstad",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Patio de formación de trenes de Filipstad, zona de Strupen, junto al club juvenil de Ruseløkka y el puente Munkedamsbroen"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Norske Tog",
+  "Ruter As"
+ ],
+ "resumen": "El domingo 24 de febrero de 2019, tres adolescentes se introdujeron ilegalmente en la zona de vías del patio de formación de trenes de Filipstad a través de un agujero en la valla junto al club juvenil de Ruseløkka. Se dirigieron al paso subterráneo de Strupen, donde había dos trenes estacionados, y treparon a la cubierta de uno de ellos. Uno de los jóvenes entró en contacto con la línea de contacto y falleció; los otros dos resultaron gravemente heridos por descargas eléctricas.",
+ "causa_directa": "Tres adolescentes accedieron ilegalmente a la zona de vías a través de un agujero en la valla junto al muro del puente Munkedamsbroen, treparon a la cubierta de un tren estacionado y entraron en contacto con la línea de contacto eléctrica.",
+ "causas_sistemicas": "Un tramo de vallado de unos 30 metros junto a Ruseløkka no cumplía la normativa técnica de Bane NOR SF (altura mínima de 106 cm frente a los 180 cm requeridos). Faltaba señalización de «Prohibido el paso» en la zona desde Strupen hasta el club juvenil de Ruseløkka. Los trenes estacionados y el paso subterráneo habían permanecido sin supervisión durante mucho tiempo y eran utilizados como lugar de reunión por personas no deseadas.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2020/02T: Al Inspectorado Ferroviario del Estado (Norwegian Railway Authority) que solicite a Bane NOR SF, junto con los propietarios del material, que realice evaluaciones del riesgo de ascenso de terceros en los distintos tipos de material ferroviario en relación con el estacionamiento y la necesidad de inspección.",
+  "Recomendación JB n.º 2020/03T: Al Inspectorado Ferroviario del Estado (Norwegian Railway Authority) que solicite a Bane NOR SF que revise y garantice la correcta seguridad y señalización de todas las playas de maniobras."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 2,
+ "notas": null,
+ "fecha": "2019-02-24",
+ "titulo_erail": "Electric shock, 24-02-19, Filipstad (Norway)",
+ "ubicacion_erail": "Filipstad",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9111576,
+ "lng": 10.7140188,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Filipstad",
+ "estacion": "Filipstad"
+}

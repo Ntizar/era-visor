@@ -1,0 +1,47 @@
+{
+ "id": "no-10527",
+ "pais": "NO",
+ "erail_id": "NO-10527",
+ "md_es": "md-es/NO/2024/no-10527 - final report, 2025-01 ekebergbanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2025/01",
+ "titulo": "Remolque desbocado en la línea Ekebergbanen de Oslo, 12 de febrero de 2024",
+ "fecha_suceso": "2024-02-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ekebergparken",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Ekebergbanen",
+  "texto": "Desde la parada Ekebergparken cuesta abajo hacia el centro de Oslo, tramo con pendiente de hasta 70‰"
+ },
+ "entidades": [
+  "Sporveien Trikken AS",
+  "Sporveien AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 12 de febrero de 2024, un remolque sobre raíles de unas 7 toneladas comenzó a rodar de forma incontrolada cuesta abajo por la línea Ekebergbanen en dirección al centro de Oslo, mientras se le cargaba de grava. El remolque recorrió unos 200 metros y fue detenido por casualidad por un empleado de un subcontratista que condujo una excavadora hasta la vía. Nadie resultó herido, pero hubo daños materiales menores en la vía y en el vehículo. La investigación concluyó que varios factores contribuyeron al suceso, entre ellos una fuga de aceite en el sistema de frenos hidráulicos, evaluaciones de riesgo insuficientes, mantenimiento deficiente del remolque y falta de formación del personal.",
+ "causa_directa": "La potencia de frenado del remolque no era suficiente para mantenerlo con la carga frenado en la fuerte pendiente (hasta 70‰). Una fuga de aceite en el sistema de frenado hidráulico probablemente redujo gradualmente la potencia de frenado.",
+ "causas_sistemicas": "Las evaluaciones de riesgo del proyecto no abordaron el peligro de vehículos desbocados; no se establecieron barreras físicas para atender ese riesgo; mantenimiento deficiente del remolque y formación deficiente en su uso; el contratista no tenía procedimientos establecidos de revisión, mantenimiento ni formación; la gestión de proveedores de Sporveien Trikken no disponía de sistemas funcionales para verificar el cumplimiento de los requisitos de seguridad.",
+ "recomendaciones": [
+  "Recomendación 2025/01T: A la Autoridad Ferroviaria Noruega, que se asegure de que Sporveien Trikken AS dispone de sistemas de gestión de proveedores que funcionen en consonancia con las disposiciones del reglamento.",
+  "Recomendación 2025/02T: A la Autoridad Ferroviaria Noruega, que se asegure de que Sporveien Trikken AS dispone de sistemas que garanticen que los proveedores cuentan con los recursos y la competencia necesarios para garantizar la seguridad en el trabajo en y junto a las vías."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-02-12",
+ "titulo_erail": "Runaway, 12/2/2024, Ekeberg line",
+ "ubicacion_erail": "Ekeberg line",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.8978357,
+ "lng": 10.7594471,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ekebergparken",
+ "estacion": "Ekebergparken"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-2010-490-5-20102010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-490-5-20102010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-490-5",
+ "titulo": "Colisión entre tren de mercancías y camión en paso a nivel AS322 entre Délegyháza y Kiskunlacháza (línea 150)",
+ "fecha_suceso": "2010-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kiskunlacháza",
+  "provincia": null,
+  "pk": "322+85",
+  "linea": "línea n.º 150",
+  "texto": "Paso a nivel con semáforo AS322 entre las estaciones de Délegyháza y Kiskunlacháza, línea n.º 150"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 20 de octubre de 2010, el tren internacional rápido de mercancías n.º 40760-1 colisionó con un camión cargado de grava en el paso a nivel protegido por el semáforo AS322 entre las estaciones de Délegyháza y Kiskunlacháza. El conductor del camión ignoró la señal roja intermitente del paso a nivel y entró en el cruce. Como consecuencia, la locomotora V43-1054 y los dos primeros vagones descarrilaron; la locomotora quedó volcada sobre el talud y se dañaron la vía y la catenaria en aproximadamente 250 metros. El maquinista falleció en el lugar y el conductor del camión resultó herido grave.",
+ "causa_directa": "El conductor del camión ignoró la señal del paso a nivel con semáforos, que funcionaba correctamente y mostraba luz roja intermitente hacia la vía pública, y entró en el paso a nivel ferroviario. La causa se atribuye a un factor humano relacionado con el conductor del vehículo.",
+ "causas_sistemicas": "La señal del dispositivo de señalización luminosa era difícil de detectar desde la dirección de marcha del camión debido al trazado de la vía (pendiente y curva cerrada) y a la vegetación junto a la carretera. El triángulo de visibilidad reducido no estaba garantizado desde ninguna dirección debido a la altura y densidad de la vegetación.",
+ "recomendaciones": [
+  "BA2010-490-5-01A: A la Autoridad Nacional de Transporte (NKH) que examine el diseño del paso a nivel PK 322+85, incluida la detectabilidad del dispositivo de señalización luminosa, prestando especial atención a vehículos pesados, y adopte las medidas necesarias para que la señal sea observable durante un período más prolongado.",
+  "BA2010-490-5-02A: A la Autoridad Nacional de Transporte (NKH) que examine el diseño del paso a nivel PK 322+85 desde la perspectiva de la garantía del triángulo de visibilidad reducido y adopte las medidas necesarias para aumentar la detectabilidad mutua entre vehículos ferroviarios y de carretera."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1849642,
+ "lng": 19.0439836,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kiskunlacháza",
+ "estacion": "Kiskunlacháza"
+}

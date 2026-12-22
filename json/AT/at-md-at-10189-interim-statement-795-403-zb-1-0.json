@@ -1,0 +1,37 @@
+{
+ "id": "at-md-at-10189-interim-statement-795-403-zb-1-0",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2021/AT-10189 - Interim Statement- 795.403_ZB_1.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0.844.006",
+ "titulo": "Colisión del tren EK ZP Z 6809 con un turismo en el paso a nivel entre Hofstetten-Grünau y Rabenstein a.d. Pielach",
+ "fecha_suceso": "2021-11-26",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "20,280",
+  "linea": "Mariazellerbahn (tramo Mariazell–St. Pölten)",
+  "texto": "Paso a nivel protegido técnicamente mediante señales luminosas, punto kilométrico 20,280, entre Hofstetten-Grünau y Rabenstein a.d. Pielach"
+ },
+ "entidades": [
+  "Mariazellerbahn"
+ ],
+ "resumen": "El 26 de noviembre de 2021, a las 11:07 UTC+1, el tren Z 6809 de la Mariazellerbahn, que circulaba de Mariazell a St. Pölten, colisionó con un turismo en un paso a nivel situado entre Hofstetten-Grünau y Rabenstein a.d. Pielach. El turismo entró en el paso a nivel desde la izquierda poco antes de que pasara el tren, sin que se pudiera evitar la colisión. El conductor del turismo falleció en el lugar del suceso y el turismo quedó destruido totalmente; el vehículo de tracción y la infraestructura resultaron dañados.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe intermedio publicado el 25 de noviembre de 2022 por la Oficina Federal de Investigación de Seguridad de Austria. El informe provisional se encontraba en fase de finalización.",
+ "fecha": "2021-11-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

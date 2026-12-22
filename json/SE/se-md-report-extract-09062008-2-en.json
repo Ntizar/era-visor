@@ -1,0 +1,46 @@
+{
+ "id": "se-md-report-extract-09062008-2-en",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/Report-extract_09062008-2-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2009:05",
+ "titulo": "Casi accidente entre tren de viajeros 7343 y tren de mercancías 9450 en el tramo Hillared – Limmared (Suecia)",
+ "fecha_suceso": "2008-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "casi_colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Hillared – Limmared",
+  "texto": "Tramo de vía entre Hillared y Limmared, Suecia"
+ },
+ "entidades": [
+  "Agencia Sueca de Transportes",
+  "Administración Sueca de Ferrocarriles"
+ ],
+ "resumen": "El 9 de junio de 2008 se produjo un casi accidente entre el tren de viajeros 7343 y el tren de mercancías 9450 en el tramo Hillared – Limmared. El despachador de trenes de larga distancia, sobrecargado por numerosas interrupciones y centrado en un fallo de puntos en Lekarekulle, autorizó al tren de viajeros 7343 a rebasar una señal en stop hacia Limmared sin comprobar que el tramo estaba ocupado por el tren de mercancías 9450. Los maquinistas divisaron sus respectivos trenes al salir de una curva y se detuvieron a unos 238 metros de distancia.",
+ "causa_directa": "No se realizaron las comprobaciones suficientes para garantizar que el tramo de vía entre Hillared y Limmared estaba libre de trenes antes de autorizar al tren 7343 a salir a la vía.",
+ "causas_sistemicas": "El despachador utilizó los sistemas técnicos del centro de gestión de la vía para comprobaciones y decisiones de seguridad no previstas para ello, bajo estrés. El sistema de seguimiento no detectó deficiencias de manera suficientemente exhaustiva. No se habían realizado análisis de riesgos documentados sobre las consecuencias derivadas de la introducción de nuevos sistemas técnicos o instalaciones en el centro de gestión de la vía.",
+ "recomendaciones": [
+  "A la Administración Sueca de Ferrocarriles: revisar qué área de supervisión debe tener un despachador de trenes de larga distancia desde el punto de vista de la seguridad del tráfico, de modo que pueda controlar el área incluso en caso de interrupciones (R1).",
+  "A la Administración Sueca de Ferrocarriles: revisar los sistemas de los que dispone un despachador de trenes y que afectan a su capacidad para tomar decisiones importantes para la seguridad del tráfico (R2).",
+  "A la Administración Sueca de Ferrocarriles: adoptar medidas para mejorar la capacidad del personal para mantener la atención mientras realiza labores de supervisión (R3).",
+  "A la Administración Sueca de Ferrocarriles: crear un sistema de monitorización donde las deficiencias y debilidades entre los despachadores de trenes puedan detectarse mejor, por ejemplo mediante simulación y formación en diversos escenarios (R4).",
+  "Actualizar la BV-FS 2000:4 de modo que se evalúen tanto las capacidades físicas como mentales antes de que las personas vuelvan a desempeñar funciones de seguridad (R5).",
+  "Al gestor de la infraestructura: revisar y mejorar las aplicaciones y disposiciones para cumplir los requisitos de la BV-FS 2000:4 y garantizar que se sigan sus propias normas y rutinas (R6).",
+  "Revisar las normas para rebasar una señal que no muestre «proceder», con el objetivo de introducir barreras más seguras (R7)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

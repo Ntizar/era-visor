@@ -1,0 +1,48 @@
+{
+ "id": "uk-528",
+ "pais": "GB",
+ "erail_id": "UK-528",
+ "md_es": "md-es/UK/2008/081223_R272008_MoorLane_16042008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "27/2008",
+ "titulo": "Accidente mortal de un peatón en el paso a nivel de peatones de Moor Lane, Staines, Surrey",
+ "fecha_suceso": "2008-04-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Surrey",
+  "pk": "20 millas 19 cadenas",
+  "linea": "Staines – Windsor",
+  "texto": "Paso a nivel de peatones de Moor Lane, cerca de Staines, entre las estaciones de Staines y Wraysbury"
+ },
+ "entidades": [
+  "Network Rail",
+  "South West Trains"
+ ],
+ "resumen": "Un tren de pasajeros procedente de London (Waterloo) con destino a Windsor & Eton atropelló y causó la muerte de una peatón (Sra. Mansell) en el paso a nivel de peatones de Moor Lane, cerca de Staines, Surrey. La mujer resbaló sobre la superficie de madera del paso a nivel y cayó al suelo, sin poder levantarse a tiempo para evitar ser alcanzada por el tren, que circulaba a unos 52 mph (84 km/h). El suceso ocurrió aproximadamente a las 08:10 horas del 16 de abril de 2008.",
+ "causa_directa": "La Sra. Mansell cayó al suelo en el paso a nivel y no pudo evitar ser alcanzada por el tren que se aproximaba.",
+ "causas_sistemicas": "Los procesos de evaluación de riesgos operados para los pasos a nivel peatonales por Railtrack y Network Rail no identificaron el riesgo de resbalón sobre una superficie de madera y, como resultado, no se proporcionó una superficie antideslizante en el paso a nivel. Además, la dificultad para cerrar el paso a nivel y su consiguiente disponibilidad continua para los miembros del público como camino peatonal.",
+ "recomendaciones": [
+  "Recomendación 1: Network Rail debe evaluar el riesgo para los usuarios derivado de superficies resbaladizas en todos los pasos a nivel peatonales, de vía pecuaria y de uso por los propios usuarios, y adoptar medidas apropiadas como la provisión de una superficie antideslizante.",
+  "Recomendación 2: Network Rail debe revisar la operación del sistema informático 'Ellipse' y los procesos asociados para la gestión de órdenes de trabajo, asegurándose de que existen controles apropiados para evitar el cierre prematuro o inadvertido de órdenes de trabajo.",
+  "Recomendación 3: Network Rail debe revisar el documento NR/SP/OPS/100 para proporcionar mejor orientación a los evaluadores de riesgos en los pasos a nivel sobre qué nivel de mejora puede considerarse razonablemente practicable.",
+  "Recomendación 4: Network Rail debe revisar la orientación que da al personal que inspecciona los pasos a nivel, asegurándose de que se enfatice adecuadamente la importancia de la posición y distribución correctas de las señales de advertencia."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-04-16",
+ "titulo_erail": "Level crossing accident, 16/04/2008, Level Crossing accident at Moor Lane footpath crossing, Staines (United Kingdom)",
+ "ubicacion_erail": "Level Crossing accident at Moor Lane footpath crossing, Staines",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4322535,
+ "lng": -0.5023182,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Staines",
+ "estacion": "Staines"
+}

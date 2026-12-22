@@ -1,0 +1,47 @@
+{
+ "id": "it-10351",
+ "pais": "IT",
+ "erail_id": "IT-10351",
+ "md_es": "md-es/IT/2022/IT-10351 - Relazione finale_Iseo_10-12-2022_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10351",
+ "titulo": "Descarrilamiento del tren n.º 969 de TRENORD en la estación de Iseo, línea Brescia – Iseo – Edolo, el 10/12/2022",
+ "fecha_suceso": "2022-12-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Iseo",
+  "provincia": "BS (Breccia)",
+  "pk": "25+550",
+  "linea": "Brescia – Iseo – Edolo",
+  "texto": "Itinerario de salida del tercer vía de la estación de Iseo en dirección a Brescia, hasta el punto de cruce n.º 5"
+ },
+ "entidades": [
+  "TRENORD",
+  "FERROVIENORD"
+ ],
+ "resumen": "El 10 de diciembre de 2022, a las 16:35 h aproximadamente, el tren regional de pasajeros n.º 969 de TRENORD, compuesto por el ATR 125.105 y constituido por dos semitrenes, salió del tercer vía de la estación de Iseo con señal regular dispuesta a vía libre en dirección a Brescia, pero descarriló en el itinerario de salida en el PK 25+550 aproximadamente. La causa directa se atribuyó al estado de degradación de la madera de las traviesas y al mal estado de los pernos de fijación de los raíles. Como factor concausal se señaló la falta de puntualidad en las actividades de mantenimiento de la infraestructura por parte del gestor FERROVIENORD.",
+ "causa_directa": "Estado de degradación de la madera de las traviesas en la vía 3 desde la estación de Iseo en dirección a Brescia hasta el punto de cruce n.º 5, junto con el estado de los elementos de fijación (pernos) de los raíles a las traviesas, que presentaban desajuste parcial y podían retirarse a mano.",
+ "causas_sistemicas": "Falta de puntualidad en las actividades de mantenimiento realizadas por el Gestor de la infraestructura (FERROVIENORD). Presumible inadecuación e incompletitud del Módulo M 7.5-01 S («Informe de inspección de la vía a pie») del Sistema Integrado de Gestión de FERROVIENORD, que no permitía proponer plazos diferenciados ni prioridades de intervención según la criticidad detectada. No cumplimentación completa del módulo por parte del Responsable del servicio, sin evidenciarse Acciones, Órdenes de Trabajo o Avisos. Ausencia de imágenes o elementos multimedia que respaldaran la inspección. La auditoría ANSFISA de octubre 2021 ya había detectado cotas con niveles de atención e intervención en puntos de fuga de la estación de Iseo sin acciones correctivas suficientes.",
+ "recomendaciones": [
+  "Recomendación IT-10351-01: Se recomienda a ANSFISA que impulse a FERROVIENORD a revisar la estructura del módulo en papel del «Informe de inspección de la vía a pie», introduciendo intervalos temporales diferenciados (bimestrales o trimestrales) para las intervenciones según la criticidad detectada, y que dentro de dichos intervalos se identifiquen y adopten medidas de mitigación para garantizar la seguridad de la circulación.",
+  "Recomendación IT-10351-02: Se recomienda a ANSFISA que impulse a FERROVIENORD a supervisar y verificar la completitud de la información introducida por el Responsable en el módulo del «Informe de inspección de la vía a pie» en relación con posibles Acciones, Órdenes de Trabajo o Avisos para dar seguimiento a las criticidades detectadas. Se valorará extender la recomendación a otros tipos de inspección y/o mantenimiento.",
+  "Recomendación IT-10351-03: Se recomienda a ANSFISA que impulse a FERROVIENORD a organizar y realizar las inspecciones de la vía mediante herramientas informáticas (aplicaciones web en tablet u otros dispositivos portátiles) en lugar de módulos en papel, permitiendo geolocalizar la información y añadir elementos multimedia como imágenes o vídeos. La Agencia valorará si extender la recomendación a otros Gestores."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-12-10",
+ "titulo_erail": "Train derailment, 10/12/2022, Iseo (Brescia)",
+ "ubicacion_erail": "Iseo (Brescia)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.6566182,
+ "lng": 10.0502561,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Iseo",
+ "estacion": "Iseo"
+}

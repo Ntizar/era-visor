@@ -1,0 +1,45 @@
+{
+ "id": "fi-507",
+ "pais": "FI",
+ "erail_id": "FI-507",
+ "md_es": "md-es/FI/2008/FI 25.06.2008 b32008r_tutkintaselostus Copy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B3/2008R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en el paso a nivel de Huikuri, Viinijärvi, Liperi (Finlandia)",
+ "fecha_suceso": "2008-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Liperi",
+  "pk": null,
+  "linea": "Joensuu–Pieksämäki",
+  "texto": "Paso a nivel sin vigilancia de Huikuri, Viinijärvi, Liperi; carretera Huikurin viljelystie, a 26 m de una carretera principal"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 25 de junio de 2008 a las 16:22:50, en el paso a nivel sin vigilancia de Huikuri en Viinijärvi, Liperi, un ciclomotor de escúter colisionó con un autobús ferroviario Dm12 (tren regional 784) en trayecto desde Joensuu hasta Pieksämäki. El conductor del ciclomotor perdió la vida y el ciclomotor quedó totalmente destruido. El personal y los pasajeros del tren no resultaron heridos. Los daños en el autobús ferroviario ascendieron a 1 400 €.",
+ "causa_directa": "El conductor del ciclomotor entró en el paso a nivel sin detenerse. Es probable que no percibiera en absoluto el autobús de vía férrea que se aproximaba, o lo percibiera demasiado tarde.",
+ "causas_sistemicas": "El paso a nivel se situaba junto a una carretera principal con tráfico intenso; el paso a nivel carecía de dispositivos de aviso activo; la atención del conductor estaba centrada en mantenerse en pie al cambiar el firme de la carretera; el autobús de vía férrea se aproximaba a 120 km/h y es silencioso y de coloración neutra, lo que dificulta su detección.",
+ "recomendaciones": [
+  "S263: Eliminar el paso a nivel sin vigilancia de Huikuri. Reducir el número de pasos a nivel en la zona y equipar los restantes con instalaciones de aviso activas.",
+  "S230 (reiterada de B2/2007R): El dispositivo de despeje de obstáculos (rastrillo para ganado) del autobús de rieles Dm12 debería diseñarse de forma que sea de una sola pieza o que las piezas adicionales estén fijadas suficientemente bien."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-06-25",
+ "titulo_erail": "Level crossing accident, 25-06-08, Liperi, Viinijärvi, Huikuri agricultural road / Huikuri level crossing, unprotected (Finland)",
+ "ubicacion_erail": "Liperi, Viinijärvi, Huikuri agricultural road / Huikuri level crossing, unprotected",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 62.6416761,
+ "lng": 29.2371447,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Viinijärvi",
+ "estacion": "Viinijärvi"
+}

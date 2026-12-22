@@ -1,0 +1,48 @@
+{
+ "id": "si-md-preserje-final-report-ang-160109",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/Preserje_Final_report_ANG-160109.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-7/2009/15",
+ "titulo": "Expedición del tren de pasajeros n.º 2630 a una vía bloqueada desde la estación de Preserje hasta Borovnica",
+ "fecha_suceso": "2009-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Preserje",
+  "provincia": null,
+  "pk": "580,650",
+  "linea": "Preserje – Borovnica – Verd",
+  "texto": "Salida del tren n.º 2630 por la vía n.º 2 (dos) de la estación de Preserje hacia la vía izquierda bloqueada en dirección a Borovnica"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "Sekcija za elektro energetika Pivka",
+  "Sekcija za vodenje prometa Postojna"
+ ],
+ "resumen": "El 16 de enero de 2009, el controlador de tráfico de la estación de Preserje despachó el tren local de pasajeros n.º 2630 por la vía izquierda bloqueada entre las estaciones Preserje y Borovnica. El bloqueo se debió a que el pantógrafo del tren n.º 2600 había dañado la red eléctrica al salir por la lateral B de Borovnica. Además, ese día había una avería en la señal de salida IS-22 y la señal de maniobra PS-5D de Preserje, lo que obligaba a expedir autorización por escrito. La ruta de salida no fue establecida ni protegida correctamente, y el jefe de circulación movió la aguja n.º 6 justo antes de la aproximación del tren, creando una fuerte probabilidad de descarrilamiento. El tren se detuvo frente a la aguja n.º 7 sin consecuencias graves, aunque bajo circunstancias ligeramente diferentes podría haberse producido un accidente grave.",
+ "causa_directa": "La ruta de salida no establecida y sin protección para el tren n.º 2630 desde la vía n.º 2 de la estación de Preserje, lo que permitió que fuera despachado hacia la vía izquierda bloqueada.",
+ "causas_sistemicas": "El jefe de circulación carecía de experiencia laboral y habilidades organizativas suficientes para manejar situaciones de emergencia. No existía un programa de formación práctica para jefes de circulación. Los protocolos de gestión del tráfico para situaciones excepcionales no estaban definidos con suficiente detalle ni centralizados. Los procedimientos de cruce en líneas de doble vía no estaban suficientemente claros en las Reglas de Tráfico. Los relojes de los distintos dispositivos no estaban sincronizados.",
+ "recomendaciones": [
+  "El personal ferroviario directivo responsable de la gestión del tráfico debe recibir formación continua centrada en la gestión del tráfico en situaciones excepcionales, como bloqueos inesperados y previstos y fallos de enclavamientos.",
+  "Los procedimientos de cruce deben definirse de manera más clara en los reglamentos para ayudar al personal de gestión del tráfico durante bloqueos de cualquiera de las vías de una línea de doble vía.",
+  "Los protocolos de gestión del tráfico deben establecerse de modo que incluyan todas las funciones a realizar y la secuencia temporal de su ejecución."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.9654189,
+ "lng": 14.3957901,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Preserje",
+ "estacion": "Preserje"
+}

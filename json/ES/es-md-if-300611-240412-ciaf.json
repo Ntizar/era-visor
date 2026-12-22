@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-300611-240412-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-300611-240412-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0032/2011",
+ "titulo": "Descarrilamiento del tren de viajeros 21907 entre las estaciones de Siete Picos y Puerto de Navacerrada (Madrid)",
+ "fecha_suceso": "2011-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Madrid",
+  "pk": "7+165",
+  "linea": "116 Los Cotos a Cercedilla",
+  "texto": "PK 7+165, entre las estaciones de Siete Picos y Puerto de Navacerrada, en curva a izquierdas de radio 186 m y rampa de 57 milésimas, sentido de la marcha"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 30 de junio de 2011 a las 11:58 h, el tren de cercanías 21907 de Renfe Operadora, procedente de Cercedilla con destino Los Cotos, descarrila sus cuatro bogies al paso por el PK 7+165 de la línea 116 Los Cotos a Cercedilla, entre las estaciones de Siete Picos y Puerto de Navacerrada. El tren S1 enviado para evaluar la situación también descarrila su primer bogie en el PK 7+150. No se produjeron daños personales. La circulación quedó interceptada hasta las 08:13 h del día siguiente.",
+ "causa_directa": "Fallo técnico de la infraestructura, como consecuencia de encontrarse en mal estado las traviesas de madera, la clavazón y el balasto en la zona del descarrilamiento.",
+ "causas_sistemicas": "Las traviesas de madera presentaban rajaduras y roturas generalizadas, la clavazón estaba suelta y el balasto en mal estado debido a su antigüedad y a los arrastres naturales de la montaña. A pesar de las labores de mantenimiento realizadas durante 2010 (reapretado de clavazón, consolidación con espirales Vortok), el estado de la vía no era suficiente.",
+ "recomendaciones": [
+  "Analizar la viabilidad de sustituir todo el tramo de traviesas de madera por otras de hormigón o, en su defecto, reemplazar las que presenten mal estado por otras del mismo material. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

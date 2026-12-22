@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2016-0968-5-zj-alairva-03-09-16-budapest",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0968-5_zj_alairva_03-09-16- Budapest.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0968-5",
+ "titulo": "Colisión con objeto por arco eléctrico en catenaria, tren regional en estación de Budapest-Déli",
+ "fecha_suceso": "2016-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Budapest-Déli",
+  "provincia": null,
+  "pk": null,
+  "linea": "Győr–Budapest-Déli pályaudvar",
+  "texto": "Salida del túnel en la parte de estación de pasajeros, junto al poste de catenaria n.º 126"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 3 de septiembre de 2016, el tren regional de viajeros n.º 4927 con destino a Budapest-Déli sufrió un cortocircuito con arco eléctrico en el poste de catenaria n.º 126, situado a la salida del túnel de la estación. El arco fundió el marco de aluminio de la ventana de ventilación de emergencia del coche de motor, y las partículas metálicas fundidas causaron quemaduras leves en pelo y ropa de un pasajero. La sección de catenaria quedó sin tensión durante 16 minutos mientras se localizaba la avería.",
+ "causa_directa": "La vegetación que cubría el poste de catenaria n.º 126 provocó un cortocircuito con arco eléctrico. Como consecuencia, se rompió el aislador del brazo impidelevarse de la catenaria, el chispómetro de puesta a tierra quedó destruido y el conductor de tierra generó un arco eléctrico que se cerró a través de la carrocería del tren.",
+ "causas_sistemicas": "El marco de la ventana de ventilación de aluminio estaba eléctricamente aislado de la carrocería del vehículo, sin conexión galvánica ni equipotencial. No existía ninguna disposición, norma o recomendación relativa a la puesta a igual potencial de las ventanillas de los vehículos de pasajeros respecto a la carrocería.",
+ "recomendaciones": [
+  "Revisar todos los vehículos que dispongan de un marco de ventana metálico aislado de la carrocería (destinatario: titular de la explotación / operador)",
+  "Establecer conexión galvánica entre el marco de ventana y la carrocería del vehículo (destinatario: titular de la explotación / operador)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-09-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4994789,
+ "lng": 19.0248757,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Déli",
+ "estacion": "Budapest-Déli"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "gb-md-2008-01-31-r032008-mileend-05072007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/2008-01-31-R032008-MileEnd_05072007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "03/2008",
+ "titulo": "Descarrilamiento de un tren de la Línea Central del Metro de Londres cerca de la estación Mile End",
+ "fecha_suceso": "2007-07-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mile End",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea Central del Metro de Londres",
+  "texto": "Túnel entre las estaciones de metro de Mile End y Bethnal Green, en dirección oeste"
+ },
+ "entidades": [
+  "London Underground Ltd (LUL)",
+  "Metronet Rail BCV Ltd",
+  "Transport for London",
+  "Balfour Beatty"
+ ],
+ "resumen": "El 5 de julio de 2007 a las 09:01, el tren 117 en dirección oeste chocó con un rollo de manta resistente al fuego que yacía sobre un riel de circulación en el túnel entre las estaciones Mile End y Bethnal Green. Los tres primeros bogies del tren se descarrilaron mientras circulaba a unos 65 km/h. El maquinista aplicó el freno de emergencia y el tren se detuvo tras recorrer aproximadamente 148 m. Se evacuaron 520 personas por los túneles y 20 personas recibieron tratamiento médico, aunque ninguno de los heridos fue considerado grave.",
+ "causa_directa": "Un rollo de manta resistente al fuego, de aproximadamente 120–145 mm de diámetro y 1,8 m de longitud, tendido a través de un carril de rodadura, fue atropellado por el tren provocando el descarrilamiento.",
+ "causas_sistemicas": "La causa de fondo fue la falta de realización de un análisis integral de riesgos para respaldar el uso de mantas ignífugas. Factores causales adicionales incluyen la formación incompleta de los Responsables de Emplazamiento (SPC) sobre almacenamiento de materiales en pasos transversales, la falta de orientación sobre el uso de la manta resistente al fuego, la falta de conciencia sobre el efecto del viento en los pasos transversales, la necesidad de almacenar materiales en los pasos transversales, la presencia de viento a altas velocidades en los túneles y la conciencia del personal sobre la gestión de riesgos de incendio frente a otros riesgos.",
+ "recomendaciones": [
+  "Modificar el contenido de la formación SPC para garantizar que contenga información adecuada sobre el almacenamiento de materiales y el efecto del viento en los pasos transversales.",
+  "Revisar la cobertura de las evaluaciones de riesgos de los materiales almacenados para garantizar que incluyan la vía férrea operativa.",
+  "Revisar y modificar las instrucciones sobre el uso de mantas ignífugas.",
+  "Garantizar que el personal adecuado conozca los efectos del viento en el sistema de metro de nivel profundo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5253233,
+ "lng": -0.0334206,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mile End",
+ "estacion": "Mile End"
+}

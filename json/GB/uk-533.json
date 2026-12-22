@@ -1,0 +1,48 @@
+{
+ "id": "uk-533",
+ "pais": "GB",
+ "erail_id": "UK-533",
+ "md_es": "md-es/UK/2008/100114_R012010_MarksTey(comp)_12062008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "01/2010",
+ "titulo": "Descarrilamiento de un tren de mercancías en Marks Tey, Essex (Reino Unido)",
+ "fecha_suceso": "2008-06-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Marks Tey",
+  "provincia": "Essex",
+  "pk": null,
+  "linea": "Línea Principal Great Eastern",
+  "texto": "Tramo entre desvíos de aguja de paso 2390B y desvíos de aguja de entrada 2392A en la estación de enlace de Marks Tey"
+ },
+ "entidades": [
+  "Freightliner",
+  "Network Rail"
+ ],
+ "resumen": "El 12 de junio de 2008 a las 14:05, el vagón número 10 del tren de mercancías 4L41 (servicio Daventry–Felixstowe operado por Freightliner) descarriló al pasar por la bifurcación de Marks Tey a unos 77 mph. El eje trasero del bogie trasero descarriló primero, y durante los 2,4 km recorridos hasta la parada el segundo eje del mismo bogie también descarriló. Dos miembros del personal resultaron con heridas leves. Se causaron daños en la vía, equipos de señalización y el vagón. La línea reabrió íntegramente la mañana del 13 de junio.",
+ "causa_directa": "La rueda izquierda del juego de ruedas trasero del bogie trasero del vagón pasó por encima de la cabeza del raíl de la cota y descarriló mientras el tren recorría un tramo de vía entre los desvíos de aguja de paso 2390B y los desvíos de aguja de entrada 2392A en Marks Tey.",
+ "causas_sistemicas": "Ausencia de inspección posterior a la instalación y consolidación efectiva de los soportes en los desvíos 2390B; carga de trabajo excesiva de un Jefe de Sección de Vía Adjunto; ausencia de reunión informativa entre dos Jefes de Sección de Vía Adjuntos antes de la inspección visual de supervisión del 11 de junio; inspección visual de supervisión no efectiva; falta de investigación y resolución de defectos de geometría de vía en la intersección de Marks Tey durante un período prolongado; deficientes comunicaciones y relaciones laborales en la Unidad de Entrega de Mantenimiento de Colchester; confusión sobre quién era responsable de la ingeniería de vía en Marks Tey; falta de drenaje efectivo y registros de drenaje; requisitos ambiguos en normas de inspección de drenaje.",
+ "recomendaciones": [
+  "Reducir el riesgo de descarrilamiento de vagones FSA y FTA",
+  "Mejorar la competencia, gestión de la medición de vía y acceso a la vía para la Unidad de Entrega de Mantenimiento de Colchester de Network Rail",
+  "Mejorar la planificación y la información de las tareas de mantenimiento preventivo",
+  "Mejorar la gestión de rieles rotos y sustituciones de soportes de madera"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-06-12",
+ "titulo_erail": "Train derailment, 12/06/2008, Marks Tey, near Clochester, Essex (United Kingdom)",
+ "ubicacion_erail": "Marks Tey, near Clochester, Essex",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.8808094,
+ "lng": 0.782551,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Marks Tey",
+ "estacion": "Marks Tey"
+}

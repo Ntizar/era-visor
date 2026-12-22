@@ -1,0 +1,40 @@
+{
+ "id": "se-683",
+ "pais": "SE",
+ "erail_id": "SE-683",
+ "md_es": "md-es/SE/2009/Report-extract_02052009-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2011:01",
+ "titulo": "Vagones rodando sin control en la línea Östavall-Alby, Suecia",
+ "fecha_suceso": "2009-05-02",
+ "tipo_informe": "extracto",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Östavall",
+  "provincia": null,
+  "pk": null,
+  "linea": "Östavall–Alby",
+  "texto": "Vagones estacionados en la terminal de madera de Östavall que rodaron aproximadamente 4 km por la vía de sentido ascendente"
+ },
+ "entidades": [
+  "Agencia de Transportes"
+ ],
+ "resumen": "El 2 de mayo de 2009, tras ser desacoplados en la terminal de madera de Östavall, los vagones estacionados rodaron sin control aproximadamente 4 km por la vía de sentido ascendente de la línea Östavall-Alby hasta detenerse. Un particular que observó el suceso contactó con el despachador remoto en Ånge a las 15:27. El incidente no causó heridos, pero podría haber provocado una colisión si hubiera circulado un tren por esa vía.",
+ "causa_directa": null,
+ "causas_sistemicas": "Falta de normas claras sobre cómo organizar la protección de las vías de estacionamiento para evitar que los vehículos rueden hacia la línea principal de conexión o cerca de ella. Posible insuficiencia de los sistemas de gestión de seguridad del operador para detectar conductas que pongan en peligro la seguridad del tráfico.",
+ "recomendaciones": [
+  "A la Agencia de Transportes: explorar la posibilidad de desarrollar normas sobre cómo debe organizarse la protección de las vías de estacionamiento para evitar que los vehículos rueden hacia la línea principal de conexión o cerca de ella (RJ 2011:01 R1).",
+  "A la Agencia de Transportes: en el marco de las inspecciones, investigar si los sistemas de gestión de la seguridad de los operadores son suficientes para detectar conductas que puedan poner en peligro la seguridad del tráfico (RJ 2011:01 R2)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-05-02",
+ "titulo_erail": "Runaway, 2009-05-02, Östavall station and open line between Östavall and Alby. Östavall station is situated on the line between Ljusdal and Ånge (Sweden)",
+ "ubicacion_erail": "Östavall station and open line between Östavall and Alby. Östavall station is situated on the line between Ljusdal and Ånge",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

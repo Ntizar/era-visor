@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2018-0869-5-zj-alairt-21-07-18-kunszentm-rton",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-0869-5_zj_alairt 21-07-18, Kunszentmárton.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0869-5",
+ "titulo": "Descarrilamiento del tren de pasajeros n.º 7224 en el desvío n.º 2 de la estación de Kunszentmárton (Hungría)",
+ "fecha_suceso": "2018-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kunszentmárton",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío n.º 2 de la estación de Kunszentmárton, vía n.º II"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 21 de julio de 2018 a las 15:08, el tren regional de pasajeros n.º 7224 descarriló al entrar en la estación de Kunszentmárton, con 2 bogies (4 ejes) descarrilados en el desvío n.º 2. El mecanismo de accionamiento y fijación del carril de aguja recta del desvío se había deteriorado progresivamente hasta desmontarse durante la maniobra, provocando que las pestañas de aguja quedaran en posiciones contradictorias. No se produjeron lesiones personales. La investigación atribuyó el accidente al estado técnico del desvío y a un factor humano del operador de desvíos.",
+ "causa_directa": "La conexión entre la pestaña de aguja recta y la pestaña de aguja se rompió (se desmontó) debido a la rotura de las uniones atornilladas. Además, el operador de desvíos no se aseguró de que la pestaña de aguja recta estuviera a una distancia suficiente del carril base tras el cambio de posición del desvío.",
+ "causas_sistemicas": "La conexión entre la pestaña de aguja recta y la pestaña de aguja pudo aflojarse debido a un montaje incorrecto (tornillos no apretados suficientemente o tornillos y arandelas inadecuados). Durante las comprobaciones de supervisión de la vía no se detectó el aflojamiento ni el desgaste de los tornillos. En el proceso de comprobación técnica de los desvíos no está incluida la verificación de la avería de estas piezas que provoca el descarrilamiento.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.8483521,
+ "lng": 20.293366,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kunszentmárton",
+ "estacion": "Kunszentmárton"
+}

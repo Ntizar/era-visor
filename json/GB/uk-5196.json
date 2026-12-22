@@ -1,0 +1,46 @@
+{
+ "id": "uk-5196",
+ "pais": "GB",
+ "erail_id": "UK-5196",
+ "md_es": "md-es/UK/2016/UK 09.11.2016 R182017_171207_Sandilands.md",
+ "modelo": "qwen4-max",
+ "expediente": "18/2017",
+ "titulo": "Volcado de un tranvía por exceso de velocidad en la curva de Sandilands Junction, Croydon",
+ "fecha_suceso": "2016-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sandilands",
+  "provincia": null,
+  "pk": null,
+  "linea": "New Addington–Wimbledon (tranvía de Croydon)",
+  "texto": "Curva a izquierdas de 30 m de radio en la aproximación a Sandilands Junction, desde la dirección de New Addington, poco después de salir de los túneles de Sandilands; el tranvía se detuvo unos 27 m después del punto de descarrilamiento."
+ },
+ "entidades": [
+  "London Trams",
+  "Tram Operations Ltd"
+ ],
+ "resumen": "El 9 de noviembre de 2016, a primera hora de la mañana, el tranvía 2551 del servicio New Addington–Wimbledon circulaba con 69 pasajeros y el conductor hacia Croydon en oscuridad y lluvia intensa. Tras atravesar los túneles de Sandilands a unos 80 km/h, no redujo suficientemente la velocidad antes de la curva a izquierdas de 30 m de radio en la aproximación a Sandilands Junction, limitada a 20 km/h. El conductor frenó tarde y el tranvía entró en la curva a unos 73 km/h según el resumen del informe, descarriló y volcó sobre su lado derecho, deslizándose unos 27 m. Siete personas murieron, diecinueve resultaron gravemente heridas y 43 sufrieron lesiones físicas leves, incluido el conductor.",
+ "causa_directa": "El tranvía entró en la curva de Sandilands Junction, sujeta a una restricción de 20 km/h, a una velocidad muy superior: el resumen indica unos 73 km/h al pasar la señal y entrar en la curva, mientras el asesoramiento urgente recoge unos 70 km/h con las pruebas disponibles hasta esa fecha. La velocidad no se había reducido como era habitual al salir de los túneles y el frenado se inició demasiado tarde para negotiating la curva.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Asesoramiento urgente de seguridad a London Trams y Tram Operations Ltd: adoptar conjuntamente medidas para reducir el riesgo de aproximación a Sandilands Junction desde New Addington a velocidad excesiva antes de reabrir la intersección al servicio de pasajeros.",
+  "Considerar una restricción de velocidad adicional antes de la restricción existente de 20 km/h en la curva y/o señales operativas adicionales."
+ ],
+ "fallecidos": 7,
+ "heridos_graves": 8,
+ "notas": "El texto facilitado omite partes intermedias del informe, por lo que no constan en él las conclusiones completas sobre factores causales/subyacentes ni el listado íntegro de recomendaciones. El Anexo F identifica el tipo de incidente como «Descarrilamiento/volcadura» y el número de informe de incidente 883.",
+ "fecha": "2016-11-09",
+ "titulo_erail": "Train derailment, 09-11-16, Sandilands (United Kingdom)",
+ "ubicacion_erail": "Sandilands",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3749647,
+ "lng": -0.0777467,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sandilands",
+ "estacion": "Sandilands"
+}

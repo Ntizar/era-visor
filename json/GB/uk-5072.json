@@ -1,0 +1,47 @@
+{
+ "id": "uk-5072",
+ "pais": "GB",
+ "erail_id": "UK-5072",
+ "md_es": "md-es/UK/2016/UK 03.04.2016 R022017_170213_Plymouth.md",
+ "modelo": "qwen4-max",
+ "expediente": "02/2017",
+ "titulo": "Colisión de un tren de pasajeros con un tren detenido en el andén 6 de la estación de Plymouth",
+ "fecha_suceso": "2016-04-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Plymouth",
+  "provincia": null,
+  "pk": null,
+  "linea": "London Paddington–Penzance (Great Western)",
+  "texto": "Andén 6 de la estación de Plymouth, acceso desde el oeste; a 245 millas y 75 cadenas desde London Paddington vía Bristol Temple Meads"
+ },
+ "entidades": [
+  "Great Western Railway",
+  "Network Rail"
+ ],
+ "resumen": "A las 15:34 del domingo 3 de abril de 2016, el tren de pasajeros 2E68 (servicio 13:39 de Penzance a Exeter) colisionó a unas 15 mph (24 km/h) con el tren vacío 1A91 que estaba detenido en el andén 6 de la estación de Plymouth. El señalero había dispuesto que ambos trenes compartieran andén para facilitar el trasbordo de pasajeros hacia el servicio a Londres, debido a las obras de renovación de los ascensores y al reabastecimiento del coche cafetería. El señalero calculó mal el espacio libre disponible detrás del tren detenido y no comunicó al conductor la forma inusual de trabajo permisivo empleada. El conductor del tren 2E68 creyó hasta poco antes del impacto que entraría en un andén adyacente y, al advertir el error, aplicó el freno de emergencia sin distancia suficiente para detenerse. La colisión causó lesiones a unas 48 personas y daños en ambos trenes.",
+ "causa_directa": "El señalero malcalculó el espacio disponible en el andén 6 detrás del tren detenido y autorizó la entrada del tren 2E68 bajo una forma inusual de trabajo permisivo; el conductor, que no esperaba compartir andén, no dispuso de distancia suficiente para detener su tren al advertir el obstáculo.",
+ "causas_sistemicas": "Great Western Railway y Network Rail no habían identificado el riesgo de colisión derivado de la combinación de una forma inusual de trabajo permisivo, la alineación curva de la vía en la aproximación a Plymouth (con visibilidad limitada por curvas, vegetación y edificios) y un conductor inexperto. Las normas no exigían que el señalero informara al conductor del movimiento permisivo hacia un andén ocupado, y la formación y evaluación de nuevos conductores sobre trabajo permisivo era insuficiente.",
+ "recomendaciones": [
+  "Great Western Railway: revisar e implantar mejoras en los procesos de formación y evaluación de conductores sobre trabajo permisivo, evitando suposiciones sobre la longitud de andén libre y proporcionando experiencia práctica en distintas situaciones de andén (posiblemente aplicable a otras empresas ferroviarias de tren).",
+  "Network Rail, con ayuda de las empresas ferroviarias de tren pertinentes: revisar y mejorar los arreglos de trabajo permisivo en estaciones (combinaciones de trenes que caben de forma segura en los andenes y tablas de consulta, circunstancias en que el operador de maniobras debe hablar con el conductor, y limitaciones de velocidad de entrada en andén).",
+  "Great Western Railway: modificar los mandos de liberación de emergencia de puertas de los trenes de clase 150 para evitar lesiones a los pasajeros y revisar si se requieren modificaciones similares en otros trenes que opera (posiblemente aplicable a otras empresas ferroviarias de tren)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 3,
+ "notas": "Dos puntos de aprendizaje: los conductores no deben presumir el alcance de la maniobra permisiva autorizada y deben estar preparados para detenerse ante cualquier obstrucción; y las empresas ferroviarias deberían impedir que los pasajeros suban o bajen mientras un segundo tren entra en el mismo andén bajo trabajo permisivo.",
+ "fecha": "2016-04-03",
+ "titulo_erail": "Trains collision, 03-04-16, Plymouth station (United Kingdom)",
+ "ubicacion_erail": "Plymouth station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3785488,
+ "lng": -4.1420676,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Plymouth",
+ "estacion": "Plymouth"
+}

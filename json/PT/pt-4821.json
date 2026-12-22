@@ -1,0 +1,48 @@
+{
+ "id": "pt-4821",
+ "pais": "PT",
+ "erail_id": "PT-4821",
+ "md_es": "md-es/PT/2015/PT 14.06.2015 RI_2018_02_UTD592Oeste_irregulares_final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F2018/02",
+ "titulo": "Circulación de material automotor en líneas no autorizadas, el 13 y 14-06-2015",
+ "fecha_suceso": "2015-06-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Comboios de Portugal, E.P.E.",
+  "Infraestructuras de Portugal, S.A.",
+  "IMT"
+ ],
+ "resumen": "El GPIAAF investigó la circulación indebida de tres trenes de pasajeros (automotores UTD serie 592.0) en líneas para las cuales su material automotor no estaba reglamentariamente autorizado, ocurrida los días 13 y 14 de junio de 2015 en Portugal. La incidencia se debió a fallos en la comunicación entre la empresa de transporte ferroviario (CP) y el gestor de infraestructura (IP) respecto a la compatibilidad del material rodante con las líneas afectadas. Se identificaron deficiencias en los procedimientos de control y en la difusión de la normativa técnica a los agentes implicados.",
+ "causa_directa": "Circulación de automotores UTD serie 592.0 en líneas donde dicha serie no estaba reglamentariamente autorizada, por falta de validación efectiva de la compatibilidad del material rodante entre CP e IP.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de comunicación y cruce de información entre la empresa de transporte ferroviario y el gestor de infraestructura sobre autorización de circulación; insuficiente difusión y comprensión de la normativa técnica por parte de los agentes implicados; laguna en el Sistema de Gestión de Seguridad para controlar el riesgo de circulación de vehículos no autorizados; aumento del número de actores en el sector que incrementa el riesgo de recurrencia.",
+ "recomendaciones": [
+  "Recomendación n.º 2018/09: Reforzar los procedimientos de control mediante el cruce de información relativa a la autorización/circulación del material rodante entre CP e IP para detectar eventuales incompatibilidades.",
+  "Recomendación n.º 2018/10: Evaluar el riesgo para la actividad del gestor de infraestructura correspondiente a la circulación de vehículos no autorizados en su red y adoptar medidas eficaces de control.",
+  "Recomendación n.º 2018/11: Mejorar la monitorización de la adquisición efectiva del conocimiento normativo por parte de los intervinientes directos en el proceso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-06-14",
+ "titulo_erail": "Other event, 14-06-15, Leiria (Portugal)",
+ "ubicacion_erail": "Leiria",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm_texto), no contrastado con la red del país",
+ "lat": 39.7566,
+ "lng": -8.8280107,
+ "metodo_geo": "estacion_osm_texto",
+ "geo_nota": "Leiria",
+ "estacion": "Leiria"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "es-4896",
+ "pais": "ES",
+ "erail_id": "ES-4896",
+ "md_es": "md-es/ES/2015/ES 27.08.2015 161129150827IFCIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0039/2015",
+ "titulo": "Conato de incendio por sobrecalentamiento de caja de grasa en tren de media distancia en la estación de Álora (Málaga)",
+ "fecha_suceso": "2015-08-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Álora",
+  "provincia": "Málaga",
+  "pk": null,
+  "linea": "430 Bif. Córdoba El Higuerón – Los Prados",
+  "texto": "Vía 5 de la estación de Álora, tramo Bobadilla - Álora"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Renfe Operadora",
+  "Actren",
+  "SKF"
+ ],
+ "resumen": "El 27 de agosto de 2015 a las 18:23 h, durante una parada en la vía 5 de la estación de Álora (Málaga), el interventor del tren de viajeros de media distancia 13060 alertó al maquinista de la presencia de humo en el bogie primero de la composición. Se produjo un conato de incendio originado en la caja de grasa del primer eje del lado derecho del automotor serie 599. Se intentó sofocar con extintores y se solicitó la intervención de bomberos, desalojándose a los viajeros y reubicándolos en un tren de cercanías. No se produjeron víctimas.",
+ "causa_directa": "Fallo técnico del material rodante al producirse un sobrecalentamiento en la caja de grasa del primer eje del lado derecho, según el sentido de la marcha, no siendo posible conocer la causa origen que produce el fallo.",
+ "causas_sistemicas": "El plan de mantenimiento del material serie 599 no obliga a desmontar las cajas de grasa para inspección interna hasta la revisión R1 o R2, que aún no procedía por kilómetros ni tiempo. En revisiones anteriores (IM2, IM3, IM4) solo se inspecciona quitando la tapa delantera. Además, el eje siniestrado provenía de otra composición habiendo recorrido 234.000 km más que el vehículo en el que se instaló, superando los kilómetros desde su última revisión completa respecto al tren receptor.",
+ "recomendaciones": [
+  "39/15-1 (Destinatario: Agencia Estatal de Seguridad Ferroviaria; Implementador: Renfe Operadora): Si en intervenciones IM2, IM3 o IM4 a vehículos 599 se detecta agua en el interior de una caja de grasa, se programará el cambio del eje. Hasta ese cambio, se efectuará un protocolo de seguimiento y comprobación en todas las intervenciones preventivas.",
+  "39/15-2 (Destinatario: Agencia Estatal de Seguridad Ferroviaria; Implementador: Renfe Operadora): Al efectuar el cambio de un eje de un vehículo 599 se comprobará que los kilómetros desde la revisión completa de dicho eje y sus rodamientos son iguales o menores que los del tren en que se monta contados desde la última R1 o R2 realizada al mismo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-08-27",
+ "titulo_erail": "Fire in RS, 27-08-15, Alora station (Málaga) (Spain)",
+ "ubicacion_erail": "Alora station (Málaga)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

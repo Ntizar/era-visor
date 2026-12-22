@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-kona-no-izvje-e-nesre-a-cp-stare-plavnice-15-02-2024-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2024/konačno izvješće nesreća žcp stare plavnice 15.02.2024. web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-18",
+ "titulo": "Colisión entre tren diésel y vehículo en el paso a nivel (ŽCP) «Stare Plavnice», Croacia, 15.02.2024",
+ "fecha_suceso": "2024-02-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "30+242",
+  "linea": null,
+  "texto": "Paso a nivel (ŽCP) «Stare Plavnice», pk 029+899 al 030+242, sentido Zagreb Glavni–Sveti Ivan Žabno"
+ },
+ "entidades": [
+  "HŽPP",
+  "HŽI"
+ ],
+ "resumen": "El 15 de febrero de 2024, un tren diésel procedente de Zagreb Glavni colisionó con un vehículo de carretera en el paso a nivel «Stare Plavnice». El dispositivo de seguridad del paso a nivel estaba averiado en el momento del accidente y no estaba activado, por lo que el paso a nivel no estaba protegido cuando llegó el tren número 787. El tren circulaba a 65,6 km/h —superando la velocidad prescrita— cuando activó el frenado de emergencia en el pk 029+899, deteniéndose en el pk 030+242 tras el impacto.",
+ "causa_directa": "El dispositivo de seguridad del paso a nivel «Stare Plavnice» presentaba una avería causada por el mal funcionamiento del grupo de relés 465-425-000, que ocasionalmente no restablecía el dispositivo a su estado básico, impidiendo la protección del paso a nivel. Además, el maquinista excedió la velocidad prescrita en el libro de horarios electrónico.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "AIN/06-SR-03/2024: La empresa ferroviaria HŽPP debería actualizar la evaluación de riesgo asociada al exceso de velocidad respecto a la prescrita en el libro de horarios electrónico e implementar una medida de seguridad adicional para la gestión del riesgo cuando el maquinista no cumpla la velocidad prescrita.",
+  "AIN/06-SR-04/2024: El Gestor de Infraestructura (HŽI) debería instalar balizas del dispositivo de parada automática en las señales de control de los pasos a nivel automáticos protegidos por dispositivos tipo «Iskra KS» con señales de control, o bien instalar un registrador de sucesos donde no sea posible lo anterior, en un plazo de dos años."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-02-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

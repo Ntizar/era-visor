@@ -1,0 +1,48 @@
+{
+ "id": "ie-md-report-xx032-280208",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2008/Report XX032-280208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros y coche en el paso a nivel XX 032 entre Ballina y Manulla Junction, Condado de Mayo",
+ "fecha_suceso": "2008-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ballina",
+  "provincia": "Condado de Mayo",
+  "pk": null,
+  "linea": "línea ramal de Ballina",
+  "texto": "Paso a nivel XX 032 (conocido localmente como paso a nivel de Dillon), aproximadamente 500 yardas más allá del hito kilométrico de la milla 153, townland de Knockshanbally"
+ },
+ "entidades": [
+  "Iarnród Éireann (IÉ)",
+  "Comisión de Seguridad Ferroviaria (RSC)"
+ ],
+ "resumen": "El 28 de febrero de 2008, un tren de pasajeros procedente de Ballina con destino a Manulla Junction colisionó con un coche en el paso a nivel XX 032. El vehículo fue golpeado en su lado izquierdo y quedó atrapado en la parte delantera del tren hasta que este se detuvo unos 350 m después. El único ocupante del coche falleció. Se encontraron rocas colocadas contra las barreras del paso a nivel manteniéndolas abiertas.",
+ "causa_directa": "El vehículo fue conducido sobre el paso a nivel XX 032 mientras el tren se aproximaba. Las barreras del paso a nivel estaban abiertas cuando el coche se acercó al cruce.",
+ "causas_sistemicas": "XX 032 y otros pasos a nivel locales fueron habitualmente mal utilizados, dejando las barreras abiertas de forma regular. La familiaridad y la distracción pueden haber llevado al usuario a no seguir los procedimientos correctos de cruce.",
+ "recomendaciones": [
+  "La RSC debe llevar a cabo una revisión de la idoneidad de este tipo de paso a nivel en vías públicas, incluyendo factores como el mal uso continuo, la señalización, la movilidad de los usuarios, factores ambientales y humanos.",
+  "IÉ debe, teniendo en cuenta la estrecha proximidad de los tres pasos a nivel, cerrar o mejorar algunos o todos estos pasos a nivel.",
+  "IÉ debe identificar los pasos a nivel que son objeto de mal uso regular y tomar medidas proactivas para gestionar el riesgo incrementado creado por dicho mal uso.",
+  "IÉ debe establecer procedimientos que capturen y gestionen los informes de cuasi-accidentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.1089903,
+ "lng": -9.1607346,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ballina",
+ "estacion": "Ballina"
+}

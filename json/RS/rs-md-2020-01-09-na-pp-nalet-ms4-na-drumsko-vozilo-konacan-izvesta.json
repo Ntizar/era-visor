@@ -1,0 +1,51 @@
+{
+ "id": "rs-md-2020-01-09-na-pp-nalet-ms4-na-drumsko-vozilo-konacan-izvesta",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2020/2020-01-09_ na PP nalet MS4 na drumsko vozilo_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-01/20",
+ "titulo": "Colisión de composición de maniobras МС-4 contra vehículo de carretera en paso a nivel de la refinería NIS Pančevo, Serbia",
+ "fecha_suceso": "2020-01-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Pančevo",
+  "pk": "2+231",
+  "linea": "Vía industrial de la Refinería de Petróleo de Pančevo («NIS» a.d. Novi Sad)",
+  "texto": "Paso a nivel con dispositivo automático de protección, zona urbana Stara Misa, ciudad de Pančevo"
+ },
+ "entidades": [
+  "Srbija Kargo a.d.",
+  "«NIS» a.d. Novi Sad (Refinería de Petróleo de Pančevo)",
+  "Infraestructura Ferroviaria Serbia a.d. (IŽS)",
+  "Empresa Pública «Carreteras de Serbia»"
+ ],
+ "resumen": "El 09.01.2020 a las 02:35, la composición de maniobras МС-4 del transportista ferroviario «Srbija Kargo» a.d. impactó contra un vehículo de pasajeros por carretera en un paso a nivel situado en la vía industrial de la Refinería de Petróleo de Pančevo («NIS» a.d. Novi Sad), en el asentamiento urbano Stara Misa, ciudad de Pančevo. El paso a nivel estaba protegido por un dispositivo automático que presentaba una avería. La investigación determinó deficiencias en los procedimientos de comunicación sobre la avería del dispositivo y en la formación del personal.",
+ "causa_directa": "Avería del dispositivo automático de protección del paso a nivel sin que se comunicara adecuadamente al personal de conducción, y falta de protección efectiva del paso a nivel por parte del guarda, lo que permitió el paso de un vehículo por carretera en momento no seguro.",
+ "causas_sistemicas": "Disposiciones normativas imprecisas y contradictorias sobre la regulación del tráfico en pasos a nivel; terminología inadecuada en los documentos de la vía industrial (uso de «tren» en lugar de «composición de maniobras»); falta de formación del personal; ausencia de contratos entre gestores de infraestructura ferroviaria y vial para regular las relaciones en el paso a nivel; señalización vial no armonizada con la normativa vigente.",
+ "recomendaciones": [
+  "BP_01/20 – A la Dirección de Ferrocarriles / NIS: Armonizar el punto 2.3.13.1.2. del Acto sobre la vía industrial con las Instrucciones de explotación del dispositivo del paso a nivel respecto a la forma de asegurar el tráfico.",
+  "BP_02/20 – A NIS: Impartir formación al personal de la estación de clasificación sobre el procedimiento ante avería del dispositivo del paso a nivel e informar al gestor de infraestructura ferroviaria pública (IŽS) para notificar al personal de conducción.",
+  "BP_03/20 – A NIS: Impartir formación al personal sobre las señales manuales que el guarda del paso a nivel da a los participantes en el tráfico rodado.",
+  "BP_04/20 – A NIS: Establecer cooperación con la Empresa Pública «Carreteras de Serbia» y celebrar contrato regulando las relaciones respecto al paso a nivel.",
+  "BP_05/20 – A NIS: Realizar correcciones en el Acto sobre la vía industrial y en las Instrucciones para armonizar la terminología con la situación real («composición de maniobras» y «personal de maniobras»).",
+  "BP_06/20 – A «Serbia Cargo» a.d.: Impartir formación al personal de los vehículos de tracción sobre el procedimiento ante el paso a nivel equipado con señales de control.",
+  "BP_07/20 – A «Serbia Cargo» a.d.: Impartir formación al personal de conducción sobre el procedimiento al llegar a la estación tras cruzar un paso a nivel con dispositivo averiado.",
+  "BP_08/20 – Al Ministerio de Construcción, Transporte e Infraestructura / Carreteras de Serbia: Establecer cooperación con NIS y celebrar contrato regulando las relaciones respecto al paso a nivel.",
+  "BP_09/20 – A Carreteras de Serbia: Armonizar la señalización vial instalada en el paso a nivel con la normativa vigente sobre señalización de tráfico.",
+  "BP_10/20 – Al Ministerio de Construcción, Transporte e Infraestructura: Armonizar las disposiciones del Reglamento sobre cruce de vía férrea y carretera con el Reglamento de Tráfico y las Instrucciones sobre maniobras 42 respecto a las señales manuales del trabajador ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-01-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

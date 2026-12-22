@@ -1,0 +1,47 @@
+{
+ "id": "cz-md-cz-16-07-2018-zz-kamenn-jezd-1",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 16.07.2018 ZZ KamennÃ½ Ãšjezd (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2528/2018/DI",
+ "titulo": "Colisión del tren Os 3800 con una furgoneta en el paso a nivel P5577 entre Kamenný Újezd u Českých Budějovic y Včelná",
+ "fecha_suceso": "2018-07-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kamenný Újezd u Českých Budějovic",
+  "provincia": null,
+  "pk": "108,734",
+  "linea": "Horní Dvořiště st. hr. – České Budějovice",
+  "texto": "Paso a nivel P5577 entre las estaciones de ferrocarril Kamenný Újezd u Českých Budějovic y Včelná, vía férrea categoría nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 16 de julio de 2018, el tren regional de pasajeros Os 3800 colisionó con una furgoneta (SMV) en el paso a nivel P5577, situado en el km 108,734 entre las estaciones de Kamenný Újezd u Českých Budějovic y Včelná. El conductor de la furgoneta no respetó la alerta luminosa y sonora del dispositivo de seguridad del paso a nivel (PZZ) y entró en el mismo mientras se aproximaba el tren. El maquinista no pudo evitar la colisión dada la velocidad del tren (84 km/h) y la distancia al paso a nivel (aprox. 20 m). El conductor de la furgoneta falleció en el suceso.",
+ "causa_directa": "Entrada no autorizada de la furgoneta en el paso a nivel P5577 en el momento en que se aproximaba el tren Os 3800 y se estaba emitiendo la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto por parte del conductor de la furgoneta de la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel; actuación del conductor de la furgoneta antes del paso a nivel sin la debida precaución.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar la ejecución de todas las recomendaciones de seguridad previas para que en reconstrucciones y modernizaciones solo se instale enclavamiento de paso a nivel luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: dotar el paso a nivel P5577 de barreras que reduzcan la probabilidad de que un conductor entre en el paso a nivel cuando no responda a la señalización luminosa en estado de advertencia.",
+  "A la Autoridad Ferroviaria: garantizar la visibilidad de la advertencia luminosa del paso a nivel P5577 a la distancia correspondiente desde todas las vías de comunicación terrestre."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.891149,
+ "lng": 14.4489265,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kamenný Újezd u Českých Budějovic",
+ "estacion": "Kamenný Újezd u Českých Budějovic"
+}

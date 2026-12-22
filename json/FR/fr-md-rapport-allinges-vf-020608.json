@@ -1,0 +1,42 @@
+{
+ "id": "fr-md-rapport-allinges-vf-020608",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/Rapport-Allinges_vf-020608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2008-13",
+ "titulo": "Colisión entre un TER y un autocar en el paso a nivel n.º 68 de Allinges (Alta Saboya)",
+ "fecha_suceso": "2008-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Alta Saboya",
+  "pk": null,
+  "linea": "Evian–Annemasse",
+  "texto": "Paso a nivel n.º 68 entre la línea ferroviaria Evian–Annemasse y la RD 233, municipio de Allinges"
+ },
+ "entidades": [
+  "SNCF",
+  "BEA-TT"
+ ],
+ "resumen": "El 2 de junio de 2008 hacia las 13h55, un autocar que transportaba alumnos de secundaria fue impactado por un Tren Expreso Regional en el paso a nivel n.º 68 de Allinges (Alta Saboya). El conductor del autocar se incorporó al paso a nivel a muy baja velocidad (~5,4 km/h) y no percibió las señales luminosas de aviso. El autobús quedó inmovilizado sobre la vía cuando la parte trasera aún ocupaba el dominio ferroviario, siendo alcanzado por el TER. El balance fue de 7 muertos y 33 heridos, todos ellos pasajeros del autocar.",
+ "causa_directa": "La causa inmediata fue la inmovilización del autobús en el paso a nivel, cuando la parte trasera aún ocupaba la vía férrea. La causa de esta inmovilización pudo combinar problemas mecánicos (inyección, caja de cambios) y factores humanos (pánico del conductor, maniobra incorrecta).",
+ "causas_sistemicas": "La geometría difícil del cruce viario hacía largo y delicado el franqueo para vehículos pesados obligados a circular muy lentamente. El margen de seguridad estrecho del plazo de aviso de los trenes era insuficiente para un vehículo que se incorporaba en el momento del activado de las señales. Las luces de señalización del paso a nivel podían no ser percibidas por conductores cercanos al cruce. La falta de práctica del conductor con este vehículo concreto y su estado mecánico pudieron desempeñar un papel adicional.",
+ "recomendaciones": [
+  "R1 (Sétra): En la nota de acompañamiento de la cuadrícula de inspección de seguridad de los pasos a nivel, precisar que la detección de condiciones deficientes de franqueo debe llevar a recomendar prohibir el paso de vehículos que no puedan franquearlo en condiciones seguras o realizar un estudio complementario.",
+  "R2 (DGITM): Completar el decreto del 18 de marzo de 1991 (artículo 10) precisando que el plazo de cierre de un paso a nivel debe permitir a todo vehículo pesado autorizado que se incorpore en el momento del aviso haber despejado la barrera antes de que baje; si no es posible, prohibir el paso de dichos vehículos.",
+  "R3 (DGITM): En el decreto del 18 de marzo de 1991 (artículo 9), tratar el caso de las luces rojas intermitentes adicionales instalables detrás de las luces derechas de los pasos a nivel y precisar su ámbito de aplicación. Incluir en la formación de conductores y campañas informativas la cuestión del plazo máximo de cruce o velocidad mínima."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

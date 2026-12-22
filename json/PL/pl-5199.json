@@ -1,0 +1,50 @@
+{
+ "id": "pl-5199",
+ "pais": "PL",
+ "erail_id": "PL-5199",
+ "md_es": "md-es/PL/2016/PL 08.11.2016 PKBWK022017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/2/2017",
+ "titulo": "Atropellamiento de un turismo por el tren 1329 en paso a nivel cat. A del pk 148,388, tramo Piotrków Trybunalski – Rozprza",
+ "fecha_suceso": "2016-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "148,388",
+  "linea": "1 Warszawa Zachodnia – Katowice",
+  "texto": "Vía nº 1, paso a nivel cat. A «Moryc»/«Moryca», tramo Piotrków Trybunalski – Rozprza"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 8 de noviembre de 2016 a las 6:51, el tren rápido nº 1329 (itinerario Łódź Kaliska – Kraków Główny, operador PKP Intercity S.A.) atropelló un turismo en el paso a nivel de categoría A situado en el pk 148,388 del tramo Piotrków Trybunalski – Rozprza de la línea nº 1 Warszawa Zachodnia – Katowice. El suceso fue clasificado como grave accidente de categoría A 18. La investigación fue iniciada por la comisión ferroviaria de PKP PLK S.A. y asumida posteriormente por la Comisión Estatal de Investigación de Accidentes Ferroviarios (PKBWK). El informe final fue aprobado el 24 de febrero de 2017.",
+ "causa_directa": null,
+ "causas_sistemicas": "La información recibida del texto sugiere factores sistémicos relacionados con la no adecuación de los tiempos de notificación e información sobre la circulación de trenes al tiempo requerido de cierre de barreras, la falta de actualización de los reglamentos de explotación de pasos a nivel tras la revitalización de la línea, la mala distribución de obligaciones entre jefes de circulación o jefes de estación, la mala ergonomía de los puestos técnicos y la insuficiente organización del sistema de notificación e información a los guardabarreras.",
+ "recomendaciones": [
+  "A PKP PLK S.A.: Realizar análisis sobre si los reglamentos de explotación de los pasos a nivel en tramos revitalizados han sido actualizados, especialmente en lo relativo a los tiempos de notificación e información sobre la circulación de trenes.",
+  "A PKP PLK S.A.: Analizar la posibilidad de reclasificar el paso a nivel «Moryc» a categoría B y efectuar dicho cambio.",
+  "A PKP PLK S.A.: Hasta la introducción de la categoría B en el paso «Moryc», garantizar que la señal de salida desde Piotrków Trybunalski hacia Rozprza solo se muestre cuando las barreras estén cerradas.",
+  "A PKP PLK S.A.: Precisar en el Reglamento Técnico de la Estación de Piotrków Trybunalski la división de funciones y el intercambio de información entre jefe de estación principal y jefe de cabina PT2 respecto a la explotación del paso a nivel.",
+  "A PKP PLK S.A.: Mejorar la organización de los puestos de trabajo en la cabina de mando con PT en Piotrków Trybunalski para permitir al jefe de circulación auxiliar observar los tramos de aproximación y valorar dotación adicional de monitores.",
+  "A PKP PLK S.A.: Aplicar dos tipos de autorización diferenciados para los puestos con jefe de estación y jefe de estación principal.",
+  "A PKP PLK S.A.: Garantizar que el sistema de registro de conversaciones registre la totalidad de las conversaciones mantenidas en los enlaces de aviso y vigilancia.",
+  "A PKP PLK S.A.: Tratar el accidente en las instrucciones periódicas para guardabarreras con énfasis en el cumplimiento de los tiempos correctos de cierre de barreras.",
+  "A PKP PLK S.A.: Continuar el análisis del riesgo en pasos a nivel cat. A y aumentar el número de pasos dotados de señalización automática de aproximación de trenes y dispositivos «Radio-stop».",
+  "A PKP PLK S.A.: Actualizar el sistema de gestión de la seguridad incluyendo en el «Registro de amenazas» las amenazas identificadas para pasos a nivel, tales como pérdida de predisposiciones del guardabarreras, no adecuación de tiempos de notificación, falta de actualización de reglamentos y no notificación de trenes por mala división de obligaciones.",
+  "A PKP PLK S.A.: Valorar un cambio en la estructura organizativa del sistema de control interno para que los inspectores dependan jerárquicamente de la central."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-11-08",
+ "titulo_erail": "Level crossing accident, 08-11-16, level crossing (Poland)",
+ "ubicacion_erail": "level crossing",
+ "n_recomendaciones_erail": 11,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

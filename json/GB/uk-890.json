@@ -1,0 +1,42 @@
+{
+ "id": "uk-890",
+ "pais": "GB",
+ "erail_id": "UK-890",
+ "md_es": "md-es/UK/2010/110323_R062011_Cheshunt_30032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06/2011",
+ "titulo": "Trabajador de vía atropellado por un tren en Cheshunt Junction, Hertfordshire, 30 de marzo de 2010",
+ "fecha_suceso": "2010-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Cheshunt Junction",
+  "provincia": "Hertfordshire",
+  "pk": null,
+  "linea": "Cambridge line (London–Stansted Airport–Cambridge)",
+  "texto": "Cheshunt Junction, bifurcación donde la línea de enlace Southbury se une a la Cambridge line, al sur de la estación de Cheshunt"
+ },
+ "entidades": [
+  "Network Rail",
+  "National Express (East Anglia) (NXEA)",
+  "TES 2000"
+ ],
+ "resumen": "Un trabajador de vía, miembro de un equipo de ocho personas que realizaba trabajos de mantenimiento en Cheshunt Junction, fue atropellado por el tren de pasajeros 2B13 (Stansted Airport–London Liverpool Street) a unos 48 km/h. El trabajador no esperaba que el tren siguiera la ruta desde la línea de enlace Southbury hacia la vía en la que estaba trabajando y no se movió a una posición de seguridad. Fue trasladado al hospital con lesiones graves. No hubo daños en el tren ni en la infraestructura.",
+ "causa_directa": "El trabajador de vía atropellado no se movió a una posición de seguridad y permaneció en la trayectoria del tren a su paso por la intersección, ya que no esperaba que el tren siguiera la ruta que lo conducía a la vía en la que estaba trabajando.",
+ "causas_sistemicas": "No se había establecido un sistema de trabajo seguro satisfactorio para el lugar. El personal no siempre se movía a una posición de seguridad cuando el vigía advertía que se aproximaban trenes.",
+ "recomendaciones": [
+  "A Network Rail: reducir el riesgo de trabajar en intersecciones.",
+  "A Network Rail: mejorar el comportamiento del personal que trabaja en lugares con visibilidad ampliada de los trenes en aproximación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2010-03-30",
+ "titulo_erail": "Accident to persons caused by RS in motion, 30/03/2010, Cheshunt Junction, Hertfordshire (United Kingdom)",
+ "ubicacion_erail": "Cheshunt Junction, Hertfordshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

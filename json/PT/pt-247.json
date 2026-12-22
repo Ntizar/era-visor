@@ -1,0 +1,53 @@
+{
+ "id": "pt-247",
+ "pais": "PT",
+ "erail_id": "PT-247",
+ "md_es": "md-es/PT/2006/Descarrilamento-20122006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2006",
+ "titulo": "Descarrilamiento del bogie del vagón de Transfesa en el Pk 235,140 de la Linha do Norte entre Souselas y Pampilhosa",
+ "fecha_suceso": "2006-12-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "235,140",
+  "linea": "Linha do Norte",
+  "texto": "Entre las estaciones de Souselas y Pampilhosa, sentido Pampilhosa-Aveiro, vía descendente"
+ },
+ "entidades": [
+  "CP, E.P.",
+  "REFER",
+  "TRANSFESA",
+  "INTF"
+ ],
+ "resumen": "El 20 de diciembre de 2006 a las 04H35, el tren de mercancías n.º 64311, traccionado por dos locomotoras SW 2512 y 2568 con 18 vagones cisterna de Transfesa cargados de cemento, circulaba en sentido Pampilhosa-Aveiro por la Linha do Norte cuando se rompió la rueda derecha del eje delantero del bogie trasero del vagón en 13.ª posición (n.º UIC 83 71 930 5 306-8). El vagón descarriló y continuó arrastrado unos 2.755 metros hasta que el tren se detuvo en el PK 238,412. La circulación ferroviaria estuvo interrumpida en ambas vías entre las 04H35 y las 09H25. No hubo daños físicos en la tripulación, pero sí daños cuantiosos en material rodante e infraestructura.",
+ "causa_directa": "La fractura de una rueda del vagón cisterna n.º UIC 83 71 930 5 306-8, que se desagregó en tres fragmentos al desprenderse del cubo, provocando el descarrilamiento del bogie trasero.",
+ "causas_sistemicas": "La rueda estaba fabricada en acero BV.2 (desaconsejado desde 1973 por la ORE) y tenía geometría de banda cónica (también desaconsejada). No poseía marcas de fabricación conforme a la ficha UIC 812-3 ni a la norma EN 13262. Se hipótesis sobre la aparición de defectos superficiales en la mesa de rodadura agravados por el desgaste del rayo y la baja resistencia del acero. Además, el Radio Suelo-Tren de la locomotora estaba averiado desde días antes sin que se reparara, lo que dificultó la comunicación tras el descarrilamiento.",
+ "recomendaciones": [
+  "A CP, E.P.: Desarrollar acciones para identificar vehículos con ruedas de acero BV.1/BV.2, discos cónicos o llantas cerca del límite de espesor, y sustituir dichas ruedas.",
+  "A CP, E.P.: Desarrollar procedimientos internos que garanticen la fiabilidad del Radio Suelo-Tren y la obligación de comunicar averías entre maquinistas, Permanentes de Tracción y empresa de mantenimiento.",
+  "A CP, E.P.: Verificar las condiciones de inspección del material rodante antes de la salida en instalaciones no pertenecientes a la Red Ferroviaria Nacional (iluminación, suelo), asegurando que todos los vehículos y partes sean inspeccionables.",
+  "A CP, E.P.: Informar al INTF en un plazo no superior a dos meses de las acciones implementadas y resultados.",
+  "A REFER: Verificar las condiciones de inspección del material rodante antes de la salida en instalaciones de la Red Ferroviaria Nacional (iluminación, suelo), asegurando inspección completa de todos los vehículos y partes.",
+  "A REFER: Informar al INTF en un plazo no superior a dos meses de las acciones implementadas y resultados.",
+  "Al INTF: Promover el desarrollo de regulación sobre utilización del Radio Suelo-Tren en líneas equipadas, para garantizar su operatividad y minimizar consecuencias en accidentes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-12-20",
+ "titulo_erail": "Train derailment, 20/12/2006, straight line ~4km from the main station of Pampilhosa (Portugal)",
+ "ubicacion_erail": "straight line ~4km from the main station of Pampilhosa",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 40.3380859,
+ "lng": -8.4313305,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pampilhosa",
+ "estacion": "Pampilhosa"
+}

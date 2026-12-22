@@ -1,0 +1,43 @@
+{
+ "id": "de-md-untersuchungsbericht-200911",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht-200911.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60 - 60uu2011-09/00129",
+ "titulo": "Colisión entre tren regional RE 3736 y coche empujado a las vías por choque en carretera en paso a nivel cerca de Bad Lausick",
+ "fecha_suceso": "2011-09-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bad Lausick",
+  "provincia": null,
+  "pk": "29,026",
+  "linea": "6366",
+  "texto": "Paso a nivel técnicamente protegido (RBÜT-LzH-Fü) entre Bad Lausick y Belgershain"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Regio AG"
+ ],
+ "resumen": "Un coche particular se detuvo ante un paso a nivel activado (señal luminosa parpadeando, barreras aún abiertas). Una furgoneta chocó por alcance contra el coche y lo empujó hacia la zona de las vías. Las barreras se cerraron para el paso del tren RE 3736 (Chemnitz–Leipzig), que colisionó con el coche abandonado. El tren descarriló y volcó el primer conjunto. Se registraron 6 heridos graves y 16 leves, sin víctimas mortales.",
+ "causa_directa": "Choque por alcance en la vía pública entre un coche particular y una furgoneta, que empujó el coche hacia el paso a nivel técnicamente protegido, donde posteriormente fue impactado por el tren RE 3736.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El EUB cerró la investigación sin emitir recomendaciones de seguridad al no identificarse mejoras en la seguridad ferroviaria; la causa del suceso quedó fuera del ámbito del servicio ferroviario.",
+ "fecha": "2011-09-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1439427,
+ "lng": 12.6485658,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bad Lausick",
+ "estacion": "Bad Lausick"
+}

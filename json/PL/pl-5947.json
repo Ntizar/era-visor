@@ -1,0 +1,53 @@
+{
+ "id": "pl-5947",
+ "pais": "PL",
+ "erail_id": "PL-5947",
+ "md_es": "md-es/PL/2019/PL-5947 - raport_nr_PKBWK_07_2019 (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/07/2019",
+ "titulo": "Descarrilamiento de tren de mercancías en el tramo Taczanów – Pleszew, línea 272 Kluczbork – Poznań Główny (Polonia)",
+ "fecha_suceso": "2019-03-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "107,985",
+  "linea": "nº 272 Kluczbork – Poznań Główny",
+  "texto": "tramo Taczanów – Pleszew, vía nº 1, pk 107,985"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "DEPOL Sp. z o. o.",
+  "PW Inter-Komtrans Sylwester Komisarek"
+ ],
+ "resumen": "El 17 de marzo de 2019 a las 21:49 se produjo el descarrilamiento de un tren de mercancías (TMS 654035) en el tramo Taczanów – Pleszew, vía nº 1, pk 107,985 de la línea ferroviaria nº 272 Kluczbork – Poznań Główny, en área del gestor de infraestructura PKP Polskie Linie Kolejowe S.A., División de Líneas Ferroviarias de Ostrow Wielkopolski. El accidente fue catalogado como categoría B11. La investigación identificó múltiples deficiencias en el mantenimiento de los vagones, la documentación técnica y los procedimientos internos del transportista DEPOL Sp. z o. o.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la documentación de mantenimiento de vagones (falta de registro de cambio de juegos de ruedas y bogies), autorización incorrecta del revisor del material rodante, listas de composición rellenadas incorrectamente, falta de base técnica adecuada en la entidad ECM PW Inter-Komtrans para realizar mantenimiento completo P1-P5, cambio significativo de ciclos de revisión P4 sin análisis de riesgo conforme al Reglamento Delegado (UE) 402/2013, y fallos en el sistema de gestión de seguridad de DEPOL.",
+ "recomendaciones": [
+  "Gestores de infraestructura: exponer en formaciones la obligación de detener el tren ante información sobre chispas en la composición.",
+  "DEPOL Sp. z o. o.: reforzar supervisión sobre calidad y eficacia de instrucciones periódicas para empleados relacionados con conducción y seguridad.",
+  "DEPOL Sp. z o. o.: regular en normativa interna principios para autorizaciones de empleados contratados en puestos de conducción y seguridad.",
+  "DEPOL Sp. z o. o.: introducir obligación de archivar cintas de velocímetro y controlarlas periódicamente.",
+  "DEPOL Sp. z o. o.: adaptar forma de contratación de empleados a requisitos del Procedimiento P/09 (contrato de trabajo exclusivamente).",
+  "DEPOL Sp. z o.o.: realizar formaciones complementarias para revisores del material rodante sobre plazos de reparación P4 y P5.",
+  "DEPOL Sp. z o. o.: aumentar número, alcance y perspicacia de controles internos de seguridad.",
+  "DEPOL Sp. z o. o.: revisar procedimientos SMS, reforzar supervisión de aplicación, realizar auditorías a proveedores, garantizar imparcialidad de auditorías e incluir nuevas amenazas en el Registro de amenazas del SMS.",
+  "INTER KOMTRANS (ECM): reforzar supervisión sobre mantenimiento correcto de vagones de mercancías, especialmente cumplimiento de ciclos de mantenimiento.",
+  "Transportistas certificados y gestores de infraestructura: comprobar en normativa interna forma de realizarse autorizaciones de empleados contratados, archivo de cintas de velocímetro y criterios de control periódico.",
+  "Entidades ECM: introducir prueba adicional de la parte central de los ejes de juegos de ruedas como obligatoria en niveles P3, P4 y P5.",
+  "Gestores de infraestructura y ECM con transporte tecnológico propio: introducir prueba adicional de parte central de ejes como obligatoria en niveles P4 y P5.",
+  "Presidente de la Oficina de Transporte Ferroviario (UTK): introducir obligación de registro de juegos de ruedas para ejes de vagones de mercancías conforme a la Guía EWT."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-17",
+ "titulo_erail": "Train derailment, 17-03-19, Taczanów - Pleszew (Poland)",
+ "ubicacion_erail": "Taczanów - Pleszew",
+ "n_recomendaciones_erail": 13,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

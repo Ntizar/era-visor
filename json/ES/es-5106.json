@@ -1,0 +1,40 @@
+{
+ "id": "es-5106",
+ "pais": "ES",
+ "erail_id": "ES-5106",
+ "md_es": "md-es/ES/2016/ES 28.05.2016 180223-160528-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0027/2016",
+ "titulo": "Rebase de señal en indicación de parada por tren regional exprés 17501 en la estación de Vilanova i la Geltrú (Barcelona)",
+ "fecha_suceso": "2016-05-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vilanova i la Geltrú",
+  "provincia": "Barcelona",
+  "pk": "635+888",
+  "linea": "Madrid Chamartín – Barcelona Estación de Francia (línea 200)",
+  "texto": "Estación de Vilanova i la Geltrú, vía general (vía I), sentido impar, entrada por vía 2, rebase de la señal de salida S1/2"
+ },
+ "entidades": [
+  "RENFE VIAJEROS",
+  "ADIF"
+ ],
+ "resumen": "El 28 de mayo de 2016 a las 09:50:39, el tren regional exprés 17501 de RENFE VIAJEROS, procedente de Barcelona con destino Madrid y con 14 minutos de retraso, entró en la estación de Vilanova i la Geltrú por vía 2. Tras pasar la señal de entrada E1 en indicación de anuncio de parada (amarillo) sin ponerse en disposición de parar, rebasó la señal de salida S1/2 en indicación de parada (rojo) a 72 km/h. El sistema ASFA provocó el frenado de emergencia y el tren se detuvo tras recorrer 160 m. Se produjo un conato de colisión por alcance sin talonamiento de agujas, sin víctimas ni daños materiales.",
+ "causa_directa": "Fallo humano del personal de conducción del tren regional exprés 17501, probablemente por mala percepción del riesgo (falta de atención o exceso de confianza) al no ponerse en disposición de parar tras la señal de entrada E1 en anuncio de parada y rebasar la señal S1/2 de salida en indicación de parada, incumpliendo los artículos 213 y 217 del Reglamento General de Circulación.",
+ "causas_sistemicas": "El maquinista realizaba su primer servicio con esa habilitación y circulaba con 14 minutos de retraso sobre el horario previsto, sin tener parada prescrita en la estación, lo que influyó en que asumiera un riesgo innecesario que contribuyó al rebase de la señal.",
+ "recomendaciones": [
+  "A AESF / RENFE VIAJEROS (nº 27/2016-1): En los cursos de formación o reciclaje impartidos al personal de conducción, especialmente en los relativos al conocimiento de la infraestructura, debe incidirse en la importancia de adecuar su marcha a lo reglamentariamente prescrito y mantener constantemente la atención a las órdenes e indicaciones de la señalización en vía, en especial las señales en indicación de anuncio de parada que ordenan al maquinista ponerse en condiciones de parar ante la señal siguiente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-05-28",
+ "titulo_erail": "Spad, 28-05-16, Vilanova i la Geltrú station (Barcelona) (Spain)",
+ "ubicacion_erail": "Vilanova i la Geltrú station (Barcelona)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

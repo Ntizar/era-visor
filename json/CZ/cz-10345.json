@@ -1,0 +1,42 @@
+{
+ "id": "cz-10345",
+ "pais": "CZ",
+ "erail_id": "CZ-10345",
+ "md_es": "md-es/CZ/2022/CZ-10345 - Interim statement Kolin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10345",
+ "titulo": "Colisión por circulación no autorizada más allá de la señal Se49 en la estación de Kolín (República Checa)",
+ "fecha_suceso": "2022-12-05",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "346,783",
+  "linea": null,
+  "texto": "Vía férrea categoría estatal, señal Se49, km 346,783, estación de ferrocarril de Kolín"
+ },
+ "entidades": [
+  "Inspección de Ferrocarriles (Dicr)"
+ ],
+ "resumen": "El 5 de diciembre de 2022 a las 20:25 h se produjo un suceso ferroviario extraordinario en la estación de Kolín (República Checa). Una maniobra circuló de forma no autorizada más allá de la señal Se49 en el km 346,783, colisionando con otra maniobra que circulaba en sentido contrario. La Inspección de Ferrocarriles inició la investigación el mismo día y ha realizado inspecciones del lugar, análisis de registradores de velocidad, datos del enclavamiento, documentación y declaraciones.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": "Informe de progreso de investigación (información interina). La investigación continúa para determinar causas y circunstancias.",
+ "fecha": "2022-12-05",
+ "titulo_erail": "Collision of the shunting sets of cars at Kolín station",
+ "ubicacion_erail": "Kolín station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

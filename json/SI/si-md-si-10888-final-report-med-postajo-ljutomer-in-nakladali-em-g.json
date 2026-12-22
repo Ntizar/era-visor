@@ -1,0 +1,47 @@
+{
+ "id": "si-md-si-10888-final-report-med-postajo-ljutomer-in-nakladali-em-g",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2020/si-10888 - final report, med postajo ljutomer in nakladališčem gornja radgona, 2. 3. 2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ST5-1 7/2027",
+ "titulo": "Colisión del tren de mercancías n.º 56490 contra un vehículo automóvil personal en paso a nivel entre Ljutomer y Gornja Radgona",
+ "fecha_suceso": "2020-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ljutomer",
+  "provincia": null,
+  "pk": "5.193",
+  "linea": "n.º 42 (Ljutomer - Gornja Radgona)",
+  "texto": "Paso a nivel regulado y señalizado con señales de tráfico por carretera, en la carretera local n.º 223181, localidad de Boreci, entre las estaciones de Ljutomer y la instalación de carga no ocupada de Gornja Radgona"
+ },
+ "entidades": [
+  "SŽ - Infrastruktura, d.o.o.",
+  "SŽ - Tovorni promet, d.o.o.",
+  "Občina Križevci"
+ ],
+ "resumen": "El 2 de marzo de 2020, el tren de mercancías n.º 56490 que circulaba desde Ljutomer hacia la instalación de carga de Radenci colisionó contra un vehículo Renault Captur que invadió el paso a nivel regulado en el PK 5.193 de la línea n.º 42. La conductora del vehículo no pudo apartarse a tiempo de la zona de peligro debido a la visibilidad insuficiente de la vía causada por la vegetación junto al lado izquierdo de la vía antes del paso a nivel. La locomotora diésel impactó contra el pilar de la puerta delantera derecha del vehículo, empujándolo hasta detenerse tras recorrer 95,8 m. La conductora del vehículo falleció y el vehículo quedó destruido; los daños en la locomotora fueron menores.",
+ "causa_directa": "Visibilidad insuficiente desde la carretera hacia la vía en dirección a la estación de Ljutomer debido a la vegetación (arbustos) que crece junto al lado izquierdo de la vía antes del paso a nivel, lo que impidió a la conductora del vehículo automóvil personal ver la aproximación del tren y apartarse a tiempo de la zona de peligro.",
+ "causas_sistemicas": "La supervisión existente sobre la visibilidad en los pasos a nivel es deficiente según el gestor de infraestructura ferroviaria. El escaso tráfico ferroviario en la línea (en promedio solo 2 pares de trenes a la semana) hace que los usuarios de la carretera, residentes locales, puedan ignorar completamente este tipo de peligro. Las líneas separadoras de carriles de la calzada estaban completamente descoloridas y deberían haber sido renovadas.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura vial (Municipio de Križevci): pintar líneas transversales de advertencia —marcas acústicas en la calzada— en el carril direccional de la carretera frente al paso a nivel 5.2 en el PK 5.193, desde ambas direcciones, más espaciadas cuanto más lejos del paso a nivel y más juntas cuanto más cerca.",
+  "Al gestor de la infraestructura ferroviaria (SŽ - Infrastruktura, d.o.o.): eliminación de la vegetación, arbustos y plantas altas de la franja de protección de la vía hasta el paso a nivel, en toda la curva izquierda."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-03-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5286523,
+ "lng": 16.1892155,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ljutomer",
+ "estacion": "Ljutomer"
+}

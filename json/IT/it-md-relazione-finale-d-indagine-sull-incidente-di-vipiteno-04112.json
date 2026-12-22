@@ -1,0 +1,49 @@
+{
+ "id": "it-md-relazione-finale-d-indagine-sull-incidente-di-vipiteno-04112",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2010/Relazione finale d'indagine sull'incidente di Vipiteno-04112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Rotura de vagón por deslizamiento de pasador del tensor central en tren RTC en la estación de Vipiteno",
+ "fecha_suceso": "2010-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Vipiteno",
+  "provincia": "Bolzano",
+  "pk": "217+358",
+  "linea": "Bolzano-Brennero",
+  "texto": "Progresiva 217+358, en correspondencia con el cartel indicador de velocidad máxima de la línea, vía de los impares"
+ },
+ "entidades": [
+  "RTC (Rail Traction Company SpA)",
+  "RFI",
+  "ATG Autotransport",
+  "DB Schenker Rail Deutschland"
+ ],
+ "resumen": "El 4 de noviembre de 2010, el tren 48867 de RTC, compuesto por locomotoras EU43 008 y 186.101 más 20 vagones doble planta para transporte de automóviles, salió de Brennero con destino a Verona Q.E. Al llegar a la estación de Vipiteno, el tren se detuvo debido a la rotura del tercer vagón desde la cabeza (vagón Laaeks 553 25 80 4367 518-4), que provocó la rotura de la Conducta General del freno y la intervención del frenado de emergencia. La rotura fue causada por el deslizamiento del pasador del tensor central que unía los dos semivagones del rodado. Se produjeron daños materiales al vagón, a la carga (2 automóviles deteriorados) y a la infraestructura, así como una perturbación de la circulación.",
+ "causa_directa": "Deslizamiento del pasador de seguridad del tensor central del vagón, no asegurado correctamente tras una intervención de mantenimiento (cambio del acoplamiento central) realizada en la Estación de Servicio Múnich Norte de DB Schenker Rail Deutschland entre el 08 y el 09 de septiembre de 2010.",
+ "causas_sistemicas": "Control insuficiente o no realizado de la reciente intervención de mantenimiento ejecutada en el tensor central del vagón; falta de verificación sistemática de los trabajos realizados en los órganos de tracción.",
+ "recomendaciones": [
+  "Verificación más puntual y sistemática de los trabajos realizados en los órganos de tracción de los vagones.",
+  "Al titular/detentor del vagón (ATG Autotransport): adoptar todas las acciones correctivas y preventivas necesarias para evitar la repetición del evento e informar a RTC de las soluciones adoptadas en un plazo de 3 meses.",
+  "Implementación del principio de 'cuatro ojos' (verificación por un segundo trabajador) en lugar de pruebas aleatorias para las tareas de montaje de pasadores de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.8956308,
+ "lng": 11.4401002,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sterzing-Pfitsch - Vipiteno-Val di Vizze",
+ "estacion": "Sterzing-Pfitsch - Vipiteno-Val di Vizze"
+}

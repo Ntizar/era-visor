@@ -1,0 +1,51 @@
+{
+ "id": "hu-md-2012-179-5-14032012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_179_5_14032012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-179-5",
+ "titulo": "Colisión entre tren de mercancías y tren de viajeros en la estación de Tárnok (Hungría)",
+ "fecha_suceso": "2012-03-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Tárnok",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 30 / 30M",
+  "texto": "Vía II de la estación de Tárnok, punto de cruce n.º 4"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "Rail Cargo Hungaria (RCH)",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "En la estación de Tárnok, el tren de mercancías n.º 42030-1, que regresaba sin autorización desde la línea abierta tras un retroceso autorizado previamente, descarriló en el punto de cruce n.º 4 y chocó a baja velocidad con el coche de control del tren de pasajeros regional n.º 4511, detenido en la segunda vía. El incidente se debió a factores humanos del maquinista y del responsable de la tracción del tren de mercancías. No se produjeron lesiones personales ni daños materiales más allá del punto de cruce afectado.",
+ "causa_directa": "El maquinista del tren de mercancías n.º 42030-1 realizó un segundo retroceso sin autorización del empleado de tráfico de la estación de Tárnok, infringiendo las normas aplicables, lo que provocó el descarrilamiento en el punto de cruce n.º 4 y la posterior colisión con el tren de viajeros n.º 4511.",
+ "causas_sistemicas": "Dificultades de comunicación: el conector del teléfono de vía junto a la señal de entrada «A» de Tárnok estaba inutilizado por vandalismo; el libro de ruta de la línea n.º 30 no incluía los datos de contacto telefónico de la estación de Tárnok; la locomotora no estaba equipada con radio de 450 MHz para la red de vías; el número de llamada de las llamadas iniciadas desde la red interna de MÁV no era devolvable. Además, la normativa sobre retrocesos en vía libre con sistema CSM no permitía la vigilancia efectiva del último vehículo del tren.",
+ "recomendaciones": [
+  "BA2012-179-5-1: A la Autoridad Nacional de Transporte: examinar la seguridad del riesgo de la normativa vigente sobre retrocesos en vía libre con CSM y modificarla si es necesario para mejorar la visibilidad durante los retrocesos.",
+  "BA2012-179-5-2: A la Autoridad Nacional de Transporte: obligar a MÁV Zrt. a garantizar que los libros de ruta incluyan el nombre y la información de contacto de todos los centros y oficinas de tráfico.",
+  "BA2012-179-5-3: A la Autoridad Nacional de Transporte: examinar durante las inspecciones la integridad y operatividad de la red de teléfonos de vía y tomar medidas correctoras.",
+  "BA2012-179-5-4: A la Autoridad Nacional de Transporte: obligar a las empresas ferroviarias a instalar en sus locomotoras equipos de radio adecuados a la red de radio del gestor de infraestructura.",
+  "BA2012-179-5-5: A la Autoridad Nacional de Transporte: examinar si la indicación de un número de teléfono no devolvable en los teléfonos utilizados para la gestión del tráfico constituye un riesgo de seguridad y eliminarlo en caso afirmativo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-03-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3652962,
+ "lng": 18.8735221,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tárnok",
+ "estacion": "Tárnok"
+}

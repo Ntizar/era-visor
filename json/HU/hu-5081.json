@@ -1,0 +1,45 @@
+{
+ "id": "hu-5081",
+ "pais": "HU",
+ "erail_id": "HU-5081",
+ "md_es": "md-es/HU/2016/HU 05.05.2016 2016-0490-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0490-5",
+ "titulo": "Colisión entre tren de pasajeros y ciclomotor en paso a nivel sin protección de la estación de Tószeg",
+ "fecha_suceso": "2016-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tószeg",
+  "provincia": "Jász-Nagykun-Szolnok",
+  "pk": "103+81",
+  "linea": "línea ferroviaria n.º 145 (Szolnok – Lakitelek)",
+  "texto": "Paso a nivel sin protección técnica en el extremo del lado del punto kilométrico inicial de la estación de Tószeg, pk 103+81, calle Kölcsey/Gőgös"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles del Estado Húngaro, S.A.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 5 de mayo de 2016 a las 16:45, el tren regional de pasajeros n.º 37123 ( itinerario Szolnok – Kecskemét) colisionó con un ciclomotorista en un paso a nivel sin protección técnica situado en el pk 103+81 de la estación de Tószeg. El maquinista detectó al conductor del ciclomotor a unos 70–80 metros del cruce, aplicó frenado de emergencia pero no pudo evitar la colisión. El conductor del ciclomotor falleció en el lugar. La visibilidad del paso a nivel no estaba garantizada según la normativa húngara, y el ciclomotorista cruzó sin detenerse ni observar.",
+ "causa_directa": "El ciclomotorista, que conocía bien la zona, accedió a los raíles del paso a nivel sin observación ni detención, sin mirar en dirección al tren que se aproximaba.",
+ "causas_sistemicas": "La visibilidad hacia el paso a nivel no estaba garantizada de la manera prescrita en el Decreto 20/1984. (XII. 21.) KM. Las preseñales de las señales de entrada de ambos extremos de la estación llevaban más de diez años inutilizadas, lo que generaba una cultura de aproximación «por costumbre» sin reducción de velocidad por parte de los maquinistas. La falta de visibilidad en otros pasos a nivel próximos aumentaba el riesgo general.",
+ "recomendaciones": [
+  "BA2016-0490-5-01A: KBSZ propone a la Inspección de Transporte de la Subdelegación del Gobierno del Condado de Jász-Nagykun-Szolnok que examine la configuración y el entorno de los pasos a nivel afectados y situados en sus inmediaciones, y adopte las medidas necesarias para garantizar la visibilidad hacia la vía férrea conforme a la normativa."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-05-05",
+ "titulo_erail": "Level crossing accident, 05-05-16, Tószeg station (Hungary)",
+ "ubicacion_erail": "Tószeg station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.0979381,
+ "lng": 20.138391,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tószeg",
+ "estacion": "Tószeg"
+}

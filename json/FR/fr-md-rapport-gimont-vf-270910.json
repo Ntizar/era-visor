@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-rapport-gimont-vf-270910",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2010/Rapport_Gimont_VF-270910.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEA-TT-2010-015",
+ "titulo": "Colisión entre un TER y un camión en el paso a nivel n.º 76 de Gimont (Gers)",
+ "fecha_suceso": "2010-09-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gers",
+  "pk": null,
+  "linea": "Toulouse-Auch",
+  "texto": "Paso a nivel n.º 76 sin guardia con cruz de San Andrés, lugar llamado Julias, vía comunal n.º 10"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 27 de septiembre de 2010 a las 8h40, un TER con destino de Auch a Toulouse atropelló un camión en el paso a nivel n.º 76, no vigilado y equipado solo con cruz de San Andrés, en Gimont (Gers). El balance fue de 11 heridos, uno de ellos grave. La causa directa fue la incapacidad del camión para cruzar el paso a nivel antes de que el tren lo alcanzara, perceptible solo 11 segundos antes. Dos factores determinaron la situación: el plazo insuficiente entre la visibilidad del tren y su llegada al PN, y el trazado de la vía comunal que impedía a los vehículos de gran gabarito situarse correctamente para percibir la llegada de los trenes.",
+ "causa_directa": "Incapacidad del camión para cruzar el paso a nivel antes de que el tren, perceptible 11 segundos antes, lo alcanzara. El plazo insuficiente entre el momento en que el tren entra en el campo de visión del usuario de la carretera y el momento en que alcanza el PN no permite a un vehículo pesado arrancar y cruzar la totalidad del paso a nivel.",
+ "causas_sistemicas": "El trazado de la vía comunal n.º 10 al aproximarse y cruzar la vía férrea no permite a los conductores de vehículos de gran gabarito situarse en la entrada del PN de manera que perciban correctamente la llegada de los trenes, obligándolos a efectuar una maniobra delicada a baja velocidad. El PN carecía de señalización automática luminosa y sonora (solo tenía cruz de San Andrés) pese a circular trenes a velocidad superior a 40 km/h.",
+ "recomendaciones": [
+  "R1 (DGITM, RFF): Velar por equipar en el plazo anunciado (hasta 2013), conforme al plan de seguridad de pasos a nivel de junio 2008, con señalización automática luminosa y sonora con o sin barreras los pasos a nivel no vigilados con cruz de San Andrés donde la velocidad de los trenes supera 40 km/h sin exceder 90 km/h.",
+  "R2 (RFF y municipio de Gimont): Asegurar rápidamente la vía de acceso al caserío de Julias, suprimiendo el paso a nivel n.º 76 o acondicionando su cruce mediante instalación de señalización luminosa y sonora y rectificación del trazado de la vía comunal n.º 10 a su aproximación.",
+  "R3 (Municipio de Gimont): En espera de la supresión del PN n.º 76 o de la instalación de señalización luminosa y sonora, privilegiar para vehículos pesados el acceso al caserío de Julias por la vía que cruza la vía férrea mediante un paso inferior.",
+  "Recordar a las empresas ferroviarias y a sus conductores las reglas de uso del avisador sonoro al aproximarse a los pasos a nivel señalizados con señal «S»."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

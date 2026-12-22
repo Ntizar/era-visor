@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-c2-04r-summary-150404",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2004/C2-04R-Summary-150404.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 2/2004 R",
+ "titulo": "Descarrilamiento de vagones cisterna de metanol en vías de Kaukomarkkinat Oy en el puerto de Hamina",
+ "fecha_suceso": "2004-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vías de propiedad de Kaukomarkkinat Oy en el puerto de Hamina"
+ },
+ "entidades": [
+  "Kaukomarkkinat Oy"
+ ],
+ "resumen": "El 15 de abril de 2004 descarrilaron tres vagones cisterna rusos de transporte de metanol en el puerto de Hamina. El incidente dañó las vías en una longitud de aproximadamente 50 metros. La causa fue el mal estado de las vías privadas de Kaukomarkkinat Oy, con soldaduras deficientes en las fijaciones de riel en forma de J.",
+ "causa_directa": "Soldadura deficiente de las fijaciones de riel en forma de J fabricadas con perfiles planos de hierro; solo se habían soldado los extremos a las placas base. El desprendimiento de algunas fijaciones generó una reacción en cadena que provocó el desprendimiento de las fijaciones de la curva exterior en unos 40 metros y el ensanchamiento de las vías bajo los vagones.",
+ "causas_sistemicas": "Falta de inspección periódica de vías privadas por las que se transportan mercancías peligrosas. Ausencia de instrucciones específicas en las Normas y Reglamentos Técnicos Ferroviarios (RAMO) sobre la fijación de rieles mediante perfiles planos de hierro en forma de J.",
+ "recomendaciones": [
+  "Que el estado de vías de propiedad privada y desvíos por los que se transporten mercancías peligrosas sea inspeccionado una vez al año por un experto competente.",
+  "Que las Normas y Reglamentos Técnicos Ferroviarios (RAMO) incluyan instrucciones sobre la fijación de los rieles mediante perfiles planos de hierro en forma de J."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2004-04-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

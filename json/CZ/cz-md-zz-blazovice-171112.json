@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-zz-blazovice-171112",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2012/ZZ_Blazovice-171112.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4034/2012/DI",
+ "titulo": "Colisión del tren de pasajeros Os 4112 con el brazo de un vehículo de tracción especial en la estación ferroviaria de Blažovice",
+ "fecha_suceso": "2012-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Blažovice",
+  "provincia": null,
+  "pk": "16,998",
+  "linea": "Holubice – Blažovice",
+  "texto": "Vía de interés nacional, extremo de la vía 2 de la estación ferroviaria de Blažovice, pk 16,998"
+ },
+ "entidades": [
+  "Administración de la Infraestructura Ferroviaria de Transporte (SŽDC, s. o.)",
+  "Ferrocarriles Checos, a. s. (ČD)"
+ ],
+ "resumen": "El 17 de noviembre de 2012, el tren regional de pasajeros Os 4112 colisionó con el brazo giratorio de una máquina de trabajo (excavadora SVP 74) que invadió el perfil de circulación de la vía por la que circulaba el tren. Los trabajos consistían en el relleno de balasto en el extremo no excluido de la estación de Blažovice. La guardia de seguridad abandonó su puesto sin haberse interrumpido ni finalizado el trabajo, y el maquinista de la máquina no fue informado del paso del tren. El tren no pudo detenerse a tiempo y chocó contra el brazo de la máquina, dañando el frontal del HDV del tren y el SHV del SVP 74.",
+ "causa_directa": "Invasión del perfil de circulación de la vía en servicio por parte de una máquina de trabajo (excavadora SVP 74), que giró su brazo hacia la vía por la que circulaba el tren Os 4112.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura que regulan las actividades de garantía de seguridad en el puesto de trabajo. El responsable de los trabajos no estaba apto para la actividad realizada, no se acordaron formalmente las condiciones de comunicación con el empleado de tráfico, no se colocó cinta de seguridad ni se estableció velocidad reducida, y se trabajó en línea electrificada sin corte de tensión.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Daños materiales totales: 299 400 Kč. Sin heridos. La Inspección Ferroviaria no emitió recomendaciones de seguridad.",
+ "fecha": "2012-11-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.1638776,
+ "lng": 16.7986896,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Blažovice",
+ "estacion": "Blažovice"
+}

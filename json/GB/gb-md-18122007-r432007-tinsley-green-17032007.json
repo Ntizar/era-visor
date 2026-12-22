@@ -1,0 +1,51 @@
+{
+ "id": "gb-md-18122007-r432007-tinsley-green-17032007",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2007/18122007_R432007_Tinsley_Green_17032007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "43/2007",
+ "titulo": "Casi accidente involucrando a un trabajador de vía en Tinsley Green Junction, cerca del Aeropuerto de Gatwick",
+ "fecha_suceso": "2007-03-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Gatwick Airport",
+  "provincia": "Sussex",
+  "pk": null,
+  "linea": "Londres–Three Bridges–Brighton",
+  "texto": "Tinsley Green Junction, a 1,5 km al sur de la estación de Gatwick Airport, en los desvíos 1732A (cruzamiento), vía rápida ascendente hacia bucle de plataforma ascendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Southern Railway"
+ ],
+ "resumen": "El 17 de marzo de 2007, el maquinista del tren 1M20 (servicio Brighton–Watford Junction) informó al señalizador de que un miembro del personal de mantenimiento de vía se había apartado del paso del tren con solo segundos de margen. El incidente ocurrió mientras el tren era enrutado desde la vía rápida ascendente hacia el bucle de plataforma ascendente mediante los cruces 1732A en Tinsley Green Junction. Un soldador estaba realizando reparaciones en la punta del cruce cuando tuvo que apartarse precipitadamente. Ninguno de los trabajadores resultó herido, aunque todos quedaron conmocionados.",
+ "causa_directa": "Un miembro del personal de mantenimiento de vía se retrasó en apartarse del camino del tren 1M20 porque el sistema de trabajo implementado por el COSS no tuvo en cuenta la posibilidad de que trenes fueran enrutados desde la vía rápida ascendente hacia el bucle de plataforma ascendente mediante el cruce en el que el equipo estaba trabajando.",
+ "causas_sistemicas": "El COSS tenía experiencia limitada en trabajos en Zona Roja junto a cruces. La práctica habitual del equipo de soldadura consistía en confiar en el vigía observando la posición de los aparatos de vía para determinar si un tren se aproximaba por la ruta correcta. El libro de reglas y documentos de explotación no son explícitos sobre el sistema de trabajo correcto cuando se trabaja más allá de los desvíos de entrada, lo que anima a algunos trabajadores a implantar sistemas no oficiales basados en la comprobación visual de la posición de los desvíos.",
+ "recomendaciones": [
+  "Network Rail debe evaluar la competencia de los soldadores para actuar como COSS en trabajos en Zona Roja",
+  "Network Rail debe revisar las normas y la formación relacionadas con el trabajo en ubicaciones más allá de los desvíos de entrada, incluyendo que los vigías deben dar advertencia y el personal debe trasladarse a posición de seguridad para todos los trenes que se aproximen por puntos en dirección aguja",
+  "Network Rail debe modificar sus procesos de gestión para exigir que todos los formularios RT9909 contengan detalles de cualquier cruzamiento y/o punto de alta velocidad, la dirección y velocidad de los movimientos de tren asociados y una advertencia específica sobre peligros en dichas ubicaciones",
+  "Network Rail debe realizar una evaluación detallada de la forma en que se aplican el Documento de Proceso de Negocio 0019 y el Procedimiento de Mantenimiento Estándar 0094, incluyendo encuesta a Planificadores de Trabajos",
+  "Network Rail debe implantar un proceso para comprobar que se ha seleccionado un sistema de trabajo seguro apropiado y la adecuación del formulario RSOS resultante",
+  "Network Rail debe evaluar la viabilidad de configurar el SSOWPS para que compruebe automáticamente que los datos del lugar de trabajo corresponden con la ubicación real",
+  "Network Rail debe revisar la presentación de la información en la Tabla A de sus Apéndices Seccionales para aclarar la dirección de los movimientos de tren señalizados a través de cruces y cruzamientos"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-03-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.1567346,
+ "lng": -0.1609224,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gatwick Airport",
+ "estacion": "Gatwick Airport"
+}

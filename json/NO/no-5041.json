@@ -1,0 +1,48 @@
+{
+ "id": "no-5041",
+ "pais": "NO",
+ "erail_id": "NO-5041",
+ "md_es": "md-es/NO/2016/NO 26.02.2016 2016-07 Sinsen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/07",
+ "titulo": "Suceso ferroviario grave por fallo de frenos de vehículo de mantenimiento en la estación de metro de Sinsen, Noruega",
+ "fecha_suceso": "2016-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Sinsen",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de metro de Sinsen, dirección hacia Carl Berners plass, aprox. 600 m recorridos sin control"
+ },
+ "entidades": [
+  "Sporveien T-banen AS",
+  "Sporveien Oslo AS",
+  "Jernbaneverket",
+  "Statens jernbanetilsyn",
+  "SRS Sjölanders AB"
+ ],
+ "resumen": "En la noche del 26 de febrero de 2016, los frenos de un vehículo de mantenimiento con capacidad de circulación sobre raíles fallaron durante una tarea de mantenimiento en la estación de metro de Sinsen (Noruega). A bordo había dos personas que, al percibir que no podían detener el vehículo, decidieron saltar antes de que la velocidad fuera excesiva. Ambos sufrieron lesiones leves y consiguieron avisar a un equipo de trabajo en la vía. El vehículo rodó sin control unos 600 metros en dirección a Carl Berners plass hasta detenerse.",
+ "causa_directa": "Fallo del sistema de frenos: no había líquido de frenos en uno de los circuitos hidráulicos y la presión de frenado era inestable en el otro circuito debido a una fuga interna en el cilindro principal.",
+ "causas_sistemicas": "El sistema de frenos no cumple con el reglamento de requisitos, BOStrab ni EN 15746. La Autoridad Ferroviaria de Noruega no detectó las deficiencias del sistema de frenos al conceder la autorización para poner en servicio el vehículo. Los procedimientos de mantenimiento no lograron prevenir los fallos. La inspección de salida no estaba diseñada para detectar estos fallos. El conductor no recibía ninguna notificación automática de caída de presión en los circuitos de frenos.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2016/08T: La Autoridad Ferroviaria del Estado (Statens jernbanetilsyn) debe solicitar a las empresas que valoren restricciones de uso para vehículos con este tipo de sistema de frenos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-02-26",
+ "titulo_erail": "Runaway, 26-02-16, Sinsen (Norway)",
+ "ubicacion_erail": "Sinsen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9373856,
+ "lng": 10.7818292,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sinsen",
+ "estacion": "Sinsen"
+}

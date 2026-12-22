@@ -1,0 +1,43 @@
+{
+ "id": "pt-225",
+ "pais": "PT",
+ "erail_id": "PT-225",
+ "md_es": "md-es/PT/2006/RF_F2021_02_PT_225_PN_Oeste_2006out28.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20061028",
+ "titulo": "Colisión de tren regional con automóvil en el paso a nivel 170,418 (Linha do Oeste), cerca de Monte Real",
+ "fecha_suceso": "2006-10-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Monte Real",
+  "provincia": "Leiria",
+  "pk": "170,418",
+  "linea": "Linha do Oeste",
+  "texto": "Paso a nivel automatizado entre el apeadero de Regueira de Pontes y la estación de Monte Real, lugar de Casal/Ameixeira, freguesia de Monte Real, concelho de Leiria"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 28 de octubre de 2006, el tren regional de pasajeros n.º 6457 con destino a Figueira da Foz, formado por una UDD 467, colisionó con un vehículo automóvel ligero de pasajeros en el paso a nivel automatizado del pk 170,418 de la Linha do Oeste. El automóvil cruzó el paso a nivel desde la derecha en sentido de circulación del tren sin respetar las señales luminosas y acústicas activadas. La colisión se produjo en el lateral izquierdo del automóvil, que quedó bajo la cabina de conducción del tren y fue arrastrado unos 300 metros hasta la detención. Los daños materiales ascendieron a 3.200 EUR, con destrucción total del vehículo.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 3,
+ "heridos_graves": 1,
+ "notas": "GPIAAF decidió cerrar el proceso con un informe factual sin análisis ni conclusiones sobre causas, dado que no constituye accidente grave, existen lagunas en el proceso de investigación, ha transcurrido mucho tiempo y no hay nuevas lecciones de seguridad relevantes por extraer. Antes de 2013 se instalaron semibarreras automáticas en el paso a nivel y se despejó la visibilidad de la vía.",
+ "fecha": "2006-10-28",
+ "titulo_erail": "Level crossing accident, 28/10/2006, Level crossing type C (without barriers)located in open line , in a farmer (Portugal)",
+ "ubicacion_erail": "Level crossing type C (without barriers)located in open line , in a farmer",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.8559856,
+ "lng": -8.8476897,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Monte Real",
+ "estacion": "Monte Real"
+}

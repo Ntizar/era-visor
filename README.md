@@ -351,6 +351,81 @@ de MBs y "sigue saliendo mal" aunque el servidor ya esté bien.
 - **Capas extra:** LTV. *(El clima histórico del día ya está: ERA5 en cada ficha.)*
 - **API JSON pública** (Pages ya sirve `data/db/`).
 
+## Base europea eRAIL en el visor (2026-12-22)
+
+Además de la base española auditada, el visor tiene **toda la ERA en JSON**: las investigaciones de
+la base eRAIL (Excel oficial `erail database 02.12.2026.xlsx`) y todos los informes de investigación
+en castellano convertidos a JSON con `qwen4`. Selector de ámbito **España · CIAF** /
+**Europa · eRAIL** y mapa OpenStreetMap para toda Europa.
+
+| Métrica | Valor |
+|---|---|
+| Registros en `data/db/erail.json` | **6318** (30 países): 4139 investigaciones eRAIL + 2179 informes sin registro eRAIL |
+| Informes en castellano estructurados (`json/<CC>/<id>.json`, qwen4) | **3952**: expediente, estación, pk, línea, resumen, causa directa, causas sistémicas, recomendaciones, entidades |
+| Informe completo en castellano vinculado (`md-es/<CC>/<AAAA>/`) | **3994** |
+| Recomendaciones de seguridad | 12568 |
+| Con coordenadas | **4097 (65%)** · 347 España auditada · 3060 estación/apeadero de OpenStreetMap (punto sobre la vía) · 683 punto medio de la línea entre dos estaciones · 26 población |
+| Sin coordenadas | 2221 (el texto no nombra un lugar resoluble: pasos a nivel sin nombre, vías de servicio, tramos sin extremos) |
+
+**Qué es «exacto» aquí y qué no.** El punto `estacion_osm` es la estación o apeadero de
+OpenStreetMap con el mismo nombre (sin tildes, sin «station/hl. n./Bahnhof»): está sobre la vía.
+`linea_entre` es el punto medio entre las dos estaciones de un tramo. `poblacion_osm` es el centro
+del municipio: sirve para el mapa, no para el punto exacto. Nada de esto está auditado contra la red
+nacional como la base española (`geo_veredicto = duda` en cada ficha).
+
+| País | Registros |
+|---|---|
+| CZ | 767 |
+| HU | 759 |
+| ES | 644 |
+| RO | 543 |
+| DE | 454 |
+| GB | 440 |
+| FI | 389 |
+| AT | 260 |
+| NO | 252 |
+| DK | 220 |
+| FR | 181 |
+| HR | 174 |
+| BE | 168 |
+| PL | 162 |
+| IT | 139 |
+| SE | 124 |
+| PT | 104 |
+| SI | 95 |
+| IE | 87 |
+| BG | 82 |
+| SK | 74 |
+| RS | 56 |
+| LV | 32 |
+| NL | 30 |
+| EE | 28 |
+| EL | 25 |
+| CH | 12 |
+| LT | 10 |
+| LU | 6 |
+| XT | 1 |
+
+**Pipeline** (cada paso reanudable, caches en `data/erail/_*.json`):
+
+```shell
+python scripts/erail_europa.py extraer        # Excel oficial → data/erail/europa-investigaciones.json (+ por país)
+python scripts/erail_europa.py lugares        # texto de ubicación → lugar/tipo/extremos (IA por lotes)
+python scripts/erail_europa.py estaciones     # gacetilla de estaciones por país (Overpass/OSM) → _estaciones/
+python scripts/erail_europa.py geocodificar   # lugar → lat/lng (gacetilla; resto Photon; España = DB auditada)
+python scripts/erail_europa.py vincular-md    # investigación ↔ informe en castellano md-es/<CC>/<AAAA>/
+python scripts/erail_europa.py traducir       # campos de texto al español (IA por lotes)
+python scripts/erail_europa.py md-es          # ficha Markdown en castellano por investigación
+python scripts/md_a_json.py                   # md-es → json/<CC>/<id>.json con qwen4 (~3 s/informe, 5 peticiones máx.)
+python scripts/md_a_json.py --geolocalizar --photon   # informe → lat/lng por su estación (gacetilla) o su pueblo
+python scripts/erail_europa.py publicar       # → data/db/erail.json + data/db/erail-detalle.json
+```
+
+**Lo que falta para la calidad de España en toda Europa:** una red ferroviaria por país para
+interpolar los puntos kilométricos sobre la vía (los pk ya están en el JSON de cada informe) y la
+auditoría de los puntos `duda` contra el informe. Un informe croata quedó sin estructurar (el
+proveedor del modelo lo bloquea por contenido).
+
 ## Referencias
 
 - `docs/analisis-inicial.md` — análisis de exploración de la fuente (eRAIL, web ERA, conteos por

@@ -1,0 +1,43 @@
+{
+ "id": "no-md-parkveien-report-290808",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2008/Parkveien-report-290808.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/07",
+ "titulo": "Colisión entre un tranvía y un minibús en la glorieta Parkveien–Henrik Ibsensgate, Oslo",
+ "fecha_suceso": "2008-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Línea C109 (Henrik Ibsens gate)",
+  "texto": "Glorieta en la intersección Parkveien × Henrik Ibsensgate × Løkkeveien, Oslo"
+ },
+ "entidades": [
+  "Oslo Sporvognsdrift AS",
+  "Asker og Bærum taxisentral"
+ ],
+ "resumen": "El 29 de agosto de 2008 a las 23:45, un tranvía tipo SL95 y un minibús Mercedes-Benz 413 CDI colisionaron en la glorieta de Parkveien/Henrik Ibsensgate/Løkkeveien en Oslo. El tranvía entró en la rotonda al no observar tráfico y aceleró; un minibús entró desde la izquierda del tranvía y fue impactado por el lateral derecho, siendo empujado contra un muro de piedra en la isla central. Siete personas resultaron heridas. La investigación determinó que los puntos ciegos del conductor del tranvía (espejo lateral izquierdo y pilar) ocultaban el minibús antes de la colisión.",
+ "causa_directa": "Los puntos ciegos creados por el espejo lateral izquierdo y un pilar lateral en la cabina del conductor del tranvía SL95 ocultaban la parte frontal del minibús durante los segundos previos a la colisión. El ángulo constante entre ambos vehículos impedía detectar movimiento relativo.",
+ "causas_sistemicas": "El tranvía circulaba a velocidad superior a la establecida en las disposiciones internas de Oslo Sporvognsdrift AS para el paso por glorietas. Las directrices noruegas de diseño de carreteras no contemplan cuestiones relacionadas con el tranvía. No existía señalización de prioridad para el tranvía en la glorieta. El punto ciego asociado al espejo lateral izquierdo no había sido objeto de evaluación de seguridad por parte de la operadora.",
+ "recomendaciones": [
+  "JB 2009/13 T – A la Autoridad Ferroviaria de Noruega: ordenar a Oslo Sporvognsdrift AS que evalúe la seguridad relacionada con los puntos ciegos del tranvía y garantice la visibilidad necesaria al conductor.",
+  "JB 2009/14 T – A la Autoridad Ferroviaria de Noruega: ordenar a Oslo Sporvognsdrift AS que revise el patrón óptimo de conducción y velocidad al entrar y atravesar intersecciones y glorietas, considerando la energía cinética y la distancia de frenado del tranvía.",
+  "JB 2009/15 T – A la Dirección de Carreteras de Noruega, al Ayuntamiento de Oslo (Departamento de Transportes) y a la Autoridad Ferroviaria de Noruega: evaluar la idoneidad de trazados de tranvía a través de glorietas y la necesidad de sistemas de información y aviso para otros usuarios de la vía.",
+  "JB 2009/16 T – Al Ayuntamiento de Oslo (Departamento de Transportes) y a la Autoridad Ferroviaria de Noruega: evaluar si las disposiciones circulares de piedra en las islas centrales de las glorietas son perjudiciales para la seguridad y deben retirarse."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

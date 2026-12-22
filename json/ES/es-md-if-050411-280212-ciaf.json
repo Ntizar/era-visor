@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-050411-280212-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-050411-280212-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0025/2011",
+ "titulo": "Descarrilamiento del tren de mercancías 91103 por rebase de señal en la estación de Rubí (Barcelona)",
+ "fecha_suceso": "2011-04-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rubí",
+  "provincia": "Barcelona",
+  "pk": "6+707",
+  "linea": "246 Mollet Sant Fost - Castellbisbal",
+  "texto": "Cambiador de hilo CH6, situado a continuación de la señal S1/1 (PK 6+580), dentro del túnel de salida de la estación de Rubí, lado Mollet Sant Fost, vía II banalizada"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de abril de 2011 a las 15:30 h, el tren de mercancías 91103 de Renfe Operadora, procedente de Barcelona Morrot con destino Figueres Vilafant, rebasó indebidamente la señal de salida S1/1 de la estación de Rubí en indicación de parada (rojo). Como consecuencia, el tren accedió al cambiador de hilo CH6 que no estaba dispuesto para ancho UIC, perdiéndose la continuidad del carril izquierdo y provocando el descarrilamiento de la primera locomotora y el primer eje de la segunda. El personal de conducción incumplió varias normas del RGC relativas a la atención a señales y detención ante las mismas.",
+ "causa_directa": "Rebase indebido por el tren 91103 de la señal de salida S1/1 de la estación de Rubí en indicación de parada, por incumplimiento de las órdenes dadas por la señal al personal de conducción. Como consecuencia, el tren accedió al cambiador de hilo CH6 no dispuesto para ancho UIC, perdiéndose la continuidad del carril izquierdo y provocando el descarrilamiento.",
+ "causas_sistemicas": "Las balizas ASFA instaladas eran solo para ancho convencional, lo que impedía que los trenes UIC recibieran señales desde la vía y obligaba a circular con doble maquinista. La visibilidad de la señal S1/1 se veía dificultada por el trazado curvo, pilares de marquesina, mobiliario urbano y carteles indicadores. La consigna serie A de la estación de Rubí no establecía ninguna condición sobre el cambiador de hilo CH6 para los itinerarios de entrada en ancho UIC.",
+ "recomendaciones": [
+  "Estudiar la posibilidad de mejorar la visibilidad de la señal de salida S1/1 de la estación de Rubí. (Destinatario: Adif, ref. 25/10-1)",
+  "Estudiar la posibilidad de incluir, en el programa de explotación del enclavamiento de la estación de Rubí, condiciones en los cambiadores de hilo y demás aparatos de vía de forma que, en el establecimiento de los itinerarios, se tenga en cuenta la orientación de estos aparatos de vía, cuando estén a continuación de una señal y puedan verse afectados por un posible rebase de la misma. (Destinatario: Adif, ref. 25/10-2)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "dk-10136",
+ "pais": "DK",
+ "erail_id": "DK-10136",
+ "md_es": "md-es/DK/2020/DK-10136 - 2020-335 Rapport, Oddesundbroen (03.10.2020).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-335",
+ "titulo": "Colisión de tren con plataforma elevadora en Oddesundbroen (Thybanen), fallecimiento de un trabajador",
+ "fecha_suceso": "2020-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "11,5-11,6",
+  "linea": "Thybanen (Struer–Thisted)",
+  "texto": "Puente de Oddesundbroen, tramo 34, vía única"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva",
+  "Ommen",
+  "Malus"
+ ],
+ "resumen": "Un trabajador especializado lituano falleció cuando la cesta de una plataforma elevadora en la que se encontraba fue alcanzada por el tren RA 5574 sobre el puente de Oddesundbroen. La vía no estaba cerrada al tráfico ferroviario y no se había concedido permiso para iniciar el trabajo. El Plan de Seguridad Ferroviaria preveía trabajo con andamios, pero se estaban utilizando plataformas elevadoras sin que el plan fuera actualizado. La maniobra de posicionamiento de la plataforma antes del corte de vía puso en peligro la seguridad ferroviaria.",
+ "causa_directa": "La cesta de la plataforma elevadora fue colocada sobre la vía antes de que la vía estuviera cortada e inmediatamente antes de que pasara el último tren, siendo alcanzada por el tren RA 5574.",
+ "causas_sistemicas": "El Plan de Seguridad Ferroviaria vigente no cubría el uso de plataformas elevadoras en sustitución de andamios ni los riesgos de la maniobra de posicionamiento antes del corte de vía. Ni el contratista (Ommen) ni la empresa de seguridad (Malus) ni el promotor (Banedanmark) aseguraron que el plan fuera adecuado para el cambio de procedimiento. Las inspecciones de Banedanmark no incluyeron verificación del cumplimiento del plan durante el trabajo real.",
+ "recomendaciones": [
+  "DK-2021 R 3: La Autoridad de Transporte debe garantizar que Banedanmark establezca procedimientos para revisar continuamente el Plan de Seguridad Ferroviaria con las partes implicadas y actualizarlo ante cambios en los trabajos, y que Banedanmark realice inspecciones eficaces de que el plan sea adecuado y se cumpla. Si la colocación de material puede afectar a la seguridad ferroviaria, deben adoptarse medidas de seguridad necesarias."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-10-03",
+ "titulo_erail": "Trains collision with an obstacle, 03/10/2020, Oddesundbroen, Denmark",
+ "ubicacion_erail": "Oddesundbroen",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

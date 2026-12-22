@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-hu-15-07-2014-2014-0702-5-zj-alairva-budapest-nyugati",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 15.07.2014 2014-0702-5_ZJ_alairva_Budapest, Nyugati.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0702-5",
+ "titulo": "Incendio en material rodante del metro de Budapest, estación Nyugati, línea M3",
+ "fecha_suceso": "2014-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Nyugati pályaudvar",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "M3 de metro de Budapest",
+  "texto": "Túnel en profundidad entre Lehel tér y Nyugati pályaudvar, cerca de la señalización 119M, a unos 200 m antes de la estación"
+ },
+ "entidades": [
+  "BKV Zrt."
+ ],
+ "resumen": "El cuarto coche (3098 ps.) del tren E15 que circulaba desde Lehel tér hacia Nyugati pályaudvar experimentó una fuerte luminosidad y detonación causadas por un cortocircuito en el circuito de tracción. Un fragmento metálico procedente del desgaste del raíl se intercaló entre el colector de corriente y el soporte de muelle del bogie, provocando un arco eléctrico que incendió la cubierta de los cables del motor de tracción. El metal fundido cayó sobre la alfombra de programación, incendiando la mezcla de aceite y barro acumulada en la vía. Los pasajeros fueron evacuados y la estación cerrada; la línea M3 estuvo excluida del servicio durante 230 minutos.",
+ "causa_directa": "Un fragmento metálico largo y fino procedente del desgaste de la cabeza del raíl se introdujo entre el colector de corriente y el soporte de muelle del bogie, provocando un cortocircuito y un arco eléctrico que incendió la cubierta de los cables del motor de tracción. Las gotas de metal fundido encendieron la mezcla de aceite y barro acumulada sobre la alfombra de programación.",
+ "causas_sistemicas": "Acumulación regular de mezcla de aceite y barro en la parte inferior de los vehículos y en la vía, no eliminada durante el mantenimiento rutinario. La tecnología de limpieza actual (despolvorización mecánica) no es adecuada para eliminar el barro de aceite. El sistema de tracción de tercer raíl con colector inferior genera arcos eléctricos continuamente, lo que constituye un riesgo de incendio en presencia de materiales inflamables acumulados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La CI no considera necesaria la emisión de recomendaciones de seguridad dado que BKV Zrt. ya adoptó medidas correctivas bajo procedimiento de la Autoridad Nacional de Transporte. BKV Zrt. está formalizando un contrato con contratista externo para la retirada profesional de la mezcla de aceite y barro como residuo peligroso, prevista para el primer trimestre de 2016. La eliminación definitiva de la dispersión de aceite se logrará con la modernización de toda la flota, prevista para 2017.",
+ "fecha": "2014-07-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5108516,
+ "lng": 19.0559665,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyugati pályaudvar",
+ "estacion": "Nyugati pályaudvar"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "pl-663",
+ "pais": "PL",
+ "erail_id": "PL-663",
+ "md_es": "md-es/PL/2009/Final-report_06042009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de tren tras colisión con tractor en paso a nivel de la línea 404 Szczecinek–Kołobrzeg",
+ "fecha_suceso": "2009-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Karlino",
+  "provincia": null,
+  "pk": "65.781",
+  "linea": "404 Szczecinek - Kołobrzeg",
+  "texto": "Paso a nivel de categoría D en km 65.781, tramo Białogard - Karlino, vía nº 1"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Zachodniopomorski Zakład Przewozów Regionalnych"
+ ],
+ "resumen": "El tren regional ROPJr nº 87444 (Kołobrzeg – Poznań Główny), formado por un EZT EN57-975, circulaba a 88 km/h cuando al cruzar el paso a nivel de categoría D en km 65.781 un tractor Iveco con remolque entró desde el lado izquierdo impactando contra la cabina del maquinista del coche «ra». El impacto provocó el descarrilamiento del coche «ra», que quedó destruido y perpendicular a la vía, la rotura del tren entre los coches «ra» y «S», y la ignición del combustible del automóvil tras desprenderse la catenaria. La cabina del tractor quedó calcinada y se quemaron hierba y arbustos en un radio de 50 m.",
+ "causa_directa": "No otorgamiento de prioridad al tren por parte del conductor del automóvil: entrada del vehículo directamente sobre el tren que cruzaba el paso a nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Reclasificación del paso a nivel a categoría «B» realizada por el gestor de la infraestructura el 27.04.2009",
+  "Limitación de velocidad de los trenes a 20 km/h hasta la instalación de semibarreras",
+  "Colocación de un segundo indicador W6a junto a la vía por ambos lados a distancia no inferior a 150 m",
+  "Instalación de señal «Atención accidentes» en la vía por ambos lados y limitación de velocidad de vehículos terrestres a 50 km/h hasta la instalación de aparatos SSP",
+  "Continuar la campaña mediática «PASO A NIVEL SEGURO» para mejorar los conocimientos de los conductores sobre seguridad en pasos a nivel ferroviarios"
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 22,
+ "notas": "Este paso a nivel acumula cinco accidentes previos documentados desde 1993 (cuatro mortales). Desde la instalación de señales termoplásticas en 2005 no se habían producido accidentes hasta este suceso.",
+ "fecha": "2009-04-06",
+ "titulo_erail": "Level crossing accident, 06/04/2009, Level crossing on the line No. 404 Szczecinek - Kolobrzeg at the km. 65,781 on the section Bialogard - Karlino; LC with the provincial road No. 166 Koszalin - Bialogard; the line is electrified with single track. The LC is not guarded - without barriers n (Poland)",
+ "ubicacion_erail": "Level crossing on the line No. 404 Szczecinek - Kolobrzeg at the km. 65,781 on the section Bialogard - Karlino; LC with the provincial road No. 166 Koszalin - Bialogard; the line is electrified with single track. The LC is not guarded - without barriers n",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.0452963,
+ "lng": 15.8832273,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Karlino",
+ "estacion": "Karlino"
+}

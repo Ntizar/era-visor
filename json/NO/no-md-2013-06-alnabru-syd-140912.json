@@ -1,0 +1,38 @@
+{
+ "id": "no-md-2013-06-alnabru-syd-140912",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2012/2013_06_Alnabru_syd-140912.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/06",
+ "titulo": "Colisión de maniobradora con vagones contenedores vacíos en la estación de maniobras de Alnabru (Noruega)",
+ "fecha_suceso": "2012-09-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de maniobras de Alnabru sur, vía 47, trayecto desde el grupo de vías 1 hasta la vía C8 del terminal de contenedores"
+ },
+ "entidades": [
+  "CargoLink AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 14 de septiembre de 2012, una maniobradora compuesta por dos locomotoras Skd 227 Z71 acopladas en múltiple, operada por CargoLink AS, colisionó violentamente contra una composición de vagones contenedores vacíos aparcados en la vía 47 de la estación de maniobras de Alnabru. El conductor no pudo ver el aspecto del semáforo enanito 609 debido al sol bajo de tarde que incidía directamente sobre la señal orientada al sur. El maniobrador descendió a comprobar visualmente la señal y confirmó erróneamente que indicaba «maniobras permitidas». Una persona resultó gravemente herida y otra levemente.",
+ "causa_directa": "El sol bajo de tarde incidió sobre el semáforo enanito 609, haciendo que su imagen diera la impresión errónea de indicar «vía libre» al maquinista. La señal estaba mal situada y era poco visible, lo que fue confirmado tras el accidente.",
+ "causas_sistemicas": "El sistema de dos turnos generaba una presión de trabajo muy elevada. La gran carga de trabajo, los retrasos acumulados y la coordinación entre empresas hacían la jornada laboral poco previsible. CargoLink AS era una organización pequeña sin recursos de reserva suficientes. La señalización de la zona carecía de control electrónico de posición de desvíos para el jefe de estación en Alnabru Sur.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La SHT no formula recomendaciones de seguridad dado que CargoLink AS ya modificó la estructura de trabajo implantando un sistema de tres turnos tras el accidente. La reubicación del semáforo enanito 609 en un poste más alto se decidió pero aún no se había ejecutado.",
+ "fecha": "2012-09-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

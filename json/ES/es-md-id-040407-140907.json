@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-040407-140907",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_040407_140907.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2007",
+ "titulo": "Arrollamiento de una persona en el paso entre andenes de la estación de El Caleyo (Oviedo)",
+ "fecha_suceso": "2007-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "El Caleyo",
+  "provincia": "Oviedo",
+  "pk": "134+410",
+  "linea": "Línea 130 Gijón Cercanías – Venta de Baños",
+  "texto": "Paso de servicio entre andenes, vía recta al final de curva de radio 400, zona semiurbana"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El tren de viajeros de Larga Distancia nº 10620 de Renfe, procedente de Gijón Cercanías y con destino León, arrolló mortalmente a una persona que cruzaba las vías por el paso de servicio entre andenes de la estación de El Caleyo. El peatón invadió el gálibo de la vía por la que circulaba el tren sin percatarse de la llegada del mismo. El maquinista accionó el silbato y el freno de emergencia, pero fue imposible evitar el arrollamiento. El tren circulaba a 86 km/h, por debajo de la velocidad máxima permitida de 105 km/h.",
+ "causa_directa": "Imprudencia de la víctima, que no se percató de la llegada del tren de larga distancia 10620 e invadió intempestivamente el gálibo de la vía al cruzar por el paso entre andenes, siendo inevitable el arrollamiento pese a la actuación del maquinista.",
+ "causas_sistemicas": "Ausencia de paso inferior entre andenes y falta de cerramiento perimetral entre la carretera comarcal y la estación, lo que facilita el acceso no regulado de peatones a la vía.",
+ "recomendaciones": [
+  "Reforzar la señalización existente mediante la instalación de señalización vertical en los accesos al paso entarimado.",
+  "Informar por megafonía de la aproximación de los trenes.",
+  "Estudiar la posible construcción de un paso inferior."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-04-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

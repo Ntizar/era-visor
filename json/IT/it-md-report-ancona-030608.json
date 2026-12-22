@@ -1,0 +1,53 @@
+{
+ "id": "it-md-report-ancona-030608",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2008/Report-Ancona-030608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren 12003 y locomotora en maniobra del tren 2128 en la estación de Ancona",
+ "fecha_suceso": "2008-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ancona",
+  "provincia": null,
+  "pk": null,
+  "linea": "Senigallia – Loreto / Ancona-Rimini / Ancona-Pescara",
+  "texto": "Estación de Ancona, vía V, colisión frontal entre locomotora E.632 040 en maniobra y tren 12003 procedente de Pesaro"
+ },
+ "entidades": [
+  "RFI",
+  "Trenitalia"
+ ],
+ "resumen": "El 03/06/2008 a las 7:24 en la estación de Ancona se produjo una colisión frontal entre el tren 12003 procedente de Pesaro y la locomotora E.632 040 que, tras dejar el tren 12001, realizaba una maniobra para situarse al frente del tren 2128. La locomotora en maniobra no detuvo su marcha ante la señal baja luminosa 32 dispuesta en vía impedida (con una sola luz encendida por avería), posiblemente confundida por los maquinistas con señal en vía libre. El SCMT estaba desactivado en modo maniobra y la zona del tacógrafo de la locomotora no registraba datos. La investigación atribuye el accidente a una concomitancia de incumplimientos reglamentarios.",
+ "causa_directa": "Concomitancia de incumplimientos reglamentarios: falta de parada ante la señal baja de maniobra 32 en vía impedida, falta de inserción del SCMT en modo maniobra, falta de suspensión de la maniobra antes de abrir el itinerario del tren 12003 por vías no independientes, y falta de solicitud de intervención por la anomalía de la señal.",
+ "causas_sistemicas": "Ausencia de prescripciones sobre visibilidad mínima de señales bajas de maniobra (opacificación de lentes, reflejos solares). Imposibilidad de garantizar independencia entre enrutamientos de maniobra por vía V y los itinerarios de entrada desde el lado norte por condiciones de la instalación. Marcha en maniobra sin zona del tacógrafo correctamente insertada. Falta de estándares mínimos de luminosidad para sustitución de lentes.",
+ "recomendaciones": [
+  "Campañas de formación y sensibilización de los operarios sobre parada en señales de maniobra",
+  "Estudio de dispositivos aptos para el control de la marcha del tren también durante las maniobras",
+  "Campañas de formación y sensibilización sobre inserción del SCMT en modo maniobra",
+  "Estudio de dispositivos de retroalimentación que hagan la conducción poco confortable si el SCMT no está activo (sonidos no silenciables) y que inhiban la marcha en caso de ineficacia persistente",
+  "Campañas de formación y sensibilización sobre suspensión de maniobras antes de preparar itinerarios de entrada a vías no independientes",
+  "Estudio de dispositivos de retroalimentación en cabina ACEI (alarmas no silenciables) e inhibición de itinerarios potencialmente implicados en caso de incumplimiento persistente",
+  "Campañas de formación y sensibilización sobre solicitud de intervención de mantenimiento ante mal funcionamiento de señales",
+  "Preparación de prescripciones relativas a condiciones mínimas de visibilidad y necesidades de intervenciones infraestructurales o de mantenimiento para señales bajas de maniobra",
+  "Especificaciones proyectuales de las instalaciones basadas en análisis de riesgo cuantitativos relativos a la posible utilización simultánea de vías y enrutamientos"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.6074068,
+ "lng": 13.4975928,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ancona",
+ "estacion": "Ancona"
+}

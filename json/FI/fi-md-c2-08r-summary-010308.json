@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c2-08r-summary-010308",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C2-08R-Summary-010308.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón que transportaba ácido fosfórico en Ykspihlaja, Kokkola, Finlandia",
+ "fecha_suceso": "2008-03-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ykspihlaja",
+  "provincia": "Kokkola",
+  "pk": null,
+  "linea": null,
+  "texto": "Vía industrial en Ykspihlaja, Kokkola"
+ },
+ "entidades": [],
+ "resumen": "El 1 de marzo de 2008 a las 6:12 h, durante unas maniobras en una vía industrial en Ykspihlaja, Kokkola (Finlandia), un grupo de vagones que transportaban ácido fosfórico embistió un descarrilador. El bogie del vagón de cabeza quedó descarrilado como consecuencia del impacto. La unidad de maniobra no se detuvo con la antelación suficiente antes del descarrilador.",
+ "causa_directa": "La unidad de maniobra no se detuvo con la antelación suficiente antes del descarrilador, debido a un error de juicio del jefe de maniobras y a una falta de comunicación entre el jefe de maniobras y el maquinista. Además, la acumulación de nieve y hielo en los frenos de los vagones debilitó la potencia de frenado.",
+ "causas_sistemicas": "Acumulación de nieve y hielo en los frenos de los vagones que redujo la eficacia del frenado. Falta de comunicación adecuada entre el jefe de maniobras y el maquinista.",
+ "recomendaciones": [
+  "Informar claramente a los maquinistas de cualquier obstáculo (por ejemplo, descarriladores) a lo largo de la vía durante las maniobras.",
+  "Evitar riesgos innecesarios al aproximarse a descarriladores u otros obstáculos."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

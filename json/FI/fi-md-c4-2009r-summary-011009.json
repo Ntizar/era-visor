@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-c4-2009r-summary-011009",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/C4-2009R-Summary-011009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incurción en la vía contraria de un tren de pasajeros en Koria, Finlandia",
+ "fecha_suceso": "2009-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Koria",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lahti-Kouvola",
+  "texto": "Estación de Koria, desvíos próximos al extremo oeste de la estación, vía de sentido sur"
+ },
+ "entidades": [
+  "Agencia Ferroviaria Finlandesa",
+  "Administración Ferroviaria Finlandesa"
+ ],
+ "resumen": "El 1 de octubre de 2009, a las 12:29, un tren de pasajeros que llegaba desde Kouvola incursionó en la vía de sentido sur por delante de un tren de mercancías detenido en la estación de Koria (tramo Lahti-Kouvola). El maquinista del tren de pasajeros advirtió el peligro y logró detener el tren a 200 metros de la locomotora del tren de mercancías. El suceso ocurrió durante trabajos de construcción relacionados con la puesta en servicio de un nuevo puesto de mando, con el sistema ATP inoperativo en la estación.",
+ "causa_directa": "La ruta transversal establecida para el tren de mercancías por delante del tren de pasajeros por el regulador de tráfico, cuya conciencia situacional no estaba actualizada, provocando una percepción incorrecta de la ubicación del tren de pasajeros.",
+ "causas_sistemicas": "La señal E estaba inoperativa y el puesto de mando no se utilizó para asegurar todas las rutas. Una característica del puesto de mando permitía que los desvíos giraran aunque secciones de vía conectadas estuvieran ocupadas, y permitía mostrar señal de «vía libre» para el tren de mercancías. No se emitieron instrucciones inequívocas para el control centralizado del tráfico durante las obras, y el modelo de explotación no utilizaba plenamente las características de seguridad del puesto de mando.",
+ "recomendaciones": [
+  "Reforzar la planificación de la seguridad durante las fases transitorias"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.8470824,
+ "lng": 26.6012815,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Koria",
+ "estacion": "Koria"
+}

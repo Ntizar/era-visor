@@ -1,0 +1,42 @@
+{
+ "id": "de-4781",
+ "pais": "DE",
+ "erail_id": "DE-4781",
+ "md_es": "md-es/DE/2015/final report_Ruhland DE-4781.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-04/013-3323",
+ "titulo": "Descarrilamiento del tren S 37461 en la aguja de doble cruzamiento DKW 17 de la estación de Ruhland (Alemania)",
+ "fecha_suceso": "2015-04-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ruhland",
+  "provincia": "Brandeburgo",
+  "pk": "98,9",
+  "linea": "Horka Grenze – Roßlau (VzG 6207)",
+  "texto": "DKW 17 de la estación de Ruhland, aproximadamente en el km 98,9, dirección a Lauchhammer"
+ },
+ "entidades": [
+  "DB Regio AG"
+ ],
+ "resumen": "El 26.04.2015 sobre las 18:02 h, el tren regional S 37461 en trayecto desde Hoyerswerda hasta Geithain descarriló durante la salida de la estación de Ruhland. El guardagujas (Ww) en el puesto W2 levantó la protección de la vía auxiliar antes de que el tren hubiera pasado el punto de cierre de tren, y conmutó la DKW 17 bajo el tren en circulación. El maquinista detectó la desviación errónea hacia una vía ocupada por vehículos de obra y frenó de emergencia, lo que limitó el descarrilamiento al segundo conjunto motor sin daños significativos.",
+ "causa_directa": "El guardagujas (Ww) en el Stw W2 levantó la protección del itinerario auxiliar para el S 37461 sin asegurarse visualmente de que el tren hubiera pasado el punto de cierre de tren, y conmutó la DKW 17 bajo el tren en circulación. Cuando advirtió su error, volvió a conmutar la DKW 17, provocando que la segunda unidad de tracción circulara por dos vías y descarrilara.",
+ "causas_sistemicas": "El Ww confundió los trenes que atravesaban su ámbito de estación de maniobras, no concentrándose en la circulación del tren que había autorizado. No existía ningún dispositivo de liberación de vía en el ámbito relevante del Bf Ruhland que pudiera reducir técnicamente el riesgo de una conmutación prematura del desvío.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emiten recomendaciones de seguridad. Ya en desarrollo al momento del suceso se preveía la instalación de una ESTW-unidad exterior en el Bf Ruhland con dispositivos de liberación de vía; la entrada en servicio se produjo en 2018.",
+ "fecha": "2015-04-26",
+ "titulo_erail": "Train derailment, 26/04/2015, Ruhland (Germany)",
+ "ubicacion_erail": "Ruhland",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4552602,
+ "lng": 13.8701069,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ruhland",
+ "estacion": "Ruhland"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "cz-10457",
+ "pais": "CZ",
+ "erail_id": "CZ-10457",
+ "md_es": "md-es/CZ/2023/CZ-10457 - Final_report_Brno_Zidenice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3430/2023/DI",
+ "titulo": "Colisión del tren de mercancías Mn 82720 con un empleado externo entre Brno-Maloměřice y Brno-Židenice",
+ "fecha_suceso": "2023-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Brno-Maloměřice",
+  "provincia": null,
+  "pk": "158,353",
+  "linea": "320B Brno-Horní Heršpice modřické zhlaví – Brno dolní nádraží – Brno-Maloměřice",
+  "texto": "entre la estación de ferrocarril Brno-Maloměřice y la bifurcación Brno-Židenice, vía de circulación n.º T4"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s.",
+  "CROSSROADS GATE s.r.o."
+ ],
+ "resumen": "El 6 de octubre de 2023, el tren de mercancías Mn 82720 colisionó con un empleado de la empresa externa CROSSROADS GATE s.r.o. en la vía T4 entre las estaciones Brno-Maloměřice y la bifurcación Brno-Židenice. El trabajador externo entró en el perfil de rodadura de la vía en servicio sin que se hubiera garantizado su seguridad. La patrulla de seguridad no vigilaba el movimiento de los vehículos, ya que estaba ocupada en otra actividad durante la vigilancia. El suceso resultedó en un fallecido, sin daños materiales.",
+ "causa_directa": "Falta de garantía de la seguridad de los miembros del grupo de trabajo, con la consiguiente entrada del empleado de una entidad jurídica ajena en el perfil de rodadura de la vía de circulación en servicio mientras circulaba el tren Mn 82720. Además, la patrulla de seguridad no vigilaba el movimiento de los vehículos en la vía en servicio, ya que se ocupaba de otra actividad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Hallazgo complementario: la locomotora 744 110-8 que encabezaba el tren Mn 82720 no estaba equipada con medios técnicos para la ejecución de la orden de parada automática emitida en la red GSM-R. El gestor de la infraestructura SŽ adoptó medidas internas (discusión de causas en la Dirección Regional de Brno y carta a SEŽEV-REKO, a.s.), pero la DI no emitió recomendaciones de seguridad.",
+ "fecha": "2023-10-06",
+ "titulo_erail": "Accident to persons caused by RS in motion, 06-10-23, Brno-Židenice junction point (Czech Republic)",
+ "ubicacion_erail": "open line between Brno-Maloměřice station and Brno-Židenice junction point",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "hu-4075",
+ "pais": "HU",
+ "erail_id": "HU-4075",
+ "md_es": "md-es/HU/2014/HU 26.08.2014 2014_0823_5_SzegedVill.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-0823-5",
+ "titulo": "Arranque no intencionado de tranvía desde cocheras Pulz u. en Szeged (Hungría)",
+ "fecha_suceso": "2014-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Szeged",
+  "pk": null,
+  "linea": null,
+  "texto": "Cocheras Pulz u., Szeged, Hungría. Salida del depósito por el desvío n.º 26 de maniobra local; recorrido incontrolado de unos 670 m hasta la parada Vásárhelyi Pál út (Kossuth L. sgt)."
+ },
+ "entidades": [
+  "SZKT (Szegedi Közlekedési Kft.)"
+ ],
+ "resumen": "El 26 de agosto de 2014, un tranvía TATRA KT4 n.º 205 de SZKT, al salir de las cocheras de Pulz u. en Szeged, se puso en marcha de forma involuntaria tras que la conductora bajara del vehículo para accionar el desvío n.º 26. El tranvía recorrió unos 670 metros por la vía urbana, rompió el pantógrafo y se detuvo junto a la parada Vásárhelyi Pál út. No hubo lesiones personales; los daños incluyeron el pantógrafo roto, deterioro leve de la vía y de la catenaria, e interrupción del tráfico durante 180 minutos.",
+ "causa_directa": "La conductora abandonó la cabina mediante una maniobra de conmutación anómala (probablemente involuntaria) que activó el arranque del vehículo, y no puso el conmutador de cambio de sentido en la posición «0» antes de bajar.",
+ "causas_sistemicas": "Defecto de diseño del vehículo: ante una combinación concreta de maniobras de conmutación, la protección contra la puesta en marcha involuntaria no funciona; el circuito cierra las puertas automáticamente y a continuación pone en marcha el vehículo con aceleración continua. Señalización insuficiente de los interruptores de emergencia de catenaria en el depósito. La normativa sobre abandono de la cabina no exige claramente poner el conmutador en posición 0 también en el depósito de vehículos.",
+ "recomendaciones": [
+  "Señalización más visible de los interruptores de emergencia de catenaria en el depósito de vehículos (llamamiento de atención del Vb)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La empresa ferroviaria implantó en los vehículos un dispositivo de vigilancia de presencia del conductor dentro de los 2 meses posteriores al suceso, eliminando el riesgo inherente al diseño del material rodante. La conductora formuló observaciones discrepantes sobre la posición de la palanca de mando, pero las pruebas realizadas descartaron que pudiera desplazarse accidentalmente desde la posición «0».",
+ "fecha": "2014-08-26",
+ "titulo_erail": "Runaway, 8/26/2014, Szeged (Hungary)",
+ "ubicacion_erail": "Szeged",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2394352,
+ "lng": 20.1431162,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Szeged",
+ "estacion": "Szeged"
+}

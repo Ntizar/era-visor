@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-220109-190509-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-220109-190509-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0005/2009",
+ "titulo": "Arrollamiento de una persona al cruzar las vías en la estación de Gavá (Barcelona) por el tren 30744",
+ "fecha_suceso": "2009-01-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Gavá",
+  "provincia": "Barcelona",
+  "pk": "663,700",
+  "linea": "200 Barcelona Sants - Madrid Chamartín",
+  "texto": "A la salida de la estación de Gavá, a un kilómetro del Edificio de Viajeros, tramo Castelldefels – El Prat de Llobregat, vía II, sentido ascendente de la kilometración"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 22 de enero de 2009 a las 07:03, el tren de media distancia 30744 de Renfe Operadora, procedente de Reus con destino Barcelona, arrolló a un hombre de 62 años que cruzaba las vías por un lugar no habilitado a la salida de la estación de Gavá. La víctima había cruzado la vía I detrás de un tren que se dirigía a la estación, lo que le impidió percatarse de la llegada del tren 30744 por la vía II. El maquinista hizo uso del silbato y del freno de emergencia pero no pudo evitar el arrollamiento. El tren circulaba a 68 km/h, por debajo de los 140 km/h permitidos.",
+ "causa_directa": "La invasión del gálibo de la vía por la víctima, que cruzó cuando pasaba el tren 30744 por un paso vicioso no autorizado.",
+ "causas_sistemicas": "La línea no se encuentra vallada en esa zona y existe un paso vicioso utilizado como acceso a las vías. La presencia de cañas altas y densas actúa como barrera visual insuficiente para disuadir el tránsito no autorizado.",
+ "recomendaciones": [
+  "Se recomienda el estudio del vallado de la vía por esa zona para evitar el tránsito de personas por lugares no autorizados para ello. (Destinatario: Adif, nº 05/09-1)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

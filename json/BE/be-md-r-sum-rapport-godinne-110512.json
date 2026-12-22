@@ -1,0 +1,51 @@
+{
+ "id": "be-md-r-sum-rapport-godinne-110512",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/résumé_rapport_Godinne-110512.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de dos trenes de mercancías en la estación de Godinne (línea 154), Bélgica",
+ "fecha_suceso": "2012-05-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Godinne",
+  "provincia": null,
+  "pk": null,
+  "linea": "154",
+  "texto": "Vía B de la línea 154, a la altura de las andenes de la estación de Godinne, cerca del señal b779"
+ },
+ "entidades": [
+  "SNCB-Logistics",
+  "Infrabel",
+  "SNCB"
+ ],
+ "resumen": "El 11 de mayo de 2012, el tren de mercancías E44785 impactó contra la parte trasera del tren de mercancías EE44883, detenido a la altura de la estación de Godinne por un señal en rojo. El tren impactante no pudo ver el señal B779 en rojo ni el tren detenido debido a la topografía del lugar y a que el señal de advertencia b779 mostraba verde en lugar de doble amarillo, lo que indicaba un defecto en la señalización. La causa raíz fue una sobretensión provocada por cables de alimentación del motor del tren automotor AM339 de SNCB, cuyo aislamiento estaba deteriorado y generaba cortocircuitos al contactar con los crocodiles de la vía, dañando los relés de seguridad del sistema de señalización.",
+ "causa_directa": "El señal de advertencia b779 mostraba verde en lugar de doble amarillo debido a daños en los relés de seguridad causados por una sobretensión originada en los cables de alimentación del motor del tren automotor AM80 n.º 339 de SNCB, cuyos cables presentaban un aislamiento perforado por desgaste y contactaban con los crocodiles de la vía.",
+ "causas_sistemicas": "Cultura reactiva tanto en Infrabel como en SNCB, con falta de identificación del riesgo de sobretensión provocada por material rodante en las evaluaciones de riesgos. Pérdida de conocimiento técnico por rotación de personal sin documentación formalizada. Información incompleta e insuficiente puesta a disposición de los técnicos durante las intervenciones previas. Falta de herramientas eficaces de análisis y comunicación interna de incidentes. Ausencia de sistemas TBL1+ y ETCS que habrían permitido detectar o evitar la colisión.",
+ "recomendaciones": [
+  "Infrabel: verificar elementos de control de señales en tramos de red sin cabinas EBP y completar la equipación de toda la red con cabinas EBP para 2016.",
+  "SNCB: verificar el cableado de todas las unidades múltiples del tipo AM80.",
+  "Realizar evaluación de riesgos para verificar en qué medida el riesgo de sobretensión provocada por material rodante afecta a los análisis de riesgos de los procesos de señalización.",
+  "Evaluar los procedimientos de comunicación interna del SGSI de SNCB y su correcta aplicación entre servicios y niveles jerárquicos.",
+  "Reflexionar sobre la composición de trenes de mercancías en contexto de competencia europea.",
+  "Implementar sistemas TBL1+ y/o ETCS para prevención de colisiones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3487405,
+ "lng": 4.8690539,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Godinne",
+ "estacion": "Godinne"
+}

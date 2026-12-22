@@ -1,0 +1,50 @@
+{
+ "id": "pl-10444",
+ "pais": "PL",
+ "erail_id": "PL-10444",
+ "md_es": "md-es/PL/2023/pl-10444 - raport_nr_pkbwk_06_2024_pl.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 06/2024",
+ "titulo": "Roce lateral entre trenes de pasajeros y mercancías en el desvío n.º 13 de la estación de Skierniewice, línea n.º 1",
+ "fecha_suceso": "2023-08-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Skierniewice",
+  "provincia": null,
+  "pk": "64,282",
+  "linea": "línea ferroviaria n.º 1 Warszawa Zachodnia - Katowice",
+  "texto": "Desvío n.º 13, pk 64,282, vía 1"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Koleje Mazowieckie – KM Sp. z o.o.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El 24 de agosto de 2023 a las 12:05 se produjo un roce lateral entre el tren de pasajeros n.º 93965 (operador Koleje Mazowieckie) y el tren de mercancías n.º 524009 (operador PKP CARGO) en el desvío n.º 13 de la estación de Skierniewice, en la línea n.º 1. El maquinista del tren de pasajeros omitió la señal indicadora J11/2/3/m que emitía la señal S1 «Alto», entrando en el desvío 13 situado en la ruta de itinerario del tren de mercancías. La causa fue la no observación de las señales por parte del maquinista, influido por el estrés derivado de averías en las puertas del tren, la presión temporal, una conversación telefónica durante la conducción y la falta de visibilidad de las señales ocultas por postes de catenaria y trenes adyacentes.",
+ "causa_directa": "Omisión de la señal J11/2/3/m que emitía la señal S1 «Alto» situada junto a la vía 1, por el tren n.º 93965, lo que provocó su entrada en el desvío 13 situado en la ruta de itinerario del tren n.º 524009, conduciendo al roce lateral de ambos trenes.",
+ "causas_sistemicas": "No se identificaron factores sistémicos.",
+ "recomendaciones": [
+  "A los operadores ferroviarios certificados: introducir en sus sistemas de gestión de seguridad un programa de perfeccionamiento para maquinistas con antigüedad inferior a 5 años, incluyendo conducciones instruccionales supervisadas mensuales durante un año, formaciones puntuales y seguimiento especial en concentración, atención y trabajo bajo estrés.",
+  "A los operadores licenciados: incluir en cursos de preparación y formaciones periódicas la temática sobre normas de uso de teléfonos móviles y dispositivos móviles durante la conducción y maniobras.",
+  "A los operadores ferroviarios certificados y entidades responsables del mantenimiento: identificar la amenaza de repetición de causas de avería para un tipo determinado de vehículo, evaluar riesgos y comunicar averías recurrentes al fabricante.",
+  "A PKP PLK S.A. IZ Łódź: instalar repetidores de señal antes del semáforo indicador J11/2/3/m para obtener visibilidad clara y continua.",
+  "A PKP PLK S.A.: incluir en instrucciones periódicas la buena práctica de información adicional por radiotelefónica sobre cambios en la organización del tráfico y la redacción correcta de radiogramas según instrucción Ir-5 (R-12)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-08-24",
+ "titulo_erail": "Trains collision, 24/8/2023, station Skierniewice",
+ "ubicacion_erail": "station Skierniewice",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9675655,
+ "lng": 20.1514729,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Skierniewice",
+ "estacion": "Skierniewice"
+}

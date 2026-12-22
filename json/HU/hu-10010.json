@@ -1,0 +1,43 @@
+{
+ "id": "hu-10010",
+ "pais": "HU",
+ "erail_id": "HU-10010",
+ "md_es": "md-es/HU/2020/HU-10010_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-1289-5",
+ "titulo": "Colisión de tranvías en la estación terminal de Közvágóhíd (Budapest) con descarrilamiento del tranvía de la línea 2",
+ "fecha_suceso": "2020-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Közvágóhíd",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación terminal de tranvía de Közvágóhíd, enlace doble de vías, vías I y II"
+ },
+ "entidades": [
+  "BKV Zrt. (Budapesti Közlekedési Zrt.)",
+  "BKK Zrt. (Budapesti Közlekedési Központ Zrt.)"
+ ],
+ "resumen": "El 28 de diciembre de 2020 a las 5:32, en la estación terminal de tranvía de Közvágóhíd (Budapest), dos tranvías que salían simultáneamente por las vías I y II colisionaron en el enlace doble de vías. El tranvía de la línea 24 partió con señal de prohibición, invadiendo la vía del tranvía de la línea 2, que arrancó sin percibir su presencia. Como consecuencia, el tranvía de la línea 2 descarriló con un bogie. No se produjeron lesiones personales.",
+ "causa_directa": "El conductor del tranvía 24 puso en marcha su vehículo pese a la señal «Prohibido el paso» en la señalización C, invadiendo la vía del tranvía 2; el conductor del tranvía 2 no percibió durante la salida que el tranvía 24 había partido y entrado en su itinerario, ya que no observaba la vía ni su entorno.",
+ "causas_sistemicas": "El examen psicológico no es obligatorio en la revisión periódica de aptitud médica de los conductores, por lo que circunstancias que pudieran limitar su aptitud pueden permanecer ocultas. La presión de tiempo característica de la explotación urbana favorece la desviación de la atención del conductor respecto a factores de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El KBSZ formuló ya en 2016 una recomendación de seguridad al preparador de la normativa sobre la inclusión del examen psicológico en las revisiones médicas de conductores, pero no recibió respuesta alguna y la recomendación sigue sin implementarse.",
+ "fecha": "2020-12-28",
+ "titulo_erail": "Trains collission, Budapest, Közvágóhíd vá., 28/12/2020",
+ "ubicacion_erail": "Budapest, Közvágóhíd vá. ",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4662006,
+ "lng": 19.0773396,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Közvágóhíd",
+ "estacion": "Közvágóhíd"
+}

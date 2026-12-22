@@ -1,0 +1,43 @@
+{
+ "id": "cz-10378",
+ "pais": "CZ",
+ "erail_id": "CZ-10378",
+ "md_es": "md-es/CZ/2023/CZ-10378 - 230818_final_report_Malsice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-613/2023/DI",
+ "titulo": "Descarrilamiento del tren regional Os 28424 en el punto de control de tráfico D3 Malšice, República Checa",
+ "fecha_suceso": "2023-02-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Malšice",
+  "provincia": null,
+  "pk": "10,195",
+  "linea": "Tábor – Bechyně",
+  "texto": "Punto de control de tráfico D3 Malšice, aguja n.º 2sv con mecanismo de cambio automático (aguja de resorte), vía ferroviaria categoría regional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 22 de febrero de 2023 a las 18:26 h, el tren regional de pasajeros Os 28424 descarriló al entrar en la aguja de resorte n.º 2sv del punto de control de tráfico D3 Malšice, pk 10,195 en la línea Tábor–Bechyně. La causa inmediata fue que la aguja no se había conmutado a la posición final preferente y el tren entró en ella. No hubo daños personales; el daño material total ascendió a 717 897 Kč. La Inspección Ferroviaria checa no detectó factores contribuyentes ni causas sistémicas.",
+ "causa_directa": "La aguja de resorte n.º 2sv con mecanismo de cambio automático en el punto de control de tráfico D3 Malšice no se conmutó a la posición final preferente y el tren Os 28424 entró en dicha aguja. Debido a la ausencia de un sistema de diagnóstico de transmisión de indicaciones del mecanismo de conmutación, no fue posible determinar de forma verificable la relación causal respecto a las funciones del gestor de infraestructura y del transportista.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-02-22",
+ "titulo_erail": "Train derailment, 22-02-23, Malšice operating control point (Czech Republic) ",
+ "ubicacion_erail": "Malšice operating control point, the spring switch No. 2sv, km 10,195.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3602204,
+ "lng": 14.5859063,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Malšice",
+ "estacion": "Malšice"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "de-5963",
+ "pais": "DE",
+ "erail_id": "DE-5963",
+ "md_es": "md-es/DE/2019/DE-5963 - Final Report - UB_Joachimsthal.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-04/004-3323",
+ "titulo": "Descarrilamiento del tren de pasajeros DPN 61357 en la aguja 1 del Bf Joachimsthal (línea Britz–Templin)",
+ "fecha_suceso": "2019-04-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Joachimsthal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Britz – Templin (n.º 6759 VzG)",
+  "texto": "Aguja 1, vía 2, Bf Joachimsthal (Esig A pk 64,590 – Esig D pk 66,090), dirección desde Joachimsthal Kaiserbahnhof"
+ },
+ "entidades": [
+  "Niederbarnimer Eisenbahn Betriebsgesellschaft GmbH",
+  "DB Netz AG"
+ ],
+ "resumen": "El 12 de abril de 2019, el tren de pasajeros DPN 61357 de Niederbarnimer Eisenbahn descarriló en la aguja 1 del Bf Joachimsthal, en la línea secundaria no electrificada Britz–Templin. La jefa de explotación (Fdl-in) omitió fijar la ruta a² mediante la llave en la cerradura del accesorio del banco de palancas, lo que impidió poner la señal de entrada A en vía libre. Presumiendo una avería, dio al maquinista la orden n.º 2 para pasar la señal en parada junto con la orden n.º 12 para circular a la vista. Antes de que el tren alcanzara el punto de fin de ruta, liberó prematuramente la ruta y conmutó la aguja 1 bajo el tren, provocando el descarrilamiento.",
+ "causa_directa": "La Fdl-in no fijó la ruta a² mediante la llave en la cerradura del accesorio del banco de palancas, por lo que la Esig A no pasó a vía libre. Acto seguido, liberó la ruta de forma prematura antes de que el tren se detuviera y conmutó la aguja 1 mientras el tren la circulaba.",
+ "causas_sistemicas": "La Fdl-in actuó contra las disposiciones de la Ril 408.0251 y contra las disposiciones del libro de explotación del Bf Joachimsthal al liberar la ruta de forma prematura. No se detectaron irregularidades en la formación ni en los tiempos de servicio de la Fdl-in, ni averías en la tecnología de mando y seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se emitieron recomendaciones de seguridad. Daños materiales estimados: ca 130 000 € (vehículos ca 110 000 €, infraestructura ca 20 000 €).",
+ "fecha": "2019-04-12",
+ "titulo_erail": "Train derailment, 12-04-19, Joachimsthal (Germany)",
+ "ubicacion_erail": "Joachimsthal",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.9803057,
+ "lng": 13.7496617,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Joachimsthal",
+ "estacion": "Joachimsthal"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "dk-md-20060121-overkoersel-120-skagen",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2006/20060121_overkoersel-120-Skagen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06-610/28",
+ "titulo": "Colisión entre tren y automóvil en el paso a nivel 120 (Buttervej) cerca de Skagen, Dinamarca",
+ "fecha_suceso": "2006-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Frederikshavnsvej",
+  "provincia": null,
+  "pk": null,
+  "linea": "Skagen",
+  "texto": "Paso a nivel 120 (Buttervej), dirección a la estación de Skagen, tras el apeadero de Frederikshavnsvej"
+ },
+ "entidades": [
+  "Nordjyske Jernbaner A/S",
+  "Dirección de Carreteras (Vejdirektoratet)",
+  "Trafikstyrelsen"
+ ],
+ "resumen": "El 21 de enero de 2006, el tren n.º 618 de Nordjyske Jernbaner cruzó el paso a nivel 120 (Buttervej) sin que estuviera asegurado, colisionando con un automóvil que también cruzaba el paso a nivel. El tren acababa de intercambiar pasajeros en el apeadero de Frederikshavnsvej y utilizaba un sistema de encendido por radio, en el que el maquinista debía activar manualmente el paso a nivel antes de cruzarlo. El conductor del automóvil resultó herido y ambos vehículos sufrieron daños considerables.",
+ "causa_directa": "El paso a nivel no estaba asegurado cuando el tren lo cruzó. La causa subyacente fue que la construcción y la superficie de operación del paso a nivel difieren respecto a las instalaciones ordinarias, no proporcionando la misma seguridad que las instalaciones equivalentes con plena funcionalidad.",
+ "causas_sistemicas": "La marca de flecha señaliza al maquinista un paso a nivel asegurado automáticamente, pero en este caso el encendido es por radio y debe ser activado manualmente por el maquinista. No existe señalización específica en el lugar de parada sobre la necesidad de activar el encendido. El procedimiento de encendido aplazado no está incluido como punto fijo en el programa de formación continua del maquinista. No se realizó una evaluación de seguridad respecto a la aprobación del encendido operado por radio.",
+ "recomendaciones": [
+  "La Comisión recomienda a Trafikstyrelsen que promueva que la Dirección de Carreteras y Nordjyske Jernbaner modifiquen la función del paso a nivel de modo que puedan cumplirse las normas vigentes del SR § 11 para el cruce de pasos a nivel asegurados automáticamente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-01-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 57.7247147,
+ "lng": 10.5634495,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Frederikshavnsvej",
+ "estacion": "Frederikshavnsvej"
+}

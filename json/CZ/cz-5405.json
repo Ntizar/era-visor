@@ -1,0 +1,45 @@
+{
+ "id": "cz-5405",
+ "pais": "CZ",
+ "erail_id": "CZ-5405",
+ "md_es": "md-es/CZ/2017/CZ 12.08.2017 20181121_DI_Mostek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2803/2017/DI",
+ "titulo": "Colisión del tren R 1261 con un árbol caído y posterior descarrilamiento entre las estaciones Mostek y Bílá Třemešná",
+ "fecha_suceso": "2017-08-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Mostek",
+  "provincia": null,
+  "pk": "64,176",
+  "linea": "Jaroměř – Liberec",
+  "texto": "Entre las estaciones Mostek y Bílá Třemešná, pk 64,176, ferrocarril de categoría de ámbito estatal"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 12 de agosto de 2017 a las 5:55 h, el tren de pasajeros de larga distancia R 1261 colisionó con un obstáculo —un tronco de árbol caído sobre la vía— entre las estaciones Mostek y Bílá Třemešná, en el pk 64,176 de la línea Jaroměř–Liberec, produciéndose el posterior descarrilamiento del material rodante. El suceso no dejó heridos pero ocasionó daños por 455 609 Kč. El árbol provenía de un terreno propiedad de SŽDC y cayó debido a la combinación de viento fuerte y pudrición interna del tronco.",
+ "causa_directa": "Perturbación del perfil de rodadura de la vía de circulación por un obstáculo —tronco de árbol caído— que crecía en el perímetro de la ferrovia a la distancia de caída del perfil de rodadura de la vía.",
+ "causas_sistemicas": "No identificación y no eliminación de la fuente de peligro para la explotación segura de la vía y del transporte ferroviario en el perímetro de la vía, constituida por un árbol a la distancia de caída del perfil de circulación de la vía férrea. Factores contribuyentes: condiciones meteorológicas (viento fuerte), pudrición interna del árbol y falta de evaluación de la arboledad creciente en el perímetro y franja de protección de la vía como fuente de amenaza.",
+ "recomendaciones": [
+  "Al Ministerio de Transporte de la República Checa, en colaboración con los ministerios competentes y la Autoridad Ferroviaria: iniciar la modificación de las leyes n.º 266/1994 Sb. (ferrocarriles), n.º 114/1992 Sb. (protección de la naturaleza y del paisaje) y n.º 289/1995 Sb. (bosques y ley forestal), de modo que los propietarios y gestores de terrenos en la franja de protección del ferrocarril tengan la obligación legal de mantener los árboles y arbustos en un estado y altura tales que, con su caída, no pongan en peligro la explotación del ferrocarril ni sus componentes, ni limiten la seguridad y fluidez del transporte, y que dicha obligación sea exigible por ley mediante sanción en caso de incumplimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-08-12",
+ "titulo_erail": "Trains collision with an obstacle, 12-08-17, Open line between Mostek and Bílá TremeÅ¡ná stations (Czech Republic)",
+ "ubicacion_erail": "Open line between Mostek and Bílá TremeÅ¡ná stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.4907528,
+ "lng": 15.6925049,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mostek",
+ "estacion": "Mostek"
+}

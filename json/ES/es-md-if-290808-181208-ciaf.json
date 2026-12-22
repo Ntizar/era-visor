@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-290808-181208-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-290808-181208-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0037/2008",
+ "titulo": "Arrollamiento de una persona en el paso enmaderado del apeadero de Segur de Calafell (Tarragona)",
+ "fecha_suceso": "2008-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Segur de Calafell",
+  "provincia": "Tarragona",
+  "pk": "624,800",
+  "linea": "200 Madrid-Chamartín – Barcelona-Sants",
+  "texto": "Paso enmaderado del apeadero de Segur de Calafell, trayecto San Vicente de Calders - Cunit, vía 2 entre el carril derecho y el andén"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 29 de agosto de 2008 a las 12:51 h, el tren de Media Distancia 15058 de Renfe Operadora arrolló mortalmente a un varón de 67 años que cruzaba con muleta por el paso enmaderado del apeadero de Segur de Calafell. El maquinista hizo uso del silbato y accionó el freno de emergencia, pero no pudo evitar el arrollamiento. La víctima presentaba movilidad reducida, lo que condicionó la velocidad de cruce.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por el paso enmaderado sin percatarse de la llegada del tren.",
+ "causas_sistemicas": "La población queda dividida en dos por el ferrocarril y el paso inferior cercano solo permite el acceso a los andenes por escalera, lo que obliga a personas con movilidad reducida a cruzar por el paso enmaderado. En las inmediaciones existen varios pasos viciosos, siendo habitual el cruce no habilitado. Desde marzo de 2005 hasta agosto de 2008 se han producido 8 arrollamientos mortales en la línea 200 Madrid-Barcelona en provincias de Tarragona y Barcelona.",
+ "recomendaciones": [
+  "A las autoridades competentes: tomar las medidas necesarias para mejorar la permeabilidad en núcleos urbanos divididos por el ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

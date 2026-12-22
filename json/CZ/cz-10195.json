@@ -1,0 +1,43 @@
+{
+ "id": "cz-10195",
+ "pais": "CZ",
+ "erail_id": "CZ-10195",
+ "md_es": "md-es/CZ/2022/CZ-10195 - 230116_final_report_Letohrad.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-602/2022/DI",
+ "titulo": "Circulación no autorizada del tren Sp 1834 más allá de la señal L4, descarrilamiento y colisión en la estación de Letohrad",
+ "fecha_suceso": "2022-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Letohrad",
+  "provincia": null,
+  "pk": "89,856",
+  "linea": null,
+  "texto": "Estación de Letohrad, vía de estación n.º 4, señal principal (de salida) L4, pk 89,856"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 21 de febrero de 2022 a las 13:32 h, el tren regional de pasajeros Sp 1834 puso en marcha sin autorización desde la estación de Letohrad, superando la señal principal (de salida) L4 con indicación «Alto». El tren circuló sobre la desviadora Vk7 no plegada, sufriendo un descarrilamiento, y colisionó posteriormente con un vehículo ferroviario estacionado en la vía de estación n.º 4c. No se produjeron daños personales; el daño material total ascendió a 242 272 Kč.",
+ "causa_directa": "Incumplimiento de la señal «Alto» de la señal principal (de salida) L4 por parte del conductor del tren Sp 1834, causado por un descuido involuntario que se manifestó en la puesta en marcha no autorizada del tren sin haber sido expedido desde la estación de Letohrad y sin que el conductor comprobara visualmente si la señal permitía la circulación.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La locomotora del tren Sp 1834 no estaba equipada con un equipo de radio compatible que garantizara la parada automática del tren basada en la orden «STOP VLAK» transmitida en la red GSM-R. El operador ferroviario ČD debatió las causas y responsabilidades en una reunión ampliada de la dirección de la OŘ de transporte de pasajeros Střed.",
+ "fecha": "2022-02-21",
+ "titulo_erail": "Train derailment, 21-02-2022, Letohrad station (Czech Republic)",
+ "ubicacion_erail": "Letohrad station, the main (departure) signal device L4, km 89,856.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0314991,
+ "lng": 16.5077078,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Letohrad",
+ "estacion": "Letohrad"
+}

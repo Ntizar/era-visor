@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-100213-240614-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_100213_240614_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0013/2013",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Maliaño (Cantabria) por inadecuada estiba de carga",
+ "fecha_suceso": "2013-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Maliaño",
+  "provincia": "Cantabria",
+  "pk": "537+005",
+  "linea": "780 Bilbao Concordia – Santander",
+  "texto": "PK 537+005, vía 1A, tramo Santander–Orejo, curva a la derecha radio 305 m, rampa 4‰, sentido Santander"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 10 de febrero de 2013 a las 05:43 h, el tren de mercancías 9681 de Renfe Operadora, procedente de Santander con destino Aranguren, descarriló en la vía 1A de la estación de Maliaño (Cantabria), en la red de ancho métrico de Adif. El descarrilamiento se originó en el octavo vagón cargado con lingotes de aluminio, arrastrando también los vagones 7º, 9º, 10º y 11º, que volcaron sobre la vía paralela 2A interceptándola. No se produjeron víctimas mortales ni heridos.",
+ "causa_directa": "Inadecuada estiba de la carga del octavo vagón (lingotes de aluminio apoyados directamente sobre los travesaños metálicos sin intercalares de madera entre el suelo de la plataforma y el primer nivel de lingotes), ocasionando el desplazamiento lateral del cargamento, la desestabilización del vagón y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Como causa coadyuvante se aprecia un alabeo en la vía de escasa entidad unos metros antes del punto del descarrilamiento, así como valores de peralte que superaban la tolerancia normativa. No existía ficha técnica específica para el transporte de lingotes de aluminio según la norma de Feve, y la IG-66 no era de obligado cumplimiento en la red de ancho métrico.",
+ "recomendaciones": [
+  "13/13-1: Incluir lo antes posible la IG-66 como norma de aplicación obligatoria en el ámbito de la red de ancho métrico (RAM). Destinatario: Dirección General de Ferrocarriles (DGF).",
+  "13/13-2: Incorporar lo antes posible en el ámbito de la red de ancho métrico (RAM) la normativa sobre habilitación de cargadores establecida en la Orden FOM/2872/2010, de 5 de noviembre. Destinatario: Dirección General de Ferrocarriles (DGF)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-02-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

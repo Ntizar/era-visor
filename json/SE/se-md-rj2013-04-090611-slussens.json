@@ -1,0 +1,47 @@
+{
+ "id": "se-md-rj2013-04-090611-slussens",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2011/RJ2013_04-090611_Slussens.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2013:04",
+ "titulo": "Incidente con fallo técnico en tren de metro C20 que abandonó estaciones de Medborgarplatsen y Slussen con puertas abiertas, Estocolmo",
+ "fecha_suceso": "2011-05-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Medborgarplatsen",
+  "provincia": "Estocolmo",
+  "pk": null,
+  "linea": "Metro de Estocolmo, líneas 17 y 18",
+  "texto": "Estaciones de metro Medborgarplatsen (24/05/2011) y Slussen (09/06/2011), condado de Estocolmo"
+ },
+ "entidades": [
+  "MTR AB",
+  "AB Storstockholms Lokaltrafik",
+  "TBT Tunnelbanan Teknik Stockholm AB",
+  "Transportstyrelsen"
+ ],
+ "resumen": "En dos ocasiones durante 2011 se produjeron incidentes con riesgo de accidente en el metro de Estocolmo con trenes de túnel tipo C20 que abandonaron la estación con un par de puertas de pasajeros abiertas. El 24 de mayo en Medborgarplatsen una persona con andador quedó atrapada en las puertas y el tren partió con las puertas abiertas entre 30 y 40 cm; el 9 de junio en Slussen una persona quedó atrapada con su bolso y el tren partió con las puertas abiertas entre 15 y 20 cm. La causa fue una derivación eléctrica en el acoplamiento del extremo B del vehículo 2077 que hacía que el sistema de seguridad informara erróneamente de que todas las puertas estaban cerradas y bloqueadas.",
+ "causa_directa": "Una derivación entre dos conductores eléctricos en el acoplamiento del extremo B del vagón 2077 provocaba que el sistema de seguridad informara siempre de «listo» para todas las puertas de pasajeros situadas detrás del acoplamiento, impidiendo detectar que alguna puerta estaba abierta.",
+ "causas_sistemicas": "El contratista de mantenimiento TBT utilizó instrucciones locales no aprobadas que carecían de fases de verificación como la prueba de aislamiento. La funda termorretráctil tenía dimensiones incorrectas y los pines de contacto no estaban separados mecánicamente de forma estable. El sistema de gestión de seguridad de MTR no detectó las desviaciones del contratista porque no se realizaron auditorías en ese ámbito. La supervisión de Transportstyrelsen tampoco detectó las deficiencias porque las auditorías no verificaban la funcionalidad operativa de los sistemas de MTR.",
+ "recomendaciones": [
+  "Se recomienda a la Administración de Transportes (Transportstyrelsen) que, en el trabajo de análisis y evaluación de sus métodos de trabajo, considere especialmente si la forma de supervisión R1 (supervisión por escrito) y las reuniones con las empresas son suficientes para verificar que los operadores en el ámbito del transporte sobre raíles cumplen su obligación de disponer de procedimientos adecuados para detectar deficiencias y desviaciones en el mantenimiento del material rodante. (RJ 2013:04 R1)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3151746,
+ "lng": 18.0732073,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Medborgarplatsen",
+ "estacion": "Medborgarplatsen"
+}

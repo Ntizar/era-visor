@@ -1,0 +1,43 @@
+{
+ "id": "it-md-report-080511",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/Report-080511.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/394/2012/7.1-9",
+ "titulo": "Derrumbe del viaducto ferroviario en el pk 326+645 de la línea Lentini Ramal-Gela (Sicilia)",
+ "fecha_suceso": "2011-05-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "326+645",
+  "linea": "Lentini Ramal - Gela",
+  "texto": "Viaducto ferroviario en las proximidades de la carretera provincial Caltagirone-Niscemi, entre Piano Carbone y Niscemi"
+ },
+ "entidades": [
+  "RFI SpA",
+  "ANSF"
+ ],
+ "resumen": "El 8 de mayo de 2011 se derrumbaron dos arcos (nº 9-10) del viaducto ferroviario situado en el pk 326+645 de la línea Lentini Ramal-Gela, cerca de la carretera provincial Caltagirone-Niscemi. El suceso ocurrió un domingo festivo sin servicio, por lo que no hubo víctimas, solo daños materiales en la estructura. Posteriormente, el 16 de junio de 2011, la estructura sufrió un segundo colapso con el derrumbe adicional de otros dos arcos (nº 8-11), también sin daños a personas gracias al cordón de seguridad establecido tras el primer incidente.",
+ "causa_directa": "Inadecuación estructural de la viaducto desde su origen, con escasa aportación cualitativa de los materiales, y protección insuficiente frente a la percolación de aguas pluviales en el interior de la estructura, provocando deterioro de la mampostería, asentamientos diferenciados y desequilibrio de empujes que acabaron causando el colapso.",
+ "causas_sistemicas": "La vigilancia e inspección de la estructura no se realizó con la periodicidad adecuada pese a la presencia de fisuras detectadas desde 2008 en puentes análogos de la misma línea. No se ejecutó ninguna intervención de mantenimiento específica sobre el viaducto en la última década. La frecuencia de visitas no se intensificó pese a existir situaciones de criticidad identificables conforme a la Instrucción 44/c y la Disposición nº 60/2005.",
+ "recomendaciones": [
+  "A RFI SpA: verificar las condiciones de integridad de otras obras de arte con características constructivas y antigüedad similares a la estructura derrumbada, tanto en la línea del suceso como en otros puntos de la red.",
+  "A RFI SpA: realizar comprobaciones y controles sobre las masas de los trenes que circulan por dicha línea, en relación con el resultado de las verificaciones sobre el estado de las obras de arte.",
+  "A RFI SpA: aplicar plenamente la Instrucción 44/c para redefinir las frecuencias de inspecciones de línea en los casos más críticos.",
+  "A la ANSF: en el marco de las auditorías a RFI y su Sistema de Gestión de la Seguridad, prestar especial atención a la evaluación de la actividad de vigilancia y monitorización de las obras de arte y a la correcta aplicación de las disposiciones existentes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Segundo derrumbe parcial el 16/06/2011 (arcos nº 8-11). La Fiscalía de Caltagirone ordenó el secuestro de la zona bajo el viaducto. Se cerraron además seis puentes ferroviarios de tipología análoga en los pk 347+990 y km 350+857. RFI no aportó toda la documentación solicitada (proyecto ejecutivo del viaducto).",
+ "fecha": "2011-05-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

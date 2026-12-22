@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2011-279-5-zj-200611",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-279-5-zj-200611.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-279-5",
+ "titulo": "Colisión entre tren de pasajeros n.º 5226 y vehículo en paso a nivel AS199 entre Bodrogkeresztúr y Olaszliszka-Tolcsva",
+ "fecha_suceso": "2011-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bodrogkeresztúr",
+  "provincia": null,
+  "pk": "199+95",
+  "linea": "línea ferroviaria n.º 80 Budapest – Hatvan – Miskolc – Sátoraljaújhely",
+  "texto": "Paso a nivel n.º AS199 protegido con semáforo de vía libre, entre las estaciones de Bodrogkeresztúr y Olaszliszka-Tolcsva"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt.",
+  "MÁV-TRAKCIÓ Zrt."
+ ],
+ "resumen": "El 20 de junio de 2011 a las 18:55 h, el tren de pasajeros n.º 5226 colisionó con un vehículo de motor en el paso a nivel AS199, situado en la línea ferroviaria n.º 80 entre las estaciones de Bodrogkeresztúr y Olaszliszka-Tolcsva. El vehículo entró en el paso a nivel ignorando la señal luminosa roja intermitente. La locomotora arrastró el vehículo unos 200 metros hasta detenerse. El conductor y un pasajero del vehículo fallecieron en el lugar. No hubo heridos en el tren; los daños en la locomotora fueron menores y el vehículo quedó siniestrado total.",
+ "causa_directa": "El conductor del vehículo de motor, ignorando las barreras luminosas que funcionaban correctamente y mostraban luz roja intermitente hacia la carretera, entró en el paso a nivel. La causa se atribuye a un factor humano relacionado con el conductor del vehículo.",
+ "causas_sistemicas": "El triángulo de visibilidad reducido no estaba garantizado debido a la densa vegetación (árboles, arbustos) en el entorno del paso a nivel. Las señales de señalización vial colocadas en el paso a nivel no cumplían con los requisitos legales en cuanto a distancia de colocación y número de dispositivos de señalización.",
+ "recomendaciones": [
+  "RA2011-279-5-01A: A la Inspección de Tráfico de la Oficina Gubernamental del Condado de Borsod-Abaúj-Zemplén, revisar el diseño del paso a nivel situado en el PK 199+95 entre las estaciones de Bodrogkeresztúr y Olaszliszka-Tolcsva, prestando especial atención a los requisitos cuantitativos y cualitativos de las señales de señalización vial del paso a nivel y a la garantía de las condiciones de visibilidad, y adoptar las medidas necesarias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-06-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1757511,
+ "lng": 21.3544178,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bodrogkeresztúr",
+ "estacion": "Bodrogkeresztúr"
+}

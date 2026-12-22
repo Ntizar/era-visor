@@ -1,0 +1,40 @@
+{
+ "id": "fi-md-c9-2005r-report-311205",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C9_2005R_Report-311205.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C9/2005R",
+ "titulo": "Descarrilamiento de un vagón de mercancías y lesiones del jefe de maniobras durante las maniobras en Tuupovaara",
+ "fecha_suceso": "2005-12-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tuupovaara",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Playa de vías de Tuupovaara"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 31 de diciembre de 2005 a las 9:14, durante unas maniobras en la playa de vías de Tuupovaara, un grupo de 11 vagones vacíos empujados por una locomotora diésel Dv12 colisionó con un desviador que había quedado sobre la vía, descarrilando el primer vagón. El jefe de maniobras, de pie en el estribo angular del vagón, cayó entre los carriles al perder el equilibrio y fue golpeado y arrastrado 15-20 metros por el estribo del vagón siguiente, resultando gravemente herido. La causa fue que el desviador no se había retirado de la vía y el jefe de maniobras no lo detectó a tiempo.",
+ "causa_directa": "El desviador no se había retirado del riel y el jefe de maniobras no lo detectó a tiempo. La posibilidad de que el desviador permaneciera sobre el riel se debió a que era posible extraer la llave del seguro doble del desviador aunque este no se hubiera retirado del riel.",
+ "causas_sistemicas": "El diseño del candado de seguridad doble permitía extraer la llave sin que el desviador se hubiera retirado de la vía. Las condiciones climáticas (hielo tras heladas) resbaladizaban el escalón del vagón. El muro alto de nieve formado por la limpieza impidió que el jefe de maniobras se alejara lo suficiente de los raíles. La demora innecesaria del centro de emergencias al despachar la unidad de primera respuesta más cercana.",
+ "recomendaciones": [
+  "[S239] No debería ser posible extraer la llave del candado de seguridad doble del descarrilador a menos que el descarrilador se haya girado fuera del carril.",
+  "[S240] Debería prestarse mayor atención a la seguridad del personal de maniobras durante la limpieza de nieve con arado en las estaciones de clasificación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-12-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

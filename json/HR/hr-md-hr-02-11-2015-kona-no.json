@@ -1,0 +1,37 @@
+{
+ "id": "hr-md-hr-02-11-2015-kona-no",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 02.11.2015 konačno_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-6/1-16-45",
+ "titulo": "Atropello de un vigilante de vía por un tren en el tramo Podsused Tvornica – Zaprešić, Croacia",
+ "fecha_suceso": "2015-11-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "M101",
+  "texto": "Tramo entre Podsused Tvornica y Zaprešić, andén derecho, en curva con visibilidad limitada a unos 180 m"
+ },
+ "entidades": [
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "Un vigilante de vía (guardavía-patrullero) de HŽ Infrastruktura fue atropellado y lesionado por un tren de viajeros mientras realizaba una patrulla a pie por el andén derecho del tramo M101 entre Podsused Tvornica y Zaprešić. El trabajador resbaló sobre una fina capa de hielo presente en la vía y cayó al carril, sin poder ser detectado a tiempo por el maquinista debido a la curva y la visibilidad limitada. El vigilante resultó herido y se le detectaron cambios degenerativos en las rodillas que pudieron dificultar su movimiento.",
+ "causa_directa": "La colisión de un tren de viajeros con un vigilante de vía que realiza patrullas, quien resbaló y cayó a la vía.",
+ "causas_sistemicas": "La vía estaba cubierta por una fina capa de hielo; la vía está adyacente a una carretera con tráfico intenso que genera ruido significativo; el accidente ocurrió en un tramo en curva con visibilidad limitada a unos 180 m; el trabajador presentaba cambios degenerativos en las rodillas no detectados previamente que podían dificultar su movimiento. No se determinaron incumplimientos normativos ni de gestión de seguridad como causas fundamentales.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no emitió recomendaciones de seguridad. Como observación adicional, sugiere que los responsables informen a los vigilantes sobre los peligros antes de enviarlos al terreno en condiciones meteorológicas adversas, y que el gestor de infraestructura informe a las empresas de transporte ferroviario cuando haya personal patrullando en un tramo en esas condiciones.",
+ "fecha": "2015-11-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

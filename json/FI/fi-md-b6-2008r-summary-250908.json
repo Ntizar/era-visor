@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-b6-2008r-summary-250908",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B6-2008R-Summary-250908.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal en paso a nivel de Suurisuo en Iisalmi, Finlandia",
+ "fecha_suceso": "2008-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Iisalmi",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kajaani–Helsinki",
+  "texto": "Paso a nivel de Suurisuo, carretera Parkatintie, equipado con barrera semiautomática"
+ },
+ "entidades": [],
+ "resumen": "El 25 de septiembre de 2008 a las 16:18 h, un coche particular colisionó con un tren de pasajeros en el paso a nivel de Suurisuo en Iisalmi, Finlandia. El coche circulaba lentamente en dirección oeste por la carretera Parkatintie y fue golpeado por la barrera del paso a nivel mientras se bajaba, quedando destrozado sobre la vía. Las dos personas que viajaban en el coche murieron instantáneamente. Los daños al material rodante y equipo ferroviario ascendieron a 30.000 EUR.",
+ "causa_directa": "El conductor del coche entró en el paso a nivel sin detenerse y aplicó los frenos solo después de que el coche hubiera pasado por debajo de la barrera que se estaba bajando y fuera golpeado por ella, deteniéndose el coche sobre la vía. Es probable que el conductor no advirtiera las señales de advertencia ni las barreras que se estaban bajando.",
+ "causas_sistemicas": "Factores potencialmente contribuyentes: sol que daba en la cara del conductor, parabrisas desgastado, visión deteriorada, audición deteriorada y alerta deteriorada del conductor.",
+ "recomendaciones": [
+  "Sustituir las lámparas de filamento parpadeantes rojas de las barreras y las señales de advertencia del paso a nivel de Suurisuo por luces LED parpadeantes o intermitentes.",
+  "Realizar sustituciones idénticas en pasos a nivel similares donde se haya observado que el sol deslumbra al conductor al aproximarse."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-09-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 63.5602061,
+ "lng": 27.2010223,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Iisalmi",
+ "estacion": "Iisalmi"
+}

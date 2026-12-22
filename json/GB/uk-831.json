@@ -1,0 +1,46 @@
+{
+ "id": "uk-831",
+ "pais": "GB",
+ "erail_id": "UK-831",
+ "md_es": "md-es/UK/2009/101007_R182010_Victory_19122009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "18/2010",
+ "titulo": "Casi accidente en el paso a nivel Victory, cerca de Taunton, Somerset, con usuario de silla de ruedas",
+ "fecha_suceso": "2009-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Somerset",
+  "pk": null,
+  "linea": "Taunton–Exeter",
+  "texto": "Paso a nivel Victory, aproximadamente 3 millas al oeste de Taunton, vía descendente (sentido Exeter)"
+ },
+ "entidades": [
+  "Network Rail",
+  "Arriva CrossCountry",
+  "High Output Track Renewals (HOTR)",
+  "Dean and Dyball",
+  "Office of Rail Regulation"
+ ],
+ "resumen": "El 19 de diciembre de 2009, un usuario de silla de ruedas sin acompañante cruzaba el paso a nivel Victory cerca de Taunton cuando una rueda delantera de su silla quedó atrapada en una zona de balasto en el ángulo suroeste del paso. Un tren se aproximó y el usuario tuvo que saltar de la silla, que fue golpeada por el tren. El usuario sufrió lesiones leves y quedó conmocionado. La RAIB determinó que la causa inmediata fue la rueda atrapada en el balasto, y que factores causales incluían la falta de asfalto en la superficie del paso a nivel tras unas obras de 2007, la no detección del peligro en inspecciones previas, la oscuridad y el ángulo oblicuo de la carretera respecto a la vía.",
+ "causa_directa": "Una de las ruedas delanteras de la silla de ruedas quedó atascada en una zona de balasto en el ángulo suroeste del paso a nivel Victory.",
+ "causas_sistemicas": "La no aplicación de asfalto a toda la longitud del lado sur del paso a nivel durante las obras de renovación de marzo de 2007; la no identificación de la interfaz irregular durante varias inspecciones y evaluaciones de riesgo entre 2007 y 2009; la falta de orientación en los estándares sobre los arreglos de asfalto en la interfaz entre el paso a nivel y las áreas circundantes; los estándares de inspección y listas de verificación de Network Rail no contemplaban el riesgo para ruedas pequeñas como las de sillas de ruedas; y el ángulo oblicuo entre la carretera y la vía que dificultaba el cruce recto para usuarios de equipos de ruedas pequeñas.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Mejorar los estándares de pasos a nivel para incluir detalles sobre el diseño de la interfaz entre la superficie del paso a nivel y la carretera, incluyendo especificación de la longitud del material relativo a la superficie del paso a nivel para proporcionar una superficie consistente y segura para todos los usuarios.",
+  "Recomendación 2 (destinatario: Network Rail): Mejorar los estándares de inspección de pasos a nivel, formularios de lista de verificación y recopilación de datos para poner de manifiesto los peligros potenciales de superficies inconsistentes para ruedas pequeñas (sillas de ruedas, cochecitos), y organizar formación adecuada para el personal.",
+  "Recomendación 3 (destinatario: Network Rail): Revisar los métodos para minimizar los peligros derivados del hueco de la vía en los pasos a nivel, particularmente aquellos oblicuos respecto a la carretera, para usuarios con equipos de ruedas pequeñas, evaluando costes y beneficios de opciones de mejora.",
+  "Recomendación 4 (destinatario: Network Rail): Llevar a cabo una revisión de la adecuación de los arreglos para abordar la corrección oportuna de deficiencias cuando el trabajo relacionado con la seguridad en los pasos a nivel no se ha completado según una especificación acordada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-12-19",
+ "titulo_erail": "Level crossing accident, 19/12/2009, Victory Level Crossing, Taunton (United Kingdom)",
+ "ubicacion_erail": "Victory Level Crossing, Taunton",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

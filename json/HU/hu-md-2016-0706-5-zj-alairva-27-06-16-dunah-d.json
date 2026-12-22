@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2016-0706-5-zj-alairva-27-06-16-dunah-d",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0706-5_zj_alairva_27-06-16 - Dunahíd.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0706-5",
+ "titulo": "Colisión entre tren suburbano y automóvil en paso a nivel no protegido en Dunaharaszti külső – Szigetszentmiklós-Gyártelep",
+ "fecha_suceso": "2016-06-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Dunaharaszti külső",
+  "provincia": null,
+  "pk": "143",
+  "linea": "Közvágóhíd – Ráckeve",
+  "texto": "Paso a nivel no protegido técnicamente en la desviación de tráfico de Dunahíd, entre las estaciones Dunaharaszti külső y Szigetszentmiklós-Gyártelep"
+ },
+ "entidades": [
+  "Budapesti Közlekedési Zrt.",
+  "MÁV"
+ ],
+ "resumen": "El tren suburbano número 2142, que circulaba desde la estación Dunaharaszti külső en dirección a Szigetszentmiklós-Gyártelep, colisionó con un automóvil en un paso a nivel no protegido técnicamente situado en el PK 143 de la línea Közvágóhíd – Ráckeve. El conductor del automóvil entró en el paso a nivel sin haberse asegurado de si se aproximaba algún tren. El frontal derecho del automóvil quedó gravemente dañado y el conductor sufrió lesiones leves; el daño material en el convoy del HÉV fue leve. Ocho meses antes ya se había producido un accidente similar en este mismo paso a nivel.",
+ "causa_directa": "El conductor del vehículo entró en el paso a nivel ferroviario sin haberse asegurado de si se aproximaba algún vehículo ferroviario hacia el paso a nivel, y no pudo abandonar el paso a nivel antes de la llegada del tren.",
+ "causas_sistemicas": "La configuración del paso a nivel no cumple en varios aspectos la normativa vigente: el volumen de tráfico justificaría la protección mediante semáforos luminosos pero no está construida; en algunos cuadrantes la visibilidad no cumple las condiciones para la señalización «¡Alto! Ceda el paso obligatorio»; y el paso a nivel no está iluminado pese a existir alumbrado público en sus proximidades, incumpliendo la normativa.",
+ "recomendaciones": [
+  "KBSZ emitió una Recomendación de seguridad para la configuración del paso a nivel de forma segura y conforme a lo previsto en la normativa, con el fin de hacer el paso a nivel más seguro lo antes posible."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-06-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.359981,
+ "lng": 19.0862224,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dunaharaszti külső",
+ "estacion": "Dunaharaszti külső"
+}

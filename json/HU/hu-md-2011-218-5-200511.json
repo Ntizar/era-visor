@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2011-218-5-200511",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-218-5-200511.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-218-5",
+ "titulo": "Colisión entre tren de viajeros y camión en paso a nivel AS24 entre Ölbő-Alsószeleste y Porpác (línea 16, Hungría)",
+ "fecha_suceso": "2011-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Ölbő-Alsószeleste",
+  "provincia": "Vas",
+  "pk": "24+85",
+  "linea": "Línea ferroviaria n.º 16 Hegyeshalom – Szombathely",
+  "texto": "Paso a nivel n.º AS24 asegurado con semáforo de vía libre, entre las estaciones de Ölbő-Alsószeleste y Porpác, pk 24+85"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 20 de mayo de 2011 a las 12:38, el tren de viajeros n.º 39822 (automotor Bzmot 184) colisionó con un vehículo de carga en el paso a nivel AS24, situado entre las estaciones de Ölbő-Alsószeleste y Porpác en la línea 16. El camión ignoró la señal luminosa roja intermitente y entró en el paso a nivel. Tras la colisión, el tren descarriló con ambos ejes y sufrió daños considerables; el camión también resultó muy dañado y su carga se dispersó. Se produjeron varios heridos leves y graves tanto en el tren como en el vehículo de carretera.",
+ "causa_directa": "El conductor del vehículo de carretera, ignorando las barreras luminosas que funcionaban correctamente y mostraban una luz roja intermitente hacia la carretera, entró en el paso a nivel; por lo tanto, la causa del accidente puede atribuirse a un factor humano relacionado con el conductor del vehículo.",
+ "causas_sistemicas": "Debido a la densa vegetación, el triángulo de visibilidad reducido no estaba garantizado en el entorno del paso a nivel, lo cual afecta negativamente a la visibilidad mutua de los usuarios de la carretera y del ferrocarril.",
+ "recomendaciones": [
+  "RA2011-218-5-01A: La Comisión de Investigación recomienda a la Inspección de Tráfico de la Oficina Gubernamental del Condado de Vas que obligue al gestor de la infraestructura (MÁV Zrt.) a garantizar el triángulo de visibilidad reducido en el cruce a nivel AS24, situado en el perfil 24+97 entre las estaciones de Ölbő-Alsószeleste y Porpác, el cual no está garantizado debido a la densa vegetación (árboles, arbustos)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3005197,
+ "lng": 16.8431981,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ölbő-Alsószeleste",
+ "estacion": "Ölbő-Alsószeleste"
+}

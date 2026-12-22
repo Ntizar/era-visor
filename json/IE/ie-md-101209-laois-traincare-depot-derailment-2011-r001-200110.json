@@ -1,0 +1,40 @@
+{
+ "id": "ie-md-101209-laois-traincare-depot-derailment-2011-r001-200110",
+ "pais": "IE",
+ "erail_id": null,
+ "md_es": "md-es/IE/2010/101209_Laois-Traincare-Depot-Derailment-2011-R001-200110.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-R001",
+ "titulo": "Descarrilamiento en el Depósito de Mantenimiento Ferroviario de Laois, 20 de enero de 2010",
+ "fecha_suceso": "2010-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Laois",
+  "pk": null,
+  "linea": "Heuston-Cork",
+  "texto": "Depósito de Mantenimiento Ferroviario de Laois, una milla al sur de Portlaoise, cambios de vía n.º 2A, señal PL278"
+ },
+ "entidades": [
+  "Iarnród Éireann"
+ ],
+ "resumen": "Un tren de seis coches Clase 22000 (Unidad 22037) salía del Depósito de Mantenimiento Ferroviario de Laois con destino a la Estación de Heuston cuando descarrilaron los coches tres y cuatro. El maquinista no pudo leer la señal PL278 debido a la luz solar e pidió al maniobrista que comprobara la indicación. El maniobrista, mientras regresaba caminando hacia los puntos de aguja n.º 2A, accionó inadvertidamente los puntos mientras el tren aún pasaba sobre ellos, provocando que los coches tomaran rutas divergentes y descarrilaran.",
+ "causa_directa": "El movimiento de los puntos de aguja n.º 2A mientras el tren pasaba sobre ellos, haciendo que los coches tomaran rutas divergentes y que los coches tres y cuatro descarrilaran.",
+ "causas_sistemicas": "El procedimiento operativo del Depósito no controlaba el riesgo de accionamiento accidental de los puntos de aguja n.º 2A; era práctica estándar dejar la manivela engranada cuando no estaba en uso; el mecanismo requería poco esfuerzo para ser accionado; la acción correctiva para mejorar la visibilidad de la señal PL278 fue ineficaz; no se convocó un Comité de Visibilidad de Señales para investigar las preocupaciones de los conductores.",
+ "recomendaciones": [
+  "Iarnród Éireann debe asegurarse de que se identifiquen los riesgos relacionados con el uso de puntos manuales asistidos por muelle y que se implementen medidas de control adecuadas basadas en los riesgos identificados.",
+  "Iarnród Éireann debe asegurarse de que el Comité de Visibilidad de Señales sea informado cuando los conductores reporten dificultades para ver una señal, y el Comité de Visibilidad de Señales debe verificar que las dificultades reportadas sean abordadas eficazmente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

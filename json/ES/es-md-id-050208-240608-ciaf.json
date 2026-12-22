@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-050208-240608-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/ID-050208-240608-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0023/2008",
+ "titulo": "Arrollamiento de una persona en la línea 300 Madrid-Valencia, entre San Cristóbal Industrial y Getafe Industrial",
+ "fecha_suceso": "2008-02-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Getafe Industrial",
+  "provincia": "Madrid",
+  "pk": "13+100",
+  "linea": "300 Madrid-Valencia",
+  "texto": "Plena vía, a unos 80 m de la señal de entrada de la estación de Getafe Industrial, entre las estaciones de San Cristóbal Industrial y Getafe Industrial"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 5 de febrero de 2008 a las 17:00 h, el tren de viajeros 224 AVE-Larga Distancia de Renfe Operadora, circulando entre las estaciones de San Cristóbal Industrial y Getafe Industrial en la línea 300 Madrid-Valencia, arrolló a una persona que caminaba por la vía. El maquinista detectó a la víctima a unos 80 m de la señal de entrada de Getafe Industrial, accionando el silbato y el freno de emergencia sin poder evitar el arrollamiento. La víctima, un varón de 31 años, falleció en el acto. El material rodante y las instalaciones funcionaban correctamente.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la persona arrollada por un lugar no habilitado para ello, en el momento en que el tren 224 efectuaba su paso.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar un estudio para detectar la existencia de posibles pasos viciosos en la zona sur de Madrid y proceder a su supresión, en caso de que existan."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

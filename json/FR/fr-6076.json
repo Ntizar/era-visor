@@ -1,0 +1,50 @@
+{
+ "id": "fr-6076",
+ "pais": "FR",
+ "erail_id": "FR-6076",
+ "md_es": "md-es/FR/2019/FR-6076 - Rapport_BEATT_2019-08 - Troyes.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2019-08",
+ "titulo": "Deterioración en línea de la superficie de rodadura de las ruedas de un vagón de mercancías entre Romilly-sur-Seine y Troyes (10)",
+ "fecha_suceso": "2019-07-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Aube",
+  "pk": null,
+  "linea": "Romilly-sur-Seine – Troyes",
+  "texto": "En las proximidades de Troyes, departamento del Aube"
+ },
+ "entidades": [
+  "Europorte",
+  "Saipol",
+  "Forwardis",
+  "VTG"
+ ],
+ "resumen": "El 26 de julio de 2019, el tren de mercancías 60815 de Europorte, con 20 vagones cisterna cargados de aceite vegetal, activó alarmas de «caja caliente» y «freno apretado» cerca de Troyes. Durante la inspección se constató que dos ruedas del 4.º vagón estaban fuertemente deterioradas, con tablas de rodadura surcadas por profundos surcos y parcialmente fundidas. Se produjeron cinco incendios a lo largo del recorrido, uno de los cuales se propagó a una vivienda colindante, además de daños en la vía y no apertura de pasos a nivel. La detección de freno apretado permitió detener el tren a tiempo y evitar un descarrilamiento.",
+ "causa_directa": "La causa originaria del deterioro de las tablas de rodadura fue un incidente de no desfrenado del 4.º vagón, muy probablemente provocado por un funcionamiento intempestivo del distribuidor de freno que continuó suministrando presión de frenado tras la prueba de frenado realizada por el maquinista en línea.",
+ "causas_sistemicas": "El vagón había presentado incidentes repetitivos de no desfrenado intempestivo previos sin que la entidad encargada del mantenimiento los investigara como precursores de un suceso más grave. La interacción desfavorable entre zapatas compuestas LL y ruedas a alta temperatura, observada en otros incidentes, no había sido resuelta pese a los trabajos europeos sobre el tema.",
+ "recomendaciones": [
+  "R1 (destinatario: VTG): Poner en marcha una gestión de las anomalías repetitivas a escala de cada vagón o componente de vagón para garantizar la seguridad de la permanencia del material en explotación.",
+  "R2 (destinatario: VTG): Verificar, ante los proveedores de zapatas de freno «LL», que su sistema de control de calidad garantice la conformidad de los productos entregados con el tipo homologado.",
+  "R3 (destinatario: ERA): Reactivar el Joint Network Secretariat «wagon braking systems» para definir medidas que prevengan el riesgo de deterioro de las bandas de rodadura por acanaladura en las ruedas equipadas de zapatas LL en caso de incidente de frenado.",
+  "R4 (destinatarios: ERA, UIC, BNF): Reexaminar las modalidades de las pruebas de homologación de las zapatas «LL» aprovechando la retroalimentación de experiencia sobre el deterioro por acanaladura de la banda de rodadura de la rueda en incidentes de freno accionado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-07-26",
+ "titulo_erail": "Other, 26-07-19, Troyes (France)",
+ "ubicacion_erail": "Troyes",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2959478,
+ "lng": 4.064752,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Troyes",
+ "estacion": "Troyes"
+}

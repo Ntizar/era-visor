@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-071106-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-071106-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0045/2006",
+ "titulo": "Arrollamiento de una persona a la entrada de la estación de Teruel, línea Caminreal-Sagunto",
+ "fecha_suceso": "2006-11-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Teruel",
+  "provincia": "Teruel",
+  "pk": "131,700",
+  "linea": "Caminreal-Sagunto",
+  "texto": "Entre la señal de entrada y los desvíos de entrada de la estación de Teruel, PK 131,700, entorno urbano"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe"
+ ],
+ "resumen": "Una mujer de 75 años fue arrollada y fallecida al transitar indebidamente por el lado derecho de la vía entre la señal de entrada y los desvíos de la estación de Teruel. El tren de Media Distancia nº 8513, operado por Renfe, la impactó a 35 km/h cuando circulaba con bloqueo telefónico. La víctima caminaba de espaldas al tren, con paraguas y ropas oscuras, en condiciones de nocturnidad y lluvia que redujeron la visibilidad del maquinista. A pesar de que el maquinista utilizó el silbato y accionó el freno de urgencia, no pudo evitar el arrollamiento.",
+ "causa_directa": "La víctima transitó sobre la vía de forma indebida y no autorizada, caminando de espaldas al tren dentro del gálibo del mismo, por un punto donde existía un paso vicioso e irregular pese a disponer de un paso inferior peatonal próximo.",
+ "causas_sistemicas": "La zona no disponía de vallado perimetral, lo que permitía la existencia de un paso vicioso e irregular frecuentado por los viandantes que evitaban usar el paso inferior. Las condiciones de nocturnidad y lluvia reducían la visibilidad del maquinista.",
+ "recomendaciones": [
+  "A ADIF: eliminar el paso vicioso mediante la ejecución de un vallado perimetral en la margen izquierda (lado ciudad) en el tramo ferroviario afectado, comprendido dentro del núcleo urbano de Teruel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

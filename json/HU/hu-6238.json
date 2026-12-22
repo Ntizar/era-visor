@@ -1,0 +1,43 @@
+{
+ "id": "hu-6238",
+ "pais": "HU",
+ "erail_id": "HU-6238",
+ "md_es": "md-es/HU/2020/HU-6238_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0349-5",
+ "titulo": "Señal de paso sin autorización: tren 68001 derribó desvío n.º 8 en la estación de Nyírbátor (Hungría)",
+ "fecha_suceso": "2020-04-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Nyírbátor",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Nyírbátor, vía III, sector de desvíos del punto inicial, a unos 85 m más allá del límite de seguridad"
+ },
+ "entidades": [
+  "MÁV",
+  "MÁV-START"
+ ],
+ "resumen": "El 7 de abril de 2020, el tren de mercancías n.º 68001 entró en la estación de Nyírbátor sin detenerse en el límite de seguridad, atravesó la señal de salida individual «K3» (que no había sido repuesta tras ser derribada en un accidente anterior) y derribó el desvío n.º 8 mal dispuesto para él, deteniéndose unos 85 metros más allá del límite de seguridad. La causa principal fue que el maquinista no detuvo el tren delante del límite de seguridad. Contribuyeron factores como la ausencia de la señal «K3» desde hacía medio año, la retirada previa de una señal de «¡Alto!» colocada temporalmente en su lugar, y la falta de actualización de las instrucciones operativas ante las condiciones de tráfico modificadas. No hubo lesiones personales.",
+ "causa_directa": "El maquinista del tren n.º 68001 no detuvo su tren delante del límite de seguridad al pasar por la estación de Nyírbátor.",
+ "causas_sistemicas": "La señal de salida individual «K3», derribada en un accidente el 11 de noviembre de 2019, no se repuso en medio año; la reposición se trató como cuestión económica y no de seguridad. La señal de «¡Alto!» colocada temporalmente fue retirada antes del suceso. Las condiciones de tráfico permanentemente modificadas en la estación no se reflejaron en la Instrucción de Ejecución de Estación (ÁVU). El personal recibió instrucciones solo por vía informal sobre la interpretación de normas aplicables a señales destruidas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-04-07",
+ "titulo_erail": "Spad, 07-04-20, Nyírbátor (Hungary)",
+ "ubicacion_erail": "Nyírbátor",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8424615,
+ "lng": 22.131109,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nyírbátor",
+ "estacion": "Nyírbátor"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "fr-800",
+ "pais": "FR",
+ "erail_id": "FR-800",
+ "md_es": "md-es/FR/2009/Summary_25092009_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello de tractor y semirremolque en paso a nivel nº 77 de la línea Bordeaux–Irun cerca de Laluque (Landes)",
+ "fecha_suceso": "2009-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Laluque",
+  "provincia": "Landes",
+  "pk": null,
+  "linea": "Bordegas–Irun",
+  "texto": "Paso a nivel nº 77, plataforma logística ferroviaria adyacente a las vías principales"
+ },
+ "entidades": [
+  "SNCF",
+  "Geodis",
+  "RFF"
+ ],
+ "resumen": "El 25 de septiembre de 2009 a las 12:46 h, el tren de mercancías nº 56701 de la SNCF con destino a Bayonne atropelló un tractor de carretera cargado y un semirremolque con traviesas ferroviarias en el paso a nivel nº 77 de la línea entre Bordeaux e Irun, cerca de la estación de Laluque. El vehículo pesado maniobraba para acceder a una plataforma logística ferroviaria adyacente a las vías. No hubo heridos. Las instalaciones del paso a nivel y un soporte de línea aérea resultaron dañados; el frontal de la locomotora quedó hundido, el tractor gravemente dañado y el semirremolque destruido.",
+ "causa_directa": "La detención intempestiva del vehículo pesado durante la maniobra realizada en el paso a nivel, posiblemente debida a un error de conducción o avería técnica no determinada con exactitud.",
+ "causas_sistemicas": "Infravaloración del riesgo del paso a nivel por parte del conductor; ausencia de información sobre las normas de acceso y circulación de camiones en el emplazamiento; falta de claridad, difusión y preparación de las normas de explotación en el emplazamiento de trabajo, lo que llevó a bloquear indebidamente la vía interna principal y a dar indicaciones erróneas a los conductores.",
+ "recomendaciones": [
+  "R1 (DGITM): Garantizar que las organizaciones profesionales que forman a conductores de vehículos pesados incluyan información sobre circulación por pasos a nivel y la necesidad de evitar cualquier detención en el paso a nivel.",
+  "R2 (SNCF, Geodis): Establecer una organización que garantice la preparación de un procedimiento de seguridad para cualquier vehículo de transporte por carretera procedente o con destino a un emplazamiento ferroviario, eficaz incluso en caso de subcontratación.",
+  "R3 (SNCF): Especificar en los documentos de coactividad en emplazamientos ferroviarios la entidad responsable de la preparación de los procedimientos de seguridad.",
+  "R4 (SNCF, Geodis): Acordar un modelo de procedimiento de seguridad que incluya un recordatorio sistemático de la información de seguridad relativa a emplazamientos ferroviarios y pasos a nivel.",
+  "R5 (SNCF, RFF): Formalizar el procedimiento de explotación de los emplazamientos ferroviarios que reciben entregas por carretera, garantizando la seguridad de los movimientos de vehículos desde el momento de entrada en servicio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-09-25",
+ "titulo_erail": "Level crossing accident, 25/09/2009, level crossing PN77 near the station of Laluque on the main line between Bordeaux and Dax (France)",
+ "ubicacion_erail": "level crossing PN77 near the station of Laluque on the main line between Bordeaux and Dax",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

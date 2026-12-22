@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-240508-2-300908-ciaf-majarabique-estaci-n-huelva-t-rmino",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-240508-2-300908-CIAF_Majarabique Estación-Huelva Término.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0019/2008",
+ "titulo": "Arrollamiento de una persona por tren de media distancia 13049 en P.K. 24,900 de la línea 440 Majarabique-Huelva, Sevilla",
+ "fecha_suceso": "2008-05-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Aznalcázar Pilas",
+  "provincia": "Sevilla",
+  "pk": "24,900",
+  "linea": "440 Majarabique Estación-Huelva Término",
+  "texto": "P.K. 24,900, plena vía, tramo Aznalcázar Pilas – Villanueva del Ariscal, vía única"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 24 de mayo de 2008 a las 19:52 h, el tren de viajeros de media distancia 13049 de Renfe Operadora, formado por el automotor 470008, arrolló a un varón de 42 años que caminaba por la vía en el P.K. 24,900 de la línea 440 Majarabique Estación-Huelva Término (Sevilla). El maquinista hizo uso del silbato y del freno de emergencia pero no pudo evitar el arrollamiento. La víctima era sordomuda, lo que impidió que percibiera las señales acústicas del tren. La circulación normal por la línea estuvo suspendida durante 2 horas y 38 minutos.",
+ "causa_directa": "El accidente tuvo su origen en el tránsito de la víctima por un lugar no autorizado para ello. La condición de sordomudo de la víctima fue causa coadyuvante, al no poder percibir las señales acústicas de advertencia del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Fomentar campañas de educación y concienciación ciudadana sobre la importancia de no transitar por las instalaciones ferroviarias no autorizadas para ello."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-05-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

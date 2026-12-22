@@ -1,0 +1,45 @@
+{
+ "id": "it-10167",
+ "pais": "IT",
+ "erail_id": "IT-10167",
+ "md_es": "md-es/IT/2021/IT-10167 - Relazione finale Orbassano_2023-03-17_sito.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10167",
+ "titulo": "Atropello de agente de conducción del tren 49353 de Mercitalia Rail durante operaciones de enganche en Torino Orbassano",
+ "fecha_suceso": "2021-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Torino Orbassano Fascio Llegadas",
+  "provincia": "Turín",
+  "pk": null,
+  "linea": null,
+  "texto": "Rama de llegadas (FA) de Torino Orbassano"
+ },
+ "entidades": [
+  "Mercitalia Rail",
+  "RFI"
+ ],
+ "resumen": "El 14/12/2021, el tren de mercancías n.º 49353 de Mercitalia Rail, procedente de Modane Fourneaux y con destino a Fossacesia, llegaba a Torino Orbassano FA para realizar la maniobra de enganche de la locomotora. Dos agentes de conducción decidieron realizar de forma autónoma las operaciones de enganche sin avisar al Centro Operativo Territorial ni contar con la ayuda del Técnico Polifuncional Tren presente en el lugar. Uno de los AdC, situado en tierra, fue atropellado por su compañero que reactivó la tracción desde la cabina de conducción, creyendo erróneamente que el otro había finalizado ya la maniobra.",
+ "causa_directa": "El AdC_A reactivó la tracción considerando erróneamente que su compañero a tierra esperaría la finalización de la maniobra de acoplamiento permaneciendo al lado de las vías y sin introducirse entre los topes. El AdC_B desatendió las normas del MMC que prohíben cruzar las vías entre vehículos detenidos e introducirse entre la locomotora y el primer vagón antes de completar el acoplamiento.",
+ "causas_sistemicas": "Las normas de prevención de riesgos en operaciones de enganche no describen un protocolo de comunicación específico entre el operador en tierra y el AdC en cabina. Los acuerdos sindicales sobre Prestaciones Accesorias del Tren (PAT) modificaron de facto el rol del AdC en operaciones de enganche-desenganche, sin que esta redefinición fuera claramente asimilada en el MMC, generando ambigüedad sobre cuándo el AdC está autorizado a realizar tales operaciones de forma autónoma. El diseño de la cabina de la locomotora E652 no permite detectar personas situadas delante de los topes (punto ciego). La competencia entre empresas ferroviarias derivada del IV Paquete Ferroviario incentivó prácticas de ahorro de costes.",
+ "recomendaciones": [
+  "IT-10167-01: A ANSFISA — que las empresas ferroviarias definan en sus manuales de oficio las modalidades operativas y protocolos de comunicación específicos entre el operador en tierra y el AdC en cabina durante operaciones de enganche.",
+  "IT-10167-02: A ANSFISA — que Mercitalia Rail actualice el MMC completando la transposición del acuerdo PAT de 29.12.2012, especificando las situaciones en que el AdC puede realizar enganche/desenganche sin TPT.",
+  "IT-10167-03: A ANSFISA — que solicite a Mercitalia Rail emitir disposición interna que establezca que el AdC no puede realizar enganche/desenganche sin autorización previa del COT.",
+  "IT-10167-04: A ANSFISA — que Mercitalia Rail verifique la adecuación de la formación de los AdC en operaciones de enganche y desenganche.",
+  "IT-10167-05: A ANSFISA — que las empresas ferroviarias prevean actividades periódicas de seguimiento aleatorio de las operaciones de enganche para verificar que se realicen en condiciones de seguridad.",
+  "IT-10167-06: A ANSFISA — que las empresas ferroviarias equipen material rodante con cámaras de vídeo orientadas hacia adelante que permitan al AdC ver el punto ciego delantero durante el enganche."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-12-14",
+ "titulo_erail": "Accident to persons caused by RS in motion, 14/12/2021, Torino Orbassano",
+ "ubicacion_erail": "Torino Orbassano",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

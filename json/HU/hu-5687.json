@@ -1,0 +1,46 @@
+{
+ "id": "hu-5687",
+ "pais": "HU",
+ "erail_id": "HU-5687",
+ "md_es": "md-es/HU/2018/HU 11.06.2018 2018-0679-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0679-5",
+ "titulo": "Descarrilamiento por desbordamiento de velocidad en estación Majláth (Miskolc), Hungría",
+ "fecha_suceso": "2018-06-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Majláth",
+  "provincia": null,
+  "pk": null,
+  "linea": "LÁEV (Ferrocarril Estatal Forestal de Lillafüred)",
+  "texto": "En el territorio de Miskolc, estación Majláth (LÁEV) y parada LÁEV (MVK Zrt)"
+ },
+ "entidades": [
+  "Északerdő Zrt.",
+  "Miskolc Városi Közlekedési Zrt."
+ ],
+ "resumen": "El 11 de junio de 2018, coches estacionados en la vía II de la estación Majláth se pusieron en marcha por desbordamiento de velocidad al no haberse accionado los frenos manuales ni colocado dispositivos de sujeción. Los coches rodaron cuesta abajo hasta la vía libre, donde colisionaron con un tranvía a aproximadamente 38 km/h, destrozando el andén-muelle y dañando gravemente ambos vehículos. Un coche de un solo piso quedó dado de baja y el tranvía resultó gravemente dañado. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "El jefe de tren no accionó el freno manual de los coches, no se colocaron dispositivos de sujeción bajo los coches y la barrera de cierre de vía permaneció abierta.",
+ "causas_sistemicas": "Los coches se dejaron estacionados en una vía desde la cual era posible rodar hacia la vía libre; el operador de tráfico transfirió su tarea de cerrar la barrera de cierre de vía y toleró que permaneciera abierta; no existía una dirección de control eficaz; las prácticas incorrectas establecidas se transmitían a los nuevos colaboradores; no hubo control real y eficaz por parte de la dirección de la explotación ferroviaria; tras la renovación de la dirección de la compañía, la colaboración entre la dirección de la explotación ferroviaria y los colaboradores centrales dejó de ser fluida, y los directivos no reconocieron ni gestionaron los conflictos surgidos.",
+ "recomendaciones": [
+  "El Vb mantiene la recomendación de seguridad emitida anteriormente (número 2010-0464-5-01) sobre el cambio de la práctica de inspección de la autoridad.",
+  "Se llama la atención sobre las lecciones aprendidas: necesidad de conducta directiva consciente de la seguridad para exigir medidas básicas de prevención de puesta en marcha no intencionada, colaboración entre niveles de dirección, y coherencia entre tareas y capacidad de carga de la nueva dirección."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-06-11",
+ "titulo_erail": "Runaway, 11-06-18, Miskolc (Hungary)",
+ "ubicacion_erail": "Miskolc",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1100081,
+ "lng": 20.6724528,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Majláth",
+ "estacion": "Majláth"
+}

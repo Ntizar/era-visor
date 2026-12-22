@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk1801-1-0",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2017/DK1801~1_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611 2017 257",
+ "titulo": "Persona atropellada por tren de cercanías en la estación de Nørreport (Dinamarca)",
+ "fecha_suceso": "2017-01-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nørreport",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén de la estación de Nørreport"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB S-tog"
+ ],
+ "resumen": "Una persona cayó a la vía delante del tren de cercanías 10156 que llegaba al andén de la estación de Nørreport y fue atropellada. Testigos indicaron que la persona estaba sentada en un banco bebiendo vino y se comportaba de forma insegura. Las grabaciones de vídeo muestran que se levantó, caminó con paso inseguro hacia el borde del andén, perdió el equilibrio y cayó a la vía. El tren no pudo detenerse a tiempo y la persona falleció. Se determinó que estaba bajo los efectos del alcohol y estupefacientes.",
+ "causa_directa": "La persona perdió el equilibrio en el borde del andén y cayó a la vía delante del tren que se aproximaba, siendo alcanzada por el mismo. La persona se encontraba bajo los efectos del alcohol y estupefacientes.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales conforme al artículo 83 de la Ley de Ferrocarriles, al no concluir que se derivarían recomendaciones preventivas ni circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "fecha": "2017-01-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.6838484,
+ "lng": 12.5727632,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nørreport",
+ "estacion": "Nørreport"
+}

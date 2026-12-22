@@ -1,0 +1,47 @@
+{
+ "id": "cz-0757",
+ "pais": "CZ",
+ "erail_id": "CZ-0757",
+ "md_es": "md-es/CZ/2013/Raport_final_Vysoke_Myto_13012013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-113/2013/DI",
+ "titulo": "Descarrilamiento del tren Os 15066 en el desvío n.º 1 con retorno automático a la entrada de la estación de Vysoké Mýto",
+ "fecha_suceso": "2013-01-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vysoké Mýto",
+  "provincia": null,
+  "pk": "7,495",
+  "linea": "Choceň – Litomyšl n.º 517 E",
+  "texto": "Desvío n.º 1 con accionador autorretornante, a la entrada en la estación de Vysoké Mýto desde la estación de Choceň"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 13 de enero de 2013, el tren regional de pasajeros Os 15066 descarriló al entrar en la estación de Vysoké Mýto por el desvío n.º 1 equipado con mecanismo de cambio autorretornable. El maquinista no respetó la instrucción de la señal Sv1, que no indicaba «Circulación asegurada», y no detuvo el tren ante la aguja para comprobar su correcta conmutación. La aguja no estaba en posición terminal, lo que provocó la circulación por la horquilla y el posterior descarrilamiento de las unidades múltiples DV. No hubo heridos y el daño material ascendió a 399 392 Kč.",
+ "causa_directa": "No respeto de la instrucción del gestor de la vía dada por la señal Sv1 al maquinista del tren antes de entrar en el desvío n.º 1; el maquinista superó la señal con indicación de circulación restringida sin detenerse.",
+ "causas_sistemicas": "La Inspección Ferroviaria no detectó causas sistémicas. Como hallazgo complementario se señala que los deslizadores con rodillos Ekoslide presentaban lubricación insuficiente, lo que pudo contribuir a que la aguja no cambiara a la posición preferente, especialmente en condiciones invernales.",
+ "recomendaciones": [
+  "Al gestor de infraestructura Správa železniční dopravní cesty: elaborar un análisis de los casos en los que no se señaló la conmutación de las agujas con deslizadores Ekoslide a la posición de prioridad, centrándose en los motivos del no-cambio.",
+  "Al gestor de infraestructura Správa železniční dopravní cesty: adoptar medidas de mantenimiento para mejorar el funcionamiento de dichas agujas, aumentando la frecuencia y regularidad de la lubricación de los deslizadores y comprobando el ajuste de los rodillos Ekoslide.",
+  "A la Autoridad Ferroviaria checa: adoptar una medida propia encaminada a extender la recomendación anterior también a los demás operadores ferroviarios y transportistas de la República Checa."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-01-13",
+ "titulo_erail": "Train derailment, 13.1.2013, Vysoke Myto station (Czech Republic)",
+ "ubicacion_erail": "Vysoke Myto station",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9555904,
+ "lng": 16.1469854,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vysoké Mýto",
+ "estacion": "Vysoké Mýto"
+}

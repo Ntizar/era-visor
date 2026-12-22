@@ -1,0 +1,43 @@
+{
+ "id": "cz-283",
+ "pais": "CZ",
+ "erail_id": "CZ-283",
+ "md_es": "md-es/CZ/2006/Investigation_report-09102006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-145/2006-UI1",
+ "titulo": "Colisión del tren de viajeros Os 13772 con una motocicleta en paso a nivel entre Šumperk y Petrov nad Desnou",
+ "fecha_suceso": "2006-10-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "15,590",
+  "linea": "Šumperk – Kouty nad Desnou (línea 312 A), tramo Šumperk – Petrov nad Desnou",
+  "texto": "Paso a nivel pasivo en el pk 15,590 entre las estaciones de Šumperk y Petrov nad Desnou"
+ },
+ "entidades": [
+  "Connex Morava a. s.",
+  "SART – stavby a rekonstrukce a. s."
+ ],
+ "resumen": "El 9 de octubre de 2006 a las 15:54 h, el tren de viajeros Os 13772 colisionó con una motocicleta YAMAHA en un paso a nivel pasivo en el pk 15,590 de la línea regional 312 A entre Šumperk y Petrov nad Desnou. El conductor de la motocicleta entró no autorizado en el paso a nivel cuando ya se encontraba un vehículo ferroviario circulando por él. Como consecuencia hubo un herido leve y un coste total de 42 740 CZK. La causa directa fue atribuida a terceros (violencia del conductor de la motocicleta).",
+ "causa_directa": "Entrada no autorizada de la motocicleta en el paso a nivel en el momento en que se encontraba un vehículo ferroviario ocupándolo. El conductor incumplió múltiples artículos de la Ley nº 361/2000 Coll. sobre circulación por vías públicas y la Ley nº 266/1994 Coll. sobre vías férreas.",
+ "causas_sistemicas": "No se detectaron causas sistémicas principales ni derivadas del marco normativo como causa del incidente. Sin embargo, se detectaron deficiencias del operador de la vía (SART): árboles que obstruían el campo de visión en el paso a nivel, señal de tráfico mal colocada que dificultaba la visibilidad de la cruz de San Andrés, protección insuficiente para la velocidad de línea (80 km/h), y falta de investigación interna del suceso por parte del operador de la vía.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-10-09",
+ "titulo_erail": "Level crossing accident, 09/10/2006, Passive level crossing in km 15.590 between stations Sumperk and Petrov nad Desnou (Czech Republic)",
+ "ubicacion_erail": "Passive level crossing in km 15.590 between stations Sumperk and Petrov nad Desnou",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9619059,
+ "lng": 16.9830943,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Šumperk",
+ "estacion": "Šumperk"
+}

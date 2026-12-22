@@ -1,0 +1,43 @@
+{
+ "id": "de-4783",
+ "pais": "DE",
+ "erail_id": "DE-4783",
+ "md_es": "md-es/DE/2015/DE-4783 - 179_Willroth_-_Siegburg_Bonn.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-05/004-3323",
+ "titulo": "Colisión del ICE 728 con fragmentos de absorbentes acústicos de la vía en la línea Köln-Rhein/Main, pk 30,66",
+ "fecha_suceso": "2015-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Siegburg/Bonn",
+  "provincia": null,
+  "pk": "30,66",
+  "linea": "Köln-Rhein/Main (KRM), número de línea 2690",
+  "texto": "Entre los puntos de explotación Üst Willroth y Bf Siegburg/Bonn, poco antes del túnel Siegauen, tramo electrificado con vmax 300 km/h"
+ },
+ "entidades": [
+  "DB Fernverkehr AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 06.05.2015 hacia las 11:09, el ICE 728 (Nürnberg Hbf–Dortmund Hbf) colisionó con fragmentos de absorbentes acústicos de la vía fija a unos 260 km/h en el pk 30,66 de la línea KRM. Varios absorbentes acústicos de hormigón celular presentaban roturas horizontales provocadas por condiciones meteorológicas y posteriores roturas verticales derivadas de los trabajos de cambio de raíles recientes. La succión generada por el tren hizo saltar fragmentos que golpearon el vehículo. No hubo heridos ni muertos; los daños materiales se estimaron en unos 80.000 euros.",
+ "causa_directa": "Las placas absorbentes acústicas defectuosas no fueron sustituidas en la medida requerida antes de la liberación técnica de la superestructura, a pesar de estar previsto en la instrucción de construcción y explotación.",
+ "causas_sistemicas": "La supervisión de obras local liberó técnicamente la superestructura sin haber sustituido previamente los absorbentes dañados. La inspección exhaustiva de daños en los absorbentes acústicos antes de reanudar el servicio a 300 km/h habría debido llevar a mantener una velocidad reducida hasta su sustitución. Los trabajos de cambio de raíles agravaron los daños preexistentes en las placas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se formularon recomendaciones de seguridad. Tras el suceso se restableció una zona de velocidad reducida de 160 km/h y DB Netz AG emitió nuevas instrucciones sobre inspección y tratamiento de absorbentes acústicos.",
+ "fecha": "2015-05-06",
+ "titulo_erail": "Trains collision with an obstacle, 6/5/2015, Üst Willroth – Bf Siegburg/Bonn",
+ "ubicacion_erail": "Üst Willroth – Bf Siegburg/Bonn",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7940258,
+ "lng": 7.2026578,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Siegburg/Bonn",
+ "estacion": "Siegburg/Bonn"
+}

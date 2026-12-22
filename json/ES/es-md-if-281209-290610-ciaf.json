@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-281209-290610-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-281209-290610-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0068/2009",
+ "titulo": "Descarrilamiento del tren de media distancia 13924 en la estación de Pedrera (Sevilla)",
+ "fecha_suceso": "2009-12-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pedrera",
+  "provincia": "Sevilla",
+  "pk": "94+716",
+  "linea": "422 Bif. Utrera-Puente de Piedra",
+  "texto": "P.K. 94+716, a la altura del cambio nº 6 de la estación de Pedrera, lado Sevilla, vía 1"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 28 de diciembre de 2009 a las 20:10 h, el tren de viajeros de media distancia 13924 de Renfe Operadora, procedente de Sevilla y destino Almería, descarriló al efectuar su entrada en la estación de Pedrera (Sevilla). El descarrilamiento afectó al primer coche completo y al primer bogie del segundo coche, a la altura del cambio nº 6. El origen fue la autorización indebida de rebase de la señal de entrada E2 en condiciones normales, cuando dicha señal no podía abrirse porque el comprobador mecánico de posición de agujas impedía su apertura debido a la incorrecta posición del espadín derecho de la aguja nº 6.",
+ "causa_directa": "Autorización indebida de rebase de la señal de entrada E2 en condiciones normales, ante la imposibilidad de abrir dicha señal, debido a que lo impedía el comprobador mecánico de posición de agujas, dada la incorrecta posición de las mismas para el itinerario previsto, sin verificarse por la responsable de circulación esta circunstancia.",
+ "causas_sistemicas": "La responsable de circulación no comprobó la posición de las agujas del itinerario antes de autorizar el rebase, incumpliendo el artículo 278 del RGC. Se sustituía por vacaciones al responsable titular. Existían antecedentes de descarrilamientos similares en la propia estación de Pedrera (2007 y 2008) por fallo humano al establecer el itinerario.",
+ "recomendaciones": [
+  "Adif – 68/09-1: Realizar acciones formativas específicas sobre la ejecución de itinerarios en este tipo de enclavamientos, fundamentalmente para agentes nuevos y sin experiencia en estas instalaciones."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

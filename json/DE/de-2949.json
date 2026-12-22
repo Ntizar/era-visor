@@ -1,0 +1,48 @@
+{
+ "id": "de-2949",
+ "pais": "DE",
+ "erail_id": "DE-2949",
+ "md_es": "md-es/DE/2013/Untersuchungsbericht- 11.11.2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-11/075-3323",
+ "titulo": "Colisión entre trenes de mercancías DGS 90981 y GM 61649 en la vía 4 de la estación de Hosena (Alemania)",
+ "fecha_suceso": "2013-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Hosena",
+  "provincia": null,
+  "pk": "88,485",
+  "linea": null,
+  "texto": "Vía 4 de la estación de Hosena, pk 88,485"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail Deutschland AG",
+  "Freightliner DE GmbH"
+ ],
+ "resumen": "El 11.11.2013 a las 18:26 h se produjo una colisión entre los trenes de mercancías DGS 90981 y GM 61649 en la vía 4 de la estación de Hosena. El GM 61649 recibió autorización para entrar en la vía 4, que aún estaba ocupada por el DGS 90981. Como consecuencia, el conductor del GM 61649 resultó ligeramente herido, la locomotora quedó destruida y descarriló, y varios vagones de ambos trenes descarrilaron con daños graves en la infraestructura.",
+ "causa_directa": "La entrada del GM 61649 en el tramo de vía aún ocupado por el DGS 90981, provocada por actuaciones operativas erróneas del personal local en la central de maniobras B1 y en la central de aguja W3, que no comprobaron adecuadamente que la vía 4 estaba libre antes de autorizar la circulación.",
+ "causas_sistemicas": "Ausencia de dispositivo automático de ocupación de vías en la estación de Hosena; insuficiente iluminación nocturna para la comprobación visual del sector de vía desde el puesto de conmutación; falta de registro del DGS 90981 en el libro de circulación de la línea Schwarzbach–Schwarzkollm, lo que sugiere que fue 'olvidado' en la vía 4.",
+ "recomendaciones": [
+  "DB Netz AG: informar a todos los encargados de tráfico y conmutadores sobre la instrucción especial «Comprobación de la ruta» y «Momento de la entrega de autorizaciones para la circulación» en sesiones de formación y controles de puestos de trabajo.",
+  "Dotar la estación de Hosena de un dispositivo automático de detección de ocupación de vías en el contexto de la instalación del sistema de control y señalización electrónico.",
+  "Adaptar la iluminación de las vías de la estación de Hosena tras el suceso."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-11-11",
+ "titulo_erail": "Trains collision, 11-11-13, Hosena (Germany)",
+ "ubicacion_erail": "Hosena",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4547472,
+ "lng": 14.0158266,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hosena / Hóznja",
+ "estacion": "Hosena / Hóznja"
+}

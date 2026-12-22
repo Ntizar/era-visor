@@ -1,0 +1,42 @@
+{
+ "id": "es-md-id-160906-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-160906-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0033/2006",
+ "titulo": "Arrollamiento de máquina Viacar y operario en apeadero de Montcada i Reixach-Santa María (Barcelona)",
+ "fecha_suceso": "2006-09-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Montcada i Reixach-Santa María",
+  "provincia": "Barcelona",
+  "pk": "353,200",
+  "linea": "Línea 220 Lérida-Barcelona",
+  "texto": "Entrada del apeadero de Montcada i Reixach-Santa María, vía II, tramo Montcada Bifurcación-Cerdanyola del Vallés"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe",
+  "COVISA",
+  "MAQUINTEX"
+ ],
+ "resumen": "Un tren de mercancías nº 53584 de Renfe, que circulaba por vía II a 85 km/h al amparo del bloqueo automático banalizado con CTC, arrolló una retroexcavadora situada en la vía y posteriormente a un operario de la empresa COVISA que falleció en el acto. El accidente se produjo cuando los trabajos en vía habían comenzado sin que se hubiera concedido correctamente el intervalo para ambas vías, ya que faltaba por pasar el tren 'salero'. El impacto con la excavadora provocó un incendio que se propagó hacia la cabina de la locomotora.",
+ "causa_directa": "Ni el encargado de trabajos ni el jefe del CTC siguieron las normas establecidas en el Reglamento General de Circulación para la realización de trabajos en vía, incumpliendo los artículos 341 y 342 del RGC.",
+ "causas_sistemicas": "El jefe del CTC coadyuvó al incumplimiento generando confusión en la aplicación del artículo 341 del RGC. Además, se facilitó información errónea sobre el retraso del tren salero (se comunicó 2 horas cuando contabilizaba 92 minutos), lo que indujo al encargado de trabajos a creer que disponía de tiempo suficiente.",
+ "recomendaciones": [
+  "Incidir en los planes de formación y reciclaje de los centros de formación del personal de circulación e infraestructura de ADIF en cuanto a la estricta y correcta aplicación de las normas del Reglamento General de Circulación y la trascendencia que pudiera tener su incumplimiento."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

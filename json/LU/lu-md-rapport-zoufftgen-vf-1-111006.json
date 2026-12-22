@@ -1,0 +1,43 @@
+{
+ "id": "lu-md-rapport-zoufftgen-vf-1-111006",
+ "pais": "LU",
+ "erail_id": null,
+ "md_es": "md-es/LU/2006/Rapport_Zoufftgen_VF[1]-111006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-013",
+ "titulo": "Colisión ferroviaria entre un tren de mercancías y un TER en la frontera franco-luxemburguesa en Zoufftgen (Mosela)",
+ "fecha_suceso": "2006-10-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bettembourg",
+  "provincia": "Mosela",
+  "pk": null,
+  "linea": "Thionville – Bettembourg",
+  "texto": "Frontera franco-luxemburguesa en Zoufftgen (Mosela), vía 1 en sentido Bettembourg–Thionville"
+ },
+ "entidades": [
+  "CFL (Chemins de Fer Luxembourgeois)",
+  "SNCF"
+ ],
+ "resumen": "El 11 de octubre de 2006 se produjo una colisión entre un tren de mercancías que circulaba en sentido contrario por la vía 1 (habitualmente reservada al sentido Thionville–Bettembourg) y el TER 837617 que se dirigía a Thionville. El tren de mercancías había sido enviado en sentido contrario desde Thionville sin que se hubiera establecido correctamente el sentido contrario en la señal de franqueo de vía (SFP). En el PDC de Bettembourg se produjeron múltiples relevos de personal en un lapso corto, con transmisiones de información incompletas o no registradas, lo que impidió detectar a tiempo la circulación del tren de mercancías en sentido inverso. La colisión ocurrió a las 11h44'",
+ "causa_directa": "Un tren de mercancías fue enviado en sentido contrario por la vía 1 sin que se hubiera verificado ni confirmado el establecimiento correcto del sentido contrario en la señal de franqueo de vía (SFP Dm), lo que permitió la entrada simultánea del TER 837617 en el mismo tramo.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de relevo entre turnos en el PDC de Bettembourg: la información sobre el tren de mercancías no se transmitió de forma clara ni registrada en el cuaderno de servicio. Falta de redundancia en los sistemas de comunicación (radio tierra-tren saturada, teléfono ocupado). Ausencia de verificación efectiva del estado del SFP antes de autorizar la salida del TER. Problemas en la cobertura y fiabilidad de la radio tierra-tren en la sección Bettembourg-Thionville.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5160743,
+ "lng": 6.1013625,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bettembourg",
+ "estacion": "Bettembourg"
+}

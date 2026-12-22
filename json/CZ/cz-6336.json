@@ -1,0 +1,47 @@
+{
+ "id": "cz-6336",
+ "pais": "CZ",
+ "erail_id": "CZ-6336",
+ "md_es": "md-es/CZ/2020/CZ-6336 - 211202_Kdyne_final_report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2688/2020/DI",
+ "titulo": "Colisión del tren regional de pasajeros Os 17544 con el tren de servicio Služ 55025 en la estación de Kdyně",
+ "fecha_suceso": "2020-09-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kdyně",
+  "provincia": null,
+  "pk": "19,439",
+  "linea": null,
+  "texto": "Estación ferroviaria de Kdyně, señal principal (de salida) L2, vía de estación n.º 2, pk 19,371; lugar de la colisión en el desvío n.º 5, pk 19,439"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 9 de septiembre de 2020 a las 7:08 h, el tren regional de pasajeros Os 17544 circuló sin autorización más allá de la señal principal (de salida) L2 de la estación de Kdyně que indicaba «Alto», entrando en la vía establecida para el tren de sentido contrario Služ 55025. Se produjo una colisión posterior y el descarrilamiento del tren Os 17544. El suceso dejó 20 heridos y daños materiales por 5 528 750 Kč.",
+ "causa_directa": "No detención del tren Os 17544 ante la indicación «Alto» de la señal principal (de salida) L2 de la estación de Kdyně como consecuencia de la incorrecta operación del dispositivo de frenado y de la no utilización del dispositivo de areneado por la persona que conduce el vehículo ferroviario, y por tanto la no garantía del reposicionamiento de las ruedas tras el deslizamiento previo ocurrido de las ruedas del vehículo motriz.",
+ "causas_sistemicas": "Reducción del coeficiente de fricción de adherencia en la vía de estación n.º 2 por acumulación de restos de vegetación atropellados en los cantos de los cabezales de ambos carriles, agravada por la humedad atmosférica, causada por el no tratamiento oportuno de la vegetación. Superación de la velocidad máxima permitida en 20 km/h por incumplimiento de la indicación «Velocidad 40 km/h» de la señal principal (de entrada) L de la estación de Kdyně por el maquinista del tren Os 17544.",
+ "recomendaciones": [
+  "A la Autoridad Nacional de Seguridad Checa (Drážní úřad): evaluar y en su caso ordenar la modificación del circuito de mando de los dispositivos de areneado existentes en vehículos ferroviarios de tracción de la serie 810 y demás susceptibles, de modo que se activen automáticamente sin necesidad de operación manual del conductor cuando se aplique frenado de acción rápida (presión bajo 3 bares), con independencia de la velocidad del vehículo.",
+  "A la Autoridad Nacional de Seguridad Checa (Drážní úřad): adoptar medidas para garantizar que el gestor de infraestructura Správa železnic modifique sus procedimientos tecnológicos de mantenimiento de vías, ajustando la planificación del tratamiento fitosanitario al estado real de la vegetación en cada línea, con una actividad controladora más eficaz que involucre tanto a empleados de explotación como a directivos durante inspecciones periódicas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 11,
+ "notas": null,
+ "fecha": "2020-09-09",
+ "titulo_erail": "Trains collision, 09-09-20, Kdyne station (Czech Republic)",
+ "ubicacion_erail": "Kdyne station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3836625,
+ "lng": 13.032224,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kdyně",
+ "estacion": "Kdyně"
+}

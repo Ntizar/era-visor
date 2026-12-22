@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-hu-14-09-2013-2013-764-5-zj-alairva-r-kosrendez",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/HU 14.09.2013 2013-764-5_zj_alairva_Rákosrendező.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-764-5",
+ "titulo": "Descarrilamiento del tren 20216 en la estación de Rákosrendező (Budapest) por rotura del cable de tracción del desvío 507",
+ "fecha_suceso": "2013-09-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rákosrendező",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Budapest-Nyugati – Rákosrendező – Istvántelek",
+  "texto": "Aguja de desvío n.º 507, vía AB VI, sentido hacia Istvántelek"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren de composición 20216, que circulaba desde Nyugati hacia Istvántelek pasando por la estación Rákosrendező, descarriló con 4 ejes en el desvío 507 al salir de la vía AB VI. El descarrilamiento se debió a la rotura del cable de tracción de la aguja 507, que impidió que la aguja alcanzara la posición terminal, aunque el aparato de enclavamiento permitió igualmente poner en verde la señal de salida. No hubo lesiones personales y los daños materiales fueron menores. La investigación determinó además que la configuración del desvío no cumple la norma vigente sobre cerrojos bidireccionales para distancias de accionamiento superiores a 250 m.",
+ "causa_directa": "Rotura del cable de tracción de la aguja 507, que impidió que la aguja llegara a la posición terminal; sin embargo, la palanca de accionamiento se hundió y el aparato de enclavamiento permitió el accionamiento de la señal de salida, dando autorización de paso con la aguja en posición intermedia.",
+ "causas_sistemicas": "La aguja 507 tiene una distancia de accionamiento de 310,1 m pero solo está equipada con cerrojo unidireccional, cuando la norma exige cerrojo bidireccional para distancias superiores a 250 m. La configuración de la estación, la tecnología obsoleta y la plantilla disponible impiden aplicar correctamente las normas de establecimiento de rutas, parada de trenes y autorización de conductores previstas en la Instrucción de Circulación F.2. Además, existen vías excluidas del servicio no señalizadas y la señal «V AB» es tratada como señal individual en la práctica, contrary to regulations.",
+ "recomendaciones": [
+  "BA2013-764-5-1: El KBSZ propone a la Autoridad Nacional de Transporte que obligue al operador de la red ferroviaria a revisar el aparato de enclavamiento de la estación Rákosrendező e instalar un cerrojo bidireccional en la aguja 507, así como realizar un análisis de riesgos relacionados con la explotación continuada del aparato.",
+  "BA2013-764-5-2: El KBSZ propone a la Autoridad Nacional de Transporte que obligue al operador de la red ferroviaria a evaluar las normas correspondientes y los riesgos relacionados con la infraestructura de la estación Rákosrendező y adoptar medidas necesarias (p. ej., cambio de función de la señal o aplicación de una autorización indirecta)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-09-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5269462,
+ "lng": 19.0908622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosrendező",
+ "estacion": "Rákosrendező"
+}

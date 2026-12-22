@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-uk-11-08-2014-walkergate",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2014/UK 11 08 2014 Walkergate.md",
+ "modelo": "qwen4-max",
+ "expediente": "09/2015",
+ "titulo": "Partida del hilo de contacto aéreo en servicio en la estación de Walkergate, Tyne and Wear Metro",
+ "fecha_suceso": "2014-08-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Walkergate",
+  "provincia": "Tyne and Wear",
+  "pk": null,
+  "linea": "línea amarilla del Metro de Tyne and Wear",
+  "texto": "Estación de Walkergate, línea amarilla de salida del Metro de Tyne and Wear; dos vías, estación sin personal atendida por CCTV desde la sala de control de South Gosforth"
+ },
+ "entidades": [
+  "Nexus",
+  "DB Regio Tyne and Wear"
+ ],
+ "resumen": "El 11 de agosto de 2014, hacia las 18:56 hrs, un tren de Tyne and Wear Metro detenido en la estación de Walkergate sufrió una avería eléctrica en el equipo situado bajo el coche trasero, que provocó la desconexión del suministro de energía al hilo de contacto aéreo. Un minuto después, un controlador de energía restableció el suministro de forma remota, reactivando la avería y originando arqueos y un incendio bajo el coche trasero. La elevada corriente absorbida por la avería sobrecalentó y debilitó el hilo de contacto en su punto de contacto con el pantógrafo trasero, y tras unos 18 segundos el hilo se partió; los extremos sueltos energizados azotaron sobre el techo del tren produciendo chispas y uno cayó sobre el andén. Un segundo controlador de energía observó casualmente lo ocurrido por las cámaras de CCTV de la estación y desconectó manualmente el suministro, permaneciendo el hilo partido en servicio unos 14 segundos. No hubo heridos; unos 30 pasajeros evacuaron el tren tras el corte de energía y el servicio quedó parcialmente suspendido hasta las 05:47 hrs del 12 de agosto.",
+ "causa_directa": "Una avería eléctrica en una parte del circuito de energía del tren no protegida por los equipos a bordo generó una corriente alta sostenida desde el hilo de contacto a través del pantógrafo; al restablecerse el suministro de forma remota, la corriente absorbida no fue suficiente para activar inmediatamente la protección del suministro aéreo, provocando el sobrecalentamiento localizado y la partida del hilo de contacto.",
+ "causas_sistemicas": "Gestión ineficaz de los riesgos creados en la interfaz entre los componentes del sistema (suministro de energía, control de energía y tren). Los acuerdos entre Nexus y DB Regio Tyne and Wear no facilitaban eficazmente el intercambio de información relevante de salud y seguridad sobre los riesgos del sistema; existían deficiencias en la gestión de la competencia de la función de control de energía y en el régimen para garantizar la integridad continua de algunos equipos de protección eléctrica.",
+ "recomendaciones": [
+  "Nexus: revisar su sistema de gestión de la seguridad para asegurar un marco adecuado para la gestión de sus riesgos compartidos, y revisar la eficacia de los acuerdos actuales con DBTW para lograr un intercambio más efectivo de información de seguridad relevante.",
+  "Nexus junto con DB Regio Tyne and Wear: identificar (o revisar) y evaluar conjuntamente los riesgos creados en todas las interfaces entre infraestructura, operaciones de energía y trenes, usando metodologías adecuadas de evaluación de riesgo y asesoramiento competente para evaluaciones de alcance total del sistema.",
+  "Nexus y DB Regio Tyne and Wear: completar conjuntamente la revisión de los procedimientos y prácticas de los controladores de energía para disponer de un conjunto codificado de procedimientos evaluados en riesgo, comunicados y vinculados a la formación y gestión de competencias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Acciones ya adoptadas o en curso: revisión de evaluaciones de riesgo por Nexus y DBTW; internalización de la evaluación de competencia de los controladores de energía por DBTW; sustitución de relés de corriente de línea de punto medio por relés digitales; instalación anticipada de relés multifunción en toda la red de Nexus (financiación aprobada en junio de 2015); nuevo requisito de observar CCTV antes de reiniciar interruptores; nuevo procedimiento para conductores ante pérdida de tracción sin actuación de los módulos de monitorización de sobrecarga; posible transferencia de la función de control de energía de DBTW a Nexus.",
+ "fecha": "2014-08-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9853825,
+ "lng": -1.5591713,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Walkergate",
+ "estacion": "Walkergate"
+}

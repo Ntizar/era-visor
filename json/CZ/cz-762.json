@@ -1,0 +1,42 @@
+{
+ "id": "cz-762",
+ "pais": "CZ",
+ "erail_id": "CZ-762",
+ "md_es": "md-es/CZ/2009/Fianl report DPMB_17082009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2603/2009/DI",
+ "titulo": "Lesión a pasajeros por arco eléctrico en tranvía K2R.03 en la red de tranvías de Brno (República Checa)",
+ "fecha_suceso": "2009-08-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Brno",
+  "pk": null,
+  "linea": "Línea n.º 2, tramo entre paradas Poříčí y Nemocnice Milosrdných bratří",
+  "texto": "Vía de tranvía en la ciudad de Brno, entre las paradas Poříčí y Nemocnice Milosrdných bratří"
+ },
+ "entidades": [
+  "Dopravní podnik města Brna, a. s.",
+  "Pars nova, a. s., Šumperk"
+ ],
+ "resumen": "El 17 de agosto de 2009, durante la marcha del tranvía tipo K2R.03 en la línea 2 de Brno, una pasajera intentó cerrar la compuerta de ventilación de la primera abertura de techo bajo la lluvia. Al manipular el mecanismo de cierre, la compuerta entró en contacto con el marco del colector bajo tensión, provocando un cortocircuito eléctrico. Dos pasajeros resultaron quemados por las chispas desprendidas. El cortocircuito desconectó el suministro de la línea de tracción desde la subestación Křížová y el tranvía tuvo que ser remolcado hasta la maniobra Ústřední hřbitov.",
+ "causa_directa": "Cortocircuito eléctrico causado por el contacto de una parte del marco del colector bajo tensión con una parte protegida de la compuerta de ventilación, debido al ajuste incorrecto del mecanismo de mando de la primera compuerta de ventilación.",
+ "causas_sistemicas": "Ausencia de un procedimiento de ajuste del mecanismo de mando de la primera compuerta de ventilación en los procedimientos tecnológicos del operador para mantenimiento y reparaciones. El fabricante no comunicó al operador la información de seguridad sobre la importancia y el método de ajuste del mecanismo de mando.",
+ "recomendaciones": [
+  "A Dopravní podnik města Brna, a. s. (operador): incorporar en su normativa interna de mantenimiento y reparación de tranvías el método de ajuste del mecanismo de mando de la primera compuerta de ventilación en los tranvías tipo K2R.03.",
+  "A Drážní úřad (Inspección Ferroviaria): valorar la transmisión de la medida anterior a los demás operadores de tranvías del mismo tipo.",
+  "A Pars nova, a. s., Šumperk (fabricante): dictar una medida organizativa para garantizar la transmisión de toda la información relevante para la seguridad relacionada con la explotación, el mantenimiento y las inspecciones de los vehículos ferroviarios fabricados, reparados y reconstruidos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-08-17",
+ "titulo_erail": "Other, 17/08/2009, Brno, between Porici and Nemocnice Milosrdnych bratri tram stops (Czech Republic)",
+ "ubicacion_erail": "Brno, between Porici and Nemocnice Milosrdnych bratri tram stops",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

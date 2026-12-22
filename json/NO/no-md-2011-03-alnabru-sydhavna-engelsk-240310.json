@@ -1,0 +1,47 @@
+{
+ "id": "no-md-2011-03-alnabru-sydhavna-engelsk-240310",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2010/2011-03 Alnabru-Sydhavna engelsk - 240310.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/03",
+ "titulo": "Unidad de vagones de carga rodó sin control desde Alnabru hasta Sydhavna (Puerto de Oslo) el 24 de marzo de 2010",
+ "fecha_suceso": "2010-03-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Alnabru",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": null,
+  "texto": "Desde la estación de clasificación de Alnabru, bajó hasta Loenga y entró en el mar en Sydhavna, Puerto de Oslo"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket",
+  "Oslo Havn KF"
+ ],
+ "resumen": "El 24 de marzo de 2010, una unidad de vagones de carga compuesta por vagones de contenedores vacíos (4355 toneladas, 4584 metros) rodó sin control desde la estación de clasificación de Alnabru, bajó hasta Loenga y entró en el mar en Sydhavna, en el Puerto de Oslo. El accidente fue provocado por un malentendido entre el controlador de tráfico local y el maniobrador sobre qué itinerario de maniobra debía establecerse, lo que resultó en que los frenos de retención fueran liberados sin que la composición estuviera acoplada a una locomotora. No existían barreras efectivas en la vía entre Alnabru y Loenga/Sydhavna que pudieran detener los vagones de forma controlada.",
+ "causa_directa": "Malentendido entre el controlador de tráfico local y el maniobrador sobre qué vía de maniobra debía utilizarse, lo que llevó al controlador a liberar el freno mecánico de retención de la vía A convencido de que la composición iba a ser maniobrada para su carga, cuando el maniobrador no pretendía moverla y había desacoplado la locomotora.",
+ "causas_sistemicas": "Ausencia de modelos mentales compartidos, frases estándar ni sistemas de lectura y repetición (readback-hearback) en las comunicaciones entre el regulador de tráfico y el personal de maniobras. Dos disposiciones de seguridad estaban «inactivas» y eran desconocidas para el personal operativo. Falta de barreras físicas (agujas desviadoras, barreras de vía adecuadas) entre Alnabru y Sydhavna. Infracción del principio de «ningún punto único de fallo». Jernbaneverket no había asumido la complejidad de las relaciones operativas. Alnabru carecía de una función de seguridad global y quedaba fuera del sistema de evaluación de riesgos de JBV. Debilidades en la documentación rectora y en la gestión de la seguridad.",
+ "recomendaciones": [
+  "Establecer rutinas de frases fijas y readback-hearback en la comunicación entre el jefe de maniobras y el controlador de tráfico",
+  "Garantizar que el procedimiento para la apertura del freno de retención sea conocido por todo el personal operativo",
+  "Implementar barreras físicas (agujas desviadoras u otros dispositivos) en las vías G4/G5 para desviar o detener composiciones no intencionadas",
+  "Establecer barreras en Sydhavna para detener vagones descontrolados a alta velocidad",
+  "Asegurar que el centro de mando cuente con presencia suficiente (txp asistente) durante las maniobras",
+  "Realizar análisis gruesos de material desbocado en todos los lugares relevantes de la red de Jernbaneverket",
+  "Mejorar la documentación rectora distinguiendo claramente entre barreras y factores de riesgo en los procesos de trabajo"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

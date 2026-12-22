@@ -1,0 +1,50 @@
+{
+ "id": "fr-5213",
+ "pais": "FR",
+ "erail_id": "FR-5213",
+ "md_es": "md-es/FR/2016/FR 13.12.2016 rapport_beatt_2016-010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2016-010",
+ "titulo": "Múltiples roturas de riel al paso del tren n.º 72049 entre Pons y Jonzac (Charente Marítimo) el 13/12/2016",
+ "fecha_suceso": "2016-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Charente Marítimo (17)",
+  "pk": null,
+  "linea": "Saintes – Bordeaux",
+  "texto": "Entre las estaciones de Pons y Jonzac, sector PK 516–546 con armamento heterogéneo y raíles mayoritariamente de 1928-1929"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Mobilités",
+  "ERMEWA"
+ ],
+ "resumen": "El 13 de diciembre de 2016, al paso del tren de mercancías n.º 72049 entre Pons y Jonzac, se produjeron múltiples roturas de riel causadas por los golpes violentos generados por un vagón EX 90 cuyo eje presentaba dos ruedas con aplastamientos de aproximadamente 110 mm. Los aplastamientos se originaron probablemente por un bloqueo durante una circulación en vacío y se agravaron por un nuevo bloqueo en zona de baja adherencia cerca de Mazières-en-Gâtine. El eje continuó deslizándose sin girar hasta la parada en Niort, pero a pesar del ruido y vibraciones, ningún puesto de vigilancia de trenes en marcha (STEM) detuvo el convoy. Diez de las roturas se concentraron en un tramo de vía con raíles de casi 90 años de antigüedad.",
+ "causa_directa": "Los aplastamientos de aproximadamente 110 mm en dos ruedas de un mismo eje del vagón 698-1 provocaron golpes violentos sobre la vía que causaron las roturas de riel. Los aplastamientos resultaron de bloqueos del eje durante circulaciones en vacío, posiblemente agravados por presiones excesivas entregadas por los reguladores de carga del vagón.",
+ "causas_sistemicas": "Los agentes de STEM no detuvieron el tren pese al ruido y vibraciones anormales, ya que los aplastamientos no eran considerados como defecto grave. La falta de detectores automáticos de anomalías de convoyes en el RFN impidió la identificación automática del defecto. El estado de la vía (raíles de ~90 años, armamento heterogéneo) contribuyó al número de roturas. Las presiones de frenado en vacío entregadas por los reguladores de carga del vagón estaban fuera de tolerancia.",
+ "recomendaciones": [
+  "R1 (destinatario: ERMEWA): Medir en una muestra de 30 vagones de la serie EX 90 las presiones entregadas en vacío por los reguladores de carga; si se constatan anomalías significativas, buscar sus causas con el proveedor.",
+  "Invitación a SNCF Mobilités: Precisar las tolerancias a aplicar durante las pruebas de frenado de vagones equipados con dispositivo vacío-carga autovariable.",
+  "Invitación a ERMEWA: Analizar con su fabricante las causas de la deriva rápida de la presión de los reguladores (vagón salido de fábrica en 2015).",
+  "R2 (destinatario: SNCF Réseau): En la formación y seguimiento de agentes STEM y de gestión de circulaciones, concienciar sobre los riesgos de aplastamientos fuera de tolerancia que pueden provocar roturas de riel.",
+  "R3 (destinatario: SNCF Réseau): Elaborar e implantar una política de despliegue de detectores de anomalías de convoyes en los principales flujos de tráfico de mercancías para detener vehículos con defectos peligrosos o señalar defectos susceptibles de degradar la infraestructura."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-12-13",
+ "titulo_erail": "Infrastructure events, 13-12-16, Near Jonzac (France)",
+ "ubicacion_erail": "Near Jonzac",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.4386528,
+ "lng": -0.4417234,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jonzac",
+ "estacion": "Jonzac"
+}

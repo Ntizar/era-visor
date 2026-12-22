@@ -1,0 +1,49 @@
+{
+ "id": "se-404",
+ "pais": "SE",
+ "erail_id": "SE-404",
+ "md_es": "md-es/SE/2007/Report-extract_13122007-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2008:03",
+ "titulo": "Incidente entre camión y tren de pasajeros en paso a nivel de Esplanaden, Sundbyberg",
+ "fecha_suceso": "2007-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Sundbyberg",
+  "provincia": null,
+  "pk": null,
+  "linea": "Spånga–Sundbyberg",
+  "texto": "Paso a nivel situado en Esplanaden, en el cruce de Järnvägsgatan/Esplanaden, Sundbyberg"
+ },
+ "entidades": [
+  "AB Storstockholms Lokaltrafik",
+  "Administración Ferroviaria Sueca",
+  "Agencia de Transporte Sueca",
+  "Administración de Carreteras Sueca"
+ ],
+ "resumen": "El 13 de diciembre de 2007 un camión cargado con material de bombeo cruzó indebidamente el paso a nivel de Esplanaden en Sundbyberg en sentido contrario al tráfico, sin percibir las señales luminosas ni acústicas. Las barreras bajaron y atraparon al camión entre ellas. El tren de pasajeros 2513, que se dirigía a Sundbyberg desde Spånga, vio algo en la vía entre las barreras, aplicó los frenos y se detuvo justo antes del camión. El entorno vial del cruce, reconstruido en 1985, presenta señales ocultas y una gran cantidad de tráfico peatonal y ciclista.",
+ "causa_directa": "El conductor del camión no percibió las señales luminosas ni acústicas del paso a nivel, en parte debido a una visibilidad obstruida, y cruzó el paso a nivel en sentido contrario al tráfico, quedando bloqueado e inmovilizado entre las barreras.",
+ "causas_sistemicas": "La reconstrucción del cruce en 1985 generó un entorno vial confuso con gran número de señales y postes que se ocultan mutuamente. La luz temprana del amanecer y el tiempo nublado pudieron impedir que el conductor viera las señales. Los comerciantes locales declaran que las señales de aproximación de trenes no se toman en serio y que los peatones no utilizan los túneles peatonales existentes. Una campaña para cerrar el paso a nivel no ha encontrado apoyo municipal.",
+ "recomendaciones": [
+  "A la Agencia de Transporte Sueca: adoptar medidas para aumentar el uso de sistemas de detección de obstáculos en los pasos a nivel (RJ 2008:03 R1).",
+  "A la Administración de Carreteras Sueca y a la Administración Ferroviaria Sueca: adoptar medidas conjuntas para desarrollar normas y métodos comunes entre gestores de infraestructura y autoridades viales, reforzando la cooperación con municipios para evaluar continuamente el entorno vial en los pasos a nivel (RJ 2008:03 R2).",
+  "A la Administración de Carreteras Sueca y a la Administración Ferroviaria Sueca: adoptar medidas adicionales para aumentar y mantener la conciencia de los usuarios de la carretera sobre los riesgos en los pasos a nivel y cómo actuar si quedan atrapados entre las barreras (RJ 2008:03 R3)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-12-13",
+ "titulo_erail": "Level crossing near miss, 2007-12-13, Double-track main line between Stockholm and Västerås (Sweden)",
+ "ubicacion_erail": "Double-track main line between Stockholm and Västerås",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.3607417,
+ "lng": 17.9718708,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sundbyberg",
+ "estacion": "Sundbyberg"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "sk-md-30-bratislava-hl-st",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2019/30_Bratislava hl st.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "10906/2020/SŽDD/49403",
+ "titulo": "Colisión durante maniobras en la estación de Bratislava hl. st., zona de apartadero, agujas n.º 208",
+ "fecha_suceso": "2019-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bratislava hlavná stanica",
+  "provincia": null,
+  "pk": "1,665",
+  "linea": null,
+  "texto": "Zona de apartadero, agujas n.º 208, entre vías n.º 212 y n.º 213, dirección St. I. Skala"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a.s."
+ ],
+ "resumen": "El 1 de septiembre de 2019 a las 13:50 h, en la zona de apartadero de la estación ŽST Bratislava hlavná stanica, se produjo una colisión entre dos unidades de maniobra durante los trabajos de reubicación de la composición del tren R 609 ZSSK. La locomotora HKV 91 56 8 383 103-9, tras ser empujada más allá del límite entre vías por problemas de presión de aire, fue vista por el guardagujas como situada antes del espacio entre vías, lo que permitió establecer una ruta para otra unidad de maniobra. La HKV 97 56 8 210 064-2 de la segunda dotación de maniobras colisionó con la primera. El daño provisional ascendió a 11 248,20 € y se produjeron retrasos de 73 minutos en dos trenes de pasajeros.",
+ "causa_directa": "Circulación en colisión de dos unidades de maniobra debido a una comunicación insuficiente entre los distintos jefes de maniobra y el personal implicado sobre la posición real de la composición y los movimientos simultáneos autorizados.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "ŽSR evaluará la posibilidad de ubicar el puesto de jefe de estación en un lugar que le permita tener visión general de lo que ocurre en la zona de apartadero"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2019-09-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1590296,
+ "lng": 17.1064675,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bratislava hlavná stanica",
+ "estacion": "Bratislava hlavná stanica"
+}

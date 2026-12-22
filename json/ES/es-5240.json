@@ -1,0 +1,43 @@
+{
+ "id": "es-5240",
+ "pais": "ES",
+ "erail_id": "ES-5240",
+ "md_es": "md-es/ES/2017/ES 06.01.2017 180718-170106-IF-SN_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0001/2017",
+ "titulo": "Descarrilamiento del tren de viajeros 312 por rotura de carril en el trayecto Nanclares-Manzanos (Álava)",
+ "fecha_suceso": "2017-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Álava",
+  "pk": "477+265",
+  "linea": "Hendaya-Madrid Chamartín (línea 100), trayecto Nanclares-Manzanos",
+  "texto": "Plena vía, p.k. 477+265, entre las estaciones de Nanclares y Manzanos"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "Adif"
+ ],
+ "resumen": "El 6 de enero de 2017 a las 20:57 h, el tren de viajeros de larga distancia 312 de Renfe Viajeros, procedente de Irún con destino Lisboa Santa Apolonia, descarriló en plena vía en el p.k. 477+265 del trayecto Nanclares-Manzanos debido a la rotura del carril derecho causada por una fisura transversal interna («mancha oval») de origen en un defecto de fabricación. No hubo víctimas mortales ni heridos, pero se produjeron daños materiales tanto en el tren como en la infraestructura de la vía. El carril tenía 49 años en servicio y 53 desde su laminación.",
+ "causa_directa": "Rotura del carril derecho por un defecto de fabricación originado durante el proceso de laminación (enfriamiento rápido), que generó una fisura transversal progresiva de origen interno denominada «mancha oval». Como factor coadyuvante se considera la antigüedad del carril: 49 años en servicio y 53 desde su laminación.",
+ "causas_sistemicas": "(i) Las labores de vigilancia a pie y en cabina no detectaron las anomalías del carril. (ii) Las auscultaciones ultrasónicas de 2015 y 2016 no detectaron la anomalía interna del carril. (iii) En 2014 no se realizó auscultación ultrasónica. (iv) En 2011-2013 se detectó un defecto (mancha oval) en el p.k. del descarrilamiento sin actuación eficaz de la organización. Causas raíz: el procedimiento operativo SGSC-PO-24.00.09 resultó ineficaz para detectar la anomalía, y los procedimientos de mantenimiento carecían de mecanismos de trazabilidad y supervisión adecuados.",
+ "recomendaciones": [
+  "01/17-1 (destinatario: AESF, implementador: Adif): Adoptar medidas necesarias a nivel procedimental, técnico y de equipos, humanos y materiales, para conocer al realizar auscultaciones ultrasónicas de carril el estado interno de los mismos y detectar de manera eficaz los defectos que puedan desembocar en una rotura posterior del carril.",
+  "01/17-2 (destinatario: AESF, implementador: Adif): Reforzar la trazabilidad de los registros relativos a las acciones de mantenimiento y de las comunicaciones entre la Subdirección de Vía y las Gerencias de Mantenimiento.",
+  "01/17-3 (destinatario: AESF, implementador: Adif): Adoptar medidas para que se lleven a cabo las auscultaciones ultrasónicas dentro de los plazos establecidos, incluyendo actuaciones complementarias para la explotación segura en caso de indisponibilidad de los medios de auscultación.",
+  "01/17-4 (destinatario: AESF, implementador: Adif): Modificar los procedimientos de mantenimiento para que las fichas con los registros resultantes de las operaciones de mantenimiento se conserven al menos durante el período en el que los carriles estén en servicio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-01-06",
+ "titulo_erail": "Train derailment, 06-01-17, Iruña de Oca (Spain)",
+ "ubicacion_erail": "Iruña de Oca",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

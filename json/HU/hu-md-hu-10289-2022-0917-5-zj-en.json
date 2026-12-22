@@ -1,0 +1,37 @@
+{
+ "id": "hu-md-hu-10289-2022-0917-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2022/HU-10289 - 2022-0917-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2022-0917-5 (HU-10289)",
+ "titulo": "Descarrilamiento de vagón de mercancías entre Nyékládháza y Miskolc-Rendező por exceso de velocidad en vía defectuosa",
+ "fecha_suceso": "2022-08-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Nyékládháza – Miskolc-Rendező",
+  "texto": "Entre las estaciones de Nyékládháza y Miskolc-Rendező"
+ },
+ "entidades": [
+  "TSB (Oficina de Seguridad del Transporte de Hungría)"
+ ],
+ "resumen": "El 25 de agosto de 2022, el vagón 13 del tren de mercancías nº 48205 descarriló con un bogí entre las estaciones de Nyékládháza y Miskolc-Rendező. El maquinista no detectó el descarrilamiento y continuó la marcha, dañando adicionalmente 5,5 km de vía. En el lugar del suceso coexistían simultáneamente defectos de alineación y de superficie de vía que habían sido detectados previamente y motivaban una restricción de velocidad, pero el maquinista excedió dicho límite. El bogí descarrilado causó daños extensos a la vía, incluyendo elementos de dos barreras lumínicas y un detector de cajas de ejes calientes.",
+ "causa_directa": "Presencia simultánea de un defecto de alineación y un defecto de superficie de vía en el mismo lugar, combinada con el exceso de velocidad por parte del maquinista, lo que generó una carga dinámica excesiva que provocó el descarrilamiento del vagón 13.",
+ "causas_sistemicas": "El sistema de inspección de vía evalúa los defectos principalmente de forma separada y los procedimientos para evaluar la coexistencia de defectos son escasos o subjetivos. Se detectó el defecto de la subestructura pero el gestor de la infraestructura no lo resolvió durante décadas, sin contratos para inspecciones de la subestructura.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El TSB no emite recomendación de seguridad formal, pero señala como lecciones aprendidas: la importancia de la conducta disciplinada del maquinista, los riesgos de la inspección subjetiva de vía y el potencial de la gestión informática de datos de trenes para mejorar la seguridad. Se constató además que el maquinista no tenía conocimiento de línea válido para el tramo y que los documentos del tren no indicaban que estuviera frenado.",
+ "fecha": "2022-08-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

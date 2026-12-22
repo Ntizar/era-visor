@@ -1,0 +1,37 @@
+{
+ "id": "dk-md-dk1610-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2013/DK1610~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ619-2013-122",
+ "titulo": "Persona atropellada por un tren en el paso a nivel 26 de Gribskov, Dinamarca",
+ "fecha_suceso": "2013-10-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel 26 Gribskov, entre Mårum y Kagerup, cruzado por el camino forestal Stutterivej"
+ },
+ "entidades": [
+  "Lokalbanen"
+ ],
+ "resumen": "Una persona en bicicleta fue atropellada y falleció al cruzar el paso a nivel 26 de Gribskov, situado entre Mårum y Kagerup. El maquinista del tren 100008 de Lokalbanen observó a la persona tendida en el paso a nivel e intentó frenar de emergencia, pero no pudo detener el tren a tiempo. Dos días antes del accidente, Lokalbanen había retirado el pavimento del paso a nivel por trabajos planificados en la vía, sin instalar vallados ni advertencias sobre la falta de pavimento.",
+ "causa_directa": "La retirada del pavimento en el paso a nivel sin instalación de vallados ni advertencias creó una situación de riesgo que propició el atropello de un ciclista que utilizaba habitualmente ese camino forestal.",
+ "causas_sistemicas": "Lokalbanen no había instalado vallados ni advertencias respecto a la falta de pavimento en este ni en otros seis pasos a nivel del bosque donde se habían realizado las mismas obras.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión de Investigación concluyó que no realizaría investigaciones adicionales al no esperar que condujeran a recomendaciones preventivas ni revelaran circunstancias de importancia significativa para la seguridad ferroviaria (Ley de Ferrocarriles § 21q). Lokabanen instaló vallados en los siete pasos a nivel afectados el mismo día del accidente y emitió una instrucción sobre advertencia y vallado a partir del 01.11.2013.",
+ "fecha": "2013-10-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

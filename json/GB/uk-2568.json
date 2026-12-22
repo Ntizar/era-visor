@@ -1,0 +1,49 @@
+{
+ "id": "uk-2568",
+ "pais": "GB",
+ "erail_id": "UK-2568",
+ "md_es": "md-es/UK/2013/Woodbridge_28_2014-_14072013.md",
+ "modelo": "qwen4-max",
+ "expediente": "28/2014",
+ "titulo": "Colisión entre un tren de pasajeros y un automóvil en el paso a nivel de Jetty Avenue, Woodbridge, Suffolk",
+ "fecha_suceso": "2013-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Woodbridge",
+  "provincia": "Suffolk",
+  "pk": null,
+  "linea": "East Suffolk (entre Westerfield y Woodbridge)",
+  "texto": "Paso a nivel de uso de usuarios (UWC) de Jetty Avenue (también The Avenue, No.5 o No.18), en 78 millas 66 cadenas desde London Liverpool Street, tramo de doble vía, unos 280 m al suroeste de la estación de Woodbridge; colisión en sentido de descenso, lado oeste del paso"
+ },
+ "entidades": [
+  "Network Rail",
+  "Greater Anglia (ahora Abellio Greater Anglia)",
+  "Woodbridge Boat Yard",
+  "Office of Rail Regulation"
+ ],
+ "resumen": "Hacia las 18:17 del domingo 14 de julio de 2013, el tren 2D88, servicio de las 18:04 de Ipswich a Lowestoft operado por Greater Anglia, colisionó con un automóvil Volvo V70 con remolque en el paso a nivel de uso de usuarios de Jetty Avenue, cerca de la estación de Woodbridge (Suffolk). El conductor accedía a un astillero privado como voluntario que retiraba equipo tras una regata local; no había recibido instrucciones sobre el uso del paso, que carecía de teléfonos y luces de aviso. Una curva en la vía impedía ver el tren en aproximación desde el paso, y el conductor solo advirtió su presencia cuando ya había introducido el vehículo en la trayectoria del tren. El maquinista frenó de emergencia a unos 58 m del paso y el impacto se produjo a unos 21 km/h; el tren no descarriló y el conductor del automóvil sufrió una lesión leve en la cabeza, sin heridos entre la tripulación ni los 100 pasajeros.",
+ "causa_directa": "El conductor del automóvil, usuario ocasional no instruido, cruzó el paso a nivel sin percatarse de la aproximación del tren, cuya visibilidad estaba limitada por una curva de la línea y por la obstrucción visual al volver al vehículo.",
+ "causas_sistemicas": "Las instrucciones facilitadas a los conductores que utilizan este y otros pasos a nivel similares eran inadecuadas, y el método de Network Rail para garantizar una visión suficiente de los trenes en aproximación era incompatible con las características del automóvil implicado y de muchos vehículos previstos para estos pasos. Las distancias de visibilidad reales eran deficientes respecto a las requeridas según las evaluaciones de 2011 y 2012, y no se habían implementado plenamente recomendaciones previas del RAIB (informe 13/2009) sobre guiar a los conductores a detenerse en un punto apropiado antes de decidir cruzar.",
+ "recomendaciones": [
+  "Cuatro recomendaciones dirigidas a Network Rail sobre la gestión de pasos a nivel cuyo uso seguro depende de que los conductores de vehículos vean los trenes en aproximación",
+  "Una recomendación dirigida a la Oficina de Regulación Ferroviaria (ORR) para que aclare su orientación sobre esta cuestión",
+  "Recomendaciones previas del informe RAIB 13/2009 «Investigación sobre la seguridad en los pasos a nivel de uso de usuarios»: guiar a los conductores de vehículos para que se detengan en un lugar apropiado antes de decidir si es seguro cruzar"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El texto intermedio del informe está omitido, por lo que el detalle literal de las cinco recomendaciones no consta.",
+ "fecha": "2013-07-14",
+ "titulo_erail": "Level crossing accident, 14/07/2013, User-worked level crossing near Woodbridge (United Kingdom)",
+ "ubicacion_erail": "User-worked level crossing near Woodbridge",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.0899193,
+ "lng": 1.3171386,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Woodbridge",
+ "estacion": "Woodbridge"
+}

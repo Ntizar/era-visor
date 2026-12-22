@@ -1,0 +1,40 @@
+{
+ "id": "be-md-be-04-05-2012-samenvatting-tintigny",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 04.05.2012 samenvatting_Tintigny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías en la línea 165 cerca del túnel de Lahaget, Tintigny",
+ "fecha_suceso": "2012-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Meix-devant-Virton",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 165",
+  "texto": "Vía B, a la salida del túnel de Lahaget, dirección Antwerpen-Berendrecht, cerca de Tintigny"
+ },
+ "entidades": [
+  "Traffic Control"
+ ],
+ "resumen": "El 4 de mayo de 2012, un primer tren de mercancías (EE36282) quedó detenido en la rampa del túnel de Lahaget debido al patinaje de las ruedas y problemas técnicos. El segundo tren (EE44883), al pasar una señal cerrada a paso lento sin conocer que el sector estaba ocupado por el tren detenido, colisionó con la parte trasera del primero a unos 28 km/h a la salida del túnel. Se descarriló el último eje de una vagoneta y varios vagones cisterna con metilacrilato estabilizado sufrieron daños, liberando gas tóxico en el túnel. Se interrumpió el tráfico ferroviario entre Virton y St-Vincent-Bellefontaine.",
+ "causa_directa": "El maquinista del segundo tren (EE44883) superó una señal cerrada a paso lento sin saber que había un tren detenido en el sector. La curva del túnel de Lahaget y las condiciones de visibilidad no le permitieron detectar a tiempo el tren detenido ni detener su convoy.",
+ "causas_sistemicas": "La normativa permite pasar señales de parada permisiva no supervisadas a paso lento sin información sobre el motivo del cierre. No existe ningún elemento tecnológico de señalización que garantice la distancia entre trenes ni evite adelantamientos tras superar un semáforo cerrado. No hay obligación de comunicar al maquinista del segundo tren las condiciones bajo las cuales entra en un sector de vía ocupado. Los trenes carecen de sistemas de asistencia automática para la detección de obstáculos o parada ante los mismos.",
+ "recomendaciones": [
+  "Adoptar medidas concretas para garantizar la distancia entre trenes mediante elementos de señalización que impidan adelantamientos tras superar un semáforo cerrado.",
+  "Prever contacto entre el centro de control de tráfico y el maquinista para informarle sobre las condiciones bajo las cuales entra en un sector de vía ocupado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

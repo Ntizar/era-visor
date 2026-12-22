@@ -1,0 +1,43 @@
+{
+ "id": "hu-5844",
+ "pais": "HU",
+ "erail_id": "HU-5844",
+ "md_es": "md-es/HU/2018/HU-5844 - 2018-0662-5_zj_alairva (2).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0662-5",
+ "titulo": "Colisión de tranvía con vehículo de carretera en la intersección de Piac u. - Kossuth u., Debrecen",
+ "fecha_suceso": "2018-06-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Debrecen",
+  "pk": null,
+  "linea": null,
+  "texto": "Intersección de Piac u. - Kossuth u., Debrecen"
+ },
+ "entidades": [
+  "DKV Zrt.",
+  "Zöldfény Kft."
+ ],
+ "resumen": "El 6 de junio de 2018, a las 17:20, un tranvía colisionó con un autobús en la intersección de Piac utca y Kossuth utca en Debrecen (Hungría). El conductor del tranvía entró en la intersección pese a la señal luminosa que prohibía la entrada, mientras el autobús cruzaba la intersección desde la luz amarilla. La colisión provocó que el tranvía descarrilara, resultando un herido grave. El tiempo intermedio del plan de fases semaforizado era insuficiente para las características del autobús.",
+ "causa_directa": "El conductor del tranvía no cumplió las normas establecidas en el KRESZ y en la Instrucción de Señalización y Circulación n.º F.-F.2., y entró en la intersección pese a la señal luminosa que prohibía la entrada en la misma.",
+ "causas_sistemicas": "En el plan de fases vigente en el momento del accidente, el tiempo intermedio entre las señales verdes consecutivas no tenía la longitud establecida en la literatura especializada. Un autobús que circula a 50 km/h no puede detenerse bajo la luz amarilla sin riesgo de accidente. La Ordenanza GKM 41/2003. (VI.20.) no contempla que en el diseño de la regulación semafórica deba consultarse con las empresas de transporte locales.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2018-02-06",
+ "titulo_erail": "Trains collision with an obstacle, 06-06-18, Debrecen (Hungary)",
+ "ubicacion_erail": "Debrecen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.520539,
+ "lng": 21.6294996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Debrecen",
+ "estacion": "Debrecen"
+}

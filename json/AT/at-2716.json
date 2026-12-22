@@ -1,0 +1,41 @@
+{
+ "id": "at-2716",
+ "pais": "AT",
+ "erail_id": "AT-2716",
+ "md_es": "md-es/AT/2012/20130509_SUB_SCH_EUB_795.331_2012_10122012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "795.331-IV/BAV/UUB/SCH/2012",
+ "titulo": "Remolino de balasto por proyección de hielo en una estación en Austria el 10 de diciembre de 2012",
+ "fecha_suceso": "2012-12-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "IM-Bf",
+  "provincia": null,
+  "pk": null,
+  "linea": "Viena – Salzburgo",
+  "texto": "Paso de un tren de pasajeros a ~200 km/h por la IM-Bf; desprendimiento de hielo del bajo del vehículo que provocó remolino de balasto"
+ },
+ "entidades": [
+  "Bundesanstalt für Verkehr / Sicherheitsuntersuchungsstelle des Bundes (SUB)"
+ ],
+ "resumen": "El 10 de diciembre de 2012, al pasar un tren de pasajeros a ~200 km/h por la IM-Bf, se desprendieron masas de hielo acumuladas en el bajo del vehículo, lo que provocó la proyección de balasto de vía. El balasto proyectado hirió levemente a dos personas en el andén y a un maquinista de otro tren detenido, alcanzado por una piedra que entró por la ventana abierta. Además se produjeron daños materiales considerables en los coches de viajeros (~60.000 €), no detectados hasta la inspección de mantenimiento del día siguiente. En el periodo del 6 al 15 de diciembre se registraron otros 14 incidentes similares en la línea Viena–Salzburgo.",
+ "causa_directa": "Bloques de hielo acumulados y endurecidos en el bajo de los vehículos durante las horas nocturnas a temperaturas inferiores a -3 °C, que al derretirse y desprenderse a alta velocidad (~200 km/h) levantaron el balasto de la vía formando un remolino de balasto. El escaso nivelado del balasto entre las traviesas (llegando hasta el borde superior de la traviesa en lugar de 4 cm por debajo) favoreció la formación del remolino.",
+ "causas_sistemicas": "Condiciones meteorológicas adversas (nieve, bajas temperaturas nocturnas seguidas de ascenso térmico y paso por túnel). Nivelado insuficiente del lecho de balasto respecto a la normativa (debería estar al menos 4 cm por debajo del borde superior de la traviesa). Falta de aglomeración/fijación permanente del balasto en zonas de riesgo. Acumulación de nieve y hielo en el bajo de los vehículos sin medidas preventivas adecuadas.",
+ "recomendaciones": [
+  "A-2013/55 (dirigida al IM): Para garantizar la estabilización del balasto, este debe fijarse permanentemente mediante aglutinantes en las zonas donde no se pueda asegurar una capa de balasto hasta aproximadamente 4 cm por debajo de la parte superior de la traviesa.",
+  "A-2013/56 (dirigida a la RU): Se debe garantizar en la mayor medida posible que se eviten los depósitos de nieve y hielo en los vehículos (p. ej., limpieza bajo el bastidor, estacionamiento en naves calefactadas y similares).",
+  "Dirigida a la NSA: Debe evaluarse si la instrucción BL-STA-00003-000020-12 y cualesquiera otras instrucciones existentes en este contexto deben someterse a un procedimiento de autorización administrativa conforme al artículo 21a, apartado 3, de la Ley sobre Protección contra el Hielo (EisbG)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-12-10",
+ "titulo_erail": "Other event, 10/12/2012, Station in Austria (Austria)",
+ "ubicacion_erail": "Station in Austria",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

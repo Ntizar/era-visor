@@ -1,0 +1,46 @@
+{
+ "id": "gb-md-080513-r112008-croxton-12092006",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2006/080513_R112008_Croxton_12092006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "11/2008",
+ "titulo": "Descarrilamiento de un tren en el paso a nivel de Croxton, línea Norwich-Ely, Reino Unido",
+ "fecha_suceso": "2006-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Croxton",
+  "provincia": null,
+  "pk": null,
+  "linea": "Norwich–Ely",
+  "texto": "Paso a nivel de Croxton sobre la carretera A1075, entre Thetford y Attleborough, zona conocida como Kilverstone Heath"
+ },
+ "entidades": [
+  "Network Rail",
+  "HoldFast Level Crossings Ltd",
+  "Rosehill Polymers Ltd",
+  "London Eastern Railways Ltd ('one' railways)",
+  "Railtrack",
+  "British Railways"
+ ],
+ "resumen": "El 12 de septiembre de 2006, el bogie delantero del tren de pasajeros 1K55 (Norwich-Cambridge) descarriló a 87 mph (140 km/h) al impactar contra un panel del pavimento del paso a nivel HoldFast que había sido desplazado por un camión cisterna menos de diez minutos antes. El tren recorrió 463 m tras el descarrilamiento hasta detenerse. No hubo víctimas mortales ni heridos graves a bordo del tren; un conductor de turismo sufrió lesiones de latigazo cervical.",
+ "causa_directa": "El tren impactó contra un panel de paso a nivel HoldFast que había sido desplazado por un camión cisterna menos de diez minutos antes, quedando elevado tanto para el tráfico rodado como para el ferroviario.",
+ "causas_sistemicas": "Falta de apoyo bajo el extremo del panel debido a espaciados incorrectos de las traviesas y a paneles de longitud inferior a la fabricada; acortamiento de los paneles durante su servicio por cargas elevadas; Network Rail no tomó medidas ante los numerosos informes de problemas en el paso a nivel durante los cinco meses anteriores; falta de información al personal sobre espaciados correctos de traviesas; falta de especificación y garantía de la carga a la que están expuestos los paneles; falta de control adecuado del diseño y aplicación del sistema HoldFast; falta de evaluación de riesgos exhaustiva y seguimiento del comportamiento del producto en servicio.",
+ "recomendaciones": [
+  "Network Rail debe revisar todos sus pasos a nivel con vía pública equipados con superficies de panel para identificar aquellos que no cumplan las condiciones normales de operación definidas en NR/SP/TRK/040 o aquellos que estén fuera de su límite de aplicación, evaluar los riesgos asociados y adoptar medidas de mitigación (párrafo 418).",
+  "HoldFast Level Crossings Ltd debe modificar sus diseños de paneles de modo que la configuración de fabricación de todos los paneles suministrados en el futuro esté marcada de forma única e indeleble, visible cuando el panel esté instalado in situ (párrafo 420).",
+  "HoldFast Level Crossings Ltd y Rosehill Polymers Ltd deben establecer procesos para aplicar las lecciones aprendidas durante la atención a las recomendaciones del informe a otros usuarios de su sistema de superficie para pasos a nivel (párrafo 421)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "rs-md-2018-03-30-pozar-2746-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2018/2018-03-30_pozar_2746_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-01/18",
+ "titulo": "Incendio en el tren 2746 (DMK 710-004) entre las estaciones de Matejevac y Svrljig, Serbia",
+ "fecha_suceso": "2018-03-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Matejevac",
+  "provincia": null,
+  "pk": null,
+  "linea": "Crveni Krst - Zaječar - Prahovo Pristanište",
+  "texto": "Vía abierta entre las estaciones de Matejevac y Svrljig, lugar de Hadžićevo"
+ },
+ "entidades": [
+  "Srbija Voz a.d.",
+  "IŽS",
+  "JP ŽS"
+ ],
+ "resumen": "El 30 de marzo de 2018 a las 17:50 se produjo un incendio en el automotor diésel DMK 710-004 que circulaba como tren número 2746 en la línea regional Crveni Krst - Zaječar - Prahovo Pristanište, entre las estaciones de Matejevac y Svrljig. El incendio se originó junto al captador de aire del motor diésel A, en la zona de la junta de brida del ramal de escape. La causa fue el aumento de temperatura y flujo de gases de escape debido a la mayor carga del motor A, ya que el motor B no pudo acoplarse a la tracción conjunta por una avería previa. Los gases calientes actuaron sobre la tubería protectora sin junta de estanqueidad, provocando la ignición de materiales combustibles del interior.",
+ "causa_directa": "Debido a la mayor carga del DM «A» (el DM «B» no pudo acoplarse a la tracción conjunta por avería), durante la superación de una rampa se produjo un aumento de temperatura y flujo de gases de escape. La ausencia de junta de estanqueidad en la unión de brida del prolongador del ramal de escape permitió que los productos calientes actuaran directamente sobre la tubería protectora, calentándola hasta provocar la ignición del tapizado y partes plásticas y de madera.",
+ "causas_sistemicas": "Se constata que «Srbija Voz» a.d. registra las Solicitudes EV-63 pero no implementa medidas basadas en los datos de las mismas; solo se repara eliminando consecuencias sin establecer las causas raíz de las averías para evitar su repetición. Además, ni siquiera después del cuarto caso de incendio en DMK serie 710 se realizó ningún análisis ni medida preventiva. Se observó falta de coherencia en la llevanza de registros y una frecuencia relativamente alta de averías en el sistema de propulsión.",
+ "recomendaciones": [
+  "RS_01/19 – Srbija Voz a.d.: Revisar la solución constructiva del extremo del ramal de escape en las DMK serie 710 e instalar una junta de estanqueidad adecuada para evitar fugas de gases de escape calientes.",
+  "RS_02/19 – Srbija Voz a.d.: Verificar mediante control de calidad en reparación e inspección final si las reparaciones de las DMK serie 710 se han realizado con calidad y alcance requeridos conforme al artículo 8 del Reglamento sobre mantenimiento.",
+  "RS_03/19 – Srbija Voz a.d.: Realizar comprobaciones y pruebas no solo de partes relevantes para la seguridad sino también de aquellas con frecuencia de averías superior a la definida por el fabricante.",
+  "RS_04/19 – Srbija Voz a.d.: Llevar a cabo investigaciones tecnológicas sobre el funcionamiento conjunto motor diésel - transmisor hidrodinámico - sistema de refrigeración e implementar mejoras en el sistema de propulsión.",
+  "RS_05/19 – Srbija Voz a.d.: Analizar la posibilidad de acortar el período hasta la ejecución de las reparaciones periódicas dada la frecuencia de averías e incendios en las DMK serie 710.",
+  "RS_06/19 – Srbija Voz a.d.: Durante la próxima reparación periódica, utilizar materiales conformes con EN 45545-1 y EN 45545-2:2013+A1 en la reconstrucción del interior.",
+  "RS_07/19 – Dirección de Ferrocarriles: Verificar las autorizaciones de uso de las DMK serie 710 desde el punto de vista de mejora de soluciones técnicas del sistema de propulsión y aplicación de materiales adecuados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-03-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "si-md-si-10891-final-report-med-postajo-tr-i-e-in-nakladali-em-mok",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2020/si-10891 - final report, med postajo tržišče in nakladališčem mokronog, 3. 9. 2020.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-30/2020/5",
+ "titulo": "Colisión del tren regional de pasajeros n.º 3375 con un vehículo en el paso a nivel NPR-17.0 entre Tržišče y Mokronog",
+ "fecha_suceso": "2020-09-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Tržišče",
+  "provincia": null,
+  "pk": "17+032",
+  "linea": "81 Sevnica - Trebnje",
+  "texto": "Paso a nivel regulado y señalizado con señales de tráfico NPR-17.0, entre la estación de Tržišče y la terminal de carga de Mokronog, PK 17+032"
+ },
+ "entidades": [
+  "SŽ-Potniški promet, d.o.o.",
+  "SŽ — Infrastruktura d.o.o."
+ ],
+ "resumen": "El 03.09.2020 a las 07:01, el tren regional de pasajeros n.º 3375, operado por SŽ-Potniški promet, colisionó con un vehículo Renault Megane Grandtour en el paso a nivel NPR-17.0 entre Tržišče y Mokronog (PK 17+032). La visibilidad desde la carretera hacia la vía estaba obstruida por vegetación alta y un campo de maíz de hasta 2,2 m de altura. La conductora del vehículo resultó herida y fue trasladada al hospital de Novo mesto. El vehículo quedó destruido tras ser desplazado hacia la ribera del arroyo Jeseniščica.",
+ "causa_directa": "La vegetación alta que crecía junto a la vía y un campo de maíz obstruaban la visibilidad de la línea inmediatamente antes del paso a nivel, impidiendo que la conductora del vehículo detectara la aproximación del tren.",
+ "causas_sistemicas": "La vegetación junto a la vía tenía propiedades amortiguadoras acústicas que atenuaron el sonido del silbato del maquinista emitido 500 m antes del paso a nivel. La concentración de elementos junto a la infraestructura (ribera con vegetación, campo de maíz, cruce de carretera municipal y camino rural) a unos 30 m generaba una sobrecarga informativa extrema para los usuarios de la carretera, especialmente si desconocían la zona. Las señales de tráfico de advertencia estaban instaladas a distancias inferiores a las reglamentarias.",
+ "recomendaciones": [
+  "A SŽ — Infrastruktura d.o.o.: eliminar inmediatamente toda la vegetación junto a la vía en las inmediaciones del paso a nivel 17.1 que invada el triángulo de visibilidad, y mantenerla eliminada continuamente para que no supere la altura del terraplén de grava de la vía.",
+  "A SŽ — Infrastruktura d.o.o.: realizar un seguimiento de la intensidad del crecimiento de la vegetación durante el período de desarrollo estacional."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-09-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.9665118,
+ "lng": 15.1910435,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Tržišče",
+ "estacion": "Tržišče"
+}

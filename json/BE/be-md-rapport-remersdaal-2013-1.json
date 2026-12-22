@@ -1,0 +1,44 @@
+{
+ "id": "be-md-rapport-remersdaal-2013-1",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2013/rapport_Remersdaal_2013-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías en Remersdaal (Bélgica), 1 de octubre de 2013",
+ "fecha_suceso": "2013-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Remersdaal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 24",
+  "texto": "Vía B de la línea 24, poco antes de la estación de Remersdaal, señal B335"
+ },
+ "entidades": [
+  "Infrabel",
+  "CROSSRAIL",
+  "SNCB Logistics"
+ ],
+ "resumen": "El 1 de octubre de 2013, un segundo tren de mercancías (Z65292) impactó contra la parte trasera del primero (E47540) que estaba detenido ante una señal cerrada permisiva poco antes de la estación de Remersdaal. El maquinista del segundo tren franqueó la señal B335 en marcha a vista durante la noche y activó el freno de emergencia demasiado tarde. El accidente causó importantes daños materiales pero no víctimas. La alarma GSM-R permitió interrumpir la circulación y evitar un sobreaccidente.",
+ "causa_directa": "El frenado tardío del segundo tren (Z65292) fue la causa directa de la colisión por alcance. El maquinista cruzó la señal permisible cerrada B335 en marcha a vista nocturna y, debido a una representación mental errónea de la situación reforzada por un error de captura (cambio de la señal a verde no destinado a su tren) y la falta de visibilidad de la luz de cola del primer tren, activó el freno de emergencia de forma demasiado tardía.",
+ "causas_sistemicas": "Insuficiente concienciación del personal de campo respecto a la transmisión de información: la incompatibilidad entre linternas y ciertos tipos de vagones era conocida por los operadores de campo pero no se comunicó a la línea jerárquica de SNCB Logistics. Riesgo sistémico de colisión por alcance tras el franqueo a la vista de una señal permisible cerrada, sin barreras tecnológicas de recuperación disponibles (TBL1+ y ETCS niveles 1 y 2 insuficientes; ETCS nivel 3 y RCAS aún en desarrollo).",
+ "recomendaciones": [
+  "A la Autoridad de Seguridad (SSICF): velar por que se lleve a cabo una reflexión sobre los riesgos de colisión debidos al alcance de un tren por otro entre los actores del sector ferroviario, identificando elementos organizativos, técnicos y operativos, así como medidas de control y recuperación.",
+  "A la Autoridad de Seguridad (SSICF): velar por que la empresa ferroviaria adopte medidas para paliar el riesgo de avería de la batería de la linterna colocada en el vagón de cola, y verificar la necesidad de extender esta recomendación a otras empresas ferroviarias.",
+  "A la Autoridad de Seguridad (SSICF): velar por que la empresa ferroviaria adopte medidas para paliar el riesgo de inadecuación entre las linternas de cola y los soportes de los vagones, y verificar la necesidad de extender estas medidas a todo el sector ferroviario.",
+  "A la Autoridad de Seguridad (SSICF): velar por que SNCB Logistics adopte medidas para sensibilizar al personal sobre la transmisión de información a la dirección y hacer cumplir los procedimientos descritos en su SGS."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

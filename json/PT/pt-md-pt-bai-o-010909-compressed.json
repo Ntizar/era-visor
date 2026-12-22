@@ -1,0 +1,41 @@
+{
+ "id": "pt-md-pt-bai-o-010909-compressed",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2009/PT_Baião_010909_compressed.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren regional y vehículo en paso a nivel de 5ª categoría al PK 68,018 de la Línea del Douro, Baião",
+ "fecha_suceso": "2009-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Distrito de Oporto",
+  "pk": "68,018",
+  "linea": "Línea del Douro",
+  "texto": "Paso a nivel de 5ª categoría al PK 68,018, freguesia de S.ª Leocádia, municipio de Baião, lugar de Ponte das Quebradas"
+ },
+ "entidades": [
+  "REFER",
+  "CP - Comboios de Portugal"
+ ],
+ "resumen": "El 1 de septiembre de 2009 a las 05h55, el tren regional nº 4100, constituido por una UTD 610, colisionó con un vehículo Mercedes 190 que había entrado en el paso a nivel de 5ª categoría al PK 68,018 de la Línea del Douro, en el municipio de Baião. El vehículo fue arrastrado unos 116 m y resultaron cuatro muertos en el acto y dos heridos graves que fallecieron posteriormente, elevando a seis el total de víctimas mortales. El maquinista percibió la entrada del vehículo a unos 70 m del PN pero no pudo detener la composición antes del impacto.",
+ "causa_directa": "El desprecio por la señalización de protección del PN por parte del conductor del vehículo automóvil, agravado por la ocupación excesiva del vehículo (siete pasajeros en vez de cinco). La presencia del conductor y dos pasajeros en los asientos delanteros pudo haber disminuido la visibilidad hacia el lado por el que se aproximaba la composición.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Refuerzo de campañas de sensibilización vial, con especial foco en el respeto por la señalización de protección a los PNs.",
+  "Análisis a nivel de la RFN de todos los PNs localizados en proximidades de singularidades estructurales y/o geográficas que puedan ampliar las consecuencias de un eventual accidente desde el punto de vista de la seguridad ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

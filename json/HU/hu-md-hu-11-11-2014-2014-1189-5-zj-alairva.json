@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-11-11-2014-2014-1189-5-zj-alairva",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 11.11.2014 2014-1189-5-zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1189-5",
+ "titulo": "Colisión entre tren regional y camión con remolque en paso a nivel AS515 entre Bátaszék y Hidas-Bonyhád (Hungría)",
+ "fecha_suceso": "2014-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bátaszék",
+  "provincia": null,
+  "pk": null,
+  "linea": "Baja – Máza-Szászvár",
+  "texto": "Paso a nivel n.º AS515 protegido con semáforo luminoso entre las estaciones de Bátaszék y Hidas-Bonyhád"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 11 de noviembre de 2014, el tren regional de viajeros n.º 38715, compuesto por un único automotor de la serie 54-29, colisionó en el paso a nivel AS515 entre las estaciones de Bátaszék y Hidas-Bonyhád con un camión con remolque cargado de maíz que ignoró la señal roja del semáforo luminoso. El maquinista falleció por las graves lesiones sufridas, y el revisor jefe resultó levemente herido. El automotor descarriló por el primer eje y quedó gravemente dañado; el remolque volcó y su carga se derramó.",
+ "causa_directa": "El conductor del camión con remolque ignoró la señal roja del semáforo luminoso del paso a nivel y entró en el mismo, debido a que fue deslumbrado por el sol poniente en el espejo retrovisor y no vio ni al tren que se aproximaba ni la señal luminosa.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La CI atribuyó la ocurrencia del suceso a un factor humano derivado del conductor del camión y no consideró necesaria la emisión de ninguna recomendación de seguridad. Suceso similar anterior: accidente de Sárosd (2013-309-5) el 22 de abril de 2013, con naturaleza idéntica en paso a nivel con barreras luminosas.",
+ "fecha": "2014-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2026126,
+ "lng": 18.7153728,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bátaszék",
+ "estacion": "Bátaszék"
+}

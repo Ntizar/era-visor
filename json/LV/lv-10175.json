@@ -1,0 +1,43 @@
+{
+ "id": "lv-10175",
+ "pais": "LV",
+ "erail_id": "LV-10175",
+ "md_es": "md-es/LV/2022/LV-10175 - Final_Report_Nr.5_02_1_22_29122022.LV_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/1-22",
+ "titulo": "Rotura del bastidor lateral de los bogies del vagón n.º 52673068 en el tramo Nerza - Zilupe",
+ "fecha_suceso": "2022-01-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Nerza - Zilupe",
+  "texto": "Tramo Nerza - Zilupe"
+ },
+ "entidades": [
+  "VAS «Latvijas dzelzceļš» (LDZ)",
+  "SIA «LDZ Cargo»"
+ ],
+ "resumen": "El 1 de enero de 2022 se produjo la rotura del bastidor lateral de los bogies del vagón de carga n.º 52673068 en el tramo Nerza-Zilupe, provocando el descarrilamiento del vagón. La causa fue la presencia de porosidad por gases en la zona R55 del metal del bastidor lateral, originada durante la fabricación, que condujo a la formación y desarrollo de una grieta por fatiga hasta la fractura. Un factor contribuyente fue el incumplimiento del proceso tecnológico de inspección de vagones durante el mantenimiento técnico realizado en los VTAP de Daugavpils y Rēzekne.",
+ "causa_directa": "Defectos tecnológicos cometidos durante la fabricación del bastidor lateral del bogie n.º 1291-17648-2008 que generaron porosidad por gases en la zona R55 del metal, lo que durante la explotación condujo a la formación y desarrollo de una grieta por fatiga, con la consiguiente fractura de la pieza y descarrilamiento del vagón.",
+ "causas_sistemicas": "Incumplimiento del proceso tecnológico de inspección de los vagones al realizar el mantenimiento técnico del tren en el VTAP de Daugavpils y en el VTAP de Rēzekne. Las zonas R55 de los bastidores laterales no estaban pintadas para facilitar la detección visual de grietas, a diferencia de la práctica en otros países.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se elaboraron recomendaciones de seguridad ya que antes de la publicación del informe final el gestor de infraestructuras aclaró las causas y adoptó medidas correctivas. Se identificaron otros diez bastidores laterales fabricados en el mismo lote de fundición defectuoso.",
+ "fecha": "2022-01-01",
+ "titulo_erail": "Train derailment, 1/1/2022, Zilupe, Ludza Municipality",
+ "ubicacion_erail": "Zilupe, Ludza Municipality",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.3917676,
+ "lng": 28.1177815,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Zilupe",
+ "estacion": "Zilupe"
+}

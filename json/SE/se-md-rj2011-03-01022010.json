@@ -1,0 +1,51 @@
+{
+ "id": "se-md-rj2011-03-01022010",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2010/RJ2011_03-01022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-07/10",
+ "titulo": "Accidente con trabajador de vía atropellado en la plataforma de explotación de Linghem, condado de E, el 1 de febrero de 2010",
+ "fecha_suceso": "2010-02-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Linghem",
+  "provincia": "condado de E",
+  "pk": "218+608",
+  "linea": null,
+  "texto": "Punto kilométrico 218+608 en la medición longitudinal, conmutador 131 en la plataforma de explotación de Linghem"
+ },
+ "entidades": [
+  "SJAB",
+  "Banverket",
+  "Strukton Rail AB"
+ ],
+ "resumen": "El 1 de febrero de 2010 se produjo un accidente en Linghem en el que un trabajador que realizaba labores de limpieza de nieve en un punto de cruce fue atropellado por un tren y falleció. Se había producido un fallo en un empalme aislante que provocó retrasos, y se envió a un equipo de dos personas a limpiar los puntos de cruce 131 y 132 sin cerrar la vía ni designar formalmente a ningún líder de Planificación de Protección y Seguridad (SoS). El trabajo se realizó con un acuerdo informal entre los miembros del equipo, sin protección adecuada contra el atropello por trenes.",
+ "causa_directa": "La ausencia de un líder de SoS (Planificación de Protección y Seguridad) formalmente designado que pudiera realizar una evaluación de riesgos del trabajo para establecer una protección adecuada.",
+ "causas_sistemicas": "Deficiencias en la dirección, el liderazgo y el seguimiento de la protección en los trabajos en vía. Trabajo realizado con protección no permitida y sin protección suficiente contra el atropello por trenes. Las deficiencias eran bien conocidas por Banverket y Strukton Rail AB pero no se adoptaron medidas para subsanarlas. La labor de supervisión de la Agencia de Transporte no logró detectar estas deficiencias.",
+ "recomendaciones": [
+  "A la Agencia de Transporte (Transportstyrelsen): junto con la Autoridad de Inspección del Trabajo, adoptar las medidas necesarias para garantizar que los trabajos en vía se realicen con un nivel de seguridad suficiente (RJ 2011:03 R1).",
+  "A la Agencia de Transporte (Transportstyrelsen): investigar qué factores pueden reducir la presión de tiempo que conlleva el uso de métodos de trabajo no permitidos (RJ 2011:03 R2).",
+  "A la Agencia de Transporte (Transportstyrelsen): a través de su supervisión, verificar que los sistemas de gestión de seguridad de las empresas detecten las desviaciones en la actividad (RJ 2011:03 R3).",
+  "A la Agencia de Transporte (Transportstyrelsen): utilizar los informes de incidentes como base sistemática para poder adoptar medidas inmediatas con el fin de prevenir accidentes e incidentes (RJ 2011:03 R4).",
+  "A la Autoridad de Inspección del Trabajo (Arbetsmiljöverket): junto con la Agencia de Transporte, adoptar las medidas necesarias para garantizar que los trabajos en vía se realicen con un nivel de seguridad suficiente (RJ 2011:03 R5).",
+  "A la Autoridad de Inspección del Trabajo (Arbetsmiljöverket): a través de su supervisión, verificar que los sistemas de trabajo sistemático en materia de seguridad y salud en el trabajo de las empresas detecten las desviaciones en la actividad (RJ 2011:03 R6)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.4363826,
+ "lng": 15.7856811,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Linghem",
+ "estacion": "Linghem"
+}

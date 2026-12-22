@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-c3-05r-report-270405",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C3-05R-Report-270405.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 3/2005 R",
+ "titulo": "Descarrilamiento de un vagón de mercancías ruso cargado de pellets en Eskola (Kannus, Finlandia)",
+ "fecha_suceso": "2005-04-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Eskola",
+  "provincia": "Kannus",
+  "pk": null,
+  "linea": null,
+  "texto": "Playa de vías de Eskola, vía 3, curva hacia el exterior"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Red"
+ ],
+ "resumen": "El 27 de abril de 2005 a las 1:47 h, el último vagón de un tren de mercancías (T 5387) con tres locomotoras y 29 vagones rusos cargados de pellets, que viajaba desde Vartius hacia Kokkola, descarriló y se separó del tren al entrar en la playa de vías de Eskola. El vagón descarriló en la curva de la vía 3 hacia el exterior, a una velocidad de 19 km/h. No hubo heridos. Se dañaron aproximadamente diez metros de vía, dos balizas JKV y el vagón ruso tipo Vok.",
+ "causa_directa": "La rigidez de los bogies del vagón ruso tipo Vok por desgaste y falta de lubricación de los centros/pivotes, combinada con raíles K43 desgastados anclados con tornillos a durmientes de madera en mal estado, permitió la expansión temporal de la anchura de vía en la curva. La distancia entre raíles aumentó hasta que las ruedas interiores cayeron entre los raíles y las exteriores subieron por encima del riel, descarrilando el vagón.",
+ "causas_sistemicas": "Dificultad para garantizar el estado y la lubricación de los centros de los bogies de vagones rusos en las inspecciones fronterizas; problema continuo de bogies rígidos sin sistema eficaz de medición en fronteras; estado deficiente de traviesas de madera y raíles K43 en la vía 3 de Eskola.",
+ "recomendaciones": [
+  "Garantizar el estado y la lubricación de los centros de los bogies de los vagones rusos [S58, reiterada de C 4/1996 R]",
+  "Lubricar los centros de los bogies de vagones rusos siempre que se desmonten en Finlandia, p. ej. por cambio de juego de ruedas",
+  "Seguir informando a la parte rusa sobre los problemas causados por los centros de los bogies rígidos",
+  "El Centro de Gestión de la Red debería seguir buscando un sistema para medir la rigidez de giro de los bogies en estaciones fronterizas",
+  "Evitar en la zona de la playa de vías de Eskola desviar vagones de pellets con bogies rígidos a la vía 3 (traviesas de madera, raíles K43 con tornillos)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-04-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

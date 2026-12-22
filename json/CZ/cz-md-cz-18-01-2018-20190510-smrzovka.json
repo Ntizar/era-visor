@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-18-01-2018-20190510-smrzovka",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 18.01.2018 20190510_Smrzovka.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-218/2018/DI",
+ "titulo": "Circulación no autorizada del tren regional Os 26341 más allá de la señal Sc3 con colisión contra el tope de vía en Smržovka",
+ "fecha_suceso": "2018-01-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Smržovka",
+  "provincia": null,
+  "pk": "20,681",
+  "linea": "Železný Brod – Tanvald – Liberec",
+  "texto": "Estación de Smržovka, vía de estación n.º 3. Origen: señal Sc3 en pk 20,681; lugar de colisión con tope de vía en pk 20,680"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 26341 circuló más allá de la señal Sc3 con indicación de «Alto» y colisionó contra el tope de vía en la estación de Smržovka. La causa fue la reducción del efecto frenante debida a la formación de grumos de hielo entre las ruedas y las zapatas de freno, en condiciones de nieve en polvo con temperatura inferior a 2 °C. El maquinista no aplicó los procedimientos tecnológicos establecidos para el calentamiento del nudo de fricción del sistema de freno antes de la entrada en la estación. El suceso dejó 3 heridos.",
+ "causa_directa": "Reducción del efecto de frenado de los vehículos ferroviarios del tren Os 26341 como consecuencia de la formación de incrustaciones de hielo entre las ruedas y las balatas de freno.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el transportista — insuficiente calentamiento del nudo de fricción del sistema de freno por parte del maquinista al entrar en la estación de Smržovka con temperatura exterior inferior a 2 °C y remolinamiento de nieve en polvo. Escasa experiencia del maquinista (un año). Los reglamentos internos del transportista ČD no establecen explícitamente procedimientos para prevenir la reducción del coeficiente de fricción entre rueda y balata de freno en vehículos con balatas de hierro fundido.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar que los reglamentos internos de los transportistas establezcan explícitamente procedimientos unívocos para prevenir la situación de reducción del coeficiente de fricción entre la rueda y la balata de freno y de frenado insuficiente para todos los vehículos ferroviarios.",
+  "A la Autoridad Ferroviaria: garantizar que en la línea Josefův Důl – Smržovka y en otras líneas similares con exigencias de pendiente, la circulación de trenes sea realizada primordialmente por maquinistas con mayor experiencia, y ante la necesidad de emplear maquinistas con menor experiencia, garantizar que antes de la circulación autónoma realicen una formación práctica sobre las particularidades de conducción de la serie de HDV correspondiente bajo cobertura de nieve."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-01-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7401124,
+ "lng": 15.2435878,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Smržovka",
+ "estacion": "Smržovka"
+}

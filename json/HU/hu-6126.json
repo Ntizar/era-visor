@@ -1,0 +1,43 @@
+{
+ "id": "hu-6126",
+ "pais": "HU",
+ "erail_id": "HU-6126",
+ "md_es": "md-es/HU/2019/HU-6126-Final-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-1264-5",
+ "titulo": "Paso de señal a autorización por tren regional de pasajeros en la estación de Angyalföld (Hungría)",
+ "fecha_suceso": "2019-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Angyalföld",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Angyalföld, aproximación desde la parada de Újpest, segunda señal de entrada en posición «¡Alto!»"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-START Vasúti Személyszállító Zrt."
+ ],
+ "resumen": "El 14 de noviembre de 2019, un tren regional de pasajeros (n.º 2065) operado por MÁV-Start atravesó la segunda señal de entrada de la estación de Angyalföld en posición «¡Alto!», constituyendo un paso de señal a autorización. El tren era conducido por un maquinista en prácticas bajo la supervisión de un maquinista instructor. Ninguno de los dos aplicó el freno en el momento oportuno, y el aprendiz no era consciente de que se aproximaban a una segunda señal de entrada por falta de conocimiento de la línea. El instructor esperaba una indicación favorable basándose en experiencias previas, pese a la preseñalización contraria.",
+ "causa_directa": "El maquinista en prácticas y el maquinista instructor no aplicaron el freno en el momento oportuno. El aprendiz, por falta de conocimiento de la línea, no era consciente de que se aproximaban a una segunda señal de entrada y no la buscó con la vista. El instructor esperaba una indicación que autorizara la continuación de la marcha según sus experiencias anteriores, a pesar de la preseñalización que lo contradecía.",
+ "causas_sistemicas": "El programa de formación de maquinistas no garantiza la adquisición gradual de la práctica de conducción necesaria antes de la conducción en servicio. Los maquinistas instructores no están preparados para reconocer y gestionar los riesgos de seguridad derivados de la actividad de los aprendices. La disposición de la cabina impide al instructor observar la vía y alcanzar los mandos cómodamente. El tramo renovado carece de sistema de emisión de señales y control de trenes (ATP/ITC).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-11-14",
+ "titulo_erail": "Spad, 14-11-19, Angyalföld (Hungary)",
+ "ubicacion_erail": "Angyalföld",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5501767,
+ "lng": 19.0894367,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Angyalföld",
+ "estacion": "Angyalföld"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-gremberg",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2006/Untersuchungsbericht Gremberg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre dos trenes de mercancías en el tramo Gremberg – Köln Kalk Nord",
+ "fecha_suceso": "2006-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Köln Kalk Nord",
+  "provincia": null,
+  "pk": "64,900",
+  "linea": "Mühlheim (Ruhr)-Speldorf – Niederlahnstein",
+  "texto": "Tramo Gremberg – Köln Kalk Nord, vía nº 2324, PK 64,900"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Railion Deutschland AG"
+ ],
+ "resumen": "El 15 de marzo de 2006 a las 06:14 h, el tren de mercancías IKE 51245 colisionó con el tren de mercancías FIR 50216 que acababa de ponerse en marcha en la vía entre Gremberg y Köln Kalk Nord. El tren 51245 circulaba a 34 km/h e impactó contra el tren 50216, descarrilándose un total de 11 vagones, algunos en posición inclinada. Dos vagones cisterna resultaron implicados sin salida de mercancías peligrosas. La causa principal fue una desviación del circuito básico en la central de maniobras Gnf combinada con la acción del hielo en el electroimán de acoplamiento de la señal, lo que permitió una posición de marcha no autorizada.",
+ "causa_directa": "Desviación del circuito básico en la central de maniobras Gnf en Gremberg, combinada con la acción del hielo en el electroimán de acoplamiento de la señal de salida G, que permitió una posición de marcha no permitida de la señal principal. Además, el Fdl Gnf no realizó el prebloqueo para el tren 50216 hacia Köln Kalk Nord y no detectó que la palanca de vía de señal no se podía llevar completamente a la posición de 90°.",
+ "causas_sistemicas": "Cambio técnico realizado a principios de los años cincuenta en los esquemas de cableado locales de los conmutadores tipo E 43 que provocó desviaciones del circuito básico respecto a las reglas técnicas reconocidas. Se identificaron 16 conmutadores adicionales del mismo tipo con el mismo problema. También contribuyó el enrutamiento incorrecto del número de tren 50216 en el sistema de transmisión de números de tren.",
+ "recomendaciones": [
+  "Verificar todos los conmutadores del tipo E 43 para determinar si durante el periodo de operación se realizaron cambios técnicos que hayan provocado una modificación del procedimiento normal descrito en el punto 3.4.1.2.",
+  "Implementar las medidas adecuadas (p. ej., retirada del cambio técnico) en los conmutadores donde se den las condiciones descritas en el punto 1."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-03-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.944354,
+ "lng": 7.0157078,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Köln-Kalk Nord",
+ "estacion": "Köln-Kalk Nord"
+}

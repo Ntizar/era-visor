@@ -1,0 +1,47 @@
+{
+ "id": "cz-10051",
+ "pais": "CZ",
+ "erail_id": "CZ-10051",
+ "md_es": "md-es/CZ/2021/CZ-10051 - 220406_Roztoky_u_Prahy_final_report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1211/2021/DI",
+ "titulo": "Circulación no autorizada del tren de mercancías Nex 47342 más allá de la señal L1 con señal de alto en la estación de Roztoky u Prahy",
+ "fecha_suceso": "2021-05-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Roztoky u Prahy",
+  "provincia": null,
+  "pk": "421,938",
+  "linea": null,
+  "texto": "Señal de salida L1 en el pk 421,938, vía de categoría nacional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "PKP CARGO INTERNATIONAL a. s.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 6 de mayo de 2021 a las 12:35 h, el tren de mercancías Nex 47342 superó la señal de salida L1 de la estación de Roztoky u Prahy con señal de «Alto», penetrando en la vía establecida para el tren regional de pasajeros Os 9629 que circulaba en sentido contrario. El suceso se debió a la falta de atención del maquinista del tren de mercancías, quien estaba concentrado en la circulación por un tramo sin tensión en lugar de observar la señal de salida. No hubo daños personales ni materiales.",
+ "causa_directa": "No respeto de la señal de «Alto» de la señal de salida L1 de la estación de Roztoky u Prahy por parte del maquinista del tren Nex 47342 debido a su falta de atención y a su concentración en la circulación por el tramo sin tensión en lugar de observar la señal de la señal de salida.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Drážní úřad): garantizar que los gestores de infraestructura ferroviaria de categoría nacional y regional creen e implanten un sistema de formación práctica para directores de tráfico ferroviario, con situaciones de crisis simuladas, evaluación inmediata y reacción apropiada ante amenazas a la explotación segura del transporte ferroviario.",
+  "A la Autoridad Ferroviaria (Drážní úřad): garantizar que en todos los aparatos de enclavamiento de estación pertinentes se reevalúe el análisis de estados de riesgo derivados de la interfaz entre el aparato y su maniobra, y valorar la incorporación de una indicación gráfica de la ocupación del tramo de vía de aguja coloreando la rama ocupada, al menos cuando el tramo de aguja esté inmediatamente tras el aparato de señalización y la circulación no autorizada no esté indicada por otra función del enclavamiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-05-06",
+ "titulo_erail": "Spad, 06-05-21, Roztoky u Prahy station (Czech Republic)",
+ "ubicacion_erail": "Roztoky u Prahy station, signal device L1, km 421,938 (Czech Republic)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1591336,
+ "lng": 14.3983502,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roztoky u Prahy",
+ "estacion": "Roztoky u Prahy"
+}

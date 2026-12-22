@@ -1,0 +1,43 @@
+{
+ "id": "fi-md-c6-05r-report-300805",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2005/C6-05R-Report-300805.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 6/2005 R",
+ "titulo": "Descarrilamiento de un vagón de gas licuado del petróleo en la playa de mercancías de Raahessa (Raahe), Finlandia",
+ "fecha_suceso": "2005-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Estación de mercancías de Raahe",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Playa de vías de mercancías de Raahe, cambio V33, durante maniobras de arrastre entre vías"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Gestión de la Red Ferroviaria",
+  "Rautaruukki Oyj"
+ ],
+ "resumen": "El 30 de agosto de 2005, el bogie trasero de un vagón cargado con gas propano (sexto vagón de una composición de 12) se descarriló durante unas maniobras de arrastre entre vías en la playa de mercancías de Raahe. El descarrilamiento se produjo al pasar por el cambio V33, que se encontraba en una posición intermedia con ambas agujas ligeramente abiertas. No hubo víctimas ni heridos. Se dañaron el bogie del vagón, su dispositivo de tracción y la vía de unión occidental durante unos 30 metros. Los costes totales ascendieron a unos 29 500 €.",
+ "causa_directa": "Cuando los pares de ruedas del bogie llegaron al cambio V33, este se encontraba en una posición intermedia con ambas hojas ligeramente abiertas, lo que permitió que las aletas de ambas ruedas entraran entre la hoja y el riel. Es probable que el cambio no se hubiera conmutado correctamente debido a un error humano.",
+ "causas_sistemicas": "El sistema no impedía en absoluto la realización de maniobras cuando el punto de aguja quedaba en una posición incorrecta o intermedia. La posición del punto de aguja no se indicaba en el panel de control del maquinista o del conductor a distancia. El jefe de maniobras tenía una carga de trabajo excesiva con múltiples tareas simultáneas (comunicación por radio con la locomotora, teléfono móvil con Rautaruukki y la unidad de trabajos en vía, información al equipo de tala de árboles), lo que influyó en el error humano. La disminución del número de trabajadores había aumentado las tareas individuales.",
+ "recomendaciones": [
+  "[S206] Utilizar para la comunicación relacionada con la circulación también con Rautaruukki la conexión de radio con registro de voz utilizada por VR en las maniobras de desvío.",
+  "[S207] Desarrollar un sistema para la supervisión de la seguridad de los puntos de aguja de uso manual que advierta de la posición incorrecta del punto de aguja o incluso impida el acceso a un punto de aguja en posición incorrecta.",
+  "[S208] Prohibir la realización de maniobras de desvío de los vagones utilizados para el transporte de sustancias peligrosas (VAK) en playas de vías donde no exista un sistema de supervisión de la posición del punto de aguja."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-08-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

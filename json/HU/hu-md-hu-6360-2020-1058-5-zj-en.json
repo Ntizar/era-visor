@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-hu-6360-2020-1058-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6360 - 2020-1058-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-1058-5",
+ "titulo": "Incidente en la estación Budapest-Keleti (Vía IV): instalación de seguridad indicaba vía libre con locomotora estacionaria delante del tope de vía",
+ "fecha_suceso": "2020-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Budapest-Keleti",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Budapest-Keleti, Vía IV"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "OSD (Oficina de Seguridad del Transporte)"
+ ],
+ "resumen": "El 23 de octubre de 2020, el tren de pasajeros nº 545 entró en la Vía IV de la estación Budapest-Keleti siguiendo señal clara de entrada, pero la vía estaba ocupada por una locomotora situada delante del tope de vía. La instalación de seguridad indicaba falsamente que la vía estaba libre porque el detector de la junta aislada había sido desactivado mediante su circuito (eludido). El maquinista detuvo deliberadamente el tren junto a la locomotora estática para que pudiera parar a lo largo del andén. La investigación determinó que la modificación no había sido comunicada ni registrada, y que la unidad de mantenimiento no funcionaba conforme a su estructura organizativa aprobada.",
+ "causa_directa": "La instalación de seguridad dio una señal de libre falsa para la Vía IV porque el detector de la vía había sido eludido (desactivado mediante su circuito). Los gestores de tráfico no eran conscientes de la deficiencia porque la modificación no había sido comunicada a través de los canales especificados ni registrada en los libros de registro correspondientes.",
+ "causas_sistemicas": "El funcionamiento de la unidad de mantenimiento de la instalación de seguridad no se ajusta a la estructura organizativa aprobada; no se ha especificado la cantidad necesaria de piezas de repuesto (requisito legal); plantilla insuficiente; práctica existente de no indicar defectos y soluciones temporales por los canales especificados; transmisión de información no fiable sobre soluciones temporales; altas expectativas de la división de tráfico que ocasionalmente solo pueden cumplirse a costa de la seguridad.",
+ "recomendaciones": [
+  "BA2020-1058-5-01: Se recomienda considerar una revisión de la organización de mantenimiento de instalaciones de seguridad de MÁV Zrt. para verificar si trabaja en cumplimiento de su estructura organizativa aprobada, y modificar su estructura organizativa según sea necesario o restablecer el funcionamiento en cumplimiento de la misma. Destinatario: División de Autoridades Ferroviarias, Ministerio de Innovación y Tecnología. Responsable de la introducción: MÁV Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-10-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.500412,
+ "lng": 19.08398,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Budapest-Keleti",
+ "estacion": "Budapest-Keleti"
+}

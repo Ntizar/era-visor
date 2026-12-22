@@ -1,0 +1,49 @@
+{
+ "id": "it-5510",
+ "pais": "IT",
+ "erail_id": "IT-5510",
+ "md_es": "md-es/IT/2017/IT-5510 - Relazione-Finale-Svio-Fi-Castello-20181220.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren ETR600.004 (ES Frecciargento 8510) en la estación de Firenze Castello, línea AV Roma-Firenze",
+ "fecha_suceso": "2017-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Firenze Castello",
+  "provincia": "Florencia",
+  "pk": null,
+  "linea": "DD AV Roma-Firenze",
+  "texto": "Entrada en la estación de Firenze Castello, Corredor AV"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "Rete Ferroviaria Italiana S.p.A."
+ ],
+ "resumen": "El 9 de noviembre de 2017, el tren ES Frecciargento 8510, compuesto por material ETR600.004, descarriló al entrar en la estación de Firenze Castello en la línea de alta velocidad Roma-Florencia. El descarrilamiento se produjo durante la entrada a la estación. La investigación identificó causas relacionadas con el mantenimiento de los dispositivos de rodadura de los ejes y con las deficiencias en los sistemas de vigilancia térmica de las cajas de eje.",
+ "causa_directa": "Deficiencia en el mantenimiento de los dispositivos relativos a la rodadura de los ejes, con especial atención al ensamblaje de los elementos estructurales del conjunto bujía y al control de las geometrías correctas de los perfiles de las ruedas.",
+ "causas_sistemicas": "No utilización en servicio de los datos medidos y almacenados por el dispositivo de diagnóstico a bordo del tren; ausencia o falta de redundancia funcional en los sistemas de vigilancia térmica sobre los dispositivos mecánicos correlacionados directamente con las condiciones de seguridad de marcha del material rodante; insuficiente sensibilización del personal técnico sobre la importancia del mantenimiento regular de los dispositivos de rodadura de los ejes.",
+ "recomendaciones": [
+  "Recomendación 1: A la ANSF para que las IF sensibilicen al personal técnico sobre la importancia del desarrollo regular del mantenimiento de los dispositivos relativos a la rodadura de los ejes, prestando especial atención al ensamblaje de los elementos estructurales del conjunto bujía y al control de las geometrías correctas de los perfiles de las ruedas.",
+  "Recomendación 2: A la ANSF para que las IF demuestren la redundancia funcional de los sistemas de vigilancia térmica sobre los dispositivos mecánicos correlacionados con las condiciones de seguridad de marcha del material rodante; si no está demostrada, los sistemas deben considerarse ineficientes y las IF deben establecer acciones mitigadoras.",
+  "Recomendación 3: A la ANSF para que las IF verifiquen la viabilidad de prever, en los trenes equipados con sistemas RTB a bordo, niveles de alarma térmica activables no solo en base a valores instantáneos de temperatura sino también mediante la evaluación de gradientes temporales.",
+  "Recomendación 4: A la ANSF para que los GI reexaminen los procedimientos de adquisición y elaboración de los datos térmicos detectados por los aparatos RTB de tierra, con especial referencia al proceso de validación de las mediciones.",
+  "Recomendación 5: A la ANSF para que los GI verifiquen la viabilidad de prever, para los RTB de tierra, niveles de alarma térmica sobre las bujías individuales activables no solo en base a los valores de temperatura adquiridos sino también mediante el análisis del gradiente relativo basado en las medidas detectadas durante el avance del tren."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-09",
+ "titulo_erail": "Train derailment, 09-11-17, Firenze Castello (Italy)",
+ "ubicacion_erail": "Firenze Castello",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.8198547,
+ "lng": 11.2187241,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Firenze Castello",
+ "estacion": "Firenze Castello"
+}

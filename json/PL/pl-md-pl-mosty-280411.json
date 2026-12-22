@@ -1,0 +1,48 @@
+{
+ "id": "pl-md-pl-mosty-280411",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2011/PL_Mosty-280411.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IZES7-732-21/11",
+ "titulo": "Atropello por tren expreso MPEi 45102 contra camión en paso a nivel de la línea 202 Lębork–Godętowo",
+ "fecha_suceso": "2011-04-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Lębork",
+  "provincia": null,
+  "pk": "77,061",
+  "linea": "202 Gdańsk — Stargard Szczeciński (tramo Lębork — Godętowo)",
+  "texto": "Paso a nivel categoría C en vía nº 1, sentido Lębork — Godętowo, pk 77,061"
+ },
+ "entidades": [
+  "PKP Intercity",
+  "IZ Gdynia",
+  "ISE Reda",
+  "PLK S.A."
+ ],
+ "resumen": "El tren expreso MPEi nº 45102 con relación Katowice–Gdynia Główna impactó a 107 km/h contra un camión SCANIA con remolque cargado de ladrillos que había entrado indebidamente en el paso a nivel categoría C del pk 77,061 en la línea 202, entre Lębork y Godętowo. La señalización luminosa y acústica del paso a nivel funcionaba correctamente, pero el conductor del vehículo no se detuvo antes de la señal B-20 STOP. El impacto provocó el descarrilamiento de los vagones 4 al 7 del tren, graves daños en la infraestructura (vía, catenaria, dispositivos del paso a nivel) y resultaron 2 fallecidos y 30 heridos.",
+ "causa_directa": "La entrada de un vehículo rodante en el paso a nivel por el tren que se aproximaba sin detenerse, pese a que la señalización luminosa y acústica funcionaba correctamente y antes de la señal B-20 STOP.",
+ "causas_sistemicas": "No se realizó el cambio de categoría del paso a nivel de C a B tras la calificación favorable por comisión el 17.03.2010, debido a la falta de medios financieros para la reconstrucción de los dispositivos.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura: construcción lo más rápida posible de dispositivos categoría B en este paso a nivel, junto con monitorización y registro de sucesos y visualización en el puesto de mando Lb y en KPP Lębork conforme a los acuerdos de la comisión de pasos a nivel de fecha 09.06.2011.",
+  "Solicitar al gestor de la carretera la renovación de la señalización horizontal vial ilegible P-12, P-16, P-3 y P-4."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.5336204,
+ "lng": 17.7502364,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lębork",
+ "estacion": "Lębork"
+}

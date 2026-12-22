@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-27-05-2018-zz-praha-vr-ovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 27.05.2018 ZZ Praha VrÅ¡ovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1886/2018/DI",
+ "titulo": "Circulación no autorizada de una maniobra empujada más allá de la señal L1 en la estación de ferrocarril Praha-Vršovice patio de clasificación",
+ "fecha_suceso": "2018-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Praha-Vršovice seřaďovací nádraží",
+  "provincia": null,
+  "pk": "10,458",
+  "linea": "estación de apartadero Praha jih – Praha hl. n.",
+  "texto": "Señal de salida L1, vía férrea de categoría de ámbito nacional, aparato de salida Odjezd"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 27 de mayo de 2018 a las 7:44, una maniobra de maniobras empujada circuló indebidamente más allá de la señal de salida L1 que indicaba «Alto» en la estación de ferrocarril Praha-Vršovice patio de clasificación, entrando en la vía establecida para el tren Sv 29977. El suceso fue detectado por el jefe de sala de señales cuando vio la ocupación del KO V457 detrás de la señal L1. La orden verbal «¡Alto!» fue dada por el jefe de sala en el canal 32, pero el maquinista y el maniobrador no la escucharon porque sus radios estaban sintonizados en el canal 31. Ambos trenes se detuvieron a 62 m de distancia sin lesiones ni daños materiales.",
+ "causa_directa": "No respeto de la señal «Alto» de la señal principal (de salida) L1 en la estación de ferrocarril Praha-Vršovice seřaďovací nádraží, aparato de salida Odjezd, por parte del maniobrador que encabezaba la unidad de maniobras empujada.",
+ "causas_sistemicas": "La emisión de la instrucción para iniciar la maniobra por parte del maniobrador tras su previa e incorrecta recepción de una señal luminosa sin validez en su significado para la maniobra, emitida por una señal fija variable no válida para la vía en la que se encontraba detenida la unidad de maniobras. Se detectaron además deficiencias en la comunicación por radio entre los distintos intervinientes (canales erróneos), incumplimiento de los procedimientos tecnológicos del gestor del apartadero en la delegación de funciones, y falta de comunicación del maquinista en el canal de radio n.º 32 antes de la entrada en el ámbito de la vía general.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: adoptar una medida que garantice un enfoque adecuado en el cumplimiento de las normas de comunicación por radio entre empleados del gestor de infraestructura y transportista al organizar y realizar maniobras, especialmente en grandes estaciones de tráfico.",
+  "A la Autoridad Ferroviaria: garantizar la reevaluación del sistema de control en relación con el cumplimiento de las normas de comunicación por radio por parte del gestor del apartadero y del gestor de la vía general en la estación Praha-Vršovice seřaďovací nádraží.",
+  "A la Autoridad Ferroviaria: modificar los procedimientos tecnológicos del gestor del apartadero «DKV Praha PJ Vršovice» para incluir normas claras sobre la delegación de la función de jefe de cuadrilla de maniobras autorizado para acordar maniobras.",
+  "A la Autoridad Ferroviaria: eliminar la situación en la que el gestor del apartadero autoriza a un empleado que no participa en la actividad del apartadero a acordar maniobras entre el apartadero y la vía general."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-05-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

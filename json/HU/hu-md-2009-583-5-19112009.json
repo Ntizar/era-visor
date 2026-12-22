@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2009-583-5-19112009",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2009/2009-583-5-19112009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2009-583-5",
+ "titulo": "Colisión entre tren expreso n.º 999 y vehículo de motor en paso a nivel AS137 entre Ikrény y Enese, Hungría",
+ "fecha_suceso": "2009-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel AS137 entre las estaciones de Ikrény y Enese, alto de Rábapátena mh"
+ },
+ "entidades": [
+  "GYSEV Zrt.",
+  "MÁV Zrt."
+ ],
+ "resumen": "El 19 de noviembre de 2009 a las 7:10, el tren expreso n.º 999 colisionó con un vehículo de motor en el cruce a nivel AS137 protegido con barreras semiautomáticas y luminosas, situado entre las estaciones de Ikrény y Enese. El conductor del vehículo de motor perdió la vida en el lugar y el vehículo sufrió daños totales; la locomotora Taurus n.º 1047 505-1 resultó dañada. La barrera luminosa se encontraba en estado de avería en el momento del accidente, mostrando señalización apagada hacia la carretera con las barras en posición vertical abierta. El vehículo entró en el paso a nivel sin reducir la velocidad y sin respetar la obligación de detención.",
+ "causa_directa": "Funcionamiento inadecuado de la barrera luminosa (estado de avería con señalización oscura y barras abiertas), combinado con la entrada del conductor del vehículo de motor en el paso a nivel sin frenar ni respetar la obligación de detención, y las limitaciones de visibilidad a larga distancia.",
+ "causas_sistemicas": "La barrera luminosa AS137 sufrió 10 averías recurrentes en el mes anterior al accidente sin que se investigaran las causas subyacentes. Ni el personal de supervisión ni el de ejecución tomaron medidas para una investigación más exhaustiva de las averías repetidas. La gestión del Diario Técnico de la barrera luminosa era incompleta, con anotaciones faltantes de reparaciones e inspecciones.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-11-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

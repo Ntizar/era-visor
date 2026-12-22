@@ -1,0 +1,49 @@
+{
+ "id": "cz-4791",
+ "pais": "CZ",
+ "erail_id": "CZ-4791",
+ "md_es": "md-es/CZ/2015/CZ 25.05.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1614/2015/DI",
+ "titulo": "Colisión del tren Os 14523 con un camión en el paso a nivel P7140 entre Velké Pavlovice y Kobylí na Moravě, con descarrilamiento",
+ "fecha_suceso": "2015-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "4,740",
+  "linea": "318C Hodonín – Zaječí",
+  "texto": "Paso a nivel P7140, pk 4,740, entre las estaciones de Velké Pavlovice y Kobylí na Moravě"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 14523 colisionó con un camión Liaz en el paso a nivel P7140, pk 4,740, entre las estaciones de Velké Pavlovice y Kobylí na Moravě, en la línea 318C Hodonín – Zaječí. El camión entró en el paso a nivel sin respetar las señales acústicas y luminosas (dos luces rojas intermitentes alternas) que alertaban de la aproximación del tren, provocando la colisión y el consiguiente descarrilamiento del tren. Resultaron 19 heridos y daños por 3 400 409 CZK.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel en el momento en que se aproximaba el tren y se estaba emitiendo una alerta acústica y luminosa mediante dos luces rojas intermitentes alternas de la señal del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No fueron detectadas por la DI. Como factores subyacentes: el conductor del camión no respetó la señal de alerta del paso a nivel y no actuó con especial precaución ni se aseguró de que podía cruzar de forma segura.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC: dotar el paso a nivel P7140, actualmente protegido solo con dispositivo luminoso, con barreras de paso.",
+  "Al gestor de la infraestructura SŽDC: en reconstrucciones y modernizaciones de líneas y pasos a nivel, proyectar e instalar únicamente dispositivos luminosos complementados con barreras completas.",
+  "Al Ministerio de Transporte de la República Checa: incorporar la recomendación para el gestor de la infraestructura en la Ley n.º 266/1994 Sb., de ferrocarriles.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medida propia para garantizar la realización de las recomendaciones anteriores también en los demás gestores de infraestructuras ferroviarias de la República Checa.",
+  "A la Oficina Regional del Sur de Moravia: adoptar medida para garantizar la instalación de la señalización horizontal V18 en la vía pública que conduce al paso a nivel P7140."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 3,
+ "notas": null,
+ "fecha": "2015-05-25",
+ "titulo_erail": "Level crossing accident, 25-05-15, Velké Pavlovice station (Czech Republic)",
+ "ubicacion_erail": "Velké Pavlovice station",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8897285,
+ "lng": 16.8236194,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Velké Pavlovice",
+ "estacion": "Velké Pavlovice"
+}

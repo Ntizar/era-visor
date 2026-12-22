@@ -1,0 +1,41 @@
+{
+ "id": "no-6139",
+ "pais": "NO",
+ "erail_id": "NO-6139",
+ "md_es": "md-es/NO/2019/NO-6139-2020-09 Storforshei.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Bane 2020/09",
+ "titulo": "Accidente mortal en Storforshei, Nordlandsbanen: tren de mercancías embiste excavadora durante trabajos de mantenimiento",
+ "fecha_suceso": "2019-12-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Storforshei",
+  "provincia": "Nordland",
+  "pk": null,
+  "linea": "Nordlandsbanen",
+  "texto": "Entre Mo i Rana y Ørtfjell, en la línea Nordlandsbanen"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Statens havarikommisjon"
+ ],
+ "resumen": "El sábado 7 de diciembre de 2019 falleció un operador de excavadora cuando un tren de mercancías embistió la excavadora que realizaba trabajos de mantenimiento para Bane NOR en Storforshei, entre Mo i Rana y Ørtfjell. El operador formaba parte de un equipo de tres personas. La investigación no encontró un factor causal claro y determinante, pero sí varios problemas de seguridad contribuyentes: uso de un gráfico de horarios del día anterior (viernes) en lugar del del sábado, con tráfico ferroviario diferente; el jefe principal de seguridad en obra abandonó el área de trabajo perdiendo visibilidad del mismo; y falta de uso del análisis de trabajo seguro para controlar el riesgo residual.",
+ "causa_directa": "La excavadora entró en la vía en el momento equivocado y permaneció en ella sin ser detectada por el conductor del tren. El jefe principal de seguridad en obra había perdido visibilidad del lugar de trabajo y no pudo intervenir ni avisar de la aproximación del tren.",
+ "causas_sistemicas": "Uso inadecuado del gráfico de horarios del día anterior para planificar la disposición de vías, generando una comprensión incorrecta de la situación al ser distinto el tráfico entre viernes y sábado. Falta de comprobación de la notificación oficial del trabajo emitida por Bane NOR. El jefe principal de seguridad en obra abandonó el área de trabajo sin mantener supervisión visual. Falta de uso del análisis de trabajo seguro (SJA/AJS) como herramienta para gestionar el riesgo residual, desafío detectado ya en investigaciones anteriores (JB 2019/06 y JB 2019/07).",
+ "recomendaciones": [
+  "JB n.º 2020/10T: A la Autoridad Ferroviaria de Noruega que solicite a Bane NOR SF que determine si se ha desarrollado una práctica inadecuada de uso de fuentes de información alternativas para la planificación del trabajo en vía.",
+  "JB n.º 2020/11T: A la Autoridad Ferroviaria de Noruega que solicite a Bane NOR SF que estudie las posibles medidas que puedan hacer visible para un equipo de trabajo que la vía está dispuesta."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-12-07",
+ "titulo_erail": "Trains collision with an obstacle, 07-12-19, Storforshei (Norway)",
+ "ubicacion_erail": "Storforshei",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

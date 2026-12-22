@@ -1,0 +1,50 @@
+{
+ "id": "rs-md-godisnji-izvestaj-za-2023",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2023/godisnji izvestaj za 2023.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Informe anual del CIAS (Serbia) correspondiente al año 2023 con investigaciones y recomendaciones de seguridad ferroviaria",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República de Serbia",
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Infraestructura Ferroviaria de Serbia a.d.",
+  "JP «EPS» Sucursal TENT from Obrenovac",
+  "Atir-Rail SA"
+ ],
+ "resumen": "El Centro de Investigación de Accidentes en el Transporte (CIAS/CINS) de la República de Serbia publica su Informe Anual correspondiente al año 2023. El informe detalla las investigaciones iniciadas y finalizadas durante 2023, incluyendo un descarrilamiento del tren n.º 45010 y una colisión entre los trenes n.º 25412 y 49028/73478. También recopila el estado de las recomendaciones de seguridad emitidas desde 2018 hasta 2023, señalando qué han sido aceptadas, cumplidas o pendientes de respuesta por parte de los destinatarios.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "RS_01/23: La Dirección de Ferrocarriles debe supervisar el certificado de seguridad de Infraestructura Ferroviaria de Serbia S.A. por no adopción urgente de medidas para defectos tipo C y mantenimiento insuficiente de la vía. Estado: cumplida.",
+  "RS_02/23: La Dirección de Ferrocarriles debe modificar el Reglamento sobre mantenimiento de superestructura y subestructura para suprimir la reducción de velocidad como medida ante parámetros geométricos de vía que superan el límite urgente. Estado: tomada en consideración.",
+  "RS_03/23: La Dirección de Ferrocarriles debe modificar el Reglamento sobre frenos y frenado conforme a la norma IRS 40421. Estado: aceptada.",
+  "RS_04/23: Infraestructura Ferroviaria de Serbia S.A. debe revisar las causas de la aparición prolongada de defectos tipo C detectados con vagón laboratorio y adoptar medidas eficaces. Estado: aceptada.",
+  "RS_05/23: Infraestructura Ferroviaria de Serbia S.A. debe modificar la Instrucción 339 conforme a las disposiciones de la Instrucción 339 de 1989. Estado: aceptada.",
+  "RS_06/23: Infraestructura Ferroviaria de Serbia S.A. debe elaborar evaluación de riesgos en la línea 106 Niš-Dimitrovgrad y evaluar recursos mínimos necesarios para mantenimiento de la vía. Estado: aceptada.",
+  "RS_07/23: Infraestructura Ferroviaria de Serbia S.A. debe considerar la adecuación de puestos de trabajo y prever número adecuado de ejecutores en construcción. Estado: aceptada.",
+  "BP_08/23: El Ministerio de Construcción, Transporte e Infraestructura debe realizar verificación extraordinaria del estado de la infraestructura en la línea 106 Niš-Pirot. Estado: cumplida.",
+  "BP_09/23: El MCTI debe estudiar incluir mascarillas protectoras en el equipamiento obligatorio de locomotoras. Estado: desconocido.",
+  "BP_10/23: Atir-Rail SA debe supervisar adicionalmente el estado de válvulas de carga y descarga de cisternas tras reparación ordinaria. Estado: será implementada según respuesta de Atir-Rail SA."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Documento de carácter anual que resume la actividad del organismo investigador serbio durante 2023, no es un informe de accidente individual.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

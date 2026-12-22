@@ -1,0 +1,51 @@
+{
+ "id": "cz-md-final-report-praha-liben-230811",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_report_Praha_Liben-230811.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2507/2011/DI",
+ "titulo": "Circulación no autorizada del tren Os 9326 más allá de la señal Lc06 y colisión con maniobra en la est. Praha-Libeň",
+ "fecha_suceso": "2011-08-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha-Libeň",
+  "provincia": null,
+  "pk": "404,572",
+  "linea": null,
+  "texto": "Señal principal (de vía) Lc06, pk 404,572 y aguja de enlace n.º 34N en el pk 404,639; 6.ª vía de estación"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, státní organizace",
+  "České dráhy, a. s.",
+  "České dráhy, Cargo a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 9326 pasó una señal principal (de vía) Lc06 en situación de peligro («Alto») y colisionó con una maniobra en la estación Praha-Libeň. Ambos trenes descarrilaron y la maniobra comenzó a arder, provocando un accidente grave con consecuencias ecológicas. El maquinista del tren de pasajeros puso en marcha el tren desde el andén 1 sin respetar la señal «Alto» visible desde el frente del tren, y el jefe de estación no dio ninguna instrucción. El coste total fue de 27 405 556 CZK y la perturbación del tráfico duró 2 días 22 horas 5 minutos.",
+ "causa_directa": "Error operativo del maquinista del tren de pasajeros Os 9326: no respeto de la señal «Alto» de la señal principal (de vía) Lc06 en la estación Praha-Libeň.",
+ "causas_sistemicas": "Ausencia de equipamiento técnico que impidiera al tren pasar la señal en situación de peligro. Incumplimiento de los procedimientos tecnológicos del gestor de infraestructura para la salida de trenes de la estación. No adopción de medidas preventivas tras un suceso similar anterior (est. Paskov, 16.02.2009) y la recomendación de seguridad n.º 6-538/2009/DI-1. Priorización del interés económico sobre la seguridad en los procedimientos de despacho de trenes con pasajeros.",
+ "recomendaciones": [
+  "Al gestor de infraestructura Správa železniční dopravní cesty, s.o.: acelerar la implantación del ETCS tanto en líneas principales como regionales.",
+  "Al gestor de infraestructura SŽDC: en las líneas donde no se vaya a implantar el ETCS, instalar equipamiento técnico de parada de emergencia de trenes (p. ej. sistema VNPN) que se active automáticamente ante el paso no autorizado de señales.",
+  "Al gestor de infraestructura SŽDC: en estaciones permanentemente atendidas por jefes de estación, no permitir la salida de trenes con pasajeros detenidos en el espacio destinado al ascenso y descenso de pasajeros mediante la colocación de la señal principal en señal que permita la circulación.",
+  "Al transportista České dráhy, a.s.: acelerar la instalación de los componentes móviles del ETCS en los vehículos ferroviarios.",
+  "Al transportista České dráhy, a.s.: modificar los procedimientos tecnológicos previos a la puesta en marcha de trenes con pasajeros para que el maquinista inicie siempre una señal de advertencia verbal, mediante herramienta de señalización o dispositivo técnico antes de poner el tren en marcha.",
+  "A la Autoridad Ferroviaria Checa: adoptar medidas propias para garantizar la realización de las recomendaciones anteriores también por parte de los demás gestores de infraestructura y transportistas en la República Checa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1011172,
+ "lng": 14.499976,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Libeň",
+ "estacion": "Praha-Libeň"
+}

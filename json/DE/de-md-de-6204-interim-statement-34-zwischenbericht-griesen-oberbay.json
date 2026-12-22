@@ -1,0 +1,40 @@
+{
+ "id": "de-md-de-6204-interim-statement-34-zwischenbericht-griesen-oberbay",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2020/DE-6204 Interim Statement - 34_Zwischenbericht_Griesen_Oberbayern.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2020-01/018-3323",
+ "titulo": "Perturbación por actuación errónea en la explotación con frenada de emergencia en Griesen (Oberbayern)",
+ "fecha_suceso": "2020-01-22",
+ "tipo_informe": "interino",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Griesen (Oberbayern)",
+  "provincia": null,
+  "pk": "136",
+  "linea": "Garmisch-Partenkirchen – Griesen (Oberbayern) – Reutte in Tirol",
+  "texto": "A la salida de la estación de Griesen (Oberbayern), línea secundaria de vía única"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "ÖBB Infrastruktur AG"
+ ],
+ "resumen": "El 22.01.2020 hacia las 16:46 h, el tren regional 5522 en trayecto desde Garmisch-Partenkirchen hasta Reutte in Tirol (ÖBB), al salir de la estación de Griesen (Oberbayern), aplicó una frenada de emergencia y se detuvo a unos 20 metros del tren regional 5523, que esperaba en la señal de entrada F en dirección contraria. El suceso se debió a un procedimiento de comunicación de trenes realizado de forma no conforme a lo prescrito, que permitió conceder autorización para circular a dos trenes en direcciones opuestas sobre una vía única sin protección técnica de sucesión. No hubo heridos ni daños materiales.",
+ "causa_directa": "Procedimiento de comunicación de trenes realizado de forma no conforme a lo prescrito, que concedió a dos trenes la autorización para circular mediante señal principal hacia la línea de vía única en direcciones opuestas, sin protección técnica de sucesión y circulación en dirección contraria.",
+ "causas_sistemicas": "La evaluación de los criterios en cuanto a la selección del procedimiento de explotación y del equipamiento de la línea para la protección de las circulaciones de trenes parece estar establecida de forma demasiado generosa por parte de DB Netz AG. DB Netz AG explota 53 tramos de línea sin protección técnica de sucesión y circulación en dirección contraria, afectando a unas 900 circulaciones diarias y unas 330.000 anuales.",
+ "recomendaciones": [
+  "Recomendación 05/2020 (destinatario: Empresa de infraestructura ferroviaria): Las líneas sin protección técnica de sucesión y de circulación en dirección contraria deberían someterse a una evaluación de seguridad más allá de las regulaciones adoptadas hasta la fecha. Con base en los resultados, deberían adoptarse medidas adicionales adecuadas para excluir la entrada no intencionada de un tren en un tramo de línea ya ocupado por otro tren."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-01-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "at-0134",
+ "pais": "AT",
+ "erail_id": "AT-0134",
+ "md_es": "md-es/AT/2012/EUB-2012-01-12.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.289-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren Z 3216 con un turismo en el paso a nivel de la estación de Viechtwang (Alta Austria)",
+ "fecha_suceso": "2012-01-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Viechtwang",
+  "provincia": "Alta Austria",
+  "pk": "21,747",
+  "linea": "25201 Wels Hbf – Grünau im Almtal",
+  "texto": "Paso a nivel no protegido técnicamente en el PK EK 21,747 de la línea ÖBB 25201, protegido por cruces de San Andrés y señales acústicas del vehículo ferroviario; vía única y no electrificada"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen (ÖBB)",
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 12 de enero de 2012 a las 15:23 se produjo una colisión entre el tren regional Z 3216 y un turismo en el paso a nivel no protegido técnicamente del PK 21,747 en la estación de Viechtwang. El conductor del turismo ignoró la aproximación del tren, pese a que se emitieron varias señales acústicas «ACHTUNG» y se inició un frenado de emergencia. El conductor del turismo resultó gravemente herido; viajeros y personal del tren quedaron ilesos. El tren presentaba daños materiales y el turismo fue destruido.",
+ "causa_directa": "El conductor del turismo incumplió las disposiciones del Reglamento sobre Pasos a Nivel Ferroviarios (EKVO) al cruzar un paso a nivel protegido por cruces de San Andrés y señales acústicas del tren, sin respetar la proximidad del Z 3216.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Evaluar el paso a nivel conforme a las disposiciones de la EisbKrV que entra en vigor el 1 de septiembre de 2012. Dirigido a: Landeshauptmann de Alta Austria.",
+  "Garantizar que se renueven las marcas viales necesarias. Dirigido a: IM (ÖBB-Infrastruktur AG).",
+  "Comprobar si en la hoja de ruta del tren, modelo de horario 202, se pueden integrar los datos de cabecera y los datos relevantes de las columnas 2 y 3 del modelo de horario 202, para resumir dos documentos en uno. Dirigido a: IM."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2012-01-12",
+ "titulo_erail": "Level crossing accident, 2012-01-12, Level crossing km 21,747 at the station Viechtwang (Austria)",
+ "ubicacion_erail": "Level crossing km 21,747 at the station Viechtwang",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9156787,
+ "lng": 13.9713753,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Viechtwang",
+ "estacion": "Viechtwang"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "uk-4981",
+ "pais": "GB",
+ "erail_id": "UK-4981",
+ "md_es": "md-es/UK/2016/UK 05.01.2016 Queens_Park.md",
+ "modelo": "qwen4-max",
+ "expediente": "19/2016",
+ "titulo": "Exceso de velocidad sobre restricción de emergencia en Queen's Park, Londres",
+ "fecha_suceso": "2016-01-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Queen’s Park",
+  "provincia": "Londres (noroeste)",
+  "pk": null,
+  "linea": "West Coast Main Line",
+  "texto": "Vía lenta de subida, en el conjunto de agujas 2322B que da acceso al bucle de mercancías de subida y bajada de Kilburn, unos 110 metros al este de la estación de Queen’s Park; a 3 millas y 48 cadenas de London Euston"
+ },
+ "entidades": [
+  "London Midland",
+  "Network Rail"
+ ],
+ "resumen": "A las 08:28 del 5 de enero de 2016, un tren de pasajeros de London Midland (servicio 07:39 de Bletchley a London Euston) con unos 2000 pasajeros circuló a 75 mph (121 km/h) por una restricción de velocidad de emergencia de 5 mph (8 km/h) inmediatamente al este de la estación de Queen’s Park, en el noroeste de Londres. La restricción se había impuesto la noche anterior por una grieta detectada en parte del conjunto de agujas de acceso al bucle de mercancías de Kilburn. El tren era conducido por un jefe de conductores recién incorporado a London Midland que estaba siendo evaluado por otro jefe de conductores; ninguno advirtió el exceso de velocidad hasta llegar a Euston. No hubo heridos ni daños en el tren o en la infraestructura, pero el incidente tenía potencial de ser muy grave.",
+ "causa_directa": "El jefe de conductores que conducía el tren no frenó para la restricción de velocidad de emergencia porque había malinterpretado los detalles de la restricción facilitados en un correo electrónico.",
+ "causas_sistemicas": "La comunicación de la información crítica de seguridad (correo electrónico, aviso en el caso de avisos tardíos y avisos a pie de vía) no corrigió el error de interpretación del conductor; el conocimiento de la restricción por parte del jefe de conductores evaluador era insuficiente para detectar el error; deficiencias en la formación continua y en la gestión y evaluación de competencias de los responsables de maquinistas, y falta de un medio para identificar rápidamente quién conduce un tren.",
+ "recomendaciones": [
+  "London Midland: revisar y mejorar el proceso de gestión y evaluación rutinaria de competencias de los responsables de maquinistas y otros responsables con competencias de conducción (nivel y ubicación de los evaluadores, cantidad mínima de conducción y su registro y auditoría, contenido y frecuencia de la formación de actualización, supervisión de las evaluaciones y asignación explícita de la responsabilidad de la seguridad del tren entre maquinista y evaluador).",
+  "London Midland: revisar y mejorar la comunicación de información crítica de seguridad a los conductores por métodos tradicionales (casos de avisos tardíos) y electrónicos, destacando la información esencial, diferenciando la secundaria, omitiendo lo no esencial, considerando tipografías, tamaños y colores distintos, mapas o planos y la confirmación de recepción y comprensión. Aplicable también a otros operadores ferroviarios.",
+  "London Midland: introducir un medio eficaz para que el personal relevante (p. ej. operadores de la sala de control) pueda establecer rápidamente quién está conduciendo un tren, incluso cuando los gestores sustituyen a los conductores programados. Aplicable también a otros operadores ferroviarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tres puntos de aprendizaje: los gestores con competencias de conducción deben familiarizarse plenamente con toda la información crítica de seguridad antes de hacerse cargo de un tren; los evaluadores deben prepararse como si fueran a conducir y evitar confirmar malentendidos del conductor; debe usarse lenguaje inequívoco en las comunicaciones de seguridad, evitando palabras con varios significados ferroviarios (p. ej. «crossing»). Tren formado por tres unidades clase 350 (350264, 350256 y 350115).",
+ "fecha": "2016-01-05",
+ "titulo_erail": "Broken rails, 05-01-16, Queens Park (United Kingdom)",
+ "ubicacion_erail": "Queens Park",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.533873,
+ "lng": -0.2054958,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Queen's Park",
+ "estacion": "Queen's Park"
+}

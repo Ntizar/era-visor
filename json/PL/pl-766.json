@@ -1,0 +1,51 @@
+{
+ "id": "pl-766",
+ "pais": "PL",
+ "erail_id": "PL-766",
+ "md_es": "md-es/PL/2009/Final-report_04082009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de la locomotora EP09-027 del tren «Beskidy» en el tramo Będzin–Sosnowiec por rotura de eje",
+ "fecha_suceso": "2009-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Będzin",
+  "provincia": null,
+  "pk": "306,988",
+  "linea": "Varsovia Centralna – Katowice",
+  "texto": "Vía nº 1, tramo Będzin – Sosnowiec Główny, km 306,988"
+ },
+ "entidades": [
+  "PKP IC S.A.",
+  "PKP PLK S.A.",
+  "PKP CARGO S.A.",
+  "ZNLE Gliwice",
+  "FABLOK Chrzanów"
+ ],
+ "resumen": "El 4 de agosto de 2009 a las 10:40, la locomotora EP09-027 que conducía el tren EKSE 1411 «Beskidy» (relación Varsovia Wschodnia – Bielsko Biała) descarrilló en la vía nº 1 del tramo Będzin – Sosnowiec Główny, km 306,988. El descarrilamiento se debió a la rotura del eje del primer juego de ruedas del primer bogie de la locomotora, provocada por fatiga del material tras un recubrimiento multicapa no autorizado. No hubo víctimas. Se retiraron de la explotación 23 locomotoras EP09 con ejes fabricados en el mismo horno.",
+ "causa_directa": "Rotura del eje en el tramo de la pestaña interior del primer juego de ruedas de la locomotora EP09-027 como consecuencia de tensiones de fatiga sobre el eje de estructura ferrítico-perlítica surgidas como resultado del recubrimiento multicapa en todo el perímetro por ambas caras.",
+ "causas_sistemicas": "Ausencia de procedimientos elaborados para la gestión de la documentación de registro de todo el proceso tecnológico de producción de los juegos de ruedas; ausencia de disposiciones legales que impidan la libertad en la organización de la supervisión sobre las actuaciones del subcontratista; ausencia de disposiciones legales en materia de responsabilidad, independencia y obligaciones de los comisarios de recepción.",
+ "recomendaciones": [
+  "A los Talleres de Reparación de Locomotoras Eléctricas de Gliwice (ZNLE): precisar el contenido del pedido en cuanto a la descripción de los requisitos necesarios para llevar a cabo el tratamiento tecnológico de los ejes, garantizar la supervisión comisarial y proteger los ejes frente a daños mecánicos durante el transporte entre plantas.",
+  "Elaborar un reglamento que determine el procedimiento para la realización de inspecciones técnicas de los vehículos de tracción y las cualificaciones de los trabajadores responsables.",
+  "Elaborar un proyecto de Ley sobre los requisitos, obligaciones e independencia de los comisarios de recepción.",
+  "Elaborar un anexo al Reglamento del Ministro de Infraestructura sobre la explotación de vehículos de tracción en cuanto al modo de realizar reparaciones de los juegos de ruedas.",
+  "ZNLE Gliwice: sustitución progresiva de los juegos de ruedas de las locomotoras EP09 por juegos nuevos con documentación completa (certificados de ensayos ultrasónicos, magnéticos y de material).",
+  "El diseñador: análisis y ensayos para determinar la idoneidad del material y parámetros constructivos de los ejes para garantizar la seguridad de circulación.",
+  "PKP Intercity S.A.: actualizar la documentación de mantenimiento de las locomotoras EP09, solicitar nuevo certificado de tipo ante la UTK e iniciar la explotación supervisada.",
+  "PKP IC S.A.: reforzar la supervisión del cumplimiento de los plazos de mantenimiento de las locomotoras EP09.",
+  "Designar al sujeto responsable del proyecto constructivo de la serie EP09, responsable de autorizar todos los cambios constructivos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2009-08-04",
+ "titulo_erail": "Train derailment, 04/08/2009, Line No 001 Warszawa - Katowice, section Bedzin -Sosnowiec, double-track electrified line, kilometer point 306,540 (Poland)",
+ "ubicacion_erail": "Line No 001 Warszawa - Katowice, section Bedzin -Sosnowiec, double-track electrified line, kilometer point 306,540",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

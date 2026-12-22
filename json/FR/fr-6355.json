@@ -1,0 +1,52 @@
+{
+ "id": "fr-6355",
+ "pais": "FR",
+ "erail_id": "FR-6355",
+ "md_es": "md-es/FR/2020/FR-6355 - Rapport_BEATT_2020_07 - Corbonod.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2020-07",
+ "titulo": "Descarrilamiento de un tren de mercancías de transporte de agua mineral en Corbonod (Ain), Francia, el 17/09/2020",
+ "fecha_suceso": "2020-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pyrimont-Chanay",
+  "provincia": "Ain",
+  "pk": "123,79",
+  "linea": null,
+  "texto": "Antigua estación de Pyrimont-Chanay, PK 123,79, señal C46 correspondiente al Km 37,8 del registro ATESS"
+ },
+ "entidades": [
+  "RegioRail",
+  "SNCF Voyageurs",
+  "AFWP",
+  "IPU",
+  "TOUAX"
+ ],
+ "resumen": "El 17 de septiembre de 2020, el tren de mercancías 61534 transportaba agua mineral Evian desde Publier (Haute-Savoie) hacia el Reino Unido bajo certificado de RegioRail. Al pasar por la antigua estación de Pyrimont-Chanay a las 13:37, descarriló el primer eje del quinto vagón debido a la rotura de una punta de eje causada por el sobrecalentamiento del rodamiento, originado por el desenroscado de los tornillos de montaje. El eje giró, dañó la vía durante 2,6 km y provocó un inicio de incendio extinguido por bomberos.",
+ "causa_directa": "Rotura de una punta de eje por sobrecalentamiento a alta temperatura debida al bloqueo del rodamiento, causado a su vez por el desenroscado de los tornillos de montaje del rodamiento, evidenciado por la trepanación de la tapa de la caja del rodamiento.",
+ "causas_sistemicas": "Cuatro factores de riesgo identificados: calidad de las operaciones de montaje de ejes durante el mantenimiento y su trazabilidad; elección y eficacia de las placas de frenado de tornillos; inexistencia de signo premonitorio del desenroscado de tornillos antes de una fase avanzada; calidad de la inspección de cajas de eje durante la preparación de salida de trenes.",
+ "recomendaciones": [
+  "R1 – Dirigida al AFWP y al IPU: Establecer un estado del arte de las operaciones de montaje de la tapa del muñón en el taller, con vistas a mejorar el procedimiento de explotación, el control y la trazabilidad, y garantizar una pretensión duradera de los tornillos de la tapa.",
+  "R2 – Dirigida a SNCF Voyageurs: Garantizar la completitud de la retroalimentación sobre el uso de las placas de freno modelo «SNCF» para vagones, integrando los eventos recopilados por el AFWP. En caso de observarse un riesgo, decidir las acciones para cubrirlo.",
+  "R3 – Dirigida al AFWP: Investigar la retroalimentación de los miembros del AFWP sobre las placas de freno tipo «SNCF». Si los riesgos se confirman y tras el examen de los elementos aportados por SNCF Voyageurs, decidir una solicitud de corrección de la norma VPI relativa a esta placa de freno.",
+  "Invitación a todas las empresas ferroviarias de mercancías: Utilizar la retroalimentación de este accidente para sensibilizar, en la formación inicial y continua, al personal encargado del reconocimiento de aptitud para el transporte sobre la importancia de las verificaciones de los componentes de seguridad, incluido el tren de rodaje.",
+  "Invitación a todas las entidades encargadas del mantenimiento: Considerar, cuando se produzca un incidente de defecto de apriete de la tapa del muñón, el refuerzo de las operaciones de vigilancia de su flota identificada como en riesgo."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-09-17",
+ "titulo_erail": "Train derailment, 17/9/2020, Corbonod",
+ "ubicacion_erail": "Corbonod",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.9630561,
+ "lng": 5.8313668,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Seyssel - Corbonod",
+ "estacion": "Seyssel - Corbonod"
+}

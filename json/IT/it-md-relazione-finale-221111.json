@@ -1,0 +1,43 @@
+{
+ "id": "it-md-relazione-finale-221111",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/RELAZIONE_finale-221111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren regional 3793 por colapso del viaducto sobre el arroyo Cancello en el tramo PM Feroleto – Marcellinara",
+ "fecha_suceso": "2011-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Catanzaro",
+  "pk": "20+266",
+  "linea": "PM Feroleto – Marcellinara",
+  "texto": "Km 20+266, inmediatamente después de cruzar el viaducto sobre el arroyo Cancello, sentido de circulación smt"
+ },
+ "entidades": [
+  "Trenitalia SpA",
+  "RFI SpA"
+ ],
+ "resumen": "El 22 de noviembre de 2011, el tren regional 3793 de Trenitalia, circulado con el automotor Aln 668 1059 y a bordo de 19 personas, transitaba por el tramo entre PM Feroleto y Marcellinara cuando, al cruzar el viaducto sobre el arroyo Cancello (km 20+266), se produjo el colapso estructural del puente y el consiguiente desalineamiento de la vía. El automotor descarriló y se detuvo en el terraplén situado aguas abajo del puente, inclinándose unos 45 grados. La tripulación evacuó a los pasajeros hacia la cercana galería Cancello debido a las adversas condiciones meteorológicas. Diez pasajeros fueron transportados al hospital de Lamezia Terme para pruebas diagnósticas.",
+ "causa_directa": "Colapso estructural del puente sobre el arroyo Cancello y consiguiente desalineamiento e inhabilitación de la infraestructura ferroviaria.",
+ "causas_sistemicas": "Evaluación inadecuada del fenómeno y estimación superficial de la gravedad de las condiciones de la infraestructura por parte de los organismos competentes; inadecuación de las intervenciones realizadas tanto en celeridad como en aspecto técnico; posible extracción no autorizada de áridos del cauce que facilitó la degradación; derrumbe del puente viario aguas abajo sin retirada de escombros ni restauración de obras de defensa hidráulica; carencia en los protocolos comunicativos respecto a la alerta meteorológica; complejidad normativa y falta de un sistema integrado de controles eficaz; ausencia de acciones preventivas del gestor pese a numerosos indicios premonitorios.",
+ "recomendaciones": [
+  "A la ANSF: verificar en sus procedimientos de auditoría la aplicación de los reglamentos para los servicios de vigilancia y visitas de control a construcciones ferroviarias, y sensibilizar al Gestor de la Infraestructura sobre la importancia de la actividad preventiva y de monitorización.",
+  "A la ANSF: establecer procedimientos de calidad para sensibilizar sobre la prevención y vigilancia, especialmente en verificaciones de estabilidad de obras de arte, evitando delegar dicha tarea en sujetos terceros externos.",
+  "A la ANSF: realizar verificaciones y controles sobre la eficacia de los protocolos comunicativos puestos en marcha por RFI SpA para que las comunicaciones de alarma lleguen oportunamente a su destino.",
+  "A la ANSF: sensibilizar a RFI SpA para que realice un análisis del riesgo asociado a peligros naturales (inundaciones, deslizamientos, erosiones, hundimientos) en puntos singulares de la red, con el fin de preparar un plan de instalación de sensores de alarma."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

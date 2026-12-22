@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-230606-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-230606-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0027/2006",
+ "titulo": "Arrollamiento de peatón en plena vía entre Cornellá y Hospitalet, línea Tarragona-Barcelona-Francia (Barcelona)",
+ "fecha_suceso": "2006-06-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Cornellá",
+  "provincia": "Barcelona",
+  "pk": "92,700",
+  "linea": "Tarragona-Barcelona-Francia",
+  "texto": "Plena vía, vía II, a la altura de las agujas de salida de la estación de Cornellá, dirección Barcelona, tramo curvo a lo largo del núcleo urbano de Cornellá"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "El 23 de junio de 2006 a las 23:29, el tren Cercanías nº 39262 de Renfe, compuesto por la locomotora 447182 y material vacío, circulando por vía II desde Cornellá dirección Barcelona, arrolló a un varón de 17 años que transitaba indebidamente por la vía junto a otro companion. La víctima fue golpeada por el tope del lado derecho del tren y proyectada hacia el terraplén, falleciendo tras su ingreso en el Hospital Príncipes de España de Bellvitge. El maquinista hizo uso inmediato del freno de emergencia pero no pudo evitar el golpe. Se produjeron retrasos acumulados de 45 minutos en dos trenes de Cercanías y 17 minutos en un tren de mercancías.",
+ "causa_directa": "Imprudencia por tránsito indebido de la víctima por la vía férrea. La persona no libró el galibo de la vía II y fue golpeada por el tope del lado derecho del tren, sin poder el maquinista evitarlo por la distancia necesaria para frenar y las deficientes condiciones de visibilidad (curva a izquierdas y de noche).",
+ "causas_sistemicas": "La zona discurre por el núcleo urbano de Cornellá con tráfico medio de 145 trenes/día, con densa vegetación y un paso inferior peatonal cercano, pero sin una permeabilidad completa del trazado. Presuntamente la víctima y un grupo de amigos cruzaron las vías para dirigirse a unas instalaciones deportivas durante la verbena de San Juan.",
+ "recomendaciones": [
+  "Se estima conveniente impulsar campañas de concienciación a la población sobre el peligro que supone cruzar las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Ministerio de Fomento ha iniciado en Cornellá las obras de construcción de un viaducto ferroviario que permeabilizará completamente esta zona, por lo que no se estiman otras recomendaciones adicionales.",
+ "fecha": "2006-06-23",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

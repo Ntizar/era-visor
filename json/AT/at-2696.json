@@ -1,0 +1,41 @@
+{
+ "id": "at-2696",
+ "pais": "AT",
+ "erail_id": "AT-2696",
+ "md_es": "md-es/AT/2012/20130830_SUB_SCH_EUB_795.323_2012_14042012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.323-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión entre un tren de mercancías y una maniobra en una estación de Austria el 14 de abril de 2012",
+ "fecha_suceso": "2012-04-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Austria",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación del IM; la maniobra en empuje hacia el oeste rebasó una señal principal que indicaba parada y se situó en la ruta de entrada del tren de mercancías entrante"
+ },
+ "entidades": [
+  "IM (Infrastruktur Manager / Administrador de infraestructura)",
+  "EIU (empresa ferroviaria de transporte)",
+  "FU (empresa ajena)"
+ ],
+ "resumen": "El 14 de abril de 2012, durante una maniobra en empuje con un tren de trabajo, el equipo de maniobras de una empresa ajena (EIU/FU) rebasó una señal principal que indicaba parada, situándose en la ruta de entrada de un tren de mercancías entrante. Aproximadamente 50 metros antes de un desvío en dicha ruta, se detectó la entrada del tren de mercancías, pero no fue posible detener la maniobra a tiempo y se produjo la colisión a unos 15 km/h. La locomotora del tren de mercancías descarriló parcialmente y hubo separación entre vagones. No hubo heridos, pero los daños materiales fueron considerables (aprox. 530.000 €).",
+ "causa_directa": "El rebasamiento de la señal principal que indicaba parada por parte de la maniobra en empuje, situándose en la ruta de entrada del tren de mercancías entrante.",
+ "causas_sistemicas": "Conocimiento insuficiente del lugar por parte del personal de la EIU: la formación sobre el conocimiento del lugar se perdió al no haber realizado maniobras en la estación durante más de 12 meses y se readquirió el mismo día del servicio, lo que constituyó un nivel bajo de capacitación que no tuvo plenamente en cuenta el tamaño de la estación ni las señales fijas y disposiciones relevantes.",
+ "recomendaciones": [
+  "Dirigida al IM: La instrucción para la adquisición y readquisición del conocimiento del lugar para las tripulaciones de maniobras debería realizarse únicamente por parte de una empresa ferroviaria en colaboración con la empresa de infraestructura ferroviaria, garantizando que se tenga en cuenta el tamaño de la instalación operativa y sus particularidades. Deberían ser preceptivas visitas y un turno de servicio bajo la dirección de personal con conocimiento del lugar de una empresa ferroviaria. Se recomienda revisar y adaptar las disposiciones del Reglamento de explotación del IM, Adenda 16, sobre el conocimiento del lugar de las tripulaciones de maniobras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-04-14",
+ "titulo_erail": "Trains collision, 14/04/2012, IM Bahnhof (Austria)",
+ "ubicacion_erail": "IM Bahnhof",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

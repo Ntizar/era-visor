@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-291108-310309-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-291108-310309-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0066/2008",
+ "titulo": "Arrollamiento de un operario por tren de mercancías en la estación de Tembleque (Toledo)",
+ "fecha_suceso": "2008-11-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Tembleque",
+  "provincia": "Toledo",
+  "pk": "101,270",
+  "linea": "300 Madrid Chamartín - Valencia Nord",
+  "texto": "PK 101,270, vía I (impar), sentido Madrid, tramo Castillejo Añover - Villacañas (trayecto Tembleque-El Romeral)"
+ },
+ "entidades": [
+  "Continental Rail",
+  "Adif",
+  "Comsa"
+ ],
+ "resumen": "El 29 de noviembre de 2008 a las 3:00 h, el tren de mercancías 97401 de Continental Rail arrolló mortalmente a un operario de la empresa Comsa que participaba en trabajos de desguarnecido de la vía en la estación de Tembleque. La víctima cruzó la vía I, donde circulaba el tren con limitación de 60 km/h, al amparo de la Consigna Serie B nº 11 que suspendía la circulación por la vía II para los trabajos. El maquinista advirtió la presencia del operario saliendo entre la maquinaria, utilizó el silbato y el freno de emergencia, pero no pudo evitar el arrollamiento. El operario falleció en el acto.",
+ "causa_directa": "La invasión del gálibo de la vía por parte de la víctima en el momento en que pasaba el tren.",
+ "causas_sistemicas": "Los trabajos ruidosos pudieron impedir que la víctima escuchara el aviso de llegada del tren por radioteléfono. La gran cantidad de focos desplegados para los trabajos nocturnos pudo dificultar que el operario viera la luz de la locomotora.",
+ "recomendaciones": [
+  "66/08-1: Se recomienda a los Administradores de infraestructuras de la Red ferroviaria de interés general el establecimiento de procedimientos necesarios, o el análisis de los mismos si existen, tanto para la elaboración de los estudios y planes de salud y seguridad en obras ferroviarias, como para la autorización de los trabajos y la vigilancia de los mismos durante su ejecución, con la finalidad de minimizar los riesgos para las personas y la circulación ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

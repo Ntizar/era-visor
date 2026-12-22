@@ -1,0 +1,46 @@
+{
+ "id": "it-2431",
+ "pais": "IT",
+ "erail_id": "IT-2431",
+ "md_es": "md-es/IT/2013/Relazione_d'inchiesta_sull'incidente_di_SESTO_SAN_GIOVANNI_del_31_05_2013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Atropello mortal de un técnico RFI en la Estación Ferroviaria de Sesto San Giovanni (Milán) durante maniobra de tren regional",
+ "fecha_suceso": "2013-05-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sesto San Giovanni",
+  "provincia": "Milán",
+  "pk": null,
+  "linea": "Milán – Chiasso",
+  "texto": "Vía V de la Estación Ferroviaria de Sesto San Giovanni, tramo Milán – Chiasso, línea electrificada de doble vía"
+ },
+ "entidades": [
+  "TreNord",
+  "Rete Ferroviaria Italiana"
+ ],
+ "resumen": "El 31 de mayo de 2013, en la Estación Ferroviaria de Sesto San Giovanni (Milán), el tren regional de pasajeros TreNord n.º 10623 atropelló mortalmente a un Técnico de Rete Ferroviaria Italiana durante las maniobras de encaminamiento desde la Vía VIII a la Vía V. El Personal de Conducción ejecutó la maniobra en marcha atrás sin realizar el cambio del panel de maniobras ni contar con un agente a la cola del tren que comandara el movimiento. La víctima fue hallada tendida en la Vía V y el personal médico constató su fallecimiento a las 13:35.",
+ "causa_directa": "El Personal de Conducción ejecutó la maniobra de encaminamiento desde la cabina delantera de la locomotora E464-240 sin cambiar el panel de maniobras ni contar con la intervención del maquinista de maniobras, incumpliendo la DEIF n.º 9 de TreNord. Además, el Técnico RFI cruzó indebidamente la Vía V sin cumplir completamente las normativas de seguridad.",
+ "causas_sistemicas": "No se identificaron causas de raíz atribuibles al marco normativo ni al sistema de gestión de seguridad. No se detectaron deficiencias de formación o experiencia en ninguno de los implicados.",
+ "recomendaciones": [
+  "Dirigida a TreNord: mejorar la actividad instructiva e informativa hacia el Personal de Conducción sobre el contenido de las Disposiciones emanadas, estableciendo verificaciones de comprensión normativa tras cada actualización y verificaciones periódicas de mantenimiento de competencias.",
+  "Dirigida al Gestor de Infraestructura (RFI): mejorar la formación del personal encargado del mantenimiento, limitando las actividades exclusivamente al área afectada por la obra y evitando iniciativas laborales personales fuera de dicha área."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-05-31",
+ "titulo_erail": "Accident to persons caused by RS in motion, 31/05/2013, Sesto San Giovanni (Italy)",
+ "ubicacion_erail": "Sesto San Giovanni",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.5409809,
+ "lng": 9.2392278,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sesto San Giovanni",
+ "estacion": "Sesto San Giovanni"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "it-md-it-2013-01-07-arezzo",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2013/IT 2013.01.07 AREZZO.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "93/DGIF/Segr.",
+ "titulo": "Atropellamiento de viajero por tren Regional 3099 entre Arezzo y el Puesto de Movimiento Olmo (Arezzo)",
+ "fecha_suceso": "2013-01-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Arezzo",
+  "provincia": "Arezzo",
+  "pk": "226+200",
+  "linea": "Firenze Roma (línea lenta)",
+  "texto": "Vía impar de la línea lenta Firenze-Roma, entre la estación de Arezzo y el Puesto de Movimiento Olmo (Arezzo)"
+ },
+ "entidades": [
+  "Trenitalia",
+  "PolFer"
+ ],
+ "resumen": "El 7 de enero de 2013, un viajero que iba en el tren IC 592 (Roma-Trieste), detenido en la señal de protección de la estación de Arezzo, se bajó del tren debido a la densa niebla que le hizo creer erróneamente que había llegado a la estación. Al cruzar las vías fue atropellado por el tren Regional 3099, falleciendo como consecuencia del impacto. El incidente se atribuye a la apertura indebida de una puerta del vagón 4 o 5 del IC 592 y al comportamiento incorrecto del viajero, agravado por posibles fallos de mantenimiento en el sistema de bloqueo de la puerta.",
+ "causa_directa": "Dependiendo del vagón por el que bajó el viajero: si fue por la puerta del vagón 5, un problema de mantenimiento impidió el correcto funcionamiento del bloqueo mecánico del operador neumático superior, permitiendo la apertura de la puerta; si fue por la puerta del vagón 4, el comportamiento incorrecto del viajero al abrir la puerta de emergencia y bajarse del tren detenido en vía.",
+ "causas_sistemicas": "Causa indirecta: comportamiento incorrecto del Jefe de Tren (CST) que no respetó lo prescrito en la DEIF 4.4 ni los procedimientos de Trenitalia respecto a la comunicación a viajeros sobre la prohibición de bajarse del tren detenido en vía. Otra causa indirecta: posible falta de aplicación por parte del PdA de los procedimientos de anuncio sonoros definidos por Trenitalia para informar a los viajeros de que el tren estaba detenido en un punto donde está prohibida la bajada. También se señala la desaplicación por parte del personal del procedimiento de verificación de la presencia del plomo en la manilla de emergencia.",
+ "recomendaciones": [
+  "Aplicar carteles explicativos sobre las modalidades de apertura de puertas tanto en condiciones regulares como de emergencia, indicando claramente que tras girar la manilla de emergencia es necesario activar el desbloqueo mecánico con la palanca inferior. Destinatario: Empresa Ferroviaria (Trenitalia).",
+  "Evaluar la eficacia de la formación y mantenimiento de competencias del personal de acompañamiento (PdA), considerando acciones inspectoras dirigidas en fase transitoria dado que no existe grabación de los anuncios sonoros. Destinatario: Empresa Ferroviaria (Trenitalia).",
+  "Mejorar las procedure de mantenimiento de las puertas de acceso de los vagones tipo Z 1, dado que el sistema neumático actual es complejo, las juntas de goma se dañan con frecuencia y algunos componentes solo pueden verificarse desmontando toda la puerta. En alternativa, evaluar la sustitución del operador neumático superior por otros más fiables y sencillos de mantener. Destinatario: Empresa Ferroviaria (Trenitalia).",
+  "Modificar el sistema de aplicación del sello del grifo de bypass, que en su configuración actual resulta manipulable. Destinatario: Empresa Ferroviaria (Trenitalia).",
+  "Ejemplificar una procedimiento fácilmente utilizable que garantice el control de la presencia del plomo en la manilla de emergencia cuando la composición abandona el patio de estacionamiento o el depósito, y aplicarlo de forma puntual. Destinatario: Empresa Ferroviaria (Trenitalia)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 43.4609548,
+ "lng": 11.8754953,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Arezzo",
+ "estacion": "Arezzo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "hu-6162",
+ "pais": "HU",
+ "erail_id": "HU-6162",
+ "md_es": "md-es/HU/2020/HU-6162-Final-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0050-5",
+ "titulo": "Incendio en rodamiento de un coche de pasajeros del tren regional 3330 en la estación de Mende (Hungría)",
+ "fecha_suceso": "2020-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Mende",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Mende, Hungría. El tren regional de pasajeros n.º 3330 circulaba por la vía derecha."
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-START Vasúti Személyszállító Zrt."
+ ],
+ "resumen": "El 15 de enero de 2020, durante la circulación del tren regional de pasajeros n.º 3330 desde Budapest-Keleti, se detectó el sobrecalentamiento de un rodamiento del penúltimo coche (serie 20-05). A su llegada a la estación de Mende, el responsable de tráfico comprobó que salían llamas de 10-15 cm de una de las cajas de rodamiento del bogie trasero del coche 6 y sofocó el fuego con un extintor de polvo. Se retiró el coche implicado. No hubo heridos ni fallecidos; el daño material ascendió a 1.450.893 Ft.",
+ "causa_directa": "El rodamiento probablemente se bloqueó a causa de una rotura por fatiga, cesando la rotación de los elementos rodantes y del anillo interior; la camisa extractora giró sobre el muñón y el anillo interior, y el calor generado por la elevada fricción incendió el lubricante (grasa).",
+ "causas_sistemicas": "El rodamiento había llegado al final de su vida útil por fatiga sin que fuera detectable debido a la naturaleza del sistema de mantenimiento. Existe una recomendación del fabricante (SKF) sobre la vida útil del rodamiento, pero no se ha definido en el sistema de mantenimiento una vida útil esperada ajustada a las condiciones de explotación ni prescripción de sustitución antes del final de dicha vida útil.",
+ "recomendaciones": [
+  "BA2020-0050-5-01: La Organización de Seguridad Ferroviaria recomienda a la MÁV-START Zrt. que introduzca en el sistema de mantenimiento de los coches de viajeros un procedimiento que tenga en cuenta las recomendaciones del fabricante sobre la vida útil de los rodamientos y prescriba la sustitución de los rodamientos antes del final de su vida útil esperada."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-15",
+ "titulo_erail": "Fire in RS, 15-01-20, Mende (Hungary)",
+ "ubicacion_erail": "Mende",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4276893,
+ "lng": 19.44206,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mende",
+ "estacion": "Mende"
+}

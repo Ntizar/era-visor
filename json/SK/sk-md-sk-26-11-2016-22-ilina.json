@@ -1,0 +1,43 @@
+{
+ "id": "sk-md-sk-26-11-2016-22-ilina",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2016/SK 26.11.2016 22_Å½ilina.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07082/2017/SŽDD/11761",
+ "titulo": "Descarrilamiento del tren Os 4472 ZSSK en la estación ŽST Žilina por rotura del ala curvada del desvío n.º 109XA",
+ "fecha_suceso": "2016-11-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "ŽST Žilina",
+  "provincia": null,
+  "pk": "337,389",
+  "linea": "106D Žilina – Čadca – Mosty u Jablunkova (CZ)",
+  "texto": "Desvío n.º 109XA, ala izquierda curvada a la derecha en sentido de marcha del tren"
+ },
+ "entidades": [
+  "Ferrocarriles de la República Eslovaca (ŽSR)",
+  "Compañía Ferroviaria de Eslovaquia, S.A. (ZSSK)"
+ ],
+ "resumen": "El 26.11.2016 a las 13:49 h, durante la circulación del tren Os 4472 ZSSK en la estación ŽST Žilina, se produjo el descarrilamiento de todos los ejes de la locomotora y cuatro coches en el desvío n.º 109XA (pk 337,389). El descarrilamiento fue causado por la rotura frágil súbita del ala izquierda curvada del desvío. Se produjeron daños en el material rodante y en la infraestructura ferroviaria gestionada por ŽSR OR Žilina. La circulación quedó interrumpida en varios desvíos hasta las 22:55 h, con retrasos significativos y supresión de 11 trenes de pasajeros. El daño total provisional estimado fue de 77 351,97 €.",
+ "causa_directa": "Fractura frágil repentina del lengüeto izquierdo curvado del cambio de agujas n.º 109XA, probablemente provocada por el efecto dinámico adverso repentino del paso de un vehículo ŽKV no detectado en la zona más desfavorable de dicha lengüeta (parte de resorte), fallo técnico, rotura del carril en el cambio de agujas.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "ŽSR examinará las posibilidades de aumentar la frecuencia del control no destructivo de carriles, corazones y lengüetos de los desvíos, teniendo en cuenta su antigüedad y densidad de corrientes de carga, para detectar fracturas o defectos y prevenir accidentes.",
+  "ŽSR examinará las posibilidades de crear un análisis de las causas de las fracturas de carriles, corazones y lengüetos de los desvíos, considerando duración de uso, densidad de corrientes de carga y relaciones con fabricante y otras fracturas del mismo suministro, para prevenir accidentes graves como descarrilamientos o colisiones.",
+  "La Autoridad de Transporte (NSA) examinará la cooperación con otros NSA en la evaluación de la política y sistema de gestión de seguridad en otros gestores de infraestructura, con el objetivo de prevenir fracturas de vía mediante detección temprana de deficiencias.",
+  "Notificar el cumplimiento de las tareas asignadas al MDV SR antes del 30.6.2017."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-11-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

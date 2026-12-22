@@ -1,0 +1,48 @@
+{
+ "id": "pt-md-despacho-22082008",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2008/Despacho-22082008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Procº 7.13.14.1.3-204/07",
+ "titulo": "Descarrilamiento del tren Cº6202 en el PK 20,400 de la Línea del Tua (Portugal), 22 de agosto de 2008",
+ "fecha_suceso": "2008-08-22",
+ "tipo_informe": "relacion",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "20,400",
+  "linea": "Línea del Tua",
+  "texto": "PK 20,400 de la Línea del Tua"
+ },
+ "entidades": [
+  "GISAF",
+  "REFER",
+  "IMTT",
+  "CP",
+  "Metro de Mirandela",
+  "FEUP"
+ ],
+ "resumen": "El 22 de agosto de 2008 se produjo el descarrilamiento del tren Cº6202 en el PK 20,400 de la Línea del Tua, Portugal. El GISAF emitió un informe preliminar que fue objeto de diversos despachos por parte del Ministro de Obras Públicas y la Secretaria de Estado de Transportes, quienes exigieron una investigación más rigurosa con la intervención de especialistas independientes de la Universidad de Oporto (FEUP). Se cuestionó la compatibilidad del material rodante con las características del trazado y si los defectos de la vía fueron causa directa o solo contributiva del descarrilamiento.",
+ "causa_directa": null,
+ "causas_sistemicas": "Se cuestiona la posible incompatibilidad entre el material rodante y las características geométricas del trazado; la posibilidad de que el comportamiento de la suspensión del vehículo haya excedido sus capacidades; y la falta de verificación del estado de la vía según estándares de seguridad exigibles.",
+ "recomendaciones": [
+  "Al GISAF: recurrir a todos los medios y órganos especializados necesarios para la investigación conforme a la legislación vigente",
+  "A la Comisión Técnica de Investigación: solicitar la intervención especializada del Departamento competente de la FEUP sobre el estado de la vía y la adecuación del material rodante",
+  "Al GISAF: verificar la compatibilidad del material rodante con las características del trazado y demostrar cabalmente que los defectos de la vía son causa directa del descarrilamiento",
+  "Al GISAF: descartar que el funcionamiento del vehículo (suspensión) haya excedido sus capacidades frente a las condiciones de circulación existentes",
+  "A la Comisión Técnica de Investigación: cumplir el plazo de 30 días fijado para elaborar el Informe Final concluyente"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Documento de correspondencia administrativa entre el MOPTC, la SET y el GISAF. No es un informe técnico de accidente propiamente dicho, sino una serie de despachos y oficios sobre el informe preliminar emitido por el GISAF.",
+ "fecha": "2008-08-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

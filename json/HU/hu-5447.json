@@ -1,0 +1,43 @@
+{
+ "id": "hu-5447",
+ "pais": "HU",
+ "erail_id": "HU-5447",
+ "md_es": "md-es/HU/2016/HU 03.11.2016 2016-1219-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-1219-5",
+ "titulo": "Descarrilamiento de un vagón de tren de mercancías en el desvío 3 de la estación de Kétegyháza (Hungría)",
+ "fecha_suceso": "2016-11-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kétegyháza",
+  "provincia": null,
+  "pk": "1024+96",
+  "linea": "120 Budapest – Békéscsaba – Lőkösháza – Ordealu",
+  "texto": "Desvío de enlace n.º 3, extremo B, salida de la vía 5 de la estación de Kétegyháza"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "FOXRAIL Zrt."
+ ],
+ "resumen": "El tren de mercancías n.º 49491-2 salió de la vía 5 de la estación de Kétegyháza con destino a Lőkösháza. El vagón 24 descarriló en el desvío de enlace n.º 3 con un eje, a unos 25-27 km/h. El maquinista no percibió el descarrilamiento y continuó hasta que el operador de desvíos detectó chispas y circulación anómala, informando al agente de circulación que detuvo el tren. No hubo lesiones personales, pero se dañaron la infraestructura y los vehículos afectados.",
+ "causa_directa": "La combinación de un ensanchamiento significativo de la anchura de vía antes del desvío (que desaparecía bruscamente generando fuerza lateral), rieles de corazón y aguja desgastados, y la rodadura asimétrica del vagón con plato de giro oxidado y sin lubricación provocó que el vagón saltara sobre los rieles desgastados y descarrilara.",
+ "causas_sistemicas": "Defecto de mantenimiento en la infraestructura (ensanchamiento de vía fuera de límites y rieles desgastados) y falta de mantenimiento del material rodante (plato de giro oxidado, sin lubricación, topes laterales corroídos).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-11-03",
+ "titulo_erail": "Train derailment, 03-11-16, Kétegyháza (Hungary)",
+ "ubicacion_erail": "Kétegyháza",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5325471,
+ "lng": 21.1721021,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kétegyháza",
+ "estacion": "Kétegyháza"
+}

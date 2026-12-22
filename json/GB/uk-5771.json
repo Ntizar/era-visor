@@ -1,0 +1,50 @@
+{
+ "id": "uk-5771",
+ "pais": "GB",
+ "erail_id": "UK-5771",
+ "md_es": "md-es/UK/2018/UK 07.09.2018 R032019_190501_Elstree___Borehamwood.md",
+ "modelo": "qwen4-max",
+ "expediente": "03/2019",
+ "titulo": "Atrapamiento y arrastre de un perro por la correa en las puertas de un tren en partida en Elstree & Borehamwood",
+ "fecha_suceso": "2018-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Elstree & Borehamwood",
+  "provincia": null,
+  "pk": null,
+  "linea": "Midland Main Line (ruta Thameslink)",
+  "texto": "Andén 1, que sirve a la línea lenta up (sentido Londres); estación situada a 12 millas y 770 yardas (20 km) al norte del punto de referencia de London St Pancras"
+ },
+ "entidades": [
+  "Govia Thameslink Railway (GTR)",
+  "Rail Delivery Group (RDG)",
+  "RSSB",
+  "Office of Rail and Road (ORR)"
+ ],
+ "resumen": "Sobre las 14:03 horas del 7 de septiembre de 2018, una pasajera que intentaba subir a un tren de la clase 700 en la estación de Elstree & Borehamwood quedó en el andén junto con su perro cuando las puertas se cerraron atrapando la correa del animal. El tren partió, arrastrando al perro fuera del andén hacia el hueco entre el andén y el tren, causándole lesiones mortales. La pasajera no sufrió heridas físicas, pero quedó muy consternada; en circunstancias ligeramente distintas podría haber quedado atrapada por la larga bufanda que llevaba. El tren se expedía mediante Operación Solo por Maquinista (DOO), con el maquinista observando el lateral del tren y el borde del andén a través del CCTV de cabina. El sistema de detección de obstáculos de las puertas no era capaz de detectar objetos finos como la correa, por lo que el enclavamiento de tracción permitió la partida.",
+ "causa_directa": "El tren partió mientras la pasajera intentaba subir con su perro y su ayuda para la marcha; el maquinista no era consciente de la presencia de la pasajera y el perro al cerrar las puertas ni al expedir el tren.",
+ "causas_sistemicas": "El sistema de enclavamiento de tracción permitió la partida con la correa atrapada porque el diseño de la detección de obstáculos de las puertas no detecta objetos finos. El sistema de gestión de competencias de los maquinistas de GTR no incluía la supervisión de si el tiempo dedicado por los maquinistas a las comprobaciones finales de seguridad del tren era suficiente.",
+ "recomendaciones": [
+  "Govia Thameslink Railway (GTR): elaborar orientación adecuada para los maquinistas sobre el tiempo necesario para observar con seguridad la interfaz andén-tren antes de cerrar las puertas y en la comprobación final de seguridad tras el cierre (variable según longitud del tren, densidad de pasajeros, etc.).",
+  "Govia Thameslink Railway (GTR): mejorar el sistema de gestión de la competencia de los maquinistas implantando un procedimiento de supervisión rutinaria de la seguridad de la expedición (observación directa del proceso y tiempos antes/después del cierre de puertas, análisis de datos del OTDR y de imágenes de CCTV de estación y del tren) con medidas correctivas cuando sea necesario; aplicable también a otras empresas operadoras.",
+  "Rail Delivery Group (RDG), en colaboración con RSSB: encargar investigación sobre formas prácticas de mejorar la detección de pasajeros y equipajes atrapados o en riesgo de quedar atrapados en las puertas durante la expedición, evaluando normas y especificaciones actuales, investigaciones recientes, mejoras en haces de luz y detección de obstáculos, y sistemas de reconocimiento de imágenes.",
+  "Rail Delivery Group (RDG) y RSSB: registrar y difundir los hallazgos de dicha investigación a los Comités de Normas pertinentes y grupos de la industria para su incorporación en normas y especificaciones futuras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Punto de aprendizaje: el personal implicado en accidentes debe ser sometido de forma inmediata a pruebas de drogas o alcohol conforme a procedimientos definidos; en este caso no se realizaron al maquinista, contrariamente a los procesos de GTR para la gestión de incidentes operativos. Recomendación previa relacionada: informe RAIB 14/2018 (Notting Hill Gate), Recomendación 1 a London Underground sobre detección de objetos pequeños en puertas, aún sin respuesta formal según la ORR. Acciones ya adoptadas: GTR usa registros del OTDR para evaluar los tiempos del proceso de expedición; RSSB desarrolla indicadores automáticos de competencia del maquinista basados en el análisis automatizado del OTDR.",
+ "fecha": "2018-09-07",
+ "titulo_erail": "Accident to persons caused by RS in motion, 07-09-18, Elstree & Borehamwood station (United Kingdom)",
+ "ubicacion_erail": "Elstree & Borehamwood station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.6516407,
+ "lng": -0.2789186,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Elstree & Borehamwood",
+ "estacion": "Elstree & Borehamwood"
+}

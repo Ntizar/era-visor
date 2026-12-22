@@ -1,0 +1,52 @@
+{
+ "id": "at-1100",
+ "pais": "AT",
+ "erail_id": "AT-1100",
+ "md_es": "md-es/AT/2007/Vorfallanzeige_2007-04-04_Entgleisung_Z_45902_Schaerding.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.057-II/BAV/UUB/SCH/2007",
+ "titulo": "Descarrilamiento del tren de mercancías 45902 entre Taufkirchen an der Pram y Schärding (Austria)",
+ "fecha_suceso": "2007-04-04",
+ "tipo_informe": "otro",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Taufkirchen an der Pram",
+  "provincia": null,
+  "pk": "59,822",
+  "linea": "ÖBB 20501 (Wels Hbf – frontera estatal cerca de Wernstein (Passau))",
+  "texto": "Entre la Bf Taufkirchen an der Pram y la Bf Schärding, vía 2, km 59,822, en dirección a Schärding"
+ },
+ "entidades": [
+  "ÖBB Rail Cargo Austria AG",
+  "ÖBB Infrastruktur AG",
+  "ÖBB Traktion GmbH",
+  "ÖBB Technische Services GmbH",
+  "MÁV Cargo ZRt."
+ ],
+ "resumen": "El 4 de abril de 2007, el tren de mercancías Z 45902 (628 m, 1368 t) descarriló entre las estaciones Taufkirchen an der Pram y Schärding en la línea ÖBB 20501. El sistema HOA detectó un sobrecalentamiento de rodamiento a 138 °C en el eje 28 (6.º vagón), lo que provocó un frenado forzoso tras la separación de la línea de aire entre los vagones 6 y 7. Descarrilaron los vagones del 6 al 11 debido a la fusión del muñón de eje por sobrecalentamiento del cojinete. No hubo heridos ni fallecidos; quedaron dañados unos 1,6 km de vía y seis vagones.",
+ "causa_directa": "La rotura de un remache de acero de la jaula de latón remachada del rodamiento oscilante exterior del cojinete de eje 4L del sexto vagón provocó la destrucción del rodamiento, el sobrecalentamiento y la fusión del brazo del eje, causando el descarrilamiento.",
+ "causas_sistemicas": "Las jaulas de latón remachadas en acero son más propensas a roturas en líneas con alta rigidez de balasto (vía en placa en túneles). Además, no se aplicó coeficiente de corrección κ para trenes de mercancías de longitud >500 m en el cálculo de frenado, y el factor aplicado para vagones en modo «G» (0,8 según ÖBB DB 610) difiere del recomendado por UIC 544-1 (0,75).",
+ "recomendaciones": [
+  "Sustituir en los rodamientos de ejes con jaulas de latón remachadas en acero las jaulas por jaulas de material plástico durante la revisión del rodamiento. Dirigida a: Propietario del vehículo.",
+  "Examinar si es necesaria una base normativa para considerar el coeficiente de corrección κ (factor kappa según UIC 544-1) en la determinación de centésimas de frenado para trenes de mercancías con longitudes >500 m. Dirigida a: IM.",
+  "Comprobar si la base normativa para la evaluación de vagones en modo de frenado «G» debe realizarse con el factor 0,75 de UIC 544-1 en lugar del factor 0,8 actualmente aplicado según ÖBB DB 610. Dirigida a: IM.",
+  "Comprobar si la instrucción de proceso HOA/FOA/SOA debe someterse a una autorización administrativa. Dirigida a: Autoridad nacional de seguridad ferroviaria.",
+  "Comprobar hasta cuándo puede realizarse la comunicación al maquinista sobre rodamientos calientes mediante un mensaje electrónico al tren (p. ej., GSM-R). Dirigida a: IM."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La investigación fue reabierta a solicitud de la ERA relativa a daños en rodamientos de ejes. Originalmente se concluyó sin informe de investigación al ser la causa inequívoca. Se cierra con notificación de incidente conforme al UUG § 9.",
+ "fecha": "2007-04-04",
+ "titulo_erail": "Train derailment, 04/04/2007, ÖBB-Strecke 20501 von Wels Hbf nach Staatsgrenze nächst Wernstein (Passau), zwischen Bf Taufkirchen a. d. Pram und Bf Schärding. // ÖBB-Line 20501 from station Wels Mainstation to boarder next Wernstein (Station Passau - DE), beetween station Taufkirchen (Austria)",
+ "ubicacion_erail": "ÖBB-Strecke 20501 von Wels Hbf nach Staatsgrenze nächst Wernstein (Passau), zwischen Bf Taufkirchen a. d. Pram und Bf Schärding. // ÖBB-Line 20501 from station Wels Mainstation to boarder next Wernstein (Station Passau - DE), beetween station Taufkirchen",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.4069443,
+ "lng": 13.5222928,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Taufkirchen an der Pram",
+ "estacion": "Taufkirchen an der Pram"
+}

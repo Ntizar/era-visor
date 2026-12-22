@@ -1,0 +1,40 @@
+{
+ "id": "no-2629",
+ "pais": "NO",
+ "erail_id": "NO-2629",
+ "md_es": "md-es/NO/2013/NO 01.08.2013 2014_05_Enebekk.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2014/05",
+ "titulo": "Colisión entre un tren y un automóvil en el paso a nivel de Enebekk en la línea oeste de Østfoldbanen, 1 de agosto de 2013",
+ "fecha_suceso": "2013-08-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "8009",
+  "linea": "Línea oeste de Østfoldbanen",
+  "texto": "Paso a nivel de Enebekk, entre Råde y Fredrikstad, fv. 359 Enebekkveien cruzando la línea"
+ },
+ "entidades": [
+  "NSB AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 1 de agosto de 2013, el tren de pasajeros 123 embistió un automóvil que había quedado atrapado entre las barreras del paso a nivel de Enebekk en la línea oeste de Østfoldbanen. El conductor del automóvil logró salir antes del impacto, pero resultó levemente herido al ser alcanzado por su propio vehículo empujado por el tren. El sistema de protección del paso a nivel funcionó correctamente, pero no detectó el objeto atrapado entre las barreras. El maquinista percibió el vehículo y aplicó el frenado de emergencia, pero la colisión no pudo evitarse.",
+ "causa_directa": "Un automóvil quedó atrapado entre las barreras bajadas del paso a nivel porque el conductor esperaba incorporarse a una vía con prioridad y no retrocedió. El sistema de barreras completas no detectó el objeto atrapado, y el tren recibió señal de vía libre.",
+ "causas_sistemicas": "Los sistemas de barrera completa en los pasos a nivel noruegos no disponen de ningún tipo de detección de objetos entre las barreras; el tren recibe igualmente señal clara aunque haya un vehículo atrapado. La configuración del cruce en T (donde la carretera de menor categoría cruza primero la vía férrea antes de llegar a la vía con prioridad) propició la situación de cola. Las recomendaciones de seguridad emitidas en el informe temático JB 2009/03 no fueron tramitadas por Statens vegvesen, lo que indica falta de coordinación entre sectores.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2014/07T: Se recomienda a la Inspección Ferroviaria Estatal (Statens jernbanetilsyn) que solicite a Jernbaneverket que evalúe sistemas de detección de objetos en pasos a nivel donde exista un riesgo elevado de que los vehículos puedan quedar atrapados entre las barreras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-08-01",
+ "titulo_erail": "Level crossing event, 8/1/2013, Enebekk level crossing, Østfoldbanen western line (Norway)",
+ "ubicacion_erail": "Enebekk level crossing, Østfoldbanen western line",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-070507-191007",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_070507_191007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0029/2007",
+ "titulo": "Arrollamiento de una persona en el paso a nivel de la estación de Algemesí (Valencia)",
+ "fecha_suceso": "2007-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Algemesí",
+  "provincia": "Valencia",
+  "pk": "81,454",
+  "linea": "Línea 300 Madrid Puerta de Atocha – Valencia Nord",
+  "texto": "Paso a nivel clase C con semibarreras enclavadas situado en la estación de Algemesí"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "Una persona, una niña de unos 10 años, resultó arrollada y fallecida al cruzar corriendo el paso a nivel clase C de la estación de Algemesí con las semibarreras bajadas y las señales luminosas y acústicas funcionando. El tren de Larga Distancia 165, operado por Renfe, circulaba a 76 km/h cuando el maquinista detectó a la víctima y accionó el freno de emergencia. La víctima hizo caso omiso de las señales del paso a nivel, de las advertencias del maquinista y del vigilante de seguridad. No se produjeron daños materiales.",
+ "causa_directa": "Invasión por parte de la víctima del gálibo de la vía, haciendo caso omiso de la señalización del paso a nivel y de las advertencias de peligro.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Agilizar los trámites del proyecto de supresión del paso a nivel para realizar la obra a la mayor brevedad posible.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

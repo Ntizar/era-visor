@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-111206-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-111206-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0056/2006",
+ "titulo": "Arrollamiento de un peatón que cruzó las vías en la estación de Vilanova i La Geltrú (Barcelona)",
+ "fecha_suceso": "2006-12-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Vilanova i La Geltrú",
+  "provincia": "Barcelona",
+  "pk": "636,000",
+  "linea": "Madrid-Barcelona",
+  "texto": "Estación de Vilanova i La Geltrú, vía general 2, paso sin parada, sentido Sitges"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe"
+ ],
+ "resumen": "Un varón de 18 años falleció al ser arrollado por el tren de Media Distancia nº 8259 de Renfe (UT 4401512), procedente de San Andreu de Condal con destino Tortosa, que realizaba su paso sin parada por la vía 2 de la estación de Vilanova i La Geltrú a 101 km/h. La víctima intentaba cruzar las vías desde el andén principal en diagonal y en lugar no permitido, invadiendo el gálibo del tren sin percatarse de su llegada. El maquinista detectó a la persona a unos 50-60 m, pitó y accionó el freno de urgencia, deteniéndose al final del andén. Se produjo una interrupción de la circulación durante aproximadamente 82 minutos.",
+ "causa_directa": "La víctima invadió el gálibo del tren 8259 al cruzar las vías por un lugar inadecuado, sin hacer uso del paso inferior peatonal del que disponía la estación, y sin percatarse de la llegada del tren.",
+ "causas_sistemicas": "Los andenes son de tipo alto, lo que dificulta notablemente el cruce de vías. La traza discurre en curva, reduciendo la visibilidad. Existía paso inferior peatonal en buen estado y ascensores de acceso disponibles.",
+ "recomendaciones": [
+  "Impulsar campañas de sensibilización destinadas a la ciudadanía en los medios de comunicación sobre el peligro de cruzar las vías del ferrocarril por lugares no permitidos y reiterando el uso de los pasos inferiores peatonales de las estaciones.",
+  "Reforzar la señalización de prohibición de cruzar las vías en la estación, mediante cartelones y avisos por megafonía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-12-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

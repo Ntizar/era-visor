@@ -1,0 +1,52 @@
+{
+ "id": "uk-322",
+ "pais": "GB",
+ "erail_id": "UK-322",
+ "md_es": "md-es/UK/2007/080522_R122008_Camden_Rd_Tunnel_19072007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "12/2008",
+ "titulo": "División de un tren de mercancías y carrera descontrolada de dos vagones en el túnel de Camden Road, Londres",
+ "fecha_suceso": "2007-07-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "Luton and the North",
+  "texto": "Túnel de Camden Road, cerca de la señal WH204, sentido sur hacia Churchyard Sidings (London St Pancras)"
+ },
+ "entidades": [
+  "Network Rail",
+  "English Welsh & Scottish Railway (EWS)"
+ ],
+ "resumen": "El tren de mercancías 7M59 de EWS se detuvo en la señal WH204 al sur del túnel de Camden Road. Al reanudar la marcha, el acoplamiento de tornillo entre el segundo y tercer vagón desde atrás se rompió, dividiendo el tren. El maquinista no advirtió la división y atribuyó la ausencia de la luz de cola a actos vandálicos. Los dos vagones desprendidos se despacharon cuesta abajo unos 200-300 metros antes de detenerse. No hubo heridos ni daños significativos.",
+ "causa_directa": "La división del tren entre los vagones MAR17704 y MAR17712 cuando comenzó a marchar en pendiente descendente, seguida de la carrera descontrolada de los dos vagones desprendidos debido a que los frenos del vagón MAR17712 perdieron presión y el vagón MAR17725 tenía los reguladores de holgura mal ajustados.",
+ "causas_sistemicas": "El maquinista no cumplió los requisitos del manual de reglas sobre trenes divididos; el estado de los frenos de los vagones era deficiente con fuerza de frenado reducida; el enganche de tornillo falló por material fuera de especificación (más duro de lo debido); procesos de mantenimiento deficientes en la última inspección VIBT; el sistema de gestión de competencias del agente de señales no incluía práctica en condiciones degradadas.",
+ "recomendaciones": [
+  "EWS debe revisar sus procedimientos operativos para exigir a los conductores que lleven la lista TOPS y la utilicen para comprobar la composición del tren tras una aplicación de freno no solicitada.",
+  "Network Rail debe revisar el sistema de gestión de competencias aplicado a los señaleros para mejorar la forma en que se practican y evalúan las acciones en respuesta a accidentes e incidentes.",
+  "EWS debe revisar sus procedimientos para exigir a los controladores de mantenimiento que consideren siempre la posibilidad de un tren dividido al dar consejos tras un informe de aplicación de freno no solicitada.",
+  "EWS debe implantar un proceso para informar a su personal de mantenimiento de que no debe aplicarse calor a componentes forjados como los acoplamientos.",
+  "EWS debe revisar y enmendar sus procesos de mantenimiento del sistema de frenos de los vagones HLA/JHA y HGA para garantizar que se cubren todas las medidas requeridas.",
+  "EWS debe implantar un sistema para monitorizar los incidentes de fallos de acoplamiento por tipo de acoplamiento.",
+  "EWS debe implantar un sistema para analizar los fallos de acoplamiento por tipos individuales e implantar medidas para reducir las divisiones de tren.",
+  "EWS debe revisar sus procedimientos para la conservación de registros de mantenimiento de vagones para garantizar trazabilidad auditable del historial de mantenimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-07-19",
+ "titulo_erail": "Other, 19/07/2007, Camden Road, near St Pancras, London (United Kingdom)",
+ "ubicacion_erail": "Camden Road, near St Pancras, London",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5419777,
+ "lng": -0.1399392,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Camden Road",
+ "estacion": "Camden Road"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "it-5442",
+ "pais": "IT",
+ "erail_id": "IT-5442",
+ "md_es": "md-es/IT/2017/IT 05.06.2017 RELAZIONE inconveniente IC603 Brindisi.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Envío erróneo del tren IC 603 desde Brindisi con destino a Squinzano – Línea Bari–Lecce",
+ "fecha_suceso": "2017-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Brindisi",
+  "provincia": null,
+  "pk": null,
+  "linea": "Bari – Lecce",
+  "texto": "Tramo comprendido entre las estaciones de Brindisi y Squinzano, vía impar"
+ },
+ "entidades": [
+  "RFI S.p.A."
+ ],
+ "resumen": "El 5 de junio de 2017, en la línea Bari–Lecce, tras detectarse una lona en la línea de contacto de la vía par entre Brindisi y Squinzano, se interrumpió dicha vía y se estableció circulación a vía única por la vía impar. El Director de Movimiento de Brindisi, sin haber recibido aún el tren regional 12582 detenido en Tuturano, autorizó la salida del tren IC 603 hacia Squinzano con vía impedida. El tren IC 603 se detuvo entre la señal de protección y la señal de aviso de Brindisi para las procedencias de Tuturano, y posteriormente debió retroceder a la estación de Brindisi.",
+ "causa_directa": "Gestión incorrecta del tráfico por parte de los reguladores de la circulación, que pusieron en práctica procedimientos no conformes a lo previsto por los reglamentos en caso de anomalía en el Bloqueo por conteo de ejes (B.ca.).",
+ "causas_sistemicas": "Cumplimentación errónea, por parte del DM de Brindisi, del Modelo M. 40 DL (B.m./B.ca.) y gestión incorrecta, por parte de los operadores, de las comunicaciones relativas a la seguridad de la circulación.",
+ "recomendaciones": [
+  "Recomendación 1: A la ANSF y a la Dirección General de sistemas de transporte con instalaciones fijas del MIT, que evalúen la conveniencia de que los gestores de infraestructura definan roles, tareas y modalidades operativas cuando otros empleados intervienen en apoyo del regulador de la circulación.",
+  "Recomendación 2: A la ANSF y a la Dirección General del MIT, que sensibilicen a los gestores de infraestructura para que establezcan un proceso de selección, formación y mantenimiento de competencias del personal con funciones de seguridad que incluya habilidades no técnicas (cognitivas, relacionales y organizativas).",
+  "Recomendación 3: Al MIT, que promueva una revisión de las normas de seguridad previendo la punibilidad solo en casos de culpa grave, violación intencional o dolo, mediante una estructura técnica independiente antes de eventual acción penal (cultura justa).",
+  "Recomendación 4: Al MIT y a la ANSF, que promuevan la notificación espontánea de eventos significativos por parte del personal, excluyendo sujeción a procedimientos disciplinarios y penales.",
+  "Recomendación 5: A la ANSF, que se active con los operadores ferroviarios para promover la notificación espontánea de eventos significativos, excluyendo la sujeción a procedimientos disciplinarios."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-06-05",
+ "titulo_erail": "Trains collision near miss, 05-06-17, Brindisi (Italy)",
+ "ubicacion_erail": "Brindisi",
+ "n_recomendaciones_erail": 10,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

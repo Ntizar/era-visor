@@ -1,0 +1,38 @@
+{
+ "id": "hu-md-2006-078-5-abasarkeresztur-160906",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2006/2006-078-5_AbaSarkeresztur-160906.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2006-0078-5",
+ "titulo": "Encuentro frontal entre tren de locomotoras y tren de mercancías entre las estaciones de Aba-Sárkeresztúr y Börgönd (línea 45, Hungría)",
+ "fecha_suceso": "2006-09-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Aba-Sárkeresztúr",
+  "provincia": null,
+  "pk": "140+70",
+  "linea": "Línea ferroviaria n.º 45",
+  "texto": "Entre las estaciones de Aba-Sárkeresztúr y Börgönd; señal de protección «V» superada en el pk 140+70 de la estación de Aba-Sárkeresztúr"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV Trakció Zrt."
+ ],
+ "resumen": "El 16 de septiembre de 2006 a las 7:59, el tren de locomotoras n.º 38491 superó la señal de protección «V» con indicación de «Alto» en la estación de Aba-Sárkeresztúr y se encontró de frente con el tren de mercancías n.º 80710 que había salido de Börgönd con permiso de circulación. El encuentro no tuvo consecuencias personales ni materiales porque ambos trenes se detuvieron a tiempo tras ser notificados por teléfono móvil. El incidente fue provocado por factores humanos: el empleado de tráfico no detuvo el tren conforme a normas y dio señales de maniobra inadecuadas al maquinista.",
+ "causa_directa": "Factores humanos: el tren que circulaba según el horario no se detuvo en la estación de Aba-Sárkeresztúr conforme a las normas aplicables; la organización y ejecución de las maniobras no se realizaron conforme a lo prescrito; y la salida del tren de la estación se realizó bajo la influencia de señales de maniobra sin un manejo adecuado de las mismas.",
+ "causas_sistemicas": "El maquinista del tren de locomotoras no disponía del conocimiento de la línea válido para la línea ferroviaria n.º 45, y no se realizó ninguna verificación previa a la asignación para comprobar dicha condición.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "cz-6295",
+ "pais": "CZ",
+ "erail_id": "CZ-6295",
+ "md_es": "md-es/CZ/2020/CZ-6295 - Investigation_Report_Prosenice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1965/2020/DI",
+ "titulo": "Colisión del tren Ex 1251 con una pieza suelta de la catenaria en la estación de Prosenice (República Checa)",
+ "fecha_suceso": "2020-07-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Prosenice",
+  "provincia": null,
+  "pk": "190,058",
+  "linea": "Přerov – Prosenice",
+  "texto": "Vía ferroviaria categoría nacional, cabecera de Přerov de la estación de Prosenice, pk 190,058"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Leo Express, s. r. o."
+ ],
+ "resumen": "El 4 de julio de 2020 a las 12:00 h, el tren de larga distancia Ex 1251 operado por Leo Express colisionó con una pieza suelta (componente) de la catenaria en la cabecera de Přerov de la estación de Prosenice, pk 190,058. La avería de la catenaria fue causada por un defecto oculto en el material del acople de anclaje del cable portante. El despachador eléctrico no consideró la posible causa más grave (desplome del hilo de contacto) y no comunicó la inoperatividad de la catenaria al responsable del tráfico en la estación, autorizándose la circulación del tren por un punto con catenaria inoperativa. No hubo daños personales; el daño total ascendió a 941 025 Kč.",
+ "causa_directa": "Avería técnica de la catenaria en la cabecera de la estación de Prosenice causada por un defecto oculto en el material del acople de anclaje del cable portante, combinada con la no adopción de medidas para la circulación segura y la autorización del paso del tren Ex 1251 por un punto con catenaria inoperativa.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria checa (Drážní inspekce) no detectó ninguna causa sistémica ni emitió recomendaciones de seguridad. Hallazgos complementarios incluyen: uso de norma interna SŽDC E6 con referencias a norma derogada D2, no utilización de lengua checa por el despachador de control 2B, falta de orden escrita Pv al maquinista, y superación leve de velocidad por el tren Ex 116 (operador ČD).",
+ "fecha": "2020-07-04",
+ "titulo_erail": "Trains collision with an obstacle, 04-07-20, Prosenice station (Czech Republic)",
+ "ubicacion_erail": "Prosenice station, a station approach limit of Přerov direction, km 190,058.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5031043,
+ "lng": 17.4849266,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Prosenice",
+ "estacion": "Prosenice"
+}

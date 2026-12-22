@@ -1,0 +1,46 @@
+{
+ "id": "de-md-untersuchungsbericht-version-1-0-261013",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2013/Untersuchungsbericht_Version_1.0-261013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2013-10/187-3323",
+ "titulo": "Colisión de trenes en la estación Gladbeck West por acción de frenado insuficiente del tren DGS 89025",
+ "fecha_suceso": "2013-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Gladbeck West",
+  "provincia": null,
+  "pk": "11700",
+  "linea": "Chemiepark Marl – Oberhausen West vía Gladbeck West – Bottrop",
+  "texto": "Vía 2, zona del desvío 3, dirección hacia Bottrop"
+ },
+ "entidades": [
+  "Bahnen der Stadt Monheim GmbH",
+  "RBH Logistics GmbH"
+ ],
+ "resumen": "El tren DGS 89025 (EVU: Bahnen der Stadt Monheim GmbH) superó la señal de parada Asig 50P2 en la estación Gladbeck West y colisionó con los últimos 6 vagones del tren XP 63174 (EVU: RBH Logistics GmbH). El conductor del 89025 reconoció las señales de advertencia y parada, pero la acción de frenado fue insuficiente tanto en modo servicio como de emergencia. La causa fue una llave de corte de aire cerrada entre el primer y segundo vagón que interrumpió la tubería principal de aire (HLL), dejando sin freno los vagones 2 a 8. El conductor resultó gravemente herido y los daños materiales se estimaron en unos 2,2 millones de euros.",
+ "causa_directa": "Acción de frenado insuficiente del tren DGS 89025 debida a una llave de corte de aire cerrada entre el primer y segundo vagón, que interrumpió la HLL y dejó inoperativos los frenos de los vagones 2 a 8. El tren solo disponía de 28 centésimas de frenado en lugar de las 101 calculadas por el conductor.",
+ "causas_sistemicas": "Ejecución defectuosa de la prueba de frenos completa previa a la salida. Sospecha de que el Tf no realizó correctamente los pasos de trabajo según VDV 757 y solo comprobó los frenos del primer vagón. Riesgo sistémico derivado de la concentración en una sola persona de las tareas de operador y verificador de la prueba de frenos («autorizado para la prueba de frenos en el tren» según Ril 915.0101). Desde 2000 se conocen 15 sucesos similares en la red Deutsche Bahn AG atribuidos a esta misma causa.",
+ "recomendaciones": [
+  "Minimizar el procedimiento actual de «autorizado para la prueba de frenos en el tren» a un grado absolutamente necesario (emergencia, p. ej., tras una avería durante una circulación de tren que haga necesaria una prueba de frenos). Destinatario: Empresas de transporte ferroviario.",
+  "A medio y largo plazo deberían emplearse dispositivos técnicos para la realización segura de pruebas de frenos en el tráfico de mercancías a escala europea, con el fin de minimizar la tasa de error humano. Destinatarios: Empresas de transporte ferroviario, propietarios de vehículos, fabricantes, Agencia Ferroviaria Europea."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5748875,
+ "lng": 6.9763484,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Gladbeck West",
+ "estacion": "Gladbeck West"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "at-md-2009-09-01-entgleisung-z-49581-ebenfurth",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2009/2009-09-01__Entgleisung_Z_49581_Ebenfurth.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.166-IV/BAV/UUB/SCH/2009",
+ "titulo": "Descarrilamiento del tren 49581 en la estación de Ebenfurth (Austria) el 1 de septiembre de 2009",
+ "fecha_suceso": "2009-09-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ebenfurth",
+  "provincia": null,
+  "pk": null,
+  "linea": "Línea 10601 de Wien Matzleinsdorf (Wien Meidling) a Wiener Neustadt",
+  "texto": "Vía de circunvalación 10601 de la estación de Ebenfurth"
+ },
+ "entidades": [
+  "Österreichische Bundesbahnen"
+ ],
+ "resumen": "El 1 de septiembre de 2009 se produjo el descarrilamiento del tren de mercancías Z 49581 en la vía de circunvalación de la estación de Ebenfurth, línea 10601 de ÖBB. El tren transportaba bobinas de chapa y el descarrilamiento se debió al desplazamiento dinámico o volcado de las bobinas cargadas, provocado por una sujeción inadecuada de la carga y por defectos significativos en la posición de la vía. La investigación determinó que existían tanto defectos en la sujeción técnica de la carga como una calidad de vía deficiente con superaciones de umbrales de intervención.",
+ "causa_directa": "Desplazamiento dinámico o volcado de las bobinas de chapa cargadas debido a defectos no insignificantes en la sujeción técnica de la carga y defectos no insignificantes en la carga del vagón, con levantamiento inadmisible de la rueda y superación significativa del coeficiente de descarrilamiento (relación Y/Q) al recorrer una vía recta con defectos no insignificantes en la posición de la vía.",
+ "causas_sistemicas": "Defecto constructivo del brazo de sujeción con juego de hasta 40 mm que permitía el levantamiento del brazo por la última capa de chapa; brazo de seguridad mal colocado a 18 cm de la bobina; calidad de vía deficiente con superaciones de umbrales de atención e intervención sin medidas correctivas de mantenimiento iniciadas; ausencia de umbrales de intervención inmediata (SES) definidos en la DB IS 2 – Parte 1; falta de análisis del estado geométrico de la vía por el gestor de infraestructura.",
+ "recomendaciones": [
+  "Garantizar que durante la recepción de vagones en la frontera y en trenes VTÜ no ocurran errores en los vagones, tales como medida de interferencia de las manijas demasiado pequeña y llave de corte de aire que no cumple con las disposiciones de la hoja informativa UIC 541-1 (dirigida a RU)",
+  "Adaptar la ejecución de la sujeción de la carga al estado de la técnica para el transporte de bobinas de chapa",
+  "Prestar diligencia en la carga de bobinas de chapa",
+  "Aplicar las especificaciones actualmente existentes sobre la posición de vía admisible",
+  "Realizar adaptaciones y mejoras en el plan de mantenimiento actual para la posición de la vía"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8776659,
+ "lng": 16.3623565,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ebenfurth",
+ "estacion": "Ebenfurth"
+}

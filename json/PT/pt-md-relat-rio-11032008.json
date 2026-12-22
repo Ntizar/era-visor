@@ -1,0 +1,46 @@
+{
+ "id": "pt-md-relat-rio-11032008",
+ "pais": "PT",
+ "erail_id": null,
+ "md_es": "md-es/PT/2008/Relatório-11032008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros n.º 800 y ambulancia en paso a nivel del P.K. 175,976, Línea del Oeste, Portugal",
+ "fecha_suceso": "2008-03-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Monte Real",
+  "provincia": "Leiria",
+  "pk": "175,976",
+  "linea": "Línea del Oeste",
+  "texto": "Paso a Nivel Automático de tipo A, entre las estaciones de Monte Real y Louriçal, lugar de Lezíria, parroquia de Monte Redondo, municipio de Leiria, Carretera Municipal EM 1024"
+ },
+ "entidades": [
+  "REFER",
+  "CP"
+ ],
+ "resumen": "El 11 de marzo de 2008, a las 10:00, una ambulancia fue embestida por el tren interregional n.º 800 en un paso a nivel automático de tipo A situado en el P.K. 175,976 de la Línea del Oeste, entre Monte Real y Louriçal. La ambulancia rodeó las semibarreras que se encontraban en posición horizontal y entró indebidamente en el paso a nivel con la señalización luminosa y acústica activada. El tren, que circulaba a 114 km/h, arrastró la ambulancia unos 450 m hasta detenerse. Todos los ocupantes de la ambulancia (cuatro personas) fallecieron. No hubo heridos entre pasajeros ni tripulación del tren.",
+ "causa_directa": "La ambulancia cruzó indebidamente el paso a nivel cuando su equipo de seguridad estaba activado, rodeando las semibarreras en posición horizontal en el momento en que el tren se aproximaba.",
+ "causas_sistemicas": "En los últimos cinco años se registraron dos accidentes con víctimas mortales en este mismo paso a nivel, lo que evidencia un riesgo recurrente no subsanado mediante la supresión del PN.",
+ "recomendaciones": [
+  "A REFER: incluir este Paso a Nivel en el programa de supresión de Pasos a Nivel, dado que en los últimos cinco años se han registrado dos accidentes (Art. 2.º del Decreto-Lei 568/99).",
+  "A REFER: proceder a la rectificación de la Ficha de Caracterización del Paso a Nivel y mantener actualizados sus registros."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-03-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 39.8559856,
+ "lng": -8.8476897,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Monte Real",
+ "estacion": "Monte Real"
+}

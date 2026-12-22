@@ -1,0 +1,47 @@
+{
+ "id": "no-md-2010-08-koppang-171209",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-08 Koppang-171209.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/08",
+ "titulo": "Colisión entre el tren de pasajeros 2387 y el tren de mercancías 5741 en la estación de Koppang, línea Rørosbanen",
+ "fecha_suceso": "2009-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Koppang",
+  "provincia": null,
+  "pk": null,
+  "linea": "Rørosbanen",
+  "texto": "Desvío 4 entre la vía 1 y la vía 2 en la estación de Koppang"
+ },
+ "entidades": [
+  "NSB AS",
+  "CargoNet AS",
+  "Jernbaneverket"
+ ],
+ "resumen": "El 17 de diciembre de 2009 a las 17:40 se produjo una colisión lateral entre el tren de mercancías 5741 (CargoNet) y el tren de pasajeros 2387 (NSB) en el desvío 4 de la estación de Koppang, en la línea Rørosbanen. El tren de mercancías partió de la vía 2 con la señalización que correspondía al tren de pasajeros detenido en la vía 1, debido a que las señales principales de salida estaban mal ubicadas. Aunque se activó el freno de emergencia antes de pasar la señal, la distancia de frenado era insuficiente para evitar la colisión. No hubo heridos y solo se produjeron daños materiales menores.",
+ "causa_directa": "Las señales principales de salida L 573 KOP y N 573 KOP no estaban colocadas de conformidad con la normativa técnica, lo que hizo que el conductor del tren de mercancías interpretara erróneamente que tenía autorización de circulación y partiera de la vía 2 con la señal destinada al tren de pasajeros en la vía 1.",
+ "causas_sistemicas": "El sistema ATC, junto con el diseño de la estación, la ubicación de las señales y la distancia de frenado disponible, no funcionó como barrera completa para impedir que un tren pasara una señal en «alto» sin autorización y entrara en otra vía. El sistema de señales fue aprobado automáticamente cuando Jernbaneverket se escindió como gestor de infraestructura en 1996, sin que se verificara la conformidad de todas las líneas con la normativa técnica ni se documentaran las desviaciones existentes.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2010/13T: Al Inspektorado Ferroviario del Estado (Statens Jernbanetilsyn) que ordene a Jernbaneverket realizar una revisión de la ubicación de las señales en todas las estaciones para verificar que están colocadas conforme a la normativa técnica, y que cualquier desviación esté documentada desde el punto de vista de la seguridad.",
+  "Recomendación JB n.º 2010/14T: Al Inspektorado Ferroviario del Estado que ordene a Jernbaneverket evaluar la situación en las estaciones pertinentes, valorar la idoneidad de los sistemas de barreras establecidos y elaborar un plan de medidas para reforzar las barreras de modo que los trenes no acaben inadvertidamente en la misma vía de tren."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.5726238,
+ "lng": 11.0447486,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Koppang",
+ "estacion": "Koppang"
+}

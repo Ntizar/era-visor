@@ -1,0 +1,43 @@
+{
+ "id": "cz-5715",
+ "pais": "CZ",
+ "erail_id": "CZ-5715",
+ "md_es": "md-es/CZ/2018/CZ 18.07.2018 ZZ_Svor.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2563/2018/DI",
+ "titulo": "Circulación no asegurada del tren R 1101 hacia la 1.ª vía de estación ocupada por el tren Os 6000 en la estación ferroviaria de Svor",
+ "fecha_suceso": "2018-07-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Svor",
+  "provincia": null,
+  "pk": "62,941",
+  "linea": "Česká Lípa hl. n. – Rumburk",
+  "texto": "Estación ferroviaria de Svor, señal de entrada S, pk 62,941"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD)"
+ ],
+ "resumen": "El 18 de julio de 2018 a las 5:39 h, el tren regional Os 6000 había llegado a la 1.ª vía de la estación de Svor. El jefe de estación preparó incorrectamente el itinerario para la entrada del tren de larga distancia R 1101, autorizándola hacia la 1.ª vía ocupada en lugar de la 3.ª vía prevista. El maquinista del R 1101 percibió la situación y aplicó frenado de emergencia, deteniéndose el tren a 135 metros del Os 6000. No hubo lesionados ni daños materiales.",
+ "causa_directa": "Permiso de la entrada del tren R 1101 por un itinerario de tren dispuesto inintencionadamente en la 1.ª vía de estación, ocupada por el tren Os 6000.",
+ "causas_sistemicas": "Fallo del factor humano e incumplimiento de los procedimientos tecnológicos del gestor de la vía; no devolución del enclavamiento de estación al estado básico tras el corte de tráfico y posterior ajuste rutinario de la señal de entrada a la señal que permite la circulación, a pesar de que la ruta de tren se había establecido hacia una vía distinta de la prevista. Ausencia de un mecanismo o persona que previniera o limitara el fallo del factor humano individual en la preparación de la ruta de tren.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones de seguridad dado que el gestor de infraestructura SŽDC ya adoptó medidas internas (información al personal, incremento de controles en la estación Svor). Los maquinistas de ambos trenes carecían de las tablas de condiciones de vía obligatorias y el maquinista del R 1101 superó la velocidad limitada a 40 km/h en el ámbito de la señal S (pasó a 51 km/h).",
+ "fecha": "2018-07-18",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 18-07-18, Svor station (Czech Republic)",
+ "ubicacion_erail": "Svor station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7904714,
+ "lng": 14.5925766,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Svor",
+ "estacion": "Svor"
+}

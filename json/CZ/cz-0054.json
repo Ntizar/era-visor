@@ -1,0 +1,48 @@
+{
+ "id": "cz-0054",
+ "pais": "CZ",
+ "erail_id": "CZ-0054",
+ "md_es": "md-es/CZ/2014/CZ 15.12.2014 ZZ-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4095/2014/DI",
+ "titulo": "Colisión de carga del tren Pn 50232 con señal L1 en la estación de Prosenice y colisión subsiguiente del tren Os 3333",
+ "fecha_suceso": "2014-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Prosenice",
+  "provincia": null,
+  "pk": "190,809",
+  "linea": null,
+  "texto": "Vía de estación n.º 2, señal principal (de salida) L1, estación ferroviaria de Prosenice"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s.",
+  "České dráhy, a. s.",
+  "Třinecké železárny, a. s."
+ ],
+ "resumen": "El 15 de diciembre de 2014, un rollo de alambre laminado de 15 mm de diámetro cargado transversalmente en un vehículo ferroviario de remolque del tren de mercancías Pn 50232 se desplazó e invadió el perfil de paso de la vía de estación n.º 2 en la estación de Prosenice, colisionando con la señal principal de salida L1 y con otra instalación técnica también en Přerov. Como consecuencia, el tren regional de pasajeros Os 3333 colisionó con la señal L1 dañada que había quedado como obstáculo en la vía. No se produjeron daños personales, con unos daños materiales totales de 2 137 903 Kč.",
+ "causa_directa": "Infracción del perfil de paso SK núm. 2 de la estación de Prosenice por la novena bobina de alambre laminado de 15 mm de diámetro, colocada desde arriba en el hueco/encastre entre los rollos del vehículo ferroviario de remolque Res 31 54 3939 681-5 como cierre de la capa, lo que provocó su desplazamiento y colisión con la señal L1.",
+ "causas_sistemicas": "Uso de un TDV para circular con una carga de bobinas de alambre laminado cuya colocación y aseguramiento no cumplían los requisitos para la explotación segura del transporte ferroviario y no estaba regulada por la Directiva de Carga UIC ni por ejemplo de carga ni por acuerdo sobre carga segura elaborado por un especialista. El transportista ČD Cargo no detectó desde 2006 que la carga no cumplía dichos requisitos. Los procedimientos de control de carga no contemplaban parámetros de distancia mínima entre vueltas exteriores ni profundidad mínima de inserción del rollo de cierre.",
+ "recomendaciones": [
+  "Al transportista ČD Cargo, a. s.: establecer procedimientos para la verificación de la correcta carga y aseguramiento de rollos de alambre cargados transversalmente en TDV de pared baja con rollo de cierre insertado desde arriba, incluyendo parámetros de distancia mínima entre vueltas y profundidad mínima de inserción del rollo de cierre.",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medida propia orientada a extender la recomendación anterior a los demás transportistas que realizan el transporte de rollos de alambre."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-15",
+ "titulo_erail": "Trains collision with an obstacle, 15-12-14, Prosenice, CZE (Czech Republic)",
+ "ubicacion_erail": "Prosenice, CZE",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.5031043,
+ "lng": 17.4849266,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Prosenice",
+ "estacion": "Prosenice"
+}

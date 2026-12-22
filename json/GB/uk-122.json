@@ -1,0 +1,51 @@
+{
+ "id": "uk-122",
+ "pais": "GB",
+ "erail_id": "UK-122",
+ "md_es": "md-es/UK/2006/070709_R232007_Dagenham_17072006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "23/2007",
+ "titulo": "Accidente mortal de un maniobrero aplastado entre locomotora y vagón en Dagenham Dock, 17 julio 2006",
+ "fecha_suceso": "2006-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Dagenham Dock",
+  "provincia": null,
+  "pk": null,
+  "linea": "London-Tilbury",
+  "texto": "Patio de bajada de Dagenham Dock, vía lateral 4 (vía de servicio descendente), extremo este cerca de las agujas manuales entre vías 4 y 5"
+ },
+ "entidades": [
+  "Freightliner Heavy Haul Limited",
+  "Network Rail"
+ ],
+ "resumen": "Un maniobrero de 42 años empleado por Freightliner Heavy Haul fue aplastado entre una locomotora Clase 47 (n.º 47 811) y un vagón plano FRA vacío durante una maniobra de clasificación en el patio de bajada de Dagenham Dock a las 12:22 h del 17 de julio de 2006. El maniobrero cayó o tropezó junto a la vía y quedó atrapado entre los topes de la locomotora y el vagón mientras el tren se movía a baja velocidad. No hubo testigos directos del accidente.",
+ "causa_directa": "El maniobrero tropezó o se desplomó y cayó hacia el tren en movimiento, sufriendo lesiones mortales al quedar aplastado entre los topes de la locomotora y el vagón.",
+ "causas_sistemicas": "La disposición de las instalaciones exigía divisiones y reacoplamientos rutinarios de trenes sin mejora significativa desde 2003; los medios para detectar incumplimiento de instrucciones locales no eran eficaces; ausencia de orientación clara sobre procedimientos de radio en las instrucciones locales; y la práctica de usar personal existente como supervisor práctico antes de evaluación independiente podía perpetuar prácticas no autorizadas.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Freightliner): Revisar la gestión de infraestructura para garantizar que los factores de riesgo identificados en instrucciones locales se registren y evalúen por personal cualificado, con comprobaciones de seguimiento y mecanismo de elevación a altos directivos.",
+  "Recomendación 2 (destinatario: Freightliner): Revisar el método de trabajo en Dagenham e instalaciones similares para cargar vagones desde el extremo de las agujas siempre que sea posible, reduciendo maniobras.",
+  "Recomendación 3 (destinatario: Freightliner): Designar rutas peatonales seguras entre zonas frecuentemente utilizadas, marcando peligros e instruyendo no usar pasarelas con despeje insuficiente cuando haya trenes en movimiento.",
+  "Recomendación 4 (destinatario: Freightliner): Revisar métodos para comprobar y hacer cumplir el cumplimiento del Libro de Normas durante maniobras, en particular proximidad del personal a trenes en movimiento, control de locomotoras y uso correcto del procedimiento de radio.",
+  "Recomendación 5 (destinatario: Freightliner): Revisar y mejorar la formación impartida al nuevo personal y garantizar que esté supervisada por evaluadores independientes.",
+  "Recomendación 6 (destinatario: Freightliner): Informar de nuevo al personal sobre la importancia de encontrarse en posición segura antes de dar instrucciones al conductor para mover una locomotora o tren.",
+  "Recomendación 7 (destinatario: Freightliner): Informar de nuevo al personal sobre la necesidad de llevar gorros que proporcionen protección contra impactos y exposición excesiva al sol."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-07-17",
+ "titulo_erail": "Accident to persons caused by RS in motion, 17/07/2006, Dagenham Dock (United Kingdom)",
+ "ubicacion_erail": "Dagenham Dock",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5261927,
+ "lng": 0.1454324,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dagenham Dock",
+ "estacion": "Dagenham Dock"
+}

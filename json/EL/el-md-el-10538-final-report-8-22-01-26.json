@@ -1,0 +1,46 @@
+{
+ "id": "el-md-el-10538-final-report-8-22-01-26",
+ "pais": "EL",
+ "erail_id": null,
+ "md_es": "md-es/EL/2023/el-10538 final report, ψ.υ. εκθεση ερυθροι σηματοδοτες (8 συμβάντα) 22-01-26.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RL01-2026",
+ "titulo": "Ocho incidentes de paso en señal roja (SPAD) por trenes en Grecia durante 2023 y 2024",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Grecia",
+  "pk": null,
+  "linea": null,
+  "texto": "Diversos trayectos: Kiato-Pireo, Atenas-Thriasio, Aeropuerto-Ano Liosia, Aeropuerto-Pireo, Pireo-Kiato, Chalkida-Atenas"
+ },
+ "entidades": [
+  "Hellenic Train",
+  "ΣΤΑΣΥ",
+  "ΟΣΕ",
+  "SIDHIRODROMOI ELLADOS SA"
+ ],
+ "resumen": "Investigación consolidada sobre ocho incidentes de sobrepaso de señal en rojo (SPAD) ocurridos entre diciembre de 2023 y mayo de 2024 en la red ferroviaria griega. Siete incidentes corresponden a trenes de Hellenic Train y uno a ΣΤΑΣΥ. No hubo heridos ni daños materiales graves en ninguno de los sucesos. Los problemas identificados ya habían sido analizados previamente en la investigación del accidente de Tempe (informe RL01-2025), por lo que se remite a las recomendaciones de seguridad ya emitidas en dicho informe.",
+ "causa_directa": null,
+ "causas_sistemicas": "Los problemas y conclusiones identificados coinciden con los detectados en la investigación del accidente de Tempe, incluyendo deficiencias en la gestión de competencias del personal maquinista, supervisión de funciones críticas para la seguridad de jefes de estación, y mantenimiento y fiabilidad de los sistemas de señalización.",
+ "recomendaciones": [
+  "Recomendación 2024-RL01-001 (referenciada del informe RL01-2025): aplicable al Gestor de Infraestructura para mejora de la seguridad en señalización.",
+  "Recomendación 2025-RL01-002 (referenciada del informe RL01-2025): dirigida al OSE sobre gestión del mantenimiento de activos ferroviarios, incluyendo cronogramas predictivos, preventivos y correctivos, seguimiento del ciclo de vida, KPIs y gestión económica plurianual.",
+  "Recomendación 2025-RL01-004: dirigida al OSE (actualmente SIDHIRODROMOI ELLADOS SA) para desarrollar un sistema de seguimiento de la ejecución de funciones críticas para la seguridad de los jefes de estación, incluyendo definición de funciones críticas, métricas de rendimiento, herramientas de seguimiento, controles periódicos, mecanismos de notificación y mejora continua.",
+  "Recomendación 2025-RL01-006: dirigida a Hellenic Train para reforzar el sistema de gestión de competencias del personal maquinista, incluyendo selección, formación inicial y continua, evaluación periódica de aptitud física y psicológica, y formación específica en normas operativas y comunicaciones de seguridad.",
+  "Recomendación 2025-RL01-007: dirigida a Hellenic Train para desarrollar un sistema de seguimiento de la ejecución de tareas críticas para la seguridad realizadas por los maquinistas, con métricas de rendimiento, herramientas tecnológicas de seguimiento, controles periódicos, mecanismos de notificación y mejora continua."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El código ERA de identificación es EL-10538. La investigación inicial (EL2023_002) fue decidida el 15/3/2024 pero se amplió a investigación global tras los siete incidentes adicionales similares. Se considera que no es necesario emitir nuevas recomendaciones más allá de las ya emitidas en el informe RL01-2025 del accidente de Tempe.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

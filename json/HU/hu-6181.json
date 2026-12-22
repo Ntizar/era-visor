@@ -1,0 +1,43 @@
+{
+ "id": "hu-6181",
+ "pais": "HU",
+ "erail_id": "HU-6181",
+ "md_es": "md-es/HU/2020/HU-6181_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0126-5",
+ "titulo": "Descarrilamiento del tren regional 2067 en la estación de Rákosrendező por rotura del raíl de aguja, Hungría",
+ "fecha_suceso": "2020-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Rákosrendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Rákosrendező, tercera vía, desvío n.º 11, tren procedente de Angyalföld"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 4 de febrero de 2020, el tren regional de pasajeros n.º 2067, al entrar a la estación de Rákosrendező procedente de Angyalföld, descarriló con su primer bogie en el desvío n.º 11 debido a la rotura del raíl de punta (aguja) en dirección de desvío. El maquinista percibió la sacudida anormal y frenó inmediatamente, evitando consecuencias más graves. No hubo fallecidos ni heridos graves. El daño se estimó en aproximadamente 37 millones de HUF.",
+ "causa_directa": "Durante la entrada del tren, se rompió el carril de punta en dirección de desvío de la aguja n.º 11, provocando el descarrilamiento del primer bogie del tren.",
+ "causas_sistemicas": "El ciclo de inspección ultrasónica de carriles es mucho mayor que el tiempo de desarrollo de los procesos que conducen a roturas similares (desde la aparición de grietas finas hasta la rotura definitiva), por lo que no siempre pueden prevenirse estas roturas.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-04",
+ "titulo_erail": "Train derailment, 04-02-20, Budapest Rákos - rendezo station (Hungary)",
+ "ubicacion_erail": "Budapest Rákos - rendezo station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5269462,
+ "lng": 19.0908622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosrendező",
+ "estacion": "Rákosrendező"
+}

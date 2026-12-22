@@ -1,0 +1,42 @@
+{
+ "id": "hu-md-2012-354-5-26052012",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2012/2012_354_5_26052012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2012-354-5",
+ "titulo": "Colisión entre tren de viajeros y automóvil particular en paso a nivel no protegido entre Lakitelek y Kiskunfélegyháza",
+ "fecha_suceso": "2012-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Bács-Kiskun",
+  "pk": "624+80",
+  "linea": "Szolnok – Kiskunfélegyháza (línea n.º 145)",
+  "texto": "Paso a nivel no protegido en el pk 624+80, entre las estaciones de Lakitelek y Kiskunfélegyháza, intersección con la calle Kisszegedi"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 26 de mayo de 2012 a las 16:14 h, el coche motor Bzmot del tren de viajeros n.º 37214 colisionó con un automóvil particular en un paso a nivel no protegido situado en el pk 624+80 entre Lakitelek y Kiskunfélegyháza. El conductor del automóvil falleció en el acto y un pasajero sufrió lesiones graves. El automóvil quedó atrapado bajo el coche motor y resultó destruido; también se derrumbaron dos postes de telecomunicaciones. Ningún viajero del tren resultó herido. El tren no superaba la velocidad autorizada.",
+ "causa_directa": "Factor humano del conductor del vehículo de carretera, que entró en el paso a nivel sin detenerse ni frenar, a velocidad constante, incumpliendo las normas de circulación aplicables a pasos a nivel no protegidos.",
+ "causas_sistemicas": "El triángulo de visibilidad completo no estaba garantizado debido a elementos del terreno (zona arbolada y arbustiva), lo que reducía la distancia de observación del tren en aproximación. Además, no se habían instalado barreras luminosas pese a haber sido exigidas por el gestor de la carretera durante la construcción de un complejo residencial cercano, lo que aumenta el riesgo de accidente en este paso a nivel.",
+ "recomendaciones": [
+  "Se recomendó provisionalmente la colocación de la señal «¡Alto! Obligación de ceder el paso» en el paso a nivel.",
+  "Instalación de barreras luminosas en el paso a nivel, como condición para futuras ampliaciones del complejo residencial (gestor de la carretera pública / municipio local)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

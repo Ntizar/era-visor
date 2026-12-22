@@ -1,0 +1,47 @@
+{
+ "id": "cz-6079",
+ "pais": "CZ",
+ "erail_id": "CZ-6079",
+ "md_es": "md-es/CZ/2019/CZ-6079 - 20200527_Praha_Uhrineves_190906.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3241/2019/DI",
+ "titulo": "Colisión del tren regional Os 2522 con un camión en el paso a nivel P5674 de Praha-Uhříněves con descarrilamiento",
+ "fecha_suceso": "2019-09-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Praha-Uhříněves",
+  "provincia": null,
+  "pk": "169,968",
+  "linea": "Benešov u Prahy – Praha-Uhříněves",
+  "texto": "Paso a nivel P5674, vía férrea categoría nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 6 de septiembre de 2019, el tren regional Os 2522 colisionó con un camión que se encontraba atrapado entre los brazos de las barreras del paso a nivel P5674 en la estación de Praha-Uhříněves, produciéndose el consiguiente descarrilamiento del tren. El conductor del camión no respetó la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel y, una vez encerrado entre los brazos descendidos, no abandonó el paso a nivel rompiendo la barrera por temor a ser sancionado. Se registraron 6 heridos y daños totales por 50 763 609 Kč.",
+ "causa_directa": "Entrada no autorizada del vehículo en el paso a nivel P5674 en el momento en que se estaba emitiendo la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia luminosa y acústica del dispositivo de seguridad del paso a nivel por parte del usuario de la vía pública; actuación no lo suficientemente precavida del conductor ante el paso a nivel; ausencia de señalización horizontal de tráfico (señal V5) en el área del paso a nivel.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: iniciar, en colaboración con el Ministerio de Transporte de la República Checa, la modificación de la norma técnica ČSN 34 2650 ed. 2 para aplicar preferentemente el descenso progresivo (secuencial) de los brazos de barrera en pasos a nivel con barreras completas.",
+  "A la Autoridad Ferroviaria: iniciar la modificación de la norma técnica ČSN 34 2650 ed. 2 para sustituir el pintado rojiblanco interior de las barreras por otro que no evoque prohibición, o complementar con instrucción que inste al conductor atrapado a abandonar el paso a nivel rompiendo la barrera.",
+  "Al Ayuntamiento de Praga como autoridad administrativa de carreteras: garantizar la incorporación de la señalización horizontal de tráfico en el área del paso a nivel P5674, en particular la señal V5 «Línea transversal continua» según TP 133."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-09-06",
+ "titulo_erail": "Level crossing accident, 06-09-19, Praha-Uhríneves station (Czech Republic)",
+ "ubicacion_erail": "Praha-Uhríneves station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0338972,
+ "lng": 14.5914037,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Uhříněves",
+ "estacion": "Praha-Uhříněves"
+}

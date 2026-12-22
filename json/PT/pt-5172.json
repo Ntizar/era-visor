@@ -1,0 +1,47 @@
+{
+ "id": "pt-5172",
+ "pais": "PT",
+ "erail_id": "PT-5172",
+ "md_es": "md-es/PT/2016/PT 10.10.2016 F_RI2020_02_Juncal_v0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2020/02",
+ "titulo": "Incendio en el tren n.º 4100, en la Linha do Douro, el 10-10-2016",
+ "fecha_suceso": "2016-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Juncal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Linha do Douro",
+  "texto": "Estación de Juncal, en la Linha do Douro"
+ },
+ "entidades": [
+  "Comboios de Portugal, E.P.E.",
+  "Infraestruturas de Portugal, S.A.",
+  "Empresa de Manutenção de Equipo Ferroviário, S.A.",
+  "Instituto da Mobilidade e dos Transportes, I.P."
+ ],
+ "resumen": "El 10 de octubre de 2016 se produjo el incendio de un motor diésel MAN D2866 LUE 601 de la UTD 592.038 mientras realizaba el servicio de pasajeros n.º 4100 en la estación de Juncal, en la Linha do Douro. El fuego se originó por una fuga de gasóleo desde el sistema de inyección del motor, que al entrar en contacto con superficies calientes se ignió. La tripulación no identificó a tiempo el olor a gasóleo y el sistema de detección de incendios no fue eficaz para alertar del suceso.",
+ "causa_directa": "Fuga de gasóleo desde el sistema de inyección del motor diésel MAN D2866 LUE 601, que al entrar en contacto con tuberías o superficies inflamables e ignibles provocó la ignición y el consiguiente incendio no controlable.",
+ "causas_sistemicas": "Inspecciones de mantenimiento ineficaces que no permitieron identificar los modos de fallo del sistema de anclaje de las tuberías de inyección; sistema de anclaje no fiable; protección inadecuada de la «araña» (junta) de las tuberías; riesgo de incendio no evaluado en la operación con el motor montado; histórico de accidentes similares insuficientemente considerado para identificación del riesgo; supervisión y gestión deficientes de la seguridad en la operación de material rodante.",
+ "recomendaciones": [
+  "Recomendación n.º 2020/07: Se recomienda al IMT que la empresa Comboios de Portugal, E.P.E. revise su sistema de gestión de la seguridad en lo relativo al refuerzo de los procedimientos de análisis de ocurrencias de seguridad en la operación de material rodante, con el fin de garantizar un criterio objetivo para identificar de forma documentada la recurrencia de eventos que constituyan un patrón común y supongan riesgos, y que se adopten las medidas de prevención necesarias para reducir dicho riesgo a un nivel tan bajo como sea razonablemente posible. Destinatario: IMT / Comboios de Portugal, E.P.E."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-10-10",
+ "titulo_erail": "Fire in RS, 10-10-16, Juncal (Portugal)",
+ "ubicacion_erail": "Juncal",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.1406648,
+ "lng": -8.1194474,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Juncal",
+ "estacion": "Juncal"
+}

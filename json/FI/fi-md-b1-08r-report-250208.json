@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-b1-08r-report-250208",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B1-08R-Report-250208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B1/2008R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Kauramaa con resultado de muerte en Laukaa, Finlandia",
+ "fecha_suceso": "2008-02-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Laukaa",
+  "pk": null,
+  "linea": "Jyväskylä–Haapajärvi",
+  "texto": "Paso a nivel sin vigilancia de Kauramaa (Notkotie / Kauramaan tasoristeys), Laukaa"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy"
+ ],
+ "resumen": "El 25 de febrero de 2008 a las 9:53, un tractor Case IH 4240 que regresaba de una tarea de arado por un camino agrícola se lanzó sin detenerse al paso a nivel sin vigilancia de Kauramaa en Laukaa, siendo impactado lateralmente por el tren de mercancías 3359 en ruta de Jyväskylä a Suolahti. El conductor del tractor falleció en el hospital ese mismo día a causa de las lesiones sufridas. Los daños al material rodante y la vía ascendieron a unos 30 000 €. El paso a nivel no cumplía los requisitos de longitud de zona de espera ni de campo visual.",
+ "causa_directa": "El conductor del tractor no detectó el tren que se aproximaba y entró en el paso a nivel sin detenerse. Probablemente quedó deslumbrado por la luz solar, su atención estaba centrada en el manejo del tractor con accesorios adicionales, y el ruido del tractor y la radio dificultaban oír las señales acústicas del tren.",
+ "causas_sistemicas": "El paso a nivel no cumplía las instrucciones relativas a pasos a nivel en cuanto a longitud de la zona de espera y campo visual. La corta longitud de la zona de espera pudo haber dirigido la atención del conductor hacia el manejo del tractor. La visibilidad era limitada. El camino agrícola utilizado estaba destinado únicamente al tráfico agrícola, no al tránsito general.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel de Kauramaa; existen dos rutas alternativas más seguras en las inmediaciones. Si no se elimina, restringir el paso a nivel solo al tráfico ligero e impedir el tráfico de vehículos pesado. [B1/08R/S255]",
+  "Utilizar datos de telefonía móvil para localizar el lugar del accidente, o estudiar la instalación de un dispositivo GPS fijo en cada tren, para que la información de ubicación llegue rápida y correctamente al centro de emergencias. (Observación del Departamento de Rescate del Ministerio del Interior)",
+  "Los tractores utilizados en tráfico por carretera deberían disponer, además de la cabina de seguridad, de cinturones de seguridad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

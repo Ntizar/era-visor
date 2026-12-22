@@ -1,0 +1,46 @@
+{
+ "id": "se-md-rj2010-01-200707",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2007/RJ2010_01-200707.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-06/07",
+ "titulo": "Incendio en una alineadora de vía SPR 3208B en el tramo Bäckefors – Ed, condado de Västra Götaland, el 20 de julio de 2007",
+ "fecha_suceso": "2007-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Bäckefors",
+  "provincia": "condado de O",
+  "pk": "32.550",
+  "linea": "Trollhättan – Kornsjö",
+  "texto": "Tramo Bäckefors – Ed, aproximadamente dos kilómetros al norte de la estación de Bäckefors, en Tingvalla, en rampa ascendente"
+ },
+ "entidades": [
+  "Banverket",
+  "Banverket Produktion",
+  "Transportstyrelsen",
+  "Infranord"
+ ],
+ "resumen": "El 20 de julio de 2007 se produjo un incendio en una alineadora de vía SPR 3208B durante el transporte de una combinación de máquinas de trabajo entre Trollhättan y Kornsjö para su traslado a Noruega. En una rampa ascendente se detectó humo procedente de la máquina y, al detenerse el tren de servicio, las llamas salían del compartimento del motor. La causa fue un tubo distribuidor del motor montado incorrectamente que presentaba fuga de gasóleo, que se encendió al contactar con el turbocompresor sobrecalentado. La máquina quedó totalmente destruida y la línea aérea de contacto resultó calcinada.",
+ "causa_directa": "Un tubo distribuidor del motor no estaba correctamente montado y estaba flojo, lo que provocó una fuga de gasóleo en forma de niebla que se encendió al contactar con el turbocompresor, que actuó como fuente de ignición. Los objetos almacenados en el espacio de ventilación adyacente actuaron como aporte de combustible para el incendio.",
+ "causas_sistemicas": "Fallo eléctrico con señal de alarma constantemente activada que impedía advertir de una temperatura elevada del motor; dicho fallo no fue subsanado durante las revisiones anuales. Ausencia de un sistema de rociadores automáticos en la máquina. No existía ninguna barrera que impidiera que el propio personal realizara reparaciones sin supervisión ni certificación. No existía un sistema de seguimiento donde las reparaciones o el mantenimiento fueran revisados por el responsable de máquinas. El libro de mantenimiento del vehículo estaba deficientemente llevado. Faltaban planes de formación para los reparadores.",
+ "recomendaciones": [
+  "A Transportstyrelsen: revisar la necesidad de certificación del personal para mantenimiento y reparaciones (RJ 2010:01 R1)",
+  "A Transportstyrelsen: supervisar cómo Infranord garantiza que se documente la función de las máquinas y el seguimiento de planos tras modificaciones u otros cambios (RJ 2010:01 R2)",
+  "A Transportstyrelsen: supervisar que Infranord revise cómo debe garantizarse la función de la máquina en sus propias remodelaciones, ampliaciones o conexiones (RJ 2010:01 R3)",
+  "A Transportstyrelsen: supervisar que Infranord garantice cómo debe mantenerse el historial de reparaciones para el seguimiento anual, la aprobación de la máquina y la inspección (RJ 2010:01 R4)",
+  "A Transportstyrelsen: supervisar que Infranord revise el sistema de gestión de la seguridad para la formación del personal y las rutinas de entrega de máquinas entre el personal (RJ 2010:01 R5)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-07-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "hr-md-hr-20-01-2016-ki-rijeka-20-01-2016-kona-no-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2016/HR 20.01.2016 KI Rijeka 20 01 2016 konaÄ_no web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "341-09/16-03/69",
+ "titulo": "Incidente de rotura de rueda monobloco en locomotora 1141-012 en la estación de Rijeka Brajdica (Croacia)",
+ "fecha_suceso": "2016-01-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Rijeka Brajdica",
+  "provincia": null,
+  "pk": null,
+  "linea": "M202 Moravice – Rijeka",
+  "texto": "A la llegada del tren de maniobras n.º 69047 a la estación de Rijeka Brajdica, tras circular por la línea M202 en el trayecto Moravice – Rijeka"
+ },
+ "entidades": [
+  "HŽ"
+ ],
+ "resumen": "El 20 de enero de 2016, a la llegada del tren de maniobras n.º 69047 a la estación de Rijeka Brajdica a las 22:45 h, se constató la rotura de la rueda monobloco izquierda del primer eje de la locomotora 1141-012. Las locomotoras habían circulado por la línea M202 en el trayecto Moravice – Rijeka entre el 16 y el 20 de enero de 2016. El incidente no provocó interrupción del tráfico ferroviario ni daños personales. La investigación determinó que los cambios térmicos en la banda de rodadura, provocados por el frenado, iniciaron fisuras que condujeron a la rotura.",
+ "causa_directa": "Cambios térmicos del material de la banda de rodadura de la rueda que iniciaron las fisuras en la superficie de rodadura, provocados por el frenado de la locomotora con pastillas de freno.",
+ "causas_sistemicas": "Las locomotoras de la serie 1141 subserie 000 carecen de freno electrodinámico y su sistema de frenado convierte la energía cinética en energía térmica en la rodadura. La configuración y el estado de la vía M202 (gran número de curvas de radio pequeño y cambios de pendiente) contribuyeron al sobrecalentamiento. El transportista ferroviario sustituyó las locomotoras serie 1061 por las serie 1141 sin realizar previamente un análisis de riesgos respecto a sus características técnicas en vías de montaña.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La AIN no emitió recomendaciones de seguridad para este incidente. Como medida adoptada, el transportista ferroviario decidió instalar un acoplamiento de bastidor giratorio en una locomotora de la serie 1141.",
+ "fecha": "2016-01-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

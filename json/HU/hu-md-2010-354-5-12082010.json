@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2010-354-5-12082010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-354-5-12082010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-354-5",
+ "titulo": "Colisión entre tren n.º 9235 y motocicleta en paso a nivel AS386 entre las estaciones de Pápa y Vaszar",
+ "fecha_suceso": "2010-08-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "386",
+  "linea": "línea ferroviaria n.º 10 (tramo Celldömölk-Győr, entre las estaciones de Pápa y Vaszar)",
+  "texto": "Paso a nivel AS386 protegido con barreras luminosas, entre las estaciones de Pápa y Vaszar"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El tren de viajeros de larga distancia n.º 9235, que circulaba entre las estaciones de Pápa y Vaszar, colisionó con una motocicleta en el paso a nivel AS386 el 12 de agosto de 2010 a las 15:27. El conductor de la motocicleta ignoró la señal roja intermitente de la barrera luminosa y cruzó el paso a nivel, siendo arrojado a una zanja de varios metros de profundidad donde falleció. El tren no superó la velocidad reglamentaria (68-73 km/h frente al límite de 80 km/h) y la barrera luminosa funcionaba correctamente. La vía estuvo cerrada durante 1 hora y 13 minutos.",
+ "causa_directa": "El conductor del vehículo de carretera ignoró la señal de prohibición de la barrera luminosa (luz roja intermitente) que funcionaba correctamente y cruzó el paso a nivel, por lo que la causa se atribuye a un factor humano relacionado con el conductor del vehículo.",
+ "causas_sistemicas": "En el entorno del paso a nivel no se garantizaba la visibilidad adecuada (triángulo de visibilidad reducido) debido a la densa vegetación (árboles y arbustos), lo que afectaba negativamente la visibilidad mutua entre usuarios de la carretera y de la vía férrea.",
+ "recomendaciones": [
+  "BA2010-354-5-01: Se recomienda a la Autoridad Nacional de Tráfico (NKH) que obligue al gestor de la infraestructura (MÁV Zrt.) a garantizar el triángulo de visibilidad reducido en el cruce a nivel AS386 entre las estaciones de Pápa y Vaszar, eliminando la vegetación densa (árboles, arbustos)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-08-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

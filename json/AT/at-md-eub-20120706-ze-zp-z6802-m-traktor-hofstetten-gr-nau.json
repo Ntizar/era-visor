@@ -1,0 +1,37 @@
+{
+ "id": "at-md-eub-20120706-ze-zp-z6802-m-traktor-hofstetten-gr-nau",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_20120706_ZE+ZP_Z6802_m.Traktor_Hofstetten_Grünau.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.309-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión con tractor y descarrilamiento del tren Z 6802 en la línea St. Pölten Hbf – Mariazell, PK 18,475",
+ "fecha_suceso": "2012-07-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "18,475",
+  "linea": "St. Pölten Hbf – Mariazell (Mariazellerbahn)",
+  "texto": "Cruce a nivel (EK) km 18,475 entre Bf Hofstetten-Grünau y Bf Klangen, vía 1, sentido de marcha de Bf Mariazell a Sankt Pölten Hbf"
+ },
+ "entidades": [
+  "Niederösterreichische Verkehrsorganisationsgesellschaft m.b.H. (NÖVOG)"
+ ],
+ "resumen": "El 6 de julio de 2012 a las 09:57, el tren de pasajeros Z 6802, que circulaba de Bf Mariazell a Sankt Pölten Hbf, colisionó con un tractor en el cruce a nivel del PK 18,475 entre las estaciones Hofstetten-Grünau y Klangen. El conductor del tractor ignoró las señales acústicas de advertencia y la señal de prioridad «HALT» instalada en ambos sentidos antes del cruce. A pesar de la frenada de emergencia iniciada por el maquinista, no se pudo evitar la colisión, y el vehículo tractor 93 81 1099 008-3 descarriló con el bogie delantero. El conductor del tractor resultó gravemente herido y tres viajeros levemente heridos.",
+ "causa_directa": "Actuación errónea del conductor del tractor, quien ignoró las señales de advertencia acústicas emitidas por el tren y la señal de prioridad «HALT» antes del cruce a nivel, incumpliendo las disposiciones de la EKVO.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-07-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "cz-5934",
+ "pais": "CZ",
+ "erail_id": "CZ-5934",
+ "md_es": "md-es/CZ/2019/CZ-5934_Ronov_Zleby.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-832/2019/DI",
+ "titulo": "Colisión del tren de pasajeros Os 15912 con el tren de mercancías Mn 84261 entre Ronov nad Doubravou y Žleby",
+ "fecha_suceso": "2019-03-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Ronov nad Doubravou",
+  "provincia": null,
+  "pk": "11,118",
+  "linea": "Čáslav estación local – Třemošnice (línea D3)",
+  "texto": "Vía en tramo abierto entre los puntos de regulación del tráfico Ronov nad Doubravou y Žleby, pk 11,118; lugar de origen: aguja de la desviadora n.º 3 del punto de regulación del tráfico D3 Ronov nad Doubravou, pk 12,287"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 4 de marzo de 2019, el tren regional de pasajeros Os 15912 salió de forma no autorizada del punto de regulación del tráfico D3 Ronov nad Doubravou al intervalo de vía ocupado por el tren de mercancías Mn 84261 que circulaba en sentido contrario, produciéndose una colisión en el pk 11,118. El suceso fue clasificado como accidente grave, con 6 heridos y daños totales de 1.546.600 CZK. La causa inmediata fue el incumplimiento de la obligación de aviso por parte del maquinista del tren Os 15912 y su salida no autorizada al intervalo de vía ocupado.",
+ "causa_directa": "Incumplimiento de la obligación de aviso en el punto de regulación del tráfico D3 Ronov nad Doubravou por el maquinista del tren Os 15912 y salida no autorizada al intervalo de vía ocupado por el tren Mn 84261.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos por no respetar la instrucción del gestor de la vía por el maquinista del tren Os 15912. Adicionalmente se detectaron deficiencias en ČD Cargo: el maquinista del tren Mn 84261 no comunicó la llegada a la estación D3 Skovice ni solicitó permiso para circular hacia Ronov nad Doubravou, y salió de forma no autorizada sin consentimiento del despachador director.",
+ "recomendaciones": [
+  "Al Ministerio de Transporte en colaboración con la Autoridad Ferroviaria: al actualizar el NIP, valorar la posibilidad de equipar líneas con ERTMS en una realización técnica más sencilla y económicamente asequible, por ejemplo con elementos ETCS de nivel 1 y modo «Supervisión limitada».",
+  "Al Ministerio de Transporte en colaboración con la Autoridad Ferroviaria: al actualizar el NIP, proponer un procedimiento concreto y calendario para equipar las demás líneas con ERTMS, también fuera del marco TEN-T y de las líneas >100 km/h; no aplazar la implantación a después de 2030 ni condicionarla a GSM-R o modernización total de la línea.",
+  "Al Ministerio de Transporte en colaboración con la Autoridad Ferroviaria: valorar la exclusión de ERTMS del sistema cubierto por la directiva de interoperabilidad en líneas donde no se implante a largo plazo, permitiendo soluciones técnicas alternativas que aumenten la seguridad de circulación de forma adecuada y económicamente asequible."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-04",
+ "titulo_erail": "Trains collision, 04-03-19, open line between Ronov nad Doubravou and Å½leby operatin control points (Czech Republic)",
+ "ubicacion_erail": "open line between Ronov nad Doubravou and Å½leby operatin control points",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.8948309,
+ "lng": 15.5282524,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ronov nad Doubravou",
+ "estacion": "Ronov nad Doubravou"
+}

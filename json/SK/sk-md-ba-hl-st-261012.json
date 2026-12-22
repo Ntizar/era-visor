@@ -1,0 +1,50 @@
+{
+ "id": "sk-md-ba-hl-st-261012",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2012/BA_hl_st-261012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07043/2013-SŽDD/z.01315",
+ "titulo": "Colisión entre tren Os 2018 ZSSK y tren detenido Os 4618 ZSSK en la línea 120 A entre Močiar y Bratislava hl. stan.",
+ "fecha_suceso": "2012-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bratislava Hlavná stanica",
+  "provincia": null,
+  "pk": "57,356",
+  "linea": "120 A Szob HU – Štúrovo – Bratislava Hlavná stanica",
+  "texto": "2.ª vía principal, tramo entre Apartadero de Močiar y Estación Ferroviaria de Bratislava Hlavná stanica, en curva compuesta"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "ZSSK (Železničná spoločnosť Slovensko a.s.)",
+  "CRW (Central Railways a.s.)"
+ ],
+ "resumen": "El 26.10.2012 a las 15:24 h se produjo un grave accidente de categoría A 1 por colisión entre el tren Os 2018 ZSSK y el tren Os 4618 ZSSK que había quedado detenido en la vía tras una avería del tren de mercancías Pn 44812 CRW que ocupaba dos secciones de bloqueo automático. El maquinista del Os 2018 ZSSK, tras salir de la parada Bratislava-Vinohrady, no respetó las condiciones de conducción a la vista y no detuvo el tren ante los vehículos estacionados, impactando contra ellos. Se produjeron daños en dos locomotoras y cinco coches de viajeros, con 2 heridos graves y 21 leves. La interrupción total de la explotación duró 35 horas y se perdieron 79 trenes.",
+ "causa_directa": "Incumplimiento por parte del maquinista del tren Os 2018 ZSSK J. Š. de las disposiciones normativas de la norma ŽSR Z 1 durante la conducción bajo condiciones de marcha a la vista, sin detener el tren ante los vehículos estacionados (código de causa 206, falta de atención del maquinista).",
+ "causas_sistemicas": "No se detectaron causas sistémicas relacionadas con conocimientos técnicos, procedimientos, mantenimiento ni con el marco legal y el sistema de gestión de seguridad.",
+ "recomendaciones": [
+  "El operador ZSSK adoptará medidas contra el empleado J. Š. conforme al § 32(7) y § 33(3) de la Ley n.º 513/2009 sobre vías férreas (pérdida de competencia profesional, reconocimiento médico y evaluación psicológica extraordinaria).",
+  "El operador ZSSK evaluará la modificación técnica del sistema de protección automática del tren para limitar la velocidad en caso de circulación a la vista en bloque automático ocupado.",
+  "El operador CRW adoptará medidas contra el maquinista del tren Pn 44812 Š. O., quien circuló con un peso superior al límite normativo (artículo 1366 de la norma Z1).",
+  "ŽSR y ZSSK realizarán una inspección conjunta durante la circulación de un tren ZSSK centrada en la transmisión de señales en el tramo Šaľa – lugar de la colisión.",
+  "ŽSR reevaluará las posibilidades de implantar GSM-R en la línea Nové Zámky – Bratislava estación principal para garantizar comunicación fiable con todos los trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1590296,
+ "lng": 17.1064675,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bratislava hlavná stanica",
+ "estacion": "Bratislava hlavná stanica"
+}

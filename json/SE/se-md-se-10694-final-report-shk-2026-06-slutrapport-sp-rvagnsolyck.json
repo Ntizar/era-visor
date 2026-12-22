@@ -1,0 +1,46 @@
+{
+ "id": "se-md-se-10694-final-report-shk-2026-06-slutrapport-sp-rvagnsolyck",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2025/se-10694 - final report, shk 2026_06 - slutrapport spårvagnsolycka i göteborg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-9/25",
+ "titulo": "Descarrilamiento y colisión de tranvía contra restaurante en Avenyn, Gotemburgo",
+ "fecha_suceso": "2025-06-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Västra Götaland",
+  "pk": null,
+  "linea": null,
+  "texto": "Intersección de Vasagatan/Avenyn en Gotemburgo, curva izquierda hacia Avenyn"
+ },
+ "entidades": [
+  "Trävías de Gotemburgo",
+  "SHK (Comisión Estatal de Investigación de Accidentes)",
+  "Ayuntamiento de Gotemburgo, Dirección de Medio Urbano",
+  "Región de Västra Götaland",
+  "Agencia de Transporte de Suecia"
+ ],
+ "resumen": "Un tranvía M31 de Gotemburgo partió de la parada Vasaplatsen con diez pasajeros a bordo. Tras la puesta en marcha, el conductor sufrió una grave alteración del nivel de conciencia sin que los sistemas de seguridad frenaran el vehículo, que alcanzó los 60 km/h. El tranvía descarriló en una curva y colisionó con un restaurante, hiriendo a ocho personas, tres de gravedad. No se identificaron defectos en la infraestructura ni en el vehículo.",
+ "causa_directa": "El tranvía circulaba a velocidad excesiva por una curva, lo que provocó el descarrilamiento. La alta velocidad se debió a que la palanca de tracción estaba activada mientras la palanca de seguridad permanecía activada, pese a que el conductor había sufrido una grave alteración del nivel de conciencia.",
+ "causas_sistemicas": "Las redes de tranvía de Gotemburgo no habían gestionado el riesgo de que las funciones de seguridad del vehículo no frenaran el tranvía si el conductor sufriera repentinamente una alteración del nivel de conciencia. No existían sistemas técnicos de supervisión del nivel de conciencia del conductor ni sistemas técnicos de supervisión de la velocidad capaces de intervenir ante el exceso de velocidad. Los procesos de aprobación de vehículos carecían de normativa clara sobre interacción humano-máquina y evaluación de riesgos de funciones de seguridad.",
+ "recomendaciones": [
+  "A la Autoridad de Transporte: llevar a cabo una inspección dirigida sobre cómo los operadores de tráfico y los gestores de la infraestructura gestionan los riesgos superpuestos en el tráfico de tranvías, con especial atención a la exceso de velocidad y la supervisión del conductor (R1).",
+  "A la Autoridad de Transporte: examinar cómo puede desarrollarse el proceso de aprobación, prestando especial atención a la interacción hombre-máquina y a las experiencias derivadas de los incidentes ocurridos, para elevar el nivel de seguridad del tráfico de tranvías en Suecia (R2).",
+  "Al Ayuntamiento de Gotemburgo, Dirección de Medio Urbano: realizar una revisión de cómo pueden interactuar los sistemas de supervisión de la velocidad con la supervisión del conductor (R3).",
+  "A la Región de Västra Götaland: examinar la gestión del caso y adoptar medidas necesarias para garantizar que las futuras intervenciones médicas de conductores involucrados en accidentes sean adecuadas (R4)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-06-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-271013-231214-ciaf-es-2902",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_271013_231214_CIAF_ES-2902.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0069/2013",
+ "titulo": "Descarrilamiento del último coche del tren de viajeros 28744 en la estación de Barcelona Sant Andreu Arenal (Barcelona)",
+ "fecha_suceso": "2013-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Sant Andreu Arenal",
+  "provincia": "Barcelona",
+  "pk": "361+098",
+  "linea": "220 Lleida Pirineus – L'Hospitalet de Llobregat",
+  "texto": "Aguja número 12, tramo Bifurcación Montcada – Bifurcación Vilanova, municipio de Barcelona"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe Operadora"
+ ],
+ "resumen": "El 27 de octubre de 2013 a las 20:01 h, el último coche del tren de viajeros de cercanías 28744 descarriló al pasar por la aguja nº 12 de la estación de Sant Andreu Arenal, tras cambiar dicha aguja su orientación de vía directa a desviada mientras el tren aún circulaba sobre ella. El coche descarrilado colisionó lateralmente con el andén de las vías 2 y 4, se rompió la unión entre los dos últimos coches y se activó una frenada de emergencia. Resultaron heridos leves tres viajeros y quedaron interceptadas las vías 2 y 4.",
+ "causa_directa": "Fallo humano del personal de circulación (jefe del CTC) al accionar por error la aguja nº 12 mientras el tren pasaba por ella, probablemente confundiendo con la aguja nº 4. Se incumplió el artículo 268.3 del RGC, que prohíbe manejar agujas a distancia cuando hay vehículos sobre ellas.",
+ "causas_sistemicas": "La carga de trabajo del jefe del CTC, que debía autorizar rebases a las circulaciones de cercanías y simultáneamente colaborar con el personal de instalaciones en la localización de una avería en el circuito de vía A4, pudo contribuir al error. Además, el accionamiento de ninguna de las agujas habría sido procedente sin verificar previamente la no ocupación del circuito de vía A4.",
+ "recomendaciones": [
+  "Insistir en los cursos de reciclaje al personal de circulación del riesgo que suponen las conductas no conformes a norma, aunque éstas tengan por finalidad el intento de posibilitar la explotación ferroviaria en condiciones degradadas. (Destinatario: Adif)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

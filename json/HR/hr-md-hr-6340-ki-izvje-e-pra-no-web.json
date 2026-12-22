@@ -1,0 +1,40 @@
+{
+ "id": "hr-md-hr-6340-ki-izvje-e-pra-no-web",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2020/HR-6340 - KI izvješće Pračno web.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-21-33",
+ "titulo": "Colisión entre tren de mercancías y vehículo en el paso a nivel «Pračno» (Croacia), 07.09.2020",
+ "fecha_suceso": "2020-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Croacia",
+  "pk": "376+548",
+  "linea": "M502",
+  "texto": "Paso a nivel ferroviario-carretero «Pračno», protegido por barreras gestionadas por el guarda del PPN"
+ },
+ "entidades": [
+  "HŽI (Hrvatske željeznice – infraestructura)",
+  "RU (operador ferroviario)"
+ ],
+ "resumen": "El 7 de septiembre de 2020 a las 15:06 h, en el paso a nivel «Pračno» (PK 376+548, línea M502), un tren de mercancías n.º 48974 colisionó con un vehículo automotor particular. El paso no estaba asegurado antes del paso del tren, ya que las barreras no fueron bajadas por el guarda del PPN. Se identificaron factores contribuyentes relacionados con el incumplimiento de procesos de trabajo por parte del agente de tráfico y del maquinista.",
+ "causa_directa": "La colisión del tren con un vehículo de carretera se debió a que el paso a nivel no estaba asegurado antes del paso del tren, es decir, las barreras no fueron bajadas por el guarda del PPN.",
+ "causas_sistemicas": "Incumplimiento de los procesos de trabajo prescritos al guarda del PPN para garantizar el tráfico en el paso como mínimo 5 minutos antes de la salida del tren; posible falta de atención y distracción del guarda; posible insuficiente experiencia laboral del guarda, quien aprobó el examen profesional para guarda de PPN el 10 de agosto de 2020; posible confusión del guarda transferido temporalmente al PPN «Pračno» en lugar de su puesto habitual en Zagreb Klara.",
+ "recomendaciones": [
+  "AIN/06-SR-04/2021: El Gestor de Infraestructura debería aplicar la solución más fiable para lograr el control del descenso de las barreras manejadas manualmente (con manivela) en todos los puntos de paso a nivel tras la recepción de la preanunciación de expedición del tren. Destinatario: Agencia de Seguridad Ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-09-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "be-md-be-04-05-2012-resume-tintigny",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2012/BE 04.05.2012 resume_Tintigny.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de dos trenes de mercancías en Tintigny (Bélgica), línea 165",
+ "fecha_suceso": "2012-05-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Tintigny",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 165",
+  "texto": "Vía B, a la salida del túnel de Lahage, entre Meix-devant-Virton y St-Vincent-Bellefontaine"
+ },
+ "entidades": [],
+ "resumen": "El 4 de mayo de 2012, un primer tren de mercancías (EE36282) quedó detenido en la vía B de la línea 165 tras experimentar problemas de patinaje al subir una rampa con raíles resbaladizos. El segundo tren (EE44883) cruzó una señal permisible cerrada interpretando erróneamente que el motivo era una avería en un paso a nivel, sin saber que había un tren detenido en la sección. Al salir del túnel de Lahage, el conductor del segundo tren divisó la parte trasera del primero pero no pudo evitar la colisión. Una cisterna con acrilato de metilo resultó dañada, generando desprendimiento gaseoso y evacuación del área.",
+ "causa_directa": "El conductor del segundo tren (EE44883) cruzó una señal permisible cerrada con una representación mental errónea de la situación, creyendo que la señal estaba parada por una avería en el paso a nivel, y entró en una sección ocupada por el tren detenido EE36282 sin conocer esta circunstancia.",
+ "causas_sistemicas": "Fallo del principio de control de espaciado entre trenes: no existe ningún elemento tecnológico ni dispositivo de asistencia al maquinista que impida la aproximación tras cruzar una señal permisible cerrada. La central de señalización no está obligada a informar al maquinista que entra en sección ocupada. La curvatura del túnel de Lahage y las condiciones de visibilidad no permitieron visualizar el obstáculo con antelación suficiente para detener el tren.",
+ "recomendaciones": [
+  "Adoptar medidas concretas para paliar el riesgo de colisión tras cruce de señal permisible cerrada y hacer evolucionar la seguridad de la explotación ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-05-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

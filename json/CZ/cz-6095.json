@@ -1,0 +1,46 @@
+{
+ "id": "cz-6095",
+ "pais": "CZ",
+ "erail_id": "CZ-6095",
+ "md_es": "md-es/CZ/2019/CZ-6095 - 20200604_Hrusovany_191001.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3613/2019/DI",
+ "titulo": "Colisión del tren regional Os 4507 con un automóvil en el paso a nivel P7115 de la estación de Hrušovany nad Jevišovkou-Šanov",
+ "fecha_suceso": "2019-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Hrušovany nad Jevišovkou-Šanov",
+  "provincia": null,
+  "pk": "0,645",
+  "linea": "Břeclav – Znojmo",
+  "texto": "Paso a nivel P7115, extremo de la vía de estación 1 en dirección a Božice u Znojma, pk 0,645"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 1 de octubre de 2019 a las 7:31 h, el tren regional de pasajeros Os 4507 colisionó con un automóvil Dacia Logan en el paso a nivel P7115 de la estación de Hrušovany nad Jevišovkou-Šanov (línea Břeclav–Znojmo). El conductor del vehículo había cruzado previamente el paso a nivel P3926, situado a 38 m y sin señalización de aviso, y continuó hacia el paso a nivel P7115, donde ya se estaba emitiendo la alarma luminosa y sonora por la aproximación del tren. El tren impactó en la parte central del lado derecho del vehículo y lo empujó 274 m hasta detenerse. Fallecieron el conductor y su acompañante; el daño total ascendió a 343 000 Kč.",
+ "causa_directa": "Entrada indebida de un automóvil en el paso a nivel P7115 en el momento en que se aproximaba el tren Os 4507 y se estaba emitiendo la alarma luminosa y sonora del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No se detectaron causas sistémicas por parte de la Oficina de Inspección Ferroviaria. Como factores fundamentales se señala la no atención del conductor del automóvil a la alarma luminosa y sonora del paso a nivel y una actuación no suficientemente precavida delante del paso a nivel.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar la ejecución de todas las recomendaciones de seguridad ya emitidas anteriormente por la Inspección Ferroviaria para pasos a nivel, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe enclavamiento luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: complementar los pasos a nivel P7115 y P3926, actualmente protegidos solo con enclavamiento luminoso, con barreras que reduzcan la probabilidad de que el conductor entre indebidamente cuando no responda a la señalización luminosa de alarma."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-10-01",
+ "titulo_erail": "Level crossing accident, 01-10-19, HruÅ¡ovany nad JeviÅ¡ovkou-Å anov station (Czech Republic)",
+ "ubicacion_erail": "HruÅ¡ovany nad JeviÅ¡ovkou-Å anov station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8101688,
+ "lng": 16.3830268,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hrušovany nad Jevišovkou-Šanov",
+ "estacion": "Hrušovany nad Jevišovkou-Šanov"
+}

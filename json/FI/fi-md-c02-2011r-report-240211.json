@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c02-2011r-report-240211",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2011/C02_2011R_Report-240211.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C2/2011R",
+ "titulo": "Descarrilamiento del juego de ruedas del bogie de una locomotora en Kolppi, Finlandia",
+ "fecha_suceso": "2011-02-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kolppi",
+  "provincia": "Pedersöre",
+  "pk": null,
+  "linea": "Seinäjoki–Ylivieska",
+  "texto": "Tramo de línea Seinäjoki–Ylivieska, aproximación a Kolppi a baja velocidad"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto",
+  "Liikenteen turvallisuusvirasto (Trafi)"
+ ],
+ "resumen": "El 24 de febrero de 2011 a las 4:55, el tren de mercancías 5478 en ruta de Kokkola a Pietarsaari descarriló el juego de ruedas del bogie delantero de la segunda locomotora al llegar a Kolppi. El descarrilamiento fue causado por un enganche automático SA3 que caía sobre la vía, arrastrado previamente por otro tren de mercancías (tren 3069) tras un desacoplamiento parcial incorrecto. La cuña de tracción del enganche se había desprendido del vagón por un tornillo faltante y el tornillo restante demasiado corto y sin tuerca, defecto no detectado durante el mantenimiento. Se dañaron la locomotora, una aguja y 163 traviesas, con costes de reparación de 132.000 euros y nueve horas de interrupción del tráfico.",
+ "causa_directa": "El descarrilamiento fue causado por un enganche automático SA3 situado en la vía, arrastrado por otro tren de mercancías tras un desacoplamiento en dos partes debido a procedimientos incorrectos. El maquinista creyó erróneamente que la cadena de la palanca de desenganche se rompería al ponerse en marcha y el regulador de tráfico confió en esa valoración.",
+ "causas_sistemicas": "El mantenimiento del vagón no se realizó conforme a las instrucciones correspondientes, ya que no se detectó el mal anclaje de la cuña de tracción (tornillo faltante, tornillo restante demasiado corto y sin tuerca). Los reguladores de tráfico carecían de instrucciones precisas para situaciones excepcionales distintas de accidentes.",
+ "recomendaciones": [
+  "[S307] Sustituir los ganchos de tracción sin soporte de los acopladores automáticos SA3 por ganchos con soporte de tornillo. Destinatario: VR Group, a través de la Agencia Finlandesa de Seguridad en el Transporte.",
+  "[S308] Dotar a los reguladores de tráfico de instrucciones precisas sobre cómo obtener asesoramiento inmediato en situaciones excepcionales para resolver problemas de forma segura. Destinatarios: Liikennevirasto y VR Group, a través de la Agencia Finlandesa de Seguridad en el Transporte."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

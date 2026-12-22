@@ -1,0 +1,43 @@
+{
+ "id": "cz-10201",
+ "pais": "CZ",
+ "erail_id": "CZ-10201",
+ "md_es": "md-es/CZ/2022/CZ-10201 - Investigation_Report_Bilina.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-857/2022/DI",
+ "titulo": "Descarrilamiento del tren de mercancías Nex 53030 en la estación ferroviaria de Bílina (República Checa)",
+ "fecha_suceso": "2022-03-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Bílina",
+  "provincia": null,
+  "pk": "35,002",
+  "linea": "Ústí nad Labem hl. n. – Most",
+  "texto": "Vía ferroviaria de categoría de ámbito nacional, estación ferroviaria de Bílina, aguja n.º 35, pk 35,002"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 14 de marzo de 2022 a las 8:24 h, el sexto vehículo de una composición de catorce vehículos del tren de mercancías Nex 53030 descarriló en marcha al pasar por la aguja n.º 35 de la estación de Bílina. La causa inmediata fue que la lengüeta derecha de dicha aguja se encontraba en un estado técnico no satisfactorio, lo que permitió el trepado de la rueda del vehículo sobre su canto. El gestor de la infraestructura no detectó el estado deficiente de la lengüeta ni adoptó medidas para garantizar la seguridad. No hubo daños personales; el daño total ascendió a 4 616 540 Kč.",
+ "causa_directa": "La circulación del tren Nex 53030 a través del desvío n.º 35, cuya lengüeta derecha estaba en estado técnico deficiente y permitió la subida de la rueda del vehículo ferroviario sobre el canto del raíl.",
+ "causas_sistemicas": "No se detectó causa sistémica. Como factor contribuyente se señala la no detección del estado deficiente de la lengüeta del desvío n.º 35 por parte del gestor de la infraestructura y la no adopción de medidas para garantizar la seguridad.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-03-14",
+ "titulo_erail": "Train derailment, 14/3/2022, Bílina station (Czech Republic)",
+ "ubicacion_erail": "Bílina station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.554098,
+ "lng": 13.7721171,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bílina",
+ "estacion": "Bílina"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "bg-3959",
+ "pais": "BG",
+ "erail_id": "BG-3959",
+ "md_es": "md-es/BG/2014/BG 12.07.2014 FR_Derailment_BG_3959_Kaloyanovets_12.7.2014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento del tren rápido n.º 8601 durante paso de tránsito por cuarta vía en la estación de Kaloyanovets",
+ "fecha_suceso": "2014-07-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kaloyanovets",
+  "provincia": "Stara Zagora",
+  "pk": "92+321,52",
+  "linea": "Sofía – Plovdiv – Varna",
+  "texto": "pk 92+321,52, cambio n.º 4, cuarta vía de la estación de Kaloyanovets, sección intermedia Mihaylovo-Kaloyanovets"
+ },
+ "entidades": [
+  "SE NRIC",
+  "Holding-BDZ EAD",
+  "BDZ - Servicio de Viajeros EOOD"
+ ],
+ "resumen": "El 12/07/2014 el tren rápido n.º 8601 (6 coches, locomotora eléctrica n.º 45153.4) circulaba en dirección Sofía-Plovdiv-Varna cuando fue desviado a la cuarta vía en la estación de Kaloyanovets. El tren pasó la señal de entrada a 106 km/h y entró en los cambios de aguja n.º 2/4 a 104 km/h, cuando la velocidad permitida era de 40 km/h. La locomotora pasó por el cambio n.º 2 gracias a la pieza contrarrail y descarriló en el cambio n.º 4, colisionando con el parapeto metálico del puente y un pilar de catenaria antes de volcarse. Falleció el maquinista-locomotora primer agente y cuatro personas resultaron heridas.",
+ "causa_directa": "Paso de la señal de entrada a 106 km/h y entrada en los cambios de aguja n.º 2/4 a 104 km/h cuando la velocidad permitida era de hasta 40 km/h (límite debida al paso por cambios de aguja en desvío con radio R 300 m). Los maquinistas no respetaron las señales ni las normas de explotación técnica aplicables.",
+ "causas_sistemicas": "Los maquinistas no cumplieron los reglamentos de explotación técnica (Ordenanza n.º 58), ni las instrucciones internas PPRLS 505/13 de BDZ-Servicio de Viajeros. El Jefe de Servicios de Pasajeros de la División de Plovdiv no cumplió sus obligaciones de formación y seguimiento del sistema ALS según RLS 701-2/2004.",
+ "recomendaciones": [
+  "Las empresas ferroviarias licenciadas no permitirán que personal de locomotoras no cualificado para trabajar con ALS entre en turno de trabajo.",
+  "Las empresas ferroviarias deberán impedir la operación de material rodante sin ALS o con ALS inoperativo o apagado en secciones equipadas con ALS.",
+  "La RAEA modificará el art. 192 del Reglamento n.º 58/2006 para incluir la prohibición de circular con equipo ALS a bordo inoperativo en secciones equipadas con ALS.",
+  "La RAEA modificará el art. 23 del Reglamento n.º 54/2003 para establecer exámenes psicológicos obligatorios al personal operativo que haya causado accidentes ferroviarios, a propuesta del presidente de la Comisión de investigación designada por MTITC."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-12",
+ "titulo_erail": "Train derailment, 7/12/2014, Kaloyanovets, Bulgaria (Bulgaria)",
+ "ubicacion_erail": "Kaloyanovets, Bulgaria",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
+ "geo_veredicto": "sin_coords",
+ "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
+ "metodo_geo": "sin_geo"
+}

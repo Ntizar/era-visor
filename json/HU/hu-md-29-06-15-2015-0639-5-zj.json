@@ -1,0 +1,47 @@
+{
+ "id": "hu-md-29-06-15-2015-0639-5-zj",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2015/29-06-15 - 2015-0639-5 zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-0639-5 y 2016-0176-5",
+ "titulo": "Incendios en vagones de mercancías en estaciones de Nagyigmánd-Bábolna y Kisbér (Hungría)",
+ "fecha_suceso": "2015-06-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Nagyigmánd-Bábolna",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía III de la estación Nagyigmánd-Bábolna; segundo suceso en estación Kisbér, vía principal de paso n.º II"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 29 de junio de 2015, la carga del segundo vagón del tren de mercancías n.º 91869 comenzó a arder entre las estaciones Komárom-Rendező y Nagyigmánd-Bábolna, deteniéndose el tren en la estación Nagyigmánd-Bábolna. El 12 de febrero de 2016, un suceso similar ocurrió con el tren n.º 91861 en la estación Kisbér, donde la carga del segundo vagón ardía con llamas al pasar por la estación. En ambos casos la causa fue la ignición de una red plástica de sujeción de carga por gotas de aceite caliente y hollín incandescente del escape de locomotoras diésel obsoletas de la serie 628. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "Gotas de aceite caliente y trozos de hollín incandescente procedentes del sistema de escape de locomotoras diésel de la serie 628 incendiaron la red plástica que cubría la carga de los vagones, cuyo punto de inflamación (375 ± 5 °C) era inferior a la temperatura de los gases de escape, propagándose el fuego a la carga transportada.",
+ "causas_sistemicas": "Las locomotoras diésel de la serie 628, fabricadas en los años 70, carecían de apagachispas y emitían regularmente partículas sólidas calientes por el escape. La normativa ferroviaria vigente no contemplaba restricciones para clasificar vagones con carga potencialmente inflamable detrás de locomotoras diésel. Los materiales de sujeción de carga (redes plásticas) tenían un punto de ignición inferior al de los productos de combustión de las locomotoras, y la carga expedida como no inflamable contenía en realidad material inflamable (espuma plástica aislante).",
+ "recomendaciones": [
+  "BA2015-0639-5-01: Al Ministerio de Desarrollo Nacional (Sección Principal de Autoridad Ferroviaria) – Examinar el estado técnico de las locomotoras diésel de la serie 628 no modernizadas, con especial atención al riesgo de incendio por partículas incandescentes del sistema de escape, y adoptar medidas pertinentes.",
+  "BA2015-0639-5-02: A la Dirección General Nacional de Protección contra Catástrofes – Reexaminar desde el punto de vista de protección contra incendios las condiciones de uso de los elementos de sujeción de carga en transporte ferroviario y proponer regulación normativa si es necesario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Segundo suceso similar el 12 de febrero de 2016 en estación Kisbér con el tren n.º 91861. Registrado en ERA con número HU-4810.",
+ "fecha": "2015-06-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6308578,
+ "lng": 18.0507159,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nagyigmánd-Bábolna",
+ "estacion": "Nagyigmánd-Bábolna"
+}

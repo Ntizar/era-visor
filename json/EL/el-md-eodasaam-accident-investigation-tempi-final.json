@@ -1,0 +1,39 @@
+{
+ "id": "el-md-eodasaam-accident-investigation-tempi-final",
+ "pais": "EL",
+ "erail_id": null,
+ "md_es": "md-es/EL/2023/eodasaam_accident_investigation_tempi-final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RL01-2025",
+ "titulo": "Colisión frontal entre un tren de pasajeros y un tren de mercancías en Tempi, Grecia, 28 de febrero de 2023",
+ "fecha_suceso": "2023-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Tempi",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "ΕΟΔΑΣΑΜΜ (Organismo Nacional de Investigación de Accidentes Aéreos y Ferroviarios y Seguridad del Transporte)",
+  "OSE (Hellenic Railway Organisation of Greece – Οργανισμός Σιδηροδρόμων Ελλάδος)",
+  "RAS (Ρυθμιστική Αρχή Σιδηροδρόμων)"
+ ],
+ "resumen": "El 28 de febrero de 2023 se produjo una colisión frontal entre un tren de pasajeros y un tren de mercancías en Tempi (Grecia). El accidente causó la muerte de al menos 57 personas, cuyos nombres y edades se recogen en el informe. La investigación fue llevada a cabo por el Organismo Nacional Helénico de Investigación de Accidentes Ferroviarios (EODASAAM) conforme a la Directiva (UE) 2016/798 y el Reglamento de Ejecución (UE) 2020/572.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El texto proporcionado está mayormente incompleto; las secciones centrales del informe con detalles del suceso, análisis causal y recomendaciones no están incluidas en el fragmento recibido.",
+ "fecha": "2023-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

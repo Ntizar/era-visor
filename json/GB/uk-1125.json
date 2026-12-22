@@ -1,0 +1,48 @@
+{
+ "id": "uk-1125",
+ "pais": "GB",
+ "erail_id": "UK-1125",
+ "md_es": "md-es/UK/2011/120322_R052012_Bromsgrove_06042011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2012",
+ "titulo": "Fallo parcial del Puente 94 cerca de Bromsgrove, línea Birmingham–Gloucester, 6 de abril de 2011",
+ "fecha_suceso": "2011-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Bromsgrove",
+  "provincia": "Worcestershire",
+  "pk": null,
+  "linea": "Birmingham-Gloucester y Bristol (Barnt Green a Westerleigh Junction vía Dunhampstead)",
+  "texto": "Puente 94, 0,35 millas al sur de la estación de Bromsgrove, vía principal descendente en 55 millas 61,5 cadenas"
+ },
+ "entidades": [
+  "Network Rail",
+  "Owen Williams Railways",
+  "Amey"
+ ],
+ "resumen": "El 6 de abril de 2011, un jefe auxiliar de sección de vía de Network Rail descubrió que el Puente 94, situado en la línea principal entre Birmingham y Gloucester, estaba colapsando. El balastro caía a un curso de agua con cada tren que pasaba, lo que obligó a imponer restricciones de velocidad de emergencia y desviar los trenes por otras vías. La ruta permaneció parcial o totalmente bloqueada hasta las 07:00 del 8 de abril, tras 36 horas de interrupción grave. Nadie había inspeccionado la parte de la estructura donde se produjo el fallo desde 2001, ya que ni Railtrack/Network Rail ni su contratista reconocieron la necesidad de personal formado para entrar en un espacio confinado.",
+ "causa_directa": "Fallo parcial del tablero del Puente 94 que soportaba la vía principal descendente, provocado por la degradación no detectada de la estructura al no haber sido inspeccionada la zona afectada desde 2001.",
+ "causas_sistemicas": "Ni Railtrack/Network Rail ni su contratista de inspección de estructuras reconocieron la necesidad de personal formado y equipado para entrar en un espacio confinado a fin de examinar la estructura. Como resultado, el estado de la parte de la estructura que soportaba la vía era desconocido. Deficiencias en el régimen de inspección de estructuras y en la información disponible para los ingenieros examinadores.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): introducir un programa de marcado de la posición de todas las estructuras que soportan la vía y que no son aparentes desde la superficie, de modo que su presencia pueda ser tenida en cuenta por los responsables de gestionar incidentes, mantener el ferrocarril y diseñar y actualizar la infraestructura.",
+  "Recomendación 2 (destinatario: Network Rail): revisar las formas en que inspecciona visualmente aquellas estructuras que no pueden verse desde una ubicación de observación segura y donde el acceso está restringido; considerar inspecciones eficaces y medidas alternativas para gestionar el riesgo, e implementar cualquier mejora necesaria en el régimen de inspecciones.",
+  "Recomendación 3 (destinatario: Network Rail): mejorar la información de referencia disponible para los responsables de revisar los informes de inspección de estructuras, para aumentar la precisión y eficacia de los procesos de revisión y evaluación de los informes."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-04-06",
+ "titulo_erail": "Other, 06/04/2011, Between Bromsgrove and Stoke Works Junction. (United Kingdom)",
+ "ubicacion_erail": "Between Bromsgrove and Stoke Works Junction.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3201581,
+ "lng": -2.0499793,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bromsgrove",
+ "estacion": "Bromsgrove"
+}

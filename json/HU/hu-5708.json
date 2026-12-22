@@ -1,0 +1,43 @@
+{
+ "id": "hu-5708",
+ "pais": "HU",
+ "erail_id": "HU-5708",
+ "md_es": "md-es/HU/2018/HU-5708 - 2018-0736-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-0736-5",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Iváncsa por aguja cortada previamente",
+ "fecha_suceso": "2018-06-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Iváncsa",
+  "provincia": null,
+  "pk": null,
+  "linea": "tramo Iváncsa–Pusztaszabolcs",
+  "texto": "Estación de Iváncsa, desvío n.º 9, vía n.º IV"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MMV Zrt."
+ ],
+ "resumen": "El 23 de junio de 2018 a las 00:10, el tren de mercancías n.º 95817 descarriló en la estación de Iváncsa (Hungría) al pasar sobre la aguja n.º 9, cuyos raíles de punta estaban alejados de los raíles base tras haber sido cortada previamente por un tren de trabajo. El corte de la aguja se debió a que el tren de trabajo fue despachado con señal manual en lugar de maniobra reglamentaria de señales, y el operador de agujas no accionó ni verificó la aguja. El tren descarrilado avanzó 90 metros causando graves daños en vehículos y vía, sin fallecidos ni heridos.",
+ "causa_directa": "Los raíles de punta del desvío n.º 9 estaban alejados de ambos raíles base tras haber sido cortados por un tren de trabajo anterior; el operador de agujas no comprobó la utilizabilidad de la aguja al establecer la ruta y el maquinista no pudo percibir la aguja en posición de desvío desde el tren en marcha.",
+ "causas_sistemicas": "El personal no disponía de conocimientos adecuados sobre las instrucciones de circulación de trenes de trabajo. El diseño del primer vagón del convoy empujado no permitía al maniobrador supervisar la ruta. El operador de agujas, por costumbre, no realizaba la prueba de utilizabilidad en las agujas. Los controles no detectaron ni corrigieron este error basado en la rutina.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-23",
+ "titulo_erail": "Train derailment, 23-06-18, Iváncsa (Hungary)",
+ "ubicacion_erail": "Iváncsa",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1771845,
+ "lng": 18.8114857,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Iváncsa",
+ "estacion": "Iváncsa"
+}

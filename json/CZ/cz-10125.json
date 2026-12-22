@@ -1,0 +1,47 @@
+{
+ "id": "cz-10125",
+ "pais": "CZ",
+ "erail_id": "CZ-10125",
+ "md_es": "md-es/CZ/2021/CZ-10125 - 220905_Final_report_Bori_les_210922.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2750/2021/DI",
+ "titulo": "Caída del jefe de tren por la puerta exterior del compartimento de servicio del coche motor en la estación de Boří les",
+ "fecha_suceso": "2021-09-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Boří les",
+  "provincia": null,
+  "pk": "85,285",
+  "linea": null,
+  "texto": "Vía férrea, categoría regional, extremo de Břeclav de la estación de Boří les, pk 85,285"
+ },
+ "entidades": [
+  "Správa železnic",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 22 de septiembre de 2021, durante la circulación del tren regional de pasajeros Os 11451, el jefe de tren cayó desde la puerta exterior del compartimento de servicio del coche motor (serie 854) mientras el tren estaba en marcha. La causa inmediata fue la apertura inesperada de dicha puerta durante la circulación. El factor contribuyente fue el mantenimiento y verificación insuficientes de la puerta, cuyo estado técnico inadecuado impedía percibir visualmente si estaba correctamente cerrada o no.",
+ "causa_directa": "Apertura inesperada de la puerta exterior del compartimento de servicio del coche motor durante la circulación del tren Os 11451.",
+ "causas_sistemicas": "Los procedimientos de verificación y mantenimiento para garantizar el estado técnico adecuado de los coches motor de la serie 854 no establecían los parámetros límite del mecanismo de bloqueo y aseguramiento de la puerta exterior del compartimento de servicio.",
+ "recomendaciones": [
+  "Al Drážní úřad: que garantice en České dráhy, a. s. la determinación de las verificaciones y sus parámetros en el mantenimiento de la puerta exterior del compartimento de servicio de los coches motor serie 854, la determinación de los límites para los pestillos telescópicos del mecanismo y el registro de dichas verificaciones hasta el final de la vida útil; así como la determinación del método de verificación por parte del personal de tren al inicio de la jornada y la acreditación documentada del personal.",
+  "Al Drážní úřad: que garantice en los operadores ferroviarios checos que explotan automotores con solución constructiva similar de la puerta exterior del compartimento de servicio (series 820, 850 y 851 de Vagónka Tatra Studénka) la realización de verificaciones más estrictas de dichas puertas y su registro.",
+  "Al Drážní úřad: remisión de la recomendación 2 a todos los propietarios y operadores de automotores de las series 820, 850 y 851 de Vagónka Tatra Studénka fuera de la República Checa a través de la Red de Autoridades Nacionales de Seguridad de la Agencia de la UE para los Ferrocarriles."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-09-22",
+ "titulo_erail": "Accident to persons caused by RS in motion, 22-09-2011, Boří les station (Czech Republic)",
+ "ubicacion_erail": "Boří les station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7379331,
+ "lng": 16.8672157,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Boří les",
+ "estacion": "Boří les"
+}

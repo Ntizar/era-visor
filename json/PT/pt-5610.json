@@ -1,0 +1,39 @@
+{
+ "id": "pt-5610",
+ "pais": "PT",
+ "erail_id": "PT-5610",
+ "md_es": "md-es/PT/2018/PT-5610 - RI_2021_02_Colhida Leixoes_pub.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_RI2021/02",
+ "titulo": "Atropello de un trabajador por material rodante durante maniobras en la estación de Leixões, el 21-02-2018",
+ "fecha_suceso": "2018-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Leixões",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Sector de clasificación (Triagem) de la estación de Leixões, vía R1"
+ },
+ "entidades": [
+  "Infraestruturas de Portugal, S.A.",
+  "MEDWAY",
+  "GPIAAF"
+ ],
+ "resumen": "Un trabajador de la empresa MEDWAY fue atropelado y falleció durante maniobras de clasificación en el sector de la estación de Leixões. El accidente ocurrió cuando el maquinista de la locomotora puso en marcha la formación sin percatarse de la presencia del inspector a pie en la vía R1. Las condiciones de iluminación deficientes en la zona de clasificación, la ausencia de un camino peatonal formalizado entre los sectores de clasificación y estación, y el ruido ambiental que dificultó percibir la aproximación de la locomotora fueron factores determinantes del suceso.",
+ "causa_directa": "El maquinista no vislumbró al inspector que se encontraba en la vía R1 debido a las deficientes condiciones de iluminación en la zona de clasificación, y puso en marcha la formación sin comprobar previamente la ausencia de personas en la vía.",
+ "causas_sistemicas": "Ausencia de un camino peatonal formalizado entre el extremo este del sector de clasificación y el sector de la estación; condiciones de iluminación insuficientes en la zona de clasificación; ruido ambiental derivado de la actividad portuaria y del tráfico en el viaducto de la A28 que dificultó la percepción auditiva de la aproximación de la locomotora; falta de evaluación integral de riesgos para trabajadores expuestos a maniobras en dicha zona.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 21-02-18, Leixões (Portugal)",
+ "ubicacion_erail": "Leixões",
+ "n_recomendaciones_erail": 7,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

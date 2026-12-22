@@ -1,0 +1,48 @@
+{
+ "id": "fr-10153",
+ "pais": "FR",
+ "erail_id": "FR-10153",
+ "md_es": "md-es/FR/2021/FR-10153 - BEATT_2021-12_Rapport_Hericy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2021-12",
+ "titulo": "Atropello de un peatón por un tren en el paso a nivel para peatones n.º 27a en Héricy (Seine-et-Marne)",
+ "fecha_suceso": "2021-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Héricy",
+  "provincia": "Seine-et-Marne",
+  "pk": null,
+  "linea": "Corbeil-Essonnes a Montereau",
+  "texto": "Paso a nivel para peatones n.º 27a en Héricy, sentido París Gare de Lyon–Montereau-Fault-Yonne"
+ },
+ "entidades": [
+  "SNCF Réseau"
+ ],
+ "resumen": "El 8 de noviembre de 2021, un tren de cercanías sin viajeros que circulaba desde París Gare de Lyon en dirección a Montereau-Fault-Yonne atropelló a un peatón en el paso a nivel para peatones n.º 27a en Héricy (Seine-et-Marne). El peatón resultó herido pero su pronóstico vital no estaba comprometido y fue dado de alta al día siguiente. La causa directa fue la travesía de las vías por el peatón sin haber percibido la llegada inminente del tren. Ningún elemento de la conducción del tren fue causa del accidente.",
+ "causa_directa": "La travesía de las vías férreas por el peatón en el paso a nivel sin que hubiera percibido la llegada inminente del tren.",
+ "causas_sistemicas": "La atención del peatón probablemente centrada en su teléfono móvil, reduciendo su vigilancia; condiciones meteorológicas de niebla que redujeron la visibilidad del tren; el tren no circulaba habitualmente a esa hora ni en ese lugar; alertas sonoras de un tren anterior pudieron confundirse con las del tren accidentado; una seta vegetal limitaba la visibilidad hacia las vías; ninguna señal sonora ni visual advertía a los peatones de la llegada inminente de un tren.",
+ "recomendaciones": [
+  "R1 – Al ayuntamiento de Héricy: suprimir definitivamente el paso a nivel para peatones n.º 27a, teniendo en cuenta las pasarelas desniveladas existentes en las proximidades.",
+  "R2 – A la DGITM y al EPSF: en el marco del grupo de reflexión «peatones» dirigido por el EPSF, prestar atención particular a los PF de categoría 3 identificando problemáticas específicas y soluciones asociadas, en vista de una eventual modificación de la ordenanza de 18 de marzo de 1991 relativa a la clasificación, reglamentación y equipamiento de los pasos a nivel.",
+  "Invitación a SNCF Réseau y a la Delegación para la Seguridad Vial: continuar la comunicación dirigida sobre los peligros de las distracciones por uso de teléfonos móviles.",
+  "Invitación a los gestores de la vía pública y autoridades de tráfico: examinar durante los diagnósticos de seguridad periódicos la conveniencia de mantener abiertos estos pasos a la luz de la evolución de los contextos locales.",
+  "Invitación al Céréma: precisar en los documentos de ayuda a los diagnósticos de seguridad de los PF la necesidad de examinar el PLU, identificar pasarelas desniveladas próximas, realizar observaciones de peatones y estudiar condiciones de alumbrado público."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2021-11-08",
+ "titulo_erail": "Level crossing accident, 8/11/2021, Héricy",
+ "ubicacion_erail": "Héricy",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.4427392,
+ "lng": 2.7607709,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Héricy",
+ "estacion": "Héricy"
+}

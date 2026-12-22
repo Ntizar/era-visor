@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2011-109-5-090311",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-109-5-090311.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-109-5",
+ "titulo": "Colisión entre tren regional y automóvil en paso a nivel no protegido entre Hortobágy y Balmazújváros",
+ "fecha_suceso": "2011-03-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hungría",
+  "pk": "352",
+  "linea": "Füzesabony–Fehérgyarmat (tramo entre Hortobágy y Balmazújváros)",
+  "texto": "Paso a nivel no protegido técnicamente en el PK 352, entre las estaciones de Hortobágy y Balmazújváros"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren regional de viajeros n.º 6517, que circulaba entre Hortobágy y Balmazújváros a unos 78-80 km/h, colisionó con un automóvil en un paso a nivel no protegido situado en el PK 352. El conductor del vehículo particular, que regresaba de una explotación agrícola, percibió tarde el tren que se acercaba y entró en el paso a nivel pese a haber iniciado el frenado. Las tres personas que viajaban en el automóvil perdieron la vida. El tren se detuvo 376 m después del punto de impacto.",
+ "causa_directa": "El conductor del vehículo de motor percibió tarde el tren que se acercaba (a solo 9-10 metros antes del paso a nivel) y, a pesar de frenar, entró en el paso a nivel donde colisionó con el tren n.º 6517.",
+ "causas_sistemicas": "La señal de tráfico «inicio del paso a nivel ferroviario» vista desde la dirección de llegada del vehículo estaba colocada a una altura inadecuada (~80 cm), incumpliendo la normativa vigente, aunque no se consideró factor determinante en el accidente.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-03-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

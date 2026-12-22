@@ -1,0 +1,43 @@
+{
+ "id": "de-md-138-plochingen-22-07-16",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2016/138_Plochingen_22-07-16.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-07/007-3323",
+ "titulo": "Colisión lateral entre maniobra (Rf) y expreso regional RE 22011 en la estación de Plochingen, Alemania",
+ "fecha_suceso": "2016-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Plochingen",
+  "provincia": null,
+  "pk": "0,50",
+  "linea": null,
+  "texto": "Unión de agujas W90/W91, puesto de mando Plochingen 2"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB ZugBus Regionalverkehr Alb-Bodensee"
+ ],
+ "resumen": "El 22 de julio de 2016 a las 07:49 h, un tren expreso regional (RE 22011) colisionó lateralmente con una maniobra (Rf) en la unión de agujas W90/W91 de la estación de Plochingen. La Rf había pasado indebidamente por delante de una señal luminosa que indicaba parada, deteniéndose justo antes de los labios de la aguja W90, lo que provocó un aislamiento no libre de perfil en la aguja W91. El sistema de enclavamiento mostraba incorrectamente la ocupación solo en el ramal derecho de la W90, permitiendo al Fdl establecer una ruta de desvío a través de la W91 para el RE 22011 sin percibir el riesgo. A pesar de la frenada de emergencia del maquinista del RE 22011, la colisión no pudo evitarse.",
+ "causa_directa": "El paso indebido de la Rf por delante de la señal Ls W91Y que indicaba alto, seguida de su parada inmediata antes de los labios de la aguja W90, generó un aislamiento no libre de perfil en la aguja W91. Esta particularidad técnica impidió que el sistema de enclavamiento indicase correctamente la ocupación del perfil, permitiendo la circulación autorizada del RE 22011 a través de la W91 hacia la Rf estacionada.",
+ "causas_sistemicas": "La funcionalidad limitada del tope de perfil en aislamientos no libre de perfil, combinada con la longitud específica del vehículo (25,50 m) y la posición de parada no asegurada operativa/técnicamente, creó una configuración de riesgo no contemplada en el pliego de condiciones de los puestos de mando ni cubierta en el análisis de riesgos ESTW. Las instrucciones operativas paralelas al marco normativo existente carecen de carácter duradero y seguro.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se formularon recomendaciones de seguridad. DB Netz AG emitió la instrucción operativa BM 2016-030/B-BW como medida correctiva general.",
+ "fecha": "2016-07-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.7129746,
+ "lng": 9.4117285,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Plochingen",
+ "estacion": "Plochingen"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-6279",
+ "pais": "CZ",
+ "erail_id": "CZ-6279",
+ "md_es": "md-es/CZ/2020/CZ-6279-Investigation_Report_Dobrickov_Struharov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1733/2020/DI",
+ "titulo": "Colisión del tren Os 19104 con un autobús en el paso a nivel P6029 entre Postupice y Benešov u Prahy con descarrilamiento",
+ "fecha_suceso": "2020-06-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "6,448",
+  "linea": "Trhový Štěpánov – Benešov u Prahy",
+  "texto": "Paso a nivel P6029, vía de tráfico, entre las estaciones de Postupice y Benešov u Prahy"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 14 de junio de 2020 a las 6:36 h, el tren regional de pasajeros Os 19104 colisionó con un autobús en el paso a nivel ferroviario P6029 situado en el km 6,448 de la línea Trhový Štěpánov – Benešov u Prahy, entre las estaciones de Postupice y Benešov u Prahy. Como consecuencia de la colisión, una de las ejes del vehículo tractor ferroviario del tren descarriló. El suceso dejó 11 heridos y daños por un total de 4 384 195 CZK.",
+ "causa_directa": "El ingreso indebido del autobús en el paso a nivel P6029 en el momento en que se aproximaba el tren Os 19104, causado por la actuación del conductor del autobús, que no respetó la advertencia luminosa y acústica del dispositivo de enclavamiento del paso a nivel y no comprobó si podía cruzar el paso a nivel de forma segura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2020-06-14",
+ "titulo_erail": "Level crossing accident, 14-06-20, open line between Dobríckov a Struharov railway stops (Czech Republic)",
+ "ubicacion_erail": "open line between Dobríckov a Struharov railway stops",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

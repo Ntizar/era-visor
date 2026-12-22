@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-zz-roztoky-u-prahy-270313",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2013/ZZ_Roztoky_u_Prahy-270313.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-922/2013/DI",
+ "titulo": "Circulación no autorizada del tren Os 12149 más allá de la señal S3a y entrada en vía del tren EC 379 en Roztoky u Prahy",
+ "fecha_suceso": "2013-03-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Roztoky u Prahy",
+  "provincia": null,
+  "pk": "421,311",
+  "linea": "ferrocarril de ámbito nacional",
+  "texto": "vía de estación n.º 3a, señal principal de salida S3a"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El tren regional de pasajeros Os 12149 superó la señal principal de salida S3a con señal «Alto» (roja) en la estación de Roztoky u Prahy, activando la aguja número 6 e entrando en la vía establecida para el tren de larga distancia EC 379 que se aproximaba. El maquinista no respetó ni la señal roja de la señal principal ni la preanunciación del repetidor del freno automático de tren HDV. El tren se detuvo antes de producirse una colisión. No hubo heridos; el daño total ascendió a 220 000 CZK.",
+ "causa_directa": "No detención del tren Os 12149 ante la señal «Alto» de la señal principal de salida S3a en la estación de Roztoky u Prahy, por incumplimiento de la señal previa «Alto» en el repetidor de señal del protector automático de tren HDV del tren.",
+ "causas_sistemicas": "Ausencia de medios técnicos de protección en la estación que impidieran activamente la circulación no autorizada más allá de la señal prohibida. No aviso al maquinista de la demora por motivos de tráfico. Falta de adopción de medidas adecuadas y eficaces por parte del gestor de infraestructura y del transportista tras sucesos similares previos (Paskov 2009, Přerov 2009, Baška 2011, Praha-Libeň 2011).",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC: acelerar la implantación del ETCS en servicio tanto en líneas nacionales como regionales.",
+  "Al gestor de infraestructura SŽDC: en líneas donde no se implantará ETCS a largo plazo, instalar dispositivos técnicos de parada de emergencia automática ante paso no autorizado de señal (p. ej. sistema VNPN).",
+  "Al gestor de infraestructura SŽDC: en estaciones sin dispositivo técnico de parada automática y donde se expidan trenes con señal de la señal principal, garantizar el procedimiento del art. 2979 letra e) de la normativa interna SŽDC D1 para trenes con pasajeros de pie.",
+  "Al transportista České dráhy, a. s.: acelerar la instalación del equipamiento móvil ETCS en los materiales rodantes para aprovechar plenamente sus funciones cuando el sistema entre en servicio.",
+  "A la Autoridad Ferroviaria: adoptar medidas para garantizar la realización de las recomendaciones anteriores por demás gestores de infraestructura y transportistas en vías nacionales y regionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-03-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1591336,
+ "lng": 14.3983502,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Roztoky u Prahy",
+ "estacion": "Roztoky u Prahy"
+}

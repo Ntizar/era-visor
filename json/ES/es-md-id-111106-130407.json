@@ -1,0 +1,38 @@
+{
+ "id": "es-md-id-111106-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-111106-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0047/2006",
+ "titulo": "Arrollamiento de una persona entre las estaciones de Rubí y San Cugat del Vallés, provincia de Barcelona",
+ "fecha_suceso": "2006-11-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Barcelona",
+  "pk": "10,450",
+  "linea": "Línea 246 Castellbisball-Mollet Sant Fost",
+  "texto": "Plena vía, a la salida del túnel de Rubí, trayecto Rubí–Cerdanyola Universidad, sentido de la marcha margen derecha, vía I"
+ },
+ "entidades": [
+  "Adif",
+  "Renfe"
+ ],
+ "resumen": "Un varón de 62 años falleció al ser arrollado por el tren de mercancías nº 42557 de Renfe (locomotora 250032, 21 vehículos, 458 t) en el pk 10,450 de la línea 246 Castellbisball-Mollet Sant Fost, entre las estaciones de Rubí y San Cugat del Vallés. La víctima salió súbitamente de los cañaverales situados en la margen derecha invadiendo el gálibo de la vía, con un útil de labranza (azada) en la mano, utilizando una traviesa como yunque para ajustarla. El maquinista advirtió con silbatos de forma constante pero no pudo evitar el atropello. El tren circulaba a 97 km/h, inferior a los 100 km/h permitidos.",
+ "causa_directa": "Invasión intempestiva del gálibo de la vía por parte de la víctima, que accedió súbitamente a las inmediaciones de la vía utilizando una traviesa como elemento de yunque para arreglar la azada que portaba, sin percatarse de la llegada del tren.",
+ "causas_sistemicas": "El tramo discurre por zona rural sin cerramiento ni vallado perimetral, existiendo caminos próximos que cruzan la vía formando pasos irregulares sobre ella.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

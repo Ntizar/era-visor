@@ -1,0 +1,41 @@
+{
+ "id": "gb-md-uk-28-02-2017-r162017-171127-camden-junction-south",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2017/UK 28.02.2017 R162017_171127_Camden_Junction_South.md",
+ "modelo": "qwen4-max",
+ "expediente": "16/2017",
+ "titulo": "Casi accidentes con trabajadores de vía en Camden Junction South, Londres, 28 de febrero de 2017",
+ "fecha_suceso": "2017-02-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Camden Junction South",
+  "provincia": "Londres",
+  "pk": null,
+  "linea": "LEC1 (ruta London North Western (South) de Network Rail), Línea A hacia London Euston",
+  "texto": "Inmediaciones de Camden Junction South, a 1 milla 10 cadenas (1,8 km) de London Euston; Línea A en sentido hacia Londres; segundo incidente unos 510 metros más adelante"
+ },
+ "entidades": [
+  "Network Rail"
+ ],
+ "resumen": "Alrededor de las 01:03 horas del martes 28 de febrero de 2017, un tren de pasajeros que circulaba hacia London Euston estuvo a punto de atropellar a un trabajador de vía que participaba en la toma de posesión de la vía para trabajos de ingeniería cerca de Camden Junction South. El tren circulaba a unas 47 mph (76 km/h) y el trabajador logró salir de la vía antes de que el tren pasara. Unos cuatro minutos después, el mismo tren protagonizó otro casi accidente con un segundo trabajador unos 510 metros más adelante; este no pudo salir de la vía por la limitada holgura, pero el tren se detuvo justo antes de alcanzarlo. No hubo lesiones ni retrasos significativos. Los incidentes ocurrieron porque el señalizador autorizó a los trabajadores a entrar en una vía sobre la que acababa de encaminar un tren, al haber pasado por alto que se estaban implantando trabajos de ingeniería en ella.",
+ "causa_directa": "El señalizador autorizó a los trabajadores de vía a entrar en una vía sobre la que acababa de encaminar un tren, habiendo pasado por alto que se estaban realizando trabajos de ingeniería en dicha vía, debido a una pérdida de información durante los procesos de implementación de los trabajos.",
+ "causas_sistemicas": "La disposición y el formato de la documentación asociada a los trabajos (Aviso Operativo Semanal) y la naturaleza e implementación de los procesos locales en el centro de señalización favorecieron la pérdida de información; posible fatiga del señalizador, con una gestión del riesgo de fatiga por parte de Network Rail no ajustada a las buenas prácticas actuales. Factores subyacentes: procesos y métodos para gestionar y comunicar información de trabajos de ingeniería en modernos centros de señalización de múltiples paneles, y procesos que aún exigen la presencia de personas en la vía durante el período de transición antes de que la protección esté completamente implantada.",
+ "recomendaciones": [
+  "Network Rail: revisar y mejorar el proceso de implementación de ventanas de ocupación en cabinas de señalización y centros de control con múltiples puestos de trabajo, optimizando la gestión de la información escrita y verbal entre señalizadores y PICOP (diseño y uso de libros y formularios, diagramas de vías, contenido y momento de las comunicaciones verbales, herramientas tecnológicas de apoyo y variaciones locales).",
+  "Network Rail: investigar formas de mejorar la disposición y el formato del Aviso Operativo Semanal para optimizar su legibilidad y compatibilidad de la información, considerando un mayor uso de diagramas.",
+  "Network Rail: como parte de su Estrategia de Acceso Seguro de los Trabajadores de la Vía, revisar críticamente el proceso de gestión de ocupaciones y reducir la necesidad de que el personal esté en la vía para tomar o devolver una ocupación, considerando tecnologías como dispositivos de accionamiento de circuitos de vía operados a distancia y la autoprotección mediante interacción con la señalización o el control de trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Se identificaron dos puntos de aprendizaje: que el personal crítico para la seguridad esté preparado y en condiciones para el servicio (sueño suficiente y comunicación de la fatiga), y que los trabajadores de vía que trabajan solos permanezcan alerta ante los riesgos incluso cuando crean trabajar bajo protección, caminando de cara al tráfico cuando sea posible.",
+ "fecha": "2017-02-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

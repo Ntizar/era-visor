@@ -1,0 +1,41 @@
+{
+ "id": "de-6167",
+ "pais": "DE",
+ "erail_id": "DE-6167",
+ "md_es": "md-es/DE/2019/DE-6167 - UB_Berlin_Zoologischer_Garten_-_Berlin_Hbf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2019-10/003-3323",
+ "titulo": "Incendio de un vagón del tren especial de fútbol DPE 86363 en la línea 6109 cerca de Berlín Bellevue",
+ "fecha_suceso": "2019-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Berlin Zoologischer Garten-Berlin Hbf",
+  "provincia": null,
+  "pk": "710",
+  "linea": "6109",
+  "texto": "Entre las estaciones de S-Bahn de Berlín Bellevue y Berlin Zoologischer Garten, PK 710, línea 6109"
+ },
+ "entidades": [
+  "CB GmbH",
+  "S-Bahn Berlin",
+  "Centralbahn AG"
+ ],
+ "resumen": "El 19.10.2019, durante el trayecto del tren de pasajeros especial de fútbol DPE 86363 (operado por CB GmbH) entre Berlín-Charlottenburg y Berlín, se produjo un incendio en un vagón histórico con calefacción de agua caliente tipo Whzdes. El humo había sido detectado previamente durante el estacionamiento en Berlín-Grunewald Gdn, pero se atribuyó a vapor del calentador. El incendio se originó por la disfunción del protector de calefacción debida a un mantenimiento deficiente, lo que provocó sobrecalentamiento, evaporación del anticongelante y su ignición. Se evacuaron unos 760 pasajeros sin incidentes personales.",
+ "causa_directa": "La disfunción del protector de calefacción de la instalación de agua caliente, causada por un mantenimiento deficiente, impidió la desconexión automática de la corriente al alcanzar temperatura crítica. La consiguiente concentración del anticongelante Glysanthin G 48 generó un medio inflamable que se encendió por una chispa al conmutar la iluminación del compartimento.",
+ "causas_sistemicas": "Falta de programa de mantenimiento específico para vehículos históricos; ausencia de protección contra sobrecalentamiento en la serie del coche afectado; insuficiente cualificación del personal de explotación en el manejo de instalaciones de calefacción tipo Whzdes; deficiencias en la notificación y documentación de fallos durante la circulación; el sobrecalentamiento ya había sido observado y notificado por pasajeros en viajes anteriores sin que se subsanara; el BRW de la CB GmbH no contenía disposiciones sobre el manejo de la calefacción de coches tipo Whzdes.",
+ "recomendaciones": [
+  "Garantizar la explotación segura de las instalaciones de calefacción en coches con calefacciones del tipo Whzdes y análogas (sin protección contra sobrecalentamiento con desconexión autónoma), mediante medidas operativo-organizativas o preferiblemente técnicas. Destinatarios: empresas de transporte ferroviario, titulares de vehículos y órganos responsables del mantenimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-10-19",
+ "titulo_erail": "Fire in RS, 19/10/2019, Berlin Zoologischer Garten ‐ Berlin Hbf",
+ "ubicacion_erail": "Berlin Zoologischer Garten ‐ Berlin Hbf",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

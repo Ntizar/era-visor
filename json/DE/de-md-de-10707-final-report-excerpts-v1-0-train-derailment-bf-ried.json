@@ -1,0 +1,37 @@
+{
+ "id": "de-md-de-10707-final-report-excerpts-v1-0-train-derailment-bf-ried",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2025/de-10707 final report excerpts v1.0 train derailment bf riedlingen – bf rechtenstein 27072025.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión del tren RE 3227 con desprendimiento de ladera y descarrilamiento en Riedlingen-Zell",
+ "fecha_suceso": "2025-07-27",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Riedlingen-Zell",
+  "provincia": null,
+  "pk": null,
+  "linea": "Sigmaringen–Ulm",
+  "texto": "A la altura de la localidad de Riedlingen-Zell, terraplén junto a un puente carretero"
+ },
+ "entidades": [
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 27/07/2025 hacia las 18:08 h, el tren de pasajeros RE 3227 en trayecto Sigmaringen–Ulm colisionó con depósitos de un desprendimiento de ladera originado por una lluvia intensa en la zona de Riedlingen-Zell. El impacto provocó la pérdida del guiado de la vía y el descarrilamiento con casi todos los ejes del vehículo de cabeza. Este se deslizó cuesta arriba contra árboles, resultando tres fallecidos, cinco heridos graves y 31 leves. Los daños ascendieron a unos 10 millones de euros.",
+ "causa_directa": "Pérdida del guiado de la vía [F3] tras la colisión del RE 3227 con un desprendimiento de escombros/lodo [F2] que cayó en la zona de la vía como consecuencia de un evento de lluvia intensa [F1]. La alta velocidad del tren con pendulación y el diseño redondeado de los faldones frontales inferiores favorecieron el levantamiento del bogie de cabeza y el descarrilamiento.",
+ "causas_sistemicas": "Los riesgos de desprendimiento de ladera en el emplazamiento habían sido identificados teóricamente (cartografía de peligros del DZSF y escenarios de lluvia intensa de la ciudad de Riedlingen) pero no se habían comunicado ni incorporado plenamente a la operativa de DB InfraGO AG. Los sistemas de drenaje municipales superiores al terraplén no eran adecuados. El conflicto entre seguridad y puntualidad pudo influir en la toma de decisiones del personal local. Los centros de control de explotación no identificaron necesidad de medidas preventivas ante los eventos meteorológicos anunciados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe emitido por el BEU (Oficio Federal de Investigación de Accidentes). No se formula ninguna recomendación de seguridad dado que el gestor de infraestructura y los organismos ya llevan a cabo actividades preventivas amplias.",
+ "fecha": "2025-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

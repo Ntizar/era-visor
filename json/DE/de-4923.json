@@ -1,0 +1,38 @@
+{
+ "id": "de-4923",
+ "pais": "DE",
+ "erail_id": "DE-4923",
+ "md_es": "md-es/DE/2015/DE-4923.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-09/007-3323",
+ "titulo": "Colisión entre tren DPN 29503 y turismo en paso a nivel de Monzingen, línea Bingen (Rh.) – Saarbrücken",
+ "fecha_suceso": "2015-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kirn Bad Sobernheim",
+  "provincia": null,
+  "pk": "43,119",
+  "linea": "Bingen (Rh.) – Saarbrücken (línea 3511)",
+  "texto": "Paso a nivel con protección técnica (BÜSA) en el pk 43,119, entre las estaciones de Kirn y Bad Sobernheim, en el ámbito de la parada de Monzingen"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "vlexx GmbH"
+ ],
+ "resumen": "El 12.09.2015 a las 06:05 h, el tren DPN 29503 (Saarbrücken Hbf – Frankfurt (Main) Hbf) de la empresa vlexx GmbH colisionó con un turismo en el paso a nivel protegido técnicamente del pk 43,119 de la línea 3511 Bingen (Rh.) – Saarbrücken, en Monzingen. El conductor del turismo rodeó las barreras semiautomáticas cerradas de la BÜSA, ignorando la señal luminosa en rojo. La colisión se produjo a 138 km/h; fallecieron 5 personas en el turismo, que quedó totalmente destruido. El maquinista percibió el peligro aproximadamente 162 m antes del paso a nivel, pero una parada antes del punto de colisión era técnicamente imposible.",
+ "causa_directa": "El conductor del turismo ignoró la luz roja y rodeó las barreras semiautomáticas cerradas de la instalación de seguridad del paso a nivel (BÜSA), procedente del carril izquierdo desde la dirección de la B41.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 5,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-09-12",
+ "titulo_erail": "Level crossing accident, 12-09-15, Kirn - Bad Sobernheim (Germany)",
+ "ubicacion_erail": "Kirn - Bad Sobernheim",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

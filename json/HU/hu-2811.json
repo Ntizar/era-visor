@@ -1,0 +1,46 @@
+{
+ "id": "hu-2811",
+ "pais": "HU",
+ "erail_id": "HU-2811",
+ "md_es": "md-es/HU/2013/HU 01.10.2013 2013_0824_5_Vasvar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-824-5",
+ "titulo": "Descarrilamiento de tren de mercancías tras la estación de Vasvár (Hungría)",
+ "fecha_suceso": "2013-10-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Vasvár",
+  "provincia": null,
+  "pk": null,
+  "linea": "Zalaszentiván-Vasvár-Szombathely",
+  "texto": "Tramo recto después de abandonar el último desvío de la estación de Vasvár"
+ },
+ "entidades": [
+  "GySEV Zrt.",
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt."
+ ],
+ "resumen": "El 1 de octubre de 2013, los siete últimos vagones de un tren de mercancías (n.º 95970) que circulaba con vagones cargados por la estación de Vasvár descarrilaron en el tramo recto situado después de la estación, volcando parcialmente en el bosque junto al terraplén. La investigación determinó que en el lugar del descarrilamiento había una deformación plana que superaba el valor límite y que las actividades de supervisión de la vía realizadas antes del suceso no fueron seguidas de medidas eficaces. Para que se produjera el descarrilamiento fue necesario además que el bogie de un vagón presentara un comportamiento anómalo con la rotación obstaculizada. Siete vagones sufrieron daños graves y la vía requirió reconstrucción a lo largo de 120 m y reparación en otros 150 m.",
+ "causa_directa": "En el lugar del descarrilamiento había una sobreelevación que superaba el valor límite y una distorsión plana de unos 40 mm medible precisamente en el punto del bogie del vagón descarrilado. Los elementos deslizantes del bogie del coche no permitían el desplazamiento sin obstáculos, volviendo el movimiento más rígido y sensible a los defectos de la vía.",
+ "causas_sistemicas": "Debido a la demora del procedimiento de contratación pública para la regulación mecánica de la vía, el estado de la vía con riesgo de accidente se mantuvo durante más tiempo. Los defectos de vía detectados tres meses antes del accidente no fueron seguidos de reparación real ni de introducción de restricciones de velocidad.",
+ "recomendaciones": [
+  "La Vb no emite recomendación formal pero llama la atención sobre la necesidad de que, durante la supervisión de la vía, a la detección de deficiencias sigan siempre la introducción de restricciones proporcionales hasta que se proceda a su reparación"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-10-01",
+ "titulo_erail": "Train derailment, 10/1/2013, Vasvár (Hungary)",
+ "ubicacion_erail": "Vasvár",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.056967,
+ "lng": 16.800034,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vasvár",
+ "estacion": "Vasvár"
+}

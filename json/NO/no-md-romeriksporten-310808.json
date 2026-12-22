@@ -1,0 +1,39 @@
+{
+ "id": "no-md-romeriksporten-310808",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2008/Romeriksporten-310808.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2009/08",
+ "titulo": "Rotura de raíl en el túnel Romeriksporten entre Venjar y Oslo S, tren expreso 3734, 31 de agosto de 2008",
+ "fecha_suceso": "2008-08-31",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "11,5",
+  "linea": "Venjar – Oslo S",
+  "texto": "Km 11,5 en el interior del túnel Romeriksporten, vía principal"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "Flytoget AS",
+  "NSB"
+ ],
+ "resumen": "El 31 de agosto de 2008, el tren expreso 3720 comunicó un fuerte golpe entre rueda y raíl en el km 11,5 del túnel Romeriksporten. La situación fue reportada repetidamente por maquinistas a lo largo de las horas siguientes. El tren 3734 se detuvo e inspeccionó la vía, encontrando una rotura del raíl con unos 35 cm de la cabeza desprendidos. La investigación concluyó que el goteo prolongado de agua sobre el raíl, combinado con el paso de trenes, provocó un proceso de corrosión/erosión que originó la pérdida de material y la posterior iniciación y crecimiento de grietas hasta la rotura. Gracias a un maquinista muy observador de Flytoget AS, la anomalía fue detectada antes de que se produjera un accidente.",
+ "causa_directa": "El goteo prolongado de agua sobre el raíl y el paso de trenes por la zona de goteo generaron un proceso de corrosión/erosión que provocó una pérdida de material de unos 3 mm en la cabeza del raíl a lo largo de unos 80 cm, generando grandes cargas dinámicas de impulso que causaron la iniciación y desarrollo de grietas hasta la rotura del raíl.",
+ "causas_sistemicas": "El sistema de Jernbaneverket para el control de la vía no proporcionaba indicaciones y orientaciones suficientes para que este tipo de desarrollo de anomalía fuera detectado y atendido antes de que se produjera la rotura del raíl. El entorno con contenido elevado de cloruros en la zona de goteo pudo haber contribuido a acelerar tanto el proceso de corrosión/erosión como el crecimiento de las grietas.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La comisión de investigación de accidentes no consideró conveniente formular ninguna recomendación en este informe. Jernbaneverket ya había realizado cambios en su normativa técnica tras la ocurrencia.",
+ "fecha": "2008-08-31",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

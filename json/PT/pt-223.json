@@ -1,0 +1,38 @@
+{
+ "id": "pt-223",
+ "pais": "PT",
+ "erail_id": "PT-223",
+ "md_es": "md-es/PT/2006/RF_F2020_01_PT_223_26092006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "F_Inv20060926",
+ "titulo": "Atropello de dos menores junto a la vía en la Línea del Norte, cerca de Coimbrões, el 26 de septiembre de 2006",
+ "fecha_suceso": "2006-09-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Apeadeiro de Coimbrões",
+  "provincia": null,
+  "pk": "330,070",
+  "linea": "Linha do Norte",
+  "texto": "Pk 330,070 de la Linha do Norte, entre los apeaderos de Coimbrões y Madalena, vía principal"
+ },
+ "entidades": [
+  "REFER – Rede Ferroviária Nacional, E.P.",
+  "CP – Comboios de Portugal, E.P.E."
+ ],
+ "resumen": "El 26 de septiembre de 2006 a las 19:13, dos niños de cuatro y cinco años que jugaban junto a la vía fueron arrollados por el tren regional de pasajeros n.º 4660 con destino a Coimbra, que circulaba a 108 km/h. Uno de los niños se tapaba los oídos al ver pasar otro tren y no percibió el silbato del tren 4660 que se aproximaba en sentido contrario. Un menor falleció y el personal de conducción resultó herido leve. La circulación quedó interrumpida hasta las 19:52 y posteriormente entre las 20:14 y las 21:40 por ocupación de particulares.",
+ "causa_directa": null,
+ "causas_sistemicas": "Existía un muro antiguo con diversas aberturas por las que era frecuente el acceso indebido a la vía férrea por parte de personas no autorizadas. Estaba documentado que en aquel lugar era frecuente la circulación de personas junto a la vía y su cruce.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 1,
+ "notas": "El GPIAAF decidió cerrar el expediente con la publicación de este informe factual para memoria futura, sin realizar análisis ni conclusiones sobre causas, dado que el suceso no constituía accidente grave, existían lagunas en el expediente original y había transcurrido demasiado tiempo. La metodología cuenta con acuerdo de la Agencia Ferroviaria de la Unión Europea. Se reparó el muro adyacente al lado este y se instaló valla en el lado oeste para disuadir el acceso y cruce de la vía.",
+ "fecha": "2006-09-26",
+ "titulo_erail": "Accident to persons caused by RS in motion, 26/09/2006, Between the stations Gaia and Valadares nera a residential area (Portugal)",
+ "ubicacion_erail": "Between the stations Gaia and Valadares nera a residential area",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

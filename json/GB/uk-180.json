@@ -1,0 +1,47 @@
+{
+ "id": "uk-180",
+ "pais": "GB",
+ "erail_id": "UK-180",
+ "md_es": "md-es/UK/2006/060204_R072006_GreatCentral_04022006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "07/2006",
+ "titulo": "Colisión de una locomotora con vagones en la estación Loughborough Central de Great Central Railway",
+ "fecha_suceso": "2006-02-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Loughborough Central",
+  "provincia": null,
+  "pk": null,
+  "linea": "Great Central Railway (tramo preservado entre Loughborough Central y Leicester North)",
+  "texto": "Estación de Loughborough Central, andén uno, dirección sur hacia Leicester North"
+ },
+ "entidades": [
+  "Great Central Railway"
+ ],
+ "resumen": "La mañana del 4 de febrero de 2006, la locomotora de vapor 45305 circulaba a baja velocidad (5-10 mph) hacia la estación de Loughborough Central cuando colisionó con el último de seis vagones acoplados estacionados en el andén uno. Dos miembros del personal de GCR sufrieron lesiones leves y la locomotora y un vagón sufrieron daños. La causa inmediata fue que el maquinista no aplicó el freno para detener la locomotora. Se identificaron varios factores contribuyentes, incluyendo la distracción del maquinista y fogonero, visibilidad reducida por vapor y agudeza visual reducida del maquinista por no llevar gafas.",
+ "causa_directa": "El conductor no aplicó el freno de la locomotora para detenerse y, por tanto, la locomotora colisionó con los vagones estacionados en el andén uno.",
+ "causas_sistemicas": "Distracción del maquinista al realizar otras tareas durante la maniobra; distracción del fogonero mientras atendía al fuego; visibilidad reducida del maquinista por concentración localizada de vapor; agudeza visual reducida del maquinista al no llevar gafas exigidas por su certificado médico; incumplimiento de la política de GCR sobre recertificación médica anual para personal mayor de 60 años.",
+ "recomendaciones": [
+  "Great Central Railway debe revisar su Libro de Normas y la formación para exigir que los maquinistas mantengan buena vigilancia y no accionen controles distintos de los de conducción cuando circulen con precaución hasta vía libre, y que los fogoneros mantengan buena vigilancia en esas mismas circunstancias.",
+  "Great Central Railway debe establecer un sistema de supervisión para garantizar que los miembros de su personal cumplen los requisitos de sus certificados médicos.",
+  "Great Central Railway debe establecer un sistema de supervisión para garantizar que su política de certificación y recertificación médicas se aplica correctamente a todo el personal.",
+  "Great Central Railway debe garantizar que se proporcione un botiquín de primeros auxilios y que su disponibilidad esté claramente indicada en todas las cabinas de conducción de las locomotoras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-02-04",
+ "titulo_erail": "Trains collision, 04/02/2006, Loughborough Central (United Kingdom)",
+ "ubicacion_erail": "Loughborough Central",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7690651,
+ "lng": -1.1959184,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Loughborough Central",
+ "estacion": "Loughborough Central"
+}

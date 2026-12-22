@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-220906-020207",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-220906-020207.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0034/2006",
+ "titulo": "Arrollamiento de una persona en la estación de Meirama, línea Zamora-La Coruña, provincia de La Coruña",
+ "fecha_suceso": "2006-09-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Meirama",
+  "provincia": "La Coruña",
+  "pk": "430,433",
+  "linea": "Zamora-La Coruña (Línea 822)",
+  "texto": "Estación de Meirama, entre los cambios de entrada nº 2 y 4 lado Zamora, trayecto Vigo – La Coruña"
+ },
+ "entidades": [
+  "Administrador de Infraestructuras Ferroviarias (Adif)",
+  "Renfe"
+ ],
+ "resumen": "El tren de Media Distancia nº 2436, operado por Renfe con automotor 598-015-6, arrolló a una mujer de 81 años que intentaba cruzar la vía por un paso no habilitado en la zona de entrada a la estación de Meirama. El suceso ocurrió el 22 de septiembre de 2006 a las 19:55, con el tren circulando a 100 km/h. La víctima falleció en el acto. Se constató la existencia de un paso irregular de peatones en la zona del arrollamiento.",
+ "causa_directa": "La imprudencia de la víctima, que cruzó indebidamente la vía por un paso abusivo no habilitado para el tránsito de personas, invadiendo el gálibo en el momento de la llegada del tren, haciendo inevitable el arrollamiento pese al aviso acústico y la aplicación urgente del freno de emergencia.",
+ "causas_sistemicas": "Existencia de un paso vicioso/abusivo de peatones no habilitado en la zona del arrollamiento, con densa vegetación en ambos márgenes de la línea que facilitaba el acceso irregular a la vía.",
+ "recomendaciones": [
+  "Proceder a la eliminación del paso vicioso existente en la zona del arrollamiento por parte del responsable de la infraestructura (Adif)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-09-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

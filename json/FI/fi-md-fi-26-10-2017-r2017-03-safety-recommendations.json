@@ -1,0 +1,45 @@
+{
+ "id": "fi-md-fi-26-10-2017-r2017-03-safety-recommendations",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 26.10.2017 R2017-03 SAFETY RECOMMENDATIONS.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": null,
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Fuerzas de Defensa de Finlandia",
+  "Agencia de Transporte de Finlandia",
+  "Agencia de Seguridad del Transporte de Finlandia",
+  "Ministerio del Interior"
+ ],
+ "resumen": "El informe contiene recomendaciones de seguridad derivadas de un suceso en Finlandia. Se aborda la necesidad de mejorar la evaluación de riesgos en ejercicios militares de las Fuerzas de Defensa, la asignación de recursos a los pasos a nivel más peligrosos, la usabilidad y supervisión de cinturones de seguridad en vehículos todoterreno militar, y el establecimiento rutinario de un mando de zona operativa (OAC) por parte de las autoridades en situaciones multiautoridad.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "[2018-S20] Las Fuerzas de Defensa desarrollen la evaluación de riesgos de los ejercicios con el fin de identificar los riesgos reales y denominar aquellos que se identifiquen.",
+  "[2018-S21] La Agencia de Transporte de Finlandia y la Agencia de Seguridad del Transporte de Finlandia aseguren que se asignen recursos a la mejora de la seguridad de los pasos a nivel más peligrosos o a su eliminación.",
+  "[2018-22] Las Fuerzas de Defensa de Finlandia desarrollen los cinturones de seguridad en los módulos de asientos del espacio de carga para que sean más fáciles de usar, y refuercen la supervisión del uso de los cinturones de seguridad.",
+  "[2018-23] El Ministerio del Interior asegure que se establezca un mando de zona operativa (OAC) por parte de las autoridades públicas en el caso de tareas multiautoridad de larga duración o excepcionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

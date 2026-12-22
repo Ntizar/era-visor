@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-dk-10363-2023-63-statement-ejby-personp-k-rsel-19-01-2023",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2023/DK-10363 - 2023-63; Statement Ejby personpåkørsel (19-01-2023).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2023-63",
+ "titulo": "Atropello de persona en la estación de Ejby (Dinamarca) el 19-01-2023",
+ "fecha_suceso": "2023-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Ejby",
+  "provincia": null,
+  "pk": "194,8",
+  "linea": null,
+  "texto": "Vía 3, andén isla entre las vías 2 y 3, aproximadamente a la altura del centro del andén"
+ },
+ "entidades": [
+  "Banedanmark",
+  "DSB"
+ ],
+ "resumen": "El 19 de enero de 2023 a las 18:15, un adolescente residente en Middelfart fue atropellado por el tren Intercity (IC) 161 de DSB en la vía 3 de la estación de Ejby. El cadáver fue encontrado posteriormente en el andén por un pasajero que esperaba entre las vías 2 y 3. El atropellado estaba bajo los efectos del alcohol y se encontraba sentado en un banco del andén antes del accidente. Ni los maquinistas ni los testigos observaron el atropello. La Comisión de Investigación decidió no ampliar la investigación al no considerarlo relevante para la seguridad ferroviaria.",
+ "causa_directa": "Una persona bajo los efectos del alcohol se encontró en la vía 3 de la estación de Ejby y fue atropellada por el IC 161 de DSB, que circulaba a unos 130 km/h. No se pudo determinar cómo ni cuándo bajó el atropellado a la vía.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión concluyó que investigaciones adicionales no conducirían a recomendaciones de seguridad preventivas ni pondrían de manifiesto circunstancias de importancia esencial para la seguridad ferroviaria, por lo que decidió no realizar investigaciones adicionales conforme al artículo 83 de la ley ferroviaria.",
+ "fecha": "2023-01-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.4287742,
+ "lng": 9.9301046,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ejby",
+ "estacion": "Ejby"
+}

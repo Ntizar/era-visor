@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-6307-investigation-report-jablonn-nad-orlici",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2020/CZ-6307-Investigation_Report_Jablonné_nad_Orlici.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2150/2020/DI",
+ "titulo": "Movimiento no autorizado del tren regional Os 7152 más allá de la señal Lc1 en la estación de Jablonné nad Orlicí",
+ "fecha_suceso": "2020-07-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Jablonné nad Orlicí",
+  "provincia": null,
+  "pk": "99,041",
+  "linea": null,
+  "texto": "Estación de Jablonné nad Orlicí, vía de estación n.º 1, señal de paso Lc1, km 99,041"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Leo Express Tenders, s. r. o."
+ ],
+ "resumen": "El 22 de julio de 2020 a las 7:12 h, el tren regional de pasajeros Os 7152 rebasó indebidamente la señal principal (de ruta) Lc1 con indicación «Alto» en la estación de Jablonné nad Orlicí, entrando en la vía asignada al tren Os 7151. El suceso fue un movimiento no autorizado sin consecuencias personales ni daños materiales. La causa inmediata fue el incumplimiento de la señal por parte del maquinista del tren Os 7152.",
+ "causa_directa": "Incumplimiento de la señal «Alto» de la señal principal (de ruta) Lc1 de la estación de Jablonné nad Orlicí por parte del maquinista del tren Os 7152.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad que impidieran mediante una intervención activa en la conducción del tren la circulación no autorizada más allá de la señal principal con indicación de prohibición.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-07-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0258199,
+ "lng": 16.5939186,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jablonné nad Orlicí",
+ "estacion": "Jablonné nad Orlicí"
+}

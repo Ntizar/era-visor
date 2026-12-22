@@ -1,0 +1,48 @@
+{
+ "id": "it-10311",
+ "pais": "IT",
+ "erail_id": "IT-10311",
+ "md_es": "md-es/IT/2022/IT-10311 - Relazione_finale_indagine_Trani_21-07-2022_pubblica.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-10311",
+ "titulo": "Fatalidad de un viajero del tren n.º 23510 de Trenitalia en la estación de Trani, línea Foggia-Bari",
+ "fecha_suceso": "2022-07-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Trani",
+  "provincia": null,
+  "pk": null,
+  "linea": "Foggia-Bari",
+  "texto": "Estación de Trani"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI"
+ ],
+ "resumen": "Un viajero falleció al quedar atrapado entre las hojas de una puerta de un vagón del tren regional n.º 23510 de Trenitalia en la estación de Trani, línea Foggia-Bari, el 21 de julio de 2022. El suceso se produjo durante la fase de cierre y apertura de emergencia de las puertas del vagón NEV 508320395652, que carecía de protección «borde sensible». El pasajero fue arrastrado por el tren mientras la puerta se cerraba.",
+ "causa_directa": "La ausencia de la protección «borde sensible» en la puerta del vagón permitió que el viajero quedara atrapado entre las hojas de la puerta al accionarse la apertura de emergencia, siendo arrastrado por el tren.",
+ "causas_sistemicas": "La protección «borde sensible» no estaba disponible ni activa en el vagón, a pesar de la alta frecuencia de apertura y cierre de puertas en trenes locales de piso bajo. Se han documentado múltiples eventos análogos en otros trenes y estaciones italianas con la misma causa subyacente.",
+ "recomendaciones": [
+  "Recomendación IT-10311-01 (Borde sensible o retirada del servicio): A ANSFISA, garantizar que las empresas ferroviarias mantengan siempre disponible y activa la protección «borde sensible» de los vagones de trenes locales de piso bajo, incluso en caso de apertura de emergencia, o acuerden un plan eficaz de retirada del servicio de dichos vehículos.",
+  "Recomendación IT-10311-02 (Detección de obstáculos entre puertas): A ANSFISA, esmerarse para que Trenitalia realice mantenimiento extraordinario sobre las puertas de los vehículos en cuestión, permitiendo solo en servicio los vagones capaces de garantizar la detección de obstáculos conforme al valor de proyecto (obstáculo de 35x35 mm).",
+  "Recomendación IT-10311-03 (Apertura de puertas de emergencia): A ANSFISA, esmerarse para que Trenitalia realice mantenimiento extraordinario sobre el dispositivo de mando de apertura de puertas en emergencia, garantizando que la manilla permanezca establemente en posición de apertura evitando cierres involuntarios; valorar extender a otras empresas ferroviarias.",
+  "Recomendación IT-10311-04 (Retirada del servicio de trenes antiguos y Redundancia): A ANSFISA, esmerarse para que las empresas ferroviarias aceleren la retirada del servicio de trenes difíciles de adaptar a normas de seguridad recientes, adoptando cuando sea posible el principio de redundancia."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-07-21",
+ "titulo_erail": "Accident to persons caused by RS in motion, 21/7/2022, Trani (Puglia)",
+ "ubicacion_erail": "Trani (Puglia)",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.2726957,
+ "lng": 16.4176867,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trani",
+ "estacion": "Trani"
+}

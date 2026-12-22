@@ -1,0 +1,44 @@
+{
+ "id": "fr-md-fr-17-01-2015-rapport",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2015/FR 17.01.2015 Rapport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2015-001",
+ "titulo": "Incendio a bordo de la lanzadera de mercancías Eurotunnel 7340 en el Túnel de la Mancha, 17 de enero de 2015",
+ "fecha_suceso": "2015-01-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Folkestone – Coquelles",
+  "texto": "Túnel de la Mancha, en túnel fuera de estación SAFE"
+ },
+ "entidades": [
+  "Eurotunnel"
+ ],
+ "resumen": "El 17 de enero de 2015 se produjo un incendio a bordo de la lanzadera de mercancías Eurotunnel 7340 dentro del Túnel de la Mancha. El origen fue un arco eléctrico entre la catenaria y una antena CB no detectada montada en un camión cargado en un vagón Arbel sin pagoda. El fuego se desarrolló en la cabina del camión y se propagó al exterior, siendo detectado unos 23 minutos después. El tren quedó parado en el túnel tras la pérdida de alimentación de la catenaria, y las operaciones de lucha contra incendios no pudieron comenzar hasta tres horas y media después.",
+ "causa_directa": "Arco eléctrico entre la catenaria y una antena CB que no había sido detectada por los dispositivos correspondientes, montada en un camión cargado en un vagón Arbel sin pagoda.",
+ "causas_sistemicas": "Carencias en el sistema de gestión de modificaciones de Eurotunnel (identificación de peligros, evaluación de riesgos, medidas de mitigación). Fallo del detector de antenas. Ausencia de pagodas en vagones Arbel. Procedimientos inadecuados de parada del tren ante incendio. Utilización no óptima de medios de transporte de socorro por parte del RCC.",
+ "recomendaciones": [
+  "R1 (Eurotunnel): Adoptar disposiciones fiables para reducir los riesgos asociados a arcos eléctricos entre la catenaria y objetos de altura fuera de norma (pagodas, techo diferente, sistema de detección mejorado o solución alternativa).",
+  "R2 (Eurotunnel): Concluir la consulta con fabricantes para detectar incendios de forma más rápida y fiable, e implantar un programa de nuevos sistemas con vigilancia técnica permanente.",
+  "R3 (Eurotunnel): Revisar el proceso de decisión en caso de incendio para activar rápidamente la parada del tren al acercarse a una estación SAFE, y revisar los procedimientos del RCC ante incendio y apertura de interruptor concomitantes.",
+  "R4 (Eurotunnel): Revisar el proceso de gestión de modificaciones y su aplicación para mejorar la identificación de peligros, evaluación de riesgos y medidas de mitigación.",
+  "R5 (Eurotunnel): Revisar las disposiciones para garantizar que el marco y alcance de las verificaciones por organismos externos estén claramente definidos.",
+  "R6 (Eurotunnel): Mejorar la gestión de los medios de transporte en caso de incendio en el túnel para permitir evacuación de pasajeros en plazos aceptables e inicio rápido de la lucha contra incendios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-01-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

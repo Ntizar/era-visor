@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-fi-26-10-2017-r2017-03-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2017/FI 26.10.2017 R2017-03 SUMMARY.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2017-03",
+ "titulo": "Colisión entre autobús ferroviario y vehículo militar en paso a nivel de Skogby, Raasepori, Finlandia",
+ "fecha_suceso": "2017-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Raasepori",
+  "pk": null,
+  "linea": "Karjaa–Hanko",
+  "texto": "Paso a nivel sin protección en Skogby, Raasepori"
+ },
+ "entidades": [
+  "Fuerzas de Defensa de Finlandia",
+  "Agencia de Transporte de Finlandia",
+  "Agencia Finlandesa de Seguridad del Transporte"
+ ],
+ "resumen": "Un autobús ferroviario que viajaba de Karjaa a Hanko colisionó con un vehículo todoterreno de alta movilidad de las Fuerzas de Defensa en el paso a nivel sin protección de Skogby, Raasepori. Los ocho reclutas que viajaban en el vehículo no advirtieron la aproximación del tren ni oyeron su señal sonora. La colisión provocó la muerte de tres reclutas y un pasajero del autobús ferroviario, además de varios heridos. El paso a nivel era especialmente peligroso debido al ángulo entre vía y carretera y la ausencia de dispositivos de aviso.",
+ "causa_directa": "Los reclutas en la cabina del vehículo todoterreno de alta movilidad no advirtieron la aproximación del tren ni oyeron su señal sonora, y no hubo tiempo suficiente para frenar pese a la frenada de emergencia del maquinista.",
+ "causas_sistemicas": "El paso a nivel carecía de dispositivos de aviso y tenía un ángulo peligroso entre vía y carretera. Las mejoras en pasos a nivel coordinadas por la Agencia de Transporte de Finlandia no se han dirigido a los más peligrosos. La Brigada de Uusimaa no había identificado el uso de pasos a nivel como riesgo en la evaluación de riesgos del ejercicio, ni nombrado los pasos a nivel a cruzar. No se utilizaban cinturones de seguridad en el vehículo militar. Hubo retraso en la llegada de la atención de emergencia y falta de mando de área operativa.",
+ "recomendaciones": [
+  "Que las Fuerzas de Defensa desarrollen la evaluación de riesgos de los ejercicios con el fin de identificar los riesgos reales y nombrar aquellos que se identifiquen.",
+  "Que la Agencia de Transporte de Finlandia y la Agencia Finlandesa de Seguridad del Transporte aseguren que se asignen recursos a la mejora de la seguridad de, o a la eliminación de, los pasos a nivel más peligrosos.",
+  "Que las Fuerzas de Defensa de Finlandia desarrollen los cinturones de seguridad del módulo de asientos del espacio de carga para que sean más fáciles de usar, y refuercen su supervisión del uso de los cinturones de seguridad.",
+  "Que el Ministerio del Interior asegure que se establezca un mando de área operativa (OAC) por parte de las autoridades públicas en caso de tareas pluriautoridad de larga duración o excepcionales."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "fi-md-fi-12-03-2015-r2015-02",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2015/FI 12 03 2015 R2015-02.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2015-02",
+ "titulo": "Situación de peligro por riesgo de colisión entre dos trenes de cercanías Sm4 en Oulunkylä (Pukinmäki), Finlandia",
+ "fecha_suceso": "2015-03-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Pukinmäki",
+  "provincia": null,
+  "pk": "8",
+  "linea": "Helsinki–Riihimäki (línea n.º 112)",
+  "texto": "Sección de aislamiento situada después de la señal E581, km 8 del tramo Helsinki–Riihimäki"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Finrail Oy",
+  "Liikennevirasto"
+ ],
+ "resumen": "El 12 de marzo de 2015 a las 13:19 se produjo una situación de peligro en la estación de Pukinmäki (Oulunkylä) cuando dos trenes de cercanías Sm4 quedaron en el mismo bloque de vía. El tren H se detuvo debido a una avería en el dispositivo de seguridad en la sección de aislamiento tras la señal E581, y el maquinista hizo retroceder el tren por gravedad para salir de dicha sección, entrando así en el bloque de vía ocupado por el tren Z que le seguía. No se causaron daños ni molestias significativas al tráfico, con retrasos de 24 y 15 minutos respectivamente.",
+ "causa_directa": "El maquinista hizo retroceder el tren H hasta el mismo bloque de vía que el tren Z, generando riesgo de colisión entre ambos trenes.",
+ "causas_sistemicas": "Avería repetida en el pedal del dispositivo de seguridad comunicada en varias ocasiones pero no reparada; comunicación imprecisa y escasa durante la situación de avería; escasa experiencia y formación reducida del maquinista; apoyo técnico no fácilmente disponible.",
+ "recomendaciones": [
+  "Al mantenedor del material rodante: asegurar e instruir mejor sobre la reparación de averías en los dispositivos de seguridad del material rodante.",
+  "Al operador: trasladar el apoyo técnico de los trenes de cercanías Sm al Centro de Operaciones de VR.",
+  "Al responsable de la formación de maquinistas: prestar mucha más atención a la resolución de situaciones problemáticas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-03-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2422336,
+ "lng": 24.9938201,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pukinmäki",
+ "estacion": "Pukinmäki"
+}

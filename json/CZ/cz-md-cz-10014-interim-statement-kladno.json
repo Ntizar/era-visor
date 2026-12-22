@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-10014-interim-statement-kladno",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2021/CZ-10014 - Interim_statement_Kladno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "CZ-10014",
+ "titulo": "Descarrilamiento del tren regional de pasajeros Os 9803 en la aguja n.º 32 de la estación de Kladno",
+ "fecha_suceso": "2021-02-01",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kladno",
+  "provincia": null,
+  "pk": "27,740",
+  "linea": null,
+  "texto": "Vía ferroviaria categoría estatal, aguja n.º 32, pk 27,740, estación de ferrocarril de Kladno"
+ },
+ "entidades": [
+  "Inspección de Ferrocarriles (Úřad pro dohled nad dráhami)"
+ ],
+ "resumen": "El 1 de febrero de 2021 a las 23:04 h se produjo el descarrilamiento de la locomotora del tren regional de pasajeros Os 9803 en la aguja n.º 32 de la estación de Kladno, en vía ferroviaria de categoría estatal, pk 27,740. La Inspección de Ferrocarriles checa ha realizado inspección del lugar, análisis de parámetros de la superestructura, declaraciones de empleados implicados y peritación de la rotura del corazón de la aguja. Actualmente se está preparando un borrador del informe de investigación.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de progreso de investigación (información intermedia). Se menciona una rotura del corazón de la aguja n.º 32 como posible factor, sujeta a peritación.",
+ "fecha": "2021-02-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1277192,
+ "lng": 14.113749,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kladno",
+ "estacion": "Kladno"
+}

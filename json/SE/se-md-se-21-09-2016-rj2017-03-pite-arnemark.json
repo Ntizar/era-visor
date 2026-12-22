@@ -1,0 +1,42 @@
+{
+ "id": "se-md-se-21-09-2016-rj2017-03-pite-arnemark",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2016/SE 21.09.2016 RJ2017_03 PiteÃ¥-Arnemark.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-39/16",
+ "titulo": "Colisión entre el tren 9207 y el tren 6032 en el tramo Piteå–Arnemark, provincia de Norrbotten, el 21 de septiembre de 2016",
+ "fecha_suceso": "2016-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Piteå",
+  "provincia": "Norrbotten",
+  "pk": null,
+  "linea": "Piteå–Arnemark",
+  "texto": "Tramo Arnemark–Piteå, condado de Norrbotten"
+ },
+ "entidades": [
+  "Trafikverket",
+  "SHK (Haverikommissionen)"
+ ],
+ "resumen": "El 21 de septiembre de 2016 se produjo una colisión entre el tren 9207 y el tren 6032 en el tramo Piteå–Arnemark. El despachador de trenes de larga distancia autorizó la entrada del tren 6032 al tramo hacia Arnemark creyendo erróneamente que el tren 9207 ya había llegado a Piteå, cuando en realidad aún se encontraba en la línea. El despachador confió más en un formulario auxiliar para maniobras en la estación de Piteå que en los sistemas electrónicos Argus y STEG. Las tres personas involucradas sufrieron lesiones leves y fueron trasladadas al hospital de Piteå.",
+ "causa_directa": "El control que el despachador de trenes de larga distancia realizó sobre la situación de los trenes condujo a la conclusión errónea de que el tren 9207 se encontraba en Piteå y, por tanto, el tramo hacia Arnemark estaba libre para el tren 6032.",
+ "causas_sistemicas": "El despachador confundió qué trenes habían llegado a Piteå y otorgó mayor credibilidad a las anotaciones en un formulario auxiliar que a las indicaciones de los sistemas Argus y STEG. A nivel sistémico, el administrador de la infraestructura no detectó que el despachador, con experiencia limitada, no comprendía adecuadamente cómo verificar la documentación de despachado de trenes ni cómo interpretar la información de los distintos sistemas auxiliares. Además, solo despachadores experimentados participaron en el desarrollo de STEG, no se probó con inexpertos, y el seguimiento del uso del sistema fue insuficiente para detectar desviaciones.",
+ "recomendaciones": [
+  "A Trafikverket: garantizar que los nuevos despachadores de trenes adquieran un nivel de conocimientos satisfactorio sobre STEG, sobre la verificación de la propia documentación del despachador y sobre el estado e interrelación de los distintos sistemas y formularios de ayuda.",
+  "A Trafikverket: revisar lo que se enseña a los tutores e instructores locales sobre cómo transmitir los conocimientos mencionados, dado que el formulario de ayuda para maniobras en Piteå es específico del centro de tráfico de Boden.",
+  "A Trafikverket: revisar cómo se garantiza que los profesores conozcan las condiciones locales y evaluar el efecto del cambio en el planteamiento de la formación respecto a la alternancia entre teoría y práctica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

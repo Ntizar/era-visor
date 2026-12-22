@@ -1,0 +1,43 @@
+{
+ "id": "cz-md-cz-16-08-2017-praha-akovice",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 16.08.2017 Praha-ÄŒakovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2845/2017/DI",
+ "titulo": "Descarrilamiento del tren de pasajeros Os 9522 en la estación de Praha-Čakovice",
+ "fecha_suceso": "2017-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Praha-Čakovice",
+  "provincia": null,
+  "pk": "18,553",
+  "linea": "Praha-Vysočany – Turnov",
+  "texto": "Estación de Praha-Čakovice, desvío n.º 1 (aguja n.º 1), pk 18,553, vía férrea categoría nacional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 16 de agosto de 2017 a las 7:04 h, el tren regional de pasajeros Os 9522 descarriló en la estación de Praha-Čakovice al entrar en la 3ª vía. El descarrilamiento fue provocado por la maniobra de la aguja n.º 1 realizada por el jefe de estación justo antes de que pasara el tren. El primer bogie del tren descarriló en el pk 18,563 y se detuvo entre la 1ª y la 3ª vía. No hubo fallecidos ni heridos; el daño total ascendió a 258 629 Kč.",
+ "causa_directa": "La maniobra de la aguja n.º 1 por parte del jefe de estación de Praha-Čakovice en el momento justo antes de la circulación del DV del tren Os 9522, creyendo erróneamente que el tren ya estaba en la 3ª vía.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura ferroviaria al maniobrar la aguja n.º 1. La DI no detectó causas derivadas del marco normativo ni del sistema de seguridad.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.1488787,
+ "lng": 14.5194492,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Čakovice",
+ "estacion": "Praha-Čakovice"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "uk-5058",
+ "pais": "GB",
+ "erail_id": "UK-5058",
+ "md_es": "md-es/UK/2016/UK 23.02.2016 R232016_Grimston_Lane.md",
+ "modelo": "qwen4-max",
+ "expediente": "23/2016",
+ "titulo": "Arrollamiento mortal de un peatón en el paso a nivel de Grimston Lane, Trimley St Martin, Suffolk",
+ "fecha_suceso": "2016-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Trimley",
+  "provincia": "Suffolk",
+  "pk": "81 millas 48 cadenas",
+  "linea": "línea de ramal de Felixstowe (Westerfield–Felixstowe Town)",
+  "texto": "Paso a nivel de peatones de Grimston Lane, en Trimley St Martin, punto 81 millas 48 cadenas desde London Liverpool Street, entre las estaciones de Derby Road y Trimley; tren en dirección «down» hacia Felixstowe"
+ },
+ "entidades": [
+  "Network Rail",
+  "Abellio Greater Anglia",
+  "Office of Rail and Road",
+  "RSSB"
+ ],
+ "resumen": "A las 12:19 del martes 23 de febrero de 2016, el tren de pasajeros 2R14, servicio de las 11:58 de Ipswich a Felixstowe, atropelló y causó la muerte de un peatón, el Sr. Stanley Sawyer, en el paso a nivel de peatones de Grimston Lane, en Trimley St Martin, Suffolk. El maquinista hizo sonar el aviso acústico poco después de ver al peatón, que levantó el brazo en aparente reconocimiento y continuó cruzando por delante del tren. La RAIB concluyó que el peatón o bien no era consciente del tren cuando decidió cruzar, o bien juzgó mal el tiempo necesario para hacerlo. La alineación sesgada del paso pudo haber influido en que no mirara o no estuviera bien situado para ver el tren. El peatón, por su edad y estado de salud, pertenecía a la categoría de «usuarios vulnerables» según la guía de Network Rail.",
+ "causa_directa": "El peatón comenzó a cruzar la vía cuando no disponía de tiempo suficiente para hacerlo, bien porque no era consciente de la aproximación del tren (posiblemente por no haber mirado, debido a la alineación sesgada del paso o por no estar en la mejor posición de visibilidad), bien porque juzgó mal el tiempo necesario para cruzar.",
+ "causas_sistemicas": "La evaluación de Network Rail del grupo de usuarios del paso no identificó la necesidad de conceder tiempo adicional para usuarios vulnerables, aunque el tiempo de visibilidad disponible era suficiente incluso con dicha concesión, por lo que no fue causal. Los criterios de Network Rail para aplicar tiempo adicional a usuarios vulnerables se basaban en el juicio profesional. La alineación oblicua del paso y sus efectos sobre el comportamiento y la visibilidad de los usuarios no estaban suficientemente contemplados en los procesos y directrices de gestión de riesgos (ALCRM).",
+ "recomendaciones": [
+  "Network Rail: identificar los efectos de la alineación oblicua de los pasos a nivel pasivos sobre el comportamiento de los usuarios, incluida la visualización de trenes en aproximación; revisar sus procesos y directrices de gestión de riesgos, incluida la herramienta ALCRM, para comprobar si dicho impacto se tiene suficientemente en cuenta; y realizar los cambios necesarios en procesos, directrices y formación de sus gestores de pasos a nivel.",
+  "Network Rail: revisar los criterios para determinar cuándo incluir una previsión para usuarios vulnerables al calcular el tiempo de aviso en pasos a nivel de peatones, teniendo en cuenta los cambios demográficos previstos (envejecimiento de la población); revisar las previsiones para usuarios vulnerables conforme a buenas prácticas e investigación; y usar ello para revisar los niveles de riesgo de los pasos pasivos existentes y priorizar su actualización con sistemas de aviso automático u otras mejoras.",
+  "Punto de aprendizaje: adoptar las conclusiones del proyecto T984 de RSSB, incluido el marcado de zonas de peligro en lugar de puntos de decisión designados, para animar a los usuarios a decidir cruzar solo cuando dispongan de información adecuada sobre los trenes en aproximación."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": "Tras el accidente, Network Rail revisó la visibilidad, retiró vegetación y estructuras ferroviarias obsoletas cerca de Thorpe Lane, sustituyó la cubierta de madera sesgada por una de caucho perpendicular a la vía y valló los caminos de acceso. Su estrategia 'Transforming Level Crossings' prevé marcar zonas de peligro en pasos de sendero para 2025 y equipar todos los pasos pasivos con avisos automáticos para 2039.",
+ "fecha": "2016-02-23",
+ "titulo_erail": "Level crossing accident, 23-02-16, Grimston Lane level crossing (United Kingdom)",
+ "ubicacion_erail": "Grimston Lane level crossing",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.9766805,
+ "lng": 1.3194577,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Trimley",
+ "estacion": "Trimley"
+}

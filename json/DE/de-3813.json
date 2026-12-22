@@ -1,0 +1,40 @@
+{
+ "id": "de-3813",
+ "pais": "DE",
+ "erail_id": "DE-3813",
+ "md_es": "md-es/DE/2014/Untersuchungsbericht_02072014.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-07/002-3323",
+ "titulo": "Descarrilamiento del tren de mercancías KT 50017 en la aguja 446 de la estación Hagen Gbf",
+ "fecha_suceso": "2014-07-02",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hagen Gbf",
+  "provincia": null,
+  "pk": "144,270",
+  "linea": "VzG 2811/2823",
+  "texto": "Salida de la vía 216 en dirección a la bifurcación Hengstey, aguja 446"
+ },
+ "entidades": [
+  "DB Schenker Rail AG",
+  "DB Netz AG"
+ ],
+ "resumen": "El 02.07.2014, sobre las 22:15 h, el tren de mercancías KT 50017 descarriló en la aguja 446 de la estación Hagen Gbf al salir de la vía 216 con señal sustitutiva Zs1. La locomotora (BR 152 147-5) descarriló con ambos bogies y el primer vagón con un bogie, a unos 17 km/h. La aguja 446 no se encontraba en posición terminal. Se produjeron daños graves en la superestructura a lo largo de unos 60 m y numerosas vías tuvieron que cerrarse, perjudicando gravemente el flujo de explotación.",
+ "causa_directa": "La aguja 446 no se encontraba en posición terminal durante el paso del tren, probablemente debido a actuaciones erróneas del jefe de maniobras (Fdl), quien no realizó la comprobación de ruta ni la colocación de tapas de protección.",
+ "causas_sistemicas": "Déficits de conocimiento considerables del Fdl evidenciados por el número de operaciones erróneas y omisiones: no se realizaron la comprobación de ruta, la colocación de tapas de protección contra maniobras erróneas, ni la comprobación de despeje del bloque de seguimiento. No se aplicó el principio de elegir la ruta segura. Falta de medidas que conduzcan a la seguridad en la actuación.",
+ "recomendaciones": [
+  "Aplicar medidas que conduzcan a la seguridad en la actuación y al aumento de la seguridad ferroviaria de inmediato (destinatario: operador de infraestructura DB Netz AG)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-02",
+ "titulo_erail": "Train derailment, 02/07/2014, Hagen Gbf (Germany)",
+ "ubicacion_erail": "Hagen Gbf",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

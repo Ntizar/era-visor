@@ -1,0 +1,49 @@
+{
+ "id": "hu-6229",
+ "pais": "HU",
+ "erail_id": "HU-6229",
+ "md_es": "md-es/HU/2020/HU-6229_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0124-5",
+ "titulo": "Colisión entre convoy de maniobra y tren de mercancías en la estación de Pusztaszabolcs (Hungría)",
+ "fecha_suceso": "2020-02-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pusztaszabolcs",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Pusztaszabolcs, desvío 14, zona de obras junto a vías en servicio"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Kárpát Vasút Kft.",
+  "Rail Cargo Hungary Zrt."
+ ],
+ "resumen": "El 3 de febrero de 2020, a las 21:34, se produjo una colisión en la estación de Pusztaszabolcs entre un convoy transportador de raíles que realizaba una maniobra dentro de una zona de obras y un tren de mercancías que circulaba por la vía en servicio. El convoy de maniobra se había detenido en el desvío 14 invadiendo el gálibo de la dirección de desvío, y el aparato de enclavamiento no detectó su ocupación porque el contador de ejes no estaba instalado. El agente de tráfico concedió el permiso para iniciar la maniobra sin disponer de información sobre la posición real del convoy ni competencia sobre la zona de obras. No hubo fallecidos ni heridos graves; el maquinista del convoy detectó el tren aproximándose y movió el convoy en dirección contraria, reduciendo las consecuencias.",
+ "causa_directa": "El aparato de enclavamiento no detectó la ocupación del desvío 14 (contador de ejes no instalado), el agente de tráfico concedió el permiso de maniobra sin conocer la posición real del convoy, el convoy se detuvo invadiendo el gálibo de la dirección de desvío, y no se definieron con precisión los puntos de transición entre el recinto de la estación en servicio y la zona de obras.",
+ "causas_sistemicas": "No se elaboró una instrucción de ejecución para los procedimientos de regulación del tráfico vigentes durante la reconstrucción; las instrucciones disponibles no determinaban quién autorizaba las maniobras en la zona de trabajo; el agente de tráfico disponía de información limitada sobre los procesos en la zona de obras; se realizaron maniobras sin presencia de jefe de maniobras; los movimientos dentro de la zona de trabajo no estaban restringidos en función del tráfico de las vías en servicio.",
+ "recomendaciones": [
+  "Delimitar el área de trabajo mediante puntos bien identificados y conocidos por el personal respecto de las vías en servicio, aclarando quién está autorizado a disponer dentro y fuera del área de trabajo y las normas para la realización del cruce.",
+  "Evitar que el personal emita disposiciones sobre zonas fuera de su competencia ni las acepte procedentes de fuera de ella.",
+  "Garantizar que el personal conozca la configuración limitada del aparato de enclavamiento (contador de ejes) para gestionar adecuadamente sus riesgos.",
+  "Modificación del ÁVU de la estación de Pusztaszabolcs: inspección de estación obligatoria en 1 hora tras toma de servicio, extendida al territorio de la estación y partes contiguas del área de trabajo, con especial atención a señales ¡Alto! colocadas y desvíos n.º 301 y n.º 305."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-02-03",
+ "titulo_erail": "Trains collision, 03-02-20, Pusztaszabolcs (Hungary)",
+ "ubicacion_erail": "Pusztaszabolcs",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1397162,
+ "lng": 18.7619746,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pusztaszabolcs",
+ "estacion": "Pusztaszabolcs"
+}

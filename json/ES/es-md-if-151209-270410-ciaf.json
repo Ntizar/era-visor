@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-151209-270410-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-151209-270410-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0065/2009",
+ "titulo": "Colisión del tren de viajeros 3102 con desprendimiento de rocas entre Navia y Piñera Villaoril (Asturias)",
+ "fecha_suceso": "2009-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Navia",
+  "provincia": "Asturias",
+  "pk": "191+222",
+  "linea": "L/ 11 Ferrol-Oviedo",
+  "texto": "P.K. 191+222, a la salida del túnel nº 42, en zona de trinchera de 80 metros lineales entre la estación de Navia y el apeadero de Piñera Villaoril"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 15 de diciembre de 2009 a las 17:27, el tren regular de viajeros 3102 de FEVE, procedente de Oviedo con destino Navia, colisionó con un desprendimiento de rocas caídas desde la trinchera en el P.K. 191+222, a la salida del túnel nº 42. El maquinista aplicó el freno de emergencia al ver el obstáculo a unos 25 metros, circulando a 49 km/h, pero no pudo evitar la colisión. Los dos bogies de la unidad diésel en cabeza (UTDE 2466) descarrilaron y colisionaron contra el talud derecho de la trinchera. El maquinista resultó herido leve; los 14 viajeros resultaron ilesos.",
+ "causa_directa": "Colisión del tren de viajeros 3102 con un desprendimiento de rocas caídas de la trinchera. La malla metálica de protección no aguantó el empuje del desprendimiento y se rompió por varios sitios.",
+ "causas_sistemicas": "La antigüedad de las líneas explotadas por FEVE, su trazado, orografía y climatología dan lugar a desprendimientos sobre la vía. En el período 2001-2010 se registraron 47 accidentes por desprendimientos en la red FEVE.",
+ "recomendaciones": [
+  "A FEVE: Seguir las medidas correctoras establecidas en el Comité de Seguridad en la Circulación de 30 de marzo de 2006 para zonas con trincheras en Asturias, extendiéndolas a otros puntos singulares de la red: especial vigilancia de infraestructura, obras de protección (mallas, mallazos, anclajes, pantallas, escolleras, muros de contención), estudio de estabilidad de taludes e inversión anual sistemática."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

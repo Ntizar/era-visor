@@ -1,0 +1,43 @@
+{
+ "id": "de-10608",
+ "pais": "DE",
+ "erail_id": "DE-10608",
+ "md_es": "md-es/DE/2024/de-10608 final report excerpts v1.0 trains collision bf rheinkamp 20240924.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de tren en la estación Rheinkamp el 24/09/2024",
+ "fecha_suceso": "2024-09-24",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rheinkamp",
+  "provincia": null,
+  "pk": null,
+  "linea": "Duisburg Hbf–Xanten",
+  "texto": "Estación Rheinkamp, desvío 41, trayecto desde Duisburg Hauptbahnhof (Hbf) hasta Xanten"
+ },
+ "entidades": [
+  "DB InfraGO AG",
+  "Rail Cargo Carrier - Germany GmbH"
+ ],
+ "resumen": "El 24/09/2024 a las 07:15 h, el tren de pasajeros DPN-G 75332 colisionó en la estación Rheinkamp, en el desvío 41, con una unidad doble de locomotoras estacionada que no se encontraba libre de balizas de aguja. Cuatro personas resultaron heridas graves y doce heridas leves. El daño material ascendió a aproximadamente 834.500 €. El BEU identificó dos factores causales: el fallo del maquinista al no sacar la unidad doble de la baliza de aguja y el fallo del jefe de maniobras (Fdl) al no comprobar correctamente la vía libre.",
+ "causa_directa": "Error del maquinista (Tf) que no sacó la unidad doble de la baliza de aguja del desvío 41, combinado con la omisión del jefe de maniobras (Fdl) al no evaluar correctamente las secciones de vía, ya que la comprobación de vía libre se realizaba solo por observación visual sin equipos técnicos de seguridad disponibles.",
+ "causas_sistemicas": "La estación Rheinkamp carecía de sistemas automáticos de comprobación de vía libre, dependiendo exclusivamente de la responsabilidad humana. La recomendación de seguridad n.º 01/2018 del BEU sobre la necesidad de instalar sistemas automáticos de comprobación de vía libre no se había aplicado en Rheinkamp. Se señala que el control de consecuencias del error humano en la interconexión entre empresa ferroviaria (FR) e gestor de infraestructura (IG) debe ser tarea conjunta.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 4,
+ "notas": "No se formularon recomendaciones de seguridad nuevas. La recomendación de seguridad n.º 01/2018 sigue vigente. En la segunda mitad de 2026 se pondrá en servicio un enclavamiento electrónico para la línea Moers-Xanten, eliminando la fuente de errores descrita.",
+ "fecha": "2024-09-24",
+ "titulo_erail": "Trains collision, 24/9/2024, Rheinkamp",
+ "ubicacion_erail": "Rheinkamp",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.5034589,
+ "lng": 6.6245779,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rheinkamp",
+ "estacion": "Rheinkamp"
+}

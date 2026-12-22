@@ -1,0 +1,45 @@
+{
+ "id": "pl-5061",
+ "pais": "PL",
+ "erail_id": "PL-5061",
+ "md_es": "md-es/PL/2016/PL 26.03.2016 Raport A18 Dziarnowo ver.3.18 (ostat).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/01/2017",
+ "titulo": "Colisión del tren EIE 7501 con turismo en paso a nivel cat. A del enlace de Dziarnowo, línea 353 Poznań Wschód – Skandawa",
+ "fecha_suceso": "2016-03-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Dziarnowo",
+  "provincia": null,
+  "pk": "95,669",
+  "linea": "353: Poznań Wschód – Skandawa",
+  "texto": "Paso a nivel ferroviario-carretera cat. «A» situado en el enlace de Dziarnowo, tramo Dziarnowo – Inowrocław Towarowy, vía nº 1"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP Intercity S.A."
+ ],
+ "resumen": "El 26 de marzo de 2016 a las 7:37, el tren EIE 7501 «BAŁTYK» (operador PKP Intercity S.A., con origen en Poznań Główny y destino en Gdynia Główna) colisionó con un turismo marca AUDI A4 KOMBI en el paso a nivel ferroviario-carretera cat. «A» del enlace de Dziarnowo, en la línea 353 Poznań Wschód – Skandawa, pk 95,669. El accidente fue clasificado como grave categoría A18. La causa directa fue la no cierre de las barreras del paso a nivel antes de que el tren alcanzara el mismo, combinado con la falta de condición de que la señal de autorización en los semáforos dependiera del cierre de las barreras.",
+ "causa_directa": "Las barreras del paso a nivel cat. «A» en el enlace de Dziarnowo no estaban cerradas cuando el tren EIE 7501 alcanzó el paso a nivel, y el sistema de señalización permitía mostrar señales de autorización sin que las barreras estuvieran cerradas.",
+ "causas_sistemicas": "Falta de identificación y evaluación de riesgos en los procedimientos SMS (SMS-PW-01, SMS-PR-02); no adopción de acciones correctoras y preventivas conforme al procedimiento SMS-PD-05; supervisión directa ineficaz de las condiciones de seguridad en el paso a nivel por parte del gestor de la infraestructura; inspecciones insuficientemente exhaustivas que no identificaban amenazas existentes; aumento de la velocidad de los trenes en el tramo Janikowo – p. enlace Dziarnowo que reducía el tiempo disponible para la operación de dispositivos; ergonomía inadecuada del puesto del responsable de circulación; falta de información sobre la posición de las barreras en el pupitre de mando.",
+ "recomendaciones": [
+  "Los gestores de infraestructura y operadores ferroviarios intensificarán las acciones de control de los trabajadores en cuanto a la presencia en el organismo de sustancias con efecto similar al alcohol o elaborarán e implementarán sistemas internos de inspección aleatoria de los trabajadores con influencia directa en la seguridad de la circulación ferroviaria.",
+  "PKP PLK S.A., en el marco de la supervisión, realizará una verificación de la documentación en cuanto a los registros sobre el funcionamiento incorrecto de los sistemas de radio-telefonía de los trenes y adoptará las medidas preventivas adecuadas.",
+  "PKP PLK S.A. acelerará la identificación, a escala de la red, de los pasos a nivel cat. «A» operados por responsables de circulación u otros trabajadores, y adoptará acciones encaminadas a realizar progresivamente la condición de que la posibilidad de mostrar la señal de autorización en los semáforos dependa de la posición de las barreras, basándose en la valoración del riesgo y adoptando acciones correctoras o preventivas correspondientes.",
+  "PKP PLK S.A. incluirá en el «Registro de amenazas» la amenaza identificada: «la falta de condición de que la indicación del semáforo dependa del cierre de las barreras del paso a nivel para los pasos a nivel ferroviario-viales cat. «A» operados desde puestos de circulación y puestos técnicos», y realizará las acciones adicionales necesarias derivadas del sistema SMS vigente.",
+  "PKP PLK S.A. realizará una nueva auditoría extraordinaria integral del SMS que verifique la ejecución de las acciones correctoras y preventivas derivadas de la auditoría integral en la División de Líneas Ferroviarias de Bydgoszcz, en particular en cuanto a los procedimientos SMS: PR-02, PW-01, PR-03, PG-01 y SMS-PD-05, incluyendo también la Sección de Explotación en Inowrocław.",
+  "PKP PLK S.A. monitorizará y analizará eficazmente los datos relativos a los sucesos ocurridos y situaciones peligrosas, en particular en los pasos a nivel cat. «A», e iniciará las acciones preventivas adecuadas teniendo en cuenta las recomendaciones propuestas por PKBWK y por las comisiones ferroviarias."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-03-26",
+ "titulo_erail": "Level crossing accident, 26-03-16, Dziarnowo (Poland)",
+ "ubicacion_erail": "Dziarnowo",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

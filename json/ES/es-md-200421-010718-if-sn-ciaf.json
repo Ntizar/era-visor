@@ -1,0 +1,43 @@
+{
+ "id": "es-md-200421-010718-if-sn-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2018/200421-010718-IF-SN_CIAF_.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0025/2018",
+ "titulo": "Incidente por fallo en el enclavamiento en la estación de Pedralba (Zamora), línea Zamora-A Coruña",
+ "fecha_suceso": "2018-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Pedralba",
+  "provincia": "Zamora",
+  "pk": "113+475",
+  "linea": "822 Zamora - A Coruña",
+  "texto": "Estación de Pedralba, señal de entrada 2N, pk 113+475"
+ },
+ "entidades": [
+  "RENFE VIAJEROS",
+  "ADIF"
+ ],
+ "resumen": "El 1 de julio de 2018, a las 20:02, se produjo un incidente por fallo en las instalaciones de seguridad en la estación de Pedralba (Zamora). El mal funcionamiento del enclavamiento, provocado por derivaciones en los conductores de enlace entre la cabina de relés y el armario 2, alimentó eléctricamente la señal de entrada 2N encendiendo su foco verde pese a estar fundido el fusible F2. El maquinista del tren Alvia 258 detuvo el tren ante las discrepancias entre la señal, el sistema ASFA y la disposición del itinerario. No se produjeron víctimas ni daños materiales. La circulación se restableció al día siguiente a las 16:33.",
+ "causa_directa": "Mal funcionamiento del enclavamiento producido por la existencia de derivaciones en los conductores de enlace de la cabina de relés con el armario 2, que alimentaron eléctricamente la señal de entrada 2N llegando a encender su foco verde pese a estar fundido por sobrecorriente el fusible F2 de alimentación de esta señal.",
+ "causas_sistemicas": "No existe constancia de revisiones a los cables de señalización conforme al Procedimiento Específico MIN-PE-IS-013. El método de revisión por muestreo del 10% no permitió detectar preventivamente el deterioro puntual del cableado, que tenía más de 40 años en servicio. Condiciones climatológicas adversas (tormentas eléctricas) como factor coadyuvante en la fusión del fusible y las derivaciones en el cableado.",
+ "recomendaciones": [
+  "25/2018-1: Identificar aquellos enclavamientos cuyo cableado pueda compartir en el mismo multiconductor hilos para servicios de mando y comprobación con hilos destinados al transporte de energía eléctrica, y proceder a su modificación si es necesario. Destinatario: ADIF.",
+  "25/2018-2: Los Procedimientos del SGS de ADIF relativos a la revisión del estado de los conductores deben tener en cuenta su longevidad atendiendo a fecha de fabricación y tiempo en servicio, adoptando calendario de caducidad si fuera necesario. Destinatario: ADIF.",
+  "25/2018-3: Verificar y actualizar en caso necesario la documentación de las estaciones para que cualquier modificación producida en el enclavamiento y sus instalaciones quede debidamente reflejada. Destinatario: ADIF.",
+  "25/2018-4: Los programas de explotación y las Consignas serie A de los enclavamientos deben revisarse y actualizarse a la normativa de Explotación y Seguridad existente, recogiendo las incompatibilidades entre itinerarios de entrada. Destinatario: ADIF."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

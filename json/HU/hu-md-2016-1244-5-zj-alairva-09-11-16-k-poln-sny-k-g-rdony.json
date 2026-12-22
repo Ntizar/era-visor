@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2016-1244-5-zj-alairva-09-11-16-k-poln-sny-k-g-rdony",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-1244-5_zj_alairva_09-11-16, Kápolnásnyék-Gárdony.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-1244-5",
+ "titulo": "Colisión entre tren de pasajeros y turismo atascado en el paso a nivel AS491 entre Kápolnásnyék y Gárdony",
+ "fecha_suceso": "2016-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Fejér",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel AS491 entre las estaciones de Kápolnásnyék y Gárdony, término municipal de Gárdony"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 9 de noviembre de 2016 a las 18:07, el tren rápido n.º 846 (Budapest-Déli – Nagykanizsa) colisionó con un turismo que se había quedado atascado entre las dos vías del paso a nivel AS491, situado entre las estaciones de Kápolnásnyék y Gárdony. El conductor del vehículo, al no percibir en la oscuridad que aún no había cruzado el paso a nivel, giró prematuramente y quedó atrapado entre las vías. No hubo heridos, pero el turismo quedó destruido y la vía estuvo cortada casi tres horas.",
+ "causa_directa": "El conductor del vehículo no reconoció en la oscuridad que aún no había atravesado el paso a nivel, condujo entre las dos vías donde quedó atascado, y no pudo retirar su vehículo ni informar al personal ferroviario del peligro antes de la llegada del tren.",
+ "causas_sistemicas": "La configuración del paso a nivel no cumplía la normativa vigente: existía alumbrado público a 22-23 m del paso a nivel, pero el paso a nivel no estaba iluminado, lo que dificultó la orientación tanto del conductor del vehículo como del maquinista. Además, los usuarios de pasos a nivel en Hungría carecen de conocimientos sobre cómo actuar y notificar en situaciones de emergencia.",
+ "recomendaciones": [
+  "Recomendación de seguridad a la Inspección de Transportes de la Subdelegación del Gobierno de la provincia de Fejér para que el paso a nivel AS491 sea dotado de alumbrado público conforme a la normativa vigente."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-11-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

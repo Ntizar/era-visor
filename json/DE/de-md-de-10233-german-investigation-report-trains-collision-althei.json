@@ -1,0 +1,43 @@
+{
+ "id": "de-md-de-10233-german-investigation-report-trains-collision-althei",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2022/DE-10233_German investigation report trains collision Altheim (Hess) - Dieburg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEU-uu2022-05/002-3323",
+ "titulo": "Colisión de trenes entre Parada de Altheim (Hess) y estación de Dieburg, línea 3557, PK 5670",
+ "fecha_suceso": "2022-05-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Parada de Altheim (Hess)",
+  "provincia": null,
+  "pk": "5670",
+  "linea": "3557",
+  "texto": "Entre Parada de Altheim (Hess) y estación de Dieburg, tramo de bloqueo 34"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 19 de mayo de 2022 se produjo una colisión entre dos trenes en la línea 3557 entre Parada de Altheim (Hess) y Dieburg. Funcionalidades no plausibles de la instalación ZNL800 en Babenhausen, combinadas con errores del jefe de maniobras (Fdl), provocaron que un tren circulara sin número de tren registrado en la instalación ZN. El Fdl de Dieburg valoró erróneamente la indicación de ocupación como avería del contador de ejes y estableció indebidamente la posición base para el tramo de bloqueo 34, lo que posibilitó la colisión.",
+ "causa_directa": "El Fdl de Dieburg estableció indebidamente la posición base para el tramo de bloqueo 34 basándose en una indicación errónea de la instalación ZN (no segura desde el punto de vista de la señalización), lo que permitió que un segundo tren entrara en un tramo ya ocupado y se produjera la colisión.",
+ "causas_sistemicas": "Funcionalidades no plausibles de la ZNL800 en Babenhausen; falta de instrucciones de actuación en Ril 408.0591 para el escenario «ninguna ZN en campo de ZN con indicación de ocupación simultánea»; dependencia de la actuación correcta de una sola persona sin verificación cruzada; conciencia insuficiente sobre aplicación de normas ante exceso de tiempo; riesgo de confusion entre información de instalaciones ZN no seguras e indicaciones de ubicación del maquinista sin procedimiento adicional de aclaración.",
+ "recomendaciones": [
+  "01/2023 – Autoridad de seguridad EIU: Revisar y modificar el sistema de trabajo para procesamiento y transmisión de comunicaciones de trenes para que cumpla los requisitos del Reglamento (UE) 2018/762 Anexo 2 punto 4.4.3, especialmente en transición entre procesos automatizados y manuales.",
+  "02/2023 – Autoridad de seguridad EIU: Revisar y mejorar los procesos de planificación, ejecución, autorización y recepción de las funcionalidades de las instalaciones ZN conforme al Reglamento (UE) 2018/762 Anh. II punto 5.2.1, incluida la gestión de cambios y riesgos.",
+  "03/2023 – Autoridad de seguridad EIU: Determinar los riesgos en caso de actuaciones erróneas en el procedimiento «el mismo tren ha entrado en un tramo y ha vuelto a salir» y mejorar dicho procedimiento de trabajo.",
+  "04/2023 – Autoridad de seguridad EIU: Determinar los riesgos ante contradicciones entre la ubicación presunta de un tren por parte del jefe de maniobras y la comunicada por el conductor, y desarrollar procedimientos adecuados para la continuación segura de la operación.",
+  "05/2023 – Autoridad de seguridad EIU: Seguir desarrollando condiciones técnicas para la eficacia de la maniobra de posición base de recuento de ejes a fin de minimizar riesgos de maniobras intempestivas; implementar soluciones compensatorias basadas en procedimientos hasta la implantación técnica."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-05-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

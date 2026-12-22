@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-151106-130407",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-151106-130407.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0049/2006",
+ "titulo": "Arrollamiento de vehículo en paso a nivel entre Cullera y Tavernes (línea Silla-Gandía, Valencia)",
+ "fecha_suceso": "2006-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Cullera",
+  "provincia": "Valencia",
+  "pk": "28,363",
+  "linea": "Silla-Gandía",
+  "texto": "Paso a nivel de clase C entre las estaciones de Cullera y Tavernes, pk 28,363, camino de Barranquet, municipio de Cullera"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "Un vehículo Opel Corsa fue arrollado por el tren de Cercanías nº 24215 de Renfe a las 08:50 del 15 de noviembre de 2006 en el paso a nivel de clase C situado en el pk 28,363 de la línea Silla-Gandía, entre las estaciones de Cullera y Tavernes. El conductor del vehículo, un varón de 66 años, sorteó la semibarrera abatida accediendo al paso a nivel por sentido contrario al normal, saltándose la isleta de ordenación del tráfico. El único ocupante del vehículo falleció. Se produjeron retrasos acumulados de 201 minutos en 16 trenes de Cercanías.",
+ "causa_directa": "Invasión indebida de las vías férreas por el conductor del vehículo automóvil, quien accedió al paso a nivel sorteando la semibarrera abatida y por sentido contrario al normal de circulación, no percatándose de la proximidad del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Se incide en el correcto mantenimiento de la señalización luminosa del paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-11-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

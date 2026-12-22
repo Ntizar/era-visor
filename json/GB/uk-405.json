@@ -1,0 +1,45 @@
+{
+ "id": "uk-405",
+ "pais": "GB",
+ "erail_id": "UK-405",
+ "md_es": "md-es/UK/2007/090225_R052009_Glen Garry_05122007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "05/2009",
+ "titulo": "Salida de un vehículo carretera-ferrocarril en Glen Garry, línea Highlands entre Blair Atholl y Dalwhinnie",
+ "fecha_suceso": "2007-12-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal de las Highlands entre Blair Atholl y Dalwhinnie",
+  "texto": "Glen Garry, vía de bajada, pendiente 1:75, punto de acceso Red Van"
+ },
+ "entidades": [
+  "Network Rail",
+  "Eddie Stobart (implícita como contratista)",
+  "Colmar"
+ ],
+ "resumen": "Un vehículo carretera-ferrocarril (RRV) Colmar T4300FS que arrastraba un remolque Philmor cargado con ocho toneladas no pudo detenerse al descender por una pendiente de 1:75 bajo lluvia intensa en Glen Garry. Los frenos resultaron ineficaces, probablemente debido a la contaminación de la vía por residuos de desbroce de vegetación combinados con el agua. Varios miembros del personal del lugar de trabajo evitaron por poco lesiones graves al saltar fuera de la trayectoria. Se produjo una colisión menor entre los dos RRV implicados, sin heridos.",
+ "causa_directa": "El RRV y el remolque tenían una adherencia insuficiente en sus ruedas frenadas para detenerse en la pendiente, muy probablemente debido a la contaminación de la vía derivada de las operaciones de desbroce de vegetación combinada con el agua de la lluvia.",
+ "causas_sistemicas": "Uso de un remolque no equipado con frenos de servicio en pendiente sin medidas para condiciones de adherencia; Network Rail no proporcionó información sobre la pendiente al contratista; el maquinista no advirtió al operador sobre la pendiente ni el potencial de contaminación; neumáticos del RRV no inflados a presión correcta; velocidad superior a la permitida; operador sin formación en emergencias de frenado; uso de un único gran emplazamiento de trabajo que animaba a superar límites de velocidad.",
+ "recomendaciones": [
+  "Publicación de información sobre pendientes a los contratistas (destinatario: Network Rail)",
+  "Inclusión de la pendiente y el potencial de contaminación de la vía en las evaluaciones de riesgo",
+  "Formación de los operadores de máquinas incluyendo consejos sobre operar en pendientes, condiciones de baja adherencia y qué hacer en emergencia de frenado",
+  "Limitación de las cargas remolcadas sin frenar de los RRV en función de la pendiente; las empresas deben proporcionar orientación clara a los operadores sobre velocidad máxima y carga remolcada según pendiente y condiciones de vía",
+  "Retirada progresiva de los remolques de RRV no equipados con frenos de servicio en la red (destinatario: Network Rail)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Se emitió asesoramiento urgente de seguridad el 21 de diciembre de 2007 sobre el frenado de los RRV high rail.",
+ "fecha": "2007-12-05",
+ "titulo_erail": "Trains collision, 05/12/2007, Glen Garry, near Blair Atholl and Dalwhinnie (United Kingdom)",
+ "ubicacion_erail": "Glen Garry, near Blair Atholl and Dalwhinnie",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

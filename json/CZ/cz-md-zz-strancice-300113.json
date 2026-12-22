@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-zz-strancice-300113",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2013/ZZ_Strancice-300113.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-299/2013/DI",
+ "titulo": "Circulación no autorizada del tren Os 9104 más allá de la señal principal L1 en la estación de Strančice, República Checa",
+ "fecha_suceso": "2013-01-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Strančice",
+  "provincia": null,
+  "pk": "158,224",
+  "linea": "línea 519A, Benešov u Prahy – Praha-Vršovice os. n.",
+  "texto": "vía n.º 1, señal principal de salida L1, pk 158,224"
+ },
+ "entidades": [
+  "SŽDC (Správa železniční dopravní cesty)",
+  "ČD, a. s. (České dráhy, a. s.)"
+ ],
+ "resumen": "El tren regional de pasajeros Os 9104 superó la señal principal de salida L1 con señal «Alto» en la estación de Strančice y continuó por la vía 1, donde posteriormente circuló en sentido contrario al tren Os 2509. El suceso se clasificó como peligro, sin heridos ni daños materiales. La causa inmediata fue la no detención del tren ante la señal prohibitiva, posiblemente agravada por la falta de información al maquinista sobre la demora del tren por motivos de tráfico.",
+ "causa_directa": "No detención del tren Os 9104 ante la señal «Alto» de la señal principal de salida L1 de la estación Strančice.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad en la estación que impidieran activamente el paso de señales en rojo; incumplimiento de los procedimientos tecnológicos por parte del maquinista y del transportista; no adopción de medidas adecuadas por el gestor de infraestructura y el transportista tras sucesos similares previos (Paskov 2009, Přerov 2009, Baška 2011, Praha-Libeň 2011).",
+ "recomendaciones": [
+  "Al gestor de infraestructura SŽDC: acelerar la implantación del sistema ETCS en servicio en todas las líneas nacionales y regionales.",
+  "Al gestor de infraestructura SŽDC: en líneas sin ETCS a largo plazo, instalar dispositivos técnicos de parada de emergencia automática ante el paso no autorizado de señales (p. ej. sistema VNPN).",
+  "Al gestor de infraestructura SŽDC: en estaciones sin dispositivo técnico de parada automática, garantizar el procedimiento del art. 2979 letra e) del reglamento interno SŽDC D1 para trenes con pasajeros de pie cuando la señal de salida prohíbe la circulación y el maquinista no es informado.",
+  "Al transportista České dráhy, a. s.: acelerar la implantación y equipamiento de los vehículos ferroviarios con la parte móvil del sistema ETCS.",
+  "A la Autoridad Ferroviaria checa: adoptar medidas propias para garantizar la realización de las recomendaciones anteriores por parte de los demás gestores de infraestructura y transportistas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-01-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.949514,
+ "lng": 14.6779979,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Strančice",
+ "estacion": "Strančice"
+}

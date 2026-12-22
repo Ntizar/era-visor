@@ -1,0 +1,43 @@
+{
+ "id": "dk-md-2011-06-03-redeg-relse-tog-5568-lint-afsporet-ved-h-rdum-31-",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2011/2011_06_03___Redegørelse___Tog_5568_Lint_afsporet_ved_Hørdum_(31_08_2012).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ 610-2012-6",
+ "titulo": "Descarrilamiento del tren Lint 41 AR 1015 en Hørdum, Dinamarca",
+ "fecha_suceso": "2011-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hørdum",
+  "provincia": null,
+  "pk": null,
+  "linea": "Thisted–Struer",
+  "texto": "A unos 2 km al sur de la estación de Hørdum, paso a nivel 160, sentido Struer"
+ },
+ "entidades": [
+  "Banedanmark",
+  "Arriva"
+ ],
+ "resumen": "El tren 5568 (Lint 41 matrícula AR 1015) con unos 100 pasajeros que cubría la ruta Thisted–Struer descarriló a unos 2 km al sur de la estación de Hørdum. El bogie trasero descarriló en el paso a nivel 160 y recorrió unos 130 metros antes de detenerse. La causa fue la separación del tren de cambio de eje de la transmisión, provocada por la ausencia de pernos de sujeción tras una reparación reciente. No hubo heridos.",
+ "causa_directa": "El tren de cambio de eje se separó de la transmisión y cayó en la vía, golpeando las baldosas de hormigón del paso a nivel 160 y descarrilando el bogie trasero. La separación se debió a que los 12 pernos de la transmisión no se apretaron conforme a las prescripciones de mantenimiento del subcontratista (falta de uso de Loctite y de reapriete con par correcto).",
+ "causas_sistemicas": "El subcontratista introdujo un nuevo procedimiento con uso de Loctite pero no implantó un control de verificación del proceso. El formulario de control final no indicaba si se había utilizado Loctite. Además, no existían registros de trabajo sobre la segunda transmisión del mismo bogie, donde los pernos estaban también flojos sin señal de Loctite.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe indica que las medidas ya adoptadas por Arriva y el subcontratista hacen innecesarias recomendaciones preventivas adicionales.",
+ "fecha": "2011-06-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.8504984,
+ "lng": 8.4902463,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hørdum",
+ "estacion": "Hørdum"
+}

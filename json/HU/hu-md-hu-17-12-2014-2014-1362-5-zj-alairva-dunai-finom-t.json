@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-hu-17-12-2014-2014-1362-5-zj-alairva-dunai-finom-t",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2014/HU 17.12.2014 2014-1362-5-zj_alairva_Dunai Finomító.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1362-5",
+ "titulo": "Colisión del tren n.º 807 con una máquina atornilladora de raíles en la estación Dunai Finomító",
+ "fecha_suceso": "2014-12-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Dunai Finomító",
+  "provincia": null,
+  "pk": "280+13",
+  "linea": "línea ferroviaria 40a",
+  "texto": "Vía 1 de la estación Dunai Finomító, en curva, punto kilométrico 280+13"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El tren de pasajeros n.º 807, que circulaba a unos 80 km/h por la vía 1 de la estación Dunai Finomító, colisionó con una máquina atornilladora de raíles que un equipo de trabajos había dejado sobre la vía. El ajustador de desvíos anotó indebidamente en el libro de reservas la finalización de los trabajos, induciendo a error al responsable de tráfico, que autorizó la ruta del tren creyendo la vía libre. El maquinista detectó al equipo y a la máquina a unos 160 m, pero no fue posible retirar la máquina a tiempo. No hubo lesiones personales; la máquina quedó destruida y la locomotora resultó dañada e inutilizada.",
+ "causa_directa": "Factores humanos derivados del operador de desvíos (ajustador), que anotó enganosamente en el libro de reservas la finalización de los trabajos sin indicar hora ni aclarar que solo se refería a su propia presencia, y del jefe de obra, que no se presentó en la oficina de tráfico, no registró el inicio ni la finalización de los trabajos y abandonó el lugar sin designar vigilante ni colocar las señales prescritas.",
+ "causas_sistemicas": "La máquina apretarraíles no podía ser detectada por los circuitos de raíl del aparato de enclavamiento. La iluminación solar en la oficina de tráfico impedía la visibilidad exterior. Los miembros del equipo de trabajo no dispusieron de guardavías ni de señalización de «se trabaja en la vía», y no pudieron ver la señal K1 debido a la curvatura de la estación.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-12-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2942945,
+ "lng": 18.8790807,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dunai Finomító",
+ "estacion": "Dunai Finomító"
+}

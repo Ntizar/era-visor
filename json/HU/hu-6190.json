@@ -1,0 +1,43 @@
+{
+ "id": "hu-6190",
+ "pais": "HU",
+ "erail_id": "HU-6190",
+ "md_es": "md-es/HU/2020/HU-6190 - 2020-0191-5_zj_alairt.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0191-5",
+ "titulo": "Colisión entre tren InterCity n.º 712 y automóvil en paso a nivel de Katonatelep (Hungría)",
+ "fecha_suceso": "2020-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Katonatelep",
+  "provincia": "Bács-Kiskun",
+  "pk": "275+26",
+  "linea": null,
+  "texto": "Paso a nivel protegido con semáforo de barrera SR1, pk 275+26"
+ },
+ "entidades": [
+  "MÁV Ferrocarriles Estatales Húngaros S.A.",
+  "MÁV-START Transporte de Pasajeros Ferroviario S.A."
+ ],
+ "resumen": "El 16 de febrero de 2020, el tren InterCity n.º 712 con destino a Szeged colisionó a 120 km/h con un automóvil en el paso a nivel de la estación de Katonatelep, protegido por un semáforo de barrera SR1. El conductor del automóvil, una mujer de edad avanzada que transportaba a sus dos nietos, entró en el paso a nivel pese a la señal roja intermitente del semáforo. El automóvil fue partido en dos por la colisión; los dos niños ocupantes de la mitad trasera murieron y la conductora resultó herida grave. El semáforo ferroviario funcionaba correctamente y llevaba cerrado unos 43 segundos cuando se produjo la colisión.",
+ "causa_directa": "La conductora del automóvil ignoró la señal luminosa roja intermitente del semáforo de barrera SR1 y entró en el paso a nivel a pesar de las condiciones adecuadas de visibilidad y de la proximidad de la vía férrea visible.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 1,
+ "notas": "Sucesos relacionables previos en el mismo paso a nivel: 23/02/2010 (2010-0096-5) y 25/06/2017 (2017-0809-5), ambos con colisiones de trenes n.º 712 y n.º 735 respectivamente contra automóviles que ignoraron la señal de prohibido. Daños materiales: 52 M HUF.",
+ "fecha": "2020-02-16",
+ "titulo_erail": "Level crossing accident, 16-02-20, Katonatelep SR1 (Hungary)",
+ "ubicacion_erail": "Katonatelep SR1",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.9631376,
+ "lng": 19.7188763,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Katonatelep",
+ "estacion": "Katonatelep"
+}

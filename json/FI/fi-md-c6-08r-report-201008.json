@@ -1,0 +1,50 @@
+{
+ "id": "fi-md-c6-08r-report-201008",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/C6_08R_Report-201008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C6/2008R",
+ "titulo": "Situación de peligro en el tráfico ferroviario de Kerava por paso de señal en parada, 20.10.2008",
+ "fecha_suceso": "2008-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kerava",
+  "provincia": null,
+  "pk": null,
+  "linea": "Riihimäki–Helsinki; línea directa Kerava–Lahti",
+  "texto": "Estación de maniobras de Kerava, tramo Hanala–Järvenpää (zona de construcción JKV)"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Group",
+  "Rautatievirasto",
+  "Ratahallintokeskus"
+ ],
+ "resumen": "El 20 de octubre de 2008 a las 16:46, un tren local H en trayecto Riihimäki–Helsinki pasó una señal de entrada en posición de parada y forzó la apertura de un desvío en la estación de maniobras de Kerava. El regulador de tráfico detectó la situación y ordenó la detención del tren por radio. Simultáneamente se aproximaban un tren Pendolino y un tren local R, cuyas señales pasaron a posición de parada, generando retrasos de hasta 45 minutos y perturbaciones en el tráfico durante unas 12 horas.",
+ "causa_directa": "El maquinista del tren local H no detectó la señal de parada, pasó la señal y forzó la apertura del desvío posterior a la misma.",
+ "causas_sistemicas": "El conductor estaba acostumbrado a confiar en el control del sistema JKV/ATP; la señal E681 mostraba habitualmente señal de circulación pese a que la señal previa indicaba espera-parada; la señal de parada de E681 quedaba oculta tras estructuras de puente y soportes de catenaria; la zona de construcción del JKV era demasiado extensa; la información previa (ET) no proporcionaba datos suficientes al conductor; el dispositivo JKV no alertaba suficientemente al conductor de que debía circular según señales visibles.",
+ "recomendaciones": [
+  "S272: Trasladar la señal E681 a una ubicación con mejor visibilidad (norte del puente o cerca de la aguja V651). Destinatario: gestor de infraestructura.",
+  "S273: Reducir las zonas de construcción ATP excesivamente extensas. Destinatario: gestor de infraestructura.",
+  "S274: Proporcionar información previa (ET) más precisa sobre las condiciones dentro de las zonas de construcción ATP. Destinatario: gestor de infraestructura / operador.",
+  "S275: Desarrollar los monitores y la información del equipo a bordo de control automático de tren para mostrar mejor información en situaciones no estándar, incluyendo aviso claro de zona de construcción, límite de 80 km/h y obligación de seguir señales visibles. Destinatario: operador."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-10-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.4042933,
+ "lng": 25.1060671,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kerava",
+ "estacion": "Kerava"
+}

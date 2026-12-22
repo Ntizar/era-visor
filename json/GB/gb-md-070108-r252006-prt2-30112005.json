@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-070108-r252006-prt2-30112005",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2005/070108_R252006_Prt2_30112005.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "Informe 25 (Parte 2)/2007",
+ "titulo": "Señal LW9 rebasada en rojo por tren 2D45 en la estación de Lewes, Reino Unido, 30 de noviembre de 2005",
+ "fecha_suceso": "2005-11-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Lewes",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Señal LW9, andén 3, estación de Lewes; el tren superó la señal unos 150 m y atravesó los puntos 75 y 77 hacia el cruce al este de la estación"
+ },
+ "entidades": [
+  "Southern Railway",
+  "Network Rail",
+  "Bombardier"
+ ],
+ "resumen": "El 30 de noviembre de 2005, el tren 2D45 (servicio Southern Railway de las 18:54 desde Brighton con destino a Hastings) rebasó en rojo la señal LW9 en la estación de Lewes, aproximadamente 150 metros, circulando a través de los puntos 75 y 77. La señal LW9 estaba en rojo para proteger el movimiento del tren 2F21 que partía del andén 5 hacia Seaford. El maquinista del tren 2F21 percibió la aproximación del 2D45 y detuvo su tren a unos 30 metros del punto potencial de conflicto, evitando un casi accidente. No hubo heridos ni daños en el material rodante, aunque los puntos 75 y 77 resultaron dañados.",
+ "causa_directa": "Condiciones severas de baja adherencia (µ inferior a 0,02) durante unos 2.500 metros en el tramo de Falmer, exacerbadas por contaminación localizada de la cabeza del riel (vegetación e hidrocarburos) y lluvia ligera, impidieron que el tren 2D45 se detuviera antes de rebasar la señal LW9 en rojo.",
+ "causas_sistemicas": "El tratamiento del carril (Sandite) realizado ocho horas antes no había llegado al punto donde comenzó el problema de adherencia. La unidad Clase 377 tenía una debilidad reconocida en los tiempos de arenado (máximo 10 segundos), y la unidad implicada no había sido modificada. Las normas de diseño y funcionamiento de los sistemas de frenos, WSP y arenado, así como la participación del TOC en su especificación y optimización para condiciones de baja adherencia, fueron cuestionadas.",
+ "recomendaciones": [
+  "Network Rail debe mejorar la Cláusula 5.2 del Manual de Salud y Seguridad Ocupacional (NR/SP/OHS/00119) para incluir pruebas de drogas y alcohol cuando las acciones del personal pudieran haber contribuido a un accidente o incidente grave.",
+  "Network Rail, Sussex y Southern Railway deben revisar conjuntamente sus procedimientos de la Sala de Control para garantizar que identifiquen correctamente la información clave del incidente, incluidos los detalles de todo el personal implicado, y asegurar medidas adecuadas para promover el bienestar del personal y la seguridad del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2005-11-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.8706363,
+ "lng": 0.0122963,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lewes",
+ "estacion": "Lewes"
+}

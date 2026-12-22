@@ -1,0 +1,53 @@
+{
+ "id": "uk-4724",
+ "pais": "GB",
+ "erail_id": "UK-4724",
+ "md_es": "md-es/UK/2015/UK 30.01.2015 Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "18/2015",
+ "titulo": "Arco eléctrico y fuego bajo un tren cerca de Windsor & Eton Riverside",
+ "fecha_suceso": "2015-01-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Windsor & Eton Riverside",
+  "provincia": null,
+  "pk": null,
+  "linea": "Windsor & Eton Riverside–London Waterloo",
+  "texto": "A unos 400 metros de la estación de origen Windsor & Eton Riverside, en dirección a London Waterloo; el arco eléctrico se produjo bajo el sexto coche"
+ },
+ "entidades": [
+  "South West Trains",
+  "Network Rail",
+  "Wabtec Rail Ltd",
+  "Alstom",
+  "Porterbrook",
+  "RSSB",
+  "Office of Rail and Road"
+ ],
+ "resumen": "En la noche del 30 de enero de 2015, el tren 2U641 de South West Trains (servicio de las 19:53 hrs de Windsor & Eton Riverside a London Waterloo), formado por dos unidades eléctricas clase 458/5 de diez coches, sufrió una pequeña explosión y unos 22 segundos de intenso arco eléctrico bajo el sexto coche tras recorrer unos 400 metros. El tren, que circulaba a unos 23 km/h, se detuvo al dañarse las tuberías de aire; el fuego perforó el suelo del sexto coche y el humo llenó el vehículo, apagándose poco después las luces de los cinco coches traseros. De los 19 pasajeros, algunos abrieron las puertas con las manijas de emergencia y bajaron a la vía por su cuenta, mientras el resto fue evacuado posteriormente por el personal ferroviario; ningún pasajón resultó herido, pero el revisor/jefe de tren fue hospitalizado por inhalación de humo. Los bomberos confirmaron la extinción del incendio a las 20:50 hrs. El origen fue un empalme de tres cables de alimentación bajo el suelo del sexto coche que no se había asegurado correctamente durante la reforma del vehículo en 2014.",
+ "causa_directa": "Un empalme entre tres cables de alimentación, situado en una caja de conexiones bajo el suelo del sexto coche, no se aseguró correctamente al remontar el vehículo tras su reconstrucción y reforma en 2014. En el empalme flojo se desarrolló un arco eléctrico que dañó los extremos de los cables y desembocó en un arco severo que dañó gravemente la estructura del tren y provocó un fuego que perforó el suelo.",
+ "causas_sistemicas": "Deficiencias en el aseguramiento de la calidad de la producción en la fábrica de Wabtec (Doncaster) donde se ejecutaron los trabajos de reforma, con instrucciones de trabajo incompletas y verificación insuficiente de los trabajos realizados; gestión inadecuada del proyecto de conversión/reforma del vehículo (planificación, documentación, comprobación y registro del trabajo, y cooperación entre las partes para identificar y gestionar riesgos); diseño de la caja de empalmes y de la unión entre cables de colector y línea de alimentación con riesgo no reducido a lo razonablemente practicable; registros y planos de configuración del tren imprecisos o desactualizados; desconocimiento por parte del personal de a bordo del funcionamiento del equipamiento (apagado automático del tren y pérdida de iluminación de emergencia); normas de evacuación en redes de corriente continua que favorecieron la salida descontrolada de pasajeros a la vía.",
+ "recomendaciones": [
+  "Wabtec Rail Ltd: revisar y mejorar sus disposiciones de aseguramiento de la calidad de producción, incluyendo niveles de confianza estadística para la verificación de los trabajos y la emisión de instrucciones de trabajo completas y adecuadas a la tarea.",
+  "South West Trains, en colaboración con Alstom y Porterbrook: revisar la protección eléctrica y mecánica de los cables de colector, la línea de alimentación y su unión en las unidades clase 458/5, determinar cambios razonablemente practicables en el diseño de la unión e implementar las modificaciones necesarias.",
+  "South West Trains: revisar la necesidad de la función de apagado automático del tren clase 458/5 (15 minutos sin cabina en servicio, 90 minutos con cabina en servicio tras perder la alimentación de tracción) y evaluar el riesgo para pasajeros o servicios de emergencia que permanezcan a bordo, implementando las acciones derivadas.",
+  "Network Rail, en consulta con las compañías operadoras de trenes de pasajeros en redes de corriente continua: evaluar la adecuación de las normas de evacuación de trenes eléctricos de CC y proponer a RSSB cambios en el módulo DC del libro de normas para minimizar la evacuación descontrolada, considerando cuándo es preferible una evacuación controlada bajo corte de emergencia en lugar de aislamiento temporal."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El informe identifica además cuatro lecciones aprendidas para la industria: diseño de cajas de conexiones eléctricas, conocimiento pleno del equipamiento del tren por el personal de a bordo, organización de los proyectos de conversión de trenes y precisión y actualización de los registros de diseño. El Anexo D recoge la revisión de la flota clase 458/5, con numerosos empalmes que fallaron la comprobación de par (algunos pernos sin apretar ni con los dedos, arandelas ausentes o sin marca de testigo).",
+ "fecha": "2015-01-30",
+ "titulo_erail": "Fire in RS, 30-01-15, Between Windsor & Eton Riverside and Dachet (United Kingdom)",
+ "ubicacion_erail": "Between Windsor & Eton Riverside and Dachet",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4866279,
+ "lng": -0.6053949,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Windsor and Eton Riverside",
+ "estacion": "Windsor and Eton Riverside"
+}

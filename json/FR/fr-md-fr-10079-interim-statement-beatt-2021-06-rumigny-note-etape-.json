@@ -1,0 +1,44 @@
+{
+ "id": "fr-md-fr-10079-interim-statement-beatt-2021-06-rumigny-note-etape-",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2021/FR-10079 - Interim Statement - BEATT_2021_06_Rumigny_note-etape_ENG.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de mercancías con ácido fosfórico y semirremolque en paso a nivel n.º 17 de Rumigny (Ardenas)",
+ "fecha_suceso": "2021-06-16",
+ "tipo_informe": "interino",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Ardenas",
+  "pk": null,
+  "linea": "línea ferroviaria n.º 212 000, tramo Hirson–Liart",
+  "texto": "Paso a nivel n.º 17 del municipio de Rumigny, paso a nivel automático con luces rojas intermitentes, campana, teléfonos de emergencia y dos barreras semiautomáticas"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "BEA-TT"
+ ],
+ "resumen": "El 16 de junio de 2021, aproximadamente a las 3:00, un tren de mercancías que transportaba ácido fosfórico colisionó contra un semirremolque (barco) detenido en el paso a nivel n.º 17 de Rumigny, a unos 92 km/h pese a la frenada de emergencia. La locomotora y ocho vagones cisterna descarrilaron, provocando la fuga de ácido fosfórico y un incendio que destruyó el barco transportado. El maquinista resultó levemente herido; el conductor del camión, que había evacuado su vehículo antes del impacto, quedó ileso. La infraestructura ferroviaria sufrió daños graves y el tráfico se interrumpió durante casi dos meses.",
+ "causa_directa": "La inmovilización del convoy rodante en el paso a nivel debido a su insuficiente altura libre respecto al suelo.",
+ "causas_sistemicas": "Falta de preparación e incumplimiento por parte del convoy rodante de las condiciones de circulación y de aproximación en el paso a nivel n.º 17. El transportista por carretera no contactó con el gestor ferroviario para planificar el cruce en condiciones de seguridad. Los escoltas del convoy no utilizaron los teléfonos de alarma para advertir de la inmovilización.",
+ "recomendaciones": [
+  "Directrices sobre la preparación y las condiciones de circulación y aproximación en el paso a nivel para convoyes de carga anormal",
+  "Directrices sobre la obligación de contactar con el gestor ferroviario para planificar el cruce de vías férreas",
+  "Directrices sobre el uso de los teléfonos de alarma en el paso a nivel para advertir de obstáculos inmóviles",
+  "Condiciones para el nombramiento de un jefe de convoy rodante (pendiente)",
+  "Detección de obstáculos inmóviles en el paso a nivel (pendiente)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Nota informativa de avance de la investigación del BEA-TT. Informe final previsto para otoño de 2021.",
+ "fecha": "2021-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

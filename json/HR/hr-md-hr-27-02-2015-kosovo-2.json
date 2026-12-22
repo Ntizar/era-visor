@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-27-02-2015-kosovo-2",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 27.02.2015 Kosovo (2).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-44",
+ "titulo": "Colisión entre tren de mercancías y camión en el paso a nivel Knauf, Kosovo (Croacia), 27 de febrero de 2015",
+ "fecha_suceso": "2015-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Croacia",
+  "pk": "235+100",
+  "linea": "M604 (Oštarije-Knin-Split)",
+  "texto": "Paso a nivel ferroviario-carretero «Knauf» junto a la fábrica Knauf, en el lugar Kosovo"
+ },
+ "entidades": [
+  "HŽ – Ferrocarriles Croatas",
+  "Agencia de Seguridad del Tráfico Ferroviario (ASŽ)",
+  "Municipio de Biskupija"
+ ],
+ "resumen": "El 27 de febrero de 2015 a las 17:58, en el paso a nivel ferroviario-carretero «Knauf» situado en el lugar Kosovo, en la vía M604, se produjo una colisión entre el tren de mercancías número 61103 y un vehículo motorizado de mercancías conducido por un ciudadano extranjero. El accidente provocó la interrupción del tráfico de trenes y daños materiales, sin heridos. La causa directa fue la entrada del camión en el paso a nivel sin verificar previamente la posibilidad de un paso seguro.",
+ "causa_directa": "La salida del vehículo de mercancías a motor al paso a nivel sin verificar previamente la posibilidad de un paso seguro por el mismo.",
+ "causas_sistemicas": "El paso a nivel está protegido pasivamente (sin señales acústicas ni luminosas). La velocidad de circulación de los trenes, la solución constructiva del cruce en el propio paso a nivel (curva pronunciada y estrechamiento del firme) y la elevada intensidad del tráfico de camiones contribuyeron al accidente. Además, el gestor de la infraestructura introdujo datos de evaluación de riesgos erróneos para este paso a nivel en el Programa Nacional de resolución de pasos a nivel.",
+ "recomendaciones": [
+  "RS 1/16: El gestor de la infraestructura debería equipar el paso a nivel situado en la línea M604 en el PK 235+100 con señales sonoras y luminosas. (Destinatario: Agencia de Seguridad del Tráfico Ferroviario)",
+  "RS 2/16: Desplazar las señales («Andrijin križ» A47 y «STOP» B02) a una distancia mínima de tres metros de la vía más cercana en ambos lados del paso a nivel. (Destinatario: gestor de la infraestructura viaria, municipio de Biskupija)",
+  "RS 3/16: De acuerdo con el desplazamiento de las señales, pintar las marcas en el firme H01, H03, H11 y H43. (Destinatario: gestor de la infraestructura viaria, municipio de Biskupija)",
+  "RS 4/16: Instalar las señales B38 y C01 sobre el derecho de paso. (Destinatario: gestor de la infraestructura viaria, municipio de Biskupija)",
+  "RS 5/16: Mantener regularmente la vegetación en la zona del paso a nivel ferroviario-carretero para mejorar la visibilidad. (Destinatario: gestor de la infraestructura viaria, municipio de Biskupija)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2015-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

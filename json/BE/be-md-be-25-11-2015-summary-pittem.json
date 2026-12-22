@@ -1,0 +1,38 @@
+{
+ "id": "be-md-be-25-11-2015-summary-pittem",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2015/BE 25.11.2015 summary_Pittem.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de un autobús de De Lijn con un tren de SNCB en un paso a nivel en Pittem",
+ "fecha_suceso": "2015-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel en Pittem"
+ },
+ "entidades": [
+  "De Lijn",
+  "SNCB/NMBS"
+ ],
+ "resumen": "El 25 de noviembre de 2015, sobre las 13:25, un autobús de la empresa De Lijn quedó detenido sobre las vías de un paso a nivel en Pittem tras atascarse debido a una curva de 135° y la longitud del vehículo articulado. El conductor de un tren de pasajeros de SNCB activó el freno de emergencia al percatarse del obstáculo, pero no pudo evitar la colisión. El conductor del autobús falleció en la colisión.",
+ "causa_directa": "La presencia de un autobús detenido en un paso a nivel durante el paso del tren por dicho paso a nivel. El autobús giró hacia el paso a nivel abierto debido a un error de cálculo y quedó atascado contra las señales del paso a nivel.",
+ "causas_sistemicas": "Insuficiente concienciación por parte de los conductores de autobuses y sus empleadores sobre los riesgos asociados a desviarse de la ruta planificada y sobre los riesgos asociados a los pasos a nivel. Falta de comunicación entre el conductor y el Centro de Control. Incumplimiento por parte del conductor del autobús de la ruta establecida.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "No se formularon recomendaciones porque las partes interesadas ya habían tomado medidas.",
+ "fecha": "2015-11-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

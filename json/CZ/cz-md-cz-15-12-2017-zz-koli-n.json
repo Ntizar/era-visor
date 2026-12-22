@@ -1,0 +1,45 @@
+{
+ "id": "cz-md-cz-15-12-2017-zz-koli-n",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 15.12.2017 ZZ Koli­n.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4623/2017/DI",
+ "titulo": "Circulación no autorizada de una maniobra tras la señal Sc110b y entrada en la vía del tren R 986 en la estación de Kolín",
+ "fecha_suceso": "2017-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "298,087",
+  "linea": "Kutná Hora hl. n. – Lysá nad Labem",
+  "texto": "Estación ferroviaria de Kolín, señal de ruta Sc110b, pk 298,087"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "České dráhy (ČD), a. s."
+ ],
+ "resumen": "El 15 de diciembre de 2017, a las 11:07 h, en la estación de Kolín, una unidad de maniobra circuló de forma no autorizada más allá de la señal Sc110b que indicaba «Alto», poniendo en peligro directamente la vía establecida para el tren de larga distancia R 986 que circulaba en sentido contrario. El maquinista de la maniobra no respetó la señal prohibitiva y aplicó frenado de acción rápida cuando advirtió que la aguja núm. 128 no estaba dispuesta para su dirección, deteniéndose a 31 m por detrás del señal. No se produjeron heridos ni daños materiales.",
+ "causa_directa": "No respeto de la indicación que prohíbe la maniobra en el señal Sc110b por parte del maquinista de la unidad de maniobra.",
+ "causas_sistemicas": "Encendido no autorizado de la indicación «Maniobra permitida» en el señal Sc110 por parte del despachador de línea sin haber concedido previamente el permiso para maniobrar; puesta en movimiento no autorizada de la maniobra por parte del maquinista sin permiso y sin informar al empleado que organiza el tráfico ferroviario sobre la tecnología de maniobra requerida; incumplimiento de los procedimientos tecnológicos del transportista y del operador de la vía por parte del maquinista.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Organismo Nacional de Seguridad): centrarse en el marco de su actividad de control en el cumplimiento de las reglas establecidas para la organización y realización de maniobras por parte de los empleados del operador de la vía SŽDC y de los transportistas, e invitar a ello también a los operadores implicados."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

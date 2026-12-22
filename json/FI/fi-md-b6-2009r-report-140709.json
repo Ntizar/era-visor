@@ -1,0 +1,44 @@
+{
+ "id": "fi-md-b6-2009r-report-140709",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B6_2009R_Report-140709.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B6/2009R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Kotkaniementie en Vihti con resultado de muerte, 14.7.2009",
+ "fecha_suceso": "2009-07-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Vihti",
+  "pk": null,
+  "linea": "Kirkniemi–Riihimäki",
+  "texto": "Paso a nivel sin vigilancia de Kotkaniementie (Kotkaniemi 1) en Ojakkala, Vihti"
+ },
+ "entidades": [
+  "VR Yhtymä"
+ ],
+ "resumen": "El 14 de julio de 2009 a las 11:17 se produjo un accidente en el paso a nivel sin vigilancia de Kotkaniementie en Ojakkala, Vihti, entre un automóvil Renault Megane y un tren de mercancías (tren 3647, dos locomotoras Dv12) en trayecto Kirkniemi–Riihimäki. El conductor del automóvil no percibió el tren que se aproximaba y se lanzó frente a él sin detenerse. Una niña de 9 años que viajaba como pasajera falleció y el conductor resultó gravemente herido. El automóvil quedó destruido y los daños al material rodante e infraestructura ascendieron a 6 000 €.",
+ "causa_directa": "El conductor del automóvil no percibió en absoluto el tren de mercancías que se aproximaba.",
+ "causas_sistemicas": "Intenso tráfico de vehículos, tanto nacionales como extranjeros, en Kotkaniementie; ausencia de otra vía de acceso en la zona de Kotkaniemi; paso a nivel sin barreras pese al volumen de tráfico; visibilidad limitada por la configuración de locomotoras Dv12.",
+ "recomendaciones": [
+  "Que el paso a nivel Kotkaniemi 1 se equipare con una instalación de barrera semiautomática.",
+  "Continuar la labor de sensibilización y campañas para la cruzada segura de pasos a nivel.",
+  "Instruir claramente sobre la división del trabajo y los plazos para la limpieza de los pasos a nivel, y supervisar la ejecución de la limpieza.",
+  "Las locomotoras Dv12 deberían circular con el morro corto por delante, lo que permitiría al maquinista detectar el automóvil y advertir a su conductor mediante señal sonora.",
+  "Un color más claro en la parte superior del morro de las locomotoras Dv12 contribuiría a la visibilidad del tren que se aproxima.",
+  "La señal sonora de la locomotora debería utilizarse siempre al aproximarse a un paso a nivel sin vigilancia cuando se detecte que un vehículo se aproxima al paso a nivel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

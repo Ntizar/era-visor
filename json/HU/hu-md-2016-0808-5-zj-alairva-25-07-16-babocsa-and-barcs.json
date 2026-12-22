@@ -1,0 +1,45 @@
+{
+ "id": "hu-md-2016-0808-5-zj-alairva-25-07-16-babocsa-and-barcs",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2016/2016-0808-5_zj_alairva_25-07-16 - Babocsa and Barcs.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2016-0808-5",
+ "titulo": "Colisión entre tren n.º 8902 y tractor de remolque en paso a nivel AS695 entre Babócsa y Barcs (Hungría)",
+ "fecha_suceso": "2016-07-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Barcs",
+  "provincia": "Somogy",
+  "pk": null,
+  "linea": "Línea ferroviaria n.º 60",
+  "texto": "Paso a nivel AS695 entre las estaciones de Babócsa y Barcs, delante de la señal de entrada de la estación de Barcs en sentido de circulación, protegido por barrera luminosa"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 25 de julio de 2016 a las 12:24, el tren de viajeros n.º 8902 que circulaba desde Babócsa hacia Barcs colisionó con un tractor de remolque en el paso a nivel AS695. El conductor del vehículo falleció en el lugar; el maquinista y un pasajero sufrieron heridas leves. Tras la colisión, el vehículo se incendió y la locomotora y uno de los coches del tren resultaron dañados. La investigación atribuyó el suceso a un factor humano: el conductor atravesó el paso a nivel pese a la señal luminosa de prohibición.",
+ "causa_directa": "El conductor del tractor de remolque accedió al paso a nivel a pesar de que la señalización luminosa indicaba señal de prohibición intermitente en rojo, no percibió el tren que se aproximaba y entró en el perfil ferroviario sin poder abandonarlo antes de la llegada del tren.",
+ "causas_sistemicas": "La configuración del paso a nivel no cumplía lo prescrito en el apartado 9.§(6) del decreto 20/1984 (XII.21.) KM: los vehículos que entran desde la calle Táncsics Mihály no tienen prioridad frente al tráfico procedente del polígono industrial, lo que puede provocar que conjuntos de vehículos con semirremolques queden atrapados en las vías. Además, el conductor presentaba un leve estado de influencia alcohólica.",
+ "recomendaciones": [
+  "KBSZ emitió recomendación de seguridad inmediata para revisar la configuración del paso a nivel AS695; como consecuencia, la Oficina de la Prefectura del Condado de Somogy obligó al ayuntamiento de Barcs a revisar el régimen de tráfico del nudo de circulación del cruce a nivel y su entorno."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.951743,
+ "lng": 17.4467318,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Barcs",
+ "estacion": "Barcs"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cz-5911",
+ "pais": "CZ",
+ "erail_id": "CZ-5911",
+ "md_es": "md-es/CZ/2018/CZ-5911 - ZZ Velim.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-4227/2018/DI",
+ "titulo": "Circulación no asegurada de la unidad eléctrica ETR521 «HITACHI Caravaggio» y colisión con maniobra en circuito de pruebas de Cerhenice",
+ "fecha_suceso": "2018-11-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "0,73160",
+  "linea": "Železniční zkušební okruh Cerhenice",
+  "texto": "circuito de pruebas ferroviarias Železniční zkušební okruh Cerhenice, sector de vías de maniobras y estacionamiento, vía n.º 3 y 5 antes de la aguja n.º 11, km 0,73160"
+ },
+ "entidades": [
+  "Výzkumný Ústav Železniční, a. s.",
+  "Hitachi Rail Italy, S. p. A."
+ ],
+ "resumen": "El 15 de noviembre de 2018, la unidad eléctrica ETR521 «HITACHI Caravaggio», estacionada sin aseguramiento adecuado en la vía n.º 3 del circuito de pruebas ferroviarias de Cerhenice, se desplazó espontáneamente por la pendiente (1,4 ‰) hasta colisionar con una maniobra de maniobras que circulaba en sentido contrario (formada por la HDV 794.001-8). El jefe de maniobras no colocó los topes de forma fiable para impedir el desplazamiento involuntario. La colisión causó daños materiales estimados en 5 498 790 CZK, sin fallecidos ni heridos.",
+ "causa_directa": "No aseguramiento de los vehículos ferroviarios de la unidad eléctrica estacionada ETR521 «HITACHI Caravaggio» contra el desplazamiento no autorizado.",
+ "causas_sistemicas": "Descuido del jefe de maniobras al estacionar la unidad eléctrica ETR521 «HITACHI Caravaggio». No se detectó causa sistémica adicional por parte de la Inspección Ferroviaria.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-11-15",
+ "titulo_erail": "Trains collision, 15-11-18, Testing railway \"Å½eleznicní zkuÅ¡ební okruh Cerhenice\" (Czech Republic)",
+ "ubicacion_erail": "Testing railway \"Å½eleznicní zkuÅ¡ební okruh Cerhenice\"",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

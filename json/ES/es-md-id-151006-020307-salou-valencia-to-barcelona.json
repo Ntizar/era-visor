@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-151006-020307-salou-valencia-to-barcelona",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-151006-020307-SALOU_Valencia to Barcelona.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0040/2006",
+ "titulo": "Arrollamiento de ciclomotor en paso a nivel de Salou (Tarragona), línea Valencia-Tarragona",
+ "fecha_suceso": "2006-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tarragona",
+  "pk": "262,561",
+  "linea": "Valencia-Tarragona",
+  "texto": "Paso a nivel de clase C en la intersección con el camino de Marcel, municipio de Salou"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "Un ciclomotor con dos ocupantes que cruzaba las vías fue arrollado por el tren nº 8098 de Renfe, que realizaba el itinerario La Aldea d'Amposta–Barcelona Francia, en el paso a nivel de clase C del PK 262,561 de la línea Valencia-Tarragona, en Salou. El acompañante, una mujer de 18 años, falleció en el hospital al día siguiente; el conductor, un varón de 21 años, resultó ileso. El paso a nivel funcionaba correctamente con semibarreras abatidas y buena visibilidad. El tren circulaba a 129 km/h, por debajo de los 140 km/h permitidos.",
+ "causa_directa": "Invasión de la vía por la motocicleta sorteando las semibarreras que se encontraban abatidas por el paso del tren 8098, no respetando la señalización del paso a nivel.",
+ "causas_sistemicas": "La señalización del camino que conduce al paso a nivel carece de la señalización prescrita en la O.M. de 02.08.2001. Previamente, en septiembre de 2005, se produjo otro accidente grave en un paso a nivel cercano del municipio de Salou.",
+ "recomendaciones": [
+  "Concienciar a la población más joven en el correcto uso de los pasos a nivel y del peligro que supone hacer caso omiso de la señalización ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hu-md-2018-1178-5-zj-alairt-28-09-18-r-kosliget-p-cel",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2018/2018-1178-5_zj_alairt 28-09-18, Rákosliget - Pécel.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2018-1178-5",
+ "titulo": "Colisión entre tren IC 514 y turismo en paso a nivel AS152 entre Rákos-Pécel, Hungría",
+ "fecha_suceso": "2018-09-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Rákos-Pécel (AS152)",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel AS152 entre las estaciones Rákos és Pécelyú. (AS152), Hungría"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 28 de septiembre de 2018, el tren internacional de viajeros IC 514 colisionó con un turismo en el paso a nivel AS152 entre Rákos y Pécelyú (Hungría). La barrera luminosa del paso a nivel había entrado en estado de avería antes de la llegada del tren, apagándose sin que el maquinista recibiera información alguna al respecto. El conductor del turismo, no percibiendo la inoperatividad de la barrera, cruzó el paso a nivel sin detenerse. El tren impactó contra el vehículo a unos 87 km/h, resultando tres heridos graves y daños importantes en la locomotora y el coche.",
+ "causa_directa": "La barrera AS 152 entró en estado de avería antes del paso del tren, desconocido por el maquinista, quien se aproximó a ~87 km/h. Simultáneamente, el conductor del turismo cruzó el paso a nivel sin detenerse ni comprobar la ausencia de peligro.",
+ "causas_sistemicas": "El entorno técnico-normativo vigente no garantiza que el maquinista sea informado del estado de avería de la barrera cuando esta no está conectada a una señal ferroviaria. Las barreras lumínicas se apagan al entrar en avería tras el inicio del cierre, sin función de extensión de rojo. La señalización del paso a nivel hacia la carretera es inadecuada desde la dirección de llegada del turismo. La observabilidad de la señal de la barrera y de la vía se vio dificultada por el sol y por la presencia de un ciclista cruzando, generando falsa seguridad en el conductor.",
+ "recomendaciones": [
+  "Al operador de la red ferroviaria: implantar la función de extensión de rojo en las barreras lumínicas para aumentar la probabilidad de cruce seguro del tren durante el tiempo en que la barrera sigue emitiendo señal roja tras la avería."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2018-09-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

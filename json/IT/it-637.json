@@ -1,0 +1,49 @@
+{
+ "id": "it-637",
+ "pais": "IT",
+ "erail_id": "IT-637",
+ "md_es": "md-es/IT/2009/Report Anagni-24012009.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incidente ferroviario del tren Eurostar ES 9456 con rotura de tensor y separación en dos tramos en Anagni (Roma-Nápoles)",
+ "fecha_suceso": "2009-01-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Anagni",
+  "provincia": null,
+  "pk": "62+000",
+  "linea": "Roma-Nápoles AV/AC",
+  "texto": "Punto de Maniobras (PM) de Anagni, PK 62+000, línea AV/AC Roma-Nápoles electrificada de doble vía con sistema RBC/ERTMS nivel 2"
+ },
+ "entidades": [
+  "Trenitalia S.p.A.",
+  "Consorcio Trevi",
+  "RTM Breda"
+ ],
+ "resumen": "El 24 de enero de 2009, el tren ETR 500 n.º ES 9456, procedente de Nápoles con destino a Roma Termini, fue detenido en el Punto de Maniobras de Anagni para verificar anomalías de presión en la línea principal. Al reanudar la marcha tras los intentos de reparación, se produjo la rotura del tensor entre el sexto y el séptimo vagón, causando la separación del tren en dos tramos. Los dos tramos se detuvieron por freno de emergencia a pocos metros uno del otro, sin daños a personas ni infraestructura. El servicio en la línea AV/AC Nápoles-Roma se interrumpió y 1.170 viajeros fueron trasladados a otros trenes.",
+ "causa_directa": "Rotura del tensor de acoplamiento entre el sexto y el séptimo vagón por propagación de fatiga mecánica en un componente dimensionado para vida infinita, agravada por la elevada fragilidad del material, la escasa calidad de los mecanizados de la rosca y las elevadas cargas impulsivas generadas por la lógica del sistema que no sincronizaba el corte de tracción entre locomotora maestra y esclava durante el frenado de emergencia.",
+ "causas_sistemicas": "La pieza respondía a una especificación FS de 1983 inadecuada para las cargas de trenes de altas prestaciones como los ETR 500. La lógica del sistema provocaba esfuerzos antitéticos de tracción y frenado simultáneos en ambas locomotoras (retraso de ~7,5 s en la locomotora de cabeza), generando fuerzas superiores a 880 kN en los enganches. Trenitalia ya conocía esta criticidad, habiendo suscrito un contrato con el Consorcio Trevi en diciembre de 2008 para su corrección, pero sin noticias sobre el grado de implementación. La falta de registro de la presión en la tubería general dificultaba la deducción precisa de la secuencia del evento. La manipulación posterior del material rodante antes de la inspección prejudicó la evaluación del estado original.",
+ "recomendaciones": [
+  "A Trenitalia: modificar la gestión del corte de tracción por intervención del presostato de la locomotora esclava para sincronizar el corte de tracción y el frenado eléctrico entre locomotora maestra y esclava, reduciendo los niveles de solicitación del enganche.",
+  "A Trenitalia: realizar un mantenimiento más adecuado de los órganos de conexión entre vagones del convoy de composición fija y verificar el acoplamiento correcto entre elementos del tren.",
+  "A Trenitalia: registrar la presión en la tubería general en las locomotoras de cabeza y de cola, así como los niveles de presión en las demás tuberías.",
+  "Definir procedimientos específicos para registrar el estado del material rodante y la posición de los órganos de control inmediatamente después del accidente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La ANSF mediante nota n.º ANSF 02902/09 del 04.06.2009 prescribió a Trenitalia la sustitución de todos los tensores de toda la flota ETR 500 antes de diciembre de 2009. El informe técnico RT389-09 de RTM Breda determinó que la rotura se debió a fatiga en 2.000-4.000 ciclos, lo que sugiere que una situación análoga puede estar presente en la flota de tensores en uso.",
+ "fecha": "2009-01-24",
+ "titulo_erail": "Other, 24/01/2009, The accident occursed in the PM of Anangni in the ROMA-NAPOLI high speed line (Italy)",
+ "ubicacion_erail": "The accident occursed in the PM of Anangni in the ROMA-NAPOLI high speed line",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.7104102,
+ "lng": 13.096018,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Anagni-Fiuggi",
+ "estacion": "Anagni-Fiuggi"
+}

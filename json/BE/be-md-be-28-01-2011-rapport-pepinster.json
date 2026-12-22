@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-28-01-2011-rapport-pepinster",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2011/BE 28.01.2011 rapport_Pepinster.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un tren de pasajeros en Pepinster (Bélgica) el 28 de enero de 2011",
+ "fecha_suceso": "2011-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Pepinster",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 37",
+  "texto": "Vía A, a la salida de Pepinster, en la curva en S formada por los desvíos 02BI y 04AI"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El tren de viajeros E507 Ostende–Eupen, empujado por una locomotora tipo 13, descarriló al pasar por una curva en S formada por desvíos cerca de Pepinster. El maquinista aceleró tras superar una señal con limitación de 40 km/h, alcanzándose aproximadamente 42 km/h. La aceleración generó fuerzas laterales suficientes para provocar el levantamiento de ruedas y el descarrilamiento de los coches 10 y 11. El coche 11 se colocó en diagonal sobre la vía B, colisionando lateralmente con el automotor AM 373 del tren E5280 detenido. Se produjeron daños materiales e infraestructura, y varios heridos leves.",
+ "causa_directa": "La aceleración del tren mientras circulaba en movimiento empujado por una curva en S de radio reducido (desvíos) generó fuerzas laterales suficientes para provocar el levantamiento de las ruedas y la pérdida de guiado, causando el descarrilamiento. La velocidad estimada era de 42 km/h en lugar de los 40 km/h permitidos.",
+ "causas_sistemicas": "Ajuste incorrecto de los acoplamientos entre los coches 9, 10 y 11 (demasiado apretado y insuficientemente apretado). Ausencia de anillos de separación prescritos por la SNCB pero no contemplados en la norma UIC para red internacional, generando doble normativa. Amortiguadores antibalanceo montados incorrectamente en un vagón transformado (I10Kmod) sin detección por el sistema de calidad. Falta de mecanismos para que el maquinista detecte un descarrilamiento de los coches traseros. Riesgo elevado de error al evaluar si todo el material rodante ha superado el panel de velocidad de referencia de la línea. Los registradores de a bordo no permiten control directo de hábitos de aceleración en curva.",
+ "recomendaciones": [
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria identifique mejor los riesgos de descarrilamiento derivados de una aceleración en combinación de factores tales como movimiento empujado y curva en S de radio reducido, y se asegure de tomar medidas para reducir los riesgos mediante controles, formaciones, instrucciones, etc.",
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria se asegure de informar mejor sobre los riesgos asociados al apriete no conforme de los acoplamientos y de uniformizar las normas o instrucciones relativas al montaje, la inspección y la utilización de los acoplamientos.",
+  "La Autoridad de Seguridad debería velar por que la empresa ferroviaria garantice que, para cualquier modificación del material rodante, se identifique el riesgo de ejecución defectuosa de las obras de acondicionamiento y que se adopten medidas para atenuar el riesgo identificado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-01-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.5680523,
+ "lng": 5.8066979,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pepinster",
+ "estacion": "Pepinster"
+}

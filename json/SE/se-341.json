@@ -1,0 +1,45 @@
+{
+ "id": "se-341",
+ "pais": "SE",
+ "erail_id": "SE-341",
+ "md_es": "md-es/SE/2006/Report-extract_19012006-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "RJ 2009:06",
+ "titulo": "Casi colisión por desacoplamiento de vagón en tren de cercanías entre Västerhaninge y Estocolmo",
+ "fecha_suceso": "2006-01-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Västerhaninge",
+  "provincia": null,
+  "pk": null,
+  "linea": "Västerhaninge–Estocolmo",
+  "texto": "Tren de cercanías número 2510 con destino a Estocolmo, cerca de Västerhaninge"
+ },
+ "entidades": [
+  "Citybanen"
+ ],
+ "resumen": "El 19 de enero de 2006, el tren de cercanías 2510 que partía de Västerhaninge con destino a Estocolmo sufrió una avería durante la prueba de frenos que provocó un frenado de emergencia. El maquinista condujo el tren de vuelta a Västerhaninge sin percatarse de que el último vagón había quedado desacoplado. Al liberarse automáticamente los frenos del vagón (debido a válvulas de retención defectuosas), este rodó hacia atrás hasta detenerse tras el resto del convoy, constituyendo un casi accidente.",
+ "causa_directa": "Mantenimiento insuficiente que provocó válvulas de retención con fugas en el vehículo, liberando aire de los cilindros de freno y causando la liberación automática del vagón desacoplado.",
+ "causas_sistemicas": "Las válvulas de retención no habían sido examinadas ni se analizaron las consecuencias de las alteraciones en las rutinas de mantenimiento. La eliminación de las auditorías de seguridad no fue compensada con medidas adecuadas. Defectos de calidad en las revisiones generales e intervalos excesivamente largos entre comprobaciones de integridad contribuyeron al suceso.",
+ "recomendaciones": [
+  "A la Agencia Sueca de Transporte: tomar medidas para garantizar que se realice un análisis de riesgos que evalúe las consecuencias de las rutinas de mantenimiento modificadas para los trenes de cercanías (serie X1) en Estocolmo, y adoptar acciones para reducir cualquier riesgo residual indicado por dicho análisis (RJ 2009:06 R1).",
+  "A la Agencia Sueca de Transporte: introducir rutinas que signifiquen que la Agencia detecte cambios en las normas y rutinas entre los operadores que deberían dar lugar a análisis de riesgos y medidas complementarias (RJ 2009:06 R2)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-19",
+ "titulo_erail": "Runaway, 2006-01-19, Vasterhaninge station, which is on the regional train line between Nynashamn and Stockholm. (Sweden)",
+ "ubicacion_erail": "Vasterhaninge station, which is on the regional train line between Nynashamn and Stockholm.",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.1230368,
+ "lng": 18.1033886,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Västerhaninge",
+ "estacion": "Västerhaninge"
+}

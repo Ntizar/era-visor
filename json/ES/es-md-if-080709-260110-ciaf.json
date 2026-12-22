@@ -1,0 +1,37 @@
+{
+ "id": "es-md-if-080709-260110-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-080709-260110-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0033/2009",
+ "titulo": "Arrollamiento de un vehículo en el paso a nivel clase C de Villaverde de Pontones (Cantabria)",
+ "fecha_suceso": "2009-07-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Villaverde de Pontones",
+  "provincia": "Cantabria",
+  "pk": "551+254",
+  "linea": "24 Santander - Bilbao",
+  "texto": "Paso a nivel nº 23, clase C, tramo Santander - Basurto, municipio de Ribamontán al Monte, entre las estaciones de Orejo y Hoz de Anero"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 8 de julio de 2009 a las 18:21 h, el tren de mercancías 9687 de FEVE arrolló a un automóvil que estaba parado en el centro del paso a nivel tipo C situado en el PK 551+254 de la línea 24 Santander-Bilbao, cerca del apeadero de Villaverde de Pontones. El vehículo había accedido al paso a nivel con las barreras bajadas y las señales luminosas activadas, rompiendo la pluma y deteniéndose en el centro de la vía. El conductor del vehículo, un hombre de 79 años, falleció como resultado del arrollamiento.",
+ "causa_directa": "Invasión del gálibo de la vía por parte del vehículo de carretera, que irrumpe en el paso a nivel cuando éste se encontraba con las barreras bajadas y las señales luminosas activadas y se detiene en el centro del paso a nivel en el momento en que pasaba el tren 9687.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-07-08",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

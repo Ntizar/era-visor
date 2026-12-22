@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-fi-27-07-2016-r2016-04",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 27.07.2016 R2016-04.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-04",
+ "titulo": "Colisión de trenes de metro en Itäkeskus de Helsinki el 27.7.2016",
+ "fecha_suceso": "2016-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Itäkeskus",
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Itäkeskus, metro de Helsinki"
+ },
+ "entidades": [
+  "HKL (Helsingin Kaupungin liikennelaitos)",
+  "Helsingin seudun liikenne -kuntayhtymä"
+ ],
+ "resumen": "El 27 de julio de 2016 se produjo una colisión entre dos trenes de metro en la estación de Itäkeskus de Helsinki. El suceso ocurrió tras un fallo en los dispositivos de seguridad relacionados con la formación de la vía libre y la exención de la marca de límite de aguja. La investigación identificó deficiencias en la gestión de la seguridad, la formación de conductores y los procedimientos operativos del sistema de metro.",
+ "causa_directa": "Error de programación relacionado con la exención de la marca de límite de aguja que permitió la salida a vía de un tren sin la debida protección, provocando la colisión.",
+ "causas_sistemicas": "Deficiencias en el sistema de gestión de la seguridad de HKL, fallos en la formación y competencias de los conductores de metro, problemas en los procedimientos para el uso de señalización de excepción, y falta de implantación efectiva del sistema de gestión de seguridad existente.",
+ "recomendaciones": [
+  "Para los conductores de tranvía debería elaborarse un programa de formación detallado y lógicamente progresivo con enfoque ascendente (B2/08R/S265).",
+  "Las competencias relacionadas con la conducción contenidas en el programa de formación deberían documentarse (B2/08R/S266).",
+  "HKL debería verificar que las recomendaciones S265 y S266 emitidas anteriormente por el Centro de Investigación de Accidentes se extiendan también al tráfico de metro [2016-S25]."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2099882,
+ "lng": 25.0773613,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Itäkeskus",
+ "estacion": "Itäkeskus"
+}

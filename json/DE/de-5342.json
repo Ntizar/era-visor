@@ -1,0 +1,41 @@
+{
+ "id": "de-5342",
+ "pais": "DE",
+ "erail_id": "DE-5342",
+ "md_es": "md-es/DE/2017/DE-5342 - 20170505 Bf Worms Hbf Bf Hofheim (Ried) Zugentgleisung.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-05/008-3323",
+ "titulo": "Descarrilamiento del tren GA 52789 entre Worms y Hofheim (Ried) por defectos de la superestructura de vía",
+ "fecha_suceso": "2017-05-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Worms – Hofheim (Ried)",
+  "provincia": null,
+  "pk": "1738",
+  "linea": "Worms – Hofheim (Ried)",
+  "texto": "Curva a la derecha en pendiente de la vía principal, poco después del paso superior de la carretera Mainzer Straße, sentido Hofheim (Ried)"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "EBA"
+ ],
+ "resumen": "El 05.05.2017 a las 20:05 h, el tren GA 52789 descarriló un juego de ruedas del vagón 22 al salir de la estación de Worms hacia Hofheim (Ried), a unos 37 km/h. El vagón continuó circulando descarrilado hasta la aguja 616 de Hofheim (Ried), donde volvió a engancharse a unos 75 km/h. No se detectaron defectos técnicos del vehículo ni en simulaciones. La causa principal se atribuyó a defectos de la superestructura de vía: errores combinados de posición de vía en torsión y capacidad portante reducida del subsuelo con drenaje insuficiente.",
+ "causa_directa": "Defectos de la superestructura de vía: combinación de errores de posición de vía en torsión que alteraron la guiada del vehículo y favorecieron el levantamiento de un juego de ruedas del vagón de mercancías de dos ejes.",
+ "causas_sistemicas": "Capacidad portante reducida del subsuelo y propiedades de drenaje insuficientes no detectadas. La normativa Ril 821 solo consideraba el defecto individual, sin prescripciones claras para errores combinados. Las inspecciones reglamentarias I75 documentaron superaciones de torsión ORE seis meses antes, pero no exigían corrección inmediata. Ausencia de instalación de drenaje estructural y de cuaderno de drenaje. La notificación de irregularidad no se gestionó conforme a la Ril 408, permitiendo la continuación del tren 18 km más.",
+ "recomendaciones": [
+  "Recomendación de seguridad 3/2017 (BEU): tratar la problemática de los errores de alineación de vía combinados; DB Netz AG emitió la comunicación técnica TM 1-2017-10135 precisando el tratamiento de defectos individuales combinados.",
+  "Recomendación de seguridad 2/2017 (BEU): registrar las instalaciones de drenaje de forma separada para garantizar inspecciones regulares y asegurar su funcionamiento; procedimiento concluido, EBA supervisa la puesta en práctica."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-05-05",
+ "titulo_erail": "Train derailment, 5/5/2017, Bf Worms Hbf – Bf Hofheim (Ried)",
+ "ubicacion_erail": "Bf Worms Hbf – Bf Hofheim (Ried)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

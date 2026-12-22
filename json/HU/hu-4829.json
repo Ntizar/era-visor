@@ -1,0 +1,38 @@
+{
+ "id": "hu-4829",
+ "pais": "HU",
+ "erail_id": "HU-4829",
+ "md_es": "md-es/HU/2015/HU 27.07.2015 2015_0752_5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-752-5",
+ "titulo": "Descarrilamiento de trenes de mercancías entre las estaciones de Záhony y Mándok (línea 111, Hungría)",
+ "fecha_suceso": "2015-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Hungría",
+  "pk": null,
+  "linea": "línea ferroviaria 111",
+  "texto": "Entre las estaciones de Záhony y Mándok, en una curva de radio 400 m"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria"
+ ],
+ "resumen": "El 27 de julio de 2015, los vagones 6 y 10 del tren de mercancías n.º 68151 descarrilaron con un bogie cada uno entre las estaciones de Záhony y Mándok, dañando la vía en unos 90 m. El 15 de septiembre de 2015, el tercer vagón del tren n.º 68158 descarriló con un bogie en el mismo tramo. La investigación determinó que la causa fue la combinación del estado deteriorado de la vía, valores de sobreelevación excesivos en la curva y, en el primer caso, bogies de tipo diferente a los demás vagones del tren. No hubo lesiones personales ni liberación de sustancias peligrosas.",
+ "causa_directa": "La carga sobre las ruedas de los vehículos que circulaban en curva disminuyó considerablemente en la rueda del carril exterior por el efecto combinado de la sobreelevación excesiva, la velocidad y la diferencia de carga entre ejes. Los bogies delanteros descargados no siguieron la alineación de la vía y desviándose tangencialmente subieron a la cabeza del carril, descarrilando por el lado exterior.",
+ "causas_sistemicas": "El estado general de la infraestructura ferroviaria se deterioró a pesar de la supervisión continua de la vía; las medidas adoptadas para mantener la infraestructura en estado seguro (limitaciones de velocidad, regulación de vía con maquinaria pequeña) resultaron insuficientes.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Segundo suceso el 15 de septiembre de 2015 (tren n.º 68158). Registros ERA: HU-4830 y HU-4889. Tras los sucesos se realizó regulación de vía con maquinaria grande y se ajustaron los valores de sobreelevación al valor C2 normativo. KBSZ decidió no emitir recomendación de seguridad dado que las medidas correctivas ya se habían aplicado.",
+ "fecha": "2015-07-27",
+ "titulo_erail": "Train derailment, 27-07-15, Between Zahony and Mandok station (Hungary)",
+ "ubicacion_erail": "Between Zahony and Mandok station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hu-4973",
+ "pais": "HU",
+ "erail_id": "HU-4973",
+ "md_es": "md-es/HU/2015/HU 19.12.2015 2015-1346-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2015-1346-5",
+ "titulo": "Paso de señal por tren de mercancías 45083-2 en la estación Jákó-Nagybajom (Hungría)",
+ "fecha_suceso": "2015-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Jákó-Nagybajom",
+  "provincia": null,
+  "pk": "507",
+  "linea": null,
+  "texto": "Señal de salida tipo «G» en el PK 507, vía IV de la estación Jákó-Nagybajom, sentido Kaposvár-Hodos"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "AWT Rail Magyarország Zrt."
+ ],
+ "resumen": "El 19 de diciembre de 2015, el tren de mercancías n.º 45083-2 entró en la estación Jákó-Nagybajom y pasó sin detenerse la señal de salida tipo «G» con indicación «¡Alto!», desalineó el desvío n.º 1 y se detuvo fuera de la estación. La causa fue que la llave de cierre de la tubería principal de aire entre los coches 4.º y 5.º estaba cerrada, lo que hizo que el freno de aire solo fuera eficaz en los cuatro primeros vagones. Las pruebas de freno previas no detectaron dicha anomalía y el maquinista no realizó una prueba de freno en vía conforme a las normas.",
+ "causa_directa": "La llave de cierre de la tubería principal de aire entre los coches 4.º y 5.º estaba cerrada, impidiendo la eficacia del freno en la mayoría del tren. El maquinista no percibió la anomalía porque no realizó una prueba de freno en vía conforme a la Instrucción E.2.",
+ "causas_sistemicas": "Prueba de freno T incompleta y no conforme a instrucciones; conocimientos técnicos de frenos insuficientes del personal; estado técnico deficiente de la locomotora sin mantenimiento adecuado pese a averías repetidamente anotadas; AWT Rail no cumplió las disposiciones de su propio Sistema de Gestión de la Seguridad; tiempo de parada insuficiente para realizar prueba de freno reglamentaria.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La CI no emitió recomendación de seguridad al considerar que el evento es atribuible a un factor humano evitable mediante el cumplimiento de las normas. La NKH impuso multas a AWT Zrt. y verificó la subsanación de deficiencias el 11 de julio de 2016.",
+ "fecha": "2015-12-19",
+ "titulo_erail": "Spad, 19-12-15, Jákó-Nagybajom (Hungary)",
+ "ubicacion_erail": "Jákó-Nagybajom",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3446654,
+ "lng": 17.5551478,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jákó-Nagybajom",
+ "estacion": "Jákó-Nagybajom"
+}

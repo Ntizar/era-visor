@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2017-0980-5-zj-alairva-03-08-17-abony",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0980-5_ZJ_alairva 03-08-17, Abony.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0980-5",
+ "titulo": "Suceso ferroviario inesperado en la estación de Abony con el tren n.º 560-1 por desvío mal posicionado",
+ "fecha_suceso": "2017-08-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Abony",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Abony, acceso al desvío n.º 3"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 3 de agosto de 2017, el tren n.º 560-1 entraba en la estación de Abony cuando el agente de tráfico, bajo estrés y con capacidad de concentración reducida por las condiciones meteorológicas extremas, comandó una Señal de Llamada sin verificar correctamente la posición de los desvíos. El desvío n.º 1 no tenía posición de fin de recorrido debido a suciedad, lo que impidió el establecimiento correcto del itinerario hacia la vía III. El tren accedió al desvío n.º 3 mal posicionado a velocidad inferior a 15 km/h y se detuvo antes de la rotura del desvío, evitando un accidente grave gracias a la atención del maquinista.",
+ "causa_directa": "El agente de tráfico identificó erróneamente la causa de la señal de anomalía y no realizó la verificación de los desvíos ni el desenganche de la miniatura automática que impedía el establecimiento antes de comandar la Señal de Llamada.",
+ "causas_sistemicas": "Los agentes de tráfico no disponían de conocimientos para tomar decisiones exhaustivas bajo estrés elevado; no se había impartido formación práctica sobre resolución de anomalías y averías en el enclavamiento desde la fecha de la formación; faltaba la lámpara en la banda de ocupación del desvío n.º 1; las condiciones meteorológicas extremas pudieron reducir la capacidad de concentración; se observó una práctica habitual y tolerada de solicitud/concesión irregular de autorizaciones.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-03",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1730116,
+ "lng": 20.0160475,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Abony",
+ "estacion": "Abony"
+}

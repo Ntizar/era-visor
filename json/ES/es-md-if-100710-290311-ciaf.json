@@ -1,0 +1,44 @@
+{
+ "id": "es-md-if-100710-290311-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-100710-290311-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0036/2010",
+ "titulo": "Descarrilamiento del tren de viajeros de larga distancia 436 entre Ugao-Miraballes y Llodio (Álava)",
+ "fecha_suceso": "2010-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Álava",
+  "pk": "230+862",
+  "linea": "700 Intermodal Abando Indalecio Prieto-Casetas",
+  "texto": "P.K. 230+862, tramo Areta-Arrigorriaga, municipio de Aracaldo, entre las estaciones de Ugao-Miraballes y Llodio"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif",
+  "Caf",
+  "ACTREN"
+ ],
+ "resumen": "El 10 de julio de 2010 a las 15:51, el tren de viajeros de larga distancia 436 de Renfe Operadora, procedente de Bilbao y destino Barcelona, descarrila en el P.K. 230+862 de la línea 700, entre Ugao-Miraballes y Llodio (Álava). El descarrilamiento afecta al tercer coche, ejes nº 11 y nº 12, tras circular 2.262 metros con material descarrilado. No se producen heridos. La causa fue la rotura por fatiga del casquillo deslizante de la rueda izquierda del primer eje del segundo bogie del tercer coche.",
+ "causa_directa": "Fallo técnico del material rodante: rotura a sección completa del casquillo deslizante de la rueda izquierda del primer eje del segundo bogie del tercer coche del tren 436, produciendo el decalaje de dicha rueda y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "La rotura del casquillo se debió a un mecanismo de fatiga favorecido por factores geométricos, principalmente una transición demasiado aguda entre la zona cilíndrica y la no cilíndrica de la pieza, que generó alta concentración de tensiones en la zona de inicio de las grietas.",
+ "recomendaciones": [
+  "Continuar con las inspecciones, cada 30.000 km, de los casquillos sin sustituir, de acuerdo con las especificaciones y normativas establecidas. Destinatario: Renfe Operadora (36/10-1).",
+  "Continuar las sustituciones del casquillo original por el de nuevo diseño, de acuerdo con el plan establecido. Acelerar el mismo si se detecta algún problema en las inspecciones de la recomendación 36/10-1. Destinatario: Renfe Operadora (36/10-2).",
+  "Establecer un plan de seguimiento específico de los nuevos casquillos hasta su validación definitiva. A partir de la misma se pasará al mantenimiento normal que se establezca. Destinatario: Renfe Operadora (36/10-3)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-07-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

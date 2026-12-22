@@ -1,0 +1,40 @@
+{
+ "id": "si-md-koncno-porocilo-nesrece-npr-se-bl-1-lekt-oc-060409",
+ "pais": "SI",
+ "erail_id": null,
+ "md_es": "md-es/SI/2009/Koncno_porocilo_nesrece_NPr_Se_Bl_1-lekt-OC-060409.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-14/2009/6",
+ "titulo": "Colisión del tren de pasajeros n.º 2803 con un vehículo de mercancías en el paso a nivel entre las estaciones de Blanca y Sevnica, pk 481+840",
+ "fecha_suceso": "2009-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Eslovenia",
+  "pk": "481+840",
+  "linea": "Dobova-frontera estatal–Sežana-frontera estatal",
+  "texto": "Paso a nivel señalizado con señales de tráfico (sin barreras ni semibarreras) entre las estaciones de Blanca y Sevnica, vía izquierda, sentido Sevnica–Blanca"
+ },
+ "entidades": [
+  "Slovenske železnice, d.o.o.",
+  "PUH, d.d."
+ ],
+ "resumen": "El 6 de abril de 2009, el tren local de pasajeros n.º 2803 que circulaba desde Sevnica hacia Blanca colisionó con un vehículo de transporte por carretera (Fiat Doblo) en el paso a nivel no protegido situado en el pk 481+840 de la línea ferroviaria de doble vía. El conductor del vehículo, empleado de PUH d.d., accedió al paso a nivel sin ceder el paso al tren, cruzando primero la vía derecha y luego la izquierda, donde impactó contra el tren a las 12:18. El conductor y su pasajero fallecieron instantáneamente; ninguna persona a bordo del tren resultó herida. El tren empujó el vehículo durante 289 m hasta detenerse en el pk 481+549,5.",
+ "causa_directa": "El conductor del vehículo de transporte por carretera no cedió el paso al tren en el paso a nivel no protegido, entrando en la zona de peligro en el momento en que el tren n.º 2803 se aproximaba por la vía izquierda desde la dirección de Sevnica.",
+ "causas_sistemicas": "La velocidad máxima permitida de los trenes prescrita por el horario (100 km/h) es demasiado alta para la distancia de visibilidad disponible en el paso a nivel (370 m). No se proporciona tiempo suficiente a los usuarios de la carretera para cruzar de forma segura el paso a nivel. Los 6 segundos adicionales de seguridad prescritos por el Artículo 34 de las Normas sobre Pasos a Nivel Ferroviarios no se tienen en cuenta en este cruce. La visibilidad está limitada por una curva y una iglesia, dificultando que los conductores evalúen por qué vía se aproxima el tren.",
+ "recomendaciones": [
+  "Limitar la velocidad máxima permitida de los trenes a 60 km/h en la vía izquierda desde la dirección de Sevnica durante 370 m antes del cruce, y a 65 km/h en la vía derecha desde la dirección de Blanca durante 400 m antes del cruce, en el paso a nivel entre las estaciones de Blanca y Sevnica en el pk 481+840."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-04-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

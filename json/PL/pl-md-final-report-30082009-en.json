@@ -1,0 +1,48 @@
+{
+ "id": "pl-md-final-report-30082009-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2009/Final_report_30082009-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IZKI-732-61/2009",
+ "titulo": "Colisión entre locomotora y automóvil en paso a nivel de la estación de Łowicz Główny, línea 003 Varsovia–Kunowice",
+ "fecha_suceso": "2009-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Łowicz Główny",
+  "provincia": "Łódź",
+  "pk": "80.791",
+  "linea": "003 Varsovia Centralna – Kunowice",
+  "texto": "Vía 2 de la estación de Łowicz Główny, paso a nivel de categoría A sobre calle municipal 3-go Maja"
+ },
+ "entidades": [
+  "PCC Rail S.A.",
+  "PKP PLK"
+ ],
+ "resumen": "Un automóvil Fiat Brava atravesó un paso a nivel de categoría A con las barreras abiertas y señales acústicas y luminosas activadas, colisionando con la locomotora ligera 510150 (PCC Rail S.A.) que circulaba por la vía 2 de la estación de Łowicz Główny. El maquinista había pasado sin autorización una señal de entrada K1/2 que indicaba «Alto» y excedía repetidamente el límite de velocidad de 70 km/h, alcanzando hasta 105 km/h. La colisión se produjo a unos 64 km/h en el PK 80.791, tras solo unos 20 segundos desde que la locomotora pasó la señal de entrada.",
+ "causa_directa": "El maquinista de la locomotora 510150 pasó sin autorización una señal de entrada K1/2 que indicaba «Alto», excedió repetidamente los límites de velocidad de ruta (70 km/h) y de diseño de la locomotora (100 km/h), no estableció contacto radiotelefónico con el jefe de tráfico para averiguar el motivo de la señal parada, y no respondió a las señales visuales manuales de «Alto» dadas por el operador de señales superior.",
+ "causas_sistemicas": "Deficiencias en la organización del puesto de trabajo (ventana sin apertura hacia el lado del paso a nivel, espejo observador demasiado pequeño), deficiencias en la señalización del paso a nivel (ausencia de señales de tráfico A-9 y G-1f), falta de información al guardabarreras del PK 81.570 sobre la posibilidad de comunicarse con el puesto ŁG2 mediante la línea despachador/puesto de paso a nivel, abandono intencionado del puesto de control por parte del despachador y el señalero tras el accidente sin esperar a la llegada de la comisión.",
+ "recomendaciones": [
+  "IZ Varsovia adoptará medidas para eliminar las deficiencias identificadas sin vínculo causal directo (apartados 1, 5, 6, 7 y 8).",
+  "PCC Rail S.A. adoptará medidas para eliminar las deficiencias identificadas sin vínculo causal directo (apartados 2, 3 y 4).",
+  "PCC Rail S.A. elaborará un boletín posterior al accidente y llamará la atención de los conductores; el boletín deberá enviarse a PKBWK e UTK Varsovia.",
+  "IZ Varsovia realizará una entrada en las Normas de Explotación para el paso a nivel en el PK 80.791 que regule el uso inmediato de la llave para cerrar las barreras ante peligro inminente sin necesidad de solicitar permiso al despachador de trenes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-08-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.10473,
+ "lng": 19.9556222,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Łowicz Główny",
+ "estacion": "Łowicz Główny"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "hu-md-2010-504-5-04112010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-504-5-04112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-504-5",
+ "titulo": "Suceso ferroviario inesperado por superación de señal en tráfico en contra en la estación de Újszász (Hungría)",
+ "fecha_suceso": "2010-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Újszász",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Újszász, vía II, aguja n.º 11"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt.",
+  "MÁV FKG Kft.",
+  "MÁV-Trakció Zrt."
+ ],
+ "resumen": "El 4 de noviembre de 2010, un vehículo de trabajo de maniobras ligero (tren 35790) que viajaba de Jászkisér a Godisa superó la señal de salida de la vía II en posición «Alto» en la estación de Újszász, cruzó la aguja n.º 11 en posición incorrecta y avanzó en sentido contrario al tren de pasajeros n.º 3315 que se aproximaba desde Szolnok hacia Budapest. Ambos trenes se detuvieron a unos 100-200 metros de distancia tras aplicar el freno de emergencia. No hubo lesiones personales ni daños en vehículos, aunque se dañó el tirante del punto de vía n.º 11 y se produjo una interrupción del tráfico con 22 trenes retrasados un total de 333 minutos.",
+ "causa_directa": "Aplicación inadecuada e interpretación errónea de las señales manuales por parte del personal del vehículo de trabajo, junto con la falta de debida atención: interpretaron la señal «Acérquese a mí» como «Libre el paso» y no percibieron la señal «¡Deténgase!» del empleado de tráfico ni la señalización «Alto» del semáforo de salida.",
+ "causas_sistemicas": "La máquina de trabajo no se detuvo en el lugar prescrito; su movimiento se pretendió regular mediante una señalización manual utilizable solo durante maniobras mientras circulaba como tren. La regulación de las señales manuales en las instrucciones de señalización es compleja y contradictoria entre tráfico de trenes y maniobras. La documentación de conocimiento de línea del personal era imprecisa y contenía errores. El sistema normativo vigente no permitía ordenar exámenes extraordinarios al personal con conocimientos deficientes.",
+ "recomendaciones": [
+  "El cumplimiento de las normas aplicables permite evitar este tipo de incidentes.",
+  "En caso de falta de conocimientos especializados, el futuro Decreto N.º 19/2011 (V.10.) del Ministerio de Recursos Humanos prevé la posibilidad de que la autoridad ordene la realización de un nuevo examen al personal afectado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2861209,
+ "lng": 20.0664929,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Újszász",
+ "estacion": "Újszász"
+}

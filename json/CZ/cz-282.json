@@ -1,0 +1,43 @@
+{
+ "id": "cz-282",
+ "pais": "CZ",
+ "erail_id": "CZ-282",
+ "md_es": "md-es/CZ/2006/Investigation_report-03102006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-141/2006-UI-1",
+ "titulo": "Colisión del tren rápido R 885 con un turismo en paso a nivel entre las estaciones de Krnov y Skrochovice (República Checa)",
+ "fecha_suceso": "2006-10-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Krnov – Skrochovice",
+  "provincia": null,
+  "pk": "89,164",
+  "linea": "Ostrava-Svinov – Krnov (línea 307A)",
+  "texto": "Paso a nivel activo en el pk 89,164, vía única, dirección Krnov–Skrochovice, carretera Petrovická (Krnov), ángulo de cruce 90°"
+ },
+ "entidades": [
+  "České dráhy, a. s.",
+  "Connex Morava"
+ ],
+ "resumen": "El 3 de octubre de 2006 a las 17:44 h, el tren rápido R 885 en dirección Krnov–Skrochovice colisionó con un turismo NISSAN de matrícula polaca en el paso a nivel del pk 89,164 de la línea Ostrava-Svinov–Krnov. El conductor del turismo entró indebidamente en el paso a nivel pese a que el dispositivo de protección estaba activo y advertía la aproximación del tren. El maquinista aplicó el freno de emergencia pero la corta distancia impidió evitar la colisión. El turismo fue lanzado contra el semáforo del paso a nivel, derribándolo. Hubo 2 fallecidos y 2 heridos leves, todos en el turismo.",
+ "causa_directa": "Entrada no autorizada de un vehículo automotor de carretera (coche particular) en el paso a nivel ferroviario en el momento en que se aproximaba el tren R 885, infringiendo el conductor las disposiciones sobre prioridad del transporte ferroviario y las normas de circulación en pasos a nivel.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 2,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-10-03",
+ "titulo_erail": "Level crossing accident, 03/10/2006, Level crossing in km 89,164 between stations Krnov and Skrochovice (Czech Republic)",
+ "ubicacion_erail": "Level crossing in km 89,164 between stations Krnov and Skrochovice",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0890024,
+ "lng": 17.6833147,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Krnov",
+ "estacion": "Krnov"
+}

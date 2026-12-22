@@ -1,0 +1,46 @@
+{
+ "id": "rs-md-2017-08-16-iskliznuce-62946-konacan-izvestaj-konacno",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2017/2017-08-16_Iskliznuce 62946_Konacan_izvestaj_konacno.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "ЖС-02/17",
+ "titulo": "Descarrilamiento del tren 62946 en Belgrado, vía entre enlace «Б» y «К», línea Belgrado–Resnik",
+ "fecha_suceso": "2017-08-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Belgrado clasificación «А» - Enlace «Б» - Enlace «К» - Resnik",
+  "texto": "Vía abierta entre el enlace «Б» y el «К», zona aproximada km 4+120 a km 6+145"
+ },
+ "entidades": [
+  "IŽS a.d.",
+  "Srbija Kargo a.d."
+ ],
+ "resumen": "El 16 de agosto de 2017, a las 15:30, el tren número 62946 descarriló en la línea principal Belgrado clasificación «А» – Enlace «Б» – Enlace «К» – Resnik, entre los enlaces «Б» y «К». El descarrilamiento se produjo debido al estado insatisfactorio de la vía, con material de fijación faltante y suelto, traviesas podridas y agrietadas (con más de 50 años de antigüedad), y ensanchamiento local de la vía por encima del máximo operativo. La causa directa fue la apertura de los carriles bajo carga que provocó el descarrilamiento de la rueda delantera izquierda del quinto bogie.",
+ "causa_directa": "Estado insatisfactorio de la vía: material de fijación faltante y suelto y traviesas podridas y agrietadas en al menos 7 traviesas, combinado con ensanchamiento local de la vía por encima del máximo operativo de +35 mm, lo que provocó bajo carga la apertura de los carriles y el descarrilamiento de la rueda delantera izquierda del quinto bogie. Factor complementario: espesor de banda de rodadura de la rueda derecha guía en el mínimo permitido (22 mm).",
+ "causas_sistemicas": "Mantenimiento de la vía por debajo del mínimo técnicamente aceptable. La Instrucción 339 (2001/2004) introdujo la reducción de velocidad como medida alternativa sin prever acciones preventivas antes de alcanzar límites operativos. Ni el Reglamento vigente ni la Instrucción 339 establecen explícitamente los límites operativos para traviesas y elementos de fijación que requieran medidas correctivas inmediatas o cierre de la vía.",
+ "recomendaciones": [
+  "BP_01/17 – Dirección Ferroviaria: Definir en el Reglamento sobre condiciones técnicas y mantenimiento del equipo de vía los estados límite que requieran eliminación inmediata o cierre de la vía al tráfico.",
+  "BP_02/17 – Dirección Ferroviaria: Definir en el Reglamento los criterios para los períodos de reparaciones medias en el equipo de vía superior.",
+  "BP_03/17 – IŽS a.d.: Modificar y complementar la Instrucción 339 en consonancia con la edición de 1989; adoptar parámetros conforme a SRPS EN 13848-1, -2, -6 para futuros vagones de medición.",
+  "BP_04/17 – IŽS a.d.: Establecer que ante interrupción de la medición con vagones de medición sea obligatorio realizar control del estado del equipo de vía superior en la zona afectada mediante inspección visual y dispositivos alternativos.",
+  "BP_05/17 – IŽS a.d.: Realizar evaluación del riesgo del tráfico de trenes en la línea Belgrado clasificación «A» – Enlace «B» – Enlace «K» – Resnik en el tramo entre Enlace «B» y Enlace «K».",
+  "BP_06/17 – Srbija Kargo a.d.: Impartir formación extraordinaria al personal de tracción para verificar el estado del tren mediante inspección visual tras disparo de la protección de tracción.",
+  "BP_07/17 – Ministerio de Construcción, Transporte e Infraestructura: Realizar verificación extraordinaria del estado de la infraestructura ferroviaria en la línea Belgrado Clasificación «A» – Enlace «B» – Enlace «K» – Resnik."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

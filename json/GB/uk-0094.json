@@ -1,0 +1,48 @@
+{
+ "id": "uk-0094",
+ "pais": "GB",
+ "erail_id": "UK-0094",
+ "md_es": "md-es/UK/2012/130722_R082013_Shrewsbury_07072012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2013",
+ "titulo": "Descarrilamiento de un tren de mercancías en la estación de Shrewsbury, 7 de julio de 2012",
+ "fecha_suceso": "2012-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Shrewsbury",
+  "provincia": null,
+  "pk": "171 millas 53 cadenas",
+  "linea": "Paddington vía Oxford y Birmingham Snow Hill",
+  "texto": "Desvíos n.º 75 en el extremo norte de la estación de Shrewsbury, zona conocida como Crewe Junction, vía principal de bajada"
+ },
+ "entidades": [
+  "Freightliner",
+  "Network Rail"
+ ],
+ "resumen": "El 7 de julio de 2012 a las 14:13 h, el bogie delantero del vagón n.º 16 de un tren de mercancías operado por Freightliner descarriló al pasar por los desvíos n.º 75 en la estación de Shrewsbury mientras circulaba a 14 mph (22 km/h). El bogie recorrió unos 65 metros descarrilado causando daños significativos en la vía. No hubo heridos. La causa inmediata fue que los desvíos no eran seguros para transitar debido al desgaste y los daños, y la degradación desde la última inspección detallada no había sido detectada ni prevenida.",
+ "causa_directa": "Los desvíos n.º 75 no eran seguros para transitar debido al desgaste y los daños en los carriles móviles y fijos. La degradación de los desvíos desde la última inspección detallada no había sido prevenida por el régimen de mantenimiento ni identificada por el régimen de inspección.",
+ "causas_sistemicas": "El régimen de inspección vigente en Shrewsbury era inconsistente con el enfoque basado en el riesgo previsto en la norma NR/L2/TRK/053. La unidad de prestación de mantenimiento de Shrewsbury interpretó erróneamente la intención de la norma cuando fue modificada en 2008 y dejó de realizar inspecciones detalladas regulares de los desvíos, sustituyéndolas por inspecciones visuales semanales y cada 13 semanas que no desencadenaban la necesidad de inspecciones detalladas.",
+ "recomendaciones": [
+  "Network Rail debe garantizar que se vuelva a informar a todas las unidades de prestación sobre el enfoque basado en el riesgo previsto en la norma TRK/053 que aborda el riesgo de descarrilamiento en desvíos.",
+  "Network Rail debe incorporar las conclusiones de esta investigación en su revisión de la norma TRK/053 que aborda el riesgo de descarrilamiento en desvíos.",
+  "Network Rail debe considerar si necesita exigir la eliminación de grasa y residuos en los desvíos durante la inspección visual por parte de los supervisores.",
+  "Freightliner debe confirmar que dispone de los medios necesarios para evaluar el riesgo de continuar la operación cuando ha identificado deficiencias en sus operaciones de mantenimiento."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2012-07-07",
+ "titulo_erail": "Train derailment, 2012-07-07, Shrewsbury (United Kingdom)",
+ "ubicacion_erail": "Shrewsbury",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.7118509,
+ "lng": -2.7494043,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Shrewsbury",
+ "estacion": "Shrewsbury"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "se-md-rj-2012-03-12092010",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2010/RJ_2012_03-12092010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-48/10",
+ "titulo": "Colisión entre el tren de viajeros 505 y una excavadora sobre ruedas en la plataforma de maniobras de Kimstad, Östergötland",
+ "fecha_suceso": "2010-09-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kimstad",
+  "provincia": "Östergötland",
+  "pk": "200+604",
+  "linea": null,
+  "texto": "Lugar de explotación de Kimstad, punto kilométrico 200+604 en la medición longitudinal"
+ },
+ "entidades": [
+  "SJ AB",
+  "Trafikverket",
+  "StruktonRailAB"
+ ],
+ "resumen": "El 12 de septiembre de 2010 se produjo una colisión en el lugar de explotación de Kimstad entre el tren de viajeros 505 y una excavadora sobre ruedas que había sido introducida en la vía sin que se estableciera la protección tipo A en la vía adyacente. El accidente provocó la muerte de una persona y heridas a otras 20, de las cuales 9 resultaron gravemente heridas. La causa directa fue la ausencia de protección tipo A en la vía adyacente cuando la excavadora invadió la zona de seguridad. Las causas subyacentes incluyen deficiencias en la planificación de la protección y seguridad previas a los trabajos y deficiencias en la planificación del proyecto.",
+ "causa_directa": "Una excavadora sobre ruedas fue introducida en la vía sin que se estableciera la protección tipo A en la vía adyacente, invadiendo la zona de seguridad y siendo alcanzada por el tren de viajeros 505.",
+ "causas_sistemicas": "Deficiencias en la planificación de la protección y la seguridad previas a los trabajos, derivadas de deficiencias en la planificación del proyecto y de una documentación del proyecto insuficiente. La causa fundamental es la falta de seguimiento, gestión de desviaciones y gestión de riesgos de Trafikverket, que no detectó ni corrigió estas deficiencias existentes en varios niveles de la organización de proyectos.",
+ "recomendaciones": [
+  "Se recomienda a la Agencia de Transporte (Transportstyrelsen) que examine la auditoría, la gestión de desviaciones y la gestión de riesgos de Trafikverket con el fin de garantizar que la calidad sea tal que se detecten y subsanen las deficiencias en la dirección y planificación de los proyectos (RJ 2012:03 R1)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-09-12",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.5461831,
+ "lng": 15.9719739,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kimstad",
+ "estacion": "Kimstad"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "no-6071",
+ "pais": "NO",
+ "erail_id": "NO-6071",
+ "md_es": "md-es/NO/2019/NO-6071 - 2020-07 Setesdalsbanen.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020/07",
+ "titulo": "Descarrilamiento de tren de trabajo en la estación de Grovane, línea museo Setesdalsbanen, el 26.08.2019",
+ "fecha_suceso": "2019-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Grovane",
+  "provincia": null,
+  "pk": null,
+  "linea": "Setesdalsbanen",
+  "texto": "Estación de Grovane, línea museo Setesdalsbanen; el tren perdió el control al norte de la parada de Kringsjå y rodó unos 3,5 km hasta descarrilar en Grovane"
+ },
+ "entidades": [
+  "Vest-Agder-museet IKS",
+  "Statens havarikommisjon for transport"
+ ],
+ "resumen": "El 26 de agosto de 2019, un tren de trabajo en la línea ferroviaria museo Setesdalsbanen perdió el control durante una fumigación contra las malas hierbas y rodó unos 3,5 km antes de detenerse en la estación de Grovane. El maquinista quedó encerrado fuera de la cabina cuando la puerta corredera se cerró sola, y la máquina pasó a punto neutro perdiendo el control de velocidad. La pendiente del tramo hizo que la velocidad aumentara rápidamente hasta unos 55 km/h, más del doble del límite permitido. El maquinista saltó del tren en la parada de Kringsjå resultando magullado. El tren cruzó un paso a nivel sin protección a alta velocidad sin maquinista.",
+ "causa_directa": "La puerta corredera de la cabina carecía de pomo fijo y se cerró sola dejando al maquinista encerrado fuera. Mientras intentaba abrirla con herramientas, la máquina de trabajo pasó a posición neutra perdiendo la velocidad de arrastre programada (3–5 km/h), y la pendiente hizo que el tren acelerara sin control.",
+ "causas_sistemicas": "Falta de pomo en la puerta de la cabina no detectada en la planificación del trabajo. Ausencia de dispositivo de freno de seguridad ni botón de parada de emergencia exterior en el vehículo. Personal voluntario con otros empleos puede no percibir los mismos peligros que personal ordinario. No se estableció ninguna prohibición de salir de la cabina en este tipo de trabajo en los manuales de formación ni de explotación.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La comisión no formula recomendaciones de seguridad ya que considera que Setesdalsbanen ha adoptado las medidas necesarias tras el incidente.",
+ "fecha": "2019-08-26",
+ "titulo_erail": "Runaway, 26-08-19, Grovane station (Norway)",
+ "ubicacion_erail": "Grovane station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 58.2950219,
+ "lng": 7.9803581,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Grovane",
+ "estacion": "Grovane"
+}

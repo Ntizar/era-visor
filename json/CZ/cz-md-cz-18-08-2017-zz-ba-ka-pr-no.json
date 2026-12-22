@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-18-08-2017-zz-ba-ka-pr-no",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2017/CZ 18.08.2017 ZZ BaÅ¡ka - PrÅ¾no.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2867/2017/DI",
+ "titulo": "Colisión del tren Os 3130 con un automóvil en el paso a nivel P7385 de la estación de Pržno (República Checa)",
+ "fecha_suceso": "2017-08-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Pržno",
+  "provincia": null,
+  "pk": "104,994",
+  "linea": "Vratimov – Valašské Meziříčí",
+  "texto": "Paso a nivel P7385, pk 104,994, categoría regional"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de agosto de 2017, el tren regional de pasajeros Os 3130 colisionó con un automóvil en el paso a nivel P7385, situado en la estación de Pržno, en la línea Vratimov – Valašské Meziříčí. La conductora del automóvil entró indebidamente en el paso a nivel pese a que se estaban emitiendo las advertencias lumínica (dos luces rojas intermitentes alternas) y acústica del dispositivo de seguridad, y a que el tren era visible. El maquinista reaccionó aplicando el frenado de acción rápida 2 segundos después del impacto, a 35 m del lugar de la colisión. Como consecuencia falleció una persona y los daños totales ascendieron a 342 600 CZK.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel P7385 en el momento en que se aproximaba el tren Os 3130 y se estaba emitiendo la advertencia lumínica y acústica del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No respeto de la advertencia lumínica y acústica del paso a nivel por parte de la conductora; falta de especial precaución de la conductora antes del paso a nivel; posible influencia de perros no asegurados transportados en el vehículo; conductora sin cinturón de seguridad abrochado. No se detectaron causas sistémicas adicionales.",
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: aumentar el nivel de seguridad de los pasos a nivel ferroviarios, de modo que en reconstrucciones y modernizaciones solo se proyecte, instale y apruebe el dispositivo de seguridad luminoso complementado con barreras.",
+  "A la Autoridad Ferroviaria: complementar el paso a nivel P7385, actualmente protegido con dispositivo de seguridad luminoso, con barreras que reduzcan la probabilidad de que un conductor entre en el paso a nivel cuando no responda a la señalización luminosa."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-08-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6170345,
+ "lng": 18.3618591,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pržno",
+ "estacion": "Pržno"
+}

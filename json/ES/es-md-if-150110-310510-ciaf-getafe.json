@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-150110-310510-ciaf-getafe",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-150110-310510-CIAF-GETAFE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0003/2010",
+ "titulo": "Arrollamiento mortal de un viandante en la estación de Getafe Industrial (Madrid) por el tren de viajeros 17000",
+ "fecha_suceso": "2010-01-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Getafe Industrial",
+  "provincia": "Madrid",
+  "pk": "13+860",
+  "linea": "300 Madrid – Valencia",
+  "texto": "P.K. 13+860, final del andén de la vía 2 (lado Valencia), tramo San Cristóbal Industrial-Pinto"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 15 de enero de 2010 a las 21:06 h, el tren de viajeros de media distancia 17000 de Renfe Operadora, procedente de Madrid Chamartín con destino Alcázar de San Juan, arrolló mortalmente a un varón de 45 años que cruzaba la vía 2 de la estación de Getafe Industrial por un lugar no habilitado. El maquinista accionó el silbato y el freno de emergencia pero no pudo evitar el impacto, produciéndose a 124 km/h. El cuerpo quedó proyectado hacia la vía 1. Las vías quedaron interceptadas durante 59 minutos totales.",
+ "causa_directa": "La víctima cruzó la vía 2 por un lugar no habilitado para ello, sin hacer uso del paso superior dispuesto al efecto, al tiempo que el tren 17000 circulaba por ese mismo punto.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-01-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

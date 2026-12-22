@@ -1,0 +1,52 @@
+{
+ "id": "gb-md-20110804-r132011-oxshott-05112010",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2010/20110804_R132011_Oxshott_05112010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "13/2011",
+ "titulo": "Colisión con puente e incursión de camión sobre la cubierta de un tren en paso cerca de la estación de Oxshott",
+ "fecha_suceso": "2010-11-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Oxshott",
+  "provincia": "Surrey",
+  "pk": null,
+  "linea": "Hampton Court junction – Guildford (vía Cobham), Wessex Route",
+  "texto": "Puente 11 (Warren Lane, A244) a 16 millas 72 cadenas de London Waterloo, entre Claygate y Oxshott, 58 m al este del extremo del andén ascendente de la estación de Oxshott"
+ },
+ "entidades": [
+  "South West Trains",
+  "Network Rail",
+  "Surrey County Council",
+  "RAIB",
+  "Department for Transport"
+ ],
+ "resumen": "Un camión hormigonero cayó desde el puente de carretera Warren Lane (A244) sobre la vía férrea en Oxshott, Surrey, tras colisionar con el pretil del puente y demolerlo parcialmente. El camión golpeó la cubierta de los tres vagones traseros del tren 2G46 (Guildford–London Waterloo), descarrilando el bogie trasero del último vagón. Un pasajero resultó gravemente herido y cinco levemente heridos; el conductor del camión también resultó gravemente herido.",
+ "causa_directa": "El camión colisionó con el pretil del puente y lo demolió parcialmente, lo que permitió que el vehículo se deslizara lateralmente por el borde sin protección y cayera sobre la vía férrea, impactando la cubierta del tren en paso.",
+ "causas_sistemicas": "Las comprobaciones periódicas de seguridad de carreteras y las actividades de mantenimiento no fueron eficaces para detectar y comunicar el peligro del extremo del parapeto. El régimen de inspección estructural de Network Rail no exigía comprobar la visibilidad de los extremos de los parapetos ni se comunicó a la autoridad de carreteras la evidencia de impactos repetidos de vehículos. La evaluación RVI del puente no consideró medidas de bajo coste ni identificó el peligro del extremo del parapeto.",
+ "recomendaciones": [
+  "Recomendación 1: El Consejo del Condado de Surrey debería reforzar las comprobaciones periódicas de los extremos de los parapetos de puentes sobre vías férreas para garantizar que los marcadores se mantengan en buen estado y libres de obstrucción, comunicando cualquier daño al responsable del riesgo.",
+  "Recomendación 2: El Departamento de Transporte debería emitir orientaciones a las autoridades de carreteras sobre el resaltado de los extremos no protegidos de los parapetos de puentes sobre vías férreas cuando presenten posible peligro para los usuarios de la carretera.",
+  "Recomendación 3: Network Rail debería incluir en su inspección anual de puentes ferroviarios el requisito de identificar y registrar elementos de la carretera que aumenten el riesgo para la vía férrea, y mejorar la comunicación de daños causados por vehículos a la autoridad de carreteras competente.",
+  "Recomendación 4: El Departamento de Transporte, junto con las autoridades de carreteras, debería preparar orientaciones sobre la identificación y mitigación de peligros locales de seguridad en puentes sobre vías férreas, incluyendo señalización, marcado y barreras de seguridad.",
+  "Recomendación 5: El Consejo del Condado de Surrey, en consulta con Network Rail, debería revisar el medio óptimo de proteger o marcar los extremos de los parapetos del Puente 11 (Warren Lane, Oxshott) y aplicar y mantener el método elegido."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-11-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.3361004,
+ "lng": -0.3625418,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Oxshott",
+ "estacion": "Oxshott"
+}

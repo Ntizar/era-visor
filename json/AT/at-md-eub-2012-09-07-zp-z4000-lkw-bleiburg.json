@@ -1,0 +1,46 @@
+{
+ "id": "at-md-eub-2012-09-07-zp-z4000-lkw-bleiburg",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/EUB_2012_09_07_ZP_Z4000_LKW_Bleiburg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.320-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren 4000 con camión en paso a nivel km 85,020 entre Bf Bleiburg y frontera estatal junto a Bleiburg (Prevalje)",
+ "fecha_suceso": "2012-09-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bleiburg",
+  "provincia": "Carintia",
+  "pk": "85,020",
+  "linea": "ÖBB 42301 Anschlussgrenzstrecke – línea de enlace fronterizo estación de Bleiburg – frontera estatal junto a Bleiburg",
+  "texto": "Paso a nivel (EK) km 85,020 sobre la carretera estatal L133, vía única no electrificada, sentido Prevalje–Bleiburg"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "Slovenske železnice",
+  "ÖBB-Personenverkehr AG"
+ ],
+ "resumen": "El 7 de septiembre de 2012, el tren regional Z 4000 (Maribor–Bleiburg) colisionó con un camión (tractor de semirremolque con remolque) en el paso a nivel km 85,020 de la línea de enlace fronterizo entre Bleiburg y la frontera eslovena. El camión entró en el paso a nivel sin prestar atención al tren, que circulaba a 23 km/h. El tractor y el remolque fueron lanzados lateralmente sobre el talud adyacente. No hubo heridos ni fallecidos; los daños materiales se estimaron en 17.000 €. La línea quedó interrumpida entre Bf Prevalje y Bf Bleiburg hasta las 11:42.",
+ "causa_directa": "Actuación errónea humana del conductor del camión, quien no cumplió las disposiciones de la EKVO al entrar en el paso a nivel sin prestar atención al tren Z 4000.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Comprobar si se cumplen las disposiciones del art. 8 «Tratado internacional» respecto de la conservación de la línea de enlace fronterizo. Dirigido a: IM."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-09-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.5741545,
+ "lng": 14.7865943,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bleiburg/Pliberk",
+ "estacion": "Bleiburg/Pliberk"
+}

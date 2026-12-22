@@ -1,0 +1,49 @@
+{
+ "id": "fr-md-beatt-2008-015-110908-en",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/BEATT_2008_015-110908_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2008-015",
+ "titulo": "Incendio del tren de mercancías Eurotunnel 7412 en el túnel del Canal de la Mancha, 11 de septiembre de 2008",
+ "fecha_suceso": "2008-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Folkestone – Coquelles (Eurotúnel)",
+  "texto": "Túnel del Canal de la Mancha, bajo el Canal de la Mancha entre Folkestone (Reino Unido) y Coquelles (Francia)"
+ },
+ "entidades": [
+  "Eurotunnel"
+ ],
+ "resumen": "El 11 de septiembre de 2008 se produjo un incendio a bordo del tren de mercancías (lanzadera HGV) Eurotunnel 7412 mientras transitaba por el túnel del Canal de la Mancha. El fuego se detectó y la misión fue detenida en el túnel, procediéndose a la evacuación de pasajeros y tripulación hacia la terminal francesa a través de los pasos transversales. La investigación fue realizada conjuntamente por el BEA-TT (Francia) y el RAIB (Reino Unido). Se identificaron diversos factores negativos relacionados con la evacuación, la lucha contra incendios, las telecomunicaciones y la gestión de emergencias.",
+ "causa_directa": null,
+ "causas_sistemicas": "Factores negativos identificados en la evacuación de personas, combate del fuego, material rodante, instalaciones fijas, telecomunicaciones, trabajo y procedimientos del RCC, organización en caso de emergencia binacional, estrategia ante incendio a bordo de lanzaderas de mercancías, prevención de incendios en vehículos transportados y sistema de gestión de la seguridad.",
+ "recomendaciones": [
+  "Rec. 6: Eurotunnel debería realizar un estudio detallado de la recepción de radio en el túnel y realizar las mejoras adicionales que sean necesarias.",
+  "Rec. 7: Eurotunnel debería examinar la viabilidad de utilizar TVM para imponer una velocidad de 10 km/h e implementar una modificación si es razonablemente factible.",
+  "Rec. 8: Eurotunnel debería garantizar que se proporcione a los maquinistas una advertencia visual del acercamiento al inicio y al final de las zonas de circulación.",
+  "Rec. 9: Eurotunnel debería garantizar que todos los maquinistas practiquen habitualmente la parada en las puertas de los cruces transversales.",
+  "Rec. 10: Eurotunnel debería garantizar que las conclusiones de esta investigación se incorporen a los procedimientos de información previa y de formación de los controladores RTM y EMS.",
+  "Rec. 11: Eurotunnel debería revisar el diseño del sistema de control de la ventilación para reducir la posibilidad de que los controladores seleccionen una configuración subóptima.",
+  "Rec. 12: Eurotunnel debe garantizar que el Centro de Control de Emergencias (FDC) tenga acceso inmediato al código postal de la zona de recepción de Longport.",
+  "Rec. 13: Eurotunnel, en consulta con los servicios de emergencia de Francia y del Reino Unido, debe realizar un estudio para evaluar la viabilidad de reducir el tiempo necesario para poner a tierra la catenaria durante una situación de emergencia.",
+  "Rec. 14: Eurotunnel, en conjunción con los Servicios de Emergencia, debe revisar su plan de emergencias y los acuerdos bilaterales asociados para garantizar que la información precisa del incidente esté disponible de manera inmediata para quienes tomen decisiones estratégicas dentro de los ICCs.",
+  "Rec. 15: Eurotunnel, en conjunción con los servicios de emergencia, debe revisar sus acuerdos para las revisiones formales multipartes de las lecciones aprendidas tras incidentes graves de seguridad.",
+  "Rec. 16: Eurotunnel debe modificar el procedimiento RTM para incorporar un requisito explícito de informar al Supervisor del RCC cuando se haya recibido un mensaje relativo a una alarma de incendio en una unidad shuttle de vehículos pesados (HGV)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe conjunto BEA-TT/RAIB, noviembre de 2010. Traducción del informe original en francés.",
+ "fecha": "2008-09-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

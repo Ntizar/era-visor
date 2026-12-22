@@ -1,0 +1,38 @@
+{
+ "id": "pt-455",
+ "pais": "PT",
+ "erail_id": "PT-455",
+ "md_es": "md-es/PT/2008/Metro Porto-Rotunda-04052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre composición del Metro do Porto y turismo en paso a nivel de la Rotunda dos Golfinhos, Matosinhos",
+ "fecha_suceso": "2008-05-04",
+ "tipo_informe": "interino",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Matosinhos",
+  "pk": null,
+  "linea": "Línea Azul (senhor de Matosinhos – Estádio do Dragão)",
+  "texto": "Cruce de la Rotunda dos Golfinhos con la Rua Doutor Eduardo Torres (lado Hospital Pedro Hispano), paso a nivel"
+ },
+ "entidades": [
+  "Metro do Porto",
+  "TRANSDEV"
+ ],
+ "resumen": "El 4 de mayo de 2008, a las 18:31, un turismo ligero de pasajeros invadió indebidamente el paso a nivel de la Rotunda dos Golfinhos en Matosinhos, sobrepasando los semáforos en rojo, y colisionó con la parte lateral izquierda del primer vehículo (MP-032) de una composición doble del Metro do Porto. Tras el impacto, el vehículo ferroviario MP-032 descarriló e impactó contra un muro adyacente al canal ferroviario. Resultaron 18 heridos leves, incluida la conductora del metro. La circulación ferroviaria quedó interrumpida hasta el final del día.",
+ "causa_directa": "El automóvil ligero de pasajeros invadió indebidamente el canal ferroviario mientras circulaba por él la composición del metro, sobrepasando la señalización vial en posición de rojo que le prohibía absolutamente hacerlo.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-05-04",
+ "titulo_erail": "Trains collision with an obstacle, 04/05/2008, Roundabout (Portugal)",
+ "ubicacion_erail": "Roundabout",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

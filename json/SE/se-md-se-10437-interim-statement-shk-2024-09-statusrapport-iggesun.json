@@ -1,0 +1,38 @@
+{
+ "id": "se-md-se-10437-interim-statement-shk-2024-09-statusrapport-iggesun",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2023/SE-10437 - Interim Statement - SHK 2024_09 Statusrapport Iggesund.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-9/23",
+ "titulo": "Descarrilamiento del tren de viajeros 50562 entre Iggesund y Hudiksvall, condado de Gävleborg",
+ "fecha_suceso": "2023-08-07",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Gävleborg",
+  "pk": "254+520",
+  "linea": "Iggesund–Hudiksvall",
+  "texto": "Tramo entre Iggesund y Hudiksvall, vía única electrificada con sistema ATC, km 254+520"
+ },
+ "entidades": [
+  "Trafikverket",
+  "SJ AB"
+ ],
+ "resumen": "El 7 de agosto de 2023 a las 12:31 h, un tren de viajeros (viaje 50562) operado por SJ AB descarriló en el tramo entre Iggesund y Hudiksvall, condado de Gävleborg. El tren, compuesto por una unidad motriz X55, transportaba más de 100 pasajeros además del personal. No se produjeron heridos graves, pero hubo daños considerables tanto en el material rodante como en la infraestructura. Los días anteriores al accidente, la tormenta Hans había provocado hasta 100 mm de lluvia en la zona durante un período de 12 horas.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de situación (dictamen preliminar) publicado conforme al art. 13 bis del reglamento (1990:717), ya que no se pudo publicar un informe final dentro de los doce meses desde el suceso. La investigación sigue en curso.",
+ "fecha": "2023-08-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

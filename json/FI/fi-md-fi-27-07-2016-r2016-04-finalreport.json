@@ -1,0 +1,47 @@
+{
+ "id": "fi-md-fi-27-07-2016-r2016-04-finalreport",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2016/FI 27.07.2016 R2016-04 FinalReport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "R2016-04",
+ "titulo": "Colisión de trenes de metro en Itäkeskus de Helsinki el 27.7.2016",
+ "fecha_suceso": "2016-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Itäkeskus",
+  "provincia": "Helsinki",
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de metro de Itäkeskus, Helsinki"
+ },
+ "entidades": [
+  "Helsingin Kaupungin liikennelaitos (HKL)",
+  "Helsingin seudun liikenne -kuntayhtymä"
+ ],
+ "resumen": "El 27 de julio de 2016 se produjo una colisión entre dos trenes de metro en la estación de Itäkeskus de Helsinki. El accidente ocurrió durante operaciones de tráfico del metro de Helsinki. La investigación fue realizada por el Centro de Investigación de Accidentes de Finlandia y se emitió el informe 9/2017.",
+ "causa_directa": null,
+ "causas_sistemicas": "Deficiencias en la formación y competencia de los conductores de metro, particularmente en la marca de límite de aguja. Problemas en la implantación del sistema de gestión de seguridad de HKL. Error de programación relacionado con la libertad de aguja originado en la época de construcción de la vía de Mellunmäki. Falta de documentación correcta por parte del proveedor Siemens al renovar el enclavamiento.",
+ "recomendaciones": [
+  "HKL debería verificar que las recomendaciones S265 y S266 emitidas anteriormente por el Centro de Investigación de Accidentes se extiendan también al tráfico de metro [2016-S25]",
+  "Desarrollar un programa de formación detallado y lógicamente progresivo para conductores de tranvía y extenderlo al metro (S265)",
+  "Documentar las competencias relacionadas con la conducción contenidas en el programa de formación mediante diarios de formación y listas de verificación (S266)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de investigación 9/2017, ISBN 978-951-836-492-7 (PDF). Equipo de investigación dirigido por Esko Värttiö.",
+ "fecha": "2016-07-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.2099882,
+ "lng": 25.0773613,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Itäkeskus",
+ "estacion": "Itäkeskus"
+}

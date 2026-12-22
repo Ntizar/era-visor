@@ -1,0 +1,49 @@
+{
+ "id": "pl-md-report-pkbwk-05-2025-en",
+ "pais": "PL",
+ "erail_id": null,
+ "md_es": "md-es/PL/2024/report pkbwk_05_2025_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 05/2025",
+ "titulo": "Accidente ferroviario grave en paso a nivel cat. B pk 17.211, línea 3 Warszawa Zachodnia - Kunowice, Ożarów Mazowiecki - Błonie",
+ "fecha_suceso": "2024-07-01",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Voivodía de Mazovia",
+  "pk": "17.211",
+  "linea": "línea n.º 3 Warszawa Zachodnia - Kunowice",
+  "texto": "Ruta Ożarów Mazowiecki - Błonie, vía n.º 2, paso a nivel de categoría B en el pk 17.211"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Koleje Mazowieckie - KM sp. z o.o.",
+  "Generalna Dyrekcja Dróg Krajowych i Autostrad (GDDKiA)",
+  "Mazowiecki Zarząd Dróg Wojewódzkich (MZDW)"
+ ],
+ "resumen": "El 1 de julio de 2024 a las 09:19 h se produjo un accidente ferroviario grave en el paso a nivel de categoría B situado en el pk 17.211 de la línea n.º 3 Warszawa Zachodnia - Kunowice, en la ruta Ożarów Mazowiecki - Błonie. El suceso involucró al gestor de infraestructura PKP PLK S.A. y al operador ferroviario Koleje Mazowieckie. La investigación identificó atascos de tráfico recurrentes en el paso como factor de riesgo significativo para la seguridad ferroviaria y vial.",
+ "causa_directa": null,
+ "causas_sistemicas": "Atascos de tráfico constantemente recurrentes en el paso a nivel; mala calidad de los separadores de carriles dañados por conductores que no respetan las normas de tráfico; múltiples irregularidades detectadas en la señalización y el equipamiento del paso (falta de paso peatonal, altura inadecuada de discos de señales, elementos de protección acústica dentro del triángulo de visibilidad, señalización inadecuada en carreteras laterales).",
+ "recomendaciones": [
+  "Los gestores de infraestructura ferroviaria deberán realizar inspecciones urgentes de pasos a nivel con atascos de tráfico junto con gestores de carreteras y adoptar medidas inmediatas para mejorar la seguridad.",
+  "PKP PLK S.A. Planta de Línea Ferroviaria de Varsovia incluirá en los Reglamentos Técnicos del Control de Circulación la obligación de usar la señal «Alarm» mediante RADIOSTOP en caso de avería del SSP Cat. I cuando un tren se aproxime al paso pk 17.211.",
+  "PKP PLK S.A. adoptará medidas para implementar sistemas de detección de vehículos entre barreras cerradas en pasos a nivel, incluido el paso pk 17.211.",
+  "La Autoridad de Carreteras de la Voivodía de Mazovia en Varsovia, en colaboración con PKP PLK S.A. y el Ayuntamiento de Ożarów Mazowiecki, continuará acciones para construir un viaducto sobre la línea 3 que sustituya definitivamente el paso a nivel pk 17.211.",
+  "Los operadores de vehículos ferroviarios de tracción propia con monitorización de visión frontal deberán garantizar grabación continua de vídeo y audio, considerando reubicar el grabador en lugar seguro.",
+  "PKP PLK S.A. aclarará su normativa interna sobre el procedimiento del operador de señales en caso de avería UZK/SSP Cat. I con tren aproximándose.",
+  "La Autoridad de Carreteras de la Voivodía de Mazovia, con el Ayuntamiento de Ożarów Mazowiecki, considerará soluciones de diseño para garantizar la salida eficiente de vehículos del paso hasta la construcción del viaducto.",
+  "Los gestores ferroviarios deberán solicitar información sobre características del tráfico en pasos a nivel ante notificación de mediciones de volumen de tráfico, analizar riesgos de atascos e implementar medidas de seguridad apropiadas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-07-01",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

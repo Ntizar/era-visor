@@ -1,0 +1,49 @@
+{
+ "id": "fi-md-b5-2010r-report-without",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/B5-2010R-Report-without.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2010R",
+ "titulo": "Accidente en paso a nivel sin vigilancia de Koskinen con resultado de muerte en Kokemäki, Finlandia",
+ "fecha_suceso": "2010-05-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Rauma–Tampere",
+  "texto": "Paso a nivel sin vigilancia de Koskinen (Äimälänkuja), Kokemäki/Kumo"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Liikennevirasto",
+  "Liikenteen turvallisuusvirasto (Trafi)",
+  "Hätäkeskuslaitos"
+ ],
+ "resumen": "El 16 de mayo de 2010 a las 19:57, una locomotora eléctrica Sr2 del tren de mercancías 1654 en trayecto Rauma–Tampere colisionó con un automóvil Nissan Primera en el paso a nivel sin vigilancia de Koskinen, en Kokemäki. Fallecieron el conductor y un pasajero del automóvil; otro pasajero resultó herido leve. El automóvil quedó destruido y el frontal de la locomotora sufrió daños menores. La causa fue que el conductor detectó el tren demasiado tarde y circulaba a velocidad excesiva dada la visibilidad del paso a nivel.",
+ "causa_directa": "El conductor del automóvil detectó el tren que se aproximaba demasiado tarde y, a pesar de frenar, no logró detener el vehículo antes del paso a nivel. La velocidad a la que circulaba era excesiva en relación con la visibilidad de la vía, lo que se vio agravado por la inexperiencia del conductor y la escasa señalización de aproximación al paso a nivel.",
+ "causas_sistemicas": "Falta de señales de aproximación al paso a nivel, curva en la carretera previa al cruce, orientación incorrecta de la señal del paso a nivel, mala visibilidad de la vía al aproximarse, línea de visión insuficiente hacia la dirección de llegada del tren, sol bajo brillando desde la dirección del tren, incertidumbre sobre las responsabilidades de mantenimiento del paso a nivel y despeje de visuales, y falta de intercambio directo de información entre quien reportó la señal mal orientada y el responsable del mantenimiento.",
+ "recomendaciones": [
+  "Despejar inmediatamente las visuales del paso a nivel de conformidad con las instrucciones (destinatario: responsable del mantenimiento).",
+  "Reducir el límite de velocidad de la carretera en las inmediaciones del paso a nivel a 20 km/h (destinatario: titular de la carretera).",
+  "Equipar la carretera con señales de aproximación al paso a nivel (destinatario: titular de la carretera).",
+  "Instalar en el paso a nivel señales STOP que indiquen la obligación de detenerse (destinatario: titular de la carretera).",
+  "La Agencia de Transporte de Finlandia (Liikennevirasto) debería desarrollar activamente la competencia de los titulares de carreteras en materia de mantenimiento del paso a nivel e instalación de señales.",
+  "Los proyectos de canalización de tráfico deberían incluir el equipamiento de los pasos a nivel restantes con instalaciones de barrera semiautomática.",
+  "Aclarar las responsabilidades y la supervisión del mantenimiento del paso a nivel y el despeje de visuales.",
+  " acortar los tiempos de alerta en accidentes ferroviarios mediante la cooperación entre autoridades ferroviarias, operadores y el centro de emergencias."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-05-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

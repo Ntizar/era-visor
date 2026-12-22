@@ -1,0 +1,46 @@
+{
+ "id": "at-5604",
+ "pais": "AT",
+ "erail_id": "AT-5604",
+ "md_es": "md-es/AT/2018/AT-5604 - 795.392_EUB_2.0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMK-2024-0567-IV/SUB/SCH/",
+ "titulo": "Colisión lateral entre tren Z 1132 y tren Z 802 en la estación de Niklasdorf (Austria)",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Niklasdorf",
+  "provincia": "Estiria",
+  "pk": null,
+  "linea": "Línea 5501",
+  "texto": "Estación de Niklasdorf, vía 1"
+ },
+ "entidades": [
+  "ÖBB",
+  "SCHIG"
+ ],
+ "resumen": "Colisión lateral entre el tren Z 1132 (CityJet) y el tren Z 802 (EuroCity) en la estación de Niklasdorf. El tren Z 1132 impactó lateralmente contra el tren Z 802, provocando descarrilamiento y daños graves en vehículos y carga. El suceso se produjo a pesar de las disposiciones vigentes del EisbBBV sobre protección contra colisiones.",
+ "causa_directa": "El tren Z 1132 infringió una señal principal que indicaba «Halt» tras el final de una supervisión de velocidad PZB, sin estar técnicamente supervisado, y colisionó lateralmente con el tren Z 802.",
+ "causas_sistemicas": "Falta de un tramo de protección adecuado en la instalación ferroviaria; ausencia de imanes de 1000 Hz retroactivos entre señales previas y de entrada cuando la distancia supera los 200 m y la velocidad admisible excede los 100 km/h; insuficiente nivel de seguridad frente a infracciones de señal.",
+ "recomendaciones": [
+  "Instalar retroactivamente un imán de 1000 Hz entre señales previas y señales de entrada (cuando a esta le sigue una zona de agujas), señales de salida, intermedias, de protección o de cobertura, si la distancia es mayor que 200 m y la velocidad admisible supera los 100 km/h. Destinatario: NSA / Todas las IB.",
+  "Prever un tramo de protección adecuado en nuevas construcciones y reformas integrales de instalaciones de infraestructura ferroviaria (en el sentido del § Abs. EisbBBV), adaptando todas las normas relevantes para la materia. Destinatario: NSA / Todas las IB."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-02-12",
+ "titulo_erail": "Trains collision, 12-02-18, Niklasdorf (Austria)",
+ "ubicacion_erail": "Niklasdorf",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3936959,
+ "lng": 15.1547831,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Niklasdorf",
+ "estacion": "Niklasdorf"
+}

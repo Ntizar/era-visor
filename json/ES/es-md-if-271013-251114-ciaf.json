@@ -1,0 +1,38 @@
+{
+ "id": "es-md-if-271013-251114-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2013/IF_271013_251114_CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0068/2013",
+ "titulo": "Conato de colisión por rebase indebido de señal en la estación de Zalla (Vizcaya)",
+ "fecha_suceso": "2013-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "conato_colision",
+ "ubicacion": {
+  "estacion": "Zalla",
+  "provincia": "Vizcaya",
+  "pk": "2+057",
+  "linea": "790 RAM La Asunción Universidad – Aranguren",
+  "texto": "Estación de Zalla, PK 2+057, tramo Guardo - Bilbao, vía única, señal S2/2"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 27 de octubre de 2013 a las 08:31, en la estación de Zalla (Vizcaya), el tren de cercanías 08904 rebasó indebidamente la señal S2/2 en indicación de parada, produciéndose un conato de colisión con el tren turístico 73101 que estaba detenido ante la señal E1. El maquinista del tren 08904 sufrió un despiste y, al percatarse de la señal en parada, aplicó el freno de urgencia, pero no pudo evitar el rebase. Ambos trenes quedaron distanciados 191 metros. No se produjeron víctimas.",
+ "causa_directa": "Fallo humano del personal de conducción del tren 08904 por falta de atención en la conducción, lo que provocó el rebase indebido de la señal S2/2 en indicación de parada, incumpliendo el artículo 2/04/00 del Reglamento de Señales de Feve.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-10-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "no-md-2025-03-arna",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2024/2025-03 arna.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BANE 2025/03",
+ "titulo": "Accidente ferroviario en la estación de Arna: tren de mercancías 5924 pasó señal en rojo y descarriló junto al túnel de Arnanipa",
+ "fecha_suceso": "2024-03-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Arna",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Arna, a la entrada del túnel de Arnanipa; el tren fue desviado por un desvío de desviación tras pasar la señal principal interior 11016"
+ },
+ "entidades": [
+  "OnRail AS",
+  "Bane NOR SF"
+ ],
+ "resumen": "El 22 de marzo de 2024 a las 19:12, el tren de mercancías 5924 de OnRail AS pasó la señal principal interior 11016 de la estación de Arna en rojo con unos 75 km/h. El tren, que circulaba con una potencia de frenado muy reducida desde la terminal de Bergen porque las llaves de la tubería principal de frenado entre la locomotora y los vagones estaban cerradas tras una reparación, colisionó con un tope de vía, descarriló y se detuvo en la entrada del túnel de Arnanipa. El maquinista resultó levemente herido y los daños materiales fueron extensos (52 millones NOK en material rodante y 27,8 millones NOK en infraestructura). La evacuación del tren de pasajeros 601, que se encontraba en el túnel con unas 170 personas a bordo, tardó más de cinco horas debido a malentendidos y problemas logísticos.",
+ "causa_directa": "El tren de mercancías 5924 circulaba con una potencia de frenado muy reducida desde la terminal de Bergen, ya que las llaves de la tubería principal de frenado entre la locomotora y el primer vagón habían sido cerradas durante una corrección de avería y no se volvieron a abrir antes de la salida, lo que hizo imposible que el tren se detuviera en la estación de Arna.",
+ "causas_sistemicas": "OnRail AS no había realizado una evaluación de riesgos del tipo de locomotora BR187 antes de ponerla en servicio ni disponía de un procedimiento escrito para correcciones de averías que implicaran el cierre de las llaves de la línea principal. Los frecuentes fallos del monitor TDD del BR187 aumentaban la probabilidad de errores humanos. La prueba de freno realizada en pendiente en el túnel de Ulriken no permitió percibir la reducción de la fuerza de frenado. La condición de uso del fabricante que exige realizar la prueba de freno ETCS sin vagones acoplados transfiere un riesgo residual al usuario final. Hubo interacción deficiente entre el centro de control de trenes y los servicios de emergencia tras el accidente.",
+ "recomendaciones": [
+  "Recomendación 2025/03T – A la Autoridad Ferroviaria Noruega: solicitar a OnRail AS que evalúe los riesgos del uso del Traxx F160 AC3 (BR187), teniendo particularmente en cuenta situaciones que puedan requerir el cierre de las llaves de la tubería de frenado.",
+  "Recomendación 2025/04T – A la Autoridad Ferroviaria Noruega: solicitar a Bane NOR SF que practique la interacción con los servicios de emergencia para garantizar que reciban la información necesaria para tomar las decisiones correctas.",
+  "Recomendación 2025/05T – A la Autoridad Ferroviaria Noruega: garantizar que los usuarios del Traxx F160 AC3 (BR187) en Noruega hayan cumplido las condiciones de uso del fabricante relacionadas con los sistemas de frenado de la locomotora."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2024-03-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.4200615,
+ "lng": 5.465872,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Arna",
+ "estacion": "Arna"
+}

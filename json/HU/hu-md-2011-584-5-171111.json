@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2011-584-5-171111",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-584-5-171111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-584-5",
+ "titulo": "Colisión entre tren regional y ciclista en paso peatonal sin barreras junto a paso a nivel AS 171, Pestszentimre – Ócsa",
+ "fecha_suceso": "2011-11-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Pestszentimre",
+  "provincia": "Pest",
+  "pk": "171+15",
+  "linea": "Pestszentimre – Ócsa (Budapest-Nyugati – Lajosmizsa)",
+  "texto": "Paso peatonal sin barreras luminosas, con valla laberinto, situado junto al paso a nivel protegido con semáforos AS 171, entre las estaciones de Pestszentimre y Ócsa"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "El 17 de noviembre de 2011, el tren regional de pasajeros n.º 2926, que circulaba desde Budapest-Nyugati hacia Lajosmizsa, colisionó con un niño ciclista de 9 años en un paso peatonal no dotado de barreras, situado junto al paso a nivel AS 171 entre las estaciones de Pestszentimre y Ócsa. El ciclista sufrió heridas graves. La investigación determinó que la visibilidad del tren desde el paso peatonal no estaba limitada y que se daban condiciones para un cruce seguro, atribuyendo el accidente al comportamiento del ciclista, quien prestaba atención a atravesar la valla laberinto y no percibió el tren que se aproximaba.",
+ "causa_directa": "La ocurrencia del accidente se atribuye a la conducta del usuario del paso a nivel: el ciclista de 9 años, al aproximarse al paso peatonal, prestaba atención a atravesar la barrera laberinto y no percibió el tren que se acercaba.",
+ "causas_sistemicas": "El paso peatonal no recibió protección técnica (barreras luminosas), instalándose únicamente una valla laberinto diseñada para tráfico peatonal. Las condiciones de pendiente de la acera se ejecutaron de manera diferente a lo previsto en los planos y prescripciones (más empinada). No se cumplió la solicitud de MÁV Zrt. de revisar la barrera luminosa vinculada al cambio de geometría de la vía, debido a una deficiencia normativa sobre qué área del paso a nivel debe considerarse dicho cambio.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4031478,
+ "lng": 19.1873386,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pestszentimre",
+ "estacion": "Pestszentimre"
+}

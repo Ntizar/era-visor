@@ -1,0 +1,40 @@
+{
+ "id": "hu-5949",
+ "pais": "HU",
+ "erail_id": "HU-5949",
+ "md_es": "md-es/HU/2019/HU-5949 - 2019-0305-5_SorutRendezo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-0305-5",
+ "titulo": "Descarrilamiento de tren de mercancías en el aparcadero de Soroksári út (desvío 418), Hungría",
+ "fecha_suceso": "2019-03-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Aparcadero de Soroksári út",
+  "provincia": null,
+  "pk": null,
+  "linea": "desvío 418",
+  "texto": "Clasificadora de Soroksári út, desvío 418, bajo limitación de velocidad de 5 km/h por rotura de riel"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Metrans-Danubia Kft."
+ ],
+ "resumen": "El 21 de marzo de 2019, un tren de mercancías (número 42201) operado por Metrans-Danubia Kft. descarriló un vagón en el aparcadero de Soroksári út (desvío 418) a una velocidad de 5 km/h, impuesta por una rotura de riel no reparada desde hacía meses. El descarrilamiento fue leve y no hubo fallecidos ni heridos graves. La causa directa identificada fue una disminución rápida del ancho de vía en el lugar del descarrilamiento. Se detectaron deficiencias en el sistema de supervisión de la infraestructura para detectar cambios críticos de ancho de vía en desvíos.",
+ "causa_directa": "Una rápida disminución del ancho de vía en el lugar del descarrilamiento, junto con otras causas no detectadas, condujo al descarrilamiento del vehículo.",
+ "causas_sistemicas": "El sistema de supervisión de la infraestructura no puede detectar los cambios críticos de ancho de vía presentes en los desvíos. El sistema de mantenimiento de la infraestructura no fue capaz de reparar en un plazo breve un defecto grave existente (rotura de riel sin reparar durante unos 4 meses). La organización de la empresa no es capaz de resolver en tiempo y forma los defectos críticos situados en lugares críticos.",
+ "recomendaciones": [
+  "La KBSZ reafirma la recomendación BA2017-1620-5-01: se recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que en los procedimientos de supervisión de la infraestructura del permiso de seguridad ferroviaria de los operadores de red se exija una tecnología de medición de desvíos y/o de vía que garantice la medición y evaluación continua del ancho de vía también en los desvíos, al igual que en las vías continuas."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-03-21",
+ "titulo_erail": "Train derailment, 21-03-19, Soroksári úti rendezo (Hungary)",
+ "ubicacion_erail": "Soroksári úti rendezo",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

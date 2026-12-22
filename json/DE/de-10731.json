@@ -1,0 +1,46 @@
+{
+ "id": "de-10731",
+ "pais": "DE",
+ "erail_id": "DE-10731",
+ "md_es": "md-es/DE/2025/de-10731 final report excerpts v1.1 level crossing accident bf bremen burg - hp bremen oslebshausen 26082025.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tren de pasajeros DPN 83205 y turismo en paso a nivel Bf Bremen Burg – Hp Bremen-Oslebshausen",
+ "fecha_suceso": "2025-08-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bf Bremen-Burg",
+  "provincia": null,
+  "pk": "131.702",
+  "linea": "Bremerhaven-Lehe Pbf – Twistringen",
+  "texto": "Paso a nivel (BÜ) «Grambker Dorfstraße» entre los puntos de explotación Bf Bremen-Burg y Hp Bremen-Oslebshausen"
+ },
+ "entidades": [
+  "EIU",
+  "DB InfraGO AG"
+ ],
+ "resumen": "El 26 de agosto de 2025 hacia las 07:29, el tren de pasajeros DPN 83205, en trayecto desde Bremerhaven-Lehe Pbf hasta Twistringen, colisionó con un turismo en el paso a nivel «Grambker Dorfstraße» situado en el pk 131.702 entre Bf Bremen-Burg y Hp Bremen-Oslebshausen. El puesto de paso a nivel abrió las barreras al aproximarse el tren, pero el usuario de la vía atravesó el paso a nivel con las señales luminosas aún en rojo. Se causaron daños materiales por un importe estimado de 1,3 millones de EUR. El usuario del turismo resultó con lesiones mortales y otras dos personas con lesiones leves.",
+ "causa_directa": "Apertura intempestiva de las barreras por parte del puesto de paso a nivel (BÜP) al aproximarse el tren DPN 83205, infringiendo las normas Ril 456, combinada con la infracción del usuario de la vía al circular por el BÜ con las señales luminosas en rojo (art. 19.2.2 StVO). El diseño erróneo del sistema de preaviso (NWS), basado en una velocidad máxima de línea incorrecta (160 km/h en lugar de 140 km/h), desplazó los contactos de activación unos 110 m, lo que permitió la apertura prematura de las barreras.",
+ "causas_sistemicas": "Deficiencias en los procesos de comprobación de plausibilidad del proyecto de planificación para el NWS dentro del SGSI de la EIU. Los procesos de toma de decisiones relevantes no pudieron rastrearse de forma transparente en términos de corrección, coherencia y control de la información de seguridad, contraviniendo el Reglamento Delegado (UE) 2018/762, Anexo II, cap. 4.4.3.",
+ "recomendaciones": [
+  "04/2026 – Autoridad de seguridad / EIU: Mejorar los procesos de planificación, aprobación y documentación para la planificación de diseño del sistema de preaviso (NWS) basado en el Reglamento Delegado (UE) 2018/762, Anexo II, capítulos 4.4.3 y 4.5.3.",
+  "05/2026 – Autoridad de seguridad / EIU: Revisar y desarrollar further las soluciones técnicas que sustituyen pasos a nivel en relación con los criterios de desactivación y la apertura de las barreras, conforme al Reglamento Delegado (UE) 2018/762, Anexo II, capítulo 3.1.1."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-08-26",
+ "titulo_erail": "Bahnübergangsunfall, 26.08.2025, Bf Bremen Burg - Hp Bremen Oslebshausen",
+ "ubicacion_erail": "Bf Bremen Burg - Hp Bremen Oslebshausen",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.1600336,
+ "lng": 8.7047902,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bremen-Burg",
+ "estacion": "Bremen-Burg"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "fi-654",
+ "pais": "FI",
+ "erail_id": "FI-654",
+ "md_es": "md-es/FI/2008/FI 20.10.2008 C6_08R_Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C6/2008R",
+ "titulo": "Situación de peligro en el tráfico ferroviario en Kerava (Finlandia) por paso de señal en parada, 20.10.2008",
+ "fecha_suceso": "2008-10-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kerava",
+  "provincia": null,
+  "pk": null,
+  "linea": "Riihimäki–Helsinki / línea directa Kerava–Lahti",
+  "texto": "Estación de maniobras de Kerava, tramo Hanala–Järvenpää en zona de obras JKV"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "VR Group"
+ ],
+ "resumen": "El 20 de octubre de 2008 a las 16:46, un tren local H procedente de Riihimäki con destino a Helsinki pasó una señal de entrada en posición de parada en la estación de maniobras de Kerava y forzó la apertura de un desvío. En ese momento se aproximaban un tren Pendolino desde la línea directa Kerava–Lahti y un tren local R desde el sur, cuyas señales principales cambiaron a posición de parada. El regulador de tráfico detectó la situación y ordenó al tren detenerse por radio. El suceso causó retrasos de hasta 45 minutos para los trenes implicados y perturbaciones en el tráfico durante unas 12 horas.",
+ "causa_directa": "El maquinista del tren local H no detectó la señal de parada, la pasó y continuó abriendo el desvío posterior a la señal.",
+ "causas_sistemicas": "El maquinista estaba acostumbrado a confiar en las instrucciones del dispositivo JKV (control automático de circulación). La señal E681 mostraba generalmente señal autorizada aunque la señal previa indicaba espera-parada. La señal de parada de E681 era difícil de detectar por obstrucción visual de puentes y soportes de catenaria. La zona de obras JKV era demasiado extensa. La información previa (ET) no proporcionaba información suficiente al maquinista. El dispositivo JKV no alertaba adecuadamente al maquinista de que debía circular según señales visibles.",
+ "recomendaciones": [
+  "[S272] Trasladar la señal E681 a un lugar más visible, al norte del puente o más cerca del desvío V651.",
+  "[S273] Reducir las zonas de construcción ATP excesivamente extensas.",
+  "[S274] Facilitar información previa (ET) más precisa a los maquinistas sobre las condiciones de la zona de construcción ATP.",
+  "[S275] Desarrollar las pantallas y la información del equipo a bordo de control automático de tren (ATC) para mostrar mejor información en situaciones excepcionales."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-10-20",
+ "titulo_erail": "Spad, 20-10-08, Kerava, Helsinki Riihimäki section of line (Finland)",
+ "ubicacion_erail": "Kerava, Helsinki Riihimäki section of line",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.4042933,
+ "lng": 25.1060671,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kerava",
+ "estacion": "Kerava"
+}

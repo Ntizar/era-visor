@@ -1,0 +1,39 @@
+{
+ "id": "hu-md-2011-539-5-271011",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2011/2011-539-5-271011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-539-5",
+ "titulo": "Paso de señal prohibida del tren n.º 56500 en el Desvío Norte de Nyíregyháza (Hungría)",
+ "fecha_suceso": "2011-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Desvío Norte de Nyíregyháza",
+  "provincia": null,
+  "pk": "466+49",
+  "linea": "Miskolc-Nyíregyháza n.º 80",
+  "texto": "Parada de servicio Északi-kitérő, vía n.º 1, punto kilométrico 466+49"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "Rail Cargo Hungaria/MÁV-START Zrt."
+ ],
+ "resumen": "El 27 de octubre de 2011, el tren de mercancías n.º 56500 superó una señal de salida con indicación de detención en la parada de servicio Északi-kitérő (Desvío Norte de Nyíregyháza) a unos 7 km/h, cortando el desvío n.º 11 y deteniéndose en el desvío n.º 9. El maquinista se había quedado dormido durante la aproximación. Mientras tanto, el tren n.º 5129 se acercaba desde Nyíregyháza y, al detectar que el semáforo de entrada «B» cambió a rojo por la ocupación indebida de la vía, aplicó frenado de emergencia. Los dos trenes quedaron a 285 metros de distancia sin producirse lesiones personales ni daños en el material rodante, aunque sí daños menores en el punto de aguja n.º 11.",
+ "causa_directa": "El maquinista del tren n.º 56500 se quedó dormido durante la aproximación a la parada de servicio Északi-kitérő, no se preparó para detenerse ante la señal de salida con indicación de prohibición de avance, y el tren superó dicha señal a unos 7 km/h, cortando el desvío n.º 11.",
+ "causas_sistemicas": "El dispositivo de control de trenes (EVM 120) no puede evitar el sobrepaso de señales a velocidades inferiores a 15 km/h, ya que por debajo de ese umbral no emite llamadas de atención adicionales ni activa el frenado de emergencia. Además, no existía una regulación específica que obligara al controlador KÖFI a asegurarse de la detención real del tren antes de autorizar la entrada del tren siguiente en dirección contraria en esta posición de servicio.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Vb no formuló recomendaciones de seguridad durante la investigación. Sin embargo, tras un incidente similar ocurrido el 6 de marzo de 2011 en la derivación de tráfico de Ötvös, el KBSZ emitió el 7 de febrero de 2012 una recomendación de seguridad sobre la ejecución de cruces de trenes, a la que MÁV Zrt. respondió que había iniciado la modificación de la Instrucción de Ejecución de Línea para exigir la confirmación de la detención real del tren antes de gestionar la señal de entrada para el tren posterior.",
+ "fecha": "2011-10-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "at-md-20141215-ve-ab-hasslacher-795-363-eub-1-0-final-k",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2014/20141215_VE_AB_Hasslacher_795.363_EUB_1.0_final_k.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.363-IV/BAV/UUB/SCH/2014",
+ "titulo": "Descarrilamiento de maniobras en la AB Hasslacher Drauland Holzindustrie GmbH el 15 de diciembre de 2014",
+ "fecha_suceso": "2014-12-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Carintia",
+  "pk": "0,700",
+  "linea": "Línea 40701 (San Candido/Innichen – Frontera estatal junto a Sillian – Bifurcación de la línea 40701)",
+  "texto": "Vía 1h, km 0,700, calzo de bloqueo «1H», AB Hasslacher Drauland Holzindustrie GmbH, entre la estación de Kleblach-Lind y la parada de Markt Sachsenburg"
+ },
+ "entidades": [
+  "AB Hasslacher Drauland Holzindustrie GmbH",
+  "Rail Cargo Austria AG",
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "Durante una maniobra empujada de entrega de vagones en la línea de conexión (AB) Hasslacher Drauland, la circulación embistió indebidamente un calzo de bloqueo colocado y bloqueado en la vía 1h, km 0,700. El primer vagón descarriló con los cuatro juegos de ruedas y el segundo con los dos juegos de ruedas delanteros hacia la derecha. Un empleado situado en la punta de la circulación cayó desde el piso de maniobras del primer vagón y fue arrollado y muerto.",
+ "causa_directa": "La señal de bloqueo situada con el calzo de bloqueo «1H» colocado y bloqueado, en la posición «PROHIBIDO CONTINUAR LA MARCHA», no fue reconocida debido a la oscuridad y a la falta de iluminación artificial, y fue franqueada indebidamente durante la maniobra empujada.",
+ "causas_sistemicas": "Falta de iluminación artificial suficiente en los centros de trabajo al aire libre conforme al § 24 apartado 1 ASchG. Ausencia de normativa específica para líneas de conexión (AB). La llave del calzo de bloqueo no se custodiaba en el cuarto de maniobras sino junto al calzo. Deficiencias en la documentación e instrucciones de explotación de la AB.",
+ "recomendaciones": [
+  "A 2014/054: Garantizar que en la AB Hasslacher, conforme al § 24 apart. 1 ASchG, los centros de trabajo al aire libre estén suficientemente iluminados artificialmente durante la jornada laboral; si no es posible, realizar las actividades solo con luz natural. Destinatario: NSA / AB.",
+  "A 2015/018: Garantizar que en la explotación de líneas de enlace en Austria se cumplan las disposiciones del § 24 apart. 1 ASchG, estableciéndolo en las instrucciones de explotación. Destinatario: NSA / Todas las AB.",
+  "A 2015/019: Verificar si al abandonar la AB por parte del servicio de maniobras debe colocarse siempre el calzo y si la llave debe custodiarse en el cuarto de maniobras en el tablero de llaves. Destinatario: NSA.",
+  "A 2015/020: Verificar si las disposiciones para líneas de enlace deben incorporarse en un marco normativo legal como p. ej. EisbBBV. Destinatario: NSA / bmvit."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-12-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

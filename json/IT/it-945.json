@@ -1,0 +1,39 @@
+{
+ "id": "it-945",
+ "pais": "IT",
+ "erail_id": "IT-945",
+ "md_es": "md-es/IT/2010/IT 12.06.2010 RELAZIONE.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Inconvenientes ferroviarios por problemas en el funcionamiento de pasos a nivel abiertos indebidamente al tránsito de trenes",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Diversos pasos a nivel de la red ferroviaria italiana"
+ },
+ "entidades": [
+  "Trenitalia",
+  "RFI SpA",
+  "Trenord"
+ ],
+ "resumen": "Relación de investigación sobre inconvenientes ferroviarios ocurridos entre abril de 2010 y julio de 2011 relacionados con pasos a nivel abiertos indebidamente al tránsito de trenes. Se examinaron 21 eventos catalogados como «incidentes con peligro» o «casi accidentes», analizando en detalle cinco de ellos: Acquaviva delle Fonti (21/04/2010), Montello Gorlago (02/05/2010), Savigliano (11/06/2010), tramo Villa del Conte–Cittadella (17/09/2010) y tramo Cesenatico–Gatteo a Mare (16/12/2010). Ninguno causó daños a personas ni al material. La comisión concluyó que la causa directa de todos los eventos fue atribuible a errores humanos.",
+ "causa_directa": "Errores humanos del personal operativo (maquinistas, directores de movimiento) en la totalidad de los eventos considerados.",
+ "causas_sistemicas": "La interfaz hombre-máquina, los esquemas de principio de las instalaciones, las lógicas de las instalaciones y los protocolos de comunicación podrían mejorarse para inhibir de raíz el surgimiento de errores humanos. RFI ya había iniciado en 2012 una campaña de verificación de los esquemas de principio de los sistemas PL e introdujo modificaciones experimentales.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Comisión Ministerial no consideró necesaria la emisión de recomendaciones adicionales dado que RFI ya había adoptado medidas correctivas propuestas en nota RFI-AD\\A0011\\P\\2013\\0000519 de fecha 21.05.2013.",
+ "fecha": "2010-06-12",
+ "titulo_erail": "Level crossing accident, 12/06/2010, Located in open line in the italian railway network (Italy)",
+ "ubicacion_erail": "Located in open line in the italian railway network",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

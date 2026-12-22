@@ -1,0 +1,47 @@
+{
+ "id": "pl-10357",
+ "pais": "PL",
+ "erail_id": "PL-10357",
+ "md_es": "md-es/PL/2022/PL-10357 - Raport_PKBWK_04_2023_PL.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK 04/2023",
+ "titulo": "Colisión entre tren y vehículo en paso a nivel ferroviario-carretero en tramo Koziegłowy – Poznań Piątkowo, línea 395",
+ "fecha_suceso": "2022-12-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Poznań Piątkowo",
+  "provincia": null,
+  "pk": "11,788",
+  "linea": "línea ferroviaria n.º 395 Zieliniec – Kiekrz",
+  "texto": "Tramo Koziegłowy – Poznań Piątkowo, vía n.º 2, pk 11,788, paso a nivel ferroviario-carretero de categoría C"
+ },
+ "entidades": [
+  "PKP PLK S.A.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El 12 de diciembre de 2022 a las 02:35, un automóvil entró en un paso a nivel ferroviario-carretero de categoría C situado en el pk 11,788 de la línea 395 Zieliniec – Kiekrz, en el tramo Koziegłowy – Poznań Piątkowo, durante la aproximación del tren n.º 872000 del operador PKP CARGO S.A. El conductor del vehículo no respetó las señales rojas intermitentes de los semáforos de carretera. La visibilidad desde 5 metros para los usuarios de la carretera estaba severamente reducida por la construcción de un contenedor y una torre GSMR en el triángulo de visibilidad. Además, los dispositivos del paso a nivel presentaban avería y la señalización se mantuvo activada durante más de 9 horas y 30 minutos sin limitación de velocidad a 20 km/h.",
+ "causa_directa": "La entrada de un automóvil en el paso a nivel ferroviario-carretero durante la aproximación del tren, sin respetar las señales rojas intermitentes de los semáforos de carretera que prohibían la entrada.",
+ "causas_sistemicas": "Interpretación errónea de la disposición Ir-1 sobre la limitación de velocidad a 20 km/h en pasos a nivel con paneles TOP; activación prolongada (9h30min) de la señalización del paso a nivel por el jefe de tráfico contra lo dispuesto en el §69 apart.2 punto 2 del reglamento «1744»; construcción de un contenedor y una torre GSMR en el triángulo de visibilidad que redujo considerablemente la visibilidad de la parte delantera de los trenes desde 5 metros para los usuarios de la carretera, en contra del anexo n.º 3 parte B apartados 14 y 15 del reglamento «1744».",
+ "recomendaciones": [
+  "Los gestores de infraestructura autorizados recordarán a los grupos de trabajadores los principios de actuación idénticos en caso de fallo de los dispositivos de protección del tráfico en pasos a nivel ferroviario-carreteros.",
+  "Los gestores de infraestructura provocarán la visualización de la señal Osp-1 para todas las vías del paso a nivel cuando se produzca una avería que active la señal Osp-1 para una vía determinada en el panel TOP.",
+  "El gestor de infraestructura de PKP PLK S.A. prohibirá la reactivación del sistema automático de paso a nivel desde el dispositivo de control remoto tras su desconexión por el personal de explotación.",
+  "El gestor de infraestructura de PKP PLK S.A. realizará una inspección y reforzará la supervisión sobre la corrección y completitud de los registros en los libros E1758.",
+  "El operador PKP CARGO S.A. reforzará la supervisión sobre la elaboración de la documentación de mantenimiento de los vehículos ferroviarios, especialmente su conformidad con el estado real del vehículo.",
+  "El gestor de infraestructura de PKP PLK S.A. emprenderá acciones eficaces en materia de sincronización del tiempo en los sistemas electrónicos utilizados para el registro del tiempo.",
+  "Los gestores de infraestructura autorizados incluirán en el registro de amenazas las relacionadas con la construcción de objetos en los triángulos de visibilidad y realizarán análisis de riesgo en la fase de diseño de construcciones cerca de pasos a nivel.",
+  "Los usuarios de apartaderos ferroviarios, operadores de ferrocarriles de vía estrecha y gestores de infraestructura exentos de autorización de seguridad realizarán una inspección sobre las condiciones de construcción de objetos en los triángulos de visibilidad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-12-12",
+ "titulo_erail": "Level crossing accident, 12/12/2022, section Koziegłowy - Poznań Piątkowo, km 11,788 line 395 ",
+ "ubicacion_erail": "section Koziegłowy - Poznań Piątkowo, km 11,788 line 395 ",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

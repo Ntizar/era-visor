@@ -1,0 +1,39 @@
+{
+ "id": "rs-md-annual-report-2016-eng-2",
+ "pais": "RS",
+ "erail_id": null,
+ "md_es": "md-es/RS/2016/Annual Report 2016_eng (2).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Informe anual 2016 del Centro de Investigación de Accidentes en el Transporte de la República de Serbia",
+ "fecha_suceso": null,
+ "tipo_informe": "otro",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "Centro de Investigación de Accidentes en el Transporte",
+  "Ministerio de Construcción, Transporte e Infraestructura",
+  "Dirección General de Ferrocarriles"
+ ],
+ "resumen": "Informe anual correspondiente a 2016 presentado por el Departamento para las Investigaciones de Accidentes de Tráfico Ferroviario y Cooperación Internacional del Centro de Investigación de Accidentes en el Transporte de la República de Serbia. El informe describe la base legal, la organización y los procedimientos de investigación del Centro. Dado que el Departamento comenzó a operar el 26 de junio de 2017, no se inició ninguna investigación ni se emitió ninguna recomendación de seguridad durante 2016.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

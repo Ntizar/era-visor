@@ -1,0 +1,46 @@
+{
+ "id": "uk-184",
+ "pais": "GB",
+ "erail_id": "UK-184",
+ "md_es": "md-es/UK/2006/061220_R272006_Urchfont_05012006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "27/2006",
+ "titulo": "Rieles rotos en Urchfont y Kennington tras el paso de un tren de mercancías, 5 de enero de 2006",
+ "fecha_suceso": "2006-01-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "línea de Berks and Hants",
+  "texto": "Fallos en circuitos de vía por rotura de rieles en Urchfont (1 rotura) y Kennington (2 roturas), ruta del tren 6F95 desde la cantera de Meldon hasta el patio de Hinksey"
+ },
+ "entidades": [
+  "Network Rail",
+  "Freightliner Heavy Haul",
+  "Dartmoor Railway Company"
+ ],
+ "resumen": "El 5 de enero de 2006, el tren de mercancías 6F95 salió de la cantera de Meldon (Devon) con destino al patio de Hinksey. A las 16:00 y 17:20 se produjeron fallos en los circuitos de vía en Urchfont y Kennington justo después del paso del tren, detectándose tres rieles rotos (uno en Urchfont y dos en Kennington). Se determinó que un vagón (NLU 29553) presentaba graves defectos planos en las ruedas de aproximadamente 120 mm, lo que generó altas cargas de impacto vertical sobre los rieles, provocando su fractura.",
+ "causa_directa": "Sobrecarga mecánica provocada por las altas cargas de impacto vertical impuestas sobre los rieles de rodadura por el tren 6F95, causadas por los graves defectos planos en las ruedas del vagón NLU 29553.",
+ "causas_sistemicas": "Las condiciones de baja adherencia en el ramal de Meldon favorecieron la formación de cuñas de rueda; el estilo de conducción no se adaptó a las características específicas de la línea; no se realizó prueba de paso rodante a la salida del ramal de Meldon pese a una recomendación previa de Railtrack (2000) que nunca se incluyó en el Apéndice Seccional ni se comunicó a los operadores actuales; solo existía un detector de cargas de impacto en la ruta y estaba fuera de servicio; y el conocimiento de los problemas recurrentes de defectos planos no se difundió adecuadamente entre las partes implicadas.",
+ "recomendaciones": [
+  "DRC debería desarrollar e implementar medidas para mejorar el estado del carril en la línea de la cantera de Meldon, con el objetivo de minimizar la aparición de planos de rodadura.",
+  "FLHH debería desarrollar instrucciones de conducción específicamente para las operaciones actuales de los trenes de la cantera en la línea de ramal de Meldon, con el objetivo de minimizar el riesgo de planos de rodadura, incluyendo supervisión mediante descargas de OTMR.",
+  "FLHH debería garantizar que todos los trenes procedentes de la cantera de Meldon sean examinados mediante una prueba de paso a baja velocidad en el empalme de Coleford conforme a un procedimiento aprobado y robusto.",
+  "Network Rail debería garantizar que el requisito de una prueba de paso a baja velocidad en el empalme de Coleford quede reflejado en la documentación operativa formal como el Apéndice Seccional.",
+  "Network Rail debería evaluar los riesgos asociados a la ausencia de detectores de impacto de ruedas en la línea de Berks and Hants y los niveles de indisponibilidad operativa de los existentes en toda la red.",
+  "Network Rail, FLHH y DRC deberían establecer un sistema conjunto para alertarse mutuamente en caso de futuros incidentes de planos de rodadura en la línea de ramal de Meldon."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-01-05",
+ "titulo_erail": "Broken rails, 05/01/2006, Urchfont, Kennington (United Kingdom)",
+ "ubicacion_erail": "Urchfont, Kennington",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

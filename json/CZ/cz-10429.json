@@ -1,0 +1,45 @@
+{
+ "id": "cz-10429",
+ "pais": "CZ",
+ "erail_id": "CZ-10429",
+ "md_es": "md-es/CZ/2023/CZ-10429 - Final_report_Bozice_u_Znojma_P7118.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2379/2023/DI",
+ "titulo": "Colisión del tren regional Os 4505 con un camión en el paso a nivel P7118 con descarrilamiento en Božice u Znojma",
+ "fecha_suceso": "2023-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Božice u Znojma",
+  "provincia": null,
+  "pk": "7,491",
+  "linea": "Břeclav – Znojmo",
+  "texto": "Paso a nivel P7118, km 7,491, vía férrea de categoría regional"
+ },
+ "entidades": [
+  "Správa železnic",
+  "České dráhy"
+ ],
+ "resumen": "El 10 de julio de 2023 a las 6:21 h, el tren regional de pasajeros Os 4505 colisionó con un camión (combinación de vehículos) en el paso a nivel P7118 situado en la estación de Božice u Znojma, en la línea Břeclav – Znojmo. La colisión provocó el descarrilamiento del tren. El resultado fue de 3 heridos y daños materiales por un total de 24 251 764 Kč. La causa inmediata fue la entrada no autorizada del camión en el paso a nivel ignorando la señalización luminosa y acústica.",
+ "causa_directa": "Entrada no autorizada de la combinación de vehículos en el paso a nivel P7118 en el momento en que se aproximaba el tren Os 4505, causada por la actuación del conductor del camión, que no respetó la advertencia luminosa y acústica del dispositivo de enclavamiento del paso a nivel y no se cercioró de si podía entrar en el paso a nivel con seguridad.",
+ "causas_sistemicas": "No se detectó causa sistémica por parte de la Drážní inspekce. Como factor contribuyente se identificó la visibilidad reducida hacia la señal de advertencia del paso a nivel debido a la parada de otro camión en el arcén a 12,5 m del paso a nivel, combinado con la superación de la velocidad máxima permitida (unos 26 km/h) por el conductor del camión antes del paso a nivel.",
+ "recomendaciones": [
+  "Al Ayuntamiento de Znojmo, como autoridad administrativa de carreteras en materia de carreteras de tercera clase: completar la señalización vial en la carretera de clase III n.º 3975 que advierta a los conductores al girar a la izquierda sobre la aproximación al paso a nivel P7118, colocando al menos señales verticales A 31c «Placa de señal (80 m)» y A 29 «Paso a nivel con barreras» conforme a TP 169 y TP 65."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2023-07-10",
+ "titulo_erail": "Level crossing accident, 10/7/2023, Božice u Znojma station",
+ "ubicacion_erail": "Božice u Znojma station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.8232662,
+ "lng": 16.2877378,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Božice u Znojma",
+ "estacion": "Božice u Znojma"
+}

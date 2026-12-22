@@ -1,0 +1,53 @@
+{
+ "id": "uk-398",
+ "pais": "GB",
+ "erail_id": "UK-398",
+ "md_es": "md-es/UK/2007/Grosvenor_Bridge_13112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "19/2009",
+ "titulo": "Trabajador de vía atropellado por un tren en Grosvenor Bridge, London Victoria",
+ "fecha_suceso": "2007-11-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "London Victoria",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Grosvenor Bridge, al sur de la estación de London Victoria, línea rápida de Chatham en sentido descendente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Southeastern (London & South Eastern Railway Limited)"
+ ],
+ "resumen": "Un trabajador de vía que realizaba una inspección visual básica planificada fue atropellado por el tren de pasajeros 2A32 de Southeastern a las 14:00 del 13 de noviembre de 2007 en Grosvenor Bridge, al sur de London Victoria. El COSS se alejó de la vía bajo la protección de un vigía y cruzó hacia una vía adyacente por la que se aproximaba el tren, siendo golpeado por una herramienta que portaba otro miembro del equipo. Sufrió lesiones graves y se produjeron interrupciones generalizadas en los servicios de Southeastern y Eurostar.",
+ "causa_directa": "El Responsable de Seguridad del Emplazamiento (COSS) se alejó de la vía bajo la protección de un vigía y se dirigió hacia una vía adyacente por la que se aproximaba un tren.",
+ "causas_sistemicas": "El elevado nivel de tareas administrativas del Jefe de Sección de Vía limitó sus comprobaciones de las actividades básicas de inspección visual de la vía. Las estrechas relaciones laborales, la cultura y las bromas dentro del grupo de trabajo distraían del cumplimiento de las normas de seguridad. Posible falta de un método integral y documentado de supervisión local de los equipos de inspección de vía.",
+ "recomendaciones": [
+  "Responsabilidad de los individuos para asegurar que reciben instrucciones de seguridad adecuadas",
+  "Dotación de sistemas de aviso automático",
+  "Uso de cascos de seguridad durante la inspección de la vía",
+  "Seguimiento de la eficacia de los procesos para confirmar el rendimiento de seguridad en el puesto de trabajo",
+  "Necesidad de definir un «tren en aproximación»",
+  "Necesidad de instrucciones claras sobre los sistemas seguros de trabajo cuando los trenes circulan por vías adyacentes",
+  "Corrección de las deficiencias en la documentación",
+  "Validación de los nuevos procesos utilizados para generar el COSS pack",
+  "Reinstrucción del personal adecuado sobre los peligros de espacio limitado como los existentes en el puente de Grosvenor"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2007-11-13",
+ "titulo_erail": "Accident to persons caused by RS in motion, 13/11/2007, Near London Victoria Station (United Kingdom)",
+ "ubicacion_erail": "Near London Victoria Station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4947328,
+ "lng": -0.1445802,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "London Victoria",
+ "estacion": "London Victoria"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fr-md-rapdomenepn18-vf-181006",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2006/RapDomenePN18_VF-181006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2006-010",
+ "titulo": "Colisión entre un convoy excepcional y un tren TER en el paso a nivel n.º 18 de Domène (Isère)",
+ "fecha_suceso": "2006-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Isère (38)",
+  "pk": null,
+  "linea": "Grenoble – Montmélian",
+  "texto": "Paso a nivel n.º 18, calle de l'Industrie, Domène"
+ },
+ "entidades": [
+  "SNCF",
+  "Van Der Vlist Speciaal"
+ ],
+ "resumen": "El 18 de octubre de 2006 a las 13:05, el tren TER n.º 885717 que circulaba por la línea Grenoble–Montmélian chocó contra un convoy excepcional que franqueaba el paso a nivel n.º 18 en Domène (38). El accidente no provocó víctimas, pero causó daños materiales importantes en la motriz del TER y en el remolque del convoy. La empresa encargada del transporte no respetó las obligaciones reglamentarias relativas al cruce de pasos a nivel, en particular la falta de información previa a la SNCF ni a las fuerzas del orden.",
+ "causa_directa": "Presencia de un convoy excepcional maniobrando en el terreno del paso a nivel cuando las vías estaban abiertas al régimen normal de circulación de trenes. La empresa transportista no respetó las obligaciones reglamentarias de contacto previo con la SNCF ni con las fuerzas del orden.",
+ "causas_sistemicas": "El incumplimiento de las obligaciones reglamentarias por parte de los transportistas excepcionales no se controla actualmente y las sanciones posibles son leves. No existe un procedimiento de seguimiento que permita verificar que el transportista ha adoptado las medidas preparatorias indicadas en el decreto de autorización individual.",
+ "recomendaciones": [
+  "R1 (DSCR): Estudiar y poner en marcha un refuerzo de las sanciones de las infracciones cometidas por las empresas de transportes excepcionales para disuadir el incumplimiento de las normas de seguridad.",
+  "R2 (DDE 38): Integrar en las prescripciones de la ficha sobre el cruce de Domène adjunta al decreto prefectoral la obligación para el transportista de poder justificar su contacto previo con la SNCF y la policía.",
+  "R3 (DSCR): Velar por que todos los servicios instructores integren en los decretos prefecturales de autorización individual la obligación para los transportistas de poder justificar sus contactos previos con las fuerzas del orden y los gestores de infraestructuras."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

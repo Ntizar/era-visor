@@ -1,0 +1,40 @@
+{
+ "id": "at-md-recommendations-10022011-en",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2011/Recommendations-10022011-EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente en paso a nivel, Salzburgo, 10/02/2011",
+ "fecha_suceso": "2011-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Salzburgo",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel"
+ },
+ "entidades": [],
+ "resumen": "Accidente ocurrido en un paso a nivel el 10 de febrero de 2011 en la región de Salzburgo. El suceso se vio favorecido por la presencia en la cabina de un informe de viaje obsoleto correspondiente al tren anterior (tren 3351), lo que generó confusión sobre la circulación real de los trenes. Además, se detectó que las velocidades permitidas fueron superadas hasta en 20 km/h.",
+ "causa_directa": "La causa directa fue un informe de viaje de un tren anterior (tren 3351) que aún permanecía en la cabina, lo que indujo a error al maquinista sobre la situación de tráfico.",
+ "causas_sistemicas": "Presencia de informes de viaje no válidos en la cabina; falta de información fiable y oportuna sobre la circulación de trenes a la estación que controla la sección de línea; ausencia de controles aleatorios de las velocidades permitidas; factores humanos influyentes en todas las operaciones.",
+ "recomendaciones": [
+  "Garantizar que los informes de viaje que ya no son válidos no permanezcan en la cabina, sino que se retiren de la locomotora/unidad como conjunto de documentos y se lleven a un punto designado para su archivo. Dirigida a: Gestor de infraestructura.",
+  "Garantizar que la estación que controla una sección de línea reciba información fiable sobre la circulación de los trenes con suficiente antelación. Dirigida a: Gestor de infraestructura.",
+  "Realizar controles aleatorios de las velocidades permitidas (por ejemplo, con cinemómetros). Dirigida a: Gestor de infraestructura y Gobernador de Salzburgo como autoridad ferroviaria.",
+  "Investigar si el evento debe ser revisado por otros gestores de infraestructura con prácticas operativas similares para formación en servicio y/o para su consideración dentro de su sistema de gestión de la seguridad. Dirigida a: Autoridad de seguridad ferroviaria."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-02-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

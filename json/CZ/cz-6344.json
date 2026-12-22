@@ -1,0 +1,45 @@
+{
+ "id": "cz-6344",
+ "pais": "CZ",
+ "erail_id": "CZ-6344",
+ "md_es": "md-es/CZ/2020/CZ-6344 - Investigation_Report_Kunovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2795/2020/DI",
+ "titulo": "Colisión del tren Sp 1765 con tractor y remolque cisterna y descarrilamiento en el paso a nivel P7961 de Kunovice",
+ "fecha_suceso": "2020-09-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Kunovice",
+  "provincia": null,
+  "pk": "100,674",
+  "linea": "Kunovice – Veselí nad Moravou",
+  "texto": "Paso a nivel P7961 en la estación de ferrocarril de Kunovice, vía férrea categoría regional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 18 de septiembre de 2020 a las 13:17 h, el tren regional de pasajeros Sp 1765 colisionó con un conjunto de vehículos (tractor con remolque cisterna) que entró no autorizado en el paso a nivel P7961 en la estación de Kunovice. Tras la colisión, el tren descarriló. El suceso dejó 5 heridos y daños por importe de 1 069 599 Kč. La causa inmediata fue la actuación imprudente del conductor del tractor, quien pese a detenerse ante la señal «¡Pare, ceda el paso!» desde un punto con visibilidad adecuada sobre la vía, no se cercioró de que podía cruzar con seguridad.",
+ "causa_directa": "Entrada no autorizada del conjunto de vehículos (tractor con remolque cisterna) en el paso a nivel P7961 en el momento en que se aproximaba el tren Sp 1765, causada por la actuación del conductor del tractor, que aunque detuvo el vehículo por orden de la señal «¡Pare, ceda el paso!» en un lugar con visibilidad adecuada sobre la vía, no actuó con especial precaución y no se cercioró de si podía cruzar el paso a nivel con seguridad.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Al Organismo Ferroviario (Drážní úřad): adoptar una medida propia encaminada a la realización lo más rápida posible del cambio en el modo de aseguramiento del paso a nivel P7961, principalmente debido a la perturbación de las longitudes de visibilidad para el vehículo rodado más lento por la estructura del puente en celosía, de modo que el paso a nivel quede asegurado mediante un dispositivo de aseguramiento luminoso complementado con barreras."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-09-18",
+ "titulo_erail": "Collision of the regional passenger train No. 1765 with a combination of vehicles\n(tractor with tank trailer) with consequent derailment at the level crossing\nNo. P7961 at Kunovice station",
+ "ubicacion_erail": "Kunovice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.0519083,
+ "lng": 17.470064,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kunovice",
+ "estacion": "Kunovice"
+}

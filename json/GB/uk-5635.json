@@ -1,0 +1,51 @@
+{
+ "id": "uk-5635",
+ "pais": "GB",
+ "erail_id": "UK-5635",
+ "md_es": "md-es/UK/2018/UK 02.03.2018 190325_R022019_Lewisham.md",
+ "modelo": "qwen4-max",
+ "expediente": "02/2019",
+ "titulo": "Descenso voluntario de pasajeros a vías abiertas y electrificadas en Lewisham, sureste de Londres",
+ "fecha_suceso": "2018-03-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Lewisham",
+  "provincia": "sureste de Londres",
+  "pk": null,
+  "linea": null,
+  "texto": "Vías junto a la estación de Lewisham; el tren 2M50 quedó detenido en una señal fuera de la estación, sobre una intersección clave, con líneas adyacentes abiertas al tráfico y tercer raíl bajo tensión"
+ },
+ "entidades": [
+  "Southeastern",
+  "Network Rail (Ruta Sudeste)",
+  "London and South East Railway Ltd",
+  "RSSB"
+ ],
+ "resumen": "Hacia las 18:41 del 2 de marzo de 2018, un pasajero bajó del tren 2M50 de Southeastern y se dirigió a la vía cerca de la estación de Lewisham cuando no era seguro hacerlo, con líneas adyacentes abiertas al tráfico y el tercer raíl eléctrico bajo tensión. El tren llevaba más de una hora detenido en una señal porque el tren precedente, el 2M48, tenía dificultades para captar corriente por la acumulación de hielo en el raíl de conducción; el bloqueo de intersecciones clave dejó inmovilizados otros ocho trenes. La energía de tracción se cortó en unos tres minutos tras el aviso del maquinista, pero mientras se completaba el aislamiento otros tres pasajeros bajaron del tren 2S54 y unos 30 más abandonaron el 2M50, algunos posiblemente con las líneas aún bajo tensión; en 45 minutos los pasajeros habían descendido de al menos dos trenes más. La naturaleza no controlada de los descensos retrasó la restitución de la tensión y los trenes quedaron varados unas cuatro horas y media, con condiciones muy difíciles para pasajeros y personal, aunque nadie resultó gravemente herido. Los servicios de emergencia acudieron y colaboraron en la gestión y recuperación del incidente.",
+ "causa_directa": "El descenso voluntario inicial se produjo por el tiempo que el tren había permanecido detenido en la señal: los pasajeros estaban cada vez más incómodos en vagones abarrotados y sin instalaciones sanitarias, y su motivación para abandonar el tren superó la eficacia de los incentivos para permanecer a bordo.",
+ "causas_sistemicas": "Las medidas antihielo previstas ante el alto riesgo anunciado resultaron ineficaces: los raíles de conducción del sureste de Londres no están calentados, el fluido antihielo se aplicó unas 19 horas antes y probablemente había dejado de ser eficaz, ningún tren circuló por la ruta durante 90 minutos por el horario especial y retrasos previos, y un gestor de operaciones móvil capacitado y equipado para deshacer el hielo no fue alertado durante 40 minutos. El enrutamiento del 2M50 directamente detrás del 2M48 lo situó más allá del punto de desvío a otro andén, y la aplicación de la regulación de funcionamiento permisivo de emergencia se retrasó porque el tren no se declaró varado a tiempo y la gestión de la interrupción meteorológica fue inadecuada. La situación no se reconoció con suficiente rapidez como incidente grave, con comunicación informal por canales inadecuados, presentación deficiente de información operativa clave y procesos de gestión de incidentes mal definidos.",
+ "recomendaciones": [
+  "Network Rail (Ruta Sudeste) y Southeastern: revisión integral conjunta de la preparación estacional invernal para maximizar la resiliencia operativa y minimizar trenes varados, evaluando calentamiento del raíl de conductor, trenes deshieladores, criterios de uso según criticidad de ubicaciones, estrategia de rutas clave y enrutamiento que evite bloquear enlaces clave, e implementar los cambios beneficiosos.",
+  "Network Rail (Ruta Sudeste) y Southeastern, junto con RSSB: proporcionar instrucciones y orientación al personal de operaciones sobre cuándo declarar un tren varado, en qué plazo y qué acciones adoptar, actualizando el Libro de Reglas cuando proceda.",
+  "Network Rail (Ruta Sudeste) y Southeastern: continuar la revisión conjunta de toma de decisiones, comunicaciones y manejo de información en el KICC, definiendo responsabilidades funcionales y líneas de comunicación con el personal de señalización y asegurando que la información crítica llegue a tiempo al rol responsable.",
+  "Southeastern, en consulta con Network Rail (Ruta Sudeste): revisar disposiciones y recursos para asistir a las tripulaciones de tren fuera de los andenes, garantizando personal suficiente, formado y competente para acceder a la vía y apoyar evacuaciones controladas, aclarando cuándo y cómo se despliega.",
+  "Southeastern, en consulta con Network Rail (Ruta Sudeste): revisar la adecuación de sistemas e instalaciones de cada tipo de tren (aseos, calefacción, ventilación, información al pasajero, alimentos y bebidas) y la preparación estacional para atender las necesidades esenciales de los pasajeros retenidos a bordo durante eventos meteorológicos extremos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La RAIB centró la investigación en los descensos voluntarios iniciales inseguros; la gestión y recuperación del incidente se describen de forma general sin examen detallado. Se identifican además dos lecciones aprendidas sobre la aplicación oportuna y la competencia en las reglas de señalización de emergencia (funcionamiento permisivo de emergencia, módulo TS2 apartado 3.4) y sobre el uso de protocolos apropiados en comunicaciones por voz, confirmando que se habla con el responsable correspondiente.",
+ "fecha": "2018-03-02",
+ "titulo_erail": "Accident to persons caused by RS in motion, 02-03-18, Lewisham (United Kingdom)",
+ "ubicacion_erail": "Lewisham",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.4655922,
+ "lng": -0.0130335,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lewisham",
+ "estacion": "Lewisham"
+}

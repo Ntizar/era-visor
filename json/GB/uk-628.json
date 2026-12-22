@@ -1,0 +1,48 @@
+{
+ "id": "uk-628",
+ "pais": "GB",
+ "erail_id": "UK-628",
+ "md_es": "md-es/UK/2008/090812_R212009_Basingstoke_19122008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21/2009",
+ "titulo": "Incidente con un contenedor high-cube que golpeó el techo del andén uno en la estación de Basingstoke",
+ "fecha_suceso": "2008-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Basingstoke",
+  "provincia": null,
+  "pk": null,
+  "linea": "London Waterloo – Southampton",
+  "texto": "Andén uno, vía Down Slow, aproximándose desde la bifurcación hacia Reading"
+ },
+ "entidades": [
+  "English Welsh & Scottish Railway (EWS)",
+  "DB Schenker",
+  "Network Rail"
+ ],
+ "resumen": "El 19 de diciembre de 2008, un contenedor de transporte cargado en el tren de mercancías 4O53, que circulaba desde Wakefield Europort hasta Eastleigh, golpeó el toldo del andén uno de la estación de Basingstoke mientras el tren pasaba a unos 40 km/h. El friso ornamental de madera del toldo resultó dañado a lo largo de 130 m y trozos de madera se dispersaron por el andén. No hubo heridos. El tren continuó unas 11 km más hasta detenerse, y tras una evaluación de Network Rail se trasladó a un lugar donde el contenedor pudo retirarse con seguridad.",
+ "causa_directa": "La combinación del contenedor high-cube y el tipo de vagón FIA en el que estaba cargado era demasiado alta para la ruta por la que circulaba el tren, y la esquina superior izquierda del contenedor golpeó el techo del andén.",
+ "causas_sistemicas": "El sistema de identificación de tipos de contenedores y combinaciones contenedor/vagón en las terminales era propenso al error humano: se registró información incorrecta sobre el contenedor, se cambió el código de tipo sin consultar con la terminal, el perfilímetro de Wakefield no estaba operativo, y faltaban galones negros/amarillos en el contenedor high-cube. Factores contribuyentes: visión restringida del conductor del apilador, método de inspección del tren desde una furgoneta, falta de supervisión del personal en la terminal de Wakefield, deficiente formación e inexperiencia del controlador que actuaba como consistor, y la naturaleza de los mensajes de advertencia del sistema ERIC.",
+ "recomendaciones": [
+  "DB Schenker debe llevar a cabo una revisión de las actividades en sus terminales e implantar sistemas para minimizar la incidencia de cargas fuera de perfil, abordando procedimientos de seguimiento del rendimiento, formación y evaluación del personal, métodos de verificación del perfil de los trenes, interfaces entre sistemas de gestión de tráfico de contenedores y procedimientos para procesar información relativa al tráfico de mercancías peligrosas.",
+  "DB Schenker debe examinar la viabilidad de revisar los procedimientos de almacenamiento y manipulación de contenedores en Wakefield Europort para reducir la probabilidad de confusión entre distintos tamaños de contenedores, e implantar los cambios pertinentes.",
+  "DB Schenker debe, en cooperación con otros usuarios del sistema según proceda, solicitar que el sistema ERIC sea revisado para resaltar los mensajes de alerta que puedan ser críticos para la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2008-12-19",
+ "titulo_erail": "Trains collision with an obstacle, 19/12/2008, Out of gauge load being conveyed between Wakefield (Yorkshire) and Wallers Ash (near Micheldever, Hampshire)struck edge of platform canopy in Basingstoke (Hampshire) (United Kingdom)",
+ "ubicacion_erail": "Out of gauge load being conveyed between Wakefield (Yorkshire) and Wallers Ash (near Micheldever, Hampshire)struck edge of platform canopy in Basingstoke (Hampshire)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 51.2684238,
+ "lng": -1.0885594,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Basingstoke",
+ "estacion": "Basingstoke"
+}

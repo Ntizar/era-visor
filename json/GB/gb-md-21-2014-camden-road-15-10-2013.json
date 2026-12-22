@@ -1,0 +1,47 @@
+{
+ "id": "gb-md-21-2014-camden-road-15-10-2013",
+ "pais": "GB",
+ "erail_id": null,
+ "md_es": "md-es/UK/2013/21_2014_Camden_Road 15.10.2013.md",
+ "modelo": "qwen4-max",
+ "expediente": "21/2014",
+ "titulo": "Descarrilamiento de tren de mercancías en Primrose Hill / Camden Road West Junction, Londres",
+ "fecha_suceso": "2013-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Primrose Hill",
+  "provincia": "Londres (noroeste)",
+  "pk": null,
+  "linea": "North London Line (Camden Junction – Camden Road West Junction)",
+  "texto": "Acceso al emplazamiento de la antigua estación de Primrose Hill, curva a la izquierda de radio ~190 m, 220 yardas (200 m) en el lado LNW(S) del límite de Ruta; línea Up de North London"
+ },
+ "entidades": [
+  "Network Rail",
+  "Freightliner",
+  "Beaver Metals",
+  "GB Railfreight",
+  "RSSB"
+ ],
+ "resumen": "Aproximadamente a las 02:40 horas del 15 de octubre de 2013, el tren intermodal de Freightliner 4L77 de las 23:03 desde Birmingham Lawley Street a Felixstowe descarriló cerca de la antigua estación de Primrose Hill, en el noroeste de Londres. El bogie trasero del quinto vagón (FEA(E) n.º 641063) descarriló por ascenso de pestaña en una curva de vía sencilla y circuló así unos 900 metros hasta Camden Road West Junction, donde también descarriló el bogie delantero y un contenedor vacío de 40 pies cayó del vagón dañando la catenaria. No hubo heridos, pero se produjeron daños en la vía, el equipo de electrificación, un muro de viaducto, el vagón y los contenedores. Las líneas Up y Down de North London permanecieron cerradas seis días. El vagón llevaba un contenedor de 20 pies con chatarra de unas 29 toneladas delante y un contenedor vacío de 40 pies detrás.",
+ "causa_directa": "Combinación de la geometría y el estado de la vía (defecto de alabeo de 15,3 mm estático / 16,5 mm dinámico sobre 3 m y alabeo contrario de 43 mm entre bogies separados 14 m) con la carga asimétrica longitudinal y lateral del vagón, que redujo la carga sobre la rueda delantera derecha del bogie trasero y permitió el ascenso de pestaña y el descarrilamiento.",
+ "causas_sistemicas": "Las normas de mantenimiento de Network Rail permiten la existencia temporal de alabeos de vía que hacen vulnerables a los vagones FEA cargados desigualmente, y no se mide rutinariamente el alabeo en bases superiores a 5 metros; falta de directrices para cuando los vehículos registradores de vía no realizan las mediciones previstas; ausencia de definición y transferencia de la «norma histórica» entre tipos de vagón y falta de claridad en los requisitos de diseño y aceptación de vagones de mercancías; antecedentes similares no aprovechados (Duddeston Junction, 10 de agosto de 2007); alta rotación del personal responsable durante reorganizaciones.",
+ "recomendaciones": [
+  "Network Rail: proporcionar directrices a los responsables del mantenimiento de la vía sobre las acciones a adoptar cuando las mediciones de los vehículos registradores de vía no se realicen según lo previsto.",
+  "Industria ferroviaria (evaluación intersectorial): considerar los factores que contribuyen al descarrilamiento de vagones portacontenedores cargados de forma irregular y el riesgo asociado, evaluando la conveniencia de medidas adicionales de mitigación.",
+  "RSSB: aclarar los requisitos para el diseño y la aceptación de vagones de mercancías.",
+  "Punto de aprendizaje: Network Rail debería prestar especial atención a las posibles consecuencias de una alta rotación del personal responsable durante las reorganizaciones.",
+  "Consejo de Seguridad Urgente (06/11/2013) a operadores y propietarios de vagones FEA: reevaluar el riesgo de descarrilamiento por carga desequilibrada y considerar restricciones al peso máximo de un contenedor de 20 pies transportado junto a uno de 40 pies vacío o poco cargado, u otras restricciones para mitigar cargas excesivamente desequilibradas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe publicado por la RAIB en octubre de 2014; número de informe de incidente 690. Velocidad aproximada en el punto de descarrilamiento 17 mph (27 km/h), con límite de 15 mph (24 km/h) en la zona.",
+ "fecha": "2013-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

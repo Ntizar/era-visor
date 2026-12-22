@@ -1,0 +1,46 @@
+{
+ "id": "fr-md-rapportbarchetta-211107",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2007/RapportBarchetta-211107.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2007-016",
+ "titulo": "Colisión ferroviaria entre dos trenes en el EPL de Barchetta, línea Bastia-Ajaccio (Córcega)",
+ "fecha_suceso": "2007-11-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Barchetta",
+  "provincia": "Córcega",
+  "pk": "29,587",
+  "linea": "Bastia–Ajaccio",
+  "texto": "Establecimiento de Plena Línea (EPL) de Barchetta, tramo Casamozza–Ponte Nuovo, PK 29,587"
+ },
+ "entidades": [
+  "CFC (Chemins de Fer Corses / Establecimiento SNCF de Córcega)"
+ ],
+ "resumen": "El 21 de noviembre de 2007 se produjo la colisión entre dos trenes de viajeros (tren n.º 2 y tren n.º 3) en el Establecimiento de Plena Línea (EPL) de Barchetta, en la línea Bastia-Ajaccio. El tren n.º 2 no respetó la señal de parada prescrita en el EPL de Barchetta, donde debía esperar el cruce con el tren n.º 3, colisionando con este último. El olvido del maquinista del tren n.º 2 pudo verse favorecido por una conversación con el jefe de tren a la llegada y por la posición poco visible del boletín rojo de órdenes en el panel del maquinista. Se produjeron heridas tanto en el personal como en los pasajeros.",
+ "causa_directa": "Error humano: el olvido de respetar la señal de parada prescrita en el EPL de Barchetta por el maquinista del tren n.º 2, sumado a la falta de corrección de este olvido por parte del jefe de tren.",
+ "causas_sistemicas": "Conversación entre maquinista y jefe de tren a la llegada a Barchetta que distrajo al maquinista; posición poco visible del boletín rojo en el panel del maquinista; falta de seguimiento de los boletines de órdenes entregados; ausencia de un documento que defina las modalidades de llevanza del diario de tren; equipamiento interior de los vehículos potencialmente agresivo en caso de impacto.",
+ "recomendaciones": [
+  "R1 (CFC): Examinar la posibilidad de prohibir todo cruce de trenes en un EPL o limitar estrictamente los EPL en los que se autorizarían retrasos de cruces; examinar la transformación de estos EPL en estación temporal.",
+  "R2 (CFC): Imponer al jefe de tren que se mantenga en un lugar de la composición que no le permita perturbar la atención del maquinista, en particular a la llegada de estaciones, EPL o paradas.",
+  "R3 (CFC): Llevar a cabo una reflexión sobre la mejor posición del boletín de órdenes para que el maquinista no lo pierda de vista.",
+  "R4 (CFC): Preparar y poner en marcha un documento que defina estrictamente la manera de llevar un diario de tren, en particular la obligación de llevarlo en tiempo real.",
+  "R5 (CFC): Poner en estudio la implantación de un sistema que recuerde el cruce previsto en un EPL como complemento de la normativa actual.",
+  "R6 (CFC): Mejorar la fijación de los extintores, en particular los de 9 kg de agua pulverizada, y disponerlos a una altura inferior a un metro fuera de los recorridos.",
+  "R7 (CFC): Estudiar la mejora de la fijación de los asientos y su ergonomía para reducir la agresividad durante impactos; examinar también la posibilidad de hacer menos agresivas las barras del equipamiento interior.",
+  "R8 (CFC): Establecer una organización de seguimiento de todas las operaciones excepcionales de seguridad realizadas por un maquinista durante su jornada laboral."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-11-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

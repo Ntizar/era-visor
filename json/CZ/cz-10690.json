@@ -1,0 +1,43 @@
+{
+ "id": "cz-10690",
+ "pais": "CZ",
+ "erail_id": "CZ-10690",
+ "md_es": "md-es/CZ/2025/cz-10690 - 260430_final_report_drahotuse_250605.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-794/2025/DI",
+ "titulo": "Circulación no autorizada del tren de mercancías Nex 49802 más allá de la señal principal (de salida) S4 en Drahotuše",
+ "fecha_suceso": "2025-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Drahotuše",
+  "provincia": null,
+  "pk": "207,387",
+  "linea": "Bohumín – Prosenice",
+  "texto": "Vía férrea categoría nacional, señal principal (de salida) S4 de la estación de Drahotuše, pk 207,387"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Rail Cargo Carrier - Czech Republic s.r.o."
+ ],
+ "resumen": "El 5 de junio de 2025 a las 19:37 h, el tren de mercancías Nex 49802 circuló más allá de la señal principal (de salida) S4 de la estación de Drahotuše, que indicaba «Alto». El maquinista no percibió la luz superior (amarilla) de la señal principal (de entrada) 2S, que indicaba «Velocidad 80 km/h y aviso», preanunciando la señal «Alto» siguiente. No hubo daños personales; el daño material total fue de 20 650 Kč.",
+ "causa_directa": "No detención del tren Nex 49802 ante la señal «Alto» indicada por la señal principal (de salida) S4 de la estación de Drahotuše, en relación con la no percepción de la indicación expresada por la luz superior (luz amarilla) de la señal «Velocidad 80 km/h y aviso» indicada por la señal principal (de entrada) 2S de dicha estación, con el resultado de no atenerse a la indicación que preanunciaba la señal «Alto» en la señal principal siguiente.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-06-05",
+ "titulo_erail": "Unauthorized movement (SPAD), 05-06-25, Drahotuše station (Czech Republic)",
+ "ubicacion_erail": "Drahotuše station, the main (departure) signal device S4, km 207,387",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.552167,
+ "lng": 17.6813718,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Drahotuše",
+ "estacion": "Drahotuše"
+}

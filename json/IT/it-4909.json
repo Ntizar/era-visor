@@ -1,0 +1,52 @@
+{
+ "id": "it-4909",
+ "pais": "IT",
+ "erail_id": "IT-4909",
+ "md_es": "md-es/IT/2015/IT 16.02.2015 Final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión en la estación de Rubiera entre el tren regional R11419 de Trenitalia y vagones plataforma desviados a la línea",
+ "fecha_suceso": "2015-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rubiera",
+  "provincia": null,
+  "pk": null,
+  "linea": "Piacenza — Bolonia",
+  "texto": "Estación de Rubiera, vía del enlace Terminal Rubiera"
+ },
+ "entidades": [
+  "Trenitalia",
+  "Rete Ferroviaria Italiana (RFI)",
+  "Terminal Rubiera S.r.l.",
+  "Dinazzano Po"
+ ],
+ "resumen": "El 16 de febrero de 2015 se produjo una colisión en la estación de Rubiera, en la línea Piacenza–Bolonia, entre el tren regional R11419 operado por Trenitalia y unos vagones plataforma vacíos que habían sido desviados desde la vía del enlace «Terminal Rubiera» hacia la línea principal. El impacto provocó el descarrilamiento del vehículo semipiloto y del primer eje del segundo vehículo del tren R11419. Los vagones provenían de la terminal privada Terminal Rubiera S.r.l., conectada a la red RFI mediante un raccordamento.",
+ "causa_directa": "Movimiento indebido de vagones plataforma vacíos estacionados en las vías del raccordamento de la Terminal Rubiera, que fueron desviados a la línea principal y colisionaron con el tren regional R11419 en marcha.",
+ "causas_sistemicas": "Vulnerabilidad en el marco normativo relativo a las derivaciones ferroviarias, con responsabilidades de control y mantenimiento de la seguridad no atribuidas de manera unívoca a un sujeto único claramente identificado. Deficiencias en los procedimientos de inmovilización de vehículos estacionados en vías dentro de conexiones privadas. Falta de intensificación en las actividades de verificación del cumplimiento de pliegos técnicos en la interfaz entre infraestructuras ferroviarias.",
+ "recomendaciones": [
+  "Al Ministerio de Infraestructuras y Transportes (Dirección General de Transporte e Infraestructuras Ferroviarias y Dirección General de Sistemas de Transporte con Instalaciones Fijas), a la ANSF y al Gestor de la Infraestructura: establecer una mesa conjunta para modificar el marco normativo sobre derivaciones ferroviarias, atribuyendo las responsabilidades de seguridad a un sujeto único claramente identificado y vigilado.",
+  "A la ANSF: exigir a las Empresas Ferroviarias mejor actividad de instrucción y formación del Personal de Maniobras, con verificaciones de comprensión normativa tras actualizaciones y verificaciones periódicas de mantenimiento de competencias.",
+  "A las Empresas Ferroviarias: definir mediante Disposiciones de Explotación específicas las modalidades de estacionamiento correcto y eficaz de vehículos en espera en vías dentro de conexiones, incluidos procedimientos de gestión de dispositivos de inmovilización (soportes de freno de rueda) y medidas contra su retirada indebida.",
+  "A las Empresas Ferroviarias: intensificar la verificación del cumplimiento de pliegos técnicos en la interfaz entre ILFF., con especial atención a la adjudicación de actividades de inmovilización de vehículos y auditorías sobre gestión y retirada de soportes de freno de rueda.",
+  "Al Gestor de la Infraestructura: intensificar el seguimiento de las actividades de seguridad en las conexiones, también mediante instalación de sistemas de videovigilancia a cargo de las Sociedades conectadas.",
+  "Al Gestor de la Infraestructura: reevaluar y actualizar el análisis de riesgos derivados de la actividad de terceros, incluyendo movimientos indebidos de vehículos, e identificar soluciones de mitigación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-16",
+ "titulo_erail": "Trains collision, 16-02-15, Rubiera (Italy)",
+ "ubicacion_erail": "Rubiera",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 44.6561977,
+ "lng": 10.7802197,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rubiera",
+ "estacion": "Rubiera"
+}

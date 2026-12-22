@@ -1,0 +1,40 @@
+{
+ "id": "es-md-id-151006-150107-sfeliu-es-24",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2006/ID-151006-150107-SFELIU_ES-24.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0037/2006",
+ "titulo": "Arrollamiento de peatón en paso a nivel de San Feliu de Llobregat (Barcelona) por tren de Cercanías",
+ "fecha_suceso": "2006-10-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "San Feliu de Llobregat",
+  "provincia": "Barcelona",
+  "pk": "88,906",
+  "linea": "240 Tarragona-Barcelona-Francia",
+  "texto": "Paso a nivel peatonal de clase C en intersección con el Paseo de Vilardaba, municipio de San Feliu de Llobregat, vía II, sentido Martorell-Tarrasa"
+ },
+ "entidades": [
+  "ADIF",
+  "Renfe Operadora"
+ ],
+ "resumen": "Una mujer de 85 años fue arrollada y fallecida al cruzar las vías en un paso a nivel peatonal de clase C sito en el PK 88,906 de la línea 240 Tarragona-Barcelona-Francia, en San Feliu de Llobregat. El tren de Cercanías nº18316, procedente de Martorell con destino Tarrasa, circulaba a 89 km/h cuando la víctima cruzaba de izquierda a derecha, haciendo caso omiso a las señales luminosas peatonales y al silbato del tren. El suceso provocó retrasos acumulados de 104 minutos con 17 trenes afectados.",
+ "causa_directa": "La víctima se dispuso a cruzar las vías del paso a nivel haciendo caso omiso a la indicación de las señales luminosas peatonales que indicaban la prohibición de pasar, estando las barreras abatidas por el paso del tren nº18316.",
+ "causas_sistemicas": "En el mismo paso a nivel se había producido previamente un accidente grave (expediente 0023/06) con fecha 20.05.06 y con las mismas características. Se encuentra en fase de proyecto la supresión del paso a nivel mediante soterramiento de la línea.",
+ "recomendaciones": [
+  "Sensibilizar a la población en el correcto uso de las zonas de paso."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

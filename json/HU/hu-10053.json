@@ -1,0 +1,43 @@
+{
+ "id": "hu-10053",
+ "pais": "HU",
+ "erail_id": "HU-10053",
+ "md_es": "md-es/HU/2020/HU-10053_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0283-5",
+ "titulo": "Paso de señal en la estación de Vác: tren 32228 pasó señal individual de salida V3a en posición «¡Alto!»",
+ "fecha_suceso": "2020-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Vác",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Vác, vía III.b, señal individual de salida V3a"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Vasúti Személyszállító Zártkörűen Működő Részvénytársaság"
+ ],
+ "resumen": "El 15 de marzo de 2020 en la estación de Vác, el tren n.º 32228 que partía de la vía III.b fue autorizado a salir por el agente de tráfico exterior sin que se hubiera establecido correctamente la ruta. El jefe de tráfico responsable estableció la ruta para el tren contigua y abandonó su puesto sin verificar la constitución efectiva de la ruta. El maquinista puso el tren en marcha tras la autorización errónea y pasó sin autorización el señal individual de salida V3a en posición «¡Alto!», deteniéndose finalmente en el desvío n.º 17.",
+ "causa_directa": "El jefe de tráfico responsable estableció la ruta para el tren equivocado y dio instrucciones de autorización sin comprobar la constitución efectiva de la ruta; el agente de tráfico exterior autorizó la salida sin observar los señales; el maquinista arrancó sin observar las indicaciones de las señales correspondientes a su tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Vb no emitió recomendación de seguridad al considerar que estos casos pueden evitarse mediante el cumplimiento de las normas F.1 y F.2 y la atención razonablemente exigible a la tripulación. La Vb no identificó factores de nivel sistémico. Se menciona un suceso similar anterior en Tatabánya (28/07/2018, expediente 2018-0904-5).",
+ "fecha": "2020-03-15",
+ "titulo_erail": "Spad, 15-03-20, Vác Station, Hungary",
+ "ubicacion_erail": "Vác Station, Hungary",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7827191,
+ "lng": 19.1330097,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vác",
+ "estacion": "Vác"
+}

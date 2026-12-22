@@ -1,0 +1,49 @@
+{
+ "id": "no-1065",
+ "pais": "NO",
+ "erail_id": "NO-1065",
+ "md_es": "md-es/NO/2010/Raport_final_Slemdal_19092010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2011/07",
+ "titulo": "Máquina de balasto Plasser & Theurer 9254 se desplazó sin conductor desde la estación de metro de Slemdal (Holmenkollbanen)",
+ "fecha_suceso": "2010-09-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Slemdal",
+  "provincia": null,
+  "pk": null,
+  "linea": "Holmenkollbanen",
+  "texto": "Estación de metro de Slemdal, dirección Majorstuen, paso a nivel de Slemdalsveien"
+ },
+ "entidades": [
+  "Strukton Rail AS",
+  "Oslo T-banedrift AS",
+  "Kollektivtransportproduksjon AS",
+  "Statens jernbanetilsyn",
+  "Jernbaneverket",
+  "Ruter As"
+ ],
+ "resumen": "El 19 de septiembre de 2010, una máquina de compactación de balasto Plasser & Theurer tipo 08-275/4 ZW nº 9254 operada por Strukton Rail AS comenzó a rodar sin conductor desde la estación de metro de Slemdal en dirección a Majorstuen. La máquina atravesó una valla de jardinería en el paso a nivel y quedó encajada tras chocar contra otra barrera al final del cruce. El freno de estacionamiento no se activó durante el estacionamiento previo y las señales y pasos a nivel estaban desactivados por obras de renovación de la línea.",
+ "causa_directa": "Los dos operadores olvidaron activar el freno de estacionamiento y los topes no quedaron bloqueados porque la máquina se condujo encima de ellos. El freno de aire comprimido habitual pierde efectividad tras 6-12 horas. Una conversación telefónica acalorada provocó que ambos conductores se encontraran en la cabina delantera, impidiendo la correcta ejecución de los procedimientos de estacionamiento.",
+ "causas_sistemicas": "La actividad de construcción fue definida por Oslo T-banedrift AS como fuera del permiso de explotación, lo que excluyó los requisitos y supervisión correspondientes. La compleja organización del transporte colectivo en Oslo dificultó la asignación clara de responsabilidades. KTP no detectó deficiencias en la gestión de seguridad y salud de Strukton Rail AS antes de adjudicarle el contrato. Las barreras entre la zona de construcción y la vía en servicio eran insuficientes y no se supervisó adecuadamente.",
+ "recomendaciones": [
+  "Recomendación JB 2011/12T: La Comisión recomienda a la Autoridad Ferroviaria Noruega (Statens jernbanetilsyn) que aclare qué queda incluido en la normativa relativa a las zonas de construcción y otras actividades similares."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-09-19",
+ "titulo_erail": "Runaway, 19/09/2010, Slemdal level crossing - Oslo (Norway)",
+ "ubicacion_erail": "Slemdal level crossing - Oslo",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9509017,
+ "lng": 10.6943596,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Slemdal",
+ "estacion": "Slemdal"
+}

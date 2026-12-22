@@ -1,0 +1,41 @@
+{
+ "id": "hu-md-2017-1372-5-zj-alairva-26-10-17-lakitelek-kecskem-t",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-1372-5_ZJ_alairva 26-10-17, Lakitelek - Kecskemét.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-1372-5",
+ "titulo": "Colisión entre vehículo y tren regional en paso a nivel AS239 entre Lakitelek y Kecskemét (Hungría)",
+ "fecha_suceso": "2017-10-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Lakitelek – Kecskemét",
+  "texto": "Paso a nivel AS239 protegido con barrera lumínica, entre las estaciones de Lakitelek y Kecskemét, cerca de la parada de Szikra"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-Start Zrt."
+ ],
+ "resumen": "Un vehículo ligero de carga chocó contra el lateral del tren de motor 95 55 1416 028-7 que circulaba con el tren n.º 37116 entre las estaciones de Lakitelek y Kecskemét, en el paso a nivel AS239 protegido con barrera lumínica. Aproximadamente 1,5 minutos antes del accidente, la barrera lumínica sufrió una avería técnica y quedó a oscuras hacia la carretera, sin emitir señalización roja ni blanca. El conductor del vehículo, no viendo señal roja, entró en el paso a nivel sin asegurarse de la aproximación de un tren. El conductor del vehículo sufrió heridas leves y ambos vehículos resultaron dañados.",
+ "causa_directa": "La barrera lumínica entró en estado de avería por fallo técnico y quedó a oscuras hacia la carretera, sin extensión de rojo. El conductor del vehículo entró en el paso a nivel pese a la oscuridad de la barrera, sin comprobar si se aproximaba un tren. Además, el responsable del servicio de tráfico no informó al maquinista de la avería, por lo que este no redujo la velocidad.",
+ "causas_sistemicas": "Las normas de tráfico vigentes no regulan la notificación a los maquinistas cuando se produce la avería de una barrera lumínica en línea abierta y hay trenes en el intervalo entre estaciones. La regulación actual considera la barrera utilizable aunque no cumpla su función y no contempla canales de comunicación para informar al maquinista. La visibilidad de los ópticos blancos de las barreras lumínicas es débil, lo que puede generar percepción errónea en los conductores.",
+ "recomendaciones": [
+  "Modificación de los procedimientos a seguir en caso de estado de avería de los pasos a nivel en línea abierta.",
+  "Modificación de la configuración técnica de los pasos a nivel no controlados por señalización."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-10-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "at-0077",
+ "pais": "AT",
+ "erail_id": "AT-0077",
+ "md_es": "md-es/AT/2011/29.09.2011_Entgleisung_Z64203_zwischen_Lst_Staatz_u.Bf_Enzersdorf_b.Staatz.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.261-IV/BAV/UUB/SCH/2011",
+ "titulo": "Descarrilamiento del tren 64203 entre el Puesto de paso Staatz y la Estación de Enzersdorf bei Staatz (Austria)",
+ "fecha_suceso": "2011-09-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Enzersdorf bei Staatz",
+  "provincia": null,
+  "pk": "74,100",
+  "linea": "11601",
+  "texto": "Entre el Puesto de paso Staatz y la Estación de Enzersdorf bei Staatz, km 74,100"
+ },
+ "entidades": [
+  "Ferrocarriles Federales Austriacos (ÖBB)"
+ ],
+ "resumen": "El 29 de septiembre de 2011, el tren de mercancías Z 64203 descarriló a 100 km/h en una curva de radio 545 m entre el Puesto de paso Staatz y la estación de Enzersdorf bei Staatz, en la línea 11601 operada por ÖBB. El descarrilamiento se produjo un día después de que la vía hubiera sido reparada manualmente con apisonadora Wacker tras detectarse un estado irregular, y liberada a vmax=100 km/h. El informe concluye que no se corrigieron todos los defectos de geometría de la vía durante los trabajos de mantenimiento del 28 de septiembre.",
+ "causa_directa": "Un defecto de geometría de la vía que no fue detectado durante los trabajos de mantenimiento del 28 de septiembre de 2011, con una probabilidad cercana a la certeza.",
+ "causas_sistemicas": "Durante los trabajos de mantenimiento con apisonadora Wacker no se corrigieron todos los defectos de geometría de la vía. La medición manual posterior no detectó los defectos y se procedió a liberar la vía aumentando la velocidad permitida de 30 km/h a 100 km/h sin verificación mediante dispositivo de medición mecanizado.",
+ "recomendaciones": [
+  "Garantizar que, tras los trabajos de mantenimiento mediante dispositivo de medición mecanizado (p. ej., coche de medición), se verifique la geometría de la vía y se libere posteriormente. Dirigida a: IM (gestor de infraestructura). A-2012/062.",
+  "Verificar que, si no es posible realizar una medición mediante dispositivo de medición mecanizado, la liberación solo pueda realizarse con una velocidad restringida. Dirigida a: IM (gestor de infraestructura). A-2012/063.",
+  "Garantizar que la desviación respecto al valor nominal de las fuerzas verticales de rueda también de los vagones de mercancías vacíos se establezca en una norma. Dirigida a: VK. A-2012/064.",
+  "Verificar si, hasta la entrada en vigor de una norma europea para el punto 12.5, esto debe ser regulado entretanto por el gestor de infraestructura. Dirigida a: IM. A-2012/064.",
+  "Garantizar que se corrija la EN 13775-4; si se cumplen las disposiciones según el método de medición 27 de la EN 13775-4, los platos de muelle pueden quedar asentados y los amortiguadores de fricción (tipo Lenoir) quedan inoperantes. Dirigida a: BMVIT (ÖNORM). A-2012/065."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-09-29",
+ "titulo_erail": "Train derailment, 2011-09-29, Derailment freight train 64203 in km 74,100 between the station Staatz and the station Enzersdorf bei Staatz (Austria)",
+ "ubicacion_erail": "Derailment freight train 64203 in km 74,100 between the station Staatz and the station Enzersdorf bei Staatz",
+ "n_recomendaciones_erail": 8,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.6728275,
+ "lng": 16.5108886,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Enzersdorf bei Staatz",
+ "estacion": "Enzersdorf bei Staatz"
+}

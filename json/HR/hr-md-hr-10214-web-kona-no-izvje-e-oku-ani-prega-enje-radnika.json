@@ -1,0 +1,41 @@
+{
+ "id": "hr-md-hr-10214-web-kona-no-izvje-e-oku-ani-prega-enje-radnika",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2022/HR-10214 - web KONAČNO izvješće Okučani pregaženje radnika.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/5-26",
+ "titulo": "Accidente grave con atropellamiento de un guarda de vía entre las estaciones de Novska y Okučani, 28.03.2022",
+ "fecha_suceso": "2022-03-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Croacia",
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones de Novska y Okučani, vía izquierda"
+ },
+ "entidades": [
+  "HŽI",
+  "HŽ Cargo"
+ ],
+ "resumen": "El 28 de marzo de 2022, un guarda de vía (guardabarreras/patrullero) fue atropelado y falleció por el tren número 2011 mientras se encontraba dentro de la vía izquierda entre las estaciones de Novska y Okučani. El trabajador, con más de 20 años de experiencia en el puesto, no observó ni escuchó la aproximación del tren debido a una disminución de la atención y la concentración. El accidente se clasifica como accidente grave con fallecimiento de un trabajador de la empresa contratista.",
+ "causa_directa": "El guarda de vía se encontraba dentro de la vía izquierda, no tuvo en cuenta el riesgo de permanecer en esa posición, ni observó ni escuchó el tren que se aproximaba, y debido a la disminución de la atención y la concentración no fue consciente de la situación peligrosa de aproximación del tren número 2011.",
+ "causas_sistemicas": "La mayoría de los factores están relacionados con la actuación humana. Es necesario mejorar el sistema de gestión de la seguridad del gestor de infraestructura, introducir y supervisar medidas de seguridad para la realización segura del trabajo del guarda de vía en línea abierta, e identificar y evaluar los riesgos derivados de factores humanos y organizativos (reducción de la atención y conciencia, carga de trabajo, descripción del puesto). El trabajo de guarda de vía es extremadamente difícil, peligroso y exigente, realizándose el 95% en el terreno de forma individual.",
+ "recomendaciones": [
+  "AIN/06-SR-09/2023: Al gestor de infraestructura HŽI debería mejorar su sistema de gestión de la seguridad mediante la introducción y seguimiento de medidas de seguridad para la ejecución segura del trabajo de los guardas de vía en vía abierta, e identificar y evaluar los riesgos derivados de factores humanos y organizativos (atención reducida, carga de trabajo, descripción del puesto). Destinatario: Agencia de Seguridad del Transporte Ferroviario.",
+  "AIN/06-SR-10/2023: Al gestor de infraestructura HŽI debería incluir en el contenido complementario de la formación periódica para los guardas de vía una mayor atención al análisis de todos los riesgos del trabajo en vía abierta. Destinatario: Agencia de Seguridad del Transporte Ferroviario."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2022-03-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "cz-md-cz-26-05-2016-zz-jihlava",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2016/CZ 26.05.2016 ZZ Jihlava.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1660/2016/DI",
+ "titulo": "Descarrilamiento de 2 vehículos del tren de mercancías Pn 62800 entre las estaciones de Dobronín y Jihlava, República Checa",
+ "fecha_suceso": "2016-05-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dobronín",
+  "provincia": null,
+  "pk": "201,433",
+  "linea": "701A Veselí nad Lužnicí – Havlíčkův Brod",
+  "texto": "Vía ferroviaria de ámbito nacional entre las estaciones de Dobronín y Jihlava, pk 201,433"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty (SŽDC)",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 26 de mayo de 2016, el tren de mercancías Pn 62800 descarriló entre las estaciones de Dobronín y Jihlava debido a la avería técnica del último vagón remolcado tipo Uacs n.º 84 54 930 7158-1. Se produjo un bloqueo del rodamiento del eje del primer eje del bogie delantero derecho, con la consiguiente rotura del bulón del eje y destrucción de la caja de rodamientos, arrastrando también al penúltimo vagón. Los dos vehículos recorrieron aproximadamente 1 794 m en estado de descarrilamiento, causando daños por 18 083 000 Kč sin consecuencias personales.",
+ "causa_directa": "Avería técnica del vehículo ferroviario remolcado tipo Uacs n.º 84 54 930 7158-1: bloqueo del rodamiento del eje del primer eje del bogie delantero derecho, torsión posterior del eje y destrucción de la carcasa del rodamiento.",
+ "causas_sistemicas": "Lubricación insuficiente del rodamiento PLC 410-13 del primer eje del bogie delantero del vagón. Además, se detectó que el vagón tenía el registro suspendido por no haber comunicado el propietario ni el sujeto responsable del mantenimiento, y fue incluido en el tren incumpliendo la normativa europea aplicable.",
+ "recomendaciones": [
+  "Al Drážní úřad (Órgano Ferroviario): adoptar medidas para garantizar que cuando la inmovilización de vehículos ferroviarios sea superior a 6 meses se realice siempre una nueva revisión de los rodamientos.",
+  "Al Drážní úřad: limitar la vida útil de los rodamientos de rodadura de eje marcados a un máximo de 40 años y retirar directamente los rodamientos no marcados.",
+  "Al Drážní úřad: acordar con los titulares de vehículos ferroviarios remolcados el equipamiento de estos con un detector neumático de descarrilamiento, en particular los destinados al transporte de personas y mercancías peligrosas.",
+  "Al Drážní úřad, en colaboración con el Ministerio de Transporte de la R.C.: hacer que el registro vigente sea condición para la explotación de vehículos ferroviarios en la red ferroviaria checa.",
+  "Al Drážní úřad, en colaboración con el Ministerio de Transporte de la R.C.: exigir a propietarios y titulares de vagones de carga que actualicen y completen todos los datos necesarios en el registro nacional de vehículos ferroviarios en el plazo más breve posible."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2016-05-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4783094,
+ "lng": 15.6416927,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dobronín",
+ "estacion": "Dobronín"
+}

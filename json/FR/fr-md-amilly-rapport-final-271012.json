@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-amilly-rapport-final-271012",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2012/Amilly_Rapport_final-271012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren y dos vehículos en el paso a nivel n.º 40 en Amilly (28)",
+ "fecha_suceso": "2012-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Eure y Loir (28)",
+  "pk": null,
+  "linea": "Ligne n° 10 (Paris-Montparnasse à Brest) via Mantes-la-Jolie",
+  "texto": "Paso a nivel n.º 40 en Amilly (28), sentido Paris–Mantes"
+ },
+ "entidades": [
+  "SNCF"
+ ],
+ "resumen": "El 27 de octubre de 2012, a las 16:39, un tren regional TER (automotor X 73500) que circulaba por la línea n.º 10 entre Paris-Montparnasse y Mantes-en-Ratier colisionó con dos vehículos pesados en el paso a nivel n.º 40 en Amilly (Eure y Loir). Los conductores de los camiones no respetaron la señal Stop del paso a nivel, a pesar de que existía una visibilidad suficiente. El tren descarriló parcialmente tras la colisión.",
+ "causa_directa": "Los conductores de los dos vehículos no respetaron la señal Stop obligatoria del paso a nivel n.º 40, pese a que disponían de visibilidad suficiente para detectar la llegada del tren.",
+ "causas_sistemicas": "La señalización del cruce ferroviario presentaba deficiencias: la visibilidad de la señal Stop estaba obstruida por vegetación y obstáculos, lo que dificultaba la percepción de los conductores. Además, se constató la existencia de múltiples pasos a nivel con condiciones de visibilidad deficientes en esta zona.",
+ "recomendaciones": [
+  "A SNCF (gestor de infraestructura): mejorar la visibilidad de las señales Stop en los pasos a nivel mediante el despeje de la vegetación y obstáculos que obstruyen la visión.",
+  "A SNCF: instalar sistemas de aviso más visibles y efectivos en los pasos a nivel con historial de accidentes o riesgo elevado.",
+  "Al Ministerio de Ecología, Desarrollo Sostenible y Energía: revisar la normativa sobre señalización en pasos a nivel con visibilidad comprometida."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-10-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

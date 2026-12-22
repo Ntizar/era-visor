@@ -1,0 +1,50 @@
+{
+ "id": "fr-md-rapport-auxerres-141210",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2010/Rapport_auxerres-141210.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2010-016",
+ "titulo": "Colisión entre un TER y un autobús en el paso a nivel n.º 19 de Auxerre (Yonne)",
+ "fecha_suceso": "2010-12-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Auxerre Saint-Gervais",
+  "provincia": "Yonne",
+  "pk": null,
+  "linea": "Auxerre–Laroche-Migennes",
+  "texto": "Paso a nivel n.º 19, hameau de Jonches, término municipal de Auxerre, sobre la RN 77"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF",
+  "Les Rapides de Bourgogne",
+  "Consejo General de Yonne"
+ ],
+ "resumen": "El 14 de diciembre de 2010, hacia las 18h10, un autobús que circulaba por la RN 77 transportando unos treinta pasajeros se detuvo justo después del paso a nivel n.º 19 de la línea ferroviaria de Auxerre a Laroche-Migennes, invadiendo la plataforma ferroviaria. Un TER procedente de la estación de Auxerre Saint-Gervais embistió el autobús, resultando 17 heridos, uno de ellos grave, todos pasajeros del autobús. La causa directa fue la detención imprevista del autobús a la salida del paso a nivel, debida a la indisciplina de dos pasajeros que obligó al conductor a parar de urgencia.",
+ "causa_directa": "La parada imprevista del autocar a la salida del paso a nivel, en una posición tal que invadía la plataforma ferroviaria, causada por la necesidad de detenerse de urgencia para separar a dos pasajeros indisciplinados y restablecer la calma en el vehículo.",
+ "causas_sistemicas": "Indisciplina recurrente de pasajeros en líneas regulares de transporte interurbano sin medidas específicas de control; dificultad para discernir de noche la plataforma exacta del paso a nivel, lo que dificultó al conductor apreciar correctamente la posición de su vehículo tras la parada.",
+ "recomendaciones": [
+  "R1 (Les Rapides de Bourgogne): Completar la reforma del apartado «gestión de conflictos» de la guía de buenas prácticas para conductores con instrucciones sobre la conducta a seguir ante alborotos en el autocar y realizar formación de conductores en el tratamiento de tales situaciones.",
+  "R2 (Dirección Interdepartamental de Carreteras Centro-Este): En el marco de las actuaciones previstas para mejorar la seguridad del paso a nivel n.º 19 del hameau de Jonches, estudiar la realización de una señalización horizontal que marque la plataforma y sus alrededores.",
+  "Sugerencia al Consejo General de Yonne: Reflexionar sobre la implantación de medidas adaptadas para mejorar la seguridad en las líneas regulares más expuestas a problemas de indisciplina de pasajeros.",
+  "Invitación a Les Rapides de Bourgogne: Sensibilizar a los conductores sobre el buen dominio del gabarit en longitud del autocar, especialmente en situaciones excepcionales o de urgencia."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-12-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7976069,
+ "lng": 3.5855623,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Auxerre Saint-Gervais",
+ "estacion": "Auxerre Saint-Gervais"
+}

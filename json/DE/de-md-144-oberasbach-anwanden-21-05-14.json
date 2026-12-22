@@ -1,0 +1,38 @@
+{
+ "id": "de-md-144-oberasbach-anwanden-21-05-14",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2014/144_Oberasbach_-_Anwanden_21-05-14.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-05/009-3323",
+ "titulo": "Colisión entre tren de mercancías y camión en paso a nivel entre Oberasbach y Anwanden (Nürnberg Hbf – Ansbach)",
+ "fecha_suceso": "2014-05-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Oberasbach – Anwanden",
+  "provincia": null,
+  "pk": "9,406",
+  "linea": "Nürnberg Hbf – Ansbach",
+  "texto": "Paso a nivel protegido técnicamente entre las paradas Oberasbach y Anwanden, km 9,406, línea principal electrificada de doble vía"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail Deutschland AG"
+ ],
+ "resumen": "El 21.05.2014 hacia las 11:36 h, la circulación T 63511 (prueba de taller de una locomotora eléctrica de DB Schenker Rail Deutschland AG) colisionó con un camión articulado cargado con 9 vehículos en el paso a nivel de Oberasbach, entre las paradas Oberasbach y Anwanden, km 9,406 de la línea Nürnberg Hbf – Ansbach. El camión no pudo cruzar el paso a nivel de un solo movimiento debido a las condiciones geométricas locales y al tráfico, quedando detenido sobre las barreras cuando estas descendieron. La locomotora impactó contra el camión a unos 113 km/h tras iniciar una frenada de emergencia a unos 200 m del paso a nivel. Falleció una persona y otra resultó herida de gravedad leve.",
+ "causa_directa": "El camión accedió al paso a nivel aunque, debido a las condiciones locales y la situación de tráfico predominante, no podía despejarlo con rapidez. El camión permaneció detenido en el paso a nivel durante unos 25 segundos mientras las barreras descendían, siendo alcanzado por la locomotora.",
+ "causas_sistemicas": "El paso a nivel no cumplía las exigencias geométricas para vehículos de más de 9 m de longitud total y no existían señales de tráfico restrictivas que lo indicaran. Las restricciones de visibilidad debidas al crecimiento vegetal impedían detectar el tráfico en sentido contrario. DB Netz AG había señalado repetidamente desde 2004 que las curvas de arrastre no eran suficientes para vehículos de carga pesada, pero se consideró innecesaria la adopción de medidas por falta de problemas previos registrados.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Tras el accidente se cerró el paso a nivel a vehículos de más de 9 m (mayo 2014). En 2015 el paso a nivel fue suprimido y sustituido por un paso superior ferroviario y un paso subterráneo para peatones.",
+ "fecha": "2014-05-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

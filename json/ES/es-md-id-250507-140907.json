@@ -1,0 +1,41 @@
+{
+ "id": "es-md-id-250507-140907",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2007/ID_250507_140907.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0034/2007",
+ "titulo": "Arrollamiento de una persona en paso vicioso entre Montroig del Camp y L'Hospitalet de L'Infant (Tarragona)",
+ "fecha_suceso": "2007-05-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Tarragona",
+  "pk": "244,350",
+  "linea": "Valencia – San Vicente de Calders",
+  "texto": "Paso vicioso en plena vía, entre Montroig del Camp y L'Hospitalet de L'Infant, en recta a la salida de una curva"
+ },
+ "entidades": [
+  "ADIF",
+  "RENFE"
+ ],
+ "resumen": "El 25 de mayo de 2007 a las 19:17, el tren de viajeros de larga distancia 1181 de RENFE, que cubría la ruta Sant Andréu Comtal–Alicante, arrolló mortalmente a una persona que intentaba cruzar indebidamente las vías por un paso vicioso en el pk 244,350 de la línea Valencia a San Vicente de Calders. El maquinista advirtió a la víctima con el silbato y accionó el freno de urgencia, pero no pudo evitar el arrollamiento. El tren circulaba a 148 km/h, por debajo de los 160 km/h permitidos. No se produjeron daños materiales.",
+ "causa_directa": "Invasión indebida de la vía por la víctima al cruzar el paso vicioso en el momento de la llegada del tren 1181, siendo inevitable el arrollamiento pese a la actuación del maquinista (aviso acústico reiterado y frenado de urgencia).",
+ "causas_sistemicas": "Existencia de un paso vicioso aparentemente bastante utilizado en la zona, lo que facilita accesos indebidos a la vía.",
+ "recomendaciones": [
+  "Promover la adopción de medidas que impidan el acceso a la vía en la zona del accidente.",
+  "Impulsar campañas de sensibilización y concienciación destinadas a la ciudadanía para incidir en el peligro que supone cruzar o deambular por las vías del ferrocarril."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-05-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

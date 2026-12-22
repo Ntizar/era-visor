@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-b3-08r-summary-250608",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B3-08R-Summary-250608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente mortal en el paso a nivel de Huikuri en Liperi, Finlandia, entre un ciclomotor y un autobús ferroviario",
+ "fecha_suceso": "2008-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Joensuu–Pieksämäki",
+  "texto": "Paso a nivel de Huikuri, Liperi, Finlandia"
+ },
+ "entidades": [],
+ "resumen": "El 25 de junio de 2008 a las 16:22:50 se produjo un accidente mortal en el paso a nivel de Huikuri (Liperi, Finlandia) entre un ciclomotor y un autobús ferroviario que circulaba desde Joensuu hasta Pieksämäki. El conductor del ciclomotor falleció, mientras que el personal y los pasajeros del autobús ferroviario resultaron ilesos. El ciclomotor quedó destrozado y el autobús sufrió daños por 1.400 EUR en la esquina delantera izquierda y el dispositivo de despeje de obstáculos.",
+ "causa_directa": "El conductor del ciclomotor entró en el paso a nivel sin detenerse. Es probable que no llegara a percatarse del autobús ferroviario o lo viera demasiado tarde.",
+ "causas_sistemicas": "El paso a nivel estaba muy cerca de una autopista con tráfico considerable; el conductor se centraba en mantener el equilibrio al cambiar la superficie de asfalto a grava; el paso a nivel no estaba equipado con instalación de aviso activa; el autobús ferroviario se aproximaba a 120 km/h; los autobuses ferroviarios son silenciosos y de color neutro, lo que dificulta su visibilidad.",
+ "recomendaciones": [
+  "Eliminar el paso a nivel sin protección de Huikuri.",
+  "Reiteración de la recomendación S230 del informe B2/2007R: la estructura del dispositivo de limpieza de obstáculos del autobús ferroviario Dm12 debería ser tal que o bien esté formada por una sola pieza o bien las piezas adicionales posibles estén suficientemente bien sujetas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

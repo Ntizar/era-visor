@@ -1,0 +1,51 @@
+{
+ "id": "uk-0121",
+ "pais": "GB",
+ "erail_id": "UK-0121",
+ "md_es": "md-es/UK/2012/130808_R122013_Arley_10082012.md",
+ "modelo": "qwen4-max",
+ "expediente": "12/2013",
+ "titulo": "Colisión entre una inyectora de balasto y una reguladora de balasto cerca de Arley, Warwickshire",
+ "fecha_suceso": "2012-08-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Arley",
+  "provincia": "Warwickshire",
+  "pk": null,
+  "linea": "Whitacre Junction–Nuneaton (línea Derby-Birmingham)",
+  "texto": "Línea Down Arley, en torno a las 5 millas 55 cadenas, aproximadamente 1 km al oeste del túnel de Arley, dentro de una zona de trabajo de una ocupación para trabajos de ingeniería"
+ },
+ "entidades": [
+  "Network Rail",
+  "Harsco Rail",
+  "Swietelsky Babcock Rail"
+ ],
+ "resumen": "Alrededor de las 04:21 horas del viernes 10 de agosto de 2012, una inyectora de balasto colisionó a unos 22 mph (35 km/h) con una reguladora de balasto detenida en la línea Down Arley, entre Whitacre Junction y Nuneaton, cerca de Arley (Warwickshire). Ambas máquinas se encontraban dentro de una zona de trabajo de una ocupación para trabajos de ingeniería planificados por Network Rail, prevista entre las 00:30 y las 05:30 horas. La inyectora empujó a la reguladora unos 10 metros, montó sobre sus topes y descarrilaron las ruedas traseras de su bogie delantero; sufrió daños graves y fue considerada no económicamente reparable, mientras la reguladora fue reparada y devuelta al servicio. Ninguna de las siete personas a bordo resultó gravemente herida; una fue tratada en el hospital por una lesión leve sin ingreso. La línea permaneció cerrada al tráfico hasta aproximadamente las 18:05 horas del mismo día.",
+ "causa_directa": "Cuando el conductor de la inyectora de balasto avistó la máquina detenida, circulaba demasiado rápido para poder evitar la colisión.",
+ "causas_sistemicas": "La velocidad del conductor estuvo probablemente influida por varios factores que le llevaron a esperar que la vía estuviera libre, y es posible que se distrajera inmediatamente antes de la colisión. No se siguieron las disposiciones previstas para los trabajos de ingeniería. Una causa subyacente es la tendencia de las zonas de trabajo largas, en ausencia de controles para mantener separados los trenes y máquinas de ingeniería, a aumentar el riesgo de colisión. Se observaron incumplimientos de normas de la industria y de procedimientos de la empresa en la gestión de los trabajos de ingeniería, desviaciones locales no autorizadas de los planes de ocupación y problemas de comportamiento recurrentes en el depósito de Saltley ya señalados en el informe 01/2011. Además, aunque no fue factor del accidente, la velocidad máxima de 40 mph (64 km/h) permitida en zonas de trabajo para conducción nocturna es incompatible con las capacidades de frenado y de faros del tipo de máquina implicada, y el uso de teléfonos móviles para comunicaciones dificulta mantener la disciplina en la cabina.",
+ "recomendaciones": [
+  "Network Rail: revisión fundamental de la idoneidad de las disposiciones actuales para los trabajos de ingeniería, incluyendo mayor uso de la señalización para controlar movimientos, medios para detectar la posición de los trenes cuando la señalización normal está suspendida y arreglos de planificación que minimicen movimientos simultáneos que acerquen en exceso los trenes; implementar las medidas con un programa con plazos.",
+  "Network Rail: revisar (en consulta con RSSB cuando proceda) las velocidades permitidas para movimientos en secciones cerradas por trabajos de ingeniería, considerando factores humanos, distancia visible, rendimiento de frenado, limitaciones de los faros en la oscuridad y conocimiento de la ruta.",
+  "Network Rail: comprender las razones y magnitud de las desviaciones locales no autorizadas de los planes de ocupación, la eficacia del proceso de planificación para evitarlas y la idoneidad de los procedimientos para identificar y revisar cambios no autorizados.",
+  "Network Rail: revisar el equipo y los protocolos de comunicación con los conductores para garantizar que reciban toda la información necesaria para moverse con seguridad (posible formato estandarizado, incluida confirmación de vía libre hasta el punto de detención autorizado) y que las comunicaciones no distraigan al conductor.",
+  "Network Rail: definir cuándo es necesario y apropiado usar personas competentes como intermediarios al transmitir instrucciones de movimiento, y considerar sus competencias formales y habilidades no técnicas y cómo garantizarlas; implementar las acciones lo antes posible.",
+  "Network Rail: revisar por qué las medidas adoptadas para implementar la Recomendación 2 del informe RAIB 01/2011 sobre supervisión y vigilancia en la Unidad de Entrega de Mantenimiento de Infraestructura de Saltley no detectaron ni impidieron cambios no autorizados ni incumplimientos de estándares, e implementar medidas para un cambio de comportamiento sostenido."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Las recomendaciones se dirigen también a la Office of Rail Regulation conforme al artículo 12(1) del Reglamento de Ferrocarriles (Investigación y Comunicación de Accidentes) de 2005. La inyectora de balasto era la máquina DR80212, fabricada por Pandrol and Jackson, entrada en servicio en 2000, propiedad de Network Rail y operada por Harsco Rail.",
+ "fecha": "2012-08-10",
+ "titulo_erail": "Trains collision, 10/08/2012, Arley (United Kingdom)",
+ "ubicacion_erail": "Arley",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4172341,
+ "lng": -2.3489579,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Arley",
+ "estacion": "Arley"
+}

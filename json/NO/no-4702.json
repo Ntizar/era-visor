@@ -1,0 +1,43 @@
+{
+ "id": "no-4702",
+ "pais": "NO",
+ "erail_id": "NO-4702",
+ "md_es": "md-es/NO/2015/N0 06.01.2015 2016-01.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2016/01",
+ "titulo": "Indicación de señal anormal (luz verde incorrecta) en la estación de Atna, línea de Røros, 6 de enero de 2015",
+ "fecha_suceso": "2015-01-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Atna",
+  "provincia": null,
+  "pk": null,
+  "linea": "Røros",
+  "texto": "Señal principal de salida N, estación de Atna"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "NSB AS"
+ ],
+ "resumen": "El 6 de enero de 2015 a las 17:57, el conductor y el responsable a bordo del tren 2387 observaron que la señal principal de salida N de la estación de Atna mostraba luz verde durante unos 10 segundos, cuando el preseñal y la información en cabina indicaban «espere parada». El suceso no generó una situación de peligro porque la señal volvió a rojo antes de que el tren llegara al andén. Los registros del sistema de señalización no confirmaron la observación, indicando que la señal estaba en rojo durante ese período. La comisión investigó cuatro teorías posibles (ilusión óptica, sabotaje, error humano de percepción y fallo técnico), sin encontrar explicación concluyente.",
+ "causa_directa": "La comisión no pudo determinar con certeza la causa de la indicación de señal ambigua observada por el conductor y el responsable a bordo. Todas las pruebas realizadas demostraron que el sistema de señalización funcionó según lo previsto.",
+ "causas_sistemicas": "Incertidumbre sobre la función de seguridad del sistema de señalización NSB-87 derivada de la discrepancia entre la observación segura de los tripulantes y los registros técnicos del sistema.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-01-06",
+ "titulo_erail": "Wrong-side signalling failure, 06-01-15, Atna station (Norway)",
+ "ubicacion_erail": "Atna station",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.7325164,
+ "lng": 10.8348175,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Atna",
+ "estacion": "Atna"
+}

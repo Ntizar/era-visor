@@ -1,0 +1,53 @@
+{
+ "id": "hu-md-2010-131-5-gyor-15032010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2010-131-5_Gyor -15032010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2010-131-5",
+ "titulo": "Atropellamiento de una pasajera por unidad de maniobras en la estación de Győr, Hungría",
+ "fecha_suceso": "2010-03-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Győr",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía V de la estación de Győr, a unos 10 m del semáforo de salida V5, en dirección al punto terminal"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "GySEV Zrt.",
+  "MÁV-START Zrt.",
+  "NKH"
+ ],
+ "resumen": "El 15 de marzo de 2010, en la estación de Győr, una unidad de maniobras atropelló y mató a una mujer joven que había subido al último coche del tren n.º 998 con destino a Sopron, pero que pretendía viajar a Budapest. Tras la partida del tren n.º 998, la mujer se levantó, abrió la puerta de acceso del vagón y bajó a la vía V, donde permanecían tres coches desenganchados. A las 19:53, un grupo de maniobras que empujaba hacia la vía V para acoplarse con esos coches atropelló a la mujer, que falleció en el lugar. La Comisión de Investigación atribuyó el accidente a la intervención conjunta de un factor humano y un fallo técnico en las puertas del vagón.",
+ "causa_directa": "La mujer pasajera, que había subido al tren equivocado (n.º 998 con destino a Sopron en vez de Budapest), bajó del vagón tras la partida del tren abriendo la puerta de acceso, posiblemente facilitada por un fallo técnico en el dispositivo de cierre remoto de las puertas. Un grupo de maniobras que empujaba hacia la vía V ocupada la atropelló.",
+ "causas_sistemicas": "Averías frecuentes en los interruptores de cierre remoto de los vagones serie 21-55 que impedían el cierre centralizado de puertas; deficientes procedimientos de entrega y recepción de trenes basados en el principio de confianza; señales de destino insuficientes que no permitían distinguir claramente origen y destino según la dirección de circulación; paneles informativos deteriorados y con información contradictoria en la estación; personal de tráfico exterior que no siempre podía cumplir la obligación de recepción de trenes; composición de trenes con vagones sin conexión de control para el cierre remoto de puertas.",
+ "recomendaciones": [
+  "BA2010-131-5-1: A MÁV-START Zrt. que traslade el interruptor de cierre remoto junto a las puertas de los vagones serie 21-55 a un lugar protegido de suciedad y daños, accesible para el personal de manejo.",
+  "BA2010-131-5-2: A MÁV-START Zrt. y GySEV Zrt. que revisen los procedimientos de entrega y recepción de trenes de viajeros para garantizar que se realicen conforme a las normas y que la información sobre defectos quede registrada.",
+  "BA2010-131-5-3: A la NKH que examine durante sus inspecciones si se cumplen las disposiciones de la Instrucción E.12 relativas al accionamiento remoto de puertas en vagones de pasajeros, y adopte medidas correctoras.",
+  "BA2010-131-5-4: A MÁV-START Zrt. y GySEV Zrt. que utilicen señales de destino que permitan determinar claramente la estación de origen y destino del tren según la dirección de circulación.",
+  "BA2010-131-5-5: A MÁV-START Zrt. y GySEV Zrt. que compongan los trenes de viajeros de manera que entre los vagones con cierre remoto de puertas solo se acoplen vagones que garanticen la transmisión de la conexión de control necesaria.",
+  "BA2010-131-5-6: A MÁV Zrt. que defina las actividades del personal de tráfico exterior en la estación de Győr de modo que pueda cumplir la obligación de recepción de trenes.",
+  "BA2010-131-5-7: A MÁV Zrt. que garantice continuamente la visibilidad de las tablas de visualización para los pasajeros en la estación de Győr."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-03-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6820845,
+ "lng": 17.6348269,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Győr",
+ "estacion": "Győr"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "no-3089",
+ "pais": "NO",
+ "erail_id": "NO-3089",
+ "md_es": "md-es/NO/2013/Final_report_Passhendelser_17122013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2013/09",
+ "titulo": "Informe temático sobre incidencias de paso de señal en la red ferroviaria noruega (2010–1er semestre 2012)",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Noruega",
+  "pk": null,
+  "linea": null,
+  "texto": "Diversas localizaciones de la red ferroviaria noruega"
+ },
+ "entidades": [
+  "Junta Noruega de Investigación de Accidentes de Transporte (SHT)",
+  "Jernbaneverket",
+  "Ruter As"
+ ],
+ "resumen": "Informe temático de la SHT sobre 170 incidencias de paso de señal (SPAD) registradas en trenes noruegos entre enero de 2010 y junio de 2012. Es un seguimiento del informe anterior que cubría el período 2002-2008 (JB 2009/09). El análisis se basa en cuestionarios cumplimentados por los conductores tras la incidencia. Se concluye que no existe un único factor causal claro que se repita en todas las incidencias, y que varios factores tradicionalmente asociados a los SPAD no aparecen con la frecuencia esperada en este material.",
+ "causa_directa": null,
+ "causas_sistemicas": "Los conductores poco experimentados aparecen con mayor frecuencia en el material de datos que los conductores más experimentados. La transferencia de experiencia de conductores veteranos a los menos experimentados es insuficiente. Factores como distracción, mala ubicación de señales, conducción del tren y problemas de frenado contribuyen de forma compleja sin que ninguno domine claramente.",
+ "recomendaciones": [
+  "Buscar métodos efectivos para transferir el conocimiento adquirido por la experiencia de conductores veteranos a conductores menos experimentados"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2013-12-17",
+ "titulo_erail": "Spad, 17/12/2013, Railway in general (Norway)",
+ "ubicacion_erail": "Railway in general",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

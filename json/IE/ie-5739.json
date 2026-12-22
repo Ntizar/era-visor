@@ -1,0 +1,48 @@
+{
+ "id": "ie-5739",
+ "pais": "IE",
+ "erail_id": "IE-5739",
+ "md_es": "md-es/IE/2018/IE 12.08.2018 Wrongside Door Fault at Ashtown on the 12th August 2018.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2019-R001",
+ "titulo": "Fallo en lado incorrecto de las puertas en la estación de Ashtown, 12 de agosto de 2018",
+ "fecha_suceso": "2018-08-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Ashtown",
+  "provincia": "Dublín",
+  "pk": null,
+  "linea": "Pearse–Maynooth (DART)",
+  "texto": "Estación de Ashtown, mientras el tren se preparaba para salir"
+ },
+ "entidades": [
+  "Iarnród Éireann",
+  "RAIU"
+ ],
+ "resumen": "El 12 de agosto de 2018, un tren de pasajeros DART serie 29000 entre Pearse y Maynooth experimentó un fallo en lado incorrecto de las puertas en la estación de Ashtown. La luz de interbloqueo de puertas (DIL) azul se iluminó indicando que todas las puertas estaban cerradas y bloqueadas, cuando una puerta del conjunto trasero aún estaba en proceso de cierre. El fallo se debió a un contacto no deseado del engarce del bucle de interbloqueo de puertas con la lengüeta positiva de la batería. Los fallos se repitieron en el viaje de regreso y el tren fue retirado del servicio en la estación de Connolly.",
+ "causa_directa": "Contacto no deseado del engarce (crimp) del Bucle de Interbloqueo de Puertas con la lengüeta positiva de la batería, lo que resultó en la finalización del circuito del bucle cuando una puerta fue abierta por un pasajero en el conjunto delantero y las puertas del conjunto trasero permanecieron cerradas.",
+ "causas_sistemicas": "CF-01: Desprendimiento de los engarces 38 y 39 de sus lengüetas asociadas. CF-02: Falta de aislamiento más allá de la cabeza de la lengüeta del engarce. UC-01: La VMI Z1C29A0001 no requería un examen exhaustivo de todas las partes del acoplador automático tras la colisión del 6 de junio de 2018. UC-02: El mantenimiento programado no detectó que los engarces 38 y 39 se habían desprendido. RC-01: CME-SMS-006 no era robusto en la identificación de riesgos asociados con la falta de aislamiento en el engarce y los riesgos de no realizar exámenes exhaustivos tras un accidente.",
+ "recomendaciones": [
+  "Recomendación 2019001-01: IÉ-RU CME debe revisar el VMI Z1C29A0001 'Examen de vehículos de la clase 29000 tras un incidente/accidente' para desarrollar un VMI más exhaustivo y robusto proporcional al riesgo de seguridad.",
+  "Recomendación 2019001-02: IÉ-RU CME debe revisar los VMIs asociados con el examen de material rodante tras un incidente/accidente para todas las flotas, para desarrollar un VMI más exhaustivo y robusto.",
+  "Recomendación 2019001-03: IÉ-RU CME debe revisar sus exámenes de mantenimiento programado para las flotas de unidades múltiples, con el objetivo de desarrollar un medio para verificar que la conexión es correcta en la cabeza eléctrica.",
+  "Recomendación 2019001-04: IÉ-IM debe volver a informar a los Reguladores de Tráfico sobre la importancia de cumplir con el Manual de Reguladores de Tráfico en relación con la grabación de todas las conversaciones telefónicas dentro del entorno controlado."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-08-12",
+ "titulo_erail": "Other event, 12-08-18, Ashtown Station Dublin 7 (Ireland)",
+ "ubicacion_erail": "Ashtown Station Dublin 7",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3753734,
+ "lng": -6.3323338,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ashtown",
+ "estacion": "Ashtown"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "fr-md-rapport-denguin-vf",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2016/Rapport_Denguin_VF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión por alcance de dos trenes de viajeros ocurrida el 17 de julio de 2014 en Denguin (64)",
+ "fecha_suceso": "2014-07-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Denguin",
+  "provincia": "Pirineos Atlánticos (64)",
+  "pk": null,
+  "linea": null,
+  "texto": "Denguin (64)"
+ },
+ "entidades": [],
+ "resumen": "El 17 de julio de 2014 se produjo una colisión por alcance entre dos trenes de viajeros en Denguin, en el departamento de Pirineos Atlánticos (64), Francia. El informe de investigación técnica fue emitido en enero de 2016 y analiza las circunstancias del suceso, sus causas y factores contribuyentes. El texto del informe presenta graves problemas de legibilidad en la mayoría de sus páginas, lo que impide extraer detalles concretos sobre las consecuencias, la cronología y las causas específicas.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Realizar evaluaciones de seguridad de la infraestructura y el material rodante antes de ponerlos en servicio",
+  "Someter las instalaciones de señalización y los sistemas de control de la circulación a una evaluación de seguridad"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El texto del informe presenta graves problemas de codificación/OCR en la mayoría de las páginas, con caracteres ilegibles o repetitivos. La introducción (pág. 4) contiene una referencia a un accidente distinto (línea Lisboa-Porto, 2005) que parece ser un error de plantilla o copia. Las recomendaciones están extremadamente repetidas y genéricas.",
+ "fecha": "2014-07-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

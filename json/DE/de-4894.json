@@ -1,0 +1,47 @@
+{
+ "id": "de-4894",
+ "pais": "DE",
+ "erail_id": "DE-4894",
+ "md_es": "md-es/DE/2015/Untersuchungsbericht-DE-4894.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2015-09/006-3323",
+ "titulo": "Descarrilamiento del tren EZ 52075 entre Duisburg-Wedau y Lintorf por rotura de muñón de eje",
+ "fecha_suceso": "2015-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lintorf",
+  "provincia": "Düsseldorf",
+  "pk": "10,200",
+  "linea": "VzG 2324",
+  "texto": "Entre las estaciones Duisburg-Wedau y Lintorf, km 10,200, sentido de circulación FR"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Schenker Rail AG"
+ ],
+ "resumen": "El 11 de septiembre de 2015, sobre las 22:20 h, el tercer vagón del tren EZ 52075 descarriló en la línea VzG 2324 entre Duisburg-Wedau y Lintorf (km 10,200) debido a la rotura del muñón de eje causada por un rodamiento caliente. La descarrilación no fue detectada inicialmente y el tren recorrió unos 2800 m más, destruyendo traviesas, ferretería, contactos de vía y la aguja del desvío 5 de la estación de Lintorf. No hubo heridos. Los daños fueron considerables en superestructura, técnica de mando y seguridad y en el vagón accidentado.",
+ "causa_directa": "La pérdida de lubricante en la carcasa del rodamiento del eje situado a la izquierda en el sentido de circulación de la primera rueda motriz provocó el rodamiento caliente y, a continuación, la rotura del muñón de eje así como la pérdida de toda la carcasa del rodamiento.",
+ "causas_sistemicas": "Pérdida gradual de lubricante no atendida pese a ser detectada en marzo de 2015 según lista SAP; inspección técnica de vagones insuficiente por parte del maquinista (tiempo de inspección inadecuado); uso restrictivo de llamadas de emergencia y órdenes de detención de emergencia por maquinista y jefe de maniobras; lubricante no conforme a los requisitos clase NGLI 2; deficiencias en la verificación de calidad del mantenimiento de ejes.",
+ "recomendaciones": [
+  "Incentivar a los maquinistas (Tf) para que cumplan estrictamente las normas sobre irregularidades en vehículos y cargas y medidas ante peligro inminente, mejorando la ejecución de la inspección técnica de vagones. Destinatario: DB Schenker Rail AG (DB Cargo AG).",
+  "Optimizar la verificación de calidad en el mantenimiento y garantizar que solo personal cualificado evalúe los ejes, cumpliendo estrictamente la directriz IW-C(W)2014/10. Destinatario: DB Schenker Rail AG (ECM) (DB Cargo AG).",
+  "Incentivar a los jefes de maniobras (Fdl) para que cumplan estrictamente las normas 408.0553 y 408.0581. Destinatario: DB Netz AG."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-09-11",
+ "titulo_erail": "Train derailment, 11-09-15, Duisburg-Wedau - Lintorf (Germany)",
+ "ubicacion_erail": "Duisburg-Wedau - Lintorf",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3092638,
+ "lng": 8.4300002,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lintorf",
+ "estacion": "Lintorf"
+}

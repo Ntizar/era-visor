@@ -1,0 +1,47 @@
+{
+ "id": "be-md-be-10-10-2014-rapport-schaerbeek",
+ "pais": "BE",
+ "erail_id": null,
+ "md_es": "md-es/BE/2014/BE 10.10.2014 rapport_Schaerbeek.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Rebasamiento de señal cerrada por el tren E3340 en Schaerbeek el 10 de octubre de 2014",
+ "fecha_suceso": "2014-10-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Schaerbeek",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea 25 / línea 27",
+  "texto": "Vía B de la línea 27, tras superar la estación de Schaerbeek, dirección Bruselas-Nord"
+ },
+ "entidades": [
+  "SNCB",
+  "Infrabel"
+ ],
+ "resumen": "El 10 de octubre de 2014, el tren de viajeros E3340 (Essen–Bruselas Midi) rebasó una señal cerrada T-M.8 a 116 km/h en las proximidades de Schaerbeek, debido a un desvío temporal por la línea 27 derivado de trabajos en la unión Norte-Sur. El sistema TBL1+ activó un frenado de emergencia automático al detectar que la velocidad del tren superaba los 40 km/h permitidos, pero el tren superó igualmente la señal y el punto de cruce 33L. El maquinista del tren E4519, que circulaba en dirección opuesta, pudo frenar a tiempo y evitar una colisión. Se detectaron fallos de comunicación durante la gestión de la evacuación de pasajeros.",
+ "causa_directa": "El conductor del tren E3340 anuló el aspecto restrictivo de la señal mediante el pulsador en su cabina, mantuvo la tracción y no redujo la velocidad del tren, pasando la señal cerrada a 116 km/h.",
+ "causas_sistemicas": "Aumento generalizado del número de SPAD a pesar de las medidas técnicas adoptadas; limitaciones conocidas del sistema TBL1+ como solución transitoria; falta de estandarización del ETCS con múltiples versiones coexistentes; impacto de los horarios de trabajo y la fatiga sobre la seguridad; deficiencias en la cultura de seguridad y en la gestión post-incidente; falta de contacto entre colaboradores de campo en materia de seguridad; sistema sancionador que no favorece la declaración de comportamientos imprudentes.",
+ "recomendaciones": [
+  "Se recomienda que se ponga en marcha un sistema para alentar a los colaboradores de la empresa ferroviaria y del gestor de infraestructura a informar de los comportamientos prudentes e imprudentes en el seno de su empresa.",
+  "Se recomienda que la Autoridad de Seguridad velar por que los intercambios entre el gestor de infraestructura y las empresas ferroviarias permitan una mejor coordinación de la implementación del ETCS, se lleven a cabo intercambios sobre análisis de seguridad y estudios de riesgos, y en ausencia de ciertos estudios estos se realicen.",
+  "Se recomienda que la Autoridad de Seguridad imponga, a través del sistema de gestión de la seguridad de las empresas ferroviarias, la gestión continua de los riesgos de seguridad relacionados con la fatiga de los conductores de tren, y más particularmente mediante una gestión multidimensional de los horarios."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-10-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.878395,
+ "lng": 4.3784579,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schaerbeek - Schaarbeek",
+ "estacion": "Schaerbeek - Schaarbeek"
+}

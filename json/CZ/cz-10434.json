@@ -1,0 +1,46 @@
+{
+ "id": "cz-10434",
+ "pais": "CZ",
+ "erail_id": "CZ-10434",
+ "md_es": "md-es/CZ/2023/CZ-10434 - 240802_final_report_Dluhonice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2620/2023/DI",
+ "titulo": "Circulación no autorizada del tren Nex 61010 más allá de la señal L4 con invasión de vía del tren Pn 53446 en Dluhonice",
+ "fecha_suceso": "2023-08-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Dluhonice",
+  "provincia": null,
+  "pk": "187,398",
+  "linea": null,
+  "texto": "Estación de sobrepaso de Dluhonice, vía de estación n.º 4, señal principal (de salida) L4, pk 187,398"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 4 de agosto de 2023 a las 0:15 h, el tren de mercancías Nex 61010 circuló más allá de la señal principal de salida L4 en posición «Alto» en la estación de sobrepaso de Dluhonice, invadiendo la vía establecida para el tren de mercancías Pn 53446 que circulaba en el mismo sentido. El suceso no produjo daños personales pero causó un daño material total de 10 982 CZK. La causa inmediata fue el error involuntario del maquinista al confundir la señal L6 («Velocidad 120 km/h y vía libre») con la señal L4 («Alto»), ambas situadas en el mismo puente de señales.",
+ "causa_directa": "Incumplimiento de la indicación «Alto» de la señal principal (de salida) L4 por la persona que conduce el tren Nex 61010, causado por un error involuntario al confundir la señal L6 (válida para la vía contigua) con la señal L4, y por la no consideración de los hechos derivados del funcionamiento de la parte móvil del sistema de seguridad automático de trenes.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (Autoridad Nacional de Seguridad): adoptar medidas que garanticen en Správa železnic la revisión completa, ampliación y adecuada modificación de los procedimientos tecnológicos relativos al sistema de seguridad automático de trenes (por ejemplo, en el ámbito de la ordenación de la circulación según las condiciones de visibilidad).",
+  "A la Autoridad Ferroviaria (Autoridad Nacional de Seguridad): tras evaluar todas las posibilidades y circunstancias relevantes, modificar la posición de las señales principales (de salida) L2, L4, L6, L8 y L10 de la estación de sobrepaso de Dluhonice, desplazándolas hacia la derecha respecto al eje de la vía de estación (visto desde el sentido de circulación hacia Brodek u Přerova)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2023-08-04",
+ "titulo_erail": "SPAD, 04/08/2023, at Dluhonice overtaking station",
+ "ubicacion_erail": "Dluhonice overtaking station, the station track No. 4, the main (departure) signal device L4, km 187,398.",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.4515292,
+ "lng": 17.4028565,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Výhybna Dluhonice",
+ "estacion": "Výhybna Dluhonice"
+}

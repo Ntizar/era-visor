@@ -1,0 +1,43 @@
+{
+ "id": "uk-968",
+ "pais": "GB",
+ "erail_id": "UK-968",
+ "md_es": "md-es/UK/2010/110407_R082011_Lavington_10072010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2011",
+ "titulo": "Colisión del tren 1C84 con un árbol caído en Lavington, Wiltshire, Reino Unido",
+ "fecha_suceso": "2010-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Lavington",
+  "provincia": "Wiltshire",
+  "pk": "85 millas 77 cadenas desde London Paddington",
+  "linea": "Reading–Taunton (línea descendente)",
+  "texto": "Línea descendente (Down) de Westbury, entre Reading y Taunton, a 85 millas y 77 cadenas de London Paddington. El árbol cayó desde el bosque Parham Wood, propiedad privada adyacente al ferrocarril. La colisión ocurrió justo antes del viaducto de Lavington."
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western"
+ ],
+ "resumen": "El 10 de julio de 2010, el tren First Great Western 1C84 (servicio de 13:06 de Paddington a Penzance) colisionó con un fresno común caído desde un terreno privado adyacente (Parham Wood) en Lavington, Wiltshire. El tren circulaba a unos 90 mph (145 km/h) cuando el maquinista detectó el árbol oculto por una curva y aplicó el freno de emergencia, pero no fue suficiente para evitar la colisión. La cabina delantera del HST sufrió daños extensos y el tren quedó inmovilizado, siendo remolcado a Westbury. El maquinista sufrió heridas leves; nadie más resultó herido.",
+ "causa_directa": "Un árbol (fresno común, fraxinus excelsior) de aproximadamente 27 m de altura cayó desde un terreno privado adyacente al ferrocarril (Parham Wood) sobre la vía descendente, sin que se hubiera identificado ni gestionado previamente como riesgo para la línea férrea.",
+ "causas_sistemicas": "Network Rail no contaba con procesos adecuados para identificar y gestionar el riesgo de caída de árboles en terrenos de terceros adyacentes al ferrocarril. La inspección nacional de árboles no cubría suficientemente los terrenos vecinos de propietarios privados. Además, se observaron deficiencias en las comunicaciones críticas para la seguridad durante la gestión del incidente (dificultades para determinar la ubicación exacta) y en la política de uso de teléfonos móviles por parte del personal de a bordo de FGW.",
+ "recomendaciones": [
+  "Recomendación 1 (destinatario: Network Rail): Revisar y mejorar los procesos para recopilar información sobre terrenos vecinos donde pueda existir un mayor riesgo de caída de árboles que afecte al ferrocarril, modificando el alcance de la inspección nacional de árboles y/o proporcionando orientación adecuada a los equipos locales fuera de vía.",
+  "Recomendación 2 (destinatario: Network Rail): Desarrollar e implementar un plan para comunicarse con aquellos vecinos cuyo terreno se considere de alto riesgo de caída de árboles, informándoles sobre sus responsabilidades y la amenaza que sus árboles pueden presentar para el ferrocarril.",
+  "Recomendación 3 (destinatario: Network Rail): Instruir a los señaleros sobre la importancia de llegar a un entendimiento claro sobre la ubicación del incidente/accidente al tomar cualquier llamada crítica para la seguridad, haciendo referencia a números de señal y/o puntos kilométricos.",
+  "Recomendación 4 (destinatario: First Great Western): Revisar la política para el uso de teléfonos móviles teniendo en cuenta el Estándar de la Industria Ferroviaria RIS-3776-TOM, incluyendo cómo hacer disponibles los números de contacto de emergencia actuales al personal de tren."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2010-07-10",
+ "titulo_erail": "Trains collision with an obstacle, 10/07/2010, Lavington, Wiltshire (United Kingdom)",
+ "ubicacion_erail": "Lavington, Wiltshire",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

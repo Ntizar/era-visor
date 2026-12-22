@@ -1,0 +1,48 @@
+{
+ "id": "hu-10084",
+ "pais": "HU",
+ "erail_id": "HU-10084",
+ "md_es": "md-es/HU/2021/HU-10084 - 2021-0682-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0682-5",
+ "titulo": "Incidente ferroviario en la zona de la estación de Ferencváros por autorización oral errónea a tren de mercancías",
+ "fecha_suceso": "2021-07-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Ferencváros",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Zona de la estación de Ferencváros, vía E5"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "RCH Zrt."
+ ],
+ "resumen": "El 11 de julio de 2021, en la zona de la estación de Ferencváros, el tren de mercancías nº 66822 cruzó la señal principal «Fh» en situación de peligro con autorización oral del jefe de gestión de tráfico, quien se equivocó al identificar el tren y llamó a otro maquinista. El tren se detuvo tras abrir la aguja 82/b en el itinerario ya establecido para un tren de pasajeros. El suceso se debió principalmente al error del jefe de gestión de tráfico y a la falta de herramientas de apoyo para supervisar los trenes.",
+ "causa_directa": "El jefe de gestión de tráfico se equivocó al identificar el tren frente a la señal E, llamando al maquinista de un tren en posición diferente; la instrucción no incluía la ubicación del tren y el maquinista aceptó la autorización sin identificación de ubicación.",
+ "causas_sistemicas": "Los libros de registro utilizados no ayudan a supervisar la situación del tráfico sino que son fuente de distracción; las normas de comunicación (Instrucción T.25) entraron en vigor un día después de su publicación sin formación previa del personal, y las normas de formación previstas no se establecieron hasta la preparación del informe provisional.",
+ "recomendaciones": [
+  "BA2021-0682-5-01: Revisar los procedimientos de identificación de trenes en la estación de Ferencváros e implantar un sistema de registro y/o tecnología de seguimiento del número de tren para supervisar continuamente la ubicación exacta de los trenes. Destinatario: División de Autoridad Ferroviaria, Ministerio de Innovación y Tecnología. Responsable: MÁV Zrt.",
+  "BA2021-0682-5-02: Realizar un análisis de carga de trabajo del personal de gestión de tráfico de la estación de Ferencváros, considerando la idoneidad de la tecnología y equipos existentes ante el aumento previsto del tráfico. Destinatario: División de Autoridad Ferroviaria, Ministerio de Innovación y Tecnología. Responsable: MÁV Zrt.",
+  "BA2021-0682-5-03: Revisar los procedimientos de expedición de instrucciones de MÁV Zrt. para garantizar la preparación necesaria antes de la entrada en vigor. Destinatario: División de la Autoridad Ferroviaria, Ministerio de Innovación y Tecnología. Responsable: MÁV Zrt.",
+  "BA2021-0682-5-04: Los sistemas de gestión de seguridad de las empresas ferroviarias que utilizan la red nacional deben revisar la gestión de la competencia para garantizar que sus instrucciones de formación contengan los requisitos establecidos en la Instrucción T.25. Destinatario: empresas ferroviarias que utilizan la red nacional."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-07-11",
+ "titulo_erail": "Other, 11/7/2021, Ferencváros, Hungary",
+ "ubicacion_erail": "Ferencváros",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.4686682,
+ "lng": 19.0893332,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ferencváros",
+ "estacion": "Ferencváros"
+}

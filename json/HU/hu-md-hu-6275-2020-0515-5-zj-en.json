@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-hu-6275-2020-0515-5-zj-en",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2020/HU-6275 - 2020-0515-5_zj_EN.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0515-5",
+ "titulo": "Descarrilamiento de vagón tope en aguja nº 33 de Hatvan, Hungría, 2 de junio de 2020",
+ "fecha_suceso": "2020-06-02",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Hatvan",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Aguja nº 33, aproximación a la estación de Hatvan, entre Tiszaújváros y Šturovó (Párkány)"
+ },
+ "entidades": [
+  "CER Zrt.",
+  "MÁV Zrt."
+ ],
+ "resumen": "El 2 de junio de 2020, el vagón tope del tren de mercancías nº 45290-1 descarriló con ambos ejes en la aguja nº 33 mientras se aproximaba a la estación de Hatvan. El vagón derribó una señal de salida. No hubo heridos ni liberación de sustancias peligrosas; el vagón fue desguazado. El suceso se atribuye a una intensa disminución de la vía no detectada por el sistema de supervisión, combinada con la sensibilidad del vagón ligero colocado como tope.",
+ "causa_directa": "Se produjo una intensa disminución de la vía en la curva de aguja nº 33 que no fue detectada ni reparada por el sistema de supervisión de la vía. El vagón ligero colocado como vagón tope era sensible a dicha anomalía de la vía.",
+ "causas_sistemicas": "El gestor de infraestructura no implementó acciones correctivas inmediatas ante un riesgo de seguridad conocido ya identificado en investigaciones anteriores (caso Kelebia 2017). La introducción planificada de normas modificadas sobre vagones topes se pospuso de abril a agosto. El sistema de gestión de seguridad del gestor de infraestructura no funciona correctamente al depender de restricciones externas para adoptar medidas.",
+ "recomendaciones": [
+  "BA2020-0515-5-01: La OSD recomienda a la División de Autoridad Ferroviaria del ITM revisar el sistema de gestión de seguridad de MÁV Zrt. y su funcionamiento, para verificar si proporciona adecuadamente la adopción de acciones correctivas inmediatas ante riesgos recién revelados. Responsable de la implementación: MÁV Zrt.",
+  "Se mantiene la recomendación de seguridad anterior (informe Kelebia 2017) relativa a la modificación de las mediciones de supervisión de la vía, designando a MÁV Zrt. como responsable de su implementación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2020-06-02",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.6631262,
+ "lng": 19.6712326,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hatvan",
+ "estacion": "Hatvan"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "no-md-asper-stasion-040411",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2011/Asper_stasion-040411.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2012/03",
+ "titulo": "Incendio en la locomotora Di 8.711 del tren de combustible para aviación en la estación de Asper (Noruega)",
+ "fecha_suceso": "2011-04-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Asper",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oslo Eidsvold",
+  "texto": "Línea principal, tras pasar Kløfta, detención en la estación de Asper"
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Jernbaneverket",
+  "Statens havarikommisjon for transport"
+ ],
+ "resumen": "El 4 de abril de 2011, el tren 5077 de combustible para aviación (Jet A-1) circulaba entre Loenga y Gardermoen con tres locomotoras diésel Di 8. La locomotora trasera 8.711 experimentó sobrecalentamiento del refrigerante y aceite antes de Kløfta, y se produjo un incendio en el compartimento del motor diésel. El tren se detuvo en la estación de Asper, donde los maquinistas desacoplaron la locomotora en llamas y el resto del tren continuó a Gardermoen. Se detectó una grieta y fuga en un tubo de diésel que alimentó el incendio.",
+ "causa_directa": "Una grieta y fuga en un tubo de diésel sobre el cuadro eléctrico provocó una fuga de combustible que alimentó el incendio en el compartimento del motor diésel de la locomotora Di 8.711.",
+ "causas_sistemicas": "CargoNet AS no tenía rutinas de mantenimiento para inspeccionar tubos de combustible en busca de grietas ni intervalos establecidos para su sustitución. No había sistema de extinción instalado en la sala de máquinas de la Di 8.711. El análisis de riesgo del transporte de combustible para aviación en Gardermobanen (2000) no contemplaba escenarios de incendio en locomotoras. El director de circulación retrasó la desconexión de la corriente de tracción por creencia errónea de que el tren era traccionado por locomotoras eléctricas.",
+ "recomendaciones": [
+  "JB 2012/03T: Que la Autoridad Ferroviaria de Noruega (Statens jernbanetilsyn) solicite a todos los operadores relevantes que expliquen cómo previenen que las fugas puedan provocar un incendio en el compartimento del motor diésel."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-04-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 60.112065,
+ "lng": 11.1399123,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Asper",
+ "estacion": "Asper"
+}

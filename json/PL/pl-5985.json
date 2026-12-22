@@ -1,0 +1,50 @@
+{
+ "id": "pl-5985",
+ "pais": "PL",
+ "erail_id": "PL-5985",
+ "md_es": "md-es/PL/2019/PL-5985 - Rybnik Towarowy final.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/01/2020",
+ "titulo": "Colisión de conjuntos de trenes de mercancías en la estación Rybnik Towarowy, línea 140, vía 308",
+ "fecha_suceso": "2019-05-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Rybnik Towarowy",
+  "provincia": null,
+  "pk": "43,450",
+  "linea": "n.º 140 Katowice Ligota - Nędza",
+  "texto": "Vía n.º 308, pk 43,450, zona RTD de la estación Rybnik Towarowy"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "PKP CARGO S.A."
+ ],
+ "resumen": "El 19 de mayo de 2019 a las 15:25 se produjo una colisión entre dos conjuntos de trenes de mercancías en la estación Rybnik Towarowy (línea 140). El conjunto empujado de vagones vacíos entró lateralmente en el conjunto saliente del tren de mercancías TMS 444255 en la vía 308. La causa fue que la locomotora de empuje SM42-1205 fue dirigida erróneamente hacia la vía 309 en lugar de la vía 308, y no se repasó la maniobra con el maquinista. El suceso fue clasificado en la categoría B13.",
+ "causa_directa": "La entrada del conjunto empujado de vagones vacíos de mercancías de la vía nº 309 en el lateral del conjunto saliente del tren de mercancías TMS 444255 de la vía 308.",
+ "causas_sistemicas": "No se constató causa sistémica. Como causas primarias e intermedias se identificaron: falta de repaso de la maniobra por parte del jefe de circulación del puesto RTB con el maquinista de la locomotora SM42-1205, dirección errónea de la locomotora hacia la vía 309 en lugar de la 308, realización incorrecta de la prueba de freno simplificada, falta de verificación por el maquinista de empuje de su posición respecto al conjunto del tren, emisión injustificada de orden para comenzar el empuje, inicio del empuje en estación cuando estaba destinado al tramo, y falta de reacción de los responsables tras recibir información sobre la entrada errónea en la vía 309.",
+ "recomendaciones": [
+  "A PKP CARGO S.A. y PKP PLK S.A. – Establecimiento de Líneas Ferroviarias de Tarnowskie Góry: adoptar medidas destinadas a eliminar las irregularidades detectadas durante el procedimiento.",
+  "A PKP CARGO S.A. y PKP PLK S.A.: incluir en la temática de las formaciones periódicas los principios de la maniobra y de la circulación con locomotora empujadora.",
+  "A PKP CARGO S.A.: en el marco de las instrucciones periódicas, recordar los principios de la correcta realización de la prueba simplificada del freno automático en trenes de mercancías con locomotora empujadora y la preparación del tren para la marcha.",
+  "A PKP PLK S.A.: realizar una revisión de sus normativas relativas a la maniobra y verificarlas en cuanto a la explicación de la maniobra entre el responsable de circulación y el organizador del transporte de mercancías u otro empleado del transportista.",
+  "A PKP PLK S.A.: en el marco de las instrucciones periódicas, recordar los principios de la correcta cumplimentación de los Registros de ocupación de vías, diarios de circulación, principios de realización de maniobras en la estación y correcta realización de conversaciones mediante equipos de radiocomunicación.",
+  "A transportistas y gestores de infraestructura ferroviaria: reforzar la supervisión sobre la corrección en la formulación de radiogramas y telegramas, la correcta realización de las pruebas de freno y la correcta explicación y ejecución de los trabajos de maniobra."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-05-19",
+ "titulo_erail": "Trains collision, 19-05-19, Rybnik Towarowy (Poland)",
+ "ubicacion_erail": "Rybnik Towarowy",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0666138,
+ "lng": 18.5153637,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rybnik Towarowy",
+ "estacion": "Rybnik Towarowy"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cz-4733",
+ "pais": "CZ",
+ "erail_id": "CZ-4733",
+ "md_es": "md-es/CZ/2015/CZ 16.02.2015 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-502/2015/DI",
+ "titulo": "Colisión de una maniobra con el tren Lv 184600 en la estación ferroviaria Bakov nad Jizerou (República Checa)",
+ "fecha_suceso": "2015-02-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bakov nad Jizerou",
+  "provincia": null,
+  "pk": "82,116",
+  "linea": null,
+  "texto": "Vía nacional, 3.ª vía de estación, pk 82,116"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal (SŽDC, s.o.)",
+  "ČD Cargo, a.s."
+ ],
+ "resumen": "El 16 de febrero de 2015, a las 13:21 h, se produjo la colisión de una maniobra de maniobras con el tren Lv 184600 (locomotora circulando sola) en la 3.ª vía de la estación ferroviaria Bakov nad Jizerou, pk 82,116. El maquinista de la maniobra no cumplió las condiciones de circulación según visibilidad y condujo desde un puesto sin la mejor visibilidad. Además, las instrucciones e información al maquinista fueron incompletas y engañosas, ya que no se le comunicó que la 3.ª vía estaba ocupada por un tren preparado para la salida. Se registró 1 herido y daños por 3 100 000 Kč.",
+ "causa_directa": "Incumplimiento por parte del maquinista de las condiciones de circulación según las condiciones de visibilidad durante la maniobra realizada, conduciendo el vehículo ferroviario desde un puesto sin la mejor visibilidad.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del ferroviario por parte de los empleados participantes en la maniobra. Instrucciones insuficientes, incompletas y engañosas al conceder el permiso de maniobra sin comunicar el punto de finalización del recorrido en la 3.ª vía de estación. Instrucciones poco claras e incomprensibles dadas por el jefe de estación al maquinista de la maniobra. Deficiencias en la actividad de control y en la garantía de la competencia profesional de los empleados.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC, organización estatal, y al ferroviario ČD Cargo, a.s.: plena realización de las recomendaciones de seguridad emitidas por la Inspección Ferroviaria en relación con el suceso extraordinario en la estación Dolní Beřkovice del 19.6.2014.",
+  "Al gestor de la infraestructura SŽDC, organización estatal, y al ferroviario ČD Cargo, a.s.: garantizar mediante medidas propias el conocimiento por parte del gestor de la infraestructura de la competencia específica determinada de los empleados de los transportistas para la realización de actividades en la explotación de la infraestructura, incluida su obtención antes del inicio del desempeño independiente del servicio de transporte.",
+  "A la Autoridad Ferroviaria (Drážní úřad): plena realización de las recomendaciones de seguridad emitidas por la Inspección Ferroviaria en relación con el suceso extraordinario en la estación Dolní Beřkovice del 19.6.2014."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-02-16",
+ "titulo_erail": "Trains collision, 16-02-15, Bakov nad Jizerou station. (Czech Republic)",
+ "ubicacion_erail": "Bakov nad Jizerou station.",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.472152,
+ "lng": 14.9227973,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bakov nad Jizerou",
+ "estacion": "Bakov nad Jizerou"
+}

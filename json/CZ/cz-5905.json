@@ -1,0 +1,42 @@
+{
+ "id": "cz-5905",
+ "pais": "CZ",
+ "erail_id": "CZ-5905",
+ "md_es": "md-es/CZ/2019/CZ 27.01.2019 20190724_Lovetin.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-338/2019/DI",
+ "titulo": "Entrada del tren Os 21240 contra un obstáculo y descarrilamiento durante marcha inversa no asegurada en desvío Sv7, estación de Lovětín",
+ "fecha_suceso": "2019-01-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Lovětín",
+  "provincia": null,
+  "pk": "7,720",
+  "linea": "Jindřichův Hradec – Obrataň",
+  "texto": "Desvío Sv7, pk 7,720 (lugar del descarrilamiento); pk 7,740 (lugar de detención tras contacto con el obstáculo)"
+ },
+ "entidades": [
+  "Jindřichohradecké místní dráhy"
+ ],
+ "resumen": "El tren regional de pasajeros Os 21240 embistió una rama de pino rota en la vía y se detuvo en la zona del desvío Sv7 con mecanismo de retorno automático activado. El maquinista, sin comprobar que todos los bogies habían liberado las lenguas de la aguja, inició una marcha atrás no asegurada. Durante dicha maniobra, el enclavador autorretornante comenzó a mover la aguja, provocando la marcha en espiga de los ejes del segundo bogie del vehículo de servicio contra las puntas de las lenguas y su posterior descarrilamiento. No hubo lesiones ni daños materiales significativos.",
+ "causa_directa": "Cambio no autorizado de la dirección de marcha del tren Os 21240 tras una detención previa en el ámbito del desvío Sv7 con el funcionamiento de retorno automático activado, sin verificar que todos los vehículos hubieran liberado las lenguas de la aguja.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura y del transporte ferroviario por parte del maquinista, relacionado con su incorrecta evaluación de la situación producida tras el contacto con el obstáculo. Factor contribuyente: la presencia de una rama caída en la vía impidió la circulación en la dirección original.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-01-27",
+ "titulo_erail": "Train derailment, 27-01-19, Lovetín operating control point (Czech Republic)",
+ "ubicacion_erail": "Lovetín operating control point",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.2012112,
+ "lng": 15.050697,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Lovětín",
+ "estacion": "Lovětín"
+}

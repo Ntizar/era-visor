@@ -1,0 +1,41 @@
+{
+ "id": "it-md-raccomandazioni-221111",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2011/raccomandazioni-221111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/387/2012",
+ "titulo": "Descarrilamiento del tren 3793 por colapso estructural de un puente en la línea Feroleto–Marcellinara (Italia)",
+ "fecha_suceso": "2011-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "PM Feroleto–Marcellinara",
+  "texto": "Tramo ferroviario PM Feroleto-Marcellinara, en un puente con cedimento strutturale"
+ },
+ "entidades": [
+  "Agenzia Nazionale per la Sicurezza delle Ferrovie (ANSF)",
+  "Direzione Generale per le Investigazioni Ferroviarie (DGIF)"
+ ],
+ "resumen": "El 22 de noviembre de 2011 se produjo el descarrilamiento del tren 3793 en la línea ferroviaria PM Feroleto–Marcellinara como consecuencia del colapso estructural de un puente. La Dirección General para las Investigaciones Ferroviarias emitió una relación final de investigación y recomendaciones de seguridad dirigidas a la ANSF y al Gestor de Infraestructuras.",
+ "causa_directa": "Cedimento estructural de un puente que provocó el descarrilamiento del tren 3793.",
+ "causas_sistemicas": "Deficiencias en los procedimientos de vigilancia y control de estructuras ferroviarias por parte del Gestor de Infraestructuras; falta de priorización de la prevención y de actividades de rehabilitación cuando las verificaciones de estabilidad denuncian condiciones de riesgo.",
+ "recomendaciones": [
+  "A la ANSF: verificar en sus procedimientos de auditoría que el Gestor de Infraestructuras haya previsto actividades de supervisión específicas sobre sus estructuras territoriales para garantizar el cumplimiento homogéneo de los reglamentos de vigilancia y control de obras de arte, dando correcta prioridad a la prevención e interviniendo con actividades de rehabilitación cuando las verificaciones de estabilidad indiquen condiciones de riesgo, empleando profesionalidad cualificada.",
+  "A la ANSF: invitar al Gestor de Infraestructuras a evaluar la viabilidad técnico-económica de instalar sensores de alarma para peligros naturales (alarmas de posición reactivas a deformaciones del terreno, vibraciones tipizadas, etc.) en aquellos puntos que resulten merecedores de monitorización específica y continua según el análisis de riesgo hidrológico."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

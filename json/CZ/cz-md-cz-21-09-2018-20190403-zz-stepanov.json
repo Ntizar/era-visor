@@ -1,0 +1,46 @@
+{
+ "id": "cz-md-cz-21-09-2018-20190403-zz-stepanov",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2018/CZ 21.09.2018 20190403_ZZ_Stepanov.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3324/2018/DI",
+ "titulo": "Circulación no autorizada del tren R 883 más allá de la señal «Alto» en la estación de Štěpánov, entrada en vía ocupada por el tren Pn 57039",
+ "fecha_suceso": "2018-09-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Štěpánov",
+  "provincia": null,
+  "pk": "75,570",
+  "linea": "Přerov – Česká Třebová",
+  "texto": "Señal principal (de entrada) 1S, vía de estación continuación de la vía de tráfico n.º 1 en sentido desde la estación de Červenka"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s.",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 21 de septiembre de 2018, a las 7:27 h, el tren de viajeros R 883 superó la señal principal (de entrada) 1S de la estación de Štěpánov que mostraba la señal «Alto», penetrando en una vía de estación ocupada por el tren de mercancías Pn 57039. El maquinista del R 883, afectado por niebla y visibilidad reducida, confundió la señal de sección AB 1-746 (señal «Aviso») con la señal de entrada 1S y perdió la orientación espacial, sin percibir la señal «Alto». No hubo daños personales; el daño material ascendió a 10 517 CZK.",
+ "causa_directa": "No percepción de la señal «Alto» de la señal principal (de entrada) 1S de la estación de Štěpánov por parte de la persona que conduce el vehículo ferroviario del tren R 883.",
+ "causas_sistemicas": "Error involuntario del maquinista del R 883 agravado por visibilidad reducida (niebla): confusión entre la señal de sección AB 1-746 («Aviso») y la señal de entrada 1S, y pérdida de orientación espacial. Ausencia de medios técnicos de seguridad (tipo ATP) que impidieran la circulación no autorizada más allá de una señal prohibitiva. Deficiencias normativas en la actualización de licencias y certificados complementarios del maquinista cuando se producen cambios en sus limitaciones médicas.",
+ "recomendaciones": [
+  "Al Ministerio de Transportes: que en la próxima modificación de la ley nº 266/1994 Sb., de ferrocarriles, se establezcan plazos para la solicitud de nueva licencia de maquinista en caso de cambio de datos, o normas para la actualización del certificado complementario ante cambios en las limitaciones del maquinista."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Inspección Ferroviaria no emitió recomendaciones formales dado que la implantación de ERTMS en el tramo Přerov – Česká Třebová está planificada como máximo hasta el 31.12.2021 según el plan nacional vinculante. Se detectó una deficiencia en SŽDC respecto a la señalización de la señal de sección AB 1-746 (faltaba el dígito «1-» en la placa identificativa).",
+ "fecha": "2018-09-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.6710224,
+ "lng": 17.2211978,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Štěpánov",
+ "estacion": "Štěpánov"
+}

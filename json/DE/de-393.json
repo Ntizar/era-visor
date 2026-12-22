@@ -1,0 +1,43 @@
+{
+ "id": "de-393",
+ "pais": "DE",
+ "erail_id": "DE-393",
+ "md_es": "md-es/DE/2007/Untersuchungsbericht-12112007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60Uu2007/1383-3323",
+ "titulo": "Atropellamiento de un soldador de vía por el ICE 75 en la estación de Schlüchtern, Alemania",
+ "fecha_suceso": "2007-11-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Schlüchtern",
+  "provincia": null,
+  "pk": "75,200",
+  "linea": "Frankfurt (Main) Hbf – Göttingen (VzG 3600)",
+  "texto": "Estación de Schlüchtern, vía 204, aguja W 227, pk 75,200, dirección hacia la estación desde el túnel de Schlüchtern"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Fernverkehr AG"
+ ],
+ "resumen": "El 12 de noviembre de 2007, el tren ICE 75 (Hamburgo–Zúrich) atropelló a un soldador de vía que trabajaba en la aguja W 227 de la estación de Schlüchtern. El grupo de tres trabajadores realizaba tareas de soldadura durante las pausas programadas entre trenes. El maquinista no pudo detectar a los trabajadores a tiempo debido a la visibilidad restringida por curvas sucesivas y la distancia de frenado fue insuficiente para detener el tren antes del impacto. Una persona falleció y dos resultaron gravemente heridas por shock.",
+ "causa_directa": "Conducta incorrecta del encargado de tráfico (Fdl), que incumplió la Ril 408.0472 apartados 5 y 8 al no asegurar correctamente el recorrido: o bien no desactivó el funcionamiento de autoestablecimiento, o bien no colocó los bloqueos auxiliares e indicaciones de advertencia necesarios en el panel de control. Además, otorgó la autorización de circulación para el ICE 75 a pesar de que el punto de cruce 227 seguía ocupado.",
+ "causas_sistemicas": "Aseguramiento deficiente del recorrido por parte del Fdl; distraerse por trabajos de terceros (sustitución de equipo GSM-R por DB-Telematik) y olvidar anotar el bloqueo en el libro de comunicaciones telefónicas; visibilidad restringida en la aproximación a la señal S 271 por curvas sucesivas que dificultó la detección temprana de los trabajadores.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 2,
+ "notas": "DB Netz retiró inmediatamente al encargado de tráfico de su puesto y comunicó que no será destinado como Fdl en el futuro.",
+ "fecha": "2007-11-12",
+ "titulo_erail": "Accident to persons caused by RS in motion, 12/11/2007, Schlüchtern, Strecke: Hanau-Fulda Nr. 3600; Weiche 227 (Germany)",
+ "ubicacion_erail": "Schlüchtern, Strecke: Hanau-Fulda Nr. 3600; Weiche 227",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3414085,
+ "lng": 9.5099007,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Schlüchtern",
+ "estacion": "Schlüchtern"
+}

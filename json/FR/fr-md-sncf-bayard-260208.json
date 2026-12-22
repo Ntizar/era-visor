@@ -1,0 +1,41 @@
+{
+ "id": "fr-md-sncf-bayard-260208",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2008/SNCF Bayard-260208.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2008-005",
+ "titulo": "Accidente mortal en el paso a nivel n.º 37 de Bayard (52): agente golpeado por un tren mientras trabajaba en la vía",
+ "fecha_suceso": "2008-02-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Haute-Marne (52)",
+  "pk": "249,240",
+  "linea": "Blesmes Haussignemont – Chaumont",
+  "texto": "Paso a nivel n.º 37 en Bayard, vía 2, sentido Chaumont"
+ },
+ "entidades": [
+  "SNCF",
+  "RFF"
+ ],
+ "resumen": "El 26 de febrero de 2008, dos agentes trabajaban en la plataforma del paso a nivel n.º 37 en Bayard, situado junto al canal del Marne al Saona. Las barreras del PN se cerraron simultáneamente con las del puente levadizo del canal para el paso de una barcaza. El agente de seguridad interpretó erróneamente que el cierre no estaba relacionado con tráfico ferroviario y autorizó la reanudación del trabajo sin que las barreras hubieran subido. Unos minutos después, un tren llegó por la vía 2 y golpeó a uno de los agentes, que falleció.",
+ "causa_directa": "El incumplimiento por parte del agente de seguridad de las instrucciones relativas a las condiciones de reanudación del trabajo (reanudó el trabajo con las barreras del PN aún cerradas). Como causa directa secundaria, el anunciador no alertó del tren cuando el indicador de reanudación de la vigilancia de la vía 2 pasó a rojo.",
+ "causas_sistemicas": "El uso de indicadores de reanudación de la vigilancia que proporcionan información más allá de la necesaria para la seguridad pudo favorecer una interpretación errónea de las normas. La ausencia de campanilla al estar las barreras cerradas por el canal redujo los medios de alerta del anunciador, facilitando la omisión del aviso.",
+ "recomendaciones": [
+  "Recomendación nº1 (SNCF): recordar a los agentes que una normativa de seguridad debe aplicarse estrictamente y que no debe ser interpretada.",
+  "Recomendación nº2 (RFF y SNCF): examinar una modificación de la normativa para los trabajos en proximidad inmediata de un PN que no prevea ya el uso de los indicadores de reanudación de la vigilancia, sino el uso de las luces rojas viales intermitentes para alertar al anunciador de la aproximación de una circulación a fin de que emita la señal de anuncio."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-02-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

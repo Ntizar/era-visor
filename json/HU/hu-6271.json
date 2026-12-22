@@ -1,0 +1,43 @@
+{
+ "id": "hu-6271",
+ "pais": "HU",
+ "erail_id": "HU-6271",
+ "md_es": "md-es/HU/2020/HU-6271_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2020-0503-5",
+ "titulo": "Paso sin autorización de señal de «Alto» en la estación de Kaba (Hungría), tren de mercancías 48911",
+ "fecha_suceso": "2020-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kaba",
+  "provincia": null,
+  "pk": null,
+  "linea": "Jászkisér–Újfehértó",
+  "texto": "Estación de Kaba, segundo señal de entrada de tipo «C», desvío n.º 34, vía de salida cerrada del tren de mercancías n.º 48911"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-FKG Kft."
+ ],
+ "resumen": "El 27 de mayo de 2020 a las 00:13 h, la locomotora 14566 que circulaba desde Jászkisér hacia Újfehértó sobrepasó sin autorización el segundo señal de entrada de tipo «C» con señal de «¡Alto!» en la estación de Kaba, cortando el desvío n.º 34 mal dispuesto para ella. El tren de mercancías n.º 48911, que tenía señal de avance en el señal de salida de tipo «K2», quedó en la misma vía. El personal de estación detectó el suceso y dio señal manual de «¡Alto!», deteniéndose los dos trenes a 194 metros de distancia.",
+ "causa_directa": "El maquinista y el segundo trabajador obligado a la vigilancia no observaron la indicación «¡Alto!» del segundo semáforo de entrada de tipo «C» y ninguno de los dos detuvo el vehículo antes del semáforo.",
+ "causas_sistemicas": "La planificación del horario de trabajo de los empleados no tuvo en cuenta la necesidad de descanso; la mayor parte de los turnos del maquinista y del segundo vigilante fueron nocturnos, lo que condujo a agotamiento prolongado. Además, el vehículo n.º de matrícula 99 55 9481 123-5 no estaba equipado con dispositivo de vigilancia de alerta, que habría detenido el tren ante la falta de reacción del maquinista.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "El KBSZ consideró que no era necesaria la emisión de recomendaciones de seguridad dado que el suceso podía evitarse mediante el cumplimiento de las normas vigentes y la atención razonablemente esperable del personal.",
+ "fecha": "2020-05-27",
+ "titulo_erail": "Spad, 27-05-20, Kaba (Hungary)",
+ "ubicacion_erail": "Kaba",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.3689609,
+ "lng": 21.2595445,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kaba",
+ "estacion": "Kaba"
+}

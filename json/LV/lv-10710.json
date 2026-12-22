@@ -1,0 +1,46 @@
+{
+ "id": "lv-10710",
+ "pais": "LV",
+ "erail_id": "LV-10710",
+ "md_es": "md-es/LV/2025/lv-10710 - final_report _nr 5-02-3-25_en.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "5-02/3-25",
+ "titulo": "Colisión lateral entre un tren eléctrico y una dresina en la Estación de Pasajeros de Riga el 7 de agosto de 2025",
+ "fecha_suceso": "2025-08-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Estación de Pasajeros de Riga",
+  "provincia": "Riga, Letonia",
+  "pk": null,
+  "linea": null,
+  "texto": "Parque A (Parque de Vagones) de la Estación de Pasajeros de Riga, vía V7, entre los puntos kilométricos n.º 17 y n.º 31"
+ },
+ "entidades": [
+  "LDz (Latvijas dzelzceļš / Latvian Railways)",
+  "AS \"Pasažieru vilciens\"",
+  "VDzTI (Inspección Técnica Ferroviaria Estatal de Letonia)"
+ ],
+ "resumen": "El 7 de agosto de 2025, en la vía V7 del Parque A de la Estación de Pasajeros de Riga, una dresina WM15.S12 pasó la señal de maniobras M7 con indicación prohibitiva (luz azul única) e invadió la ruta ocupada por un tren eléctrico de pasajeros Ev16-0020 n.º 6234, produciéndose una colisión lateral entre ambos vehículos. El maquinista de la dresina activó el frenado de emergencia al percatarse de la ruta ocupada, pero no hubo distancia ni tiempo suficientes para evitar la colisión. No hubo víctimas mortales ni heridos graves. El accidente causó daños en la dresina, dos vehículos del tren eléctrico y la infraestructura ferroviaria.",
+ "causa_directa": "La dresina superó la señal de maniobras M7, que mostraba indicación de parada, e invadió la ruta del tren eléctrico en aproximación, provocando la colisión lateral entre la dresina y el tren de pasajeros.",
+ "causas_sistemicas": "Las características de la conciencia situacional y la interpretación de la información hicieron que la indicación de la señal NV7 y la autoridad de movimiento subsequente fueran interpretadas de forma que no correspondía a las condiciones operativas reales. El intercambio de información y la verificación cruzada antes del inicio de la circulación no fueron suficientemente eficaces, ya que la información transmitida por radio no fue confirmada mutuamente antes de la salida de la dresina. La verificación cruzada mutua dentro de la tripulación de la dresina fue incompleta. El funcionamiento inestable del sistema de comunicaciones por radio en el lugar del accidente redujo la posibilidad de confirmar de manera oportuna la recepción correcta y la comprensión de la información operativa.",
+ "recomendaciones": [
+  "Recomendación Urgente de Seguridad n.º 2025-1: Se recomendó a JSC \"Latvian Railways\" (VAS Latvijas dzelzceļš – LDz) establecer un procedimiento que prohíba al Jefe de Estación de la Estación de Pasajeros de Riga despachar o recibir trenes, o establecer una ruta de maniobra para un tren o movimiento de maniobra, cuando dicha ruta entre en conflicto con la posible continuación de un movimiento de maniobra, a menos que el Jefe de Estación haya recibido previamente una confirmación positiva del maquinista del vehículo de maniobra de que este se ha detenido completamente ante una señal que muestra una indicación de parada. Además, se recomendó al gestor de infraestructura evaluar si este procedimiento operativo debe implementarse en otras estaciones ferroviarias de su red."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-08-07",
+ "titulo_erail": "Trains collision, 7/8/2025, Riga Railway Station",
+ "ubicacion_erail": "Riga Railway Station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/lv-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 56.9199998,
+ "lng": 24.2239201,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rīga-Preču",
+ "estacion": "Rīga-Preču"
+}

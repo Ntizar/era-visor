@@ -1,0 +1,45 @@
+{
+ "id": "no-md-str-mmen-fjellhamar-050907",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2007/Strømmen-Fjellhamar-050907.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2008/06",
+ "titulo": "Colisión entre vagones descarrilados de tren de raíles y tren de mercancías en la línea principal entre Strømmen y Fjellhamar",
+ "fecha_suceso": "2007-09-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Fjellhamar",
+  "provincia": null,
+  "pk": "16,60",
+  "linea": "Lillestrøm – Oslo (Hovedbanen)",
+  "texto": "Pk 16,60, a poco más de 200 m del andén de la parada de Fjellhamar, entre Fjellhamar y Strømmen"
+ },
+ "entidades": [
+  "Jernbaneverket",
+  "CargoNet AS"
+ ],
+ "resumen": "Un tren de transporte de raíles (tren 66024) perdió un trozo de raíl de 3,5 m durante el transporte desde el área de trabajo. El trozo se enclavó entre el penúltimo vagón y la vía contigua, provocando el descarrilamiento y desacoplamiento de los dos últimos vagones, que quedaron sobresaliendo al perfil de carga de la vía adyacente. Pocos minutos después, el tren de mercancías 5722 embistió los vagones descarrilados. No hubo lesiones personales, pero sí daños considerables en los vagones, la locomotora y la vía, y la línea principal permaneció cerrada unas 10 horas.",
+ "causa_directa": "Durante la carga de raíles sustituidos, los últimos 3,5 m de un raíl se rompieron al pasar por los rodillos guía del penúltimo vagón sin ser detectado por la tripulación. El trozo cayó del vagón y se enclavó entre el raíl izquierdo de la vía principal y los largueros del vagón, provocando el descarrilamiento y posterior colisión con el tren 5722.",
+ "causas_sistemicas": "La normativa de Jernbaneverket no ofrecía orientación suficiente sobre las comprobaciones que debían realizarse al pasar de una operación de trabajo a una etapa de transporte. No se realizó ninguna comprobación final del tren y la carga tras finalizar la carga. La posibilidad de que un trozo de raíl quedara suelto no estaba identificada ni tratada en las instrucciones ni en la formación. Además, existía presión de tiempo para minimizar la demora del tren, lo que contribuyó a omitir la comprobación completa de salida.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2008/13 T: Se recomienda a la autoridad de supervisión (Dirección Nacional de Inspección Ferroviaria) que ordene a Jernbaneverket revisar de nuevo las condiciones de riesgo del uso del tren de vías largas, aclare la normativa y las relaciones de responsabilidad, y valore la instauración de una comprobación final obligatoria del tren y la carga tras la finalización de la operación de trabajo."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2007-09-05",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9406436,
+ "lng": 10.9818283,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Fjellhamar",
+ "estacion": "Fjellhamar"
+}

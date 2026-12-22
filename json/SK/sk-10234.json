@@ -1,0 +1,41 @@
+{
+ "id": "sk-10234",
+ "pais": "SK",
+ "erail_id": "SK-10234",
+ "md_es": "md-es/SK/2022/SK-10234 - 32_Varin_Vrutky (002).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21456/2022/SŽDD/107893",
+ "titulo": "Colisión de vehículo auxiliar de tracción con tren Os 3429 ZSSK detenido en el tramo Vrútky – Varín (Eslovaquia)",
+ "fecha_suceso": "2022-06-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Vrútky - Varín",
+  "provincia": null,
+  "pk": "320,801",
+  "linea": "106 A Kraľovany – Žilina – Púchov",
+  "texto": "Tramo entre estaciones Vrútky – Varín, vía principal n.º 1, pk 320,801"
+ },
+ "entidades": [
+  "ŽSR (Železnice Slovenskej republiky)",
+  "Železničná spoločnosť Slovensko, a. s."
+ ],
+ "resumen": "El 03.06.2022 a las 18:34 h, un vehículo auxiliar de tracción (HKV) 92 56 1 742 275-1 del operador ZSSK colisionó con el tren de pasajeros Os 3429 ZSSK que se encontraba detenido por avería de pantógrafo en el pk 320,801 del tramo Vrútky – Varín. El HKV circulaba a 62 km/h cuando impactó contra la composición, superando la velocidad máxima permitida para maniobras entre instalaciones. Resultaron heridas 74 personas, de las cuales 18 gravemente heridas. Se produjeron daños materiales y una interrupción total del tráfico durante 188 minutos.",
+ "causa_directa": "Incorrecta tecnología de circulación e incumplimiento de la limitación de velocidad vigente para maniobras entre instalaciones por parte del maquinista del PMD n.º 1, quien no respetó la velocidad según visibilidad.",
+ "causas_sistemicas": "Comunicación deficiente en la transmisión de la posición kilométrica del tren detenido (el número 320830 fue malinterpretado como 328130), lo que permitió que la maniobra de rescate se autorizara hasta un punto incorrecto. La forma de comunicación entre los empleados participantes no cumplía con la normativa legal vigente.",
+ "recomendaciones": [
+  "El gestor de infraestructura y el operador ferroviario realizarán durante el 4T de 2022 un control reforzado de la disciplina verbal del personal operativo.",
+  "El operador ferroviario realizará durante el 4T de 2022 un control reforzado del cumplimiento de las velocidades vigentes para las maniobras por parte de los maquinistas."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2022-06-03",
+ "titulo_erail": "Trains collision, 3/6/2022, between Varín - Vrútky",
+ "ubicacion_erail": "between Varín - Vrútky",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/sk-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

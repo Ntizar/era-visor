@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-dk2601-1",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2013/DK2601~1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "HCLJ611 2013 122",
+ "titulo": "Atropello de persona en paso a nivel 128 de Flynderupgårdstien, línea Hillerød-Snekkersten (Dinamarca)",
+ "fecha_suceso": "2013-01-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Hillerød-Snekkersten (Lille Nord)",
+  "texto": "Paso a nivel 128 sin protección con chicane, cruzado por Flynderupgårdstien"
+ },
+ "entidades": [
+  "Hovedstadens Lokalbaner A/S",
+  "Lokalbanen"
+ ],
+ "resumen": "Un joven fue atropellado y falleció en el acto al cruzar el paso a nivel 128 sin protección de la línea Hillerød-Snekkersten. El joven llevaba auriculares y salía arrastrando una bicicleta de la chicane con la espalda dirigida hacia el tren que se aproximaba a unos 100 km/h. El maquinista solo vio al joven cuando este salió al paso a nivel, a unos 20-30 metros, e inició inmediatamente una frenada de emergencia.",
+ "causa_directa": "El joven cruzó el paso a nivel sin protección con auriculares y sin prestar atención al tren que se aproximaba, saliendo de la chicane con la espalda dirigida hacia el tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La Comisión decidió no realizar investigaciones adicionales al no esperar recomendaciones preventivas ni circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "fecha": "2013-01-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

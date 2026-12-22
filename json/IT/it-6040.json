@@ -1,0 +1,49 @@
+{
+ "id": "it-6040",
+ "pais": "IT",
+ "erail_id": "IT-6040",
+ "md_es": "md-es/IT/2019/RELAZIONE INDAGINE SVIO Benevento IT-6040_Definitiva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "IT-6040",
+ "titulo": "Descarrilamiento del tren regional 3416 de EAV en ingreso a la estación de Benevento, línea Cancello–Benevento",
+ "fecha_suceso": "2019-04-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Benevento",
+  "provincia": null,
+  "pk": null,
+  "linea": "Cancello – Benevento",
+  "texto": "Ingreso en la estación de Benevento, circulando por la línea ferroviaria Cancello – Benevento"
+ },
+ "entidades": [
+  "Ente Autonomo Volturno (EAV)",
+  "Rete Ferroviaria Italiana (RFI)"
+ ],
+ "resumen": "El 06/04/2019, a las 20:15 h, el tren regional n.º 3416 de EAV, procedente de Napoli Centrale con destino a Benevento, sufrió el descarrilamiento del segundo bogie del motor ALE 126 510 AL al disponía a entrar en la estación de Benevento. El tren estaba compuesto por un motor, un remolque y un remolque piloto. No resultaron heridas las 10 personas que viajaban a bordo. La causa directa fue la rotura del primer eje macizo del segundo bogie del motor.",
+ "causa_directa": "Rotura del primer eje, de tipo macizo, del segundo bogie del motor ALE 126 510 AL, en sentido de marcha del tren.",
+ "causas_sistemicas": "Falta de detección previa del inicio de un proceso de degradación de la integridad del eje; realización de la prueba ultrasónica sobre el eje de manera no totalmente conforme con el pliego técnico; falta de un procedimiento adecuado de control de la ejecución de las pruebas ultrasónicas encomendadas a una empresa externa; falta de definición de algunos parámetros de ejecución relativos a las pruebas ultrasónicas. Causa raíz: inadecuación del sistema de mantenimiento respecto a la encomienda a operadores externos cualificados de la ejecución de las pruebas ultrasónicas.",
+ "recomendaciones": [
+  "IT-6040-01: A la ANSF, para que los sujetos interesados introduzcan en los planes de mantenimiento de vehículos modalidades de verificación y control orientadas al uso integrado de varios tipos de END (VT, MT, PT, US, RT, ET).",
+  "IT-6040-02: A la ANSF, para que se definan especificaciones técnicas detalladas para la ejecución de ensayos no destructivos, incluyendo tipología de instrumentación, competencias del personal, planificación, monitorización, registro de resultados y gestión de proveedores externos.",
+  "IT-6040-03: A la ANSF, para que se pongan en marcha actividades adecuadas de formación, mantenimiento de competencias y verificación para el personal encargado de controles visuales, planteando su eventual sujeción a procesos estructurados de cualificación.",
+  "IT-6040-04: A la ANSF, para que se verifiquen incongruencias relativas a plazos temporales/quilométricos en los planes de mantenimiento de componentes con influencia directa en la seguridad, procediendo a su resolución.",
+  "IT-6040-05: A la ANSF, para que se inicien actividades de benchmarking destinadas a implementar sistemas de trazabilidad para los ensayos no destructivos realizados en componentes con influencia directa en la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2019-06-04",
+ "titulo_erail": "Train derailment, 06-04-19, Benevento station (Italy)",
+ "ubicacion_erail": "Benevento station",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 41.1417934,
+ "lng": 14.7701379,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Benevento",
+ "estacion": "Benevento"
+}

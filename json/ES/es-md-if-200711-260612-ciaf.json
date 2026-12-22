@@ -1,0 +1,42 @@
+{
+ "id": "es-md-if-200711-260612-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-200711-260612-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0036/2011",
+ "titulo": "Arrollamiento de operario durante trabajos en puente sobre río Guadarrama entre Villaluenga-Yuncler y Villamiel de Toledo",
+ "fecha_suceso": "2011-07-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Toledo",
+  "pk": "66+480",
+  "linea": "500 Bif. Planetario (Madrid) a Valencia Alcántara",
+  "texto": "PK 66+480, tablero del puente sobre el río Guadarrama, entre las estaciones de Villaluenga-Yuncler y Villamiel de Toledo, término municipal de Bargas"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 20 de julio de 2011 a las 16:25 h, el tren de media distancia 17016 de Renfe Operadora arrolló mortalmente a un operario de la empresa contratista Coprosa que realizaba trabajos de reparación y mejora del puente sobre el río Guadarrama. El operario se encontraba dentro del gálibo de la vía en el momento del paso del tren, incumpliendo la normativa reglamentaria para este tipo de trabajos. El maquinista observó a las personas en la zona, accionó la bocina y aplicó freno de urgencia, pero no pudo evitar el arrollamiento.",
+ "causa_directa": "El operario estaba dentro del gálibo de la vía en el momento en que pasaba el tren 17016, por incumplirse lo establecido en la normativa reglamentaria para este tipo de trabajos.",
+ "causas_sistemicas": "El acta semanal de trabajos no recogía las actividades concretas modificadas respecto a lo inicialmente previsto (trabajos en tablero ejecutados en horario diurno en lugar de nocturno). La coordinación de la información sobre los horarios reales de circulación de los trenes fue deficiente: el encargado de trabajos entendió erróneamente que los trenes tenían 22 minutos de retraso cuando circulaban con puntualidad.",
+ "recomendaciones": [
+  "36/11-1 (Adif): El acta semanal de trabajos deberá recoger las actividades concretas a ejecutar y la maquinaria prevista a emplear, así como los accesos de ésta.",
+  "36/11-2 (Adif): Analizar la viabilidad de incrementar las visitas de inspección a trabajos en vía por el personal con responsabilidad en la seguridad.",
+  "36/11-3 (Adif): En las acciones formativas a los encargados de trabajos incidir en los aspectos reglamentarios sobre trabajos en vía."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-07-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

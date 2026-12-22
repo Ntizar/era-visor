@@ -1,0 +1,39 @@
+{
+ "id": "es-md-if-271011-240712-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-271011-240712-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0050/2011",
+ "titulo": "Descarrilamiento del tren de viajeros 6803 de Feve por rebase de señal en la estación de Astillero (Cantabria)",
+ "fecha_suceso": "2011-10-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Astillero",
+  "provincia": "Cantabria",
+  "pk": "540+075",
+  "linea": "24 Santander - Bilbao",
+  "texto": "Estación de Astillero, PK 540+075, sentido Santander-Bilbao, tras rebasar la señal S1/1L (PK 540+782) en indicación de parada, talonando la aguja A2"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 27 de octubre de 2011 a las 14:25 h, el tren regional de viajeros 6803 de Feve, con origen Santander y destino Bilbao, rebasó indebidamente la señal de salida S1/1L en indicación de parada en la estación de Astillero. El maquinista no conocía que ese día se había alterado el cruce habitual con el tren 6414, cambiándolo de Heras a Astillero. El tren incrementó velocidad tras pasar la señal S1/1 en aviso de parada, alcanzando 64,8 km/h, y solo aplicó el freno al percatarse de la señal S1/1L en rojo, a unos 170 m de distancia. Se produjo el talonamiento de la aguja A2 y el descarrilamiento del segundo eje del primer bogie del vehículo de cabeza.",
+ "causa_directa": "Rebase indebido por el tren de viajeros 6803 de la señal de salida S1/1L en indicación de parada, por incumplimiento de las órdenes dadas por las señales al personal de conducción.",
+ "causas_sistemicas": "El maquinista no fue informado de la alteración del punto de cruce (de Heras a Astillero) provocada por el retraso del tren. Tras reconocer la señal S1/1 en aviso de parada, incrementó la velocidad en lugar de detenerse, incumpliendo el artículo 2/03/00 del Reglamento de Señales de Feve. La aplicación del frenado de emergencia se retrasó hasta una distancia inferior a la de visibilidad de la señal (170 m frente a 210 m disponibles).",
+ "recomendaciones": [
+  "R50/11-1 (destinatario: Feve): En la formación impartida al personal de conducción incidir en las actitudes y comportamientos que son fuente de riesgos para la circulación, insistiendo en el estricto cumplimiento del Reglamento de Circulación de Trenes y de Señales de Feve."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

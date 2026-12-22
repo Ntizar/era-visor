@@ -1,0 +1,37 @@
+{
+ "id": "fi-md-c1-2010r-datasummary-19022010",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/C1_2010R_DataSummary_19022010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión de unidad de maniobras contra topador de vía en terminal de descarga de Neste Oil Oyj en Kilpilahti",
+ "fecha_suceso": "2010-02-19",
+ "tipo_informe": "otro",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Instalaciones de la terminal de descarga de Neste Oil Oyj en Kilpilahti"
+ },
+ "entidades": [
+  "Neste Oil Oyj"
+ ],
+ "resumen": "El 19 de febrero de 2010 a las 4:43, una unidad de maniobras compuesta por una locomotora diésel Dr14 y 51 vagones cisterna colisionó contra el topador de vía en las instalaciones de la terminal de descarga de Neste Oil Oyj en Kilpilahti. Un vagón cisterna resultó gravemente dañado y las ruedas de otro presentaron aplastamientos. El topador de vía de la vía también resultó dañado. Además, algunas tuberías de gas de la refinería de Neste se deformaron y el aislamiento y los soportes de las tuberías sufrieron daños.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

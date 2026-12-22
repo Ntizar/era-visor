@@ -1,0 +1,52 @@
+{
+ "id": "uk-1128",
+ "pais": "GB",
+ "erail_id": "UK-1128",
+ "md_es": "md-es/UK/2011/120927_R212012_Jewellery_Quarter_20042011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "21/2012",
+ "titulo": "Colapso de la catenaria cerca de la parada de tranvía Jewellery Quarter, Midland Metro, Birmingham",
+ "fecha_suceso": "2011-04-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Jewellery Quarter",
+  "provincia": "Birmingham",
+  "pk": null,
+  "linea": "Midland Metro (Wolverhampton St. George's – Birmingham Snow Hill)",
+  "texto": "Poste de OLE 18512, a unos 230 m del lado de Wolverhampton de la parada de tranvía de Jewellery Quarter, en curva a la izquierda, línea de Birmingham, dirección hacia Birmingham"
+ },
+ "entidades": [
+  "National Express Midland Metro",
+  "West Midlands Passenger Transport Executive and Authority",
+  "National Express West Midlands",
+  "Brecknell Willis",
+  "VolkerRail Power",
+  "Keltbray Aspire"
+ ],
+ "resumen": "El 20 de abril de 2011, el Tranvía n.º 13 de Midland Metro chocó con un voladizo de la catenaria que se había desprendido parcialmente de su poste de soporte al aproximarse a la parada de Jewellery Quarter. El impacto dañó gravemente el pantógrafo y provocó el colapso progresivo de la OLE a lo largo de unos 200 metros, causando daños adicionales al tranvía. Seis pasajeros (tres adultos y tres infantiles) requirieron tratamiento hospitalario. El servicio quedó interrumpido entre las paradas de Jewellery Quarter y Soho Benson Road hasta el 24 de abril.",
+ "causa_directa": "El voladizo se desprendió porque el manguito reductor que lo conectaba con el poste de soporte se fracturó tras someterse a una sobrecarga mecánica, causada por la combinación del voladizo quedando momentáneamente restringido y la introducción de una carga anormal o cargas de servicio dentro de la OLE.",
+ "causas_sistemicas": "La restricción del voladizo, la forma en que se instaló, la temperatura ambiente y las holguras reducidas en torno a los componentes tensionados fueron posibles factores contribuyentes. La RAIB identificó deficiencias en el conocimiento de los mecanismos de fallo de la OLE, el control de cambios de componentes críticos para la seguridad, la gestión de riesgos durante incidentes y el mantenimiento de competencias obligatorias de la tripulación.",
+ "recomendaciones": [
+  "Asegurar que NXMM conozca los mecanismos de fallo relevantes dentro del sistema de OLE y prevenga incidentes similares",
+  "Implementar un control de cambios adecuado para los componentes críticos para la seguridad de la OLE",
+  "Gestionar los posibles riesgos creados por la incapacidad de un conductor durante un incidente",
+  "Evaluar las competencias obligatorias de conductores y CSRs e implementar medidas para asegurar que todas las competencias esenciales se mantienen"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2011-04-20",
+ "titulo_erail": "Trains collision with an obstacle, 2011-04-20, Jewellery Quarter, Birmingham. (United Kingdom)",
+ "ubicacion_erail": "Jewellery Quarter, Birmingham.",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4899309,
+ "lng": -1.9142628,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jewellery Quarter",
+ "estacion": "Jewellery Quarter"
+}

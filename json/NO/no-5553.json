@@ -1,0 +1,42 @@
+{
+ "id": "no-5553",
+ "pais": "NO",
+ "erail_id": "NO-5553",
+ "md_es": "md-es/NO/2017/NO 16.12.2017 2018-11 Grorud.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2018/11",
+ "titulo": "Colisión entre locomotora auxiliar y vagones de madera en la estación de Grorud, Oslo (Noruega)",
+ "fecha_suceso": "2017-12-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Grorud",
+  "provincia": "Oslo",
+  "pk": null,
+  "linea": "Alnabru–Lørenskog",
+  "texto": "Estación de Grorud, Oslo. El tren circulaba desde Alnabru hacia Lørenskog."
+ },
+ "entidades": [
+  "CargoNet AS",
+  "Bane NOR SF",
+  "Railpool GmbH",
+  "Norsk Togteknikk AS"
+ ],
+ "resumen": "El 16 de diciembre de 2017 a las 23:29, la locomotora auxiliar del tren de madera 8061 embistió el vagón más trasero en la estación de Grorud, Oslo. La colisión fue tan violenta que troncos de madera cayeron del tren y acabaron en el andén y las vías. Un tren de cercanías había cruzado el lugar unos 20 segundos antes, y no había personas en el andén, por lo que no hubo daños personales. El maquinista de la locomotora auxiliar perdió la noción de la velocidad al no tener control visual de la distancia al tren.",
+ "causa_directa": "El maquinista de la locomotora auxiliar no tenía control visual de la distancia al tren y perdió la noción de la velocidad, de modo que esta resultó excesiva, provocando la colisión con el vagón más trasero.",
+ "causas_sistemicas": "Un nivel elevado de estrés debido a problemas técnicos y retrasos acumulados, junto con un patrón de sueño alterado por el régimen de turnos, influyeron negativamente en la capacidad de juicio y el comportamiento del maquinista, llevándole a omitir rutinas de seguridad. La empresa tenía un enfoque excesivo en la explotación y presión de tiempo en detrimento de la seguridad. Además, el sistema de alarmas generaba muchas falsas alertas, lo que provocaba que el regulador de tráfico ignorara señales potencialmente peligrosas.",
+ "recomendaciones": [
+  "Recomendación JB 2018/17T: Se recomienda a la Autoridad Ferroviaria Estatal (Noruega) que pida a las empresas ferroviarias que refuercen su gestión de la seguridad para detectar el riesgo aumentado de errores humanos en situaciones operativas de presión."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-12-16",
+ "titulo_erail": "Trains collision, 16-12-17, Grorud Station (Norway)",
+ "ubicacion_erail": "Grorud Station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

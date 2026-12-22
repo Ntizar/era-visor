@@ -1,0 +1,43 @@
+{
+ "id": "cz-10221",
+ "pais": "CZ",
+ "erail_id": "CZ-10221",
+ "md_es": "md-es/CZ/2022/CZ-10221 - 221114_Final_report_Bohumin_Vrbice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1297/2022/DI",
+ "titulo": "Colisión de una maniobra con una locomotora estacionada en la estación de Bohumín, distrito Bohumín-Vrbice",
+ "fecha_suceso": "2022-04-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bohumín",
+  "provincia": null,
+  "pk": "272,197",
+  "linea": null,
+  "texto": "vía de estación n.º 624, distrito Bohumín-Vrbice"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "Rail Cargo Carrier – Czech Republic, s. r. o."
+ ],
+ "resumen": "El 19 de abril de 2022 a las 3:57 h, en la estación de Bohumín (distrito Bohumín-Vrbice), una maniobra de maniobras compuesta por un vehículo ferroviario de tracción circulando de forma independiente colisionó con un vehículo ferroviario de tracción estacionado en la vía de estación n.º 624. El suceso se debió a que el maquinista estableció incorrectamente la ruta de maniobras hacia una vía no acordada previamente con el despachador de vía. No hubo daños personales, pero los daños materiales ascendieron a 19 331 295 Kč.",
+ "causa_directa": "Establecimiento de la ruta de maniobras desde la vía de estación n.º 604a a la vía de estación n.º 624, es decir, a un lugar que el maquinista no determinó al acordar la maniobra con el despachador de vía 3G del Puesto de Despacho Central de Přerov, causado por su error inconsciente al operar el aparato de enclavamiento y la omisión de comprobar el correcto establecimiento de la ruta.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La Inspección Ferroviaria advierte sobre la obsolescencia de los monitores de 19\" en los puestos de servicio unificados del PCDP Přerov y propone valorar su sustitución por monitores de mayores dimensiones para mejorar la distinguibilidad de los elementos mostrados y reducir el riesgo de confusión. Hallazgos complementarios: la autorización de maniobras concedida por el despachador no contenía toda la información prescrita; el maquinista puso la unidad en movimiento en la vía n.º 632 sin haber recibido aviso previo sobre la vía n.º 604a ni la señal fija de maniobras válida.",
+ "fecha": "2022-04-19",
+ "titulo_erail": "Trains collision, 19-04-22, Bohumín station, district Vrbice (Czech Republic) ",
+ "ubicacion_erail": "Bohumín station, district Vrbice, track No. 624, km 272,197",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.9007686,
+ "lng": 18.3595735,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bohumín",
+ "estacion": "Bohumín"
+}

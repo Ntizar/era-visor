@@ -1,0 +1,50 @@
+{
+ "id": "no-md-2010-07-sinsen-100909",
+ "pais": "NO",
+ "erail_id": null,
+ "md_es": "md-es/NO/2009/2010-07 Sinsen-100909.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2010/07",
+ "titulo": "Retroceso por deslizamiento de tren de metro MX3000 en la estación de Sinsen, Oslo, 10 de septiembre de 2009",
+ "fecha_suceso": "2009-09-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Sinsen",
+  "provincia": null,
+  "pk": null,
+  "linea": "Metro de Oslo, línea 5",
+  "texto": "Estación de metro de Sinsen, justo antes del borde del andén"
+ },
+ "entidades": [
+  "Oslo T-banedrift AS",
+  "Oslo Vognselskap AS",
+  "Siemens",
+  "Kollektivtransportproduksjon AS"
+ ],
+ "resumen": "El jueves 10 de septiembre de 2009 a las 06:05, el tren 502 (línea 5) comenzó a deslizarse sin control hacia atrás justo antes del borde del andén en la estación de metro de Sinsen. El tren se deslizó unos 200 metros antes de detenerse. La comisión había recibido previamente varios avisos sobre sucesos de deslizamiento con los vagones MX3000 sobre raíles resbaladizos. Se descubrió que el sistema de frenado de emergencia que bloquea el primer bogie no estaba programado para gestionar el deslizamiento hacia atrás.",
+ "causa_directa": "Probablemente hubo contaminación en la vía que hizo resbaladiza la superficie de rodadura. La parte del sistema de frenado de emergencia que bloquea el primer bogie del tren no estaba programada para tener en cuenta el deslizamiento hacia atrás.",
+ "causas_sistemicas": "Insuficiente prueba del MX3000 sobre raíles resbaladizos; protección contra deslizamiento no ajustada de forma óptima; deficiencias en la formación de conductores en relación con los frenos y las condiciones de adherencia; falta de mantenimiento adecuado del MX3000 y de los raíles; énfasis excesivo en proteger el material contra golpes de rueda en detrimento de la fricción disponible; cooperación interna de OTD no óptima.",
+ "recomendaciones": [
+  "Recomendación JB 2010/09T: A la Autoridad Ferroviaria de Noruega que aconseje a OTD que evalúe si la comprobación de la lubricación de la pestaña puede mejorarse.",
+  "Recomendación JB 2010/10T: A la Autoridad Ferroviaria de Noruega que aconseje a OTD que evalúe si el lavado u otras medidas documentables deben realizarse más allá de las semanas 38-45, de modo que se cumpla el Reglamento de Requisitos en todas las condiciones.",
+  "Recomendación JB 2010/11T: A la Autoridad Ferroviaria de Noruega que aconseje a OTD que evalúe si la formación de los conductores relacionada con la conducción y el frenado debe reforzarse.",
+  "Recomendación JB 2010/12T: A la Autoridad Ferroviaria de Noruega que aconseje a OTD que evalúe si los procedimientos internos deben mejorarse, de modo que todos los departamentos operativos reciban información suficiente respecto a todas las cuestiones de relevancia para la actividad de OTD."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9373856,
+ "lng": 10.7818292,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Sinsen",
+ "estacion": "Sinsen"
+}

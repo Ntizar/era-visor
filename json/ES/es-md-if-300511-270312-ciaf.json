@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-300511-270312-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2011/IF-300511-270312-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0024/2011",
+ "titulo": "Descarrilamiento del tren de viajeros 8476 en la entrada de la estación de Calatayud (Zaragoza)",
+ "fecha_suceso": "2011-05-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Calatayud",
+  "provincia": "Zaragoza",
+  "pk": "224+556",
+  "linea": "50 Madrid Puerta de Atocha a Límite Adif-TP Ferro",
+  "texto": "PK 224+556, entrada a la estación de Calatayud, lado Zaragoza, en el desvío S1 CAL 2, tramo Calatayud – Bifurcación cambiador de Plasencia de Jalón"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 30 de mayo de 2011 a las 07:20, el tren de viajeros de media distancia 8476 de Renfe Operadora, procedente de Zaragoza-Delicias con destino Calatayud, descarrilla a la entrada de la estación de Calatayud. El jefe de circulación del CRC detectó que el desvío S1 CAL 2 no daba comprobación y, tras ser informado de que el equipo de mantenimiento tardaría unos 30 minutos en llegar, autorizó al maquinista a rebasar la señal de entrada E CAL M2 con marcha a la vista y reconocimiento del espadín y corazón del desvío. El tren reinició la marcha y al pasar por el corazón del desvío a 27 km/h descarrilaron los cuatro ejes del primer coche. No se produjeron daños personales.",
+ "causa_directa": "Fallo técnico de las instalaciones: no funcionó adecuadamente el desvío S1 CAL 2, concretamente un fallo mecánico en el motor 1 del corazón del desvío.",
+ "causas_sistemicas": "Las precipitaciones en el momento del suceso pudieron dificultar la visualización de la disposición de los elementos del desvío por parte del maquinista. La normativa vigente sobre rebases de señal no está adaptada a las nuevas tecnologías de alta velocidad, y los contenidos formativos sobre aparatos de vía de alta velocidad podrían reforzarse.",
+ "recomendaciones": [
+  "Establecer pautas de actuación claras y lógicas para el personal de circulación y conducción en los casos de rebases de señal con orden de comprobación de los aparatos de vía, adaptando la normativa a las nuevas tecnologías (alta velocidad). Destinatario: Dirección General de Ferrocarriles (DGF). Ref: 24/11-1.",
+  "Analizar la viabilidad de reforzar los contenidos de los programas de formación para la obtención del título de conducción en lo referente a los conocimientos técnicos sobre aparatos de vía de alta velocidad y especialmente de los desvíos. Destinatario: Dirección General de Ferrocarriles (DGF). Ref: 24/11-2."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

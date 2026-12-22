@@ -1,0 +1,49 @@
+{
+ "id": "sk-md-sk-10754-z-vere-n-spr-va-z-vy-etrovania-v-nej-nehody-pezinok",
+ "pais": "SK",
+ "erail_id": null,
+ "md_es": "md-es/SK/2025/sk-10754 - záverečná správa z vyšetrovania vážnej nehody - pezinok.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "SKAD/2026/001",
+ "titulo": "Colisión entre trenes REX 1814 y EX 620 (ZSSK) en DOD Pezinok, línea 125, por paso de señal en rojo",
+ "fecha_suceso": "2025-11-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pezinok",
+  "provincia": null,
+  "pk": "18,266",
+  "linea": "125 A Púchov — Bratislava estación principal",
+  "texto": "Tramo ŽST Pezinok — Svätý Jur, estación de paso telecontrolada (DOD) Pezinok, pk 18,266"
+ },
+ "entidades": [
+  "ŽSR",
+  "Železničná spoločnosť Slovensko, a. s."
+ ],
+ "resumen": "El 9 de noviembre de 2025 a las 19:29 h, el tren REX 1814 (ZSSK) pasó la señal de salida L 4 en posición «Alto» en el DOD Pezinok e invadió la ruta establecida para el tren EX 620 (ZSSK), produciéndose una colisión del EX 620 contra la parte trasera del REX 1814. El accidente dejó 23 heridos graves y 104 leves, con destrucción total de la locomotora HKV n.º 91 56 6 y daños en varios coches y en la infraestructura. La circulación quedó interrumpida totalmente durante 2028 minutos y parcialmente durante 2348 minutos adicionales.",
+ "causa_directa": "No respeto de la señal 1 «Alto» en la señal de salida L 4 que prohibía la marcha, por parte del maquinista del tren REX 1814 (ZSSK).",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Para ZSSK: Reentrenar extraordinariamente a los maquinistas sobre conocimientos del sistema de señales, reglamento Z 1 y conocimiento de la línea; intensificar la actividad de control.",
+  "Para ZSSK: Ampliar demostrablemente la actividad preventiva, especialmente en el ámbito del conocimiento repetido de la línea para los maquinistas.",
+  "Para ŽSR: Actualizar el art. 864 del reglamento Z 1 para garantizar que el empleado que dirige el tráfico proporcione al maquinista información necesaria para una orientación adecuada sobre la situación actual del tráfico en casos que afecten a la seguridad (adelantamientos, cambios de itinerario, restricciones, órdenes de detención).",
+  "Para ŽSR: Tras la actualización del art. 864, adoptar medidas para garantizar un nivel superior de comunicación en casos que afecten a la seguridad del tráfico.",
+  "Para ŽSR: Intensificar demostrablemente la actividad de control centrada en el cumplimiento del art. 864 del reglamento Z 1."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2025-11-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.2824621,
+ "lng": 17.2703826,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pezinok",
+ "estacion": "Pezinok"
+}

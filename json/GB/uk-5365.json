@@ -1,0 +1,51 @@
+{
+ "id": "uk-5365",
+ "pais": "GB",
+ "erail_id": "UK-5365",
+ "md_es": "md-es/UK/2017/UK 28.05.2017 110728_R122011_AOCLs Class Inv.md",
+ "modelo": "qwen4-max",
+ "expediente": "03/2018",
+ "titulo": "Desprendimiento y descontrol de un remolque empujado por un gator cerca de Hope, Derbyshire (línea Hope Valley)",
+ "fecha_suceso": "2017-05-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Earles Sidings",
+  "provincia": "Derbyshire",
+  "pk": null,
+  "linea": "Hope Valley entre Manchester y Sheffield",
+  "texto": "El descontrol se inició en el viaje de retorno aproximadamente en 166 millas 0 cadenas y el remolque se detuvo en un enlace cruzado (cambio de agujas) en Earles Sidings, en 165 millas 4 cadenas, cerca de Hope; el equipo se había introducido en la vía en las vías de Grindleford (159 millas 6 cadenas) para trabajar en el túnel de Cowburn (172 millas 44 cadenas). Millas medidas desde London St Pancras (vía Toton)."
+ },
+ "entidades": [
+  "Network Rail",
+  "Vital Rail",
+  "AMCO Rail",
+  "Permaquip"
+ ],
+ "resumen": "El domingo 28 de mayo de 2017, hacia las 06:30 hrs, un remolque empujado por un pequeño tractor ferroviario («gator») entre Edale y Bamford se desprendió y circuló sin control durante aproximadamente 1 milla (1,6 km), deteniéndose en un cambio de agujas de Earles Sidings, cerca de Hope. El perno del trinquete y su pasador de seguridad habían salido, separando el remolque del gator, y la manguera hidráulica de freno estaba desconectada; además los frenos del remolque habían sido desactivados mecánicamente por el personal porque estaban agarrotados en posición aplicada. El operador siguió al remolque con el gator para avisar a quienes estuvieran en la vía. No hubo heridos que requirieran atención médica ni daños significativos en la infraestructura, el remolque o el gator.",
+ "causa_directa": "El remolque se desprendió en la pendiente porque se desacopló del gator mientras sus frenos estaban desactivados: el pasador de acoplamiento de la barra de remolque había caído (el pasador de seguridad se insertó casi con toda seguridad en la orientación incorrecta) y la manguera hidráulica entre gator y remolque no estaba correctamente conectada.",
+ "causas_sistemicas": "Los frenos del remolque fueron desactivados por el personal para permitir su recuperación tras quedar agarrotados, probablemente porque la manguera de freno hidráulica no se conectó correctamente al introducir el equipo en la vía. Un posible factor subyacente fue que los registros de competencias críticas para la seguridad del operador de la máquina no se correspondían con las evaluaciones realizadas ni con su experiencia real. Se observó además una serie de incumplimientos de normas y procedimientos en el uso del gator y el remolque, incluida la falta de disponibilidad del certificado de aceptación de ingeniería del remolque.",
+ "recomendaciones": [
+  "Network Rail: proporcionar instrucciones claras y formación a los usuarios de vagonetas y remolques sobre raíles sobre los procedimientos a seguir ante fallos (p. ej. del sistema de frenado) que requieran su recuperación, evitando medidas ad hoc.",
+  "Network Rail: investigar los arreglos de gestión de las competencias críticas para la seguridad en su Unidad de Entrega de Manchester para esclarecer la discrepancia entre registros, evaluaciones y experiencia real, valorar si ocurre en otros lugares y actuar según un plan con plazos definidos.",
+  "Network Rail: comprender los factores que llevaron a los incumplimientos identificados en su Unidad de Entrega de Manchester e implementar medidas para mejorar el cumplimiento de normas y códigos de prácticas, valorando su aplicación a otras actividades y lugares.",
+  "Punto de aprendizaje: no desactivar el funcionamiento de los frenos de remolques y vagonetas sobre raíles salvo que se haya establecido una mitigación alternativa que evite el desprendimiento.",
+  "Punto de aprendizaje: realizar antes del uso el conjunto completo de pruebas de frenado prescritas, comprobando tanto la aplicación como la liberación correcta de los frenos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Acciones ya adoptadas: Network Rail difundió un boletín de seguridad sobre la orientación correcta del pasador de seguridad y revisó los registros de competencia del depósito de Chinley; Permaquip actualizó los manuales de usuario y mantenimiento de las barras de remolque e incluyó la inspección del pasador de seguridad en el régimen de mantenimiento. Las recomendaciones se dirigen también a la Office of Rail and Road conforme al artículo 12 de las Reglamentaciones de 2005.",
+ "fecha": "2017-05-28",
+ "titulo_erail": "Runaway, 28-05-17, Hope (United Kingdom)",
+ "ubicacion_erail": "Hope",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 53.3459832,
+ "lng": -1.7296279,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Hope",
+ "estacion": "Hope"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "uk-0822",
+ "pais": "GB",
+ "erail_id": "UK-0822",
+ "md_es": "md-es/UK/2013/140116_R022014_Castle_Donington_21012013.md",
+ "modelo": "qwen4-max",
+ "expediente": "02/2014",
+ "titulo": "Descarrilamiento de un tren de mercancías en Castle Donington, Leicestershire",
+ "fecha_suceso": "2013-01-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Leicestershire",
+  "pk": null,
+  "linea": "Stenson Junction–Sheet Stores Junction (línea Chellaston de subida)",
+  "texto": "Punto inicial de descarrilamiento en 123 millas 1502 yardas, línea Chellaston de subida, vía doble entre Stenson Junction y Sheet Stores Junction; el tren se detuvo cerca de Hemington con el vigésimo vagón obstruyendo la vía adyacente"
+ },
+ "entidades": [
+  "Network Rail",
+  "Freightliner Heavy Haul Ltd",
+  "DB Schenker Rail (UK) Ltd"
+ ],
+ "resumen": "Aproximadamente a las 19:55 horas del 21 de enero de 2013, el decimoctavo vagón de un tren de mercancías vacío de 26 vagones que circulaba de Crewe Basford Hall a Toton descarriló en Castle Donington, Leicestershire, a 47 mph (76 km/h). Los dos vagones siguientes fueron arrastrados al descarrilamiento al pasar por un enlace cruzado en dirección contraria y el tren se dividió entre los vagones decimonoveno y vigésimo, provocando la aplicación automática del freno. El tren se detuvo cerca de Hemington tras recorrer aproximadamente una milla (1,6 km), con el vigésimo vagón obstruyendo la vía adyacente; un tren de pasajeros vacío que se aproximaba por esa vía fue detenido por el señalero que puso las señales en rojo. Nadie resultó herido, pero hubo daños extensos en la vía y en el equipamiento de señalización, y la línea permaneció cerrada hasta el 26 de enero de 2013.",
+ "causa_directa": "La ondulación cíclica (cyclic top) existente antes del punto de descarrilamiento excitó la suspensión del decimoctavo vagón, provocando la descarga de la rueda delantera izquierda y su descarrilamiento hacia la izquierda.",
+ "causas_sistemicas": "Recurrencia de fallos de cyclic top en las inmediaciones del descarrilamiento sin que la inspección y el mantenimiento rutinarios mantuvieran la vía en estado aceptable; el stoneblowing previsto el 20 de noviembre de 2012 se detuvo antes de alcanzar el punto de descarrilamiento por falta de tiempo. El balasto estaba contaminado, dejando la vía inadecuadamente soportada y favoreciendo la reaparición del cyclic top; la renovación del balasto había sido identificada como necesaria pero no estaba programada hasta 2016/17, conforme a la política de renovaciones de Network Rail para la ruta.",
+ "recomendaciones": [
+  "Network Rail: revisar y, si es necesario, mejorar la planificación del soplado de balasto (stoneblowing) para disponer de tiempo suficiente dentro de la ocupación y, si esta se reduce, replanificar el trabajo priorizando las ubicaciones de mayor prioridad.",
+  "RSSB, en colaboración con el sector ferroviario: revisar los requisitos del Libro de Reglas sobre la actuación tras una aplicación anormal del freno en un tren de mercancías y modificarlos para reducir el riesgo de colisión con un vehículo descarrilado, considerando cuándo y con qué rapidez contactar con el señalero y advertir al primer tren por la vía adyacente."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Tren 6Z68, servicio departamental vacío de las 15:01 desde Crewe Basford Hall a Toton, locomotora clase 66 y 26 vagones (366 m, 510 t remolcadas); primer vagón descarrilado OBA110223, construido en 1977, vagón abierto de dos ejes con suspensión de ballestas parabólicas. Tres lecciones aprendidas: comprobación de la vía tras el paso de trenes después de trabajos de elevación y acolchado; uso de personal cualificado para levantar restricciones de velocidad; comunicación clara de información de seguridad.",
+ "fecha": "2013-01-21",
+ "titulo_erail": "Train derailment, 2013-01-21, Castle Donington (United Kingdom)",
+ "ubicacion_erail": "Castle Donington",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

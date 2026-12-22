@@ -1,0 +1,40 @@
+{
+ "id": "es-4494",
+ "pais": "ES",
+ "erail_id": "ES-4494",
+ "md_es": "md-es/ES/2014/ES 18.11.2014 151124-141118-IF-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0061/2014",
+ "titulo": "Descarrilamiento de tren de mercancías en la vía EV de Tarragona Clasificación (Tarragona)",
+ "fecha_suceso": "2014-11-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Tarragona Clasificación",
+  "provincia": "Tarragona",
+  "pk": "0+571",
+  "linea": "622 Aguja Clasif. PK 272,0 – Tarragona Clasificación",
+  "texto": "PK 0+571, vía EV entre Aguja Clasificación km 272 y Tarragona Clasificación, sentido a señal 4-O/B"
+ },
+ "entidades": [
+  "Transfesa Rail",
+  "Adif"
+ ],
+ "resumen": "El 18 de noviembre de 2014 a las 21:17 h, el tren de mercancías 87503 de Transfesa Rail descarriló en la vía EV de Tarragona Clasificación mientras circulaba a unos 6,9 km/h bajo limitación temporal de velocidad de 10 km/h. Descarrilaron los vagones 4º y 5º (vagones-cisterna con óxido de propileno), recorriendo 60 metros hasta detenerse. No hubo víctimas ni daños medioambientales. El accidente fue causado por el mal estado de la infraestructura, con sujeciones y traviesas deficientes.",
+ "causa_directa": "El accidente se produjo por el fallo de la infraestructura, concretamente la vía se abrió al paso el tren por encontrarse en estado deficiente sus sujeciones y traviesas.",
+ "causas_sistemicas": "En la zona del accidente estaba establecida una limitación temporal de velocidad a 10 km/h desde el año 2010 debido al estado de la vía, sin que se hubiera ejecutado la renovación proyectada.",
+ "recomendaciones": [
+  "61/14-1: Impulsar la realización de un mantenimiento, tanto preventivo como correctivo, con el objeto de conservar la vía EV de Tarragona Clasificación en condiciones que permitan circular con seguridad. Destinatario: AESF. Implementador: Adif."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-18",
+ "titulo_erail": "Train derailment, 18-11-14, Tarragona Classificació station (Tarragona) (Spain)",
+ "ubicacion_erail": "Tarragona Classificació station (Tarragona)",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

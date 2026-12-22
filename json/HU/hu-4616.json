@@ -1,0 +1,45 @@
+{
+ "id": "hu-4616",
+ "pais": "HU",
+ "erail_id": "HU-4616",
+ "md_es": "md-es/HU/2014/HU 16.12.2014 2014_1357_FR.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1357-5",
+ "titulo": "Paso de señal en rojo por tren n.º 21125 en la estación de Rákosrendező (Hungría)",
+ "fecha_suceso": "2014-12-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Rákosrendező",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Rákosrendező, señal individual de salida K3, desvío n.º 16"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 16 de diciembre de 2014, el tren n.º 21125 que circulaba entre la Planta Principal de Istvántelek y la estación de Budapest-Nyugati superó sin autorización la señal individual de salida K3 en posición «Alto» en la estación de Rákosrendező. El maquinista interpretó erróneamente la señalización amarilla de la señal K2 de la vía contigua como referente a su propio tren. Tras superar la señal, el tren desvió el desvío n.º 16 dispuesto incorrectamente y se detuvo tras recorrer unos 20 metros más allá del desvío. No hubo lesiones personales ni daños graves en el material rodante; el desvío resultó ligeramente dañado.",
+ "causa_directa": "El maquinista interpretó erróneamente, como referido a su propio tren, la indicación de autorización de paso en la señal individual de salida adyacente K2, y superó la señal K3 en posición de prohibido el avance.",
+ "causas_sistemicas": "El maquinista podía encontrarse fatigado por acumulación de factores (privación de sueño, servicio en dos noches consecutivas, conducción previa de 220 km y 3 horas), lo que le impidió interpretar correctamente las señales durante un breve periodo. La presión temporal para no retrasar la salida del tren n.º 2126 también contribuyó al error. Además, existían contradicciones e inconsistencias en la regulación del tráfico ferroviario entre Istvánteleki Főműhely y Rákosrendező, resueltas en la práctica según costumbres locales no reguladas formalmente.",
+ "recomendaciones": [
+  "BA2014-1357-5-01: Se propone a la Autoridad Nacional de Transporte y, a través de ella, a las compañías ferroviarias afectadas, que revisen los procedimientos actualmente aplicados a fin de que la circulación de los trenes entre Rákosrendező e Istvánteleki Főműhely se ajuste a las instrucciones que forman parte del sistema de gestión de la seguridad."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-16",
+ "titulo_erail": "Spad, 16-12-14, Budapest, Rákosrendezo station (Hungary)",
+ "ubicacion_erail": "Budapest, Rákosrendezo station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.5269462,
+ "lng": 19.0908622,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rákosrendező",
+ "estacion": "Rákosrendező"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "es-md-if-240909-310510-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-240909-310510-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0050/2009",
+ "titulo": "Incidente ferroviario por rotura de eje en tren de viajeros FEVE en el apeadero de Cazoña (Cantabria)",
+ "fecha_suceso": "2009-09-24",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "apeadero de Cazoña",
+  "provincia": "Cantabria",
+  "pk": "527+485",
+  "linea": "Oviedo-Santander (L-21), tramo Santander-Llanes (T-23)",
+  "texto": "P.K. 527+485 del tramo Santander-Llanes, coincidente con el andén de la vía par del apeadero de Cazoña (Santander)"
+ },
+ "entidades": [
+  "FEVE"
+ ],
+ "resumen": "El 24 de septiembre de 2009 a las 13:50 h, durante la parada comercial del tren de viajeros 6722 de FEVE en el apeadero de Cazoña (Santander), se activó la señal del sistema antibloqueo de rueda y al intentar reanudar la marcha un bogie permanecía frenado. Tras solicitar socorro y acoplar las unidades, el jefe de maquinistas detectó la rotura de la sección completa de la mangueta del tercer eje del vehículo motor remolcado 3806, último de la composición. La vía quedó interceptada durante 6 horas y 16 minutos, suprimiendo un tren parcialmente y nueve totalmente, con un retraso total de 122 minutos en trece trenes.",
+ "causa_directa": "La rotura de la sección completa de la mangueta de un eje, correspondiente al último coche de la composición del tren. La rotura pudo ser ocasionada por una fisura previa cuyo origen se encuentra en dos entallas, posiblemente producidas en un proceso de calado.",
+ "causas_sistemicas": "Existencia de ejes recuperados mediante recarga con soldadura (procedimiento prohibido desde hacía 5 años) sin trazabilidad suficiente para identificarlos. Insuficiente control de calidad en los procesos de calado de ejes. Falta de inspección por ultrasonidos sistemática en los planes de mantenimiento preventivo.",
+ "recomendaciones": [
+  "50/09-1 (FEVE): Establecer un sistema para asegurar la adecuada trazabilidad de las operaciones realizadas a los ejes.",
+  "50/09-2 (FEVE): Incluir, en el tipo de intervención que sea más factible de los establecidos en el plan de mantenimiento de cada una de las series de material, una inspección por ultrasonidos que permita la localización de fisuras. Seguimiento de resultados.",
+  "50/09-3 (FEVE): Establecer unas Instrucciones de Control de calidad en los procesos de calado de los ejes."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-24",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

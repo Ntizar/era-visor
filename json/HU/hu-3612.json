@@ -1,0 +1,40 @@
+{
+ "id": "hu-3612",
+ "pais": "HU",
+ "erail_id": "HU-3612",
+ "md_es": "md-es/HU/2014/HU 03.05.2014 2014-430-5_zj_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-430-5",
+ "titulo": "Colisión entre tren de pasajeros y turismo en paso a nivel AS142 entre las estaciones de Rákos y Pécel (Hungría)",
+ "fecha_suceso": "2014-05-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "147+25",
+  "linea": "80a",
+  "texto": "Paso a nivel AS142 con barrera luminosa y semibarrera, entre las estaciones de Rákos y Pécel"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 3 de mayo de 2014, el tren rápido de pasajeros n.º 5108, que circulaba entre Budapest-Keleti y Miskolc-Tiszai, colisionó con un turismo en el paso a nivel AS142 situado entre las estaciones de Rákos y Pécel. El paso a nivel se encontraba en estado de avería: la señalización luminosa estaba apagada y las barreras en posición vertical. El conductor del turismo accedió al cruce sin detenerse ni comprobar la seguridad. El maquinista aplicó frenado de emergencia pero no pudo evitar la colisión. El conductor del turismo y un pasajero resultaron gravemente heridos.",
+ "causa_directa": "Efecto combinado del estado de avería del equipo del paso a nivel AS142 (señales apagadas y barreras abiertas) y la conducta del conductor del vehículo de carretera, que accedió al paso a nivel sin detenerse ni mirar a ambos lados.",
+ "causas_sistemicas": "El estado de avería permanente del equipo del paso a nivel fue causado con alta probabilidad por un ligero retroceso de los trenes que se detenían en las inmediaciones del punto de desbloqueo, activando indebidamente el circuito de vía. El tiempo transcurrido entre la detección de la avería y el suceso (aproximadamente 1 minuto) no fue suficiente para informar al maquinista. No se utilizó la solución técnica disponible de poner las señales de vía en «¡Alto!». La radio de locomotora no funcionaba correctamente. La visibilidad reducida desde el pilar «b» no estaba garantizada por obstrucciones fijas y vegetación no podada.",
+ "recomendaciones": [
+  "Señalar al agente de tráfico que, tras detectar la avería de una barrera, puede poner las señales de vía en la posición «¡Alto!» para impedir con gran probabilidad la ocurrencia del accidente (destinatario: operador de infraestructura / personal de tráfico)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 2,
+ "notas": "MÁV Zrt. emitió opinión divergente sobre la recomendación relativa al manejo TÉRKÖZ ¡ALTO!, considerándola inadecuada para este tipo de situación; la CI mantuvo su posición.",
+ "fecha": "2014-05-03",
+ "titulo_erail": "Level crossing accident, 03-05-14, Rákos - Pécel (Hungary)",
+ "ubicacion_erail": "Rákos - Pécel",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

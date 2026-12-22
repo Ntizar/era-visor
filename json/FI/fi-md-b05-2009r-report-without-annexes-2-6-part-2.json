@@ -1,0 +1,50 @@
+{
+ "id": "fi-md-b05-2009r-report-without-annexes-2-6-part-2",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/B05-2009R-Report without annexes 2-6-Part 2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B5/2009R",
+ "titulo": "Descarrilamiento de diez vagones de un tren de mercancías en Toijala el 16.6.2009",
+ "fecha_suceso": "2009-06-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Toijala",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Desvío V004 tipo YV60-300-1:9, sentido Turku"
+ },
+ "entidades": [
+  "VR Osakeyhtiö",
+  "Oy VR-Rata Ab",
+  "Eltel"
+ ],
+ "resumen": "El tren de mercancías 3513, formado por una locomotora eléctrica Sr1 y 30 vagones con una longitud total de 499 m y peso de 1756 t, descarriló diez vagones al pasar por el desvío V004 en Toijala el 16 de junio de 2009 a unos 70 km/h. El investigador principal del Centro de Investigación de Accidentes llegó al lugar a las 23:30 y examinó los vagones, la vía y el desvío durante más de 13 horas. La investigación determinó que el desbloqueo mecánico del desvío fue la causa del descarrilamiento.",
+ "causa_directa": "El bloqueo mecánico del desvío V004 se desbloqueó debido a oscilación mecánica en la aguja cerrada, lo que provocó el descarrilamiento de diez vagones del tren de mercancías 3513.",
+ "causas_sistemicas": "Documentación insuficiente del mantenimiento de aparatos de vía; ajustes incorrectos de dispositivos de bloqueo y contactores de desvío; falta de supervisión del mantenimiento de desvíos; sobrecarga del control de tráfico local ante situaciones excepcionales; ausencia de planes integralizados para la gestión del tráfico y servicios de tracción en circunstancias excepcionales.",
+ "recomendaciones": [
+  "[S291] A la Autoridad de Transporte de Finlandia y VR Track Oy: inspeccionar y ajustar regularmente los dispositivos de bloqueo y contactores de desvío según valores de referencia; comprobar la competencia del personal; reforzar la supervisión del mantenimiento de desvíos mediante un organismo independiente de expertos.",
+  "[S292] A la Autoridad de Transporte de Finlandia: investigar cómo se desbloquea el bloqueo mecánico del desvío en circunstancias normales y en perturbaciones de control; determinar si los valores de referencia actuales deben modificarse y realizar una evaluación de riesgos.",
+  "[S293] A la Agencia de Transporte de Finlandia: documentar de forma continua la instalación, inspecciones y mantenimiento de aparatos de vía y sus componentes; supervisar la documentación.",
+  "[S294] A la Agencia de Transporte de Finlandia: el gestor de infraestructura debería elaborar un plan de actuación para accidentes y constituir un equipo competente dirigido por el gestor de infraestructura en las primeras fases tras un accidente.",
+  "[S295] A la Agencia de Transporte de Finlandia y VR Group: definir claramente formas de cooperación y distribución de deberes y responsabilidades a nivel nacional y local para situaciones excepcionales; elaborar nuevas instrucciones con funciones distribuidas de forma más racional; organizar ejercicios de cooperación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-06-16",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 61.1706098,
+ "lng": 23.8609068,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Toijala",
+ "estacion": "Toijala"
+}

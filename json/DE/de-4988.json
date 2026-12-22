@@ -1,0 +1,50 @@
+{
+ "id": "de-4988",
+ "pais": "DE",
+ "erail_id": "DE-4988",
+ "md_es": "md-es/DE/2016/Bericht__Final_Stand_09022016.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-02/005-3323",
+ "titulo": "Colisión de dos trenes entre Bad Aibling y Kolbermoor (Baviera, Alemania)",
+ "fecha_suceso": "2016-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bad Aibling",
+  "provincia": null,
+  "pk": "30,290",
+  "linea": "Bad Aibling–Kolbermoor",
+  "texto": "Línea de vía única entre Bad Aibling y Kolbermoor, pk 30,290, en curva"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Bayerische Oberlandbahn (BOB)"
+ ],
+ "resumen": "El 9 de febrero de 2016 a las 06:47 h se produjo la colisión frontal de dos trenes de composición automotriz entre las estaciones de Bad Aibling y Kolbermoor, en una línea de vía única. El evento fue provocado por la activación indebida de una señal auxiliar (Zs 1) por parte del Fdl de Bad Aibling, que autorizó la salida de un tren con la línea ocupada por el otro tren en sentido contrario. La investigación señala deficiencias en la normativa, la documentación local, la retroalimentación de la mesa de mando y los factores humanos como causas concurrentes.",
+ "causa_directa": "El Fdl de Bad Aibling activó indebidamente la señal auxiliar Zs 1 para autorizar la salida del tren 79505 hacia un intervalo de trenes ya ocupado por el tren 79506 en sentido contrario, lo que provocó la colisión frontal.",
+ "causas_sistemicas": "Normativa excesivamente compleja y de difícil aplicación para el Fdl; instrucciones locales incompletas o incorrectas en el libro de estaciones; retroalimentación insuficiente de la mesa de mando sobre averías; falta de supervisión adecuada del personal en años anteriores; posibilidad de activación libre de la señal auxiliar Zs 1 sin restricciones técnicas de seguridad; deficiencias en el sistema de llamada de emergencia; ausencia de exámenes psicológicos periódicos para los Fdl.",
+ "recomendaciones": [
+  "1/2017: Fusionar en una misma tecla de función la función «Llamada de emergencia por radio de tren» y la función «Llamada de emergencia de vía» en el menú de selección del Gefo, tras pulsar la tecla de llamada de emergencia en el Fdl.",
+  "2/2018: Revisar en su conjunto el cuerpo normativo aplicable a la adaptación de la dependencia de autorización en Zb 65 sin grupo de vías de bloqueo automático y establecer prescripciones vinculantes para la adaptación de aparatos de enclavamiento existentes.",
+  "3/2018: Optimizar el cuerpo normativo: elaborar normas para identificación de averías, para la aplicación de la tecnología de itinerarios como protección de vía, y revisar las normas de comprobación de despeje en vías de una sola vía.",
+  "4/2018: Sobre la base de una consideración de riesgos, revisar el paso del cuerpo normativo orientado a funciones al cuerpo normativo orientado a procesos.",
+  "5/2018: Recurrir de forma reforzada a simuladores de aparatos de enclavamiento en formación y capacitación, abordando aspectos de subestimación, nuevos medios y distracción. (Destinatario: EIU)",
+  "6/2018: Cuestionar críticamente la actual posibilidad de activación de la señal sustitutiva Zs 1 y sustituirla por condiciones operativas y/o técnicas que minimicen el riesgo. (Destinatario: EIU)"
+ ],
+ "fallecidos": 11,
+ "heridos_graves": 27,
+ "notas": null,
+ "fecha": "2016-02-09",
+ "titulo_erail": "Trains collision, 09-02-16, Bad Aibling - Kolbermoor (Germany)",
+ "ubicacion_erail": "Bad Aibling - Kolbermoor",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8621483,
+ "lng": 12.0038493,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Bad Aibling",
+ "estacion": "Bad Aibling"
+}

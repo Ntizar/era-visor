@@ -1,0 +1,47 @@
+{
+ "id": "at-md-recommendations-en-18102006",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2006/Recommendations_EN-18102006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.037-II/BAV/UUB/SCH/2006",
+ "titulo": "Colisión de grúa de vía KRC 1200 con tren en Austria, 18/10/2006",
+ "fecha_suceso": "2006-10-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": null
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Infrastruktur Bau AG",
+  "Swietelsky Baugesellschaft mbH"
+ ],
+ "resumen": "El 18 de octubre de 2006 una grúa de vía tipo KIROW KRC 1200 (X 980.009-5) colisionó con un tren al invadir el gálibo de la vía adyacente durante operaciones de izado y transporte de cargas. El contrapeso de la grúa se movió más allá del ángulo permisible, entrando la carga en la vía por la que circulaba un tren. El informe destaca deficiencias en los dispositivos de seguridad de las grúas KRC 1200 y en la organización de los trabajos de construcción junto a vías activas.",
+ "causa_directa": "Movimiento no controlado del contrapeso de la grúa de vía KRC 1200 más allá del ángulo límite permisible, provocando la invasión del gálibo de la vía adyacente por la carga suspendida y la posterior colisión con un tren.",
+ "causas_sistemicas": "Deficiencias en la lógica de control de las grúas KRC 1200 (freno de anillo vivo no integrado ni monitorizado), falta de disposiciones claras sobre gálibo libre y espacios laterales durante operaciones con grúas de vía, ausencia de instrucciones operativas con división clara de responsabilidades, y falta de armonización entre definiciones internas de ÖBB y regulaciones legales vigentes.",
+ "recomendaciones": [
+  "Reevaluar las grúas KRC 1200 autorizadas en Austria respecto a funcionalidad de dispositivos de seguridad; integrar el freno de anillo vivo en la lógica de control para prevenir movimiento automático del contrapeso.",
+  "Aplicar analógicamente las disposiciones ÖBB ZOV 7 tanto al gálibo libre como a los espacios laterales (2500 mm desde el eje de la vía) cuando se usen grúas de vía.",
+  "Considerar operaciones de izado y transporte de cargas con grúa de vía como fuente de peligro adicional; detener tráfico en vía adyacente durante operaciones de carga si no es posible prevenir seguro la invasión del gálibo.",
+  "Elaborar instrucciones operativas para trabajos de construcción con clara división de responsabilidades y competencias.",
+  "Armonizar definiciones internas de ÖBB (Jefe Local de Obra, Inspección de Seguridad, etc.) con términos de regulaciones legales austriacas.",
+  "Realizar inspecciones aleatorias de finalización de trabajos de construcción in situ por parte de la empresa ferroviaria o autoridad supervisora competente.",
+  "Medida inmediata: mientras se trabaje con grúa de vía X 980.009-5 cerca de vías, no permitir pasos de trenes dentro del radio de giro; extender a todas las grúas KIROW KRC 1200 idénticas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-10-18",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

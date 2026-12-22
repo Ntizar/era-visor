@@ -1,0 +1,43 @@
+{
+ "id": "hu-10009",
+ "pais": "HU",
+ "erail_id": "HU-10009",
+ "md_es": "md-es/HU/2021/HU-10009_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0059-5",
+ "titulo": "Colisión entre tren de mercancías y máquina atornilladora de raíles en la bifurcación de Kerta, Hungría",
+ "fecha_suceso": "2021-01-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Kerta",
+  "provincia": null,
+  "pk": null,
+  "linea": "conexión entre líneas 20 y 25",
+  "texto": "Vía delta que conecta las líneas 20 y 25, desvío X1 de la bifurcación de Kerta"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "METRANS Danubia Kft."
+ ],
+ "resumen": "El 25 de enero de 2021, el tren de mercancías 42002-1 colisionó con una máquina atornilladora de raíles situada dentro del perfil límite en la vía delta de la bifurcación de Kerta. Los operarios ferroviarios no habían designado un vigilante ni informado correctamente al tráfico sobre la ubicación real de los trabajos. La falta de comunicación entre los trabajadores, el enlace de tráfico y los jefes de tráfico impidió avisar tanto a los operarios como al maquinista sobre la presencia de la máquina en la vía.",
+ "causa_directa": "La máquina atornilladora de raíles invadía el perfil límite en la vía delta sin que hubiera vigilante ni señalización adecuada, y los operarios no lograron retirarla a tiempo al detectar el tren. No se colocó la señal «¡Se trabaja en la vía!» en la vía delta.",
+ "causas_sistemicas": "El lugar de ejecución de los trabajos fue designado de forma imprecisa y contradictoria en el momento del encargo, y esta contradicción no se aclaró hasta la producción del accidente.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-01-25",
+ "titulo_erail": "Collision with an object, 25/01/2021, Kerta elágazás ",
+ "ubicacion_erail": "Kerta junction (connecting lines no.25 and 20), switch no. X1",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.1514242,
+ "lng": 17.238666,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kerta",
+ "estacion": "Kerta"
+}

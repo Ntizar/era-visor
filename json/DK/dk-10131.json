@@ -1,0 +1,46 @@
+{
+ "id": "dk-10131",
+ "pais": "DK",
+ "erail_id": "DK-10131",
+ "md_es": "md-es/DK/2017/DK-10131 - Ruds Vedby Station (10.02.2017)_0.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-51",
+ "titulo": "Descarrilamiento de tren de pasajeros en el desvío S1 de Ruds Vedby Station (Dinamarca)",
+ "fecha_suceso": "2017-02-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ruds Vedby Station",
+  "provincia": null,
+  "pk": "7,21",
+  "linea": "Lokaltog Slagelse-Høng Tølløse",
+  "texto": "Desvío S1, vía 2, entre Høng y Skellebjerg, km 7,21"
+ },
+ "entidades": [
+  "Lokaltog",
+  "Banedanmark"
+ ],
+ "resumen": "El 10 de febrero de 2017 a las 10:35, el tren 192041 de Lokaltog descarriló al entrar en la vía 2 de Ruds Vedby Station a unos 40 km/h. El descarrilamiento se produjo en el desvío S1, no integrado en el sistema de señalización central, que estaba bloqueado con pernos de bloqueo transportables. El perno de bloqueo de la rama exterior (izquierda) estaba montado incorrectamente, sin mantener separada la lengua del riel lateral, lo que permitió que la aguja se moviera y provocara el descarrilamiento. No hubo lesiones personales, pero sí daños importantes estimados en 4-5 millones de DKK.",
+ "causa_directa": "La aguja izquierda (exterior) del desvío S1 no estaba bloqueada correctamente con un pasador de bloqueo tipo 2002 montado según la instrucción vigente (VR Regla 12 / Banedanmark IN 199). El brazo de bloqueo no estaba encajado entre el riel lateral y la lengua, por lo que la rama exterior no quedó suficientemente asegurada contra el movimiento hacia el riel lateral.",
+ "causas_sistemicas": "Lokaltog no había garantizado a través de su sistema de gestión de seguridad la instrucción precisa necesaria para el montaje y revisión de pasadores de bloqueo, ni la actualización de las condiciones de uso de los tipos de perno de Banedanmark. Banedanmark ya había prohibido en octubre de 2016 el uso del tipo 2002 en la aguja alejada, pero esta información no llegó formalmente a Lokaltog. Las revisiones periódicas de desvíos no detectaron el fallo. La circulación bajo señal a través de un desvío mal bloqueado durante más de un mes contravenía las disposiciones de SR §73.",
+ "recomendaciones": [
+  "DK-2018 R1: Que Lokaltog garantice que las normas vigentes para el montaje de pasadores de bloqueo y la revisión de desvíos protegidos con pasadores de bloqueo estén actualizadas y sean conocidas por todos los empleados afectados.",
+  "DK-2018 R2: Que Lokaltog, al utilizar construcciones relacionadas con la seguridad de Banedanmark, garantice la recepción de información sobre normas de seguridad modificadas, condiciones de uso, etc."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-02-10",
+ "titulo_erail": "Train derailment, 10/02/2017, Ruds Vedby, Denmark",
+ "ubicacion_erail": "Ruds Vedby",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.5398975,
+ "lng": 11.3751861,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ruds Vedby",
+ "estacion": "Ruds Vedby"
+}

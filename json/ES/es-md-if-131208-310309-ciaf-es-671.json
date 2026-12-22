@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-131208-310309-ciaf-es-671",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2008/IF-131208-310309-CIAF_ES-671.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0071/2008",
+ "titulo": "Arrollamiento de un peatón en el paso a nivel de la estación de Calella (Barcelona) por el tren de cercanías 25986",
+ "fecha_suceso": "2008-12-13",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Calella",
+  "provincia": "Barcelona",
+  "pk": "48,524",
+  "linea": "276 Maçanet-Massanes-Barcelona-Sagrera",
+  "texto": "Paso a nivel clase C en el PK 48,524 de la estación de Calella, tramo Arenys de Mar-Calella, vía 1, sentido de marcha del tren"
+ },
+ "entidades": [
+  "Renfe Operadora",
+  "Adif"
+ ],
+ "resumen": "El 13 de diciembre de 2008 a las 7:41 h, el tren de viajeros de Cercanías 25986 de Renfe Operadora arrolló a un hombre de 83 años que cruzaba la vía por el paso a nivel clase C situado en el PK 48,524 de la estación de Calella. La víctima, acompañada de un perro, invadió la vía con las semibarreras bajadas y los sistemas de aviso luminoso y acústico activados desde hacía siete minutos. El maquinista accionó el silbato y el freno de emergencia, pero no pudo evitar el arrollamiento, falleciendo la víctima en el acto. El paso a nivel, el material rodante y la actuación del maquinista funcionaron correctamente.",
+ "causa_directa": "El accidente tuvo su origen en el cruce de la víctima por el paso a nivel cuando éste se encontraba con las semibarreras bajadas y sus sistemas de aviso luminoso y acústico activados.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Adif – 71/08-1: Puesto que el proyecto constructivo de supresión de este paso a nivel está en fase de redacción, se recomienda acelerar las actuaciones encaminadas a su supresión."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-12-13",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

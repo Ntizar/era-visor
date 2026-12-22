@@ -1,0 +1,40 @@
+{
+ "id": "es-md-if-191010-280611-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2010/IF-191010-280611-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0056/2010",
+ "titulo": "Conato de colisión entre trenes de cercanías 4519 y 5418 entre Gijón y Sotiello (Asturias)",
+ "fecha_suceso": "2010-10-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Gijón",
+  "provincia": "Asturias",
+  "pk": "1+057",
+  "linea": "61 Gijón - Laviana, tramo 62 El Berrón – Gijón",
+  "texto": "Señal S2/P de la estación de Gijón, PK 1+057, sentido Gijón-Sotiello"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 19 de octubre de 2010 a las 15:25 h, entre las estaciones de Gijón y Sotiello (Asturias), se produjo un conato de colisión entre los trenes de viajeros de cercanías 4519 y 5418, ambos de Feve. Con el bloqueo averiado entre ambas estaciones, se autorizó el rebase de señales de salida para ambos trenes en direcciones opuestas sobre vía única. El tren 4519 fue autorizado a rebasar la señal S2/P de Gijón hacia un cantón ya ocupado por el tren 5418. Un inspector principal de movimiento alertó de la situación y ambos trenes fueron detenidos, quedando enfrentados a 1475 metros de distancia.",
+ "causa_directa": "El personal responsable de la circulación autorizó el rebase de la señal S2/P al tren 4519 hacia un cantón ocupado por el tren 5418, sin verificar que se habían tomado todas las medidas necesarias para garantizar la seguridad.",
+ "causas_sistemicas": "Avería del sistema de bloqueo entre Gijón y Sotiello que obligó a operar en modo degradado con rebase de señales. No se verificó el cruzamiento previsto en el libro itinerario entre los trenes 5418 y 4519. Se incumplieron artículos del Reglamento de Circulación de Trenes y del Reglamento de Señales de Feve.",
+ "recomendaciones": [
+  "Insistir en la aplicación rigurosa del Reglamento de Circulación de Trenes de Feve por parte del personal responsable de la circulación, principalmente en situaciones degradadas debidas a averías en los sistemas de seguridad que controlan la circulación de los trenes. (Destinatario: Feve)",
+  "En los programas de formación y reciclaje del personal de circulación se deberán incluir prácticas de circulación en situaciones degradadas. (Destinatario: Feve)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-10-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

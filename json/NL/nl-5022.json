@@ -1,0 +1,43 @@
+{
+ "id": "nl-5022",
+ "pais": "NL",
+ "erail_id": "NL-5022",
+ "md_es": "md-es/NL/2016/NL 23.02.2016 d3090efc6a03rapport-botsing-dalfsen-en-interactief.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre un tren de pasajeros y una plataforma elevadora en el paso a nivel de Dalfsen",
+ "fecha_suceso": "2016-02-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Overijssel",
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel Het Lage Veld en Dalfsen"
+ },
+ "entidades": [
+  "ProRail",
+  "Stadler"
+ ],
+ "resumen": "El 23 de febrero de 2016, un tren de pasajeros que circulaba a alta velocidad colisionó con una plataforma elevadora móvil de personal (PEMP) que cruzaba el paso a nivel Het Lage Veld en Dalfsen. El maquinista falleció y la cabina quedó completamente destruida; dos pasajeros sufrieron heridas leves. El operador de la PEMP saltó antes de la colisión sufriendo heridas leves. El tren descarriló y volcó sobre su costado. La investigación se centró en la maniobra de cruce de la PEMP, la resistencia al impacto del tren y la seguridad general de los pasos a nivel.",
+ "causa_directa": "La PEMP no despejó el paso a nivel a tiempo porque el tiempo necesario para cruzar era aproximadamente tres veces mayor que el tiempo de aviso normal de las barreras automáticas. Los implicados asumieron erróneamente que el periodo entre pasadas de tren sería de al menos diez minutos, pero el viaje de regreso tuvo lugar cuando ese periodo era de solo unos seis minutos.",
+ "causas_sistemicas": "No se han implementado medidas en los Países Bajos para contrarrestar errores de juicio de usuarios de la vía en pasos a nivel ni para alertar al tráfico ferroviario ante problemas detectados. La evaluación de riesgos de los pasos a nivel no tiene en cuenta factores como la alta velocidad del tren, el frenado insuficiente y la colisión con vehículos pesados. La norma de resistencia al impacto del tren es insuficiente frente a colisiones con objetos rígidos de gran masa a alta velocidad. Además, parte de la flota de trenes Stadler GTW presentaba defectos de soldadura en la estructura de resistencia al impacto de la cabina.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2016-02-23",
+ "titulo_erail": "Level crossing accident, 23-02-16, Dalfsen (The Netherlands)",
+ "ubicacion_erail": "Dalfsen",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/nl-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4982281,
+ "lng": 6.2594892,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dalfsen",
+ "estacion": "Dalfsen"
+}

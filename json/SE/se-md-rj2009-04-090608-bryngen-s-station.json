@@ -1,0 +1,42 @@
+{
+ "id": "se-md-rj2009-04-090608-bryngen-s-station",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2008/RJ2009_04-090608_Bryngenäs station.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-25/08",
+ "titulo": "Incidente de colisión entre formación de extracción de vagones y tren 3539 en la estación de Bryngenäs, Östergötland",
+ "fecha_suceso": "2008-06-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bryngenäs",
+  "provincia": "Västra Götaland",
+  "pk": "417+674",
+  "linea": "Línea principal occidental (Mölndals nedre–Herrljunga)",
+  "texto": "Señal de entrada Bryngenäs 22 (Bgs 22), punto de desvío 22"
+ },
+ "entidades": [
+  "Banverket",
+  "SJ AB",
+  "Västtrafik"
+ ],
+ "resumen": "Un arado de balasto (PLB 2469) de Banverket, transportado como formación de extracción de vagones sin equipo ATC, cruzó la señal de entrada de Bryngenäs con indicación de alto. En ese momento, el tren de cercanías 3539 (SJ AB, tipo X11) entraba en la estación desde la dirección opuesta por la misma vía. El maquinista del tren percibió al arado de balasto y logró detenerse a tiempo, evitando la colisión. Se dañó el punto de desvío 22. No hubo lesiones personales ni daños en material ferroviario.",
+ "causa_directa": "La formación de extracción de vagones cruzó la señal de entrada Bryngenäs 22 con indicación de alto sin autorización, probablemente porque la señal de aproximación no se detectó a tiempo y la señal de entrada no se percibió hasta que entró en el campo visual del supervisor. La ausencia de equipamiento ATC en el vehículo permitió que se superara la señal.",
+ "causas_sistemicas": "Banverket Producción carecía de normas para la circulación de vehículos sin ATC en zonas equipadas con ATC. La Agencia de Ferrocarriles no había supervISADO esta deficiencia durante la evaluación de la licencia. Existía un conflicto de roles inherente en Banverket (administrador de infraestructura, autoridad sectorial y empresa ferroviaria) que generaba incentivos económicos en contra de la seguridad. No se había realizado ningún análisis de riesgos sobre la circulación de vehículos sin ATC en zona ATC. El supervisor no fue evaluado médicamente antes de reincorporarse al servicio tras el incidente.",
+ "recomendaciones": [
+  "Introducir cuanto antes el requisito de uso de sistemas de control de trenes (ATC) en los vehículos cuando circulen por infraestructuras equipadas con estos sistemas — destinatario: Agencia de Transporte (RJ 2009:04 R1)",
+  "Mejorar los procedimientos de concesión de autorizaciones y supervisión, de modo que se detecten la ausencia de disposiciones esenciales para la seguridad del tráfico — destinatario: Agencia de Transporte (RJ 2009:04 R2)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

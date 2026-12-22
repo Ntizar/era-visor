@@ -1,0 +1,45 @@
+{
+ "id": "dk-md-20060111-afsporing-n-rum",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2006/20060111_afsporing_Nærum.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "06-610/23",
+ "titulo": "Tren descarrilado durante la maniobra de entrada en Nærum el 11 de enero de 2006",
+ "fecha_suceso": "2006-01-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Nærum",
+  "provincia": null,
+  "pk": null,
+  "linea": "Lokalbanen",
+  "texto": "Desvío de mando centralizado en la maniobra de entrada a Nærum"
+ },
+ "entidades": [
+  "Lokalbanen",
+  "Trafikstyrelsen"
+ ],
+ "resumen": "El tren Regiosprinter (Lm 22) de Lokalbanen, sin pasajeros, se dirigía a Nærum. Al no poder obtener control en el desvío de entrada debido a un cable roto, el maquinista realizó la maniobra de entrada tras comprobar visualmente la unión de la lengüeta. Las fuerzas y vibraciones al pasar por el desvío provocaron que la lengüeta se moviera, haciendo que el tren circulara por dos vías y posteriormente descarrilara.",
+ "causa_directa": "El desvío no tenía la unión de la lengüeta requerida en el momento del descarrilamiento, y la norma SIN-PRB punto 46.7.1 permite el paso de tales desvíos simplemente comprobando visualmente la unión de la lengüeta.",
+ "causas_sistemicas": "La norma SIN-PRB punto 46.7.1 atribuye al maquinista la responsabilidad de comprobar la unión de la lengüeta, pero el maquinista no cuenta con la formación ni las herramientas para verificar si la unión es lo suficientemente segura para permitir el paso de un tren.",
+ "recomendaciones": [
+  "A Trafikstyrelsen: Evaluar si las condiciones y medidas de seguridad para el paso en sentido contrario de desvíos de mando centralizado sin control son suficientes, e impulsar modificaciones en normas e instrucciones según el resultado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2006-01-11",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 55.8138743,
+ "lng": 12.5281913,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Nærum",
+ "estacion": "Nærum"
+}

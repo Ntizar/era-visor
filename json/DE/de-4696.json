@@ -1,0 +1,38 @@
+{
+ "id": "de-4696",
+ "pais": "DE",
+ "erail_id": "DE-4696",
+ "md_es": "md-es/DE/2014/DE-4696-Bad_Oldesloe_-_Bargteheide.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2014-11/018-3323",
+ "titulo": "Colisión entre tren RE-D 21429 y turismo en paso a nivel de Rohlfshagen entre Bad Oldesloe y Bargteheide",
+ "fecha_suceso": "2014-11-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Bad Oldesloe–Bargteheide",
+  "provincia": null,
+  "pk": "28,153",
+  "linea": "1120",
+  "texto": "Paso a nivel (PAN) Rohlfshagen, pk 28,153, tramo entre las estaciones Bad Oldesloe y Bargteheide, vía doble"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "DB Regio AG"
+ ],
+ "resumen": "El 25.11.2014 a las 18:29 h, el tren regional RE-D 21429 que circulaba entre Lübeck-Travemünde Strand y Hamburg Hbf colisionó con un turismo en el paso a nivel de Rohlfshagen (pk 28,153) entre Bad Oldesloe y Bargteheide. La conductora del turismo falleció; el maquinista y el guarda de paso a nivel sufrieron un shock. Los daños materiales se estimaron en unos 50.000 euros. El paso a nivel tenía la instalación de seguridad averiada desde mayo de 2013 y estaba protegido por un guarda (BÜP).",
+ "causa_directa": "El guarda de paso a nivel activó intempestivamente la protección del BÜ (abrió la barrera) cuando el tren RE-D 21429 ya se aproximaba al paso a nivel, permitiendo que un turismo que esperaba arrancara e invadiera el cruce.",
+ "causas_sistemicas": "La instalación de seguridad del BÜ llevaba más de 1,5 años averiada, lo que obligaba a usar un guarda como sustituto. Con la prolongación temporal del uso de guardas como sustituto de la seguridad técnica aumenta el riesgo de acciones erróneas. Además, el guarda anotó una hora de paso diferente a la comunicada por los jefes de maniobras, posiblemente por un error de transcripción de tres minutos.",
+ "recomendaciones": [],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-25",
+ "titulo_erail": "Level crossing accident, 25/11/2014, Bargteheide - Bad Oldesloe (Germany)",
+ "ubicacion_erail": "Bargteheide - Bad Oldesloe",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

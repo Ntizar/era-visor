@@ -1,0 +1,45 @@
+{
+ "id": "cz-6294",
+ "pais": "CZ",
+ "erail_id": "CZ-6294",
+ "md_es": "md-es/CZ/2020/CZ-6294-Investigation_report_Pernink.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1987/2020/DI",
+ "titulo": "Colisión de los trenes regionales Os 17113 y Os 17110 entre los puntos de control de tráfico Pernink y Nové Hamry (República Checa)",
+ "fecha_suceso": "2020-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Pernink",
+  "provincia": null,
+  "pk": "35,582",
+  "linea": "Karlovy Vary dolní nádraží – Potůčky státní hranice",
+  "texto": "Vía en plena línea entre los puntos de control de tráfico D3 Pernink y Nové Hamry, pk 35,582; salida no autorizada del indicador de ocupación de la aguja nº 2sv del punto de control de tráfico D3 Pernink, pk 36,125"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 7 de julio de 2020 a las 15:08 h, el tren de pasajeros regional Os 17113 salió de forma no autorizada del punto de control de tráfico D3 Pernink sin esperar la llegada del tren contrario, sin solicitar permiso de salida y sin cumplir la obligación de notificación. El tren Os 17113 colisionó con el tren de pasajeros regional Os 17110 que circulaba en sentido contrario en plena vía entre los puntos de control de tráfico Pernink y Nové Hamry (pk 35,582). El suceso dejó 2 fallecidos y 22 heridos, con daños materiales de 25 390 500 CZK.",
+ "causa_directa": "Incumplimiento de la obligación de notificación por parte del maquinista del tren Os 17113 en el punto de control de tráfico D3 Pernink, no esperar la llegada del tren que circulaba en sentido contrario, no solicitar el permiso de salida del tren y su salida no autorizada al sector de vía ocupado por el tren Os 17110.",
+ "causas_sistemicas": "Ausencia de un dispositivo técnico (de señalización) que eliminara el posible fallo del factor humano en interés de la explotación segura de la vía y del transporte ferroviario. No se detectó ninguna causa sistémica por parte de la Inspección Ferroviaria.",
+ "recomendaciones": [
+  "Dirigida a la Autoridad Nacional de Seguridad Checa (ANS): adoptar medidas para aumentar la seguridad en las líneas con control simplificado del tráfico ferroviario (norma SŽDC D3), teniendo en cuenta los elementos de señalización ya aplicados en la línea Karlovy Vary dolní nádraží – Potůčky státní hranice (tramo Nejdek – Potůčky státní hranice), garantizando la evaluación y realización de las distintas variantes incluidas en el «Concepto de aumento de la seguridad en líneas con control simplificado del tráfico ferroviario» del gestor Správa železnic, tanto en las líneas D3 seleccionadas como en las demás líneas de la red ferroviaria checa con gestión simplificada, con el fin de aumentar el nivel de seguridad de la circulación del material rodante."
+ ],
+ "fallecidos": 2,
+ "heridos_graves": 9,
+ "notas": null,
+ "fecha": "2020-07-07",
+ "titulo_erail": "Trains collision, 07-07-20, open line between Pernink and Nové Hamry operational control points (Czech Republic)",
+ "ubicacion_erail": "open line between Pernink and Nové Hamry operational control points",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.3655787,
+ "lng": 12.7734012,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pernink",
+ "estacion": "Pernink"
+}

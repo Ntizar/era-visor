@@ -1,0 +1,50 @@
+{
+ "id": "uk-350",
+ "pais": "GB",
+ "erail_id": "UK-350",
+ "md_es": "md-es/UK/2007/080424_R082008_Armathwaite_28012007.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "08/2008",
+ "titulo": "Descarrilamiento y colisión de vagón salmon con RRV en Armathwaite, Cumbria",
+ "fecha_suceso": "2007-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Armathwaite",
+  "provincia": "Cumbria",
+  "pk": null,
+  "linea": "Settle Junction – Petteril Bridge Junction, Carlisle",
+  "texto": "Vía descendente en el extremo sur del viaducto de Armathwaite, 297 millas 23 cadenas, justo al sur de la estación de Armathwaite (298 millas 9 cadenas)"
+ },
+ "entidades": [
+  "First Engineering Ltd",
+  "EWS (English Welsh & Scottish Railway)",
+  "Network Rail",
+  "Quattro Plant Ltd",
+  "Scotweld Employment Services Ltd",
+  "Swietelsky Baugesellschaft mbH"
+ ],
+ "resumen": "El 28 de enero de 2007, un vagón plataforma de bogies (vagón salmon) se descontroló por la vía descendente cerca de Armathwaite, Cumbria, y colisionó con un vehículo carretera-ferrocarril (RRV) que posicionaba raíl nuevo. El suceso siguió a un descarrilamiento anterior ocurrido ese mismo día de una grúa Kirow empleada para colocar traviesas nuevas. El impacto hizo descarrilar el bogie delantero del vagón salmon, causando daños menores. No hubo lesionados, aunque el operador del RRV quedó conmocionado.",
+ "causa_directa": "El vagón salmon no se dejó asegurado en la pendiente, lo que condujo a su desprendimiento y a la colisión con el RRV después de que el aire se escapara, liberando los frenos del vagón.",
+ "causas_sistemicas": "Acoplamiento y desacoplamiento de vehículos por personal no autorizado de First Engineering sin formación ni competencia en el Módulo SS2 del libro de reglas; sistema compensador de balasto de la grúa Kirow demasiado sensible que provocaba alarmas espurias; formación inadecuada sobre la respuesta a las alarmas del compensador de balasto; mala comunicación entre el Supervisor de Ingeniería y la tripulación de la grúa Kirow; maquinista no aplicó los frenos de mano al vagón salmon al dejar la locomotora sin vigilancia.",
+ "recomendaciones": [
+  "Sobre el acoplamiento y desacoplamiento de vehículos ferroviarios: asegurar que solo personal competente realice estas maniobras",
+  "Sobre la formación de operadores de grúas Kirow: garantizar formación adecuada para responder correctamente a una alarma del compensador de balasto"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-01-28",
+ "titulo_erail": "Trains collision, 28/01/2007, Armathwaite near Carlisle (United Kingdom)",
+ "ubicacion_erail": "Armathwaite near Carlisle",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.809435,
+ "lng": -2.7720801,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Armathwaite",
+ "estacion": "Armathwaite"
+}

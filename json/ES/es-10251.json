@@ -1,0 +1,43 @@
+{
+ "id": "es-10251",
+ "pais": "ES",
+ "erail_id": "ES-10251",
+ "md_es": "md-es/ES/2022/ES-10251 - 2022-48-0612-IF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "48/2022",
+ "titulo": "Colisión frontal de trenes en Bifurcación Vila-seca (Tarragona) por insuficiencia de frenado tras reperfilado de ruedas",
+ "fecha_suceso": "2022-06-12",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Bifurcación Vila-seca",
+  "provincia": "Tarragona",
+  "pk": null,
+  "linea": "210 – Miraflores – Sant Vicenç de Calders",
+  "texto": "Bifurcación Vila-seca, municipio de Reus, provincia de Tarragona (Cataluña), Red Ferroviaria de Interés General"
+ },
+ "entidades": [
+  "ADIF",
+  "FGC (Ferrocarriles de la Generalitat de Catalunya)",
+  "GMF (Gestión y Mantenimiento de Material Ferroviario)",
+  "Captrain"
+ ],
+ "resumen": "El 12 de junio de 2022 el tren 95172, formado por dos locomotoras serie 310 tras un reperfilado extraordinario de ruedas en los talleres de GMF, salió hacia Can Tunis. En un tramo en pendiente se manifestó una insuficiencia de frenado; el maquinista comunicó al puesto de mando que se aproximaba al rebase de la señal E2V de entrada a Bifurcación Vila-seca, que estaba en indicación de parada protegiendo el itinerario del tren 18087. El tren 95172 rebasó la señal E2V, talonó la aguja 11 y se encaminó por la vía donde el tren 18087 estaba detenido, produciéndose una colisión frontal a las 21:46:57 con daños personales y materiales.",
+ "causa_directa": "Insuficiencia de frenado del tren 95172 provocada por la falta de ajuste de las timonerías de freno tras una operación extraordinaria de reperfilado de ruedas, de modo que siete de las dieciséis zapatas no entraban en contacto con la banda de rodadura.",
+ "causas_sistemicas": "Ausencia de procedimiento dentro del Sistema de Gestión de Mantenimiento de GMF que especificara las acciones posteriores al reperfilado de ruedas y exigiera el ajuste de timonerías. Falta de definición de procedimientos de pruebas de freno tanto en el SGS de Captrain como en el manual de conducción para locomotoras 310 circulando aisladas. Falta de concreción en los procedimientos para establecer pruebas de freno que detecten problemas de frenado relacionados con elementos mecánicos en máquinas aisladas y trenes cortos.",
+ "recomendaciones": [
+  "48/2022-1 (destinatario: AESF): Promover que los procedimientos incluidos en los SGS de las empresas ferroviarias tengan en cuenta las peculiaridades de las pruebas de freno en locomotoras aisladas y trenes cortos.",
+  "48/2022-2 (destinatario: AESF): Promover que las entidades encargadas de mantenimiento y las entidades certificadas para la ejecución del mantenimiento del material rodante incluyan en sus sistemas de gestión el ajuste y comprobación del sistema de frenos tras el reperfilado de ruedas, especialmente sobre el material en el que las zapatas actúan sobre la banda de rodadura y que dispongan de ajuste manual."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 6,
+ "notas": "Tras el suceso, ADIF realizó pruebas de alcohol y drogas al RC del CTC, resultando positivo en alcohol. GMF desarrolló los procedimientos INGMF 0192 y PSGMF 0193 tras el accidente.",
+ "fecha": "2022-06-12",
+ "titulo_erail": "Trains collision, 12/6/2022, Vila-seca (Tarragona)",
+ "ubicacion_erail": "Vila-seca (Tarragona)",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/es-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

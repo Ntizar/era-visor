@@ -1,0 +1,45 @@
+{
+ "id": "uk-4775",
+ "pais": "GB",
+ "erail_id": "UK-4775",
+ "md_es": "md-es/UK/2015/UK 23.03.2015 WWH.md",
+ "modelo": "qwen4-max",
+ "expediente": "01/2016",
+ "titulo": "Descarrilamiento de un vagón Megafret en Washwood Heath West Junction, Birmingham",
+ "fecha_suceso": "2015-03-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Washwood Heath West Junction",
+  "provincia": "Birmingham",
+  "pk": null,
+  "linea": "Derby–Birmingham (vía lenta ascendente de Derby a vía rápida descendente de Derby)",
+  "texto": "Cambio de agujas al cruzar entre vías en Washwood Heath West Junction; el bogie circuló descarrilado 121 metros y se realineó en otro juego de agujas; el tren se detuvo en Landor Street Junction"
+ },
+ "entidades": [
+  "Network Rail",
+  "DB Schenker",
+  "AAE",
+  "VTG AG"
+ ],
+ "resumen": "A las 08:03 del lunes 23 de marzo de 2015, un bogie del décimo vagón (un Megafret IKA) del tren de contenedores 4O14, de las 05:58 de Basford Hall (Crewe) a Southampton, descarriló al atravesar un cambio de agujas en Washwood Heath West Junction, Birmingham, circulando a 15 mph (24 km/h). El bogie rodó descarrilado 121 metros y volvió a encarrilarse por sí mismo en otro cambio de agujas, sin que el maquinista lo advirtiera; el encargado de señales detectó indicaciones irregulares en su panel, detuvo el tren en Landor Street Junction y pidió su examen. El descarrilamiento causó daños importantes en tres cambios de agujas, en la vía y en cables de señalización, y la línea permaneció cerrada hasta las 04:40 del 24 de marzo. No hubo heridos. La investigación determinó que el revestimiento plástico del pivote central estaba desgastado más allá del límite de mantenimiento y que la vía curva presentaba un defecto de torsión desconocido para Network Rail.",
+ "causa_directa": "El desgaste excesivo del revestimiento del pivote central del bogie aumentó la rigidez de rotación del bogie y redujo las holguras de los apoyos laterales, incrementando la descarga de ruedas; al encontrar una torsión de vía en una curva compuesta, el vagón descarriló por ascenso de la pestaña.",
+ "causas_sistemicas": "Las instrucciones de mantenimiento del vagón no eran claras sobre cuándo debía inspeccionarse el revestimiento del pivote central, por lo que el desgaste no se detectó; el vagón no cumplía los requisitos del Estándar de Grupo Ferroviario GM/RT2141 de resistencia al descarrilamiento por torsión de vía (descarga de ruedas superior al 60% permitido). Network Rail desconocía el defecto de torsión de la vía, cuya magnitud exigía corrección en 36 horas según NR/L2/TRK/001. Tras otro descarrilamiento en Doncaster el 11 de abril de 2015, el propietario comprobó parte de su flota británica y halló un desgaste similar en otros vagones del mismo tipo.",
+ "recomendaciones": [
+  "A los propietarios de vagones: revisar los procedimientos de mantenimiento de los vagones Megafret, en particular la inspección y sustitución de los revestimientos del pivote central",
+  "A los propietarios de vagones: mejorar el proceso para tratar y difundir los problemas detectados en los vagones",
+  "A Network Rail: formación e información del personal sobre el mantenimiento de los cambios de agujas del tipo utilizado en Washwood Heath West Junction",
+  "Recomendación urgente de seguridad (9 de septiembre de 2015) a las Entidades Responsables del Mantenimiento (ECM): garantizar que se monte el revestimiento de pivote central especificado o uno con igual o mejor tasa de desgaste, y revisar el plan de mantenimiento e intervalos de inspección/sustitución antes de instalar revestimientos con características de desgaste distintas o desconocidas"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la RAIB (Rail Accident Investigation Branch), enero de 2016; número de informe de incidente 0776. Se emitieron además cuatro puntos de aprendizaje (uno sobre mantenimiento de vagones y tres sobre mantenimiento de vía).",
+ "fecha": "2015-03-23",
+ "titulo_erail": "Train derailment, 23-03-15, Washwood Heath (United Kingdom)",
+ "ubicacion_erail": "Washwood Heath",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

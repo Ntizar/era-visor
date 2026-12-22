@@ -1,0 +1,40 @@
+{
+ "id": "cz-6303",
+ "pais": "CZ",
+ "erail_id": "CZ-6303",
+ "md_es": "md-es/CZ/2020/CZ-6303-Investigation_Report_Sebetov_Velke_Opatovice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2084/2020/DI",
+ "titulo": "Colisión del tren regional Os 14704 con un camión en el paso a nivel P6953 entre Velké Opatovice y Šebetov, con descarrilamiento",
+ "fecha_suceso": "2020-07-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "12,688",
+  "linea": "Chornice – Skalice nad Svitavou",
+  "texto": "Paso a nivel P6953 entre las estaciones de Velké Opatovice y Šebetov, vía ferroviaria categoría regional"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 15 de julio de 2020 a las 7:53 h, el tren regional de pasajeros Os 14704 colisionó con un camión en el paso a nivel P6953 situado entre las estaciones de Velké Opatovice y Šebetov (línea Chornice – Skalice nad Svitavou), produciéndose el posterior descarrilamiento de la composición. El suceso dejó 2 heridos y daños por un importe total de 2 517 045 CZK. La causa inmediata fue la entrada no autorizada del camión en el paso a nivel cuando el tren se aproximaba, por no haberse asegurado el conductor del camión de que podía cruzarlo de forma segura.",
+ "causa_directa": "Entrada no autorizada del camión en el paso a nivel P6953 en el momento en que se aproximaba el tren Os 14704, causada por la actuación del conductor del camión, que no se comprobó si podía cruzar el paso a nivel de forma segura.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria (NSA): adoptar una medida encaminada a dotar el paso a nivel P6953, actualmente protegido únicamente con cruces de advertencia, de un sistema de protección complementado con barreras, lo que reducirá la probabilidad de que el conductor entre en el paso a nivel cuando no responda al vehículo ferroviario que se aproxima."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-15",
+ "titulo_erail": "Level crossing accident, 15-07-20, level crossing No. P6953 between Velké Opatovice station and Cetkovice railway stop (Czech Republic)",
+ "ubicacion_erail": "level crossing No. P6953 between Velké Opatovice station and Cetkovice railway stop",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

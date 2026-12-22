@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-c3-2009r-summary",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2009/C3-2009R-Summary.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de cinco vagones de tren de mercancías en la estación de Kilpua, Finlandia",
+ "fecha_suceso": "2009-09-17",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kilpua",
+  "provincia": null,
+  "pk": null,
+  "linea": "Oulu-Ylivieska",
+  "texto": "Extremo sur de la estación de Kilpua, vía 3"
+ },
+ "entidades": [],
+ "resumen": "El 17 de septiembre de 2009, cinco vagones rusos cargados de pellets se descarrilaron en la estación de Kilpua, en el tramo Oulu-Ylivieska. El tren, con 45 vagones en total, había sido dirigido a la vía 3 debido al tráfico en sentido contrario. El maquinista percibió un tirón brusco y una aflojamiento de la tubería de freno, deteniendo el tren inmediatamente. Los costes totales ascendieron a 112.000 euros.",
+ "causa_directa": "El pesado tren de pellets fue dirigido a una vía secundaria (vía 3) en mal estado. La fuerza longitudinal generada por el uso exclusivo de frenos eléctricos combinada con los bogies rígidos provocó que el raíl exterior cediera en una curva, descarrilándose las ruedas interiores.",
+ "causas_sistemicas": "Estado deficiente de las vías secundarias de las estaciones para soportar tráfico de trenes pesados rusos; falta de inspección del estado y lubricación de los pivotes de los vagones rusos.",
+ "recomendaciones": [
+  "Que la Agencia de Transporte de Finlandia revise el estado real de las vías secundarias de las estaciones y su capacidad para soportar el tráfico de trenes de mercancías rusos pesados.",
+  "Inspección del estado y la lubricación de los pivotes de los vagones rusos (reiteración de recomendación anterior)."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-09-17",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

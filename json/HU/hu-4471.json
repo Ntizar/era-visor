@@ -1,0 +1,47 @@
+{
+ "id": "hu-4471",
+ "pais": "HU",
+ "erail_id": "HU-4471",
+ "md_es": "md-es/HU/2014/HU 04.11.2014 2014-1145-5_alairva.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1145-5",
+ "titulo": "Descarrilamiento del tren de mercancías n.º 63871-2 por rotura de eje en la estación de Dombóvár (Hungría)",
+ "fecha_suceso": "2014-11-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Dombóvár",
+  "provincia": null,
+  "pk": null,
+  "linea": "Kelenföld–Pécs (línea principal n.º 40)",
+  "texto": "Estación de Dombóvár, vía VIII, antes del desvío n.º 45"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "Rail Cargo Hungaria Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 4 de noviembre de 2014, el tren de mercancías n.º 63871-2, con 28 vagones cargados de remolacha azucarera, salió de la vía VIII de la estación de Dombóvár a unas 26 km/h. Antes del desvío n.º 45, se rompió el muñón del eje n.º 5 del vagón 31 55 5977 357-3 (puesto 27), descarrilando dicho vagón con sus cuatro ejes y los dos ejes del bogie trasero del vagón precedente. El tren se partió entre los coches 26.º y 27.º al llegar al desvío n.º 25, frenando automáticamente. Se dañaron 7 agujas y la vía a lo largo de unos 725 m, con un daño estimado de 45 millones de forintos. No hubo lesiones personales.",
+ "causa_directa": "Rotura por fatiga del muñón del eje n.º 5 del vagón de mercancías 31 55 5977 357-3, causada por carga mecánica cíclica tras alcanzar el final de su vida útil. La fractura no fue detectada previamente mediante ensayos no destructivos.",
+ "causas_sistemicas": "El eje fabricado en 1975 había alcanzado el final de su vida útil pero seguía en servicio en 2014. Los métodos de ensayo no destructivos aplicados (ultrasonidos, polvo magnético) reflejan solo el estado instantáneo y no siempre detectan este tipo de grietas por fatiga. No se había determinado una vida útil para los ejes ni se retiraban del servicio al finalizar la misma.",
+ "recomendaciones": [
+  "Determinar la vida útil de los ejes mediante métodos de ingeniería durante su fabricación y retirar del servicio los ejes al final de dicha vida útil.",
+  "Examinar los ejes con varios métodos de ensayo no destructivo de materiales durante la explotación, independientemente de su fecha de fabricación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-11-04",
+ "titulo_erail": "Broken axles, 04-11-14, Dombóvár (Hungary)",
+ "ubicacion_erail": "Dombóvár",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3699647,
+ "lng": 18.1494968,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Dombóvár",
+ "estacion": "Dombóvár"
+}

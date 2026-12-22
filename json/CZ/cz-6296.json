@@ -1,0 +1,49 @@
+{
+ "id": "cz-6296",
+ "pais": "CZ",
+ "erail_id": "CZ-6296",
+ "md_es": "md-es/CZ/2020/Final_Report_Praha_Bechovice_ID_CZ-6296.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2025/2020/DI",
+ "titulo": "Colisión entre trenes Os 8856 y R 989 con descarrilamiento por circulación no autorizada en la estación de Praha-Běchovice",
+ "fecha_suceso": "2020-07-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Praha-Běchovice",
+  "provincia": null,
+  "pk": "398,137",
+  "linea": null,
+  "texto": "Señal de maniobras Se6, km 398,137; lugar de la colisión en el desvío n.º 19, km 398,019"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 10 de julio de 2020, la composición del tren regional de pasajeros Os 8856 inició una maniobra no autorizada más allá de la señal de maniobras Se6 (con señalización «Maniobras prohibidas») con el fin de evacuar a los pasajeros del tren Ex 506. La composición circuló en sentido inverso hasta el desvío n.º 19, que se encontraba en la ruta del tren R 989, produciéndose una colisión y el descarrilamiento de un vehículo ferroviario. No hubo daños personales, pero el daño material total ascendió a 20 117 368 Kč.",
+ "causa_directa": "Inicio no autorizado de la maniobra de la composición del tren regional de pasajeros Os 8856 más allá de la señal de maniobras Se6 con la señalización «Maniobras prohibidas» y la continuación de la circulación hasta el desvío n.º 19, que se encontraba en la ruta de tren del tren R 989.",
+ "causas_sistemicas": "No fue detectada por la Drážní inspekce. Como factor contribuyente se identificaron deficiencias en la comunicación entre las personas implicadas en la preparación de la evacuación de los pasajeros del tren Ex 506 (maquinista del Os 8856, despachador de vía del CDP, jefe de despacho del CDP Praga y jefe de intervención del HZS SŽ).",
+ "recomendaciones": [
+  "Al Drážní úřad: garantizar en Správa železnic la mejora de la eficacia y refuerzo de las actividades de control dirigidas a la aplicación rigurosa de los procedimientos tecnológicos existentes para las maniobras (con énfasis en la comunicación entre empleados) hasta la puesta en marcha de su simplificación.",
+  "Al Drážní úřad: garantizar en Správa železnic la preparación y puesta en marcha de una simplificación global de los procedimientos tecnológicos para las maniobras (con énfasis en la comunicación), de modo que su falta de practicidad no conduzca a su incumplimiento.",
+  "Al Drážní úřad: garantizar en Správa železnic, en colaboración con los transportistas, la consideración del uso de tecnologías modernas que permitan informar a los trenes sin contacto personal mediante comunicación de datos (p. ej., aplicación móvil con aceptación y confirmación de órdenes).",
+  "Al Drážní úřad: garantizar en todos los transportistas de la red de Správa železnic que el maquinista tenga siempre a su disposición, en el puesto de conducción, los formularios correspondientes para la redacción de órdenes.",
+  "Al Drážní úřad: garantizar en todos los transportistas de la red de Správa železnic la mejora de la eficacia y refuerzo de las actividades de control dirigidas a la aplicación rigurosa de los procedimientos tecnológicos existentes para las maniobras (con énfasis en la comunicación entre empleados)."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-07-10",
+ "titulo_erail": "Trains collision, 10-07-20, Praha-Bechovice station (Czech Republic)",
+ "ubicacion_erail": "Praha-Bechovice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0822331,
+ "lng": 14.5979391,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Praha-Běchovice",
+ "estacion": "Praha-Běchovice"
+}

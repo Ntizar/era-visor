@@ -1,0 +1,51 @@
+{
+ "id": "uk-130",
+ "pais": "GB",
+ "erail_id": "UK-130",
+ "md_es": "md-es/UK/2006/070830_R312007_Desborough_10062006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "31/2007",
+ "titulo": "Puerta de pasajero abierta en un tren en movimiento cerca de Desborough, 10 de junio de 2006",
+ "fecha_suceso": "2006-06-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Midland Main Line (London St Pancras – Nottingham, Derby y Sheffield)",
+  "texto": "Justo al norte de la estación de Kettering, a 5 millas y 79 cadenas al norte; el tren se detuvo finalmente en la señal LR195 (78 millas) cerca de la cota de Desborough"
+ },
+ "entidades": [
+  "Midland Mainline Limited",
+  "HSBC Rail (UK) Limited",
+  "Bombardier Transportation",
+  "Faiveley Transport",
+  "Schaltbau",
+  "Network Rail",
+  "National Express Group PLC"
+ ],
+ "resumen": "El 10 de junio de 2006, una puerta exterior de primera clase de la unidad 222 Meridian número 222009, del servicio London St Pancras–Sheffield, quedó desbloqueada tras una avería en el mecanismo de cierre durante una parada en la estación de Luton. La puerta se abrió involuntariamente justo al norte de Kettering mientras el tren circulaba a 127 km/h. El maquinista anuló repetidamente el freno de emergencia automático debido a indicaciones ambiguas en la cabina, y el tren continuó unos cinco minutos con la puerta abierta hasta que se detuvo cerca de Desborough. No hubo lesiones ni daños materiales.",
+ "causa_directa": "La puerta quedó desbloqueada y sin motorización como respuesta a la detección de un funcionamiento defectuoso del microinterruptor DLS (interruptor de bloqueo de la puerta), lo que provocó que la puerta quedara en condiciones de poder abrirse desde la estación de Luton.",
+ "causas_sistemicas": "Un cambio no intencionado del límite de corriente del motor de la puerta en una actualización reciente del software de la EDCU impidió que el pestillo de caída se enganchara con el gancho de bloqueo; la presencia de una partícula extraña que atascó el DLS; la falta de indicación manifiesta del TMS al gestor del tren o maquinista sobre el fallo de bloqueo en Luton; la EDCU no motorizaba el cierre de la puerta cuando el tren salía de las estaciones; la falta de indicación de anomalía de nivel 3 del TMS al maquinista cuando la puerta se abrió; la ambigüedad de la luz 'pass comm/door activated'; la dificultad para observar la extinción de la luz 'door close/locked' mientras se conducía; ningún pasajero accionó la palanca de freno de emergencia del PCA; y el maquinista anuló el freno de emergencia y no detuvo el tren inmediatamente.",
+ "recomendaciones": [
+  "Revisión y modificación del algoritmo utilizado para controlar la puerta",
+  "Procedimientos para la especificación, desarrollo y verificación del software del tren y del sistema de puertas",
+  "Revisión del diseño del DLS y del proceso de fabricación asociado",
+  "Alarmas de avería procedentes del TMS y su tratamiento por parte del personal a bordo",
+  "Mejoras en la formación del personal a bordo",
+  "Mejoras en la ergonomía de las luces indicadoras en la cabina del conductor y de las manetas de freno de emergencia PCA",
+  "Revisión de las normas operativas relativas a la PCA, las puertas accionadas eléctricamente y el uso de la anulación del freno de emergencia"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-06-10",
+ "titulo_erail": "Other, 10/06/2006, Desborough (between Kettering and Market Harborough) (United Kingdom)",
+ "ubicacion_erail": "Desborough (between Kettering and Market Harborough)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

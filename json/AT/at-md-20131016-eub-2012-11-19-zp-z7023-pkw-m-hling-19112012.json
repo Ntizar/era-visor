@@ -1,0 +1,46 @@
+{
+ "id": "at-md-20131016-eub-2012-11-19-zp-z7023-pkw-m-hling-19112012",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2012/20131016_EUB_2012_11_19_ZP_Z7023_PKW_Mühling_19112012.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.329-IV/BAV/UUB/SCH/2012",
+ "titulo": "Colisión del tren Z 7023 con un turismo en el paso a nivel km 13,985 cerca de la parada Mühling",
+ "fecha_suceso": "2012-11-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Mühling",
+  "provincia": "Baja Austria",
+  "pk": "13,985",
+  "linea": "Pöchlarn – Kienberg-Gaming",
+  "texto": "Paso a nivel km 13,985 sobre la carretera provincial L6141, cerca de la parada Hst Mühling, protegido por cruces de San Andrés y señales acústicas desde el vehículo ferroviario"
+ },
+ "entidades": [
+  "ÖBB-Infrastruktur AG",
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Produktion GmbH"
+ ],
+ "resumen": "El 19 de noviembre de 2012, el tren regional Z 7023 (automotor 93 81 5047 002-0) que circulaba desde Bf Scheibbs hacia Bf Pöchlarn colisionó con un turismo en el paso a nivel km 13,985 sobre la carretera provincial L6141, cerca de la parada Mühling. El tren emitía señales acústicas de advertencia y frenaba para la parada programada en Hst Mühling cuando el conductor del turismo intentó cruzar el paso a nivel antes de la llegada del tren. El tope del automotor penetró junto a la puerta del conductor del turismo, que falleció. El tren se detuvo pocos metros después del impacto, arrastrando el turismo.",
+ "causa_directa": "Error humano del conductor del turismo, que no observó las disposiciones del reglamento de pasos a nivel (EKVO) e intentó cruzar el paso a nivel pese a las señales acústicas de advertencia del tren.",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "Garantizar que se realice con carácter prioritario una revisión del EK km 13,985 conforme al § 103 apdo. 1 EisbKrV, prestando atención a las construcciones y la vegetación en la zona de prohibición de obras. Dirigida a: Herr Landeshauptmann von Niederösterreich."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-11-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.1110839,
+ "lng": 15.135573,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mühling",
+ "estacion": "Mühling"
+}

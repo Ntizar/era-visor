@@ -1,0 +1,52 @@
+{
+ "id": "at-617",
+ "pais": "AT",
+ "erail_id": "AT-617",
+ "md_es": "md-es/AT/2007/2007-08-30_Entgleisung_Z_6836_Winterbach.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.076-II/BAV/UUB/SCH/2007",
+ "titulo": "Descarrilamiento del tren 6836 entre los apeaderos Puchenstuben y Winterbach, línea 15301, Austria",
+ "fecha_suceso": "2007-08-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Baja Austria",
+  "pk": "60,285",
+  "linea": "Línea 15301 St. Pölten Hbf – Mariazell",
+  "texto": "Entre los apeaderos Puchenstuben y Winterbach, pk 60,285, curva a izquierda en sentido de marcha, radio 98,6 m, pendiente 23–24 ‰, vía estrecha de 760 mm"
+ },
+ "entidades": [
+  "ÖBB-Personenverkehr AG",
+  "ÖBB-Infrastruktur Betrieb AG",
+  "ÖBB-Traktion GmbH",
+  "ÖBB-Infrastruktur Bau AG",
+  "ÖBB-Technische Services GmbH"
+ ],
+ "resumen": "El 30 de agosto de 2007, a las 17:41 h, el tren regional 6836 (Mitterbach–St. Pölten Hbf) descarriló entre los apeaderos Puchenstuben y Winterbach en la línea 15301 de vía estrecha. El vehículo tractor Tfz 1099 016-6 descarriló con cinco de sus seis ejes en una curva a izquierda (radio 98,6 m, pendiente 23–24 ‰). Los 22 viajeros, el conductor y el jefe de tren resultaron ilesos. La causa se atribuyó a una adherencia insuficiente entre el carril y la traviesa que provocó un ensanchamiento de la vía.",
+ "causa_directa": "Adherencia reducida entre el carril y la traviesa que, combinada con la geometría de la curva (radio 98,6 m), produjo un ensanchamiento de la vía que causó el descarrilamiento del material motor con cinco de sus seis ejes.",
+ "causas_sistemicas": "El plan de mantenimiento DB IS 2 no contemplaba la comprobación de la adherencia entre carril y traviesa ni establecía un umbral de fijaciones no conformes para garantizar la adherencia requerida. Un «problema con las fijaciones de vía» detectado en octubre de 2006 no fue objeto de medidas inmediatas y empeoró significativamente en 10 meses y medio hasta contribuir al descarrilamiento.",
+ "recomendaciones": [
+  "Comprobar si las normativas BMVIT para el mantenimiento de instalaciones de superestructura deben complementarse con una «comprobación de la adherencia entre carril y traviesa» (destinatario: elaborador del reglamento / BMVIT)",
+  "Evaluar los valores límite en relación con el método de medición aplicado (velocidad de medición, aceleración lateral descompensada, masa del dispositivo de medición) (destinatario: elaborador del reglamento / BMVIT)",
+  "Ajustar reglamentariamente los plazos de inspecciones dado que el estado de conservación de la vía empeoró masivamente en 10 meses y medio; comunicar modificaciones de forma verificable a los empleados ejecutores (destinatario: IM ÖBB-Infrastruktur Betrieb AG)",
+  "Formación de los empleados encargados de la preparación de trenes para realizar el cálculo de frenado conforme a ÖBB DV V3 § 28 (destinatario: RU)",
+  "Formación de los empleados relativa a la comunicación necesaria mediante orden conforme a ÖBB DV V3 § 23 (destinatario: IM y proveedores de tracción)"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2007-08-30",
+ "titulo_erail": "Train derailment, 30/08/2007, Strecke 15301 von St. Pölten Hbf nach Mariazell, zwischen Hst Winterbach und Hst Puchenstuben,km 60,285, (Austria)",
+ "ubicacion_erail": "Strecke 15301 von St. Pölten Hbf nach Mariazell, zwischen Hst Winterbach und Hst Puchenstuben,km 60,285,",
+ "n_recomendaciones_erail": 5,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.9512312,
+ "lng": 15.2751506,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Winterbach",
+ "estacion": "Winterbach"
+}

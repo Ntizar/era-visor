@@ -1,0 +1,46 @@
+{
+ "id": "cz-3950",
+ "pais": "CZ",
+ "erail_id": "CZ-3950",
+ "md_es": "md-es/CZ/2014/CZ 27.07.2014 ZZ.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2266/2014/DI",
+ "titulo": "Circulación no autorizada del tren R 851 más allá de la señal Sc101c en la estación de ferrocarril Kolín",
+ "fecha_suceso": "2014-07-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Kolín",
+  "provincia": null,
+  "pk": "348,709",
+  "linea": null,
+  "texto": "vía n.º 101b, estación de ferrocarril Kolín, pk 348,709"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, organización estatal",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 27 de julio de 2014, el tren de larga distancia R 851 superó la señal principal (de vía) Sc101c en posición «Alto» en la estación de Kolín, atravesando la aguja de desviación n.º 196 e entrando en la vía asignada al tren Os 9344, poniendo en peligro a los pasajeros de este segundo tren. El suceso fue consecuencia de un error del maquinista que no respetó la señal de alto, pese a haber sido advertido previamente por la señal «Aviso» en la señal anterior 1S y por la preseñalización del repetidor. No hubo heridos y el daño material ascendió a 292 000 Kč.",
+ "causa_directa": "No respeto de la indicación «Alto» de la señal principal (de vía) Sc101c de la estación de Kolín por el tren R 851, debido a un error operativo del maquinista.",
+ "causas_sistemicas": "Ausencia de medios técnicos de seguridad en la estación de Kolín que hubieran impedido mediante intervención activa la circulación no autorizada más allá de la señal que prohíbe la circulación ante un fallo del maquinista. Incumplimiento de los procedimientos tecnológicos del transportista y del operador de la vía por parte del maquinista. No adaptación de la velocidad del tren para detenerse de forma segura antes de la señal «Alto», pese a las advertencias previas. Implementación insuficiente del sistema ETCS y uso heterogéneo del sistema AVV.",
+ "recomendaciones": [
+  "Al operador de la vía Správa železniční dopravní cesty, s. o., y al transportista České dráhy, a. s.: adopción de una medida técnica u organizativa conceptual conjunta que impida la aparición del suceso extraordinario o atenúe sus consecuencias en caso de fallo del maquinista ante una circulación no autorizada más allá de la señal que prohíbe la circulación.",
+  "A la Autoridad Ferroviaria: adopción de una medida propia encaminada a garantizar la realización de la recomendación anterior también en los demás operadores de infraestructura, o frente a todos los transportistas en la República Checa, con el objetivo de evitar situaciones de posible peligro o detener automáticamente trenes cuya seguridad esté amenazada ante una circulación no autorizada más allá de la señal principal."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-07-27",
+ "titulo_erail": "Spad, 27-07-14, Kolin station (Czech Republic)",
+ "ubicacion_erail": "Kolin station",
+ "n_recomendaciones_erail": 2,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.0253305,
+ "lng": 15.2143999,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kolín",
+ "estacion": "Kolín"
+}

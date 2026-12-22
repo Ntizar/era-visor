@@ -1,0 +1,43 @@
+{
+ "id": "es-md-2023-114-231126-if-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2023/2023-114-231126-if_ciaf.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "114/2023",
+ "titulo": "Descarrilamiento parcial del tren 00271 en la travesía T10 de la estación de Atocha-Cercanías (Madrid)",
+ "fecha_suceso": "2023-11-26",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Atocha-Cercanías",
+  "provincia": "Madrid",
+  "pk": null,
+  "linea": null,
+  "texto": "Travesía T10 a la salida de la vía 4, en dirección a la vía I del túnel de Recoletos"
+ },
+ "entidades": [
+  "Renfe Viajeros",
+  "ADIF",
+  "AESF"
+ ],
+ "resumen": "El 26 de noviembre de 2023, a las 14:24 h, el tren 00271 operado por Renfe Viajeros, que realizaba el trayecto Almería–Madrid-Chamartín con dos locomotoras y nueve coches Talgo, descarriló parcialmente al salir de la vía 4 de la estación de Atocha-Cercanías. El descarrilamiento afectó a los rodales comprendidos entre la cuarta y la octava posición, mientras que los dos últimos rodales fueron encarrilados erróneamente hacia la vía II del túnel de Recoletos. La causa fue la rotura del espadín interior derecho T10A de la travesía T10, que generó un perfil no uniforme en la contraaguja. Como consecuencia resultaron 14 personas con heridas leves y se produjeron daños materiales en infraestructura y material rodante.",
+ "causa_directa": "La rotura del espadín derecho T10A de la travesía T10 de la estación de Atocha Cercanías, producida por las tensiones ejercidas por el tirante tras el paso del tercer rodal de los coches remolcados.",
+ "causas_sistemicas": "La gestión del ciclo de vida de elementos en puntos singulares, por tráfico, diseño o condiciones del entorno. Factores contribuyentes: la alta intensidad de tráfico que soporta la travesía T10 y las características del diseño de la travesía debido a la dificultad de dar continuidad a la vía entre la estación y el túnel.",
+ "recomendaciones": [
+  "Dirigida a AESF, para implementación por ADIF (114/2023-1): Identificar los puntos críticos en la red ferroviaria que presenten características similares a las del lugar del suceso en cuanto a intensidad de tráfico, diseño e impacto sobre el servicio ferroviario, adoptando las medidas de mejora que se consideren necesarias en cuanto a ciclo de vida, mantenimiento, prestaciones del material y resiliencia frente a averías.",
+  "Dirigida a AESF, para implementación por ADIF (114/2023-2): Revisar y optimizar los procedimientos de control y mantenimiento preventivo aplicados a los aparatos de vía situados en puntos críticos, adaptándolos a las particularidades funcionales y estructurales de estos elementos.",
+  "Dirigida a AESF, para implementación por ADIF (114/2023-3): Establecer la periodicidad de las auscultaciones, así como sus posibles modificaciones, en base a estudios de riesgo y no en base a la disponibilidad de los medios materiales disponibles."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2023-11-26",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

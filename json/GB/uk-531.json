@@ -1,0 +1,43 @@
+{
+ "id": "uk-531",
+ "pais": "GB",
+ "erail_id": "UK-531",
+ "md_es": "md-es/UK/2008/091112_R292009_Kennington_23052008.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "29/2009",
+ "titulo": "Lesiones graves sufridas por un técnico de señales en Kennington Junction, Oxfordshire",
+ "fecha_suceso": "2008-05-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Kennington Junction",
+  "provincia": "Oxfordshire",
+  "pk": "61 millas 14 cadenas",
+  "linea": "Oxford–Didcot",
+  "texto": "Desvíos de la vía descendente de Oxford número 207A, a mitad de camino entre las estaciones de Oxford y Radley"
+ },
+ "entidades": [
+  "Network Rail",
+  "First Great Western",
+  "Freightliner"
+ ],
+ "resumen": "Un tren de pasajeros (1D73) que viajaba de Paddington a Oxford atropelló y causó lesiones graves a un técnico de señalización que trabajaba en los desvíos 207A en Kennington Junction. El equipo de mantenimiento de señales estaba trabajando en zona roja con vigía, bajo condiciones de escasa iluminación. Un tren de mercancías pasó primero por la vía adyacente, impidiendo al vigía ver el segundo tren que se aproximaba. Al técnico se le amputó una pierna como consecuencia de las lesiones.",
+ "causa_directa": "El técnico de señalización no se trasladó a una posición segura cuando el vigía advirtió de la aproximación de un tren ascendente. Poco después fue alcanzado por un tren descendente que se aproximaba.",
+ "causas_sistemicas": "Falta de un método oportuno y eficaz de protección del personal que realiza trabajos que podrían poner en peligro la seguridad de los trenes; aceptación por parte de la dirección del trabajo en Zona Roja para las pruebas de enclavamiento de agujas de entrada; falta de orientación clara en el Libro de Reglas, el Manual del COSS y otras publicaciones sobre prácticas de trabajo seguras cuando los trenes pudieran pasar en líneas adyacentes.",
+ "recomendaciones": [
+  "Investigar la adopción de métodos de trabajo alternativos al realizar trabajos como las pruebas de enclavamiento de agujas de entrada",
+  "Proporcionar una orientación mejorada sobre qué método(s) de protección pueden utilizarse para actividades de mantenimiento específicas y cuándo puede utilizarse la protección T2 y T12",
+  "Proporcionar una orientación mejorada sobre el significado de términos como «afectar la seguridad de la vía», «afectar la seguridad de la circulación de trenes» y «afectar el paso normal de los trenes»"
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2008-05-23",
+ "titulo_erail": "Accident to persons caused by RS in motion, 23/05/2008, Kennington Junction, near Oxford (United Kingdom)",
+ "ubicacion_erail": "Kennington Junction, near Oxford",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

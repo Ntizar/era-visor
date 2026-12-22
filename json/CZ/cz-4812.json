@@ -1,0 +1,43 @@
+{
+ "id": "cz-4812",
+ "pais": "CZ",
+ "erail_id": "CZ-4812",
+ "md_es": "md-es/CZ/2015/CZ 03.07.2015.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2101/2015/DI",
+ "titulo": "Descarrilamiento de un vehículo del tren de mercancías Pn 62800 en la estación de Horní Cerekev (República Checa)",
+ "fecha_suceso": "2015-07-03",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Horní Cerekev",
+  "provincia": null,
+  "pk": "63,643",
+  "linea": null,
+  "texto": "2.ª vía de estación, aguja n.º 22, pk 63,643"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El 3 de julio de 2015 a las 11:35 h, durante la entrada del tren de mercancías Pn 62800 en la estación de Horní Cerekev, se descarriló el 11.º vehículo (TDV CZ-SSCR Tpps 44 54 0761 540-7) en el desvío n.º 22. El descarrilamiento fue provocado por el desprendimiento total de la banda de rodadura de una rueda, causada por un sobrecalentamiento progresivo previo debido a un frenado prolongado e intenso. No hubo heridos y el daño material ascendió a 868 000 Kč.",
+ "causa_directa": "Desprendimiento de la banda de rodadura de la rueda ferroviaria del TDV, que provocó el descarrilamiento durante la entrada en la estación de Horní Cerekev.",
+ "causas_sistemicas": "Sobrecalentamiento progresivo de la banda de rodadura y de la pestaña de la rueda, y desprendimiento de la unión prensada por un frenado prolongado e intenso de la rueda del vehículo ferroviario durante un período indeterminado anterior al suceso. La razón exacta del frenado intenso no pudo determinarse.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-07-03",
+ "titulo_erail": "Train derailment, 03-07-15, Horní Cerekev (Czech Republic)",
+ "ubicacion_erail": "Horní Cerekev",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.3111428,
+ "lng": 15.324688,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Horní Cerekev",
+ "estacion": "Horní Cerekev"
+}

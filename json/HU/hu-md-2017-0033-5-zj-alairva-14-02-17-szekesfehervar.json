@@ -1,0 +1,51 @@
+{
+ "id": "hu-md-2017-0033-5-zj-alairva-14-02-17-szekesfehervar",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2017/2017-0033-5_zj _alairva 14-02-17, Szekesfehervar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0033-5 y 2017-0214-5",
+ "titulo": "Descarrilamiento de trenes de mercancías por garras de fijación olvidadas en Debrecen y Székesfehérvár (Hungría)",
+ "fecha_suceso": "2017-01-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Debrecen",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Debrecen, vía XVII, aguja 34; segundo suceso en Székesfehérvár, vía XIII, aguja 108"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "DB Schenker Kft.",
+  "Rail Cargo Hungária Zrt.",
+  "DB Cargo Hungária Kft."
+ ],
+ "resumen": "Dos trenes de mercancías descarrilaron en Hungría: uno en la estación de Debrecen el 10 de enero de 2017 y otro en Székesfehérvár el 14 de febrero de 2017. En ambos casos la causa fue una garra de fijación (calzo) que no se retiró tras el acoplamiento de los coches con la locomotora. El trabajador que conectó los vehículos no retiró la garra y tampoco la detectó quien realizó la prueba de frenos. En Debrecen, la información sobre las garras no llegaba al personal de dirección de tráfico; en Székesfehérvár, un operador no leyó la anotación escrita sobre la garra por la prisa.",
+ "causa_directa": "Una garra de fijación dejada bajo cada tren tras el acoplamiento provocó el descarrilamiento. El trabajador que conectó los vehículos no retiró la garra y, durante la prueba de frenos, tampoco la detectó la persona encargada de realizarla.",
+ "causas_sistemicas": "En Debrecen, la tecnología de estación no transmitía la posición de las garras de fijación al personal de dirección de tráfico, siendo inapropiada para su función de seguridad. Faltaba uniformidad en las normas de comunicación del estado listo para la salida. Existía traspaso habitual de tareas entre distintos roles en Székesfehérvár. Las Instrucciones de Ejecución de Estación contenían contradicciones internas y no eran coherentes con la instrucción de tráfico. Recomendaciones anteriores sobre la perceptibilidad de los calzos no fueron atendidas.",
+ "recomendaciones": [
+  "Concienciar a los colaboradores durante las formaciones sobre la retirada de dispositivos de fijación como parte final del proceso de acoplamiento.",
+  "Recordar al maquinista la posibilidad de detectar el tornillo bajo el eje extremo al verificar el acoplamiento.",
+  "Verificar y actualizar los conocimientos profesionales del maquinista implicado en Debrecen (mozdonyvezető_db1).",
+  "Revisar si la regulación sobre declaración de disponibilidad de trenes es adecuada y cumplible, y velar por el cumplimiento de las normas en Debrecen.",
+  "BA2017-0033-5-01: Al Ministerio de Desarrollo Nacional (Sección Principal de Autoridad Ferroviaria): revisar la concordancia y vigencia de las normas relativas a la marcha incontrolada de la instrucción de tráfico F.2. y de las Instrucciones de Ejecución de Estación dentro del sistema de gestión de seguridad de MÁV Zrt."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El informe cubre dos sucesos separados (Debrecen 2017-0033-5 y Székesfehérvár 2017-0214-5) con causas comunes. El operador de red adoptó medidas en Debrecen para modificar la tecnología de estación respecto a la comunicación de garras de fijación al personal de tráfico.",
+ "fecha": "2017-01-10",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.520539,
+ "lng": 21.6294996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Debrecen",
+ "estacion": "Debrecen"
+}

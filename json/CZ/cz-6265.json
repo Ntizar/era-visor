@@ -1,0 +1,50 @@
+{
+ "id": "cz-6265",
+ "pais": "CZ",
+ "erail_id": "CZ-6265",
+ "md_es": "md-es/CZ/2020/CZ-6265-Investigation_report_Decin_Pros_Zleb.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-1334/2020/DI",
+ "titulo": "Movimiento no asegurado del tren de servicio Služ 59787 en el tramo Děčín-Prostřední Žleb – Děčín východ, colisión y descarrilamiento",
+ "fecha_suceso": "2020-05-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Děčín-Prostřední Žleb",
+  "provincia": null,
+  "pk": "458,077",
+  "linea": "Děčín-Prostřední Žleb – Děčín východ",
+  "texto": "Tramo entre estaciones Děčín-Prostřední Žleb y Děčín východ, circuito de la estación inferior, km 458,077. Señal de entrada VL en km 458,612 de la estación Děčín-Prostřední Žleb."
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ČD Cargo, a. s.",
+  "JARO Česká Skalice, s. r. o."
+ ],
+ "resumen": "El 7 de mayo de 2020, la composición del tren de servicio Služ 59787 regresó sin autorización desde la estación Děčín-Prostřední Žleb al tramo de vía libre hacia Děčín východ. La formación ocupó indebidamente el circuito de vía, colisionando con el tren de locomotoras Lv 73839 que circulaba por dicho tramo, provocando el descarrilamiento de la formación del tren Služ 59787. No hubo daños a personas; el daño material ascendió a 544 638 CZK.",
+ "causa_directa": "Inicio de la marcha hacia atrás de la composición del tren de servicio Služ 59787 sin informar y sin el consentimiento de la persona que dirige el tráfico ferroviario en la estación Děčín-Prostřední Žleb, y continuación de dicho movimiento en el tramo entre estaciones Děčín-Prostřední Žleb – Děčín východ.",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos del gestor de la infraestructura por parte del maquinista del tren Služ 59787. Anteriores marchas del mismo maquinista en el tramo, organizadas en contradicción con las normas de explotación de la vía, contribuyeron a la creación de un patrón de conducta del maquinista.",
+ "recomendaciones": [
+  "Al Drážní úřad (ANS): asegurar el cumplimiento estricto de las normas vigentes para la explotación radio, especialmente el equipamiento de vehículos ferroviarios con terminales GSM-R para comunicación radio básica.",
+  "Al Drážní úřad (ANS): complementar las normas con la obligación clara de utilizar primariamente la comunicación radio básica para toda comunicación con el tren.",
+  "Al Drážní úřad (ANS): ejercer actividades de control sistemáticas centradas en la comunicación radio, incluyendo verificación por software de datos de los transportistas y verificaciones aleatorias de funcionalidad del enlace radio básico.",
+  "Al Drážní úřad (ANS): garantizar que los aparatos de enclavamiento controlados desde posición única de explotación detecten la liberación no prevista de un tramo de vía sin ocupar el tramo siguiente y avisen al empleado operativo de forma acústica y visual.",
+  "Al Drážní úřad (ANS): garantizar que los aparatos de enclavamiento controlados desde posición única de explotación no permitan la desaparición del número de un tren sin acción deliberada del empleado operativo ni aviso alguno."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-05-07",
+ "titulo_erail": "Trains collision, 07-05-20, open line between Decín-Prostrední Å½leb and Decín východ stations (Czech Republic)",
+ "ubicacion_erail": "open line between Decín-Prostrední Å½leb and Decín východ stations",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7937727,
+ "lng": 14.2306016,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Děčín-Prostřední Žleb",
+ "estacion": "Děčín-Prostřední Žleb"
+}

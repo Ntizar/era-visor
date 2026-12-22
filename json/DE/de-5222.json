@@ -1,0 +1,37 @@
+{
+ "id": "de-5222",
+ "pais": "DE",
+ "erail_id": "DE-5222",
+ "md_es": "md-es/DE/2016/DE-5222 - UB_Blumenberg.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2016-11/005-3323",
+ "titulo": "Descarrilamiento del tren de pasajeros DPN 80146 en la aguja 8 de la estación de Blumenberg (Alemania)",
+ "fecha_suceso": "2016-11-08",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Blumenberg",
+  "provincia": null,
+  "pk": "21,0",
+  "linea": "Magdeburg Hbf – Halberstadt (VzG línea 6404)",
+  "texto": "Aguja 8 de la estación de Blumenberg, vía 4, aproximadamente en el pk 21,0, sentido Dodendorf"
+ },
+ "entidades": [
+  "DB Netz AG"
+ ],
+ "resumen": "El 8 de noviembre de 2016, hacia las 13:30 h, el tren de pasajeros DPN 80146, en su trayecto desde Magdeburg Hauptbahnhof hasta Thale/Goslar, descarriló a la entrada de la estación de Blumenberg en la aguja 8, con los dos juegos de ruedas del bogie trasero de la unidad motriz que iba en cabeza. El descarrilamiento se debió a una secuencia errónea de acciones de mando por parte del guarda-agujas (Ww) y del jefe de maniobras (Fdl), que disolvieron prematuramente la ruta de itinerario antes de que el tren hubiera pasado los puntos de cierre correspondientes. Como consecuencia, la aguja 8 fue accionada mientras el tren aún no había superado dicho punto, produciéndose un hueco entre el carril y la aguja por el que entraron los ejes del bogie, lo que provocó el descarrilamiento. No hubo heridos ni muertos; los daños materiales ascendieron a unos 630 000 euros.",
+ "causa_directa": "La disolución prematura de la ruta de itinerario por parte del Fdl y del Ww, sin verificar que el tren hubiera pasado los puntos de cierre, permitió que la aguja 8 fuera accionada durante el paso del tren, generando un hueco entre el carril y la aguja en el que entraron los ejes del bogie trasero y provocando el descarrilamiento.",
+ "causas_sistemicas": "Múltiples infracciones de la Ril 408 (Instrucción de Circulación) por parte del Ww y del Fdl: observaciones de trenes no realizadas o erróneas, devolución prematura de la señal principal a parada, disolución de la ruta de itinerario antes de tiempo y accionamiento de la palanca de aguja sin cumplir los requisitos establecidos en el libro de instalaciones de operaciones.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "No se formularon recomendaciones de seguridad. No constan medidas adoptadas a consecuencia del suceso por parte de las empresas ferroviarias implicadas o de la autoridad de seguridad.",
+ "fecha": "2016-11-08",
+ "titulo_erail": "Train derailment, 08-11-16, Blumenberg (Germany)",
+ "ubicacion_erail": "Blumenberg",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

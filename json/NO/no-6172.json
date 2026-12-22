@@ -1,0 +1,46 @@
+{
+ "id": "no-6172",
+ "pais": "NO",
+ "erail_id": "NO-6172",
+ "md_es": "md-es/NO/2020/NO-6172-Rapport Vikersund planovergang.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021/01",
+ "titulo": "Colisión entre el tren 64 y un turismo en el paso a nivel 1 de la estación de Vikersund, línea Randsfjordbanen",
+ "fecha_suceso": "2020-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": "Vikersund",
+  "provincia": "Modum",
+  "pk": "95,68",
+  "linea": "Randsfjordbanen",
+  "texto": "Paso a nivel 1 de la estación de Vikersund, protegido con barreras completas, municipio de Modum"
+ },
+ "entidades": [
+  "Bane NOR SF",
+  "Vygruppen AS",
+  "Norske Tog AS"
+ ],
+ "resumen": "El 28 de enero de 2020 a las 21:22, el tren de pasajeros 64 embistió un turismo VW Passat que se encontraba entre las barreras del paso a nivel 1 de la estación de Vikersund, en la línea Randsfjordbanen. El conductor del vehículo accedió al paso a nivel cuando las barreras comenzaban a descender y, en la situación estresante resultante, intentó apartar el coche de la vía por la que se aproximaba el tren sin cruzar las barreras como indicaban las instrucciones. El conductor falleció; los dos pasajeros lograron salir del vehículo antes de la colisión. El sistema de barreras completas, al estar ambas barreras completamente descendidas, otorgó autorización al tren para circular, sin ser capaz de detectar obstáculos entre las barreras.",
+ "causa_directa": "El conductor del turismo no siguió las instrucciones situadas en el interior de la barrera que indicaban cruzarla, quedando atrapado entre las barreras cuando estas descendieron. El sistema de protección del paso a nivel no es capaz de detectar obstáculos situados entre las barreras una vez ambas están completamente descendidas.",
+ "causas_sistemicas": "Los sistemas de barreras completas presentan una debilidad fundamental: indican que el tráfico rodado está bloqueado y el paso a nivel libre para el tren siempre que ambas barreras estén completamente descendidas, sin capacidad de detectar posibles obstáculos entre las barreras.",
+ "recomendaciones": [
+  "A Bane NOR SF: que desarrolle los sistemas de detección de obstáculos en los pasos a nivel."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-01-28",
+ "titulo_erail": "Level crossing accident, 28-01-20, Vikersund level crossing (Norway)",
+ "ubicacion_erail": "Vikersund level crossing",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9692886,
+ "lng": 9.9982213,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Vikersund",
+ "estacion": "Vikersund"
+}

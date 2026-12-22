@@ -1,0 +1,43 @@
+{
+ "id": "se-md-se-09-02-2012-rj2014-04-plankorningsolycka-h-gern-s-rydbo",
+ "pais": "SE",
+ "erail_id": null,
+ "md_es": "md-es/SE/2012/SE 09.02.2012 RJ2014_04_Plankorningsolycka_Hägernäs-Rydbo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "J-11/12",
+ "titulo": "Accidente en paso a nivel entre el tren 614 y un camión entre Hägernäs y Rydbo, provincia de Estocolmo, 9 de febrero de 2012",
+ "fecha_suceso": "2012-02-09",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Estocolmo",
+  "pk": null,
+  "linea": "Roslagsbanan",
+  "texto": "Paso a nivel de Ullna kvarnvág, entre Hägernäs y Rydbo"
+ },
+ "entidades": [
+  "SJAB",
+  "Trafikverket (TF)"
+ ],
+ "resumen": "Un camión quedó atascado en el paso a nivel de Ullna kvarnvág, entre las estaciones de Hägernäs y Rydbo en la línea Roslagsbanan, al ser golpeado por el tren 614. El maquinista resultó gravemente herido y el camión quedó destruido. La investigación determinó que el perfil del firme en el paso a nivel, con desniveles de hasta 30 cm, en combinación con la baja altura libre al suelo del camión, provocó que quedara enganchado. El gestor de infraestructura (TF) no había realizado las revisiones sistemáticas del paso a nivel requeridas por su propio sistema de gestión de seguridad.",
+ "causa_directa": "El camión quedó atascado en el paso a nivel y no pudo liberarse de la zona de las vías. Es probable que alguna de las partes inferiores del camión o sus patas de apoyo quedaran enganchadas en el firme del paso a nivel. El perfil del firme en el paso a nivel, en combinación con la altura libre al suelo del camión, puede considerarse la causa del incidente.",
+ "causas_sistemicas": "Ausencia de reglamentos y normas sobre el trazado de las vías privadas en los pasos a nivel con ferrocarriles. Falta de seguimiento del trazado del paso a nivel y de sus alternativas de protección. TF no había llevado a cabo revisiones sistemáticas del paso a nivel pese a que su propio sistema de gestión de seguridad lo exigía. La inspección de Trafikverket no detectó que la gestión de seguridad de TF no funcionaba en este aspecto. No existen requisitos sobre la altura mínima libre al suelo de los vehículos.",
+ "recomendaciones": [
+  "TF: dotar de topes a las barreras del paso a nivel para impedir que bajen si hay obstáculos debajo (ya ejecutada)",
+  "TF: instalar detectores de obstáculos en todos los pasos a nivel para tráfico rodado general en la línea Roslagsbanan (planificada)",
+  "Trafikverket: examinar si la documentación necesita actualizarse en cuanto a entorno de tráfico aceptable en inmediaciones de pasos a nivel y requisitos para perfiles de vías",
+  "Municipio de Österåker/Trafikverket: reformar el paso a nivel en el marco de la ampliación a doble vía de la línea Roslagsbanan (ya planificada antes del accidente)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-09",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

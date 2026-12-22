@@ -1,0 +1,46 @@
+{
+ "id": "cz-10511",
+ "pais": "CZ",
+ "erail_id": "CZ-10511",
+ "md_es": "md-es/CZ/2024/CZ-10511 - Final_report_Rynoltice.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-196/2024/DI",
+ "titulo": "Circulación no autorizada del tren R 1334 tras señal «Fin de la ruta de tren» en la estación de Rynoltice, con paso forzado del desvío n.º 2",
+ "fecha_suceso": "2024-01-16",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Rynoltice",
+  "provincia": null,
+  "pk": "119,934",
+  "linea": "Česká Lípa hlavní nádraží – Liberec",
+  "texto": "Señal fijo (límite de ocupación) con indicación «Fin de la ruta de tren» válido para vías de estación n.º 1 y 3; lugar del paso forzado del desvío n.º 2 en la cabecera de estación en dirección a Jablonné v Podještědí"
+ },
+ "entidades": [
+  "Správa železnic, státní organizace",
+  "ARRIVA vlaky, s. r. o."
+ ],
+ "resumen": "El 16 de enero de 2024, el tren de larga distancia R 1334 superó la señal fija con indicación «Fin de la ruta de tren» en la estación de Rynoltice, una estación sin señales de salida donde el tren debe detenerse si no ha sido despachado por el jefe de estación. La circulación no autorizada provocó la entrada en la ruta preparada para el tren en sentido contrario R 1333 y el paso forzado del desvío n.º 2. No hubo daños personales, con un daño material total de 23 315 Kč.",
+ "causa_directa": "El maquinista del tren R 1334 no actuó durante la entrada y circulación en la estación de Rynoltice como si se tratara de un tren que para regularmente en esa estación sin señales de salida, debiendo detenerse si no ha sido despachado por el jefe de estación.",
+ "causas_sistemicas": "No se detectó ninguna causa sistémica por parte de la Inspección Ferroviaria. Como hallazgo complementario, se señala que una recomendación previa de seguridad sobre familiarización de maquinistas con las condiciones de la vía no se había materializado, lo que permitió que la normativa interna del transportista dejara a discreción el alcance de dicha familiarización.",
+ "recomendaciones": [
+  "Al Ministerio de Transporte de la República Checa, en colaboración con la Autoridad Nacional de Seguridad Checa: especificar mediante norma jurídica el alcance mínimo y la forma de realizar la familiarización con las condiciones de la vía en las líneas y estaciones donde el maquinista vaya a conducir, p. ej. determinando el número mínimo de recorridos en ambos sentidos, de día y de noche.",
+  "Al Ministerio de Transporte de la República Checa, en colaboración con la Autoridad Nacional de Seguridad Checa: especificar los requisitos de registro y archivo de la documentación que acredite la realización efectiva de la familiarización con las condiciones de la vía, garantizando la certeza jurídica y el cumplimiento del art. 35(1) del decreto núm. 173/1995 Sb."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2024-01-16",
+ "titulo_erail": "SPAD, 16-01-24, Rynoltice station (Czech Republic) ",
+ "ubicacion_erail": "Rynoltice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.7870009,
+ "lng": 14.8266849,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Rynoltice",
+ "estacion": "Rynoltice"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "hr-md-hr-27-02-2015-kosovo",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2015/HR 27.02.2015 Kosovo.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/1-16-44",
+ "titulo": "Colisión entre tren de mercancías y camión en el paso a nivel ferroviario-carretero Knauf, Kosovo (línea M604)",
+ "fecha_suceso": "2015-02-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "235+100",
+  "linea": "M604 (Oštarije-Knin-Split)",
+  "texto": "Paso a nivel ferroviario-carretero «Knauf» en la aldea de Kosovo, junto a la fábrica Knauf"
+ },
+ "entidades": [
+  "HŽ (Ferrocarriles Croatas)",
+  "Agencia de Seguridad del Transporte Ferroviario (ASŽ)"
+ ],
+ "resumen": "El 27 de febrero de 2015 a las 17:58, en el paso a nivel ferroviario-carretero «Knauf» situado en la aldea de Kosovo, línea M604, se produjo una colisión entre el tren de mercancías n.º 61103 y un vehículo motorizado de mercancías conducido por un ciudadano extranjero. El accidente provocó la interrupción del tráfico de trenes y daños materiales, sin heridos. El conductor del camión accedió al paso a nivel sin verificar previamente si se aproximaba algún tren. El paso a nivel está protegido únicamente pasivamente, con visibilidad reducida en ambos accesos.",
+ "causa_directa": "La entrada del vehículo motorizado de mercancías en el paso a nivel ferroviario-carretero sin verificar previamente la posibilidad de un paso seguro por el mismo.",
+ "causas_sistemicas": "Factores contribuyentes: protección pasiva del paso a nivel «Knauf», velocidad de circulación de los trenes, solución constructiva del cruce en el propio paso a nivel y sus inmediaciones (curva pronunciada y estrechamiento de la calzada), e intensidad del tráfico de camiones. No se determinaron omisiones o deficiencias en la normativa ni en los sistemas de gestión de seguridad que hubieran contribuido al accidente como causa raíz.",
+ "recomendaciones": [
+  "RS 1/16: Al gestor de infraestructura – equipar el PAN situado en la línea M604 en el PK 235+100 con señales sonoras y luminosas.",
+  "RS 2/16: Al gestor de la infraestructura viaria (municipio de Biskupija) – desplazar las señales («Andrijin križ» A47 y «STOP» B02) a una distancia mínima de tres metros de la vía más cercana en ambos lados del paso a nivel.",
+  "RS 3/16: Al gestor de la infraestructura viaria (municipio de Biskupija) – pintar las marcas en el firme H01, H03, H11 y H43 conforme al desplazamiento de las señales.",
+  "RS 4/16: Al gestor de la infraestructura viaria (municipio de Biskupija) – instalar las señales B38 y C01 sobre el derecho de paso.",
+  "RS 5/16: Al gestor de la infraestructura viaria (municipio de Biskupija) – mantener regularmente la vegetación en la zona del paso a nivel para mejorar la visibilidad."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "En el mismo paso a nivel se produjo un grave accidente el 24.11.2006 (tren ICN 521 impactó contra un vehículo de mercancías, falleciendo el maquinista). El Programa Nacional de resolución de PAN para 2016-2020 incluye el PAN Knauf con propuesta de equiparlo con SL+SS+PB, pero clasificado con prioridad de 3.er grado y sin año definido para la resolución definitiva.",
+ "fecha": "2015-02-27",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fr-md-fr-100-2",
+ "pais": "FR",
+ "erail_id": null,
+ "md_es": "md-es/FR/2021/FR-100~2.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Incendio del tren de balasto y sustitución de vía ENORAIL en Pierre-Buffière, línea de Brive-la-Gaillarde",
+ "fecha_suceso": "2021-05-28",
+ "tipo_informe": "interino",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Pierre-Buffière",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea de Brive-la-Gaillarde",
+  "texto": "Paso a nivel en la estación de Pierre-Buffière, en trayecto desde la base de trabajos de Brive-la-Gaillarde hacia Limoges"
+ },
+ "entidades": [
+  "ENORAIL",
+  "BEA-TT"
+ ],
+ "resumen": "El 28 de mayo de 2021, un tren fábrica de renovación de vía y balasto de ENORAIL en trayecto entre las bases de Brive-la-Gaillarde y Limoges experimentó chispas y humo negro en varios ejes al pasar por la estación de Pierre-Buffière. El tren se detuvo con los ejes sobre un paso a nivel y el incendio aumentó repentinamente, extendiéndose a los vehículos circundantes y prendiendo fuego a las cintas transportadoras. La intervención rápida de los bomberos permitió contener el fuego e impedir su propagación a vehículos con grandes cantidades de combustible. No hubo heridos.",
+ "causa_directa": "La concomitancia entre la presencia de material inflamable en una zona de riesgo alrededor de las ruedas y del sistema de frenado de algunos bogies y un calentamiento muy intenso en la superficie de rodadura de las ruedas, lo que creó un foco de ignición sobre el bogie 17ᵉ de la sección SVB800. Probablemente causado por la liberación incompleta del freno tras la avería de un componente del sistema de frenado.",
+ "causas_sistemicas": "Avería de uno de los componentes del sistema de frenado que provocó la liberación incompleta del freno de los ejes de determinados vehículos.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Nota informativa de avance; la investigación técnica del BEA-TT aún no ha finalizado. Los sistemas de frenado se examinan en coordinación con la peritación judicial.",
+ "fecha": "2021-05-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 45.6994899,
+ "lng": 1.3472794,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pierre-Buffière",
+ "estacion": "Pierre-Buffière"
+}

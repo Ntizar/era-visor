@@ -1,0 +1,43 @@
+{
+ "id": "fi-6270",
+ "pais": "FI",
+ "erail_id": "FI-6270",
+ "md_es": "md-es/FI/2020/FI-6270-R2020-01 Vilppula - Conclusions.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Colisión entre tractor y autobús ferroviario con incendio posterior en paso a nivel en Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Paso a nivel pasivo en Finlandia"
+ },
+ "entidades": [
+  "Agencia Finlandesa de Infraestructuras de Transporte"
+ ],
+ "resumen": "Un tractor colisionó lateralmente con un autobús ferroviario en un paso a nivel pasivo, provocando daños en el depósito de combustible, baterías y cuadro eléctrico del tren, lo que originó un incendio. La evacuación se realizó con éxito gracias a la rápida actuación del conductor, la escasa cantidad de pasajeros y la entrada de luz desde el exterior. Tras perderse la alimentación eléctrica, las luces de seguridad y los anuncios dejaron de funcionar y las puertas solo podían abrirse mediante mecanismo de emergencia, con instrucciones difíciles de entender. El Centro de Respuesta a Emergencias tuvo dificultades para localizar el lugar del accidente.",
+ "causa_directa": "La fatiga del conductor del tractor, el conocimiento de la ruta, los puntos ciegos, los reflejos en la cabina y las características del tractor impidieron que advirtiera el tren y se detuviera antes del paso a nivel.",
+ "causas_sistemicas": "El riesgo de colisión lateral no se tuvo en cuenta en la ubicación y protección del equipo crítico del autobús ferroviario. Los dispositivos e instrucciones de evacuación son inadecuados. No existe acuerdo entre la Agencia Finlandesa de Infraestructuras de Transporte y la Administración de los Centros de Respuesta a Emergencias sobre el uso de señales de localización.",
+ "recomendaciones": [
+  "Reducir el número de pasos a nivel pasivos para disminuir los accidentes en pasos a nivel.",
+  "Tener en cuenta el riesgo de colisión lateral en la ubicación y protección del equipo crítico del autobús ferroviario.",
+  "Mejorar los dispositivos e instrucciones de evacuación independiente del autobús ferroviario.",
+  "Fomentar el uso de la aplicación 112 Suomi para llamadas de emergencia, ya que mejora la fiabilidad de la localización del lugar.",
+  "Acordar entre la Agencia Finlandesa de Infraestructuras de Transporte y la Administración de los Centros de Respuesta a Emergencias el uso de señales de localización."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2020-05-14",
+ "titulo_erail": "Level crossing accident, 14-05-20, Mänttä-Vilppula, Kulmala level crossing (Finland)",
+ "ubicacion_erail": "Mänttä-Vilppula, Kulmala level crossing",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "es-md-if-300109-140709-ciaf",
+ "pais": "ES",
+ "erail_id": null,
+ "md_es": "md-es/ES/2009/IF-300109-140709-CIAF.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "0007/2009",
+ "titulo": "Arrollamiento de un peatón en el paso a nivel de la estación de Sodupe (Vizcaya) por el tren de viajeros 8604 de Feve",
+ "fecha_suceso": "2009-01-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "arrollamiento",
+ "ubicacion": {
+  "estacion": "Sodupe",
+  "provincia": "Vizcaya",
+  "pk": "631,562",
+  "linea": "Santander - Bilbao",
+  "texto": "Paso a nivel nº 0168, tipo C, P.K. 631,562, en el casco urbano de Sodupe, tramo Aranguren-Bilbao"
+ },
+ "entidades": [
+  "Feve"
+ ],
+ "resumen": "El 30 de enero de 2009 a las 19:58 h, el tren de viajeros 8604 de Feve, procedente de Aranguren, arrolló a un joven de 18 años que cruzaba el paso a nivel clase C situado en la estación de Sodupe, con las barreras bajadas y señales activas. El maquinista advirtió a la víctima mediante silbato e intentó detener el tren accionando el freno de emergencia, pero no pudo evitar el arrollamiento. El tren circulaba a unos 30 km/h, por debajo de los 80 km/h permitidos. No se produjeron daños materiales ni en el tren ni en la infraestructura.",
+ "causa_directa": "La víctima cruzó el paso a nivel sorteando las barreras bajadas, en el momento en que el tren 8604 circulaba por él.",
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2009-01-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

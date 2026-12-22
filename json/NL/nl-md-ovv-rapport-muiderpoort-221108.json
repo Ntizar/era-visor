@@ -1,0 +1,43 @@
+{
+ "id": "nl-md-ovv-rapport-muiderpoort-221108",
+ "pais": "NL",
+ "erail_id": null,
+ "md_es": "md-es/NL/2008/OVV-Rapport-Muiderpoort-221108.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "M2008RV1122-01",
+ "titulo": "Descarrilamiento de un tren de mercancías en Amsterdam-Muiderpoort, 22 de noviembre de 2008",
+ "fecha_suceso": "2008-11-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Amsterdam-Muiderpoort",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Instalación de Amsterdam-Muiderpoort, cerca de un cambio de vía donde se produjo la escalada del descarrilamiento"
+ },
+ "entidades": [
+  "Railion",
+  "ProRail"
+ ],
+ "resumen": "Un tren de mercancías operado por Railion, compuesto por una locomotora eléctrica y veinticinco vagones cargados con tiza/cal viva, descarriló en la estación de Amsterdam-Muiderpoort el 22 de noviembre de 2008. El descarrilamiento fue causado por el sobrecalentamiento de una caja de cojinetes en el undécimo vagón que provocó la rotura de un muñón de eje. La escalada afectó a un total de nueve vagones, cuatro de los cuales volcaron. No hubo víctimas, pero los daños financieros ascendieron a casi cinco millones de euros, incluyendo dos millones en daño operativo por interrupciones prolongadas del tráfico en la conurbación de Randstad.",
+ "causa_directa": "Sobrecalentamiento de una caja de cojinetes en el undécimo vagón, causado por el agarrotamiento de uno de los dos rodamientos, que provocó la rotura de un muñón de eje y el consiguiente descarrilamiento.",
+ "causas_sistemicas": "Ausencia de sistemas de detección de cajas calientes (HotBox) junto a la vía que permitieran detectar el sobrecalentamiento antes del descarrilamiento; falta de señalización en tiempo real en el sistema QuoVadis de medición de pesos, pese a que este registró una distribución anómala de cargas más de 60 km antes del descarrilamiento; ausencia de detectores de descarrilamiento en los vagones que impidieron detener el tren antes de la escalada al pasar por los aparatos de vía.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-11-22",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.3607255,
+ "lng": 4.9312484,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Amsterdam Muiderpoort",
+ "estacion": "Amsterdam Muiderpoort"
+}

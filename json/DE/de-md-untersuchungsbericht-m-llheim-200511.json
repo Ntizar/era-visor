@@ -1,0 +1,41 @@
+{
+ "id": "de-md-untersuchungsbericht-m-llheim-200511",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2011/Untersuchungsbericht_Müllheim-200511.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2011-05/159",
+ "titulo": "Descarrilamiento del tren TEC 43777 en la estación de Müllheim (Baden) por fractura de disco de rueda",
+ "fecha_suceso": "2011-05-20",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Müllheim (Baden)",
+  "provincia": null,
+  "pk": "237,000",
+  "linea": null,
+  "texto": "Vía 12/2, altura del punto de cruce 10, pk 237,000"
+ },
+ "entidades": [
+  "Ferrocarriles Federales Suizos (SBB)",
+  "Oficina Federal de Transporte (BAV)"
+ ],
+ "resumen": "El tren TEC 43777 descarriló al circular por el vía 12/2 en el pk 237,000 en la estación de Müllheim (Baden). El vagón 17 y el 18 resultaron totalmente destruidos, los vagones 19 al 23 sufrieron daños considerables, y las instalaciones de vía, catenaria y señalización en la sección norte de la estación fueron destruidas o dañadas gravemente. Se produjo una pequeña fuga de disolvente de resina (materia peligrosa inflamable). La causa fue una rotura del disco de rueda en el eje 650030 del vagón portacohombros Sgns 3385 4556 820-0, originada aproximadamente 12 km antes del lugar del descarrilamiento.",
+ "causa_directa": "Fractura del disco de rueda en el eje 650030 del vagón Sgns 3385 4556 820-0, debida a una fisura por fatiga que se desarrolló en el chaflán del disco de la rueda como consecuencia de una sobrecarga térmica causada por una suela de zapata de freno desgastada que rozaba contra la rueda.",
+ "causas_sistemicas": "Las suelas de pastillas de freno rebasaban el límite y no se detectaron durante el mantenimiento. La inspección cromática con recubrimientos de pintura convencionales no cumplía los requisitos de sensibilidad térmica para detectar sobrecargas térmicas. Las grietas térmicas incipientes no estaban sujetas a desgaste por rodadura limitada, lo que permitió su propagación hasta la fractura por fatiga.",
+ "recomendaciones": [
+  "Prestar especial atención a la correcta colocación de las suelas de freno en el servicio de mantenimiento técnico del vehículo.",
+  "Emplear recubrimientos de pintura conformes a la norma para detectar cargas térmicas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-05-20",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

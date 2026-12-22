@@ -1,0 +1,43 @@
+{
+ "id": "de-md-143-muehlacker-14-11-17",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2017/143_Muehlacker_14-11-17.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-11/005-3323",
+ "titulo": "Descarrilamiento del tren DPN-L 85229 en la aguja W 91 de la estación de Mühlacker (Alemania)",
+ "fecha_suceso": "2017-11-14",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Mühlacker",
+  "provincia": null,
+  "pk": "47,619",
+  "linea": "Stuttgart – Bietigheim (línea 4800)",
+  "texto": "Área de entrada de la línea 4800 desde la dirección de Bietigheim, aguja W 91, estación de enlace Mühlacker"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Albtal-Verkehrs-Gesellschaft mbH (AVG)"
+ ],
+ "resumen": "El 14.11.2017 hacia las 13:25, el tren DPN-L 85229 en su trayecto de Bietigheim a Mühlacker descarriló durante la entrada en la estación de Mühlacker en la aguja W 91. El jefe de maniobras (Fdl) canceló prematuramente la ruta de entrada y cambió la aguja bajo el vehículo en movimiento, contraviniendo las directrices Ril 408. El vehículo descarriló con ambos ejes del primer bogie sin que resultara herida ninguna persona y con daños menores en la infraestructura.",
+ "causa_directa": "El Fdl Mühlacker disolvió prematuramente la vía de entrada para DPN-L 85229 y había cambiado la W 91 situada en la ruta bajo el vehículo ferroviario en movimiento, incumpliendo las prescripciones de la Ril 408.",
+ "causas_sistemicas": "El Fdl pretendía acelerar el transcurso de la explotación mediante operaciones auxiliares contables (FHT), intervención reservada solo a eliminación de averías, no a la gestión normal. El Tf mostró falta de seguridad de actuación al aceptar un acuerdo verbal no reglamentario y no contar con una orden escrita de parada anticipada ni velocidad reducida.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "El Fdl responsable fue relevado y sometido a formación de reciclaje con nueva prueba de instrucción.",
+ "fecha": "2017-11-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 48.9530851,
+ "lng": 8.8458301,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Mühlacker",
+ "estacion": "Mühlacker"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "fi-md-s2-2011r-report-study-010111",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2011/S2-2011R-Report-study_010111.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "S2/2011R",
+ "titulo": "Investigación temática sobre los accidentes en pasos a nivel ocurridos en 2011 en Finlandia",
+ "fecha_suceso": null,
+ "tipo_informe": "relacion",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Finlandia",
+  "pk": null,
+  "linea": null,
+  "texto": "Diversos pasos a nivel de Finlandia"
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Centro de Investigación de Accidentes (OTKES)"
+ ],
+ "resumen": "En 2011 se produjeron 25 accidentes en pasos a nivel en Finlandia, la cifra anual más baja del periodo 1991–2011. Murieron dos personas y tres resultaron gravemente heridas; ambos accidentes mortales con vehículos a motor tuvieron lugar en pasos a nivel sin vigilancia en caminos privados. Se registraron 205 daños en barreras, concentrados principalmente en localidades portuarias como Kotka (puerto de Mussalo), Kemi, Oulu, Kokkola y Pori. Al final de 2011, 806 pasos a nivel estaban equipados con aparatos de aviso y 2 939 carecían de ellos.",
+ "causa_directa": null,
+ "causas_sistemicas": "Los accidentes se producen típicamente en pasos a nivel sin aparatos de aviso en caminos privados con límite de velocidad de 80 km/h, cuyas condiciones no se ajustan a las Instrucciones Técnicas Ferroviarias. Los conductores habituados a cruzar esos pasos a nivel muestran una observación deficiente al aproximarse.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe que continúa la investigación temática anterior S1/2011R. El Centro de Investigación de Accidentes no considera necesario emitir nuevas recomendaciones de seguridad.",
+ "fecha": null,
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

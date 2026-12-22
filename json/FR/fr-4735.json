@@ -1,0 +1,42 @@
+{
+ "id": "fr-4735",
+ "pais": "FR",
+ "erail_id": "FR-4735",
+ "md_es": "md-es/FR/2015/FR 28.01.2015 rapport.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BEATT-2015-002",
+ "titulo": "Descarrilamiento de un tren TGV en Paris-Gare-de-Lyon por cambio inopinado de aguja tras mantenimiento",
+ "fecha_suceso": "2015-01-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Paris-Gare-de-Lyon",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Justo después de la aguja 22L, sector del Puesto 2, sala 2, vía 15 a andén"
+ },
+ "entidades": [
+  "SNCF Réseau",
+  "SNCF Mobilités"
+ ],
+ "resumen": "El 28 de enero de 2015 a las 17h35, un tren compuesto por dos composiciones TGV vacías descarriló a 29 km/h justo después de la aguja 22L en Paris-Gare-de-Lyon. El tren provenía del taller de lavado para incorporarse a la vía 15 a andén con destino a Zúrich. Cuatro remolques intermedios descarrilaron y se situaron en travers de las vías 7 a 15, causando daños importantes en el material rodante y las instalaciones de vía. La causa fue el cambio de posición inopinado de la aguja bajo el tercer remolque, debido a que el enclavamiento de tránsito había sido anulado tras un mal ajuste durante una operación de mantenimiento preventivo realizada menos de dos horas antes.",
+ "causa_directa": "El cambio de posición de la aguja 22L bajo el tercer remolque de la composición delantera, provocado porque el enclavamiento de tránsito había sido anulado como consecuencia de un mal ajuste durante una operación de mantenimiento preventivo realizada menos de dos horas antes por dos agentes poco experimentados.",
+ "causas_sistemicas": "La calidad insuficiente de la formación práctica y de la supervisión de los jóvenes agentes SE; la falta de referentes locales adecuados para el mantenimiento de instalaciones de seguridad antiguas muy particulares; la obsolescencia de las instalaciones de los Puestos 1 y 2 de Paris-Gare-de-Lyon.",
+ "recomendaciones": [
+  "R1 (SNCF Réseau): Mejorar la calidad de la formación práctica y de la supervisión de los jóvenes agentes SE.",
+  "R2 (SNCF Réseau): Mejorar la calidad de los referentes locales relativos al mantenimiento de las instalaciones de seguridad antiguas muy particulares.",
+  "R3 (SNCF Réseau): Modernizar en el plazo más breve posible las instalaciones de los Puestos 1 y 2 de Paris-Gare-de-Lyon."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2015-01-28",
+ "titulo_erail": "Train derailment, 28-01-15, Paris-Gare de Lyon station (France)",
+ "ubicacion_erail": "Paris-Gare de Lyon station",
+ "n_recomendaciones_erail": 6,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

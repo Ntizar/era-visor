@@ -1,0 +1,39 @@
+{
+ "id": "cz-5423",
+ "pais": "CZ",
+ "erail_id": "CZ-5423",
+ "md_es": "md-es/CZ/2017/20200117_Prosmyky 11.09.2017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3168/2017/DI",
+ "titulo": "Despacho de siete vagones estacionados, descarrilamiento y colisión con grúa en la vía de servicio Vlečka přístav Prosmyky",
+ "fecha_suceso": "2017-09-11",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "0,457",
+  "linea": "Vlečka přístav Prosmyky",
+  "texto": "vía de servicio n.º 101b, pk 0,457; lugar del descarrilamiento en pk 0,779"
+ },
+ "entidades": [
+  "Raeder & Falge s.r.o.",
+  "LTE Logistik a Transport Czechia s.r.o.",
+  "Česko – saské přístavy s.r.o."
+ ],
+ "resumen": "El 11 de septiembre de 2017, a las 8:25 h, un grupo de siete vagones de mercancías cargados estacionados en la vía de servicio Vlečka přístav Prosmyky se despacharon sin control. Los vagones rodaron cuesta abajo por una pendiente del 5 ‰, descarrilaron al pasar por encima de una traviesa en el pk 0,779 y colisionaron con una grúa EDK 2000, causando daños por un total de 1 585 983 CZK. El aseguramiento insuficiente de los vehículos por parte del jefe de maniobras fue la causa principal, agravada por la actuación arbitraria de un operario no cualificado que liberó el aire de los cilindros de freno.",
+ "causa_directa": "Insuficiente aseguramiento de los vehículos ferroviarios estacionados contra el arranque por parte de una persona cualificada (jefe de maniobras del transportista LTE).",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos establecidos por el gestor de la vía para el aseguramiento de los vehículos ferroviarios estacionados frente al despacho. Factor contribuyente: realización arbitraria de actividades por parte de una persona sin competencia profesional (operario de maniobras que liberó el aire de los cilindros de freno sin estar cualificado ni designado para ello).",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-09-11",
+ "titulo_erail": "Train derailment, 11-09-17, Vlecka prístav Prosmyky siding (Czech Republic)",
+ "ubicacion_erail": "Vlecka prístav Prosmyky siding",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

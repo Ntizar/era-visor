@@ -1,0 +1,46 @@
+{
+ "id": "hu-md-2011-425-5-09122010",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2010/2011-425-5-09122010.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2011-425-5",
+ "titulo": "Descarrilamiento de dos vagones del tren de mercancías 45481-2 por cuña de freno no retirada en Debrecen",
+ "fecha_suceso": "2011-08-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Debrecen",
+  "provincia": null,
+  "pk": "2220+97",
+  "linea": null,
+  "texto": "Vía n.º 14 (XIV), puntal de la zona central de cruce del desvío n.º 73/b"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-TRAKCIÓ Zrt.",
+  "Rail Cargo Hungaria Zrt"
+ ],
+ "resumen": "El 29 de agosto de 2011 a las 9:38, en la estación de Debrecen, los dos primeros vagones del tren de mercancías n.º 45481-2 descarrilaron al salir de la vía XIV, en el puntal de la zona central de cruce del desvío n.º 73/b. La causa fue que no se retiró una cuña de freno utilizada para garantizar la inmovilización de los vagones estacionados, que quedó bajo el primer vagón y se atascó en el desvío durante la salida. No hubo lesiones personales; los daños en vehículos e infraestructura fueron menores. La velocidad máxima del tren fue de 10 km/h. Este incidente se investigó conjuntamente con otros dos similares ocurridos en Soroksár y Hódmezővásárhely atribuidos a la misma causa.",
+ "causa_directa": "No se retiró la cuña de freno utilizada como garantía contra el rodamiento involuntario de los vagones estacionados antes de la salida del tren. La cuña quedó bajo el primer vagón, fue arrastrada y se atascó en el desvío n.º 73/b, provocando que el bogie saltara sobre ella y el vehículo descarrilara.",
+ "causas_sistemicas": "La visibilidad de las cuñas de seguridad y de frenado es deficiente en la red ferroviaria húngara: el desgaste de la pintura las hace difíciles de detectar, especialmente en condiciones de visibilidad limitada. Además, en el libro de registro de turnos de la estación de Debrecen no constaban las horas de las tareas de preparación del tren ni la anotación de retirada de la cuña.",
+ "recomendaciones": [
+  "BA2011-425-5-01: Se recomienda a la Autoridad Nacional de Transporte (NKH) que, en colaboración con las empresas afectadas, examine el sistema de normas relativas a la inmovilización de los vehículos y proponga la introducción de un dispositivo o señalización que permita identificar de manera inequívoca y a distancia la aplicación del dispositivo utilizado para la protección contra el desplazamiento no deseado."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-08-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.520539,
+ "lng": 21.6294996,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Debrecen",
+ "estacion": "Debrecen"
+}

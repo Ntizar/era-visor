@@ -1,0 +1,45 @@
+{
+ "id": "hr-md-hr-04-09-2014-ki-vara-din-po-ar-04-09-2014-kona-2",
+ "pais": "HR",
+ "erail_id": null,
+ "md_es": "md-es/HR/2014/HR 04.09.2014 KI_Vara_din_po_ar____04_09_2014_kona& (2).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "699-06/3-15-30",
+ "titulo": "Incendio en un tren de pasajeros - Varaždin",
+ "fecha_suceso": "2014-09-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "incendio",
+ "ubicacion": {
+  "estacion": "Varaždin",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Estación de Varaždin, cuarta vía"
+ },
+ "entidades": [
+  "HŽ Putnički prijevoz d.o.o.",
+  "HŽ Infrastruktura"
+ ],
+ "resumen": "El 4 de septiembre de 2014, tras el acoplamiento de dos unidades de tracción diésel (DMG) serie 7121 en la Estación de Varaždin, se produjo un incendio en la cabina de control trasero de la DMG 7121-017. El maquinista ordenó a los pasajeros abandonar las unidades, apagó los motores y comenzó a extinguir el incendio con extintores. Los bomberos llegaron a las 13:07 y el fuego quedó extinguido a las 13:40. No hubo heridos ni fallecidos, pero sí daños materiales considerables.",
+ "causa_directa": "Avería en las instalaciones eléctricas del cuadro de distribución de la DMG situada en la cabina de control trasera. Posiblemente causada por una mala conexión eléctrica que provocó sobrecalentamiento o por un paso de corriente superior a la nominal durante el acoplamiento de dos unidades.",
+ "causas_sistemicas": "Inexistencia de un sistema de detección de incendios y de extinción automática en las DMG serie 7121 subserie 000. El taller de inspecciones no está equipado con cámaras térmicas para detectar puntos débiles de las instalaciones eléctricas no perceptibles mediante inspección visual. Las instalaciones eléctricas no se prueban tras el acoplamiento de dos unidades.",
+ "recomendaciones": [
+  "RS 2/15 – A la Agencia de Seguridad del Transporte Ferroviario: las empresas dedicadas al mantenimiento de las instalaciones eléctricas de los vehículos ferroviarios deberían introducir técnicas de inspección en estado de funcionamiento (p. ej. cámaras térmicas) para detectar puntos débiles no perceptibles mediante inspección visual."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2014-09-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.3056566,
+ "lng": 16.3467575,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Varaždin",
+ "estacion": "Varaždin"
+}

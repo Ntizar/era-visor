@@ -1,0 +1,43 @@
+{
+ "id": "hu-md-2013-147-5-21022013",
+ "pais": "HU",
+ "erail_id": null,
+ "md_es": "md-es/HU/2013/2013_147_5-21022013.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2013-147-5",
+ "titulo": "Colisión con separador de sección roto en la estación de Herceghalom, tren n.º 4829, Hungría",
+ "fecha_suceso": "2013-02-21",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Herceghalom",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea principal n.º 1",
+  "texto": "Desvío n.º 13, vía n.º III, entrada a la estación de Herceghalom"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 21 de febrero de 2013 a las 05:03, el tren regional de pasajeros n.º 4829 chocó al entrar en la estación de Herceghalom con un separador de sección roto que colgaba en el gálibo del desvío n.º 13. El choque rompió el parabrisas del coche motor y dañó la cabina de conducción por contacto con la catenaria bajo tensión, dejando el vehículo inoperativo. No hubo lesiones personales, pero los daños materiales ascendieron a 13,5 millones de forintos y la circulación se interrumpió durante varias horas en el tramo Herceghalom–Bicske. El tren fue autorizado a entrar sin haberse localizado con precisión la causa del cortocircuito en la catenaria ni comprobado la libertad del gálibo.",
+ "causa_directa": "El tren n.º 4829 fue hecho entrar en la estación de Herceghalom sin que se hubiera localizado con precisión la causa del cortocircuito permanente en la red de catenaria ni se hubiera comprobado que el gálibo estuviera libre, chocando con un separador de sección roto suspendido en el gálibo.",
+ "causas_sistemicas": "Las acciones y decisiones del personal de circulación estuvieron encaminadas a mantener la circulación de trenes, a pesar de no haber podido localizar con exactitud la fuente del cortocircuito ni identificar los peligros concretos derivados del mismo. La instrucción F.2 no aborda la cuestión de objetos o elementos constructivos que puedan invadir el gálibo (p. ej., catenaria desprendida). El agente de tráfico prestaba servicio en solitario y las condiciones de visibilidad nocturna y brumosa dificultaban la detección visual del obstáculo.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2013-02-21",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.493681,
+ "lng": 18.7457929,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Herceghalom",
+ "estacion": "Herceghalom"
+}

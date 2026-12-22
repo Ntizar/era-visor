@@ -1,0 +1,42 @@
+{
+ "id": "cz-md-cz-10102-interim-statement-220805-kralupy",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2021/CZ-10102 - Interim Statement 220805_Kralupy.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de 3 vagones de mercancías del tren Pn 62310 en la estación Kralupy nad Vltavou (República Checa)",
+ "fecha_suceso": "2021-08-04",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Kralupy nad Vltavou",
+  "provincia": null,
+  "pk": "435,660",
+  "linea": null,
+  "texto": "Vía ferroviaria de categoría nacional, desvío núm. 101, pk 435,660"
+ },
+ "entidades": [
+  "Správa železnic"
+ ],
+ "resumen": "El 4 de agosto de 2021 a las 4:58 h se produjo el descarrilamiento de los últimos 3 vagones de mercancías del tren Pn 62310 en el desvío núm. 101 del pk 435,660 de la estación ferroviaria Kralupy nad Vltavou, en vía de categoría nacional. La Inspección Ferroviaria de la República Checa inició la investigación el mismo día y ha realizado inspecciones técnicas, mediciones de superestructura y labios del desvío, escaneos de ruedas y bogies, análisis de documentación y grabaciones de vídeo, y un dictamen pericial sobre perfiles de ruedas y labio del desvío.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "ID del suceso: CZ-10102. Informe de progreso de la investigación; aún no se han determinado conclusiones definitivas.",
+ "fecha": "2021-08-04",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 50.2384726,
+ "lng": 14.3149742,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Kralupy nad Vltavou",
+ "estacion": "Kralupy nad Vltavou"
+}

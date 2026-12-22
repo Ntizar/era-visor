@@ -1,0 +1,46 @@
+{
+ "id": "no-3245",
+ "pais": "NO",
+ "erail_id": "NO-3245",
+ "md_es": "md-es/NO/2014/NO 23.01.2014 2015_01_Jar.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "JB 2015/01",
+ "titulo": "Descarrilamiento de un tranvía en el cambio de vía de la estación de Jar (Bærum), Noruega, el 23 de enero de 2014",
+ "fecha_suceso": "2014-01-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Jar",
+  "provincia": "Bærum",
+  "pk": null,
+  "linea": "Kolsåsbanen",
+  "texto": "Cambio de vía K865B al entrar hacia el andén de la estación de Jar, en dirección hacia Oslo"
+ },
+ "entidades": [
+  "Sporveien Trikken AS",
+  "Sporveien Oslo AS",
+  "Oslovognselskap AS"
+ ],
+ "resumen": "El 23 de enero de 2014, un tranvía SL95 número 172 descarriló a baja velocidad en un cambio de aguja móvil al entrar hacia la parada de la estación de Jar en Bærum, Noruega. El descarrilamiento ocurrió cuatro días después de la apertura de la sección al tráfico de tranvías. La investigación determinó que la lengua de la aguja no estaba óptimamente adaptada al perfil de rueda del tranvía y que las ruedas habían alcanzado el límite de mantenimiento por desgaste. Nadie resultó herido.",
+ "causa_directa": "La lengua de la aguja no estaba adaptada de forma óptima al perfil de rueda del tranvía, la aguja estaba muy seca por falta de uso y lubricación durante casi cuatro años, y el tranvía había alcanzado el límite de desgaste del labio de rueda.",
+ "causas_sistemicas": "Sporveien no fue capaz de aprovechar las experiencias de descarrilamientos anteriores (Sæter 2006, Hoff 2008) en los que se había detectado que las lenguas de aguja no se ajustaban al perfil de rueda de los tranvías. Este conocimiento no se comunicó de forma suficiente al resto de la organización y no se tuvo en cuenta en el proyecto de la línea Kolsås. La normativa técnica no incluía requisitos sobre el ajuste de agujas a perfiles de rueda de tranvía. El grupo rueda-vía de Sporveien T-banen AS no incluía al tranvía en su análisis.",
+ "recomendaciones": [
+  "Recomendación JB n.º 2015/01T: Se recomienda a la Autoridad Ferroviaria Estatal (Statens jernbanetilsyn) que solicite a Sporveien Oslo AS que evalúe cómo la organización comparte el conocimiento y aprovecha el aprendizaje de descarrilamientos anteriores, para su uso en el trabajo preventivo de seguridad tanto en las tareas operativas como en los nuevos proyectos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-01-23",
+ "titulo_erail": "Train derailment, 1/23/2014, Jar Station (Norway)",
+ "ubicacion_erail": "Jar Station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 59.9257828,
+ "lng": 10.6182824,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Jar",
+ "estacion": "Jar"
+}

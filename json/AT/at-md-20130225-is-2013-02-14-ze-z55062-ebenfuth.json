@@ -1,0 +1,42 @@
+{
+ "id": "at-md-20130225-is-2013-02-14-ze-z55062-ebenfuth",
+ "pais": "AT",
+ "erail_id": null,
+ "md_es": "md-es/AT/2013/20130225_IS_2013_02_14_ZE_Z55062_Ebenfuth.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "BMVIT-795.336-IV/BAV/UUB/SCH/2013",
+ "titulo": "Descarrilamiento del Z 55062 en la estación de Ebenfurth, 14 de febrero de 2013",
+ "fecha_suceso": "2013-02-14",
+ "tipo_informe": "interino",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ebenfurth",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía de circunvalación 101, tras la aguja 152 en la cabeza sur; ambos bogies descarrilaron en el corazón de la aguja 105 en la cabeza norte"
+ },
+ "entidades": [
+  "Agencia Federal de Transporte"
+ ],
+ "resumen": "El 14 de febrero de 2013 a las 22:15 se produjo un descarrilamiento del tren Z 55062 en la estación de Ebenfurth, en la vía de circunvalación 101, durante la circulación con señalización apta. Las primeras huellas de descarrilamiento de un bogie se detectaron después de la aguja 152 en la cabeza sur. En el corazón de la aguja 105 en la cabeza norte descarrilaron ambos bogies y subsequently descarrilaron 13 vagones. Los daños materiales se estimaron en unos 2.500.000 €, con corte de línea y retrasos considerables.",
+ "causa_directa": null,
+ "causas_sistemicas": null,
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "Informe de información de seguridad según artículo 22, apartado 3, de la Directiva 2004/49/CE. Investigación en tramitación.",
+ "fecha": "2013-02-14",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.8776659,
+ "lng": 16.3623565,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ebenfurth",
+ "estacion": "Ebenfurth"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "fi-md-c01-2010r-report",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2010/C01-2010R-Report.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C1/2010R",
+ "titulo": "Descarrilamiento de cinco vagones cisterna durante maniobras en la terminal de descarga de Neste Oil Oyj en Kilpilahti",
+ "fecha_suceso": "2010-02-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Terminal de descarga de Neste Oil Oyj en Kilpilahti",
+  "texto": "Vía 204 de la terminal de descarga de Neste Oil Oyj en Kilpilahti, Finlandia"
+ },
+ "entidades": [
+  "Neste Oil Oyj"
+ ],
+ "resumen": "El 19 de febrero de 2010 a las 4:43, una unidad de maniobras (locomotora Di14 y 51 vagones cisterna) empujaba vagones cuesta abajo por 3 km hacia la vía 204 de la terminal de descarga de Neste Oil Oyj en Kilpilahti. Los vagones chocaron contra el tope de la vía; el primer vagón de protección cayó por la pendiente contra una tubería de gas, y tres vagones rusos con gasolina industrial se descarrilaron. No hubo fugas ni víctimas, pero los vagones debieron vaciarse antes de iniciar los trabajos de despeje.",
+ "causa_directa": "El jefe de maniobras no acompañó los vagones hasta el final del recorrido, ya que supuso que los vagones cabrían en la vía.",
+ "causas_sistemicas": "El jefe de maniobras estaba muy cansado (tercer turno nocturno consecutivo), era su primer turno como jefe de maniobras independiente en Kilpilahti, no había recibido formación suficiente para actuar como jefe de maniobras en la terminal de descarga, y las condiciones climáticas extremas (-17 °C, viento fuerte) durante la larga maniobra de empuje de 3 km influyeron en su decisión de bajarse del convoy.",
+ "recomendaciones": [
+  "[S288] Los trenes pesados y largos de vagones deberían transportarse hasta la terminal de descarga de Neste Oil Oyj en Kilpilahti tirándolos con la locomotora, en lugar de empujarlos.",
+  "[S289] La formación de jefes de maniobras debería realizarse de modo que la persona en formación participe en el turno de trabajo de la unidad de maniobras como trabajador adicional, para poder observar al jefe de maniobras.",
+  "[S290] Debería elaborarse un plan de formación y una tarjeta de formación que ambos (formador y formado) firmen tras completar la formación."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2010-02-19",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

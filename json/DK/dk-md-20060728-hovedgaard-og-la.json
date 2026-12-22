@@ -1,0 +1,38 @@
+{
+ "id": "dk-md-20060728-hovedgaard-og-la",
+ "pais": "DK",
+ "erail_id": null,
+ "md_es": "md-es/DK/2006/20060728_hovedgaard-og-La.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "619-000044",
+ "titulo": "Velocidad no reducida pese a notificación «Corrección a La» en la estación de Hovedgård, tren IC 149 (Dinamarca)",
+ "fecha_suceso": "2006-07-28",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Hovedgård",
+  "provincia": null,
+  "pk": null,
+  "linea": "Fredericia – Århus",
+  "texto": "Estación de Hovedgård, zona km 71,4–71,5; velocidad reducida a 40 km/h debida a mal estado de la vía"
+ },
+ "entidades": [
+  "DSB",
+  "Banedanmark"
+ ],
+ "resumen": "El 28 de julio de 2006, el tren IC 149 (DSB, Fredericia–Århus) atravesó la estación de Hovedgård a unos 145 km/h cuando la velocidad estaba restringida a 40 km/h por un «Corrección a La» n.º 2267. La restricción no estaba señalizada con señales de parada ni balizas ATC, tal como constaba en la notificación. Posteriormente se descubrió que la reducción había sido anulada por error esa misma mañana por el jefe de estación de Skanderborg, quien confundió esta restricción con otra distinta. El maquinista, tras recibir varias correcciones de La desordenadas, olvidó la corrección n.º 2267 y no frenó al pasar por la zona.",
+ "causa_directa": "El jefe de estación de Skanderborg anuló indebidamente la restricción de velocidad en Hovedgård por confusión con otra restricción distinta. Además, la restricción no estaba señalizada físicamente (sin señales de parada ni balizas ATC), y el maquinista no cumplimentó la «Corrección a La» n.º 2267 al circular a 145 km/h.",
+ "causas_sistemicas": "Las correcciones de La fueron entregadas al maquinista en un orden no correlativo con la secuencia de paso, lo que dificultó su localización. No existía límite temporal para una señalización defectuosa ni normas adicionales que garantizaran que los maquinistas pudieran detectar restricciones no señalizadas. La comunicación entre jefes de estación sobre qué correcciones estaban vigentes fue insuficiente e imprecisa.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": "La comisión concluyó que las investigaciones continuadas no conducirían a nuevas recomendaciones preventivas ni sacaría a la luz más circunstancias de importancia significativa para la seguridad ferroviaria.",
+ "fecha": "2006-07-28",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

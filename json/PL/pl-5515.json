@@ -1,0 +1,48 @@
+{
+ "id": "pl-5515",
+ "pais": "PL",
+ "erail_id": "PL-5515",
+ "md_es": "md-es/PL/2017/PL 10.11.2017 Raport_PKBWK_7__2018.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "PKBWK/07/2018",
+ "titulo": "Rotura del tren de mercancías TMS 624016 y fuga de tres vagones en Nysa – Nowy Świętów, línea 137 (Polonia)",
+ "fecha_suceso": "2017-11-10",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Nysa – Nowy Świętów",
+  "provincia": null,
+  "pk": "129,650",
+  "linea": "137 Katowice - Legnica",
+  "texto": "Sección Nysa – Nowy Świętów, vía de sección nº 2, pk 129,650, ámbito del gestor PKP Polskie Linie Kolejowe S.A., Establecimiento de Líneas Ferroviarias en Opole"
+ },
+ "entidades": [
+  "PKP Polskie Linie Kolejowe S.A.",
+  "Cargo Przewozy Towarowe Transport Sp. z o.o. Sp. k."
+ ],
+ "resumen": "El 10 de noviembre de 2017 a las 06:20, el tren de mercancías TMS 624016 con destino Kamieniec Ząbkowicki – Szeligi, operado por Cargo PTT, sufrió la rotura de la composición y la fuga de tres vagones en dirección a la estación de Nysa, en el tramo Nysa – Nowy Świętów de la línea 137. El suceso está catalogado como accidente ferroviario de categoría B37. La investigación determinó que la causa directa fue la insuficiente fuerza de frenado de la composición, agravada por un perfil desfavorable de la línea. Se detectaron múltiples irregularidades en la formación del tren, las pruebas de freno y la documentación técnica.",
+ "causa_directa": "Insuficiente fuerza de frenado de la composición del tren combinada con un perfil desfavorable de la línea ferroviaria, que provocó la rotura del tren y el desplazamiento no controlado de tres vagones hacia la estación de Nysa.",
+ "causas_sistemicas": "Incumplimiento del Procedimiento P/05 del Sistema de Gestión de Seguridad por parte del operador; falta de conocimiento de los tramos de la línea por parte del maquinista; relleno y cálculos erróneos en la tarjeta de prueba de freno; falta de normativa interna sobre tratamiento de velocímetros; falta de marcado y sincronización del tacógrafo; ausencia de cámaras de registro en los vehículos; supervisión ineficaz del mantenimiento de vehículos; falta de documentación de aceptación de los vagones para su uso.",
+ "recomendaciones": [
+  "Al gestor de infraestructura: incluir en el Registro de amenazas la entrada «Rotura del tren con desplazamiento no controlado de los vehículos ferroviarios» como consecuencia de un perfil desfavorable de la línea.",
+  "Al gestor de infraestructura (IZ Opole): regular la no parada de trenes de mercancías antes de los semáforos de entrada a la estación Nowy Świętów desde la dirección de Nysa, actualizando los Reglamentos de Puestos de Circulación.",
+  "Al gestor de infraestructura: precisar la parcela 40 RTPR del Reglamento Técnico de la estación Nysa conforme al §71 apartado 9 de la instrucción Ir-1.",
+  "Al operador ferroviario: excluir del servicio los vagones participantes en el suceso hasta aclarar todas las irregularidades en su documentación.",
+  "A Cargo PTT: cumplir la orden UTK n.º DBK-550/R-03/KB/12 sobre instalación de dispositivos de registro de imagen en vehículos ferroviarios.",
+  "A Cargo PTT: aumentar la calidad y número de auditorías y controles del proceso de transporte, en particular la supervisión de equipos de tracción y revisores de material rodante.",
+  "A Cargo PTT: elaborar e implantar la estructura organizativa del proceso de mantenimiento y alcance de actuaciones para todos los vagones y vehículos de tracción.",
+  "A operadores de trenes de mercancías: incluir en instrucciones periódicas las normas de actuación del maquinista y revisores sobre formación de composiciones, inspecciones técnicas, pruebas de freno y técnica de conducción.",
+  "A operadores y entidades de mantenimiento de vagones: reforzar la supervisión del correcto proceso de mantenimiento según DSU, AVV u otros documentos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-11-10",
+ "titulo_erail": "Unauthorised train movement other than SPAD, 10-11-17, Nysa - Nowy Swietów (Poland)",
+ "ubicacion_erail": "Nysa - Nowy Swietów",
+ "n_recomendaciones_erail": 9,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

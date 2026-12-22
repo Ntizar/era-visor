@@ -1,0 +1,46 @@
+{
+ "id": "cz-10691",
+ "pais": "CZ",
+ "erail_id": "CZ-10691",
+ "md_es": "md-es/CZ/2025/cz-10691 - final_report_letovice_cz-10691.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "MU-792/2025/DI",
+ "titulo": "Circulación no autorizada del tren Sp 2056 más allá de la señal de entrada 2L en la estación ferroviaria de Letovice",
+ "fecha_suceso": "2025-06-05",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Letovice",
+  "provincia": null,
+  "pk": "202,820",
+  "linea": null,
+  "texto": "Señal de entrada 2L, vía ferroviaria de categoría de ámbito nacional, estación ferroviaria de Letovice"
+ },
+ "entidades": [
+  "Správa železnic",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 5 de junio de 2025 a las 18:27 h, el tren regional de pasajeros Sp 2056 superó la señal de entrada 2L con señalización prohibitiva (señal «Alto») en la estación ferroviaria de Letovice. El tren pasó por la aguja n.º 4 y entró en la vía establecida para el tren de larga distancia R 873. No hubo daños personales, pero el daño material ascendió a 415 600 Kč.",
+ "causa_directa": "Incumplimiento de la señal «Alto» por parte del maquinista del tren Sp 2056, que durante la entrada rutinaria y regular en una vía ocupada no prestó suficiente atención a la señalización de la señal de entrada 2L de la estación ferroviaria de Letovice, donde la entrada de un tren en una vía ocupada se permite mediante el uso de la «señal de llamada».",
+ "causas_sistemicas": null,
+ "recomendaciones": [
+  "A la Autoridad Ferroviaria: garantizar que los gestores de infraestructuras ferroviarias de categoría nacional y regional limiten en la máxima medida posible el uso rutinario de la señal «Señal de llamada», mediante una estrategia para sustituir instalaciones de enclavamiento antiguas (relé, híbridas) considerando la integración de rutas según condiciones de visibilidad como criterio prioritario, y complementando las rutas de tren según visibilidad durante intervenciones en instalaciones electrónicas de enclavamiento.",
+  "A la Autoridad Ferroviaria: garantizar que los gestores de infraestructuras ferroviarias de categoría nacional y regional limiten en la máxima medida posible el uso rutinario de la función «Supresión (Override)», concediendo autorización de circulación (MA) en modo «Según visibilidad (OS)» cuando se cumplan las condiciones controladas; implantar lo antes posible la solución técnica para enclavamientos electrónicos tipo ESA y examinar su extensión a enclavamientos híbridos tipo ETB."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2025-06-05",
+ "titulo_erail": "Unauthorized movement (SPAD) of the regional passenger train No. 2056 behind the main (entrance) signal device 2L and entry to the train route for the long distance passenger train No. 873 at Letovice station",
+ "ubicacion_erail": "Letovice station",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 49.556035,
+ "lng": 16.5710437,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Letovice",
+ "estacion": "Letovice"
+}

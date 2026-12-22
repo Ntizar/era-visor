@@ -1,0 +1,49 @@
+{
+ "id": "uk-4454",
+ "pais": "GB",
+ "erail_id": "UK-4454",
+ "md_es": "md-es/UK/2014/UK 23.10.2014 R162015_150924_Heworth.md",
+ "modelo": "qwen4-max",
+ "expediente": "16/2015",
+ "titulo": "Descarrilamiento de un tren de mercancías en Heworth, Tyne and Wear",
+ "fecha_suceso": "2014-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Heworth",
+  "provincia": "Tyne and Wear",
+  "pk": null,
+  "linea": "Sunderland a Newcastle",
+  "texto": "Justo después de pasar por la estación de Heworth, en la línea de Sunderland a Newcastle; el tren circuló descarrilado unas 1,4 millas (2,3 km) hasta detenerse cerca de la bifurcación de Park Lane, en Newcastle"
+ },
+ "entidades": [
+  "Freightliner",
+  "Network Rail"
+ ],
+ "resumen": "Aproximadamente a las 15:25 h del 23 de octubre de 2014, un tren de mercancías que circulaba a 51 mph (82 km/h) descarriló justo después de pasar la estación de Heworth, en la línea de Sunderland a Newcastle, cuando el bogie delantero del décimo vagón descarriló sobre una vía con hundimientos regularmente espaciados en ambos raíles (ondulación cíclica). El conductor no se percató del descarrilamiento y el tren continuó unas 1,4 millas (2,3 km) durante unos 3 minutos 50 segundos, arrastrando también al descarrilamiento el bogie trasero del mismo vagón a la altura de la bifurcación de St James Bridge. Las ruedas descarriladas dañaron la vía, los desvíos, los cables y el equipo de señalización, lo que alertó al señalizador del centro de señalización de Tyneside, que detuvo el tren mediante señales cerca de la bifurcación de Park Lane, cuando circulaba a unos 7 mph (11 km/h). No hubo heridos.",
+ "causa_directa": "Una combinación de pérdida de amortiguación en la suspensión de una esquina del vagón (componente desgastado en la esquina delantera derecha, que hacía que la rueda delantera izquierda se descargara y se elevara) y los hundimientos regularmente espaciados de la vía (ondulación cíclica), cuya gravedad exigía una restricción de velocidad de emergencia que no se había impuesto.",
+ "causas_sistemicas": "El régimen de mantenimiento del vagón no detectó el componente de suspensión desgastado, cuyo desgaste excesivo se debió probablemente a un problema de alineación del bogie dentro de su suspensión. Los hundimientos se formaban continuamente porque el agua no drenaba de la vía y, aunque las inspecciones identificaban repetidamente el defecto, a menudo no se reparaba; las reparaciones manuales ocasionales del equipo local de Network Rail eran ineficaces. El equipo local de mantenimiento de vía no podía hacer frente al volumen de trabajo debido a la reducción prolongada de personal, cambios en los arreglos para trabajar de forma segura, restricciones de acceso a la vía en Heworth y cambios en la forma de inspeccionar la vía. Además, los procesos de auditoría y autoaseguramiento de Network Rail no alertaron a la dirección sénior sobre el alcance de las no conformidades en los procesos de mantenimiento ni desencadenaron acciones tempranas para resolver problemas persistentes de los activos de vía en la zona.",
+ "recomendaciones": [
+  "Freightliner: mitigar el riesgo de que el rendimiento en marcha de este tipo de vagón se vea degradado por componentes de suspensión desgastados.",
+  "Network Rail: investigar por qué el agua no drena de la vía en el lugar del descarrilamiento.",
+  "Network Rail: revisar si los defectos detectados por el régimen de inspección de la vía se registran con precisión y si se planifica el trabajo de reparación correspondiente.",
+  "Network Rail: comprender y actuar para abordar por qué los activos de vía de esta zona presentan de forma constante un gran número de defectos.",
+  "Network Rail: comprender y actuar para abordar por qué sus arreglos de gestión permitieron que pasaran desapercibidas las no conformidades en los procesos de mantenimiento de la vía detectadas en esta investigación."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "Informe de la Rail Accident Investigation Branch (RAIB), Departamento de Transporte del Reino Unido, publicado en septiembre de 2015. El informe indica que no hubo heridos. Se formularon cinco recomendaciones (una a Freightliner y cuatro a Network Rail).",
+ "fecha": "2014-10-23",
+ "titulo_erail": "Train derailment, 23-10-14, Heworth (Gateshead) (United Kingdom)",
+ "ubicacion_erail": "Heworth (Gateshead)",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 54.9514892,
+ "lng": -1.5563979,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Heworth",
+ "estacion": "Heworth"
+}

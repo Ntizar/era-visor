@@ -1,0 +1,37 @@
+{
+ "id": "hu-10070",
+ "pais": "HU",
+ "erail_id": "HU-10070",
+ "md_es": "md-es/HU/2021/HU-10070_Final_Report_HU.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2021-0575-5",
+ "titulo": "Colisión con máquina atornilladora de raíles entre Mosonszolnok y Jánossomorja, Hungría",
+ "fecha_suceso": "2021-06-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Entre las estaciones de Mosonszolnok y Jánossomorja, vía en servicio"
+ },
+ "entidades": [
+  "GYSEV Zrt."
+ ],
+ "resumen": "El 18 de junio de 2021 a las 9:03, el tren de pasajeros n.º 39847 colisionó con una máquina atornilladora de raíles entre las estaciones de Mosonszolnok y Jánossomorja. Trabajadores de mantenimiento de vía realizaban trabajos en puestos variables en la vía en servicio. El jefe de cuadrilla solicitaba notificación previa solo de trenes de mercancías al director de tráfico, fiándose de su conocimiento del horario para los trenes de pasajeros. El tren de pasajeros llegó 13 minutos después del paso del tren de mercancías y no fue detectado a tiempo, sin que hubiera lesiones personales.",
+ "causa_directa": "El tren de pasajeros no fue detectado a tiempo por la cuadrilla de trabajadores, ya que el jefe de cuadrilla solo solicitaba información sobre trenes de mercancías y se fiaba de su propio conocimiento del horario respecto a los trenes de viajeros.",
+ "causas_sistemicas": "Al planificar el trabajo no se evaluó previamente el área de trabajo desde el punto de vista de la visibilidad; el jefe de cuadrilla, al notificar telefónicamente el trabajo, solo solicitó información sobre los trenes de mercancías porque en el caso de los trenes de viajeros se fiaba de su propio conocimiento del horario.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2021-06-18",
+ "titulo_erail": "Trains collision with an obstacle, 18-06-2021, between Mosonszolnok and Jánossomorja stations, Hungary",
+ "ubicacion_erail": "between Mosonszolnok and Jánossomorja stations",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

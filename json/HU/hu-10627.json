@@ -1,0 +1,43 @@
+{
+ "id": "hu-10627",
+ "pais": "HU",
+ "erail_id": "HU-10627",
+ "md_es": "md-es/HU/2024/hu-10627 - 2024-1172-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2024-1172-5",
+ "titulo": "Salida sin autorización de tren en la estación de Pocsaj-Esztár, Hungría",
+ "fecha_suceso": "2024-10-23",
+ "tipo_informe": "final",
+ "tipo_suceso": "fallos_senal",
+ "ubicacion": {
+  "estacion": "Pocsaj-Esztár",
+  "provincia": null,
+  "pk": null,
+  "linea": "Sáránd – Nagykereki",
+  "texto": "Estación de Pocsaj-Esztár, desvío n.º 2"
+ },
+ "entidades": [
+  "MÁV Zrt.",
+  "MÁV-START Zrt."
+ ],
+ "resumen": "El 23 de octubre de 2024 a las 18:17, el tren n.º 36723, detenido en la estación de Pocsaj-Esztár, partió sin autorización del agente de tráfico y cortó el desvío n.º 2 mal dispuesto para él, deteniéndose en dicho desvío. El tren n.º 36746 que llegaba en sentido contrario se detuvo ante la señal de entrada restablecida a «¡Alto!» por el agente de tráfico. La vía férrea estuvo bloqueada durante 5 horas y se suprimieron 7 trenes de viajeros. No se produjeron lesiones personales.",
+ "causa_directa": "El maquinista del tren n.º 36723 no reconoció que en la estación había personal de tráfico prestando servicio y puso en marcha el tren sin la autorización del agente de tráfico, ante la señal «Listo para la salida» del revisor jefe.",
+ "causas_sistemicas": "En la estación de Pocsaj-Esztár debe aplicarse una tecnología de tráfico diferente según la franja horaria, en función de si en la estación se está prestando servicio con un agente de tráfico o no. La dirección renunció a aplicar una tecnología MERÁFI más segura y estable, optando por criterios de ahorro.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": "La KBSZ no considera justificada la emisión de recomendaciones de seguridad, ya que estos casos pueden evitarse con el cumplimiento de las normas y la atención exigible al personal. El libro de ruta no se modificó de acuerdo con el estado resultante tras la reconstrucción (observación adicional).",
+ "fecha": "2024-10-23",
+ "titulo_erail": "Unauthorized movement",
+ "ubicacion_erail": "Pocsaj-Esztár",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.2883333,
+ "lng": 21.7930555,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Pocsaj-Esztár",
+ "estacion": "Pocsaj-Esztár"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-b3-08r-report-250608",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B3-08R-Report-250608.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "B3/2008R",
+ "titulo": "Accidente en paso a nivel con resultado de muerte en el paso a nivel de Huikuri, Viinijärvi, Liperi (Finlandia)",
+ "fecha_suceso": "2008-06-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "Liperi",
+  "pk": null,
+  "linea": "Joensuu–Pieksämäki",
+  "texto": "Paso a nivel sin vigilancia de Huikuri (Huikurin tasoristeys), Viinijärvi, Liperi. Carretera agrícola de Huikuri. El paso se sitúa a 26 m de la carretera principal (valtatie 17)."
+ },
+ "entidades": [
+  "VR-Yhtymä Oy",
+  "Järnvägsverket",
+  "Banförvaltningscentralen"
+ ],
+ "resumen": "El 25 de junio de 2008 a las 16:22:50, un ciclomotor colisionó con un autobús ferroviario Dm12 (tren regional 784) en trayecto de Joensuu a Pieksämäki en el paso a nivel sin vigilancia de Huikuri, en Viinijärvi, Liperi. El conductor del ciclomotor perdió la vida y el ciclomotor quedó totalmente destruido. El personal y los pasajeros del autobús ferroviario no resultaron heridos; los daños en el vehículo fueron de 1 400 €.",
+ "causa_directa": "El conductor del ciclomotor entró en el paso a nivel sin detenerse. Es probable que no llegara a percibir el autobús de vía que se aproximaba o lo percibiera demasiado tarde.",
+ "causas_sistemicas": "El paso a nivel se situaba junto a una carretera principal con tráfico intenso; la atención del conductor estaba centrada en mantener el equilibrio al cambiar el firme de asfalto a grava; el paso a nivel carecía de dispositivo de aviso activo; el autobús de vía se aproximaba a 120 km/h y es silencioso y de color neutro, lo que dificulta su detección.",
+ "recomendaciones": [
+  "[S263] Eliminar el paso a nivel sin vigilancia de Huikuri. Se podría reducir el número de pasos a nivel del tramo y equipar los restantes con instalaciones de aviso activas.",
+  "[S230 – repetida del informe B2/07R] El dispositivo de despeje de obstáculos del autobús ferroviario Dm12 debería ser de una sola pieza o las piezas adicionales estar suficientemente bien sujetas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-06-25",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

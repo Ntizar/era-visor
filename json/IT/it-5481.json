@@ -1,0 +1,44 @@
+{
+ "id": "it-5481",
+ "pais": "IT",
+ "erail_id": "IT-5481",
+ "md_es": "md-es/IT/2017/Relazione-Novara_Boschetto-25.09.2017 (1).md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Descarrilamiento de un vagón RoLa del tren 43631 en Novara Boschetto por rotura por fatiga del séptimo eje",
+ "fecha_suceso": "2017-09-25",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Novara Boschetto",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Punto de cruce 419, maniobra de empuje desde vía XVI al Grupo Isonzo (Terminal Hupac)"
+ },
+ "entidades": [
+  "SBB Cargo Italia",
+  "LUMF Srl Logyca Último Tramo Ferroviario",
+  "RFI",
+  "RAlpin",
+  "RAFIL"
+ ],
+ "resumen": "El 25 de septiembre de 2017, durante una maniobra de empuje en Novara Boschetto para introducir material del tren 43631 procedente de Domodossola en el Grupo Isonzo (Terminal Hupac), se descarriló el bogie trasero del vagón 84854984551.1 (quinto desde la cabeza del tren). El vagón transportaba vehículos RoLa y no llevaba mercancías peligrosas. La causa directa fue la rotura por fatiga del séptimo eje del vagón, ocurrida presumiblemente ya en trayecto anterior entre Omegna y Pettenasco. El eje fue fabricado por RAFIL en 2012 con colada número 43072.",
+ "causa_directa": "Rotura por FATIGA del séptimo eje del vagón 84854984551.1, ocurrida presumiblemente ya con anterioridad en el tramo Omegna-Pettenasco, que provocó el descarrilamiento del vagón.",
+ "causas_sistemicas": "Ausencia de una normativa específica que permita a los operadores ferroviarios elaborar un programa de mantenimiento adecuado de los ejes montados de los vagones de piso rebajado. Los controles NDT no se realizaban a intervalos kilométricos adecuados al diámetro de las ruedas. Además, las características mecánicas del eje resultaron un 21% inferiores a los valores nominales indicados en el certificado de ensayo RAFIL, lo que sugiere posibles deficiencias en la cadena de producción y certificación.",
+ "recomendaciones": [
+  "A los Sujetos Responsables del Mantenimiento (SRM): revisar sus planes de mantenimiento definiendo intervalos kilométricos apropiados para los controles no destructivos (NDT), haciéndolos adecuados a las características técnicas y geométricas del material rodante, en concreto en función del diámetro de las ruedas de los vagones de piso rebajado registrados en el RIN.",
+  "Al MIT con apoyo de la DIGIFEMA: promover la definición de una nueva norma específica para todos los tipos de vehículos no normados por la EN 15313:2016 relativa al mantenimiento de los ejes montados en servicio y fuera de servicio."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-09-25",
+ "titulo_erail": "Train derailment, 25-09-17, Novara Boschetto (Italy)",
+ "ubicacion_erail": "Novara Boschetto",
+ "n_recomendaciones_erail": 4,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

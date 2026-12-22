@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-b4-08r-summary-070708",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2008/B4-08R-Summary-070708.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": null,
+ "titulo": "Accidente fatal en el paso a nivel de Vehkatie en Kiuruvesi, Finlandia, colisión furgoneta-tren",
+ "fecha_suceso": "2008-07-07",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": null,
+  "linea": "Ylivieska–Iisalmi",
+  "texto": "Paso a nivel sin protección de Vehkatie en Kiuruvesi"
+ },
+ "entidades": [],
+ "resumen": "Una furgoneta y un tren compuesto por dos locomotoras en ruta desde Ylivieska hasta Iisalmi colisionaron en el paso a nivel sin protección de Vehkatie en Kiuruvesi, Finlandia, provocando la muerte del conductor de la furgoneta. La furgoneta quedó destrozada más allá de toda reparación y la estructura frontal y de bogies de la locomotora sufrió daños leves. El coste del accidente para el ferrocarril superó los 50.000 €.",
+ "causa_directa": "El conductor de la furgoneta entró en el paso a nivel sin detenerse. Es probable que advirtiera el tren que se aproximaba demasiado tarde y no pudiera evitar la colisión. El sol bajo en el horizonte pudo dificultar la observación, y es posible que la atención del conductor estuviera centrada en un mensaje de texto o buscando el teléfono móvil.",
+ "causas_sistemicas": "Visibilidad posiblemente bloqueada por las estructuras del chasis del vehículo al aproximarse en ángulo respecto a la vía. Condiciones de iluminación (sol bajo) que dificultaban la visibilidad. Posible distracción del conductor por teléfono móvil.",
+ "recomendaciones": [
+  "Eliminación del paso a nivel de Vehkatie.",
+  "Antes de su eliminación, cierre temporal del paso a nivel por el municipio de Kiuruvesi mediante disposiciones temporales.",
+  "Establecimiento de un límite de velocidad en vía de 70 km/h para la circulación a través del paso hasta su eliminación.",
+  "Colocación sin demora de señales de «¡Prohibido el paso!» en la carretera Vehkatie y en el cruce Ratakatu-Kirkkoharjuntie.",
+  "Prohibición del paso de vehículos pesados por el paso a nivel.",
+  "Actualización de los datos de ubicación de los pasos a nivel en los sistemas ELS de los centros de respuesta a emergencias para que coincidan con la base de datos tasoristeys.fi."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2008-07-07",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

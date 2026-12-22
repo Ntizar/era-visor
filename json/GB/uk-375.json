@@ -1,0 +1,49 @@
+{
+ "id": "uk-375",
+ "pais": "GB",
+ "erail_id": "UK-375",
+ "md_es": "md-es/UK/2006/070607_R172007_BensonRoad_19122006.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "17/2007",
+ "titulo": "Colisión de tranvías en Soho Benson Road, Midland Metro, 19 de diciembre de 2006",
+ "fecha_suceso": "2006-12-19",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Soho Benson Road",
+  "provincia": null,
+  "pk": "18 km desde Wolverhampton",
+  "linea": "Midland Metro (Wolverhampton–Birmingham)",
+  "texto": "Entre las paradas de tranvía de Soho Benson Road y Jewellery Quarter, a 62 metros al noroeste del puente de Norton Road, dirección hacia Birmingham"
+ },
+ "entidades": [
+  "Travel Midland Metro (TMM)",
+  "Centro",
+  "Travel West Midlands",
+  "Grupo National Express"
+ ],
+ "resumen": "El 19 de diciembre de 2006 a las 11:51, el tranvía 10 de TMM colisionó con el tranvía 09 que estaba detenido por una avería técnica entre las paradas de Soho Benson Road y Jewellery Quarter en la línea Midland Metro. El conductor del tranvía 10 quedó deslumbrado por el sol invernal bajo y no vio el tranvía detenido, aplicando el freno de emergencia demasiado tarde. Trece pasajeros fueron trasladados en ambulancia con lesiones leves; todos fueron dados de alta el mismo día. Ambos tranvías sufrieron daños en sus cabinas.",
+ "causa_directa": "El tranvía 10 no se detuvo antes del tranvía 09, que estaba detenido debido a una avería técnica. El conductor del tranvía 10 no modificó su técnica de conducción cuando quedó deslumbrado por el sol invernal bajo y aplicó el freno de emergencia demasiado tarde.",
+ "causas_sistemicas": "Visión reducida del conductor por deslumbramiento solar; la visera solar del tranvía no permanecía en posición adecuada para bloquear la luz solar; el procedimiento de TMM para fallos de tranvías no exigía que un tranvía que causaba una obstrucción mostrara luces de advertencia de peligro.",
+ "recomendaciones": [
+  "Recomendación 1: TMM debería modificar el diseño de las persianas solares del tranvía para garantizar que permanezcan en su posición durante la operación; modificar el régimen de mantenimiento para garantizar que los mecanismos sigan siendo aptos; y modificar los procedimientos de inspección de flota para identificar correctamente las averías.",
+  "Recomendación 2: TMM debería modificar su procedimiento para fallos del tranvía para exigir el uso de las luces de advertencia de peligro inmediatamente cuando un tranvía cause una obstrucción.",
+  "Recomendación 3: TMM debería realizar una evaluación de riesgos de su operación fuera de la vía para identificar mejoras en la identificación y respuesta ante peligros inesperados, incluidas las obstrucciones en la vía del tranvía."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2006-12-19",
+ "titulo_erail": "Trains collision, 19/12/2006, Birmingham Metro (United Kingdom)",
+ "ubicacion_erail": "Birmingham Metro",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.4970105,
+ "lng": -1.9310021,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Soho Benson Road",
+ "estacion": "Soho Benson Road"
+}

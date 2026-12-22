@@ -1,0 +1,42 @@
+{
+ "id": "fi-md-c2-2004r-report-150404",
+ "pais": "FI",
+ "erail_id": null,
+ "md_es": "md-es/FI/2004/C2_2004R_Report-150404.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "C 2/2004 R",
+ "titulo": "Descarrilamiento de vagones cisterna de metanol en vía privada de Kaukomarkkinat Oy en el puerto de Hamina, Finlandia",
+ "fecha_suceso": "2004-04-15",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Haminan Öljysatama",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Vía 463 (vía de descarga) propiedad de Kaukomarkkinat Oy, puerto de Hamina"
+ },
+ "entidades": [
+  "Kaukomarkkinat Oy",
+  "VR-Yhtymä Oy",
+  "Oy VR-Rata Ab"
+ ],
+ "resumen": "El 15 de abril de 2004, durante unas maniobras en el puerto de Hamina (Finlandia), tres vagones cisterna rusos cargados con metanol descarrilaron al entrar en la vía 463, de propiedad de Kaukomarkkinat Oy. El descarrilamiento fue provocado por el mal estado de la vía: los sujetadores en forma de J soldados solo por los extremos a las placas base fallaron, generando una reacción en cadena que desprendió los sujetadores del carril exterior en unos 40 metros y ensanchó la vía bajo los vagones. Se dañó la vía en un tramo de aproximadamente 50 metros. No hubo daños personales.",
+ "causa_directa": "El mal estado de la vía propiedad de Kaukomarkkinat Oy: la soldadura de los sujetadores en forma de J había fallado al estar soldados solo por los extremos a las placas base. El desprendimiento de algunos sujetadores provocó una reacción en cadena que desprendió los sujetadores del lado de la curva exterior a lo largo de unos 40 metros y ensanchó la vía bajo los vagones.",
+ "causas_sistemicas": "La empresa Kaukomarkkinat Oy no contaba con competencia profesional suficiente para evaluar el estado de la vía. No existía un plan de mantenimiento; las reparaciones se realizaban de forma aleatoria según inspecciones visuales periódicas sin elaboración de informes escritos. Las normas RAMO no incluían instrucciones sobre la fijación del carril mediante perfiles planos doblados en forma de J.",
+ "recomendaciones": [
+  "[C2/04R/S201] En las vías privadas donde se realicen transportes de mercancías peligrosas (VAK), un experto del sector debería realizar una inspección anual del estado de las vías y los desvíos.",
+  "[C2/04R/S202] Las disposiciones e instrucciones de tecnología de vía (RAMO) deberían incluir también instrucciones sobre la fijación del carril con una barra de suelo doblada en forma de J."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2004-04-15",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

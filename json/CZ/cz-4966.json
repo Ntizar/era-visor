@@ -1,0 +1,44 @@
+{
+ "id": "cz-4966",
+ "pais": "CZ",
+ "erail_id": "CZ-4966",
+ "md_es": "md-es/CZ/2015/CZ 04.12.2015 ZZ-1.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-3986/2015/DI",
+ "titulo": "Colisión del tren Os 5303 con un automóvil en el paso a nivel P5312 entre Žďárec u Skutče y Hlinsko v Čechách",
+ "fecha_suceso": "2015-12-04",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": "República Checa",
+  "pk": "52,066",
+  "linea": "vía férrea de ámbito nacional entre las estaciones de Žďárec u Skutče y Hlinsko v Čechách",
+  "texto": "Paso a nivel P5312 en el pk 52,066, protegido con dispositivo de seguridad lumínico (dos luces rojas intermitentes alternas)"
+ },
+ "entidades": [
+  "Správa železniční dopravní cesty, s. o.",
+  "České dráhy, a. s."
+ ],
+ "resumen": "El 4 de diciembre de 2015, el tren regional Os 5303 colisionó con un automóvil en el paso a nivel P5312, situado en el pk 52,066 entre las estaciones de Žďárec u Skutče y Hlinsko v Čechách. El conductor del automóvil accedió al paso a nivel cuando se emitía la alarma sonora y luminosa con dos luces rojas intermitentes alternas indicando la aproximación de un tren. El resultado fue de 3 fallecidos y 1 herido, con daños materiales de 202 500 Kč. La causa inmediata fue la entrada no autorizada del automóvil en el paso a nivel durante la señalización de advertencia activa.",
+ "causa_directa": "Entrada no autorizada del automóvil en el paso a nivel en el momento en que se aproximaba un tren y se emitía advertencia acústica y lumínica mediante dos luces rojas intermitentes alternas de la señalización del dispositivo de seguridad del paso a nivel.",
+ "causas_sistemicas": "No se detectaron por la Drážní inspekce. Se observó como hallazgo complementario una anomalía administrativa: no se registró la inspección de la revisión periódica del paso a nivel P5312 realizada el 24.11.2015, incumpliendo el art. 1 apartado d) de la norma SŽDC T300.",
+ "recomendaciones": [
+  "Al gestor de la infraestructura SŽDC, s. o.: completar el dispositivo de seguridad del paso a nivel P5312 con barreras automáticas que reduzcan la probabilidad de acceso al paso a nivel ignorando la señalización luminosa en alarma.",
+  "Al gestor de la infraestructura SŽDC, s. o.: continuar aumentando el nivel de protección de los pasos a nivel equipados solo con dispositivos luminosos sin barreras, proyectando e instalando únicamente dispositivos luminosos complementados con barreras completas en reconstrucciones y modernizaciones.",
+  "Al gestor de la infraestructura SŽDC, s. o.: en reconstrucciones, modernizaciones y creación de pasos a nivel, realizar análisis integral de soluciones y riesgos, evitando crear obstáculos que empeoren la visibilidad del conductor hacia la vía (casetas tecnológicas, muros antirruido), y priorizar tecnologías inteligentes que no requieran caseta tecnológica.",
+  "Al Ministerio de Transportes de la República Checa: incorporar las recomendaciones de seguridad anteriores para los gestores de la infraestructura en la normativa legal correspondiente (Ley n.º 266/1994 Sb.).",
+  "A la Autoridad Ferroviaria (Drážní úřad): adoptar medidas para garantizar la realización de las recomendaciones de seguridad anteriores también en los demás gestores de infraestructura de la República Checa."
+ ],
+ "fallecidos": 3,
+ "heridos_graves": 1,
+ "notas": null,
+ "fecha": "2015-12-04",
+ "titulo_erail": "Level crossing accident, 04-12-15, level crossing P 5312, Pokrikov - Å½dárec u Skutce (Czech Republic)",
+ "ubicacion_erail": "level crossing P 5312, Pokrikov - Å½dárec u Skutce",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

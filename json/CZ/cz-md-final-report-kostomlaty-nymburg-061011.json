@@ -1,0 +1,38 @@
+{
+ "id": "cz-md-final-report-kostomlaty-nymburg-061011",
+ "pais": "CZ",
+ "erail_id": null,
+ "md_es": "md-es/CZ/2011/Final_report_Kostomlaty-Nymburg-061011.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "6-2965/2011/DI",
+ "titulo": "Colisión entre trenes Vn 56071 y Pn 66421 por circulación no autorizada más allá de señal «Alto» entre Kostomlaty nad Labem y Nymburk hl. n.",
+ "fecha_suceso": "2011-10-06",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "324,779",
+  "linea": "Kutná Hora hl. n. – Lysá nad Labem (línea 502A)",
+  "texto": "Línea abierta entre las estaciones Kostomlaty nad Labem y Nymburk hl. n., 1ª vía, km 324,779"
+ },
+ "entidades": [
+  "SŽDC, s. o",
+  "ČD Cargo, a. s."
+ ],
+ "resumen": "El tren de mercancías Vn 56071 se detuvo ante la señal de bloqueo automático 1-3248 con señal «Alto», ya que el tramo siguiente estaba ocupado por el tren Pn 66421 detenido. Tras aproximadamente un minuto de espera, el maquinista del Vn 56071 puso el tren en marcha sin autorización, circulando según visibilidad hacia el tramo ocupado. A las 00:38, a unos 30 km/h, la locomotora del Vn 56071 impactó contra el último vehículo del tren Pn 66421 detenido. No hubo fallecidos ni heridos, con un coste total estimado de CZK 6 763 226,44.",
+ "causa_directa": "Circulación no autorizada del tren Vn 56071 más allá de la señal de bloqueo automático 1-3248 con la señal «Alto».",
+ "causas_sistemicas": "Incumplimiento de los procedimientos tecnológicos por parte del operador ferroviario (ČD Cargo) y del gestor de infraestructura (SŽDC): circular ante una señal de bloqueo automático con señal «Alto» circulando a la vista.",
+ "recomendaciones": [],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2011-10-06",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "hu-5344",
+ "pais": "HU",
+ "erail_id": "HU-5344",
+ "md_es": "md-es/HU/2017/HU 27.05.2017 2017-0661-5_zj.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2017-0661-5",
+ "titulo": "Descarrilamiento de tren de mercancías en la estación de Ács (Hungría), 27 de mayo de 2017",
+ "fecha_suceso": "2017-05-27",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Ács",
+  "provincia": null,
+  "pk": null,
+  "linea": "línea ferroviaria n.º 1",
+  "texto": "Tramo situado a continuación del desvío número 14, al entrar en la vía número VIII de la estación de Ács"
+ },
+ "entidades": [
+  "MÁV Magyar Államvasutak Zrt.",
+  "Floyd Zrt."
+ ],
+ "resumen": "El 27 de mayo de 2017 a las 20:05, las dos locomotoras del tren de mercancías número 44288, operando en modo sincronizado, junto con los 7 vagones acoplados, descarrilaron al entrar en la vía número VIII de la estación de Ács. El descarrilamiento fue provocado por el estado deteriorado de la vía y los tornillos de raíl agrietados por corrosión, que no proporcionaban suficiente fuerza de apriete. El defecto había sido detectado 25 días antes durante una inspección de vía, pero no se adoptó ninguna medida correctiva ni restrictiva. No hubo fallecidos ni heridos graves.",
+ "causa_directa": "Estado deteriorado de la vía y elementos de unión envejecidos: los tornillos de raíl agrietados en su sección transversal no proporcionaban suficiente fuerza de apriete para los carriles, y los carriles que se inclinaron lateralmente bajo el tren provocaron el descarrilamiento.",
+ "causas_sistemicas": "Los procedimientos de inspección y medición aplicados no pudieron detectar el envejecimiento y grietas de los tornillos de raíl en lugares no visibles. La anomalía de vía detectada 25 días antes no fue seguida de medidas correctivas ni restrictivas. El personal de tráfico no conocía la velocidad permitida en función de la carga por eje ni la carga por eje de la locomotora. La vía no figuraba de forma uniforme como principal o secundaria en los distintos registros e instrucciones.",
+ "recomendaciones": [
+  "BA2017-0661-5-01: El KBSZ recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que examine en el sistema de gestión de la seguridad de MÁV Zrt. por qué las deficiencias detectadas durante la inspección de la vía no son seguidas de medida alguna, y que adopte los pasos necesarios.",
+  "BA2017-0661-5-02: El KBSZ recomienda a la Sección Principal de Autoridad Ferroviaria del Ministerio de Innovación y Tecnología que revise los procedimientos de inspección de la vía de MÁV Zrt. para detectar tornillos de carril corroídos y adelgazados en lugares no visibles, y que adopte las medidas necesarias para modificar dichos procedimientos."
+ ],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2017-05-27",
+ "titulo_erail": "Train derailment, 27-05-17, Ács (Hungary)",
+ "ubicacion_erail": "Ács",
+ "n_recomendaciones_erail": 1,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 47.7170093,
+ "lng": 18.0044296,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Ács",
+ "estacion": "Ács"
+}

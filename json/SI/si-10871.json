@@ -1,0 +1,48 @@
+{
+ "id": "si-10871",
+ "pais": "SI",
+ "erail_id": "SI-10871",
+ "md_es": "md-es/SI/2018/si-10871 - final report, postaja celje, 18. 4. 2018_era.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "375-10/2018/1",
+ "titulo": "Muerte de un pasajero al caer por el andén de la estación de Celje tras bajar del vagón durante la salida del tren EC 158",
+ "fecha_suceso": "2018-04-18",
+ "tipo_informe": "final",
+ "tipo_suceso": "otro",
+ "ubicacion": {
+  "estacion": "Celje",
+  "provincia": null,
+  "pk": null,
+  "linea": null,
+  "texto": "Andén n.º 2 (andén central entre vías 3 y 4), vía n.º 3, estación de Celje"
+ },
+ "entidades": [
+  "Slovenske železnice — Potniški promet, d.o.o.",
+  "SŽ-Infrastruktura, d.o.o.",
+  "SŽ — Tovorni promet, d.o.o."
+ ],
+ "resumen": "El 18 de abril de 2018, un pasajero libio descendió del vagón del tren internacional Euro City n.º 158 mientras este aceleraba durante la maniobra de salida en la estación de Celje. El pasajero cayó al andén n.º 2 y golpeó la cabeza contra la superficie, sufriendo graves lesiones craneales. Fue trasladado al Hospital General de Celje, donde falleció al día siguiente. Se determinó que la causa directa fue la imprudencia del pasajero al bajar del tren en movimiento, agravada por la maleta que llevaba en la mano y el cierre automático de las puertas del vagón.",
+ "causa_directa": "La imprudencia del pasajero, que decidió bajar del vagón mientras el tren aceleraba durante la maniobra de salida de la estación de Celje.",
+ "causas_sistemicas": "Disminución de la capacidad motora del pasajero debido a la maleta de viaje que llevaba en la mano; cierre automático de las puertas del vagón al inicio del movimiento del tren; falta de información relevante para su viaje y sobre el retraso del tren en idioma extranjero para el pasajero.",
+ "recomendaciones": [
+  "A Slovenske železnice — Potniški promet, d.o.o.: elaborar una norma operativa con procedimientos para garantizar el descenso y ascenso seguro de los pasajeros según los distintos tipos de vehículos.",
+  "A Slovenske železnice — Potniški promet, d.o.o.: formar periódicamente a los trabajadores encargados de la seguridad durante el descenso y ascenso de los pasajeros sobre los riesgos presentes en las fases de detención del tren junto al andén, descenso y ascenso de pasajeros y salida del tren tras la supresión de la parada.",
+  "A SŽ-Infrastruktura: anunciar los trenes internacionales de pasajeros en las estaciones y paradas programadas e informar sobre desviaciones del horario, además de en esloveno, en uno de los idiomas extranjeros."
+ ],
+ "fallecidos": 1,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2018-04-18",
+ "titulo_erail": "Accident to persons caused by RS in motion, 18/4/2018, Celje station, platform 2 (track 3)",
+ "ubicacion_erail": "Celje station, platform 2 (track 3)",
+ "n_recomendaciones_erail": 3,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/si-investigations",
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 46.2285037,
+ "lng": 15.2681475,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Celje",
+ "estacion": "Celje"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "de-md-untersuchungsbericht-zugkollision-leese-stolzenau-30062017",
+ "pais": "DE",
+ "erail_id": null,
+ "md_es": "md-es/DE/2017/Untersuchungsbericht Zugkollision, Leese-Stolzenau_30062017.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "60uu2017-06/014-3323",
+ "titulo": "Colisión de trenes en la entrada a la vía 1 de la estación Leese-Stolzenau por autorización indebida de itinerario",
+ "fecha_suceso": "2017-06-30",
+ "tipo_informe": "final",
+ "tipo_suceso": "colision",
+ "ubicacion": {
+  "estacion": "Leese-Stolzenau",
+  "provincia": null,
+  "pk": "21,020",
+  "linea": "1741",
+  "texto": "Entrada a la vía 1 de la estación Leese-Stolzenau, dirección norte (Estorf(Weser))"
+ },
+ "entidades": [
+  "DB Netz AG",
+  "Lineas Group N.V./S.A",
+  "Hector Rail AB",
+  "MEV Eisenbahn-Verkehrsgesellschaft mbH",
+  "Kompetenz für Schienengebundene Verkehre GmbH"
+ ],
+ "resumen": "El 30.06.2017 hacia las 14:44 h, el tren de mercancías DGS 42597 (Lineas Group) colisionó en la entrada a la vía 1 de la estación Leese-Stolzenau con el tren DGS 42757 (Hector Rail) que se encontraba detenido en dicha vía esperando el cruce. El jefe de maniobras (Fdl) autorizó indebidamente la entrada del DGS 42597 en una vía ocupada, sin comprobar visualmente que estaba libre. Los maquinistas de ambos trenes resultaron gravemente heridos y se produjeron daños materiales considerables.",
+ "causa_directa": "La grave colisión fue causada por la autorización indebida de la entrada del DGS 42597 en la vía 1, ya ocupada por el DGS 42757, por parte del jefe de maniobras (Fdl), quien no comprobó visualmente que la vía estaba libre antes de establecer la señal de entrada.",
+ "causas_sistemicas": "La estación de Leese-Stolzenau carecía de instalación automática de liberación de vía y de un segundo empleado que participara en la comprobación del itinerario (principio de las cuatro ojos). No existía ningún nivel de respaldo técnico o humano que pudiera detectar el error del Fdl. Además, el Fdl colocó incorrectamente los bloqueos auxiliares en las palancas de itinerarios, dirigiéndolos a la vía 2 en lugar de la vía 1 ocupada.",
+ "recomendaciones": [
+  "Las estaciones que hasta la fecha no dispongan de una instalación automática de liberación de vía debían someterse a una evaluación de riesgos. Como resultado de esta, los vías principales de dichas estaciones debían dotarse progresivamente, en función de la clasificación de riesgos, de una instalación automática de liberación de vía. (Destinatario: EIU)"
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2017-06-30",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "duda",
+ "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
+ "lat": 52.5093677,
+ "lng": 9.1099414,
+ "metodo_geo": "estacion_osm",
+ "geo_nota": "Leese-Stolzenau",
+ "estacion": "Leese-Stolzenau"
+}

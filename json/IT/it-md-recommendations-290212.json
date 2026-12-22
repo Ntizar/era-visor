@@ -1,0 +1,40 @@
+{
+ "id": "it-md-recommendations-290212",
+ "pais": "IT",
+ "erail_id": null,
+ "md_es": "md-es/IT/2012/Recommendations-290212.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "DGIF/DIV2/122/2013/7.1-9",
+ "titulo": "Incidente ferroviario en paso a nivel del km 73+423 de la línea Ravenna-Rimini (Italia)",
+ "fecha_suceso": "2012-02-29",
+ "tipo_informe": "final",
+ "tipo_suceso": "paso_a_nivel",
+ "ubicacion": {
+  "estacion": null,
+  "provincia": null,
+  "pk": "73+423",
+  "linea": "Ravenna-Rimini",
+  "texto": "Paso a nivel situado en el km 73+423 de la línea Ravenna-Rimini"
+ },
+ "entidades": [
+  "RFI"
+ ],
+ "resumen": "El 29 de febrero de 2012 se produjo un incidente ferroviario en un paso a nivel situado en el km 73+423 de la línea Ravenna-Rimini. La Dirección General para las Investigaciones Ferroviarias del Ministerio de Infraestructuras y Transportes de Italia emitió una relación final de investigación mediante Decreto Dirigenziale n.20 del 8 de agosto de 2012. El paso a nivel disponía de sistema de semibarreras y presentaba elevado tráfico vehicular en la zona.",
+ "causa_directa": null,
+ "causas_sistemicas": "Elevado tráfico vehicular en la zona del paso a nivel y sistema de semibarreras insuficiente como deterrente frente a comportamientos inadecuados de los usuarios de la vía pública.",
+ "recomendaciones": [
+  "A la Agenzia Nazionale per la Sicurezza delle Ferrovie: invitar al Gestore dell'Infrastruttura RFI a evaluar la oportunidad de sustituir el actual sistema de semibarreras del paso a nivel por uno con barreras completas, dado el elevado tráfico vehicular de la zona.",
+  "A la Agenzia Nazionale per la Sicurezza delle Ferrovie: extender dicha análisis a otros pasos a nivel con semibarreras aún en servicio para los que puedan aplicarse consideraciones análogas."
+ ],
+ "fallecidos": null,
+ "heridos_graves": null,
+ "notas": null,
+ "fecha": "2012-02-29",
+ "titulo_erail": null,
+ "ubicacion_erail": null,
+ "n_recomendaciones_erail": null,
+ "url_pdf": null,
+ "url_fuente": null,
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}

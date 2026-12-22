@@ -1,0 +1,38 @@
+{
+ "id": "hu-4622",
+ "pais": "HU",
+ "erail_id": "HU-4622",
+ "md_es": "md-es/HU/2014/HU 22.12.2014 2014-1382-5_Gubacsiut.md",
+ "modelo": "qwen4-35b-a3b",
+ "expediente": "2014-1382-5",
+ "titulo": "Descarrilamiento de un tranvía en la estación terminal Gubacsi út (Budapest) por aguja a media posición tras corte de energía",
+ "fecha_suceso": "2014-12-22",
+ "tipo_informe": "final",
+ "tipo_suceso": "descarrilamiento",
+ "ubicacion": {
+  "estacion": "Gubacsi út",
+  "provincia": "Budapest",
+  "pk": null,
+  "linea": "Línea 3",
+  "texto": "Desvío de bifurcación de la estación terminal, a 32 m tras el andén"
+ },
+ "entidades": [
+  "BKV Zrt.",
+  "KBSZ"
+ ],
+ "resumen": "El 22 de diciembre de 2014, el conductor de un tranvía TW6000 (número 1608) de la línea 3, al aproximarse a la estación terminal de Gubacsi út, accionó la aguja del desvío mediante el mecanismo de desplazamiento de la catenaria. Durante la maniobra se produjo una breve interrupción del suministro eléctrico, lo que dejó la aguja en posición intermedia (media vía). El conductor no observó correctamente la posición de la aguja y el tranvía descarriló al pasar por ella. No hubo lesionados ni daños materiales, pero la circulación de las líneas 3 y 51 quedó obstaculizada durante 180 minutos.",
+ "causa_directa": "Debido a un corte de energía, la maniobra de cambio de aguja quedó interrumpida a media posición. El conductor no observó correctamente la posición de la aguja, que se encontraba a media posición, y al circular por ella el tranvía descarriló.",
+ "causas_sistemicas": "El diseño del control de agujas y del suministro de energía permite que la aguja permanezca en posición media en caso de corte de energía. Además, el conductor no disponía de tiempo de descanso suficiente según su planificación de trabajo, lo que pudo afectar a su atención y concentración.",
+ "recomendaciones": [],
+ "fallecidos": 0,
+ "heridos_graves": 0,
+ "notas": null,
+ "fecha": "2014-12-22",
+ "titulo_erail": "Train derailment, 22-12-14, Budapest, Gubacsi út (Hungary)",
+ "ubicacion_erail": "Budapest, Gubacsi út",
+ "n_recomendaciones_erail": 0,
+ "url_pdf": null,
+ "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
+ "geo_veredicto": "sin_coords",
+ "metodo_geo": "sin_geo"
+}
