@@ -632,6 +632,10 @@
                         <h3>Por subsistema (schema v2)</h3>
                         <canvas id="chSubsistema"></canvas>
                     </div>
+                <div class="chart-row" id="rowEuropa3">
+                    <div class="chart-card"><h3>Causas normalizadas</h3><canvas id="chCausas"></canvas></div>
+                    <div class="chart-card"><h3>Mejoras propuestas por tema</h3><canvas id="chTemas"></canvas></div>
+                </div>
                     <div class="chart-card">
                         <h3>Sistema de protección del tren</h3>
                         <canvas id="chATP"></canvas>
@@ -765,7 +769,7 @@
 
 <script>
 /* bump para refrescar cache de la DB en cada despliegue */
-const VERSION_DATOS = "2026-12-22-2";
+const VERSION_DATOS = "2026-12-22-3";
 const TIPOS_ES = {
     "descarrilamiento": "Descarrilamiento", "arrollamiento": "Arrollamiento", "colision": "Colisión",
     "paso_a_nivel": "Paso a nivel", "incendio": "Incendio", "fallos_senal": "Fallo de señalización", "otro": "Otro"
@@ -1088,7 +1092,8 @@ function pintaDashboard() {
 }
 
 /* Gráficos del ámbito Europa: cobertura del mapa, víctimas y calidad del punto. */
-let chartCob, chartVic, chartMet, chartInf;
+let chartCob, chartVic, chartMet, chartInf, chartCausa, chartTema;
+const CAUSA_ES = { factor_humano: 'Factor humano', via: 'Vía y estructura', agujas: 'Agujas y desvíos', material_rodante: 'Material rodante', senalizacion: 'Señalización', terceros: 'Terceros', paso_a_nivel: 'Paso a nivel', carga: 'Carga', meteo: 'Meteorología', mantenimiento: 'Mantenimiento', gestion: 'Gestión', suicidio: 'Comportamiento intencionado', catenaria: 'Catenaria', otro: 'Otro', sin_causa: 'Sin causa' };
 const METODO_ES = { estacion_osm: 'Estación en OpenStreetMap (sobre la vía)', estacion_osm_texto: 'Estación por el texto del informe',
     linea_entre: 'Punto medio de la línea entre dos estaciones', via_pk: 'Pk sobre la vía (España auditada)', via_pkteorico: 'Pk teórico (España auditada)',
     estacion_ign: 'Estación (IGN, España auditada)', estacion_adif: 'Estación (ADIF, España auditada)', poblacion: 'Población (España auditada)',
@@ -1096,7 +1101,7 @@ const METODO_ES = { estacion_osm: 'Estación en OpenStreetMap (sobre la vía)', 
 const INFORME_ES = { final: 'Final', interino: 'Interino', notificacion: 'Notificación', relacion: 'Relación de sucesos', extracto: 'Extracto', otro: 'Otro' };
 function pintaChartsEuropa() {
     const eu = AMBITO === 'eu';
-    for (const id of ['rowEuropa', 'rowEuropa2']) document.getElementById(id).style.display = eu ? '' : 'none';
+    for (const id of ['rowEuropa', 'rowEuropa2', 'rowEuropa3']) document.getElementById(id).style.display = eu ? '' : 'none';
     if (!eu) return;
     const porPais = {};
     for (const r of VISTA) { const p = porPais[r.pais] = porPais[r.pais] || { n: 0, geo: 0, fal: 0, her: 0 }; p.n++; if (r.lat) p.geo++; p.fal += r.fallecidos || 0; p.her += r.heridos_graves || 0; }
@@ -1120,6 +1125,16 @@ function pintaChartsEuropa() {
     for (const r of VISTA) { const t = INFORME_ES[r.tipo_informe] || r.tipo_informe || 'Sin dato'; inf[t] = (inf[t] || 0) + 1; }
     if (chartInf) chartInf.destroy();
     chartInf = new Chart(document.getElementById('chTipoInforme'), barras(Object.entries(inf).sort((a, b) => b[1] - a[1]), TONOS[2]));
+    const cs = {}, tm = {};
+    for (const r of VISTA) {
+        const f = ERAIL_DET[r.id];
+        if (f && f.causa_directa_codigo) cs[f.causa_directa_codigo] = (cs[f.causa_directa_codigo] || 0) + 1;
+        if (f && f.recomendaciones_tema) for (const [k, v] of Object.entries(f.recomendaciones_tema)) { if (!v) continue; tm[k] = (tm[k] || 0) + v; }
+    }
+    if (chartCausa) chartCausa.destroy();
+    chartCausa = new Chart(document.getElementById('chCausas'), barras(Object.entries(cs).sort((a, b) => b[1] - a[1]).map(([k, v]) => [CAUSA_ES[k] || k, v]), TONOS[3]));
+    if (chartTema) chartTema.destroy();
+    chartTema = new Chart(document.getElementById('chTemas'), barras(Object.entries(tm).sort((a, b) => b[1] - a[1]).map(([k, v]) => [k, v]), TONOS[4]));
 }
 function barras(entries, color) {
     return { type: 'bar', data: { labels: entries.map(x => x[0]), datasets: [{ data: entries.map(x => x[1]), backgroundColor: color }] },
@@ -1503,6 +1518,7 @@ function pintarFicha(full, r, climaDia) {
             : (full.descripcion || full.resumen && full.descripcion !== full.resumen) ? seccion('Descripción', `<div class="detail-resumen">${full.descripcion || ''}</div>`) : ''}
         ${(full.causa_directa || erCausa) ? seccion('Causa directa', `<div class="detail-resumen">${full.causa_directa || erCausa}</div>`) : ''}
         ${(full.causas_sistemicas || erSistem) ? seccion('Causas sistémicas', `<div class="detail-resumen">${full.causas_sistemicas || erSistem}</div>`) : ''}
+        ${full.causa_directa_codigo ? seccion('Causa normalizada', `<div class="detail-resumen"><b>${CAUSA_ES[full.causa_directa_codigo] || full.causa_directa_codigo}</b>${(full.causas_sistemicas_codigos || []).length ? ` · sistémicas: ${(full.causas_sistemicas_codigos || []).map(c => CAUSA_ES[c] || c).join(', ')}` : ''}${full.leccion_aprendida ? `<br><i>Lección aprendida:</i> ${full.leccion_aprendida}` : ''}</div>`) : ''}
         ${(full.conclusiones && full.conclusiones.length) ? seccion('Conclusiones', `<ul class="detail-list">${full.conclusiones.map(x => `<li>${x}</li>`).join('')}</ul>`) : ''}
         ${(() => {
             const v3 = full.v3 || {};

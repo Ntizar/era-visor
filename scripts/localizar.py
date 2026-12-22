@@ -690,7 +690,8 @@ def pilot(cc):
     else:
         meta_path = DIR_VIAS / f"{cc}_meta.json"
         meta = json.loads(meta_path.read_text()) if meta_path.exists() else {"fuente": "desconocida"}
-    red = RedVias(json.loads(vias_path.read_text()))
+    import gzip
+    red = RedVias(json.loads(gzip.open(str(vias_path) + ".gz", "rt").read() if not vias_path.exists() else vias_path.read_text()))
     fuente = meta.get("fuente", "desconocida")
     print(f"red de vías: {len(red.polys)} polilíneas, {len(red.nodos)} nodos, fuente={fuente}", flush=True)
 

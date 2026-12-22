@@ -886,6 +886,8 @@ def publicar():
     met = collections.Counter()
     es_tr = json.loads((DIR / "_es.json").read_text(encoding="utf-8")) if (DIR / "_es.json").exists() else {}
     md_v = json.loads((DIR / "_md.json").read_text(encoding="utf-8")) if (DIR / "_md.json").exists() else {}
+    caus = json.loads((DIR / "_causas.json").read_text(encoding="utf-8")) if (DIR / "_causas.json").exists() else {}
+    recom = json.loads((DIR / "_recomendaciones.json").read_text(encoding="utf-8")) if (DIR / "_recomendaciones.json").exists() else {}
     for r in regs:
         g = geo.get(r["id"]) or {}
         r["lugar_tipo"] = (lug.get(r["id"]) or {}).get("tipo")
@@ -921,18 +923,12 @@ def publicar():
                                             "url_fuente", "tipo_erail")}
         rec["id"] = r["id"]
         # Normalizacion: causas y recomendaciones de _causas.json y _recomendaciones.json
-        caus_p = DIR / "_causas.json"
-        if caus_p.exists():
-            caus = json.loads(caus_p.read_text(encoding="utf-8"))
-            if r["id"] in caus:
+        if r["id"] in caus:
                 c = caus[r["id"]]
                 rec["causa_directa_codigo"] = c.get("causa_directa_codigo")
                 rec["causas_sistemicas_codigos"] = c.get("causas_sistemicas_codigos", [])
                 rec["leccion_aprendida"] = c.get("leccion_aprendida")
-        recom_p = DIR / "_recomendaciones.json"
-        if recom_p.exists():
-            recom = json.loads(recom_p.read_text(encoding="utf-8"))
-            if r["id"] in recom:
+        if r["id"] in recom:
                 rec["recomendaciones_tema"] = {x["tema"]: 0 for x in recom[r["id"]]}
                 for x in recom[r["id"]]:
                     rec["recomendaciones_tema"][x["tema"]] = rec["recomendaciones_tema"].get(x["tema"], 0) + 1
@@ -1015,6 +1011,18 @@ def publicar():
                                                                 "causas_sistemicas", "recomendaciones", "entidades",
                                                                 "ubicacion", "tipo_suceso", "md_es")},
                           "recomendaciones": [{"texto": t} for t in (j.get("recomendaciones") or []) if isinstance(t, str)]}
+        # normalizacion tambien para los informes sin registro eRAIL
+        if ident in caus:
+            c = caus[ident]
+            detalle[ident]["causa_directa_codigo"] = c.get("causa_directa_codigo")
+            detalle[ident]["causas_sistemicas_codigos"] = c.get("causas_sistemicas_codigos", [])
+            detalle[ident]["leccion_aprendida"] = c.get("leccion_aprendida")
+        if ident in recom:
+            fj_rec = {}
+            for x in recom[ident]:
+                fj_rec[x["tema"]] = fj_rec.get(x["tema"], 0) + 1
+            detalle[ident]["recomendaciones_tema"] = fj_rec
+            detalle[ident]["recomendaciones_etiquetadas"] = recom[ident][:10]
         ligeros.append(r)
         extra += 1
     print(f"informes sin registro eRAIL añadidos: {extra}")
